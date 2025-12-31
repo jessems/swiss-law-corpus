@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/462"
 title: "Ordinanza del DDPS del 25 maggio 2012 su programmi e progetti per la promozione dello sport (OPPSpo)"
 short: "OPPSpo"
 lang: "it"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/462/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2012-462-20221201-it-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/462/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2012-462-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DDPS<br>su programmi e progetti per la promozione dello sport
 
 (OPPSpo)
 
-del 25 maggio 2012 (Stato 1° dicembre 2022)
+del 25 maggio 2012 (Stato 1° gennaio 2026)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e <br>dello sport (DDPS),
 
@@ -131,7 +131,7 @@ Un corso G+S comprende attività nelle discipline sportive G+S svolte regolarmen
 
 <sup>2</sup> La vita comunitaria al campo comprende esperienze di gruppo in una struttura diurna in un luogo determinato con o senza pernottamento comune.[^16]
 
-<sup>3</sup> e <sup>4</sup> ...[^17]
+<sup>3 e <sup>4</sup></sup> ...[^17]
 
 ###### Art. 12[^18] Direzione
 
@@ -242,11 +242,11 @@ I monitori G+S nella disciplina sportiva sport di campo/trekking possono diriger
 
 <sup>1</sup> La formazione di monitore G+S avviene nell’ambito di corsi per monitori G+S specifici alle diverse discipline sportive in considerazione delle esigenze dei gruppi di destinatari «bambini» o «giovani».[^30]
 
-<sup>2</sup> Nei corsi per monitori G+S sono insegnate conoscenze di base in materia di pedagogia, motricità sportiva e metodologia.
+<sup>2</sup> ...[^31]
 
 <sup>3</sup> L’UFSPO offre formazioni abbreviate sotto forma di corsi di introduzione a persone che dispongono di una formazione equiparabile al corso per monitori.
 
-###### Art. 28[^31] Formazione continua
+###### Art. 28[^32] Formazione continua
 
 <sup>1</sup> Nella formazione continua si ampliano e approfondiscono le competenze dei monitori. La formazione continua è modulare.
 
@@ -315,7 +315,7 @@ I coach G+S sono responsabili dello svolgimento conforme alle prescrizioni delle
 
 ## Sezione 8: ...
 
-###### Art. 35 a 39[^32]
+###### Art. 35 a 39[^33]
 
 ## Sezione 9: Esperti G+S (art. 19 OPSpo)
 
@@ -323,7 +323,7 @@ I coach G+S sono responsabili dello svolgimento conforme alle prescrizioni delle
 
 <sup>1</sup> La formazione per esperti G+S o esperti abilitati a svolgere la formazione dei quadri G+S avviene nell’ambito dei relativi corsi per esperti G+S.
 
-<sup>2</sup> La formazione è specifica a ciascuna disciplina sportiva; la formazione di esperti coach G+S avviene in corsi dedicati a temi specifici.[^33]
+<sup>2</sup> La formazione è specifica a ciascuna disciplina sportiva; la formazione di esperti coach G+S avviene in corsi dedicati a temi specifici.[^34]
 
 <sup>3</sup> L’UFSPO svolge la formazione. Può incaricare dello svolgimento i Cantoni o le federazioni sportive o associazioni giovanili.
 
@@ -354,11 +354,11 @@ Sono ammessi alla formazione o alla formazione continua i candidati che:
 
 <sup>1</sup> Gli esperti G+S svolgono la formazione dei quadri nelle relative discipline sportive o per i relativi gruppi di destinatari.
 
-<sup>2</sup> In discipline sportive o attività che presuppongono particolari prescrizioni di sicurezza gli esperti G+S possono essere impiegati come specialisti della sicurezza nella valutazione dei programmi di corsi o campi.[^34]
+<sup>2</sup> In discipline sportive o attività che presuppongono particolari prescrizioni di sicurezza gli esperti G+S possono essere impiegati come specialisti della sicurezza nella valutazione dei programmi di corsi o campi.[^35]
 
-<sup>3</sup> …[^35]
+<sup>3</sup> …[^36]
 
-<sup>4</sup> L’UFSPO può svolgere con gli esperti G+S corsi per i quadri destinati a preparare o sviluppare la formazione dei quadri G+S.[^36]
+<sup>4</sup> L’UFSPO può svolgere con gli esperti G+S corsi per i quadri destinati a preparare o sviluppare la formazione dei quadri G+S.[^37]
 
 ## Sezione 10: Concessione dei contributi (art. 22–26 OPSpo)
 
@@ -368,11 +368,11 @@ Sono ammessi alla formazione o alla formazione continua i candidati che:
 
 <sup>2</sup> Per i corsi G+S con i bambini nel gruppo di utenti 5 sono versati contributi maggiorati.
 
-<sup>3</sup> e <sup>4</sup> ...[^37]
+<sup>3 e <sup>4</sup></sup> ...[^38]
 
 <sup>5</sup> I contributi massimi sono stabiliti nell’allegato 3.
 
-###### Art. 45[^38] Contributi per i campi G+S
+###### Art. 45[^39] Contributi per i campi G+S
 
 <sup>1</sup> I contributi per i campi G+S risultano dal numero dei partecipanti, dei monitori necessari e dei giorni di campo computabili secondo l’articolo 14; i contributi sono differenti per i campi con e senza pernottamento.
 
@@ -384,17 +384,17 @@ Sono ammessi alla formazione o alla formazione continua i candidati che:
 
 <sup>2</sup> Nei corsi del gruppo di utenti 2 le competizioni contano come periodo di allenamento se i bambini e i giovani interessati vi partecipano in aggiunta alle attività di cui all’articolo 9 capoverso 4.
 
-<sup>3</sup> ...[^39]
+<sup>3</sup> ...[^40]
 
 <sup>4</sup> L’UFSPO può prevedere limitazioni alla partecipazione di bambini a competizioni.
 
-###### Art. 47[^40]
+###### Art. 47[^41]
 
-###### Art. 48[^41] Contributi supplementari per le guide alpine
+###### Art. 48[^42] Contributi supplementari per le guide alpine
 
 Per l’impiego di guide alpine con attestato professionale federale nelle discipline sportive alpinismo e sci escursionismo, come pure nelle attività su roccia nella disciplina arrampicata sportiva, agli organizzatori delle offerte G+S e delle offerte di formazione dei quadri G+S può essere concesso un contributo supplementare secondo l’allegato 5.
 
-###### Art. 49[^42] Contributi supplementari per partecipanti G+S disabili
+###### Art. 49[^43] Contributi supplementari per partecipanti G+S disabili
 
 <sup>1</sup>
 
@@ -411,18 +411,18 @@ Se a un corso o a un campo G+S partecipa almeno una persona che, in quanto affet
 
 <sup>2</sup> L’UFSPO concede i contributi secondo l’allegato 7.
 
-<sup>2bis</sup>
+<sup>2<sup>bis</sup></sup>
 
-Se Cantoni o federazioni sportive o giovanili svolgono su incarico dell’UFSPO moduli per la formazione e la formazione continua di esperti G+S, l’UFSPO stipula con essi un accordo in cui sono stabiliti:
+Se Cantoni o federazioni sportive o associazioni giovanili svolgono su incarico dell’UFSPO corsi o moduli per la formazione e la formazione continua di esperti G+S, l’UFSPO stipula con essi un accordo in cui sono stabiliti:[^44]
 
 - a. l’indennizzo dovuto al Cantone o alla federazione per le spese da essi sostenute per l’alloggio, il vitto e l’uso di infrastrutture sportive e di trasporto che comunque non deve superare un massimo di 200 franchi al giorno per partecipante;
-- b. l’eventuale partecipazione dei partecipanti ai costi per l’uso di infrastrutture sportive e di trasporto.[^43]
+- b. l’eventuale partecipazione dei partecipanti ai costi per l’uso di infrastrutture sportive e di trasporto.[^45]
 
-<sup>3</sup> Non sono concessi contributi e non sono messi a disposizione buoni per il viaggio di andata e ritorno dei partecipanti verso il luogo del corso se un’istituzione attiva nel campo della formazione svolge la formazione dei quadri come parte integrante di un ciclo di formazione e la frequenza a detta formazione dei quadri è obbligatoria.[^44]
+<sup>3</sup> Non sono concessi contributi e non sono messi a disposizione buoni per il viaggio di andata e ritorno dei partecipanti verso il luogo del corso se un’istituzione attiva nel campo della formazione svolge la formazione dei quadri come parte integrante di un ciclo di formazione e la frequenza a detta formazione dei quadri è obbligatoria.[^46]
 
-<sup>4</sup> La formazione dei quadri organizzata dalle associazioni giovanili è indennizzata secondo la legge federale del 6 ottobre 1989<sup>[^45]</sup> per la promozione delle attività giovanili extrascolastiche.
+<sup>4</sup> La formazione dei quadri organizzata dalle associazioni giovanili è indennizzata secondo la legge federale del 6 ottobre 1989<sup>[^47]</sup> per la promozione delle attività giovanili extrascolastiche.
 
-###### Art. 51[^46] Contributi alle federazioni sportive nazionali per le prestazioni nel campo della formazione dei quadri G+S
+###### Art. 51[^48] Contributi alle federazioni sportive nazionali per le prestazioni nel campo della formazione dei quadri G+S
 
 <sup>1</sup> I contributi alle federazioni sportive e giovanili nazionali per le prestazioni nel campo della formazione dei quadri G+S coprono al massimo il 50 per cento delle indennità soggette all’AVS versate dalla federazione alle persone responsabili della formazione nella rispettiva disciplina sportiva G+S; i contributi ammontano tuttavia a un massimo di 200 000 franchi.
 
@@ -470,9 +470,9 @@ Le offerte G+S, i corsi e i moduli della formazione dei quadri sono amministrate
 
 ###### Art. 57 Designazione di un coach G+S
 
-<sup>1</sup> Gli organizzatori di offerte G+S designano per ogni offerta un coach G+S responsabile come rappresentante dell’organizzazione nei confronti degli uffici cantonali G+S e dell’UFSPO.[^47]
+<sup>1</sup> Gli organizzatori di offerte G+S designano per ogni offerta un coach G+S responsabile come rappresentante dell’organizzazione nei confronti degli uffici cantonali G+S e dell’UFSPO.[^49]
 
-<sup>1bis</sup> Il coach G+S responsabile deve essere maggiorenne.[^48]
+<sup>1bis</sup> Il coach G+S responsabile deve essere maggiorenne.[^50]
 
 <sup>2</sup> Il coach G+S rappresenta l’organizzazione in tutte le questioni attinenti a G+S.
 
@@ -487,7 +487,7 @@ L’annuncio deve contenere almeno le seguenti indicazioni:
 - a. le discipline sportive G+S oggetto dell’offerta G+S;
 - b. la denominazione dei singoli corsi con indicazione della durata, nonché delle date e degli orari delle attività pianificate;
 - c. la dimensione prevista dei gruppi;
-- d. i monitori G+S che si prevede di impiegare.[^49]
+- d. i monitori G+S che si prevede di impiegare.[^51]
 
 <sup>3</sup> L’autorità competente decide in merito all’approvazione delle offerte prima del loro inizio.
 
@@ -557,7 +557,7 @@ Può essere escluso da un’offerta della formazione dei quadri chi:
 
 ###### Art. 66 Formazione
 
-<sup>1</sup> Nella formazione di monitore ESA si insegnano conoscenze di base di pedagogia degli adulti, motricità sportiva, metodologia e specifiche alla disciplina sportiva. Questi contenuti possono variare a seconda del gruppo di destinatari.
+<sup>1</sup> La formazione di monitore ESA può variare a seconda del gruppo di destinatari.[^52]
 
 <sup>2</sup> Gli organizzatori della formazione dei monitori possono offrire iter formativi abbreviati sotto forma di corsi di introduzione a persone che dispongono di una formazione equivalente alla formazione ESA.
 
@@ -642,7 +642,7 @@ Nel quadro dei crediti stanziati l’UFSPO versa agli organizzatori della formaz
 Non sono versati contributi:
 
 - a. per gli esperti in formazione che assistono a corsi di formazione continua diretti da esperti;
-- b. per i corsi di formazione e formazione continua che si svolgono integrati in altre offerte di formazione e formazione continua dell’organizzatore.[^50]
+- b. per i corsi di formazione e formazione continua che si svolgono integrati in altre offerte di formazione e formazione continua dell’organizzatore.[^53]
 
 <sup>4</sup> L’UFSPO stabilisce i contributi nel caso concreto. Al riguardo considera segnatamente la frequenza delle offerte di corsi ESA nelle singole regioni o discipline sportive.
 
@@ -672,7 +672,7 @@ L’UFSPO finanzia i corsi della formazione dei quadri ESA che svolge.
 
 La Confederazione può mettere a disposizione stampati, materiale per l’insegnamento, media didattici e distintivi. L’UFSPO stabilisce la quota di partecipazione alle spese a carico dei destinatari di stampati, materiale didattico e distintivi.
 
-# Capitolo 3a:[^51] Giornata svizzera dello sport scolastico (art. 40 cpv. 4 OPSpo)
+# Capitolo 3a:[^54] Giornata svizzera dello sport scolastico (art. 40 cpv. 4 OPSpo)
 
 ###### Art. 78a
 
@@ -713,7 +713,7 @@ A un impianto sportivo è attribuita importanza nazionale se:
 
 L’UFSPO può fornire contributi alla costruzione di un impianto sportivo di importanza nazionale o alla trasformazione di un impianto sportivo allo scopo di conferirgli importanza nazionale se:
 
-- a. l’impianto in questione è inserito nel catalogo CISIN[^52];
+- a. l’impianto in questione è inserito nel catalogo CISIN[^55];
 - b. la gestione dell’impianto e in particolare il finanziamento dell’esercizio, inclusa la manutenzione corrente e periodica, sono assicurati a lungo termine da un ente responsabile;
 - c. l’utilizzazione dell’impianto per attività sportive di importanza nazionale è garantito a lungo termine tramite contratti fra l’ente responsabile e le federazioni sportive nazionali o gli organizzatori di manifestazioni sportive interessati;
 - d. il finanziamento del progetto di costruzione è assicurato, tenendo conto di eventuali contributi federali.
@@ -768,11 +768,11 @@ Sono considerati contributi computabili ai sensi dell’articolo 72 capoverso 2 
 
 Sono abrogate le seguenti ordinanze:
 
-- 1. ordinanza del 21 gennaio 1992[^53] che regola le indennità dei corsi delle federazioni di ginnastica e sport e altre organizzazioni sportive;
-- 2. ordinanza del DDPS del 31 ottobre 2001[^54] sui prodotti e sui metodi dopanti;
-- 3. ordinanza del DDPS del 7 novembre 2002[^55] concernente Gioventù e Sport;
-- 4. ordinanza del 15 dicembre 1998[^56] concernente le prestazioni della Confederazione a favore dello sport per gli anziani;
-- 5. ordinanza dell’11 gennaio 1989[^57] concernente l’attribuzione di sussidi all’Associazione Olimpica Svizzera, alle federazioni sportive e ad altre organizzazioni sportive.
+- 1. ordinanza del 21 gennaio 1992[^56] che regola le indennità dei corsi delle federazioni di ginnastica e sport e altre organizzazioni sportive;
+- 2. ordinanza del DDPS del 31 ottobre 2001[^57] sui prodotti e sui metodi dopanti;
+- 3. ordinanza del DDPS del 7 novembre 2002[^58] concernente Gioventù e Sport;
+- 4. ordinanza del 15 dicembre 1998[^59] concernente le prestazioni della Confederazione a favore dello sport per gli anziani;
+- 5. ordinanza dell’11 gennaio 1989[^60] concernente l’attribuzione di sussidi all’Associazione Olimpica Svizzera, alle federazioni sportive e ad altre organizzazioni sportive.
 
 ###### Art. 84 Entrata in vigore
 
@@ -796,18 +796,18 @@ Allegato 2
 
 ## A. Disposizioni per le discipline sportive G+S
 
-- 1. Nelle discipline sportive baseball/softball, calcio, football americano, hockey a rotelle, hockey inline, hockey su ghiaccio, hockey su prato, hornuss, pallacanestro, pallamano, pallavolo, rugby, sport di campo/trekking, streethockey, tchoukball e unihockey non è consentito che i gruppi siano formati da più di 24 partecipanti per monitore. A partire da 25 partecipanti, una ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 12 partecipanti al massimo.
-- 2. Nelle discipline sportive aikido, allround, artistic swimming, atletica leggera, badminton, balestra, biathlon, BMX, carabina, ciclismo artistico, ciclismo su pista, ciclismo su strada, ciclocross, ciclopalla, corsa d’orientamento, curling, danze standard/latine, ginnastica acrobatica, ginnastica agli attrezzi, ginnastica artistica, ginnastica e danza, ginnastica ritmica, giochi nazionali, golf, judo, ju-jitsu, karate, kickboxing light, light contact boxing, lotta, lotta svizzera, monociclo, nuoto, nuoto di salvataggio, pallacesto, pallanuoto, pallapugno, parkour, pattinaggio artistico, pattinaggio artistico a rotelle, pattinaggio di velocità a rotelle, pattinaggio di velocità su ghiaccio, pattinaggio sincronizzato, pistola, rampichino, rock’n’roll, ruota di Rhön, scherma, sci di fondo, squash, tennis, tennistavolo, tiro con l’arco, trampolino, trial in bicicletta, triathlon, tuffi e wushu/kung-fu non è consentito che i gruppi siano formati da più di 16 partecipanti per monitore. A partire da 17 partecipanti, una ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 12 partecipanti al massimo.
-- 3. Nelle discipline sportive alpinismo, arrampicata sportiva, canoismo, canottaggio, equitazione, gara nautica, salto con gli sci, sci, sci escursionismo, snowboard, vela, volteggio e tavola a vela non è consentito che i gruppi siano formati da più di 12 partecipanti per monitore. A partire da 13 partecipanti, una ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 12 partecipanti.
+- 1. Nelle discipline sportive baseball/softball, calcio, football americano, hockey a rotelle, hockey inline, hockey su ghiaccio, hockey su prato, hornuss, pallacanestro, pallamano, pallavolo, rugby, streethockey, tchoukball e unihockey i gruppi non possono essere formati da più di 24 partecipanti per monitore. A partire da 25 partecipanti, un’ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 24 partecipanti.
+- 2. Nelle discipline sportive aikido, allround, artistic swimming, atletica leggera, badminton, balestra, biathlon, BMX, carabina, ciclismo artistico, ciclismo su pista, ciclismo su strada, ciclocross, ciclopalla, corsa d’orientamento, curling, danze standard/latine, ginnastica acrobatica, ginnastica agli attrezzi, ginnastica artistica, ginnastica e danza, ginnastica ritmica, giochi nazionali, golf, judo, ju-jitsu, karate, kickboxing light, light contact boxing, lotta, lotta svizzera, monociclo, nuoto, nuoto di salvataggio, pallacesto, pallanuoto, pallapugno, parkour, pattinaggio artistico, pattinaggio artistico a rotelle, pattinaggio di velocità a rotelle, pattinaggio di velocità su ghiaccio, pattinaggio sincronizzato, pistola, rampichino, rock’n’roll, ruota di Rhön, scherma, sci di fondo, sport di campo/trekking, squash, tennis, tennistavolo, tiro con l’arco, trampolino, trial in bicicletta, triathlon, tuffi e wushu/kung fu i gruppi non possono essere formati da più di 16 partecipanti per monitore. A partire da 17 partecipanti, una ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 16 partecipanti.
+- 3. Nelle discipline sportive alpinismo, arrampicata sportiva, canoismo, canottaggio, equitazione, gara nautica, salto con gli sci, sci, sci escursionismo, snowboard, vela, volteggio e tavola a vela i gruppi non possono essere formati da più di 12 partecipanti per monitore. A partire da 13 partecipanti, un’ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 12 partecipanti.
 
 ## B. Disposizioni speciali per il gruppo di utenti 5
 
-- 1. In tutte le attività delle discipline sportive di cui alla lettera A numeri 1 e 2 non è consentito che i gruppi siano formati da più di 24 partecipanti per monitore. A partire da 25 partecipanti, una ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 12 partecipanti al massimo.
-- 2. In tutte le attività delle discipline sportive di cui alla lettera A numero 3 si applicano le disposizioni di sicurezza delle singole discipline.
+- 1. In tutte le attività delle discipline sportive di cui alla lettera A numeri 1 e 2 i gruppi non possono essere formati da più di 24 partecipanti per monitore. A partire da 25 partecipanti, un’ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 12 partecipanti.
+- 2. In tutte le attività delle discipline sportive di cui alla lettera A numero 3 nonché per l’artistic swimming, la balestra, la carabina, la pallanuoto, la pistola, il nuoto, il nuoto di salvataggio, il tiro con l’arco, il triathlon e i tuffi si applicano le disposizioni di sicurezza delle singole discipline.
 
 ## C. Disposizioni particolari per l’allenamento della condizione fisica e mentale
 
-Nell’allenamento della condizione fisica e in quello mentale per ogni disciplina sportiva non sono consentiti gruppi di più di 24 partecipanti per monitore. A partire da 25 partecipanti, una ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 12 partecipanti al massimo.
+Nell’allenamento della condizione fisica e in quello mentale per ogni disciplina sportiva i gruppi non possono essere formati da più di 24 partecipanti per monitore. A partire da 25 partecipanti, un’ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 24 partecipanti.
 
 ## D. Numero insufficiente di monitori G+S
 
@@ -888,7 +888,7 @@ Allegato 7
 ## 1 Formazione dei quadri organizzata dalla Confederazione
 
 - La Confederazione mette a disposizione dei partecipanti buoni per il viaggio gratuito di andata e di ritorno in seconda classe dal domicilio al luogo del corso con i mezzi di trasporto pubblici.
-- Versa inoltre indennità secondo la legge federale del 25 settembre 1952[^58] sulle indennità di perdita di guadagno.
+- Versa inoltre indennità secondo la legge federale del 25 settembre 1952[^61] sulle indennità di perdita di guadagno.
 
 ## 2 Formazione dei quadri organizzata dagli uffici cantonali G+S
 
@@ -928,60 +928,63 @@ Allegato 8
   - b. la consulenza, la messa in rete e il supporto ai quadri G+S.
 
 [^1]: RS 415.01
-[^2]: Abrogata dal n. I dell’O del DDPS dell’8 apr. 2020, con effetto dal 1° lug. 2020 (RU 2020 1521).
-[^3]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
-[^4]: Introdotto dal n. I dell’O del DDPS del 26 ott. 2015 (RU 2015 4119). Abrogato dal n. I dell’O del DDPS dell’8 apr. 2020, con effetto dal 1° ott. 2021 (RU 2020 1521 1883).
+[^2]: Abrogata dalla cifra I dell’O del DDPS dell’8 apr. 2020, con effetto dal 1° lug. 2020 (RU 2020 1521).
+[^3]: Nuovo testo giusta la cifra I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
+[^4]: Introdotto dalla cifra I dell’O del DDPS del 26 ott. 2015 (RU 2015 4119). Abrogato dalla cifra I dell’O del DDPS dell’8 apr. 2020, con effetto dal 1° ott. 2021 (RU 2020 1521 1883).
 [^5]: RS 935.911
-[^6]: Nuovo testo giusta il n. I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
-[^7]: Per. abrogato dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
-[^8]: Introdotto dal n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
-[^9]: Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
-[^10]: Abrogato dal n. I dell’O del DDPS del 30 mar. 2022, con effetto dal 1° dic. 2022 (RU 2022 218).
-[^11]: Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
-[^12]: Nuovo testo giusta il n. I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
-[^13]: Introdotto dal n. I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
-[^14]: Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
-[^15]: Nuovo testo giusta il n. I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
-[^16]: Nuovo testo giusta il n. I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
-[^17]: Abrogati dal n. I dell’O del DDPS del 30 mar. 2022, con effetto dal 1° dic. 2022 (RU 2022 218).
-[^18]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
-[^19]: Nuovo testo giusta il n. I dell’O del DDPS del 5 set. 2014, in vigore dal 1° ott. 2014 (RU 2014 2843).
-[^20]: Nuovo testo giusta il n. I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
-[^21]: Abrogato dal n. I dell’O del DDPS del 30 mar. 2022, con effetto dal 1° dic. 2022 (RU 2022 218).
-[^22]: Abrogati dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
-[^23]: Nuovo testo giusta il n. I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
-[^24]: Nuovo testo giusta il n. I dell’O del DDPS del 16 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6591).
-[^25]: Introdotto dal n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
-[^26]: Abrogato dal n. I dell’O del DDPS del 30 mar. 2022, con effetto dal 1° dic. 2022 (RU 2022 218).
-[^27]: Abrogato dal n. I dell’O del DDPS del 30 mar. 2022, con effetto dal 1° dic. 2022 (RU 2022 218).
-[^28]: Nuova espr. giusta il n. I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218). Di detta mod. é tenuto conto in tutto il presente testo.
-[^29]: Introdotto dal n. I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 al 31 dic. 2025 (RU 2022 218).
-[^30]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
-[^31]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° gen. 2021, il cpv. 2 entra in vigore il 1° ott. 2021 (RU 2020 1521 1883).
-[^32]: Abrogati dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
-[^33]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
-[^34]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
-[^35]: Abrogato dal n. I dell’O del DDPS del 26 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4119).
-[^36]: Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
-[^37]: Abrogati dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
-[^38]: Nuovo testo giusta il n. I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
-[^39]: Abrogato dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
-[^40]: Abrogato dal n. I dell’O del DDPS dell’8 apr. 2020, con effetto dal 1° lug. 2020 (RU 2020 1521).
-[^41]: Nuovo testo giusta il n. I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
-[^42]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
-[^43]: Introdotto dal n. I dell’O del DDPS del 16 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7377).
-[^44]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
-[^45]: RS 446.1
-[^46]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
-[^47]: Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
-[^48]: Introdotto dal n. I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
-[^49]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
-[^50]: Introdotto dal n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
-[^51]: Introdotto dal n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
-[^52]: Concezione degli impianti sportivi di importanza nazionale
-[^53]: [RU 1992 494]
-[^54]: [RU 2001 3319, 2002 4033, 2003 4279, 2005 259, 2007 6711]
-[^55]: [RU 2002 4040, 2004 4667, 2011 5627]
-[^56]: [RU 1999 587]
-[^57]: [RU 1989 193]
-[^58]: RS 834.1
+[^6]: Nuovo testo giusta la cifra I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
+[^7]: Per. abrogato dalla cifra I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
+[^8]: Introdotto dalla cifra I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
+[^9]: Nuovo testo giusta la cifra I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
+[^10]: Abrogato dalla cifra I dell’O del DDPS del 30 mar. 2022, con effetto dal 1° dic. 2022 (RU 2022 218).
+[^11]: Nuovo testo giusta la cifra I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
+[^12]: Nuovo testo giusta la cifra I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
+[^13]: Introdotto dalla cifra I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
+[^14]: Nuovo testo giusta la cifra I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
+[^15]: Nuovo testo giusta la cifra I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
+[^16]: Nuovo testo giusta la cifra I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
+[^17]: Abrogati dalla cifra I dell’O del DDPS del 30 mar. 2022, con effetto dal 1° dic. 2022 (RU 2022 218).
+[^18]: Nuovo testo giusta la cifra I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
+[^19]: Nuovo testo giusta la cifra I dell’O del DDPS del 5 set. 2014, in vigore dal 1° ott. 2014 (RU 2014 2843).
+[^20]: Nuovo testo giusta la cifra I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
+[^21]: Abrogato dalla cifra I dell’O del DDPS del 30 mar. 2022, con effetto dal 1° dic. 2022 (RU 2022 218).
+[^22]: Abrogati dalla cifra I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
+[^23]: Nuovo testo giusta la cifra I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
+[^24]: Nuovo testo giusta la cifra I dell’O del DDPS del 16 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6591).
+[^25]: Introdotto dalla cifra I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
+[^26]: Abrogato dalla cifra I dell’O del DDPS del 30 mar. 2022, con effetto dal 1° dic. 2022 (RU 2022 218).
+[^27]: Abrogato dalla cifra I dell’O del DDPS del 30 mar. 2022, con effetto dal 1° dic. 2022 (RU 2022 218).
+[^28]: Nuova espr. giusta la cifra I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218). Di detta mod. é tenuto conto in tutto il presente testo.
+[^29]: Introdotto dalla cifra I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 al 31 dic. 2025 e dal 1° gen. 2026 (RU 2022 218; 2025 674).
+[^30]: Nuovo testo giusta la cifra I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
+[^31]: Abrogato dalla cifra I dell’O del DDPS del 29 ott. 2025, con effetto dal 1° gen. 2026 (RU 2025 674).
+[^32]: Nuovo testo giusta la cifra I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° gen. 2021, il cpv. 2 entra in vigore il 1° ott. 2021 (RU 2020 1521 1883).
+[^33]: Abrogati dalla cifra I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
+[^34]: Nuovo testo giusta la cifra I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
+[^35]: Nuovo testo giusta la cifra I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
+[^36]: Abrogato dalla cifra I dell’O del DDPS del 26 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4119).
+[^37]: Nuovo testo giusta la cifra I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
+[^38]: Abrogati dalla cifra I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
+[^39]: Nuovo testo giusta la cifra I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
+[^40]: Abrogato dalla cifra I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
+[^41]: Abrogato dalla cifra I dell’O del DDPS dell’8 apr. 2020, con effetto dal 1° lug. 2020 (RU 2020 1521).
+[^42]: Nuovo testo giusta la cifra I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
+[^43]: Nuovo testo giusta la cifra I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
+[^44]: Nuovo testo giusta la cifra I dell’O del DDPS del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 674).
+[^45]: Introdotto dalla cifra I dell’O del DDPS del 16 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7377).
+[^46]: Nuovo testo giusta la cifra I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
+[^47]: RS 446.1
+[^48]: Nuovo testo giusta la cifra I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
+[^49]: Nuovo testo giusta la cifra I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
+[^50]: Introdotto dalla cifra I dell’O del DDPS del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 218).
+[^51]: Nuovo testo giusta la cifra I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
+[^52]: Nuovo testo giusta la cifra I dell’O del DDPS del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 674).
+[^53]: Introdotto dalla cifra I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
+[^54]: Introdotto dalla cifra I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
+[^55]: Concezione degli impianti sportivi di importanza nazionale
+[^56]: [RU 1992 494]
+[^57]: [RU 2001 3319; 2002 4033; 2003 4279; 2005 259; 2007 6711]
+[^58]: [RU 2002 4040; 2004 4667; 2011 5627]
+[^59]: [RU 1999 587]
+[^60]: [RU 1989 193]
+[^61]: RS 834.1
