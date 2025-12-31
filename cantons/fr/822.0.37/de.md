@@ -3,104 +3,74 @@ jurisdiction: "FR"
 number: "822.0.37"
 title: "Verordnung über die Referenztarife der Spitäler und Geburtshäuser"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249130/de"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.37/versions/8375/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6502"
-format: "pdf"
+format: "lexwork"
 ---
 
 822.0.37
-Verordnung über die Referenztarife der Spitäler und
-Geburtshäuser
-vom 10.12.2024 (Fassung in Kraft getreten am 01.01.2025)
+
+Verordnung über die Referenztarife der Spitäler und Geburtshäuser
+
+vom 13.01.2026 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
+
 gestützt auf das Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG);
+
 in Erwägung:
-Nach Artikel 41 Abs. 1bis, 2. Satz, KVG müssen der Versicherer und der
-Wohnkanton bei stationärer Behandlung aus persönlichen Gründen in einem
-ausserkantonalen Listenspital die Vergütung anteilsmässig gemäss Artikel
-49a KVG höchstens nach dem Tarif übernehmen, der in einem Listenspital
-des Wohnkantons für die betreffende Behandlung gilt.
+
+Nach Artikel 41 Abs. 1<sup>bis</sup>, 2. Satz, KVG müssen der Versicherer und der Wohnkanton bei stationärer Behandlung aus persönlichen Gründen in einem ausserkantonalen Listenspital die Vergütung anteilsmässig gemäss Artikel 49a KVG höchstens nach dem Tarif übernehmen, der in einem Listenspital des Wohnkantons für die betreffende Behandlung gilt.
+
 Deshalb müssen Referenztarife festgelegt werden.
-Aufgrund der Anpassung der Parameter, auf denen die Berechnung der Referenztarife beruht, werden sowohl der Referenztarif (Baserate) für Leistungen,
-die von einem Spital oder Geburtshaus des Kantons Freiburg, das in der Freiburger Spitalliste verzeichnet ist, erbracht werden können, als auch Referenztarife für alle übrigen Leistungen und die Tarife für die Rehabilitation und die
-paraplegische Rehabilitation angepasst.
+
+Aufgrund der Anpassung der Parameter, auf denen die Berechnung der Referenztarife beruht, werden sowohl der Referenztarif (Baserate) für Leistungen, die von einem Spital oder Geburtshaus des Kantons Freiburg, das in der Freiburger Spitalliste verzeichnet ist, erbracht werden können, als auch Referenztarife für alle übrigen Leistungen und die Tarife für die Rehabilitation und die paraplegische Rehabilitation angepasst.
+
 Auf Antrag der Direktion für Gesundheit und Soziales,
 
-beschliesst:
-Art. 1
-1
-Die Referenztarife (Baserates gemäss SwissDRG) gemäss Artikel 41 Abs.
-1bis, 2. Satz, KVG 1) für akutsomatische Spitalaufenthalte werden wie folgt
-festgesetzt:
-a) Leistungen, die von einem Spital oder Geburtshaus des Kantons Freiburg, das in der Freiburger Spitalliste verzeichnet ist, erbracht werden
-können: Fr. 9433
-b) alle übrigen Leistungen: Fr. 10'950
+###### Art. 1
 
-1)
+<sup>1</sup> Die Referenztarife (Baserates gemäss SwissDRG) gemäss Artikel 41 Abs. 1<sup>bis</sup>, 2. Satz, KVG[^1] für akutsomatische Spitalaufenthalte werden wie folgt festgesetzt:
 
-SR 832.10
+- a) Leistungen, die von einem Spital oder Geburtshaus des Kantons Freiburg, das in der Freiburger Spitalliste verzeichnet ist, erbracht werden können: Fr. 9433.–
+- b) alle übrigen Leistungen: Fr. 11 050.–
 
-1
+###### Art. 2
 
-822.0.37
-Art. 2
-1
-Der Referenztarif (Baserate gemäss ST Reha) gemäss Artikel 41 Abs. 1 bis, 2.
-Satz, KVG 2) für nicht akutsomatische Spitalaufenthalte wird wie folgt festgesetzt:
-a) Rehabilitation (ausser paraplegische Rehabilitation): Fr. 655
-b) Paraplegische Rehabilitation (Baserate gemäss SwissDRG): Fr. 9'216
-Art. 3
-1
-Der Referenztarif (Baserate gemäss TARPSY) gemäss Artikel 41 Abs. 1 bis,
-2. Satz, KVG 3) für psychiatrische Spitalaufenthalte wird wie folgt festgesetzt:
-a) Psychiatrie: Fr. 680
-Art. 4
-1
-Der Referenztarif ist ein Höchsttarif. Er wird nur dann angewandt, wenn der
-Tarif des ausserkantonalen Spitals oder Geburtshauses mindestens so hoch ist
-wie der Referenztarif. Ist der Tarif der ausserkantonalen Einrichtung tiefer als
-der Referenztarif, so wird der Tarif der Einrichtung angewandt.
-Art. 5
-1
-Die Referenztarife können jederzeit geändert werden. Rückwirkende Änderungen und finanzielle Ausgleiche sind jedoch ausgeschlossen.
+<sup>1</sup> Der Referenztarif (Baserate gemäss ST Reha) gemäss Artikel 41 Abs. 1<sup>bis</sup>, 2. Satz, KVG[^2] für nicht akutsomatische Spitalaufenthalte wird wie folgt festgesetzt:
 
-2)
-3)
+- a) Rehabilitation (ausser paraplegische Rehabilitation): Fr. 680.–
+- b) Paraplegische Rehabilitation (Baserate gemäss SwissDRG): Fr. 9354.–
 
-SR 832.10
-SR 832.10
+###### Art. 3
 
-2
+<sup>1</sup> Der Referenztarif (Baserate gemäss TARPSY) gemäss Artikel 41 Abs. 1<sup>bis</sup>, 2. Satz, KVG[^3] für psychiatrische Spitalaufenthalte wird wie folgt festgesetzt:
 
-822.0.37
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-10.12.2024
+- a) Psychiatrie: Fr. 698. –
 
-Berührtes Element
-Erlass
+###### Art. 4
 
-Änderungstyp
-Grunderlass
+<sup>1</sup> Der Referenztarif ist ein Höchsttarif. Er wird nur dann angewandt, wenn der Tarif des ausserkantonalen Spitals oder Geburtshauses mindestens so hoch ist wie der Referenztarif. Ist der Tarif der ausserkantonalen Einrichtung tiefer als der Referenztarif, so wird der Tarif der Einrichtung angewandt.
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2025
-2024_103
+###### Art. 5
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
+<sup>1</sup> Die Referenztarife können jederzeit geändert werden. Rückwirkende Änderungen und finanzielle Ausgleiche sind jedoch ausgeschlossen.
 
-Änderungstyp
-Grunderlass
+2026_003
 
-Beschluss
-10.12.2024
+# Änderungstabelle – Nach Beschlussdatum
 
-3
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 13.01.2026 | Erlass | Grunderlass | 01.01.2026 | 2026_003 |
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2025
-2024_103
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 13.01.2026 | 01.01.2026 | 2026_003 |
+
+[^1]: SR 832.10
+[^2]: SR 832.10
+[^3]: SR 832.10
