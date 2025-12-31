@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.113"
 title: "Verordnung über die Arbeitszeit des Staatspersonals"
 lang: "de"
-version: "2024-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.113/versions/1912/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.113/versions/2050/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14814"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Arbeitszeit des Staatspersonals
 
 (Arbeitszeitverordnung)
 
-Vom 31.08.2010 (Stand 01.01.2024)
+Vom 31.08.2010 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -75,7 +75,7 @@ beschliesst:
 
 <sup>1</sup> Soweit es betrieblich möglich ist, wird den Mitarbeiterinnen und Mitarbeitern Jahresarbeitszeit angeboten. Diese richtet sich an den betrieblichen Bedürfnissen und den persönlichen Bedürfnissen der Mitarbeiterinnen und Mitarbeiter aus.
 
-<sup>2</sup> Auf der Basis einer 42-Stunden-Woche beträgt die tägliche Arbeitszeit 8 Stunden 24 Minuten sowie eine allfällige vom Regierungsrat beschlossene Vorholzeit. Diese kann im Durchschnitt der Abrechnungsperiode erbracht werden. Bei einem Teilzeitpensum reduzieren sich die Sollarbeitszeiten entsprechend dem Beschäftigungsgrad.
+<sup>2</sup> Auf der Basis einer 42-Stunden-Woche beträgt die tägliche Arbeitszeit 8 Stunden 24 Minuten. Diese kann im Durchschnitt der Abrechnungsperiode erbracht werden. Bei einem Teilzeitpensum reduzieren sich die Sollarbeitszeiten entsprechend dem Beschäftigungsgrad. \*
 
 <sup>3</sup> Ein positiver oder negativer Zeitsaldo errechnet sich aus der Differenz zwischen der tatsächlich geleisteten Arbeitszeit und der durchschnittlichen täglichen Sollarbeitszeit. Der positive oder negative Zeitsaldo darf am Ende der Abrechnungsperiode nicht mehr als 100 Stunden betragen.
 
@@ -85,7 +85,7 @@ beschliesst:
 
 <sup>1</sup> Die An- und Abwesenheiten der Mitarbeiterinnen und Mitarbeiter sowie Zeitpunkt und Umfang des Arbeitszeitausgleichs sind Gegenstand einer Absprache bzw. Planung mit der vorgesetzten Stelle.
 
-<sup>2</sup> Ein positiver Zeitsaldo kann stundenweise oder durch den Bezug von ganzen und halben Tagen kompensiert werden. Pro Kalenderjahr dürfen insgesamt höchstens 25 Arbeitstage kompensiert werden.
+<sup>2</sup> Ein positiver Zeitsaldo kann stundenweise oder durch den Bezug von ganzen und halben Tagen kompensiert werden. Pro Kalenderjahr dürfen insgesamt höchstens 30 Arbeitstage kompensiert werden. \*
 
 <sup>3</sup> Ein negativer Zeitsaldo kann mit Ferientagen, Überstunden oder durch Leistung zusätzlicher Arbeitsstunden ausgeglichen werden.
 
@@ -95,7 +95,7 @@ beschliesst:
 
 <sup>2</sup> Zeitguthaben, welche am Ende der Abrechnungsperiode die Maximalzahl an Minusstunden überschreiten, werden mit dem Lohn, mit Überstunden oder mit Ferienguthaben verrechnet. Für die gleitende Arbeitszeit gilt § 8 Abs. 4. Ausnahmsweise kann die vorgesetzte Stelle im Einvernehmen mit dem zuständigen Personaldienst eine Verrechnung aufschieben.
 
-<sup>3</sup> Vor Auflösung des Arbeitsverhältnisses ist ein positiver oder negativer Saldo möglichst auszugleichen. Die vorgesetzte Stelle legt mit den Mitarbeiterinnen und Mitarbeitern eine entsprechende Planung fest.
+<sup>3</sup> Ein positiver oder negativer Arbeitszeitsaldo ist bis zum Übertritt in eine andere Dienststelle oder bis zur Beendigung des Arbeitsverhältnisses möglichst auszugleichen. Die vorgesetzte Stelle legt mit den Mitarbeiterinnen und Mitarbeitern eine entsprechende Planung fest. \*
 
 <sup>4</sup> Ein positiver Saldo wird ohne Zuschlag finanziell abgegolten, wenn ein Abbau der Plusstunden aus dienstlichen Gründen, wegen Krankheit, Unfall oder Mutterschaft bis zum Austritt nicht möglich war. \*
 
@@ -123,7 +123,7 @@ beschliesst:
 
 ###### § 10 Jährliche Sollarbeitszeit
 
-<sup>1</sup> Die jährliche Sollarbeitszeit für Vollzeitbeschäftigte ergibt sich durch Multiplikation der Arbeitstage mit der täglichen Sollarbeitszeit, unter Berücksichtigung der arbeitsfreien Tage gemäss § 33 der Personalverordnung sowie einer allfälligen Vorholzeit. Die jährliche Sollarbeitszeit für Teilzeitbeschäftigte wird umgerechnet auf den Beschäftigungsgrad.
+<sup>1</sup> Die jährliche Sollarbeitszeit für Vollzeitbeschäftigte ergibt sich durch Multiplikation der Arbeitstage mit der täglichen Sollarbeitszeit, unter Berücksichtigung der arbeitsfreien Tage gemäss § 33 der Personalverordnung. Die jährliche Sollarbeitszeit für Teilzeitbeschäftigte wird umgerechnet auf den Beschäftigungsgrad. \*
 
 <sup>2</sup> Das Personalamt gibt jährlich die zu leistende Sollarbeitszeit für Vollzeitbeschäftigte bekannt.
 
@@ -157,7 +157,7 @@ beschliesst:
 
 <sup>4</sup> Für diese Abwesenheiten ist die Arbeitszeit jeweils auf Grund der täglichen Sollarbeitszeit zu erfassen. Bei Krankheit wird die geplante Arbeitszeit erfasst. Wenn durch ärztliches Zeugnis der Beschäftigungsgrad reduziert wird, darf die Summe der für Abwesenheiten gutgeschriebenen sowie der geleisteten Arbeitszeit pro Woche die wöchentliche Sollarbeitszeit nicht übersteigen.
 
-<sup>4a</sup> Krankheit, Mutterschaft oder Unfall an einem Vorholtag haben keine Entschädigung zur Folge. Es besteht kein Anspruch auf Nachbezug. \*
+<sup>4a</sup> … \*
 
 <sup>5</sup> Abwesenheiten infolge Aus- und Weiterbildung sowie Tagungen einschliesslich Reisezeit sind mit der effektiven Zeit, jedoch höchstens mit 11 Stunden zu erfassen. \*
 
@@ -165,7 +165,7 @@ beschliesst:
 
 ###### § 13 Zeiterfassung und individuelles Arbeitszeitkonto
 
-<sup>1</sup> Die Erfassung der Arbeitszeit erfolgt in der Regel mit technischen Mitteln. Wo dies aus organisatorischen oder wirtschaftlichen Gründen nicht möglich oder sinnvoll ist, ist eine manuelle Zeiterfassung zulässig.
+<sup>1</sup> Die Erfassung der Arbeitszeit erfolgt mit technischen Mitteln. \*
 
 <sup>2</sup> Zu erfassen sind jeder Arbeitsbeginn und jedes Arbeitsende sowie Arbeitsunterbrüche mit Ausnahme bezahlter Pausen. Dienstliche und andere bezahlte Abwesenheiten, an Samstagen, Sonn- und Feiertagen sowie ausserhalb des Tagesrahmens oder des Arbeitsplatzes geleistete Arbeitszeit kann mit Zustimmung der vorgesetzten Stelle auf den Arbeitszeitsaldo angerechnet werden.
 
@@ -190,7 +190,7 @@ beschliesst:
 <sup>1</sup> Überstundenarbeit ist bei Mitarbeiterinnen und Mitarbeitern mit flexibler Arbeitszeit die:
 
 - a) über den nicht übertragbaren Zeitsaldo hinaus angeordnete Arbeitszeit
-- b) an Samstagen, Sonntagen, Feiertagen gemäss § 33 der Personalverordnung und vom Regierungsrat beschlossenen Vorholtagen und an den übrigen Tagen zwischen 20:00 Uhr und 06:00 Uhr angeordnete Arbeitszeit
+- b) \* an Samstagen, Sonntagen, Feiertagen gemäss § 33 der Personalverordnung und vom Regierungsrat beschlossenen Freitagen und an den übrigen Tagen zwischen 20:00 Uhr und 06:00 Uhr angeordnete Arbeitszeit
 
 <sup>2</sup> Nicht als Überstundenarbeit im Sinne von Abs. 1 gelten insbesondere:
 
@@ -246,6 +246,13 @@ Abl. 2010, S. 1759
 | 12.12.2023 | 01.01.2024 | Titel 3.3 | aufgehoben | Abl. 2023, S. 2237 |
 | 12.12.2023 | 01.01.2024 | § 12 Abs. 4a | eingefügt | Abl. 2023, S. 2237 |
 | 12.12.2023 | 01.01.2024 | § 12 Abs. 5 | geändert | Abl. 2023, S. 2237 |
+| 01.07.2025 | 01.01.2026 | § 5 Abs. 2 | geändert | 2025-11 |
+| 01.07.2025 | 01.01.2026 | § 6 Abs. 2 | geändert | 2025-11 |
+| 01.07.2025 | 01.01.2026 | § 10 Abs. 1 | geändert | 2025-11 |
+| 01.07.2025 | 01.01.2026 | § 12 Abs. 4a | aufgehoben | 2025-11 |
+| 01.07.2025 | 01.01.2026 | § 13 Abs. 1 | geändert | 2025-11 |
+| 01.07.2025 | 01.01.2026 | § 15 Abs. 1, b) | geändert | 2025-11 |
+| 16.12.2025 | 01.01.2026 | § 7 Abs. 3 | geändert | 2025-38 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -256,14 +263,21 @@ Abl. 2010, S. 1759
 | Titel 3 | 12.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2237 |
 | Titel 3.1 | 12.12.2023 | 01.01.2024 | aufgehoben | Abl. 2023, S. 2237 |
 | § 5 | 12.12.2023 | 01.01.2024 | totalrevidiert | Abl. 2023, S. 2237 |
+| § 5 Abs. 2 | 01.07.2025 | 01.01.2026 | geändert | 2025-11 |
+| § 6 Abs. 2 | 01.07.2025 | 01.01.2026 | geändert | 2025-11 |
 | § 7 Abs. 1 | 12.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2237 |
+| § 7 Abs. 3 | 16.12.2025 | 01.01.2026 | geändert | 2025-38 |
 | § 7 Abs. 4 | 12.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2237 |
 | Titel 3.2 | 12.12.2023 | 01.01.2024 | aufgehoben | Abl. 2023, S. 2237 |
 | § 8 | 12.12.2023 | 01.01.2024 | aufgehoben | Abl. 2023, S. 2237 |
 | Titel 3.3 | 12.12.2023 | 01.01.2024 | aufgehoben | Abl. 2023, S. 2237 |
+| § 10 Abs. 1 | 01.07.2025 | 01.01.2026 | geändert | 2025-11 |
 | § 12 Abs. 2 | 14.08.2018 | 01.01.2019 | geändert | Abl. 2018, S. 2027 |
 | § 12 Abs. 4a | 12.12.2023 | 01.01.2024 | eingefügt | Abl. 2023, S. 2237 |
+| § 12 Abs. 4a | 01.07.2025 | 01.01.2026 | aufgehoben | 2025-11 |
 | § 12 Abs. 5 | 12.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2237 |
+| § 13 Abs. 1 | 01.07.2025 | 01.01.2026 | geändert | 2025-11 |
+| § 15 Abs. 1, b) | 01.07.2025 | 01.01.2026 | geändert | 2025-11 |
 
 [^1]: Gegenstandslos.
 [^2]: Amtsblatt 2010, S. 1759.
