@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.421"
 title: "Ausführungsbestimmungen über die Digitalisierung des Steuerverfahrens"
 lang: "de"
-version: "2024-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.421/versions/1843/show_as_json"
+version: "2026-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.421/versions/1973/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32956"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Digitalisierung des Steuerverfahrens
 
-vom 05.12.2023 (Stand 01.01.2024)
+vom 05.12.2023 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -51,9 +51,11 @@ beschliesst:
 
 <sup>3</sup> Mit der Registrierung im Kundenportal kann die Steuererklärung elektronisch eingereicht oder die Frist zur Einreichung der Steuererklärung verlängert werden.
 
+<sup>4</sup> Mit der Registrierung im Kundenportal erklärt sich der Nutzer oder die Nutzerin mit den im Kundenportal publizierten Nutzungsbedingungen vollumfänglich einverstanden. \*
+
 ###### Art. 4 Steuerkonto
 
-<sup>1</sup> Im Kundenportal kann die Aktivierung des Steuerkontos beantragt werden. Nach Zustimmung zu den Nutzungsbedingungen wird dem bzw. der Steuerpflichtigen ein Aktivierungscode zugesandt. Der Versand erfolgt mit A-Post Plus an den Wohn- resp. Hauptsitz des oder der Steuerpflichtigen.
+<sup>1</sup> Im Kundenportal kann die Aktivierung des Steuerkontos mit der persönlichen Personenidentifikationsnummer (PID) beantragt werden. Dies gilt ebenso für Ehepaare. Nach Zustimmung zu den Nutzungsbedingungen wird dem bzw. der Steuerpflichtigen ein Aktivierungscode zugesandt. Der Versand erfolgt mit A-Post Plus an den Wohn- resp. Hauptsitz des oder der Steuerpflichtigen. \*
 
 <sup>2</sup> Mit dem Steuerkonto können im Kundenportal persönliche Steuerdaten und Steuerdokumente eingesehen werden und es kann mit der Steuerverwaltung verschlüsselt kommuniziert werden.
 
@@ -225,7 +227,8 @@ Ursprüngliches Inkrafttreten: 1. Januar 2024
 Aufgehobene Erlasse:
 
 - Ausführungsbestimmungen über die Digitalisierung von Steuerakten vom 1. Dezember 2015 (OGS 2016, 68)
-- Ausführungsbestimmungen über die elektronische Einreichung der Steuererklärung vom 5. Dezember 2017 (OGS 2017, 60, OGS 2021, 49)
+- Ausführungsbestimmungen über die elektronische Einreichung der Steuererklärung vom 5. Dezember 2017 (OGS 2017, 60, OGS 2021, 49),
+- AB über die Nachführung zum Nachtrag zum Steuergesetz 2026 vom 25. November 2025, in Kraft seit 1. Januar 2026 (OGS 2025, 22)
 
 OGS 2023, 37
 
@@ -234,12 +237,16 @@ OGS 2023, 37
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 05.12.2023 | 01.01.2024 | Erlass | Erstfassung | OGS 2023, 37 |
+| 25.11.2025 | 01.01.2026 | Art. 3 Abs. 4 | eingefügt | OGS 2025, 22 |
+| 25.11.2025 | 01.01.2026 | Art. 4 Abs. 1 | geändert | OGS 2025, 22 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.12.2023 | 01.01.2024 | Erstfassung | OGS 2023, 37 |
+| Art. 3 Abs. 4 | 25.11.2025 | 01.01.2026 | eingefügt | OGS 2025, 22 |
+| Art. 4 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | OGS 2025, 22 |
 
 [^1]: StG, GDB 641.4
 [^2]: GDB 130.1
