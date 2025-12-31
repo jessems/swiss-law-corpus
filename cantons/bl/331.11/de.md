@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/252458/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257084/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2748"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Steuergesetz
-Vom 13. Dezember 2005 (Stand 1. Januar 2025)
+Vom 13. Dezember 2005 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 197 des Gesetzes vom 7. Februar 19741) über die Staats- und
 Gemeindesteuern (Steuergesetz),
@@ -297,7 +297,7 @@ bei Benützung eines öffentlichen Verkehrsmittels (Bahn, Tram, Autobus usw.): d
 Motorrads mit gelbem Kontrollschild bis zu CHF 700 pro Jahr. Der
 Nachweis höherer Kosten bleibt vorbehalten.
 3. * bei Benützung eines Motorrads oder eines Privatautos: die Auslagen, die bei Benützung eines öffentlichen Verkehrsmittels entstehen
-würden. Steht kein solches zur Verfügung oder kann dessen Benützung dem Steuerpflichtigen nicht zugemutet werden (z.B. bei Gebrechlichkeit, bei mehr als 1,5 km Entfernung von der nächsten Haltestelle, bei einem täglichen Zeitaufwand von mehr als 2½ Stunden), so ist pro Fahrkilometer ein Abzug bis zu CHF 0.40 für Motorräder mit weissem Kontrollschild und bis zu CHF 0.70 für Autos zulässig. Der Nachweis höherer Kosten bleibt vorbehalten. Für die
+würden. Steht kein solches zur Verfügung oder kann dessen Benützung dem Steuerpflichtigen nicht zugemutet werden (z. B. bei Gebrechlichkeit, bei mehr als 1,5 km Entfernung von der nächsten Haltestelle, bei einem täglichen Zeitaufwand von mehr als 2½ Stunden), so ist pro Fahrkilometer ein Abzug bis zu CHF 0.40 für Motorräder mit weissem Kontrollschild und bis zu CHF 0.75 für Autos zulässig. Der Nachweis höherer Kosten bleibt vorbehalten. Für die
 Hin- und Rückfahrt über Mittag können aber höchstens die Kosten
 für auswärtige Verpflegung gemäss Bst. b (CHF 15 pro Tag, jedoch
 höchstens CHF 3'200 pro Jahr) geltend gemacht werden.
@@ -696,10 +696,9 @@ Bearbeitung von Einsprachen unter Anhörung des Veranlagungspersonals.
 Vergütung für Veranlagung (§ 107a StG)
 1
 Die Vergütung gemäss § 107a des Steuergesetzes2) für die Einschätzung der
-Unselbständigerwerbenden und Nichterwerbstätigen beträgt CHF 35.– pro veranlagte steuerpflichtige Person und Veranlagungsperiode und gilt für die Bearbeitung der Steuererklärungen in den Kalenderjahren 2024 und 2025. *
+Unselbständigerwerbenden und Nichterwerbstätigen beträgt CHF 35.– pro veranlagte steuerpflichtige Person und Veranlagungsperiode und gilt für die Bearbeitung der Steuererklärungen in den Kalenderjahren 2026 und 2027. *
 2
-Für die Bearbeitung der Steuererklärungen im Kalenderjahr 2023 beträgt die
-Vergütung CHF 30.–. *
+…*
 § 15
 
 Katasterschätzung, Zonenkategorien, Ertragswertlimiten
@@ -883,22 +882,27 @@ für das Kalenderjahr 2023
 d. * für das Kalenderjahr 2024
 0,80 %;
 e. * für das Kalenderjahr 2025
-0,20 %.
-2
+0,20 %;
 *
-Der Verzugszins beträgt:
+f.
+für das Kalenderjahr 2026
+0,10 %.
+2
+Der Verzugszins beträgt: *
 a. * für das Kalenderjahr 2021
 5,00 %;
 b. * für das Kalenderjahr 2022
 5,00 %;
-c. * für das Kalenderjahr 2023
-5,00 %;
 *
-d.
-für das Kalenderjahr 2024
+c.
+für das Kalenderjahr 2023
+5,00 %;
+d. * für das Kalenderjahr 2024
 4,75 %;
 e. * für das Kalenderjahr 2025
-5,50 %.
+5,50 %;
+f. * für das Kalenderjahr 2026
+5,00 %.
 3
 Die Berechnung der Zinsen gemäss den Abs. 1 und 2 wird auf der Basis eines Kalenderjahres mit 365 bzw. 366 Tagen vorgenommen. *
 
@@ -1757,6 +1761,16 @@ eingefügt
 
 GS 2024.073
 
+11.11.2025
+
+01.01.2026
+
+§ 3 Abs. 1, Bst. a., 3.
+
+geändert
+
+GS 2025.057
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
@@ -1764,6 +1778,83 @@ GS 35.0784
 331.11
 
 17
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+18.11.2025
+
+01.01.2026
+
+§ 14 Abs. 1
+
+geändert
+
+GS 2025.059
+
+18.11.2025
+
+01.01.2026
+
+§ 14 Abs. 2
+
+aufgehoben
+
+GS 2025.059
+
+02.12.2025
+
+01.01.2026
+
+§ 19 Abs. 1, Bst. e.
+
+geändert
+
+GS 2025.066
+
+02.12.2025
+
+01.01.2026
+
+§ 19 Abs. 1, Bst. f.
+
+eingefügt
+
+GS 2025.066
+
+02.12.2025
+
+01.01.2026
+
+§ 19 Abs. 2, Bst. e.
+
+geändert
+
+GS 2025.066
+
+02.12.2025
+
+01.01.2026
+
+§ 19 Abs. 2, Bst. f.
+
+eingefügt
+
+GS 2025.066
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0784
+
+331.11
+
+18
 
 Änderungstabelle - Nach Paragraf
 Element
@@ -1865,6 +1956,16 @@ GS 36.779
 geändert
 
 GS 36.779
+
+§ 3 Abs. 1, Bst. a., 3.
+
+11.11.2025
+
+01.01.2026
+
+geändert
+
+GS 2025.057
 
 § 3 Abs. 1, Bst. a., 4.
 
@@ -2056,6 +2157,16 @@ geändert
 
 GS 2023.085
 
+§ 14 Abs. 1
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+GS 2025.059
+
 § 14 Abs. 2
 
 12.12.2023
@@ -2065,6 +2176,16 @@ GS 2023.085
 eingefügt
 
 GS 2023.085
+
+§ 14 Abs. 2
+
+18.11.2025
+
+01.01.2026
+
+aufgehoben
+
+GS 2025.059
 
 § 19
 
@@ -2126,6 +2247,23 @@ geändert
 
 GS 2018.081
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0784
+
+331.11
+
+19
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 19 Abs. 1, Bst. a.
 
 11.12.2018
@@ -2155,23 +2293,6 @@ GS 2021.105
 geändert
 
 GS 2022.099
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0784
-
-331.11
-
-18
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 19 Abs. 1, Bst. a.
 
@@ -2323,6 +2444,26 @@ eingefügt
 
 GS 2024.073
 
+§ 19 Abs. 1, Bst. e.
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+GS 2025.066
+
+§ 19 Abs. 1, Bst. f.
+
+02.12.2025
+
+01.01.2026
+
+eingefügt
+
+GS 2025.066
+
 § 19 Abs. 2
 
 18.11.2014
@@ -2533,6 +2674,23 @@ geändert
 
 GS 2023.078
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0784
+
+331.11
+
+20
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 19 Abs. 2, Bst. d.
 
 17.12.2024
@@ -2552,6 +2710,26 @@ GS 2024.073
 eingefügt
 
 GS 2024.073
+
+§ 19 Abs. 2, Bst. e.
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+GS 2025.066
+
+§ 19 Abs. 2, Bst. f.
+
+02.12.2025
+
+01.01.2026
+
+eingefügt
+
+GS 2025.066
 
 § 19 Abs. 3
 
