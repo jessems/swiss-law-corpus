@@ -4,8 +4,8 @@ sr: "412.101.221.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/810"
 title: "Ordonnance du SEFRI du 20 septembre 2011 sur la formation professionnelle initiale de peintre en décors de théâtre avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/810/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2011-810-20240401-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/810/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-810-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<sup>[^1]</sup><br>sur la formation professionnelle initiale <br>de peintre en décors de théâtre <br>avec certificat fédéral de capacité (CFC)[^2]*
 
-du 20 septembre 2011 (État le 1<sup>er</sup> avril 2024)
+du 20 septembre 2011 (État le 1<sup>er</sup> janvier 2026)
 
 | 53107 | Peintre en décors de théâtre CFC Theatermalerin EFZ/Theatermaler EFZ Pittrice di scenari AFC/Pittore di scenari AFC |
 |---|---|
@@ -133,9 +133,9 @@ En outre, le plan de formation fixe:
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^13] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^14].
 
-# Section 6[^14] Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
+# Section 6[^15] Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
 ###### Art. 10 Exigences posées aux formateurs
 
@@ -158,15 +158,15 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation, rapport de formation et dossier des prestations[^15]
+# Section 7 Dossier de formation, rapport de formation et dossier des prestations[^16]
 
-###### Art. 12[^16] Dossier de formation
+###### Art. 12[^17] Dossier de formation
 
 <sup>1</sup> Pendant la formation à la pratique professionnelle, la personne en formation tient un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants concernant les compétences opérationnelles à acquérir.
 
 <sup>2</sup> Au moins une fois par semestre, le formateur contrôle et signe le dossier de formation et en discute avec la personne en formation.
 
-###### Art. 12a[^17] Rapport de formation
+###### Art. 12a[^18] Rapport de formation
 
 <sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport de formation attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations fournies durant la formation à la pratique professionnelle, à l’école professionnelle et durant les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
@@ -176,7 +176,7 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:
 
 <sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
-###### Art. 13 Dossier des prestations fournies dans la formation scolaire et dans la formation initiale en école[^18]
+###### Art. 13 Dossier des prestations fournies dans la formation scolaire et dans la formation initiale en école[^19]
 
 Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
@@ -206,7 +206,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 36 à 40 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 2 heures et demie à 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit et un examen oral. L’examen oral dure 1 heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^19].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^20] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^21].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -265,7 +265,7 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 - a. la note globale;
 - b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 19, al. 1, la note d’expérience.
 
-# Section 10[^20] Commission suisse pour le développement de la profession et la qualité de la formation des peintres en décors de théâtre CFC
+# Section 10[^22] Commission suisse pour le développement de la profession et la qualité de la formation des peintres en décors de théâtre CFC
 
 ###### Art. 21
 
@@ -301,8 +301,8 @@ Elle est notamment chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 26 avril 1993 concernant l’apprentissage et l’examen de fin d’apprentissage de peintre en décors de théâtre[^21];
-- b. le programme d’enseignement professionnel du 26 avril 1993 pour les peintres en décors de théâtre[^22].
+- a. le règlement du 26 avril 1993 concernant l’apprentissage et l’examen de fin d’apprentissage de peintre en décors de théâtre[^23];
+- b. le programme d’enseignement professionnel du 26 avril 1993 pour les peintres en décors de théâtre[^24].
 
 ###### Art. 23 Dispositions transitoires
 
@@ -310,7 +310,7 @@ Sont abrogés:
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2017 l’examen de fin d’apprentissage de peintre en décors de théâtre verront leurs prestations appréciées selon l’ancien droit.
 
-###### Art. 23a[^23] Disposition transitoire concernant la modification du 7 juin 2023
+###### Art. 23a[^25] Disposition transitoire concernant la modification du 7 juin 2023
 
 Pour les personnes qui ont commencé leur formation de peintre en décors de théâtre CFC avant l’entrée en vigueur de la modification du 7 juin 2023, les dispositions relatives aux cours interentreprises de l’ancien droit sont applicables.
 
@@ -332,14 +332,16 @@ Pour les personnes qui ont commencé leur formation de peintre en décors de th�
 [^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
 [^11]: Le plan de formation du 7 juin 2023 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
 [^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
-[^13]: RS 412.101.241
-[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^13]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^14]: RS 412.101.241
 [^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
 [^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
-[^17]: Introduit par le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
-[^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
-[^19]: RS 412.101.241
-[^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
-[^21]: FF 1993 II 642
-[^22]: FF 1993 II 642
-[^23]: Introduit par le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^18]: Introduit par le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^20]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^21]: RS 412.101.241
+[^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^23]: FF 1993 II 642
+[^24]: FF 1993 II 642
+[^25]: Introduit par le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
