@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.52"
 title: "Verordnung über die nach Ergänzungsleistungsgesetz anrechenbare Tagespauschale"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.52/versions/2865/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.52/versions/3856/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16621"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die nach Ergänzungsleistungsgesetz anrechenbare Tagespauschale
 
-vom 04.12.2007 (Stand 01.01.2020)
+vom 04.12.2007 (Stand 01.01.2026)
 
 Die Regierung des Kantons St.Gallen
 
@@ -29,7 +29,7 @@ als Verordnung[^2]
 
 <sup>2</sup> Fallen Pflegekosten nach Art. 8 Abs. 1 des Gesetzes über die Pflegefinanzierung vom 13. Februar 2011[^4] an, erhöht sich die höchstens anrechenbare Tagespauschale um diesen Betrag.
 
-<sup>3</sup> Bei Aufenthalt in einer Einrichtung für Menschen mit Behinderung beträgt die anrechenbare Tagespauschale höchstens Fr. 220.–.
+<sup>3</sup> …\*
 
 ###### Art. 1a\* b) für Kinder im Kinder- oder Jugendheim
 
@@ -59,6 +59,7 @@ nGS 43–13
 |---|---|---|---|---|
 | Erlass | Grunderlass | 43–13 | 04.12.2007 | 01.01.2008 |
 | Art. 1 | geändert | 48–38 | 11.12.2012 | 01.01.2013 |
+| Art. 1, Abs. 3 | aufgehoben | 2025-064 | 09.12.2025 | 01.01.2026 |
 | Art. 1a | eingefügt | 47–14 | 20.12.2011 | *keine Angabe* |
 | Art. 1b | eingefügt | 48–46 | 04.12.2012 | *keine Angabe* |
 | Art. 1b, Abs. 1 | geändert | 2019-103 | 17.12.2019 | 01.01.2020 |
@@ -72,6 +73,7 @@ nGS 43–13
 | 04.12.2012 | *keine Angabe* | Art. 1b | eingefügt | 48–46 |
 | 11.12.2012 | 01.01.2013 | Art. 1 | geändert | 48–38 |
 | 17.12.2019 | 01.01.2020 | Art. 1b, Abs. 1 | geändert | 2019-103 |
+| 09.12.2025 | 01.01.2026 | Art. 1, Abs. 3 | aufgehoben | 2025-064 |
 
 [^1]: sGS 351.5.
 [^2]: nGS 43–13. Im Amtsblatt veröffentlicht am 17. Dezember 2007, ABl 2007, 3603 f.; in Vollzug ab 1. Januar 2008.
