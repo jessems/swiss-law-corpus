@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892b"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/892b/versions/4358/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/892b/versions/4716/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10951"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Asylverordnung \*
 
 (KAsylV)
 
-vom 24.11.2015 (Stand 01.01.2025)
+vom 24.11.2015 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -220,16 +220,20 @@ Die Höhe der Motivationszulage richtet sich nach dem Umfang der erbrachten Leis
 
 ###### § 18 Grundsätze
 
-<sup>1</sup> Nothilfe gemäss § 55 des Sozialhilfegesetzes erhalten
+<sup>1</sup> Der Kanton gewährt folgenden Personen Nothilfe im Sinne von § 55 des Sozialhilfegesetzes, sofern diese hilfebedürftig sind und keinen Anspruch auf Sozialhilfe haben: \*
 
-- a. \* rechtskräftig weggewiesene Personen aus dem Asylbereich, denen eine Ausreisefrist angesetzt worden ist (Art. 82 Abs. 1 AsylG),
-- b. Personen gemäss Absatz 1a und Asylsuchende während der Dauer eines ausser-ordentlichen Rechtsmittelverfahrens oder eines Asylverfahrens nach Artikel 111c AsylG,
-
-sofern sie sich gestützt auf das Asylgesetz in der Schweiz aufhalten, ihren Unterhalt nicht aus eigenen Mitteln bestreiten können und nicht Dritte aufgrund einer gesetzlichen oder vertraglichen Verpflichtung für sie aufkommen müssen (Art. 81 AsylG).
+- a. \* Personen, die ein Asylverfahren durchlaufen haben und einen rechtskräftigen negativen Entscheid oder einen rechtskräftigen Nichteintretensentscheid erhalten haben,
+- b. \* Personen, die ein Asylgesuch gestellt haben und einen Abschreibungsentscheid erhalten haben,
+- c. \* Personen, die ein erneutes Asylgesuch gestellt haben und bei denen noch unklar ist, welchem Kanton sie zugewiesen oder zugeteilt werden,
+- d. \* Personen, die im Kanton Luzern vorläufig aufgenommen wurden und nach einer zwischenzeitlichen Abmeldung ohne Angaben oder nach einem Untertauchen wieder in die Schweiz eingereist sind,
+- e. \* Personen, die ins Heimatland, in ein Drittland oder in ein Dublin-Land überführt wurden oder selbständig ausgereist sind und wieder einreisen und für die der Kanton Luzern zuständig bleibt,
+- f. \* Personen, die unter Absätze 1a bis 1e aufgeführt werden und die zusätzlich eine rechtskräftige obligatorische Landesverweisung erhalten.
 
 <sup>2</sup> Die Nothilfe wird nur auf Ersuchen hin gewährt. Zudem muss die gesuchstellende Person durch amtliche Dokumente oder allenfalls mit Hilfe der Daktyloskopie identifiziert sein. Von der Identifizierung kann nur abgesehen werden, wenn eine Person nicht handlungsfähig ist und sich in einer lebensbedrohlichen Situation befindet.
 
 <sup>3</sup> … \*
+
+<sup>4</sup> Bei einer Wiedereinreise gilt Absatz 1, sofern seit der ersten Einreise nicht mehr als 10 Jahre vergangen sind. \*
 
 ###### § 19 Umfang
 
@@ -256,9 +260,9 @@ sofern sie sich gestützt auf das Asylgesetz in der Schweiz aufhalten, ihren Unt
 
 ###### § 20 Gesuche
 
-<sup>1</sup> Personen im Sinn von § 18 Absatz 1 haben das Gesuch um Nothilfe bei der zuständigen Dienststelle einzureichen.
+<sup>1</sup> Personen im Sinn von § 18 Absatz 1 haben das Gesuch um Nothilfe beim Amt für Migration einzureichen. \*
 
-<sup>2</sup> Das Gesundheits- und Sozialdepartement kann eine andere öffentliche oder private Stelle als zuständig bezeichnen.
+<sup>2</sup> … \*
 
 # 5 Unterbringung
 
@@ -320,7 +324,7 @@ sofern sie sich gestützt auf das Asylgesetz in der Schweiz aufhalten, ihren Unt
 
 <sup>1</sup> Die auf dem Gemeindegebiet bereits untergebrachten Personen aus dem Asylbereich werden der Gemeinde zu 100 Prozent an die Anzahl der durch diese Gemeinde aufzunehmenden Personen aus dem Asylbereich angerechnet. \*
 
-<sup>2</sup> Die in Kollektivunterkünften des Kantons untergebrachten Personen aus dem Asylbereich werden der Gemeinde zu 75 Prozent angerechnet. \*
+<sup>2</sup> … \*
 
 ###### § 29 Ersatzabgabe
 
@@ -537,8 +541,16 @@ G 2015 285
 | § 16 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
 | § 17 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
 | § 17 Abs. 2 | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 18 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | G 2025-104 |
 | § 18 Abs. 1, a. | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 18 Abs. 1, a. | 16.12.2025 | 01.01.2026 | geändert | G 2025-104 |
+| § 18 Abs. 1, b. | 16.12.2025 | 01.01.2026 | geändert | G 2025-104 |
+| § 18 Abs. 1, c. | 16.12.2025 | 01.01.2026 | eingefügt | G 2025-104 |
+| § 18 Abs. 1, d. | 16.12.2025 | 01.01.2026 | eingefügt | G 2025-104 |
+| § 18 Abs. 1, e. | 16.12.2025 | 01.01.2026 | eingefügt | G 2025-104 |
+| § 18 Abs. 1, f. | 16.12.2025 | 01.01.2026 | eingefügt | G 2025-104 |
 | § 18 Abs. 3 | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 18 Abs. 4 | 16.12.2025 | 01.01.2026 | eingefügt | G 2025-104 |
 | § 19 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
 | § 19 Abs. 2 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
 | § 19 Abs. 2, Tabelle, "1 Person" | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
@@ -552,6 +564,8 @@ G 2015 285
 | § 19 Abs. 3 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
 | § 19 Abs. 4 | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
 | § 19 Abs. 5 | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| § 20 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | G 2025-104 |
+| § 20 Abs. 2 | 16.12.2025 | 01.01.2026 | aufgehoben | G 2025-104 |
 | § 21 | 21.11.2023 | 01.01.2024 | Titel geändert | G 2023-090 |
 | § 21 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
 | § 21 Abs. 2 | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
@@ -571,6 +585,7 @@ G 2015 285
 | § 27 Abs. 2 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
 | § 28 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
 | § 28 Abs. 2 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 28 Abs. 2 | 16.12.2025 | 01.01.2026 | aufgehoben | G 2025-104 |
 | § 29 Abs. 1 | 16.01.2023 | 01.01.2023 | geändert | G 2023-017 |
 | § 29 Abs. 1, a. | 16.01.2023 | 01.01.2023 | aufgehoben | G 2023-017 |
 | § 29 Abs. 1, b. | 16.01.2023 | 01.01.2023 | aufgehoben | G 2023-017 |
@@ -806,6 +821,17 @@ G 2015 285
 | 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
 | 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
 | 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 16.12.2025 | 01.01.2026 | § 18 Abs. 1 | geändert | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 18 Abs. 1, a. | geändert | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 18 Abs. 1, b. | geändert | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 18 Abs. 1, c. | eingefügt | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 18 Abs. 1, d. | eingefügt | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 18 Abs. 1, e. | eingefügt | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 18 Abs. 1, f. | eingefügt | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 18 Abs. 4 | eingefügt | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 20 Abs. 1 | geändert | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 20 Abs. 2 | aufgehoben | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 28 Abs. 2 | aufgehoben | G 2025-104 |
 
 [^1]: SR 142.31
 [^2]: SR 142.20
