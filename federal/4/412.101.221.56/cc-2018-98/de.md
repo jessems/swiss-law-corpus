@@ -4,8 +4,8 @@ sr: "412.101.221.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/98"
 title: "Verordnung des SBFI vom 19. Januar 2018 über die berufliche Grundbildung Oberflächenveredlerin/Oberflächenveredler Uhren und Schmuck mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/98/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2018-98-20240401-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/98/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2018-98-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung Oberflächenveredlerin / Oberflächenveredler Uhren und Schmuck mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 19. Januar 2018 (Stand am 1. April 2024)
+vom 19. Januar 2018 (Stand am 1. Januar 2026)
 
 | 49707 | Oberflächenveredlerin Uhren und Schmuck EFZ/ Oberflächenveredler Uhren und Schmuck EFZ Termineuse en habillage horloger CFC/ Termineur en habillage horloger CFC Rifinitrice di prodotti d’orologeria AFC/ Rifinitore di prodotti d’orologeria AFC |
 |---|---|
@@ -143,7 +143,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^8].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -166,7 +166,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^9] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -271,7 +271,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
   Berufskenntnisse, im Umfang von 3 Stunden. Dafür gilt Folgendes:
   - 1. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
   - 2. Der Qualifikationsbereich wird schriftlich geprüft und umfasst alle Handlungskompetenzbereiche.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -389,7 +389,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 15. Dezember 2010[^10] über die berufliche Grundbildung Oberflächenveredlerin / Oberflächenveredler Uhren und Schmuck (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 15. Dezember 2010[^12] über die berufliche Grundbildung Oberflächenveredlerin / Oberflächenveredler Uhren und Schmuck (EFZ) wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -410,6 +410,8 @@ Diese Verordnung tritt am 1. März 2018 in Kraft.
 [^5]: CNC = Computerized Numerical Control
 [^6]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^7]: SR 412.101.241
-[^8]: Der Bildungsplan vom 19. Januar 2018 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
-[^9]: SR 412.101.241
-[^10]: [AS 2011 287, 2017 7331 Ziff. I 110 und II 110]
+[^8]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^9]: Der Bildungsplan vom 19. Januar 2018 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^12]: [AS 2011 287, 2017 7331 Ziff. I 110 und II 110]
