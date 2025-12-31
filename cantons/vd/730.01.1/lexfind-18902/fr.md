@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "730.01.1"
 title: "RÈGLEMENT d'application de la loi du 16 mai 2006 sur l'énergie"
 lang: "fr"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/255856/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263749/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18902"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2023 jusqu'au 31.12.2025 (Actuelle)
-Document généré le : 07.10.2025
+Entrée en vigueur dès le 01.01.2026 jusqu'au 31.12.2026 (Actuelle)
+Document généré le : 24.11.2026
 
 RÈGLEMENT
 d'application de la loi du 16 mai 2006 sur l'énergie
@@ -378,7 +378,7 @@ Demande de subvention 1
 
 1 Le règlement sur le Fonds pour l'énergie[C] est applicable à la procédure de demande de subvention.
 
-[C] RÈGLEMENT du 04.10.2006 sur le Fonds pour l'énergie(BLV 730.01.5)
+[C] Règlement du 04.10.2006 sur le Fonds pour l'énergie(BLV 730.01.5)
 
 1
 
@@ -545,21 +545,14 @@ possible, dimensionné afin d'améliorer les performances énergétiques préexi
 
 Art. 17
 
-Pompes à chaleur 1, 5
+Pompes à chaleur 1, 5, 6
 
 1 Le règlement cantonal sur l'utilisation des pompes à chaleur[H] est applicable.
 2 Les équipements sont dimensionnés de manière à fournir le meilleur coefficient de performance
 
 annuel (COPA) possible à un coût raisonnable.
+3 ...
 
-3 A une altitude de plus de 1'000 mètres, les pompes à chaleur utilisant l'air comme source de chaleur
-
-(pompes à chaleur air/eau ou air/air) ne sont, d'une manière générale, autorisées que pour les
-nouveaux bâtiments Minergie ou équivalent. L'équivalence Minergie est admise pour un bâtiment dont
-la performance énergétique correspond au minimum à la classe C de la catégorie enveloppe du
-Certificat énergétique cantonal des bâtiments (CECB). Pour les bâtiments existants n'atteignant pas
-ces exigences, l'autorisation ne peut être délivrée qu'en cas de travaux permettant de les atteindre.
-L'installation d'un chauffe-eau à pompe à chaleur n'est pas visée par la présente disposition.
 [H] Règlement du 31.08.2011 sur l'utilisation des pompes à chaleur ( BLV 730.05.1)
 
 Titre III
@@ -590,9 +583,11 @@ solaire par des mesures appropriées sur l'enveloppe du bâtiment conformément 
 
 1
 5
+6
 
 Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
 Modifié par le règlement du 14.06.2023 entré en vigueur le 01.08.2023
+Modifié par le règlement du 01.10.2025 entré en vigueur le 01.01.2026
 
 8
 
