@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.21"
 title: "Kinder- und Jugendheimverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://zh.odat.ch/cc/852.21-127.html"
+version: "2026-01-01"
+source: "https://zh.odat.ch/cc/852.21-131.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21884"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,17 +22,13 @@ beschliesst:
 
 # 1. Abschnitt: Allgemeine Bestimmungen
 
-###### § 1 Vollzug
+###### § 1[^4] Vollzug
 
 <sup>1</sup> Das Amt für Jugend und Berufsberatung (Amt) vollzieht das Kinder- und Jugendheimgesetz und diese Verordnung.
 
 <sup>2</sup> Es arbeitet im Rahmen des Vollzugs insbesondere mit den Eltern sowie den Behörden und Einrichtungen der Volksschule, der Berufsbildung, des Jugendstrafrechts und des Gesundheitswesens zusammen.
 
-<sup>3</sup> Verfügungen des Amtes werden schriftlich eröffnet. Mit dem Einverständnis der Verfügungsadressatin oder des Verfügungsadressaten können sie elektronisch über ein Webportal eröffnet werden. Elektronisch eröffnete Verfügungen des Amtes bedürfen keiner Unterschrift.
-
-<sup>4</sup> Die elektronisch eröffnete Verfügung wird der Verfügungsadressatin oder dem Verfügungsadressaten im Webportal zum Abruf bereitgestellt. Das Webportal quittiert den Zeitpunkt des erstmaligen Abrufs.
-
-<sup>5</sup> Die elektronisch eröffnete Verfügung gilt im quittierten Zeitpunkt als fristauslösend mitgeteilt, spätestens jedoch am siebten Tag nach der Bereitstellung der Verfügung im Webportal.
+<sup>3</sup> Es betreibt für die elektronische Vornahme von Verfahrenshandlungen ein Webportal.
 
 ###### § 2 Subsidiarität
 
@@ -42,12 +38,9 @@ Leistungen der Arbeitslosenversicherung, der Krankenversicherung und der Invalid
 
 In dieser Verordnung bedeuten:
 
-Leistungsbeziehende:
-
-Kinder, Jugendliche und junge Erwachsene, die eine ergänzende Hilfe zur Erziehung beziehen.
-
-| Leistungserbringende mit Leistungsvereinbarung (LV): | Anbietende von ergänzenden Hilfen zur Erziehung, die Leistungen gemäss dem Kinder- und Jugendheimgesetz im Rahmen einer Leistungsvereinbarung mit dem Amt erbringen. |
+| Leistungsbeziehende: | Kinder, Jugendliche und junge Erwachsene, die eine ergänzende Hilfe zur Erziehung beziehen. |
 |---|---|
+| Leistungserbringende mit Leistungsvereinbarung (LV): | Anbietende von ergänzenden Hilfen zur Erziehung, die Leistungen gemäss dem Kinder- und Jugendheimgesetz im Rahmen einer Leistungsvereinbarung mit dem Amt erbringen. |
 | Leistungserbringende ohne LV: | Anbietende von ergänzenden Hilfen zur Erziehung, die Leistungen gemäss dem Kinder- und Jugendheimgesetz ohne LV mit dem Amt erbringen. |
 
 ###### § 4 Gesamtplanung
@@ -113,7 +106,7 @@ Dienstleistungsangebote in der Familienpflege umfassen:
 
 <sup>1</sup> Wer Sitz oder Wohnsitz im Kanton hat und eine Leistung im Sinne von § 7 KJG anbietet, meldet dies innerhalb dreier Monate nach Aufnahme der Tätigkeit dem Amt.
 
-<sup>2</sup> Die Anbieterin oder der Anbieter reicht mit der Meldung die Unterlagen gemäss Art. 20 b Abs. 1 der Verordnung vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (PAVO)[^4] ein. Als Strafregisterauszug gemäss Art. 20 b Abs. 1 Bst. c PAVO sind je ein aktueller Privat- und Sonderprivatauszug einzureichen oder zu überprüfen.
+<sup>2</sup> Die Anbieterin oder der Anbieter reicht mit der Meldung die Unterlagen gemäss Art. 20 b Abs. 1 der Verordnung vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (PAVO)[^5] ein. Als Strafregisterauszug gemäss Art. 20 b Abs. 1 Bst. c PAVO sind je ein aktueller Privat- und Sonderprivatauszug einzureichen oder zu überprüfen.
 
 ###### § 11 Verzeichnisse
 
@@ -354,9 +347,9 @@ Als beitragsberechtigt gelten Leistungserbringende mit
 
 <sup>1</sup> Für die Leistungen gelten folgende Tarife:
 
-- a. [^5] Fr. 160 pro Stunde für sozialpädagogische Familienhilfe und Dienstleistungsangebote in der Familienpflege,
-- b. [^6] Fr. 80 pro Tag und leistungsbeziehende Person für Familienpflege,
-- c. [^5] Fr. 150 pro Tag und leistungsbeziehende Person für Fachfamilienpflege.
+- a. [^6] Fr. 160 pro Stunde für sozialpädagogische Familienhilfe und Dienstleistungsangebote in der Familienpflege,
+- b. [^7] Fr. 80 pro Tag und leistungsbeziehende Person für Familienpflege,
+- c. [^6] Fr. 150 pro Tag und leistungsbeziehende Person für Fachfamilienpflege.
 
 <sup>2</sup> Bei der Heimpflege werden die anrechenbaren Kosten gemäss §§ 39 und 40 abzüglich der anrechenbaren Erlöse gemäss § 42 abgegolten.
 
@@ -376,13 +369,13 @@ Fachfamilienpflege wird gemäss § 33 Abs. 1 lit. c entschädigt, wenn
 
 ###### § 35 Reise- und Dolmetschkosten
 
-<sup>1</sup> Das Amt richtet den Leistungserbringenden mit LV im Bereich der sozialpädagogischen Familienhilfe und der Dienstleistungsangebote in der Familienpflege für die Reisezeit und die Reisekosten bis zum Aufenthaltsort der Leistungsbeziehenden oder bis zum Wohnsitz von möglichen Pflegeeltern folgende Wegpauschalen aus:[^7]
+<sup>1</sup> Das Amt richtet den Leistungserbringenden mit LV im Bereich der sozialpädagogischen Familienhilfe und der Dienstleistungsangebote in der Familienpflege für die Reisezeit und die Reisekosten bis zum Aufenthaltsort der Leistungsbeziehenden oder bis zum Wohnsitz von möglichen Pflegeeltern folgende Wegpauschalen aus:[^8]
 
 - a. Fr. 85 bei einer Reisezeit bis 60 Minuten,
 - b. Fr. 125 bei einer Reisezeit von mehr als 60 bis 120 Minuten,
-- c. [^6] Fr. 170 bei einer Reisezeit von mehr als 120 Minuten.
+- c. [^7] Fr. 170 bei einer Reisezeit von mehr als 120 Minuten.
 
-<sup>2</sup> Das Amt entschädigt die Leistungserbringenden mit LV für den Beizug von Dolmetscherinnen und Dolmetschern, soweit dieser für die Leistungserbringung notwendig ist. Die Entschädigung erfolgt gemäss der Sprachdienstleistungsverordnung vom 19. Dezember 2018 / 7. Januar 2019[^8], wenn die Dolmetscherinnen und Dolmetscher
+<sup>2</sup> Das Amt entschädigt die Leistungserbringenden mit LV für den Beizug von Dolmetscherinnen und Dolmetschern, soweit dieser für die Leistungserbringung notwendig ist. Die Entschädigung erfolgt gemäss der Sprachdienstleistungsverordnung vom 19. Dezember 2018 / 7. Januar 2019[^9], wenn die Dolmetscherinnen und Dolmetscher
 
 - a. ein von der Schweizerischen Interessengemeinschaft für interkulturelles Dolmetschen und Vermitteln (Interpret) verliehenes Zertifikat besitzen,
 - b. einen vom Staatssekretariat für Bildung, Forschung und Innovation verliehenen eidgenössischen Fachausweis für interkulturelle Übersetzerinnen und Übersetzer besitzen oder
@@ -418,7 +411,7 @@ Die Tarife gemäss §§ 33 Abs. 1 lit. a–c und 35 Abs. 1 beruhen auf dem Lande
 <sup>2</sup> Anrechenbar ist der Personalaufwand, soweit
 
 - a. er sich aus der sinngemässen Anwendung des kantonalen Personalrechts ergibt,
-- b. die Entlöhnung des Personals sinngemäss entsprechend den Lohnklassen gemäss der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^9] erfolgt.
+- b. die Entlöhnung des Personals sinngemäss entsprechend den Lohnklassen gemäss der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^10] erfolgt.
 
 <sup>3</sup> Das für die bestellte Leistung benötigte Personal wird in der Leistungsvereinbarung festgelegt. Festgelegt werden die Anzahl Stellen und die Funktionen.
 
@@ -470,9 +463,7 @@ Leistungserbringende mit LV im Bereich sozialpädagogische Familienhilfe und Die
 
 ###### § 45 Ermittlung
 
-Zu den Kosten gemäss
-
-§ 17 KJG gehören
+Zu den Kosten gemäss § 17 KJG gehören
 
 - a. die den Anbietenden von ergänzenden Hilfen zur Erziehung ausgerichteten Leistungsabgeltungen,
 - b. die Kostenanteile sowie der Abschreibungs- und Zinsaufwand der gemäss § 50 genehmigten Bauvorhaben und Anschaffungen.
@@ -497,7 +488,7 @@ Zu den Kosten gemäss
 
 <sup>4</sup> Bei einem gleichzeitigen Leistungsbezug von Familien- oder Heimpflege und Leistungen gemäss § 9 Abs. 2, wird der Verpflegungsbeitrag von der oder dem Anbietenden erhoben, bei dem die oder der Leistungsbeziehende übernachtet.
 
-<sup>5</sup> Bei einem gleichzeitigen Leistungsbezug von Familien- oder Heimpflege und Sonderschulung gemäss § 36 Abs. 1 lit. a des Volksschulgesetzes vom 7. November 2005 (VSG)[^10], erhebt die oder der Anbietende der Familien- oder Heimpflege einen Verpflegungsbeitrag von Fr. 15 pro Aufenthaltstag.
+<sup>5</sup> Bei einem gleichzeitigen Leistungsbezug von Familien- oder Heimpflege und Sonderschulung gemäss § 36 Abs. 1 lit. a des Volksschulgesetzes vom 7. November 2005 (VSG)[^11], erhebt die oder der Anbietende der Familien- oder Heimpflege einen Verpflegungsbeitrag von Fr. 15 pro Aufenthaltstag.
 
 <sup>6</sup> Bei einem gleichzeitigen Leistungsbezug von Heimpflege und Sonderschulung gemäss § 36 Abs. 1 lit. b VSG in einer gemeinsamen Einrichtung erhebt die oder der Anbietende des Heimpflegeangebots den Verpflegungsbeitrag.
 
@@ -556,13 +547,13 @@ Zu den Kosten gemäss
 
 <sup>5</sup> Gesuche um Genehmigung von Anschaffungen sind in der Regel spätestens drei Monate im Voraus zu stellen.
 
-<sup>6</sup> Sie sind dem Amt mit dem amtlichen Formular oder elektronisch über das Webportal einzureichen.
+<sup>6</sup> Sie sind dem Amt in Papierform mit dem amtlichen Formular oder elektronisch über das Webportal einzureichen.[^4]
 
 <sup>7</sup> Betrifft ein Gesuch gleichzeitig ein Angebot in der Heimpflege und eine Sonderschulung nach § 36 Abs. 1 lit. b VSG, entscheidet das Amt, wenn der kostenmässig höhere Anteil in seinen Zuständigkeitsbereich fällt.
 
 ###### § 52 Anrechenbare Kosten
 
-<sup>1</sup> Das Hochbauamt berechnet die anrechenbaren Kosten des Bauvorhabens auf der Grundlage des genehmigten Raumbedarfs gestützt auf den Baukostenplan der Schweizerischen Zentralstelle für Baurationalisierung[^9] gemäss Anhang 2.
+<sup>1</sup> Das Hochbauamt berechnet die anrechenbaren Kosten des Bauvorhabens auf der Grundlage des genehmigten Raumbedarfs gestützt auf den Baukostenplan der Schweizerischen Zentralstelle für Baurationalisierung[^10] gemäss Anhang 2.
 
 <sup>2</sup> Anrechenbar sind die Kosten für einen einfachen, zweckmässigen, dauerhaften und nachhaltigen Ausbau- und Installationsstandard.
 
@@ -588,7 +579,7 @@ Werden Bauten und Anschaffungen nicht ausschliesslich von Leistungsbeziehenden g
 
 ###### § 55 Gesuch
 
-<sup>1</sup> Leistungserbringende mit LV können ein Gesuch um Ausrichtung von Subventionen stellen. Das Gesuch muss dem Amt spätestens sechs Monate vor Projektbeginn mit dem amtlichen Formular oder elektronisch über das Webportal eingereicht werden.
+<sup>1</sup> Leistungserbringende mit LV können ein Gesuch um Ausrichtung von Subventionen stellen. Das Gesuch muss dem Amt spätestens sechs Monate vor Projektbeginn in Papierform mit dem amtlichen Formular oder elektronisch über das Webportal eingereicht werden.[^4]
 
 <sup>2</sup> Dem Gesuch ist eine Projektbeschreibung mit einem Finanzierungskonzept beizulegen.
 
@@ -617,7 +608,7 @@ Werden Bauten und Anschaffungen nicht ausschliesslich von Leistungsbeziehenden g
 
 ###### § 58 Frist
 
-<sup>1</sup> Anträge um Kostenübernahme werden dem Amt spätestens sechs Arbeitstage vor Beginn, Änderung oder Verlängerung des Leistungsbezugs schriftlich mit dem amtlichen Formular oder elektronisch über das Webportal eingereicht.
+<sup>1</sup> Anträge um Kostenübernahme werden dem Amt spätestens sechs Arbeitstage vor Beginn, Änderung oder Verlängerung des Leistungsbezugs in Papierform mit dem amtlichen Formular oder elektronisch über das Webportal eingereicht.[^4]
 
 <sup>2</sup> In Abweichung von der Frist gemäss Abs. 1 kann ein Antrag um Kostenübernahme eingereicht werden
 
@@ -664,9 +655,9 @@ Wird der Leistungsbezug nicht von der KESB oder einem Gericht angeordnet, berüc
 
 <sup>2</sup> Ordnet eine KESB oder ein Gericht den Leistungsbezug an, richtet sich die Dauer der Kostenübernahmegarantie nach der entsprechenden Anordnung.
 
-###### § 63 Kostenübernahme für die Vermittlung von Pflegeplätzen in Pflegefamilien
+###### § 63[^4] Kostenübernahme für die Vermittlung von Pflegeplätzen in Pflegefamilien
 
-Leistungserbringende mit LV im Bereich der Vermittlung von Pflegeplätzen in Pflegefamilien reichen dem Amt den Antrag um Kostenübernahme innerhalb von sechs Arbeitstagen seit Aufnahme ihrer Tätigkeit im Rahmen der Leistungsvereinbarung schriftlich mit dem amtlichen Formular oder elektronisch über das Webportal ein.
+Leistungserbringende mit LV im Bereich der Vermittlung von Pflegeplätzen in Pflegefamilien reichen dem Amt den Antrag um Kostenübernahme innerhalb von sechs Arbeitstagen seit Aufnahme ihrer Tätigkeit im Rahmen der Leistungsvereinbarung in Papierform mit dem amtlichen Formular oder elektronisch über das Webportal ein.
 
 ###### § 64 Finanzierung ohne Kostenübernahmegarantie
 
@@ -685,15 +676,11 @@ Das Amt stellt den Entscheid über die Kostenübernahme zu:
 
 # 4. Abschnitt: Datenschutz
 
-###### § 66 Elektronische Aktenführung
-
-<sup>1</sup> Das Amt führt die Akten im Anwendungsbereich dieser Verordnung in der Regel elektronisch.
-
-<sup>2</sup> Bei einer elektronischen Aktenführung werden die physischen Dokumente eingescannt und anschliessend vernichtet oder denjenigen Personen, welche die Dokumente eingereicht haben, zurückgegeben.
+###### § 66[^12]
 
 ###### § 67 Aktenführung und Schweigepflicht
 
-<sup>1</sup> Die Leistungserbringenden mit LV führen über die Leistungserbringung für jede Leistungsbeziehende und jeden Leistungsbeziehenden eine schriftliche oder elektronische Akte.
+<sup>1</sup> Die Leistungserbringenden mit LV führen über die Leistungserbringung für jede Leistungsbeziehende und jeden Leistungsbeziehenden eine schriftliche Akte.[^4]
 
 <sup>2</sup> Sie wahren Stillschweigen über Feststellungen, die sie in Ausübung ihrer Tätigkeit machen.
 
@@ -873,13 +860,15 @@ Rückstellungen und Reserven gemäss BKP 58
 [^1]: Bezugsquelle: curaviva.ch/Dienstleistungen/Betriebswirtschaftliche-Instrumente/ PkmeC
 [^2]: Bezugsquelle: sodk.ch/de/ivse/sammlung-erlasse-ivse
 [^3]: LS 852.2.
-[^4]: SR 211.222.338.
-[^5]: Fassung gemäss Vfg. des Amtes für Jugend und Berufsberatung vom 22. Oktober 2024 (OS 79, 473; ABl 2024-10-25). In Kraft seit 1. Januar 2025.
-[^6]: Fassung gemäss Vfg. des Amtes für Jugend und Berufsberatung vom 16. Oktober 2023 (OS 78, 509; ABl 2023-10-20). In Kraft seit 1. Januar 2024.
-[^7]: Fassung gemäss Vfg. des Amtes für Jugend und Berufsberatung vom 11. Oktober 2022 (OS 77, 554; ABl 2022-10-14). In Kraft seit 1. Januar 2023.
-[^8]: LS 211.17.
-[^9]: Bezugsquelle: crb.ch
-[^10]: LS 412.100.
-[^11]: OS 76, 625; Begründung siehe ABl 2021-10-29.
-[^12]: Inkrafttreten: 1. Januar 2022.
-[^13]: LS 177.111.
+[^4]: Fassung gemäss RRB vom 26. Juni 2024 (OS 79, 377; ABl 2024-07-12). In Kraft seit 1. Januar 2026.
+[^5]: SR 211.222.338.
+[^6]: Fassung gemäss Vfg. des Amtes für Jugend und Berufsberatung vom 22. Oktober 2024 (OS 79, 473; ABl 2024-10-25). In Kraft seit 1. Januar 2025.
+[^7]: Fassung gemäss Vfg. des Amtes für Jugend und Berufsberatung vom 16. Oktober 2023 (OS 78, 509; ABl 2023-10-20). In Kraft seit 1. Januar 2024.
+[^8]: Fassung gemäss Vfg. des Amtes für Jugend und Berufsberatung vom 11. Oktober 2022 (OS 77, 554; ABl 2022-10-14). In Kraft seit 1. Januar 2023.
+[^9]: LS 211.17.
+[^10]: Bezugsquelle: crb.ch
+[^11]: LS 412.100.
+[^12]: Aufgehoben durch RRB vom 26. Juni 2024 (OS 79, 377; ABl 2024-07-12). In Kraft seit 1. Januar 2026.
+[^13]: OS 76, 625; Begründung siehe ABl 2021-10-29.
+[^14]: Inkrafttreten: 1. Januar 2022.
+[^15]: LS 177.111.
