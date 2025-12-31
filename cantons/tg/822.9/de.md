@@ -1,89 +1,70 @@
 ---
 jurisdiction: "TG"
 number: "822.9"
-title: "Gesetz über die öffentlichen Ruhetage"
+title: "Ruhetagsgesetz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/822.9/versions/2270/show_as_json"
+version: "2026-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/822.9/versions/2949/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17816"
 format: "lexwork"
 ---
 
 822.9
 
-Gesetz über die öffentlichen Ruhetage
+Ruhetagsgesetz
 
-(Ruhetagsgesetz, RTG)
+(RTG)
 
-vom 11.05.1989 (Stand 01.01.2003)
+vom 05.02.2025 (Stand 01.01.2026)
 
 ###### § 1 Öffentliche Ruhetage
 
 <sup>1</sup> Öffentliche Ruhetage sind:
 
-- 1. die Sonntage;
-- 2. Neujahr, 2. Januar, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Weihnachtstag und 26. Dezember;
-- 3. 1. Mai und 1. August.
+- 1. die Sonntage
+- 2. Neujahr, 2. Januar, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Weihnachtstag und 26. Dezember
+- 3. 1. Mai und 1. August
 
-###### § 2 \* Feiertage nach Bundesrecht
+###### § 2 Hohe Feiertage
 
-<sup>1</sup> Die Ruhetage gemäss § 1 Ziff. 2 sind Feiertage im Sinn von Art. 18 Abs. 2 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel vom 13. März 1964 (Arbeitsgesetz)[^1] sowie Art. 19 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz) vom 25. Juni 1982[^2].
+<sup>1</sup> Die öffentlichen Ruhetage Karfreitag, Ostersonntag, Pfingstsonntag, Eidgenössischer Dank-, Buss- und Bettag und Weihnachtstag gelten als hohe Feiertage.
 
-###### § 3 Arbeitsgesetzgebung als kantonales Recht
+###### § 3 Öffentliche Verwaltungen, Schulen
 
-<sup>1</sup> Zur Gewährleistung der öffentlichen Ruhe an den Ruhetagen gemäss § 1 Ziff. 3 werden die Bestimmungen der Arbeitsgesetzgebung betreffend das Verbot der Sonntagsarbeit als kantonales Recht angewendet.
+<sup>1</sup> Öffentliche Verwaltungen und Schulen bleiben an öffentlichen Ruhetagen geschlossen.
 
-<sup>2</sup> Ausgenommen sind die Bestimmungen über Ersatzruhe, Lohnzuschläge und Arbeitsschluss am Vorabend.
+###### § 4 Einschränkungen an öffentlichen Ruhetagen
 
-<sup>3</sup> Einer Bewilligung zur Beschäftigung von Arbeitnehmern bedarf es nur, sofern nicht eine Bewilligung zur Sonntagsarbeit im Sinne des Arbeitsgesetzes vorliegt. Die Bewilligung wird vom kantonalen Industrie- und Gewerbeinspektorat erteilt.
+<sup>1</sup> An öffentlichen Ruhetagen sind Arbeiten, Tätigkeiten oder Veranstaltungen verboten, welche die angemessene Ruhe des jeweiligen Ruhetags ernstlich stören.
 
-###### § 4 Öffentliche Verwaltungen, Schulen
+<sup>2</sup> Für die Öffnungszeiten der Verkaufsgeschäfte des Detailhandels ist das Gesetz über die Ladenöffnungszeiten (LöG)[^1] massgebend.
 
-<sup>1</sup> Öffentliche Verwaltungen und Schulen bleiben an Ruhetagen geschlossen.
+<sup>3</sup> Vorbehalten bleiben abweichende spezialgesetzliche Regelungen.
 
-###### § 5 Unzulässige Tätigkeiten
+###### § 5 Veranstaltungen an hohen Feiertagen
 
-<sup>1</sup> Arbeiten, Betätigungen oder Veranstaltungen, die durch Lärm oder auf andere Weise die dem jeweiligen Ruhetag angemessene Ruhe ernstlich stören, sind mit Ausnahme der bewilligten Sonntagsverkäufe verboten. \*
+<sup>1</sup> An hohen Feiertagen sind Veranstaltungen nicht-religiöser Art verboten. Ausgenommen sind Veranstaltungen in geschlossenen Innenräumen, an denen nicht mehr als 500 Personen gleichzeitig teilnehmen.
 
-<sup>2</sup> Am Karfreitag, Ostersonntag, Pfingstsonntag, am Eidgenössischen Dank-, Buss- und Bettag sowie am Weihnachtstag sind insbesondere verboten: \*
+<sup>2</sup> Die Politische Gemeinde kann eine Veranstaltung, die gemäss Abs. 1 verboten ist, bewilligen, wenn die Veranstaltung dem Sinn des hohen Feiertags nicht widerspricht.
 
-- 1. Öffentliche Filmvorführungen, Schaustellungen und Theateraufführungen;
-- 2. öffentliche Versammlungen, Umzüge und Konzerte nicht-religiöser Art;
-- 3. Schiessübungen und Sportveranstaltungen jeder Art.
+<sup>3</sup> Sie kann jede Veranstaltung verbieten, wenn die begründete Befürchtung besteht, dass die Veranstaltung den hohen Feiertag stört.
 
-###### § 6 Ausnahmen
+<sup>4</sup> Abs. 1 bis Abs. 3 gelten auch für Veranstaltungen, die in Betrieben mit gesetzlich geregelten Öffnungszeiten stattfinden.
 
-<sup>1</sup> Alle lebensnotwendigen Verrichtungen sowie solche, deren Unterlassung unvermeidlich zu unzumutbaren Schäden führen würde, sind gestattet, auch wenn sie die angemessene Ruhe stören.
+###### § 6 Strafbestimmung
 
-<sup>2</sup> Veranstaltungen, die dem Charakter der Ruhetage gemäss § 5 Abs. 2 Rechnung tragen, können durch die Gemeinde bewilligt werden. Für den Verkauf von Waren ist das Gesetz über die Ladenöffnungszeiten[^3] massgebend. \*
+<sup>1</sup> Mit einer Busse bis Fr. 10'000 wird bestraft, wer vorsätzlich an einem hohen Feiertag
 
-###### § 7 Verwarnung, Strafen
+- 1. eine Veranstaltung nicht-religiöser Art ausserhalb geschlossener Innenräume und ohne Bewilligung der Politischen Gemeinde durchführt,
+- 2. ohne Bewilligung der Politischen Gemeinde eine Veranstaltung nicht-religiöser Art in geschlossenen Innenräumen durchführt, an der mehr als 500 Personen gleichzeitig teilnehmen, oder
+- 3. eine Veranstaltung durchführt, die die Politische Gemeinde verboten hat.
 
-<sup>1</sup> Wer Vorschriften dieses Gesetzes verletzt, wird verwarnt oder mit Haft oder Busse bestraft.
-
-###### § 8 ...[^4]
-
-###### § 9 ...[^5]
-
-###### § 10 Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft[^6].
-
-ABl. 21/1989 ABl. 44/1989
+7/2025
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
-| Erlass | 11.05.1989 | 01.01.1990 | Erstfassung | ABl. 21/1989 ABl. 44/1989 |
-| § 2 | 30.09.1996 | 01.01.1997 | geändert | 40/1996 10/1997 |
-| § 5 Abs. 1 | 27.02.2002 | 01.01.2003 | geändert | 10/2002 45/2002 |
-| § 5 Abs. 2 | 18.03.1998 | 01.01.1999 | geändert | 10/2002 45/2002 |
-| § 6 Abs. 2 | 27.02.2002 | 01.01.2003 | geändert | 10/2002 45/2002 |
+| Erlass | 05.02.2025 | 01.01.2026 | Erstfassung | 7/2025 |
 
-[^1]: SR 822.11
-[^2]: Jetzt Art. 113 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG; SR 837.0)
-[^3]: RB 554.11
-[^4]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1989, Seiten 828 und 829.
-[^5]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1989, Seiten 828 und 829.
-[^6]: In Kraft gesetzt auf den 1. Januar 1990.
+[^1]: RB 554.11
