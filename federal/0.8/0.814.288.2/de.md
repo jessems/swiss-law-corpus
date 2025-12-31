@@ -4,8 +4,8 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protokoll von 1978 zu den Internationalen Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe, vom 17. Februar 1978 (mit Anlagen)"
 lang: "de"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20250801/de/xml/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20250801-de-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20260101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll von 1978 <br>zu dem Internationalen Übereinkommen von 1973 <br>zur Ve
 
 Abgeschlossen in London am 17. Februar 1978 <br>Von der Bundesversammlung genehmigt am 9. März 1987[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987 <br>In Kraft getreten für die Schweiz am 15. März 1988
 
-(Stand am 1. August 2025)
+(Stand am 1. Januar 2026)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -50,7 +50,7 @@ Die Vertragsparteien dieses Protokolls verpflichten sich, folgenden Bestimmungen
 
 ###### Art. II Durchführung der Anlage II des Übereinkommens
 
-<sup>1.</sup> Ungeachtet des Artikels 14 Absatz 1 des Übereinkommens kommen die Vertragsparteien dieses Protokolls überein, dass sie drei Jahre lang vom Inkrafttreten des Protokolls an oder während eines von einer Zweidrittelmehrheit der Vertragsparteien des Protokolls im Ausschuss für den Schutz der Meeresumwelt (im folgenden als «Ausschuss» bezeichnet) der Zwischenstaatlichen Beratenden SeeschiffahrtsOrganisation[^3] (im folgenden als «Organisation» bezeichnet) beschlossenen längeren Zeitabschnitts nicht durch Anlage II des Übereinkommens gebunden sind.
+<sup>1.</sup> Ungeachtet des Artikels 14 Absatz 1 des Übereinkommens kommen die Vertragsparteien dieses Protokolls überein, dass sie drei Jahre lang vom Inkrafttreten des Protokolls an oder während eines von einer Zweidrittelmehrheit der Vertragsparteien des Protokolls im Ausschuss für den Schutz der Meeresumwelt (im folgenden als «Ausschuss» bezeichnet) der Zwischenstaatlichen Beratenden Seeschiffahrts-Organisation[^3] (im folgenden als «Organisation» bezeichnet) beschlossenen längeren Zeitabschnitts nicht durch Anlage II des Übereinkommens gebunden sind.
 
 <sup>2.</sup> Während des in Absatz 1 festgesetzten Zeitabschnitts gehen die Vertragsparteien dieses Protokolls keine Verpflichtung ein und haben sie keinen Anspruch auf Vorrechte aus dem Übereinkommen in Bezug auf mit Anlage II des Übereinkommens zusammenhängende Angelegenheiten; Bezugnahmen auf die Vertragsparteien in dem Übereinkommen schliessen nicht die Vertragsparteien des Protokolls ein, soweit Angelegenheiten im Zusammenhang mit jener Anlage betroffen sind.
 
@@ -388,51 +388,9 @@ Geschehen zu London am 2. November 1973.
 
 # Protokoll I<sup>[^12]</sup>
 
-**Bestimmungen über Meldungen von Ereignissen in Verbindung****<br>mit Schadstoffen**
+**Bestimmungen über Meldungen von Ereignissen in Verbindung****<br>mit Schadstoffen**[^13]
 
 (nach Art. 8 des Übereinkommens)
-
-###### Art. I Meldepflicht
-
-1) Der Kapitän eines Schiffes, das in ein in Artikel II bezeichnetes Ereignis verwickelt ist, oder die sonstige für das Schiff verantwortliche Person hat die Einzelheiten eines solchen Ereignisses unverzüglich und so ausführlich wie möglich nach Massgabe dieses Protokolls zu melden.
-
-2) Falls das in Absatz 1 bezeichnete Schiff aufgegeben wird oder falls eine Meldung von einem solchen Schiff unvollständig oder nicht erhältlich ist, hat der Eigentümer, Charterer, Reeder oder Ausrüster des Schiffes oder ihr Beauftragter soweit wie möglich die dem Kapitän nach diesem Protokoll obliegenden Pflichten zu übernehmen.
-
-###### Art. II Zu meldende Fälle
-
-1) Eine Meldung ist zu machen, wenn ein Ereignis folgendes betrifft:
-
-- a) ein Einleiten oder wahrscheinliches Einleiten von Öl oder als Massengut beförderten schädlichen flüssigen Stoffen infolge einer Beschädigung des Schiffes oder seiner Ausrüstung oder aus Gründen der Schiffssicherheit oder zum Schutz von Menschenleben auf See;
-- b) ein Einleiten oder wahrscheinliches Einleiten von Schadstoffen in verpackter Form, einschliesslich solcher in Containern, ortsbeweglichen Tanks, Strassen‑ und Schienenfahrzeugen und Trägerschiffsleichtern, oder
-- c) ein Einleiten von Öl oder schädlichen flüssigen Stoffen während des Betriebs des Schiffes über die aufgrund dieses Übereinkommens gestattete Menge oder jeweilige Einleitrate hinaus.
-
-2) Im Sinne dieses Protokolls
-
-- a) bezeichnet der in Absatz 1 Buchstabe a verwendete Ausdruck «Öl» im <br> Sinne der Regel 1 Nummer 1 der Anlage I des Übereinkommens;
-- b) bezeichnet der in Absatz 1 Buchstabe a verwendete Ausdruck «schädliche flüssige Stoffe» schädliche flüssige Stoffe im Sinne der Regel 1 Nummer 6 der Anlage II des Übereinkommens;
-- c) bezeichnet der in Absatz 1 Buchstabe b verwendete Ausdruck «Schadstoffe» in verpackter Form Stoffe, die im Internationalen Code für die Beförderung gefährlicher Güter mit Seeschiffen (IMDG‑Code) als Meeresschadstoffe bezeichnet sind.
-
-###### Art. III Inhalt der Meldung
-
-Die Meldungen müssen in jedem Fall umfassen:
-
-- a) die genaue Bezeichnung der beteiligten Schiffe;
-- b) Zeitpunkt, Art und Ort des Ereignisses;
-- c) Menge und Art der betreffenden Schadstoffe;
-- d) Hilfs‑ und Bergungsmassnahmen.
-
-###### Art. IV Zusätzliche Meldung
-
-Jeder, der nach diesem Protokoll verpflichtet ist, eine Meldung zu machen, hat nach Möglichkeit:
-
-- a) die ursprüngliche Meldung nach Bedarf zu ergänzen und Informationen über weitere Entwicklungen zur Verfügung zu stellen und
-- b) den Ersuchen betroffener Staaten um zusätzliche Informationen so vollständig wie möglich zu entsprechen.
-
-###### Art. V Meldeverfahren
-
-1) Die Meldungen haben durch die schnellste zur Verfügung stehende Fernmeldeverbindung mit grösstem Vorrang an den nächstgelegenen Küstenstaat zu erfolgen.
-
-2) Zur Durchführung dieses Protokolls werden die Vertragsparteien dieses Übereinkommens Vorschriften oder Anweisungen über die zu befolgenden Verfahren bei der Meldung von Ereignissen in Verbindung mit Schadstoffen aufstellen oder aufstellen lassen, die sich auf von der Organisation ausgearbeitete Richtlinien stützen.
 
 # Protokoll II
 
@@ -680,10 +638,10 @@ Geltungsbereich am 20. November 2024
 | Kaimaninseln | 9. Mai | 1988 | 23. Juni | 1988 |
 | Vietnam | 29. Mai | 1991 B | 29. August | 1991 |
 | Zypern | 22. Juni | 1989 B | 22. September | 1989 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Diese Informationen sowie jene über die Annahme der fakultativen Anlagen I–VI durch die Vertragsstaaten können in englischer Sprache auf der Internetseite der Internationalen Seeschifffahrtsorganisation (IMO): www.imo.org/fr > Qui nous sommes > Conventions > État des conventions > Status Book eingesehen oder bei der Direktion für Völkerrecht, <br>Sektion Staatsverträge, 3003 Bern, bezogen werden.[tab] |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Diese Informationen sowie jene über die Annahme der fakultativen Anlagen I–VI durch die Vertragsstaaten können in englischer Sprache auf der Internetseite der Internationalen Seeschifffahrtsorganisation (IMO): www.imo.org/fr > Qui nous sommes > Conventions > État des conventions > Status Book eingesehen oder bei der Direktion für Völkerrecht, <br>Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: Art. 3 Bst. a des BB vom 17. Feb. 1978 (AS 1988 1240)
-[^2]: Diese Anlage und ihre Änderungen sind in der AS nicht veröffentlicht (AS 1989 636; 1993 2522; 2024 618; 2025 286). Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrts-Organisation (IMO): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx eingesehen werden. Dort werden sie in den Resolutionen des zuständigen IMO-Komitees jeweils nachgeführt. Der französische Text sowie eine konsolidierte englische Version können beim Schweizerischen Seeschifffahrtsamt, Elisabethenstrasse 33, 4010 Basel, eingesehen werden
+[^2]: Diese Anlage und ihre Änderungen sind in der AS nicht veröffentlicht (AS 1989 636; 1993 2522; 2024 618; 2025 286). Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrts-Organisation (IMO): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx eingesehen werden. Dort werden sie in den Resolutionen des zuständigen IMO-Komitees jeweils nachgeführt. Der französische Text sowie eine konsolidierte englische Version können beim Schweizerischen Seeschifffahrtsamt, Elisabethenstrasse 33, 4010 Basel, eingesehen werden.
 [^3]: Die Organisation führt ab 22. Mai 1982 den Namen «Internationale Seeschiffahrts-Organisation».
 [^4]: SR 0.120
 [^5]: SR 0.814.288.1
@@ -693,4 +651,5 @@ Geltungsbereich am 20. November 2024
 [^9]: Siehe jedoch Art. III des Prot. von 1978, hiervor.
 [^10]: Siehe jedoch Art. II des Prot. von 1978, hiervor.
 [^11]: SR 0.120
-[^12]: Fassung gemäss der Resolution des Ausschusses für den Schutz der Meereswelt der Internationalen Seeschiffahrts‑Organisation vom 5. Dez. 1985 (AS 1989 492).
+[^12]: Fassung gemäss der am 5. Dez. 1985 angenommenen Resolution (AS 1989 492). Bereinigt gemäss der am 22. März 2024 angenommenen Resolution, in Kraft seit 1. Jan. 2026 (AS 2025 847).
+[^13]: Der Text dieses Protokolls ist in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrts-Organisation (IMO): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx oder beim Schweizerischen Seeschifffahrtsamt, Elisabethenstrasse 33, 4010 Basel, eingesehen werden.
