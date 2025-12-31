@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184"
 title: "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG)"
 short: "DBG"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20250101-de-xml-16.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20260101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die direkte Bundessteuer
 
 (DBG)
 
-vom 14. Dezember 1990 (Stand am 1. Januar 2025)
+vom 14. Dezember 1990 (Stand am 1. Januar 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -185,7 +185,7 @@ Natürliche Personen haben das Recht, anstelle der Einkommenssteuer eine Steuer 
 
 Die Steuer wird nach den jährlichen, in der Bemessungsperiode im In- und Ausland entstandenen Lebenshaltungskosten der steuerpflichtigen Person und der von ihr unterhaltenen Personen, mindestens aber nach dem höchsten der folgenden Beträge bemessen:[^18]
 
-- a.[^19] 434 700 Franken;
+- a.[^19] 435 000 Franken;
 - b. für Steuerpflichtige mit eigenem Haushalt: dem Siebenfachen des jährlichen Mietzinses oder des Mietwerts nach Artikel 21 Absatz 1 Buchstabe b;
 - c. für die übrigen Steuerpflichtigen: dem Dreifachen des jährlichen Pensionspreises für Unterkunft und Verpflegung am Ort des Aufenthalts nach Artikel 3;
 - d.
@@ -421,11 +421,11 @@ Steuerfrei sind:
 - d. die Unterstützungen aus öffentlichen oder privaten Mitteln;
 - e. die Leistungen in Erfüllung familienrechtlicher Verpflichtungen, ausgenommen die Unterhaltsbeiträge nach Artikel 23 Buchstabe f;
 - f.[^59] der Sold für Militär- und Schutzdienst sowie das Taschengeld für Zivildienst;
-- f<sup>bis</sup>.[^60] der Sold der Milizfeuerwehrleute bis zum Betrag von jährlich 5300 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt;
+- f<sup>bis</sup>.[^60] der Sold der Milizfeuerwehrleute bis zum Betrag von jährlich 5400 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt;
 - g. die Zahlung von Genugtuungssummen;
 - h. die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung;
 - i.[^61] die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Geldspielgesetz vom 29. September 2017[^62] (BGS) zugelassen sind, sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit stammen;
-- i<sup>bis</sup>.[^63] die einzelnen Gewinne bis zum Betrag von 1 070 400 Franken aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind;
+- i<sup>bis</sup>.[^63] die einzelnen Gewinne bis zum Betrag von 1 071 000 Franken aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind;
 - i<sup>ter</sup>.[^64] die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind;
 - j.[^65] die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Artikel 1 Absatz 2 Buchstaben d und e BGS diesem nicht unterstehen, sofern die Grenze von 1100 Franken nicht überschritten wird;
 - k.[^66] Einkünfte aufgrund des Bundesgesetzes vom 19. Juni 2020[^67] über Überbrückungsleistungen für ältere Arbeitslose.
@@ -628,18 +628,18 @@ Vom Einkommen werden abgezogen:
 |  | und für je weitere 100 Franken Einkommen | 2.64 |  | mehr; |
 | für | 58 000 Franken Einkommen | 612.00 |  |  |
 |  | und für je weitere 100 Franken Einkommen | 2.97 |  | mehr; |
-| für | 76 100 Franken Einkommen | 1 149.55 |  |  |
+| für | 76 200 Franken Einkommen | 1 152.50 |  |  |
 |  | und für je weitere 100 Franken Einkommen | 5.94 |  | mehr; |
-| für | 82 000 Franken Einkommen | 1 500.00 |  |  |
+| für | 82 100 Franken Einkommen | 1 502.95 |  |  |
 |  | und für je weitere 100 Franken Einkommen | 6.60 |  | mehr; |
-| für | 108 800 Franken Einkommen | 3 268.80 |  |  |
+| für | 108 900 Franken Einkommen | 3 271.75 |  |  |
 |  | und für je weitere 100 Franken Einkommen | 8.80 |  | mehr; |
-| für | 141 500 Franken Einkommen | 6 146.40 |  |  |
+| für | 141 500 Franken Einkommen | 6 140.55 |  |  |
 |  | und für je weitere 100 Franken Einkommen | 11.00 |  | mehr; |
-| für | 184 900 Franken Einkommen | 10 920.40 |  |  |
+| für | 185 100 Franken Einkommen | 10 936.55 |  |  |
 |  | und für je weitere 100 Franken Einkommen | 13.20 |  | mehr; |
-| für | 793 300 Franken Einkommen | 91 229.20 |  |  |
-| für | 793 400 Franken Einkommen | 91 241.00 |  |  |
+| für | 793 900 Franken Einkommen | 91 298.15 |  |  |
+| für | 794 000 Franken Einkommen | 91 310.00 |  |  |
 |  | und für je weitere 100 Franken Einkommen | 11.50 |  | mehr.[^112] |
 
 <sup>2</sup> Für Ehepaare, die in rechtlich und tatsächlich ungetrennter Ehe leben, beträgt die jährliche Steuer:
@@ -656,24 +656,24 @@ Vom Einkommen werden abgezogen:
 |  | und für je weitere 100 Franken Einkommen | 4.00 |  | mehr; |
 | für | 94 900 Franken Einkommen | 1 561.00 |  |  |
 |  | und für je weitere 100 Franken Einkommen | 5.00 |  | mehr; |
-| für | 108 600 Franken Einkommen | 2 246.00 |  |  |
+| für | 108 700 Franken Einkommen | 2 251.00 |  |  |
 |  | und für je weitere 100 Franken Einkommen | 6.00 |  | mehr; |
-| für | 120 500 Franken Einkommen | 2 960.00 |  |  |
+| für | 120 600 Franken Einkommen | 2 965.00 |  |  |
 |  | und für je weitere 100 Franken Einkommen | 7.00 |  | mehr; |
-| für | 130 500 Franken Einkommen | 3 660.00 |  |  |
+| für | 130 500 Franken Einkommen | 3 658.00 |  |  |
 |  | und für je weitere 100 Franken Einkommen | 8.00 |  | mehr; |
-| für | 138 300 Franken Einkommen | 4 284.00 |  |  |
+| für | 138 400 Franken Einkommen | 4 290.00 |  |  |
 |  | und für je weitere 100 Franken Einkommen | 9.00 |  | mehr; |
-| für | 144 200 Franken Einkommen | 4 815.00 |  |  |
+| für | 144 300 Franken Einkommen | 4 821.00 |  |  |
 |  | und für je weitere 100 Franken Einkommen | 10.00 |  | mehr; |
-| für | 148 200 Franken Einkommen | 5 215.00 |  |  |
+| für | 148 300 Franken Einkommen | 5 221.00 |  |  |
 |  | und für je weitere 100 Franken Einkommen | 11.00 |  | mehr; |
-| für | 150 300 Franken Einkommen | 5 446.00 |  |  |
+| für | 150 400 Franken Einkommen | 5 452.00 |  |  |
 |  | und für je weitere 100 Franken Einkommen | 12.00 |  | mehr; |
-| für | 152 300 Franken Einkommen | 5 686.00 |  |  |
+| für | 152 400 Franken Einkommen | 5 692.00 |  |  |
 |  | und für je weitere 100 Franken Einkommen | 13.00 |  | mehr; |
-| für | 940 800 Franken Einkommen | 108 191.00 |  |  |
-| für | 940 900 Franken Einkommen | 108 203.50 |  |  |
+| für | 941 300 Franken Einkommen | 108 249.00 |  |  |
+| für | 941 400 Franken Einkommen | 108 261.00 |  |  |
 |  | und für je weitere 100 Franken Einkommen | 11.50 |  | mehr.[^113] |
 
 <sup>2bis</sup> Für die in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehepaare und die verwitweten, gerichtlich oder tatsächlich getrennt lebenden, geschiedenen und ledigen steuerpflichtigen Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten, gilt Absatz 2 sinngemäss. Der so ermittelte Steuerbetrag ermässigt sich um 263 Franken für jedes Kind oder jede unterstützungsbedürftige Person.[^114]
@@ -2591,7 +2591,7 @@ Datum des Inkrafttretens: 1. Januar 1995[^337]
 [^16]: Eingefügt durch Anhang Ziff. 24 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^17]: Fassung gemäss Ziff. I 1 des BG vom 28. Sept. 2012, in Kraft seit 1. Jan. 2016 (AS 2013 779; BBl 2011 6021). Siehe auch die UeB dieser Änd. in Art. 205d am Schluss des Textes.
 [^18]: Fassung gemäss Ziff. II des BG vom 22. März 2013 über die formelle Bereinigung der zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit 1. Jan. 2016 (AS 2013 2397; BBl 2011 3593).
-[^19]: Fassung gemäss Art. 5 der V des EFD vom 22. Aug. 2024 über die kalte Progression, in Kraft seit 1. Jan. 2025 (AS 2024 479).
+[^19]: Fassung gemäss Art. 3 der V des EFD vom 10. Sept. 2025 über die kalte Progression, in Kraft seit 1. Jan. 2026 (AS 2025 579).
 [^20]: Fassung gemäss Ziff. II des BG vom 22. März 2013 über die formelle Bereinigung der zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit 1. Jan. 2016 (AS 2013 2397; BBl 2011 3593).
 [^21]: Ausdruck gemäss Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit 1. Jan. 2016 (AS 2015 9; BBl 2013 8435). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^22]: Fassung gemäss Ziff. II des BG vom 22. März 2013 über die formelle Bereinigung der zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit 1. Jan. 2016 (AS 2013 2397; BBl 2011 3593).
@@ -2632,10 +2632,10 @@ Datum des Inkrafttretens: 1. Januar 1995[^337]
 [^57]: Fassung gemäss Ziff. I 1 des BG vom 17. Juni 2022 über die Besteuerung von Leibrenten und ähnlichen Vorsorgeformen, in Kraft seit 1. Jan. 2025 (AS 2023 38; BBl 2021 3028).
 [^58]: Aufgehoben durch Anhang Ziff. II 5 des Geldspielgesetzes vom 29. Sept. 2017, mit Wirkung seit 1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
 [^59]: Fassung gemäss Anhang Ziff. 7 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
-[^60]: Eingefügt durch Ziff. I 1 des BG über die Steuerbefreiung des Feuerwehrsoldes vom 17. Juni 2011 (AS 2012 489; BBl 2010 2855). Fassung gemäss Art. 6 Abs. 1 der V des EFD vom 1. Sept. 2023 über die kalte Progression, in Kraft seit 1. Jan. 2024 (AS 2023 493).
+[^60]: Eingefügt durch Ziff. I 1 des BG über die Steuerbefreiung des Feuerwehrsoldes vom 17. Juni 2011 (AS 2012 489; BBl 2010 2855). Fassung gemäss Art. 4 der V des EFD vom 10. Sept. 2025 über die kalte Progression, in Kraft seit 1. Jan. 2026 (AS 2025 579).
 [^61]: Eingefügt durch Anhang Ziff. 2 des Spielbankengesetzes vom 18. Dez. 1998 (AS 2000 677; BBl 1997 III 145). Fassung gemäss Anhang Ziff. II 5 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
 [^62]: SR 935.51
-[^63]: Eingefügt durch Anhang Ziff. II 5 des Geldspielgesetzes vom 29. Sept. 2017 (AS 2018 5103; BBl 2015 8387). Fassung gemäss Art. 6 der V des EFD vom 22. Aug. 2024 über die kalte Progression, in Kraft seit 1. Jan. 2025 (AS 2024 479).
+[^63]: Eingefügt durch Anhang Ziff. II 5 des Geldspielgesetzes vom 29. Sept. 2017 (AS 2018 5103; BBl 2015 8387). Fassung gemäss Art. 4 der V des EFD vom 10. Sept. 2025 über die kalte Progression, in Kraft seit 1. Jan. 2026 (AS 2025 579).
 [^64]: Eingefügt durch Anhang Ziff. II 5 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
 [^65]: Eingefügt durch Ziff. I 1 des BG vom 15. Juni 2012 über Vereinfachungen bei der Besteuerung von Lotteriegewinnen (AS 2012 5977; BBl 2011 6517 6543). Fassung gemäss Art. 6 Abs. 3 der V des EFD vom 1. Sept. 2023 über die kalte Progression, in Kraft seit 1. Jan. 2024 (AS 2023 493). Die Berichtigung der RedK der BVers vom 14. Mai 2024, publiziert am 16. Mai 2024 betrifft nur den französischen Text (AS 2024 215).
 [^66]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020 über Überbrückungsleistungen für ältere Arbeitslose, in Kraft seit 1. Juli 2021 (AS 2021 373; BBl 2019 8251).
@@ -2684,8 +2684,8 @@ Datum des Inkrafttretens: 1. Januar 1995[^337]
 [^109]: Fassung gemäss Art. 4 der V des EFD vom 1. Sept. 2023 über die kalte Progression, in Kraft seit 1. Jan. 2024 (AS 2023 493).
 [^110]: Fassung gemäss Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit 1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
 [^111]: Fassung gemäss Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit 1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
-[^112]: Fassung gemäss Art. 2 Abs. 1 der V des EFD vom 22. Aug. 2024 über die kalte Progression, in Kraft seit 1. Jan. 2025 (AS 2024 479).
-[^113]: Fassung gemäss Art. 2 Abs. 2 der V des EFD vom 22. Aug. 2024 über die kalte Progression, in Kraft seit 1. Jan. 2025 (AS 2024 479).
+[^112]: Fassung gemäss Art. 2 Abs. 1 der V des EFD vom 10. Sept. 2025 über die kalte Progression, in Kraft seit 1. Jan. 2026 (AS 2025 579, 621).
+[^113]: Fassung gemäss Art. 2 Abs. 2 der V des EFD vom 10. Sept. 2025 über die kalte Progression, in Kraft seit 1. Jan. 2026 (AS 2025 579).
 [^114]: Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2009 über die steuerliche Entlastung von Familien mit Kindern (AS 2010 455; BBl 2009 4729). Fassung gemäss Art. 2 Abs. 3 der V des EFD vom 22. Aug. 2024 über die kalte Progression, in Kraft seit 1. Jan. 2025 (AS 2024 479).
 [^115]: Eingefügt durch Anhang Ziff. 4 des BG vom 17. Juni 2005 gegen die Schwarzarbeit, in Kraft seit 1. Jan. 2008 (AS 2007 359; BBl 2002 3605).
 [^116]: SR 822.41

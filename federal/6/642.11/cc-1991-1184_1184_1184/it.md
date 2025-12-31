@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184"
 title: "Legge federale del 14 dicembre 1990 sull'imposta federale diretta (LIFD)"
 short: "LIFD"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20250101-it-xml-16.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20260101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’imposta federale diretta
 
 (LIFD)
 
-del 14 dicembre 1990 (Stato 1° gennaio 2025)
+del 14 dicembre 1990 (Stato 1° gennaio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -185,7 +185,7 @@ Le persone fisiche hanno il diritto di pagare, invece dell’imposta sul reddito
 
 L’imposta è calcolata sulla base delle spese annuali corrispondenti al tenore di vita del contribuente e delle persone al cui sostentamento egli provvede, sostenute durante il periodo di calcolo in Svizzera e all’estero, ma almeno in base al più elevato degli importi seguenti:[^17]
 
-- a.[^18] 434 700 franchi;
+- a.[^18] 435 000 franchi;
 - b. per i contribuenti che hanno un’economia domestica propria: un importo corrispondente al settuplo della pigione annua o del valore locativo di cui all’articolo 21 capoverso 1 lettera b;
 - c. per gli altri contribuenti: un importo corrispondente al triplo del prezzo di pensione annua per il vitto e l’alloggio al luogo di dimora ai sensi dell’articolo 3;
 - d.
@@ -421,11 +421,11 @@ Non sottostanno all’imposta sul reddito:[^60]
 - d. i sussidi d’assistenza provenienti da fondi pubblici o privati;
 - e. le prestazioni versate in adempimento di un obbligo fondato sul diritto di famiglia, eccettuati gli alimenti di cui all’articolo 23 lettera f;
 - f.[^61] il soldo del servizio militare e civile, nonché l’importo giornaliero per le piccole spese versato nel servizio civile;
-- f<sup>bis</sup>.[^62] il soldo dei pompieri di milizia sino a concorrenza di un importo di 5300 franchi all’anno per prestazioni in relazione all’adempimento dei compiti fondamentali dei pompieri (esercitazioni, servizi di picchetto, corsi, ispezioni e interventi effettivi per salvataggi, lotta contro gli incendi, lotta contro i sinistri in generale e contro i sinistri causati da elementi naturali e simili); sono eccettuati gli importi forfettari per i quadri, le indennità di funzione, le indennità per i lavori amministrativi e le indennità per prestazioni volontarie fornite dai pompieri;
+- f<sup>bis</sup>.[^62] il soldo dei pompieri di milizia sino a concorrenza di un importo di 5400 franchi all’anno per prestazioni in relazione all’adempimento dei compiti fondamentali dei pompieri (esercitazioni, servizi di picchetto, corsi, ispezioni e interventi effettivi per salvataggi, lotta contro gli incendi, lotta contro i sinistri in generale e contro i sinistri causati da elementi naturali e simili); sono eccettuati gli importi forfettari per i quadri, le indennità di funzione, le indennità per i lavori amministrativi e le indennità per prestazioni volontarie fornite dai pompieri;
 - g. i versamenti a titolo di riparazione morale;
 - h. i proventi ricevuti in virtù della legislazione federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità;
 - i.[^63] le vincite ai giochi da casinò ammessi secondo la legge federale del 29 settembre 2017[^64] sui giochi in denaro (LGD) realizzate nelle case da gioco, purché tali vincite non provengano da un’attività lucrativa indipendente;
-- i<sup>bis</sup>.[^65] le singole vincite fino a 1 070 400 franchi ai giochi di grande estensione ammessi secondo la LGD e ai giochi da casinò in linea ammessi secondo la LGD;
+- i<sup>bis</sup>.[^65] le singole vincite fino a 1 071 000 franchi ai giochi di grande estensione ammessi secondo la LGD e ai giochi da casinò in linea ammessi secondo la LGD;
 - i<sup>ter</sup>.[^66] le vincite ai giochi di piccola estensione ammessi secondo la LGD;
 - j.[^67] le singole vincite ai giochi di destrezza e alle lotterie destinati a promuovere le vendite che secondo l’articolo 1 capoverso 2 lettere d ed e LGD non sottostanno a quest’ultima, purché non superino il limite di 1100 franchi;
 - k.[^68] i proventi ricevuti in virtù della legge federale del 19 giugno 2020[^69] sulle prestazioni transitorie per i disoccupati anziani.
@@ -628,19 +628,19 @@ Sono dedotti dal reddito netto:
 |  | e per 100 franchi di reddito in più | 2.64 |  | in più; |
 | per | 58 000 franchi di reddito | 612.00 |  |  |
 |  | e per 100 franchi di reddito in più | 2.97 |  | in più; |
-| per | 76 100 franchi di reddito | 1149.55 |  |  |
+| per | 76 200 franchi di reddito | 1 152.50 |  |  |
 |  | e per 100 franchi di reddito in più | 5.94 |  | in più; |
-| per | 82 000 franchi di reddito | 1500.00 |  |  |
+| per | 82 100 franchi di reddito | 1 502.95 |  |  |
 |  | e per 100 franchi di reddito in più | 6.60 |  | in più; |
-| per | 108 800 franchi di reddito | 3268.80 |  |  |
+| per | 108 900 franchi di reddito | 3 271.75 |  |  |
 |  | e per 100 franchi di reddito in più | 8.80 |  | in più; |
-| per | 141 500 franchi di reddito | 6146.40 |  |  |
+| per | 141 500 franchi di reddito | 6 140.55 |  |  |
 |  | e per 100 franchi di reddito in più | 11.00 |  | in più; |
-| per | 184 900 franchi di reddito | 10 920.40 |  |  |
+| per | 185 100 franchi di reddito | 10 936.55 |  |  |
 |  | e per 100 franchi di reddito in più | 13.20 |  | in più; |
-| per | 793 300 franchi di reddito | 91 229.20 |  |  |
-| per | 793 400 franchi di reddito | 91 241.00 |  |  |
-|  | e per 100 franchi di reddito in più | 11.50 |  | in più.[^113] |
+| per | 793 900 franchi di reddito | 91 298.15 |  |  |
+| per | 794 000 franchi di reddito | 91 310.00 |  |  |
+|  | e per 100 franchi di reddito in più | 11.50 |  | in più. [^113] |
 
 <sup>2</sup> Per i coniugi viventi in comunione domestica, l’imposta annua ammonta a:
 
@@ -654,26 +654,26 @@ Sono dedotti dal reddito netto:
 |  | e per 100 franchi di reddito in più | 3.00 |  | in più; |
 | per | 79 100 franchi di reddito | 929.00 |  |  |
 |  | e per 100 franchi di reddito in più | 4.00 |  | in più; |
-| per | 94 900 franchi di reddito | 1561.00 |  |  |
+| per | 94 900 franchi di reddito | 1 561.00 |  |  |
 |  | e per 100 franchi di reddito in più | 5.00 |  | in più; |
-| per | 108 600 franchi di reddito | 2246.00 |  |  |
+| per | 108 700 franchi di reddito | 2 251.00 |  |  |
 |  | e per 100 franchi di reddito in più | 6.00 |  | in più; |
-| per | 120 500 franchi di reddito | 2960.00 |  |  |
+| per | 120 600 franchi di reddito | 2 965.00 |  |  |
 |  | e per 100 franchi di reddito in più | 7.00 |  | in più; |
-| per | 130 500 franchi di reddito | 3660.00 |  |  |
+| per | 130 500 franchi di reddito | 3 658.00 |  |  |
 |  | e per 100 franchi di reddito in più | 8.00 |  | in più; |
-| per | 138 300 franchi di reddito | 4284.00 |  |  |
+| per | 138 400 franchi di reddito | 4 290.00 |  |  |
 |  | e per 100 franchi di reddito in più | 9.00 |  | in più; |
-| per | 144 200 franchi di reddito | 4815.00 |  |  |
+| per | 144 300 franchi di reddito | 4 821.00 |  |  |
 |  | e per 100 franchi di reddito in più | 10.00 |  | in più; |
-| per | 148 200 franchi di reddito | 5215.00 |  |  |
+| per | 148 300 franchi di reddito | 5 221.00 |  |  |
 |  | e per 100 franchi di reddito in più | 11.00 |  | in più; |
-| per | 150 300 franchi di reddito | 5446.00 |  |  |
+| per | 150 400 franchi di reddito | 5 452.00 |  |  |
 |  | e per 100 franchi di reddito in più | 12.00 |  | in più; |
-| per | 152 300 franchi di reddito | 5686.00 |  |  |
+| per | 152 400 franchi di reddito | 5 692.00 |  |  |
 |  | e per 100 franchi di reddito in più | 13.00 |  | in più; |
-| per | 940 800 franchi di reddito | 108 191.00 |  |  |
-| per | 940 900 franchi di reddito | 108 203.50 |  |  |
+| per | 941 300 franchi di reddito | 108 249.00 |  |  |
+| per | 941 400 franchi di reddito | 108 261.00 |  |  |
 |  | e per 100 franchi di reddito in più | 11.50 |  | in più.[^114] |
 
 <sup>2bis</sup> Il capoverso 2 si applica per analogia ai coniugi che vivono in comunione domestica, nonché ai contribuenti vedovi, separati legalmente o di fatto, divorziati e celibi che vivono in comunione domestica con figli o persone bisognose al cui sostentamento provvedono in modo essenziale. L’ammontare dell’imposta calcolato in questo modo è ridotto di 263 franchi per ogni figlio e ogni persona bisognosa.[^115]
@@ -2575,362 +2575,6 @@ Data dell’entrata in vigore: 1° gennaio 1995[^337]
 
 <sup>2</sup> A richiesta degli interessati, le iscrizioni relative a queste multe sono cancellate dal registro delle esecuzioni.
 
-Indice
-
-Parte prima: Introduzione
-
-Parte seconda: Imposizione delle persone fisiche
-
-Titolo primo: Assoggettamento
-
-Capitolo 1: Appartenenza fiscale
-
-Sezione 1: Appartenenza personale
-
-Art. 3
-
-Sezione 2: Appartenenza economica
-
-Sezione 3: Estensione dell’assoggettamento
-
-Art. 6
-
-Sezione 4: Calcolo dell’imposta in caso d’assoggettamento parziale
-
-Art. 7
-
-Capitolo 2: Inizio e fine dell’assoggettamento
-
-Art. 8
-
-Capitolo 3: Norme speciali concernenti l’imposta sul reddito
-
-Capitolo 4: Esenzione
-
-Art. 15
-
-Titolo secondo: Imposta sul reddito
-
-Capitolo 1: Proventi imponibili
-
-Sezione 1: In generale
-
-Art. 16
-
-Sezione 2: Attività lucrativa dipendente
-
-Sezione 3: Attività lucrativa indipendente
-
-Sezione 4: Sostanza mobiliare
-
-Sezione 5: Sostanza immobiliare
-
-Art. 21
-
-Sezione 6: Proventi da fonti previdenziali
-
-Art. 22
-
-Sezione 7: Altri proventi
-
-Art. 23
-
-Capitolo 2: Proventi esenti
-
-Art. 24
-
-Capitolo 3: Determinazione del reddito netto
-
-Sezione 1: Norma generale
-
-Art. 25
-
-Sezione 2: Attività lucrativa dipendente
-
-Art. 26
-
-Sezione 3: Attività lucrativa indipendente
-
-Sezione 4: Deduzioni sulla sostanza
-
-Art. 32
-
-Sezione 5: Deduzioni generali
-
-Sezione 6: Costi e spese non deducibili
-
-Art. 34
-
-Capitolo 4: Deduzioni sociali
-
-Art. 35
-
-Capitolo 5: Calcolo dell’imposta
-
-Sezione 1: Tariffe
-
-Art. 36
-
-Sezione 2: Casi speciali
-
-Capitolo 6: Compensazione degli effetti della progressione a freddo
-
-Art. 39
-
-Titolo terzo: Basi temporali
-
-Parte terza: Imposizione delle persone giuridiche
-
-Titolo primo: Assoggettamento
-
-Capitolo 1: Definizione di persona giuridica
-
-Art. 49
-
-Capitolo 2: Appartenenza fiscale
-
-*Abrogato* Art. 53
-
-Capitolo 3: Inizio e fine dell’assoggettamento
-
-Art. 54
-
-Capitolo 4: Responsabilità solidale
-
-Art. 55
-
-Capitolo 5: Esenzioni
-
-Art. 56
-
-Titolo secondo: Imposta sull’utile
-
-Capitolo 1: Oggetto dell’imposta
-
-Sezione 1: Principio
-
-Art. 57
-
-Sezione 2: Determinazione dell’utile netto
-
-Capitolo 2: Calcolo dell’imposta
-
-Sezione 1: Società di capitali e società cooperative
-
-Art. 68
-
-Sezione 2: Società di partecipazioni
-
-Sezione 3: Associazioni, fondazioni e altre persone giuridiche
-
-Art. 71
-
-Sezione 4: Investimenti collettivi di capitale
-
-Art. 72
-
-Titolo terzo: ...
-
-Titolo quarto: Basi temporali
-
-*Abrogato* Art. 81
-
-Parte quarta: Imposizione alla fonte delle persone fisiche e giuridiche
-
-Titolo primo: Persone fisiche con domicilio o dimora fiscale in Svizzera
-
-*Abrogato* Art. 90
-
-Titolo secondo: Persone fisiche senza domicilio o dimora fiscale in Svizzera e persone giuridiche senza sede o amministrazione effettiva in Svizzera
-
-*Abrogato* Art. 97
-
-*Abrogato* Art. 98
-
-*Abrogato* Art. 101
-
-Parte quinta: Procedura
-
-Titolo primo: Autorità fiscali
-
-Capitolo 1: Autorità federali
-
-Capitolo 2: Autorità cantonali
-
-Sezione 1: Organizzazione, procedure elettroniche e vigilanza
-
-Sezione 2: Competenza territoriale
-
-Titolo secondo: Principi di procedura generali
-
-Capitolo 1: Doveri delle autorità
-
-Capitolo 2: Situazione procedurale dei coniugi
-
-Art. 113
-
-Capitolo 3: Diritti procedurali del contribuente
-
-*Abrogato* Art. 118
-
-Capitolo 4: Termini
-
-Art. 119
-
-Capitolo 5: Prescrizione
-
-Titolo terzo: Procedura ordinaria di tassazione
-
-Capitolo 1: Operazioni preliminari
-
-Art. 122
-
-Capitolo 2: Obblighi procedurali
-
-Sezione 1: Compiti delle autorità di tassazione
-
-Art. 123
-
-Sezione 2: Obblighi del contribuente
-
-Sezione 3: Obbligo dei terzi di rilasciare attestazioni
-
-Art. 127
-
-Sezione 4: Obbligo dei terzi d’informare
-
-Art. 128
-
-Sezione 5: Obbligo dei terzi di comunicare
-
-Art. 129
-
-Capitolo 3: Tassazione
-
-Capitolo 4: Reclamo
-
-Titolo quarto: Procedura di riscossione dell’imposta alla fonte
-
-Titolo quinto: Procedura di ricorso
-
-Capitolo 1: Davanti alla commissione cantonale di ricorso in materia d’imposta
-
-Capitolo 2: Ricorso a un’altra autorità cantonale
-
-Art. 145
-
-Capitolo 3: Ricorso al Tribunale federale
-
-Art. 146
-
-Titolo sesto: Modificazione delle decisioni cresciute in giudicato
-
-Capitolo 1: Revisione
-
-Capitolo 2: Rettificazione degli errori di calcolo e di scrittura
-
-Art. 150
-
-Capitolo 3: Ricupero d’imposta
-
-Titolo settimo: Inventario
-
-Capitolo 1: Obbligo di allestire l’inventario
-
-Art. 154
-
-Capitolo 2: Oggetto
-
-Art. 155
-
-Capitolo 3: Procedura
-
-Capitolo 4: Autorità
-
-Art. 159
-
-Titolo ottavo: Riscossione e garanzia dell’imposta
-
-Capitolo 1: Cantone di riscossione
-
-Art. 160
-
-Capitolo 2: Scadenza
-
-Art. 161
-
-Capitolo 3: Riscossione dell’imposta
-
-Capitolo 4: Condono dell’imposta
-
-Capitolo 5: Restituzione dell’imposta
-
-Art. 168
-
-Capitolo 6: Garanzie
-
-Parte sesta: Disposizioni penali
-
-Titolo primo: Violazione di obblighi procedurali e sottrazione d’imposta
-
-Capitolo 1: Obblighi procedurali
-
-Art. 174
-
-Capitolo 2: Sottrazione d’imposta
-
-*Abrogato* Art. 179
-
-Capitolo 3: Persone giuridiche
-
-Capitolo 4: Procedura
-
-Capitolo 5: Prescrizione dell’azione penale
-
-Art. 184
-
-Capitolo 6: Riscossione e prescrizione delle multe e delle spese
-
-Art. 185
-
-Titolo secondo: Delitti fiscali
-
-Titolo terzo: Provvedimenti speciali d’inchiesta dell’Amministrazione federale delle contribuzioni
-
-Parte settima: Ripartizione tra la Confederazione e i Cantoni
-
-Parte ottava: Disposizioni finali
-
-Titolo primo: Disposizioni esecutive
-
-Art. 199
-
-Titolo secondo: Tasse di bollo cantonali
-
-Art. 200
-
-Titolo terzo: Diritto previgente: abrogazione e modificazione
-
-Titolo quarto: Disposizioni transitorie
-
-Capitolo 1: Persone fisiche
-
-*Abrogato* Art. 205*c*
-
-Capitolo 2: Persone giuridiche
-
-*Abrogato* Art. 206
-
-*Abrogato* Art. 220*a*
-
-Titolo quinto: Referendum e entrata in vigore
-
-Art. 221
-
-*Abrogato* Art. 222
-
-Disposizioni finali relative alla modifica dell’8 ottobre 2004
-
 [^1]: Nuovo testo giusta la cifra I n. 2 della LF del 28 set. 2018 concernente la riforma fiscale e il finanziamento dell’AVS, in vigore dal 1° gen. 2020 (RU 2019 2395 2413; FF 2018 2079).
 [^2]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 324; FF 1999 4949).
 [^3]: FF 1983 III 1
@@ -2948,7 +2592,7 @@ Disposizioni finali relative alla modifica dell’8 ottobre 2004
 [^15]: Introdotto dall’all. n. 24 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 [^16]: Nuovo testo giusta la cifra I della LF del 28 set. 2012, in vigore dal 1° gen. 2016 (RU 2013 779; FF 2011 5433).
 [^17]: Nuovo testo giusta la cifra II della LF del 22 mar. 2013 sull’adeguamento formale delle basi temporali per l’imposizione diretta delle persone fisiche, in vigore dal 1° gen. 2016 (RU 2013 2397; FF 2011 3279).
-[^18]: Nuovo testo giusta l’art. 5 dell’O del DFF del 22 ago. 2024 sulla progressione a freddo, in vigore dal 1° gen. 2025 (RU 2024 479).
+[^18]: Nuovo testo giusta l’art. 3 dell’O del DFF del 10 set. 2025 sulla progressione a freddo, in vigore dal 1° gen. 2026 (RU 2025 579).
 [^19]: Nuovo testo giusta la cifra II della LF del 22 mar. 2013 sull’adeguamento formale delle basi temporali per l’imposizione diretta delle persone fisiche, in vigore dal 1° gen. 2016 (RU 2013 2397; FF 2011 3279).
 [^20]: Nuovo termine giusta la cifra I n. 2 della L del 20 giu. 2014 sul condono dell’imposta, in vigore dal 1° gen. 2016 (RU 2015 9;FF 2013 7239). Di detta mod. é tenuto conto in tutto il presente testo.
 [^21]: Nuovo testo giusta la cifra II della LF del 22 mar. 2013 sull’adeguamento formale delle basi temporali per l’imposizione diretta delle persone fisiche, in vigore dal 1° gen. 2016 (RU 2013 2397; FF 2011 3279).
@@ -2992,10 +2636,10 @@ Disposizioni finali relative alla modifica dell’8 ottobre 2004
 [^59]: Abrogata dall’all. cifra II n. 5 della LF del 29 set. 2017 sui giochi in denaro, con effetto dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
 [^60]: Nuovo testo giusta l’all. n. 7 della L del 6 ott. 1995 sul servizio civile, in vigore dal 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
 [^61]: Nuovo testo giusta l’all. n. 7 della L del 6 ott. 1995 sul servizio civile, in vigore dal 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
-[^62]: Introdotta dalla cifra I n. 1 della LF del 17 giu. 2011 sull’esenzione fiscale del soldo dei pompieri (RU 2012 489; FF 2010 2497). Nuovo testo giusta l’art. 6 cpv. 1 dell’O del DFF del 1° set. 2023 sulla progressione a freddo, in vigore dal 1° gen. 2024 (RU 2023 493).
-[^63]: Introdotta dall’all. n. 2 della LF del 18 dic. 1998 sulle case da gioco (RU 2000 677; FF 1997 III 129). Nuovo testo giusta l’all. n. II 5 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
+[^62]: Introdotta dalla cifra I n. 1 della LF del 17 giu. 2011 sull’esenzione fiscale del soldo dei pompieri (RU 2012 489; FF 2010 2497). Nuovo testo giusta l’art. 4 dell’O del DFF del 10 set. 2025 sulla progressione a freddo, in vigore dal 1° gen. 2026 (RU 2025 579).
+[^63]: Introdotta dall’all. n. 2 della LF del 18 dic. 1998 sulle case da gioco (RU 2000 677; FF 1997 III 129). Nuovo testo giusta l’all. cifra II n. 5 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
 [^64]: RS 935.51
-[^65]: Introdotta dall’all. cifra II n. 5 della LF del 29 set. 2017 sui giochi in denaro (RU 2018 5103; FF 2015 6849). Nuovo testo giusta l’art. 6 cpv. 2 dell’O del DFF del 22 ago. 2024 sulla progressione a freddo, in vigore dal 1° gen. 2025 (RU 2024 479).
+[^65]: Introdotta dall’all. cifra II n. 5 della LF del 29 set. 2017 sui giochi in denaro (RU 2018 5103; FF 2015 6849). Nuovo testo giusta l’art. 4 dell’O del DFF del 10 set. 2025 sulla progressione a freddo, in vigore dal 1° gen. 2026 (RU 2025 579).
 [^66]: Introdotta dall’all. cifra II n. 5 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
 [^67]: Introdotta dalla cifra I n. 1 della LF del 15 giu. 2012 concernente le semplificazioni nell’imposizione delle vincite alle lotterie (RU 2012 5977; FF 2011 5819 5845). Nuovo testo giusta l’art. 6 cpv. 3 dell’O del DFF del 1° set. 2023 sulla progressione a freddo, in vigore dal 1° gen. 2024 (RU 2023 493). La correzione della CdR dell’AF del 14 mag. 2024, pubblicata il 16 mag. 2024, concerne soltanto il testo francese (RU 2024 215).
 [^68]: Introdotta dall’all. n. 2 della LF del 19 giu. 2020 sulle prestazioni transitorie per i disoccupati anziani (RU 2021 373; FF 2019 6861). Nuovo testo giusta l’art. 7 dell’O del DFF del 16 set. 2022 sulla progressione a freddo, in vigore dal 1° gen. 2023 (RU 2022 575).
@@ -3043,8 +2687,8 @@ Disposizioni finali relative alla modifica dell’8 ottobre 2004
 [^110]: Nuovo testo giusta l’art. 4 dell’O del DFF del 1° set. 2023 sulla progressione a freddo, in vigore dal 1° gen. 2024 (RU 2023 493).
 [^111]: Nuovo testo giusta la cifra I n. 1 della LF del 22 mar. 2013 sull’adeguamento formale delle basi temporali per l’imposizione diretta delle persone fisiche, in vigore dal 1° gen. 2014 (RU 2013 2397; FF 2011 3279).
 [^112]: Nuovo testo giusta la cifra I n. 1 della LF del 22 mar. 2013 sull’adeguamento formale delle basi temporali per l’imposizione diretta delle persone fisiche, in vigore dal 1° gen. 2014 (RU 2013 2397; FF 2011 3279).
-[^113]: Nuovo testo giusta l’art. 2 cpv. 1 dell’O del DFF del 22 ago. 2024 sulla progressione a freddo, in vigore dal 1° gen. 2025 (RU 2024 479).
-[^114]: Nuovo testo giusta l’art. 2 cpv. 2 dell’O del DFF del 22 ago. 2024 sulla progressione a freddo, in vigore dal 1° gen. 2025 (RU 2024 479).
+[^113]: Nuovo testo giusta l’art. 2 cpv. 1 dell’O del DFF del 10 set. 2025 sulla progressione a freddo, in vigore dal 1° gen. 2026 (RU 2025 579, 621).
+[^114]: Nuovo testo giusta l’art. 2 cpv. 2 dell’O del DFF del 10 set. 2025 sulla progressione a freddo, in vigore dal 1° gen. 2026 (RU 2025 579).
 [^115]: Introdotto dalla cifra I n. 1 della LF del 25 set. 2009 sullo sgravio fiscale delle famiglie con figli (RU 2010 455; FF 2009 4095). Nuovo testo giusta l’art. 2 cpv. 3 dell’O del DFF del 22 ago. 2024 sulla pro-gressione a freddo, in vigore dal 1° gen. 2025 (RU 2024 479).
 [^116]: Introdotto dall’all. n. 4 della L del 17 giu. 2005 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 359; FF 2002 3243).
 [^117]: RS 822.41
@@ -3149,8 +2793,8 @@ Disposizioni finali relative alla modifica dell’8 ottobre 2004
 [^216]: Nuovo testo giusta l’all. n. 24 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 [^217]: Introdotta dall’all. n. 24 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 [^218]: Nuovo testo giusta l’all. n. 14 della LF del 30 apr. 1997 sull’organizzazione delle poste, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
-[^219]: Introdotto dalla cifra I 6 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 (RU 2023 628; FF 2019 4321).
-[^220]: Introdotto dal n. VI 3 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891; FF 1999 7979).
+[^219]: Introdotto dalla cifra I n. 6 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 (RU 2023 628; FF 2019 4321).
+[^220]: Introdotto dalla cifra VI n. 3 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891; FF 1999 7979).
 [^221]: Introdotto dall’all. n. 5 della LF del 23 giu. 2006 (nuovo numero d’assicurato dell’AVS) (RU 2007 5259; FF 2006 471). Abrogato dall’all. n. 19 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
 [^222]: RS 173.110
 [^223]: Nuovo testo del per. giusta l’all. n. 57 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1096; FF 2001 3764).
@@ -3166,7 +2810,7 @@ Disposizioni finali relative alla modifica dell’8 ottobre 2004
 [^233]: Introdotto dalla cifra I n. 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese (RU 1998 669; FF 1997 II 963). Nuovo testo giusta la cifra I n. 2 della LF del 28 set. 2018 concernente la riforma fiscale e il finanziamento dell’AVS, in vigore dal 1° gen. 2020 (RU 2019 2395 2413; FF 2018 2079).
 [^234]: RS 220
 [^235]: Nuovo testo del secondo per. giusta la cifra I n. 2 della L del 20 giu. 2014 sul condono dell’imposta, in vigore dal 1° gen. 2016 (RU 2015 9;FF 2013 7239).
-[^236]: Nuovo testo giusta la cifra II 1 della LF del 22 dic. 1999, in vigore dal 1° giu. 2002 (RU 2002 949; FF 1999 4457).
+[^236]: Nuovo testo giusta la cifra II n. 1 della LF del 22 dic. 1999, in vigore dal 1° giu. 2002 (RU 2002 949; FF 1999 4457).
 [^237]: Introdotto dalla cifra I n. 1 della LF del 16 dic. 2016 sulla revisione dell’imposizione alla fonte del reddito da attività lucrativa, in vigore dal 1° gen. 2021 (RU 2018 1813; FF 2015 603).
 [^238]: Nuovo testo giusta la cifra I n. 1 della LF del 17 giu. 2022 sull’imposizione delle rendite vitalizie e delle forme di previdenza simili, in vigore dal 1° gen. 2025 (RU 2023 38; FF 2021 3028).
 [^239]: RS 221.229.1
