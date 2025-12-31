@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253751/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 portant introduction de la loi fédérale sur les prestations
 complémentaires à l'AVS et à l'AI (Oi LPC)
-du 16.09.2009 (état au 01.01.2025)
+du 16.09.2009 (état au 01.01.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 2, alinéa 2, 10, alinéa 2, 14 et 21 de la loi fédérale du 6 octobre
@@ -107,9 +107,9 @@ de dépenses sont les suivants: *
 a * Degré de soins 0:
 CHF 180.55
 b * Degré de soins 1:
-CHF 182.70
+CHF 182.80
 c * Degré de soins 2:
-CHF 196.60
+CHF 196.90
 d * Degrés de soins 3 à 12:
 CHF 203.55
 2
@@ -1330,6 +1330,14 @@ Décision
 16.10.2024
 16.10.2024
 16.10.2024
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
 
 841.311
 Entrée en vigueur
@@ -1369,6 +1377,14 @@ Entrée en vigueur
 01.01.2025
 01.01.2025
 01.01.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Elément
 
@@ -1412,6 +1428,14 @@ Art. 3 al. 1, a
 Art. 3 al. 1, b
 Art. 3 al. 1, c
 Art. 3 al. 1, d
+Art. 3 al. 1, a
+Art. 3 al. 1, b
+Art. 3 al. 1, c
+Art. 3 al. 1, d
+Art. 3 al. 1, a
+Art. 3 al. 1, b
+Art. 3 al. 1, c
+Art. 3 al. 1, d
 
 modifié
 modifié
@@ -1444,6 +1468,14 @@ introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1486,6 +1518,14 @@ modifié
 24-046
 24-046
 24-046
+25-095
+25-095
+25-095
+25-095
+25-135
+25-135
+25-135
+25-135
 
 841.311
 
@@ -1517,6 +1557,8 @@ Art. 3 al. 1, a
 Art. 3 al. 1, a
 Art. 3 al. 1, a
 Art. 3 al. 1, a
+Art. 3 al. 1, a
+Art. 3 al. 1, a
 Art. 3 al. 1, b
 Art. 3 al. 1, b
 Art. 3 al. 1, b
@@ -1528,10 +1570,8 @@ Art. 3 al. 1, b
 Art. 3 al. 1, b
 Art. 3 al. 1, b
 Art. 3 al. 1, b
-Art. 3 al. 1, c
-Art. 3 al. 1, c
-Art. 3 al. 1, c
-Art. 3 al. 1, c
+Art. 3 al. 1, b
+Art. 3 al. 1, b
 Art. 3 al. 1, c
 Art. 3 al. 1, c
 Art. 3 al. 1, c
@@ -1559,6 +1599,8 @@ Art. 3 al. 1, c
 19.10.2022
 25.10.2023
 16.10.2024
+12.11.2025
+10.12.2025
 16.09.2015
 19.10.2016
 13.12.2017
@@ -1570,15 +1612,13 @@ Art. 3 al. 1, c
 19.10.2022
 25.10.2023
 16.10.2024
+12.11.2025
+10.12.2025
 16.09.2015
 19.10.2016
 13.12.2017
 14.11.2018
 30.10.2019
-28.10.2020
-09.12.2020
-17.11.2021
-19.10.2022
 
 Entrée en vigueur
 01.01.2010
@@ -1602,6 +1642,8 @@ Entrée en vigueur
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
+01.01.2026
 01.01.2016
 01.01.2017
 01.01.2018
@@ -1613,15 +1655,13 @@ Entrée en vigueur
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
+01.01.2026
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
-01.01.2021
-01.01.2021
-01.01.2022
-01.01.2023
 
 Modification
 
@@ -1690,6 +1730,8 @@ modifié
 22-087
 23-067
 24-046
+25-095
+25-135
 15-78
 16-064
 17-067
@@ -1701,15 +1743,13 @@ modifié
 22-087
 23-067
 24-046
+25-095
+25-135
 15-78
 16-064
 17-067
 18-084
 19-064
-20-111
-20-135
-21-104
-22-087
 
 23
 
@@ -1721,6 +1761,14 @@ Décision
 
 Art. 3 al. 1, c
 Art. 3 al. 1, c
+Art. 3 al. 1, c
+Art. 3 al. 1, c
+Art. 3 al. 1, c
+Art. 3 al. 1, c
+Art. 3 al. 1, c
+Art. 3 al. 1, c
+Art. 3 al. 1, d
+Art. 3 al. 1, d
 Art. 3 al. 1, d
 Art. 3 al. 1, d
 Art. 3 al. 1, d
@@ -1755,17 +1803,15 @@ Art. 6a
 Titre 1.3
 Art. 6b
 Art. 8 al. 1
-Art. 10 al. 1
-Art. 10 al. 2
-Art. 14
-Art. 14 al. 3
-Art. 15 al. 2
-Art. 15 al. 2, a
-Art. 15 al. 2, a
-Art. 15 al. 2, b
 
+28.10.2020
+09.12.2020
+17.11.2021
+19.10.2022
 25.10.2023
 16.10.2024
+12.11.2025
+10.12.2025
 16.09.2015
 19.10.2016
 13.12.2017
@@ -1777,6 +1823,8 @@ Art. 15 al. 2, b
 19.10.2022
 25.10.2023
 16.10.2024
+12.11.2025
+10.12.2025
 19.10.2022
 25.10.2023
 17.09.2014
@@ -1800,18 +1848,16 @@ Art. 15 al. 2, b
 28.08.2024
 28.08.2024
 28.08.2024
-08.11.2017
-08.11.2017
-04.12.2013
-04.12.2013
-13.12.2017
-13.12.2017
-24.11.2021
-13.12.2017
 
 Entrée en vigueur
+01.01.2021
+01.01.2021
+01.01.2022
+01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
+01.01.2026
 01.01.2016
 01.01.2017
 01.01.2018
@@ -1823,6 +1869,8 @@ Entrée en vigueur
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
+01.01.2026
 01.01.2023
 01.01.2024
 01.01.2015
@@ -1846,14 +1894,6 @@ Entrée en vigueur
 01.01.2025
 01.01.2025
 01.01.2025
-01.01.2018
-01.01.2018
-01.01.2014
-01.01.2014
-01.04.2018
-01.04.2018
-01.01.2022
-01.04.2018
 
 Modification
 
@@ -1879,6 +1919,14 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -1895,17 +1943,15 @@ introduit
 introduit
 introduit
 modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-introduit
-modifié
-introduit
 
+20-111
+20-135
+21-104
+22-087
 23-067
 24-046
+25-095
+25-135
 15-78
 16-064
 17-067
@@ -1917,6 +1963,8 @@ introduit
 22-087
 23-067
 24-046
+25-095
+25-135
 22-087
 23-067
 14-84
@@ -1940,14 +1988,6 @@ introduit
 24-049
 24-049
 24-049
-17-055
-17-055
-14-9
-14-9
-17-071
-17-071
-21-122
-17-071
 
 841.311
 
@@ -1957,6 +1997,14 @@ Elément
 
 Décision
 
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 14
+Art. 14 al. 3
+Art. 15 al. 2
+Art. 15 al. 2, a
+Art. 15 al. 2, a
+Art. 15 al. 2, b
 Art. 15 al. 3
 Art. 16
 Art. 16 al. 2, b
@@ -1994,6 +2042,14 @@ Titre T2
 Art. T2-1
 Annexe 1
 
+08.11.2017
+08.11.2017
+04.12.2013
+04.12.2013
+13.12.2017
+13.12.2017
+24.11.2021
+13.12.2017
 13.12.2017
 17.10.2012
 12.03.2014
@@ -2032,6 +2088,14 @@ Annexe 1
 17.09.2014
 
 Entrée en vigueur
+01.01.2018
+01.01.2018
+01.01.2014
+01.01.2014
+01.04.2018
+01.04.2018
+01.01.2022
+01.04.2018
 01.04.2018
 01.01.2013
 01.04.2014
@@ -2075,6 +2139,14 @@ Référence ROB
 
 modifié
 modifié
+titre modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -2110,6 +2182,14 @@ introduit
 introduit
 Contenu modifié
 
+17-055
+17-055
+14-9
+14-9
+17-071
+17-071
+21-122
+17-071
 17-071
 12-87
 14-35
@@ -2146,6 +2226,10 @@ Contenu modifié
 14-84
 14-84
 14-84
+
+25
+
+841.311
 
 1
 
