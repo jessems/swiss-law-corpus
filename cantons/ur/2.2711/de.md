@@ -1,21 +1,21 @@
 ---
 jurisdiction: "UR"
 number: "2.2711"
-title: "Gesetz über das Öffentlichkeitsprinzip der kantonalen Verwaltung"
+title: "Gesetz über das Öffentlichkeitsprinzip"
 lang: "de"
-version: "2007-04-01"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.2711/versions/644/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.2711/versions/1118/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18189"
 format: "lexwork"
 ---
 
 2.2711
 
-Gesetz<br>über das Öffentlichkeitsprinzip der kantonalen Verwaltung
+Gesetz<br>über das Öffentlichkeitsprinzip \*
 
 (Öffentlichkeitsgesetz, OeG)
 
-Vom 26.11.2006 (Stand 01.04.2007)
+Vom 26.11.2006 (Stand 01.01.2026)
 
 Das Volk des Kantons Uri,
 
@@ -29,22 +29,29 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz regelt die amtliche Information der Bevölkerung und den Zugang zu amtlichen Dokumenten.
 
-<sup>2</sup> Es bezweckt, die Arbeit der Behörden und der kantonalen Verwaltung offen zu gestalten und damit einen Beitrag zur freien Meinungsbildung der Bevölkerung zu leisten sowie deren Vertrauen in die Behörden- und Verwaltungstätigkeit zu fördern.
+<sup>2</sup> Es bezweckt, die Arbeit der Behörden und der Verwaltung von Kanton und Gemeinden offen zu gestalten und damit einen Beitrag zur freien Meinungsbildung der Bevölkerung zu leisten sowie deren Vertrauen in die Behörden- und Verwaltungstätigkeit zu fördern. \*
 
 ###### Artikel 2 Geltungsbereich
 
-<sup>1</sup> Dieses Gesetz gilt für die Behörden des Kantons.
+<sup>1</sup> Dieses Gesetz gilt für die Behörden des Kantons und der Einwohnergemeinden. \*
 
 <sup>2</sup> Als Behörden gelten namentlich:
 
 - a) der Regierungsrat und die Kantonsverwaltung sowie die Anstalten und Körperschaften des Kantons
-- b) Dritte, soweit sie öffentliche Aufgaben erfüllen, die ihnen der Kanton übertragen hat
-- c) richterliche Behörden des Kantons, soweit sie Verwaltungsaufgaben erfüllen
-- d) der Landrat mit seinen Kommissionen
+- b) \* der Gemeinderat und die Gemeindeverwaltung sowie die Anstalten und Körperschaften der Einwohnergemeinden
+- c) \* Dritte, soweit sie öffentliche Aufgaben erfüllen, die ihnen der Kanton oder die Gemeinden übertragen haben
+- d) \* richterliche Behörden des Kantons, soweit sie Verwaltungsaufgaben erfüllen
+- e) \* der Landrat mit seinen Kommissionen
 
-<sup>3</sup> Das Gesetz gilt nicht für die Urner Kantonalbank.
+<sup>3</sup> Das Gesetz gilt nicht für die Urner Kantonalbank und für die Bereiche, in denen die Gemeinwesen am wirtschaftlichen Wettbewerb teilnehmen und privatrechtlich und nicht in Erfüllung einer öffentlichen Aufgabe handeln. \*
 
 <sup>4</sup> Die besondere Gesetzgebung bleibt vorbehalten.
+
+###### Artikel 2a \* Vorbehaltene Regelungen
+
+<sup>1</sup> Der Zugang zu amtlichen Dokumenten, die Personendaten der Gesuchstellerin oder des Gesuchstellers enthalten, richtet sich nach dem kantonalen Datenschutzgesetz (RB 2.2511).
+
+<sup>2</sup> Vorbehalten bleiben gesetzliche Regelungen, die bestimmte Informationen als geheim bezeichnen oder von diesem Gesetz abweichende Voraussetzungen für den Zugang zu bestimmten Informationen vorsehen.
 
 # 2 Begriffe
 
@@ -81,11 +88,11 @@ beschliesst:
 
 # 3 Information von Amtes wegen
 
-###### Artikel 5
+###### Artikel 5 Behördeninformation \*
 
 <sup>1</sup> Die Behörden informieren die Bevölkerung über ihre Tätigkeit, soweit diese von allgemeinem Interesse ist und nicht überwiegende öffentliche oder private Interessen entgegenstehen.
 
-<sup>2</sup> Der Regierungsrat informiert zudem über die Arbeit der kantonalen Verwaltung. Er kann diese Aufgabe den Direktionen oder Verwaltungsstellen übertragen, soweit deren Tätigkeitsbereich betroffen ist.
+<sup>2</sup> Der Regierungsrat und der Gemeinderat informieren zudem über die Arbeit ihrer Verwaltung. Sie können diese Aufgabe den Direktionen oder Verwaltungsstellen übertragen, soweit deren Tätigkeitsbereich betroffen ist. \*
 
 <sup>3</sup> Die Information erfolgt der Sache angepasst, klar und den Umständen entsprechend rasch.
 
@@ -93,11 +100,33 @@ beschliesst:
 
 ###### Artikel 6 Grundsatz
 
-<sup>1</sup> Jede volljährige Person hat das Recht, amtliche Dokumente einzusehen und von den Behörden Auskünfte über den Inhalt amtlicher Dokumente zu erhalten, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen.
+<sup>1</sup> Jede Person hat das Recht, amtliche Dokumente einzusehen und von den Behörden Auskünfte über den Inhalt amtlicher Dokumente zu erhalten, soweit nicht überwiegende öffentliche oder schützenswerte private Interessen entgegenstehen. \*
 
 <sup>2</sup> Die Dokumente können vor Ort eingesehen werden. Ausnahmsweise und gegen Gebühr stellt die ersuchte Behörde dem Gesuchsteller oder der Gesuchstellerin Kopien der amtlichen Dokumente zu. Die Gesetzgebung über das Urheberrecht bleibt vorbehalten.
 
-<sup>3</sup> Ist ein amtliches Dokument in einem Publikationsorgan oder auf einer Internetseite des Kantons veröffentlicht, so gilt der Anspruch nach den Absätzen 1 und 2 für jedermann als erfüllt.
+<sup>3</sup> Ist ein amtliches Dokument in einem Publikationsorgan oder auf einer Internetseite des Kantons oder der Gemeinden veröffentlicht, so gilt der Anspruch nach den Absätzen 1 und 2 als erfüllt. \*
+
+###### Artikel 6a \* Einschränkung und Verweigerung des Zugangs
+
+<sup>1</sup> Der Zugang zu amtlichen Dokumenten wird eingeschränkt, soweit überwiegende öffentliche oder schützenswerte private Interessen entgegenstehen.
+
+<sup>2</sup> Ein überwiegendes öffentliches Interesse steht insbesondere entgegen, wenn die Information:
+
+- a) die öffentliche Ordnung und Sicherheit gefährden kann
+- b) die Entscheidfindung durch die vorzeitige Bekanntgabe beeinträchtigen kann
+- c) die Beziehungen zu anderen Gemeinwesen beeinträchtigen kann
+- d) die Wirksamkeit von behördlichen Massnahmen vereiteln oder herabsetzen kann
+- e) einen unverhältnismässig hohen Aufwand verursacht
+
+<sup>3</sup> Ein schützenswertes privates Interesse steht insbesondere entgegen, wenn die Information geeignet ist:
+
+- a) den Schutz der Privatsphäre zu beeinträchtigen
+- b) gegen ein Berufs-, Geschäfts- oder Fabrikationsgeheimnis zu verstossen
+- c) ein Geheimhaltungsinteresse Dritter und das Immaterialgüterrecht zu verletzen
+
+<sup>4</sup> Die Einschränkungen beziehen sich nur auf den schutzwürdigen Teil eines amtlichen Dokuments und gelten nur so lange, als das Interesse besteht.
+
+<sup>5</sup> Nicht unter den Schutz des Öffentlichkeitsgesetzes fallen Gesuche zum Zwecke der Ausforschung, mit denen ohne thematische Abgrenzung in nicht näher bestimmten Dokumenten nach etwas gesucht wird, das allenfalls ein vertieftes Wissen lohnen könnte.
 
 ###### Artikel 7 Besondere Fälle
 
@@ -113,9 +142,9 @@ beschliesst:
 
 ###### Artikel 8 Verfahren
 
-<sup>1</sup> Das Gesuch um Einsicht in amtliche Dokumente ist schriftlich und unterschrieben einzureichen. Es muss die betroffenen amtlichen Dokumente hinreichend genau bezeichnen.
+<sup>1</sup> Das Gesuch um Einsicht in amtliche Dokumente ist schriftlich oder elektronisch einzureichen. Es muss die betroffenen amtlichen Dokumente hinreichend genau bezeichnen. Für die Gesuchstellerin und den Gesuchsteller besteht eine Mitwirkungspflicht. \*
 
-<sup>2</sup> Das Gesuch ist an die Behörde zu richten, die das Dokument erstellt, oder von Dritten, die diesem Gesetz nicht unterstehen, als Hauptadressatin erhalten hat.
+<sup>2</sup> Das Gesuch ist an die Behörde zu richten, die das Dokument erstellt oder von Dritten, die diesem Gesetz nicht unterstehen, als Hauptadressatin erhalten hat. Gesuche für bereits archivierte Dokumente sind an das betreffende Archiv zu richten. \*
 
 <sup>3</sup> Wenn die Behörde das Recht auf Zugang zu einem amtlichen Dokument einschränken, aufschieben oder verweigern will und die Gesuch stellende Person damit nicht einverstanden ist, legt sie die Streitsache der oder dem Datenschutzbeauftragten vor, um eine gütliche Einigung zu versuchen. Scheitert der Einigungsversuch, trifft die ersuchte Behörde eine Verfügung.
 
@@ -125,7 +154,9 @@ beschliesst:
 
 <sup>1</sup> Mündlich erteilte Auskünfte, die Einsichtnahme vor Ort und das Einigungsverfahren vor dem oder der Datenschutzbeauftragten sind in der Regel kostenlos.
 
-<sup>2</sup> Im Übrigen sind Gebühren nach der Gebührenverordnung zu bezahlen.
+<sup>2</sup> Ist die Behandlung des Gesuchs mit einem nicht unerheblichen Aufwand verbunden und bei regelmässig wiederholten Gesuchen, werden kostendeckende Gebühren nach Massgabe der Gebührenverordnung erhoben. \*
+
+<sup>3</sup> Beabsichtigt die Behörde, eine Gebühr zu erheben, informiert sie die gesuchstellende Person vorgängig. \*
 
 # 5 Schlussbestimmungen
 
@@ -136,6 +167,10 @@ beschliesst:
 ###### Artikel 11 Übergangsbestimmungen
 
 <sup>1</sup> Dieses Gesetz ist auf amtliche Dokumente anwendbar, die nach seinem Inkrafttreten von einer Behörde erstellt oder empfangen wurden.
+
+###### Artikel 11a \* Übergangsbestimmungen zur Änderung vom 30. November 2025
+
+<sup>1</sup> Das Gesetz ist auf amtliche Dokumente der Gemeinden anwendbar, die von der Gemeindebehörde nach dem Inkrafttreten der Änderung vom 30. November 2025 erstellt oder empfangen wurden.
 
 ###### Artikel 12 Inkrafttreten
 
@@ -148,11 +183,49 @@ AB 21.04.2006
 | Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
 |---|---|---|---|---|
 | 26.11.2006 | 01.04.2007 | Erlass | Erstfassung | AB 21.04.2006 |
+| 30.11.2025 | 01.01.2026 | Erlasstitel | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 1 Abs. 2 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 2 Abs. 1 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 2 Abs. 2, b) | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 2 Abs. 2, c) | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 2 Abs. 2, d) | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 2 Abs. 2, e) | eingefügt | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 2 Abs. 3 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 2a | eingefügt | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 5 | Titel geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 5 Abs. 2 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 6 Abs. 1 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 6 Abs. 3 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 6a | eingefügt | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 8 Abs. 1 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 8 Abs. 2 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 9 Abs. 2 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 9 Abs. 3 | eingefügt | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 11a | eingefügt | AB 19.12.2025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.11.2006 | 01.04.2007 | Erstfassung | AB 21.04.2006 |
+| Erlasstitel | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 1 Abs. 2 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 2 Abs. 1 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 2 Abs. 2, b) | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 2 Abs. 2, c) | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 2 Abs. 2, d) | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 2 Abs. 2, e) | 30.11.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
+| Artikel 2 Abs. 3 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 2a | 30.11.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
+| Artikel 5 | 30.11.2025 | 01.01.2026 | Titel geändert | AB 19.12.2025 |
+| Artikel 5 Abs. 2 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 6 Abs. 1 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 6 Abs. 3 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 6a | 30.11.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
+| Artikel 8 Abs. 1 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 8 Abs. 2 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 9 Abs. 2 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 9 Abs. 3 | 30.11.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
+| Artikel 11a | 30.11.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
 
 [^1]: Vom Regierungsrat in Kraft gesetzt auf den 1. April 2007 (AB vom 26. Januar 2007).
