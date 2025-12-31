@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga"
 title: "Constitution du canton de Berne, du 6 juin 1993 (ConstC)"
 short: "ConstC"
 lang: "fr"
-version: "2024-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga/20240303/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1_401_401_361_fga-20240303-fr-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1_401_401_361_fga-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Constitution<br>du canton de Berne (ConstC)[^1]
 
-du 6 juin 1993 (État le 3 mars 2024)[^2]
+du 6 juin 1993 (État le 1<sup>er</sup> janvier 2026)[^2]
 
 Dans l’intention de protéger la liberté et le droit et d’aménager une collectivité dans laquelle tous vivent solidairement et sont conscients de leur responsabilité envers la création,
 
@@ -44,7 +44,7 @@ le peuple bernois se donne la Constitution suivante:
 
 <sup>1</sup> Le canton de Berne comprend le territoire qui lui est garanti par la Confédération.
 
-<sup>2</sup> Il est divisé en régions administratives, en arrondissements administratifs, en districts et en communes.[^3]
+<sup>2</sup> Il est divisé en régions administratives, en arrondissements administratifs et en communes.[^3]
 
 <sup>3</sup> Des organisations régionales peuvent être créées pour accomplir des tâches particulières.
 
@@ -981,7 +981,7 @@ Le Grand Conseil:
 
 <sup>1</sup> Le Conseil-exécutif se compose de sept membres.
 
-<sup>2</sup> Un siège est garanti au Jura bernois. Est éligible tout citoyen et toute citoyenne de langue française qui réside dans le district de Courtelary, de Moutier ou de La Neuveville.
+<sup>2</sup> Un siège est garanti au Jura bernois. Est éligible tout citoyen et toute citoyenne de langue française qui réside dans la région administrative du Jura bernois.[^39]
 
 ### Élection et durée de fonction
 
@@ -1034,7 +1034,7 @@ Le Conseil-exécutif fixe les buts de l’activité étatique sous réserve des 
 
 ###### Art. 89
 
-<sup>1</sup> Le Conseil-exécutif élabore le plan intégré ‹mission-financement› et arrête le budget et le rapport de gestion à l’intention du Grand Conseil.[^39]
+<sup>1</sup> Le Conseil-exécutif élabore le plan intégré ‹mission-financement› et arrête le budget et le rapport de gestion à l’intention du Grand Conseil.[^40]
 
 <sup>2</sup>
 
@@ -1081,9 +1081,9 @@ Le Conseil-exécutif peut, sans base légale, prendre des mesures afin de parer 
 
 <sup>3</sup> Une proportion équitable du personnel doit être de langue française.
 
-### Administration de district
+### Administration décentralisée[^41]
 
-###### Art. 93[^40]
+###### Art. 93[^42]
 
 <sup>1</sup> Les régions administratives et les arrondissements administratifs sont les unités administratives décentralisées ordinaires du canton. Ils sont désignés par la loi.
 
@@ -1091,9 +1091,9 @@ Le Conseil-exécutif peut, sans base légale, prendre des mesures afin de parer 
 
 <sup>3</sup> La loi fixe les tâches des préfets et des préfètes.
 
-<sup>4</sup> La loi détermine quelles sont les autres autorités régionales ou d’arrondissement élues par le corps électoral.
+<sup>4</sup> Elle détermine quelles sont les autres autorités régionales ou d’arrondissement élues par le corps électoral.[^43]
 
-<sup>5</sup> La loi désigne les limites des districts.
+<sup>5</sup> …[^44]
 
 ### Exécution<br>régionale de tâches cantonales
 
@@ -1130,23 +1130,23 @@ La loi règle notamment:
 
 La loi peut créer un service cantonal de médiation.
 
-## 5.5 Tribunaux et Ministère public[^41]
+## 5.5 Tribunaux et Ministère public[^45]
 
 ### Généralités
 
 ###### Art. 97
 
-<sup>1</sup> Les tribunaux et le Ministère public sont indépendants dans l’exercice de leurs compétences juridictionnelles et de la poursuite pénale, et ne sont soumis qu’au droit.[^42]
+<sup>1</sup> Les tribunaux et le Ministère public sont indépendants dans l’exercice de leurs compétences juridictionnelles et de la poursuite pénale, et ne sont soumis qu’au droit.[^46]
 
-<sup>1a</sup> Ils s’administrent eux-mêmes, pour autant que la loi n’en dispose pas autrement.[^43]
+<sup>1a</sup> Ils s’administrent eux-mêmes, pour autant que la loi n’en dispose pas autrement.[^47]
 
 <sup>2</sup> Les débats devant les tribunaux sont publics. Les jugements des tribunaux sont motivés par écrit. La loi règle les exceptions.
 
-<sup>3</sup> La loi règle l’organisation et la compétence des tribunaux et du Ministère public.[^44]
+<sup>3</sup> La loi règle l’organisation et la compétence des tribunaux et du Ministère public.[^48]
 
 ### Direction<br>administrative de la magistrature
 
-###### Art. 97a[^45]
+###### Art. 97a[^49]
 
 <sup>1</sup> La Direction administrative de la magistrature est l’organe d’autoadministration de la justice commun à la Cour suprême, au Tribunal administratif et au Parquet général.
 
@@ -1170,9 +1170,9 @@ La juridiction civile est exercée par:
 
 - a. les autorités de conciliation;
 - b. les tribunaux régionaux;
-- c. la Cour suprême.[^46]
+- c. la Cour suprême.[^50]
 
-<sup>2</sup> La loi peut instituer des autorités judiciaires spéciales.[^47]
+<sup>2</sup> La loi peut instituer des autorités judiciaires spéciales.[^51]
 
 ### Juridiction<br>pénale
 
@@ -1182,13 +1182,13 @@ La juridiction civile est exercée par:
 
 La juridiction pénale est exercée par:
 
-- a.[^48] les tribunaux régionaux;
-- b. à d.[^49] …
+- a.[^52] les tribunaux régionaux;
+- b. à d.[^53] …
 - e. la Cour suprême.
 
-<sup>1a</sup> La loi peut instituer des autorités judiciaires spéciales.[^50]
+<sup>1a</sup> La loi peut instituer des autorités judiciaires spéciales.[^54]
 
-<sup>2</sup> Elle peut attribuer des compétences en matière de droit pénal administratif aux autorités administratives du canton et des communes. Le contrôle judiciaire est réservé.[^51]
+<sup>2</sup> Elle peut attribuer des compétences en matière de droit pénal administratif aux autorités administratives du canton et des communes. Le contrôle judiciaire est réservé.[^55]
 
 ### Juridiction<br>administrative
 
@@ -1200,7 +1200,7 @@ La juridiction pénale est exercée par:
 
 ### Ministère public
 
-###### Art. 100a[^52]
+###### Art. 100a[^56]
 
 Le Ministère public accomplit les tâches que la loi lui attribue en matière de poursuite pénale.
 
@@ -1220,7 +1220,7 @@ Le Ministère public accomplit les tâches que la loi lui attribue en matière d
 
 ## Frein à<br>l’endettement appliqué au compte de<br>résultats
 
-###### Art. 101a[^53]
+###### Art. 101a[^57]
 
 <sup>1</sup> Le budget ne peut présenter d’excédent de charges que si celui-ci est couvert par un excédent du bilan.
 
@@ -1234,21 +1234,21 @@ Le Ministère public accomplit les tâches que la loi lui attribue en matière d
 
 ## Frein à<br>l’endettement appliqué au compte des<br>investissements
 
-###### Art. 101b[^54]
+###### Art. 101b[^58]
 
 <sup>1</sup> Le degré d’autofinancement de l’investissement net doit être de 100 pour cent au moins à moyen terme.
 
-<sup>2</sup> Si le degré d’autofinancement de l’investissement net inscrit au budget est inférieur à 100 pour cent, il doit être compensé dans le plan intégré mission-financement, dans la mesure où il n’est pas couvert par des excédents de financement des cinq années précédant l’exercice du budget.[^55]
+<sup>2</sup> Si le degré d’autofinancement de l’investissement net inscrit au budget est inférieur à 100 pour cent, il doit être compensé dans le plan intégré mission-financement, dans la mesure où il n’est pas couvert par des excédents de financement des cinq années précédant l’exercice du budget.[^59]
 
-<sup>3</sup> Un découvert figurant dans le rapport de gestion doit être compensé dans un délai de cinq ans, dans la mesure où il n’est pas couvert par des excédents de financement des cinq années précédant l’exercice du rapport.[^56]
+<sup>3</sup> Un découvert figurant dans le rapport de gestion doit être compensé dans un délai de cinq ans, dans la mesure où il n’est pas couvert par des excédents de financement des cinq années précédant l’exercice du rapport.[^60]
 
-<sup>4</sup> Avec l’approbation de trois cinquièmes de ses membres, le Grand Conseil peut décider de prolonger à neuf ans le délai de la compensation du découvert ou de renoncer entièrement à la compensation.[^57]
+<sup>4</sup> Avec l’approbation de trois cinquièmes de ses membres, le Grand Conseil peut décider de prolonger à neuf ans le délai de la compensation du découvert ou de renoncer entièrement à la compensation.[^61]
 
-<sup>5</sup> Les al. 1 à 4 s’appliquent uniquement lorsque la quote-part de l’endettement net, qui se définit comme le rapport entre l’endettement net I et le produit intérieur brut cantonal, excède un taux de six pour cent. La valeur déterminante est la quote-part à la fin de l’année civile qui précède.[^58]
+<sup>5</sup> Les al. 1 à 4 s’appliquent uniquement lorsque la quote-part de l’endettement net, qui se définit comme le rapport entre l’endettement net I et le produit intérieur brut cantonal, excède un taux de six pour cent. La valeur déterminante est la quote-part à la fin de l’année civile qui précède.[^62]
 
 ## Frein à<br>l’augmentation des impôts
 
-###### Art. 101c[^59]
+###### Art. 101c[^63]
 
 Toute augmentation de la quotité d’impôt par le Grand Conseil qui induit globalement un accroissement des recettes fiscales du canton nécessite l’approbation de la majorité des membres du Grand Conseil.
 
@@ -1332,13 +1332,13 @@ Le canton de Berne connaît les types de communes suivants:
 
 <sup>1</sup> L’existence, le territoire et les biens des communes sont garantis.
 
-<sup>2</sup> Le Conseil-exécutif approuve la création, la suppression ou la modification du territoire de communes, ainsi que les fusions adoptées par les communes concernées. S’il refuse de donner son approbation, le Grand Conseil tranche.[^60]
+<sup>2</sup> Le Conseil-exécutif approuve la création, la suppression ou la modification du territoire de communes, ainsi que les fusions adoptées par les communes concernées. S’il refuse de donner son approbation, le Grand Conseil tranche.[^64]
 
-<sup>3</sup> Le Grand Conseil peut ordonner la fusion de communes contre leur volonté lorsque des intérêts communaux, régionaux ou cantonaux prépondérants l’exigent. Les communes concernées sont entendues au préalable.[^61]
+<sup>3</sup> Le Grand Conseil peut ordonner la fusion de communes contre leur volonté lorsque des intérêts communaux, régionaux ou cantonaux prépondérants l’exigent. Les communes concernées sont entendues au préalable.[^65]
 
-<sup>4</sup> La loi règle les détails, en particulier les conditions et la procédure à respecter pour ordonner une fusion de communes contre leur volonté.[^62]
+<sup>4</sup> La loi règle les détails, en particulier les conditions et la procédure à respecter pour ordonner une fusion de communes contre leur volonté.[^66]
 
-<sup>5</sup> Le canton encourage les fusions de communes.[^63]
+<sup>5</sup> Le canton encourage les fusions de communes.[^67]
 
 ### Autonomie
 
@@ -1362,7 +1362,7 @@ Le canton de Berne connaît les types de communes suivants:
 
 ### Coopération<br>régionale
 
-###### Art. 110a[^64]
+###### Art. 110a[^68]
 
 <sup>1</sup> Le canton prévoit des collectivités de droit communal particulières en vue de la coopération régionale des communes sur une base contraignante.
 
@@ -1400,7 +1400,7 @@ Le canton de Berne connaît les types de communes suivants:
 
 <sup>2</sup> Elles peuvent prélever d’autres impôts pour autant que la loi le prévoit.
 
-<sup>3</sup> La péréquation financière atténue les inégalités résultant des différences de capacité contributive entre les communes municipales et tend à équilibrer la charge fiscale. Dans les cas prévus par la loi, les prestations liées à la péréquation financière peuvent être réduites ou refusées.[^65]
+<sup>3</sup> La péréquation financière atténue les inégalités résultant des différences de capacité contributive entre les communes municipales et tend à équilibrer la charge fiscale. Dans les cas prévus par la loi, les prestations liées à la péréquation financière peuvent être réduites ou refusées.[^69]
 
 #### Droit de vote
 
@@ -2001,11 +2001,6 @@ Croyance
 **Discriminations**interdiction 10
 
 **Dispositions transitoires et finales** 130–134
-
-Districts
-
-- – division du canton 3
-- – limites 93
 
 Domicile
 
@@ -2981,7 +2976,7 @@ Variantes
 
 [^1]: Accepté en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
 [^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale.
-[^3]: Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1, 1265).
+[^3]: Accepté en votation populaire du 22 sept. 2024, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 1, 771).
 [^4]: Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1, 1265).
 [^5]: Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1, 1265).
 [^6]: Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1, 1265).
@@ -3017,30 +3012,34 @@ Variantes
 [^36]: Accepté en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
 [^37]: Abrogée en votation populaire du 25 sept. 2005, avec effet au 1er juin 2006. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 1, 581).
 [^38]: Accepté en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
-[^39]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1; 2008 5497).
-[^40]: Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1, 1265).
-[^41]: Accepté en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
-[^42]: Accepté en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
-[^43]: Accepté en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
-[^44]: Accepté en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
+[^39]: Deuxième phrase acceptée en votation populaire du 22 sept. 2024, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 1, 771).
+[^40]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1; 2008 5497).
+[^41]: Accepté en votation populaire du 22 sept. 2024, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 1, 771).
+[^42]: Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1, 1265).
+[^43]: Accepté en votation populaire du 22 sept. 2024, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 1, 771).
+[^44]: Abrogé en votation populaire du 22 sept. 2024, avec effet au 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 1, 771).
 [^45]: Accepté en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
 [^46]: Accepté en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
 [^47]: Accepté en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
-[^48]: Acceptée en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
-[^49]: Abrogées en votation populaire du 12 mars 2023, avec effet au 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
+[^48]: Accepté en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
+[^49]: Accepté en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
 [^50]: Accepté en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
 [^51]: Accepté en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
-[^52]: Accepté en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
-[^53]: Accepté en votation populaire du 18 juin 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 18 sept. 2024 (FF 2024 2375 art. 1,1245).
-[^54]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1; 2008 5497).
-[^55]: Accepté en votation populaire du 18 juin 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 18 sept. 2024 (FF 2024 2375 art. 1,1245).
-[^56]: Accepté en votation populaire du 18 juin 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 18 sept. 2024 (FF 2024 2375 art. 1,1245).
+[^52]: Acceptée en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
+[^53]: Abrogées en votation populaire du 12 mars 2023, avec effet au 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
+[^54]: Accepté en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
+[^55]: Accepté en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
+[^56]: Accepté en votation populaire du 12 mars 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 1; 2023 2671).
 [^57]: Accepté en votation populaire du 18 juin 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 18 sept. 2024 (FF 2024 2375 art. 1,1245).
-[^58]: Accepté en votation populaire du 18 juin 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 18 sept. 2024 (FF 2024 2375 art. 1,1245).
-[^59]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1; 2008 5497).
-[^60]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2, 3573).
-[^61]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2, 3573).
-[^62]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2, 3573).
-[^63]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2, 3573).
-[^64]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1, 1265).
+[^58]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1; 2008 5497).
+[^59]: Accepté en votation populaire du 18 juin 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 18 sept. 2024 (FF 2024 2375 art. 1,1245).
+[^60]: Accepté en votation populaire du 18 juin 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 18 sept. 2024 (FF 2024 2375 art. 1,1245).
+[^61]: Accepté en votation populaire du 18 juin 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 18 sept. 2024 (FF 2024 2375 art. 1,1245).
+[^62]: Accepté en votation populaire du 18 juin 2023, en vigueur depuis le 1er janv. 2024. Garantie de l’Ass. féd. du 18 sept. 2024 (FF 2024 2375 art. 1,1245).
+[^63]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1; 2008 5497).
+[^64]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2, 3573).
 [^65]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2, 3573).
+[^66]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2, 3573).
+[^67]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2, 3573).
+[^68]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1, 1265).
+[^69]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2, 3573).
