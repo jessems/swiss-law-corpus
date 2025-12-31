@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiB 121.150"
 title: "Reglement über die Erhebung von Gebühren im Einbürgerungsverfahren"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiB%20121.150/versions/5630/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiB%20121.150/versions/6697/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4865"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiB 121.150
 
 Reglement über die Erhebung von Gebühren im Einbürgerungsverfahren
 
-Vom 23. November 2018 (Stand 1. Januar 2023)
+Vom 23. November 2018 (Stand 1. Januar 2026)
 
 Der Bürgerrat Riehen,
 
@@ -63,6 +63,7 @@ KB 16.02.2019
 | 06.05.2022 | 01.01.2023 | § 1 Abs. 1, lit. a) | geändert | KB 24.08.2021 |
 | 06.05.2022 | 01.01.2023 | § 1 Abs. 1, lit. b) | geändert | KB 24.08.2021 |
 | 06.05.2022 | 01.01.2023 | § 1 Abs. 1, lit. c) | geändert | KB 24.08.2021 |
+| 12.11.2025 | 01.01.2026 | § 1 Abs. 1, lit. c) | geändert | KB 19.11.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -72,6 +73,7 @@ KB 16.02.2019
 | § 1 Abs. 1, lit. a) | 06.05.2022 | 01.01.2023 | geändert | KB 24.08.2021 |
 | § 1 Abs. 1, lit. b) | 06.05.2022 | 01.01.2023 | geändert | KB 24.08.2021 |
 | § 1 Abs. 1, lit. c) | 06.05.2022 | 01.01.2023 | geändert | KB 24.08.2021 |
+| § 1 Abs. 1, lit. c) | 12.11.2025 | 01.01.2026 | geändert | KB 19.11.2025 |
 
 [^1]: SG 121.100
 [^2]: Fassung vom 6. Mai 2022, in Kraft seit 1. Januar 2023 (KB 24.08.2021)
