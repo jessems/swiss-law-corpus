@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SH"
 number: "730.101"
-title: "Verordnung über den Energiehaushalt in Gebäuden und Anlagen"
+title: "Energieverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/255841/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257428/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35177"
 format: "pdf"
 ---
@@ -13,13 +13,11 @@ Kanton Schaffhausen
 
 730.101
 
-Verordnung über den Energiehaushalt in
-Gebäuden und Anlagen
-(Energiehaushaltverordnung, EHV)
-Vom 15. Februar 2005 (Stand 1. Januar 2024)
+Energieverordnung *
+(Energieverordnung, EnerV)
+Vom 15. Februar 2005 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 42 ff. des Gesetzes über die Raumplanung und das öffentliche Baurecht im Kanton Schaffhausen vom 1. Dezember 1997 (Baugesetz,
-BauG),
+gestützt auf das Energiegesetz vom 16. Dezember 2024 (EnerG), *
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -55,16 +53,16 @@ Die Anforderungen sind auch einzuhalten, wenn Massnahmen nach Abs. 1
 nicht baubewilligungspflichtig sind.
 2
 
+Anbauten und neubauartige Umbauten, wie Auskernungen und dergleichen, gelten als Neubauten und haben die Anforderungen für Neubauten zu
+erfüllen.
+3
+
 1
 * Änderungstabellen am Schluss des Erlasses
 
 730.101
 
 Kanton Schaffhausen
-
-Anbauten und neubauartige Umbauten, wie Auskernungen und dergleichen, gelten als Neubauten und haben die Anforderungen für Neubauten zu
-erfüllen.
-3
 
 Beim Ersatz einzelner Bauteile oder bei nicht bewilligungspflichtigen Umbauten müssen die vom Ersatz oder vom Umbau betroffenen Bauteile den
 nachfolgenden Anforderungen entsprechen, soweit dies technisch und
@@ -97,6 +95,29 @@ Ein Bauteil gilt als vom Umbau betroffen, wenn an ihm mehr als blosse
 Oberflächen-Auffrischungs- oder Reparaturarbeiten vorgenommen werden.
 3
 
+§ 4a *
+
+Zuständigkeiten
+
+Die Energiefachstelle vollzieht die bundes- und kantonsrechtlichen Vorschriften über die Energienutzung und Energieerzeugung, soweit nichts
+anderes bestimmt ist.
+1
+
+Der Vollzug von Art. 10 bis 19, 22, 24, 26 und 27 des Energiegesetzes und
+von § 10 bis § 29 dieser Verordnung mit Ausnahme von § 16a, § 21 Abs. 3,
+§ 25a, § 26j, § 26k, § 26l und § 26m obliegt den Gemeinden, sofern nicht
+Art. 57 des Baugesetzes zur Anwendung kommt.
+2
+
+Zur Umsetzung der Vorbildfunktion nach Art. 2 des Energiegesetzes erarbeiten das Baudepartement und das Departement des Innern eine Klimastrategie, setzen diese um und entwickeln sie weiter. Sie können der Klimakoordination operative Aufgaben übertragen.
+3
+
+2
+
+Kanton Schaffhausen
+
+730.101
+
 2 Förderprogramm
 § 5
 
@@ -114,14 +135,9 @@ den ausgewiesenen Mehrkosten beteiligen.
 
 3
 
-2
-
 Für Vorhaben des Kantons werden keine Förderbeiträge ausgerichtet.
 
-Kanton Schaffhausen
 § 6
-
-730.101
 
 Beiträge
 
@@ -141,6 +157,62 @@ von Förderbeiträgen und Darlehen festlegen, insbesondere über Qualitätsanfor
 Auszahlungszeitpunkt und Akontozahlungen.
 4
 
+§ 6a *
+
+Bürgschaften für Darlehen
+
+Bürgschaften für Darlehen gemäss Art. 23 Abs. 6 des Energiegesetzes
+werden gegenüber Finanzinstituten und Pensionskassen gewährt.
+1
+
+Bürgschaften werden auf Gesuch hin an Betreiber von neuen und ausgebauten Wärmenetzen gewährt, deren thermische Energie von Betreibern
+von Bauten mit einem Abwärmeüberschuss gemäss Art. 23 Abs. 1 des
+Energiegesetzes stammt, und an dezentrale Bezügerinnen und Bezüger geliefert wird.
+2
+
+3
+
+730.101
+
+Kanton Schaffhausen
+
+Bürgschaften werden für das Risiko des dauerhaften Ausfalls der Abwärmequelle gewährt, wenn sich dieses Risiko weder vermeiden noch anderweitig zu angemessenen Konditionen absichern lässt.
+3
+
+Keine Bürgschaften werden gewährt, wenn der Ausfall der Abwärmequelle
+auf technische Gründe zurückzuführen ist.
+4
+
+Für die Gewährung von Bürgschaften an Wärmenetzbetreiber müssen folgende Voraussetzungen erfüllt sein:
+5
+
+1.
+2.
+
+Der Ersatz der Wärmequelle muss angemessen dimensioniert sein.
+Zur Abdeckung des Bedarfs an thermischer Energie dürfen jährlich
+maximal 10 Prozent fossile Energieträger eingesetzt werden. Fossile
+Überbrückungslösungen sind für maximal zwei Jahre zulässig.
+
+Die Höhe der Bürgschaft richtet sich nach den Kosten für den dauerhaften
+Ersatz der Abwärmequelle abzüglich anderer Fördermittel. Sie sichert Darlehen in der Höhe von 500'000 Franken bis maximal 20 Millionen Franken ab.
+6
+
+Die Bürgschaften werden im Umfang von höchstens 50 Prozent der Darlehen gewährt.
+7
+
+Die Summe sämtlicher Bürgschaften darf den Betrag von 20 Millionen
+Franken nicht übersteigen.
+8
+
+Die Gesuche um eine Bürgschaft sind zum Zeitpunkt der Baugesuchseingabe beim Baudepartement einzureichen. Es legt die einzureichenden Unterlagen fest, prüft die Gesuche und unterbreitet sie dem Regierungsrat zum
+Entscheid.
+9
+
+Fällt die Abwärmequelle aus, so muss dies dem Baudepartement innert 60
+Tagen gemeldet werden.
+10
+
 § 7
 
 Verfahren
@@ -157,8 +229,13 @@ Die Empfänger von Beiträgen sind zur Zusammenarbeit mit den kantonalen Vollzug
 Stand und die Ergebnisse des Projektes zu gewähren.
 1
 
+4
+
+Kanton Schaffhausen
 § 9
 1
+
+730.101
 
 Rückforderung der Beiträge
 
@@ -173,12 +250,6 @@ worden sind
 sie trotz Mahnung nicht bestimmungsgemäss verwendet werden
 der Beitragsempfänger seine Pflichten gemäss § 8 trotz Mahnung
 verletzt
-
-3
-
-730.101
-
-Kanton Schaffhausen
 
 3 Anforderungen an den Wärmeschutz von Gebäuden
 § 10
@@ -211,13 +282,23 @@ Sommerlicher Wärmeschutz
 
 Der sommerliche Wärmeschutz ist nachzuweisen.
 
-Bei gekühlten Räumen oder bei Räumen, bei welchen eine Kühlung notwendig oder erwünscht ist, sind die Anforderungen an den g Wert, die
+Bei gekühlten Räumen oder bei Räumen, bei welchen eine Kühlung notwendig oder erwünscht ist, sind die Anforderungen an den g-Wert, die
 Steuerung und die Windfestigkeit des Sonnenschutzes gemäss Vollzugshilfe
 Nr. EN-102 der Energiefachstellenkonferenz einzuhalten. *
 2
 
-Bei den anderen Räumen sind die Anforderungen an den g Wert des Sonnenschutzes gemäss Vollzugshilfe Nr. EN-102 der Energiefachstellenkonferenz einzuhalten. *
+5
+
+730.101
+
+Kanton Schaffhausen
+
+Bei den anderen Räumen sind die Anforderungen an den g-Wert des Sonnenschutzes gemäss Vollzugshilfe Nr. EN-102 der Energiefachstellenkonferenz einzuhalten. *
 3
+
+Die Anforderungen an die Steuerung des Sonnenschutzes gemäss Absatz
+2 gelten nicht für gekühlte Räume in bestehenden Bauten bis zu einer Kälteleistung von 20 kW, wenn § 25 Abs. 1 Ziffer 3 erfüllt wird. *
+4
 
 § 10b *
 
@@ -229,14 +310,8 @@ nicht überschreiten.
 1
 
 Bei Vorhaben der Gebäudekategorien VI (Restaurants), XI (Sportbauten)
-und XII (Hallenbäder) sind mindestens 20% der Energie für die Warmwassererwärmung mit erneuerbaren Energien zu decken.
+und XII (Hallenbäder) sind mindestens 20 Prozent der Energie für die Warmwassererwärmung mit erneuerbaren Energien zu decken. *
 2
-
-4
-
-Kanton Schaffhausen
-
-730.101
 
 Bei Vorhaben der Gebäudekategorie XII (Hallenbäder) ist die Nutzung der
 Abwärme aus Fortluft, Bade- und Duschwasser zu optimieren.
@@ -266,34 +341,35 @@ angewendet werden.
 
 Nachweis mittels Standardlösung oder SH-Light
 
-Die Anforderungen für Wohnneubauten und Erweiterungen von bestehenden Wohnbauten gemäss Art. 42a des Baugesetzes gelten als erbracht,
-wenn eine der in Anhang 2 genannten Standardlösungen fachgerecht ausgeführt wird.
+Die Anforderungen für Wohnneubauten und Erweiterungen von bestehenden Wohnbauten gemäss Art. 10 des Energiegesetzes gelten als erbracht,
+wenn eine der in Anhang 2 genannten Standardlösungen fachgerecht ausgeführt wird. *
 1
 
+6
+
+Kanton Schaffhausen
+
+730.101
+
 Für die Gebäudekategorien I (Wohnen MFH), II (Wohnen EFH), III (Verwaltung), IV (Schulen), IX (Industrie) und X (Lager) gelten die Anforderungen
-gemäss Art. 42a des Baugesetzes als erfüllt, wenn alle im Anhang 3 genannten Vorgaben fachgerecht umgesetzt werden (SH-Light).
+gemäss Art. 10 des Energiegesetzes als erfüllt, wenn alle im Anhang 3 genannten Vorgaben fachgerecht umgesetzt werden (SH-Light). *
 2
 
 § 13 *
 
 Befreiung für Bagatellerweiterungen
 
-Erweiterungen von bestehenden Bauten sind von den Anforderungen gemäss Art. 42a des Baugesetzes befreit, wenn die neu geschaffene Energiebezugsfläche:
+Erweiterungen von bestehenden Bauten sind von den Anforderungen gemäss Art. 10 des Energiegesetzes befreit, wenn die neu geschaffene Energiebezugsfläche: *
 1
 
 1.
 2.
 
+§ 14 *
+
 weniger als 50 m² beträgt oder
 maximal 20 Prozent der gesamten bisherigen Energiebezugsfläche
 des bestehenden Gebäudeteiles und nicht mehr als 1'000 m² beträgt
-
-5
-
-730.101
-§ 14 *
-
-Kanton Schaffhausen
 Erleichterungen
 
 Von den Anforderungen an den winterlichen Wärmeschutz sind Umnutzungen befreit, wenn damit keine Erhöhung oder Absenkung der Raumlufttemperaturen verbunden ist und somit keine höhere Temperaturdifferenz bei der
@@ -305,22 +381,24 @@ Erleichterungen für den geforderten winterlichen Wärmeschutz können unter and
 
 a)
 b)
-c)
+c) *
 d)
 
 Bauten, die auf weniger als 10°C aktiv beheizt werden, ausgenommen Kühlräume
 Kühlräume, die nicht auf unter 8°C aktiv gekühlt werden
-Bauten, deren Baubewilligung auf maximal 3 Jahre befristet ist (provisorische Bauten)
+Bauten, deren Baubewilligung begründet und angemessen befristet
+ist (provisorische Bauten)
 denkmalpflegerisch schützenswerten Gebäuden, falls das Erscheinungsbild beeinträchtigt würde
 
 Von den Anforderungen an den sommerlichen Wärmeschutz der Gebäudehülle gemäss § 10a sind befreit:
 3
 
-a)
+a) *
 b)
 c)
 
-Bauten, deren Baubewilligung auf maximal 3 Jahre befristet ist (provisorische Bauten)
+Bauten, deren Baubewilligung begründet und angemessen befristet
+ist (provisorische Bauten)
 Umnutzungen, wenn damit keine Räume neu unter § 10a fallen
 Vorhaben, für die mit einem anerkannten Rechenverfahren nachgewiesen wird, dass kein erhöhter Energieverbrauch auftreten wird
 
@@ -329,8 +407,12 @@ Problemlage sowie einen objektbezogenen Vorschlag für kompensatorische
 Massnahmen zu enthalten.
 4
 
+7
+
+730.101
 § 15
 
+Kanton Schaffhausen
 Kühlräume
 
 Bei Kühl- und Tiefkühlräumen, die auf eine Temperatur unter 8°C gekühlt
@@ -349,12 +431,6 @@ gegen Erdreich oder unbeheizte Räume: 10°C
 Die Anforderungen gemäss Absatz 1 gelten nicht für Kühl- und Tiefkühlräume mit weniger als 30 m³ Nutzvolumen, deren umschliessende Bauteile
 einen mittleren U-Wert von U ≤ 0.15 W/m²K einhalten. *
 2
-
-6
-
-Kanton Schaffhausen
-
-730.101
 
 Innere Trennwände und Zwischendecken bei ganzjährig gekühlten Räumen sind von den Wärmeschutzanforderungen befreit.
 3
@@ -384,10 +460,16 @@ und vorzugsweise in Holzkonstruktion aus Schweizer Holz zu errichten: *
 2.
 3.
 
+8
+
 Minergie-P, bei kantonalen Bauvorhaben im Minergie Standard zusätzlich ECO zertifiziert
 SIA-Effizienzpfad Energie (SIA 2040) mit Zielwerten und Zusatzanforderung. Der Nachweis erfolgt unter Verwendung des Schweizer Verbraucherstrommix
 Standard nachhaltiges Bauen Schweiz SNBS 2.1 mit Gesamtnote 5.0
 oder besser
+
+Kanton Schaffhausen
+
+730.101
 
 Bei tiefgreifenden Umbau- und Sanierungsmassnahmen haben sie mindestens nach einem der folgenden Baustandards zu zertifizieren:
 1.1
@@ -408,54 +490,50 @@ Werden nur einzelne Bauteile saniert, sind für diese die U-Werte von
 Räume einzuhalten. *
 3
 
-7
-
-730.101
-
-Kanton Schaffhausen
-
-Gebäude mit hohen Personenbelegungen mit ≤ 20 m² pro Person
-(SIA380/1:2016) sind mit einer mechanischen Lüftungsanlage mit Wärmerückgewinnung und einem WRG-Wirkungsgrad von mindestens 70 Prozent
-und nach dem Stand der Technik auszurüsten. *
+Bei Neubauten und tiefgreifenden Umbau- und Sanierungsmassnahmen
+sind Gebäude mit Personenbelegungen, in denen bei Vollbelegung eine
+Personenfläche (nach SIA AP=AE/P) von 20 m² oder weniger zur Verfügung
+steht, mit einer mechanischen Lüftungsanlage mit Wärmerückgewinnung
+und einem WRG-Wirkungsgrad von mindestens 70 Prozent sowie nach dem
+Stand der Technik auszurüsten. *
 4
 
 Bei Neubauten und neubauartigen Umbauten ist neben der Einhaltung der
 Baustandards gemäss § 16a Abs. 1 das solare Potenzial der geeigneten
-Dachflächen zur Eigenstromproduktion mittels PV-Anlagen zu nutzen. *
+Dachflächen zur Eigenstromproduktion mittels Solarstromanlagen zu nutzen. *
 5
 
 Bauvorhaben, bei welchen die Kosten der Sanierung grösser als 50 Prozent des indexierten Gebäudeversicherungswertes sind, werden als «tiefgreifende Umbauten» bezeichnet. *
 6
 
 Bei umfassenden Dachsanierungen, unabhängig von tiefgreifenden Umbau- und Sanierungsmassnahmen, ist das solare Potenzial der geeigneten
-Dachflächen zur Eigenstromproduktion mittels PV-Anlagen zu nutzen. Bei
-einer umfassenden Dachsanierung wird die Dachhaut grossflächig ersetzt
-oder instand gestellt. Kleinteilige Reparatur- und Unterhaltsarbeiten an den
-Dachflächen sind hiervon nicht betroffen. *
+Dachflächen zur Eigenstromproduktion mittels Solarstromanlagen zu nutzen.
+Bei einer umfassenden Dachsanierung wird die Dachhaut grossflächig ersetzt oder instand gestellt. Kleinteilige Reparatur- und Unterhaltsarbeiten an
+den Dachflächen sind hiervon nicht betroffen. *
 7
 
-Geeignete Dachflächen sind Flächen ab 85% Globalstrahlung (Anhang 7).
-Ausgenommen sind Dachaufbauten wie Liftüberfahrten oder Gauben sowie
-Dachflächen, deren Jahresertrag unter Berücksichtigung einer vorliegenden
-Verschattung um mehr als 50% reduziert wird. *
+Geeignete Dachflächen sind Flächen ab 85 Prozent Globalstrahlung (Anhang 7). Ausgenommen sind Dachaufbauten wie Liftüberfahrten oder Gauben sowie Dachflächen, deren Jahresertrag unter Berücksichtigung einer
+vorliegenden Verschattung um mehr als 50 Prozent reduziert wird. *
 8
 
-Zur Winterstromproduktion sind bei Neubauten zusätzlich südlich orientierte Fassadenflächen ab 75% Globalstrahlung mindestens zur Hälfte des opaken Flächenanteils für die Eigenstromproduktion mittels PV-Anlagen zu nutzen. Ausgenommen sind Fassadenflächen, deren Jahresertrag unter Berücksichtigung einer vorliegenden Verschattung um mehr als 50% reduziert
-wird. *
+9
+
+730.101
+
+Kanton Schaffhausen
+
+Zur Winterstromproduktion sind bei Neubauten zusätzlich südlich orientierte Fassadenflächen ab 75 Prozent Globalstrahlung mindestens zur Hälfte
+des opaken Flächenanteils für die Eigenstromproduktion mittels Solarstromanlagen zu nutzen. Ausgenommen sind Fassadenflächen, deren Jahresertrag unter Berücksichtigung einer vorliegenden Verschattung um mehr als
+50 Prozent reduziert wird. *
 9
 
 Bei einem Heizungsersatz, unabhängig von tiefgreifenden Umbau- und
 Sanierungsmassnahmen, gilt die Vorbildfunktion bezüglich der Förderung
 der Nutzung erneuerbarer und umweltverträglich produzierter Energien als
 wahrgenommen, wenn die neue Anlage nicht mehr mit fossilen Brennstoffen
-betrieben wird. *
+betrieben wird. Bei einer Übergangslösung gemäss § 26d Abs. 7 beträgt der
+Anteil an Schweizer Biogas oder Schweizer Bioöl 100 Prozent. *
 10
-
-8
-
-Kanton Schaffhausen
-
-730.101
 
 4 Anforderungen an haustechnische Anlagen
 § 17 *
@@ -488,11 +566,16 @@ Der Neueinbau einer direktelektrischen Erwärmung des Brauchwarmwassers ist in W
 a)
 b)
 
+10
+
 das Brauchwarmwasser während der Heizperiode mit dem Wärmeerzeuger für die Raumheizung erwärmt oder vorgewärmt wird oder
 das Brauchwarmwasser primär mittels erneuerbarer Energie oder
 nicht anders nutzbarer Abwärme erwärmt wird
 
+Kanton Schaffhausen
 § 17b *
+
+730.101
 
 Ortsfeste elektrische Widerstandsheizungen
 
@@ -510,16 +593,12 @@ Sie dürfen nicht als Zusatzheizungen eingesetzt werden. Eine Heizung gilt
 als Zusatzheizung, wenn die Hauptheizung nicht den ganzen Leistungsbedarf decken kann.
 2
 
-9
-
-730.101
 § 17c *
 
-Kanton Schaffhausen
 Befreiung Ersatz dezentrale Elektroheizungen und Elektrowassererwärmer
 
-Von der Ersatzpflicht für dezentrale Elektroheizungen gemäss Art. 42f des
-Baugesetzes sind befreit:
+Von der Ersatzpflicht für dezentrale Elektroheizungen gemäss Art. 14 des
+Energiegesetzes sind befreit: *
 1
 
 1.
@@ -546,14 +625,18 @@ In Neubauten und tiefgreifenden Umbauten von Wohngebäuden sind mindestens eine 
 2
 
 In Neubauten und tiefgreifenden Umbauten von Nichtwohnbauten sowie
-Parkhäusern sind ab 10 Parkplätzen bei 20% der Parkplätze einsatzbereite
-Ladestellen gemäss Ausbaustufe «D» vorzunehmen. *
+Parkhäusern sind ab 10 Parkplätzen bei 20 Prozent der Parkplätze einsatzbereite Ladestellen gemäss Ausbaustufe «D» vorzunehmen. *
 3
 
-Bei bestehenden Parkhäusern und Parkplätzen im Sinne von Art. 39a
-Abs. 2 BauG sind zwei Prozent der Parkplätze gemäss der Ausbaustufe «D»
-auszurüsten.
+Bei bestehenden Parkhäusern und Parkplätzen im Sinne von Art. 11 Abs. 2
+des Energiegesetzes sind zwei Prozent der Parkplätze gemäss der Ausbaustufe «D» auszurüsten. *
 4
+
+11
+
+730.101
+
+Kanton Schaffhausen
 
 Eine bestehende Parkplatzsituation wird als Einheit beurteilt, wenn die einzelnen Parkplätze zusammenhängend angeordnet sind oder über ein
 gemeinsames Bewirtschaftungssystem verfügen.
@@ -561,14 +644,9 @@ gemeinsames Bewirtschaftungssystem verfügen.
 
 6
 
-10
-
 Mechanische Parkplätze sind von der Ausrüstungspflicht ausgenommen.
 
-Kanton Schaffhausen
 § 18
-
-730.101
 
 Wärmeverteilung und Wärmedämmung
 
@@ -612,9 +690,14 @@ Ausgenommen sind Räume, die überwiegend mittels träger Flächenheizungen mit 
 
 3
 
+12
+
 Die Abs. 1 und 2 gelten auch beim Ersatz des Wärmeerzeugers. *
 
+Kanton Schaffhausen
 § 20 *
+
+730.101
 
 Abwärmenutzung
 
@@ -622,12 +705,8 @@ Abwärme, die z.B. durch die Erzeugung von Kälte oder aus gewerblichen
 und industriellen Prozessen anfällt, ist im Areal zu nutzen, soweit dies technisch und betrieblich möglich und wirtschaftlich tragbar ist.
 1
 
-11
-
-730.101
 § 21 *
 
-Kanton Schaffhausen
 Abwärmenutzung bei Elektrizitätserzeugungsanlagen
 
 Die Abwärmenutzung von Elektrizitätserzeugungsanlagen, welche mit fossilen Brennstoffen betrieben werden, ist dann fachgerecht und möglichst
@@ -658,7 +737,8 @@ m²K einzuhalten.
 3
 
 Als ausrüstungspflichtige Neubauten und Gebäudegruppen im Sinne von
-Art. 42b des Baugesetzes gelten alle Bauten und Gebäudegruppen, für welche die Baubewilligung nach dem 1. April 2021 erteilt worden ist. *
+Art. 13 des Energiegesetzes gelten alle Bauten und Gebäudegruppen, für
+welche die Baubewilligung nach dem 1. April 2021 erteilt worden ist. *
 4
 
 Bei ausrüstungspflichtigen Bauten und Gebäudegruppen, für welche zwischen dem 1. April 2005 und dem 1. April 2021 die Baubewilligung erteilt
@@ -666,8 +746,12 @@ worden ist, ist der Wärmebedarf für Heizung und Warmwasser zu erfassen
 und verbrauchsabhängig abzurechnen. *
 5
 
+13
+
+730.101
 § 23 *
 
+Kanton Schaffhausen
 Befreiung VHKA
 
 Von der Ausrüstungs- und Abrechnungspflicht des Heizwärmebedarfs befreit sind Bauten und Gebäudegruppen:
@@ -675,18 +759,11 @@ Von der Ausrüstungs- und Abrechnungspflicht des Heizwärmebedarfs befreit sind 
 
 a)
 b)
-
-12
+§ 24
 
 deren installierte Wärmeerzeugerleistung (inkl. Warmwasser) weniger
 als 20 W/m² Energiebezugsfläche beträgt oder
 die den Minergie-Standard oder vergleichbare Standards einhalten
-
-Kanton Schaffhausen
-§ 24
-
-730.101
-
 Lüftungstechnische Anlagen
 
 Lüftungstechnische Anlagen mit Aussenluft und Fortluft sind mit einer Wärmerückgewinnung auszurüsten, welche einen Temperatur-Änderungsgrad
@@ -732,7 +809,12 @@ Nutzung oder verschiedene Betriebszeiten aufweisen, sind Einrichtungen zu
 installieren, die einen individuellen Betrieb ermöglichen.
 4
 
+14
+
+Kanton Schaffhausen
 § 24a *
+
+730.101
 
 Wärmedämmung von lüftungstechnischen Anlagen
 
@@ -743,30 +825,51 @@ Luftkanäle, Rohre und Geräte von Lüftungs- und Klimaanlagen sind gemäss Voll
 
 …*
 
-13
-
-730.101
 § 25 *
 
-Kanton Schaffhausen
 Kühlung, Befeuchtung und Entfeuchtung
 
 Klimaanlagen für die Aufrechterhaltung des Komforts sind in bestehenden
 Bauten so zu erstellen, dass entweder:
 1
 
+1. *
+2. *
+
+3. *
+
+der elektrische Leistungsbedarf für die Medienförderung und die Medienaufbereitung inklusiver allfälliger Kühlung, Befeuchtung, Entfeuchtung und Wasseraufbereitung 12 W/m² nicht überschreitet, oder
+die Kaltwassertemperaturen und die Leistungszahlen für die Kälteerzeugung sowie die Planung und der Betrieb einer allfälligen Befeuchtung gemäss Vollzugshilfe Nr. EN-110 der Energiefachstellenkonferenz erfolgt, oder
+eine Solarstromanlage installiert wird oder eine entsprechende Anlage bereits vorhanden ist, die nicht zur Einhaltung anderer energierechtlicher Vorgaben erforderlich ist. Die elektrische Leistung der
+Solarstromanlage entspricht mindestens jener zur Deckung des Kältebedarfs, mindestens aber 2 kW.
+
+Baubewilligungspflichtige Anlagen zur Kühlung, Befeuchtung und Entfeuchtung, die neu eingebaut werden, erfüllen die Anforderung, dass diese
+mit erneuerbarer Energie betrieben werden, entweder durch Erzeugung der
+dafür nötigen Elektrizität oder den Nachweis, dass entsprechende Herkunftsnachweise vorliegen. *
+2
+
+§ 25a *
+
+Effizienzanforderungen Rechenzentren
+
+Rechenzentren gemäss Art. 23 des Energiegesetzes haben mindestens
+nachfolgende Effizienzanforderungen zu erfüllen oder sind wie folgt zu zertifizieren:
+1
+
 1.
 2.
-
-der elektrische Leistungsbedarf für die Medienförderung und die Medienaufbereitung inklusiver allfälliger Kühlung, Befeuchtung, Entfeuchtung und Wasseraufbereitung 12 W/m² nicht überschreitet oder
-die Kaltwassertemperaturen und die Leistungszahlen für die Kälteerzeugung sowie die Planung und der Betrieb einer allfälligen Befeuchtung gemäss Vollzugshilfe Nr. EN-110 der Energiefachstellenkonferenz erfolgt
-
 § 26 *
 
+PUE+ ≤ 1.20, spätestens 3 Jahre nach Inbetriebnahme
+SDEA-Label Stufe Gold.
 …
 
+15
+
+730.101
 § 26a *
 
+Kanton Schaffhausen
 Elektrizitätsbedarf
 
 Bei Neubauten sowie erheblichen Umbauten und Umnutzungen, welche
@@ -775,37 +878,29 @@ gewerbliche oder öffentliche Nutzungen enthalten, ist für diese Flächen der
 Elektrizitätsbedarf folgendermassen einzuhalten:
 1
 
-1.
+1. *
 
 2.
 
 Beleuchtung: Einhaltung der Grenzwerte Energie oder Einhaltung der
 spezifischen installierten Leistung mittels EnFK-Berechnungswerkzeug basierend auf den Grenz- und Zielwerten der SIA-Norm 387/4,
-Ausgabe 2017; und
+Ausgabe 2023; und
 Kühlen, Be- und Entfeuchten: Bei Neubauten ist die benötigte Energie in der Berechnung gemäss § 11 zu berücksichtigen. Bei Umbauten und Umnutzungen ist entweder der elektrische Leistungsbedarf
 von 12 W/m² für Medienförderung, Aufbereitung, Kühlung, Be- und
 Entfeuchtung einzuhalten oder die Anlagen sind gemäss dem Stand
 der Technik Vollzugshilfe Nr. EN-110 der Energiefachstellenkonferenz auszuführen
 
-Alternativ zu Abs. 1 ist eine zu § 26f (Art. 42a Abs. 1bis des Baugesetzes)
-zusätzliche Elektrizitätserzeugungsanlage mit mindestens 10 W pro m²
-Energiebezugsfläche zu installieren. Die Obergrenze von 30 kW entfällt.
+Alternativ zu Abs. 1 ist eine zu § 26f (Art. 26 des Energiegesetzes) zusätzliche Elektrizitätserzeugungsanlage mit mindestens 10 W/m² Energiebezugsfläche zu installieren. *
 2
 
 § 26b *
 
 Beheizte Freiluftbäder
 
-Als Freiluftbäder gemäss Art. 42i des Baugesetzes gelten Wasserbecken
-mit einem Inhalt von mehr als 8 m³.
+Als Freiluftbäder gemäss Art. 18 des Energiegesetzes gelten Wasserbecken mit einem Inhalt von mehr als 8 m³. *
 1
 
-14
-
-Kanton Schaffhausen
 § 26c *
-
-730.101
 
 Heizungen im Freien
 
@@ -817,8 +912,8 @@ Rampen-, Rinnen- und Sitzplatzheizungen.
 
 Erneuerbare Energie beim Heizungsersatz
 
-Der Anteil gemäss Art. 42n Abs. 2 beträgt ab 1. Januar 2024 mindestens
-40%. *
+Der Anteil gemäss Art. 22 Abs. 2 des Energiegesetzes beträgt ab 1. Januar
+2024 mindestens 40%. *
 1
 
 Die Anforderung bezüglich erneuerbare Energie beim Heizungsersatz ist
@@ -826,17 +921,25 @@ erfüllt, wenn: *
 2
 
 1.
-2.
-3.
-4.
-5.
+
+16
 
 die fachgerechte Umsetzung einer Haupt-Standardlösung gemäss
 Anhang 4 (SL1 bis SL5) gewährleistet ist oder
+
+Kanton Schaffhausen
+2.
+3.
+4. *
+5.
+
+730.101
+
 die fachgerechte Umsetzung von drei oder vier Kombinations-Standardlösungen gemäss Anhang 4 (SL7 bis SL16) im Umfang gemäss
 § 26d Abs. 1 gewährleistet ist oder
 die Zertifizierung des Gebäudes nach Minergie ausgewiesen ist oder
-die Klasse B bei der Gebäudehülleneffizienz gemäss Gebäudeenergieausweis der Kantone (GEAK) erreicht ist oder
+die Klasse A, B, C oder D bei der Gebäudehülleneffizienz gemäss
+Gebäudeenergieausweis der Kantone (GEAK) erreicht ist oder
 für die betroffenen Bauten und Gebäudegruppen die Baubewilligung
 nach dem 1. Januar 2011 erteilt wurde
 
@@ -854,6 +957,21 @@ Die erneuerbaren flüssigen oder gasförmigen Brennstoffe sind mit mindestens 75
 Die Frist für die Umsetzung der gewählten Standardlösungen beträgt maximal drei Jahre, mit Ausnahme der SL15 und SL16, die zum Zeitpunkt der Inbetriebnahme des Heizungsersatzes zu vereinbaren und zu beziehen sind. *
 6
 
+Für die Haupt-Standardlösung SL3 (Fernwärmeanschluss) gilt eine Übergangsfrist von maximal 8 Jahren ab dem Zeitpunkt des Heizungsersatzes,
+falls der Fernwärmeanschluss noch nicht realisiert ist und folgende Bedingungen eingehalten werden: *
+7
+
+1.
+2.
+3.
+
+Es liegt ein Vertrag für den Anschluss an das zukünftige Wärmenetz
+mit Eintrag im Grundbuch vor.
+Es liegt ein Nachweis für den Bezug von Wärme aus mindestens 80
+Prozent Schweizer Biogas oder Schweizer Bioöl während der Übergangszeit vor.
+Ausserhalb des Altstadt-Gebiets liegt zusätzlich eine Baubewilligung
+für die Wärmezentrale des geplanten Wärmenetzes mit ausgewiesener Kapazität für die zu erschliessenden Liegenschaften vor.
+
 § 26e *
 
 …
@@ -866,11 +984,21 @@ Die im, auf oder am Gebäude installierte Elektrizitätserzeugungsanlage bei
 Neubauten muss mindestens 30 W pro m² Energiebezugsfläche leisten. *
 1
 
-15
+17
 
 730.101
 
 Kanton Schaffhausen
+
+Neubauten ohne Energiebezugsfläche nutzen ab einer anrechenbaren
+Gebäudefläche von 150 m² das solare Potenzial. Zu nutzen sind dabei
+Dachflächen ab einer Globalstrahlung von 85 Prozent (Anhang 7), wobei
+mindestens 60 Prozent der Dachfläche zu belegen ist. Flächen zur Erzeugung von Warmwasser (Solarthermie) werden dabei angerechnet. *
+1a
+
+Die Definition der anrechenbaren Gebäudefläche stützt sich auf Anhang 1
+Art. A1-8 des Baugesetzes ab. *
+1b
 
 Elektrizität aus Wärme-Kraft-Kopplungsanlagen kann nur berücksichtigt
 werden, wenn sie nicht zur Erfüllung der Anforderung an die Deckung des
@@ -902,6 +1030,112 @@ Stufe 2: Bei Eigenstromproduktion unter 15 W pro m² Energiebezugsfläche
 ist der Energiebedarf (Ehwlk) um 10.0 kWh/m²a zu senken. *
 3
 
+§ 26h *
+
+Anforderungen an umfassende Dachsanierungen
+
+Wird die Dachhaut umfassend saniert, sind Dachflächen ab einer anrechenbaren Gebäudefläche von 300 m² und einer Globalstrahlung von 85
+Prozent (Anhang 7) für die Eigenstromerzeugung zu nutzen.
+1
+
+2
+
+Es gelten folgende Mindestgrössen:
+
+1.
+
+18
+
+Bei Gebäuden mit Energiebezugsfläche muss die Solarstromanlage
+mindestens 30 W/m² Energiebezugsfläche leisten.
+
+Kanton Schaffhausen
+2.
+
+730.101
+
+Bei Gebäuden ohne Energiebezugsfläche ist mindestens 60 Prozent
+der Dachfläche zu belegen. Flächen zur Erzeugung von Warmwasser
+(Solarthermie) werden dabei angerechnet.
+
+§ 26i *
+
+Anforderung Eigenstromerzeugung bei Neubauten mit grossen
+Abwärmemengen
+
+Bei Neubauten gemäss Art. 23 des Energiegesetzes gilt das solare Potenzial als genutzt, wenn:
+1
+
+1.
+2.
+
+Dachflächen ab einer Globalstrahlung von 85 Prozent (Anhang 7) zu
+mindestens 60 Prozent der Dachfläche mit Solarmodulen belegt sind;
+und
+Fassadenflächen ab einer Globalstrahlung von 75 Prozent (Anhang
+7) zu mindestens 50 Prozent der opaken Fläche mit Solarmodulen
+belegt sind.
+
+4a Anforderungen an die Energieerzeugung *
+§ 26j *
+
+Solarstrom bei Infrastrukturanlagen
+
+Der Kanton nutzt das solare Potenzial der sich in seinem Besitz befindenden Infrastrukturanlagen bis 2035, sofern der Hauptzweck der Infrastruktur
+nicht eingeschränkt wird und die Globalstrahlung mindestens 75 Prozent im
+Vergleich zu einer horizontalen Fläche beträgt (Anhang 7). Ausgenommen
+sind Flächen, deren Jahresertrag durch Verschattung um mehr als 50 Prozent reduziert wird.
+1
+
+Als kantonale Infrastrukturanlagen gelten insbesondere Kantonsstrassen,
+Kunstbauten entlang von Kantonsstrassen sowie Parkplätze im Eigentum
+des Kantons.
+2
+
+§ 26k *
+
+Mitwirkung Windenergie
+
+Mit der Vorprüfung reichen Projektentwickler von Grosswindenergieanlagen ein Mitwirkungskonzept ein, das den möglichst frühzeitigen Einbezug
+und die Begleitung durch die kommunalen Behörden und die interessierte
+Bevölkerung dokumentiert. Das Mitwirkungskonzept wird vor Projektbeginn
+zusammen mit den Standortgemeinden, den Nachbargemeinden und dem
+Kanton erarbeitet.
+1
+
+19
+
+730.101
+
+Kanton Schaffhausen
+
+Das Mitwirkungskonzept stellt sicher, dass alle Vor- und Nachteile des geplanten Windparkvorhabens öffentlich zugänglich sind und die im Rahmen
+des Projektes gefällten Entscheide von allen Beteiligten eingesehen werden
+können.
+2
+
+§ 26l *
+
+Windzins
+
+Die schriftliche Vereinbarung zwischen dem Betreiber von Windenergieanlagen ab einer Gesamtnennleistung von 1'000 kW und den Standortgemeinden über die Höhe des zu entrichtenden Windzinses wird spätestens mit
+dem Baugesuch an die zuständige Baubewilligungsbehörde eingereicht.
+1
+
+§ 26m *
+
+Rückbau von Windenergieanlagen
+
+Der Rückbau von Windenergieanlagen wird dann fällig, wenn die Anlagen
+mehr als 12 Monate nicht mehr genutzt wurden oder die dauerhafte Stilllegung erklärt wurde.
+1
+
+Die Höhe der Finanzierungsabsicherung richtet sich nach den Kosten, die
+voraussichtlich für den Rückbau der Anlage, einschliesslich der Beseitigung
+der Bodenversiegelung, entstehen. Zu den Rückbaukosten gehören auch
+die Entsorgungs- und Transportkosten sowie die Mehrwertsteuer.
+2
+
 5 Vollzug
 § 27
 
@@ -923,14 +1157,14 @@ bei Neubauten spätestens aber vor Abnahme des Schnurgerüstes eingereicht werde
 die Art des Bauvorhabens dies erfordert.
 2
 
-16
+20
 
 Kanton Schaffhausen
 
 730.101
 
-Ein Minergie-Label zusammen mit den nachgewiesenen erhöhten Anforderungen an die Eigenstromproduktion gemäss § 26f EHV gilt als Nachweis.
-Dies kontrolliert und bestätigt die Zertifizierungsstelle Minergie. *
+Ein Minergie-Label zusammen mit den nachgewiesenen erhöhten Anforderungen an die Eigenstromproduktion gemäss § 26f gilt als Nachweis. Dies
+kontrolliert und bestätigt die Zertifizierungsstelle Minergie. *
 3
 
 § 27a *
@@ -979,11 +1213,11 @@ Die Kosten von Prüfungen und Kontrollen können der Bauherrschaft überbunden w
 
 Energieoptimierungsmassnahmen in Betriebstätten
 
-Unternehmen oder Institutionen mit Betriebsstätten gemäss Art. 42k des
-Baugesetzes müssen die energetische Optimierung ihres Energieverbrauchs nachweisen.
+Unternehmen oder Institutionen mit Betriebsstätten gemäss Art. 20 des
+Energiegesetzes müssen die energetische Optimierung ihres Energieverbrauchs nachweisen. *
 1
 
-17
+21
 
 730.101
 
@@ -995,10 +1229,12 @@ und nicht mit wesentlichen betrieblichen Nachteilen verbunden sind.
 2
 
 Die zuständige Behörde kann im Rahmen der vorgegebenen Ziele gemäss
-Art. 42k Abs. 2 des Baugesetzes mit einzelnen oder mit Gruppen von Unternehmen und Institutionen mittel- und langfristige Verbrauchsziele vereinbaren. Dabei werden die Effizienz des Energieeinsatzes zum Zeitpunkt der
+Art. 20 Abs. 2 des Energiegesetzes mit einzelnen oder mit Gruppen von Unternehmen und Institutionen mittel- und langfristige Verbrauchsziele vereinbaren. Dabei werden die Effizienz des Energieeinsatzes zum Zeitpunkt der
 Zielfestlegung und die absehbare technische und wirtschaftliche Entwicklung
-der Verbraucher mitberücksichtigt. Für die Dauer der Vereinbarung sind diese Betriebsstätten von der Einhaltung der Art. 42a, 42c, 42f bis j, 42n (Baugesetz) und §§ 10b, 11, 12, 13, 17, 17a, 17b, 18 bis 21, 24, 24a, 25, 26a bis
-26g (EHV) entbunden. Die zuständige Behörde kann die Vereinbarung aufheben, wenn die Verbrauchsziele nicht eingehalten werden.
+der Verbraucher mitberücksichtigt. Für die Dauer der Vereinbarung sind diese Betriebsstätten von der Einhaltung der Art. 10, 14 bis 19, 22, 24 des
+Energiegesetzes und §§ 10b, 11, 12, 13, 17, 17a, 17b, 18 bis 21, 24, 24a,
+25, 26a bis 26g dieser Verordnung entbunden. Die zuständige Behörde
+kann die Vereinbarung aufheben, wenn die Verbrauchsziele nicht eingehalten werden. *
 3
 
 Unternehmen oder Institutionen können sich zu Gruppen zusammenschliessen. Sie organisieren sich selbst und regeln die Aufnahme und den
@@ -1009,7 +1245,7 @@ Der Vollzug der Energieoptimierungsmassnahmen in Betriebsstätten obliegt dem Ba
 5
 
 Als wirtschaftlich zumutbar gelten Massnahmen mit einer Paybackzeit von
-maximal vier Jahren für Prozesse und acht Jahren bei der Gebäudeinfrastruktur.
+maximal sechs Jahren für Prozesse und zwölf Jahren bei der Gebäudeinfrastruktur. *
 6
 
 6 Schlussbestimmungen
@@ -1018,7 +1254,7 @@ maximal vier Jahren für Prozesse und acht Jahren bei der Gebäudeinfrastruktur.
 Widerhandlungen
 
 Übertretungen dieser Verordnung werden nach den Strafbestimmungen
-des Baugesetzes bestraft.
+von Art. 34 des Energiegesetzes bestraft. *
 1
 
 § 32
@@ -1029,7 +1265,7 @@ Unabhängig von einer Bestrafung kann die zuständige Bewilligungsinstanz
 die nachträgliche Befolgung der Bestimmungen dieser Verordnung verlangen.
 1
 
-18
+22
 
 730.101
 
@@ -1050,7 +1286,8 @@ Bewilligungspflichtige Vorhaben, für welche das Gesuch vor Inkrafttreten
 dieser Verordnung und der Gesetzesänderung eingereicht worden ist, werden nach bisherigem Recht beurteilt.
 1
 
-Der Zeitpunkt des Heizungsersatzes gemäss § 26d EHV wird mit dem ordentlichen Inbetriebnahme-Protokoll der fertiggestellten neuen Heizungsanlage beurteilt.
+Der Zeitpunkt des Heizungsersatzes gemäss § 26d wird mit dem ordentlichen Inbetriebnahme-Protokoll der fertiggestellten neuen Heizungsanlage
+beurteilt. *
 2
 
 Bewilligungspflichtige Vorhaben der öffentlichen Hand gemäss § 16a
@@ -1093,7 +1330,7 @@ I: Wohnen MFH
 
 Amtsblatt 2005, S. 261.
 
-19
+23
 
 730.101
 
@@ -1171,10 +1408,9 @@ G
 
 1
 
-Opake Bauteile gegen aussen (0.17 W/m²/K);
-Fenster (1.0 W/m²/K); Kontrollierte Wohnungslüftung
-
+Opake Bauteile gegen aussen (0.17 W/m²K);
 X
+Fenster (1.0 W/m²K); Kontrollierte Wohnungslüftung *
 
 X
 
@@ -1190,12 +1426,10 @@ X
 
 2
 
-Opake Bauteile gegen aussen (0.17 W/m²/K);
-Fenster (1.0 W/m²/K); Therm. Solaranlage für
-WW mit mind. 2% der EBF oder PV-Anlage mit
-zusätzlich 10 W/m² x EBF zur Grundanforderung
-
+Opake Bauteile gegen aussen (0.17 W/m²K);
 (X) (X) (X) (X) X
+Fenster (1.0 W/m²K); Therm. Solaranlage für
+WW mit mind. 2% der EBF oder Solarstromanlage mit zusätzlich 10 W/m² x EBF zur Grundanforderung *
 
 –
 
@@ -1239,8 +1473,8 @@ X
 
 4
 
-Opake Bauteile gegen aussen (0.15 W/m²/K);
-Fenster (0.8 W/m²/K)
+Opake Bauteile gegen aussen (0.15 W/m²K);
+Fenster (0.8 W/m²K) *
 
 (X) (X) (X) X
 
@@ -1252,24 +1486,21 @@ Fenster (0.8 W/m²/K)
 
 5
 
-Opake Bauteile gegen aussen (0.15 W/m²/K);
-Fenster (0.8 W/m²/K); Therm. Solaranlage für
-WW mit mind. 2% der EBF oder PV-Anlage mit
-zusätzlich 10 W/m² x EBF zur Grundanforderung
-
+Opake Bauteile gegen aussen (0.15 W/m²K);
 (X) (X) (X) (X) (X) X
+Fenster (0.8 W/m²K); Therm. Solaranlage für
+WW mit mind. 2% der EBF oder Solarstromanlage mit zusätzlich 10 W/m² x EBF zur Grundanforderung *
 
 -
 
 6
 
-Opake Bauteile gegen aussen (0.15 W/m²/K);
-Fenster (0.8 W/m²/K); Kontrollierte Wohnungslüftung; Therm. Solaranlage für H+WW mit
-mind. 7% der EBF oder PV-Anlage mit zusätzlich 35 W/m² x EBF zur Grundanforderung
-
+Opake Bauteile gegen aussen (0.15 W/m²K);
 (X) (X) (X) (X) (X) (X) X
+Fenster (0.8 W/m²K); Kontrollierte Wohnungslüftung; Therm. Solaranlage für H+WW mit mind.
+7% der EBF oder Solarstromanlage mit zusätzlich 35 W/m² x EBF zur Grundanforderung *
 
-20
+24
 
 730.101
 
@@ -1353,7 +1584,7 @@ a)
 
 keine fossilen oder direktelektrischen Wärmeerzeuger für Heizung
 und Warmwasser
-21
+25
 
 730.101
 b)
@@ -1400,7 +1631,7 @@ e)
 
 f)
 
-22
+26
 
 SL1: Wärmepumpe mit Erdsonde, Wasser- oder Aussenluft: Elektrisch angetriebene Wärmepumpe für Heizung und Warmwasser
 ganzjährig
@@ -1422,57 +1653,57 @@ Kombinations-Standardlösungen, drei bis vier Lösungen (SL7 bis SL16)
 sind umzusetzen:
 2
 
-a)
-b)
+a) *
+b) *
 
-c)
-d)
-e)
+c) *
+d) *
+e) *
 
-f)
+f) *
 
-g)
-h)
+g) *
 
-i)
+h) *
 
 SL7: Ersatz der Fenster entlang der thermischen Gebäudehülle: UWert Glas neue Fenster ≤ 0.7 W/m²K; anrechenbarer erneuerbarer
-Anteil 10%
+Anteil 10 Prozent
 SL8: Wärmedämmung von Fassade und/oder Dach: U-Wert neue
-Fassade / Dach / Estrichboden ≤ 0.2 W/m²K, sanierte Fläche mindestens 0.5 m² pro m² Energiebezugsfläche; anrechenbarer erneuerbarer Anteil 10%
+Fassade / Dach / Estrichboden ≤ 0.2 W/m²K, sanierte Fläche mindestens 0.5 m² pro m² Energiebezugsfläche; anrechenbarer erneuerbarer Anteil 10 Prozent
 SL9: Thermische Sonnenkollektoren für die Warmwassererwärmung:
-Solaranlage: mindestens 2% der Energiebezugsfläche; anrechenbarer erneuerbarer Anteil 10%
-SL10: Warmwasserwärmepumpe mit Solarstromanlage: Wärmepumpenboiler und Solarstromanlage mit mindestens 5 W pro m² Energiebezugsfläche; anrechenbarer erneuerbarer Anteil 10%
+Solaranlage: mindestens 2 Prozent der Energiebezugsfläche; anrechenbarer erneuerbarer Anteil 10 Prozent
+SL10: Warmwasserwärmepumpe mit Solarstromanlage: Wärmepumpenboiler und Solarstromanlage mit mindestens 5 W/m² Energiebezugsfläche; anrechenbarer erneuerbarer Anteil 10 Prozent
 SL11: Kontrollierte Wohnungslüftung: Neu-Einbau einer kontrollierten
-Wohnungslüftung mit Wärmerückgewinnung (Wirkungsgrad mindestens 70%) und versorgt mindestens 90% der bestehenden Energiebezugsfläche; anrechenbarer erneuerbarer Anteil 10%
+Wohnungslüftung mit Wärmerückgewinnung (Wirkungsgrad mindestens 70 Prozent) und versorgt mindestens 90 Prozent der bestehenden Energiebezugsfläche; anrechenbarer erneuerbarer Anteil 10 Prozent
 SL12: Mit Erdgas angetriebene Wärmepumpe: für Heizung und
-Warmwasser ganzjährig, entweder monovalent oder bivalent mit mindestens 50% des Leistungsbedarfs und einem Wirkungsgrad von
-mindestens 120%; anrechenbarer erneuerbarer Anteil 10%
+Warmwasser ganzjährig, entweder monovalent oder bivalent mit mindestens 50 Prozent des Leistungsbedarfs und einem Wirkungsgrad
+von mindestens 120 Prozent; anrechenbarer erneuerbarer Anteil 10
+Prozent
 SL13: Wärmekraftkopplung: elektrischer Wirkungsgrad mindestens
-25% und für mindestens 60% des Wärmebedarfs für Heizung und
-Warmwasser; anrechenbarer erneuerbarer Anteil 10%
+25 Prozent und für mindestens 60 Prozent des Wärmebedarfs für
+Heizung und Warmwasser; anrechenbarer erneuerbarer Anteil 10
+Prozent
 SL14: Grundlast-Wärmeerzeuger erneuerbar mit bivalent betriebenem fossilem Spitzenkessel: Mit erneuerbaren Energien automatisch
 betriebener Grundlast-Wärmeerzeuger (Holzschnitzel, Pellets, Erdwärme, Grundwasser oder Aussenluft) mit einer Wärmeleistung von
-mindestens 25% der im Auslegungsfall notwendigen Wärmeleistung,
-ergänzt mit fossilem Brennstoff bivalent betriebener Spitzenlast-Wärmeerzeuger für Heizung und Warmwasser ganzjährig; anrechenbarer
-erneuerbarer Anteil 10%
-SL15: Bezugsvereinbarung für leitungsgebundene gasförmige Brennstoffe (CH) mit dem EVU. Erneuerbarer Anteil zunächst 10%, dieser
-wird mit vorgegebenem nationalen Gewichtungsfaktor der Konferenz
-Kantonaler Energiedirektoren berechnet (aktuell 0.5), hier 20%
-Schweizer Biogas, ab 1. April 2021; anrechenbarer erneuerbarer Anteil 10%
+mindestens 25 Prozent der im Auslegungsfall notwendigen Wärmeleistung, ergänzt mit fossilem Brennstoff bivalent betriebener Spitzenlast-Wärmeerzeuger für Heizung und Warmwasser ganzjährig; anrechenbarer erneuerbarer Anteil 10 Prozent
 
-23
+27
 
 730.101
-j)
+i) *
+
+j) *
 
 Kanton Schaffhausen
 
-SL16: Bezugsvereinbarung für leitungsgebundene gasförmige Brennstoffe (CH) mit dem EVU. Erneuerbarer Anteil zunächst 20%, dieser
-wird mit vorgegebenem nationalen Gewichtungsfaktor der Konferenz
-Kantonaler Energiedirektoren berechnet (aktuell 0.5), hier 40%
-Schweizer Biogas ab 1. Januar 2024; anrechenbarer erneuerbarer
-Anteil 20%
+SL15: Bezugsvereinbarung für leitungsgebundene gasförmige Brennstoffe (CH) mit dem EVU. Erneuerbarer Anteil zunächst 10 Prozent,
+dieser wird mit vorgegebenem nationalen Gewichtungsfaktor der
+Konferenz Kantonaler Energiedirektoren berechnet (aktuell 0.5), hier
+20 Prozent Schweizer Biogas, ab 1. April 2021; anrechenbarer erneuerbarer Anteil 10 Prozent
+SL16: Bezugsvereinbarung für leitungsgebundene gasförmige Brennstoffe (CH) mit dem EVU. Erneuerbarer Anteil zunächst 20 Prozent,
+dieser wird mit vorgegebenem nationalen Gewichtungsfaktor der
+Konferenz Kantonaler Energiedirektoren berechnet (aktuell 0.5), hier
+40 Prozent Schweizer Biogas ab 1. Januar 2024; anrechenbarer erneuerbarer Anteil 20 Prozent
 
 A4a … *
 A4b … *
@@ -1486,33 +1717,34 @@ Zusammenstellung der geltenden Normen und Richtlinien:
 a)
 b)
 c)
-d)
+d) *
 e)
-f)
-g)
-h)
-i)
-j)
-24
+f) *
+
+28
 
 SIA-Norm 180 «Wärmeschutz, Feuchteschutz und Raumklima in Gebäuden», Ausgabe 2014
 SIA-Norm 380 «Grundlagen für energetische Berechnungen von Gebäuden», Ausgabe 2022
 SIA-Norm 380/1 «Heizwärmebedarf», Ausgabe 2016
-SIA-Norm 382/1 «Lüftungs- und Klimaanlagen - Allgemeine Grundlagen und Anforderungen», Ausgabe 2014
+SIA-Norm 382/1 «Lüftungs- und Klimaanlagen - Allgemeine Grundlagen und Anforderungen», Ausgabe 2025
 SIA-Norm 384/1 «Heizungsanlagen in Gebäuden - Grundlagen und
 Anforderungen», Ausgabe 2022
-SIA Norm 387/4 «Elektrizität in Gebäuden – Beleuchtung: Berechnung und Anforderungen», Ausgabe 2017
+SIA Norm 387/4 «Elektrizität in Gebäuden – Beleuchtung: Berechnung und Anforderungen», Ausgabe 2023
+
+Kanton Schaffhausen
+g)
+h)
+i)
+j)
+k)
+
+730.101
+
 SIA-Merkblatt 2024 «Raumnutzungsdaten für Energie- und Gebäudetechnik», Ausgabe 2021
 SIA-Merkblatt 2028 «Klimadaten für Bauphysik, Energie- und Gebäudetechnik», Ausgabe 2010
 SIA-Merkblatt 2040 «SIA-Effizienzpfad Energie», Ausgabe 2017
 SIA-Merkblatt 2060 «Infrastruktur für Elektrofahrzeuge in Gebäuden»,
 Ausgabe 2020
-
-Kanton Schaffhausen
-k)
-
-730.101
-
 Vollzugshilfen der Konferenz kantonaler Energiefachstellen
 
 A6 Anhang 6: Anstalten des öffentlichen Rechts *
@@ -1537,310 +1769,265 @@ Schaffhauser Kantonalbank
 Sonderschulen Schaffhausen
 Pädagogische Hochschule PHSH
 
+29
+
+730.101
+
+Kanton Schaffhausen
+
 A7 Anhang 7: Globalstrahlung *
 § A7-1 *
 Globalstrahlung in Abhängigkeit zur Situation (Dach oder Fassade), Dachneigung und Ausrichtung:
 1
 
-25
-
-730.101
 2
 
-26
+30
 
 Neigungswinkel in Grad:
-
-Kanton Schaffhausen
 
 730.101
 
 Kanton Schaffhausen
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
+Beschluss Inkrafttreten Element
 
 Änderung
 
 Fundstelle
 
-15.02.2005
-
-01.04.2005
+15.02.2005 01.04.2005
 
 Erlass
 
-Erstfassung
+Erstfassung Abl. 2005, S. 261
 
-Abl. 2005, S. 261
-
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 §2
 
-totalrevidiert
+totalrevidiert Abl. 2010, S.
+1837
 
-Abl. 2010, S. 1837
-
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 §3
 
-totalrevidiert
+totalrevidiert Abl. 2010, S.
+1837
 
-Abl. 2010, S. 1837
-
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 §4
 
-totalrevidiert
+totalrevidiert Abl. 2010, S.
+1837
 
-Abl. 2010, S. 1837
-
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 6 Abs. 1
 
 geändert
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 10a
 
 eingefügt
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 14
 
-totalrevidiert
+totalrevidiert Abl. 2010, S.
+1837
 
-Abl. 2010, S. 1837
-
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 15 Abs. 2
 
 geändert
 
-Abl. 2010, S. 1837
-
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 16
 
-totalrevidiert
+totalrevidiert Abl. 2010, S.
+1837
 
-Abl. 2010, S. 1837
-
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 16a
 
 eingefügt
 
-Abl. 2010, S. 1837
-
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 17
 
-totalrevidiert
+totalrevidiert Abl. 2010, S.
+1837
 
-Abl. 2010, S. 1837
-
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 17a
 
 eingefügt
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 17b
 
 eingefügt
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 18 Abs. 1
 
 geändert
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 19 Abs. 3
 
 eingefügt
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 21
 
-totalrevidiert
+totalrevidiert Abl. 2010, S.
+1837
 
-Abl. 2010, S. 1837
-
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 22
 
-totalrevidiert
+totalrevidiert Abl. 2010, S.
+1837
 
-Abl. 2010, S. 1837
-
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 24 Abs. 1
 
 geändert
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 24 Abs. 2
 
 geändert
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 24a
 
 eingefügt
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
-14.12.2010
+Abl. 2010, S.
+1837
 
-01.01.2011
+Abl. 2010, S.
+1837
+
+31
+
+730.101
+
+Kanton Schaffhausen
+
+Beschluss Inkrafttreten Element
+
+Änderung
+
+14.12.2010 01.01.2011
 
 § 26
 
-aufgehoben
+aufgehoben Abl. 2010, S.
+1837
 
-Abl. 2010, S. 1837
-
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 26a
 
 eingefügt
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 26b
 
 eingefügt
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 26c
 
 eingefügt
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 26d
 
 eingefügt
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 27a
 
 eingefügt
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 § 28
 
-totalrevidiert
+totalrevidiert Abl. 2010, S.
+1837
 
-Abl. 2010, S. 1837
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 3 Abs. 2
 
@@ -1848,9 +2035,7 @@ geändert
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 4 Abs. 1
 
@@ -1858,9 +2043,7 @@ geändert
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 10 Abs. 1
 
@@ -1868,9 +2051,7 @@ geändert
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 10a Abs. 2
 
@@ -1878,9 +2059,7 @@ geändert
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 10a Abs. 3
 
@@ -1888,25 +2067,7 @@ geändert
 
 Abl. 2021, S. 395
 
-27
-
-730.101
-
-Kanton Schaffhausen
-
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 10b
 
@@ -1914,49 +2075,31 @@ eingefügt
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 11
 
-totalrevidiert
+totalrevidiert Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 12
 
-totalrevidiert
+totalrevidiert Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 13
 
-totalrevidiert
+totalrevidiert Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 16
 
-totalrevidiert
+totalrevidiert Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 16a Abs. 3
 
@@ -1964,9 +2107,7 @@ geändert
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 16a Abs. 4
 
@@ -1974,9 +2115,7 @@ eingefügt
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 16a Abs. 5
 
@@ -1984,9 +2123,7 @@ eingefügt
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 16a Abs. 6
 
@@ -1994,9 +2131,7 @@ eingefügt
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 17 Abs. 1
 
@@ -2004,19 +2139,13 @@ geändert
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 17 Abs. 2
 
-aufgehoben
+aufgehoben Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 17a Abs. 1
 
@@ -2024,9 +2153,7 @@ geändert
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 17c
 
@@ -2034,9 +2161,7 @@ eingefügt
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 17d
 
@@ -2044,9 +2169,7 @@ eingefügt
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 18 Abs. 1a
 
@@ -2054,9 +2177,7 @@ eingefügt
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 18 Abs. 2
 
@@ -2064,39 +2185,38 @@ geändert
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 18 Abs. 4
 
-aufgehoben
+aufgehoben Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 18 Abs. 5
 
-aufgehoben
+aufgehoben Abl. 2021, S. 395
 
-Abl. 2021, S. 395
+32
 
-02.03.2021
+Fundstelle
 
-01.04.2021
+730.101
+
+Kanton Schaffhausen
+Beschluss Inkrafttreten Element
+
+Änderung
+
+02.03.2021 01.04.2021
 
 § 18 Abs. 6
 
-aufgehoben
+aufgehoben Abl. 2021, S. 395
 
-Abl. 2021, S. 395
+Fundstelle
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 21 Abs. 1
 
@@ -2104,9 +2224,7 @@ geändert
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 21 Abs. 2
 
@@ -2114,19 +2232,13 @@ geändert
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 22 Abs. 1
 
-aufgehoben
+aufgehoben Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 22 Abs. 2
 
@@ -2134,9 +2246,7 @@ geändert
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 22 Abs. 4
 
@@ -2144,9 +2254,7 @@ geändert
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 22 Abs. 5
 
@@ -2154,69 +2262,43 @@ eingefügt
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 23
 
-totalrevidiert
+totalrevidiert Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 24a Abs. 1
 
 geändert
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 24a Abs. 2
 
-aufgehoben
+aufgehoben Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 25
 
-totalrevidiert
+totalrevidiert Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 26a
 
-totalrevidiert
+totalrevidiert Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 26d
 
-totalrevidiert
+totalrevidiert Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 26e
 
@@ -2224,9 +2306,7 @@ eingefügt
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 26f
 
@@ -2234,9 +2314,7 @@ eingefügt
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 26g
 
@@ -2244,9 +2322,7 @@ eingefügt
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 27 Abs. 3
 
@@ -2254,24 +2330,7 @@ geändert
 
 Abl. 2021, S. 395
 
-28
-
-730.101
-
-Kanton Schaffhausen
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 27b
 
@@ -2279,403 +2338,887 @@ eingefügt
 
 Abl. 2021, S. 395
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 28 Abs. 4
 
-aufgehoben
+aufgehoben Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 30
 
-totalrevidiert
+totalrevidiert Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § 34
 
-totalrevidiert
+totalrevidiert Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 Titel A1
 
 geändert
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § A1-1
 
-totalrevidiert
+totalrevidiert Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 Titel A4a
 
-aufgehoben
+aufgehoben Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 Titel A4b
 
-aufgehoben
+aufgehoben Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 Titel A4c
 
-aufgehoben
+aufgehoben Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 Titel A6
 
 geändert
 
-Abl. 2021, S. 395
-
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 § A6-1
 
-totalrevidiert
+totalrevidiert Abl. 2021, S. 395
 
-Abl. 2021, S. 395
-
-28.11.2023
-
-01.01.2024
+28.11.2023 01.01.2024
 
 § 16a Abs. 1
 
 geändert
 
-Abl. 2023, S. 2070
+Abl. 2023, S.
+2070
 
-28.11.2023
-
-01.01.2024
+28.11.2023 01.01.2024
 
 § 16a Abs. 5
 
 geändert
 
-Abl. 2023, S. 2070
+Abl. 2023, S.
+2070
 
-28.11.2023
-
-01.01.2024
+28.11.2023 01.01.2024
 
 § 16a Abs. 7
 
 eingefügt
 
-Abl. 2023, S. 2070
+Abl. 2023, S.
+2070
 
-28.11.2023
-
-01.01.2024
+28.11.2023 01.01.2024
 
 § 16a Abs. 8
 
 eingefügt
 
-Abl. 2023, S. 2070
+Abl. 2023, S.
+2070
 
-28.11.2023
+Abl. 2021, S. 395
 
-01.01.2024
+Abl. 2021, S. 395
 
-§ 16a Abs. 9
+Abl. 2021, S. 395
 
-eingefügt
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-§ 16a Abs. 10
-
-eingefügt
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-§ 17d Abs. 3
-
-geändert
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-§ 20
-
-totalrevidiert
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-§ 26d Abs. 1
-
-geändert
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-§ 26d Abs. 2
-
-geändert
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-§ 26d Abs. 6
-
-geändert
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-§ 26e
-
-aufgehoben
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-§ 26f Abs. 1
-
-geändert
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-§ 26f Abs. 3
-
-geändert
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-§ 26g Abs. 2
-
-geändert
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-§ 26g Abs. 3
-
-geändert
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-§ 34 Abs. 3
-
-eingefügt
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-§ 34 Abs. 4
-
-eingefügt
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-Titel A2
-
-geändert
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-§ A2-1
-
-totalrevidiert
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-Titel A3
-
-geändert
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-§ A3-1
-
-totalrevidiert
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-Titel A4
-
-geändert
-
-Abl. 2023, S. 2070
-
-28.11.2023
-
-01.01.2024
-
-§ A4-1
-
-totalrevidiert
-
-Abl. 2023, S. 2070
-
-29
+33
 
 730.101
 
 Kanton Schaffhausen
 
-Beschluss
-
-Inkrafttreten
-
-Element
+Beschluss Inkrafttreten Element
 
 Änderung
 
 Fundstelle
 
-28.11.2023
+28.11.2023 01.01.2024
 
-01.01.2024
+§ 16a Abs. 9
+
+eingefügt
+
+Abl. 2023, S.
+2070
+
+28.11.2023 01.01.2024
+
+§ 16a Abs. 10
+
+eingefügt
+
+Abl. 2023, S.
+2070
+
+28.11.2023 01.01.2024
+
+§ 17d Abs. 3
+
+geändert
+
+Abl. 2023, S.
+2070
+
+28.11.2023 01.01.2024
+
+§ 20
+
+totalrevidiert Abl. 2023, S.
+2070
+
+28.11.2023 01.01.2024
+
+§ 26d Abs. 1
+
+geändert
+
+Abl. 2023, S.
+2070
+
+28.11.2023 01.01.2024
+
+§ 26d Abs. 2
+
+geändert
+
+Abl. 2023, S.
+2070
+
+28.11.2023 01.01.2024
+
+§ 26d Abs. 6
+
+geändert
+
+Abl. 2023, S.
+2070
+
+28.11.2023 01.01.2024
+
+§ 26e
+
+aufgehoben Abl. 2023, S.
+2070
+
+28.11.2023 01.01.2024
+
+§ 26f Abs. 1
+
+geändert
+
+Abl. 2023, S.
+2070
+
+28.11.2023 01.01.2024
+
+§ 26f Abs. 3
+
+geändert
+
+Abl. 2023, S.
+2070
+
+28.11.2023 01.01.2024
+
+§ 26g Abs. 2
+
+geändert
+
+Abl. 2023, S.
+2070
+
+28.11.2023 01.01.2024
+
+§ 26g Abs. 3
+
+geändert
+
+Abl. 2023, S.
+2070
+
+28.11.2023 01.01.2024
+
+§ 34 Abs. 3
+
+eingefügt
+
+Abl. 2023, S.
+2070
+
+28.11.2023 01.01.2024
+
+§ 34 Abs. 4
+
+eingefügt
+
+Abl. 2023, S.
+2070
+
+28.11.2023 01.01.2024
+
+Titel A2
+
+geändert
+
+Abl. 2023, S.
+2070
+
+28.11.2023 01.01.2024
+
+§ A2-1
+
+totalrevidiert Abl. 2023, S.
+2070
+
+28.11.2023 01.01.2024
+
+Titel A3
+
+geändert
+
+28.11.2023 01.01.2024
+
+§ A3-1
+
+totalrevidiert Abl. 2023, S.
+2070
+
+28.11.2023 01.01.2024
+
+Titel A4
+
+geändert
+
+28.11.2023 01.01.2024
+
+§ A4-1
+
+totalrevidiert Abl. 2023, S.
+2070
+
+28.11.2023 01.01.2024
 
 Titel A5
 
 geändert
 
-Abl. 2023, S. 2070
+34
 
-28.11.2023
+Abl. 2023, S.
+2070
 
-01.01.2024
+Abl. 2023, S.
+2070
+
+Abl. 2023, S.
+2070
+
+730.101
+
+Kanton Schaffhausen
+Beschluss Inkrafttreten Element
+
+Änderung
+
+28.11.2023 01.01.2024
 
 § A5-1
 
-totalrevidiert
+totalrevidiert Abl. 2023, S.
+2070
 
-Abl. 2023, S. 2070
+Fundstelle
 
-28.11.2023
-
-01.01.2024
+28.11.2023 01.01.2024
 
 Titel A7
 
 eingefügt
 
-Abl. 2023, S. 2070
+Abl. 2023, S.
+2070
 
-28.11.2023
-
-01.01.2024
+28.11.2023 01.01.2024
 
 § A7-1
 
 eingefügt
 
-Abl. 2023, S. 2070
+Abl. 2023, S.
+2070
 
-30
+09.09.2025 01.01.2026
+
+Erlasstitel
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+Ingress
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 4a
+
+eingefügt
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 6a
+
+eingefügt
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 10a Abs. 2
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 10a Abs. 3
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 10a Abs. 4
+
+eingefügt
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 10b Abs. 2
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 12 Abs. 1
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 12 Abs. 2
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 13 Abs. 1
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 14 Abs. 2, c)
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 14 Abs. 3, a)
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 16a Abs. 4
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 16a Abs. 5
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 16a Abs. 7
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 16a Abs. 8
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 16a Abs. 9
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 16a Abs. 10
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 17c Abs. 1
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 17d Abs. 3
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 17d Abs. 4
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 22 Abs. 4
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 25 Abs. 1, 1.
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 25 Abs. 1, 2.
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 25 Abs. 1, 3.
+
+eingefügt
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 25 Abs. 2
+
+eingefügt
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 25a
+
+eingefügt
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 26a Abs. 1, 1.
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 26a Abs. 2
+
+geändert
+
+2025-19
+
+35
+
+730.101
+
+Kanton Schaffhausen
+
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+09.09.2025 01.01.2026
+
+§ 26b Abs. 1
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 26d Abs. 1
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 26d Abs. 7
+
+eingefügt
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 26f Abs. 1a
+
+eingefügt
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 26f Abs. 1b
+
+eingefügt
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 26h
+
+eingefügt
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 26i
+
+eingefügt
+
+2025-19
+
+09.09.2025 01.01.2026
+
+Titel 4a
+
+eingefügt
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 26j
+
+eingefügt
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 26k
+
+eingefügt
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 26l
+
+eingefügt
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 26m
+
+eingefügt
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 27 Abs. 3
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 30 Abs. 1
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 30 Abs. 3
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 30 Abs. 6
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 31 Abs. 1
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ 34 Abs. 2
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ A2-1 Abs. 1, Tabelle, "1" / "Bauteil / Anforderung"
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ A2-1 Abs. 1, Tabelle, "2" / "Bauteil / Anforderung"
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ A2-1 Abs. 1, Tabelle, "4" / "Bauteil / Anforderung"
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ A2-1 Abs. 1, Tabelle, "5" / "Bauteil / Anforderung"
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ A2-1 Abs. 1, Tabelle, "6" / "Bauteil / Anforderung"
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ A4-1 Abs. 2, a)
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ A4-1 Abs. 2, b)
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ A4-1 Abs. 2, c)
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ A4-1 Abs. 2, d)
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ A4-1 Abs. 2, e)
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ A4-1 Abs. 2, f)
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ A4-1 Abs. 2, g)
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ A4-1 Abs. 2, h)
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ A4-1 Abs. 2, i)
+
+geändert
+
+2025-19
+
+36
+
+730.101
+
+Kanton Schaffhausen
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+09.09.2025 01.01.2026
+
+§ A4-1 Abs. 2, j)
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ A5-1 Abs. 1, d)
+
+geändert
+
+2025-19
+
+09.09.2025 01.01.2026
+
+§ A5-1 Abs. 1, f)
+
+geändert
+
+2025-19
+
+16.12.2025 01.01.2026
+
+§ 26d Abs. 2, 4.
+
+geändert
+
+2025-36
+
+37
 
 730.101
 
@@ -2684,89 +3227,93 @@ Kanton Schaffhausen
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
+Beschluss Inkrafttreten Änderung
 
 Erlass
 
-15.02.2005
+15.02.2005 01.04.2005
 
-01.04.2005
+Erstfassung Abl. 2005, S. 261
 
-Erstfassung
+Erlasstitel
 
-Abl. 2005, S. 261
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+Ingress
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
 
 §2
 
-14.12.2010
+14.12.2010 01.01.2011
 
-01.01.2011
-
-totalrevidiert
-
-Abl. 2010, S. 1837
+totalrevidiert Abl. 2010, S.
+1837
 
 §3
 
-14.12.2010
+14.12.2010 01.01.2011
 
-01.01.2011
-
-totalrevidiert
-
-Abl. 2010, S. 1837
+totalrevidiert Abl. 2010, S.
+1837
 
 § 3 Abs. 2
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 geändert
-
-Abl. 2021, S. 395
 
 §4
 
-14.12.2010
+14.12.2010 01.01.2011
 
-01.01.2011
-
-totalrevidiert
-
-Abl. 2010, S. 1837
+totalrevidiert Abl. 2010, S.
+1837
 
 § 4 Abs. 1
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 geändert
 
 Abl. 2021, S. 395
 
+§ 4a
+
+09.09.2025 01.01.2026
+
+eingefügt
+
+2025-19
+
 § 6 Abs. 1
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 geändert
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
+
+§ 6a
+
+09.09.2025 01.01.2026
+
+eingefügt
+
+2025-19
 
 § 10 Abs. 1
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 geändert
 
@@ -2774,19 +3321,32 @@ Abl. 2021, S. 395
 
 § 10a
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 eingefügt
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
 § 10a Abs. 2
 
-02.03.2021
+02.03.2021 01.04.2021
 
-01.04.2021
+geändert
+
+Abl. 2021, S. 395
+
+§ 10a Abs. 2
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ 10a Abs. 3
+
+02.03.2021 01.04.2021
 
 geändert
 
@@ -2794,119 +3354,159 @@ Abl. 2021, S. 395
 
 § 10a Abs. 3
 
-02.03.2021
-
-01.04.2021
+09.09.2025 01.01.2026
 
 geändert
 
-Abl. 2021, S. 395
+2025-19
+
+§ 10a Abs. 4
+
+09.09.2025 01.01.2026
+
+eingefügt
+
+2025-19
 
 § 10b
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 eingefügt
 
 Abl. 2021, S. 395
+
+§ 10b Abs. 2
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
 
 § 11
 
-02.03.2021
+02.03.2021 01.04.2021
 
-01.04.2021
-
-totalrevidiert
-
-Abl. 2021, S. 395
+totalrevidiert Abl. 2021, S. 395
 
 § 12
 
-02.03.2021
+02.03.2021 01.04.2021
 
-01.04.2021
+totalrevidiert Abl. 2021, S. 395
 
-totalrevidiert
+§ 12 Abs. 1
 
-Abl. 2021, S. 395
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ 12 Abs. 2
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
 
 § 13
 
-02.03.2021
+02.03.2021 01.04.2021
 
-01.04.2021
+totalrevidiert Abl. 2021, S. 395
 
-totalrevidiert
+§ 13 Abs. 1
 
-Abl. 2021, S. 395
+09.09.2025 01.01.2026
+
+geändert
 
 § 14
 
-14.12.2010
+14.12.2010 01.01.2011
 
-01.01.2011
+totalrevidiert Abl. 2010, S.
+1837
 
-totalrevidiert
+§ 14 Abs. 2, c)
 
-Abl. 2010, S. 1837
-
-§ 15 Abs. 2
-
-14.12.2010
-
-01.01.2011
+09.09.2025 01.01.2026
 
 geändert
 
-Abl. 2010, S. 1837
+38
 
-§ 16
-
-14.12.2010
-
-01.01.2011
-
-totalrevidiert
-
-Abl. 2010, S. 1837
-
-§ 16
-
-02.03.2021
-
-01.04.2021
-
-totalrevidiert
+Fundstelle
 
 Abl. 2021, S. 395
 
-§ 16a
+2025-19
 
-14.12.2010
+2025-19
 
-01.01.2011
+730.101
 
-eingefügt
+Kanton Schaffhausen
+Element
 
-Abl. 2010, S. 1837
+Beschluss Inkrafttreten Änderung
 
-§ 16a Abs. 1
+Fundstelle
 
-28.11.2023
+§ 14 Abs. 3, a)
 
-01.01.2024
+09.09.2025 01.01.2026
 
 geändert
 
-Abl. 2023, S. 2070
+2025-19
+
+§ 15 Abs. 2
+
+14.12.2010 01.01.2011
+
+geändert
+
+Abl. 2010, S.
+1837
+
+§ 16
+
+14.12.2010 01.01.2011
+
+totalrevidiert Abl. 2010, S.
+1837
+
+§ 16
+
+02.03.2021 01.04.2021
+
+totalrevidiert Abl. 2021, S. 395
+
+§ 16a
+
+14.12.2010 01.01.2011
+
+eingefügt
+
+Abl. 2010, S.
+1837
+
+§ 16a Abs. 1
+
+28.11.2023 01.01.2024
+
+geändert
+
+Abl. 2023, S.
+2070
 
 § 16a Abs. 3
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 geändert
 
@@ -2914,39 +3514,48 @@ Abl. 2021, S. 395
 
 § 16a Abs. 4
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 eingefügt
 
 Abl. 2021, S. 395
 
-§ 16a Abs. 5
+§ 16a Abs. 4
 
-02.03.2021
-
-01.04.2021
-
-eingefügt
-
-Abl. 2021, S. 395
-
-§ 16a Abs. 5
-
-28.11.2023
-
-01.01.2024
+09.09.2025 01.01.2026
 
 geändert
 
-Abl. 2023, S. 2070
+2025-19
+
+§ 16a Abs. 5
+
+02.03.2021 01.04.2021
+
+eingefügt
+
+Abl. 2021, S. 395
+
+§ 16a Abs. 5
+
+28.11.2023 01.01.2024
+
+geändert
+
+Abl. 2023, S.
+2070
+
+§ 16a Abs. 5
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
 
 § 16a Abs. 6
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 eingefügt
 
@@ -2954,105 +3563,103 @@ Abl. 2021, S. 395
 
 § 16a Abs. 7
 
-28.11.2023
-
-01.01.2024
+28.11.2023 01.01.2024
 
 eingefügt
 
-Abl. 2023, S. 2070
+Abl. 2023, S.
+2070
 
-§ 16a Abs. 8
+§ 16a Abs. 7
 
-28.11.2023
-
-01.01.2024
-
-eingefügt
-
-Abl. 2023, S. 2070
-
-§ 16a Abs. 9
-
-28.11.2023
-
-01.01.2024
-
-eingefügt
-
-Abl. 2023, S. 2070
-
-§ 16a Abs. 10
-
-28.11.2023
-
-01.01.2024
-
-eingefügt
-
-Abl. 2023, S. 2070
-
-§ 17
-
-14.12.2010
-
-01.01.2011
-
-totalrevidiert
-
-Abl. 2010, S. 1837
-
-§ 17 Abs. 1
-
-02.03.2021
-
-01.04.2021
+09.09.2025 01.01.2026
 
 geändert
 
-Abl. 2021, S. 395
+2025-19
 
-31
+§ 16a Abs. 8
 
-730.101
-
-Kanton Schaffhausen
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-§ 17 Abs. 2
-
-02.03.2021
-
-01.04.2021
-
-aufgehoben
-
-Abl. 2021, S. 395
-
-§ 17a
-
-14.12.2010
-
-01.01.2011
+28.11.2023 01.01.2024
 
 eingefügt
 
-Abl. 2010, S. 1837
+Abl. 2023, S.
+2070
+
+§ 16a Abs. 8
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ 16a Abs. 9
+
+28.11.2023 01.01.2024
+
+eingefügt
+
+Abl. 2023, S.
+2070
+
+§ 16a Abs. 9
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ 16a Abs. 10
+
+28.11.2023 01.01.2024
+
+eingefügt
+
+Abl. 2023, S.
+2070
+
+§ 16a Abs. 10
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ 17
+
+14.12.2010 01.01.2011
+
+totalrevidiert Abl. 2010, S.
+1837
+
+§ 17 Abs. 1
+
+02.03.2021 01.04.2021
+
+geändert
+
+§ 17 Abs. 2
+
+02.03.2021 01.04.2021
+
+aufgehoben Abl. 2021, S. 395
+
+§ 17a
+
+14.12.2010 01.01.2011
+
+eingefügt
+
+Abl. 2010, S.
+1837
 
 § 17a Abs. 1
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 geändert
 
@@ -3060,29 +3667,46 @@ Abl. 2021, S. 395
 
 § 17b
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 eingefügt
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
+
+Abl. 2021, S. 395
+
+39
+
+730.101
+
+Kanton Schaffhausen
+
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
 
 § 17c
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 eingefügt
 
 Abl. 2021, S. 395
 
+§ 17c Abs. 1
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
 § 17d
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 eingefügt
 
@@ -3090,29 +3714,41 @@ Abl. 2021, S. 395
 
 § 17d Abs. 3
 
-28.11.2023
-
-01.01.2024
+28.11.2023 01.01.2024
 
 geändert
 
-Abl. 2023, S. 2070
+Abl. 2023, S.
+2070
+
+§ 17d Abs. 3
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ 17d Abs. 4
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
 
 § 18 Abs. 1
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 geändert
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
 § 18 Abs. 1a
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 eingefügt
 
@@ -3120,9 +3756,7 @@ Abl. 2021, S. 395
 
 § 18 Abs. 2
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 geändert
 
@@ -3130,69 +3764,45 @@ Abl. 2021, S. 395
 
 § 18 Abs. 4
 
-02.03.2021
+02.03.2021 01.04.2021
 
-01.04.2021
-
-aufgehoben
-
-Abl. 2021, S. 395
+aufgehoben Abl. 2021, S. 395
 
 § 18 Abs. 5
 
-02.03.2021
+02.03.2021 01.04.2021
 
-01.04.2021
-
-aufgehoben
-
-Abl. 2021, S. 395
+aufgehoben Abl. 2021, S. 395
 
 § 18 Abs. 6
 
-02.03.2021
+02.03.2021 01.04.2021
 
-01.04.2021
-
-aufgehoben
-
-Abl. 2021, S. 395
+aufgehoben Abl. 2021, S. 395
 
 § 19 Abs. 3
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 eingefügt
 
-Abl. 2010, S. 1837
-
 § 20
 
-28.11.2023
+28.11.2023 01.01.2024
 
-01.01.2024
-
-totalrevidiert
-
-Abl. 2023, S. 2070
+totalrevidiert Abl. 2023, S.
+2070
 
 § 21
 
-14.12.2010
+14.12.2010 01.01.2011
 
-01.01.2011
-
-totalrevidiert
-
-Abl. 2010, S. 1837
+totalrevidiert Abl. 2010, S.
+1837
 
 § 21 Abs. 1
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 geändert
 
@@ -3200,9 +3810,7 @@ Abl. 2021, S. 395
 
 § 21 Abs. 2
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 geändert
 
@@ -3210,29 +3818,20 @@ Abl. 2021, S. 395
 
 § 22
 
-14.12.2010
+14.12.2010 01.01.2011
 
-01.01.2011
-
-totalrevidiert
-
-Abl. 2010, S. 1837
+totalrevidiert Abl. 2010, S.
+1837
 
 § 22 Abs. 1
 
-02.03.2021
+02.03.2021 01.04.2021
 
-01.04.2021
-
-aufgehoben
-
-Abl. 2021, S. 395
+aufgehoben Abl. 2021, S. 395
 
 § 22 Abs. 2
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 geändert
 
@@ -3240,19 +3839,23 @@ Abl. 2021, S. 395
 
 § 22 Abs. 4
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 geändert
 
 Abl. 2021, S. 395
 
+§ 22 Abs. 4
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
 § 22 Abs. 5
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 eingefügt
 
@@ -3260,49 +3863,40 @@ Abl. 2021, S. 395
 
 § 23
 
-02.03.2021
+02.03.2021 01.04.2021
 
-01.04.2021
-
-totalrevidiert
-
-Abl. 2021, S. 395
+totalrevidiert Abl. 2021, S. 395
 
 § 24 Abs. 1
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 geändert
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
 § 24 Abs. 2
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 geändert
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
 § 24a
 
-14.12.2010
-
-01.01.2011
+14.12.2010 01.01.2011
 
 eingefügt
 
-Abl. 2010, S. 1837
+Abl. 2010, S.
+1837
 
 § 24a Abs. 1
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 geändert
 
@@ -3310,144 +3904,200 @@ Abl. 2021, S. 395
 
 § 24a Abs. 2
 
-02.03.2021
+02.03.2021 01.04.2021
 
-01.04.2021
+aufgehoben Abl. 2021, S. 395
 
-aufgehoben
+40
 
-Abl. 2021, S. 395
-
-§ 25
-
-02.03.2021
-
-01.04.2021
-
-totalrevidiert
-
-Abl. 2021, S. 395
-
-§ 26
-
-14.12.2010
-
-01.01.2011
-
-aufgehoben
-
-Abl. 2010, S. 1837
-
-§ 26a
-
-14.12.2010
-
-01.01.2011
-
-eingefügt
-
-Abl. 2010, S. 1837
-
-§ 26a
-
-02.03.2021
-
-01.04.2021
-
-totalrevidiert
-
-Abl. 2021, S. 395
-
-§ 26b
-
-14.12.2010
-
-01.01.2011
-
-eingefügt
-
-Abl. 2010, S. 1837
-
-§ 26c
-
-14.12.2010
-
-01.01.2011
-
-eingefügt
-
-Abl. 2010, S. 1837
-
-32
+Abl. 2010, S.
+1837
 
 730.101
 
 Kanton Schaffhausen
 Element
 
-Beschluss
+Beschluss Inkrafttreten Änderung
 
-Inkrafttreten
+§ 25
 
-Änderung
+02.03.2021 01.04.2021
+
+totalrevidiert Abl. 2021, S. 395
 
 Fundstelle
 
-§ 26d
+§ 25 Abs. 1, 1.
 
-14.12.2010
+09.09.2025 01.01.2026
 
-01.01.2011
+geändert
+
+2025-19
+
+§ 25 Abs. 1, 2.
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ 25 Abs. 1, 3.
+
+09.09.2025 01.01.2026
 
 eingefügt
 
-Abl. 2010, S. 1837
+2025-19
+
+§ 25 Abs. 2
+
+09.09.2025 01.01.2026
+
+eingefügt
+
+2025-19
+
+§ 25a
+
+09.09.2025 01.01.2026
+
+eingefügt
+
+2025-19
+
+§ 26
+
+14.12.2010 01.01.2011
+
+aufgehoben Abl. 2010, S.
+1837
+
+§ 26a
+
+14.12.2010 01.01.2011
+
+eingefügt
+
+§ 26a
+
+02.03.2021 01.04.2021
+
+totalrevidiert Abl. 2021, S. 395
+
+§ 26a Abs. 1, 1.
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ 26a Abs. 2
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ 26b
+
+14.12.2010 01.01.2011
+
+eingefügt
+
+Abl. 2010, S.
+1837
+
+§ 26b Abs. 1
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ 26c
+
+14.12.2010 01.01.2011
+
+eingefügt
+
+Abl. 2010, S.
+1837
 
 § 26d
 
-02.03.2021
+14.12.2010 01.01.2011
 
-01.04.2021
+eingefügt
 
-totalrevidiert
+Abl. 2010, S.
+1837
 
-Abl. 2021, S. 395
+§ 26d
+
+02.03.2021 01.04.2021
+
+totalrevidiert Abl. 2021, S. 395
 
 § 26d Abs. 1
 
-28.11.2023
-
-01.01.2024
+28.11.2023 01.01.2024
 
 geändert
 
-Abl. 2023, S. 2070
+Abl. 2023, S.
+2070
+
+§ 26d Abs. 1
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
 
 § 26d Abs. 2
 
-28.11.2023
-
-01.01.2024
+28.11.2023 01.01.2024
 
 geändert
 
-Abl. 2023, S. 2070
+Abl. 2023, S.
+2070
+
+§ 26d Abs. 2, 4.
+
+16.12.2025 01.01.2026
+
+geändert
+
+2025-36
 
 § 26d Abs. 6
 
-28.11.2023
-
-01.01.2024
+28.11.2023 01.01.2024
 
 geändert
 
-Abl. 2023, S. 2070
+Abl. 2023, S.
+2070
+
+§ 26d Abs. 7
+
+09.09.2025 01.01.2026
+
+eingefügt
+
+2025-19
 
 § 26e
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 eingefügt
 
@@ -3455,19 +4105,14 @@ Abl. 2021, S. 395
 
 § 26e
 
-28.11.2023
+28.11.2023 01.01.2024
 
-01.01.2024
-
-aufgehoben
-
-Abl. 2023, S. 2070
+aufgehoben Abl. 2023, S.
+2070
 
 § 26f
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 eingefügt
 
@@ -3475,275 +4120,33 @@ Abl. 2021, S. 395
 
 § 26f Abs. 1
 
-28.11.2023
-
-01.01.2024
+28.11.2023 01.01.2024
 
 geändert
 
-Abl. 2023, S. 2070
+Abl. 2023, S.
+2070
 
-§ 26f Abs. 3
+§ 26f Abs. 1a
 
-28.11.2023
-
-01.01.2024
-
-geändert
-
-Abl. 2023, S. 2070
-
-§ 26g
-
-02.03.2021
-
-01.04.2021
+09.09.2025 01.01.2026
 
 eingefügt
 
-Abl. 2021, S. 395
+2025-19
 
-§ 26g Abs. 2
+§ 26f Abs. 1b
 
-28.11.2023
-
-01.01.2024
-
-geändert
-
-Abl. 2023, S. 2070
-
-§ 26g Abs. 3
-
-28.11.2023
-
-01.01.2024
-
-geändert
-
-Abl. 2023, S. 2070
-
-§ 27 Abs. 3
-
-02.03.2021
-
-01.04.2021
-
-geändert
-
-Abl. 2021, S. 395
-
-§ 27a
-
-14.12.2010
-
-01.01.2011
+09.09.2025 01.01.2026
 
 eingefügt
 
-Abl. 2010, S. 1837
+2025-19
 
-§ 27b
+Abl. 2010, S.
+1837
 
-02.03.2021
-
-01.04.2021
-
-eingefügt
-
-Abl. 2021, S. 395
-
-§ 28
-
-14.12.2010
-
-01.01.2011
-
-totalrevidiert
-
-Abl. 2010, S. 1837
-
-§ 28 Abs. 4
-
-02.03.2021
-
-01.04.2021
-
-aufgehoben
-
-Abl. 2021, S. 395
-
-§ 30
-
-02.03.2021
-
-01.04.2021
-
-totalrevidiert
-
-Abl. 2021, S. 395
-
-§ 34
-
-02.03.2021
-
-01.04.2021
-
-totalrevidiert
-
-Abl. 2021, S. 395
-
-§ 34 Abs. 3
-
-28.11.2023
-
-01.01.2024
-
-eingefügt
-
-Abl. 2023, S. 2070
-
-§ 34 Abs. 4
-
-28.11.2023
-
-01.01.2024
-
-eingefügt
-
-Abl. 2023, S. 2070
-
-Titel A1
-
-02.03.2021
-
-01.04.2021
-
-geändert
-
-Abl. 2021, S. 395
-
-§ A1-1
-
-02.03.2021
-
-01.04.2021
-
-totalrevidiert
-
-Abl. 2021, S. 395
-
-Titel A2
-
-28.11.2023
-
-01.01.2024
-
-geändert
-
-Abl. 2023, S. 2070
-
-§ A2-1
-
-28.11.2023
-
-01.01.2024
-
-totalrevidiert
-
-Abl. 2023, S. 2070
-
-Titel A3
-
-28.11.2023
-
-01.01.2024
-
-geändert
-
-Abl. 2023, S. 2070
-
-§ A3-1
-
-28.11.2023
-
-01.01.2024
-
-totalrevidiert
-
-Abl. 2023, S. 2070
-
-Titel A4
-
-28.11.2023
-
-01.01.2024
-
-geändert
-
-Abl. 2023, S. 2070
-
-§ A4-1
-
-28.11.2023
-
-01.01.2024
-
-totalrevidiert
-
-Abl. 2023, S. 2070
-
-Titel A4a
-
-02.03.2021
-
-01.04.2021
-
-aufgehoben
-
-Abl. 2021, S. 395
-
-Titel A4b
-
-02.03.2021
-
-01.04.2021
-
-aufgehoben
-
-Abl. 2021, S. 395
-
-Titel A4c
-
-02.03.2021
-
-01.04.2021
-
-aufgehoben
-
-Abl. 2021, S. 395
-
-Titel A5
-
-28.11.2023
-
-01.01.2024
-
-geändert
-
-Abl. 2023, S. 2070
-
-§ A5-1
-
-28.11.2023
-
-01.01.2024
-
-totalrevidiert
-
-Abl. 2023, S. 2070
-
-33
+41
 
 730.101
 
@@ -3751,19 +4154,475 @@ Kanton Schaffhausen
 
 Element
 
-Beschluss
+Beschluss Inkrafttreten Änderung
 
-Inkrafttreten
+Fundstelle
 
-Änderung
+§ 26f Abs. 3
+
+28.11.2023 01.01.2024
+
+geändert
+
+Abl. 2023, S.
+2070
+
+§ 26g
+
+02.03.2021 01.04.2021
+
+eingefügt
+
+Abl. 2021, S. 395
+
+§ 26g Abs. 2
+
+28.11.2023 01.01.2024
+
+geändert
+
+Abl. 2023, S.
+2070
+
+§ 26g Abs. 3
+
+28.11.2023 01.01.2024
+
+geändert
+
+Abl. 2023, S.
+2070
+
+§ 26h
+
+09.09.2025 01.01.2026
+
+eingefügt
+
+2025-19
+
+§ 26i
+
+09.09.2025 01.01.2026
+
+eingefügt
+
+2025-19
+
+Titel 4a
+
+09.09.2025 01.01.2026
+
+eingefügt
+
+2025-19
+
+§ 26j
+
+09.09.2025 01.01.2026
+
+eingefügt
+
+2025-19
+
+§ 26k
+
+09.09.2025 01.01.2026
+
+eingefügt
+
+2025-19
+
+§ 26l
+
+09.09.2025 01.01.2026
+
+eingefügt
+
+2025-19
+
+§ 26m
+
+09.09.2025 01.01.2026
+
+eingefügt
+
+2025-19
+
+§ 27 Abs. 3
+
+02.03.2021 01.04.2021
+
+geändert
+
+Abl. 2021, S. 395
+
+§ 27 Abs. 3
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ 27a
+
+14.12.2010 01.01.2011
+
+eingefügt
+
+Abl. 2010, S.
+1837
+
+§ 27b
+
+02.03.2021 01.04.2021
+
+eingefügt
+
+Abl. 2021, S. 395
+
+§ 28
+
+14.12.2010 01.01.2011
+
+totalrevidiert Abl. 2010, S.
+1837
+
+§ 28 Abs. 4
+
+02.03.2021 01.04.2021
+
+aufgehoben Abl. 2021, S. 395
+
+§ 30
+
+02.03.2021 01.04.2021
+
+totalrevidiert Abl. 2021, S. 395
+
+§ 30 Abs. 1
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ 30 Abs. 3
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ 30 Abs. 6
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ 31 Abs. 1
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ 34
+
+02.03.2021 01.04.2021
+
+totalrevidiert Abl. 2021, S. 395
+
+§ 34 Abs. 2
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ 34 Abs. 3
+
+28.11.2023 01.01.2024
+
+eingefügt
+
+Abl. 2023, S.
+2070
+
+§ 34 Abs. 4
+
+28.11.2023 01.01.2024
+
+eingefügt
+
+Abl. 2023, S.
+2070
+
+Titel A1
+
+02.03.2021 01.04.2021
+
+geändert
+
+Abl. 2021, S. 395
+
+§ A1-1
+
+02.03.2021 01.04.2021
+
+totalrevidiert Abl. 2021, S. 395
+
+Titel A2
+
+28.11.2023 01.01.2024
+
+geändert
+
+42
+
+Abl. 2023, S.
+2070
+
+730.101
+
+Kanton Schaffhausen
+Element
+
+Beschluss Inkrafttreten Änderung
+
+§ A2-1
+
+28.11.2023 01.01.2024
+
+totalrevidiert Abl. 2023, S.
+2070
+
+Fundstelle
+
+§ A2-1 Abs. 1, Tabelle, "1" / "Bauteil / Anforderung"
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ A2-1 Abs. 1, Tabelle, "2" / "Bauteil / Anforderung"
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ A2-1 Abs. 1, Tabelle, "4" / "Bauteil / Anforderung"
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ A2-1 Abs. 1, Tabelle, "5" / "Bauteil / Anforderung"
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ A2-1 Abs. 1, Tabelle, "6" / "Bauteil / Anforderung"
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+Titel A3
+
+28.11.2023 01.01.2024
+
+geändert
+
+Abl. 2023, S.
+2070
+
+§ A3-1
+
+28.11.2023 01.01.2024
+
+totalrevidiert Abl. 2023, S.
+2070
+
+Titel A4
+
+28.11.2023 01.01.2024
+
+geändert
+
+§ A4-1
+
+28.11.2023 01.01.2024
+
+totalrevidiert Abl. 2023, S.
+2070
+
+§ A4-1 Abs. 2, a)
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ A4-1 Abs. 2, b)
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ A4-1 Abs. 2, c)
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ A4-1 Abs. 2, d)
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ A4-1 Abs. 2, e)
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ A4-1 Abs. 2, f)
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ A4-1 Abs. 2, g)
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ A4-1 Abs. 2, h)
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ A4-1 Abs. 2, i)
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ A4-1 Abs. 2, j)
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+Titel A4a
+
+02.03.2021 01.04.2021
+
+aufgehoben Abl. 2021, S. 395
+
+Titel A4b
+
+02.03.2021 01.04.2021
+
+aufgehoben Abl. 2021, S. 395
+
+Titel A4c
+
+02.03.2021 01.04.2021
+
+aufgehoben Abl. 2021, S. 395
+
+Titel A5
+
+28.11.2023 01.01.2024
+
+geändert
+
+§ A5-1
+
+28.11.2023 01.01.2024
+
+totalrevidiert Abl. 2023, S.
+2070
+
+§ A5-1 Abs. 1, d)
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+§ A5-1 Abs. 1, f)
+
+09.09.2025 01.01.2026
+
+geändert
+
+2025-19
+
+Abl. 2023, S.
+2070
+
+Abl. 2023, S.
+2070
+
+43
+
+730.101
+
+Kanton Schaffhausen
+
+Element
+
+Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
 Titel A6
 
-02.03.2021
-
-01.04.2021
+02.03.2021 01.04.2021
 
 geändert
 
@@ -3771,32 +4630,26 @@ Abl. 2021, S. 395
 
 § A6-1
 
-02.03.2021
+02.03.2021 01.04.2021
 
-01.04.2021
-
-totalrevidiert
-
-Abl. 2021, S. 395
+totalrevidiert Abl. 2021, S. 395
 
 Titel A7
 
-28.11.2023
-
-01.01.2024
+28.11.2023 01.01.2024
 
 eingefügt
 
-Abl. 2023, S. 2070
+Abl. 2023, S.
+2070
 
 § A7-1
 
-28.11.2023
-
-01.01.2024
+28.11.2023 01.01.2024
 
 eingefügt
 
-Abl. 2023, S. 2070
+Abl. 2023, S.
+2070
 
-34
+44
