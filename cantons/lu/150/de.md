@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "150"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2025-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/150/versions/4398/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/150/versions/4660/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10760"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gemeindegesetz
 
 (GG)
 
-vom 04.05.2004 (Stand 01.06.2025)
+vom 04.05.2004 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -284,11 +284,11 @@ beschliesst:
 
 <sup>4</sup> Der Gemeinderat kann dem Gemeindeschreiber oder der Gemeindeschreiberin durch Verordnung abweichende Funktionen übertragen, wenn die rechtsstaatlich und verwaltungstechnisch korrekten Verwaltungsabläufe gewährleistet bleiben.
 
-###### § 31 Wahl und Voraussetzungen
+###### § 31 Anstellung und Voraussetzungen \*
 
-<sup>1</sup> Der Gemeinderat wählt den Gemeindeschreiber oder die Gemeindeschreiberin.
+<sup>1</sup> Der Gemeinderat stellt den Gemeindeschreiber oder die Gemeindeschreiberin an. \*
 
-<sup>2</sup> Als Gemeindeschreiber oder -schreiberin ist wählbar, wer das Fähigkeitszeugnis als Gemeindeschreiber oder -schreiberin des Kantons Luzern erworben oder eine vergleichbare Ausbildung abgeschlossen hat.
+<sup>2</sup> Als Gemeindeschreiber oder -schreiberin kann angestellt werden, wer das Fähigkeitszeugnis als Gemeindeschreiber oder -schreiberin des Kantons Luzern erworben oder eine vergleichbare Ausbildung abgeschlossen hat. \*
 
 <sup>3</sup> Der Regierungsrat regelt das Nähere zur Ausbildung als Gemeindeschreiber oder ‑schreiberin und zur Erteilung des Fähigkeitszeugnisses.
 
@@ -945,6 +945,9 @@ K 2004 1205 | G 2004 381
 | § 26 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
 | § 27 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
 | § 28 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 31 | 20.10.2025 | 01.01.2026 | Titel geändert | G 2026-004 |
+| § 31 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 31 Abs. 2 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 33a | 28.04.2008 | 08.02.2009 | eingefügt | G 2009 16 |
 | § 33a Abs. 1 | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
 | § 34 Abs. 1, c. | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
@@ -1165,6 +1168,9 @@ K 2004 1205 | G 2004 381
 | 20.06.2016 | 01.01.2018 | § 111 Abs. 2 | geändert | G 2016 173 |
 | 21.10.2024 | 01.06.2025 | § 6a | eingefügt | G 2025-001 |
 | 21.10.2024 | 01.06.2025 | § 114a | eingefügt | G 2025-001 |
+| 20.10.2025 | 01.01.2026 | § 31 | Titel geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 31 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 31 Abs. 2 | geändert | G 2026-004 |
 
 [^1]: GR 2004 403
 [^2]: SRL Nr. 160. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
