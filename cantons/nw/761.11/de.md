@@ -1,21 +1,21 @@
 ---
 jurisdiction: "NW"
 number: "761.11"
-title: "Vollzugsverordnung zum Gesetz über die Sozialhilfe"
+title: "Verordnung zum Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2025-04-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/761.11/versions/1361/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/761.11/versions/1424/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32108"
 format: "lexwork"
 ---
 
 761.11
 
-Vollzugsverordnung<br>zum Gesetz über die Sozialhilfe
+Verordnung<br>zum Gesetz über die Sozialhilfe \*
 
 (Sozialhilfeverordnung, SHV)
 
-vom 16.12.2014 (Stand 01.04.2025)
+vom 16.12.2014 (Stand 01.01.2026)
 
 Der Regierungsrat von Nidwalden,
 
@@ -125,7 +125,7 @@ beschliesst:
 
 <sup>1</sup> Die Bemessung der wirtschaftlichen Sozialhilfe:
 
-- 1. \* orientiert sich an den Empfehlungen der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien)[^10] in der Fassung per 1. Januar 2021 (5. Ausgabe), mit Ergänzung per 1. Januar 2022 und per 1. Januar 2023;
+- 1. \* orientiert sich an den Empfehlungen der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien)[^10] in der Fassung per 1. Januar 2021 (5. Ausgabe), mit Ergänzungen per 1. Januar 2022, per 1. Januar 2023, per 1. Januar 2024, per 1. Januar 2025 und per 1. Januar 2026;
 - 2. richtet sich nach den in Anhang 1 aufgeführten Abweichungen von den SKOS-Richtlinien und den in Anhang 2 verbindlich erklärten Richtlinien der kantonalen Sozialkommission.
 
 <sup>2</sup> Der Anhang 1 geht den SKOS-Richtlinien vor.
@@ -275,12 +275,16 @@ A 2014, 2355
 | 18.03.2025 | 01.04.2025 | § 3 Abs. 2, 4. | aufgehoben | 2025-015 |
 | 18.03.2025 | 01.04.2025 | § 4a | eingefügt | 2025-015 |
 | 18.03.2025 | 01.04.2025 | § 10 | aufgehoben | 2025-015 |
+| 20.05.2025 | 01.01.2026 | Erlasstitel | geändert | 2025-039 |
+| 20.05.2025 | 01.01.2026 | § 8 Abs. 1, 1. | geändert | 2025-039 |
+| 18.11.2025 | 01.01.2026 | § 8 Abs. 1, 1. | geändert | 2025-048 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | A 2014, 2355 |
+| Erlasstitel | 20.05.2025 | 01.01.2026 | geändert | 2025-039 |
 | § 3 Abs. 2, 4. | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-015 |
 | § 4 Abs. 2, 7. | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
 | § 4 Abs. 2, 8. | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
@@ -295,6 +299,8 @@ A 2014, 2355
 | § 8 Abs. 1, 1. | 22.12.2020 | 01.01.2021 | geändert | A 2021, 24 |
 | § 8 Abs. 1, 1. | 14.12.2021 | 01.01.2022 | geändert | A 2021, 2305 |
 | § 8 Abs. 1, 1. | 10.01.2023 | 01.01.2023 | geändert | 2023-003 |
+| § 8 Abs. 1, 1. | 20.05.2025 | 01.01.2026 | geändert | 2025-039 |
+| § 8 Abs. 1, 1. | 18.11.2025 | 01.01.2026 | geändert | 2025-048 |
 | § 10 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-015 |
 | Titel 2.2 | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
 | § 11 Abs. 1 | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
