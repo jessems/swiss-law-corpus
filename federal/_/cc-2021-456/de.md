@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/456"
 title: "Verordnung des SBFI vom 14. Juli 2021 über die berufliche Grundbildung Druckausrüsterin/Druckausrüster mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/456/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2021-456-20240401-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/456/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2021-456-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung<br>Druckausrüsterin/Druckausrüster<br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 14. Juli 2021 (Stand am 1. April 2024)
+vom 14. Juli 2021 (Stand am 1. Januar 2026)
 
 | 35318 | Druckausrüsterin EFZ / Druckausrüster EFZ Façonneuse de produits imprimés CFC / Façonneur de produits imprimés CFC Allestitrice di prodotti stampati AFC / Allestitore di prodotti stampati AFC |
 |---|---|
@@ -101,7 +101,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst im ersten Lehrjahr 3, im zw
 
 | Unterricht | 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr | Total |
 |---|---|---|---|---|
-| a. Berufskenntnisse | [tab] | [tab] | [tab] | [tab] |
+| a. Berufskenntnisse |  |  |  |  |
 | – Umsetzen von produktionsbegleitenden Massnahmen | 340 | 140 | 80 | 560 |
 | – Ausführen von Weiterverarbeitungsaufträgen | 140 | 140 | 120 | 400 |
 | – Warten und Instandhalten von Weiterverarbeitungsmaschinen | 40 | 80 |  | 120 |
@@ -112,7 +112,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst im ersten Lehrjahr 3, im zw
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -155,7 +155,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst im ersten Lehrjahr 3, im zw
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisationen der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisationen der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -271,7 +271,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 1 | Umsetzen von produktionsbegleitenden Massnahmen Instandhalten von Weiterverarbeitungsmaschinen | 40 % |
 | 2 | Ausführen von Weiterverarbeitungsaufträgen | 60 % |
 
-- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^10].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -386,7 +386,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 30. Dezember 2005[^9] über die berufliche Grundbildung Printmedienverarbeiterin/Printmedienverarbeiter mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 30. Dezember 2005[^11] über die berufliche Grundbildung Printmedienverarbeiterin/Printmedienverarbeiter mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -394,7 +394,7 @@ Die Verordnung des SBFI vom 30. Dezember 2005[^9] über die berufliche Grundbild
 
 <sup>2</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Printmedienverarbeiterin oder Printmedienverarbeiter in der Fachrichtung Druckausrüstung bis zum 31. Dezember 2026 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
 
-<sup>3</sup> Für Lernende, die ihre Bildung als Printmedienverarbeiterin oder Printmedienverarbeiter in den Fachrichtungen Bindetechnologie, Buchbinderei und Versandtechnologie vor dem Inkrafttreten dieser Verordnung begonnen haben, und Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Printmedienverarbeiterin oder Printmedienverarbeiter in diesen Fachrichtungen bis zum 31. Dezember 2027 wiederholen, gilt die Verordnung des SBFI vom 14. Juli 2021<sup>[^10]</sup> über die berufliche Grundbildung Bindetechnologien/Bindetechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ).
+<sup>3</sup> Für Lernende, die ihre Bildung als Printmedienverarbeiterin oder Printmedienverarbeiter in den Fachrichtungen Bindetechnologie, Buchbinderei und Versandtechnologie vor dem Inkrafttreten dieser Verordnung begonnen haben, und Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Printmedienverarbeiterin oder Printmedienverarbeiter in diesen Fachrichtungen bis zum 31. Dezember 2027 wiederholen, gilt die Verordnung des SBFI vom 14. Juli 2021<sup>[^12]</sup> über die berufliche Grundbildung Bindetechnologien/Bindetechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ).
 
 <sup>4</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–22) kommen ab dem 1. Januar 2025 zur Anwendung.
 
@@ -408,7 +408,9 @@ Diese Verordnung tritt am 1. Januar 2022 in Kraft.
 [^4]: SR 822.115
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
-[^7]: Der Bildungsplan vom 14. Juli 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z
-[^8]: SR 412.101.241
-[^9]: [AS 2006 215]
-[^10]: SR 412.101.222.37
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^8]: Der Bildungsplan vom 14. Juli 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z
+[^9]: SR 412.101.241
+[^10]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^11]: [AS 2006 215]
+[^12]: SR 412.101.222.37
