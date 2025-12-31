@@ -3,386 +3,214 @@ jurisdiction: "SG"
 number: "732.11"
 title: "Strassenverordnung"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/242023/de"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/732.11/versions/3820/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14924"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gesetzessammlung des Kantons St.Gallen
 
 732.11
 
 Strassenverordnung
-vom 22. November 1988 (Stand 1. August 2024)
+
+(StrV)
+
+vom 22.11.1988 (Stand 01.01.2026)
 
 Landammann und Regierungsrat des Kantons St.Gallen
+
 erlassen
-in Vollzug des Strassengesetzes vom 12. Juni 19881
-als Verordnung:2
 
-I. Allgemeine Bestimmungen
-Art. 1*
+in Vollzug des Strassengesetzes vom 12. Juni 1988[^1]
 
-(1.)
+als Verordnung:[^2]
 
-Zuständige Stelle des Kantons
+# (1.) I. Allgemeine Bestimmungen
 
-Das Tiefbauamt ist zuständige Stelle des Kantons, soweit keine besonderen Vorschriften gelten.
-1
+###### Art. 1\* Zuständige Stelle des Kantons
 
-2
+<sup>1</sup> Das Tiefbauamt ist zuständige Stelle des Kantons, soweit keine besonderen Vorschriften gelten.
 
-…
+<sup>2</sup> …
 
-Art. 2*
-1
+###### Art. 2\* Fachstelle
 
-Fachstelle
+<sup>1</sup> Fachstelle des Kantons für Langsamverkehr ist das Tiefbauamt.
 
-Fachstelle des Kantons für Langsamverkehr ist das Tiefbauamt.
+###### Art. 3\* Fuss-, Wander- und Velowege\*
 
-Art. 3*
+<sup>1</sup> Die politische Gemeinde sorgt für Anlage, Erhaltung, Kennzeichnung, Signalisation und Ersatz der Fuss-, Wander- und Velowege nach der Bundesgesetzgebung[^3], soweit nicht besondere Vorschriften eine andere Zuständigkeit festlegen.\*
 
-Fuss- und Wanderwege
+<sup>2</sup> Bevor Wanderwege aufgehoben oder mit bitumen-, asphalt- oder zementgebundenen Deckbelägen versehen werden, holt die politische Gemeinde die Stellungnahme des Tiefbauamtes ein.
 
-Die politische Gemeinde sorgt für Anlage, Erhaltung, Kennzeichnung und Ersatz
-der Fuss- und Wanderwege nach der Bundesgesetzgebung.3
-1
+###### Art. 3<sup>bis</sup>\* Fuss-, Wander- und Velowegnetze von kantonaler Bedeutung
 
-Bevor Wanderwege aufgehoben oder mit bitumen-, asphalt- oder zementgebundenen Deckbelägen versehen werden, holt die politische Gemeinde die Stellungnahme des Tiefbauamtes ein.
-2
+<sup>1</sup> Fuss-, Wander- und Velowegnetze von kantonaler Bedeutung[^4] werden insbesondere anhand folgender Kriterien festgelegt:
 
-1
-2
-3
+- a) Stellenwert für die Anbindung an einen Nachbarkanton oder ein Nachbarland;
+- b) Erschliessung und Verbindung von Gemeinden, Ortschaften, grösseren Ortsteilen, regionalen Ausflugszielen, regionalen Haltestellen des öffentlichen Verkehrs, grösseren Arbeitsplatzgebieten sowie anderen regional wichtigen Ziel- und Quellpunkten;
+- c) Vorhandensein von nationalen oder regionalen Routen von SchweizMobil (Wanderwegnetze, Velowegnetze für die Freizeit sowie Mountainbike-Routen);
+- d) sinnvolle Lenkung für den Fuss-, Wander- und Veloverkehr;
+- e) Potenzial für Mountainbikerinnen und Mountainbiker.
 
-sGS 732.1.
-Abgekürzt StrV. nGS 23–82. Im Amtsblatt veröffentlicht am 5. Dezember 1988, ABl 1988,
-2739 ff.; in Vollzug ab 1. Januar 1989.
-BG über Fuss- und Wanderwege vom 4. Oktober 1985, SR 704; eidgV über Fuss- und Wanderwege vom 26. November 1986, SR 704.1.
+<sup>2</sup> Als Mindestvoraussetzung für die kantonale Bedeutung bei Fusswegnetzen wird ein besonders hohes Fussverkehrspotenzial und ein regional wichtiger Zielort wie ein bedeutender Bahnhof, eine bedeutende Bildungseinrichtung, eine bedeutende Freizeit- oder Sportanlage oder ein wichtiges Arbeitsplatzgebiet vorausgesetzt.
+
+<sup>3</sup> Wesentliche Änderungen der Fuss-, Wander- und Velowegnetze von kantonaler Bedeutung werden in den kantonalen Richtplan aufgenommen.
+
+###### Art. 4 Strassenabstand
+
+<sup>1</sup> Vor der Bewilligung einer Ausnahme von Strassenabstandsvorschriften wird die zuständige Polizeibehörde angehört.
+
+<sup>2</sup> Vorbauten, wie Dachvorsprünge, Veranden, Erker und Balkone, dürfen den Strassenabstand gegenüber Staatsstrassen um eineinhalb Meter und, soweit es sich nicht um Dachvorsprünge handelt, höchstens auf der Hälfte der Frontlänge des Gebäudes unterschreiten.
+
+###### Art. 5\* Bewilligungen von Veranstaltungen
+
+<sup>1</sup> Das Polizeikommando bewilligt Veranstaltungen auf Kantonsstrassen. Es hört vor der Bewilligung die Strassenaufsichtsbehörde an.\*
+
+<sup>1<sup>bis</sup></sup> Die Gemeindebehörde bewilligt Veranstaltungen auf Gemeindestrassen.\*
+
+<sup>2</sup> Für die Bewilligung von Veranstaltungen auf dem Gebiet der Stadt St.Gallen sind die Gemeindebehörden zuständig.
+
+<sup>3</sup> Die Bewilligung motor- und radsportlicher Veranstaltungen richtet sich nach der Gesetzgebung über den Strassenverkehr.[^5]
+
+# (2.) II. Gemeindestrassenplan
+
+###### Art. 6 Farben
+
+<sup>1</sup> Gemeindestrassen und Wege werden mit folgenden Farben gekennzeichnet:
+
+- a) Gemeindestrassen erster Klasse: rot
+- b) Gemeindestrassen zweiter Klasse: violett
+- c) Gemeindestrassen dritter Klasse: gelb
+- d) Gemeindewege erster Klasse: orange
+- e) Gemeindewege zweiter Klasse: braun
+- f) Gemeindewege dritter Klasse: grün
+
+###### Art. 7 Zeichen
+
+<sup>1</sup> Im Gemeindestrassenplan oder in einer Beilage zum Gemeindestrassenplan werden mit folgenden Zeichen gekennzeichnet:
+
+- a) Fusswege: • • • • • • •
+- b) Wanderwege ohne Hartbelag: ○ ○ ○ ○ ○ ○ ○
+- c) Wanderwege mit Hartbelag: ● ● ● ● ● ● ●
+- d)\* Velowege: × × × × × × ×
+
+###### Art. 8 Ergänzende Angaben
+
+<sup>1</sup> Der Gemeindestrassenplan wird mit folgenden Angaben in Metern ergänzt:
+
+- a) Gesamtlänge der Gemeindestrassen erster Klasse;
+- b) Gesamtlänge der Gemeindestrassen zweiter Klasse;
+- c) Gesamtlänge der Gemeindestrassen dritter Klasse und Anteil, an welchen die politische Gemeinde wenigstens 20 Prozent Beiträge an die Unterhaltskosten leistet;
+- d) Gesamtlänge der Wege erster Klasse;
+- e) Gesamtlänge der Gehwege.
+
+<sup>2</sup> Bei den Angaben nach Abs. 1 dieser Bestimmung wird zusätzlich der Anteil erwähnt, der oberhalb 600 Meter über Meer liegt.
+
+# (3.) III. Staatsbeiträge
+
+###### Art. 9\* Berechnung der Pauschalbeiträge
+
+<sup>1</sup> Die Pauschalbeiträge werden je Kilometer mit folgenden Kostenansätzen berechnet für:
+
+- a) die Unterhaltskosten des Betriebs der Beleuchtung an Kantonsstrassen zweiter Klasse innerhalb der Bauzonen Fr. 4960.–;
+- b)\* Reinigung und Winterdienst der Geh- und Velowege entlang den Kantonsstrassen Fr. 4000.–;
+- c) die Entsorgung des Meteorwassers von Kantonsstrassen zweiter Klasse innerhalb der Bauzonen Fr. 4300.–.
+
+<sup>2</sup> Die Differenz zum gesamten Kantonsbeitrag gemäss Beschluss des Kantonsrates im Rahmen des Strassenbauprogramms wird für die allgemeinen Auswirkungen des Strassenverkehrs innerhalb der Bauzonen[^6] anteilmässig je Kilometer an die politischen Gemeinden ausgerichtet.\*
+
+###### Art. 10\* …
+
+###### Art. 11\* Kontrolle
+
+<sup>1</sup> Das Bau- und Umweltdepartement überprüft:\*
+
+- a) die Längen der Kantonsstrassen zweiter Klasse innerhalb der Bauzonen;
+- b)\* die Längen der Geh- und Velowege entlang den Kantonsstrassen.
+
+# (4.) IV. Schlussbestimmungen
+
+###### Art. 12 [^7]
+
+###### Art. 13 [^8]
+
+###### Art. 14 [^9]
+
+###### Art. 15 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Es werden aufgehoben:
+
+- a) Verordnung über die Abgabe für das Dauerparkieren auf öffentlichem Grund vom 23. Mai 1967;[^10]
+- b) Verordnung über die Staatsbeiträge an den Unterhalt von Nebenstrassen vom 14. Dezember 1982;[^11]
+- c) Vollzugsverordnung zum Gesetz über das Strassenwesen vom 8. April 1949;[^12]
+- d) Verordnung über das Strassenverzeichnis vom 3. Dezember 1955;[^13]
+- e) Regierungsratsbeschluss über die Staatsbeiträge an den Ausbau von Gemeindedurchgangsstrassen sowie von Rad- und Wanderwegen vom 25. März 1986;[^14]
+- f) Regierungsratsbeschluss über die Bezeichnung der Fachstelle des Staates für Fuss-, Rad- und Wanderwege vom 19. Mai 1987.[^15]
+
+###### Art. 16 Vollzugsbeginn
+
+<sup>1</sup> Diese Verordnung wird ab 1. Januar 1989 angewendet.
 
 nGS 23-82
 
-732.11
-Art. 4
-
-Strassenabstand
-
-Vor der Bewilligung einer Ausnahme von Strassenabstandsvorschriften wird die
-zuständige Polizeibehörde angehört.
-1
-
-Vorbauten, wie Dachvorsprünge, Veranden, Erker und Balkone, dürfen den
-Strassenabstand gegenüber Staatsstrassen um eineinhalb Meter und, soweit es sich
-nicht um Dachvorsprünge handelt, höchstens auf der Hälfte der Frontlänge des
-Gebäudes unterschreiten.
-2
-
-Art. 5*
-
-Bewilligungen von Veranstaltungen
-
-Das Polizeikommando bewilligt Veranstaltungen auf Kantonsstrassen. Es hört
-vor der Bewilligung die Strassenaufsichtsbehörde an.*
-1
-
-1bis
-
-Die Gemeindebehörde bewilligt Veranstaltungen auf Gemeindestrassen.*
-
-Für die Bewilligung von Veranstaltungen auf dem Gebiet der Stadt St.Gallen sind
-die Gemeindebehörden zuständig.
-2
-
-Die Bewilligung motor- und radsportlicher Veranstaltungen richtet sich nach der
-Gesetzgebung über den Strassenverkehr.4
-3
-
-II. Gemeindestrassenplan
-Art. 6
-
-(2.)
-
-Farben
-
-Gemeindestrassen und Wege werden mit folgenden Farben gekennzeichnet:
-a) Gemeindestrassen erster Klasse: rot
-b) Gemeindestrassen zweiter Klasse: violett
-c) Gemeindestrassen dritter Klasse: gelb
-d) Gemeindewege erster Klasse: orange
-e) Gemeindewege zweiter Klasse: braun
-f) Gemeindewege dritter Klasse: grün
-1
-
-Art. 7
-
-Zeichen
-
-Im Gemeindestrassenplan oder in einer Beilage zum Gemeindestrassenplan werden mit folgenden Zeichen gekennzeichnet:
-a) Fusswege: • • • • • • •
-b) Wanderwege ohne Hartbelag: ○ ○ ○ ○ ○ ○ ○
-c) Wanderwege mit Hartbelag: ● ● ● ● ● ● ●
-d) Radwege: × × × × × × ×
-1
-
-4
-
-2
-
-sGS 711.
-
-732.11
-Art. 8
-
-Ergänzende Angaben
-
-Der Gemeindestrassenplan wird mit folgenden Angaben in Metern ergänzt:
-a) Gesamtlänge der Gemeindestrassen erster Klasse;
-b) Gesamtlänge der Gemeindestrassen zweiter Klasse;
-c) Gesamtlänge der Gemeindestrassen dritter Klasse und Anteil, an welchen die
-politische Gemeinde wenigstens 20 Prozent Beiträge an die Unterhaltskosten
-leistet;
-d) Gesamtlänge der Wege erster Klasse;
-e) Gesamtlänge der Gehwege.
-1
-
-Bei den Angaben nach Abs. 1 dieser Bestimmung wird zusätzlich der Anteil erwähnt, der oberhalb 600 Meter über Meer liegt.
-2
-
-III. Staatsbeiträge
-Art. 9*
-
-(3.)
-
-Berechnung der Pauschalbeiträge
-
-Die Pauschalbeiträge werden je Kilometer mit folgenden Kostenansätzen berechnet für:
-a) die Unterhaltskosten des Betriebs der Beleuchtung an Kantonsstrassen zweiter
-Klasse innerhalb der Bauzonen Fr. 4960.–;
-b) Reinigung und Winterdienst der Geh- und Radwege entlang den Kantonsstrassen Fr. 4000.–;
-c) die Entsorgung des Meteorwassers von Kantonsstrassen zweiter Klasse innerhalb der Bauzonen Fr. 4300.–.
-1
-
-Die Differenz zum gesamten Kantonsbeitrag gemäss Beschluss des Kantonsrates
-im Rahmen des Strassenbauprogramms wird für die allgemeinen Auswirkungen
-des Strassenverkehrs innerhalb der Bauzonen5 anteilmässig je Kilometer an die politischen Gemeinden ausgerichtet.
-2
-
-Art. 10*
-
-…
-
-Art. 11*
-
-Kontrolle
-
-Das Bau- und Umweltdepartement überprüft:*
-a) die Längen der Kantonsstrassen zweiter Klasse innerhalb der Bauzonen;
-b) die Längen der Geh- und Radwege entlang den Kantonsstrassen.
-1
-
-5
-
-Art. 87 Abs. 1 Bst. d StrG, sGS 732.1.
-
-3
-
-732.11
-
-IV. Schlussbestimmungen
-Art. 12
-
-6
-
-Art. 13
-
-7
-
-Art. 14
-
-8
-
-Art. 15
-
-Aufhebung bisherigen Rechts
-
-(4.)
-
-Es werden aufgehoben:
-a) Verordnung über die Abgabe für das Dauerparkieren auf öffentlichem Grund
-vom 23. Mai 1967;9
-b) Verordnung über die Staatsbeiträge an den Unterhalt von Nebenstrassen vom
-14. Dezember 1982;10
-c) Vollzugsverordnung zum Gesetz über das Strassenwesen vom 8. April 1949;11
-d) Verordnung über das Strassenverzeichnis vom 3. Dezember 1955;12
-e) Regierungsratsbeschluss über die Staatsbeiträge an den Ausbau von Gemeindedurchgangsstrassen sowie von Rad- und Wanderwegen vom 25. März
-1986;13
-f) Regierungsratsbeschluss über die Bezeichnung der Fachstelle des Staates für
-Fuss-, Rad- und Wanderwege vom 19. Mai 1987.14
-1
-
-Art. 16
-1
-
-Diese Verordnung wird ab 1. Januar 1989 angewendet.
-
-6
-7
-8
-9
-10
-11
-12
-13
-14
-
-4
-
-Vollzugsbeginn
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 16–29 (sGS 711.73).
-nGS 18–24 (sGS 711.75).
-nGS 20–14 (sGS 732.12).
-nGS 19–89 (sGS 732.15).
-nGS 21–83 (sGS 732.19).
-nGS 22–46 (sGS 732.20).
-
-732.11
-
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-Art. 1
-Art. 2
-Art. 3
-Art. 5
-Art. 5, Abs. 1
-Art. 5, Abs. 1bis
-Art. 9
-Art. 10
-Art. 11
-Art. 11, Abs. 1
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-
-nGS-Fundstelle
-23-82
-42–101
-42–101
-42–101
-42–101
-2024-020
-2024-020
-43–39
-43–39
-43–39
-2021-066
-
-Erlassdatum
-22.11.1988
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-11.06.2024
-11.06.2024
-30.10.2007
-30.10.2007
-30.10.2007
-29.06.2021
-
-Vollzugsbeginn
-01.01.1989
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.08.2024
-01.08.2024
-keine Angabe
-keine Angabe
-keine Angabe
-01.10.2021
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-
-nGS-Fundstelle
-23-82
-42–101
-42–101
-42–101
-42–101
-43–39
-43–39
-43–39
-2021-066
-2024-020
-2024-020
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-22.11.1988
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-29.06.2021
-11.06.2024
-11.06.2024
-
-Vollzugsbeginn
-01.01.1989
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.10.2021
-01.08.2024
-01.08.2024
-
-Bestimmung
-Erlass
-Art. 1
-Art. 2
-Art. 3
-Art. 5
-Art. 9
-Art. 10
-Art. 11
-Art. 11, Abs. 1
-Art. 5, Abs. 1
-Art. 5, Abs. 1bis
-
-5
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 23-82 | 22.11.1988 | 01.01.1989 |
+| Art. 1 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 2 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 3 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 3 | Artikeltitel geändert | 2025-042 | 23.09.2025 | 01.01.2026 |
+| Art. 3, Abs. 1 | geändert | 2025-042 | 23.09.2025 | 01.01.2026 |
+| Art. 3<sup>bis</sup> | eingefügt | 2025-042 | 23.09.2025 | 01.01.2026 |
+| Art. 5 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 5, Abs. 1 | geändert | 2024-020 | 11.06.2024 | 01.08.2024 |
+| Art. 5, Abs. 1<sup>bis</sup> | eingefügt | 2024-020 | 11.06.2024 | 01.08.2024 |
+| Art. 7, Abs. 1, d) | geändert | 2025-042 | 23.09.2025 | 01.01.2026 |
+| Art. 9 | geändert | 43–39 | 30.10.2007 | *keine Angabe* |
+| Art. 9, Abs. 1, b) | geändert | 2025-042 | 23.09.2025 | 01.01.2026 |
+| Art. 9, Abs. 2 | geändert | 2025-042 | 23.09.2025 | 01.01.2026 |
+| Art. 10 | aufgehoben | 43–39 | 30.10.2007 | *keine Angabe* |
+| Art. 11 | geändert | 43–39 | 30.10.2007 | *keine Angabe* |
+| Art. 11, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
+| Art. 11, Abs. 1, b) | geändert | 2025-042 | 23.09.2025 | 01.01.2026 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 22.11.1988 | 01.01.1989 | Erlass | Grunderlass | 23-82 |
+| 30.10.2007 | *keine Angabe* | Art. 1 | geändert | 42–101 |
+| 30.10.2007 | *keine Angabe* | Art. 2 | geändert | 42–101 |
+| 30.10.2007 | *keine Angabe* | Art. 3 | geändert | 42–101 |
+| 30.10.2007 | *keine Angabe* | Art. 5 | geändert | 42–101 |
+| 30.10.2007 | *keine Angabe* | Art. 9 | geändert | 43–39 |
+| 30.10.2007 | *keine Angabe* | Art. 10 | aufgehoben | 43–39 |
+| 30.10.2007 | *keine Angabe* | Art. 11 | geändert | 43–39 |
+| 29.06.2021 | 01.10.2021 | Art. 11, Abs. 1 | geändert | 2021-066 |
+| 11.06.2024 | 01.08.2024 | Art. 5, Abs. 1 | geändert | 2024-020 |
+| 11.06.2024 | 01.08.2024 | Art. 5, Abs. 1<sup>bis</sup> | eingefügt | 2024-020 |
+| 23.09.2025 | 01.01.2026 | Art. 3 | Artikeltitel geändert | 2025-042 |
+| 23.09.2025 | 01.01.2026 | Art. 3, Abs. 1 | geändert | 2025-042 |
+| 23.09.2025 | 01.01.2026 | Art. 3<sup>bis</sup> | eingefügt | 2025-042 |
+| 23.09.2025 | 01.01.2026 | Art. 7, Abs. 1, d) | geändert | 2025-042 |
+| 23.09.2025 | 01.01.2026 | Art. 9, Abs. 1, b) | geändert | 2025-042 |
+| 23.09.2025 | 01.01.2026 | Art. 9, Abs. 2 | geändert | 2025-042 |
+| 23.09.2025 | 01.01.2026 | Art. 11, Abs. 1, b) | geändert | 2025-042 |
+
+[^1]: sGS 732.1.
+[^2]: Abgekürzt StrV. nGS 23–82. Im Amtsblatt veröffentlicht am 5. Dezember 1988, ABl 1988, 2739 ff.; in Vollzug ab 1. Januar 1989.
+[^3]: Bundesgesetz über Fuss- und Wanderwege vom 4. Oktober 1985, SR 704; eidgV über Fuss- und Wanderwege vom 26. November 1986, SR 704.1; Bundesgesetz über Velowege vom 18. März 2022, SR 705.
+[^4]: Art. 10<sup>bis</sup> des Strassengesetzes vom 12. Juni 1988, sGS 732.1.
+[^5]: sGS 711.
+[^6]: Art. 87 Abs. 1 Bst. d des Strassengesetzes vom 12. Juni 1988, sGS 732.1.
+[^7]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^8]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^9]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^10]: nGS 16–29 (sGS 711.73).
+[^11]: nGS 18–24 (sGS 711.75).
+[^12]: nGS 20–14 (sGS 732.12).
+[^13]: nGS 19–89 (sGS 732.15).
+[^14]: nGS 21–83 (sGS 732.19).
+[^15]: nGS 22–46 (sGS 732.20).
