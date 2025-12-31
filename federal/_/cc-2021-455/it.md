@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/455"
 title: "Ordinanza della SEFRI del 9 luglio 2021 sulla formazione professionale di base Campo professionale «creazione di gioielli e oggetti» con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/455/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2021-455-20240401-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/455/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2021-455-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Campo professionale «creazione di gioielli e oggetti» <br>con attestato federale di capacità (AFC)
 
-del 9 luglio 2021 (Stato 1° aprile 2024)
+del 9 luglio 2021 (Stato 1° gennaio 2026)
 
 | 50007 | Orafa AFC / Orafo AFC Goldschmiedin EFZ / Goldschmied EFZ Bijoutière-joaillière CFC / bijoutier-joaillier CFC |
 |---|---|
@@ -154,7 +154,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 |---|---|---|---|---|---|---|---|---|
 |  | Professione |  | Professione |  |  |  |  |  |
 | Insegnamento | Tutte le professioni | Tutte le professioni | Tutte le professioni | Orafo AFC<br>Incastonatore AFC | Argentiere AFC |  | Orafo AFC<br>Incastonatore AFC | Argentiere AFC |
-| a. Conoscenze professionali | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] |
+| a. Conoscenze professionali |  |  |  |  |  |  |  |  |
 | – Consulenza alla clientela e offerta di servizi | 80 | 160 | 200 | 160 | 120 |  | 600 | 560 |
 | Progettazione di gioielli, oggetti preziosi e prodotti affini |  |  |  |  |  |  |  |  |
 | – Pianificazione e preparazione della produzione, riparazione e modifica di gioielli, oggetti preziosi e prodotti affini | 120 | 40 |  | 40 | 80 |  | 200 | 240 |
@@ -166,7 +166,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -198,22 +198,22 @@ I corsi interaziendali comprendono, a seconda della professione, il seguente num
 |  |  | d. Produzione, riparazione e modifica di gioielli e prodotti d’oreficeria affini |  | X |  |  |
 |  |  | e. Produzione, riparazione e modifica di oggetti preziosi e prodotti argentieri affini |  |  | X |  |
 |  |  | f. Produzione, riparazione e modifica di gioielli e prodotti affini con incastonatura di pietre preziose |  |  |  | X |
-|  |  | [tab] | Durata<br>(giorni) | 6 | 7 | 8 |
+|  |  |  | Durata<br>(giorni) | 6 | 7 | 8 |
 | 2 | 3 | c. Pianificazione e preparazione della produzione, riparazione e modifica di gioielli, oggetti preziosi e prodotti affini |  | X | X |  |
 |  |  | d. Produzione, riparazione e modifica di gioielli e prodotti d’oreficeria affini |  | X |  |  |
 |  |  | e. Produzione, riparazione e modifica di oggetti preziosi e prodotti d’argenteria affini |  |  | X |  |
-|  |  | [tab] | Durata<br>(giorni) | 12 | 8 |  |
+|  |  |  | Durata<br>(giorni) | 12 | 8 |  |
 | 3 | 4 | b. Progettazione di gioielli, oggetti preziosi e prodotti affini |  | X | X | X |
 |  |  | c. Pianificazione e preparazione della produzione, riparazione e rielaborazione di gioielli, oggetti preziosi e prodotti affini |  | X | X | X |
-|  |  | [tab] | Durata<br>(giorni) | 4 | 4 | 4 |
+|  |  |  | Durata<br>(giorni) | 4 | 4 | 4 |
 | 3 | 5 | c. Pianificazione e preparazione della produzione, riparazione e modifica di gioielli, oggetti preziosi e prodotti affini |  | X | X | X |
 |  |  | d. Produzione, riparazione e modifica di gioielli e prodotti d’oreficeria affini |  | X |  |  |
 |  |  | e. Produzione, riparazione e modifica di oggetti preziosi e prodotti d’argenteria affini |  |  | X |  |
 |  |  | f. Produzione, riparazione e modifica di gioielli e prodotti affini con incastonatura di pietre preziose |  |  |  | X |
-|  |  | [tab] | Durata<br>(giorni) | 16 | 16 | 8 |
+|  |  |  | Durata<br>(giorni) | 16 | 16 | 8 |
 | 4 | 6 | b. Progettazione di gioielli, oggetti preziosi e prodotti affini |  | X | X | X |
 |  |  | c. Pianificazione e preparazione della produzione, riparazione e modifica di gioielli, oggetti preziosi e prodotti affini |  | X | X | X |
-|  |  | [tab] | Durata<br>(giorni) | 8 | 8 | 8 |
+|  |  |  | Durata<br>(giorni) | 8 | 8 | 8 |
 | 4 | 7 | Integrazione di tutte le competenze operative dei campi di competenze operative c e d |  | X |  |  |
 |  |  | Integrazione di tutte le competenze operative dei campi di competenze operative c ed e |  |  | X |  |
 |  |  | Integrazione di tutte le competenze operative dei campi di competenze operative c e f |  |  |  | X |
@@ -226,7 +226,7 @@ I corsi interaziendali comprendono, a seconda della professione, il seguente num
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione<sup>[^7]</sup> della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione<sup>[^8]</sup> della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -249,7 +249,7 @@ Il piano di formazione:
 Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:
 
 - a. attestato federale di capacità della professione corrispondente del campo professionale «creazione di gioielli e oggetti» e almeno due anni di esperienza professionale nel campo d’insegnamento, oppure attestato federale di capacità di un’altra professione dello stesso campo professionale e almeno tre anni di esperienza professionale nel campo d’insegnamento;
-- b. attestato federale di capacità di orafo AFC nell’indirizzo professionale corrispondente conformemente all’ordinanza della SEFRI dell’8 luglio 2009[^8] sulla formazione professionale di orafo con attestato federale di capacità (AFC) e almeno due anni di esperienza professionale nel campo d’insegnamento, oppure attestato federale di capacità in un altro indirizzo professionale della stessa professione e almeno tre anni di esperienza professionale nel campo d’insegnamento;
+- b. attestato federale di capacità di orafo AFC nell’indirizzo professionale corrispondente conformemente all’ordinanza della SEFRI dell’8 luglio 2009[^9] sulla formazione professionale di orafo con attestato federale di capacità (AFC) e almeno due anni di esperienza professionale nel campo d’insegnamento, oppure attestato federale di capacità in un altro indirizzo professionale della stessa professione e almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - c. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel settore della professione corrispondente del campo professionale «creazione di gioielli e oggetti» e almeno quattro anni di esperienza professionale nel campo d’insegnamento;
 - d. titolo della formazione professionale superiore in ambito pertinente e almeno quattro anni di esperienza professionale nel campo d’insegnamento;
 - e. diploma di scuola universitaria in ambito pertinente e almeno quattro anni di esperienza professionale nel campo d’insegnamento.
@@ -332,7 +332,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 3 | Campo di competenze operative specifico alla professione (d, e, o f) | 45% |
 | 4 | Colloquio professionale | 10% |
 
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^11].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -451,7 +451,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI dell’8 luglio 2009[^10] sulla formazione professionale di base orafa/orafo con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI dell’8 luglio 2009[^12] sulla formazione professionale di base orafa/orafo con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 26 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -471,7 +471,9 @@ La presente ordinanza entra in vigore il 1° gennaio 2022.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Il piano del 9 luglio 2021 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^8]: RU 2009 4779, 2012 445, 2015 551, 2017 7331
-[^9]: RS 412.101.241
-[^10]: [RU 2009 4779; 2012 445; 2015 551; 2017 7331 I 77 II 77]
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: Il piano del 9 luglio 2021 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^9]: RU 2009 4779; 2012 445; 2015 551; 2017 7331
+[^10]: RS 412.101.241
+[^11]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^12]: [RU 2009 4779; 2012 445; 2015 551; 2017 7331 cifra I n. 77, cifra II 77]

@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/455"
 title: "Verordnung des SBFI vom 9. Juli 2021 über die berufliche Grundbildung im Berufsfeld «Schmuck- und Objektegestaltung» mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/455/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2021-455-20240401-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/455/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2021-455-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>im Berufsfeld «Schmuck- und Objektegestaltung» <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 9. Juli 2021 (Stand am 1. April 2024)
+vom 9. Juli 2021 (Stand am 1. Januar 2026)
 
 | 50007 | Goldschmiedin EFZ / Goldschmied EFZ Bijoutière-joaillière CFC / bijoutier-joaillier CFC Orafa AFC / Orafo AFC |
 |---|---|
@@ -166,7 +166,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -226,7 +226,7 @@ Die überbetrieblichen Kurse umfassen je nach Beruf die folgende Anzahl Tage zu 
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -249,7 +249,7 @@ Der Bildungsplan hat folgenden Inhalt:
 Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
 
 - a. eidgenössisches Fähigkeitszeugnis im entsprechenden Beruf des Berufsfelds «Schmuck- und Objektegestaltung» mit mindestens zwei Jahren beruflicher Praxis im Lehrgebiet oder in einem anderen Beruf desselben Berufsfelds mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
-- b. eidgenössisches Fähigkeitszeugnis als Goldschmiedin oder Goldschmied EFZ in der entsprechenden Fachrichtung gemäss der Verordnung des SBFI vom 8. Juli 2009[^8] über die berufliche Grundbildung Goldschmiedin/Goldschmied mit eidgenössischem Fähigkeitszeugnis (EFZ) mit mindestens zwei Jahren beruflicher Praxis im Lehrgebiet oder in einer anderen Fachrichtung desselben Berufs mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
+- b. eidgenössisches Fähigkeitszeugnis als Goldschmiedin oder Goldschmied EFZ in der entsprechenden Fachrichtung gemäss der Verordnung des SBFI vom 8. Juli 2009[^9] über die berufliche Grundbildung Goldschmiedin/Goldschmied mit eidgenössischem Fähigkeitszeugnis (EFZ) mit mindestens zwei Jahren beruflicher Praxis im Lehrgebiet oder in einer anderen Fachrichtung desselben Berufs mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
 - c. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich des jeweiligen Berufs des Berufsfelds «Schmuck- und Objektegestaltung» auf Stufe EFZ und mit mindestens vier Jahren beruflicher Praxis im Lehrgebiet;
 - d. einschlägiger Abschluss der höheren Berufsbildung mit mindestens vier Jahren beruflicher Praxis im Lehrgebiet;
 - e. einschlägiger Hochschulabschluss mit mindestens vier Jahren beruflicher Praxis im Lehrgebiet.
@@ -332,7 +332,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3 | berufsspezifischer Handlungskompetenzbereich (d, e, oder f) | 45 % |
 | 4 | Fachgespräch | 10 % |
 
-- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -451,7 +451,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 8. Juli 2009<sup>[^10]</sup> über die berufliche Grundbildung Goldschmiedin/Goldschmied mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 8. Juli 2009<sup>[^12]</sup> über die berufliche Grundbildung Goldschmiedin/Goldschmied mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -471,7 +471,9 @@ Diese Verordnung tritt am 1. Januar 2022 in Kraft.
 [^4]: SR 822.115
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
-[^7]: Der Bildungsplan vom 9. Juli 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^8]: [AS 2009 4779; 2012 445; 2015 551; 2017 7331 Ziff. I 77 und II 77]
-[^9]: SR 412.101.241
-[^10]: [AS 2009 4779; 2012 445; 2015 551; 2017 7331 Ziff. I 77 und II 77]
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^8]: Der Bildungsplan vom 9. Juli 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^9]: [AS 2009 4779; 2012 445; 2015 551; 2017 7331 Ziff. I 77 und II 77]
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^12]: [AS 2009 4779; 2012 445; 2015 551; 2017 7331 Ziff. I 77 und II 77]
