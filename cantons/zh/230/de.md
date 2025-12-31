@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2024-12-01"
-source: "https://www.lexfind.ch/tolv/247953/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257586/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22160"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ die Zivilstandskreise fest.
 2 Umfasst ein Kreis das Gebiet mehrerer Gemeinden, so regeln die
 Gemeinden in einem Vertrag, wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der Gemeinde oder einem Gemeindeorgan
 zukommen. Die Verordnung regelt das Nähere.
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 1
 
@@ -67,25 +67,23 @@ ZGB21).
 II. Gemeindevorstand78
 § 33.52 Der Präsident des Gemeindevorstands78 oder die durch Gemeindebeschluss bezeichnete Amtsstelle ist die zuständige Behörde für
 die Entgegennahme von Fundanzeigen und Genehmigung der Versteigerung gefundener Sachen (Art. 720 und 721 ZGB21).
+
+2
+
+230
+
+EG ZGB
+
 § 34.
-53
 
 1
 
 Der Gemeindevorstand78 ist die zuständige Behörde:
 
+53
+
 1.
-2.83 für die Aufsicht über Stiftungen, die nach ihrer Bestimmung der
-Gemeinde angehören (Art. 84 ZGB21), wenn der Gemeindevorstand gemäss § 2 a des Gesetzes über die BVG- und Stiftungsaufsicht
-vom 11. Juli 2011 (BVSG15) beschliesst, die Aufsicht selber wahrzunehmen, und ist in diesem Fall Kantonsbehörde gemäss Art. 88
-ZGB; §§ 13 und 14 BVSG gelten in diesem Fall sinngemäss.
-
-2
-
-EG ZGB
-
-230
-
+2.87
 3.53
 4.53
 5. für die Anfechtung des Kindesverhältnisses (Art. 259 Abs. 2 Ziff. 3,
@@ -102,19 +100,14 @@ des Wohnsitzes als auch der Gemeindevorstand78 des Heimatortes zuständig.
 § 36.53
 
 III. Bezirksrat
-§ 37. 1 Stiftungen, die nach ihrer Bestimmung dem Bezirk oder
-mehreren Gemeinden desselben angehören, stehen unter Aufsicht des
-Bezirksrates (Art. 84 ZGB). Dieser ist Kantonsbehörde gemäss Art. 88
-ZGB.83
-2 §§ 13 und 14 des Gesetzes über die BVG- und Stiftungsaufsicht
-(BVSG) vom 11. Juli 201115 gelten sinngemäss.68
+§ 37.87
 § 38. Der Bezirksrat ist zuständig für das Begehren um Vollziehung einer vom Schenkgeber im Interesse des Bezirkes oder mehrerer
 Gemeinden desselben gemachten Auflage (Art. 246 Abs. 2 OR24).
 §§ 39–40 a.74
 § 40 b.53
 § 41.74
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 3
 
@@ -189,7 +182,7 @@ Blättern zu veröffentlichen sei.
 sowie die vom Zivilgesetzbuch vorgeschriebenen Veröffentlichungen
 im Schweizerischen Handelsamtsblatt.
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 5
 
@@ -255,7 +248,7 @@ Anerkennung abgegebene Erklärung über die gemeinsame elterliche Meldepflichten
 Sorge unentgeltlich der Gemeinde, in der diese Personen als niedergelassen gemeldet sind. Die Meldung umfasst Namen und Adressen
 der sorgeberechtigten Personen.
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 7
 
@@ -326,7 +319,7 @@ Betreibungsbeamte der zuständigen KESB Anzeige.
 3 Die KESB trifft die erforderlichen Massnahmen (Art. 318 Abs. 3,
 324, 325 und 423 ZGB21).
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 9
 
@@ -396,7 +389,7 @@ D. Teilung der Erbschaft30
 ist bei der Teilung einem der Miterben gegen Entschädigung an die
 übrigen zuzuteilen.
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 11
 
@@ -450,6 +443,7 @@ der auf einem landwirtschaftlichen Gute erzeugte und daselbst vorhandene Dünger
 bei einer zum Betrieb eines Gewerbes oder einer Fabrik dienenden
 Liegenschaft (Fabrik, Mühle, Säge, Stampfe, Trotte, Käserei, Werkstatt usw.) die eigens für dieselbe konstruierten oder ihrer besonderen Einrichtung angepassten oder sonst zur dauernden Benutzung für dieselbe bestimmten Vorrichtungen, wie Spinnstühle,
 nebst Spindeln und Spulen, mechanische Webstühle, Strickmaschinen, Mahlgänge und dergleichen, sowie die dazu gehörenden Gerätschaften und Werkzeuge.
+
 B. Öffentliche Sachen
 § 137.64
 §§ 137bis–144.
@@ -463,7 +457,7 @@ I. Recht zu bauen und zu graben
 Eigentumsrecht überschreitet (Art. 679 und 684 ZGB21), geschädigt
 oder mit Schaden bedroht, so kann er zunächst den Schutz der Polizeibehörde anrufen.
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 13
 
@@ -529,7 +523,7 @@ von der nachbarlichen Grenze gepflanzt werden.
 Willen des Nachbarn nur zulässig, wenn der Abstand von der nachbarlichen Grenze um die Hälfte der Höhe, die 2 m übersteigt, vergrössert
 wird.
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 15
 
@@ -597,7 +591,7 @@ Meter aufzustücken.
 § 185. Gebahnter Wege durch offenes Feld und Wald darf jeder
 Fussgänger sich bedienen, wenn kein besonderes Verbot im Wege steht.
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 17
 
@@ -668,7 +662,7 @@ gegen die Beteiligten,
 h.81 zugunsten des Kantons und der Gemeinden für den Mehrwertausgleich (§§ 9 und 24 Mehrwertausgleichsgesetz11).
 a.
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 19
 
@@ -741,7 +735,7 @@ des Darlehens und der Zinsen einzulösen.
 gegen Feuergefahr zu versichern.
 § 207. Der Verkauf der Pfandgegenstände erfolgt ohne vorgängige Betreibung durch das Betreibungsamt.
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 21
 
@@ -807,7 +801,7 @@ die Kontrolle weitere Bestimmungen aufstellen.
 § 221.40 Die Einteilung des Kantons in Grundbuchkreise, die Organisation der Grundbuchämter und die Gebühren richten sich nach
 dem Notariatsgesetz4.
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 23
 
@@ -868,7 +862,7 @@ Geschäfte sie vermitteln,
 die Geschäftsbücher der Gewerbetreibenden und Handwerker für
 ihre Kunden und Angestellten, Arbeiter und Gesellen.
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 25
 
@@ -945,7 +939,7 @@ die Abtretung oder Belastung von Grundeigentum abgeschlossen wird.
 die nicht unterzeichnen können, sowie über die Form der Beurkundung und die Aufbewahrung der Urkunden. Es kann für bestimmte
 Beurkundungsgeschäfte abweichende Vorschriften aufstellen.
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 27
 
@@ -1011,7 +1005,7 @@ III. Eltern- und Kindesrecht
 
 IV. Vormundschaftsrecht
 § 256.
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 29
 
@@ -1079,7 +1073,7 @@ entweder abzulösen oder auf das ganze Grundstück auszudehnen.
 nicht eingetragenen dinglichen Rechte erlöschen, sofern sie nicht binnen zwei Jahren zur Eintragung gelangen (Art. 44 Abs. 2 Schlusstitel
 ZGB21).
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 31
 
@@ -1159,7 +1153,7 @@ LS 211.1.
 5 LS 242.2.
 2
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 33
 
@@ -1260,7 +1254,7 @@ Kraft seit 1. Januar 2008.
 60 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
 Kraft seit 1. Januar 2008.
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 35
 
@@ -1329,7 +1323,9 @@ seit 1. Juli 2022.
 seit 1. Dezember 2024.
 86 Aufgehoben durch G vom 8. April 2024 (OS 79, 420; ABl 2022-09-30). In Kraft
 seit 1. Dezember 2024.
+87 Aufgehoben durch Gesetz über die BVG- und Stiftungsaufsicht vom 30. Juni
+2025 (OS 80, 228; ABl 2024-06-21). In Kraft seit 1. Januar 2026.
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 37
