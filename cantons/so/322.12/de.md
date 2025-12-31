@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "322.12"
 title: "Verordnung über die Jugendstrafrechtspflege"
 lang: "de"
-version: "2011-02-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/322.12/versions/3335/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/322.12/versions/5515/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14883"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Jugendstrafrechtspflege
 
-Vom 24.03.1992 (Stand 01.02.2011)
+Vom 24.03.1992 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -125,9 +125,21 @@ beschliesst:
 
 <sup>3</sup> Akten werden in der Regel nur an die in einem Anwaltsregister eingetragene Rechtsanwälte und an Institutionen herausgegeben, welche Massnahmen vollziehen. Über Ausnahmen entscheidet der Jugendanwalt (Art. 102 Abs. 1 StPO).\*
 
-###### § 18 Aufbewahrung
+###### § 18 Aufbewahrung bei der Jugendanwaltschaft\*
 
-<sup>1</sup> Wenn die beschuldigte Person das 25. Altersjahr erreicht hat, sind die Akten und die Registratur zu vernichten, wenn sie nicht nach den archiv-rechtlichen Bestimmungen dem Staatsarchiv abzuliefern sind.
+<sup>1</sup> Die Verfahrensakten werden im Amtsarchiv aufbewahrt, bis die beschuldigte, verurteilte oder freigesprochene Person oder die Person, gegen welche das Verfahren eingestellt worden ist, das 25. Altersjahr vollendet hat. Vorbehalten bleiben die folgenden Bestimmungen.\*
+
+<sup>2</sup> Von Straftaten, bei welchen die Verfolgungsverjährung mindestens bis zum vollendeten 25. Altersjahr des Opfers dauert, werden die Verfahrensakten in jedem Fall so lange im Amtsarchiv aufbewahrt.\*
+
+<sup>3</sup> Die Verfahrensakten werden in jedem Fall so lange im Amtsarchiv aufbewahrt, als ein Tätigkeits-, Kontakt- oder Rayonverbot nach Artikel 16a oder 19b des Bundesgesetzes über das Jugendstrafrecht (Jugendstrafgesetz, JStG) vom 20. Juni 2003[^8] in Kraft ist.\*
+
+<sup>4</sup> Beantragt die Vollzugsbehörde eine Verwahrung, gehen die Verfahrensakten an das Erwachsenengericht und werden dort nach den für dieses geltenden Aufbewahrungsfristen aufbewahrt.\*
+
+###### § 18<sup>bis</sup>\* Ablieferung an das Staatsarchiv
+
+<sup>1</sup> Das Staatsarchiv übernimmt die Verfahrensakten spätestens 10 Jahre nach Ablauf der Aufbewahrungsfrist teilweise.
+
+<sup>2</sup> In den Fällen gemäss § 18 Absatz 4 richtet sich die Ablieferung der Verfahrensakten nach den für das Erwachsenengericht geltenden Bestimmungen.
 
 # 5. Schlussbestimmungen
 
@@ -135,7 +147,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung tritt nach der Publikation im Amtsblatt am 1. Juli 1992 in Kraft. Vorbehalten ist das Einspruchsrecht des Kantonsrates.
 
-<sup>2</sup> Die Verordnung über die Jugendrechtspflege vom 27. Januar 1942[^8] sowie der Regierungsratsbeschluss über die Finanzierung der Versorgungen von Kindern und Jugendlichen vom 15. Januar 1946[^9] sind aufgehoben.
+<sup>2</sup> Die Verordnung über die Jugendrechtspflege vom 27. Januar 1942[^9] sowie der Regierungsratsbeschluss über die Finanzierung der Versorgungen von Kindern und Jugendlichen vom 15. Januar 1946[^10] sind aufgehoben.
 
 Die Einspruchsfrist ist am 19. Juni 1992 unbenutzt abgelaufen.
 
@@ -168,6 +180,12 @@ GS 92, 441
 | 09.11.2010 | 01.02.2011 | § 2 | totalrevidiert | - |
 | 09.11.2010 | 01.02.2011 | § 17 Abs. 1 | geändert | - |
 | 09.11.2010 | 01.02.2011 | § 17 Abs. 3 | geändert | - |
+| 17.12.2024 | 01.01.2026 | § 18 | Sachüberschrift geändert | GS 2024, 49 |
+| 17.12.2024 | 01.01.2026 | § 18 Abs. 1 | geändert | GS 2024, 49 |
+| 17.12.2024 | 01.01.2026 | § 18 Abs. 2 | eingefügt | GS 2024, 49 |
+| 17.12.2024 | 01.01.2026 | § 18 Abs. 3 | eingefügt | GS 2024, 49 |
+| 17.12.2024 | 01.01.2026 | § 18 Abs. 4 | eingefügt | GS 2024, 49 |
+| 17.12.2024 | 01.01.2026 | § 18<sup>bis</sup> | eingefügt | GS 2024, 49 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -194,6 +212,12 @@ GS 92, 441
 | § 17 | 27.06.2005 | 01.08.2005 | totalrevidiert | - |
 | § 17 Abs. 1 | 09.11.2010 | 01.02.2011 | geändert | - |
 | § 17 Abs. 3 | 09.11.2010 | 01.02.2011 | geändert | - |
+| § 18 | 17.12.2024 | 01.01.2026 | Sachüberschrift geändert | GS 2024, 49 |
+| § 18 Abs. 1 | 17.12.2024 | 01.01.2026 | geändert | GS 2024, 49 |
+| § 18 Abs. 2 | 17.12.2024 | 01.01.2026 | eingefügt | GS 2024, 49 |
+| § 18 Abs. 3 | 17.12.2024 | 01.01.2026 | eingefügt | GS 2024, 49 |
+| § 18 Abs. 4 | 17.12.2024 | 01.01.2026 | eingefügt | GS 2024, 49 |
+| § 18<sup>bis</sup> | 17.12.2024 | 01.01.2026 | eingefügt | GS 2024, 49 |
 
 [^1]: BGS 311.1.
 [^2]: BGS 125.12.
@@ -202,5 +226,6 @@ GS 92, 441
 [^5]: SR 312.1.
 [^6]: SR 312.0.
 [^7]: SR 312.5.
-[^8]: GS 75, 411.
-[^9]: GS 77, 21.
+[^8]: SR 311.1.
+[^9]: GS 75, 411.
+[^10]: GS 77, 21.
