@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/430"
 title: "Ordonnance du SEFRI du 6 juillet 2023 sur la formation professionnelle initiale de gardienne de chevaux / gardien de chevaux avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2025-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/430/20250716/fr/xml/fedlex-data-admin-ch-eli-cc-2023-430-20250716-fr-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/430/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2023-430-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de gardienne de chevaux / gardien de chevaux <br>avec attestation fédérale de formation professionnelle (AFP)
 
-du 6 juillet 2023 (État le 16 juillet 2025)
+du 6 juillet 2023 (État le 1<sup>er</sup> janvier 2026)
 
 | 18123 | Gardienne de chevaux AFP / Gardien de chevaux AFP Pferdewartin EBA / Pferdewart EBA Custode di cavalli CFP |
 |---|---|
@@ -110,7 +110,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -134,7 +134,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^7] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -242,7 +242,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Affouragement et soin des chevaux Entretien de l’infrastructure et du matériel | 60 % |
 | 2 | Attitude face aux chevaux et travail avec les chevaux Collaboration avec le personnel et la clientèle | 40 % |
 
-- c. culture générale: ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].[^9]
+- c. culture générale: ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].[^11]
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
@@ -341,7 +341,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 23 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 4 novembre 2013 sur la formation professionnelle initiale de gardienne de chevaux / gardien de chevaux avec attestation fédérale de formation professionnelle (AFP)[^10] est abrogée.
+L’ordonnance du SEFRI du 4 novembre 2013 sur la formation professionnelle initiale de gardienne de chevaux / gardien de chevaux avec attestation fédérale de formation professionnelle (AFP)[^12] est abrogée.
 
 ###### Art. 24 Dispositions transitoires et première application de dispositions particulières
 
@@ -360,8 +360,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2024.
 [^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^4]: RS 822.115
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^6]: RS 412.101.241
-[^7]: Le plan de formation du 6 juillet 2023 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^8]: RS 412.101.241
-[^9]: Erratum du 16 juil. 2025 (RO 2025 467).
-[^10]: [RO 2013 5387; 2017 7331 ch. I 54 et II 54]
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: Le plan de formation du 6 juillet 2023 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: Erratum du 16 juil. 2025 (RO 2025 467).
+[^12]: [RO 2013 5387; 2017 7331 ch. I 54 et II 54]
