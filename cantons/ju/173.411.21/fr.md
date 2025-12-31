@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.411.21"
 title: "Arrêté fixant la classification des fonctions et des tâches particulières du personnel de l’Etat"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250056/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258359/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9707"
 format: "pdf"
 ---
@@ -454,9 +454,11 @@ INFORMATIQUE, TECHNIQUE, ENVIRONNEMENT
 
 …11)
 
-3.04.01
+3.04.0126)
 
-…11)
+Administrateur-trice système
+
+15
 
 3.05.01
 
@@ -722,11 +724,11 @@ Infirmier-ère scolaire I
 
 12
 
-4.03.02
+4.03.0227)
 
 Infirmier-ère scolaire II
 
-13
+14
 
 4.04.01
 
@@ -1217,13 +1219,13 @@ ressources humaines à l'adresse suivante : www.jura.ch/srh.
 6) Nouvelle teneur selon le ch. I de l'arrêté du 13 juin 2017, en vigueur depuis le 1 er août 2017
 7) Abrogé par le ch. I de l'arrêté du 13 juin 2017, en vigueur depuis le 1 er août 2017
 8) Nouvelle teneur selon le ch. I de l'arrêté du 3 juillet 2018, en vigueur depuis le 1 er août 2018
-9) Introduit par le ch. I de l'arrêté du 3 juillet 2018, en vigueur depuis le 1er août 2018
+9) Introduit par le ch. I de l'arrêté du 3 juillet 2018, en vigueur depuis le 1 er août 2018
 10) Introduit par le ch. I de l'arrêté du 5 février 2019, en vigueur depuis le 1 er avril 2019
 11) Abrogé par le ch. I de l'arrêté du 21 mai 2019, en vigueur depuis le 1er juillet 2019
 12) Introduit par le ch. I de l'arrêté du 2 juillet 2019, en vigueur depuis le 1er septembre 2019
 13) Nouvelle numérotation (anciennement 1.03.05) selon le ch. I de l'arrêté du 2 juillet 2019, en
 vigueur depuis le 1er septembre 2019
-14) Introduit par le ch. I de l'arrêté du 19 novembre 2019, en vigueur depuis le 1er janvier 2020
+14) Introduit par le ch. I de l'arrêté du 19 novembre 2019, en vigueur depuis le 1 er janvier 2020
 15) Nouvelle teneur selon le ch. I de l'arrêté du 19 novembre 2019, en vigueur depuis le
 1er janvier 2020
 16) Nouvelle teneur selon le ch. I de l'arrêté du 28 janvier 2020, en vigueur depuis le 1 er avril
@@ -1242,6 +1244,9 @@ Nouvelle teneur selon le ch. I de l'arrêté du 5 novembre 2024, en vigueur depu
 1er janvier 2025
 24) Abrogé par le ch. I de l'arrêté du 19 mars 2024, en vigueur depuis le 1 er mai 2024
 25) Introduit par le ch. I de l'arrêté du 5 novembre 2024, en vigueur depuis le 1 er janvier 2025
+26) Introduit par le ch. I de l'arrêté du 25 novembre 2025, en vigueur depuis le 1 er janvier 2026
+27) Nouvelle teneur selon le ch. I de l'arrêté du 25 novembre 2025, en vigueur depuis le
+1er janvier 2026
 2)
 
 13
