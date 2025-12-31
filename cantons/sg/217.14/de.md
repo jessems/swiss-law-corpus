@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.14"
 title: "Verordnung über Berichterstattung, Rechnung und Eigenkapital der Universität St.Gallen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/238300/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257379/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17262"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über Berichterstattung, Rechnung und Eigenkapital der
 Universität St.Gallen
-vom 8. Dezember 2015 (Stand 1. Januar 2023)
+vom 8. Dezember 2015 (Stand 1. Januar 2026)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -82,15 +82,20 @@ Art. 4
 
 Anhang zur Jahresrechnung
 
-Der Anhang zur Jahresrechnung enthält die Angaben nach Obligationenrecht4,
-einen Rückstellungsspiegel sowie Grundsätze, Art und Höhe der internen Verrechnungen zwischen den Teilbereichen der Universität.*
+Der Anhang zur Jahresrechnung enthält:*
+a)* die Angaben nach Obligationenrecht4;
+b)* einen Rückstellungsspiegel;
+c)* eine Aufstellung über Verpflichtungen aus langfristigen Mietverträgen, aufgeteilt nach Fälligkeit innerhalb von einem Jahr, einem bis fünf Jahren und nach
+fünf Jahren;
+d)* Grundsätze, Art und Höhe der internen Verrechnungen zwischen den Teilbereichen der Universität.
 1
 
 Art. 5
 
 Einreichung und Kenntnisnahme
 
-Der Geschäftsbericht und die Jahresrechnung des Vorjahres werden der Regierung bis Ende Juni vorgelegt.*
+Der Geschäftsbericht und die Jahresrechnung des Vorjahres werden dem Amt
+für Hochschulen bis Ende Juni zugestellt.*
 1
 
 Die Regierung nimmt den Geschäftsbericht und die Jahresrechnung zur Kenntnis.
@@ -109,6 +114,19 @@ andere monetäre Anreize vorgesehen sind, erfolgt die Verrechnung von Kosten zu
 Vollkosten.
 2
 
+3
+4
+5
+
+2
+
+Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
+Obligationenrecht) vom 30. März 1911, SR 220.
+Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
+Obligationenrecht) vom 30. März 1911, SR 220.
+Kostenrechnungsmodell für universitäre Hochschulen.
+
+217.14
 2. Bericht zur Leistungsperiode
 Art. 6
 
@@ -123,22 +141,8 @@ der gesamten Leistungsperiode.6
 
 2
 
-3
-4
-5
-6
-
-2
-
 Er enthält zumindest die Kennzahlen nach Anhang 2 dieses Erlasses.
-Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
-Obligationenrecht) vom 30. März 1911, SR 220.
-Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
-Obligationenrecht) vom 30. März 1911, SR 220.
-Kostenrechnungsmodell für universitäre Hochschulen.
-Art. 46sexies Abs. 2 Bst. b UG.
 
-217.14
 Art. 7
 
 Frist zur Einreichung
@@ -184,6 +188,13 @@ Das Grundkapital beträgt zu Beginn der Leistungsperiode höchstens 40 Prozent
 des durchschnittlichen jährlichen Staatsbeitrags.*
 2
 
+6
+
+Art. 46sexies Abs. 2 Bst. b UG.
+
+3
+
+217.14
 Ist das Grundkapital zu Beginn der Leistungsperiode tiefer als der Zielwert nach
 Abs. 2 dieser Bestimmung, kann der Leistungsauftrag:*
 a) eine Erhöhung des Staatsbeitrags zur Aufstockung des Grundkapitals vorsehen;
@@ -197,13 +208,6 @@ Abs. 2 dieser Bestimmung, wird der übersteigende Teil dem Entwicklungskapital
 nach Art. 12 Abs. 1bis Bst. a dieses Erlasses zugewiesen.*
 4
 
-7
-
-sGS 217.11.
-
-3
-
-217.14
 Art. 11
 1
 
@@ -241,6 +245,13 @@ Soweit dieser Erlass nichts anderes vorsieht, regelt der Universitätsrat die Ei
 und stellt deren Einhaltung sicher.
 3
 
+7
+
+4
+
+sGS 217.11.
+
+217.14
 Art. 11b*
 
 Strategisches Investitionskapital
@@ -256,11 +267,8 @@ Art. 11a Abs. 1 dieses Erlasses übersteigen.
 
 3
 
-4
-
 Der Universitätsrat regelt die Einzelheiten.
 
-217.14
 Art. 12
 
 Freies Kapital
@@ -306,6 +314,9 @@ Ausnahmefällen kann der Universitätsrat der Regierung begründeten Antrag auf
 anderweitige Verwendung stellen.
 2
 
+5
+
+217.14
 Art. 15*
 
 2. Aufwandüberschuss
@@ -314,7 +325,7 @@ Ein während der Leistungsperiode kumulierter Aufwandüberschuss wird über
 das Grundkapital ausgeglichen, soweit das freie Kapital hierzu nicht ausreicht.
 1
 
-5
+6
 
 217.14
 
@@ -324,6 +335,12 @@ Erlass
 Art. 3, Abs. 1
 Art. 3, Abs. 2
 Art. 4, Abs. 1
+Art. 4, Abs. 1
+Art. 4, Abs. 1, a)
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 1, c)
+Art. 4, Abs. 1, d)
+Art. 5, Abs. 1
 Art. 5, Abs. 1
 Art. 5a
 Art. 9, Abs. 1, bbis)
@@ -342,6 +359,8 @@ Art. 13
 Art. 14
 Art. 15
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 3
 
@@ -349,6 +368,12 @@ Anhang 3
 Grunderlass
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -369,6 +394,8 @@ eingefügt
 eingefügt
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 eingefügt
 
 nGS-Fundstelle
@@ -376,7 +403,13 @@ nGS-Fundstelle
 2022-023
 2022-023
 2022-023
+2025-025
+2025-025
+2025-025
+2025-025
+2025-025
 2022-023
+2025-025
 2022-023
 2022-023
 2022-023
@@ -389,7 +422,13 @@ Erlassdatum
 05.04.2022
 05.04.2022
 05.04.2022
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
 05.04.2022
+12.08.2025
 05.04.2022
 05.04.2022
 05.04.2022
@@ -402,7 +441,13 @@ Vollzugsbeginn
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.01.2022
+01.01.2026
 01.01.2023
 01.01.2022
 01.01.2022
@@ -421,7 +466,9 @@ Vollzugsbeginn
 2022-023
 2022-023
 2022-023
+2025-025
 2022-023
+2025-025
 2022-023
 
 05.04.2022
@@ -435,7 +482,9 @@ Vollzugsbeginn
 05.04.2022
 05.04.2022
 05.04.2022
+12.08.2025
 05.04.2022
+12.08.2025
 05.04.2022
 
 01.01.2022
@@ -449,39 +498,54 @@ Vollzugsbeginn
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2026
 01.01.2022
+01.01.2026
 01.01.2022
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
 08.12.2015
+01.01.2016
+Erlass
 05.04.2022
-05.04.2022
-05.04.2022
-05.04.2022
-05.04.2022
-05.04.2022
-05.04.2022
-05.04.2022
-05.04.2022
+01.01.2022
+Art. 3, Abs. 1
 
-6
+Änderungstyp
+Grunderlass
+geändert
+
+nGS-Fundstelle
+2016-005
+2022-023
+
+7
+
+217.14
+Erlassdatum
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
 
 Vollzugsbeginn
-01.01.2016
-01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
 01.01.2023
+01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
 
 Bestimmung
-Erlass
-Art. 3, Abs. 1
 Art. 3, Abs. 2
 Art. 4, Abs. 1
 Art. 5, Abs. 1
@@ -490,36 +554,8 @@ Art. 9, Abs. 1, bbis)
 Art. 10, Abs. 2
 Art. 10, Abs. 3
 Art. 10, Abs. 4
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-
-nGS-Fundstelle
-2016-005
-2022-023
-2022-023
-2022-023
-2022-023
-2022-023
-2022-023
-2022-023
-2022-023
-2022-023
-
-217.14
-Erlassdatum Vollzugsbeginn Bestimmung
-05.04.2022
-01.01.2022
 Art. 11
+
 05.04.2022
 05.04.2022
 05.04.2022
@@ -533,6 +569,14 @@ Art. 11
 05.04.2022
 05.04.2022
 05.04.2022
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
 
 01.01.2022
 01.01.2022
@@ -547,6 +591,14 @@ Art. 11
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Art. 11, Abs. 2, a)
 Art. 11, Abs. 2, d)
@@ -561,8 +613,26 @@ Art. 15
 Anhang 1
 Anhang 2
 Anhang 3
+Art. 4, Abs. 1
+Art. 4, Abs. 1, a)
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 1, c)
+Art. 4, Abs. 1, d)
+Art. 5, Abs. 1
+Anhang 1
+Anhang 2
+
+8
 
 Änderungstyp
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
 Artikeltitel geändert
 geändert
 geändert
@@ -577,6 +647,14 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2022-023
@@ -593,10 +671,24 @@ nGS-Fundstelle
 2022-023
 2022-023
 2022-023
+2022-023
+2022-023
+2022-023
+2022-023
+2022-023
+2022-023
+2022-023
+2022-023
+2025-025
+2025-025
+2025-025
+2025-025
+2025-025
+2025-025
+2025-025
+2025-025
 
-7
-
-217.14
+217.14
 Anhang 11
 
 Angaben im Geschäftsbericht
@@ -606,14 +698,9 @@ Der Geschäftsbericht enthält Angaben:
 – zur Zahl und zur Zusammensetzung der Mitarbeitenden;
 – zum Betreuungsverhältnis;
 – zu den Kosten der einzelnen Fachbereiche;
-–	zum Bestand des Eigenkapitals der Institute, Forschungsstellen und der Executive School sowie zu dessen Ausschüttungen;
-–	zur Entwicklung und zur Verwendung des Fondskapitals, das durch Beschluss
-des Universitätsrates einem klaren Zweck zugeordnet wurde und dessen Zuweisung von der Regierung genehmigt wurde;
-– zur Entwicklung und zur Verwendung des strategischen Investitionskapitals;
-– zur Entwicklung und zur Verwendung des Entwicklungskapitals;
+–	zu Bestand, Veränderung und Verwendung von Fondskapital nach Art. 11 Abs. 2
+Bst. d dieses Erlasses;
 – zu den genutzten Flächen;
-–	zum Mietobjektportfolio, das Auskunft über Laufzeit, Bruttomietkosten und
-Mietsubventionen gibt;
 – zu den Aufwendungen des Universitätsrates.
 Der Geschäftsbericht informiert weiter über allfällige:
 – wesentliche Anpassungen des Grundauftrags;
@@ -621,15 +708,16 @@ Der Geschäftsbericht informiert weiter über allfällige:
 
 1
 
-Geändert durch Nachtrag vom 5. April 2022, nGS 2022-023.
+Geändert durch II. Nachtrag vom 12. August 2025, nGS 2025-025.
 
 217.14
 Anhang 21
 
-Kennzahlen im Bericht über die Erfüllung des Leistungsauftrags
+Angaben im Bericht über die Erfüllung des Leistungsauftrags
 und die Verwendung des Staatsbeitrags
 Der Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des Staatsbeitrags enthält Angaben:
 –	zur Mittelverwendung gemäss Leistungsauftrag und zur Erfüllung des Grundauftrags;
+– zu allfällig wesentlichen Anpassungen des Grundauftrags;
 – zur Zahl und zur Zusammensetzung der Studierenden;
 – zur Zahl und zur Zusammensetzung der Mitarbeitenden;
 – zum Betreuungsverhältnis;
@@ -637,9 +725,7 @@ Der Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des St
 – zur Struktur und zur Entwicklung des Eigenkapitals;
 – zu den Drittmitteln;
 – zu den genutzten Flächen;
-– zur Qualität der Ausbildungen;
-– zu wichtigen Forschungsresultaten;
-– zur Situation der Institute;
+–	zur Situation und zu Entwicklungen in den Leistungsbereichen und in den Instituten;
 – zur Erreichung der strategischen Ziele;
 –	zu allfällig unvorhersehbaren Entwicklungen oder ausserordentlichen Umständen, welche die Erfüllung des Leistungsauftrags in Frage stellen.
 Der Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des
@@ -648,7 +734,7 @@ der Leistungsperiode.
 
 1
 
-Geändert durch Nachtrag vom 5. April 2022, nGS 2022-023.
+Geändert durch II. Nachtrag vom 12. August 2025, nGS 2025-025.
 
 217.14
 Anhang 31
