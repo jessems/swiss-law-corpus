@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "117.110"
 title: "Dekret über die Bezirks- und Kreiseinteilung"
 lang: "de"
-version: "2024-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/117.110/versions/3361/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/117.110/versions/3891/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1534"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Bezirks- und Kreiseinteilung
 
 (DBK)
 
-Vom 21.09.2010 (Stand 01.01.2024)
+Vom 21.09.2010 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -30,7 +30,7 @@ beschliesst:
 - 1. Bezirk Aarau: Aarau, Biberstein, Buchs, Densbüren, Erlinsbach, Gränichen, Hirschthal, Küttigen, Muhen, Oberentfelden, Suhr, Unterentfelden.
 - 2. \* Bezirk Baden: Baden, Bellikon, Bergdietikon, Birmenstorf, Ehrendingen, Ennetbaden, Fislisbach, Freienwil, Gebenstorf, Killwangen, Künten, Mägenwil, Mellingen, Neuenhof, Niederrohrdorf, Oberrohrdorf, Obersiggenthal, Remetschwil, Spreitenbach, Stetten, Untersiggenthal, Wettingen, Wohlenschwil, Würenlingen, Würenlos.
 - 3. \* Bezirk Bremgarten: Arni, Berikon, Bremgarten, Büttikon, Dottikon, Eggenwil, Fischbach-Göslikon, Hägglingen, Islisberg, Jonen, Niederwil, Oberlunkhofen, Oberwil-Lieli, Rudolfstetten-Friedlisberg, Sarmenstorf, Tägerig, Uezwil, Unterlunkhofen, Villmergen, Widen, Wohlen, Zufikon.
-- 4. \* Bezirk Brugg: Auenstein, Birr, Birrhard, Bözberg, Brugg, Habsburg, Hausen, Lupfig, Mandach, Mönthal, Mülligen, Remigen, Riniken, Rüfenach, Schinznach, Thalheim, Veltheim, Villigen, Villnachern, Windisch.
+- 4. \* Bezirk Brugg: Auenstein, Birr, Birrhard, Bözberg, Brugg, Habsburg, Hausen, Lupfig, Mandach, Mönthal, Mülligen, Remigen, Riniken, Rüfenach, Schinznach, Thalheim, Veltheim, Villigen, Windisch.
 - 5. \* Bezirk Kulm: Beinwil am See, Birrwil, Dürrenäsch, Gontenschwil, Holziken, Leimbach, Leutwil, Menziken, Oberkulm, Reinach, Schlossrued, Schmiedrued, Schöftland, Teufenthal, Unterkulm, Zetzwil.
 - 6. \* Bezirk Laufenburg: Böztal, Eiken, Frick, Gansingen, Gipf-Oberfrick, Herznach-Ueken, Kaisten, Laufenburg, Mettauertal, Münchwilen, Oberhof, Oeschgen, Schwaderloch, Sisseln, Wittnau, Wölflinswil, Zeihen.
 - 7. Bezirk Lenzburg: Ammerswil, Boniswil, Brunegg, Dintikon, Egliswil, Fahrwangen, Hallwil, Hendschiken, Holderbank, Hunzenschwil, Lenzburg, Meisterschwanden, Möriken-Wildegg, Niederlenz, Othmarsingen, Rupperswil, Schafisheim, Seengen, Seon, Staufen.
@@ -50,7 +50,7 @@ beschliesst:
 - 5. \* Kreis V: Bellikon, Birmenstorf, Fislisbach, Gebenstorf, Künten, Mägenwil, Mellingen, Niederrohrdorf, Oberrohrdorf, Remetschwil, Stetten, Wohlenschwil.
 - 6. \* Kreis VI: Büttikon, Dottikon, Fischbach-Göslikon, Hägglingen, Niederwil, Sarmenstorf, Tägerig, Uezwil, Villmergen, Wohlen.
 - 7. \* Kreis VII: Arni, Berikon, Bremgarten, Eggenwil, Islisberg, Jonen, Oberlunkhofen, Oberwil-Lieli, Rudolfstetten-Friedlisberg, Unterlunkhofen, Widen, Zufikon.
-- 8. \* Kreis VIII: Auenstein, Birr, Birrhard, Bözberg, Brugg, Habsburg, Hausen, Lupfig, Mandach, Mönthal, Mülligen, Remigen, Riniken, Rüfenach, Schinznach, Thalheim, Veltheim, Villigen, Villnachern, Windisch.
+- 8. \* Kreis VIII: Auenstein, Birr, Birrhard, Bözberg, Brugg, Habsburg, Hausen, Lupfig, Mandach, Mönthal, Mülligen, Remigen, Riniken, Rüfenach, Schinznach, Thalheim, Veltheim, Villigen, Windisch.
 - 9. \* Kreis IX: Beinwil am See, Birrwil, Dürrenäsch, Gontenschwil, Holziken, Leimbach, Leutwil, Menziken, Oberkulm, Reinach, Schlossrued, Schmiedrued, Schöftland, Teufenthal, Unterkulm, Zetzwil.
 - 10. \* Kreis X: Böztal, Eiken, Frick, Gansingen, Gipf-Oberfrick, Herznach-Ueken, Kaisten, Laufenburg, Mettauertal, Münchwilen, Oberhof, Oeschgen, Schwaderloch, Sisseln, Wittnau, Wölflinswil, Zeihen.
 - 11. \* Kreis XI: Ammerswil, Brunegg, Dintikon, Hendschiken, Holderbank, Lenzburg, Möriken-Wildegg, Niederlenz, Othmarsingen.
@@ -187,6 +187,8 @@ i.V. Ommerli
 | 12.09.2023 | 01.01.2024 | § 2 Abs. 1, lit. 9. | geändert | 2023/10-08 |
 | 12.09.2023 | 01.01.2024 | § 2 Abs. 1, lit. 10. | geändert | 2023/10-08 |
 | 12.09.2023 | 01.01.2024 | § 3 | eingefügt | 2023/10-08 |
+| 23.09.2025 | 01.01.2026 | § 1 Abs. 1, lit. 4. | geändert | 2025/08-08 |
+| 23.09.2025 | 01.01.2026 | § 2 Abs. 1, lit. 8. | geändert | 2025/08-08 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -196,6 +198,7 @@ i.V. Ommerli
 | § 1 Abs. 1, lit. 2. | 12.09.2023 | 01.01.2024 | geändert | 2023/10-08 |
 | § 1 Abs. 1, lit. 3. | 10.11.2020 | 01.01.2022 | geändert | 2021/09-03 |
 | § 1 Abs. 1, lit. 4. | 10.11.2020 | 01.01.2022 | geändert | 2021/09-03 |
+| § 1 Abs. 1, lit. 4. | 23.09.2025 | 01.01.2026 | geändert | 2025/08-08 |
 | § 1 Abs. 1, lit. 5. | 12.09.2023 | 01.01.2024 | geändert | 2023/10-08 |
 | § 1 Abs. 1, lit. 6. | 10.11.2020 | 01.01.2022 | geändert | 2021/09-03 |
 | § 1 Abs. 1, lit. 6. | 12.09.2023 | 01.01.2024 | geändert | 2023/10-08 |
@@ -213,6 +216,7 @@ i.V. Ommerli
 | § 2 Abs. 1, lit. 7. | 10.11.2020 | 01.01.2022 | geändert | 2021/09-03 |
 | § 2 Abs. 1, lit. 8. | 05.06.2012 | 01.04.2013 | geändert | 2013/1-10 |
 | § 2 Abs. 1, lit. 8. | 10.11.2020 | 01.01.2022 | geändert | 2021/09-03 |
+| § 2 Abs. 1, lit. 8. | 23.09.2025 | 01.01.2026 | geändert | 2025/08-08 |
 | § 2 Abs. 1, lit. 9. | 05.06.2012 | 01.04.2013 | geändert | 2013/1-10 |
 | § 2 Abs. 1, lit. 9. | 12.09.2023 | 01.01.2024 | geändert | 2023/10-08 |
 | § 2 Abs. 1, lit. 10. | 05.06.2012 | 01.04.2013 | geändert | 2013/1-10 |
