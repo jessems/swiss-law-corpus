@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "fr"
-version: "2025-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/3407/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/3532/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur le personnel de l'Etat du Valais
 
 (OcPers)
 
-du 22.06.2011 (état 01.01.2025)
+du 22.06.2011 (état 01.01.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -399,6 +399,17 @@ ordonne:
 
 <sup>3</sup> Nul ne doit subir un désavantage sur le plan professionnel pour avoir, de bonne foi, annoncé une irrégularité.
 
+###### Art. 34b \* Commission de sécurité
+
+<sup>1</sup> Le Conseil d’Etat nomme, pour chaque période administrative, une commission de sécurité présidée par la Chancellerie d’Etat.
+
+<sup>2</sup> La commission de sécurité a pour tâche de:
+
+- a) favoriser la coordination entre les instances en charge d'assurer la protection des employés qui font l’objet de menaces, d’attaques présumées ou d’autres atteintes à la personnalité dans l'exercice de leur fonction ou en charge d’assurer le soutien aux employés confrontés à des situations conflictuelles ou critiques;
+- b) prendre les mesures utiles afin d’assurer la protection de la personnalité, notamment par l’information, la prévention, la formation, le conseil et l’accompagnement.
+
+<sup>3</sup> Le Conseil d’Etat peut arrêter par voie de directives des dispositions complémentaires.
+
 ###### Art. 35 Protection de la santé et sécurité
 
 <sup>1</sup> L'Etat du Valais prévoit les moyens humains, financiers et d’infrastructures nécessaires à la mise en place de mesures de prévention des risques professionnels.
@@ -594,6 +605,7 @@ RCV BO/Abl. 26/2011
 | 20.11.2024 | 01.01.2025 | Art. 19 al. 4 | modifié | RO/AGS 2024-133 |
 | 20.11.2024 | 01.01.2025 | Art. 21 al. 3 | modifié | RO/AGS 2024-133 |
 | 20.11.2024 | 01.01.2025 | Art. 21 al. 4 | modifié | RO/AGS 2024-133 |
+| 19.11.2025 | 01.01.2026 | Art. 34b | introduit | RO/AGS 2025-116 |
 
 # Tableau des modifications par disposition
 
@@ -635,6 +647,7 @@ RCV BO/Abl. 26/2011
 | Art. 33 al. 3 | 21.02.2018 | 01.05.2018 | modifié | BO/Abl. 11/2018 |
 | Art. 33 al. 4 | 21.02.2018 | 01.05.2018 | abrogé | BO/Abl. 11/2018 |
 | Art. 34a | 26.10.2022 | 01.11.2022 | introduit | RO/AGS 2022-078 |
+| Art. 34b | 19.11.2025 | 01.01.2026 | introduit | RO/AGS 2025-116 |
 | Art. 36 | 18.12.2019 | 01.01.2020 | titre modifié | RO/AGS 2020-011 |
 | Art. 36 al. 1 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
 | Art. 36 al. 2 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
