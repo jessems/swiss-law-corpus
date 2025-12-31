@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/854"
 title: "Bundesgesetz vom 11. Dezember 2009 über die Kulturförderung (Kulturförderungsgesetz, KFG)"
 short: "KFG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-854-20220101-de-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2011-854-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Kulturförderung
 
 (Kulturförderungsgesetz, KFG)
 
-vom 11. Dezember 2009 (Stand am 1. Januar 2022)
+vom 11. Dezember 2009 (Stand am 1. Januar 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -251,11 +251,12 @@ Die Bundesversammlung bewilligt folgende Zahlungsrahmen und Verpflichtungskredit
 
 - a.[^28] je einen Zahlungsrahmen für die Massnahmen nach den Artikeln 9*a*, 10, <br> 12–15, 16 Absätze 1 und 2 Buchstabe a, 17 und 18 sowie für die Massnahmen nach den Artikeln 11, 16 Absatz 2 Buchstabe b und 19–21;
 - b. die Zahlungsrahmen für die spezialgesetzlichen Förderungsbereiche;
-- c. einen Verpflichtungskredit[^29] nach Artikel 16*a* des Bundesgesetzes vom 1. Juli 1966[^30] über den Natur- und Heimatschutz für den Bereich Heimatschutz und Denkmalpflege.
+- c. einen Verpflichtungskredit[^29] nach Artikel 16*a* des Bundesgesetzes vom 1. Juli 1966[^30] über den Natur- und Heimatschutz für den Bereich Heimatschutz und Denkmalpflege;
+- d.[^31] einen Verpflichtungskredit nach den Artikeln 3 und 4 des Filmgesetzes vom 14. Dezember 2001[^32].
 
 ###### Art. 28 Förderungskonzepte
 
-<sup>1</sup> Das EDI erlässt Förderungskonzepte für einzelne Bereiche der Kulturförderung nach den Artikeln 9*a*, 10, 12–15, 16 Absätze 1 und 2 Buchstabe a, 17 und 18.[^31]
+<sup>1</sup> Das EDI erlässt Förderungskonzepte für einzelne Bereiche der Kulturförderung nach den Artikeln 9*a*, 10, 12–15, 16 Absätze 1 und 2 Buchstabe a, 17 und 18.[^33]
 
 <sup>2</sup> Die Förderungskonzepte legen die Förderungsziele, die Förderungsinstrumente und die massgeblichen Kriterien für die Förderung fest.
 
@@ -327,7 +328,7 @@ Der Stiftungsrat hat folgende Aufgaben:
 - h. Er erlässt, unter Vorbehalt der Genehmigung durch den Bundesrat, die Anstellungsbedingungen.
 - i. Er erlässt die Geschäftsordnung und die Beitragsverordnung der Stiftung.
 
-<sup>6</sup> Für das Honorar der Mitglieder des Stiftungsrats und für weitere mit diesen Personen vereinbarte Vertragsbedingungen gilt Artikel 6*a* des Bundespersonalgesetzes vom 24. März 2000[^32] (BPG) sinngemäss.
+<sup>6</sup> Für das Honorar der Mitglieder des Stiftungsrats und für weitere mit diesen Personen vereinbarte Vertragsbedingungen gilt Artikel 6*a* des Bundespersonalgesetzes vom 24. März 2000[^34] (BPG) sinngemäss.
 
 ###### Art. 35 Geschäftsleitung
 
@@ -349,7 +350,7 @@ Die Direktorin oder der Direktor steht der Geschäftsleitung vor. Sie oder er:
 
 <sup>1</sup> Die Revisionsstelle wird vom Bundesrat gewählt.
 
-<sup>2</sup> Der Prüfauftrag, die Stellung, Befähigung, Unabhängigkeit, Amtsdauer und Berichterstattung der Revisionsstelle richten sich, unter Vorbehalt von Absatz 3, sinngemäss nach den Artikeln 727–731*a* des Obligationenrechts[^33].
+<sup>2</sup> Der Prüfauftrag, die Stellung, Befähigung, Unabhängigkeit, Amtsdauer und Berichterstattung der Revisionsstelle richten sich, unter Vorbehalt von Absatz 3, sinngemäss nach den Artikeln 727–731*a* des Obligationenrechts[^35].
 
 <sup>3</sup> Die Revisionsstelle erstattet dem Stiftungsrat und dem Bundesrat Bericht über das Ergebnis der Prüfung.
 
@@ -375,7 +376,7 @@ Die Direktorin oder der Direktor steht der Geschäftsleitung vor. Sie oder er:
 
 <sup>1</sup> Das Personal der Stiftung und die Mitglieder der Geschäftsleitung werden privatrechtlich angestellt.
 
-<sup>2</sup> Die Stiftung berücksichtigt bei ihrer Personalpolitik die Artikel 4 und 5 BPG[^34].
+<sup>2</sup> Die Stiftung berücksichtigt bei ihrer Personalpolitik die Artikel 4 und 5 BPG[^36].
 
 <sup>3</sup> Für den Lohn der Direktorin oder des Direktors und der übrigen Mitglieder der Geschäftsleitung sowie für weitere mit diesen Personen vereinbarte Vertragsbedingungen gilt Artikel 6*a* BPG sinngemäss.
 
@@ -453,7 +454,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Januar 2012[^35] <br>Art. 9: 1. Januar 2013[^36]
+Inkrafttreten: 1. Januar 2012[^37] <br>Art. 9: 1. Januar 2013[^38]
 
 Anhang
 
@@ -465,19 +466,19 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Bundesgesetz vom 19. Dezember 2003[^37] über die Ausrichtung von Finanzhilfen an die Stiftung Bibliomedia;
-- 2. Bundesgesetz vom 20. März 2008[^38] über die Ausrichtung von Finanzhilfen an das Verkehrshaus der Schweiz;
-- 3. Bundesgesetz vom 16. Dezember 2005[^39] über die Ausrichtung von Finanzhilfen an den Verein Memoriav;
-- 4. Bundesbeschluss vom 22. Dezember 1887[^40] betreffend die Förderung und Hebung der schweizerischen Kunst;
-- 5. Bundesbeschluss vom 18. Dezember 1917[^41] betreffend die Förderung und Hebung der angewandten (industriellen und gewerblichen) Kunst;
-- 6. Bundesgesetz vom 17. Dezember 1965[^42] betreffend die Stiftung Pro Helvetia;
-- 7. Bundesgesetz vom 7. Oktober 1994[^43] betreffend die Stiftung «Zukunft für Schweizer Fahrende».
+- 1. Bundesgesetz vom 19. Dezember 2003[^39] über die Ausrichtung von Finanzhilfen an die Stiftung Bibliomedia;
+- 2. Bundesgesetz vom 20. März 2008[^40] über die Ausrichtung von Finanzhilfen an das Verkehrshaus der Schweiz;
+- 3. Bundesgesetz vom 16. Dezember 2005[^41] über die Ausrichtung von Finanzhilfen an den Verein Memoriav;
+- 4. Bundesbeschluss vom 22. Dezember 1887[^42] betreffend die Förderung und Hebung der schweizerischen Kunst;
+- 5. Bundesbeschluss vom 18. Dezember 1917[^43] betreffend die Förderung und Hebung der angewandten (industriellen und gewerblichen) Kunst;
+- 6. Bundesgesetz vom 17. Dezember 1965[^44] betreffend die Stiftung Pro Helvetia;
+- 7. Bundesgesetz vom 7. Oktober 1994[^45] betreffend die Stiftung «Zukunft für Schweizer Fahrende».
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^44]
+…[^46]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
@@ -509,17 +510,19 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^28]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
 [^29]: Ausdruck gemäss Anhang Ziff. 2 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
 [^30]: SR 451
-[^31]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
-[^32]: SR 172.220.1
-[^33]: SR 220
+[^31]: Eingefügt durch Ziff. II des BG vom 27. Sept. 2024, in Kraft seit 1. Jan. 2026 (AS 2025 663; BBl 2024 753).
+[^32]: SR 443.1
+[^33]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
 [^34]: SR 172.220.1
-[^35]: BRB vom 20. Dez. 2011
-[^36]: V vom 7. Nov. 2012
-[^37]: [AS 2004 2077; 2008 319]
-[^38]: [AS 2008 3517]
-[^39]: [AS 2006 1255]
-[^40]: [BS 4 199]
-[^41]: [BS 4 212; AS 1991 857 Anhang Ziff. 6]
-[^42]: [AS 1966 665; 1981 821; 1993 879 Anhang 3 Ziff. 10; 2006 2197 Anhang Ziff. 42]
-[^43]: [AS 1996 3040]
-[^44]: Die Änderungen können unter AS 2011 6127 konsultiert werden.
+[^35]: SR 220
+[^36]: SR 172.220.1
+[^37]: BRB vom 20. Dez. 2011
+[^38]: V vom 7. Nov. 2012
+[^39]: [AS 2004 2077; 2008 319]
+[^40]: [AS 2008 3517]
+[^41]: [AS 2006 1255]
+[^42]: [BS 4 199]
+[^43]: [BS 4 212; AS 1991 857 Anhang Ziff. 6]
+[^44]: [AS 1966 665; 1981 821; 1993 879 Anhang 3 Ziff. 10; 2006 2197 Anhang Ziff. 42]
+[^45]: [AS 1996 3040]
+[^46]: Die Änderungen können unter AS 2011 6127 konsultiert werden.
