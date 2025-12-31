@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "550.101"
 title: "Brandschutzverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/550.101/versions/1775/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/550.101/versions/2021/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14599"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Brandschutzverordnung \*
 
 (BSV)
 
-Vom 14.12.2004 (Stand 01.01.2024)
+Vom 14.12.2004 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -632,8 +632,8 @@ beschliesst:
 
 | Bauklasse | Betriebsklasse 1 | Betriebsklasse 2 | Betriebsklasse 3 | Betriebsklasse 4 |
 |---|---|---|---|---|
-| 1 | Fr. 0.10 | Fr. 0.27 | Fr. 0.50 | Fr. 0.90 |
-| 2 | Fr. 0.19 | Fr. 0.40 | Fr. 0.63 | Fr. 1.03 |
+| 1 | Fr. 0.09 \* | Fr. 0.12 \* | Fr. 0.14 \* | Fr. 0.16 \* |
+| 2 | Fr. 0.12 \* | Fr. 0.15 \* | Fr. 0.17 \* | Fr. 0.19 \* |
 
 <sup>5</sup> Die Brandschutzabgabe beträgt mindestens Fr. 5.00 pro Gebäude. \*
 
@@ -827,6 +827,14 @@ Abl. 2004, S. 1919
 | 28.11.2023 | 01.01.2024 | § 5 Abs. 4, a) | geändert | Abl. 2023, S. 2069 |
 | 28.11.2023 | 01.01.2024 | § 5 Abs. 4, d) | eingefügt | Abl. 2023, S. 2069 |
 | 28.11.2023 | 01.01.2024 | § 5 Abs. 4, e) | eingefügt | Abl. 2023, S. 2069 |
+| 23.09.2025 | 01.01.2026 | § 56 Abs. 4, Tabelle, "1" / "Betriebsklasse 1" | geändert | 2025-23 |
+| 23.09.2025 | 01.01.2026 | § 56 Abs. 4, Tabelle, "1" / "Betriebsklasse 2" | geändert | 2025-23 |
+| 23.09.2025 | 01.01.2026 | § 56 Abs. 4, Tabelle, "1" / "Betriebsklasse 3" | geändert | 2025-23 |
+| 23.09.2025 | 01.01.2026 | § 56 Abs. 4, Tabelle, "1" / "Betriebsklasse 4" | geändert | 2025-23 |
+| 23.09.2025 | 01.01.2026 | § 56 Abs. 4, Tabelle, "2" / "Betriebsklasse 1" | geändert | 2025-23 |
+| 23.09.2025 | 01.01.2026 | § 56 Abs. 4, Tabelle, "2" / "Betriebsklasse 2" | geändert | 2025-23 |
+| 23.09.2025 | 01.01.2026 | § 56 Abs. 4, Tabelle, "2" / "Betriebsklasse 3" | geändert | 2025-23 |
+| 23.09.2025 | 01.01.2026 | § 56 Abs. 4, Tabelle, "2" / "Betriebsklasse 4" | geändert | 2025-23 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -928,6 +936,14 @@ Abl. 2004, S. 1919
 | § 55 Abs. 3 | 15.12.2009 | 01.01.2010 | eingefügt | Abl. 2009, S. 1907 |
 | § 56 Abs. 1 | 15.12.2009 | 01.01.2010 | geändert | Abl. 2009, S. 1907 |
 | § 56 Abs. 4 | 14.06.2022 | 01.01.2023 | geändert | Abl. 2022, S. 1115 |
+| § 56 Abs. 4, Tabelle, "1" / "Betriebsklasse 1" | 23.09.2025 | 01.01.2026 | geändert | 2025-23 |
+| § 56 Abs. 4, Tabelle, "1" / "Betriebsklasse 2" | 23.09.2025 | 01.01.2026 | geändert | 2025-23 |
+| § 56 Abs. 4, Tabelle, "1" / "Betriebsklasse 3" | 23.09.2025 | 01.01.2026 | geändert | 2025-23 |
+| § 56 Abs. 4, Tabelle, "1" / "Betriebsklasse 4" | 23.09.2025 | 01.01.2026 | geändert | 2025-23 |
+| § 56 Abs. 4, Tabelle, "2" / "Betriebsklasse 1" | 23.09.2025 | 01.01.2026 | geändert | 2025-23 |
+| § 56 Abs. 4, Tabelle, "2" / "Betriebsklasse 2" | 23.09.2025 | 01.01.2026 | geändert | 2025-23 |
+| § 56 Abs. 4, Tabelle, "2" / "Betriebsklasse 3" | 23.09.2025 | 01.01.2026 | geändert | 2025-23 |
+| § 56 Abs. 4, Tabelle, "2" / "Betriebsklasse 4" | 23.09.2025 | 01.01.2026 | geändert | 2025-23 |
 | § 56 Abs. 5 | 15.12.2009 | 01.01.2010 | geändert | Abl. 2009, S. 1907 |
 | § 58 Abs. 1 | 14.02.2017 | 01.03.2017 | geändert | Abl. 2017, S. 283 |
 | § 58 Abs. 3 | 14.02.2017 | 01.03.2017 | geändert | Abl. 2017, S. 283 |
