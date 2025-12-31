@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "814.100"
 title: "Gesetz über die Einführung des Bundesgesetzes über den Umweltschutz"
 lang: "de"
-version: "2017-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/814.100/versions/1792/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/814.100/versions/2065/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14775"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einführung des Bundesgesetzes über den Umweltschutz
 
 (Einführungsgesetz zum USG)
 
-Vom 22.01.2007 (Stand 01.01.2017)
+Vom 22.01.2007 (Stand 01.01.2026)
 
 Der Kantonsrat Schaffhausen,
 
@@ -90,7 +90,7 @@ beschliesst:
 
 ###### Art. 8 Zuständigkeit
 
-<sup>1</sup> Das Interkantonale Labor vollzieht die Störfallverordnung, soweit bestimmte Aufgaben nicht anderen Fachstellen und Behörden gemäss des kantonalen Bevölkerungsschutzgesetzes übertragen werden. \*
+<sup>1</sup> Das Interkantonale Labor vollzieht die Störfallverordnung, soweit bestimmte Aufgaben nicht anderen Fachstellen und Behörden gemäss dem kantonalen Bevölkerungsschutzgesetz übertragen werden. \*
 
 <sup>1<sup>bis</sup></sup> Es informiert das Bundesamt für Umwelt BAFU periodisch in Form einer Übersicht über die im Kanton vorhandenen Gefahrenpotentiale und Risiken (Risikokataster) sowie über die getroffenen Massnahmen nach Art. 16 Abs. 1 StFV. \*
 
@@ -391,6 +391,7 @@ Abl. 2007, S. 127, S. 552
 | 02.07.2012 | 01.01.2014 | Art. 32 Abs. 1 | geändert | Abl. 2012, S. 953, 2013, S. 1800 |
 | 02.07.2012 | 01.01.2014 | Art. 32 Abs. 2 | geändert | Abl. 2012, S. 953, 2013, S. 1800 |
 | 22.08.2016 | 01.01.2017 | Art. 8 Abs. 1 | geändert | Abl. 2016, S. 1307, S. 1899 |
+| 25.08.2025 | 01.01.2026 | Art. 8 Abs. 1 | geändert | Abl. 29.08.2025, S. 14, Abl. 05.12.2025, S. 12 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -399,6 +400,7 @@ Abl. 2007, S. 127, S. 552
 | Erlass | 22.01.2007 | 01.05.2008 | Erstfassung | Abl. 2007, S. 127, S. 552 |
 | Art. 2 Abs. 2 | 11.05.2010 | 01.07.2010 | geändert | Abl. 2010, S. 726 |
 | Art. 8 Abs. 1 | 22.08.2016 | 01.01.2017 | geändert | Abl. 2016, S. 1307, S. 1899 |
+| Art. 8 Abs. 1 | 25.08.2025 | 01.01.2026 | geändert | Abl. 29.08.2025, S. 14, Abl. 05.12.2025, S. 12 |
 | Art. 8 Abs. 1<sup>bis</sup> | 02.07.2012 | 01.01.2014 | eingefügt | Abl. 2012, S. 953, 2013, S. 1800 |
 | Art. 8 Abs. 4 | 11.05.2010 | 01.07.2010 | geändert | Abl. 2010, S. 726 |
 | Art. 8 Abs. 5 | 11.05.2010 | 01.07.2010 | geändert | Abl. 2010, S. 726 |
