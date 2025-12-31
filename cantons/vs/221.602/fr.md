@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "221.602"
 title: "Beschluss betreffend den Erlass eines Normalarbeitsvertrags für hauswirtschaftliche Arbeitnehmer"
 lang: "fr"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/221.602/versions/3298/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/221.602/versions/3588/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33460"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>édictant un contrat-type de travail pour le personnel au service de l'économie domestique
 
-du 14.04.2021 (état 01.01.2024)
+du 14.04.2021 (état 01.01.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -242,6 +242,10 @@ RCV RO/AGS 2021-041
 | 06.03.2024 | 01.01.2024 | Art. 16 al. 4, b) | modifié | RO/AGS 2024-031 |
 | 06.03.2024 | 01.01.2024 | Art. 16 al. 4, c) | modifié | RO/AGS 2024-031 |
 | 06.03.2024 | 01.01.2024 | Art. 16 al. 4, d) | modifié | RO/AGS 2024-031 |
+| 04.03.2026 | 01.01.2026 | Art. 16 al. 4, a) | modifié | RO/AGS 2026-029 |
+| 04.03.2026 | 01.01.2026 | Art. 16 al. 4, b) | modifié | RO/AGS 2026-029 |
+| 04.03.2026 | 01.01.2026 | Art. 16 al. 4, c) | modifié | RO/AGS 2026-029 |
+| 04.03.2026 | 01.01.2026 | Art. 16 al. 4, d) | modifié | RO/AGS 2026-029 |
 
 # Tableau des modifications par disposition
 
@@ -250,9 +254,13 @@ RCV RO/AGS 2021-041
 | Acte législatif | 14.04.2021 | 01.05.2021 | première version | RO/AGS 2021-041 |
 | Art. 16 al. 4, a) | 08.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-031 |
 | Art. 16 al. 4, a) | 06.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-031 |
+| Art. 16 al. 4, a) | 04.03.2026 | 01.01.2026 | modifié | RO/AGS 2026-029 |
 | Art. 16 al. 4, b) | 08.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-031 |
 | Art. 16 al. 4, b) | 06.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-031 |
+| Art. 16 al. 4, b) | 04.03.2026 | 01.01.2026 | modifié | RO/AGS 2026-029 |
 | Art. 16 al. 4, c) | 08.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-031 |
 | Art. 16 al. 4, c) | 06.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-031 |
+| Art. 16 al. 4, c) | 04.03.2026 | 01.01.2026 | modifié | RO/AGS 2026-029 |
 | Art. 16 al. 4, d) | 08.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-031 |
 | Art. 16 al. 4, d) | 06.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-031 |
+| Art. 16 al. 4, d) | 04.03.2026 | 01.01.2026 | modifié | RO/AGS 2026-029 |
