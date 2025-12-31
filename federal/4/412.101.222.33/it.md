@@ -4,8 +4,8 @@ sr: "412.101.222.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/528"
 title: "Ordinanza della SEFRI del 30 agosto 2019 sulla formazione professionale di base Tappezziera-decoratrice/Tappezziere-decoratore con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/528/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2019-528-20240401-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/528/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2019-528-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Tappezziera-decoratrice/Tappezziere-decoratore <br>con attestato federale di capacità (AFC)
 
-del 30 agosto 2019 (Stato 1° aprile 2024)
+del 30 agosto 2019 (Stato 1° gennaio 2026)
 
 | 28420 | Tappezziera-decoratrice AFC / Tappezziere-decoratore AFC Tapissière-décoratrice CFC / Tapissier-décorateur CFC Raumausstatterin EFZ / Raumausstatter EFZ |
 |---|---|
@@ -113,7 +113,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 | Insegnamento | 1° anno | 2° anno | 3° anno | 4° anno | Totale |
 |---|---|---|---|---|---|
-| a. Conoscenze professionali | [tab] | [tab] | [tab] | [tab] |  |
+| a. Conoscenze professionali |  |  |  |  |  |
 | – ImbottituraComunicazione e documentazione | 80 | 80 | 40 | 80 | 280 |
 | – Installazione di tende e sistemi di tende Montaggio di mobili e oggetti | 40 | 80 | 40 | 80 | 240 |
 | – Rivestimento di pavimenti con rivestimenti tessili Applicazione di rivestimenti tesi con materiali differenti | 80 | 40 | 120 | 40 | 280 |
@@ -124,7 +124,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^5].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -151,7 +151,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^5] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^6] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -232,8 +232,6 @@ Nelle procedure di qualificazione occorre dimostrare di aver acquisito le compet
 
 ###### Art. 17 Durata e svolgimento della procedura di qualificazione con esame finale
 
-<sup>1</sup>
-
 Nella procedura di qualificazione con esame finale sono esaminate, nel modo sotto indicato, le competenze operative nei campi di qualificazione seguenti:
 
 - a.
@@ -261,7 +259,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 2 | Installazione di tende e sistemi di tende Montaggio di mobili e oggetti | 60 min. | 30 % |
 | 3 | Rivestimento di pavimenti con rivestimenti tessili Applicazione di rivestimenti tesi composti da materiali differenti | 90 min. | 40 % |
 
-- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^8].
 
 ###### Art. 18 Superamento della procedura di qualificazione, calcolo e ponderazione delle note
 
@@ -362,7 +360,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-Il regolamento del 21 maggio 1999[^7] concernente il tirocinio e l’esame finale di tirocinio e il programma d’insegnamento professionale del 21 maggio 1999 per decoratori d’interni sono abrogati.
+Il regolamento del 21 maggio 1999[^9] concernente il tirocinio e l’esame finale di tirocinio e il programma d’insegnamento professionale del 21 maggio 1999 per decoratori d’interni sono abrogati.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -380,6 +378,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2020.
 [^2]: RS 412.101
 [^3]: RS 822.115
 [^4]: RS 412.101.241
-[^5]: Il piano del 30 ago. 2019 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^6]: RS 412.101.241
-[^7]: FF 1999 6074
+[^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^6]: Il piano del 30 ago. 2019 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^7]: RS 412.101.241
+[^8]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^9]: FF 1999 6074
