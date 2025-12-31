@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "310.11"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/252276/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2778"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 310.11
 
 Finanzhaushaltsverordnung (Vo FHG)
-Vom 14. November 2017 (Stand 1. Januar 2025)
+Vom 14. November 2017 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -742,12 +742,8 @@ e.
 Kantonsbeiträge, Investitionskredite und Betriebshilfedarlehen in Kompetenz der Investitionshilfekommission gemäss § 4 der Verordnung über die
 Investitionshilfen in der Landwirtschaft vom 26. Januar 19997);
 f. * sämtliche im Rahmen des Vollzugs des Gesetzes über die Erhebung einer Gasttaxe (Gasttaxengesetz) vom 29. November 20128) anfallenden
-Ausgaben.
-3
-Die Bau- und Umweltschutzdirektion ist unabhängig von der Ausgabenhöhe
-zuständig für die Bewilligung der gebundenen Ausgaben für:
-a. * die Gebäudeversicherungsprämien;
-b. * die Beiträge für die Verbundabonnemente;
+Ausgaben;
+
 5)
 6)
 7)
@@ -766,14 +762,23 @@ GS 2017.064
 
 310.11
 
-c. *
-d. *
-e. *
+g. *
 
-die FABI-Pauschale;
-die Abgeltung der grenzüberschreitenden öV-Kosten;
-die Rückerstattungen an Gemeinden aufgrund von Entschädigungen von
-Planungsnachteilen gemäss Gesetz über die Abgeltung von Planungsmehrwerten vom 27. September 20189).
+die Kosten zur Förderung der Leistungen im Bereich der praktischen Ausbildung von Pflegenden und die Ausbildungsbeiträge im Rahmen der Verordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung
+der Ausbildung im Bereich der Pflege (Vo EG BGFAP) vom 24. September 20249);
+*
+h.
+sämtliche im Rahmen von § 1bis der Verordnung über die Finanzierung
+von Pflegeleistungen vom 22. Februar 201110) anfallenden Ausgaben.
+3
+Die Bau- und Umweltschutzdirektion ist unabhängig von der Ausgabenhöhe
+zuständig für die Bewilligung der gebundenen Ausgaben für:
+a. * die Gebäudeversicherungsprämien;
+b. * die Beiträge für die Verbundabonnemente;
+c. * die FABI-Pauschale;
+d. * die Abgeltung der grenzüberschreitenden öV-Kosten;
+e. * die Rückerstattungen an Gemeinden aufgrund von Entschädigungen von
+Planungsnachteilen gemäss Gesetz über die Abgeltung von Planungsmehrwerten vom 27. September 201811).
 4
 Die Sicherheitsdirektion ist unabhängig von der Ausgabenhöhe zuständig für
 die Bewilligung der gebundenen Ausgaben für:
@@ -793,7 +798,21 @@ e. * die Kulturvertragspauschale;
 f. * die bedarfsabhängigen Leistungen der Behinderten- und Jugendhilfe;
 g. * die bedarfsabhängigen Leistungen der Speziellen Förderung an einer Privatschule, der integrativen oder separativen Sonderschulung und der
 heilpädagogischen Früherziehung gemäss der Verordnung über die
-Spezielle Förderung, die Sonderschulung und die heilpädagogische Früherziehung (Vo SoPä) vom 22. Juni 202110).
+Spezielle Förderung, die Sonderschulung und die heilpädagogische Früherziehung (Vo SoPä) vom 22. Juni 202112).
+
+9) SGS 915.11
+10) SGS 362.14
+11) SGS 404
+12) SGS 640.71
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+16
+
+310.11
+
 § 40
 Verwaltungsinterne Ausgabenbewilligungen (§ 38 Abs. 3 FHG)
 1
@@ -811,22 +830,12 @@ a.
 Ausgaben gemäss § 39 nach Massgabe des direktionsinternen Reglements gemäss § 48 Abs. 2 Bst. a;
 b.
 Personalausgaben;
-9) SGS 404
-10) SGS 640.71
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-16
-
-310.11
-
 c.
-
 Ausgaben für Kosten aufgrund von Rechtsentscheiden und -vergleichen
 sowie für alle damit verbundenen Kosten;
-d. * Ausgaben bis CHF 20‘000.– pro Geschäftsfall;
+*
+d.
+Ausgaben bis CHF 20‘000.– pro Geschäftsfall;
 e.
 Ausgaben für Energiekosten;
 f.
@@ -835,7 +844,9 @@ g.
 Ausgaben für die Bewirtschaftung der flüssigen Mittel und der Finanzverbindlichkeiten;
 h.
 Ausgaben für das Betriebs- und Verbrauchsmaterial;
-i. * Ausgaben für Porti;
+*
+i.
+Ausgaben für Porti;
 j. * Ausgaben für interkantonale Konferenzen;
 k. * Ausgaben für die Bewältigung von Katastrophen, Notlagen oder schweren Mangellagen;
 l. * Ausgaben für die Bewältigung von akut drohenden oder eingetretenen Ereignissen, die Personen oder Tiere an Leben oder Gesundheit gefährden
@@ -847,10 +858,20 @@ Hoch- und Tiefbauten (§ 37 Abs. 1 FHG)
 1
 Die Zuständigkeit für die Ausgabenbewilligung für die Realisierung einer
 Hoch- oder Tiefbaute richtet sich nach der Summe der Ausgaben für die Realisierung und der bewilligten Ausgaben für Konzepte, Vorstudien und Projektierung.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+17
+
+310.11
+
 Erhebliche Änderungen am Projekt gegenüber demjenigen, wofür die Ausgabe bewilligt worden ist, bedürfen im Falle von Mehrkosten der Erhöhung der
 Ausgabenbewilligung des Organs gemäss Abs. 1. Im Falle von Minderkosten
 dürfen die eingesparten Mittel nicht ausgegeben werden.
+2
+
 § 43
 
 Aufteilung von Rahmenausgabenbewilligungen (§ 40 Abs. 2
@@ -862,15 +883,6 @@ Ausgabenbewilligung in einzelne Teile.
 Die Landeskanzlei entscheidet bei erteilten Rahmenausgabenbewilligungen
 für die Beteiligung des Kantons an der Neuen Regionalpolitik des Bundes und
 an der Europäischen territorialen Zusammenarbeit (Interreg) über die Aufteilung der Ausgabenbewilligung in einzelne Teile bis maximal CHF 300'000.–. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-17
-
-310.11
-
 § 44
 Abrechnungen, Fristen (§ 41 Abs. 2-4 FHG)
 1
@@ -897,10 +909,21 @@ d. * teuerungsbedingte Mehrausgaben;
 e. * Beurteilung der Wirtschaftlichkeit im Vergleich zur Wirtschaftlichkeitsrechnung bei der Ausgabenbewilligung;
 f. * Angabe der eingegangenen Beiträge Dritter;
 g. * Realisierungsdauer des Vorhabens und Zeitpunkt der Fertigstellung desselben;
-h. * Schlussrechnung des Vorhabens (finanzieller Erfüllungsgrad);
-i. * Realisierungserfolg des Vorhabens (materieller Erfüllungsgrad);
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+310.11
+
+18
+h. *
+i. *
 j.
+
+Schlussrechnung des Vorhabens (finanzieller Erfüllungsgrad);
+Realisierungserfolg des Vorhabens (materieller Erfüllungsgrad);
 Kontaktperson.
+
 § 46
 
 Abrechnungen, Sammelvorlage und Sammelabrechnungen
@@ -914,14 +937,6 @@ Die kantonalen Behörden gemäss § 2 Abs. 2 Bst. c–h FHG stellen der Bauund U
 ihr gesetzten Frist zu.
 3
 Sie unterbreiten dem Regierungsrat Sammelabrechnungen über die Ausgaben, die in ihrem Bereich vom Regierungsrat bewilligt worden sind. Die Finanzund Kirchendirektion regelt die zeitliche Koordination.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-18
-
-310.11
-
 § 47
 
 Überprüfung von bewilligten wiederkehrenden Ausgaben
@@ -949,6 +964,15 @@ Vorschriften über die Abrechnung ihrer internen Ausgabenbewilligungen
 vorsehen.
 3
 Das Reglement ist in den Gesetzessammlungen zu publizieren.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+19
+
+310.11
+
 3.3 Wirtschaftlichkeitsrechnung
 § 49
 Definition und Inhalt (§ 8 Abs. 2 FHG)
@@ -974,14 +998,6 @@ bei Mietlösungen anhand des Ergebnisses von Vergleichen mit Kaufoder anderen Fi
 4
 Erweist sich die Anwendung eines der Elemente gemäss Abs. 3 als nicht
 sinnvoll, kann darauf verzichtet werden. Der Verzicht ist zu begründen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-19
-
-310.11
-
 § 50
 
 Wirtschaftlichkeitsrechnung bei Ausgabenbewilligungen des
@@ -1005,6 +1021,14 @@ der entsprechenden Vorlage die Auswirkungen auf die Wirtschaftlichkeit aufzuzeig
 Nach Abschluss eines Vorhabens erfolgt eine Erfolgskontrolle. Das Ergebnis
 ist Bestandteil der Abrechnung der Ausgabenbewilligung.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+20
+
+310.11
+
 4 Rechnungslegung
 § 52
 Abweichungen (§ 44 FHG)
@@ -1025,15 +1049,6 @@ Finanzvermögen (§ 47 Abs. 2 FHG)
 1
 Die Finanzanlagen im Finanzvermögen dienen der Kapitalanlage mit
 marktüblicher Rendite.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-20
-
-310.11
-
 § 55
 Übertragung von Vermögenswerten (§ 48 FHG)
 1
@@ -1060,6 +1075,15 @@ Die Stiftungen werden in der Regel mit deren Verwaltungskosten belastet. Sie
 werden in der Regel verzinst.
 4
 Die Verwaltungskosten umfassen den Personal- und Sachaufwand.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+21
+
+310.11
+
 § 57
 Bilanzierungsgrundsätze (§ 56 FHG)
 1
@@ -1069,9 +1093,7 @@ Aktiviert werden:
 a. * Sachanlagen und deren Teile, die in rechtlichem oder wirtschaftlichem
 Eigentum des Kantons stehen, wenn ihr Gesamtwert CHF 300‘000.–
 übersteigt;
-*
-b.
-Investitionen und deren Teile, die durch Finanzierungsleasing finanziert
+b. * Investitionen und deren Teile, die durch Finanzierungsleasing finanziert
 werden, wenn ihr Gesamtwert CHF 300'000.– übersteigt.
 3
 Nicht aktiviert werden Mobilien, Fahrzeuge, Maschinen, Informatikhardware
@@ -1082,21 +1104,12 @@ Zahlungsverkehr (§ 64 Abs. 1 Bst. h FHG)
 1
 Der Zahlungsverkehr erfolgt zentral durch die Finanz- und Kirchendirektion.
 Sie bestimmt die zulässigen Bank- und Postcheckkonten.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-21
-
-310.11
-
 § 59
 
 Vermögens- und Schuldenbewirtschaftung (§ 64 Abs. 1 Bst. j
 FHG)
 1
-Für die Bewirtschaftung des Vermögens und der Schulden gilt die Verordnung über die Vermögens- und Schuldenbewirtschaftung vom 15. Dezember 201511). *
+Für die Bewirtschaftung des Vermögens und der Schulden gilt die Verordnung über die Vermögens- und Schuldenbewirtschaftung vom 15. Dezember 201513). *
 
 5 Zahlungsverkehr Kanton–Gemeinden (§ 63 Abs. 3 FHG)
 § 60
@@ -1114,8 +1127,19 @@ Konto
 Jede Einwohnergemeinde unterhält auf eigene Kosten ein Konto bei der
 Basellandschaftlichen Kantonalbank («Kantonalbank») für die Abwicklung des
 allgemeinen Zahlungsverkehrs zwischen ihr und dem Kanton («Zahlungsverkehrskonto»).
+13) SGS 310.12
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+310.11
+
+22
 2
+
 Der Kanton hat das Recht, das Zahlungsverkehrskonto zu belasten.
+
 § 62
 Zahlungen
 1
@@ -1134,17 +1158,6 @@ Einwohnergemeinden nachvollziehbar dargestellt an.
 Er übermittelt den Einwohnergemeinden sowie der Kantonalbank zu Beginn
 des Jahres einen Überblick über die geplanten Zeitpunkte und die ungefähren
 Gesamthöhen der Gutschriften und Belastungen auf den Zahlungsverkehrskonten.
-
-11) SGS 310.12
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-22
-
-310.11
-
 § 64
 Widerspruch
 1
@@ -1171,9 +1184,19 @@ laufende Aktualisierung der Stamm- und Bewegungsdaten aller für das
 Rechnungswesen relevanten Datenbanken;
 c.
 Führung eines Mahnwesens.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+23
+
+310.11
+
 Die Verwaltungseinheit, die die Verfügungen vorbereitet, ist für die Einhaltung
 der Grundsätze gemäss Abs. 1 verantwortlich.
+2
+
 § 66
 Grundsätze für die Abgabe von Baurechten
 1
@@ -1193,15 +1216,7 @@ als 100 Jahre betragen. *
 Eine Verlängerung des Baurechts kann innerhalb der gesetzlichen Vorgaben vertraglich vereinbart werden. *
 2
 Der Baurechtszinsbetrag ist auf der Basis von 100 % des marktüblichen Verkehrswerts des unbebauten Landes festzulegen. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-23
-
-310.11
-
+3
 Der Baurechtszins richtet sich nach den marktüblichen Bedingungen, er entspricht jedoch mindestens dem jeweils gültigen hypothekarischen Referenzzinssatz des Bundesamts für Wohnungswesen als Basisrisiko zuzüglich Risikozuschläge. *
 4
 Die Bedingungen für das Baurecht sind alle 5 Jahre zu überprüfen. *
@@ -1213,40 +1228,53 @@ der Regel keine Heimfallentschädigung.
 b. * Bei handelbaren und gut bewertbaren Nutzungen, wie Wohn-, Büro- und
 Verwaltungsnutzung kann die Heimfallentschädigung bis zu 100 % des
 dannzumaligen Verkehrswerts betragen.
-3
-
 § 67
 Neurechtliche Spezialfinanzierungen (§ 67 Abs. 5 FHG)
 1
 Die folgenden altrechtlichen Fonds etc. gelten neurechtlich als Spezialfinanzierungen:
 a.
 Fonds für regionale Infrastrukturvorhaben gemäss Landratsbeschlüssen
-vom 25. September 199712) und 23. Juni 200513);
+vom 25. September 199714) und 23. Juni 200515);
 b.
-Schulhausfonds gemäss Landratsbeschluss vom 24. Juni 199914);
+Schulhausfonds gemäss Landratsbeschluss vom 24. Juni 199916);
 c.
-Campus FHNW gemäss Landratsbeschluss vom 21. Juni 200715);
-d. * Fonds zur Förderung des Wohnungsbaus gemäss Gesetz über die
-Wohnbauförderung (WBFG) vom 30. März 202316);
-e. * Wirtschaftsförderungsfonds gemäss Gesetz zur Förderung der Standortqualität (Standortförderungsgesetz) vom 19. April 200717);
-f.
-Fischhegefonds gemäss Fischereigesetz vom 11. Februar 199918);
-g. * …
-h. * Schutzplatzfonds gemäss Verordnung zum Bevölkerungsschutzgesetz im
-Kanton Basel-Landschaft (Vo BSG BL) vom 24. August 200419);
-*
-i.
-Gasttaxe gemäss Gesetz über die Erhebung einer Gasttaxe (Gasttaxengesetz) vom 29. November 201220).
+Campus FHNW gemäss Landratsbeschluss vom 21. Juni 200717);
 
-12) LRB Nr. 1049
-13) LRB Nr. 1300
-14) LRB Nr. 1981
-15) LRB Nr. 2541
-16) SGS 842
-17) SGS 501
-18) SGS 530
-19) SGS 731.11
-20) SGS 548
+14) LRB Nr. 1049
+15) LRB Nr. 1300
+16) LRB Nr. 1981
+17) LRB Nr. 2541
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+24
+
+310.11
+
+d. *
+
+Fonds zur Förderung des Wohnungsbaus gemäss Gesetz über die
+Wohnbauförderung (WBFG) vom 30. März 202318);
+Wirtschaftsförderungsfonds gemäss Gesetz zur Förderung der Standortqualität (Standortförderungsgesetz) vom 19. April 200719);
+Fischhegefonds gemäss Fischereigesetz vom 11. Februar 199920);
+…
+Schutzplatzfonds gemäss Verordnung zum Bevölkerungsschutzgesetz im
+Kanton Basel-Landschaft (Vo BSG BL) vom 24. August 200421);
+Gasttaxe gemäss Gesetz über die Erhebung einer Gasttaxe (Gasttaxengesetz) vom 29. November 201222).
+
+e. *
+f.
+g. *
+h. *
+i. *
+
+18) SGS 842
+19) SGS 501
+20) SGS 530
+21) SGS 731.11
+22) SGS 548
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1254,7 +1282,7 @@ GS 2017.064
 
 310.11
 
-24
+25
 
 Änderungstabelle - Nach Beschlussdatum
 Beschlussdatum
@@ -1653,7 +1681,7 @@ GS 2017.064
 
 310.11
 
-25
+26
 Beschlussdatum
 
 Inkraft seit
@@ -2080,7 +2108,7 @@ GS 2017.064
 
 310.11
 
-26
+27
 Beschlussdatum
 
 Inkraft seit
@@ -2507,7 +2535,7 @@ GS 2017.064
 
 310.11
 
-27
+28
 Beschlussdatum
 
 Inkraft seit
@@ -2934,7 +2962,7 @@ GS 2017.064
 
 310.11
 
-28
+29
 Beschlussdatum
 
 Inkraft seit
@@ -3045,13 +3073,63 @@ Inhalt geändert
 
 GS 2024.077
 
+18.11.2025
+
+01.01.2026
+
+§ 39 Abs. 2, Bst. f.
+
+geändert
+
+GS 2025.060
+
+18.11.2025
+
+01.01.2026
+
+§ 39 Abs. 2, Bst. g.
+
+eingefügt
+
+GS 2025.060
+
+18.11.2025
+
+01.01.2026
+
+§ 39 Abs. 2, Bst. h.
+
+eingefügt
+
+GS 2025.060
+
+18.11.2025
+
+01.01.2026
+
+Anhang I
+
+Inhalt geändert
+
+GS 2025.060
+
+18.11.2025
+
+01.01.2026
+
+Anhang VI
+
+Inhalt geändert
+
+GS 2025.060
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
 
 310.11
 
-29
+30
 
 Änderungstabelle - Nach Paragraf
 Element
@@ -3450,7 +3528,7 @@ GS 2017.064
 
 310.11
 
-30
+31
 Element
 
 Beschlussdatum
@@ -3877,7 +3955,7 @@ GS 2017.064
 
 310.11
 
-31
+32
 Element
 
 Beschlussdatum
@@ -3927,6 +4005,36 @@ GS 2023.083
 eingefügt
 
 GS 2023.083
+
+§ 39 Abs. 2, Bst. f.
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+GS 2025.060
+
+§ 39 Abs. 2, Bst. g.
+
+18.11.2025
+
+01.01.2026
+
+eingefügt
+
+GS 2025.060
+
+§ 39 Abs. 2, Bst. h.
+
+18.11.2025
+
+01.01.2026
+
+eingefügt
+
+GS 2025.060
 
 § 39 Abs. 3, Bst. a.
 
@@ -4268,6 +4376,23 @@ geändert
 
 GS 2023.083
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+310.11
+
+33
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 44 Abs. 4, Bst. b.
 
 18.12.2018
@@ -4297,23 +4422,6 @@ GS 2023.083
 eingefügt
 
 GS 2018.084
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-310.11
-
-32
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 44 Abs. 4, Bst. c.
 
@@ -4695,6 +4803,23 @@ Inhalt geändert
 
 GS 2021.101
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+310.11
+
+34
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Anhang I
 
 13.12.2022
@@ -4725,23 +4850,6 @@ Inhalt geändert
 
 GS 2023.087
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-310.11
-
-33
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 Anhang I
 
 17.12.2024
@@ -4751,6 +4859,16 @@ Anhang I
 Inhalt geändert
 
 GS 2024.077
+
+Anhang I
+
+18.11.2025
+
+01.01.2026
+
+Inhalt geändert
+
+GS 2025.060
 
 Anhang II
 
@@ -4842,15 +4960,25 @@ Name geändert
 
 GS 2020.103
 
+Anhang VI
+
+18.11.2025
+
+01.01.2026
+
+Inhalt geändert
+
+GS 2025.060
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
 
-Anhang I zu SGS 310.11, Stand 01.01.2025
+Anhang I zu SGS 310.11, Stand 01.01.2026
 
 Anhang I:
-
 Kleinere Organisationseinheiten und Spezialfinanzierungen (§ 14)
+
 1
 
 Finanz- und Kirchendirektion:
@@ -4879,7 +5007,7 @@ Amt für Industrie, Gewerbe und Arbeit:
 2. Abteilung öffentliche Arbeitslosenkasse;
 3. Arbeitsvermittlung, Logistik arbeitsmarktliche Massnahmen, Amtsstelle AVIG.
 4. aufgehoben
-Amt für Wald beider Basel:
+Amt für Wald und Wild beider Basel:
 1. Fischhegefonds (neurechtlich: Spezialfinanzierung);
 2. Vorteilsausgleich Wald (neurechtlich: Spezialfinanzierung).
 Amt für Lebensmittelsicherheit und Veterinärwesen:
@@ -4900,7 +5028,7 @@ Tiefbauamt:
 Hochbauamt:
 1/2
 
-Anhang I zu SGS 310.11, Stand 01.01.2025
+Anhang I zu SGS 310.11, Stand 01.01.2026
 
 d.
 
@@ -5285,262 +5413,222 @@ Amt für Militär und Bevölkerungsschutz.
 
 1/1
 
-Anhang VI zu SGS 310.11, Stand 01.01.2021
+Anhang VI zu SGS 310.11, Stand 01.01.2026
+
+Anteil BUD
+
+Anteil SID
+
+Anteil BKSD
+
+20.0%
+16.7%
+14.3%
+14.3%
+9.2%
+14.3%
+14.3%
+21.2%
+9.2%
+20.0%
+13.4%
+13.4%
+16.7%
+13.9%
+210.7%
+
+20.0%
+16.7%
+14.3%
+14.3%
+8.0%
+14.3%
+14.3%
+17.8%
+8.0%
+20.0%
+11.6%
+11.6%
+16.7%
+12.1%
+199.7%
+
+20.0%
+16.7%
+14.3%
+14.3%
+12.1%
+14.3%
+14.3%
+19.6%
+12.1%
+20.0%
+17.6%
+17.6%
+16.7%
+18.3%
+227.8%
+
+20.0%
+16.7%
+14.3%
+14.3%
+24.6%
+14.3%
+14.3%
+7.6%
+24.6%
+20.0%
+35.6%
+35.6%
+16.7%
+37.1%
+295.5%
+
+20.0%
+16.7%
+14.3%
+14.3%
+41.8%
+14.3%
+14.3%
+32.0%
+41.8%
+20.0%
+15.8%
+15.8%
+16.7%
+16.5%
+294.1%
+
+0.0% 100.0%
+0.0% 100.0%
+14.3% 100.0%
+14.3% 100.0%
+2.9% 100.0%
+14.3% 100.0%
+14.3% 100.0%
+1.2% 100.0%
+2.9% 100.0%
+0.0% 100.0%
+4.1% 100.0%
+4.1% 100.0%
+0.0% 100.0%
+0.0% 100.0%
+72.3% 1400.0%
+
+Anteil Konzerngemeinkosten in %
+
+7.13%
+
+15.05%
+
+14.27%
+
+16.27%
+
+21.11%
+
+21.01%
+
+5.16%
+
+Umlageschlüssel der KGK ab
+Rechnung 2024
+
+7.0%
+
+15.0%
+
+14.5%
+
+16.5%
+
+21.0%
+
+21.0%
+
+5.0% 100.0%
+
+Anteil am Overhead
+
+Anteil VGD
 
 0.0%
 16.7%
 14.3%
-1.2%
-1.7%
-0.0%
 14.3%
-
-20.0%
-16.7%
+1.4%
 14.3%
-9.0%
-12.7%
-20.0%
 14.3%
-
-20.0%
-16.7%
-14.3%
-8.1%
-11.4%
-20.0%
-14.3%
-
-20.0%
-16.7%
-14.3%
-12.8%
-18.0%
-20.0%
-14.3%
-
-20.0%
-16.7%
-14.3%
-25.5%
-35.9%
-20.0%
-14.3%
-
-P21020
-P2004
-P2104
-P2401
-
-Zinsen
-Finanzkontrolle
-Personalamt
-Rechtsdienst RR
-Aufsichtsstelle Datenschutz
-
-100%
-100%
-100%
-100%
-
 0.6%
-14.3%
-1.2%
-16.7%
-
-22.7%
-14.3%
-9.0%
-16.7%
-
-20.4%
-14.3%
-8.1%
-16.7%
-
-12.4%
-14.3%
-12.8%
-16.7%
-
-100%
-
-14.3%
-
-14.3%
-
-14.3%
-
-in P2104 Allg. Verwaltungskosten 100%
-Zwischentotal
-100%
-Anteil Konzerngemeinkosten
-Umlageschlüssel der
-KGK
-
+1.4%
 0.0%
-95.1%
+2.0%
+2.0%
+16.7%
+2.1%
+99.8%
 
-20.0%
-203.9%
+Kontrollsumme
 
-7.3%
-7.3%
+Anteil FKD
 
+Regierungsrat
+Landeskanzlei
+Staatsarchiv
+Finanzkontrolle
+Ombudsperson
+Aufsichtsstelle Datenschutz
+Finanzverwaltung
+Zinsen
+Personalamt
+Amt für Daten und Statistik
+Zentrale Informatik (ZI)
+Dienststelle Digitale Transformation
+Rechtsdienst RR
+Kompetenzteam GEVER
+Zwischentotal
+
+Kantonsgerichte
+
+Anteil Kant. Behörden
+
+P2001
+P2002
+P2003
+P2004
+P2005
 P2006
+P2102
+P21020
+P2104
+P2105
+P2108
+P2112
+P2401
+P240015
 
-Verteilung auf….
+PC Bezeichnung
+
+Profit Center
+
+Anhang VI: Umlageschlüssel für Konzerngemeinkosten (§ 30 Abs. 3)
 
 100%
 100%
 50%
 100%
-85%
-33%
+100%
+100%
 60%
-
-Anteil an Overhead
-
-Regierungsrat
-Landeskanzlei
-Staatsarchiv
-Ombudsman
-ZI
-Statistisches Amt
-Finanzverwaltung
-
-Gerichte
-
-P2001
-P2002
-P2003
-P2005
-P2108
-P2105
-P2102
-
-Anteil BKSD
-
-Anteil SID
-
-Anteil BUD
-
-Anteil VGD
-
-Anteil FKD
-
-Anteil Kant. Behörden
-
-Anteil an Overhead
-
-Bezeichnung PC
-
-Profitcenter (PC)
-
-Anhang VI: Umlageschlüssel für Konzerngemeinkosten (§ 30 Abs. 3)
-
-20.0%
-16.7%
-14.3%
-40.9%
-16.8%
-20.0%
-14.3%
-
-0.0%
-0.0%
-14.3%
-2.6%
-3.6%
-0.0%
-14.3%
-
-100.0%
-100.0%
-100.0%
-100.0%
-100.0%
-100.0%
-100.0%
-
-5 Direktionen
-Direktionen und KB
-Direktionen, KB, Gerichte
-alle MA mit Gerichte
-alle MA ohne Lehrpersonen
-5 Direktionen
-Direktionen, KB, Gerichte
-Aufwand und Investitionsausgaben
-Direktionen, KB, Gerichte
-alle MA mit Gerichte
-Direktionen und KB
-
-8.0%
-14.3%
-25.5%
-16.7%
-
-34.7%
-14.3%
-40.9%
-16.7%
-
-1.2%
-14.3%
-2.6%
-0.0%
-
-100.0%
-100.0%
-100.0%
-100.0%
-
-14.3%
-
-14.3%
-
-14.3%
-
-14.3% 100.0% Direktionen, KB, Gerichte
-
-20.0%
-198.5%
-
-20.0%
-206.3%
-
-20.0%
-245.4%
-
-20.0%
-283.6%
-
-0.0% 100.0% 5 Direktionen
-67.1% 1300.0%
-
-15.7%
-
-15.3%
-
-15.9%
-
-18.9%
-
-21.8%
-
-5.2% 100.0%
-
-15.7%
-
-15.3%
-
-15.9%
-
-18.9%
-
-21.8%
-
-5.2%
+100%
+100%
+33%
+85%
+100%
+100%
+100%
 
 100.0%
 
