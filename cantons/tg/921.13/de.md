@@ -1,19 +1,19 @@
 ---
 jurisdiction: "TG"
 number: "921.13"
-title: "Verordnung des Regierungsrates betreffend die rechtliche Stellung und die Aufgaben der Revierförsterinnen und Revierförster"
+title: "Revierförsterverordnung"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/921.13/versions/2310/show_as_json"
+version: "2026-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/921.13/versions/2954/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18557"
 format: "lexwork"
 ---
 
 921.13
 
-Verordnung des Regierungsrates betreffend die rechtliche Stellung und die Aufgaben der Revierförsterinnen und Revierförster
+Revierförsterverordnung \*
 
-vom 29.10.2013 (Stand 01.06.2020)
+vom 29.10.2013 (Stand 01.01.2026)
 
 # 1. Rechtliche Stellung, Anstellung und Besoldung
 
@@ -37,7 +37,7 @@ vom 29.10.2013 (Stand 01.06.2020)
 
 <sup>2</sup> Es dürfen nur Inhaberinnen oder Inhaber eines Diploms einer interkantonalen Försterschule oder einer kantonalen Wählbarkeitsbescheinigung angestellt werden. \*
 
-<sup>3</sup> Die Anstellung der Revierförsterinnen oder Revierförster ist gemäss § 6 Abs. 3 der Verordnung zum Waldgesetz (Waldverordnung)[^1] vom Forstamt zu genehmigen.
+<sup>3</sup> Die Anstellung der Revierförsterinnen oder Revierförster ist gemäss § 6 Abs. 3 der Waldverordnung (WaldV)[^1] vom Forstamt zu genehmigen. \*
 
 <sup>4</sup> Jede Revierförsterin und jeder Revierförster erhält vom Forstrevier ein Pflichtenheft, in welchem insbesondere der Holzverkauf geregelt wird. Das Pflichtenheft ist dem Forstamt zur Kenntnis zu bringen.
 
@@ -212,7 +212,7 @@ vom 29.10.2013 (Stand 01.06.2020)
 
 - 1. fördern die Zusammenarbeit unter den Waldeigentümern;
 - 2. beraten die Waldeigentümer bei der Bestandesbegründung, bei der Pflege und Nutzung sowie bei Naturschutz-Massnahmen;
-  -  zeichnen die Durchforstungen und die in der waldbaulichen Planung vorgesehenen Verjüngungen gemäss § 25 Abs. 2 des Waldgesetzes an. Bei den übrigen Eingriffen handeln sie in Absprache mit der Kreisforstingenieurin oder dem Kreisforstingenieur;
+  -  zeichnen die Durchforstungen und die in der waldbaulichen Planung vorgesehenen Verjüngungen gemäss § 26 Abs. 3 WaldV an, und handeln bei den übrigen Eingriffen in Absprache mit der Kreisforstingenieurin oder dem Kreisforstingenieur;
   -  leiten zur waldschonenden Holzerei und zur zweckmässigen Holzsortierung an;
   -  vermitteln und koordinieren Arbeiten, vermitteln Arbeitskräfte, Maschinen und Geräte sowie Forstpflanzen auf Wunsch des Waldeigentümers.
 
@@ -265,13 +265,7 @@ vom 29.10.2013 (Stand 01.06.2020)
 
 <sup>1</sup> § 1 bis § 27 sind Bestandteil des Anstellungsvertrages für Revierförsterinnen oder Revierförster im Kanton Thurgau.
 
-###### § 35 Aufhebung bisherigen Rechtes
-
-<sup>1</sup> Das Reglement des Departementes für Bau und Umwelt über die rechtliche Stellung und die Aufgaben der Revierförsterinnen oder Revierförster (Försterinnen- und Försterreglement) vom 31. Mai 1996 wird aufgehoben.
-
-###### § 36 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt mit der Publikation im Amtsblatt in Kraft.
+###### § 35–36 \* …
 
 44/2013
 
@@ -280,8 +274,13 @@ vom 29.10.2013 (Stand 01.06.2020)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 29.10.2013 | 02.11.2013 | Erstfassung | 44/2013 |
+| Erlasstitel | 11.11.2025 | 01.01.2026 | geändert | 46/2025 |
 | § 2 Abs. 2 | 19.05.2020 | 01.06.2020 | geändert | 22/2020 |
+| § 2 Abs. 3 | 11.11.2025 | 01.01.2026 | geändert | 46/2025 |
 | § 2a | 19.05.2020 | 01.06.2020 | eingefügt | 22/2020 |
+| § 27 Abs. 2, 2., a. | 11.11.2025 | 01.01.2026 | geändert | 46/2025 |
+| § 35 | 11.11.2025 | 01.01.2026 | aufgehoben | 46/2025 |
+| § 36 | 11.11.2025 | 01.01.2026 | aufgehoben | 46/2025 |
 
 [^1]: RB 921.11
 [^2]: RB 177.22
