@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "331.217"
 title: "Verordnung über die gemeinwirtschaftlichen Leistungen"
 lang: "de"
-version: "2025-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.217/versions/3741/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.217/versions/3909/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33108"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die gemeinwirtschaftlichen Leistungen
 
 (GWLV)
 
-Vom 11.11.2020 (Stand 01.01.2025)
+Vom 11.11.2020 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -53,7 +53,9 @@ beschliesst:
 - p) \* Dolmetscherkosten,
 - q) \* Vorhalteleistungen Polytrauma/Stroke Center,
 - r) \* Vorhalteleistungen Notfallstation Zentrumsspital Akutsomatik,
-- s) \* Sicherheitsdienst Notfall.
+- s) \* Sicherheitsdienst Notfall,
+- t) \* Weiterbildung Assistenzakademikerinnen und -akademiker,
+- u) \* Tagesklinische Angebote Rehabilitationskliniken.
 
 ###### § 4 Abgeltung von GWL
 
@@ -64,7 +66,7 @@ beschliesst:
 - a) \* Betrieb der Sanitätsnotrufzentrale: Fr. 2,208 Mio.,
 - b) Massnahmen des Kindes- und Erwachsenenschutzrechts: Fr. 0,5 Mio.,
 - c) \* Bereitstellung und Unterhalt von geschützten Operationssälen (GOPS): In Abhängigkeit der Grösse Fr. 20'000.– oder Fr. 30'000.–,
-- d) \* Spitalseelsorge: Fr. 0,5 Mio. pro Jahr,
+- d) \* Spitalseelsorge: Fr. 750'000.– pro Jahr,
 - e) \* Weiterbildung in Hausarztpraxen (Praxisassistenz): Fr. 50'000.– pro halbes Jahr (Lohnkosten und Lohnadministrativkosten),
 - f) \* Vorhalteleistungen Polytrauma/Stroke Center: Fr. 5,5 Mio.,
 - g) \* Vorhalteleistungen Notfallstation Zentrumsspital Akutsomatik: Fr. 2,9 Mio.,
@@ -81,6 +83,8 @@ beschliesst:
 - g) \* medizinische Versorgung nach Genitalbeschneidungen: effektiv entstandene Kosten,
 - h) \* Hausarztmentoring: Fr. 50'000.– pro 20 Stellenprozent einer Mentorin oder eines Mentors,
 - i) \* …
+- j) \* Weiterbildung Assistenzakademikerinnen und -akademiker: Fr. 20'000.– pro Weiterbildungsstelle,
+- k) \* Tagesklinische Angebote Rehabilitationskliniken: Fr. 66.– pro Behandlungstag von Personen mit Wohnsitz im Kanton.
 
 <sup>4</sup> Die Abgeltung der folgenden Leistungen erfolgt situationsbezogen und innerhalb eines Kostendachs:
 
@@ -159,6 +163,12 @@ Trivigno
 | 11.12.2024 | 01.01.2025 | § 4 Abs. 3, lit. a) | geändert | 2025/01-04 |
 | 11.12.2024 | 23.12.2024 | § 4 Abs. 3, lit. e) | geändert | 2025/01-04 |
 | 11.12.2024 | 01.01.2025 | § 4 Abs. 4, lit. b) | geändert | 2025/01-04 |
+| 03.12.2025 | 01.01.2026 | § 3 Abs. 1, lit. s) | geändert | 2025/08-24 |
+| 03.12.2025 | 01.01.2026 | § 3 Abs. 1, lit. t) | eingefügt | 2025/08-24 |
+| 03.12.2025 | 01.01.2026 | § 3 Abs. 1, lit. u) | eingefügt | 2025/08-24 |
+| 03.12.2025 | 01.01.2026 | § 4 Abs. 2, lit. d) | geändert | 2025/08-24 |
+| 03.12.2025 | 01.01.2026 | § 4 Abs. 3, lit. j) | eingefügt | 2025/08-24 |
+| 03.12.2025 | 01.01.2026 | § 4 Abs. 3, lit. k) | eingefügt | 2025/08-24 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -178,10 +188,14 @@ Trivigno
 | § 3 Abs. 1, lit. q) | 11.12.2024 | 01.01.2025 | eingefügt | 2025/01-04 |
 | § 3 Abs. 1, lit. r) | 11.12.2024 | 01.01.2025 | eingefügt | 2025/01-04 |
 | § 3 Abs. 1, lit. s) | 11.12.2024 | 01.01.2025 | eingefügt | 2025/01-04 |
+| § 3 Abs. 1, lit. s) | 03.12.2025 | 01.01.2026 | geändert | 2025/08-24 |
+| § 3 Abs. 1, lit. t) | 03.12.2025 | 01.01.2026 | eingefügt | 2025/08-24 |
+| § 3 Abs. 1, lit. u) | 03.12.2025 | 01.01.2026 | eingefügt | 2025/08-24 |
 | § 4 Abs. 2, lit. a) | 31.05.2023 | 01.07.2023 | geändert | 2023/05-08 |
 | § 4 Abs. 2, lit. c) | 21.12.2022 | 27.12.2022 | geändert | 2023/01-02 |
 | § 4 Abs. 2, lit. d) | 21.12.2022 | 27.12.2022 | eingefügt | 2023/01-02 |
 | § 4 Abs. 2, lit. d) | 29.11.2023 | 01.01.2024 | geändert | 2023/10-23 |
+| § 4 Abs. 2, lit. d) | 03.12.2025 | 01.01.2026 | geändert | 2025/08-24 |
 | § 4 Abs. 2, lit. e) | 29.11.2023 | 01.01.2024 | eingefügt | 2023/10-23 |
 | § 4 Abs. 2, lit. e) | 11.12.2024 | 01.01.2025 | geändert | 2025/01-04 |
 | § 4 Abs. 2, lit. f) | 11.12.2024 | 01.01.2025 | eingefügt | 2025/01-04 |
@@ -201,6 +215,8 @@ Trivigno
 | § 4 Abs. 3, lit. h) | 29.11.2023 | 01.01.2024 | geändert | 2023/10-23 |
 | § 4 Abs. 3, lit. i) | 21.12.2022 | 27.12.2022 | eingefügt | 2023/01-02 |
 | § 4 Abs. 3, lit. i) | 29.11.2023 | 01.01.2024 | aufgehoben | 2023/10-23 |
+| § 4 Abs. 3, lit. j) | 03.12.2025 | 01.01.2026 | eingefügt | 2025/08-24 |
+| § 4 Abs. 3, lit. k) | 03.12.2025 | 01.01.2026 | eingefügt | 2025/08-24 |
 | § 4 Abs. 4, lit. b) | 29.11.2023 | 01.01.2024 | geändert | 2023/10-23 |
 | § 4 Abs. 4, lit. b) | 11.12.2024 | 01.01.2025 | geändert | 2025/01-04 |
 | § 4 Abs. 4, lit. c) | 29.11.2023 | 01.01.2024 | eingefügt | 2023/10-23 |
