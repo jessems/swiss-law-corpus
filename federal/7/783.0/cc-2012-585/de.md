@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/585"
 title: "Postgesetz vom 17. Dezember 2010 (PG)"
 short: "PG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/585/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2012-585-20230901-de-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/585/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2012-585-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Postgesetz
 
 (PG)
 
-vom 17. Dezember 2010 (Stand am 1. September 2023)
+vom 17. Dezember 2010 (Stand am 1. Januar 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -210,16 +210,16 @@ Ermässigungen werden gewährt für die Zustellung von:
 - a. abonnierten Tages- und Wochenzeitungen der Regional- und Lokalpresse;
 - b. Zeitungen und Zeitschriften von nicht gewinnorientierten Organisationen an ihre Abonnenten, Mitglieder oder Spender (Mitgliedschafts- und Stiftungspresse) in der Tageszustellung.
 
-<sup>5</sup> Von Ermässigungen ausgeschlossen sind Titel, die zu einem Kopfblattverbund mit über 100 000 Exemplaren beglaubigter Gesamtauflage gehören. Der Bundesrat kann weitere Kriterien vorsehen; solche können insbesondere sein: das Verbreitungsgebiet, die Erscheinungshäufigkeit, der redaktionelle Anteil sowie das Verbot von überwiegender Bewerbung von Produkten und Dienstleistungen.
+<sup>5</sup> Von Ermässigungen ausgeschlossen sind Titel, die zu einem Kopfblattverbund mit über 100 000 Exemplaren beglaubigter Gesamtauflage gehören. Der Bundesrat legt die weiteren Kriterien fest; diese können insbesondere das Verbreitungsgebiet, die Erscheinungshäufigkeit, die Auflagenuntergrenze, den redaktionellen Anteil oder das Verbot von überwiegender Bewerbung von Produkten und Dienstleistungen betreffen.[^6]
 
-<sup>6</sup> Der Bundesrat genehmigt die ermässigten Preise.
+<sup>6</sup> Die Ermässigungen bedürfen der Genehmigung des Bundesrates. Sie dürfen den Zustellpreis nicht übersteigen.[^7]
 
 <sup>7</sup>
 
 Der Bund leistet zur Gewährung dieser Ermässigung jährlich folgende Beiträge:
 
-- a. 30 Millionen Franken für die Regional- und Lokalpresse;
-- b. 20 Millionen Franken für die Mitgliedschafts- und Stiftungspresse.[^6]
+- a.[^8] 40 Millionen Franken für die Regional- und Lokalpresse;
+- b. 20 Millionen Franken für die Mitgliedschafts- und Stiftungspresse.[^9]
 
 <sup>8</sup> Der Bundesrat kann für die Grundversorgung oder für Teile davon Preisobergrenzen festlegen. Diese Obergrenzen gelten einheitlich und richten sich nach den Entwicklungen des Marktes. Der Bundesrat kann den Erlass sowie den Vollzug von technischen und administrativen Vorschriften an die PostCom übertragen.
 
@@ -328,29 +328,29 @@ Stellt sie eine Rechtsverletzung fest, so kann sie:
 
 <sup>1</sup> Verstösst eine Anbieterin gegen dieses Gesetz, die Ausführungsbestimmungen oder eine rechtskräftige Verfügung gestützt auf dieses Gesetz, so kann sie mit einem Betrag von bis zu 10 Prozent des in den letzten drei Geschäftsjahren durchschnittlich in der Schweiz mit Postdiensten erzielten Umsatzes belastet werden.
 
-<sup>2</sup> Verstösse werden von der PostCom untersucht und beurteilt. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^7].
+<sup>2</sup> Verstösse werden von der PostCom untersucht und beurteilt. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^10].
 
 <sup>3</sup> Bei der Bemessung der Sanktion berücksichtigt die PostCom insbesondere die Schwere des Verstosses und die finanziellen Verhältnisse der Anbieterin.
 
 ###### Art. 26 Amtshilfe
 
-<sup>1</sup> Die PostCom sowie weitere mit dem Vollzug dieses Gesetzes betraute Behörden übermitteln anderen Behörden des Bundes und der Kantone diejenigen Daten, die diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen; dazu gehören auch die in Verwaltungs- oder Verwaltungsstrafverfahren beschafften besonders schützenswerten Personendaten.[^8]
+<sup>1</sup> Die PostCom sowie weitere mit dem Vollzug dieses Gesetzes betraute Behörden übermitteln anderen Behörden des Bundes und der Kantone diejenigen Daten, die diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen; dazu gehören auch die in Verwaltungs- oder Verwaltungsstrafverfahren beschafften besonders schützenswerten Personendaten.[^11]
 
 <sup>2</sup>
 
-Unter Vorbehalt anders lautender internationaler Vereinbarungen darf die PostCom ausländischen Aufsichtsbehörden im Postbereich Daten, einschliesslich in Verwaltungs- oder Verwaltungsstrafverfahren beschaffter besonders schützenswerter Personendaten, nur übermitteln, sofern diese Behörden:[^9]
+Unter Vorbehalt anders lautender internationaler Vereinbarungen darf die PostCom ausländischen Aufsichtsbehörden im Postbereich Daten, einschliesslich in Verwaltungs- oder Verwaltungsstrafverfahren beschaffter besonders schützenswerter Personendaten, nur übermitteln, sofern diese Behörden:[^12]
 
 - a. die Daten ausschliesslich zur Ausübung der Aufsicht über Anbieterinnen von Postdiensten und zur Marktbeobachtung verwenden;
 - b. an das Amts- oder Berufsgeheimnis gebunden sind;
 - c. die Daten nur mit vorgängiger Zustimmung der PostCom an Behörden und Organe weiterleiten, die mit im öffentlichen Interesse liegenden Aufsichtsaufgaben betraut sind, es sei denn es liege eine generelle Ermächtigung in einem Staatsvertrag vor.
 
-<sup>3</sup> Amtsstellen des Bundes und der Kantone sind verpflichtet, an Abklärungen der PostCom mitzuwirken und die notwendigen Unterlagen zur Verfügung zu stellen. Dazu gehören auch die in Verwaltungs- oder Verwaltungsstrafverfahren beschafften besonders schützenswerten Personendaten.[^10]
+<sup>3</sup> Amtsstellen des Bundes und der Kantone sind verpflichtet, an Abklärungen der PostCom mitzuwirken und die notwendigen Unterlagen zur Verfügung zu stellen. Dazu gehören auch die in Verwaltungs- oder Verwaltungsstrafverfahren beschafften besonders schützenswerten Personendaten.[^13]
 
 ###### Art. 27 Geschäfts- und Berufsgeheimnis
 
 Die PostCom darf keine Geschäfts- und Berufsgeheimnisse preisgeben.
 
-###### Art. 28[^11] Bearbeitung von Personendaten
+###### Art. 28[^14] Bearbeitung von Personendaten
 
 Die PostCom sowie die Schlichtungsstelle dürfen zur Erfüllung ihrer gesetzlichen Aufgaben Personendaten, einschliesslich besonders schützenswerter Personendaten betreffend strafrechtliche Verfolgungen und Sanktionen, bearbeiten.
 
@@ -391,7 +391,7 @@ Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 
 <sup>3</sup> Der Bundesrat kann Widerhandlungen gegen die Ausführungsvorschriften mit Busse bis zu 10 000 Franken bedrohen.
 
-<sup>4</sup> Die Übertretungen werden von der PostCom nach den Bestimmungen des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^12] verfolgt und beurteilt.
+<sup>4</sup> Die Übertretungen werden von der PostCom nach den Bestimmungen des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^15] verfolgt und beurteilt.
 
 # 3. Kapitel: Grundversorgung mit Dienstleistungen des Zahlungsverkehrs
 
@@ -438,7 +438,7 @@ Für Vereinbarungen technischen und administrativen Inhalts kann er die Befugnis
 
 ###### Art. 37 Altrechtliche Konzessionen
 
-<sup>1</sup> Konzessionen, welche der Bundesrat gestützt auf Artikel 5 des Postgesetzes vom 30. April 1997[^13] erteilt hat, bleiben bis zum Ablauf ihrer Dauer gültig.
+<sup>1</sup> Konzessionen, welche der Bundesrat gestützt auf Artikel 5 des Postgesetzes vom 30. April 1997[^16] erteilt hat, bleiben bis zum Ablauf ihrer Dauer gültig.
 
 <sup>2</sup> Die Vorschriften dieses Gesetzes sind auf altrechtliche Konzessionen anwendbar, soweit sie ihnen nicht widersprechen.
 
@@ -460,7 +460,7 @@ Die Koordinationsbestimmung findet sich im Anhang Ziffer II Ziffer 5.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 2012[^14] <br>Artikel 16 Absatz 7 tritt rückwirkend per 1. Januar 2012 in Kraft.
+Datum des Inkrafttretens: 1. Oktober 2012[^17] <br>Artikel 16 Absatz 7 tritt rückwirkend per 1. Januar 2012 in Kraft.
 
 Anhang
 
@@ -470,27 +470,30 @@ Anhang
 
 I
 
-Das Postgesetz vom 30. April 1997[^15] wird aufgehoben.
+Das Postgesetz vom 30. April 1997[^18] wird aufgehoben.
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^16]
+…[^19]
 
 [^1]: SR 101
 [^2]: BBl 2009 5181
 [^3]: SR 431.02
 [^4]: SR 510.10
 [^5]: SR 942.20
-[^6]: Abs. in Kraft seit 1. Jan. 2012.
-[^7]: SR 172.021
-[^8]: Fassung gemäss Anhang 1 Ziff. II 67 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^9]: Fassung gemäss Anhang 1 Ziff. II 67 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^10]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 67 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^6]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 622; BBl 2024 1837, 2178).
+[^7]: Fassung gemäss Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 622; BBl 2024 1837, 2178).
+[^8]: Fassung gemäss Ziff. I des BG vom 21. März 2025, in Kraft vom 1. Jan. 2026 bis zum 31. Dez. 2032 (AS 2025 622; BBl 2024 1837, 2178).
+[^9]: Abs. in Kraft seit 1. Jan. 2012.
+[^10]: SR 172.021
 [^11]: Fassung gemäss Anhang 1 Ziff. II 67 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^12]: SR 313.0
-[^13]: [AS 1997 2452; 2003 4297]
-[^14]: BRB vom 29. Aug. 2012
-[^15]: [AS 1997 2452; 2000 2355 Anhang Ziff. 23; 2003 4297; 2006 2197 Anhang Ziff. 85; 2007 5645]
-[^16]: Die Änderungen können unter AS 2012 4993 konsultiert werden.
+[^12]: Fassung gemäss Anhang 1 Ziff. II 67 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^13]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 67 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^14]: Fassung gemäss Anhang 1 Ziff. II 67 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^15]: SR 313.0
+[^16]: [AS 1997 2452; 2003 4297]
+[^17]: BRB vom 29. Aug. 2012
+[^18]: [AS 1997 2452; 2000 2355 Anhang Ziff. 23; 2003 4297; 2006 2197 Anhang Ziff. 85; 2007 5645]
+[^19]: Die Änderungen können unter AS 2012 4993 konsultiert werden.
