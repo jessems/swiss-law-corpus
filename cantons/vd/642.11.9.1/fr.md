@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "642.11.9.1"
 title: "RÈGLEMENT sur la détermination de la valeur locative"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/256318/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263508/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19035"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2025 jusqu'au 31.12.2025 (Actuelle)
-Document généré le : 20.11.2025
+Entrée en vigueur dès le 01.01.2026 jusqu'au 31.12.2026 (Actuelle)
+Document généré le : 10.11.2026
 
 RÈGLEMENT
 sur la détermination de la valeur locative
@@ -124,7 +124,7 @@ Modifié par le règlement du 28.01.2004 entré en vigueur le 01.01.2004
 
 Art. 4
 
-1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25
 
 1 Le taux d'adaptation de la valeur locative fondée sur les données du recensement fédéral de 1990 est
 
@@ -216,6 +216,7 @@ Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
 22 Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
 23 Modifié par le règlement du 15.11.2023 entré en vigueur le 01.01.2024
 24 Modifié par le règlement du 06.11.2024 entré en vigueur le 01.01.2025
+25 Modifié par le règlement du 12.11.2025 entré en vigueur le 01.01.2026
 1
 2
 
@@ -228,6 +229,10 @@ Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
 -
 
 30% (indice 130) pour la période fiscale 2025.
+
+-
+
+32% (indice 132) pour la période fiscale 2026.
 
 3…
 4…
