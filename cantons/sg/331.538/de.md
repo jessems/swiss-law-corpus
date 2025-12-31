@@ -1,232 +1,138 @@
 ---
 jurisdiction: "SG"
 number: "331.538"
-title: "Regierungsbeschluss über die Prämienverbilligung 2025 für Personen im Kanton St.Gallen"
+title: "Regierungsbeschluss über die Prämienverbilligung 2026 für Personen im Kanton St.Gallen"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249354/de"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.538/versions/3847/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14408"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung des Kantons St.Gallen
-
 331.538
 
-Regierungsbeschluss
-über die Prämienverbilligung 2025 für Personen im Kanton
-St.Gallen
-vom 10. Dezember 2024 (Stand 1. Januar 2025)
+Regierungsbeschluss<br>über die Prämienverbilligung 2026 für Personen im Kanton St.Gallen
+
+vom 09.12.2025 (Stand 01.01.2026)
 
 Die Regierung des Kantons St.Gallen
+
 erlässt
-in Ausführung von Art. 19 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 19951
-als Beschluss:2
 
-I. Referenzprämien
-Art. 1
+in Ausführung von Art. 19 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^1]
 
-(1.)
+als Beschluss:[^2]
 
-Prämienregionen
-a) Grundsatz
+# (1.) I. Referenzprämien
 
-Für die Prämienverbilligung werden regionale Referenzprämien nach Massgabe
-der vom Bundesamt für Gesundheit festgelegten Prämienregionen angewendet.
-1
+###### Art. 1 Prämienregionen a) Grundsatz
 
-Art. 2
+<sup>1</sup> Für die Prämienverbilligung werden regionale Referenzprämien nach Massgabe der vom Bundesamt für Gesundheit festgelegten Prämienregionen angewendet.
 
-b) Zugehörigkeit
+###### Art. 2 b) Zugehörigkeit
 
-Die Zugehörigkeit zur Prämienregion richtet sich nach dem zivilrechtlichen
-Wohnsitz am 1. Januar des Jahres der Prämienverbilligung.
-1
+<sup>1</sup> Die Zugehörigkeit zur Prämienregion richtet sich nach dem zivilrechtlichen Wohnsitz am 1. Januar des Jahres der Prämienverbilligung.
 
-Für Zuzügerinnen und Zuzüger aus dem Ausland sowie für erwerbstätige, vorläufig aufgenommene Ausländerinnen und Ausländer (Ausweis F), erwerbstätige
-Asylsuchende (Ausweis N), erwerbstätigte Schutzbedürftige (Ausweis S) und
-Kurzaufenthalterinnen und Kurzaufenthalter (Ausweis L) mit einer ununterbrochenen Aufenthaltsdauer ab einem Jahr richtet sich die Referenzprämie nach dem
-zivilrechtlichen Wohnsitz im Zeitpunkt der Antragstellung.
-2
+<sup>2</sup> Für Zuzügerinnen und Zuzüger aus dem Ausland sowie für erwerbstätige, vorläufig aufgenommene Ausländerinnen und Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N), erwerbstätigte Schutzbedürftige (Ausweis S) und Kurzaufenthalterinnen und Kurzaufenthalter (Ausweis L) mit einer ununterbrochenen Aufenthaltsdauer ab drei Monaten richtet sich die Referenzprämie nach dem zivilrechtlichen Wohnsitz im Zeitpunkt der Antragstellung.
 
-1
-2
+###### Art. 3 Höhe
 
-sGS 331.111.
-In Vollzug ab 1. Januar 2025.
+<sup>1</sup> Die regionalen Referenzprämien betragen:
 
-nGS 2024-065
+- a) für eine erwachsene Person ab dem 26. Altersjahr:
+  -  Region 1: Fr. 6'285.60
+  -  Region 2: Fr. 5'879.40
+  -  Region 3: Fr. 5'681.40
+- b) für eine erwachsene Person bis zum vollendeten 25. Altersjahr:
+  -  Region 1: Fr. 4'492.80
+  -  Region 2: Fr. 4'218.–
+  -  Region 3: Fr. 4'063.20
+- c) für ein Kind:
+  -  Region 1: Fr. 1'462.80
+  -  Region 2: Fr. 1'351.20
+  -  Region 3: Fr. 1'306.80
 
-331.538
-Art. 3
+# (2.) II. Belastungsgrenzen
 
-Höhe
+###### Art. 4 Massgebendes Einkommen
 
-Die regionalen Referenzprämien betragen:
-a) für eine erwachsene Person ab dem 26. Altersjahr:
-1. Region 1: Fr. 6'054.60
-2. Region 2: Fr. 5'659.20
-3. Region 3: Fr. 5'448.–
-b) für eine erwachsene Person bis zum vollendeten 25. Altersjahr:
-1. Region 1: Fr. 4'345.20
-2. Region 2: Fr. 4'070.40
-3. Region 3: Fr. 3'932.40
-c) für ein Kind:
-1. Region 1: Fr. 1'408.80
-2. Region 2: Fr. 1'305.60
-3. Region 3: Fr. 1'260.–
-1
+<sup>1</sup> Das massgebende Einkommen wird nach Art. 12 bis 14 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^3] bestimmt.
 
-II. Belastungsgrenzen
-Art. 4
+###### Art. 5 Höhe
 
-(2.)
+<sup>1</sup> Für Alleinstehende ohne Kinder mit einem massgebenden Einkommen bis Fr. 18'700.– beträgt die Belastungsgrenze: 12,16 Prozent. Diese erhöht sich für das gesamte massgebende Einkommen um je 0,0002 Prozentpunkte für jeden Franken, um den es Fr. 18'700.– übersteigt.
 
-Massgebendes Einkommen
+<sup>2</sup> Für Verheiratete ohne Kinder mit einem massgebenden Einkommen bis Fr. 28'050.– beträgt die Belastungsgrenze: 12,16 Prozent. Diese erhöht sich für das gesamte massgebende Einkommen um je 0,0003 Prozentpunkte für jeden Franken, um den es Fr. 28'050.– übersteigt.
 
-Das massgebende Einkommen wird nach Art. 12 bis 14 der Verordnung zum
-Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom
-12. Dezember 19953 bestimmt.
-1
+<sup>3</sup> Für Alleinstehende mit Kindern gilt Folgendes:
 
-Art. 5
+- a) Bis zu einem massgebenden Einkommen von Fr. 18'700.–, zuzüglich Fr. 9'350.– für jede weitere erwachsene Person bis zum vollendeten 25. Altersjahr und zuzüglich Fr. 5'610.– für jedes Kind beträgt die Belastungsgrenze: 10,96 Prozent.
+- b) Für jeden Franken, den das massgebende Einkommen den Betrag nach Bst. a dieser Bestimmung übersteigt, erhöht sich die Belastungsgrenze für das gesamte massgebende Einkommen um 0,0002 Prozentpunkte für die alleinstehende Person, zuzüglich 0,00005 Prozentpunkte für jede weitere erwachsene Person bis zum vollendeten 25. Altersjahr und zuzüglich 0,00003 Prozentpunkte für jedes Kind. Die maximale Erhöhung der Belastungsgrenze beträgt 0,0003 Prozentpunkte.
 
-Höhe
+<sup>4</sup> Für Verheiratete mit Kindern gilt Folgendes:
 
-Für Alleinstehende ohne Kinder mit einem massgebenden Einkommen bis
-Fr. 18'700.– beträgt die Belastungsgrenze: 12,55 Prozent. Diese erhöht sich für das
-gesamte massgebende Einkommen um je 0,0002 Prozentpunkte für jeden Franken, um den es Fr. 18'700.– übersteigt.
-1
+- a) Bis zu einem massgebenden Einkommen von Fr. 28'050.–, zuzüglich Fr. 9'350.– für jede weitere erwachsene Person bis zum vollendeten 25. Altersjahr und zuzüglich Fr. 5'610.– für jedes Kind beträgt die Belastungsgrenze: 12,41 Prozent.
+- b) Für jeden Franken, den das massgebende Einkommen den Betrag nach Bst. a dieser Bestimmung übersteigt, erhöht sich die Belastungsgrenze für das gesamte massgebende Einkommen um 0,00025 Prozentpunkte für die Verheirateten, zuzüglich 0,00005 Prozentpunkte für jede weitere erwachsene Person bis zum vollendeten 25. Altersjahr und zuzüglich 0,00003 Prozentpunkte für jedes Kind. Die maximale Erhöhung der Belastungsgrenze beträgt 0,00035 Prozentpunkte.
 
-Für Verheiratete ohne Kinder mit einem massgebenden Einkommen bis
-Fr. 28'050.– beträgt die Belastungsgrenze: 12,55 Prozent. Diese erhöht sich für das
-gesamte massgebende Einkommen um je 0,0003 Prozentpunkte für jeden Franken, um den es Fr. 28'050.– übersteigt.
-2
+# (3.) III. Obergrenze des Einkommens
 
-Für Alleinstehende mit Kindern gilt Folgendes:
-a) Bis zu einem massgebenden Einkommen von Fr. 18'700.–, zuzüglich
-Fr. 9'350.– für jede weitere erwachsene Person bis zum vollendeten 25. Altersjahr und zuzüglich Fr. 5'610.– für jedes Kind beträgt die Belastungsgrenze:
-11,35 Prozent.
-3
+###### Art. 6 Betrag a) ordentlich besteuerte Personen
 
-3
+<sup>1</sup> Die massgebende Obergrenze des nach Art. 12 Abs. 2 Ziff. 1 bis 5<sup>septies</sup> der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^4] ermittelten Reineinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^5] beträgt bei ordentlich besteuerten Personen:
 
-2
+- a) für Alleinstehende ohne Kinder Fr. 41'700.–
+- b) für Alleinstehende mit einem Kind Fr. 65'700.–
+- c) für Alleinstehende mit zwei Kindern Fr. 65'700.–
+- d) für Alleinstehende mit drei Kindern Fr. 70'700.–
+- e) für Alleinstehende mit vier Kindern Fr. 75'700.–
+- f) für Alleinstehende mit fünf und mehr Kindern Fr. 80'700.–
+- g) für Verheiratete ohne Kinder Fr. 62'600.–
+- h) für Verheiratete mit einem Kind Fr. 86'500.–
+- i) für Verheiratete mit zwei Kindern Fr. 86'500.–
+- j) für Verheiratete mit drei Kindern Fr. 91'500.–
+- k) für Verheiratete mit vier Kindern Fr. 96'500.–
+- l) für Verheiratete mit fünf und mehr Kindern Fr. 101'500.–
 
-sGS 331.111.
+<sup>2</sup> Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^6] wird sachgemäss angewendet.
 
-331.538
-b) Für jeden Franken, den das massgebende Einkommen den Betrag nach Bst. a
-dieser Bestimmung übersteigt, erhöht sich die Belastungsgrenze für das gesamte massgebende Einkommen um 0,0002 Prozentpunkte für die alleinstehende Person, zuzüglich 0,00005 Prozentpunkte für jede weitere erwachsene
-Person bis zum vollendeten 25. Altersjahr und zuzüglich 0,00003 Prozentpunkte für jedes Kind. Die maximale Erhöhung der Belastungsgrenze beträgt
-0,0003 Prozentpunkte.
-Für Verheiratete mit Kindern gilt Folgendes:
-a) Bis zu einem massgebenden Einkommen von Fr. 28'050.–, zuzüglich
-Fr. 9'350.– für jede weitere erwachsene Person bis zum vollendeten 25. Altersjahr und zuzüglich Fr. 5'610.– für jedes Kind beträgt die Belastungsgrenze:
-12,80 Prozent.
-b) Für jeden Franken, den das massgebende Einkommen den Betrag nach Bst. a
-dieser Bestimmung übersteigt, erhöht sich die Belastungsgrenze für das gesamte massgebende Einkommen um 0,00025 Prozentpunkte für die Verheirateten, zuzüglich 0,00005 Prozentpunkte für jede weitere erwachsene Person
-bis zum vollendeten 25. Altersjahr und zuzüglich 0,00003 Prozentpunkte für
-jedes Kind. Die maximale Erhöhung der Belastungsgrenze beträgt 0,00035
-Prozentpunkte.
-4
+###### Art. 7 b) quellenbesteuerte Personen
 
-III. Obergrenze des Einkommens
-Art. 6
+<sup>1</sup> Die massgebende Obergrenze des Bruttoeinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^7] beträgt bei quellenbesteuerten Personen:
 
-(3.)
+- a) für Alleinstehende ohne Kinder Fr. 55'600.–
+- b) für Alleinstehende mit einem Kind Fr. 87'500.–
+- c) für Alleinstehende mit zwei Kindern Fr. 87'500.–
+- d) für Alleinstehende mit drei Kindern Fr. 94'200.–
+- e) für Alleinstehende mit vier Kindern Fr. 100'900.–
+- f) für Alleinstehende mit fünf und mehr Kindern Fr. 107'500.–
+- g) für Verheiratete ohne Kinder Fr. 83'500.–
+- h) für Verheiratete mit einem Kind Fr. 115'400.–
+- i) für Verheiratete mit zwei Kindern Fr. 115'400.–
+- j) für Verheiratete mit drei Kindern Fr. 122'000.–
+- k) für Verheiratete mit vier Kindern Fr. 128'700.–
+- l) für Verheiratete mit fünf und mehr Kindern Fr. 135'400.–
 
-Betrag
-a) ordentlich besteuerte Personen
+<sup>2</sup> Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^8] wird sachgemäss angewendet.
 
-Die massgebende Obergrenze des nach Art. 12 Abs. 2 Ziff. 1 bis 5septies der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 19954 ermittelten Reineinkommens zur Verbilligung der
-Referenzprämien nach Art. 65 Abs. 1bis des Bundesgesetzes über die Krankenversicherung vom 18. März 19945 beträgt bei ordentlich besteuerten Personen:
-a) für Alleinstehende ohne Kinder Fr. 40'400.–
-b) für Alleinstehende mit einem Kind Fr. 63'500.–
-c) für Alleinstehende mit zwei Kindern Fr. 63'500.–
-d) für Alleinstehende mit drei Kindern Fr. 68'500.–
-e) für Alleinstehende mit vier Kindern Fr. 73'500.–
-f) für Alleinstehende mit fünf und mehr Kindern Fr. 78'500.–
-g) für Verheiratete ohne Kinder Fr. 60'500.–
-h) für Verheiratete mit einem Kind Fr. 83'700.–
-i) für Verheiratete mit zwei Kindern Fr. 83'700.–
-j) für Verheiratete mit drei Kindern Fr. 88'700.–
-1
+nGS 2025-071
 
-4
-5
+# \* Änderungstabelle - Nach Bestimmung
 
-sGS 331.111.
-SR 832.10.
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2025-071 | 09.12.2025 | 01.01.2026 |
 
-3
+# \* Änderungstabelle - Nach Erlassdatum
 
-331.538
-k) für Verheiratete mit vier Kindern Fr. 93'700.–
-l) für Verheiratete mit fünf und mehr Kindern Fr. 98'700.–
-Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung
-über die Krankenversicherung vom 12. Dezember 19956 wird sachgemäss angewendet.
-2
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 09.12.2025 | 01.01.2026 | Erlass | Grunderlass | 2025-071 |
 
-Art. 7
-
-b) quellenbesteuerte Personen
-
-Die massgebende Obergrenze des Bruttoeinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1bis des Bundesgesetzes über die Krankenversicherung vom 18. März 19947 beträgt bei quellenbesteuerten Personen:
-a) für Alleinstehende ohne Kinder Fr. 53'800.–
-b) für Alleinstehende mit einem Kind Fr. 84'700.–
-c) für Alleinstehende mit zwei Kindern Fr. 84'700.–
-d) für Alleinstehende mit drei Kindern Fr. 91'300.–
-e) für Alleinstehende mit vier Kindern Fr. 98'000.–
-f) für Alleinstehende mit fünf und mehr Kindern Fr. 104'700.–
-g) für Verheiratete ohne Kinder Fr. 80'700.–
-h) für Verheiratete mit einem Kind Fr. 111'600.–
-i) für Verheiratete mit zwei Kindern Fr. 111'600.–
-j) für Verheiratete mit drei Kindern Fr. 118'200.–
-k) für Verheiratete mit vier Kindern Fr. 124'900.–
-l) für Verheiratete mit fünf und mehr Kindern Fr. 131'600.–
-1
-
-Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung
-über die Krankenversicherung vom 12. Dezember 19958 wird sachgemäss angewendet.
-2
-
-6
-7
-8
-
-4
-
-sGS 331.111.
-SR 832.10.
-sGS 331.111.
-
-331.538
-
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2024-065
-
-Erlassdatum Vollzugsbeginn
-10.12.2024
-01.01.2025
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-10.12.2024
-01.01.2025
-Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2024-065
-
-5
+[^1]: sGS 331.111.
+[^2]: In Vollzug ab 1. Januar 2026.
+[^3]: sGS 331.111.
+[^4]: sGS 331.111.
+[^5]: SR 832.10.
+[^6]: sGS 331.111.
+[^7]: SR 832.10.
+[^8]: sGS 331.111.
