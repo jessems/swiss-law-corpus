@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/50"
 title: "Verordnung vom 13. Dezember 2024 über das automatisierte Fahren (VAF)"
 short: "VAF"
 lang: "de"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/50/20250301/de/xml/fedlex-data-admin-ch-eli-cc-2025-50-20250301-de-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/50/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2025-50-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das automatisierte Fahren
 
 (VAF)
 
-vom 13. Dezember 2024 (Stand am 1. März 2025)
+vom 13. Dezember 2024 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -769,7 +769,7 @@ In besonderen Einzelfällen kann es für Fahrzeuge mit einem Automatisierungssys
 
 <sup>4</sup> Bei Abweichungen nach Absatz 2 Buchstabe d kann es die Bewilligung zeitlich begrenzen.
 
-<sup>5</sup> Das ASTRA kann auf Antrag des Hersteller oder des Importeurs verfügen, dass für führerlose Fahrzeuge anstelle von internationalen Typengenehmigungen Hersteller-Konformitätserklärungen mit Prüfbericht nach Artikel 14 TGV[^31] für die Zulassung anwendbar sind, sofern nachgewiesen werden kann, dass die Prüfungen in Übereinstimmung mit den von der Schweiz anerkannten internationalen Regelungen nach Anhang 2 Ziffern 11 und 12 VTS[^32] durchgeführt wurden.
+<sup>5</sup> Das ASTRA kann auf Antrag des Hersteller oder des Importeurs verfügen, dass für führerlose Fahrzeuge anstelle von internationalen Typengenehmigungen Hersteller-Konformitätserklärungen mit Prüfbericht nach Artikel 14 TGV [^31] für die Zulassung anwendbar sind, sofern nachgewiesen werden kann, dass die Prüfungen in Übereinstimmung mit den von der Schweiz anerkannten internationalen Regelungen nach Anhang 2 Ziffern 11 und 12 VTS[^32] durchgeführt wurden.[^33]
 
 <sup>6</sup> Das ASTRA bildet eine Begleitgruppe, welche die Kantone bei der Beurteilung von Gesuchen um die Genehmigung von Einsatzbereichen für führerlose Fahrzeuge und von Parkierungsflächen für das automatisierte Parkieren unterstützt. Der Begleitgruppe gehören Vertreterinnen und Vertreter der Zulassungsbehörden, der Polizei, der Behörden für Bau, Raumplanung und Umwelt sowie weitere Beteiligte an.
 
@@ -787,7 +787,7 @@ Die Änderung anderer Erlasse wird im Anhang geregelt.
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. März 2025 in Kraft.
 
-<sup>2</sup> Die Änderung der Anhänge 11 und 12 der Verkehrszulassungsverordnung vom 27. Oktober 1976[^33] (Anhang Ziff. 3) tritt am 1. Juli 2025 in Kraft.
+<sup>2</sup> Die Änderung der Anhänge 11 und 12 der Verkehrszulassungsverordnung vom 27. Oktober 1976[^34] (Anhang Ziff. 3) tritt am 1. Juli 2025 in Kraft.
 
 Anhang
 
@@ -797,7 +797,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^34]
+…[^35]
 
 [^1]: SR 741.01
 [^2]: SR 741.41
@@ -831,5 +831,6 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^30]: SR 631.0
 [^31]: SR 741.511
 [^32]: SR 741.41
-[^33]: SR 741.51
-[^34]: Die Änderungen können unter AS 2025 50 konsultiert werden.
+[^33]: Die Änderung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 betrifft nur den französischen und italienischen Text (AS 2025 653).
+[^34]: SR 741.51
+[^35]: Die Änderungen können unter AS 2025 50 konsultiert werden.
