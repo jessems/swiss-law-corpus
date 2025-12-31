@@ -1,593 +1,329 @@
 ---
 jurisdiction: "FR"
 number: "551.61"
-title: "Verordnung über die Gebühren der Kantonspolizei"
+title: "Verordnung über die Kosten der Kantonspolizei"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220356/de"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.61/versions/8342/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4813"
-format: "pdf"
+format: "lexwork"
 ---
 
 551.61
-Verordnung über die Gebühren der Kantonspolizei
-vom 22.12.2009 (Fassung in Kraft getreten am 01.02.2022)
+
+Verordnung über die Kosten der Kantonspolizei
+
+vom 15.12.2025 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 15. November 1990 über die Kantonspolizei;
-auf Antrag der Sicherheits- und Justizdirektion,
+
+gestützt auf den Artikel 42 Abs. 2 des Gesetzes vom 15. November 1990 über die Kantonspolizei (PolG);
+
+auf Antrag der Sicherheits-, Justiz- und Sportdirektion,
 
 beschliesst:
-1
 
-Allgemeines
+# 1 Allgemeine Bestimmungen
 
-Art. 1
-Gegenstand
-1
-Dieser Beschluss setzt die Gebühren fest:
-a) für Kosten im Zusammenhang mit gerichtspolizeilichen Verrichtungen
-(Art. 5–9);
-b) für bestimmte andere Leistungen der Kantonspolizei, die hauptsächlich
-im Interesse von Privatpersonen erbracht werden (Art. 11–13);
-c) für Leistungen zur Aufrechterhaltung von Sicherheit und Ordnung im
-Rahmen von Spielen, die nach Artikel 3a des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen (das Konkordat) einer Bewilligung bedürfen (Art. 15a).
-2
-…
-3
-Vorbehalten bleiben zudem die Gebühren, die auf Grund anderer kantonaler
-Bestimmungen oder des Bundesrechts erhoben werden.
-Art. 2
-Fahrten und Kosten Dritter
-1
-Für die Benützung von Fahrzeugen wird eine Pauschalgebühr von 60 Franken pro Fahrt und Fahrzeug erhoben.
-2
-Für Fahrten ausserhalb des Kantons wird jedoch eine Gebühr von 1.50
-Franken pro Kilometer und Fahrzeug, mindestens aber 60 Franken pro Fahrt
-erhoben. Bei Benützung öffentlicher Verkehrsmittel entspricht die Gebühr
-den tatsächlichen Fahrkosten.
+###### Art. 1 Gegenstand
 
-1
+<sup>1</sup> Diese Verordnung bestimmt die Kosten, die gemäss Artikel 42 Abs. 2 des Gesetzes über die Kantonspolizei vom 15. November 1990 (PolG)[^1] erhoben werden.
 
-551.61
+<sup>2</sup> Die Kosten umfassen die Gebühren zur Deckung der Kosten, die durch allgemeine Polizeieinsätze verursacht werden, und die tatsächlich entstandenen Auslagen.
 
-Kantonspolizei, Gebühren – V
+###### Art. 2 Grundsätze
 
-Für die Benützung von Wasserfahrzeugen werden folgende Gebühren erhoben:
-a) leichtes Boot, je Stunde: Fr. 70
-b) Motorschiff, je Stunde: Fr. 210
-4
-Leistungen Dritter werden zu kostendeckenden Preisen berechnet und verrechnet.
-3
+<sup>1</sup> Die Kantonspolizei kann für die Ausübung ihrer Tätigkeiten und ihres Auftrags die in dieser Verordnung vorgesehenen Kosten erheben; andere kantonale Bestimmungen und die Anwendung von Bundes- oder Konkordatsrecht bleiben vorbehalten.
 
-Art. 3
-Berechnung der Dauer des Einsatzes
-1
-Die Dauer des Einsatzes schliesst die Zeit für die Verschiebung mit ein.
-2
-Sie wird halbstundenweise gemessen, wobei jede angebrochene halbe Stunde voll in Rechnung gestellt wird.
-Art. 4
-Verpflegungskosten
-1
-Die Verpflegungskosten, die anlässlich von Ermittlungen anfallen, werden
-gemäss den in der Gesetzgebung über das Staatspersonal vorgesehenen Beträgen in Rechnung gestellt.
-2
+<sup>2</sup> Kosten von Einsätzen und Leistungen der Polizeidienste können den Personen auferlegt werden, die diese verursachen oder in Anspruch genommen haben.
 
-Gerichtspolizeiliche Verrichtungen
+<sup>3</sup> Wenn Kosten von Einsätzen und Leistungen der Polizeidienste nicht bei der juristischen Person, die sie verursacht hat, eingezogen werden können, werden sie den Personen, die diese vertreten, fakturiert.
 
-Art. 5
-Akten – Original
-1
-Für das Verfassen und die Zustellung eines Berichts werden Administrativkosten erhoben:
-a) Gebühr je nach Zeitaufwand: Fr. 60 bis 240
-b) Erstellung eines Plans, je nach Zeitaufwand: Fr. 240 bis 1200
-c) Erstellung einer Skizze, je nach Zeitaufwand: Fr. 60 bis 240
-d) Fotografie: Fr. 12
-Art. 6
-Akten – Kopien
-1
-Für Kopien von Aktenstücken, die mit Zustimmung des zuständigen Richters durch die Kantonspolizei ausgehändigt werden, werden folgende Gebühren erhoben:
-a) Schwarz-Weiss-Fotokopie: Fr. 1
-b) Farbfotokopie: Fr. 6
-c) grossformatiger Plan: Fr. 80
-2
-Die Gebühren nach Absatz 1 gelten ebenfalls für Fotokopien von Berichten
-und anderen Dokumenten, die für Versicherungen bestimmt sind. Es wird jedoch zusätzlich eine Pauschalgebühr von 25 Franken erhoben.
-2
+###### Art. 3 Kostenfreiheit
 
-551.61
+<sup>1</sup> Patriotische, religiöse oder militärische Veranstaltungen, die von einer Gemeinde oder von einer anderen öffentlichen Körperschaft organisiert werden, und vom Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport anerkannte ausserdienstliche Anlässe sind gebührenfrei.
 
-Kantonspolizei, Gebühren – V
-3
+###### Art. 4 Fakturierungsmodalitäten
 
-Kopien für amtliche Stellen sind gebührenfrei.
+<sup>1</sup> Kosten in Zusammenhang mit einem Strafverfahren werden der Strafverfolgungsbehörde fakturiert, wobei zwischen Gebühren und Auslagen unterschieden wird.
 
-Art. 7
-Bestätigungen und andere Auskünfte
-1
-Für Bestätigungen und andere Auskünfte der Kantonspolizei wird eine
-Pauschalgebühr von 35 Franken erhoben.
-2
-…
-Art. 8
-Material
-1
-Das für gerichtspolizeiliche Verrichtungen benützte Material wird zu
-kostendeckenden Preisen verrechnet. Vorbehalten sind die folgenden
-Pauschalbeträge nach den Absätzen 2–5.
-2
-Für das von Fachstellen, namentlich vom gerichtspolizeilichen Erkennungsdienst (ED) und von der Unfalltechnischen Gruppe (UTG) verwendete Material werden folgende Gebühren erhoben:
-a) Bestandesaufnahme: Fr. 60
-b) Wangenschleimhautabstrich: Fr. 360
-c) DNA-Spurenanalyse: Fr. 840
-d) Test zur Abklärung einer Vergewaltigung: Fr. 190
-e) Videoaufnahme (gefilmte Einvernahme, Rekonstruierung usw.): Fr. 60
-3
-Für das bei einem Verkehrsunfall benützte Material wird erhoben:
-a) Einsatz auf einer Kantons- oder Gemeindestrasse: Fr. 35
-b) Einsatz auf einer Autobahn oder einer Autostrasse: Fr. 60
-4
-Das Nachfüllen von Löschgeräten und der Ersatz von Material zur Bekämpfung der Verschmutzung durch Kohlenwasserstoffe werden getrennt in Rechnung gestellt.
-5
-Wenn die Ermittlungen der Kantonspolizei eine Strafanzeige nach sich ziehen, werden zusätzlich folgende Gebühren erhoben:
-a) Kontrolle mit einem Alkoholtestgerät: Fr. 50
-b) Wägen eines Fahrzeuges: Fr. 60
-c) Drogentest: Fr. 50
-d) Kontrolle mit einem Alkoholmessgerät: Fr. 100
-Art. 9
-Besondere Verrichtungen
-1
-Für die nachstehenden Verrichtungen werden folgende Gebühren erhoben:
-a) Ausnahmsweise Zustellung von Gerichtsakten oder Verfügungen:
-Fr. 60
-3
+<sup>2</sup> Für die gerichtliche Festlegung und das Inkasso dieser Auslagen durch die Behörde sind die Bestimmungen über die Kosten in Straf‑, Zivil‑ oder Verwaltungssachen anwendbar.
 
-551.61
+<sup>3</sup> Kosten von Leistungen, die im Interesse von Drittpersonen erbracht werden, werden nicht fakturiert; die besonderen Bestimmungen dieser Verordnung und von Spezialgesetzen bleiben vorbehalten.
 
-Kantonspolizei, Gebühren – V
+<sup>4</sup> Kosten für den Ordnungs- und Verkehrsdienst an Veranstaltungen werden nach den Artikeln 17 ff. fakturiert.
 
-b)
+###### Art. 5 Einsatz von Drittunternehmen
 
-c)
+<sup>1</sup> Wenn ein Drittunternehmen für die Kantonspolizei Einsätze und Leistungen erbringt, kann dieses die entsprechenden Kosten den Personen, die sie verursacht oder in Anspruch genommen haben, oder jenen, die sie vertreten, auferlegen.
 
-d)
-e)
+###### Art. 6 Berechnung der Einsatzdauer
 
-Zustellungen und Vorführbefehle der Betreibungsämter:
-1.
-mit Ortsverschiebung: Fr. 60
-2.
-ohne Ortsverschiebung: Fr. 35
-Materielle Vollzugshandlungen bei einem gerichtlichen Entscheid oder
-einer Verfügung (Ausweisung eines Mieters, Transport von Personen,
-die fürsorgerisch untergebracht wurden, usw.) oder alle anderen von einer Behörde angeforderten gerichtspolizeilichen Handlungen, je Stunde
-und Beamten: Fr. 60
-Einziehung von Kontrollschildern: Fr. 85
-.
-Einstellen von Fahrzeugen, Schiffen und Materialien in den Räumen
-des Staates, pro Tag:
-1.
-Fahrrad:
-1.1 vom 1. bis zum 30. Einstellungstag: Fr. 2
-1.2 ab dem 31. Tag: Fr. 0.50
-2.
-Motorfahrrad:
-2.1 vom 1. bis zum 30. Einstellungstag: Fr. 5
-2.2 ab dem 31. Tag: Fr. 1
-3.
-Motorräder oder Motorroller:
-3.1 vom 1. bis zum 30. Einstellungstag: Fr. 7
-3.2 ab dem 31. Tag: Fr. 1.50
-4.
-Motorfahrzeug bis 3,5 Tonnen:
-4.1 vom 1. bis zum 30. Einstellungstag: Fr. 10
-4.2 ab dem 31. Tag: Fr. 3
-5.
-Motorfahrzeug über 3,5 Tonnen:
-5.1 vom 1. bis zum 30. Einstellungstag: Fr. 35
-5.2 ab dem 31. Tag: Fr. 15
-6.
-Anhänger, je nach Grösse:
-6.1 vom 1. bis zum 30. Einstellungstag: Fr. 10 bis 40
-6.2 ab dem 31. Tag: Fr. 3 bis 12
-7.
-andere Fahrzeuge sowie Schiffe, je nach Grösse:
-7.1 vom 1. bis zum 30. Einstellungstag: Fr. 10 bis 40
-7.2 ab dem 31. Tag: Fr. 3 bis 12
+<sup>1</sup> Die Dauer eines Einsatzes schliesst die Zeit für die Verschiebung mit ein.
 
-4
+<sup>2</sup> Sie wird halbstundenweise gemessen, wobei jede angebrochene halbe Stunde voll in Rechnung gestellt wird.
 
-551.61
+###### Art. 7 Beträge
 
-Kantonspolizei, Gebühren – V
+<sup>1</sup> Die Beträge der Kosten, die nach den Artikeln 7 ff. dieser Verordnung erhoben werden, sind in Anhang 1 aufgeführt.
 
-8.
-f)
-g)
-h)
-i)
-j)
-k)
-l)
-m)
-n)
+# 2 Allgemeine Grundleistungen
 
-Für das Einstellen aller anderen Gegenstände oder Materialien
-wird der monatliche Preis je nach Grösse und belegtem Platz festgesetzt.
-Transport und Begleitung von Personen, je Stunde und Beamten: Fr. 60
-Von spezialisierten Diensten, namentlich dem ED und der UTG durchgeführte Expertisen, je Stunde und Beamten: Fr. 120
-Einrichtung eines temporären Alarmes oder Durchführung einer technischen Kontrolle: Fr. 120
-Suche nach Fahrzeugen oder Schiffen, je Stunde und Beamten: Fr. 120
-Einsatz eines Hundeführers mit Polizeihund, je Stunde und Beamten:
-Fr. 120
-Tauchereinsätze, je Stunde und Beamten: Fr. 120
-Einsatz von Beamten in besonderen Situationen, namentlich Such und
-Rettungsaktionen zugunsten von Personen, je Stunde und Beamten:
-Fr. 100
-Abschriften namentlich anlässlich von Telefonkontrollen, gefilmten
-Einvernahmen, je Stunde und Beamten: Fr. 60
-Informatikarbeiten:
-1.
-Datenrettung, je Stunde und Beamten: Fr. 120
-2.
-Datenanalyse, je Stunde und Beamten: Fr. 120
-3.
-Datenaufbewahrung, je Einheit von 10 GB: Fr. 240
+###### Art. 8 Kosten für Polizeipersonal
 
-Art. 10
-Verfahren
-1
-Die Gebühren nach den Artikeln 2–9 werden von der Kantonspolizei direkt
-der zuständigen oder ersuchenden Behörde fakturiert und bei dieser erhoben.
-2
-Die Bestimmungen über die Kosten in Straf-, Zivil- oder Verwaltungssachen sind für die gerichtliche Festlegung und das Inkasso dieser Auslagen
-durch die Behörde anwendbar.
-3
-Die Gebühren nach den Artikeln 6 Abs. 2 und 7 Abs. 1 werden jedoch von
-der Kantonspolizei direkt den Schuldnern fakturiert und bei diesen einkassiert. Die Artikel 14 und 15 sind anwendbar.
+<sup>1</sup> Unter Vorbehalt besonderer Tarife dieser Verordnung wird der Tarif für den Einsatz von Beamtinnen und Beamten der Kantonspolizei pro Stunde und Person festgesetzt.
 
-5
+<sup>2</sup> Für Spezialdienste werden die Gebühren und Auslagen gemäss Anhang 1 dieser Verordnung erhoben.
 
-551.61
+###### Art. 9 Berichte
 
-Kantonspolizei, Gebühren – V
+<sup>1</sup> Für administrative Kosten aus der Erstellung und Übermittlung von Berichten werden Gebühren nach dem Zeitaufwand erhoben.
 
-3
+###### Art. 10 Fahrkosten
 
-Dienstleistungen hauptsächlich im Interesse von Privatpersonen
+<sup>1</sup> Für die Benützung von Fahrzeugen werden die Kosten pauschal pro Fahrt und Fahrzeug erhoben. Diese Kosten stellen eine Auslage dar.
 
-Art. 11
-Verwaltungshandlungen
-1
-Für nachstehende Verwaltungshandlungen werden folgende Gebühren erhoben:
-a) Abgabe eines Arbeitsbuches ARV: Fr. 17
-b) Befreiung von der Pflicht, ein Arbeitsbuch ARV oder eine Arbeitgeberkontrolle zu führen: Fr. 35
-c) Bewilligungen an private Organisationen für vorübergehende Strassenverkehrs- oder Schifffahrtsbeschränkungen, je nach Ausmass und Dauer der Einschränkungen: Fr. 120 bis 960; pro Augenschein: Fr. 120
-d) Erteilen von Ausweisen in dringlichen Fällen ausserhalb der Öffnungszeiten des Amtes für Strassenverkehr und Schifffahrt: Fr. 120
-e) Erteilen einer Sonderbewilligung in dringlichen Fällen für eine Fahrt
-am Sonntag, Feiertag oder für eine Nachtfahrt, ausserhalb der Öffnungszeiten des Amtes für Strassenverkehr und Schifffahrt: Fr. 30
-f)
-Übrige Entscheide und Stellungnahmen der Kantonspolizei im Interesse
-von Privatpersonen, je nach Dringlichkeit der Arbeit: Fr. 35 bis 600
-Art. 12
-Spezialdienste
-1
-Für die nachstehenden besonderen Dienste werden folgende Gebühren erhoben:
-a) Verkehrsdienst ohne oder mit eingeschränktem Ordnungsdienst bei
-Veranstaltungen (Umzüge, Rennen, gewerbliche, sportliche oder kulturelle Anlässe, Feste, Versammlungen usw.), je Stunde und Beamten:
-Fr. 100; vaterländische, religiöse oder militärische Veranstaltungen, die
-von einer Gemeinde oder von einer anderen öffentlichen Körperschaft
-organisiert werden, sowie vom Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport anerkannte ausserdienstliche
-Anlässe sind gebührenfrei
-b) Begleitung von Spezialtransporten im Sinne der Strassenverkehrsgesetzgebung, je Stunde und Beamten: Fr. 100
-c) Begleitung von Geldtransporten, je Stunde und Beamten: Fr. 120
-d) Tauchereinsatz, je Stunde und Beamten: Fr. 120
-e) Einsatz eines Polizeihundes mit Führer, ab dem 4. Tag, bei grobem
-Verschulden ab dem 1. Tag, je Stunde und Beamten: Fr. 120
-f)
-Suche nach Fahrzeugen oder Schiffen, je Stunde und Beamten: Fr. 120
+<sup>2</sup> Für Fahrten ausserhalb des Kantons wird die Auslage pro Kilometer und Fahrzeug festgesetzt. Bei Benützung öffentlicher Verkehrsmittel entspricht die Auslage den tatsächlichen Fahrkosten.
 
-6
+<sup>3</sup> Für die Benützung von Wasserfahrzeugen wird ebenfalls eine Auslage erhoben.
 
-551.61
+###### Art. 11 Material
 
-Kantonspolizei, Gebühren – V
+<sup>1</sup> Das von der Kantonspolizei benützte Material stellt eine Auslage dar und wird zum Selbstkostenpreis fakturiert; die Pauschalen dieser Verordnung bleiben vorbehalten.
 
-g)
+###### Art. 12 Strafanzeigen
 
-Einsatz von Beamten für Such- und Rettungsaktionen zugunsten von
-Personen, ab dem 4. Tag, bei grobem Verschulden ab dem 1. Tag, je
-Stunde und Beamten: Fr. 100
-h) Beherbergung eines Hundes, pauschal: Fr. 20
-i)
-Abschleppen eines Fahrzeuges:
-1.
-am Tag: Fr. 240
-2.
-in der Nacht: Fr. 300
-j)
-Kontrolle von Passagieren, die bei grenzüberschreitenden Leerflügen
-einen Flugplatz auf freiburgischem Kantonsgebiet benützen:
-1.
-für die Kontrolle der Ausweispapiere, pauschal: Fr. 85
-2.
-für die Kontrolle der Ausweispapiere und die Zollkontrolle,
-pauschal: Fr. 120
-k) Übrige besondere Dienste, die hauptsächlich im Interesse von Privatpersonen erbracht werden, je Stunde und Beamten, Spezialisten oder zivilen Mitarbeiter: Fr. 100 bis 120
-2
-Bei besonderen Gefahren oder besonders schwierigen Arbeiten können die
-Gebühren nach Absatz 1 bis zum doppelten Betrag erhöht werden.
-Art. 13
-Alarme
-1
-Für Alarmanschlüsse bei der Kantonspolizei werden folgende Gebühren erhoben:
-a) einmalige Anschlussgebühr: Fr. 700
-b) Monatsabonnement: Fr. 75
-c) Erstellung der Einsatzunterlagen, je nach Arbeitsaufwand: Fr. 500 bis
-2500
-2
-Für die Erstellung von Einsatzunterlagen für Alarmsysteme, die nicht bei
-der Kantonspolizei angeschlossen sind, wird je nach Arbeitsaufwand eine
-Gebühr von 300 bis 750 Franken erhoben.
-3
-Für jeden Polizeieinsatz infolge eines durch eine Alarmanlage ausgelösten
-Fehlalarms werden, auch wenn die Anlage nicht bei der Polizei angeschlossen ist, folgende Gebühren erhoben:
-a) 1. Fehlalarm während eines Jahres: Fr. 120
-b) jeder weitere Fehlalarm innerhalb eines Kalenderjahres: Fr. 360
-Art. 14
-Verfahren
-1
-Die Gebühren werden von den zuständigen Diensten der Kantonspolizei gemäss den Richtlinien des Kommandanten fakturiert und erhoben.
-7
+<sup>1</sup> Für Sachverhaltsfeststellungen der Kantonspolizei, die zu einer Strafanzeige führen, werden Auslagen erhoben.
 
-551.61
+<sup>2</sup> Für das bei einem Verkehrsunfall benützte Material werden Auslagen erhoben.
 
-Kantonspolizei, Gebühren – V
+<sup>3</sup> Allfällige Kosten für das Nachfüllen von Löschgeräten sowie für den Ersatz von Material zur Bekämpfung der Verschmutzung durch Kohlenwasserstoffe werden getrennt in Rechnung gestellt.
 
-Wer eine so erhobene Gebühr dem Grundsatz oder dem Betrag nach bestreitet, kann innert zehn Tagen beim Kommandanten Einsprache erheben.
-3
-Gegen den Einspracheentscheid kann bei der Sicherheits-, Justiz- und Sportdirektion Beschwerde erhoben werden.
-2
+###### Art. 13 Verpflegungskosten des Polizeipersonals
 
-Art. 15
-Ermässigung und Erlass
-1
-Die Gebühren können von der Sicherheits-, Justiz- und Sportdirektion in
-den im Gesetz über die Verwaltungsrechtspflege vorgesehenen Fällen von
-Amtes wegen oder auf Antrag ermässigt oder erlassen werden.
-3bis
+<sup>1</sup> Verpflegungskosten von Beamtinnen und Beamten der Kantonspolizei stellen eine Gebühr dar. Sie werden zusammen mit dem Lohn vom Amt für Personal und Organisation zurückerstattet.
 
-Kosten für den Ordnungsdienst an Sportveranstaltungen
+###### Art. 14 Verpflegungskosten befragter Personen
 
-Art. 15a Bewilligungspflichtige Spiele
-1
-Für Leistungen zur Aufrechterhaltung von Sicherheit und Ordnung in Zusammenhang mit Spielen, die bewilligungspflichtig sind oder für bewilligungspflichtig erklärt werden können, wird pro verkaufte Eintrittskarte eine
-Gebühr von Fr. 1.50 erhoben.
-2
-Bei Spielen, die nach Artikel 3a Abs. 1, 1. Satz, des Konkordats bewilligungspflichtig sind, wird die Gebühr auf der Grundlage der Abrechnung der
-Gesamteintrittszahl der vergangenen Saison erhoben.
-3
-Bei Spielen, die nach Artikel 3a Abs. 1, 2. Satz, des Konkordats für bewilligungspflichtig erklärt werden können, wird die Gebühr auf der Grundlage der
-Abrechnung der Gesamteintrittszahl nach jedem bewilligungspflichtigen
-Spiel erhoben.
-4
-Die Artikel 2–4 dieser Verordnung gelten nicht für bewilligungspflichtige
-Spiele.
-4 Schlussbestimmungen
-Art. 16
-Aufhebung bisherigen Rechts
-1
-Der Beschluss vom 22. Dezember 1987 über die Gebühren der Kantonspolizei (SGF 551.61) wird aufgehoben.
-Art. 17
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2010 in Kraft.
+<sup>1</sup> Die Verpflegungskosten befragter Personen stellen eine Auslage dar und werden pauschal festgesetzt.
 
-8
+# 3 Verwaltungsgebühren
 
-551.61
+###### Art. 15 Verwaltungshandlungen
 
-Kantonspolizei, Gebühren – V
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-22.12.2009
-18.12.2012
-11.11.2013
-11.11.2013
-11.11.2013
-11.11.2013
-11.11.2013
-11.11.2013
-11.11.2013
-11.11.2013
-11.11.2013
-24.03.2014
-24.03.2014
-24.03.2014
-24.03.2014
-04.07.2016
-11.03.2022
-11.03.2022
+<sup>1</sup> Für nachstehende Verwaltungshandlungen werden Gebühren erhoben:
 
-Berührtes Element
-Erlass
-Art. 9
-Art. 2
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-Art. 9
-Art. 11
-Art. 12
-Art. 13
-Art. 1
-Art. 12
-Abschnitt 3bis
-Art. 15a
-Art. 8
-Art. 14 Abs. 3
-Art. 15 Abs. 1
+- a) Abgabe eines Arbeitsbuches gemäss der Bundesverordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen vom 19. Juni 1995 (Chauffeurverordnung, ARV 1)[^2] und der Bundesverordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen vom 6. Mai 1981 (ARV 2)[^3];
+- b) Befreiung von der Pflicht, ein Arbeitsbuch gemäss ARV 1[^4] oder ARV 2[^5] oder eine Arbeitgeberkontrolle zu führen;
+- c) Bewilligung für eine private Organisation für vorübergehende Strassenverkehrs‑ oder Schifffahrtsbeschränkungen, je nach Ausmass und Dauer der Einschränkung;
+- d) Übrige Entscheide und Stellungnahmen der Kantonspolizei im Interesse von Privatpersonen, je nach Arbeitsaufwand.
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
+###### Art. 16 Bestätigungen und andere Auskünfte
 
-Inkrafttreten
-01.01.2010
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.05.2014
-01.05.2014
-01.05.2014
-01.05.2014
-01.10.2016
-01.02.2022
-01.02.2022
+<sup>1</sup> Für Bestätigungen und andere Auskünfte der Kantonspolizei wird eine Pauschalgebühr erhoben; anderslautende Bestimmungen des Gesetzes über die Information und den Zugang zu Dokumenten (InfoG) bleiben vorbehalten.
 
-Quelle (ASF seit 2002)
-2009_146
-2012_129
-2013_114
-2013_114
-2013_114
-2013_114
-2013_114
-2013_114
-2013_114
-2013_114
-2013_114
-2014_030
-2014_030
-2014_030
-2014_030
-2016_092
-2022_030
-2022_030
+###### Art. 17 Kopien
 
-Inkrafttreten
-01.01.2010
-01.05.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.10.2016
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2014
-01.05.2014
-01.01.2014
-01.02.2022
-01.02.2022
-01.05.2014
-01.05.2014
+<sup>1</sup> Für Kopien von Aktenstücken, die von der Kantonspolizei ausgehändigt werden, wird eine Gebühr erhoben. Für Kopien, die für Versicherungen bestimmt sind, wird zusätzlich eine Pauschalgebühr fakturiert.
 
-Quelle (ASF seit 2002)
-2009_146
-2014_030
-2013_114
-2013_114
-2013_114
-2013_114
-2013_114
-2016_092
-2012_129
-2013_114
-2013_114
-2013_114
-2014_030
-2013_114
-2022_030
-2022_030
-2014_030
-2014_030
+<sup>2</sup> Kopien für Organe der Sozialversicherungen sind gebührenfrei.
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Art. 1
-Art. 2
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-Art. 8
-Art. 9
-Art. 9
-Art. 11
-Art. 12
-Art. 12
-Art. 13
-Art. 14 Abs. 3
-Art. 15 Abs. 1
-Abschnitt 3bis
-Art. 15a
+# 4 Kosten für Leistungen an Sportveranstaltungen und unbewilligten Veranstaltungen
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
+###### Art. 18 Bewilligungspflichtige Spiele
 
-Beschluss
-22.12.2009
-24.03.2014
-11.11.2013
-11.11.2013
-11.11.2013
-11.11.2013
-11.11.2013
-04.07.2016
-18.12.2012
-11.11.2013
-11.11.2013
-11.11.2013
-24.03.2014
-11.11.2013
-11.03.2022
-11.03.2022
-24.03.2014
-24.03.2014
+<sup>1</sup> Für Ordnungs- und Schutzdienste bei Spielen, die bewilligungspflichtig sind oder dazu erklärt werden können, wird pro verkaufte Eintrittskarte eine Gebühr erhoben.
 
-9
+<sup>2</sup> Bei Spielen, die nach Artikel 3a Abs. 1, 1. Satz, des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007 (das Konkordat)[^6] bewilligungspflichtig sind, wird die Gebühr auf der Grundlage der Abrechnung der Gesamteintrittszahl der vergangenen Saison erhoben.
+
+<sup>3</sup> Bei Spielen, die nach Artikel 3a Abs. 1, 2. Satz, des Konkordats[^7] für bewilligungspflichtig erklärt werden können, wird die Gebühr auf der Grundlage der Abrechnung der Gesamteintrittszahl nach jedem bewilligungspflichtigen Spiel erhoben.
+
+<sup>4</sup> Die Artikel 7, 10 und 11 dieser Verordnung gelten nicht für bewilligungspflichtige Spiele.
+
+###### Art. 19 Sportveranstaltungen
+
+<sup>1</sup> Für Einsätze bei Sportveranstaltungen wird eine Gebühr pro Stunde und Beamtin oder Beamten der Kantonspolizei erhoben.
+
+###### Art. 20 Unbewilligte Veranstaltungen
+
+<sup>1</sup> Für Verkehrs-, Ordnungs- und/oder Schutzdienste bei unbewilligten Veranstaltungen wird eine Gebühr pro Stunde und Beamtin oder Beamten der Kantonspolizei erhoben.
+
+# 5 Besondere Leistungen
+
+###### Art. 21 Leistungen auf Antrag
+
+<sup>1</sup> Für die nachstehenden Leistungen werden Gebühren erhoben:
+
+- a) Zustellungen und Vorführbefehle der Betreibungsämter, mit oder ohne Ortsverschiebung;
+- b) Materielle Zustellungs- und Vollzugshandlungen bei einem gerichtlichen Entscheid oder einer Verfügung (Ausweisung einer Mieterin oder eines Mieters, Transport von Personen, die fürsorgerisch untergebracht wurden usw.), unter Vorbehalt der Massnahmen, die in einem Strafverfahren ergriffen werden;
+- c) Einzug von Kontrollschildern;
+- d) Informatikarbeiten, Beitrag zu Datenspeicherplatz;
+- e) Einrichtung eines temporären Alarms oder Durchführung einer technischen Kontrolle.
+
+###### Art. 22 Einstellkosten
+
+<sup>1</sup> Für das Einstellen von Fahrzeugen, Schiffen und Materialien in den Räumen des Staates werden Auslagen erhoben.
+
+<sup>2</sup> Für das Einstellen aller anderen Gegenstände oder Materialien wird der monatliche Preis nach dem Selbstkostenpreis pro Quadratmeter festgesetzt.
+
+###### Art. 23 Alarme
+
+<sup>1</sup> Die Kantonspolizei erhebt Gebühren für Alarmanschlüsse. Die Kosten umfassen die einmalige Anschlussgebühr, das Monatsabonnement und die Erstellung der Einsatzunterlagen, je nach Arbeitsaufwand.
+
+<sup>2</sup> Für die Erstellung von Einsatzunterlagen für Alarmsysteme, die nicht bei der Kantonspolizei angeschlossen sind, wird eine Gebühr je nach Arbeitsaufwand erhoben.
+
+<sup>3</sup> Für jeden Polizeieinsatz infolge eines durch eine Alarmanlage ausgelösten Fehlalarms wird eine Gebühr erhoben, auch wenn die Anlage nicht bei der Polizei angeschlossen ist.
+
+# 6 Verfahren und Rechtsmittel
+
+###### Art. 24 Verfahren
+
+<sup>1</sup> Die Kosten werden von den zuständigen Diensten der Kantonspolizei gemäss den Richtlinien der Kommandantin oder des Kommandanten fakturiert und erhoben.
+
+<sup>2</sup> Wer so erhobene Kosten dem Grundsatz oder dem Betrag nach bestreitet, kann innert zehn Tagen bei der Kommandantin oder beim Kommandanten Einsprache erheben.
+
+<sup>3</sup> Gegen den Einspracheentscheid kann innert 30 Tagen bei der Sicherheits‑, Justiz- und Sportdirektion (die SJSD) Beschwerde erhoben werden.
+
+###### Art. 25 Ermässigung und Erlass
+
+<sup>1</sup> Die Kosten können von der SJSD in den im Gesetz über die Verwaltungsrechtspflege vorgesehenen Fällen von Amtes wegen oder auf Antrag ermässigt oder erlassen werden.
+
+# A1 ANHANG 1 – Beträge der von der Kantonspolizei erhobenen Kosten (Art. 7 Abs. 1 und Art. 8 Abs. 2)
+
+###### Art. A1-1 Allgemeine Grundleistungen (Art. 8–14)
+
+<sup>1</sup> Für die allgemeinen Grundleistungen gelten die folgenden Beträge:
+
+| Artikel | Kosten | Betrag (Fr.) |
+|---|---|---|
+| 8 Abs. 1 | **Einsatz Beamtin/Beamter Kantonspolizei** (pro Stunde und Person) | 120 |
+| 8 Abs. 2 | **Spezialdienste** |  |
+|  | – Verkehrsdienst mit oder ohne eingeschränktem Ordnungsdienst bei Veranstaltungen (Umzüge, Rennen, gewerbliche, sportliche oder kulturelle Anlässe, Feste, Versammlungen usw.) (pro Stunde und Beamtin/Beamten) | 120 |
+|  | – Transport und Begleitung von Personen (pro Stunde und Beamtin/Beamten) | 120 |
+|  | – Von spezialisierten Diensten durchgeführte Expertisen (pro Stunde und Beamtin/Beamten) | 200 |
+|  | – Begleitung von Spezialtransporten im Sinne der Strassenverkehrsgesetzgebung (pro Stunde und Beamtin/Beamten) | 120 |
+|  | – Begleitung von Geldtransporten (pro Stunde und Beamtin/Beamten) | 120 |
+|  | – Taucheinsatz (pro Stunde und Beamtin/Beamten) | 120 |
+|  | – Einsatz eines Polizeihundes mit Führer/in, *ab dem 4. Tag, bei grober Fahrlässigkeit jedoch ab dem 1. Tag* (pro Stunde und Beamtin/Beamten) | 120 |
+|  | – Suche nach Fahrzeugen oder Schiffen und ihre Bergung (pro Stunde und Beamtin/Beamten) | 120 |
+|  | – Einsatz von Beamtinnen/Beamten für die Suche nach und die Rettung von Personen, *ab dem 4. Tag, bei grober Fahrlässigkeit jedoch ab dem 1. Tag* (pro Stunde und Beamtin/Beamten) | 120 |
+|  | – Beherbergung eines Hundes | 20 |
+|  | – Abschleppen eines Fahrzeuges am Tag | 240 |
+|  | – Abschleppen eines Fahrzeuges in der Nacht | 300 |
+|  | – Übrige Spezialdienste, die hauptsächlich im Interesse von Privatpersonen erbracht werden (pro Stunde und Beamtin/Beamten) | 120 |
+| 9 | **Erstellung und Übermittlung von Berichten** (nach Zeitaufwand) | 60 bis 500 |
+| 10 Abs. 1 | **Fahrkosten** |  |
+|  | – Benützung von Fahrzeugen im Kanton (pro Fahrt und Fahrzeug) | 60 |
+|  | – Benützung von Fahrzeugen ausserhalb des Kantons (pro km und Fahrzeug) | 1.50 |
+| 10 Abs. 3 | **Benützung von Wasserfahrzeugen** |  |
+|  | – leichtes Boot (pro Stunde) | 70 |
+|  | – Polizeiliches Motorboot (pro Stunde) | 210 |
+| 12 Abs. 1 | **Strafanzeigen** |  |
+|  | – Kontrolle mit einem Alkoholtestgerät | 50 |
+|  | – Wägen eines Fahrzeugs | 60 |
+|  | – Drogentest | 50 |
+|  | – CBD-Test | 5 |
+|  | – Kontrolle mit einem Alkoholmessgerät | 100 |
+|  | – Bestandsaufnahme | 60 |
+|  | – Wangenschleimhautabstrich | 360 |
+|  | – DNA-Spurenanalyse | 840 |
+|  | – Test zur Abklärung einer Vergewaltigung | 190 |
+|  | – Videoaufnahme (gefilmte Einvernahme, Rekonstruierung usw.) | 60 |
+| 12 Abs. 2 | **Benützung von Material bei einem Verkehrsunfall** | 60 |
+| 14 | **Verpflegungskosten befragter Personen** | 10 |
+
+###### Art. A1-2 Verwaltungsgebühren (Art. 15–17)
+
+<sup>1</sup> Für die Verwaltungsgebühren gelten die folgenden Beträge:
+
+| **Artikel** | **Gebühren** | **Betrag** (Fr.) |
+|---|---|---|
+| 15 | **Verwaltungshandlungen** |  |
+|  | – Abgabe eines Arbeitsbuches ARV1[^8] | 24 |
+|  | – Abgabe eines Arbeitsbuches ARV2[^9] | 17 |
+|  | – Befreiung von der Pflicht, ein Arbeitsbuch ARV oder eine Arbeitgeberkontrolle zu führen | 35 |
+|  | – Bewilligung für ein privates Organ für vorübergehende Strassenverkehrs‑ oder Schifffahrtsbeschränkungen (je nach Ausmass und Dauer der Einschränkungen) | 120–960 |
+|  | – Übrige Entscheide und Stellungnahmen der Kantonspolizei im Interesse von Privatpersonen (je nach Arbeitsaufwand) | 35–600 |
+| 16 | **Bestätigungen und andere Auskünfte** | 35 |
+| 17 | **Kopien** |  |
+|  | – Fotokopien | 1 |
+|  | – grossformatiger Plan | 80 |
+|  | – Fotokopien für Versicherungen (Grundpauschale) | 35 |
+
+###### Art. A1-3 Kosten für den Ordnungsdienst an Sportveranstaltungen und unbewilligten Veranstaltungen (Art. 18–20)
+
+<sup>1</sup> Für Leistungen in Zusammenhang mit Sportveranstaltungen und unbewilligten Veranstaltungen gelten die folgenden Beträge:
+
+| **Artikel** | **Kosten** | **Betrag (Fr.)** |
+|---|---|---|
+| 18 | Bewilligungspflichtige Spiele und Spiele, die für bewilligungspflichtig erklärt werden können (pro verkaufte Eintrittskarte) | 1.50 |
+| 19 | Sportveranstaltungen (pro Stunde und Beamtin/Beamten) | 120 |
+| 20 | Unbewilligte Veranstaltungen (pro Stunde und Beamtin/Beamten) | 120 |
+
+###### Art. A1-4 Besondere Leistungen (Art. 21–23)
+
+<sup>1</sup> Für die besonderen Leistungen gelten die folgenden Beträge:
+
+| Artikel | Kosten | Betrag (Fr.) |
+|---|---|---|
+| 21 | **Leistungen auf Antrag** |  |
+|  | – Zustellungen und Vorführbefehle der Betreibungsämter mit Ortsverschiebung | 100 |
+|  | – Zustellungen und Vorführbefehle der Betreibungsämter ohne Ortsverschiebung | 35 |
+|  | – Materielle Zustellungs- und Vollzugshandlungen bei einem gerichtlichen Entscheid oder einer Verfügung (Ausweisung einer Mieterin / eines Mieters, Transport von Personen, die fürsorgerisch untergebracht wurden, usw.), unter Vorbehalt der Massnahmen, die in einem Strafverfahren ergriffen werden | 60 |
+|  | – Einzug von Kontrollschildern | 85 |
+|  | – Informatikarbeiten, Beitrag zu Datenspeicherplatz (pro Gerät) | 300 |
+|  | – Einrichtung eines temporären Alarmes oder Durchführung einer technischen Kontrolle (pro Leistung) | 120 |
+| 22 Abs. 1 | **Einstellung (pro Tag)** |  |
+|  | *Fahrrad* |  |
+|  | – vom 1. bis zum 30. Einstelltag | 2 |
+|  | – ab dem 31. Tag | 0.50 |
+|  | *Motorfahrrad* |  |
+|  | – vom 1. bis zum 30. Einstelltag | 5 |
+|  | – ab dem 31. Tag | 1 |
+|  | *Motorrad oder Motorroller* |  |
+|  | – vom 1. bis zum 30. Einstelltag | 7 |
+|  | – ab dem 31. Tag | 1.50 |
+|  | *Motorfahrzeug bis 3,5 t* |  |
+|  | – vom 1. bis zum 30. Einstelltag | 10 |
+|  | – ab dem 31. Tag | 3 |
+|  | *Motorfahrzeug über 3,5 t* |  |
+|  | – vom 1. bis zum 30. Einstelltag | 35 |
+|  | – ab dem 31. Tag | 15 |
+|  | *Anhänger (je nach Grösse)* |  |
+|  | – vom 1. bis zum 30. Einstelltag | 10–40 |
+|  | – ab dem 31. Tag | 3–12 |
+|  | *Andere Fahrzeuge sowie Schiffe (je nach Grösse)* |  |
+|  | – vom 1. bis zum 30. Einstelltag | 10–40 |
+|  | – ab dem 31. Tag | 3–12 |
+| 23 Abs. 2 | **Alarme** |  |
+|  | – Einmalige Anschlussgebühr | 700 |
+|  | – Monatsabonnement | 75 |
+|  | – Erstellung der Einsatzunterlagen (je nach Arbeitsaufwand) | 500–2500 |
+| 23 Abs. 2 | **Erstellung von Einsatzunterlagen für Alarmsysteme, die nicht bei der Kantonspolizei angeschlossen sind** | 300–750 |
+| 23 Abs. 3 | **Polizeieinsatz infolge eines durch eine Alarmanlage ausgelösten Fehlalarms** |  |
+|  | – 1. Fehlalarm während eines Jahres | 120 |
+|  | – 2. Fehlalarm im gleichen Jahr | 360 |
+
+2025_107
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 15.12.2025 | Erlass | Grunderlass | 01.01.2026 | 2025_107 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 15.12.2025 | 01.01.2026 | 2025_107 |
+
+[^1]: SGF 551.1
+[^2]: SR 822.221
+[^3]: SR 822.222
+[^4]: SR 822.221
+[^5]: SR 822.222
+[^6]: SGF 559.71
+[^7]: SGF 559.71
+[^8]: SR 822.221
+[^9]: SR 822.222
