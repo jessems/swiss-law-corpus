@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/702"
 title: "Ordinanza del 31 ottobre 2018 concernente il sistema d'informazione sugli antibiotici nella medicina veterinaria (O-SIAMV)"
 short: "O-SIAMV"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2018-702-20240101-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2018-702-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente il sistema d’informazione sugli antibiotici <br>nell
 
 (O-SIAMV)
 
-del 31 ottobre 2018 (Stato 1° gennaio 2024)
+del 31 ottobre 2018 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -279,7 +279,7 @@ Allegato
 #### 2.1.2 Azienda di detenzione di animali da reddito a cui è dispensato oppure ai cui animali è somministrato l’antibiotico
 
 - 1. Nome e indirizzo
-- 2. Numero BDTA oppure, per detenzioni senza numero BDTA, numero SI AMV
+- 2. Numero BDTA o numero d’identificazione del Registro delle imprese e degli stabilimenti (numero RIS) oppure, per detenzioni senza uno di questi numeri, numero SI AMV
 
 #### 2.1.3 Terapia di gruppo per via orale
 
@@ -350,7 +350,7 @@ Allegato
 
 ##### 2.1.6.1 Animale a cui deve essere somministrato l’antibiotico
 
-- 1. Specie animale
+- 1. Categoria di utilizzo
 
 ##### 2.1.6.2 Dati sulla prescrizione, sulla dispensazione e sull’uso dell’antibiotico
 
@@ -358,6 +358,12 @@ Allegato
 - 2. Data della dispensazione
 - 3. Denominazione del preparato
 - 4. Quantità dispensata
+- 5. Indicazione
+- 6.
+  Almeno due delle tre indicazioni seguenti:
+  - – dosaggio giornaliero per animale
+  - – numero di animali trattati
+  - – numero dei giorni di trattamento
 
 #### 2.1.7 Dati comparativi
 
@@ -421,33 +427,33 @@ Allegato
 [^2]: RS 817.0
 [^3]: RS 910.1
 [^4]: RS 916.40
-[^5]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
-[^6]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
+[^5]: Nuovo testo giusta la cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
+[^6]: Nuovo testo giusta la cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
 [^7]: RS 812.212.1
-[^8]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
-[^9]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
+[^8]: Nuovo testo giusta la cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
+[^9]: Nuovo testo giusta la cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
 [^10]: RS 916.404.1
-[^11]: Nuovo testo giusta l’all. 3 n. II 4 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
-[^12]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
-[^13]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
-[^14]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
+[^11]: Nuovo testo giusta l’all. 3 cifra II n. 4 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^12]: Nuovo testo giusta la cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
+[^13]: Nuovo testo giusta la cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
+[^14]: Nuovo testo giusta la cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
 [^15]: RS 431.031
 [^16]: RS 431.903
-[^17]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
+[^17]: Nuovo testo giusta la cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
 [^18]: RS 919.117.71
 [^19]: RS 916.408
-[^20]: Introdotto dall’all. 4 n. II 3 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^20]: Introdotto dall’all. 4 cifra II n. 3 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
 [^21]: RS 811.117.3
-[^22]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
+[^22]: Introdotto dalla cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
 [^23]: RS 431.01
-[^24]: Nuovo testo giusta l’all. 2 n. II 102 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^24]: Nuovo testo giusta l’all. 2 cifra II n. 102 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^25]: RS 235.1
 [^26]: RS 235.11
-[^27]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
-[^28]: Nuovo testo giusta l’all. 2 n. II 38 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^27]: Nuovo testo giusta la cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
+[^28]: Nuovo testo giusta l’all. 2 cufra II n. 38 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
 [^29]: RS 128.1
 [^30]: RS 152.1
-[^31]: Nuovo testo giusta l’all. 4 n. II 3 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
-[^32]: Introdotto dal n. III 3 dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^31]: Nuovo testo giusta l’all. 4 cifra II n. 3 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^32]: Introdotto dalla cifra III n. 3 dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
 [^33]: Le mod. possono essere consultate alla RU 2018 4353.
 [^34]: Il codice ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) è disponibile in inglese (versione ufficiale) sul sito Internet del WHO Collaborating Centre for Drug Statistics Methodology al seguente indirizzo: www.whocc.no/ATCvet > ATCvet Index
