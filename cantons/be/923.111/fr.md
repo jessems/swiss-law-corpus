@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "923.111"
 title: "Verordnung über die Fischerei"
 lang: "fr"
-version: "2024-02-01"
-source: "https://www.lexfind.ch/tolv/253663/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257048/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19545"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la pêche (OPê)
-du 20.09.1995 (état au 01.02.2024)
+du 20.09.1995 (état au 01.01.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 32, 41, 67, alinéa 3 ainsi que 68 de la loi du 21 juin 1995 sur la
@@ -86,40 +86,24 @@ son embouchure dans l’Aar,
 Les cours d’eau et tronçons de cours d’eau suivants peuplés principalement
 de poissons nobles sont des eaux soumises à patente:
 1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
 
 l’Aar, du barrage de Räterichsboden jusqu’à son embouchure dans le lac
 de Brienz,
-la Birse, de sa source jusqu’à la frontière entre les cantons de Berne et du
-Jura,
-l’Emme, de l’embouchure du Bärselbach (Kemmeriboden) jusqu’à la frontière entre les cantons de Berne et de Soleure,
-l’Engstligen,
-la Fildrich,
-le ruisseau des Fenils (Grischbach),
-la Gürbe,
-l’Ilfis, en aval de l’embouchure du Hämelbach (Kröschenbrunnen),
-la Kander,
-la Kiene avec le Gornerenbach et le Spiggenbach,
-la Kirel,
-le Lombach,
-les Lütschines blanche, noire et réunies (sans la Lütschine de Sefinen),
-le Narrenbach,
-le Reichenbach près de Meiringen,
-la Sarine, de la frontière entre les cantons du Valais et de Berne jusqu’à la
+2. * la Birse, sur le territoire du canton de Berne,
+3. l’Emme, de l’embouchure du Bärselbach (Kemmeriboden) jusqu’à la frontière entre les cantons de Berne et de Soleure,
+4. l’Engstligen,
+5. la Fildrich,
+6. le ruisseau des Fenils (Grischbach),
+7. la Gürbe,
+8. l’Ilfis, en aval de l’embouchure du Hämelbach (Kröschenbrunnen),
+9. la Kander,
+10. la Kiene avec le Gornerenbach et le Spiggenbach,
+11. la Kirel,
+12. le Lombach,
+13. les Lütschines blanche, noire et réunies (sans la Lütschine de Sefinen),
+14. le Narrenbach,
+15. le Reichenbach près de Meiringen,
+16. la Sarine, de la frontière entre les cantons du Valais et de Berne jusqu’à la
 frontière entre les cantons de Berne et de Vaud,
 
 3
@@ -666,6 +650,7 @@ Décision
 06.12.2023
 06.12.2023
 06.12.2023
+17.09.2025
 
 10
 Entrée en vigueur
@@ -682,6 +667,7 @@ Entrée en vigueur
 01.02.2024
 01.02.2024
 01.02.2024
+01.01.2026
 
 Elément
 
@@ -702,6 +688,7 @@ Annexe 2
 Art. 8 al. 1, a
 Art. 8 al. 1, b
 Art. 8 al. 1, c
+Art. 2 al. 2, 2.
 
 modifié
 titre modifié
@@ -716,6 +703,7 @@ introduit
 modifié
 modifié
 modifié
+modifié
 
 19-081
 19-081
@@ -730,6 +718,7 @@ modifié
 24-009
 24-009
 24-009
+25-077
 
 11
 
@@ -747,6 +736,7 @@ Art. 1 al. 4
 Art. 2
 Art. 2 al. 1, 5.
 Art. 2 al. 1, 6.
+Art. 2 al. 2, 2.
 Art. 2 al. 2, 17.
 Art. 3 al. 2
 Art. 5
@@ -780,7 +770,6 @@ Art. 15 al. 1
 Art. 15 al. 1
 Titre T1
 Art. T1-1
-Titre A1
 
 20.09.1995
 22.10.2003
@@ -789,6 +778,7 @@ Titre A1
 26.08.2009
 16.10.2019
 16.10.2019
+17.09.2025
 16.10.2019
 16.10.2019
 26.08.2009
@@ -822,7 +812,6 @@ Titre A1
 16.10.2019
 26.08.2009
 26.08.2009
-30.01.2002
 
 Entrée en vigueur
 01.01.1996
@@ -832,6 +821,7 @@ Entrée en vigueur
 01.11.2009
 01.01.2020
 01.01.2020
+01.01.2026
 01.01.2020
 01.01.2020
 01.11.2009
@@ -865,7 +855,6 @@ Entrée en vigueur
 01.01.2020
 01.11.2009
 01.11.2009
-01.04.2002
 
 Modification
 
@@ -882,6 +871,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 introduit
 titre modifié
@@ -911,7 +901,6 @@ modifié
 modifié
 introduit
 introduit
-introduit
 
 95-63
 03-97
@@ -920,6 +909,7 @@ introduit
 09-93
 19-081
 19-081
+25-077
 19-081
 19-081
 09-93
@@ -953,7 +943,6 @@ introduit
 19-081
 09-93
 09-93
-02-12
 
 923.111
 
@@ -963,6 +952,7 @@ Elément
 
 Décision
 
+Titre A1
 Titre A1
 Art. A1-0
 Art. A1-0
@@ -977,6 +967,7 @@ Art. A1-4
 Art. A1-4 al. 1
 Annexe 2
 
+30.01.2002
 16.10.2019
 30.01.2002
 16.10.2019
@@ -992,6 +983,7 @@ Annexe 2
 16.10.2019
 
 Entrée en vigueur
+01.04.2002
 01.01.2020
 01.04.2002
 01.01.2020
@@ -1010,6 +1002,7 @@ Modification
 
 Référence ROB
 
+introduit
 abrogé
 introduit
 abrogé
@@ -1024,6 +1017,7 @@ abrogé
 modifié
 introduit
 
+02-12
 19-081
 02-12
 19-081
