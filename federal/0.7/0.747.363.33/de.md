@@ -4,8 +4,8 @@ sr: "0.747.363.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/128_128_128"
 title: "Internationales Übereinkommen vom 1. November 1974 zum Schutz des menschlichen Lebens auf See"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20250101-de-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen von 1974 <br>zum Schutz des menschlichen Lebens a
 
 Abgeschlossen in London am 1. November 1974 <br>Von der Bundesversammlung genehmigt am 9. Juni 1981[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 1. Oktober 1981 <br>In Kraft getreten für die Schweiz am 1. Januar 1982
 
-(Stand am 1. Januar 2025)
+(Stand am 1. Januar 2026)
 
 Die Vertragsregierungen
 
@@ -348,5 +348,5 @@ Geltungsbereich am 7. September 2021
 
 [^1]: AS 1982 127
 [^2]: SR 0.747.363.32
-[^3]: Dieser Anhang und seine Änderungen sind in der AS nicht veröffentlicht (AS 1984 256; 1985 1606; 1987 1050; 1990 595, 596; 1993 2513; 1997 463; 2024 618; 2025 286). Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrts-Organisation (IMO): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx eingesehen werden. Die französischen Texte sowie eine konsolidierte englische Version können beim Schweizerischen Seeschifffahrtsamt, Elisabethenstrasse 31, 4010 Basel, eingesehen werden.
+[^3]: Dieser Anhang und seine Änderungen sind in der AS nicht veröffentlicht (AS 1984 256; 1985 1606; 1987 1050; 1990 595, 596; 1993 2513; 1997 463; 2024 618; 2025 286, 847). Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrts-Organisation (IMO): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx eingesehen werden. Die französischen Texte sowie eine konsolidierte englische Version können beim Schweizerischen Seeschifffahrtsamt, Elisabethenstrasse 33, 4010 Basel, eingesehen werden.
 [^4]: SR 0.120
