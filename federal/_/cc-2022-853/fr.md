@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/853"
 title: "Ordonnance du SEFRI du 20 décembre 2022 sur la formation professionnelle initiale d’électricienne de réseau / électricien de réseau avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/853/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2022-853-20240401-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/853/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-853-20260101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’électricienne de réseau / électricien de réseau <br>avec certificat fédéral de capacité (CFC)
 
-du 20 décembre 2022 (État le 1<sup>er</sup> avril 2024)
+du 20 décembre 2022 (État le 1<sup>er</sup> janvier 2026)
 
 | 47421 | Électricienne de réseau CFC / Électricien de réseau CFC Netzelektrikerin EFZ / Netzelektriker EFZ Elettricista per reti di distribuzione AFC |
 |---|---|
@@ -148,7 +148,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -181,7 +181,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^7] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -245,13 +245,13 @@ L’école professionnelle documente les prestations de la personne en formation
 
 ###### Art. 15 Dossier des prestations fournies durant les cours interentreprises
 
-<sup>1</sup> Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme d’un contrôle de compétence effectué après les cours suivants:
+<sup>1</sup>
 
-pour le domaine spécifique énergie: cours 3, 5, 6, 7, 9 et 10;
+Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme d’un contrôle de compétence effectué après les cours suivants:
 
-pour le domaine spécifique télécommunications: cours 2, 3, 5, 6, 7, 8, 9 et 10;
-
-pour le domaine spécifique lignes de contact: cours 3, 7, 8 et 9.
+- a. pour le domaine spécifique énergie: cours 3, 5, 6, 7, 9 et 10;
+- b. pour le domaine spécifique télécommunications: cours 2, 3, 5, 6, 7, 8, 9 et 10;
+- c. pour le domaine spécifique lignes de contact: cours 3, 7, 8 et 9.
 
 <sup>2</sup> Les contrôles de compétence sont sanctionnés par des notes. Celles-ci sont prises en compte pour le calcul de la note d’expérience.
 
@@ -279,18 +279,19 @@ Les procédures de qualification visent à démontrer que les compétences opér
 
 La procédure de qualification avec examen final porte sur les compétences opérationnelles dans les domaines de qualification ci-après selon les modalités suivantes:
 
-- a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 16 heures; les règles suivantes s’appliquent:
-- 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
-- 2. la personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation,
-- 3. le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aide,
-- 4. le domaine de qualification porte sur les domaines de compétences opérationnelles ci-après et l’entretien professionnel d’une durée de 30 minutes, assortis des pondérations suivantes:
+- a.
+  travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 16 heures; les règles suivantes s’appliquent:
+  - 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
+  - 2. la personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation,
+  - 3. le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aide,
+  - 4. le domaine de qualification porte sur les domaines de compétences opérationnelles ci-après et l’entretien professionnel d’une durée de 30 minutes, assortis des pondérations suivantes:
 
-| Point d’appré-ciation | Domaine de compétences opérationnelles | Pondération |
+| Point d’appréciation | Domaine de compétences opérationnelles | Pondération |
 |---|---|---|
 | 1 | Préparation des travaux d’infrastructure de réseau Construction de l’infrastructure de réseau Montage, raccordement et démontage des équipements de l’infrastructure de réseau Entretien et exploitation de l’infrastructure de réseau Clôture des travaux d’infrastructure de réseau | 80 % |
 | 2 | Entretien professionnel | 20 % |
 
-- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -330,7 +331,7 @@ La note d’expérience correspond à la moyenne, arrondie à la première déci
 
 <sup>3</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus l’enseignement des connaissances professionnelles, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
 
-- [tab] <sup>4</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau les deux derniers cours interentreprises évalués, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
+<sup>4</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau les deux derniers cours interentreprises évalués, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
 
 ###### Art. 21 Qualifications acquises hors du cadre d’une filière de formation réglementée (cas particulier)
 
@@ -391,17 +392,22 @@ Elle est notamment chargée des tâches suivantes:
 - b. identifier les développements qui requièrent une modification de l’ordonnance et demander à l’organisation du monde du travail compétente de proposer au SEFRI les modifications voulues;
 - c. identifier les développements qui requièrent une adaptation du plan de formation et proposer à l’organisation du monde du travail compétente d’effectuer les adaptations voulues;
 - d. prendre position sur les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives à la procédure de qualification avec examen final.
-- **Art. 24** Organe responsable et organisation des cours interentreprises
-- [tab] <sup>1</sup> L’organe responsable des cours interentreprises est l’organisme de formation professionnelle des électriciens de réseau.
-- [tab] <sup>2</sup> Les cantons peuvent, en concertation avec les organisations du monde du travail compétentes, confier l’organisation des cours interentreprises à une autre institution, notamment si la qualité ou l’organisation de ces cours ne peuvent plus être assurées.
-- [tab] <sup>3</sup> Ils déterminent l’organisation et le déroulement des cours interentreprises avec l’organe responsable.
-- [tab] <sup>4</sup> Les autorités cantonales compétentes ont accès aux cours en tout temps.
+
+###### Art. 24 Organe responsable et organisation des cours interentreprises
+
+<sup>1</sup> L’organe responsable des cours interentreprises est l’organisme de formation professionnelle des électriciens de réseau.
+
+<sup>2</sup> Les cantons peuvent, en concertation avec les organisations du monde du travail compétentes, confier l’organisation des cours interentreprises à une autre institution, notamment si la qualité ou l’organisation de ces cours ne peuvent plus être assurées.
+
+<sup>3</sup> Ils déterminent l’organisation et le déroulement des cours interentreprises avec l’organe responsable.
+
+<sup>4</sup> Les autorités cantonales compétentes ont accès aux cours en tout temps.
 
 # Section 11 Dispositions finales
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 30 mai 2013 sur la formation professionnelle initiale d’électricienne de réseau / électricien de réseau avec certificat fédéral de capacité (CFC)[^9] est abrogée.
+L’ordonnance du SEFRI du 30 mai 2013 sur la formation professionnelle initiale d’électricienne de réseau / électricien de réseau avec certificat fédéral de capacité (CFC)[^11] est abrogée.
 
 ###### Art. 26 Dispositions transitoires et première application de dispositions particulières
 
@@ -420,7 +426,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> février 2023.
 [^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^4]: RS 822.115
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^6]: RS 412.101.241
-[^7]: Le plan de formation du 20 décembre 2022 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^8]: RS 412.101.241
-[^9]: [RO 2013 2395;2017 7331 ch. I 142 et II 142]
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: Le plan de formation du 20 décembre 2022 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: [RO 2013 2395;2017 7331 ch. I 142 et II 142]
