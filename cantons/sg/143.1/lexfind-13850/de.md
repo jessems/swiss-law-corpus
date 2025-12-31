@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.1"
 title: "Personalgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.1/versions/2504/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.1/versions/3811/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13850"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalgesetz
 
 (PersG)
 
-vom 25.01.2011 (Stand 01.01.2019)
+vom 25.01.2011 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -53,11 +53,11 @@ als Gesetz:[^2]
 
 <sup>2</sup> Er achtet und schützt die Persönlichkeit der Mitarbeiterinnen und Mitarbeiter und nimmt auf deren Gesundheit Rücksicht.
 
-###### Art. 4 b) Leitbild
+###### Art. 4 b) Instrumente\*
 
-<sup>1</sup> Die Regierung erlässt ein Leitbild über die Personalpolitik.
+<sup>1</sup> Die Regierung und die selbständigen öffentlich-rechtlichen Anstalten nach Art. 2 Abs. 2 Ziff. 1 dieses Erlasses schaffen Instrumente zur Gestaltung und Umsetzung der Personalpolitik und sorgen für eine stufengerechte Personal- und Führungsentwicklung.\*
 
-<sup>2</sup> Sie schafft die notwendigen Voraussetzungen für die Umsetzung des Leitbildes und überprüft es regelmässig.
+<sup>2</sup> Sie überprüfen die Umsetzung der Personalpolitik regelmässig.\*
 
 ###### Art. 5 Sozialpartnerschaft a) Grundsatz
 
@@ -75,6 +75,7 @@ als Gesetz:[^2]
 
 - a) Änderungen dieses Erlasses;
 - b) Erlass und Änderungen von Verordnungsrecht und weiteren Ausführungsbestimmungen zu diesem Erlass;
+- b<sup>bis</sup>)\* Entwicklungen im Lohnsystem;
 - c) Umstrukturierung der Staatsverwaltung;
 - d) Übertragung von Teilen der Staatsverwaltung an Dritte;
 - e) Erlass eines Sozialplans.
@@ -95,38 +96,53 @@ als Gesetz:[^2]
 
 <sup>1</sup> Als Arbeitgeberin oder Arbeitgeber nach diesem Erlass handeln:
 
-- a) Regierung;
-- b) Departemente und Staatskanzlei;
-- c) nach Gesetz oder zwischenstaatlicher Vereinbarung zuständige Organe von Gerichten und anderen Justizbehörden, selbständigen öffentlich-rechtlichen Anstalten und weiteren Institutionen.
+- a)\* Regierung, Departemente und Staatskanzlei;
+- b)\* …
+- c)\* nach Gesetz oder zwischenstaatlicher Vereinbarung zuständige Organe von Gerichten und anderen Justizbehörden;
+- d)\* nach Gesetz oder zwischenstaatlicher Vereinbarung zuständige Organe von selbständigen öffentlich-rechtlichen Anstalten und weiteren Institutionen.
+
+<sup>2</sup> Die besonderen gesetzlichen Bestimmungen betreffend die Parlamentsdienste, die Finanzkontrolle und die Fachstelle für Datenschutz bleiben vorbehalten.[^4]\*
 
 ###### Art. 10\* Zuständigkeit a) Regierung
 
 <sup>1</sup> Die Regierung ist zuständig für Begründung und Beendigung des Arbeitsverhältnisses von:
 
 - a) Generalsekretärin oder Generalsekretär;
-- b) Leiterin oder Leiter eines Amtes oder einer Anstalt;
+- b)\* Leiterin oder Leiter eines Amtes;
 - c) Leiterin oder Leiter des Dienstes für politische Planung und Controlling;
 - d) …
 - e) weiteren Mitarbeiterinnen und Mitarbeitern nach besonderen gesetzlichen Bestimmungen.
 
 <sup>2</sup> Sie kann durch Verordnung die Zuständigkeit für Begründung und Beendigung auf weitere Arbeitsverhältnisse ausdehnen.
 
-###### Art. 11 b) Departemente, Staatskanzlei sowie Gerichte und andere Justizbehörden 1. Grundsatz
+###### Art. 11 b) Departemente und Staatskanzlei\*
 
-<sup>1</sup> Für Begründung und Beendigung sowie Gestaltung des Arbeitsverhältnisses sind zuständig:
+<sup>1</sup> Soweit nicht die Regierung zuständig ist, sind die Departemente und die Staatskanzlei für Begründung und Beendigung sowie Gestaltung der Arbeitsverhältnisse ihrer Mitarbeiterinnen und Mitarbeiter zuständig.\*
 
-- a) Departement und Staatskanzlei, soweit nicht die Regierung zuständig ist;
-- b) Gerichte und andere Justizbehörden nach besonderen gesetzlichen Bestimmungen.
+- a)\* …
+- b)\* …
 
-###### Art. 12 2. Übertragung
+<sup>2</sup> Das Departement kann seine Zuständigkeit ganz oder teilweise an das Generalsekretariat sowie an Ämter und Anstalten, die Staatskanzlei an ihre Dienststellen übertragen.\*
 
-<sup>1</sup> Das Departement kann die Zuständigkeit der Arbeitgeberin oder des Arbeitgebers ganz oder teilweise an das Generalsekretariat sowie an Ämter und Anstalten, die Staatskanzlei an ihre Dienste, übertragen.
+<sup>3</sup> Das Amt und die Anstalt können die Zuständigkeit für die Gestaltung des Arbeitsverhältnisses an Abteilungen übertragen.\*
 
-<sup>2</sup> Das Amt und die Anstalt können die Zuständigkeit für die Gestaltung des Arbeitsverhältnisses an Abteilungen übertragen.
+###### Art. 12\* …
+
+###### Art. 12<sup>bis</sup>\* c) Gerichte und andere Justizbehörden
+
+<sup>1</sup> Die Gerichte und anderen Justizbehörden sind nach besonderen gesetzlichen Bestimmungen für Begründung und Beendigung sowie Gestaltung der Arbeitsverhältnisse ihrer Mitarbeiterinnen und Mitarbeiter zuständig.
+
+###### Art. 12<sup>ter</sup>\* d) selbständige öffentlich-rechtliche Anstalten
+
+<sup>1</sup> Die selbständigen öffentlich-rechtlichen Anstalten und weiteren Institutionen sind nach besonderen gesetzlichen Bestimmungen für Begründung und Beendigung sowie Gestaltung der Arbeitsverhältnisse ihrer Mitarbeiterinnen und Mitarbeiter zuständig.
 
 ###### Art. 13 Personalamt
 
-<sup>1</sup> Das Personalamt unterstützt Arbeitgeberinnen und Arbeitgeber in der Umsetzung der Personalpolitik und in der einheitlichen Anwendung des Personalrechts.
+<sup>1</sup> Das Personalamt:\*
+
+- a)\* übernimmt eine strategische Rolle in der Entwicklung und Gestaltung der Personalpolitik der Regierung;
+- b)\* unterstützt die Regierung, die Departemente, die Staatskanzlei, die Gerichte und anderen Justizbehörden sowie die selbständigen öffentlich-rechtlichen Anstalten und weiteren Institutionen in der Umsetzung der Personalpolitik und in der einheitlichen Anwendung des Personalrechts;
+- c)\* stellt die Personaladministration für die Regierung, die Departemente, die Staatskanzlei sowie die Gerichte und anderen Justizbehörden sicher. Es kann die Personaladministration auch für selbständige öffentlich-rechtliche Anstalten und weitere Institutionen übernehmen.
 
 <sup>2</sup> Die Regierung erlässt durch Verordnung Bestimmungen über Aufgaben und Zuständigkeit des Personalamtes.
 
@@ -225,7 +241,7 @@ als Gesetz:[^2]
 - a) die Kündigung während der Probezeit;
 - b) die fristlose Kündigung.
 
-<sup>3</sup> Im Übrigen werden die Bestimmungen des Schweizerischen Obligationenrechts vom 30. März 1911 über den Kündigungsschutz[^4] sachgemäss angewendet.
+<sup>3</sup> Im Übrigen werden die Bestimmungen des Schweizerischen Obligationenrechts vom 30. März 1911 über den Kündigungsschutz[^5] sachgemäss angewendet.
 
 ###### Art. 26 g) Ausnahme
 
@@ -327,7 +343,8 @@ als Gesetz:[^2]
 <sup>1</sup> Der Lohn bemisst sich:
 
 - a) nach den Anforderungen der Stelle;
-- b) nach den persönlichen Eigenschaften, insbesondere Ausbildung, Qualifikation, Leistung und Erfahrung der Mitarbeiterin oder des Mitarbeiters.
+- b)\* nach den persönlichen Eigenschaften, insbesondere Ausbildung, Qualifikation, Leistung und Erfahrung der Mitarbeiterin oder des Mitarbeiters;
+- c)\* im Rahmen von Referenzfunktionen und den ihnen zugeordneten Lohnbändern.
 
 <sup>2</sup> Bei vergleichbarer Ausbildung, Qualifikation, Leistung und Erfahrung wird gleicher Lohn für gleiche oder gleichwertige Arbeit ausgerichtet.
 
@@ -349,12 +366,21 @@ als Gesetz:[^2]
 
 <sup>3</sup> Massgebend ist der Stand des Landesindexes der Konsumentenpreise im Oktober des Vorjahres.
 
+###### Art. 38a\* c) Referenzfunktionskommission
+
+<sup>1</sup> Die Pflege des Systems der Referenzfunktionen nach Art. 36 Abs. 1 Bst. c dieses Erlasses obliegt einer Referenzfunktionskommission. Sie wird von der Regierung eingesetzt und ist insbesondere:
+
+- a) als Entscheidgremium für die Zuordnung von Stellen zu Referenzfunktionen in den Departementen und der Staatskanzlei sowie den anderen Justizbehörden zuständig. Abs. 2 dieser Bestimmung bleibt vorbehalten;
+- b) als beratendes Gremium betreffend die Zuordnung von Stellen zu Referenzfunktionen bei den Gerichten und den Parlamentsdiensten tätig.
+
+<sup>2</sup> Die Referenzfunktionskommission kann Fälle von grundsätzlicher Bedeutung, welche die Zuordnung von Stellen zu Referenzfunktionen in den Departementen und der Staatskanzlei betreffen, der Regierung zum Entscheid vorlegen.
+
 ###### Art. 39 Zulagen a) Geburts- und Kinderzulage
 
 <sup>1</sup> Es werden ausgerichtet:
 
 - a) die Geburtszulage bei Geburt eines Kindes;
-- b) die Kinderzulage nach Massgabe der Gesetzgebung über die Kinderzulagen.[^5]
+- b) die Kinderzulage nach Massgabe der Gesetzgebung über die Kinderzulagen.[^6]
 
 ###### Art. 40 b) Funktions- und Marktzulage
 
@@ -402,7 +428,7 @@ als Gesetz:[^2]
 - c) Unfallversicherung;
 - d) Leistungen aus Sozialplan.
 
-###### Art. 47 Lohnfortzahlung a) bei Krankheit[^6]
+###### Art. 47 Lohnfortzahlung a) bei Krankheit[^7]
 
 <sup>1</sup> Die Lohnfortzahlung bei Krankheit dauert 24 Monate innert dreier Jahre.
 
@@ -422,7 +448,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Lohnfortzahlung bei Mutterschaft dauert sechzehn Wochen. Sie bemisst sich nach dem durchschnittlichen Lohn unter Berücksichtigung des Beschäftigungsgrades der neun Monate vor der Geburt.
 
-<sup>2</sup> Im Übrigen werden die Bestimmungen über die Mutterschaftsentschädigung in der Bundesgesetzgebung über die Erwerbsersatzordnung[^7] sachgemäss angewendet.
+<sup>2</sup> Im Übrigen werden die Bestimmungen über die Mutterschaftsentschädigung in der Bundesgesetzgebung über die Erwerbsersatzordnung[^8] sachgemäss angewendet.
 
 ###### Art. 51 e) bei Dienstleistung in Armee, Zivilschutz und Feuerwehr sowie Leistung von zivilem Ersatzdienst
 
@@ -430,16 +456,16 @@ als Gesetz:[^2]
 
 - a) während des ersten Monats 100 Prozent des Lohns;
 - b) ab dem zweiten Monat:
-  -  90 Prozent des Lohns für Mitarbeiterinnen und Mitarbeiter, die verheiratet sind, in eingetragener Partnerschaft leben oder nach den Bestimmungen des Schweizerischen Zivilgesetzbuches[^8] unterhaltspflichtig sind;
+  -  90 Prozent des Lohns für Mitarbeiterinnen und Mitarbeiter, die verheiratet sind, in eingetragener Partnerschaft leben oder nach den Bestimmungen des Schweizerischen Zivilgesetzbuches[^9] unterhaltspflichtig sind;
   -  70 Prozent des Lohns für die übrigen Mitarbeiterinnen und Mitarbeiter.
 
 <sup>2</sup> Den Dienstleistungen nach Abs. 1 dieser Bestimmung sind gleichwertige Einsätze im Dienst der Allgemeinheit, insbesondere bei Rettungsdiensten, gleichgestellt.
 
-<sup>3</sup> Leistungen der Erwerbsersatzordnung[^9] gehen im Ausmass der Lohnfortzahlung an den Kanton über.
+<sup>3</sup> Leistungen der Erwerbsersatzordnung[^10] gehen im Ausmass der Lohnfortzahlung an den Kanton über.
 
 ###### Art. 52 Verordnung
 
-<sup>1</sup> Die Regierung erlässt durch Verordnung ergänzende Bestimmungen über Lohn, Lohnfortzahlung und weitere Entschädigungen.
+<sup>1</sup> Die Regierung erlässt durch Verordnung ergänzende Bestimmungen über Lohn, Lohnfortzahlung und weitere Entschädigungen, einschliesslich solcher über die Referenzfunktionen sowie über Organisation und Aufgaben der Referenzfunktionskommission.\*
 
 <sup>2</sup> Die Regierung regelt durch Verordnung die Pflicht der Mitarbeiterin oder des Mitarbeiters zur Ablieferung von nicht im Lohn enthaltenen finanziellen Abgeltungen von Tätigkeiten, die nach Vereinbarung mit der Arbeitgeberin oder dem Arbeitgeber in der Arbeitszeit ausgeübt werden können.\*
 
@@ -449,7 +475,7 @@ als Gesetz:[^2]
 
 ###### Art. 54 Unfallversicherung
 
-<sup>1</sup> Der Kanton versichert die Mitarbeiterinnen und Mitarbeiter nach den Bestimmungen des Bundesgesetzes über die Unfallversicherung vom 20. März 1981[^10] gegen die Folgen von Berufs- und Nichtberufsunfällen.
+<sup>1</sup> Der Kanton versichert die Mitarbeiterinnen und Mitarbeiter nach den Bestimmungen des Bundesgesetzes über die Unfallversicherung vom 20. März 1981[^11] gegen die Folgen von Berufs- und Nichtberufsunfällen.
 
 <sup>2</sup> Die Prämien tragen:
 
@@ -481,7 +507,7 @@ als Gesetz:[^2]
 
 ###### Art. 58 Datenschutzgesetz
 
-<sup>1</sup> Im Übrigen gelten die Bestimmungen des Datenschutzgesetzes vom 20. Januar 2009[^11].
+<sup>1</sup> Im Übrigen gelten die Bestimmungen des Datenschutzgesetzes vom 20. Januar 2009[^12].
 
 ## (4.5.) 5. Konfliktregelung
 
@@ -548,7 +574,7 @@ als Gesetz:[^2]
 
 ###### Art. 67 Geheimhaltungspflicht
 
-<sup>1</sup> Die Mitarbeiterin oder der Mitarbeiter hält Tatsachen geheim, die nach ihrer Natur oder nach besonderer Vorschrift geheim sind. Vorbehalten bleiben die Bestimmungen des Öffentlichkeitsgesetzes vom 18. November 2014[^12].\*
+<sup>1</sup> Die Mitarbeiterin oder der Mitarbeiter hält Tatsachen geheim, die nach ihrer Natur oder nach besonderer Vorschrift geheim sind. Vorbehalten bleiben die Bestimmungen des Öffentlichkeitsgesetzes vom 18. November 2014[^13].\*
 
 <sup>2</sup> Die Geheimhaltungspflicht dauert nach Auflösung des Arbeitsverhältnisses fort.
 
@@ -556,7 +582,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Mitarbeiterin oder der Mitarbeiter darf im Zusammenhang mit der beruflichen Tätigkeit weder Geschenke noch andere Vorteile annehmen oder beanspruchen.
 
-<sup>2</sup> Ausgenommen sind geringfügige, sozial übliche Geschenke und Vorteile.[^13]
+<sup>2</sup> Ausgenommen sind geringfügige, sozial übliche Geschenke und Vorteile.[^14]
 
 ###### Art. 69 Streikrecht
 
@@ -571,7 +597,7 @@ als Gesetz:[^2]
 
 <sup>2</sup> Der Verzicht erfolgt unabhängig davon, ob Erfindungen und urheberrechtlich geschützte Werke in Erfüllung oder nicht in Erfüllung von Pflichten aus dem Arbeitsverhältnis entstanden sind.
 
-<sup>3</sup> Der Kanton richtet für die an ihn übergegangenen Rechte an Erfindungen und urheberrechtlich geschützten Werken, die nicht in Erfüllung von Pflichten aus dem Arbeitsverhältnis entstanden sind, eine angemessene Vergütung aus, wenn diese von erheblicher wirtschaftlicher Bedeutung sind. Art. 332 Abs. 4 des Schweizerischen Obligationenrechts vom 30. März 1911[^14] wird sachgemäss angewendet.
+<sup>3</sup> Der Kanton richtet für die an ihn übergegangenen Rechte an Erfindungen und urheberrechtlich geschützten Werken, die nicht in Erfüllung von Pflichten aus dem Arbeitsverhältnis entstanden sind, eine angemessene Vergütung aus, wenn diese von erheblicher wirtschaftlicher Bedeutung sind. Art. 332 Abs. 4 des Schweizerischen Obligationenrechts vom 30. März 1911[^15] wird sachgemäss angewendet.
 
 ## (5.2.) 2. Vorgehen bei Pflichtverletzungen
 
@@ -685,9 +711,9 @@ als Gesetz:[^2]
 
 ###### Art. 82 d) Verfahren und Kosten
 
-<sup>1</sup> Das Verfahren richtet sich sachgemäss nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^15] über die öffentlich-rechtliche Klage vor der Verwaltungsrekurskommission.\*
+<sup>1</sup> Das Verfahren richtet sich sachgemäss nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^16] über die öffentlich-rechtliche Klage vor der Verwaltungsrekurskommission.\*
 
-<sup>2</sup> Es werden keine amtlichen Kosten erhoben. Art. 114 Bst. c der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^16] wird sachgemäss angewendet.
+<sup>2</sup> Es werden keine amtlichen Kosten erhoben. Art. 114 Bst. c der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^17] wird sachgemäss angewendet.
 
 ###### Art. 83 Schlichtungsverfahren a) Schlichtungsstelle in Personalsachen
 
@@ -754,7 +780,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Regierung erlässt eine Besoldungsverordnung für Magistratspersonen.
 
-<sup>2</sup> Die Besoldungsverordnung bedarf der Genehmigung des Kantonsrates.[^17]
+<sup>2</sup> Die Besoldungsverordnung bedarf der Genehmigung des Kantonsrates.[^18]
 
 ###### Art. 91 Anwendbarkeit des Personalgesetzes
 
@@ -764,35 +790,35 @@ als Gesetz:[^2]
 
 # (9.) IX. Schlussbestimmungen
 
-###### Art. 92 [^18]
+###### Art. 92 [^19]
 
-###### Art. 93 [^19]
+###### Art. 93 [^20]
 
-###### Art. 94 [^20]
+###### Art. 94 [^21]
 
-###### Art. 95 [^21]
+###### Art. 95 [^22]
 
-###### Art. 96 [^22]
+###### Art. 96 [^23]
 
-###### Art. 97 [^23]
+###### Art. 97 [^24]
 
-###### Art. 98 [^24]
+###### Art. 98 [^25]
 
-###### Art. 99 [^25]
+###### Art. 99 [^26]
 
-###### Art. 100 [^26]
+###### Art. 100 [^27]
 
-###### Art. 101 [^27]
+###### Art. 101 [^28]
 
-###### Art. 102 [^28]
+###### Art. 102 [^29]
 
-###### Art. 103 [^29]
+###### Art. 103 [^30]
 
-###### Art. 104 [^30]
+###### Art. 104 [^31]
 
-###### Art. 105 [^31]
+###### Art. 105 [^32]
 
-###### Art. 106 [^32]
+###### Art. 106 [^33]
 
 ###### Art. 107 Übergangsbestimmungen a) bisherige Dienstverhältnisse
 
@@ -828,7 +854,34 @@ nGS 47–31
 |---|---|---|---|---|
 | Erlass | Grunderlass | 47–31 | 25.01.2011 | 25.01.2011 |
 | Ingress | geändert | 2015-003 | 18.11.2014 | 18.11.2014 |
+| Art. 4 | Artikeltitel geändert | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 4, Abs. 1 | geändert | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 4, Abs. 2 | geändert | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 6, Abs. 2, b<sup>bis</sup>) | eingefügt | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 9, Abs. 1, a) | geändert | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 9, Abs. 1, b) | aufgehoben | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 9, Abs. 1, c) | geändert | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 9, Abs. 1, d) | eingefügt | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 9, Abs. 2 | eingefügt | 2025-048 | 06.05.2025 | 01.01.2026 |
 | Art. 10 | geändert | 47-44 | 31.01.2012 | *keine Angabe* |
+| Art. 10, Abs. 1, b) | geändert | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 11 | Artikeltitel geändert | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 11, Abs. 1 | geändert | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 11, Abs. 1, a) | aufgehoben | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 11, Abs. 1, b) | aufgehoben | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 11, Abs. 2 | eingefügt | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 11, Abs. 3 | eingefügt | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 12 | aufgehoben | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 12<sup>bis</sup> | eingefügt | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 12<sup>ter</sup> | eingefügt | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 13, Abs. 1 | geändert | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 13, Abs. 1, a) | eingefügt | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 13, Abs. 1, b) | eingefügt | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 13, Abs. 1, c) | eingefügt | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 36, Abs. 1, b) | geändert | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 36, Abs. 1, c) | eingefügt | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 38a | eingefügt | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 52, Abs. 1 | geändert | 2025-048 | 06.05.2025 | 01.01.2026 |
 | Art. 52, Abs. 2 | eingefügt | 2016-039 | 04.08.2015 | 01.06.2016 |
 | Art. 56, Abs. 1<sup>bis</sup> | eingefügt | 2019-003 | 20.11.2018 | 01.01.2019 |
 | Art. 67, Abs. 1 | geändert | 2015-003 | 18.11.2014 | 18.11.2014 |
@@ -861,25 +914,52 @@ nGS 47–31
 | 31.01.2017 | 01.06.2017 | Art. 85, Abs. 2 | geändert | 2017-032 |
 | 31.01.2017 | 01.06.2017 | Art. 89, Abs. 1, d) | geändert | 2017-032 |
 | 20.11.2018 | 01.01.2019 | Art. 56, Abs. 1<sup>bis</sup> | eingefügt | 2019-003 |
+| 06.05.2025 | 01.01.2026 | Art. 4 | Artikeltitel geändert | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 4, Abs. 1 | geändert | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 4, Abs. 2 | geändert | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 6, Abs. 2, b<sup>bis</sup>) | eingefügt | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 9, Abs. 1, a) | geändert | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 9, Abs. 1, b) | aufgehoben | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 9, Abs. 1, c) | geändert | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 9, Abs. 1, d) | eingefügt | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 9, Abs. 2 | eingefügt | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 10, Abs. 1, b) | geändert | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 11 | Artikeltitel geändert | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 11, Abs. 1 | geändert | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 11, Abs. 1, a) | aufgehoben | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 11, Abs. 1, b) | aufgehoben | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 11, Abs. 2 | eingefügt | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 11, Abs. 3 | eingefügt | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 12 | aufgehoben | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 12<sup>bis</sup> | eingefügt | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 12<sup>ter</sup> | eingefügt | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 13, Abs. 1 | geändert | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 13, Abs. 1, a) | eingefügt | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 13, Abs. 1, b) | eingefügt | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 13, Abs. 1, c) | eingefügt | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 36, Abs. 1, b) | geändert | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 36, Abs. 1, c) | eingefügt | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 38a | eingefügt | 2025-048 |
+| 06.05.2025 | 01.01.2026 | Art. 52, Abs. 1 | geändert | 2025-048 |
 
 [^1]: ABl 2010, 1585 ff.
 [^2]: Abgekürzt PersG. Vom Kantonsrat erlassen am 1. Dezember 2010; nach unbenützter Referendumsfrist rechtsgültig geworden am 25. Januar 2011; die Änderung von Art. 28 des Gemeindegesetzes in Art. 93 in Vollzug ab 1. Januar 2011, Art. 47 in Vollzug ab 1. Januar 2013, übrige Bestimmungen in Vollzug ab 1. Juni 2012.
 [^3]: Art. 319 ff. OR, SR 220.
-[^4]: Art. 336 ff. OR, SR 220.
-[^5]: sGS 371.1.
-[^6]: In Vollzug ab 1. Januar 2013.
-[^7]: SR 834.
-[^8]: SR 210.
-[^9]: SR 834.
-[^10]: SR 832.20.
-[^11]: sGS 142.1.
-[^12]: sGS 140.2.
-[^13]: Vgl. Art. 322<sup>octies</sup> des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
-[^14]: SR 220.
-[^15]: sGS 951.1.
-[^16]: SR 272.
-[^17]: Vgl. GRB über die Besoldung der Magistratspersonen vom 12. April 1988, sGS 143.21.
-[^18]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^4]: Art. 7c, 42d und 42e des Staatsverwaltungsgesetzes vom 16. Juni 1994, sGS 140.1; Art. 28 des Datenschutzgesetzes vom 20. Januar 2009, sGS 142.1.
+[^5]: Art. 336 ff. OR, SR 220.
+[^6]: sGS 371.1.
+[^7]: In Vollzug ab 1. Januar 2013.
+[^8]: SR 834.
+[^9]: SR 210.
+[^10]: SR 834.
+[^11]: SR 832.20.
+[^12]: sGS 142.1.
+[^13]: sGS 140.2.
+[^14]: Vgl. Art. 322<sup>octies</sup> des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
+[^15]: SR 220.
+[^16]: sGS 951.1.
+[^17]: SR 272.
+[^18]: Vgl. GRB über die Besoldung der Magistratspersonen vom 12. April 1988, sGS 143.21.
 [^19]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^20]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -894,3 +974,4 @@ nGS 47–31
 [^30]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^31]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^32]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^33]: Änderungen bisherigen Rechts werden nicht aufgeführt.
