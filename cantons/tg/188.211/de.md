@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "188.211"
 title: "Verordnung der Katholischen Synode betreffend die Besoldungen, Taggelder und Entschädigungen"
 lang: "de"
-version: "2022-08-15"
-source: "https://www.lexfind.ch/tolv/237260/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/262215/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18141"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung der Katholischen Synode betreffend die
 Besoldungen, Taggelder und Entschädigungen
 (Besoldungsverordnung)
-vom 13. Dezember 2001 (Stand 15. August 2022)
+vom 13. Dezember 2001 (Stand 1. Januar 2026)
 
 1. Grundlagen
 § 1
@@ -516,6 +516,7 @@ Erlass
 § 40 Abs. 1
 Anhang 4
 Anhang 4
+Anhang 4
 Anhang 5
 
 Beschluss
@@ -523,6 +524,7 @@ Beschluss
 30.06.2008
 28.10.2015
 25.11.2021
+05.12.2025
 13.06.2022
 
 Inkrafttreten
@@ -530,6 +532,7 @@ Inkrafttreten
 01.01.2009
 01.08.2016
 01.01.2022
+01.01.2026
 15.08.2022
 
 Anhang 6
@@ -543,6 +546,7 @@ Erstfassung
 geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
@@ -551,6 +555,7 @@ Amtsblatt
 3/2002
 29/2008
 -50/2021
+50/2025
 26/2022
 --
 
@@ -766,72 +771,71 @@ Besoldungsverordnung
 
 Anhang 4
 Taggelder und Entschädigungen für die Mitglieder der
-Synode (Stand 1. Januar 2022)
+Synode (Stand 1. Januar 2026)
 § 1
 1
 Den Mitgliedern der Synode werden folgende Sitzungsgelder und Entschädigungen
 ausgerichtet:
 1.
 
-2.
-
 Sitzungsgelder
 a.
+
+2.
 
 Für Sitzungen der Synode pro Halbtag
 - Präsident/-in:
 - Mitglieder:
+
+Fr. 254
+Fr. 127
 
 b.
 
 Für Sitzungen des Synodenbüros, der Kommissionen
 und des Wahlvorbereitungsausschusses pro Halbtag
 - Sitzungsleiter/-in (i.d.R. Präsident/-in):
-Fr. 240
+Fr. 254
 - Mitglieder:
-Fr. 160
+Fr. 169
 
 c.
 
 Für Wahlkreisversammlungen pro Anlass inkl. Reisespesen
 - Sitzungsleiter/in
 (i.d.R. Wahlkreisvorsitzende/-r):
-Fr. 160
+Fr. 169
 - Mitglieder:
-Fr. 80
-
-Fr. 240
-Fr. 120
+Fr. 85
 
 Entschädigungen
 a.
 
 Für Protokolle von Büro- und Kommissionssitzungen
 
-Fr. 120
+Fr. 127
 
 b.
 
 Für Kommissionsreferate an der Synode
-(je nach Aufwand)
 
-Fr. 150 bis Fr. 250
+Fr. 210
 
 c.
 
 Für die Vorbereitung der Wahlkreisvorschlagslisten durch die Wahlkreisvorsitzenden,
 pro Wahlkreis pauschal
 
-Fr. 400
+Fr. 423
 
 § 2
 1
 In ausserordentlichen Fällen kann vom Büro oder von der betreffenden Kommission
 eine zusätzliche Entschädigung festgesetzt werden.
 § 3
+1
 Die Taggelder und Entschädigungen sind von der Synode jeweils am Ende einer
 Amtsperiode nach Massgabe der eingetretenen Teuerung neu festzusetzen.
-1
 
 1
 
