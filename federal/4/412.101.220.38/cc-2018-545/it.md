@@ -4,8 +4,8 @@ sr: "412.101.220.38"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/545"
 title: "Ordinanza della SEFRI del 1° settembre 2018 sulla formazione professionale di base Tecnologa tessile/Tecnologo tessile con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/545/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2018-545-20240401-it-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/545/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2018-545-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Tecnologa tessile/Tecnologo tessile <br>con attestato federale di capacità (AFC)
 
-del 1° settembre 2018 (Stato 1° aprile 2024)
+del 1° settembre 2018 (Stato 1° gennaio 2026)
 
 | 26311 | Tecnologa tessile AFC/Tecnologo tessile AFC Textiltechnologin EFZ/Textiltechnologe EFZ Technologue en textile CFC |
 |---|---|
@@ -174,7 +174,7 @@ La formazione professionale pratica in azienda comprende in media 3⅔ giornate 
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -217,7 +217,7 @@ I corsi interaziendali comprendono:
 
 ###### Art. 9
 
-<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] emanato dalla competente organizzazione del mondo del lavoro.
+<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] emanato dalla competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -344,7 +344,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo indi
 | 1 | Pianificazione e preparazione dei lavori legati ai processi di produzione tessile Analisi e verifica dei materiali legati ai processi di produzione tessile Attuazione dei processi di produzione tessile | 60 min. |  | 30 % |
 | 2 | Campo di competenze operative specifico dell’indirizzo professionale | 120 min. |  | 70 % |
 
-- c. «cultura generale»; a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale»; a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -462,8 +462,8 @@ Essa svolge in particolare i seguenti compiti:
 
 Sono abrogati:
 
-- a. l’ordinanza della SEFRI del 6 dicembre 2006[^9] sulla formazione professionale di base di Tecnologa tessile/Tecnologo tessile con attestato federale di capacità (AFC);
-- b. il Reglement des BBT vom 19. Mai 1999[^10] über die Durchführung interkantonaler Fachkurse für Lehrtöchter und Lehrlinge in der Textil- und Bekleidungsindustrie der deutschsprachigen Schweiz.
+- a. l’ordinanza della SEFRI del 6 dicembre 2006[^11] sulla formazione professionale di base di Tecnologa tessile/Tecnologo tessile con attestato federale di capacità (AFC);
+- b. il Reglement des BBT vom 19. Mai 1999[^12] über die Durchführung interkantonaler Fachkurse für Lehrtöchter und Lehrlinge in der Textil- und Bekleidungsindustrie der deutschsprachigen Schweiz.
 
 ###### Art. 26 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -483,7 +483,9 @@ La presente ordinanza entra in vigore il 1° gennaio 2019.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Il piano del 1° set. 2018 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^8]: RS 412.101.241
-[^9]: [RU 2007 273, 2017 7331 n. I 27 e II 27]
-[^10]: BBl 2000 196 (disponibile soltanto in tedesco)
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: Il piano del 1° set. 2018 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^9]: RS 412.101.241
+[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^11]: [RU 2007 273; 2017 7331 cifra I n. 27, cifra II n. 27]
+[^12]: BBl 2000 196 (disponibile soltanto in tedesco).
