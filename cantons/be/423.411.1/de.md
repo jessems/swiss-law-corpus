@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253727/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257017/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 423.411.1
 
 Kantonale Kulturförderungsverordnung (KKFV)
-vom 13.11.2013 (Stand 01.01.2025)
+vom 13.11.2013 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 38 des Kantonalen Kulturförderungsgesetzes vom 12. Juni
@@ -823,10 +823,7 @@ Artikel A1-1 Absatz 2 der Verordnung vom 24. Oktober 2007 über die Regionalkonf
 Zur Teilregion Biel/Bienne-Seeland gehören folgende Gemeinden:
 
 Aarberg, Aegerten, Arch, Bargen (BE), Bellmund, Biel/Bienne, Brügg, Brüttelen, Büetigen, Bühl, Büren an der Aare, Diessbach bei Büren, Dotzigen,
-Epsach, Erlach, Leubringen, Finsterhennen, Gals, Gampelen, Grossaffoltern,
-Hagneck, Hermrigen, Ins, Ipsach, Jens, Kallnach, Kappelen, Lengnau (BE),
-Leuzigen, Ligerz, Lüscherz, Lyss, Meienried, Meinisberg, Merzligen, Mörigen,
-Müntschemier, Nidau, Oberwil bei Büren, Orpund, Pieterlen, Port, Radelfingen,
+Epsach, Erlach, Evilard, Finsterhennen, Gals, Gampelen, Grossaffoltern, Hagneck, Hermrigen, Ins, Ipsach, Jens, Kallnach, Kappelen, Lengnau (BE), Leuzigen, Ligerz, Lüscherz, Lyss, Meienried, Meinisberg, Merzligen, Mörigen, Müntschemier, Nidau, Oberwil bei Büren, Orpund, Pieterlen, Port, Radelfingen,
 Rapperswil (BE), Rüti bei Büren, Safnern, Scheuren, Schüpfen, Schwadernau,
 Seedorf (BE), Siselen, Studen, Sutz-Lattrigen, Täuffelen, Treiten, Tschugg,
 Twann-Tüscherz, Vinelz, Walperswil, Wengi, Worben. *
@@ -834,10 +831,11 @@ Twann-Tüscherz, Vinelz, Walperswil, Wengi, Worben. *
 
 Zur Teilregion Biel/Bienne-Jura bernois gehören folgende Gemeinden:
 
-Belprahon, Biel/Bienne, Champoz, Corcelles (BE), Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines, Eschert, Leubringen, Grandval, La Ferrière, La Neuveville, Loveresse, Mont-Tramelan, Moutier, Nods, Orvin, Perrefitte,
-Péry-La Heutte, Petit-Val, Plateau de Diesse, Rebévelier, Reconvilier, Renan
-(BE), Roches (BE), Romont (BE), Saicourt, Saint-Imier, Sauge, Saules (BE),
-Schelten, Seehof, Sonceboz-Sombeval, Sonvilier, Sorvilier, Tavannes, Tramelan, Valbirse, Villeret. *
+Belprahon, Biel/Bienne, Champoz, Corcelles (BE), Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines, Eschert, Evilard, Grandval, La Ferrière, La
+Neuveville, Loveresse, Mont-Tramelan, Nods, Orvin, Perrefitte, Péry-La Heutte,
+Petit-Val, Plateau de Diesse, Rebévelier, Reconvilier, Renan (BE), Roches
+(BE), Romont (BE), Saicourt, Saint-Imier, Sauge, Saules (BE), Schelten, Seehof, Sonceboz-Sombeval, Sonvilier, Sorvilier, Tavannes, Tramelan, Valbirse,
+Villeret. *
 4
 
 Folgende Kulturinstitutionen werden in der gesamten Region Biel/BienneSeeland-Jura bernois unterstützt: *
@@ -878,7 +876,7 @@ c * Centre Albert Anker (Standortgemeinde Ins).
 6
 Folgende Kulturinstitutionen werden in der Teilregion Biel/Bienne-Jura bernois unterstützt: *
 a
-b
+b*
 c
 d
 e
@@ -886,17 +884,15 @@ f
 g
 
 Centre de culture et de loisirs (Standortgemeinde Saint-Imier),
-Centre culturel de la Prévôté (Standortgemeinde Moutier),
+…
 Café-Théâtre de la Tour de Rive (Standortgemeinde La Neuveville),
 Centre culturel Le Royal (Standortgemeinde Tavannes),
 Zeitschrift «Intervalles» (Standortgemeinde Plateau de Diesse),
 Musée de St-Imier (Standortgemeinde Saint-Imier),
 Musée d'Art et d'Histoire de la Neuveville (Standortgemeinde La Neuveville),
-h * Musée du Tour automatique et d'Histoire de Moutier (Standortgemeinde
-Moutier),
+h* …
 i * Regionalbibliothek St-Imier (Standortgemeinde Saint-Imier),
-k
-Regionalbibliothek Moutier (Standortgemeinde Moutier),
+k* …
 l
 Regionalbibliothek Tavannes (Standortgemeinde Tavannes),
 m Regionalbibliothek La Neuveville (Standortgemeinde La Neuveville).
@@ -1794,8 +1790,22 @@ Inkrafttreten
 01.01.2024
 
 13.11.2024
+17.09.2025
+17.09.2025
+17.09.2025
 
 01.01.2025
+01.01.2026
+01.01.2026
+01.01.2026
+
+17.09.2025
+
+01.01.2026
+
+17.09.2025
+
+01.01.2026
 
 Element
 Art. A1-5 Abs. 5,
@@ -1803,6 +1813,14 @@ g
 Art. A1-6 Abs. 2,
 d
 Art. A1-4 Abs. 2, t
+Art. A1-1 Abs. 2
+Art. A1-1 Abs. 3
+Art. A1-1 Abs. 6,
+b
+Art. A1-1 Abs. 6,
+h
+Art. A1-1 Abs. 6,
+k
 
 Änderung
 eingefügt
@@ -1815,8 +1833,22 @@ geändert
 23-084
 
 aufgehoben
+geändert
+geändert
+aufgehoben
 
 24-061
+25-077
+25-077
+25-077
+
+aufgehoben
+
+25-077
+
+aufgehoben
+
+25-077
 
 423.411.1
 
@@ -2053,6 +2085,8 @@ Art. A1-1
 Art. A1-1
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 2
+Art. A1-1 Abs. 2
+Art. A1-1 Abs. 3
 Art. A1-1 Abs. 3
 Art. A1-1 Abs. 4
 Art. A1-1 Abs. 4
@@ -2076,21 +2110,18 @@ Art. A1-1 Abs. 5,
 c
 Art. A1-1 Abs. 6
 Art. A1-1 Abs. 6,
+b
+Art. A1-1 Abs. 6,
+h
+Art. A1-1 Abs. 6,
 h
 Art. A1-1 Abs. 6, i
+Art. A1-1 Abs. 6,
+k
 Art. A1-2
 Art. A1-2 Abs. 1
 Art. A1-2 Abs. 2,
 c
-Art. A1-2 Abs. 2,
-e
-Art. A1-2 Abs. 2, f
-Art. A1-3
-Art. A1-3 Abs. 1
-Art. A1-3 Abs. 2,
-c
-Art. A1-3 Abs. 2,
-e
 
 423.411.1
 Beschluss
@@ -2102,7 +2133,9 @@ Beschluss
 08.06.2022
 08.06.2022
 28.10.2015
+17.09.2025
 12.11.2014
+17.09.2025
 27.11.2019
 08.06.2022
 08.06.2022
@@ -2116,7 +2149,9 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.01.2016
+01.01.2026
 01.01.2015
+01.01.2026
 01.04.2020
 01.08.2022
 01.08.2022
@@ -2134,6 +2169,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 BAG-Fundstelle
 23-084
@@ -2144,7 +2181,9 @@ BAG-Fundstelle
 22-048
 22-048
 15-89
+25-077
 14-111
+25-077
 20-001
 22-048
 22-048
@@ -2214,23 +2253,49 @@ eingefügt
 22-048
 
 08.06.2022
+17.09.2025
+
+01.08.2022
+01.01.2026
+
+geändert
+aufgehoben
+
+22-048
+25-077
+
 08.06.2022
 
 01.08.2022
-01.08.2022
 
-geändert
 geändert
 
 22-048
-22-048
+
+17.09.2025
+
+01.01.2026
+
+aufgehoben
+
+25-077
 
 08.06.2022
+17.09.2025
+
+01.08.2022
+01.01.2026
+
+geändert
+aufgehoben
+
+22-048
+25-077
+
 09.09.2015
 08.06.2022
 23.11.2022
 
-01.08.2022
 01.11.2015
 01.08.2022
 01.01.2023
@@ -2238,51 +2303,22 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
-22-048
 15-63
 22-048
 22-104
 
-22.11.2023
-
-01.01.2024
-
-geändert
-
-23-084
-
-22.11.2023
-09.09.2015
-08.06.2022
-27.11.2019
-
-01.01.2024
-01.11.2015
-01.08.2022
-01.04.2020
-
-eingefügt
-geändert
-geändert
-geändert
-
-23-084
-15-63
-22-048
-20-001
-
-27.11.2019
-
-01.04.2020
-
-geändert
-
-20-001
-
 423.411.1
 Element
+Art. A1-2 Abs. 2,
+e
+Art. A1-2 Abs. 2, f
+Art. A1-3
+Art. A1-3 Abs. 1
+Art. A1-3 Abs. 2,
+c
+Art. A1-3 Abs. 2,
+e
 Art. A1-3 Abs. 2, f
 Art. A1-3 Abs. 2,
 g
@@ -2320,30 +2356,57 @@ Art. A1-5
 Art. A1-5 Abs. 1
 Art. A1-5 Abs. 2
 Art. A1-5 Abs. 2
-Art. A1-5 Abs. 5,
-c
-Art. A1-5 Abs. 5, f
-Art. A1-5 Abs. 5,
-g
-Art. A1-6
-Art. A1-6 Abs. 1
-Art. A1-6 Abs. 2,
-d
 
 28
 Beschluss
-27.11.2019
-27.11.2019
+22.11.2023
 
 Inkrafttreten
-01.04.2020
-01.04.2020
+01.01.2024
 
 Änderung
+geändert
+
+BAG-Fundstelle
+23-084
+
+22.11.2023
+09.09.2015
+08.06.2022
+27.11.2019
+
+01.01.2024
+01.11.2015
+01.08.2022
+01.04.2020
+
+eingefügt
+geändert
+geändert
+geändert
+
+23-084
+15-63
+22-048
+20-001
+
+27.11.2019
+
+01.04.2020
+
+geändert
+
+20-001
+
+27.11.2019
+27.11.2019
+
+01.04.2020
+01.04.2020
+
 eingefügt
 eingefügt
 
-BAG-Fundstelle
 20-001
 20-001
 
@@ -2465,7 +2528,6 @@ eingefügt
 08.06.2022
 27.11.2019
 08.11.2023
-22.11.2023
 
 01.08.2022
 01.01.2025
@@ -2473,11 +2535,9 @@ eingefügt
 01.08.2022
 01.04.2020
 01.01.2024
-01.01.2024
 
 eingefügt
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -2489,6 +2549,34 @@ geändert
 22-048
 20-001
 23-071
+
+29
+Element
+Art. A1-5 Abs. 5,
+c
+Art. A1-5 Abs. 5, f
+Art. A1-5 Abs. 5,
+g
+Art. A1-6
+Art. A1-6 Abs. 1
+Art. A1-6 Abs. 2,
+d
+Art. A1-6 Abs. 2,
+d
+Art. A1-6 Abs. 2,
+e
+
+423.411.1
+Beschluss
+22.11.2023
+
+Inkrafttreten
+01.01.2024
+
+Änderung
+geändert
+
+BAG-Fundstelle
 23-084
 
 22.11.2023
@@ -2519,24 +2607,12 @@ geändert
 22-048
 20-001
 
-29
-Element
-Art. A1-6 Abs. 2,
-d
-Art. A1-6 Abs. 2,
-e
-
-423.411.1
-Beschluss
 22.11.2023
 
-Inkrafttreten
 01.01.2024
 
-Änderung
 geändert
 
-BAG-Fundstelle
 23-084
 
 27.11.2019

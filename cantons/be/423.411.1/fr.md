@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253727/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257017/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l’encouragement des activités culturelles (OEAC)
-du 13.11.2013 (état au 01.01.2025)
+du 13.11.2013 (état au 01.01.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 38 de la loi du 12 juin 2012 sur l’encouragement des activités culturelles (LEAC)1),
@@ -887,9 +887,10 @@ RSB 170.211
 423.411.1
 
 Belprahon, Biel/Bienne, Champoz, Corcelles (BE), Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines, Eschert, Evilard, Grandval, La Ferrière, La
-Neuveville, Loveresse, Mont-Tramelan, Moutier, Nods, Orvin, Perrefitte, PéryLa Heutte, Petit-Val, Plateau de Diesse, Rebévelier, Reconvilier, Renan (BE),
-Roches (BE), Romont (BE), Saicourt, Saint-Imier, Sauge, Saules (BE), Schelten, Seehof, Sonceboz-Sombeval, Sonvilier, Sorvilier, Tavannes, Tramelan,
-Valbirse, Villeret. *
+Neuveville, Loveresse, Mont-Tramelan, Nods, Orvin, Perrefitte, Péry-La Heutte,
+Petit-Val, Plateau de Diesse, Rebévelier, Reconvilier, Renan (BE), Roches
+(BE), Romont (BE), Saicourt, Saint-Imier, Sauge, Saules (BE), Schelten, Seehof, Sonceboz-Sombeval, Sonvilier, Sorvilier, Tavannes, Tramelan, Valbirse,
+Villeret. *
 4
 
 Les institutions culturelles suivantes sont soutenues par l'ensemble des communes de la région Biel/Bienne-Seeland-Jura bernois: *
@@ -924,7 +925,7 @@ c * Centre Albert Anker (commune-siège Anet).
 Les institutions culturelles suivantes sont soutenues par les communes de la
 sous-région Biel/Bienne-Jura bernois: *
 a
-b
+b*
 c
 d
 e
@@ -932,27 +933,26 @@ f
 g
 h*
 i*
-k
+k*
+l
 
 Centre de culture et de loisirs (commune-siège Saint-Imier),
-Centre culturel de la Prévôté (commune-siège Moutier),
+…
 Café-Théâtre de la Tour de Rive (commune-siège La Neuveville),
 Centre culturel Le Royal (commune-siège Tavannes),
 Revue Intervalles (commune-siège Plateau de Diesse),
 Musée de St-Imier (commune-siège Saint-Imier),
 Musée d'Art et d'Histoire de la Neuveville (commune-siège La Neuveville),
-Musée du Tour automatique et d'Histoire de Moutier (commune-siège
-Moutier),
+…
 Bibliothèque régionale de St-Imier (commune-siège Saint-Imier),
-Bibliothèque régionale de Moutier (commune-siège Moutier),
+…
+Bibliothèque régionale de Tavannes (commune-siège Tavannes),
 
 423.411.1
-l
 m
 
 20
 
-Bibliothèque régionale de Tavannes (commune-siège Tavannes),
 Bibliothèque régionale de La Neuveville (commune-siège La Neuveville).
 
 Art. A1-2 *
@@ -1011,17 +1011,18 @@ a
 b*
 c
 d
+e*
 
 BeJazz (commune-siège Köniz),
 …
 Musée historique de Berne (commune-siège Berne),
 Buskers Bern (commune-siège Berne),
+Camerata Bern (commune-siège Berne),
 
 21
 
 423.411.1
 
-e * Camerata Bern (commune-siège Berne),
 f * Das Theater an der Effingerstrasse (commune-siège Berne),
 g * Bühnen Bern (commune-siège Berne),
 h
@@ -1065,15 +1066,15 @@ Boltigen, Gsteig, Lauenen, Lenk, Saanen, St. Stephan, Zweisimmen.
 Les institutions culturelles suivantes sont soutenues par les communes de la
 sous-région Thoune:
 a
+b
 
 Kunstmuseum Thun et Thun-Panorama (commune-siège Thoune),
+Stadtbibliothek Thun (commune-siège Thoune),
 
 423.411.1
 
 22
 
-b
-Stadtbibliothek Thun (commune-siège Thoune),
 c * Theater in Thun (commune-siège Thoune),
 d
 Museumsschloss Thun (commune-siège Thoune),
@@ -1613,6 +1614,11 @@ Décision
 22.11.2023
 22.11.2023
 13.11.2024
+17.09.2025
+17.09.2025
+17.09.2025
+17.09.2025
+17.09.2025
 
 423.411.1
 Entrée en vigueur
@@ -1639,6 +1645,11 @@ Entrée en vigueur
 01.01.2024
 01.01.2024
 01.01.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Elément
 
@@ -1669,6 +1680,11 @@ Art. A1-5 al. 5, f
 Art. A1-5 al. 5, g
 Art. A1-6 al. 2, d
 Art. A1-4 al. 2, t
+Art. A1-1 al. 2
+Art. A1-1 al. 3
+Art. A1-1 al. 6, b
+Art. A1-1 al. 6, h
+Art. A1-1 al. 6, k
 
 modifié
 abrogé
@@ -1692,6 +1708,11 @@ modifié
 modifié
 introduit
 modifié
+abrogé
+modifié
+modifié
+abrogé
+abrogé
 abrogé
 
 22-048
@@ -1717,6 +1738,11 @@ abrogé
 23-084
 23-084
 24-061
+25-077
+25-077
+25-077
+25-077
+25-077
 
 423.411.1
 
@@ -1959,6 +1985,8 @@ Art. A1-1
 Art. A1-1
 Art. A1-1 al. 1
 Art. A1-1 al. 2
+Art. A1-1 al. 2
+Art. A1-1 al. 3
 Art. A1-1 al. 3
 Art. A1-1 al. 4
 Art. A1-1 al. 4
@@ -1973,8 +2001,11 @@ Art. A1-1 al. 4, k
 Art. A1-1 al. 5, b
 Art. A1-1 al. 5, c
 Art. A1-1 al. 6
+Art. A1-1 al. 6, b
+Art. A1-1 al. 6, h
 Art. A1-1 al. 6, h
 Art. A1-1 al. 6, i
+Art. A1-1 al. 6, k
 Art. A1-2
 Art. A1-2 al. 1
 Art. A1-2 al. 2, c
@@ -1989,11 +2020,6 @@ Art. A1-3 al. 2, g
 Art. A1-4
 Art. A1-4
 Art. A1-4
-Art. A1-4 al. 1
-Art. A1-4 al. 2, b
-Art. A1-4 al. 2, e
-Art. A1-4 al. 2, f
-Art. A1-4 al. 2, g
 
 22.11.2023
 22.11.2023
@@ -2004,7 +2030,9 @@ Art. A1-4 al. 2, g
 08.06.2022
 08.06.2022
 28.10.2015
+17.09.2025
 12.11.2014
+17.09.2025
 27.11.2019
 08.06.2022
 08.06.2022
@@ -2018,8 +2046,11 @@ Art. A1-4 al. 2, g
 08.06.2022
 08.06.2022
 08.06.2022
+17.09.2025
 08.06.2022
+17.09.2025
 08.06.2022
+17.09.2025
 09.09.2015
 08.06.2022
 23.11.2022
@@ -2034,11 +2065,6 @@ Art. A1-4 al. 2, g
 14.05.2014
 17.09.2014
 09.09.2015
-08.06.2022
-08.06.2022
-08.06.2022
-08.06.2022
-08.06.2022
 
 Entrée en vigueur
 01.01.2024
@@ -2050,7 +2076,9 @@ Entrée en vigueur
 01.08.2022
 01.08.2022
 01.01.2016
+01.01.2026
 01.01.2015
+01.01.2026
 01.04.2020
 01.08.2022
 01.08.2022
@@ -2064,8 +2092,11 @@ Entrée en vigueur
 01.08.2022
 01.08.2022
 01.08.2022
+01.01.2026
 01.08.2022
+01.01.2026
 01.08.2022
+01.01.2026
 01.11.2015
 01.08.2022
 01.01.2023
@@ -2080,11 +2111,6 @@ Entrée en vigueur
 01.07.2014
 01.12.2014
 01.11.2015
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
 
 Modification
 
@@ -2109,29 +2135,29 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 abrogé
 introduit
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
+abrogé
 modifié
 abrogé
 modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
 modifié
 modifié
 
@@ -2144,7 +2170,9 @@ modifié
 22-048
 22-048
 15-89
+25-077
 14-111
+25-077
 20-001
 22-048
 22-048
@@ -2158,8 +2186,11 @@ modifié
 22-048
 22-048
 22-048
+25-077
 22-048
+25-077
 22-048
+25-077
 15-63
 22-048
 22-104
@@ -2174,11 +2205,6 @@ modifié
 14-50
 14-83
 15-63
-22-048
-22-048
-22-048
-22-048
-22-048
 
 423.411.1
 
@@ -2188,6 +2214,11 @@ Elément
 
 Décision
 
+Art. A1-4 al. 1
+Art. A1-4 al. 2, b
+Art. A1-4 al. 2, e
+Art. A1-4 al. 2, f
+Art. A1-4 al. 2, g
 Art. A1-4 al. 2, m
 Art. A1-4 al. 2, n
 Art. A1-4 al. 2, n
@@ -2212,6 +2243,11 @@ Art. A1-6 al. 2, d
 Art. A1-6 al. 2, d
 Art. A1-6 al. 2, e
 
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
 22.11.2023
 23.05.2018
 08.06.2022
@@ -2237,6 +2273,11 @@ Art. A1-6 al. 2, e
 27.11.2019
 
 Entrée en vigueur
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2022
 01.01.2024
 01.07.2018
 01.08.2022
@@ -2265,6 +2306,11 @@ Modification
 
 Référence ROB
 
+modifié
+abrogé
+modifié
+modifié
+modifié
 abrogé
 modifié
 abrogé
@@ -2289,6 +2335,11 @@ modifié
 modifié
 introduit
 
+22-048
+22-048
+22-048
+22-048
+22-048
 23-084
 18-041
 22-048
