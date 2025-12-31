@@ -1,374 +1,646 @@
 ---
 jurisdiction: "TG"
 number: "188.251"
-title: "Verordnung des Katholischen Kirchenrates über das Rechnungswesen der katholischen Kirchgemeinden"
+title: "Verordnung des Katholischen Kirchenrats über das Rechnungswesen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/214130/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258440/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18038"
 format: "pdf"
 ---
 
 188.251
 
-Verordnung des Katholischen Kirchenrates über das
-Rechnungswesen der katholischen Kirchgemeinden
-vom 8. Dezember 2004 (Stand 1. Januar 2005)
+Verordnung des Katholischen Kirchenrats über das
+Rechnungswesen (RWV)
+vom 10. Dezember 2025 (Stand 1. Januar 2026)
 
-Der Katholische Kirchenrat, gestützt auf § 115 Abs. 4 KOG1)
-beschliesst:
+Erlassen vom Kirchenrat der Katholischen Landeskirche des Kantons Thurgau gestützt auf § 25 des Gesetzes der Katholischen Synode über die katholischen Kirchgemeinden des Kanton Thurgau (KGG) 1) und § 26 Abs. 1 des Gesetzes der Katholischen Synode über die Katholische Landeskirche (LKG)2).
 
 1. Allgemeine Bestimmungen
 § 1
-Geltungsbereich
-1 Diese Verordnung regelt in Ergänzung zum Kirchenorganisationsgesetz (KOG) das
-Rechnungswesen der katholischen Kirchgemeinden.
+Zweck
+1 Die Verordnung regelt in Ergänzung zum Gesetz der Katholischen Synode über die
+Katholische Landeskirche (LKG) und dem Gesetz der Katholischen Synode über die
+katholischen Kirchgemeinden des Kantons Thurgau (KGG) den Finanzhaushalt, das
+Kreditrecht, die Rechnungslegung, die finanzielle Führung sowie die Haushaltskontrolle der katholischen Kirchgemeinden, Kirchgemeindeverbände und der Katholischen Landeskirche Thurgau.
+2 Weitere Details werden im Handbuch Rechnungswesen für Kirchgemeinden im
+Kanton Thurgau geregelt.
 § 2
-Jahresrechnung
-1 Die Jahresrechnung gliedert sich in die Verwaltungsrechnung (Erfolgsrechnung)
-und in die Bestandesrechnung (Bilanz).
+Geltungsbereich
+1 Dieser Verordnung unterstehen die katholischen Kirchgemeinden und Kirchgemeindeverbände.
+2 Für die Verwaltung der Landeskirche ergänzt diese Verordnung die Bestimmungen
+des LKG.
 § 3
-Verwaltungsrechnung
-1 Die Verwaltungsrechnung enthält die Laufende Rechnung und wenn nötig die Investitionsrechnung (§ 17).
-§ 4
-Haushaltgleichgewicht
-1 Die Laufende Rechnung ist grundsätzlich ausgeglichen zu führen.
-2 Für grössere Bauvorhaben sind rechtzeitig Rückstellungen zu bilden.
-§ 5
 Rechnungsjahr
 1 Rechnungsjahr ist das Kalenderjahr.
-§ 6
-Kontenrahmen
-1 Der vom Kirchenrat vorgeschriebene Kontenrahmen ist für den Aufbau des Voranschlages und der Jahresrechnung verbindlich.
-1)
 
-RB 188.21
+1)
+2)
+
+RB 188.23
+RB 188.22
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 188.251
+
+RWV
+
+§ 4
+Kontenplan
+1 Der im Handbuch vorgeschriebene Kontenplan ist für den Aufbau des Budgets und
+der Jahresrechnung verbindlich.
+§ 5
+Finanz- und Verwaltungsvermögen
+1 Das Finanzvermögen umfasst jene Vermögenswerte, die ohne Beeinträchtigung der
+öffentlichen Aufgabenerfüllung veräussert werden können.
+2 Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung dienen.
+§ 6
+Einnahmen, Ausgaben und Anlagen
+1 Einnahmen sind Zahlungen Dritter, die das Vermögen vermehren.
+2 Eine Ausgabe ist die Bindung von Finanzvermögen zur Erfüllung öffentlicher Aufgaben. Sie bedarf einer Rechtsgrundlage oder eines Kredites.
+3 Eine Anlage ist ein Finanzvorfall, dem ein frei realisierbarer Wert gegenübersteht
+und der bloss zur Umschichtung innerhalb des Finanzvermögens dient.
 § 7
-
-V des Kath. Kirchenrates - Rechnungswesen der kath. Kirchgemeinden
-
-Zweckbindung der Steuern
-
-Die Kirchensteuern der natürlichen und der juristischen Personen sowie der Anteil
-der Kirchgemeinden an den Grundstückgewinnsteuern gemäss § 203 des Steuergesetzes vom 14. September 19921) dürfen nur zur Deckung der gesetzlichen Aufgaben
-gemäss KOG2) verwendet werden. Ausnahmen sind in § 69 KOG geregelt.
-1
-
-2. Vermögen der Kirchgemeinden und der Landeskirche
-2.1. Bestandesrechnung
+Neue und gebundene Ausgaben
+1 Eine Ausgabe gilt als neu, wenn hinsichtlich der Notwendigkeit, des Zeitpunkts ihrer Vornahme oder anderer Umstände ein grosser Handlungsspielraum besteht.
+2 Eine Ausgabe gilt als gebunden, wenn sie nicht als neu im Sinne von Abs. 1 gilt.
 § 8
-Inhalt
-1 Die Bestandesrechnung enthält alle Vermögenswerte und die Verpflichtungen sowie das Eigenkapital oder den Bilanzfehlbetrag.
+Aufwand und Ertrag
+1 Als Aufwand gilt der Wertverzehr, als Ertrag der Wertzuwachs innerhalb einer bestimmten Periode.
 § 9
-Aktiven
-1 Die Aktiven setzen sich aus dem Verwaltungs- und dem Finanzvermögen sowie
-den Vorschüssen an Spezialfinanzierungen zusammen.
-2 Das Verwaltungsvermögen umfasst jene Vermögenswerte, die der kirchlichen Aufgabenerfüllung gemäss KOG dienen und somit nicht veräussert werden dürfen.
-3 Dem Finanzvermögen werden neben liquiden Mitteln und Forderungen diejenigen
-Vermögenswerte zugeordnet, welche nicht dem Verwaltungsvermögen zuzuordnen
-sind.
-4 Der Bilanzfehlbetrag erfasst die das Vermögen übersteigenden Verpflichtungen.
+Erfolgsrechnung
+1 Die Erfolgsrechnung weist für die Rechnungsperiode die Erträge und Aufwände
+der öffentlich-rechtlichen Körperschaft aus.
 § 10
-Passiven
-1 Die Passiven setzen sich aus dem Fremdkapital, den Spezialfinanzierungen und
-dem Eigenkapital zusammen.
-2 Das Fremdkapital umfasst Schulden, kirchliche Stiftungen (§ 108 KOG), einen allfälligen Fürsorgefonds sowie andere Fonds und die Rückstellungen.
-3 Das Eigenkapital besteht aus dem die Verpflichtungen übersteigenden Vermögen.
-§ 11
-Spezialfinanzierungen
-1 Einlagen in Spezialfinanzierungen müssen vorgenommen werden, wenn die
-zweckgebundenen Einnahmen höher sind als der Aufwand.
-1)
-2)
+Investitionsrechnung
+1 Die Investitionsrechnung enthält Posten mit einer mehrjährigen Nutzungsdauer, die
+aktiviert werden, sowie die damit zusammenhängenden Einnahmen.
+2 Die Aktivierungsgrenze wird nach dem Prinzip der Stetigkeit festgelegt. Die Aktivierungsgrenze muss durch die Kirchgemeindeversammlung in der Kirchgemeindeordnung oder jährlich im Anhang zur Jahresrechnung festgelegt werden. Dabei sind
+die im Handbuch Rechnungswesen definierten Aktivierungsgrenzen zu Grunde zu
+legen.
 
 2
 
-RB 640.1
-RB 188.21
-
-V des Kath. Kirchenrates - Rechnungswesen der kath. Kirchgemeinden
+RWV
 
 188.251
 
-Entnahmen aus Spezialfinanzierungen können vorgenommen werden, wenn die
-zweckgebundenen Einnahmen tiefer sind als der Aufwand.
-3 Vorschüsse an Spezialfinanzierungen sind lediglich bei zweckgebundenen Einnahmen, die den Aufwand vorübergehend nicht decken, zulässig.
-4 Verpflichtungen und Vorschüsse der Spezialfinanzierungen sind in der Regel zu
-verzinsen.
-5 Eine Spezialfinanzierung ist aufzulösen, wenn ihr Verwendungszweck entfällt oder
-seit 5 Jahren nicht mehr verfolgt worden ist.
-2
+Die Investitionsrechnung wird Ende Jahr durch Aktivierung oder Passivierung über
+die Bilanz abgeschlossen.
+4 Überschreiten die Gesamtkosten pro Objekt die Aktivierungsgrenze, muss eine
+Ausgabe in der Investitionsrechnung verbucht werden.
+3
 
+2. Haushaltsteuerung
+§ 11
+Grundsätze der Haushaltsführung
+1 Die Haushaltsführung richtet sich nach den Grundsätzen der Gesetzmässigkeit, des
+Haushaltsgleichgewichts, der Sparsamkeit, der Wahrheit, der Dringlichkeit, der
+Vollständigkeit, der Klarheit, der Genauigkeit und der Wirtschaftlichkeit.
+2 Feste Anteile der Kirchensteuer der natürlichen und juristischen Personen sowie
+der Anteil der Grundstückgewinnsteuern dürfen nicht zur Deckung einzelner Ausgaben über Spezialfinanzierungen oder unmittelbar zur Abschreibung bestimmter Ausgaben verwendet werden.
+3 Der Kirchenrat kann gestützt auf § 22 Abs. 2 KGG in besonders begründeten Fällen Ausnahmegenehmigungen für die Bestimmung gemäss Abs. 2 erteilen.
 § 12
-Bewertungsgrundsätze
-1 Das Finanzvermögen ist nach kaufmännischen Grundsätzen zu bilanzieren.
-2 Das Verwaltungsvermögen ist pro memoria oder falls gegeben zum jeweiligen
-Restbuchwert zu bilanzieren.
-3 Die Übertragung vom Finanz- ins Verwaltungsvermögen erfolgt zum Buchwert.
-4 Vermögenswerte, die für die kirchliche Aufgabenerfüllung nicht mehr benötigt
-werden, sind durch die Exekutive mit Zustimmung des Kirchenrates zu entwidmen
-und in das Finanzvermögen zu überführen mit gleichzeitiger entsprechender Wertberichtigung.
-5 Die Veräusserung von unbeweglichem Vermögen, Kult- und Kunstgegenständen
-ist unzulässig, aber ausnahmsweise mit Bewilligung des Kirchenrates möglich (§ 39
-KOG1)).
+Finanzplan
+1 Der Finanzplan ist von der Exekutive in geraden Jahren mindestens auf für die das
+Budget folgenden drei Jahre zu erstellen. Bei Investitionen ist von der Exekutive zusätzlich ein Finanzplan zu erstellen.
+2 Der Finanzplan ist der jeweiligen Legislative in geraden Jahren zur Kenntnis zu
+bringen.
+3 Der Finanzplan entfaltet keine Rechtskraft.
 § 13
-Detaildarstellung im Anhang zur Bestandesrechnung
-1 Im Anhang zur Bestandesrechnung sind folgende Details aufzuzeigen:
+Inhalt Finanzplan
+1 Der Finanzplan enthält mindestens:
 1.
-Schulden, kurz-, mittel- und langfristig
+die Rahmenbedingungen
 2.
-Vermögensanlagen und Jahreszins
+einen Überblick über Aufwand und Ertrag der Erfolgsrechnung
 3.
-Liegenschaften im Verwaltungsvermögen (einzeln)
+eine Übersicht über die Investitionen
 4.
-Liegenschaften im Finanzvermögen (einzeln)
-2 Bei den Liegenschaften ist der Gebäudeversicherungswert anzugeben.
-
-1)
-
-RB 188.21
+den voraussichtlichen Finanzbedarf
+5.
+eine Übersicht über die Entwicklung des Vermögens und der Schulden
+§ 14
+Budget
+1 Die Exekutive erstellt jährlich den Budgetentwurf und legt ihn der Legislative zur
+Genehmigung vor.
 
 3
 
 188.251
 
-V des Kath. Kirchenrates - Rechnungswesen der kath. Kirchgemeinden
+RWV
 
-2.2. Abschreibungen
-§ 14
-Abschreibung von Verwaltungsvermögen
-1 Die Objekte des Verwaltungsvermögens sind nach den Grundsätzen von Wertverzehr sowie einer finanz- und volkswirtschaftlich angemessenen Selbstfinanzierung
-der Investitionsausgaben abzuschreiben. In der Regel wird vom Restbuchwert abgeschrieben (degressive Methode), lineare Abschreibungen sind jedoch zulässig und
-bei grösseren Investitionen sogar zweckmässig.
-2 Mindestsätze bei Abschreibungen vom Restbuchwert:
-1.
-8 % bei Grundstücken, Tief- und Hochbauten sowie Investitionen wie zum
-Beispiel für Orgeln und Glocken
-2.
-20 % bei Mobilien, Maschinen und Fahrzeugen sowie übrigen Sachgütern
-3.
-40 % bei Informatikaufwendungen
-3 Für lineare Abschreibungen gelten die nachfolgenden Mindestabschreibungssätze
-vom Anschaffungswert:
-1.
-4 % bei Grundstücken, Tief- und Hochbauten sowie Investitionen wie zum
-Beispiel für Orgeln und Glocken
-2.
-10 % bei Mobilien, Maschinen und Fahrzeugen sowie übrigen Sachgütern
-3.
-20 % bei Informatikaufwendungen
-4 Zusätzliche Abschreibungen sind zulässig, soweit
-1.
-kein noch abzudeckender Bilanzfehlbetrag vorhanden ist
-2.
-die zusätzlichen Abschreibungen im Budget vorgesehen sind oder als Nachtragskredit bewilligt werden und
-3.
-dadurch kein Bilanzfehlbetrag entsteht
+Liegt bis zu der in § 60 festgelegten Frist noch kein Budget vor, ist die Exekutive
+ermächtigt, die für die ordentliche Aufgabenerfüllung notwendigen Ausgaben zu tätigen.
+2
+
 § 15
-Bilanzfehlbetrag
-1 Der Bilanzfehlbetrag ist jährlich um einen Fünftel abzuschreiben.
-
-3. Hauptrechnung und Sonderrechnungen
-3.1. Hauptrechnung
+Budgetgliederung
+1 Das Budget wird nach der funktionalen Gliederung strukturiert.
 § 16
-Laufende Rechnung
-1 Die Laufende Rechnung enthält den Aufwand und den Ertrag eines Rechnungsjahres. Der Saldo der Laufenden Rechnung ist der Rechnungsvorschlag oder der Rech nungsrückschlag. Dieser verändert das Eigenkapital, bzw. den Bilanzfehlbetrag.
+Budgetinhalt
+1 Das Budget enthält:
+1.
+zu bewilligende Aufwände und erwartete Erträge in der Erfolgsrechnung
+2.
+zu bewilligende Ausgaben und erwartete Einnahmen in der Investitionsrechnung
+2 Mit dem Budget ist die Legislative über die Finanzierung und die wesentlichen
+Veränderungen gegenüber dem letzten Budget und der Rechnung des Vorjahres zu
+informieren.
+§ 17
+Verfügung über Kredite
+1 Über die von der Legislative erteilten Kredite verfügt die Exekutive.
+§ 18
+Spezialfinanzierungen
+1 Spezialfinanzierungen liegen vor, wenn Mittel zur Erfüllung bestimmter öffentlicher Aufgaben zweckgebunden sind. Die Errichtung einer Spezialfinanzierung bedarf einer rechtlichen Grundlage. Hauptsteuern dürfen nicht zweckgebunden werden.
+2 Aufwand und Ertrag der Spezialfinanzierungen werden in der Erfolgsrechnung gebucht. Saldi von Spezialfinanzierungen werden bilanziert.
+3 Der Spezialfinanzierung sind in der Regel im Sinne einer Vollkostenrechnung alle
+direkten und kalkulatorischen Aufwände und Ausgaben beziehungsweise Erträge
+und Einnahmen zu belasten beziehungsweise gutzuschreiben.
+4 Die bilanzierten Saldi der Spezialfinanzierungen sind in der Regel zu verzinsen.
+Die Exekutive legt den Zinssatz fest.
+§ 19
+Fonds im Eigenkapital
+1 Für zum Vermögen gehörende zweckbestimmte Fonds sind Konten in der Bilanz
+und gegebenenfalls in der Erfolgsrechnung zu führen.
+2 Fonds sind zu verzinsen, es sei denn, dass sie aus eigenen Mitteln geäufnet worden
+sind. Vorbehalten bleiben allfällige Bestimmungen des Fondsreglements.
 
 4
 
-V des Kath. Kirchenrates - Rechnungswesen der kath. Kirchgemeinden
-
-§ 17
+RWV
 
 188.251
 
-Investitionsrechnung
+Für Fonds sind Reglemente zu erstellen, die mindestens Auskunft über den Verwendungszweck, die Verfügungsberechtigung, die Verzinsung und Verwaltung geben müssen.
+4 Die Bildung von Fonds zu Lasten des bestehenden Eigenkapitals ist nicht zulässig.
+3
 
-Die Investitionsrechnung erfasst diejenigen Finanzvorfälle, welche grössere Vermögenswerte mit mehrjähriger Nutzungsdauer schaffen.
-2 Sie weist die Brutto- und Nettoinvestitionen aus.
-3 Mit dem Gemeindebeschluss über Investitionen ist die Art der Schuldentilgung und
-der Abschreibung festzulegen.
-4 Kleinere Investitionsausgaben können der Laufenden Rechnung belastet werden.
-Als Abgrenzungslimiten gelten 20 % des Steuerertrages, mindestens Fr. 10'000,
-höchstens Fr. 100'000.
-5 Die Investitionsrechnung wird Ende Jahr durch Aktivierung, bzw. Passivierung,
-über die Bestandesrechnung abgeschlossen.
-6 Nach Bauvollendung ist eine Gesamtkostenzusammenstellung mit Vergleich zum
-Kostenvoranschlag zu veröffentlichen und der Kirchgemeindeversammlung zur Genehmigung vorzulegen.
-1
-
-§ 18
-Darstellung der Verwaltungsrechnung
-1 Dem Voranschlag sind die Zahlen des vorangegangenen Budgets und der Vorjahresrechnung gegenüberzustellen.
-
-3.2. Sonderrechnungen
-§ 19
-Stiftungen und Fonds
-1 Für nicht zum Vermögen der Kirchgemeinde oder Landeskirche gehörende Stiftungen und Fonds sind getrennte Rechnungen zu erstellen (§ 115 KOG1)).
 § 20
-Alters- und Pflegeheime
-1 Kirchgemeinden, die Alters- und Pflegeheime besitzen, haben dafür eine gesonderte Rechnung zu führen. Sie ist im Anhang zur Jahresrechnung aufzuführen.
-
-4. Rechnungsführung
+Erneuerungsfonds Sachanlagen Finanzvermögen
+1 Der Erneuerungsfonds für Sachanlagen im Finanzvermögen gilt als zweckgebundenes Eigenkapital und dient zur langfristigen Vorfinanzierung von Erneuerungs- und
+Sanierungskosten von Bauten und Anlagen.
+2 Die Schaffung oder Aufhebung eines Erneuerungsfonds bedarf der Zustimmung
+der Legislative.
+3 Einlagen und Entnahmen sind mit dem Budgetbeschluss oder mit dem Beschluss
+über die Verwendung des Rechnungsergebnisses zu genehmigen.
+4 Erneuerungsfonds für Sachanlagen im Finanzvermögen können verzinst werden.
+5 Erneuerungsfonds für Sachanlagen im Finanzvermögen bedürfen eines eigenen Reglements, das mindestens Auskunft über den Verwendungszweck, die Verfügungsberechtigung, die Verzinsung und Verwaltung geben muss.
 § 21
-Grundsätze
-1 Die Rechnungsführung richtet sich nach den Grundsätzen der Vollständigkeit, der
-Klarheit, der Genauigkeit, der Wahrheit, der Brutto- und Sollverbuchung sowie der
-Verbindlichkeit des vorher genehmigten Voranschlages.
-1)
-
-RB 188.21
+Erneuerungsfonds Sachanlagen Verwaltungsvermögen
+1 Der Erneuerungsfonds für Sachanlagen im Verwaltungsvermögen gilt als zweckgebundenes Eigenkapital und dient zur langfristigen Vorfinanzierung von Erneuerungs- und Sanierungskosten von Bauten und Anlagen.
+2 Die Schaffung oder Aufhebung eines Erneuerungsfonds bedarf der Zustimmung
+der Legislative.
+3 Einlagen und Entnahmen sind mit dem Budgetbeschluss oder mit dem Beschluss
+über die Verwendung des Rechnungsergebnisses zu genehmigen.
+4 Erneuerungsfonds für Sachanlagen im Verwaltungsvermögen werden nicht verzinst.
+5 Erneuerungsfonds für Sachanlagen im Verwaltungsvermögen bedürfen keines
+eigenen Reglements.
+§ 22
+Legate und Schenkungen
+1 Für zum Vermögen gehörende zweckbestimmte Legate und Schenkungen sind
+Konten in der Bilanz und gegebenenfalls in der Erfolgsrechnung zu führen.
+2 Legate und Schenkungen sind zu verzinsen, es sei denn, dass sie aus eigenen Mitteln geäufnet worden sind. Vorbehalten bleiben allfällige Bestimmungen der Weisungen.
 
 5
 
 188.251
-§ 22
 
-V des Kath. Kirchenrates - Rechnungswesen der kath. Kirchgemeinden
+RWV
 
-Kirchgemeindeverbände
+Für Legate und Schenkungen sind Weisungen zu erstellen, die mindestens Auskunft über den Verwendungszweck, die Verfügungsberechtigung, die Verzinsung
+und Verwaltung geben müssen.
+3
 
-Erfüllen Kirchgemeinden Aufgaben gemeinsam mit anderen Kirchgemeinden, haben sie ihren Anteil in der Rechnung auszuweisen.
-1
-
-5. Haushaltführung
 § 23
-Grundsatz
-1 Die Haushaltführung richtet sich nach den Grundsätzen der Gesetzmässigkeit, des
-Haushaltgleichgewichtes sowie der Sparsamkeit und Wirtschaftlichkeit.
+Vorfinanzierungen
+1 Die Bildung von Reserven für noch nicht beschlossene Vorhaben (Vorfinanzierungen) kann budgetiert oder mit dem Rechnungsabschluss vorgenommen werden. Sie
+benötigen einen Beschluss der Legislative. Sie werden als ausserordentlicher Aufwand ausgewiesen.
+2 Vorfinanzierungen können nur gebildet werden, wenn die vorgeschriebenen Mindestabschreibungen gedeckt sind und kein Bilanzfehlbetrag vorhanden ist oder dadurch entsteht.
+3 Die Bildung von Vorfinanzierungen zu Lasten des bestehenden Eigenkapitals ist
+nicht zulässig.
+4 Unter Vorbehalt anderer rechtlicher Regelungen ist die Vorfinanzierung aufzulösen, sobald feststeht, dass das Investitionsvorhaben nicht ausgeführt wird.
+5 Die aus allgemeinen Steuermitteln geäufneten Vorfinanzierungen sind nicht zu verzinsen.
 § 24
-Beiträge aus dem Finanzausgleich
-1 Die Beiträge aus dem Finanzausgleich der Landeskirche dienen der Entschuldung,
-insbesondere zur Rückzahlung von Bankdarlehen für Bauten sowie zur Erhaltung
-der Bausubstanz.
-2 In Ausnahmefällen werden sie zur Stützung des ordentlichen Haushalts (Löhne)
-zugesprochen.
-3 Im Zuwendungsbeschluss werden die Verwendungszwecke angegeben.
+Haushaltsgleichgewicht
+1 Weist die Bilanz einen Bilanzfehlbetrag aus, ist dieser jährlich um mindestens
+20 % des Restbuchwertes abzutragen; die entsprechenden Beträge sind im Budget zu
+berücksichtigen.
+2 Das kumulierte Ergebnis der Erfolgsrechnung soll innert acht Jahren einen Ertragsüberschuss ausweisen oder ausgeglichen sein. Massgebend für die Bemessung sind
+die letzten fünf Jahresrechnungen sowie das budgetierte Ergebnis des aktuellen
+Jahres. Ein Aufwandüberschuss soll im folgenden Budget und dem ersten Planjahr
+ausgeglichen werden.
+3 Von der Ausgleichsregelung gemäss Abs. 2 kann abgewichen werden, solange der
+Nettoverschuldungsquotient unter 100 % liegt.
 § 25
-Fürsorgefonds
-1 Wo ein Fürsorgefonds besteht, darf der jährliche Ertrag für Fürsorgezwecke verwendet werden. Dabei ist vom durchschnittlichen Zinsfuss der Vermögenswerte der
-Gemeinde auszugehen. Die Äufnung des Fürsorgefonds mittels Steuergeldern ist untersagt. Dagegen sind freiwillige Zuwendungen sowie Zuschreibungen nicht verausgabter Kapitalerträge zulässig.
-2 Aufwendungen aus dem Fürsorgefonds fallen nicht unter die Bestimmungen von
-§ 69 KOG1).
-3 Die Auflösung des Fürsorgefonds bedarf der Zustimmung des Kirchenrates.
-§ 26
-Finanzplan
-1 Periodisch kann ein mittelfristiger Finanzplan aufgestellt werden. Er dient als Führungsinstrument der Kirchenvorsteherschaft oder des Kirchenrates.
-2 Der Finanzplan soll enthalten:
+Finanzkennzahlen
+1 Die Finanzkennzahlen werden nach den Vorgaben des Handbuch Rechnungswesen
+berechnet.
+2 Zu den Finanzkennzahlen gehören insbesondere:
 1.
-einen Überblick über Aufwand und Ertrag der Laufenden Rechnung
+Nettoverschuldungsquotient
 2.
-eine Übersicht über die Investitionen
+Selbstfinanzierungsgrad
 3.
-den voraussichtlichen Finanzbedarf und die Angabe der Finanzierungsmöglichkeiten
-1)
+Zinsbelastungsanteil
+4.
+Nettoschuld/Nettovermögen in Franken je Mitglied
 
 6
 
-RB 188.21
-
-V des Kath. Kirchenrates - Rechnungswesen der kath. Kirchgemeinden
-
 188.251
 
-4.
+RWV
 
-soweit erforderlich, eine Übersicht über die Entwicklung des Vermögens und
-der Schulden
-3 Der Finanzplan entfaltet keine Rechtskraft.
-
-6. Haushaltkontrolle
-§ 27
-Aufgaben Rechnungsprüfungskommission
-1 Die Rechnungsprüfungskommission prüft die Buchhaltung und die Jahresrechung
-in formeller und materieller Hinsicht (§ 105 KOG1)).
-2 Sie erstellt der zuständigen Behörde und den für die Genehmigung der Rechnung
-zuständigen Instanzen einen schriftlichen Bericht.
-3 Sie ist berechtigt, die Vorlage der Bücher und Belege, wie Rechnungen, Quittungen, Beschlüsse, Verträge und alle Auskünfte zu verlangen, die sie für die Durchführung einer einwandfreien Prüfung als notwendig erachtet.
-§ 28
-Inhalt
-1 Zur Prüfung gehören insbesondere:
-1.
-die Einhaltung des Voranschlages und der Finanzkompetenzen
-2.
-die Einhaltung des Kontenplanes
-3.
-die Belegordnung
-4.
-die rechnerische Richtigkeit der Belege und der Jahresrechnung
 5.
-der Bestand und die Vollständigkeit der Aktiven und Passiven
-6.
-die Ordnungsmässigkeit der Bewertung
-7.
-die Wirtschaftlichkeit der Aufgabenerfüllung
-2 Die Rechnungsprüfungskommission der Kirchgemeinde kann zur Prüfung der
-Jahresrechnungen Experten beiziehen.
-§ 29
-Kontrolle
-1 Die Rechnungsprüfungskommission kann während des Jahres angemeldete Zwischenrevisionen und unangemeldete Kontrollen des Kassenbestandes, der Geldkonten und des Wertschriftenbestandes vornehmen.
-§ 30
-Bericht
-1 Das Ergebnis der Prüfungen ist in einem von den Mitgliedern der Rechnungsprüfungskommission unterzeichneten Protokoll festzuhalten. Dieses ist dem Original
-der Jahresrechnung beizulegen.
-1)
 
-RB 188.21
+Bilanzüberschussquotient
+
+3. Kreditrecht
+§ 26
+Kreditbegriff
+1 Ein Kredit ist die Ermächtigung, für einen bestimmten Zweck bis zu einem bestimmten Betrag finanzielle Verpflichtungen einzugehen.
+2 Kredite sind vor dem Eingehen neuer Verpflichtungen einzuholen. Sie sind in
+Form von Verpflichtungskrediten, Zusatzkrediten, Budgetkrediten oder Nachtragskrediten zu beantragen.
+3 Sie sind für jenen Zweck zu verwenden, für den sie bewilligt wurden.
+4 Sie werden aufgrund sorgfältiger Schätzungen des voraussichtlichen Bedarfs festgelegt.
+§ 27
+Verpflichtungskredit
+1 Objektkredite sind in der Form des Verpflichtungskredits besonders zu beschliessen. Sie erstrecken sich in der Regel über mehr als ein Kalenderjahr.
+2 Der Objektkredit gibt die Ermächtigung, für ein Einzelvorhaben bis zum bewilligten Betrag Verpflichtungen einzugehen.
+§ 28
+Brutto- und Nettokredit
+1 Ein Verpflichtungskredit wird in der Regel als Bruttokredit beschlossen. Er kann
+als Nettokredit als Saldo zwischen Ausgaben und Einnahmen beschlossen werden,
+wenn die Beiträge Dritter in ihrer Höhe rechtskräftig zugesichert sind oder wenn der
+Verpflichtungskredit vorbehältlich bestimmter Leistungen Dritter bewilligt wird.
+§ 29
+Budgetierung
+1 Der Mittelbedarf aus Verpflichtungskrediten für das Kalenderjahr ist in das jeweilige Budget aufzunehmen.
+§ 30
+Abrechnung
+1 Im Rechnungsabschluss ist über die abgeschlossenen oder allenfalls hinfälligen
+Verpflichtungskredite Rechenschaft abzulegen.
+§ 31
+Verpflichtungskreditkontrolle
+1 Über die aktuellen Verpflichtungskredite ist laufend Kontrolle zu führen.
 
 7
 
 188.251
 
-V des Kath. Kirchenrates - Rechnungswesen der kath. Kirchgemeinden
+RWV
 
-Details zur Prüfung werden in einem internen Bericht zu Handen der Kirchenvorsteherschaft, bzw. des Kirchenrates festgehalten.
-2
-
-§ 31
-Archivierung
-1 Die Buchhaltungsbelege sind während mindestens zehn Jahren, die Bücher und
-Jahresrechnungen dauernd im Archiv schadensicher aufzubewahren.
-
-7. Übergangs- und Schlussbestimmungen
 § 32
-Aufhebung bisherigen Rechts
-1 Die Verordnung des Katholischen Kirchenrates des Kantons Thurgau über das
-Rechnungswesen der katholischen Kirchgemeinden vom 20. September 1969 wird
-aufgehoben.
+Zusatzkredit
+1 Der Zusatzkredit ist die Ergänzung eines nicht ausreichenden Verpflichtungskredits.
+2 Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der bewilligte,
+teuerungsbereinigte Verpflichtungskredit um über 10 %, jedoch um mindestens den
+Betrag für die Aktivierungsgrenze gemäss § 10, überschritten wird, muss die Exekutive vor dem Eingehen neuer Verpflichtungen einen Zusatzkredit anfordern.
+3 Mehrkosten aufgrund von gebundenen Ausgaben benötigen keinen Zusatzkredit.
 § 33
-Inkrafttreten
-1 Diese Verordnung tritt auf den 1. Januar 2005 in Kraft.
+Budgetkredit
+1 Mit dem Budgetkredit ermächtigt die Legislative die Exekutive, die Jahresrechnung für den angegebenen Zweck bis zum festgelegten Betrag zu belasten.
+2 Nicht beanspruchte Kredite verfallen am Ende des Rechnungsjahres.
 § 34
-Bilanzbereinigung
-1 Für die Einführung des einheitlichen Kontenrahmens und die Bilanzbereinigung
-wird eine Übergangsfrist bis 1. Januar 2007 gewährt.
+Sperrvermerk
+1 Voraussehbare Aufwände oder Ausgaben aus Verpflichtungskrediten für die bei
+der Beschlussfassung über das Budget der Entscheid der Legislative noch aussteht,
+sind mit einem Sperrvermerk ins Budget aufzunehmen. Sie bleiben gesperrt, bis die
+Rechtsgrundlage in Kraft ist.
+§ 35
+Nachtragskredit
+1 Der Nachtragskredit ist die Aufstockung eines nicht ausreichenden Budgetkredits.
+2 Zeigt sich vor oder während der Beanspruchung des Budgetkredites, dass der bewilligte Betrag nicht ausreicht, muss die zuständige Exekutive vor dem Eingehen
+neuer Verpflichtungen einen Nachtragskredit anfordern. Vorbehalten bleibt die Kreditüberschreitung für nicht beinflussbare Ausgaben nach § 36.
+3 Über die Nachtragskredite entscheidet die Legislative, soweit nicht die Exekutive
+zuständig ist.
+§ 36
+Kreditüberschreitung
+1 Erträgt die Vornahme eines Aufwandes oder einer Ausgabe, für die im Budget kein
+ausreichender Kredit bewilligt ist, ohne nachteilige Folgen für die Körperschaft keinen Aufschub oder handelt es sich um eine gebundene oder nicht beeinflussbare
+Ausgabe, kann die Exekutive eine Kreditüberschreitung beschliessen.
+2 Kreditüberschreitungen sind ferner zulässig für Aufwände und Ausgaben, denen im
+gleichen Rechnungsjahr entsprechende sachbezogene Erträge und Einnahmen gegenüberstehen.
+3 Die Exekutive hat die Legislative über die Kreditüberschreitungen mit dem Rechnungsabschluss unter Darlegung der Begründungen zu orientieren.
 
 8
 
-V des Kath. Kirchenrates - Rechnungswesen der kath. Kirchgemeinden
+RWV
 
 188.251
+
+4. Rechnungslegung
+§ 37
+Zweck
+1 Die Rechnungslegung soll ein Bild des Finanzhaushalts zeigen, das der tatsächlichen Vermögens-, Finanz- und Ertragslage entspricht.
+§ 38
+Grundsätze
+1 Die Rechnungslegung richtet sich nach den Grundsätzen der Bruttodarstellung, der
+Periodenabgrenzung, der Fortführung, der Wesentlichkeit, der Verständlichkeit, der
+Zuverlässigkeit, der Vergleichbarkeit und der Stetigkeit.
+§ 39
+Wertberichtigungen Verwaltungsvermögen
+1 Eine Wertberichtigung wird als ausserplanmässige Abschreibung verbucht. Diese
+ausserplanmässigen Abschreibungen sind aus betriebswirtschaftlichen Überlegungen
+heraus vorzunehmen. Sie werden in jenen Fällen vorgenommen, wo das Anlagegut
+vor Ablauf der Nutzungsdauer nicht mehr zur Verfügung steht.
+§ 40
+Inhalt Jahresrechnung
+1 Die Jahresrechnung enthält die folgenden Elemente:
+1.
+Bilanz
+2.
+Erfolgsrechnung
+3.
+Investitionsrechnung
+4.
+Anhang
+2. Im Anhang sind insbesondere aufzuführen:
+1.
+der Eigenkapitalnachweis
+2.
+der Rückstellungsspiegel
+3.
+der Anlagespiegel
+4.
+die Angaben zu den Vorfinanzierungen
+5.
+der Kreditspiegel
+6.
+die Finanzkennzahlen
+7.
+die Grundsätze der Rechnungslegung
+8.
+zusätzliche Angaben, die für die finanzielle Beurteilung von Bedeutung sind,
+zum Beispiel der Beteiligungs- und Gewährleistungsspiegel
+§ 41
+Bilanz
+1 In der Bilanz werden einander die aktiven (Vermögen) und die passiven (Verpflichtungen und Eigenkapital) Bestände gegenübergestellt.
+2 Die Aktiven werden in Finanzvermögen und Verwaltungsvermögen gegliedert.
+3 Die Passiven werden in Fremdkapital und Eigenkapital gegliedert.
+
+9
+
+188.251
+
+RWV
+
+§ 42
+Erfolgsrechnung
+1 Die Erfolgsrechnung weist auf der ersten Stufe das operative und auf der zweiten
+Stufe das ausserordentliche Ergebnis je mit dem Aufwand- beziehungsweise dem
+Ertragsüberschuss aus, ferner das Gesamtergebnis, welches das Eigenkapital verändert.
+2 Aufwand und Ertrag gelten als ausserordentlich, wenn mit ihnen in keiner Art und
+Weise gerechnet werden konnte und sie sich der Einflussnahme und Kontrolle entziehen oder sie nicht zum operativen Bereich gehören. Als ausserordentlicher Aufwand respektive ausserordentlicher Ertrag gelten auch zusätzliche Abschreibungen,
+die Abtragung des Bilanzfehlbetrags sowie Einlagen in und Entnahmen aus Eigenkapital.
+§ 43
+Investitionsrechnung
+1 Die Investitionsrechnung stellt einander die Investitionsausgaben und die Investitionseinnahmen gegenüber.
+§ 44
+Eigenkapitalnachweis
+1 Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals
+auf.
+§ 45
+Rückstellungsspiegel
+1 Im Rückstellungsspiegel sind alle bestehenden Rückstellungen einzeln aufzuführen.
+2 Die Rückstellungen sind nach Kategorien zu gliedern.
+§ 46
+Beteiligungsspiegel
+1 Im Beteiligungsspiegel sind sowohl die kapitalmässigen Beteiligungen als auch die
+Organisationen aufzuführen, die durch die Körperschaften massgeblich beeinflusst
+werden.
+§ 47
+Gewährleistungsspiegel
+1 Im Gewährleistungsspiegel sind Tatbestände aufzuführen, aus denen sich in Zukunft eine wesentliche Verpflichtung der Körperschaft ergeben könnte.
+§ 48
+Anlagespiegel
+1 Der Anlagespiegel enthält die Summe der Anlagebuchwerte und die kumulierten
+Abschreibungen (aggregiert mit den kumulierten Wertverlusten) zu Beginn und am
+Ende der Periode.
+
+10
+
+RWV
+
+188.251
+
+§ 49
+Bilanzierung
+1 Vermögenswerte im Finanzvermögen werden grundsätzlich zum Einstandswert bilanziert. Wertberichtigungen sind vorzunehmen, sofern der Verkehrswert wesentlich
+vom Buchwert abweicht.
+2 Rückstellungen werden gebildet für bestehende Verpflichtungen, bei denen der
+Zeitpunkt der Erfüllung oder die Höhe des künftigen Mittelabflusses mit Unsicherheiten behaftet sind.
+§ 50
+Bewertung des Fremdkapitals und des Finanzvermögens
+1 Das Fremdkapital und das Finanzvermögen werden zum Nominalwert bewertet.
+2 Anlagen im Finanzvermögen werden bei erstmaliger Bilanzierung zu Anschaffungskosten bilanziert. Entsteht kein Aufwand, wird zu Verkehrswerten zum Zeitpunkt des Zugangs bilanziert. Folgebewertungen erfolgen zum Verkehrswert am Bilanzierungsstichtag, wobei eine systematische Neubewertung der Finanzanlagen
+jährlich, der übrigen Anlagen periodisch, stattfindet.
+3 Ist bei einer Position des Finanzvermögens eine dauerhafte Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
+§ 51
+Bewertung des Verwaltungsvermögens, Abschreibungen
+1 Anlagen im Verwaltungsvermögen werden zu Anschaffungs- beziehungsweise
+Herstellkosten bilanziert.
+2 Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden ordentlich je Anlagekategorie nach der angenommenen Nutzungsdauer abgeschrieben; es sind nur lineare Abschreibungen zulässig. Die zu verwendenden Anlagekategorien und die zugehörigen Abschreibungssätze werden im Anhang dieser Verordnung aufgeführt.
+3 Zusätzliche Abschreibungen sind zulässig. Sie müssen als ausserordentlicher Aufwand gebucht werden. Bei negativem Rechnungsabschluss sind keine zusätzlichen
+Abschreibungen möglich.
+4 Ist bei einer Position des Verwaltungsvermögens eine dauerhafte Wertminderung
+absehbar, wird deren bilanzierter Wert berichtigt.
+§ 52
+Eigenständige Institutionen
+1 Körperschaften, die Betriebe, Institutionen oder Einrichtungen besitzen oder betreiben, deren Bilanzsumme 20 % der Kirchgemeinderechnung in einem Rechnungsjahr
+übersteigt, haben diese in eine eigenständige juristische Person zu überführen.
+2 Sie haben sicherzustellen, dass keine Haftungsansprüche aus der gemäss Abs. 1
+neu gebildeten juristischen Person an die Körperschaft gestellt werden können.
+
+11
+
+188.251
+
+RWV
+
+5. Finanzielle Führung
+§ 53
+Buchführung
+1 Die Buchführung richtet sich nach den Grundsätzen der Vollständigkeit, der Richtigkeit, der Rechtzeitigkeit und der Nachprüfbarkeit.
+2 Die Buchhaltung erfasst chronologisch und systematisch die Geschäftsvorfälle gegen aussen sowie die internen Verrechnungen.
+§ 54
+Aufbewahrung der Belege
+1 Die Belege sind zusammen mit der Buchhaltung während zehn Jahren schadensicher aufzubewahren.
+2 Der Registratur- und Archivplan ist sinngemäss anzuwenden.
+§ 55
+Anlagenbuchhaltung
+1 In der Anlagenbuchhaltung werden die Vermögenswerte (Anlagegüter, aktivierte
+Investitionen) erfasst, die über mehrere Jahre genutzt werden.
+§ 56
+Internes Kontrollsystem
+1 Das interne Kontrollsystem umfasst regulatorische, organisatorische und technische Massnahmen.
+2 Die Exekutive trifft die notwendigen Massnahmen, um das Vermögen zu schützen,
+die zweckmässige Verwendung der Mittel sicherzustellen, Fehler und Unregelmässigkeiten bei der Buchführung zu verhindern oder aufzudecken sowie die Ordnungsmässigkeit der Rechnungslegung und die verlässliche Berichterstattung zu
+gewährleisten.
+3 Sie berücksichtigt dabei die Risikolage und das Kosten-Nutzen-Verhältnis sowie
+die Grösse der Körperschaft.
+§ 57
+Interne Verrechnungen
+1 Interne Verrechnungen sind Gutschriften und Belastungen zwischen Verwaltungseinheiten. Sie sind vorzunehmen, soweit sie für die Aufwand- und Ertragsermittlung
+oder für die wirtschaftliche Leistungserfüllung und die Kostentransparenz wesentlich sind.
+
+12
+
+RWV
+
+188.251
+
+6. Haushaltskontrolle
+§ 58
+Aufgaben Rechnungsprüfungskommission
+1 Die Rechnungsprüfungskommission prüft die Buchhaltung und die Jahresrechnung
+in formeller und materieller Hinsicht.
+2 Sie ist berechtigt, die Vorlage der Bücher und Belege, wie Rechnungen, Quittungen, Beschlüsse, Verträge, finanzrelevante Protokollauszüge und Beschlüsse zu verlangen, die sie für die Durchführung einer einwandfreien Prüfung als notwendig erachtet.
+3 Sie prüft auch die Existenz und Umsetzung des internen Kontrollsystems gemäss
+§ 56.
+§ 59
+Bericht
+1 Das Ergebnis der Prüfungen ist in einem von den Mitgliedern der Rechnungsprüfungskommission unterzeichneten Protokoll festzuhalten. Dieses ist dem Original
+der Jahresrechnung beizulegen.
+2 Details zur Prüfung können in einem internen Bericht zu Handen der Exekutive
+festgehalten werden.
+§ 60
+Termine
+1 Es gelten in den Kirchgemeinden und Kirchgemeindeverbänden als letzte Termine:
+1.
+Entscheid über Budget und die Festsetzung des Steuerfusses: bis Ende Dezember
+2.
+Bereitstellung der Jahresrechnung für die Rechnungsprüfung: Ende März
+3.
+Genehmigung der Jahresrechnung durch die Kirchgemeinde: Ende Juni
+4.
+Bereitstellung der genehmigten Rechnungen und der Belege zuhanden der
+Aufsichtsinstanzen: Ende Juli
+2 Für Kirchgemeinden und Kirchgemeindeverbände, die nur eine Versammlung zur
+Genehmigung der Jahresrechnung des vorangegangenen Jahres und Beschlussfassung über das Budget und den Steuerfuss des laufenden Jahres durchführen, ist der
+letzte Termin für die Abstimmung Ende März. In diesem Fall dürfen bis zur Beschlussfassung des Budgets nur gebundene Ausgaben getätigt werden.
+3 Für Kirchgemeinden und Kirchgemeindeverbände, die nur eine Versammlung zur
+Genehmigung der Jahresrechnung des vorangegangenen Jahres und Beschlussfassung über das Budget des laufenden Jahres und den Steuerfuss des folgenden Jahres
+durchführen, ist der letzte Termin für die Abstimmung Ende April. In diesem Fall
+dürfen bis zur Beschlussfassung des Budgets nur gebundene Ausgaben getätigt werden.
+
+13
+
+188.251
+
+RWV
+
+Kirchgemeinden, die traditionsgemäss ihre Budgetversammlung im Januar abhalten, können diese Tradition weiterführen und die Kirchgemeindeabstimmung bis
+spätestens Ende Januar durchführen.
+4
+
+7. Übergangsbestimmung
+§ 61
+Übergangsbestimmung
+1 Ein ausgeglichenes Ergebnis der kumulierten Erfolgsrechnung gemäss § 24 Abs. 2
+soll spätestens mit Budget 2032 sowie Finanzplan 2033 erreicht werden, sofern nicht
+die Voraussetzungen gemäss § 24 Abs. 3 erfüllt sind.
+2 Die finanzielle Führung von Sachanlagen im Finanzvermögen ist bis 31. Dezember
+2029 festzulegen.
+3 Körperschaften, die Betriebe, Institutionen oder Einrichtungen gemäss § 52 besitzen oder betreiben, haben diese bis 31. Dezember 2029 in rechtlich eigenständige juristische Personen zu überführen.
+4 In begründeten Ausnahmefällen kann der Kirchenrat auf Gesuch hin die Frist gemäss Abs. 3 verlängern.
+
+14
+
+188.251
+
+RWV
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
 
 Beschluss
-08.12.2004
+10.12.2025
 
 Inkrafttreten
-01.01.2005
+01.01.2026
 
 Änderung
 Erstfassung
 
 Amtsblatt
-keine Angabe
+51/2025
 
-9
+15
+
+188.251
+
+RWV
+
+Anhang: Abschreibungssätze
+Kategorien
+
+Nutzungsdauer
+
+Abschreibungssatz
+linear
+
+33 Jahre
+
+3.0 %
+
+8 Jahre
+
+12.5 %
+
+4 Jahre
+20 Jahre
+
+25.0 %
+5.0 %
+keine planmässige
+Abschreibung
+keine planmässige
+Abschreibung
+keine planmässige
+Abschreibung
+
+3
+4
+
+Grundstücke aller Art, Waldungen, Gebäude, Hochbauten
+Mobilien, Ausstattungen, Maschinen, Fahrzeuge sowie übrige Sachgüter
+Informatik- und Kommunikationssysteme
+Orgel(revision)
+
+5
+
+Anlagen im Bau
+
+~
+
+6
+
+Darlehen
+
+~
+
+7
+
+Beteiligungen, Grundkapitalien
+
+~
+
+1
+2
+
+Bemerkungen zu einzelnen Abschreibungssätzen:
+Kategorie 6
+Darlehen werden nicht abgeschrieben, solange keine Wertminderung eintritt.
+Kategorie 7
+Für Beteiligungen ist keine Nutzungsdauer zuweisbar. Die Beteiligungen sind auf ihre
+Werthaltigkeit hin zu überprüfen und im Beteiligungsspiegel aufzuführen.
+
+1
