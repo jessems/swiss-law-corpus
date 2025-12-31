@@ -3,4798 +3,846 @@ jurisdiction: "LU"
 number: "892b"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/258590/de"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/892b/versions/4716/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10951"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 892b
-Kantonale Asylverordnung *
+892b
+
+Kantonale Asylverordnung \*
+
 (KAsylV)
-vom 24. November 2015 (Stand 1. Januar 2025)
+
+vom 24.11.2015 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die Artikel 27, 28 und 80–87 des Asylgesetzes vom 26. Juni 19981, die Artikel 85 und 86 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die
-Integration vom 16. Dezember 20052 sowie auf die §§ 53 Absatz 4, 54 Absatz 4 und 55
-Absatz 2 des Sozialhilfegesetzes vom 16. März 20153,
-auf Antrag des Gesundheits- und Sozialdepartementes, *
+
+gestützt auf die Artikel 27, 28 und 80–87 des Asylgesetzes vom 26. Juni 1998[^1], die Artikel 85 und 86 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 2005[^2] sowie auf die §§ 53 Absatz 4, 54 Absatz 4 und 55 Absatz 2 des Sozialhilfegesetzes vom 16. März 2015[^3],
+
+auf Antrag des Gesundheits- und Sozialdepartementes, \*
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-§ 1
+# 1 Allgemeine Bestimmungen
 
-Geltungsbereich
-Diese Verordnung regelt die Einzelheiten der Sozialhilfe und der Nothilfe für Personen
-aus dem Asylbereich. *
-1
+###### § 1 Geltungsbereich
 
-§ 2
+<sup>1</sup> Diese Verordnung regelt die Einzelheiten der Sozialhilfe und der Nothilfe für Personen aus dem Asylbereich. \*
 
-Zuständige Dienststelle
-Zuständige Dienststelle im Sinn dieser Verordnung ist die Dienststelle Asyl- und
-Flüchtlingswesen. *
-1
+###### § 2 Zuständige Dienststelle
 
-1
-2
-3
+<sup>1</sup> Zuständige Dienststelle im Sinn dieser Verordnung ist die Dienststelle Asyl- und Flüchtlingswesen. \*
 
-*
+# 2 Begriffe
 
-SR 142.31
-SR 142.20
-SRL Nr. 892 (G 2015 253)
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+###### § 3 Personen aus dem Asylbereich \*
 
-G 2015 285
+<sup>1</sup> Asylsuchende sind Personen, die in der Schweiz ein Asylgesuch gestellt haben, im Asylverfahren stehen und sich gemäss Artikel 42 des Asylgesetzes (AsylG) vom 26. Juni 1998[^4] bis zum Abschluss des Verfahrens in der Schweiz aufhalten dürfen. \*
 
-2
+<sup>2</sup> Schutzbedürftige ohne Aufenthaltsbewilligung sind Personen, denen gemäss Artikel 4 AsylG in der Schweiz vorübergehender Schutz gewährt wird. Schutzbedürftige mit Aufenthaltsbewilligung sind Personen, bei denen der Bundesrat den vorübergehenden Schutz nach fünf Jahren nicht aufgehoben hat und die eine Aufenthaltsbewilligung des Kantons erhalten haben (Art. 74 Abs. 2 AsylG).
 
-Nr. 892b
+<sup>3</sup> Vorläufig aufgenommene Ausländerinnen und Ausländer sind Personen, \*
 
-2 Begriffe
-§ 3
+- a. \* auf deren Asylgesuch nicht eingetreten oder deren Asylgesuch abgelehnt wurde und
+- b. \* die aus der Schweiz weggewiesen wurden und
+- c. \* bei denen das Staatssekretariat für Migration gemäss Artikel 44 AsylG in Verbindung mit Artikel 83 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration (AIG) vom 16. Dezember 2005[^5] eine vorläufige Aufnahme verfügt hat.
 
-Personen aus dem Asylbereich *
-Asylsuchende sind Personen, die in der Schweiz ein Asylgesuch gestellt haben, im
-Asylverfahren stehen und sich gemäss Artikel 42 des Asylgesetzes (AsylG) vom 26. Juni 19984 bis zum Abschluss des Verfahrens in der Schweiz aufhalten dürfen. *
-1
+<sup>4</sup> Anerkannte Flüchtlinge sind Personen, die nach Artikel 3 AsylG die Flüchtlingseigenschaft besitzen und \*
 
-2
+- a. \* denen Asyl gewährt worden ist (Art. 49 AsylG) oder
+- b. \* deren Asylgesuch infolge eines Asylausschlussgrundes (Art. 53 f. AsylG) abgelehnt wurde und die aus der Schweiz weggewiesen wurden, bei denen das Staatssekretariat für Migration gemäss Artikel 44 AsylG in Verbindung mit Artikel 83 Absatz 8 AIG jedoch eine vorläufige Aufnahme verfügt hat.
 
-Schutzbedürftige ohne Aufenthaltsbewilligung sind Personen, denen gemäss Artikel 4
-AsylG in der Schweiz vorübergehender Schutz gewährt wird. Schutzbedürftige mit Aufenthaltsbewilligung sind Personen, bei denen der Bundesrat den vorübergehenden
-Schutz nach fünf Jahren nicht aufgehoben hat und die eine Aufenthaltsbewilligung des
-Kantons erhalten haben (Art. 74 Abs. 2 AsylG).
-3
+<sup>5</sup> … \*
 
-Vorläufig aufgenommene Ausländerinnen und Ausländer sind Personen, *
-a. * auf deren Asylgesuch nicht eingetreten oder deren Asylgesuch abgelehnt wurde
-und
-b. * die aus der Schweiz weggewiesen wurden und
-c. * bei denen das Staatssekretariat für Migration gemäss Artikel 44 AsylG in Verbindung mit Artikel 83 des Bundesgesetzes über die Ausländerinnen und Ausländer
-und über die Integration (AIG) vom 16. Dezember 20055 eine vorläufige Aufnahme verfügt hat.
-4
-Anerkannte Flüchtlinge sind Personen, die nach Artikel 3 AsylG die Flüchtlingseigenschaft besitzen und *
-a. * denen Asyl gewährt worden ist (Art. 49 AsylG) oder
-b. * deren Asylgesuch infolge eines Asylausschlussgrundes (Art. 53 f. AsylG) abgelehnt wurde und die aus der Schweiz weggewiesen wurden, bei denen das Staatssekretariat für Migration gemäss Artikel 44 AsylG in Verbindung mit Artikel 83
-Absatz 8 AIG jedoch eine vorläufige Aufnahme verfügt hat.
-5
-…*
+###### § 4 Unterkünfte
 
-§ 4
+<sup>1</sup> Unterkünfte sind Einrichtungen, in denen die zuständige Behörde aufgrund ihrer Unterstützungspflicht Personen aus dem Asylbereich unterbringt. Es wird unterschieden zwischen betreuten Kollektivunterkünften und individuellen Unterkünften. \*
 
-Unterkünfte
-Unterkünfte sind Einrichtungen, in denen die zuständige Behörde aufgrund ihrer Unterstützungspflicht Personen aus dem Asylbereich unterbringt. Es wird unterschieden
-zwischen betreuten Kollektivunterkünften und individuellen Unterkünften. *
-1
+<sup>2</sup> Vor der Inbetriebnahme neuer Kollektivunterkünfte durch den Kanton ist die Standortgemeinde in geeigneter Weise anzuhören. \*
 
-2
+<sup>3</sup> Die zuständige Behörde kann zur Wahrung von Ruhe, Sicherheit und Ordnung in den Unterkünften verpflichtende Weisungen und namentlich Hausordnungen erlassen. \*
 
-Vor der Inbetriebnahme neuer Kollektivunterkünfte durch den Kanton ist die
-Standortgemeinde in geeigneter Weise anzuhören. *
-3
+# 3 Sozialhilfe
 
-Die zuständige Behörde kann zur Wahrung von Ruhe, Sicherheit und Ordnung in den
-Unterkünften verpflichtende Weisungen und namentlich Hausordnungen erlassen. *
+## 3.1 Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig aufgenommene Ausländerinnen und Ausländer \*
 
-4
-5
+### 3.1.1 Allgemeines
 
-SR 142.31. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SR 142.20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+###### § 5
 
-Nr. 892b
+<sup>1</sup> Hat der Kanton die Erfüllung der persönlichen und der wirtschaftlichen Sozialhilfe an Asylsuchende, an Schutzbedürftige ohne Aufenthaltsbewilligung und an vorläufig aufgenommene Ausländerinnen und Ausländer Dritten oder den Gemeinden übertragen, berät die zuständige Dienststelle diese Dritten oder die Gemeinden bei der Erfüllung dieser Aufgabe. \*
 
-3
+<sup>2</sup> Die beauftragten Dritten oder die Gemeinden sind verpflichtet, der zuständigen Dienststelle alle Daten zur Verfügung zu stellen, die erforderlich sind, um die richtige Erfüllung des Auftrags zu kontrollieren. \*
 
-3 Sozialhilfe
-3.1 Asylsuchende, Schutzbedürftige ohne
-Aufenthaltsbewilligung und vorläufig
-aufgenommene Ausländerinnen und Ausländer *
-3.1.1 Allgemeines
-§ 5
-1
+### 3.1.2 Persönliche Sozialhilfe
 
-Hat der Kanton die Erfüllung der persönlichen und der wirtschaftlichen Sozialhilfe an
-Asylsuchende, an Schutzbedürftige ohne Aufenthaltsbewilligung und an vorläufig aufgenommene Ausländerinnen und Ausländer Dritten oder den Gemeinden übertragen,
-berät die zuständige Dienststelle diese Dritten oder die Gemeinden bei der Erfüllung dieser Aufgabe. *
-2
+###### § 6
 
-Die beauftragten Dritten oder die Gemeinden sind verpflichtet, der zuständigen Dienststelle alle Daten zur Verfügung zu stellen, die erforderlich sind, um die richtige Erfüllung des Auftrags zu kontrollieren. *
+<sup>1</sup> Ziel der persönlichen Sozialhilfe für Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung ist es, die Selbständigkeit zu fördern und die Rückkehrfähigkeit ins Heimatland zu erhalten. Sie umfasst namentlich die persönliche Information, Beratung und Betreuung sowie Hilfeleistungen in Bezug auf Beschäftigungsprogramme, die gemeinnützig sind oder innerhalb der Asylstruktur angeboten werden. \*
 
-3.1.2 Persönliche Sozialhilfe
-§ 6
-1
+<sup>2</sup> Ziel der persönlichen Sozialhilfe für vorläufig aufgenommene Ausländerinnen und Ausländer ist es, die Selbständigkeit sowie die sprachliche, soziale und berufliche Integration zu fördern. \*
 
-Ziel der persönlichen Sozialhilfe für Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung ist es, die Selbständigkeit zu fördern und die Rückkehrfähigkeit ins
-Heimatland zu erhalten. Sie umfasst namentlich die persönliche Information, Beratung
-und Betreuung sowie Hilfeleistungen in Bezug auf Beschäftigungsprogramme, die
-gemeinnützig sind oder innerhalb der Asylstruktur angeboten werden. *
-2
+### 3.1.3 Wirtschaftliche Sozialhilfe
 
-Ziel der persönlichen Sozialhilfe für vorläufig aufgenommene Ausländerinnen und
-Ausländer ist es, die Selbständigkeit sowie die sprachliche, soziale und berufliche Integration zu fördern. *
+###### § 7 Grundbedarf für den Lebensunterhalt
 
-4
+<sup>1</sup> Die Höhe des Grundbedarfs für den Lebensunterhalt bemisst sich nach der Haushaltsgrösse der Unterstützungseinheit oder der familienähnlichen Wohn- und Lebensgemeinschaft. \*
 
-Nr. 892b
+<sup>2</sup> Ansätze bei Unterbringung in Kollektivunterkünften: \*
 
-3.1.3 Wirtschaftliche Sozialhilfe
-§ 7
+| Haushaltgrösse | Betrag pro Person und tatsächlichen Anwesenheitstag |
+|---|---|
+| 1 Person | Fr. 12.90 \* |
+| 2 Personen | Fr. 12.35 \* |
+| 3 Personen | Fr. 11.85 \* |
+| 4 Personen | Fr. 11.60 \* |
+| 5 Personen | Fr. 11.35 \* |
+| 6 Personen | Fr. 10.50 \* |
+| 7 Personen | Fr. 10.45 \* |
+| 8 Personen | Fr. 10.40 \* |
+| 9 Personen | Fr. 10.35 \* |
+| für jede weitere Person | Fr. 10.30 \* |
 
-Grundbedarf für den Lebensunterhalt
-Die Höhe des Grundbedarfs für den Lebensunterhalt bemisst sich nach der Haushaltsgrösse der Unterstützungseinheit oder der familienähnlichen Wohn- und Lebensgemeinschaft. *
-1
+Diese Ansätze decken pauschal alle Aufwendungen für die Verpflegung, die persönliche Pflege, die Nachrichtenübermittlung und das Internet, die Bildung, die Freizeit, die persönlichen Auslagen sowie die Verkehrsauslagen für den örtlichen Nahverkehr. In diesen Ansätzen nicht enthalten sind insbesondere Kosten für die Bekleidung, die allgemeine Haushaltsführung und die Wohnnebenkosten einschliesslich des Energieverbrauchs. Für diese Aufwandpositionen werden in der Regel Gutscheine abgegeben oder Sachleistungen erbracht.
 
-2
+<sup>3</sup> Ansätze für Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung in individuellen Unterkünften: \*
 
-Ansätze bei Unterbringung in Kollektivunterkünften: *
-Haushaltgrösse
+| Haushaltgrösse | Betrag pro Person und Tag |
+|---|---|
+| 1 Person | Fr.15.25 \* |
+| 2 Personen | Fr. 13.60 \* |
+| 3 Personen | Fr. 12.60 \* |
+| 4 Personen | Fr. 12.00 \* |
+| 5 Personen | Fr. 11.65 \* |
+| 6 Personen | Fr. 11.35 \* |
+| 7 Personen | Fr. 11.10 \* |
+| 8 Personen | Fr. 10.95 \* |
+| 9 Personen | Fr. 10.80 \* |
+| für jede weitere Person | Fr. 10.30 \* |
 
-Betrag pro Person und tatsächlichen Anwesenheitstag
+Diese Ansätze decken pauschal alle Aufwendungen für die Verpflegung, die Bekleidung, die allgemeine Haushaltsführung, die persönliche Pflege, die Nachrichtenübermittlung und das Internet, die Bildung, die Freizeit, die persönlichen Auslagen sowie die Verkehrsauslagen für den örtlichen Nahverkehr. In diesen Ansätzen nicht enthalten sind insbesondere Kosten für die Abgabe für Radio und Fernsehen und die Wohnnebenkosten einschliesslich des Energieverbrauchs.
 
-1 Person
-2 Personen
-3 Personen
-4 Personen
-5 Personen
-6 Personen
-7 Personen
-8 Personen
-9 Personen
-für jede weitere Person
+<sup>4</sup> Ansätze für vorläufig aufgenommene Ausländerinnen und Ausländer in individuellen Unterkünften: \*
 
-Fr. 12.90 *
-Fr. 12.35 *
-Fr. 11.85 *
-Fr. 11.60 *
-Fr. 11.35 *
-Fr. 10.50 *
-Fr. 10.45 *
-Fr. 10.40 *
-Fr. 10.35 *
-Fr. 10.30 *
-
-Diese Ansätze decken pauschal alle Aufwendungen für die Verpflegung, die persönliche
-Pflege, die Nachrichtenübermittlung und das Internet, die Bildung, die Freizeit, die persönlichen Auslagen sowie die Verkehrsauslagen für den örtlichen Nahverkehr. In diesen
-Ansätzen nicht enthalten sind insbesondere Kosten für die Bekleidung, die allgemeine
-Haushaltsführung und die Wohnnebenkosten einschliesslich des Energieverbrauchs. Für
-diese Aufwandpositionen werden in der Regel Gutscheine abgegeben oder Sachleistungen erbracht.
-3
-
-Ansätze für Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung in individuellen Unterkünften: *
-Haushaltgrösse
-
-Betrag pro Person und Tag
-
-1 Person
-2 Personen
-3 Personen
-4 Personen
-5 Personen
-6 Personen
-7 Personen
-8 Personen
-9 Personen
-für jede weitere Person
-
-Fr.15.25 *
-Fr. 13.60 *
-Fr. 12.60 *
-Fr. 12.00 *
-Fr. 11.65 *
-Fr. 11.35 *
-Fr. 11.10 *
-Fr. 10.95 *
-Fr. 10.80 *
-Fr. 10.30 *
-
-Nr. 892b
-
-5
-
-Diese Ansätze decken pauschal alle Aufwendungen für die Verpflegung, die Bekleidung, die allgemeine Haushaltsführung, die persönliche Pflege, die Nachrichtenübermittlung und das Internet, die Bildung, die Freizeit, die persönlichen Auslagen sowie die
-Verkehrsauslagen für den örtlichen Nahverkehr. In diesen Ansätzen nicht enthalten sind
-insbesondere Kosten für die Abgabe für Radio und Fernsehen und die Wohnnebenkosten einschliesslich des Energieverbrauchs.
-4
-
-Ansätze für vorläufig aufgenommene Ausländerinnen und Ausländer in individuellen
-Unterkünften: *
-Haushaltsgrösse
-
-Betrag pro Person und Tag
-
-1 Person
-2 Personen
-3 Personen
-4 Personen
-5 Personen
-6 Personen
-7 Personen
-8 Personen
-9 Personen
-für jede weitere Person
-
-Fr. 23.05 *
-Fr. 18.80 *
-Fr. 16.20 *
-Fr. 14.65 *
-Fr. 13.75 *
-Fr. 12.90 *
-Fr. 12.25 *
-Fr. 11.80 *
-Fr. 11.50 *
-Fr. 10.30 *
+| Haushaltsgrösse | Betrag pro Person und Tag |
+|---|---|
+| 1 Person | Fr. 23.05 \* |
+| 2 Personen | Fr. 18.80 \* |
+| 3 Personen | Fr. 16.20 \* |
+| 4 Personen | Fr. 14.65 \* |
+| 5 Personen | Fr. 13.75 \* |
+| 6 Personen | Fr. 12.90 \* |
+| 7 Personen | Fr. 12.25 \* |
+| 8 Personen | Fr. 11.80 \* |
+| 9 Personen | Fr. 11.50 \* |
+| für jede weitere Person | Fr. 10.30 \* |
 
 Diese Ansätze decken pauschal alle Aufwendungen des Grundbedarfs für den Lebensunterhalt. Für dessen Zusammensetzung sind die Empfehlungen der Schweizerischen Konferenz für Sozialhilfe (Skos-Richtlinien) wegleitend.
 
-§ 8
+###### § 8 Wohnkosten
 
-Wohnkosten
-Die zur Verfügung gestellten Unterkünfte und deren Einrichtungen gelten als Sachleistung. *
-1
+<sup>1</sup> Die zur Verfügung gestellten Unterkünfte und deren Einrichtungen gelten als Sachleistung. \*
 
-2
+<sup>2</sup> Die Kosten für privat gemieteten Wohnraum werden nur übernommen, soweit sie im ortsüblichen Rahmen liegen.
 
-Die Kosten für privat gemieteten Wohnraum werden nur übernommen, soweit sie im
-ortsüblichen Rahmen liegen.
+###### § 9 Medizinische Grundversorgung
 
-§ 9
+<sup>1</sup> Die zuständige Behörde stellt die Versicherung von Asylsuchenden, Schutzbedürftigen ohne Aufenthaltsbewilligung und vorläufig aufgenommenen Ausländerinnen und Ausländern nach dem Bundesgesetz über die Krankenversicherung vom 18. März 1994[^6] sicher. \*
 
-Medizinische Grundversorgung
-Die zuständige Behörde stellt die Versicherung von Asylsuchenden, Schutzbedürftigen
-ohne Aufenthaltsbewilligung und vorläufig aufgenommenen Ausländerinnen und Ausländern nach dem Bundesgesetz über die Krankenversicherung vom 18. März 19946 sicher. *
-1
+###### § 10 \* …
 
-§ 10 *
+###### § 11 Motivations- und Integrationszulage; Einkommensfreibetrag \*
 
-6
+<sup>1</sup> Nicht erwerbstätigen Asylsuchenden und Schutzbedürftigen ohne Aufenthaltsbewilligung kann eine Motivationszulage von höchstens 200 Franken pro Monat gewährt werden insbesondere für die Teilnahme an \*
 
-…
+- a. \* gemeinnützigen Beschäftigungsprogrammen,
+- b. \* Beschäftigungsprogrammen, die innerhalb der Asylstruktur angeboten werden,
+- c. \* Arbeitsintegrationsprogrammen,
+- d. \* Massnahmen zur beruflichen Qualifikation, namentlich an Brückenangeboten, Qualifizierungskursen, Praktika und Berufslehren,
+- e. \* Freiwilligenarbeit.
 
-SR 832.10
+Die Höhe der Motivationszulage richtet sich nach dem Umfang der erbrachten Leistung und ihrer Bedeutung für den Erstintegrationsprozess.
 
-6
+<sup>2</sup> Die Integrationszulage für nicht erwerbstätige vorläufig aufgenommene Ausländerinnen und Ausländer richtet sich nach § 10 der Sozialhilfeverordnung[^7]. \*
 
-Nr. 892b
+<sup>3</sup> Der Einkommensfreibetrag für erwerbstätige Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig aufgenommene Ausländerinnen und Ausländer richtet sich nach § 11 der Sozialhilfeverordnung[^8]. \*
 
-§ 11
+<sup>4</sup> Die Obergrenze der kumulierten Einkommensfreibeträge, Motivations- und Integrationszulagen pro Unterstützungseinheit richtet sich nach § 12 der Sozialhilfeverordnung[^9]. \*
 
-Motivations- und Integrationszulage; Einkommensfreibetrag *
-Nicht erwerbstätigen Asylsuchenden und Schutzbedürftigen ohne Aufenthaltsbewilligung kann eine Motivationszulage von höchstens 200 Franken pro Monat gewährt werden insbesondere für die Teilnahme an *
-a. * gemeinnützigen Beschäftigungsprogrammen,
-b. * Beschäftigungsprogrammen, die innerhalb der Asylstruktur angeboten werden,
-c. * Arbeitsintegrationsprogrammen,
-d. * Massnahmen zur beruflichen Qualifikation, namentlich an Brückenangeboten,
-Qualifizierungskursen, Praktika und Berufslehren,
-e. * Freiwilligenarbeit.
-Die Höhe der Motivationszulage richtet sich nach dem Umfang der erbrachten Leistung
-und ihrer Bedeutung für den Erstintegrationsprozess.
-1
+###### § 12 Situationsbedingte Leistungen \*
 
-2
+<sup>1</sup> Auf Gesuch hin werden situationsbedingte Kosten übernommen, wenn sie begründet und belegt sind sowie in einem angemessenen Verhältnis zum erzielten Nutzen stehen. \*
 
-Die Integrationszulage für nicht erwerbstätige vorläufig aufgenommene Ausländerinnen und Ausländer richtet sich nach § 10 der Sozialhilfeverordnung7. *
-3
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
 
-Der Einkommensfreibetrag für erwerbstätige Asylsuchende, Schutzbedürftige ohne
-Aufenthaltsbewilligung und vorläufig aufgenommene Ausländerinnen und Ausländer
-richtet sich nach § 11 der Sozialhilfeverordnung8. *
-4
+<sup>2</sup> … \*
 
-Die Obergrenze der kumulierten Einkommensfreibeträge, Motivations- und Integrationszulagen pro Unterstützungseinheit richtet sich nach § 12 der Sozialhilfeverordnung9. *
+###### § 13 Einschränkung der Sozialhilfeleistungen
 
-§ 12
+<sup>1</sup> Für die Ablehnung, die Kürzung oder den Entzug von Sozialhilfeleistungen gilt Artikel 83 Absatz 1 AsylG. Soweit diese Bestimmung keine Regelung enthält, ist § 14 der Sozialhilfeverordnung vom 24. November 2015[^10] sinngemäss anwendbar.
 
-Situationsbedingte Leistungen *
-Auf Gesuch hin werden situationsbedingte Kosten übernommen, wenn sie begründet
-und belegt sind sowie in einem angemessenen Verhältnis zum erzielten Nutzen stehen. *
-a. * …
-b. * …
-c. * …
-d. * …
-2
-…*
-1
+###### § 14 Kostenersatzpflicht des Kantons
 
-§ 13
+<sup>1</sup> Die Gemeinde gewährt Sozialhilfe für sämtliche Personen einer Unterstützungseinheit, sobald sich eine Person dieser Unterstützungseinheit nicht oder nicht mehr in der Zuständigkeit des Kantons befindet. Der Kanton ersetzt der Gemeinde die Kosten der wirtschaftlichen Sozialhilfe für diejenigen Personen einer Unterstützungseinheit, die sich in seiner Zuständigkeit befinden. Kosten und Einnahmen, die sich nicht auf die persönlichen Bedürfnisse einer bestimmten Person beziehen, werden anteilsmässig auf die Personen der Unterstützungseinheit aufgeteilt. \*
 
-Einschränkung der Sozialhilfeleistungen
-Für die Ablehnung, die Kürzung oder den Entzug von Sozialhilfeleistungen gilt Artikel
-83 Absatz 1 AsylG. Soweit diese Bestimmung keine Regelung enthält, ist § 14 der Sozialhilfeverordnung vom 24. November 201510 sinngemäss anwendbar.
-1
+<sup>2</sup> Die zuständige Gemeinde meldet der zuständigen Dienststelle innert 60 Tagen die Gewährung der wirtschaftlichen Sozialhilfe. Anerkennt die zuständige Dienststelle die Kostenersatzpflicht des Kantons, können ihr von der Gemeinde die entsprechenden Kosten der wirtschaftlichen Sozialhilfe innert 30 Tagen nach Ablauf jedes Quartals in Rechnung gestellt werden.
 
-7
-8
-9
-10
+<sup>2<sup>bis</sup></sup> Eine wesentliche Erhöhung des zurückgeforderten Betrags ist der zuständigen Dienststelle vor der Rechnungstellung anzuzeigen und zu begründen. \*
 
-SRL Nr. 892a
-SRL Nr. 892a
-SRL Nr. 892a
-SRL Nr. 892a
+<sup>3</sup> Anerkennt die zuständige Dienststelle die Kostenersatzpflicht des Kantons nicht, erhebt sie innert 30 Tagen begründeten Widerspruch.
 
-Nr. 892b
+<sup>4</sup> Streitige Ansprüche auf Kostenersatz sind mit verwaltungsrechtlicher Klage nach den §§ 162–172 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^11] geltend zu machen.
 
-7
+## 3.2 Anerkannte Flüchtlinge und Schutzbedürftige mit Aufenthaltsbewilligung \*
 
-§ 14
+###### § 15 Allgemeines
 
-Kostenersatzpflicht des Kantons
-Die Gemeinde gewährt Sozialhilfe für sämtliche Personen einer Unterstützungseinheit,
-sobald sich eine Person dieser Unterstützungseinheit nicht oder nicht mehr in der Zuständigkeit des Kantons befindet. Der Kanton ersetzt der Gemeinde die Kosten der
-wirtschaftlichen Sozialhilfe für diejenigen Personen einer Unterstützungseinheit, die
-sich in seiner Zuständigkeit befinden. Kosten und Einnahmen, die sich nicht auf die persönlichen Bedürfnisse einer bestimmten Person beziehen, werden anteilsmässig auf die
-Personen der Unterstützungseinheit aufgeteilt. *
-1
+<sup>1</sup> Hat der Kanton die Erfüllung der persönlichen und der wirtschaftlichen Sozialhilfe an anerkannte Flüchtlinge und Schutzbedürftige mit Aufenthaltsbewilligung Dritten oder den Gemeinden übertragen, berät die zuständige Dienststelle diese Dritten oder die Gemeinden bei der Erfüllung dieses Auftrags. \*
 
-2
+<sup>2</sup> Die beauftragten Dritten oder die Gemeinden sind verpflichtet, der zuständigen Dienststelle alle Daten zur Verfügung zu stellen, die erforderlich sind, um die richtige Erfüllung des Auftrags zu kontrollieren. \*
 
-Die zuständige Gemeinde meldet der zuständigen Dienststelle innert 60 Tagen die
-Gewährung der wirtschaftlichen Sozialhilfe. Anerkennt die zuständige Dienststelle die
-Kostenersatzpflicht des Kantons, können ihr von der Gemeinde die entsprechenden
-Kosten der wirtschaftlichen Sozialhilfe innert 30 Tagen nach Ablauf jedes Quartals in
-Rechnung gestellt werden.
-2bis
+###### § 16 Persönliche und wirtschaftliche Sozialhilfe
 
-Eine wesentliche Erhöhung des zurückgeforderten Betrags ist der zuständigen
-Dienststelle vor der Rechnungstellung anzuzeigen und zu begründen. *
-3
+<sup>1</sup> Anerkannte Flüchtlinge und Schutzbedürftige mit Aufenthaltsbewilligung sind in Bezug auf die persönliche und die wirtschaftliche Sozialhilfe der einheimischen Bevölkerung gleichgestellt. \*
 
-Anerkennt die zuständige Dienststelle die Kostenersatzpflicht des Kantons nicht, erhebt sie innert 30 Tagen begründeten Widerspruch.
-4
+###### § 17 Kostenersatzpflicht des Kantons
 
-Streitige Ansprüche auf Kostenersatz sind mit verwaltungsrechtlicher Klage nach den
-§§ 162–172 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 197211 geltend
-zu machen.
+<sup>1</sup> Für die Kostenersatzpflicht des Kantons gilt § 14 sinngemäss. \*
 
-3.2 Anerkannte Flüchtlinge und Schutzbedürftige mit
-Aufenthaltsbewilligung *
-§ 15
+<sup>2</sup> … \*
 
-Allgemeines
-Hat der Kanton die Erfüllung der persönlichen und der wirtschaftlichen Sozialhilfe an
-anerkannte Flüchtlinge und Schutzbedürftige mit Aufenthaltsbewilligung Dritten oder
-den Gemeinden übertragen, berät die zuständige Dienststelle diese Dritten oder die
-Gemeinden bei der Erfüllung dieses Auftrags. *
-1
+# 4 Nothilfe
 
-2
+###### § 18 Grundsätze
 
-Die beauftragten Dritten oder die Gemeinden sind verpflichtet, der zuständigen Dienststelle alle Daten zur Verfügung zu stellen, die erforderlich sind, um die richtige Erfüllung des Auftrags zu kontrollieren. *
+<sup>1</sup> Der Kanton gewährt folgenden Personen Nothilfe im Sinne von § 55 des Sozialhilfegesetzes, sofern diese hilfebedürftig sind und keinen Anspruch auf Sozialhilfe haben: \*
 
-§ 16
+- a. \* Personen, die ein Asylverfahren durchlaufen haben und einen rechtskräftigen negativen Entscheid oder einen rechtskräftigen Nichteintretensentscheid erhalten haben,
+- b. \* Personen, die ein Asylgesuch gestellt haben und einen Abschreibungsentscheid erhalten haben,
+- c. \* Personen, die ein erneutes Asylgesuch gestellt haben und bei denen noch unklar ist, welchem Kanton sie zugewiesen oder zugeteilt werden,
+- d. \* Personen, die im Kanton Luzern vorläufig aufgenommen wurden und nach einer zwischenzeitlichen Abmeldung ohne Angaben oder nach einem Untertauchen wieder in die Schweiz eingereist sind,
+- e. \* Personen, die ins Heimatland, in ein Drittland oder in ein Dublin-Land überführt wurden oder selbständig ausgereist sind und wieder einreisen und für die der Kanton Luzern zuständig bleibt,
+- f. \* Personen, die unter Absätze 1a bis 1e aufgeführt werden und die zusätzlich eine rechtskräftige obligatorische Landesverweisung erhalten.
 
-Persönliche und wirtschaftliche Sozialhilfe
-Anerkannte Flüchtlinge und Schutzbedürftige mit Aufenthaltsbewilligung sind in Bezug auf die persönliche und die wirtschaftliche Sozialhilfe der einheimischen Bevölkerung gleichgestellt. *
-1
+<sup>2</sup> Die Nothilfe wird nur auf Ersuchen hin gewährt. Zudem muss die gesuchstellende Person durch amtliche Dokumente oder allenfalls mit Hilfe der Daktyloskopie identifiziert sein. Von der Identifizierung kann nur abgesehen werden, wenn eine Person nicht handlungsfähig ist und sich in einer lebensbedrohlichen Situation befindet.
 
-11
+<sup>3</sup> … \*
 
-SRL Nr. 40
+<sup>4</sup> Bei einer Wiedereinreise gilt Absatz 1, sofern seit der ersten Einreise nicht mehr als 10 Jahre vergangen sind. \*
 
-8
+###### § 19 Umfang
 
-Nr. 892b
+<sup>1</sup> Die Nothilfe umfasst die für ein menschenwürdiges Dasein unerlässlichen Mittel für Nahrung, Kleidung und Obdach und die Sicherstellung der medizinischen Notversorgung. \*
 
-§ 17
-1
-2
+<sup>2</sup> Der Grundbetrag für den Lebensunterhalt beträgt 10 Franken pro Person und Tag. \*
 
-Kostenersatzpflicht des Kantons
-Für die Kostenersatzpflicht des Kantons gilt § 14 sinngemäss. *
-…*
+| Haushaltgrösse | Betrag pro Person und Tag |
+|---|---|
+| 1 Person \* | … |
+| 2 Personen \* | … |
+| 3 Personen \* | … |
+| 4 Personen \* | … |
+| 5 Personen \* | … |
+| 6 Personen \* | … |
+| 7 Personen \* | … |
+| für jede weitere Person \* | … |
 
-4 Nothilfe
-§ 18
+<sup>3</sup> Die Nothilfe wird in der Regel in bar geleistet. Es können auch Gutscheine abgegeben oder Sachhilfen gewährt werden. \*
 
-Grundsätze
-Nothilfe gemäss § 55 des Sozialhilfegesetzes erhalten
-a. * rechtskräftig weggewiesene Personen aus dem Asylbereich, denen eine Ausreisefrist angesetzt worden ist (Art. 82 Abs. 1 AsylG),
-b.
-Personen gemäss Absatz 1a und Asylsuchende während der Dauer eines ausserordentlichen Rechtsmittelverfahrens oder eines Asylverfahrens nach Artikel 111c
-AsylG,
-sofern sie sich gestützt auf das Asylgesetz in der Schweiz aufhalten, ihren Unterhalt
-nicht aus eigenen Mitteln bestreiten können und nicht Dritte aufgrund einer gesetzlichen
-oder vertraglichen Verpflichtung für sie aufkommen müssen (Art. 81 AsylG).
-1
+<sup>4</sup> Bei dringendem und nachgewiesenem Bedarf können weitere Leistungen ausgerichtet werden. \*
 
-2
+<sup>5</sup> Die zuständige Dienststelle weist Nothilfebeziehenden eine Unterkunft zu. \*
 
-Die Nothilfe wird nur auf Ersuchen hin gewährt. Zudem muss die gesuchstellende Person durch amtliche Dokumente oder allenfalls mit Hilfe der Daktyloskopie identifiziert
-sein. Von der Identifizierung kann nur abgesehen werden, wenn eine Person nicht handlungsfähig ist und sich in einer lebensbedrohlichen Situation befindet.
-3
+###### § 20 Gesuche
 
-…*
+<sup>1</sup> Personen im Sinn von § 18 Absatz 1 haben das Gesuch um Nothilfe beim Amt für Migration einzureichen. \*
 
-§ 19
+<sup>2</sup> … \*
 
-Umfang
-Die Nothilfe umfasst die für ein menschenwürdiges Dasein unerlässlichen Mittel für
-Nahrung, Kleidung und Obdach und die Sicherstellung der medizinischen Notversorgung. *
-1
+# 5 Unterbringung
 
-2
+## 5.1 Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung
 
-Der Grundbetrag für den Lebensunterhalt beträgt 10 Franken pro Person und Tag. *
-Haushaltgrösse
+###### § 21 Unterbringung \*
 
-Betrag pro Person und Tag
+<sup>1</sup> Die zuständige Dienststelle ist für die Zuweisung der vom Bund zugewiesenen Asylsuchenden und Schutzbedürftigen ohne Aufenthaltsbewilligung in Unterkünfte zuständig. \*
 
-1 Person *
-2 Personen *
-3 Personen *
-4 Personen *
-5 Personen *
-6 Personen *
-7 Personen *
-für jede weitere Person *
+<sup>2</sup> … \*
 
-…
-…
-…
-…
-…
-…
-…
-…
+<sup>3</sup> … \*
 
-Nr. 892b
+###### § 22 \* …
 
-9
+## 5.2 Vorläufig aufgenommene Ausländerinnen und Ausländer, Schutzbedürftige mit Aufenthaltsbewilligung und anerkannte Flüchtlinge \*
 
-3
+###### § 23
 
-Die Nothilfe wird in der Regel in bar geleistet. Es können auch Gutscheine abgegeben
-oder Sachhilfen gewährt werden. *
-4
+<sup>1</sup> Vorläufig aufgenommene Ausländerinnen und Ausländer, die keine wirtschaftliche Sozialhilfe beziehen, Schutzbedürftige mit Aufenthaltsbewilligung und anerkannte Flüchtlinge können ihren Wohnort im Kanton frei wählen (Art. 36 und 85 Abs. 5 AIG). Mit ihrem Einverständnis kann die zuständige Behörde ihnen eine Unterkunft zur Verfügung stellen. \*
 
-Bei dringendem und nachgewiesenem Bedarf können weitere Leistungen ausgerichtet
-werden. *
-5
+<sup>2</sup> Die zuständige Behörde kann vorläufig aufgenommenen Ausländerinnen und Ausländern, die wirtschaftliche Sozialhilfe beziehen, innerhalb des Kantons eine Unterkunft zuweisen (Art. 85 Abs. 5 AIG). \*
 
-Die zuständige Dienststelle weist Nothilfebeziehenden eine Unterkunft zu. *
+<sup>3</sup> … \*
 
-§ 20
+## 5.3 Zuweisung an die Gemeinden
 
-Gesuche
-Personen im Sinn von § 18 Absatz 1 haben das Gesuch um Nothilfe bei der zuständigen Dienststelle einzureichen.
-1
+###### § 24 Grundsatz
 
-2
+<sup>1</sup> Können die dem Kanton zugewiesenen Personen aus dem Asylbereich in den bestehenden Unterkünften nicht mehr untergebracht werden, kann die zuständige Dienststelle den Einwohnergemeinden solche Personen nach dem Verteilschlüssel gemäss § 25 zuweisen. \*
 
-Das Gesundheits- und Sozialdepartement kann eine andere öffentliche oder private
-Stelle als zuständig bezeichnen.
+<sup>2</sup> Der Aufnahmetermin ist der Einwohnergemeinde mindestens zehn Wochen vor der Zuweisung mitzuteilen.
 
-5 Unterbringung
-5.1 Asylsuchende und Schutzbedürftige ohne
-Aufenthaltsbewilligung
-§ 21
+<sup>3</sup> Die Einwohnergemeinden sind verpflichtet, für die ihnen zugewiesenen Personen aus dem Asylbereich Unterkünfte bereitzustellen. \*
 
-Unterbringung *
-Die zuständige Dienststelle ist für die Zuweisung der vom Bund zugewiesenen Asylsuchenden und Schutzbedürftigen ohne Aufenthaltsbewilligung in Unterkünfte zuständig. *
-1
+<sup>4</sup> Vorbehalten bleiben die Bestimmungen über Notlagen im Sinn des Gesetzes über den Bevölkerungsschutz vom 19. Juni 2007[^12].
 
-2
+###### § 25 Verteilschlüssel und Zuweisung
 
-…*
+<sup>1</sup> Die Anzahl der Personen aus dem Asylbereich, zu deren Aufnahme die Gemeinden verpflichtet werden können, ergibt sich aus deren Einwohnerzahl multipliziert mit dem vom Regierungsrat festgelegten Verteilschlüssel. Bruchteile unter fünf Zehnteln werden abgerundet, Bruchteile ab fünf Zehnteln aufgerundet. \*
 
-3
+<sup>2</sup> Der Regierungsrat legt den Verteilschlüssel aufgrund der vom Staatssekretariat für Migration prognostizierten Zahl der neu einreisenden Asylsuchenden und Schutzbedürftigen ohne Aufenthaltsbewilligung fest. Dieser errechnet sich aus der Gesamtzahl der Personen aus dem Asylbereich, die in der kommenden Periode voraussichtlich im Kanton unterzubringen sind, dividiert durch die Einwohnerzahl des Kantons gemäss der kantonalen Bevölkerungsstatistik. \*
 
-…*
+<sup>3</sup> Jede Einwohnergemeinde kann verpflichtet werden, unabhängig von den Berechnungen gemäss den Absätzen 1 und 2 zwei Personen aus dem Asylbereich aufzunehmen. \*
 
-§ 22 *
+<sup>4</sup> Bei der Zuweisung der einzelnen Personen an die Einwohnergemeinden ist die Zahl der dort lebenden Ausländerinnen und Ausländer angemessen zu berücksichtigen.
 
-…
+###### § 26 Abweichende Vereinbarungen
 
-10
+<sup>1</sup> Das Gesundheits- und Sozialdepartement kann mit Einwohnergemeinden Vereinbarungen treffen, worin sich diese verpflichten, mehr Personen aus dem Asylbereich aufzunehmen, als nach dem Verteilschlüssel gemäss § 25 Absätze 1 und 2 vorgeschrieben ist. \*
 
-Nr. 892b
+###### § 27 Zeitpunkt der Zuweisung an die Einwohnergemeinden
 
-5.2 Vorläufig aufgenommene Ausländerinnen und
-Ausländer, Schutzbedürftige mit Aufenthaltsbewilligung
-und anerkannte Flüchtlinge *
-§ 23
-1
+<sup>1</sup> Personen aus dem Asylbereich werden den Einwohnergemeinden in der Regel erst nach einem Aufenthalt in einer Kollektivunterkunft zugewiesen. \*
 
-Vorläufig aufgenommene Ausländerinnen und Ausländer, die keine wirtschaftliche
-Sozialhilfe beziehen, Schutzbedürftige mit Aufenthaltsbewilligung und anerkannte
-Flüchtlinge können ihren Wohnort im Kanton frei wählen (Art. 36 und 85 Abs. 5 AIG).
-Mit ihrem Einverständnis kann die zuständige Behörde ihnen eine Unterkunft zur Verfügung stellen. *
-2
+<sup>2</sup> In besonderen Fällen kann die zuständige Dienststelle den Einwohnergemeinden Personen aus dem Asylbereich direkt zuweisen. \*
 
-Die zuständige Behörde kann vorläufig aufgenommenen Ausländerinnen und Ausländern, die wirtschaftliche Sozialhilfe beziehen, innerhalb des Kantons eine Unterkunft zuweisen (Art. 85 Abs. 5 AIG). *
-3
+###### § 28 Anrechnung
 
-…*
+<sup>1</sup> Die auf dem Gemeindegebiet bereits untergebrachten Personen aus dem Asylbereich werden der Gemeinde zu 100 Prozent an die Anzahl der durch diese Gemeinde aufzunehmenden Personen aus dem Asylbereich angerechnet. \*
 
-5.3 Zuweisung an die Gemeinden
-§ 24
+<sup>2</sup> … \*
 
-Grundsatz
-Können die dem Kanton zugewiesenen Personen aus dem Asylbereich in den bestehenden Unterkünften nicht mehr untergebracht werden, kann die zuständige Dienststelle
-den Einwohnergemeinden solche Personen nach dem Verteilschlüssel gemäss § 25 zuweisen. *
-1
+###### § 29 Ersatzabgabe
 
-2
+<sup>1</sup> Die Ersatzabgabe für Einwohnergemeinden, die ihrer Aufnahmepflicht nicht oder nur teilweise nachkommen, beträgt pro Tag und nicht aufgenommene Person 15 Franken. \*
 
-Der Aufnahmetermin ist der Einwohnergemeinde mindestens zehn Wochen vor der
-Zuweisung mitzuteilen.
-3
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
 
-Die Einwohnergemeinden sind verpflichtet, für die ihnen zugewiesenen Personen aus
-dem Asylbereich Unterkünfte bereitzustellen. *
-4
+<sup>2</sup> Die Einnahmen aus der Ersatzabgabe werden an die Einwohnergemeinden verteilt, in denen mehr Personen aus dem Asylbereich leben, als nach dem Verteilschlüssel gemäss § 25 Absätze 1 und 2 vorgeschrieben ist, oder die mit dem Gesundheits- und Sozialdepartement eine Vereinbarung gemäss § 26 abgeschlossen haben. Die Verteilung der Einnahmen aus der Ersatzabgabe erfolgt im Verhältnis zu der Anzahl der dort lebenden Personen aus dem Asylbereich. \*
 
-Vorbehalten bleiben die Bestimmungen über Notlagen im Sinn des Gesetzes über den
-Bevölkerungsschutz vom 19. Juni 200712.
+<sup>3</sup> Die zuständige Dienststelle stellt der abgabepflichtigen Einwohnergemeinde quartalsweise Rechnung. Die Rechnung ist innert 30 Tagen zu begleichen. Für die zweite Mahnung zur Bezahlung der rechtskräftig festgesetzten Ersatzabgabe wird eine Gebühr von 40 Franken erhoben. Die Einnahmen aus der Ersatzabgabe werden jeweils nach Ende eines Kalenderjahres verteilt.
 
-§ 25
+<sup>4</sup> Das Gesundheits- und Sozialdepartement erledigt streitige Ansprüche betreffend die Ersatzabgabe durch Entscheid. Dagegen kann Einsprache erhoben werden. Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
 
-Verteilschlüssel und Zuweisung
-Die Anzahl der Personen aus dem Asylbereich, zu deren Aufnahme die Gemeinden
-verpflichtet werden können, ergibt sich aus deren Einwohnerzahl multipliziert mit dem
-vom Regierungsrat festgelegten Verteilschlüssel. Bruchteile unter fünf Zehnteln werden
-abgerundet, Bruchteile ab fünf Zehnteln aufgerundet. *
-1
+# 6 Schlussbestimmungen
 
-12
+###### § 30 Aufhebung eines Erlasses
 
-SRL Nr. 370
+<sup>1</sup> Die Kantonale Asylverordnung vom 30. November 2007[^13] wird aufgehoben.
 
-Nr. 892b
+###### § 31 Inkrafttreten
 
-11
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2016 in Kraft. Sie ist zu veröffentlichen.
 
-2
-
-Der Regierungsrat legt den Verteilschlüssel aufgrund der vom Staatssekretariat für Migration prognostizierten Zahl der neu einreisenden Asylsuchenden und Schutzbedürftigen ohne Aufenthaltsbewilligung fest. Dieser errechnet sich aus der Gesamtzahl der Personen aus dem Asylbereich, die in der kommenden Periode voraussichtlich im Kanton
-unterzubringen sind, dividiert durch die Einwohnerzahl des Kantons gemäss der kantonalen Bevölkerungsstatistik. *
-3
-
-Jede Einwohnergemeinde kann verpflichtet werden, unabhängig von den Berechnungen gemäss den Absätzen 1 und 2 zwei Personen aus dem Asylbereich aufzunehmen. *
-4
-
-Bei der Zuweisung der einzelnen Personen an die Einwohnergemeinden ist die Zahl
-der dort lebenden Ausländerinnen und Ausländer angemessen zu berücksichtigen.
-
-§ 26
-
-Abweichende Vereinbarungen
-Das Gesundheits- und Sozialdepartement kann mit Einwohnergemeinden Vereinbarungen treffen, worin sich diese verpflichten, mehr Personen aus dem Asylbereich aufzunehmen, als nach dem Verteilschlüssel gemäss § 25 Absätze 1 und 2 vorgeschrieben
-ist. *
-1
-
-§ 27
-
-Zeitpunkt der Zuweisung an die Einwohnergemeinden
-Personen aus dem Asylbereich werden den Einwohnergemeinden in der Regel erst
-nach einem Aufenthalt in einer Kollektivunterkunft zugewiesen. *
-1
-
-2
-
-In besonderen Fällen kann die zuständige Dienststelle den Einwohnergemeinden Personen aus dem Asylbereich direkt zuweisen. *
-
-§ 28
-
-Anrechnung
-Die auf dem Gemeindegebiet bereits untergebrachten Personen aus dem Asylbereich
-werden der Gemeinde zu 100 Prozent an die Anzahl der durch diese Gemeinde aufzunehmenden Personen aus dem Asylbereich angerechnet. *
-1
-
-2
-
-Die in Kollektivunterkünften des Kantons untergebrachten Personen aus dem Asylbereich werden der Gemeinde zu 75 Prozent angerechnet. *
-
-§ 29
-
-Ersatzabgabe
-Die Ersatzabgabe für Einwohnergemeinden, die ihrer Aufnahmepflicht nicht oder nur
-teilweise nachkommen, beträgt pro Tag und nicht aufgenommene Person 15 Franken. *
-a. * …
-b. * …
-c. * …
-d. * …
-1
-
-12
-
-Nr. 892b
-
-2
-
-Die Einnahmen aus der Ersatzabgabe werden an die Einwohnergemeinden verteilt, in
-denen mehr Personen aus dem Asylbereich leben, als nach dem Verteilschlüssel gemäss
-§ 25 Absätze 1 und 2 vorgeschrieben ist, oder die mit dem Gesundheits- und Sozialdepartement eine Vereinbarung gemäss § 26 abgeschlossen haben. Die Verteilung der Einnahmen aus der Ersatzabgabe erfolgt im Verhältnis zu der Anzahl der dort lebenden Personen aus dem Asylbereich. *
-3
-
-Die zuständige Dienststelle stellt der abgabepflichtigen Einwohnergemeinde quartalsweise Rechnung. Die Rechnung ist innert 30 Tagen zu begleichen. Für die zweite Mahnung zur Bezahlung der rechtskräftig festgesetzten Ersatzabgabe wird eine Gebühr von
-40 Franken erhoben. Die Einnahmen aus der Ersatzabgabe werden jeweils nach Ende eines Kalenderjahres verteilt.
-4
-
-Das Gesundheits- und Sozialdepartement erledigt streitige Ansprüche betreffend die
-Ersatzabgabe durch Entscheid. Dagegen kann Einsprache erhoben werden. Im Übrigen
-gilt das Gesetz über die Verwaltungsrechtspflege.
-
-6 Schlussbestimmungen
-§ 30
-1
-
-Aufhebung eines Erlasses
-
-Die Kantonale Asylverordnung vom 30. November 200713 wird aufgehoben.
-
-§ 31
-1
-
-13
-
-Inkrafttreten
-Die Verordnung tritt am 1. Januar 2016 in Kraft. Sie ist zu veröffentlichen.
-
-G 2007 425 (SRL Nr. 892b)
-
-Nr. 892b
-
-13
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-Erlasstitel
-Ingress
-§ 1 Abs. 1
-§ 2 Abs. 1
-§3
-§ 3 Abs. 1
-§ 3 Abs. 3
-§ 3 Abs. 3, a.
-§ 3 Abs. 3, b.
-§ 3 Abs. 3, c.
-§ 3 Abs. 4
-§ 3 Abs. 4, a.
-§ 3 Abs. 4, b.
-§ 3 Abs. 5
-§ 4 Abs. 1
-§ 4 Abs. 2
-§ 4 Abs. 3
-Titel 3.1
-§ 5 Abs. 1
-§ 5 Abs. 2
-§ 6 Abs. 1
-§ 6 Abs. 2
-§ 7 Abs. 1
-§ 7 Abs. 2
-§ 7 Abs. 2, Tabelle, "1
-Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "1
-Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "1
-Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "1
-Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "1
-Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "1
-Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "2
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "2
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "2
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-
-Beschlussdatum
-24.11.2015
-21.11.2023
-21.11.2023
-21.11.2023
-30.08.2016
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-20.12.2016
-
-Inkrafttreten
-01.01.2016
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2017
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.03.2017
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Fundstelle G
 G 2015 285
-G 2023-090
-G 2023-090
-G 2023-090
-G 2016-38
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2016-72
 
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-G 2022-080
-
-21.11.2023
-
-01.01.2024
-
-geändert
-
-G 2023-090
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
-
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-14
-Element
-§ 7 Abs. 2, Tabelle, "2
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "2
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "2
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "3
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "3
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "3
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "3
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "3
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "3
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "4
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "4
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "4
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "4
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "4
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "4
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "5
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "5
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-
-Nr. 892b
-Beschlussdatum
-06.12.2022
-
-Inkrafttreten
-01.01.2023
-
-Änderung
-geändert
-
-Fundstelle G
-G 2022-080
-
-21.11.2023
-
-01.01.2024
-
-geändert
-
-G 2023-090
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
-
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-G 2022-080
-
-21.11.2023
-
-01.01.2024
-
-geändert
-
-G 2023-090
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
-
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-G 2022-080
-
-21.11.2023
-
-01.01.2024
-
-geändert
-
-G 2023-090
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
-
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-Nr. 892b
-Element
-§ 7 Abs. 2, Tabelle, "5
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "5
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "5
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "5
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "6
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "6
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "6
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "6
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "6
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "6
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "7
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "7
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "7
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "7
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "7
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "7
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "8
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-
-15
-Beschlussdatum
-03.12.2021
-
-Inkrafttreten
-01.01.2022
-
-Änderung
-geändert
-
-Fundstelle G
-G 2021-088
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-G 2022-080
-
-21.11.2023
-
-01.01.2024
-
-geändert
-
-G 2023-090
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
-
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-G 2022-080
-
-21.11.2023
-
-01.01.2024
-
-geändert
-
-G 2023-090
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
-
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-G 2022-080
-
-21.11.2023
-
-01.01.2024
-
-geändert
-
-G 2023-090
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
-
-16
-Element
-§ 7 Abs. 2, Tabelle, "8
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "8
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "8
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "8
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "8
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "9
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "9
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "9
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "9
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "9
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "9
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-tatsächlichen Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-tatsächlichen Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-tatsächlichen Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-tatsächlichen Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-tatsächlichen Anwesenheitstag"
-
-Nr. 892b
-Beschlussdatum
-10.12.2019
-
-Inkrafttreten
-01.01.2020
-
-Änderung
-geändert
-
-Fundstelle G
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-G 2022-080
-
-21.11.2023
-
-01.01.2024
-
-geändert
-
-G 2023-090
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
-
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-G 2022-080
-
-21.11.2023
-
-01.01.2024
-
-geändert
-
-G 2023-090
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
-
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-G 2022-080
-
-21.11.2023
-
-01.01.2024
-
-geändert
-
-G 2023-090
-
-Nr. 892b
-Element
-§ 7 Abs. 2, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-tatsächlichen Anwesenheitstag"
-§ 7 Abs. 3
-§ 7 Abs. 3, Tabelle, "1
-Person" / "Betrag pro Person und Tag"
-§ 7 Abs. 3, Tabelle, "1
-Person" / "Betrag pro Person und Tag"
-§ 7 Abs. 3, Tabelle, "1
-Person" / "Betrag pro Person und Tag"
-§ 7 Abs. 3, Tabelle, "1
-Person" / "Betrag pro Person und Tag"
-§ 7 Abs. 3, Tabelle, "1
-Person" / "Betrag pro Person und Tag"
-§ 7 Abs. 3, Tabelle, "1
-Person" / "Betrag pro Person und Tag"
-§ 7 Abs. 3, Tabelle, "2
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "2
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "2
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "2
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "2
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "3
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "3
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "3
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "3
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "3
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "3
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "4
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "4
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "4
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "4
-Personen" / "Betrag pro
-Person und Tag"
-
-17
-Beschlussdatum
-29.11.2024
-
-Inkrafttreten
-01.01.2025
-
-Änderung
-geändert
-
-Fundstelle G
-G 2024-092
-
-21.11.2023
-20.12.2016
-
-01.01.2024
-01.03.2017
-
-geändert
-geändert
-
-G 2023-090
-G 2016-72
-
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-G 2022-080
-
-21.11.2023
-
-01.01.2024
-
-geändert
-
-G 2023-090
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
-
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-G 2022-080
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
-
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-G 2022-080
-
-21.11.2023
-
-01.01.2024
-
-geändert
-
-G 2023-090
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
-
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-G 2022-080
-
-18
-Element
-§ 7 Abs. 3, Tabelle, "4
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "4
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "5
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "5
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "5
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "5
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "5
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "5
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "6
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "6
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "6
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "6
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "6
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "6
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "7
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "7
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "7
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "7
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "7
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "7
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "8
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "8
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "8
-Personen" / "Betrag pro
-Person und Tag"
-
-Nr. 892b
-Beschlussdatum
-21.11.2023
-
-Inkrafttreten
-01.01.2024
-
-Änderung
-geändert
-
-Fundstelle G
-G 2023-090
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
-
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-G 2022-080
-
-21.11.2023
-
-01.01.2024
-
-geändert
-
-G 2023-090
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
-
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-G 2022-080
-
-21.11.2023
-
-01.01.2024
-
-geändert
-
-G 2023-090
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
-
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-G 2022-080
-
-21.11.2023
-
-01.01.2024
-
-geändert
-
-G 2023-090
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
-
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-Nr. 892b
-Element
-§ 7 Abs. 3, Tabelle, "8
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "8
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "8
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "9
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "9
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "9
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "9
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "9
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "9
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-Tag"
-§ 7 Abs. 3, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-Tag"
-§ 7 Abs. 3, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-Tag"
-§ 7 Abs. 3, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-Tag"
-§ 7 Abs. 3, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-Tag"
-§ 7 Abs. 3, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-Tag"
-§ 7 Abs. 4
-§ 7 Abs. 4, Tabelle, "1
-Person" / "Betrag pro Person und Tag"
-§ 7 Abs. 4, Tabelle, "2
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 4, Tabelle, "3
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 4, Tabelle, "4
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 4, Tabelle, "5
-Personen" / "Betrag pro
-Person und Tag"
-
-19
-Beschlussdatum
-06.12.2022
-
-Inkrafttreten
-01.01.2023
-
-Änderung
-geändert
-
-Fundstelle G
-G 2022-080
-
-21.11.2023
-
-01.01.2024
-
-geändert
-
-G 2023-090
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
-
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-G 2022-080
-
-21.11.2023
-
-01.01.2024
-
-geändert
-
-G 2023-090
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
-
-10.12.2019
-
-01.01.2020
-
-geändert
-
-G 2019-076
-
-03.12.2021
-
-01.01.2022
-
-geändert
-
-G 2021-088
-
-06.12.2022
-
-01.01.2023
-
-geändert
-
-G 2022-080
-
-21.11.2023
-
-01.01.2024
-
-geändert
-
-G 2023-090
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-21.11.2023
-29.11.2024
-
-01.01.2024
-01.01.2025
-
-eingefügt
-geändert
-
-G 2023-090
-G 2024-092
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-20
-Element
-§ 7 Abs. 4, Tabelle, "6
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 4, Tabelle, "7
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 4, Tabelle, "8
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 4, Tabelle, "9
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 4, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-Tag"
-§ 8 Abs. 1
-§ 9 Abs. 1
-§ 10
-§ 11
-§ 11 Abs. 1
-§ 11 Abs. 1, a.
-§ 11 Abs. 1, b.
-§ 11 Abs. 1, c.
-§ 11 Abs. 1, d.
-§ 11 Abs. 1, e.
-§ 11 Abs. 2
-§ 11 Abs. 3
-§ 11 Abs. 4
-§ 12
-§ 12 Abs. 1
-§ 12 Abs. 1, a.
-§ 12 Abs. 1, b.
-§ 12 Abs. 1, c.
-§ 12 Abs. 1, d.
-§ 12 Abs. 2
-§ 14 Abs. 1
-§ 14 Abs. 2bis
-Titel 3.2
-§ 15 Abs. 1
-§ 15 Abs. 2
-§ 16 Abs. 1
-§ 17 Abs. 1
-§ 17 Abs. 2
-§ 18 Abs. 1, a.
-§ 18 Abs. 3
-§ 19 Abs. 1
-§ 19 Abs. 2
-§ 19 Abs. 2, Tabelle, "1
-Person"
-§ 19 Abs. 2, Tabelle, "2
-Personen"
-§ 19 Abs. 2, Tabelle, "3
-Personen"
-§ 19 Abs. 2, Tabelle, "4
-Personen"
-§ 19 Abs. 2, Tabelle, "5
-Personen"
-§ 19 Abs. 2, Tabelle, "6
-Personen"
-§ 19 Abs. 2, Tabelle, "7
-Personen"
-§ 19 Abs. 2, Tabelle, "für
-jede weitere Person"
-§ 19 Abs. 3
-§ 19 Abs. 4
-§ 19 Abs. 5
-
-Nr. 892b
-Beschlussdatum
-29.11.2024
-
-Inkrafttreten
-01.01.2025
-
-Änderung
-geändert
-
-Fundstelle G
-G 2024-092
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-29.11.2024
-
-01.01.2025
-
-geändert
-
-G 2024-092
-
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-
-21.11.2023
-
-01.01.2024
-
-aufgehoben
-
-G 2023-090
-
-21.11.2023
-
-01.01.2024
-
-aufgehoben
-
-G 2023-090
-
-21.11.2023
-
-01.01.2024
-
-aufgehoben
-
-G 2023-090
-
-21.11.2023
-
-01.01.2024
-
-aufgehoben
-
-G 2023-090
-
-21.11.2023
-
-01.01.2024
-
-aufgehoben
-
-G 2023-090
-
-21.11.2023
-
-01.01.2024
-
-aufgehoben
-
-G 2023-090
-
-21.11.2023
-
-01.01.2024
-
-aufgehoben
-
-G 2023-090
-
-21.11.2023
-21.11.2023
-21.11.2023
-
-01.01.2024
-01.01.2024
-01.01.2024
-
-geändert
-eingefügt
-eingefügt
-
-G 2023-090
-G 2023-090
-G 2023-090
-
-Nr. 892b
-Element
-§ 21
-§ 21 Abs. 1
-§ 21 Abs. 2
-§ 21 Abs. 3
-§ 22
-Titel 5.2
-§ 23 Abs. 1
-§ 23 Abs. 2
-§ 23 Abs. 3
-§ 24 Abs. 1
-§ 24 Abs. 3
-§ 25 Abs. 1
-§ 25 Abs. 2
-§ 25 Abs. 3
-§ 26 Abs. 1
-§ 27 Abs. 1
-§ 27 Abs. 2
-§ 28 Abs. 1
-§ 28 Abs. 2
-§ 29 Abs. 1
-§ 29 Abs. 1, a.
-§ 29 Abs. 1, b.
-§ 29 Abs. 1, c.
-§ 29 Abs. 1, d.
-§ 29 Abs. 2
-
-21
-Beschlussdatum
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-16.01.2023
-16.01.2023
-16.01.2023
-16.01.2023
-16.01.2023
-21.11.2023
-
-Inkrafttreten
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2024
-
-Änderung
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-
-Fundstelle G
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-017
-G 2023-017
-G 2023-017
-G 2023-017
-G 2023-017
-G 2023-090
-
-22
-
-Nr. 892b
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-24.11.2015
-30.08.2016
-20.12.2016
-
-Inkrafttreten
-01.01.2016
-01.01.2017
-01.03.2017
-
-20.12.2016
-
-01.03.2017
-
-20.12.2016
-
-01.03.2017
-
-20.12.2016
-
-01.03.2017
-
-20.12.2016
-
-01.03.2017
-
-20.12.2016
-
-01.03.2017
-
-20.12.2016
-
-01.03.2017
-
-20.12.2016
-
-01.03.2017
-
-20.12.2016
-
-01.03.2017
-
-20.12.2016
-
-01.03.2017
-
-20.12.2016
-
-01.03.2017
-
-20.12.2016
-
-01.03.2017
-
-20.12.2016
-
-01.03.2017
-
-20.12.2016
-
-01.03.2017
-
-20.12.2016
-
-01.03.2017
-
-20.12.2016
-
-01.03.2017
-
-20.12.2016
-
-01.03.2017
-
-Element
-Erlass
-§ 2 Abs. 1
-§ 7 Abs. 2, Tabelle, "1
-Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "2
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "3
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "4
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "5
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "6
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "7
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "8
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "9
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-tatsächlichen Anwesenheitstag"
-§ 7 Abs. 3, Tabelle, "1
-Person" / "Betrag pro Person und Tag"
-§ 7 Abs. 3, Tabelle, "2
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "3
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "4
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "5
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "6
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "7
-Personen" / "Betrag pro
-Person und Tag"
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-Fundstelle G
-G 2015 285
-G 2016-38
-G 2016-72
-
-geändert
-
-G 2016-72
-
-geändert
-
-G 2016-72
-
-geändert
-
-G 2016-72
-
-geändert
-
-G 2016-72
-
-geändert
-
-G 2016-72
-
-geändert
-
-G 2016-72
-
-geändert
-
-G 2016-72
-
-geändert
-
-G 2016-72
-
-geändert
-
-G 2016-72
-
-geändert
-
-G 2016-72
-
-geändert
-
-G 2016-72
-
-geändert
-
-G 2016-72
-
-geändert
-
-G 2016-72
-
-geändert
-
-G 2016-72
-
-geändert
-
-G 2016-72
-
-geändert
-
-G 2016-72
-
-Nr. 892b
-
-23
-
-Beschlussdatum
-20.12.2016
-
-Inkrafttreten
-01.03.2017
-
-20.12.2016
-
-01.03.2017
-
-20.12.2016
-
-01.03.2017
-
-10.12.2019
-
-01.01.2020
-
-10.12.2019
-
-01.01.2020
-
-10.12.2019
-
-01.01.2020
-
-10.12.2019
-
-01.01.2020
-
-10.12.2019
-
-01.01.2020
-
-10.12.2019
-
-01.01.2020
-
-10.12.2019
-
-01.01.2020
-
-10.12.2019
-
-01.01.2020
-
-10.12.2019
-
-01.01.2020
-
-10.12.2019
-
-01.01.2020
-
-10.12.2019
-
-01.01.2020
-
-10.12.2019
-
-01.01.2020
-
-10.12.2019
-
-01.01.2020
-
-10.12.2019
-
-01.01.2020
-
-10.12.2019
-
-01.01.2020
-
-10.12.2019
-
-01.01.2020
-
-Element
-§ 7 Abs. 3, Tabelle, "8
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "9
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-Tag"
-§ 7 Abs. 2, Tabelle, "1
-Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "2
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "3
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "4
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "5
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "6
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "7
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "8
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "9
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-tatsächlichen Anwesenheitstag"
-§ 7 Abs. 3, Tabelle, "1
-Person" / "Betrag pro Person und Tag"
-§ 7 Abs. 3, Tabelle, "2
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "3
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "4
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "5
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "6
-Personen" / "Betrag pro
-Person und Tag"
-
-Änderung
-geändert
-
-Fundstelle G
-G 2016-72
-
-geändert
-
-G 2016-72
-
-geändert
-
-G 2016-72
-
-geändert
-
-G 2019-076
-
-geändert
-
-G 2019-076
-
-geändert
-
-G 2019-076
-
-geändert
-
-G 2019-076
-
-geändert
-
-G 2019-076
-
-geändert
-
-G 2019-076
-
-geändert
-
-G 2019-076
-
-geändert
-
-G 2019-076
-
-geändert
-
-G 2019-076
-
-geändert
-
-G 2019-076
-
-geändert
-
-G 2019-076
-
-geändert
-
-G 2019-076
-
-geändert
-
-G 2019-076
-
-geändert
-
-G 2019-076
-
-geändert
-
-G 2019-076
-
-geändert
-
-G 2019-076
-
-24
-
-Nr. 892b
-
-Beschlussdatum
-10.12.2019
-
-Inkrafttreten
-01.01.2020
-
-10.12.2019
-
-01.01.2020
-
-10.12.2019
-
-01.01.2020
-
-10.12.2019
-
-01.01.2020
-
-03.12.2021
-
-01.01.2022
-
-03.12.2021
-
-01.01.2022
-
-03.12.2021
-
-01.01.2022
-
-03.12.2021
-
-01.01.2022
-
-03.12.2021
-
-01.01.2022
-
-03.12.2021
-
-01.01.2022
-
-03.12.2021
-
-01.01.2022
-
-03.12.2021
-
-01.01.2022
-
-03.12.2021
-
-01.01.2022
-
-03.12.2021
-
-01.01.2022
-
-03.12.2021
-
-01.01.2022
-
-03.12.2021
-
-01.01.2022
-
-03.12.2021
-
-01.01.2022
-
-03.12.2021
-
-01.01.2022
-
-03.12.2021
-
-01.01.2022
-
-Element
-§ 7 Abs. 3, Tabelle, "7
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "8
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "9
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-Tag"
-§ 7 Abs. 2, Tabelle, "1
-Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "2
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "3
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "4
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "5
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "6
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "7
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "8
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "9
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-tatsächlichen Anwesenheitstag"
-§ 7 Abs. 3, Tabelle, "1
-Person" / "Betrag pro Person und Tag"
-§ 7 Abs. 3, Tabelle, "2
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "3
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "4
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "5
-Personen" / "Betrag pro
-Person und Tag"
-
-Änderung
-geändert
-
-Fundstelle G
-G 2019-076
-
-geändert
-
-G 2019-076
-
-geändert
-
-G 2019-076
-
-geändert
-
-G 2019-076
-
-geändert
-
-G 2021-088
-
-geändert
-
-G 2021-088
-
-geändert
-
-G 2021-088
-
-geändert
-
-G 2021-088
-
-geändert
-
-G 2021-088
-
-geändert
-
-G 2021-088
-
-geändert
-
-G 2021-088
-
-geändert
-
-G 2021-088
-
-geändert
-
-G 2021-088
-
-geändert
-
-G 2021-088
-
-geändert
-
-G 2021-088
-
-geändert
-
-G 2021-088
-
-geändert
-
-G 2021-088
-
-geändert
-
-G 2021-088
-
-geändert
-
-G 2021-088
-
-Nr. 892b
-
-25
-
-Beschlussdatum
-03.12.2021
-
-Inkrafttreten
-01.01.2022
-
-03.12.2021
-
-01.01.2022
-
-03.12.2021
-
-01.01.2022
-
-03.12.2021
-
-01.01.2022
-
-03.12.2021
-
-01.01.2022
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-Element
-§ 7 Abs. 3, Tabelle, "6
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "7
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "8
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "9
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-Tag"
-§ 7 Abs. 2, Tabelle, "1
-Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "2
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "3
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "4
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "5
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "6
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "7
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "8
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "9
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-tatsächlichen Anwesenheitstag"
-§ 7 Abs. 3, Tabelle, "1
-Person" / "Betrag pro Person und Tag"
-§ 7 Abs. 3, Tabelle, "2
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "3
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "4
-Personen" / "Betrag pro
-Person und Tag"
-
-Änderung
-geändert
-
-Fundstelle G
-G 2021-088
-
-geändert
-
-G 2021-088
-
-geändert
-
-G 2021-088
-
-geändert
-
-G 2021-088
-
-geändert
-
-G 2021-088
-
-geändert
-
-G 2022-080
-
-geändert
-
-G 2022-080
-
-geändert
-
-G 2022-080
-
-geändert
-
-G 2022-080
-
-geändert
-
-G 2022-080
-
-geändert
-
-G 2022-080
-
-geändert
-
-G 2022-080
-
-geändert
-
-G 2022-080
-
-geändert
-
-G 2022-080
-
-geändert
-
-G 2022-080
-
-geändert
-
-G 2022-080
-
-geändert
-
-G 2022-080
-
-geändert
-
-G 2022-080
-
-geändert
-
-G 2022-080
-
-26
-
-Nr. 892b
-
-Beschlussdatum
-06.12.2022
-
-Inkrafttreten
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-16.01.2023
-16.01.2023
-16.01.2023
-16.01.2023
-16.01.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-Element
-§ 7 Abs. 3, Tabelle, "5
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "6
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "7
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "8
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "9
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-Tag"
-§ 29 Abs. 1
-§ 29 Abs. 1, a.
-§ 29 Abs. 1, b.
-§ 29 Abs. 1, c.
-§ 29 Abs. 1, d.
-Erlasstitel
-Ingress
-§ 1 Abs. 1
-§3
-§ 3 Abs. 1
-§ 3 Abs. 3
-§ 3 Abs. 3, a.
-§ 3 Abs. 3, b.
-§ 3 Abs. 3, c.
-§ 3 Abs. 4
-§ 3 Abs. 4, a.
-§ 3 Abs. 4, b.
-§ 3 Abs. 5
-§ 4 Abs. 1
-§ 4 Abs. 2
-§ 4 Abs. 3
-Titel 3.1
-§ 5 Abs. 1
-§ 5 Abs. 2
-§ 6 Abs. 1
-§ 6 Abs. 2
-§ 7 Abs. 1
-§ 7 Abs. 2
-§ 7 Abs. 2, Tabelle, "1
-Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "2
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "3
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "4
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "5
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-
-Änderung
-geändert
-
-Fundstelle G
-G 2022-080
-
-geändert
-
-G 2022-080
-
-geändert
-
-G 2022-080
-
-geändert
-
-G 2022-080
-
-geändert
-
-G 2022-080
-
-geändert
-
-G 2022-080
-
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-
-G 2023-017
-G 2023-017
-G 2023-017
-G 2023-017
-G 2023-017
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-
-geändert
-
-G 2023-090
-
-geändert
-
-G 2023-090
-
-geändert
-
-G 2023-090
-
-geändert
-
-G 2023-090
-
-Nr. 892b
-
-27
-
-Beschlussdatum
-21.11.2023
-
-Inkrafttreten
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-21.11.2023
-
-01.01.2024
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-
-Element
-§ 7 Abs. 2, Tabelle, "6
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "7
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "8
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "9
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-tatsächlichen Anwesenheitstag"
-§ 7 Abs. 3
-§ 7 Abs. 3, Tabelle, "1
-Person" / "Betrag pro Person und Tag"
-§ 7 Abs. 3, Tabelle, "3
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "4
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "5
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "6
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "7
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "8
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "9
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-Tag"
-§ 7 Abs. 4
-§ 8 Abs. 1
-§ 9 Abs. 1
-§ 10
-§ 11
-§ 11 Abs. 1
-§ 11 Abs. 1, a.
-§ 11 Abs. 1, b.
-§ 11 Abs. 1, c.
-§ 11 Abs. 1, d.
-§ 11 Abs. 1, e.
-§ 11 Abs. 2
-§ 11 Abs. 3
-§ 11 Abs. 4
-§ 12
-§ 12 Abs. 1
-§ 12 Abs. 1, a.
-§ 12 Abs. 1, b.
-
-Änderung
-geändert
-
-Fundstelle G
-G 2023-090
-
-geändert
-
-G 2023-090
-
-geändert
-
-G 2023-090
-
-geändert
-
-G 2023-090
-
-geändert
-
-G 2023-090
-
-geändert
-geändert
-
-G 2023-090
-G 2023-090
-
-geändert
-
-G 2023-090
-
-geändert
-
-G 2023-090
-
-geändert
-
-G 2023-090
-
-geändert
-
-G 2023-090
-
-geändert
-
-G 2023-090
-
-geändert
-
-G 2023-090
-
-geändert
-
-G 2023-090
-
-geändert
-
-G 2023-090
-
-eingefügt
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-
-28
-
-Nr. 892b
-
-Beschlussdatum
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-
-Inkrafttreten
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-
-01.01.2024
-
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-21.11.2023
-29.11.2024
-
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-Element
-§ 12 Abs. 1, c.
-§ 12 Abs. 1, d.
-§ 12 Abs. 2
-§ 14 Abs. 1
-§ 14 Abs. 2bis
-Titel 3.2
-§ 15 Abs. 1
-§ 15 Abs. 2
-§ 16 Abs. 1
-§ 17 Abs. 1
-§ 17 Abs. 2
-§ 18 Abs. 1, a.
-§ 18 Abs. 3
-§ 19 Abs. 1
-§ 19 Abs. 2
-§ 19 Abs. 2, Tabelle, "1
-Person"
-§ 19 Abs. 2, Tabelle, "2
-Personen"
-§ 19 Abs. 2, Tabelle, "3
-Personen"
-§ 19 Abs. 2, Tabelle, "4
-Personen"
-§ 19 Abs. 2, Tabelle, "5
-Personen"
-§ 19 Abs. 2, Tabelle, "6
-Personen"
-§ 19 Abs. 2, Tabelle, "7
-Personen"
-§ 19 Abs. 2, Tabelle, "für
-jede weitere Person"
-§ 19 Abs. 3
-§ 19 Abs. 4
-§ 19 Abs. 5
-§ 21
-§ 21 Abs. 1
-§ 21 Abs. 2
-§ 21 Abs. 3
-§ 22
-Titel 5.2
-§ 23 Abs. 1
-§ 23 Abs. 2
-§ 23 Abs. 3
-§ 24 Abs. 1
-§ 24 Abs. 3
-§ 25 Abs. 1
-§ 25 Abs. 2
-§ 25 Abs. 3
-§ 26 Abs. 1
-§ 27 Abs. 1
-§ 27 Abs. 2
-§ 28 Abs. 1
-§ 28 Abs. 2
-§ 29 Abs. 2
-§ 7 Abs. 2, Tabelle, "1
-Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "2
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "3
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-
-Änderung
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-
-Fundstelle G
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-
-aufgehoben
-
-G 2023-090
-
-aufgehoben
-
-G 2023-090
-
-aufgehoben
-
-G 2023-090
-
-aufgehoben
-
-G 2023-090
-
-aufgehoben
-
-G 2023-090
-
-aufgehoben
-
-G 2023-090
-
-aufgehoben
-
-G 2023-090
-
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2023-090
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-Nr. 892b
-
-29
-
-Beschlussdatum
-29.11.2024
-
-Inkrafttreten
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-Element
-§ 7 Abs. 2, Tabelle, "4
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "5
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "6
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "7
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "8
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "9
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-tatsächlichen Anwesenheitstag"
-§ 7 Abs. 3, Tabelle, "1
-Person" / "Betrag pro Person und Tag"
-§ 7 Abs. 3, Tabelle, "2
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "3
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "4
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "5
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "6
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "7
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "8
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "9
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-Tag"
-§ 7 Abs. 4, Tabelle, "1
-Person" / "Betrag pro Person und Tag"
-§ 7 Abs. 4, Tabelle, "2
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 4, Tabelle, "3
-Personen" / "Betrag pro
-Person und Tag"
-
-Änderung
-geändert
-
-Fundstelle G
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-30
-
-Nr. 892b
-
-Beschlussdatum
-29.11.2024
-
-Inkrafttreten
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-29.11.2024
-
-01.01.2025
-
-Element
-§ 7 Abs. 4, Tabelle, "4
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 4, Tabelle, "5
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 4, Tabelle, "6
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 4, Tabelle, "7
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 4, Tabelle, "8
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 4, Tabelle, "9
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 4, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-Tag"
-
-Änderung
-geändert
-
-Fundstelle G
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
-
-geändert
-
-G 2024-092
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 24.11.2015 | 01.01.2016 | Erstfassung | G 2015 285 |
+| Erlasstitel | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| Ingress | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 1 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 2 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | G 2016-38 |
+| § 3 | 21.11.2023 | 01.01.2024 | Titel geändert | G 2023-090 |
+| § 3 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 3 Abs. 3 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 3 Abs. 3, a. | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| § 3 Abs. 3, b. | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| § 3 Abs. 3, c. | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| § 3 Abs. 4 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 3 Abs. 4, a. | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| § 3 Abs. 4, b. | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| § 3 Abs. 5 | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 4 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 4 Abs. 2 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 4 Abs. 3 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| Titel 3.1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 5 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 5 Abs. 2 | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| § 6 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 6 Abs. 2 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 2 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 3 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 3, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 3, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 3, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 3, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
+| § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
+| § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | 06.12.2022 | 01.01.2023 | geändert | G 2022-080 |
+| § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 4 | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| § 7 Abs. 4, Tabelle, "1 Person" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 4, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 4, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 4, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 4, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 4, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 4, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 4, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 4, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 7 Abs. 4, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | 29.11.2024 | 01.01.2025 | geändert | G 2024-092 |
+| § 8 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 9 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 10 | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 11 | 21.11.2023 | 01.01.2024 | Titel geändert | G 2023-090 |
+| § 11 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 11 Abs. 1, a. | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| § 11 Abs. 1, b. | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| § 11 Abs. 1, c. | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| § 11 Abs. 1, d. | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| § 11 Abs. 1, e. | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| § 11 Abs. 2 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 11 Abs. 3 | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| § 11 Abs. 4 | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| § 12 | 21.11.2023 | 01.01.2024 | Titel geändert | G 2023-090 |
+| § 12 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 12 Abs. 1, a. | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 12 Abs. 1, b. | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 12 Abs. 1, c. | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 12 Abs. 1, d. | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 12 Abs. 2 | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 14 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 14 Abs. 2<sup>bis</sup> | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| Titel 3.2 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 15 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 15 Abs. 2 | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| § 16 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 17 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 17 Abs. 2 | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 18 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | G 2025-104 |
+| § 18 Abs. 1, a. | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 18 Abs. 1, a. | 16.12.2025 | 01.01.2026 | geändert | G 2025-104 |
+| § 18 Abs. 1, b. | 16.12.2025 | 01.01.2026 | geändert | G 2025-104 |
+| § 18 Abs. 1, c. | 16.12.2025 | 01.01.2026 | eingefügt | G 2025-104 |
+| § 18 Abs. 1, d. | 16.12.2025 | 01.01.2026 | eingefügt | G 2025-104 |
+| § 18 Abs. 1, e. | 16.12.2025 | 01.01.2026 | eingefügt | G 2025-104 |
+| § 18 Abs. 1, f. | 16.12.2025 | 01.01.2026 | eingefügt | G 2025-104 |
+| § 18 Abs. 3 | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 18 Abs. 4 | 16.12.2025 | 01.01.2026 | eingefügt | G 2025-104 |
+| § 19 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 19 Abs. 2 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 19 Abs. 2, Tabelle, "1 Person" | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 19 Abs. 2, Tabelle, "2 Personen" | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 19 Abs. 2, Tabelle, "3 Personen" | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 19 Abs. 2, Tabelle, "4 Personen" | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 19 Abs. 2, Tabelle, "5 Personen" | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 19 Abs. 2, Tabelle, "6 Personen" | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 19 Abs. 2, Tabelle, "7 Personen" | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 19 Abs. 2, Tabelle, "für jede weitere Person" | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 19 Abs. 3 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 19 Abs. 4 | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| § 19 Abs. 5 | 21.11.2023 | 01.01.2024 | eingefügt | G 2023-090 |
+| § 20 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | G 2025-104 |
+| § 20 Abs. 2 | 16.12.2025 | 01.01.2026 | aufgehoben | G 2025-104 |
+| § 21 | 21.11.2023 | 01.01.2024 | Titel geändert | G 2023-090 |
+| § 21 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 21 Abs. 2 | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 21 Abs. 3 | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 22 | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| Titel 5.2 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 23 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 23 Abs. 2 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 23 Abs. 3 | 21.11.2023 | 01.01.2024 | aufgehoben | G 2023-090 |
+| § 24 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 24 Abs. 3 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 25 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 25 Abs. 2 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 25 Abs. 3 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 26 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 27 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 27 Abs. 2 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 28 Abs. 1 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 28 Abs. 2 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+| § 28 Abs. 2 | 16.12.2025 | 01.01.2026 | aufgehoben | G 2025-104 |
+| § 29 Abs. 1 | 16.01.2023 | 01.01.2023 | geändert | G 2023-017 |
+| § 29 Abs. 1, a. | 16.01.2023 | 01.01.2023 | aufgehoben | G 2023-017 |
+| § 29 Abs. 1, b. | 16.01.2023 | 01.01.2023 | aufgehoben | G 2023-017 |
+| § 29 Abs. 1, c. | 16.01.2023 | 01.01.2023 | aufgehoben | G 2023-017 |
+| § 29 Abs. 1, d. | 16.01.2023 | 01.01.2023 | aufgehoben | G 2023-017 |
+| § 29 Abs. 2 | 21.11.2023 | 01.01.2024 | geändert | G 2023-090 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 24.11.2015 | 01.01.2016 | Erlass | Erstfassung | G 2015 285 |
+| 30.08.2016 | 01.01.2017 | § 2 Abs. 1 | geändert | G 2016-38 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 3, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | geändert | G 2016-72 |
+| 20.12.2016 | 01.03.2017 | § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | geändert | G 2016-72 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 3, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | geändert | G 2022-080 |
+| 06.12.2022 | 01.01.2023 | § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | geändert | G 2022-080 |
+| 16.01.2023 | 01.01.2023 | § 29 Abs. 1 | geändert | G 2023-017 |
+| 16.01.2023 | 01.01.2023 | § 29 Abs. 1, a. | aufgehoben | G 2023-017 |
+| 16.01.2023 | 01.01.2023 | § 29 Abs. 1, b. | aufgehoben | G 2023-017 |
+| 16.01.2023 | 01.01.2023 | § 29 Abs. 1, c. | aufgehoben | G 2023-017 |
+| 16.01.2023 | 01.01.2023 | § 29 Abs. 1, d. | aufgehoben | G 2023-017 |
+| 21.11.2023 | 01.01.2024 | Erlasstitel | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | Ingress | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 1 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 3 | Titel geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 3 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 3 Abs. 3 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 3 Abs. 3, a. | eingefügt | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 3 Abs. 3, b. | eingefügt | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 3 Abs. 3, c. | eingefügt | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 3 Abs. 4 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 3 Abs. 4, a. | eingefügt | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 3 Abs. 4, b. | eingefügt | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 3 Abs. 5 | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 4 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 4 Abs. 2 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 4 Abs. 3 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | Titel 3.1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 5 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 5 Abs. 2 | eingefügt | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 6 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 6 Abs. 2 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 2 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 3 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 7 Abs. 4 | eingefügt | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 8 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 9 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 10 | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 11 | Titel geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 11 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 11 Abs. 1, a. | eingefügt | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 11 Abs. 1, b. | eingefügt | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 11 Abs. 1, c. | eingefügt | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 11 Abs. 1, d. | eingefügt | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 11 Abs. 1, e. | eingefügt | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 11 Abs. 2 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 11 Abs. 3 | eingefügt | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 11 Abs. 4 | eingefügt | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 12 | Titel geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 12 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 12 Abs. 1, a. | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 12 Abs. 1, b. | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 12 Abs. 1, c. | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 12 Abs. 1, d. | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 12 Abs. 2 | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 14 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 14 Abs. 2<sup>bis</sup> | eingefügt | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | Titel 3.2 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 15 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 15 Abs. 2 | eingefügt | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 16 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 17 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 17 Abs. 2 | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 18 Abs. 1, a. | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 18 Abs. 3 | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 19 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 19 Abs. 2 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 19 Abs. 2, Tabelle, "1 Person" | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 19 Abs. 2, Tabelle, "2 Personen" | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 19 Abs. 2, Tabelle, "3 Personen" | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 19 Abs. 2, Tabelle, "4 Personen" | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 19 Abs. 2, Tabelle, "5 Personen" | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 19 Abs. 2, Tabelle, "6 Personen" | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 19 Abs. 2, Tabelle, "7 Personen" | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 19 Abs. 2, Tabelle, "für jede weitere Person" | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 19 Abs. 3 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 19 Abs. 4 | eingefügt | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 19 Abs. 5 | eingefügt | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 21 | Titel geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 21 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 21 Abs. 2 | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 21 Abs. 3 | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 22 | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | Titel 5.2 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 23 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 23 Abs. 2 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 23 Abs. 3 | aufgehoben | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 24 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 24 Abs. 3 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 25 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 25 Abs. 2 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 25 Abs. 3 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 26 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 27 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 27 Abs. 2 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 28 Abs. 1 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 28 Abs. 2 | geändert | G 2023-090 |
+| 21.11.2023 | 01.01.2024 | § 29 Abs. 2 | geändert | G 2023-090 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "1 Person" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 16.12.2025 | 01.01.2026 | § 18 Abs. 1 | geändert | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 18 Abs. 1, a. | geändert | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 18 Abs. 1, b. | geändert | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 18 Abs. 1, c. | eingefügt | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 18 Abs. 1, d. | eingefügt | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 18 Abs. 1, e. | eingefügt | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 18 Abs. 1, f. | eingefügt | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 18 Abs. 4 | eingefügt | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 20 Abs. 1 | geändert | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 20 Abs. 2 | aufgehoben | G 2025-104 |
+| 16.12.2025 | 01.01.2026 | § 28 Abs. 2 | aufgehoben | G 2025-104 |
+
+[^1]: SR 142.31
+[^2]: SR 142.20
+[^3]: SRL Nr. 892 (G 2015 253)
+[^4]: SR 142.31. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^5]: SR 142.20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^6]: SR 832.10
+[^7]: SRL Nr. 892a
+[^8]: SRL Nr. 892a
+[^9]: SRL Nr. 892a
+[^10]: SRL Nr. 892a
+[^11]: SRL Nr. 40
+[^12]: SRL Nr. 370
+[^13]: G 2007 425 (SRL Nr. 892b)
