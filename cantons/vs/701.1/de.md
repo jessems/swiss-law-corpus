@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "701.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Raumplanung"
 lang: "de"
-version: "2019-04-15"
-source: "https://lex.vs.ch/api/fr/texts_of_law/701.1/versions/2500/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/701.1/versions/3554/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19251"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz zum Bundesgesetz über die Raumplanung
 
 (kRPG)
 
-vom 23.01.1987 (Stand 15.04.2019)
+vom 23.01.1987 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -123,6 +123,46 @@ beschliesst:
 <sup>1</sup> Das Verfahren für die Erarbeitung und Genehmigung des Richtplans ist ebenfalls für dessen Änderung, Revision und Aufhebung anwendbar.
 
 <sup>2</sup> Die für die Raumplanung zuständige thematische Kommission des Grossen Rates kann beschliessen, die vom Staatsrat festgelegten Änderungen des Richtplans direkt dem Bundesrat zur Genehmigung zu unterbreiten. \*
+
+###### Art. 9a \* Kantonale Nutzungspläne a) Voraussetzungen und Zuständigkeit
+
+<sup>1</sup> Das Departement kann in Fällen, die im kantonalen Richtplan oder im Gesetz vorgesehen sind, einen kantonalen Nutzungsplan erlassen. Das Reglement, das den kantonalen Nutzungsplan begleitet, ist integraler Bestandteil des Plans.
+
+<sup>2</sup> Der kantonale Nutzungsplan kann eine neue Grundnutzung festlegen oder, wenn seine raumplanerischen Ziele und Zwecke dies zulassen, die Grundnutzung seines Perimeters überlagern.
+
+<sup>3</sup> Das Verfahren wird von der für die Raumentwicklung zuständigen Dienststelle geleitet.
+
+###### Art. 9b \* b) Ausarbeitung des Plans und des Reglements
+
+<sup>1</sup> Die für die Raumentwicklung zuständige Dienststelle ist für die Erstellung des Plans und des Reglements zuständig. Sie trägt die Vormeinungen der verschiedenen kantonalen Dienststellen und betroffenen Gemeinden zusammen.
+
+<sup>2</sup> Die Gemeinden, deren Gebiet vom kantonalen Nutzungsplan tangiert wird, werden zum Plan- und Reglementsentwurf angehört und aufgefordert, ihre Bemerkungen und Vorschläge vorzubringen.
+
+<sup>3</sup> Die für die Raumentwicklung zuständige Dienststelle informiert die Bevölkerung der Gemeinden, deren Gebiet vom kantonalen Nutzungsplan tangiert wird, über den zu erstellenden Plan, die verfolgten Ziele und den Ablauf des Verfahrens. Sie sorgt dafür, dass die Bevölkerung in angemessener Weise an der Erstellung der Pläne mitwirken kann.
+
+<sup>4</sup> Wird der Entwurf nach der Konsultation geändert, so werden die betroffenen Dienststellen und Gemeinden zu dem zur öffentlichen Auflage bestimmten Entwurf erneut angehört.
+
+###### Art. 9c \* c) Öffentliche Auflage und Einsprachen
+
+<sup>1</sup> Sobald der Plan und das Reglement erstellt sind, legt die für die Raumentwicklung zuständige Dienststelle diese durch Publikation im Amtsblatt 30 Tage lang öffentlich auf.
+
+<sup>2</sup> Einsprache erheben können Personen, deren Interessen durch die Planungsmassnahmen beeinträchtigt werden könnten und die ein schutzwürdiges Interesse an deren Aufhebung oder Änderung haben. Die Gemeinden, deren Gebiet vom Plan und Reglement tangiert ist, sind ebenfalls berechtigt, Einsprache zu erheben.
+
+<sup>3</sup> Einsprachen müssen innerhalb der Frist für die öffentliche Auflage schriftlich an das vom Staatsrat bezeichnete Instruktionsorgan gerichtet werden. Sie müssen begründet sein und sich auf die Verletzung von Bestimmungen des öffentlichen Rechts stützen.
+
+###### Art. 9d \* d) Einigung und Behandlung der Einsprachen
+
+<sup>1</sup> Das Einspracheverfahren umfasst eine Einigungsverhandlung.
+
+<sup>2</sup> Der Staatsrat entscheidet über die Einsprachen auf Vorschlag des Instruktionsorgans, sofern sie nicht unter das Privatrecht fallen oder auf die Gewährung einer Entschädigung hinauslaufen.
+
+###### Art. 9e \* e) Genehmigung und Rechtsmittel
+
+<sup>1</sup> Der Plan und das Reglement werden durch den Staatsrat genehmigt.
+
+<sup>2</sup> Gegen den Entscheid des Staatsrats kann Beschwerde beim Kantonsgericht eingelegt werden, das über uneingeschränkte Kognition verfügt. Personen, die keine Einsprache erhoben haben, sind nicht beschwerdeberechtigt.
+
+<sup>3</sup> Die Gemeinde, deren Gebiet vom Plan betroffen ist, kann Beschwerde beim Kantonsgericht einreichen.
 
 ###### Art. 10 Förderungsmassnahmen
 
@@ -473,6 +513,10 @@ Der Einleitungsbeschluss wird im Grundbuch angemerkt.
 
 <sup>3</sup> Anlagen und Bauten, die für die Nutzung unerlässlich sind, können für die Dauer der Ausbeutung bewilligt werden.
 
+<sup>4</sup> Zonen für Abbau und Deponien können Gegenstand eines kantonalen Nutzungsplans sein. \*
+
+<sup>5</sup> Wird eine Baubewilligung betreffend ein Bauvorhaben innerhalb der Zone für Abbau und Deponien vor deren Homologation erteilt, so ist die Baubewilligung ein integrierender Bestandteil des Homologationsentscheids und wird mit diesem eröffnet. Es ist nur ein Rechtsmittelweg offen. Der Gesuchsteller der Baubewilligung kann jedoch darauf verzichten. Wird die Homologation verweigert, so erlöscht die Baubewilligung. \*
+
 ###### Art. 27 Weiler- und Erhaltungszonen \*
 
 <sup>1</sup> Weiler- und Erhaltungszonen bezwecken den Erhalt der Siedlungsstruktur ausserhalb der Bauzone und stellen weitere Zonen im Sinne der Artikel 18 RPG und 33 RPV dar. \*
@@ -808,6 +852,13 @@ CSW RO/AGS 1988 f 1, 201 | d 1, 211
 | 09.09.2016 | 15.04.2019 | Art. T0-1 | eingefügt | RO/AGS 2019-023, 2019-024 |
 | 09.09.2016 | 15.04.2019 | Titel T2 | eingefügt | RO/AGS 2019-023, 2019-024 |
 | 09.09.2016 | 15.04.2019 | Art. T2-1 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 13.02.2025 | 01.01.2026 | Art. 9a | eingefügt | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 9b | eingefügt | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 9c | eingefügt | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 9d | eingefügt | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 9e | eingefügt | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 26 Abs. 4 | eingefügt | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 26 Abs. 5 | eingefügt | RO/AGS 2025-118 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -849,6 +900,11 @@ CSW RO/AGS 1988 f 1, 201 | d 1, 211
 | Art. 8 Abs. 2<sup>bis</sup> | 13.03.2014 | 01.01.2015 | eingefügt | BO/Abl. 15/2014, 47/2014 |
 | Art. 8 Abs. 3 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
 | Art. 9 Abs. 2 | 13.03.2014 | 01.01.2015 | geändert | BO/Abl. 15/2014, 47/2014 |
+| Art. 9a | 13.02.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-118 |
+| Art. 9b | 13.02.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-118 |
+| Art. 9c | 13.02.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-118 |
+| Art. 9d | 13.02.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-118 |
+| Art. 9e | 13.02.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-118 |
 | Art. 10 Abs. 1 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
 | Art. 10 Abs. 2 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
 | Art. 10 Abs. 2 | 13.03.2014 | 01.01.2015 | geändert | BO/Abl. 15/2014, 47/2014 |
@@ -923,6 +979,8 @@ CSW RO/AGS 1988 f 1, 201 | d 1, 211
 | Art. 22 Abs. 2 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
 | Art. 24a | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
 | Art. 25 | 01.12.1998 | 01.06.1999 | totalrevidiert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 26 Abs. 4 | 13.02.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-118 |
+| Art. 26 Abs. 5 | 13.02.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-118 |
 | Art. 27 | 09.09.2016 | 15.04.2019 | Titel geändert | RO/AGS 2019-023, 2019-024 |
 | Art. 27 Abs. 1 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
 | Art. 27 Abs. 2 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |

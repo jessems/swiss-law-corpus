@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "701.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Raumplanung"
 lang: "fr"
-version: "2019-04-15"
-source: "https://lex.vs.ch/api/fr/texts_of_law/701.1/versions/2500/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/701.1/versions/3554/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19251"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application de la loi fédérale sur l'aménagement du territoire
 
 (LcAT)
 
-du 23.01.1987 (état 15.04.2019)
+du 23.01.1987 (état 01.01.2026)
 
 Le Grand Conseil du canton du Valais
 
@@ -123,6 +123,46 @@ arrête:
 <sup>1</sup> La procédure pour l'élaboration et l'adoption du plan directeur est également applicable à sa modification, à sa révision et à son abrogation.
 
 <sup>2</sup> Pour les modifications du plan directeur arrêtées par le Conseil d'Etat, la commission thématique du Grand Conseil traitant des questions d'aménagement du territoire peut décider de les soumettre directement à l'approbation du Conseil fédéral. \*
+
+###### Art. 9a \* Plans d’affectation cantonaux a) Conditions et compétence
+
+<sup>1</sup> Le département peut élaborer un plan d’affectation cantonal dans les cas prévus par le plan directeur cantonal ou par la loi. Le règlement qui accompagne le plan d’affectation cantonal fait partie intégrante du plan.
+
+<sup>2</sup> Le plan d’affectation cantonal peut définir une nouvelle affectation primaire ou, si ses objectifs et les buts de l’aménagement du territoire l’autorisent, se superposer à l’affectation primaire de son périmètre.
+
+<sup>3</sup> La procédure est conduite par le service en charge du développement territorial.
+
+###### Art. 9b \* b) Elaboration du plan et du règlement
+
+<sup>1</sup> Le service en charge du développement territorial est en charge de l’élaboration du plan et du règlement. Il réunit les préavis des différents services cantonaux et des communes concernés.
+
+<sup>2</sup> Les communes dont le territoire est touché par le plan d’affectation cantonal sont entendues sur le projet de plan et de règlement et invitées à faire valoir leurs observations et propositions.
+
+<sup>3</sup> Le service en charge du développement territorial informe la population des communes dont le territoire est touché par le plan d’affectation cantonal sur le plan à établir, les objectifs que celui-ci vise, et sur le déroulement de la procédure. Il veille à ce que la population puisse participer de manière adéquate à l’établissement des plans.
+
+<sup>4</sup> Si le projet est modifié après la consultation, les services et les communes concernés sont à nouveau consultés sur le projet destiné à être mis à l’enquête publique.
+
+###### Art. 9c \* c) Enquête publique et oppositions
+
+<sup>1</sup> Une fois le plan et le règlement établis, le service en charge du développement territorial les met à l’enquête publique pendant 30 jours par publication dans le Bulletin officiel.
+
+<sup>2</sup> Peuvent former opposition les personnes dont les intérêts pourraient être lésés par les mesures d’aménagement et qui ont un intérêt digne de protection à ce qu’elles soient annulées ou modifiées. Les communes dont le territoire est touché par le plan et le règlement ont également qualité pour former opposition.
+
+<sup>3</sup> Les oppositions doivent être adressées par écrit à l’organe d’instruction désigné par le Conseil d’Etat dans le délai de mise à l’enquête publique. Elles doivent être motivées et se fonder sur la violation de normes de droit public.
+
+###### Art. 9d \* d) Conciliation et traitement des oppositions
+
+<sup>1</sup> La procédure de traitement des oppositions comprend une séance de conciliation.
+
+<sup>2</sup> Le Conseil d’Etat tranche les oppositions, pour autant qu’elles ne relèvent pas du droit privé ou qu’elles ne concluent pas à l’octroi d’une indemnité, sur proposition de l’organe d’instruction.
+
+###### Art. 9e \* e) Adoption et voies de recours
+
+<sup>1</sup> Le plan et le règlement sont adoptés par le Conseil d’Etat.
+
+<sup>2</sup> La décision du Conseil d’Etat peut faire l’objet d’un recours auprès du Tribunal cantonal, qui dispose d’un plein pouvoir d’examen. Les personnes qui n’ont pas fait opposition n’ont pas qualité pour recourir.
+
+<sup>3</sup> La commune dont le territoire est touché par le plan dispose de la qualité pour recourir au Tribunal cantonal.
 
 ###### Art. 10 Mesures d'encouragement
 
@@ -473,6 +513,10 @@ Mention en est faite au registre foncier.
 
 <sup>3</sup> Les équipements et les constructions indispensables à leur exploitation pourront y être autorisés pendant la durée de l'exploitation des lieux.
 
+<sup>4</sup> Les zones d’extraction et de dépôt de matériaux peuvent faire l’objet d’un plan d’affectation cantonal. \*
+
+<sup>5</sup> Si une autorisation de construire relative à une zone d’extraction et de dépôt de matériaux est rendue avant l’homologation de cette dernière, elle est notifiée par l'autorité d'homologation en même temps que sa décision et en fait partie intégrante. Elle ouvre une voie de recours unique. Le requérant de l'autorisation de construire peut toutefois y renoncer. Si l'homologation est refusée, l'autorisation de construire est caduque. \*
+
 ###### Art. 27 Zones de hameaux et de maintien de l'habitat rural \*
 
 <sup>1</sup> Les zones de hameaux et de maintien de l'habitat rural visent le maintien de la structure de l'habitat hors de la zone à bâtir et constituent des autres zones au sens des articles 18 LAT et 33 OAT. \*
@@ -808,6 +852,13 @@ RCV RO/AGS 1988 f 1, 201 | d 1, 211
 | 09.09.2016 | 15.04.2019 | Art. T0-1 | introduit | RO/AGS 2019-023, 2019-024 |
 | 09.09.2016 | 15.04.2019 | Titre T2 | introduit | RO/AGS 2019-023, 2019-024 |
 | 09.09.2016 | 15.04.2019 | Art. T2-1 | introduit | RO/AGS 2019-023, 2019-024 |
+| 13.02.2025 | 01.01.2026 | Art. 9a | introduit | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 9b | introduit | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 9c | introduit | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 9d | introduit | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 9e | introduit | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 26 al. 4 | introduit | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 26 al. 5 | introduit | RO/AGS 2025-118 |
 
 # Tableau des modifications par disposition
 
@@ -849,6 +900,11 @@ RCV RO/AGS 1988 f 1, 201 | d 1, 211
 | Art. 8 al. 2<sup>bis</sup> | 13.03.2014 | 01.01.2015 | introduit | BO/Abl. 15/2014, 47/2014 |
 | Art. 8 al. 3 | 01.12.1998 | 01.06.1999 | modifié | RO/AGS 1999 f 19, 346 \| d 19, 353 |
 | Art. 9 al. 2 | 13.03.2014 | 01.01.2015 | modifié | BO/Abl. 15/2014, 47/2014 |
+| Art. 9a | 13.02.2025 | 01.01.2026 | introduit | RO/AGS 2025-118 |
+| Art. 9b | 13.02.2025 | 01.01.2026 | introduit | RO/AGS 2025-118 |
+| Art. 9c | 13.02.2025 | 01.01.2026 | introduit | RO/AGS 2025-118 |
+| Art. 9d | 13.02.2025 | 01.01.2026 | introduit | RO/AGS 2025-118 |
+| Art. 9e | 13.02.2025 | 01.01.2026 | introduit | RO/AGS 2025-118 |
 | Art. 10 al. 1 | 01.12.1998 | 01.06.1999 | modifié | RO/AGS 1999 f 19, 346 \| d 19, 353 |
 | Art. 10 al. 2 | 01.12.1998 | 01.06.1999 | modifié | RO/AGS 1999 f 19, 346 \| d 19, 353 |
 | Art. 10 al. 2 | 13.03.2014 | 01.01.2015 | modifié | BO/Abl. 15/2014, 47/2014 |
@@ -923,6 +979,8 @@ RCV RO/AGS 1988 f 1, 201 | d 1, 211
 | Art. 22 al. 2 | 01.12.1998 | 01.06.1999 | modifié | RO/AGS 1999 f 19, 346 \| d 19, 353 |
 | Art. 24a | 09.09.2016 | 15.04.2019 | introduit | RO/AGS 2019-023, 2019-024 |
 | Art. 25 | 01.12.1998 | 01.06.1999 | révisé totalement | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 26 al. 4 | 13.02.2025 | 01.01.2026 | introduit | RO/AGS 2025-118 |
+| Art. 26 al. 5 | 13.02.2025 | 01.01.2026 | introduit | RO/AGS 2025-118 |
 | Art. 27 | 09.09.2016 | 15.04.2019 | titre modifié | RO/AGS 2019-023, 2019-024 |
 | Art. 27 al. 1 | 09.09.2016 | 15.04.2019 | modifié | RO/AGS 2019-023, 2019-024 |
 | Art. 27 al. 2 | 01.12.1998 | 01.06.1999 | modifié | RO/AGS 1999 f 19, 346 \| d 19, 353 |
