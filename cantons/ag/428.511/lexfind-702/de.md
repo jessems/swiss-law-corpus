@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2025-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/3696/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/3867/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbed
 
 (Betreuungsverordnung, BeV)
 
-Vom 08.11.2006 (Stand 01.01.2025)
+Vom 08.11.2006 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -42,6 +42,8 @@ beschliesst:
 ###### § 1a \* Einrichtungen mit Angeboten der aufsuchenden Familienarbeit
 
 <sup>1</sup> Einrichtungen mit Angeboten der aufsuchenden Familienarbeit beraten, begleiten und unterstützen Kinder und Jugendliche sowie deren Familien in ihrem Umfeld bei der Bewältigung von Krisen, Konflikten und gravierenden Alltagsproblemen mit dem Ziel, einen Aufenthalt in einer stationären Einrichtung oder einer Pflegefamilie zu vermeiden.
+
+<sup>1<sup>bis</sup></sup> Die Angebote haben auch zum Ziel, eine problematische Situation in einer Regelklasse zu entschärfen oder einen Aufenthalt in einer Tagessonderschule zu vermeiden. \*
 
 <sup>2</sup> Die Angebote umfassen auch die Nachbetreuung von Kindern und Jugendlichen in ihrem familiären Umfeld nach einem Aufenthalt in einer stationären Einrichtung oder einer Pflegefamilie.
 
@@ -733,9 +735,15 @@ beschliesst:
 
 <sup>1</sup> Die Rechnungslegung nach dem Rechnungslegungsstandard Swiss GAAP FER 21 ist für die Einrichtungen gemäss § 20 Abs. 2<sup>bis</sup> ab Jahresabschluss 2027 obligatorisch.
 
+###### § 63e \* Aufsuchende Familienarbeit
+
+<sup>1</sup> Der Gemeindebeitrag gemäss § 53 Abs. 1 lit. c und der Elternbeitrag gemäss § 54 Abs. 1 lit. d betragen für den Zeitraum vom 1. Januar 2026 bis 31. Dezember 2027 Fr. 620.– anstatt Fr. 930.– beziehungsweise Fr. 120.– anstatt Fr. 180.– pro Familie und Kalendermonat.
+
 ###### § 64 Publikation und Inkrafttreten
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2007 in Kraft.
+
+<sup>2</sup> § 1a Abs. 1<sup>bis</sup> ist befristet bis 31. Dezember 2027. \*
 
 Aarau, 8. November 2006
 
@@ -1134,6 +1142,9 @@ Dr. Grünenfelder
 | 30.10.2024 | 01.01.2025 | § 49 Abs. 1, lit. a) | geändert | 2024/10-14 |
 | 30.10.2024 | 01.01.2025 | § 53 Abs. 5 | geändert | 2024/10-14 |
 | 30.10.2024 | 01.01.2025 | § 63d | eingefügt | 2024/10-14 |
+| 13.08.2025 | 01.01.2026 | § 1a Abs. 1<sup>bis</sup> | eingefügt | 2025/06-10 |
+| 13.08.2025 | 01.01.2026 | § 63e | eingefügt | 2025/06-10 |
+| 13.08.2025 | 01.01.2026 | § 64 Abs. 2 | eingefügt | 2025/06-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1158,6 +1169,7 @@ Dr. Grünenfelder
 | § 1 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
 | § 1 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 1a | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 1a Abs. 1<sup>bis</sup> | 13.08.2025 | 01.01.2026 | eingefügt | 2025/06-10 |
 | § 1b | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
 | § 1b Abs. 2 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
 | § 2 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
@@ -1518,6 +1530,8 @@ Dr. Grünenfelder
 | § 63c | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
 | § 63c Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 63d | 30.10.2024 | 01.01.2025 | eingefügt | 2024/10-14 |
+| § 63e | 13.08.2025 | 01.01.2026 | eingefügt | 2025/06-10 |
+| § 64 Abs. 2 | 13.08.2025 | 01.01.2026 | eingefügt | 2025/06-10 |
 
 [^1]: SAR 428.500
 [^2]: SAR 210.300
