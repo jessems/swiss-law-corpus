@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/702"
 title: "Verordnung vom 31. Oktober 2018 über das Informationssystem Antibiotika in der Veterinärmedizin (ISABV-V)"
 short: "ISABV-V"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2018-702-20240101-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2018-702-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das Informationssystem Antibiotika <br>in der Veterinärmed
 
 (ISABV-V)
 
-vom 31. Oktober 2018 (Stand am 1. Januar 2024)
+vom 31. Oktober 2018 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -279,7 +279,7 @@ Anhang
 #### 2.1.2 Nutztierhaltung, der das Antibiotikum abgegeben oder deren Tieren das Antibiotikum verabreicht wird
 
 - 1. Name und Adresse
-- 2. TVD-Nummer oder, bei Tierhaltungen ohne TVD-Nummer, IS-ABV-Nummer
+- 2. TVD-Nummer oder Identifikationsnummer im Betriebs- und Unternehmensregister (BUR-Nummer) oder, bei Tierhaltungen ohne eine dieser Nummern, IS-ABV-Nummer
 
 #### 2.1.3 Orale Gruppentherapie
 
@@ -350,7 +350,7 @@ Anhang
 
 ##### 2.1.6.1 Tier, dem das Antibiotikum verabreicht werden soll
 
-- 1. Tierart
+- 1. Nutzungskategorie
 
 ##### 2.1.6.2 Daten zur Verschreibung, Abgabe und Anwendung des Antibiotikums
 
@@ -358,6 +358,12 @@ Anhang
 - 2. Abgabedatum
 - 3. Bezeichnung des Präparats
 - 4. Abgegebene Menge
+- 5. Indikation
+- 6.
+  Mindestens zwei der drei folgenden Angaben:
+  - – Dosierung pro Tier und Tag
+  - – Anzahl behandelte Tiere
+  - – Anzahl Behandlungstage
 
 #### 2.1.7 Vergleichsdaten
 
