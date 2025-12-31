@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/827_857_845"
 title: "Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità (LAI)"
 short: "LAI"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20250101-it-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20260101-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sull’assicurazione per l’invalidità
 
 (LAI)[^1]
 
-del 19 giugno 1959 (Stato 1° gennaio 2025)
+del 19 giugno 1959 (Stato 1° gennaio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -512,7 +512,7 @@ Sono parificati alla prima formazione professionale:
 
 <sup>2</sup> L’ufficio AI decide l’attuazione immediata di questi provvedimenti non appena risulti da un esame sommario che le condizioni necessarie sono adempiute.
 
-<sup>3</sup> e <sup>4</sup> …[^141]
+<sup>3 e <sup>4</sup></sup> …[^141]
 
 ###### Art. 18a[^142] Lavoro a titolo di prova
 
@@ -727,7 +727,7 @@ Se l’assicurazione per l’invalidità si assume completamente le spese di vit
 
 <sup>2</sup> Se l’indennità giornaliera supera l’importo determinante secondo l’articolo 24<sup>ter</sup> capoverso 1, la differenza è versata all’assicurato.
 
-###### Art. 24<sup>quinquies</sup>[^183]
+###### Art. 24<sup>quinquies</sup> [^183]
 
 ###### Art. 25[^184] Contributi alle assicurazioni sociali
 
@@ -1593,7 +1593,7 @@ L’assicurazione assegna sussidi alle associazioni centrali, attive a livello d
 
 Il Consiglio federale stabilisce i limiti massimi dei sussidi previsti dall’articolo 74. Stabilisce un ordine di priorità e può subordinare il versamento dei sussidi ad altre condizioni o a oneri. L’UFAS disciplina il calcolo dei sussidi e i dettagli concernenti le condizioni del diritto al sussidio.
 
-###### Art. 75<sup>bis</sup>[^445]
+###### Art. 75<sup>bis</sup> [^445]
 
 ## III. …
 
@@ -1631,7 +1631,7 @@ I mezzi finanziari occorrenti per le prestazioni a norma della presente legge so
 
 <sup>6</sup> L’articolo 104 LAVS è applicabile per analogia.
 
-###### Art. 78<sup>bis</sup>[^457]
+###### Art. 78<sup>bis</sup> [^457]
 
 ## Capitolo 2: Fondo di compensazione dell’assicurazione invalidità[^458]
 
@@ -1695,7 +1695,7 @@ Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein c
 
 <sup>1</sup> Le persone già invalide prima dell’entrata in vigore della presente legge sono legittimate alle prestazioni conformemente a questa. A tale scopo, è ammesso che l’invalidità si sia manifestata al momento dell’entrata in vigore della presente legge.
 
-<sup>2</sup> e <sup>3</sup> …[^481]
+<sup>2 e <sup>3</sup></sup> …[^481]
 
 ###### Art. 86 Entrata in vigore ed esecuzione
 
@@ -1920,11 +1920,11 @@ Capacità finanziaria secondo l’ordinanza del 9 novembre 2005[^516] che stabil
 | JU | 88 | 38 | 47 | 4 137 | 0.60 | 2 919 261 |
 | Total | 7 004 | 100 | 100 | 694 480 | 100.00 | 490 000 000 |
 
-[^1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^2]: RS 101
-[^3]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^3]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 [^4]: FF 1958 975
-[^5]: Giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191 i titoli dei capitoli i numeri ordinali scritti per esteso sono sostituiti con le corrispondenti cifre arabe.
+[^5]: Giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191 i titoli dei capitoli i numeri ordinali scritti per esteso sono sostituiti con le corrispondenti cifre arabe.
 [^6]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^7]: RS 830.1
 [^8]: Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
@@ -1932,9 +1932,9 @@ Capacità finanziaria secondo l’ordinanza del 9 novembre 2005[^516] che stabil
 [^10]: Originario Capo primo a. Introdotto dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^11]: Originario art. 1a.
 [^12]: RS 831.10
-[^13]: Giusta il n. I della LF del 9 ott. 1986, in vigore dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17) i titoli marginali sono trasformati in titoli mediani, a meno che non siano abrogati.
+[^13]: Giusta la cifra I della LF del 9 ott. 1986, in vigore dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17) i titoli marginali sono trasformati in titoli mediani, a meno che non siano abrogati.
 [^14]: RS 831.10
-[^15]: Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29 42; FF 1967 I 513).
+[^15]: Nuovo testo giusta la cifra I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29 42; FF 1967 I 513).
 [^16]: RS 831.10
 [^17]: Nuovo testo giusta l’all. n. 1 della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2677; FF 1999 4303).
 [^18]: Importo giusta l’art. 6 dell’O del 28 ago. 2024 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG dal 2025, in vigore dal 1° gen. 2025 (RU 2024 463).
@@ -1943,238 +1943,238 @@ Capacità finanziaria secondo l’ordinanza del 9 novembre 2005[^516] che stabil
 [^21]: RS 831.10
 [^22]: RS 830.1
 [^23]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^24]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^25]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^26]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^27]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^24]: Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^25]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^26]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^27]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^28]: RS 830.1
-[^29]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^30]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^29]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^30]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^31]: RS 830.1
 [^32]: RS 961.01
 [^33]: RS 832.10
-[^34]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^34]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^35]: RS 961.01
 [^36]: RS 832.20
 [^37]: RS 831.42
-[^38]: Introdotta dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^39]: Introdotta dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^40]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^41]: Abrogato dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^42]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^38]: Introdotta dalla cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^39]: Introdotta dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^40]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^41]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^42]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^43]: RS 832.10
 [^44]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2022.
-[^45]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^45]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 [^46]: RS 830.1
 [^47]: RS 830.1
 [^48]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^49]: Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513).
+[^49]: Introdotto dalla cifra I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513).
 [^50]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^51]: RS 830.1
 [^52]: Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-[^53]: Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513).
+[^53]: Nuovo testo giusta la cifra I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513).
 [^54]: Nuovo testo giusta l’all. n. 1 della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2677; FF 1999 4303).
 [^55]: Introdotto dall’all. n. 3 della LF del 7 ott. 1994 (10a revisione dell’AVS) (RU 1996 2466; FF 1990 II 1). Nuovo testo giusta l’all. n. 1 della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2677; FF 1999 4303).
 [^56]: Vedi anche le disp. fin. mod. del 23 giu. 2000 alla fine del presente testo.
 [^57]: RS 830.1
 [^58]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^59]: Introdotto dall’all. n. 2 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-[^60]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^61]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^60]: Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^61]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^62]: RS 830.1
 [^63]: RS 832.10
-[^64]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^65]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^64]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^65]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^66]: RS 830.1
 [^67]: RS 832.10
-[^68]: Introdotta dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^69]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^70]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^68]: Introdotta dalla cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^69]: Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^70]: Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^71]: RS 830.1
-[^72]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^73]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^74]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^75]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^72]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^73]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^74]: Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^75]: Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^76]: RS 830.1
-[^77]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^78]: Introdotta dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^79]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^80]: Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513).
+[^77]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^78]: Introdotta dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^79]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^80]: Nuovo testo giusta la cifra I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513).
 [^81]: RS 830.1
-[^82]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^83]: Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI) (RU 2007 5129; FF 2005 3989). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^84]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^85]: Nuovo testo giusta il n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^86]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3837; FF 2001 2851). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^87]: Introdotta dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI) (RU 2007 5129; FF 2005 3989). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^88]: Introdotta dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^89]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^90]: Abrogata dal n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^91]: Nuovo termine giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^92]: Abrogata dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), con effetto dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^93]: Introdotto dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896). Abrogata dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), con effetto dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^94]: Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
-[^95]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^96]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^97]: Abrogato dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^98]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^99]: Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513).
-[^100]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^101]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^82]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^83]: Introdotto dalla cifra I della LF del 6 ott. 2006 (5a revisione dell’AI) (RU 2007 5129; FF 2005 3989). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^84]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^85]: Nuovo testo giusta la cifra II n. 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^86]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3837; FF 2001 2851). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^87]: Introdotta dalla cifra I della LF del 6 ott. 2006 (5a revisione dell’AI) (RU 2007 5129; FF 2005 3989). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^88]: Introdotta dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^89]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^90]: Abrogata dalla cifra II n. 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^91]: Nuovo termine giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^92]: Abrogata dalla cifra I della LF del 6 ott. 2006 (5a revisione dell’AI), con effetto dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^93]: Introdotto dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896). Abrogata dalla cifra I della LF del 6 ott. 2006 (5a revisione dell’AI), con effetto dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^94]: Introdotto dalla cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
+[^95]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^96]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^97]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^98]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^99]: Nuovo testo giusta la cifra I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513).
+[^100]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^101]: Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^102]: RS 831.10
-[^103]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^103]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^104]: RS 830.1
-[^105]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
-[^106]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^105]: Nuovo testo giusta la cifra I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^106]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^107]: RS 830.1
-[^108]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^108]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 [^109]: RS 831.10
 [^110]: Nuovo testo giusta l’all. n. 2 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
-[^111]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^111]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^112]: RS 832.20
-[^113]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^113]: Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^114]: RS 831.10
-[^115]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^116]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^115]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^116]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^117]: RS 830.1
-[^118]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^119]: Introdotto dal n. I della LF del 15 giu. 2012 (6a revisione AI, secondo pacchetto di misure), in vigore dal 1° gen. 2013 (RU 2012 5559; FF 2011 5133).
-[^120]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^118]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^119]: Introdotto dalla cifra I della LF del 15 giu. 2012 (6a revisione AI, secondo pacchetto di misure), in vigore dal 1° gen. 2013 (RU 2012 5559; FF 2011 5133).
+[^120]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^121]: RS 832.10
-[^122]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^122]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^123]: RS 830.1
 [^124]: Introdotto dall’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^125]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^125]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^126]: RS 832.10
-[^127]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^128]: Originario IIbis. Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^127]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^128]: Originario IIbis. Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^129]: RS 830.1
-[^130]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^131]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^132]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^133]: Abrogato dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^134]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^135]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^136]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^130]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^131]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^132]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^133]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^134]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^135]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^136]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^137]: Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851). Vedi anche le disp. trans. della mod. del 19 giu. 2020 alla fine del presente testo.
-[^138]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^138]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^139]: RS 830.1
-[^140]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^141]: Abrogati dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), con effetto dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^142]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI) (RU 2007 5129; FF 2005 3989). Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^140]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^141]: Abrogati dalla cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), con effetto dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^142]: Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI) (RU 2007 5129; FF 2005 3989). Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 [^143]: RS 220
-[^144]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^144]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^145]: RS 823.11
-[^146]: Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^147]: Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^148]: Originario art. 18b. Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^149]: Abrogato dal n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^146]: Introdotto dalla cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^147]: Introdotto dalla cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^148]: Originario art. 18b. Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^149]: Abrogato dalla cifra II n. 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [^150]: Abrogato dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), con effetto dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-[^151]: Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513).
+[^151]: Nuovo testo giusta la cifra I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513).
 [^152]: Nuovo testo giusta l’all. n. 37 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^153]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^154]: Introdotto dal n. II della LF del 30 giu. 1972 (RU 1972 2314; FF 1971 II 729). Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^155]: Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513). Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^156]: Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^157]: Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^153]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^154]: Introdotto dalla cifra II della LF del 30 giu. 1972 (RU 1972 2314; FF 1971 II 729). Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^155]: Introdotto dalla cifra I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513). Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^156]: Introdotto dalla cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^157]: Introdotto dalla cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 [^158]: RS 172.056.1
-[^159]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^159]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^160]: RS 830.1
-[^161]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^161]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^162]: RS 831.10
 [^163]: Nuovo testo giusta l’all. n. 2 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
 [^164]: Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-[^165]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^166]: Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^167]: Abrogato dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^168]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI (RU 2007 5129; FF 2005 3989). Abrogato dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^165]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^166]: Introdotto dalla cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^167]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^168]: Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI (RU 2007 5129; FF 2005 3989). Abrogato dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^169]: RS 831.10
-[^170]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^171]: Introdotto dal n. II della LF del 18 dic. 1998 (RU 1999 1571; FF 1998 2695). Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^172]: Introdotti dal n. II della LF del 18 dic. 1998 (RU 1999 1571; FF 1998 2695). Abrogati dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), con effetto dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+[^170]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^171]: Introdotto dalla cifra II della LF del 18 dic. 1998 (RU 1999 1571; FF 1998 2695). Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^172]: Introdotti dalla cifra II della LF del 18 dic. 1998 (RU 1999 1571; FF 1998 2695). Abrogati dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), con effetto dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 [^173]: Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 [^174]: RS 832.20
-[^175]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^176]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^177]: Abrogato dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), con effetto dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^178]: Nuova espr. giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191). Di detta mod. è tenuto conto in tutto il presente testo.
-[^179]: Introdotto dal n. II cpv. 3 della LF del 3 ott. 1975 (RU 1976 57; FF 1975 I 1185). Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^180]: Introdotto dal n. II della LF del 18 dic. 1998 (RU 1999 1571; FF 1998 2695). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^175]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^176]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^177]: Abrogato dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), con effetto dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^178]: Nuova espr. giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191). Di detta mod. è tenuto conto in tutto il presente testo.
+[^179]: Introdotto dalla cifra II cpv. 3 della LF del 3 ott. 1975 (RU 1976 57; FF 1975 I 1185). Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^180]: Introdotto dalla cifra II della LF del 18 dic. 1998 (RU 1999 1571; FF 1998 2695). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^181]: RS 831.10
-[^182]: Introdotto dal n. II della LF del 18 dic. 1998 (RU 1999 1571; FF 1998 2695). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^183]: Introdotto dal n. II della LF del 18 dic. 1998 (RU 1999 1571; FF 1998 2695). Abrogato dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), con effetto dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+[^182]: Introdotto dalla cifra II della LF del 18 dic. 1998 (RU 1999 1571; FF 1998 2695). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^183]: Introdotto dalla cifra II della LF del 18 dic. 1998 (RU 1999 1571; FF 1998 2695). Abrogato dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), con effetto dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 [^184]: Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 [^185]: Nuovo testo giusta l’all. n. 2 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 [^186]: RS 836.1
 [^187]: Introdotto dall’all. n. 4 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni (RU 1982 1676; FF 1976 III 155). Abrogato dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), con effetto dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-[^188]: Introdotto dal n. I della LF del 9 ott. 1986 (RU 1987 447; FF 1986 I 17). Abrogato dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), con effetto dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-[^189]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^190]: Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513).
+[^188]: Introdotto dalla cifra I della LF del 9 ott. 1986 (RU 1987 447; FF 1986 I 17). Abrogato dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), con effetto dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+[^189]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^190]: Nuovo testo giusta la cifra I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513).
 [^191]: RS 811.11
-[^192]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^193]: Abrogato dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^194]: Abrogato dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^195]: Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513).
-[^196]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^197]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^192]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^193]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^194]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^195]: Introdotto dalla cifra I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 ( RU 1968 29; FF 1967 I 513).
+[^196]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^197]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^198]: RS 832.10
 [^199]: Introdotto dall’all. n. 3 della LF del 18 giu. 2021 (Misure di contenimento dei costi – Pacchetto 1a), in vigore dal 1° gen. 2023 (RU 2021 837; 2022 808; FF 2019 4981).
 [^200]: Introdotto dall’all. n. 3 della LF del 18 giu. 2021 (Misure di contenimento dei costi – Pacchetto 1a), in vigore dal 1° gen. 2023 (RU 2021 837; 2022 808; FF 2019 4981).
-[^201]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^202]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^203]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^201]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^202]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^203]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^204]: Originario art. 27bis. Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 [^205]: Introdotto dall’all. n. 2 della LF del 30 set. 2022 (Misure di contenimento dei costi – Pacchetto 1b), in vigore dal 1° gen. 2024 (RU 2023 630; FF 2019 4981).
 [^206]: Originaria lett. C.
-[^207]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^208]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^207]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^208]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^209]: RS 830.1
-[^210]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^211]: Abrogato dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^212]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^213]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^210]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^211]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^212]: Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^213]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^214]: RS 830.1
-[^215]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^216]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^217]: Nuovo testo del primo e del secondo per. giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^218]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^219]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^215]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^216]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^217]: Nuovo testo del primo e del secondo per. giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^218]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^219]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^220]: RS 830.1
 [^221]: Nuovo testo giusta l’all. n. 2 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
 [^222]: RS 831.10
-[^223]: Abrogato dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^224]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
-[^225]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^226]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^227]: Nuovo testo giusta il n. II della LF del 30 giu. 1972, in vigore dal 1° gen. 1973 (RU 1972 2314; FF 1971 II 729).
+[^223]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^224]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
+[^225]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^226]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^227]: Nuovo testo giusta la cifra II della LF del 30 giu. 1972, in vigore dal 1° gen. 1973 (RU 1972 2314; FF 1971 II 729).
 [^228]: Abrogato dall’all. n. 3 della LF del 7 ott. 1994 (10a revisione dell’AVS), con effetto dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 [^229]: Nuovo testo giusta dell’all. n. 3 della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 [^230]: RS 830.1
 [^231]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^232]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^232]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^233]: RS 831.10
-[^234]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^235]: Abrogato dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), con effetto dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^236]: Nuovo testo giusta l’all. n. 3 della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
+[^234]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^235]: Abrogato dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), con effetto dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^236]: Nuovo testo giusta l’all. n. 3 della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1). La mod. della cifra II n. 1 della LF del 21 mar. 2025 (Attuazione della 13a mensilità della rendita di vecchiaia), in vigore dal 1° gen. 2026, concerne soltanto il testo tedesco (RU 2025 704; FF 2024 2747).
 [^237]: RS 831.10
 [^238]: Introdotto dall’all. n. 3 della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
-[^239]: Introdotto dal n. II della LF del 30 giu. 1972 (RU 1972 2314; FF 1971 II 729). Nuovo testo giusta il n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° gen. 1980 (RU 1978 391, 1979 1365 art. 1; FF 1976 III 1).
-[^240]: Nuovo testo giusta il n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° gen. 1980 (RU 1978 391, 1979 1365 art. 1; FF 1976 III 1).
+[^239]: Introdotto dalla cifra II della LF del 30 giu. 1972 (RU 1972 2314; FF 1971 II 729). Nuovo testo giusta la cifra II n. 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° gen. 1980 (RU 1978 391, 1979 1365 art. 1; FF 1976 III 1).
+[^240]: Nuovo testo giusta la cifra II n. 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° gen. 1980 (RU 1978 391, 1979 1365 art. 1; FF 1976 III 1).
 [^241]: Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 [^242]: Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 [^243]: RS 831.10
 [^244]: Nuovo testo giusta l’all. n. 3 della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
-[^245]: Introdotto dal n. II della LF del 30 giu. 1972, in vigore dal 1° gen. 1973 (RU 1972 2314; FF 1971 II 729).
+[^245]: Introdotto dalla cifra II della LF del 30 giu. 1972, in vigore dal 1° gen. 1973 (RU 1972 2314; FF 1971 II 729).
 [^246]: RS 830.1
-[^247]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^248]: Nuovo testo giusta il n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° gen. 1980 (RU 1978 391, 1979 1365 art. 1; FF 1976 III 1).
-[^249]: Abrogato dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^247]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^248]: Nuovo testo giusta la cifra II n. 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° gen. 1980 (RU 1978 391, 1979 1365 art. 1; FF 1976 III 1).
+[^249]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^250]: RS 831.10
 [^251]: Nuovo testo giusta l’all. n. 3 della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 [^252]: Abrogato dall’all. n. 3 della LF del 7 ott. 1994 (10a revisione dell’AVS), con effetto dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
-[^253]: Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513).
-[^254]: Nuovo testo giusta il n. II della LF del 30 giu. 1972, in vigore dal 1° gen. 1973 (RU 1972 2314; FF 1971 II 729).
-[^255]: Nuovo testo giusta il n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
+[^253]: Introdotto dalla cifra I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513).
+[^254]: Nuovo testo giusta la cifra II della LF del 30 giu. 1972, in vigore dal 1° gen. 1973 (RU 1972 2314; FF 1971 II 729).
+[^255]: Nuovo testo giusta la cifra II n. 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
 [^256]: RS 830.1
 [^257]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^258]: Nuovo testo giusta l’all. n. 3 della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
@@ -2182,20 +2182,20 @@ Capacità finanziaria secondo l’ordinanza del 9 novembre 2005[^516] che stabil
 [^260]: Nuovo testo giusta il n. 1 della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^261]: Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 [^262]: RS 830.1
-[^263]: Nuovo testo del per. giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^263]: Nuovo testo del per. giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^264]: Nuovo testo giusta l’all. n. 2 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
 [^265]: RS 831.10
 [^266]: Introdotto dall’all. n. 2 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
-[^267]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^267]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 [^268]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 [^269]: RS 830.1
-[^270]: Nuovo testo giusta il n. I 4 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4525; FF 2019 3381).
+[^270]: Nuovo testo giusta la cifra I n. 4 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4525; FF 2019 3381).
 [^271]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 [^272]: RS 830.1
-[^273]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^274]: Nuovo testo del per. giusta il n. I della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 5987; FF 2016 6459 7323).
-[^275]: Introdotta dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
-[^276]: Nuovo testo giusta il n. I della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 5987; FF 2016 6459 7323).
+[^273]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^274]: Nuovo testo del per. giusta la cifra I della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 5987; FF 2016 6459 7323).
+[^275]: Introdotta dalla cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
+[^276]: Nuovo testo giusta la cifra I della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 5987; FF 2016 6459 7323).
 [^277]: RS 832.10
 [^278]: RS 830.1
 [^279]: RS 220
@@ -2203,190 +2203,190 @@ Capacità finanziaria secondo l’ordinanza del 9 novembre 2005[^516] che stabil
 [^281]: Nuovo testo giusta l’all. n. 2 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
 [^282]: RS 831.10
 [^283]: Originaria lett. E.
-[^284]: Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513).
-[^285]: Nuovo testo giusta il n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
+[^284]: Nuovo testo giusta la cifra I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29; FF 1967 I 513).
+[^285]: Nuovo testo giusta la cifra II n. 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
 [^286]: Nuovo testo giusta l’all. n. 3 della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
-[^287]: Introdotto dal n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
-[^288]: Introdotto dal n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
+[^287]: Introdotto dalla cifra II n. 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
+[^288]: Introdotto dalla cifra II n. 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
 [^289]: Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 [^290]: Abrogato dall’all. n. 4 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, con effetto dal 1° gen. 1984 (RU 1982 1676, 1982 1724; FF 1976 III 155).
-[^291]: Introdotto dal n. I della LF del 5 ott. 1967 (RU 1968 29; FF 1967 I 513). Abrogato dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^291]: Introdotto dalla cifra I della LF del 5 ott. 1967 (RU 1968 29; FF 1967 I 513). Abrogato dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^292]: Originaria lett. F.
 [^293]: Abrogato dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^294]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^295]: RS 830.1
-[^296]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^297]: Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^298]: Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^296]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^297]: Introdotto dalla cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^298]: Introdotto dalla cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 [^299]: Nuovo testo giusta l’all. n. 2 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
-[^300]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^300]: Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^301]: RS 830.1
-[^302]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^302]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 [^303]: RS 830.1
-[^304]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^304]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^305]: RS 830.1
 [^306]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^307]: RS 831.10
 [^308]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^309]: Abrogato dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), con effetto dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-[^310]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^310]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^311]: RS 830.1
-[^312]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^313]: Introdotta dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure) (RU 2011 5659; FF 2010 1603). Abrogata dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^314]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^315]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^316]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^312]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^313]: Introdotta dalla cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure) (RU 2011 5659; FF 2010 1603). Abrogata dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^314]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^315]: Nuovo testo giusta la cifra I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^316]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^317]: RS 831.10
 [^318]: Introdotto dall’all. n. 3 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
-[^319]: Nuova espr. giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191). Di detta mod. è tenuto conto in tutto il presente testo.
-[^320]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020 (RU 2021 338; FF 2019 3659). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^321]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020 (RU 2021 338; FF 2019 3659). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^322]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^319]: Nuova espr. giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191). Di detta mod. è tenuto conto in tutto il presente testo.
+[^320]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020 (RU 2021 338; FF 2019 3659). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^321]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020 (RU 2021 338; FF 2019 3659). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^322]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^323]: RS 830.1
-[^324]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^324]: Nuovo testo giusta la cifra I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
 [^325]: RS 830.1
 [^326]: Introdotto dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^327]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^328]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^329]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^330]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^331]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129 548; FF 2005 3989).
-[^332]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2003; FF 2005 2751).
+[^327]: Nuovo testo giusta la cifra I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^328]: Nuovo testo giusta la cifra I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^329]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^330]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^331]: Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129 548; FF 2005 3989).
+[^332]: Introdotto dalla cifra I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2003; FF 2005 2751).
 [^333]: Nuovo testo giusta l’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
 [^334]: RS 830.1
 [^335]: Introdotto dall’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
 [^336]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^337]: RS 830.1
-[^338]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^339]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^340]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^341]: Abrogato dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^342]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI) (RU 2007 5129; FF 2005 3989). Abrogato dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^338]: Nuovo testo giusta la cifra I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^339]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^340]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^341]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^342]: Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI) (RU 2007 5129; FF 2005 3989). Abrogato dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^343]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3837; FF 2001 2851). Nuovo testo giusta l’all. n. 4 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^344]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^345]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^344]: Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^345]: Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^346]: Introdotto dall’all. n. 4 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
 [^347]: Introdotto dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^348]: RS 830.1
-[^349]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^349]: Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^350]: RS 831.10
-[^351]: Precedeva l’art. 55. Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^352]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^353]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^354]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^351]: Precedeva l’art. 55. Nuovo testo giusta la cifra I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^352]: Nuovo testo giusta la cifra I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^353]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^354]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^355]: RS 831.10
 [^356]: RS 830.1
 [^357]: Introdotto dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^358]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^359]: Tit. abrogato dal n. I della LF del 22 mar. 1991 (3a revisione dell’AI), con effetto dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^360]: Abrogati dal n. I della LF del 22 mar. 1991 (3a revisione dell’AI), con effetto dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^358]: Nuovo testo giusta la cifra I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^359]: Tit. abrogato dalla cifra I della LF del 22 mar. 1991 (3a revisione dell’AI), con effetto dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^360]: Abrogati dalla cifra I della LF del 22 mar. 1991 (3a revisione dell’AI), con effetto dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
 [^361]: Originaria lett. D.
-[^362]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^362]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^363]: RS 831.10
 [^364]: Nuovo testo del secondo per. giusta l’all. n. 3 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
-[^365]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^365]: Introdotto dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^366]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2022.
 [^367]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2022.
-[^368]: Nuovo testo giusta il n. I della LF del 9 ott. 1986, in vigore dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
+[^368]: Nuovo testo giusta la cifra I della LF del 9 ott. 1986, in vigore dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
 [^369]: RS 831.10
-[^370]: Originaria lett. E. Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^370]: Originaria lett. E. Nuovo testo giusta la cifra I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
 [^371]: Nuovo testo giusta l’all. n. 3 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
 [^372]: RS 831.10
 [^373]: RS 830.1
-[^374]: Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2685; FF 2000 205). Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^374]: Introdotto dalla cifra I della LF del 23 giu. 2000 (RU 2000 2685; FF 2000 205). Nuovo testo giusta la cifra I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
 [^375]: RS 830.1
-[^376]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^376]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^377]: RS 661
-[^378]: Introdotta dall’all. n. 9 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Nuovo testo giusta l’all. n. II 15 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^378]: Introdotta dall’all. n. 9 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Nuovo testo giusta l’all. cifra II n. 15 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
 [^379]: RS 121
-[^380]: Introdotta dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^380]: Introdotta dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^381]: Introdotta dall’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
 [^382]: RS 831.10
 [^383]: RS 831.10
 [^384]: RS 832.20
-[^385]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^386]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2685; FF 2000 205).
+[^385]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^386]: Introdotto dalla cifra I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2685; FF 2000 205).
 [^387]: Nuovo testo giusta l’all. n. 3 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
 [^388]: RS 831.10
 [^389]: Introdotto dall’all. n. 3 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
 [^390]: Introdotto dall’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
 [^391]: Introdotto dall’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^392]: Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659, 2012 3129; FF 2010 1603).
+[^392]: Introdotto dalla cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659, 2012 3129; FF 2010 1603).
 [^393]: RS 741.01
 [^394]: RS 747.201
-[^395]: Nuovo testo giusta il n. II 2 della LF del 17 mar. 2017, in vigore dal 1° gen. 2020 (RU 2019 1749; FF 2016 5811).
-[^396]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^397]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^395]: Nuovo testo giusta la cifra II n. 2 della LF del 17 mar. 2017, in vigore dal 1° gen. 2020 (RU 2019 1749; FF 2016 5811).
+[^396]: Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^397]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^398]: Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-[^399]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3837; FF 2001 2851). Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^400]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^401]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^399]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3837; FF 2001 2851). Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^400]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^401]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^402]: RS 961.01
 [^403]: RS 831.42
 [^404]: Introdotta dall’all. n. 4 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^405]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^406]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^407]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^405]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^406]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^407]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^408]: RS 830.1
-[^409]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^409]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^410]: RS 831.10
-[^411]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^411]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^412]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-[^413]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3837; FF 2001 2851). Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° lug. 2007 (RU 2007 5129; FF 2005 3989).
+[^413]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3837; FF 2001 2851). Nuovo testo giusta la cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° lug. 2007 (RU 2007 5129; FF 2005 3989).
 [^414]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-[^415]: Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^416]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^415]: Introdotto dalla cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^416]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^417]: RS 830.1
 [^418]: RS 220
-[^419]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^420]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^421]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^422]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^419]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^420]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^421]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^422]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^423]: RS 837.0
-[^424]: Introdotto dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^424]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^425]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^426]: RS 830.1
-[^427]: Nuovo testo giusta il n. IV 2 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007 (RU 2006 2003; FF 2005 2751).
-[^428]: Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2003; FF 2005 2751).
+[^427]: Nuovo testo giusta la cifra IV n. 2 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007 (RU 2006 2003; FF 2005 2751).
+[^428]: Nuovo testo giusta la cifra I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2003; FF 2005 2751).
 [^429]: Nuovo testo giusta l’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^430]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2003; FF 2005 2751).
+[^430]: Introdotto dalla cifra I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2003; FF 2005 2751).
 [^431]: RS 831.10
-[^432]: Nuovo testo giusta il n. IV 2 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007 (RU 2006 2003; FF 2005 2751).
+[^432]: Nuovo testo giusta la cifra IV n. 2 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007 (RU 2006 2003; FF 2005 2751).
 [^433]: RS 173.110
-[^434]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3837; FF 2001 2851). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^434]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3837; FF 2001 2851). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^435]: RS 831.10
-[^436]: Abrogato dal n. I della LF del 22 mar. 1991 (3a revisione dell’AI), con effetto dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^437]: Abrogato dal n. I della LF del 9 ott. 1986, con effetto dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
-[^438]: Abrogato dal n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^439]: Nuovo testo giusta il n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^440]: Nuovo testo giusta il n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^441]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^436]: Abrogato dalla cifra I della LF del 22 mar. 1991 (3a revisione dell’AI), con effetto dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^437]: Abrogato dalla cifra I della LF del 9 ott. 1986, con effetto dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
+[^438]: Abrogato dalla cifra II n. 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^439]: Nuovo testo giusta la cifra II n. 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^440]: Nuovo testo giusta la cifra II n. 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^441]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^442]: RS 831.10
-[^443]: Introdotto dal n. I della LF del 9 ott. 1986 (RU 1987 447; FF 1985 I 17). Nuovo testo giusta l’all. n. 2 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
-[^444]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^443]: Introdotto dalla cifra I della LF del 9 ott. 1986 (RU 1987 447; FF 1985 I 17). Nuovo testo giusta l’all. n. 2 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
+[^444]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^445]: Introdotto dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896). Abrogato dall’all. n. 108 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^446]: Abrogato dall’all. n. 1 della LF del 23 giu. 2000, con effetto dal 1° gen. 2001 (RU 2000 2677; FF 1999 4303).
 [^447]: Introdotto dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
 [^448]: Nuovo testo giusta dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
-[^449]: Nuovo testo giusta il n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^449]: Nuovo testo giusta la cifra II n. 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [^450]: Introdotta dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-[^451]: Introdotta dal n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1). Nuovo testo giusta l’all. n. II 15 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255).
-[^452]: Introdotta dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985 2002; FF 1981 III 677).
-[^453]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^454]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2014 (RU 2011 5659; FF 2010 1603). Il cpv. 4 è entrato in vigore il 1° gen. 2012.
-[^455]: Nuovo testo giusta il n. I 12 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+[^451]: Introdotta dalla cifra II n. 1 della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1). Nuovo testo giusta l’all. cifra II n. 15 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255).
+[^452]: Introdotta dalla cifra I n. 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985 2002; FF 1981 III 677).
+[^453]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^454]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2014 (RU 2011 5659; FF 2010 1603). Il cpv. 4 è entrato in vigore il 1° gen. 2012.
+[^455]: Nuovo testo giusta la cifra I n. 12 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
 [^456]: RS 831.10
-[^457]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985 2002; FF 1981 III 677). Abrogato dal n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^457]: Introdotto dalla cifra I n. 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985 2002; FF 1981 III 677). Abrogato dalla cifra II n. 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [^458]: Introdotto dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
-[^459]: Nuovo testo giusta l’all. n. II 5 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255). Vedi anche le disp. trans. della mod. trans del 6 ott. 2006 alla fine del presente testo.
+[^459]: Nuovo testo giusta l’all. cifra II n. 5 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255). Vedi anche le disp. trans. della mod. trans del 6 ott. 2006 alla fine del presente testo.
 [^460]: RS 830.1
-[^461]: Introdotto dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità (RU 2010 3835; FF 2005 3989). Nuovo testo giusta l’all. n. II 5 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255).
+[^461]: Introdotto dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità (RU 2010 3835; FF 2005 3989). Nuovo testo giusta l’all. cifra II n. 5 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255).
 [^462]: RS 830.2
 [^463]: Introdotto dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
-[^464]: Nuovo testo giusta il n. I della LF del 9 ott. 1986, in vigore dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
+[^464]: Nuovo testo giusta la cifra I della LF del 9 ott. 1986, in vigore dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
 [^465]: Abrogata dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità, con effetto dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
 [^466]: RS 831.10
-[^467]: Introdotta dal n. I 5 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092).
+[^467]: Introdotta dalla cifra I n. 5 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092).
 [^468]: Nuovo testo giusta l’all. n. 2 del DF del 17 giu. 2016 (estensione alla Croazia dell’Accordo sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
 [^469]: RS 0.142.112.681
 [^470]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
@@ -2396,21 +2396,21 @@ Capacità finanziaria secondo l’ordinanza del 9 novembre 2005[^516] che stabil
 [^474]: RS 0.632.31
 [^475]: Originaria parte quarta.
 [^476]: Abrogato dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^477]: Abrogato dal n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^477]: Abrogato dalla cifra II n. 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 [^478]: Abrogato dall’all. n. 14 della LF del 16 dic. 1994, con effetto dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
-[^479]: Abrogato dal n. I della LF del 9 ott. 1986, con effetto dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
-[^480]: Abrogato dal n. II 410 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^481]: Abrogati dal n. I della LF del 9 ott. 1986, con effetto dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
+[^479]: Abrogato dalla cifra I della LF del 9 ott. 1986, con effetto dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
+[^480]: Abrogato dalla cifra II n. 410 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^481]: Abrogati dalla cifra I della LF del 9 ott. 1986, con effetto dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
 [^482]: Per. introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 [^483]: DCF del 28 set. 1959
 [^484]: RU 1978 391 III 2; FF 1976 III 1
-[^485]: Abrogata dal n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^486]: Abrogata dal n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^485]: Abrogata dalla cifra II n. 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^486]: Abrogata dalla cifra II n. 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 [^487]: RS 830.1
 [^488]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^489]: Abrogata dal n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^489]: Abrogata dalla cifra II n. 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 [^490]: RU 1987 447 III; FF 1985 I 17
-[^491]: Abrogato dal n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^491]: Abrogato dalla cifra II n. 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 [^492]: RU 1991 2377 III; FF 1988 II 1149
 [^493]: RU 1996 II 1 2466; FF 1990 II 1
 [^494]: RS 831.10
@@ -2419,16 +2419,16 @@ Capacità finanziaria secondo l’ordinanza del 9 novembre 2005[^516] che stabil
 [^497]: In vigore dal 1° apr. 2000.
 [^498]: RU 2002 685; FF 2001 4435
 [^499]: RS 0.632.31
-[^500]: RU 2003 3837 n. II; FF 2001 2851
+[^500]: RU 2003 3837 cifra II; FF 2001 2851
 [^501]: RS 830.1
-[^502]: Abrogata dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), con effetto dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^503]: RU 2006 2003 n. II; FF 2005 2751
+[^502]: Abrogata dalla cifra I della LF del 6 ott. 2006 (¶5a revisione dell’AI), con effetto dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^503]: RU 2006 2003 cifra II; FF 2005 2751
 [^504]: RU 2007 5129; FF 2005 3989
 [^505]: RU 2007 5779; FF 2005 5349
-[^506]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^507]: Abrogato dal n. I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^508]: Nuovo testo giusta il n. I 5 della LF del 22 giu. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5953; FF 2007 607).
-[^509]: Introdotto dal n. I 5 della LF del 22 giu. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5953; FF 2007 607).
+[^506]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^507]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^508]: Nuovo testo giusta la cifra I n. 5 della LF del 22 giu. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5953; FF 2007 607).
+[^509]: Introdotto dalla cifra I n. 5 della LF del 22 giu. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5953; FF 2007 607).
 [^510]: RU 2011 5659; FF 2010 1603
 [^511]: RS 830.1
 [^512]: RS 832.20
