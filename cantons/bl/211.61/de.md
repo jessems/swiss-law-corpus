@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.61"
 title: "Grundbuchverordnung Basel-Landschaft"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/252432/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/259771/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2879"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 1
 
 Grundbuchverordnung Basel-Landschaft (GBV BL)
-Vom 6. November 2018 (Stand 1. Mai 2022)
+Vom 6. November 2018 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und § 154 Abs. 4 des Gesetzes vom 16. November 20062) über
@@ -462,6 +462,16 @@ Inhalt geändert
 
 GS 2022.046
 
+27.01.2026
+
+01.01.2026
+
+Anhang I
+
+Inhalt geändert
+
+2026.009
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2019.004
@@ -651,15 +661,28 @@ Inhalt geändert
 
 GS 2022.046
 
+Anhang I
+
+27.01.2026
+
+01.01.2026
+
+Inhalt geändert
+
+2026.009
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2019.004
 
+SGS 211.61 - Anhang 1
+Stand: 01.01.2026
+
 Anhang I:
 
 Den Ämtern und Dienststellen der kantonalen Verwaltung und kantonalen Gerichten sowie den Dienstzweigen der
-Gemeinden und Gemeindeverbänden wird jeweils zur Erfüllung ihrer gesetzlichen Aufgaben eine der nachstehenden
-Rollen und Suchfunktionen sowie optional Zusatzrollen zugeteilt:
+Gemeinden und Gemeindeverbänden wird jeweils zur Erfüllung ihrer gesetzlichen Aufgaben eine der
+nachstehenden Rollen und Suchfunktionen sowie optional Zusatzrollen zugeteilt:
 Rollen
 R1 R2 R3
 Anzeigen von Daten aus dem Grundbuch
@@ -681,6 +704,7 @@ x
 x
 x
 x
+
 x
 
 x
@@ -715,11 +739,11 @@ Steuer- und Versicherungswert zum Grundstück (wo verfügbar)
 Suche
 S1 S2 S3
 Suchfunktionen
+x
+
 Grundstückbezogene Suche
 Personenbezogene Suche (via Name, Firma oder UID)
 Suche ehemaliger Eigentümer
-
-x
 
 x
 x
@@ -730,16 +754,20 @@ x
 
 Zusatzrollen
 
+Z1 Z2
+
 Anzeige von Daten aus dem Grundbuch
 Ehemalige Eigentümer
 Belege (wo verfügbar)
 
-Z1 Z2
 x
+
+1/2
 
 x
 
-Den Ämtern und Dienststellen der kantonalen Verwaltung und kantonalen Gerichten sowie den Dienstzweigen der
+SGS 211.61 - Anhang 1
+Den Ämtern und Dienststellen der kantonalen Verwaltung und kantonalen Gerichten sowie den Dienstzweigen der Stand: 01.01.2026
 Gemeinden und Gemeindeverbänden werden die nachstehenden Zugriffsrechte gewährt:
 Rollen
 
@@ -760,11 +788,6 @@ Standortförderung
 Schlichtungsstelle für Mietangelegenheiten
 
 x
-x
-x
-x
-x
-x
 
 Sicherheitsdirektion
 Generalsekretariat
@@ -776,6 +799,20 @@ Amt für Militär und Bevölkerungsschutz
 Staatsanwaltschaft
 
 x
+
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+
 x
 x
 
@@ -784,6 +821,8 @@ x
 Bildungs-, Kultur- und Sportdirektion
 Generalsekretariat
 Amt für Kultur
+
+x
 
 x
 x
@@ -813,10 +852,8 @@ Baurekurskommission
 Hochbauamt
 Hochbauamt, Fachbereich Immobilienverkehr
 Tiefbauamt
-Lufthygieneamt beider Basel
 Amt für Umweltschutz und Energie
 
-x
 x
 x
 x
@@ -852,6 +889,10 @@ Sonderfälle
 Stiftung Kirchengut BL
 
 x
+x
+x
+x
+x
 
 x
 x
@@ -859,17 +900,10 @@ x
 
 x
 
+2/2
+
 x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
+
 x
 
 x
@@ -890,6 +924,7 @@ x
 x
 x
 x
+
 x
 x
 x
@@ -905,6 +940,7 @@ x
 x
 x
 x
+
 x
 x
 x
