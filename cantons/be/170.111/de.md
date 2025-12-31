@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.111"
 title: "Gemeindeverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/253440/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/262812/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22113"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 170.111
 
 Gemeindeverordnung (GV)
-vom 16.12.1998 (Stand 01.01.2024)
+vom 16.12.1998 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 161 des Gemeindegesetzes vom 16. März 1998 (GG)1),
@@ -415,14 +415,14 @@ Besondere Vorschriften bleiben vorbehalten.
 
 Art. 40 2 Verfahren
 1
-Genehmigungspflichtige Reglemente sind der Regierungsstatthalterin oder
-dem Regierungsstatthalter in drei originalunterzeichneten Exemplaren einzureichen.
+Genehmigungspflichtige Reglemente sind der zuständigen Genehmigungsbehörde in drei originalunterzeichneten Exemplaren einzureichen. *
 2
 
 Der Eingabe ist eine Bestätigung beizulegen, wonach die Auflage ordnungsgemäss durchgeführt worden ist.
 3
 
-Die Regierungsstatthalterin oder der Regierungsstatthalter überweist das Reglement mit allfälligen Bemerkungen an die Genehmigungsbehörde.
+…*
+
 Art. 41 3 Genehmigungsverfügung
 1
 Weist das Reglement erhebliche Mängel auf oder stehen verschiedene Möglichkeiten zur Behebung eines Mangels offen, wird die Genehmigung ganz
@@ -435,15 +435,16 @@ die sich zwangsläufig ergeben, in der Genehmigungsverfügung vornehmen.
 
 Die Genehmigungsverfügung heilt rechtliche Mängel nicht.
 
-170.111
-
-10
-
 Art. 42 Entzug der Genehmigung
 1
 Die Genehmigungsbehörde kann Reglementsbestimmungen, die nicht hätten
 genehmigt werden dürfen oder die nachträglich zu gesetzlichen Vorschriften in
 Widerspruch geraten, die Genehmigung entziehen.
+
+170.111
+
+10
+
 Art. 43 Beschwerden gegen Erlasse
 1
 Wird gegen einen Erlass Beschwerde geführt, gibt die Regierungsstatthalterin
@@ -480,6 +481,14 @@ den Verzicht eines Gemeindeorgans auf die Weiterverfolgung von öffentlich aufge
 Art. 46 Änderung und Aufhebung von Vorschriften
 1
 Gemeindevorschriften werden im gleichen Verfahren geändert oder aufgehoben wie sie erlassen werden.
+Art. 47 Zugang zu Erlassen
+1
+Die Gemeinde stellt ihre nachgeführten Erlasse in digitaler Form im Internet
+zur Verfügung. *
+2
+
+Die Erlasse können bei der Gemeinde auf Nachfrage in Papierform bezogen
+werden; sie kann dafür kostendeckende Gebühren erheben. *
 
 4)
 
@@ -489,16 +498,12 @@ BSG 155.21
 
 170.111
 
-Art. 47 Zugang zu Erlassen
+Art. 48 Gültigkeit nicht genehmigungspflichtiger Erlasse *
 1
-Die nachgeführten Erlasse können bei der Gemeinde bezogen werden; sie
-kann dafür kostendeckende Gebühren erheben.
-Art. 48 Information des Kantons
-1
-Die Gemeinden überweisen der Regierungsstatthalterin oder dem Regierungsstatthalter je eine Kopie aller Erlasse für sich und zuhanden der zuständigen kantonalen Fachstelle.
+…*
 2
 
-Ist unklar, welche Fassung eines nicht der Genehmigung unterliegenden Erlasses gültig ist, hat die Gemeinde die gültige Fassung vorzulegen und nachzuweisen.
+Ist unklar, welche Fassung eines nicht genehmigungspflichtigen Erlasses gültig ist, hat die Gemeinde die gültige Fassung vorzulegen und nachzuweisen. *
 Art. 49 Aufbewahrung genehmigungspflichtiger Erlasse
 1
 Von jedem genehmigten Reglement ist je ein Exemplar bei der Genehmigungsbehörde, dem Regierungsstatthalteramt und der Gemeinde aufzubewahren.
@@ -522,15 +527,6 @@ Art. 51 Verfahren
 1 Anwendbares Recht
 1
 Das Verfahren richtet sich sinngemäss nach den einschlägigen Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO)5). *
-
-5)
-
-SR 312.0; BBl 2007 6977
-
-170.111
-
-12
-
 Art. 52 2 Einspruch
 1
 Die angeschuldigte Person kann gegen die Bussenverfügung innert zehn Tagen seit der Zustellung bei der Gemeinde schriftlich Einspruch erheben. *
@@ -540,7 +536,14 @@ Wird Einspruch erhoben, so fällt die Bussenverfügung dahin. *
 2
 
 Die Gemeinde übermittelt diesfalls die Akten der zuständigen Staatsanwaltschaft als Anzeige zur weiteren Folgegebung. *
+5)
+
+SR 312.0; BBl 2007 6977
+
+170.111
 3
+
+12
 
 …*
 
@@ -573,13 +576,7 @@ die Rechnungsprüfung.
 2
 Die zuständigen Organe führen den Finanzhaushalt nach folgenden Grundsätzen: *
 a
-Gesetzmässigkeit,
-b * Wirtschaftlichkeit,
-6)
-
-SR 311.0, AS 2006 3459
-
-13
+b*
 c
 d*
 e*
@@ -587,13 +584,22 @@ f*
 g*
 h*
 
-170.111
+6)
+
+Gesetzmässigkeit,
+Wirtschaftlichkeit,
 Sparsamkeit,
 Erhaltung oder Wiederherstellung des Haushaltsgleichgewichts,
 Verursacherfinanzierung,
 Vorteilsabgeltung,
 Dringlichkeit und
 Wirkungsorientierung.
+
+SR 311.0, AS 2006 3459
+
+13
+
+170.111
 
 Art. 58 Finanzielle Transparenz bei Beschlüssen
 1
@@ -631,11 +637,6 @@ Sie trägt den Unterschieden der verschiedenen Gemeindearten Rechnung. *
 Art. 60 Begriff
 1
 Das Rechnungswesen umfasst den Finanzplan, das Budget und die Jahresrechnung. *
-
-170.111
-
-14
-
 2
 
 Es gelten die Grundsätze des öffentlichen Rechnungswesens, insbesondere
@@ -644,6 +645,11 @@ das amtliche Rechnungsschema nach Harmonisiertem Rechnungslegungsmodell 2 (HRM2)
 
 Ergänzend finden die allgemein anerkannten kaufmännischen Grundsätze
 Anwendung.
+
+170.111
+
+14
+
 4
 
 Gemeinden, die ihre Instrumente des Rechnungswesens nach der institutionellen Gliederung darstellen, haben diese zusätzlich nach der funktionalen
@@ -685,14 +691,15 @@ des Finanzplans. *
 
 Der Finanzplan ist öffentlich.
 
-15
-
-170.111
-
 Art. 64a *
 Kleinstkörperschaften
 1
 Für den Finanzplan von Kleinstkörperschaften gelten erleichterte Anforderungen.
+
+15
+
+170.111
+
 2
 
 Als Kleinstkörperschaften im Sinne von Absatz 1 gelten Unterabteilungen,
@@ -736,22 +743,22 @@ ausdrücklich als solcher zu bezeichnen ist. *
 2
 
 a
-b
 
 Ein Finanzplan mit Sanierungsmassnahmen ist genügend, wenn er
+
 aufzeigt, wie und mit welchen Massnahmen der Bilanzfehlbetrag innert
 acht Jahren seit der erstmaligen Bilanzierung abgeschrieben wird und
+b
 auf realistischen Annahmen und Prognosen beruht.
+3
+Der Finanzplan mit Sanierungsmassnahmen ist zusammen mit dem Budget
+dem Gemeindeparlament oder den Stimmberechtigten zur Kenntnisnahme zu
+unterbreiten. *
 
 170.111
 
 16
 
-3
-
-Der Finanzplan mit Sanierungsmassnahmen ist zusammen mit dem Budget
-dem Gemeindeparlament oder den Stimmberechtigten zur Kenntnisnahme zu
-unterbreiten. *
 4
 
 Der Finanzplan mit Sanierungsmassnahmen ist dem Amt für Gemeinden und
@@ -792,19 +799,25 @@ Art. 70 Unumgängliche Verpflichtungen
 1
 Ohne rechtskräftiges Budget dürfen nur unumgängliche Verpflichtungen eingegangen werden, insbesondere für gebundene Ausgaben. *
 
-17
-
-170.111
-
 8.2.4 Jahresrechnung *
 8.2.4.1 Allgemein *
 Art. 71 *
 1
 Die Jahresrechnung besteht aus *
-a * der Bilanz,
-b * der Erfolgsrechnung,
-c * der Investitionsrechnung,
-d * der Geldflussrechnung und
+a*
+b*
+c*
+d*
+
+der Bilanz,
+der Erfolgsrechnung,
+der Investitionsrechnung,
+der Geldflussrechnung und
+
+17
+
+170.111
+
 e * dem Anhang.
 2
 Die Direktion für Inneres und Justiz legt die einzelnen Positionen der Jahresrechnung und deren Reihenfolge fest. *
@@ -831,15 +844,10 @@ Aufteilung von Liegenschaften
 Eine Liegenschaft kann in Finanzvermögen und in Verwaltungsvermögen aufgeteilt werden, falls
 a
 b
+c
 
 die Liegenschaft in Stockwerkeigentum aufteilbar ist,
 für einen Liegenschaftsteil keine unmittelbare Verbindung mit einer öffentlichen Aufgabenerfüllung besteht und
-
-170.111
-c
-
-18
-
 die Aufteilung aufgrund der Baukostenabrechnung oder nach umbautem
 Raum erfolgt und nachweisbar ist.
 
@@ -849,6 +857,11 @@ Die Passiven werden gebildet aus dem Fremdkapital und dem Eigenkapital. *
 
 8.2.4.3 Erfolgsrechnung *
 Art. 77 * …
+
+170.111
+
+18
+
 Art. 78 Erfolgsrechnung *
 1
 Die Erfolgsrechnung enthält die Ausgaben für den Wertverzehr (Aufwand)
@@ -875,8 +888,8 @@ c
 Entnahmen aus der Neubewertungsreserve,
 d
 Einlagen in und Entnahmen aus der Schwankungsreserve,
-e * zusätzliche Abschreibungen,
-f * Einlagen in und Entnahmen aus Spezialfinanzierungen Übertragung Verwaltungsvermögen nach Artikel 85a und
+e* …
+f * Einlagen in und Entnahmen aus Spezialfinanzierungen Übertragung Verwaltungsvermögen gemäss Artikel 85a und
 g * die Abtragung des Bilanzfehlbetrags.
 
 8.2.4.4 Investitionsrechnung *
@@ -892,10 +905,6 @@ Das Ergebnis der Investitionsrechnung verändert das Verwaltungsvermögen.
 3
 
 …*
-
-19
-
-170.111
 
 Art. 79a *
 Aktivierungsgrenze
@@ -914,6 +923,14 @@ bis 1000
 über 1000 bis 5000
 
 50'000 Franken
+
+19
+
+170.111
+
+Einwohnerinnen und Einwohner:
+
+Aktivierungsgrenze:
 
 über 5000 bis 10'000
 
@@ -963,10 +980,6 @@ Massgebend für die Aktivierungsgrenzen gemäss Absatz 2 ist der Durchschnitt de
 
 Die Gemeinden verfolgen eine konstante Praxis.
 
-170.111
-
-20
-
 8.2.4.5 Geldflussrechnung *
 Art. 79b *
 1
@@ -977,6 +990,11 @@ der Geldmittel.
 Sie stellt den Geldfluss aus betrieblicher Tätigkeit (Erfolgsrechnung), den
 Geldfluss aus Investitionstätigkeit (Investitionsrechnung) und den Geldfluss aus
 Finanzierungstätigkeit gestuft dar.
+
+170.111
+
+20
+
 3
 
 Die Direktion für Inneres und Justiz kann für Kleinstkörperschaften sowie Gesamtkirchgemeinden und Kirchgemeinden, welche die in Artikel 64a Absatz 2
@@ -1016,11 +1034,6 @@ Beteiligungsspiegel
 1
 Der Beteiligungsspiegel gibt Auskunft über die kapitalmässige Beteiligung als
 auch über die Organisationen, an denen die Gemeinde beteiligt ist.
-
-21
-
-170.111
-
 Art. 80d *
 Gewährleistungsspiegel
 1
@@ -1030,6 +1043,11 @@ Art. 80e *
 Anlagespiegel
 1
 Der Anlagespiegel ist ein Zusammenzug aus der Anlagebuchhaltung.
+
+21
+
+170.111
+
 Art. 80f *
 Direktionsverordnung
 1
@@ -1062,22 +1080,22 @@ Bilanzierungsstichtag in der Bilanz geführt. *
 
 Die Neubewertung gemäss Anhang 1 erfolgt *
 
-a * bei Liegenschaften mit Ausnahme von Baurechten mindestens alle fünf
-Jahre sowie bei Änderung des amtlichen Werts,
+a * bei Liegenschaften und Baurechten mindestens alle fünf Jahre sowie bei
+Änderung des amtlichen Werts,
 b * jährlich bei allen andern Vermögenswerten.
 4
 Die Bilanzwerte sind bei eingetretenen dauerhaften Wertverminderungen
 oder Verlusten sofort zu berichtigen. *
-
-170.111
-
-22
-
 Art. 81a *
 Schwankungsreserve
 1
 Die Schwankungsreserve bezweckt, Wertverminderungen aus der periodischen Neubewertung von Finanzvermögen oder dauerhaft eingetretene Wertverminderungen und Verluste des Finanzvermögens aufzufangen, damit diese
 nicht zu übermässigen Schwankungen in der Erfolgsrechnung führen.
+
+170.111
+
+22
+
 2
 
 Entnahmen aus der Schwankungsreserve sind nur im Umfang eines Verlusts
@@ -1111,65 +1129,33 @@ sofort. *
 
 Darlehen und Beteiligungen können im Umfang früher getätigter und nachgewiesener Abschreibungen bis höchstens zum Anschaffungswert aufgewertet
 werden, wenn der Verkehrswert mindestens gleich hoch wie der neue Buchwert ist. *
-Art. 84 Zusätzliche Abschreibungen
-1 Grundsätze *
-1
-Einwohnergemeinden, gemischte Gemeinden, Gesamtkirchgemeinden und
-Kirchgemeinden nehmen zusätzliche Abschreibungen vor, wenn im entsprechenden Rechnungsjahr *
-a * in der Erfolgsrechnung ein Ertragsüberschuss ausgewiesen wird und
-b * die ordentlichen Abschreibungen kleiner als die Nettoinvestitionen sind.
+6
 
-23
+Occasionen werden über die Restnutzungsdauer ab Kaufdatum abgeschrieben. Grundlage ist die Nutzungsdauer ab erster Inbetriebnahme. *
+7
 
-170.111
+Sofern die Gemeinde bei einem Provisorium im Kreditbeschluss eine kürzere
+Nutzungsdauer festlegt, als die Anlagekategorie vorsieht, wird das Provisorium
+über diese Dauer abgeschrieben. *
+Art. 84–85 *
 
-1a
+…*
 
-Weist die Gemeinde einen Bilanzfehlbetrag auf, ist zuerst dieser abzutragen,
-bevor zusätzliche Abschreibungen vorgenommen werden. *
-2
-
-Bei gebührenfinanzierten Spezialfinanzierungen sind keine zusätzlichen
-Abschreibungen zulässig. *
-3
-
-Zusätzliche Abschreibungen sind zu budgetieren. *
-
-4
-
-Beim Jahresabschluss errechnete höhere zusätzliche Abschreibungen sind
-zwingend vorzunehmen. *
-Art. 85 2 Berechnung und Verbuchung *
-1
-Die zusätzlichen Abschreibungen entsprechen der Differenz Nettoinvestitionen zu ordentlichen Abschreibungen, aber höchstens dem Ertragsüberschuss.
-Es wird nur der Allgemeine Haushalt berücksichtigt. *
-2
-
-Die zusätzlichen Abschreibungen werden auf der Passivseite im Konto zusätzliche Abschreibungen bilanziert. *
-3
-
-Sie werden zugunsten des Kontos Bilanzüberschuss/-fehlbetrag aufgelöst,
-wenn *
-a * im Rechnungsjahr ein Aufwandüberschuss des Allgemeinen Haushalts resultiert und
-b * das Verhältnis zwischen Bilanzüberschuss und Summe der Steuereinnahmen und Zahlungen aus oder an den Finanzausgleich unter einen bestimmen Wert fällt.
-4
-Die Berechnungsformel, der massgebende Wert je nach Gemeindeart und die
-maximale Höhe der Auflösung gemäss Absatz 3 richten sich nach Anhang 3. *
 Art. 85a *
 Übertragung von Verwaltungsvermögen
 1
 Die Übertragung von Verwaltungsvermögen an eine selbständige Trägerschaft öffentlicher Aufgaben hat zum Buchwert zu erfolgen, falls die Gemeinde
 diese Trägerschaft errichtet oder sich daran beteiligt.
+
+23
+
+170.111
+
 2
 
 Wenn die Übertragung zum Buchwert aus betriebswirtschaftlichen Gründen
 nicht möglich ist und deshalb aufgewertet wird, muss im Rahmen der Aufwertung eine Rückstellung in Form einer Spezialfinanzierung «Übertragung Verwaltungsvermögen» gebildet werden. Diese Spezialfinanzierung ist nicht zu
 verzinsen. *
-
-170.111
-
-24
-
 3
 
 Werden gebührenfinanzierte Vermögenswerte zu einem höheren Wert als
@@ -1194,21 +1180,21 @@ Art. 85b *
 Burgergemeinden und andere steuerpflichtige Körperschaften
 1
 Bei Burgergemeinden und anderen steuerpflichtigen öffentlich-rechtlichen
-Körperschaften gelten für Abschreibungen, Rückstellungen, Rücklagen und
-Wertberichtigungen die Vorschriften der Steuergesetzgebung. *
+Körperschaften gelten für die Aktivierung, Abschreibungen, Rückstellungen,
+Rücklagen und Wertberichtigungen die Vorschriften der Steuergesetzgebung. *
 
 8.2.6 Spezialfinanzierungen
 Art. 86 Grundsatz
 1
 Spezialfinanzierungen sind zweckgebundene Mittel zur Erfüllung einer bestimmten öffentlichen Aufgabe.
-2
-
-Verpflichtungen und Vorschüsse sind zu verzinsen. Die Gemeinde kann davon abweichende Regelungen erlassen, soweit nicht besondere Bestimmungen des übergeordneten Rechts etwas anderes vorsehen.
-
-25
 
 170.111
 
+24
+
+2
+
+Verpflichtungen und Vorschüsse sind zu verzinsen. Die Gemeinde kann davon abweichende Regelungen erlassen, soweit nicht besondere Bestimmungen des übergeordneten Rechts etwas anderes vorsehen.
 Art. 87 Voraussetzungen
 1
 Spezialfinanzierungen bedürfen einer Grundlage
@@ -1255,13 +1241,13 @@ Art. 90 Leistungen in Konkurrenz zu Privaten
 1
 Leistungen der Gemeinde, welche diese in Konkurrenz zu Privaten erbringt,
 müssen mindestens zu kostendeckenden Preisen am Markt angeboten werden.
-2
 
-Ausnahmen bedürfen einer Grundlage in einem Reglement.
+25
+2
 
 170.111
 
-26
+Ausnahmen bedürfen einer Grundlage in einem Reglement.
 
 Art. 91 Mehrwertsteuer
 1
@@ -1301,21 +1287,23 @@ Verrechnungen für verwaltungsinterne Leistungsbezüge sind vorzunehmen,
 um
 a
 b
+c
+d
 
 die Rechnungsstellung gegenüber Dritten sicherzustellen,
 das wirtschaftliche Ergebnis der einzelnen Verwaltungstätigkeiten feststellen zu können,
-c
 das Kostendenken und die Eigenverantwortlichkeit zu stärken oder
-d
 die Aussagekraft und Vergleichbarkeit der Jahresrechnungen sicherzustellen.
+
+170.111
+
+26
+
 2
+
 Interne Verrechnungen, insbesondere von Zinsen und Abschreibungen, sind
 auf der Basis der wahren Aufwendungen und Erträge vorzunehmen, wenn eine
 Spezialfinanzierung betroffen ist. *
-
-27
-
-170.111
 
 8.2.10 Sonderrechnungen und Konsolidierung *
 Art. 95 *
@@ -1353,21 +1341,21 @@ Art. 98
 1
 Das Amt für Gemeinden und Raumordnung kann zu statistischen Zwecken
 Daten aus dem Rechnungswesen der Gemeinden verlangen.
+
+27
+
+170.111
+
 2
 
 Die Resultate werden den Gemeinden auf Wunsch kostenlos zur Verfügung
 gestellt.
 
-170.111
-
-28
-
 8.3 Finanzrechtliche Zuständigkeiten und Kreditarten
 Art. 99 Abweichende Regelungen der Gemeinden
 1
-Die Gemeinden können durch ein Reglement von den Artikeln 100 Absätze 2,
-3 und 4, 101, 105, 108, 109 Absätze 2 und 3, 111 sowie 112 Absätze 2 und 3
-abweichen. *
+Die Gemeinden können durch Reglement von den Artikeln 100 Absätze 2 bis
+4, 101, 105, 108, 109 Absätze 2 und 3, 111 sowie 112 Absätze 2 bis 4 abweichen. *
 Art. 100 Ausgaben
 1
 Ausgaben sind geld- und buchmässige Vorfälle, die der Erfolgs- oder Investitionsrechnung belastet werden. Sie dienen der Erfüllung öffentlicher Aufgaben. *
@@ -1403,17 +1391,17 @@ Art. 101 Gebundene Ausgaben
 Ausgaben sind gebunden, wenn bezüglich ihrer Höhe, dem Zeitpunkt ihrer
 Vornahme oder anderer Modalitäten kein Entscheidungsspielraum besteht.
 2
-3
 
 Der Gemeinderat beschliesst gebundene Ausgaben.
 
-Ein Beschluss über einen gebundenen Verpflichtungskredit ist gemäss Artikel
-34 zu veröffentlichen, wenn er die ordentliche Kreditzuständigkeit des Gemeinderates für neue Ausgaben übersteigt.
-
-29
-
 170.111
 
+28
+
+3
+
+Ein Beschluss über einen gebundenen Verpflichtungskredit ist gemäss Artikel
+34 zu veröffentlichen, wenn er die ordentliche Kreditzuständigkeit des Gemeinderates für neue Ausgaben übersteigt.
 Art. 102 Trennungsverbot
 1
 Ausgaben, die sich gegenseitig bedingen, sind als Gesamtausgabe zu beschliessen.
@@ -1451,15 +1439,15 @@ Art. 108 Rahmenkredit
 1
 Der Rahmenkredit ist ein Verpflichtungskredit für mehrere Einzelvorhaben,
 die zueinander in einer sachlichen Beziehung stehen.
+
+29
+
+170.111
+
 2
 
 Bei Beschlussfassung über den Rahmenkredit ist festzulegen, welches Organ
 die Einzelvorhaben beschliessen kann.
-
-170.111
-
-30
-
 Art. 109 Abrechnung
 1
 Über jeden Verpflichtungskredit für Investitionen ist nach Abschluss des Vorhabens abzurechnen. *
@@ -1500,14 +1488,18 @@ Nachkredite sind dem zuständigen Organ zu unterbreiten, bevor weitere Verpflich
 Wird ein Nachkredit erst beantragt, wenn die Gemeinde bereits verpflichtet
 ist, kann sie abklären lassen, ob die Sorgfaltspflicht verletzt worden ist und ob
 weitere Schritte einzuleiten sind. *
+
+170.111
+
+30
+
+4
+
+Für teuerungs- oder währungsbedingte Mehrkosten muss kein Nachkredit beschlossen werden, falls der Kreditbeschluss eine Preisstands- oder Wechselkursklausel enthält. *
 Art. 113 Finanzanlagen *
 1
 Finanzanlagen sind Vorfälle, welche die Zusammensetzung des Finanzvermögens, jedoch nicht dessen Höhe verändern. *
-
-31
 2
-
-170.111
 
 Die Mittel sind sicher anzulegen. *
 
@@ -1539,6 +1531,11 @@ nach den Vorschriften der Artikel 117 bis 121 wirkungsorientiert zu führen. *
 
 Die Direktion für Inneres und Justiz legt den Minimalinhalt dieses Nachweises
 und das Verfahren fest. *
+
+31
+
+170.111
+
 Art. 117 Wirkungs- und leistungsorientierte Führung *
 1
 Die kommunalen Aufgaben werden als Produkte umschrieben. Mehrere Produkte können zu einer Produktegruppe zusammengefasst werden. *
@@ -1550,11 +1547,6 @@ festgelegt. *
 
 Die Führung der Verwaltung oder die Beauftragung von Dritten erfolgt mittels
 Leistungsvereinbarungen. *
-
-170.111
-
-32
-
 Art. 118 Globalbudget *
 1
 Das Globalbudget stellt die Ausgabenbewilligung in Form eines Budget- oder
@@ -1588,6 +1580,10 @@ Wirkungsmessungen überprüft. *
 
 Sie kann diese Aufgabe dem Rechnungsprüfungsorgan übertragen.
 
+170.111
+
+32
+
 8.6 Rechnungsprüfung
 Art. 122 Organisation
 1
@@ -1600,11 +1596,6 @@ c
 eine privatrechtlich oder öffentlich-rechtlich organisierte Revisionsstelle.
 2
 Die Rechnungsprüfungsorgane müssen verwaltungsunabhängig sein.
-
-33
-
-170.111
-
 3
 
 Wird die Prüfung einer Revisionsstelle gemäss Absatz 1 Buchstabe c übertragen, gilt das Erfordernis der Unabhängigkeit sowohl für die Revisionsstelle als
@@ -1635,6 +1626,11 @@ Rechnungswesen verfügt.
 Wird die Prüfung von einem Rechnungsprüfungsorgan vorgenommen, das
 aus mehreren Personen besteht, muss nur die Person, welche die Prüfung
 leitet, die besonderen fachlichen Voraussetzungen erfüllen.
+
+33
+
+170.111
+
 4
 
 Rechnungsprüfungsorgane gemäss Artikel 122 Absatz 1 Buchstabe c, die
@@ -1650,10 +1646,6 @@ Es nimmt jährlich mindestens eine unangemeldete Zwischenrevision vor.
 3
 
 …*
-
-170.111
-
-34
 
 Art. 126 Berichterstattung
 1
@@ -1674,7 +1666,7 @@ Das Amt für Gemeinden und Raumordnung prüft gestützt auf diese Bescheinigung,
 3
 
 Die Gemeinden reichen die Bescheinigung dem Amt für Gemeinden und
-Raumordnung mit Kopie an das Regierungsstatthalteramt vor Ende Juli ein. *
+Raumordnung vor Ende Juli ein. *
 4
 
 Die Direktion für Inneres und Justiz erlässt nähere Vorschriften zum Inhalt der
@@ -1688,6 +1680,10 @@ Schwierigkeiten besondere Sachverständige beiziehen.
 
 Die Rechnungsprüfungsorgane bleiben in jedem Fall für die Rechnungsprüfung verantwortlich.
 
+170.111
+
+34
+
 9…*
 Art. 128–138 * …
 
@@ -1696,11 +1692,6 @@ Art. 139 Allgemeine Aufsicht
 1
 Die Regierungsstatthalterin oder der Regierungsstatthalter ist zuständig für
 die Aufsicht über die Gemeinden, soweit dafür nicht durch besondere Vorschriften eine andere kantonale Stelle eingesetzt ist.
-
-35
-
-170.111
-
 2
 
 Sie oder er trifft alle erforderlichen Vorkehren und Massnahmen, die notwendig sind, um die ordnungsgemässe Führung und Verwaltung der Gemeinden
@@ -1734,6 +1725,11 @@ aufsichtsrechtliche Massnahmen der Regierungsrat zuständig ist. *
 
 Das Amt für Gemeinden und Raumordnung kann jederzeit alle erforderlichen
 Unterlagen verlangen und die Gemeinden zu Kontrollzwecken besuchen.
+
+35
+
+170.111
+
 Art. 143 Früherkennungssystem *
 1
 Das Amt für Gemeinden und Raumordnung erstellt aufgrund der Tabelle «Ergebnisse der Finanzplanung» ein internes System für die Früherkennung von
@@ -1742,11 +1738,6 @@ Fehlentwicklungen bei den Finanzhaushalten der Einwohnergemeinden, gemischten Ge
 
 Es stellt den Gemeinden die Indikatoren und das Bewertungssystem auf dem
 Internet zur Ermittelung der gemeindeeigenen Ergebnisse des Früherkennungssystems zur Verfügung. *
-
-170.111
-
-36
-
 3
 
 Es unterstützt und berät die Gemeinden bei einer kritischen Entwicklung der
@@ -1776,9 +1767,17 @@ der Gemeindeverbindung befindet.
 Untersteht die Körperschaft oder Anstalt dem bernischen Recht, unterliegt der
 bernischen Gerichtsbarkeit die Beurteilung von Streitigkeiten
 a
-b
+7)
 
 unter den beteiligten Gemeinden,
+BSG 170.11
+
+170.111
+
+36
+
+b
+
 zwischen einer oder mehreren beteiligten Gemeinden und der Gemeindeverbindung und
 c
 zwischen der Gemeindeverbindung und ihren Benützerinnen und Benützern.
@@ -1789,14 +1788,6 @@ Das anwendbare Recht und die Gerichtsbarkeit müssen aus der reglementarischen G
 Der Regierungsrat kann aus wichtigen Gründen eine abweichende Ordnung
 gestatten. Ihm steht zu, mit Nachbarkantonen die Stellung interkantonaler
 Gemeindeverbindungen zu regeln.
-
-7)
-
-BSG 170.11
-
-37
-
-170.111
 
 12 Übergangs- und Schlussbestimmungen
 Art. 147 Rechnungsprüfung
@@ -1825,6 +1816,17 @@ gebundene Ausgabe in Voranschlag und Jahresrechnung eingestellt. *
 Art. 149 Einführung des Neuen Rechnungsmodells
 1
 Ab 2002 führen alle Gemeinden ihre Rechnungen nach dem Neuen Rechnungsmodell (NRM).
+
+8)
+9)
+
+Aufgehoben durch Gemeindegesetz vom 16. 3. 1998; BSG 170.11
+Aufgehoben durch Gemeindegesetz vom 16. 3. 1998; BSG 170.11
+
+37
+
+170.111
+
 Art. 150 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
@@ -1832,29 +1834,11 @@ Folgende Erlasse werden geändert:
 2.
 3.
 
-8)
-
 Verordnung vom 18. Juni 1986 über Niederlassung und Aufenthalt der
 Schweizer (VNA)10)
 Verordnung vom 19. Juli 1972 über Aufenthalt und Niederlassung der
 Ausländer11)
 Volksschulverordnung (VSV) vom 4. August 199312)
-
-Aufgehoben durch Gemeindegesetz vom 16. 3. 1998; BSG 170.11
-Aufgehoben durch Gemeindegesetz vom 16. 3. 1998; BSG 170.11
-BSG 122.161
-11)
-Aufgehoben durch EinführungsV vom 14. 10. 2009 zum Ausländer - und zum Asylgesetz, BSG
-122.201
-12)
-Aufgehoben, jetzt Volksschulverordnung vom 10. 1. 2013; BSG 432.211.1
-9)
-
-10)
-
-170.111
-
-38
 
 Art. 151 Aufhebung von Erlassen
 1
@@ -1890,6 +1874,19 @@ Einführung Harmonisiertes Rechnungslegungsmodell 2
 Einwohnergemeinden, gemischte Gemeinden und Regionalkonferenzen führen das Harmonisierte Rechnungslegungsmodell 2 (HRM2) gemäss bernischer
 Gemeindegesetzgebung auf den 1. Januar 2016 ein. Sie erstellen erstmals das
 Budget 2016 nach diesen Bestimmungen.
+10)
+
+BSG 122.161
+Aufgehoben durch EinführungsV vom 14. 10. 2009 zum Ausländer - und zum Asylgesetz, BSG
+122.201
+12)
+Aufgehoben, jetzt Volksschulverordnung vom 10. 1. 2013; BSG 432.211.1
+11)
+
+170.111
+
+38
+
 2
 
 Für Gesamtkirchgemeinden und Kirchgemeinden ist der Einführungszeitpunkt
@@ -1902,11 +1899,6 @@ Gemeindeverbände führen HRM2 spätestens auf den 1. Januar 2018 und frühesten
 Für alle übrigen öffentlich-rechtlichen Körperschaften gemäss Artikel 2 Absatz
 1 GG ist der späteste Einführungszeitpunkt der 1. Januar 2022, der früheste
 gemäss Absatz 1.
-
-39
-
-170.111
-
 Art. T2-2 *
 Testgemeinden
 1
@@ -1941,9 +1933,6 @@ Neubewertungsreserve und Auflösung
 2.
 3.
 
-4.
-5.
-
 Der Neubewertungsgewinn wird in die Neubewertungsreserve eingelegt.
 Weitere Einlagen in die Neubewertungsreserve sind nicht zulässig.
 Entnahmen aus der Neubewertungsreserve sind zulässig
@@ -1953,20 +1942,20 @@ nach Einführung von HRM2 in der Gemeinde,
 b
 im Umfang von Artikel 81a Absatz 2 GV nach Aufbrauchen der
 Schwankungsreserve, sofern die Gemeinde über ein Reglement gemäss Ziffer 7. verfügt.
-Entnahmen aus der Neubewertungsreserve sind zwingend vorzunehmen,
-wenn Finanzvermögen, das bei Einführung von HRM2 aufgewertet wurde,
-veräussert wird.
-Von der Neubewertungsreserve ist nach fünf Jahren die Summe von zehn
-Prozent der gesamten Finanzanlagen und fünf Prozent der gesamten
-Sachanlagen des Finanzvermögens in die Schwankungsreserve zu überführen.
+
+39
 
 170.111
 
-40
+4.
 
-6.
-
-Die Neubewertungsreserve wird ab dem sechsten Jahr nach Einführung
+Entnahmen aus der Neubewertungsreserve sind zwingend vorzunehmen,
+wenn Finanzvermögen, das bei Einführung von HRM2 aufgewertet wurde,
+veräussert wird.
+5. Von der Neubewertungsreserve ist nach fünf Jahren die Summe von zehn
+Prozent der gesamten Finanzanlagen und fünf Prozent der gesamten
+Sachanlagen des Finanzvermögens in die Schwankungsreserve zu überführen.
+6. Die Neubewertungsreserve wird ab dem sechsten Jahr nach Einführung
 von HRM2 in der Gemeinde linear innerhalb von fünf Jahren zu Gunsten
 des Bilanzüberschusses aufgelöst.
 7. Die Gemeinden können mittels Reglement vorschreiben, dass die Neubewertungsreserve gar nicht oder innerhalb eines längeren Zeitraums als in
@@ -1979,15 +1968,18 @@ Art. T2-4 *
 mögen
 1
 Grundsatz
+1.
+2.
+3.
+
+4.
 
 Bewertung und Abschreibung bestehendes Verwaltungsver-
 
-1.
-
 Das Verwaltungsvermögen wird bei der Einführung von HRM2 zu Buchwerten übernommen.
-2. Der Gesamtbetrag des Verwaltungsvermögens zum Zeitpunkt der Einführung von HRM2 ist innert acht bis sechzehn Jahren linear abzuschreiben.
+Der Gesamtbetrag des Verwaltungsvermögens zum Zeitpunkt der Einführung von HRM2 ist innert acht bis sechzehn Jahren linear abzuschreiben.
 Die Abschreibungen gelten als ordentlich.
-3. Vom Gesamtbetrag gemäss Ziffer 2. werden abgezogen:
+Vom Gesamtbetrag gemäss Ziffer 2. werden abgezogen:
 a
 Darlehen und Beteiligungen des Verwaltungsvermögens,
 b
@@ -1997,24 +1989,23 @@ c
 Investitionen für Anlagen im Bau und
 d
 das Verwaltungsvermögen in den Bereichen Wasser und Abwasser.
-4. Die Gemeinde legt die Abschreibungsfrist gemäss Ziffer 2. zusammen mit
+Die Gemeinde legt die Abschreibungsfrist gemäss Ziffer 2. zusammen mit
 dem Beschluss über das Budget im Zeitpunkt der Einführung von HRM2
 definitiv fest.
+
+170.111
 2
+
+40
+
 Sonderfälle
+
 1. * Die jährliche Abschreibung des zum Zeitpunkt der Einführung von HRM2
 bestehenden Verwaltungsvermögens in den Bereichen Wasser und Abwasser entspricht der Höhe der Einlage in die Spezialfinanzierung Werterhalt im Jahr vor der Einführung.
 1a * Wird der Bestand der Spezialfinanzierung aufgrund gleichzeitig vorzunehmender Abschreibungen auf Neuinvestitionen negativ, wird die Abschreibung gemäss Absatz 1 im betroffenen Jahr entsprechend vermindert.
 2. Verfügungen über Ausnahmebewilligungen vom Abschreibungssatz gemäss bisherigem Recht, welche im Zeitpunkt der Einführung von HRM2
 noch nicht abgelaufen sind, gelten weiter.
-
-41
-
-170.111
-
-3.
-
-Die Weitergeltung der Ausnahmebewilligung bezieht sich ausschliesslich
+3. Die Weitergeltung der Ausnahmebewilligung bezieht sich ausschliesslich
 auf das im Zeitpunkt der Einführung von HRM2 bestehende und von der
 Verfügung erfasste Verwaltungsvermögen.
 3
@@ -2022,15 +2013,25 @@ Ausnahme: Burgergemeinden und andere steuerpflichtige öffentlich-rechtliche
 Körperschaften schreiben das bestehende Verwaltungsvermögen gemäss der
 Steuergesetzgebung ab.
 
+T3 Übergangsbestimmungen der Änderung vom 13.11.2024 *
+Art. T3-1 *
+Auflösung zusätzlicher Abschreibungen
+1
+Der Saldo des Kontos "zusätzliche Abschreibungen" wird auf den 1. Januar
+2026 vollumfänglich in den Bilanzüberschuss übertragen.
+2
+
+Es ist eine Bilanzbuchung innerhalb des Eigenkapitals vorzunehmen.
+
 Bern, 16. Dezember 1998
 
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
 
-170.111
+41
 
-42
+170.111
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2253,7 +2254,7 @@ BAG-Fundstelle
 05-22
 05-22
 
-43
+170.111
 Beschluss
 23.02.2005
 23.02.2005
@@ -2301,7 +2302,7 @@ Beschluss
 04.11.2009
 04.11.2009
 
-170.111
+42
 Inkrafttreten
 01.05.2005
 01.05.2005
@@ -2490,7 +2491,7 @@ BAG-Fundstelle
 09-137
 09-137
 
-170.111
+43
 Beschluss
 04.11.2009
 04.11.2009
@@ -2538,7 +2539,7 @@ Beschluss
 17.10.2012
 17.10.2012
 
-44
+170.111
 Inkrafttreten
 01.01.2010
 01.01.2010
@@ -2727,7 +2728,7 @@ BAG-Fundstelle
 12-94
 12-94
 
-45
+170.111
 Beschluss
 17.10.2012
 17.10.2012
@@ -2775,7 +2776,7 @@ Beschluss
 17.10.2012
 17.10.2012
 
-170.111
+44
 Inkrafttreten
 01.01.2013
 01.01.2013
@@ -2916,6 +2917,243 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+
+BAG-Fundstelle
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+
+45
+Beschluss
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+
+170.111
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+Art. 79a
+Titel 8.2.4.5
+Art. 79b
+Titel 8.2.4.6
+Art. 80
+Art. 80
+Art. 80a
+Art. 80a Abs. 1
+Art. 80b
+Art. 80c
+Art. 80d
+Art. 80e
+Art. 80f
+Art. 80g
+Titel 8.2.5
+Art. 80h
+Titel 8.2.5a
+Art. 81 Abs. 1
+Art. 81 Abs. 2
+Art. 81 Abs. 3
+Art. 81 Abs. 3, a
+Art. 81 Abs. 3, b
+Art. 81 Abs. 4
+Art. 81a
+Art. 82 Abs. 1
+Art. 83
+Art. 83 Abs. 1
+Art. 83 Abs. 2
+Art. 83 Abs. 3
+Art. 83 Abs. 4
+Art. 83 Abs. 5
+Art. 84
+Art. 84 Abs. 1
+Art. 84 Abs. 1, a
+Art. 84 Abs. 1, b
+Art. 84 Abs. 2
+Art. 84 Abs. 3
+Art. 84 Abs. 4
+Art. 85
+Art. 85 Abs. 1
+Art. 85 Abs. 2
+Art. 85 Abs. 3
+Art. 85a Abs. 2
+Art. 85a Abs. 3
+Art. 85a Abs. 4
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 12-94
@@ -3061,62 +3299,54 @@ Inkrafttreten
 01.01.2013
 
 Element
-Art. 79a
-Titel 8.2.4.5
-Art. 79b
-Titel 8.2.4.6
-Art. 80
-Art. 80
-Art. 80a
-Art. 80a Abs. 1
-Art. 80b
-Art. 80c
-Art. 80d
-Art. 80e
-Art. 80f
-Art. 80g
-Titel 8.2.5
-Art. 80h
-Titel 8.2.5a
-Art. 81 Abs. 1
-Art. 81 Abs. 2
-Art. 81 Abs. 3
-Art. 81 Abs. 3, a
-Art. 81 Abs. 3, b
-Art. 81 Abs. 4
-Art. 81a
-Art. 82 Abs. 1
-Art. 83
-Art. 83 Abs. 1
-Art. 83 Abs. 2
-Art. 83 Abs. 3
-Art. 83 Abs. 4
-Art. 83 Abs. 5
-Art. 84
-Art. 84 Abs. 1
-Art. 84 Abs. 1, a
-Art. 84 Abs. 1, b
-Art. 84 Abs. 2
-Art. 84 Abs. 3
-Art. 84 Abs. 4
-Art. 85
-Art. 85 Abs. 1
-Art. 85 Abs. 2
-Art. 85 Abs. 3
-Art. 85a Abs. 2
-Art. 85a Abs. 3
-Art. 85a Abs. 4
+Art. 85a Abs. 5
+Art. 85a Abs. 5, a
+Art. 85a Abs. 5, b
+Art. 85a Abs. 5, c
+Art. 85a Abs. 5, d
+Art. 85a Abs. 5, e
+Art. 85b Abs. 1
+Art. 88a
+Titel 8.2.8
+Art. 92 Abs. 1
+Art. 92 Abs. 2
+Art. 92 Abs. 3
+Art. 93
+Art. 93 Abs. 1
+Art. 93 Abs. 2
+Art. 93 Abs. 3
+Art. 94 Abs. 2
+Titel 8.2.10
+Art. 95
+Art. 95 Abs. 2
+Art. 95 Abs. 3
+Art. 95 Abs. 4
+Titel 8.2.11
+Art. 97
+Art. 97 Abs. 1
+Art. 97 Abs. 1, a
+Art. 97 Abs. 1, b
+Art. 97 Abs. 1, c
+Art. 97 Abs. 2
+Art. 97 Abs. 3
+Art. 100 Abs. 1
+Art. 100 Abs. 2, a
+Art. 100 Abs. 2, c
+Art. 106 Abs. 1
+Art. 107 Abs. 1, b
+Art. 110
+Art. 110 Abs. 1
+Art. 110 Abs. 2
+Art. 111 Abs. 1
+Art. 111 Abs. 3
+Art. 112
+Art. 112 Abs. 1
+Art. 112 Abs. 2
+Art. 112 Abs. 3
+Art. 113
 
 Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
 geändert
-Titel geändert
-geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3124,35 +3354,43 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-eingefügt
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
 Titel geändert
 geändert
 geändert
 geändert
 geändert
 geändert
+Titel geändert
 geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
 
 BAG-Fundstelle
 12-94
@@ -3221,272 +3459,35 @@ Beschluss
 17.10.2012
 17.10.2012
 17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
 
 170.111
-Inkrafttreten
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Element
-Art. 85a Abs. 5
-Art. 85a Abs. 5, a
-Art. 85a Abs. 5, b
-Art. 85a Abs. 5, c
-Art. 85a Abs. 5, d
-Art. 85a Abs. 5, e
-Art. 85b Abs. 1
-Art. 88a
-Titel 8.2.8
-Art. 92 Abs. 1
-Art. 92 Abs. 2
-Art. 92 Abs. 3
-Art. 93
-Art. 93 Abs. 1
-Art. 93 Abs. 2
-Art. 93 Abs. 3
-Art. 94 Abs. 2
-Titel 8.2.10
-Art. 95
-Art. 95 Abs. 2
-Art. 95 Abs. 3
-Art. 95 Abs. 4
-Titel 8.2.11
-Art. 97
-Art. 97 Abs. 1
-Art. 97 Abs. 1, a
-Art. 97 Abs. 1, b
-Art. 97 Abs. 1, c
-Art. 97 Abs. 2
-Art. 97 Abs. 3
-Art. 100 Abs. 1
-Art. 100 Abs. 2, a
-Art. 100 Abs. 2, c
-Art. 106 Abs. 1
-Art. 107 Abs. 1, b
-Art. 110
-Art. 110 Abs. 1
-Art. 110 Abs. 2
-Art. 111 Abs. 1
-Art. 111 Abs. 3
-Art. 112
-Art. 112 Abs. 1
-Art. 112 Abs. 2
-Art. 112 Abs. 3
-Art. 113
-
-Änderung
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-
-BAG-Fundstelle
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-
-170.111
-Beschluss
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.03.2016
-16.03.2016
-16.03.2016
-16.03.2016
-16.03.2016
-16.03.2016
-16.03.2016
-16.03.2016
-16.03.2016
-16.03.2016
-16.03.2016
-16.03.2016
-16.03.2016
-
-48
 Inkrafttreten
 01.01.2013
 01.01.2013
@@ -3675,9 +3676,9 @@ BAG-Fundstelle
 16-026
 16-026
 
-49
-
 170.111
+
+48
 
 Beschluss
 16.03.2016
@@ -3913,7 +3914,7 @@ geändert
 20-091
 20-091
 
-170.111
+49
 Beschluss
 02.09.2020
 02.09.2020
@@ -3923,8 +3924,30 @@ Beschluss
 19.10.2022
 19.10.2022
 15.11.2023
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
 
-50
+170.111
 Inkrafttreten
 01.11.2020
 01.11.2020
@@ -3934,6 +3957,28 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2024
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Art. 122 Abs. 1, b
@@ -3944,6 +3989,28 @@ Anhang 2
 Art. 34 Abs. 1
 Art. 38 Abs. 2
 Art. 33 Abs. 1
+Art. 40 Abs. 1
+Art. 40 Abs. 3
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 48
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 78 Abs. 4, e
+Art. 78 Abs. 4, f
+Art. 81 Abs. 3, a
+Art. 83 Abs. 6
+Art. 83 Abs. 7
+Art. 84
+Art. 85
+Art. 85b Abs. 1
+Art. 99 Abs. 1
+Art. 112 Abs. 4
+Art. 126a Abs. 3
+Titel T3
+Art. T3-1
+Anhang 2
+Anhang 3
 
 Änderung
 geändert
@@ -3954,6 +4021,28 @@ Inhalt geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+Titel geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+Inhalt geändert
+aufgehoben
 
 BAG-Fundstelle
 20-091
@@ -3964,10 +4053,32 @@ BAG-Fundstelle
 22-088
 22-088
 23-075
-
-51
+24-052
+24-052
+24-052
+24-052
+24-052
+24-052
+24-052
+24-052
+24-052
+24-052
+24-052
+24-052
+24-052
+24-052
+24-052
+24-052
+24-052
+24-052
+24-052
+24-052
+24-052
+24-052
 
 170.111
+
+50
 
 Änderungstabelle - nach Artikel
 Element
@@ -4000,19 +4111,19 @@ Art. 34 Abs. 1
 Art. 34 Abs. 1
 Art. 38 Abs. 2
 Art. 38 Abs. 2
+Art. 40 Abs. 1
+Art. 40 Abs. 3
 Art. 43 Abs. 3
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 48
+Art. 48 Abs. 1
+Art. 48 Abs. 2
 Art. 51 Abs. 1
 Art. 52 Abs. 1
 Art. 53 Abs. 1
 Art. 53 Abs. 2
 Art. 53 Abs. 3
-Art. 54
-Art. 55 Abs. 2
-Art. 55 Abs. 2
-Art. 57 Abs. 2
-Art. 57 Abs. 2, b
-Art. 57 Abs. 2, d
-Art. 57 Abs. 2, e
 
 Beschluss
 16.12.1998
@@ -4044,19 +4155,19 @@ Beschluss
 19.10.2022
 25.08.2010
 19.10.2022
+13.11.2024
+13.11.2024
 29.10.2008
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
 27.10.2010
 27.10.2010
 27.10.2010
 27.10.2010
 27.10.2010
-27.10.2010
-26.04.2006
-27.10.2010
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
 
 Inkrafttreten
 01.01.1999
@@ -4088,19 +4199,19 @@ Inkrafttreten
 01.01.2023
 01.11.2010
 01.01.2023
+01.01.2026
+01.01.2026
 01.01.2009
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2007
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
 
 Änderung
 Erstfassung
@@ -4133,18 +4244,18 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+Titel geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
 geändert
 aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
 99-7
@@ -4176,22 +4287,29 @@ BAG-Fundstelle
 22-088
 10-68
 22-088
+24-052
+24-052
 08-122
+24-052
+24-052
+24-052
+24-052
+24-052
 10-108
 10-108
 10-108
 10-108
 10-108
-10-108
-06-51
-10-108
-12-94
-12-94
-12-94
-12-94
 
-170.111
+51
 Element
+Art. 54
+Art. 55 Abs. 2
+Art. 55 Abs. 2
+Art. 57 Abs. 2
+Art. 57 Abs. 2, b
+Art. 57 Abs. 2, d
+Art. 57 Abs. 2, e
 Art. 57 Abs. 2, f
 Art. 57 Abs. 2, g
 Art. 57 Abs. 2, h
@@ -4230,16 +4348,16 @@ Art. 64a
 Art. 64a Abs. 2
 Art. 64a Abs. 2
 Art. 65 Abs. 1
-Art. 65 Abs. 1
-Art. 65 Abs. 2
-Art. 65 Abs. 3
-Art. 65 Abs. 4
-Art. 65 Abs. 4, d
-Art. 66 Abs. 1
-Art. 66 Abs. 1
 
-52
+170.111
 Beschluss
+27.10.2010
+26.04.2006
+27.10.2010
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
 17.10.2012
 17.10.2012
 17.10.2012
@@ -4278,15 +4396,15 @@ Beschluss
 17.10.2012
 16.03.2016
 25.08.2010
-17.10.2012
-17.10.2012
-14.10.2009
-23.02.2005
-17.10.2012
-23.02.2005
-02.09.2020
 
 Inkrafttreten
+01.01.2011
+01.01.2007
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -4325,15 +4443,15 @@ Inkrafttreten
 01.01.2013
 01.05.2016
 01.11.2010
-01.01.2013
-01.01.2013
-01.01.2010
-01.05.2005
-01.01.2013
-01.05.2005
-01.11.2020
 
 Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -4367,13 +4485,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
 geändert
@@ -4381,6 +4492,13 @@ geändert
 geändert
 
 BAG-Fundstelle
+10-108
+06-51
+10-108
+12-94
+12-94
+12-94
+12-94
 12-94
 12-94
 12-94
@@ -4419,16 +4537,16 @@ BAG-Fundstelle
 12-94
 16-026
 10-68
-12-94
-12-94
-09-119
-05-22
-12-94
-05-22
-20-091
 
-53
+170.111
 Element
+Art. 65 Abs. 1
+Art. 65 Abs. 2
+Art. 65 Abs. 3
+Art. 65 Abs. 4
+Art. 65 Abs. 4, d
+Art. 66 Abs. 1
+Art. 66 Abs. 1
 Art. 66 Abs. 3
 Art. 66 Abs. 4
 Art. 66 Abs. 5
@@ -4467,6 +4585,198 @@ Titel 8.2.4.2
 Art. 72 Abs. 1
 Art. 73 Abs. 1
 Art. 74 Abs. 1
+
+52
+Beschluss
+17.10.2012
+17.10.2012
+14.10.2009
+23.02.2005
+17.10.2012
+23.02.2005
+02.09.2020
+17.10.2012
+14.10.2009
+23.02.2005
+02.09.2020
+17.10.2012
+23.02.2005
+17.10.2012
+23.02.2005
+17.10.2012
+02.09.2020
+23.02.2005
+17.10.2012
+17.10.2012
+14.10.2009
+17.10.2012
+17.10.2012
+17.10.2012
+23.02.2005
+17.10.2012
+23.02.2005
+17.10.2012
+23.02.2005
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+16.03.2016
+17.10.2012
+23.02.2005
+17.10.2012
+02.09.2020
+23.02.2005
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+16.03.2016
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2010
+01.05.2005
+01.01.2013
+01.05.2005
+01.11.2020
+01.01.2013
+01.01.2010
+01.05.2005
+01.11.2020
+01.01.2013
+01.05.2005
+01.01.2013
+01.05.2005
+01.01.2013
+01.11.2020
+01.05.2005
+01.01.2013
+01.01.2013
+01.01.2010
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2005
+01.01.2013
+01.05.2005
+01.01.2013
+01.05.2005
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+01.01.2013
+01.05.2005
+01.01.2013
+01.11.2020
+01.05.2005
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+12-94
+12-94
+09-119
+05-22
+12-94
+05-22
+20-091
+12-94
+09-119
+05-22
+20-091
+12-94
+05-22
+12-94
+05-22
+12-94
+20-091
+05-22
+12-94
+12-94
+09-119
+12-94
+12-94
+12-94
+05-22
+12-94
+05-22
+12-94
+05-22
+12-94
+12-94
+12-94
+12-94
+12-94
+16-026
+12-94
+05-22
+12-94
+20-091
+05-22
+12-94
+12-94
+12-94
+12-94
+16-026
+
+53
+Element
 Art. 75a
 Art. 76 Abs. 1
 Titel 8.2.4.3
@@ -4474,201 +4784,11 @@ Art. 77
 Art. 78
 Art. 78 Abs. 1
 Art. 78 Abs. 2
-
-170.111
-Beschluss
-17.10.2012
-14.10.2009
-23.02.2005
-02.09.2020
-17.10.2012
-23.02.2005
-17.10.2012
-23.02.2005
-17.10.2012
-02.09.2020
-23.02.2005
-17.10.2012
-17.10.2012
-14.10.2009
-17.10.2012
-17.10.2012
-17.10.2012
-23.02.2005
-17.10.2012
-23.02.2005
-17.10.2012
-23.02.2005
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-16.03.2016
-17.10.2012
-23.02.2005
-17.10.2012
-02.09.2020
-23.02.2005
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-16.03.2016
-23.02.2005
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-
-Inkrafttreten
-01.01.2013
-01.01.2010
-01.05.2005
-01.11.2020
-01.01.2013
-01.05.2005
-01.01.2013
-01.05.2005
-01.01.2013
-01.11.2020
-01.05.2005
-01.01.2013
-01.01.2013
-01.01.2010
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2005
-01.01.2013
-01.05.2005
-01.01.2013
-01.05.2005
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2016
-01.01.2013
-01.05.2005
-01.01.2013
-01.11.2020
-01.05.2005
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2016
-01.05.2005
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Änderung
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-
-BAG-Fundstelle
-12-94
-09-119
-05-22
-20-091
-12-94
-05-22
-12-94
-05-22
-12-94
-20-091
-05-22
-12-94
-12-94
-09-119
-12-94
-12-94
-12-94
-05-22
-12-94
-05-22
-12-94
-05-22
-12-94
-12-94
-12-94
-12-94
-12-94
-16-026
-12-94
-05-22
-12-94
-20-091
-05-22
-12-94
-12-94
-12-94
-12-94
-16-026
-05-22
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-
-170.111
-Element
 Art. 78 Abs. 3
 Art. 78 Abs. 4
 Art. 78 Abs. 4, e
+Art. 78 Abs. 4, e
+Art. 78 Abs. 4, f
 Art. 78 Abs. 4, f
 Art. 78 Abs. 4, g
 Titel 8.2.4.4
@@ -4701,23 +4821,23 @@ Art. 81 Abs. 3
 Art. 81 Abs. 3
 Art. 81 Abs. 3, a
 Art. 81 Abs. 3, a
-Art. 81 Abs. 3, b
-Art. 81 Abs. 4
-Art. 81 Abs. 4
-Art. 81a
-Art. 82 Abs. 1
-Art. 83
-Art. 83 Abs. 1
-Art. 83 Abs. 2
-Art. 83 Abs. 3
-Art. 83 Abs. 4
+Art. 81 Abs. 3, a
 
-54
+170.111
 Beschluss
+23.02.2005
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
 17.10.2012
 17.10.2012
 16.03.2016
+13.11.2024
 16.03.2016
+13.11.2024
 16.03.2016
 17.10.2012
 23.02.2005
@@ -4749,22 +4869,22 @@ Beschluss
 17.10.2012
 17.10.2012
 16.03.2016
-17.10.2012
-23.02.2005
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
+13.11.2024
 
 Inkrafttreten
+01.05.2005
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2013
 01.01.2013
 01.05.2016
+01.01.2026
 01.05.2016
+01.01.2026
 01.05.2016
 01.01.2013
 01.05.2005
@@ -4796,20 +4916,20 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.05.2016
-01.01.2013
-01.05.2005
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+01.01.2026
 
 Änderung
 eingefügt
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
 eingefügt
+eingefügt
+geändert
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -4843,22 +4963,22 @@ eingefügt
 geändert
 eingefügt
 geändert
-eingefügt
-eingefügt
 geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
 
 BAG-Fundstelle
+05-22
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
 12-94
 12-94
 16-026
+24-052
 16-026
+24-052
 16-026
 12-94
 05-22
@@ -4890,21 +5010,25 @@ BAG-Fundstelle
 12-94
 12-94
 16-026
-12-94
-05-22
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
+24-052
 
-55
+170.111
 Element
+Art. 81 Abs. 3, b
+Art. 81 Abs. 4
+Art. 81 Abs. 4
+Art. 81a
+Art. 82 Abs. 1
+Art. 83
+Art. 83 Abs. 1
+Art. 83 Abs. 2
+Art. 83 Abs. 3
+Art. 83 Abs. 4
 Art. 83 Abs. 5
 Art. 83 Abs. 5
+Art. 83 Abs. 6
+Art. 83 Abs. 7
+Art. 84
 Art. 84
 Art. 84 Abs. 1
 Art. 84 Abs. 1
@@ -4915,6 +5039,7 @@ Art. 84 Abs. 1a
 Art. 84 Abs. 2
 Art. 84 Abs. 3
 Art. 84 Abs. 4
+Art. 85
 Art. 85
 Art. 85 Abs. 1
 Art. 85 Abs. 1
@@ -4934,9 +5059,202 @@ Art. 85a Abs. 5
 Art. 85a Abs. 5, a
 Art. 85a Abs. 5, b
 Art. 85a Abs. 5, c
+
+54
+Beschluss
+17.10.2012
+23.02.2005
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+16.03.2016
+13.11.2024
+13.11.2024
+17.10.2012
+13.11.2024
+23.02.2005
+17.10.2012
+16.03.2016
+17.10.2012
+17.10.2012
+16.03.2016
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+13.11.2024
+17.10.2012
+16.03.2016
+17.10.2012
+16.03.2016
+23.02.2005
+17.10.2012
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+23.02.2005
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+
+Inkrafttreten
+01.01.2013
+01.05.2005
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+01.01.2026
+01.01.2026
+01.01.2013
+01.01.2026
+01.05.2005
+01.01.2013
+01.05.2016
+01.01.2013
+01.01.2013
+01.05.2016
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2026
+01.01.2013
+01.05.2016
+01.01.2013
+01.05.2016
+01.05.2005
+01.01.2013
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2005
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+Titel geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+12-94
+05-22
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+16-026
+24-052
+24-052
+12-94
+24-052
+05-22
+12-94
+16-026
+12-94
+12-94
+16-026
+12-94
+12-94
+12-94
+12-94
+24-052
+12-94
+16-026
+12-94
+16-026
+05-22
+12-94
+16-026
+16-026
+16-026
+16-026
+05-22
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+
+55
+Element
 Art. 85a Abs. 5, d
 Art. 85a Abs. 5, e
 Art. 85b
+Art. 85b Abs. 1
 Art. 85b Abs. 1
 Art. 88a
 Titel 8.2.8
@@ -4948,198 +5266,6 @@ Art. 93
 Art. 93 Abs. 1
 Art. 93 Abs. 2
 Art. 93 Abs. 3
-
-170.111
-Beschluss
-17.10.2012
-16.03.2016
-17.10.2012
-23.02.2005
-17.10.2012
-16.03.2016
-17.10.2012
-17.10.2012
-16.03.2016
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-16.03.2016
-17.10.2012
-16.03.2016
-23.02.2005
-17.10.2012
-16.03.2016
-16.03.2016
-16.03.2016
-16.03.2016
-23.02.2005
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-25.08.2010
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-
-Inkrafttreten
-01.01.2013
-01.05.2016
-01.01.2013
-01.05.2005
-01.01.2013
-01.05.2016
-01.01.2013
-01.01.2013
-01.05.2016
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2016
-01.01.2013
-01.05.2016
-01.05.2005
-01.01.2013
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2005
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.11.2010
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Änderung
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-12-94
-16-026
-12-94
-05-22
-12-94
-16-026
-12-94
-12-94
-16-026
-12-94
-12-94
-12-94
-12-94
-12-94
-16-026
-12-94
-16-026
-05-22
-12-94
-16-026
-16-026
-16-026
-16-026
-05-22
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-10-68
-12-94
-12-94
-12-94
-10-108
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-
-170.111
-Element
 Art. 94 Abs. 2
 Art. 94 Abs. 2
 Titel 8.2.10
@@ -5167,27 +5293,27 @@ Art. 97 Abs. 3
 Art. 97 Abs. 3
 Art. 99 Abs. 1
 Art. 99 Abs. 1
+Art. 99 Abs. 1
 Art. 100 Abs. 1
 Art. 100 Abs. 2, a
-Art. 100 Abs. 2, c
-Art. 100 Abs. 2, e
-Art. 100 Abs. 3
-Art. 100 Abs. 4
-Art. 105a
-Art. 106 Abs. 1
-Art. 107 Abs. 1, b
-Art. 107 Abs. 1, b
-Art. 109 Abs. 1
-Art. 109 Abs. 2
-Art. 109 Abs. 3
-Art. 110
-Art. 110 Abs. 1
-Art. 110 Abs. 2
-Art. 111 Abs. 1
-Art. 111 Abs. 3
 
-56
+170.111
 Beschluss
+17.10.2012
+17.10.2012
+25.08.2010
+17.10.2012
+13.11.2024
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
 23.02.2005
 17.10.2012
 17.10.2012
@@ -5215,26 +5341,26 @@ Beschluss
 16.03.2016
 23.02.2005
 25.08.2010
-17.10.2012
-17.10.2012
-17.10.2012
-16.03.2016
-23.02.2005
-23.02.2005
-23.02.2005
-17.10.2012
-17.10.2012
-16.03.2016
-16.03.2016
-16.03.2016
-16.03.2016
-17.10.2012
-17.10.2012
-17.10.2012
+13.11.2024
 17.10.2012
 17.10.2012
 
 Inkrafttreten
+01.01.2013
+01.01.2013
+01.11.2010
+01.01.2013
+01.01.2026
+01.01.2013
+01.01.2013
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.05.2005
 01.01.2013
 01.01.2013
@@ -5262,27 +5388,27 @@ Inkrafttreten
 01.05.2016
 01.05.2005
 01.11.2010
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2016
-01.05.2005
-01.05.2005
-01.05.2005
-01.01.2013
-01.01.2013
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.01.2013
-01.01.2013
-01.01.2013
+01.01.2026
 01.01.2013
 01.01.2013
 
 Änderung
 eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 Titel geändert
@@ -5308,27 +5434,27 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
 geändert
 geändert
 geändert
 geändert
 
 BAG-Fundstelle
+12-94
+12-94
+10-68
+12-94
+24-052
+12-94
+12-94
+10-108
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
 05-22
 12-94
 12-94
@@ -5356,32 +5482,34 @@ BAG-Fundstelle
 16-026
 05-22
 10-68
-12-94
-12-94
-12-94
-16-026
-05-22
-05-22
-05-22
-12-94
-12-94
-16-026
-16-026
-16-026
-16-026
-12-94
-12-94
-12-94
+24-052
 12-94
 12-94
 
-57
+170.111
 Element
+Art. 100 Abs. 2, c
+Art. 100 Abs. 2, e
+Art. 100 Abs. 3
+Art. 100 Abs. 4
+Art. 105a
+Art. 106 Abs. 1
+Art. 107 Abs. 1, b
+Art. 107 Abs. 1, b
+Art. 109 Abs. 1
+Art. 109 Abs. 2
+Art. 109 Abs. 3
+Art. 110
+Art. 110 Abs. 1
+Art. 110 Abs. 2
+Art. 111 Abs. 1
+Art. 111 Abs. 3
 Art. 112
 Art. 112 Abs. 1
 Art. 112 Abs. 1
 Art. 112 Abs. 2
 Art. 112 Abs. 3
+Art. 112 Abs. 4
 Art. 113
 Art. 113
 Art. 113 Abs. 1
@@ -5405,6 +5533,198 @@ Art. 118 Abs. 1
 Art. 118 Abs. 1
 Art. 118 Abs. 2
 Art. 118 Abs. 3
+
+56
+Beschluss
+17.10.2012
+16.03.2016
+23.02.2005
+23.02.2005
+23.02.2005
+17.10.2012
+17.10.2012
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+25.08.2010
+17.10.2012
+17.10.2012
+17.10.2012
+13.11.2024
+17.10.2012
+16.03.2016
+17.10.2012
+16.03.2016
+17.10.2012
+16.03.2016
+23.02.2005
+02.09.2020
+25.06.2003
+17.10.2012
+25.06.2003
+23.02.2005
+23.02.2005
+02.09.2020
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
+17.10.2012
+25.06.2003
+25.06.2003
+
+Inkrafttreten
+01.01.2013
+01.05.2016
+01.05.2005
+01.05.2005
+01.05.2005
+01.01.2013
+01.01.2013
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.11.2010
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2026
+01.01.2013
+01.05.2016
+01.01.2013
+01.05.2016
+01.01.2013
+01.05.2016
+01.05.2005
+01.11.2020
+01.09.2003
+01.01.2013
+01.09.2003
+01.05.2005
+01.05.2005
+01.11.2020
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.01.2013
+01.09.2003
+01.09.2003
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+12-94
+16-026
+05-22
+05-22
+05-22
+12-94
+12-94
+16-026
+16-026
+16-026
+16-026
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+10-68
+12-94
+12-94
+12-94
+24-052
+12-94
+16-026
+12-94
+16-026
+12-94
+16-026
+05-22
+20-091
+03-70
+12-94
+03-70
+05-22
+05-22
+20-091
+03-70
+03-70
+03-70
+03-70
+03-70
+03-70
+12-94
+03-70
+03-70
+
+57
+Element
 Art. 118 Abs. 4
 Art. 119
 Art. 119 Abs. 1
@@ -5422,204 +5742,13 @@ Art. 125 Abs. 1
 Art. 125 Abs. 3
 Art. 126 Abs. 1
 Art. 126 Abs. 2
-
-170.111
-Beschluss
-17.10.2012
-25.08.2010
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-16.03.2016
-17.10.2012
-16.03.2016
-17.10.2012
-16.03.2016
-23.02.2005
-02.09.2020
-25.06.2003
-17.10.2012
-25.06.2003
-23.02.2005
-23.02.2005
-02.09.2020
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-17.10.2012
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-02.09.2020
-23.02.2005
-02.09.2020
-16.03.2016
-16.03.2016
-17.10.2012
-16.03.2016
-17.10.2012
-17.10.2012
-16.03.2016
-17.10.2012
-25.08.2010
-
-Inkrafttreten
-01.01.2013
-01.11.2010
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2016
-01.01.2013
-01.05.2016
-01.01.2013
-01.05.2016
-01.05.2005
-01.11.2020
-01.09.2003
-01.01.2013
-01.09.2003
-01.05.2005
-01.05.2005
-01.11.2020
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.01.2013
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.11.2020
-01.05.2005
-01.11.2020
-01.05.2016
-01.05.2016
-01.01.2013
-01.05.2016
-01.01.2013
-01.01.2013
-01.05.2016
-01.01.2013
-01.11.2010
-
-Änderung
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-
-BAG-Fundstelle
-12-94
-10-68
-12-94
-12-94
-12-94
-12-94
-16-026
-12-94
-16-026
-12-94
-16-026
-05-22
-20-091
-03-70
-12-94
-03-70
-05-22
-05-22
-20-091
-03-70
-03-70
-03-70
-03-70
-03-70
-03-70
-12-94
-03-70
-03-70
-03-70
-03-70
-03-70
-03-70
-03-70
-20-091
-05-22
-20-091
-16-026
-16-026
-12-94
-16-026
-12-94
-12-94
-16-026
-12-94
-10-68
-
-170.111
-Element
 Art. 126a
 Art. 126a
 Art. 126a
 Art. 126a Abs. 1
 Art. 126a Abs. 1
 Art. 126a Abs. 2
+Art. 126a Abs. 3
 Art. 126a Abs. 3
 Art. 126a Abs. 4
 Art. 126a Abs. 4
@@ -5641,26 +5770,26 @@ Art. 141 Abs. 1
 Art. 141 Abs. 3
 Art. 142 Abs. 1
 Art. 143
-Art. 143 Abs. 1
-Art. 143 Abs. 1
-Art. 143 Abs. 2
-Art. 143 Abs. 2
-Art. 143 Abs. 3
-Art. 145
-Art. 145 Abs. 1
-Art. 148 Abs. 2
-Titel T1
-Art. T1-1
-Titel T2
-Art. T2-1
-Art. T2-2
-Art. T2-3
-Art. T2-4
-Art. T2-4 Abs. 2,
-1.
 
-58
+170.111
 Beschluss
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
+02.09.2020
+23.02.2005
+02.09.2020
+16.03.2016
+16.03.2016
+17.10.2012
+16.03.2016
+17.10.2012
+17.10.2012
+16.03.2016
+17.10.2012
+25.08.2010
 25.08.2010
 17.10.2012
 16.03.2016
@@ -5668,6 +5797,7 @@ Beschluss
 16.03.2016
 16.03.2016
 16.03.2016
+13.11.2024
 17.10.2012
 16.03.2016
 02.09.2020
@@ -5688,24 +5818,25 @@ Beschluss
 02.09.2020
 25.08.2010
 25.08.2010
-23.02.2005
-25.08.2010
-23.02.2005
-25.08.2010
-25.08.2010
-14.10.2009
-14.10.2009
-23.02.2005
-23.02.2005
-23.02.2005
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-16.03.2016
 
 Inkrafttreten
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.11.2020
+01.05.2005
+01.11.2020
+01.05.2016
+01.05.2016
+01.01.2013
+01.05.2016
+01.01.2013
+01.01.2013
+01.05.2016
+01.01.2013
+01.11.2010
 01.11.2010
 01.01.2013
 01.05.2016
@@ -5713,6 +5844,7 @@ Inkrafttreten
 01.05.2016
 01.05.2016
 01.05.2016
+01.01.2026
 01.01.2013
 01.05.2016
 01.11.2020
@@ -5733,26 +5865,27 @@ Inkrafttreten
 01.11.2020
 01.11.2010
 01.11.2010
-01.05.2005
-01.11.2010
-01.05.2005
-01.11.2010
-01.11.2010
-01.01.2010
-01.01.2010
-01.05.2005
-01.05.2005
-01.05.2005
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2016
 
 Änderung
 eingefügt
 Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+Titel geändert
 Titel geändert
 geändert
 geändert
@@ -5761,6 +5894,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -5778,24 +5912,25 @@ geändert
 geändert
 geändert
 Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
 
 BAG-Fundstelle
+03-70
+03-70
+03-70
+03-70
+03-70
+20-091
+05-22
+20-091
+16-026
+16-026
+12-94
+16-026
+12-94
+12-94
+16-026
+12-94
+10-68
 10-68
 12-94
 16-026
@@ -5803,6 +5938,7 @@ BAG-Fundstelle
 16-026
 16-026
 16-026
+24-052
 12-94
 16-026
 20-091
@@ -5823,81 +5959,170 @@ BAG-Fundstelle
 20-091
 10-68
 10-68
-05-22
-10-68
-05-22
-10-68
-10-68
-09-119
-09-119
-05-22
-05-22
-05-22
-12-94
-12-94
-12-94
-12-94
-12-94
-16-026
-
-59
 
 170.111
 
+58
+
 Element
+Art. 143 Abs. 1
+Art. 143 Abs. 1
+Art. 143 Abs. 2
+Art. 143 Abs. 2
+Art. 143 Abs. 3
+Art. 145
+Art. 145 Abs. 1
+Art. 148 Abs. 2
+Titel T1
+Art. T1-1
+Titel T2
+Art. T2-1
+Art. T2-2
+Art. T2-3
+Art. T2-4
+Art. T2-4 Abs. 2,
+1.
 Art. T2-4 Abs. 2,
 1a
+Titel T3
+Art. T3-1
 Anhang 1
 Anhang 1
 
 Beschluss
-16.03.2016
-
-Inkrafttreten
-01.05.2016
-
-Änderung
-eingefügt
-
-BAG-Fundstelle
-16-026
-
+23.02.2005
+25.08.2010
+23.02.2005
+25.08.2010
+25.08.2010
+14.10.2009
+14.10.2009
+23.02.2005
+23.02.2005
+23.02.2005
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
 17.10.2012
 16.03.2016
 
+Inkrafttreten
+01.05.2005
+01.11.2010
+01.05.2005
+01.11.2010
+01.11.2010
+01.01.2010
+01.01.2010
+01.05.2005
+01.05.2005
+01.05.2005
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2013
 01.05.2016
 
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+BAG-Fundstelle
+05-22
+10-68
+05-22
+10-68
+10-68
+09-119
+09-119
+05-22
+05-22
+05-22
+12-94
+12-94
+12-94
+12-94
+12-94
+16-026
+
+16.03.2016
+
+01.05.2016
+
+eingefügt
+
+16-026
+
+13.11.2024
+13.11.2024
+17.10.2012
+16.03.2016
+
+01.01.2026
+01.01.2026
+01.01.2013
+01.05.2016
+
+24-052
+24-052
 12-94
 16-026
 
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
+Anhang 3
 Anhang 3
 
 17.10.2012
 16.03.2016
 02.09.2020
+13.11.2024
 16.03.2016
+13.11.2024
 
 01.01.2013
 01.05.2016
 01.11.2020
+01.01.2026
 01.05.2016
+01.01.2026
 
+eingefügt
+eingefügt
 eingefügt
 Name und Inhalt
 geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 eingefügt
+aufgehoben
 
 12-94
 16-026
 20-091
+24-052
 16-026
+24-052
 
 1
 
@@ -5989,147 +6214,107 @@ Sofern nicht unter Ziffer 7 fallend
 170.111-A2
 
 Anhang 2 zu Artikel 83 Absatz 2
-(Stand 01.11.2020)
+(Stand 01.01.2026)
 
 Tabelle Anlagekategorien und Nutzungsdauer (Abschreibungssatz)
 Konto HRM2
 
+Anlagekategorie VV
+
+Verfeinerung VV
+
 1400 Grundstücke VV
 (unüberbaut)
 
-1401Strassen/Verkehrswege
-
-Anlagekate- Detailtyp VV
-gorie VV
-
-Grundstücke Grundstücke
-VV
+Grundstücke VV
 (unüberbaut)
-(unüberbaut)
-Tiefbauten Strassen
+
+keine Detaillierung
+
+1401Strassen/Verkehrswege Tiefbauten
 
 1402 Wasserbau
 
 Tiefbauten
 
-Wasserbau
-
-1403 Tiefbauten WV
+1403 Tiefbauten Wasserversorgung
 
 Tiefbauten
 
-Tiefbauten WV
+1403 Tiefbauten Abwasserentsorgung
 
-1403 Tiefbauten Abwasser
+1403 Übrige Tiefbauten
 
 Tiefbauten
 
-1403 Übrige Tiefbauten Tiefbauten
+Tiefbauten
 
-1404 Hochbauten
-(inkl. Boden)
+1404 Hochbauten inkl. Boden Gebäude/Hochbauten
 
-Tiefbauten Gemeindeanlagen
+Nutzungsdauer
 
-Verfeinerung VV
+Abschreibung
 
-Nutzungs- Abschrei- Bemerkungen
-dauer
-bung
 in Jahren
 
 Satz in %, linear
 
-keine Detaillierung
+Keine
 
-keine
-
-keine
+Keine
 
 Strassen
-
-40
-
-2.5
-
 Naturstrassen
 Strassenanlagen
 Stein- und Betonverbauung
 Holz- und Lebendverbauung
 Wasserfassungen
+
+40
+10
+20
+50
+20
+50
+
+2.5
+10
+5
+2
+5
+2
+
 Aufbereitungsanlagen
-Pumpwerke, Druckreduzier/Messschächte
+Pumpwerke, Druckreduzier-/Messschächte
 Leitungen und Hydranten
 Reservoire
 Mess-, Steuerungs- Fernwirkanlagen
 Einkaufssummen an andere WV
 
-10
-20
-50
-20
-50
 33 1/3
 50
 
-10
-5
-2
-5
-2
 3
 2
-
-*
-*
-*
 
 80
 66 2/3
 20
+33 1/3
 
 1.25
 1.5
 5
-
-*
-*
-*
-
-33 1/3
-
 3
-
-*
 
 Kanalisationen
 
-keine Abschreibungen
-
 80
 
 1.25
 
-*
-
 Spezialbauwerke
 Abwasserreinigungsanlagen
-Tiefbauten Anteil Kanalisationen
-an reg. Anlagen
-Spezialbauwerke
-Abwasserreinigungsanlagen
-
-50
-33 1/3
-80
-
-2
-3
-1.25
-
-*
-*
-*
 
 50
 33 1/3
@@ -6137,258 +6322,172 @@ Abwasserreinigungsanlagen
 2
 3
 
-*
-*
-
-übrige Tiefbauten
-
 Spezialbauwerke
-
-25
-
-4
-
 Bauten im Wasser
-übrige Tiefbauten
-Schulhaus
-
-15
-40
-25
-
-6.66
-2.5
-4
-
+Übrige
+Abdankungshalle / Krematorium
+Abfallsammelstelle
+Feuerwehrmagazin
+Kirche, Pfarrhaus
+Schiessanlage
+Schlachthof
+Tiefgarage
+Werkhof
+Gemeindehaus
 Kindergarten
+Kirchgemeindehaus
+Konzert- und Theatersäle
+Kulturbauten / Denkmäler
 Mehrzweckhalle
+Schulhaus
 Turnhalle
-Schwimmbad / Eissportanlage
+Zivilschutzanlage
 Hallenbad
 Öffentliche Toilette
-Kirchgemeindehaus
-Gemeindehaus
-Zivilschutzanlage
-Werkhof
+Schwimmbad / Eissportanlage
+übrige
 
 25
-25
-33 1/3
-25
-25
-25
-25
-33 1/3
-33 1/3
+15
 40
+40
+40
+40
+40
+40
+40
+40
+40
+33 1/3
+33 1/3
+33 1/3
+33 1/3
+33 1/3
+33 1/3
+33 1/3
+33 1/3
+33 1/3
+25
+25
+25
+25
 
 4
-4
-3
-4
-4
-4
-4
-3
-3
+6.66
 2.5
-
-GeHochbauten
-bäude/Hoch
-bauten
+2.5
+2.5
+2.5
+2.5
+2.5
+2.5
+2.5
+2.5
+3
+3
+3
+3
+3
+3
+3
+3
+3
+4
+4
+4
+4
 
 2
-Konto HRM2
-
-1405 Waldungen
-1406 Mobilien VV
 
 170.111-A2
-Anlagekate- Detailtyp VV
-gorie VV
 
-Waldungen, Waldungen
-Alpen
-Mobilien,
-Mobilien, MaMaschinen, schinen, FahrFahrzeug
-zeuge
+Konto HRM2
+
+Anlagekategorie VV
 
 Verfeinerung VV
 
-Feuerwehrmagazin
-Tiefgarage
-Schlachthof
-Schiessanlage
-Abfallsammelstelle
-Kirche, Pfarrhaus
-Kulturbauten / Denkmäler
-Konzert- und Theatersäle
-Abdankungshalle / Krematorium
-übrige
+Nutzungsdauer
+
+Abschreibung
+
+1405 Waldungen
+
+Waldungen, Alpen
+
 keine Detaillierung
 
-Nutzungs- Abschrei- Bemerkungen
-dauer
-bung
 in Jahren
 
 Satz in %, linear
 
 40
-40
-40
-40
-40
-40
-33 1/3
-25
-40
-25
-40
+
+1406 Mobilien VV
+
+Mobilien, Maschinen, Fahrzeuge
 
 2.5
-2.5
-2.5
-2.5
-2.5
-2.5
-3
-4
-2.5
-4
-2.5
 
-Mobilien, Maschinen, Fahrzeuge 10
-
-20
-
-5
-
-keine
-
-keine
-
-1409 übrige Sachanla- übrige Sach- übrige Sachanla- Diverses
-gen
-anlagen
-gen
+Mobilien, Maschinen, Fahrzeuge
 
 10
 
 10
 
-1420 Informatik
+1407 Anlagen im Bau VV
 
-5
-
-20
-
-keine
-
-keine
-
-1407 Anlagen im Bau
-VV
-
-Anlagen im
-Bau VV
+Anlagen im Bau VV
 
 Spezial- und Tanklöschfahrzeuge
-Anlagen im Bau keine Detaillierung
-VV
+keine Detaillierung
 
-10
+20
+keine
+
+5
+keine
+
+1409 Übrige Sachanlagen
+
+Übrige Sachanlagen
+
+1420 Informatik (Hardware
+und Software)
 
 Informatik
-Soft- und Hard- keine Detaillierung
-ware
-1427 Immaterielle An- Immaterielle Immaterielle An- keine Detaillierung
-lagen in Realisie- Anlagen in lagen in Realirung
-Realisierung sierung
-1429 übrige immaterielle Anlagen
 
-übrige immaterielle
-Anlagen
+Diverses (Bewertung der in den Bi10
+lanzkonten 1401-1407 nicht zuteilbaren Positionen)
+keine Detaillierung
+5
 
-übrige immateri- Orts- und Regionalplanungen so- 10
-elle Anlagen
-wie übrige Planungen
+1427 Immaterielle Anlagen in Immaterielle Anlagen in Reali- keine Detaillierung
+Realisierung
+sierung
+1429 Übrige immaterielle An- Übrige immaterielle Anlagen
+lagen
+
+keine
+
+Orts- und Regionalplanungen sowie
+10
+übrige Planungen (inkl. genereller Entwässerungsplan GEP und generelle
+Wasserversorgungsplanung GWP)
 übrige immaterielle Anlagen
-
 5
 
 10
 
-Beginn Nutzungsdauer für
-Abschreibung
-massgebend
-hier werden die
-in den Bilanzkonten 14011407 nicht zuteilbaren Positionen
-bewertet
+20
 
-Beginn Nutzungsdauer für
-Abschreibung
-massgebend
-inkl. GEP und
-GWP
+keine
+
+10
 
 20
 
 Bemerkungen:
 - Für Investitionsbeiträge ist die Nutzungsdauer der jeweils zuweisbaren Anlagekategorie anzuwenden
-- Wenn einzelne VV-Bestandteile wegfallen = sofortige Abschreibung
-- Für Funktionen der Gemeindebetriebe (z. B. Gasversorgung, Elektrizitätswerke,
-Fernwärmeverbund usw.) sowie für Betagtenheime, Alters- und Pflegeheime
-gelten die übergeordneten Bestimmungen von Bund und Kanton; wenn keine
-vorhanden, die Branchenregelungen
-
-Hinweis zu *
-
-3
-
-170.111-A2
-
-- Den Bereichen Wasser/Abwasser liegen jeweils die aktuellen Tabellen der BVD
-über die Werterhaltungskosten und die Einlage in die Spezialfinanzierung Werterhalt zugrunde
-
-1
-
-170.111-A3
-
-Anhang 3 zu Artikel 85 Absatz 3 und 4
-(Stand 01.05.2016)
-
-Auflösung zusätzliche Abschreibungen
-a) Auflösungsvoraussetzungen
-Zusätzliche Abschreibungen sind aufzulösen, wenn
-- im betreffenden Rechnungsjahr ein Aufwandüberschuss resultiert und
-- der Bilanzüberschussquotient (BÜQ) bei
-a. Einwohnergemeinden und gemischten Gemeinden < 30%,
-b. Gesamtkirchgemeinden und Kirchgemeinden < 75%
-ist.
-
-b) Bilanzüberschussquotient
-Der BÜQ (Bilanzüberschuss in % der Steuereinnahmen und Finanzausgleich)
-wird wie folgt berechnet:
-Bilanzüberschuss x 100
-1
-2
-3,4
-Direkte Steuern NP und JP + Finanzausgleich (Zahlungen aus – Zahlungen
-an Finanzausgleich)
-
-c) Maximale Höhe der Auflösung
-Zusätzliche Abschreibungen werden maximal bis zur Höhe des Aufwandüberschusses aufgelöst und nur soweit, bis mit der Auflösung der BÜQ gemäss
-Buchstabe a) erreicht ist.
-
-1
-
-NP = Natürliche Personen (Sachgruppe Erfolgsrechnung 400)
-JP = Juristische Personen (Sachgruppe Erfolgsrechnung 401)
-3
-Finanzausgleich (Disparitätenabbau, Mindestausstattung, Pauschale Abgeltung Zentrumslasten,
-soziodemografische und geografisch-topografische Zuschüsse) gestützt auf das Gesetz vom
-27.11.2000 über den Finanz- und Lastenausgleich (FILAG, BSG 631.1)
-4
-Finanzausgleich gestützt auf das Dekret vom 9.2.1982 über den Finanzausgleich unter den evangelisch-reformierten Kirchgemeinden des Kantons Bern (BSG 415.2)
-2
+- Für Funktionen der Gemeindebetriebe (z. B. Gasversorgung, Elektrizitätswerke, Fernwärmeverbund usw.) sowie für Betagtenheime, Alters- und Pflegeheime gelten die übergeordneten Bestimmungen von Bund und Kanton; wenn
+keine vorhanden, die Branchenregelungen - Für die Tiefbauten Wasserversorgung und die Tiefbauten Abwasserentsorgung gelten die übergeordneten Bestimmungen des Kantons.
