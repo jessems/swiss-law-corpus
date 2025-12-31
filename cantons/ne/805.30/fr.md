@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.30"
 title: "Loi sur les déchets et les sites pollués"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225814/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258656/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11218"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur les déchets et les sites pollués (LDSP)1)
 
 Etat au
-1er janvier 2023
+1er janvier 2026
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection des eaux (LEaux), du 24 janvier 19912);
@@ -64,7 +64,7 @@ traitement;
 
 1)
 
-Teneur selon L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1er janvier 2023
+Teneur selon L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023
 RLN XII 259
 2) RS 814.20. Teneur selon L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023
 3) RS 814.01. Teneur selon L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023
@@ -173,12 +173,12 @@ et leur transport jusqu’aux installations de tri, de valorisation ou de traite
 
 Elles procèdent à des collectes séparées, chaque fois que cela est possible.
 
+3
+
 En particulier, elles assurent la collecte séparée et l’élimination des déchets
 spéciaux des ménages et des déchets spéciaux non liés au type d’exploitation
 provenant d’entreprises comptant moins de 10 postes à plein temps, en des
 quantités inférieures à 20 kg par livraison.
-3
-
 b) valorisation et
 traitement
 
@@ -199,7 +199,6 @@ Définition
 Art. 819) Sont considérés comme déchets spéciaux:
 a) les déchets dangereux au sens de la législation fédérale sur la protection de
 l'environnement;
-
 11)
 
 Abrogé par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023
@@ -292,7 +291,7 @@ Elimination
 20)
 
 RS 814.610
-Abrogé par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1er janvier 2023
+Abrogé par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023
 22) Abrogé par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023
 23) Introduit par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023
 21)
@@ -351,10 +350,10 @@ preuve du contraire, censé avoir renoncé à ses droits.
 
 24)
 
-Teneur selon L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1er janvier 2012 L du 3
+Teneur selon L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 er janvier 2012 L du 3
 mai 2022 (FO 2022 N° 21) avec effet au 1er janvier 2023; L approuvée par le Département
 fédéral de l’environnement des transports, de l’énergie et de la communication (DETEC)
-25) Introduit par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1er janvier 2023; L approuvée par
+25) Introduit par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023; L approuvée par
 le Département fédéral de l’environnement des transports, de l’énergie et de la communication
 (DETEC)
 26) Abrogé par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023
@@ -365,7 +364,7 @@ le Département fédéral de l’environnement des transports, de l’énergie e
 29) Introduit par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023; L approuvée par
 le Département fédéral de l’environnement des transports, de l’énergie et de la communication
 (DETEC)
-30) Introduit par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1er janvier 2023; L approuvée par
+30) Introduit par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023; L approuvée par
 le Département fédéral de l’environnement des transports, de l’énergie et de la communication
 (DETEC)
 
@@ -450,9 +449,10 @@ le Département fédéral de l’environnement des transports, de l’énergie e
 Art. 14i36) 1La construction, l’aménagement et l’exploitation d’une installation
 de traitement des déchets (décharges comprises) sont soumis à autorisation du
 département.
+2
+
 La législation et la réglementation sur les constructions, l’aménagement du
 territoire, les études d’impact et l’extraction des matériaux sont réservés.
-2
 
 TITRE 337)
 Décharges
@@ -477,10 +477,10 @@ L'ouverture d'une décharge est soumise à autorisation.
 Celle-ci n'est accordée que si le requérant prouve la nécessité de la décharge
 et que le site et les mesures de protection sont adaptés au type de déchets qui
 y seront déposés.
-L'autorisation rappelle que l’ouverture au tiers de la décharge est une condition
-d’octroi.
 3
 
+L'autorisation rappelle que l’ouverture au tiers de la décharge est une condition
+d’octroi.
 Redevance
 cantonale
 
@@ -506,7 +506,7 @@ Principe
 Introduit par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023; L approuvée par
 le Département fédéral de l’environnement des transports, de l’énergie et de la communication
 (DETEC)
-37) Introduit par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1er janvier 2023
+37) Introduit par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023
 38) Teneur selon L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023; L approuvée
 par le Département fédéral de l’environnement des transports, de l’énergie et de la
 communication (DETEC)
@@ -532,24 +532,24 @@ Art. 16abis44) 1Les mesures nécessaires d’investigation, de surveillance ou
 d’assainissement sont à prendre en premier lieu par la détentrice ou le détenteur
 du site. Elles sont préalablement soumises à l’approbation du service désigné
 par le Conseil d’Etat, même lorsqu’elles émanent d’initiatives privées.
-L’Etat peut exécuter lui-même ces mesures:
-
 2
+
+L’Etat peut exécuter lui-même ces mesures:
 
 a) à l’issue d’une convention conclue avec les détentrices ou détenteurs du site,
 dans des cas particuliers où cela permet de faciliter l'exécution de ces
 mesures, ou;
 b) lorsqu’il paraît vraisemblable que l’Etat doive majoritairement en assumer le
 coût.
+3
+
 L’investigation préalable doit être réalisée lorsque c’est nécessaire selon
 l’article 5 OSites45), avant toute approbation de plan touchant un site pollué ou
 l’octroi d’un permis de construire.
-3
+4
 
 Le service désigné par le Conseil d’Etat fixe le délai dans lequel des mesures
 doivent être prises et ordonne au besoin l’exécution par substitution.
-4
-
 Prise en charge
 des frais:
 a) principe
@@ -598,12 +598,12 @@ le détenteur du site n’assume pas de frais si, en appliquant le devoir de
 diligence, il n’a pu avoir connaissance de la pollution;
 e) les frais de mesures d’investigation nécessaires si celle-ci révèle qu’un site
 inscrit au cadastre ou susceptible de l’être n’est pas pollué.
+2
+
 Les frais incombant à l’Etat sont financés par le fonds cantonal des eaux. La
 participation communale au sens de l’alinéa 1, lettre a s’élève à 30%. La
 commune assume les coûts relatifs aux pertes des subventions fédérales qui lui
 sont imputables par sa faute.
-2
-
 3
 
 En cas d'assainissement d'un site pollué industriel, la commune prend à sa
@@ -619,9 +619,9 @@ mesures provisionnelles sans audition préalable et sans délai d’exécution.
 
 Dans ce cas, il peut être formé opposition dans un délai de dix jours à compter
 de la notification de la décision.
-L’opposition ne suspend pas l’exécution des mesures prises.
-
 3
+
+L’opposition ne suspend pas l’exécution des mesures prises.
 
 Exécution par
 substitution
@@ -632,9 +632,9 @@ entrées en force aux frais de celui qui est à l’origine des mesures.
 
 Cette exécution ne libère pas celui-ci des conséquences civiles ou pénales de
 son insoumission.
-Les frais d’exécution font l’objet d’une décision.
-
 3
+
+Les frais d’exécution font l’objet d’une décision.
 
 Inscription d’une
 hypothèque légale
@@ -663,7 +663,7 @@ du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1er février 2013
 52) RS 210
 53) RSN 211.1
 54) Abrogé par L du 1er octobre 2008 (FO 2008 N° 48) avec effet au 1 er février 2009
-55) Abrogé par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1er janvier 2023
+55) Abrogé par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023
 56) Introduit par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023
 50)
 
@@ -726,13 +726,13 @@ quantité
 Teneur selon L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1er juillet 2017 et L du 3 mai
 2022 (FO 2022 N° 21) avec effet au 1er janvier 2023; L approuvée par le Département fédéral
 de l’environnement des transports, de l’énergie et de la communication (DETEC)
-58) Abrogé par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1er janvier 2023
+58) Abrogé par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023
 59) Introduit par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023
 60) Teneur selon L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1 er juillet 2017 et L du 3 mai
 2022 (FO 2022 N° 21) avec effet au 1er janvier 2023; L approuvée par le Département fédéral
 de l’environnement des transports, de l’énergie et de la communication (DETEC)
 61) Abrogés par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 er janvier 2012
-62) Teneur selon L du 23 juin 1999 (FO 1999 N° 50) avec effet au 1er janvier 2001, L 29 septembre
+62) Teneur selon L du 23 juin 1999 (FO 1999 N° 50) avec effet au 1 er janvier 2001, L 29 septembre
 2010 (FO 2010 N° 41) avec effet au 1er janvier 2012 et L du 3 mai 2022 (FO 2022 N° 21) avec
 effet au 1er janvier 2023; L approuvée par le Département fédéral de l’environnement des
 transports, de l’énergie et de la communication (DETEC)
@@ -747,14 +747,14 @@ pour l’ensemble du canton ou par conteneur.
 
 La taxe, proportionnelle au poids, est calculée sur la base des résultats du
 pesage des sacs et des conteneurs.
+3
+
 Le montant de la taxe, fixé par le Conseil d’Etat, ne peut pas être supérieur à
 0,07 franc par litre ou par 0,143 kg.
-3
+4
 
 La taxe au volume et la taxe au poids couvrent au moins les coûts d’incinération
 des déchets urbains.
-4
-
 c) taxe de base:
 1. principe
 
@@ -811,7 +811,7 @@ par la commune en fonction des équipements à disposition, la commune peut
 
 Introduit par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 er janvier 2012
 Introduit par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 er janvier 2012
-65) Introduit par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1er janvier 2012
+65) Introduit par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 er janvier 2012
 66) Introduit par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 er janvier 2012
 67) Introduit par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 er janvier 2012 et modifié
 par L du 3 mai 2022 (FO 2022 N° 21) avec effet au 1 er janvier 2023; L approuvée par le
@@ -824,13 +824,13 @@ Département fédéral de l’environnement des transports, de l’énergie et d
 805.30
 autoriser, voire obliger l'entreprise à les éliminer elle-même à ses frais et
 l’exempter de la taxe à la quantité et de la taxe de base.
+2
+
 Les commerces, centres commerciaux et entreprises analogues, d’une surface
 de vente de plus de 400 m2, doivent mettre, à leur frais, à disposition de leurs
 clientes ou clients les installations, faciles d’accès, nécessaires au déballage, à
 la collecte, au tri et à l’élimination des suremballages provenant des produits
 qu’ils vendent ou produisent.
-2
-
 e) échéance
 
 Art. 22f68)
@@ -921,10 +921,10 @@ Le Conseil d'Etat fixe la composition et l'organisation de la commission, en
 veillant à ce qu'y soient notamment représentés: les quatre régions, l’association
 des communes neuchâteloises, les consommateurs, la fédération des
 commerçants neuchâtelois et l’industrie cantonale de traitement des déchets.
-Les membres peuvent inviter, selon les thématiques à discuter, d’autres
-personnes compétentes comme les techniciens des communes.
 3
 
+Les membres peuvent inviter, selon les thématiques à discuter, d’autres
+personnes compétentes comme les techniciens des communes.
 4
 
 La commission est notamment chargée de:
@@ -1004,7 +1004,8 @@ pas observée ou décèle un autre état de fait illicite, elle en informe
 immédiatement l'autorité cantonale compétente.
 
 Rétablissement de Art. 30 1L'autorité cantonale compétente ordonne à l'obligé de rétablir l'état de
-l'état conforme aux fait illicite conformément aux prescriptions.
+l'état conforme aux
+fait illicite conformément aux prescriptions.
 prescriptions
 2
 a) aux frais de
@@ -1034,7 +1035,7 @@ Procédure – voies
 de droit
 
 Art. 3379) 1La procédure et les voies de droit sont régies par la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 197980).
+procédure administrative (LPA), du 18 mars 202580).
 2
 
 Les décisions des autorités communales ou de l'autorité subordonnée au
@@ -1147,13 +1148,14 @@ disposent pour ce faire d’un délai de 2 ans dès l’entrée en vigueur de la
 loi, l’article 22, alinéa 1 LDT reproduit ci-dessous dans sa teneur au 1er juillet
 2017 reste applicable:
 Art. 22
+1
+
 Sous déduction d’une part de 20 à 30% financée par l’impôt, les
 communes sont tenues de couvrir la totalité des coûts d’élimination des
 déchets urbains, y compris les déchets spéciaux provenant des ménages,
 ainsi que les autres frais dus à la gestion de ces déchets, par la perception
 d’une taxe de base et d’une taxe proportionnelle au volume ou au poids
 des déchets.
-1
 
 84)
 
