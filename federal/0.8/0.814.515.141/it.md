@@ -4,8 +4,8 @@ sr: "0.814.515.141"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/809"
 title: "Convenzione del 14 settembre 2010 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein concernente la cooperazione nell'ambito della radioprotezione (con all.)"
 lang: "it"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/809/20180801/it/xml/fedlex-data-admin-ch-eli-cc-2010-809-20180801-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/809/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2010-809-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,9 @@ Traduzione
 
 Convenzione <br>tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein concernente la cooperazione nell’ambito della radioprotezione
 
-Conclusa il 14 settembre 2010
+Conclusa il 14 settembre 2010<br>Entrata in vigore il 1° dicembre 2010
 
-Entrata in vigore il 1° dicembre 2010
-
-(Stato 1° agosto 2018)
+(Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero <br>e <br>il Governo del Principato del Liechtenstein
 
@@ -128,7 +126,7 @@ Allegato 2
 
 # Autorità del Principato del Liechtenstein competenti secondo l’articolo 3 della Convenzione
 
-(1) L’Amt für Gesundheit (AG), l’Amt für Lebensmittelkontrolle und Veterinärwesen (ALKVW), l’Amt für Volkswirtschaft (AVW), l’Amt für Umwelt (AU) e l’Amt für Bevölkerungsschutz (ABS) sono competenti in materia di esecuzione e di sorveglianza nel Principato del Liechtenstein.
+(1) L’Amt für Gesundheit (AG), l’Amt für Lebensmittelkontrolle und Veterinärwesen (ALKVW), l’Amt für Volkswirtschaft (AVW), l’Amt für Umwelt (AU)[^2] e l’Amt für Bevölkerungsschutz (ABS) sono competenti in materia di esecuzione e di sorveglianza nel Principato del Liechtenstein.
 
 (2) L’AG è competente per rilasciare le licenze e vigilare nei settori della medicina e della ricerca e per la sorveglianza sui centri di formazione.
 
@@ -158,7 +156,7 @@ Allegato 3
 
 L’UFSP coopera alla sorveglianza dell’ambiente e nel caso di immissione nell’ambiente di materiale radioattivo nel Principato del Liechtenstein e assiste l’AU nei seguenti compiti:
 
-- – coinvolgimento del Liechtenstein nella rete di misurazione automatica (art. 192 ORaP[^2])
+- – coinvolgimento del Liechtenstein nella rete di misurazione automatica (art. 192 ORaP[^3])
 - – allestimento di un programma di prelievo di campioni e di misurazioni in collaborazione con l’AU (art. 193 cpv. 1 ORaP)
 - – organizzazione del prelievo di campioni e di misurazioni (art. 193 cpv. 2 ORaP)
 - – interpretazione dei dati (art. 194 cpv. 1 ORaP)
@@ -206,7 +204,7 @@ Per quanto concerne la sorveglianza dell’acqua destinata al consumo umano e de
 
 L’UFSP è consultato sulla radioprotezione negli ambiti della medicina, della ricerca e dell’insegnamento nel Principato del Liechtenstein e assiste l’AG nei seguenti compiti:
 
-- – esame delle condizioni per il rilascio delle licenze di trattamento di radiazioni ionizzanti (art. 31 LRaP[^3])
+- – esame delle condizioni per il rilascio delle licenze di trattamento di radiazioni ionizzanti (art. 31 LRaP[^4])
 - – definizione delle eventuali condizioni e oneri per il rilascio di una licenza di trattamento di radiazioni ionizzanti (art. 32 cpv. 2 LRaP)
 - – esame delle condizioni o perizia in merito al trasferimento di una licenza vigente di trattamento di radiazioni ionizzanti (art. 32 cpv. 3 LRaP)
 - – esame delle condizioni per la modifica di una licenza vigente di trattamento di radiazioni ionizzanti (art. 33 LRaP)
@@ -216,7 +214,7 @@ L’UFSP è consultato sulla radioprotezione negli ambiti della medicina, della 
 - – perizie, monitoraggio di progetti e consulenze sulla radioprotezione nell’ambito dell’insegnamento, delle ricerca e della medicina
 - – predisposizione di audit clinici (art. 41 ORaP)
 - – coordinamento, preparazione ed esecuzione di audit clinici (art. 42 e 189 ORaP)
-- – verifica dei requisiti per il riconoscimento di un istituto che svolge formazioni in radioprotezione (art. 4 ordinanza sulla formazione in radioprotezione[^4])
+- – verifica dei requisiti per il riconoscimento di un istituto che svolge formazioni in radioprotezione (art. 4 ordinanza sulla formazione in radioprotezione[^5])
 - – omologazione per sorgenti di radiazioni (art. 15 ORaP).
 
 ## 8. Cooperazione in materia di licenze e di sorveglianza nelle aziende industriali e artigianali
@@ -236,7 +234,7 @@ La Suva è consultata sulla radioprotezione nelle aziende situate nel Principato
 
 - a)
   La Farmacia dell’esercito è consultata sulla distribuzione di compresse allo iodio alla popolazione del Principato del Liechtenstein e assiste l’AG nei seguenti compiti:
-  - – acquisto di compresse di iodio (art. 2 e 4 dell’ordinanza sulle compresse allo iodio[^5])
+  - – acquisto di compresse di iodio (art. 2 e 4 dell’ordinanza sulle compresse allo iodio[^6])
   - – integrazione del Liechtenstein nel concetto di controllo della qualità e nel concetto di scambio, sostituzione ed eliminazione delle compresse immagazzinate (art. 7 dell’ordinanza sulle compresse allo iodio)
   - – garanzia della disponibilità dei documenti necessari e assistenza dell’AG sull’informazione degli specialisti e della popolazione in merito alla profilassi con lo iodio (art. 9 dell’ordinanza sulle compresse allo iodio).
 - b) L’AG notifica alla Farmacia dell’esercito i luoghi di immagazzinamento e le riserve di compresse immagazzinate secondo l’articolo 5 dell’ordinanza sulle compresse allo iodio.
@@ -255,20 +253,19 @@ Allegato 4
 
 # Indennità della Convenzione per l’onere delle autorità e dei servizi svizzeri secondo l’articolo 5
 
-Le prestazioni dell’UFSP previste nell’allegato 3 sono indennizzate in modo forfettario con 40 000 franchi annuali. Qualora l’onere dovesse risultare nettamente superiore alla consuetudine, nel singolo caso e previa intesa è possibile fatturare a parte un indennizzo congruo in base all’onere effettivo.
-
-I responsabili degli audit clinici sono indennizzati sulla base di fatture separate.
+Le prestazioni dell’UFSP previste nell’allegato 3 sono indennizzate in modo forfettario con 40 000 franchi annuali. Inoltre, per gli anni 2026–2029 è previsto un importo forfettario di 36 400 franchi annuali per lo sviluppo e il co-utilizzo del Radiation Portals Switzerland. Infine, a partire dal 2030, per il co-utilizzo del Radiation Portal Switzerland sono previsti, oltre all’indennità forfettaria per le prestazioni di cui all’allegato 3, costi annuali ricorrenti pari a 5500 franchi. Qualora l’onere dovesse risultare nettamente superiore alla consuetudine, nel singolo caso e previa intesa è possibile fatturare a parte un indennizzo congruo in base all’onere effettivo. I responsabili degli audit clinici sono indennizzati sulla base di fatture separate.
 
 La Suva è indennizzata mediante un importo forfettario stabilito in una convenzione separata tra l’AVW e la Suva.
 
-Centro di raccolta della Confederazione (scorie che devono essere consegnate): il Centro di raccolta riscuote gli emolumenti per lo smaltimento dei rifiuti radioattivi conformemente all’ OEm-RaP[^6] secondo il principio di causalità (art. 4 LRaP[^7]).
+Centro di raccolta della Confederazione (scorie che devono essere consegnate): il Centro di raccolta riscuote gli emolumenti per lo smaltimento dei rifiuti radioattivi conformemente all’OEm-RaP[^7] secondo il principio di causalità (art. 4 LRaP[^8]).
 
 I costi derivanti dalla distribuzione di compresse allo iodio alla popolazione del Principato del Liechtenstein sono rimborsati contro presentazione della fattura.
 
 [^1]: RS 0.631.112.514
-[^2]: RS 814.501
-[^3]: RS 814.50
-[^4]: RS 814.501.261
-[^5]: RS 814.52
-[^6]: RS 814.56
-[^7]: RS 814.50
+[^2]: Dal 1° agosto 2026: Amt für Umweltschutz (AUS).
+[^3]: RS 814.501
+[^4]: RS 814.50
+[^5]: RS 814.501.261
+[^6]: RS 814.52
+[^7]: RS 814.56
+[^8]: RS 814.50
