@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "131.21"
 title: "Verordnung über das Staatsarchiv"
 lang: "de"
-version: "2023-09-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/131.21/versions/1826/show_as_json"
+version: "2026-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/131.21/versions/1948/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13050"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Staatsarchiv
 
-vom 18.10.1996 (Stand 01.09.2023)
+vom 18.10.1996 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -98,7 +98,7 @@ beschliesst:
 
 ###### Art. 9 Freie Einsichtnahme und Schutzfrist
 
-<sup>1</sup> Unterlagen, welche bereits vor ihrer Ablieferung in das Staatsarchiv öffentlich zugänglich waren, bleiben öffentlich zugänglich. Die Landsgemeinde- und Kantonsratsprotokolle sind ohne Beschränkung einsehbar, ausgenommen die Kantonsratsprotokolle über Verhandlungen, die unter Ausschluss der Öffentlichkeit stattfanden.
+<sup>1</sup> Unterlagen, welche bereits vor ihrer Ablieferung in das Staatsarchiv öffentlich zugänglich waren, bleiben öffentlich und können über ein Archivportal im Internet zugänglich gemacht werden. \*
 
 <sup>2</sup> Im übrigen steht das Archivgut der Öffentlichkeit, unter Vorbehalt besonderer gesetzlicher Bestimmungen und von Art. 10 dieser Verordnung, nach Ablauf einer Schutzfrist von 30 Jahren zur Einsichtnahme zur Verfügung.
 
@@ -161,7 +161,8 @@ Ursprüngliche Fundstelle: OGS 1997, 33
 geändert durch
 
 - das Allgemeine Gebührengesetz vom 21. April 2005, in Kraft seit 1. Juli 2005 (OGS 2005, 29),
-- Nachtrag zum Gesetz über den Datenschutz vom 30. Juni 2023 (OGS 2023, 21), Botschaft und Vorlage des Regierungsrats vom 27. März 2023, Kantonsratssitzungen vom 25. Mai und 30. Juni 2023 (22.23.01), in Kraft seit 1. September 2023 (OGS 2023, 26)
+- Nachtrag zum Gesetz über den Datenschutz vom 30. Juni 2023 (OGS 2023, 21), Botschaft und Vorlage des Regierungsrats vom 27. März 2023, Kantonsratssitzungen vom 25. Mai und 30. Juni 2023 (22.23.01), in Kraft seit 1. September 2023 (OGS 2023, 26),
+- das Gesetz über das Amtsblatt und die Gesetzessammlungen vom 23. Oktober 2025 (OGS 2025, 18), Botschaft und Vorlage des Regierungsrats vom 3. Juni 2005, Kantonsratssitzungen vom 11. September und 23. Oktober 2025 (22.25.04), in Kraft seit 1. Januar 2026 (OGS 2025, 23)
 
 OGS 1997, 33
 
@@ -172,12 +173,14 @@ OGS 1997, 33
 | 18.10.1996 | 01.01.1997 | Erlass | Erstfassung | OGS 1997, 33 |
 | 21.04.2005 | 01.07.2005 | Art. 15 | aufgehoben | OGS 2005, 29 |
 | 30.06.2023 | 01.09.2023 | Art. 10 Abs. 1 | geändert | OGS 2023, 21 |
+| 23.10.2025 | 01.01.2026 | Art. 9 Abs. 1 | geändert | OGS 2025, 18 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.10.1996 | 01.01.1997 | Erstfassung | OGS 1997, 33 |
+| Art. 9 Abs. 1 | 23.10.2025 | 01.01.2026 | geändert | OGS 2025, 18 |
 | Art. 10 Abs. 1 | 30.06.2023 | 01.09.2023 | geändert | OGS 2023, 21 |
 | Art. 15 | 21.04.2005 | 01.07.2005 | aufgehoben | OGS 2005, 29 |
 
