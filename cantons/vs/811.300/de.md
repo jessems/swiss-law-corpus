@@ -3,301 +3,163 @@ jurisdiction: "VS"
 number: "811.300"
 title: "Verordnung über die Bereitstellung von Praktikums- und Ausbildungsplätzen für nichtuniversitäre Gesundheitsberufe"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/244907/de"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.300/versions/3520/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33562"
-format: "pdf"
+format: "lexwork"
 ---
 
 811.300
 
-Verordnung
-über die Bereitstellung von Praktikums- und
-Ausbildungsplätzen für nichtuniversitäre
-Gesundheitsberufe
-vom 16.06.2021 (Stand 01.08.2022)
+Verordnung<br>über die Bereitstellung von Praktikums- und Ausbildungsplätzen für nichtuniversitäre Gesundheitsberufe
+
+vom 16.06.2021 (Stand 01.01.2026)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen den Artikel 57 Absatz 2 der Kantonsverfassung;
+
 eingesehen das Gesetz über die Bereitstellung von Praktikums- und Ausbildungsplätzen für nichtuniversitäre Gesundheitsberufe vom 17. Juni 2020;
+
 auf Antrag des für die Gesundheit zuständigen Departementes in Zusammenarbeit mit dem für die Bildung zuständigen Departement,
+
 verordnet:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
-Die vorliegende Verordnung präzisiert und ergänzt die Bestimmungen des
-Gesetzes über die Bereitstellung von Praktikums- und Ausbildungsplätzen
-für nichtuniversitäre Gesundheitsberufe (nachstehend: das Gesetz).
-1
+<sup>1</sup> Die vorliegende Verordnung präzisiert und ergänzt die Bestimmungen des Gesetzes über die Bereitstellung von Praktikums- und Ausbildungsplätzen für nichtuniversitäre Gesundheitsberufe (nachstehend: das Gesetz).
 
-Art. 2
-1
+###### Art. 2 Anwendungsbereich a) Berufe
 
-Anwendungsbereich
-a) Berufe
+<sup>1</sup> Das Gesetz gilt für folgende nichtuniversitäre Gesundheitsberufe:
 
-Das Gesetz gilt für folgende nichtuniversitäre Gesundheitsberufe:
+- a) Assistent/in Gesundheit und Soziales (AGS) – Eidgenössisches Berufsattest (EBA);
+- b) Fachfrau/Fachmann Gesundheit (FaGe) – Eidgenössisches Fähigkeitszeugnis (EFZ);
+- c) Pflegefachfrau/Pflegefachmann – Höhere Fachschule (HF);
+- d) Pflegefachfrau/Pflegefachmann – Fachhochschule (Bachelor FH);
+- e) Physiotherapie - Fachhochschule (FH);
+- f) Transportsanitäter/in – Eidgenössischer Fachausweis;
+- g) Rettungsssanitäter/in – Höhere Fachschule (HF);
+- h) \* medizinische Praxisassistent/in – Eidgenössisches Fähigkeitszeugnis (EFZ);
+- i) \* ErgotherapeutIn - Bachelor of Science HES-SO;
+- j) \* ErnährungsberaterIn - Bachelor of Science HES-SO⁠;
+- k) \* Hebamme - Bachelor of Science HES-SO⁠;
+- l) \* Fachfrau/mann in medizin-technischer Radiologie - Bachelor of Science HES-SO⁠.
 
-a)
-b)
-c)
-d)
+<sup>2</sup> Ebenfalls als Gesundheitsberuf gilt der/die Fachmann/Fachfrau Betreuung (FaBe) – Eidgenössisches Fähigkeitszeugnis (EFZ) – für den Bedarf im Gesundheitswesen.
 
-Assistent/in Gesundheit und Soziales (AGS) – Eidgenössisches Berufsattest (EBA);
-Fachfrau/Fachmann Gesundheit (FaGe) – Eidgenössisches Fähigkeitszeugnis (EFZ);
-Pflegefachfrau/Pflegefachmann – Höhere Fachschule (HF);
-Pflegefachfrau/Pflegefachmann – Fachhochschule (Bachelor FH);
+###### Art. 3 b) Institutionen
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Das Gesetz gilt für folgende Institutionen, die sich im Kanton Wallis befinden:
 
-1
+- a) Spitäler (einschliesslich Kliniken);
+- b) Alters- und Pflegeheime;
+- c) Organisationen der Hilfe und Pflege zu Hause (Spitex);
+- d) Rettungsdienste.
 
-811.300
-e)
-f)
-g)
-h)
+###### Art. 4 Zuständige Behörden
 
-Physiotherapie - Fachhochschule (FH);
-Transportsanitäter/in – Eidgenössischer Fachausweis;
-Rettungsssanitäter/in – Höhere Fachschule (HF);
-Medizinische Praxisassistent/in – Eidgenössisches Fähigkeitszeugnis
-(EFZ).
+<sup>1</sup> Das für das Gesundheitswesen und das für das Bildungswesen zuständige Departement arbeiten gemeinsam an der Umsetzung des Gesetzes gemäss den Bestimmungen der vorliegenden Verordnung.
 
-Ebenfalls als Gesundheitsberuf gilt der/die Fachmann/Fachfrau Betreuung
-(FaBe) – Eidgenössisches Fähigkeitszeugnis (EFZ) – für den Bedarf im Gesundheitswesen.
-2
+# 2 Teilnahme an Aus- und Weiterbildung und Organisation
 
-Art. 3
+###### Art. 5 Ausbildungspotenzial
 
-b) Institutionen
+<sup>1</sup> Das für das Gesundheitswesen zuständige Departement ermittelt das Ausbildungspotential gesamthaft für die in Artikel 3 definierten Institutionen.
 
-Das Gesetz gilt für folgende Institutionen, die sich im Kanton Wallis befinden:
-1
+<sup>2</sup> Die Dienststelle für Gesundheitswesen legt die Anzahl Praktikums- und Ausbildungsplätze, die jede Institution pro Jahr anbieten muss, nach Anhörung der kantonalen Evaluationskommission auf dem Beschlusswege fest.
 
-a)
-b)
-c)
-d)
+###### Art. 6 Kantonale Evaluationskommission
 
-Spitäler (einschliesslich Kliniken);
-Alters- und Pflegeheime;
-Organisationen der Hilfe und Pflege zu Hause (Spitex);
-Rettungsdienste.
+<sup>1</sup> Der Staatsrat ernennt eine kantonale Evaluationskommission.
 
-Art. 4
+<sup>2</sup> Der Kanton ist über die Dienststelle für Gesundheitswesen, welche das Präsidium innehat, die Dienststelle für Hochschulwesen und die Dienststelle für Berufsbildung ebenfalls vertreten.
 
-Zuständige Behörden
+<sup>3</sup> Die weiteren Mitglieder werden durch den Staatsrat auf Vorschlag des für die Gesundheit zuständige Departement ernannt (Institutionen, Schulen, OdA Gesundheit und Soziales Wallis).
 
-Das für das Gesundheitswesen und das für das Bildungswesen zuständige
-Departement arbeiten gemeinsam an der Umsetzung des Gesetzes gemäss
-den Bestimmungen der vorliegenden Verordnung.
-1
+###### Art. 7 Regionale Einigungskommissionen
 
-2 Teilnahme an Aus- und Weiterbildung und Organisation
-Art. 5
+<sup>1</sup> Der Staatsrat ernennt drei regionale Einigungskommissionen.
 
-Ausbildungspotenzial
+<sup>2</sup> Die regionalen Einigungskommissionen werden von der OdA Gesundheit und Soziales Wallis geleitet.
 
-Das für das Gesundheitswesen zuständige Departement ermittelt das Ausbildungspotential gesamthaft für die in Artikel 3 definierten Institutionen.
-1
+<sup>3</sup> Der Kanton ist durch Vertreter der zuständigen Dienststellen vertreten.
 
-Die Dienststelle für Gesundheitswesen legt die Anzahl Praktikums- und
-Ausbildungsplätze, die jede Institution pro Jahr anbieten muss, nach Anhörung der kantonalen Evaluationskommission auf dem Beschlusswege fest.
-2
+<sup>4</sup> Die weiteren Mitglieder werden durch den Staatsrat auf Vorschlag des für die Bildung zuständigen Departements ernannt (Institutionen, Schulen).
 
-Art. 6
-1
+# 3 Finanzierung
 
-2
+###### Art. 8 Entschädigung für Studierende und Lernende
 
-Kantonale Evaluationskommission
+<sup>1</sup> Die Dienststelle für Hochschulwesen legt die Entschädigung für Studierende der Bildungsgänge Bachelor HES-SO Pflege sowie Bachelor HES-SO Physiotherapie unter Anwendung der geltenden interkantonalen Vereinbarungen und in Zusammenarbeit mit den Ausbildungsstätten fest. Sie gewährleistet die Finanzierung.
 
-Der Staatsrat ernennt eine kantonale Evaluationskommission.
+<sup>2</sup> OdA Gesundheit und Soziales Wallis legt die Entschädigung für Lernende FaGe, FaBe und AGS fest. Die Finanzierung erfolgt durch die Institutionen, welche die Lernenden betreuen.
 
-811.300
-Der Kanton ist über die Dienststelle für Gesundheitswesen, welche das
-Präsidium innehat, die Dienststelle für Hochschulwesen und die Dienststelle
-für Berufsbildung ebenfalls vertreten.
-2
+<sup>3</sup> Die Dienststelle für Gesundheitswesen gibt für die Entschädigung von Studierenden der Bildungsgänge Transportsanitäter/in und Rettungssanitäter/in HF Empfehlungen ab. Die Finanzierung erfolgt durch die Institutionen, welche die Praktikanten betreuen.
 
-Die weiteren Mitglieder werden durch den Staatsrat auf Vorschlag des für
-die Gesundheit zuständige Departement ernannt (Institutionen, Schulen,
-OdA Gesundheit und Soziales Wallis).
-3
+###### Art. 9 \* Entschädigung für Studierende der Ausbildung Pflege HF
 
-Art. 7
-1
+<sup>1</sup> Die Dienststelle für Hochschulwesen gibt in Zusammenarbeit mit den betroffenen Institutionen Empfehlungen zur Entschädigungen der Studierenden der Ausbildung Pflege HF ab. Die Finanzierung erfolgt durch die Institutionen, welche die Studierenden betreuen.
 
-Regionale Einigungskommissionen
+###### Art. 10 Abgeltung der Institutionen
 
-Der Staatsrat ernennt drei regionale Einigungskommissionen.
+<sup>1</sup> Die Dienststelle für Hochschulwesen legt die Abgeltung der Institutionen für die Betreuung der Praktikanten Bachelor HES-SO Pflege und Bachelor HES-SO Physiotherapie und Ausbildung Pflege HF unter Anwendung der geltenden interkantonalen Vereinbarungen und in Zusammenarbeit mit den Ausbildungsstätten fest. Sie gewährleistet die Finanzierung inklusive für den Lernbereich HF Training und Transfer (LTT).
 
-Die regionalen Einigungskommissionen werden von der OdA Gesundheit
-und Soziales Wallis geleitet.
-2
+<sup>2</sup> Die Dienststelle für Gesundheitswesen legt die Abgeltung der Institutionen für die Betreuung der Praktikanten und Lernenden der FaGe, FaBe, AGS, Transportsanitäter/in und Rettungssanitäter/in HF fest. Sie gewährleistet die Finanzierung.
 
-3
+###### Art. 11 Ausgleichszahlung
 
-Der Kanton ist durch Vertreter der zuständigen Dienststellen vertreten.
+<sup>1</sup> Der in Artikel 13 Absatz 3 des Gesetzes vorgesehene Toleranzwert wird auf 10 Prozent festgelegt.
 
-Die weiteren Mitglieder werden durch den Staatsrat auf Vorschlag des für
-die Bildung zuständigen Departements ernannt (Institutionen, Schulen).
-4
+<sup>2</sup> Die Dienststelle für Gesundheitswesen ist zuständig für die Ausgleichszahlung. Zu diesem Zweck:
 
-3 Finanzierung
-Art. 8
+- a) erhebt sie die notwendigen Daten;
+- b) legt sie die Ausgleichszahlung nach Anhörung der kantonalen Evaluationskommission auf dem Beschlusswege fest;
+- c) veranlasst sie die Eintreibung der fälligen Beträge;
+- d) erstellt sie die Abrechnungen.
 
-Entschädigung für Studierende und Lernende
+<sup>3</sup> Die einkassierten Beträge werden für die Finanzierung der Abgeltungen verwendet, die in Artikel 12 des Gesetzes vorgesehen ist. Sie werden proportional zu der Anzahl Ausbildungstage oder -wochen, die der Institution gemäss Artikel 7 Absatz 1 des Gesetzes zugewiesen wird, auf die betroffenen Berufe aufgeteilt.
 
-Die Dienststelle für Hochschulwesen legt die Entschädigung für Studierende der Bildungsgänge Bachelor HES-SO Pflege sowie Bachelor HES-SO
-Physiotherapie unter Anwendung der geltenden interkantonalen Vereinbarungen und in Zusammenarbeit mit den Ausbildungsstätten fest. Sie
-gewährleistet die Finanzierung.
-1
+# 4 Sanktionen
 
-OdA Gesundheit und Soziales Wallis legt die Entschädigung für Lernende
-FaGe, FaBe und AGS fest. Die Finanzierung erfolgt durch die Institutionen,
-welche die Lernenden betreuen.
-2
+###### Art. 12 Sanktionen
 
-Die Dienststelle für Gesundheitswesen gibt für die Entschädigung von Studierenden der Bildungsgänge Transportsanitäter/in und Rettungssanitäter/in
-HF Empfehlungen ab. Die Finanzierung erfolgt durch die Institutionen, welche die Praktikanten betreuen.
-3
+<sup>1</sup> Das für das Gesundheitswesen zuständige Departement ist ermächtigt, die in Artikel 15 des Gesetzes vorgesehen Sanktionen auszusprechen.
 
-3
+# 5 Übergangsbestimmungen
 
-811.300
-Art. 9 *
+###### Art. 13 Übergangsbestimmungen
 
-Entschädigung für Studierende der Ausbildung Pflege HF
+<sup>1</sup> Der in Artikel 10 Absatz 1 festgelegte Toleranzwert gilt ab dem fünften Geschäftsjahr nach dem Inkrafttreten des Gesetzes.
 
-Die Dienststelle für Hochschulwesen gibt in Zusammenarbeit mit den
-betroffenen Institutionen Empfehlungen zur Entschädigungen der Studierenden der Ausbildung Pflege HF ab. Die Finanzierung erfolgt durch die Institutionen, welche die Studierenden betreuen.
-1
+<sup>2</sup> Während der Übergangsphase legt die Dienststelle für Gesundheitswesen nach Anhörung der kantonalen Evaluationskommission den Toleranzwert jedes Jahr und für jede Institution fest.
 
-Art. 10
+<sup>3</sup> Die Bestimmungen des Artikel 9 sollen zu Beginn des Schuljahres und akademischen Jahres 2022/2023 umgesetzt werden.
 
-Abgeltung der Institutionen
+CSW RO/AGS 2021-080
 
-Die Dienststelle für Hochschulwesen legt die Abgeltung der Institutionen für
-die Betreuung der Praktikanten Bachelor HES-SO Pflege und Bachelor
-HES-SO Physiotherapie und Ausbildung Pflege HF unter Anwendung der
-geltenden interkantonalen Vereinbarungen und in Zusammenarbeit mit den
-Ausbildungsstätten fest. Sie gewährleistet die Finanzierung inklusive für den
-Lernbereich HF Training und Transfer (LTT).
-1
+# Änderungstabelle - Nach Beschluss
 
-Die Dienststelle für Gesundheitswesen legt die Abgeltung der Institutionen
-für die Betreuung der Praktikanten und Lernenden der FaGe, FaBe, AGS,
-Transportsanitäter/in und Rettungssanitäter/in HF fest. Sie gewährleistet die
-Finanzierung.
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 16.06.2021 | 01.08.2021 | Erlass | Erstfassung | RO/AGS 2021-080 |
+| 16.06.2021 | 01.08.2022 | Art. 9 | eingefügt | RO/AGS 2021-080 |
+| 08.10.2025 | 01.01.2026 | Art. 2 Abs. 1, h) | geändert | RO/AGS 2025-096 |
+| 08.10.2025 | 01.01.2026 | Art. 2 Abs. 1, i) | eingefügt | RO/AGS 2025-096 |
+| 08.10.2025 | 01.01.2026 | Art. 2 Abs. 1, j) | eingefügt | RO/AGS 2025-096 |
+| 08.10.2025 | 01.01.2026 | Art. 2 Abs. 1, k) | eingefügt | RO/AGS 2025-096 |
+| 08.10.2025 | 01.01.2026 | Art. 2 Abs. 1, l) | eingefügt | RO/AGS 2025-096 |
 
-Art. 11
+# Änderungstabelle - Nach Artikel
 
-Ausgleichszahlung
-
-Der in Artikel 13 Absatz 3 des Gesetzes vorgesehene Toleranzwert wird
-auf 10 Prozent festgelegt.
-1
-
-Die Dienststelle für Gesundheitswesen ist zuständig für die Ausgleichszahlung. Zu diesem Zweck:
-2
-
-a)
-b)
-c)
-d)
-
-erhebt sie die notwendigen Daten;
-legt sie die Ausgleichszahlung nach Anhörung der kantonalen Evaluationskommission auf dem Beschlusswege fest;
-veranlasst sie die Eintreibung der fälligen Beträge;
-erstellt sie die Abrechnungen.
-
-Die einkassierten Beträge werden für die Finanzierung der Abgeltungen
-verwendet, die in Artikel 12 des Gesetzes vorgesehen ist. Sie werden proportional zu der Anzahl Ausbildungstage oder -wochen, die der Institution
-gemäss Artikel 7 Absatz 1 des Gesetzes zugewiesen wird, auf die betroffenen Berufe aufgeteilt.
-3
-
-4
-
-811.300
-4 Sanktionen
-Art. 12
-
-Sanktionen
-
-Das für das Gesundheitswesen zuständige Departement ist ermächtigt, die
-in Artikel 15 des Gesetzes vorgesehen Sanktionen auszusprechen.
-1
-
-5 Übergangsbestimmungen
-Art. 13
-
-Übergangsbestimmungen
-
-Der in Artikel 10 Absatz 1 festgelegte Toleranzwert gilt ab dem fünften Geschäftsjahr nach dem Inkrafttreten des Gesetzes.
-1
-
-Während der Übergangsphase legt die Dienststelle für Gesundheitswesen
-nach Anhörung der kantonalen Evaluationskommission den Toleranzwert jedes Jahr und für jede Institution fest.
-2
-
-Die Bestimmungen des Artikel 9 sollen zu Beginn des Schuljahres und
-akademischen Jahres 2022/2023 umgesetzt werden.
-3
-
-5
-
-811.300
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-16.06.2021
-16.06.2021
-
-6
-
-Inkrafttreten
-01.08.2021
-01.08.2022
-
-Element
-Erlass
-Art. 9
-
-Änderung
-Erstfassung
-eingefügt
-
-Quelle Publikation
-RO/AGS 2021-080
-RO/AGS 2021-080
-
-811.300
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 9
-
-Beschluss
-16.06.2021
-16.06.2021
-
-Inkrafttreten
-01.08.2021
-01.08.2022
-
-Änderung
-Erstfassung
-eingefügt
-
-Quelle Publikation
-RO/AGS 2021-080
-RO/AGS 2021-080
-
-7
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 16.06.2021 | 01.08.2021 | Erstfassung | RO/AGS 2021-080 |
+| Art. 2 Abs. 1, h) | 08.10.2025 | 01.01.2026 | geändert | RO/AGS 2025-096 |
+| Art. 2 Abs. 1, i) | 08.10.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-096 |
+| Art. 2 Abs. 1, j) | 08.10.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-096 |
+| Art. 2 Abs. 1, k) | 08.10.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-096 |
+| Art. 2 Abs. 1, l) | 08.10.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-096 |
+| Art. 9 | 16.06.2021 | 01.08.2022 | eingefügt | RO/AGS 2021-080 |
