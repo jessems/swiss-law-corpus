@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Verordnung vom 22. Mai 2002 über den freien Personenverkehr zwischen der Schweiz und der Europäischen Union und deren Mitgliedstaaten, zwischen der Schweiz und dem Vereinigten Königreich sowie unter den Mitgliedstaaten der Europäischen Freihandelsassoziation (Verordnung über den freien Personenverkehr, VFP)"
 short: "VFP"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2002-261-20250101-de-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2002-261-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den freien Personenverkehr zwischen der Schweiz und der Euro
 
 (Verordnung über den freien Personenverkehr, VFP)[^1]
 
-vom 22. Mai 2002 (Stand am 1. Januar 2025)
+vom 22. Mai 2002 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -72,75 +72,77 @@ verordnet:
 
 <sup>4</sup> Staatsangehörige der EU sowie der EFTA, die innerhalb eines Kalenderjahres insgesamt nicht länger als drei Monate in der Schweiz erwerbstätig sind, benötigen keine Kurzaufenthaltsbewilligung EU/EFTA.[^29]
 
-###### Art. 5[^30] Niederlassungsbewilligung EU/EFTA
+<sup>5</sup> Bei Temporärarbeit im Sinne von Artikel 27 Absatz 2 der Arbeitsvermittlungsverordnung vom 16. Januar 1991[^30] für eine Dauer von mehr als drei Monaten und weniger als einem Jahr über einen Verleiher mit Sitz in der Schweiz erhalten EU- und EFTA-Angehörige eine Kurzaufenthaltsbewilligung EU/EFTA für die Dauer des Einsatzes beim Einsatzbetrieb mit Sitz in der Schweiz.[^31]
 
-EU- und EFTA-Angehörige und ihre Familienangehörigen erhalten eine unbefristete Niederlassungsbewilligung EU/EFTA gestützt auf Artikel 34 AIG[^31] und die Artikel 60–63 VZAE[^32] sowie nach Massgabe der von der Schweiz abgeschlossenen Niederlassungsvereinbarungen.
+###### Art. 5[^32] Niederlassungsbewilligung EU/EFTA
 
-###### Art. 6[^33] Ausländerausweise
+EU- und EFTA-Angehörige und ihre Familienangehörigen erhalten eine unbefristete Niederlassungsbewilligung EU/EFTA gestützt auf Artikel 34 AIG[^33] und die Artikel 60–63 VZAE[^34] sowie nach Massgabe der von der Schweiz abgeschlossenen Niederlassungsvereinbarungen.
+
+###### Art. 6[^35] Ausländerausweise
 
 <sup>1</sup> EU- und EFTA-Angehörige und ihre Familienangehörigen sowie Dienstleistungserbringer nach Artikel 2 Absatz 3, die eine Bewilligung gestützt auf das Freizügigkeitsabkommen oder das EFTA-Übereinkommen besitzen, erhalten einen Ausländerausweis.
 
 <sup>2</sup> Der Ausländerausweis für den Nachweis der Niederlassungsbewilligung EU/EFTA wird zur Kontrolle mit einer Laufzeit von fünf Jahren ausgestellt. Er ist zwei Wochen vor Ende der Laufzeit der zuständigen Behörde zur Verlängerung vorzulegen.
 
-<sup>3</sup> Die Ausstellung und die Vorweisung der Ausländerausweise richten sich nach den Artikeln 71–72 VZAE[^34].
+<sup>3</sup> Die Ausstellung und die Vorweisung der Ausländerausweise richten sich nach den Artikeln 71–72 VZAE[^36].
 
-# 3. Abschnitt: Einreise, Anmelde- und Bewilligungsverfahren[^35]
+# 3. Abschnitt: Einreise, Anmelde- und Bewilligungsverfahren[^37]
 
-###### Art. 7[^36] Visumverfahren (Anhang I Art. 1 Freizügigkeitsabkommen und Anhang K Art. 1 EFTA-Übereinkommen)
+###### Art. 7[^38] Visumverfahren (Anhang I Art. 1 Freizügigkeitsabkommen und Anhang K Art. 1 EFTA-Übereinkommen)
 
-Für Familienangehörige von Staatsangehörigen der EU oder der EFTA und Dienstleistungserbringerinnen und Dienstleistungserbringer nach Artikel 2 Absatz 3, die nicht die Staatsangehörigkeit eines Mitgliedstaates der EU oder der EFTA besitzen, gelten die Bestimmungen über die Visumpflicht der Artikel 8 und 9 der Verordnung vom 15. August 2018[^37] über die Einreise und die Visumerteilung. Das Visum wird erteilt, wenn die Voraussetzungen für die Erteilung einer Kurzaufenthalts- oder Aufenthaltsbewilligung EU/EFTA nach den Bestimmungen des Freizügigkeitsabkommens oder des EFTA-Übereinkommens erfüllt sind.
+Für Familienangehörige von Staatsangehörigen der EU oder der EFTA und Dienstleistungserbringerinnen und Dienstleistungserbringer nach Artikel 2 Absatz 3, die nicht die Staatsangehörigkeit eines Mitgliedstaates der EU oder der EFTA besitzen, gelten die Bestimmungen über die Visumpflicht der Artikel 8 und 9 der Verordnung vom 15. August 2018[^39] über die Einreise und die Visumerteilung. Das Visum wird erteilt, wenn die Voraussetzungen für die Erteilung einer Kurzaufenthalts- oder Aufenthaltsbewilligung EU/EFTA nach den Bestimmungen des Freizügigkeitsabkommens oder des EFTA-Übereinkommens erfüllt sind.
 
-###### Art. 8[^38]
+###### Art. 8[^40]
 
 ###### Art. 9 Anmelde- und Bewilligungsverfahren (Anhang I Art. 1 Abs. 1 und 27 Abs. 2 i. V. m. Art. 10 Abs. 2c und 4c Freizügigkeitsabkommen)
 
-<sup>1</sup> Für die Anmelde- und Bewilligungsverfahren gelten die Artikel 10–15 AIG sowie die Artikel 9, 10, 12, 13, 15 und 16 VZAE[^39].[^40]
+<sup>1</sup> Für die Anmelde- und Bewilligungsverfahren gelten die Artikel 10–15 AIG sowie die Artikel 9, 10, 12, 13, 15 und 16 VZAE[^41].[^42]
 
-<sup>1bis</sup> Bei einem Stellenantritt in der Schweiz bis zu drei Monaten innerhalb eines Kalenderjahres oder bei einer Dienstleistungserbringung durch eine selbstständige Dienstleistungserbringerin oder einen selbstständigen Dienstleistungserbringer bis zu 90 Arbeitstagen innerhalb eines Kalenderjahres gilt sinngemäss das Anmeldeverfahren (Meldepflicht, Verfahren, Angaben, Fristen) nach Artikel 6 des Bundesgesetzes vom 8. Oktober 1999[^41] über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und nach Artikel 6 der Verordnung vom 21. Mai 2003[^42] über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer. Der Lohn muss nicht gemeldet werden. Bei einem Stellenantritt in der Schweiz bis zu drei Monaten innerhalb eines Kalenderjahres muss die Meldung spätestens am Tag vor Beginn der Tätigkeit erfolgen.[^43] [^44]
+<sup>1bis</sup> Bei einem Stellenantritt in der Schweiz bis zu drei Monaten innerhalb eines Kalenderjahres oder bei einer Dienstleistungserbringung durch eine selbstständige Dienstleistungserbringerin oder einen selbstständigen Dienstleistungserbringer bis zu 90 Arbeitstagen innerhalb eines Kalenderjahres gilt sinngemäss das Anmeldeverfahren (Meldepflicht, Verfahren, Angaben, Fristen) nach Artikel 6 des Bundesgesetzes vom 8. Oktober 1999[^43] über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und nach Artikel 6 der Verordnung vom 21. Mai 2003[^44] über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer. Der Lohn muss nicht gemeldet werden. Bei einem Stellenantritt in der Schweiz bis zu drei Monaten innerhalb eines Kalenderjahres muss die Meldung spätestens am Tag vor Beginn der Tätigkeit erfolgen.[^45] [^46]
 
-<sup>1ter</sup> Artikel 6 Absatz 4 des Bundesgesetzes vom 8. Oktober 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer gilt für die Weiterleitung der Meldung an die kantonale tripartite Kommission sowie gegebenenfalls an die durch den allgemein verbindlich erklärten Gesamtarbeitsvertrag eingesetzte paritätische Kommission (Art. 9 Abs. 1<sup>bis</sup> erster Satz VEP) sinngemäss.[^45]
+<sup>1ter</sup> Artikel 6 Absatz 4 des Bundesgesetzes vom 8. Oktober 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer gilt für die Weiterleitung der Meldung an die kantonale tripartite Kommission sowie gegebenenfalls an die durch den allgemein verbindlich erklärten Gesamtarbeitsvertrag eingesetzte paritätische Kommission (Art. 9 Abs. 1<sup>bis</sup> erster Satz VEP) sinngemäss.[^47]
 
-<sup>2</sup> Für die Meldungen der Kantone und Gemeinden gilt Artikel 5 der ZEMIS-Verordnung vom 12. April 2006[^46].[^47]
+<sup>2</sup> Für die Meldungen der Kantone und Gemeinden gilt Artikel 5 der ZEMIS-Verordnung vom 12. April 2006[^48].[^49]
 
-<sup>3</sup> Grenzgängerinnen und Grenzgänger haben einen Stellenwechsel bei der am Arbeitsort zuständigen Behörde zu melden. Die Meldung muss vor dem Stellenantritt erfolgen.[^48]
+<sup>3</sup> Grenzgängerinnen und Grenzgänger haben einen Stellenwechsel bei der am Arbeitsort zuständigen Behörde zu melden. Die Meldung muss vor dem Stellenantritt erfolgen.[^50]
 
 <sup>4</sup> Grenzgängerinnen und Grenzgänger, die sich während der Woche in der Schweiz aufhalten, haben sich bei der an ihrem Aufenthaltsort zuständigen Behörde anzumelden. Absatz 1 gilt sinngemäss.
 
-# 4. Abschnitt: Aufenthalt mit Erwerbstätigkeit[^49]
+# 4. Abschnitt: Aufenthalt mit Erwerbstätigkeit[^51]
 
-###### Art. 10 und 11[^50]
+###### Art. 10 und 11[^52]
 
-###### Art. 12[^51] Ausnahmen von den Höchstzahlen[^52]
+###### Art. 12[^53] Ausnahmen von den Höchstzahlen[^54]
 
-<sup>1–3</sup> …[^53]
+<sup>1–3</sup> …[^55]
 
 <sup>4</sup> Liechtensteinische Landesbürgerinnen und Landesbürger sind von den Höchstzahlen ausgenommen.
 
 # 5. Abschnitt: Erbringung von grenzüberschreitenden Dienstleistungen
 
-###### Art. 13[^54] Dienstleistungen im Rahmen eines Dienstleistungsabkommens (Art. 5 Freizügigkeitsabkommen und Art. 5 Anhang K EFTA-Übereinkommen)
+###### Art. 13[^56] Dienstleistungen im Rahmen eines Dienstleistungsabkommens (Art. 5 Freizügigkeitsabkommen und Art. 5 Anhang K EFTA-Übereinkommen)
 
-Personen, die grenzüberschreitende Dienstleistungen im Rahmen eines Dienstleistungsabkommens zwischen der Schweiz und der EU[^55] oder der EFTA erbringen, benötigen bis zu einem Aufenthalt von 90 Arbeitstagen im Kalenderjahr keine Kurzaufenthaltsbewilligung EU/EFTA. Übersteigt die Dauer der Dienstleistung 90 Arbeitstage, erhalten sie für die Dauer der Dienstleistung eine Kurzaufenthalts‑ oder Aufenthaltsbewilligung EU/EFTA.
+Personen, die grenzüberschreitende Dienstleistungen im Rahmen eines Dienstleistungsabkommens zwischen der Schweiz und der EU[^57] oder der EFTA erbringen, benötigen bis zu einem Aufenthalt von 90 Arbeitstagen im Kalenderjahr keine Kurzaufenthaltsbewilligung EU/EFTA. Übersteigt die Dauer der Dienstleistung 90 Arbeitstage, erhalten sie für die Dauer der Dienstleistung eine Kurzaufenthalts‑ oder Aufenthaltsbewilligung EU/EFTA.
 
-###### Art. 14[^56] Dienstleistungen bis 90 Arbeitstage
+###### Art. 14[^58] Dienstleistungen bis 90 Arbeitstage
 
 <sup>1</sup> Besteht kein Dienstleistungsabkommen, so benötigen EU- und EFTA-Angehörige und Dienstleistungserbringer nach Artikel 2 Absatz 3 zur Erbringung einer grenzüberschreitenden Dienstleistung keine Kurzaufenthaltsbewilligung EU/EFTA, wenn ihr Aufenthalt 90 Arbeitstage im Kalenderjahr nicht übersteigt.
 
-<sup>2</sup> …[^57]
+<sup>2</sup> …[^59]
 
 ###### Art. 15 Dienstleistungen über 90 Arbeitstagen (Art. 20 Anhang I Freizügigkeitsabkommen <br> und Art. 19 Anhang K Anlage 1 EFTA-Übereinkommen)
 
-<sup>1</sup> Besteht kein Dienstleistungsabkommen und übersteigt die Dauer der Dienstleistung 90 Arbeitstage, so kann EU- und EFTA-Angehörigen sowie den Personen nach Artikel 2 Absatz 3 eine Kurzaufenthalts- oder eine Aufenthaltsbewilligung EU/EFTA nach Artikel 4 für die Dauer der Dienstleistung erteilt werden.[^58]
+<sup>1</sup> Besteht kein Dienstleistungsabkommen und übersteigt die Dauer der Dienstleistung 90 Arbeitstage, so kann EU- und EFTA-Angehörigen sowie den Personen nach Artikel 2 Absatz 3 eine Kurzaufenthalts- oder eine Aufenthaltsbewilligung EU/EFTA nach Artikel 4 für die Dauer der Dienstleistung erteilt werden.[^60]
 
-<sup>2</sup> Für die Zulassung kommen die Bestimmungen des AIG und der VZAE[^59] zur Anwendung.[^60]
+<sup>2</sup> Für die Zulassung kommen die Bestimmungen des AIG und der VZAE[^61] zur Anwendung.[^62]
 
 # 6. Abschnitt: Aufenthalt ohne Erwerbstätigkeit
 
 ###### Art. 16 Finanzielle Mittel (Art. 24 Anhang I Freizügigkeitsabkommen <br> und Art. 23 Anhang K EFTA-Übereinkommen)
 
-<sup>1</sup> Die finanziellen Mittel von EU- und EFTA-Angehörigen sowie ihren Familienangehörigen sind ausreichend, wenn sie die Fürsorgeleistungen übersteigen, die einem schweizerischen Antragsteller oder einer schweizerischen Antragstellerin und allenfalls seinen oder ihren Familienangehörigen aufgrund der persönlichen Situation nach Massgabe der Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe (SKOS-Richtlinien)[^61] gewährt werden.
+<sup>1</sup> Die finanziellen Mittel von EU- und EFTA-Angehörigen sowie ihren Familienangehörigen sind ausreichend, wenn sie die Fürsorgeleistungen übersteigen, die einem schweizerischen Antragsteller oder einer schweizerischen Antragstellerin und allenfalls seinen oder ihren Familienangehörigen aufgrund der persönlichen Situation nach Massgabe der Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe (SKOS-Richtlinien)[^63] gewährt werden.
 
-<sup>2</sup> Die finanziellen Mittel sind für rentenberechtigte EU- und EFTA-Angehörige sowie ihre Familienangehörigen ausreichend, wenn sie den Betrag übersteigen, der einen schweizerischen Antragsteller oder eine schweizerische Antragstellerin und allenfalls seine oder ihre Familienangehörigen zum Bezug von Ergänzungsleistungen nach dem Bundesgesetz vom 19. März 1965[^62] über Ergänzungsleistungen zur Alters‑, Hinterlassenen- und Invalidenversicherung berechtigt.
+<sup>2</sup> Die finanziellen Mittel sind für rentenberechtigte EU- und EFTA-Angehörige sowie ihre Familienangehörigen ausreichend, wenn sie den Betrag übersteigen, der einen schweizerischen Antragsteller oder eine schweizerische Antragstellerin und allenfalls seine oder ihre Familienangehörigen zum Bezug von Ergänzungsleistungen nach dem Bundesgesetz vom 19. März 1965[^64] über Ergänzungsleistungen zur Alters‑, Hinterlassenen- und Invalidenversicherung berechtigt.
 
 ###### Art. 17 Erneuerung der Aufenthaltsbewilligung EU/EFTA (Art. 24 Anhang I Freizügigkeitsabkommen <br> und Art. 23 Anhang K Anlage 1 EFTA-Übereinkommen)
 
@@ -150,7 +152,7 @@ Die zuständigen Behörden können bei Aufenthalten ohne Erwerbstätigkeit schon
 
 <sup>1</sup> EU- und EFTA-Angehörige benötigen zur Stellensuche bis zu einem Aufenthalt von drei Monaten keine Bewilligung.
 
-<sup>2</sup> Sie erhalten für eine länger dauernde Stellensuche eine Kurzaufenthaltsbewilligung EU/EFTA mit einer Gültigkeitsdauer von drei Monaten im Kalenderjahr, sofern sie über die für den Unterhalt notwendigen finanziellen Mittel verfügen.[^63]
+<sup>2</sup> Sie erhalten für eine länger dauernde Stellensuche eine Kurzaufenthaltsbewilligung EU/EFTA mit einer Gültigkeitsdauer von drei Monaten im Kalenderjahr, sofern sie über die für den Unterhalt notwendigen finanziellen Mittel verfügen.[^65]
 
 <sup>3</sup> Diese Bewilligung kann bis zu einem Jahr verlängert werden, sofern die EU- und EFTA-Angehörigen Suchbemühungen nachweisen und begründete Aussicht auf eine Beschäftigung besteht.
 
@@ -166,7 +168,7 @@ Sind die Voraussetzungen für eine Zulassung zu einem Aufenthalt ohne Erwerbstä
 
 # 7. Abschnitt: …
 
-###### Art. 21[^64]
+###### Art. 21[^66]
 
 # 8. Abschnitt: Ausgestaltung des Verbleiberechts (Art. 4 Anhang I Freizügigkeitsabkommen und Art. 4 Anhang K Anlage 1 <br>EFTA-Übereinkommen)
 
@@ -176,13 +178,13 @@ EU- oder EFTA-Angehörige oder ihre Familienangehörigen, die nach den Bestimmun
 
 # 9. Abschnitt: Beendigung der Anwesenheit, Fernhalte- und Entfernungsmassnahmen
 
-###### Art. 23 Wegfall der Voraussetzungen für das Aufenthaltsrecht (Anhang I Art. 6 Abs. 6 Freizügigkeitsabkommen <br> und Anhang K Anlage 1 Art. 6 Abs. 6 EFTA-Übereinkommen)[^65]
+###### Art. 23 Wegfall der Voraussetzungen für das Aufenthaltsrecht (Anhang I Art. 6 Abs. 6 Freizügigkeitsabkommen <br> und Anhang K Anlage 1 Art. 6 Abs. 6 EFTA-Übereinkommen)[^67]
 
 <sup>1</sup> Kurzaufenthalts-, Aufenthaltsbewilligungen EU/EFTA und Grenzgängerbewilligungen EU/EFTA können widerrufen oder nicht verlängert werden, wenn die Voraussetzungen für ihre Erteilung nicht mehr erfüllt sind.
 
-<sup>2</sup> Für die Niederlassungsbewilligung EU/EFTA gilt Artikel 63 AIG.[^66]
+<sup>2</sup> Für die Niederlassungsbewilligung EU/EFTA gilt Artikel 63 AIG.[^68]
 
-###### Art. 24[^67] Anordnung der Entfernungs- oder Fernhaltemassnahmen (Art. 5 Anhang I Freizügigkeitsabkommen <br> und Art. 5 Anhang K Anlage 1 EFTA-Übereinkommen)
+###### Art. 24[^69] Anordnung der Entfernungs- oder Fernhaltemassnahmen (Art. 5 Anhang I Freizügigkeitsabkommen <br> und Art. 5 Anhang K Anlage 1 EFTA-Übereinkommen)
 
 Die von den zuständigen Behörden des Bundes oder der Kantone jeweils verfügten Entfernungs- oder Fernhaltemassnahmen nach den Artikeln 60–68 AIG gelten für das ganze Gebiet der Schweiz.
 
@@ -196,32 +198,32 @@ Für Fernhalte- und Entfernungsmassnahmen ist nach einem Kantonswechsel der neue
 
 Bewilligungen nach dieser Verordnung werden von den zuständigen kantonalen Behörden erteilt.
 
-###### Art. 27[^68]
+###### Art. 27[^70]
 
 ###### Art. 28 Kontrolle der Bewilligungen
 
-Die Kontrolle der Bewilligungen von EU- und EFTA-Angehörigen durch das Staatssekretariat für Migration (SEM)[^69] richtet sich nach Artikel 99 AIG sowie den Artikeln 83 und 85 VZAE[^70].[^71]
+Die Kontrolle der Bewilligungen von EU- und EFTA-Angehörigen durch das Staatssekretariat für Migration (SEM)[^71] richtet sich nach Artikel 99 AIG sowie den Artikeln 83 und 85 VZAE[^72].[^73]
 
-###### Art. 29[^72] Zuständigkeit des SEM
+###### Art. 29[^74] Zuständigkeit des SEM
 
 Das SEM ist zuständig für:
 
 - a. die Zustimmung zu erstmaligen Aufenthaltsbewilligungen und Verlängerungen für EU- und EFTA-Angehörige ohne Erwerbstätigkeit nach Artikel 20;
 - b. die Kontrolle der Bewilligungen nach Artikel 28.
 
-###### Art. 30[^73]
+###### Art. 30[^75]
 
 # 11. Abschnitt: …
 
-###### Art. 31[^74]
+###### Art. 31[^76]
 
-# 12. Abschnitt: Strafbestimmungen und administrative Sanktionen[^75]
+# 12. Abschnitt: Strafbestimmungen und administrative Sanktionen[^77]
 
-###### Art. 32[^76] Administrative Sanktionen[^77]
+###### Art. 32[^78] Administrative Sanktionen[^79]
 
 Die administrativen Sanktionen richten sich nach Artikel 122 AIG.
 
-###### Art. 32a[^78] Strafbestimmungen
+###### Art. 32a[^80] Strafbestimmungen
 
 <sup>1</sup> Mit einer Busse bis zu 5000 Franken wird bestraft, wer vorsätzlich oder fahrlässig die Meldepflicht nach Artikel 9 Absatz 1<sup>bis</sup> verletzt.
 
@@ -237,7 +239,7 @@ Das SEM beaufsichtigt den Vollzug dieser Verordnung.
 
 ###### Art. 34
 
-Die Verordnung vom 23. Mai 2001[^79] über die Einführung des freien Personenverkehrs wird aufgehoben.
+Die Verordnung vom 23. Mai 2001[^81] über die Einführung des freien Personenverkehrs wird aufgehoben.
 
 # 15. Abschnitt: Änderung bisherigen Rechts
 
@@ -245,7 +247,7 @@ Die Verordnung vom 23. Mai 2001[^79] über die Einführung des freien Personenve
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^80]
+…[^82]
 
 # 16. Abschnitt: Übergangsbestimmungen
 
@@ -259,7 +261,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 Für Verfahren, die bei Inkrafttreten dieser Verordnung hängig sind, gilt das neue Recht.
 
-###### Art. 38[^81]
+###### Art. 38[^83]
 
 # 17. Abschnitt: Inkrafttreten
 
@@ -296,55 +298,57 @@ Diese Verordnung tritt am 1. Juni 2002 in Kraft.
 [^27]: Fassung gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 827).
 [^28]: Eingefügt durch Ziff. I der V vom 2. Mai 2007 (AS 2007 2231). Aufgehoben durch Ziff. I der V vom 3. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 827).
 [^29]: Eingefügt durch Ziff. I der V vom 18. Febr. 2004 (AS 2004 1569). Fassung gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 827).
-[^30]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5533).
-[^31]: Ausdruck gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4565). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^32]: SR 142.201
-[^33]: Fassung gemäss Anhang Ziff. 1 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
+[^30]: SR 823.111
+[^31]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 839).
+[^32]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5533).
+[^33]: Ausdruck gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4565). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^34]: SR 142.201
-[^35]: Fassung gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 827).
-[^36]: Fassung gemäss Art. 69 Abs. 2 Ziff. 1 der V vom 15. Aug. 2018 über die Einreise und Visumerteilung, in Kraft seit 15. Sept. 2018 (AS 2018 3087).
-[^37]: SR 142.204
-[^38]: Aufgehoben durch Ziff. I der V vom 27. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 748).
-[^39]: SR 142.201
-[^40]: Fassung gemäss Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009 (AS 2009 1825).
-[^41]: SR 823.20
-[^42]: SR 823.201
-[^43]: Fassung des Satzes gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 827).
-[^44]: Eingefügt durch Ziff. I der V vom 13. März 2009 (AS 2009 1825). Fassung gemäss Anhang Ziff. 1 der V vom vom 16. April 2013, in Kraft seit 15. Mai 2013 (AS 2013 1259).
-[^45]: Eingefügt durch Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009 (AS 2009 1825).
-[^46]: SR 142.513
-[^47]: Fassung gemäss Anhang 3 Ziff. 2 der V vom 12. April 2006 über das Zentrale Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (AS 2006 1945).
-[^48]: Fassung gemäss Anhang Ziff. 1 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
-[^49]: Fassung gemäss Ziff. I der V vom 24. April 2013 (Aufrechterhaltung Kontingente B-Bewilligungen EU-8), in Kraft seit 1. Mai 2013 (AS 2013 1247).
-[^50]: Aufgehoben durch Ziff. I der V vom 27. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 748).
-[^51]: Fassung gemäss Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 722).
-[^52]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 748).
-[^53]: Aufgehoben durch Ziff. I der V vom 27. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 748).
-[^54]: Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. Juni 2004 (AS 2004 1569).
-[^55]: Mitgliedstaaten im Zeitpunkt der Unterzeichnung des Freizügigkeitsabkommens vom 21. Juni 1999.
-[^56]: Fassung gemäss Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. April 2006 (AS 2006 923).
-[^57]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 827).
-[^58]: Fassung gemäss Ziff. I der V vom 30. März 2011, in Kraft seit 1. Mai 2011 (AS 2011 1371).
-[^59]: SR 142.201
-[^60]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5533).
-[^61]: Zu beziehen bei der Schweizerischen Konferenz für Sozialhilfe (SKOS), Mühlenplatz 3, 3000 Bern 13.
-[^62]: [AS 1965 537; 1971 32; 1972 2483 Ziff. III; 1974 1589 Ziff. II; 1978 391 Ziff. II 2; 1985 2017; 1986 699; 1996 2466 Anhang Ziff. 4; 1997 2952; 2000 2687; 2002 701 Ziff. I 6, 3371 Anhang Ziff. 9, 3453; 2003 3837 Anhang Ziff. 4; 2006 979 Art. 2 Ziff. 8. AS 2007 6055 Art. 35]. Siehe heute: das BG vom 6. Okt. 2006 (SR 831.30).
-[^63]: Fassung gemäss Ziff. I der V vom 13. März 2015, in Kraft seit 1. April 2015 (AS 2015 849).
-[^64]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 827).
-[^65]: Fassung gemäss Ziff. I der V vom 30. März 2011, in Kraft seit 1. Mai 2011 (AS 2011 1371).
-[^66]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5533).
-[^67]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5533).
-[^68]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 827).
-[^69]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^70]: SR 142.201
-[^71]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5533).
-[^72]: Fassung gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 827).
-[^73]: Aufgehoben durch Ziff. II der V vom 20. Nov. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3985).
-[^74]: Aufgehoben durch Ziff. II 3 der V über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
-[^75]: Fassung gemäss Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009 (AS 2009 1825).
-[^76]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5533).
-[^77]: Eingefügt durch Anhang Ziff. 1 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
-[^78]: Eingefügt durch Ziff. I der V vom 13. März 2009 (AS 2009 1825). Fassung gemäss Anhang Ziff. 1 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
-[^79]: [AS 2002 1729]
-[^80]: Die Änderungen können unter AS 2002 1741 konsultiert werden.
-[^81]: Aufgehoben durch Ziff. I der V vom 27. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 748).
+[^35]: Fassung gemäss Anhang Ziff. 1 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
+[^36]: SR 142.201
+[^37]: Fassung gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 827).
+[^38]: Fassung gemäss Art. 69 Abs. 2 Ziff. 1 der V vom 15. Aug. 2018 über die Einreise und Visumerteilung, in Kraft seit 15. Sept. 2018 (AS 2018 3087).
+[^39]: SR 142.204
+[^40]: Aufgehoben durch Ziff. I der V vom 27. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 748).
+[^41]: SR 142.201
+[^42]: Fassung gemäss Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009 (AS 2009 1825).
+[^43]: SR 823.20
+[^44]: SR 823.201
+[^45]: Fassung des Satzes gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 827).
+[^46]: Eingefügt durch Ziff. I der V vom 13. März 2009 (AS 2009 1825). Fassung gemäss Anhang Ziff. 1 der V vom vom 16. April 2013, in Kraft seit 15. Mai 2013 (AS 2013 1259).
+[^47]: Eingefügt durch Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009 (AS 2009 1825).
+[^48]: SR 142.513
+[^49]: Fassung gemäss Anhang 3 Ziff. 2 der V vom 12. April 2006 über das Zentrale Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (AS 2006 1945).
+[^50]: Fassung gemäss Anhang Ziff. 1 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
+[^51]: Fassung gemäss Ziff. I der V vom 24. April 2013 (Aufrechterhaltung Kontingente B-Bewilligungen EU-8), in Kraft seit 1. Mai 2013 (AS 2013 1247).
+[^52]: Aufgehoben durch Ziff. I der V vom 27. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 748).
+[^53]: Fassung gemäss Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 722).
+[^54]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 748).
+[^55]: Aufgehoben durch Ziff. I der V vom 27. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 748).
+[^56]: Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. Juni 2004 (AS 2004 1569).
+[^57]: Mitgliedstaaten im Zeitpunkt der Unterzeichnung des Freizügigkeitsabkommens vom 21. Juni 1999.
+[^58]: Fassung gemäss Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. April 2006 (AS 2006 923).
+[^59]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 827).
+[^60]: Fassung gemäss Ziff. I der V vom 30. März 2011, in Kraft seit 1. Mai 2011 (AS 2011 1371).
+[^61]: SR 142.201
+[^62]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5533).
+[^63]: Zu beziehen bei der Schweizerischen Konferenz für Sozialhilfe (SKOS), Mühlenplatz 3, 3000 Bern 13.
+[^64]: [AS 1965 537; 1971 32; 1972 2483 Ziff. III; 1974 1589 Ziff. II; 1978 391 Ziff. II 2; 1985 2017; 1986 699; 1996 2466 Anhang Ziff. 4; 1997 2952; 2000 2687; 2002 701 Ziff. I 6, 3371 Anhang Ziff. 9, 3453; 2003 3837 Anhang Ziff. 4; 2006 979 Art. 2 Ziff. 8. AS 2007 6055 Art. 35]. Siehe heute: das BG vom 6. Okt. 2006 (SR 831.30).
+[^65]: Fassung gemäss Ziff. I der V vom 13. März 2015, in Kraft seit 1. April 2015 (AS 2015 849).
+[^66]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 827).
+[^67]: Fassung gemäss Ziff. I der V vom 30. März 2011, in Kraft seit 1. Mai 2011 (AS 2011 1371).
+[^68]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5533).
+[^69]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5533).
+[^70]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 827).
+[^71]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^72]: SR 142.201
+[^73]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5533).
+[^74]: Fassung gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 827).
+[^75]: Aufgehoben durch Ziff. II der V vom 20. Nov. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3985).
+[^76]: Aufgehoben durch Ziff. II 3 der V über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+[^77]: Fassung gemäss Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009 (AS 2009 1825).
+[^78]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5533).
+[^79]: Eingefügt durch Anhang Ziff. 1 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
+[^80]: Eingefügt durch Ziff. I der V vom 13. März 2009 (AS 2009 1825). Fassung gemäss Anhang Ziff. 1 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
+[^81]: [AS 2002 1729]
+[^82]: Die Änderungen können unter AS 2002 1741 konsultiert werden.
+[^83]: Aufgehoben durch Ziff. I der V vom 27. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 748).
