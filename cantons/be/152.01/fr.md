@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/253358/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256999/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 sur l'organisation du Conseil-exécutif et de l'administration (Loi
 d'organisation, LOCA)
-du 20.06.1995 (état au 01.01.2024)
+du 20.06.1995 (état au 01.01.2026)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -500,28 +500,10 @@ des experts ou expertes ou des personnes représentant des groupes de population
 Les sensibilités spécifiques de la minorité francophone seront également
 prises en compte.
 
-2.3 Districts *
-Art. 38
-1
-…*
-2
+2.3 … *
+Art. 38–39 *
 
-Le territoire cantonal se subdivise en 26 districts: Aarberg, Aarwangen, BasSimmental, Berne, Berthoud, Bienne, Büren, Cerlier, Courtelary, Fraubrunnen,
-Frutigen, Gessenay, Haut-Simmental, Interlaken, Konolfingen, Laupen, Moutier, La Neuveville, Nidau, Oberhasli, Schwarzenburg, Seftigen, Signau,
-Thoune, Trachselwald, Wangen.
-3
-
-L’appartenance des communes à un district et l’orthographe officielle de leurs
-noms sont définies à l’annexe 1. *
-4
-
-Le Conseil-exécutif procède aux adaptations de l’annexe requises suite à la
-création, à la suppression ou à la fusion de communes. Il adapte l’annexe lorsqu’il approuve le changement de nom d’une commune. *
-5
-
-…*
-
-Art. 39 * …
+…
 
 2.4 Administration cantonale décentralisée *
 Art. 39a *
@@ -529,30 +511,31 @@ Régions administratives et arrondissements administratifs
 1
 Les régions administratives et les arrondissements administratifs sont les
 subdivisions administratives décentralisées ordinaires du canton.
+2
+
+Les régions administratives comprennent chacune un ou plusieurs arrondissements administratifs. Elles constituent les zones de compétence des bureaux du registre foncier et des offices des poursuites et des faillites, excepté
+pour les offices des poursuites et des faillites du Jura bernois et du Seeland. *
+3
+
+Le territoire cantonal est subdivisé comme suit en cinq régions administratives avec leurs arrondissements administratifs:
+a
+b
+c
+d
+
+région administrative du Jura bernois: arrondissement administratif du Jura bernois;
+région administrative du Seeland: arrondissements administratifs de
+Biel/Bienne et du Seeland;
+région administrative de l’Emmental et de la Haute-Argovie: arrondissements administratifs de l’Emmental et de la Haute-Argovie;
+région administrative de Berne-Mittelland: arrondissement administratif de
+Berne-Mittelland;
 
 11
 
 152.01
 
-2
-
-Les régions administratives comprennent chacune un ou plusieurs arrondissements administratifs et constituent les zones de compétence des bureaux du
-registre foncier et des offices des poursuites et des faillites. *
-3
-
-Le territoire cantonal est subdivisé comme suit en cinq régions administratives avec leurs arrondissements administratifs:
-a
-
-région administrative du Jura bernois: arrondissement administratif du Jura bernois;
-b
-région administrative du Seeland: arrondissements administratifs de
-Biel/Bienne et du Seeland;
-c
-région administrative de l’Emmental et de la Haute-Argovie: arrondissements administratifs de l’Emmental et de la Haute-Argovie;
-d
-région administrative de Berne-Mittelland: arrondissement administratif de
-Berne-Mittelland;
 e
+
 région administrative de l’Oberland: arrondissements administratifs de
 Thoune, du Haut-Simmental et de Gessenay, de Frutigen et du Bas-Simmental, et d’Interlaken-Oberhasli.
 4
@@ -576,16 +559,12 @@ Dans la région administrative bilingue du Seeland ainsi que dans l’arrondisse
 
 Si plusieurs personnes participent à une procédure, la langue utilisée est celle
 de la majorité des parties.
-
-152.01
 3
 
 a
 b
 c
 d
-
-12
 
 La langue utilisée est
 en procédure administrative et en procédure de justice administrative, la
@@ -600,6 +579,10 @@ en procédure pénale, la langue de la personne inculpée.
 Art. 40a *
 1
 Le Contrôle des finances est une unité administrative indépendante conformément à la législation sur le Contrôle des finances. *
+
+152.01
+
+12
 
 3 Dispositions diverses
 3.1 Procédure de consultation et élaboration d'actes législatifs
@@ -627,11 +610,6 @@ Art. 42 Garantie de l'autonomie communale
 Dans toutes les affaires législatives qu'il soumet au Grand Conseil et dans
 ses ordonnances, le Conseil-exécutif examine s'il est accordé aux communes
 la plus grande liberté de décision possible.
-
-13
-
-152.01
-
 Art. 43 Ordonnances des Directions
 1
 Les Directions peuvent à titre exceptionnel être autorisées par la loi à édicter
@@ -650,15 +628,21 @@ Art. 44 * Ordonnances exploratoires
 1
 Le Conseil-exécutif peut édicter des ordonnances exploratoires si
 a
+b
 
 les réglementations servent à tester de nouvelles tâches, des tâches modifiées ou de nouvelles formes d’action de l’administration, de nouveaux
 processus de travail et de nouveaux modes d’organisation;
-b
 l’ordonnance est édictée dans le cadre d’un projet-pilote encadré ou d’un
 projet de réforme;
+
+13
+
+152.01
+
 c
-les essais font l’objet d’un controlling et d’une évaluation et si
 d
+
+les essais font l’objet d’un controlling et d’une évaluation et si
 l’ordonnance est en vigueur pour une durée maximale de cinq ans.
 2
 Les ordonnances exploratoires contiennent des dispositions concernant
@@ -686,10 +670,6 @@ Aussitôt qu’il édicte une ordonnance exploratoire, le Conseil-exécutif en i
 Le Grand Conseil peut, sur proposition du Conseil-exécutif, prolonger une
 seule fois la validité d’une ordonnance exploratoire de trois ans au maximum.
 
-152.01
-
-14
-
 3.2 Incompatibilités, liens de parenté et d'alliance
 Art. 45 Incompatibilités
 1
@@ -708,11 +688,21 @@ a
 b
 c*
 
+5)
+
 parents et enfants, grand-parents et petits-enfants,
 frères et sœurs,
 époux, époux divorcés, partenaires enregistrés, personnes dont le partenariat enregistré a été dissous, personnes menant de fait une vie de
 couple, beaux-parents et beaux-enfants, parents par alliance en ligne collatérale au 2e degré.
+
+RSB 101.1
+
+152.01
+
+14
+
 2
+
 De même, les personnes dont les liens de parenté ou d'alliance sont définis
 au 1er alinéa ne peuvent occuper simultanément des postes placés dans un
 rapport hiérarchique de subordination directe dans l'administration cantonale.
@@ -728,15 +718,6 @@ d'Etat ou de la Direction dont le champ d'activité est concerné par l'objet du
 L'acceptation d'une transaction et le désistement ou l'acquiescement nécessitent l'approbation de la Direction compétente ou de la Chancellerie d'Etat,
 dans les limites de leur compétence en matière d'autorisation de dépenses.
 Pour les montants plus importants, le Conseil-exécutif statue souverainement.
-
-5)
-
-RSB 101.1
-
-15
-
-152.01
-
 Art. 48 Représentants et représentantes du canton
 1
 Au sein d'organes de personnes morales et de commissions de surveillance,
@@ -767,6 +748,10 @@ dûment motivés, faire certifier certaines unités administratives ou certains 
 
 Le Conseil-exécutif peut régler les détails par voie d‘ordonnance.
 
+15
+
+152.01
+
 Art. 48b *
 Sondages
 1
@@ -778,11 +763,6 @@ Benchmarking
 Pour évaluer les prestations et la qualité des prestations de l’administration,
 les Directions et les offices peuvent effectuer des comparaisons des prestations à la fois au sein de l’administration cantonale et avec des services
 d’autres administrations ou participer à des comparaisons de prestations réalisées par des tiers.
-
-152.01
-
-16
-
 Art. 48d *
 Traitement de données personnelles résultant de l’utilisation
 de l’infrastructure électronique
@@ -811,17 +791,17 @@ f * les détails de la réglementation relative à l’usage des langues dans l�
 g * les principes régissant les activités des services cantonaux sur le marché
 pour l’exploitation marginale du patrimoine administratif,
 h * l’assurance-qualité des activités de l’administration.
+
+152.01
+
+16
+
 Art. 51 Rapport avec la législation antérieure
 1
 Les dispositions de la présente loi et ses dispositions d'exécution dans lesquelles des tâches sont attribuées aux Directions, à la Chancellerie d'Etat, aux
 offices et aux unités administratives qui leur sont assimilées et dans lesquelles
 sont énoncées les dénominations de ces unités administratives, priment les
 dispositions d'autres actes législatifs en vigueur au moment de l'entrée en vigueur de la présente loi.
-
-17
-
-152.01
-
 2
 
 Le Conseil-exécutif instaure par voie d'ordonnance, dans les deux ans à
@@ -851,11 +831,6 @@ Les actes législatifs suivants sont abrogés:
 3.
 4.
 5.
-6.
-7.
-8.
-9.
-
 6)
 7)
 8)
@@ -868,30 +843,43 @@ loi du 13 mai 1992 sur l'adaptation de la législation aux nouvelles dénominati
 décret du 16 novembre 1939 sur la circonscription du canton de Berne en
 27 districts,
 décret du 1er février 1971 concernant l'organisation du Conseil-exécutif,
-décret du 14 mars 1853 supprimant la publicité des séances du Conseilexécutif,
-décret du 7 novembre 1989 sur l'organisation de la Chancellerie d'Etat,
-décret du 23 mars 1992 concernant l'organisation de la Direction de l'économie publique,
-décret du 8 septembre 1992 concernant l'organisation de la Direction de
-la santé publique et de la prévoyance sociale,
 RSB 153.01
 RSB 153.02
 Abrogée par L du 26. 3. 2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0
 RSB 152.04
 
+17
+
 152.01
 
-18
+6.
 
-10. décret du 17 septembre 1992 concernant l'organisation de la Direction de
+décret du 14 mars 1853 supprimant la publicité des séances du Conseilexécutif,
+décret du 7 novembre 1989 sur l'organisation de la Chancellerie d'Etat,
+décret du 23 mars 1992 concernant l'organisation de la Direction de l'économie publique,
+décret du 8 septembre 1992 concernant l'organisation de la Direction de
+la santé publique et de la prévoyance sociale,
+décret du 17 septembre 1992 concernant l'organisation de la Direction de
 la justice, des affaires communales et des affaires ecclésiastiques,
-11. décret du 17 mars 1992 concernant l'organisation de la Direction de la police et des affaires militaires,
-12. décret du 17 septembre 1992 concernant l'organisation de la Direction
+décret du 17 mars 1992 concernant l'organisation de la Direction de la police et des affaires militaires,
+décret du 17 septembre 1992 concernant l'organisation de la Direction
 des finances,
-13. décret du 30 juin 1992 concernant l'organisation de la Direction de l'instruction publique,
-14. décret du 17 septembre 1992 concernant l'organisation de la Direction
+décret du 30 juin 1992 concernant l'organisation de la Direction de l'instruction publique,
+décret du 17 septembre 1992 concernant l'organisation de la Direction
 des travaux publics, des transports et de l'énergie,
-15. décret du 26 février 1952 concernant la langue officielle dans le district de
+décret du 26 février 1952 concernant la langue officielle dans le district de
 Bienne.
+
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+
 Art. 54 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date de l'entrée en vigueur de la présente loi.
@@ -915,208 +903,14 @@ Le Conseil-exécutif est habilité à procéder par voie d’ordonnance dans les
 deux ans suivant l’entrée en vigueur de la présente modification aux adaptations formelles et rédactionnelles de lois, de décrets et d’arrêtés du Grand
 Conseil.
 
-19
-
 152.01
 
-A1 Annexe 1 à l'article 38 *
+18
+
+A1 … *
 Art. A1-1 *
-1
-Les districts énumérés à l’article 38 de la loi d’organisation se composent des
-communes suivantes: *
-1.
 
-2.
-
-3.
-
-4.
-
-District germanophone d'Aarberg, ayant pour chef-lieu Aarberg:
-a) * Commune municipale d'Aarberg, Commune municipale de Bargen
-(BE), Commune municipale de Grossaffoltern, Commune municipale
-de Kallnach, Commune municipale de Kappelen, Commune municipale de Lyss, Commune municipale de Meikirch, Commune municipale de Radelfingen, Commune municipale de Rapperswil (BE),
-Commune municipale de Schüpfen, Commune municipale de Seedorf (BE).
-District germanophone d'Aarwangen, ayant pour chef-lieu Aarwangen:
-a) * Commune municipale d'Aarwangen, Commune municipale d'Auswil,
-Commune municipale de Bannwil, Commune municipale de Bleienbach, Commune municipale de Busswil bei Melchnau, Commune
-municipale de Gondiswil, Commune municipale de Langenthal, Commune municipale de Lotzwil, Commune municipale de Madiswil,
-Commune municipale de Melchnau, Commune municipale d'Öschenbach, Commune municipale de Reisiswil, Commune municipale de Roggwil (BE), Commune municipale de Rohrbach, Commune municipale de Rohrbachgraben, Commune municipale de Rütschelen, Commune municipale de Schwarzhäusern, Commune municipale de Thunstetten, Commune municipale d'Ursenbach, Commune municipale de Wynau.
-District germanophone de Berne, ayant pour chef-lieu Bern:
-a) Commune municipale de Bern, Commune municipale de Bolligen,
-Commune municipale de Bremgarten bei Bern, Commune municipale d'Ittigen, Commune municipale de Kirchlindach, Commune municipale de Köniz, Commune municipale de Muri bei Bern, Commune
-municipale d'Oberbalm, Commune municipale d'Ostermundigen,
-Commune municipale de Stettlen, Commune municipale de Vechigen, Commune municipale de Wohlen bei Bern, Commune municipale de Zollikofen.
-District bilingue de Bienne, ayant pour chef-lieu Biel/Bienne:
-a) * Commune municipale de Biel/Bienne, Commune municipale d'Evilard.
-
-152.01
-5.
-
-6.
-
-7.
-
-20
-
-District germanophone de Büren, ayant pour chef-lieu Büren:
-a) * Commune municipale d'Arch, Commune municipale de Büetigen,
-Commune municipale de Büren an der Aare, Commune municipale
-de Diessbach bei Büren, Commune municipale de Dotzigen, Commune municipale de Lengnau (BE), Commune municipale de Leuzigen, Commune municipale de Meienried, Commune municipale de
-Meinisberg, Commune municipale d'Oberwil bei Büren, Commune
-municipale de Pieterlen, Commune municipale de Rüti bei Büren,
-Commune municipale de Wengi.
-District germanophone de Berthoud, ayant pour chef-lieu Burgdorf:
-a) * Commune municipale d'Aefligen, Commune municipale d'Alchenstorf, Commune municipale de Bäriswil, Commune municipale de
-Burgdorf, Commune municipale d'Ersigen, Commune municipale de
-Hasle bei Burgdorf, Commune municipale de Heimiswil, Commune
-municipale de Hellsau, Commune municipale de Hindelbank, Commune municipale de Höchstetten, Commune municipale de Kernenried, Commune municipale de Kirchberg (BE), Commune municipale
-de Koppigen, Commune municipale de Krauchtal, Commune municipale de Lyssach, Commune municipale d'Oberburg, Commune municipale de Rüdtligen–Alchenflüh, Commune municipale de Rumendingen, Commune municipale de Rüti bei Lyssach, Commune municipale de Willadingen, Commune municipale de Wynigen.
-District francophone de Courtelary, ayant pour chef-lieu Courtelary:
-a) * Commune municipale de Corgémont, Commune municipale de Cormoret, Commune municipale de Cortébert, Commune municipale de
-Courtelary, Commune municipale de La Ferrière, Commune municipale de Mont-Tramelan, Commune municipale d'Orvin, Commune
-municipale de Péry-La Heutte, Commune municipale de Renan (BE),
-Commune municipale de Romont (BE), Commune municipale de
-Saint-Imier, Commune municipale de Sauge, Commune municipale
-de Sonceboz–Sombeval, Commune municipale de Sonvilier, Commune municipale de Tramelan, Commune municipale de Villeret.
-
-21
-8.
-
-152.01
-
-District germanophone de Cerlier, ayant pour chef-lieu Erlach:
-a) Commune municipale de Brüttelen, Commune municipale d'Erlach,
-Commune municipale de Finsterhennen, Commune municipale de
-Gals, Commune municipale de Gampelen, Commune municipale
-d'Ins, Commune municipale de Lüscherz, Commune municipale de
-Müntschemier, Commune municipale de Siselen, Commune mixte
-de Treiten, Commune municipale de Tschugg, Commune mixte de
-Vinelz.
-9. District germanophone de Fraubrunnen, ayant pour chef-lieu Fraubrunnen:
-a) * Commune municipale de Bätterkinden, Commune municipale de
-Deisswil bei Münchenbuchsee, Commune municipale de Fraubrunnen, Commune municipale de Jegenstorf, Commune municipale
-d'Iffwil, Commune municipale de Mattstetten, Commune municipale
-de Moosseedorf, Commune municipale de Münchenbuchsee, Commune municipale d'Urtenen-Schönbühl, Commune municipale d'Utzenstorf, Commune municipale de Wiggiswil, Commune municipale
-de Wiler bei Utzenstorf, Commune municipale de Zielebach, Commune municipale de Zuzwil (BE).
-10. District germanophone de Frutigen, ayant pour chef-lieu Frutigen:
-a) * Commune municipale d'Adelboden, Commune mixte d'Aeschi bei
-Spiez, Commune municipale de Frutigen, Commune municipale de
-Kandergrund, Commune municipale de Kandersteg, Commune municipale de Krattigen, Commune municipale de Reichenbach im Kandertal.
-
-152.01
-
-22
-
-11. District germanophone d'Interlaken, ayant pour chef-lieu Interlaken:
-a) * Commune municipale de Beatenberg, Commune municipale de Bönigen, Commune municipale de Brienz (BE), Commune mixte de
-Brienzwiler, Commune municipale de Därligen, Commune municipale de Grindelwald, Commune municipale de Gsteigwiler, Commune municipale de Gündlischwand, Commune municipale de Habkern, Commune municipale de Hofstetten bei Brienz, Commune municipale d'Interlaken, Commune mixte d'Iseltwald, Commune municipale de Lauterbrunnen, Commune municipale de Leissigen, Commune mixte de Lütschental, Commune municipale de Matten bei Interlaken, Commune municipale de Niederried bei Interlaken, Commune mixte d'Oberried am Brienzersee, Commune municipale de
-Ringgenberg (BE), Commune municipale de Saxeten, Commune
-municipale de Schwanden bei Brienz, Commune municipale d'Unterseen, Commune municipale de Wilderswil.
-b) Il comprend en outre les eaux du lac de Brienz touchant aux communes riveraines.
-12. * District germanophone de Konolfingen, ayant pour chef-lieu Schlosswil
-(abrogé au 1er janvier 2018, en raison de la fusion de Schlosswil avec
-Grosshöchstetten):
-a) * Commune municipale d'Allmendingen, Commune municipale d'Arni
-(BE), Commune municipale de Biglen, Commune municipale de Bowil, Commune municipale de Brenzikofen, Commune municipale de
-Freimettigen, Commune municipale de Grosshöchstetten, Commune
-municipale de Häutligen, Commune municipale de Herbligen, Commune municipale de Kiesen, Commune municipale de Konolfingen,
-Commune municipale de Landiswil, Commune municipale de Linden, Commune municipale de Mirchel, Commune municipale de
-Münsingen, Commune municipale de Niederhünigen, Commune municipale d'Oberdiessbach, Commune municipale d'Oberhünigen,
-Commune municipale d'Oberthal, Commune municipale d'Oppligen,
-Commune municipale de Rubigen, Commune municipale de Walkringen, Commune municipale de Wichtrach, Commune municipale de
-Worb, Commune municipale de Zäziwil.
-
-23
-
-152.01
-
-13. District germanophone de Laupen, ayant pour chef-lieu Laupen:
-a) * Commune municipale de Ferenbalm, Commune municipale de
-Frauenkappelen, Commune municipale de Gurbrü, Commune municipale de Kriechenwil, Commune municipale de Laupen, Commune
-municipale de Mühleberg, Commune municipale de Münchenwiler,
-Commune municipale de Neuenegg, Commune municipale de Wileroltigen.
-14. District francophone de Moutier, ayant pour chef-lieu Moutier:
-a) * Commune mixte de Belprahon, Commune mixte de Champoz, Commune mixte de Corcelles (BE), Commune municipale de Court, Commune mixte de Crémines, Commune mixte d'Eschert, Commune municipale de Grandval, Commune mixte de Loveresse, Commune municipale de Moutier, Commune municipale de Perrefitte, Commune
-municipale de Petit-Val, Commune municipale de Rebévelier, Commune municipale de Reconvilier, Commune mixte de Roches (BE),
-Commune municipale de Saicourt, Commune mixte de Saules (BE),
-Commune municipale de Schelten, Commune municipale de Seehof,
-Commune municipale de Sorvilier, Commune municipale de Tavannes, Commune mixte de Valbirse.
-15. District francophone de La Neuveville, ayant pour chef-lieu La Neuveville:
-a) * Commune municipale de La Neuveville, Commune mixte de Nods,
-Commune mixte de Plateau de Diesse.
-16. District germanophone de Nidau, ayant pour chef-lieu Nidau:
-a) * Commune municipale d'Aegerten, Commune municipale de Bellmund, Commune municipale de Brügg, Commune municipale de
-Bühl, Commune municipale d'Epsach, Commune municipale de Hagneck, Commune municipale de Hermrigen, Commune municipale
-de Jens, Commune municipale d'Ipsach, Commune municipale de
-Ligerz, Commune municipale de Merzligen, Commune municipale de
-Mörigen, Commune municipale de Nidau, Commune municipale
-d'Orpund, Commune municipale de Port, Commune municipale de
-Safnern, Commune municipale de Scheuren, Commune municipale
-de Schwadernau, Commune municipale de Studen, Commune municipale de Sutz–Lattrigen, Commune municipale de Täuffelen, Commune municipale de Twann-Tüscherz, Commune municipale de Walperswil, Commune municipale de Worben.
-b) Il comprend en outre les eaux du lac de Bienne de la frontière neuchâteloise jusqu'à la limite des districts de Bienne et de Nidau.
-
-152.01
-
-24
-
-17. District germanophone du Bas-Simmental, ayant pour chef-lieu Wimmis:
-a) * Commune municipale de Därstetten, Commune mixte de Diemtigen,
-Commune municipale d'Erlenbach im Simmental, Commune municipale d'Oberwil im Simmental, Commune municipale de Reutigen,
-Commune municipale de Spiez, Commune municipale de Wimmis.
-18. District germanophone d'Oberhasli, ayant pour chef-lieu Meiringen:
-a) * Commune municipale de Guttannen, Commune municipale de Hasliberg, Commune municipale d'Innertkirchen, Commune municipale
-de Meiringen, Commune mixte de Schattenhalb.
-19. District germanophone du Haut-Simmental, ayant pour chef-lieu Blankenburg:
-a) * Commune municipale de Boltigen, Commune municipale de Lenk,
-Commune municipale de St. Stephan, Commune municipale de
-Zweisimmen.
-20. District germanophone de Gessenay, ayant pour chef-lieu Saanen:
-a) Commune municipale de Gsteig, Commune municipale de Lauenen,
-Commune municipale de Saanen.
-21. District germanophone de Schwarzenbourg, ayant pour chef-lieu Schwarzenburg:
-a) * Commune municipale de Guggisberg, Commune mixte de Rüschegg, Commune municipale de Schwarzenburg.
-22. District germanophone de Seftigen, ayant pour chef-lieu Belp:
-a) * Commune municipale de Belp, Commune municipale de Burgistein,
-Commune municipale de Gerzensee, Commune municipale de Gurzelen, Commune municipale de Jaberg, Commune municipale de
-Kaufdorf, Commune municipale de Kehrsatz, Commune municipale
-de Kirchdorf (BE), Commune municipale de Niedermuhlern, Commune municipale de Riggisberg, Commune municipale de Rüeggisberg, Commune municipale de Seftigen, Commune municipale de
-Thurnen, Commune municipale de Toffen, Commune municipale
-d'Uttigen, Commune municipale de Wald (BE), Commune municipale
-de Wattenwil,
-23. District germanophone de Signau, ayant pour chef-lieu Langnau:
-a) Commune municipale d'Eggiwil, Commune municipale de Langnau
-im Emmental, Commune municipale de Lauperswil, Commune municipale de Rüthenbach im Emmental, Commune municipale de Rüderswil, Commune municipale de Schangnau, Commune municipale
-de Signau, Commune municipale de Trub, Commune municipale de
-Trubschachen.
-
-25
-
-152.01
-
-24. District germanophone de Thoune, ayant pour chef-lieu Thun:
-a) * Commune municipale d'Amsoldingen, Commune municipale de Blumenstein, Commune municipale de Buchholterberg, Commune municipale d'Eriz, Commune municipale de Fahrni, Commune municipale de Forst-Längenbühl, Commune municipale de Heiligenschwendi, Commune municipale de Heimberg, Commune municipale de
-Hilterfingen, Commune municipale de Homberg, Commune municipale de Horrenbach–Buchen, Commune municipale d'Oberhofen am
-Thunersee, Commune municipale d'Oberlangenegg, Commune municipale de Pohlern, Commune municipale de Sigriswil, Commune
-municipale de Steffisburg, Commune municipale de Stocken-Höfen,
-Commune municipale de Teuffenthal (BE), Commune municipale de
-Thierachern, Commune municipale de Thun, Commune municipale
-d'Uebeschi, Commune municipale d'Uetendorf, Commune municipale d'Unterlangenegg, Commune municipale de Wachseldorn.
-b) Il comprend en outre les eaux du lac de Thoune touchant aux communes riveraines.
-25. District germanophone de Trachselwald, ayant pour chef-lieu Trachselwald:
-a) Commune municipale d'Affoltern im Emmental, Commune municipale de Dürrenroth, Commune municipale d'Eriswil, Commune municipale de Huttwil, Commune municipale de Lützelflüh, Commune municipale de Rüegsau, Commune municipale de Sumiswald, Commune municipale de Trachselwald, Commune municipale de Walterswil (BE), Commune municipale de Wyssachen.
-26. District germanophone de Wangen, ayant pour chef-lieu Wangen:
-a) * Commune municipale d'Attiswil, Commune municipale de Berken,
-Commune municipale de Bettenhausen, Commune municipale de
-Farnern, Commune municipale de Graben, Commune municipale de
-Heimenhausen, Commune municipale de Herzogenbuchsee, Commune municipale d'Inkwil, Commune municipale de Niederbipp,
-Commune municipale de Niederönz, Commune municipale d'Oberbipp, Commune municipale d'Ochlenberg, Commune municipale de
-Rumisberg, Commune municipale de Seeberg, Commune municipale de Thörigen, Commune municipale de Walliswil bei Niederbipp,
-Commune municipale de Walliswil bei Wangen, Commune municipale de Wangen an der Aare, Commune municipale de Wiedlisbach.
-
-152.01
-
-26
+…
 
 A2 Annexe 2 à l'article 39a *
 Art. A2-1 *
@@ -1129,19 +923,14 @@ Région administrative francophone du Jura bernois et arrondissement administrat
 a) * Commune mixte de Belprahon, Commune mixte de Champoz, Commune mixte de Corcelles (BE), Commune municipale de Corgémont,
 Commune municipale de Cormoret, Commune municipale de Cortébert, Commune municipale de Court, Commune municipale de Courtelary, Commune mixte de Crémines, Commune mixte d'Eschert,
 Commune municipale de Grandval, Commune municipale de La Ferrière, Commune municipale de La Neuveville, Commune mixte de
-Loveresse, Commune municipale de Mont-Tramelan, Commune municipale de Moutier, Commune municipale d'Orvin, Commune mixte
-de Nods, Commune municipale de Perrefitte, Commune municipale
-de Péry-La Heutte, Commune municipale de Petit-Val, Commune
-mixte de Plateau de Diesse, Commune municipale de Rebévelier,
-Commune municipale de Reconvilier, Commune municipale de Renan (BE), Commune mixte de Roches (BE), Commune municipale
-de Romont (BE), Commune municipale de Saicourt, Commune municipale de Saint-Imier, Commune municipale de Sauge, Commune
-mixte de Saules (BE), Commune municipale de Schelten, Commune
-municipale de Seehof, Commune municipale de Sonceboz-Sombeval, Commune municipale de Sonvilier, Commune municipale de
-Sorvilier, Commune municipale de Tavannes, Commune municipale
-de Tramelan, Commune mixte de Valbirse, Commune municipale de
-Villeret.
+Loveresse, Commune municipale de Mont-Tramelan, Commune municipale d'Orvin, Commune mixte de Nods, Commune municipale de
+Perrefitte, Commune municipale de Péry-La Heutte, Commune municipale de Petit-Val, Commune mixte de Plateau de Diesse, Commune municipale de Rebévelier, Commune municipale de Reconvilier, Commune municipale de Renan (BE), Commune mixte de
+Roches (BE), Commune municipale de Romont (BE), Commune municipale de Saicourt, Commune municipale de Saint-Imier, Commune
+municipale de Sauge, Commune mixte de Saules (BE), Commune
+municipale de Schelten, Commune municipale de Seehof, Commune
+municipale de Sonceboz-Sombeval, Commune municipale de Sonvilier, Commune municipale de Sorvilier, Commune municipale de Tavannes, Commune municipale de Tramelan, Commune mixte de Valbirse, Commune municipale de Villeret.
 
-27
+19
 
 152.01
 
@@ -1174,7 +963,7 @@ de Worben.
 152.01
 3.
 
-28
+20
 
 Région administrative germanophone de l'Emmental et de la Haute-Argovie
 a) * Arrondissement administratif de la Haute-Argovie: Commune municipale d'Aarwangen, Commune municipale d'Attiswil, Commune municipale d'Auswil, Commune municipale de Bannwil, Commune municipale de Berken, Commune municipale de Bettenhausen, Commune
@@ -1193,7 +982,7 @@ Commune municipale d'Ursenbach, Commune municipale de Walliswil bei Niederbipp, 
 Commune municipale de Walterswil (BE), Commune municipale de
 Wangen an der Aare, Commune municipale de Wiedlisbach, Commune municipale de Wynau, Commune municipale de Wyssachen.
 
-29
+21
 
 152.01
 b) * Arrondissement administratif de l'Emmental: Commune municipale
@@ -1214,11 +1003,11 @@ Zielebach.
 152.01
 4.
 
-30
+22
 
 Région administrative germanophone de Berne-Mittelland et arrondissement administratif de Berne-Mittelland
 
-31
+23
 
 152.01
 a) * Commune municipale d'Allmendingen, Commune municipale d'Arni,
@@ -1248,7 +1037,7 @@ de Vechigen, Commune municipale de Schwarzenburg, [Teneur du
 
 5.
 
-32
+24
 
 gen, Commune municipale de Wohlen bei Bern, Commune municipale de Worb, Commune municipale de Zäziwil, Commune municipale de Zollikofen, Commune municipale de Zuzwil (BE).
 Région administrative germanophone de l'Oberland
@@ -1276,7 +1065,7 @@ Commune municipale d'Erlenbach im Simmental, Commune municipale de Frutigen, Com
 municipale de Kandersteg, Commune municipale de Krattigen, Commune municipale d'Oberwil im Simmental, Commune municipale de
 Reichenbach im Kandertal, Commune municipale de Spiez, Commune municipale de Wimmis.
 
-33
+25
 
 152.01
 d) * Arrondissement administratif d'Interlaken-Oberhasli: Commune municipale de Beatenberg, Commune municipale de Bönigen, Commune municipale de Brienz (BE), Commune mixte de Brienzwiler,
@@ -1299,7 +1088,7 @@ entrée en vigueur le 1er janvier 1996. L'article 53, chiffre 15 LOCA n'entre en
 
 152.01
 
-34
+26
 
 Tableau des modifications par date de décision
 Décision
@@ -1520,7 +1309,7 @@ modifié
 04-72
 04-100
 
-35
+27
 Décision
 
 152.01
@@ -1756,7 +1545,7 @@ modifié
 152.01
 Décision
 
-36
+28
 
 05.08.2008
 
@@ -1996,7 +1785,7 @@ modifié
 
 10-110
 
-37
+29
 Décision
 
 152.01
@@ -2237,7 +2026,7 @@ modifié
 152.01
 Décision
 
-38
+30
 
 06.11.2013
 
@@ -2476,7 +2265,7 @@ modifié
 16-048
 16-048
 
-39
+31
 Décision
 
 152.01
@@ -2712,7 +2501,7 @@ modifié
 152.01
 Décision
 
-40
+32
 
 06.11.2019
 
@@ -2947,7 +2736,7 @@ modifié
 
 22-107
 
-41
+33
 Décision
 
 152.01
@@ -2969,6 +2758,20 @@ Entrée en vigueur
 
 01.01.2024
 
+03.09.2024
+03.09.2024
+03.09.2024
+03.09.2024
+03.09.2024
+03.09.2024
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
 Elément
 
 Modification
@@ -2983,6 +2786,13 @@ Art. A2-1 al. 1, 3.,
 a)
 Art. A2-1 al. 1, 5.,
 a)
+Titre 2.3
+Art. 38
+Art. 39a al. 2
+Titre A1
+Art. A1-1
+Art. A2-1 al. 1, 1.,
+a)
 
 modifié
 
@@ -2999,10 +2809,24 @@ modifié
 modifié
 
 23-070
+
+abrogé
+abrogé
+modifié
+abrogé
+abrogé
+modifié
+
+25-014
+25-014
+25-014
+25-014
+25-014
+25-014
 
 152.01
 
-42
+34
 
 Tableau des modifications par disposition
 Elément
@@ -3224,7 +3048,7 @@ modifié
 03-112
 05-106
 
-43
+35
 
 152.01
 
@@ -3253,6 +3077,8 @@ Art. 34
 Art. 34 al. 1
 Art. 36 al. 2
 Titre 2.3
+Titre 2.3
+Art. 38
 Art. 38 al. 1
 Art. 38 al. 3
 Art. 38 al. 3
@@ -3261,6 +3087,7 @@ Art. 38 al. 5
 Art. 39
 Titre 2.4
 Art. 39a
+Art. 39a al. 2
 Art. 39a al. 2
 Art. 39a al. 5
 Art. 39a al. 6
@@ -3273,9 +3100,6 @@ Art. 40a al. 1
 Art. 41 al. 3
 Art. 41 al. 4
 Art. 44
-Art. 46 al. 1, c
-Titre 3.4
-Art. 48a
 
 02.09.2009
 25.03.2013
@@ -3298,6 +3122,8 @@ Art. 48a
 18.11.2013
 05.06.2019
 28.03.2006
+03.09.2024
+03.09.2024
 28.03.2006
 28.03.2006
 08.06.2015
@@ -3307,6 +3133,7 @@ Art. 48a
 28.03.2006
 28.03.2006
 11.06.2009
+03.09.2024
 23.09.2012
 23.09.2012
 28.03.2006
@@ -3317,9 +3144,6 @@ Art. 48a
 07.03.2022
 05.09.2022
 05.09.2022
-26.03.2002
-08.09.2005
-26.03.2002
 26.03.2002
 
 Entrée en vigueur
@@ -3344,6 +3168,8 @@ Entrée en vigueur
 01.07.2014
 01.01.2020
 01.01.2010
+01.01.2026
+01.01.2026
 01.01.2010
 01.01.2010
 01.01.2016
@@ -3353,6 +3179,7 @@ Entrée en vigueur
 01.01.2010
 01.01.2009
 01.01.2011
+01.01.2026
 01.01.2013
 01.01.2013
 01.01.2010
@@ -3363,9 +3190,6 @@ Entrée en vigueur
 01.01.2023
 01.01.2024
 01.01.2024
-01.01.2005
-01.01.2007
-01.01.2005
 01.01.2005
 
 Modification
@@ -3394,6 +3218,8 @@ modifié
 modifié
 modifié
 abrogé
+abrogé
+abrogé
 modifié
 modifié
 modifié
@@ -3403,19 +3229,17 @@ introduit
 introduit
 modifié
 modifié
-abrogé
-introduit
-modifié
-modifié
-introduit
-introduit
-modifié
 modifié
 abrogé
+introduit
 modifié
 modifié
 introduit
 introduit
+modifié
+modifié
+abrogé
+modifié
 
 10-43
 14-80
@@ -3438,6 +3262,8 @@ introduit
 14-44
 19-071
 08-134
+25-014
+25-014
 08-134
 08-134
 15-86
@@ -3447,6 +3273,7 @@ introduit
 08-134
 08-134
 09-147 | 10-44
+25-014
 12-83
 12-83
 08-134
@@ -3458,13 +3285,10 @@ introduit
 23-073
 23-073
 03-115
-06-39
-03-115
-03-115
 
 152.01
 
-44
+36
 
 Elément
 
@@ -3474,6 +3298,9 @@ Modification
 
 Référence ROB
 
+08.09.2005
+26.03.2002
+26.03.2002
 26.03.2002
 26.03.2002
 07.03.2019
@@ -3485,11 +3312,16 @@ Référence ROB
 05.06.2019
 05.06.2019
 12.11.2014
+03.09.2024
 12.11.2014
+03.09.2024
 28.10.2015
 07.11.2012
 
 Entrée en vigueur
+01.01.2007
+01.01.2005
+01.01.2005
 01.01.2005
 01.01.2005
 01.01.2020
@@ -3501,10 +3333,15 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2015
+01.01.2026
 01.01.2015
+01.01.2026
 01.01.2016
 01.01.2013
 
+Art. 46 al. 1, c
+Titre 3.4
+Art. 48a
 Art. 48b
 Art. 48c
 Art. 48d
@@ -3516,6 +3353,8 @@ Titre T1
 Art. T1-1
 Art. T1-2
 Titre A1
+Titre A1
+Art. A1-1
 Art. A1-1
 Art. A1-1 al. 1
 Art. A1-1 al. 1, 1.,
@@ -3544,13 +3383,10 @@ Art. A1-1 al. 1, 9.,
 a)
 Art. A1-1 al. 1, 9.,
 a)
-Art. A1-1 al. 1, 9.,
-a)
-Art. A1-1 al. 1, 9.,
-a)
-Art. A1-1 al. 1, 9.,
-a)
 
+modifié
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -3562,10 +3398,15 @@ introduit
 introduit
 introduit
 modifié
+abrogé
 modifié
+abrogé
 modifié
 modifié
 
+06-39
+03-115
+03-115
 03-115
 03-115
 19-049
@@ -3577,7 +3418,9 @@ modifié
 19-071
 19-071
 14-110
+25-014
 14-110
+25-014
 15-88
 12-103
 
@@ -3677,31 +3520,7 @@ modifié
 
 12-103
 
-06.11.2013
-
-01.01.2014
-
-modifié
-
-13-97
-
-13.11.2013
-
-01.01.2014
-
-modifié
-
-13-100
-
-28.10.2015
-
-01.01.2016
-
-modifié
-
-15-88
-
-45
+37
 
 152.01
 
@@ -3713,11 +3532,17 @@ Modification
 
 Référence ROB
 
-23.11.2022
+06.11.2013
 
 Entrée en vigueur
-01.01.2023
+01.01.2014
 
+Art. A1-1 al. 1, 9.,
+a)
+Art. A1-1 al. 1, 9.,
+a)
+Art. A1-1 al. 1, 9.,
+a)
 Art. A1-1 al. 1, 9.,
 a)
 Art. A1-1 al. 1,
@@ -3757,12 +3582,30 @@ Art. A1-1 al. 1,
 18., a)
 Art. A1-1 al. 1,
 18., a)
-Art. A1-1 al. 1,
-19., a)
-Art. A1-1 al. 1,
-21., a)
-Art. A1-1 al. 1,
-21., a)
+
+modifié
+
+13-97
+
+13.11.2013
+
+01.01.2014
+
+modifié
+
+13-100
+
+28.10.2015
+
+01.01.2016
+
+modifié
+
+15-88
+
+23.11.2022
+
+01.01.2023
 
 modifié
 
@@ -3916,33 +3759,9 @@ modifié
 
 13-97
 
-30.01.2001
-
-01.10.2001
-
-modifié
-
-01-54
-
-26.11.2003
-
-01.01.2004
-
-modifié
-
-03-116
-
-25.11.2004
-
-01.01.2005
-
-modifié
-
-04-101
-
 152.01
 
-46
+38
 
 Elément
 
@@ -3952,11 +3771,17 @@ Modification
 
 Référence ROB
 
-19.10.2010
+30.01.2001
 
 Entrée en vigueur
-01.01.2011
+01.10.2001
 
+Art. A1-1 al. 1,
+19., a)
+Art. A1-1 al. 1,
+21., a)
+Art. A1-1 al. 1,
+21., a)
 Art. A1-1 al. 1,
 21., a)
 Art. A1-1 al. 1,
@@ -3997,11 +3822,30 @@ Art. A1-1 al. 1,
 26., a)
 Art. A1-1 al. 1,
 26., a)
-Titre A2
-Titre A2
-Art. A2-1
-Art. A2-1 al. 1, 1.,
-a)
+
+modifié
+
+01-54
+
+26.11.2003
+
+01.01.2004
+
+modifié
+
+03-116
+
+25.11.2004
+
+01.01.2005
+
+modifié
+
+04-101
+
+19.10.2010
+
+01.01.2011
 
 modifié
 
@@ -4159,27 +4003,7 @@ modifié
 
 23-070
 
-28.03.2006
-12.11.2014
-12.11.2014
-06.11.2013
-
-01.01.2010
-01.01.2015
-01.01.2015
-01.01.2014
-
-introduit
-modifié
-modifié
-modifié
-
-08-134
-14-110
-14-110
-13-97
-
-47
+39
 
 152.01
 
@@ -4191,11 +4015,24 @@ Modification
 
 Référence ROB
 
-28.10.2015
+28.03.2006
+12.11.2014
+12.11.2014
+06.11.2013
 
 Entrée en vigueur
-01.01.2016
+01.01.2010
+01.01.2015
+01.01.2015
+01.01.2014
 
+Titre A2
+Titre A2
+Art. A2-1
+Art. A2-1 al. 1, 1.,
+a)
+Art. A2-1 al. 1, 1.,
+a)
 Art. A2-1 al. 1, 1.,
 a)
 Art. A2-1 al. 1, 1.,
@@ -4234,14 +4071,20 @@ Art. A2-1 al. 1, 3.,
 b)
 Art. A2-1 al. 1, 3.,
 b)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 3.,
-b)
+
+introduit
+modifié
+modifié
+modifié
+
+08-134
+14-110
+14-110
+13-97
+
+28.10.2015
+
+01.01.2016
 
 modifié
 
@@ -4254,6 +4097,14 @@ modifié
 modifié
 
 22-107
+
+03.09.2024
+
+01.01.2026
+
+modifié
+
+25-014
 
 11.08.2009
 
@@ -4391,9 +4242,69 @@ modifié
 
 08-59
 
+152.01
+
+40
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
 05.08.2008
 
+Entrée en vigueur
 01.01.2009
+
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 5.,
+a)
 
 modifié
 
@@ -4423,69 +4334,9 @@ modifié
 
 10-110
 
-152.01
-
-48
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
 28.10.2015
 
-Entrée en vigueur
 01.01.2016
-
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 5.,
-a)
-Art. A2-1 al. 1, 5.,
-a)
-Art. A2-1 al. 1, 5.,
-a)
-Art. A2-1 al. 1, 5.,
-a)
-Art. A2-1 al. 1, 5.,
-b)
 
 modifié
 
@@ -4635,9 +4486,37 @@ modifié
 
 08-105
 
+41
+
+152.01
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
 06.11.2013
 
+Entrée en vigueur
 01.01.2014
+
+Art. A2-1 al. 1, 5.,
+a)
+Art. A2-1 al. 1, 5.,
+a)
+Art. A2-1 al. 1, 5.,
+a)
+Art. A2-1 al. 1, 5.,
+b)
+Art. A2-1 al. 1, 5.,
+c)
+Art. A2-1 al. 1, 5.,
+d)
+Art. A2-1 al. 1, 5.,
+d)
 
 modifié
 
@@ -4667,29 +4546,9 @@ modifié
 
 08-105
 
-49
-
-152.01
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
 05.08.2008
 
-Entrée en vigueur
 01.01.2009
-
-Art. A2-1 al. 1, 5.,
-c)
-Art. A2-1 al. 1, 5.,
-d)
-Art. A2-1 al. 1, 5.,
-d)
 
 modifié
 
