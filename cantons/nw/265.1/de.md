@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "265.1"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/241411/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257314/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13016"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz
 über das Verwaltungsverfahren und die
 Verwaltungsrechtspflege *
 (Verwaltungsrechtspflegegesetz, VRG)
-vom 8. Februar 1985 (Stand 1. August 2023)
+vom 8. Februar 1985 (Stand 1. Januar 2026)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 60, 68 und 69a der Kantonsverfassung, *
@@ -942,6 +942,22 @@ die Behörde in der Sache.
 
 Durch den Entscheid erledigt die Behörde alle Anträge der Parteien.
 
+Art. 55a *
+
+Präsidialentscheid
+
+Präsidialentscheide sind durch die Vorsitzende oder den Vorsitzenden
+beziehungsweise die Stellvertretung zu erlassen.
+1
+
+Präsidialentscheide sind zulässig für:
+1.
+Verfahrensleitende Entscheide;
+2.
+Entscheide, die in der kantonalen Gesetzgebung der oder dem
+Vorsitzenden zugewiesen sind.
+2
+
 Art. 56
 
 Inhalt
@@ -970,6 +986,9 @@ die nötigen Angaben über die ordentlichen kantonalen Rechtsmittel, beziehungsw
 11. die Unterschrift.
 1
 
+16
+
+265.1
 Die Behörde kann auf die Darstellung des Sachverhalts und auf die
 Begründung verzichten:
 1.
@@ -983,9 +1002,6 @@ wenn gegen den Entscheid Einsprache erhoben werden kann.
 Handelt es sich um einen Entscheid einer oberen Instanz, kann bezüglich des Sachverhalts und der Begründung auf den Entscheid der Vorinstanz verwiesen werden.
 3
 
-16
-
-265.1
 Art. 57
 
 Unterschrift
@@ -1004,8 +1020,9 @@ für Verwaltungen von kantonalen oder kommunalen Anstalten:
 der Vorsitzende und der Schreiber.
 1
 
-Verfahrensleitende Entscheide und nicht selbständig anfechtbare Zwischenentscheide können durch den Vorsitzenden sowie in seinem Auftrag durch den Schreiber, den Sekretär oder den Sachbearbeiter unterzeichnet werden. *
 2
+
+…*
 
 Art. 58
 
@@ -1033,6 +1050,9 @@ durch Veröffentlichung im Amtsblatt und nach Ermessen der Behörde
 auch in andern Zeitungen eröffnet werden.
 1
 
+17
+
+265.1
 Diese Form der Eröffnung ist auch zulässig in einer Sache mit einer
 grossen Anzahl von Parteien, die sich ohne unverhältnismässigen Aufwand nicht vollzählig bestimmen lassen.
 2
@@ -1044,9 +1064,6 @@ Mangelhafte Eröffnung
 Aus mangelhafter Eröffnung darf den Parteien kein Nachteil erwachsen.
 1
 
-17
-
-265.1
 5 Besondere Verfahren vor den Verwaltungsbehörden
 Art. 60a *
 
@@ -1096,13 +1113,13 @@ die Folgen widerrechtlicher Handlungen beseitigt;
 die Widerrechtlichkeit von Handlungen feststellt.
 1
 
+18
+
+265.1
 2
 
 Die Behörde erlässt einen Entscheid.
 
-18
-
-265.1
 Art. 61
 
 Einsprache
@@ -3358,6 +3375,26 @@ geändert
 
 2023-025
 
+23.10.2024
+
+01.01.2026
+
+Art. 55a
+
+eingefügt
+
+2025-052
+
+23.10.2024
+
+01.01.2026
+
+Art. 57 Abs. 2
+
+aufgehoben
+
+2025-052
+
 44
 
 265.1
@@ -3633,6 +3670,16 @@ geändert
 
 A 2015, 881, 1338
 
+Art. 55a
+
+23.10.2024
+
+01.01.2026
+
+eingefügt
+
+2025-052
+
 Art. 57 Abs. 2
 
 17.04.1990
@@ -3642,6 +3689,16 @@ keine Angabe
 geändert
 
 A 1990, 678, 1211
+
+Art. 57 Abs. 2
+
+23.10.2024
+
+01.01.2026
+
+aufgehoben
+
+2025-052
 
 Art. 60a
 
@@ -3703,6 +3760,19 @@ eingefügt
 
 A 2018, 427, 981
 
+45
+
+265.1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Art. 64b
 
 28.02.2018
@@ -3722,19 +3792,6 @@ Art. 64c
 eingefügt
 
 A 2018, 427, 981
-
-45
-
-265.1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 Art. 64d
 
@@ -4096,6 +4153,19 @@ totalrevidiert
 
 A 2010, 1031, 1575
 
+46
+
+265.1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Art. 122
 
 09.06.2010
@@ -4115,19 +4185,6 @@ Art. 123
 totalrevidiert
 
 A 2014, 874, 2227, 2228
-
-46
-
-265.1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 Art. 123 Abs. 1
 
