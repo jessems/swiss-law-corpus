@@ -4,8 +4,8 @@ sr: "412.101.220.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/433"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> juillet 2019 sur la formation professionnelle initiale de ferblantière/ferblantier avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/433/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2019-433-20241001-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/433/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-433-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale de<br>ferblantière/ferblantier<br>avec certificat fédéral de capacité (CFC)
 
-du 1<sup>er</sup> juillet 2019 (État le 1<sup>er</sup> octobre 2024)
+du 1<sup>er</sup> juillet 2019 (État le 1<sup>er</sup> janvier 2026)
 
 | 45405 | Ferblantière CFC / Ferblantier CFC Spenglerin EFZ / Spengler EFZ Lattoniera AFC / Lattoniere AFC |
 |---|---|
@@ -121,7 +121,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 | Enseignement | 1<sup>re</sup> année | 2<sup>e</sup> année | 3<sup>e</sup> année | 4<sup>e</sup> année | Total |
 |---|---|---|---|---|---|
-| a. Connaissances professionnelles | [tab] | [tab] | [tab] | [tab] | [tab] |
+| a. Connaissances professionnelles |  |  |  |  |  |
 | – Planification des travauxExécution de travaux finaux | 105 | 70 | 50 | 85 | 310 |
 | – Fabrication des éléments de ferblanteriePose de couches structurelles sur les toits plats et les façadesMontage d’éléments de ferblanterie sur des toits plats, des toits en pente et des façades | 95 | 130 | 150 | 115 | 490 |
 | Total Connaissances professionnelles | 200 | 200 | 200 | 200 | 800 |
@@ -131,7 +131,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -155,7 +155,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 | 3 | 8 | Monter des tôles profilées Monter des installations solaires Remettre l’installation au client | 4 jours |
 | 4 | 9 | Transporter les éléments de ferblanterie et le matériel sur le lieu du montage | 4 jours |
 | 4 | 10 | Remettre l’installation au client Établir le métré final Rédiger des rapports | 2 jours |
-| Total |  |  | 51 jours.[^7] |
+| Total |  |  | 51 jours.[^8] |
 
 <sup>3</sup> Aucun cours interentreprises ne doit avoir lieu durant le dernier semestre de la formation professionnelle initiale.
 
@@ -163,7 +163,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^9] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -181,7 +181,7 @@ Le plan de formation:
 
 # Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
-###### Art. 10[^9] Exigences posées aux formateurs
+###### Art. 10[^10] Exigences posées aux formateurs
 
 Les personnes ci-après remplissent les exigences posées aux formateurs:
 
@@ -268,7 +268,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3 | Exécution de travaux finaux | 10 % |
 | 4 | Entretien professionnel | 15 % |
 
-- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^11] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -375,7 +375,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 12 décembre 2007 sur la formation professionnelle initiale de ferblantière/ferblantier avec certificat fédéral de capacité (CFC)[^11] est abrogée.
+L’ordonnance du SEFRI du 12 décembre 2007 sur la formation professionnelle initiale de ferblantière/ferblantier avec certificat fédéral de capacité (CFC)[^13] est abrogée.
 
 ###### Art. 26 Dispositions transitoires et première application de dispositions particulières
 
@@ -394,9 +394,11 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2020.
 [^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^4]: RS 822.115
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^6]: RS 412.101.241
-[^7]: Mis à jour par le ch. I de l’O du SEFRI du 22 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 573).
-[^8]: Le plan de formation du 1er juillet 2019 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 15 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 474).
-[^10]: RS 412.101.241
-[^11]: [RO 2008 107, 2014 3625, 2017 7331 ch. I 48, II 48 et IV]
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: Mis à jour par le ch. I de l’O du SEFRI du 22 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 573).
+[^9]: Le plan de formation du 1er juillet 2019 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 15 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 474).
+[^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^12]: RS 412.101.241
+[^13]: [RO 2008 107, 2014 3625, 2017 7331 ch. I 48, II 48 et IV]
