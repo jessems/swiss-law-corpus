@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/578"
 title: "Verordnung des SBFI vom 4. Oktober 2024 über die berufliche Grundbildung Systemgastronomiefachfrau EFZ / Systemgastronomiefachmann EFZ"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/578/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2024-578-20250101-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/578/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2024-578-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,14 +12,14 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung Systemgastronomiefachfrau EFZ / Systemgastronomiefachmann EFZ
 
-vom 4. Oktober 2024 (Stand am 1. Januar 2025)
+vom 4. Oktober 2024 (Stand am 1. Januar 2026)
 
 | 79010 | Systemgastronomiefachfrau EFZ / <br>Systemgastronomiefachmann EFZ Gestionnaire en restauration de système CFC Impiegata di gastronomia standardizzata AFC /<br>Impiegato di gastronomia standardizzata AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1],<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
 verordnet:
 
@@ -129,7 +129,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>3</sup> Bei der Anzahl Lektionen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>4</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>4</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^4] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^5].
 
 <sup>5</sup> Unterrichtssprache ist die Landessprache des Schulorts in ihrer Standardform. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -156,7 +156,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^5] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^6] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -267,7 +267,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3 | Verkaufen von Produkten und Betreuen von Gästen | 20 % |
 | 4 | Fachgespräch | 20 % |
 
-- b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^8].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -376,7 +376,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 30. August 2012<sup>[^7]</sup> über die berufliche Grundbildung Systemgastronomiefachfrau/Systemgastronomiefachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 30. August 2012<sup>[^9]</sup> über die berufliche Grundbildung Systemgastronomiefachfrau/Systemgastronomiefachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -396,6 +396,8 @@ Diese Verordnung tritt am 1. Januar 2025 in Kraft.
 [^2]: SR 412.101
 [^3]: SR 822.115
 [^4]: SR 412.101.241
-[^5]: Der Bildungsplan vom 4. Oktober 2024 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^6]: SR 412.101.241
-[^7]: [AS 2012 6477; 2017 7331 Ziff. I 135 und II 135; 2024 156]
+[^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^6]: Der Bildungsplan vom 4. Oktober 2024 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^7]: SR 412.101.241
+[^8]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^9]: [AS 2012 6477; 2017 7331 Ziff. I 135 und II 135; 2024 156]
