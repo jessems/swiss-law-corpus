@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "741.111"
 title: "Kantonale Energieverordnung"
 lang: "fr"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/253557/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257032/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20307"
 format: "pdf"
 ---
@@ -15,13 +15,14 @@ format: "pdf"
 
 Ordonnance
 cantonale sur l’énergie (OCEn)
-du 26.10.2011 (état au 01.03.2023)
+du 26.10.2011 (état au 01.01.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 60, alinéa 2 de la loi fédérale du 30 septembre 2016 sur l’énergie
-(LEne)1) ainsi que les articles 12, alinéa 1, 13, alinéas 5 et 6, 35, 40a, alinéa 3,
-41, alinéa 2, 42, alinéas 1 et 3, 44, alinéa 1, 51, alinéa 2, 54, alinéa 2, 56, alinéa 3, 61, alinéa 1 et T1-1, alinéa 2 de la loi cantonale du 15 mai 2011 sur
-l’énergie (LCEn)2),
+(LEne)1) ainsi que les articles 12, alinéa 1, 13, alinéas 5 et 6, 35, 39a, alinéa 6,
+39d, alinéa 2, 39e, alinéa 4, 40a, alinéa 3, 41, alinéa 2, 42, alinéas 1 et 3, 44,
+alinéa 1, 51, alinéa 2, 54, alinéa 2, 56, alinéa 3, 61, alinéa 1 et T1-1, alinéa 2
+de la loi cantonale du 15 mai 2011 sur l’énergie (LCEn)2),
 sur proposition de la Direction des travaux publics, des transports et de l'énergie, *
 arrête:
 
@@ -305,9 +306,8 @@ Pour tous les locaux, les exigences relatives au taux de transmission d’énerg
 niveau des connaissances techniques.
 2
 
-Pour les locaux refroidis ou les locaux pour lesquels un refroidissement est
-nécessaire ou souhaitable, les exigences relatives aux commandes des dispositifs de protection solaire et à la résistance au vent de ces derniers doivent
-elles aussi être maintenues au niveau des connaissances techniques.
+Pour les locaux refroidis, les exigences relatives aux commandes des dispositifs de protection solaire et à la résistance au vent de ces derniers doivent être
+maintenues au niveau des connaissances techniques. *
 Art. 17 Allégements et dispenses
 1
 Sur demande, un allégement des exigences en matière d’isolation thermique
@@ -373,16 +373,133 @@ exigences sont aussi satisfaites si les éléments de l’enveloppe présentent 
 coefficient de transmission thermique (coefficient U) moyen inférieur ou égal à
 0,15W/m²K.
 
-4.1.2 Installations techniques du bâtiment et éclairage *
-Art. 20 Chaudières
-1
-Les chaudières alimentées par des combustibles fossiles doivent utiliser la
-chaleur de condensation. *
-
 9
 
 741.111
 
+4.1.2 Installations techniques du bâtiment et éclairage *
+Art. 19a *
+Utilisation de l’énergie solaire sur les nouvelles constructions
+destinées à durer
+1. Principe
+1
+Les nouvelles constructions et les extensions selon l’article 39a, alinéa 1 LCEn doivent être équipées de systèmes d’utilisation de l’énergie solaire
+sur au moins dix pour cent de la surface déterminante de construction.
+2
+
+Les systèmes d’utilisation de l’énergie solaire doivent être installés sur les
+nouvelles constructions ou sur les extensions.
+Art. 19b *
+Toitures appropriées
+1
+Sont considérées comme appropriées les toitures qui bénéficient d’un rayonnement solaire annuel moyen d’au moins 1000 kilowattheures par mètre carré.
+2
+
+Les toitures appropriées des nouvelles installations et des extensions doivent
+être équipées de systèmes d’utilisation de l’énergie solaire sur au moins
+60 pour cent de leur surface brute.
+3
+
+La surface qu’il faut effectivement équiper est calculée sur la base du coefficient de performance et de l’angle d’inclinaison selon l’annexe 9a.
+4
+
+Il est également possible d’utiliser les façades et d'autres toitures des
+constructions pour atteindre la surface minimale à équiper.
+Art. 19c *
+Petits bâtiments d’habitation
+1
+Le besoin normalisé correspond à la somme
+a
+
+du besoin en chaleur calculé pour le chauffage et l’eau chaude selon la
+norme SIA 380/1 «Besoins de chaleur pour le chauffage», édition 2016 et
+b
+du besoin en électricité pour l’éclairage, les appareils et les installations
+techniques générales des bâtiments selon l’annexe 7.
+2
+Le rendement annuel minimal requis pour l'installation solaire est défini sur la
+base de la moitié du besoin normalisé annuel.
+Art. 19d *
+Obligation d'annoncer les rénovations
+1. Obligation d'annoncer
+1
+La rénovation d'une toiture est dite intégrale lorsqu’au moins 50 pour cent de
+sa surface brute sont concernés par la rénovation de la couverture ou de
+l’étanchéité.
+
+741.111
+
+10
+
+2
+
+Les toitures d’une surface brute inférieure à 20 mètres carrés sont exemptées
+de l’obligation d’annoncer.
+Art. 19e *
+2. Procédure
+1
+L’annonce selon l’article 39d LCEn doit être déposée sous forme électronique
+par l’intermédiaire du système de transmission cantonal pour la procédure
+d’octroi du permis de construire.
+2
+
+Pour les projets nécessitant un permis de construire, l’annonce doit être effectuée au plus tard lors du dépôt de la demande dudit permis auprès de l’autorité
+d’octroi du permis de construire.
+3
+
+Pour les projets qui ne nécessitent pas de permis de construire, l’annonce
+doit être déposée au plus tard sept jours ouvrés avant le début des travaux.
+Art. 19f *
+3. Contenu de l’annonce
+1
+L’annonce doit indiquer si les toitures se prêtent à l’utilisation de l’énergie solaire et mentionner le rendement énergétique prévu et les coûts estimés d’un
+système d’utilisation de l’énergie solaire par toiture.
+2
+
+Il convient d'utiliser le calculateur solaire de l’Office fédéral de l’énergie pour
+établir la justification.
+Art. 19g *
+Utilisation de l'énergie solaire au-dessus de surfaces de stationnement
+1. Obligation d'équipement
+1
+Les surfaces de stationnement au sens de l'article 39e, alinéas 1 et 2 LCEn
+se prêtent à l’utilisation de l’énergie solaire
+a
+
+lorsqu’elles bénéficient d’un rayonnement solaire annuel moyen d’au
+moins 1000 kilowattheures par mètre carré et
+b
+qu’elles disposent d’un sol stabilisé.
+2
+Les installations de type park-and-ride existantes au sens de l'article 39e, alinéa 2 LCEn doivent être dotées d’une toiture équipée d’un système d’utilisation
+de l’énergie solaire en cas de rénovation intégrale, mais au plus tard dix ans
+après l’entrée en vigueur de l'article T2-2 LCEn.
+3
+
+Il n’est pas obligatoire d’équiper les surfaces de stationnement qui sont régulièrement utilisées pour des manifestations que la présence d’une toiture équipée d’un système d’utilisation de l’énergie solaire restreindrait considérablement.
+
+11
+
+741.111
+
+Art. 19h *
+2. Étendue et conception
+1
+Les surfaces de stationnement qui s’y prêtent doivent être dotées d’une toiture équipée d’un système d’utilisation de l’énergie solaire sur au moins
+50 pour cent de la surface globale.
+2
+
+Sont considérées comme systèmes d’utilisation de l’énergie solaire en toiture
+les installations photovoltaïques ou solaires thermiques fixes ou mobiles placées au-dessus de la surface de stationnement.
+3
+
+Les exigences en termes de sécurité pour la construction et l’exploitation des
+systèmes d’utilisation de l’énergie solaire en toiture se basent sur l’état actuel
+de la technique.
+Art. 20 Chaudières
+1
+Les chaudières alimentées par des combustibles fossiles doivent utiliser la
+chaleur de condensation. *
 2
 
 Si, lors du remplacement d’une chaudière ayant une température de sécurité
@@ -396,20 +513,31 @@ pour le commerce ou comme restaurant selon la norme SIA 380/1 «Besoins de
 chaleur pour le chauffage» (édition 2016).
 2
 
-Est considéré comme remplacement d'un générateur de chaleur le remplacement de la chaudière, du brûleur, de la cheminée ou de la citerne à mazout.
+Est considéré comme remplacement d’un générateur de chaleur le remplacement de la chaudière, du brûleur, de la cheminée, de la citerne à mazout ou de
+l’ensemble du système de chauffage. *
+2a
+
+La date d’entrée en vigueur du permis de construire est déterminante pour
+établir l’âge du bâtiment. *
 3
 
 Les exigences visées à l'article 40a, alinéa 2 LCEn sont considérées comme
 remplies
 a
+b
 
 si l'une des solutions standard de l'annexe 4 est mise en œuvre dans les
 règles de l'art;
-b
 s'il est prouvé qu'au moins la classe d'efficacité énergétique globale D du
 Certificat énergétique cantonal des bâtiments (CECB) est atteinte ou si un
 certificat Minergie valable est disponible;
+
+741.111
+
+12
+
 c
+
 si, en plus du produit standard du fournisseur de gaz, une part d'au moins
 50 pour cent de gaz renouvelable provenant de Suisse et faisant l'objet
 d'une garantie d'origine est utilisée.
@@ -427,11 +555,6 @@ part de chaleur issue d'énergies fossiles.
 Art. 21 Chauffe-eau et accumulateurs
 1
 …*
-
-741.111
-
-10
-
 2
 
 Les chauffe-eau seront conçus pour une température de service maximale de
@@ -451,6 +574,11 @@ moyen de rejets de chaleur qui ne peuvent pas être utilisés autrement. *
 Dans les bâtiments d’habitation, le montage d’un nouveau chauffage électrique direct pour l’eau chaude n’est autorisé que si, *
 a * pendant la période de chauffage, l’eau chaude est chauffée ou préchauffée avec le générateur de chaleur utilisé pour le chauffage des locaux, ou
 b * si elle est chauffée au moins à 50 pour cent avec des énergies renouvelables ou des rejets de chaleur inutilisables autrement.
+
+13
+
+741.111
+
 Art. 21a *
 Obligation de remplacement des chauffe-eau électriques centralisés existants
 1
@@ -469,21 +597,16 @@ Art. 22–26 *
 Art. 27 Refroidissement, humidification et déshumidification
 1
 Les installations de refroidissement, d’humidification ou de déshumidification
-sont admissibles dans les bâtiments existants *
+sont admissibles dans les bâtiments existants, *
 a * lorsque la puissance électrique nécessaire au transport et au traitement
-des fluides, y compris le cas échéant la puissance nécessaire au refroidissement, à l’humidification ou à la déshumidification de l’air ainsi qu’au traitement de l’eau n'excède pas douze watts par mètre carré de surface de
-référence énergétique;
-
-11
-
-741.111
-
+des fluides, y compris le cas échéant la puissance nécessaire au refroidissement, à l’humidification ou à la déshumidification de l’air ainsi qu’au traitement de l’eau, n’excède pas douze watts par mètre carré de surface de
+référence énergétique, et
 b * que les températures de l'eau froide et les coefficients de performance
 pour la production de froid sont définis selon le niveau des connaissances
 techniques et que la planification ainsi que l'exploitation sont effectuées
 selon le niveau des connaissances techniques ou
-c * qu'une installation photovoltaïque est mise en place pour autoproduire du
-courant couvrant la puissance électrique nécessaire.
+c * lorsqu'une installation photovoltaïque est mise en place pour autoproduire
+du courant couvrant la puissance électrique nécessaire selon la lettre a.
 2
 …*
 Art. 27a *
@@ -494,6 +617,11 @@ Les réclames lumineuses ainsi que les luminaires des vitrines, des monuments et
 2
 
 Les éclairages doivent être éteints entre 22h00 et 6h00 s'ils ne sont pas nécessaires pour des raisons d’exploitation ou de sécurité.
+
+741.111
+
+14
+
 Art. 28 Valeurs limites des besoins en électricité des dispositifs d'éclairage *
 1
 Dans le cas de nouveaux bâtiments, de transformations et de changements
@@ -520,18 +648,10 @@ doivent être équipés d’installations de domotique. *
 
 Les installations de domotique doivent assurer les fonctionnalités de surveillance suivantes:
 a
-5)
 
 saisie des données relatives à la consommation d’énergie, par agent
 énergétique principal,
-SN 565 387/4
-
-741.111
-
-12
-
 b
-
 détermination des coefficients de performance énergétique des pompes à
 chaleur et des machines frigorifiques,
 c
@@ -546,10 +666,18 @@ agréable et facile à comprendre. Elles doivent contenir des indications pour l
 périodes suivantes:
 a
 b
-c
+5)
 
 année,
 mois ou semaine et
+SN 565 387/4
+
+15
+
+741.111
+
+c
+
 jour; les données doivent être collectées au moins sur une période durant
 l’utilisation du bâtiment et une période hors de son utilisation.
 
@@ -574,11 +702,6 @@ des dispositifs d’automation. Si nécessaire, les installations doivent être 
 L’exécution de l’optimisation de l’exploitation doit faire l’objet d’un rapport qui
 devra également contenir une indication concernant l’évolution de la consommation d’énergie. Ce rapport doit être conservé durant dix ans. Sur demande, il
 doit être présenté aux autorités compétentes.
-
-13
-
-741.111
-
 Art. 29 Bâtiments ou unités d’habitation occupés par intermittence
 1
 Les nouveaux bâtiments et les nouvelles unités d’habitation qui ne sont occupés que par intermittence tels que les logements de vacances doivent être
@@ -588,6 +711,10 @@ Les nouveaux bâtiments et les nouvelles unités d’habitation qui ne sont occu
 L’alinéa 1 s’applique aussi en cas de rénovation complète du système de
 chauffage de bâtiments ou d’unités d’habitation existants qui ne sont occupés
 que par intermittence.
+
+741.111
+
+16
 
 4.1.3 Efficacité énergétique globale pondérée dans le cas des
 nouveaux bâtiments *
@@ -618,11 +745,6 @@ Art. 31 Règles de calcul *
 1
 Le calcul de l'efficacité énergétique globale pondérée au sens de l'article
 42 LCEn est régi par l’annexe 7. *
-
-741.111
-
-14
-
 2
 
 L’électricité issue d’une propre production renouvelable ou d'installations de
@@ -636,18 +758,11 @@ pour cent de l'injection dans le réseau * facteur de pondération. *
 3
 
 Pour la pondération des agents énergétiques, les facteurs de pondération nationaux selon l’annexe 7 sont applicables. *
-Art. 31a *
-Obligation d’utiliser l’énergie solaire pour les bâtiments
-1
-En vertu de l'article 45a LEne, il est obligatoire d’utiliser l’énergie solaire dans
-les nouveaux bâtiments d’une surface déterminante de construction supérieure
-à 300 mètres carrés et d’équiper à cet effet au moins dix pour cent de la surface déterminante de construction d'installations solaires photovoltaïques ou
-thermiques.
-2
+Art. 31a–32 * … *
 
-Des dérogations à l'obligation d'utiliser l'énergie solaire au sens de l'alinéa 1
-peuvent être accordées si la mise en place d’installations solaires photovoltaïques ou thermiques est disproportionnée du point de vue économique.
-Art. 32 * … *
+17
+
+741.111
 
 4.1.4 Décompte individuel des frais de chauffage et d’eau chaude
 Art. 33 Obligation en matière d’équipement
@@ -666,11 +781,6 @@ Dans le cas d’un système de chauffage intégré, le coefficient de transmissi
 thermique (coefficient U) admissible de l’élément de construction séparant le
 système d’émission de chaleur de l’unité d’occupation adjacente est de
 0,7W/m²K au maximum.
-
-15
-
-741.111
-
 3
 
 Dans le cas de groupes de bâtiments existants raccordés à une installation
@@ -695,6 +805,10 @@ b * aux installations de chauffage dont la puissance installée (y compris celle
 nécessaire à la production d’eau chaude) ne dépasse pas 20 watts par
 mètre carré de surface de référence énergétique.
 
+741.111
+
+18
+
 4.1.5 Autres dérogations aux exigences minimales
 Art. 36 Couplage chaleur-force
 1
@@ -709,18 +823,10 @@ Art. 38 Chauffages électriques fixes à résistances
 1
 L’interdiction d’utiliser des chauffages électriques fixes à résistances au sens
 de l’article 40, alinéa 2 LCEn ne s’applique pas
-a
-b
-
-aux postes de travail individuels situés dans un local non chauffé ou insuffisamment chauffé ni
-aux chauffages de secours au sens des alinéas 2 et 3.
-
-741.111
-
-16
-
+a * aux postes de travail individuels situés dans un local non chauffé ou insuffisamment chauffé ni
+b * aux chauffages de secours au sens des alinéas 2 et 3 ni
+c * aux chauffages électriques à résistances qui sont exclusivement alimentés par de l’électricité solaire autoproduite.
 2
-
 Dans les cas de pompes à chaleur, des chauffages de secours peuvent être
 utilisés lorsque la température extérieure est inférieure à la température servant au dimensionnement.
 3
@@ -742,26 +848,21 @@ b
 pour les postes de travail non permanents situés à l’extérieur, ou
 pour les besoins de l’hôtellerie et de la restauration.
 
+19
+
+741.111
+
 4.2 Augmentation des exigences
 Art. 40
 1
-Les nouveaux bâtiments qui tombent sous le coup de l’article 52, alinéa 3
-LCEn doivent respecter au moins les exigences du standard Minergie-P
-conformément au Règlement d’utilisation du produit MINERGIE-P de la
-marque MINERGIE.6) *
+Les nouveaux bâtiments qui tombent sous le coup de l’article 52, alinéa 3 LCEn doivent respecter au moins les exigences du standard Minergie-A
+conformément au Règlement d’utilisation du produit MINERGIE-A de la
+marque MINERGIE6). *
 2
 
 Lorsque des bâtiments tombant sous le coup de l’article 52, alinéa 3 LCEn
 sont entièrement rénovés, ils doivent respecter au minimum les exigences du
 standard Minergie conformément au Règlement d’utilisation de la marque MINERGIE. *
-
-6)
-
-www.minergie.ch
-
-17
-
-741.111
 
 4.3 Gros consommateurs
 Art. 41 Réglementation contractuelle
@@ -796,12 +897,19 @@ Art. 42 Exemption
 Durant la période de validité du contrat, les gros consommateurs peuvent être
 exemptés des dispositions suivantes de la LCEn et de la présente ordonnance:
 a
-b*
+article 40, alinéa 2 LCEn (chauffages électriques fixes à résistances),
+b* …
+6)
+
+www.minergie.ch
+
+741.111
+
+20
+
 c
 d
 
-article 40, alinéa 2 LCEn (chauffages électriques fixes à résistances),
-…
 article 44, alinéa 2 LCEn (utilisation des rejets de chaleur),
 article 46 LCEn (utilisation de chaleur par des installations de production
 d’électricité fonctionnant aux combustibles renouvelables gazeux),
@@ -820,11 +928,6 @@ n
 article 27 OCEn (installations de refroidissement, d’humidification ou de
 déshumidification),
 o * article 28 OCEn (valeurs limites des besoins en électricité),
-
-741.111
-
-18
-
 p * article 28b OCEn (optimisation de l’exploitation),
 q * article 30 OCEn (efficacité énergétique globale pondérée).
 
@@ -843,6 +946,14 @@ Les subventions cantonales destinées à des coopératives de cautionnement
 pour l’adaptation de bâtiments sur le plan énergétique au sens de l’article 60
 LCEn sont régies par des dispositions spéciales du Conseil-exécutif.
 
+7)
+
+RSB 706.111
+
+21
+
+741.111
+
 5.1.2 Dispositions générales
 Art. 45 Forme des subventions cantonales
 1
@@ -860,15 +971,6 @@ entièrement ou majoritairement propriété de la Confédération ou du canton.
 Art. 47 Forme et contenu des demandes
 1
 …*
-
-7)
-
-RSB 706.111
-
-19
-
-741.111
-
 2
 
 Les demandes d’aides financières au sens des articles 56, alinéa 1, 58 et 59
@@ -895,6 +997,11 @@ Art. 49 Garantie de subvention
 1
 L’autorité compétente pour l’autorisation de dépenses indique dans la garantie de subvention les coûts imputables, les travaux donnant droit à une subvention et le taux de subventionnement applicable. Les conditions et charges définies par l'autorité compétente, en vigueur au moment du dépôt de la demande,
 s'appliquent. *
+
+741.111
+
+22
+
 Art. 50 Versement
 1
 Les subventions cantonales ne sont versées que sur la base d’un décompte
@@ -910,32 +1017,37 @@ Art. 51 Information
 Des aides financières peuvent être accordées pour des manifestations de
 tiers servant à sensibiliser et à motiver la population, et pour des campagnes
 d’information neutres en termes de promotion de produits.
-
-741.111
-
-20
-
 Art. 52 Formation et perfectionnement
 1
 Les cours de formation et de perfectionnement organisés par des tiers pour
 les spécialistes du domaine de l’énergie, par exemple pour les spécialistes du
 domaine du bâtiment et de la technique du bâtiment, ainsi que pour les autorités compétentes en matière de construction, peuvent bénéficier d’aides financières.
+Art. 52a *
+Aides financières pour les communes
+1
+Le canton peut octroyer aux communes des aides financières pour l’élaboration de stratégies, de plans et d’évaluations ainsi que pour l’exécution d’autres
+projets dans les domaines de l’énergie, du climat et du développement durable.
 Art. 53 Centres de conseil en énergie
 1. Indemnités
 1
 Le canton octroie des indemnités aux centres de conseil en énergie si ces
 derniers remplissent les exigences des articles 54 et 55.
 2
+3
 
 Le Conseil-exécutif fixe périodiquement les montants forfaitaires.
 
-3
-
 L’Office de l’environnement et de l’énergie peut conclure un contrat de prestations portant sur les indemnités et les tâches avec les régions d’aménagement
 et les conférences régionales. L’approbation de l’autorité compétente pour autoriser la dépense est réservée. *
+
+23
+
+741.111
+
 Art. 54 2. Tâches et exigences de qualité
 1
-Les centres de conseil en énergie conseillent les personnes privées, les entreprises et les communes pour toute question relative à l’énergie et soutiennent la Confédération et le canton dans leurs campagnes d’information.
+Les centres de conseil en énergie conseillent les personnes privées, les entreprises et les communes pour toute question relative à l’énergie et au climat
+et soutiennent la Confédération et le canton dans leurs campagnes d’information. *
 2
 
 Ils garantissent
@@ -957,11 +1069,6 @@ ou les conférences régionales. *
 
 En règle générale, ils fournissent des conseils gratuitement. Une contribution
 aux frais peut être facturée si l’activité de conseil est menée sur place.
-
-21
-
-741.111
-
 Art. 55 3. Garantie de qualité
 1
 Une fois par an, les régions d’aménagement ou les conférences régionales
@@ -977,6 +1084,11 @@ ne sont pas imputables.
 2
 
 Des aides financières ne sont allouées que lorsque les installations de production d’énergie ou les réseaux de distribution sont conformes aux planifications communales ou régionales en matière d’énergie.
+
+741.111
+
+24
+
 Art. 57 Coûts d’investissements
 1
 Les coûts d’investissements pour la réalisation ou le remplacement d’installations destinées à produire, distribuer ou utiliser des énergies renouvelables ou
@@ -984,7 +1096,7 @@ des rejets de chaleur, ou pour l’amélioration de l’efficacité énergétiqu
 Art. 58 Bâtiments particulièrement efficaces sur le plan énergétique
 1
 Sont considérés comme particulièrement efficaces sur le plan énergétique au
-sens de l’article 58, alinéa 2 LCEn
+sens de l’article 59, alinéa 4 LCEn *
 a
 b
 
@@ -999,11 +1111,6 @@ Art. 59 Adaptation des bâtiments et information sur les aides financières
 Les aides financières pour l’adaptation des bâtiments au sens de l’article 59
 LCEn sont allouées s’il en résulte une amélioration d’au moins deux classes
 d’efficacité selon le CECB en ce qui concerne l’enveloppe du bâtiment et l’efficacité énergétique.
-
-741.111
-
-22
-
 2
 
 Sur demande écrite, l’Office de l’environnement et de l’énergie fournit des
@@ -1016,6 +1123,18 @@ Art. 60 Service compétent
 Le service de la Direction de l'économie, de l'énergie et de l'environnement
 qui est compétent pour exécuter la législation en matière d’énergie est l’Office
 de l’environnement et de l’énergie. *
+
+25
+
+741.111
+
+Art. 60a *
+Traitement des données
+1
+L’Office de l’environnement et de l’énergie peut consulter et traiter les données des administrations publiques et du système de transmission cantonal
+pour la procédure d’octroi du permis de construire qui ont trait à l'énergie et lui
+sont nécessaires pour faire appliquer la législation sur l'énergie et le climat. Le
+système de transmission cantonal est accessible par procédure d'appel.
 Art. 61 Justificatif du respect des exigences minimales
 1
 Le respect des exigences minimales doit être démontré dans le cadre de la
@@ -1038,17 +1157,18 @@ b
 aux dispositions sur l’utilisation de l’énergie au sens de l’article 36 LCEn,
 à l’obligation d’adaptation pour les monuments historiques au sens de l’article 38 LCEn,
 c * aux dispositions sur les chauffages à l’extérieur au sens de l’article 48, alinéa 2 LCEn,
-d * à l'obligation d'utiliser l'énergie solaire au sens de l'article 31a.
-
-23
-
-741.111
-
+d* …
 2
-
 S’agissant des demandes de dérogation au sens de l’article 38 LCEn, l’Office
 de l’environnement et de l’énergie consulte le Service cantonal des monuments
 historiques. *
+3
+
+L’autorité d’octroi du permis de construire statue sur les demandes de dérogation au sens des articles 39c et 39e LCEn. *
+
+741.111
+
+26
 
 7 Dispositions transitoires et dispositions finales
 Art. 65 Modification d’actes législatifs
@@ -1089,9 +1209,9 @@ Au nom du Conseil-exécutif,
 le président: Pulver
 le chancelier: Nuspliger
 
-741.111
+27
 
-24
+741.111
 
 Tableau des modifications par date de décision
 Décision
@@ -1312,10 +1432,10 @@ modifié
 16-037
 16-037
 
-25
+741.111
 Décision
 
-741.111
+28
 Elément
 
 Modification
@@ -1547,7 +1667,7 @@ modifié
 22-097
 22-097
 
-741.111
+29
 Décision
 16.11.2022
 16.11.2022
@@ -1594,7 +1714,7 @@ Décision
 16.11.2022
 16.11.2022
 
-26
+741.111
 Entrée en vigueur
 01.01.2023
 01.01.2023
@@ -1782,10 +1902,10 @@ modifié
 22-097
 22-097
 
-27
+741.111
 Décision
 
-741.111
+30
 Elément
 
 Modification
@@ -1868,14 +1988,80 @@ Annexe 7
 16.11.2022
 16.11.2022
 11.01.2023
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
 
 01.01.2023
 01.01.2023
 01.03.2023
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Annexe 8
 Annexe 9
 Art. 47 al. 1
+Préambule
+Art. 16 al. 2
+Art. 19a
+Art. 19b
+Art. 19c
+Art. 19d
+Art. 19e
+Art. 19f
+Art. 19g
+Art. 19h
+Art. 20a al. 2
+Art. 20a al. 2a
+Art. 27 al. 1
+Art. 27 al. 1, a
+Art. 27 al. 1, c
+Art. 31a
+Art. 38 al. 1, a
+Art. 38 al. 1, b
+Art. 38 al. 1, c
+Art. 40 al. 1
+Art. 52a
+Art. 54 al. 1
 
 modifié
 modifié
@@ -1899,6 +2085,28 @@ modifiés
 abrogé
 abrogé
 abrogé
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
 
 22-097
 22-097
@@ -1906,10 +2114,77 @@ abrogé
 22-097
 22-097
 23-006
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+
+31
+Décision
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+
+741.111
+Entrée en vigueur
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 58 al. 1
+Art. 60a
+Art. 64 al. 1, d
+Art. 64 al. 3
+Annexe 7
+Annexe 9a
+
+modifié
+introduit
+abrogé
+introduit
+Contenu modifié
+introduit
+
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
 
 741.111
 
-28
+32
 
 Tableau des modifications par disposition
 Elément
@@ -1917,6 +2192,7 @@ Elément
 Décision
 
 Texte législatif
+Préambule
 Préambule
 Art. 1 al. 4
 Art. 1 al. 5
@@ -1946,20 +2222,20 @@ Art. 12 al. 1
 Art. 14 al. 1
 Art. 14 al. 1, b
 Art. 15 al. 1
+Art. 16 al. 2
 Art. 17 al. 2, c
 Titre 4.1.2
-Art. 20 al. 1
-Art. 20 al. 2
-Art. 20a
-Art. 20b
-Art. 21 al. 1
-Art. 21 al. 3
-Art. 21 al. 3
-Art. 21 al. 4
-Art. 21 al. 4, a
+Art. 19a
+Art. 19b
+Art. 19c
+Art. 19d
+Art. 19e
+Art. 19f
+Art. 19g
 
 26.10.2011
 16.11.2022
+22.10.2025
 16.11.2022
 16.11.2022
 16.11.2022
@@ -1988,21 +2264,21 @@ Art. 21 al. 4, a
 16.11.2022
 18.05.2016
 18.05.2016
+22.10.2025
 18.05.2016
 16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-18.05.2016
-16.11.2022
-18.05.2016
-18.05.2016
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
 
 Entrée en vigueur
 01.01.2012
 01.01.2023
+01.01.2026
 01.01.2023
 01.01.2023
 01.01.2023
@@ -2031,17 +2307,16 @@ Entrée en vigueur
 01.01.2023
 01.09.2016
 01.09.2016
+01.01.2026
 01.09.2016
 01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.09.2016
-01.01.2023
-01.09.2016
-01.09.2016
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Modification
 
@@ -2059,6 +2334,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -2080,17 +2356,17 @@ modifié
 modifié
 modifié
 modifié
-modifié
 introduit
 introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 
 11-126
 22-097
+25-089
 22-097
 22-097
 22-097
@@ -2119,19 +2395,18 @@ modifié
 22-097
 16-037
 16-037
+25-089
 16-037
 22-097
-22-097
-22-097
-22-097
-22-097
-22-097
-16-037
-22-097
-16-037
-16-037
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
 
-29
+33
 
 741.111
 
@@ -2139,6 +2414,18 @@ Elément
 
 Décision
 
+Art. 19h
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 20a
+Art. 20a al. 2
+Art. 20a al. 2a
+Art. 20b
+Art. 21 al. 1
+Art. 21 al. 3
+Art. 21 al. 3
+Art. 21 al. 4
+Art. 21 al. 4, a
 Art. 21 al. 4, b
 Art. 21a
 Art. 22
@@ -2156,8 +2443,11 @@ Art. 26
 Art. 26 al. 1
 Art. 26 al. 2
 Art. 27 al. 1
+Art. 27 al. 1
+Art. 27 al. 1, a
 Art. 27 al. 1, a
 Art. 27 al. 1, b
+Art. 27 al. 1, c
 Art. 27 al. 1, c
 Art. 27 al. 2
 Art. 27a
@@ -2168,6 +2458,200 @@ Art. 28 al. 3
 Art. 28 al. 4
 Art. 28a
 Art. 28a al. 1
+
+22.10.2025
+16.11.2022
+16.11.2022
+16.11.2022
+22.10.2025
+22.10.2025
+16.11.2022
+16.11.2022
+18.05.2016
+16.11.2022
+18.05.2016
+18.05.2016
+18.05.2016
+16.11.2022
+16.11.2022
+18.05.2016
+16.11.2022
+18.05.2016
+18.05.2016
+18.05.2016
+16.11.2022
+18.05.2016
+18.05.2016
+16.11.2022
+18.05.2016
+16.11.2022
+18.05.2016
+18.05.2016
+16.11.2022
+22.10.2025
+16.11.2022
+22.10.2025
+16.11.2022
+16.11.2022
+22.10.2025
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+18.05.2016
+16.11.2022
+
+Entrée en vigueur
+01.01.2026
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2026
+01.01.2026
+01.01.2023
+01.01.2023
+01.09.2016
+01.01.2023
+01.09.2016
+01.09.2016
+01.09.2016
+01.01.2023
+01.01.2023
+01.09.2016
+01.01.2023
+01.09.2016
+01.09.2016
+01.09.2016
+01.01.2023
+01.09.2016
+01.09.2016
+01.01.2023
+01.09.2016
+01.01.2023
+01.09.2016
+01.09.2016
+01.01.2023
+01.01.2026
+01.01.2023
+01.01.2026
+01.01.2023
+01.01.2023
+01.01.2026
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.09.2016
+01.01.2023
+
+Modification
+
+Référence ROB
+
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+introduit
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
+modifié
+
+25-089
+22-097
+22-097
+22-097
+25-089
+25-089
+22-097
+22-097
+16-037
+22-097
+16-037
+16-037
+16-037
+22-097
+22-097
+16-037
+22-097
+16-037
+16-037
+16-037
+22-097
+16-037
+16-037
+22-097
+16-037
+22-097
+16-037
+16-037
+22-097
+25-089
+22-097
+25-089
+22-097
+22-097
+25-089
+22-097
+22-097
+22-097
+22-097
+22-097
+22-097
+22-097
+16-037
+22-097
+
+741.111
+
+34
+
+Elément
+
+Décision
+
 Art. 28a al. 2, e
 Art. 28a al. 2, f
 Art. 28b
@@ -2183,200 +2667,6 @@ Art. 30 al. 2, b
 Art. 30 al. 2a
 Art. 30 al. 3
 Art. 31
-
-18.05.2016
-16.11.2022
-16.11.2022
-18.05.2016
-16.11.2022
-18.05.2016
-18.05.2016
-18.05.2016
-16.11.2022
-18.05.2016
-18.05.2016
-16.11.2022
-18.05.2016
-16.11.2022
-18.05.2016
-18.05.2016
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-18.05.2016
-16.11.2022
-16.11.2022
-16.11.2022
-18.05.2016
-16.11.2022
-16.11.2022
-18.05.2016
-16.11.2022
-18.05.2016
-16.11.2022
-18.05.2016
-18.05.2016
-18.05.2016
-16.11.2022
-18.05.2016
-18.05.2016
-
-Entrée en vigueur
-01.09.2016
-01.01.2023
-01.01.2023
-01.09.2016
-01.01.2023
-01.09.2016
-01.09.2016
-01.09.2016
-01.01.2023
-01.09.2016
-01.09.2016
-01.01.2023
-01.09.2016
-01.01.2023
-01.09.2016
-01.09.2016
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.09.2016
-01.01.2023
-01.01.2023
-01.01.2023
-01.09.2016
-01.01.2023
-01.01.2023
-01.09.2016
-01.01.2023
-01.09.2016
-01.01.2023
-01.09.2016
-01.09.2016
-01.09.2016
-01.01.2023
-01.09.2016
-01.09.2016
-
-Modification
-
-Référence ROB
-
-modifié
-introduit
-abrogé
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-introduit
-abrogé
-modifié
-abrogé
-modifié
-abrogé
-modifié
-introduit
-introduit
-introduit
-abrogé
-introduit
-titre modifié
-modifié
-modifié
-abrogé
-abrogé
-introduit
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-titre modifié
-titre modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-introduit
-introduit
-titre modifié
-
-16-037
-22-097
-22-097
-16-037
-22-097
-16-037
-16-037
-16-037
-22-097
-16-037
-16-037
-22-097
-16-037
-22-097
-16-037
-16-037
-22-097
-22-097
-22-097
-22-097
-22-097
-22-097
-22-097
-22-097
-22-097
-22-097
-22-097
-16-037
-22-097
-22-097
-22-097
-16-037
-22-097
-22-097
-16-037
-22-097
-16-037
-22-097
-16-037
-16-037
-16-037
-22-097
-16-037
-16-037
-
-741.111
-
-30
-
-Elément
-
-Décision
-
 Art. 31 al. 1
 Art. 31 al. 1
 Art. 31 al. 2
@@ -2385,12 +2675,17 @@ Art. 31 al. 2a
 Art. 31 al. 3
 Art. 31 al. 3
 Art. 31a
+Art. 31a
 Art. 32
 Art. 32
 Art. 32 al. 1
 Art. 34 al. 1
 Art. 35 al. 1, b
+Art. 38 al. 1, a
+Art. 38 al. 1, b
+Art. 38 al. 1, c
 Art. 39 al. 1
+Art. 40 al. 1
 Art. 40 al. 1
 Art. 40 al. 2
 Art. 41 al. 1
@@ -2401,6 +2696,200 @@ Art. 42 al. 1, k
 Art. 42 al. 1, l
 Art. 42 al. 1, m
 Art. 42 al. 1, o
+
+16.11.2022
+16.11.2022
+18.05.2016
+16.11.2022
+16.11.2022
+18.05.2016
+16.11.2022
+18.05.2016
+16.11.2022
+18.05.2016
+18.05.2016
+18.05.2016
+16.11.2022
+18.05.2016
+18.05.2016
+18.05.2016
+16.11.2022
+18.05.2016
+16.11.2022
+16.11.2022
+18.05.2016
+16.11.2022
+16.11.2022
+22.10.2025
+18.05.2016
+16.11.2022
+18.05.2016
+18.05.2016
+18.05.2016
+22.10.2025
+22.10.2025
+22.10.2025
+16.11.2022
+16.11.2022
+22.10.2025
+16.11.2022
+17.02.2021
+17.02.2021
+18.05.2016
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+18.05.2016
+
+Entrée en vigueur
+01.01.2023
+01.01.2023
+01.09.2016
+01.01.2023
+01.01.2023
+01.09.2016
+01.01.2023
+01.09.2016
+01.01.2023
+01.09.2016
+01.09.2016
+01.09.2016
+01.01.2023
+01.09.2016
+01.09.2016
+01.09.2016
+01.01.2023
+01.09.2016
+01.01.2023
+01.01.2023
+01.09.2016
+01.01.2023
+01.01.2023
+01.01.2026
+01.09.2016
+01.01.2023
+01.09.2016
+01.09.2016
+01.09.2016
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2023
+01.01.2023
+01.01.2026
+01.01.2023
+01.04.2021
+01.04.2021
+01.09.2016
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.09.2016
+
+Modification
+
+Référence ROB
+
+modifié
+introduit
+introduit
+modifié
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+abrogé
+titre modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+
+22-097
+22-097
+16-037
+22-097
+22-097
+16-037
+22-097
+16-037
+22-097
+16-037
+16-037
+16-037
+22-097
+16-037
+16-037
+16-037
+22-097
+16-037
+22-097
+22-097
+16-037
+22-097
+22-097
+25-089
+16-037
+22-097
+16-037
+16-037
+16-037
+25-089
+25-089
+25-089
+22-097
+22-097
+25-089
+22-097
+21-016
+21-016
+16-037
+22-097
+22-097
+22-097
+22-097
+16-037
+
+35
+
+741.111
+
+Elément
+
+Décision
+
 Art. 42 al. 1, p
 Art. 42 al. 1, q
 Art. 42 al. 1, q
@@ -2409,7 +2898,9 @@ Art. 47 al. 1
 Art. 47 al. 4
 Art. 48 al. 1
 Art. 49 al. 1
+Art. 52a
 Art. 53 al. 3
+Art. 54 al. 1
 Art. 54 al. 3
 Art. 55 al. 1
 Art. 55 al. 1
@@ -2417,207 +2908,17 @@ Art. 55 al. 1, a
 Art. 55 al. 1, b
 Art. 55 al. 1, c
 Art. 55 al. 1, d
+Art. 58 al. 1
 Art. 59 al. 2
 Art. 60 al. 1
+Art. 60a
 Art. 62 al. 1
 Art. 64 al. 1
-
-18.05.2016
-16.11.2022
-18.05.2016
-16.11.2022
-16.11.2022
-18.05.2016
-16.11.2022
-16.11.2022
-18.05.2016
-16.11.2022
-18.05.2016
-18.05.2016
-18.05.2016
-16.11.2022
-16.11.2022
-16.11.2022
-17.02.2021
-17.02.2021
-18.05.2016
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-18.05.2016
-18.05.2016
-18.05.2016
-16.11.2022
-18.05.2016
-11.01.2023
-16.11.2022
-17.02.2021
-16.11.2022
-17.02.2021
-16.11.2022
-17.02.2021
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-17.02.2021
-17.02.2021
-16.11.2022
-17.02.2021
-
-Entrée en vigueur
-01.09.2016
-01.01.2023
-01.09.2016
-01.01.2023
-01.01.2023
-01.09.2016
-01.01.2023
-01.01.2023
-01.09.2016
-01.01.2023
-01.09.2016
-01.09.2016
-01.09.2016
-01.01.2023
-01.01.2023
-01.01.2023
-01.04.2021
-01.04.2021
-01.09.2016
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.09.2016
-01.09.2016
-01.09.2016
-01.01.2023
-01.09.2016
-01.03.2023
-01.01.2023
-01.04.2021
-01.01.2023
-01.04.2021
-01.01.2023
-01.04.2021
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.04.2021
-01.04.2021
-01.01.2023
-01.04.2021
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-titre modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-introduit
-introduit
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-
-16-037
-22-097
-16-037
-22-097
-22-097
-16-037
-22-097
-22-097
-16-037
-22-097
-16-037
-16-037
-16-037
-22-097
-22-097
-22-097
-21-016
-21-016
-16-037
-22-097
-22-097
-22-097
-22-097
-16-037
-16-037
-16-037
-22-097
-16-037
-23-006
-22-097
-21-016
-22-097
-21-016
-22-097
-21-016
-22-097
-22-097
-22-097
-22-097
-22-097
-21-016
-21-016
-22-097
-21-016
-
-31
-
-741.111
-
-Elément
-
-Décision
-
 Art. 64 al. 1, c
 Art. 64 al. 1, d
+Art. 64 al. 1, d
 Art. 64 al. 2
+Art. 64 al. 3
 Titre T1
 Art. T1-1
 Annexe 1
@@ -2626,9 +2927,35 @@ Annexe 3
 Annexe 3
 Annexe 4
 
+18.05.2016
+18.05.2016
 16.11.2022
+18.05.2016
+11.01.2023
 16.11.2022
 17.02.2021
+16.11.2022
+22.10.2025
+17.02.2021
+22.10.2025
+16.11.2022
+17.02.2021
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+22.10.2025
+17.02.2021
+17.02.2021
+22.10.2025
+16.11.2022
+17.02.2021
+16.11.2022
+16.11.2022
+22.10.2025
+17.02.2021
+22.10.2025
 16.11.2022
 16.11.2022
 18.05.2016
@@ -2638,9 +2965,35 @@ Annexe 4
 16.11.2022
 
 Entrée en vigueur
+01.09.2016
+01.09.2016
 01.01.2023
+01.09.2016
+01.03.2023
 01.01.2023
 01.04.2021
+01.01.2023
+01.01.2026
+01.04.2021
+01.01.2026
+01.01.2023
+01.04.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2026
+01.04.2021
+01.04.2021
+01.01.2026
+01.01.2023
+01.04.2021
+01.01.2023
+01.01.2023
+01.01.2026
+01.04.2021
+01.01.2026
 01.01.2023
 01.01.2023
 01.09.2016
@@ -2667,56 +3020,92 @@ Annexe 7
 
 01.01.2023
 
-Annexe 8
+Annexe 7
 
-18.05.2016
+22.10.2025
 
-01.09.2016
-
-Annexe 8
-Annexe 9
-Annexe 9
-
-16.11.2022
-18.05.2016
-16.11.2022
-
-01.01.2023
-01.09.2016
-01.01.2023
+01.01.2026
 
 Modification
 
 Référence ROB
 
+introduit
+introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
 modifié
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
 introduit
-introduit
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Titre et contenu
-modifiés
-abrogé
-abrogé
-Titre et contenu
-modifiés
-Titre et contenu
-modifiés
-Titre et contenu
-modifiés
-abrogé
+modifié
+modifié
+modifié
 introduit
 abrogé
+modifié
+introduit
+introduit
+introduit
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Titre et contenu
+modifiés
+abrogé
+abrogé
+Titre et contenu
+modifiés
+Titre et contenu
+modifiés
+Contenu modifié
 
+16-037
+16-037
 22-097
+16-037
+23-006
+22-097
+21-016
+22-097
+25-089
+21-016
+25-089
 22-097
 21-016
 22-097
 22-097
+22-097
+22-097
+22-097
+25-089
+21-016
+21-016
+25-089
+22-097
+21-016
+22-097
+22-097
+25-089
+21-016
+25-089
+22-097
+22-097
 16-037
 16-037
 16-037
@@ -2726,10 +3115,54 @@ abrogé
 22-097
 16-037
 22-097
+25-089
+
+741.111
+
+36
+
+Elément
+
+Décision
+
+Annexe 8
+
+18.05.2016
+
+Entrée en vigueur
+01.09.2016
+
+Annexe 8
+Annexe 9
+Annexe 9
+Annexe 9a
+
+16.11.2022
+18.05.2016
+16.11.2022
+22.10.2025
+
+01.01.2023
+01.09.2016
+01.01.2023
+01.01.2026
+
+Modification
+
+Référence ROB
+
+Titre et contenu
+modifiés
+abrogé
+introduit
+abrogé
+introduit
+
 16-037
 22-097
 16-037
 22-097
+25-089
 
 1
 
@@ -3075,7 +3508,7 @@ gaz renouvelable venant de Suisse et faisant l’objet d’une garantie d’orig
 741.111-A7
 
 Annexe 7 à l’article 30, alinéa 1 et à l’article 31, alinéa 3
-(état au 01.01.2023)
+(état au 01.01.2026)
 
 La valeur annuelle chiffrée de l’efficacité énergétique globale pondérée
 pour le chauffage, la production d’eau chaude, la ventilation, la
@@ -3127,11 +3560,10 @@ production d’eau chaude, la ventilation, la climatisation, l’éclairage, les
 installations techniques générales des bâtiments, déduction faite de la part d’énergie électrique autoproduite.
 
 Calcul de l’efficacité énergétique globale pondérée par année :
-Pour le calcul de l’efficacité énergétique globale pondérée par année pour le
-chauffage, la production d’eau chaude, la ventilation, la climatisation, l’éclairage,
-les appareils et les installations techniques générales des bâtiments, le bilan global est calculé à partir de la somme des énergies nécessaires, déduction faite de
-la consommation propre d’énergie autoproduite et de la part imputable d’énergie
-autoproduite injectée dans le réseau.
+Pour le calcul de l’efficacité énergétique globale pondérée (EEGp) par année
+pour le chauffage, la production d’eau chaude, la ventilation, la climatisation,
+l’éclairage, les appareils et les installations techniques générales des bâtiments,
+le bilan global est calculé à partir de la somme des énergies nécessaires, déduction faite de la somme de l’énergie autoproduite renouvelable imputable (consommation propre et injection proportionnelle dans le réseau).
 
 2
 
@@ -3140,47 +3572,63 @@ autoproduite injectée dans le réseau.
 Pour les conditions d’utilisation standard des catégories d’habitat l et ll selon la
 norme SIA 380/1 « Besoins de chaleur pour le chauffage » (édition 2016), le courant nécessaire pour l’éclairage, les appareils et les installations techniques générales des bâtiments est défini en tant que valeur globale EWohnen en fonction du
 nombre de logements et de leur taille.
-Bâtiments non utilisés comme habitation :
-Formule de calcul :
-EEGp (en kWh/m2) = Ehwlk + EBel + EG + EAGT - EProdE
+Formule de calcul EEGp (en kWh/m2, an) :
+Pour les bâtiments utilisés comme habitation :
+Qh,eff × g / η + QW × g / η + ELK × g + EWohnen × g – EprodE × g
+Pour les bâtiments non utilisés comme habitation :
+Qh,eff × g / η + QW × g / η + ELK × g + E B,G,AGT × g – EprodE × g
+Qh,eff
 
-Efficacité énergétique globale pondérée pour les bâtiments non utilisés comme
-habitation :
-= besoin en énergie pondéré (chauffage + eau chaude + ventilation + climatisation) ; Ehwlk
-+ besoin en énergie pondéré pour l’éclairage ; EBel
-+ besoin en énergie pondéré pour les appareils ; EG
-+ besoin en énergie pondéré pour les installations techniques générales des bâtiments ; EAGT
-- électricité autoproduite imputable, pondérée ; EProdE
-Bâtiments utilisés comme habitation :
-Formule de calcul : EEGp (en kWh/m2) = Ehwlk + EWohnen - EProdE
+Besoins de chaleur pour le chauffage avec renouvellement effectif de l’air selon
+la norme SIA 380/1:2016 ; pour les bâtiments non utilisés comme habitation,
+une correction de la hauteur d’étage peut être appliquée.
 
-Efficacité énergétique globale pondérée pour les bâtiments utilisés comme habitation :
-= besoin en énergie pondéré (chauffage + eau chaude + ventilation + climatisation) ; Ehwlk
-+ besoin en énergie pondéré pour l’électricité pour les habitations ; EWohnen
-- électricité autoproduite imputable, pondérée ; EProdE
-EWohnen = (We x 800 kWh/a + 20 kWh(m 2a) x AW) + EAufzug
+QW
+
+Besoins de chaleur pour l’eau chaude selon la norme SIA 380/1:2016
+
+g
+
+Facteur de pondération national de l’agent énergétique concerné
+
+η
+
+Facteur de charge
+
+ELK
+
+Dépense en électricité spécifique au projet pour la ventilation et la climatisation
+
+EWohnen
+
+(feff × (We × 800 kWh/a + 20 kWh/(m²a) × AW) + EAufzug) / AE
+feff
 We
 AW
 AE
 EAufzug
 
+Facteur pour les nouvelles constructions = 0,85
 Nombre d’unités d’habitation
-Surface habitable totale en m2 (hypothèse admise : AW = 0,8 x AE)
+Surface habitable totale en m2 (hypothèse admise : AW = 0,8 × AE)
 Surface de référence énergétique (SRE)
-= We x 100 kWh/a ; uniquement pour l’habitat l (collectif)
+We × 100 kWh/a ; uniquement pour l’habitat l (collectif)
+
+EB,G,AGT
+
+Dépense en électricité standardisée par catégorie d’utilisation pour l’éclairage
+(EB), les appareils (EG) et les installations techniques générales des bâtiments
+(EAGT) ; EB pour les bâtiments non utilisés comme habitation et AE > 1000 m2 ;
+EB spécifique au projet selon la norme SIA 387/4:2017
+
+EprodE
+
+Autoproduction de courant ; autoconsommation + 40 % de l’injection dans le
+réseau
 
 3
 
 741.111-A7
-
-Électricité autoproduite imputable, pondérée ; EProdE
-L’électricité autoproduite est déduite lors du calcul de l’EEGp :
-EProdE = EEB • g + ENetz • 0.4 • g
-EEB
-ENetz
-
-Consommation propre du courant autoproduit
-Courant autoproduit injecté dans le réseau
 
 Facteurs de pondération nationaux
 Agent énergétique
@@ -3210,3 +3658,84 @@ Soleil, chaleur ambiante, géothermie
 0,6
 0,8
 1,0
+
+Annexe 9a à l’article 19b, alinéa 3
+(état au 01.01.2026)
+
+Calcul de la surface qu’il faut effectivement équiper selon l’article 19b
+Type d’installation*
+
+Coefficient de
+performance du
+module/capteur
+(en pour cent)
+
+Facteur
+
+Facteur
+
+[Coefficient de
+performance]
+
+[Angle d’inclinaison]
+Angle d’inclinaison
+du module/capteur
+(en degrés) :
+
+Énergie solaire thermique :
+- capteurs tubulaires sous vide
+- concentrateurs solaires
+
+> 50
+
+0,3
+
+25-50
+
+0,5
+
+0-75
+
+75-90
+
+1
+
+0,67
+
+Capteurs PVT / hybrides
+Énergie solaire thermique :
+- capteurs plans
+Photovoltaïque :
+- modules à haute efficacité
+Photovoltaïque :
+- modules standards
+- tuiles solaires
+- modules transparents (bifaciaux)
+
+15-25
+
+1
+
+Photovoltaïque (modules spéciaux) :
+- modules avec motifs ou couleurs
+- modules transparents (monofaciaux)
+- modules à couche mince
+
+10-15
+
+1,5
+
+Énergie solaire thermique :
+- toiles solaires, tissus absorbants
+pour piscines
+
+< 10
+
+2
+
+*Énumération non exhaustive
+Formule de calcul :
+Surface qu’il faut effectivement équiper (en m2) = surface brute de la toiture (en m2) * 0,6 * facteur [coefficient de performance] * facteur [angle d’inclinaison]
+Explication :
+Pour obtenir la surface qu’il faut effectivement équiper, il convient de multiplier la surface minimale à
+équiper selon l’article 19b, alinéa 2 (60 % de la surface brute de la toiture) par les facteurs susmentionnés pour le coefficient de performance et l’angle d’inclinaison des modules ou capteurs.
