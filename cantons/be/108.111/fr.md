@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "108.111"
 title: "Archivierungsverordnung"
 lang: "fr"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/253344/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256997/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23600"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'archivage * (OArch)
-du 04.11.2009 (état au 01.02.2025)
+du 04.11.2009 (état au 01.01.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 9, alinéa 2, 11, 15, alinéa 2, 25c, alinéa 2 et 27 de la loi du 31
@@ -355,9 +355,9 @@ archives communales. *
 
 8
 
-Art. 21 Registre des armoiries *
+Art. 21 Registre des armoiries des communes *
 1
-Les Archives de l’Etat tiennent le registre des armoiries du canton et le registre des armoiries des communes. *
+Les Archives de l’Etat tiennent le registre des armoiries des communes. *
 
 5 Communication des fonds des Archives de l’Etat
 Art. 22 Consultation
@@ -1049,6 +1049,8 @@ Décision
 18.12.2024
 18.12.2024
 18.12.2024
+17.09.2025
+17.09.2025
 
 108.111
 Entrée en vigueur
@@ -1073,6 +1075,8 @@ Entrée en vigueur
 01.02.2025
 01.02.2025
 01.02.2025
+01.01.2026
+01.01.2026
 
 Elément
 
@@ -1101,6 +1105,8 @@ Titre 5a
 Art. 31a
 Art. 31b
 Art. 31c
+Art. 21
+Art. 21 al. 1
 
 modifié
 modifié
@@ -1123,6 +1129,8 @@ introduit
 introduit
 introduit
 introduit
+titre modifié
+modifié
 
 25-002
 25-002
@@ -1145,6 +1153,8 @@ introduit
 25-002
 25-002
 25-002
+25-077
+25-077
 
 108.111
 
@@ -1410,6 +1420,8 @@ Art. 20 al. 1
 Art. 20 al. 1
 Art. 20 al. 2
 Art. 21
+Art. 21
+Art. 21 al. 1
 Art. 21 al. 1
 Art. 22 al. 1
 Art. 22 al. 2
@@ -1419,8 +1431,6 @@ Art. 23
 Art. 24 al. 1
 Art. 25 al. 1
 Art. 25 al. 2
-Art. 26
-Art. 27 al. 1
 
 18.12.2024
 18.12.2024
@@ -1455,9 +1465,9 @@ Art. 27 al. 1
 18.12.2024
 18.12.2024
 09.11.2016
+17.09.2025
 09.11.2016
-18.12.2024
-18.12.2024
+17.09.2025
 18.12.2024
 18.12.2024
 18.12.2024
@@ -1501,9 +1511,9 @@ Entrée en vigueur
 01.02.2025
 01.02.2025
 01.01.2017
+01.01.2026
 01.01.2017
-01.02.2025
-01.02.2025
+01.01.2026
 01.02.2025
 01.02.2025
 01.02.2025
@@ -1550,6 +1560,8 @@ modifié
 modifié
 modifié
 titre modifié
+titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -1559,8 +1571,6 @@ abrogé
 modifié
 modifié
 abrogé
-abrogé
-modifié
 
 25-002
 25-002
@@ -1595,9 +1605,9 @@ modifié
 25-002
 25-002
 16-074
+25-077
 16-074
-25-002
-25-002
+25-077
 25-002
 25-002
 25-002
@@ -1615,6 +1625,8 @@ Elément
 
 Décision
 
+Art. 26
+Art. 27 al. 1
 Art. 27 al. 2
 Art. 27 al. 3, b
 Art. 27 al. 3, c
@@ -1637,6 +1649,8 @@ Art. 31a
 Art. 31b
 Art. 31c
 
+18.12.2024
+18.12.2024
 18.12.2024
 18.12.2024
 18.12.2024
@@ -1681,11 +1695,15 @@ Entrée en vigueur
 01.02.2025
 01.02.2025
 01.02.2025
+01.02.2025
+01.02.2025
 
 Modification
 
 Référence ROB
 
+abrogé
+modifié
 modifié
 modifié
 modifié
@@ -1708,6 +1726,8 @@ introduit
 introduit
 introduit
 
+25-002
+25-002
 25-002
 25-002
 25-002
