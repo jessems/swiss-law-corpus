@@ -3,658 +3,237 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/253650/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257033/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über die regionalen Verkehrskonferenzen (RVKV)
 
-762.413
-
-Verordnung
-über die regionalen Verkehrskonferenzen (RVKV)
-vom 24.10.2007 (Stand 01.01.2024)
+vom 24.10.2007 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 139 Absätze 1 und 3 des Gemeindegesetzes vom 16. März
-1998 (GG)1) und auf Artikel 15 Buchstabe g des Gesetzes vom 16. September
-1993 über den öffentlichen Verkehr2),
+
+gestützt auf Artikel 139 Absätze 1 und 3 des Gemeindegesetzes vom 16. März 1998 (GG)[^1] und auf Artikel 15 Buchstabe g des Gesetzes vom 16. September 1993 über den öffentlichen Verkehr[^2],
+
 auf Antrag der Bau-, Verkehrs- und Energiedirektion,
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1 Zweck
-1
-Diese Verordnung legt den räumlichen Zuständigkeitsbereich (Gebiet) der regionalen Verkehrskonferenzen (RVK) fest.
-2
+# 1 Allgemeine Bestimmungen
 
-Sie regelt ferner das Verfahren bei der Einführung einer Regionalkonferenz
-im Gebiet einer bestehenden RVK.
-Art. 2 Gebiete der RVK
-1
-Es bestehen die folgenden sechs RVK:
-a
-b
-c
-d
-e
-f
+###### Art. 1 Zweck
 
-Regionale Verkehrskonferenz Biel-Seeland-Berner Jura (RVK 1),
-Regionale Verkehrskonferenz Oberaargau (RVK 2),
-Regionale Verkehrskonferenz Emmental (RVK 3),
-Regionale Verkehrskonferenz Bern-Mittelland (RVK 4),
-Regionale Verkehrskonferenz Oberland West (RVK 5),
-Regionale Verkehrskonferenz Oberland Ost (RVK 6).
-2
-Die Zugehörigkeit der Gemeinden zu einer RVK ergibt sich aus dem Anhang
-zu dieser Verordnung.
+<sup>1</sup> Diese Verordnung legt den räumlichen Zuständigkeitsbereich (Gebiet) der regionalen Verkehrskonferenzen (RVK) fest.
 
-1)
+<sup>2</sup> Sie regelt ferner das Verfahren bei der Einführung einer Regionalkonferenz im Gebiet einer bestehenden RVK.
 
-BSG 170.11
-BSG 762.4
-* Änderungstabellen am Schluss des Erlasses
-07-118
-2)
+###### Art. 2 Gebiete der RVK
 
-762.413
+<sup>1</sup> Es bestehen die folgenden sechs RVK:
 
-2
+- a Regionale Verkehrskonferenz Biel-Seeland-Berner Jura (RVK 1),
+- b Regionale Verkehrskonferenz Oberaargau (RVK 2),
+- c Regionale Verkehrskonferenz Emmental (RVK 3),
+- d Regionale Verkehrskonferenz Bern-Mittelland (RVK 4),
+- e Regionale Verkehrskonferenz Oberland West (RVK 5),
+- f Regionale Verkehrskonferenz Oberland Ost (RVK 6).
 
-Art. 3 Doppelmitgliedschaft, Gastrecht
-1
-Der Regierungsrat kann auf Gesuch hin die Doppelmitgliedschaft einer
-Gemeinde im Grenzbereich von zwei benachbarten regionalen Verkehrskonferenzen bewilligen. Die Gemeinde und die benachbarte RVK regeln die Einzelheiten, namentlich die Form der Mitsprache und die Beiträge.
-2
+<sup>2</sup> Die Zugehörigkeit der Gemeinden zu einer RVK ergibt sich aus dem Anhang zu dieser Verordnung.
 
-Eine RVK kann Gemeinden aus dem Gebiet einer benachbarten RVK ein
-Gastrecht gewähren oder sie konsultieren. Die auf diese Weise Beigezogenen
-oder Konsultierten haben kein Stimmrecht.
-Art. 4 Auflösung der RVK
-1
-Eine RVK wird aufgelöst, wenn
-a
-b
-c
+###### Art. 3 Doppelmitgliedschaft, Gastrecht
 
-die zugehörigen Gemeinden es beschliessen,
-alle Gemeinden bis auf eine austreten oder
-eine Regionalkonferenz nach den Bestimmungen des GG eingeführt wird.
-2
-Die Auflösung einer RVK gemäss Absatz 1 Buchstaben a oder b bedarf der
-Genehmigung des Regierungsrates.
+<sup>1</sup> Der Regierungsrat kann auf Gesuch hin die Doppelmitgliedschaft einer Gemeinde im Grenzbereich von zwei benachbarten regionalen Verkehrskonferenzen bewilligen. Die Gemeinde und die benachbarte RVK regeln die Einzelheiten, namentlich die Form der Mitsprache und die Beiträge.
 
-2 Verfahren bei Einführung einer Regionalkonferenz
-Art. 5
-1
-Wo eine Regionalkonferenz eingeführt wird, tritt diese an die Stelle der bestehenden RVK im betreffenden Gebiet und übernimmt deren Aufgaben, Rechte
-und Pflichten.
-2
+<sup>2</sup> Eine RVK kann Gemeinden aus dem Gebiet einer benachbarten RVK ein Gastrecht gewähren oder sie konsultieren. Die auf diese Weise Beigezogenen oder Konsultierten haben kein Stimmrecht.
 
-Einer Regionalkonferenz gehören ab ihrer Einführung die im Anhang aufgeführten Gemeinden an. Die Übergangsfristen gelten nicht.
-3
+###### Art. 4 Auflösung der RVK
 
-Der Regierungsrat entscheidet auf Gesuch der betroffenen Gemeinden hin,
-ob bestehende Doppelmitgliedschaften weitergeführt werden.
+<sup>1</sup> Eine RVK wird aufgelöst, wenn
 
-3 Übergangs- und Schlussbestimmungen
-Art. 6 Übergangsfrist für den Wechsel von Gemeinden zu einer anderen
-RVK
-1
-Für den Wechsel von Gemeinden von einer bisherigen zu der im Anhang festgelegten RVK gilt eine Übergangsfrist bis zum 31. Dezember 2009. Diese
-Übergangsfrist gilt nicht, wenn im betreffenden Gebiet eine Regionalkonferenz
-eingeführt wird (Art. 7).
-2
+- a die zugehörigen Gemeinden es beschliessen,
+- b alle Gemeinden bis auf eine austreten oder
+- c eine Regionalkonferenz nach den Bestimmungen des GG eingeführt wird.
 
-Der Anhang bezeichnet die betroffenen Gemeinden und die Übergangsfrist
-für den Wechsel.
+<sup>2</sup> Die Auflösung einer RVK gemäss Absatz 1 Buchstaben a oder b bedarf der Genehmigung des Regierungsrates.
 
-3
+# 2 Verfahren bei Einführung einer Regionalkonferenz
 
-762.413
+###### Art. 5
 
-3
+<sup>1</sup> Wo eine Regionalkonferenz eingeführt wird, tritt diese an die Stelle der bestehenden RVK im betreffenden Gebiet und übernimmt deren Aufgaben, Rechte und Pflichten.
 
-Die betroffenen Gemeinden können mit Zustimmung der beteiligten RVKs vor
-Ablauf der Übergangsfrist gemäss Absatz 1 von einer bisherigen zu der im Anhang festgelegten RVK wechseln. Die bisherige und die neue RVK passen ihre
-Statuten entsprechend an.
-Art. 7 Übergangsregelung bei Einführung einer Regionalkonferenz
-1
-Gemeinden, die zum Zeitpunkt der Einführung einer Regionalkonferenz einem anderen Gebiet angehören, wechseln auf diesen Zeitpunkt in das Gebiet
-der im Anhang festgelegten Regionalkonferenz.
-2
+<sup>2</sup> Einer Regionalkonferenz gehören ab ihrer Einführung die im Anhang aufgeführten Gemeinden an. Die Übergangsfristen gelten nicht.
 
-Die vom Wechsel von Gemeinden betroffenen RVK passen ihre Statuten entsprechend an.
-Art. 8 Aufhebung eines Regierungsratsbeschlusses
-1
-Der Regierungsratsbeschluss Nr. 3028 vom 21. September 1994 betreffend
-Festlegung des räumlichen Zuständigkeitsbereiches der regionalen Verkehrskonferenzen gemäss Art. 15 Bst. f des Gesetzes über den öffentlichen Verkehr
-vom 16. September 1993 wird aufgehoben.
-Art. 9 Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+<sup>3</sup> Der Regierungsrat entscheidet auf Gesuch der betroffenen Gemeinden hin, ob bestehende Doppelmitgliedschaften weitergeführt werden.
 
-A1 Anhang 1 (zu den Artikeln 2, 5, 6 und 7): Zugehörigkeit der
-Gemeinden zu den regionalen Verkehrskonferenzen und zu den
-Regionalkonferenzen
-Art. A1-1 *
-Regionale Verkehrskonferenz Biel-Seeland-Berner Jura (RVK
-1) / Regionalkonferenz Biel/Bienne-Seeland-Jura bernois
-1
-Gemeinden der RVK 1 / Regionalkonferenz Biel/Bienne-Seeland- Jura bernois:
+# 3 Übergangs- und Schlussbestimmungen
 
-762.413
+###### Art. 6 Übergangsfrist für den Wechsel von Gemeinden zu einer anderen RVK
 
-4
+<sup>1</sup> Für den Wechsel von Gemeinden von einer bisherigen zu der im Anhang festgelegten RVK gilt eine Übergangsfrist bis zum 31. Dezember 2009. Diese Übergangsfrist gilt nicht, wenn im betreffenden Gebiet eine Regionalkonferenz eingeführt wird (Art. 7).
 
-Aarberg, Aegerten, Arch, Bargen (BE), Bellmund, Belprahon, Biel/Bienne,
-Brügg, Brüttelen, Büetigen, Bühl, Büren an der Aare, Champoz, Corcelles (BE),
-Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines, Diessbach bei
-Büren, Dotzigen, Epsach, Erlach, Eschert, Evilard (Leubringen), Finsterhennen, Gals, Gampelen, Grandval, Grossaffoltern, Hagneck, Hermrigen, Ins,
-Ipsach, Jens, Kallnach, Kappelen, La Ferrière, La Neuveville, Lengnau (BE),
-Leuzigen, Ligerz, Loveresse, Lüscherz, Lyss, Meienried, Meinisberg, Merzligen, Mont-Tramelan, Mörigen, Moutier, Müntschemier, Nidau, Nods, Oberwil
-bei Büren, Orpund, Orvin, Perrefitte, Péry-La Heutte, Petit-Val, Pieterlen, Plateau de Diesse, Port, Radelfingen, Rapperswil (BE) (spätestens ab 1.1.2010) 3),
-Rebévelier, Reconvilier, Renan (BE), Roches (BE), Romont (BE), Rüti bei Büren, Safnern, Saicourt, Sauge, Saules (BE), Schelten, Scheuren, Schüpfen
-(spätestens ab 1.1.2010)4), Schwadernau, Seedorf (BE), Seehof, Siselen, Sonceboz-Sombeval, Sonvilier, Sorvilier, St-Imier, Studen (BE), Sutz-Lattrigen,
-Täuffelen, Tavannes, Tramelan, Treiten, Tschugg, Twann-Tüscherz, Valbirse,
-Villeret, Vinelz, Walperswil, Wengi bei Büren, Worben. *
-Art. A1-2 *
-Regionale Verkehrskonferenz Oberaargau (RVK 2) / Regionalkonferenz Oberaargau
-1
-Gemeinden der RVK 2 / Regionalkonferenz Oberaargau:
-Aarwangen, Attiswil, Auswil, Bannwil, Berken, Bettenhausen, Bleienbach,
-Busswil bei Melchnau, Dürrenroth (bis spätestens 31.12.2009), Eriswil, Farnern, Gondiswil, Graben, Heimenhausen, Herzogenbuchsee, Huttwil, Inkwill,
-Langenthal, Lotzwil, Madiswil, Melchnau, Niederbipp, Niederönz, Oberbipp,
-Ochlenberg, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach, Rohrbachgraben, Rumisberg, Rütschelen, Schwarzhäusern, Seeberg, Thörigen, Thunstetten, Ursenbach, Walliswil bei Niederbipp, Walliswil bei Wangen, Walterswil
-(BE), Wangen an der Aare, Wiedlisbach, Wynau, Wyssachen. *
-Art. A1-3 *
-Regionale Verkehrskonferenz Emmental (RVK 3) / Regionalkonferenz Emmental
-1
-Gemeinden der RVK 3 / Regionalkonferenz Emmental:
+<sup>2</sup> Der Anhang bezeichnet die betroffenen Gemeinden und die Übergangsfrist für den Wechsel.
 
-3)
-4)
+<sup>3</sup> Die betroffenen Gemeinden können mit Zustimmung der beteiligten RVKs vor Ablauf der Übergangsfrist gemäss Absatz 1 von einer bisherigen zu der im Anhang festgelegten RVK wechseln. Die bisherige und die neue RVK passen ihre Statuten entsprechend an.
 
-bisher: RVK Bern-Mittelland
-bisher: RVK Bern-Mittelland
+###### Art. 7 Übergangsregelung bei Einführung einer Regionalkonferenz
 
-5
+<sup>1</sup> Gemeinden, die zum Zeitpunkt der Einführung einer Regionalkonferenz einem anderen Gebiet angehören, wechseln auf diesen Zeitpunkt in das Gebiet der im Anhang festgelegten Regionalkonferenz.
 
-762.413
+<sup>2</sup> Die vom Wechsel von Gemeinden betroffenen RVK passen ihre Statuten entsprechend an.
 
-Aefligen, Affoltern im Emmental, Alchenstorf, Arni (BE) (bis spätestens
-31.12.2009), Bätterkinden (spätestens ab 1.1.2010)5), Biglen (bis spätestens
-31.12.2009), Bowil (bis spätestens 31.12.2009), Brenzikofen (bis spätestens
-31.12.2009), Burgdorf, Dürrenroth (spätestens ab 1.1.2010)6), Eggiwil, Ersigen,
-Freimettigen (bis spätestens 31.12.2009), Grosshöchstetten (bis spätestens
-31.12.2009), Hasle bei Burgdorf, Häutligen (bis spätestens 31.12.2009), Heimiswil, Hellsau, Herbligen (bis spätestens 31.12.2009), Hindelbank (spätestens
-ab 1.1.2010)7), Höchstetten, Kernenried (spätestens ab 1.1.2010)8), Kirchberg
-(BE), Konolfingen (bis spätestens 31.12.2009), Koppigen, Krauchthal (spätestens ab 1.1.2010)9), Landiswil (bis spätestens 31.12.2009), Langnau im Emmental, Lauperswil, Linden (bis spätestens 31.12.2009), Lützelflüh, Lyssach,
-Mirchel (bis spätestens 31.12.2009), Niederhünigen (bis spätestens
-31.12.2009), Oberburg, Oberdiessbach (bis spätestens 31.12.2009), Oberhünigen (bis spätestens 31.12.2009), Oberthal (bis spätestens 31.12.2009), Röthenbach im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüegsau, Rumendingen, Rüti bei Lyssach, Schangnau, Schlosswil (bis spätestens 31.12.2009), Signau, Sumiswald, Trachselwald, Trub, Trubschachen, Utzenstorf, Walkringen
-(bis spätestens 31.12.2009), Wiler bei Utzenstorf, Willadingen, Wynigen, Zäziwil (bis spätestens 31.12.2009), Zielebach. *
-Art. A1-4 *
-Regionale Verkehrskonferenz Bern-Mittelland (RVK 4) / Regionalkonferenz Bern-Mittelland
-1
-Gemeinden der RVK 4 / Regionalkonferenz Bern- Mittelland:
+###### Art. 8 Aufhebung eines Regierungsratsbeschlusses
 
-5)
-6)
-7)
-8)
-9)
+<sup>1</sup> Der Regierungsratsbeschluss Nr. 3028 vom 21. September 1994 betreffend Festlegung des räumlichen Zuständigkeitsbereiches der regionalen Verkehrskonferenzen gemäss Art. 15 Bst. f des Gesetzes über den öffentlichen Verkehr vom 16. September 1993 wird aufgehoben.
 
-bisher: RVK Bern-Mittelland
-bisher: RVK Oberaargau
-bisher: RVK Bern-Mittelland
-bisher: RVK Bern-Mittelland
-bisher: RVK Bern-Mittelland
+###### Art. 9 Inkrafttreten
 
-762.413
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-6
+# A1 Anhang 1 (zu den Artikeln 2, 5, 6 und 7): Zugehörigkeit der Gemeinden zu den regionalen Verkehrskonferenzen und zu den Regionalkonferenzen
 
-Allmendingen, Arni (BE) (spätestens ab 1.1.2010)10), Bangerten (bis spätestens
-31.12.2009), Bäriswil, Bätterkinden (bis spätestens 31.12.2009), Belp, Bern,
-Biglen (spätestens ab 1.1.2010)11), Bolligen, Bowil (spätestens ab 1.1.2010)12),
-Bremgarten bei Bern, Brenzikofen (spätestens ab 1.1.2010)13), Deisswil bei
-Münchenbuchsee, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen
-(spätestens ab 1.1.2010)14), Gerzensee, Grosshöchstetten (spätestens ab
-1.1.2010)15), Guggisberg, Gurbrü, Häutligen (spätestens ab 1.1.2010)16), Herbligen (spätestens ab 1.1.2010)17), Hindelbank (bis spätestens 31.12.2009), Iffwil,
-Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kernenried (bis spätestens
-31.12.2009), Kiesen, Kirchdorf (BE), Kirchlindach, Köniz, Konolfingen (spätestens ab 1.1.2010)18), Krauchthal (bis spätestens 31.12.2009), Kriechenwil, Landiswil (spätestens ab 1.1.2010)19), Laupen, Linden (spätestens ab 1.1.2010)20),
-Mattstetten, Meikirch, Mirchel (spätestens ab 1.1.2010)21), Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg,
-Niederhünigen (spätestens ab 1.1.2010)22), Niedermuhlern, Oberbalm, Oberdiessbach (spätestens ab 1.1.2010)23), Oberhünigen (spätestens ab
-1.1.2010)24), Oberthal (spätestens ab 1.1.2010)25), Oppligen, Ostermundigen,
-Rapperswil (BE) (bis spätestens 31.12.2009), Riggisberg, Rubigen, Rüeggisberg, Rüschegg, Schüpfen (bis spätestens 31.12.2009), Schwarzenburg, Stettlen, Thurnen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen
-(spätestens ab 1.1.2010)26), Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei
-Bern, Worb, Zäziwil (spätestens ab 1.1.2010)27), Zollikofen, Zuzwil (BE). *
+###### Art. A1-1 \* Regionale Verkehrskonferenz Biel-Seeland-Berner Jura (RVK 1) / Regionalkonferenz Biel/Bienne-Seeland-Jura bernois
 
-10)
+<sup>1</sup> Gemeinden der RVK 1 / Regionalkonferenz Biel/Bienne-Seeland-Jura bernois:
 
-bisher: RVK Emmental
-bisher: RVK Emmental
-12)
-bisher: RVK Emmental
-13)
-bisher: RVK Emmental
-14)
-bisher: RVK Emmental
-15)
-bisher: RVK Emmental
-16)
-bisher: RVK Emmental
-17)
-bisher: RVK Emmental
-18)
-bisher: RVK Emmental
-19)
-bisher: RVK Emmental
-20)
-bisher: RVK Emmental
-21)
-bisher: RVK Emmental
-22)
-bisher: RVK Emmental
-23)
-bisher: RVK Emmental
-24)
-bisher: RVK Emmental
-25)
-bisher: RVK Emmental
-26)
-bisher: RVK Emmental
-27)
-bisher: RVK Emmental
-11)
+Aarberg, Aegerten, Arch, Bargen (BE), Bellmund, Belprahon, Biel/Bienne, Brügg, Brüttelen, Büetigen, Bühl, Büren an der Aare, Champoz, Corcelles (BE), Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines, Diessbach bei Büren, Dotzigen, Epsach, Erlach, Eschert, Evilard, Finsterhennen, Gals, Gampelen, Grandval, Grossaffoltern, Hagneck, Hermrigen, Ins, Ipsach, Jens, Kallnach, Kappelen, La Ferrière, La Neuveville, Lengnau (BE), Leuzigen, Ligerz, Loveresse, Lüscherz, Lyss, Meienried, Meinisberg, Merzligen, Mont-Tramelan, Mörigen, Müntschemier, Nidau, Nods, Oberwil bei Büren, Orpund, Orvin, Perrefitte, Péry-La Heutte, Petit-Val, Pieterlen, Plateau de Diesse, Port, Radelfingen, Rapperswil (BE) (spätestens ab 1.1.2010)[^3], Rebévelier, Reconvilier, Renan (BE), Roches (BE), Romont (BE), Rüti bei Büren, Safnern, Saicourt, Sauge, Saules (BE), Schelten, Scheuren, Schüpfen (spätestens ab 1.1.2010)[^4], Schwadernau, Seedorf (BE), Seehof, Siselen, Sonceboz-Sombeval, Sonvilier, Sorvilier, St-Imier, Studen (BE), Sutz-Lattrigen, Täuffelen, Tavannes, Tramelan, Treiten, Tschugg, Twann-Tüscherz, Valbirse, Villeret, Vinelz, Walperswil, Wengi bei Büren, Worben. \*
 
-7
+###### Art. A1-2 \* Regionale Verkehrskonferenz Oberaargau (RVK 2) / Regionalkonferenz Oberaargau
 
-762.413
+<sup>1</sup> Gemeinden der RVK 2 / Regionalkonferenz Oberaargau:
 
-Art. A1-5 *
-Regionale Verkehrskonferenz Oberland West (RVK 5) / Regionalkonferenz Thun-Oberland West
-1
-Gemeinden der RVK 5 / Regionalkonferenz Thun- Oberland West:
-Adelboden, Aeschi bei Spiez, Amsoldingen, Blumenstein, Boltigen, Buchholterberg, Burgistein, Därstetten, Diemtigen, Eriz, Erlenbach im Simmental, Fahrni,
-Forst-Längenbühl, Frutigen, Gsteig, Gurzelen, Heiligenschwendi, Heimberg,
-Hilterfingen, Homberg, Horrenbach-Buchen, Kandergrund, Kandersteg, Krattigen, Lauenen, Lenk, Oberhofen am Thunersee, Oberlangenegg, Oberwil im
-Simmental, Pohlern, Reichenbach im Kandertal, Reutigen, Saanen, Seftigen,
-Sigriswil, Spiez, St. Stephan, Steffisburg, Stocken-Höfen, Teuffenthal (BE),
-Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn, Wattenwil, Wimmis, Zweisimmen. *
-Art. A1-6 *
-Regionale Verkehrskonferenz Oberland Ost (RVK 6) / Regionalkonferenz Oberland Ost
-1
-Gemeinden der RVK 6 / Regionalkonferenz Oberland Ost:
-Beatenberg, Bönigen, Brienz (BE), Brienzwiler, Därligen, Grindelwald, Gsteigwiler, Gündlischwand, Guttannen, Habkern, Hasliberg, Hofstetten bei Brienz,
-Innertkirchen, Interlaken, Iseltwald, Lauterbrunnen, Leissigen, Lütschenthal,
-Matten bei Interlaken, Meiringen, Niederried bei Interlaken, Oberried am Brienzersee, Ringgenberg (BE), Saxeten, Schattenhalb, Schwanden bei Brienz, Unterseen, Wilderswil.
+Aarwangen, Attiswil, Auswil, Bannwil, Berken, Bettenhausen, Bleienbach, Busswil bei Melchnau, Dürrenroth (bis spätestens 31.12.2009), Eriswil, Farnern, Gondiswil, Graben, Heimenhausen, Herzogenbuchsee, Huttwil, Inkwill, Langenthal, Lotzwil, Madiswil, Melchnau, Niederbipp, Niederönz, Oberbipp, Ochlenberg, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach, Rohrbachgraben, Rumisberg, Rütschelen, Schwarzhäusern, Seeberg, Thörigen, Thunstetten, Ursenbach, Walliswil bei Niederbipp, Walliswil bei Wangen, Walterswil (BE), Wangen an der Aare, Wiedlisbach, Wynau, Wyssachen. \*
 
-Bern, 24. Oktober 2007
+###### Art. A1-3 \* Regionale Verkehrskonferenz Emmental (RVK 3) / Regionalkonferenz Emmental
 
-Im Namen des Regierungsrates
-Der Präsident: Gasche
-Der Staatsschreiber: Nuspliger
+<sup>1</sup> Gemeinden der RVK 3 / Regionalkonferenz Emmental:
 
-762.413
+Aefligen, Affoltern im Emmental, Alchenstorf, Arni (BE) (bis spätestens 31.12.2009), Bätterkinden (spätestens ab 1.1.2010)[^5], Biglen (bis spätestens 31.12.2009), Bowil (bis spätestens 31.12.2009), Brenzikofen (bis spätestens 31.12.2009), Burgdorf, Dürrenroth (spätestens ab 1.1.2010)[^6], Eggiwil, Ersigen, Freimettigen (bis spätestens 31.12.2009), Grosshöchstetten (bis spätestens 31.12.2009), Hasle bei Burgdorf, Häutligen (bis spätestens 31.12.2009), Heimiswil, Hellsau, Herbligen (bis spätestens 31.12.2009), Hindelbank (spätestens ab 1.1.2010)[^7], Höchstetten, Kernenried (spätestens ab 1.1.2010)[^8], Kirchberg (BE), Konolfingen (bis spätestens 31.12.2009), Koppigen, Krauchthal (spätestens ab 1.1.2010)[^9], Landiswil (bis spätestens 31.12.2009), Langnau im Emmental, Lauperswil, Linden (bis spätestens 31.12.2009), Lützelflüh, Lyssach, Mirchel (bis spätestens 31.12.2009), Niederhünigen (bis spätestens 31.12.2009), Oberburg, Oberdiessbach (bis spätestens 31.12.2009), Oberhünigen (bis spätestens 31.12.2009), Oberthal (bis spätestens 31.12.2009), Röthenbach im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüegsau, Rumendingen, Rüti bei Lyssach, Schangnau, Schlosswil (bis spätestens 31.12.2009), Signau, Sumiswald, Trachselwald, Trub, Trubschachen, Utzenstorf, Walkringen (bis spätestens 31.12.2009), Wiler bei Utzenstorf, Willadingen, Wynigen, Zäziwil (bis spätestens 31.12.2009), Zielebach. \*
 
-8
+###### Art. A1-4 \* Regionale Verkehrskonferenz Bern-Mittelland (RVK 4) / Regionalkonferenz Bern-Mittelland
+
+<sup>1</sup> Gemeinden der RVK 4 / Regionalkonferenz Bern- Mittelland:
+
+Allmendingen, Arni (BE) (spätestens ab 1.1.2010)[^10], Bangerten (bis spätestens 31.12.2009), Bäriswil, Bätterkinden (bis spätestens 31.12.2009), Belp, Bern, Biglen (spätestens ab 1.1.2010)[^11], Bolligen, Bowil (spätestens ab 1.1.2010)[^12], Bremgarten bei Bern, Brenzikofen (spätestens ab 1.1.2010)[^13], Deisswil bei Münchenbuchsee, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen (spätestens ab 1.1.2010)[^14], Gerzensee, Grosshöchstetten (spätestens ab 1.1.2010)[^15], Guggisberg, Gurbrü, Häutligen (spätestens ab 1.1.2010)[^16], Herbligen (spätestens ab 1.1.2010)[^17], Hindelbank (bis spätestens 31.12.2009), Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kernenried (bis spätestens 31.12.2009), Kiesen, Kirchdorf (BE), Kirchlindach, Köniz, Konolfingen (spätestens ab 1.1.2010)[^18], Krauchthal (bis spätestens 31.12.2009), Kriechenwil, Landiswil (spätestens ab 1.1.2010)[^19], Laupen, Linden (spätestens ab 1.1.2010)[^20], Mattstetten, Meikirch, Mirchel (spätestens ab 1.1.2010)[^21], Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Niederhünigen (spätestens ab 1.1.2010)[^22], Niedermuhlern, Oberbalm, Oberdiessbach (spätestens ab 1.1.2010)[^23], Oberhünigen (spätestens ab 1.1.2010)[^24], Oberthal (spätestens ab 1.1.2010)[^25], Oppligen, Ostermundigen, Rapperswil (BE) (bis spätestens 31.12.2009), Riggisberg, Rubigen, Rüeggisberg, Rüschegg, Schüpfen (bis spätestens 31.12.2009), Schwarzenburg, Stettlen, Thurnen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen (spätestens ab 1.1.2010)[^26], Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei Bern, Worb, Zäziwil (spätestens ab 1.1.2010)[^27], Zollikofen, Zuzwil (BE). \*
+
+###### Art. A1-5 \* Regionale Verkehrskonferenz Oberland West (RVK 5) / Regionalkonferenz Thun-Oberland West
+
+<sup>1</sup> Gemeinden der RVK 5 / Regionalkonferenz Thun- Oberland West:
+
+Adelboden, Aeschi bei Spiez, Amsoldingen, Blumenstein, Boltigen, Buchholterberg, Burgistein, Därstetten, Diemtigen, Eriz, Erlenbach im Simmental, Fahrni, Forst-Längenbühl, Frutigen, Gsteig, Gurzelen, Heiligenschwendi, Heimberg, Hilterfingen, Homberg, Horrenbach-Buchen, Kandergrund, Kandersteg, Krattigen, Lauenen, Lenk, Oberhofen am Thunersee, Oberlangenegg, Oberwil im Simmental, Pohlern, Reichenbach im Kandertal, Reutigen, Saanen, Seftigen, Sigriswil, Spiez, St. Stephan, Steffisburg, Stocken-Höfen, Teuffenthal (BE), Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn, Wattenwil, Wimmis, Zweisimmen. \*
+
+###### Art. A1-6 \* Regionale Verkehrskonferenz Oberland Ost (RVK 6) / Regionalkonferenz Oberland Ost
+
+<sup>1</sup> Gemeinden der RVK 6 / Regionalkonferenz Oberland Ost:
+
+Beatenberg, Bönigen, Brienz (BE), Brienzwiler, Därligen, Grindelwald, Gsteigwiler, Gündlischwand, Guttannen, Habkern, Hasliberg, Hofstetten bei Brienz, Innertkirchen, Interlaken, Iseltwald, Lauterbrunnen, Leissigen, Lütschenthal, Matten bei Interlaken, Meiringen, Niederried bei Interlaken, Oberried am Brienzersee, Ringgenberg (BE), Saxeten, Schattenhalb, Schwanden bei Brienz, Unterseen, Wilderswil.
+
+Bern, 24. Oktober 2007 Im Namen des Regierungsrates Der Präsident: Gasche Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-24.10.2007
-15.10.2008
-15.10.2008
-15.10.2008
-11.11.2009
-11.11.2009
-11.11.2009
-01.12.2010
-22.12.2010
-14.12.2011
-07.11.2012
-07.11.2012
-06.11.2013
-06.11.2013
-06.11.2013
-13.11.2013
-12.11.2014
-28.10.2015
-28.10.2015
-28.10.2015
-16.11.2016
-22.11.2017
-28.11.2018
-06.11.2019
-06.11.2019
-06.11.2019
-14.10.2020
-14.10.2020
-16.12.2020
-20.10.2021
-23.11.2022
-08.11.2023
-08.11.2023
 
-Inkrafttreten
-01.01.2008
-01.01.2009
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2011
-01.01.2011
-01.01.2012
-01.01.2013
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2022
-01.01.2023
-01.01.2024
-01.01.2024
-
-Element
-Erlass
-Art. A1-2 Abs. 1
-Art. A1-3 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-1 Abs. 1
-Art. A1-2 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-2
-Art. A1-1 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-1 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-3
-Art. A1-5
-Art. A1-6
-Art. A1-4
-Art. A1-1
-Art. A1-1 Abs. 1
-Art. A1-2 Abs. 1
-Art. A1-3 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-2 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-5 Abs. 1
-Art. A1-2 Abs. 1
-Art. A1-3 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-2 Abs. 1
-Art. A1-5 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-07-118
-08-115
-08-115
-08-115
-09-142
-09-142
-09-142
-10-105
-11-6
-12-8
-12-104
-12-104
-13-98
-13-98
-13-98
-13-101
-14-111
-15-89
-15-89
-15-89
-16-082
-17-063
-18-101
-19-068
-19-068
-19-068
-20-104
-20-104
-20-141
-21-089
-22-108
-23-071
-23-071
-
-9
-
-762.413
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 24.10.2007 | 01.01.2008 | Erlass | Erstfassung | 07-118 |
+| 15.10.2008 | 01.01.2009 | Art. A1-2 Abs. 1 | geändert | 08-115 |
+| 15.10.2008 | 01.01.2010 | Art. A1-3 Abs. 1 | geändert | 08-115 |
+| 15.10.2008 | 01.01.2010 | Art. A1-4 Abs. 1 | geändert | 08-115 |
+| 11.11.2009 | 01.01.2010 | Art. A1-1 Abs. 1 | geändert | 09-142 |
+| 11.11.2009 | 01.01.2010 | Art. A1-2 Abs. 1 | geändert | 09-142 |
+| 11.11.2009 | 01.01.2010 | Art. A1-4 Abs. 1 | geändert | 09-142 |
+| 01.12.2010 | 01.01.2011 | Art. A1-2 | geändert | 10-105 |
+| 22.12.2010 | 01.01.2011 | Art. A1-1 Abs. 1 | geändert | 11-6 |
+| 14.12.2011 | 01.01.2012 | Art. A1-4 Abs. 1 | geändert | 12-8 |
+| 07.11.2012 | 01.01.2013 | Art. A1-1 Abs. 1 | geändert | 12-104 |
+| 07.11.2012 | 01.01.2013 | Art. A1-4 Abs. 1 | geändert | 12-104 |
+| 06.11.2013 | 01.01.2014 | Art. A1-3 | geändert | 13-98 |
+| 06.11.2013 | 01.01.2014 | Art. A1-5 | geändert | 13-98 |
+| 06.11.2013 | 01.01.2014 | Art. A1-6 | geändert | 13-98 |
+| 13.11.2013 | 01.01.2014 | Art. A1-4 | geändert | 13-101 |
+| 12.11.2014 | 01.01.2015 | Art. A1-1 | geändert | 14-111 |
+| 28.10.2015 | 01.01.2016 | Art. A1-1 Abs. 1 | geändert | 15-89 |
+| 28.10.2015 | 01.01.2016 | Art. A1-2 Abs. 1 | geändert | 15-89 |
+| 28.10.2015 | 01.01.2016 | Art. A1-3 Abs. 1 | geändert | 15-89 |
+| 16.11.2016 | 01.01.2017 | Art. A1-4 Abs. 1 | geändert | 16-082 |
+| 22.11.2017 | 01.01.2018 | Art. A1-4 Abs. 1 | geändert | 17-063 |
+| 28.11.2018 | 01.01.2019 | Art. A1-4 Abs. 1 | geändert | 18-101 |
+| 06.11.2019 | 01.01.2020 | Art. A1-2 Abs. 1 | geändert | 19-068 |
+| 06.11.2019 | 01.01.2020 | Art. A1-4 Abs. 1 | geändert | 19-068 |
+| 06.11.2019 | 01.01.2020 | Art. A1-5 Abs. 1 | geändert | 19-068 |
+| 14.10.2020 | 01.01.2021 | Art. A1-2 Abs. 1 | geändert | 20-104 |
+| 14.10.2020 | 01.01.2021 | Art. A1-3 Abs. 1 | geändert | 20-104 |
+| 16.12.2020 | 01.01.2021 | Art. A1-4 Abs. 1 | geändert | 20-141 |
+| 20.10.2021 | 01.01.2022 | Art. A1-4 Abs. 1 | geändert | 21-089 |
+| 23.11.2022 | 01.01.2023 | Art. A1-4 Abs. 1 | geändert | 22-108 |
+| 08.11.2023 | 01.01.2024 | Art. A1-2 Abs. 1 | geändert | 23-071 |
+| 08.11.2023 | 01.01.2024 | Art. A1-5 Abs. 1 | geändert | 23-071 |
+| 17.09.2025 | 01.01.2026 | Art. A1-1 Abs. 1 | geändert | 25-077 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. A1-1
-Art. A1-1 Abs. 1
-Art. A1-1 Abs. 1
-Art. A1-1 Abs. 1
-Art. A1-1 Abs. 1
-Art. A1-2
-Art. A1-2 Abs. 1
-Art. A1-2 Abs. 1
-Art. A1-2 Abs. 1
-Art. A1-2 Abs. 1
-Art. A1-2 Abs. 1
-Art. A1-2 Abs. 1
-Art. A1-3
-Art. A1-3 Abs. 1
-Art. A1-3 Abs. 1
-Art. A1-3 Abs. 1
-Art. A1-4
-Art. A1-4 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-4 Abs. 1
-Art. A1-5
-Art. A1-5 Abs. 1
-Art. A1-5 Abs. 1
-Art. A1-6
 
-Beschluss
-24.10.2007
-12.11.2014
-11.11.2009
-22.12.2010
-07.11.2012
-28.10.2015
-01.12.2010
-15.10.2008
-11.11.2009
-28.10.2015
-06.11.2019
-14.10.2020
-08.11.2023
-06.11.2013
-15.10.2008
-28.10.2015
-14.10.2020
-13.11.2013
-15.10.2008
-11.11.2009
-14.12.2011
-07.11.2012
-16.11.2016
-22.11.2017
-28.11.2018
-06.11.2019
-16.12.2020
-20.10.2021
-23.11.2022
-06.11.2013
-06.11.2019
-08.11.2023
-06.11.2013
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.10.2007 | 01.01.2008 | Erstfassung | 07-118 |
+| Art. A1-1 | 12.11.2014 | 01.01.2015 | geändert | 14-111 |
+| Art. A1-1 Abs. 1 | 11.11.2009 | 01.01.2010 | geändert | 09-142 |
+| Art. A1-1 Abs. 1 | 22.12.2010 | 01.01.2011 | geändert | 11-6 |
+| Art. A1-1 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 12-104 |
+| Art. A1-1 Abs. 1 | 28.10.2015 | 01.01.2016 | geändert | 15-89 |
+| Art. A1-1 Abs. 1 | 17.09.2025 | 01.01.2026 | geändert | 25-077 |
+| Art. A1-2 | 01.12.2010 | 01.01.2011 | geändert | 10-105 |
+| Art. A1-2 Abs. 1 | 15.10.2008 | 01.01.2009 | geändert | 08-115 |
+| Art. A1-2 Abs. 1 | 11.11.2009 | 01.01.2010 | geändert | 09-142 |
+| Art. A1-2 Abs. 1 | 28.10.2015 | 01.01.2016 | geändert | 15-89 |
+| Art. A1-2 Abs. 1 | 06.11.2019 | 01.01.2020 | geändert | 19-068 |
+| Art. A1-2 Abs. 1 | 14.10.2020 | 01.01.2021 | geändert | 20-104 |
+| Art. A1-2 Abs. 1 | 08.11.2023 | 01.01.2024 | geändert | 23-071 |
+| Art. A1-3 | 06.11.2013 | 01.01.2014 | geändert | 13-98 |
+| Art. A1-3 Abs. 1 | 15.10.2008 | 01.01.2010 | geändert | 08-115 |
+| Art. A1-3 Abs. 1 | 28.10.2015 | 01.01.2016 | geändert | 15-89 |
+| Art. A1-3 Abs. 1 | 14.10.2020 | 01.01.2021 | geändert | 20-104 |
+| Art. A1-4 | 13.11.2013 | 01.01.2014 | geändert | 13-101 |
+| Art. A1-4 Abs. 1 | 15.10.2008 | 01.01.2010 | geändert | 08-115 |
+| Art. A1-4 Abs. 1 | 11.11.2009 | 01.01.2010 | geändert | 09-142 |
+| Art. A1-4 Abs. 1 | 14.12.2011 | 01.01.2012 | geändert | 12-8 |
+| Art. A1-4 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 12-104 |
+| Art. A1-4 Abs. 1 | 16.11.2016 | 01.01.2017 | geändert | 16-082 |
+| Art. A1-4 Abs. 1 | 22.11.2017 | 01.01.2018 | geändert | 17-063 |
+| Art. A1-4 Abs. 1 | 28.11.2018 | 01.01.2019 | geändert | 18-101 |
+| Art. A1-4 Abs. 1 | 06.11.2019 | 01.01.2020 | geändert | 19-068 |
+| Art. A1-4 Abs. 1 | 16.12.2020 | 01.01.2021 | geändert | 20-141 |
+| Art. A1-4 Abs. 1 | 20.10.2021 | 01.01.2022 | geändert | 21-089 |
+| Art. A1-4 Abs. 1 | 23.11.2022 | 01.01.2023 | geändert | 22-108 |
+| Art. A1-5 | 06.11.2013 | 01.01.2014 | geändert | 13-98 |
+| Art. A1-5 Abs. 1 | 06.11.2019 | 01.01.2020 | geändert | 19-068 |
+| Art. A1-5 Abs. 1 | 08.11.2023 | 01.01.2024 | geändert | 23-071 |
+| Art. A1-6 | 06.11.2013 | 01.01.2014 | geändert | 13-98 |
 
-Inkrafttreten
-01.01.2008
-01.01.2015
-01.01.2010
-01.01.2011
-01.01.2013
-01.01.2016
-01.01.2011
-01.01.2009
-01.01.2010
-01.01.2016
-01.01.2020
-01.01.2021
-01.01.2024
-01.01.2014
-01.01.2010
-01.01.2016
-01.01.2021
-01.01.2014
-01.01.2010
-01.01.2010
-01.01.2012
-01.01.2013
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2023
-01.01.2014
-01.01.2020
-01.01.2024
-01.01.2014
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-07-118
-14-111
-09-142
-11-6
-12-104
-15-89
-10-105
-08-115
-09-142
-15-89
-19-068
-20-104
-23-071
-13-98
-08-115
-15-89
-20-104
-13-101
-08-115
-09-142
-12-8
-12-104
-16-082
-17-063
-18-101
-19-068
-20-141
-21-089
-22-108
-13-98
-19-068
-23-071
-13-98
+[^1]: BSG 170.11
+[^2]: BSG 762.4
+[^3]: bisher: RVK Bern-Mittelland
+[^4]: bisher: RVK Bern-Mittelland
+[^5]: bisher: RVK Bern-Mittelland
+[^6]: bisher: RVK Oberaargau
+[^7]: bisher: RVK Bern-Mittelland
+[^8]: bisher: RVK Bern-Mittelland
+[^9]: bisher: RVK Bern-Mittelland
+[^10]: bisher: RVK Emmental
+[^11]: bisher: RVK Emmental
+[^12]: bisher: RVK Emmental
+[^13]: bisher: RVK Emmental
+[^14]: bisher: RVK Emmental
+[^15]: bisher: RVK Emmental
+[^16]: bisher: RVK Emmental
+[^17]: bisher: RVK Emmental
+[^18]: bisher: RVK Emmental
+[^19]: bisher: RVK Emmental
+[^20]: bisher: RVK Emmental
+[^21]: bisher: RVK Emmental
+[^22]: bisher: RVK Emmental
+[^23]: bisher: RVK Emmental
+[^24]: bisher: RVK Emmental
+[^25]: bisher: RVK Emmental
+[^26]: bisher: RVK Emmental
+[^27]: bisher: RVK Emmental
