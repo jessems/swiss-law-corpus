@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.1"
 title: "Gesetz über das öffentliche Unterrichtswesen"
 lang: "de"
-version: "2021-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.1/versions/2943/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.1/versions/3597/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19129"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das öffentliche Unterrichtswesen
 
 (GUW)
 
-vom 04.07.1962 (Stand 01.08.2021)
+vom 04.07.1962 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -84,7 +84,7 @@ beschliesst:
 - a) den Primarunterricht;
 - b) den Sekundarunterricht;
 - c) den Mittelschulunterricht;
-- d) den Hochschulunterricht.
+- d) \* den Unterricht auf der Tertiärstufe.
 
 ###### Art. 5
 
@@ -101,14 +101,14 @@ beschliesst:
 
 <sup>1</sup> Der Unterricht in der Sekundarstufe I wird, unter Vorbehalt der Bestimmungen von Artikel 8, in den Orientierungsschulen erteilt. \*
 
-###### Art. 7 Mittel- und Hochschulunterricht
+###### Art. 7 Mittelschulunterricht der Sekundarstufe II und Unterricht auf der Tertiärstufe \*
 
 <sup>1</sup> Mittelschulen sind:
 
 - a) \* …
 - b) die verschiedenen Bildungsanstalten mit ihren Latein-, Naturwissenschaftlichen- und Handelsabteilungen.
 
-<sup>2</sup> Der Grosse Rat kann auf dem Dekretswege andere Schulen vorsehen. Er kann im besondern die Eröffnung einer oder mehrerer Abteilungen eines Technikums und einer Hochschule beschliessen.
+<sup>2</sup> Der Grosse Rat kann auf dem Dekretsweg andere Abteilungen des Unterrichts schaffen. \*
 
 <sup>3</sup> Der Grosse Rat kann den Staatsrat beauftragen, mit öffentlichen Körperschaften oder Bildungsanstalten Verträge einzugehen, um gewisse Zweige des Unterrichtswesens gemeinsam aufzubauen.
 
@@ -119,7 +119,7 @@ beschliesst:
 <sup>1</sup> Der Unterricht auf der Primar- und Orientierungsschulstufe obliegt: \*
 
 - a) \* dem Staat für die pädagogischen Bereiche;
-- b) \* en Gemeinden für Fragen der Organisation und Logistik (Verbindung zu den Eltern, Transport, Mahlzeiten, Schultage, Gebäude usw.).
+- b) \* den Gemeinden für Fragen der Organisation und Logistik (Verbindung zu den Eltern, Transport, Mahlzeiten, Schultage, Gebäude usw.).
 
 <sup>2</sup> Mit Zustimmung des Departements kann eine Gemeinde mit einer öffentlichen oder privaten Bildungsanstalt einen Vertrag abschliessen, um ihr die Erteilung dieses Unterrichtes zu übertragen.
 
@@ -256,6 +256,12 @@ beschliesst:
 ###### Art. 26 Bewilligung
 
 <sup>1</sup> Soweit sich ihr Lehrplan auf die Zeit der obligatorischen Schulpflicht erstreckt, kann der Staatsrat von sich aus oder auf Verlangen der Gemeinde die privaten Sekundarschulen der Bewilligungspflicht unterstellen. Die Artikel 19 bis 21 sind sinngemäss anwendbar. \*
+
+### 1.4.3a Bestimmungen, welche für private tertiäre Leistungsanbieter gelten \*
+
+###### Art. 26a \* Private tertiäre Leistungsanbieter von Bildungsgängen, die zu Abschlüssen auf Hochschulstufe führen
+
+<sup>1</sup> Artikel 16 des Gesetzes über die Förderung von Hochschulen und Forschung (FHFG) gilt für private tertiäre Leistungsanbieter von Bildungsgängen, die zu Abschlüssen auf Hochschulstufe führen.
 
 ### 1.4.4 Evangelisch-Reformierte Schulen
 
@@ -1156,6 +1162,11 @@ CSW RO/AGS 1962 f 196 | d 196, 1963 f 100 | d 98
 | 10.09.2020 | 01.08.2021 | Art. 115 Abs. 5 | aufgehoben | RO/AGS 2021-111, 2021-112 |
 | 10.09.2020 | 01.08.2021 | Art. 115 Abs. 6 | aufgehoben | RO/AGS 2021-111, 2021-112 |
 | 10.09.2020 | 01.08.2021 | Art. 115 Abs. 7 | geändert | RO/AGS 2021-111, 2021-112 |
+| 15.05.2024 | 01.01.2026 | Art. 4 Abs. 1, d) | geändert | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 7 | Titel geändert | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 7 Abs. 2 | geändert | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Titel 1.4.3a | eingefügt | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 26a | eingefügt | RO/AGS 2024-107 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1170,13 +1181,16 @@ CSW RO/AGS 1962 f 196 | d 196, 1963 f 100 | d 98
 | Art. 3 Abs. 3 | 16.05.1986 | 01.09.1987 | geändert | RO/AGS 1986 f 1, 225 \| d 1, 239 |
 | Art. 3a | 16.05.1986 | 01.09.1987 | eingefügt | RO/AGS 1986 f 1, 225 \| d 1, 239 |
 | Art. 3b | 13.11.1995 | 01.05.1996 | eingefügt | RO/AGS 1996 f 54 \| d 55 |
+| Art. 4 Abs. 1, d) | 15.05.2024 | 01.01.2026 | geändert | RO/AGS 2024-107 |
 | Art. 5 Abs. 1, a) | 15.11.2013 | 01.08.2015 | geändert | BO/Abl. 51/2013, 8/2015 |
 | Art. 5 Abs. 1, b) | 15.11.2013 | 01.08.2015 | geändert | BO/Abl. 51/2013, 8/2015 |
 | Art. 5 Abs. 1, c) | 16.05.1986 | 01.09.1987 | aufgehoben | RO/AGS 1986 f 1, 225 \| d 1, 239 |
 | Art. 5 Abs. 1, d) | 16.05.1986 | 01.09.1987 | aufgehoben | RO/AGS 1986 f 1, 225 \| d 1, 239 |
 | Art. 5 Abs. 2 | 16.05.1986 | 01.09.1987 | aufgehoben | RO/AGS 1986 f 1, 225 \| d 1, 239 |
 | Art. 6 Abs. 1 | 16.05.1986 | 01.09.1987 | geändert | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 7 | 15.05.2024 | 01.01.2026 | Titel geändert | RO/AGS 2024-107 |
 | Art. 7 Abs. 1, a) | 17.11.1994 | 01.07.1997 | aufgehoben | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 7 Abs. 2 | 15.05.2024 | 01.01.2026 | geändert | RO/AGS 2024-107 |
 | Art. 8 Abs. 1 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
 | Art. 8 Abs. 1, a) | 15.09.2011 | 01.01.2012 | eingefügt | BO/Abl. 38/2011, 52/2011 |
 | Art. 8 Abs. 1, b) | 15.09.2011 | 01.01.2012 | eingefügt | BO/Abl. 38/2011, 52/2011 |
@@ -1208,6 +1222,8 @@ CSW RO/AGS 1962 f 196 | d 196, 1963 f 100 | d 98
 | Art. 21 Abs. 1 | 15.11.2013 | 01.08.2015 | geändert | BO/Abl. 51/2013, 8/2015 |
 | Art. 24 Abs. 1 | 15.11.2013 | 01.08.2015 | geändert | BO/Abl. 51/2013, 8/2015 |
 | Art. 26 Abs. 1 | 15.11.2013 | 01.08.2015 | geändert | BO/Abl. 51/2013, 8/2015 |
+| Titel 1.4.3a | 15.05.2024 | 01.01.2026 | eingefügt | RO/AGS 2024-107 |
+| Art. 26a | 15.05.2024 | 01.01.2026 | eingefügt | RO/AGS 2024-107 |
 | Art. 28 Abs. 1 | 15.11.2013 | 01.08.2015 | geändert | BO/Abl. 51/2013, 8/2015 |
 | Art. 29 | 15.11.1996 | 01.07.1997 | aufgehoben | RO/AGS 1997 f 43, 336 \| d 45, 344 |
 | Art. 31 Abs. 1 | 15.11.2013 | 01.08.2015 | geändert | BO/Abl. 51/2013, 8/2015 |
