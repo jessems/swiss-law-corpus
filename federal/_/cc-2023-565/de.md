@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/565"
 title: "Verordnung des SBFI vom 15. September 2023 über die berufliche Grundbildung der Berufe mit EFZ im Berufsfeld «Logistik»"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/565/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2023-565-20240401-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/565/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2023-565-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>der Berufe mit EFZ <br>im Berufsfeld «Logistik»
 
-vom 15. September 2023 (Stand am 1. April 2024)
+vom 15. September 2023 (Stand am 1. Januar 2026)
 
 | 95512 | Logistikerin EFZ / Logistiker EFZ Logisticienne CFC / Logisticien CFC Impiegata in logistica AFC / Impiegato in logistica AFC |
 |---|---|
@@ -219,7 +219,7 @@ Der obligatorische Unterricht an der Berufsfachschule umfasst 1020–1080 Lektio
 
 | Unterricht | 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr | Total |
 |---|---|---|---|---|
-| a. Berufskenntnisse | [tab] | [tab] | [tab] | [tab] |
+| a. Berufskenntnisse |  |  |  |  |
 | – Organisieren der AufträgeGestalten und Optimieren des Arbeitseinsatzes | 80 | 40 | 80 | 200 |
 | – Führen des TriebfahrzeugsVorbereiten und Führen von Rangierbewegungen | 120 | 140 | 80 | 340 |
 | **Total Berufskenntnisse** | **200** | **180** | **160** | **540** |
@@ -229,7 +229,7 @@ Der obligatorische Unterricht an der Berufsfachschule umfasst 1020–1080 Lektio
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^10].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulorts. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -274,7 +274,7 @@ Die Tage und die Inhalte sind wie folgt auf 3–6 Kurse aufgeteilt:
 
 ###### Art. 10
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt für beide Berufe ein Bildungsplan[^10] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt für beide Berufe ein Bildungsplan[^11] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -410,7 +410,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 2 | Organisieren der Aufträge Gestalten und Optimieren des Arbeitseinsatzes Vorbereiten und Führen von Rangierbewegungen | 40 % |
 | 3 | Fachgespräch | 20 % |
 
-- b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^11] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^12] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^13].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -537,7 +537,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 26 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 9. November 2015[^12] über die berufliche Grundbildung Logistikerin/Logistiker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 9. November 2015[^14] über die berufliche Grundbildung Logistikerin/Logistiker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 27 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -560,6 +560,8 @@ Diese Verordnung tritt am 1. Januar 2024 in Kraft.
 [^7]: SR 741.51
 [^8]: SR 742.141.21
 [^9]: SR 412.101.241
-[^10]: Die Bildungspläne vom 15. September 2023 sind zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
-[^11]: SR 412.101.241
-[^12]: [AS2015 5569; 2017 7331 Ziff. I 21, II 21 und III 7; 2018 2757]
+[^10]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^11]: Die Bildungspläne vom 15. September 2023 sind zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
+[^12]: SR 412.101.241
+[^13]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^14]: [AS2015 5569; 2017 7331 Ziff. I 21, II 21 und III 7; 2018 2757]
