@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/50"
 title: "Ordonnance du 13 décembre 2024 sur la conduite automatisée (OCAut)"
 short: "OCAut"
 lang: "fr"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/50/20250301/fr/xml/fedlex-data-admin-ch-eli-cc-2025-50-20250301-fr-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/50/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2025-50-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur la conduite automatisée
 
 (OCAut)
 
-du 13 décembre 2024 (État le 1<sup>er</sup> mars 2025)
+du 13 décembre 2024 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -769,7 +769,7 @@ Dans des cas d’espèce particuliers, il peut autoriser, pour les véhicules é
 
 <sup>4</sup> En cas d’exceptions au sens de l’al. 2, let. d, il peut limiter l’autorisation dans le temps.
 
-<sup>5</sup> À la demande du constructeur ou de l’importateur, l’OFROU peut décider d’admettre, en vue de l’immatriculation, l’utilisation de déclarations de conformité du constructeur accompagnées d’un rapport d’expertise selon l’art. 14 ORT[^31], à la place des réceptions par type internationales pour les véhicules sans conducteur, pour autant qu’il puisse être démontré que les contrôles ont été réalisés conformément aux réglementations internationales reconnues par la Suisse et visées à l’annexe 2, ch. 11 et 12, OETV[^32].
+<sup>5</sup> À la demande du constructeur ou de l’importateur, l’OFROU peut décider d’admettre, en vue de l’immatriculation, l’utilisation de déclarations de conformité du constructeur accompagnées d’un rapport d’examen selon l’art. 14 ORT[^31], à la place des réceptions par type internationales pour les véhicules sans conducteur, pour autant qu’il puisse être démontré que les contrôles ont été réalisés conformément aux réglementations internationales reconnues par la Suisse et visées à l’annexe 2, ch. 11 et 12, OETV[^32].[^33]
 
 <sup>6</sup> L’OFROU constitue un groupe de suivi qui aide les cantons à évaluer les demandes d’autorisation de conditions d’utilisation des véhicules sans conducteur et pour les parkings permettant le parcage automatisé. Le groupe de suivi est composé de représentants des autorités d’immatriculation, de la police, des autorités chargées de la construction, de l’aménagement du territoire et de l’environnement ainsi que d’autres acteurs concernés.
 
@@ -787,7 +787,7 @@ La modification d’autres actes est réglée en annexe.
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2025, sous réserve de l’al. 2.
 
-<sup>2</sup> La modification des annexes 11 et 12 de l’ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière[^33] (annexe, ch. 3) entre en vigueur le 1<sup>er</sup> juillet 2025.
+<sup>2</sup> La modification des annexes 11 et 12 de l’ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière[^34] (annexe, ch. 3) entre en vigueur le 1<sup>er</sup> juillet 2025.
 
 Annexe
 
@@ -797,7 +797,7 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^34]
+…[^35]
 
 [^1]: RS 741.01
 [^2]: RS 741.41
@@ -831,5 +831,6 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^30]: RS 631.0
 [^31]: RS 741.511
 [^32]: RS 741.41
-[^33]: RS 741.51
-[^34]: Les mod. peuvent être consultées au RO 2025 50.
+[^33]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 653).
+[^34]: RS 741.51
+[^35]: Les mod. peuvent être consultées au RO 2025 50.
