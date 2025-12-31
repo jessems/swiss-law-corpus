@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Bundesgesetz vom 24. März 2006 über die Familienzulagen und Finanzhilfen an Familienorganisationen (Familienzulagengesetz, FamZG)"
 short: "FamZG"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2008-51-20250101-de-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2008-51-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Familienzulagen und Finanzhilfen an Familienorganisat
 
 (Familienzulagengesetz, FamZG)
 
-vom 24. März 2006 (Stand am 1. Januar 2025)
+vom 24. März 2006 (Stand am 1. Januar 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -198,14 +198,14 @@ Die Familienausgleichskassen stehen unter der Aufsicht der Kantone. Unter Vorbeh
 - h. das Statut und die Aufgaben der kantonalen Familienausgleichskasse;
 - i. die Revision der Kassen und die Arbeitgeberkontrolle;
 - j. die Finanzierung, insbesondere den allfälligen Verteilschlüssel für die Beiträge der Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer;
-- k. den allfälligen Lastenausgleich zwischen den Kassen;
+- k.[^30] den vollen Lastenausgleich zwischen den Kassen;
 - l. die allfällige Übertragung weiterer Aufgaben an die Familienausgleichskassen, insbesondere von Aufgaben zur Unterstützung von Angehörigen der Armee und des Familienschutzes.
 
 ## 2. Abschnitt: Erwerbstätige in der Landwirtschaft
 
 ###### Art. 18
 
-Die landwirtschaftlichen Arbeitnehmerinnen und Arbeitnehmer sowie die selbständigerwerbenden Landwirtinnen und Landwirte haben Anspruch auf Familienzulagen nach dem Bundesgesetz vom 20. Juni 1952[^30] über die Familienzulagen in der Landwirtschaft.
+Die landwirtschaftlichen Arbeitnehmerinnen und Arbeitnehmer sowie die selbständigerwerbenden Landwirtinnen und Landwirte haben Anspruch auf Familienzulagen nach dem Bundesgesetz vom 20. Juni 1952[^31] über die Familienzulagen in der Landwirtschaft.
 
 ## 3. Abschnitt: Nichterwerbstätige
 
@@ -213,9 +213,9 @@ Die landwirtschaftlichen Arbeitnehmerinnen und Arbeitnehmer sowie die selbständ
 
 <sup>1</sup> In der AHV obligatorisch versicherte Personen, die bei der AHV als nichterwerbstätige Personen erfasst sind, gelten als Nichterwerbstätige. Sie haben Anspruch auf Familienzulagen nach den Artikeln 3 und 5. Artikel 7 Absatz 2 ist nicht anwendbar. Zuständig ist der Wohnsitzkanton.
 
-<sup>1bis</sup> Die Personen, die als Arbeitnehmerinnen oder Arbeitnehmer oder als Selbstständigerwerbende in der AHV obligatorisch versichert sind und das Mindesteinkommen nach Artikel 13 Absatz 3 nicht erreichen, gelten ebenfalls als Nichterwerbstätige.[^31]
+<sup>1bis</sup> Die Personen, die als Arbeitnehmerinnen oder Arbeitnehmer oder als Selbstständigerwerbende in der AHV obligatorisch versichert sind und das Mindesteinkommen nach Artikel 13 Absatz 3 nicht erreichen, gelten ebenfalls als Nichterwerbstätige.[^32]
 
-<sup>1ter</sup> Arbeitslose Mütter, die Anspruch auf eine Mutterschaftsentschädigung nach dem Erwerbsersatzgesetz vom 25. September 1952[^32] haben, gelten während der Dauer dieses Anspruchs ebenfalls als Nichterwerbstätige. Absatz 2 ist nicht anwendbar.[^33]
+<sup>1ter</sup> Arbeitslose Mütter, die Anspruch auf eine Mutterschaftsentschädigung nach dem Erwerbsersatzgesetz vom 25. September 1952[^33] haben, gelten während der Dauer dieses Anspruchs ebenfalls als Nichterwerbstätige. Absatz 2 ist nicht anwendbar.[^34]
 
 <sup>2</sup> Der Anspruch auf Familienzulagen ist an die Voraussetzung geknüpft, dass das steuerbare Einkommen den anderthalbfachen Betrag einer maximalen vollen Altersrente der AHV nicht übersteigt und keine Ergänzungsleistungen zur AHV/IV bezogen werden.
 
@@ -223,13 +223,13 @@ Die landwirtschaftlichen Arbeitnehmerinnen und Arbeitnehmer sowie die selbständ
 
 <sup>1</sup> Die Familienzulagen für Nichterwerbstätige werden von den Kantonen finanziert.
 
-<sup>2</sup> Die Kantone können vorsehen, dass Nichterwerbstätige einen in Prozenten ihrer AHV-Beiträge zu berechnenden Beitrag leisten müssen, sofern diese Beiträge den Mindestbeitrag nach Artikel 10 AHVG[^34] übersteigen.
+<sup>2</sup> Die Kantone können vorsehen, dass Nichterwerbstätige einen in Prozenten ihrer AHV-Beiträge zu berechnenden Beitrag leisten müssen, sofern diese Beiträge den Mindestbeitrag nach Artikel 10 AHVG[^35] übersteigen.
 
 ###### Art. 21 Kompetenzen der Kantone
 
 Unter Vorbehalt dieses Gesetzes und in Ergänzung dazu erlassen die Kantone die erforderlichen Bestimmungen betreffend die übrigen Voraussetzungen für den Bezug von Familienzulagen, die Organisation und die Finanzierung.
 
-# 3a. Kapitel:[^35] Familienzulagenregister
+# 3a. Kapitel:[^36] Familienzulagenregister
 
 ###### Art. 21a Zweck
 
@@ -239,21 +239,21 @@ Die Zentrale Ausgleichsstelle führt ein Familienzulagenregister, um:
 - b. Transparenz über bezogene Familienzulagen herzustellen;
 - c. die Stellen nach Artikel 21*c* beim Vollzug dieses Gesetzes zu unterstützen;
 - d. dem Bund und den Kantonen als Auskunftsstelle zu dienen, sowie die für die statistischen Erhebungen benötigten Daten zu liefern;
-- e.[^36] die zuständigen Stellen von Bund und Kantonen im Falle der Geltendmachung von Leistungsansprüchen zu informieren, wenn der Informationsanspruch in einem Bundesgesetz vorgesehen ist.
+- e.[^37] die zuständigen Stellen von Bund und Kantonen im Falle der Geltendmachung von Leistungsansprüchen zu informieren, wenn der Informationsanspruch in einem Bundesgesetz vorgesehen ist.
 
 ###### Art. 21b Zugang zu den Daten
 
 <sup>1</sup> Der Bundesrat bezeichnet die Stellen, denen das Familienzulagenregister durch Abrufverfahren zugänglich ist.
 
-<sup>2</sup> Öffentlich zugänglich sind die Informationen darüber, ob für ein Kind eine Familienzulage bezogen wird und welche Stelle diese ausrichtet. Für die Abfrage sind die AHV-Nummer[^37] und das Geburtsdatum des Kindes anzugeben. Zur Wahrung des Kindeswohls kann der Bundesrat Ausnahmen von der öffentlichen Zugänglichkeit festlegen.
+<sup>2</sup> Öffentlich zugänglich sind die Informationen darüber, ob für ein Kind eine Familienzulage bezogen wird und welche Stelle diese ausrichtet. Für die Abfrage sind die AHV-Nummer[^38] und das Geburtsdatum des Kindes anzugeben. Zur Wahrung des Kindeswohls kann der Bundesrat Ausnahmen von der öffentlichen Zugänglichkeit festlegen.
 
 ###### Art. 21c Meldepflicht
 
 Die folgenden Stellen melden der Zentralen Ausgleichsstelle unverzüglich die für die Führung des Familienzulagenregisters notwendigen Daten:
 
 - a. die Familienausgleichskassen nach Artikel 14;
-- b. die Arbeitslosenkassen nach den Artikeln 77 und 78 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^38];
-- c. die AHV-Ausgleichskassen für die Erfüllung ihrer Aufgaben nach Artikel 13 des Bundesgesetzes vom 20. Juni 1952[^39] über die Familienzulagen in der Landwirtschaft und nach Artikel 60 Absatz 1 des Bundesgesetzes vom 19. Juni 1959[^40] über die Invalidenversicherung;
+- b. die Arbeitslosenkassen nach den Artikeln 77 und 78 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^39];
+- c. die AHV-Ausgleichskassen für die Erfüllung ihrer Aufgaben nach Artikel 13 des Bundesgesetzes vom 20. Juni 1952[^40] über die Familienzulagen in der Landwirtschaft und nach Artikel 60 Absatz 1 des Bundesgesetzes vom 19. Juni 1959[^41] über die Invalidenversicherung;
 - d. die kantonalen Stellen, die für die Durchführung der Familienzulagen für Nichterwerbstätige zuständig sind.
 
 ###### Art. 21d Finanzierung
@@ -269,15 +269,15 @@ Der Bundesrat erlässt in Zusammenarbeit mit den Stellen nach Artikel 21*c* die 
 - c. die zur Sicherstellung des Datenschutzes und der Datensicherheit erforderlichen organisatorischen und technischen Massnahmen;
 - d. die Aufbewahrungsdauer der Daten.
 
-###### Art. 21e<sup>bis</sup>[^41] Zugriff der Kantone auf die Daten für die Durchführung der individuellen Prämienverbilligung
+###### Art. 21e<sup>bis</sup>[^42] Zugriff der Kantone auf die Daten für die Durchführung der individuellen Prämienverbilligung
 
-<sup>1</sup> Die zuständigen kantonalen Stellen können für die Durchführung der individuellen Prämienverbilligung nach Artikel 65 Absatz 1 des Bundesgesetzes vom 18. März 1994[^42] über die Krankenversicherung auf die dafür erforderlichen Daten des Familienzulagenregisters zugreifen.
+<sup>1</sup> Die zuständigen kantonalen Stellen können für die Durchführung der individuellen Prämienverbilligung nach Artikel 65 Absatz 1 des Bundesgesetzes vom 18. März 1994[^43] über die Krankenversicherung auf die dafür erforderlichen Daten des Familienzulagenregisters zugreifen.
 
 <sup>2</sup> Sie melden sich für den Zugriff auf das Register beim Bundesamt für Sozialversicherungen (BSV) an.
 
 <sup>3</sup> Die Kosten für den Zugriff auf die Daten werden von den Kantonen getragen.
 
-# 3b. Kapitel:[^43] Finanzhilfen an Familienorganisationen
+# 3b. Kapitel:[^44] Finanzhilfen an Familienorganisationen
 
 ###### Art. 21f Zweck und Förderbereiche
 
@@ -323,7 +323,7 @@ Finanzhilfen können einer im ganzen Gebiet einer Sprachregion tätigen Familien
 
 ###### Art. 21i Verfahren und Höchstsatz
 
-<sup>1</sup> Gesuche um Finanzhilfen sind beim BSV einzureichen.[^44]
+<sup>1</sup> Gesuche um Finanzhilfen sind beim BSV einzureichen.[^45]
 
 <sup>2</sup> Die Finanzhilfen werden auf der Grundlage eines öffentlich-rechtlichen Vertrags ausgerichtet.
 
@@ -335,28 +335,28 @@ Finanzhilfen können einer im ganzen Gebiet einer Sprachregion tätigen Familien
 
 ###### Art. 22 Besonderheiten der Rechtspflege
 
-Über Beschwerden gegen Entscheide der Familienausgleichskassen entscheidet in Abweichung von Artikel 58 Absätze 1 und 2 ATSG[^45] das Versicherungsgericht des Kantons, dessen Familienzulagenordnung anwendbar ist.
+Über Beschwerden gegen Entscheide der Familienausgleichskassen entscheidet in Abweichung von Artikel 58 Absätze 1 und 2 ATSG[^46] das Versicherungsgericht des Kantons, dessen Familienzulagenordnung anwendbar ist.
 
 ###### Art. 23 Strafbestimmungen
 
-Die Artikel 87–91 AHVG[^46] sind anwendbar auf Personen, die in einer in diesen Bestimmungen umschriebenen Weise die Vorschriften des vorliegenden Gesetzes verletzen.
+Die Artikel 87–91 AHVG[^47] sind anwendbar auf Personen, die in einer in diesen Bestimmungen umschriebenen Weise die Vorschriften des vorliegenden Gesetzes verletzen.
 
 # 5. Kapitel: Verhältnis zum europäischen Recht
 
-###### Art. 24[^47]
+###### Art. 24[^48]
 
 <sup>1</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^48] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^49] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
 
-- a. Verordnung (EG) Nr. 883/2004[^49];
-- b. Verordnung (EG) Nr. 987/2009[^50];
-- c. Verordnung (EWG) Nr. 1408/71[^51];
-- d. Verordnung (EWG) Nr. 574/72[^52].
+- a. Verordnung (EG) Nr. 883/2004[^50];
+- b. Verordnung (EG) Nr. 987/2009[^51];
+- c. Verordnung (EWG) Nr. 1408/71[^52];
+- d. Verordnung (EWG) Nr. 574/72[^53].
 
 <sup>2</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960[^53] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960[^54] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
 
 - a. Verordnung (EG) Nr. 883/2004;
 - b. Verordnung (EG) Nr. 987/2009;
@@ -371,18 +371,18 @@ In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit d
 
 ###### Art. 25 Anwendbarkeit der AHV-Gesetzgebung
 
-Die Bestimmungen der AHV-Gesetzgebung mit ihren allfälligen Abweichungen vom ATSG[^54] gelten sinngemäss für:
+Die Bestimmungen der AHV-Gesetzgebung mit ihren allfälligen Abweichungen vom ATSG[^55] gelten sinngemäss für:
 
-- a.[^55] die Informationssysteme (Art. 49*a*Abs. 1 und 2, 49*b* und 72*a* Abs. 2 Bst. b AHVG[^56]);
-- a<sup>bis</sup>.[^57] das Bearbeiten von Personendaten (Art. 49*f* AHVG);
+- a.[^56] die Informationssysteme (Art. 49*a*Abs. 1 und 2, 49*b* und 72*a* Abs. 2 Bst. b AHVG[^57]);
+- a<sup>bis</sup>.[^58] das Bearbeiten von Personendaten (Art. 49*f* AHVG);
 - b. die Datenbekanntgabe (Art. 50*a* AHVG);
 - c. die Haftung der Arbeitgeber (Art. 52 AHVG);
 - d. die Verrechnung (Art. 20 AHVG);
 - e. die Höhe der Verzugs- und Vergütungszinsen;
-- e<sup>bis</sup>.[^58] die Herabsetzung und den Erlass von Beiträgen (Art. 11 AHVG);
-- e<sup>ter</sup>.[^59] den Bezug der Beiträge (Art. 14–16 AHVG);
-- f.[^60] die AHV-Nummer (Art. 50*c* AHVG);
-- g.[^61] die systematische Verwendung der AHV-Nummer (Art. 153*b*–153*i* AHVG).
+- e<sup>bis</sup>.[^59] die Herabsetzung und den Erlass von Beiträgen (Art. 11 AHVG);
+- e<sup>ter</sup>.[^60] den Bezug der Beiträge (Art. 14–16 AHVG);
+- f.[^61] die AHV-Nummer (Art. 50*c* AHVG);
+- g.[^62] die systematische Verwendung der AHV-Nummer (Art. 153*b*–153*i* AHVG).
 
 ###### Art. 26 Vorschriften der Kantone
 
@@ -396,23 +396,27 @@ Die Bestimmungen der AHV-Gesetzgebung mit ihren allfälligen Abweichungen vom AT
 
 <sup>1</sup> Der Bundesrat wird mit dem Vollzug beauftragt. Er erlässt die für eine einheitliche Anwendung nötigen Ausführungsbestimmungen.
 
-<sup>2</sup> Er kann zur Wahrnehmung seiner Aufsichtsfunktion nach Artikel 76 Absatz 1 ATSG[^62] das BSV beauftragen, den mit der Durchführung dieses Gesetzes betrauten Stellen Weisungen zu erteilen und einheitliche Statistiken zu erstellen.[^63]
+<sup>2</sup> Er kann zur Wahrnehmung seiner Aufsichtsfunktion nach Artikel 76 Absatz 1 ATSG[^63] das BSV beauftragen, den mit der Durchführung dieses Gesetzes betrauten Stellen Weisungen zu erteilen und einheitliche Statistiken zu erstellen.[^64]
 
-<sup>3</sup> Er kann das Bundesamt für Sozialversicherungen beauftragen, die Aufgaben nach Artikel 72*a* Absatz 2 Buchstabe b AHVG[^64] und Artikel 76*a* Absatz 2 ATSG wahrzunehmen.[^65]
+<sup>3</sup> Er kann das Bundesamt für Sozialversicherungen beauftragen, die Aufgaben nach Artikel 72*a* Absatz 2 Buchstabe b AHVG[^65] und Artikel 76*a* Absatz 2 ATSG wahrzunehmen.[^66]
 
 ###### Art. 28 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
-###### Art. 28a[^66] Übergangsbestimmungen zur Änderung vom 18. Juni 2010
+###### Art. 28a[^67] Übergangsbestimmungen zur Änderung vom 18. Juni 2010
 
 <sup>1</sup> Die Stellen nach Artikel 21*c* müssen die für die Inbetriebnahme des Familienzulagenregisters notwendigen Daten spätestens drei Monate nach Inkrafttreten der vorliegenden Änderung für die Meldung an die Zentrale Ausgleichsstelle aufbereitet haben.
 
 <sup>2</sup> Der Bundesrat bestimmt die Einzelheiten der erstmaligen Datenlieferung an die Zentrale Ausgleichsstelle.
 
-###### Art. 28b[^67] Übergangsbestimmung zur Änderung vom 18. März 2011
+###### Art. 28b[^68] Übergangsbestimmung zur Änderung vom 18. März 2011
 
 Die Kantone passen ihre Familienzulagenordnungen bis zum Inkrafttreten dieser Änderung an.
+
+###### Art. 28c[^69] Übergangsbestimmung zur Änderung vom 15. März 2024
+
+Innert drei Jahren nach Inkrafttreten dieser Änderung passen die Kantone ihre Gesetzgebung an Artikel 17 Absatz 2 Buchstabe k an und treffen Begleitmassnahmen, damit die Effizienz und die Effektivität der Familienausgleichskassen gesteigert werden.
 
 ###### Art. 29 Referendum und Inkrafttreten
 
@@ -422,7 +426,7 @@ Die Kantone passen ihre Familienzulagenordnungen bis zum Inkrafttreten dieser Ä
 
 <sup>3</sup> Die Artikel 17 und 26 treten am ersten Tag des zweiten Monats nach dem unbenützten Ablauf der Referendumsfrist oder am ersten Tag des vierten Monats nach Annahme des Gesetzes in der Volksabstimmung in Kraft.
 
-Datum des Inkrafttretens: 1. Januar 2009[^68] <br>Art. 17 und 26: 1. März 2007
+Datum des Inkrafttretens: 1. Januar 2009[^70] <br>Art. 17 und 26: 1. März 2007
 
 Anhang
 
@@ -432,7 +436,7 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^69]
+…[^71]
 
 [^1]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Aug. 2020 (AS 2020 2775; BBl 2019 1019).
 [^2]: SR 101
@@ -463,43 +467,45 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^27]: Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973, 4949; BBl 2009 5991, 6009).
 [^28]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973, 4949; BBl 2009 5991, 6009).
 [^29]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973, 4949; BBl 2009 5991, 6009).
-[^30]: SR 836.1
-[^31]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973, 4949; BBl 2009 5991, 6009).
-[^32]: SR 834.1
-[^33]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Aug. 2020 (AS 2020 2775; BBl 2019 1019).
-[^34]: SR 831.10
-[^35]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4491; BBl 2009 6101).
-[^36]: Eingefügt durch Anhang Ziff. 5 des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
-[^37]: Ausdruck gemäss Anhang Ziff. 35 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
-[^38]: SR 837.0
-[^39]: SR 836.1
-[^40]: SR 831.20
-[^41]: Eingefügt durch Anhang Ziff. 5 des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
-[^42]: SR 832.10
-[^43]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Aug. 2020 (AS 2020 2775; BBl 2019 1019).
-[^44]: Fassung gemäss Anhang Ziff. 5 des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
-[^45]: SR 830.1
-[^46]: SR 831.10
-[^47]: Fassung gemäss Anhang Ziff. 9 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^48]: SR 0.142.112.681
-[^49]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit, ABl. L 166 vom 30.4.2004, S. 1; eine unverbindliche, konsolidierte Fassung dieser Verordnung ist veröffentlicht in SR 0.831.109.268.1.
-[^50]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (mit Anhängen); eine unverbindliche, konsolidierte Fassung dieser Verordnung ist veröffentlicht in SR 0.831.109.268.11.
-[^51]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern.
-[^52]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern.
-[^53]: SR 0.632.31
-[^54]: SR 830.1
-[^55]: Fassung gemäss Anhang Ziff. 8 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
-[^56]: SR 831.10
-[^57]: Eingefügt durch Anhang Ziff. 8 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
-[^58]: Eingefügt durch Ziff. II 2 des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5521; BBl 2016 157).
+[^30]: Fassung gemäss Ziff. I des BG vom 15. März 2024, in Kraft seit 1. Jan. 2026 (AS 2025 770; BBl 2023 1469).
+[^31]: SR 836.1
+[^32]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973, 4949; BBl 2009 5991, 6009).
+[^33]: SR 834.1
+[^34]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Aug. 2020 (AS 2020 2775; BBl 2019 1019).
+[^35]: SR 831.10
+[^36]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4491; BBl 2009 6101).
+[^37]: Eingefügt durch Anhang Ziff. 5 des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
+[^38]: Ausdruck gemäss Anhang Ziff. 35 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^39]: SR 837.0
+[^40]: SR 836.1
+[^41]: SR 831.20
+[^42]: Eingefügt durch Anhang Ziff. 5 des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
+[^43]: SR 832.10
+[^44]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Aug. 2020 (AS 2020 2775; BBl 2019 1019).
+[^45]: Fassung gemäss Anhang Ziff. 5 des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
+[^46]: SR 830.1
+[^47]: SR 831.10
+[^48]: Fassung gemäss Anhang Ziff. 9 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^49]: SR 0.142.112.681
+[^50]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit, ABl. L 166 vom 30.4.2004, S. 1; eine unverbindliche, konsolidierte Fassung dieser Verordnung ist veröffentlicht in SR 0.831.109.268.1.
+[^51]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (mit Anhängen); eine unverbindliche, konsolidierte Fassung dieser Verordnung ist veröffentlicht in SR 0.831.109.268.11.
+[^52]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern.
+[^53]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern.
+[^54]: SR 0.632.31
+[^55]: SR 830.1
+[^56]: Fassung gemäss Anhang Ziff. 8 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^57]: SR 831.10
+[^58]: Eingefügt durch Anhang Ziff. 8 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
 [^59]: Eingefügt durch Ziff. II 2 des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5521; BBl 2016 157).
-[^60]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4491; BBl 2009 6101).
-[^61]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010 (AS 2010 4491; BBl 2009 6101). Fassung gemäss Anhang Ziff. 35 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
-[^62]: SR 830.1
-[^63]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Aug. 2020 (AS 2020 2775; BBl 2019 1019).
-[^64]: SR 831.10
-[^65]: Eingefügt durch Anhang Ziff. 8 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
-[^66]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4491; BBl 2009 6101).
-[^67]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3973; BBl 2009 5991, 6009).
-[^68]: BRB vom 31. Okt. 2007
-[^69]: Die Änderungen können unter AS 2008 131 konsultiert werden.
+[^60]: Eingefügt durch Ziff. II 2 des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5521; BBl 2016 157).
+[^61]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4491; BBl 2009 6101).
+[^62]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010 (AS 2010 4491; BBl 2009 6101). Fassung gemäss Anhang Ziff. 35 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^63]: SR 830.1
+[^64]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Aug. 2020 (AS 2020 2775; BBl 2019 1019).
+[^65]: SR 831.10
+[^66]: Eingefügt durch Anhang Ziff. 8 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^67]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4491; BBl 2009 6101).
+[^68]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3973; BBl 2009 5991, 6009).
+[^69]: Eingefügt durch Ziff. I des BG vom 15. März 2024, in Kraft seit 1. Jan. 2026 (AS 2025 770; BBl 2023 1469).
+[^70]: BRB vom 31. Okt. 2007
+[^71]: Die Änderungen können unter AS 2008 131 konsultiert werden.
