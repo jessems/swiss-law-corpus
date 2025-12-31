@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/278"
 title: "Verordnung vom 4. Mai 2022 über die Organisation zur Sicherstellung der wirtschaftlichen Landesversorgung im Bereich der Gaswirtschaft (VOGW)"
 short: "VOGW"
 lang: "de"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/278/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2022-278-20230601-de-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/278/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2022-278-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Organisation zur Sicherstellung der wirtschaftlichen La
 
 (VOGW)
 
-vom 4. Mai 2022 (Stand am 1. Juni 2023)
+vom 4. Mai 2022 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -81,6 +81,8 @@ Der Fachbereich Energie vollzieht diese Verordnung.
 
 <sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2025 verlängert.[^7]
 
+<sup>4</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2030 verlängert.[^8]
+
 [^1]: SR 531
 [^2]: Aufgehoben durch Ziff. I der V vom 10. Mai 2023, mit Wirkung seit 1. Juni 2023 (AS 2023 233).
 [^3]: Eingefügt durch Ziff. I der V vom 10. Mai 2023, in Kraft seit 1. Juni 2023 (AS 2023 233).
@@ -88,3 +90,4 @@ Der Fachbereich Energie vollzieht diese Verordnung.
 [^5]: Fassung gemäss Ziff. I der V vom 10. Mai 2023, in Kraft seit 1. Juni 2023 (AS 2023 233).
 [^6]: Fassung gemäss Ziff. I der V vom 10. Mai 2023, in Kraft seit 1. Juni 2023 (AS 2023 233).
 [^7]: Eingefügt durch Ziff. I der V vom 10. Mai 2023, in Kraft seit 1. Juni 2023 (AS 2023 233).
+[^8]: Eingefügt durch Ziff. I der V vom 19. Sept. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 585).

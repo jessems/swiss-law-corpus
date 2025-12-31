@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/278"
 title: "Ordinanza del 4 maggio 2022 sull’organizzazione del settore del gas per garantire l’approvvigionamento economico del Paese (OOSG)"
 short: "OOSG"
 lang: "it"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/278/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2022-278-20230601-it-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/278/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2022-278-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sull’organizzazione del settore del gas per garantire l’approv
 
 (OOSG)
 
-del 4 maggio 2022 (Stato 1° giugno 2023)
+del 4 maggio 2022 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -81,10 +81,13 @@ Il settore specializzato Energia esegue la presente ordinanza.
 
 <sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2025.[^7]
 
+<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2030.[^8]
+
 [^1]: RS 531
-[^2]: Abrogato dal n. I dell’O del 10 mag. 2023, con effetto dal 1° giu. 2023 (RU 2023 233).
-[^3]: Introdotto dal n. I dell’O del 10 mag. 2023, in vigore dal 1° giu. 2023 (RU 2023 233).
-[^4]: Introdotto dal n. I dell’O del 10 mag. 2023, in vigore dal 1° giu. 2023 (RU 2023 233).
-[^5]: Nuovo testo giusta il n. I dell’O del 10 mag. 2023, in vigore dal 1° giu. 2023 (RU 2023 233).
-[^6]: Nuovo testo giusta il n. I dell’O del 10 mag. 2023, in vigore dal 1° giu. 2023 (RU 2023 233).
-[^7]: Introdotto dal n. I dell’O del 10 mag. 2023, in vigore dal 1° giu. 2023 (RU 2023 233).
+[^2]: Abrogato dalla cifra I dell’O del 10 mag. 2023, con effetto dal 1° giu. 2023 (RU 2023 233).
+[^3]: Introdotto dalla cifra I dell’O del 10 mag. 2023, in vigore dal 1° giu. 2023 (RU 2023 233).
+[^4]: Introdotto dalla cifra I dell’O del 10 mag. 2023, in vigore dal 1° giu. 2023 (RU 2023 233).
+[^5]: Nuovo testo giusta la cifra I dell’O del 10 mag. 2023, in vigore dal 1° giu. 2023 (RU 2023 233).
+[^6]: Nuovo testo giusta la cifra I dell’O del 10 mag. 2023, in vigore dal 1° giu. 2023 (RU 2023 233).
+[^7]: Introdotto dalla cifra I dell’O del 10 mag. 2023, in vigore dal 1° giu. 2023 (RU 2023 233).
+[^8]: Introdotto dalla cifra I dell’O del 19 set. 2025, in vigore dal 1° gen. 2026 (RU 2025 585).
