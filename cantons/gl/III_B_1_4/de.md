@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/1/4"
 title: "Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2016-10-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/1/4/versions/1903/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/1/4/versions/2585/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6732"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ III B/1/4
 
 Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland
 
-Vom 04.05.1986 (Stand 01.10.2016)
+Vom 04.05.1986 (Stand 01.01.2026)
 
 (Erlassen von der Landsgemeinde am 4. Mai 1986)
 
@@ -29,7 +29,7 @@ Vom 04.05.1986 (Stand 01.10.2016)
 
 <sup>1</sup> Der Erwerb von Wohneinheiten in Apparthotels ist bis zu 60 Prozent der auf die Wohneinheiten entfallenden Wertquoten zulässig.
 
-<sup>2</sup> Die Fremdenverkehrsorte können durch Beschluss der Gemeindeversammlung weitergehende Beschränkungen einführen. Der Gemeinderat teilt solche Beschlüsse unverzüglich dem Regierungsrat mit, welcher sie dem Bundesamt für Justiz zur Kenntnis bringt.
+<sup>2</sup> Die Fremdenverkehrsorte können weitergehende Beschränkungen einführen. Der Gemeinderat teilt solche Beschlüsse unverzüglich dem Regierungsrat mit, welcher sie dem Bundesamt für Justiz zur Kenntnis bringt. \*
 
 ###### Art. 3 Verteilung des kantonalen Kontingents
 
@@ -146,6 +146,7 @@ SBE III/1 22
 | 06.09.2016 | 01.10.2016 | Art. 12 Abs. 1 | geändert | SBE 2016 25 |
 | 06.09.2016 | 01.10.2016 | Art. A1-1 Abs. 1 | aufgehoben | SBE 2016 25 |
 | 06.09.2016 | 01.10.2016 | Art. A1-1 Abs. 2 | eingefügt | SBE 2016 25 |
+| 04.05.2025 | 01.01.2026 | Art. 2 Abs. 2 | geändert | SBE 2025 30 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -153,6 +154,7 @@ SBE III/1 22
 |---|---|---|---|---|
 | Erlass | 04.05.1986 | 04.05.1986 | Erstfassung | SBE III/1 22 |
 | Art. 1 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 31 |
+| Art. 2 Abs. 2 | 04.05.2025 | 01.01.2026 | geändert | SBE 2025 30 |
 | Art. 3 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 31 |
 | Art. 5 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 31 |
 | Art. 5 Abs. 2 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 240 |
