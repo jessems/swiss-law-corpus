@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "572.111"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege"
 lang: "de"
-version: "2024-10-01"
-source: "https://www.lexfind.ch/tolv/255169/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263564/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34801"
 format: "pdf-layout"
 ---
@@ -117,9 +117,13 @@ Das Amt für Berufsbildung ist für die Auszahlung der Beiträge an die Höheren
 
 ## D. Ersatzabgabe und Verwendung
 
-###### § 10 Höhe
+###### § 10[^5] Höhe
 
-<sup>1</sup> Das AGS fordert jährlich bei den Betrieben, die ihrer Ausbildungsverpflichtung nicht nachgekommen sind, eine Ersatzabgabe in Höhe der Beiträge gemäss § 9 Abs. 1 pro nicht belegtem Ausbildungsplatz gemäss Ausbildungsverpflichtung in Vollzeitäquivalenten.
+<sup>1</sup> Das AGS fordert jährlich bei den Betrieben, die ihrer Ausbildungsverpflichtung nicht nachgekommen sind, eine Ersatzabgabe pro nicht belegtem Ausbildungsplatz gemäss Ausbildungsverpflichtung in Vollzeitäquivalenten. Die Höhe der Ersatzabgabe beträgt pro nicht belegtem Ausbildungsplatz:
+
+| a) auf Tertiärstufe | Fr. 9000.-- |
+|---|---|
+| b) auf Sekundarstufe II | Fr. 1800.-- |
 
 <sup>2</sup> Abs. 1 ist sinngemäss für Ausbildungsverbünde anwendbar.
 
@@ -129,11 +133,11 @@ Das Amt für Berufsbildung ist für die Auszahlung der Beiträge an die Höheren
 
 <sup>2</sup> Das Gesuch ist bis Ende Mai einzureichen.
 
-###### § 12 Verwendung
+###### § 12[^6] Verwendung
 
 <sup>1</sup> Die Erträge aus den Ersatzabgaben werden vom AGS anteilsmässig an die Betriebe oder Verbünde für Ausbildungsleistungen des Vorjahres, die über die Ausbildungsverpflichtung hinausgehen, ausgerichtet.
 
-<sup>2</sup> Die Verteilung des jährlichen Ertrages erfolgt im Verhältnis des Grades der Übererfüllung der Ausbildungsverpflichtung. Die Beiträge entsprechen maximal den Beiträgen nach § 9.
+<sup>2</sup> Die Verteilung des jährlichen Ertrages erfolgt im Verhältnis des Grades der Übererfüllung der Ausbildungsverpflichtung. Die Beiträge entsprechen maximal der Höhe der Ersatzabgaben nach § 10 Abs. 1 pro Vollzeitäquivalent.
 
 <sup>3</sup> Nicht verteilte Erträge sind auf das folgende Jahr zu übertragen.
 
@@ -200,7 +204,7 @@ Für die Dauer eines Unterbruchs der Ausbildung werden weder Beiträge noch Paus
 
 ###### § 18 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^5]
+<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^7]
 
 <sup>2</sup> Sie ist auf die Geltungsdauer des Einführungsgesetzes befristet. Vorbehalten bleiben Rückerstattungen gemäss § 16.
 
@@ -208,14 +212,16 @@ Für die Dauer eines Unterbruchs der Ausbildung werden weder Beiträge noch Paus
 
 ###### § 19 Änderung bisherigen Rechts
 
-Die Vollzugsverordnung zum Gesetz über Ausbildungsbeiträge vom 30. April 2003[^6] wird während der Geltungsdauer des Einführungsgesetzes wie folgt geändert:
+Die Vollzugsverordnung zum Gesetz über Ausbildungsbeiträge vom 30. April 2003[^8] wird während der Geltungsdauer des Einführungsgesetzes wie folgt geändert:
 
-§ 8 Abs. 2 Alle weiteren Einkünfte wie Unterhaltsbeiträge oder Renten, auf welche die auszubildende Person einen eigenen Anspruch hat, werden zu 50% als Eigenerwerb angerechnet. Davon ausgenommen und nicht angerechnet werden Unterstützungsbeiträge an Studierende gemäss dem Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom 27. Juni 2024.[^7]
+§ 8 Abs. 2 Alle weiteren Einkünfte wie Unterhaltsbeiträge oder Renten, auf welche die auszubildende Person einen eigenen Anspruch hat, werden zu 50% als Eigenerwerb angerechnet. Davon ausgenommen und nicht angerechnet werden Unterstützungsbeiträge an Studierende gemäss dem Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom 27. Juni 2024.[^9]
 
-[^1]: GS 27-44.
+[^1]: GS 27-44 mit Änderungen vom 21. Oktober2025 (GS 27-78).
 [^2]: SRSZ 572.100.
 [^3]: SRSZ 661.110.
 [^4]: SRSZ 574.110.
-[^5]: 1. Oktober 2024 (Abl 2024 2259).
-[^6]: SRSZ 661.111.
-[^7]: SRSZ 572.100.
+[^5]: Abs. 1 in der Fassung vom 21. Oktober 2025.
+[^6]: Abs. 2 in der Fassung vom 21. Oktober 2025.
+[^7]: 1. Oktober 2024 (Abl 2024 2259); Änderungen vom 21. Oktober 2025 am 1. Januar 2026 (Abl 2025 2677) in Kraft getreten.
+[^8]: SRSZ 661.111.
+[^9]: SRSZ 572.100.
