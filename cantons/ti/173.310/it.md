@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2025-12-01"
-source: "https://www.lexfind.ch/tolv/256427/it"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258426/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.310
 Regolamento
 concernente le funzioni e le classificazioni dei dipendenti dello Stato
-dell’11 luglio 2017 (stato 1° dicembre 2025)
+dell’11 luglio 2017 (stato 1° gennaio 2026)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamata la legge sugli stipendi degli impiegati dello Stato e dei docenti del 23 gennaio 2017, in
@@ -611,6 +611,7 @@ Consulente informatico/a III
 Sergente
 Consulente informatico/a IV
 Capo gruppo agenti
+Esperto/a della circolazione
 Assistente ispettore/trice
 Capo materiale
 Agente di custodia armato/a
@@ -624,6 +625,7 @@ Segretario/a II
 Assistente di polizia II
 Operaio/a specialista
 Consulente telefonico/a
+Operaio/a
 Agente di custodia armato/a in formazione
 Aspirante gendarme
 Aspirante ispettore/trice
@@ -684,6 +686,7 @@ Collaboratore/trice amministrativo/a
 6
 6
 6
+6
 5
 5
 5
@@ -697,6 +700,7 @@ Collaboratore/trice amministrativo/a
 3
 3
 3
+2
 salario annuo
 salario annuo
 salario annuo
@@ -735,11 +739,11 @@ contratto speciale
 3
 2
 
-ISTITUTO DELLE ASSICURAZIONI SOCIALI
-
 5
 
 173.310
+
+ISTITUTO DELLE ASSICURAZIONI SOCIALI
 Direzione
 Servizi centrali
 Ufficio dei contributi
@@ -858,8 +862,6 @@ Segretario/a I
 Segretario/a II
 Organizzazione Sociopsichiatrica Cantonale
 Direttore/trice Organizzazione sociopsichiatrica cantonale
-Vicedirettore/trice Organizzazione sociopsichiatrica cantonale
-Medico psichiatra direttore/trice di settore
 
 6
 
@@ -897,14 +899,12 @@ FD
 4
 
 FD
-FD
-FD
 
 15
-12
-contratto speciale
 
 173.310
+Vicedirettore/trice Organizzazione sociopsichiatrica cantonale
+Medico psichiatra direttore/trice di settore
 Direttore/trice Centro abitativo, ricreativo e di lavoro
 Direttore/trice medico Clinica Pischiatrica Cantonale
 Direttore/trice delle cure
@@ -977,14 +977,16 @@ Collaboratore/trice scientifico/a II
 Segretario/a II
 Area di gestione sanitaria
 Capo area IV
-Medico assistente
-Collaboratore/trice scientifico/a I
 
 FD
 FD
 FD
 FD
+FD
+FD
 
+12
+contratto speciale
 11
 contratto speciale
 11
@@ -1062,12 +1064,12 @@ FD
 FD
 
 12
-contratto speciale
-10
 
 7
 
 173.310
+Medico assistente
+Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Controllore/a di gestione
 Ufficio di sanità
@@ -1136,11 +1138,11 @@ Ispettore/trice socioeducativo/a
 Operatore/trice sociale I
 Controllore/a di gestione
 Operatore/trice sociale II
-Ufficio degli invalidi
-Capo ufficio II
 
 8
 
+contratto speciale
+10
 9
 6
 FD
@@ -1216,11 +1218,9 @@ FD
 6
 5
 
-FD
-
-13
-
 173.310
+Ufficio degli invalidi
+Capo ufficio II
 Collaboratore/trice scientifico/a I
 Responsabile dell’accertamento professionale
 Collaboratore/trice scientifico/a II
@@ -1237,6 +1237,9 @@ Governante
 Vegliatore/trice
 Personale ai servizi alberghieri
 
+FD
+
+13
 10
 10
 9
@@ -1348,8 +1351,6 @@ Giurista II
 Orientatore/trice scolastico/a e professionale
 Capo servizio II
 Collaboratore/trice tecnico amministrativo/a
-Docente Centro federale d’asilo
-Documentalista - redattore/trice
 
 FD * 18
 FD
@@ -1367,12 +1368,12 @@ FD
 9
 7
 7
-7
-6
 
 9
 
 173.310
+Docente Centro federale d’asilo
+Documentalista - redattore/trice
 Capo servizio III
 Segretario/a I
 Tecnico/a specialista
@@ -1445,11 +1446,11 @@ Vicedirettore/trice SME
 Psicologo/a II
 Docente SME
 Docente di sostegno pedagogico SME
-Bibliotecario/a I
-Educatore/trice (con diploma)
 
 10
 
+7
+6
 6
 5
 5
@@ -1528,12 +1529,12 @@ FD
 9
 8
 8
-6
-6
 
 FD
 
 173.310
+Bibliotecario/a I
+Educatore/trice (con diploma)
 Operatore/trice della differenziazione curricolare
 Docente di lingua e integrazione
 Segretario/a II
@@ -1606,9 +1607,9 @@ Ispettore/trice di formazione con titolo terziario B
 Docente SSS senza titolo
 Docente SP senza titolo
 Ispettore/trice di formazione senza titolo
-Ispettore/trice del tirocinio (docente)
-Controllore/a di gestione
 
+6
+6
 6
 6
 4
@@ -1683,12 +1684,12 @@ FD
 8
 7
 7
-secondo funzione di nomina
-6
 
 11
 
 173.310
+Ispettore/trice del tirocinio (docente)
+Controllore/a di gestione
 Bibliotecario/a I
 Bibliotecario/a II
 Segretario/a II
@@ -1761,11 +1762,11 @@ Scuole superiori medico-tecniche
 Scuola specializzata per le professioni sanitarie e sociali
 Scuole medico-tecniche
 Scuola per operatori sociosanitari
-Capo sezione II
-Direttore/trice di centro professionale con SSS
 
 12
 
+secondo funzione di nomina
+6
 6
 5
 4
@@ -1825,14 +1826,10 @@ FD
 4
 3
 2
-
-FD
-FD
-
-14
-12
 
 173.310
+Capo sezione II
+Direttore/trice di centro professionale con SSS
 Direttore/trice di centro professionale
 Vicedirettore/trice di centro professionale con SSS
 Aggiunto/a al capo sezione II
@@ -1901,12 +1898,13 @@ Restauratore/trice
 Custode
 Operaio/a
 Gestore/trice dell’informazione e della documentazione
-DIPARTIMENTO DEL TERRITORIO
-Direzione e Segreteria
-Coordinatore/trice dipartimentale
 
 FD
+FD
+FD
 
+14
+12
 11
 11
 11
@@ -1980,15 +1978,24 @@ FD
 2
 2
 
-FD * 19
+DIPARTIMENTO DEL TERRITORIO
 
 13
 
 173.310
+Direzione e Segreteria
+Coordinatore/trice dipartimentale
 Collaboratore/trice personale
 Collaboratore/trice di direzione
 Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
+
+FD * 19
+contratto speciale
+6
+3
+2
+
 SERVIZI GENERALI
 Ufficio giuridico
 Ufficio del controlling e dei servizi centrali
@@ -2019,6 +2026,36 @@ Segretario/a II
 Operaio/a specialista
 Messaggero/a autista
 Operaio/a
+
+FD * 17
+FD
+13
+FD
+13
+FD
+12
+FD
+11
+11
+10
+10
+10
+9
+9
+9
+9
+9
+8
+7
+6
+5
+5
+5
+4
+3
+2
+2
+
 Sezione amministrativa immobiliare
 Ufficio del demanio e dell’Aeroporto cantonale
 Ufficio acquisizioni
@@ -2055,44 +2092,8 @@ Operaio/a
 Aiuto chiosco
 Guida I
 Guida II
-Ufficio dell’educazione ambientale
-Capo ufficio III
 
 14
-
-contratto speciale
-6
-3
-2
-
-FD * 17
-FD
-13
-FD
-13
-FD
-12
-FD
-11
-11
-10
-10
-10
-9
-9
-9
-9
-9
-8
-7
-6
-5
-5
-5
-4
-3
-2
-2
 
 FD
 FD
@@ -2135,11 +2136,9 @@ FD
 salario annuo
 salario annuo
 
-FD
-
-12
-
 173.310
+Ufficio dell’educazione ambientale
+Capo ufficio III
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
@@ -2164,12 +2163,16 @@ Capo circondario guarda caccia e pesca
 Guarda caccia e pesca
 Segretario/a II
 
+FD
+
+12
 10
 9
 9
 7
 6
 5
+
 FD
 
 14
@@ -2275,18 +2278,17 @@ Operaio/a
 DIVISIONE DELLO SVILUPPO TERRITORIALE E DELLA MOBILITÀ
 Direttore/trice Divisione dello sviluppo territoriale e della mobilità
 Aggiunto/a al/alla direttore/trice II
-Segretario/a II
 
 FD
 FD
 
 FD * 18
 12
-4
 
 15
 
 173.310
+Segretario/a II
 Sezione della mobilità
 Ufficio della pianificazione della mobilità
 Ufficio della mobilità lenta e del supporto
@@ -2323,7 +2325,6 @@ DIVISIONE DELLE COSTRUZIONI
 Ufficio dei corsi d’acqua
 Ufficio degli automezzi e delle macchine dello Stato
 Piano dei trasporti del Luganese (PTL)
-Ufficio della direzione lavori del PTL
 Direttore/trice Divisione delle costruzioni
 Capo progetto Piano Trasporti Luganese
 Aggiunto/a al/alla direttore/trice II
@@ -2360,9 +2361,10 @@ Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
 Direttore/trice dei lavori Divisione delle costruzioni
 Assistente di progetto
-Collaboratore/trice tecnico-amministrativo/a
 
 16
+
+4
 
 FD
 FD
@@ -2435,9 +2437,9 @@ FD
 9
 8
 8
-7
 
 173.310
+Collaboratore/trice tecnico-amministrativo/a
 Capo assistente
 Capo servizio III
 Tecnico/a disegnatore/trice
@@ -2510,6 +2512,7 @@ Operaio/a specialista
 Sostituto/a capo operai/e
 Operaio/a
 
+7
 6
 6
 5
@@ -2587,11 +2590,11 @@ FD
 2
 
 DIPARTIMENTO DELLE FINANZE E DELL’ECONOMIA
-Direzione e Segreteria
 
 17
 
 173.310
+Direzione e Segreteria
 Coordinatore/trice dipartimentale
 Collaboratore/trice personale
 Collaboratore/trice di direzione
@@ -2682,7 +2685,6 @@ Consulente informatico/a II
 Informatico/a aziendale II
 Pianificatore/trice di architetture II
 Progettista II
-Relationship manager II
 
 18
 
@@ -2743,9 +2745,9 @@ FD
 9
 9
 9
-9
 
 173.310
+Relationship manager II
 Sistemista II
 Perito/a organizzatore/trice II
 Collaboratore/trice scientifico/a II
@@ -2820,8 +2822,8 @@ Giurista II
 Gestore/trice immobiliare I
 Programmatore/trice in logistica
 Tecnico/a di manutenzione
-Capo servizio I
 
+9
 9
 9
 9
@@ -2895,11 +2897,11 @@ FD
 9
 8
 8
-8
 
 19
 
 173.310
+Capo servizio I
 Gestore/trice immobiliare II
 Consulente informatico/a III
 Collaboratore/trice tecnico-amministrativo/a
@@ -3011,10 +3013,10 @@ Capo ufficio III
 Economista I
 Economista II
 Collaboratore/trice tecnico-amministrativo/a
-Ispettore/trice amministrazione e controlling
 
 20
 
+8
 8
 7
 7
@@ -3050,9 +3052,9 @@ FD
 10
 9
 7
-6
 
 173.310
+Ispettore/trice amministrazione e controlling
 Segretario/a I
 Segretario/a II
 Ufficio per la sorveglianza del mercato del lavoro
@@ -3123,8 +3125,8 @@ Capo ufficio III
 Capo ufficio V
 Collaboratore/trice scientifico/a I
 Giurista I
-Collaboratore/trice scientifico/a II
 
+6
 5
 4
 FD
@@ -3204,11 +3206,11 @@ FD
 10
 10
 10
-9
 
 21
 
 173.310
+Collaboratore/trice scientifico/a II
 Giurista II
 Capo servizio I
 Capo gruppo consulenti del personale
@@ -3239,6 +3241,7 @@ Segretario/a II
 Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
 
+9
 9
 8
 8
@@ -3350,16 +3353,17 @@ Segretario/a giudiziario/a II
 Segretario/a giudiziario/a III
 Operatore/trice sociale I
 Operatore/trice sociale II
-Segretario/a II
 
 11
 10
 7
 6
 5
-4
 
 173.310
+Segretario/a II
+
+4
 
 PRETURE
 Mendrisio-Nord
@@ -3380,6 +3384,16 @@ Segretario/a assessore III
 Capo servizio III
 Segretario/a I
 Segretario/a II
+
+11
+10
+10
+9
+7
+6
+5
+4
+
 PRETURA PENALE
 Cancelliere/a Pretura penale
 Vice-cancelliere/a I
@@ -3390,14 +3404,6 @@ Vice-cancelliere/a I
 Vice-cancelliere/a II
 Segretario/a Tribunale di espropriazione
 
-11
-10
-10
-9
-7
-6
-5
-4
 FD
 
 12
@@ -3426,6 +3432,7 @@ Pubblicato nel BU 2017, 253.
 Modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 2019, 66, 142, 317,
 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324, 380 e 408; BU 2021, 31, 115, 143, 237, 273, 279,
 305 e 313; BU 2022, 35, 44, 126, 139, 189, 216, 219, 231, 245, 246 e 247; BU 2023, 3, 27, 128, 193,
-259, 293, 317, 371 e 424; BU 2024, 24, 73, 126, 168, 263 e 325; BU 2025, 45, 53, 83, 160, 176 e 332.
+259, 293, 317, 371 e 424; BU 2024, 24, 73, 126, 168, 263 e 325; BU 2025, 45, 53, 83, 160, 176 e 332;
+BU 2026, 3.
 
 23
