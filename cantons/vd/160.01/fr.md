@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "160.01"
 title: "LOI sur l'exercice des droits politiques"
 lang: "fr"
-version: "2022-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2019003/html"
+version: "2026-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/160.01?id=a55eea67-87d6-4dd7-8ebe-54cc175d7b3b"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20601"
 format: "portal-html"
 ---
@@ -681,9 +681,9 @@ décrète
 
 ###### Art. 73 Quorum[^5]
 
-<sup>1</sup> Le bureau d'arrondissement élimine d'emblée toutes les listes qui n'ont pas recueilli 5% au moins du total des suffrages valables émis dans l'arrondissement (quorum).
+<sup>1</sup> Le bureau d'arrondissement élimine d'emblée toutes les listes ou groupes de listes apparentées qui n'ont pas recueilli au moins 5% du total des suffrages valables émis dans l'arrondissement (quorum).
 
-<sup>2</sup> Ces listes ainsi que les suffrages qu'elles ont obtenus ne sont plus pris en compte dans les opérations qui suivent.
+<sup>2</sup> Ces listes ou groupes de listes ainsi que les suffrages qu'elles ont obtenus ne sont plus pris en compte dans les opérations qui suivent.
 
 ###### Art. 74 Règle de répartition
 
@@ -703,9 +703,9 @@ décrète
 
 ###### Art. 75 Quorum[^6]
 
-<sup>1</sup> Le bureau d'arrondissement élimine d'emblée les listes ou les groupes de listes conjointes qui n'ont pas recueilli 5% au moins du total des suffrages valables pondérés émis dans l'arrondissement (quorum).
+<sup>1</sup> Le bureau d'arrondissement élimine d'emblée les listes ou groupes de listes apparentées ou conjointes qui n'ont pas recueilli au moins 5% du total des suffrages valables pondérés émis dans l'arrondissement (quorum).
 
-<sup>2</sup> Ces listes ou ces groupes de listes conjointes ainsi que les suffrages qu'ils ont obtenus ne sont plus pris en considération dans les opérations qui suivent.
+<sup>2</sup> Ces listes ou groupes de listes apparentées ou conjointes ainsi que les suffrages qu'ils ont obtenus ne sont plus pris en considération dans les opérations qui suivent.
 
 ###### Art. 76 Principes de répartition des sièges
 
