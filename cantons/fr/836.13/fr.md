@@ -3,127 +3,62 @@ jurisdiction: "FR"
 number: "836.13"
 title: "Verordnung über den Beitragsansatz der Kantonalen Ausgleichskasse für Familienzulagen"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233397/fr"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/836.13/versions/8270/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4420"
-format: "pdf"
+format: "lexwork"
 ---
 
 836.13
-Ordonnance fixant le taux des cotisations dues à la Caisse
-cantonale de compensation pour allocations familiales
-du 05.12.2016 (version entrée en vigueur le 01.01.2024)
+
+Ordonnance fixant le taux des cotisations dues à la Caisse cantonale de compensation pour allocations familiales
+
+du 05.12.2016 (version entrée en vigueur le 01.01.2026)
 
 Le Conseil d'Etat du canton de Fribourg
+
 Vu la loi du 26 septembre 1990 sur les allocations familiales;
+
 Vu le règlement du 18 février 1991 d'exécution de ladite loi;
+
 Considérant:
-Le règlement du 18 février 1991 d'exécution de la loi sur les allocations familiales prévoit, à son article 14a, que les cotisations des personnes physiques
-ou morales affiliées à la Caisse cantonale de compensation pour allocations
-familiales sont fixées par le Conseil d'Etat, sur la proposition de la commission administrative de l'Etablissement cantonal des assurances sociales.
+
+Le règlement du 18 février 1991 d'exécution de la loi sur les allocations familiales prévoit, à son article 14a, que les cotisations des personnes physiques ou morales affiliées à la Caisse cantonale de compensation pour allocations familiales sont fixées par le Conseil d'Etat, sur la proposition de la commission administrative de l'Etablissement cantonal des assurances sociales.
+
 Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête:
-Art. 1
-1
-Le taux des cotisations dues par les personnes physiques ou morales affiliées à la Caisse cantonale de compensation pour allocations familiales est
-fixé à 0,51 % des salaires pour l'agriculture et à 2,48 % des salaires pour
-toutes les autres branches économiques.
-Art. 2
-1
-Cette ordonnance entre en vigueur le 1er janvier 2017.
 
-1
+###### Art. 1
 
-836.13
-Tableau des modifications – Par date d'adoption
-Adoption
+<sup>1</sup> Le taux des cotisations dues par les personnes physiques ou morales affiliées à la Caisse cantonale de compensation pour allocations familiales est fixé à 0,49 % des salaires pour l'agriculture et à 2,27 % des salaires pour toutes les autres branches économiques.
 
-Elément touché
+###### Art. 2
 
-05.12.2016
-28.08.2018
-24.09.2019
-12.10.2020
-09.11.2021
-22.08.2023
-
-Acte
-Art. 1 al. 1
-Art. 1 al. 1
-Art. 1 al. 1
-Art. 1 al. 1
-Art. 1 al. 1
-
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-
-Entrée en
-vigueur
-01.01.2017
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2024
-
-Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.2017
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2024
-
-Source (ROF depuis 2002)
+<sup>1</sup> Cette ordonnance entre en vigueur le 1<sup>er</sup> janvier 2017.
 
 2016_158
-2018_071
-2019_079
-2020_132
-2021_145
-2023_067
 
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 1 al. 1
-Art. 1 al. 1
-Art. 1 al. 1
-Art. 1 al. 1
-Art. 1 al. 1
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 05.12.2016 | Acte | acte de base | 01.01.2017 | 2016_158 |
+| 28.08.2018 | Art. 1 al. 1 | modifié | 01.01.2019 | 2018_071 |
+| 24.09.2019 | Art. 1 al. 1 | modifié | 01.01.2020 | 2019_079 |
+| 12.10.2020 | Art. 1 al. 1 | modifié | 01.01.2021 | 2020_132 |
+| 09.11.2021 | Art. 1 al. 1 | modifié | 01.01.2022 | 2021_145 |
+| 22.08.2023 | Art. 1 al. 1 | modifié | 01.01.2024 | 2023_067 |
+| 28.10.2025 | Art. 1 al. 1 | modifié | 01.01.2026 | 2025_080 |
 
-Adoption
-05.12.2016
-28.08.2018
-24.09.2019
-12.10.2020
-09.11.2021
-22.08.2023
+# Tableau des modifications – Par article
 
-2
-
-2016_158
-2018_071
-2019_079
-2020_132
-2021_145
-2023_067
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 05.12.2016 | 01.01.2017 | 2016_158 |
+| Art. 1 al. 1 | modifié | 28.08.2018 | 01.01.2019 | 2018_071 |
+| Art. 1 al. 1 | modifié | 24.09.2019 | 01.01.2020 | 2019_079 |
+| Art. 1 al. 1 | modifié | 12.10.2020 | 01.01.2021 | 2020_132 |
+| Art. 1 al. 1 | modifié | 09.11.2021 | 01.01.2022 | 2021_145 |
+| Art. 1 al. 1 | modifié | 22.08.2023 | 01.01.2024 | 2023_067 |
+| Art. 1 al. 1 | modifié | 28.10.2025 | 01.01.2026 | 2025_080 |
