@@ -4,8 +4,8 @@ sr: "832.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/841"
 title: "Ordinanza dell'UFSP del 25 novembre 2015 sulla presentazione dei conti e i rendiconti nell'assicurazione sociale contro le malattie"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/841/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2015-841-20240101-it-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/841/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2015-841-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza dell’UFSP <br>sulla presentazione dei conti e i rendiconti nell’assicurazione sociale contro le malattie
 
-del 25 novembre 2015 (Stato 1° gennaio 2024)
+del 25 novembre 2015 (Stato 1° gennaio 2026)
 
 L’Ufficio federale della sanità pubblica (UFSP),
 
@@ -55,10 +55,10 @@ Allegato
 # Piano contabile generale[^8]
 
 [^1]: RS 832.121
-[^2]: Nuovo testo giusta il n. I dell’O dell’UFSP del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 715).
-[^3]: Nuovo testo giusta il n. I dell’O dell’UFSP del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 715).
-[^4]: Le raccomandazioni possono essere consultate gratuitamente e ottenute dietro pagamento presso Verlag SKV, Reitergasse 9, casella postale, 8021 Zurigo (www.verlagskv.ch).
+[^2]: Nuovo testo giusta la cifra I dell’O dell’UFSP del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 715).
+[^3]: Nuovo testo giusta la cifra I dell’O dell’UFSP del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 715).
+[^4]: Le raccomandazioni possono essere consultate gratuitamente e ottenute dietro pagamento presso Verlag SKV, Reitergasse 9, casella postale, 8021 Zurigo ( www.verlagskv.ch ).
 [^5]: RS 220
-[^6]: Nuovo testo giusta il n. I dell’O dell’UFSP del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 715).
-[^7]: Le raccomandazioni possono essere ottenute dietro pagamento presso Verlag SKV, Reitergasse 9, casella postale, 8021 Zurigo (www.verlagskv.ch).
-[^8]: Il piano contabile generale non è pubblicato nella RU. È possibile ordinare il documento presso l’UFSP, Divisione Vigilanza delle assicurazioni, 3003 Berna, oppure consultarlo al seguente indirizzo Internet: www.ufsp.admin.ch nella rubrica Assicurazioni > Assicurazione malattie > Assicuratori e vigilanza > Rendicontazione > Presentazione dei conti e rendiconti. Fa stato la versione del 1° gen. 2022.
+[^6]: Nuovo testo giusta la cifra I dell’O dell’UFSP del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 715).
+[^7]: Le raccomandazioni possono essere ottenute dietro pagamento presso Verlag SKV, Reitergasse 9, casella postale, 8021 Zurigo ( www.verlagskv.ch ).
+[^8]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/425 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
