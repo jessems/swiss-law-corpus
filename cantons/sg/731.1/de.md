@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/731.1/versions/3473/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/731.1/versions/3797/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15243"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Baugesetz
 
 (PBG)
 
-vom 05.07.2016 (Stand 01.03.2023)
+vom 05.07.2016 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -88,6 +88,8 @@ als Gesetz:[^2]
 <sup>2</sup> Sie übermittelt ihn der zuständigen kantonalen Stelle zur Kenntnisnahme.
 
 <sup>3</sup> Der kommunale Richtplan ist für den Rat sowie die ihm nachgeordneten Kommissionen und Verwaltungsstellen wegleitend.
+
+<sup>4</sup> Die vorgesehenen Fuss-, Wander- und Velowegnetze sind für die Behörden verbindlich.\*
 
 ### (1.1.3) 3. Kommunale Rahmennutzungspläne
 
@@ -1637,6 +1639,7 @@ nGS 2017-049
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 6, Abs. 4 | eingefügt | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 7, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
 | Art. 19, Abs. 2, a) | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
 | Art. 19, Abs. 2, b) | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
@@ -1755,6 +1758,7 @@ nGS 2017-049
 | 15.11.2022 | 01.03.2023 | Art. 122, Abs. 3 | geändert | 2023-004 |
 | 15.11.2022 | 01.03.2023 | Art. 122, Abs. 4 | eingefügt | 2023-004 |
 | 15.11.2022 | 01.03.2023 | Art. 157a | eingefügt | 2023-004 |
+| 29.07.2025 | 01.01.2026 | Art. 6, Abs. 4 | eingefügt | 2025-034 |
 
 [^1]: ABl 2015, 2399 ff.
 [^2]: Abgekürzt PBG. Vom Kantonsrat erlassen am 27. April 2016; nach unbenützter Referendumsfrist rechtsgültig geworden am 5.Juli 2016; in Vollzug ab 1. Oktober 2017.
