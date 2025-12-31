@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211"
 title: "Besoldungsverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/244384/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256981/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2329"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Besoldungsverordnung
 (BVO)
-vom 30. Oktober 2006 (Stand 1. Januar 2024)
+vom 30. Oktober 2006 (Stand 1. Januar 2026)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 74 der Verfassung des Kantons Appenzell A.Rh. vom 30.
@@ -385,6 +385,23 @@ Leistungen pro rata temporis gewährt.
 
 …*
 
+Art. 14a * Vergünstigte Abonnemente im öffentlichen Verkehr
+1
+
+Der Kanton fördert die Nutzung des öffentlichen Verkehrs durch vergünstigte Abonnemente für seine Angestellten.
+2
+
+Angestellte, die über vom Arbeitgeber vergünstigte Abonnemente verfügen, sind verpflichtet, diese für Dienstfahrten einzusetzen.
+3
+
+Der Regierungsrat regelt das Nähere.
+
+7
+
+142.211
+
+Ausserrhodische Gesetzessammlung
+
 2. Abschnitt: Besondere Bestimmungen
 I. Besondere Funktionen
 
@@ -407,18 +424,11 @@ Ratschreiberin / Ratschreiber
 Ratschreiber-Stellvertreter/in
 Leiterin / Leiter Staatsanwaltschaft
 
+…*
+
 Klasse 20
 Klasse 18
 Klasse 19
-
-7
-
-142.211
-
-Ausserrhodische Gesetzessammlung
-
-…*
-
 (2.2.)
 
 Art. 16–17 *
@@ -441,6 +451,7 @@ b)
 c)
 
 d)
+2
 
 Kategorie A: Lehrende mit akademischer und pädagogischer Ausbildung, diplomierte Lehrende an Berufsschulen und Lehrende für Bildnerisches Gestalten, Musik und Sport, die Klassenunterricht erteilen
 und eine anerkannte pädagogische Ausbildung für die Sekundarstufe
@@ -451,9 +462,13 @@ Kategorie C: Lehrende mit Lehrbefähigung für die Sekundarstufe I,
 Lehrende mit Fachhochschul- und pädagogischer Ausbildung, Lehrende mit Meisterprüfung bzw. höherer Fachprüfung und pädagogischer Ausbildung und Lehrende, welche Einzelunterricht erteilen.
 Kategorie D: alle übrigen Lehrenden
 
-2
-
 Sie werden wie folgt in die Gehaltsklassen eingeteilt (funktionelle Lohnbestimmung): *
+8
+
+Ausserrhodische Gesetzessammlung
+
+142.211
+
 Kategorie
 
 1. – 10. Dienstjahr: Gehaltsklasse
@@ -476,13 +491,6 @@ D
 90 %
 
 Ab dem 11. Dienstjahr: Gehaltsklasse 15 (Minima und Maxima der Gehaltsklassen werden entsprechend gesenkt)
-
-8
-
-Ausserrhodische Gesetzessammlung
-
-142.211
-
 3
 
 Die individuelle Lohnbestimmung richtet sich sinngemäss nach Art. 5. Der
@@ -513,16 +521,29 @@ anerkannten oder einem von ihr äquivalent beurteilten Diplomabschluss werden oh
 (funktionelle Lohnbestimmung):
 a)
 b)
-2
 
 1. – 10. Dienstjahr zu 90 % der Gehaltsklasse 11
 11. – 20. Dienstjahr zu 90 % der Gehaltsklasse 14
 
+2
+
 Im Weiteren ist Art. 18 anwendbar.
+
+3)
+
+BLV (bGS 412.02)
+
+9
+
+142.211
+
+Ausserrhodische Gesetzessammlung
 
 IV. Kantonspolizei
 Art. 20
 1
+
+(2.4.)
 
 Lohnbestimmung für Polizeiangehörige
 
@@ -532,25 +553,6 @@ a)
 abis) *
 b)
 c)
-3)
-
-(2.4.)
-
-Aspirantin/Aspirant
-Polizistin/Polizist in Ausbildung
-Polizistin/Polizist
-Gefreite
-
-Klasse 4
-Klasse 5
-Klasse 6
-Klasse 7
-
-BLV (bGS...)
-
-9
-
-142.211
 d)
 e) *
 f)
@@ -558,8 +560,14 @@ g)
 h)
 i)
 
-Ausserrhodische Gesetzessammlung
-
+Aspirantin/Aspirant
+Klasse 4
+Polizistin/Polizist in Ausbildung
+Klasse 5
+Polizistin/Polizist
+Klasse 6
+Gefreite
+Klasse 7
 Korporalin/Korporal
 Klasse 8
 Wachtmeisterin/Wachtmeister
@@ -577,10 +585,9 @@ Klasse 19
 Bei einem Wechsel in eine Funktion, die einem tieferen Dienstgrad entspricht, ist der Lohn nach der entsprechenden Gehaltsklasse neu zu bestimmen. In der Regel ist damit keine Änderung im Dienstgrad verbunden.
 
 …*
+Art. 21 *
 
 (3.)
-
-Art. 21 *
 
 …
 
@@ -599,33 +606,27 @@ aufgehoben.
 2
 
 Insbesondere wird die Verordnung über Taggelder und Spesen 4) aufgehoben.
+4)
+
+bGS 142.251 (lf. Nr. 337)
+
+10
+
+Ausserrhodische Gesetzessammlung
+
 3
+
+142.211
 
 Insbesondere werden geändert:5)
 
 a)
 b)
 
-4)
-
 Verordnung zum Polizeigesetz6)
 Verordnung über die Anstellungsbedingungen der Chef- und Leitenden Ärzte an den kantonalen Spitälern7)
 
-bGS 142.251 (lf. Nr. 337)
-Die Änderungen wurden in den betreffenden Erlassen eingefügt.
-6)
-bGS 521.11
-7)
-bGS 812.111.2
-5)
-
-10
-
-Ausserrhodische Gesetzessammlung
-
 Art. 23
-
-142.211
 
 Überführung der bestehenden Besoldungen
 
@@ -655,16 +656,21 @@ dieser Verordnung bestimmt. Die Lohntabelle wird bei generellen Lohnanpassungen 
 Die Löhne 2009 werden bei der Überführung ins neue Besoldungssystem
 gemäss Anhang 1 auf den 1. August 2010 garantiert.
 Art. 25
+1
 
 Inkrafttreten
 
-1
-
 Die Verordnung tritt gleichzeitig mit dem Personalgesetz in Kraft. 8)
 
-8)
+5)
 
+Die Änderungen wurden in den betreffenden Erlassen eingefügt.
+bGS 521.11
+7)
+bGS 812.111.2
+8)
 1. Januar 2008 (RRB vom 20. November 2007; Abl. 2007, S. 1207)
+6)
 
 11
 
@@ -962,12 +968,23 @@ Anhang 1
 
 Anhang 3
 
+23.09.2024
+23.09.2024
+
+01.01.2026
+01.01.2026
+
+Art. 14a
+Art. 18 Abs. 6
+
 Änderung
 Name und Inhalt geändert
 Name und Inhalt geändert
 geändert
 Name und Inhalt geändert
 Name und Inhalt geändert
+eingefügt
+geändert
 
 142.211
 Lf. Nr. / Abl.
@@ -976,6 +993,8 @@ Lf. Nr. / Abl.
 26 / 30.06.2023
 1496 / 15.12.2023
 1496 / 15.12.2023
+1513 / 27.09.2024
+1513 / 27.09.2024
 
 13
 
@@ -1022,6 +1041,7 @@ Art. 13 Abs. 2
 Art. 13 Abs. 3
 Art. 14 Abs. 1
 Art. 14 Abs. 5
+Art. 14a
 Art. 15 Abs. 1, b)
 Art. 15 Abs. 1, c)
 Art. 15 Abs. 1, d)
@@ -1031,9 +1051,8 @@ Art. 17
 Art. 18 Abs. 2
 Art. 18 Abs. 3
 Art. 18 Abs. 6
+Art. 18 Abs. 6
 Art. 20 Abs. 1, abis)
-Art. 20 Abs. 1, e)
-Titel 3.
 
 14
 
@@ -1075,6 +1094,7 @@ Beschluss
 26.09.2016
 26.09.2016
 24.03.2014
+23.09.2024
 06.12.2010
 26.09.2016
 26.09.2016
@@ -1084,9 +1104,8 @@ Beschluss
 24.03.2014
 24.03.2014
 27.03.2023
+23.09.2024
 29.03.2021
-26.09.2016
-26.09.2016
 
 Inkrafttreten
 01.01.2017
@@ -1126,6 +1145,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2015
+01.01.2026
 01.01.2011
 01.01.2017
 01.01.2017
@@ -1135,9 +1155,8 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.08.2023
+01.01.2026
 01.07.2021
-01.01.2017
-01.01.2017
 
 Änderung
 geändert
@@ -1177,6 +1196,7 @@ eingefügt
 eingefügt
 aufgehoben
 aufgehoben
+eingefügt
 aufgehoben
 eingefügt
 eingefügt
@@ -1186,9 +1206,8 @@ aufgehoben
 geändert
 geändert
 geändert
-eingefügt
 geändert
-aufgehoben
+eingefügt
 
 Lf. Nr. / Abl.
 1319 / 2016, S. 1318
@@ -1228,6 +1247,7 @@ Lf. Nr. / Abl.
 1319 / 2016, S. 1318
 1319 / 2016, S. 1318
 1272 / 2014, S. 367
+1513 / 27.09.2024
 1178 / 2010, S. 1501
 1319 / 2016, S. 1318
 1319 / 2016, S. 1318
@@ -1237,21 +1257,26 @@ Lf. Nr. / Abl.
 1272 / 2014, S. 367
 1272 / 2014, S. 367
 26 / 30.06.2023
+1513 / 27.09.2024
 1427 / 01.04.2021
-1319 / 2016, S. 1318
-1319 / 2016, S. 1318
 
 Ausserrhodische Gesetzessammlung
 
 Element
+Art. 20 Abs. 1, e)
+Titel 3.
 Art. 21
 Anhang 1
 
 Beschluss
 26.09.2016
+26.09.2016
+26.09.2016
 29.03.2021
 
 Inkrafttreten
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2023
 
@@ -1274,6 +1299,8 @@ Anhang 3
 01.01.2024
 
 Änderung
+geändert
+aufgehoben
 aufgehoben
 Name und Inhalt geändert
 Name und Inhalt geändert
@@ -1282,6 +1309,8 @@ Name und Inhalt geändert
 
 142.211
 Lf. Nr. / Abl.
+1319 / 2016, S. 1318
+1319 / 2016, S. 1318
 1319 / 2016, S. 1318
 1427 / 01.04.2021
 1496 / 15.12.2023
