@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "108.111"
 title: "Archivierungsverordnung"
 lang: "de"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/253344/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23600"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 108.111
 
 Archivierungsverordnung * (ArchV)
-vom 04.11.2009 (Stand 01.02.2025)
+vom 04.11.2009 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 Absatz 2, 11, 15 Absatz 2, 25c Absatz 2 und 27 des Archivierungsgesetzes vom 31. März 2009 (ArchG)1),
@@ -336,10 +336,9 @@ in Zusammenarbeit mit der Direktion für Inneres und Justiz. *
 2
 
 Es ist das kantonale Fachorgan für die Gemeindeaufsicht betreffend das Archivwesen. *
-Art. 21 Wappenregister *
+Art. 21 Register der Gemeindewappen *
 1
-Das Staatsarchiv führt das Register der Kantonswappen und das Register der
-Gemeindewappen. *
+Das Staatsarchiv führt das Register der Gemeindewappen. *
 
 5 Benützung der Bestände des Staatsarchivs
 Art. 22 Einsichtnahme
@@ -353,13 +352,13 @@ Datenträger oder in digitaler Form zur Einsicht bereitgestellt werden. Es beste
 
 Anfragen um Einsichtnahme sind schriftlich zu begründen, wenn um Zugang
 zu Personendaten während laufender Schutzfrist ersucht wird. *
-
-108.111
 4
 
-8
-
 Das Verfahren richtet sich im Übrigen nach der Informationsgesetzgebung. *
+
+108.111
+
+8
 
 Art. 23 * …
 Art. 24 Beschränkung der Einsichtnahme aus konservatorischen Gründen
@@ -1029,6 +1028,8 @@ Beschluss
 18.12.2024
 18.12.2024
 18.12.2024
+17.09.2025
+17.09.2025
 
 14
 Inkrafttreten
@@ -1050,6 +1051,8 @@ Inkrafttreten
 01.02.2025
 01.02.2025
 01.02.2025
+01.01.2026
+01.01.2026
 
 Element
 Art. 27 Abs. 3, d
@@ -1070,6 +1073,8 @@ Titel 5a
 Art. 31a
 Art. 31b
 Art. 31c
+Art. 21
+Art. 21 Abs. 1
 
 Änderung
 eingefügt
@@ -1090,6 +1095,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Titel geändert
+geändert
 
 BAG-Fundstelle
 25-002
@@ -1110,6 +1117,8 @@ BAG-Fundstelle
 25-002
 25-002
 25-002
+25-077
+25-077
 
 15
 
@@ -1369,6 +1378,8 @@ Art. 20 Abs. 1
 Art. 20 Abs. 1
 Art. 20 Abs. 2
 Art. 21
+Art. 21
+Art. 21 Abs. 1
 Art. 21 Abs. 1
 Art. 22 Abs. 1
 Art. 22 Abs. 2
@@ -1381,8 +1392,6 @@ Art. 25 Abs. 2
 Art. 26
 Art. 27 Abs. 1
 Art. 27 Abs. 2
-Art. 27 Abs. 3, b
-Art. 27 Abs. 3, c
 
 16
 Beschluss
@@ -1417,9 +1426,9 @@ Beschluss
 18.12.2024
 18.12.2024
 09.11.2016
+17.09.2025
 09.11.2016
-18.12.2024
-18.12.2024
+17.09.2025
 18.12.2024
 18.12.2024
 18.12.2024
@@ -1464,9 +1473,9 @@ Inkrafttreten
 01.02.2025
 01.02.2025
 01.01.2017
+01.01.2026
 01.01.2017
-01.02.2025
-01.02.2025
+01.01.2026
 01.02.2025
 01.02.2025
 01.02.2025
@@ -1511,6 +1520,8 @@ geändert
 geändert
 geändert
 Titel geändert
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1521,8 +1532,6 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-geändert
-geändert
 geändert
 geändert
 
@@ -1558,9 +1567,9 @@ BAG-Fundstelle
 25-002
 25-002
 16-074
+25-077
 16-074
-25-002
-25-002
+25-077
 25-002
 25-002
 25-002
@@ -1575,6 +1584,8 @@ BAG-Fundstelle
 
 17
 Element
+Art. 27 Abs. 3, b
+Art. 27 Abs. 3, c
 Art. 27 Abs. 3, d
 Art. 27 Abs. 4
 Art. 28 Abs. 1
@@ -1614,6 +1625,8 @@ Beschluss
 18.12.2024
 18.12.2024
 18.12.2024
+18.12.2024
+18.12.2024
 
 Inkrafttreten
 01.02.2025
@@ -1634,8 +1647,12 @@ Inkrafttreten
 01.02.2025
 01.02.2025
 01.02.2025
+01.02.2025
+01.02.2025
 
 Änderung
+geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -1656,6 +1673,8 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+25-002
+25-002
 25-002
 25-002
 25-002
