@@ -3,234 +3,168 @@ jurisdiction: "BE"
 number: "432.282.1"
 title: "Direktionsverordnung über das besondere Volksschulangebot"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/253882/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/261159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33699"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Direktionsverordnung über das besondere Volksschulangebot (BVSDV)
 
-432.282.1
-
-Direktionsverordnung
-über das besondere Volksschulangebot (BVSDV)
-vom 23.11.2021 (Stand 01.01.2022)
+vom 23.11.2021 (Stand 01.01.2026)
 
 Die Bildungs- und Kulturdirektion des Kantons Bern,
-gestützt auf die Artikel 21m Absatz 2, 21o Absatz 4, 21q Absatz 3 des Volksschulgesetzes vom 19. März 1992 (VSG)1) und die Artikel 20 Absatz 2, 38 Absatz 3, 46 Absatz 3, 47 Absatz 3 und 58 Absatz 1 der Verordnung vom 10. November 2021 über das besondere Volksschulangebot (BVSV)2),
+
+gestützt auf die Artikel 21m Absatz 2, 21o Absatz 4, 21q Absatz 3 des Volksschulgesetzes vom 19. März 1992 (VSG)[^1] und die Artikel 20 Absatz 2, 38 Absatz 3, 46 Absatz 3, 47 Absatz 3 und 58 Absatz 1 der Verordnung vom 10. November 2021 über das besondere Volksschulangebot (BVSV)[^2],
+
 beschliesst:
 
-1 Gegenstand
-Art. 1
-1
-Diese Verordnung regelt
-a
-b
-c
-d
-e
-f
+# 1 Gegenstand
 
-die Kilometerentschädigung für Schülertransporte,
-die Berichterstattung und das Controlling,
-die Gebühr für die Mahlzeiten,
-den Zuschlag für Psychomotorik, Logopädie und abteilungsweisen Unterricht,
-die Klassengrösse und die Höhe der Pauschalen für Förderlektionen, allgemeine Betriebskosten und Infrastrukturkosten für die Abgeltung der
-Kosten der besonderen Volksschulen,
-die Ausgabenbewilligung.
+###### Art. 1
 
-2 Kilometerentschädigung für Schülertransporte
-Art. 2 Von Gemeinden oder besonderen Volksschulen organisierte Schülertransporte
-1
-Die Kilometertarife für von Gemeinden oder besonderen Volksschulen organisierte Schülertransporte orientieren sich an den marktüblichen Preisen vergleichbarer regionaler Angebote.
+<sup>1</sup> Diese Verordnung regelt
 
-1)
+- a die Kilometerentschädigung für Schülertransporte,
+- b die Berichterstattung und das Controlling,
+- c die Gebühr für die Mahlzeiten,
+- d \*…
+- e die Klassengrösse und die Höhe der Pauschalen für Förderlektionen, allgemeine Betriebskosten und Infrastrukturkosten für die Abgeltung der Kosten der besonderen Volksschulen,
+- f die Ausgabenbewilligung.
 
-BSG 432.210
-BSG 432.282
-* Änderungstabellen am Schluss des Erlasses
-21-118
-2)
+# 2 Kilometerentschädigung für Schülertransporte
 
-432.282.1
-2
+###### Art. 2 Von Gemeinden oder besonderen Volksschulen organisierte Schülertransporte
 
-a
-b
+<sup>1</sup> Die Kilometertarife für von Gemeinden oder besonderen Volksschulen organisierte Schülertransporte orientieren sich an den marktüblichen Preisen vergleichbarer regionaler Angebote.
 
-2
+<sup>2</sup> Der Kilometertarif einschliesslich Mehrwertsteuer beträgt höchstens
 
-Der Kilometertarif einschliesslich Mehrwertsteuer beträgt höchstens
-2.50 Franken für Transporte mit Personenwagen bis zu vier Plätzen,
-3.00 Franken für Transporte mit Fahrzeugen mit mehr als vier Plätzen sowie für Fahrzeuge mit Spezialeinrichtungen.
+- a 2.50 Franken für Transporte mit Personenwagen bis zu vier Plätzen,
+- b 3.00 Franken für Transporte mit Fahrzeugen mit mehr als vier Plätzen sowie für Fahrzeuge mit Spezialeinrichtungen.
 
-Art. 3 Von Privatpersonen durchgeführte Schülertransporte
-1
-Die von Privatpersonen durchgeführten Schülertransporte werden mit einem
-Kilometertarif von 70 Rappen entschädigt.
+###### Art. 3 Von Privatpersonen durchgeführte Schülertransporte
 
-3 Berichterstattung und Controlling
-Art. 4 Berichterstattung
-1
-Die besondere Volksschule
-a
+<sup>1</sup> Die von Privatpersonen durchgeführten Schülertransporte werden mit einem Kilometertarif von 70 Rappen entschädigt.
 
-erstattet dem zuständigen Schulinspektorat alle drei Jahre Bericht über
-die Erkenntnisse aus Ergebnisprüfungen sowie über hierzu getroffene
-Massnahmen,
-b
-beurteilt im Bericht die Umsetzung kantonaler Schwerpunkte und Vorgaben.
-2
-Das zuständige Schulinspektorat überprüft den Bericht, besucht den Unterricht der besonderen Volksschule und gibt zu Bericht und Besuch eine schriftliche Rückmeldung.
-Art. 5 Controlling
-1
-Das zuständige Schulinspektorat legt bei Bedarf das weitere Vorgehen fest
-und vereinbart mit der besonderen Volksschule die notwendigen Massnahmen
-für den nächsten Controllingzyklus.
-2
+# 3 Berichterstattung und Controlling
 
-Es führt jährlich mit dem strategischen Organ und der Schulleitung ein
-Standortgespräch insbesondere zur Umsetzung der Massnahmen durch.
-3
+###### Art. 4 Berichterstattung
 
-Im dritten Jahr des Controllingzyklus wird das Standortgespräch durch das
-Controllinggespräch ersetzt.
+<sup>1</sup> Die besondere Volksschule
 
-4 Gebühr für die Mahlzeiten
-Art. 6
-1
-Die von den besonderen Volksschulen zu erhebende Gebühr für das Mittagessen in der Tagesschule und während des Mittagstischs beträgt 9.50 Franken.
+- a erstattet dem zuständigen Schulinspektorat alle drei Jahre Bericht über die Erkenntnisse aus Ergebnisprüfungen sowie über hierzu getroffene Massnahmen,
+- b beurteilt im Bericht die Umsetzung kantonaler Schwerpunkte und Vorgaben.
 
-3
+<sup>2</sup> Das zuständige Schulinspektorat überprüft den Bericht, besucht den Unterricht der besonderen Volksschule und gibt zu Bericht und Besuch eine schriftliche Rückmeldung.
 
-432.282.1
+###### Art. 5 Controlling
 
-2
+<sup>1</sup> Das zuständige Schulinspektorat legt bei Bedarf das weitere Vorgehen fest und vereinbart mit der besonderen Volksschule die notwendigen Massnahmen für den nächsten Controllingzyklus.
 
-Für weitere Mahlzeiten in der Tagesschule können die besonderen Volksschulen Gebühren höchstens im Rahmen der effektiven Kosten erheben.
+<sup>2</sup> Es führt jährlich mit dem strategischen Organ und der Schulleitung ein Standortgespräch insbesondere zur Umsetzung der Massnahmen durch.
 
-5 Abgeltung der Kosten der besonderen Volksschulen
-5.1 Zuschlag für Psychomotorik, Logopädie und abteilungsweisen
-Unterricht
-Art. 7
-1
-Der Zuschlag gemäss Artikel 49 BVSV beträgt
-a
-b
-c
+<sup>3</sup> Im dritten Jahr des Controllingzyklus wird das Standortgespräch durch das Controllinggespräch ersetzt.
 
-12,5 Lektionen für den Zyklus 1,
-7,75 Lektionen für den Zyklus 2,
-3,5 Lektionen für den Zyklus 3.
+# 4 Gebühr für die Mahlzeiten
 
-5.2 Klassengrösse
-Art. 8
-1
-Die Klassengrösse wird durch die Ausrichtung der Angebote bestimmt.
-2
+###### Art. 6
 
-a
-b
-c
+<sup>1</sup> Die von den besonderen Volksschulen zu erhebende Gebühr für das Mittagessen in der Tagesschule und während des Mittagstischs beträgt 9.50 Franken.
 
-Sie beträgt in der Regel
-sieben bis zwölf Kinder bei Kindern mit Lern- oder Entwicklungsbeeinträchtigungen,
-fünf bis acht Kinder bei Kindern mit Körperbehinderungen, Gehör- oder
-Sehschädigungen und bei Kindern mit kognitiven beziehungsweise komplexen Beeinträchtigungen,
-vier bis sieben Kinder bei Kindern mit Mehrfachbehinderungen und speziellen Pflegebedürfnissen und bei Kindern mit Wahrnehmungsstörungen
-oder anderen gemischten Zusammensetzungen der Behinderung.
+<sup>2</sup> Für weitere Mahlzeiten in der Tagesschule können die besonderen Volksschulen Gebühren höchstens im Rahmen der effektiven Kosten erheben.
 
-5.3 Höhe der Pauschalen für Förderlektionen, allgemeine
-Betriebskosten und Infrastrukturkosten
-Art. 9 Förderlektionen
-1
-Die Höhe der Pauschale für Förderlektionen beträgt pro Schulwoche und Förderlektion 2450 Franken pro Kind.
-2
+# 5 Abgeltung der Kosten der besonderen Volksschulen
 
-Die Anzahl Förderlektionen pro Kind wird in der Leistungsvereinbarung festgelegt.
+## 5.1 … \*
 
-432.282.1
+###### Art. 7 \*…
 
-4
+## 5.2 Klassengrösse
 
-Art. 10 Allgemeine Betriebskosten
-1
-Die Höhe der Pauschale für die allgemeinen Betriebskosten beträgt für das
-Kalenderjahr 2022 pro Klasse 85'000 Franken.
-2
+###### Art. 8
 
-Die Anzahl Klassen wird in der Leistungsvereinbarung festgelegt.
+<sup>1</sup> Die Klassengrösse wird durch die Ausrichtung der Angebote bestimmt.
 
-Art. 11 Infrastrukturkosten für Mobilien
-1
-Die Höhe der Pauschale für die Kosten der Mobilien beträgt für das Kalenderjahr 2022 pro Klasse 9080 Franken.
-2
+<sup>2</sup> Sie beträgt in der Regel
 
-Die Anzahl Klassen wird in der Leistungsvereinbarung festgelegt.
+- a sieben bis zwölf Kinder bei Kindern mit Lern- oder Entwicklungsbeeinträchtigungen,
+- b fünf bis acht Kinder bei Kindern mit Körperbehinderungen, Gehör- oder Sehschädigungen und bei Kindern mit kognitiven beziehungsweise komplexen Beeinträchtigungen,
+- c vier bis sieben Kinder bei Kindern mit Mehrfachbehinderungen und speziellen Pflegebedürfnissen und bei Kindern mit Wahrnehmungsstörungen oder anderen gemischten Zusammensetzungen der Behinderung.
 
-Art. 12 Infrastrukturkosten für Immobilien
-1
-Die Höhe der Pauschale für die Kosten der Immobilien beträgt für das Kalenderjahr 2022 pro Klasse 43'875 Franken, vorbehalten bleibt Absatz 2.
-2
+## 5.3 Höhe der Pauschalen für Förderlektionen, allgemeine Betriebskosten und Infrastrukturkosten
 
-Für Angebote mit Unterbringung, die vollzeitlich genutzt werden, beträgt die
-Höhe der Pauschale für das Kalenderjahr 2022 pro Klasse 40'500 Franken.
-3
+###### Art. 9 Förderlektionen
 
-Die Anzahl Klassen wird in der Leistungsvereinbarung festgelegt.
+<sup>1</sup> Die Höhe der Pauschale für Förderlektionen beträgt für das Kalenderjahr 2026 pro Schulwoche und Förderlektion 2607.80 Franken pro Kind. \*
 
-6 Ausgabenbewilligung
-Art. 13
-1
-Das Amt für Kindergarten, Volksschule und Beratung bewilligt die mit der
-Leistungsvereinbarung verbundenen Ausgaben.
+<sup>2</sup> Die Anzahl Förderlektionen pro Kind wird in der Leistungsvereinbarung festgelegt.
 
-7 Inkrafttreten
-Art. 14
-1
-Diese Direktionsverordnung tritt am 1. Januar 2022 in Kraft.
+<sup>3</sup> Die Pauschale wird jährlich an die Lohnerhöhung und den Teuerungsausgleich für das Kantonspersonal angepasst. \*
 
-Bern, 23. November 2021
+###### Art. 10 Allgemeine Betriebskosten
 
-Die Bildungs- und Kulturdirektorin: Häsler
+<sup>1</sup> Die Höhe der Pauschale für die allgemeinen Betriebskosten beträgt für das Kalenderjahr 2026 pro Klasse 92'770.90 Franken. \*
 
-5
+<sup>2</sup> Die Anzahl Klassen wird in der Leistungsvereinbarung festgelegt.
 
-432.282.1
+###### Art. 11 Infrastrukturkosten für Mobilien
+
+<sup>1</sup> Die Höhe der Pauschale für die Kosten der Mobilien beträgt für das Kalenderjahr 2026 pro Klasse 10'308 Franken. \*
+
+<sup>2</sup> Die Anzahl Klassen wird in der Leistungsvereinbarung festgelegt.
+
+###### Art. 12 Infrastrukturkosten für Immobilien
+
+<sup>1</sup> Die Höhe der Pauschale für die Kosten der Immobilien beträgt für das Kalenderjahr 2026 pro Klasse 49'811 Franken, vorbehalten bleibt Absatz 2. \*
+
+<sup>2</sup> Für Angebote mit Unterbringung, die vollzeitlich genutzt werden, beträgt die Höhe der Pauschale für das Kalenderjahr 2026 pro Klasse 45'979 Franken. \*
+
+<sup>3</sup> Die Anzahl Klassen wird in der Leistungsvereinbarung festgelegt.
+
+# 6 Ausgabenbewilligung
+
+###### Art. 13
+
+<sup>1</sup> Das Amt für Kindergarten, Volksschule und Beratung bewilligt die mit der Leistungsvereinbarung verbundenen Ausgaben.
+
+# 7 Inkrafttreten
+
+###### Art. 14
+
+<sup>1</sup> Diese Direktionsverordnung tritt am 1. Januar 2022 in Kraft.
+
+Bern, 23. November 2021 Die Bildungs- und Kulturdirektorin: Häsler
 
 Änderungstabelle - nach Beschluss
-Beschluss
-23.11.2021
 
-Inkrafttreten
-01.01.2022
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-21-118
-
-432.282.1
-
-6
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 23.11.2021 | 01.01.2022 | Erlass | Erstfassung | 21-118 |
+| 26.06.2026 | 01.01.2026 | Art. 1 Abs. 1, d | aufgehoben | 26-044 |
+| 26.06.2026 | 01.01.2026 | Titel 5.1 | aufgehoben | 26-044 |
+| 26.06.2026 | 01.01.2026 | Art. 7 | aufgehoben | 26-044 |
+| 26.06.2026 | 01.01.2026 | Art. 9 Abs. 1 | geändert | 26-044 |
+| 26.06.2026 | 01.01.2026 | Art. 9 Abs. 3 | eingefügt | 26-044 |
+| 26.06.2026 | 01.01.2026 | Art. 10 Abs. 1 | geändert | 26-044 |
+| 26.06.2026 | 01.01.2026 | Art. 11 Abs. 1 | geändert | 26-044 |
+| 26.06.2026 | 01.01.2026 | Art. 12 Abs. 1 | geändert | 26-044 |
+| 26.06.2026 | 01.01.2026 | Art. 12 Abs. 2 | geändert | 26-044 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-23.11.2021
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.11.2021 | 01.01.2022 | Erstfassung | 21-118 |
+| Art. 1 Abs. 1, d | 26.06.2026 | 01.01.2026 | aufgehoben | 26-044 |
+| Titel 5.1 | 26.06.2026 | 01.01.2026 | aufgehoben | 26-044 |
+| Art. 7 | 26.06.2026 | 01.01.2026 | aufgehoben | 26-044 |
+| Art. 9 Abs. 1 | 26.06.2026 | 01.01.2026 | geändert | 26-044 |
+| Art. 9 Abs. 3 | 26.06.2026 | 01.01.2026 | eingefügt | 26-044 |
+| Art. 10 Abs. 1 | 26.06.2026 | 01.01.2026 | geändert | 26-044 |
+| Art. 11 Abs. 1 | 26.06.2026 | 01.01.2026 | geändert | 26-044 |
+| Art. 12 Abs. 1 | 26.06.2026 | 01.01.2026 | geändert | 26-044 |
+| Art. 12 Abs. 2 | 26.06.2026 | 01.01.2026 | geändert | 26-044 |
 
-Inkrafttreten
-01.01.2022
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-21-118
+[^1]: BSG 432.210
+[^2]: BSG 432.282
