@@ -4,8 +4,8 @@ sr: "832.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/841"
 title: "Verordnung des BAG vom 25. November 2015 über Rechnungslegung und Berichterstattung in der sozialen Krankenversicherung"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/841/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2015-841-20240101-de-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/841/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2015-841-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des BAG<br>über Rechnungslegung und Berichterstattung in der sozialen Krankenversicherung
 
-vom 25. November 2015 (Stand am 1. Januar 2024)
+vom 25. November 2015 (Stand am 1. Januar 2026)
 
 Das Bundesamt für Gesundheit (BAG),
 
@@ -57,8 +57,8 @@ Anhang
 [^1]: SR 832.121
 [^2]: Fassung gemäss Ziff. I der V des BAG vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 715).
 [^3]: Fassung gemäss Ziff. I der V des BAG vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 715).
-[^4]: Die Empfehlungen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei: Verlag SKV, Reitergasse 9, Postfach, 8021 Zürich (www.verlagskv.ch).
+[^4]: Die Empfehlungen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei: Verlag SKV, Reitergasse 9, Postfach, 8021 Zürich ( www.verlagskv.ch ).
 [^5]: SR 220
 [^6]: Fassung gemäss Ziff. I der V des BAG vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 715).
-[^7]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Reitergasse 9, Postfach, 8021 Zürich (www.verlagskv.ch).
-[^8]: In der AS nicht veröffentlicht. Das Dokument kann beim Bundesamt für Gesundheit, Abteilung Versicherungsaufsicht, 3003 Bern, bezogen oder unter www.bag.admin.ch > Themen > Versicherungen > Krankenversicherung > Versicherer und Aufsicht > Reporting > Rechnungslegung und Berichterstattung eingesehen werden. Es gilt die Fassung vom 1. Januar 2022.
+[^7]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Reitergasse 9, Postfach, 8021 Zürich ( www.verlagskv.ch ).
+[^8]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/425 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
