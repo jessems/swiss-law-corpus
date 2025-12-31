@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2025-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/5524/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/5525/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gerichtsorganisation
 
 (GO)
 
-Vom 13.03.1977 (Stand 01.08.2025)
+Vom 13.03.1977 (Stand 01.01.2026)
 
 Der Kantonsrat von Solothurn
 
@@ -633,6 +633,16 @@ Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverw
 ###### § 60<sup>octies</sup>\* Grundsatz
 
 <sup>1</sup> Die Spezialgerichte, das Jugendgericht und die Haftrichter führen ihre Verwaltung selber, soweit nicht andere Organe zuständig sind.
+
+## 3<sup>bis</sup>.5. Archivierung der Gerichtsakten\*
+
+###### § 60<sup>novies</sup>\*
+
+<sup>1</sup> Die Gerichte bewahren ihre Akten während 30 Jahren nach Eintritt der Rechtskraft in den Gerichtsarchiven geordnet und sicher auf und bieten sie anschliessend dem Staatsarchiv zur Übernahme an.
+
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung. Er kann insbesondere abweichende Aufbewahrungsfristen für bestimmte Aktenkategorien festlegen sowie regeln, welche Akten die Gerichte vernichten können.
+
+<sup>3</sup> Soweit nichts anderes bestimmt ist, gilt die Archivgesetzgebung. Das übergeordnete Recht, insbesondere zu den Aufbewahrungsfristen, bleibt vorbehalten.
 
 # 4. Gerichtsschreiber, Aktuare und Kanzleipersonal
 
@@ -1440,6 +1450,8 @@ GS 87, 195
 | 27.03.2024 | 01.08.2025 | § 8<sup>bis</sup> | eingefügt | GS 2024, 10 |
 | 27.03.2024 | 01.08.2025 | § 19 Abs. 1 | geändert | GS 2024, 10 |
 | 27.03.2024 | 01.08.2025 | § 19 Abs. 3 | aufgehoben | GS 2024, 10 |
+| 27.03.2024 | 01.01.2026 | Titel 3<sup>bis</sup>.5. | eingefügt | GS 2024, 10 |
+| 27.03.2024 | 01.01.2026 | § 60<sup>novies</sup> | eingefügt | GS 2024, 10 |
 | 27.03.2024 | 01.08.2025 | Titel 6<sup>ter</sup>. | eingefügt | GS 2024, 10 |
 | 27.03.2024 | 01.08.2025 | § 85<sup>quater</sup> | eingefügt | GS 2024, 10 |
 | 27.03.2024 | 01.08.2025 | § 91 Abs. 1 | geändert | GS 2024, 10 |
@@ -1632,6 +1644,8 @@ GS 87, 195
 | § 60<sup>septies</sup> | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | Titel 3<sup>bis</sup>.4. | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | § 60<sup>octies</sup> | 23.06.2004 | 01.08.2005 | eingefügt | - |
+| Titel 3<sup>bis</sup>.5. | 27.03.2024 | 01.01.2026 | eingefügt | GS 2024, 10 |
+| § 60<sup>novies</sup> | 27.03.2024 | 01.01.2026 | eingefügt | GS 2024, 10 |
 | Titel 4.1. | 23.06.2004 | 01.08.2005 | geändert | - |
 | § 61 | 23.06.2004 | 01.08.2005 | totalrevidiert | - |
 | § 62 | 05.11.2003 | 01.08.2005 | totalrevidiert | - |
