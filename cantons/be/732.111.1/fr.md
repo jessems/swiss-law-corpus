@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "732.111.1"
 title: "Strassenverordnung"
 lang: "fr"
-version: "2024-02-01"
-source: "https://www.lexfind.ch/tolv/253558/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257030/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23517"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les routes (OR)
-du 29.10.2008 (état au 01.02.2024)
+du 29.10.2008 (état au 01.01.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 30, alinéa 4, et l’article 86 de la loi du 4 juin 2008 sur les routes
@@ -1963,6 +1963,8 @@ Décision
 20.12.2023
 20.12.2023
 20.12.2023
+17.09.2025
+17.09.2025
 
 32
 Entrée en vigueur
@@ -1982,6 +1984,8 @@ Entrée en vigueur
 01.02.2024
 01.02.2024
 01.02.2024
+01.01.2026
+01.01.2026
 
 Elément
 
@@ -2005,6 +2009,8 @@ Art. 60 al. 2
 Art. 60a
 Art. 60b
 Annexe 2
+Annexe 1
+Annexe 2
 
 introduit
 modifié
@@ -2022,6 +2028,8 @@ introduit
 introduit
 introduit
 introduit
+Contenu modifié
+Contenu modifié
 
 24-002
 24-002
@@ -2039,6 +2047,8 @@ introduit
 24-002
 24-002
 24-002
+25-077
+25-077
 
 33
 
@@ -2570,6 +2580,8 @@ Art. 60a
 Art. 60b
 Annexe 1
 Annexe 1
+Annexe 1
+Annexe 2
 Annexe 2
 
 20.12.2023
@@ -2585,7 +2597,9 @@ Annexe 2
 20.12.2023
 27.10.2010
 13.11.2019
+17.09.2025
 20.12.2023
+17.09.2025
 
 Entrée en vigueur
 01.02.2024
@@ -2601,7 +2615,9 @@ Entrée en vigueur
 01.02.2024
 01.01.2011
 01.01.2020
+01.01.2026
 01.02.2024
+01.01.2026
 
 Modification
 
@@ -2620,7 +2636,9 @@ introduit
 introduit
 Contenu modifié
 Contenu modifié
+Contenu modifié
 introduit
+Contenu modifié
 
 24-002
 24-002
@@ -2635,14 +2653,16 @@ introduit
 24-002
 10-95
 19-070
+25-077
 24-002
+25-077
 
 1
 
 732.111.1-A1
 
 Annexe 1 à l’article 10
-(état au 01.01.2020)
+(état au 01.01.2026)
 
 Routes d’approvisionnement
 La notion de capacité de charge totale s’entend sans véhicule tracteur (art. 10,
@@ -2653,19 +2673,16 @@ al. 3 OR).
 Itinéraires du type I / type I avec exigences réduites
 
 Les tronçons de routes désignés ci-après doivent avoir, sur toute leur longueur,
-au moins une largeur de passage (L) de 6,50 m, une hauteur libre (H) de 5,20
-m et une capacité de charge (P) de 480 t de poids total ou 320 t pour le type I
-avec exigences réduites:
+au moins une largeur de passage (L) de 6,50 m, une hauteur libre (H) de 5,20 m
+et une capacité de charge (P) de 480 t de poids total ou 320 t pour le type I avec
+exigences réduites:
 1.1
-
 1.2
 
 1.3
-
 1.4
 1.5
 1.6
-
 1.7
 1.8
 
@@ -2676,11 +2693,9 @@ Tiefenaustrasse – Henkerbrünnliplatz (manœuvrer) – Neubrückstrasse – Bi
 électrique ou Mühleberg – Gümmenen – Kriechenwil – (Gurmels FR).
 Berne, gare de marchandises de Weyermannshaus – Bahnstrasse – Murtenstrasse – neue Murtenstrasse – Gäbelbach – Frauenkappelen – Mühleberg, usine électrique.
 Wimmis, gare – sous-station de Wimmis.
-Burgistein/Wattenwil, gare – sous-station de Wattenwil (type I avec exigences
-réduites).
+Burgistein/Wattenwil, gare – sous-station de Wattenwil (type I avec exigences réduites).
 Sous-station de Deisswil – route de contournement d’Ostermundigen – intersection de Rothus – Bolligenstrasse – Wegmühle – Bolligen, gare – Worblentalstrasse.
-Krauchthal – Hub – Lutzere – Bolligen, Bolligenstrasse – Worblentalstrasse –
-Ittigen, Worblentalstrasse – Worblaufenstrasse – Worblaufen.
+Krauchthal – Hub – Lutzere – Bolligen, Bolligenstrasse – Worblentalstrasse – Ittigen, Worblentalstrasse – Worblaufenstrasse – Worblaufen.
 Schönbrunnen – Schüpfen – Lyss, Bernstrasse – intersection à hauteur du restaurant Bären – Kirchenfeldstrasse – Aarberg – Kallnach – (Fräschels FR).
 
 2
@@ -2713,16 +2728,13 @@ Bleienbachstrasse – Thörigen – Wynigen – sous-station de Bickigen – Ber
 Wynigenstrasse – Sägegasse – Emmentalstrasse – Oberburgstrasse – Oberburg
 – Krauchthalstrasse – Krauchthal – Lindental – Boll – Stettlen – sous-station de
 Deisswil.
-Kaltenherberg – Langenthal, Bern-Zürich-Strasse (route de contournement) –
-giratoire Zürichstrasse/Industriestrasse (commune de Thunstetten).
+Kaltenherberg – Langenthal, Bern-Zürich-Strasse (route de contournement) – giratoire Zürichstrasse/Industriestrasse (commune de Thunstetten).
 (Soleure – Biberist SO) – Bätterkinden – Schönbühl – Schönbrunnen, raccordement à l’itinéraire du type I.
-Herzogenbuchsee, voie ferrée Biblis – Byfangweg – Wangenstrasse – usine
-électrique de Graben.
+Herzogenbuchsee, voie ferrée Biblis – Byfangweg – Wangenstrasse – usine électrique de Graben.
 (Gunzgen – Wolfwil SO) – Schwarzhäusern – usine électrique de Bannwil.
 Niederbipp – Holzhäusern – usine électrique de Bannwil – usine électrique de
 Graben.
-Langenthal (gare de marchandises, voie ferrée L5) – Dammstrasse – Bützbergstrasse – Bern-Zürich-Strasse, raccordement à l’itinéraire 1.12 – via
-l’itinéraire 1.11 – sous-station de Bickigen.
+Langenthal (gare de marchandises, voie ferrée L5) – Dammstrasse – Bützbergstrasse – Bern-Zürich-Strasse, raccordement à l’itinéraire 1.12 – via l’itinéraire 1.11 – sous-station de Bickigen.
 
 Itinéraires du type II / type II avec exigences accrues
 
@@ -2746,17 +2758,14 @@ Innertkirchen, gare MIB – route du col du Susten – Hopflauenen – usine él
 2.8
 2.9
 2.10
-
 2.11
 2.12
-
 2.13
 2.14
 2.15
 2.16
 2.17
 2.18
-
 2.19
 2.20
 2.21
@@ -2772,13 +2781,12 @@ III (H = 4,35 m).
 Innertkirchen, gare MIB – route du Grimsel – usine électrique du Grimsel I et II (H
 = 4,35 m).
 Interlaken Ouest, gare de marchandises – Waldeggstrasse – Matten, Wychelstrasse – Hauptstrasse – Rugenstrasse – sous-station de Wilderswil.
-Steffisburg, voie ferrée industrielle de Schweizer SA (Schwäbis) – rampe de
-chargement AMP d’EBT – Mittelstrasse – sous-station de Steffisburg (P = 160 t).
+Steffisburg, voie ferrée industrielle de Schweizer SA (Schwäbis) – rampe de chargement AMP d’EBT – Mittelstrasse – sous-station de Steffisburg (P = 160 t).
 Wichtrach, gare – Oberwichtrach – Niederwichtrach – sous-station de Wichtrach.
 Berne, gare de marchandises – Bahnstrasse – Weyermannstrasse – Friedbühlstrasse – Schlossstrasse – Freiburgstrasse – Turnierstrasse – Weissensteinstrasse – Turnierstrasse – Köniz, Könizstrasse – sous-station de Gasel.
 Berne, gare de marchandises – Bahnstrasse – Warmbächliweg – Huberstrasse –
 Schlossstrasse.
-Berne, gare de marchandises – Bahnstrasse – Murtenstrasse – neue Murtenstrasse – Murtenstrasse – Niederbottigenstrasse – Riedbachstrasse – sousstation d’Oberbottigen.
+Berne, gare de marchandises – Bahnstrasse – Murtenstrasse – neue Murtenstrasse – Murtenstrasse – Niederbottigenstrasse – Riedbachstrasse – sous-station d’Oberbottigen.
 Grosshöchstetten, gare – sous-station de Grosshöchstetten.
 Grosshöchstetten, gare – Zäziwil – Signau – sous-station d’Emmenmatt (P =
 160 t).
@@ -2811,7 +2819,6 @@ Châtillon – sous-station de Reuchenette (P = 160 t).
 2.27
 2.28
 2.29
-
 2.30
 2.31
 2.32
@@ -2843,12 +2850,10 @@ capacité de charge (P) de 90 t de poids total:
 3.3
 3.4
 3.5
-
 3.6
 
 3.7
 3.8
-
 3.9
 
 Zweisimmen, gare de marchandises – sous-station de Zweisimmen.
@@ -2870,14 +2875,11 @@ rampe en direction de Köniz dans les deux directions (en sens interdit en direc
 3.10
 
 3.11
-
 3.12
 3.13
 
 3.14
-
 3.15
-
 3.16
 
 3.17
@@ -2890,7 +2892,6 @@ rampe en direction de Köniz dans les deux directions (en sens interdit en direc
 3.24
 3.25
 3.26
-
 3.27
 
 732.111.1-A1
@@ -2920,11 +2921,9 @@ Usine électrique de Kallnach – Bargen – usine électrique d’Aarberg.
 Bätterkinden, gare – sous-station de Bätterkinden.
 Arch, raccordement à l’itinéraire du type I – sous-station de Leuzigen.
 Sumiswald Grünen, gare – sous-station de Sumiswald.
-Langenthal, gare de marchandises – Bützbergstrasse – Hasenmattstrasse –
-Aarwangenstrasse – Aarwangen – usine électrique de Wynau.
-Langenthal, gare de marchandises – Bützbergstrasse – Hasenmattstrasse –
-Aarwangenstrasse – giratoire de la Murgenthalstrasse – raccordement à
-l’itinéraire du type I.
+Langenthal, gare de marchandises – Bützbergstrasse – Hasenmattstrasse – Aarwangenstrasse – Aarwangen – usine électrique de Wynau.
+Langenthal, gare de marchandises – Bützbergstrasse – Hasenmattstrasse – Aarwangenstrasse – giratoire de la Murgenthalstrasse – raccordement à l’itinéraire
+du type I.
 (abrogé, nouvel itinéraire 4.48)
 
 6
@@ -2953,22 +2952,18 @@ une largeur de passage (L) de 4,50 m, une hauteur libre (H) de 4,50 m et une
 capacité de charge (P) de 90 t de poids total ou de 50 t de poids total pour le
 type IV avec exigences réduites:
 4.1
-
 4.2
 4.3
 4.4
-
 4.5
 4.6
 4.7
-
 4.8
 4.9
 
 4.10
 4.11
 4.12
-
 4.13
 4.14
 
@@ -2980,8 +2975,8 @@ Route nationale A8, Spiez – Krattigen (P = 90 t) / Krattigen – jonction d’
 Ouest (P = 50 t) / jonction d’Interlaken Ouest – jonction de Brienz – Brienzwiler –
 Brünig – (Lungern OW).
 Route nationale A12, intersection A1/A12 – (Flamatt FR).
-Route nationale A16, Bienne, intersection A5/A16 – Tavannes – Moutier –
-(Choindez JU).
+Route nationale A16, Bienne, intersection A5/A16 – Tavannes – Court – (Moutier
+JU) – Route nationale A16, Eschert – (Choindez JU).
 A8, jonction de Brienz – route cantonale no 11 longeant l’Aar – Meiringen, route
 de contournement – Kirchet – Innertkirchen, raccordement aux routes des cols du
 Susten ou du Grimsel en direction des installations de KWO.
@@ -3007,7 +3002,6 @@ Spiez, gare – sous-station de Wimmis (P = 50 t).
 4.19
 4.20
 4.21
-
 4.22
 4.23
 4.24
@@ -3022,7 +3016,6 @@ Spiez, gare – sous-station de Wimmis (P = 50 t).
 4.33
 
 4.34
-
 4.35
 
 4.36
@@ -3039,8 +3032,7 @@ Schönried – Schiltmoos – Egg – sous-station de Saanen (P = 50 t).
 Saanen, depuis l’itinéraire du type IV avec exigences réduites – sous-station de
 Saanen.
 Thoune Sud, sous-station de Buchholz – Weststrasse – jonction autoroutière de
-Thoune-Sud – Allmendingen, Kreuzstrasse – Stäghalten – sous-station
-d’Amsoldingen (P = 50 t).
+Thoune-Sud – Allmendingen, Kreuzstrasse – Stäghalten – sous-station d’Amsoldingen (P = 50 t).
 Thoune, Gwatt, depuis le raccordement à l’itinéraire du type III – usine électrique
 de Spiez (P = 50 t).
 Steffisburg, gare – Bernstrasse – giratoire de la Stuckiplatz – Stockhornstrasse –
@@ -3066,7 +3058,7 @@ Raccordement de l’A5, Bienne Sud – route de Port – rue d’Aegerten – Bi
 – rue du Gurnigel – place Guido-Müller – route d’Aarberg – rue du Débarcadère –
 sous-station Débarcadère.
 Bienne, gare de marchandises – rue du Jura – rue Dufour – rue Paul-EmileBrandt – rue J.-Stämpfli – rue du Moulin – rue de Gottstatt – sous-station de
-Brüel – rue du Moulin – route de la Poste – chemin du Long-Champ – sousstation de Mâche (P = 50 t).
+Brüel – rue du Moulin – route de la Poste – chemin du Long-Champ – sous-station de Mâche (P = 50 t).
 Gampelen, gare – Gals – sous-station d’Erlach (P = 50 t).
 
 8
@@ -3077,7 +3069,6 @@ Gampelen, gare – Gals – sous-station d’Erlach (P = 50 t).
 4.41
 
 4.42
-
 4.43
 4.44
 4.45
@@ -3091,7 +3082,7 @@ Tavannes, gare – Tramelan – Les Reussilles – sous-station de Tramelan (P =
 50 t).
 (La Chaux-de-Fonds NE) – La Ferrière – (Les Bois JU – Le Noirmont – usine
 électrique de la Goule) (P = 50 t).
-(Gänsbrunnen SO) – Grandval – A16, jonction de Moutier Nord – Moutier –
+(Gänsbrunnen SO) – Grandval – A16, jonction de Moutier Nord – (Moutier JU) –
 Roches – (Choindez JU) (P = 50 t).
 Langenthal, Bützbergstrasse – giratoire Drei Linden – Bützberg – Herzogenbuchsee, giratoire Bernstrasse/Maria Waserstrasse – Seeberg – St. Niklaus – route de
 contournement de Kirchberg – carrefour du motel (giratoire) – Hindelbank –
@@ -3114,7 +3105,7 @@ Herzogenbuchsee, voie ferrée Biblis – Wangenstrasse – Unterstrasse – Ober
 732.111.1-A2
 
 Annexe 2 à l’article 21
-(état au 01.02.2024)
+(état au 01.01.2026)
 
 Déneigement intégral
 Liste des routes et pistes cyclables cantonales devant si possible être déneigées
@@ -3130,13 +3121,12 @@ cantonale n°
 6
 6
 6
+6
 
 6
 6
 6
 10
-
-11
 
 Tronçon
 Frontière cantonale FR, Biberen – Rizenbach – Gümmenen
@@ -3148,8 +3138,10 @@ giratoire de Soleure (contournement de Kirchberg)
 Frontière cantonale SO – Attiswil – Wiedlisbach – Oberbipp
 – Niederbipp – Frontière cantonale SO
 Bienne – Pieterlen – Lengnau – Frontière cantonale SO
-Frontière cantonale JU – Roches – Moutier – Court –
-Sonceboz – Péry, raccordement à la route nationale A16
+Frontière cantonale JU (Choindez) – Roches – Frontière
+cantonale JU (Moutier)
+Frontière cantonale JU (Moutier) – Court – Sonceboz –
+Péry, raccordement à la route nationale A16
 Bienne (Bellevue) – raccordement à la route nationale A16
 (Taubenloch)
 Bienne – Brügg – Aegerten – Studen – Worben – Lyss –
@@ -3162,8 +3154,6 @@ Heimberg, giratoire « Ganderkreisel » – Thoune, Berntor
 Giratoire de Scheyenholz – Worb – Richigen –
 Grosshöchstetten – Zäziwil – Signau – Langnau – Frontière
 cantonale LU
-Wimmis, raccordement à la route nationale A6 –
-Zweisimmen
 
 2
 
@@ -3171,6 +3161,7 @@ Zweisimmen
 Route / piste
 cyclable
 cantonale n°
+11
 11
 12
 
@@ -3190,9 +3181,9 @@ J30
 221.2
 229
 
-229.4
-
 Tronçon
+Wimmis, raccordement à la route nationale A6 –
+Zweisimmen
 Spiez, raccordement à la route nationale A6 – giratoire de
 Spiezmoos
 Schönbühl, raccordement à la route cantonale n° 1 –
@@ -3208,8 +3199,7 @@ Frontière cantonale SO
 Kirchberg, raccordement A1 – Berthoud – Hasle b. B. –
 Ramsei – Sumiswald – Häusernmoos – Huttwil – Frontière
 cantonale LU
-Moutier, raccordement à la route cantonale n° 6 –
-Grandval–Frontière cantonale SO
+Frontière cantonale JU – Grandval – Frontière cantonale SO
 Sonceboz, raccordement à la route cantonale n° 6 – St-lmier
 – La Cibourg, raccordement à la route cantonale n° J18
 Frontière cantonale FR, Sodbach (gorges de la Singine) –
@@ -3226,8 +3216,6 @@ Berne, raccordement à la route cantonale n° A 12 – Wabern
 Raccordement à la bretelle autoroutière A6 – Kiesen –
 Oberdiessbach – Konolfingen – Grosshöchstetten – Biglen –
 Hasle b. B., raccordement à la route cantonale n° 23
-Thoune, Berntor – Steffisburg, raccordement à la route
-cantonale n° 1141
 
 3
 
@@ -3235,6 +3223,7 @@ cantonale n° 1141
 Route / piste
 cyclable
 cantonale n°
+229.4
 232
 235.2
 237.1
@@ -3254,9 +3243,10 @@ cantonale n°
 2201
 2203
 2204
-2403
 
 Tronçon
+Thoune, Berntor – Steffisburg, raccordement à la route
+cantonale n° 1141
 Berne, raccordement à la route nationale A12 – Köniz –
 Schwarzenburg
 Frinvillier, liaison entre les raccordements à la route
@@ -3290,7 +3280,6 @@ Piste cyclable Wankdorf – Ittigen – Zollikofen
 Piste cyclable contournement d’Ostermundigen
 Piste cyclable le long de la Tiefenaustrasse Worblaufen –
 Berne
-Piste cyclable Bäriswil – Hindelbank
 
 4
 
@@ -3298,6 +3287,7 @@ Piste cyclable Bäriswil – Hindelbank
 Route / piste
 cyclable
 cantonale n°
+2403
 2404
 2402
 2301
@@ -3305,6 +3295,7 @@ cantonale n°
 2303
 
 Tronçon
+Piste cyclable Bäriswil – Hindelbank
 Piste cyclable Bützberg – Langenthal et Langenthal giratoire
 de Hard – giratoire de Dreilinden
 Piste cyclable Lützelflüh – Hasle-Rüegsau
