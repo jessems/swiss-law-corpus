@@ -4,8 +4,8 @@ sr: "412.101.220.95"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/823"
 title: "Ordinanza della SEFRI del 14 novembre 2008 sulla formazione professionale di base Addetta alle attività agricole/Addetto alle attività agricole con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/823/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2008-823-20190101-it-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/823/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2008-823-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI[^1] <br>sulla formazione professionale di base <br>Addetta alle attività agricole/Addetto alle attività agricole <br>con certificato federale di formazione pratica (CFP)
 
-del 14 novembre 2008 (Stato 1° gennaio 2019)
+del 14 novembre 2008 (Stato 1° gennaio 2026)
 
 | 15008 | Addetta alle attività agricole CFP/ Addetto alle attività agricole CFP Agrarpraktikerin EBA/Agrarpraktiker EBA Agropraticienne AFP/Agropraticien AFP |
 |---|---|
@@ -179,7 +179,7 @@ Al piano di formazione sono allegati:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -199,7 +199,7 @@ In un’azienda può svolgere il tirocinio una persona in formazione se:
 - a. è occupato al 100 per cento un formatore qualificato; oppure
 - b. sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
 
-<sup>2</sup> Nelle aziende che possono impiegare solo una persona in formazione una seconda persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.[^9]
+<sup>2</sup> Nelle aziende che possono impiegare solo una persona in formazione una seconda persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.[^10]
 
 <sup>3</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
 
@@ -207,15 +207,15 @@ In un’azienda può svolgere il tirocinio una persona in formazione se:
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione per le aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
 
-# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^10]
+# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^11]
 
-###### Art. 14[^11] Documentazione dell’apprendimento
+###### Art. 14[^12] Documentazione dell’apprendimento
 
 <sup>1</sup> Nel corso della formazione professionale pratica la persona in formazione tiene una documentazione dell’apprendimento in cui annota regolarmente i principali lavori eseguiti in relazione alle competenze operative da acquisire.
 
 <sup>2</sup> Il formatore controlla e firma la documentazione dell’apprendimento almeno una volta al semestre. La discute con la persona in formazione almeno una volta al semestre.
 
-###### Art. 14a[^12] Rapporto di formazione
+###### Art. 14a[^13] Rapporto di formazione
 
 <sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. Per farlo si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
@@ -241,7 +241,7 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 - b. in un istituto di formazione autorizzato dal Cantone; o
 - c. al di fuori di un ciclo di formazione regolare e dimostra di soddisfare i requisiti per l’esame finale.
 
-<sup>2</sup> Dell’esperienza professionale richiesta secondo l’articolo 32 OFPr per l’ammissione a una procedura di qualificazione devono essere stati svolti almeno tre anni nel campo dell’addetto alle attività agricole CFP.[^13]
+<sup>2</sup> Dell’esperienza professionale richiesta secondo l’articolo 32 OFPr per l’ammissione a una procedura di qualificazione devono essere stati svolti almeno tre anni nel campo dell’addetto alle attività agricole CFP.[^14]
 
 ###### Art. 17 Oggetto, durata e svolgimento
 
@@ -251,9 +251,9 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 
 Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
 
-- a.[^14] «lavoro pratico» della durata di 3,5 ore. La persona in formazione deve dimostrare di saper eseguire in modo professionalmente corretto e adeguato alle necessità e alla situazione le attività richieste nell’ambito di un lavoro prestabilito o in situazioni date. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e del materiale relativo ai corsi interaziendali;
+- a.[^15] «lavoro pratico» della durata di 3,5 ore. La persona in formazione deve dimostrare di saper eseguire in modo professionalmente corretto e adeguato alle necessità e alla situazione le attività richieste nell’ambito di un lavoro prestabilito o in situazioni date. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e del materiale relativo ai corsi interaziendali;
 - b. «conoscenze professionali», della durata di due ore. L’esame è orale e scritto. La durata massima dell’esame orale è di un’ora;
-- c. «cultura generale». Per l’esame finale nel campo di qualificazione «cultura generale» fa stato l’ordinanza della SEFRI del 27 aprile 2006[^15] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per l’esame finale nel campo di qualificazione «cultura generale» fa stato l’ordinanza della SEFRI del 9 aprile 2025[^16] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^17].
 
 ###### Art. 18 Superamento, calcolo e ponderazione delle note
 
@@ -266,7 +266,7 @@ L’esame finale è superato se:
 
 <sup>2</sup> La nota complessiva è data dalla media, arrotondata a un decimale, delle note ponderate dei singoli campi di qualificazione dell’esame finale nonché della nota ponderata relativa all’insegnamento professionale.
 
-<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle quattro note delle pagelle semestrali relative all’insegnamento professionale.[^16]
+<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle quattro note delle pagelle semestrali relative all’insegnamento professionale.[^18]
 
 <sup>4</sup>
 
@@ -311,7 +311,7 @@ Nel certificato delle note figurano:
 - b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 21 capoverso 1, la nota relativa all’insegnamento professionale;
 - c. l’indirizzo professionale.
 
-# Sezione 10: Sviluppo della qualità e organizzazione[^17]
+# Sezione 10: Sviluppo della qualità e organizzazione[^19]
 
 ###### Art. 22
 
@@ -325,7 +325,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità per il campo
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^18] sulle commissioni. Essa si autocostituisce.
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^20] sulle commissioni. Essa si autocostituisce.
 
 <sup>4</sup>
 
@@ -335,7 +335,7 @@ La Commissione ha i seguenti compiti:
 - b. chiede alla competente organizzazione del mondo del lavoro di presentare alla SEFRI una domanda di modifica dell’ordinanza sulla formazione professionale di base, qualora gli sviluppi osservati lo rendano necessario;
 - c. chiede all’organizzazione del mondo del lavoro l’adeguamento del piano di formazione, qualora gli sviluppi osservati lo rendano necessario;
 - d. esprime un parere riguardo agli strumenti per la validazione degli apprendimenti acquisiti;
-- e. esprime un parere riguardo agli strumenti per la promozione della qualità della formazione professionale di base, in particolare sulle disposizioni esecutive concernenti le procedure di qualificazione.[^19]
+- e. esprime un parere riguardo agli strumenti per la promozione della qualità della formazione professionale di base, in particolare sulle disposizioni esecutive concernenti le procedure di qualificazione.[^21]
 
 # Sezione 11: Disposizioni finali
 
@@ -349,30 +349,32 @@ L’autorità cantonale competente decide in merito all’equipollenza di formaz
 
 <sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (art. 16-21) entrano in vigore il 1° gennaio 2011.
 
-###### Art. 24a[^20] Disposizione transitoria della modifica del 6 dicembre 2016
+###### Art. 24a[^22] Disposizione transitoria della modifica del 6 dicembre 2016
 
-<sup>1</sup> Le persone che hanno iniziato la formazione prima del 1° marzo 2017 e che ripetono l’esame finale di tirocinio entro il 31 dicembre 2020 vengono valutate, su richiesta, in base al diritto anteriore[^21].
+<sup>1</sup> Le persone che hanno iniziato la formazione prima del 1° marzo 2017 e che ripetono l’esame finale di tirocinio entro il 31 dicembre 2020 vengono valutate, su richiesta, in base al diritto anteriore[^23].
 
 <sup>2</sup> L’articolo 17 capoverso 2 lettera a si applica per la prima volta a partire dal 1° gennaio 2019.
 
 [^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), in vigore dal 1° gen. 2013.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: Nuova denominazione giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
-[^5]: Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
-[^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
-[^7]: Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
+[^4]: Nuova denominazione giusta la cifra I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
+[^5]: Nuovo testo giusta la cifra I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
+[^6]: Nuovo testo giusta la cifra I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
+[^7]: Nuovo testo giusta la cifra I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
 [^8]: RS 412.101.241
-[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
-[^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
-[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
-[^12]: Introdotto dal n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
-[^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
-[^14]: Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9 649).
-[^15]: RS 412.101.241
-[^16]: Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
-[^17]: Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
-[^18]: RS 172.31
-[^19]: Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
-[^20]: Introdotto dal n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9 649).
-[^21]: RU 2008 5961
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: Nuovo testo giusta la cifra I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
+[^11]: Nuovo testo giusta la cifra I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
+[^12]: Nuovo testo giusta la cifra I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
+[^13]: Introdotto dalla cifra I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
+[^14]: Nuovo testo giusta la cifra I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
+[^15]: Nuovo testo giusta la cifra I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9 649). Vedi anche l’art. 24a cpv. 2 qui avanti.
+[^16]: RS 412.101.241
+[^17]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^18]: Nuovo testo giusta la cifra I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
+[^19]: Nuovo testo giusta la cifra I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
+[^20]: RS 172.31
+[^21]: Nuovo testo giusta la cifra I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9).
+[^22]: Introdotto dalla cifra I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 9 649).
+[^23]: RU 2008 5961

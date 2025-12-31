@@ -4,8 +4,8 @@ sr: "412.101.220.95"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/823"
 title: "Ordonnance du SEFRI du 14 novembre 2008 sur la formation professionnelle initiale d'agropraticienne/agropraticien avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/823/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-823-20190101-fr-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/823/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-823-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<sup>[^1]</sup> <br>sur la formation professionnelle initiale Agropraticienne/Agropraticien avec attestation fédérale de formation professionnelle (AFP)[^2]*
 
-du 14 novembre 2008 (État le 1<sup>er</sup> janvier 2019)
+du 14 novembre 2008 (État le 1<sup>er</sup> janvier 2026)
 
 | 15008 | Agropraticienne AFP/Agropraticien AFP Agrarpraktikerin EBA/Agrarpraktiker EBA Addetta alle attività agricole CFP/ Addetto alle attività agricole CFP |
 |---|---|
@@ -21,7 +21,7 @@ du 14 novembre 2008 (État le 1<sup>er</sup> janvier 2019)
 | 15010 | cultures spéciales |
 | 15011 | vinification |
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
 vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^3], <br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^4],
 
@@ -179,7 +179,7 @@ Sont annexées au plan de formation:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^8] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -199,7 +199,7 @@ Une personne peut être formée dans une entreprise si:
 - a. un formateur qualifié à cette fin est occupé à 100 %, ou
 - b. deux formateurs qualifiés à cette fin sont occupés chacun au moins à 60 %.
 
-<sup>2</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.[^9]
+<sup>2</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.[^10]
 
 <sup>3</sup> Une autre personne peut être formée pour chaque professionnel occupé à 100 % ou pour chaque groupe de deux professionnels occupés chacun au moins à 60 % dans l’entreprise.
 
@@ -207,21 +207,21 @@ Une personne peut être formée dans une entreprise si:
 
 <sup>5</sup> Dans des cas particuliers, les autorités cantonales peuvent autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation, rapport de formation et dossiers des prestations[^10]
+# Section 7 Dossier de formation, rapport de formation et dossiers des prestations[^11]
 
-###### Art. 14[^11] Dossier de formation
+###### Art. 14[^12] Dossier de formation
 
 <sup>1</sup> Pendant la formation à la pratique professionnelle, la personne en formation tient un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants concernant les compétences opérationnelles à acquérir.
 
 <sup>2</sup> Au moins une fois par semestre, le formateur contrôle et signe le dossier de formation. Il en discute avec la personne en formation au moins une fois par semestre.
 
-###### Art. 14a[^12] Rapport de formation
+###### Art. 14a[^13] Rapport de formation
 
-<sup>1</sup> A la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
+<sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
 <sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent les décisions et les mesures prises par écrit.
 
-<sup>3</sup> A l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le prochain rapport de formation.
+<sup>3</sup> À l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le prochain rapport de formation.
 
 <sup>4</sup> Si les objectifs liés aux mesures fixées ne sont pas atteints ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
@@ -251,9 +251,9 @@ Est admise à la procédure de qualification la personne qui a suivi la formatio
 
 L’examen final porte sur les domaines de qualification ci-après selon les modalités suivantes:
 
-- a.[^13] travail pratique d’une durée de 3,5 heures ; la personne en formation doit montrer, dans le cadre d’un travail pratique prescrit ou effectué dans un contexte donné, qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation ; le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
+- a.[^14] travail pratique d’une durée de 3,5 heures; la personne en formation doit montrer, dans le cadre d’un travail pratique prescrit ou effectué dans un contexte donné, qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation; le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 2 heures. La personne en formation subit un examen écrit et un examen oral. L’examen oral dure 1 heure au maximum;
-- c. culture générale. L’examen final est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^14].
+- c. culture générale. L’examen final est régi par l’ordonnance du SEFRI du 9 avril 2025[^15] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^16].
 
 ###### Art. 18 Conditions de réussite, calcul et pondération des notes
 
@@ -266,7 +266,7 @@ L’examen final est réussi si:
 
 <sup>2</sup> La note globale correspond à la moyenne, arrondie à la première décimale, des notes pondérées des domaines de qualification de l’examen final ainsi que de la note d’expérience pondérée.
 
-<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des quatre notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels.[^15]
+<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des quatre notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels.[^17]
 
 <sup>4</sup>
 
@@ -311,7 +311,7 @@ Le bulletin de notes mentionne:
 - b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 21, al. 1, la note d’expérience;
 - c. l’orientation.
 
-# Section 10 Développement de la qualité et organisation[^16]
+# Section 10 Développement de la qualité et organisation[^18]
 
 ###### Art. 22
 
@@ -320,12 +320,12 @@ Le bulletin de notes mentionne:
 La Commission suisse pour le développement professionnel et la qualité de la formation dans le champ professionnel de l’agriculture et de ses professions (CFC et AFP) comprend:
 
 - a. neuf représentants de l’organisation du monde du travail AgriAliForm;
-- b.[^17] deux représentants du corps des enseignants des connaissances professionnelles;
+- b.[^19] deux représentants du corps des enseignants des connaissances professionnelles;
 - c. au moins un représentant de la Confédération et au moins un représentant des cantons.
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^18]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^20]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -335,7 +335,7 @@ La commission est chargée des tâches suivantes:
 - b. demander à l’organisation du monde du travail compétente de proposer au SEFRI des modifications de l’ordonnance, pour autant que les développements constatés requièrent une adaptation de cette dernière;
 - c. proposer à l’organisation du monde du travail compétente de modifier le plan de formation, pour autant que les développements constatés requièrent une adaptation de ce dernier;
 - d. prendre position sur les instruments de validation des acquis de l’expérience;
-- e. prendre position sur les instruments servant à promouvoir la qualité de la formation professionnelle initiale, en particulier sur les dispositions d’exécution relatives aux procédures de qualification.[^19]
+- e. prendre position sur les instruments servant à promouvoir la qualité de la formation professionnelle initiale, en particulier sur les dispositions d’exécution relatives aux procédures de qualification.[^21]
 
 # Section 11 Dispositions finales
 
@@ -349,7 +349,7 @@ Les autorités cantonales compétentes décident de l’équivalence des formati
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 16 à 21) entrent en vigueur le 1<sup>er</sup> janvier 2011.
 
-###### Art. 24a[^20] Dispositions transitoires concernant la modification du 6 décembre 2016
+###### Art. 24a[^22] Dispositions transitoires concernant la modification du 6 décembre 2016
 
 <sup>1</sup> Les personnes qui ont commencé leur formation avant le 1<sup>er</sup> mars 2017 et qui répètent l’examen de fin d’apprentissage jusqu’au 31 décembre 2020 peuvent, si elles en font la demande, voir leurs prestations appréciées selon l’ancien droit.
 
@@ -362,16 +362,18 @@ Les autorités cantonales compétentes décident de l’équivalence des formati
 [^5]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9).
 [^6]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9).
 [^7]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9).
-[^8]: RS 412.101.241
-[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9).
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^9]: RS 412.101.241
 [^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9).
 [^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9).
-[^12]: Introduit par le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9).
-[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9 649).
-[^14]: RS 412.101.241
-[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9).
-[^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9).
+[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9).
+[^13]: Introduit par le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9).
+[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9 649).
+[^15]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^16]: RS 412.101.241
 [^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9).
-[^18]: RS 172.31
+[^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9).
 [^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9).
-[^20]: Introduit par le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9 649).
+[^20]: RS 172.31
+[^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9).
+[^22]: Introduit par le ch. I de l’O du SEFRI du 6 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 9 649).
