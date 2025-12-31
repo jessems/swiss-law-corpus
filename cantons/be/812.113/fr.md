@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.113"
 title: "Direktionsverordnung über die Spitalversorgung"
 lang: "fr"
-version: "2025-03-01"
-source: "https://www.lexfind.ch/tolv/253889/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257035/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33706"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Ordonnance de Direction
 sur les soins hospitaliers (ODSH)
-du 23.11.2021 (état au 01.03.2025)
+du 23.11.2021 (état au 01.01.2026)
 
 Le directeur de la santé, des affaires sociales et de l’intégration du canton de
-Berne,
+Berne
 vu l’article 27b, alinéa 1, l’article 31c, alinéa 3, l’article 31e, alinéa 2, l’article 32,
 alinéa 1, l’article 33, alinéa 3, l’article 34, alinéa 2, l’article 35, alinéa 3 et l’article 48, alinéa 1 de l’ordonnance du 23 octobre 2013 sur les soins hospitaliers
 (OSH)1), *
@@ -35,7 +35,7 @@ c * la nature et le volume des données à livrer par les fournisseurs de presta
 d * les disciplines médicales dans lesquelles l’offre est considérée comme insuffisante dans le cadre de la formation postgrade en médecine.
 Art. 2 Coûts d’exploitation normatifs dans le domaine du sauvetage
 1
-Les coûts d’exploitation normatifs s’élèvent à 1'714'969 francs par an et par
+Les coûts d’exploitation normatifs s’élèvent à 1'759'301 francs par an et par
 équipe de sauvetage. *
 2
 
@@ -130,6 +130,7 @@ Décision
 06.12.2022
 06.12.2022
 09.12.2024
+03.12.2025
 
 Entrée en vigueur
 01.01.2022
@@ -140,6 +141,7 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.03.2025
+01.01.2026
 
 Elément
 
@@ -155,6 +157,7 @@ Art. 2 al. 1
 Art. 4a
 Annexe 5
 Annexe 5
+Art. 2 al. 1
 
 première version
 modifié
@@ -164,6 +167,7 @@ modifié
 introduit
 Contenu modifié
 Contenu modifié
+modifié
 
 21-126
 22-116
@@ -173,6 +177,7 @@ Contenu modifié
 22-116
 22-116
 25-007
+25-117
 
 5
 
@@ -188,6 +193,7 @@ Préambule
 Art. 1 al. 1, c
 Art. 1 al. 1, d
 Art. 2 al. 1
+Art. 2 al. 1
 Art. 4a
 Annexe 5
 Annexe 5
@@ -197,6 +203,7 @@ Annexe 5
 06.12.2022
 06.12.2022
 06.12.2022
+03.12.2025
 06.12.2022
 06.12.2022
 09.12.2024
@@ -207,6 +214,7 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2026
 01.01.2023
 01.01.2023
 01.03.2025
@@ -220,6 +228,7 @@ modifié
 modifié
 introduit
 modifié
+modifié
 introduit
 Contenu modifié
 Contenu modifié
@@ -229,6 +238,7 @@ Contenu modifié
 22-116
 22-116
 22-116
+25-117
 22-116
 22-116
 25-007
