@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/792"
 title: "Ordonnance du 7 novembre 2007 sur la péréquation financière et la compensation des charges (OPFCC)"
 short: "OPFCC"
 lang: "fr"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2007-792-20250601-fr-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-792-20260101-fr-xml-14.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la péréquation financière et la compensation des charges
 
 (OPFCC)
 
-du 7 novembre 2007 (État le 1<sup>er</sup> juin 2025)
+du 7 novembre 2007 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral,
 
@@ -150,62 +150,15 @@ Le calcul comprend:
 
 Les montants, par canton, des fortunes déterminantes des personnes physiques figurent à l’annexe 4. Ils résultent de l’addition de la fortune déterminante des personnes physiques assujetties de façon limitée ou illimitée dans les cantons.
 
-### Section 5 Bénéfices déterminants des personnes morales sans statut fiscal spécial
+### Sections 5 et 6…
 
-###### Art. 15 Base de calcul applicable aux personnes morales
+###### Art. 15 à 20[^21]
 
-<sup>1</sup> Le bénéfice déterminant des personnes morales sans statut fiscal spécial est égal au bénéfice net imposable au sens de l’art. 58 LIFD[^21], déduction faite du rendement net des participations au sens de la LIFD.
-
-<sup>2</sup> Lorsque le rendement net des participations est supérieur au bénéfice net imposable, le bénéfice déterminant est nul.
-
-###### Art. 16 Base de calcul applicable aux cantons
-
-Les montants, par canton, des bénéfices déterminants des personnes morales sans statut fiscal spécial figurent à l’annexe 5. Ils résultent de l’addition des bénéfices déterminants des personnes morales sans statut fiscal spécial assujetties dans les cantons.
-
-### Section 6 Bénéfices déterminants des personnes morales jouissant d’un statut fiscal spécial
-
-###### Art. 17 Base de calcul applicable aux personnes morales
-
-Les bénéfices déterminants des personnes morales jouissant d’un statut fiscal spécial résultent de l’addition:
-
-- a. du bénéfice imposable provenant des recettes de source suisse au sens de l’art. 28, al. 2 à 4, de la loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes (LHID)[^22];
-- b. du bénéfice net imposable au sens de l’art. 58 LIFD[^23], pondéré par le facteur bêta, déduction faite du rendement net des participations au sens de la LIFD et du bénéfice imposable de source suisse au sens de la let. a.
-
-###### Art. 18 Base de calcul applicable aux cantons
-
-Les montants, par canton, des bénéfices déterminants des personnes morales jouissant d’un statut fiscal spécial figurent à l’annexe 6. Ils résultent de l’addition des bénéfices déterminants des personnes morales jouissant d’un statut fiscal spécial assujetties dans les cantons.
-
-###### Art. 19 Calcul des facteurs bêta
-
-<sup>1</sup> Un facteur bêta est calculé pour chaque catégorie de personnes morales selon l’art. 28, al. 2 à 4, LHID[^24]. Les facteurs bêta figurent à l’annexe 6.
-
-<sup>2</sup> Les facteurs bêta sont identiques pour tous les cantons.
-
-<sup>3</sup> Les facteurs bêta sont fixés pour une période péréquative de quatre ans. Ils sont établis sur la base des chiffres des années de calcul de la période péréquative antérieure.
-
-<sup>4</sup> Les facteurs bêta sont la somme d’un facteur de base et d’un facteur de majoration.
-
-<sup>5</sup> Dans le cas des personnes morales jouissant d’un statut fiscal spécial et faisant l’objet d’une taxation non définitive, le facteur bêta est égal à 1, sauf si la qualité des données provisoires fournies est équivalente à celle des données définitives après taxation.[^25]
-
-<sup>6</sup> La qualité des données provisoires est équivalente à celle des données définitives si, au moment de la collecte des données d’une année de calcul, les revenus imposables selon l’art. 17 sont connus sur la base de la déclaration d’impôt.[^26]
-
-###### Art. 20 Facteur de base et facteur de majoration
-
-<sup>1</sup>
-
-Le facteur de base est égal:
-
-- a. dans le cas des personnes morales jouissant d’un statut fiscal spécial selon l’art. 28, al. 2, LHID[^27]: à 0;
-- b. dans le cas des personnes morales jouissant d’un statut fiscal spécial selon l’art. 28, al. 3: LHID, au premier quartile des parts imposables des autres recettes de source étrangère des personnes morales de toute la Suisse qui sont assujetties en vertu de l’art. 28, al. 3, LHID;
-- c. dans le cas des personnes morales jouissant d’un statut fiscal spécial selon l’art. 28, al. 4, LHID: au premier quartile des parts imposables des autres recettes de source étrangère des personnes morales de toute la Suisse qui sont assujetties en vertu de l’art. 28, al. 4, LHID.
-
-<sup>2</sup> Les facteurs de majoration sont calculés sur la base de l’annexe 6.
-
-### Section 6a[^28] Bénéfices déterminants des personnes morales tenant compte <br>des bénéfices provenant de brevets
+### Section 6a[^22] Bénéfices déterminants des personnes morales tenant compte <br>des bénéfices provenant de brevets
 
 ###### Art. 20a Base de calcul applicable aux personnes morales
 
-<sup>1</sup> Le calcul du bénéfice déterminant des personnes morales se fonde sur le bénéfice net imposable au sens de l’art. 58 LIFD[^29], déduction faite du rendement net des participations au sens de la LIFD. Les bénéfices sont répartis entre les bénéfices soumis à l’imposition ordinaire et les bénéfices provenant de brevets et de droits analogues au sens de l’art. 24*b* de la loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes (LHID)[^30].
+<sup>1</sup> Le calcul du bénéfice déterminant des personnes morales se fonde sur le bénéfice net imposable au sens de l’art. 58 LIFD[^23], déduction faite du rendement net des participations au sens de la LIFD. Les bénéfices sont répartis entre les bénéfices soumis à l’imposition ordinaire et les bénéfices provenant de brevets et de droits analogues au sens de l’art. 24*b* de la loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes (LHID)[^24].
 
 <sup>2</sup> L’année de la première imposition réduite des bénéfices provenant de brevets et de droits analogues, les dépenses de recherche et de développement au sens de l’art. 24*b*, al. 3, LHID sont prises en compte, toutefois sans les éventuelles déductions supplémentaires au sens de l’art. 25*a* LHID. Ces dépenses sont pondérées de façon réduite; l’annexe 6*a* définit la méthode de pondération. Le calcul s’effectue la première année, même si le canton garantit cette imposition d’une autre manière dans un délai de cinq ans.
 
@@ -219,7 +172,7 @@ Le facteur de base est égal:
 
 <sup>1</sup> Le facteur zêta-1 correspond au rapport entre l’exploitation fiscale du bénéfice des personnes morales et l’exploitation fiscale des revenus et de la fortune des personnes physiques. Le calcul se fonde sur la moyenne des rapports des six dernières années de calcul disponibles. Le facteur zêta-1 est arrondi à trois décimales. Le calcul est réglé à l’annexe 6*a*.
 
-<sup>2</sup> Le facteur zêta-2 correspond à l’exploitation moyenne des bénéfices provenant de brevets et de droits analogues au sens de l’art. 24*b* LHID[^31]. Le calcul se fonde sur les réductions appliquées par les cantons lors de la dernière année de calcul disponible. Le facteur zêta-2 est arrondi à trois décimales. Le calcul est réglé à l’annexe 6*a*.
+<sup>2</sup> Le facteur zêta-2 correspond à l’exploitation moyenne des bénéfices provenant de brevets et de droits analogues au sens de l’art. 24*b* LHID[^25]. Le calcul se fonde sur les réductions appliquées par les cantons lors de la dernière année de calcul disponible. Le facteur zêta-2 est arrondi à trois décimales. Le calcul est réglé à l’annexe 6*a*.
 
 <sup>3</sup> Les facteurs zêta-1 et zêta-2 sont chaque fois recalculés pour la dernière année de calcul au sens de l’art. 2, al. 3. Pour les autres années de calcul, les facteurs zêta des années précédentes concernées sont repris.
 
@@ -229,26 +182,25 @@ Les bénéfices déterminants des personnes morales d’un canton figurent à l�
 
 ### Section 7 Répartitions fiscales déterminantes
 
-###### Art. 21
+###### Art. 21[^26]
 
-<sup>1</sup>
+<sup>1</sup> Le montant de la répartition fiscale déterminante attribué à chaque canton (annexe 7) est équivalent au solde pondéré des bonifications de l’impôt fédéral direct qui, durant les années de calcul, ont été comptabilisées en sa faveur dans d’autres cantons et de celles qu’il a comptabilisées en faveur d’autres cantons, extrapolées au niveau des recettes fiscales totales.
 
-Le montant de la répartition fiscale déterminante attribué à chaque canton figure à l’annexe 7. Il est équivalent au solde pondéré:
+<sup>2</sup> Le montant de la répartition fiscale déterminante est calculé séparément pour les personnes physiques et les personnes morales.
 
-- a. de la somme des bonifications de l’impôt fédéral direct qui ont été comptabilisées en sa faveur dans d’autres cantons durant les années de calcul, et
-- b. de la somme des bonifications de l’impôt fédéral direct qu’il a comptabilisées en faveur d’autres cantons durant les années de calcul.
+<sup>3</sup> Le facteur de pondération pour les personnes physiques résulte de la division de la somme des revenus déterminants de tous les cantons au sens des sections 2 et 3 par les recettes de l’impôt fédéral direct correspondantes durant les années de calcul.
 
-<sup>2</sup> Le facteur de pondération d’un canton résulte de la division de la somme de ses revenus et de ses bénéfices déterminants au sens des sections 2, 3 et 6*a* par le rendement de l’impôt fédéral direct qu’il perçoit durant les années de calcul.[^32]
+<sup>4</sup> Le facteur de pondération pour les personnes morales résulte de la division de la somme des bénéfices de tous les cantons au sens de la section 6*a* par les recettes de l’impôt fédéral direct correspondantes durant les années de calcul.
 
 ### Section 8 Collecte des données
 
-###### Art. 22
+###### Art. 22[^27]
 
-Le DFF édicte des instructions concernant la collecte et la remise par les cantons des données requises et leur traitement par les offices fédéraux. Il demande à cet effet l’avis des cantons et du Contrôle fédéral des finances.
+Le Département fédéral des finances (DFF) édicte des instructions concernant la collecte et la remise par les cantons des données requises et leur traitement par les offices fédéraux. Il demande à cet effet l’avis des cantons et du Contrôle fédéral des finances.
 
 ## Chapitre 2 Contributions péréquatives
 
-###### Art. 22a[^33] Contributions reçues par les cantons à faible potentiel de ressources
+###### Art. 22a[^28] Contributions reçues par les cantons à faible potentiel de ressources
 
 <sup>1</sup>
 
@@ -259,11 +211,11 @@ La réduction progressive au sens de l’art. 3*a*, al. 2, let. b, PFCC est fix�
 
 <sup>2</sup> Les montants des contributions versés aux cantons à faible potentiel de ressources sont calculés conformément à l’annexe 7*a*.
 
-###### Art. 23[^34] Contribution de la Confédération
+###### Art. 23[^29] Contribution de la Confédération
 
 La Confédération verse 60 % des ressources nécessaires en vertu de l’art. 22*a*.
 
-###### Art. 24[^35] Contributions des cantons à fort potentiel de ressources
+###### Art. 24[^30] Contributions des cantons à fort potentiel de ressources
 
 <sup>1</sup> La contribution totale des cantons à fort potentiel de ressources correspond à 40 % des ressources nécessaires en vertu de l’art. 22*a*.
 
@@ -271,7 +223,7 @@ La Confédération verse 60 % des ressources nécessaires en vertu de l’art. 2
 
 <sup>3</sup> Les contributions des cantons à fort potentiel de ressources sont calculées conformément à l’annexe 8.
 
-###### Art. 25 et 26[^36]
+###### Art. 25 et 26[^31]
 
 # Titre 2 Compensation des charges excessives par la Confédération
 
@@ -279,7 +231,7 @@ La Confédération verse 60 % des ressources nécessaires en vertu de l’art. 2
 
 ###### Art. 27 Bases
 
-Tiennent lieu de bases de données les statistiques annuelles de la Confédération les plus récentes, selon la loi fédérale du 9 octobre 1992 sur la statistique fédérale[^37], la loi fédérale du 26 juin 1998 sur le recensement fédéral de la population[^38] et leurs ordonnances.
+Tiennent lieu de bases de données les statistiques annuelles de la Confédération les plus récentes, selon la loi fédérale du 9 octobre 1992 sur la statistique fédérale[^32], la loi fédérale du 26 juin 1998 sur le recensement fédéral de la population[^33] et leurs ordonnances.
 
 ###### Art. 28 Obligation de fournir les données
 
@@ -297,18 +249,18 @@ Tiennent lieu de bases de données les statistiques annuelles de la Confédérat
 
 La compensation des charges dues à des facteurs géo-topographiques est opérée sur la base des quatre indicateurs suivants:
 
-- a.[^39] *altitude:*la part de la population résidante permanente habitant à plus de 800 mètres d’altitude;
+- a.[^34] *altitude:*la part de la population résidante permanente habitant à plus de 800 mètres d’altitude;
 - b. *déclivité du terrain:*l’altitude médiane des surfaces productives selon la statistique de la superficie;
-- c.[^40] *structure de l’habitat:*la part de la population résidante permanente domiciliée en dehors du territoire des agglomérations principales (annexe 10);
-- d.[^41] *faible densité démographique*: surface totale en hectare par habitant permanent selon la statistique de la superficie.
+- c.[^35] *structure de l’habitat:*la part de la population résidante permanente domiciliée en dehors du territoire des agglomérations principales (annexe 10);
+- d.[^36] *faible densité démographique*: surface totale en hectare par habitant permanent selon la statistique de la superficie.
 
-<sup>2</sup> …[^42]
+<sup>2</sup> …[^37]
 
 ###### Art. 30 Indice des charges et charges excessives déterminantes
 
 <sup>1</sup> Un indice des charges ainsi que les charges excessives déterminantes de chaque canton sont calculés pour chaque indicateur.
 
-<sup>2</sup> L’indice des charges d’un canton est égal au résultat, multiplié par le facteur 100, de la division de la valeur de l’indicateur du canton par la valeur de l’indicateur de l’ensemble de la Suisse. Il est arrondi au premier chiffre après la virgule.
+<sup>2</sup> L’indice des charges d’un canton est égal au résultat, multiplié par le facteur 100, de la division de la valeur de l’indicateur du canton par la valeur de l’indicateur de l’ensemble de la Suisse.[^38]
 
 <sup>3</sup> L’indice des charges de l’ensemble de la Suisse équivaut à 100 points.
 
@@ -316,18 +268,18 @@ La compensation des charges dues à des facteurs géo-topographiques est opéré
 
 Les charges excessives déterminantes d’un canton sont égales à la différence pondérée entre son indice des charges et celui de l’ensemble de la Suisse. Les pondérations diffèrent selon l’indicateur utilisé et sont les suivantes:
 
-- a.[^43] *pour l’altitude:*la population résidante permanente du canton vivant à plus de 800 mètres d’altitude;
+- a.[^39] *pour l’altitude:*la population résidante permanente du canton vivant à plus de 800 mètres d’altitude;
 - b. *pour la* *déclivité du terrain:*la surface productive du canton selon la statistique de la superficie;
-- c.[^44] *pour la structure de l’habitat:*la population résidante permanente domiciliée en dehors du territoire des agglomérations principales du canton;
-- d.[^45] *pour la faible densité démographique*: la population résidante permanente du canton.
+- c.[^40] *pour la structure de l’habitat:*la population résidante permanente domiciliée en dehors du territoire des agglomérations principales du canton;
+- d.[^41] *pour la faible densité démographique*: la population résidante permanente du canton.
 
 <sup>5</sup> Lorsque l’indice des charges d’un canton est inférieur à l’indice des charges de l’ensemble de la Suisse, ses charges excessives déterminantes sont nulles.
 
-<sup>6</sup> …[^46]
+<sup>6</sup> …[^42]
 
 ### Section 2 Montants compensatoires
 
-###### Art. 31[^47] Détermination
+###### Art. 31[^43] Détermination
 
 La contribution destinée à la compensation des charges dues à des facteurs géo-topographiques correspond au montant de la contribution de l’année précédente adaptée en fonction de l’évolution du taux de variation de l’indice national des prix à la consommation par rapport au mois de l’année précédente correspondant au moment du calcul.
 
@@ -338,7 +290,7 @@ Le montant de la compensation est utilisé comme suit:
 - a. un tiers pour l’indemnisation des charges excessives déterminantes liées à l’altitude;
 - b. un tiers pour l’indemnisation des charges excessives déterminantes liées à la déclivité du terrain;
 - c. un sixième pour l’indemnisation des charges excessives déterminantes liées à la structure de l’habitat;
-- d.[^48] un sixième pour l’indemnisation des charges excessives déterminantes liées à la faible densité démographique.
+- d.[^44] un sixième pour l’indemnisation des charges excessives déterminantes liées à la faible densité démographique.
 
 ###### Art. 33 Contributions allouées aux cantons
 
@@ -362,31 +314,35 @@ La compensation des charges socio-démographiques liées à la structure de la p
 
 <sup>2</sup>
 
-Sont réputées prestations d’aide sociale au sens large les prestations en espèces qui sont liées aux besoins et versées aux personnes ou aux ménages et qui sont mentionnées dans la statistique des bénéficiaires de l’aide sociale conformément à l’ordonnance du 30 avril 2025 sur la statistique fédérale[^49]. Elles comprennent notamment:[^50]
+Sont réputées prestations d’aide sociale au sens large les prestations en espèces qui sont liées aux besoins et versées aux personnes ou aux ménages et qui sont mentionnées dans la statistique des bénéficiaires de l’aide sociale conformément à l’ordonnance du 30 avril 2025 sur la statistique fédérale[^45]. Elles comprennent notamment:[^46]
 
 - a. l’aide sociale liée à la situation économique selon les lois cantonales sur l’aide sociale;
 - b. les avances sur pensions alimentaires réglementées sur le plan cantonal;
-- c. les prestations complémentaires de la Confédération, pondérées en fonction de la participation cantonale au financement au sens de l’art. 13, al. 1 de la loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l’AVS et à l’AI[^51];
+- c. les prestations complémentaires de la Confédération, pondérées en fonction de la participation cantonale au financement au sens de l’art. 13, al. 1 de la loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l’AVS et à l’AI[^47];
 - d. les aides cantonales aux personnes âgées ou invalides;
 - e. les aides cantonales liées aux besoins en cas de chômage;
 - f. les allocations cantonales de maternité et les allocations d’entretien pour familles avec enfants;
-- g. les indemnités et allocations cantonales de logement.[^52]
+- g. les indemnités et allocations cantonales de logement.[^48]
 
-<sup>3</sup> Lorsqu’une prestation de l’aide sociale au sens large correspond à un montant annuel par bénéficiaire qui, en comparaison suisse, est bas, le nombre de ses bénéficiaires est pondéré. La statistique financière de l’aide sociale au sens large selon l’ordonnance sur les relevés statistiques constitue la base pour la pondération.[^53]
+<sup>3</sup> Lorsqu’une prestation de l’aide sociale au sens large correspond à un montant annuel par bénéficiaire qui, en comparaison suisse, est bas, le nombre de ses bénéficiaires est pondéré. La statistique financière de l’aide sociale au sens large selon l’ordonnance sur les relevés statistiques constitue la base pour la pondération.[^49]
 
-<sup>4</sup> Les personnes qui perçoivent plusieurs prestations sont comptées une fois.[^54]
+<sup>4</sup> Les personnes qui perçoivent plusieurs prestations sont comptées une fois.[^50]
 
-###### Art. 35 Indice des charges et charges excessives déterminantes
+###### Art. 35[^51] Indice des charges et charges excessives déterminantes
 
-<sup>1</sup> Les indicateurs des cantons sont standardisés et regroupés à l’aide de facteurs de pondération pour former un seul indice des charges. Les pondérations sont fixées à l’aide d’une analyse en composantes principales et réexaminées chaque année. Le calcul est réglé à l’annexe 13.
+<sup>1</sup>
 
-<sup>2</sup> L’indice des charges d’un canton est arrondi au troisième chiffre après la virgule.
+Les indicateurs des cantons sont standardisés et regroupés à l’aide de facteurs de pondération pour former un seul indice des charges. Les facteurs de pondération sont fixés comme suit:
 
-<sup>3</sup> L’indice des charges d’un canton sert au calcul d’un coefficient de charges par habitant. Ce coefficient est égal à la différence entre l’indice des charges du canton et celui du canton présentant l’indice le plus faible.
+- a. 47 % pour l’indicateur «*pauvreté*»;
+- b. 10 % pour l’indicateur «*structure d’âge*»;
+- c. 43 % pour l’indicateur «*intégration des étrangers*».
 
-<sup>4</sup> Les charges excessives déterminantes d’un canton sont égales à la différence, pondérée par la population résidante permanente, entre les charges par habitant de ce canton et la moyenne correspondante des charges par habitant de l’ensemble des cantons. Lorsqu’un canton présente des charges par habitant inférieures à la moyenne, ses charges excessives déterminantes sont nulles.
+<sup>2</sup> Les facteurs de pondération sont réexaminés dans le cadre de l’élaboration du rapport sur l’évaluation de l’efficacité.
 
-<sup>5</sup> …[^55]
+<sup>3</sup> Le calcul de l’indice des charges est réglé à l’annexe 13.
+
+<sup>4</sup> Les charges excessives déterminantes liées à la structure de la population qui sont supportées par un canton sont égales à l’indice des charges de ce dernier, pondéré par la population résidante permanente. Lorsqu’un canton présente un indice des charges négatif, ses charges excessives déterminantes sont nulles.
 
 ### Section 2 Charges excessives déterminantes des villes-centres
 
@@ -398,21 +354,27 @@ La compensation des charges des villes-centres est opérée sur la base des troi
 - b. *densité de l’habitat:*la population résidante permanente et nombre d’emplois par rapport à la surface productive de la commune;
 - c. *taux d’emploi:*le nombre d’emplois par rapport à la population résidante permanente de la commune.
 
-###### Art. 37 Indice des charges et charges excessives déterminantes
+###### Art. 37[^52] Indice des charges et charges excessives déterminantes
 
-<sup>1</sup> Les indicateurs sont standardisés et regroupés à l’aide d’une analyse en composantes principales pour former un indice des charges. L’indice des charges d’une commune est égal à la première composante principale standardisée des indicateurs standardisés. Le calcul est réglé à l’annexe 14.
+<sup>1</sup>
 
-<sup>2</sup> L’indice des charges d’un canton correspond à la moyenne pondérée des indices des charges de ses communes. La population résidante permanente des communes sert de facteur de pondération. L’indice des charges du canton est arrondi au troisième chiffre après la virgule.
+Les indicateurs sont standardisés et regroupés à l’aide de facteurs de pondération pour former un seul indice des charges. Les facteurs de pondération sont fixés comme suit:
 
-<sup>3</sup> L’indice des charges d’un canton sert au calcul d’un coefficient de charges par habitant du canton. Ce coefficient est égal à la différence entre l’indice des charges du canton et celui du canton présentant l’indice le plus faible.
+- a. 36 % pour l’indicateur «*taille de la commune*»;
+- b. 38 % pour l’indicateur «*densité de l’habitat*»;
+- c. 26 % pour l’indicateur «*taux d’emploi*».
 
-<sup>4</sup> Les charges excessives déterminantes des villes-centres supportées par un canton sont égales à la différence, pondérée par la population résidante permanente, entre les charges par habitant de ce canton et la moyenne correspondante des charges par habitant de l’ensemble des cantons. Lorsqu’un canton présente des charges par habitant inférieures à la moyenne, ses charges excessives déterminantes sont nulles.
+<sup>2</sup> Les facteurs de pondération sont réexaminés dans le cadre de l’élaboration du rapport sur l’évaluation de l’efficacité.
 
-<sup>5</sup> …[^56]
+<sup>3</sup> Le calcul de l’indice des charges est réglé à l’annexe 14.
+
+<sup>4</sup> L’indice des charges d’un canton correspond à la moyenne pondérée des indices des charges de ses communes. La population résidante permanente des communes sert de facteur de pondération.
+
+<sup>5</sup> Les charges excessives déterminantes des villes-centres supportées par un canton sont égales à la différence, pondérée par la population résidante permanente, entre l’indice des charges de ce canton et la moyenne des indices des charges de l’ensemble des cantons. Lorsque l’indice des charges d’un canton est inférieur à la moyenne des indices des charges des cantons, les charges excessives déterminantes de ce canton sont nulles.
 
 ### Section 3 Montants compensatoires
 
-###### Art. 38[^57] Détermination
+###### Art. 38[^53] Détermination
 
 <sup>1</sup> La contribution destinée à la compensation des charges dues à des facteurs socio-démographiques correspond au montant de la contribution de l’année précédente adaptée en fonction de l’évolution du taux de variation de l’indice national des prix à la consommation par rapport au mois de l’année précédente correspondant au moment du calcul.
 
@@ -454,9 +416,9 @@ Si les données relatives au potentiel de ressources sont erronées, manquantes 
 
 <sup>3</sup> Les constatations relatives à la qualité des données et les mesures prises sont communiquées au canton concerné et à la Conférence des directeurs cantonaux des finances. Le canton concerné dispose d’un bref délai pour se prononcer sur les corrections ou estimations faites.
 
-###### Art. 42a[^58] Correction rétroactive des paiements compensatoires
+###### Art. 42a[^54] Correction rétroactive des paiements compensatoires
 
-<sup>1</sup> Les paiements compensatoires sont corrigés rétroactivement si l’erreur constatée desdits paiements par habitant dans un canton représente au moins 0,17 % du potentiel de ressources moyen par habitant de la Suisse (montant minimal).[^59]
+<sup>1</sup> Les paiements compensatoires sont corrigés rétroactivement si l’erreur constatée desdits paiements par habitant dans un canton représente au moins 0,17 % du potentiel de ressources moyen par habitant de la Suisse (montant minimal).[^55]
 
 <sup>2</sup> Le calcul du montant minimal s’effectue sur la base du potentiel de ressources de l’année de référence concernée par l’erreur.
 
@@ -486,7 +448,7 @@ Le groupe technique est formé:
 
 <sup>6</sup> Le groupe technique est dirigé par un représentant des cantons selon l’al. 2, let. c.
 
-<sup>7</sup> L’AFF assure le secrétariat.
+<sup>7</sup> L’AFF assure le secrétariat du groupe technique.[^56]
 
 ###### Art. 45 Tâches du groupe technique
 
@@ -513,7 +475,7 @@ Le rapport sur l’évaluation contient les informations suivantes:
   - 1. l’exécution de la péréquation financière, notamment sur la collecte des données requises pour la péréquation des ressources et la compensation des charges,
   - 2. la volatilité annuelle des contributions des cantons à fort potentiel de ressources à la péréquation horizontale des ressources ainsi que celle des paiements compensatoires aux cantons à faible potentiel de ressources sur la période quadriennale écoulée;
 - b. il analyse le degré de réalisation des buts de la péréquation financière et de la compensation des charges sur la période quadriennale écoulée;
-- c.[^60]
+- c.[^57]
   il indique d’éventuelles mesures à prendre, notamment:
   - 1. la modification de la dotation minimale garantie de la péréquation des ressources (art. 3*a*, al. 2, let. a, PFCC),
   - 2. la modification de la dotation de la compensation des charges (art. 9 PFCC),
@@ -535,13 +497,23 @@ Le rapport sur l’évaluation contient les informations suivantes:
 
 ###### Art. 48 Groupe technique chargé du rapport d’évaluation
 
-<sup>1</sup> Un groupe technique composé à parts égales de représentants de la Confédération et des cantons accompagne l’élaboration du rapport sur l’évaluation de l’efficacité. Il se prononce notamment sur l’attribution de mandats à des experts externes et sur l’élaboration de recommandations pour la péréquation des ressources, la compensation des charges et la compensation des cas de rigueur.
+<sup>1</sup> Le DFF crée un groupe technique, formé d’un nombre égal de représentants de la Confédération et des cantons, chargé d’accompagner l’élaboration du rapport sur l’évaluation de l’efficacité. Ce groupe se prononce notamment sur l’attribution de mandats à des experts externes et élabore des recommandations pour la péréquation des ressources, la compensation des charges et la compensation des cas de rigueur.[^58]
 
 <sup>2</sup> Les cantons veillent à une composition équilibrée de leur représentation au sein du groupe technique; ils veillent notamment à ce que les diverses communautés linguistiques, les régions urbaines et rurales, ainsi que les cantons à fort potentiel de ressources et les cantons à faible potentiel de ressources soient équitablement représentés.
 
 <sup>3</sup> Le DFF détermine la composition de la délégation de la Confédération, et notamment les représentants de l’AFF. Un représentant de l’AFF dirige le groupe technique.
 
-<sup>4</sup> Le secrétariat du groupe technique est assuré par l’AFF.
+<sup>4</sup> L’AFF assure le secrétariat du groupe technique.[^59]
+
+###### Art. 48a[^60] Organe consultatif paritaire de la péréquation financière Confédération-cantons
+
+<sup>1</sup> Le DFF crée un organe qui a pour tâche d’évaluer l’incidence des recommandations du groupe technique chargé du rapport sur l’évaluation de l’efficacité et leur applicabilité sur le plan politique. L’organe est formé d’un nombre égal de représentants de la Confédération et des cantons.
+
+<sup>2</sup> Les cantons veillent à ce que les communautés linguistiques, les cantons à fort potentiel de ressources et les cantons à faible potentiel de ressources soient équitablement représentés.
+
+<sup>3</sup> Le DFF fixe dans un règlement interne la composition et les modalités de fonctionnement de l’organe consultatif paritaire.
+
+<sup>4</sup> L’AFF assure le secrétariat de l’organe consultatif paritaire.
 
 ###### Art. 49[^61] Consultation
 
@@ -587,37 +559,25 @@ Le bilan global de la RPT est égal à l’estimation de l’augmentation ou à 
 
 <sup>5</sup> Un canton perd son droit à la compensation des cas de rigueur dès l’année de référence où son indice de ressources dépasse 100 points. La somme totale consacrée à la compensation des cas de rigueur diminue en conséquence.
 
-## Section 2a[^66] Mesures d’atténuation temporaires
+## Section 2a …
 
-###### Art. 56a
+###### Art. 56a[^66]
 
-<sup>1</sup> La part d’un canton ayant droits aux fonds définis à l’art. 19*c*, al. 2, PFCC est fonction de son nombre d’habitants divisé par la somme de l’ensemble des habitants de tous les cantons ayant droit à ces fonds.
-
-<sup>2</sup> Les montants versés dans le cadre des mesures d’atténuation temporaires sont fixés à l’annexe 19.
-
-## Section 3 Rapport sur l’évaluation de l’efficacité
+## Section 3 …
 
 ###### Art. 57[^67]
 
-<sup>1</sup> Le rapport sur l’évaluation de l’efficacité concernant la période 2020 à 2025 comprend une représentation de la mise en œuvre de la loi fédérale du 28 septembre 2018 relative à la réforme fiscale et au financement de l’AVS[^68] dans les cantons, notamment en ce qui concerne la déduction des frais de recherche et de développement et la déduction pour autofinancement.
+## Section 3a[^68] Calcul des bénéfices déterminants des personnes morales
 
-<sup>2</sup> Les cantons mettent les informations nécessaires à la disposition de la Confédération.
-
-## Section 3a[^69] Calcul des bénéfices déterminants des personnes morales
-
-###### Art. 57a[^70] Application aux années de calcul
-
-<sup>1</sup> Pour les années de calcul précédant 2020, sont applicables les dispositions du titre 1, chap. 1, sections 5 et 6, et, pour les années de calcul à compter de 2020, les dispositions de la section 6*a*.
-
-<sup>2</sup> Le facteur de pondération utilisé dans le cadre de la répartition fiscale en vertu de l’art. 21, al. 2, se fonde, pour les années de calcul précédant 2020, sur les bénéfices au sens du titre 1, chap. 1, sections 5 et 6 et, pour les années de calcul à partir de 2020, sur les bénéfices au sens de la section 6*a*.
+###### Art. 57a[^69]
 
 ###### Art. 57b Maintien des facteurs bêta
 
-<sup>1</sup> Pour les années de calcul 2020 à 2024, les sociétés ayant perdu leur statut fiscal spécial au sens de l’art. 28, al. 2 à 4, LHID[^71] dans sa version en vigueur jusqu’au 31 décembre 2019 se voient appliquer les facteurs bêta définis à l’art. 23*a*, al. 1, PFCC en ce qui concerne la part des bénéfices au sens de l’art. 17, let. b, de la présente ordonnance dans sa version applicable jusqu’au 31 décembre 2025. Cela vaut également, en ce qui concerne les sociétés qui ont renoncé à leur statut fiscal spécial, pour les années de calcul 2017 à 2024. Les parts de bénéfice provenant des revenus réalisés en Suisse entrent à raison de 100 % dans la base de calcul.
+<sup>1</sup> Pour les années de calcul 2020 à 2024, les sociétés ayant perdu leur statut fiscal spécial au sens de l’art. 28, al. 2 à 4, LHID[^70] dans sa version en vigueur jusqu’au 31 décembre 2019 se voient appliquer les facteurs bêta définis à l’art. 23*a*, al. 1, PFCC en ce qui concerne la part des bénéfices au sens de l’art. 17, let. b, de la présente ordonnance dans sa version applicable jusqu’au 31 décembre 2025. Cela vaut également, en ce qui concerne les sociétés qui ont renoncé à leur statut fiscal spécial, pour les années de calcul 2017 à 2024. Les parts de bénéfice provenant des revenus réalisés en Suisse entrent à raison de 100 % dans la base de calcul.
 
-<sup>2</sup> Les bénéfices qui ne font plus l’objet de la pondération par les facteurs bêta en raison de la réduction du volume en vertu de l’art. 23*a*, al. 1, PFCC sont pondérés conformément aux dispositions de l’art. 20*a* de la présente ordonnance.[^72]
+<sup>2</sup> Les bénéfices qui ne font plus l’objet de la pondération par les facteurs bêta en raison de la réduction du volume en vertu de l’art. 23*a*, al. 1, PFCC sont pondérés conformément aux dispositions de l’art. 20*a* de la présente ordonnance.[^71]
 
-<sup>3</sup> Le calcul et les facteurs bêta pour l’année de référence 2020 figurent à l’annexe 6*a*.[^73]
+<sup>3</sup> Le calcul et les facteurs bêta pour l’année de référence 2020 figurent à l’annexe 6*a*.[^72]
 
 ###### Art. 57c Collecte des données nécessaires au maintien des facteurs bêta
 
@@ -625,11 +585,11 @@ Le bilan global de la RPT est égal à l’estimation de l’augmentation ou à 
 
 <sup>2</sup> En ce qui concerne le bénéfice de ces personnes morales, la part des bénéfices selon l’art. 57*b*, al. 1, qui sera multipliée par le facteur bêta correspondant est calculée sur la base de la moyenne pondérée des parts des bénéfices des trois dernières années en tant que personne morale jouissant d’un statut fiscal spécial.
 
-<sup>2bis</sup> Pour les sociétés qui n’ont pas fait l’objet d’une taxation définitive, la part des bénéfices calculée selon l’al. 2 est réputée, durant les années de calcul 2020 à 2024, de qualité équivalente à celle des données définitives après taxation visées à l’art. 19, al. 5 et 6, dans la version du 1<sup>er</sup> janvier 2016[^74].[^75]
+<sup>2bis</sup> Pour les sociétés qui n’ont pas fait l’objet d’une taxation définitive, la part des bénéfices calculée selon l’al. 2 est réputée, durant les années de calcul 2020 à 2024, de qualité équivalente à celle des données définitives après taxation visées à l’art. 19, al. 5 et 6, dans la version du 1<sup>er</sup> janvier 2016[^73].[^74]
 
 <sup>3</sup> Lorsqu’une personne morale au bénéfice d’un statut fiscal spécial fait l’objet d’une restructuration, la pondération selon l’art. 57*b*est prise en compte proportionnellement.
 
-###### Art. 57d[^76] Détermination des facteurs zêta-1 et zêta-2
+###### Art. 57d[^75] Détermination des facteurs zêta-1 et zêta-2
 
 <sup>1</sup> Si les données de six années de calcul ne sont pas disponibles pour calculer le facteur zêta-1 conformément à l’art. 20*b*, al. 1, le facteur zêta-1 est calculé sur la base des données des années de calcul disponibles.
 
@@ -640,7 +600,7 @@ Si les facteurs zêta-1 et zêta-2 se situent, pour les années de calcul 2020 �
 - a. pour le facteur zêta-1, entre 27,3 et 37,3 %;
 - b. pour le facteur zêta-2, entre 27,5 et 37,5 %.
 
-## Section 3b[^77] Contributions complémentaires
+## Section 3b[^76] Contributions complémentaires
 
 ###### Art. 57e Base de calcul
 
@@ -660,8 +620,8 @@ Si les facteurs zêta-1 et zêta-2 se situent, pour les années de calcul 2020 �
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. ordonnance du 21 décembre 1973 réglant l’échelonnement des subventions fédérales d’après la capacité financière des cantons[^78];
-- 2. ordonnance du 27 novembre 1989 réglant la péréquation financière au moyen de la quote-part cantonale au produit de l’impôt fédéral direct[^79].
+- 1. ordonnance du 21 décembre 1973 réglant l’échelonnement des subventions fédérales d’après la capacité financière des cantons[^77];
+- 2. ordonnance du 27 novembre 1989 réglant la péréquation financière au moyen de la quote-part cantonale au produit de l’impôt fédéral direct[^78].
 
 ###### Art. 59 Entrée en vigueur
 
@@ -675,49 +635,49 @@ Annexe 1
 
 ## 1. Potentiel de ressources
 
-Valeurs cantonales pour l’année de référence 2025
+Valeurs cantonales pour l’année de référence 2026
 
-| Canton | Potentiel <br>de ressources<br><br>(en milliers de francs) | Population résidante<br>permanente et non<br>permanente moyenne<br>(moyenne 2019 à 2021) | Potentiel<br>de ressources<br>par habitant<br>(en francs) | Indice des<br>ressources |
+| Canton | Potentiel de ressources <br>(en milliers de francs) | Population résidante permanente et non permanente moyenne <br>(moyenne 2020 à 2022) | Potentiel de ressources par habitant<br>(en francs) | Indice des ressources |
 |---|---|---|---|---|
-| Zurich | 64 374 049 | 1 554 507 | 41 411 | 119.0 |
-| Berne | 26 826 871 | 1 046 974 | 25 623 | 73.6 |
-| Lucerne | 13 437 575 | 417 392 | 32 194 | 92.5 |
-| Uri | 910 200 | 37 056 | 24 563 | 70.6 |
-| Schwyz | 10 406 533 | 162 029 | 64 226 | 184.5 |
-| Obwald | 1 481 215 | 38 368 | 38 605 | 110.9 |
-| Nidwald | 2 425 216 | 43 584 | 55 645 | 159.8 |
-| Glaris | 1 030 745 | 41 058 | 25 105 | 72.1 |
-| Zoug | 12 682 566 | 129 803 | 97 707 | 280.7 |
-| Fribourg | 8 148 885 | 325 470 | 25 037 | 71.9 |
-| Soleure | 6 956 460 | 278 410 | 24 986 | 71.8 |
-| Bâle-Ville | 11 112 319 | 198 795 | 55 898 | 160.6 |
-| Bâle-Campagne | 10 039 277 | 291 882 | 34 395 | 98.8 |
-| Schaffhouse | 3 005 269 | 83 477 | 36 001 | 103.4 |
-| Appenzell Rh.-Ext. | 1 656 532 | 55 486 | 29 855 | 85.8 |
-| Appenzell Rh.-Int. | 597 491 | 16 284 | 36 693 | 105.4 |
-| Saint-Gall | 14 480 323 | 515 450 | 28 093 | 80.7 |
-| Grisons | 6 439 989 | 206 404 | 31 201 | 89.6 |
-| Argovie | 19 534 676 | 694 710 | 28 119 | 80.8 |
-| Thurgovie | 8 040 343 | 283 003 | 28 411 | 81.6 |
-| Tessin | 11 154 091 | 354 247 | 31 487 | 90.4 |
-| Vaud | 28 511 972 | 818 813 | 34 821 | 100.0 |
-| Valais | 8 212 177 | 355 492 | 23 101 | 66.4 |
-| Neuchâtel | 4 550 918 | 177 572 | 25 629 | 73.6 |
-| Genève | 25 458 118 | 508 151 | 50 099 | 143.9 |
-| Jura | 1 685 788 | 73 840 | 22 830 | 65.6 |
-| Tous les cantons | 303 159 599 | 8 708 254 | 34 813 | 100.0 |
+| Zurich | 62 518 246 | 1 569 618 | 39 830 | 116.7 |
+| Berne | 25 991 395 | 1 052 398 | 24 697 | 72.4 |
+| Lucerne | 13 211 749 | 421 631 | 31 335 | 91.8 |
+| Uri | 890 916 | 37 278 | 23 899 | 70.0 |
+| Schwyz | 10 379 046 | 163 737 | 63 389 | 185.7 |
+| Obwald | 1 418 915 | 38 684 | 36 679 | 107.5 |
+| Nidwald | 2 363 767 | 43 965 | 53 764 | 157.5 |
+| Glaris | 1 005 891 | 41 411 | 24 290 | 71.2 |
+| Zoug | 12 814 922 | 130 851 | 97 935 | 287.0 |
+| Fribourg | 8 093 655 | 329 883 | 24 535 | 71.9 |
+| Soleure | 6 757 722 | 281 098 | 24 040 | 70.4 |
+| Bâle-Ville | 10 603 861 | 199 290 | 53 208 | 155.9 |
+| Bâle-Campagne | 9 807 726 | 294 010 | 33 358 | 97.7 |
+| Schaffhouse | 3 113 418 | 84 387 | 36 895 | 108.1 |
+| Appenzell Rh.‑Ext. | 1 645 872 | 55 693 | 29 553 | 86.6 |
+| Appenzell Rh.‑Int. | 581 191 | 16 378 | 35 486 | 104.0 |
+| Saint-Gall | 13 946 965 | 520 350 | 26 803 | 78.5 |
+| Grisons | 6 628 719 | 207 732 | 31 910 | 93.5 |
+| Argovie | 19 204 317 | 704 060 | 27 277 | 79.9 |
+| Thurgovie | 7 770 378 | 286 644 | 27 108 | 79.4 |
+| Tessin | 11 037 674 | 354 958 | 31 096 | 91.1 |
+| Vaud | 28 171 178 | 828 127 | 34 018 | 99.7 |
+| Valais | 8 419 010 | 359 777 | 23 401 | 68.6 |
+| Neuchâtel | 4 689 660 | 177 792 | 26 377 | 77.3 |
+| Genève | 27 147 275 | 512 108 | 53 011 | 155.3 |
+| Jura | 1 629 013 | 74 055 | 21 997 | 64.5 |
+| Tous les cantons | 299 842 483 | 8 785 914 | 34 128 | 100.0 |
 
 ## 2. Recettes fiscales standardisées
 
 Commentaire sur le calcul
 
-Les recettes fiscales standardisées de la Suisse se rapportent aux recettes fiscales moyennes de l’ensemble des cantons et des communes. Celles-ci correspondent à la somme entre d’une part les recettes fiscales totales des cantons et des communes diminuées des pertes sur débiteurs et d’autre part le produit de l’impôt fédéral direct revenant aux cantons (17 %).
+Les recettes fiscales standardisées de la Suisse se rapportent aux recettes fiscales moyennes de l’ensemble des cantons et des communes. Celles-ci correspondent à la somme entre d’une part les recettes fiscales totales des cantons et des communes diminuées des pertes sur débiteurs et d’autre part le produit de l’impôt fédéral direct revenant aux cantons.
 
 Le taux fiscal standardisé est identique pour tous les cantons et se base sur le potentiel de ressources et les recettes fiscales de l’ensemble des cantons.
 
-Valeur du taux fiscal standardisé pour l’année de référence 2025
+Valeur du taux fiscal standardisé pour l’année de référence 2026
 
-Taux fiscal standardisé pour l’année de référence 2025 = 28,1 %
+Taux fiscal standardisé pour l’année de référence 2026 = 29,3 %
 
 Annexe 2
 
@@ -725,37 +685,37 @@ Annexe 2
 
 # Revenu déterminant des personnes physiques
 
-Valeurs cantonales pour l’année de référence 2025
+Valeurs cantonales pour l’année de référence 2026
 
 | Canton | Revenu déterminant des personnes physiques <br>(en milliers de francs) |
 |---|---|
-| Zurich | 44 197 630 |
-| Berne | 19 222 601 |
-| Lucerne | 8 718 224 |
-| Uri | 631 593 |
-| Schwyz | 6 704 724 |
-| Obwald | 999 743 |
-| Nidwald | 1 431 541 |
-| Glaris | 691 086 |
-| Zoug | 6 502 190 |
-| Fribourg | 5 984 464 |
-| Soleure | 5 428 692 |
-| Bâle-Ville | 5 685 725 |
-| Bâle-Campagne | 7 573 594 |
-| Schaffhouse | 1 594 920 |
-| Appenzell Rh.-Ext. | 1 138 118 |
-| Appenzell Rh.-Int. | 385 318 |
-| Saint-Gall | 9 414 163 |
-| Grisons | 4 038 176 |
-| Argovie | 14 606 068 |
-| Thurgovie | 5 539 957 |
-| Tessin | 7 277 564 |
-| Vaud | 19 351 591 |
-| Valais | 5 950 265 |
-| Neuchâtel | 3 107 995 |
-| Genève | 14 554 249 |
-| Jura | 1 108 520 |
-| Tous les cantons | 201 838 710 |
+| Zurich | 45 898 113 |
+| Berne | 19 563 332 |
+| Lucerne | 8 857 202 |
+| Uri | 642 112 |
+| Schwyz | 6 954 516 |
+| Obwald | 970 748 |
+| Nidwald | 1 449 343 |
+| Glaris | 704 259 |
+| Zoug | 6 922 490 |
+| Fribourg | 6 130 124 |
+| Soleure | 5 543 013 |
+| Bâle-Ville | 5 817 286 |
+| Bâle-Campagne | 7 804 517 |
+| Schaffhouse | 1 656 018 |
+| Appenzell Rh.‑Ext. | 1 153 846 |
+| Appenzell Rh.‑Int. | 393 432 |
+| Saint-Gall | 9 572 691 |
+| Grisons | 4 200 814 |
+| Argovie | 14 903 872 |
+| Thurgovie | 5 555 173 |
+| Tessin | 7 413 773 |
+| Vaud | 19 988 199 |
+| Valais | 6 244 858 |
+| Neuchâtel | 3 128 323 |
+| Genève | 15 249 917 |
+| Jura | 1 127 740 |
+| Tous les cantons | 207 845 712 |
 
 Annexe 3
 
@@ -807,17 +767,17 @@ Annexe 3
 
 [Bild]
 
-## 3. Valeur des paramètres pour l’année de référence 2025
+## 3. Valeur des paramètres pour l’année de référence 2026
 
 | Paramètre | Valeur |
 |---|---|
-| γ<sub>2019</sub> | 0.385 |
 | γ<sub>2020</sub> | 0.392 |
 | γ<sub>2021</sub> | 0.398 |
+| γ<sub>2022</sub> | 0.398 |
 | δ | 0.750 |
-| SST<sub>2022</sub> | 0.258 |
 | SST<sub>2023</sub> | 0.255 |
 | SST<sub>2024</sub> | 0.270 |
+| SST<sub>2025</sub> | 0.281 |
 | TC | 0.125 |
 | TD | 0.045 |
 | TE | 0.035 |
@@ -837,37 +797,37 @@ Annexe 3
 - 4.4.4 *Formule (6), frontaliers français (sans les frontaliers français à Genève):*l’imposition est effectuée par la France, la Suisse recevant au maximum 4,5 % du revenu brut. La part du revenu exploitée fiscalement en Suisse s’obtient en divisant les recettes fiscales, TF ⋅ δ **<sup>.</sup>** BQF, par le taux fiscal standardisé correspondant, *SST*<sub>t+3</sub>.
 - 4.4.5 *Formule (7), frontaliers italiens:*rétrocession de 40 % des recettes fiscales à l’Italie. Le revenu imposable déterminant, γ ⋅ δ **<sup>.</sup>** BQG, est corrigé à hauteur de la part revenant à l’Italie, soit TG.
 
-## 5. Valeurs cantonales pour l’année de référence 2025
+## 5. Valeurs cantonales pour l’année de référence 2026
 
-| Canton | Revenu déterminant pour l’imposition à la source<br>(en milliers de francs) |
+| Canton | Revenu déterminant pour l’imposition à la source <br>(en milliers de francs) |
 |---|---|
-| Zurich | 2 057 665 |
-| Berne | 673 135 |
-| Lucerne | 329 474 |
-| Uri | 33 258 |
-| Schwyz | 168 365 |
-| Obwald | 40 728 |
-| Nidwald | 44 196 |
-| Glaris | 50 221 |
-| Zoug | 267 840 |
-| Fribourg | 264 640 |
-| Soleure | 224 089 |
-| Bâle-Ville | 836 196 |
-| Bâle-Campagne | 430 050 |
-| Schaffhouse | 142 501 |
-| Appenzell Rh.-Ext. | 24 478 |
-| Appenzell Rh.-Int. | 10 011 |
-| St-Gall | 539 569 |
-| Grisons | 451 607 |
-| Argovie | 801 840 |
-| Thurgovie | 360 585 |
-| Tessin | 1 145 590 |
-| Vaud | 1 342 135 |
-| Valais | 431 427 |
-| Neuchâtel | 275 271 |
-| Genève | 2 773 349 |
-| Jura | 109 943 |
-| Tous les cantons | 13 828 163 |
+| Zurich | 2 043 470 |
+| Berne | 712 718 |
+| Lucerne | 336 453 |
+| Uri | 34 642 |
+| Schwyz | 168 629 |
+| Obwald | 40 487 |
+| Nidwald | 44 265 |
+| Glaris | 51 780 |
+| Zoug | 294 175 |
+| Fribourg | 267 042 |
+| Soleure | 224 956 |
+| Bâle-Ville | 837 900 |
+| Bâle-Campagne | 427 731 |
+| Schaffhouse | 134 853 |
+| Appenzell Rh.‑Ext. | 28 740 |
+| Appenzell Rh.‑Int. | 10 253 |
+| Saint-Gall | 563 002 |
+| Grisons | 471 489 |
+| Argovie | 828 837 |
+| Thurgovie | 364 764 |
+| Tessin | 1 177 169 |
+| Vaud | 1 321 419 |
+| Valais | 451 752 |
+| Neuchâtel | 261 443 |
+| Genève | 2 814 128 |
+| Jura | 113 891 |
+| Tous les cantons | 14 025 987 |
 
 Annexe 4
 
@@ -881,7 +841,7 @@ Annexe 4
 - <sub>[Bild]</sub> Fortune nette
 - <sub>[Bild]</sub> Recettes de l’impôt sur le revenu des cantons et des communes
 - <sub>[Bild]</sub> Recettes de l’impôt à la source des cantons et des communes
-- <sub>[Bild]</sub> Part cantonale à l’impôt fédéral direct en vertu de l’art. 196, al. 1, LIFD[^80]
+- <sub>[Bild]</sub> Part cantonale à l’impôt fédéral direct en vertu de l’art. 196, al. 1, LIFD[^79]
 - <sub>[Bild]</sub> Recettes de l’impôt fédéral direct sur le revenu
 - <sub>[Bild]</sub> Revenus déterminants des personnes physiques
 - <sub>[Bild]</sub> Revenus déterminants des personnes physiques imposées à la source
@@ -894,164 +854,49 @@ Annexe 4
 
 - 2.2 Le facteur alpha est calculé annuellement et se fonde sur les six dernières années de calcul disponibles.
 
-## 3. Facteur alpha pour les années de calcul 2019 à 2021
+## 3. Facteur alpha pour les années de calcul 2020 à 2022
 
-|  | 2019 | 2020 | 2021 |
+|  | 2020 | 2021 | 2022 |
 |---|---|---|---|
-| Facteur alpha | 0.015 | 0.015 | 0.015 |
+| Facteur alpha | 1,5 % | 1,5 % | 1,5 % |
 
 ## 4. Commentaire du calcul du facteur alpha
 
 Le facteur alpha se calcule en divisant l’exploitation fiscale de la fortune par l’exploitation fiscale des revenus. L’exploitation fiscale de la fortune correspond aux recettes totales de l’impôt sur la fortune des cantons et des communes divisées par la totalité des fortunes nettes en Suisse. L’exploitation fiscale des revenus se détermine quant à elle en divisant les recettes totales de l’impôt sur le revenu et de l’impôt à la source perçues par les cantons et les communes, y compris la part cantonale à l’impôt fédéral direct sur le revenu, par les revenus déterminants des personnes physiques selon l’annexe 2 et par les revenus déterminants imposés à la source selon l’annexe 3.
 
-## 5. Valeurs cantonales pour l’année de référence 2025
+## 5. Valeurs cantonales pour l’année de référence 2026
 
 | Canton | Fortune déterminante des personnes physiques<br>(en milliers de francs) |
 |---|---|
-| Zurich | 7 253 957 |
-| Berne | 3 246 073 |
-| Lucerne | 1 685 071 |
-| Uri | 125 055 |
-| Schwyz | 2 183 432 |
-| Obwald | 249 781 |
-| Nidwald | 629 752 |
-| Glaris | 130 223 |
-| Zoug | 1 395 041 |
-| Fribourg | 537 084 |
-| Soleure | 485 352 |
-| Bâle-Ville | 1 104 561 |
-| Bâle-Campagne | 761 944 |
-| Schaffhouse | 250 157 |
-| Appenzell Rh.-Ext. | 260 802 |
-| Appenzell Rh.-Int. | 110 107 |
-| St-Gall | 1 964 412 |
-| Grisons | 1 148 803 |
-| Argovie | 2 079 307 |
-| Thurgovie | 1 055 299 |
-| Tessin | 1 259 364 |
-| Vaud | 2 539 864 |
-| Valais | 969 674 |
-| Neuchâtel | 317 267 |
-| Genève | 2 480 629 |
-| Jura | 120 613 |
-| Total des cantons | 34 343 625 |
+| Zurich | 7 481 292 |
+| Berne | 3 461 350 |
+| Lucerne | 1 714 310 |
+| Uri | 128 544 |
+| Schwyz | 2 263 352 |
+| Obwald | 263 319 |
+| Nidwald | 644 674 |
+| Glaris | 133 080 |
+| Zoug | 1 433 461 |
+| Fribourg | 553 965 |
+| Soleure | 499 078 |
+| Bâle-Ville | 1 104 900 |
+| Bâle-Campagne | 764 923 |
+| Schaffhouse | 253 453 |
+| Appenzell Rh.‑Ext. | 277 248 |
+| Appenzell Rh.‑Int. | 114 379 |
+| Saint-Gall | 2 032 371 |
+| Grisons | 1 224 494 |
+| Argovie | 2 125 907 |
+| Thurgovie | 1 077 564 |
+| Tessin | 1 293 887 |
+| Vaud | 2 548 981 |
+| Valais | 1 008 368 |
+| Neuchâtel | 322 362 |
+| Genève | 2 678 999 |
+| Jura | 124 631 |
+| Total des cantons | 35 528 892 |
 
-Annexe 5
-
-(art. 16)
-
-# Bénéfices déterminants des personnes morales sans statut fiscal spécial
-
-Valeurs cantonales pour l’année de calcul 2019
-
-Conformément à l’art. 57*a*, al. 1, les dispositions du titre 1, chap. 1, sections 5 et 6, sont applicables pour les années de calcul précédant 2020 et les dispositions de la section 6*a* sont applicables pour les années de calcul à compter de 2020. Le tableau suivant contient les bénéfices déterminants des personnes morales sans statut fiscal spécial pour l’année de calcul 2019. Les bénéfices déterminants des personnes morales pour l’année de référence 2025 (années de calcul 2019 à 2021) figurent à l’annexe 6*a*.
-
-| Canton | Bénéfices déterminants des personnes morales <br>sans statut fiscal spécial (en milliers de francs) |
-|---|---|
-| Zurich | 17 150 562 |
-| Berne | 6 723 569 |
-| Lucerne | 3 494 293 |
-| Uri | 196 490 |
-| Schwyz | 1 793 220 |
-| Obwald | 281 630 |
-| Nidwald | 506 449 |
-| Glaris | 202 392 |
-| Zoug | 3 515 711 |
-| Fribourg | 1 636 853 |
-| Soleure | 1 247 246 |
-| Bâle-Ville | 4 697 037 |
-| Bâle-Campagne | 1 410 179 |
-| Schaffhouse | 550 981 |
-| Appenzell Rh.-Ext. | 371 589 |
-| Appenzell Rh.-Int. | 152 018 |
-| Saint-Gall | 3 850 521 |
-| Grisons | 868 681 |
-| Argovie | 3 380 977 |
-| Thurgovie | 1 717 035 |
-| Tessin | 2 188 955 |
-| Vaud | 4 986 300 |
-| Valais | 1 294 116 |
-| Neuchâtel | 1 083 771 |
-| Genève | 5 134 010 |
-| Jura | 516 233 |
-| Tous les cantons | 68 950 817 |
-
-Annexe 6
-
-(art. 18 à 20)
-
-# Bénéfices déterminants des personnes morales jouissant d’un statut fiscal spécial
-
-## Facteurs de majoration pour le calcul des facteurs bêta
-
-## 1. Définition des variables et des paramètres
-
-- π Part cantonale à l’impôt fédéral direct selon l’art. 196, al. 1, LIFD[^81]
-- TDBG Taux de l’impôt fédéral direct prélevé sur le bénéfice selon l’art. 68 LIFD
-- β* Facteur de base selon l’art. 20, al. 1
-- ω Facteur de réduction (indemnisation des cantons chargés de percevoir l’impôt fédéral direct)
-- SST<sub>2019</sub> Taux fiscal standardisé pour l’année de référence 2019
-
-## 2. Calcul des facteurs de majoration
-
-Les facteurs de majoration selon l’art. 20, al. 2, sont calculés selon la formule suivante:
-
-[Bild]
-
-## 3. Valeur des paramètres à partir de l’année de référence 2020
-
-| Paramètre | Valeur |
-|---|---|
-| π | 0.17 |
-| TDBG | 0.085 |
-| SST2019 | 0.261 |
-| ω | 0.5 |
-
-## 4. Facteurs bêta à partir de l’année de référence 2020
-
-|  | Facteur de base β* | Facteur de majoration | Facteur β |
-|---|---|---|---|
-| Sociétés holding | 0.0 % | 2.8 % | 2.8 % |
-| Sociétés de domicile | 9.9 % | 2.5 % | 12.4 % |
-| Sociétés mixtes | 10.0 % | 2.5 % | 12.5 % |
-
-## 5. Commentaire du calcul des facteurs de majoration
-
-Les facteurs bêta sont calculés à partir d’un facteur de base β* et d’un facteur de majoration. Le facteur de majoration est calculé de la façon suivante. Dans un premier temps, le taux de l’impôt fédéral direct prélevé sur le bénéfice, TDBG, est multiplié par la part cantonale, π (TDBG π). Une correction est ensuite effectuée à hauteur de la part déjà contenue dans le facteur de base (1–β*). Une nouvelle correction (1–ϖ) tient compte du fait que la part cantonale à l’impôt fédéral direct équivaut, du moins en partie, à une commission de perception accordée aux cantons. Dans une dernière étape, ce taux fiscal corrigé est divisé par le taux fiscal standardisé de l’année 2019, SST<sub>2019</sub>, pour obtenir par extrapolation un facteur applicable aux bénéfices.
-
-## 6. Valeurs cantonales pour l’année de calcul 2019
-
-Conformément à l’art. 57*a*, al. 1, les dispositions du titre 1, chap. 1, sections 5 et 6, sont applicables pour les années de calcul précédant 2020 et les dispositions de la section 6*a* sont applicables pour les années de calcul à compter de 2020. Le tableau suivant contient les bénéfices déterminants des personnes morales jouissant d’un statut fiscal spécial pour l’année de calcul 2019. Les bénéfices déterminants des personnes morales pour l’année de référence 2025 (années de calcul 2019 à 2021) figurent à l’annexe 6*a*.
-
-| Canton | Bénéfices déterminants des personnes morales<br>jouissant d’un statut fiscal spécial<br>(en milliers de francs) |
-|---|---|
-| Zurich | 1 694 879 |
-| Berne | 413 092 |
-| Lucerne | 713 242 |
-| Uri | 1 005 |
-| Schwyz | 227 045 |
-| Obwald | 25 919 |
-| Nidwald | 35 289 |
-| Glaris | 44 902 |
-| Zoug | 2 423 292 |
-| Fribourg | 374 020 |
-| Soleure | 41 504 |
-| Bâle-Ville | 967 721 |
-| Bâle-Campagne | 689 403 |
-| Schaffhouse | 640 753 |
-| Appenzell Rh.-Ext. | 21 551 |
-| Appenzell Rh.-Int. | 552 |
-| Saint-Gall | 386 582 |
-| Grisons | 91 778 |
-| Argovie | 39 947 |
-| Thurgovie | 17 797 |
-| Tessin | 140 314 |
-| Vaud | 2 346 761 |
-| Valais | 7 244 |
-| Neuchâtel | 98 567 |
-| Genève | 2 296 165 |
-| Jura | 26 437 |
-| Tous les cantons | 13 765 760 |
+Annexes 5 et 6
 
 Annexe 6a
 
@@ -1080,7 +925,7 @@ Les facteurs zêta servent à pondérer les bénéfices des personnes morales da
 | [Bild] | Recettes de l’impôt sur le bénéfice des personnes morales des cantons et des communes (y c. part des cantons à l’impôt fédéral direct) |
 | [Bild] | Recettes de l’impôt sur le bénéfice des personnes morales des cantons et des communes (sans part des cantons à l’impôt fédéral direct) |
 | [Bild] | Recettes des impôts sur le revenu, des impôts à la source et des impôts sur la fortune des cantons et des communes (y c. part des cantons à l’impôt fédéral direct) |
-| [Bild] | Réduction dans le cadre du calcul du bénéfice imposable en vertu de l’art. 24*b* LHID[^82] du canton k |
+| [Bild] | Réduction dans le cadre du calcul du bénéfice imposable en vertu de l’art. 24*b* LHID[^80] du canton k |
 | [Bild] | Recettes de l’impôt fédéral direct sur le bénéfice des personnes morales |
 | [Bild] | Part des cantons à l’impôt fédéral direct en vertu de l’art. 196, al. 1, LIFD |
 | [Bild] | Somme des dépenses de recherche et développement au sens de l’art. 24*b*, al. 3, LHID sans les éventuelles déductions en vertu de l’art. 25*a* LHID pour les entreprises dans le canton k |
@@ -1107,17 +952,17 @@ Les facteurs zêta servent à pondérer les bénéfices des personnes morales da
 
 [Bild]
 
-## 3. Facteurs zêta et pondération des dépenses de recherche et de développement pour les années de calcul 2020 et 2021
+## 3. Facteurs zêta et pondération des dépenses de recherche et de développement pour les années de calcul 2020 à 2022
 
-|  | 2019 | 2020 | 2021 |
+|  | 2020 | 2021 | 2022 |
 |---|---|---|---|
-| ζ1 | – | 34,0 % | 33,6 % |
-| ζ2 | – | 31,6 % | 34,5 % |
-| Pondération des dépenses R+D | – | 68,4 % | 65,5 % |
+| ζ1 | 34,0 % | 33,6 % | 33,2 % |
+| ζ2 | 31,6 % | 34,5 % | 33,9 % |
+| Pondération des dépenses R+D | 68,4 % | 65,5 % | 66,1 % |
 
 ## 4. Maintien des facteurs bêta pour les années de calcul 2017 à 2024
 
-- 4.1 Pour les années de calcul t = 2017–2024, les bénéfices déterminants des personnes morales au sens de l’art. 57*b* sont calculés selon la méthode définie à l’annexe 6 <sub>[Bild]</sub>, d’une part, et selon la méthode définie au ch. 2 de la présente annexe <sub>[Bild]</sub>, d’autre part. Les bénéfices déterminants <sub>[Bild]</sub> se calculent sur la base de la moyenne des deux résultats pondérée au moyen du facteur de transfert comptable <sub>[Bild]</sub>:
+- 4.1 Pour les années de calcul t = 2017–2024, les bénéfices déterminants des personnes morales au sens de l’art. 57*b* sont calculés, d’une part, selon la méthode définie à l’annexe 6 (<sub>[Bild]</sub>) de la présente ordonnance dans sa version en vigueur jusqu’au 31 décembre 2025 et, d’autre part, selon la méthode définie au ch. 2 de la présente annexe (<sub>[Bild]</sub>). Les bénéfices déterminants <sub>[Bild]</sub> se calculent sur la base de la moyenne des deux résultats pondérée par le facteur de transfert comptable <sub>[Bild]</sub>:
 
 [Bild]
 
@@ -1135,37 +980,37 @@ Les facteurs zêta servent à pondérer les bénéfices des personnes morales da
 | Sociétés de domicile | 9.9 % | 2.5 % | 12.4 % |
 | Sociétés mixtes | 10.0 % | 2.5 % | 12.5 % |
 
-## 5. Valeurs cantonales pour l’année de référence 2025
+## 5. Valeurs cantonales pour l’année de référence 2026
 
-| Canton | Bénéfices déterminants des personnes morales<br>(en milliers de francs) |
+| Canton | Bénéfices déterminants des personnes morales <br>(en milliers de francs) |
 |---|---|
-| Zurich | 10 891 580 |
-| Berne | 4 036 354 |
-| Lucerne | 2 747 618 |
-| Uri | 120 651 |
-| Schwyz | 1 360 137 |
-| Obwald | 191 568 |
-| Nidwald | 333 854 |
-| Glaris | 153 555 |
-| Zoug | 4 517 153 |
-| Fribourg | 1 400 737 |
-| Soleure | 797 718 |
-| Bâle-Ville | 3 534 213 |
-| Bâle-Campagne | 1 289 407 |
-| Schaffhouse | 1 001 158 |
-| Appenzell Rh.-Ext. | 240 955 |
-| Appenzell Rh.-Int. | 91 782 |
-| Saint-Gall | 2 549 007 |
-| Grisons | 706 028 |
-| Argovie | 1 966 528 |
-| Thurgovie | 1 080 495 |
-| Tessin | 1 407 858 |
-| Vaud | 5 299 123 |
-| Valais | 748 506 |
-| Neuchâtel | 699 730 |
-| Genève | 5 604 426 |
-| Jura | 334 496 |
-| Tous les cantons | 53 104 638 |
+| Zurich | 7 311 346 |
+| Berne | 2 470 862 |
+| Lucerne | 2 351 927 |
+| Uri | 81 425 |
+| Schwyz | 1 055 908 |
+| Obwald | 138 146 |
+| Nidwald | 238 108 |
+| Glaris | 104 621 |
+| Zoug | 4 166 392 |
+| Fribourg | 1 196 109 |
+| Soleure | 551 680 |
+| Bâle-Ville | 2 888 023 |
+| Bâle-Campagne | 875 349 |
+| Schaffhouse | 1 031 939 |
+| Appenzell Rh.‑Ext. | 191 678 |
+| Appenzell Rh.‑Int. | 60 394 |
+| Saint-Gall | 1 759 327 |
+| Grisons | 561 599 |
+| Argovie | 1 320 259 |
+| Thurgovie | 758 432 |
+| Tessin | 1 034 116 |
+| Vaud | 4 527 120 |
+| Valais | 534 433 |
+| Neuchâtel | 579 041 |
+| Genève | 6 393 284 |
+| Jura | 247 465 |
+| Tous les cantons | 42 428 983 |
 
 Annexe 7
 
@@ -1173,37 +1018,37 @@ Annexe 7
 
 # Répartition fiscale déterminante de l’impôt fédéral direct
 
-Valeurs cantonales pour l’année de référence 2025
+Valeurs cantonales pour l’année de référence 2026
 
 | Canton | Répartition fiscale déterminante <br>de l’impôt fédéral direct <br>(en milliers de francs) |
 |---|---|
-| Zurich | –26 784 |
-| Berne | –351 292 |
-| Lucerne | –42 812 |
-| Uri | –358 |
-| Schwyz | –10 124 |
-| Obwald | –604 |
-| Nidwald | –14 127 |
-| Glaris | 5 661 |
-| Zoug | 342 |
-| Fribourg | –38 039 |
-| Soleure | 20 608 |
-| Bâle-Ville | –48 376 |
-| Bâle-Campagne | –15 717 |
-| Schaffhouse | 16 533 |
-| Appenzell Rh.-Ext. | –7 821 |
-| Appenzell Rh.-Int. | 272 |
-| Saint-Gall | 13 171 |
-| Grisons | 95 374 |
-| Argovie | 80 933 |
-| Thurgovie | 4 007 |
-| Tessin | 63 714 |
-| Vaud | –20 741 |
-| Valais | 112 305 |
-| Neuchâtel | 150 656 |
-| Genève | 45 465 |
-| Jura | 12 216 |
-| Tous les cantons | 44 463 |
+| Zurich | –215 974 |
+| Berne | –216 867 |
+| Lucerne | –48 144 |
+| Uri | 4 194 |
+| Schwyz | –63 359 |
+| Obwald | 6 215 |
+| Nidwald | –12 622 |
+| Glaris | 12 151 |
+| Zoug | –1 596 |
+| Fribourg | –53 584 |
+| Soleure | –61 004 |
+| Bâle-Ville | –44 248 |
+| Bâle-Campagne | –64 795 |
+| Schaffhouse | 37 155 |
+| Appenzell Rh.‑Ext. | –5 640 |
+| Appenzell Rh.‑Int. | 2 733 |
+| Saint-Gall | 19 574 |
+| Grisons | 170 324 |
+| Argovie | 25 441 |
+| Thurgovie | 14 444 |
+| Tessin | 118 728 |
+| Vaud | –214 540 |
+| Valais | 179 598 |
+| Neuchâtel | 398 491 |
+| Genève | 10 947 |
+| Jura | 15 287 |
+| Tous les cantons | 12 909 |
 
 Annexe 7a
 
@@ -1231,11 +1076,11 @@ Annexe 7a
 
 [Bild]
 
-## 3. Valeur des paramètres pour l’année de référence 2025
+## 3. Valeur des paramètres pour l’année de référence 2026
 
 | Paramètre | Valeur |
 |---|---|
-| sseCH | 9 768 |
+| sseCH | 10 012 |
 | M | 86.5 |
 
 ## 4. Commentaire du calcul
@@ -1243,38 +1088,38 @@ Annexe 7a
 - 4.1 Le calcul est fonction de la valeur de l’indice de ressources. Lorsque l’indice de ressources est inférieur à 70 points, le montant de la compensation est fixé de telle sorte que le canton affiche, après la péréquation, exactement la dotation minimale garantie, *M*.
 - 4.2 Lorsque l’indice de ressources est supérieur ou égal à 70 points, l’indice résultant après la péréquation affiche une croissance progressive. Lorsque l’indice de ressources vaut exactement 70 points, une hausse d’une unité des recettes fiscales standardisées doit réduire le montant de la compensation à raison de 90 % de cette unité (taux d’écrêtage marginal). Le taux de progressivité est défini par les paramètres p et t, qui dépendent de la hauteur de la dotation minimale garantie *M*, de la limite de 70 points au-delà de laquelle la progressivité prend effet et du taux d’écrêtage marginal de 90 %.
 
-## 5. Montants reçus pour l’année 2025
+## 5. Montants reçus pour l’année 2026
 
-| Canton | Indice des<br>ressources | Péréquation des ressources en francs |  |  |
+| Canton | Indice des ressources | Péréquation des ressources en francs |  |  |
 |---|---|---|---|---|
 |  |  | horizontale | verticale | Total |
-| Zurich | 119.0 | 0 | 0 | 0 |
-| Berne | 73.6 | –547 463 353 | –821 195 030 | –1 368 658 383 |
-| Lucerne | 92.5 | –27 977 064 | –41 965 596 | –69 942 660 |
-| Uri | 70.6 | –23 168 397 | –34 752 596 | –57 920 993 |
-| Schwyz | 184.5 | 0 | 0 | 0 |
-| Obwald | 110.9 | 0 | 0 | 0 |
-| Nidwald | 159.8 | 0 | 0 | 0 |
-| Glaris | 72.1 | –23 486 802 | –35 230 202 | –58 717 004 |
-| Zoug | 280.7 | 0 | 0 | 0 |
-| Fribourg | 71.9 | –188 302 395 | –282 453 592 | –470 755 987 |
-| Soleure | 71.8 | –162 450 537 | –243 675 806 | –406 126 343 |
-| Bâle-Ville | 160.6 | 0 | 0 | 0 |
-| Bâle-Campagne | 98.8 | –971 291 | –1 456 937 | –2 428 228 |
-| Schaffhouse | 103.4 | 0 | 0 | 0 |
-| Appenzell Rh.-Ext. | 85.8 | –10 569 689 | –15 854 534 | –26 424 223 |
-| Appenzell Rh.-Int. | 105.4 | 0 | 0 | 0 |
-| St-Gall | 80.7 | –161 512 066 | –242 268 099 | –403 780 165 |
-| Grisons | 89.6 | –23 414 959 | –35 122 439 | –58 537 398 |
-| Argovie | 80.8 | –216 275 041 | –324 412 561 | –540 687 602 |
-| Thurgovie | 81.6 | –81 909 092 | –122 863 638 | –204 772 730 |
-| Tessin | 90.4 | –35 115 218 | –52 672 826 | –87 788 044 |
-| Vaud | 100.0 | 0 | 0 | 0 |
-| Valais | 66.4 | –279 773 060 | –419 659 590 | –699 432 650 |
-| Neuchâtel | 73.6 | –92 763 333 | –139 145 000 | –231 908 333 |
-| Genève | 143.9 | 0 | 0 | 0 |
-| Jura | 65.6 | –60 354 489 | –90 531 733 | –150 886 222 |
-| Total des cantons | 100.0 | –1 935 506 786 | –2 903 260 179 | –4 838 766 965 |
+| Zurich | 116.7 | 0 | 0 | 0 |
+| Berne | 72.4 | –607 874 956 | –911 812 434 | –1 519 687 390 |
+| Lucerne | 91.8 | –33 247 039 | –49 870 559 | –83 117 598 |
+| Uri | 70.0 | –24 593 338 | –36 890 007 | –61 483 345 |
+| Schwyz | 185.7 | 0 | 0 | 0 |
+| Obwald | 107.5 | 0 | 0 | 0 |
+| Nidwald | 157.5 | 0 | 0 | 0 |
+| Glaris | 71.2 | –25 632 206 | –38 448 309 | –64 080 515 |
+| Zoug | 287.0 | 0 | 0 | 0 |
+| Fribourg | 71.9 | –195 941 507 | –293 912 261 | –489 853 768 |
+| Soleure | 70.4 | –181 278 613 | –271 917 919 | –453 196 532 |
+| Bâle-Ville | 155.9 | 0 | 0 | 0 |
+| Bâle-Campagne | 97.7 | –2 810 594 | –4 215 891 | –7 026 485 |
+| Schaffhouse | 108.1 | 0 | 0 | 0 |
+| Appenzell Rh.‑Ext. | 86.6 | –9 849 249 | –14 773 873 | –24 623 122 |
+| Appenzell Rh.‑Int. | 104.0 | 0 | 0 | 0 |
+| Saint-Gall | 78.5 | –198 768 710 | –298 153 065 | –496 921 775 |
+| Grisons | 93.5 | –11 232 182 | –16 848 272 | –28 080 454 |
+| Argovie | 79.9 | –241 085 930 | –361 628 894 | –602 714 824 |
+| Thurgovie | 79.4 | –102 133 223 | –153 199 835 | –255 333 058 |
+| Tessin | 91.1 | –32 017 295 | –48 025 943 | –80 043 238 |
+| Vaud | 99.7 | –326 810 | –490 216 | –817 026 |
+| Valais | 68.6 | –258 364 804 | –387 547 206 | –645 912 010 |
+| Neuchâtel | 77.3 | –74 495 427 | –111 743 141 | –186 238 568 |
+| Genève | 155.3 | 0 | 0 | 0 |
+| Jura | 64.5 | –65 373 273 | –98 059 909 | –163 433 182 |
+| Total des cantons | 100.0 | –2 065 025 156 | –3 097 537 734 | –5 162 562 890 |
 
 Annexe 8
 
@@ -1304,37 +1149,37 @@ Pour fixer la contribution de *q*, canton à fort potentiel de ressources, la pa
 
 Ainsi s’obtient sa part à A, la contribution totale des cantons à fort potentiel de ressources.
 
-## 4. Montants versés pour l’année 2025
+## 4. Montants versés pour l’année 2026
 
-| Canton | Indice <br>des ressources | Contributions <br>en francs |
+| Canton | Indice des ressources | Contributions <br>en francs |
 |---|---|---|
-| Zurich | 119.0 | 546 363 165 |
-| Berne | 73.6 | 0 |
-| Lucerne | 92.5 | 0 |
-| Uri | 70.6 | 0 |
-| Schwyz | 184.5 | 253 858 705 |
-| Obwald | 110.9 | 7 750 697 |
-| Nidwald | 159.8 | 48 362 591 |
-| Glaris | 72.1 | 0 |
-| Zoug | 280.7 | 434 854 926 |
+| Zurich | 116.7 | 502 525 844 |
+| Berne | 72.4 | 0 |
+| Lucerne | 91.8 | 0 |
+| Uri | 70.0 | 0 |
+| Schwyz | 185.7 | 268 984 327 |
+| Obwald | 107.5 | 5 542 169 |
+| Nidwald | 157.5 | 48 469 677 |
+| Glaris | 71.2 | 0 |
+| Zoug | 287.0 | 468 748 579 |
 | Fribourg | 71.9 | 0 |
-| Soleure | 71.8 | 0 |
-| Bâle-Ville | 160.6 | 223 276 280 |
-| Bâle-Campagne | 98.8 | 0 |
-| Schaffhouse | 103.4 | 5 283 633 |
-| Appenzell Rh.-Ext. | 85.8 | 0 |
-| Appenzell Rh.-Int. | 105.4 | 1 630 738 |
-| Saint-Gall | 80.7 | 0 |
-| Grisons | 89.6 | 0 |
-| Argovie | 80.8 | 0 |
-| Thurgovie | 81.6 | 0 |
-| Tessin | 90.4 | 0 |
-| Vaud | 100.0 | 357 391 |
-| Valais | 66.4 | 0 |
-| Neuchâtel | 73.6 | 0 |
-| Genève | 143.9 | 413 768 660 |
-| Jura | 65.6 | 0 |
-| Tous les cantons | 100.0 | 1 935 506 786 |
+| Soleure | 70.4 | 0 |
+| Bâle-Ville | 155.9 | 213 485 501 |
+| Bâle-Campagne | 97.7 | 0 |
+| Schaffhouse | 108.1 | 13 108 970 |
+| Appenzell Rh.‑Ext. | 86.6 | 0 |
+| Appenzell Rh.‑Int. | 104.0 | 1 249 063 |
+| Saint-Gall | 78.5 | 0 |
+| Grisons | 93.5 | 0 |
+| Argovie | 79.9 | 0 |
+| Thurgovie | 79.4 | 0 |
+| Tessin | 91.1 | 0 |
+| Vaud | 99.7 | 0 |
+| Valais | 68.6 | 0 |
+| Neuchâtel | 77.3 | 0 |
+| Genève | 155.3 | 542 911 026 |
+| Jura | 64.5 | 0 |
+| Tous les cantons | 100.0 | 2 065 025 156 |
 
 Annexe 9
 
@@ -1354,66 +1199,65 @@ Annexe 12
 
 (art. 33)
 
-# Compensation des charges dues à des facteurs géo‑topographiques: paiements effectués au titre de la péréquation pour 2025
+# Compensation des charges dues à des facteurs géo‑topographiques: paiements effectués au titre de la péréquation pour 2026
 
 | Canton | Paiements péréquatifs en francs |  |  |  |  |
 |---|---|---|---|---|---|
-|  | Altitude | Déclivité <br>du terrain | Structure <br>de l’habitat | Faible densité <br>démographique | Total |
+|  | Altitude | Déclivité du terrain | Structure de l’habitat | Faible densité démographique | Total |
 | Zurich | 0 | 0 | 0 | 0 | 0 |
-| Berne | 2 115 617 | 1 215 606 | 22 381 530 | 4 582 683 | 30 295 435 |
-| Lucerne | 0 | 0 | 5 824 200 | 0 | 5 824 200 |
-| Uri | 587 701 | 6 036 076 | 1 698 002 | 3 995 669 | 12 317 449 |
-| Schwyz | 2 705 837 | 2 223 216 | 1 666 083 | 599 002 | 7 194 139 |
-| Obwald | 569 869 | 3 006 580 | 1 612 856 | 1 370 273 | 6 559 579 |
-| Nidwald | 0 | 551 146 | 706 160 | 300 548 | 1 557 853 |
-| Glaris | 0 | 3 477 237 | 66 331 | 2 175 899 | 5 719 467 |
+| Berne | 2 029 371 | 1 249 736 | 22 683 931 | 4 682 696 | 30 645 734 |
+| Lucerne | 0 | 0 | 5 708 998 | 0 | 5 708 998 |
+| Uri | 599 894 | 6 031 920 | 1 743 038 | 3 988 919 | 12 363 771 |
+| Schwyz | 2 729 352 | 2 227 474 | 1 688 268 | 604 348 | 7 249 442 |
+| Obwald | 574 314 | 3 005 629 | 1 579 696 | 1 369 695 | 6 529 334 |
+| Nidwald | 0 | 551 975 | 671 890 | 302 753 | 1 526 618 |
+| Glaris | 0 | 3 478 102 | 53 137 | 2 174 329 | 5 705 567 |
 | Zoug | 0 | 0 | 0 | 0 | 0 |
-| Fribourg | 2 408 819 | 0 | 6 916 798 | 472 038 | 9 797 655 |
+| Fribourg | 2 367 281 | 0 | 6 838 648 | 437 516 | 9 643 445 |
 | Soleure | 0 | 0 | 0 | 0 | 0 |
 | Bâle-Ville | 0 | 0 | 0 | 0 | 0 |
 | Bâle-Campagne | 0 | 0 | 0 | 0 | 0 |
 | Schaffhouse | 0 | 0 | 0 | 0 | 0 |
-| Appenzell Rh.-Ext. | 19 443 621 | 198 398 | 2 413 302 | 0 | 22 055 321 |
-| Appenzell Rh.-Int. | 5 687 374 | 390 537 | 2 970 118 | 423 502 | 9 471 531 |
-| Saint-Gall | 0 | 0 | 2 186 367 | 0 | 2 186 367 |
-| Grisons | 41 007 883 | 67 202 638 | 10 236 545 | 27 281 512 | 145 728 578 |
+| Appenzell Rh.‑Ext. | 19 324 147 | 198 140 | 2 409 295 | 0 | 21 931 582 |
+| Appenzell Rh.‑Int. | 5 428 003 | 390 414 | 2 872 793 | 424 957 | 9 116 167 |
+| Saint-Gall | 0 | 0 | 2 162 741 | 0 | 2 162 740 |
+| Grisons | 40 875 965 | 67 177 107 | 10 213 043 | 27 254 138 | 145 520 254 |
 | Argovie | 0 | 0 | 0 | 0 | 0 |
-| Thurgovie | 0 | 0 | 3 201 669 | 0 | 3 201 669 |
-| Tessin | 0 | 10 581 623 | 0 | 5 113 967 | 15 695 591 |
-| Vaud | 133 900 | 0 | 0 | 0 | 133 900 |
-| Valais | 31 559 988 | 31 383 278 | 497 706 | 15 735 254 | 79 176 226 |
-| Neuchâtel | 21 232 994 | 2 200 483 | 169 171 | 0 | 23 602 648 |
+| Thurgovie | 0 | 0 | 3 222 399 | 0 | 3 222 399 |
+| Tessin | 0 | 10 592 128 | 0 | 5 149 206 | 15 741 334 |
+| Vaud | 160 430 | 0 | 0 | 0 | 160 430 |
+| Valais | 31 907 682 | 31 366 597 | 532 986 | 15 655 025 | 79 462 290 |
+| Neuchâtel | 21 450 468 | 2 197 597 | 166 217 | 0 | 23 814 282 |
 | Genève | 0 | 0 | 0 | 0 | 0 |
-| Jura | 1 013 213 | 0 | 1 686 571 | 2 183 061 | 4 882 846 |
+| Jura | 1 019 911 | 0 | 1 686 329 | 2 189 827 | 4 896 067 |
 | Tous les cantons | 128 466 818 | 128 466 818 | 64 233 409 | 64 233 409 | 385 400 454 |
 
 Annexe 13
 
 (art. 35)
 
-# Charges excessives déterminantes liées à la structure de la population
+# Indice des charges liées à la structure de la population
 
 **Calcul de l’indice des charges**
 
 a) Variables et paramètres:
 
-| TSA<sub>k</sub> | Indicateur «pauvreté» du canton *k* |
-|---|---|
-| TSS<sub>k</sub> | Indicateur «structure d’âge» du canton *k* |
-| TSI<sub>k</sub> | Indicateur «intégration des étrangers» du canton *k* |
-| [Bild] | Moyenne des indicateurs «pauvreté» des cantons |
-| [Bild] | Moyenne des indicateurs «structure d’âge» des cantons |
-| [Bild] | Moyenne des indicateurs «intégration des étrangers» des cantons |
-| s<sub>TSA</sub> | Écart standard entre les indicateurs «pauvreté» des cantons |
-| s<sub>TSS</sub> | Écart standard entre les indicateurs «structure d’âge» des cantons |
-| s<sub>TSI</sub> | Écart standard entre les indicateurs «intégration des étrangers» des cantons |
-| ZSA<sub>k</sub> | Indicateur standardisé «pauvreté» du canton *k* |
-| ZSS<sub>k</sub> | Indicateur standardisé «structure d’âge» du canton *k* |
-| ZSI<sub>k</sub> | Indicateur standardisé «intégration des étrangers» du canton *k* |
-| µ<sub>ZSA</sub> | Pondération de l’indicateur standardisé «pauvreté» |
-| µ<sub>ZSS</sub> | Pondération de l’indicateur standardisé «structure d’âge» |
-| µ<sub>ZSI</sub> | Pondération de l’indicateur standardisé «intégration des étrangers» |
-| LS<sub>k</sub> | Indice des charges excessives liées à la structure de la population du canton *k* |
+- [Bild] Indicateur «pauvreté» du canton *k*
+- [Bild] Indicateur «structure d’âge» du canton *k*
+- [Bild] Indicateur «intégration des étrangers» du canton *k*
+- [Bild] Moyenne des indicateurs «pauvreté» des cantons
+- [Bild] Moyenne des indicateurs «structure d’âge» des cantons
+- [Bild] Moyenne des indicateurs «intégration des étrangers» des cantons
+- [Bild] Écart standard entre les indicateurs «pauvreté» des cantons
+- [Bild] Écart standard entre les indicateurs «structure d’âge» des cantons
+- [Bild] Écart standard entre les indicateurs «intégration des étrangers» des cantons
+- [Bild] Indicateur standardisé «pauvreté» du canton *k*
+- [Bild] Indicateur standardisé «structure d’âge» du canton *k*
+- [Bild] Indicateur standardisé «intégration des étrangers» du canton *k*
+- [Bild] Pondération pour l’indicateur «pauvreté» selon l’art. 35, al. 1, let. a
+- [Bild] Pondération pour l’indicateur «structure d’âge» selon l’art. 35, al. 1, let. b
+- [Bild] Pondération pour l’indicateur «intégration des étrangers» selon l’art. 35, al. 1, let. c
+- [Bild] Indice des charges excessives liées à la structure de la population du canton *k*
 
 b) Les indicateurs standardisés sont calculés de la manière suivante:
 
@@ -1429,50 +1273,32 @@ c) L’indice des charges excessives liées à la structure de la population d�
 
 [Bild]
 
-d) Les pondérations sont calculées à l’aide d’une analyse en composantes principales. La formule suivante s’utilise par conséquent pour les diverses pondérations:
-
-[Bild],
-
-où
-
-- µ<sub>LS</sub> vecteur des pondérations
-- λ<sub>ZS</sub> valeur propre maximale de la matrice de corrélation des indicateurs standardisés
-- x<sub>ZS</sub> vecteur propre de la valeur propre λ<sub>ZS</sub>
-
-e) Pondérations pour l’année 2025:
-
-| μ<sub>ZSA</sub> | 0.55 |
-|---|---|
-| μ<sub>ZSS</sub> | –0.01 |
-| μ<sub>ZSI</sub> | 0.56 |
-
 Annexe 14
 
 (art. 37)
 
-# Charges excessives déterminantes des villes-centres
+# Indice des charges des villes-centres
 
 ## 1. Calcul de l’indice des charges des communes
 
 a) Variables et paramètres:
 
-| [Bild] | Indicateur «taille de la commune» de la commune g |
-|---|---|
-| [Bild] | Indicateur «densité de l’habitat» de la commune g |
-| [Bild] | Indicateur «taux d’emploi» de la commune g |
-| [Bild] | Moyenne des indicateurs «taille de la commune» des communes |
-| [Bild] | Moyenne des indicateurs «densité de l’habitat» des communes |
-| [Bild] | Moyenne des indicateurs «taux d’emploi» des communes |
-| [Bild] | Écart standard entre les indicateurs «taille de la commune» des communes |
-| [Bild] | Écart standard entre les indicateurs «densité de l’habitat» des communes |
-| [Bild] | Écart standard entre les indicateurs «taux d’emploi» des communes |
-| [Bild] | Indicateur standardisé «taille de la commune» de la commune g |
-| [Bild] | Indicateur standardisé «densité de l’habitat» de la commune g |
-| [Bild] | Indicateur standardisé «taux d’emploi» de la commune g |
-| [Bild] | Pondération de l’indicateur standardisé «taille de la commune» |
-| [Bild] | Pondération de l’indicateur standardisé «densité de l’habitat» |
-| [Bild] | Pondération de l’indicateur standardisé «taux d’emploi» |
-| [Bild] | Indice des charges excessives de la commune g liées à la problématique des villes-centres |
+- [Bild] Indicateur «taille de la commune» de la commune *g*
+- [Bild] Indicateur «densité de l’habitat» de la commune *g*
+- [Bild] Indicateur «taux d’emploi» de la commune *g*
+- [Bild] Moyenne des indicateurs «taille de la commune» des communes
+- [Bild] Moyenne des indicateurs «densité de l’habitat» des communes
+- [Bild] Moyenne des indicateurs «taux d’emploi» des communes
+- [Bild] Écart standard entre les indicateurs «taille de la commune» des communes
+- [Bild] Écart standard entre les indicateurs «densité de l’habitat» des communes
+- [Bild] Écart standard entre les indicateurs «taux d’emploi» des communes
+- [Bild] Indicateur standardisé «taille de la commune» de la commune *g*
+- [Bild] Indicateur standardisé «densité de l’habitat» de la commune *g*
+- [Bild] Indicateur standardisé «taux d’emploi» de la commune *g*
+- [Bild] Pondération pour l’indicateur «taille de la commune» selon l’art. 37, al. 1, let. a
+- [Bild] Pondération pour l’indicateur «densité de l’habitat» selon l’art. 37, al. 1, let. b
+- [Bild] Pondération pour l’indicateur «taux d’emploi» selon l’art. 37, al. 1, let. c
+- [Bild] Indice des charges excessives de la commune *g* liées à la problématique des villes-centres
 
 b) Les indicateurs standardisés sont calculés de la manière suivante:
 
@@ -1487,23 +1313,6 @@ La standardisation est effectuée en divisant par l’écart standard les écart
 c) L’indice des charges excessives liées à la problématique des villes-centres d’une commune est calculé de la manière suivante:
 
 [Bild]
-
-d) Les pondérations sont calculées à l’aide d’une analyse en composantes principales. La formule suivante s’utilise par conséquent pour les diverses pondérations:
-
-[Bild],
-
-où
-
-- µ<sub>ZF</sub> vecteur des pondérations
-- λ<sub>ZF</sub> valeur propre maximale de la matrice de corrélation des indicateurs standardisés
-- x<sub>ZF</sub> vecteur propre de la valeur propre λ<sub>ZF</sub>
-
-e) Pondérations pour l’année 2025:
-
-| μ<sub>ZFG</sub> | 0.48 |
-|---|---|
-| μ<sub>ZFS</sub> | 0.50 |
-| μ<sub>ZFB</sub> | 0.33 |
 
 ## 2. Calcul de l’indice des charges des cantons
 
@@ -1525,12 +1334,12 @@ Annexe 15
 
 (art. 40)
 
-# Compensation des charges dues à des facteurs socio‑démographiques: paiements effectués au titre de la péréquation pour l’année 2025
+# Compensation des charges dues à des facteurs socio‑démographiques: paiements effectués au titre de la péréquation pour l’année 2026
 
 | Canton | Paiements péréquatifs en francs |  |  |
 |---|---|---|---|
 |  | Charges excessives <br>liées à la structure <br>de la population | Charges excessives <br>liées aux villes-centres | Total |
-| Zurich | 37 510 639 | 99 450 560 | 136 961 199 |
+| Zurich | 21 323 405 | 99 183 318 | 120 506 723 |
 | Berne | 0 | 0 | 0 |
 | Lucerne | 0 | 0 | 0 |
 | Uri | 0 | 0 | 0 |
@@ -1538,23 +1347,23 @@ Annexe 15
 | Obwald | 0 | 0 | 0 |
 | Nidwald | 0 | 0 | 0 |
 | Glaris | 0 | 0 | 0 |
-| Zoug | 4 579 633 | 0 | 4 579 633 |
-| Fribourg | 2 279 785 | 0 | 2 279 785 |
-| Soleure | 10 649 266 | 0 | 10 649 266 |
-| Bâle-Ville | 37 461 005 | 24 456 647 | 61 917 652 |
+| Zoug | 2 120 720 | 10 041 | 2 130 761 |
+| Fribourg | 0 | 0 | 0 |
+| Soleure | 13 382 186 | 0 | 13 382 186 |
+| Bâle-Ville | 41 863 869 | 24 562 716 | 66 426 585 |
 | Bâle-Campagne | 0 | 0 | 0 |
-| Schaffhouse | 83 746 | 0 | 83 746 |
-| Appenzell Rh.-Ext. | 0 | 0 | 0 |
-| Appenzell Rh.-Int. | 0 | 0 | 0 |
+| Schaffhouse | 987 541 | 0 | 987 541 |
+| Appenzell Rh.‑Ext. | 0 | 0 | 0 |
+| Appenzell Rh.‑Int. | 0 | 0 | 0 |
 | Saint-Gall | 0 | 0 | 0 |
 | Grisons | 0 | 0 | 0 |
 | Argovie | 0 | 0 | 0 |
 | Thurgovie | 0 | 0 | 0 |
-| Tessin | 0 | 0 | 0 |
-| Vaud | 118 170 263 | 5 357 055 | 123 527 318 |
-| Valais | 10 126 240 | 0 | 10 126 240 |
-| Neuchâtel | 11 431 173 | 0 | 11 431 173 |
-| Genève | 117 975 219 | 45 869 223 | 163 844 442 |
+| Tessin | 5 530 933 | 0 | 5 530 933 |
+| Vaud | 118 187 112 | 5 336 806 | 123 523 918 |
+| Valais | 12 505 349 | 0 | 12 505 349 |
+| Neuchâtel | 12 884 443 | 0 | 12 884 443 |
+| Genève | 121 481 411 | 46 040 604 | 167 522 015 |
 | Jura | 0 | 0 | 0 |
 | Tous les cantons | 350 266 969 | 175 133 485 | 525 400 454 |
 
@@ -1636,10 +1445,10 @@ Annexe 17
 - – Recettes, dépenses et dettes des cantons
 - – Différences en matière de charge fiscale
 - – Quote-part de l’État et quote-part fiscale des cantons et des communes, à l’échelle nationale et internationale
-- – Allégements fiscaux au sens de la loi fédérale du 6 octobre 1995 en faveur des zones économiques en redéploiement («Lex Bonny»)[^83]
+- – Allégements fiscaux au sens de la loi fédérale du 6 octobre 1995 en faveur des zones économiques en redéploiement («Lex Bonny»)[^81]
 - – Arrivées et départs de personnes assujetties à l’échelle nationale et internationale
 - – Charge fiscale marginale effective et charge fiscale moyenne effective des cantons, en comparaison nationale et internationale
-- – Nombre de sociétés soumises à l’imposition réduite des bénéfices générés par des brevets ou des droits analogues au sens de l’art. 24*b*, al. 1, LHID[^84]
+- – Nombre de sociétés soumises à l’imposition réduite des bénéfices générés par des brevets ou des droits analogues au sens de l’art. 24*b*, al. 1, LHID[^82]
 - – Interdépendance entre la charge fiscale d’un canton et son marché immobilier
 - – Effets de décisions importantes relatives à la politique fiscale sur d’autres cantons
 - – Effets de la compensation des cas de rigueur sur les recettes fiscales standardisées des cantons
@@ -1755,83 +1564,42 @@ Le facteur ε est déterminé à l’aide d’une procédure d’itération.
 | Jura | 66.5 | –2.4 % | 3.7 % | 6.1 % | 19 387 554 |
 | Tous les cantons | 100.0 |  |  |  | 430 454 285 |
 
-## 7. Contributions pour l’année 2025: actualisation du droit à l’octroi sur la base de l’indice des ressources pour 2025
+## 7. Contributions pour l’année 2026: actualisation du droit à l’octroi sur la base de l’indice des ressources pour 2026
 
 + = charge pour le canton; – = allégement pour le canton
 
-| Canton | Indice <br>des ressources | Compensation actualisée des cas de rigueur en francs |  |  |
+| Canton | Indice des ressources | Compensation actualisée des cas de rigueur en francs |  |  |
 |---|---|---|---|---|
 |  |  | Montants reçus | Montants versés | Solde |
-| Zurich | 119.0 | 0 | 9 859 217 | 9 859 217 |
-| Berne | 73.6 | –26 067 330 | 7 692 673 | –18 374 657 |
-| Lucerne | 92.5 | –11 846 034 | 2 789 185 | –9 056 849 |
-| Uri | 70.6 | 0 | 279 595 | 279 595 |
-| Schwyz | 184.5 | 0 | 1 032 186 | 1 032 186 |
-| Obwald | 110.9 | 0 | 259 756 | 259 756 |
-| Nidwald | 159.8 | 0 | 297 931 | 297 931 |
-| Glaris | 72.1 | –4 084 379 | 309 489 | –3 774 890 |
-| Zoug | 280.7 | 0 | 792 552 | 792 552 |
-| Fribourg | 71.9 | –68 640 015 | 1 915 174 | –66 724 841 |
-| Soleure | 71.8 | 0 | 1 959 097 | 1 959 097 |
-| Bâle-Ville | 160.6 | 0 | 1 554 224 | 1 554 224 |
-| Bâle-Campagne | 98.8 | 0 | 2 076 045 | 2 076 045 |
-| Schaffhouse | 103.4 | 0 | 591 764 | 591 764 |
-| Appenzell Rh.-Ext. | 85.8 | 0 | 431 161 | 431 161 |
-| Appenzell Rh.-Int. | 105.4 | 0 | 118 171 | 118 171 |
-| Saint-Gall | 80.7 | 0 | 3 621 184 | 3 621 184 |
-| Grisons | 89.6 | 0 | 1 522 861 | 1 522 861 |
-| Argovie | 80.8 | 0 | 4 365 536 | 4 365 536 |
-| Thurgovie | 81.6 | 0 | 1 836 756 | 1 836 756 |
-| Tessin | 90.4 | 0 | 2 479 215 | 2 479 215 |
-| Vaud | 100.0 | 0 | 5 072 979 | 5 072 979 |
-| Valais | 66.4 | 0 | 2 204 890 | 2 204 890 |
-| Neuchâtel | 73.6 | –54 416 363 | 1 345 660 | –53 070 703 |
-| Genève | 143.9 | 0 | 3 296 760 | 3 296 760 |
-| Jura | 65.6 | –9 693 777 | 545 238 | –9 148 539 |
-| Tous les cantons | 100.0 | –174 747 898 | 58 249 299 | –116 498 599 |
+| Zurich | 116.7 | 0 | 8 873 296 | 8 873 296 |
+| Berne | 72.4 | –23 460 597 | 6 923 406 | –16 537 191 |
+| Lucerne | 91.8 | –10 661 431 | 2 510 266 | –8 151 165 |
+| Uri | 70.0 | 0 | 251 635 | 251 635 |
+| Schwyz | 185.7 | 0 | 928 967 | 928 967 |
+| Obwald | 107.5 | 0 | 233 781 | 233 781 |
+| Nidwald | 157.5 | 0 | 268 138 | 268 138 |
+| Glaris | 71.2 | –3 675 941 | 278 540 | –3 397 401 |
+| Zoug | 287.0 | 0 | 713 297 | 713 297 |
+| Fribourg | 71.9 | –61 776 013 | 1 723 657 | –60 052 356 |
+| Soleure | 70.4 | 0 | 1 763 187 | 1 763 187 |
+| Bâle-Ville | 155.9 | 0 | 1 398 801 | 1 398 801 |
+| Bâle-Campagne | 97.7 | 0 | 1 868 441 | 1 868 441 |
+| Schaffhouse | 108.1 | 0 | 532 587 | 532 587 |
+| Appenzell Rh.‑Ext. | 86.6 | 0 | 388 045 | 388 045 |
+| Appenzell Rh.‑Int. | 104.0 | 0 | 106 354 | 106 354 |
+| Saint-Gall | 78.5 | 0 | 3 259 065 | 3 259 065 |
+| Grisons | 93.5 | 0 | 1 370 575 | 1 370 575 |
+| Argovie | 79.9 | 0 | 3 928 983 | 3 928 983 |
+| Thurgovie | 79.4 | 0 | 1 653 080 | 1 653 080 |
+| Tessin | 91.1 | 0 | 2 231 294 | 2 231 294 |
+| Vaud | 99.7 | 0 | 4 565 681 | 4 565 681 |
+| Valais | 68.6 | 0 | 1 984 401 | 1 984 401 |
+| Neuchâtel | 77.3 | –48 974 727 | 1 211 094 | –47 763 633 |
+| Genève | 155.3 | 0 | 2 967 084 | 2 967 084 |
+| Jura | 64.5 | –8 724 399 | 490 714 | –8 233 685 |
+| Tous les cantons | 100.0 | –157 273 108 | 52 424 369 | –104 848 739 |
 
 Annexe 19
-
-(art. 56*a*)
-
-# Mesures d’atténuation temporaires
-
-## 1. Calcul des paiements compensatoires
-
-- 1.1 Ont droit aux paiements compensatoires tous les cantons dont l’indice de ressources n’a jamais atteint ≥ 100 points entre 2021 et l’année de référence actuelle.
-- 1.2 Durant les années 2021 à 2025, tous les cantons ayant droit à ces paiements recevront une contribution uniforme en fonction de leur nombre d’habitants. Cette contribution est calculée de sorte que sa somme totale corresponde aux montants définis à l’art. 19*c*, al. 2, PFCC.
-
-## 2. Contributions pour l’année 2025
-
-| Canton | Population <br>déterminante | Montant de la mesure <br>d’atténuation en francs |
-|---|---|---|
-| Zurich | 0 | 0 |
-| Berne | 1 046 974 | 16 249 654 |
-| Lucerne | 417 392 | 6 478 162 |
-| Uri | 37 056 | 575 134 |
-| Schwyz | 0 | 0 |
-| Obwald | 0 | 0 |
-| Nidwald | 0 | 0 |
-| Glaris | 41 058 | 637 242 |
-| Zoug | 0 | 0 |
-| Fribourg | 325 470 | 5 051 481 |
-| Soleure | 278 410 | 4 321 085 |
-| Bâle-Ville | 0 | 0 |
-| Bâle-Campagne | 291 882 | 4 530 186 |
-| Schaffhouse | 0 | 0 |
-| Appenzell Rh.-Ext. | 55 486 | 861 175 |
-| Appenzell Rh.-Int. | 0 | 0 |
-| St-Gall | 515 450 | 8 000 080 |
-| Grisons | 206 404 | 3 203 504 |
-| Argovie | 694 710 | 10 782 306 |
-| Thurgovie | 283 003 | 4 392 366 |
-| Tessin | 354 247 | 5 498 117 |
-| Vaud | 0 | 0 |
-| Valais | 355 492 | 5 517 451 |
-| Neuchâtel | 177 572 | 2 756 017 |
-| Genève | 0 | 0 |
-| Jura | 73 840 | 1 146 040 |
-| Total des cantons | 5 154 443 | 80 000 000 |
 
 Annexe 20
 
@@ -1867,7 +1635,7 @@ Annexe 20
 
 - 2.6 La limite de la contribution complémentaire, <sub>[Bild]</sub>, est fixée annuellement de telle sorte que le total des montants de tous les cantons s’élève exactement à 180 millions de francs.
 
-## 3. Contributions pour l’année 2025
+## 3. Contributions pour l’année 2026
 
 | Canton | Contribution complémentaire <br>en francs |
 |---|---|
@@ -1880,20 +1648,20 @@ Annexe 20
 | Nidwald | 0 |
 | Glaris | 0 |
 | Zoug | 0 |
-| Fribourg | 49 922 816 |
-| Soleure | 24 238 874 |
+| Fribourg | 16 685 107 |
+| Soleure | 0 |
 | Bâle-Ville | 0 |
 | Bâle-Campagne | 0 |
 | Schaffhouse | 0 |
-| Appenzell Rh.-Ext. | 0 |
-| Appenzell Rh.-Int. | 0 |
-| St-Gall | 0 |
-| Grisons | 20 052 360 |
+| Appenzell Rh.‑Ext. | 0 |
+| Appenzell Rh.‑Int. | 0 |
+| Saint-Gall | 0 |
+| Grisons | 37 664 975 |
 | Argovie | 0 |
 | Thurgovie | 0 |
 | Tessin | 0 |
 | Vaud | 0 |
-| Valais | 85 785 950 |
+| Valais | 125 649 918 |
 | Neuchâtel | 0 |
 | Genève | 0 |
 | Jura | 0 |
@@ -1919,67 +1687,65 @@ Annexe 20
 [^18]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
 [^20]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
-[^21]: RS 642.11
-[^22]: RS 642.14
+[^21]: Abrogés par le ch. III al. 4 de l’O du 6 nov. 2019, avec effet au 1er janv. 2026 (RO 2019 3823).
+[^22]: Introduite par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2024 (RO 2019 3823).
 [^23]: RS 642.11
 [^24]: RS 642.14
-[^25]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4753).
-[^26]: Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4753).
-[^27]: RS 642.14
-[^28]: Introduite par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2024 (RO 2019 3823).
-[^29]: RS 642.11
-[^30]: RS 642.14
-[^31]: RS 642.14
-[^32]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2024 (RO 2019 3823).
-[^33]: Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
-[^36]: Abrogés par le ch. I de l’O du 6 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 3823).
-[^37]: RS 431.01
-[^38]: [RO 1999 917. RO 2007 6743 art. 16]. Voir actuellement la LF du 22 juin 2007 (RS 431.112).
+[^25]: RS 642.14
+[^26]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 797).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 797).
+[^28]: Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
+[^31]: Abrogés par le ch. I de l’O du 6 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 3823).
+[^32]: RS 431.01
+[^33]: [RO 1999 917. RO 2007 6743 art. 16]. Voir actuellement la LF du 22 juin 2007 (RS 431.112).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3809).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3809).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4753).
+[^37]: Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4753).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 797).
 [^39]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3809).
 [^40]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3809).
 [^41]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4753).
 [^42]: Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4753).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3809).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3809).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4753).
-[^46]: Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4753).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4753).
-[^49]: RS 431.011
-[^50]: Nouvelle teneur selon l’annexe 3 ch. 9 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
-[^51]: RS 831.30
-[^52]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 4753).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4753).
+[^45]: RS 431.011
+[^46]: Nouvelle teneur selon l’annexe 3 ch. 9 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^47]: RS 831.30
+[^48]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 4753).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 4753).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 797).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 797).
 [^53]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 4753).
-[^55]: Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4753).
-[^56]: Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4753).
+[^54]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5823).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4653).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 797).
 [^57]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
-[^58]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5823).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4653).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 797).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 797).
+[^60]: Introduit par le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 797).
 [^61]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
 [^62]: Abrogés par le ch. I de l’O du 6 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 3823).
 [^63]: Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4753).
 [^64]: RO 2007 5765
 [^65]: RO 2007 5779
-[^66]: Introduite par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2021 (RO 2019 3823).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
-[^68]: RO 2019 2395
-[^69]: Introduite par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
-[^70]: En vigueur depuis le 1er janv. 2024 (RO 2019 3823).
-[^71]: RS 642.14
+[^66]: Introduit par le ch. I de l’O du 6 nov. 2019 (RO 2019 3823). Abrogé par le ch. I de l’O du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 797).
+[^67]: Abrogé par le ch. I de l’O du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 797).
+[^68]: Introduite par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
+[^69]: Abrogé par le ch. I de l’O du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 797).
+[^70]: RS 642.14
+[^71]: En vigueur depuis le 1er janv. 2024 (RO 2019 3823).
 [^72]: En vigueur depuis le 1er janv. 2024 (RO 2019 3823).
-[^73]: En vigueur depuis le 1er janv. 2024 (RO 2019 3823).
-[^74]: RO 2015 4753
-[^75]: Introduit par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 761).
-[^76]: En vigueur depuis le 1er janv. 2024 (RO 2019 3823).
-[^77]: Introduite par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2024 (RO 2019 3823).
-[^78]: [RO 1974 146]
-[^79]: [RO 1989 2470, 2002 3069]
-[^80]: RS 642.11
-[^81]: RS 642.11
+[^73]: RO 2015 4753
+[^74]: Introduit par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 761).
+[^75]: En vigueur depuis le 1er janv. 2024 (RO 2019 3823).
+[^76]: Introduite par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2024 (RO 2019 3823).
+[^77]: [RO 1974 146]
+[^78]: [RO 1989 2470, 2002 3069]
+[^79]: RS 642.11
+[^80]: RS 642.14
+[^81]: [RO 1996 1918, 2001 1911, 2006 2197 annexe ch. 144 4301, 2007 681 annexe ch. I 4]. Voir actuellement la LF du 6 oct. 2006 sur la politique régionale (RS 901.0).
 [^82]: RS 642.14
-[^83]: [RO 1996 1918, 2001 1911, 2006 2197 annexe ch. 144 4301, 2007 681 annexe ch. I 4]. Voir actuellement la LF du 6 oct. 2006 sur la politique régionale (RS 901.0).
-[^84]: RS 642.14
