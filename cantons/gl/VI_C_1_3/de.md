@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI C/1/3"
 title: "Verordnung über die Pauschalierung von Berufsauslagen bei unselbstständiger Erwerbstätigkeit und Gewinnungskosten bei Nebenerwerbstätigkeit"
 lang: "de"
-version: "2016-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/1/3/versions/1902/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/1/3/versions/2596/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7598"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Pauschalierung von Berufsauslagen bei unselbstständiger Er
 
 (Berufskostenverordnung, BKV)
 
-Vom 21.11.2000 (Stand 01.09.2016)
+Vom 21.11.2000 (Stand 01.01.2026)
 
 Der Regierungsrat,
 
@@ -102,7 +102,7 @@ verordnet:
 |---|---|---|
 | Fahrräder, Motorfahrräder, Motorräder mit gelbem Kontrollschild | im Jahr | 700 Fr. |
 | Motorräder mit weissem Kontrollschild | pro Fahrkilometer | 0.40 Fr. |
-| Autos | pro Fahrkilometer | 0.70 Fr. |
+| Autos | pro Fahrkilometer | 0.75 Fr. \* |
 
 Vorbehalten bleibt Artikel 4 Absatz 4 (Abstufung im Verhältnis zur Fahrleistung, Beschränkung für Hin- und Rückfahrt über Mittag auf den vollen Abzug für auswärtige Verpflegung).
 
@@ -145,6 +145,7 @@ Der gekürzte Abzug ist anzuwenden, wenn für eine der beiden täglichen Hauptma
 | 25.11.2014 | 01.01.2015 | Art. A1-4 | eingefügt | SBE 2014 66 |
 | 30.08.2016 | 01.09.2016 | Erlasstitel | geändert | SBE 2016 24 |
 | 30.08.2016 | 01.09.2016 | Art. 7 | aufgehoben | SBE 2016 24 |
+| 30.09.2025 | 01.01.2026 | Art. A1-1 Abs. 1, Tabelle, "Autos" / "Pauschale" | geändert | SBE 2025 35 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -159,6 +160,7 @@ Der gekürzte Abzug ist anzuwenden, wenn für eine der beiden täglichen Hauptma
 | Art. 7 | 30.08.2016 | 01.09.2016 | aufgehoben | SBE 2016 24 |
 | Titel A1. | 25.11.2014 | 01.01.2015 | eingefügt | SBE 2014 66 |
 | Art. A1-1 | 25.11.2014 | 01.01.2015 | eingefügt | SBE 2014 66 |
+| Art. A1-1 Abs. 1, Tabelle, "Autos" / "Pauschale" | 30.09.2025 | 01.01.2026 | geändert | SBE 2025 35 |
 | Art. A1-2 | 25.11.2014 | 01.01.2015 | eingefügt | SBE 2014 66 |
 | Art. A1-3 | 25.11.2014 | 01.01.2015 | eingefügt | SBE 2014 66 |
 | Art. A1-4 | 25.11.2014 | 01.01.2015 | eingefügt | SBE 2014 66 |
