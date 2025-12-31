@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "611.11"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2024-06-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/611.11/versions/2827/show_as_json"
+version: "2026-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/611.11/versions/2936/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17573"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzhaushaltsverordnung
 
 (FHV)
 
-vom 30.04.2024 (Stand 01.06.2024)
+vom 30.04.2024 (Stand 01.01.2026)
 
 # 1. Allgemeine Bestimmungen
 
@@ -230,10 +230,10 @@ vom 30.04.2024 (Stand 01.06.2024)
 
 ###### § 27 Spezialfinanzierung Swisslos
 
-<sup>1</sup> Der kantonale Anteil am Ertrag der Swisslos Interkantonale Landeslotterie wird wie folgt aufgeteilt:
+<sup>1</sup> Der kantonale Anteil am Reingewinn der Swisslos Interkantonale Landeslotterie wird wie folgt aufgeteilt: \*
 
-- 1. 75 % an den Lotteriefonds
-- 2. 25 % an den Sportfonds
+- 1. \* 70 % an den Lotteriefonds
+- 2. \* 30 % an den Sportfonds
 
 ###### § 28 Vorfinanzierungen
 
@@ -412,5 +412,8 @@ vom 30.04.2024 (Stand 01.06.2024)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 30.04.2024 | 01.06.2024 | Erstfassung | 19/2024​ |
+| § 27 Abs. 1 | 12.08.2025 | 01.01.2026 | geändert | 33/2025 |
+| § 27 Abs. 1, 1. | 12.08.2025 | 01.01.2026 | geändert | 33/2025 |
+| § 27 Abs. 1, 2. | 12.08.2025 | 01.01.2026 | geändert | 33/2025 |
 
 [^1]: RB 611.1
