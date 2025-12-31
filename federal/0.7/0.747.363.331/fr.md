@@ -4,8 +4,8 @@ sr: "0.747.363.331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321"
 title: "Protocole de 1978 du 17 février 1978 relatif à la Convention internationale de 1974 pour la sauvegarde de la vie humaine en mer"
 lang: "fr"
-version: "2025-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20250225/fr/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20250225-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocole de 1978<br>relatif à la Convention internationale de 1974<br>pour la 
 
 Conclu à Londres le 17 février 1978<br>Instrument d’adhésion déposé par la Suisse le 1<sup>er</sup> avril 1982<br>Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 1982
 
-(État le 25 février 2025)
+(État le 1<sup>er</sup> janvier 2026)
 
 Les Parties au présent Protocole,
 
@@ -249,5 +249,5 @@ Champ d’application le 25 février 2025
 | * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & listes de code, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 25 nov. 1981 au 30 juin 1997, le protocole était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, <br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> Du 24 août 1999 au 19 déc. 1999, le protocole était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 10 déc. 1999, le protocole est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
 
 [^1]: RS 0.747.363.33
-[^2]: Cette annexe et ses amendements ne sont pas publiés au RO (RO 1987 930; 1993 2514; 2024 618). Le texte des amendements peut être consulté en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx. Le texte français ainsi qu’une version consolidée en anglais peut être consulté auprès de l’Office suisse de la navigation maritime, Elisabethenstrasse 31, 4010 Bâle.
+[^2]: Cette annexe et ses amendements ne sont pas publiés au RO (RO 1987 930; 1993 2514; 2024 618; 2025 847). Le texte des amendements peut être consulté en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . Le texte français ainsi qu’une version consolidée en anglais peut être consulté auprès de l’Office suisse de la navigation maritime, Elisabethenstrasse 33, 4010 Bâle.
 [^3]: RS 0.120

@@ -4,8 +4,8 @@ sr: "0.747.363.331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321"
 title: "Protokoll von 1978 vom 17. Februar 1978 zu dem Internationalen Übereinkommen vom 1974 zum Schutz des menschlichen Lebens auf See"
 lang: "de"
-version: "2025-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20250225/de/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20250225-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll von 1978 <br>zu dem Internationalen Übereinkommen von 1974 <br>zum Sc
 
 Abgeschlossen in London am 17. Februar 1978 <br>Schweizerische Beitrittsurkunde hinterlegt am 1. April 1982 <br>In Kraft getreten für die Schweiz am 1. Juli 1982
 
-(Stand am 25. Februar 2025)
+(Stand am 1. Januar 2026)
 
 Die Vertragsparteien dieses Protokolls
 
@@ -250,5 +250,5 @@ Geltungsbereich am 25. Februar 2025
 | <sup>b</sup> Vom 24. Aug. 1999 bis zum 19. Dez. 1999 war das Protokoll auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der <br>chinesischen Erklärung vom 10. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
 
 [^1]: SR 0.747.363.33
-[^2]: Diese Anlage und ihre Änderungen sind in der AS nicht veröffentlicht (AS 1987 930; 1993 2514; 2024 618). Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrts-Organisation (IMO): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx eingesehen werden. Die französischen Texte sowie eine konsolidierte englische Version können beim Schweizerischen Seeschifffahrtsamt, Elisabethenstrasse 31, 4010 Basel eingesehen werden.
+[^2]: Diese Anlage und ihre Änderungen sind in der AS nicht veröffentlicht (AS 1987 930; 1993 2514; 2024 618; 2025 847). Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrts-Organisation (IMO): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx eingesehen werden. Die französischen Texte sowie eine konsolidierte englische Version können beim Schweizerischen Seeschifffahrtsamt, Elisabethenstrasse 33, 4010 Basel eingesehen werden.
 [^3]: SR 0.120
