@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.16"
 title: "Verordnung über das Schulgeld und die Einschreibegebühr an den Schulen der Sekundarstufe 2"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.16/versions/7291/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.16/versions/8349/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6178"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant les écolages et les taxes d'inscription des écoles du secondaire du deuxième degré
 
-du 27.06.1995 (version entrée en vigueur le 01.02.2022)
+du 27.06.1995 (version entrée en vigueur le 01.01.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -37,9 +37,9 @@ Arrête:
 
 ###### Art. 2 Ecolages – Parents domiciliés dans le canton
 
-<sup>1</sup> Pour les élèves fréquentant les écoles précitées et dont les parents sont domiciliés dans le canton de Fribourg, l'écolage annuel est fixé à 375 francs et à 1200 francs pour le cours préparatoire à l'examen complémentaire permettant l'accès aux hautes écoles universitaires.
+<sup>1</sup> Pour les élèves fréquentant les écoles précitées et dont les parents sont domiciliés dans le canton de Fribourg, l'écolage annuel est fixé à 400 francs et à 1200 francs pour le cours préparatoire à l'examen complémentaire permettant l'accès aux hautes écoles universitaires.
 
-<sup>2</sup> Pour les élèves dont les parents sont domiciliés dans le canton de Fribourg et qui fréquentent, moyennant une prise en charge financière par la Direction de la formation et des affaires culturelles, une école extracantonale, un écolage annuel de 375 francs pour les formations du secondaire du deuxième degré et de 1200 francs pour les passerelles entre le secondaire du deuxième degré et le tertiaire est perçu.
+<sup>2</sup> Pour les élèves dont les parents sont domiciliés dans le canton de Fribourg et qui fréquentent, moyennant une prise en charge financière par la Direction de la formation et des affaires culturelles, une école extracantonale, un écolage annuel de 400 francs pour les formations du secondaire du deuxième degré et de 1200 francs pour les passerelles entre le secondaire du deuxième degré et le tertiaire est perçu.
 
 ###### Art. 3 Ecolages – Parents domiciliés dans un canton conventionné
 
@@ -119,6 +119,8 @@ BL/AGS 1995 f 263 / d 264
 | 04.03.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_026 |
 | 04.03.2022 | Art. 2 al. 2 | modifié | 01.02.2022 | 2022_026 |
 | 04.03.2022 | Art. 7 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 15.12.2025 | Art. 2 al. 1 | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 al. 2 | modifié | 01.01.2026 | 2025_109 |
 
 # Tableau des modifications – Par article
 
@@ -137,8 +139,10 @@ BL/AGS 1995 f 263 / d 264
 | Art. 2 | modifié | 08.06.2010 | 01.06.2010 | 2010_065 |
 | Art. 2 | modifié | 13.12.2011 | 01.04.2012 | 2011_141 |
 | Art. 2 | modifié | 27.08.2013 | 01.01.2014 | 2013_067 |
+| Art. 2 al. 1 | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
 | Art. 2 al. 2 | introduit | 15.01.2019 | 01.01.2019 | 2019_001 |
 | Art. 2 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 2 al. 2 | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
 | Art. 3 | modifié | 30.09.2003 | 01.09.2004 | 2003_120 |
 | Art. 3 | modifié | 08.06.2010 | 01.06.2010 | 2010_065 |
 | Art. 4 | modifié | 30.09.2003 | 01.09.2004 | 2003_120 |
