@@ -4,8 +4,8 @@ sr: "412.101.221.95"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/615"
 title: "Verordnung des SBFI vom 14. August 2013 über die berufliche Grundbildung Schreinerin/Schreiner mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/615/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2013-615-20240401-de-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/615/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2013-615-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Schreinerin/Schreiner <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 14. August 2013 (Stand am 1. April 2024)
+vom 14. August 2013 (Stand am 1. Januar 2026)
 
 | 30513 | Schreinerin EFZ/Schreiner EFZ Ebéniste CFC/Menuisière/Menuisier CFC Falegname AFC |
 |---|---|
@@ -178,7 +178,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 9 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
@@ -270,7 +270,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
   - 2. Ausnahmsweise als vorgegebene praktische Arbeit (VPA) im Umfang von 12–16 Stunden. Die zuständige kantonale Behörde entscheidet im Einzelfall auf begründeten Antrag des Lehrbetriebs. Voraussetzung ist, dass die Prüfungsbehörde Aufgaben zur Verfügung stellt. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - c. Berufskenntnisse, im Umfang von 3 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
 - d. Produktionsunterlagen im Umfang von 3 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
-- e. Allgemeinbildung. Dieser Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- e. Allgemeinbildung. Dieser Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -382,10 +382,10 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 20. Dezember 2001[^10] über die Ausbildung und die Lehrabschlussprüfung Schreinerin oder Schreiner (Möbel/Innenausbau) und Schreinerin oder Schreiner (Bau/Fenster);
-- b. der Lehrplan vom 20. Dezember 2001[^11] für den beruflichen Unterricht Schreinerin oder Schreiner (Möbel/Innenausbau) und Schreinerin oder Schreiner (Bau/Fenster);
-- c. das Reglement vom 11. Juni 1981[^12] über die Ausbildung und die Lehrabschlussprüfung Wagner;
-- d. der Lehrplan vom 28. Mai 1979[^13] für den beruflichen Unterricht Schreiner;
+- a. das Reglement vom 20. Dezember 2001[^12] über die Ausbildung und die Lehrabschlussprüfung Schreinerin oder Schreiner (Möbel/Innenausbau) und Schreinerin oder Schreiner (Bau/Fenster);
+- b. der Lehrplan vom 20. Dezember 2001[^13] für den beruflichen Unterricht Schreinerin oder Schreiner (Möbel/Innenausbau) und Schreinerin oder Schreiner (Bau/Fenster);
+- c. das Reglement vom 11. Juni 1981[^14] über die Ausbildung und die Lehrabschlussprüfung Wagner;
+- d. der Lehrplan vom 28. Mai 1979[^15] für den beruflichen Unterricht Schreiner;
 - e. das Reglement des Erziehungsrats des Kantons Luzern vom 4. Februar 1994 über die Ausbildung und die Lehrabschlussprüfung Skibauerin/Skibauer;
 - f. der Lehrplan des Erziehungsrats des Kantons Luzern vom 4. Februar 1994 für den beruflichen Unterricht Skibauerin/Skibauer.
 
@@ -421,8 +421,10 @@ Es werden aufgehoben:
 [^6]: Fassung gemäss Ziff. II 143 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: SR 412.101.241
-[^9]: SR 412.101.241
-[^10]: BBl 2002 4679
-[^11]: BBl 2002 4679
-[^12]: BBl 1981 1114
-[^13]: BBl 1991 1115
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^12]: BBl 2002 4679
+[^13]: BBl 2002 4679
+[^14]: BBl 1981 1114
+[^15]: BBl 1991 1115

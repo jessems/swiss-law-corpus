@@ -4,8 +4,8 @@ sr: "412.101.221.95"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/615"
 title: "Ordonnance du SEFRI du 14 août 2013 sur la formation professionnelle initiale d'ébéniste/menuisière/menuisier avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/615/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2013-615-20240401-fr-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/615/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-615-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’ébéniste/menuisière/menuisier avec certificat fédéral de capacité (CFC)[^1]*
 
-du 14 août 2013 (État le 1<sup>er</sup> avril 2024)
+du 14 août 2013 (État le 1<sup>er</sup> janvier 2026)
 
 | 30513 | Ébéniste CFC/Menuisière/Menuisier CFC Schreinerin EFZ/Schreiner EFZ Falegname AFC |
 |---|---|
@@ -178,7 +178,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -270,7 +270,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
   - 2. à titre exceptionnel, travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 12 à 16 heures. L’autorité cantonale compétente décide au cas par cas d’entériner ou non la demande de l’entreprise formatrice. Cette possibilité n’est offerte que si le sujet d’examen est soumis à l’autorité de contrôle. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides.
 - c. connaissances professionnelles d’une durée de 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou un examen écrit et un examen oral. Si un examen oral est organisé, il dure 1 heure au maximum.
 - d. documents de production d’une durée de 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale.
-- e. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+- e. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^11] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -382,10 +382,10 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 20 décembre 2001 concernant l’apprentissage et l’examen de fin d’apprentissage d’ébéniste/de menuisière/menuisier[^11];
-- b. le programme d’enseignement professionnel du 20 décembre 2001 pour les ébénistes et les menuisières/menuisiers[^12].
-- c. le règlement du 11 juin 1981 concernant l’apprentissage et l’examen de fin d’apprentissage de charron[^13];
-- d. le programme d’enseignement professionnel du 28 mai 1979 pour les charrons[^14];
+- a. le règlement du 20 décembre 2001 concernant l’apprentissage et l’examen de fin d’apprentissage d’ébéniste/de menuisière/menuisier[^13];
+- b. le programme d’enseignement professionnel du 20 décembre 2001 pour les ébénistes et les menuisières/menuisiers[^14].
+- c. le règlement du 11 juin 1981 concernant l’apprentissage et l’examen de fin d’apprentissage de charron[^15];
+- d. le programme d’enseignement professionnel du 28 mai 1979 pour les charrons[^16];
 - e. le règlement du 4 février 1994 du Conseil de l’instruction publique du canton de Lucerne concernant l’apprentissage et l’examen de fin d’apprentissage de constructeur de ski;
 - f. le programme d’enseignement professionnel du Conseil de l’instruction publique du canton de Lucerne du 4 février 1994 pour les constructeurs de ski.
 
@@ -421,9 +421,11 @@ Sont abrogés:
 [^6]: Nouvelle teneur selon le ch. I 143 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Nouvelle teneur selon le ch. II 143 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^9]: RS 412.101.241
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
 [^10]: RS 412.101.241
-[^11]: FF 2002 4354
-[^12]: FF 2002 4354
-[^13]: FF 1981 1114
-[^14]: FF 1981 1115
+[^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^12]: RS 412.101.241
+[^13]: FF 2002 4354
+[^14]: FF 2002 4354
+[^15]: FF 1981 1114
+[^16]: FF 1981 1115

@@ -4,8 +4,8 @@ sr: "412.101.221.95"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/615"
 title: "Ordinanza della SEFRI del 14 agosto 2013 sulla formazione professionale di base Falegname con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/615/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2013-615-20240401-it-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/615/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2013-615-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Falegname <br>con attestato federale di capacità (AFC)
 
-del 14 agosto 2013 (Stato 1° aprile 2024)
+del 14 agosto 2013 (Stato 1° gennaio 2026)
 
 | 30513 | Falegname AFC Schreinerin EFZ/Schreiner EFZ Ebéniste CFC/Menuisière/Menuisier CFC |
 |---|---|
@@ -178,7 +178,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -270,7 +270,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
   - 2. eccezionalmente sotto forma di lavoro pratico prestabilito (LPP) della durata di 12–16 ore. L’autorità cantonale competente decide nei singoli casi su esplicita richiesta dell’azienda di tirocinio. Ciò presuppone che l’autorità d’esame metta dei compiti a disposizione. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - c. «conoscenze professionali», della durata di tre ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di un’ora;
 - d. «conoscenze professionali», della durata di tre ore. L’esame ha luogo verso la fine della formazione professionale di base.
-- e. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- e. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 9 aprile 2025[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^11].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -382,10 +382,10 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 20 dicembre 2001[^10] concernente il tirocinio e l’esame finale di tirocinio per falegname (mobili/arredamenti interni) e falegname (costruzione/finestre);
-- b. il programma del 20 dicembre 2001[^11] per l’insegnamento professionale dei falegnami (mobili/arredamenti interni) e dei falegnami (costruzione/ finestre);
-- c. il regolamento dell’11 giugno 1981[^12] concernente il tirocinio e l’esame finale di tirocinio per falegnami da carri;
-- d. il programma del 28 maggio 1979[^13] per l’insegnamento professionale dei falegnami;
+- a. il regolamento del 20 dicembre 2001[^12] concernente il tirocinio e l’esame finale di tirocinio per falegname (mobili/arredamenti interni) e falegname (costruzione/finestre);
+- b. il programma del 20 dicembre 2001[^13] per l’insegnamento professionale dei falegnami (mobili/arredamenti interni) e dei falegnami (costruzione/ finestre);
+- c. il regolamento dell’11 giugno 1981[^14] concernente il tirocinio e l’esame finale di tirocinio per falegnami da carri;
+- d. il programma del 28 maggio 1979[^15] per l’insegnamento professionale dei falegnami;
 - e. il regolamento del Consiglio dell’educazione del Cantone Lucerna del 4 febbraio 1994 concernente il tirocinio e l’esame finale di tirocinio per costruttori di sci;
 - f. il programma del Consiglio dell’educazione del Cantone Lucerna 4 febbraio 1994 per l’insegnamento professionale dei costruttori di sci.
 
@@ -421,8 +421,10 @@ Sono abrogati:
 [^6]: Nuovo testo giusta il n. II 143 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: RS 412.101.241
-[^10]: FF 2002 4169
-[^11]: FF 2002 4169
-[^12]: FF 1981 1050
-[^13]: FF 1991 1115
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: RS 412.101.241
+[^11]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^12]: FF 2002 4169
+[^13]: FF 2002 4169
+[^14]: FF 1981 1050
+[^15]: FF 1991 1115
