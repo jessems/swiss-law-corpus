@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/579"
 title: "Ordinanza della SEFRI del 4 ottobre 2024 sulla formazione professionale di base Addetta di gastronomia standardizzata CFP / Addetto di gastronomia standardizzata CFP"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/579/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2024-579-20250101-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/579/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2024-579-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Addetta di gastronomia standardizzata CFP / <br>Addetto di gastronomia standardizzata CFP
 
-del 4 ottobre 2024 (Stato 1° gennaio 2025)
+del 4 ottobre 2024 (Stato 1° gennaio 2026)
 
 | 79012 | Addetta di gastronomia standardizzata CFP /<br>Addetto di gastronomia standardizzata CFP Systemgastronomiepraktikerin EBA / <br>Systemgastronomiepraktiker EBA Employée en restauration de système AFP /<br>Employé en restauration de système AFP |
 |---|---|
@@ -119,7 +119,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>3</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>4</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>4</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^5].
 
 <sup>5</sup> La lingua d’insegnamento è la lingua nazionale nella variante standard del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -144,7 +144,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^5] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^6] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -255,9 +255,8 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 3 | Vendita di prodotti e assistenza ai clienti | 20 % |
 | 4 | Colloquio professionale | 20 % |
 
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
-
-<sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^8].
+- [tab] <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
 ###### Art. 20 Superamento della procedura di qualificazione, calcolo e ponderazione delle note
 
@@ -372,5 +371,7 @@ Essa svolge in particolare i compiti seguenti:
 [^2]: RS 412.101
 [^3]: RS 822.115
 [^4]: RS 412.101.241
-[^5]: Il piano del 4 ott. 2024 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^6]: RS 412.101.241
+[^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^6]: Il piano del 4 ott. 2024 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^7]: RS 412.101.241
+[^8]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
