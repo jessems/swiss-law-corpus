@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/853"
 title: "Verordnung des SBFI vom 20. Dezember 2022 über die berufliche Grundbildung Netzelektrikerin/Netzelektriker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/853/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2022-853-20240401-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/853/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2022-853-20260101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,14 +12,14 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Netzelektrikerin/Netzelektriker <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 20. Dezember 2022 (Stand am 1. April 2024)
+vom 20. Dezember 2022 (Stand am 1. Januar 2026)
 
 | 47421 | Netzelektrikerin EFZ / Netzelektriker EFZ Electricienne de réseau CFC / Electricien de réseau CFC Elettricista per reti di distribuzione AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1] ,<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
 verordnet:
 
@@ -149,7 +149,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulorts. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -182,7 +182,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -195,7 +195,8 @@ Der Bildungsplan hat folgenden Inhalt:
   - 3. dem Anforderungsniveau des Berufes.
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus.
 - c. Er bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
-- [tab] <sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität mit Angabe der Bezugsquelle.
+
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität mit Angabe der Bezugsquelle.
 
 # 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner<br>und Höchstzahl der Lernenden im Betrieb
 
@@ -245,13 +246,13 @@ Die Berufsfachschule dokumentiert die Leistungen der lernenden Person in den unt
 
 ###### Art. 15 Leistungsdokumentation in den überbetrieblichen Kursen
 
-<sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in Form je eines Kompetenznachweises für die Kurse wie folgt:
+<sup>1</sup>
 
-Schwerpunkt Energie: Kurse 3, 5, 6, 7, 9 und 10;
+Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in Form je eines Kompetenznachweises für die Kurse wie folgt:
 
-Schwerpunkt Telekommunikation: Kurse 2, 3, 5, 6, 7, 8, 9 und 10;
-
-Schwerpunkt Fahrleitungen: Kurse 3, 7, 8 und 9.
+- a. Schwerpunkt Energie: Kurse 3, 5, 6, 7, 9 und 10;
+- b. Schwerpunkt Telekommunikation: Kurse 2, 3, 5, 6, 7, 8, 9 und 10;
+- <sup>c.</sup> Schwerpunkt Fahrleitungen: Kurse 3, 7, 8 und 9.
 
 <sup>2</sup> Die Kompetenznachweise werden in Noten ausgedrückt. Diese fliessen in die Berechnung der Erfahrungsnote ein.
 
@@ -291,7 +292,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 1 | Vorbereiten von Netzinfrastrukturarbeiten Bauen von Netzinfrastrukturen Montieren, Anschliessen und Demontieren von Netzinfrastrukturkomponenten Instandhalten und Betreiben von Netzinfrastrukturen Abschliessen von Netzinfrastrukturarbeiten | 80 % |
 | 2 | Fachgespräch | 20 % |
 
-- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^10].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -374,12 +375,12 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität fürNetzelekt
 - e. 1 bis 2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
 - f. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.
 
-<sup>2</sup> Für die Zusammensetzung gilt überdies:
+<sup>2</sup>
 
-a. Eine paritätische Vertretung beider Geschlechter ist anzustreben.
+Für die Zusammensetzung gilt überdies:
 
-b. Die Sprachregionen müssen gebührend vertreten sein.
-
+- a. Eine paritätische Vertretung beider Geschlechter ist anzustreben.
+- b. Die Sprachregionen müssen gebührend vertreten sein.
 - c. Die Schwerpunkte müssen vertreten sein.
 
 <sup>3</sup> Die Kommission konstituiert sich selbst.
@@ -395,16 +396,19 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Trägerschaft und Organisation der überbetrieblichen Kurse
 
-- [tab] <sup>1</sup> Trägerin für die überbetrieblichen Kurse ist die Trägerschaft Berufsbildung Netzelektriker/in.
-- [tab] <sup>2</sup> Die Kantone können die Durchführung der überbetrieblichen Kurse unter Mitwirkung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft übertragen, namentlich wenn die Qualität oder die Durchführung der überbetrieblichen Kurse nicht mehr gewährleistet ist.
-- [tab] <sup>3</sup> Sie regeln mit der Trägerschaft die Organisation und die Durchführung der überbetrieblichen Kurse.
-- [tab] <sup>4</sup> Die zuständigen Behörden der Kantone haben jederzeit Zutritt zu den Kursen.
+<sup>1</sup> Trägerin für die überbetrieblichen Kurse ist die Trägerschaft Berufsbildung Netzelektriker/in.
+
+<sup>2</sup> Die Kantone können die Durchführung der überbetrieblichen Kurse unter Mitwirkung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft übertragen, namentlich wenn die Qualität oder die Durchführung der überbetrieblichen Kurse nicht mehr gewährleistet ist.
+
+<sup>3</sup> Sie regeln mit der Trägerschaft die Organisation und die Durchführung der überbetrieblichen Kurse.
+
+<sup>4</sup> Die zuständigen Behörden der Kantone haben jederzeit Zutritt zu den Kursen.
 
 # 11. Abschnitt: Schlussbestimmungen
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 30. Mai 2013<sup>[^9]</sup> über die berufliche Grundbildung Netzelektrikerin/Netzelektriker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 30. Mai 2013<sup>[^11]</sup> über die berufliche Grundbildung Netzelektrikerin/Netzelektriker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -424,6 +428,8 @@ Diese Verordnung tritt am 1. Februar 2023 in Kraft.
 [^4]: SR 822.115
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
-[^7]: Der Bildungsplan vom 20. Dezember 2022 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^8]: SR 412.101.241
-[^9]: [AS 2013 2395; 2017 7331 Ziff. I 142 und II 142]
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^8]: Der Bildungsplan vom 20. Dezember 2022 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^9]: SR 412.101.241
+[^10]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^11]: [AS 2013 2395; 2017 7331 Ziff. I 142 und II 142]
