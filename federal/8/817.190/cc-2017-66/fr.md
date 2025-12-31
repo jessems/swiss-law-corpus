@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/66"
 title: "Ordonnance du 16 décembre 2016 concernant l'abattage d'animaux et le contrôle des viandes (OAbCV)"
 short: "OAbCV"
 lang: "fr"
-version: "2025-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20251016/fr/xml/fedlex-data-admin-ch-eli-cc-2017-66-20251016-fr-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-66-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant l’abattage d’animaux et le contrôle des viandes
 
 (OAbCV)
 
-du 16 décembre 2016 (État le 16 octobre 2025)
+du 16 décembre 2016 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -436,17 +436,17 @@ Quiconque livre des animaux à l’abattage doit remettre à l’attention des o
 La déclaration sanitaire pour la volaille domestique doit être faite entre 72 et 12 heures avant l’abattage et comprendre en outre les indications suivantes:
 
 - a. les informations relatives à la chaîne alimentaire visées à l’art. 22, al. 1;
-- b.[^64] les nom et adresse du détenteur d’animaux ainsi que le numéro REE de l’unité d’élevage visé à l’art. 3, al. 2, let. c, de l’ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements[^65] ou le numéro BDTA de l’unité d’élevage visé à l’art. 15, al. 1, de l’ordonnance du 3 novembre 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux <br> (OId-BDTA)[^66];
+- b.[^64] le nom et l’adresse du détenteur d’animaux ainsi que le numéro BDTA ou REE de l’unité d’élevage (art. 3, al. 2, let. c, de l’ordonnance du 30 juin 1993 sur le registre des entreprises et des établissements[^65]);
 - c. le nom et l’adresse de l’abattoir ainsi que la date d’abattage prévue;
 - d. le nombre d’animaux destinés à l’abattage et leur âge;
 - e. la date d’installation dans le parc avicole et le nombre d’animaux introduits;
 - f. la date de sortie du parc avicole et le nombre d’animaux sortis;
 - g. le taux de mortalité pendant l’engraissement;
-- h.[^67] le résultat de l’analyse des échantillons prélevés par le détenteur de volaille domestique pour le dépistage des infections à *Salmonella*prescrit par l’art. 257*a*, al. 1, let. c, OFE[^68].
+- h.[^66] le résultat de l’analyse des échantillons prélevés par le détenteur de volaille domestique pour le dépistage des infections à *Salmonella*prescrit par l’art. 257*a*, al. 1, let. c, OFE[^67].
 
 <sup>4</sup> La survenue d’événements particuliers durant la période comprise entre l’envoi de la déclaration sanitaire et l’arrivée des animaux à l’abattoir doit être déclarée oralement aux organes de contrôle des viandes.
 
-<sup>5</sup> Dans les cas où un document d’accompagnement est prescrit par l’art. 12 OFE, la déclaration sanitaire effectuée par le détenteur doit figurer sur ce document, et sur le passeport équin pour les animaux de l’espèce équine. Pour les animaux de l’espèce équine qui sont abattus avant le 31 décembre de leur année de naissance, ces indications doivent figurer dans la confirmation d’enregistrement visée à l’art. 27, al. 2, Old-BDTA.[^69]
+<sup>5</sup> Dans les cas où un document d’accompagnement est prescrit par l’art. 12 OFE, la déclaration sanitaire effectuée par le détenteur doit figurer sur ce document, et sur le passeport équin pour les animaux de l’espèce équine. Pour les animaux de l’espèce équine qui sont abattus avant le 31 décembre de leur année de naissance, ces indications doivent figurer dans la confirmation d’enregistrement visée à l’art. 27, al. 2, Old-BDTA.[^68]
 
 ###### Art. 25 Contrôle à l’arrivée
 
@@ -486,7 +486,7 @@ La personne responsable:
 
 ## Section 1 Contrôle des animaux avant l’abattage
 
-###### Art. 27[^70] Objet du contrôle avant l’abattage
+###### Art. 27[^69] Objet du contrôle avant l’abattage
 
 <sup>1</sup> Le bétail de boucherie, le gibier d’élevage et les oiseaux coureurs doivent être contrôlés avant leur abattage.
 
@@ -505,13 +505,13 @@ Le DFI règle:
 
 ###### Art. 28 Animaux contrôlés dans le troupeau de provenance
 
-<sup>1</sup> Le contrôle avant l’abattage du bétail de boucherie, de la volaille domestique, des lapins domestiques, du gibier d’élevage et des oiseaux coureurs peut être effectué dans le troupeau de provenance.[^71]
+<sup>1</sup> Le contrôle avant l’abattage du bétail de boucherie, de la volaille domestique, des lapins domestiques, du gibier d’élevage et des oiseaux coureurs peut être effectué dans le troupeau de provenance.[^70]
 
-<sup>1bis</sup> L’examen de bétail de boucherie accidenté ou malade dans l’exploitation peut être effectué par le vétérinaire du troupeau. L’aptitude à l’abattage et l’aptitude au transport doivent être évaluées et confirmées sur le certificat sanitaire.[^72]
+<sup>1bis</sup> L’examen de bétail de boucherie accidenté ou malade dans l’exploitation peut être effectué par le vétérinaire du troupeau. L’aptitude à l’abattage et l’aptitude au transport doivent être évaluées et confirmées sur le certificat sanitaire.[^71]
 
-<sup>2</sup> Lorsque le contrôle des animaux avant l’abattage a lieu dans le troupeau de provenance, il doit être attesté au moyen d’un certificat sanitaire.[^73]
+<sup>2</sup> Lorsque le contrôle des animaux avant l’abattage a lieu dans le troupeau de provenance, il doit être attesté au moyen d’un certificat sanitaire.[^72]
 
-<sup>3</sup> Après le contrôle, les animaux doivent être transportés à l’abattoir sans entrer en contact avec des animaux non contrôlés ni durant le transport, ni à l’abattoir. Ils doivent être abattus dans les trois jours suivant le contrôle avant l’abattage. À l’abattoir, une vérification d’identité et un contrôle sommaire avant l’abattage suffisent.[^74]
+<sup>3</sup> Après le contrôle, les animaux doivent être transportés à l’abattoir sans entrer en contact avec des animaux non contrôlés ni durant le transport, ni à l’abattoir. Ils doivent être abattus dans les trois jours suivant le contrôle avant l’abattage. À l’abattoir, une vérification d’identité et un contrôle sommaire avant l’abattage suffisent.[^73]
 
 <sup>4</sup> Lorsque les animaux n’ont pas été abattus dans les trois jours suivant la délivrance du certificat sanitaire, ils doivent être réexaminés et un nouveau certificat sanitaire doit être délivré. Si les animaux sont déjà en route pour l’abattoir, un nouveau contrôle des animaux avant l’abattage doit être effectué à l’abattoir.
 
@@ -519,19 +519,19 @@ Le DFI règle:
 
 ## Section 2 Contrôle des viandes
 
-###### Art. 29 Objet du contrôle des viandes[^75]
+###### Art. 29 Objet du contrôle des viandes[^74]
 
-<sup>1</sup> Le contrôle des viandes doit intervenir rapidement après l’abattage et avant la transformation ultérieure.[^76]
+<sup>1</sup> Le contrôle des viandes doit intervenir rapidement après l’abattage et avant la transformation ultérieure.[^75]
 
-<sup>2</sup> S’agissant du bétail de boucherie, du gibier d’élevage et des oiseaux coureurs, chaque carcasse doit être soumise au contrôle. Le contrôle des viandes de la volaille domestique et des lapins domestiques doit intervenir rapidement après l’abattage et peut être effectué par sondage sur un certain nombre d’animaux par troupeau.[^77]
+<sup>2</sup> S’agissant du bétail de boucherie, du gibier d’élevage et des oiseaux coureurs, chaque carcasse doit être soumise au contrôle. Le contrôle des viandes de la volaille domestique et des lapins domestiques doit intervenir rapidement après l’abattage et peut être effectué par sondage sur un certain nombre d’animaux par troupeau.[^76]
 
-<sup>2bis</sup> En cas d’abattage occasionnel, le contrôle des viandes peut être effectué par sondage.[^78]
+<sup>2bis</sup> En cas d’abattage occasionnel, le contrôle des viandes peut être effectué par sondage.[^77]
 
 <sup>3</sup> Le contrôle des viandes visé aux art. 12 et 20, al. 4, doit être effectué, dans tous les cas, dans un établissement de traitement du gibier. Le vétérinaire officiel compétent peut contrôler tout le gibier sauvage destiné au processus d’abattage ainsi que les déclarations émises pour ces animaux.
 
 <sup>4</sup> Si du gibier sauvage est présenté à un vétérinaire officiel pour le contrôle des viandes et que toutes les conditions définies par le DFI en vertu de l’art. 38, al. 3, ne sont pas remplies, le certificat délivré par la personne qualifiée sur la base du formulaire établi par le DFI en vertu de l’art. 40 est déterminant pour les points manquants.
 
-###### Art. 30 Contrôle des viandes[^79]
+###### Art. 30 Contrôle des viandes[^78]
 
 <sup>1</sup>
 
@@ -540,13 +540,13 @@ Lors du contrôle des viandes, les carcasses et les parties dont le contrôle es
 - a. les altérations qui pourraient mettre en danger la santé humaine ou qui sont répugnantes;
 - b. les maladies, notamment les épizooties;
 - c. le matériel à risque spécifié incomplètement enlevé;
-- d.[^80] les parasites;
-- e.[^81] …
+- d.[^79] les parasites;
+- e.[^80] …
 - f. les souillures.
 
 <sup>2</sup> Le DFI règle l’exécution du contrôle des viandes et la manière dont la salubrité doit être confirmée.
 
-###### Art. 30a[^82] Contrôle des viandes élargi
+###### Art. 30a[^81] Contrôle des viandes élargi
 
 <sup>1</sup> Si, lors du contrôle des viandes, il y a des signes laissant supposer un risque pour la santé humaine ou animale ou une atteinte au bien-être de l’animal de son vivant, un contrôle des viandes élargi de la carcasse et des parties de celles-ci est effectué.
 
@@ -562,7 +562,7 @@ Des échantillons pour des analyses de laboratoire sont à prélever:
 - b. lorsque la présence de substances interdites ou de substances en des concentrations dépassant les valeurs maximales prescrites est suspectée;
 - c. pour le diagnostic des épizooties et des zoonoses;
 - d. dans le cadre des contrôles généraux par sondage;
-- e.[^83] pour la surveillance du cheptel suisse conformément à l’art. 76*a*de l’ordonnance du 27 juin 1995 sur les épizooties[^84].
+- e.[^82] pour la surveillance du cheptel suisse conformément à l’art. 76*a*de l’ordonnance du 27 juin 1995 sur les épizooties[^83].
 
 <sup>2</sup>
 
@@ -590,7 +590,7 @@ Des échantillons en vue de l’examen de recherche des trichinelles doivent êt
 
 <sup>1</sup>
 
-À la fin du contrôle des viandes, sont déclarés propres à la consommation les carcasses et les abats qui conviennent sans restriction à l’utilisation comme denrées alimentaires, et:[^85]
+À la fin du contrôle des viandes, sont déclarés propres à la consommation les carcasses et les abats qui conviennent sans restriction à l’utilisation comme denrées alimentaires, et:[^84]
 
 - a.
   qui proviennent d’un animal:
@@ -656,7 +656,7 @@ L’autorité cantonale compétente peut ordonner au besoin:
 
 <sup>3</sup> Des contrôles supplémentaires doivent être ordonnés si des déclarations et des informations relatives à la chaîne alimentaire éveillent des soupçons quant à leur conformité aux faits.
 
-<sup>4</sup> En cas de non-respect des dispositions relatives à l’enregistrement, l’identification et les mouvements des animaux à onglons, l’art. 15 OFE[^86] est applicable.
+<sup>4</sup> En cas de non-respect des dispositions relatives à l’enregistrement, l’identification et les mouvements des animaux à onglons, l’art. 15 OFE[^85] est applicable.
 
 ###### Art. 38 Obligations des abattoirs et des établissements de traitement du gibier
 
@@ -673,7 +673,7 @@ Ils doivent en particulier:
 - e. veiller à ce que les carcasses et les parties d’un animal n’entrent pas en contact avec les parties d’autres animaux avant la fin du contrôle des viandes;
 - f. signaler aux organes d’exécution officiels les éventuelles altérations de carcasses et de parties de celles-ci constatées par son personnel;
 - g. laisser dans le local d’abattage la carcasse et les parties soumises au contrôle des viandes jusqu’à la fin de ce contrôle;
-- h.[^87] mettre à disposition l’infrastructure technique requise pour les prélèvements officiels et collaborer avec les organes du contrôle des viandes lors du contrôle des carcasses et des parties de celles-ci;
+- h.[^86] mettre à disposition l’infrastructure technique requise pour les prélèvements officiels et collaborer avec les organes du contrôle des viandes lors du contrôle des carcasses et des parties de celles-ci;
 - i. veiller à ce que les carcasses et les parties contestées soient mises à part sans retard et conservées dans les règles.
 
 <sup>3</sup> Le DFI détermine sous quelle forme les carcasses et les parties qui leur correspondent doivent être présentées au contrôle des viandes.
@@ -688,13 +688,13 @@ Les abattoirs et les établissements de traitement du gibier doivent conserver d
 
 Le DFI règle la forme et le contenu des formulaires et des estampilles.
 
-## Section 4[^88] Système d’information pour le prélèvement d’échantillons sur le bétail bovin à l’abattoir
+## Section 4[^87] Système d’information pour le prélèvement d’échantillons sur le bétail bovin à l’abattoir
 
 ###### Art. 40a Généralités
 
 <sup>1</sup> L’OSAV assure l’exploitation d’un système d’information servant à identifier les bovins qui doivent faire l’objet d’un prélèvement d’échantillons conformément à l’art. 31, al. 1, let. e.
 
-<sup>2</sup> Un échantillon est prélevé chez les bovins pour lesquels le système d’information identifie une concordance entre le numéro d’identification et le numéro BDTA de leur exploitation de provenance et les données visées à l’art. 40*b*, let. a, ch. 1, et b, ch 1.
+<sup>2</sup> Un échantillon est prélevé chez les bovins pour lesquels le système d’information identifie une concordance entre le numéro d’identification et le numéro BDTA REE de leur exploitation de provenance et les données visées à l’art. 40*b*, let. a, ch. 1, et b, ch. 1.[^88]
 
 ###### Art. 40b Données
 
@@ -705,7 +705,7 @@ Le système d’information contient les données suivantes:
   - 1. qui remplissent les conditions pour un prélèvement d’échantillons,
   - 2. chez lesquels un échantillon a été prélevé;
 - b.
-  les numéros BDTA des unités d’élevage détenant des bovins:
+  les numéros BDTA ou REE des unités d’élevage détenant des bovins:[^89]
   - 1. qui remplissent les conditions pour un prélèvement d’échantillons,
   - 2. chez lesquels un échantillon a été prélevé;
 - c.
@@ -713,7 +713,7 @@ Le système d’information contient les données suivantes:
   - 1. doivent être analysés,
   - 2. ont été analysés;
 - d.
-  les numéros BDTA des abattoirs:
+  les numéros BDTA ou REE des abattoirs:[^90]
   - 1. dans lesquels les échantillons doivent être prélevés,
   - 2. dans lesquels les échantillons ont été prélevés;
 - e. la date du prélèvement de l’échantillon et le statut de l’échantillon;
@@ -727,7 +727,7 @@ Le système d’information contient les données suivantes:
 
 <sup>1</sup> L’OSAV saisit dans le système d’information les données visées à l’art. 40*b*, let. a, ch. 1, b, ch. 1, c, ch. 1, d, ch. 1, et f, ch. 1.
 
-<sup>2</sup> Lorsque les bovins arrivent à l’abattoir, le vétérinaire officiel est responsable de la saisie de leurs numéros d’identification, du numéro BDTA de leur exploitation de provenance et du numéro BDTA de l’abattoir dans le système d’information.
+<sup>2</sup> Lorsque les bovins arrivent à l’abattoir, le vétérinaire officiel est responsable de la saisie de leurs numéros d’identification, du numéro BDTA ou REE de leur exploitation de provenance ainsi que du numéro BDTA ou REE de l’abattoir dans le système d’information.[^91]
 
 <sup>3</sup> Lorsque le système d’information identifie une concordance au sens de l’art. 40*a*, al. 2, il enregistre automatiquement les données visées à l’art. 40*b*, let. a, ch. 2, b, ch. 2, c, ch. 2, e, f, ch. 2, et g.
 
@@ -744,7 +744,7 @@ Les délais de conservation suivants s’appliquent:
 - a. pour les données visées à l’art. 40*b*, let. a, ch. 1, b, ch. 1, c, ch. 1, d, ch. 1, et f, ch. 1; pendant toute la durée du programme de surveillance;
 - b. pour les autres données: 10 ans au moins, mais 30 ans au plus.
 
-<sup>3</sup> L’archivage des données est régi par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^89].
+<sup>3</sup> L’archivage des données est régi par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^92].
 
 # Chapitre 5 Contrôle des animaux autres que les mammifères et les oiseaux
 
@@ -756,15 +756,15 @@ Les animaux autres que les mammifères et les oiseaux doivent être contrôlés 
 
 ## Section 1 Dispositions générales
 
-###### Art. 42[^90] Compétences
+###### Art. 42[^93] Compétences
 
 Le canton fixe les compétences du vétérinaire officiel et de l’assistant officiel affecté au contrôle des animaux avant l’abattage et au contrôle des viandes.
 
 ###### Art. 43 Récusation de l’activité officielle
 
-Les organes de contrôle doivent être indépendants des établissements où ils effectuent leurs contrôles. Ils sont tenus de se récuser lorsqu’ils se trouvent dans l’une des situations prévues à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^91].
+Les organes de contrôle doivent être indépendants des établissements où ils effectuent leurs contrôles. Ils sont tenus de se récuser lorsqu’ils se trouvent dans l’une des situations prévues à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^94].
 
-###### Art. 44[^92] Contrôles effectués par le personnel de l’établissement
+###### Art. 44[^95] Contrôles effectués par le personnel de l’établissement
 
 Dans les abattoirs de volaille domestique et de lapins domestiques, l’autorité cantonale compétente peut autoriser que le personnel de l’établissement assume en partie les tâches des assistants officiels affectés au contrôle des animaux avant l’abattage et au contrôle des viandes selon l’art. 54, à condition:
 
@@ -777,7 +777,7 @@ Dans les abattoirs de volaille domestique et de lapins domestiques, l’autorit�
 
 ###### Art. 45 Prélèvements et tests effectués par le personnel de l’établissement
 
-<sup>1</sup> L’autorité cantonale compétente peut permettre au personnel des abattoirs ou des établissements de traitement du gibier d’effectuer des prélèvements et des tests officiels sur des animaux.[^93]
+<sup>1</sup> L’autorité cantonale compétente peut permettre au personnel des abattoirs ou des établissements de traitement du gibier d’effectuer des prélèvements et des tests officiels sur des animaux.[^96]
 
 <sup>2</sup> Les vétérinaires officiels forment ces personnes et assurent la direction et la surveillance de leurs activités. Ils peuvent momentanément leur retirer la permission si les tests et les prélèvements ne sont pas effectués de manière réglementaire.
 
@@ -787,11 +787,11 @@ Les organes de contrôle sont rémunérés par le canton ou par la commune.
 
 ###### Art. 47 Laboratoires
 
-<sup>1</sup> Le canton désigne les laboratoires qui effectuent les analyses; l’OSAV désigne les laboratoires d’analyse, lorsque, dans le cadre du programme national de surveillance visé à l’art. 76*a*de l’ordonnance du 27 juin 1995 sur les épizooties[^94], les échantillons à analyser proviennent de plusieurs cantons.[^95]
+<sup>1</sup> Le canton désigne les laboratoires qui effectuent les analyses; l’OSAV désigne les laboratoires d’analyse, lorsque, dans le cadre du programme national de surveillance visé à l’art. 76*a*de l’ordonnance du 27 juin 1995 sur les épizooties[^97], les échantillons à analyser proviennent de plusieurs cantons.[^98]
 
-<sup>2</sup> Les laboratoires officiels et les laboratoires privés chargés d’effectuer des analyses officielles doivent être gérés, évalués et accrédités selon la norme européenne EN ISO/CEI 17025 «Prescriptions générales concernant la compétence des laboratoires d’étalonnages et d’essais»[^96].
+<sup>2</sup> Les laboratoires officiels et les laboratoires privés chargés d’effectuer des analyses officielles doivent être gérés, évalués et accrédités selon la norme européenne EN ISO/CEI 17025 «Prescriptions générales concernant la compétence des laboratoires d’étalonnages et d’essais»[^99].
 
-<sup>3</sup> L’accréditation et l’évaluation des laboratoires d’essais sont régies par l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^97].
+<sup>3</sup> L’accréditation et l’évaluation des laboratoires d’essais sont régies par l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^100].
 
 ## Section 2 Tâches de l’OSAV
 
@@ -844,9 +844,9 @@ La nature et l’intensité de la surveillance de chaque abattoir et établissem
 
 - a. des risques inhérents à l’abattoir ou à l’établissement de traitement du gibier pour la santé humaine et la santé animale;
 - b. de la nature et du volume des abattages;
-- c.[^98] des antécédents de l’abattoir ou de l’établissement de traitement du gibier en termes de respect de la législation sur les denrées alimentaires, les épizooties et la protection des animaux.
+- c.[^101] des antécédents de l’abattoir ou de l’établissement de traitement du gibier en termes de respect de la législation sur les denrées alimentaires, les épizooties et la protection des animaux.
 
-## Section 4 Tâches des vétérinaires officiels et des assistant officiels affectés <br>au contrôle des animaux avant l’abattage et au contrôle des viandes[^99]
+## Section 4 Tâches des vétérinaires officiels et des assistant officiels affectés <br>au contrôle des animaux avant l’abattage et au contrôle des viandes[^102]
 
 ###### Art. 52 Organisation
 
@@ -854,10 +854,10 @@ La nature et l’intensité de la surveillance de chaque abattoir et établissem
 
 <sup>2</sup>
 
-En fixant l’effectif des organes d’exécution officiels dans un abattoir ou un établissement de traitement du gibier, le canton tient compte:[^100]
+En fixant l’effectif des organes d’exécution officiels dans un abattoir ou un établissement de traitement du gibier, le canton tient compte:[^103]
 
 - a. des cadences d’abattage et des laps de temps requis par le contrôle avant l’abattage et le contrôle des viandes;
-- b.[^101] du temps nécessaire pour les pauses du personnel des organes d’exécution officiels;
+- b.[^104] du temps nécessaire pour les pauses du personnel des organes d’exécution officiels;
 - c. de l’intérêt de l’abattoir ou de l’établissement de traitement du gibier à ce que le déroulement des opérations ne soit pas retardé;
 - d. des heures de présence prescrites durant les abattages.
 
@@ -865,11 +865,11 @@ En fixant l’effectif des organes d’exécution officiels dans un abattoir ou 
 
 Le canton peut de surcroît:
 
-- a.[^102] instituer des assistants officiels affectés au contrôle des animaux avant l’abattage et au contrôle des viandes, qui travaillent sous la surveillance ou sous la responsabilité des vétérinaires officiels;
-- b.[^103]
+- a.[^105] instituer des assistants officiels affectés au contrôle des animaux avant l’abattage et au contrôle des viandes, qui travaillent sous la surveillance ou sous la responsabilité des vétérinaires officiels;
+- b.[^106]
   instituer des vétérinaires non officiels pour réaliser les tâches suivantes, à condition qu’ils aient les qualifications suffisantes:
   - 1. effectuer le contrôle des animaux avant l’abattage et le contrôle des viandes dans les établissements de faible capacité,
-  - 2.[^104] effectuer le contrôle des animaux avant l’abattage s’ils sont mis à mort à la ferme ou au pré pour la production de viande et assurer la présence requise lors du tir et de la saignée des animaux mis à mort au pré.
+  - 2.[^107] effectuer le contrôle des animaux avant l’abattage s’ils sont mis à mort à la ferme ou au pré pour la production de viande et assurer la présence requise lors du tir et de la saignée des animaux mis à mort au pré.
 
 ###### Art. 53 Vétérinaires officiels
 
@@ -878,8 +878,8 @@ Le canton peut de surcroît:
 Les vétérinaires officiels:
 
 - a. dirigent et effectuent le contrôle des animaux avant l’abattage et le contrôle des viandes;
-- a<sup>bis</sup>.[^105] vérifient la conformité des procédures aux principes HACCP dans les abattoirs et les établissements de traitement du gibier;
-- b.[^106] prélèvent des échantillons et les analysent eux-mêmes ou les transmettent à l’un des laboratoires visés à l’art. 47, al. 1;
+- a<sup>bis</sup>.[^108] vérifient la conformité des procédures aux principes HACCP dans les abattoirs et les établissements de traitement du gibier;
+- b.[^109] prélèvent des échantillons et les analysent eux-mêmes ou les transmettent à l’un des laboratoires visés à l’art. 47, al. 1;
 - c. contrôlent l’hygiène de l’abattage et ordonnent la correction des non-conformités;
 - d. ordonnent le ralentissement ou l’interruption du processus d’abattage si un bon déroulement du contrôle des viandes n’est plus possible ou si des non-conformités importantes compromettant l’hygiène sont constatées et que d’autres mesures ne suffisent pas pour éviter les non-conformités;
 - e. surveillent l’élimination des sous-produits animaux, notamment du matériel à risque spécifié;
@@ -894,18 +894,18 @@ Les vétérinaires officiels:
   - 1. de protection des animaux,
   - 2. d’hygiène de l’abattage,
   - 3. d’élimination des sous-produits animaux;
-- i.[^107] surveillent par sondage la mise à mort du bétail de boucherie à la ferme pour la production de viande et surveillent toujours le tir et la saignée des bovins mis à mort au pré pour la production de viande;
-- j.[^108] portent la responsabilité des décisions prises sur la base des résultats du contrôle des animaux avant l’abattage et du contrôle des viandes dans les grands établissements, même lorsque les contrôles ont été effectués par les assistants officiels.
+- i.[^110] surveillent par sondage la mise à mort du bétail de boucherie à la ferme pour la production de viande et surveillent toujours le tir et la saignée des bovins mis à mort au pré pour la production de viande;
+- j.[^111] portent la responsabilité des décisions prises sur la base des résultats du contrôle des animaux avant l’abattage et du contrôle des viandes dans les grands établissements, même lorsque les contrôles ont été effectués par les assistants officiels.
 
-<sup>2</sup> Dans les grands établissements, ils doivent être présents pendant le contrôle des animaux avant l’abattage et le contrôle des viandes et pendant la durée de l’abattage.[^109]
+<sup>2</sup> Dans les grands établissements, ils doivent être présents pendant le contrôle des animaux avant l’abattage et le contrôle des viandes et pendant la durée de l’abattage.[^112]
 
-<sup>2bis</sup> …[^110]
+<sup>2bis</sup> …[^113]
 
 <sup>3</sup> En cas de suspicion, ils peuvent effectuer des contrôles et des examens supplémentaires.
 
-<sup>4</sup> Ils sont responsables de la formation de base et de la formation qualifiante du personnel de l’établissement qui assume les tâches des assistants officiels affectés au contrôle des animaux avant l’abattage et au contrôle des viandes.[^111]
+<sup>4</sup> Ils sont responsables de la formation de base et de la formation qualifiante du personnel de l’établissement qui assume les tâches des assistants officiels affectés au contrôle des animaux avant l’abattage et au contrôle des viandes.[^114]
 
-###### Art. 54[^112] Assistants officiels affectés au contrôle des animaux avant l’abattage et au contrôle des viandes
+###### Art. 54[^115] Assistants officiels affectés au contrôle des animaux avant l’abattage et au contrôle des viandes
 
 <sup>1</sup>
 
@@ -943,7 +943,7 @@ Lors du contrôle des viandes, ils ne peuvent prendre une décision finale qu’
 
 <sup>1</sup>
 
-Quant à l’établissement, le vétérinaire officiel vérifie régulièrement et en fonction des risques:[^113]
+Quant à l’établissement, le vétérinaire officiel vérifie régulièrement et en fonction des risques:[^116]
 
 - a.
   que les procédures de bonne pratique d’hygiène sont continuellement appliquées pour:
@@ -963,7 +963,7 @@ Quant à l’établissement, le vétérinaire officiel vérifie régulièrement 
 
 <sup>2</sup> Les résultats des contrôles doivent être consignés et évalués. Lors du contrôle de l’hygiène, les résultats de l’autocontrôle et des systèmes documentés, tels que les certifications, doivent être pris en considération.
 
-<sup>3</sup> Les résultats des contrôles doivent être saisis dans le système d’information pour les données de contrôle visés aux art. 6 à 9 de l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture[^114].[^115]
+<sup>3</sup> Les résultats des contrôles doivent être saisis dans le système d’information pour les données de contrôle visés aux art. 6 à 9 de l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture[^117].[^118]
 
 ###### Art. 56 Autres tâches
 
@@ -984,9 +984,9 @@ Dans des cas particuliers, le vétérinaire cantonal peut charger le vétérinai
 
 <sup>3</sup> Les tâches visées aux al. 1 et 2 ne doivent pas gêner le contrôle des animaux avant l’abattage et le contrôle des viandes.
 
-###### Art. 57[^116] Rapport sur les contrôles effectués
+###### Art. 57[^119] Rapport sur les contrôles effectués
 
-<sup>1</sup> Un représentant de l’autorité cantonale d’exécution saisit les résultats du contrôle des animaux avant l’abattage et du contrôle des viandes dans le système d’information Fleko prévu à cet effet, visé dans l’ordonnance du 27 avril 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire (O-SICAL)[^117] ou les fait transmettre au Fleko via les systèmes informatiques de l’abattoir. Il faut saisir ou transmettre le numéro BDTA de l’abattoir et les données énumérées dans l’annexe 3, ch. 2, O-SICAL.
+<sup>1</sup> Un représentant de l’autorité cantonale d’exécution saisit les résultats du contrôle des animaux avant l’abattage et du contrôle des viandes dans le système d’information Fleko prévu à cet effet, visé dans l’ordonnance du 27 avril 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire (O-SICAL)[^120] ou les fait transmettre au Fleko via les systèmes informatiques de l’abattoir. Il faut saisir ou transmettre le numéro BDTA ou REE de l’abattoir et les données énumérées dans l’annexe 3, ch. 2, O-SICAL.[^121]
 
 <sup>2</sup> Les résultats des autres contrôles effectués doivent être consignés et synthétisés dans une statistique. Chaque année, un rapport général des activités est établi à l’attention du vétérinaire cantonal.
 
@@ -1028,13 +1028,13 @@ Le vétérinaire cantonal met à la disposition de l’OSAV, sur demande:
 - d. les autorisations visées à l’art. 6;
 - e. les déclarations sanitaires.
 
-<sup>4</sup> …[^118]
+<sup>4</sup> …[^122]
 
 # Chapitre 7 Émoluments
 
-###### Art. 60[^119] Émoluments pour le contrôle des animaux avant l’abattage et le contrôle des viandes
+###### Art. 60[^123] Émoluments pour le contrôle des animaux avant l’abattage et le contrôle des viandes
 
-<sup>1</sup> Les émoluments pour le contrôle des animaux avant l’abattage et le contrôle des viandes sont calculés en fonction du travail nécessaire au contrôle.[^120]
+<sup>1</sup> Les émoluments pour le contrôle des animaux avant l’abattage et le contrôle des viandes sont calculés en fonction du travail nécessaire au contrôle.[^124]
 
 <sup>2</sup>
 
@@ -1060,7 +1060,7 @@ Ils fixent les émoluments de contrôle selon l’une seule des modalités suiva
 | c. mouton | 0.30 | 8.– |
 | d. chèvre | 0.30 | 8.– |
 | e. porc | 1.50 | 8.– |
-| f.[^121] animaux de l’espèce équine | 4.50 | 12.- |
+| f.[^125] animaux de l’espèce équine | 4.50 | 12.- |
 | g. autre bétail de boucherie | 4.50 | 8.– |
 | h. volaille domestique, lapin domestique | 0.01 | 0.20 |
 | i. gibier d’élevage | 0.75 | 8.– |
@@ -1076,9 +1076,9 @@ L’émolument de contrôle selon le temps consacré s’élève à, indépendam
 - a. 100 à 160 francs l’heure pour les activités des vétérinaires officiels;
 - b. 60 à 100 francs l’heure pour les activités des assistants officiels affectés au contrôle des animaux avant l’abattage et au contrôle des viandes.
 
-###### Art. 61[^122] Autres émoluments
+###### Art. 61[^126] Autres émoluments
 
-<sup>1</sup> Les cantons peuvent fixer un émolument de 100 à 160 francs l’heure pour les organes d’exécution officiels qui assurent la surveillance de la mise à mort des animaux à la ferme ou au pré afin de garantir le respect des prescriptions relatives à l’hygiène des denrées alimentaire et à la protection des animaux.[^123]
+<sup>1</sup> Les cantons peuvent fixer un émolument de 100 à 160 francs l’heure pour les organes d’exécution officiels qui assurent la surveillance de la mise à mort des animaux à la ferme ou au pré afin de garantir le respect des prescriptions relatives à l’hygiène des denrées alimentaire et à la protection des animaux.[^127]
 
 <sup>2</sup> Ils peuvent fixer des émoluments plus élevés pour des activités effectuées en dehors des heures de travail (du lundi au vendredi entre 6 h 00 et 20 h 00). Ces émoluments ne doivent pas dépasser le double des émoluments maximaux visés à l’art. 60, al. 2, et 4 à 6.
 
@@ -1092,21 +1092,21 @@ L’émolument de contrôle selon le temps consacré s’élève à, indépendam
 
 ###### Art. 62 Abrogation et modification d’autres actes
 
-<sup>1</sup> L’ordonnance du 23 novembre 2005 sur l’abattage d’animaux et le contrôle des viandes[^124] est abrogée.
+<sup>1</sup> L’ordonnance du 23 novembre 2005 sur l’abattage d’animaux et le contrôle des viandes[^128] est abrogée.
 
 <sup>2</sup> L’acte mentionné ci-après est modifié comme suit:
 
-…[^125]
+…[^129]
 
-###### Art. 63[^126] Disposition transitoire
+###### Art. 63[^130] Disposition transitoire
 
 Les personnes ayant achevé la formation de chasseur à la date d’entrée en vigueur de la présente ordonnance ou au plus tard le 30 avril 2018 sont considérées comme qualifiées au sens de l’art. 21.
 
-###### Art. 63a[^127] Dispositions transitoires de la modification du 8 décembre 2023
+###### Art. 63a[^131] Dispositions transitoires de la modification du 8 décembre 2023
 
 Les délais transitoires suivants sont applicables:
 
-- a.[^128] pour l’annonce visée à l’art. 6*a*, la mise en place d’un système d’autocontrôle et d’un registre des abattages visée à l’art. 19, al. 5 et 6: jusqu’au 31 janvier 2025;
+- a.[^132] pour l’annonce visée à l’art. 6*a*, la mise en place d’un système d’autocontrôle et d’un registre des abattages visée à l’art. 19, al. 5 et 6: jusqu’au 31 janvier 2025;
 - b. pour les adaptations organisationnelles et opérationnelles nécessaires du contrôle des viandes élargi visées à l’art. 30*a*: jusqu’au 31 janvier 2029.
 
 ###### Art. 64 Entrée en vigueur
@@ -1176,68 +1176,72 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2017.
 [^61]: RS 812.212.27
 [^62]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
 [^63]: Nouvelle expression selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
-[^64]: Nouvelle teneur selon l’annexe 3 ch. II 6 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
+[^64]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 724).
 [^65]: RS 431.903
-[^66]: RS 916.404.1
-[^67]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^68]: RS 916.404.1
+[^66]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
+[^67]: RS 916.404.1
+[^68]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
 [^69]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
 [^70]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^71]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^72]: Anciennement al. 2bis. Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
+[^71]: Anciennement al. 2bis. Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
 [^73]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
 [^74]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
 [^75]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
 [^76]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^77]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^78]: Introduit par le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
+[^77]: Introduit par le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
 [^79]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^80]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^81]: Abrogée par le ch. I de l’O du 8 déc. 2023, avec effet au 1er fév. 2024 (RO 2023 842).
-[^82]: Introduit par le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^83]: Introduite par le ch. II 1 de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2069).
-[^84]: RS 916.401
-[^85]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^86]: RS 916.401
-[^87]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
-[^88]: Introduite par le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^89]: RS 152.1
-[^90]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
-[^91]: RS 172.021
-[^92]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^93]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^94]: RS 916.401
-[^95]: Nouvelle teneur selon le ch. II 1 de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2069).
-[^96]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^97]: RS 946.512
-[^98]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
-[^99]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
-[^100]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^101]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^102]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^103]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
+[^80]: Abrogée par le ch. I de l’O du 8 déc. 2023, avec effet au 1er fév. 2024 (RO 2023 842).
+[^81]: Introduit par le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
+[^82]: Introduite par le ch. II 1 de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2069).
+[^83]: RS 916.401
+[^84]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
+[^85]: RS 916.401
+[^86]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
+[^87]: Introduite par le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
+[^88]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 724).
+[^89]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 724).
+[^90]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 724).
+[^91]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 724).
+[^92]: RS 152.1
+[^93]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
+[^94]: RS 172.021
+[^95]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
+[^96]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
+[^97]: RS 916.401
+[^98]: Nouvelle teneur selon le ch. II 1 de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2069).
+[^99]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^100]: RS 946.512
+[^101]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
+[^102]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
+[^103]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
 [^104]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^105]: Introduite par le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^106]: Nouvelle teneur selon le ch. II 1 de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2069).
-[^107]: Introduite par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
+[^105]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
+[^106]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
+[^107]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
 [^108]: Introduite par le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^109]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^110]: Introduit par le ch. I de l’O du 27 mai 2020 (RO 2020 2521). Abrogé par le ch. I de l’O du 8 déc. 2023, avec effet au 1er fév. 2024 (RO 2023 842).
-[^111]: Introduit par le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
+[^109]: Nouvelle teneur selon le ch. II 1 de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2069).
+[^110]: Introduite par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
+[^111]: Introduite par le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
 [^112]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^113]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^114]: RS 919.117.71
-[^115]: Introduit par l’annexe 4 ch. II 6 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
+[^113]: Introduit par le ch. I de l’O du 27 mai 2020 (RO 2020 2521). Abrogé par le ch. I de l’O du 8 déc. 2023, avec effet au 1er fév. 2024 (RO 2023 842).
+[^114]: Introduit par le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
+[^115]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
 [^116]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^117]: RS 916.408
-[^118]: Abrogé par l’annexe ch. 1 de l’O du 31 oct. 2018 concernant les systèmes d’information du service vétérinaire public, avec effet au 1er janv. 2019 (RO 2018 4543).
-[^119]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
-[^120]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^121]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^122]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
-[^123]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^124]: [RO 2005 5493, 2006 4807 4809, 2007 561 annexe 2 ch. 2 2269 2711 ch. II 1, 2008 5169, 2011 2699 annexe 8 ch. II 2 5453 annexe 2 ch. II 2, 2013 3041 ch. I 8, 2014 1691 annexe 3 ch. II 6, 2015 3629 5201 annexe ch. II 3]
-[^125]: Les mod. peuvent être consultées au RO 2017 411.
-[^126]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 719).
-[^127]: Introduit par le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
-[^128]: Erratum du 16 oct. 2025 (RO 2025 619).
+[^117]: RS 919.117.71
+[^118]: Introduit par l’annexe 4 ch. II 6 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
+[^119]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
+[^120]: RS 916.408
+[^121]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 724).
+[^122]: Abrogé par l’annexe ch. 1 de l’O du 31 oct. 2018 concernant les systèmes d’information du service vétérinaire public, avec effet au 1er janv. 2019 (RO 2018 4543).
+[^123]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
+[^124]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
+[^125]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
+[^126]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
+[^127]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
+[^128]: [RO 2005 5493, 2006 4807 4809, 2007 561 annexe 2 ch. 2 2269 2711 ch. II 1, 2008 5169, 2011 2699 annexe 8 ch. II 2 5453 annexe 2 ch. II 2, 2013 3041 ch. I 8, 2014 1691 annexe 3 ch. II 6, 2015 3629 5201 annexe ch. II 3]
+[^129]: Les mod. peuvent être consultées au RO 2017 411.
+[^130]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 719).
+[^131]: Introduit par le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
+[^132]: Erratum du 16 oct. 2025 (RO 2025 619).
