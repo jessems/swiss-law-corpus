@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.0.16"
 title: "Verordnung über die Gebühren des Amts für Wald und Natur"
 lang: "de"
-version: "2025-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.0.16/versions/8116/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.0.16/versions/8352/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6635"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Gebühren des Amts für Wald und Natur
 
-vom 31.01.2022 (Fassung in Kraft getreten am 01.01.2025)
+vom 31.01.2022 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -45,7 +45,7 @@ beschliesst:
 - j) die Interventionen aufgrund einer Gewässerverschmutzung;
 - k) die übrigen Dienstleistungen, die hauptsächlich im Interesse von Privatpersonen erbracht werden.
 
-<sup>2</sup> Für Leistungen infolge eines Auskunftsbegehrens wird keine Gebühr erhoben. Bei Dossiers mit einem Vorgesuch oder einer Vorprüfung wird die Grundgebühr lediglich einmal, bei der Schlussprüfung, erhoben. Personalkosten und andere Kosten werden zusammengerechnet.
+<sup>2</sup> Für Leistungen infolge eines Auskunftsbegehrens wird keine Gebühr erhoben.
 
 ###### Art. 2 Zusammensetzung der Gebühren
 
@@ -66,6 +66,7 @@ beschliesst:
 <sup>1</sup> Die Grundgebühr für Gutachten wird wie folgt festgelegt:
 
 - a) in einem Baubewilligungsverfahren, Abbruchbewilligungsverfahren, Standortbewilligungsverfahren, Meliorationsverfahren, Abbaubewilligungsverfahren, Planungsverfahren oder für eine Ausnahmebewilligung bei Abständen
+- a1) für Gutachten im Rahmen einer Vorprüfung
 - b) für eine Veranstaltung
 
 ###### Art. 5 Grundgebühr – Entscheide und Bewilligungen
@@ -148,6 +149,8 @@ beschliesst:
 | 10.12.2024 | Art. 7 Abs. 2 | geändert | 01.01.2025 | 2024_104 |
 | 10.12.2024 | Art. 7 Abs. 3 | geändert | 01.01.2025 | 2024_104 |
 | 10.12.2024 | Art. 7a | eingefügt | 01.01.2025 | 2024_104 |
+| 15.12.2025 | Art. 1 Abs. 2 | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 4 Abs. 1, a1) | eingefügt | 01.01.2026 | 2025_109 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -156,7 +159,9 @@ beschliesst:
 | Erlass | Grunderlass | 31.01.2022 | 01.02.2022 | 2022_007 |
 | Art. 1 Abs. 1, j) | eingefügt | 10.12.2024 | 01.01.2025 | 2024_104 |
 | Art. 1 Abs. 1, k) | eingefügt | 10.12.2024 | 01.01.2025 | 2024_104 |
+| Art. 1 Abs. 2 | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
 | Art. 2 Abs. 1, e) | eingefügt | 10.12.2024 | 01.01.2025 | 2024_104 |
+| Art. 4 Abs. 1, a1) | eingefügt | 15.12.2025 | 01.01.2026 | 2025_109 |
 | Art. 7 Abs. 2 | geändert | 10.12.2024 | 01.01.2025 | 2024_104 |
 | Art. 7 Abs. 3 | geändert | 10.12.2024 | 01.01.2025 | 2024_104 |
 | Art. 7a | eingefügt | 10.12.2024 | 01.01.2025 | 2024_104 |

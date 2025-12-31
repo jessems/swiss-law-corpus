@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.0.16"
 title: "Verordnung über die Gebühren des Amts für Wald und Natur"
 lang: "fr"
-version: "2025-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.0.16/versions/8116/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.0.16/versions/8352/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6635"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant les émoluments du Service des forêts et de la nature
 
-du 31.01.2022 (version entrée en vigueur le 01.01.2025)
+du 31.01.2022 (version entrée en vigueur le 01.01.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -45,7 +45,7 @@ Arrête:
 - j) les interventions à la suite d'une pollution des eaux;
 - k) les autres prestations fournies principalement dans l'intérêt des particuliers.
 
-<sup>2</sup> Les prestations effectuées lors d'une demande de renseignements sont exemptées de tout émolument. Pour les dossiers faisant l'objet d'une demande ou d'un examen préalable, l'émolument de base est facturé une seule fois, lors de l'examen final, les frais de personnel et autres frais étant additionnés.
+<sup>2</sup> Les prestations effectuées lors d'une demande de renseignements sont exemptées de tout émolument.
 
 ###### Art. 2 Composition des émoluments
 
@@ -66,6 +66,7 @@ Arrête:
 <sup>1</sup> L'émolument de base pour les préavis est fixé comme suit:
 
 - a) dans une procédure de permis de construire, de démolir, d'implanter, d'amélioration foncière, d'autorisation d'exploiter, de planification ou pour une dérogation à la distance
+- a1) pour les examens effectués dans le cadre d'une demande préalable
 - b) pour une manifestation
 
 ###### Art. 5 Emolument de base – Décisions et autorisations
@@ -148,6 +149,8 @@ Arrête:
 | 10.12.2024 | Art. 7 al. 2 | modifié | 01.01.2025 | 2024_104 |
 | 10.12.2024 | Art. 7 al. 3 | modifié | 01.01.2025 | 2024_104 |
 | 10.12.2024 | Art. 7a | introduit | 01.01.2025 | 2024_104 |
+| 15.12.2025 | Art. 1 al. 2 | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 4 al. 1, a1) | introduit | 01.01.2026 | 2025_109 |
 
 # Tableau des modifications – Par article
 
@@ -156,7 +159,9 @@ Arrête:
 | Acte | acte de base | 31.01.2022 | 01.02.2022 | 2022_007 |
 | Art. 1 al. 1, j) | introduit | 10.12.2024 | 01.01.2025 | 2024_104 |
 | Art. 1 al. 1, k) | introduit | 10.12.2024 | 01.01.2025 | 2024_104 |
+| Art. 1 al. 2 | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
 | Art. 2 al. 1, e) | introduit | 10.12.2024 | 01.01.2025 | 2024_104 |
+| Art. 4 al. 1, a1) | introduit | 15.12.2025 | 01.01.2026 | 2025_109 |
 | Art. 7 al. 2 | modifié | 10.12.2024 | 01.01.2025 | 2024_104 |
 | Art. 7 al. 3 | modifié | 10.12.2024 | 01.01.2025 | 2024_104 |
 | Art. 7a | introduit | 10.12.2024 | 01.01.2025 | 2024_104 |
