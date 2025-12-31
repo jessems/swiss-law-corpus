@@ -3,211 +3,118 @@ jurisdiction: "BE"
 number: "923.921.1"
 title: "Vereinbarung zwischen den Kantonen Bern und Solothurn betreffend die Fischerei in den Grenzgewässern der Aare"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/255572/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257045/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19540"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Vereinbarung zwischen den Kantonen Bern und Solothurn betreffend die Fischerei in den Grenzgewässern der Aare
 
-923.921.1
+vom 04.11.2008 (Stand 01.01.2026)
 
-Vereinbarung zwischen den Kantonen Bern und Solothurn betreffend die
-Fischerei in den Grenzgewässern der Aare
-vom 04.11.2008 (Stand 01.01.2009)
+Der Kanton Solothurn, handelnd durch den Regierungsrat, und der Kanton Bern, handelnd durch die Volkswirtschaftsdirektion,
 
-Der Kanton Solothurn, handelnd durch den Regierungsrat, und der Kanton
-Bern, handelnd durch die Volkswirtschaftsdirektion,
-gestützt auf Artikel 48 der Bundesverfassung vom 18. April 1999 1), Artikel 24
-des Bundesgesetzes über die Fischerei vom 21. Juni 1991 (BFG) 2), § 21 Absatz 2 des solothurnischen Fischereigesetzes vom 12. März 2008 (FiG) 3), Artikel 67 Absatz 3 des bernischen Fischereigesetzes vom 21. Juni 1995 (FiG) 4)
-und auf Artikel 3 Absatz 2 der bernischen Fischereiverordnung vom 20. September 1995 (FiV)5),
+gestützt auf Artikel 48 der Bundesverfassung vom 18. April 1999 [^1], Artikel 24 des Bundesgesetzes über die Fischerei vom 21. Juni 1991 (BFG)[^2], § 21 Absatz 2 des solothurnischen Fischereigesetzes vom 12. März 2008 (FiG)[^3], Artikel 67 Absatz 3 des bernischen Fischereigesetzes vom 21. Juni 1995 (FiG)[^4] und auf Artikel 3 Absatz 2 der bernischen Fischereiverordnung vom 20. September 1995 (FiV)[^5],
+
 schliessen folgende Vereinbarung:
 
-1 Gegenstand und Geltungsbereich
-Art. 1
-1
-Diese Vereinbarung regelt die Ausübung der Fischerei und Bewirtschaftungsmassnahmen in der Aare, soweit sie die Grenze zwischen den Kantonen Bern
-und Solothurn bildet (von Niederholz unterhalb Büren a/A. bis zur Hagmatten
-bei Leuzigen und von unterhalb des Elektrizitätswerks bei Ober-Wynau bis zur
-Einmündung der Murg in die Aare).
+# 1 Gegenstand und Geltungsbereich
 
-2 Ausübung der Fischerei
-Art. 2
-1
-Die Ausübung der Fischerei im Gewässer der Aare steht den Berechtigten
-beider Kantone gleichermassen offen.
-Art. 3
-1
-Die Fangmindestmasse und Schonzeiten betragen:
-1)
+###### Art. 1
 
-SR 101
-SR 923.0
-3)
-BGS 625.11
-4)
-BSG 923.11
-5)
-BSG 923.111
-* Änderungstabellen am Schluss des Erlasses
-25-061
-2)
+<sup>1</sup> Diese Vereinbarung regelt die Ausübung der Fischerei und Bewirtschaftungsmassnahmen in der Aare, soweit sie die Grenze zwischen den Kantonen Bern und Solothurn bildet (von Niederholz unterhalb Büren a/A. bis zur Hagmatten bei Leuzigen und von unterhalb des Elektrizitätswerks bei Ober-Wynau bis zur Einmündung der Murg in die Aare).
 
-923.921.1
+# 2 Ausübung der Fischerei
 
-2
+###### Art. 2
 
-Fischart
+<sup>1</sup> Die Ausübung der Fischerei im Gewässer der Aare steht den Berechtigten beider Kantone gleichermassen offen.
 
-Fangmindestmass
+###### Art. 3
 
-Schonzeit
+<sup>1</sup> Die Fangmindestmasse und Schonzeiten betragen:
 
-Bachforelle
+| Fischart | Fangmindestmass | Schonzeit |
+|---|---|---|
+| Bachforelle | 38 cm \* | 01.10 .-15.03. |
+| Äsche | - \* | ganzjährig \* |
+| Hecht | 45 cm | 01.03.-30.04. |
+| Flussbarsch (Egli) | kein | keine |
+| Felchen | 25 cm | 01.11.-31.12. |
 
-28 cm
+###### Art. 4
 
-01.10 .-15.03.
+<sup>1</sup> Die Fangzahlbeschränkungen betragen:
 
-Äsche
+| Fischart | Pro Tag |
+|---|---|
+| Forellen | 6 Stk. |
+| Hecht | 5 Stk. |
+| Felchen | 25 Stk. |
 
-36 cm
+###### Art. 5
 
-01.01.-15.05.
+<sup>1</sup> Für Fischereiberechtigte beider Kantone bestehen für die Fischereiausübung keine tageszeitlichen Beschränkungen.
 
-Hecht
+###### Art. 6
 
-45 cm
+<sup>1</sup> Sofern in dieser Vereinbarung nichts Besonderes festgelegt ist, gelten für Inhaber und Inhaberinnen einer bernischen Fischereiberechtigung die bernischen Vorschriften und für Besitzer und Besitzerinnen einer solothurnischen Fischereiberechtigung die solothurnischen Vorschriften, unbekümmert darum, ob die Fischerei auf dem Gebiet des einen oder andern Kantons ausgeübt wird.
 
-01.03.-30.04.
+# 3 Bewirtschaftungsmassnahmen und Schongebiete
 
-Flussbarsch (Egli)
+###### Art. 7
 
-kein
+<sup>1</sup> Die Fischereiverwaltungen beider Kantone können gemeinsam Bewirtschaftungsmassnahmen und Schongebiete festlegen.
 
-keine
+# 4 Fischereiaufsicht
 
-Felchen
+###### Art. 8
 
-25 cm
+<sup>1</sup> Die Aufsichtsorgane beider Kantone üben die Aufsicht über die Gesamtheit der unter die Bestimmungen dieser Vereinbarung fallenden Gewässer aus.
 
-01.11.-31.12.
+# 5 Schlussbestimmungen
 
-Art. 4
-1
-Die Fangzahlbeschränkungen betragen:
-Fischart
+###### Art. 9
 
-Pro Tag
+<sup>1</sup> Diese Vereinbarung ersetzt diejenige zwischen den Kantonen Bern und Solothurn betreffend die Fischerei in den Grenzgewässern der Aare vom 19. / 22. September 1995.
 
-Forellen
+###### Art. 10
 
-6 Stk.
+<sup>1</sup> Diese Vereinbarung tritt am 1. Januar 2009 in Kraft.
 
-Äsche
+###### Art. 11
 
-2 Stk.
+<sup>1</sup> Diese Vereinbarung kann von jedem Vertragspartner mindestens 6 Monate zum Voraus auf das Ende eines Kalenderjahres durch schriftliche Erklärung gekündigt werden.
 
-Hecht
-
-5 Stk.
-
-Flussbarsch (Egli)
-
-50 Stk.
-
-Felchen
-
-25 Stk.
-
-Art. 5
-1
-Für Fischereiberechtigte beider Kantone bestehen für die Fischereiausübung
-keine tageszeitlichen Beschränkungen.
-Art. 6
-1
-Sofern in dieser Vereinbarung nichts Besonderes festgelegt ist, gelten für Inhaber und Inhaberinnen einer bernischen Fischereiberechtigung die bernischen Vorschriften und für Besitzer und Besitzerinnen einer solothurnischen Fischereiberechtigung die solothurnischen Vorschriften, unbekümmert darum, ob
-die Fischerei auf dem Gebiet des einen oder andern Kantons ausgeübt wird.
-
-3 Bewirtschaftungsmassnahmen und Schongebiete
-Art. 7
-1
-Die Fischereiverwaltungen beider Kantone können gemeinsam Bewirtschaftungsmassnahmen und Schongebiete festlegen.
-
-3
-
-923.921.1
-
-4 Fischereiaufsicht
-Art. 8
-1
-Die Aufsichtsorgane beider Kantone üben die Aufsicht über die Gesamtheit
-der unter die Bestimmungen dieser Vereinbarung fallenden Gewässer aus.
-
-5 Schlussbestimmungen
-Art. 9
-1
-Diese Vereinbarung ersetzt diejenige zwischen den Kantonen Bern und Solothurn betreffend die Fischerei in den Grenzgewässern der Aare vom 19. / 22.
-September 1995.
-Art. 10
-1
-Diese Vereinbarung tritt am 1. Januar 2009 in Kraft.
-Art. 11
-1
-Diese Vereinbarung kann von jedem Vertragspartner mindestens 6 Monate
-zum Voraus auf das Ende eines Kalenderjahres durch schriftliche Erklärung
-gekündigt werden.
-
-Solothurn, 27. Oktober 2008 / Bern, 4. November 2008
-Landammann
-E. Gassler
-Der Staatsschreiber
-A. Eng
-
-Frau
-
-Der Volkswirtschaftsdirektor
-A. Rickenbacher
+Solothurn, 27. Oktober 2008 / Bern, 4. November 2008 Frau Landammann E. Gassler Der Staatsschreiber A. Eng Der Volkswirtschaftsdirektor A. Rickenbacher
 
 Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 16. Dezember 2008
 
-923.921.1
-
-4
-
 Änderungstabelle - nach Beschluss
-Beschluss
-04.11.2008
 
-Inkrafttreten
-01.01.2009
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-25-061
-
-5
-
-923.921.1
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 04.11.2008 | 01.01.2009 | Erlass | Erstfassung | 25-061 |
+| 20.10.2025 | 01.01.2026 | Art. 3 Abs. 1, Tabelle, "Bachforelle" / "Fangmindestmass" | geändert | 25-115 |
+| 20.10.2025 | 01.01.2026 | Art. 3 Abs. 1, Tabelle, "Äsche" / "Fangmindestmass" | geändert | 25-115 |
+| 20.10.2025 | 01.01.2026 | Art. 3 Abs. 1, Tabelle, "Äsche" / "Schonzeit" | geändert | 25-115 |
+| 20.10.2025 | 01.01.2026 | Art. 4 Abs. 1, Tabelle, "Äsche" | aufgehoben | 25-115 |
+| 20.10.2025 | 01.01.2026 | Art. 4 Abs. 1, Tabelle, "Flussbarsch (Egli)" | aufgehoben | 25-115 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-04.11.2008
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.11.2008 | 01.01.2009 | Erstfassung | 25-061 |
+| Art. 3 Abs. 1, Tabelle, "Bachforelle" / "Fangmindestmass" | 20.10.2025 | 01.01.2026 | geändert | 25-115 |
+| Art. 3 Abs. 1, Tabelle, "Äsche" / "Fangmindestmass" | 20.10.2025 | 01.01.2026 | geändert | 25-115 |
+| Art. 3 Abs. 1, Tabelle, "Äsche" / "Schonzeit" | 20.10.2025 | 01.01.2026 | geändert | 25-115 |
+| Art. 4 Abs. 1, Tabelle, "Äsche" | 20.10.2025 | 01.01.2026 | aufgehoben | 25-115 |
+| Art. 4 Abs. 1, Tabelle, "Flussbarsch (Egli)" | 20.10.2025 | 01.01.2026 | aufgehoben | 25-115 |
 
-Inkrafttreten
-01.01.2009
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-25-061
+[^1]: SR 101
+[^2]: SR 923.0
+[^3]: BGS 625.11
+[^4]: BSG 923.11
+[^5]: BSG 923.111
