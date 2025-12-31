@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "700.101"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/246642/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257427/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14622"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Schaffhausen
 
 Verordnung zum Baugesetz
 (BauV)
-Vom 15. Dezember 1998 (Stand 1. Januar 2024)
+Vom 15. Dezember 1998 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf Art. 80 des Gesetzes über die Raumplanung und das öffentliche
 Baurecht im Kanton Schaffhausen (Baugesetz) vom 1. Dezember 1997
@@ -433,6 +433,10 @@ Für die Meldungen von baubewilligungsfreien Solaranlagen werden keine
 Gebühren erhoben.
 4
 
+5
+
+…*
+
 § 20quinquies *
 
 Baubewilligungsfreie Vorhaben
@@ -456,7 +460,8 @@ Internet aufgeschalteten Meldeformular zu erfolgen.
 1
 
 Das Formular mit den Nachweisen zur Einhaltung der umweltrechtlichen
-und anderen Vorgaben ist im Doppel 30 Tage vor Baubeginn der kommunalen Baubehörde einzureichen.
+und anderen rechtlichen Vorgaben ist im Doppel 30 Tage vor Baubeginn der
+kommunalen Baubehörde einzureichen. Diese prüft die einzureichenden Unterlagen, insbesondere bei aussen aufgestellten Luft/Wasser-Wärmepumpen die Einhaltung des Vorsorgeprinzips im Rahmen des Lärmschutznachweises. *
 2
 
 8
@@ -464,6 +469,43 @@ und anderen Vorgaben ist im Doppel 30 Tage vor Baubeginn der kommunalen Baubehö
 Kanton Schaffhausen
 
 700.101
+
+Mit der Meldung für eine Luft/Wasser-Wärmepumpe sind folgende Unterlagen einzureichen: *
+3
+
+a
+b
+c
+d
+e
+f
+g
+
+Meldeformular wärmetechnische Anlage;
+Situationsplan mit eingetragener Wärmepumpe;
+Lärmschutznachweis einschliesslich Situationsplan mit vermassten
+Abständen der Lärmquelle zum massgebenden Empfangspunkt;
+Grundrisse des Gebäudes mit Angaben zur Raumnutzung (Beurteilung der Eigenbeschallung);
+technisches Datenblatt der gewählten Wärmepumpe;
+bei aussen aufgestellten Luft/Wärmepumpen einfache Skizzen, Fotos
+oder Pläne der projektierten Anlage; und
+Energienachweis Haustechnik (EN-Formulare).
+
+Mit der Meldung für eine Sole/Wasser-Wärmepumpe sind folgende Unterlagen einzureichen: *
+4
+
+a
+b
+c
+d
+e
+
+Meldeformular wärmetechnische Anlage;
+Situationsplan mit eingetragener Wärmepumpe und den Standorten
+der Erdwärmesonden;
+Gesuch um Erteilung der gewässerschutzrechtlichen Bewilligung;
+technisches Datenblatt der gewählten Wärmepumpe; und
+Energienachweis Haustechnik (EN-Formulare).
 
 5 Zuständigkeiten *
 § 21 *
@@ -481,6 +523,12 @@ vorübergehenden Schutz gegen Witterungseinflüsse dienen. Einrichtungen
 für Wohnzwecke sowie die dauernde Einlagerung von Spritz- und Imprägnierungsmitteln, anderer chemischer Stoffe oder Heizöl und dergleichen
 sind nicht erlaubt.
 2
+
+9
+
+700.101
+
+Kanton Schaffhausen
 
 Das Planungs- und Naturschutzamt hat die Baubewilligung mit entsprechenden Bedingungen und Auflagen zu verknüpfen, insbesondere mit der
 Auflage, dass Rebhütten, welche nicht mehr dem ursprünglichen Zweck dienen, ohne Entschädigungsanspruch zu entfernen sind.
@@ -512,12 +560,6 @@ Das Baudepartement ist zuständiges Departement im Sinne von Art. 5
 Abs. 1 und Art. 7 Abs. 2 des Mehrwertausgleichsgesetzes (MAG).
 1
 
-9
-
-700.101
-
-Kanton Schaffhausen
-
 Das Planungs- und Naturschutzamt ist zuständig für die Verfügung der
 Mehrwertabgabe (Art. 5 Abs. 1 MAG) und für den Eintrag des Pfandrechts
 im Grundbuch (Art. 7 Abs. 2 MAG).
@@ -530,6 +572,18 @@ des eidgenössischen Rohrleitungsgesetzes (RLG)1).
 
 Das Baudepartement übt die Aufsicht über Rohrleitungsanlagen mit kantonaler Bewilligung gemäss Art. 32 Abs. 1 der eidgenössischen Rohrleitungsverordnung (RLV)2) aus.
 2
+
+1)
+2)
+
+10
+
+SR 746.1.
+SR 746.11.
+
+Kanton Schaffhausen
+
+700.101
 
 Die zuständige Behörde kann Dritte, die über die erforderliche Fachkompetenz verfügen, beiziehen.
 3
@@ -557,23 +611,10 @@ beschränktes Gesuch ist nicht zulässig. *
 Das Gesuch hat insbesondere folgende Unterlagen zu enthalten:
 
 a)
-
-1)
-2)
-
-10
-
-ein Organigramm, aus dem die Abläufe bei der Bearbeitung der Baugesuche ersichtlich sind, namentlich die anstelle des Baudepartementes auszuübenden Koordinationsaufgaben gemäss Art. 66 BauG
-
-SR 746.1.
-SR 746.11.
-
-Kanton Schaffhausen
 b)
 c)
 
-700.101
-
+ein Organigramm, aus dem die Abläufe bei der Bearbeitung der Baugesuche ersichtlich sind, namentlich die anstelle des Baudepartementes auszuübenden Koordinationsaufgaben gemäss Art. 66 BauG
 eine Liste des mit der Bearbeitung von Baugesuchen beauftragten
 Fachpersonals, unter Beilage der Pflichtenhefte und allfälliger Leistungsaufträge
 bei der Übertragung von Vollzugsaufgaben im Sinne von Art. 82
@@ -583,8 +624,12 @@ tätigen Bauverwaltung oder den Vertrag mit der privatrechtlich organisierten Fa
 Das Baudepartement prüft das Gesuch, holt allenfalls nötige Zusatzinformationen ein und stellt dem Regierungsrat Antrag. *
 3
 
+11
+
+700.101
 § 24 *
 
+Kanton Schaffhausen
 Antrag
 
 Der Antrag des Baudepartementes an den Regierungsrat enthält eine Stellungnahme zum Gesuch, die für eine ordnungsgemässe Durchführung der
@@ -624,30 +669,27 @@ Rückgabe der Bewilligungskompetenz *
 Die übertragene Bewilligungskompetenz kann unter Einhaltung einer zweijährigen Anzeigefrist an das Baudepartement zurückgegeben werden.
 1
 
-11
-
-700.101
-
-Kanton Schaffhausen
-
 7 Schlussbestimmungen *
 § 28
 1
-
-Aufhebung bisherigen Rechts
 
 Die folgenden Erlasse werden aufgehoben:
 
 a)
 b)
-c)
-d)
-e)
+12
 
+Aufhebung bisherigen Rechts
 die Verordnung betreffend die Erschliessung von Grundstücken für
 die Überbauung (Erschliessungsverordnung) vom 6. April 1971
 die Verordnung zum Bundesgesetz über die Raumplanung vom
 22. Juli 1979 (Raumplanungsverordnung) vom 14. Dezember 1982
+
+Kanton Schaffhausen
+c)
+d)
+e)
+
 die Verordnung betreffend den Bau von Rebhütten ausserhalb der
 Bauzonen vom 14. Mai 1974
 der Beschluss des Regierungsrates über die Zuständigkeit für die Bewilligung von Garagen vom 23. November 1982
@@ -656,6 +698,8 @@ vom 15. November 1983
 
 § 29
 1
+
+700.101
 
 Inkrafttreten
 
@@ -678,13 +722,12 @@ Anbaute / Kleinbaute:
 
 Amtsblatt 1998, S. 1811.
 
-12
-
-Kanton Schaffhausen
-
-2
+13
 
 700.101
+2
+
+Kanton Schaffhausen
 
 Fassadenlinie:
 
@@ -700,12 +743,9 @@ Projizierte Fassadenlinie:
 
 Fassadenflucht und Fassadenlinie, Ebenes Gelände:
 
-13
-
-700.101
+14
 
 Kanton Schaffhausen
-
 3
 
 Fassadenflucht und Fassadenlinie, Geneigtes Gelände:
@@ -718,10 +758,11 @@ Vorspringende Gebäudeteile, Schnitt:
 
 Vorspringende Gebäudeteile, Seitenansicht:
 
-14
+700.101
 
-Kanton Schaffhausen
+15
 
+700.101
 6
 
 Rückspringende und unbedeutende rückspringende Gebäudeteile:
@@ -729,31 +770,30 @@ Rückspringende und unbedeutende rückspringende Gebäudeteile:
 § A1-3
 1
 
-700.101
+16
+
+Kanton Schaffhausen
 
 Längenbegriffe, Längendmasse
 
 Gebäudelänge und Gebäudebreite:
 
-15
+Kanton Schaffhausen
+§ A1-4
+1
 
 700.101
-§ A1-4
 
-Kanton Schaffhausen
 Höhenbegriffe, Höhenmasse
-
-1
 
 Gesamthöhe:
 
+17
+
+700.101
 2
 
 Fassadenhöhe:
-
-16
-
-Kanton Schaffhausen
 
 3
 
@@ -763,63 +803,60 @@ Kniestockhöhe:
 
 Lichte Höhe:
 
-§ A1-5
-1
-
-700.101
-
-Geschosse
-
-Geschosse und Geschosszahl:
-17
-
-700.101
-
-2
-
-Untergerschosse:
-
-3
-
-Dachgeschosse:
-
 18
 
 Kanton Schaffhausen
 
 Kanton Schaffhausen
-
-4
+§ A1-5
 
 700.101
 
-Attikageschosse:
+Geschosse
+
+1
+
+Geschosse und Geschosszahl:
+
+2
+
+Untergerschosse:
 
 19
 
 700.101
-
-§ A1-6
-
-Kanton Schaffhausen
-
-Abstände und Abstandsbereiche
-
-1
-
-Abstände und Abstandsbereiche:
-
-2
-
-Bebaubarer Bereich und Baubereich:
+3
 
 20
 
+Dachgeschosse:
+
 Kanton Schaffhausen
 
-§ A1-7
+Kanton Schaffhausen
+4
+
+Attikageschosse:
+
+§ A1-6
+1
 
 700.101
+
+Abstände und Abstandsbereiche
+
+Abstände und Abstandsbereiche:
+
+21
+
+700.101
+2
+
+Kanton Schaffhausen
+
+Bebaubarer Bereich und Baubereich:
+
+§ A1-7
 
 Nutzungsziffern
 
@@ -831,20 +868,20 @@ Anrechenbare Grundstücksfläche:
 
 Geschossflächenziffer:
 
+22
+
+Kanton Schaffhausen
 3
 
 Baumassenziffer:
-21
-
-700.101
 
 4
 
-22
-
 Anrechenbare Gebäudefläche:
 
-Kanton Schaffhausen
+700.101
+
+23
 
 700.101
 
@@ -1181,7 +1218,76 @@ eingefügt
 
 Abl. 2023, S. 2068
 
-23
+24
+
+700.101
+
+Kanton Schaffhausen
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+09.09.2025
+
+01.01.2026
+
+§ 20quater Abs. 5
+
+eingefügt
+
+2025-20
+
+09.09.2025
+
+01.01.2026
+
+§ 20sexies Abs. 2
+
+geändert
+
+2025-20
+
+09.09.2025
+
+01.01.2026
+
+§ 20sexies Abs. 3
+
+eingefügt
+
+2025-20
+
+09.09.2025
+
+01.01.2026
+
+§ 20sexies Abs. 4
+
+eingefügt
+
+2025-20
+
+02.12.2025
+
+01.01.2026
+
+§ 20
+
+aufgehoben
+
+2025-31
+
+quater
+
+Abs. 5
+
+25
 
 700.101
 
@@ -1318,6 +1424,26 @@ totalrevidiert
 
 Abl. 2018, S. 2123
 
+§ 20quater Abs. 5
+
+09.09.2025
+
+01.01.2026
+
+eingefügt
+
+2025-20
+
+§ 20quater Abs. 5
+
+02.12.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-31
+
 § 20quinquies
 
 11.12.2018
@@ -1337,6 +1463,36 @@ Abl. 2018, S. 2123
 eingefügt
 
 Abl. 2023, S. 2068
+
+§ 20sexies Abs. 2
+
+09.09.2025
+
+01.01.2026
+
+geändert
+
+2025-20
+
+§ 20sexies Abs. 3
+
+09.09.2025
+
+01.01.2026
+
+eingefügt
+
+2025-20
+
+§ 20sexies Abs. 4
+
+09.09.2025
+
+01.01.2026
+
+eingefügt
+
+2025-20
 
 Titel 5
 
@@ -1408,7 +1564,9 @@ eingefügt
 
 Abl. 2018, S. 2123
 
-§ 22ter
+ter
+
+§ 22
 
 06.12.2022
 
@@ -1468,6 +1626,21 @@ totalrevidiert
 
 Abl. 2018, S. 2123
 
+26
+
+700.101
+
+Kanton Schaffhausen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 25
 
 11.12.2018
@@ -1518,10 +1691,4 @@ geändert
 
 Abl. 2018, S. 2123
 
-24
-
-Kanton Schaffhausen
-
-700.101
-
-25
+27
