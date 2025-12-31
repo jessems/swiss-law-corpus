@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2025-06-01"
-source: "https://www.lexfind.ch/tolv/253124/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Delegationsverordnung*
-vom 4. Januar 2011 (Stand 1. Juni 2025)
+vom 4. Januar 2011 (Stand 1. Januar 2026)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -69,6 +69,13 @@ ermächtigt sind;
 d) ermächtigt zur Aussage und Aktenedition nach Art. 166 Abs. 1 Bst. c der
 Schweizerischen Zivilprozessordnung vom 19. Dezember 20086 sowie
 Art. 170 Abs. 2 und 3 und Art. 194 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007.7
+In Fällen nach Abs. 1 Bst. a dieser Bestimmung kann sich die Leiterin oder der
+Leiter des Rechtsdienstes des Departementes oder des mit der Angelegenheit
+betrauten Amtes von der Sachbearbeiterin oder dem Sachbearbeiter vertreten lassen bei:*
+a) Augenscheinen;
+b) mündlichen Verhandlungen.
+2
+
 Art. 3
 
 2. Sachbearbeiterin oder Sachbearbeiter
@@ -185,6 +192,7 @@ Erlasstitel
 Art. 1, Abs. 3
 Art. 2, Abs. 1
 Art. 2, Abs. 1, a)
+Art. 2, Abs. 2
 Art. 5
 Art. 5, Abs. 1
 Art. 5, Abs. 1, a)
@@ -208,8 +216,7 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
-Anhang 3
-Anhang 3
+Anhang 2
 Anhang 3
 Anhang 3
 Anhang 3
@@ -227,6 +234,7 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
 Artikeltitel geändert
 geändert
 geändert
@@ -235,7 +243,6 @@ eingefügt
 Artikeltitel geändert
 geändert
 eingefügt
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -267,6 +274,7 @@ nGS-Fundstelle
 2018-001
 2018-001
 2018-001
+2025-061
 2018-001
 
 Erlassdatum
@@ -275,6 +283,7 @@ Erlassdatum
 05.12.2017
 05.12.2017
 05.12.2017
+25.11.2025
 05.12.2017
 
 Vollzugsbeginn
@@ -283,6 +292,7 @@ Vollzugsbeginn
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2026
 01.01.2018
 
 2023-031
@@ -320,16 +330,15 @@ Vollzugsbeginn
 2021-050
 2022-041
 2023-072
+2025-061
 2013-001
 2016-025
 2016-056
 2017-046
-2018-017
 2018-001
+2018-017
 2018-052
 2019-002
-2019-020
-2019-036
 
 05.12.2017
 05.12.2017
@@ -348,6 +357,7 @@ Vollzugsbeginn
 15.06.2021
 28.06.2022
 21.11.2023
+25.11.2025
 11.06.2013
 15.12.2015
 19.04.2016
@@ -356,8 +366,6 @@ Vollzugsbeginn
 05.12.2017
 19.06.2018
 30.10.2018
-11.12.2018
-16.04.2019
 
 01.01.2018
 01.01.2018
@@ -376,6 +384,7 @@ Vollzugsbeginn
 01.07.2021
 01.09.2022
 01.01.2024
+01.01.2026
 01.07.2013
 01.01.2016
 01.05.2016
@@ -384,8 +393,6 @@ Vollzugsbeginn
 01.01.2018
 01.07.2018
 01.01.2019
-01.01.2019
-01.06.2019
 
 141.41
 Bestimmung
@@ -403,9 +410,14 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 3
 Anhang 4
 Anhang 4
 Anhang 4
+Anhang 4
 Anhang 5
 Anhang 5
 Anhang 5
@@ -414,6 +426,7 @@ Anhang 5
 Anhang 5
 Anhang 5
 Anhang 5
+Anhang 5
 Anhang 6
 Anhang 6
 Anhang 6
@@ -423,17 +436,17 @@ Anhang 6
 Anhang 6
 Anhang 6
 Anhang 6
-Anhang 7
-Anhang 7
-Anhang 7
-Anhang 7
-Anhang 7
-Anhang 7
-Anhang 7
+Anhang 6
 Anhang 7
 Anhang 7
 
 Änderungstyp
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -471,14 +484,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
+2019-020
+2019-036
 2019-048
 2019-047
 2020-017
@@ -493,9 +502,12 @@ nGS-Fundstelle
 2023-072
 2024-068
 2025-007
+2025-059
+2025-061
 2015-020
 2018-001
 2023-072
+2025-061
 2015-019
 2016-055
 2017-023
@@ -504,6 +516,7 @@ nGS-Fundstelle
 2021-068
 2023-072
 2025-001
+2025-061
 2017-033
 2017-046
 2018-001
@@ -512,6 +525,8 @@ nGS-Fundstelle
 2021-066
 
 Erlassdatum
+11.12.2018
+16.04.2019
 18.06.2019
 18.06.2019
 24.03.2020
@@ -526,9 +541,12 @@ Erlassdatum
 21.11.2023
 10.12.2024
 04.02.2025
+18.11.2025
+25.11.2025
 03.02.2015
 05.12.2017
 21.11.2023
+25.11.2025
 27.01.2015
 17.05.2016
 14.03.2017
@@ -537,6 +555,7 @@ Erlassdatum
 06.07.2021
 21.11.2023
 07.01.2025
+25.11.2025
 16.05.2017
 27.06.2017
 05.12.2017
@@ -545,6 +564,8 @@ Erlassdatum
 29.06.2021
 
 Vollzugsbeginn
+01.01.2019
+01.06.2019
 01.08.2019
 01.08.2019
 01.06.2020
@@ -559,9 +580,12 @@ Vollzugsbeginn
 01.01.2024
 01.01.2025
 01.03.2025
+01.01.2026
+01.01.2026
 01.01.2015
 01.01.2018
 01.01.2024
+01.01.2026
 01.01.2015
 01.06.2016
 01.04.2017
@@ -570,6 +594,7 @@ Vollzugsbeginn
 01.08.2021
 01.01.2024
 01.02.2025
+01.01.2026
 01.07.2017
 01.10.2017
 01.01.2018
@@ -580,46 +605,36 @@ Vollzugsbeginn
 2021-084
 2023-072
 2025-016
+2025-061
 2013-016
 2016-055
-2017-008
-2018-001
-2019-036
-2020-004
-2020-043
-2020-080
-2023-072
 
 09.11.2021
 21.11.2023
 29.04.2025
+25.11.2025
 08.10.2013
 17.05.2016
-22.11.2016
-05.12.2017
-16.04.2019
-07.01.2020
-26.05.2020
-13.10.2020
-21.11.2023
 
 01.01.2022
 01.01.2024
 01.06.2025
+01.01.2026
 01.11.2013
 01.06.2016
-01.01.2017
-01.01.2018
-01.06.2019
-01.01.2020
-01.07.2020
-01.01.2021
-01.01.2024
 
 5
 
 141.41
 Bestimmung
+Anhang 7
+Anhang 7
+Anhang 7
+Anhang 7
+Anhang 7
+Anhang 7
+Anhang 7
+Anhang 8
 Anhang 8
 Anhang 8
 Anhang 8
@@ -644,8 +659,23 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2017-008
+2018-001
+2019-036
+2020-004
+2020-043
+2020-080
+2023-072
 2017-017
 2018-001
 2019-089
@@ -657,8 +687,16 @@ nGS-Fundstelle
 2022-081
 2024-048
 2024-068
+2025-059
 
 Erlassdatum
+22.11.2016
+05.12.2017
+16.04.2019
+07.01.2020
+26.05.2020
+13.10.2020
+21.11.2023
 13.12.2016
 05.12.2017
 03.12.2019
@@ -670,8 +708,16 @@ Erlassdatum
 20.12.2022
 19.11.2024
 10.12.2024
+18.11.2025
 
 Vollzugsbeginn
+01.01.2017
+01.01.2018
+01.06.2019
+01.01.2020
+01.07.2020
+01.01.2021
+01.01.2024
 01.06.2017
 01.01.2018
 01.01.2020
@@ -683,6 +729,7 @@ Vollzugsbeginn
 01.01.2023
 01.07.2024
 01.01.2025
+01.01.2026
 
 Änderungstyp
 Grunderlass
@@ -705,21 +752,14 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-eingefügt
-geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
 
 nGS-Fundstelle
 46–2
 2013-001
 2013-016
 2014-020
-2015-041
 2015-042
+2015-041
 2015-019
 2015-020
 2016-001
@@ -734,11 +774,6 @@ nGS-Fundstelle
 2017-033
 2017-046
 2017-046
-2017-046
-2018-001
-2018-001
-2018-001
-2018-001
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -762,11 +797,8 @@ Erlassdatum
 16.05.2017
 27.06.2017
 27.06.2017
-27.06.2017
-05.12.2017
-05.12.2017
-05.12.2017
-05.12.2017
+
+6
 
 Vollzugsbeginn
 01.02.2011
@@ -789,11 +821,6 @@ Vollzugsbeginn
 01.07.2017
 01.10.2017
 01.10.2017
-01.10.2017
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
 
 Bestimmung
 Erlass
@@ -816,6 +843,23 @@ Anhang 5
 Anhang 6
 Anhang 2
 Anhang 3
+
+141.41
+Erlassdatum
+27.06.2017
+05.12.2017
+05.12.2017
+05.12.2017
+05.12.2017
+
+Vollzugsbeginn
+01.10.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Bestimmung
 Anhang 6
 Art. 1, Abs. 3
 Art. 2, Abs. 1
@@ -824,23 +868,16 @@ Art. 5
 
 05.12.2017
 05.12.2017
+05.12.2017
 
+01.01.2018
 01.01.2018
 01.01.2018
 
 Art. 5, Abs. 1, b)
 Art. 5a
-
-6
-
-2018-001
-2018-001
-
-141.41
-Erlassdatum Vollzugsbeginn Bestimmung
-05.12.2017
-01.01.2018
 Art. 6
+
 05.12.2017
 05.12.2017
 05.12.2017
@@ -875,11 +912,6 @@ Art. 6
 08.12.2020
 15.12.2020
 16.02.2021
-11.05.2021
-01.06.2021
-15.06.2021
-15.06.2021
-29.06.2021
 
 01.01.2018
 01.01.2018
@@ -915,11 +947,6 @@ Art. 6
 01.01.2021
 01.01.2021
 18.02.2021
-01.06.2021
-02.06.2021
-01.07.2021
-21.06.2021
-01.10.2021
 
 Art. 6, Abs. 1
 Art. 6a
@@ -955,22 +982,15 @@ Anhang 6
 Anhang 3
 Anhang 2
 Anhang 2
-Anhang 8
-Anhang 8
-Anhang 2
-Anhang 3
-Anhang 6
-
-06.07.2021
-28.09.2021
-
-01.08.2021
-01.10.2021
-
-Anhang 5
-Anhang 8
 
 Änderungstyp
+Inhalt geändert
+eingefügt
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
 Artikeltitel geändert
 geändert
 eingefügt
@@ -1006,15 +1026,15 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Name und Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
+2017-046
+2018-001
+2018-001
+2018-001
+2018-001
+2018-001
+2018-001
 2018-001
 2018-001
 2018-001
@@ -1031,8 +1051,8 @@ nGS-Fundstelle
 2019-020
 2019-036
 2019-036
-2019-047
 2019-048
+2019-047
 2019-089
 2019-102
 2020-004
@@ -1050,18 +1070,33 @@ nGS-Fundstelle
 2020-100
 2020-122
 2021-012
-2021-042
-2021-046
-2021-050
-2021-049
-2021-066
-2021-068
-2021-077
 
 7
 
 141.41
 Erlassdatum
+11.05.2021
+01.06.2021
+15.06.2021
+15.06.2021
+29.06.2021
+
+Vollzugsbeginn
+01.06.2021
+02.06.2021
+01.07.2021
+21.06.2021
+01.10.2021
+
+Bestimmung
+Anhang 8
+Anhang 8
+Anhang 2
+Anhang 3
+Anhang 6
+
+06.07.2021
+28.09.2021
 09.11.2021
 16.11.2021
 18.01.2022
@@ -1085,10 +1120,17 @@ Erlassdatum
 07.01.2025
 04.02.2025
 29.04.2025
+18.11.2025
+18.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
 
-8
-
-Vollzugsbeginn
+01.08.2021
+01.10.2021
 01.01.2022
 01.12.2021
 20.01.2022
@@ -1112,8 +1154,17 @@ Vollzugsbeginn
 01.02.2025
 01.03.2025
 01.06.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
-Bestimmung
+Anhang 5
+Anhang 8
 Anhang 6
 Anhang 3
 Anhang 8
@@ -1137,12 +1188,29 @@ Anhang 8
 Anhang 5
 Anhang 3
 Anhang 6
+Anhang 3
+Anhang 8
+Art. 2, Abs. 2
+Anhang 2
+Anhang 3
+Anhang 4
+Anhang 5
+Anhang 6
+
+8
 
 Änderungstyp
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1157,6 +1225,14 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1164,6 +1240,13 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+2021-042
+2021-046
+2021-050
+2021-049
+2021-066
+2021-068
+2021-077
 2021-084
 2021-085
 2022-005
@@ -1187,6 +1270,14 @@ nGS-Fundstelle
 2025-001
 2025-007
 2025-016
+2025-059
+2025-059
+2025-061
+2025-061
+2025-061
+2025-061
+2025-061
+2025-061
 
 141.41
 Anhang
@@ -1436,6 +1527,8 @@ sGS 140.1.
 2	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 3	Geändert durch Abschnitt II des Nachtrags zur V über die Arbeitslosenversicherung und Arbeitsvermittlung vom 28. Juni 2022, nGS 2022-041 (sGS 361.11)
 
+1
+
 141.41
 
 Nr.
@@ -1554,8 +1647,16 @@ und Fischerei
 und Arbeitsvermittlung vom 22. Januar 2013, nGS 48–60 (sGS 361.11).
 5	Aufgehoben durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
 
+2
+
 141.41
 
+Nr.
+
+Zuständige
+Dienststelle
+
+Angelegenheit
 Umschreibung
 
 Grundlage
@@ -1566,36 +1667,13 @@ und Mitarbeiter
 
 VD.A.096
 
-Volkswirtschaftsdepartement
+…
 
-Genehmigung von
-Bewirtschaftungsverträgen,
-Auszahlungslisten
-und Vernetzungsprojekten für die
-Abgeltung von
-ökologischen
-Leistungen; Antrag
-für Bundesbeiträge
+…
 
-Art. 14 des
-Gesetzes über die
-Abgeltung
-ökologischer
-Leistungen und
-Anhang 2 der
-Verordnung über
-die Abgeltung
-ökologischer
-Leistungen
+…
 
-Leiterin oder Leiter
-des Amtes für
-Natur, Jagd und
-Fischerei sowie Leiterin oder Leiter
-der Abteilung
-Natur und Landschaft des Amtes
-für Natur, Jagd und
-Fischerei
+…
 
 VD.A.10
 
@@ -1646,34 +1724,6 @@ Mitarbeiterinnen
 und Mitarbeiter
 des departementalen Rechtsdienstes
 
-Nr.
-
-Zuständige
-Dienststelle
-
-Angelegenheit
-
-6	Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-7	Geändert durch Abschnitt II Ziff. 2 der V zum Einführungsgesetz zur Bundesgesetzgebung
-über Geldspiele vom 25. August 2020, nGS 2020-067 (sGS 455.11).
-
-141.41
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
 VD.A.128
 
 Volkswirtschaftsdepartement
@@ -1709,7 +1759,34 @@ VD.A.139
 
 …
 
-VD.B.01.0110
+6
+Aufgehoben durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
+7	Geändert durch Abschnitt II Ziff. 2 der V zum Einführungsgesetz zur Bundesgesetzgebung
+über Geldspiele vom 25. August 2020, nGS 2020-067 (sGS 455.11).
+8	Geändert durch XVIII. Nachtrag vom 16. Februar 2021, nGS 2021-012.
+9
+Aufgehoben durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+
+3
+
+141.41
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+VD.B.01.011
 
 Amt für
 Wirtschaft
@@ -1738,7 +1815,7 @@ Sachbearbeiter
 der Abteilung
 Arbeitsinspektorat
 
-VD.B.01.0211 …
+VD.B.01.022
 
 …
 
@@ -1746,7 +1823,9 @@ VD.B.01.0211 …
 
 …
 
-VD.B.01.0311 …
+…
+
+VD.B.01.03 2
 
 …
 
@@ -1754,13 +1833,23 @@ VD.B.01.0311 …
 
 …
 
-VD.B.01.0411
+…
+
+VD.B.01.04 2
 
 …
 
 …
 
 …
+
+…
+
+VD.B.01.05 3
+
+Amt für
+Wirtschaft
+und Arbeit
 
 Erteilen und Entzug
 von Bewilligungen
@@ -1772,42 +1861,14 @@ Bundesgesetzes
 über das Gewerbe
 der Reisenden
 
-Leiterin oder
-Leiter und Sachbear­beiterin oder
-Sachbearbeiter der
+Leiterin oder Leiter
+und Sachbear­bei­
+terin oder Sach­bearbeiter der
 Stabsstelle Support
 
-…
+VD.B.01.06 3
 
-VD.B.01.0512 Amt für
-Wirtschaft
-und Arbeit
-
-8	Geändert durch XVIII. Nachtrag vom 16. Februar 2021, nGS 2021-012.
-9
-Aufgehoben durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-10	Eingefügt durch Abschnitt II der V des Kantons St.Gallen über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung in Zusammenhang mit der Covid-19-Epidemie (Schutzschirm) vom 15. Juni 2021, nGS 2021-050 (sGS 571.303).
-11	Aufgehoben durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-12	Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-
-141.41
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-VD.B.01.0613 Amt für
+Amt für
 Wirtschaft
 und Arbeit
 
@@ -1826,7 +1887,9 @@ Leiterin oder Leiter
 der Stabsstelle
 Support
 
-VD.B.01.0714 Amt für
+VD.B.01.074
+
+Amt für
 Wirtschaft
 und Arbeit
 
@@ -1855,7 +1918,34 @@ vom Hauptabteilungsleiter bezeichnete Sachbearbei­
 terin oder bezeichneter Sachbearbeiter der Abteilung
 Arbeitsmarkt
 
-VD.B.01.0815 Amt für
+1	Eingefügt durch Abschnitt II der V des Kantons St.Gallen über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung in Zusammenhang mit der Covid-19-Epidemie
+(Schutzschirm) vom 15. Juni 2021, nGS 2021-050 (sGS 571.303).
+2	Aufgehoben durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+3	Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+4	Geändert durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
+
+4
+
+141.41
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+VD.B.01.085
+
+Amt für
 Wirtschaft
 und Arbeit
 (als kantonale
@@ -1884,7 +1974,9 @@ Sachbearbeiter
 der Abteilung
 Arbeitsmarkt
 
-VD.B.01.0913 Amt für
+VD.B.01.096
+
+Amt für
 Wirtschaft
 und Arbeit
 
@@ -1905,27 +1997,11 @@ Sachbearbeiterin
 oder Sachbearbeiter der Stabsstelle
 Support
 
-13	Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-14 Eingefügt durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.10
-15 Geändert durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
+VD.B.01.10 7
 
-141.41
-
-Nr.
-
-Zuständige
-Dienststelle
-
-VD.B.01.1016 Amt für
+Amt für
 Wirtschaft
 und Arbeit
-
-16
-
-Angelegenheit
-Umschreibung
-
-Grundlage
 
 Gebührenerhebung
 für die Kosten der
@@ -1936,12 +2012,6 @@ Bundesgesetzes
 über Massnahmen
 zur Bekämpfung
 der Schwarzarbeit
-
-Eingefügt durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
 
 Leiterin oder Leiter
 der Hauptabteilung
@@ -1957,14 +2027,24 @@ Sachbearbeiter
 der Abteilung
 Arbeitsmarkt
 
+5
+Geändert durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
+6	Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+7
+Eingefügt durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
+
+5
+
 141.41
 
 Nr.
 
+VD.B.02.018
+
 Zuständige
 Dienststelle
 
-VD.B.02.0117 Amt für
+Amt für
 Wirtschaft
 und Arbeit
 (als kantonale
@@ -2030,26 +2110,27 @@ Mitarbeiterin
 oder Mitarbeiter
 Contact Center
 
-17	Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+8	Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+
+6
 
 141.41
-
-Nr.
-
-Zuständige
-Dienststelle
-
 Angelegenheit
 
 Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
+Zuständige
+Dienststelle
+
 Umschreibung
 
 Grundlage
 
-VD.B.02.0218 Amt für
+VD.B.02.02 9
+
+Amt für
 Wirtschaft
 und Arbeit
 (als kantonale
@@ -2078,7 +2159,9 @@ für arbeitsmarktliche Massnahmen
 (LAM) kollektiv zu
 zweien
 
-VD.B.02.0318 Amt für
+VD.B.02.03 9
+
+Amt für
 Wirtschaft
 und Arbeit
 
@@ -2133,43 +2216,33 @@ Regionalförsterin
 oder
 Regionalförster
 
-VD.B.04.0119 Landwirtschaftsamt
-
 Vollzug der
-Direktzahlungsverordnung
+Waldgesetzgebung
 
-Art. 2 der
-Landwirtschaftsverordnung
+Eidgenössische
+und kantonale
+Gesetzgebung
+über den Wald
 
-Leiterin oder
-Leiter der
-Abteilung
-Direktzahlungen
+– Leiterin oder
+Leiter und
+Mitarbeiterin
+oder Mitarbeiter
+Fachbereich
+Waldrecht und
+Planung
+– Leiterin oder
+Leiter Fachbereich Wald und
+Naturgefahren
 
-VD.B.04.0219 Landwirtschaftsamt
+Nr.
 
-Vollzug der Einzelkulturbeitrags­
-verordnung
+VD.B.03.0310 Kantonsforstamt
 
-Art. 2 der
-Landwirtschaftsverordnung
+9	Geändert durch Abschnitt II des Nachtrags zur V über die Arbeitslosenversicherung und Arbeitsvermittlung vom 28. Juni 2022, nGS 2022-041 (sGS 361.11).
+10	Eingefügt durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
 
-Leiterin oder
-Leiter der
-Abteilung
-Direktzahlungen
-
-VD.B.04.0320 …
-
-…
-
-…
-
-…
-
-18	Geändert durch Abschnitt II des Nachtrags zur V über die Arbeitslosenversicherung und Arbeitsvermittlung vom 28. Juni 2022, nGS 2022-041 (sGS 361.11).
-19	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-20	Aufgehoben durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+7
 
 141.41
 
@@ -2188,7 +2261,43 @@ Umschreibung
 
 Grundlage
 
-VD.B.04.0421 Landwirtschaftsamt
+VD.B.04.0111 Landwirtschaftsamt
+
+Vollzug der
+Direktzahlungsverordnung
+
+Art. 2 der
+Landwirtschaftsverordnung
+
+Leiterin oder
+Leiter der
+Abteilung
+Direktzahlungen
+
+VD.B.04.0211 Landwirtschaftsamt
+
+Vollzug der Einzelkulturbeitrags­
+verordnung
+
+Art. 2 der
+Landwirtschaftsverordnung
+
+Leiterin oder
+Leiter der
+Abteilung
+Direktzahlungen
+
+VD.B.04.0312 …
+
+…
+
+…
+
+…
+
+VD.B.04.04 11
+
+Landwirtschaftsamt
 
 Vollzug der Landwirtschaftlichen
 Begriffsverordnung
@@ -2266,7 +2375,27 @@ Verbindung
 mit Art. 2 der
 Landwirtschaftsverordnung
 
-VD.B.04.08
+11	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+12	Aufgehoben durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+
+8
+
+141.41
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
 
 Landwirtschaftsamt
 
@@ -2286,26 +2415,7 @@ oder Sachbearbeiter des Bereichs
 landwirtschaftliche
 Pacht
 
-21	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-
-141.41
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-VD.B.04.0922 Landwirtschaftsamt
+VD.B.04.0913 Landwirtschaftsamt
 
 Grundbuchanmerkungen bei
 Strukturverbesserungen: Bodenverbesserungen
@@ -2319,7 +2429,7 @@ Leiterin oder Leiter
 der Abteilung
 Strukturverbesserungen und BGBB
 
-VD.B.04.1023 Landwirtschaftsamt
+VD.B.04.1013 Landwirtschaftsamt
 
 Grundbuchanmerkungen bei
 Strukturverbesserungen: Landwirtschaftliche Gebäude
@@ -2332,7 +2442,7 @@ Art. 42 der eidgenössischen Strukturverbesserungsverordnung
 Landwirtschaftliche Kreditgenossenschaft des
 Kantons St.Gallen
 
-VD.B.04.1123 Landwirtschaftsamt
+VD.B.04.1113 Landwirtschaftsamt
 
 Vollzug des
 Pflanzenschutzes
@@ -2351,7 +2461,7 @@ Leiter der
 Fachstelle für
 Pflanzenschutz
 
-VD.B.04.1223 Landwirtschaftsamt
+VD.B.04.1213 Landwirtschaftsamt
 
 Vollzug des Pflanzenschutzes im
 Bereich Landwirtschaft und
@@ -2371,8 +2481,11 @@ Art. 56 Abs. 3 der
 eidgenössischen
 Pflanzenschutzverordnung
 
-22	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-23	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+VD.B.04.08
+
+13	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+
+9
 
 141.41
 
@@ -2421,7 +2534,7 @@ Weinbau; Art. 30
 Bst. a und Art. 41
 der Landwirtschaftsverordnung
 
-VD.B.05.0124 Amt für Natur,
+VD.B.05.0114 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -2439,7 +2552,7 @@ des Amtes für
 Natur, Jagd und
 Fischerei
 
-VD.B.05.0225 Amt für Natur,
+VD.B.05.0215 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -2463,7 +2576,7 @@ Amtes für Natur,
 Jagd und Fischerei
 
 VD.B.05.02.01 Amt für Natur,
-26
+16
 Jagd und
 Fischerei
 
@@ -2489,10 +2602,12 @@ oder Leiter
 der Fachstelle
 für Weinbau
 
-24 Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-25	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+14 Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+15	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
 vom 9. Dezember 2014, nGS 2015-042.
-26	Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+16	Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+
+10
 
 141.41
 
@@ -2511,7 +2626,7 @@ Umschreibung
 
 Grundlage
 
-VD.B.05.0327 Amt für Natur,
+VD.B.05.0317 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -2540,7 +2655,7 @@ und Landschaft des
 Amtes für Natur,
 Jagd und Fischerei
 
-VD.B.05.0428 Amt für Natur,
+VD.B.05.0418 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -2562,7 +2677,7 @@ und Landschaft des
 Amtes für Natur,
 Jagd und Fischerei
 
-VD.B.05.0529 …
+VD.B.05.0519 …
 
 …
 
@@ -2570,7 +2685,7 @@ VD.B.05.0529 …
 
 …
 
-VD.B.05.0630 Amt für Natur,
+VD.B.05.06 20 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -2585,12 +2700,14 @@ der Abteilung
 Natur und
 Landschaft
 
-27	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+17	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
 vom 9. Dezember 2014, nGS 2015-042.
-28	Eingefügt durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+18	Eingefügt durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
 vom 9. Dezember 2014, nGS 2015-042.
-29 Aufgehoben durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-30 Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+19 Aufgehoben durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+20 Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+
+11
 
 141.41
 Anhang
@@ -3292,6 +3409,20 @@ der Grundbuchaufsicht des Amtes
 für Gemeinden
 und Bürgerrecht
 
+DI.A.18.02 24 Departement
+des Innern
+
+Eröffnung Finanzausgleichsbeiträge
+
+Art. 10, 16, 17ater,
+19a und 25 des
+Finanzausgleichsgesetzes
+
+Leiterin oder Leiter
+des Amtes für
+Gemeinden und
+Bürgerrecht
+
 Leiterin oder
 Leiter des Amtes
 für Gemeinden
@@ -3310,6 +3441,7 @@ Bürgerrecht
 21	Aufgehoben durch Abschnitt II Ziff. 1 des XIV. Nachtrags zur VV zum Gesetz über die Urnenabstimmungen vom 11. Dezember 2018, nGS 2019-020 (sGS 125.31).
 22 Aufgehoben durch III. Nachtrag vom 11. Juni 2013, nGS 2013-001.
 23 Eingefügt durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+24 Eingefügt durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
 
 141.41
 
@@ -3328,7 +3460,7 @@ Umschreibung
 
 Grundlage
 
-DI.A.1924
+DI.A.1925
 
 Departement
 des Innern
@@ -3403,51 +3535,45 @@ Sachbearbeiterin
 oder Sachbearbeiter der Sozialhilfe des Amtes
 für Soziales
 
-DI.A.2225
+DI.A.2226
 
 Departement
 des Innern
 
-Richtigstellungsbegehren und
-Einsprachen in
+Unterstützungsanzeigen, Richtigstellungsbegehren
+und Einsprachen in
 der interkantonalen
 Sozialhilfe
 
-Art. 28 und 33 des
-eidgenössischen
-Zuständigkeitsgesetzes
+Art. 28, 30 und 33
+des eidgenössischen Zuständigkeitsgesetzes
 
-Leiterin oder
-Leiter der Abteilung Familie und
-Sozialhilfe und
 Leiterin oder Leiter
 des Stabs des
 Amtes für Soziales
 
-DI.A.2325
+DI.A.2326
 
 Departement
 des Innern
 
+Abweisungsbeschlüsse und
 Beschwerden
 gegen Abweisungsbeschlüsse in
 der interkantonalen
 Sozialhilfe
 
-Art. 34 Abs. 2 des
+Art. 34 des
 eidgenössischen
 Zuständigkeitsgesetzes
 
-Leiterin oder
-Leiter der Abteilung Familie und
-Sozialhilfe und
 Leiterin oder Leiter
-des Stabs des
-Amtes für Soziales
+des Amtes für
+Soziales
 
-24	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+25	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-25 Geändert durch XXVI. Nachtrag vom 4. Februar 2025, nGS 2025-007.
+26 Geändert durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
 
 141.41
 
@@ -3466,7 +3592,7 @@ Umschreibung
 
 Grundlage
 
-DI.A.2426
+DI.A.2427
 
 Departement
 des Innern
@@ -3490,7 +3616,7 @@ und Behinderung
 des Amtes für
 Soziales
 
-DI.A.2527
+DI.A.2528
 
 …
 
@@ -3500,7 +3626,7 @@ DI.A.2527
 
 …
 
-DI.A.2627
+DI.A.2628
 
 …
 
@@ -3510,7 +3636,7 @@ DI.A.2627
 
 …
 
-DI.A.27
+DI.A.2729
 
 Departement
 des Innern
@@ -3526,8 +3652,11 @@ Zivilgesetzbuch
 
 Leiterin oder
 Leiter Rechtsdienst
+und Juristinnen
+oder Juristen des
+Rechtsdienstes
 
-DI.A.28
+DI.A.2829
 
 Departement
 des Innern
@@ -3545,6 +3674,9 @@ Zivilgesetzbuch
 
 Leiterin oder
 Leiter Rechtsdienst
+und Juristinnen
+oder Juristen des
+Rechtsdienstes
 
 DI.A.29
 
@@ -3573,9 +3705,10 @@ im Ausland
 Leiterin oder
 Leiter Rechtsdienst
 
-26	Geändert durch XXVI. Nachtrag vom 4. Februar 2025, nGS 2025-007.
-27	Aufgehoben durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und
+27	Geändert durch XXVI. Nachtrag vom 4. Februar 2025, nGS 2025-007.
+28	Aufgehoben durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und
 Pflegeheime vom 10. Dezember 2024, nGS 2024-068 (sGS 381.18).
+29 Geändert durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
 
 141.41
 Angelegenheit
@@ -3591,7 +3724,7 @@ Umschreibung
 
 Grundlage
 
-DI.A.3028
+DI.A.30 30
 
 Departement
 des Innern
@@ -3611,7 +3744,7 @@ Familie und
 Sozialhilfe des
 Amtes für Soziales
 
-DI.A.3129
+DI.A.3131
 
 Departement
 des Innern
@@ -3632,7 +3765,7 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.A.3229
+DI.A.3231
 
 Departement
 des Innern
@@ -3654,7 +3787,7 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.A.3330
+DI.A.3332
 
 Departement
 des Innern
@@ -3678,7 +3811,7 @@ und Behinderung
 des Amtes für
 Soziales
 
-DI.A.3430
+DI.A.3432
 
 Departement
 des Innern
@@ -3709,10 +3842,10 @@ Soziales
 
 Nr.
 
-28	Geändert durch Art. 10 der V über die Entschädigung und den Spesenersatz bei Beistandschaften vom 11. Dezember 2012, nGS 48–47 (sGS 912.51).
-29	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+30	Geändert durch Art. 10 der V über die Entschädigung und den Spesenersatz bei Beistandschaften vom 11. Dezember 2012, nGS 48–47 (sGS 912.51).
+31	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-30 Geändert durch XXVI. Nachtrag vom 4. Februar 2025, nGS 2025-007.
+32 Geändert durch XXVI. Nachtrag vom 4. Februar 2025, nGS 2025-007.
 
 141.41
 
@@ -3730,7 +3863,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-DI.A.3531
+DI.A.3533
 
 Departement
 des Innern
@@ -3746,7 +3879,7 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.A.36 32
+DI.A.36 34
 
 Departement
 des Innern
@@ -3769,22 +3902,29 @@ Adoptiv- und
 Pflegefamilien des
 Amtes für Soziales
 
-DI.A.3733
+DI.A.3735
 
 Departement
 des Innern
 
 Erteilung und
+Entzug der Anerkennung von Anbietern des betreuten
+Wohnens, die nicht
+auf der Pflegeheimliste aufgeführt sind
+
 Art. 4ter Abs. 3 des
-Entzug der AnerErgänzungsleiskennung von Anbie- tungsgesetzes
-tern des betreuten
-Wohnens
+Ergänzungsleistungsgesetzes
+und Art. 9a der
+Verordnung über
+die Vergütung
+von Krankheitsund Behinderungskosten bei
+den Ergänzungsleistungen
 
 Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.A.3834
+DI.A.3836
 
 Departement
 des Innern
@@ -3806,7 +3946,31 @@ Leiterin oder Leiter
 des Stabs des
 Amtes für Soziales
 
-DI.A.39 35
+33	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
+48–37 (sGS 381.11).
+34 Geändert durch XXVI. Nachtrag vom 4. Februar 2025, nGS 2025-007.
+35 Geändert durch Abschnitt II des VII. Nachtrags zur V über die Vergütung von Krankheits- und
+Behinderungskosten bei den Ergänzungsleistungen vom 18. November 2025, nGS 2025-059
+(sGS 351.53).
+36 Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+
+141.41
+Zuständige
+Dienststelle
+
+Nr.
+
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+DI.A.39 37
 
 Departement
 des Innern
@@ -3830,30 +3994,7 @@ und Stv. Leiterin
 oder Stv. Leiter des
 Amtes für Kultur
 
-31	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
-48–37 (sGS 381.11).
-32 Geändert durch XXVI. Nachtrag vom 4. Februar 2025, nGS 2025-007.
-33	Eingefügt durch Abschnitt II des V. Nachtrags zur V über die Vergütung von Krankheitsund Behinderungskosten bei den Ergänzungsleistungen vom 13. Oktober 2020, nGS 2020084 (sGS 351.53).
-34 Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-35 Eingefügt durch XIX. Nachtrag vom 15. Juni 2021, nGS 2021-049.
-
-141.41
-Zuständige
-Dienststelle
-
-Nr.
-
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-DI.A.40 36
+DI.A.40 38
 
 Departement
 des Innern
@@ -3876,7 +4017,7 @@ Integration und
 Gleichstellung des
 Amtes für Soziales
 
-DI.A.4136
+DI.A.4138
 
 Departement
 des Innern
@@ -3896,7 +4037,7 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.A.4237
+DI.A.4239
 
 Departement
 des Innern
@@ -3924,11 +4065,34 @@ und Behinderung
 des Amtes für
 Soziales
 
-36
-37
+DI.A.4340
 
+Departement
+des Innern
+
+Akkreditierung
+der Anbietenden
+von Deutschkursen
+
+Kantonale
+Integrations­
+programme (KIP)
+
+Leiterin oder Leiter
+der Abteilung
+Integration und
+Gleichstellung des
+Amtes für Soziales
+
+37
+38
+39
+40
+
+Eingefügt durch XIX. Nachtrag vom 15. Juni 2021, nGS 2021-049.
 Eingefügt durch XXII. Nachtrag vom 22. November 2022, nGS 2022-059.
 Geändert durch XXVI. Nachtrag vom 4. Februar 2025, nGS 2025-007.
+Eingefügt durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
 
 141.41
 
@@ -4788,7 +4952,8 @@ Anstellung und
 Anordnungen zur
 Gestaltung des
 Arbeitsverhältnisses
-(ohne Beförderung
+(ohne individuelle
+Lohnmassnahmen
 und Kündigung) für
 öffentlich-rechtliche
 Angestellte des
@@ -4797,12 +4962,13 @@ Bildungsdepartementes
 Art. 11 und 12 des
 Personalgesetzes
 
-Leiterin oder
-Leiter des Dienstes
-für Recht und
-Personal
+Amtsleiterin
+oder Amtsleiter
+gemeinsam mit
+der Leiterin oder
+dem Leiter HRM
 
-BLD.A.022
+BLD.A.023
 
 Bildungsdepartement
 
@@ -4822,7 +4988,7 @@ Rektorin
 oder Rektor
 der Mittelschule
 
-BLD.A.033
+BLD.A.034
 
 …
 
@@ -4832,7 +4998,17 @@ BLD.A.033
 
 …
 
-BLD.A.044
+BLD.A.045
+
+…
+
+…
+
+…
+
+…
+
+BLD.A.052
 
 Bildungsdepartement
 
@@ -4840,28 +5016,35 @@ An­stellung und
 Anordnungen zur
 Gestaltung des
 Arbeitsverhältnisses
-(ohne Beförderung
-und Kündigung) für
-Leitungen der
-Berufs- und Laufbahnberatungen
+(ohne individuelle
+Lohnmassnahmen
+und Kündigung)
+für das Personal der
+Berufs-, Studienund Laufbahnberatungsstellen (ohne
+Leiterin oder Leiter)
 
 Art. 11 und 12 des
 Personalgesetzes
 
 Leiterin
-oder Leiter
-des Amtes für
-Berufsbildung
+oder Leiter der
+Zentralstelle für
+Berufsberatung
+gemeinsam mit
+der Leiterin oder
+dem Leiter HRM
 
 1
 2
 3
 4
+5
 
 sGS 140.1.
+Geändert durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 Aufgehoben durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+Aufgehoben durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
 
 141.41
 
@@ -4879,22 +5062,6 @@ und Mitarbeiter
 Umschreibung
 
 Grundlage
-
-BLD.A.055
-
-Bildungsdepartement
-
-An­stellung und
-Anordnungen zur
-Gestaltung des
-Arbeitsverhältnisses
-(ohne Beförderung
-und Kündigung) für
-das Personal der
-Berufs- und Laufbahnberatungen
-
-Art. 11 und 12 des
-Personalgesetzes
 
 BLD.A.06
 
@@ -4952,7 +5119,7 @@ BLD.A.096
 
 …
 
-BLD.A.106
+BLD.A.10 6
 
 …
 
@@ -5000,32 +5167,6 @@ Leiterin oder
 Leiter des Amtes
 für Mittelschulen
 
-Leiterin
-oder Leiter der
-Zentralstelle für
-Berufsberatung
-
-5
-Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-6	Aufgehoben durch Abschnitt II Ziff. 1 der Sonderschulverordnung vom 3. Februar 2015,
-nGS 2015-020.
-
-141.41
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Angelegenheit
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
 BLD.A.137
 
 …
@@ -5036,7 +5177,7 @@ BLD.A.137
 
 …
 
-BLD.A.148
+BLD.A.14 8
 
 Bildungsdepartement
 
@@ -5055,7 +5196,30 @@ Sonderpädagogik
 des Amtes für
 Volksschule
 
-BLD.A.158
+6	Aufgehoben durch Abschnitt II Ziff. 1 der Sonderschulverordnung vom 3. Februar 2015,
+nGS 2015-020.
+7	Aufgehoben durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+8	Eingefügt durch Abschnitt II Ziff. 1 der Sonderschulverordnung vom 3. Februar 2015, nGS
+2015-020.
+
+141.41
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+BLD.A.159
 
 Bildungsdepartement
 
@@ -5073,7 +5237,7 @@ Sonderpädagogik
 des Amtes für
 Volksschule
 
-BLD.A.168
+BLD.A.169
 
 Bildungsdepartement
 
@@ -5092,7 +5256,7 @@ Sonderpädagogik
 des Amtes für
 Volksschule
 
-BLD.A.179
+BLD.A.1710
 
 Bildungs­
 departement
@@ -5109,7 +5273,7 @@ Sachbearbeiterin
 oder Sachbearbeiter der Abteilung
 Sonderpädagogik
 
-BLD.A.187
+BLD.A.1811
 
 …
 
@@ -5119,7 +5283,7 @@ BLD.A.187
 
 …
 
-BLD.A.197
+BLD.A.1911
 
 …
 
@@ -5129,7 +5293,7 @@ BLD.A.197
 
 …
 
-BLD.A.209
+BLD.A.2010
 
 Bildungs­
 departement
@@ -5148,49 +5312,15 @@ Sachbearbeiterin
 oder Sachbearbeiter der Abteilung
 Sonderpädagogik
 
-BLD.A.219
+BLD.A.2112
 
-Bildungs­
-departement
+…
 
-Erlass von Beiträgen
-der Unterhaltspflichtigen für
-Verpflegung,
-Betreuung und
-Pflege
+…
 
-Kap. 13.1.6 des
-SonderpädagogikKonzepts für die
-Sonderschulung
+…
 
-Bereichsleiterin
-oder Bereichsleiter
-Finanzen in der
-Abteilung
-Sonderpädagogik
-
-7
-Aufgehoben durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-8	Eingefügt durch Abschnitt II Ziff. 1 der Sonderschulverordnung vom 3. Februar 2015, nGS
-2015-020.
-9
-Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-
-141.41
-Zuständige
-Dienststelle
-
-Nr.
-
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
+…
 
 BLD.A.2210
 
@@ -5215,10 +5345,124 @@ Leiterin oder Leiter
 der Abteilung
 Sonderpädagogik
 
-BLD.A.2310
+9	Eingefügt durch Abschnitt II Ziff. 1 der Sonderschulverordnung vom 3. Februar 2015, nGS
+2015-020.
+10 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+11 Aufgehoben durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+12 Aufgehoben durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
 
-Bildungs­
-departement
+141.41
+Zuständige
+Dienststelle
+
+Nr.
+
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+BLD.A.22.0113 Bildungsdepartement
+
+Genehmigung von
+Entnahmen aus dem
+Infrastrukturfonds
+im Betrag über
+Fr. 500 000.–
+bis 1 000 000.–
+
+Art. 35 der
+Verordnung über
+die Anerkennung
+und Finanzierung
+von privaten
+Sonderschulen
+
+Generalsekretärin
+oder Generalsekretär des
+Bildungsdepartementes gemeinsam
+mit der Leiterin
+oder dem Leiter
+des Amtes für
+Volksschule
+
+BLD.A.22.0213 Bildungsdepartement
+
+Zulassung von
+selbständigen
+Fachpersonen in
+der Frühförderung
+
+Art. 1 Abs. 2 der
+Verordnung über
+die Anerkennung
+und Finanzierung
+von privaten
+Sonderschulen
+
+Leiterin oder Leiter
+der Abteilung
+Sonderpädagogik
+
+BLD.A.22.0313 Bildungsdepartement
+
+Kostengutsprache
+für behinderungsbedingte Wochenend- und Ferien­
+betreuung
+
+Kap. 4.5.1 des
+SonderpädagogikKonzepts für die
+Sonderschulung
+
+Leiterin oder Leiter
+der Abteilung
+Sonderpädagogik
+
+BLD.A.22.0413 Bildungsdepartement
+
+Kantonsbeitrag an
+einen Volksschulträger für eine
+Beschulung im
+Einzelfall
+
+Art. 39a der
+Verordnung über
+die Anerkennung
+und Finanzierung
+von privaten
+Sonderschulen
+
+Leiterin oder Leiter
+der Abteilung
+Sonderpädagogik
+
+BLD.A.22.0513 Bildungsdepartement
+
+Ermächtigung
+oder Verpflichtung
+eines Schulträgers
+zur Gestattung
+des Besuchs einer
+Schule für Hochbegabte und
+Verfügung des
+Beitrags des
+Volksschulträgers
+an das Schulgeld
+
+Art. 11quater der
+Verordnung
+über den Volksschulunterricht
+
+Leiterin oder Leiter
+des Amtes für
+Volksschule
+
+BLD.A.2314
 
 Entscheid über die
 Belegung von
@@ -5235,7 +5479,30 @@ Leiterin oder Leiter
 der Abteilung
 Sonderpädagogik
 
-BLD.A.2410
+13
+14
+
+Bildungs­
+departement
+
+Eingefügt durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
+Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
+BLD.A.2415
 
 Bildungs­
 departement
@@ -5254,7 +5521,7 @@ Leiterin oder Leiter
 der Abteilung
 Sonderpädagogik
 
-BLD.A.2510
+BLD.A.2515
 
 Bildungs­
 departement
@@ -5273,35 +5540,40 @@ Leiterin oder Leiter
 der Abteilung
 Sonderpädagogik
 
-BLD.A.2611
+BLD.A.2616
 
 Bildungs­
 departement
 
-Abschluss von
-Art. 22 des
-Verträgen im
-VolksschulBereich der Lehrgesetzes
-mittelbeschaffung
-und -herstellung bis
-zu einem Betrag von
-Fr. 50 000.–
+Abschluss von Ver- Art. 22 des
+trägen im Bereich
+Volksschulder Beschaffung
+gesetzes
+und Herstellung von
+Lernmedien bis zu
+einem Betrag von
+Fr. 100 000.–
 
 Geschäftsführerin
 oder Geschäfts­
 führer des Lehrmittelverlags
 
-BLD.A.2711
+BLD.A.2716
 
 Bildungs­
 departement
 
-Abschluss von
-Verträgen im
-Bereich der Lehrmittelbeschaffung
-und -herstellung ab
-einem Betrag von
-Fr. 50 000.–
+Abschluss von Verträgen im Bereich
+der Beschaffung
+und Herstellung
+von Lernmedien
+bei einem Betrag
+von mehr als
+Fr. 100 000.– bis
+Fr. 500 000.–
+
+Art. 22 des
+Volksschulgesetzes
 
 Geschäftsführerin
 oder Geschäftsführer des Lehrmittelverlags gemeinsam
@@ -5310,14 +5582,182 @@ oder dem Leiter
 des Amtes für
 Volksschule
 
-10
-11
+BLD.A.2817
+
+Bildungs­
+departement
+
+Abschluss von
+Verträgen mit
+Autorinnen und
+Autoren zur
+Schaffung von
+Lernmedien
 
 Art. 22 des
 Volksschulgesetzes
 
+Geschäftsführerin
+oder Geschäfts­
+führer des Lehrmittelverlags
+gemeinsam mit
+der Leiterin
+oder dem Leiter
+des Amtes für
+Volksschule
+
+Nr.
+
+15
+16
+17
+
 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+Geändert durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
+Eingefügt durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
+
+141.41
+Zuständige
+Dienststelle
+
+Nr.
+
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+BLD.A.2918
+
+Bildungs­
+departement
+
+Festlegung von
+Kantonsbeiträgen
+an Organe der
+Mitverantwortung
+Fr. 20 000.–
+
+Art. 87 des
+Volksschulgesetzes
+
+Leiterin oder Leiter
+des Amtes für
+Volksschule
+
+BLD.A.3018
+
+Bildungs­
+departement
+
+Gewährung von
+Art. 103 des
+Staatsbeiträgen
+Volksschulgesetzes
+an Bildungsinstitu­
+tionen zur Erfüllung
+des Lehrplans
+Volksschule bis
+Fr. 10 000.–
+
+Leiterin oder Leiter
+des Amtes für
+Volksschule
+
+BLD.A.3118
+
+Bildungs­
+departement
+
+Ausnahmebewilligung für
+die Zuweisung
+von mehr als drei
+Jahrgangsklassen
+an eine Lehrperson
+an der Primarschule
+
+Art. 28 Abs. 3 des
+Volksschulgesetzes
+
+Leiterin oder Leiter
+der Abteilung
+Aufsicht und
+Schulqualität
+des Amtes für
+Volksschule
+
+BLD.A.3218
+
+Bildungs­
+departement
+
+Ausnahmebewilligung für
+Blockzeiten
+
+Art. 3 der
+Weisungen
+zur Unterrichtsorganisation,
+zur Klassenbildung und zum
+Personalpool in
+der Volksschule
+
+Leiterin oder Leiter
+der Abteilung
+Aufsicht und
+Schulqualität
+des Amtes für
+Volksschule
+
+BLD.A.3318
+
+Bildungs­
+departement
+
+Erteilung von
+Art. 120 Abs. 2 des
+Lehrbewilligungen
+Volksschulgesetzes
+für Lehrpersonen an
+Privatschulen
+
+Sachbearbeiterin
+oder Sachbearbeiter der Abteilung
+Aufsicht und
+Schulqualität
+des Amtes für
+Volksschule
+
+BLD.A.3418
+
+Bildungs­
+departement
+
+Abschluss von
+Verträgen mit
+Kursleiterinnen
+und Kursleitern
+der Weiterbildung
+Volksschule
+
+Bereichsleiterin
+oder Bereichsleiter
+Weiterbildung der
+Abteilung Schule
+und Unterricht
+des Amtes für
+Volksschule
+
+18
+
+Art. 79 Abs. 2 des
+Volksschulgesetzes
+
+Eingefügt durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
 
 141.41
 Zuständige
@@ -5347,7 +5787,7 @@ der Stipendienverordnung
 Sachbearbeiterin
 oder Sachbearbeiter der Stipendienabteilung
 
-BLD.B.0212
+BLD.B.0219
 
 Amt für
 Volksschule
@@ -5369,7 +5809,7 @@ Leiterin oder Leiter
 der Abteilung
 Sonderpädagogik
 
-BLD.B.0312
+BLD.B.0319
 
 Amt für
 Volksschule
@@ -5385,7 +5825,7 @@ Sachbearbeiterin
 oder Sachbearbeiter der Abteilung
 Sonderpädagogik
 
-BLD.B.1012
+BLD.B.1019
 
 Amt für
 Berufsbildung
@@ -5411,7 +5851,7 @@ Weiterbildung
 und Höhere
 Berufsbildung
 
-BLD.B.1112
+BLD.B.1119
 
 Amt für
 Berufsbildung
@@ -5434,7 +5874,7 @@ Leiterin oder Leiter
 der Abteilung
 Lehraufsicht
 
-12
+19
 
 Eingefügt durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
 
@@ -5452,7 +5892,7 @@ Umschreibung
 
 Grundlage
 
-BLD.B.1213
+BLD.B.1220
 
 Amt für
 Berufsbildung
@@ -5474,7 +5914,7 @@ beraterin oder
 Berufsfachschul­
 berater
 
-BLD.B.1313
+BLD.B.1320
 
 Amt für
 Berufsbildung
@@ -5495,24 +5935,17 @@ Leiterin oder Leiter
 der Abteilung
 schulische Bildung
 
-BLD.B.1413
+BLD.B.1421
 
-Amt für
-Berufsbildung
+…
 
-Anerkennung von
-Art. 35 der
-privaten Anbieterin- Berufsbildungsnen und Anbietern verordnung
-der schulisch
-organisierten
-Grundbildung
+…
 
-Berufsfachschul­
-beraterin oder
-Berufsfachschul­
-berater
+…
 
-BLD.B.1513
+…
+
+BLD.B.1520
 
 Amt für
 Berufsbildung
@@ -5537,7 +5970,7 @@ Leiterin oder Leiter
 der Abteilung
 schulische Bildung
 
-BLD.B.1613
+BLD.B.16 20
 
 Amt für
 Berufsbildung
@@ -5558,29 +5991,7 @@ der Abteilung
 Finanzen und
 Administration
 
-Nr.
-
-13
-
-Eingefügt durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-
-141.41
-Zuständige
-Dienststelle
-
-Nr.
-
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-BLD.B.1714
+BLD.B.17 20
 
 Amt für
 Berufsbildung
@@ -5598,7 +6009,31 @@ der Abteilung
 Finanzen und
 Administration
 
-BLD.B.1814
+Nr.
+
+20
+21
+
+Eingefügt durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+Aufgehoben durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
+
+141.41
+Zuständige
+Dienststelle
+
+Nr.
+
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+BLD.B.1822
 
 Amt für
 Berufsbildung
@@ -5618,7 +6053,7 @@ der Abteilung
 Finanzen und
 Administration
 
-BLD.B.1914
+BLD.B.1922
 
 Amt für
 Berufsbildung
@@ -5637,7 +6072,7 @@ Stabsmitarbeiterin
 oder juristischer
 Stabsmitarbeiter
 
-BLD.B.2014
+BLD.B.2022
 
 Amt für
 Berufsbildung
@@ -5652,7 +6087,7 @@ der Berufsbildungsverordnung
 Ausbildungsberaterin oder
 Ausbildungsberater
 
-BLD.B.2114
+BLD.B.2122
 
 Amt für
 Berufsbildung
@@ -5674,7 +6109,7 @@ die Berufsbildung
 Ausbildungsberaterin oder
 Ausbildungsberater
 
-BLD.B.2214
+BLD.B.2222
 
 Amt für
 Berufsbildung
@@ -5688,7 +6123,7 @@ Ausbildungsder Berufsbildungs- beraterin oder
 verordnung
 Ausbildungsberater
 
-BLD.B.2314
+BLD.B.2322
 
 Amt für
 Berufsbildung
@@ -5703,27 +6138,7 @@ Ausbildungsder Berufsbildungs- beraterin oder
 verordnung
 Ausbildungsberater
 
-14
-
-Eingefügt durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-
-141.41
-Zuständige
-Dienststelle
-
-Nr.
-
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-BLD.B.2415
+BLD.B.2422
 
 Amt für
 Berufsbildung
@@ -5738,7 +6153,7 @@ Ausbildungsder Berufsbildungs- beraterin oder
 verordnung
 Ausbildungsberater
 
-BLD.B.2515
+BLD.B.2522
 
 Amt für
 Berufsbildung
@@ -5753,7 +6168,7 @@ Berufsbildungsverordnung
 Ausbildungsberaterin oder
 Ausbildungsberater
 
-BLD.B.2615
+BLD.B.26 22
 
 Amt für
 Berufsbildung
@@ -5770,7 +6185,21 @@ verordnung
 Ausbildungsberaterin oder
 Ausbildungsberater
 
-BLD.B.2715
+22
+
+Eingefügt durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+
+141.41
+
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+BLD.B.2723
 
 Amt für
 Berufsbildung
@@ -5792,7 +6221,7 @@ Leiterin oder Leiter
 der Abteilung
 schulische Bildung
 
-BLD.B.2815
+BLD.B.2823
 
 Amt für
 Berufsbildung
@@ -5809,7 +6238,7 @@ der Abteilung
 Finanzen und
 Administration
 
-BLD.B.2915
+BLD.B.2924
 
 Amt für
 Berufsbildung
@@ -5825,9 +6254,10 @@ die Berufsbildung
 
 Leiterin oder Leiter
 der Abteilung
-schulische Bildung
+Finanzen und
+Administration
 
-BLD.B.3015
+BLD.B.3023
 
 Amt für
 Berufsbildung
@@ -5847,27 +6277,10 @@ der Abteilung
 Finanzen und
 Administration
 
-15
-
-Eingefügt durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-
-141.41
-Zuständige
-Dienststelle
-
-Nr.
-
-BLD.B.3116
-
-16
+BLD.B.3123
 
 Amt für
 Berufsbildung
-
-Angelegenheit
-Umschreibung
-
-Grundlage
 
 Kostengutsprache
 für den Besuch
@@ -5878,16 +6291,127 @@ Art. 30 des Einführungsgesetzes
 zur Bundesgesetzgebung über die
 Berufsbildung
 
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
 Leiterin oder Leiter
 der Abteilung
 Finanzen und
 Administration
 
+BLD.B.3225
+
+Amt für
+Berufsbildung
+
+Übertragung des
+Gestalterischen
+Vorkurses für
+Erwachsene an eine
+Berufsfachschule
+
+Art. 9 Abs. 2
+des Einführungs­
+gesetzes zur
+Bundesgesetz­
+gebung über die
+Berufsbildung
+
+Leiterin oder Leiter
+der Abteilung
+Höhere Berufs­
+bildung und
+Weiterbildung
+
+Zuständige
+Dienststelle
+
+Nr.
+
+23
+24
+25
+
+Angelegenheit
+
 Eingefügt durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+Geändert durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
+Eingefügt durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
+
+141.41
+Zuständige
+Dienststelle
+
+Nr.
+
+Angelegenheit
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+BLD.B.33 26
+
+Amt für
+Berufsbildung
+
+Wahrnehmung der
+Art. 42 der
+Aufgaben des Amtes Berufsbildungsfür Berufsbildung
+verordnung
+im Bereich der
+Höheren Berufsbildung und
+Weiterbildung
+
+Leiterin oder Leiter
+der Abteilung
+Höhere Berufsbildung und
+Weiterbildung
+
+BLD.B.3426
+
+Amt für
+Berufsbildung
+
+Verfügung eines
+Art. 4 der
+Schulortswechsels in BerufsbildungsBrückenangeboten
+verordnung
+und Bewilligung
+des Besuchs eines
+zweiten Brückenangebots
+
+Berufsfachschulberaterin
+oder Berufsfachschulberater
+
+BLD.B.35 26
+
+Amt für
+Berufsbildung
+
+Gewährung eines
+Nachteilsausgleichs
+in der Höheren
+Berufsbildung oder
+Weiterbildung
+
+Leiterin oder Leiter
+der Weiter­
+bildungsabteilung
+einer Berufsfachschule
+
+26
+
+Art. 5 Abs. 1
+und Art. 2 Abs. 5
+des Bundesgesetzes
+über die Beseitigung von Benachteiligungen von
+Menschen mit
+Behinderungen
+i.V.m. Art. 2 Abs. 1
+der Berufsbildungsverordnung
+
+Eingefügt durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
 
 141.41
 Anhang
@@ -6345,7 +6869,15 @@ oder Mitarbeiter
 der Rechtsabteilung,
 Fachfrau oder
 Fachmann für
-Quellensteuern
+Quellensteuern,
+Fachfrau oder
+Fachmann für
+Grundstück­
+gewinnsteuern
+sowie Fachfrau
+oder Fachmann
+für Erbschafts- und
+Schenkungssteuern
 
 FD.B.02.09
 
@@ -6379,6 +6911,31 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
+12
+13
+
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+Geändert durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
+
+141.41
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+FD.B.02.1114 Steueramt
+
 Entscheide über
 Revisionen
 
@@ -6392,24 +6949,6 @@ Bundessteuer
 Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
-
-FD.B.02.1112 Steueramt
-
-12
-13
-
-Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-Geändert durch XXV. Nachtrag vom 7. Januar 2025, nGS 2025-001.
-
-141.41
-
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
 
 FD.B.02.1214 Steueramt
 
@@ -6503,7 +7042,27 @@ Mitarbeiterin
 oder Mitarbeiter
 Inkasso
 
-FD.B.02.1714 Steueramt
+14	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+15 Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+
+141.41
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+FD.B.02.1716 Steueramt
 
 Verfügungen über
 Sicherstellungen
@@ -6522,26 +7081,6 @@ oder Steuerkommissär,
 Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Angelegenheit
-
-14	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-15 Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-
-141.41
-
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
 
 FD.B.02.1816 Steueramt
 
@@ -6636,28 +7175,6 @@ Fachfrau oder
 Fachmann für
 Inventarisationen
 
-FD.B.02.2316 Steueramt
-
-Siegelung
-
-Art. 208 Abs. 2
-des Steuergesetzes;
-Art. 156 Abs. 2
-des Bundesgesetzes
-über die direkte
-Bundessteuer
-
-Fachfrau oder
-Fachmann für
-Inventarisationen
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Angelegenheit
-
 16	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
@@ -6677,7 +7194,22 @@ Umschreibung
 
 Grundlage
 
-FD.B.02.2417 Steueramt
+FD.B.02.2317 Steueramt
+
+Siegelung
+
+Art. 208 Abs. 2
+des Steuergesetzes;
+Art. 156 Abs. 2
+des Bundesgesetzes
+über die direkte
+Bundessteuer
+
+Fachfrau oder
+Fachmann für
+Inventarisationen
+
+FD.B.02.2418 Steueramt
 
 Fristwiederherstellung
 
@@ -6693,7 +7225,7 @@ Mitarbeiterin
 oder Mitarbeiter
 der Rechtsabteilung
 
-FD.B.02.2517 Steueramt
+FD.B.02.2518 Steueramt
 
 Erhebung von
 Strafanzeigen
@@ -6711,7 +7243,7 @@ Mitarbeiterin
 oder Mitarbeiter
 der Rechtsabteilung
 
-FD.B.02.2617 Steueramt
+FD.B.02.2618 Steueramt
 
 Revision der
 Registerführung
@@ -6732,7 +7264,7 @@ oder Mitarbeiter
 der Abteilung
 Revision
 
-FD.B.03.0118 …
+FD.B.03.0119 …
 
 …
 
@@ -6740,7 +7272,7 @@ FD.B.03.0118 …
 
 …
 
-FD.B.03.0218 …
+FD.B.03.0219 …
 
 …
 
@@ -6748,7 +7280,7 @@ FD.B.03.0218 …
 
 …
 
-FD.B.04.0119
+FD.B.04.0120 Personalamt
 
 Verfügungen über
 Familienzulagen
@@ -6761,11 +7293,10 @@ Familienzulagen
 Sachbearbeiterin
 oder Sachbearbeiter Personalamt
 
-Personalamt
-
-17 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-18	Aufgehoben durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
-19	Eingefügt durch Abschnitt II Ziff. 1 des XVI. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 6. Juli 2021, nGS 2021-068.
+17	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+18 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+19	Aufgehoben durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
+20	Eingefügt durch Abschnitt II Ziff. 1 des XVI. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 6. Juli 2021, nGS 2021-068.
 
 141.41
 Anhang
@@ -7351,8 +7882,7 @@ bis Fr. 100 000.–
 Geschäftsführerin
 oder Geschäftsführer des Rheinunternehmens
 und Leiterin oder
-Leiter der Abteilung Rhein und
-Hydrometrie des
+Leiter der Abteilung Rhein des
 Amtes für Wasser
 und Energie
 
@@ -7442,7 +7972,7 @@ departement
 17
 18
 
-Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+Geändert durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
 Geändert durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
 Aufgehoben durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
 Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
@@ -7450,16 +7980,18 @@ Geändert durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
 Eingefügt durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
 
 141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
 Zuständige
 Dienststelle
 
 Umschreibung
 
 Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
 
 BUD.A.2919
 
@@ -7478,9 +8010,10 @@ aus öffentlichen
 Gewässern
 
 Leiterin oder
-Leiter der Abteilung Wasserbau des
-Amtes für Wasser
-und Energie
+Leiter der Abteilung Wasserbau
+und Naturgefahren
+des Amtes für
+Wasser und Energie
 
 BUD.A.3020
 
@@ -7530,7 +8063,7 @@ oder Leiter des
 Rechtsdienstes des
 Amtes für Umwelt
 
-BUD.A.3122
+BUD.A.3119
 
 Bau- und
 Umwelt­
@@ -7549,7 +8082,7 @@ Leiter des Amtes
 für Wasser und
 Energie und
 Leiterin oder Leiter
-der Abteilung
+der Sektion
 Abwasser
 
 BUD.A.3220
@@ -7599,14 +8132,10 @@ Nr.
 19
 20
 21
-22
 
-Angelegenheit
-
-Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Geändert durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
 Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Geändert durch XX. Nachtrag vom 9. November 2021, nGS 2021-084.
 
 141.41
 Zuständige
@@ -7624,7 +8153,7 @@ Umschreibung
 
 Grundlage
 
-BUD.A.3423
+BUD.A.3422
 
 Bau- und
 Umwelt­
@@ -7644,7 +8173,7 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BUD.A.3524
+BUD.A.3523
 
 Bau- und
 Umwelt­
@@ -7668,13 +8197,12 @@ Leiter des Amtes
 für Wasser und
 Energie, Leiterin
 oder Leiter der
-Abteilung
-Wasserkraft und
-Leiterin oder Leiter
-der Abteilung
+Sektion Wasserkraft
+und Leiterin oder
+Leiter der Sektion
 Grundwasser
 
-BUD.A.3625
+BUD.A.3624
 
 Bau- und
 Umwelt­
@@ -7694,7 +8222,7 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BUD.A.3725
+BUD.A.3724
 
 Bau- und
 Umwelt­
@@ -7712,7 +8240,7 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BUD.A.3825
+BUD.A.3824
 
 Bau- und
 Umwelt­
@@ -7731,7 +8259,7 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BUD.A.3925
+BUD.A.3924
 
 Bau- und
 Umwelt­
@@ -7750,7 +8278,7 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BUD.A.4026
+BUD.A.4025
 
 …
 
@@ -7760,13 +8288,13 @@ BUD.A.4026
 
 …
 
+22
 23
 24
 25
-26
 
 Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Geändert durch XX. Nachtrag vom 9. November 2021, nGS 2021-084.
+Geändert durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
 Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 Aufgehoben durch XX. Nachtrag vom 9. November 2021, nGS 2021-084.
 
@@ -7776,19 +8304,18 @@ Dienststelle
 
 Nr.
 
-BUD.A.4127
+BUD.A.4126
 
 Bau- und
 Umwelt­
 departement
 
-BUD.A.41.0128 Bau- und
+BUD.A.41.0127 Bau- und
 Umwelt­
 departement
 
+26
 27
-28
-29
 
 Angelegenheit
 
@@ -7841,7 +8368,6 @@ für Umwelt
 
 Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 
 141.41
 
@@ -8208,10 +8734,13 @@ gesetzes
 
 Leiterin oder Leiter
 der Abteilung
+Boden und Stoffkreislauf und
+Sektionsleiterin
+oder Sektionsleiter
 Boden und
-Stoffkreislauf
+Altlasten
 
-BUD.B.04.0111 Amt für Wasser Verfügungen sowie
+BUD.B.04.0110 Amt für Wasser Verfügungen sowie
 und Energie
 Kontroll- und
 Abnahmeberichte
@@ -8225,18 +8754,18 @@ Gesetzgebung
 über die Gewässernutzung
 
 Abteilungsleiterin
-oder
-Abteilungsleiter
+oder Abteilungsleiter und Sektionsleiterin oder
+Sektionsleiter des
+Amtes für Wasser
+und Energie
 
 8
 9
 10
-11
 
 Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 Geändert durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
-Eingefügt durch XX. Nachtrag vom 9. November 2021, nGS 2021-084.
-Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Geändert durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
 
 141.41
 Zuständige
@@ -8253,7 +8782,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-BUD.B.04.0212 Amt für Wasser Entscheid über
+BUD.B.04.0211 Amt für Wasser Entscheid über
 und Energie
 Einsprachen
 
@@ -8269,7 +8798,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BUD.B.04.0313 Amt für Wasser Abschluss der
+BUD.B.04.0312 Amt für Wasser Abschluss der
 und Energie
 Verträge für das
 Rheinunternehmen
@@ -8281,19 +8810,19 @@ oder Geschäftsführer des Rheinunternehmens
 und Leiterin
 oder Leiter der
 Abteilung Rhein
-und Hydrometrie
 
 BUD.B.
-04.03.0114
+04.03.0112
 
 Art. 37b des
 Wasserbaugesetzes
 
 Leiterin oder Leiter
 der Abteilung
-Wasserbau
+Wasserbau und
+Naturgefahren
 
-BUD.B.04.0415 Amt für Wasser Sondernutzungs­
+BUD.B.04.0412 Amt für Wasser Sondernutzungs­
 und Energie
 bewilligungen für
 Bauten und Anlagen
@@ -8312,9 +8841,10 @@ Vollzugsverordnung zum Gesetz
 Leiterin oder
 Leiter der
 Abteilung
-Wasserbau
+Wasserbau und
+Naturgefahren
 
-BUD.B.04.0515 Amt für Wasser Bewilligungen für
+BUD.B.04.0512 Amt für Wasser Bewilligungen für
 und Energie
 den Materialbezug
 aus Oberflächen­
@@ -8334,9 +8864,10 @@ gesetzgebung
 Leiterin oder
 Leiter der
 Abteilung
-Wasserbau
+Wasserbau und
+Naturgefahren
 
-BUD.B.04.0616 Amt für Wasser Zustimmungen im
+BUD.B.04.0612 Amt für Wasser Zustimmungen im
 und Energie
 Zusammenhang mit
 Naturgefahren
@@ -8346,24 +8877,56 @@ Planungs- und
 Baugesetz
 
 Leiterin oder Leiter
-der Abteilung
+der Sektion
 Naturgefahren
 
+11
 12
-13
-14
-15
-16
 
 Amt für Wasser Zustimmung zur
 und Energie
 Baubewilligung
 
 Geändert durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
-Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-Eingefügt durch XX. Nachtrag vom 9. November 2021, nGS 2021-084.
-Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+Geändert durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
+
+141.41
+
+Nr.
+
+Zuständige
+Dienststelle
+
+BUD.B.05.0113 Hochbauamt
+
+13
+
+Angelegenheit
+Umschreibung
+
+Grundlage
+
+Vertretung in
+mietrechtlichen
+Angelegenheiten
+gegenüber
+Vertragsparteien,
+vor Behörden
+und Gerichten
+
+Art. 27 und 28
+der Immobilienverordnung
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Mitarbeiterinnen
+und Mitarbeiter der
+Sektion Portfoliomanagement im
+Hochbauamt
+
+Eingefügt durch XXVII. Nachtrag vom 25. November 2025, nGS 2025-061.
 
 141.41
 Anhang
@@ -10192,12 +10755,6 @@ für private
 Betagten- und
 Pflegeheime
 
-Art. 32 des
-Sozialhilfegesetzes;
-Art. 2 und 5 der
-Verordnung über
-private Betagtenund Pflegeheime
-
 Leiterin oder Leiter
 sowie Fachmitarbeiterinnen und
 Fachmitarbeiter
@@ -10205,23 +10762,17 @@ des Dienstes für
 Pflege und
 Entwicklung
 
-GD.A.2317
-
-…
-
-…
-
-…
-
 GD.A.2214
 
-…
+Art. 32 des
+Sozialhilfegesetzes;
+Art. 2 und 5 der
+Verordnung über
+private Betagtenund Pflegeheime
 
 14	Geändert durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und Pflegeheime vom 10. Dezember 2024, nGS 2024-068 (sGS 381.18).
 15 Eingefügt durch XXIII. Nachtrag vom 20. Dezember 2022, nGS 2022-081.
 16	Eingefügt durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und Pflegeheime vom 10. Dezember 2024, nGS 2024-068 (sGS 381.18).
-17	Aufgehoben durch Abschnitt II des XXX. Nachtrags zur V zum EG zur Bundesgesetzgebung
-über die Krankenversicherung vom 18. Januar 2022, nGS 2022-005 (sGS 331.111).
 
 141.41
 
@@ -10240,7 +10791,44 @@ Umschreibung
 
 Grundlage
 
-GD.A.2418
+GD.A.22.0417 Gesundheitsdepartement
+
+Erteilung und
+Entzug der
+Anerkennung
+von Anbietern
+des betreuten
+Wohnens, die auf
+der Pflegeheimliste
+aufgeführt sind
+
+Art. 4 ter Abs. 3
+des Ergänzungsleistungsgesetzes,
+Regierungs­
+beschluss über
+die Pflegeheimliste
+sowie Art. 9a der
+Verordnung über
+die Vergütung
+von Krankheitsund Behinderungskosten bei den
+Ergänzungsleistungen
+
+Leiterin oder Leiter
+des Dienstes
+für Pflege und
+Entwicklung
+
+GD.A.2318
+
+…
+
+…
+
+…
+
+…
+
+GD.A.2419
 
 Gesundheitsdepartement
 
@@ -10254,7 +10842,13 @@ Art. 9a Abs. 4 der
 eidgenössischen
 Covid-19-Verordnung internationaler Personenverkehr
 
-GD.A.25 19
+Leiterin oder Leiter
+sowie juristische
+Mitarbeiterinnen
+und Mitarbeiter
+des Rechtsdienstes
+
+GD.A.25 20
 
 Gesundheitsdepartement
 
@@ -10280,7 +10874,33 @@ des Dienstes
 für Pflege und
 Entwicklung
 
-GD.A.26 20
+17	
+Eingefügt durch Abschnitt II des VII. Nachtrags zur V über die Vergütung von Krankheits- und
+Behinderungskosten bei den Ergänzungsleistungen vom 18. November 2025, nGS 2025-059
+(sGS 351.53).
+18	Aufgehoben durch Abschnitt II des XXX. Nachtrags zur V zum EG zur Bundesgesetzgebung
+über die Krankenversicherung vom 18. Januar 2022, nGS 2022-005 (sGS 331.111).
+19	Geändert durch Abschnitt II des Nachtrags zur VV zu den eidg Covid-19-Verordnungen besondere Lage und Massnahmen im Bereich des internationalen Personenverkehrs vom 28. September 2021, nGS 2021-077 (sGS 313.2).
+20	Geändert durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und Pflegeheime vom 10. Dezember 2024, nGS 2024-068 (sGS 381.18).
+
+141.41
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+GD.A.26 21
 
 Gesundheitsdepartement
 
@@ -10297,7 +10917,7 @@ gesetzes über die
 Rechtsdienst
 Krankenversicherung
 
-GD.A.27 21
+GD.A.27 22
 
 Gesundheitsdepartement
 
@@ -10314,37 +10934,11 @@ der Ausbildung im
 Bereich der Pflege
 
 Leiterin oder Leiter
-sowie juristische
-Mitarbeiterinnen
-und Mitarbeiter
-des Rechtsdienstes
-
-Leiterin oder Leiter
 sowie Fachmit­
 arbeiterinnen und
 Fachmitarbeiter
 des Dienstes für
 Pflege und Ent­wicklung
-
-18	Geändert durch Abschnitt II des Nachtrags zur VV zu den eidg Covid-19-Verordnungen besondere Lage und Massnahmen im Bereich des internationalen Personenverkehrs vom 28. September 2021, nGS 2021-077 (sGS 313.2).
-19	Geändert durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und Pflegeheime vom 10. Dezember 2024, nGS 2024-068 (sGS 381.18).
-20	Eingefügt durch Abschnitt II des XXX. Nachtrags zur V zum EG zur Bundesgesetzgebung
-über die Krankenversicherung vom 18. Januar 2022, nGS 2022-005 (sGS 331.111).
-21	Eingefügt durch Abschnitt II der V zum EG zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege 19. November 2024, nGS 2024-048 (sGS 312.21).
-
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
 
 GD.A.28 22
 
@@ -10391,8 +10985,8 @@ des Dienstes für
 Pflege und
 Entwicklung
 
-Nr.
-
+21	Eingefügt durch Abschnitt II des XXX. Nachtrags zur V zum EG zur Bundesgesetzgebung
+über die Krankenversicherung vom 18. Januar 2022, nGS 2022-005 (sGS 331.111).
 22	Eingefügt durch Abschnitt II der V zum EG zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege 19. November 2024, nGS 2024-048 (sGS 312.21).
 
 141.41
