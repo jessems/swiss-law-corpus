@@ -3,16 +3,16 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/314"
 title: "Ordinanza della SEFRI del 18 maggio 2021 sulla formazione professionale di base Impiegata del commercio al dettaglio AFC / Impiegato del commercio al dettaglio con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/314/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2021-314-20240401-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/314/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2021-314-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
 412.101.220.03
 
-Ordinanza della SEFRI<br>sulla formazione professionale di base<br>Impiegata del commercio al dettaglio AFC / Impiegato del commercio al dettaglio con attestato federale di capacità (AFC)
+Ordinanza della SEFRI<br>sulla formazione professionale di base<br>Impiegata del commercio al dettaglio / Impiegato del commercio al dettaglio con attestato federale di capacità (AFC)
 
-del 18 maggio 2021 (Stato 1° aprile 2024)
+del 18 maggio 2021 (Stato 1° gennaio 2026)
 
 | 71900 | Impiegata del commercio al dettaglio AFC /<br>Impiegato del commercio al dettaglio AFC Detailhandelsfachfrau EFZ /<br>Detailhandelsfachmann EFZ Gestionnaire du commerce de détail CFC |
 |---|---|
@@ -145,7 +145,7 @@ La formazione professionale pratica in azienda comprende in media 3,5 giornate a
 
 | Insegnamento | 1° anno | 2° anno | 3° anno | Totale |
 |---|---|---|---|---|
-| a. Conoscenze professionali | [tab] | [tab] | [tab] |  |
+| a. Conoscenze professionali |  |  |  |  |
 | – Creazione e organizzazione delle relazioni con il cliente | 160 | 160 | 80 | 400 |
 | – Gestione e presentazione di prodotti e servizi | 80 | 120 | 80 | 280 |
 | – Acquisizione, introduzione e ulteriore sviluppo di conoscenze su prodotti e servizi | 80 | 80 | 0 | 160 |
@@ -157,11 +157,11 @@ La formazione professionale pratica in azienda comprende in media 3,5 giornate a
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Fatti salvi i capoversi 4 e 5, per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Fatti salvi i capoversi 4 e 5, per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^8].
 
-<sup>4</sup> Nella scuola professionale una parte dei contenuti di cultura generale è trasmessa insieme all’insegnamento delle conoscenze professionali nei campi di competenze operative a-b-c-d; a tal fine si tiene conto del profilo professionale specifico degli impiegati del commercio al dettaglio di livello AFC e delle relative esigenze ed esperienze professionali. I contenuti si basano sul Programma quadro per l’insegnamento della cultura generale e sono specificati nel piano di formazione nonché nel Programma nazionale del 27 aprile 2006[^8] per l’insegnamento della cultura generale per gli impiegati del commercio al dettaglio AFC del 3 dicembre 2020[^9]. Il Programma nazionale per l’insegnamento della cultura generale specifica altresì i contenuti di cultura generale che non sono trasmessi dall’insegnamento delle conoscenze professionali e che sono oggetto di lezioni di cultura generale separate.
+<sup>4</sup> Nella scuola professionale una parte dei contenuti di cultura generale è trasmessa insieme all’insegnamento delle conoscenze professionali nei campi di competenze operative a-b-c-d; a tal fine si tiene conto del profilo professionale specifico degli impiegati del commercio al dettaglio di livello AFC e delle relative esigenze ed esperienze professionali. I contenuti si basano sul Programma quadro per l’insegnamento della cultura generale e sono specificati nel piano di formazione nonché nel Programma nazionale del 27 aprile 2006[^9] per l’insegnamento della cultura generale per gli impiegati del commercio al dettaglio AFC del 3 dicembre 2020[^10]. Il Programma nazionale per l’insegnamento della cultura generale specifica altresì i contenuti di cultura generale che non sono trasmessi dall’insegnamento delle conoscenze professionali e che sono oggetto di lezioni di cultura generale separate.
 
-<sup>5</sup> Del Programma nazionale per l’insegnamento della cultura generale per gli impiegati del commercio al dettaglio AFC è responsabile l’organizzazione del mondo del lavoro «Formazione nel commercio al dettaglio in Svizzera» (FCS), che emana il programma dopo la presa di posizione della Commissione svizzera per lo sviluppo professionale e la qualità della formazione nel commercio al dettaglio. Il programma sostituisce il programma d’istituto di cui all’articolo 5 dell’ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale per la formazione professionale di base.
+<sup>5</sup> Del Programma nazionale per l’insegnamento della cultura generale per gli impiegati del commercio al dettaglio AFC è responsabile l’organizzazione del mondo del lavoro «Formazione nel commercio al dettaglio in Svizzera» (FCS), che emana il programma dopo la presa di posizione della Commissione svizzera per lo sviluppo professionale e la qualità della formazione nel commercio al dettaglio. Il programma sostituisce il programma d’istituto di cui all’articolo 5 dell’ordinanza della SEFRI del 27 aprile 2006[^11] sulle prescrizioni minime in materia di cultura generale per la formazione professionale di base.
 
 <sup>6</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -186,7 +186,7 @@ La formazione professionale pratica in azienda comprende in media 3,5 giornate a
 
 ###### Art. 10
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^10] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^12] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -289,7 +289,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
   - 1. l’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base,
   - 2. la persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione,
   - 3. il lavoro pratico si svolge nel ramo di formazione e d’esame indicato nel contratto di tirocinio e riportato nell’allegato,
-  - 4.[^11] per i rami di formazione e d’esame (RFE) riportati nell’allegato il campo di qualificazione comprende i campi di competenze operative sottoelencati con le ponderazioni seguenti:
+  - 4.[^13] per i rami di formazione e d’esame (RFE) riportati nell’allegato il campo di qualificazione comprende i campi di competenze operative sottoelencati con le ponderazioni seguenti:
 
 | Voce | Campi di competenze operative | Ponderazione |  |
 |---|---|---|---|
@@ -448,7 +448,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 27 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI dell’8 dicembre 2004<sup>[^12]</sup> sulla formazione professionale di base Impiegato del commercio al dettaglio con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI dell’8 dicembre 2004<sup>[^14]</sup> sulla formazione professionale di base Impiegato del commercio al dettaglio con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 28 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -500,8 +500,10 @@ Allegato
 [^5]: www.coe.int/fr/web/common-european-framework-reference-languages
 [^6]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^7]: RS 412.101.241
-[^8]: Il programma quadro del 27 aprile 2006 per l’insegnamento della cultura generale è disponibile sul sito SEFRI: www.sefri.admin.ch > Formazione > Formazione professionale di base > Insegnamento della cultura generale
-[^9]: Allegato 1 al piano di formazione (art. 10 cpv. 3)
-[^10]: Il piano del 18 maggio 2021 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
-[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 17 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 384).
-[^12]: [RU 2005 721; 2010 1453; 2011 4455; 2017 4827]
+[^8]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2026 (vedi RU 2025 593).
+[^9]: Il programma quadro del 27 aprile 2006 per l’insegnamento della cultura generale è disponibile sul sito SEFRI: www.sefri.admin.ch > Formazione > Formazione professionale di base > Insegnamento della cultura generale
+[^10]: Allegato 1 al piano di formazione (art. 10 cpv. 3)
+[^11]: [RU 2006 3301; 2014 255, 557]
+[^12]: Il piano del 18 maggio 2021 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
+[^13]: Nuovo testo giusta la cifra I dell’O della SEFRI del 17 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 384).
+[^14]: [RU 2005 721; 2010 1453; 2011 4455; 2017 4827]
