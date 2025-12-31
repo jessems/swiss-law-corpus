@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1950/471_491_479"
 title: "Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt (Luftfahrtgesetz, LFG)"
 short: "LFG"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20250101-de-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Luftfahrt
 
 (Luftfahrtgesetz, LFG)[^1]
 
-vom 21. Dezember 1948 (Stand am 1. Januar 2025)
+vom 21. Dezember 1948 (Stand am 1. Januar 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1000,7 +1000,7 @@ Der Flughafenhalter berücksichtigt bei der Festlegung der Gebühren namentlich 
 
 <sup>2</sup> Er sorgt für die Errichtung und den Betrieb einer nationalen Datenerfassungsschnittstelle für alle Luftfahrtdaten nach Absatz 1. Er kann diese Aufgabe einer juristischen Person des Privatrechts übertragen. Diese untersteht der Aufsicht durch das BAZL.
 
-<sup>3</sup> und <sup>4</sup> …[^165]
+<sup>3 und <sup>4</sup></sup> …[^165]
 
 ##### 2. Übertragung der Flugsicherungsdienste auf eine Gesellschaft
 
@@ -1635,7 +1635,7 @@ Die Tat ist auch strafbar, wenn sie im Ausland begangen wird:
 
 ##### 4. Beeinträchtigter Zustand der Besatzung[^239]
 
-###### Art. 90<sup>bis</sup>[^240]
+###### Art. 90<sup>bis</sup> [^240]
 
 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:
 
@@ -1678,7 +1678,7 @@ Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:
 
 #### IIa. Weitere Strafbestimmungen
 
-###### Art. 91<sup>bis</sup>[^246]
+###### Art. 91<sup>bis</sup> [^246]
 
 Die besonderen Bestimmungen des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^247] (Art. 14–18) sind anwendbar.
 
@@ -1773,7 +1773,7 @@ Sie melden dem BAZL, sofern durch die Meldung das Strafverfahren nicht beeinträ
 
 #### V. Massnahmen zur Verhütung von Verbrechen
 
-###### Art. 100<sup>bis</sup>[^276]
+###### Art. 100<sup>bis</sup> [^276]
 
 <sup>1</sup> Wenn Verdachtsgründe bestehen, dass ein Anschlag auf ein aus der Schweiz abfliegendes Luftfahrzeug ausgeführt werden könnte, so ist der Kommandant der für den betreffenden Flugplatz zuständigen Kantonspolizei befugt, eine Kontrolle und nötigenfalls eine Durchsuchung des Luftfahrzeuges anzuordnen. Die Besatzung und die mit der Bodenorganisation Beauftragten sind auf Ersuchen der Kantonspolizei verpflichtet, die Polizeiorgane bei der Durchführung dieser Massnahmen zu unterstützen.
 
@@ -1787,7 +1787,7 @@ Sie melden dem BAZL, sofern durch die Meldung das Strafverfahren nicht beeinträ
 
 #### VI. Feststellung der Angetrunkenheit und ähnlicher Zustände[^280]
 
-###### Art. 100<sup>ter</sup>[^281]
+###### Art. 100<sup>ter</sup> [^281]
 
 <sup>1</sup> Besatzungsmitglieder, bei denen Anzeichen der Angetrunkenheit oder des Einflusses von Betäubungsmitteln oder psychotropen Substanzen vorliegen, sind geeigneten Untersuchungen zu unterziehen.[^282]
 
@@ -1829,21 +1829,9 @@ Sie melden dem BAZL, sofern durch die Meldung das Strafverfahren nicht beeinträ
 
 Der Bund kann sich an Flugplatz- oder Luftverkehrsunternehmungen beteiligen, wenn dies im allgemeinen Interesse liegt.
 
-## IIa. Finanzhilfen des Bundes infolge der COVID-19-Pandemie
+## II. a
 
 ###### Art. 102a[^294]
-
-<sup>1</sup>
-
-Lässt sich ein unterbruchfreier und geordneter Betrieb der Landesflughäfen infolge der COVID-19-Pandemie nicht anders gewährleisten, so kann der Bund:
-
-- a. sich zusammen mit den Flugplatzunternehmen vorübergehend an Gesellschaften zur Sicherstellung der Erbringung von Dienstleistungen in den Bereichen Bodenabfertigung und Luftfahrzeuginstandhaltung beteiligen oder solchen Gesellschaften Darlehen, Bürgschaften oder Garantien gewähren;
-- b. den Unternehmen, die Dienstleistungen in den Bereichen Bodenabfertigung und Luftfahrzeuginstandhaltung erbringen, Darlehen, Bürgschaften oder Garantien gewähren;
-- c. den Landesflughäfen Darlehen, Bürgschaften oder Garantien gewähren.
-
-<sup>2</sup> Der Bundesrat regelt unter Berücksichtigung angemessener Sicherheiten die Voraussetzungen für eine Beteiligung des Bundes und die Ausrichtung weiterer Finanzhilfen sowie die Bedingungen und Auflagen für Darlehen, Bürgschaften und Garantien. Er sorgt dafür, dass die Finanzhilfen ausschliesslich zur Sicherstellung der Dienstleistungen in der Schweiz verwendet werden.
-
-<sup>3</sup> Voraussetzung für die Gewährung von Finanzhilfen an ausländische oder ausländisch dominierte Unternehmen ist die Absicherung durch Beteiligungsrechte im gleichem Umfang oder gleichwertige Sicherheitsmassnahmen. Der Bundesrat regelt die Einzelheiten.
 
 ## III. Überprüfung von Beihilfen
 
@@ -1853,7 +1841,7 @@ Lässt sich ein unterbruchfreier und geordneter Betrieb der Landesflughäfen inf
 
 Die Wettbewerbskommission prüft, ob mit Artikel 13 des Abkommens vom 21. Juni 1999[^296] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr vereinbar sind:
 
-- a.[^297] die Entwürfe zu Beschlüssen des Bundesrates, welche bestimmte Unternehmen oder Produktionszweige im Anwendungsbereich des Abkommens begünstigen, insbesondere Leistungen, Beteiligungen und Finanzhilfen nach den Artikeln 101, 102 und 102*a* dieses Gesetzes;
+- a.[^297] die Entwürfe zu Beschlüssen des Bundesrates, welche bestimmte Unternehmen oder Produktionszweige im Anwendungsbereich des Abkommens begünstigen, insbesondere Leistungen und Beteiligungen nach den Artikeln 101 und 102 dieses Gesetzes;
 - b. gleichartige Unterstützungsmassnahmen von Kantonen und Gemeinden oder anderen schweizerischen öffentlich-rechtlichen oder gemischt-wirtschaftlichen Körperschaften oder Anstalten;
 - c. gleichartige Unterstützungsmassnahmen der Europäischen Gemeinschaft oder ihrer Mitgliedstaaten.
 
@@ -2408,7 +2396,7 @@ IV–V[^327]
 [^294]: Eingefügt durch Ziff. I des BG vom 6. Mai 2020, in Kraft vom 7. Mai 2020 bis zum 31. Dez. 2025 (AS 2020 1493; BBl 2020 3667).
 [^295]: Fassung gemäss Ziff. I des BG vom 19. März 2004, in Kraft seit 1. Sept. 2004 (AS 2004 3867; BBl 2003 6241).
 [^296]: SR 0.748.127.192.68
-[^297]: Fassung gemäss Ziff. I des BG vom 6. Mai 2020, in Kraft vom 7. Mai 2020 bis zum 31. Dez. 2025 (AS 2020 1493; BBl 2020 3667).
+[^297]: Fassung gemäss Ziff. II 21 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 [^298]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995 (AS 1994 3010; BBl 1992 I 607).
 [^299]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993 (AS 1994 3010; BBl 1992 I 607). Fassung gemäss Anhang Ziff. 3 des BG vom 15. März 2024, in Kraft seit 1. Jan. 2025 (AS 2024 376; BBl 2022 2651).
 [^300]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993 (AS 1994 3010; BBl 1992 I 607). Aufgehoben durch Ziff. I des BG vom 1. Okt. 2010, mit Wirkung seit 1. April 2011 (AS 2011 1119; BBl 2009 4915).
