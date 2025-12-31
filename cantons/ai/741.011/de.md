@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "741.011"
 title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben"
 lang: "de"
-version: "2024-04-02"
-source: "https://ai.clex.ch/api/de/texts_of_law/741.011/versions/2262/show_as_json"
+version: "2026-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/741.011/versions/2422/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1195"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben \*
 
-vom 20.12.2022 (Stand 02.04.2024)
+vom 20.12.2022 (Stand 01.01.2026)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -207,6 +207,8 @@ cGS 2022-43
 | 02.04.2024 | 02.04.2024 | Art. 2 Abs. 1, 5.3, 5.3.4 | geändert | 2024-5 |
 | 02.04.2024 | 02.04.2024 | Art. 2 Abs. 1, 5.3, 5.3.8 | eingefügt | 2024-5 |
 | 02.04.2024 | 02.04.2024 | Art. 3 Abs. 1 | geändert | 2024-5 |
+| 02.12.2025 | 01.01.2026 | Art. 2 Abs. 1, 6.1, 6.1.1 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 2 Abs. 1, 6.2, 6.2.2 | geändert | 2025-36 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -227,4 +229,6 @@ cGS 2022-43
 | Art. 2 Abs. 1, 5.3, 5.3.3 | 02.04.2024 | 02.04.2024 | geändert | 2024-5 |
 | Art. 2 Abs. 1, 5.3, 5.3.4 | 02.04.2024 | 02.04.2024 | geändert | 2024-5 |
 | Art. 2 Abs. 1, 5.3, 5.3.8 | 02.04.2024 | 02.04.2024 | eingefügt | 2024-5 |
+| Art. 2 Abs. 1, 6.1, 6.1.1 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 2 Abs. 1, 6.2, 6.2.2 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
 | Art. 3 Abs. 1 | 02.04.2024 | 02.04.2024 | geändert | 2024-5 |
