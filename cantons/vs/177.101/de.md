@@ -3,1105 +3,416 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/244753/de"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/3402/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
-format: "pdf"
+format: "lexwork"
 ---
 
 177.101
 
-Reglement
-betreffend das Gesetz über den Anwaltsberuf
+Reglement<br>betreffend das Gesetz über den Anwaltsberuf
+
 (RAnwG)
-vom 20.02.2002 (Stand 01.01.2023)
+
+vom 20.02.2002 (Stand 01.01.2026)
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 4 Absatz 2, 9, 13 Absatz 7, 15 und 23 Absatz 2 des
-Gesetzes über den Anwaltsberuf zur Vertretung von Parteien vor den Gerichtsbehörden vom 6. Februar 2001 (Gesetz über den Anwaltsberuf, AnwG);
+
+eingesehen die Artikel 4 Absatz 2, 9, 13 Absatz 7, 15 und 23 Absatz 2 des Gesetzes über den Anwaltsberuf zur Vertretung von Parteien vor den Gerichtsbehörden vom 6. Februar 2001 (Gesetz über den Anwaltsberuf, AnwG);
+
 auf Antrag des Departements für Volkswirtschaft, Institutionen und Sicherheit,
+
 beschliesst:
 
-1 Praktikum
-Art. 1
+# 1 Praktikum
 
-Bewilligung des Praktikums
-a) Grundsatz
+###### Art. 1 Bewilligung des Praktikums a) Grundsatz
 
-Die Zulassung zum Anwaltspraktikum erfordert eine Bewilligung, die vom
-zuständigen Departement erteilt wird.
-1
+<sup>1</sup> Die Zulassung zum Anwaltspraktikum erfordert eine Bewilligung, die vom zuständigen Departement erteilt wird.
 
-Mit dem Praktikum kann erst nach Erhalt der Bewilligung gültig begonnen
-werden.
-2
+<sup>2</sup> Mit dem Praktikum kann erst nach Erhalt der Bewilligung gültig begonnen werden.
 
-Art. 2
+###### Art. 2 b) Gesuch
 
-b) Gesuch
+<sup>1</sup> Die Person, die beabsichtigt im Kanton Wallis ein Anwaltspraktikum zu absolvieren, hat beim zuständigen Departement ein schriftliches Gesuch mit dem Nachweis einzureichen, dass sie über ein mit dem Lizentiat, Master oder Bachelor abgeschlossenes juristisches Studium an einer schweizerischen Hochschule oder über ein gleichwertiges Hochschuldiplom im Sinne von Artikel 7 des Bundesgesetztes über die Freizügigkeit der Anwältinnen und Anwälte verfügt. \*
 
-Die Person, die beabsichtigt im Kanton Wallis ein Anwaltspraktikum zu absolvieren, hat beim zuständigen Departement ein schriftliches Gesuch mit
-dem Nachweis einzureichen, dass sie über ein mit dem Lizentiat, Master
-oder Bachelor abgeschlossenes juristisches Studium an einer schweizerischen Hochschule oder über ein gleichwertiges Hochschuldiplom im Sinne
-von Artikel 7 des Bundesgesetztes über die Freizügigkeit der Anwältinnen
-und Anwälte verfügt. *
-1
+<sup>2</sup> Dem Gesuch sind beizulegen:
 
-* Änderungstabellen am Schluss des Erlasses
+- a) \* eine oder mehrere Bestätigungen über die Anstellung bei einem anerkannten Praktikumsmeister gemäss Artikel 6 des Gesetzes über den Anwaltsberuf;
+- b) \* ein Auszug aus dem Strafregister;
+- c) \* eine Bescheinigung des Betreibungs- und Konkursamtes, die belegt, dass sich der Bewerber weder im Konkurs noch in Nachlassstundung befindet und er keine durch einen provisorischen oder definitiven Verlustschein festgestellten Schulden hat.
+- d) \* …
 
-1
+###### Art. 3 Dauer und Bedingungen des Praktikums
 
-177.101
-2
+<sup>1</sup> Das Praktikum besteht in anhaltender Arbeit und dauert mindestens 18 Monate. \*
 
-Dem Gesuch sind beizulegen:
+<sup>2</sup> Das Praktikum hat in der Regel vollzeitlich zu erfolgen. Aus wichtigen Gründen kann das zuständige Departement eine Verkürzung der Arbeitszeit bewilligen; die Verkürzung darf jedoch 50 Prozent nicht überschreiten. Bei Verkürzung der Arbeitszeit verlängert sich die Mindestdauer des Praktikums verhältnismässig.
 
-a) * eine oder mehrere Bestätigungen über die Anstellung bei einem anerkannten Praktikumsmeister gemäss Artikel 6 des Gesetzes über den
-Anwaltsberuf;
-b) * ein Auszug aus dem Strafregister;
-c) * eine Bescheinigung des Betreibungs- und Konkursamtes, die belegt,
-dass sich der Bewerber weder im Konkurs noch in Nachlassstundung
-befindet und er keine durch einen provisorischen oder definitiven Verlustschein festgestellten Schulden hat.
-d) * …
-Art. 3
+<sup>3</sup> Praktikumsunterbrüche, deren Dauer acht Wochen übersteigt, werden nicht an die vorgeschriebene Praktikumszeit angerechnet.
 
-Dauer und Bedingungen des Praktikums
+###### Art. 4 Ausbildung während des Praktikums a) Im Allgemeinen
 
-Das Praktikum besteht in anhaltender Arbeit und dauert mindestens 18
-Monate. *
-1
+<sup>1</sup> Damit die Anstellung und die Ausbildung der Praktikanten möglichst gut aufeinander abgestimmt werden können, verständigen sich die Praktikumsmeister untereinander. \*
 
-Das Praktikum hat in der Regel vollzeitlich zu erfolgen. Aus wichtigen
-Gründen kann das zuständige Departement eine Verkürzung der Arbeitszeit
-bewilligen; die Verkürzung darf jedoch 50 Prozent nicht überschreiten. Bei
-Verkürzung der Arbeitszeit verlängert sich die Mindestdauer des Praktikums
-verhältnismässig.
-2
+<sup>2</sup> Die Praktikumsmeister der Anwaltschaft müssen im kantonalen Anwaltsregister als Unabhängige, Partner oder Mitarbeiter seit mindestens 2 aufeinanderfolgenden Jahren eingetragen sein. \*
 
-Praktikumsunterbrüche, deren Dauer acht Wochen übersteigt, werden
-nicht an die vorgeschriebene Praktikumszeit angerechnet.
-3
+<sup>3</sup> Ein Praktikumsmeister darf höchstens zwei Praktikanten gleichzeitig ausbilden.
 
-Art. 4
+###### Art. 5 b) Ausbildung des Praktikanten
 
-Ausbildung während des Praktikums
-a) Im Allgemeinen
+<sup>1</sup> Der Praktikumsmeister bildet den Praktikanten persönlich aus.
 
-Damit die Anstellung und die Ausbildung der Praktikanten möglichst gut
-aufeinander abgestimmt werden können, verständigen sich die Praktikumsmeister untereinander. *
-1
+<sup>2</sup> Er widmet der Ausbildung die hiefür notwendige Zeit und achtet darauf, dass der Praktikant eine vollständige und möglichst vielseitige praktische Ausbildung erhält.
 
-Die Praktikumsmeister der Anwaltschaft müssen im kantonalen Anwaltsregister als Unabhängige, Partner oder Mitarbeiter seit mindestens 2 aufeinanderfolgenden Jahren eingetragen sein. *
-2
+<sup>3</sup> Der Praktikumsmeister vergewissert sich, dass der Praktikant den in Artikel 7 vorgesehenen Pflichten nachkommt.
 
-Ein Praktikumsmeister darf höchstens zwei Praktikanten gleichzeitig ausbilden.
-3
+<sup>4</sup> Er gewährt ihm die für den Besuch von Lehrgängen und Seminaren notwendigen Erleichterungen.
 
-Art. 5
-1
+###### Art. 6 Praktikumsbestätigungen
 
-2
+<sup>1</sup> Der Praktikumsmeister hat alle sechs Monate und in eigener Verantwortung für das zuständige Departement ein von diesem ausgehändigtes Formular betreffend den Fortgang des Praktikums auszufüllen.
 
-b) Ausbildung des Praktikanten
+<sup>2</sup> Diese Bestätigungen behandeln die Art und den Umfang der Tätigkeit des Praktikanten. Sie erwähnen die Unterbrüche, die mehr als acht Wochen dauern und nicht an die vorgeschriebene Praktikumszeit angerechnet werden.
 
-Der Praktikumsmeister bildet den Praktikanten persönlich aus.
+###### Art. 7 Pflichten des Praktikanten
 
-177.101
-Er widmet der Ausbildung die hiefür notwendige Zeit und achtet darauf,
-dass der Praktikant eine vollständige und möglichst vielseitige praktische
-Ausbildung erhält.
-2
+<sup>1</sup> Der Praktikant hat während seines Praktikums:
 
-Der Praktikumsmeister vergewissert sich, dass der Praktikant den in Artikel
-7 vorgesehenen Pflichten nachkommt.
-3
+- a) anhaltenden Umgang mit den Gerichten und der Verwaltung zu pflegen;
+- b) regelmässig in Diensten des Praktikumsmeisters zu arbeiten;
+- c) die für seine Ausbildung organisierten Lehrgänge und Seminare zu besuchen, besonders jene, die vom Walliser Anwaltsverband oder von der Vereinigung der Walliser Anwalts- und Notariatspraktikanten veranlasst werden;
+- d) vor den Gerichten aufzutreten und zu plädieren.
 
-Er gewährt ihm die für den Besuch von Lehrgängen und Seminaren notwendigen Erleichterungen.
-4
+# 2 Prüfung
 
-Art. 6
+###### Art. 8 Allgemeine Bestimmungen a) Grundsätze
 
-Praktikumsbestätigungen
+<sup>1</sup> Zweck der Prüfung ist festzustellen, ob der Kandidat die für die Ausübung des Anwaltsberufes erforderlichen Kenntnisse und Fähigkeiten besitzt.
 
-Der Praktikumsmeister hat alle sechs Monate und in eigener Verantwortung für das zuständige Departement ein von diesem ausgehändigtes Formular betreffend den Fortgang des Praktikums auszufüllen.
-1
+<sup>2</sup> Die Prüfung erstreckt sich auf die theoretischen und praktischen Rechtskenntnisse, namentlich auf die Hauptgebiete des materiellen Rechts und des Verfahrens sowie die Standespflichten.
 
-Diese Bestätigungen behandeln die Art und den Umfang der Tätigkeit des
-Praktikanten. Sie erwähnen die Unterbrüche, die mehr als acht Wochen
-dauern und nicht an die vorgeschriebene Praktikumszeit angerechnet werden.
-2
+<sup>3</sup> Sie besteht aus einem schriftlichen und einem mündlichen Teil.
 
-Art. 7
-1
+###### Art. 9 b) Sessionen
 
-Pflichten des Praktikanten
+<sup>1</sup> Es finden jährlich zwei Prüfungssessionen statt, die eine im Frühling, die andere im Herbst.
 
-Der Praktikant hat während seines Praktikums:
+<sup>2</sup> Die schriftliche Prüfung ist computergestützt und findet in der ersten Hälfte des Monats April beziehungsweise Oktober statt. \*
 
-a)
-b)
-c)
+<sup>3</sup> Das Datum der mündlichen Prüfungen wird durch die Prüfungskommission festgelegt; die Kandidaten werden mindestens eine Woche im Voraus darüber unterrichtet.
 
-d)
+###### Art. 10 c) Zulassung zur Prüfung und Gebühr
 
-anhaltenden Umgang mit den Gerichten und der Verwaltung zu pflegen;
-regelmässig in Diensten des Praktikumsmeisters zu arbeiten;
-die für seine Ausbildung organisierten Lehrgänge und Seminare zu besuchen, besonders jene, die vom Walliser Anwaltsverband oder von
-der Vereinigung der Walliser Anwalts- und Notariatspraktikanten veranlasst werden;
-vor den Gerichten aufzutreten und zu plädieren.
+<sup>1</sup> Das zuständige Departement entscheidet erstinstanzlich über die Zulassung eines Kandidaten zur Prüfung.
 
-2 Prüfung
-Art. 8
+<sup>1<sup>bis</sup></sup> Zur Prüfung sind nur Praktikanten zugelassen, die über ein mit dem Lizentiat oder Master abgeschlossenes juristisches Studium an einer schweizerischen Hochschule oder über ein gleichwertiges Hochschuldiplom im Sinne von Artikel 7 des Bundesgesetztes über die Freizügigkeit der Anwältinnen und Anwälte verfügen. \*
 
-Allgemeine Bestimmungen
-a) Grundsätze
+<sup>2</sup> Zulassungsgesuche sind schriftlich an das Departement zu richten, für die Frühjahrsession bis spätestens 1. März für die Herbstsession bis spätestens 1. September. \*
 
-Zweck der Prüfung ist festzustellen, ob der Kandidat die für die Ausübung
-des Anwaltsberufes erforderlichen Kenntnisse und Fähigkeiten besitzt.
-1
+<sup>3</sup> Sie werden nur zugelassen, wenn mittels Überprüfung festgestellt wurde, dass die Bedingungen nach Einsicht in die Praktikumsbestätigungen im Sinne von Artikel 6 erfüllt sind und die folgende Gebühr gezahlt wurde: \*
 
-3
+- a) \* 800 Franken für die schriftlichen Prüfungen;
+- b) \* 800 Franken für die mündlichen Prüfungen.
 
-177.101
-Die Prüfung erstreckt sich auf die theoretischen und praktischen
-Rechtskenntnisse, namentlich auf die Hauptgebiete des materiellen Rechts
-und des Verfahrens sowie die Standespflichten.
-2
+<sup>4</sup> Für die Erteilung des Diploms wird keine zusätzliche Gebühr erhoben, diese ist in der Prüfungsgebühr gemäss Absatz 3 enthalten. \*
 
-3
+###### Art. 11 Anwaltsprüfungskommission a) Ausstand
 
-Sie besteht aus einem schriftlichen und einem mündlichen Teil.
+<sup>1</sup> Die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtpflege betreffend den Ausstand sind auf die Mitglieder der Kommission anwendbar.
 
-Art. 9
+<sup>2</sup> Für den Fall des Ausstandes von Mitgliedern oder deren Stellvertretern bezeichnet der Staatsrat die Vertreter; die Kommission muss wie im Gesetz oder in diesem Reglement vorgesehen zusammengesetzt sein.
 
-b) Sessionen
+###### Art. 12 b) Entschädigung
 
-Es finden jährlich zwei Prüfungssessionen statt, die eine im Frühling, die
-andere im Herbst.
-1
+<sup>1</sup> Die Mitglieder der Prüfungskommission werden wie folgt entschädigt: \*
 
-Die schriftliche Prüfung ist computergestützt und findet in der ersten Hälfte
-des Monats Mai beziehungsweise November statt. *
-2
+- a) \* 600 Franken für die Vorbereitung der Themen;
+- b) \* 300 Franken pro Kandidat, für die Korrektur der schriftlichen Prüfungsarbeiten;
+- c) \* 450 Franken pro Kandidat, für die mündlichen Prüfungen;
+- d) \* 150 Franken für die Aufsicht anlässlich der schriftlichen Prüfungen.
 
-Das Datum der mündlichen Prüfungen wird durch die Prüfungskommission
-festgelegt; die Kandidaten werden mindestens eine Woche im Voraus darüber unterrichtet.
-3
+<sup>2</sup> Im Übrigen ist der Beschluss über die Kommissionsentschädigungen anwendbar. \*
 
-Art. 10
+###### Art. 13 Gegenstand der Prüfung a) Schriftliche Prüfung
 
-c) Zulassung zur Prüfung und Gebühr
+<sup>1</sup> Die schriftliche Prüfung umfasst die Abfassung einer Arbeit aus folgenden Rechtsgebieten:
 
-Das zuständige Departement entscheidet erstinstanzlich über die Zulassung eines Kandidaten zur Prüfung.
-1
+- a) Zivil- und Zivilprozessrecht;
+- b) Straf- und Strafprozessrecht;
+- c) öffentliches Recht und Verwaltungsverfahrensrecht.
 
-Zur Prüfung sind nur Praktikanten zugelassen, die über ein mit dem Lizentiat oder Master abgeschlossenes juristisches Studium an einer schweizerischen Hochschule oder über ein gleichwertiges Hochschuldiplom im Sinne von Artikel 7 des Bundesgesetztes über die Freizügigkeit der Anwältinnen und Anwälte verfügen. *
-1bis
+###### Art. 14 b) Mündliche Prüfung
 
-Zulassungsgesuche sind schriftlich an das Departement zu richten, für die
-Frühjahrsession bis spätestens 15. März, für die Herbstsession bis spätestens 15. September. *
-2
+<sup>1</sup> Die mündliche Prüfung besteht aus zwei Teilen.
 
-Sie werden nur zugelassen, wenn mittels Überprüfung festgestellt wurde,
-dass die Bedingungen nach Einsicht in die Praktikumsbestätigungen im Sinne von Artikel 6 erfüllt sind und die folgende Gebühr gezahlt wurde: *
-3
+<sup>2</sup> Der erste Teil umfasst eine Befragung über:
 
-a) * 800 Franken für die schriftlichen Prüfungen;
-b) * 800 Franken für die mündlichen Prüfungen.
-Für die Erteilung des Diploms wird keine zusätzliche Gebühr erhoben, diese ist in der Prüfungsgebühr gemäss Absatz 3 enthalten. *
-4
+- a) die Hauptgebiete der schriftlichen Prüfung, nämlich Zivil- und Zivilprozessrecht, Straf- und Strafprozessrecht, öffentliches Recht und Verwaltungsverfahrensrecht;
+- b) \* das Schuldbetreibungs- und Konkursrecht, die Gesetzgebung über die Anwaltstätigkeit und die Standespflichten.
 
-4
+<sup>3</sup> Der zweite Teil besteht aus einem Plädoyer, das einen vor einem Gericht hängigen Fall oder ein von der Kommission ausgewähltes Thema zum Gegenstand hat.
 
-177.101
-Art. 11
+###### Art. 15 Verlauf der Prüfung a) Grundsätze
 
-Anwaltsprüfungskommission
-a) Ausstand
+<sup>1</sup> Die Prüfung wird, je nach Wunsch des Kandidaten, in französischer oder deutscher Sprache abgelegt.
 
-Die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die
-Verwaltungsrechtpflege betreffend den Ausstand sind auf die Mitglieder der
-Kommission anwendbar.
-1
+<sup>2</sup> Der Kandidat, der die schriftliche Prüfung bestanden hat, ist zur mündlichen Prüfung zugelassen.
 
-Für den Fall des Ausstandes von Mitgliedern oder deren Stellvertretern bezeichnet der Staatsrat die Vertreter; die Kommission muss wie im Gesetz
-oder in diesem Reglement vorgesehen zusammengesetzt sein.
-2
+<sup>3</sup> Im Übrigen legt die Kommission die Prüfungsmodalitäten fest und informiert darüber die Kandidaten.
 
-Art. 12
-1
+###### Art. 16 b) Schriftliche Prüfungsarbeiten
 
-b) Entschädigung
+<sup>1</sup> Für jede schriftliche Prüfungsarbeit stehen dem Kandidaten vier Stunden zur Verfügung.
 
-Die Mitglieder der Prüfungskommission werden wie folgt entschädigt: *
+<sup>2</sup> Jede Prüfung erfolgt ohne Unterbrechung, unter Aufsicht eines Mitgliedes der Kommission.
 
-a) * 600 Franken für die Vorbereitung der Themen;
-b) * 300 Franken pro Kandidat, für die Korrektur der schriftlichen Prüfungsarbeiten;
-c) * 450 Franken pro Kandidat, für die mündlichen Prüfungen;
-d) * 150 Franken für die Aufsicht anlässlich der schriftlichen Prüfungen.
-Im Übrigen ist der Beschluss über die Kommissionsentschädigungen anwendbar. *
-2
+<sup>3</sup> Jedem Kandidaten werden Prüfungsunterlagen auf Papier sowie einen eingeschränkten Internetzugang zur eidgenössischen und kantonalen Gesetzgebung zur Verfügung gestellt. \*
 
-Art. 13
+<sup>4</sup> Der Kandidat, der die Ergebnisse der Prüfungen widerrechtlich beeinflusst oder zu beeinflussen versucht, insbesondere durch den Einsatz unbefugter Mittel, wird von der Session ausgeschlossen und seine Prüfungen gelten als nicht bestanden. \*
 
-Gegenstand der Prüfung
-a) Schriftliche Prüfung
+###### Art. 17 c) Mündliche Prüfungen
 
-Die schriftliche Prüfung umfasst die Abfassung einer Arbeit aus folgenden
-Rechtsgebieten:
-1
+<sup>1</sup> Der erste Teil der mündlichen Prüfung (Befragung) erfolgt vor der Kommission und dauert zwei Stunden. Alle zugelassenen Kandidaten werden nacheinander befragt.
 
-a)
-b)
-c)
+<sup>2</sup> Zur Vorbereitung des Plädoyers stehen dem Kandidaten sechs auf einander folgende Stunden in Klausur zur Verfügung.
 
-Zivil- und Zivilprozessrecht;
-Straf- und Strafprozessrecht;
-öffentliches Recht und Verwaltungsverfahrensrecht.
+<sup>3</sup> … \*
 
-Art. 14
+###### Art. 18 Bewertung der Prüfungen
 
-b) Mündliche Prüfung
+<sup>1</sup> Die schriftlichen und mündlichen Prüfungen sind mit den Noten 1 bis 6 zu bewerten. Die Note 4 bedeutet, dass die Leistung genügend ist. Die Notengebung erfolgt in ganzen oder halben Noten.
 
-1
+<sup>2</sup> Der Kandidat erhält für die schriftliche Prüfung drei Noten, für jede schriftliche Prüfungsarbeit eine Note.
 
-Die mündliche Prüfung besteht aus zwei Teilen.
+<sup>3</sup> Für die mündliche erhält der Kandidat fünf Noten, nämlich:
 
-2
+- a) eine Note für jede mündliche Prüfung in den drei Hauptgebieten;
+- b) \* eine Durchschnittsnote für die Gebiete Schuldbetreibungs- und Konkursrecht, Gesetzgebung über die Anwaltstätigkeit und die Standespflichten;
+- c) eine Note für das Plädoyer.
 
-Der erste Teil umfasst eine Befragung über:
+###### Art. 19 Prüfungsergebnis a) Schriftliche Prüfung
 
-a)
+<sup>1</sup> Der Kandidat hat die schriftliche Prüfung bestanden, wenn er in den schriftlichen Prüfungsarbeiten einen Notendurchschnitt von 4 erreicht und nicht zwei Noten unter 4 erhalten hat.
 
-die Hauptgebiete der schriftlichen Prüfung, nämlich Zivil- und Zivilprozessrecht, Straf- und Strafprozessrecht, öffentliches Recht und Verwaltungsverfahrensrecht;
-b) * das Schuldbetreibungs- und Konkursrecht, die Gesetzgebung über die
-Anwaltstätigkeit und die Standespflichten.
-5
+###### Art. 20 b) Endergebnis
 
-177.101
-Der zweite Teil besteht aus einem Plädoyer, das einen vor einem Gericht
-hängigen Fall oder ein von der Kommission ausgewähltes Thema zum Gegenstand hat.
-3
+<sup>1</sup> Die Prüfung gilt als bestanden, wenn sowohl in den schriftlichen als auch in den mündlichen Prüfungen ein Notendurchschnitt von 4 erreicht wird. Die Prüfung gilt hingegen als nicht bestanden, wenn der Kandidat in den schriftlichen oder mündlichen Prüfungen zusammen erhalten hat:
 
-Art. 15
+- a) dreimal die Note 3.5 oder eine schwächere Note;
+- b) zweimal die Note 2.5 oder eine schwächere Note;
+- c) einmal die Note 1.
 
-Verlauf der Prüfung
-a) Grundsätze
+<sup>2</sup> Wer ohne triftigen Grund von der Prüfung zurücktritt, nicht antritt oder im Verlaufe der Prüfung aufgibt, hat diese nicht bestanden. Über das Vorliegen eines triftigen Grundes entscheidet die Kommission.
 
-Die Prüfung wird, je nach Wunsch des Kandidaten, in französischer oder
-deutscher Sprache abgelegt.
-1
+<sup>3</sup> Der Kandidat, der beim Betrügen ertappt wird, hat die Prüfung nicht bestanden. Er kann frühestens nach einem Jahr erneut zur Prüfung antreten.
 
-Der Kandidat, der die schriftliche Prüfung bestanden hat, ist zur mündlichen Prüfung zugelassen.
-2
+###### Art. 21 Mitteilung des Prüfungsergebnisses
 
-Im Übrigen legt die Kommission die Prüfungsmodalitäten fest und informiert darüber die Kandidaten.
-3
+<sup>1</sup> Die Kommission übermittelt innert 15 Tagen nach Ende der Prüfungssession dem zuständigen Departement einen Bericht über jeden Kandidaten, der folgende Angaben enthält:
 
-Art. 16
+- a) das Prüfungsergebnis;
+- b) die für jede Prüfung erhaltene Note; ungenügende Noten sind kurz zu begründen.
 
-b) Schriftliche Prüfungsarbeiten
+<sup>2</sup> Das zuständige Departement teilt jedem Kandidaten den Entscheid der Kommission betreffend die Bewertung der Prüfungen mit.
 
-Für jede schriftliche Prüfungsarbeit stehen dem Kandidaten vier Stunden
-zur Verfügung.
-1
+<sup>3</sup> Der Kandidat, der die mündliche Prüfung nicht besteht, hat die schriftliche Prüfung nicht zu wiederholen, wenn er in sämtlichen Gebieten der schriftlichen Prüfung genügend war.
 
-Jede Prüfung erfolgt ohne Unterbrechung, unter Aufsicht eines Mitgliedes
-der Kommission.
-2
+###### Art. 22 Beschwerde
 
-Jedem Kandidaten werden Prüfungsunterlagen auf Papier sowie einen eingeschränkten Internetzugang zur eidgenössischen und kantonalen Gesetzgebung zur Verfügung gestellt. *
-3
+<sup>1</sup> Gegen Entscheide des zuständigen Departements kann beim Staatsrat Beschwerde geführt werden, gegen diejenigen der Prüfungskommission beim Kantonsgericht. \*
 
-Der Kandidat, der die Ergebnisse der Prüfungen widerrechtlich beeinflusst
-oder zu beeinflussen versucht, insbesondere durch den Einsatz unbefugter
-Mittel, wird von der Session ausgeschlossen und seine Prüfungen gelten als
-nicht bestanden. *
-4
+<sup>2</sup> Unter Vorbehalt besonderer Bestimmungen des Gesetzes oder dieses Reglements wird das Verfahren durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
 
-Art. 17
+<sup>3</sup> Der Kandidat, der sich auf die Verletzung einer gesetzlichen oder reglementarischen Bestimmung berufen will, die sich vor oder während der Prüfung ereignet haben soll, hat dies bei Verwirkungsfolge sofort seit Kenntnis geltend zu machen.
 
-c) Mündliche Prüfungen
+# 3 Aufsichtsbehörden
 
-Der erste Teil der mündlichen Prüfung (Befragung) erfolgt vor der Kommission und dauert zwei Stunden. Alle zugelassenen Kandidaten werden nacheinander befragt.
-1
+###### Art. 23 Verfahrensbestimmungen
 
-Zur Vorbereitung des Plädoyers stehen dem Kandidaten sechs auf einander folgende Stunden in Klausur zur Verfügung.
-2
+<sup>1</sup> Klage- und Antwortschriften an die Aufsichtskammer sind in zweifacher Ausfertigung einzureichen.
 
-3
+<sup>2</sup> Die Entscheide der Kammer werden mitgeteilt:
 
-6
+- a) \* der administrativen Aufsichtsbehörde der Anwälte;
+- b) \* dem zuständigen Departement, welches mit dem Inkasso der Bussen und Kosten betraut ist;
+- c) \* …
+- d) \* …
 
-…*
+<sup>3</sup> Der Beschwerdeentscheid des Kantonsgerichts wird der administrativen Aufsichtsbehörde der Anwälte mitgeteilt. \*
 
-177.101
-Art. 18
+<sup>4</sup> Die Aufsichtskammer orientiert die Anzeige erstattende Person über die Folge, die der Anzeige gegeben wurde.
 
-Bewertung der Prüfungen
+<sup>5</sup> Im Übrigen wird das Verfahren durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
 
-Die schriftlichen und mündlichen Prüfungen sind mit den Noten 1 bis 6 zu
-bewerten. Die Note 4 bedeutet, dass die Leistung genügend ist. Die Notengebung erfolgt in ganzen oder halben Noten.
-1
+###### Art. 24 Kosten und Auslagen
 
-Der Kandidat erhält für die schriftliche Prüfung drei Noten, für jede schriftliche Prüfungsarbeit eine Note.
-2
+<sup>1</sup> Die Auferlegung der Kosten und Auslagen, ihre Rückerstattung, die Kostenvorschüsse und die Leistung von Sicherheiten wird durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtpflege geregelt.
 
-3
+<sup>2</sup> Der Tarif der Kosten und Auslagen richtet sich nach dem Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gericht- und Verwaltungsbehörden.
 
-Für die mündliche erhält der Kandidat fünf Noten, nämlich:
+###### Art. 25 \* Honorare der Mitglieder der Aufsichtskammer
 
-a)
-eine Note für jede mündliche Prüfung in den drei Hauptgebieten;
-b) * eine Durchschnittsnote für die Gebiete Schuldbetreibungs- und
-Konkursrecht, Gesetzgebung über die Anwaltstätigkeit und die Standespflichten;
-c)
-eine Note für das Plädoyer.
-Art. 19
+<sup>1</sup> Der Präsident der Aufsichtskammer erhält:
 
-Prüfungsergebnis
-a) Schriftliche Prüfung
+- a) \* einen jährlichen Pauschalbetrag von 4'000 Franken für die Gewährleistung einer einheitlichen Praxis der Aufsicht über die Anwälte und die Erfüllung seiner administrativen und organisatorischen Aufgaben, die mit der Funktion als erstinstanzliche Behörde zusammenhängen;
+- b) dieselbe Entschädigung wie die übrigen Mitglieder der Aufsichtskammer für die Prüfung und die Fällung von disziplinarischen Entscheiden.
 
-Der Kandidat hat die schriftliche Prüfung bestanden, wenn er in den schriftlichen Prüfungsarbeiten einen Notendurchschnitt von 4 erreicht und nicht
-zwei Noten unter 4 erhalten hat.
-1
+<sup>2</sup> Die gewährten Entschädigungen für die Mitglieder der Aufsichtskammer für die Prüfung und die Fällung von disziplinarischen Entscheiden werden wie folgt festgelegt:
 
-Art. 20
+- a) pro Tag: 500 Franken;
+- b) pro Halbtag: 250 Franken;
+- c) pro Stunde: 60 Franken.
 
-b) Endergebnis
+<sup>3</sup> Die Reisekostenvergütungen werden entsprechend dem Erlass über die Kommissionsentschädigungen festgesetzt.
 
-Die Prüfung gilt als bestanden, wenn sowohl in den schriftlichen als auch in
-den mündlichen Prüfungen ein Notendurchschnitt von 4 erreicht wird. Die
-Prüfung gilt hingegen als nicht bestanden, wenn der Kandidat in den schriftlichen oder mündlichen Prüfungen zusammen erhalten hat:
-1
+# 4 Schluss- und Übergangsbestimmungen
 
-a)
-b)
-c)
+###### Art. 26 Aufhebung
 
-dreimal die Note 3.5 oder eine schwächere Note;
-zweimal die Note 2.5 oder eine schwächere Note;
-einmal die Note 1.
+<sup>1</sup> Alle diesem Reglement widersprechenden Bestimmungen sind aufgehoben, namentlich das Ausführungsreglement betreffend das Gesetz über den Anwaltsberuf und den gerichtlichen und administrativen Rechtsbeistand vom 14. Juni 1989.
 
-Wer ohne triftigen Grund von der Prüfung zurücktritt, nicht antritt oder im
-Verlaufe der Prüfung aufgibt, hat diese nicht bestanden. Über das Vorliegen
-eines triftigen Grundes entscheidet die Kommission.
-2
+###### Art. 27 Übergangsbestimmungen
 
-Der Kandidat, der beim Betrügen ertappt wird, hat die Prüfung nicht bestanden. Er kann frühestens nach einem Jahr erneut zur Prüfung antreten.
-3
+<sup>1</sup> Der Kandidat, der sein Praktikum vor dem Inkrafttreten dieses Reglements begonnen hat, kann anlässlich seiner Zulassung zur Prüfung verlangen, die Prüfungen nach den Bestimmungen des alten Reglements abzulegen.
 
-7
+###### Art. 28 Inkrafttreten
 
-177.101
-Art. 21
+<sup>1</sup> Dieses Reglement tritt gleichzeitig mit dem Gesetz in Kraft.
 
-Mitteilung des Prüfungsergebnisses
+# T1 Übergangsbestimmung der Änderung vom 16. Oktober 2019 \*
 
-Die Kommission übermittelt innert 15 Tagen nach Ende der Prüfungssession dem zuständigen Departement einen Bericht über jeden Kandidaten, der
-folgende Angaben enthält:
-1
+###### Art. T1-1 \*
 
-a)
-b)
+<sup>1</sup> Der vorliegende Rechtserlass gilt erstmals für alle Kandidaten, die für die Prüfungssession im Frühling 2020 eingeschrieben sind.
 
-das Prüfungsergebnis;
-die für jede Prüfung erhaltene Note; ungenügende Noten sind kurz zu
-begründen.
+# T2 Übergangsbestimmung der Änderung vom 18. Dezember 2019 \*
 
-Das zuständige Departement teilt jedem Kandidaten den Entscheid der
-Kommission betreffend die Bewertung der Prüfungen mit.
-2
+###### Art. T2-1 \*
 
-Der Kandidat, der die mündliche Prüfung nicht besteht, hat die schriftliche
-Prüfung nicht zu wiederholen, wenn er in sämtlichen Gebieten der schriftlichen Prüfung genügend war.
-3
+<sup>1</sup> Der vorliegende Rechtserlass gilt erstmals für die Prüfungssession im Frühling 2020.
 
-Art. 22
+# T3 Übergangsbestimmung der Änderung vom 1. Dezember 2021 \*
 
-Beschwerde
+###### Art. T3-1 \*
 
-Gegen Entscheide des zuständigen Departements kann beim Staatsrat Beschwerde geführt werden, gegen diejenigen der Prüfungskommission beim
-Kantonsgericht. *
-1
+<sup>1</sup> Die Praktikumsmeister, die am 1. Januar 2022 Praktikanten ausbilden, können dies bis zu deren Abschluss des Praktikums tun, auch wenn sie die in Artikel 4 Absatz 2 genannte Voraussetzung der Berufserfahrung nicht erfüllen.
 
-Unter Vorbehalt besonderer Bestimmungen des Gesetzes oder dieses Reglements wird das Verfahren durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
-2
+CSW BO/Abl. 19/2002
 
-Der Kandidat, der sich auf die Verletzung einer gesetzlichen oder reglementarischen Bestimmung berufen will, die sich vor oder während der Prüfung ereignet haben soll, hat dies bei Verwirkungsfolge sofort seit Kenntnis
-geltend zu machen.
-3
+# Änderungstabelle - Nach Beschluss
 
-3 Aufsichtsbehörden
-Art. 23
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 20.02.2002 | 01.06.2002 | Erlass | Erstfassung | BO/Abl. 19/2002 |
+| 07.09.2005 | 01.01.2006 | Art. 10 Abs. 3 | geändert | BO/Abl. 46/2005 |
+| 07.09.2005 | 01.01.2006 | Art. 12 Abs. 1 | geändert | BO/Abl. 46/2005 |
+| 07.09.2005 | 01.01.2006 | Art. 12 Abs. 1, a) | geändert | BO/Abl. 46/2005 |
+| 07.09.2005 | 01.01.2006 | Art. 12 Abs. 1, b) | geändert | BO/Abl. 46/2005 |
+| 07.09.2005 | 01.01.2006 | Art. 12 Abs. 1, c) | geändert | BO/Abl. 46/2005 |
+| 07.09.2005 | 01.01.2006 | Art. 12 Abs. 1, d) | geändert | BO/Abl. 46/2005 |
+| 07.09.2005 | 01.01.2006 | Art. 12 Abs. 2 | eingefügt | BO/Abl. 46/2005 |
+| 15.11.2006 | 01.01.2007 | Art. 2 Abs. 1 | geändert | BO/Abl. 47/2006 |
+| 15.11.2006 | 01.01.2007 | Art. 2 Abs. 2, a) | aufgehoben | BO/Abl. 47/2006 |
+| 15.11.2006 | 01.01.2007 | Art. 10 Abs. 1<sup>bis</sup> | eingefügt | BO/Abl. 47/2006 |
+| 18.04.2012 | 01.01.2012 | Art. 25 | totalrevidiert | BO/Abl. 19/2012 |
+| 04.12.2013 | 01.03.2014 | Art. 2 Abs. 2, a) | wieder in Kraft | BO/Abl. 9/2014 |
+| 04.12.2013 | 01.03.2014 | Art. 2 Abs. 2, b) | geändert | BO/Abl. 9/2014 |
+| 04.12.2013 | 01.03.2014 | Art. 2 Abs. 2, c) | geändert | BO/Abl. 9/2014 |
+| 04.12.2013 | 01.03.2014 | Art. 2 Abs. 2, d) | aufgehoben | BO/Abl. 9/2014 |
+| 04.12.2013 | 01.03.2014 | Art. 3 Abs. 1 | geändert | BO/Abl. 9/2014 |
+| 04.12.2013 | 01.03.2014 | Art. 4 Abs. 1 | geändert | BO/Abl. 9/2014 |
+| 04.12.2013 | 01.03.2014 | Art. 17 Abs. 3 | aufgehoben | BO/Abl. 9/2014 |
+| 04.12.2013 | 01.03.2014 | Art. 22 Abs. 1 | geändert | BO/Abl. 9/2014 |
+| 18.06.2014 | 01.01.2015 | Art. 10 Abs. 3 | geändert | BO/Abl. 26/2014 |
+| 18.06.2014 | 01.01.2015 | Art. 10 Abs. 4 | geändert | BO/Abl. 26/2014 |
+| 18.06.2014 | 01.01.2015 | Art. 23 Abs. 2, b) | geändert | BO/Abl. 26/2014 |
+| 18.06.2014 | 01.01.2015 | Art. 23 Abs. 2, c) | aufgehoben | BO/Abl. 26/2014 |
+| 13.04.2016 | 01.01.2017 | Art. 25 Abs. 1, a) | geändert | BO/Abl. 17/2016 |
+| 16.10.2019 | 01.12.2019 | Art. 9 Abs. 2 | geändert | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 10 Abs. 2 | geändert | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 10 Abs. 3 | geändert | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 10 Abs. 3, a) | eingefügt | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 10 Abs. 3, b) | eingefügt | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 16 Abs. 3 | geändert | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 16 Abs. 4 | eingefügt | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Titel T1 | eingefügt | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. T1-1 | eingefügt | RO/AGS 2019-089 |
+| 18.12.2019 | 01.01.2020 | Art. 12 Abs. 1, c) | geändert | RO/AGS 2020-005 |
+| 18.12.2019 | 01.01.2020 | Titel T2 | eingefügt | RO/AGS 2020-005 |
+| 18.12.2019 | 01.01.2020 | Art. T2-1 | eingefügt | RO/AGS 2020-005 |
+| 19.02.2020 | 01.03.2020 | Art. 23 Abs. 2, a) | geändert | 2020-024 |
+| 19.02.2020 | 01.03.2020 | Art. 23 Abs. 3 | geändert | 2020-024 |
+| 13.01.2021 | 01.02.2021 | Art. 14 Abs. 2, b) | geändert | RO/AGS 2021-003 |
+| 13.01.2021 | 01.02.2021 | Art. 18 Abs. 3, b) | geändert | RO/AGS 2021-003 |
+| 13.01.2021 | 01.02.2021 | Art. 23 Abs. 2, d) | aufgehoben | RO/AGS 2021-003 |
+| 13.01.2021 | 01.02.2021 | Art. 23 Abs. 3 | geändert | RO/AGS 2021-003 |
+| 13.10.2021 | 01.01.2022 | Art. 10 Abs. 3, a) | geändert | RO/AGS 2021-130 |
+| 13.10.2021 | 01.01.2022 | Art. 10 Abs. 3, b) | geändert | RO/AGS 2021-130 |
+| 01.12.2021 | 01.01.2022 | Art. 4 Abs. 2 | geändert | RO/AGS 2021-163 |
+| 01.12.2021 | 01.01.2022 | Art. 10 Abs. 4 | geändert | RO/AGS 2021-163 |
+| 01.12.2021 | 01.01.2022 | Titel T3 | eingefügt | RO/AGS 2021-163 |
+| 01.12.2021 | 01.01.2022 | Art. T3-1 | eingefügt | RO/AGS 2021-163 |
+| 21.12.2022 | 01.01.2023 | Art. 12 Abs. 1, a) | geändert | RO/AGS 2022-107 |
+| 21.12.2022 | 01.01.2023 | Art. 12 Abs. 1, b) | geändert | RO/AGS 2022-107 |
+| 20.11.2024 | 01.01.2026 | Art. 9 Abs. 2 | geändert | RO/AGS 2024-130 |
+| 20.11.2024 | 01.01.2026 | Art. 10 Abs. 2 | geändert | RO/AGS 2024-130 |
 
-Verfahrensbestimmungen
+# Änderungstabelle - Nach Artikel
 
-Klage- und Antwortschriften an die Aufsichtskammer sind in zweifacher
-Ausfertigung einzureichen.
-1
-
-2
-
-Die Entscheide der Kammer werden mitgeteilt:
-
-a) * der administrativen Aufsichtsbehörde der Anwälte;
-b) * dem zuständigen Departement, welches mit dem Inkasso der Bussen
-und Kosten betraut ist;
-c) * …
-8
-
-177.101
-d) * …
-Der Beschwerdeentscheid des Kantonsgerichts wird der administrativen
-Aufsichtsbehörde der Anwälte mitgeteilt. *
-3
-
-Die Aufsichtskammer orientiert die Anzeige erstattende Person über die
-Folge, die der Anzeige gegeben wurde.
-4
-
-Im Übrigen wird das Verfahren durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
-5
-
-Art. 24
-
-Kosten und Auslagen
-
-Die Auferlegung der Kosten und Auslagen, ihre Rückerstattung, die
-Kostenvorschüsse und die Leistung von Sicherheiten wird durch das Gesetz
-über das Verwaltungsverfahren und die Verwaltungsrechtpflege geregelt.
-1
-
-Der Tarif der Kosten und Auslagen richtet sich nach dem Gesetz betreffend
-den Tarif der Kosten und Entschädigungen vor Gericht- und Verwaltungsbehörden.
-2
-
-Art. 25 *
-1
-
-Honorare der Mitglieder der Aufsichtskammer
-
-Der Präsident der Aufsichtskammer erhält:
-
-a) * einen jährlichen Pauschalbetrag von 4'000 Franken für die Gewährleistung einer einheitlichen Praxis der Aufsicht über die Anwälte und die
-Erfüllung seiner administrativen und organisatorischen Aufgaben, die
-mit der Funktion als erstinstanzliche Behörde zusammenhängen;
-b)
-dieselbe Entschädigung wie die übrigen Mitglieder der Aufsichtskammer für die Prüfung und die Fällung von disziplinarischen Entscheiden.
-Die gewährten Entschädigungen für die Mitglieder der Aufsichtskammer für
-die Prüfung und die Fällung von disziplinarischen Entscheiden werden wie
-folgt festgelegt:
-2
-
-a)
-b)
-c)
-
-pro Tag: 500 Franken;
-pro Halbtag: 250 Franken;
-pro Stunde: 60 Franken.
-
-Die Reisekostenvergütungen werden entsprechend dem Erlass über die
-Kommissionsentschädigungen festgesetzt.
-3
-
-9
-
-177.101
-4 Schluss- und Übergangsbestimmungen
-Art. 26
-
-Aufhebung
-
-Alle diesem Reglement widersprechenden Bestimmungen sind aufgehoben, namentlich das Ausführungsreglement betreffend das Gesetz über den
-Anwaltsberuf und den gerichtlichen und administrativen Rechtsbeistand vom
-14. Juni 1989.
-1
-
-Art. 27
-
-Übergangsbestimmungen
-
-Der Kandidat, der sein Praktikum vor dem Inkrafttreten dieses Reglements
-begonnen hat, kann anlässlich seiner Zulassung zur Prüfung verlangen, die
-Prüfungen nach den Bestimmungen des alten Reglements abzulegen.
-1
-
-Art. 28
-1
-
-Inkrafttreten
-
-Dieses Reglement tritt gleichzeitig mit dem Gesetz in Kraft.
-
-T1 Übergangsbestimmung der Änderung vom 16. Oktober
-2019 *
-Art. T1-1 *
-Der vorliegende Rechtserlass gilt erstmals für alle Kandidaten, die für die
-Prüfungssession im Frühling 2020 eingeschrieben sind.
-1
-
-T2 Übergangsbestimmung der Änderung vom 18. Dezember
-2019 *
-Art. T2-1 *
-Der vorliegende Rechtserlass gilt erstmals für die Prüfungssession im
-Frühling 2020.
-1
-
-10
-
-177.101
-T3 Übergangsbestimmung der Änderung vom 1. Dezember
-2021 *
-Art. T3-1 *
-Die Praktikumsmeister, die am 1. Januar 2022 Praktikanten ausbilden,
-können dies bis zu deren Abschluss des Praktikums tun, auch wenn sie die
-in Artikel 4 Absatz 2 genannte Voraussetzung der Berufserfahrung nicht erfüllen.
-1
-
-11
-
-177.101
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-20.02.2002
-07.09.2005
-07.09.2005
-07.09.2005
-07.09.2005
-07.09.2005
-07.09.2005
-07.09.2005
-15.11.2006
-15.11.2006
-15.11.2006
-18.04.2012
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-18.06.2014
-18.06.2014
-18.06.2014
-18.06.2014
-13.04.2016
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-18.12.2019
-18.12.2019
-18.12.2019
-19.02.2020
-19.02.2020
-13.01.2021
-13.01.2021
-13.01.2021
-13.01.2021
-13.10.2021
-13.10.2021
-01.12.2021
-01.12.2021
-01.12.2021
-01.12.2021
-21.12.2022
-21.12.2022
-
-12
-
-Inkrafttreten
-01.06.2002
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2012
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2017
-01.12.2019
-01.12.2019
-01.12.2019
-01.12.2019
-01.12.2019
-01.12.2019
-01.12.2019
-01.12.2019
-01.12.2019
-01.01.2020
-01.01.2020
-01.01.2020
-01.03.2020
-01.03.2020
-01.02.2021
-01.02.2021
-01.02.2021
-01.02.2021
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2023
-01.01.2023
-
-Element
-Erlass
-Art. 10 Abs. 3
-Art. 12 Abs. 1
-Art. 12 Abs. 1, a)
-Art. 12 Abs. 1, b)
-Art. 12 Abs. 1, c)
-Art. 12 Abs. 1, d)
-Art. 12 Abs. 2
-Art. 2 Abs. 1
-Art. 2 Abs. 2, a)
-Art. 10 Abs. 1bis
-Art. 25
-Art. 2 Abs. 2, a)
-Art. 2 Abs. 2, b)
-Art. 2 Abs. 2, c)
-Art. 2 Abs. 2, d)
-Art. 3 Abs. 1
-Art. 4 Abs. 1
-Art. 17 Abs. 3
-Art. 22 Abs. 1
-Art. 10 Abs. 3
-Art. 10 Abs. 4
-Art. 23 Abs. 2, b)
-Art. 23 Abs. 2, c)
-Art. 25 Abs. 1, a)
-Art. 9 Abs. 2
-Art. 10 Abs. 2
-Art. 10 Abs. 3
-Art. 10 Abs. 3, a)
-Art. 10 Abs. 3, b)
-Art. 16 Abs. 3
-Art. 16 Abs. 4
-Titel T1
-Art. T1-1
-Art. 12 Abs. 1, c)
-Titel T2
-Art. T2-1
-Art. 23 Abs. 2, a)
-Art. 23 Abs. 3
-Art. 14 Abs. 2, b)
-Art. 18 Abs. 3, b)
-Art. 23 Abs. 2, d)
-Art. 23 Abs. 3
-Art. 10 Abs. 3, a)
-Art. 10 Abs. 3, b)
-Art. 4 Abs. 2
-Art. 10 Abs. 4
-Titel T3
-Art. T3-1
-Art. 12 Abs. 1, a)
-Art. 12 Abs. 1, b)
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
-totalrevidiert
-wieder in Kraft
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 19/2002
-BO/Abl. 46/2005
-BO/Abl. 46/2005
-BO/Abl. 46/2005
-BO/Abl. 46/2005
-BO/Abl. 46/2005
-BO/Abl. 46/2005
-BO/Abl. 46/2005
-BO/Abl. 47/2006
-BO/Abl. 47/2006
-BO/Abl. 47/2006
-BO/Abl. 19/2012
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 26/2014
-BO/Abl. 26/2014
-BO/Abl. 26/2014
-BO/Abl. 26/2014
-BO/Abl. 17/2016
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2020-005
-RO/AGS 2020-005
-RO/AGS 2020-005
-2020-024
-2020-024
-RO/AGS 2021-003
-RO/AGS 2021-003
-RO/AGS 2021-003
-RO/AGS 2021-003
-RO/AGS 2021-130
-RO/AGS 2021-130
-RO/AGS 2021-163
-RO/AGS 2021-163
-RO/AGS 2021-163
-RO/AGS 2021-163
-RO/AGS 2022-107
-RO/AGS 2022-107
-
-177.101
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 2 Abs. 1
-Art. 2 Abs. 2, a)
-Art. 2 Abs. 2, a)
-Art. 2 Abs. 2, b)
-Art. 2 Abs. 2, c)
-Art. 2 Abs. 2, d)
-Art. 3 Abs. 1
-Art. 4 Abs. 1
-Art. 4 Abs. 2
-Art. 9 Abs. 2
-Art. 10 Abs. 1bis
-Art. 10 Abs. 2
-Art. 10 Abs. 3
-Art. 10 Abs. 3
-Art. 10 Abs. 3
-Art. 10 Abs. 3, a)
-Art. 10 Abs. 3, a)
-Art. 10 Abs. 3, b)
-Art. 10 Abs. 3, b)
-Art. 10 Abs. 4
-Art. 10 Abs. 4
-Art. 12 Abs. 1
-Art. 12 Abs. 1, a)
-Art. 12 Abs. 1, a)
-Art. 12 Abs. 1, b)
-Art. 12 Abs. 1, b)
-Art. 12 Abs. 1, c)
-Art. 12 Abs. 1, c)
-Art. 12 Abs. 1, d)
-Art. 12 Abs. 2
-Art. 14 Abs. 2, b)
-Art. 16 Abs. 3
-Art. 16 Abs. 4
-Art. 17 Abs. 3
-Art. 18 Abs. 3, b)
-Art. 22 Abs. 1
-Art. 23 Abs. 2, a)
-Art. 23 Abs. 2, b)
-Art. 23 Abs. 2, c)
-Art. 23 Abs. 2, d)
-Art. 23 Abs. 3
-Art. 23 Abs. 3
-Art. 25
-Art. 25 Abs. 1, a)
-Titel T1
-Art. T1-1
-Titel T2
-Art. T2-1
-Titel T3
-Art. T3-1
-
-Beschluss
-20.02.2002
-15.11.2006
-15.11.2006
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-01.12.2021
-16.10.2019
-15.11.2006
-16.10.2019
-07.09.2005
-18.06.2014
-16.10.2019
-16.10.2019
-13.10.2021
-16.10.2019
-13.10.2021
-18.06.2014
-01.12.2021
-07.09.2005
-07.09.2005
-21.12.2022
-07.09.2005
-21.12.2022
-07.09.2005
-18.12.2019
-07.09.2005
-07.09.2005
-13.01.2021
-16.10.2019
-16.10.2019
-04.12.2013
-13.01.2021
-04.12.2013
-19.02.2020
-18.06.2014
-18.06.2014
-13.01.2021
-19.02.2020
-13.01.2021
-18.04.2012
-13.04.2016
-16.10.2019
-16.10.2019
-18.12.2019
-18.12.2019
-01.12.2021
-01.12.2021
-
-Inkrafttreten
-01.06.2002
-01.01.2007
-01.01.2007
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.01.2022
-01.12.2019
-01.01.2007
-01.12.2019
-01.01.2006
-01.01.2015
-01.12.2019
-01.12.2019
-01.01.2022
-01.12.2019
-01.01.2022
-01.01.2015
-01.01.2022
-01.01.2006
-01.01.2006
-01.01.2023
-01.01.2006
-01.01.2023
-01.01.2006
-01.01.2020
-01.01.2006
-01.01.2006
-01.02.2021
-01.12.2019
-01.12.2019
-01.03.2014
-01.02.2021
-01.03.2014
-01.03.2020
-01.01.2015
-01.01.2015
-01.02.2021
-01.03.2020
-01.02.2021
-01.01.2012
-01.01.2017
-01.12.2019
-01.12.2019
-01.01.2020
-01.01.2020
-01.01.2022
-01.01.2022
-
-Änderung
-Erstfassung
-geändert
-aufgehoben
-wieder in Kraft
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Quelle Publikation
-BO/Abl. 19/2002
-BO/Abl. 47/2006
-BO/Abl. 47/2006
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-RO/AGS 2021-163
-RO/AGS 2019-089
-BO/Abl. 47/2006
-RO/AGS 2019-089
-BO/Abl. 46/2005
-BO/Abl. 26/2014
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2021-130
-RO/AGS 2019-089
-RO/AGS 2021-130
-BO/Abl. 26/2014
-RO/AGS 2021-163
-BO/Abl. 46/2005
-BO/Abl. 46/2005
-RO/AGS 2022-107
-BO/Abl. 46/2005
-RO/AGS 2022-107
-BO/Abl. 46/2005
-RO/AGS 2020-005
-BO/Abl. 46/2005
-BO/Abl. 46/2005
-RO/AGS 2021-003
-RO/AGS 2019-089
-RO/AGS 2019-089
-BO/Abl. 9/2014
-RO/AGS 2021-003
-BO/Abl. 9/2014
-2020-024
-BO/Abl. 26/2014
-BO/Abl. 26/2014
-RO/AGS 2021-003
-2020-024
-RO/AGS 2021-003
-BO/Abl. 19/2012
-BO/Abl. 17/2016
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2020-005
-RO/AGS 2020-005
-RO/AGS 2021-163
-RO/AGS 2021-163
-
-13
-
-177.101
-
-14
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 20.02.2002 | 01.06.2002 | Erstfassung | BO/Abl. 19/2002 |
+| Art. 2 Abs. 1 | 15.11.2006 | 01.01.2007 | geändert | BO/Abl. 47/2006 |
+| Art. 2 Abs. 2, a) | 15.11.2006 | 01.01.2007 | aufgehoben | BO/Abl. 47/2006 |
+| Art. 2 Abs. 2, a) | 04.12.2013 | 01.03.2014 | wieder in Kraft | BO/Abl. 9/2014 |
+| Art. 2 Abs. 2, b) | 04.12.2013 | 01.03.2014 | geändert | BO/Abl. 9/2014 |
+| Art. 2 Abs. 2, c) | 04.12.2013 | 01.03.2014 | geändert | BO/Abl. 9/2014 |
+| Art. 2 Abs. 2, d) | 04.12.2013 | 01.03.2014 | aufgehoben | BO/Abl. 9/2014 |
+| Art. 3 Abs. 1 | 04.12.2013 | 01.03.2014 | geändert | BO/Abl. 9/2014 |
+| Art. 4 Abs. 1 | 04.12.2013 | 01.03.2014 | geändert | BO/Abl. 9/2014 |
+| Art. 4 Abs. 2 | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-163 |
+| Art. 9 Abs. 2 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-089 |
+| Art. 9 Abs. 2 | 20.11.2024 | 01.01.2026 | geändert | RO/AGS 2024-130 |
+| Art. 10 Abs. 1<sup>bis</sup> | 15.11.2006 | 01.01.2007 | eingefügt | BO/Abl. 47/2006 |
+| Art. 10 Abs. 2 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-089 |
+| Art. 10 Abs. 2 | 20.11.2024 | 01.01.2026 | geändert | RO/AGS 2024-130 |
+| Art. 10 Abs. 3 | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
+| Art. 10 Abs. 3 | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
+| Art. 10 Abs. 3 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-089 |
+| Art. 10 Abs. 3, a) | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-089 |
+| Art. 10 Abs. 3, a) | 13.10.2021 | 01.01.2022 | geändert | RO/AGS 2021-130 |
+| Art. 10 Abs. 3, b) | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-089 |
+| Art. 10 Abs. 3, b) | 13.10.2021 | 01.01.2022 | geändert | RO/AGS 2021-130 |
+| Art. 10 Abs. 4 | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
+| Art. 10 Abs. 4 | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-163 |
+| Art. 12 Abs. 1 | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
+| Art. 12 Abs. 1, a) | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
+| Art. 12 Abs. 1, a) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-107 |
+| Art. 12 Abs. 1, b) | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
+| Art. 12 Abs. 1, b) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-107 |
+| Art. 12 Abs. 1, c) | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
+| Art. 12 Abs. 1, c) | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-005 |
+| Art. 12 Abs. 1, d) | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
+| Art. 12 Abs. 2 | 07.09.2005 | 01.01.2006 | eingefügt | BO/Abl. 46/2005 |
+| Art. 14 Abs. 2, b) | 13.01.2021 | 01.02.2021 | geändert | RO/AGS 2021-003 |
+| Art. 16 Abs. 3 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-089 |
+| Art. 16 Abs. 4 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-089 |
+| Art. 17 Abs. 3 | 04.12.2013 | 01.03.2014 | aufgehoben | BO/Abl. 9/2014 |
+| Art. 18 Abs. 3, b) | 13.01.2021 | 01.02.2021 | geändert | RO/AGS 2021-003 |
+| Art. 22 Abs. 1 | 04.12.2013 | 01.03.2014 | geändert | BO/Abl. 9/2014 |
+| Art. 23 Abs. 2, a) | 19.02.2020 | 01.03.2020 | geändert | 2020-024 |
+| Art. 23 Abs. 2, b) | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
+| Art. 23 Abs. 2, c) | 18.06.2014 | 01.01.2015 | aufgehoben | BO/Abl. 26/2014 |
+| Art. 23 Abs. 2, d) | 13.01.2021 | 01.02.2021 | aufgehoben | RO/AGS 2021-003 |
+| Art. 23 Abs. 3 | 19.02.2020 | 01.03.2020 | geändert | 2020-024 |
+| Art. 23 Abs. 3 | 13.01.2021 | 01.02.2021 | geändert | RO/AGS 2021-003 |
+| Art. 25 | 18.04.2012 | 01.01.2012 | totalrevidiert | BO/Abl. 19/2012 |
+| Art. 25 Abs. 1, a) | 13.04.2016 | 01.01.2017 | geändert | BO/Abl. 17/2016 |
+| Titel T1 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-089 |
+| Art. T1-1 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-089 |
+| Titel T2 | 18.12.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-005 |
+| Art. T2-1 | 18.12.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-005 |
+| Titel T3 | 01.12.2021 | 01.01.2022 | eingefügt | RO/AGS 2021-163 |
+| Art. T3-1 | 01.12.2021 | 01.01.2022 | eingefügt | RO/AGS 2021-163 |

@@ -3,1106 +3,416 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/244753/fr"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/3402/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
-format: "pdf"
+format: "lexwork"
 ---
 
 177.101
 
-Règlement
-concernant la loi sur la profession d'avocat
+Règlement<br>concernant la loi sur la profession d'avocat
+
 (RLPAv)
-du 20.02.2002 (état 01.01.2023)
+
+du 20.02.2002 (état 01.01.2026)
 
 Le Conseil d'Etat du canton du Valais
-vu les articles 4 alinéa 2, 9, 13 alinéa 7, 15 et 23 alinéa 2 de la loi sur la pro fession d'avocat pratiquant la représentation en justice du 6 février 2001 (Loi
-sur la profession d'avocat, LPAv);
+
+vu les articles 4 alinéa 2, 9, 13 alinéa 7, 15 et 23 alinéa 2 de la loi sur la profession d'avocat pratiquant la représentation en justice du 6 février 2001 (Loi sur la profession d'avocat, LPAv);
+
 sur la proposition du Département de l'économie, des institutions et de la sécurité,
+
 arrête:
 
-1 Stage
-Art. 1
+# 1 Stage
 
-Autorisation de stage
-a) Principe
+###### Art. 1 Autorisation de stage a) Principe
 
-L'admission au stage d'avocat fait l'objet d'une autorisation délivrée par le
-département compétent.
-1
+<sup>1</sup> L'admission au stage d'avocat fait l'objet d'une autorisation délivrée par le département compétent.
 
-Le stage ne peut être commencé valablement qu'après l'obtention de l'autorisation.
-2
+<sup>2</sup> Le stage ne peut être commencé valablement qu'après l'obtention de l'autorisation.
 
-Art. 2
+###### Art. 2 b) Requête
 
-b) Requête
+<sup>1</sup> La personne qui entend accomplir un stage d'avocat dans le canton en fait la demande écrite au département compétent en établissant qu'elle est titulaire d'une licence, d'un master ou d'un bachelor en droit délivré par une université suisse, ou d'un diplôme équivalent au sens de l'article 7 de la loi fédérale sur la libre circulation des avocats. \*
 
-La personne qui entend accomplir un stage d'avocat dans le canton en fait
-la demande écrite au département compétent en établissant qu'elle est titulaire d'une licence, d'un master ou d'un bachelor en droit délivré par une université suisse, ou d'un diplôme équivalent au sens de l'article 7 de la loi fédérale sur la libre circulation des avocats. *
-1
+<sup>2</sup> La demande doit être accompagnée:
 
-2
+- a) \* d'une ou de plusieurs attestations d'engagement auprès de maîtres de stage reconnus selon l'article 6 de la loi sur la profession d'avocat;
+- b) \* d'un extrait du casier judiciaire;
+- c) \* d'une attestation de l'office des poursuites et des faillites établissant que le requérant n'est pas en faillite ni en sursis concordataire et qu'il n'a aucune dette constatée par un acte de défaut de biens provisoire ou définitif.
+- d) \* …
 
-La demande doit être accompagnée:
+###### Art. 3 Durée et modalités du stage
 
-a) * d'une ou de plusieurs attestations d'engagement auprès de maîtres de
-stage reconnus selon l'article 6 de la loi sur la profession d'avocat;
-* Tableaux des modifications à la fin du document
+<sup>1</sup> Le stage consiste en un travail assidu d'une durée minimale de 18 mois. \*
 
-1
+<sup>2</sup> Le stage s'effectue en principe à plein temps. Le département compétent peut autoriser une réduction du temps de travail pour de justes motifs. Cette réduction ne doit cependant pas excéder 50 pour cent. En cas de réduction du temps de travail, la durée minimum du stage est prolongée en proportion.
 
-177.101
-b) * d'un extrait du casier judiciaire;
-c) * d'une attestation de l'office des poursuites et des faillites établissant
-que le requérant n'est pas en faillite ni en sursis concordataire et qu'il
-n'a aucune dette constatée par un acte de défaut de biens provisoire
-ou définitif.
-d) * …
-Art. 3
-1
+<sup>3</sup> Les interruptions de stage d'une durée supérieure à huit semaines entraînent une prolongation correspondante du stage.
 
-Durée et modalités du stage
+###### Art. 4 Formation durant le stage a) En général
 
-Le stage consiste en un travail assidu d'une durée minimale de 18 mois. *
+<sup>1</sup> Les maîtres de stage se concertent entre eux afin de coordonner au mieux l'engagement et la formation des stagiaires. \*
 
-Le stage s'effectue en principe à plein temps. Le département compétent
-peut autoriser une réduction du temps de travail pour de justes motifs. Cette
-réduction ne doit cependant pas excéder 50 pour cent. En cas de réduction
-du temps de travail, la durée minimum du stage est prolongée en proportion.
-2
+<sup>2</sup> Les avocats maîtres de stage doivent être inscrits à un registre cantonal des avocats comme indépendants, associés ou collaborateurs, depuis 2 années consécutives au moins. \*
 
-Les interruptions de stage d'une durée supérieure à huit semaines entraînent une prolongation correspondante du stage.
-3
+<sup>3</sup> Le maître de stage ne peut se charger, simultanément, que de la formation de deux stagiaires au maximum.
 
-Art. 4
+###### Art. 5 b) Formation du stagiaire
 
-Formation durant le stage
-a) En général
+<sup>1</sup> Le maître de stage forme personnellement le stagiaire.
 
-Les maîtres de stage se concertent entre eux afin de coordonner au mieux
-l'engagement et la formation des stagiaires. *
-1
+<sup>2</sup> Il y consacre le temps nécessaire et veille à ce que le stagiaire reçoive une formation pratique complète et aussi diversifiée que possible. Il lui enseigne la déontologie professionnelle.
 
-Les avocats maîtres de stage doivent être inscrits à un registre cantonal
-des avocats comme indépendants, associés ou collaborateurs, depuis 2 années consécutives au moins. *
-2
+<sup>3</sup> Le maître de stage s'assure que le stagiaire puisse satisfaire aux obligations prévues à l'article 7.
 
-Le maître de stage ne peut se charger, simultanément, que de la formation
-de deux stagiaires au maximum.
-3
+<sup>4</sup> Il lui accorde les facilités nécessaires pour lui permettre de suivre les cours et séminaires.
 
-Art. 5
-1
+###### Art. 6 c) Attestations de stage
 
-b) Formation du stagiaire
+<sup>1</sup> Le maître de stage, sous sa responsabilité, remplit chaque semestre à l'intention du département compétent une formule, délivrée par ce dernier, sur l'avancement du stage.
 
-Le maître de stage forme personnellement le stagiaire.
+<sup>2</sup> Ces attestations portent sur la nature et l'étendue des activités du stagiaire. Elles mentionnent les interruptions d'une durée supérieure à huit semaines, qui ne sont pas retenues dans le décompte de la durée du stage.
 
-Il y consacre le temps nécessaire et veille à ce que le stagiaire reçoive une
-formation pratique complète et aussi diversifiée que possible. Il lui enseigne
-la déontologie professionnelle.
-2
+###### Art. 7 Obligations du stagiaire
 
-Le maître de stage s'assure que le stagiaire puisse satisfaire aux obligations prévues à l'article 7.
-3
+<sup>1</sup> Durant son stage, l'avocat-stagiaire doit:
 
-Il lui accorde les facilités nécessaires pour lui permettre de suivre les cours
-et séminaires.
-4
+- a) fréquenter assidûment les tribunaux et l'administration;
+- b) travailler régulièrement au service de son maître de stage;
+- c) suivre les cours et séminaires organisés pour sa formation, en particulier ceux mis sur pied par l'Ordre des avocats valaisans ou par l'Association valaisanne des avocats et notaires stagiaires;
+- d) comparaître et plaider devant les tribunaux.
 
-2
+# 2 Examen
 
-177.101
-Art. 6
+###### Art. 8 Dispositions générales a) Principes
 
-c) Attestations de stage
+<sup>1</sup> L'examen a pour but d'établir si le candidat possède les connaissances et les aptitudes nécessaires à l'exercice de la profession d'avocat.
 
-Le maître de stage, sous sa responsabilité, remplit chaque semestre à l'intention du département compétent une formule, délivrée par ce dernier, sur
-l'avancement du stage.
-1
+<sup>2</sup> Il porte sur les connaissances juridiques, théoriques et pratiques, notamment sur les branches principales du droit matériel et de la procédure, ainsi que sur la déontologie.
 
-Ces attestations portent sur la nature et l'étendue des activités du stagiaire.
-Elles mentionnent les interruptions d'une durée supérieure à huit semaines,
-qui ne sont pas retenues dans le décompte de la durée du stage.
-2
+<sup>3</sup> Il comprend un examen écrit et un examen oral.
 
-Art. 7
-1
+###### Art. 9 b) Sessions
 
-Obligations du stagiaire
+<sup>1</sup> Il y a deux sessions d'examen par année, l'une au printemps et l'autre en automne.
 
-Durant son stage, l'avocat-stagiaire doit:
+<sup>2</sup> L'examen écrit est informatisé et a lieu dans les premières quinzaines d'avril et d'octobre \*
 
-a)
-b)
-c)
+<sup>3</sup> La date des épreuves orales est fixée par la commission des examens; les candidats en sont avisés au moins une semaine à l'avance.
 
-d)
+###### Art. 10 c) Inscription à l'examen et émolument
 
-fréquenter assidûment les tribunaux et l'administration;
-travailler régulièrement au service de son maître de stage;
-suivre les cours et séminaires organisés pour sa formation, en particulier ceux mis sur pied par l'Ordre des avocats valaisans ou par l'Association valaisanne des avocats et notaires stagiaires;
-comparaître et plaider devant les tribunaux.
+<sup>1</sup> Le département compétent décide, en première instance, de l'admission d'un candidat à l'examen.
 
-2 Examen
-Art. 8
+<sup>1<sup>bis</sup></sup> Est seul admis à l'examen le stagiaire titulaire d'une licence ou d'un master en droit délivrés par une université suisse, ou d'un diplôme équivalent au sens de l'article 7 alinéa 1 lettre a de la loi fédérale sur la libre circulation des avocats. \*
 
-Dispositions générales
-a) Principes
+<sup>2</sup> Les demandes d'inscription à l'examen sont adressées par écrit au département au plus tard le 1<sup>er</sup> mars pour la session de printemps et le 1<sup>er</sup> septembre pour la session d'automne. \*
 
-L'examen a pour but d'établir si le candidat possède les connaissances et
-les aptitudes nécessaires à l'exercice de la profession d'avocat.
-1
+<sup>3</sup> Elles ne sont admises que moyennant vérification que les conditions sont remplies sur le vu des attestations de stages de l'article 6 et versement de l'émolument suivant: \*
 
-Il porte sur les connaissances juridiques, théoriques et pratiques, notamment sur les branches principales du droit matériel et de la procédure, ainsi
-que sur la déontologie.
-2
+- a) \* 800 francs pour les épreuves écrites;
+- b) \* 800 francs pour les épreuves orales.
 
-3
+<sup>4</sup> L’émolument d’examen au sens de l’alinéa 3 comprend la délivrance du brevet. \*
 
-Il comprend un examen écrit et un examen oral.
+###### Art. 11 Commission des examens d'avocat a) Récusation
 
-Art. 9
+<sup>1</sup> Les dispositions de la loi sur la procédure et la juridiction administratives concernant la récusation s'appliquent aux membres de la commission.
 
-b) Sessions
+<sup>2</sup> En cas de récusation des membres ou de leurs suppléants, le Conseil d'Etat désigne les remplaçants; la composition de la commission doit rester celle prévue par la loi et le présent règlement.
 
-Il y a deux sessions d'examen par année, l'une au printemps et l'autre en
-automne.
-1
+###### Art. 12 b) Rémunération
 
-L'examen écrit est informatisé et a lieu dans les premières quinzaines de
-mai et de novembre. *
-2
+<sup>1</sup> Les membres de la commission d'examen perçoivent les indemnités suivantes: \*
 
-3
+- a) \* 600 francs pour la préparation des thèmes;
+- b) \* 300 francs par candidat, pour la correction des épreuves écrites;
+- c) \* 450 francs par candidat, pour les épreuves orales;
+- d) \* 150 francs pour la surveillance des épreuves écrites.
 
-177.101
-La date des épreuves orales est fixée par la commission des examens; les
-candidats en sont avisés au moins une semaine à l'avance.
-3
+<sup>2</sup> Pour le surplus, l'arrêté sur les indemnités de commissions est applicable. \*
 
-Art. 10
+###### Art. 13 Matières d'examen a) Epreuves écrites
 
-c) Inscription à l'examen et émolument
+<sup>1</sup> L'examen écrit comprend:
 
-Le département compétent décide, en première instance, de l'admission
-d'un candidat à l'examen.
-1
+- a) une épreuve de droit privé et de procédure civile;
+- b) une épreuve de droit pénal et de procédure pénale;
+- c) une épreuve de droit public et de procédure administrative.
 
-Est seul admis à l'examen le stagiaire titulaire d'une licence ou d'un master en droit délivrés par une université suisse, ou d'un diplôme équivalent au
-sens de l'article 7 alinéa 1 lettre a de la loi fédérale sur la libre circulation
-des avocats. *
-1bis
+###### Art. 14 b) Epreuves orales
 
-Les demandes d'inscription à l'examen sont adressées par écrit au département au plus tard le 15 mars pour la session de printemps et le 15 septembre pour la session d'automne. *
-2
+<sup>1</sup> L'examen oral comporte deux parties.
 
-Elles ne sont admises que moyennant vérification que les conditions sont
-remplies sur le vu des attestations de stages de l'article 6 et versement de
-l'émolument suivant: *
-3
+<sup>2</sup> La première partie comprend une interrogation portant sur:
 
-a) * 800 francs pour les épreuves écrites;
-b) * 800 francs pour les épreuves orales.
-L’émolument d’examen au sens de l’alinéa 3 comprend la délivrance du
-brevet. *
-4
+- a) les branches principales de l'examen écrit, soit le droit privé et la procédure civile, le droit pénal et la procédure pénale, le droit public et la procédure administrative;
+- b) \* la poursuite pour dettes et faillite ainsi que la législation sur le barreau et la déontologie.
 
-Art. 11
+<sup>3</sup> La deuxième partie consiste en une plaidoirie basée sur le dossier d'une affaire pendante devant un tribunal ou sur un thème choisi par la commission.
 
-Commission des examens d'avocat
-a) Récusation
+###### Art. 15 Déroulement de l'examen a) Principes
 
-Les dispositions de la loi sur la procédure et la juridiction administratives
-concernant la récusation s'appliquent aux membres de la commission.
-1
+<sup>1</sup> L'examen est subi en langue française ou allemande, au choix du candidat.
 
-En cas de récusation des membres ou de leurs suppléants, le Conseil
-d'Etat désigne les remplaçants; la composition de la commission doit rester
-celle prévue par la loi et le présent règlement.
-2
+<sup>2</sup> Le candidat qui a réussi l'examen écrit est admis à l'examen oral.
 
-Art. 12
+<sup>3</sup> Pour le surplus, la commission fixe les modalités de l'examen et en informe les candidats.
 
-b) Rémunération
+###### Art. 16 b) Epreuves écrites
 
-Les membres de la commission d'examen perçoivent les indemnités suivantes: *
-1
+<sup>1</sup> Le candidat a quatre heures à sa disposition pour chaque épreuve écrite.
 
-a) * 600 francs pour la préparation des thèmes;
-b) * 300 francs par candidat, pour la correction des épreuves écrites;
-c) * 450 francs par candidat, pour les épreuves orales;
-4
+<sup>2</sup> Chaque épreuve se déroule sans interruption, sous la surveillance d'un membre de la commission.
 
-177.101
-d) * 150 francs pour la surveillance des épreuves écrites.
-2
+<sup>3</sup> Il est mis à disposition de chaque candidat une donnée d’examen sur un support papier ainsi qu’un accès informatique limité aux législations fédérale et cantonale. \*
 
-Pour le surplus, l'arrêté sur les indemnités de commissions est applicable. *
+<sup>4</sup> Le candidat qui influe ou tente d'influer de manière illicite sur le résultat des examens, notamment en utilisant des moyens non autorisés, est exclu de la session et considéré comme y ayant échoué. \*
 
-Art. 13
-1
+###### Art. 17 c) Epreuves orales
 
-Matières d'examen
-a) Epreuves écrites
+<sup>1</sup> La première partie de l'examen oral (interrogation) se déroule devant la commission, successivement pour tous les candidats qui y sont admis, et dure deux heures.
 
-L'examen écrit comprend:
+<sup>2</sup> Pour la préparation de sa plaidoirie, le candidat dispose de six heures consécutives, à huis clos.
 
-a)
-b)
-c)
+<sup>3</sup> … \*
 
-une épreuve de droit privé et de procédure civile;
-une épreuve de droit pénal et de procédure pénale;
-une épreuve de droit public et de procédure administrative.
+###### Art. 18 Appréciation des épreuves
 
-Art. 14
+<sup>1</sup> Les épreuves écrites et orales sont notées de 1 à 6. La note 4 signifie que l'épreuve est réussie. La cotation s'opère par point ou demi-point.
 
-b) Epreuves orales
+<sup>2</sup> Le candidat reçoit trois notes pour l'examen écrit, soit une note pour chaque épreuve écrite.
 
-1
+<sup>3</sup> Le candidat reçoit cinq notes pour l'examen oral, soit:
 
-L'examen oral comporte deux parties.
+- a) une note pour chaque épreuve orale dans les trois branches principales;
+- b) \* une note représentant la moyenne de l'interrogation sur la poursuite pour dettes et faillite ainsi que la législation sur le barreau et la déontologie;
+- c) une note pour la plaidoirie.
 
-2
+###### Art. 19 Résultat de l'examen a) Epreuves écrites
 
-La première partie comprend une interrogation portant sur:
+<sup>1</sup> Le candidat a réussi l'examen écrit si la moyenne de ses notes aux épreuves écrites atteint 4 et s'il n'a pas obtenu deux notes inférieures à 4.
 
-a)
+###### Art. 20 b) Résultat final
 
-les branches principales de l'examen écrit, soit le droit privé et la procédure civile, le droit pénal et la procédure pénale, le droit public et la
-procédure administrative;
-b) * la poursuite pour dettes et faillite ainsi que la législation sur le barreau
-et la déontologie.
-La deuxième partie consiste en une plaidoirie basée sur le dossier d'une
-affaire pendante devant un tribunal ou sur un thème choisi par la commission.
-3
+<sup>1</sup> L'examen est réussi si la moyenne des notes atteint 4 pour les épreuves écrites et 4 pour les épreuves orales. Cependant, le résultat est considéré comme insuffisant si le candidat a obtenu pour les épreuves écrites et orales ensemble:
 
-Art. 15
+- a) trois fois la note 3.5 ou une note plus faible;
+- b) deux fois la note 2.5 ou une note plus faible;
+- c) une fois la note 1.
 
-Déroulement de l'examen
-a) Principes
+<sup>2</sup> Le candidat qui, sans motif légitime, se retire de l'examen, ne se présente pas ou abandonne l'épreuve en cours, est censé avoir échoué. La commission décide si le motif est légitime.
 
-1
+<sup>3</sup> Le candidat surpris à tricher est réputé avoir échoué. Il ne peut se représenter à l'examen qu'au plus tôt une année après.
 
-L'examen est subi en langue française ou allemande, au choix du candidat.
+###### Art. 21 Notification des résultats
 
-2
+<sup>1</sup> Dans les 15 jours qui suivent la fin de la session, la commission fait rapport au département compétent en indiquant, pour chaque candidat:
 
-Le candidat qui a réussi l'examen écrit est admis à l'examen oral.
+- a) le résultat de l'examen;
+- b) la note obtenue pour chaque épreuve; les notes insuffisantes doivent être motivées succinctement.
 
-Pour le surplus, la commission fixe les modalités de l'examen et en informe
-les candidats.
-3
+<sup>2</sup> Le département compétent communique à chaque candidat la décision de la commission portant sur l'appréciation de ses épreuves.
 
-Art. 16
-1
+<sup>3</sup> Le candidat qui échoue à l'examen oral est dispensé de refaire l'écrit, pour autant qu'il ait obtenu la moyenne dans chacune des branches de l'écrit.
 
-b) Epreuves écrites
+###### Art. 22 Recours
 
-Le candidat a quatre heures à sa disposition pour chaque épreuve écrite.
+<sup>1</sup> Les décisions du département compétent peuvent faire l'objet d'un recours auprès du Conseil d'Etat. Celles de la commission d'examen peuvent faire l'objet d'un recours auprès du Tribunal cantonal. \*
 
-Chaque épreuve se déroule sans interruption, sous la surveillance d'un
-membre de la commission.
-2
+<sup>2</sup> Sous réserve de prescriptions particulières de la loi ou du présent règlement, la procédure est régie par la loi sur la procédure et la juridiction administratives.
 
-5
+<sup>3</sup> Le candidat qui entend invoquer la violation d'une prescription légale ou réglementaire survenue avant ou pendant un examen doit, sous peine de déchéance, s'en prévaloir dès qu'il en a connaissance.
 
-177.101
-Il est mis à disposition de chaque candidat une donnée d’examen sur un
-support papier ainsi qu’un accès informatique limité aux législations fédérale
-et cantonale. *
-3
+# 3 Autorités de surveillance
 
-Le candidat qui influe ou tente d'influer de manière illicite sur le résultat des
-examens, notamment en utilisant des moyens non autorisés, est exclu de la
-session et considéré comme y ayant échoué. *
-4
+###### Art. 23 Règles de procédure
 
-Art. 17
+<sup>1</sup> Les plaintes et les réponses à la Chambre de surveillance doivent être déposées en deux exemplaires.
 
-c) Epreuves orales
+<sup>2</sup> Les décisions de la Chambre sont communiquées:
 
-La première partie de l'examen oral (interrogation) se déroule devant la
-commission, successivement pour tous les candidats qui y sont admis, et
-dure deux heures.
-1
+- a) \* à l’autorité de surveillance administrative des avocats;
+- b) \* au département compétent qui est chargé de l'encaissement des amendes et des frais;
+- c) \* …
+- d) \* …
 
-Pour la préparation de sa plaidoirie, le candidat dispose de six heures
-consécutives, à huis clos.
-2
+<sup>3</sup> La décision sur recours du Tribunal cantonal est communiquée à l’autorité de surveillance administrative des avocats. \*
 
-3
+<sup>4</sup> La Chambre de surveillance informe le dénonciateur de la suite qui a été donnée à sa dénonciation.
 
-…*
+<sup>5</sup> Pour le surplus, la procédure est régie par la loi sur la procédure et la juridiction administratives.
 
-Art. 18
+###### Art. 24 Frais et dépens
 
-Appréciation des épreuves
+<sup>1</sup> La charge des frais et dépens, leur répartition, les avances et la fourniture de sûretés sont régies par la loi sur la procédure et la juridiction administratives.
 
-Les épreuves écrites et orales sont notées de 1 à 6. La note 4 signifie que
-l'épreuve est réussie. La cotation s'opère par point ou demi-point.
-1
+<sup>2</sup> Le tarif des frais et dépens est arrêté par la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives.
 
-Le candidat reçoit trois notes pour l'examen écrit, soit une note pour
-chaque épreuve écrite.
-2
+###### Art. 25 \* Rémunération des membres de la Chambre de surveillance
 
-3
+<sup>1</sup> Le président de la Chambre de surveillance perçoit:
 
-Le candidat reçoit cinq notes pour l'examen oral, soit:
+- a) \* un honoraire forfaitaire annuel de 4'000 francs pour assurer une pratique uniforme dans la surveillance des avocats et pour accomplir les tâches administratives et organisationnelles liées au fonctionnement de l'autorité de première instance;
+- b) la même indemnité que celle allouée aux autres membres de la Chambre de surveillance pour l'examen et le prononcé des décisions en matière disciplinaire.
 
-a)
+<sup>2</sup> Les indemnités allouées aux membres de la Chambre de surveillance pour l'examen et le prononcé des décisions en matière disciplinaire sont fixées comme il suit:
 
-une note pour chaque épreuve orale dans les trois branches principales;
-b) * une note représentant la moyenne de l'interrogation sur la poursuite
-pour dettes et faillite ainsi que la législation sur le barreau et la déontologie;
-c)
-une note pour la plaidoirie.
-Art. 19
+- a) par jour: 500 francs;
+- b) par demi-jour: 250 francs;
+- c) par heure isolée: 60 francs.
 
-Résultat de l'examen
-a) Epreuves écrites
+<sup>3</sup> Les indemnités de déplacement sont fixées conformément à l'arrêté sur les indemnités de commissions.
 
-Le candidat a réussi l'examen écrit si la moyenne de ses notes aux
-épreuves écrites atteint 4 et s'il n'a pas obtenu deux notes inférieures à 4.
-1
+# 4 Dispositions finales et transitoires
 
-6
+###### Art. 26 Abrogation
 
-177.101
-Art. 20
+<sup>1</sup> Sont abrogées toutes les dispositions contraires au présent règlement, en particulier le règlement d'exécution de la loi sur la profession d'avocat et l'assistance judiciaire et administrative du 14 juin 1989.
 
-b) Résultat final
+###### Art. 27 Dispositions transitoires
 
-L'examen est réussi si la moyenne des notes atteint 4 pour les épreuves
-écrites et 4 pour les épreuves orales. Cependant, le résultat est considéré
-comme insuffisant si le candidat a obtenu pour les épreuves écrites et orales
-ensemble:
-1
+<sup>1</sup> Le candidat qui a commencé son stage avant l'entrée en vigueur du présent règlement peut demander, lors de son inscription à l'examen, de subir les épreuves selon les principes de l'ancien règlement.
 
-a)
-b)
-c)
+###### Art. 28 Entrée en vigueur
 
-trois fois la note 3.5 ou une note plus faible;
-deux fois la note 2.5 ou une note plus faible;
-une fois la note 1.
+<sup>1</sup> Le présent règlement entre en vigueur en même temps que la loi.
 
-Le candidat qui, sans motif légitime, se retire de l'examen, ne se présente
-pas ou abandonne l'épreuve en cours, est censé avoir échoué. La commission décide si le motif est légitime.
-2
+# T1 Disposition transitoire de la modification du 16 octobre 2019 \*
 
-Le candidat surpris à tricher est réputé avoir échoué. Il ne peut se représenter à l'examen qu'au plus tôt une année après.
-3
+###### Art. T1-1 \*
 
-Art. 21
+<sup>1</sup> Le présent acte législatif produit ses effets la première fois pour tous les candidats inscrits à la session d'examen du printemps 2020.
 
-Notification des résultats
+# T2 Disposition transitoire de la modification du 18 décembre 2019 \*
 
-Dans les 15 jours qui suivent la fin de la session, la commission fait rapport
-au département compétent en indiquant, pour chaque candidat:
-1
+###### Art. T2-1 \*
 
-a)
-b)
+<sup>1</sup> Le présent acte législatif produit ses effets la première fois pour la session d'examen du printemps 2020.
 
-le résultat de l'examen;
-la note obtenue pour chaque épreuve; les notes insuffisantes doivent
-être motivées succinctement.
+# T3 Disposition transitoire de la modification du 1<sup>er</sup> décembre 2021 \*
 
-Le département compétent communique à chaque candidat la décision de
-la commission portant sur l'appréciation de ses épreuves.
-2
+###### Art. T3-1 \*
 
-Le candidat qui échoue à l'examen oral est dispensé de refaire l'écrit, pour
-autant qu'il ait obtenu la moyenne dans chacune des branches de l'écrit.
-3
+<sup>1</sup> Les avocats maîtres de stage qui, au 1<sup>er</sup> janvier 2022, forment des stagiaires, peuvent en achever la formation même s'ils ne remplissent pas la condition prévue par l'article 4 alinéa 2 relative à la durée de pratique.
 
-Art. 22
+RCV BO/Abl. 19/2002
 
-Recours
+# Tableau des modifications par date de décision
 
-Les décisions du département compétent peuvent faire l'objet d'un recours
-auprès du Conseil d'Etat. Celles de la commission d'examen peuvent faire
-l'objet d'un recours auprès du Tribunal cantonal. *
-1
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 20.02.2002 | 01.06.2002 | Acte législatif | première version | BO/Abl. 19/2002 |
+| 07.09.2005 | 01.01.2006 | Art. 10 al. 3 | modifié | BO/Abl. 46/2005 |
+| 07.09.2005 | 01.01.2006 | Art. 12 al. 1 | modifié | BO/Abl. 46/2005 |
+| 07.09.2005 | 01.01.2006 | Art. 12 al. 1, a) | modifié | BO/Abl. 46/2005 |
+| 07.09.2005 | 01.01.2006 | Art. 12 al. 1, b) | modifié | BO/Abl. 46/2005 |
+| 07.09.2005 | 01.01.2006 | Art. 12 al. 1, c) | modifié | BO/Abl. 46/2005 |
+| 07.09.2005 | 01.01.2006 | Art. 12 al. 1, d) | modifié | BO/Abl. 46/2005 |
+| 07.09.2005 | 01.01.2006 | Art. 12 al. 2 | introduit | BO/Abl. 46/2005 |
+| 15.11.2006 | 01.01.2007 | Art. 2 al. 1 | modifié | BO/Abl. 47/2006 |
+| 15.11.2006 | 01.01.2007 | Art. 2 al. 2, a) | abrogé | BO/Abl. 47/2006 |
+| 15.11.2006 | 01.01.2007 | Art. 10 al. 1<sup>bis</sup> | introduit | BO/Abl. 47/2006 |
+| 18.04.2012 | 01.01.2012 | Art. 25 | révisé totalement | BO/Abl. 19/2012 |
+| 04.12.2013 | 01.03.2014 | Art. 2 al. 2, a) | remis en vigueur | BO/Abl. 9/2014 |
+| 04.12.2013 | 01.03.2014 | Art. 2 al. 2, b) | modifié | BO/Abl. 9/2014 |
+| 04.12.2013 | 01.03.2014 | Art. 2 al. 2, c) | modifié | BO/Abl. 9/2014 |
+| 04.12.2013 | 01.03.2014 | Art. 2 al. 2, d) | abrogé | BO/Abl. 9/2014 |
+| 04.12.2013 | 01.03.2014 | Art. 3 al. 1 | modifié | BO/Abl. 9/2014 |
+| 04.12.2013 | 01.03.2014 | Art. 4 al. 1 | modifié | BO/Abl. 9/2014 |
+| 04.12.2013 | 01.03.2014 | Art. 17 al. 3 | abrogé | BO/Abl. 9/2014 |
+| 04.12.2013 | 01.03.2014 | Art. 22 al. 1 | modifié | BO/Abl. 9/2014 |
+| 18.06.2014 | 01.01.2015 | Art. 10 al. 3 | modifié | BO/Abl. 26/2014 |
+| 18.06.2014 | 01.01.2015 | Art. 10 al. 4 | modifié | BO/Abl. 26/2014 |
+| 18.06.2014 | 01.01.2015 | Art. 23 al. 2, b) | modifié | BO/Abl. 26/2014 |
+| 18.06.2014 | 01.01.2015 | Art. 23 al. 2, c) | abrogé | BO/Abl. 26/2014 |
+| 13.04.2016 | 01.01.2017 | Art. 25 al. 1, a) | modifié | BO/Abl. 17/2016 |
+| 16.10.2019 | 01.12.2019 | Art. 9 al. 2 | modifié | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 10 al. 2 | modifié | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 10 al. 3 | modifié | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 10 al. 3, a) | introduit | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 10 al. 3, b) | introduit | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 16 al. 3 | modifié | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 16 al. 4 | introduit | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Titre T1 | introduit | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. T1-1 | introduit | RO/AGS 2019-089 |
+| 18.12.2019 | 01.01.2020 | Art. 12 al. 1, c) | modifié | RO/AGS 2020-005 |
+| 18.12.2019 | 01.01.2020 | Titre T2 | introduit | RO/AGS 2020-005 |
+| 18.12.2019 | 01.01.2020 | Art. T2-1 | introduit | RO/AGS 2020-005 |
+| 19.02.2020 | 01.03.2020 | Art. 23 al. 2, a) | modifié | 2020-024 |
+| 19.02.2020 | 01.03.2020 | Art. 23 al. 3 | modifié | 2020-024 |
+| 13.01.2021 | 01.02.2021 | Art. 14 al. 2, b) | modifié | RO/AGS 2021-003 |
+| 13.01.2021 | 01.02.2021 | Art. 18 al. 3, b) | modifié | RO/AGS 2021-003 |
+| 13.01.2021 | 01.02.2021 | Art. 23 al. 2, d) | abrogé | RO/AGS 2021-003 |
+| 13.01.2021 | 01.02.2021 | Art. 23 al. 3 | modifié | RO/AGS 2021-003 |
+| 13.10.2021 | 01.01.2022 | Art. 10 al. 3, a) | modifié | RO/AGS 2021-130 |
+| 13.10.2021 | 01.01.2022 | Art. 10 al. 3, b) | modifié | RO/AGS 2021-130 |
+| 01.12.2021 | 01.01.2022 | Art. 4 al. 2 | modifié | RO/AGS 2021-163 |
+| 01.12.2021 | 01.01.2022 | Art. 10 al. 4 | modifié | RO/AGS 2021-163 |
+| 01.12.2021 | 01.01.2022 | Titre T3 | introduit | RO/AGS 2021-163 |
+| 01.12.2021 | 01.01.2022 | Art. T3-1 | introduit | RO/AGS 2021-163 |
+| 21.12.2022 | 01.01.2023 | Art. 12 al. 1, a) | modifié | RO/AGS 2022-107 |
+| 21.12.2022 | 01.01.2023 | Art. 12 al. 1, b) | modifié | RO/AGS 2022-107 |
+| 20.11.2024 | 01.01.2026 | Art. 9 al. 2 | modifié | RO/AGS 2024-130 |
+| 20.11.2024 | 01.01.2026 | Art. 10 al. 2 | modifié | RO/AGS 2024-130 |
 
-Sous réserve de prescriptions particulières de la loi ou du présent règlement, la procédure est régie par la loi sur la procédure et la juridiction administratives.
-2
+# Tableau des modifications par disposition
 
-Le candidat qui entend invoquer la violation d'une prescription légale ou réglementaire survenue avant ou pendant un examen doit, sous peine de déchéance, s'en prévaloir dès qu'il en a connaissance.
-3
-
-7
-
-177.101
-3 Autorités de surveillance
-Art. 23
-
-Règles de procédure
-
-Les plaintes et les réponses à la Chambre de surveillance doivent être déposées en deux exemplaires.
-1
-
-2
-
-Les décisions de la Chambre sont communiquées:
-
-a) * à l’autorité de surveillance administrative des avocats;
-b) * au département compétent qui est chargé de l'encaissement des
-amendes et des frais;
-c) * …
-d) * …
-La décision sur recours du Tribunal cantonal est communiquée à l’autorité
-de surveillance administrative des avocats. *
-3
-
-La Chambre de surveillance informe le dénonciateur de la suite qui a été
-donnée à sa dénonciation.
-4
-
-Pour le surplus, la procédure est régie par la loi sur la procédure et la juridiction administratives.
-5
-
-Art. 24
-
-Frais et dépens
-
-La charge des frais et dépens, leur répartition, les avances et la fourniture
-de sûretés sont régies par la loi sur la procédure et la juridiction administratives.
-1
-
-Le tarif des frais et dépens est arrêté par la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives.
-2
-
-Art. 25 *
-1
-
-Rémunération des membres de la Chambre de surveillance
-
-Le président de la Chambre de surveillance perçoit:
-
-a) * un honoraire forfaitaire annuel de 4'000 francs pour assurer une pratique uniforme dans la surveillance des avocats et pour accomplir les
-tâches administratives et organisationnelles liées au fonctionnement
-de l'autorité de première instance;
-b)
-la même indemnité que celle allouée aux autres membres de la
-Chambre de surveillance pour l'examen et le prononcé des décisions
-en matière disciplinaire.
-
-8
-
-177.101
-Les indemnités allouées aux membres de la Chambre de surveillance pour
-l'examen et le prononcé des décisions en matière disciplinaire sont fixées
-comme il suit:
-2
-
-a)
-b)
-c)
-
-par jour: 500 francs;
-par demi-jour: 250 francs;
-par heure isolée: 60 francs.
-
-Les indemnités de déplacement sont fixées conformément à l'arrêté sur les
-indemnités de commissions.
-3
-
-4 Dispositions finales et transitoires
-Art. 26
-
-Abrogation
-
-Sont abrogées toutes les dispositions contraires au présent règlement, en
-particulier le règlement d'exécution de la loi sur la profession d'avocat et l'assistance judiciaire et administrative du 14 juin 1989.
-1
-
-Art. 27
-
-Dispositions transitoires
-
-Le candidat qui a commencé son stage avant l'entrée en vigueur du présent règlement peut demander, lors de son inscription à l'examen, de subir
-les épreuves selon les principes de l'ancien règlement.
-1
-
-Art. 28
-1
-
-Entrée en vigueur
-
-Le présent règlement entre en vigueur en même temps que la loi.
-
-T1 Disposition transitoire de la modification du 16 octobre
-2019 *
-Art. T1-1 *
-Le présent acte législatif produit ses effets la première fois pour tous les
-candidats inscrits à la session d'examen du printemps 2020.
-1
-
-9
-
-177.101
-T2 Disposition transitoire de la modification du 18 décembre
-2019 *
-Art. T2-1 *
-Le présent acte législatif produit ses effets la première fois pour la session
-d'examen du printemps 2020.
-1
-
-T3 Disposition transitoire de la modification du 1er décembre
-2021 *
-Art. T3-1 *
-Les avocats maîtres de stage qui, au 1 er janvier 2022, forment des stagiaires, peuvent en achever la formation même s'ils ne remplissent pas la
-condition prévue par l'article 4 alinéa 2 relative à la durée de pratique.
-1
-
-10
-
-177.101
-
-Tableau des modifications par date de décision
-Adoption
-20.02.2002
-07.09.2005
-07.09.2005
-07.09.2005
-07.09.2005
-07.09.2005
-07.09.2005
-07.09.2005
-15.11.2006
-15.11.2006
-15.11.2006
-18.04.2012
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-18.06.2014
-18.06.2014
-18.06.2014
-18.06.2014
-13.04.2016
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-18.12.2019
-18.12.2019
-18.12.2019
-19.02.2020
-19.02.2020
-13.01.2021
-13.01.2021
-13.01.2021
-13.01.2021
-13.10.2021
-13.10.2021
-01.12.2021
-01.12.2021
-01.12.2021
-01.12.2021
-21.12.2022
-21.12.2022
-
-Entrée en vigueur
-01.06.2002
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2012
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2017
-01.12.2019
-01.12.2019
-01.12.2019
-01.12.2019
-01.12.2019
-01.12.2019
-01.12.2019
-01.12.2019
-01.12.2019
-01.01.2020
-01.01.2020
-01.01.2020
-01.03.2020
-01.03.2020
-01.02.2021
-01.02.2021
-01.02.2021
-01.02.2021
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2023
-01.01.2023
-
-Elément
-Acte législatif
-Art. 10 al. 3
-Art. 12 al. 1
-Art. 12 al. 1, a)
-Art. 12 al. 1, b)
-Art. 12 al. 1, c)
-Art. 12 al. 1, d)
-Art. 12 al. 2
-Art. 2 al. 1
-Art. 2 al. 2, a)
-Art. 10 al. 1bis
-Art. 25
-Art. 2 al. 2, a)
-Art. 2 al. 2, b)
-Art. 2 al. 2, c)
-Art. 2 al. 2, d)
-Art. 3 al. 1
-Art. 4 al. 1
-Art. 17 al. 3
-Art. 22 al. 1
-Art. 10 al. 3
-Art. 10 al. 4
-Art. 23 al. 2, b)
-Art. 23 al. 2, c)
-Art. 25 al. 1, a)
-Art. 9 al. 2
-Art. 10 al. 2
-Art. 10 al. 3
-Art. 10 al. 3, a)
-Art. 10 al. 3, b)
-Art. 16 al. 3
-Art. 16 al. 4
-Titre T1
-Art. T1-1
-Art. 12 al. 1, c)
-Titre T2
-Art. T2-1
-Art. 23 al. 2, a)
-Art. 23 al. 3
-Art. 14 al. 2, b)
-Art. 18 al. 3, b)
-Art. 23 al. 2, d)
-Art. 23 al. 3
-Art. 10 al. 3, a)
-Art. 10 al. 3, b)
-Art. 4 al. 2
-Art. 10 al. 4
-Titre T3
-Art. T3-1
-Art. 12 al. 1, a)
-Art. 12 al. 1, b)
-
-Modification
-première version
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-introduit
-révisé totalement
-remis en vigueur
-modifié
-modifié
-abrogé
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-
-Source publication
-BO/Abl. 19/2002
-BO/Abl. 46/2005
-BO/Abl. 46/2005
-BO/Abl. 46/2005
-BO/Abl. 46/2005
-BO/Abl. 46/2005
-BO/Abl. 46/2005
-BO/Abl. 46/2005
-BO/Abl. 47/2006
-BO/Abl. 47/2006
-BO/Abl. 47/2006
-BO/Abl. 19/2012
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 26/2014
-BO/Abl. 26/2014
-BO/Abl. 26/2014
-BO/Abl. 26/2014
-BO/Abl. 17/2016
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2020-005
-RO/AGS 2020-005
-RO/AGS 2020-005
-2020-024
-2020-024
-RO/AGS 2021-003
-RO/AGS 2021-003
-RO/AGS 2021-003
-RO/AGS 2021-003
-RO/AGS 2021-130
-RO/AGS 2021-130
-RO/AGS 2021-163
-RO/AGS 2021-163
-RO/AGS 2021-163
-RO/AGS 2021-163
-RO/AGS 2022-107
-RO/AGS 2022-107
-
-11
-
-177.101
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-Art. 2 al. 1
-Art. 2 al. 2, a)
-Art. 2 al. 2, a)
-Art. 2 al. 2, b)
-Art. 2 al. 2, c)
-Art. 2 al. 2, d)
-Art. 3 al. 1
-Art. 4 al. 1
-Art. 4 al. 2
-Art. 9 al. 2
-Art. 10 al. 1bis
-Art. 10 al. 2
-Art. 10 al. 3
-Art. 10 al. 3
-Art. 10 al. 3
-Art. 10 al. 3, a)
-Art. 10 al. 3, a)
-Art. 10 al. 3, b)
-Art. 10 al. 3, b)
-Art. 10 al. 4
-Art. 10 al. 4
-Art. 12 al. 1
-Art. 12 al. 1, a)
-Art. 12 al. 1, a)
-Art. 12 al. 1, b)
-Art. 12 al. 1, b)
-Art. 12 al. 1, c)
-Art. 12 al. 1, c)
-Art. 12 al. 1, d)
-Art. 12 al. 2
-Art. 14 al. 2, b)
-Art. 16 al. 3
-Art. 16 al. 4
-Art. 17 al. 3
-Art. 18 al. 3, b)
-Art. 22 al. 1
-Art. 23 al. 2, a)
-Art. 23 al. 2, b)
-Art. 23 al. 2, c)
-Art. 23 al. 2, d)
-Art. 23 al. 3
-Art. 23 al. 3
-Art. 25
-Art. 25 al. 1, a)
-Titre T1
-Art. T1-1
-Titre T2
-Art. T2-1
-Titre T3
-Art. T3-1
-
-12
-
-Adoption
-20.02.2002
-15.11.2006
-15.11.2006
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-01.12.2021
-16.10.2019
-15.11.2006
-16.10.2019
-07.09.2005
-18.06.2014
-16.10.2019
-16.10.2019
-13.10.2021
-16.10.2019
-13.10.2021
-18.06.2014
-01.12.2021
-07.09.2005
-07.09.2005
-21.12.2022
-07.09.2005
-21.12.2022
-07.09.2005
-18.12.2019
-07.09.2005
-07.09.2005
-13.01.2021
-16.10.2019
-16.10.2019
-04.12.2013
-13.01.2021
-04.12.2013
-19.02.2020
-18.06.2014
-18.06.2014
-13.01.2021
-19.02.2020
-13.01.2021
-18.04.2012
-13.04.2016
-16.10.2019
-16.10.2019
-18.12.2019
-18.12.2019
-01.12.2021
-01.12.2021
-
-Entrée en vigueur
-01.06.2002
-01.01.2007
-01.01.2007
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.01.2022
-01.12.2019
-01.01.2007
-01.12.2019
-01.01.2006
-01.01.2015
-01.12.2019
-01.12.2019
-01.01.2022
-01.12.2019
-01.01.2022
-01.01.2015
-01.01.2022
-01.01.2006
-01.01.2006
-01.01.2023
-01.01.2006
-01.01.2023
-01.01.2006
-01.01.2020
-01.01.2006
-01.01.2006
-01.02.2021
-01.12.2019
-01.12.2019
-01.03.2014
-01.02.2021
-01.03.2014
-01.03.2020
-01.01.2015
-01.01.2015
-01.02.2021
-01.03.2020
-01.02.2021
-01.01.2012
-01.01.2017
-01.12.2019
-01.12.2019
-01.01.2020
-01.01.2020
-01.01.2022
-01.01.2022
-
-Modification
-première version
-modifié
-abrogé
-remis en vigueur
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-révisé totalement
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-
-Source publication
-BO/Abl. 19/2002
-BO/Abl. 47/2006
-BO/Abl. 47/2006
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-RO/AGS 2021-163
-RO/AGS 2019-089
-BO/Abl. 47/2006
-RO/AGS 2019-089
-BO/Abl. 46/2005
-BO/Abl. 26/2014
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2021-130
-RO/AGS 2019-089
-RO/AGS 2021-130
-BO/Abl. 26/2014
-RO/AGS 2021-163
-BO/Abl. 46/2005
-BO/Abl. 46/2005
-RO/AGS 2022-107
-BO/Abl. 46/2005
-RO/AGS 2022-107
-BO/Abl. 46/2005
-RO/AGS 2020-005
-BO/Abl. 46/2005
-BO/Abl. 46/2005
-RO/AGS 2021-003
-RO/AGS 2019-089
-RO/AGS 2019-089
-BO/Abl. 9/2014
-RO/AGS 2021-003
-BO/Abl. 9/2014
-2020-024
-BO/Abl. 26/2014
-BO/Abl. 26/2014
-RO/AGS 2021-003
-2020-024
-RO/AGS 2021-003
-BO/Abl. 19/2012
-BO/Abl. 17/2016
-RO/AGS 2019-089
-RO/AGS 2019-089
-RO/AGS 2020-005
-RO/AGS 2020-005
-RO/AGS 2021-163
-RO/AGS 2021-163
-
-177.101
-
-13
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 20.02.2002 | 01.06.2002 | première version | BO/Abl. 19/2002 |
+| Art. 2 al. 1 | 15.11.2006 | 01.01.2007 | modifié | BO/Abl. 47/2006 |
+| Art. 2 al. 2, a) | 15.11.2006 | 01.01.2007 | abrogé | BO/Abl. 47/2006 |
+| Art. 2 al. 2, a) | 04.12.2013 | 01.03.2014 | remis en vigueur | BO/Abl. 9/2014 |
+| Art. 2 al. 2, b) | 04.12.2013 | 01.03.2014 | modifié | BO/Abl. 9/2014 |
+| Art. 2 al. 2, c) | 04.12.2013 | 01.03.2014 | modifié | BO/Abl. 9/2014 |
+| Art. 2 al. 2, d) | 04.12.2013 | 01.03.2014 | abrogé | BO/Abl. 9/2014 |
+| Art. 3 al. 1 | 04.12.2013 | 01.03.2014 | modifié | BO/Abl. 9/2014 |
+| Art. 4 al. 1 | 04.12.2013 | 01.03.2014 | modifié | BO/Abl. 9/2014 |
+| Art. 4 al. 2 | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-163 |
+| Art. 9 al. 2 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-089 |
+| Art. 9 al. 2 | 20.11.2024 | 01.01.2026 | modifié | RO/AGS 2024-130 |
+| Art. 10 al. 1<sup>bis</sup> | 15.11.2006 | 01.01.2007 | introduit | BO/Abl. 47/2006 |
+| Art. 10 al. 2 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-089 |
+| Art. 10 al. 2 | 20.11.2024 | 01.01.2026 | modifié | RO/AGS 2024-130 |
+| Art. 10 al. 3 | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
+| Art. 10 al. 3 | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
+| Art. 10 al. 3 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-089 |
+| Art. 10 al. 3, a) | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-089 |
+| Art. 10 al. 3, a) | 13.10.2021 | 01.01.2022 | modifié | RO/AGS 2021-130 |
+| Art. 10 al. 3, b) | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-089 |
+| Art. 10 al. 3, b) | 13.10.2021 | 01.01.2022 | modifié | RO/AGS 2021-130 |
+| Art. 10 al. 4 | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
+| Art. 10 al. 4 | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-163 |
+| Art. 12 al. 1 | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
+| Art. 12 al. 1, a) | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
+| Art. 12 al. 1, a) | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-107 |
+| Art. 12 al. 1, b) | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
+| Art. 12 al. 1, b) | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-107 |
+| Art. 12 al. 1, c) | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
+| Art. 12 al. 1, c) | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-005 |
+| Art. 12 al. 1, d) | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
+| Art. 12 al. 2 | 07.09.2005 | 01.01.2006 | introduit | BO/Abl. 46/2005 |
+| Art. 14 al. 2, b) | 13.01.2021 | 01.02.2021 | modifié | RO/AGS 2021-003 |
+| Art. 16 al. 3 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-089 |
+| Art. 16 al. 4 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-089 |
+| Art. 17 al. 3 | 04.12.2013 | 01.03.2014 | abrogé | BO/Abl. 9/2014 |
+| Art. 18 al. 3, b) | 13.01.2021 | 01.02.2021 | modifié | RO/AGS 2021-003 |
+| Art. 22 al. 1 | 04.12.2013 | 01.03.2014 | modifié | BO/Abl. 9/2014 |
+| Art. 23 al. 2, a) | 19.02.2020 | 01.03.2020 | modifié | 2020-024 |
+| Art. 23 al. 2, b) | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
+| Art. 23 al. 2, c) | 18.06.2014 | 01.01.2015 | abrogé | BO/Abl. 26/2014 |
+| Art. 23 al. 2, d) | 13.01.2021 | 01.02.2021 | abrogé | RO/AGS 2021-003 |
+| Art. 23 al. 3 | 19.02.2020 | 01.03.2020 | modifié | 2020-024 |
+| Art. 23 al. 3 | 13.01.2021 | 01.02.2021 | modifié | RO/AGS 2021-003 |
+| Art. 25 | 18.04.2012 | 01.01.2012 | révisé totalement | BO/Abl. 19/2012 |
+| Art. 25 al. 1, a) | 13.04.2016 | 01.01.2017 | modifié | BO/Abl. 17/2016 |
+| Titre T1 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-089 |
+| Art. T1-1 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-089 |
+| Titre T2 | 18.12.2019 | 01.01.2020 | introduit | RO/AGS 2020-005 |
+| Art. T2-1 | 18.12.2019 | 01.01.2020 | introduit | RO/AGS 2020-005 |
+| Titre T3 | 01.12.2021 | 01.01.2022 | introduit | RO/AGS 2021-163 |
+| Art. T3-1 | 01.12.2021 | 01.01.2022 | introduit | RO/AGS 2021-163 |
