@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Ordinanza dell'UFCOM del 18 novembre 2020 sull'utilizzazione dello spettro delle radiofrequenze (OUUS)"
 short: "OUUS"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2020-914-20250101-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2020-914-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFCOM<br>sull’utilizzazione dello spettro delle radiofrequenz
 
 (OUUS)
 
-del 18 novembre 2020 (Stato 1° gennaio 2025)
+del 18 novembre 2020 (Stato 1° gennaio 2026)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -79,8 +79,8 @@ Le gamme di frequenze a disposizione dei titolari di un certificato di capacità
 
 Se esercita il suo impianto di radiocomunicazione nel Principato del Liechtenstein, il titolare di uno dei seguenti certificati di capacità deve anteporre al suo indicativo di chiamata l’aggiunta seguente:
 
-- a. certificati di capacità di cui all’articolo 44 capoverso 1 lettera a numeri 1–3 OUS: «HBØ/» (HB zero barra obliqua);
-- b. certificati di capacità di cui all’articolo 44 capoverso 1 lettera a numero 4 OUS: «HBØY/» (HB zero Yankee barra obliqua).
+- certificati di capacità di cui all’articolo 44 capoverso 1 lettera a numeri 1–3 OUS: «HBØ/» (HB zero barra obliqua);
+- certificati di capacità di cui all’articolo 44 capoverso 1 lettera a numero 4 OUS: «HBØY/» (HB zero Yankee barra obliqua).
 
 # Sezione 4: Esami per operatori delle radiocomunicazioni
 
@@ -142,7 +142,7 @@ Allegato 1
 
 # Utilizzazioni di frequenze che non richiedono né una concessione, né una notifica preliminare, né un certificato di capacità conformemente all’articolo 8 capoverso 2 lettere a, b e d OUS<sup>[^9]</sup>
 
-Versione 7 del 12 novembre 2024
+Versione 8 del 12 novembre 2025
 
 Allegato 2
 
@@ -193,7 +193,7 @@ Allegato 4
 
 ## 1. Gamme di frequenze per titolari di un certificato di capacità secondo l’articolo 44 capoverso 1 lettera a numeri 1–3 OUS
 
-| Gamma di frequenze |  |  | Attribuzione per i collegamenti terrestri | Attribuzione per i collegamenti di radioamatori via satellite | Potenza massima<sup>a</sup> |
+| Gamma di frequenze | Attribuzione <br>per i collegamenti <br>terrestri | Attribuzione <br>per i collegamenti <br>di radioamatori <br>via satellite | Potenza massima <sup>a</sup> |  |  |
 |---|---|---|---|---|---|
 | 135,700 | – | 137,800 kHz | secondaria<sup>b</sup> | non ammessa | 1 W ERP<sup>e</sup> |
 | 472,000 | – | 479,000 kHz | secondaria<sup>b</sup> | non ammessa | 5 W EIRP<sup>f</sup> |
@@ -216,18 +216,15 @@ Allegato 4
 | 430,000 | – | 435,000 MHz | secondaria<sup>b</sup> | non ammessa | 1000 W |
 | 435,000 | – | 438,000 MHz | primaria | secondaria<sup>b</sup> | 1000 W |
 | 438,000 | – | 440,000 MHz | secondaria<sup>b</sup> | non ammessa | 1000 W |
-| 1240,000 | – | 1260,000 MHz | secondaria<sup>c</sup> | non ammessa | 1000 W |
-| 1260,000 | – | 1270,000 MHz | secondaria<sup>b</sup> | secondaria<sup>b, d</sup> | 1000 W |
+| 1240,000 | – | 1260,000 MHz | secondaria<sup>b,c</sup> | non ammessa | 1000 W |
+| 1260,000 | – | 1270,000 MHz | secondaria<sup>b</sup> | secondaria<sup>b,d</sup> | 1000 W |
 | 1270,000 | – | 1300,000 MHz | secondaria<sup>b</sup> | non ammessa | 1000 W |
-| 2300,000 | – | 2308,000 MHz | secondaria<sup>c</sup> | non ammessa | 100 W |
-| 2308,000 | – | 2312,000 MHz | secondaria<sup>b</sup> | non ammessa | 100 W |
-| 2312,000 | – | 2400,000 MHz | secondaria<sup>c</sup> | non ammessa | 100 W |
-| 2400,000 | – | 2450,000 MHz | secondaria<sup>c</sup> | secondaria<sup>c</sup> | 100 W |
-| 5650,000 | – | 5670,000 MHz | secondaria<sup>c</sup> | secondaria<sup>c, d</sup> | 100 W |
-| 5670,000 | – | 5725,000 MHz | secondaria<sup>c</sup> | non ammessa | 100 W |
-| 5725,000 | – | 5850,000 MHz | secondaria<sup>b</sup> | non ammessa | 100 W |
+| 2300,000 | – | 2400,000 MHz | secondaria<sup>b,g</sup> | non ammessa | 100 W |
+| 2400,000 | – | 2450,000 MHz | secondaria<sup>b,g</sup> | secondaria<sup>b,g</sup> | 100 W |
+| 5650,000 | – | 5670,000 MHz | secondaria<sup>b</sup> | secondaria<sup>b,g</sup> | 100 W |
+| 5670,000 | – | 5850,000 MHz | secondaria<sup>b</sup> | non ammessa | 100 W |
 | 10000,000 | – | 10450,000 MHz | secondaria<sup>b</sup> | non ammessa | 100 W |
-| 10450,000 | – | 10500,000 MHz | secondaria<sup>b</sup> | secondaria | 100 W |
+| 10450,000 | – | 10500,000 MHz | secondaria<sup>b</sup> | secondaria<sup>b</sup> | 100 W |
 | 24000,000 | – | 24050,000 MHz | primaria | primaria | 10 W |
 | 24050,000 | – | 24250,000 MHz | secondaria<sup>b</sup> | non ammessa | 10 W |
 | 47,000 | – | 47,200 GHz | primaria | primaria | 10 W |
@@ -242,18 +239,18 @@ Allegato 4
 
 ## 2. Gamme di frequenze per titolari di un certificato di capacità secondo l’articolo 44 capoverso 1 lettera a numero 4 OUS
 
-| Gamma <br>di frequenze |  |  | Attribuzione per <br>i collegamenti terrestri | Attribuzione <br>per i collegamenti di radioamatori via satellite | Potenza massima<sup>a</sup> |
+| Gamma di frequenze | Attribuzione <br>per i collegamenti terrestri | Attribuzione <br>per i collegamenti <br>di radioamatori <br>via satellite | Potenza massima<sup>a</sup> |  |  |
 |---|---|---|---|---|---|
-| 144,000 | – | 146,000 MHz | primaria | primaria | 50 W |
-| 430,000 | – | 435,000 MHz | secondaria<sup>b</sup> | non ammessa | 50 W |
-| 435,000 | – | 438,000 MHz | primaria | secondaria<sup>b</sup> | 50 W |
-| 438,000 | – | 440,000 MHz | secondaria<sup>b</sup> | non ammessa | 50 W |
 | 1810,000 | – | 1850,000 kHz | primaria | non ammessa | 100 W |
 | 1850,000 | – | 2000,000 kHz | secondaria<sup>b</sup> | non ammessa | 100 W |
 | 3500,000 | – | 3800,000 kHz | secondaria<sup>b</sup> | non ammessa | 100 W |
 | 21000,000 | – | 21450,000 kHz | primaria | primaria | 100 W |
 | 28000,000 | – | 29700,000 kHz | primaria | primaria | 100 W |
-| a La potenza massima è la potenza media che un trasmettitore può erogare al massimo durante un periodo di oscillazione ad alta frequenza nel picco più elevato dell’inviluppo della modulazione (PEP). b Gamma di frequenze a disposizione anche di altri utenti che possono utilizzarla con <br>priorità. c Gamma di frequenze che può essere utilizzata solo dopo la notifica all’UFCOM secondo l’art. 33 cpv. 1 lett. d OUS. d Solo per collegamenti dalla Terra ai satelliti. e Effective Radiated Power. f Effective Isotropically Radiated Power. |  |  |  |  |  |
+| 144,000 | – | 146,000 MHz | primaria | primaria | 50 W |
+| 430,000 | – | 435,000 MHz | secondaria<sup>b</sup> | non ammessa | 50 W |
+| 435,000 | – | 438,000 MHz | primaria | secondaria<sup>b</sup> | 50 W |
+| 438,000 | – | 440,000 MHz | secondaria<sup>b</sup> | non ammessa | 50 W |
+| <sup>a</sup> La potenza massima è la potenza media che un trasmettitore può erogare al massimo durante un periodo di oscillazione ad alta frequenza nel picco più elevato dell’inviluppo della modulazione (PEP).<sup>b</sup> Gamma di frequenze a disposizione anche di altri utenti che possono utilizzarla con priorità.<sup>c</sup> Gamma di frequenze che può essere utilizzata solo se il suo impiego è stato previamente notificato all’UFCOM (art. 33 cpv. 1 lett. d OUS).<sup>d</sup> Solo per collegamenti dalla Terra ai satelliti.<sup>e</sup> Effective Radiated Power.<sup>f</sup> Effective Isotropically Radiated Power.<sup>g</sup> Gamma di frequenze che può essere utilizzata solo con una potenza di trasmissione superiore a 20 W, se il suo impiego è stato previamente notificato all’UFCOM (art. 33 cpv. 1 lett. d OUS). |  |  |  |  |  |
 
 Allegato 5
 
@@ -276,5 +273,5 @@ Allegato 5
 [^6]: Nuovo testo giusta la cifra I dell’O dell’UFCOM del 18 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 179).
 [^7]: Nuovo testo giusta la cifra I dell’O dell’UFCOM del 18 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 179).
 [^8]: [RU 2007 1023, 7087; 2009 1089, 4231; 2011 5267: 2012 6573: 2015 2775, 4979; 2016 1685; 2017 3203, 7145; 2018 2689; 2019 989, 2573, 4247; 2020 1223, 3565]
-[^9]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. È possibile consultarlo su: https://fedlex.data.admin.ch/eli/oc/2024/695 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Una copia stampata è ottenibile a pagamento presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna (www.bundespublikationen.admin.ch).
+[^9]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. È possibile consultarlo su: https://fedlex.data.admin.ch/eli/oc/2025/736 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Una copia stampata è ottenibile a pagamento presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna ( www.bundespublikationen.admin.ch ).
 [^10]: Il testo delle prescrizioni d’esame è ottenibile presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne, oppure all’indirizzo www.ufcom.admin.ch > Frequenze e antenne > Esami di radiocomunicazione.

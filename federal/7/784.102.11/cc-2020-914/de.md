@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Verordnung des BAKOM vom 18. November 2020 über die Nutzung des Funkfrequenzspektrums (VVNF)"
 short: "VVNF"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2020-914-20250101-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2020-914-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM<br>über die Nutzung des Funkfrequenzspektrums
 
 (VVNF)
 
-vom 18. November 2020 (Stand am 1. Januar 2025)
+vom 18. November 2020 (Stand am 1. Januar 2026)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -142,7 +142,7 @@ Anhang 1
 
 # Frequenznutzungen, für die keine Konzession, keine vorgängige Meldung und kein Fähigkeitszeugnis nach Artikel 8 Absatz 2 Buchstaben a, b und d VNF erforderlich sind<sup>[^9]</sup>
 
-Fassung 7 vom 12. November 2024
+Fassung 8 vom 12. November 2025
 
 Anhang 2
 
@@ -191,9 +191,9 @@ Anhang 4
 
 # Nutzung von Frequenzbereichen nach Artikel 44 VNF
 
-## 1. Frequenzbereiche für Inhaberinnen und Inhaber <br>eines Fähigkeitszeugnisses nach Artikel 44 Absatz 1 Buchstabe a Ziffern 1–3 VNF
+## 1. Frequenzbereiche für Inhaberinnen und Inhaber eines Fähigkeitszeugnisses nach Artikel 44 Absatz 1 Buchstabe a Ziffern 1–3 VNF
 
-| Frequenzbereich |  |  | Status für <br>terrestrische <br>Verbindungen | Status für Verbindungen über Amateurfunk-Satelliten | Maximale <br>Senderleistung<sup>a</sup> |
+| Frequenzbereich | Status für <br>terrestrische <br>Verbindungen | Status für <br>Verbindungen über <br>Amateurfunk-Satelliten | Maximale <br>Senderleistung <sup>a</sup> |  |  |
 |---|---|---|---|---|---|
 | 135,700 | – | 137,800 kHz | sekundär<sup>b</sup> | nicht zulässig | 1 W ERP<sup>e</sup> |
 | 472,000 | – | 479,000 kHz | sekundär<sup>b</sup> | nicht zulässig | 5 W EIRP<sup>f</sup> |
@@ -209,25 +209,22 @@ Anhang 4
 | 21000,000 | – | 21450,000 kHz | primär | primär | 1000 W |
 | 24890,000 | – | 24990,000 kHz | primär | primär | 1000 W |
 | 28000,000 | – | 29700,000 kHz | primär | primär | 1000 W |
-| 50,000 | – | 52,000 MHz | sekundär <sup>b</sup> | nicht zulässig | 100 W |
-| 70,000 | – | 70,0375 MHz | sekundär <sup>b</sup> | nicht zulässig | 25 W ERP <sup>e</sup> |
-| 70,1125 | – | 70,500 MHz | sekundär <sup>b</sup> | nicht zulässig | 25 W ERP <sup>e</sup> |
+| 50,000 | – | 52,000 MHz | sekundär<sup>b</sup> | nicht zulässig | 100 W |
+| 70,000 | – | 70,0375 MHz | sekundär<sup>b</sup> | nicht zulässig | 25 W ERP<sup>e</sup> |
+| 70,1125 | – | 70,500 MHz | sekundär<sup>b</sup> | nicht zulässig | 25 W ERP<sup>e</sup> |
 | 144,000 | – | 146,000 MHz | primär | primär | 1000 W |
 | 430,000 | – | 435,000 MHz | sekundär<sup>b</sup> | nicht zulässig | 1000 W |
 | 435,000 | – | 438,000 MHz | primär | sekundär<sup>b</sup> | 1000 W |
 | 438,000 | – | 440,000 MHz | sekundär<sup>b</sup> | nicht zulässig | 1000 W |
-| 1240,000 | – | 1260,000 MHz | sekundär<sup>c</sup> | nicht zulässig | 1000 W |
-| 1260,000 | – | 1270,000 MHz | sekundär<sup>b</sup> | sekundär<sup>b, d</sup> | 1000 W |
+| 1240,000 | – | 1260,000 MHz | sekundär<sup>b,c</sup> | nicht zulässig | 1000 W |
+| 1260,000 | – | 1270,000 MHz | sekundär<sup>b</sup> | sekundär<sup>b,d</sup> | 1000 W |
 | 1270,000 | – | 1300,000 MHz | sekundär<sup>b</sup> | nicht zulässig | 1000 W |
-| 2300,000 | – | 2308,000 MHz | sekundär<sup>c</sup> | nicht zulässig | 100 W |
-| 2308,000 | – | 2312,000 MHz | sekundär<sup>b</sup> | nicht zulässig | 100 W |
-| 2312,000 | – | 2400,000 MHz | sekundär<sup>c</sup> | nicht zulässig | 100 W |
-| 2400,000 | – | 2450,000 MHz | sekundär<sup>c</sup> | sekundär<sup>c</sup> | 100 W |
-| 5650,000 | – | 5670,000 MHz | sekundär<sup>c</sup> | sekundär<sup>c, d</sup> | 100 W |
-| 5670,000 | – | 5725,000 MHz | sekundär<sup>c</sup> | nicht zulässig | 100 W |
-| 5725,000 | – | 5850,000 MHz | sekundär<sup>b</sup> | nicht zulässig | 100 W |
+| 2300,000 | – | 2400,000 MHz | sekundär<sup>b,g</sup> | nicht zulässig | 100 W |
+| 2400,000 | – | 2450,000 MHz | sekundär<sup>b,g</sup> | sekundär<sup>b,g</sup> | 100 W |
+| 5650,000 | – | 5670,000 MHz | sekundär<sup>b</sup> | sekundär<sup>b,d</sup> | 100 W |
+| 5670,000 | – | 5850,000 MHz | sekundär<sup>b</sup> | nicht zulässig | 100 W |
 | 10000,000 | – | 10450,000 MHz | sekundär<sup>b</sup> | nicht zulässig | 100 W |
-| 10450,000 | – | 10500,000 MHz | sekundär<sup>b</sup> | sekundär | 100 W |
+| 10450,000 | – | 10500,000 MHz | sekundär<sup>b</sup> | sekundär<sup>b</sup> | 100 W |
 | 24000,000 | – | 24050,000 MHz | primär | primär | 10 W |
 | 24050,000 | – | 24250,000 MHz | sekundär<sup>b</sup> | nicht zulässig | 10 W |
 | 47,000 | – | 47,200 GHz | primär | primär | 10 W |
@@ -240,20 +237,20 @@ Anhang 4
 | 241,000 | – | 248,000 GHz | sekundär<sup>b</sup> | sekundär<sup>b</sup> | 10 W |
 | 248,000 | – | 250,000 GHz | primär | primär | 10 W |
 
-## 2. Frequenzbereiche für Inhaberinnen und Inhaber eines Fähigkeitszeugnisses nach Artikel 44 Absatz 1 Buchstabe a <br>Ziffer 4 VNF
+## 2. Frequenzbereiche für Inhaberinnen und Inhaber eines Fähigkeitszeugnisses nach Artikel 44 Absatz 1 Buchstabe a Ziffer 4 VNF
 
-| Frequenzbereich |  |  | Status für <br>terrestrische <br>Verbindungen | Status für Verbindungen über Amateurfunk-Satelliten | Maximale <br>Senderleistung<sup>a</sup> |
+| Frequenzbereich | Status für <br>terrestrische <br>Verbindungen | Status für <br>Verbindungen über <br>Amateurfunk-Satelliten | Maximale <br>Senderleistung <sup>a</sup> |  |  |
 |---|---|---|---|---|---|
-| 144,000 | – | 146,000 MHz | primär | primär | 50 W |
-| 430,000 | – | 435,000 MHz | sekundär<sup>b</sup> | nicht zulässig | 50 W |
-| 435,000 | – | 438,000 MHz | primär | sekundär<sup>b</sup> | 50 W |
-| 438,000 | – | 440,000 MHz | sekundär<sup>b</sup> | nicht zulässig | 50 W |
 | 1810,000 | – | 1850,000 kHz | primär | nicht zulässig | 100 W |
 | 1850,000 | – | 2000,000 kHz | sekundär<sup>b</sup> | nicht zulässig | 100 W |
 | 3500,000 | – | 3800,000 kHz | sekundär<sup>b</sup> | nicht zulässig | 100 W |
 | 21000,000 | – | 21450,000 kHz | primär | primär | 100 W |
 | 28000,000 | – | 29700,000 kHz | primär | primär | 100 W |
-| <sup>a</sup> Die Spitzenleistung beim Senderausgang ist die Durchschnittsleistung, die ein Sender während einer Periode der Hochfrequenzschwingung bei der höchsten Spitze der Modulationshüllkurve maximal abgeben darf (PEP).<sup>b</sup> Frequenzbereich, der auch anderen Nutzerinnen und Nutzern zur Verfügung steht, die bei der Nutzung Vorrang haben.<sup>c</sup> Frequenzbereich, der nur nach erfolgter Meldung beim BAKOM nach Art. 33 Abs. 1 Bst. d VNF benutzt werden darf.<sup>d</sup> Nur für Verbindungen von der Erde zum Satelliten.<sup>e</sup> Effective Radiated Power. <sup>f</sup> Effective Isotropically Radiated Power. |  |  |  |  |  |
+| 144,000 | – | 146,000 MHz | primär | primär | 50 W |
+| 430,000 | – | 435,000 MHz | sekundär<sup>b</sup> | nicht zulässig | 50 W |
+| 435,000 | – | 438,000 MHz | primär | sekundär<sup>b</sup> | 50 W |
+| 438,000 | – | 440,000 MHz | sekundär<sup>b</sup> | nicht zulässig | 50 W |
+| <sup>a</sup> Die Spitzenleistung beim Senderausgang ist die Durchschnittsleistung, die ein Sender während einer Periode der Hochfrequenzschwingung bei der höchsten Spitze der Modulationshüllkurve maximal abgeben darf (PEP).<sup>b</sup> Frequenzbereich, der auch anderen Nutzerinnen und Nutzern zur Verfügung steht, die bei der Nutzung Vorrang haben.<sup>c</sup> Frequenzbereich, der nur benutzt werden darf, wenn die Nutzung dem BAKOM vorgängig gemeldet wurde (Art. 33 Abs. 1 Bst. d VNF).<sup>d</sup> Nur für Verbindungen von der Erde zum Satelliten.<sup>e</sup> Effective Radiated Power.<sup>f</sup> Effective Isotropically Radiated Power.<sup>g</sup> Frequenzbereich, der mit mehr als 20 W Senderleistung nur benutzt werden darf, wenn die Nutzung dem BAKOM vorgängig gemeldet wurde (Art. 33 Abs. 1 Bst. d VNF). |  |  |  |  |  |
 
 Anhang 5
 
@@ -276,5 +273,5 @@ Anhang 5
 [^6]: Fassung gemäss Ziff. I der V des BAKOM vom 18. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 179).
 [^7]: Fassung gemäss Ziff. I der V des BAKOM vom 18. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 179).
 [^8]: [AS 2007 1023, 7087; 2009 1089, 4231; 2011 5267; 2012 6573; 2015 2775, 4979; 2016 1685; 2017 3203, 7145; 2018 2689; 2019 989, 2573, 4247; 2020 1223, 3565]
-[^9]: Der Inhalt des Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/695 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.admin.ch), gegen Bezahlung bezogen werden.
+[^9]: Der Inhalt des Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/736 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern ( www.bundespublikationen.admin.ch ), gegen Bezahlung bezogen werden.
 [^10]: Der Text der Prüfungsvorschriften kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, oder unter: www.bakom.admin.ch > Frequenzen und Antennen > Funkerprüfungen bezogen werden.
