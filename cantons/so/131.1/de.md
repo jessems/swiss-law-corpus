@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.1/versions/5318/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.1/versions/5519/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15770"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gemeindegesetz
 
 (GG)
 
-Vom 16.02.1992 (Stand 01.01.2024)
+Vom 16.02.1992 (Stand 01.01.2026)
 
 Der Kantonsrat von Solothurn
 
@@ -31,7 +31,7 @@ beschliesst:
 
 - a) die Rechtsstellung der Gemeindeangehörigen;
 - b) die Grundzüge der Organisation;
-- c) den Finanzhaushalt;
+- c)\* die Rechnungslegung und den Finanzhaushalt;
 - d) die Zusammenarbeit der Gemeinden und die Veränderung im Gemeindebestand;
 - e)\* den Rechtsschutz und die Staatsaufsicht.
 
@@ -395,7 +395,7 @@ beschliesst:
 - b) Sie beschliesst:
   -  das Budget und den Steuerfuss;
   -  die Jahresrechnung;
-  -  Geschäfte, deren Auswirkungen einen in der Gemeindeordnung zu bestimmenden Betrag übersteigen (insbesondere Ausgaben, Nachtragskredite, Eigentumsübertragungen, Einräumung beschränkter dinglicher Rechte, Verpflichtungen oder Einnahmenreduktionen);
+  -  Geschäfte über im Rechnungslegungsmodell definierte Finanz- und Sachanlagen des Finanzvermögens sowie Geschäfte über das Verwaltungsvermögen, deren Auswirkungen einen in der Gemeindeordnung zu bestimmenden Betrag übersteigen (insbesondere Anlagen, Ausgaben, Nachtragskredite, Eigentumsübertragungen, Einräumung beschränkter dinglicher Rechte, Verpflichtungen oder Einnahmenreduktionen); Die Geschäfte über Finanz- und Sachanlagen des Finanzvermögens können in der Gemeindeordnung vollständig an den Gemeinderat übertragen werden;
   -  Spezialfinanzierungen;
   -  zweckgebundene Mittel und ihre Erträge unter Vorbehalt von § 152 zu anderen Zwecken zu verwenden;
   -  Anstalten und Unternehmungen zu gründen, zu erweitern oder aufzuheben, sowie sich an gemischtwirtschaftlichen oder privaten Unternehmungen zu beteiligen, sofern der finanzielle Aufwand einen in der Gemeindeordnung zu bestimmenden Betrag übersteigt;
@@ -832,7 +832,7 @@ beschliesst:
 
 ###### § 111 I. Unvereinbarkeit 1. Kantonale Ämter
 
-<sup>1</sup> Die Mitglieder des Regierungsrates, der Vorsteher oder die Vorsteherin eines Oberamtes und des Gemeindeamtes dürfen kein kommunales Amt ausüben.
+<sup>1</sup> Die Mitglieder des Regierungsrates, der Vorsteher oder die Vorsteherin eines Oberamtes und des Amtes für Gemeinden dürfen kein kommunales Amt ausüben.\*
 
 ###### § 112 2. Kommunale Ämter
 
@@ -1011,7 +1011,7 @@ beschliesst:
 
 <sup>5</sup> In der kantonalen und kommunalen Gesetzgebung können weitere haupt- oder nebenamtliche Stellen vorgeschrieben oder geschaffen werden
 
-# 6. Finanzhaushalt
+# 6. Rechnungslegung und Finanzhaushalt\*
 
 ## 6.1. Grundsätze der Haushaltführung und des Rechnungswesens
 
@@ -1124,6 +1124,8 @@ beschliesst:
 
 <sup>2</sup> Der Gemeinderat kann einen dringlichen Nachtragskredit bewilligen, wenn die Mehrausgabe nicht voraussehbar war, notwendig und unaufschiebbar ist, selbst wenn die Nachtragskreditkompetenz bei der Gemeindeversammlung oder dem Gemeindeparlament liegt. Der dringliche Nachtragskredit ist der Gemeindeversammlung oder dem Gemeindeparlament zur Kenntnis zu bringen.
 
+<sup>3</sup> Der Gemeinderat kann einen Nachtragskredit bewilligen, wenn die Mehrausgabe im Sinne von § 141 Absatz 1 gebunden ist, selbst wenn die Nachtragskreditkompetenz bei der Gemeindeversammlung oder dem Gemeindeparlament liegt. Dieser Nachtragskredit ist der Gemeindeversammlung oder dem Gemeindeparlament zur Kenntnis zu bringen.\*
+
 ###### § 146<sup>bis</sup>\* V. Wirkungsorientierte Verwaltungsführung
 
 <sup>1</sup> Gemeinden können in der Gemeindeordnung ihre Verwaltung oder Teilbereiche davon auf die Grundsätze der wirkungsorientierten Verwaltungsführung ausrichten.
@@ -1222,7 +1224,7 @@ beschliesst:
 
 <sup>2</sup> Zuwendungen Dritter, wie Stiftungen, Schenkungen, Erbschaften oder Legate, und ihre Erträge sind bestimmungsgemäss zu verwenden.
 
-<sup>3</sup> Die Rechnungen von unselbständigen Gemeindeanstalten sind in den Jahresrechnungen der Gemeinden als Spezialfinanzierungen zu führen.\*
+<sup>3</sup> Die Jahresrechnungen von unselbständigen Gemeindeanstalten sind in den Jahresrechnungen der Gemeinden als Spezialfinanzierungen zu führen.\*
 
 ###### § 152 2. Zweckentfremdung
 
@@ -1261,7 +1263,7 @@ beschliesst:
 
 <sup>1</sup> Verwaltungsvermögen wird zum Anschaffungs- oder Herstellungswert bilanziert. Entstehen der Gemeinde keine Kosten, wird es zum Verkehrswert im Zeitpunkt des Zugangs bilanziert. Es wird je Anlagekategorie linear nach der Nutzungsdauer abgeschrieben. Die Anlagekategorien und die Nutzungsdauer werden vom Departement vorgegeben.\*
 
-<sup>2</sup> Die Bilanzwerte sind bei eingetretenen dauerhaften Wertverminderungen oder Verlusten sofort zu berichtigen.\*
+<sup>2</sup> Die Bilanzwerte sind bei eingetretenen dauerhaften Wertverminderungen oder Verlusten spätestens mit dem Abschluss des jeweiligen Rechnungsjahres zu berichtigen.\*
 
 <sup>3</sup> Darlehen und Beteiligungen werden nur abgeschrieben, wenn dauerhafte Wertverminderungen oder Verluste eingetreten sind.\*
 
@@ -1288,7 +1290,7 @@ beschliesst:
 
 ###### § 156\* II. Jahresabschluss
 
-<sup>1</sup> Die Rechnungsprüfungskommission prüft nach dem vom Departement festgelegten Revisionsmodell, ob die Rechnung richtig und vollständig ist und ob den Vorschriften über den Finanzhaushalt nachgelebt wurde.
+<sup>1</sup> Die Rechnungsprüfungskommission prüft nach dem vom Departement festgelegten Revisionsmodell, ob die Jahresrechnung richtig und vollständig ist und ob den Vorschriften über den Finanzhaushalt nachgelebt wurde.\*
 
 <sup>2</sup> Die Rechnungsprüfungskommission erstattet der Gemeindeversammlung oder dem Gemeindeparlament schriftlich Bericht und beantragt, ob die Jahresrechnung mit oder ohne Einschränkung zu beschliessen oder zurückzuweisen sei.
 
@@ -1296,13 +1298,33 @@ beschliesst:
 
 <sup>1</sup> Der Gemeinderat nimmt zum Bericht und Antrag der Rechnungsprüfungskommission Stellung und stellt das Rechnungsergebnis fest.
 
-<sup>2</sup> Bei der ordentlichen Gemeindeorganisation beschliesst die Gemeindeversammlung, bei der ausserordentlichen Organisation das Gemeindeparlament die Rechnung.
+<sup>2</sup> Bei der ordentlichen Gemeindeorganisation beschliesst die Gemeindeversammlung, bei der ausserordentlichen Gemeindeorganisation das Gemeindeparlament die Jahresrechnung.\*
 
-<sup>3</sup> Die Rechnung ist bis zum 30. Juni des auf das Rechnungsjahr folgenden Kalenderjahres zu beschliessen.
+<sup>3</sup> Die Jahresrechnung ist bis zum 30. Juni des auf das Rechnungsjahr folgenden Kalenderjahres zu beschliessen.\*
 
-<sup>4</sup> Die von der Gemeindeversammlung beschlossene Jahresrechnung und der Revisionsbericht sind dem Gemeindeamt bis zum 31. Juli einzureichen.
+<sup>4</sup> Die von der Gemeindeversammlung beschlossene Jahresrechnung und die Revisionsberichte sind dem Amt für Gemeinden bis zum 31. Juli einzureichen. Das Departement kann Vorgaben zur Form der Einreichung machen.\*
 
-<sup>5</sup> Mangelhafte oder nicht ordnungsgemäss erstellte Jahresrechnungen genehmigt das Gemeindeamt nicht. Sie sind von der Gemeinde zu korrigieren.
+<sup>5</sup> Mangelhafte oder nicht ordnungsgemäss erstellte Jahresrechnungen genehmigt das Amt für Gemeinden nicht. Sie sind von der Gemeinde zu korrigieren.\*
+
+## 6.6. Gemeindefinanzstatistik\*
+
+###### § 157<sup>bis</sup>\* Zweck, Inhalt und Basis
+
+<sup>1</sup> Die Gemeindefinanzstatistik:
+
+- a) ermöglicht die statistische Auswertung der Daten zur Finanzlage der Gemeinden;
+- b) bildet eine Grundlage für die Berichte gemäss Finanzausgleichsgesetzgebung und weitere Publikationen;
+- c) bildet die Grundlage für die Weitergabe der Daten an die Bundesstatistik und Dritte.
+
+<sup>2</sup> Die Statistik enthält Informationen über mindestens die Erfolgsrechnungen, die Investitionsrechnungen, die Bilanzen und die Finanzkennzahlen der Gemeinden.
+
+<sup>3</sup> Basis für die Statistik bilden die Jahresrechnungen der Gemeinden.
+
+###### § 157<sup>ter</sup>\* Datenimport, Erstellung von statistischen Informationen und Publikation
+
+<sup>1</sup> Die Gemeinden melden die Daten bis zum 31. Juli und in der vom Amt für Gemeinden festgelegten elektronischen Form an die web-basierte Applikation. Das Amt für Gemeinden kontrolliert die Richtigkeit der Datenmeldungen und korrigiert oder ergänzt diese, wenn nötig, im Rahmen der Rechnungsgenehmigung.
+
+<sup>2</sup> Das Amt für Gemeinden erstellt und publiziert mittels der web-basierten Applikation periodisch die statistischen Informationen.
 
 # 7. Unternehmen
 
@@ -1353,9 +1375,9 @@ beschliesst:
 
 <sup>2</sup> Der Gemeinderat oder eine ständige Kommission beaufsichtigen die Unternehmen.
 
-<sup>3</sup> Bei Ausgliederung beschliesst die Gemeindeversammlung oder das Gemeindeparlament die Rechnung und den Jahresbericht.
+<sup>3</sup> Bei einer Ausgliederung beschliesst die Gemeindeversammlung oder das Gemeindeparlament die Jahresrechnung und einen Jahresbericht.\*
 
-<sup>4</sup> Bei der Auslagerung ist der Gemeindeversammlung oder dem Gemeindeparlament die Rechnung und der Jahresbericht zur Kenntnis zu bringen.
+<sup>4</sup> Bei einer Auslagerung sind der Gemeindeversammlung oder dem Gemeindeparlament die Jahresrechnung und ein Jahresbericht zur Kenntnis zu bringen.\*
 
 ## 7.2. …\*
 
@@ -1538,7 +1560,7 @@ beschliesst:
 
 <sup>1</sup> Im übrigen ist der Zweckverband sinngemäss nach den Vorschriften über die ordentliche oder ausserordentliche Gemeindeorganisation auszugestalten und zu führen.
 
-<sup>2</sup> Die Bestimmungen über die politischen Rechte der Stimmberechtigten, die Gemeindeorganisation, die Dienstverhältnisse, den Finanzhaushalt, das Gemeindearchiv, den Rechtsschutz und die Staatsaufsicht sind auf den Zweckverband sinngemäss anwendbar.\*
+<sup>2</sup> Die Bestimmungen über die politischen Rechte der Stimmberechtigten, die Gemeindeorganisation, die Dienstverhältnisse, die Rechnungslegung und den Finanzhaushalt, das Gemeindearchiv, den Rechtsschutz und die Staatsaufsicht sind auf den Zweckverband sinngemäss anwendbar.\*
 
 ## 8.3. Anerkennung von Einwohnergemeindebehörden durch Bürger- und Kirchgemeinden
 
@@ -1725,9 +1747,9 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat beaufsichtigt das Gemeindewesen und stellt den Vollzug des Gemeindegesetzes sicher.
 
-###### § 208 2. Departement, Gemeindeamt, Oberamt
+###### § 208 2. Departement, Amt für Gemeinden, Oberamt\*
 
-<sup>1</sup> Der Regierungsrat setzt das Departement, das Gemeindeamt oder das Oberamt insbesondere ein, um
+<sup>1</sup> Der Regierungsrat setzt das Departement, das Amt für Gemeinden oder das Oberamt insbesondere ein, um\*
 
 - a) die Gemeinden in rechtlichen und organisatorischen Fragen zu beraten;
 - b) bei der Ausbildung der Behörden, Beamten, Beamtinnen und Angestellten der Gemeinde mitzuwirken;
@@ -1826,7 +1848,7 @@ beschliesst:
 
 <sup>3</sup> Entnahmen aus der Neubewertungsreserve sind vorzunehmen, wenn Finanzvermögen, das bei Einführung von HRM2 aufgewertet wurde, veräussert wird.
 
-<sup>4</sup> Die Neubewertungsreserve wird ab dem sechsten Jahr nach Einführung von HRM2 in der Gemeinde linear innerhalb von fünf Jahren zu Gunsten des Bilanzüberschusses aufgelöst.
+<sup>4</sup> Die Neubewertungsreserve wird ab dem sechsten Jahr nach Einführung von HRM2 linear und erfolgsneutral innerhalb von fünf Jahren zu Gunsten des Bilanzüberschusses aufgelöst.\*
 
 ###### § 217<sup>quinquies</sup>\* II. Abschreibung des bisherigen Verwaltungsvermögens
 
@@ -1851,6 +1873,12 @@ beschliesst:
 ###### § 217<sup>octies</sup>\* Zuständigkeit für die Beschwerdebeurteilung
 
 <sup>1</sup> Die Zuständigkeit für die Beurteilung von Beschwerden, welche vor dem Inkrafttreten der Teilrevision vom 28. Juni 2022 erhoben wurden, aber erst nach dem Inkrafttreten der Teilrevision vom 28. Juni 2022 beurteilt werden, richtet sich nach dem bisherigen Recht.
+
+## 12.3.<sup>ter</sup> Übergangsbestimmungen zur Teilrevision vom 6. November 2024\*
+
+###### § 217<sup>nonies</sup>\* Zuständigkeit bei Geschäften über Finanzanlagen und Sachanlagen des Finanzvermögens
+
+<sup>1</sup> Soweit in der Gemeindeordnung für Geschäfte über Finanz- und Sachanlagen des Finanzvermögens noch keine Beträge bestimmt wurden, ab welchen die Gemeindeversammlung zuständig ist, gelten die fünffachen Beträge für Geschäfte über das Verwaltungsvermögen.
 
 ## 12.4. Vollzug\*
 
@@ -2120,12 +2148,36 @@ GS 92, 325
 | 12.03.2023 | 01.05.2023 | § 190<sup>bis</sup> Abs. 1, b) | eingefügt | GS 2023, 8 |
 | 12.03.2023 | 01.05.2023 | § 190<sup>bis</sup> Abs. 1, c) | eingefügt | GS 2023, 8 |
 | 12.03.2023 | 01.05.2023 | § 190<sup>bis</sup> Abs. 2 | geändert | GS 2023, 8 |
+| 06.11.2024 | 01.01.2026 | § 1 Abs. 1, c) | geändert | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 56 Abs. 1, b), 3. | geändert | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 111 Abs. 1 | geändert | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | Titel 6. | geändert | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 146 Abs. 3 | eingefügt | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 151 Abs. 3 | geändert | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 154 Abs. 2 | geändert | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 156 Abs. 1 | geändert | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 157 Abs. 2 | geändert | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 157 Abs. 3 | geändert | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 157 Abs. 4 | geändert | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 157 Abs. 5 | geändert | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | Titel 6.6. | eingefügt | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 157<sup>bis</sup> | eingefügt | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 157<sup>ter</sup> | eingefügt | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 162 Abs. 3 | geändert | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 162 Abs. 4 | geändert | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 185 Abs. 2 | geändert | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 208 | Sachüberschrift geändert | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 208 Abs. 1 | geändert | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 217<sup>quater</sup> Abs. 4 | geändert | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | Titel 12.3.<sup>ter</sup> | eingefügt | GS 2024, 43 |
+| 06.11.2024 | 01.01.2026 | § 217<sup>nonies</sup> | eingefügt | GS 2024, 43 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.02.1992 | 01.07.1992 | Erstfassung | GS 92, 325 |
+| § 1 Abs. 1, c) | 06.11.2024 | 01.01.2026 | geändert | GS 2024, 43 |
 | § 1 Abs. 1, e) | 28.06.2022 | 01.01.2023 | geändert | GS 2022, 22 |
 | § 3 Abs. 1 | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 35 |
 | § 3 Abs. 2 | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 35 |
@@ -2158,6 +2210,7 @@ GS 92, 325
 | § 54 Abs. 1, e) | 26.01.2005 | 01.06.2005 | aufgehoben | - |
 | § 56 Abs. 1, b), 1. | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
 | § 56 Abs. 1, b), 2. | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
+| § 56 Abs. 1, b), 3. | 06.11.2024 | 01.01.2026 | geändert | GS 2024, 43 |
 | § 56 Abs. 1, f) | 26.01.2005 | 01.06.2005 | eingefügt | - |
 | § 58 Abs. 3 | 26.01.2005 | 01.06.2005 | geändert | - |
 | § 58 Abs. 4 | 26.01.2005 | 01.06.2005 | eingefügt | - |
@@ -2178,6 +2231,7 @@ GS 92, 325
 | § 105 | 26.01.2005 | 01.06.2005 | aufgehoben | - |
 | § 106 | 26.01.2005 | 01.06.2005 | aufgehoben | - |
 | § 107 | 26.01.2005 | 01.06.2005 | aufgehoben | - |
+| § 111 Abs. 1 | 06.11.2024 | 01.01.2026 | geändert | GS 2024, 43 |
 | § 112 Abs. 1, b) | 28.06.2006 | 01.01.2007 | geändert | - |
 | § 113 Abs. 1, a) | 28.06.2006 | 01.01.2007 | geändert | - |
 | § 114 | 28.06.2006 | 01.01.2007 | totalrevidiert | - |
@@ -2188,6 +2242,7 @@ GS 92, 325
 | § 120 | 26.01.2005 | 01.06.2005 | totalrevidiert | - |
 | § 132 Abs. 2, b), 2. | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
 | § 133 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| Titel 6. | 06.11.2024 | 01.01.2026 | geändert | GS 2024, 43 |
 | § 134 | 05.11.2014 | 01.01.2016 | Sachüberschrift geändert | GS 2014, 61 |
 | § 134 Abs. 1 | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
 | § 134 Abs. 1, a) | 05.11.2014 | 01.01.2016 | eingefügt | GS 2014, 61 |
@@ -2224,6 +2279,7 @@ GS 92, 325
 | § 145 Abs. 1 | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
 | § 145 Abs. 3 | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
 | § 146 Abs. 1 | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
+| § 146 Abs. 3 | 06.11.2024 | 01.01.2026 | eingefügt | GS 2024, 43 |
 | § 146<sup>bis</sup> | 26.01.2005 | 01.06.2005 | eingefügt | - |
 | § 146<sup>bis</sup> Abs. 2 | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
 | § 147 Abs. 1 | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
@@ -2265,6 +2321,7 @@ GS 92, 325
 | § 150 Abs. 2 | 05.11.2014 | 01.01.2016 | aufgehoben | GS 2014, 61 |
 | § 151 Abs. 1 | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
 | § 151 Abs. 3 | 05.11.2014 | 01.01.2016 | eingefügt | GS 2014, 61 |
+| § 151 Abs. 3 | 06.11.2024 | 01.01.2026 | geändert | GS 2024, 43 |
 | § 152<sup>bis</sup> | 05.11.2014 | 01.01.2016 | eingefügt | GS 2014, 61 |
 | § 153 | 05.11.2014 | 01.01.2016 | Sachüberschrift geändert | GS 2014, 61 |
 | § 153 Abs. 1 | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
@@ -2275,14 +2332,25 @@ GS 92, 325
 | § 154 | 05.11.2014 | 01.01.2016 | Sachüberschrift geändert | GS 2014, 61 |
 | § 154 Abs. 1 | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
 | § 154 Abs. 2 | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
+| § 154 Abs. 2 | 06.11.2024 | 01.01.2026 | geändert | GS 2024, 43 |
 | § 154 Abs. 3 | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
 | § 154 Abs. 4 | 05.11.2014 | 01.01.2016 | aufgehoben | GS 2014, 61 |
 | § 154<sup>bis</sup> | 05.11.2014 | 01.01.2016 | eingefügt | GS 2014, 61 |
 | § 156 | 26.01.2005 | 01.06.2005 | totalrevidiert | - |
+| § 156 Abs. 1 | 06.11.2024 | 01.01.2026 | geändert | GS 2024, 43 |
+| § 157 Abs. 2 | 06.11.2024 | 01.01.2026 | geändert | GS 2024, 43 |
+| § 157 Abs. 3 | 06.11.2024 | 01.01.2026 | geändert | GS 2024, 43 |
+| § 157 Abs. 4 | 06.11.2024 | 01.01.2026 | geändert | GS 2024, 43 |
+| § 157 Abs. 5 | 06.11.2024 | 01.01.2026 | geändert | GS 2024, 43 |
+| Titel 6.6. | 06.11.2024 | 01.01.2026 | eingefügt | GS 2024, 43 |
+| § 157<sup>bis</sup> | 06.11.2024 | 01.01.2026 | eingefügt | GS 2024, 43 |
+| § 157<sup>ter</sup> | 06.11.2024 | 01.01.2026 | eingefügt | GS 2024, 43 |
 | Titel 7.1. | 26.01.2005 | 01.06.2005 | aufgehoben | - |
 | § 158 | 26.01.2005 | 01.06.2005 | totalrevidiert | - |
 | § 159 | 26.01.2005 | 01.06.2005 | totalrevidiert | - |
 | § 162 | 26.01.2005 | 01.06.2005 | totalrevidiert | - |
+| § 162 Abs. 3 | 06.11.2024 | 01.01.2026 | geändert | GS 2024, 43 |
+| § 162 Abs. 4 | 06.11.2024 | 01.01.2026 | geändert | GS 2024, 43 |
 | Titel 7.2. | 26.01.2005 | 01.06.2005 | aufgehoben | - |
 | § 163 | 26.01.2005 | 01.06.2005 | totalrevidiert | - |
 | § 164 Abs. 1, a) | 26.01.2005 | 01.06.2005 | geändert | - |
@@ -2298,6 +2366,7 @@ GS 92, 325
 | § 183 Abs. 2 | 26.01.2005 | 01.06.2005 | eingefügt | - |
 | § 185 | 26.01.2005 | 01.06.2005 | totalrevidiert | - |
 | § 185 Abs. 2 | 28.06.2022 | 01.01.2023 | geändert | GS 2022, 22 |
+| § 185 Abs. 2 | 06.11.2024 | 01.01.2026 | geändert | GS 2024, 43 |
 | § 190<sup>bis</sup> | 26.01.2005 | 01.06.2005 | eingefügt | - |
 | § 190<sup>bis</sup> Abs. 1 | 05.11.2014 | 01.01.2015 | geändert | GS 2014, 62 |
 | § 190<sup>bis</sup> Abs. 1 | 12.03.2023 | 01.05.2023 | geändert | GS 2023, 8 |
@@ -2347,6 +2416,8 @@ GS 92, 325
 | § 204 Abs. 1 | 28.06.2022 | 01.01.2023 | geändert | GS 2022, 22 |
 | Titel 10.4. | 28.06.2022 | 01.01.2023 | eingefügt | GS 2022, 22 |
 | § 205 | 28.06.2022 | 01.01.2023 | Sachüberschrift geändert | GS 2022, 22 |
+| § 208 | 06.11.2024 | 01.01.2026 | Sachüberschrift geändert | GS 2024, 43 |
+| § 208 Abs. 1 | 06.11.2024 | 01.01.2026 | geändert | GS 2024, 43 |
 | § 208<sup>bis</sup> | 03.09.2003 | 01.01.2005 | eingefügt | - |
 | § 209 | 26.01.2005 | 01.06.2005 | totalrevidiert | - |
 | § 209 Abs. 3 | 29.10.2008 | 01.01.2009 | eingefügt | - |
@@ -2360,11 +2431,14 @@ GS 92, 325
 | Titel 12.3. | 05.11.2014 | 01.01.2016 | eingefügt | GS 2014, 61 |
 | § 217<sup>ter</sup> | 05.11.2014 | 01.01.2016 | eingefügt | GS 2014, 61 |
 | § 217<sup>quater</sup> | 05.11.2014 | 01.01.2016 | eingefügt | GS 2014, 61 |
+| § 217<sup>quater</sup> Abs. 4 | 06.11.2024 | 01.01.2026 | geändert | GS 2024, 43 |
 | § 217<sup>quinquies</sup> | 05.11.2014 | 01.01.2016 | eingefügt | GS 2014, 61 |
 | § 217<sup>sexies</sup> | 05.11.2014 | 01.01.2016 | eingefügt | GS 2014, 61 |
 | § 217<sup>septies</sup> | 05.11.2014 | 01.01.2016 | eingefügt | GS 2014, 61 |
 | Titel 12.3.<sup>bis</sup> | 28.06.2022 | 01.01.2023 | eingefügt | GS 2022, 22 |
 | § 217<sup>octies</sup> | 28.06.2022 | 01.01.2023 | eingefügt | GS 2022, 22 |
+| Titel 12.3.<sup>ter</sup> | 06.11.2024 | 01.01.2026 | eingefügt | GS 2024, 43 |
+| § 217<sup>nonies</sup> | 06.11.2024 | 01.01.2026 | eingefügt | GS 2024, 43 |
 | Titel 12.4. | 05.11.2014 | 01.01.2016 | eingefügt | GS 2014, 61 |
 | § 218 | 05.11.2014 | 01.01.2016 | Sachüberschrift geändert | GS 2014, 61 |
 | Titel 12.5. | 05.11.2014 | 01.01.2016 | eingefügt | GS 2014, 61 |
