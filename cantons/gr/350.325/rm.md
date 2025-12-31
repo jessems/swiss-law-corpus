@@ -1,351 +1,71 @@
 ---
 jurisdiction: "GR"
 number: "350.325"
-title: "Ausführungsbestimmungen zur grossrätlichen Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe (Sprengstoffgesetz) vom 25. März 1977"
+title: "Vollziehungsverordnung zum eidgenössischen Sprengstoffrecht"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/242160/rm"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263087/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9052"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-350.325
+Ordinaziun executiva tar il dretg federal davart las materias explosivas (Ordinaziun chantunala davart las materias explosivas, OCExpl)
 
-Disposiziuns executivas tar l'ordinaziun executiva dal
-cussegl grond tar la lescha federala davart las materias
-explosivas dals 25 da mars 1977 (DER tar la lescha davart
-las materias explosivas)
-dals 20-12-1982 (versiun dals 01-01-2016)
+dals 16-12-2025 (versiun dals 01-01-2026)
 
-sa basond sin l'art. 13 da l'ordinaziun executiva dal cussegl grond dals 28 da
-settember 1982 tar la lescha davart las materias explosivas1)
-relaschadas da la regenza ils 20 da december 1982
+Sa basond sin l'art. 45 al. 1 da la Constituziun chantunala[^1]
 
-1. Cumpetenza
-Art. 1
-Departament da giustia, segirezza e sanadad *
-1
-Il departament: *
-a)
-designescha las organisaziuns da l'economia ch'èn adattadas per realisar ils
-examens per survegnir la legitimaziun da siglientar e regla tals examens, sch'i
-na stattan a disposiziun naginas organisaziuns correspundentas. El maina ina
-glista davart talas organisaziuns;
-b)
-conceda permissiuns da vendita tenor ils artitgels 17 e 18 da l'ordinaziun
-davart las materias explosivas2). Dumondas ston vegnir inoltradas a la polizia
-chantunala;
-c)
-reparta las permissiuns da vendita ed ils magasins da materias explosivas als
-suandantas secturs:
-1. * sectur 1: regiuns Alvra, Plaun, Partenz/Tavau, Plessur, Landquart,
-Viamala = 2 magasins per la vendita da materias explosivas;
-2. * sectur 2: regiun Surselva = 1 magasin per la vendita da materias
-explosivas;
-3. * sectur 3: regiuns Engiadina bassa/Val Müstair, Malögia = 2 magasins
-per la vendita da materias explosivas;
+relaschada da la Regenza ils 16 da december 2025
 
-1)
-2)
+###### Art. 1 Cumpetenzas 1. Departament da giustia, segirezza e sanadad
 
-DG 350.320
-CS 941.411
+<sup>1</sup> Il Departament da giustia, segirezza e sanadad conceda las permissiuns per vender materias explosivas ed objects pirotecnics per intents professiunals.
 
-* tabellas da las modificaziuns a la fin dal relasch
+<sup>2</sup> Dumondas da survegnir ina permissiun da vendita tenor l'alinea 1 èn d'inoltrar a la Polizia chantunala.
 
-1
+###### Art. 2 2. Departament da finanzas e vischnancas
 
-350.325
-4. *
+<sup>1</sup> Il Departament da finanzas e vischnancas fa in'assicuranza da responsabladad per ils magasins da materias explosivas e d'objects pirotecnics ch'èn en proprietad dal chantun.
 
-sectur 4: regiun Moesa = 1 magasin per la vendita da materias
-explosivas;
-5. * sectur 5: regiun Bernina = 1 magasin per la vendita da materias
-explosivas;
-d) * decida davart l'utilisaziun da materias explosivas ch'èn vegnidas confiscadas
-en moda administrativa. El po delegar questa incumbensa a la polizia
-chantunala.
-Art. 2 *
-Departament da finanzas e vischnancas
-1
-Il departament da finanzas e vischnancas fa in'assicuranza da responsabladad per
-ils magasins chantunals da materias explosivas e d'objects pirotecnics.
-Art. 3
-Polizia chantunala
-1
-La polizia chantunala:
-a)
-surveglia la producziun, la vendita, la magasinaziun, l'utilisaziun, la segirada e
-la destrucziun da materias explosivas e d'objects pirotecnics;
-b)
-ordinescha las mesiras da segirezza ch'èn necessarias en cas che materias
-explosivas van a perder, en cas d'accidents ed en cas da smanatschas cun
-materias explosivas;
-c)
-orientescha en cas da basegn il post central federal, sch'ella constatescha
-materias explosivas betg pli admessas u betg pli utilisablas;
-d)
-examinescha, sche la construcziun e sche l'equipament da magasins da
-materias explosivas correspundan a las prescripziuns;
-e)
-sto vegnir clamada sco organ consultativ tar la construcziun e tar la realisaziun
-d'edifizis e da stabiliments;
-f)
-conceda a las consumentas ed als consuments la permissiun per magasinar
-materias explosivas ed objects pirotecnics, e quai en enclegientscha cun
-l'uffizi chantunal da polizia da fieu;
-g)
-maina tras examens per acquistar la legitimaziun da siglientar, uschenavant
-ch'i na stattan a disposiziun naginas organisaziuns adattadas or da l'economia;
-h)
-conceda attests d'acquist per materias explosivas e per objects pirotecnics. Las
-dumondas ston vegnir inoltradas a la polizia chantunala;
-i)
-sto – en cas da dubi – sa persvader tras agens scleriments che las indicaziuns
-d'ina petenta u d'in petent per in attest d'acquist sajan crediblas e ch'igl existia
-la garanzia per in'utilisaziun admissibla e professiunala;
-j)
-emetta l'attest da fidaivladad;
-k)
-fa las registraturas necessarias;
-l)
-revochescha attest d'acquist da materias explosivas e segirescha legitimaziuns
-da siglientar per mauns dal departament;
-m) po metter en segirezza materias explosivas che pervegnan en cas che la
-permissiun scada sco er materias explosivas ch'èn segiradas e conservadas
-insuffizientamain;
+###### Art. 3 3. Polizia chantunala
 
-2
+<sup>1</sup> La Polizia chantunala exequescha la Lescha federala davart las materias explosivas[^2] e l'Ordinaziun davart las materias explosivas[^3], uschenavant che questa incumbensa n'è betg vegnida delegada ad in'autra autoritad.
 
-350.325
-n)
+###### Art. 4 4. Protecziun da las lavurantas e dals lavurants
 
-o)
+<sup>1</sup> L'Institut svizzer d'assicuranza d'accidents surveglia ils manaschis e las interpresas en il sectur da la protecziun da las lavurantas e dals lavurants.
 
-dat permissiuns excepziunalas per l'utilisaziun da pulvra da sajettar per
-festivar eveniments istorics u per usits sumegliants, e quai en enclegientscha
-cun la suprastanza communala. La permissiun sto vegnir refusada, sch'i
-n'exista nagina garanzia per in'utilisaziun professiunala;
-conceda permissiuns per la vendita da pulvra da sajettar libra tras persunas
-privatas, cun resalva dal consentiment da l'administraziun federala dal
-material da guerra.
+<sup>2</sup> El collavura cun l'Uffizi da lavur.
 
-2. Disposiziuns spezialas
-Art. 4 *
-Vendita ad uffants
-1
-La vendita da fieus artifizials da tuttas sorts ad uffants da vegliadetgna prescolara è
-scumandada.
+###### Art. 5 5. Permissiun per arder objects pirotecnics
 
-3. Taxas
-Art. 5 *
+<sup>1</sup> Las autoritads che dattan la permissiun per arder objects pirotecnics, èn inditgadas en la Lescha davart la protecziun cunter incendis[^4].
 
-…
+###### Art. 6 Occurrenzas istoricas ed usits sumegliants
 
-Art. 6 *
+<sup>1</sup> La Polizia chantunala permetta d'utilisar pulvra da sajettar per festivar occurrenzas istoricas u usits sumegliants, sche:
 
-…
+- a) la petenta u il petent è en possess d'in document che cumprova, ch'ella u el è qualifitgà d'utilisar pulvra da sajettar en moda cumpetenta;
+- b) eventuals donns èn cuvrids suffizientamain tras in'assicuranza d'accidents e tras in'assicuranza da responsabladad;
+- c) la vischnanca da staziunament ha permess l'occurrenza istorica u l'usit sumegliant u ha dà ses consentiment a la realisaziun.
 
-Art. 7 *
+<sup>2</sup> Dumondas da survegnir ina permissiun d'utilisar pulvra da sajettar per festivar occurrenzas istoricas u usits sumegliants èn d'inoltrar a la Polizia chantunala almain 30 dis avant la realisaziun.
 
-…
-
-Art. 8
-Controllas spezialas
-1
-Sche la purtadra u sch'il purtader da la permissiun ha dà in motiv giustifitgà a
-controllas spezialas, pon vegnir mess a quint 50 fin 200 francs per questas
-controllas3).
-
-4. Procedura
-Art. 9 *
-
-3)
-
-…
-
-DG 350.000
-
-3
-
-350.325
-5. Disposiziuns finalas
-Art. 10
-Entrada en vigur
-1
-Questas disposiziuns executivas entran en vigur ensemen cun l'ordinaziun
-executiva dal cussegl grond tar la lescha federala davart las materias explosivas
-(OECG tar la lescha federala davart las materias explosivas) dals 25 da mars 1977 e
-tar l'ordinaziun davart las materias explosivas dals 26 da mars 19804).
-
-4)
-
-4
-
-vesair DG 350.320; A tar l'art. 14
-
-350.325
+<sup>3</sup> Pulvra da sajettar betg utilisada sto vegnir returnada al post da vendita.
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-20-12-1982
-27-10-1998
-27-10-1998
-27-10-1998
-27-10-1998
-27-10-1998
-27-10-1998
-24-10-2006
-24-10-2006
-21-12-2010
-23-06-2015
-23-06-2015
-23-06-2015
-23-06-2015
-23-06-2015
 
-Entrada en vigur
-24-03-1983
-01-12-1998
-01-12-1998
-01-12-1998
-01-12-1998
-01-12-1998
-01-12-1998
-01-01-2007
-01-01-2007
-01-01-2011
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-
-Element
-relasch
-Art. 1 al. 1
-Art. 1 al. 1, d)
-Art. 4
-Art. 5
-Art. 6
-Art. 7
-Art. 1
-Art. 2
-Art. 9
-Art. 1 al. 1, c), 1.
-Art. 1 al. 1, c), 2.
-Art. 1 al. 1, c), 3.
-Art. 1 al. 1, c), 4.
-Art. 1 al. 1, c), 5.
-
-Modificaziun
-emprima versiun
-midada
-midada
-revisiun totala
-aboliziun
-aboliziun
-aboliziun
-midada dal titel
-revisiun totala
-aboliziun
-midada
-midada
-midada
-midada
-midada
-
-Publicaziun en la CUL
-2006, 4284
-2006, 4284
-2010, 4814
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-
-5
-
-350.325
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 16-12-2025 | 01-01-2026 | relasch | emprima versiun | 2025-065 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Art. 1
-Art. 1 al. 1
-Art. 1 al. 1, c), 1.
-Art. 1 al. 1, c), 2.
-Art. 1 al. 1, c), 3.
-Art. 1 al. 1, c), 4.
-Art. 1 al. 1, c), 5.
-Art. 1 al. 1, d)
-Art. 2
-Art. 4
-Art. 5
-Art. 6
-Art. 7
-Art. 9
 
-6
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 16-12-2025 | 01-01-2026 | emprima versiun | 2025-065 |
 
-Conclus
-20-12-1982
-24-10-2006
-27-10-1998
-23-06-2015
-23-06-2015
-23-06-2015
-23-06-2015
-23-06-2015
-27-10-1998
-24-10-2006
-27-10-1998
-27-10-1998
-27-10-1998
-27-10-1998
-21-12-2010
-
-Entrada en vigur
-24-03-1983
-01-01-2007
-01-12-1998
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-12-1998
-01-01-2007
-01-12-1998
-01-12-1998
-01-12-1998
-01-12-1998
-01-01-2011
-
-Modificaziun
-emprima versiun
-midada dal titel
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-revisiun totala
-revisiun totala
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-
-Publicaziun en la CUL
-2006, 4284
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2006, 4284
-2010, 4814
+[^1]: DG 110.100
+[^2]: CS 941.41
+[^3]: CS 941.411
+[^4]: DG 840.100
