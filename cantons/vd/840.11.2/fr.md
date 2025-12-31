@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "840.11.2"
 title: "RÈGLEMENT sur les conditions d'occupation des logements construits ou rénovés avec l'appui financier des pouvoirs publics"
 lang: "fr"
-version: "2025-03-19"
-source: "https://www.lexfind.ch/tolv/256447/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258034/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18551"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 19.03.2025 jusqu'au 31.12.2025 (Actuelle)
-Document généré le : 09.12.2025
+Entrée en vigueur dès le 01.01.2026 (Actuelle)
+Document généré le : 01.01.2026
 
 RÈGLEMENT
 840.11.2
@@ -423,7 +423,7 @@ Modifié par le règlement du 19.03.2025 entré en vigueur le 19.03.2025
 
 Art. 21
 
-Conséquence de la modification pour les locataires 1, 2
+Conséquence de la modification pour les locataires 1, 2, 4
 
 a) Loi du 9 septembre 1975 sur le logement [A]
 
@@ -450,7 +450,7 @@ loyer prend effet dans les 6 mois dès la date de la décision de l'autorité et
 
 informe l'autorité compétente en produisant les attestations nécessaires. La prestation des pouvoirs
 publics pourra être maintenue.
-3 Le non-respect des conditions d'occupation n'implique pas la résiliation du bail du locataire.
+3 ...
 
 [A] Loi du 09.09.1975 sur le logement (BLV 840.11)
 
@@ -484,12 +484,13 @@ appartement.
 logement correspondant à ses possibilités financières, l'autorité compétente autorise la signature d'un
 nouveau bail aux échéances trimestrielles des 1er janvier, 1er avril, 1er juillet et 1er octobre. Elle fixe en
 outre le montant du supplément de loyer.
-
 1
 2
+4
 
 Modifié par le règlement du 17.01.2007 entré en vigueur le 01.03.2007
 Modifié par le règlement du 12.12.2012 entré en vigueur le 01.01.2013
+Modifié par le règlement du 03.12.2025 entré en vigueur le 01.01.2026
 
 7
 
