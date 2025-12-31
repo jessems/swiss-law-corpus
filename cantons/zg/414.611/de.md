@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.611"
 title: "Reglement über die Entschädigung für besondere Aufgaben von Lehrpersonen der Mittelschulen sowie der Berufsfachschulen und des Brückenangebots"
 lang: "de"
-version: "2017-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.611/versions/1656/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.611/versions/2965/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21635"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Entschädigung für besondere Aufgaben von Lehrpersonen d
 
 (Entschädigung besondere Aufgaben Lehrpersonen)
 
-Vom 24. Oktober 2017 (Stand 1. August 2017)
+Vom 24. Oktober 2017 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -39,7 +39,7 @@ beschliesst:
 
 <sup>1</sup> Bei besonderer Beanspruchung kann das zuständige Schulleitungsmitglied ausrichten:
 
-- a) für die Vorbereitung maximal 15 Arbeitsstunden zu 40 Franken pro Stunde und pro Person;
+- a) \* für die Vorbereitung maximal 15 Arbeitsstunden zu 55 Franken pro Stunde und pro Person;
 - b) für die Durchführung bzw. Leitung bei Lehrpersonen, die nicht zu 100% angestellt sind, einen Pensenausgleich.
 
 ###### § 4 J+S-Schneesportlager
@@ -76,7 +76,7 @@ beschliesst:
 
 ###### § 7 Besondere Aufgaben
 
-<sup>1</sup> Das zuständige Schulleitungsmitglied kann für folgende von ihm, der Schulkommission oder der zuständigen Direktion angeordneten oder bewilligten Aufgaben, die nicht zum eigentlichen Berufsauftrag gehören und nicht bereits durch Lektionenentlastungen abgegolten werden, eine Entschädigung von maximal 40 Franken pro Stunde gewähren:
+<sup>1</sup> Das zuständige Schulleitungsmitglied kann für folgende von ihm, der Schulkommission oder der zuständigen Direktion angeordneten oder bewilligten Aufgaben, die nicht zum eigentlichen Berufsauftrag gehören und nicht bereits durch Lektionenentlastungen abgegolten werden, eine Entschädigung von maximal 55 Franken pro Stunde gewähren: \*
 
 - a) Vorbereitung, Ausführung und Korrektur von Aufnahmeprüfungen in schriftlicher und mündlicher Form;
 - b) Mitarbeit bei Projekten;
@@ -102,12 +102,16 @@ GS 2017/038
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 24.10.2017 | 01.08.2017 | Erlass | Erstfassung | GS 2017/038 |
+| 16.12.2025 | 01.01.2026 | § 3 Abs. 1, a) | geändert | GS 2025/067 |
+| 16.12.2025 | 01.01.2026 | § 7 Abs. 1 | geändert | GS 2025/067 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.10.2017 | 01.08.2017 | Erstfassung | GS 2017/038 |
+| § 3 Abs. 1, a) | 16.12.2025 | 01.01.2026 | geändert | GS 2025/067 |
+| § 7 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | GS 2025/067 |
 
 [^1]: BGS 154.21
 [^2]: BGS 154.221
