@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/512"
 title: "Ordonnance du SEFRI du 5 septembre 2023 sur la formation professionnelle initiale d’horticultrice CFC / horticulteur CFC"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/512/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2023-512-20240401-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/512/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2023-512-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’horticultrice CFC / horticulteur CFC
 
-du 5 septembre 2023 (État le 1<sup>er</sup> avril 2024)
+du 5 septembre 2023 (État le 1<sup>er</sup> janvier 2026)
 
 | 17019 | Horticultrice CFC / Horticulteur CFC Gärtnerin EFZ / Gärtner EFZ Giardiniera AFC / Giardiniere AFC |
 |---|---|
@@ -179,7 +179,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -225,7 +225,7 @@ Les jours et les contenus sont répartis sur 6 à 8 cours comme suit:
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^7] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -349,7 +349,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3 | Identification, dénomination et utilisation <br>des plantes Renforcement de la biodiversité et de la santé <br>des plantes et des sols Réalisation et entretien des surfaces végétalisées | 35 % |
 | 4 | Entretien professionnel | 20 % |
 
-- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
@@ -465,7 +465,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 31 octobre 2011 sur la formation professionnelle initiale d’horticultrice / horticulteur avec certificat fédéral de capacité (CFC)[^9] est abrogée.
+L’ordonnance du SEFRI du 31 octobre 2011 sur la formation professionnelle initiale d’horticultrice / horticulteur avec certificat fédéral de capacité (CFC)[^11] est abrogée.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -484,7 +484,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2024.
 [^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^4]: RS 822.115
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^6]: RS 412.101.241
-[^7]: Le plan de formation du 5 septembre 2023 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^8]: RS 412.101.241
-[^9]: [RO 2011 6117; 2017 7331 ch. I 126 et II 126; 2018 2759]
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: Le plan de formation du 5 septembre 2023 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: [RO 2011 6117; 2017 7331 ch. I 126 et II 126; 2018 2759]
