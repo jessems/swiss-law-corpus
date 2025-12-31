@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2025-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.111/versions/2364/show_as_json"
+version: "2026-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.111/versions/2398/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen
 
 (StKB Dep)
 
-vom 03.04.2001 (Stand 01.01.2025)
+vom 03.04.2001 (Stand 01.01.2026)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -45,7 +45,7 @@ beschliesst:
 - b) Amt für Raumentwicklung
 - c) Landesbauamt
 - d) Amt für Umwelt
-- e) \* ...
+- e) \* Amt für Jagd und Fischerei
 - f) \* Amt für Hochbau und Energie
 
 <sup>2</sup> Kommissionen: \*
@@ -379,6 +379,7 @@ cGS -
 | 26.09.2023 | 01.06.2024 | Art. 8 Abs. 2, f) | aufgehoben | 2025-16 |
 | 26.09.2023 | 01.06.2024 | Art. 8 Abs. 3 | eingefügt | 2025-16 |
 | 04.02.2025 | 01.01.2025 | Art. 7 Abs. 3, d) | aufgehoben | 2025-7 |
+| 02.12.2025 | 01.01.2026 | Art. 2 Abs. 1, e) | geändert | 2025-35 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -394,6 +395,7 @@ cGS -
 | Art. 2 Abs. 1 | 24.06.2003 | 24.06.2003 | geändert | - |
 | Art. 2 Abs. 1 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 2 Abs. 1, e) | 04.07.2023 | 01.08.2023 | geändert | 2023-13 |
+| Art. 2 Abs. 1, e) | 02.12.2025 | 01.01.2026 | geändert | 2025-35 |
 | Art. 2 Abs. 1, f) | 20.12.2016 | 01.01.2017 | geändert | - |
 | Art. 2 Abs. 2 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 2 Abs. 2 | 29.01.2013 | 25.03.2013 | geändert | - |
