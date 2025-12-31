@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/864"
 title: "Ordinanza del 3 dicembre 2021 sulla promozione delle attività extrascolastiche di fanciulli e giovani (Ordinanza sulla promozione delle attività giovanili extrascolastiche, OPAG)"
 short: "OPAG"
 lang: "it"
-version: "2022-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/864/20220826/it/xml/fedlex-data-admin-ch-eli-cc-2021-864-20220826-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/864/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2021-864-20260101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulla promozione delle attività extrascolastiche <br>di fanciulli 
 
 (Ordinanza sulla promozione delle attività giovanili extrascolastiche, OPAG)
 
-del 3 dicembre 2021 (Stato 26 agosto 2022)
+del 3 dicembre 2021 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero
 
@@ -80,7 +80,7 @@ Nella presente ordinanza e nella LPAG s’intende per:
 
 <sup>3</sup> Nella valutazione delle richieste di aiuti finanziari, l’UFAS tiene conto degli aiuti finanziari concessi da altre autorità federali, conformemente all’articolo 12 capoversi 1 e 2 LSu.
 
-<sup>4</sup> ...[^3]
+<sup>4</sup> Nel calcolo degli aiuti finanziari tiene conto delle riserve delle istituzioni private.[^3]
 
 ###### Art. 5 Ripartizione delle risorse finanziarie relative agli articoli 7–11 LPAG
 
