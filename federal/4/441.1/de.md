@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/821"
 title: "Bundesgesetz vom 5. Oktober 2007 über die Landessprachen und die Verständigung zwischen den Sprachgemeinschaften (Sprachengesetz, SpG)"
 short: "SpG"
 lang: "de"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2009-821-20210201-de-xml-11.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2009-821-20260101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz *<br>*über die Landessprachen und die Verständigung <br>zwischen 
 
 (Sprachengesetz, SpG)
 
-vom 5. Oktober 2007 (Stand am 1. Februar 2021)
+vom 5. Oktober 2007 (Stand am 1. Januar 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -215,7 +215,7 @@ Als besondere Aufgaben gelten namentlich:
 
 # 5. Abschnitt: Erhaltung und Förderung der rätoromanischen und der italienischen Sprache und Kultur
 
-###### Art. 22
+###### Art. 22 Finanzhilfen an die Kantone Graubünden und Tessin[^9]
 
 <sup>1</sup>
 
@@ -226,6 +226,19 @@ Im Rahmen der bewilligten Kredite gewährt der Bund den Kantonen Graubünden und
 - c. der Verlagstätigkeit in der rätoromanisch- und italienischsprachigen Schweiz.
 
 <sup>2</sup> Zur Erhaltung und Förderung der rätoromanischen Sprache kann der Bund Massnahmen zur Förderung der rätoromanischen Presse unterstützen.
+
+<sup>3</sup> Die Finanzhilfe des Bundes beträgt höchstens 75 Prozent der Gesamtkosten.
+
+###### Art. 22a[^10] Erhaltung und Förderung ausserhalb der angestammten Sprachgebiete
+
+<sup>1</sup> Der Bund fördert Massnahmen zur Erhaltung und Förderung der rätoromanischen und der italienischen Sprache ausserhalb der angestammten Sprachgebiete.
+
+<sup>2</sup>
+
+Der Bund kann Organisationen und Institutionen Finanzhilfen gewähren, namentlich für:
+
+- a. Massnahmen und Angebote, die das Erlernen der rätoromanischen und der italienischen Sprache und das Festigen der Sprachkompetenzen fördern;
+- b. Massnahmen und Angebote, welche die Verwendung der rätoromanischen Sprache ermöglichen und vereinfachen.
 
 <sup>3</sup> Die Finanzhilfe des Bundes beträgt höchstens 75 Prozent der Gesamtkosten.
 
@@ -241,13 +254,13 @@ Im Rahmen der bewilligten Kredite gewährt der Bund den Kantonen Graubünden und
 
 Für dieselbe Massnahme können nicht mehrere Finanzhilfen nach diesem Gesetz gewährt werden.
 
-###### Art. 25 Berichterstattung, Evaluation und Statistik[^9]
+###### Art. 25 Berichterstattung, Evaluation und Statistik[^11]
 
 <sup>1</sup> Die Kantone, Organisationen und Institutionen berichten dem Bund periodisch über die Verwendung der Finanzhilfen.
 
 <sup>2</sup> Der Bund überprüft regelmässig die Zweckmässigkeit und Wirksamkeit der Massnahmen.
 
-<sup>3</sup> Er erstellt unter Mitwirkung der Kantone eine Statistik zum schulischen Austausch nach Artikel 14. Die Kantone stellen dem Bund die dazu notwendigen Daten in standardisierter Form zur Verfügung.[^10]
+<sup>3</sup> Er erstellt unter Mitwirkung der Kantone eine Statistik zum schulischen Austausch nach Artikel 14. Die Kantone stellen dem Bund die dazu notwendigen Daten in standardisierter Form zur Verfügung.[^12]
 
 # 7. Abschnitt: Schlussbestimmungen
 
@@ -261,7 +274,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:[^11] 1. Januar 2010 <br>Ziffer I des Anhangs wird zum gleichen Zeitpunkt wie die Sprachenverordnung in Kraft gesetzt.
+Datum des Inkrafttretens:[^13] 1. Januar 2010 <br>Ziffer I des Anhangs wird zum gleichen Zeitpunkt wie die Sprachenverordnung in Kraft gesetzt.
 
 Anhang
 
@@ -271,13 +284,13 @@ Anhang
 
 I
 
-Das Bundesgesetz vom 6. Oktober 1995[^12] über Finanzhilfen für die Erhaltung und Förderung der rätoromanischen und der italienischen Sprache und Kultur wird aufgehoben.
+Das Bundesgesetz vom 6. Oktober 1995[^14] über Finanzhilfen für die Erhaltung und Förderung der rätoromanischen und der italienischen Sprache und Kultur wird aufgehoben.
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^13]
+…[^15]
 
 [^1]: SR 101
 [^2]: BBl 2006 8977
@@ -287,8 +300,10 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^6]: SR 170.512
 [^7]: Fassung gemäss Anhang Ziff. 5 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3977; BBl 2013 7057).
 [^8]: SR 170.512
-[^9]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 48; BBl 2020 3131).
-[^10]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 48; BBl 2020 3131).
-[^11]: BRB vom 4. Dez. 2009
-[^12]: [AS 1996 2280, 2514]
-[^13]: Die Änderungen können unter AS 2009 6605 konsultiert werden
+[^9]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2024, in Kraft seit 1. Jan. 2026 (AS 2025 663; BBl 2024 753).
+[^10]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2024, in Kraft seit 1. Jan. 2026 (AS 2025 663; BBl 2024 753).
+[^11]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 48; BBl 2020 3131).
+[^12]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 48; BBl 2020 3131).
+[^13]: BRB vom 4. Dez. 2009
+[^14]: [AS 1996 2280, 2514]
+[^15]: Die Änderungen können unter AS 2009 6605 konsultiert werden

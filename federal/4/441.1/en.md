@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/821"
 title: "Federal Act of 5 October 2007 on the National Languages and Understanding between the Linguistic Communities (Languages Act, LangA)"
 short: "LangA"
 lang: "en"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20210201/en/xml/fedlex-data-admin-ch-eli-cc-2009-821-20210201-en-xml-11.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20260101/en/xml/fedlex-data-admin-ch-eli-cc-2009-821-20260101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act *<br>*on the National Languages and <br>Understanding between the Li
 
 (Languages Act, LangA)
 
-of 5 October 2007 (Status as 1 February 2021)
+of 5 October 2007 (Last amended on 1 January 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -217,7 +217,7 @@ Specific tasks are in particular:
 
 # Section 5 Preserving and Promoting the Romansh and Italian Languages and Cultures
 
-###### Art. 22
+###### Art. 22 Financial assistance for the cantons of Graubünden and Ticino[^9]
 
 <sup>1</sup>
 
@@ -229,7 +229,20 @@ Within the limits of the authorised credits, the Confederation shall grant the c
 
 <sup>2</sup> In order to preserve and promote the Romansh language, the Confederation may support measures to support the Romansh media.
 
-<sup>3</sup> Federal financial assistance shall amount to a maximum of 75 per cent of the overall costs.
+<sup>3</sup> The federal financial assistance shall amount to a maximum of 75 per cent of the overall costs.
+
+###### Art. 22a[^10] Preservation and promotion outside traditional areas of use
+
+<sup>1</sup> The Confederation shall support measures to preserve and promote the Romansh and Italian languages outside their traditional areas of use.
+
+<sup>2</sup>
+
+The Confederation may grant organisations and institutions financial assistance, in particular for:
+
+- a. measures and programmes that encourage the learning of the Romansh and Italian languages and the consolidation of language skills;
+- b. measures and programmes that enable and facilitate the use of the Romansh language.
+
+<sup>3</sup> The federal financial assistance shall amount to a maximum of 75 per cent of the overall costs.
 
 # Section 6 Implementation and Evaluation
 
@@ -243,13 +256,13 @@ Within the limits of the authorised credits, the Confederation shall grant the c
 
 Multiple grants of financial assistance under this Act are not permitted.
 
-###### Art. 25 Reporting, evaluation and statistics[^9]
+###### Art. 25 Reporting, evaluation and statistics[^11]
 
 <sup>1</sup> The cantons, organisations and institutions shall submit regular reports to the Confederation on the use of financial assistance grants.
 
 <sup>2</sup> The Confederation shall regularly review the utility and effectiveness of the measures.
 
-<sup>3</sup> It shall with the assistance of the cantons compile statistics on student exchange schemes under Article 14. The cantons shall provide the Confederation with the required data in a standardised form.[^10]
+<sup>3</sup> It shall with the assistance of the cantons compile statistics on student exchange schemes under Article 14. The cantons shall provide the Confederation with the required data in a standardised form.[^12]
 
 # Section 7 Final Provisions
 
@@ -263,7 +276,7 @@ The repeal and amendment of the existing legislation are regulated in the Annex.
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date:[^11] 1 January 2010 <br>Number I of the Annex comes into force at the same time as the Languages Ordinance.
+Commencement date:[^13] 1 January 2010 <br>Number I of the Annex comes into force at the same time as the Languages Ordinance.
 
 Annex
 
@@ -273,13 +286,13 @@ Annex
 
 I
 
-The Federal Act of 6 October 1995[^12] on Financial Assistance for the Preservation and Promotion of the Romansh and Italian Languages and Cultures is repealed.
+The Federal Act of 6 October 1995[^14] on Financial Assistance for the Preservation and Promotion of the Romansh and Italian Languages and Cultures is repealed.
 
 II
 
 The following federal acts are amended as follows:
 
-…[^13]
+…[^15]
 
 [^1]: SR 101
 [^2]: BBl 2006 8977
@@ -289,8 +302,10 @@ The following federal acts are amended as follows:
 [^6]: SR 170.512
 [^7]: Amended by Annex No 5 of the FA of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 3977; BBl 2013 7057).
 [^8]: SR 170.512
-[^9]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 48; BBl 2020 3131).
-[^10]: Inserted by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 48; BBl 2020 3131).
-[^11]: FCD of 4 Dec. 2009.
-[^12]: [AS 1996 2280 2514]
-[^13]: The amendments may be consulted under AS 2009 6605
+[^9]: Inserted by No I of the FA of 27 Sept. 2024, in force since 1 Jan. 2026 (AS 2025 663; BBl 2024 753).
+[^10]: Inserted by No I of the FA of 27 Sept. 2024, in force since 1 Jan. 2026 (AS 2025 663; BBl 2024 753).
+[^11]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 48; BBl 2020 3131).
+[^12]: Inserted by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 48; BBl 2020 3131).
+[^13]: FCD of 4 Dec. 2009.
+[^14]: [AS 1996 2280 2514]
+[^15]: The amendments may be consulted under AS 2009 6605
