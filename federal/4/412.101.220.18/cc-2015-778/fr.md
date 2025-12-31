@@ -4,8 +4,8 @@ sr: "412.101.220.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/778"
 title: "Ordonnance du SEFRI du 10 septembre 2015 sur la formation professionnelle initiale de vernisseuse industrielle/vernisseur industriel avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/778/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2015-778-20240401-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/778/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-778-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>Vernisseuse industrielle/Vernisseur industriel <br>avec certificat fédéral de capacité (CFC)
 
-du 10 septembre 2015 (État le 1<sup>er</sup> avril 2024)
+du 10 septembre 2015 (État le 1<sup>er</sup> janvier 2026)
 
 | 53304 | Vernisseuse industrielle CFC/Vernisseur industriel CFC Industrielackiererin EFZ/Industrielackierer EFZ Verniciatrice industriale AFC/Verniciatore industriale AFC |
 |---|---|
@@ -123,7 +123,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^8] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -174,7 +174,7 @@ Le plan de formation:
   - 3. le niveau d’exigences de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation;
 
-<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^9]
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^10]
 
 # Section 6 Exigences minimales posées aux formateurs et nombre maximal <br>de personnes en formation dans l’entreprise
 
@@ -261,7 +261,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1. | Planification des travaux et conduite d’entretiens simples avec les clients | 40 min | 20 min | 30 % |
 | 2. | Utilisation des processus et des techniques d’application Garantie du développement durable | 120 min | 0 min | 70 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^11] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -362,7 +362,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’autres actes législatifs
 
-<sup>1</sup> L’ordonnance du SEFRI du 1<sup>er</sup> décembre 2005 sur la formation professionnelle initiale de vernisseuse industrielle/vernisseur industriel avec certificat fédéral de capacité (CFC) est abrogée[^11].
+<sup>1</sup> L’ordonnance du SEFRI du 1<sup>er</sup> décembre 2005 sur la formation professionnelle initiale de vernisseuse industrielle/vernisseur industriel avec certificat fédéral de capacité (CFC) est abrogée[^13].
 
 <sup>2</sup> L’approbation du plan de formation des vernisseuses industrielles/vernisseurs industriels du 1<sup>er</sup> décembre 2005 est révoquée.
 
@@ -385,7 +385,9 @@ Elle est notamment chargée des tâches suivantes:
 [^5]: Nouvelle teneur selon le ch. I 11 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^6]: Nouvelle teneur selon le ch. II 11 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^8]: RS 412.101.241
-[^9]: Nouvelle teneur selon le ch. III 2 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^10]: RS 412.101.241
-[^11]: RO 2006 367
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^9]: RS 412.101.241
+[^10]: Nouvelle teneur selon le ch. III 2 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^12]: RS 412.101.241
+[^13]: RO 2006 367
