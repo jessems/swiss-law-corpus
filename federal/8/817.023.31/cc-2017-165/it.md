@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/165"
 title: "Ordinanza del DFI del 16 dicembre 2016 sui cosmetici (OCos)"
 short: "OCos"
 lang: "it"
-version: "2022-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/165/20221101/it/xml/fedlex-data-admin-ch-eli-cc-2017-165-20221101-it-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/165/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2017-165-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sui cosmetici
 
 (OCos)
 
-del 16 dicembre 2016 (Stato 1° novembre 2022)
+del 16 dicembre 2016 (Stato 1° gennaio 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -136,10 +136,10 @@ La documentazione informativa sul prodotto di cui all’articolo 57 capoverso 1 
 
 <sup>1</sup>
 
-In deroga all’articolo 54 capoverso 1 ODerr, per la voce n. 358 dell’allegato II del regolamento (CE) n. 1223/2009[^2] si applica quanto segue: «Furocumarine, tra cui Trioxysalenum (INN), metossi-8-psoralene, metossi-5-psoralene, salvo tenori normali negli oli essenziali naturali impiegati. Nei cosmetici, esclusi profumi, acque da toeletta e acqua di Colonia, nel prodotto finale le furocumarine devono essere presenti in quantità inferiori a 1 mg/kg e gli oli essenziali naturali devono essere dosati di conseguenza se in caso di uso normale e ragionevolmente prevedibile il cosmetico:
+In deroga alla voce 358 colonna b secondo periodo dell’allegato II del regolamento (CE) n. 1223/2009[^2], nei cosmetici, esclusi profumi, acque da toeletta e acqua di Colonia, nel prodotto finale la somma dei tenori delle furocumarine *Byakangelicol, Epoxy-Bergamottin, Isopimpinellin, 5-Methoxypsoralen, 8-Methoxypsoralen, Oxypeucedanin, Oxypeucedanin hydrate* e*Psoralen*devono essere presenti in quantità inferiori a 1 mg/kg e gli oli essenziali naturali devono essere dosati di conseguenza se in caso di uso normale e ragionevolmente prevedibile il cosmetico:
 
 - a. non è da risciacquare; e
-- b. può essere esposto direttamente al sole. »[^3]
+- b. può essere esposto direttamente al sole.[^3]
 
 <sup>2</sup> Nei cosmetici è vietato l’utilizzo di sostanze cancerogene, mutagene o tossiche per il ciclo riproduttivo (sostanze CMR) classificate nelle categorie di pericolo 1A, 1B o 2 conformemente al regolamento (CE) n. 1272/2008 secondo la versione dell’allegato 2 numero 1 dell’ordinanza del 5 giugno 2015[^4] sui prodotti chimici (OPChim). Sono escluse dal divieto le sostanze CMR elencate nell’articolo 54 capoversi 2–5 ODerr.
 
@@ -151,9 +151,9 @@ La presenza di piccole quantità di una sostanza vietata è tollerata se:
 - b. è inevitabile dal punto di vista tecnico conformemente alla buona prassi di fabbricazione; e
 - c. non mette in pericolo la salute.
 
-###### Art. 7 Sostanze soggette a restrizioni
+###### Art. 7[^5] Sostanze soggette a restrizioni
 
-In deroga all’articolo 54 capoverso 2 ODerr, per la colonna h della voce 12 dell’allegato III del regolamento (CE) n. 1223/2009[^5] si applica quanto segue per i prodotti per lo sbiancamento o lo schiarimento dei denti: «Vendita destinata esclusivamente ai dentisti, come definiti ai sensi della legge del 23 giugno 2006[^6] sulle professioni mediche, o agli igienisti dentali dipl. SSS, come definiti ai sensi dell’ordinanza del DEFR dell’11 marzo 2005[^7] concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori. Per ciascun ciclo di utilizzo, la prima utilizzazione è riservata ai dentisti o agli igienisti dentali o deve avvenire sotto la loro diretta supervisione se si garantisce un livello di sicurezza equivalente. In seguito il prodotto deve essere fornito al consumatore per completare il ciclo di utilizzo. Da non utilizzare su persone di età inferiore a 18 anni».
+In deroga alla voce 12 dell’allegato III del regolamento (CE) n. 1223/2009[^6], la vendita di prodotti per lo sbiancamento o lo schiarimento dei denti è consentita esclusivamente ai dentisti ai sensi della legge del 23 giugno 2006[^7] sulle professioni mediche o agli igienisti dentali diplomati SSS ai sensi dell’ordinanza del DEFR dell’11 settembre 2017[^8] concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori. Per ciascun ciclo di utilizzo, la prima utilizzazione è riservata ai dentisti o agli igienisti dentali o deve avvenire sotto la loro diretta supervisione se si garantisce un livello di sicurezza equivalente. In seguito, il prodotto deve essere fornito al consumatore per completare il ciclo di utilizzo. Il prodotto non deve essere utilizzato su persone di età inferiore a 18 anni.
 
 # Sezione 5: Caratterizzazione, pubblicità e divieto di inganno
 
@@ -161,14 +161,14 @@ In deroga all’articolo 54 capoverso 2 ODerr, per la colonna h della voce 12 de
 
 <sup>1</sup>
 
-Sugli imballaggi dei cosmetici deve figurare, al momento dell’immissione sul mercato, l’elenco degli ingredienti, in ordine decrescente di peso, preceduto dal termine «Ingredients» e occorre tener conto delle indicazioni seguenti:[^8]
+Sugli imballaggi dei cosmetici deve figurare, al momento dell’immissione sul mercato, l’elenco degli ingredienti, in ordine decrescente di peso, preceduto dal termine «Ingredients» e occorre tener conto delle indicazioni seguenti:[^9]
 
 - a. gli ingredienti presenti in concentrazioni inferiori all’1 per cento in massa del prodotto finito possono essere indicati in un ordine sparso dopo quelli presenti in concentrazioni superiori all’1 per cento;
 - b. i coloranti possono essere indicati in un ordine sparso dopo gli altri ingredienti conformemente al numero CI (*Colour Index*) o alle disposizioni di cui all’articolo 54 capoverso 3 ODerr;
 - c. per i cosmetici da trucco immessi sul mercato in varie sfumature di colore, può essere menzionato l’insieme dei coloranti utilizzati nella gamma, ad eccezione di quelli destinati a colorare i capelli o le zone pilifere del viso e le ciglia, a condizione di aggiungervi l’indicazione «può contenere …» o il simbolo «+/–»;
 - d. i composti odoranti e aromatizzanti e le loro materie prime possono figurare sotto la denominazione di «profumo» o «aroma»; la presenza di sostanze la cui dichiarazione è richiesta conformemente all’articolo 54 capoverso 2 ODerr deve essere indicata nell’elenco degli ingredienti, oltre alla denominazione di «profumo» o «aroma»;
 - e. tutti gli ingredienti presenti sotto forma di nanomateriali devono essere chiaramente indicati nell’elenco degli ingredienti, seguiti dalla parola «nano» posta tra virgolette;
-- f. [^9] gli ingredienti sono elencati secondo la denominazione comune definita nell’allegato della decisione di esecuzione (UE) 2022/677[^10]; in mancanza di una denominazione comune dell’ingrediente, è utilizzato un termine che figura nella nomenclatura generalmente riconosciuta.
+- f. [^10] gli ingredienti sono elencati secondo la denominazione comune definita nell’allegato della decisione di esecuzione (UE) 2022/677[^11]; in mancanza di una denominazione comune dell’ingrediente, è utilizzato un termine che figura nella nomenclatura generalmente riconosciuta.
 
 <sup>2</sup> Se per ragioni pratiche non può essere apposto sulla caratterizzazione, l’elenco degli ingredienti deve figurare su un foglio di istruzioni, un’etichetta, una fascetta o un cartellino allegato o attaccato al cosmetico e un’indicazione scritta o il pittogramma illustrato nell’allegato 2 deve figurare sull’imballaggio.
 
@@ -181,7 +181,7 @@ Sugli imballaggi dei cosmetici deve figurare, al momento dell’immissione sul m
 Sugli imballaggi e sui recipienti dei cosmetici devono figurare, al momento dell’immissione sul mercato, le indicazioni seguenti:
 
 - a. la destinazione d’impiego, a meno che non sia deducibile dalla presentazione del prodotto;
-- b. il nome, la ragione sociale e l’indirizzo del fabbricante, dell’importatore, del distributore o della persona responsabile nell’UE secondo l’articolo 4 del regolamento (CE) n. 1223/2009[^11]; le indicazioni che permettono di identificare la persona e il suo indirizzo possono essere abbreviate;
+- b. il nome, la ragione sociale e l’indirizzo del fabbricante, dell’importatore, del distributore o della persona responsabile nell’UE secondo l’articolo 4 del regolamento (CE) n. 1223/2009[^12]; le indicazioni che permettono di identificare la persona e il suo indirizzo possono essere abbreviate;
 - c. la data di durata minima di conservazione o data di durata minima, indicando nell’ordine il mese e l’anno oppure il giorno, il mese e l’anno fino al quale il cosmetico conserva le sue qualità specifiche in condizioni appropriate di conservazione, preceduta dal pittogramma illustrato nell’allegato 4 o dall’indicazione «Usare preferibilmente entro»;
 - d. se la durata minima di conservazione è superiore a 30 mesi, non è obbligatorio indicarla, ma deve essere indicato per quanto tempo il cosmetico può essere utilizzato senza rischi per i consumatori dopo essere stato aperto; questa informazione è data, tranne nei casi in cui il concetto di conservazione dopo l’apertura non è rilevante, dal pittogramma raffigurato nell’allegato 3 seguito dal periodo di tempo espresso in mesi o anni;
 - e. le condizioni di conservazione da osservare, se necessario, per garantire la durata minima indicata;
@@ -205,7 +205,7 @@ Sugli imballaggi e sui recipienti dei cosmetici devono figurare, al momento dell
 Fatta salva la tutela della segretezza commerciale e dei diritti di proprietà intellettuale, il fabbricante, l’importatore o il distributore provvede affinché, su richiesta, le informazioni seguenti siano rese facilmente accessibili al pubblico con i mezzi appropriati:
 
 - a. composizione qualitativa del cosmetico;
-- b. composizione quantitativa del cosmetico limitata alle sostanze pericolose conformemente al regolamento (CE) n. 1272/2008 nella versione secondo l’allegato 2 numero 1 OPChim[^12];
+- b. composizione quantitativa del cosmetico limitata alle sostanze pericolose conformemente al regolamento (CE) n. 1272/2008 nella versione secondo l’allegato 2 numero 1 OPChim[^13];
 - c. nome, numero di codice del composto e identità del fornitore nel caso di composti odoranti e aromatizzanti;
 - d. dati esistenti in merito agli effetti indesiderabili e agli effetti indesiderabili gravi derivanti dall’uso del cosmetico.
 
@@ -240,7 +240,7 @@ Le informazioni devono poter essere presentate alle autorità cantonali d’esec
 
 ###### Art. 15 Abrogazione di un altro atto legislativo
 
-L’ordinanza del DFI del 23 novembre 2005[^13] sui cosmetici è abrogata.
+L’ordinanza del DFI del 23 novembre 2005[^14] sui cosmetici è abrogata.
 
 ###### Art. 16 Disposizioni transitorie
 
@@ -257,13 +257,13 @@ In deroga ai capoversi 1 e 2, le sostanze seguenti possono essere immesse sul me
 - c. α-idrossiacidi in prodotti per il *peeling*;
 - d. retinale, retinaldeide (n. CAS 116-31-4).
 
-###### Art. 16a[^14] Disposizioni transitorie della modifica del 27 maggio 2020
+###### Art. 16a[^15] Disposizioni transitorie della modifica del 27 maggio 2020
 
 <sup>1</sup> I prodotti cosmetici che non soddisfano i requisiti della modifica del 27 maggio 2020 possono essere caratterizzati fino al 30 giugno 2021 secondo il diritto anteriore.
 
 <sup>2</sup> Dopo la scadenza del periodo transitorio, i prodotti cosmetici caratterizzati secondo il diritto anteriore possono essere consegnati ai consumatori fino a esaurimento delle scorte.
 
-###### Art. 16b[^15] Disposizione transitoria relativa alla modifica del 14 ottobre 2022
+###### Art. 16b[^16] Disposizione transitoria relativa alla modifica del 14 ottobre 2022
 
 <sup>1</sup> I prodotti cosmetici che non soddisfano i requisiti della modifica del 14 ottobre 2022 possono essere caratterizzati fino al 28 aprile 2023 secondo il diritto anteriore.
 
@@ -416,7 +416,7 @@ Altre informazioni pertinenti, per esempio studi disponibili, effettuati su volo
 
 ### 1. Conclusioni della valutazione
 
-Dichiarazione sulla sicurezza del cosmetico ai sensi dell’articolo 15 della legge del 20 giugno 2014[^16] sulle derrate alimentari.
+Dichiarazione sulla sicurezza del cosmetico ai sensi dell’articolo 15 della legge del 20 giugno 2014[^17] sulle derrate alimentari.
 
 ### 2. Avvertenze e istruzioni per l’uso riportate sulla caratterizzazione
 
@@ -506,7 +506,7 @@ Allegato 7
 
 (art. 12 cpv. 3)
 
-# Norme tecniche per i cosmetici[^17]
+# Norme tecniche per i cosmetici[^18]
 
 | Numero | Titolo |
 |---|---|
@@ -514,18 +514,19 @@ Allegato 7
 
 [^1]: RS 817.02
 [^2]: Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio, del 30 novembre 2009 sui prodotti cosmetici, GU L 342 del 22.12.2009, pag. 59; modificato da ultimo dal regolamento (UE) 2017/1410, GU L 202 del 3.8.2017, pag. 1.
-[^3]: Nuovo testo giusta il n. I dell’O del DFI del 3 gen. 2019, in vigore dal 1° feb. 2019 (RU 2019 333).
+[^3]: Nuovo testo giusta la cifra I dell’O del DFI del 20 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 824).
 [^4]: RS 813.11
-[^5]: Cfr. nota a piè di pagina relativa all’art. 6 cpv. 1.
-[^6]: RS 811.11
-[^7]: RS 412.101.61
-[^8]: Correzione del 30 mag. 2017 (RU 2017 3263).
-[^9]: Nuovo testo giusta il n. I dell’O del DFI del 14 ott. 2022, in vigore dal 1° nov. 2022 (RU 2022 588).
-[^10]: Decisione di esecuzione (UE) 2022/677 della Commissione, del 31 marzo 2022, recante modalità di applicazione del regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio per quanto riguarda il glossario delle denominazioni comuni degli ingredienti da utilizzare nell’etichettatura dei prodotti cosmetici; versione della GU L 127 del 29.4.2022, pag. 1.
-[^11]: Cfr. nota a piè di pagina relativa all’art. 6 cpv. 1.
-[^12]: RS 813.11
-[^13]: [RU 2005 6423, 2010 4669, 2012 4747, 2015 1981 n. II 4 3463]
-[^14]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2427).
-[^15]: Introdotto dal n. I dell’O del DFI del 14 ott. 2022, in vigore dal 1° nov. 2022 (RU 2022 588).
-[^16]: RS 817.0
-[^17]: Le norme menzionate possono essere consultate gratuitamente od ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^5]: Nuovo testo giusta la cifra I dell’O del DFI del 20 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 824).
+[^6]: Cfr. nota a piè di pagina relativa all’art. 6 cpv. 1.
+[^7]: RS 811.11
+[^8]: RS 412.101.61
+[^9]: Correzione del 30 mag. 2017 (RU 2017 3263).
+[^10]: Nuovo testo giusta la cifra I dell’O del DFI del 14 ott. 2022, in vigore dal 1° nov. 2022 (RU 2022 588).
+[^11]: Decisione di esecuzione (UE) 2022/677 della Commissione, del 31 marzo 2022, recante modalità di applicazione del regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio per quanto riguarda il glossario delle denominazioni comuni degli ingredienti da utilizzare nell’etichettatura dei prodotti cosmetici; versione della GU L 127 del 29.4.2022, pag. 1.
+[^12]: Cfr. nota a piè di pagina relativa all’art. 6 cpv. 1.
+[^13]: RS 813.11
+[^14]: [RU 2005 6423; 2010 4669; 2012 4747; 2015 1981 II n. 4, 3463]
+[^15]: Introdotto dalal cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2427).
+[^16]: Introdotto dalla cifra I dell’O del DFI del 14 ott. 2022, in vigore dal 1° nov. 2022 (RU 2022 588).
+[^17]: RS 817.0
+[^18]: Le norme menzionate possono essere consultate gratuitamente od ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
