@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.200"
 title: "Ausführungsverordnung zum Bundesgesetz über die Verrechnungssteuer und der eidgenössischen Verordnung über die Anrechnung ausländischer Quellensteuern"
 lang: "de"
-version: "2022-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/642.200/versions/3190/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/642.200/versions/3546/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19043"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsverordnung zum Bundesgesetz über die Verrechnungssteuer und der eid
 
 (AusVVStG)
 
-vom 26.11.2003 (Stand 01.01.2022)
+vom 26.11.2003 (Stand 01.01.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -76,7 +76,7 @@ verordnet:
 
 <sup>1</sup> Die Rückerstattung an natürliche Personen erfolgt unter Anrechnung an die Kantonssteuern auf das Einkommen und Vermögen oder der kantonalen Steuer nach dem Aufwand. Bei Lotteriegewinnen erfolgt die Anrechnung an die Kantons und Gemeindesteuern auf diesen Gewinnen. \*
 
-<sup>2</sup> Für die Raten gelten die Anrechnungsregeln der Verrechnungssteuer, wie sie in Artikel 9 der Verordnung über den ratenweisen Bezug der Kantons- und Gemeindesteuern und die Rückerstattung der Verrechnungssteuer festgelegt wurden.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die definitive Anrechnung der Verrechnungssteuer erfolgt bei der Schlussabrechnung der Kantonssteuern auf das Einkommen und Vermögen, die dem Steuerpflichtigen eröffnet wird. Der Überschuss kann auf rückständige Kantonssteuern und auf Verlustscheine alter Steuerforderungen angerechnet oder der berechtigten Person in bar ausbezahlt werden.
 
@@ -177,6 +177,7 @@ CSW BO/AGS 2004 f 181 | d 189
 | 26.10.2022 | 01.01.2022 | Art. 9 Abs. 3 | geändert | RO/AGS 2022-079 |
 | 26.10.2022 | 01.01.2022 | Art. 9 Abs. 4 | geändert | RO/AGS 2022-079 |
 | 26.10.2022 | 01.01.2022 | Art. 9 Abs. 5 | aufgehoben | RO/AGS 2022-079 |
+| 26.11.2025 | 01.01.2026 | Art. 5 Abs. 2 | aufgehoben | RO/AGS 2025-120 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -186,6 +187,7 @@ CSW BO/AGS 2004 f 181 | d 189
 | Erlasstitel | 26.10.2022 | 01.01.2022 | geändert | RO/AGS 2022-079 |
 | Ingress | 26.10.2022 | 01.01.2022 | geändert | RO/AGS 2022-079 |
 | Art. 5 Abs. 1 | 16.05.2012 | 20.07.2012 | geändert | BO/Abl. 29/2012 |
+| Art. 5 Abs. 2 | 26.11.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-120 |
 | Art. 6 Abs. 1 | 13.02.2008 | 01.01.2007 | geändert | BO/Abl. 24/2008 |
 | Art. 6 Abs. 1 | 16.05.2012 | 20.07.2012 | geändert | BO/Abl. 29/2012 |
 | Art. 6 Abs. 2 | 13.02.2008 | 01.01.2007 | geändert | BO/Abl. 24/2008 |
