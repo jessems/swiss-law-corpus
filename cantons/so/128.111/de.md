@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "128.111"
 title: "Verordnung über die juristische Grundausbildung"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/128.111/versions/3616/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/128.111/versions/5513/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15100"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die juristische Grundausbildung
 
-Vom 07.06.2005 (Stand 01.01.2011)
+Vom 07.06.2005 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -26,7 +26,7 @@ beschliesst:
 <sup>1</sup> Die juristische Grundausbildung hat zum Zweck:
 
 - a) Staatsangestellten Grundkenntnisse in den Rechtsgebieten ihres Arbeitsgebietes zu vermitteln;
-- b) Angestellten der Amtschreibereien und der Gerichte den Besuch der Seminarkurse zur Vorbereitung auf die Notariats- und Gerichtsschreiberprüfung sowie auf weitere Prüfungen zu ermöglichen;
+- b)\* Angestellten der Amtschreibereien den Besuch der Seminarkurse zur Vorbereitung auf die Notariatsprüfung sowie auf weitere Prüfungen zu ermöglichen;
 - c) weiteren Interessierten Grundkenntnisse in den wichtigsten Rechtsgebieten zu vermitteln.
 
 ###### § 2 Rechtsgebiete
@@ -75,12 +75,14 @@ GS 100, 157
 |---|---|---|---|---|
 | 07.06.2005 | 01.10.2005 | Erlass | Erstfassung | GS 100, 157 |
 | 28.09.2010 | 01.01.2011 | § 4 Abs. 1 | geändert | - |
+| 17.12.2024 | 01.01.2026 | § 1 Abs. 1, b) | geändert | GS 2024, 49 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.06.2005 | 01.10.2005 | Erstfassung | GS 100, 157 |
+| § 1 Abs. 1, b) | 17.12.2024 | 01.01.2026 | geändert | GS 2024, 49 |
 | § 4 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | - |
 
 [^1]: BGS 211.1.
