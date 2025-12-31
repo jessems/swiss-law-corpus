@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2022-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/200/versions/3867/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/200/versions/4831/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10577"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Schweizerischen Zivilgesetzbuch
 
 (EGZGB)
 
-vom 20.11.2000 (Stand 01.01.2022)
+vom 20.11.2000 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -100,9 +100,9 @@ beschliesst:
 - k. Begehren um Vollzug von Schenkungsauflagen, die im Interesse der Gemeinde liegen (Art. 246 Abs. 2 OR).
 - l. \* Erteilung und Widerruf der Bewilligungen für Pflegekinder in Familienpflege (Art. 316 ZGB und Art. 4 und 11 der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977, PAVO[^13]),
 - m. \* Entgegennahme der Meldungen über die Aufnahme von Pflegekindern in Tagespflege (Art. 12 PAVO),
-- n. \* Erteilung und Widerruf der Bewilligungen zur Führung von Kinderkrippen, Kinderhorten und dergleichen (Art. 13 Abs. 1b PAVO),
+- n. \* …
 - o. \* Bezeichnung der Aufsichtsperson (Art. 10 PAVO),
-- p. \* Aufsicht über die Familien- und die Tagespflege, die Kinderkrippen, Kinderhorte und dergleichen (Art. 10, 12 Abs. 2 und 19 PAVO).
+- p. \* Aufsicht über die Familien- und die Tagespflege (Art. 10 und 12 Abs. 2 PAVO).
 
 <sup>2</sup> Der Gemeinderat kann die Erfüllung der Aufgaben gemäss Absatz 1l–p auch einer geeigneten Stelle ausserhalb der Gemeindeverwaltung übertragen. \*
 
@@ -669,7 +669,7 @@ beschliesst:
 
 <sup>2</sup> Er erlässt ein Kinder- und Jugendleitbild. Dieses enthält insbesondere einen Überblick über die Kinder- und Jugendpolitik des Bundes und des Kantons und zeigt den Entwicklungs- und Handlungsbedarf sowie die Schwerpunkte der kantonalen Kinder- und Jugendpolitik auf. \*
 
-<sup>3</sup> Die Bereitstellung von Angeboten für Kinder und Jugendliche, wie solche der frühen Förderung und der familienergänzenden Kinderbetreuung, ist Sache der Gemeinden. Die Gemeinden erheben den Bedarf und bestimmen die Art der Angebote. Sie können mit Privaten und anderen Gemeinwesen zusammenarbeiten. Sie regeln die Kostenbeteiligung der Eltern unter Berücksichtigung sozialer Aspekte. \*
+<sup>3</sup> Die Bereitstellung von Angeboten für Kinder und Jugendliche, wie solche der frühen Förderung und der familienergänzenden Kinderbetreuung, ist Sache der Gemeinden. Die Gemeinden erheben den Bedarf und bestimmen die Art der Angebote. Sie können mit Privaten und anderen Gemeinwesen zusammenarbeiten. Sie regeln die Kostenbeteiligung der Eltern unter Berücksichtigung sozialer Aspekte für die nicht vom Gesetz zur familienergänzenden Kinderbetreuung (Kinderbetreuungsgesetz, KiBeG) vom 16. Juni 2025[^21] erfassten Angebote. \*
 
 ###### § 61 \* …
 
@@ -752,7 +752,7 @@ beschliesst:
 
 ###### § 81
 
-<sup>1</sup> Die in Artikel 618 ZGB und in den Artikeln 17, 18 und 21 BGBB[^21] vorgesehenen Schatzungen werden nach den Vorschriften des Steuergesetzes vom 22. November 1999[^22] durchgeführt. \*
+<sup>1</sup> Die in Artikel 618 ZGB und in den Artikeln 17, 18 und 21 BGBB[^22] vorgesehenen Schatzungen werden nach den Vorschriften des Steuergesetzes vom 22. November 1999[^23] durchgeführt. \*
 
 ## 6.7 Aufsicht
 
@@ -935,7 +935,7 @@ beschliesst:
 - b. für die Eintragung von Grundpfandrechten oder die Erhöhung der Pfandsumme 2 Promille der entsprechenden Pfandsumme,
 - c. für die Umwandlung einer Pfandart in eine andere, bei der Auswechslung der Pfandforderung und bei der Pfandrechtserneuerung 0,25 Promille der Pfandsumme.
 
-<sup>2</sup> Wird Eigentum zu Lebzeiten durch Ehe- oder Erbvertrag, durch Vermögensvertrag gemäss Partnerschaftsgesetz vom 18. Juni 2004[^23] oder durch Veräusserung an den Ehegatten, an den eingetragenen Partner oder die eingetragene Partnerin oder an Verwandte in auf- oder absteigender Linie übertragen, beträgt die Abgabe die Hälfte des Ansatzes gemäss Absatz 1. Wechselt das Eigentum infolge Erbgangs, beträgt die Abgabe ein Promille des Katasterwertes, höchstens aber 5000 Franken.
+<sup>2</sup> Wird Eigentum zu Lebzeiten durch Ehe- oder Erbvertrag, durch Vermögensvertrag gemäss Partnerschaftsgesetz vom 18. Juni 2004[^24] oder durch Veräusserung an den Ehegatten, an den eingetragenen Partner oder die eingetragene Partnerin oder an Verwandte in auf- oder absteigender Linie übertragen, beträgt die Abgabe die Hälfte des Ansatzes gemäss Absatz 1. Wechselt das Eigentum infolge Erbgangs, beträgt die Abgabe ein Promille des Katasterwertes, höchstens aber 5000 Franken.
 
 <sup>3</sup> Für die Eintragung einer Wasserrechtskonzession oder eines Bergwerks beträgt die Abgabe 100 bis 10 000 Franken.
 
@@ -971,15 +971,15 @@ beschliesst:
 
 ###### § 95 Aufsicht
 
-<sup>1</sup> Das Justiz- und Sicherheitsdepartement[^24] ist kantonale Aufsichtsbehörde im Handelsregisterwesen.
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement[^25] ist kantonale Aufsichtsbehörde im Handelsregisterwesen.
 
 ###### § 96 \* Rechtsschutz
 
-<sup>1</sup> Entscheide der Dienststelle Handelsregister und Staatsarchiv[^25] und der Aufsichtsbehörde können innert 30 Tagen mit Verwaltungsgerichtsbeschwerde (§ 156 ff. VRG) beim Kantonsgericht angefochten werden. Dem Kantonsgericht steht auch die Ermessenskontrolle zu. \*
+<sup>1</sup> Entscheide der Dienststelle Handelsregister und Staatsarchiv[^26] und der Aufsichtsbehörde können innert 30 Tagen mit Verwaltungsgerichtsbeschwerde (§ 156 ff. VRG) beim Kantonsgericht angefochten werden. Dem Kantonsgericht steht auch die Ermessenskontrolle zu. \*
 
 ###### § 97 Ordnungsbussen
 
-<sup>1</sup> Die Dienststelle Handelsregister und Staatsarchiv[^26] ist befugt, Ordnungsbussen gemäss Artikel 943 OR zu verfügen. \*
+<sup>1</sup> Die Dienststelle Handelsregister und Staatsarchiv[^27] ist befugt, Ordnungsbussen gemäss Artikel 943 OR zu verfügen. \*
 
 # 9 Verordnungen des Regierungsrates
 
@@ -1005,35 +1005,35 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern vom 21. März 1911[^27],
-- b. Gesetz betreffend die Belastungsgrenze für Schuldbriefe vom 7. März 1939[^28],
-- c. Dekret betreffend die Einführung des schweizerischen Obligationenrechts vom 30. März 1911/18. Dezember 1936, vom 29. November 1937[^29],
-- d. Gesetz über die Gewährung von Ferien (Feriengesetz) vom 9. Mai 1972[^30].
+- a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern vom 21. März 1911[^28],
+- b. Gesetz betreffend die Belastungsgrenze für Schuldbriefe vom 7. März 1939[^29],
+- c. Dekret betreffend die Einführung des schweizerischen Obligationenrechts vom 30. März 1911/18. Dezember 1936, vom 29. November 1937[^30],
+- d. Gesetz über die Gewährung von Ferien (Feriengesetz) vom 9. Mai 1972[^31].
 
 ###### § 100 Änderung von Erlassen
 
-<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^31] geändert:
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^32] geändert:
 
-- a. Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995[^32],
-- b. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^33],
-- c. Gesetz über die Betreuung Erwachsener und die fürsorgerische Freiheitsentziehung vom 10. März 1981[^34],
-- d. Dekret über die Grundbuchvermessung vom 18. Februar 1930[^35],
-- e. Gesetz über die Gerichtsorganisation vom 28. Januar 1913[^36],
-- f. Gesetz über die Zivilprozessordnung vom 27. Juni 1994[^37],
-- g. Gesetz über den Schutz der Kulturdenkmäler vom 8. März 1960[^38],
-- h. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908[^39],
-- i. Gesetz betreffend das Berg-Regal vom 6. März 1918[^40],
-- k. Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^41],
-- l. Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^42],
-- m. Planungs- und Baugesetz vom 7. März 1989[^43],
-- n. Gesetz über den Feuerschutz vom 5. November 1957[^44],
-- o. Gebäudeversicherungsgesetz vom 29. Juni 1976[^45],
-- p. Strassengesetz vom 21. März 1995[^46],
-- q. Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979[^47],
-- r. Gesetz über die Nutzung des Grundwassers vom 14. September 1965[^48],
-- s. Wasserversorgungsgesetz vom 20. September 1971[^49],
-- t. Kantonales Landwirtschaftsgesetz vom 12. September 1995[^50],
-- u. Kantonales Waldgesetz vom 1. Februar 1999[^51].
+- a. Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995[^33],
+- b. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^34],
+- c. Gesetz über die Betreuung Erwachsener und die fürsorgerische Freiheitsentziehung vom 10. März 1981[^35],
+- d. Dekret über die Grundbuchvermessung vom 18. Februar 1930[^36],
+- e. Gesetz über die Gerichtsorganisation vom 28. Januar 1913[^37],
+- f. Gesetz über die Zivilprozessordnung vom 27. Juni 1994[^38],
+- g. Gesetz über den Schutz der Kulturdenkmäler vom 8. März 1960[^39],
+- h. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908[^40],
+- i. Gesetz betreffend das Berg-Regal vom 6. März 1918[^41],
+- k. Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^42],
+- l. Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^43],
+- m. Planungs- und Baugesetz vom 7. März 1989[^44],
+- n. Gesetz über den Feuerschutz vom 5. November 1957[^45],
+- o. Gebäudeversicherungsgesetz vom 29. Juni 1976[^46],
+- p. Strassengesetz vom 21. März 1995[^47],
+- q. Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979[^48],
+- r. Gesetz über die Nutzung des Grundwassers vom 14. September 1965[^49],
+- s. Wasserversorgungsgesetz vom 20. September 1971[^50],
+- t. Kantonales Landwirtschaftsgesetz vom 12. September 1995[^51],
+- u. Kantonales Waldgesetz vom 1. Februar 1999[^52].
 
 ###### § 101 Genossenschaften
 
@@ -1041,11 +1041,11 @@ beschliesst:
 
 ###### § 102 Naturschutzverordnungen
 
-<sup>1</sup> Die in Anwendung von § 99 des EGZGB[^52] vom 21. März 1911 ergangenen Erlasse behalten weiterhin ihre Gültigkeit.
+<sup>1</sup> Die in Anwendung von § 99 des EGZGB[^53] vom 21. März 1911 ergangenen Erlasse behalten weiterhin ihre Gültigkeit.
 
 ###### § 103 Handänderungs- und Hypothekarwesen
 
-<sup>1</sup> Das Gesetz über das Handänderungs- und Hypothekarwesen vom 6. Juni 1861[^53] bleibt insoweit in Kraft, als das ZGB für altrechtliche Pfandrechte das bisherige kantonale Recht vorbehält.
+<sup>1</sup> Das Gesetz über das Handänderungs- und Hypothekarwesen vom 6. Juni 1861[^54] bleibt insoweit in Kraft, als das ZGB für altrechtliche Pfandrechte das bisherige kantonale Recht vorbehält.
 
 <sup>2</sup> … \*
 
@@ -1077,7 +1077,7 @@ beschliesst:
 
 ###### § 111 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund[^54] am 1. Januar 2002 in Kraft. Es unterliegt dem fakultativen Referendum[^55].
+<sup>1</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund[^55] am 1. Januar 2002 in Kraft. Es unterliegt dem fakultativen Referendum[^56].
 
 K 2000 2916 | G 2001 1
 
@@ -1098,8 +1098,10 @@ K 2000 2916 | G 2001 1
 | § 8 Abs. 1, l. | 13.12.2011 | 01.01.2013 | eingefügt | G 2012 45 |
 | § 8 Abs. 1, m. | 13.12.2011 | 01.01.2013 | eingefügt | G 2012 45 |
 | § 8 Abs. 1, n. | 13.12.2011 | 01.01.2013 | eingefügt | G 2012 45 |
+| § 8 Abs. 1, n. | 16.06.2025 | 01.01.2026 | aufgehoben | G 2025-095 |
 | § 8 Abs. 1, o. | 13.12.2011 | 01.01.2013 | eingefügt | G 2012 45 |
 | § 8 Abs. 1, p. | 13.12.2011 | 01.01.2013 | eingefügt | G 2012 45 |
+| § 8 Abs. 1, p. | 16.06.2025 | 01.01.2026 | geändert | G 2025-095 |
 | § 8 Abs. 2 | 13.12.2011 | 01.01.2013 | geändert | G 2012 45 |
 | § 8 Abs. 3 | 13.12.2011 | 01.01.2013 | aufgehoben | G 2012 45 |
 | § 11 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
@@ -1218,6 +1220,7 @@ K 2000 2916 | G 2001 1
 | § 60 | 16.03.2015 | 01.01.2016 | Titel geändert | G 2015 253 |
 | § 60 Abs. 2 | 16.03.2015 | 01.01.2016 | eingefügt | G 2015 253 |
 | § 60 Abs. 3 | 16.03.2015 | 01.01.2016 | eingefügt | G 2015 253 |
+| § 60 Abs. 3 | 16.06.2025 | 01.01.2026 | geändert | G 2025-095 |
 | § 61 | 13.12.2011 | 01.01.2013 | aufgehoben | G 2012 45 |
 | § 62 | 13.12.2011 | 01.01.2013 | aufgehoben | G 2012 45 |
 | § 63 | 13.12.2011 | 01.01.2013 | aufgehoben | G 2012 45 |
@@ -1462,6 +1465,9 @@ K 2000 2916 | G 2001 1
 | 27.09.2020 | 27.09.2020 | § 94 Abs. 1 | geändert | G 2020-072 |
 | 27.09.2020 | 27.09.2020 | § 94 Abs. 2 | eingefügt | G 2020-072 |
 | 27.09.2020 | 27.09.2020 | § 94 Abs. 3 | eingefügt | G 2020-072 |
+| 16.06.2025 | 01.01.2026 | § 8 Abs. 1, n. | aufgehoben | G 2025-095 |
+| 16.06.2025 | 01.01.2026 | § 8 Abs. 1, p. | geändert | G 2025-095 |
+| 16.06.2025 | 01.01.2026 | § 60 Abs. 3 | geändert | G 2025-095 |
 
 [^1]: GR 2000 1179
 [^2]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -1483,38 +1489,39 @@ K 2000 2916 | G 2001 1
 [^18]: SR 831.101
 [^19]: SR 211.222.32
 [^20]: SRL Nr. 23
-[^21]: SR 211.412.11
-[^22]: SRL Nr. 620
-[^23]: SR 211.231
-[^24]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Wirtschaftsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
-[^25]: Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
+[^21]: SRL Nr. 887
+[^22]: SR 211.412.11
+[^23]: SRL Nr. 620
+[^24]: SR 211.231
+[^25]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Wirtschaftsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
 [^26]: Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
-[^27]: G IX 186 (SRL Nr. 200)
-[^28]: G XII 216 (SRL Nr. 220)
-[^29]: G XII 142 (SRL Nr. 250)
-[^30]: G XVIII 174 (SRL Nr. 859)
-[^31]: Die Erlassänderungen, die der Grosse Rat am 20. November 2000 zusammen mit dem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch beschlossen hat, bilden gemäss § 100 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 10. Februar 2001 in der Gesetzessammlung veröffentlicht wurde (G 2001 30). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-[^32]: SRL Nr. 20
-[^33]: SRL Nr. 40
-[^34]: SRL Nr. 209
-[^35]: SRL Nr. 240
-[^36]: SRL Nr. 260
-[^37]: SRL Nr. 260a
-[^38]: SRL Nr. 595
-[^39]: SRL Nr. 630
-[^40]: SRL Nr. 670
-[^41]: SRL Nr. 700
-[^42]: SRL Nr. 702
-[^43]: SRL Nr. 735
-[^44]: SRL Nr. 740
-[^45]: SRL Nr. 750
-[^46]: SRL Nr. 755
-[^47]: SRL Nr. 760
-[^48]: SRL Nr. 769
-[^49]: SRL Nr. 770
-[^50]: SRL Nr. 902
-[^51]: SRL Nr. 945
-[^52]: G IX 186 (SRL Nr. 200)
-[^53]: SRL Nr. 215
-[^54]: Vom Bund genehmigt am 22. Januar 2001.
-[^55]: Die Referendumsfrist lief am 24. Januar 2001 unbenützt ab (K 2001 166).
+[^27]: Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
+[^28]: G IX 186 (SRL Nr. 200)
+[^29]: G XII 216 (SRL Nr. 220)
+[^30]: G XII 142 (SRL Nr. 250)
+[^31]: G XVIII 174 (SRL Nr. 859)
+[^32]: Die Erlassänderungen, die der Grosse Rat am 20. November 2000 zusammen mit dem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch beschlossen hat, bilden gemäss § 100 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 10. Februar 2001 in der Gesetzessammlung veröffentlicht wurde (G 2001 30). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^33]: SRL Nr. 20
+[^34]: SRL Nr. 40
+[^35]: SRL Nr. 209
+[^36]: SRL Nr. 240
+[^37]: SRL Nr. 260
+[^38]: SRL Nr. 260a
+[^39]: SRL Nr. 595
+[^40]: SRL Nr. 630
+[^41]: SRL Nr. 670
+[^42]: SRL Nr. 700
+[^43]: SRL Nr. 702
+[^44]: SRL Nr. 735
+[^45]: SRL Nr. 740
+[^46]: SRL Nr. 750
+[^47]: SRL Nr. 755
+[^48]: SRL Nr. 760
+[^49]: SRL Nr. 769
+[^50]: SRL Nr. 770
+[^51]: SRL Nr. 902
+[^52]: SRL Nr. 945
+[^53]: G IX 186 (SRL Nr. 200)
+[^54]: SRL Nr. 215
+[^55]: Vom Bund genehmigt am 22. Januar 2001.
+[^56]: Die Referendumsfrist lief am 24. Januar 2001 unbenützt ab (K 2001 166).
