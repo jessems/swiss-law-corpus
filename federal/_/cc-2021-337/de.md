@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/337"
 title: "Verordnung vom 26. Mai 2021 für die von der Ausgleichsstelle der Arbeitslosenversicherung betriebenen Informationssysteme (ALV-Informationssystemeverordnung, ALV-IsV)"
 short: "ALV-IsV"
 lang: "de"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/337/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2021-337-20250601-de-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/337/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2021-337-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>für die von der Ausgleichsstelle der Arbeitslosenversicherung bet
 
 (ALV-Informationssystemeverordnung, ALV-IsV)
 
-vom 26. Mai 2021 (Stand am 1. Juni 2025)
+vom 26. Mai 2021 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -90,9 +90,15 @@ Für die Bestimmung der Leistungskennzahlen und die Wirkungsmessung enthalten di
 
 # 2. Abschnitt: Informationssystem für die Auszahlung von Leistungen der Arbeitslosenversicherung
 
-###### Art. 8 Zweck
+###### Art. 8[^10] Zweck
 
-Das Informationssystem für die Auszahlung von Leistungen der Arbeitslosenversicherung nach Artikel 83 Absatz 1<sup>bis</sup> Buchstabe a AVIG dient der Auszahlung, Abrechnung und Verbuchung von Leistungen der Arbeitslosenversicherung durch die Arbeitslosenkassen.
+Das Informationssystem für die Auszahlung von Leistungen der Arbeitslosenversicherung nach Artikel 83 Absatz 1<sup>bis</sup> Buchstabe a AVIG dient im Zusammenhang mit der Ausrichtung von Leistungen der Arbeitslosenversicherung durch die Arbeitslosenkassen den folgenden Aufgaben:
+
+- a. Prüfung;
+- b. Berechnung;
+- c. Auszahlung;
+- d. Abrechnung; und
+- e. Verbuchung.
 
 ###### Art. 9 Daten und Zugriffsrechte
 
@@ -108,7 +114,7 @@ Das Informationssystem für die öffentliche Arbeitsvermittlung nach Artikel 83 
 - b. der Zusammenarbeit der Organe der Arbeitslosenversicherung und der öffentlichen Arbeitsvermittlung mit den privaten Arbeitsvermittlern und den Arbeitgebern;
 - c. der Zusammenarbeit der Organe der Arbeitslosenversicherung und der öffentlichen Arbeitsvermittlung mit der Konsularischen Direktion des Eidgenössischen Departements für auswärtige Angelegenheiten für die Erfüllung der in Artikel 25 Absätze 1 und 2 AVG vorgesehenen Aufgaben;
 - d. der Koordination und der interinstitutionellen Zusammenarbeit der Organe der Arbeitslosenversicherung und der öffentlichen Arbeitsvermittlung mit den Organen der Sozialversicherungen und Sozialhilfe;
-- e.[^10] der Zusammenarbeit der Organe der öffentlichen Arbeitsvermittlung mit den nach Artikel 21*a* AIG eingesetzten Behörden zur Kontrolle der Einhaltung der Stellenmeldepflicht;
+- e.[^11] der Zusammenarbeit der Organe der öffentlichen Arbeitsvermittlung mit den nach Artikel 21*a* AIG eingesetzten Behörden zur Kontrolle der Einhaltung der Stellenmeldepflicht;
 - f. der Arbeitsmarktbeobachtung und der Arbeitsmarktstatistik.
 
 ###### Art. 11 Daten und Zugriffsrechte
@@ -121,7 +127,7 @@ Die im Informationssystem enthaltenen Daten sowie die entsprechenden Zugriffsrec
 
 Das Informationssystem für die Analyse von Arbeitsmarktdaten nach Artikel 83 Absatz 1<sup>bis</sup> Buchstabe c AVIG dient:
 
-- a.[^11] der Führung einer aktuellen Statistik für die Arbeitsmarktbeobachtung nach Artikel 36 AVG und der Übermittlung der erforderlichen Daten anderer Statistiken nach Anhang 1 der Bundesstatistikverordnung vom 30. April 2025[^12];
+- a.[^12] der Führung einer aktuellen Statistik für die Arbeitsmarktbeobachtung nach Artikel 36 AVG und der Übermittlung der erforderlichen Daten anderer Statistiken nach Anhang 1 der Bundesstatistikverordnung vom 30. April 2025[^13];
 - b. der Arbeitsmarktforschung nach Artikel 73 AVIG;
 - c. der Bereitstellung von Leistungs- und Führungskennzahlen für die beteiligten Stellen.
 
@@ -142,7 +148,8 @@ Die Daten werden durch die Ausgleichsstelle der Arbeitslosenversicherung überno
 - a. dem Informationssystem für die Auszahlung von Leistungen der Arbeitslosenversicherung;
 - b. dem Informationssystem für die öffentliche Arbeitsvermittlung;
 - c. den statistischen Erhebungen sowie den Registern des Bundesamtes für Statistik;
-- d. der Plattform der öffentlichen Arbeitsvermittlung.
+- d. der Plattform der öffentlichen Arbeitsvermittlung;
+- e.[^14] der Zugangsplattform für elektronische Dienstleistungen.
 
 ###### Art. 15 Bekanntgabe von Daten zu Forschungszwecken
 
@@ -160,17 +167,21 @@ Die Ausgleichsstelle der Arbeitslosenversicherung sorgt für eine zweckmässige 
 
 <sup>1</sup> Die Zugangsplattform für elektronische Dienstleistungen nach Artikel 83 Absatz 1<sup>bis</sup> Buchstabe d AVIG dient als Kontaktstelle zwischen den Bezügerinnen und Bezügern von Leistungen der Arbeitslosenversicherung oder der öffentlichen Arbeitsvermittlung und den Durchführungsstellen.
 
-<sup>2</sup> Sie dient den Benutzerinnen und Benutzern zur Übermittlung der Daten, die für den Bezug von Leistungen notwendig sind.
+<sup>2</sup>
 
-###### Art. 18 Registrierung
+Sie dient den Benutzerinnen und Benutzern und den Durchführungsstellen zur Übermittlung von Daten, Nachrichten, Informationen und Dokumenten, die notwendig sind für:
 
-<sup>1</sup> Wer die Zugangsplattform nutzen will, muss sich registrieren.
+- a. die Geltendmachung von Leistungen;
+- b. die Erfüllung der Pflichten nach den Artikeln 17 und 88 Absatz 1 AVIG; und
+- c. die Beratung durch das Regionale Arbeitsvermittlungszentrum.[^15]
 
-<sup>2</sup> Als registriert gilt, wer die allgemeinen Nutzungsbedingungen und die dazugehörige Datenschutzerklärung anerkannt hat.
+###### Art. 18[^16] Registrierung
+
+Wer die Zugangsplattform nutzen will, muss sich registrieren und die Nutzungsbedingungen akzeptieren.
 
 ###### Art. 19 Datenaustausch
 
-<sup>1</sup> Die auf der Zugangsplattform hinterlegten Daten werden automatisch an die entsprechenden Informationssysteme der Arbeitslosenversicherung übermittelt.
+<sup>1</sup> Die auf der Zugangsplattform bearbeiteten Daten werden an die entsprechenden Informationssysteme der Arbeitslosenversicherung und der öffentlichen Arbeitsvermittlung übermittelt.[^17]
 
 <sup>2</sup> Die Daten, die den Bezügerinnen und Bezügern von Leistungen der Arbeitslosenversicherung und der öffentlichen Arbeitsvermittlung zur Verfügung gestellt werden, stammen aus den in Artikel 83 Absatz 1<sup>bis</sup> Buchstaben a und b AVIG genannten Informationssystemen.
 
@@ -184,11 +195,9 @@ Die Funktionen der Zugangsplattform sowie die entsprechenden Zugriffsrechte sind
 
 Die Plattform der öffentlichen Arbeitsvermittlung nach Artikel 83 Absatz 1<sup>bis</sup> Buchstabe e AVIG dient als elektronische Stellenbörse.
 
-###### Art. 22 Registrierung
+###### Art. 22[^18] Registrierung
 
-<sup>1</sup> Wer die Plattform nutzen will, muss sich registrieren.
-
-<sup>2</sup> Als registriert gilt, wer die allgemeinen Nutzungsbedingungen und die dazugehörige Datenschutzerklärung anerkannt hat.
+Wer die Plattform nutzen will, muss sich registrieren und die Nutzungsbedingungen akzeptieren.
 
 ###### Art. 23 Struktur, Zugriff und Zuständigkeit
 
@@ -212,9 +221,9 @@ Die Funktionen der Plattform sowie die entsprechenden Zugriffsrechte sind in Anh
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. die Verordnung vom 26. Oktober 2016[^13] über das Informationssystem für die Auszahlung von Leistungen der Arbeitslosenversicherung;
-- 2. die Verordnung vom 1. November 2006[^14] über das Informationssystem für die Arbeitsvermittlung und die Arbeitsmarktstatistik;
-- 3. die Verordnung vom 25. Oktober 2017[^15] über das Informationssystem für die Analyse von Arbeitsmarktdaten.
+- 1. die Verordnung vom 26. Oktober 2016[^19] über das Informationssystem für die Auszahlung von Leistungen der Arbeitslosenversicherung;
+- 2. die Verordnung vom 1. November 2006[^20] über das Informationssystem für die Arbeitsvermittlung und die Arbeitsmarktstatistik;
+- 3. die Verordnung vom 25. Oktober 2017[^21] über das Informationssystem für die Analyse von Arbeitsmarktdaten.
 
 ###### Art. 27 Inkrafttreten
 
@@ -224,9 +233,9 @@ Anhang 1
 
 (Art. 9)
 
-Informationssystem für die Auszahlung von Leistungen der Arbeitslosenversicherung <br>(Art. 83 Abs. 1<sup>bis</sup> Bst. a AVIG): Daten und Zugriffsrechte
+# Informationssystem für die Auszahlung von Leistungen der Arbeitslosenversicherung <br>(Art. 83 Abs. 1<sup>bis</sup> Bst. a AVIG) – Daten und Zugriffsrechte
 
-# 1 Abkürzungen
+## 1 Abkürzungen
 
 | AHV Alters- und Hinterlassenenversicherung |
 |---|
@@ -241,85 +250,86 @@ Informationssystem für die Auszahlung von Leistungen der Arbeitslosenversicheru
 | IK Individuelles Konto |
 | IV Invalidenversicherung |
 | KAE Kurzarbeitsentschädigung |
+| KAST Kantonale Amtsstelle |
 | KTG Krankentaggelder |
 | PLZ Postleitzahl |
-| RINA Reference Implementation for a National Application |
-| SB Sachbearbeitung |
 | SWE Schlechtwetterentschädigung |
 | UID Unternehmensidentifikation |
-| UPI Unique Person Identification |
 
-# 2 Rollenbeschreibung
+## 2 Rollenbeschreibung
 
-| 2.1 | Arbeitslosenkassen |  |
-|---|---|---|
-|  | SB ALE | Sachbearbeitung Leistungsart ALE inklusive Gruppenverantwortlichen und Kontrollverantwortlichen für ALE sowie Sachbearbeitung alle Leistungsarten |
-|  | SB IE | Sachbearbeitung Leistungsart IE inklusive Gruppenverantwortlichen und Kontrollverantwortlichen für IE <br>sowie Sachbearbeitung alle Leistungsarten |
-|  | SB KS | Sachbearbeitung Leistungsart KAE/SWE inklusive Gruppenverantwortlichen und Kontrollverantwortlichen <br>für KAE/SWE sowie Sachbearbeitung alle Leistungsarten |
-|  | SB INT | Sachbearbeitung Internationales |
-|  | SB FIN | Sachbearbeitung Finanzen |
-| 2.2 | ALV-Ausgleichsstelle |  |
-|  | SB INT | Sachbearbeitung Internationales |
-|  | SB REV | Sachbearbeitung Revision: für alle Leistungsarten inklusive AMM |
-|  | SB JD | Sachbearbeitung Juristischer Dienst: für alle Leistungsarten inklusive AMM |
-|  | SB SUP | Sachbearbeitung Fach- und Applikationssupport ALV-Ausgleichsstelle sowie externe Partner <br>der ALV-Ausgleichsstelle |
-|  | SB FIN | Sachbearbeitung Finanzen |
+| Rollen | Beschreibung |
+|---|---|
+| Arbeitslosenkassen |  |
+| ALE | Sachbearbeitung Leistungsart ALE inklusive Gruppenverantwortliche und Kontrollverantwortliche für ALE sowie Sachbearbeitung alle Leistungsarten |
+| IE | Sachbearbeitung Leistungsart IE inklusive Gruppenverantwortliche und Kontrollverantwortliche für IE sowie Sachbearbeitung alle Leistungsarten |
+| KS | Sachbearbeitung Leistungsart KAE/SWE inklusive Gruppenverantwortliche und Kontrollverantwortliche für KAE/SWE sowie Sachbearbeitung alle Leistungsarten |
+| INT | Sachbearbeitung Internationales |
+| FIN | Sachbearbeitung Finanzen |
+| KAST |  |
+| KAST | Sachbearbeitung KAST Leistungsart KAE/SWE |
+| ALV-Ausgleichsstelle |  |
+| INT | Sachbearbeitung Internationales |
+| REV | Sachbearbeitung Revision: für alle Leistungsarten inklusive AMM |
+| JD | Sachbearbeitung Juristischer Dienst: für alle Leistungsarten inklusive AMM |
+| FIN | Sachbearbeitung Finanzen |
 
-# 3. Daten und Zugriffsrechte
+## 3 Daten und Zugriffsrechte
 
 Legende
 
-| B Bearbeitung von Daten |
+| X Zugriff |
 |---|
-| A Einsehen von Daten |
-| – Kein Zugriff |
+| – kein Zugriff |
 
-|  | Arbeitslosenkassen |  | ALV-Ausgleichsstelle |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|
-|  | SB ALE | SB IE | SB KS | SB INT | SB FIN | SB INT | SB FIN | SB REV | SB JD | SB SUP |
-| 3.1 Arbeitslosenentschädigung und Internationales |  |  |  |  |  |  |  |  |  |  |
-| 3.1.1 Personendaten der versicherten Person <br>(AHV-Nummer, ALV-Personen-Nummer, Name, Vorname, Geschlecht, Geburtsdatum, Sprache, Zivilstand, Nationalität, Aufenthaltsstatus, Heimatort, Bevollmächtigte/r) | B | A | A | B | B | B | – | B | B | B |
-| 3.1.2 Adressdaten der versicherten Person <br>(Strasse, Nummer, PLZ, Ort, Telefonnummer, <br>E-Mail-Adresse) | B | A | A | B | B | B | – | B | B | B |
-| 3.1.3 Daten zu den Kindern der versicherten Person <br>(Anzahl Kinder sowie AHV-Nummer, Name, Vorname, Geschlecht, Geburtsdatum der Kinder) | B | A | A | B | B | B | – | B | B | B |
-| 3.1.4 Zahlungsverbindung/IBAN der versicherten Person | B | A | A | – | B | – | – | B | B | B |
-| 3.1.5 Daten zur Erwerbstätigkeit und -fähigkeit der versicherten Person (Beschäftigungsgrad, Arbeitsfähigkeit, letztes Arbeitsverhältnis [inklusive Kündigung, Lohnansprüchen und/oder weiteren Leistungen], weitere Einkommen, Beteiligungen, Tätigkeitsnachweise, weitere Anspruchserhebungen) | B | A | A | B | B | B | – | B | B | B |
-| 3.1.6 Daten zu Versicherungsleistungen bzw. Renten und/oder Taggeldern der versicherten Person (AHV, IV, BVG, KTG, ausländische Sozialversicherung) | B | A | A | B | B | B | – | B | B | B |
-| 3.1.7 Daten zu Krankheit, Unfall, Schwangerschaft, Militär, Zivildienst und Zivilschutzdienst, Haftaufenthalt und/<br>oder Aufenthalt in Erziehungseinrichtungen oder Ähnlichem der versicherten Person | B | A | A | B | B | B | – | B | B | B |
-| 3.1.8 Anspruchsdaten der versicherten Person | B | A | A | – | B | – | – | B | B | B |
-| 3.1.9 Auszahlungsdaten inklusive Einzahlungsdaten zu Rückforderungen (Mahnungen, Betreibungen, Erlassgesuche und Erlasse) | B | A | A | – | B | – | B | B | B | B |
-| 3.1.10 Auszahlungsdaten (Prämien) an die Sozialversicherungen | B | – | – | – | B | – | B | B | B | B |
-| 3.1.11 Quellensteuerdaten der versicherten Person | B | A | A | – | B | – | – | B | B | B |
-| 3.1.12 Verfügungen für die versicherte Person | B | A | A | – | B | – | – | B | B | B |
-| 3.1.13 Betriebsdaten für ALE (BUR-Nummer, UID, Name, Rechtsform, Adresse sowie Daten zur Erwerbstätigkeit, zum Anstellungsverhältnis, zum Beteiligungsverhältnis sowie zu Ansprüchen der versicherten Person) | B | A | A | B | B | B | – | B | B | B |
-| 3.1.14 Angaben der ausländischen Träger und/oder Verbindungsstelle | A | A | A | B | B | B | – | B | B | B |
-| 3.1.15 Abrechnungen der ausländischen Verbindungsstelle | A | – | – | – | B | B | – | B | B | B |
-| 3.2 Insolvenzentschädigung |  |  |  |  |  |  |  |  |  |  |
-| 3.2.1 Personendaten der versicherten Person (s. 3.1.1) | A | B | A | – | B | – | – | B | B | B |
-| 3.2.2 Adressdaten der versicherten Person (s. 3.1.2) | A | B | A | – | B | – | – | B | B | B |
-| 3.2.3 Zahlungsverbindung/IBAN der versicherten Person | A | B | A | – | B | – | – | B | B | B |
-| 3.2.4 Daten zur Erwerbstätigkeit der versicherten Person <br>(Dauer des Arbeitsverhältnisses, letzter Arbeitstag, Tätigkeit, Beschäftigungsgrad, Lohn- und sonstige Forderungen [inklusive Vorschüssen], Ferienansprüche) | A | B | A | – | B | – | – | B | B | B |
-| 3.2.5 Daten zu Krankheit, Unfall, Schwangerschaft, Militär, Zivildienst und Zivilschutzdienst der versicherten Person | A | B | A | – | B | – | – | B | B | B |
-| 3.2.6 Anspruchsdaten der versicherten Person | A | B | A | – | B | – | – | B | B | B |
-| 3.2.7 Daten zu AMM der versicherten Person | A | B | A | – | B | – | – | B | B | B |
-| 3.2.8 Auszahlungsdaten inklusive Einzahlungsdaten zu Rückforderungen (Mahnungen, Betreibungen, Erlassgesuche und Erlasse) | A | B | A | – | B | – | B | B | B | B |
-| 3.2.9 Auszahlungsdaten (Prämien) an die Sozialversicherungen | B | – | – | – | B | – | B | B | B | B |
-| 3.2.10 Quellensteuerdaten der versicherten Person | A | B | A | – | B | – | – | B | B | B |
-| 3.2.11 Verfügungen für die versicherte Person | A | B | A | – | B | – | – | B | B | B |
-| 3.2.12 Betriebsdaten für IE (BUR-Nummer, UID, Name, Rechtsform, Adresse sowie Daten zur Erwerbstätigkeit, zum Anstellungsverhältnis sowie zu Ansprüchen der versicherten Person, Daten zur Abrechnung an die Sozialversicherungen) | A | B | A | – | B | – | – | B | B | B |
-| 3.3 Kurzarbeits-/Schlechtwetterentschädigung |  |  |  |  |  |  |  |  |  |  |
-| 3.3.1 Betriebsdaten für KAE/SWE (BUR-Nummer, UID, <br>Name, Rechtsform, Adresse, Ansprechpartner, Personalbestand, betroffene Arbeitnehmerinnen und Arbeitnehmer, Umfang der Kurzarbeit, Ausgleichskasse, Fragebogen <br>[zu Vorstellung der Firma, Auftragslage und Geschäftsgang, Begründung der Kurzarbeit und Ausblick]) | A | A | B | – | B | – | – | B | B | B |
-| 3.3.2 Personendaten der Arbeitnehmerinnen und Arbeitnehmer (AHV-Nummer, ALV-Personen-Nummer, Name, Vorname, Geschlecht, Geburtsdatum) | A | A | B | – | B | – | – | B | B | B |
-| 3.3.3 Anspruchsdaten inklusive Rückforderungen <br>des Betriebs | A | A | B | – | B | – | – | B | B | B |
-| 3.3.4 Auszahlungsdaten inklusive Rückforderungen, <br>Mahnungen und Betreibungen, Erlassgesuchen und Erlassen des Betriebs | A | A | B | – | B | – | B | B | B | B |
-| 3.3.5 Verfügungen für den Betrieb | A | A | B | – | B | – | – | B | B | B |
-| 3.4 Projektkosten für AMM |  |  |  |  |  |  |  |  |  |  |
-| 3.4.1 Auszahlungsdaten | – | – | – | – | B | – | B | B | B | B |
+|  | Arbeitslosenkassen | KAST | ALV-Ausgleichsstelle |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | ALE | IE | KS | INT | FIN | KAST | INT | FIN | REV | JD |  |
+| **3.1****Arbeitslosenentschädigung und Internationales** |  |  |  |  |  |  |  |  |  |  |  |
+| 3.1.1 Personendaten der versicherten Person (AHV-Nummer, <br>ALV-Personen-Nummer, Name, Vorname, Geschlecht, <br>Geburtsdatum, Sprache, Zivilstand, Nationalität, <br>Aufenthaltsstatus, Heimatort, Bevollmächtigte/-r) | X | – | – | X | X | – | X | – | X | X | B X X |
+| 3.1.2 Adressdaten der versicherten Person <br>(Strasse, Nummer, PLZ, Ort, Telefonnummer, E-Mail-Adresse) | X | – | – | X | X | – | X | – | X | X |  |
+| 3.1.3 Daten zu den Kindern der versicherten Person <br>(Anzahl Kinder sowie AHV-Nummer, Name, Vorname, <br>Geschlecht, Geburtsdatum der Kinder) | X | – | – | X | X | – | X | – | X | X |  |
+| 3.1.4 Zahlungsverbindung/IBAN der versicherten Person | X | – | – | – | X | – | – | – | X | X |  |
+| 3.1.5 Daten zur Erwerbstätigkeit und -fähigkeit der versicherten Person (Beschäftigungsgrad, Arbeitsfähigkeit, letztes Arbeitsverhältnis [inkl. Kündigung, Lohnansprüche und weitere Leistungen], weitere Einkommen, Beteiligungen, Tätigkeitsnachweise, weitere Anspruchserhebungen) | X | – | – | X | X | – | X | – | X | X |  |
+| 3.1.6 Daten zu Versicherungsleistungen bzw. Renten und/oder Taggeldern der versicherten Person (AHV, IV, BVG, KTG, ausländische Sozialversicherung) | X | – | – | X | X | – | X | – | X | X |  |
+| 3.1.7 Daten zu Krankheit, Unfall, Schwangerschaft, Mutterschaftsurlaub, Urlaub des anderen Elternteils, Betreuungsurlaub Militär, Zivildienst und Zivilschutzdienst, Haftaufenthalt und/oder Aufenthalt in Erziehungseinrichtungen oder Ähnlichem der versicherten Person | X | – | – | X | X | – | X | – | X | X |  |
+| 3.1.8 Anspruchsdaten der versicherten Person | X | – | – | – | X | – | – | – | X | X |  |
+| 3.1.9 Daten zu AMM der versicherten Person | X | – | – | – | X | – | – | – | X | X |  |
+| 3.1.10 Auszahlungsdaten inklusive Einzahlungsdaten zu Rückforderungen (Mahnungen, Betreibungen, Erlassgesuche und Erlasse) | X | – | – | – | X | – | – | X | X | X |  |
+| 3.1.11 Auszahlungsdaten (Prämien) an die Sozialversicherungen | X | – | – | – | X | – | – | X | X | X |  |
+| 3.1.12 Quellensteuerdaten der versicherten Person | X | – | – | – | X | – | – | – | X | X |  |
+| 3.1.13 Verfügungen für die versicherte Person | X | – | – | – | X | – | – | – | X | X |  |
+| 3.1.14 Betriebsdaten für ALE (BUR-Nummer, UID, Name, Rechtsform, Adresse sowie Daten zur Erwerbstätigkeit, zum Anstellungsverhältnis, zum Beteiligungsverhältnis sowie zu Ansprüchen der versicherten Person) | X | – | – | X | X | – | X | – | X | X |  |
+| 3.1.15 Angaben der ausländischen Träger und Verbindungsstelle | X | – | – | X | X | – | X | – | X | X |  |
+| 3.1.16 Abrechnungen der ausländischen Verbindungsstelle | X | – | – | X | X | – | X | – | X | X |  |
+| **3.2****Insolvenzentschädigung** |  |  |  |  |  |  |  |  |  |  |  |
+| 3.2.1 Personendaten der versicherten Person (AHV-Nummer, <br>ALV-Personen-Nummer, Name, Vorname, Geschlecht, Geburtsdatum, Sprache, Zivilstand, Nationalität, Aufenthaltsstatus, Heimatort, Bevollmächtigte/-r) | – | X | – | – | X | – | – | – | X | X |  |
+| 3.2.2 Adressdaten der versicherten Person <br>(Strasse, Nummer, PLZ, Ort, Telefonnummer, E-Mail-Adresse) | – | X | – | – | X | – | – | – | X | X |  |
+| 3.2.3 Zahlungsverbindung/IBAN der versicherten Person | – | X | – | – | X | – | – | – | X | X |  |
+| 3.2.4 Daten zur Erwerbstätigkeit der versicherten Person <br>(Dauer des Arbeitsverhältnisses, letzter Arbeitstag, Tätigkeit, Beschäftigungsgrad, Lohn- und sonstige Forderungen [inkl. Vorschüsse], Ferienansprüche) | – | X | – | – | X | – | – | – | X | X |  |
+| 3.2.5 Daten zu Krankheit, Unfall, Schwangerschaft, Mutterschaftsurlaub, Urlaub des anderen Elternteils, Betreuungsurlaub, Militär, Zivildienst und Zivilschutzdienst der versicherten Person | – | X | – | – | X | – | – | – | X | X |  |
+| 3.2.6 Anspruchsdaten der versicherten Person | – | X | – | – | X | – | – | – | X | X |  |
+| 3.2.7 Auszahlungsdaten inklusive Einzahlungsdaten zu Rückforderungen (Mahnungen, Betreibungen, Erlassgesuche und Erlasse) | – | X | – | – | X | – | – | X | X | X |  |
+| 3.2.8 Auszahlungsdaten (Prämien) an die Sozialversicherungen | – | X | – | – | X | – | – | X | X | X |  |
+| 3.2.9 Quellensteuerdaten der versicherten Person | – | X | – | – | X | – | – | – | X | X |  |
+| 3.2.10 Verfügungen für die versicherte Person | – | X | – | – | X | – | – | – | X | X |  |
+| 3.2.11 Betriebsdaten für IE (BUR-Nummer, UID, Name, Rechtsform, Adresse sowie Daten zur Erwerbstätigkeit, zum Anstellungsverhältnis sowie zu Ansprüchen der versicherten Person, Daten zur Abrechnung an die Sozialversicherungen) | – | X | – | – | X | – | – | – | X | X |  |
+| **3.3****Kurzarbeits-/Schlechtwetterentschädigung** |  |  |  |  |  |  |  |  |  |  |  |
+| 3.3.1 Betriebsdaten für KAE/SWE (BUR-Nummer, UID, Name, Rechtsform, Adresse, Ansprechpartner/-in, Personalbestand, betroffene Arbeitnehmerinnen und Arbeitnehmer, Umfang der Kurzarbeit, Ausgleichskasse, Fragebogen [zu Vorstellung der Firma, Auftragslage und Geschäftsgang, Begründung der Kurzarbeit und Ausblick]) | – | – | X | – | X | X | – | – | X | X |  |
+| 3.3.2 Personendaten der Arbeitnehmerinnen und Arbeitnehmer (AHV-Nummer, ALV-Personen-Nummer, Name, Vorname, Geschlecht, Geburtsdatum) | – | – | X | – | X | X | – | – | X | X |  |
+| 3.3.3 Anspruchsdaten inklusive Rückforderungen des Betriebs | – | – | X | – | X | X | – | – | X | X |  |
+| 3.3.4 Auszahlungsdaten inklusive Rückforderungen, Mahnungen und Betreibungen, Erlassgesuchen und Erlassen des Betriebs | – | – | X | – | X | X | – | X | X | X |  |
+| 3.3.5 Verfügungen für den Betrieb | – | – | X | – | X | X | – | – | X | X |  |
+| **3.4****Projektkosten für AMM** |  |  |  |  |  |  |  |  |  |  |  |
+| 3.4.1 Auszahlungsdaten | – | – | X | – | X | – | – | X | X | X |  |
+
+Die Mitarbeitenden der zuständigen Informatik-Stelle verfügen über diejenigen Zugriffsrechte, die zur Erfüllung ihrer jeweiligen Aufgaben notwendig sind.
 
 Anhang 2
 
 (Art. 11)
 
-# Informationssystem für die öffentliche Arbeitsvermittlung (Art. 83 Abs. 1<sup>bis</sup> Bst. b AVIG): Daten und Zugangsrechte
+# Informationssystem für die öffentliche Arbeitsvermittlung <br>(Art. 83 Abs. 1<sup>bis</sup> Bst. b AVIG) – Daten und Zugriffsrechte
 
 ## 1 Abkürzungen
 
@@ -334,82 +344,92 @@ Anhang 2
 | KAE Kurzarbeitsentschädigung |
 | KAST Kantonale Amtsstelle |
 | KB Behörde zur Kontrolle der Einhaltung der Stellenmeldepflicht |
-| KD Konsularische Direktion des Eidgenössischen Departements für auswärtige Angelegenheiten |
-| SB Sachbearbeitung |
 | SH Sozialhilfe |
-| RINA Reference Implementation for a National Application |
-| SB Sachbearbeitung |
 | SWE Schlechtwetterentschädigung |
 
-## 2. Daten und Zugriffsrechte
+## 2 Rollenbeschreibung
+
+| Rollen | Beschreibung |
+|---|---|
+| RAV/LAM/KAST | Mitarbeitende der regionalen Arbeitsvermittlungszentren (RAV), der Logistikstellen für arbeitsmarktliche Massnahmen (LAM) und der kantonalen Amtsstelle (KAST) |
+| ALK | Mitarbeitende der Arbeitslosenkassen |
+| SH | Mitarbeitende der Sozialhilfe im Rahmen der IIZ |
+| IV | Mitarbeitende der Invalidenversicherung im Rahmen der IIZ |
+| KB | Mitarbeitende der Behörde zur Kontrolle der Einhaltung der Stellenmeldepflicht |
+
+## 3 Daten und Zugriffsrechte
 
 Legende:
 
-| A Zugriff aufgrund von Bearbeitungsrechten auf alle Fälle |
+| X Zugriff auf alle Fälle |
 |---|
-| F Zugriff aufgrund von Bearbeitungsrechten auf eigene Fälle |
+| F Zugriff auf eigene Fälle |
 | – Kein Zugriff |
 
-|  | KAST | SH im Rahmen der IIZ | IV im Rahmen der IIZ | KD |
+|  | RAV/LAM /KAST | ALK | SH | IV |
 |---|---|---|---|---|
 | Stellensuchende |  |  |  |  |
-| Name, Vorname, Adresse, Telefonnummer, Fax, E-Mail-Adresse, <br>Geburtsdatum, Geschlecht, Zivilstand, Nationalität, AHV-Nummer / Sozialversicherungsnummer, Personennummer, Aufenthaltsstatus und -berechtigung | A | F | F | A |
-| Anmeldedatum und Anmeldeort, Zuweisungsstopp, Erwerbsstatus und Erwerbssituation, Leistungsbezug/kantonale Arbeitslosenhilfe, zuständige Amtsstellen und -personen | A | F | F | A |
-| Berufliche Qualifikationen, Fähigkeiten und Erfahrungen, Lebenslauf, Sprachkenntnisse | A | F | F | A |
-| Art und Ausmass der gesuchten Tätigkeit (Verfügbarkeit), Mobilität, <br>Führerausweis, Arbeitsregion, letzter Arbeitgeber und dessen Branche | A | F | F | A |
-| Gewünschte Datenfreigabe | A | F | F | A |
-| Beginn, Dauer und Höhe des Anspruchs auf Versicherungsleistungen, <br>Rahmenfrist, Beschäftigungsgrade, Langzeitarbeitslosigkeit, ALK/Zahlstelle und deren zuständige SB, Kontrollperiode | F | – | – | F |
-| Kontroll- und Beratungstermine (Datum, Zeit, Durchführungsort), <br>Beratungsprotokolle | F | – | F | F |
-| Vermittelbarkeit, Qualifizierungsbedarf, für Wiedereingliederung notwendige IS-ALA-Daten, Wiedereingliederungsziele, Wiedereingliederungsaktionen | F | F | F | F |
-| Zugewiesene Fachberatung | F | F | F | F |
-| Zuweisungen zu Stellenangeboten, Kontaktperson, Zuweisungsresultat | A | F | F | A |
-| Matchingresultate | A | – | F | A |
-| Art, Dauer und Höhe eines Zwischenverdienstes; Kontaktdaten <br>des Arbeitgebers während des Zwischenverdienstes | F | – | F | F |
+| Name, Vorname, Adresse, Telefonnummer, Fax, E-Mail-Adresse, Geburtsdatum, Geschlecht, Zivilstand, Nationalität, AHV-Nummer / Sozialversicherungsnummer, Personennummer, Aufenthaltsstatus und -berechtigung | X | F | F | F |
+| Anmeldedatum und Anmeldeort, Zuweisungsstopp, Erwerbsstatus und Erwerbssituation, Leistungsbezug/kantonale Arbeitslosenhilfe, zuständige Amtsstellen und -personen | X | F | F | F |
+| Berufliche Qualifikationen, Fähigkeiten und Erfahrungen, Lebenslauf, Sprachkenntnisse | X | – | F | F |
+| Art und Ausmass der gesuchten Tätigkeit (Verfügbarkeit), Mobilität, Führerausweis, Arbeitsregion, letzter Arbeitgeber und dessen Branche | X | F | F | F |
+| Gewünschte Datenfreigabe | X | – | F | F |
+| Beginn, Dauer und Höhe des Anspruchs auf Versicherungsleistungen, Rahmenfrist, Beschäftigungsgrade, Langzeitarbeitslosigkeit, ALK/Zahlstelle und deren zuständigen Mitarbeitenden, Kontrollperiode | F | – | – | – |
+| Kontroll- und Beratungstermine (Datum, Zeit, Durchführungsort), <br>Beratungsprotokolle | F | – | – | F |
+| Vermittelbarkeit, Qualifizierungsbedarf, für Wiedereingliederung notwendige IS-ALA-Daten, Wiedereingliederungsziele, Wiedereingliederungsaktionen | F | – | F | F |
+| Zugewiesene Fachberatung | F | – | F | F |
+| Zuweisungen zu Stellenangeboten, Kontaktperson, Zuweisungsresultat | X | – | F | F |
+| Matching-Resultate | X | – | – | F |
+| Art, Dauer und Höhe eines Zwischenverdienstes; Kontaktdaten des Arbeitgebers während des Zwischenverdienstes | F | F | – | F |
 | Art, Dauer, Durchführungsort und Kosten einer AMM (Titel der Massnahme, Anbieter, Beginn und Ende, Anwesenheitspflicht, Verantwortlicher LAM, Zielgruppen, Mindestvoraussetzungen, Durchführungsort, verantwortliche Person), für AMM notwendige Daten Stellensuchender, für AMM notwendige IS-ALA-Daten | F | F | F | F |
-| Leistungsexporte | F | F | F | – |
-| Arbeitsbemühungen (Kontrollperiode, Personalberaterin oder Personalberater), Nachweisbefreiung | F | F | F | – |
-| Grund, Beginn und Dauer von Sanktionen, Vermittlungsfähigkeit | F | – | F | – |
+| Leistungsexporte | F | – | F | F |
+| Arbeitsbemühungen (Kontrollperiode, Personalberater/-in), Nachweisbefreiung | F | F | F | F |
+| Grund, Beginn und Dauer von Sanktionen, Vermittlungsfähigkeit | F | F | – | F |
 | Abmeldedatum und Abmeldegrund, Arbeitsbeginn, neuer Arbeitgeber, <br>neuer Arbeitskanton, Branche und gefundener Beruf | F | F | F | F |
 
-|  | KAST | SH im Rahmen der IIZ | IV im Rahmen der IIZ | KD | KB |
+|  | RAV/LAM / KAST | ALK | SH | IV | KB |
 |---|---|---|---|---|---|
 | Unternehmen |  |  |  |  |  |
-| Name, Adresse, Telefonnummer, Fax, E-Mail-Adresse, Webadresse, Branche, Unternehmensstatus, Verweiser-Nummer | A | F | A | A | – |
-| BUR-Daten (BUR-Nummer, Adresse, Telefonnummer, Rechtsform, Betriebsgrösse, Wirtschaftsstatus, Arbeitssprache), Handelsregisterdaten | A | F | A | A | – |
-| Kontaktpersonen (Funktion, Stellung, Sprache, Adresse, Telefonnummer, Fax, E-Mail-Adresse) | A | F | A | A | – |
-| Vereinbarung zur Zusammenarbeit, Geschäftstätigkeit, Erreichbarkeit | A | F | A | A | – |
-| Beschäftigte Berufsgruppen | A | F | A | A | – |
-| Geschäftsgang (Zeitraum, Stellen, durch RAV besetzte Stellen, KAE, SWE, Anzahl beschäftigte Stellensuchende, Zuschüsse) | A | F | A | A | – |
-| Ausgeschriebene Stellen, Zuweisungen, Stellenmeldung, Stellenabmeldung (Grund, Datum), Stellenbezeichnung, Arbeitsbedingungen (Antritt, Dauer, Beschäftigungsgrad, Lohn, Örtlichkeit), Tätigkeit, Stellenanforderungen (Qualifikation, Erfahrung, Ausbildungsniveau, Abschluss), erforderliche Sprachkenntnisse, Kontaktperson | A | F | A | A | – |
-| Bestätigung des Eingangs der Meldungen nach Art. 53*b* Abs. 4 der Arbeitsvermittlungsverordnung vom 16. Januar 1991[^16] (Name und Adresse des Unternehmens) | – | – | – | – | A |
-| Matchingresultate | A | – | A | A | – |
-| Beginn, Dauer und Höhe des Anspruchs auf Versicherungsleistungen, zuständige Amtsstellen und -personen, Betriebsabteilung, Anzahl der betroffenen Arbeitnehmerinnen und Arbeitnehmer | A | – | – | – | – |
+| Name, Adresse, Telefonnummer, Fax, E-Mail-Adresse, Webadresse, Branche, Unternehmensstatus, Verweiser-Nummer | X | F | F | X | – |
+| BUR-Daten (BUR-Nummer, Adresse, Telefonnummer, Rechtsform, Betriebsgrösse, Wirtschaftsstatus, Arbeitssprache), Handelsregisterdaten | X | F | F | X | – |
+| Kontaktpersonen (Funktion, Stellung, Sprache, Adresse, Telefonnummer, Fax, E-Mail-Adresse) | X | – | F | X | – |
+| Vereinbarung zur Zusammenarbeit, Geschäftstätigkeit, Erreichbarkeit | X | – | F | X | – |
+| Beschäftigte Berufsgruppen | X | X | F | X | – |
+| Geschäftsgang (Zeitraum, Stellen, durch RAV besetzte Stellen, KAE, SWE, Anzahl beschäftigte Stellensuchende, Zuschüsse) | X | – | F | X | – |
+| Ausgeschriebene Stellen, Zuweisungen, Stellenmeldung, Stellenabmeldung (Grund, Datum), Stellenbezeichnung, Arbeitsbedingungen (Antritt, Dauer, Beschäftigungsgrad, Lohn, Örtlichkeit), Tätigkeit, Stellenanforderungen (Qualifikation, Erfahrung, Ausbildungsniveau, Abschluss), erforderliche Sprachkenntnisse, Kontaktperson | X | – | F | X | – |
+| Bestätigung des Eingangs der Meldungen nach Artikel 53*b* Absatz 4 der Arbeitsvermittlungsverordnung vom 16. Januar 1991<sup>[^22]</sup> (Name und Adresse des Unternehmens) | – | – | – | – | X |
+| Matching-Resultate | X | – | – | X | – |
+| Beginn, Dauer und Höhe des Anspruchs auf Versicherungsleistungen, zuständige Amtsstellen und -personen, Betriebsabteilung, Anzahl der betroffenen Arbeitnehmerinnen und Arbeitnehmer | X | X | – | – | – |
+
+Die Mitarbeitenden der zuständigen Informatik-Stelle verfügen über diejenigen Zugriffsrechte, die zur Erfüllung ihrer jeweiligen Aufgaben notwendig sind.
 
 Anhang 3
 
 (Art. 20 und 25)
 
-# Zugangsplattform für elektronische Dienstleistungen und Plattform der öffentlichen Arbeitsvermittlung <br>(Art. 83 Abs. 1<sup>bis</sup> Bst. d und e AVIG): Funktionen und Zugriffsrechte
+# Zugangsplattform für elektronische Dienstleistungen und Plattform der öffentlichen Arbeitsvermittlung <br>(Art. 83 Abs. 1<sup>bis</sup> Bst. d und e AVIG) – Funktionen und Zugriffsrechte
 
-## 1. Abkürzungen
+## 1 Abkürzungen
 
 | AMM Arbeitsmarktliche Massnahmen |
 |---|
 | RAV Regionale Arbeitsvermittlungszentren |
+| KD Konsularische Direktion des Eidgenössischen Departements für auswärtige Angelegenheiten |
 
-## 2. Rollenbeschreibung
+## 2 Rollenbeschreibung
 
 | Rollen | Beschreibung |
 |---|---|
 | Anonym | Benutzerinnen und Benutzer ohne Zugangskonto auf der Plattform der öffentlichen Arbeitsvermittlung |
-| STES | Beim RAV aktiv gemeldete stellensuchende Personen und/oder versicherte Personen <br>mit Zugangskonto auf der Plattform der öffentlichen Arbeitsvermittlung |
+| STES | Beim RAV aktiv gemeldete Stellensuchende und/oder Versicherte mit Zugangskonto auf der Plattform <br>der öffentlichen Arbeitsvermittlung |
+| LE | Leistungsempfänger (Versicherte, die Leistungen der Arbeitslosenversicherung beziehen, evtl. auch zur selben Zeit STES) |
 | Arbeitgeber | Arbeitgeber mit Zugangskonto auf der Plattform der öffentlichen Arbeitsvermittlung |
 | pAV | Private Arbeitsvermittler und Personalverleihunternehmen (Verleiher) mit Zugangskonto auf der Plattform der öffentlichen Arbeitsvermittlung |
-| öAV | Mitarbeiterinnen und Mitarbeiter der öffentlichen Arbeitsvermittlung mit Zugangskonto auf der Plattform der öffentlichen Arbeitsvermittlung |
-| SYS-Admin | Beauftragte Informatikentwicklung mit Zugangskonto auf der Plattform der öffentlichen Arbeitsvermittlung |
+| öAV | Mitarbeitende der öffentlichen Arbeitsvermittlung mit Zugangskonto auf der Plattform der öffentlichen Arbeitsvermittlung |
 | AMM-Anbieter | Anbieter von AMM mit Zugangskonto auf der Plattform der öffentlichen Arbeitsvermittlung |
+| KD | Mitarbeitende der konsularischen Direktion des Eidgenössischen Departements für auswärtige Angelegenheiten |
 
-## 3. Funktionen und Zugriffsrechte
+## 3 Funktionen und Zugriffsrechte
 
 Legende:
 
@@ -417,26 +437,27 @@ Legende:
 |---|
 | – Kein Zugriff |
 
-| Funktionen | Rollen |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-|  | Anonym | STES | Arbeitgeber | pAV | SYS-Admin | öAV | AMM-Anbieter |
-| Kandidatinnen und Kandidaten suchen | X | X | X | X | X | X | X |
-| Personalien und Kontaktdaten der Kandidatinnen und Kandidaten einsehen | – | – | – | X | X | – | – |
-| Kandidatinnen und Kandidaten kontaktieren | – | – | X | X | – | – | – |
-| Stellen melden | X | – | X | X | – | – | – |
-| Stellen bewirtschaften | – | – | X | X | – | – | – |
-| Stellen suchen | X | X | X | X | X | X | X |
-| Auf die Dienstleistungen rund <br>um die Stellensuche zugreifen | – | X | X | X | X | X | X |
-| Auf den Informationsvorsprung zugreifen | – | X | – | – | X | X | – |
-| Persönliche Arbeitsbemühungen nachweisen | – | X | – | – | – | – | – |
-| Bewerbungsunterlagen einreichen | – | X | – | – | – | – | – |
-| Angaben der versicherten Person einreichen | – | X | – | – | – | – | – |
-| Voranmeldung Kurzarbeit einreichen | X | – | X | X | X | – | – |
-| Antrag und Abrechnung Kurzarbeitsentschädigung einreichen | – | – | X | X | X | – | – |
-| Anmeldung zur Arbeitsvermittlung | X | – | – | – | – | – | – |
-| Daten der Entscheide einsehen <br>(inklusive ausgewählter Daten <br>von Stellensuchenden) | – | X | – | – | – | X | X |
-| Dokumente im Zusammenhang mit AMM herunterladen und hochladen | – | X | – | – | – | X | X |
-| System verwalten | – | – | – | – | – | X | – |
+| Funktionen | Rollen |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+|  | Anonym | STES | LE | Arbeitgeber | pAV | öAV | AMM-Anbieter | KD |
+| Kandidatinnen und Kandidaten suchen | X | X | X | X | X | X | X | X |
+| Personalien und Kontaktdaten der Kandidatinnen und Kandidaten einsehen | – | – | – | – | X | – | – | X |
+| Kandidatinnen und Kandidaten kontaktieren | – | – | – | X | X | – | – | X |
+| Stellen melden | X | – | – | X | X | – | – | X |
+| Stellen bewirtschaften | – | – | – | X | X | – | – | X |
+| Stellen suchen | X | X | X | X | X | X | X | X |
+| Auf die Dienstleistungen rund um die Stellensuche zugreifen | – | X | X | X | X | X | X | X |
+| Auf den Informationsvorsprung zugreifen | – | X | X | – | – | X | – | – |
+| Persönliche Arbeitsbemühungen nachweisen | – | X | X | – | – | – | – | – |
+| Bewerbungsunterlagen einreichen | – | X | X | – | – | – | – | – |
+| Formular «Angaben der versicherten Person» einreichen | – | – | X | – | – | – | – | – |
+| Voranmeldung Kurzarbeit einreichen | – | – | – | X | X | – | – | X |
+| Antrag und Abrechnung Kurzarbeitsentschädigung einreichen | – | – | – | X | X | – | – | X |
+| Anmeldung zur Arbeitsvermittlung | X | – | – | – | – | – | – | – |
+| Daten der Entscheide einsehen (inkl. ausgewählter Daten von Stellensuchenden) | – | X | X | – | – | X | X | – |
+| Dokumente im Zusammenhang mit AMM herunterladen und hochladen | – | X | X | – | – | X | X | – |
+
+Die Mitarbeitenden der zuständigen Informatik-Stelle verfügen über diejenigen Zugriffsrechte, die zur Erfüllung ihrer jeweiligen Aufgaben notwendig sind.
 
 [^1]: SR 837.0
 [^2]: SR 823.11
@@ -447,10 +468,16 @@ Legende:
 [^7]: Fassung gemäss Anhang 2 Ziff. II 123 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^8]: SR 837.02
 [^9]: SR 152.1
-[^10]: Fassung gemäss Anhang der V vom 26. Juni 2024, in Kraft seit 1. Aug. 2024 (AS 2024 333).
-[^11]: Fassung gemäss Anhang 3 Ziff. 22 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
-[^12]: SR 431.011
-[^13]: [AS 2016 4073]
-[^14]: [AS 2006 4547; 2011 533 Anhang Ziff. 7; 2017 177; 2020 815 Anhang]
-[^15]: [AS 2017 5853]
-[^16]: SR 823.111
+[^10]: Fassung gemäss Anhang der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 814).
+[^11]: Fassung gemäss Anhang der V vom 26. Juni 2024, in Kraft seit 1. Aug. 2024 (AS 2024 333).
+[^12]: Fassung gemäss Anhang 3 Ziff. 22 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^13]: SR 431.011
+[^14]: Eingefügt durch Anhang der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 814).
+[^15]: Fassung gemäss Anhang der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 814).
+[^16]: Fassung gemäss Anhang der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 814).
+[^17]: Fassung gemäss Anhang der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 814).
+[^18]: Fassung gemäss Anhang der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 814).
+[^19]: [AS 2016 4073]
+[^20]: [AS 2006 4547; 2011 533 Anhang Ziff. 7; 2017 177; 2020 815 Anhang]
+[^21]: [AS 2017 5853]
+[^22]: SR 823.111
