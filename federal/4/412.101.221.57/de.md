@@ -4,8 +4,8 @@ sr: "412.101.221.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/80"
 title: "Verordnung des SBFI vom 20. Dezember 2010 über die berufliche Grundbildung Assistentin Gesundheit und Soziales/Assistent Gesundheit und Soziales mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/80/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2011-80-20240401-de-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/80/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2011-80-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Assistentin Gesundheit und Soziales/<br>Assistent Gesundheit und Soziales <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 20. Dezember 2010 (Stand am 1. April 2024)
+vom 20. Dezember 2010 (Stand am 1. Januar 2026)
 
 | 86913 | Assistentin Gesundheit und Soziales EBA/ Assistent Gesundheit und Soziales EBA Aide en soins et accompagnement AFP Addetto alle cure sociosanitarie CFP |
 |---|---|
@@ -154,7 +154,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 9 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^14] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^14] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^15].
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
@@ -187,7 +187,7 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
 
 <sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
 
-<sup>4</sup> Sie oder er dokumentiert die Leistungen der Lernenden in der beruflichen Praxis während des ersten, zweiten und dritten Semesters in der Form eines Kompetenznachweises[^15].
+<sup>4</sup> Sie oder er dokumentiert die Leistungen der Lernenden in der beruflichen Praxis während des ersten, zweiten und dritten Semesters in der Form eines Kompetenznachweises[^16].
 
 <sup>5</sup> Die Kompetenznachweise werden in Noten ausgedrückt; sie fliessen ein in die Berechnung der Erfahrungsnote nach Artikel 17 Absatz 4.
 
@@ -208,7 +208,7 @@ Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung 
 - c.
   ausserhalb eines geregelten Bildungsganges und:
   - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-  - 2. von dieser beruflichen Erfahrung mindestens das Äquivalent von zwei Jahren in einer Anstellung von 80 % im Tätigkeitsbereich der Assistentin/des Assistenten Gesundheit und Soziales EBA erworben hat[^16],
+  - 2. von dieser beruflichen Erfahrung mindestens das Äquivalent von zwei Jahren in einer Anstellung von 80 % im Tätigkeitsbereich der Assistentin/des Assistenten Gesundheit und Soziales EBA erworben hat[^17],
   - 3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Art. 16) gewachsen zu sein.
 
 ###### Art. 15 Gegenstand der Qualifikationsverfahren
@@ -219,9 +219,9 @@ In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen g
 
 Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
 
-- a. Praktische Arbeit, als individuelle praktische Arbeit (IPA) mit integriertem Fachgespräch im Umfang von 3 bis 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden[^17].
-- b. Berufskenntnisse, im Umfang von 2 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich befragt[^18].
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^19] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- a. Praktische Arbeit, als individuelle praktische Arbeit (IPA) mit integriertem Fachgespräch im Umfang von 3 bis 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden[^18].
+- b. Berufskenntnisse, im Umfang von 2 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich befragt[^19].
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^20] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^21].
 
 ###### Art. 17 Bestehen, Notenberechnung, Notengewichtung
 
@@ -317,7 +317,7 @@ Sie hat folgende Aufgaben:
 - a. Sie passt den Bildungsplan nach Artikel 8 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
 - b. Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die Handlungskompetenzen nach Artikel 4, betreffen.
 
-# 11. Abschnitt: Schlussbestimmungen[^20]
+# 11. Abschnitt: Schlussbestimmungen[^22]
 
 ###### Art. 22 Übergangsbestimmungen
 
@@ -345,9 +345,11 @@ Sie hat folgende Aufgaben:
 [^12]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^13]: Eingefügt durch die Änderung vom 15. September 2011, in Kraft ab 1. Januar 2012
 [^14]: SR 412.101.241
-[^15]: Eingefügt durch die Änderung vom 15. September 2011, in Kraft ab 1. Januar 2012
+[^15]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
 [^16]: Eingefügt durch die Änderung vom 15. September 2011, in Kraft ab 1. Januar 2012
 [^17]: Eingefügt durch die Änderung vom 15. September 2011, in Kraft ab 1. Januar 2012
 [^18]: Eingefügt durch die Änderung vom 15. September 2011, in Kraft ab 1. Januar 2012
-[^19]: SR 412.101.241
-[^20]: Eingefügt durch die Änderung vom 15. September 2011, in Kraft ab 1. Januar 2012
+[^19]: Eingefügt durch die Änderung vom 15. September 2011, in Kraft ab 1. Januar 2012
+[^20]: SR 412.101.241
+[^21]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^22]: Eingefügt durch die Änderung vom 15. September 2011, in Kraft ab 1. Januar 2012
