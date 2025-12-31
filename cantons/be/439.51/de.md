@@ -3,92 +3,55 @@ jurisdiction: "BE"
 number: "439.51"
 title: "Regierungsratsbeschluss betreffend den Beitritt zur Vereinbarung zwischen den Kantonen Bern und Jura zur Errichtung der interjurassischen Kommission für land- und hauswirtschaftliche Berufsbildung (IKOLAB)"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/242515/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23191"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Regierungsratsbeschluss betreffend den Beitritt zur Vereinbarung zwischen den Kantonen Bern und Jura zur Errichtung der interjurassischen Kommission für land- und hauswirtschaftliche Berufsbildung (IKOLAB)
 
-439.51
-
-Regierungsratsbeschluss
-betreffend den Beitritt zur Vereinbarung zwischen den Kantonen Bern
-und Jura zur Errichtung der interjurassischen Kommission für land- und
-hauswirtschaftliche Berufsbildung (IKOLAB)
-vom 13.12.2006 (Stand 01.01.2007)
+vom 13.12.2006 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 88 Absatz 4 der Kantonsverfassung1) und Artikel 59 Absatz
-2 Buchstabe f des Gesetzes vom 14. Juni 2005 über die Berufsbildung, die
-Weiterbildung und die Berufsberatung (BerG)2),
+
+gestützt auf Artikel 88 Absatz 4 der Kantonsverfassung[^1] und Artikel 59 Absatz 2 Buchstabe f des Gesetzes vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerG)[^2],
+
 auf Antrag der Volkswirtschaftsdirektion und der Erziehungsdirektion,
+
 beschliesst:
-Art. 1
-1
-Der Kanton Bern tritt der unter der BSG-Nummer 439.51-1 veröffentlichten
-Vereinbarung vom 13. Dezember 2006 zwischen den Kantonen Bern und Jura
-zur Errichtung der interjurassischen Kommission für die land- und hauswirtschaftliche Berufsbildung bei.
-Art. 2
-1
-Dieser Beschluss tritt am 1. Januar 2007 in Kraft.
-Art. 3
-1
-Er ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 19933) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
 
-Bern, 13. Dezember 2006
+###### Art. 1
 
-1)
+<sup>1</sup> Der Kanton Bern tritt der unter der BSG-Nummer 439.51-1 veröffentlichten Vereinbarung vom 13. Dezember 2006 zwischen den Kantonen Bern und Jura zur Errichtung der interjurassischen Kommission für die land- und hauswirtschaftliche Berufsbildung bei.
 
-Im Namen des Regierungsrates
-Der Präsident: Luginbühl
-Der Staatsschreiber: Nuspliger
+<sup>2</sup> Die Änderung vom 5. November 2025 der Vereinbarung zwischen den Kantonen Bern und Jura zur Errichtung der interjurassischen Kommission für die land- und hauswirtschaftliche Berufsbildung (IKOLAB)[^3] wird genehmigt. \*
 
-BSG 101.1
-BSG 435.11
-3)
-BSG 103.1
-* Änderungstabellen am Schluss des Erlasses
-07-20
-2)
+###### Art. 2
 
-439.51
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2007 in Kraft.
 
-2
+###### Art. 3
+
+<sup>1</sup> Er ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993[^4] amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+
+Bern, 13. Dezember 2006 Im Namen des Regierungsrates Der Präsident: Luginbühl Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-13.12.2006
 
-Inkrafttreten
-01.01.2007
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-07-20
-
-3
-
-439.51
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 13.12.2006 | 01.01.2007 | Erlass | Erstfassung | 07-20 |
+| 05.11.2025 | 01.01.2026 | Art. 1 Abs. 2 | eingefügt | 25-093 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-13.12.2006
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.12.2006 | 01.01.2007 | Erstfassung | 07-20 |
+| Art. 1 Abs. 2 | 05.11.2025 | 01.01.2026 | eingefügt | 25-093 |
 
-Inkrafttreten
-01.01.2007
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-07-20
+[^1]: BSG 101.1
+[^2]: BSG 435.11
+[^3]: BSG 439.51-1
+[^4]: BSG 103.1
