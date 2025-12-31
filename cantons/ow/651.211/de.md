@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.211"
 title: "Ausführungsbestimmungen über die Fischerei"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/236852/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258576/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12874"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 651.211
 Ausführungsbestimmungen
 über die Fischerei
-vom 28. Oktober 2008 (Stand 1. Januar 2023)
+vom 28. Oktober 2008 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 1 Absatz 1 der Fischereiverordnung vom 18. Dezember 19971),
 beschliesst:
@@ -57,6 +57,11 @@ Der Sachkunde-Nachweis wird durch das Schweizer Sportfischerbrevet,
 den schweizerischen Sachkunde-Nachweis oder einen gleichwertigen
 Nachweis erbracht. Über die Gleichwertigkeit entscheidet das Amt für
 Landwirtschaft und Umwelt. *
+Art. 2a *
+1
+
+Das Patent wird als Patentkarte oder über die Patent-App Obwalden
+ausgestellt.
 Art. 3 *
 
 Örtlicher Geltungsbereich
@@ -104,16 +109,6 @@ Patentgebühren erhoben (Beträge in Fr.):
 a.
 Sarnerseepatent
 1 300.–
-b.
-Alpnacherseepatent
-1 100.–
-c. * …
-d.
-Stellvertretungspatent
-120.–
-e.
-Schonzeitbewilligung für Hecht und Felchenfang
-0.–
 3)
 
 2
@@ -121,7 +116,21 @@ Schonzeitbewilligung für Hecht und Felchenfang
 GDB 651.214
 
 651.211
+b.
+c. *
+d.
+e.
+
+Alpnacherseepatent
+…
+Stellvertretungspatent
+Schonzeitbewilligung für Hecht und Felchenfang
+
 Art. 6
+
+1 100.–
+120.–
+0.–
 
 b. Angelfischerei
 
@@ -192,15 +201,17 @@ Tageskarte Jugendliche und Kinder
 r.
 Seen (1 Tag)
 10.–
-8.
-Kollektiv-Tageskarte
-s.
-Seen oder Fliessgewässer pro Person
-10.–
-
 3
 
 651.211
+8.
+
+Kollektiv-Tageskarte
+s.
+Seen oder Fliessgewässer pro Person
+
+10.–
+
 2
 
 Für Personen mit Wohnsitz ausserhalb des Kantons, die nachweisen,
@@ -219,9 +230,8 @@ Seen
 d. * …
 3
 
-Zusätzlich zu den Patentgebühren wird ein Depot von Fr. 20.– für die
-Fischfangstatistik verlangt. Das Depot wird bei fristgerechter Abgabe der
-Statistik zurückerstattet.
+…*
+
 4. Fangausübung
 Art. 7
 
@@ -545,7 +555,17 @@ b.
 Fischpass und Entlastungsgerinne am Staudamm Wichelsee;
 c. * Höllbach in Lungern;
 d. * Umgehungsgerinne an der Kleinen Schliere unterhalb der Brücke
-A8.
+A8;
+e. * Umgehungsgerinne an der Grossen Melchaa (Rissmatt) im Melchtal.
+Art. 18a *
+
+Befristetes Schonrevier
+
+1
+
+In der Sarneraa zwischen der Brücke Schwanderstrasse und der Brücke
+A8 ist jegliches Fischen untersagt. Das Verbot gilt während den Wasserbauarbeiten an der Sarneraa zwischen Sarnersee und Wichelsee. Es wird
+nach Beendigung der Arbeiten aufgehoben.
 Art. 19
 
 Einführen und Einsetzen fremder Fische und Krebse
@@ -556,14 +576,48 @@ Das Einführen und Einsetzen fremder Fische und Krebse richtet sich
 nach den Bestimmungen der Bundesgesetzgebung über die Fischerei9).
 Bewilligungsgesuche sind mit einem begründeten Antrag an das Amt für
 Landwirtschaft und Umwelt einzureichen. *
+6a. Fischfangstatistik *
+Art. 19a *
+
+Führen der Statistik
+
+1
+
+Jede patentinhabende Person ist zur wahrheitsgetreuen Führung der
+Fangstatistik verpflichtet.
+2
+
+In die Fangstatistik müssen das Fangdatum, das Gewässer, die Fischart
+und die Anzahl der gefangenen Fische eingetragen werden.
+3
+
+Die behändigten Fische müssen sofort nach dem Fang mit Kugelschreiber oder Filzstift in die Patentkarte eingetragen oder in der Patent-App
+Obwalden erfasst werden.
+9)
+
+10
+
+SR 923.0 und 923.01
+
+651.211
+Art. 19b *
+
+Rückgabe der Statistik
+
+1
+
+Die Fangstatistik auf der Patentkarte oder in der Patent-App Obwalden
+ist bis spätestens 31. Januar des Folgejahres beim Amt für Landwirtschaft
+und Umwelt einzureichen. Bei nicht fristgerechter Einreichung werden die
+Säumigen gemahnt.
+2
+
+Wird die Fangstatistik bis Ende Februar nicht abgegeben, ist eine Verzugsgebühr von Fr. 100.– fällig.
 7. Schlussbestimmungen
 Art. 20
 
 Statistik
 
-1
-
-Jede patentinhabende Person ist gemäss den Ausführungsbestimmungen über die Fischfangstatistik10) zur wahrheitsgetreuen Führung und Abgabe der Fangstatistik verpflichtet.
 Art. 21
 
 Aufhebung bisherigen Rechts
@@ -571,25 +625,21 @@ Aufhebung bisherigen Rechts
 1
 
 Die Ausführungsbestimmungen über die Fischerei vom 3. Februar
-199811) werden aufgehoben.
+199810) werden aufgehoben.
 Art. 22
 
 Inkrafttreten
 
 1
 
-Diese Ausführungsbestimmungen treten, unter Vorbehalt der Genehmigung durch den Bund12), am 1. Januar 2009 in Kraft.
-9)
+Diese Ausführungsbestimmungen treten, unter Vorbehalt der Genehmigung durch den Bund11), am 1. Januar 2009 in Kraft.
+
 10)
 11)
-12)
 
-10
-
-SR 923.0 und 923.01
-GDB 651.213
 OGS 1999, 9, OGS 2002, 68, OGS 2006, 73
 Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 3. Dezember 2008
+11
 
 651.211
 Informationen zum Erlass
@@ -613,9 +663,12 @@ für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am
 (OGS 2019, 1),
 - Nachtrag vom 15. November 2022 (OGS 2022, 26), vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation
 (UVEK) genehmigt am 7. Dezember 2022, in Kraft seit 1. Januar 2023
-(OGS 2022, 32)
+(OGS 2022, 32),
+- Nachtrag vom 2. Dezember 2025 (OGS 2025, 30), vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation
+(UVEK) genehmigt am 21. Januar 2026 (OGS 2026, 005), in Kraft seit 1.
+Januar 2026
 
-11
+12
 
 651.211
 
@@ -821,7 +874,7 @@ geändert
 
 OGS 2014, 21
 
-12
+13
 
 651.211
 
@@ -976,8 +1029,28 @@ OGS 2018, 37
 OGS 2022, 26
 
 15.11.2022
+02.12.2025
+02.12.2025
+02.12.2025
 
 01.01.2023
+01.01.2026
+01.01.2026
+01.01.2026
+
+geändert
+eingefügt
+aufgehoben
+geändert
+
+OGS 2022, 26
+OGS 2025, 30
+OGS 2025, 30
+OGS 2025, 30
+
+02.12.2025
+
+01.01.2026
 
 Art. 13 Abs. 6,
 a., 1.
@@ -1015,12 +1088,62 @@ Art. 15 Abs. 3
 Art. 12 Abs. 1,
 a., 8.
 Art. 17 Abs. 4
+Art. 2a
+Art. 6 Abs. 3
+Art. 18 Abs. 1,
+d.
+Art. 18 Abs. 1,
+e.
 
-geändert
+eingefügt
 
-OGS 2022, 26
+OGS 2025, 30
 
-13
+14
+
+651.211
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+02.12.2025
+02.12.2025
+02.12.2025
+02.12.2025
+02.12.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+Art. 18a
+Titel 6a.
+Art. 19a
+Art. 19b
+Art. 20 Abs. 1
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+
+OGS 2025, 30
+OGS 2025, 30
+OGS 2025, 30
+OGS 2025, 30
+OGS 2025, 30
+
+15
 
 651.211
 
@@ -1039,6 +1162,7 @@ Erlass
 Art. 2
 Art. 2 Abs. 1, a.
 Art. 2 Abs. 2
+Art. 2a
 Art. 3
 Art. 4 Abs. 2
 Art. 5 Abs. 1, c.
@@ -1048,6 +1172,7 @@ Art. 6 Abs. 1,
 1., d1.
 Art. 6 Abs. 2,
 1., d.
+Art. 6 Abs. 3
 Art. 9 Abs. 2
 Art. 10 Abs. 1
 Art. 10 Abs. 1,
@@ -1072,13 +1197,12 @@ Art. 12 Abs. 1,
 a., 2.
 Art. 12 Abs. 1,
 a., 3.
-Art. 12 Abs. 1,
-a., 6.
 
 28.10.2008
 22.06.2010
 20.05.2014
 04.11.2014
+02.12.2025
 22.06.2010
 20.05.2014
 22.06.2010
@@ -1088,6 +1212,7 @@ a., 6.
 01.01.2011
 01.07.2014
 01.01.2015
+01.01.2026
 01.01.2011
 01.07.2014
 01.01.2011
@@ -1097,6 +1222,7 @@ Erstfassung
 totalrevidiert
 geändert
 geändert
+eingefügt
 totalrevidiert
 geändert
 aufgehoben
@@ -1106,6 +1232,7 @@ OGS 2008, 85
 OGS 2010, 38
 OGS 2014, 21
 OGS 2014, 49
+OGS 2025, 30
 OGS 2010, 38
 OGS 2014, 21
 OGS 2010, 38
@@ -1127,18 +1254,22 @@ aufgehoben
 
 OGS 2010, 38
 
+02.12.2025
 04.11.2014
 04.11.2014
 22.06.2010
 
+01.01.2026
 01.01.2015
 01.01.2015
 01.01.2011
 
+aufgehoben
 geändert
 geändert
 geändert
 
+OGS 2025, 30
 OGS 2014, 49
 OGS 2014, 49
 OGS 2010, 38
@@ -1223,15 +1354,7 @@ geändert
 
 OGS 2014, 21
 
-20.05.2014
-
-01.07.2014
-
-geändert
-
-OGS 2014, 21
-
-14
+16
 
 651.211
 
@@ -1245,6 +1368,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 12 Abs. 1,
+a., 6.
 Art. 12 Abs. 1,
 a., 7.
 Art. 12 Abs. 1,
@@ -1279,7 +1404,20 @@ Art. 18 Abs. 1,
 c.
 Art. 18 Abs. 1,
 d.
+Art. 18 Abs. 1,
+d.
+Art. 18 Abs. 1,
+e.
+Art. 18a
 Art. 19 Abs. 1
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
 
 20.05.2014
 
@@ -1417,15 +1555,73 @@ eingefügt
 
 OGS 2014, 21
 
-04.11.2014
+02.12.2025
 
-01.01.2015
+01.01.2026
 
 geändert
 
-OGS 2014, 49
+OGS 2025, 30
 
-15
+02.12.2025
+
+01.01.2026
+
+eingefügt
+
+OGS 2025, 30
+
+02.12.2025
+04.11.2014
+
+01.01.2026
+01.01.2015
+
+eingefügt
+geändert
+
+OGS 2025, 30
+OGS 2014, 49
+17
+
+651.211
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Titel 6a.
+Art. 19a
+Art. 19b
+Art. 20 Abs. 1
+
+02.12.2025
+02.12.2025
+02.12.2025
+02.12.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+
+OGS 2025, 30
+OGS 2025, 30
+OGS 2025, 30
+OGS 2025, 30
+
+18
 
 651.211
 Anhang zu den Ausführungsbestimmungen über die Fischerei
