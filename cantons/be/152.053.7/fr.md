@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.7"
 title: "Direktionsverordnung über die Berechtigungen der Wirtschafts-, Energie- und Umweltdirektion für die zentralen Personendatensammlungen"
 lang: "fr"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/253892/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257001/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33867"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance de Direction
 sur les droits d'accès aux fichiers centralisés de données personnelles
 délivrés par la Direction de l'économie, de l'énergie et de l'environnement
 (FDP OD DEEE)
-du 07.03.2022 (état au 01.10.2022)
+du 07.03.2022 (état au 01.01.2026)
 
 La Direction de l'économie, de l'énergie et de l'environnement du canton de
 Berne,
@@ -86,10 +86,12 @@ Tableau des modifications par date de décision
 Décision
 07.03.2022
 16.09.2022
+25.11.2025
 
 Entrée en vigueur
 01.03.2022
 01.10.2022
+01.01.2026
 
 Elément
 
@@ -99,12 +101,15 @@ Référence ROB
 
 Texte législatif
 Annexe 1
+Annexe 1
 
 première version
+Contenu modifié
 Contenu modifié
 
 22-024
 22-083
+25-138
 
 152.053.7
 
@@ -117,13 +122,16 @@ Décision
 
 Texte législatif
 Annexe 1
+Annexe 1
 
 07.03.2022
 16.09.2022
+25.11.2025
 
 Entrée en vigueur
 01.03.2022
 01.10.2022
+01.01.2026
 
 Modification
 
@@ -131,15 +139,16 @@ Référence ROB
 
 première version
 Contenu modifié
+Contenu modifié
 
 22-024
 22-083
+25-138
 
 But : vérifier si le lieu de domicile des personnes au
 chômage se trouve dans le canton de Berne (art. 85
 LACI3).
-1.1.2 Division Caisse de chômage (CCh) (personnel indemnités de chômage, indemnités en cas d’insolvabilité
-et finances)
+1.1.2 Division Caisse de chômage (personnel indemnités de chômage, indemnités en cas d’insolvabilité et finances)
 
 But : gérer une caisse publique de chômage conformément aux articles 77ss LACI et assumer les tâches
 d’exécution y relatives.
@@ -173,14 +182,14 @@ GERES1
 
 1.1 Collaboratrices et collaborateurs Demande de droits : direction de la division et suppléance
 
-1.1.1 Division ORP (accueil)
+1.1.1 Division Droit et services (accueil)
 
 X
 
 Art. 14 LCPD2, accès aux données personnelles
 bloquées
 
-Relation d’annonce (établissement, séjour,
+Relation d’ annonce (établissement, séjour,
 autre domicile)
 
 Statut des personnes (active, partie, décédée)
@@ -199,7 +208,8 @@ Historisation
 
 Droit de modification
 
-Profil standard 12 : saisie des documents d’identité et autres documents officiels
+Profil standard 12 : saisie des documents
+d’ identité et autres documents officiels
 
 Profil standard 11 : ménage
 
@@ -209,8 +219,9 @@ Profil standard 9 : lien parent/enfant
 
 Profil standard 6 : numéro SYMIC
 Profil standard 7 : mesures de protection de
-l’adulte
-Profil standard 8 : mesures de protection de l’enfant
+l’ adulte
+Profil standard 8 : mesures de protection de
+l’ enfant
 
 Profil standard 5 : droit des étrangers
 
@@ -218,7 +229,7 @@ Profil standard 4 : mouvement de population
 
 Profil standard 3 : état civil
 
-Profil standard 2 : lieu d’origine / nationalité
+Profil standard 2 : lieu d’ origine / nationalité
 
 Profil standard 1 : numéro AVS
 
@@ -228,7 +239,7 @@ Profil de base
 Annexe 1 à l’article 2, alinéa 2 FDP OD DEEE
 152.053.7-A1
 
-(état au 01.10.2022)
+(état au 01.01.2026)
 
 Réglementation de la DEEE des droits d'accès à la plateforme GERES
 
@@ -255,7 +266,7 @@ X
 Art. 14 LCPD, accès aux données personnelles
 bloquées
 
-Relation d’annonce (établissement, séjour,
+Relation d’ annonce (établissement, séjour,
 autre domicile)
 
 Statut des personnes (active, partie, décédée)
@@ -274,7 +285,8 @@ Historisation
 
 Droit de modification
 
-Profil standard 12 : saisie des documents d’identité et autres documents officiels
+Profil standard 12 : saisie des documents
+d’ identité et autres documents officiels
 
 Profil standard 11 : ménage
 
@@ -284,8 +296,9 @@ Profil standard 9 : lien parent/enfant
 
 Profil standard 6 : numéro SYMIC
 Profil standard 7 : mesures de protection de
-l’adulte
-Profil standard 8 : mesures de protection de l’enfant
+l’ adulte
+Profil standard 8 : mesures de protection de
+l’ enfant
 
 Profil standard 5 : droit des étrangers
 
@@ -293,7 +306,7 @@ Profil standard 4 : mouvement de population
 
 Profil standard 3 : état civil
 
-Profil standard 2 : lieu d’origine / nationalité
+Profil standard 2 : lieu d’ origine / nationalité
 
 Profil standard 1 : numéro AVS
 
@@ -344,7 +357,7 @@ X
 Art. 14 LCPD, accès aux données personnelles
 bloquées
 
-Relation d’annonce (établissement, séjour,
+Relation d’ annonce (établissement, séjour,
 autre domicile)
 
 Statut des personnes (active, partie, décédée)
@@ -363,7 +376,8 @@ Historisation
 
 Droit de modification
 
-Profil standard 12 : saisie des documents d’identité et autres documents officiels
+Profil standard 12 : saisie des documents
+d’ identité et autres documents officiels
 
 Profil standard 11 : ménage
 
@@ -373,8 +387,9 @@ Profil standard 9 : lien parent/enfant
 
 Profil standard 6 : numéro SYMIC
 Profil standard 7 : mesures de protection de
-l’adulte
-Profil standard 8 : mesures de protection de l’enfant
+l’ adulte
+Profil standard 8 : mesures de protection de
+l’ enfant
 
 Profil standard 5 : droit des étrangers
 
@@ -382,7 +397,7 @@ Profil standard 4 : mouvement de population
 
 Profil standard 3 : état civil
 
-Profil standard 2 : lieu d’origine / nationalité
+Profil standard 2 : lieu d’ origine / nationalité
 
 Profil standard 1 : numéro AVS
 
@@ -424,7 +439,7 @@ selon les annexes 1 et 2 O GERES
 Art. 14 LCPD, accès aux données personnelles
 bloquées
 
-Relation d’annonce (établissement, séjour,
+Relation d’ annonce (établissement, séjour,
 autre domicile)
 
 Statut des personnes (active, partie, décédée)
@@ -443,7 +458,8 @@ Historisation
 
 Droit de modification
 
-Profil standard 12 : saisie des documents d’identité et autres documents officiels
+Profil standard 12 : saisie des documents
+d’ identité et autres documents officiels
 
 Profil standard 11 : ménage
 
@@ -453,8 +469,9 @@ Profil standard 9 : lien parent/enfant
 
 Profil standard 6 : numéro SYMIC
 Profil standard 7 : mesures de protection de
-l’adulte
-Profil standard 8 : mesures de protection de l’enfant
+l’ adulte
+Profil standard 8 : mesures de protection de
+l’ enfant
 
 Profil standard 5 : droit des étrangers
 
@@ -462,7 +479,7 @@ Profil standard 4 : mouvement de population
 
 Profil standard 3 : état civil
 
-Profil standard 2 : lieu d’origine / nationalité
+Profil standard 2 : lieu d’ origine / nationalité
 
 Profil standard 1 : numéro AVS
 
@@ -499,7 +516,7 @@ X
 Art. 14 LCPD, accès aux données personnelles
 bloquées
 
-Relation d’annonce (établissement, séjour,
+Relation d’ annonce (établissement, séjour,
 autre domicile)
 
 Statut des personnes (active, partie, décédée)
@@ -518,7 +535,7 @@ Historisation
 
 Droit de modification
 
-Profil standard 12 : saisie des documents d’identité et autres documents officiels
+Profil standard 12 : saisie des documents d’ identité et autres documents officiels
 
 Profil standard 11 : ménage
 
@@ -528,8 +545,8 @@ Profil standard 9 : lien parent/enfant
 
 Profil standard 6 : numéro SYMIC
 Profil standard 7 : mesures de protection de
-l’adulte
-Profil standard 8 : mesures de protection de l’enfant
+l’ adulte
+Profil standard 8 : mesures de protection de l’ enfant
 
 Profil standard 5 : droit des étrangers
 
@@ -537,7 +554,7 @@ Profil standard 4 : mouvement de population
 
 Profil standard 3 : état civil
 
-Profil standard 2 : lieu d’origine / nationalité
+Profil standard 2 : lieu d’ origine / nationalité
 
 Profil standard 1 : numéro AVS
 
@@ -553,9 +570,11 @@ directs (ch. 3.1.1) et des améliorations structurelles
 Date de la version
 28.02.2022
 01.10.2022
+01.01.2026
 Date de l’avis
 02.03.2022
 09.09.2022
+21.11.2025
 X
 X
 X
@@ -579,7 +598,7 @@ selon les annexes 1 et 2 O GERES
 Art. 14 LCPD, accès aux données personnelles
 bloquées
 
-Relation d’annonce (établissement, séjour,
+Relation d’ annonce (établissement, séjour,
 autre domicile)
 
 Statut des personnes (active, partie, décédée)
@@ -596,7 +615,7 @@ Sexe
 
 Historisation
 
-Profil standard 12: saisie des documents d’identité et autres documents officiels
+Profil standard 12: saisie des documents d’ identité et autres documents officiels
 Droit de modification
 
 Profil standard 11 : ménage
@@ -604,8 +623,8 @@ Profil standard 11 : ménage
 Profil standard 10 : confession
 
 Profil standard 7 : mesures de protection de
-l’adulte
-Profil standard 8 : mesures de protection de l’enfant
+l’ adulte
+Profil standard 8 : mesures de protection de l’ enfant
 Profil standard 9 : lien parent/enfant
 
 Profil standard 6 : numéro SYMIC
@@ -616,7 +635,7 @@ Profil standard 4 : mouvement de population
 
 Profil standard 3 : état civil
 
-Profil standard 2 : lieu d’origine / nationalité
+Profil standard 2 : lieu d’ origine / nationalité
 
 Profil standard 1 : numéro AVS
 
