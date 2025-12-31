@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordinanza del 10 novembre 1993 sull'assicurazione militare (OAM)"
 short: "OAM"
 lang: "it"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20250601/it/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20250601-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’assicurazione militare
 
 (OAM)
 
-del 10 novembre 1993 (Stato 1° giugno 2025)
+del 10 novembre 1993 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -337,7 +337,7 @@ Il valore attuale della rendita viene calcolato fondandosi sull’importo annuo 
 
 ###### Art. 28a Premio per prestazioni in caso di malattia
 
-<sup>1</sup> Il premio mensile per le prestazioni in caso di malattia ammonta a 450 franchi.[^86]
+<sup>1</sup> Il premio mensile per le prestazioni in caso di malattia ammonta a 481 franchi.[^86]
 
 <sup>2</sup>
 
@@ -353,7 +353,7 @@ Per gli assicurati a titolo professionale, il cui stipendio rientra in una delle
 
 ###### Art. 28b[^88] Premio per prestazioni in caso di infortunio per gli assicurati dell’assicurazione di base facoltativa
 
-Per gli assicurati dell’assicurazione di base facoltativa (assicurati a titolo facoltativo), il supplemento al premio per le prestazioni in caso di malattia previsto per le prestazioni in caso di infortunio ammonta a 61 franchi al mese.
+Per gli assicurati dell’assicurazione di base facoltativa (assicurati a titolo facoltativo), il supplemento al premio per le prestazioni in caso di malattia previsto per le prestazioni in caso di infortunio ammonta a 79 franchi al mese.
 
 ###### Art. 28c Riscossione dei premi per gli assicurati a titolo professionale
 
@@ -589,9 +589,9 @@ La presente ordinanza entra in vigore il 1° gennaio 1994.
 [^83]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
 [^84]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
 [^85]: Introdotta dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345).
-[^86]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 660).
+[^86]: Nuovo testo giusta la cifra I dell’O del 12 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 763).
 [^87]: RS 172.220.111.3
-[^88]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 660).
+[^88]: Nuovo testo giusta la cifra I dell’O del 12 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 763).
 [^89]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
 [^90]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^91]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3937).
