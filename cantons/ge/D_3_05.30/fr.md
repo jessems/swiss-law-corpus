@@ -1,156 +1,83 @@
 ---
 jurisdiction: "GE"
 number: "D 3 05.30"
-title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l’année 2025 par les communes du canton de Genève"
+title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l’année 2026 par les communes du canton de Genève, à l’exception de la commune de Vernier"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/251444/fr"
+version: "2026-01-01"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_d3_05p30.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31022"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE D 3 05.30: Arrêté approuvant le nombre des centimes additionnels à percevoir pour l’année 2025 ...
+**Dernières modifications au 1<sup>er</sup> janvier 2026**
 
-Source SILGENEVE PUBLIC
+Arrêté approuvant le nombre des centimes additionnels à percevoir pour l’année 2026 par les communes du canton de Genève<br>(ArCA-2026)
 
-Refonte
+du 18 mars 2026
 
-Arrêté approuvant le nombre des
-centimes additionnels à
-percevoir pour l’année 2025 par
-les communes du canton de
-Genève
-(ArCA-2025)
-
-D 3 05.30
-
-du 12 mars 2025
-(Entrée en vigueur : 1er janvier 2025)
+(Entrée en vigueur : 1<sup>er</sup> janvier 2026)
 
 Le CONSEIL D’ÉTAT,
+
 vu l’article 113, alinéa 3, de la loi sur l’administration des communes, du 13 avril 1984,
+
 arrête :
-Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant
-comme suit le taux des centimes additionnels pour l’année 2025, sont approuvées :
-Communes
-Ville de Genève
-Aire-la-Ville
-Anières
-Avully
-Avusy
-Bardonnex
-Bellevue
-Bernex
-Carouge
-Cartigny
-Céligny
-Chancy
-Chêne-Bougeries
-Chêne-Bourg
-Choulex
-Collex-Bossy
-Collonge-Bellerive
-Cologny
-Confignon
-Corsier
-Dardagny
-Genthod
-Grand-Saconnex
-Gy
-Hermance
-Jussy
-Laconnex
-Lancy
 
-Taux
-45,49
-50
-31
-51
-50
-43
-39
-48
-40
-42
-33
-51
-32
-46
-40
-46
-28
-25
-46
-30
-48
-25
-44
-46
-42
-41
-44
-47
-Source SILGENEVE PUBLIC, 1
+Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l’année 2026, sont approuvées :
 
-rsGE D 3 05.30: Arrêté approuvant le nombre des centimes additionnels à percevoir pour l’année 2025 ...
-Communes
-Meinier
-Meyrin
-Onex
-Perly-Certoux
-Plan-les-Ouates
-Pregny-Chambésy
-Presinge
-Puplinge
-Russin
-Satigny
-Soral
-Thônex
-Troinex
-Vandœuvres
-Vernier
-Versoix
-Veyrier
+| **Communes** | **Taux** |
+|---|---|
+| Ville de Genève | 45,49 |
+| Aire-la-Ville | 50 |
+| Anières | 31 |
+| Avully | 51 |
+| Avusy | 49 |
+| Bardonnex | 43 |
+| Bellevue | 39 |
+| Bernex | 48 |
+| Carouge | 40 |
+| Cartigny | 42 |
+| Céligny | 33 |
+| Chancy | 51 |
+| Chêne-Bougeries | 32 |
+| Chêne-Bourg | 46 |
+| Choulex | 40 |
+| Collex-Bossy | 46 |
+| Collonge-Bellerive | 28 |
+| Cologny | 25 |
+| Confignon | 46 |
+| Corsier | 31 |
+| Dardagny | 48 |
+| Genthod | 25 |
+| Grand-Saconnex | 44 |
+| Gy | 46 |
+| Hermance | 42 |
+| Jussy | 41 |
+| Laconnex | 44 |
+| Lancy | 47 |
+| Meinier | 42 |
+| Meyrin | 42 |
+| Onex | 50,5 |
+| Perly-Certoux | 43 |
+| Plan-les-Ouates | 37 |
+| Pregny-Chambésy | 32 |
+| Presinge | 40 |
+| Puplinge | 49 |
+| Russin | 39 |
+| Satigny | 39 |
+| Soral | 44 |
+| Thônex | 44 |
+| Troinex | 40 |
+| Vandœuvres | 27 |
+| Vernier | 50<sup>[^1]</sup> |
+| Versoix | 45,5 |
+| Veyrier | 37 |
 
-RSG
+# Tableau des modifications
 
-Taux
-42
-42
-50,5
-43
-35
-32
-40
-49
-39
-39
-44
-44
-40
-27
-50
-45,5
-37
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| D 3 05.30 ACE approuvant le nombre des centimes additionnels à percevoir pour l’année 2026 par les communes du canton de Genève | 18.03.2026 | 01.01.2026 |
+| Modification et arrêté ultérieur : |  |  |
 
-Intitulé
-
-D 3 05.30 ACE approuvant le nombre des
-centimes additionnels à
-percevoir pour l’année 2025 par
-les communes du canton de
-Genève
-Modification : néant
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-12.03.2025
-
-01.01.2025
-
-Source SILGENEVE PUBLIC, 2
+[^1]: Vernier (adopté 19.08.2026, en vigueur 01.01.2026)
