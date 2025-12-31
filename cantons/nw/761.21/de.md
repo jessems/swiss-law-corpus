@@ -3,505 +3,239 @@ jurisdiction: "NW"
 number: "761.21"
 title: "Vollzugsverordnung zum Gesetz über die Angebote für Personen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/229495/de"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/761.21/versions/1455/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13609"
-format: "pdf"
+format: "lexwork"
 ---
 
 761.21
-Vollzugsverordnung
-zum Gesetz über die Angebote für Personen mit
-besonderen Betreuungsbedürfnissen
+
+Vollzugsverordnung<br>zum Gesetz über die Angebote für Personen mit besonderen Betreuungsbedürfnissen
+
 (Betreuungsverordnung, BetrV)
-vom 16. Dezember 2014 (Stand 1. Januar 2020)
+
+vom 16.12.2014 (Stand 01.01.2026)
 
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 2, 3,
-10, 11, 14, 22, 24, 33 und 39 des Gesetzes vom 22. Oktober 2014 über
-die Angebote für Personen mit besonderen Betreuungsbedürfnissen
-(Betreuungsgesetz, BetrG)1) und Art. 43 Abs. 2 des Gesetzes vom
-24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch, EG ZGB) 2),
+
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 2, 3, 10, 11, 14, 22, 24, 33 und 39 des Gesetzes vom 22. Oktober 2014 über die Angebote für Personen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz, BetrG)[^1] und Art. 43 Abs. 2 des Gesetzes vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch, EG ZGB)[^2],
+
 beschliesst:
-1 Allgemeine Bestimmungen
-§ 1
-
-Personen mit Behinderungen
-
-Als behindert gelten Personen, die aufgrund von Beeinträchtigungen
-körperlicher, sprachlicher, sensorischer, geistiger oder psychischer Art
-so stark beeinträchtigt sind, dass ihre Teilnahme an Bildung, Erwerbsleben oder Gesellschaft erschwert oder verunmöglicht ist.
-1
-
-§ 2
-
-Betreuungsangebote
-1. stationäre Einrichtungen für volljährige Personen
-
-Als gewerbsmässig im Sinne von Art. 3 Abs. 1 Ziff. 1 BetrG 3) gelten
-stationäre Betreuungsangebote, wenn die Betreuung und Unterkunft:
-1.
-mehr als zwei Betreuungsbedürftigen gewährt werden;
-2.
-über eine längere Zeitdauer angeboten werden;
-3.
-eine geschäftliche Tätigkeit des Leistungserbringers oder einer
-durch den Leistungserbringer beauftragten Person darstellen; und
-1
-
-NG 761.2
-NG 211.1
-3)
-NG 761.2
-1)
-2)
-
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-761.21
-4.
-
-gegen eine Entschädigung gewährt werden, die den Umfang einer Umtriebsentschädigung übersteigt.
-
-Werden den Betreuungsbedürftigen neben der Unterkunft ausschliesslich Verpflegungsmöglichkeiten angeboten, gilt dies nicht als Betreuung
-im Sinne von Art. 3 Abs. 1 Ziff. 1 BetrG4).
-2
-
-§ 3
-
-2. ambulante Hilfen
-
-Als ambulante Hilfen gemäss Art. 3 Abs. 1 Ziff. 6 BetrG 5) gelten
-Betreuungsangebote, die:
-1.
-geeignet sind, Platzierungen in stationären Betreuungseinrichtungen zu verhindern, zu ersetzen oder hinauszuzögern; oder
-2.
-den Zweck haben, den notwendigen Betreuungsbedarf abzuklären.
-1
-
-Als gewerbsmässig im Sinne von Art. 3 Abs. 1 Ziff. 6 BetrG 6) gelten
-ambulante Hilfen, wenn sie:
-1.
-über eine längere Zeitdauer angeboten werden;
-2.
-eine geschäftliche Tätigkeit des Leistungserbringers darstellen;
-und
-3.
-gegen eine Entschädigung gewährt werden, die den Umfang einer Umtriebsentschädigung übersteigt.
-2
-
-§ 4
-
-Organisation
-1. Regierungsrat
-
-Der Regierungsrat ist zuständig für:
-1.
-die Erstellung der mehrjährigen Angebotsplanung;
-2.
-die Anerkennung gemäss Art. 14 Abs. 1 Ziff. 2 BetrG 7);
-3.
-den Abschluss von Leistungsvereinbarungen gemäss Art. 16
-Abs. 1 Ziff. 2 BetrG8).
-1
-
-§ 5
-
-2. Direktion
-
-Die Direktion nimmt die Aufgaben der Verbindungsstelle gemäss der
-Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) 9) wahr.
-1
-
-NG 761.2
-NG 761.2
-6)
-NG 761.2
-7)
-NG 761.2
-8)
-NG 761.2
-9)
-NG 761.3
-4)
-5)
-
-2
-
-761.21
-Sie ist für alle Aufgaben zuständig, die in der Gesetzgebung keiner
-anderen Instanz zugewiesen sind.
-2
-
-Sie ist insbesondere zuständig für:
-1.
-die Aufsicht über die bewilligungs- und meldepflichtigen sowie die
-anerkannten Betreuungsangebote und die Einhaltung der Leistungsvereinbarungen;
-2.
-die Bewilligung von Betreuungsangeboten; vorbehalten bleibt
-Art. 10 Ziff. 1 BetrG10);
-3.
-die Anerkennung von Betreuungsangeboten der Familienpflege
-gemäss der Verordnung über die Aufnahme von Pflegekindern
-(Pflegekinderverordnung, PAVO)11);
-4.
-den Abschluss von Leistungsvereinbarungen bei der Familienpflege gemäss PAVO12);
-5.
-die Erteilung von Kostenübernahmegarantien für anerkannte
-Betreuungsangebote;
-6.
-die Anordnung der Rückerstattung kantonaler Beiträge;
-7.
-die Koordination der Inkassohilfe gemäss § 13 Abs. 3.
-3
-
-§ 6
-
-3. Amt
-
-Das Amt ist für die Bewilligung der Familienpflege gemäss PAVO 13) zuständig.
-1
-
-2 Bewilligung und Anerkennung
-§ 7
-
-Gesuch
-
-Die Leistungserbringer haben das Gesuch um Bewilligung oder Anerkennung eines Betreuungsangebotes bei der Direktion beziehungsweise beim Amt einzureichen.
-1
-
-Dem Gesuch sind insbesondere beizulegen:
-1.
-Angaben zur Organisation des Trägers;
-2.
-die Personalien und Angaben zur beruflichen Qualifikation der für
-die Betriebsführung verantwortlichen Person;
-3.
-Angaben zur Anzahl des Personals und dessen beruflicher Qualifikation;
-4.
-Angaben zum Umfang der Leistungen;
-2
-
-NG 761.2
-SR 211.222.338
-12)
-SR 211.222.338
-13)
-SR 211.222.338
-10)
-11)
-
-3
-
-761.21
-5.
-6.
-7.
-8.
-9.
-
-Angaben zur Auslastung des Angebotes;
-das Betreuungs- und Raumkonzept;
-die Betriebsrechnung der letzten beiden Jahre;
-das Budget des laufenden Jahres; und
-bei ausserkantonalen Einrichtungen die Bewilligung des Standortkantons.
-
-Die für die Bewilligung oder Anerkennung zuständige Instanz kann bei
-Bedarf weitere Unterlagen einfordern.
-3
 
-§ 8
-
-Prüfung des Gesuchs
+# 1 Allgemeine Bestimmungen
 
-Die für die Bewilligung oder Anerkennung zuständige Instanz prüft das
-Gesuch auf Vollständigkeit und Richtigkeit.
-1
+###### § 1 Personen mit Behinderungen
 
-Ist das Gesuch unvollständig oder sind die Voraussetzungen für die
-Bewilligung oder Anerkennung nicht erfüllt, ist den Gesuchstellenden
-eine Frist zur Behebung der Mängel anzusetzen.
-2
+<sup>1</sup> Als behindert gelten Personen, die aufgrund von Beeinträchtigungen körperlicher, sprachlicher, sensorischer, geistiger oder psychischer Art so stark beeinträchtigt sind, dass ihre Teilnahme an Bildung, Erwerbsleben oder Gesellschaft erschwert oder verunmöglicht ist.
 
-Die Aufforderung ist mit der Androhung zu versehen, dass auf das Gesuch nicht eingetreten werde, wenn die Verbesserung nicht fristgerecht
-erfolgt.
-3
+###### § 2 Betreuungsangebote 1. stationäre Einrichtungen für volljährige Personen
 
-Die für die Bewilligung oder Anerkennung zuständige Instanz tritt auf
-das Gesuch unter Kostenfolge zulasten der gesuchsstellenden Person
-nicht ein, wenn der Mangel nicht fristgerecht behoben worden ist.
-4
+<sup>1</sup> Als gewerbsmässig im Sinne von Art. 3 Abs. 1 Ziff. 1 BetrG[^3] gelten stationäre Betreuungsangebote, wenn die Betreuung und Unterkunft:
 
-§ 9
+- 1. mehr als zwei Betreuungsbedürftigen gewährt werden;
+- 2. über eine längere Zeitdauer angeboten werden;
+- 3. eine geschäftliche Tätigkeit des Leistungserbringers oder einer durch den Leistungserbringer beauftragten Person darstellen; und
+- 4. gegen eine Entschädigung gewährt werden, die den Umfang einer Umtriebsentschädigung übersteigt.
 
-Inhalt der Bewilligung
+<sup>2</sup> Werden den Betreuungsbedürftigen neben der Unterkunft ausschliesslich Verpflegungsmöglichkeiten angeboten, gilt dies nicht als Betreuung im Sinne von Art. 3 Abs. 1 Ziff. 1 BetrG[^4].
 
-In der Bewilligung sind insbesondere zu bezeichnen:
-1.
-der Umfang der Leistungen;
-2.
-die Räumlichkeiten, in denen das Betreuungsangebot geleistet
-werden darf; und
-3.
-das zahlenmässige Verhältnis zwischen Personal und betreuten
-Personen.
-1
+###### § 3 2. ambulante Hilfen
 
-3 Kostenübernahme
-§ 10
+<sup>1</sup> Als ambulante Hilfen gemäss Art. 3 Abs. 1 Ziff. 6 BetrG[^5] gelten Betreuungsangebote, die:
 
-Gesuch
+- 1. geeignet sind, Platzierungen in stationären Betreuungseinrichtungen zu verhindern, zu ersetzen oder hinauszuzögern; oder
+- 2. den Zweck haben, den notwendigen Betreuungsbedarf abzuklären.
 
-Das Gesuch um Kostenübernahme ist durch die betreuungsbedürftige
-Person beziehungsweise deren gesetzliche beziehungsweise bevollmächtigte Vertretung oder den Leistungserbringer bei der Direktion einzureichen.
-1
+<sup>2</sup> Als gewerbsmässig im Sinne von Art. 3 Abs. 1 Ziff. 6 BetrG[^6] gelten ambulante Hilfen, wenn sie:
 
-4
+- 1. über eine längere Zeitdauer angeboten werden;
+- 2. eine geschäftliche Tätigkeit des Leistungserbringers darstellen; und
+- 3. gegen eine Entschädigung gewährt werden, die den Umfang einer Umtriebsentschädigung übersteigt.
 
-761.21
-Ist ein Kindes- oder Erwachsenenschutzverfahren hängig, ist die Kindes- und Erwachsenenschutzbehörde zur Gesuchseinreichung berechtigt.
-2
+###### § 4 Organisation 1. Regierungsrat
 
-§ 11
+<sup>1</sup> Der Regierungsrat ist zuständig für:
 
-Eigenleistung
+- 1. die Erstellung der mehrjährigen Angebotsplanung;
+- 2. die Anerkennung gemäss Art. 14 Abs. 1 Ziff. 2 BetrG[^7];
+- 3. den Abschluss von Leistungsvereinbarungen gemäss Art. 16 Abs. 1 Ziff. 2 BetrG[^8].
 
-Die Höhe der Eigenleistung richtet sich nach dem Anhang dieser Verordnung.
-1
+###### § 5 2. Direktion
 
-§ 12
+<sup>1</sup> Die Direktion nimmt die Aufgaben der Verbindungsstelle gemäss der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE)[^9] wahr.
 
-Kostenübernahmegarantie
+<sup>2</sup> Sie ist für alle Aufgaben zuständig, die in der Gesetzgebung keiner anderen Instanz zugewiesen sind.
 
-Sind die Voraussetzungen für eine Kostenübernahme durch den
-Kanton erfüllt, hat die Direktion mittels Verfügung eine Kostenübernahmegarantie zu gewähren.
-1
+<sup>3</sup> Sie ist insbesondere zuständig für:
 
-§ 13
+- 1. die Aufsicht über die bewilligungs- und meldepflichtigen sowie die anerkannten Betreuungsangebote und die Einhaltung der Leistungsvereinbarungen;
+- 2. die Bewilligung von Betreuungsangeboten; vorbehalten bleibt Art. 10 Ziff. 1 BetrG[^10];
+- 3. die Anerkennung von Betreuungsangeboten der Familienpflege gemäss der Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO)[^11];
+- 4. den Abschluss von Leistungsvereinbarungen bei der Familienpflege gemäss PAVO[^12];
+- 5. die Erteilung von Kostenübernahmegarantien für anerkannte Betreuungsangebote;
+- 6. die Anordnung der Rückerstattung kantonaler Beiträge;
+- 7. die Koordination der Inkassohilfe gemäss § 13 Abs. 3.
 
-Inkasso der Eigenleistung, Inkassohilfe
+###### § 6 3. Amt
 
-Der Leistungserbringer stellt den Betreuungsbedürftigen die Eigenleistung monatlich in Rechnung; er hat eine Zahlungsfrist von mindestens
-20 Tagen anzusetzen.
-1
+<sup>1</sup> Das Amt ist für die Bewilligung der Familienpflege gemäss PAVO[^13] zuständig.
 
-Bleiben nach Ablauf der Zahlungsfrist die Überweisungen durch die
-Betreuungsbedürftigen aus, hat der Leistungserbringer die Betreuungsbedürftigen zu mahnen.
-2
+# 2 Bewilligung und Anerkennung
 
-Erfolgt nach zweimaliger Mahnung keine Überweisung, hat die für die
-wirtschaftliche Sozialhilfe gemäss der Sozialhilfegesetzgebung zuständige Gemeinde die Eigenleistung zu bevorschussen; der Leistungserbringer hat das Gesuch um Bevorschussung bei der Direktion einzureichen.
-3
+###### § 7 Gesuch
 
-§ 14
+<sup>1</sup> Die Leistungserbringer haben das Gesuch um Bewilligung oder Anerkennung eines Betreuungsangebotes bei der Direktion beziehungsweise beim Amt einzureichen.
 
-Anpassung
+<sup>2</sup> Dem Gesuch sind insbesondere beizulegen:
 
-Ändern sich die Verhältnisse, hat die Direktion die Kostenübernahmegarantie anzupassen.
-1
+- 1. Angaben zur Organisation des Trägers;
+- 2. die Personalien und Angaben zur beruflichen Qualifikation der für die Betriebsführung verantwortlichen Person;
+- 3. Angaben zur Anzahl des Personals und dessen beruflicher Qualifikation;
+- 4. Angaben zum Umfang der Leistungen;
+- 5. Angaben zur Auslastung des Angebotes;
+- 6. das Betreuungs- und Raumkonzept;
+- 7. die Betriebsrechnung der letzten beiden Jahre;
+- 8. das Budget des laufenden Jahres; und
+- 9. bei ausserkantonalen Einrichtungen die Bewilligung des Standortkantons.
 
-4 Investitionsdarlehen
-§ 15
-1
+<sup>3</sup> Die für die Bewilligung oder Anerkennung zuständige Instanz kann bei Bedarf weitere Unterlagen einfordern.
 
-Gesuch
+###### § 8 Prüfung des Gesuchs
 
-Das Gesuch um Investitionsdarlehen ist bei der Direktion einzureichen.
+<sup>1</sup> Die für die Bewilligung oder Anerkennung zuständige Instanz prüft das Gesuch auf Vollständigkeit und Richtigkeit.
 
-Dem Gesuch sind insbesondere die Baugesuchsunterlagen und ein
-Kostenvoranschlag beizulegen; die Direktion kann weitere Unterlagen
-einfordern.
-2
-
-5
-
-761.21
-§ 16
+<sup>2</sup> Ist das Gesuch unvollständig oder sind die Voraussetzungen für die Bewilligung oder Anerkennung nicht erfüllt, ist den Gesuchstellenden eine Frist zur Behebung der Mängel anzusetzen.
 
-Auszahlung
-
-Die Direktion veranlasst die Auszahlung des Investitionsdarlehens
-nach Abschluss der Bauarbeiten; sie kann auf Gesuch hin entsprechend
-dem Fortschreiten der Bauarbeiten aufgrund von Zwischenabrechnungen die teilweise Auszahlung des Darlehens bewilligen.
-1
+<sup>3</sup> Die Aufforderung ist mit der Androhung zu versehen, dass auf das Gesuch nicht eingetreten werde, wenn die Verbesserung nicht fristgerecht erfolgt.
 
-Der Leistungserbringer hat nach dem Abschluss der Bauarbeiten der
-Direktion eine detaillierte Bauabrechnung und die Ausführungspläne
-einzureichen.
-2
+<sup>4</sup> Die für die Bewilligung oder Anerkennung zuständige Instanz tritt auf das Gesuch unter Kostenfolge zulasten der gesuchsstellenden Person nicht ein, wenn der Mangel nicht fristgerecht behoben worden ist.
 
-Die Direktion ist berechtigt, vor der Auszahlung des Investitionsdarlehens vom Leistungserbringer Auskünfte und Unterlagen wie Rechnungs- und Zahlungsausweise zu verlangen.
-3
+###### § 9 Inhalt der Bewilligung
 
-5 Schlussbestimmungen
-§ 17
+<sup>1</sup> In der Bewilligung sind insbesondere zu bezeichnen:
 
-Änderung der Gesundheitsverordnung
+- 1. der Umfang der Leistungen;
+- 2. die Räumlichkeiten, in denen das Betreuungsangebot geleistet werden darf; und
+- 3. das zahlenmässige Verhältnis zwischen Personal und betreuten Personen.
 
-Die Vollzugsverordnung vom 3. Februar 2009 zum Gesundheitsgesetz
-(Gesundheitsverordnung, GesV)14) wird wie folgt geändert: …
-1
+# 3 Kostenübernahme
 
-§ 18
-1
+###### § 10 Gesuch
 
-Inkrafttreten
+<sup>1</sup> Das Gesuch um Kostenübernahme ist durch die betreuungsbedürftige Person beziehungsweise deren gesetzliche beziehungsweise bevollmächtigte Vertretung oder den Leistungserbringer bei der Direktion einzureichen.
 
-Diese Verordnung tritt am 1. Januar 2015 in Kraft.
+<sup>2</sup> Ist ein Kindes- oder Erwachsenenschutzverfahren hängig, ist die Kindes- und Erwachsenenschutzbehörde zur Gesuchseinreichung berechtigt.
 
-A1 Anhang: Eigenleistungen gemäss Art. 24 Betreuungsgesetz
-§ A1-1
+###### § 11 Eigenleistung
 
-Bei stationären Betreuungsangeboten
+<sup>1</sup> Die Höhe der Eigenleistung richtet sich nach dem Anhang dieser Verordnung.
 
-Die Betreuungsbedürftigen haben für stationäre Betreuungsangebote
-zwingend eine Eigenleistung gemäss Art. 24 BetrG15) zu erbringen.
-1
+###### § 12 Kostenübernahmegarantie
 
-Die Eigenleistung beträgt bei stationären Betreuungsangeboten:
-1. * bei Bezügerinnen und Bezügern von Invalidenrenten Fr. 133.– je
-Tag;
-2.
-bei minderjährigen Personen Fr. 700.– je Monat;
-3. * bei kranken Personen mit einem besonders grossen Betreuungsaufwand gemäss Art. 2 Abs. 1 Ziff. 4 BetrG16) Fr. 20.– je Tag;
-4.
-bei weiteren Personen Fr. 80.– je Tag.
-2
+<sup>1</sup> Sind die Voraussetzungen für eine Kostenübernahme durch den Kanton erfüllt, hat die Direktion mittels Verfügung eine Kostenübernahmegarantie zu gewähren.
 
-NG 711.11
-NG 761.2
-16)
-NG 761.2
-14)
-15)
+###### § 13 Inkasso der Eigenleistung, Inkassohilfe
 
-6
+<sup>1</sup> Der Leistungserbringer stellt den Betreuungsbedürftigen die Eigenleistung monatlich in Rechnung; er hat eine Zahlungsfrist von mindestens 20 Tagen anzusetzen.
 
-761.21
-Als stationäre Betreuungsangebote gelten insbesondere Wohnheime,
-Kinderheime, Internate, Pflegefamilien und Demenzabteilungen.
-3
+<sup>2</sup> Bleiben nach Ablauf der Zahlungsfrist die Überweisungen durch die Betreuungsbedürftigen aus, hat der Leistungserbringer die Betreuungsbedürftigen zu mahnen.
 
-Der Kostenanteil der Gemeinde gemäss Art. 43 Abs. 2 EG ZGB 17) richtet sich nach Abs. 2 Ziff. 4.
-4
+<sup>3</sup> Erfolgt nach zweimaliger Mahnung keine Überweisung, hat die für die wirtschaftliche Sozialhilfe gemäss der Sozialhilfegesetzgebung zuständige Gemeinde die Eigenleistung zu bevorschussen; der Leistungserbringer hat das Gesuch um Bevorschussung bei der Direktion einzureichen.
 
-§ A1-2
+###### § 14 Anpassung
 
-Bei ambulanten Betreuungsangeboten
+<sup>1</sup> Ändern sich die Verhältnisse, hat die Direktion die Kostenübernahmegarantie anzupassen.
 
-Die Eigenleistungen der Betreuungsbedürftigen gemäss Art. 24
-BetrG18) betragen bei ambulanten Betreuungsangeboten:
-1.
-für den Aufenthalt in einer Tagesstätte oder vergleichbaren Einrichtungen Fr. 45.– je Tag;
-2.
-für ambulante Hilfen, wie insbesondere die ambulante Familienunterstützung, Fr. 25.– je Tag.
-1
+# 4 Investitionsdarlehen
 
-Für die weiteren anerkannten, ambulanten Betreuungsangebote, wie
-insbesondere für Hilfeleistungen gemäss Art. 42 des Bundesgesetzes
-über die Invalidenversicherung (IVG)19), für begleitetes Wohnen gemäss
-Art. 108bis der Verordnung über die Invalidenversicherung (IVV) 20) oder
-für den Aufenthalt in einer Werkstätte, haben die Betreuungsbedürftigen
-keine Eigenleistung zu erbringen; vorbehalten bleiben abweichende Bestimmungen in der eidgenössischen oder kantonalen Gesetzgebung.
-2
+###### § 15 Gesuch
 
-NG 211.1
-NG 761.2
-19)
-SR 831.20
-20)
-SR 831.201
-17)
-18)
+<sup>1</sup> Das Gesuch um Investitionsdarlehen ist bei der Direktion einzureichen.
 
-7
+<sup>2</sup> Dem Gesuch sind insbesondere die Baugesuchsunterlagen und ein Kostenvoranschlag beizulegen; die Direktion kann weitere Unterlagen einfordern.
 
-761.21
-Änderungstabelle - Nach Beschluss
-Beschluss
+###### § 16 Auszahlung
 
-Inkrafttreten
+<sup>1</sup> Die Direktion veranlasst die Auszahlung des Investitionsdarlehens nach Abschluss der Bauarbeiten; sie kann auf Gesuch hin entsprechend dem Fortschreiten der Bauarbeiten aufgrund von Zwischenabrechnungen die teilweise Auszahlung des Darlehens bewilligen.
 
-Element
+<sup>2</sup> Der Leistungserbringer hat nach dem Abschluss der Bauarbeiten der Direktion eine detaillierte Bauabrechnung und die Ausführungspläne einzureichen.
 
-Änderung
+<sup>3</sup> Die Direktion ist berechtigt, vor der Auszahlung des Investitionsdarlehens vom Leistungserbringer Auskünfte und Unterlagen wie Rechnungs- und Zahlungsausweise zu verlangen.
 
-Fundstelle
+# 5 Schlussbestimmungen
 
-16.12.2014
+###### § 17 Änderung der Gesundheitsverordnung
 
-01.01.2015
+<sup>1</sup> Die Vollzugsverordnung vom 3. Februar 2009 zum Gesundheitsgesetz (Gesundheitsverordnung, GesV)[^14] wird wie folgt geändert: …
 
-Erlass
+###### § 18 Inkrafttreten
 
-Erstfassung
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2015 in Kraft.
+
+# A1 Anhang: Eigenleistungen gemäss Art. 24 Betreuungsgesetz
+
+###### § A1-1 Bei stationären Betreuungsangeboten
+
+<sup>1</sup> Die Betreuungsbedürftigen haben für stationäre Betreuungsangebote zwingend eine Eigenleistung gemäss Art. 24 BetrG[^15] zu erbringen.
+
+<sup>2</sup> Die Eigenleistung beträgt bei stationären Betreuungsangeboten:
+
+- 1. \* bei Bezügerinnen und Bezügern von Invalidenrenten Fr. 140.– je Tag;
+- 2. bei minderjährigen Personen Fr. 700.– je Monat;
+- 3. \* bei kranken Personen mit einem besonders grossen Betreuungsaufwand gemäss Art. 2 Abs. 1 Ziff. 4 BetrG[^16] Fr. 20.– je Tag;
+- 4. bei weiteren Personen Fr. 80.– je Tag.
+
+<sup>3</sup> Als stationäre Betreuungsangebote gelten insbesondere Wohnheime, Kinderheime, Internate, Pflegefamilien und Demenzabteilungen.
+
+<sup>4</sup> Der Kostenanteil der Gemeinde gemäss Art. 43 Abs. 2 EG ZGB[^17] richtet sich nach Abs. 2 Ziff. 4.
+
+###### § A1-2 Bei ambulanten Betreuungsangeboten
+
+<sup>1</sup> Die Eigenleistungen der Betreuungsbedürftigen gemäss Art. 24 BetrG[^18] betragen bei ambulanten Betreuungsangeboten:
+
+- 1. für den Aufenthalt in einer Tagesstätte oder vergleichbaren Einrichtungen Fr. 45.– je Tag;
+- 2. für ambulante Hilfen, wie insbesondere die ambulante Familienunterstützung, Fr. 25.– je Tag.
+
+<sup>2</sup> Für die weiteren anerkannten, ambulanten Betreuungsangebote, wie insbesondere für Hilfeleistungen gemäss Art. 42 des Bundesgesetzes über die Invalidenversicherung (IVG)[^19], für begleitetes Wohnen gemäss Art. 108<sup>bis</sup> der Verordnung über die Invalidenversicherung (IVV)[^20] oder für den Aufenthalt in einer Werkstätte, haben die Betreuungsbedürftigen keine Eigenleistung zu erbringen; vorbehalten bleiben abweichende Bestimmungen in der eidgenössischen oder kantonalen Gesetzgebung.
 
 A 2014, 2365
 
-24.09.2018
+# Änderungstabelle - Nach Beschluss
 
-01.01.2019
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.12.2014 | 01.01.2015 | Erlass | Erstfassung | A 2014, 2365 |
+| 24.09.2018 | 01.01.2019 | § A1-1 Abs. 2, 3. | geändert | A 2018, 1662 |
+| 29.10.2019 | 01.01.2020 | § A1-1 Abs. 2, 1. | geändert | A 2019, 1898 |
+| 16.12.2025 | 01.01.2026 | § A1-1 Abs. 2, 1. | geändert | 2025-056 |
 
-§ A1-1 Abs. 2, 3.
+# Änderungstabelle - Nach Artikel
 
-geändert
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | A 2014, 2365 |
+| § A1-1 Abs. 2, 1. | 29.10.2019 | 01.01.2020 | geändert | A 2019, 1898 |
+| § A1-1 Abs. 2, 1. | 16.12.2025 | 01.01.2026 | geändert | 2025-056 |
+| § A1-1 Abs. 2, 3. | 24.09.2018 | 01.01.2019 | geändert | A 2018, 1662 |
 
-A 2018, 1662
-
-29.10.2019
-
-01.01.2020
-
-§ A1-1 Abs. 2, 1.
-
-geändert
-
-A 2019, 1898
-
-8
-
-761.21
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-16.12.2014
-
-01.01.2015
-
-Erstfassung
-
-A 2014, 2365
-
-§ A1-1 Abs. 2, 1.
-
-29.10.2019
-
-01.01.2020
-
-geändert
-
-A 2019, 1898
-
-§ A1-1 Abs. 2, 3.
-
-24.09.2018
-
-01.01.2019
-
-geändert
-
-A 2018, 1662
-
-9
+[^1]: NG 761.2
+[^2]: NG 211.1
+[^3]: NG 761.2
+[^4]: NG 761.2
+[^5]: NG 761.2
+[^6]: NG 761.2
+[^7]: NG 761.2
+[^8]: NG 761.2
+[^9]: NG 761.3
+[^10]: NG 761.2
+[^11]: SR 211.222.338
+[^12]: SR 211.222.338
+[^13]: SR 211.222.338
+[^14]: NG 711.11
+[^15]: NG 761.2
+[^16]: NG 761.2
+[^17]: NG 211.1
+[^18]: NG 761.2
+[^19]: SR 831.20
+[^20]: SR 831.201
