@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/6/2"
 title: "Verordnung zum Gesetz über die musikalische Bildung"
 lang: "de"
-version: "2022-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/6/2/versions/2330/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/6/2/versions/2593/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34009"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über die musikalische Bildung
 
 (Musikschulverordnung, MSV)
 
-Vom 28.06.2022 (Stand 01.08.2022)
+Vom 28.06.2022 (Stand 01.01.2026)
 
 Der Regierungsrat,
 
@@ -30,6 +30,12 @@ erlässt:
 <sup>1</sup> Diese Verordnung führt die gesetzlichen Bestimmungen zum Musikschulunterricht weiter aus.
 
 <sup>2</sup> Sie regelt insbesondere den beitragsberechtigten Musikschulunterricht, die Beitragsleistungen des Kantons sowie die Aufsicht über die Anbieterinnen und Anbieter von Musikschulunterricht (Musikschulen).
+
+###### Art. 1a \* Zuständigkeiten
+
+<sup>1</sup> Das Departement Bildung und Kultur ist das zuständige Departement.
+
+<sup>2</sup> Die Hauptabteilung Kultur ist die zuständige Hauptabteilung.
 
 # 2. Musikschulunterricht
 
@@ -61,6 +67,8 @@ erlässt:
 - b. zur Förderung einer besonderen Begabung.
 
 <sup>3</sup> Der Regierungsrat legt den beitragsberechtigten Unterricht nach Absatz 2 Buchstabe b in den Leistungsvereinbarungen mit den Musikschulen fest.
+
+<sup>4</sup> Für die Begabtenförderung nach der eidgenössischen Gesetzgebung gilt die Verordnung des EDI über das Förderungskonzept zum Programm «Junge Talente Musik»[^2]. Das Departement regelt das Weitere. Es besteht kein Rechtsanspruch auf die Beiträge. \*
 
 ###### Art. 5 Qualität
 
@@ -136,11 +144,11 @@ erlässt:
 
 ###### Art. 13 Abrechnungsverfahren
 
-<sup>1</sup> Die Musikschulen reichen der zuständigen Fachstelle bis Ende August ihre Daten für das vergangene Schuljahr ein.
+<sup>1</sup> Die Musikschulen reichen der zuständigen Hauptabteilung bis Ende August ihre Daten für das vergangene Schuljahr ein. \*
 
 <sup>2</sup> Die Ausrichtung der Beitragspauschalen erfolgt auf Basis der gemeldeten Daten.
 
-<sup>3</sup> Die Fachstelle kann Akontozahlungen leisten, wenn dies zur Sicherung der Liquidität der Musikschulen erforderlich ist.
+<sup>3</sup> Die Hauptabteilung kann Akontozahlungen leisten, wenn dies zur Sicherung der Liquidität der Musikschulen erforderlich ist. \*
 
 ###### Art. 14 Aufsicht
 
@@ -173,11 +181,20 @@ SBE 2022 37
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 28.06.2022 | 01.08.2022 | Erlass | Erstfassung | SBE 2022 37 |
+| 30.09.2025 | 01.01.2026 | Art. 1a | eingefügt | SBE 2025 33 |
+| 30.09.2025 | 01.01.2026 | Art. 4 Abs. 4 | eingefügt | SBE 2025 33 |
+| 30.09.2025 | 01.01.2026 | Art. 13 Abs. 1 | geändert | SBE 2025 33 |
+| 30.09.2025 | 01.01.2026 | Art. 13 Abs. 3 | geändert | SBE 2025 33 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.06.2022 | 01.08.2022 | Erstfassung | SBE 2022 37 |
+| Art. 1a | 30.09.2025 | 01.01.2026 | eingefügt | SBE 2025 33 |
+| Art. 4 Abs. 4 | 30.09.2025 | 01.01.2026 | eingefügt | SBE 2025 33 |
+| Art. 13 Abs. 1 | 30.09.2025 | 01.01.2026 | geändert | SBE 2025 33 |
+| Art. 13 Abs. 3 | 30.09.2025 | 01.01.2026 | geändert | SBE 2025 33 |
 
 [^1]: GS IV B/6/1
+[^2]: SR 442.133
