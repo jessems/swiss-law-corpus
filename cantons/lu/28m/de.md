@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "28m"
 title: "Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle"
 lang: "de"
-version: "2025-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/28m/versions/4355/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/28m/versions/4577/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11656"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle
 
-vom 15.06.2007 (Stand 01.01.2025)
+vom 15.06.2007 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -74,7 +74,7 @@ beschliesst:
 <sup>1</sup> Der Statistikrat ist das oberste Organ der Lustat. Er ist verantwortlich für die strategische Führung im Rahmen der gesetzlichen Vorgaben und der Eignerstrategie des Regierungsrates. Der Statistikrat \*
 
 - a. \* stellt dem Regierungsrat Antrag auf Veränderung und auf Bezug des Dotationskapitals,
-- b. wählt den Direktor oder die Direktorin und übt die Aufsicht aus,
+- b. \* stellt den Direktor oder die Direktorin an und übt die Aufsicht aus,
 - c. \* erarbeitet nach den Vorgaben von § 11 des Statistikgesetzes das Mehrjahresprogramm für die Aufgaben der kantonalen Statistik,
 - d. \* erarbeitet das Mehrjahresprogramm für die Aufgaben bei der Registerharmonisierung und der Führung der kantonalen Register,
 - e. \* schliesst die Leistungsvereinbarungen mit dem Regierungsrat und dem Finanzdepartement ab,
@@ -91,7 +91,7 @@ beschliesst:
 - a. stellt die Betriebsführung nach anerkannten betriebswirtschaftlichen Grundsätzen sicher,
 - b. stellt die Einhaltung des Statistikgesetzes sicher, insbesondere die fachliche Unabhängigkeit,
 - c. trägt die Verantwortung für die Festlegung der statistischen Methoden, Standards und Verfahren sowie für den Inhalt und den Zeitplan der statistischen Veröffentlichungen,
-- d. wählt die Mitarbeiterinnen und Mitarbeiter,
+- d. \* stellt die Mitarbeiterinnen und Mitarbeiter an,
 - e. führt alle weiteren Geschäfte, die keinen anderen Organen übertragen sind.
 
 <sup>2</sup> Der Direktor oder die Direktorin hat direkten Zugang zu den Verwaltungsstellen des Kantons.
@@ -199,10 +199,12 @@ G 2007 208
 | § 4 Abs. 1 | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
 | § 5 Abs. 1 | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
 | § 5 Abs. 1, a. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 5 Abs. 1, b. | 18.11.2025 | 01.01.2026 | geändert | G 2025-084 |
 | § 5 Abs. 1, c. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
 | § 5 Abs. 1, d. | 27.11.2018 | 01.01.2019 | eingefügt | G 2018-098 |
 | § 5 Abs. 1, e. | 27.11.2018 | 01.01.2019 | eingefügt | G 2018-098 |
 | § 5 Abs. 1, f. | 27.11.2018 | 01.01.2019 | eingefügt | G 2018-098 |
+| § 6 Abs. 1, d. | 18.11.2025 | 01.01.2026 | geändert | G 2025-084 |
 | § 6a | 17.12.2010 | 01.01.2011 | eingefügt | G 2010 394 |
 | § 8 Abs. 1, b. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
 | § 9 | 27.11.2018 | 01.01.2019 | Titel geändert | G 2018-098 |
@@ -267,6 +269,8 @@ G 2007 208
 | 27.11.2018 | 01.01.2019 | § 12 Abs. 2 | aufgehoben | G 2018-098 |
 | 19.12.2023 | 31.12.2023 | § 10 Abs. 1 | geändert | G 2023-108 |
 | 12.11.2024 | 01.01.2025 | § 2a Abs. 1, d. | eingefügt | G 2024-075 |
+| 18.11.2025 | 01.01.2026 | § 5 Abs. 1, b. | geändert | G 2025-084 |
+| 18.11.2025 | 01.01.2026 | § 6 Abs. 1, d. | geändert | G 2025-084 |
 
 [^1]: SRL Nr. 28a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 25
