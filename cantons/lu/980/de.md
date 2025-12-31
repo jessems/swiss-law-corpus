@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "980"
 title: "Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/237227/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10820"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz
 über das Gastgewerbe, den Handel mit
 alkoholischen Getränken und die Fasnacht
 (Gastgewerbegesetz, GaG)
-vom 15. September 1997 (Stand 1. September 2010)
+vom 15. September 1997 (Stand 1. Januar 2026)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 3. September 19961,
@@ -404,6 +404,13 @@ Wer einen bewilligungspflichtigen Beherbergungsbetrieb führt, hat eine wahrheit
 
 Der Meldeschein ist den Polizeiorganen zur Verfügung zu stellen.
 
+3
+
+Zur Erhebung der Daten können die Beherbergenden eine elektronische Plattform verwenden. Der Regierungsrat kann die Verwendung der Plattform zur Erhebung der Tourismusabgaben für die Datenerhebung des Meldescheines für obligatorisch erklären. Der
+Kanton beteiligt sich mit Mitteln aus der kantonalen Beherbergungsabgabe nach dem
+Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar
+19963 an den Kosten für Errichtung und Betrieb der elektronischen Plattform. *
+
 § 21
 
 Betriebsführung
@@ -444,18 +451,22 @@ Restaurationsbetriebe gemäss § 6 Absatz 1b dürfen nicht vor 5.00 Uhr geöffne
 1
 
 2
+
 3
 
 Die Bewilligungsinstanz kann in Einzelfällen frühere Öffnungszeiten bewilligen.
+SRL Nr. 650
+
+8
+
+Nr. 980
+
+3
 
 Der Bewilligungsinhaber oder die Bewilligungsinhaberin kann in Einzelfällen bis zur
 Sperrstunde bei der Polizei um eine Verlängerung der Öffnungszeit bis spätestens
 5.00 Uhr nachsuchen. Die Polizei hat die Gemeinde über solche Verlängerungen periodisch zu informieren. Die Gemeinde kann die Polizei in begründeten Fällen mittels
 Entscheid beauftragen, Verlängerungsbewilligungen zu verweigern. *
-
-8
-
-Nr. 980
 
 § 25
 
@@ -499,31 +510,14 @@ am 1. August,
 d.
 an Silvester,
 e.
-an Sonntagen der Erneuerungswahlen des Kantonsrates3, der Gemeinderäte sowie
+an Sonntagen der Erneuerungswahlen des Kantonsrates4, der Gemeinderäte sowie
 des National- und des Ständerates.
 2
 Die Gemeinde kann zwischen dem Schmutzigen Donnerstag und dem Güdismontag für
 die gastgewerblichen Betriebe gemäss Absatz 1 weitere Freinächte bewilligen. *
 1
 
-6 Abgaben
-§ 27
-
-Bewilligungsabgaben; im allgemeinen
-Die jährliche Bewilligungsabgabe beträgt
-a.
-für Beherbergungsbetriebe
-b.
-für Restaurationsbetriebe
-c.
-für regelmässige Tanz- und Tanzdarbietungsbetriebe
-1
-
-3
-
-Fr. 300.– bis Fr. 6 000.–
-Fr. 200.– bis Fr. 4 000.–
-Fr. 1 000.– bis Fr. 20 000.–
+4
 
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die
 Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
@@ -532,6 +526,19 @@ Nr. 980
 
 9
 
+6 Abgaben
+§ 27
+
+Bewilligungsabgaben; im allgemeinen
+Die jährliche Bewilligungsabgabe beträgt
+a.
+für Beherbergungsbetriebe
+Fr. 300.– bis Fr. 6 000.–
+b.
+für Restaurationsbetriebe
+Fr. 200.– bis Fr. 4 000.–
+c.
+für regelmässige Tanz- und Tanzdarbietungsbetriebe Fr. 1 000.– bis Fr. 20 000.–
 d.
 für Verpflegungsstände im Freien oder in Gebäuden
 Fr. 100.– bis Fr. 1 000.–
@@ -540,6 +547,8 @@ für den Getränkehandel
 Fr. 100.– bis Fr. 4 000.–
 2
 Für Einzelanlässe gemäss § 6 Absatz 1e beträgt die Abgabe pro Tag und Betriebseinheit 30–1500 Franken.
+1
+
 3
 
 Innerhalb des massgeblichen Rahmens bemessen sich die Abgaben nach der Betriebsart, der Grösse und der Lage des Betriebs, den Öffnungszeiten und der Art des Anlasses.
@@ -580,23 +589,19 @@ der Gemeinde erhoben.
 Bei Betrieben, die länger als zwei Monate pro Kalenderjahr geschlossen sind, reduziert
 sich die Bewilligungsabgabe anteilsmässig.
 
+10
+
+Nr. 980
+
 7 Zuständigkeit
 § 31
-Soweit dieses Gesetz keine abweichende Regelung enthält, ist die Luzerner Polizei 4 zuständig.
+Soweit dieses Gesetz keine abweichende Regelung enthält, ist die Luzerner Polizei 5 zuständig.
 1
 
 2
 
 Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist
 die für das Gastgewerbewesen zuständige Stelle der Gemeinderat. *
-4
-
-Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
-in den §§ 31 und 32 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-
-10
-
-Nr. 980
 
 8 Strafbestimmungen
 § 32
@@ -628,6 +633,15 @@ Auf die stellvertretende Person gemäss § 8 Absatz 2 sind die Strafbestimmungen
 Gesetzes ebenfalls anwendbar.
 1
 
+5
+
+Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
+in den §§ 31 und 32 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+
+Nr. 980
+
+11
+
 9 Schlussbestimmungen
 § 34
 
@@ -651,11 +665,6 @@ bisherige und wenn der Rechtsinhaber oder die Rechtsinhaberin nicht wechselt.
 Realwirtschaftsrechte, die während zehn Jahren nicht ausgeübt werden, fallen ohne
 Entschädigung dahin. Realwirtschaften, in denen das Beherbergungsrecht während zehn
 Jahren nicht ausgeübt wird, werden nur mehr als Realpinten anerkannt.
-
-Nr. 980
-
-11
-
 4
 
 Im übrigen gelten die Vorschriften dieses Gesetzes sinngemäss auch für die Realwirtschaften.
@@ -677,12 +686,23 @@ Der Regierungsrat regelt den Vollzug dieses Gesetzes.
 
 Rechtsschutz
 Die Rechtsmittelvorschriften des Gesetzes über die Verwaltungsrechtspflege vom
-3. Juli 19725 finden Anwendung.
+3. Juli 19726 finden Anwendung.
 1
 
 § 38
 
-Änderung des Tourismusgesetzes6
+6
+7
+
+Änderung des Tourismusgesetzes7
+
+SRL Nr. 40
+Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
+betreffend Fremdänderungen aus dem Erlass entfernt.
+
+12
+
+Nr. 980
 
 § 39
 
@@ -690,34 +710,28 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
 Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken
-(Wirtschaftsgesetz) vom 14. Mai 19747,
+(Wirtschaftsgesetz) vom 14. Mai 19748,
 b.
-Gesetz über das Tanzen und die Fasnacht vom 14. April 19868.
+Gesetz über das Tanzen und die Fasnacht vom 14. April 19869.
 1
 
 § 40
 
 Inkrafttreten
-Das Gesetz tritt am 1. Januar 1998 in Kraft. Es unterliegt dem fakultativen Referendum.9
+Das Gesetz tritt am 1. Januar 1998 in Kraft. Es unterliegt dem fakultativen Referendum.10
 1
 
-5
-6
-
-7
 8
 9
+10
 
-SRL Nr. 40
-Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
-betreffend Fremdänderungen aus dem Erlass entfernt.
 G XVIII 432 (SRL Nr. 980)
 G 1986 254 und 261 (SRL Nr. 994)
 Die Referendumsfrist lief am 19. November 1997 unbenützt ab (K 1997 3085).
 
-12
-
 Nr. 980
+
+13
 
 Änderungstabelle - nach Paragraf
 Element
@@ -726,6 +740,7 @@ Erlass
 § 15 Abs. 1, b.
 § 17 Abs. 1
 § 17 Abs. 3
+§ 20 Abs. 3
 § 22
 § 24 Abs. 3
 § 25 Abs. 1
@@ -743,6 +758,7 @@ Beschlussdatum
 14.09.2009
 25.05.2009
 25.05.2009
+20.10.2025
 21.06.2010
 25.05.2009
 19.03.2007
@@ -760,6 +776,7 @@ Inkrafttreten
 01.01.2010
 01.09.2009
 01.09.2009
+01.01.2026
 01.09.2010
 01.09.2009
 01.01.2008
@@ -776,6 +793,7 @@ Erstfassung
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 aufgehoben
 geändert
@@ -794,6 +812,7 @@ G 2009 349
 G 2009 349
 G 2009 268
 G 2009 268
+G 2026-003
 G 2010 205
 G 2009 268
 G 2007 108
@@ -804,10 +823,10 @@ G 2006 277
 G 2010 205
 G 2006 277
 G 2009 268
+
+14
 
 Nr. 980
-
-13
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -826,6 +845,7 @@ Beschlussdatum
 14.09.2009
 21.06.2010
 21.06.2010
+20.10.2025
 
 Inkrafttreten
 01.01.1998
@@ -843,6 +863,7 @@ Inkrafttreten
 01.01.2010
 01.09.2010
 01.09.2010
+01.01.2026
 
 Element
 Erlass
@@ -860,6 +881,7 @@ Erlass
 § 15 Abs. 1, b.
 § 22
 § 32 Abs. 1, a.
+§ 20 Abs. 3
 
 Änderung
 Erstfassung
@@ -877,6 +899,7 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
 
 Fundstelle G
 K 1997 2527 | G 1997 401
@@ -894,3 +917,4 @@ G 2009 349
 G 2009 349
 G 2010 205
 G 2010 205
+G 2026-003
