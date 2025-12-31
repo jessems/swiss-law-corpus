@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Mineralölsteuergesetz vom 21. Juni 1996 (MinöStG)"
 short: "MinöStG"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20250101-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20260101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Mineralölsteuergesetz
 
 (MinöStG)
 
-vom 21. Juni 1996 (Stand am 1. Januar 2025)
+vom 21. Juni 1996 (Stand am 1. Januar 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -300,15 +300,17 @@ Die Steuer wird rückerstattet:
 - a. für gasförmige Kohlenwasserstoffe aus dem Treibstoffumschlag, die zwecks Wiedergewinnung flüssiger Treibstoffe in ein zugelassenes Lager rücküberführt werden;
 - b. für versteuerte Waren, die in ein zugelassenes Lager rücküberführt werden, wenn der Lagerinhaber innerhalb von 30 Tagen nach Fälligkeit der Steuer einen Rückerstattungsantrag stellt.
 
-<sup>1bis</sup> Die Steuer wird ganz oder teilweise rückerstattet für Treibstoffe, die durch die vom Bund konzessionierten Transportunternehmungen verwendet werden.[^23]
+<sup>1bis</sup> Ab dem 1. Januar 2026 entfällt für Fahrzeuge der vom Bund konzessionierten Transportunternehmen im Ortsverkehr die Rückerstattung der Steuer.[^23]
 
-<sup>1ter</sup> Der Steueranteil, der für Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr bestimmt ist, wird rückerstattet für den Treibstoff von Pistenfahrzeugen.[^24]
+<sup>1ter</sup> Ausserhalb des Ortsverkehrs ist die Rückerstattung der Steuer für die vom Bund konzessionierten Transportunternehmen ab dem 1. Januar 2030 nur insoweit möglich, als die konzessionierten Transportunternehmen nachweisen, dass für die entsprechenden Linien eine Umrüstung auf Busse mit CO<sub>2</sub>-neutraler, erneuerbarer Antriebstechnologie aus topografischen Gründen nicht möglich ist.[^24]
 
-<sup>2</sup> Der Mineralölsteuerzuschlag wird rückerstattet, wenn der Treibstoff für die Land- oder Forstwirtschaft, den Naturwerkstein-Abbau, die Personenbeförderung durch vom Bund konzessionierte Schifffahrtsunternehmen oder die Berufsfischerei verwendet wird.[^25]
+<sup>1quater</sup> Der Steueranteil, der für Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr bestimmt ist, wird rückerstattet für den Treibstoff von Pistenfahrzeugen.[^25]
+
+<sup>2</sup> Der Mineralölsteuerzuschlag wird rückerstattet, wenn der Treibstoff für die Land- oder Forstwirtschaft, den Naturwerkstein-Abbau, die Personenbeförderung durch vom Bund konzessionierte Schifffahrtsunternehmen oder die Berufsfischerei verwendet wird.[^26]
 
 <sup>3</sup> Das Eidgenössische Finanzdepartement kann die Rückerstattung der Steuer zulassen, wenn dafür eine wirtschaftliche Notwendigkeit nachgewiesen wird und die Ware zu einem im allgemeinen Interesse liegenden Zweck verwendet worden ist.
 
-<sup>3bis</sup> …[^26]
+<sup>3bis</sup> …[^27]
 
 <sup>4</sup> Der Bundesrat regelt das Rückerstattungsverfahren. Geringfügige Beträge werden nicht rückerstattet.
 
@@ -318,7 +320,7 @@ Die Steuer wird rückerstattet:
 
 ###### Art. 19 Steueranmeldung
 
-<sup>1</sup> Wer Waren nach diesem Gesetz einführt, muss gleichzeitig mit der Zollanmeldung eine Steueranmeldung abgeben.[^27]
+<sup>1</sup> Wer Waren nach diesem Gesetz einführt, muss gleichzeitig mit der Zollanmeldung eine Steueranmeldung abgeben.[^28]
 
 <sup>2</sup> Personen, die zur periodischen Steueranmeldung berechtigt sind, können die eingeführten Waren provisorisch anmelden. Sie müssen für die Steuer und die anderen Abgaben Sicherheit leisten.
 
@@ -328,7 +330,7 @@ Die Steuer wird rückerstattet:
 
 <sup>2</sup> Der Bundesrat setzt die Fristen für die periodische Steueranmeldung fest.
 
-###### Art. 20a[^28] Treibstoffgemische
+###### Art. 20a[^29] Treibstoffgemische
 
 <sup>1</sup>
 
@@ -350,7 +352,7 @@ Steuerpflichtige Personen müssen bei der Steueranmeldung von Treibstoffgemische
 
 <sup>2</sup> In den anderen Fällen setzt die Steuerbehörde den Steuerbetrag fest.
 
-<sup>2bis</sup> Die Festsetzung des Steuerbetrags kann als automatisierte Einzelentscheidung nach Artikel 21 des Datenschutzgesetzes vom 25. September 2020[^29] erfolgen.[^30]
+<sup>2bis</sup> Die Festsetzung des Steuerbetrags kann als automatisierte Einzelentscheidung nach Artikel 21 des Datenschutzgesetzes vom 25. September 2020[^30] erfolgen.[^31]
 
 <sup>3</sup> Die Steueranmeldung ist für die Person, die sie ausgestellt hat, als Grundlage für die Festsetzung des Steuerbetrages verbindlich. Das Ergebnis einer amtlichen Prüfung bleibt vorbehalten.
 
@@ -371,7 +373,7 @@ Die Oberzolldirektion kann Sicherstellung verlangen:
 - a. wenn die steuerpflichtige Person mit der Zahlung der Steuer in Verzug ist; oder
 - b. wenn der Steueranspruch aus anderen Gründen als gefährdet erscheint.
 
-<sup>2</sup> Die Sicherstellungsverfügung ist sofort vollstreckbar. Sie gilt als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889[^31]; die Einsprache gegen den Arrestbefehl ist ausgeschlossen.
+<sup>2</sup> Die Sicherstellungsverfügung ist sofort vollstreckbar. Sie gilt als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889[^32]; die Einsprache gegen den Arrestbefehl ist ausgeschlossen.
 
 ###### Art. 24 Nachforderung und Rückzahlung der Steuer
 
@@ -477,7 +479,7 @@ Die Sicherheitsleistung endet:
 
 <sup>1</sup> Gegen erstinstanzliche Verfügungen der Oberzolldirektion kann innerhalb von 30 Tagen Einsprache erhoben werden. Ausgenommen sind Verfügungen über die Sicherstellung.
 
-<sup>2</sup> Für das Einspracheverfahren gelten sinngemäss die Bestimmungen über das Verwaltungsbeschwerdeverfahren (Art. 51 ff. Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^32]).
+<sup>2</sup> Für das Einspracheverfahren gelten sinngemäss die Bestimmungen über das Verwaltungsbeschwerdeverfahren (Art. 51 ff. Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^33]).
 
 ###### Art. 35 Beschwerde an die Zollkreisdirektionen und <br>an die Oberzolldirektion
 
@@ -486,15 +488,15 @@ Die Sicherheitsleistung endet:
 Gegen Verfügungen der Zollstellen kann Beschwerde erhoben werden:
 
 - a. über die definitive Veranlagung bei der Einfuhr und der Ausfuhr: innerhalb von 60 Tagen bei der Zollkreisdirektion;
-- b. in anderen Fällen: innerhalb von 30 Tagen bei der Oberzolldirektion.[^33]
+- b. in anderen Fällen: innerhalb von 30 Tagen bei der Oberzolldirektion.[^34]
 
-<sup>2</sup> Gegen erstinstanzliche Verfügungen der Zollkreisdirektionen kann innerhalb von 30 Tagen bei der Oberzolldirektion Beschwerde erhoben werden.[^34]
+<sup>2</sup> Gegen erstinstanzliche Verfügungen der Zollkreisdirektionen kann innerhalb von 30 Tagen bei der Oberzolldirektion Beschwerde erhoben werden.[^35]
 
-###### Art. 36[^35]
+###### Art. 36[^36]
 
 ###### Art. 37 Beschwerde gegen Sicherstellungsverfügungen
 
-<sup>1</sup> …[^36]
+<sup>1</sup> …[^37]
 
 <sup>2</sup> Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung.
 
@@ -502,18 +504,18 @@ Gegen Verfügungen der Zollstellen kann Beschwerde erhoben werden:
 
 ###### Art. 38 Gefährdung oder Hinterziehung der Steuer
 
-<sup>1</sup> Wer die Steuer vorsätzlich oder fahrlässig gefährdet oder hinterzieht oder sich oder einer anderen Person sonst wie einen unrechtmässigen Steuervorteil verschafft oder zu verschaffen versucht, wird mit Busse bis zum Fünffachen der gefährdeten oder hinterzogenen Steuer oder des unrechtmässigen Vorteils bestraft. Vorbehalten bleiben die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^37].
+<sup>1</sup> Wer die Steuer vorsätzlich oder fahrlässig gefährdet oder hinterzieht oder sich oder einer anderen Person sonst wie einen unrechtmässigen Steuervorteil verschafft oder zu verschaffen versucht, wird mit Busse bis zum Fünffachen der gefährdeten oder hinterzogenen Steuer oder des unrechtmässigen Vorteils bestraft. Vorbehalten bleiben die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^38].
 
 <sup>2</sup>
 
-Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die Hälfte erhöht. Zudem kann auf Freiheitsstrafe bis zu drei Jahren erkannt werden.[^38] Als erschwerende Umstände gelten:
+Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die Hälfte erhöht. Zudem kann auf Freiheitsstrafe bis zu drei Jahren erkannt werden.[^39] Als erschwerende Umstände gelten:
 
 - a. die Anwerbung mehrerer Personen für eine Widerhandlung;
 - b. die gewerbs- oder gewohnheitsmässige Verübung von Widerhandlungen.
 
 <sup>3</sup> Kann der gefährdete oder hinterzogene Steuerbetrag nicht genau ermittelt werden, so wird er durch die Steuerbehörde geschätzt.
 
-<sup>4</sup> Erfüllt eine Handlung zugleich den Tatbestand einer Gefährdung oder Hinterziehung der Steuer und einer durch das BAZG zu verfolgenden Widerhandlung gegen andere Abgabenerlasse des Bundes, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt; diese kann angemessen erhöht werden.[^39]
+<sup>4</sup> Erfüllt eine Handlung zugleich den Tatbestand einer Gefährdung oder Hinterziehung der Steuer und einer durch das BAZG zu verfolgenden Widerhandlung gegen andere Abgabenerlasse des Bundes, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt; diese kann angemessen erhöht werden.[^40]
 
 ###### Art. 39 Steuerhehlerei
 
@@ -523,17 +525,17 @@ Wer Waren, von denen er oder sie weiss oder annehmen muss, dass die darauf gesch
 
 Wer die in Artikel 31 vorgeschriebenen Aufzeichnungen vorsätzlich oder fahrlässig nicht oder nur mangelhaft führt oder die periodischen Meldungen an die Steuerbehörde ganz oder teilweise unterlässt, wird mit Busse bis zu 10 000 Franken bestraft.
 
-###### Art. 41[^40] Ordnungswidrigkeiten
+###### Art. 41[^41] Ordnungswidrigkeiten
 
 Wer vorsätzlich oder grobfahrlässig einer Vorschrift dieses Gesetzes oder eines Ausführungserlasses oder einer aufgrund solcher Vorschriften erlassenen Weisung oder einer unter Hinweis auf die Strafandrohung dieses Artikels an ihn oder sie gerichteten Einzelverfügung zuwiderhandelt, wird mit Busse bis zu 5000 Franken bestraft.
 
-###### Art. 42 Verhältnis zum Verwaltungsstrafrechtsgesetz[^41]
+###### Art. 42 Verhältnis zum Verwaltungsstrafrechtsgesetz[^42]
 
 <sup>1</sup> Widerhandlungen werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März 1974 verfolgt und beurteilt.
 
-<sup>2</sup> Verfolgende und urteilende Behörde ist das BAZG.[^42]
+<sup>2</sup> Verfolgende und urteilende Behörde ist das BAZG.[^43]
 
-###### Art. 43[^43]
+###### Art. 43[^44]
 
 # 10. Abschnitt: Übergangsbestimmungen
 
@@ -571,7 +573,7 @@ Rückerstattungsgesuche für zollbegünstigte Waren, die vor Inkrafttreten diese
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1997[^44]
+Datum des Inkrafttretens: 1. Januar 1997[^45]
 
 Anhang 1
 
@@ -579,7 +581,7 @@ Anhang 1
 
 # Mineralölsteuertarif
 
-| Zolltarifnummer<sup>[^45]</sup> | Warenbezeichnung | Steuersatz<br>Fr. |
+| Zolltarifnummer<sup>[^46]</sup> | Warenbezeichnung | Steuersatz<br>Fr. |
 |---|---|---|
 |  |  | je 1000 l<br>bei 15 °C |
 | 2707. | Öle und andere Erzeugnisse der Destillation des Hochtemperatur-Steinkohlenteers; ähnliche Erzeugnisse, in denen die aromatischen Bestandteile im Gewicht gegenüber den nichtaromatischen Bestandteilen überwiegen: |  |
@@ -647,7 +649,7 @@ Anhang 1
 | 9900 | [tab]– – andere | 11.90 |  |
 | 2711. | Erdgas und andere gasförmige Kohlenwasserstoffe: |  |  |
 |  | – verflüssigt: |  |  |
-|  | [tab] | je 1000 l<br>bei 15 °C |  |
+|  |  | je 1000 l<br>bei 15 °C |  |
 |  | [tab]– – Erdgas: |  |  |
 | 1110 | [tab]– – – zur Verwendung als Treibstoff | 409.90 |  |
 | 1190 | [tab]– – – anderes | 2.10 |  |
@@ -807,10 +809,6 @@ Anhang 1a
 |  |  | je 1000 l <br>bei 15 °C | je 1000 l <br>bei 15 °C | je 1000 l <br>bei 15 °C | je 1000 l <br>bei 15 °C | je 1000 l <br>bei 15 °C |
 |  | – – – – andere | 509.10 | 294.10 | 215.00 | 88.30 | 126.70 |
 |  |  | je 1000 kg | je 1000 kg | je 1000 kg | je 1000 kg | je 1000 kg |
-| [tab] |  |  |  |  |  |  |
-| [tab] |  |  |  |  |  |  |
-| [tab] |  |  |  |  |  |  |
-| [tab] |  |  |  |  |  |  |
 |  | – in gasförmigem Zustand: |  |  |  |  |  |
 |  | – – Erdgas: |  |  |  |  |  |
 | 2110 | – – – zur Verwendung als Treibstoff | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
@@ -822,7 +820,7 @@ Anhang 2
 
 # Änderung bisherigen Rechts
 
-…[^46]
+…[^47]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
@@ -846,27 +844,28 @@ Anhang 2
 [^20]: Eingefügt durch Anhang Ziff. II 6 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
 [^21]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Okt. 2016 (AS 2016 2993; BBl 2015 2363).
 [^22]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Okt. 2016 (AS 2016 2993; BBl 2015 2363).
-[^23]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Okt. 2016 (AS 2016 2993; BBl 2015 2363).
-[^24]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Okt. 2016 (AS 2016 2993; BBl 2015 2363).
-[^25]: Fassung gemäss Anhang Ziff. 2 des BG vom 15. März 2024, in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2030 (AS 2024 376; BBl 2022 2651).
-[^26]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737, 5783). Aufgehoben durch Anhang Ziff. 2 des BG vom 15. März 2024, mit Wirkung vom 1. Jan. 2025 bis zum 31. Dez. 2030 (AS 2024 376; BBl 2022 2651).
-[^27]: Fassung gemäss Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-[^28]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Anhang Ziff. 2 des BG vom 15. März 2024, in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2030 (AS 2024 376; BBl 2022 2651.
-[^29]: SR 235.1
-[^30]: Eingefügt durch Anhang 1 Ziff. II 52 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^31]: SR 281.1
-[^32]: SR 172.021
-[^33]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^34]: Fassung gemäss Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^35]: Aufgehoben durch Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^23]: Eingefügt durch Ziff. I des BG vom 18. März 2016 (AS 2016 2993; BBl 2015 2363). Fassung gemäss Anhang Ziff. 2 des BG vom 15. März 2024, in Kraft seit 1. Jan. 2026 (AS 2024 376; BBl 2022 2651).
+[^24]: Eingefügt durch Anhang Ziff. 2 des BG vom 15. März 2024, in Kraft seit 1. Jan. 2026 (AS 2024 376; BBl 2022 2651).
+[^25]: Ursprünglich: Abs. 1ter. Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Okt. 2016 (AS 2016 2993; BBl 2015 2363).
+[^26]: Fassung gemäss Anhang Ziff. 2 des BG vom 15. März 2024, in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2030 (AS 2024 376; BBl 2022 2651).
+[^27]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737, 5783). Aufgehoben durch Anhang Ziff. 2 des BG vom 15. März 2024, mit Wirkung vom 1. Jan. 2025 bis zum 31. Dez. 2030 (AS 2024 376; BBl 2022 2651).
+[^28]: Fassung gemäss Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+[^29]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Anhang Ziff. 2 des BG vom 15. März 2024, in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2030 (AS 2024 376; BBl 2022 2651.
+[^30]: SR 235.1
+[^31]: Eingefügt durch Anhang 1 Ziff. II 52 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^32]: SR 281.1
+[^33]: SR 172.021
+[^34]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^35]: Fassung gemäss Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^36]: Aufgehoben durch Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^37]: SR 313.0
-[^38]: Fassung des zweiten Satzes gemäss Ziff. I 8 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
-[^39]: Fassung gemäss Ziff. I 22 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^40]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Juli 2008 (AS 2008 579; BBl 2006 4259).
-[^41]: SR 313.0
-[^42]: Fassung gemäss Ziff. I 22 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^43]: Aufgehoben durch Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, mit Wirkung seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-[^44]: BRB vom 20. Nov. 1996
-[^45]: SR 632.10 Anhang
-[^46]: Die Änderungen können unter AS 1996 3371 konsultiert werden.
+[^37]: Aufgehoben durch Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^38]: SR 313.0
+[^39]: Fassung des zweiten Satzes gemäss Ziff. I 8 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^40]: Fassung gemäss Ziff. I 22 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^41]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Juli 2008 (AS 2008 579; BBl 2006 4259).
+[^42]: SR 313.0
+[^43]: Fassung gemäss Ziff. I 22 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^44]: Aufgehoben durch Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, mit Wirkung seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+[^45]: BRB vom 20. Nov. 1996
+[^46]: SR 632.10 Anhang
+[^47]: Die Änderungen können unter AS 1996 3371 konsultiert werden.
