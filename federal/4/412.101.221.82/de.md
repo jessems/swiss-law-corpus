@@ -4,8 +4,8 @@ sr: "412.101.221.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/603"
 title: "Verordnung des SBFI vom 31. Juli 2012 über die berufliche Grundbildung Fotografin/Fotograf mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/603/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2012-603-20130101-de-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/603/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2012-603-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<sup>[^1]</sup> <br>über die berufliche Grundbildung <br>Fotografin/Fotograf <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 31. Juli 2012 (Stand am 1. Januar 2013)
+vom 31. Juli 2012 (Stand am 1. Januar 2026)
 
 | 90602 | Fotografin EFZ/Fotograf EFZ Photographe CFC Fotografa AFC/Fotografo AFC |
 |---|---|
@@ -167,7 +167,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 9 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^4] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^5].
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
@@ -244,7 +244,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 24 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung schriftlich geprüft.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -341,8 +341,8 @@ Sie hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 16. August 1977[^6] über die Ausbildung und die Lehrabschlussprüfung des Fotografen;
-- b. der Normallehrplan vom 16. August 1977[^7] für die Berufsklassen der Fotografen.
+- a. das Reglement vom 16. August 1977[^8] über die Ausbildung und die Lehrabschlussprüfung des Fotografen;
+- b. der Normallehrplan vom 16. August 1977[^9] für die Berufsklassen der Fotografen.
 
 ###### Art. 24 Übergangsbestimmungen
 
@@ -360,6 +360,8 @@ Es werden aufgehoben:
 [^2]: SR 412.10
 [^3]: SR 412.101
 [^4]: SR 412.101.241
-[^5]: SR 412.101.241
-[^6]: BBl 1977 III 526
-[^7]: BBl 1977 III 536
+[^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^6]: SR 412.101.241
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^8]: BBl 1977 III 526
+[^9]: BBl 1977 III 536
