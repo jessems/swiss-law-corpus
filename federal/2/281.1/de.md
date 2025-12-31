@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/11/529_488_529"
 title: "Bundesgesetz vom 11. April 1889 über Schuldbetreibung und Konkurs (SchKG)"
 short: "SchKG"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20250101/de/xml/fedlex-data-admin-ch-eli-cc-11-529_488_529-20250101-de-xml-10.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20260101/de/xml/fedlex-data-admin-ch-eli-cc-11-529_488_529-20260101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über Schuldbetreibung und Konkurs
 
 (SchKG)<sup>[^1]</sup>
 
-vom 11. April 1889 (Stand am 1. Januar 2025)
+vom 11. April 1889 (Stand am 1. Januar 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -131,7 +131,7 @@ Die Ämter geben Dritten von einer Betreibung keine Kenntnis, wenn:
 - a. die Betreibung nichtig ist oder aufgrund einer Beschwerde oder eines gerichtlichen Entscheids[^14] aufgehoben worden ist;
 - b. der Schuldner mit einer Rückforderungsklage obsiegt hat;
 - c. der Gläubiger die Betreibung zurückgezogen hat;
-- d.[^15] der Schuldner nach Ablauf einer Frist von drei Monaten seit der Zustellung des Zahlungsbefehls ein entsprechendes Gesuch gestellt hat, sofern der Gläubiger nach Ablauf einer vom Betreibungsamt angesetzten Frist von 20 Tagen den Nachweis nicht erbringt, dass rechtzeitig ein Verfahren zur Beseitigung des Rechtsvorschlages (Art. 79-84) eingeleitet wurde; wird dieser Nachweis nachträglich erbracht oder wird die Betreibung fortgesetzt, wird sie Dritten wieder zur Kenntnis gebracht.
+- d.[^15] der Schuldner Rechtsvorschlag erhoben und nach Ablauf einer Frist von drei Monaten seit der Zustellung des Zahlungsbefehls und vor Erlöschen des Einsichtsrechts Dritter ein entsprechendes Gesuch gestellt hat, sofern der Gläubiger nach Ablauf einer vom Betreibungsamt angesetzten Frist von 20 Tagen den Nachweis nicht erbringt, dass rechtzeitig ein Verfahren zur Beseitigung des Rechtsvorschlags (Art. 79–84) eingeleitet wurde; wird dieser Nachweis nachträglich erbracht oder wird die Betreibung fortgesetzt, so wird sie Dritten wieder zur Kenntnis gebracht, es sei denn, der Schuldner weist nach, dass ein Begehren des Gläubigers um Beseitigung des Rechtsvorschlags definitiv nicht gutgeheissen wurde.
 
 <sup>4</sup> Das Einsichtsrecht Dritter erlischt fünf Jahre nach Abschluss des Verfahrens. Gerichts- und Verwaltungsbehörden können im Interesse eines Verfahrens, das bei ihnen hängig ist, weiterhin Auszüge verlangen.
 
@@ -4179,7 +4179,7 @@ Nachlassstundungen, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 be
 
 [^1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^2]: [BS 1 3]. Der genannten Bestimmung entspricht heute Art. 122 Abs. 1 der BV vom 18. April 1999 (SR 101).
-[^3]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2531; BBl 1999 9126 9547).
+[^3]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2531; BBl 1999 9126, 9547).
 [^4]: Durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 wurden sämtliche Art. mit Randtiteln versehen (AS 1995 1227; BBl 1991 III 1).
 [^5]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^6]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4191,7 +4191,7 @@ Nachlassstundungen, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 be
 [^12]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^13]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^14]: Ausdruck gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^15]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2016, in Kraft seit 1. Jan. 2019 (AS 2018 4583; BBl 2015 3209 5785).
+[^15]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2016 (AS 2018 4583; BBl 2015 3209, 5785). Fassung gemäss Ziff. I des BG vom 21. März 2025 (Nichtbekanntgabe von Betreibungseinträgen), in Kraft seit 1. Jan. 2026 (AS 2025 522; BBl 2024 1797, 1978).
 [^16]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^17]: Fassung gemäss Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^18]: Eingefügt durch Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
@@ -4241,32 +4241,32 @@ Nachlassstundungen, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 be
 [^62]: SR 943.03
 [^63]: Fassung gemäss Anhang Ziff. II 6 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4651; BBl 2014 1001).
 [^64]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^65]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1, 1907 VI 367).
+[^65]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1; 1907 VI 367).
 [^66]: Fassung gemäss Ziff. II 4 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^67]: SR 220
-[^68]: Aufgehoben durch Anhang Ziff. 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), mit Wirkung seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^68]: Aufgehoben durch Anhang Ziff. 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), mit Wirkung seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148; 2004 3969).
 [^69]: SR 210
 [^70]: Eingefügt durch Anhang Ziff. II 3 des Kollektivanlagengesetzes vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
 [^71]: SR 951.31
 [^72]: Eingefügt durch Anhang Ziff. II 3 des Kollektivanlagengesetzes vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
 [^73]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^74]: Aufgehoben durch Art. 15 Ziff. 1 Schl- und UeB zu den Tit. XXIV–XXXIII OR (AS 53 185; BBl 1928 I 205, 1932 I 217).
+[^74]: Aufgehoben durch Art. 15 Ziff. 1 Schl- und UeB zu den Tit. XXIV–XXXIII OR (AS 53 185; BBl 1928 I 205; 1932 I 217).
 [^75]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^76]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^77]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^78]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^79]: Aufgehoben durch Ziff. I 2 des BG vom 18. März 2022 über die Bekämpfung des missbräuchlichen Konkurses, mit Wirkung seit 1. Jan. 2025 (AS 2023 628; BBl 2019 5193).
-[^80]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (AS 2004 2757; BBl 2002 7107 7116). Aufgehoben durch Ziff. I 2 des BG vom 18. März 2022 über die Bekämpfung des missbräuchlichen Konkurses, mit Wirkung seit 1. Jan. 2025 (AS 2023 628; BBl 2019 5193).
+[^80]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (AS 2004 2757; BBl 2002 7107, 7116). Aufgehoben durch Ziff. I 2 des BG vom 18. März 2022 über die Bekämpfung des missbräuchlichen Konkurses, mit Wirkung seit 1. Jan. 2025 (AS 2023 628; BBl 2019 5193).
 [^81]: Fassung gemäss Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^82]: SR 211.231
 [^83]: Fassung gemäss Art. 31 Abs. 2 Ziff. 2 des BG vom 18. Dez. 2015 über die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter Personen, in Kraft seit 1. Juli 2016 (AS 2016 1803; BBl 2014 5265).
 [^84]: SR 196.1
 [^85]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^86]: SR 210
-[^87]: Eingefügt durch Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1, 1907 VI 367).
+[^87]: Eingefügt durch Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1; 1907 VI 367).
 [^88]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^89]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 1994, mit Wirkung seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^90]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1, 1907 VI 367).
+[^90]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1; 1907 VI 367).
 [^91]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^92]: Bezeichnung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1). Diese Änd. ist im ganzen Erlass berücksichtigt.
 [^93]: Bezeichnung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1). Diese Änd. ist im ganzen Erlass berücksichtigt.
@@ -4297,21 +4297,21 @@ Nachlassstundungen, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 be
 [^118]: Eingefügt durch Art. 2 des BG vom 28. Sept. 1949 (AS 1950 I 57; BBl 1948 I 1218). Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^119]: Fassung gemäss Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^120]: Fassung gemäss Art. 2 des BG vom 28. Sept. 1949, in Kraft seit 1. Febr. 1950 (AS 1950 I 57; BBl 1948 I 1218).
-[^121]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1, 1907 VI 367).
+[^121]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1; 1907 VI 367).
 [^122]: Fassung gemäss Anhang Ziff. 12 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 [^123]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^124]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^125]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^126]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^127]: Eingefügt durch Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1, 1907 VI 367).
+[^127]: Eingefügt durch Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1; 1907 VI 367).
 [^128]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^129]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^130]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 1994, mit Wirkung seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^131]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1, 1907 VI 367).
-[^132]: Ursprünglich Ziff. Vbis. Eingefügt durch Art. 15 Ziff. 3 Schl- und UeB zu den Tit. XXIV–XXXIII OR (AS 53 185; BBl 1928 I 205, 1932 I 217). Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^133]: Ursprünglich Art. 68bis. Eingefügt durch Art. 15 Ziff. 3 Schl- und UeB zu den Tit. XXIV–XXXIII OR (AS 53 185; BBl 1928 I 205, 1932 I 217). Fassung gemäss Ziff. II 3 des BG vom 5. Okt. 1984 über die Änderung des ZGB, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^131]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1; 1907 VI 367).
+[^132]: Ursprünglich Ziff. Vbis. Eingefügt durch Art. 15 Ziff. 3 Schl- und UeB zu den Tit. XXIV–XXXIII OR (AS 53 185; BBl 1928 I 205; 1932 I 217). Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^133]: Ursprünglich Art. 68bis. Eingefügt durch Art. 15 Ziff. 3 Schl- und UeB zu den Tit. XXIV–XXXIII OR (AS 53 185; BBl 1928 I 205; 1932 I 217). Fassung gemäss Ziff. II 3 des BG vom 5. Okt. 1984 über die Änderung des ZGB, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 [^134]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 1994, mit Wirkung seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^135]: Eingefügt durch Ziff. II 3 des BG vom 5. Okt. 1984 über die Änderung des ZGB, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^135]: Eingefügt durch Ziff. II 3 des BG vom 5. Okt. 1984 über die Änderung des ZGB, in Kraft seit 1. Jan. 1988 (AS 1986 122, 153 Art. 1; BBl 1979 II 1191).
 [^136]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^137]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^138]: Fassung gemäss Anhang Ziff. 12 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
@@ -4321,7 +4321,7 @@ Nachlassstundungen, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 be
 [^142]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^143]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^144]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^145]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2016, in Kraft seit 1. Jan. 2019 (AS 2018 4583; BBl 2015 3209 5785).
+[^145]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2016, in Kraft seit 1. Jan. 2019 (AS 2018 4583; BBl 2015 3209, 5785).
 [^146]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^147]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^148]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4350,7 +4350,7 @@ Nachlassstundungen, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 be
 [^171]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^172]: Fassung gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^173]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^174]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2016, in Kraft seit 1. Jan. 2019 (AS 2018 4583; BBl 2015 3209 5785).
+[^174]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2016, in Kraft seit 1. Jan. 2019 (AS 2018 4583; BBl 2015 3209, 5785).
 [^175]: Aufgehoben durch Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^176]: Fassung gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^177]: SR 220
@@ -4364,7 +4364,7 @@ Nachlassstundungen, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 be
 [^185]: SR 311.0
 [^186]: AS 2005 79
 [^187]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^188]: Eingefügt durch Ziff. IV des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^188]: Eingefügt durch Ziff. IV des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164, 5806).
 [^189]: Fassung gemäss Art. 3 des BG vom 28. Sept. 1949, in Kraft seit 1. Febr. 1950 (AS 1950 I 57; BBl 1948 I 1218).
 [^190]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^191]: Fassung gemäss Art. 3 des BG vom 28. Sept. 1949, in Kraft seit 1. Febr. 1950 (AS 1950 I 57; BBl 1948 I 1218).
@@ -4377,7 +4377,7 @@ Nachlassstundungen, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 be
 [^198]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^199]: SR 831.10
 [^200]: SR 831.20
-[^201]: [AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2, 1985 2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687, 2002 701 Ziff. I 6 3371 Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2 Ziff. 8. AS 2007 6055 Art. 35]. Heute: gemäss Art. 20 des BG vom 6. Okt. 2006 (SR 831.30).
+[^201]: [AS 1965 537; 1971 32; 1972 2483 Ziff. III; 1974 1589 Ziff. II; 1978 391 Ziff. II 2; 1985 2017; 1986 699; 1996 2466 Anhang Ziff. 4; 1997 2952; 2000 2687; 2002 701 Ziff. I 6, 3371 Anhang Ziff. 9, 3453; 2003 3837 Anhang Ziff. 4; 2006 979 Art. 2 Ziff. 8. AS 2007 6055 Art. 35]. Heute: gemäss Art. 20 des BG vom 6. Okt. 2006 (SR 831.30).
 [^202]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^203]: Eingefügt durch Art. 3 des BG vom 28. Sept. 1949 (AS 1950 I 57; BBl 1948 I 1218). Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^204]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4389,18 +4389,18 @@ Nachlassstundungen, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 be
 [^210]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^211]: Eingefügt durch Ziff. III des BG vom 18. März 2022 (Vollstreckung der Prämienzahlungspflicht), in Kraft seit 1. Juli 2024 (AS 2023 678; BBl 2021 745, 1058).
 [^212]: Bezeichnung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^213]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1, 1907 VI 367).
+[^213]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1; 1907 VI 367).
 [^214]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^215]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^216]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^217]: Eingefügt durch Ziff. II 3 des BG vom 5. Okt. 1984 über die Änderung des ZGB (AS 1986 122; BBl 1979 II 1191). Fassung gemäss Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^218]: SR 311.0
 [^219]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^220]: Eingefügt durch Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1, 1907 VI 367).
+[^220]: Eingefügt durch Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1; 1907 VI 367).
 [^221]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^222]: Fassung gemäss Ziff. I des BG vom 3. April 1924, in Kraft seit 1. Jan. 1925 (AS 40 391; BBl 1921 I 507).
 [^223]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^224]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1, 1907 VI 367).
+[^224]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1; 1907 VI 367).
 [^225]: Bezeichnung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1). Diese Änd. ist im ganzen Erlass berücksichtigt.
 [^226]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^227]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4453,9 +4453,9 @@ Nachlassstundungen, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 be
 [^274]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^275]: Fassung gemäss Ziff. I 3 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d'action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
 [^276]: SR 955.0
-[^277]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1, 1907 VI 367).
+[^277]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1; 1907 VI 367).
 [^278]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^279]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1, 1907 VI 367).
+[^279]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1; 1907 VI 367).
 [^280]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^281]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^282]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4476,7 +4476,7 @@ Nachlassstundungen, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 be
 [^297]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^298]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 1994, mit Wirkung seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^299]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^300]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1, 1907 VI 367).
+[^300]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1; 1907 VI 367).
 [^301]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^302]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^303]: Fassung gemäss Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
@@ -4484,13 +4484,13 @@ Nachlassstundungen, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 be
 [^305]: SR 211.231
 [^306]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^307]: SR 210
-[^308]: Eingefügt durch Art. 58 SchlT ZGB (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1, 1907 VI 367). Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^308]: Eingefügt durch Art. 58 SchlT ZGB (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1; 1907 VI 367). Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^309]: Fassung gemäss Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^310]: SR 210
 [^311]: SR 211.231
 [^312]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^313]: Eingefügt durch Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^314]: Eingefügt durch Art. 58 SchlT ZGB (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1, 1907 VI 367). Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^314]: Eingefügt durch Art. 58 SchlT ZGB (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1; 1907 VI 367). Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^315]: Ursprünglich Abs. 3.
 [^316]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^317]: Ausdruck gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221). Diese Änd. wurde im ganzen Erlass berücksichtigt.
@@ -4529,14 +4529,14 @@ Nachlassstundungen, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 be
 [^350]: SR 272
 [^351]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^352]: Fassung gemäss Ziff. I des BG vom 19. März 2004 (Anmerkung des Konkurses im Grundbuch), in Kraft seit 1. Jan. 2005 (AS 2004 4033; BBl 2003 6501 6509).
-[^353]: Fassung gemäss Art. 15 Ziff. 4 Schl- und UeB zu den Tit. XXIV–XXXIII OR, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217).
+[^353]: Fassung gemäss Art. 15 Ziff. 4 Schl- und UeB zu den Tit. XXIV–XXXIII OR, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I 205; 1932 I 217).
 [^354]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^355]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^356]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^357]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^358]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^359]: SR 220
-[^360]: Fassung gemäss Art. 15 Ziff. 6 Schl- und UeB zu den Tit. XXIV–XXXIII OR, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217).
+[^360]: Fassung gemäss Art. 15 Ziff. 6 Schl- und UeB zu den Tit. XXIV–XXXIII OR, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I 205; 1932 I 217).
 [^361]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^362]: Fassung gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^363]: SR 272
@@ -4554,7 +4554,7 @@ Nachlassstundungen, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 be
 [^375]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^376]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^377]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^378]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1, 1907 VI 367).
+[^378]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1; 1907 VI 367).
 [^379]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^380]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^381]: SR 220
@@ -4574,14 +4574,14 @@ Nachlassstundungen, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 be
 [^395]: SR 220
 [^396]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^397]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^398]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1, 1907 VI 367).
-[^399]: Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Dez. 2010 (AS 2010 4921; BBl 2009 7979 7989). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^400]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Dez. 2010 (AS 2010 4921; BBl 2009 7979 7989). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^401]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Dez. 2010 (AS 2010 4921; BBl 2009 7979 7989). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^398]: Fassung gemäss Art. 58 SchlT ZGB, in Kraft seit 1. Jan. 1912 (AS 24 233 Art. 60 SchlT ZGB; BBl 1904 IV 1; 1907 VI 367).
+[^399]: Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Dez. 2010 (AS 2010 4921; BBl 2009 7979, 7989). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^400]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Dez. 2010 (AS 2010 4921; BBl 2009 7979, 7989). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^401]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Dez. 2010 (AS 2010 4921; BBl 2009 7979, 7989). Siehe auch die UeB dieser Änd. am Schluss des Textes.
 [^402]: SR 832.20
 [^403]: Fassung gemäss Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^404]: SR 211.231
-[^405]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2531; BBl 1999 9126 9547).
+[^405]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2531; BBl 1999 9126, 9547).
 [^406]: SR 831.10
 [^407]: SR 831.20
 [^408]: SR 834.1
@@ -4676,7 +4676,7 @@ Nachlassstundungen, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 be
 [^497]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^498]: Aufgehoben durch Ziff. II Art. 3 des BG vom 15. Dez. 1989 über die Änderung des OR (Miete und Pacht), mit Wirkung seit 1. Juli 1990 (AS 1990 802, SchlB zu den Tit. VIII und VIIIbis; BBl 1985 I 1389).
 [^499]: SR 220
-[^500]: Bereinigt gemäss Ziff. II Art. 3 des BG vom 15. Dez. 1989 über die Änderung des OR (Miete und Pacht), in Kraft seit 1. Juli 1990 (AS 1990 802; BBl 1985 I 1389, SchlB zu den Tit. VIII und VIIIbis).
+[^500]: Bereinigt gemäss Ziff. II Art. 3 des BG vom 15. Dez. 1989 über die Änderung des OR (Miete und Pacht), in Kraft seit 1. Juli 1990 (AS 1990 802; BBl 1985 I 1389; SchlB zu den Tit. VIII und VIIIbis).
 [^501]: Fassung des dritten Satzes gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^502]: Eingefügt durch Art. 3 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849; BBl 2006 551).
 [^503]: SR 291
@@ -4763,10 +4763,10 @@ Nachlassstundungen, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 be
 [^584]: [BS 1 173; AS 1962 789 Art. 11 Abs. 3. AS 1978 688 Art. 89 Bst. b]
 [^585]: AS 1995 1227; BBl 1991 III 1
 [^586]: SR 210
-[^587]: AS 2000 2531; BBl 1999 9126 9547
-[^588]: AS 2004 4031; BBl 2003 6369 6377
+[^587]: AS 2000 2531; BBl 1999 9126, 9547
+[^588]: AS 2004 4031; BBl 2003 6369, 6377
 [^589]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
 [^590]: AS 2006 1205; BBl 2001 4202
-[^591]: AS 2010 4921; BBl 2009 7979 7989
+[^591]: AS 2010 4921; BBl 2009 7979, 7989
 [^592]: AS 2013 4111; BBl 2010 6455
 [^593]: AS 2020 4005; 2022 109; BBl 2017 399

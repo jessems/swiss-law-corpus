@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/11/529_488_529"
 title: "Loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)"
 short: "LP"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-11-529_488_529-20250101-fr-xml-10.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-11-529_488_529-20260101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la poursuite pour dettes et la faillite
 
 (LP)<sup>[^1]</sup>
 
-du 11 avril 1889 (État le 1<sup>er</sup> janvier 2025)
+du 11 avril 1889 (État le 1<sup>er</sup> janvier 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -131,7 +131,7 @@ Les offices ne doivent pas porter à la connaissance de tiers:
 - a. les poursuites nulles ainsi que celles qui ont été annulées sur plainte ou à la suite d’un jugement;
 - b. les poursuites pour lesquelles le débiteur a obtenu gain de cause dans l’action en répétition de l’indu;
 - c. les poursuites retirées par le créancier;
-- d.[^14] les poursuites pour lesquelles une demande du débiteur dans ce sens est faite à l’expiration d’un délai de trois mois à compter de la notification du commandement de payer, à moins que le créancier ne prouve, dans un délai de 20 jours imparti par l’office des poursuites, qu’une procédure d’annulation de l’opposition (art. 79 à 84) a été engagée à temps; lorsque la preuve est apportée par la suite, ou lorsque la poursuite est continuée, celle-ci est à nouveau portée à la connaissance de tiers.
+- d.[^14] les poursuites frappées d’opposition pour lesquelles une demande du débiteur dans ce sens est faite à l’expiration d’un délai de trois mois à compter de la notification du commandement de payer et avant l’échéance du droit de consultation des tiers, à moins que le créancier ne prouve, dans un délai de 20 jours imparti par l’office des poursuites, qu’une procédure d’annulation de l’opposition (art. 79 à 84) a été engagée à temps; lorsque la preuve est apportée par la suite, ou lorsque la poursuite est continuée, celle-ci est à nouveau portée à la connaissance de tiers, à moins que le débiteur ne prouve qu’une demande d’annulation de l’opposition déposée par le créancier n’a pas été admise, et ce de manière définitive.
 
 <sup>4</sup> Le droit de consultation des tiers s’éteint cinq ans après la clôture de la procédure. Les autorités judiciaires et administratives peuvent encore, dans l’intérêt d’une procédure pendante devant elles, demander la délivrance d’un extrait.
 
@@ -4191,7 +4191,7 @@ Les sursis concordataires octroyés avant l’entrée en vigueur de la modificat
 [^11]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^12]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^13]: Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^14]: Introduite par le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 4583; FF 2015 2943 5305).
+[^14]: Introduite par le ch. I de la LF du 16 déc. 2016 (RO 2018 4583; FF 2015 2943 5305). Nouvelle teneur selon le ch. I de la LF du 21 mars 2025 (Possibilité de ne pas communiquer les inscriptions dans le registre des poursuites), en vigueur depuis le 1er janv. 2026 (RO 2025 522; FF 2024 1797, 1978).
 [^15]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^16]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 [^17]: Introduit par l’annexe ch. 16 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
