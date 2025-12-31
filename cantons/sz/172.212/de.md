@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.212"
 title: "Steuerbezugsverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/255150/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260354/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17384"
 format: "pdf-layout"
 ---
@@ -170,9 +170,9 @@ Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bu
 
 <sup>3</sup> Der Skontoabzug wird jährlich durch den Regierungsrat festgesetzt und im Amtsblatt publiziert.
 
-###### § 22 7. Zinsen – a) Vergütungszinsen
+###### § 22[^13] 7. Zinsen – a) Vergütungszinsen
 
-<sup>1</sup> Steuerbeträge, die auf Grund einer Rechnung zu viel bezahlt wurden, sind von Amtes wegen zu Gunsten der Steuerpflichtigen zu verzinsen.
+<sup>1</sup> Steuerbeträge, die aufgrund einer Rechnung zu viel bezahlt wurden, sind von Amtes wegen zu Gunsten der Steuerpflichtigen zu verzinsen. Ausgenommen sind Beträge, die aufgrund von interkantonalem Doppelbesteuerungsrecht zurückzuerstatten sind.
 
 <sup>2</sup> Der Vergütungszins ist vom Tage der Steuerzahlung (Eingangsvaluta) bis zur Rückzahlung zu berechnen, bei periodisch geschuldeten Steuern jedoch frühestens ab 1. Juli des Kalenderjahres, in dem die Steuerperiode endet. Vorbehalten bleibt die Verzinsung in Fällen nach § 19.
 
@@ -190,7 +190,7 @@ Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bu
 
 <sup>5</sup> Bei der Vereinbarung von Zahlungserleichterungen kann auf die Einforderung von Verzugszinsen verzichtet werden.
 
-###### § 24[^13] 8. Geringfügigkeit
+###### § 24[^14] 8. Geringfügigkeit
 
 <sup>1</sup> Steuern und Steuernachforderungen werden nicht eingefordert, wenn sie gesamthaft 25 Franken nicht übersteigen. Das Finanzdepartement kann Ausnahmen vorsehen.
 
@@ -200,7 +200,13 @@ Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bu
 
 <sup>4</sup> Vorbehalten bleiben Verrechnungen mit anderen Forderungen.
 
-###### § 25[^14] 9. Verrechnung und Steuerrückerstattung – a) Allgemeines
+###### § 24a[^15] 9. Zahlungsmodalitäten
+
+<sup>1</sup> Rechnungen der Bezugsorgane sind mittels Bank- oder Postüberweisung in Schweizer Währung zu begleichen.
+
+<sup>2</sup> Barzahlungen werden von den Bezugsorganen nicht entgegengenommen.
+
+###### § 25[^16] 10. Verrechnung und Steuerrückerstattung – a) Allgemeines
 
 <sup>1</sup> Mit der Schlussrechnung sind Steuerguthaben und Steuerforderungen aller steuerberechtigten Gemeinwesen im Kanton zu verrechnen. Soweit keine Verrechnung möglich ist, erfolgt vorbehältlich § 24 Abs. 3 eine Rückerstattung. Weitere Verrechnungen mit anderen Forderungen bleiben vorbehalten.
 
@@ -208,13 +214,13 @@ Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bu
 
 <sup>3</sup> Die Pflichtigen haben die Bezugsorgane unverzüglich über Veränderungen in den tatsächlichen Verhältnissen (Getrenntleben, Auszahlungskonto usw.) zu informieren. Im Unterlassungsfall tragen sie die Rechtsnachteile.
 
-###### § 26 b) Bei geschiedenen oder getrennt lebenden Eheleuten
+###### § 26[^17] b) Bei geschiedenen oder getrennt lebenden Eheleuten
 
-<sup>1</sup> Die Bezugsorgane können auf Grund einer von beiden Eheleuten unterzeichneten Vereinbarung von der hälftigen Rückerstattung nach § 193 Abs. 1 StG abweichen.
+<sup>1</sup> Die Bezugsorgane können auf Grund einer von beiden Eheleuten unterzeichneten Vereinbarung von der hälftigen Rückerstattung nach § 192 Abs. 1 StG abweichen.
 
 <sup>2</sup> Steuerguthaben sind in erster Linie zu verrechnen mit provisorischen Rechnungen oder Schlussrechnungen zuhanden beider Eheleute, der Rest je zur Hälfte mit provisorischen Rechnungen oder Schlussrechnungen zuhanden jedes Eheteils.
 
-###### § 26a[^15] c) Rückerstattung auf Antrag juristischer Personen
+###### § 26a[^18] c) Rückerstattung auf Antrag juristischer Personen
 
 <sup>1</sup> Juristische Personen können bei der zuständigen Bezugsbehörde einen Antrag auf Rückerstattung ihrer Steuerguthaben im Sinne von § 25 Abs. 1 und 2 stellen.
 
@@ -222,13 +228,13 @@ Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bu
 
 <sup>3</sup> Heisst die Bezugsbehörde den Antrag gut, verhängt sie eine Verrechnungssperre. Diese gilt bis zum Widerruf durch die Antragstellerin oder die Bezugsbehörde.
 
-###### § 27 10. Zahlungserleichterungen
+###### § 27[^19] 11. Zahlungserleichterungen
 
 <sup>1</sup> Zahlungserleichterungen nach § 189 StG sind zwischen den Bezugsorganen und den Schuldnern schriftlich zu vereinbaren. Mit den Zahlungserleichterungen sind auch die Voraussetzungen des Wegfalls zu regeln.
 
 <sup>2</sup> Ratenzahlungen sind in der Regel nicht über einen Zeitraum von mehr als einem Jahr vorzusehen.
 
-###### § 27a[^16] 11. Gerichtlicher Nachlassvertrag
+###### § 27a[^20] 12. Gerichtlicher Nachlassvertrag
 
 <sup>1</sup> Über ein Begehren um Durchführung eines gerichtlichen Nachlassvertrages entscheidet das Gericht.
 
@@ -236,7 +242,7 @@ Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bu
 
 <sup>3</sup> Genehmigt das Gericht den Nachlassvertrag, gelten die Steuern, soweit Nachlass gewährt wurde, als erlassen.
 
-###### § 27b[^17] 12. Aussergerichtlicher Nachlassvertrag und einvernehmliche private Schuldenbereinigung
+###### § 27b[^21] 13. Aussergerichtlicher Nachlassvertrag und einvernehmliche private Schuldenbereinigung
 
 <sup>1</sup> Über die Mitwirkung bei der Durchführung eines aussergerichtlichen Nachlassvertrages oder einer einvernehmlichen privaten Schuldenbereinigung nach Art. 333 ff. SchKG entscheiden die Bezugsorgane unabhängig der Höhe der Steuerforderung.
 
@@ -250,7 +256,7 @@ Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bu
 
 <sup>4</sup> Der nicht gedeckte Teil des Steuerbetrags gilt als erlassen.
 
-###### § 27c[^18] 13. Rückkauf von Verlustscheinen
+###### § 27c[^22] 14. Rückkauf von Verlustscheinen
 
 <sup>1</sup> Für den Rückkauf von Verlustscheinen ist das Amt für Finanzen zuständig. Die Erlassgrundsätze finden keine Anwendung.
 
@@ -266,7 +272,7 @@ Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bu
 
 <sup>3</sup> Vorbehalten bleibt § 29 Abs. 3.
 
-###### § 29[^19] 2. Betreibungs- und Konkursverfahren – a) Einleitung der Betreibung und Mahnverfahren
+###### § 29[^23] 2. Betreibungs- und Konkursverfahren – a) Einleitung der Betreibung und Mahnverfahren
 
 <sup>1</sup> Für Forderungen, denen eine rechtskräftige Verfügung oder ein rechtskräftiger Entscheid zu Grunde liegt und für die die Zahlungsfristen abgelaufen sind, ist Betreibung einzuleiten.
 
@@ -274,23 +280,23 @@ Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bu
 
 <sup>3</sup> Der Betreibung geht in der Regel ein Mahnverfahren voraus. Darauf kann insbesondere verzichtet werden bei Dringlichkeit oder wenn die Zahlungspflichtigen in der Schweiz keinen Wohnsitz haben oder ihnen gehörende Vermögenswerte mit Arrest belegt sind.
 
-###### § 30[^20] b) Einleitung der Betreibung vor Rechtskraft der Zahlungsverpflichtung
+###### § 30[^24] b) Einleitung der Betreibung vor Rechtskraft der Zahlungsverpflichtung
 
-Erfolgte eine Rechnungsstellung, kann der Betreibungsweg vor Rechtskraft der Zahlungsverpflichtung beschritten werden. Wird Rechtsvorschlag erhoben, können die Veranlagungs- und Einsprachebehörden oder Gerichtsinstanzen auf Antrag gleichzeitig mit den zu treffenden Sachverfügungen oder Entscheiden defi nitive Rechtsöffnung im Umfang des betriebenen Steuerbetrages erteilen.
+Erfolgte eine Rechnungsstellung, kann der Betreibungsweg vor Rechtskraft der Zahlungsverpflichtung beschritten werden. Wird Rechtsvorschlag erhoben, können die Veranlagungs- und Einsprachebehörden oder Gerichtsinstanzen auf Antrag gleichzeitig mit den zu treffenden Sachverfügungen oder Entscheiden definitive Rechtsöffnung im Umfang des betriebenen Steuerbetrages erteilen.
 
-###### § 30a[^21] c) Fortsetzung der Betreibung
+###### § 30a[^25] c) Fortsetzung der Betreibung
 
 <sup>1</sup> Betreibungen von Forderungen gegenüber natürlichen Personen werden auf dem Weg der Pfändung fortgesetzt. Abs. 2 bleibt vorbehalten.
 
-<sup>2</sup> Betreibungen von Forderungen gegenüber Inhabern von Einzelfirmen, Mitgliedern von Kollektivgesellschaften, unbeschränkt haftenden Mitgliedern einer Kommanditgesellschaft, Verwaltungsmitgliedern von Kommanditaktiengesellschaften oder gegenüber juristischen Personen, die im Sinne von 39 Abs. 1 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889 (SchKG)[^22] im Handelsregister eingetragen sind, werden auf dem Weg des Konkurses fortgesetzt.
+<sup>2</sup> Betreibungen von Forderungen gegenüber Inhabern von Einzelfirmen, Mitgliedern von Kollektivgesellschaften, unbeschränkt haftenden Mitgliedern einer Kommanditgesellschaft, Verwaltungsmitgliedern von Kommanditaktiengesellschaften oder gegenüber juristischen Personen, die im Sinne von 39 Abs. 1 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889 (SchKG)[^26] im Handelsregister eingetragen sind, werden auf dem Weg des Konkurses fortgesetzt.
 
-###### § 31[^23] d) Verzicht auf Betreibung
+###### § 31[^27] d) Verzicht auf Betreibung
 
 <sup>1</sup> Von der Betreibung kann abgesehen oder auf die Weiterführung einer Betreibung kann verzichtet werden, wenn sie nach den wirtschaftlichen Verhältnissen des Schuldners oder aus rechtlichen Gründen offensichtlich ergebnislos verlau fen würde.
 
 <sup>2</sup> Unter den gleichen Voraussetzungen kann auf die Einleitung oder Weiterführung einer Betreibung gegen solidarisch haftende oder mithaftende Personen verzichtet werden.
 
-###### § 32[^24] e) Verlustscheinbewirtschaftung
+###### § 32[^28] e) Verlustscheinbewirtschaftung
 
 <sup>1</sup> Verlustscheinforderungen sind nicht abtretbar.
 
@@ -328,9 +334,9 @@ Leistet die zur Sicherstellung verpflichtete Person innert der angesetzten Frist
 
 # IV. Abrechnungsverfahren unter Gemeinwesen
 
-###### § 37[^25]
+###### § 37[^29]
 
-###### § 38[^26] 1. Steuerabrechnung und Überweisung
+###### § 38[^30] 1. Steuerabrechnung und Überweisung
 
 <sup>1</sup> Das Amt für Finanzen stellt den Gemeinwesen die Steuerabrechnung bis spätestens am 15. Tag des Folgemonats zu. Diese weist die vom betreffenden Gemeinwesen vereinnahmten Steuern und den daraus zu überweisenden Betrag bei der Kantons-, Bezirks-, Gemeinde- und Kirchensteuer aus.
 
@@ -350,7 +356,7 @@ Das Finanzdepartement regelt das Abrechnungsverfahren über die nichtperiodische
 
 <sup>4</sup> Der Regierungsrat setzt die Pauschalvergütungen für die verschiedenen Gemeinwesen fest.
 
-###### § 41[^27] 4. Kontrollrecht
+###### § 41[^31] 4. Kontrollrecht
 
 <sup>1</sup> Die Gemeinwesen sind befugt, soweit erforderlich in die sie betreffende Abrechnung des Amtes für Finanzen Einsicht zu nehmen.
 
@@ -358,32 +364,32 @@ Das Finanzdepartement regelt das Abrechnungsverfahren über die nichtperiodische
 
 # V. Schlussbestimmungen
 
-###### § 42[^28] 1. Aufhebung bisherigen Rechts
+###### § 42[^32] 1. Aufhebung bisherigen Rechts
 
 Die folgenden Erlasse werden aufgehoben:
 
-- a) Verordnung über den Einzug der Steuern vom 21. Oktober 1968[^29];
-- b) Verordnung über den Bezug der Steuern bei juristischen Personen vom 7. Februar 1995[^30].
+- a) Verordnung über den Einzug der Steuern vom 21. Oktober 1968[^33];
+- b) Verordnung über den Bezug der Steuern bei juristischen Personen vom 7. Februar 1995[^34].
 
-###### § 42a[^31] 2. Übergangsbestimmungen – a) Teilrevision 2020
+###### § 42a[^35] 2. Übergangsbestimmungen – a) Teilrevision 2020
 
 Die neuen Bestimmungen finden erstmals Anwendung auf alle nach dem 31. Dezember 2020 in Rechnung gestellten Steuern.
 
-###### § 42b[^32] b) Teilrevision 2022
+###### § 42b[^36] b) Teilrevision 2022
 
 Die Bestimmung von § 26a findet Anwendung auf alle Steuerbezugsverfahren ab dem Jahr 2023.
 
-###### § 42c[^33] c) Teilrevision 2024
+###### § 42c[^37] c) Teilrevision 2024
 
 Die Bestimmungen von §§ 7 Abs. 2 und 27c Abs. 1 finden ab 1. Januar 2025 auf alle noch nicht verjährten Verlustscheine Anwendung.
 
-###### § 43[^34] 3. Inkrafttreten
+###### § 43[^38] 3. Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2001 in Kraft.[^35]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2001 in Kraft.[^39]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-12 mit Änderungen vom 3. November 2004 (GS 20-602), vom 21. November 2006 (GS 21-96), vom 22. Dezember 2009 (GS 22-87), vom 10. Dezember 2013 (GS 23-96c), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19d), vom 10. Dezember 2014 (GS 24-25), vom 9. Dezember 2015 (FHV, GS 24-60e), vom 13. Dezember 2016 (GS 24-87), vom 10. Dezember 2019 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 25-66b), vom 17. November 2020 (GS 26-28), vom 20. Dezember 2022 (RRB betr. Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 26-100d) und vom 10. Dezember 2024 (RRB betr. Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 27-53e).
+[^1]: GS 20-12 mit Änderungen vom 3. November 2004 (GS 20-602), vom 21. November 2006 (GS 21-96), vom 22. Dezember 2009 (GS 22-87), vom 10. Dezember 2013 (GS 23-96c), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19d), vom 10. Dezember 2014 (GS 24-25), vom 9. Dezember 2015 (FHV, GS 24-60e), vom 13. Dezember 2016 (GS 24-87), vom 10. Dezember 2019 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 25-66b), vom 17. November 2020 (GS 26-28), vom 20. Dezember 2022 (RRB betr. Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 26-100d), vom 10. Dezember 2024 (RRB betr. Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 27-53e) und vom 16. Dezember 2025 (RRB betr. Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 27-87b).
 [^2]: Erlasstitel in der Fassung vom 20. Dezember 2022.
 [^3]: SRSZ 172.200.
 [^4]: Überschrift und Absatz in der Fassung vom 21. Oktober 2014.
@@ -395,26 +401,30 @@ Die Bestimmungen von §§ 7 Abs. 2 und 27c Abs. 1 finden ab 1. Januar 2025 auf a
 [^10]: Abs. 2 und 3 in der Fassung vom 10. Dezember 2019.
 [^11]: Abs. 2 in der Fassung vom 10. Dezember 2013.
 [^12]: Abs. 3 neu eingefügt am 13. Dezember 2016; Abs. 1 und 2 in der Fassung vom 17. November 2020.
-[^13]: Abs. 1 in der Fassung vom 10. Dezember 2024.
-[^14]: Überschrift in der Fassung vom 20. Dezember 2022.
-[^15]: Neu eingefügt am 20. Dezember 2022.
-[^16]: Neu eingefügt am 21. November 2006.
-[^17]: Neu eingefügt am 21. November 2006.
-[^18]: Neu eingefügt am 21. November 2006; Abs. 1 in der Fassung vom 10. Dezember 2024.
-[^19]: Abs. 4 aufgehoben am 17. November 2020, Überschrift in der Fassung vom 10. Dezember 2024.
-[^20]: Überschrift in der Fassung vom 10. Dezember 2024.
-[^21]: Neu eingefügt am 10. Dezember 2024.
-[^22]: SR 281.1.
-[^23]: Überschrift in der Fassung vom 10. Dezember 2024.
-[^24]: Abs. 1 bis 3 in der Fassung vom und Abs. 4 neu eingefügt am 10. Dezember 2024, bisherige Abs. 2 und 3 werden zu Abs. 3 und 4.
-[^25]: Aufgehoben am 10. Dezember 2019.
-[^26]: Abs. 1 und 2 in der Fassung vom, Abs. 3 bis 5 aufgehoben am 10. Dezember 2019; Überschrift in der Fassung vom 20. Dezember 2022.
-[^27]: Abs. 1 in der Fassung vom 10. Dezember 2019.
-[^28]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 bis 4 aufgehoben am 20. Dezember 2022.
-[^29]: GS 15-541.
-[^30]: GS 19-27.
-[^31]: Neu eingefügt am 17. November 2020; Überschrift in der Fassung vom 20. Dezember 2022.
-[^32]: Neu eingefügt am 20. Dezember 2022.
-[^33]: Neu eingefügt am 10. Dezember 2024.
-[^34]: Überschrift, Abs. 1 und 2 in der Fassung vom 20. Dezember 2022.
-[^35]: Änderungen vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1883), vom 21. November 2006 am 1. Januar 2007 (Abl 2006 2049), vom 22. Dezember 2009 am 1. Januar 2010 (Abl 2009 2934), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2981), vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452), vom 10. Dezember 2014 am 1. Januar 2015 (Abl 2014 2818), vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849), vom 13.Dezember 2016 am 1. Januar 2017 (Abl 2016 2871), vom 10. Dezember 2019 am 1. Januar 2020 (Abl 2019 3001), vom 17. November 2020 am 1. Januar 2021 (Abl 2020 2915), vom 20. Dezember 2022 am 1. Januar 2023 (Abl 2022 3168) und vom 10. Dezember 2024 am 1. Januar 2025 (Abl 2024 3120) in Kraft getreten.
+[^13]: Abs. 1 in der Fassung vom 16. Dezember 2025.
+[^14]: Abs. 1 in der Fassung vom 10. Dezember 2024.
+[^15]: Neu eingefügt am 16. Dezember 2025.
+[^16]: Überschrift in der Fassung vom 16. Dezember 2025.
+[^17]: Abs. 1 in der Fassung vom 16. Dezember 2025.
+[^18]: Neu eingefügt am 20. Dezember 2022.
+[^19]: Überschrift in der Fassung vom 16. Dezember 2025.
+[^20]: Neu eingefügt am 21. November 2006; Überschrift in der Fassung vom 16. Dezember 2025.
+[^21]: Neu eingefügt am 21. November 2006; Überschrift in der Fassung vom 16. Dezember 2025.
+[^22]: Neu eingefügt am 21. November 2006; Abs. 1 in der Fassung vom 10. Dezember 2024; Überschrift in der Fassung vom 16. Dezember 2025.
+[^23]: Abs. 4 aufgehoben am 17. November 2020, Überschrift in der Fassung vom 10. Dezember 2024.
+[^24]: Überschrift in der Fassung vom 10. Dezember 2024.
+[^25]: Neu eingefügt am 10. Dezember 2024.
+[^26]: SR 281.1.
+[^27]: Überschrift in der Fassung vom 10. Dezember 2024.
+[^28]: Abs. 1 bis 3 in der Fassung vom und Abs. 4 neu eingefügt am 10. Dezember 2024, bisherige Abs. 2 und 3 werden zu Abs. 3 und 4.
+[^29]: Aufgehoben am 10. Dezember 2019.
+[^30]: Abs. 1 und 2 in der Fassung vom, Abs. 3 bis 5 aufgehoben am 10. Dezember 2019; Überschrift in der Fassung vom 20. Dezember 2022.
+[^31]: Abs. 1 in der Fassung vom 10. Dezember 2019.
+[^32]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 bis 4 aufgehoben am 20. Dezember 2022.
+[^33]: GS 15-541.
+[^34]: GS 19-27.
+[^35]: Neu eingefügt am 17. November 2020; Überschrift in der Fassung vom 20. Dezember 2022.
+[^36]: Neu eingefügt am 20. Dezember 2022.
+[^37]: Neu eingefügt am 10. Dezember 2024.
+[^38]: Überschrift, Abs. 1 und 2 in der Fassung vom 20. Dezember 2022.
+[^39]: Änderungen vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1883), vom 21. November 2006 am 1. Januar 2007 (Abl 2006 2049), vom 22. Dezember 2009 am 1. Januar 2010 (Abl 2009 2934), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2981), vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452), vom 10. Dezember 2014 am 1. Januar 2015 (Abl 2014 2818), vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849), vom 13.Dezember 2016 am 1. Januar 2017 (Abl 2016 2871), vom 10. Dezember 2019 am 1. Januar 2020 (Abl 2019 3001), vom 17. November 2020 am 1. Januar 2021 (Abl 2020 2915), vom 20. Dezember 2022 am 1. Januar 2023 (Abl 2022 3168), vom 10. Dezember 2024 am 1. Januar 2025 (Abl 2024 3120) und vom 16. Dezember 2025 am 1. Januar 2026 (Abl 2025 3178) in Kraft getreten.
