@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordonnance du 16 décembre 1985 sur la protection de l'air (OPair)"
 short: "OPair"
 lang: "fr"
-version: "2025-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20250901/fr/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20250901-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20260101-fr-xml-7.xml"
 format: "akn"
 ---
 
 814.318.142.1
 
-Ordonnance<br>sur la protection de l’air
+Ordonnance <br>sur la protection de l’air
 
 (OPair)
 
-du 16 décembre 1985 (État le 1<sup>er</sup> septembre 2025)
+du 16 décembre 1985 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -712,7 +712,7 @@ Pour la limitation des diverses substances contenues dans les poussières, on ap
 
 ### 52 Tableau des substances inorganiques essentiellement sous forme de poussières
 
-| Substance |  | Exprimé en | Classe |
+| Substance | Exprimé en | Classe |  |
 |---|---|---|---|
 | Antimoine <sup>a</sup> | et ses composés | Sb | 3 |
 | Arsenic <sup>a</sup> | et ses composés, à l’exception de l’hydrogène arsénié | As | 2 |
@@ -734,8 +734,7 @@ Pour la limitation des diverses substances contenues dans les poussières, on ap
 | Tellure | et ses composés | Te | 2 |
 | Thallium | et ses composés | Tl | 1 |
 | Vanadium | et ses composés | V | 3 |
-| <sup>a</sup> Pour autant qu’il ne soit pas considéré comme un composé cancérigène au sens du ch. 8. |  |  |  |
-| <sup>b</sup> Pour autant qu’il soit facilement soluble. |  |  |  |
+| <sup>a</sup> Pour autant qu’il ne soit pas considéré comme un composé cancérigène au sens du ch. 8.<sup>b</sup> Pour autant qu’il soit facilement soluble. |  |  |  |
 
 ## 6 Substances inorganiques sous forme de gaz ou de vapeur
 
@@ -823,7 +822,7 @@ La concentration des émissions d’une des substances figurant au ch. 62 ne doi
 | Anhydride maléique | C<sub>4</sub>H<sub>2</sub>O<sub>3</sub> | 1 |
 | Aniline | C<sub>6</sub>H<sub>7</sub>N | 1 |
 | Benzoate de méthyle | C<sub>8</sub>H<sub>8</sub>O<sub>2</sub> | 3 |
-| Biphényle | C12H10 | 1 |
+| Biphényle | C<sub>12</sub>H<sub>10</sub> | 1 |
 | Bois (v. poussière de bois) |  |  |
 | Bromométhane | CH<sub>3</sub>Br | 1 |
 | 2-Butanone | C<sub>4</sub>H<sub>8</sub>O | 3 |
@@ -853,7 +852,7 @@ La concentration des émissions d’une des substances figurant au ch. 62 ne doi
 | Diéthanolamine (v. 2,2’-Iminodiéthanol) |  |  |
 | Diéthylamine | C<sub>4</sub>H<sub>11</sub>N | 1 |
 | Diéthyléther | C<sub>4</sub>H<sub>10</sub>O | 3 |
-| Di-(2-éthylhexyl)-phtalate | C24H38O4 | 2 |
+| Di-(2-éthylhexyl)-phtalate | C<sub>24</sub>H<sub>38</sub>O<sub>4</sub> | 2 |
 | Diisobutylcétone (v. 2,6-Diméthylheptane-4-one) |  |  |
 | Diméthylamine | C<sub>2</sub>H<sub>7</sub>N | 1 |
 | N,N-Diméthylformamide | C<sub>3</sub>H<sub>7</sub>NO | 2 |
@@ -921,7 +920,7 @@ La concentration des émissions d’une des substances figurant au ch. 62 ne doi
 | Paraffines (v. Alcanes) |  |  |
 | Perchloréthène (v. Tétrachloréthène) |  |  |
 | Phénol | C<sub>6</sub>H<sub>6</sub>O | 1 |
-| Pinène | C10H16 | 3 |
+| Pinène | C<sub>10</sub>H<sub>16</sub> | 3 |
 | Poussière de bois, sous forme respirable (sauf le hêtre et le chêne) |  | 1 |
 | 2-Propénal | C<sub>3</sub>H<sub>4</sub>O | 1 |
 | Propionaldéhyde (v. Aldéhyde propionique) |  |  |
@@ -936,7 +935,7 @@ La concentration des émissions d’une des substances figurant au ch. 62 ne doi
 | Thioalcools |  | 1 |
 | Thioéthers |  | 1 |
 | Toluène | C<sub>7</sub>H<sub>8</sub> | 2 |
-| Tolylène-2,4,-diisocyanate (v. 4-Méthyl-m-phénylènediisocyanate) |  |  |
+| Tolylène-2,4,-diisocyanate <br>(v. 4-Méthyl-m-phénylènediisocyanate) |  |  |
 | 1,1,1-Trichloréthane | C<sub>2</sub>H<sub>3</sub>Cl<sub>3</sub> | 1 |
 | 1,1,2-Trichloréthane | C<sub>2</sub>H<sub>3</sub>Cl<sub>3</sub> | 1 |
 | Trichlorométhane | CHCl<sub>3</sub> | 1 |
@@ -982,7 +981,7 @@ Sont réputées cancérigènes les substances répertoriées comme telles (ca) d
 | 1-Chloro-2,3-époxypropane | C<sub>3</sub>H<sub>5</sub>ClO | 3 |
 | 2-Chloro-1,3-butadiène | C<sub>4</sub>H<sub>5</sub>Cl | 3 |
 | α-Chlorotoluène | C<sub>7</sub>H<sub>7</sub>Cl | 3 |
-| α-Chlorotoluènes: mélanges d’α-chlorotoluène, d’α, α-dichlorotoluène, d’α, α, α-trichlorotoluène et de chlorure de benzoyle |  | 3 |
+| α-Chlorotoluènes: mélanges d’α-chlorotoluène, d’α, α‑dichlorotoluène, d’α, α, α-trichlorotoluène et de chlorure de benzoyle |  | 3 |
 | Chlorure de vinyle | C<sub>2</sub>H<sub>3</sub>Cl | 3 |
 | Composés de chrome (VI) (sous forme respirable) en tant que chromate de calcium, chromate de chrome (III), chromate de strontium et chromate de zinc, exprimés en Cr | Cr | 2 |
 | Cobalt (sous forme de poussière ou aérosols respirables de cobalt métallique et sels de cobalt peu solubles), exprimés en Co | Co | 2 |
@@ -1254,7 +1253,7 @@ Les émissions d’anhydride sulfurique ne doivent pas dépasser 60 mg/m<sup>3</
 
 Le taux d’émission du soufre ne doit pas dépasser les valeurs limites suivantes:
 
-| Pour les installations dont la capacité de production est de | Valeur limite en pour-cent (% masse) |
+| Pour les installations <br>dont la capacité de production est de | Valeur limite <br>en pour-cent (% masse) |
 |---|---|
 | moins de 20 t/jour | 3,0 |
 | de 20 à 50 t/jour | 2,0 |
@@ -1535,7 +1534,7 @@ Les émissions sous forme de poussières ne doivent pas dépasser au total 5 mg/
 
 #### 483 Dioxines et furanes
 
-Les dibenzo-p-dioxines (dioxines) et les dibenzofuranes (furanes) émis par les fours à arc électrique, exprimés en somme des équivalents de toxicité selon la norme EN 1948-1[^79], ne dépasseront pas 0,1 ng/m<sup>3</sup>.
+Les dibenzo-p-dioxines (dioxines) et les dibenzofuranes (furanes) émis par les fours à arc électrique, exprimés en somme des équivalents de toxicité selon la norme EN 1948‑1[^79], ne dépasseront pas 0,1 ng/m<sup>3</sup>.
 
 ## 5 Agriculture et denrées alimentaires
 
@@ -1744,7 +1743,7 @@ Lorsqu’il s’agit d’une installation dans laquelle des produits sont trait�
 - h. ammoniac et composés de l’ammonium, exprimés en ammoniac: 5 mg/m3;
 - i. matières organiques sous forme de gaz, exprimées en carbone total: 20 mg/m3;
 - k. monoxyde de carbone: 50 mg/m3;
-- l. dibenzo-p-dioxines polychlorées (dioxines) et dibenzofuranes (furanes), exprimés en somme des équivalents de toxicité selon la norme EN 1948-1[^83]: 0,1 ng/m3.
+- l. dibenzo-p-dioxines polychlorées (dioxines) et dibenzofuranes (furanes), exprimés en somme des équivalents de toxicité selon la norme EN 1948‑1[^83]: 0,1 ng/m3.
 
 <sup>2</sup> Pour les installations présentant une teneur en oxydes d’azote (monoxyde et dioxyde), exprimés en dioxyde d’azote, de 1000 mg/m<sup>3</sup> ou plus dans le gaz brut, l’autorité peut, en dérogation de l’al. 1, let. h, fixer une valeur limite d’émission moins sévère pour l’ammoniac et les composés de l’ammonium.
 
@@ -1857,9 +1856,9 @@ Les émissions ne dépasseront pas les valeurs limites suivantes:
 
 |  | Puissance calorifique |  |  |  |
 |---|---|---|---|---|
-|  | jusqu’à<br>1 MW | plus de 1 MW <br>à 10 MW | plus de <br>10 MW |  |
+|  | jusqu’à <br>1 MW | plus de 1 MW <br>à 10 MW | plus de <br>10 MW |  |
 | – Grandeur de référence: |  |  |  |  |
-| les valeurs limites se rapportent à une teneur en oxygène des effluents gazeux de | %vol | 13 | 11 | 11 |
+| les valeurs limites se rapportent à une teneur en oxygène des effluents gazeux de | % vol | 13 | 11 | 11 |
 | – Particules solides au total: | mg/m<sup>3</sup> | 20 | 20 | 10 |
 | – Monoxyde de carbone (CO) | mg/m<sup>3</sup> | 500 | 250 | 150 |
 | – Oxydes d’azote (NO<sub>x</sub>), exprimés en dioxyde d’azote (NO<sub>2</sub>)<sup>1</sup> | mg/m<sup>3</sup> | 250 | 250 | 150 |
@@ -1899,9 +1898,9 @@ Seuls des combustibles et des carburants gazeux au sens de l’annexe 5, ch. 41,
 
 <sup>1</sup> Les émissions des moteurs à combustion stationnaires ne dépasseront pas les valeurs limites suivantes:
 
-|  |  | Puissance calorifique |  |  |
+|  | Puissance calorifique |  |  |  |
 |---|---|---|---|---|
-|  |  | jusqu’à 100 kW | sup. à 100 kW | sup. à 1 MW |
+|  | jusqu’à 100 kW | sup. à 100 kW | sup. à 1 MW |  |
 | – Monoxyde de carbone (CO) | mg/m<sup>3</sup> |  |  |  |
 | – fonctionnement avec des combustibles ou des carburants gazeux au sens de l’annexe 5, ch. 41, al. 1 |  | 650 | 300 | 300 |
 | – fonctionnement avec des combustibles ou des carburants gazeux au sens de l’annexe 5, ch. 41, al. 1, let. d et e, si l’installation fonctionne à 80 % par an, au moins, avec des carburants |  | 1300 | 650 | 300 |
@@ -1949,9 +1948,9 @@ Lors de l’utilisation de combustibles et de carburants liquides, les émission
 
 Les émissions de monoxyde de carbone ne dépasseront pas les valeurs suivantes:
 
-|  |  | Puissance calorifique |  |
+|  | Puissance calorifique |  |  |
 |---|---|---|---|
-|  |  | jusqu’à <br>40 MW | sup.à 40 MW |
+|  | jusqu’à <br>40 MW | sup.à <br>40 MW |  |
 | – Monoxyde de carbone (CO) | mg/m<sup>3</sup> |  |  |
 | – fonctionnement avec des combustibles ou des carburants gazeux au sens de l’annexe 5, ch. 41, al. 1, ou avec des combustibles ou des carburants liquides |  | 100 | 35 |
 | – fonctionnement avec des combustibles ou des carburants gazeux au sens de l’annexe 5, ch. 41, al. 1, let. d et e, lorsque l’installation est exploitée annuellement au moins à 80 % avec ces produits |  | 240 | 35 |
@@ -1964,9 +1963,9 @@ Les émissions d’oxydes de soufre, exprimées en anhydride sulfureux, ne dépa
 
 <sup>1</sup> Les émissions d’oxydes d’azote (monoxyde et dioxyde), exprimées en dioxyde d’azote, ne dépasseront pas les valeurs limites suivantes:
 
-|  |  | Puissance calorifique |  |
+|  | Puissance calorifique |  |  |
 |---|---|---|---|
-|  |  | jusqu’à 40 MW | sup. à 40 MW |
+|  | jusqu’à <br>40 MW | sup. à <br>40 MW |  |
 | – Oxydes d’azote (NO<sub>x</sub>) | mg/m<sup>3</sup> |  |  |
 | – fonctionnement avec des combustibles ou des carburants gazeux au sens de l’annexe 5, ch. 41, al. 1 |  | 40 | 20 |
 | – fonctionnement avec des combustibles ou des carburants liquides |  | 50 | 40 |
@@ -2063,7 +2062,7 @@ Les émissions de monoxyde de carbone ne dépasseront pas 50 mg/m<sup>3</sup>.
 
 ### 87 Installations de traitement de surfaces
 
-<sup>1</sup> Les dispositions du présent chiffre s’appliquent aux installations destinées au traitement des surfaces d’objets et de produits en métal, verre, céramique, matières plastiques, caoutchouc ou autres matières par des substances organiques halogénées dont le point d’ébullition est inférieur à 150° C à une pression de 1013 mbar.
+<sup>1</sup> Les dispositions du présent chiffre s’appliquent aux installations destinées au traitement des surfaces d’objets et de produits en métal, verre, céramique, matières plastiques, caoutchouc ou autres matières par des substances organiques halogénées dont le point d’ébullition est inférieur à 150 °C à une pression de 1013 mbar.
 
 <sup>2</sup> Les installations de traitement de surfaces seront équipées et exploitées comme suit:
 
@@ -2209,9 +2208,9 @@ L’huile de chauffage «moyenne» ou «lourde» ne doit pas être utilisée dan
 
 <sup>1</sup> Les émissions des installations de combustion alimentées au charbon, aux briquettes ou au coke ne dépasseront pas les valeurs suivantes:
 
-|  |  | Puissance calorifique |  |  |  |  |  |
+|  | Puissance calorifique |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|
-|  |  | jusqu’à<br>70 kW | plus de<br>70 kW à<br>500 kW | plus de<br>500 kW à<br>1 MW | plus de<br>1 MW à<br>10 MW | plus de<br>10 MW à<br>100 MW | plus de<br>100 MW |
+|  | jusqu’à<br>70 kW | plus de<br>70 kW à<br>500 kW | plus de<br>500 kW à<br>1 MW | plus de<br>1 MW à<br>10 MW | plus de<br>10 MW à<br>100 MW | plus de<br>100 MW |  |
 | Charbon, briquettes, coke |  |  |  |  |  |  |  |
 | – Grandeur de référence:les valeurs limites se rapportent à une teneur en oxygène des effluents gazeux de | % vol | 7 | 7 | 7 | 7 | 7 | 6 |
 | – Particules solides au total: | mg/m<sup>3</sup> | 100 | 50 | 20 | 20 | 10 | 10 |
@@ -2220,7 +2219,7 @@ L’huile de chauffage «moyenne» ou «lourde» ne doit pas être utilisée dan
 | – foyers à lit fluidisé | mg/m<sup>3</sup> | – | – | – | 350 | 350 | 200 |
 | – autres chauffages utilisant de la houille | mg/m<sup>3</sup> | – | – | – | 1300 | 350 | 150 |
 | – autres installations | mg/m<sup>3</sup> | – | – | – | 1000 | 350 | 150 |
-| – Oxydes d’azote (NO<sub>x</sub>), <br>exprimés en dioxyde d’azote (NO<sub>2</sub>) | mg/m<sup>3</sup> | – | – | – | 500 | 200 | 150 |
+| – Oxydes d’azote (NO<sub>x</sub>), exprimés en dioxyde d’azote (NO<sub>2</sub>) | mg/m<sup>3</sup> | – | – | – | 500 | 200 | 150 |
 | – Ammoniac et composés de l’ammonium, exprimés en ammoniac<sup>1</sup> | mg/m<sup>3</sup> | 30 | 30 | 30 | 30 | 30 | 30 |
 | Remarques:– Un tiret dans le tableau signifie qu’aucune limitation n’est prescrite ni dans l’annexe 3 ni dans l’annexe 1.<sup>1</sup> Cette limite d’émission n’a de sens que pour les installations de combustion équipées d’un dispositif de dénitrification. |  |  |  |  |  |  |  |
 
@@ -2250,9 +2249,9 @@ Dans les installations de combustion d’une puissance calorifique inférieure �
 
 <sup>1</sup> Les émissions des installations de combustion alimentées au bois de chauffage au sens de l’annexe 5, ch. 31, al. 1, ne dépasseront pas les valeurs suivantes:
 
-|  |  | Puissance calorifique |  |  |  |  |
+|  | Puissance calorifique |  |  |  |  |  |
 |---|---|---|---|---|---|---|
-|  |  | jusqu’à<br>70 kW | plus de<br>70 kW à<br>500 kW | plus de<br>500 kW à<br>1 MW | plus de<br>1 MW à<br>10 MW | plus de<br>10 MW |
+|  | jusqu’à<br>70 kW | plus de<br>70 kW à<br>500 kW | plus de<br>500 kW à<br>1 MW | plus de<br>1 MW à<br>10 MW | plus de<br>10 MW |  |
 | Bois de chauffage |  |  |  |  |  |  |
 | – Grandeur de référence:les valeurs limites se rapportent à une teneur en oxygène des effluents gazeux de | % vol | 13 | 13 | 13 | 11 | 11 |
 | – Pour le bois de chauffage au sens de l’annexe 5, ch. 31, al. 1, let. a, b ou d, ch. 1 |  |  |  |  |  |  |
@@ -2391,15 +2390,15 @@ Si une même installation de combustion est alimentée alternativement avec diff
 
 <sup>2</sup> La valeur limite du mélange se calcule selon la formule suivante:
 
-G<sub>m</sub> = G<sub>1</sub> × <sub>[Bild]</sub> + G<sub>2</sub> × <sub>[Bild]</sub> + ... + G<sub>n</sub> × <sub>[Bild]</sub>
+Gm=G1×E1Etot+G2×E2(21−B1)Etot(21−B2)+⋯+Gn×En(21−B1)Etot(21−Bn)
 
 Signification:
 
 - G<sub>m</sub> = valeur limite pondérée du mélange de combustibles, rapportée à une teneur en oxygène B<sub>1</sub>
-- G<sub>1</sub>, G<sub>2</sub> ... G<sub>n</sub> = valeur limite d’émission des différents combustibles[^87]
-- E<sub>1</sub>, E<sub>2</sub> ... E<sub>n</sub> = énergie fournie par combustible et par heure
-- E<sub>tot</sub> = E<sub>1</sub> + E<sub>2</sub> + .... E<sub>n</sub>
-- B<sub>1</sub>, B<sub>2</sub> ... B<sub>n</sub> = grandeur de référence (teneur en oxygène à laquelle sont rapportées les valeurs limites d’émission pour le premier, le deuxième et les autres combustibles)
+- G<sub>1</sub>, G<sub>2</sub> … G<sub>n</sub> = valeur limite d’émission des différents combustibles[^87]
+- E<sub>1</sub>, E<sub>2</sub> … E<sub>n</sub> = énergie fournie par combustible et par heure
+- E<sub>tot</sub> = E<sub>1</sub> + E<sub>2</sub> + … E<sub>n</sub>
+- B<sub>1</sub>, B<sub>2</sub> … B<sub>n</sub> = grandeur de référence (teneur en oxygène à laquelle sont rapportées les valeurs limites d’émission pour le premier, le deuxième et les autres combustibles)
 
 <sup>3</sup> On procédera par analogie à l’al. 2 pour calculer le taux d’émission déterminant du soufre.
 
@@ -2434,7 +2433,7 @@ La présente annexe s’applique aux machines de chantier et à leurs systèmes 
 - a. retenir 97 % des particules solides d’un diamètre de 20 à 300 nm à l’état neuf et après un fonctionnement continu de 1000 h lors d’une utilisation caractéristique;
 - b. retenir 90 % des particules solides pendant le processus de régénération;
 - c. être munis d’une surveillance électronique qui enregistre les pertes de pression risquant de nuire au fonctionnement, qui déclenche l’alarme et qui interrompt l’apport d’additif s’ils sont endommagés;
-- d. ne pas dépasser le coefficient d’opacité de 0,15 m<sup>-1</sup> lorsque le moteur est en accélération libre;
+- d. ne pas dépasser le coefficient d’opacité de 0,15 m<sup>–1</sup> lorsque le moteur est en accélération libre;
 - e. être fabriqués de manière à ce qu’il soit impossible de les installer dans le sens inverse à la direction d’écoulement;
 - f. être dotés d’instructions de nettoyage et d’entretien;
 - g. fonctionner sans additifs contenant du cuivre ni revêtements catalytiques à base de cuivre dans le système de gaz d’échappement, et
@@ -2605,7 +2604,7 @@ La teneur en soufre des gaz selon le ch. 41, let. a et b, ne dépassera pas 190 
 | Essence pour moteur |  |  |  |  |
 | – Indice d’octane recherche |  | 95,0<sup>c</sup> | – | EN ISO 5164 |
 | – Indice d’octane moteur |  | 85,0<sup>c</sup> | – | EN ISO 5163 |
-| – Tension de vapeur (DVPE): |  |  |  | EN 13016-1 |
+| – Tension de vapeur (DVPE): |  |  |  | EN 13016‑1 |
 | – période estivale | kPa | – | 60,0<sup>d</sup> |  |
 | – Distillation: |  |  |  | EN ISO 3405 |
 | – évaporé à 100 °C | % (*V/V*) | 46,0 | – |  |
@@ -2613,9 +2612,9 @@ La teneur en soufre des gaz selon le ch. 41, let. a et b, ne dépassera pas 190 
 | – Analyse des hydrocarbures: |  |  |  |  |
 | – oléfines | % (*V/V*) | – | 18,0 | EN 15553, EN ISO 22854 |
 | – aromatiques | % (*V/V*) | – | 35,0 | EN 15553, EN ISO 22854 |
-| – benzène | % (*V/V*) | – | 1,00 | EN 12177, EN 238,<br>EN ISO 22854 |
-| – Teneur en oxygène | % (*m/m*) | – | 3,7 | EN 1601, EN 13132, <br>EN ISO 22854 |
-| – Composés oxygénés: |  |  |  | EN 1601, EN 13132,<br>EN ISO 22854 |
+| – benzène | % (*V/V*) | – | 1,00 | EN 12177, EN 238, EN ISO 22854 |
+| – Teneur en oxygène | % (*m/m*) | – | 3,7 | EN 1601, EN 13132, EN ISO 22854 |
+| – Composés oxygénés: |  |  |  | EN 1601, EN 13132, EN ISO 22854 |
 | – méthanol | % (*V/V*) | – | 3,0 |  |
 | – éthanol | % (*V/V*) | – | 10,0 |  |
 | – alcool isopropylique | % (*V/V*) | – | 12,0 |  |
@@ -2634,7 +2633,7 @@ La teneur en soufre des gaz selon le ch. 41, let. a et b, ne dépassera pas 190 
 | <sup>d</sup> Applicable à l’essence utilisée du 1<sup>er</sup> mai au 30 septembre. |  |  |  |  |
 | <sup>e</sup> Autres mono-alcools et éthers dont le point final de distillation n’est pas supérieur à 210 °C. |  |  |  |  |
 
-<sup>1bis</sup> Si du bioéthanol est ajouté à l’essence pour moteurs, la valeur maximale de 60,0 kPa au sens de l’al. 1 pour la tension de vapeur durant la période estivale peut être dépassée jusqu’au 30 septembre 2025 dans la marge mentionnée ci-après:
+<sup>1bis</sup> Si du bioéthanol est ajouté à l’essence pour moteurs, la valeur maximale de 60,0 kPa au sens de l’al. 1 pour la tension de vapeur durant la période estivale peut être dépassée jusqu’au 30 septembre 2030 dans la marge mentionnée ci-après:
 
 | Teneur en bioéthanol | % (*V/V*) | 1,0 | 2,0 | 3,0 | 4,0 | 5,0 | 6,0 | 7,0 | 8,0 | 9,0 | 10,0 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -2760,11 +2759,11 @@ g (–) = facteur de correction pour les zones de construction et de végétatio
 
 Q (g/h) = débit massique du polluant atmosphérique émis; les émissions d’oxydes d’azote (monoxyde et dioxyde) sont exprimées en dioxyde d’azote
 
-R<sub>n</sub> (m<sup>3</sup>/h) = débit volumique des effluents gazeux dans les conditions standard (0°C, 1013 mbar)
+R<sub>n</sub> (m<sup>3</sup>/h) = débit volumique des effluents gazeux dans les conditions standard (0 °C, 1013 mbar)
 
 t (°C) = température des effluents gazeux à la sortie de la cheminée
 
-Δt (°C) = t – 10°C
+Δt (°C) = t – 10 °C
 
 F (m<sup>4</sup>/s<sup>3</sup>) = flux ascensionnel; F = 3,18 × 10<sup>-6</sup> x R<sub>n</sub> × Δt
 
@@ -2835,13 +2834,11 @@ Annexe 7
 | Plomb (Pb) dans les poussières en suspension (PM10) | 500 ng/m<sup>3</sup> | Moyenne annuelle (moyenne arithmétique) |
 | Cadmium (Cd) dans les poussières en suspension (PM10) | 1,5 ng/m<sup>3</sup> | Moyenne annuelle (moyenne arithmétique) |
 | Retombées de poussières (total) | 200 mg/(m<sup>2</sup> × d) | Moyenne annuelle (moyenne arithmétique) |
-| Plomb (Pb) dans retombées de poussières | 100 µg/(m<sup>2</sup> × d) | Moyenne annuelle (moyenne arithmétique) |
-| Cadmium (Cd) dans retombées de poussières | 2 µg/(m<sup>2</sup> × d) | Moyenne annuelle (moyenne arithmétique) |
-| Zinc (Zn) dans retombées de poussières | 400 µg/(m<sup>2</sup> × d) | Moyenne annuelle (moyenne arithmétique) |
-| Thallium (Tl) dans retombées de poussières | 2 µg/(m<sup>2</sup> × d) | Moyenne annuelle (moyenne arithmétique) |
+| Plomb (Pb)<br>dans retombées de poussières | 100 µg/(m<sup>2</sup> × d) | Moyenne annuelle (moyenne arithmétique) |
+| Cadmium (Cd)<br>dans retombées de poussières | 2 µg/(m<sup>2</sup> × d) | Moyenne annuelle (moyenne arithmétique) |
+| Zinc (Zn)<br>dans retombées de poussières | 400 µg/(m<sup>2</sup> × d) | Moyenne annuelle (moyenne arithmétique) |
+| Thallium (Tl)<br>dans retombées de poussières | 2 µg/(m<sup>2</sup> × d) | Moyenne annuelle (moyenne arithmétique) |
 | Remarques: mg = milligramme: 1 mg = 0,001 g µg = microgramme: 1 µg =0,001 mg ng = nanogramme: 1 ng = 0,001 µg d = jour «≤» signifie «plus petit ou égal à». <sup>a</sup> Poussières fines en suspension d’un diamètre aérodynamique inférieur à 10 µm.<sup>b</sup> Poussières fines en suspension d’un diamètre aérodynamique inférieur à 2,5 µm. |  |  |
-
-# Table des matières
 
 [^1]: RS 814.01
 [^2]: Introduite par le ch. I de l’O du 20 nov. 1991, en vigueur depuis le 1er fév. 1992 (RO 1992 124).

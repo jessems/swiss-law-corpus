@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)"
 short: "LRV"
 lang: "de"
-version: "2025-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20250901/de/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20250901-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20260101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Luftreinhalte-Verordnung
 
 (LRV)
 
-vom 16. Dezember 1985 (Stand am 1. September 2025)
+vom 16. Dezember 1985 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -509,7 +509,7 @@ Die Verordnung vom 10. Dezember 1984[^54] über Luftreinhalte-Massnahmen bei Feu
 
 <sup>3</sup> Für bereits bestehende übermässige Immissionen sind die Massnahmenpläne nach Artikel 3l innert dreier Jahre nach Inkrafttreten dieser Verordnung zu erstellen.
 
-## 3a. Abschnitt:…
+## 3a. Abschnitt: …
 
 ###### Art. 42a[^55]
 
@@ -586,9 +586,9 @@ Für Zementöfen und Kalkklinkeröfen, die gemäss der Änderung vom 20. Oktober
 
 <sup>1</sup> Für Feuerungsanlagen, die für den Betrieb mit Gas und Heizöl ausgerüstet sind und die aufgrund einer Empfehlung des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung und des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation oder auf Anordnung des Bundesrats mit Heizöl «Extra leicht» betrieben werden, gelten abweichend von Anhang 3 Ziffer 411 folgende Emissionsgrenzwerte:
 
-| – Kohlenmonoxid (CO) | [tab]170 mg/m<sup>3</sup> |
+| – Kohlenmonoxid (CO) | 170 mg/m<sup>3</sup> |
 |---|---|
-| – Stickoxide (NO<sub>x</sub>), angegeben als Stickstoffdioxid | [tab]250 mg/m<sup>3</sup> |
+| – Stickoxide (NO<sub>x</sub>), angegeben als Stickstoffdioxid | 250 mg/m<sup>3</sup> |
 
 <sup>2</sup> Bei Anlagen nach Absatz 1 muss zum Zeitpunkt der Umstellung auf Heizöl «Extra leicht», spätestens jedoch innert 30 Tagen, der Brenner durch eine Fachperson gewartet werden. Dabei ist eine Emissionsmessung durchzuführen, und die Messresultate sind der zuständigen Behörde zu übermitteln.
 
@@ -627,7 +627,7 @@ Das Mass der Emissionen wird angegeben als:
 - c. Emissionsfaktor:
 - Verhältnis der Masse der emittierten Stoffe zur Masse der erzeugten oder verarbeiteten Produkte (z. B. in Kilogramm pro Tonne [kg/t]);
 - d. Emissionsgrad:
-- Verhältnis der emittierten Masse eines luftverunreinigenden Stoffes zur <br> Masse dieses Stoffes, welche der Anlage mit den Brenn- und Einsatzstoffen zugeführt wird (in Prozent [% Masse]);
+- Verhältnis der emittierten Masse eines luftverunreinigenden Stoffes zur Masse dieses Stoffes, welche der Anlage mit den Brenn- und Einsatzstoffen zugeführt wird (in Prozent [% Masse]);
 - e. Russzahl:
 - Der durch Abgase erzeugte Grad der Schwärzung auf einem Filterpapier. Die für die Bestimmung der Russzahl (nach Bacharach) zu verwendende Vergleichsskala umfasst 10 Stufen; die Stufen werden mit 0 bis 9 angegeben.
 
@@ -657,7 +657,7 @@ Die Feuerungswärmeleistung bezeichnet die Wärmeenergie, die einer Anlage pro Z
 
 <sup>2</sup> Die in den Ziffern 5–8 nicht aufgeführten Stoffe werden den Stoffklassen zugeordnet, mit denen sie in ihrer Einwirkung auf die Umwelt vergleichbar sind. Dabei sind insbesondere die Abbaubarkeit und Anreicherbarkeit, die Toxizität, die Auswirkungen von Abbauvorgängen und deren Folgeprodukten sowie die Geruchsintensität zu berücksichtigen.
 
-### 32 Emissionsbegrenzungen, welche von der Anlagegrösse <br>abhängig sind
+### 32 Emissionsbegrenzungen, welche von der Anlagegrösse abhängig sind
 
 <sup>1</sup> Sind mehrere Emissionsquellen vorhanden und hängt die Anforderung an die Emissionsbegrenzung von der Grösse einer Anlage (z. B. Leistung oder Massenstrom) ab, so legt die Behörde fest, welche Emissionsquellen zusammen als eine einzige Anlage gelten.
 
@@ -683,7 +683,7 @@ Beträgt der Massenstrom an Staub 0,20 kg/h oder mehr, so dürfen die staubförm
 
 Für die Begrenzung der einzelnen Inhaltsstoffe des Staubes gelten die Anforderungen nach den Ziffern 5, 7 und 8.
 
-### 43 Massnahmen bei Aufbereitungs-, Lagerungs-, Umschlags-<br>und Transportvorgängen
+### 43 Massnahmen bei Aufbereitungs-, Lagerungs-, Umschlags- und Transportvorgängen
 
 <sup>1</sup> Können in gewerblichen oder industriellen Betrieben durch Vorgänge wie Fördern, Zerkleinern, Klassieren oder Abfüllen staubender Güter erhebliche Staubemissionen entstehen, so müssen die staubhaltigen Abgase erfasst und einer Entstaubungsanlage zugeführt werden.
 
@@ -710,12 +710,12 @@ Für die Begrenzung der einzelnen Inhaltsstoffe des Staubes gelten die Anforderu
 
 <sup>3</sup> Enthält das Abgas mehrere Stoffe der gleichen Klasse, so gilt der Grenzwert für die Summe dieser Stoffe.
 
-### 52 Tabelle der anorganischen, vorwiegend <br>staubförmigen Stoffe
+### 52 Tabelle der anorganischen, vorwiegend staubförmigen Stoffe
 
-| Stoff |  | angegeben als | Klasse |
+| Stoff | angegeben als | Klasse |  |
 |---|---|---|---|
 | Antimon<sup>1</sup> | und seine Verbindungen | Sb | 3 |
-| Arsen<sup>1</sup> | und seine Verbindungen, ausgenommen Arsenwasserstoff | <br>As | <br>2 |
+| Arsen<sup>1</sup> | und seine Verbindungen, ausgenommen Arsenwasserstoff | As | 2 |
 | Blei | und seine Verbindungen | Pb | 3 |
 | Chrom<sup>1</sup> | und seine Verbindungen | Cr | 3 |
 | Cobalt<sup>1</sup> | und seine Verbindungen | Co | 2 |
@@ -751,13 +751,13 @@ Die Emissionskonzentration eines der in Ziffer 62 aufgeführten Stoffe darf folg
 - d. bei einem Stoff der Klasse 4
 - bei einem Massenstrom von 2500 g/h oder mehr 250 mg/m<sup>3</sup>
 
-### 62 Tabelle der anorganischen gas- oder <br>dampfförmigen Stoffe
+### 62 Tabelle der anorganischen gas- oder dampfförmigen Stoffe
 
 | Stoff | Klasse |
 |---|---|
 | Ammoniak und Ammoniumverbindungen angegeben als Ammoniak | 3 |
 | Arsenwasserstoff | 1 |
-| Brom und seine dampf- und gasförmigen Verbindungen, angegeben. |  |
+| Brom und seine dampf- und gasförmigen Verbindungen, angegeben |  |
 | als Bromwasserstoff | 2 |
 | Chlor | 2 |
 | Chlorcyan | 1 |
@@ -798,7 +798,7 @@ Die Emissionskonzentration eines der in Ziffer 62 aufgeführten Stoffe darf folg
 
 <sup>6</sup> Für Stoffe, die nach Anhang 1.4 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^73] zu einem Abbau der Ozonschicht führen und die nicht in der Tabelle unter Ziffer 72 als Stoffe der Klasse 1 klassiert sind, müssen die Emissionen nach Absatz 1 Buchstabe a begrenzt werden. Vorbehalten bleiben die Bestimmungen von Ziffer 8.
 
-### 72 Tabelle der organischen gas-, dampf- oder <br>partikelförmigen Stoffe
+### 72 Tabelle der organischen gas-, dampf- oder partikelförmigen Stoffe
 
 | Stoff | Summenformel | Klasse |
 |---|---|---|
@@ -820,7 +820,7 @@ Die Emissionskonzentration eines der in Ziffer 62 aufgeführten Stoffe darf folg
 | Biphenyl | C<sub>12</sub>H<sub>10</sub> | 1 |
 | Brommethan | CH<sub>3</sub>Br | 1 |
 | 2-Butanon | C<sub>4</sub>H<sub>8</sub>O | 3 |
-| 2-Butoxyethanol | C<sub>6</sub>H<sub>14</sub> O<sub>2</sub> | 2 |
+| 2-Butoxyethanol | C<sub>6</sub>H<sub>14</sub>O<sub>2</sub> | 2 |
 | Butylacetate | C<sub>6</sub>H<sub>12</sub>O<sub>2</sub> | 3 |
 | Butylglykol (s. 2-Butoxyethanol) |  |  |
 | Butyraldehyd | C<sub>4</sub>H<sub>8</sub>O | 2 |
@@ -845,7 +845,7 @@ Die Emissionskonzentration eines der in Ziffer 62 aufgeführten Stoffe darf folg
 | Diethanolamin (s. 2,2’-Iminodiethanol) |  |  |
 | Diethylamin | C<sub>4</sub>H<sub>11</sub>N | 1 |
 | Diethylether | C<sub>4</sub>H<sub>10</sub>O | 3 |
-| Di-(2-ethylhexyl)-phthalat | C24H38O4 | 2 |
+| Di-(2-ethylhexyl)-phthalat | C<sub>24</sub>H<sub>38</sub>O<sub>4</sub> | 2 |
 | Diisopropylether | C<sub>6</sub>H<sub>14</sub>O | 3 |
 | Diisobutylketon (s. 2,6-Dimethyl-4-heptanon) |  |  |
 | Diisocyanatotoluol (s. 4-Methyl-m-Phenylendiisocyanat) |  |  |
@@ -890,7 +890,7 @@ Die Emissionskonzentration eines der in Ziffer 62 aufgeführten Stoffe darf folg
 | teilweise halogeniert, mit bis zu 3 C-Atomen |  | 1 |
 | HFCKW, Fluorchlorkohlenwasserstoffe, |  |  |
 | teilweise halogeniert, mit bis zu 3 C-Atomen |  | 1 |
-| Holzstaub, in atembarer Form (ausgenommen Buchen- und<br>Eichenholzstaub) |  | <br>1 |
+| Holzstaub, in atembarer Form (ausgenommen Buchen- und Eichenholzstaub) |  | 1 |
 | 4-Hydroxy-4-methyl-2-pentanon | C<sub>6</sub>H<sub>12</sub>O<sub>2</sub> | 3 |
 | 2,2’-Iminodiethanol | C<sub>4</sub>H<sub>11</sub>NO<sub>2</sub> | 1 |
 | Isobutylmethylketon (s. 4-Methyl-2-pentanon) |  |  |
@@ -984,21 +984,21 @@ Als krebserzeugend gelten Stoffe, die in der Liste der arbeitshygienischen Grenz
 |---|---|---|
 | Acrylnitril | C<sub>3</sub>H<sub>3</sub>N | 3 |
 | Antimontrioxid (in atembarer Form), angegeben als Sb | Sb | 2 |
-| Arsentrioxid und Arsenpentoxid, arsenige Säure und ihre Salze, Arsensäure und ihre Salze (in atembarer Form), <br>angegeben als As | <br><br>As | <br><br>2 |
-| Asbest (Chrysotil, Krokydolith, Amosit, Anthophyllit, <br>Aktinolith, Tremolit) als Feinstaub |  | <br>1 |
+| Arsentrioxid und Arsenpentoxid, arsenige Säure und ihre Salze, Arsensäure und ihre Salze (in atembarer Form), angegeben als As | As | 2 |
+| Asbest (Chrysotil, Krokydolith, Amosit, Anthophyllit, Aktinolith, Tremolit) als Feinstaub |  | 1 |
 | Benzo(a)pyren | C<sub>20</sub>H<sub>12</sub> | 1 |
 | Benzol | C<sub>6</sub>H<sub>6</sub> | 3 |
-| Beryllium und seine Verbindungen in atembarer Form, <br>angegeben als Be | <br>Be | <br>l |
+| Beryllium und seine Verbindungen in atembarer Form, angegeben als Be | Be | l |
 | Bromethan | C<sub>2</sub>H<sub>5</sub>Br | 3 |
 | Buchenholzstaub in atembarer Form |  | 3 |
 | 1,3-Butadien | C<sub>4</sub>H<sub>6</sub> | 3 |
-| Cadmium und seine Verbindungen Cadmiumchlorid, <br>Cadmiumoxid, Cadmiumsulfat, Cadmiumsulfid, und <br>andere bioverfügbare Verbindungen (in atembarer <br>Form), angegeben als Cd | <br><br><br>Cd | <br><br><br>1 |
+| Cadmium und seine Verbindungen Cadmiumchlorid, Cadmiumoxid, Cadmiumsulfat, Cadmiumsulfid, und andere bioverfügbare Verbindungen (in atembarer Form), angegeben als Cd | Cd | 1 |
 | 2-Chlor-1,3-butadien | C<sub>4</sub>H<sub>5</sub>Cl | 3 |
 | 1-Chlor-2,3-epoxypropan | C<sub>3</sub>H<sub>5</sub>ClO | 3 |
 | α-Chlortoluol | C<sub>7</sub>H<sub>7</sub>Cl | 3 |
-| α-Chlortoluole: Gemische aus -Chlortoluol, α, α-Dichlortoluol, α, α, α-Trichlortoluol und Benzoylchlorid |  | <br>3 |
-| Chrom(VI)verbindungen (in atembarer Form) soweit Calciumchromat, Chrom(III)chromat, Strontiumchromat und Zinkchromat, angegeben als Cr | <br><br>Cr | <br><br>2 |
-| Cobalt (in Form atembarer Stäube oder Aerosole von <br>Cobaltmetall und schwerlöslichen Cobaltsalzen), <br>angegeben als Co | <br><br>Co | <br><br>2 |
+| α-Chlortoluole: Gemische aus -Chlortoluol, α, α-Dichlortoluol, α, α, α-Trichlortoluol und Benzoylchlorid |  | 3 |
+| Chrom(VI)verbindungen (in atembarer Form) soweit Calciumchromat, Chrom(III)chromat, Strontiumchromat und Zinkchromat, angegeben als Cr | Cr | 2 |
+| Cobalt (in Form atembarer Stäube oder Aerosole von Cobaltmetall und schwerlöslichen Cobaltsalzen), angegeben als Co | Co | 2 |
 | Dibenz(a, h)anthracen | C<sub>22</sub>H<sub>14</sub> | 1 |
 | 1,2-Dibromethan | C<sub>2</sub>H<sub>4</sub>Br<sub>2</sub> | 3 |
 | 3,3’-Dichlorbenzidin | C<sub>12</sub>H<sub>10</sub>N<sub>2</sub>Cl<sub>2</sub> | 2 |
@@ -1014,7 +1014,7 @@ Als krebserzeugend gelten Stoffe, die in der Liste der arbeitshygienischen Grenz
 | Ethylenoxid | C<sub>2</sub>H<sub>4</sub>O | 3 |
 | Hydrazin | H<sub>4</sub>N<sub>2</sub> | 3 |
 | 2-Naphthylamin | C<sub>10</sub>H<sub>9</sub>N | 1 |
-| Nickel (in Form atembarer Stäube oder Aerosole von Nickelmetall, Nickelsulfid und sulfidischen Erzen, Nickeloxid <br>und Nickelcarbonat, Nickeltetracarbonyl), angegeben als Ni | <br><br>Ni | <br><br>2 |
+| Nickel (in Form atembarer Stäube oder Aerosole von Nickelmetall, Nickelsulfid und sulfidischen Erzen, Nickeloxid und Nickelcarbonat, Nickeltetracarbonyl), angegeben als Ni | Ni | 2 |
 | 2-Nitrotoluol | C<sub>7</sub>H<sub>7</sub>NO<sub>2</sub> | 3 |
 | o-Toluidin | C<sub>7</sub>H<sub>9</sub>N | 3 |
 | Trichlorethen | C<sub>2</sub>HCl<sub>3</sub> | 3 |
@@ -1025,7 +1025,7 @@ Anhang 2
 
 (Art. 3 Abs. 2 Bst. a)
 
-# Ergänzende und abweichende Emissionsbegrenzungen <br>für besondere Anlagen
+# Ergänzende und abweichende Emissionsbegrenzungen für besondere Anlagen
 
 ## Inhaltsübersicht
 
@@ -1065,14 +1065,14 @@ Anhang 2
 - 55 Anlagen zur Lagerung und Ausbringung von flüssigen Hofdüngern
 - 56 Kaffee- und Kakao-Röstereien
 - **6** **Beschichten und Bedrucken**
-- 61 Anlagen zum Beschichten und Bedrucken mit organischen Stoffen¨
+- 61 Anlagen zum Beschichten und Bedrucken mit organischen Stoffen
 - **7** **Abfälle**
 - 71 Anlagen zum Verbrennen von Siedlungs- und Sonderabfällen
 - 72 Anlagen zum Verbrennen von Altholz, Papier- und ähnlichen Abfällen
 - 73 Anlagen zum Verbrennen von Sulfit-Ablauge aus der Zellstoffherstellung
 - 74 Anlagen zum Verbrennen von biogenen Abfällen und Erzeugnissen der Landwirtschaft
 - **8** **Weitere Anlagen**
-- 81 Anlagen, in denen Güter durch unmittelbare Berührung mit Feuerungsabgasen be-<br> handelt werden
+- 81 Anlagen, in denen Güter durch unmittelbare Berührung mit Feuerungsabgasen behandelt werden
 - 82 Stationäre Verbrennungsmotoren
 - 83 Gasturbinen
 - 84 Anlagen zur Herstellung von Holzspan- und Holzfaserplatten
@@ -1132,7 +1132,7 @@ Die Emissionen von Blei und Zink sowie deren Verbindungen, angegeben als Metalle
 
 #### 118 Dioxine und Furane
 
-Die Emissionen von polychlorierten Dibenzo-p-dioxinen (Dioxine) und Dibenzofuranen (Furane), angegeben als Summenwert der Toxizitätsäquivalente nach EN 1948-1[^76], dürfen 0,1 ng/m<sup>3</sup> nicht überschreiten.
+Die Emissionen von polychlorierten Dibenzo-p-dioxinen (Dioxine) und Dibenzofuranen (Furane), angegeben als Summenwert der Toxizitätsäquivalente nach EN 1948‑1[^76], dürfen 0,1 ng/m<sup>3</sup> nicht überschreiten.
 
 #### 119 Überwachung
 
@@ -1148,7 +1148,7 @@ Die Emissionen von polychlorierten Dibenzo-p-dioxinen (Dioxine) und Dibenzofuran
 - a. den Gehalt von Benzol im Abgas kontinuierlich messen und aufzeichnen;
 - b. jährlich kontrollieren, ob insbesondere die Emissionsgrenzwerte für Benzo(a)pyren und Dibenz(a,h)anthracen eingehalten sind.
 
-### 12 Anlagen zum Brennen von keramischen Erzeugnissen <br>unter Verwendung von Ton
+### 12 Anlagen zum Brennen von keramischen Erzeugnissen unter Verwendung von Ton
 
 #### 121 Bezugsgrösse
 
@@ -1248,7 +1248,7 @@ Die Emissionen von Kohlenmonoxid dürfen 500 mg/m<sup>3</sup> nicht überschreit
 
 #### 211 Geltungsbereich
 
-Die Bestimmungen dieser Ziffer gelten für Anlagen zur Herstellung von Schwefel-dioxid, Schwefeltrioxid, Schwefelsäure und Oleum.
+Die Bestimmungen dieser Ziffer gelten für Anlagen zur Herstellung von Schwefeldioxid, Schwefeltrioxid, Schwefelsäure und Oleum.
 
 #### 212 Schwefeldioxid
 
@@ -1290,7 +1290,7 @@ Der Schwefel Emissionsgrad darf folgende Grenzwerte nicht überschreiten:
 
 Bei der Chloralkali-Elektrolyse nach dem Amalgam-Verfahren dürfen die Emissionen von Quecksilber im Jahresmittel 1 g pro Tonne installierte Chlorkapazität nicht überschreiten.
 
-### 24 Anlagen zur Herstellung von 1,2-Dichlorethan <br>und Vinylchlorid
+### 24 Anlagen zur Herstellung von 1,2-Dichlorethan und Vinylchlorid
 
 <sup>1</sup> Die Abgase sind einer Abgasreinigung zuzuführen.
 
@@ -1298,7 +1298,7 @@ Bei der Chloralkali-Elektrolyse nach dem Amalgam-Verfahren dürfen die Emissione
 
 ### 25 …
 
-### 26 Herstellung und Konfektionierung <br>von Pflanzenschutzmitteln
+### 26 Herstellung und Konfektionierung von Pflanzenschutzmitteln
 
 <sup>1</sup> Wer Pflanzenschutzmittel herstellt oder konfektioniert, muss dies der kantonalen Umweltschutzfachstelle melden.
 
@@ -1549,7 +1549,7 @@ Die staubförmigen Emissionen dürfen gesamthaft 5 mg/m<sup>3</sup> nicht übers
 
 #### 483 Dioxine und Furane
 
-Die in Elektrolichtbogenöfen entstehenden Emissionen polychlorierter Dibenzo-p-dioxine (Dioxine) und Dibenzofurane (Furane), angegeben als Summenwert der Toxizitätsäquivalente nach EN 1948-1[^78], dürfen 0.1 ng/m<sup>3</sup> nicht überschreiten.
+Die in Elektrolichtbogenöfen entstehenden Emissionen polychlorierter Dibenzo-p-dioxine (Dioxine) und Dibenzofurane (Furane), angegeben als Summenwert der Toxizitätsäquivalente nach EN 1948‑1[^78], dürfen 0.1 ng/m<sup>3</sup> nicht überschreiten.
 
 ## 5 Landwirtschaft und Lebensmittel
 
@@ -1632,7 +1632,7 @@ Die staubförmigen Emissionen sind so weit zu begrenzen, als dies technisch und 
 
 Für Anlagen, in denen Güter durch unmittelbare Berührung mit Feuerungsabgasen behandelt werden, gelten zusätzlich die Bestimmungen von Ziffer 81.
 
-### 55 Anlagen zur Lagerung und Ausbringung <br>von flüssigen Hofdüngern
+### 55 Anlagen zur Lagerung und Ausbringung von flüssigen Hofdüngern
 
 #### 551 Lagerung von flüssigen Hofdüngern
 
@@ -1667,7 +1667,7 @@ Für Anlagen, in denen Güter durch unmittelbare Berührung mit Feuerungsabgasen
 
 ## 6 Beschichten und Bedrucken
 
-### 61 Anlagen zum Beschichten und Bedrucken mit<br>organischen Stoffen
+### 61 Anlagen zum Beschichten und Bedrucken mit organischen Stoffen
 
 #### 611 Geltungsbereich
 
@@ -1708,7 +1708,7 @@ Für Anlagen, in denen Güter durch unmittelbare Berührung mit Feuerungsabgasen
 
 ## 7 Abfälle
 
-### 71 Anlagen zum Verbrennen von Siedlungs- und <br>Sonderabfällen
+### 71 Anlagen zum Verbrennen von Siedlungs- und Sonderabfällen
 
 #### 711 Geltungsbereich und Begriffe
 
@@ -1790,7 +1790,7 @@ Geruchsintensive Abfälle und Abfälle, die gefährliche Dämpfe entwickeln, sin
 
 <sup>2</sup> Als besonders umweltgefährdend gelten Emissionen, die gleichzeitig hochtoxisch und schwer abbaubar sind, wie polyhalogenierte aromatische Kohlenwasserstoffe.
 
-### 72 Anlagen zum Verbrennen von Altholz, Papier- und <br>ähnlichen Abfällen
+### 72 Anlagen zum Verbrennen von Altholz, Papier- und ähnlichen Abfällen
 
 #### 721 Geltungsbereich
 
@@ -1841,7 +1841,7 @@ Die Anlage muss mit einer automatischen Regelung für die Feuerungsführung betr
 
 Abfälle nach Ziffer 721 dürfen nicht in Anlagen mit einer Feuerungswärmeleistung von weniger als 350 kW verbrannt werden.
 
-### 73 Anlagen zum Verbrennen von Sulfit-Ablauge <br>aus der Zellstoffherstellung
+### 73 Anlagen zum Verbrennen von Sulfit-Ablauge aus der Zellstoffherstellung
 
 #### 731 Schwefeloxide
 
@@ -1853,7 +1853,7 @@ Abfälle nach Ziffer 721 dürfen nicht in Anlagen mit einer Feuerungswärmeleist
 
 Für den Vergleich mit den Emissionsgrenzwerten werden die gemessenen Emissionen über eine Betriebsperiode von 24 Stunden gemittelt.
 
-### 74 Anlagen zum Verbrennen von biogenen Abfällen <br>und Erzeugnissen der Landwirtschaft
+### 74 Anlagen zum Verbrennen von biogenen Abfällen und Erzeugnissen der Landwirtschaft
 
 #### 741 Geltungsbereich
 
@@ -1869,14 +1869,14 @@ Für den Vergleich mit den Emissionsgrenzwerten werden die gemessenen Emissionen
 
 Die Emissionen dürfen folgende Werte nicht überschreiten:
 
-|  |  |  |  | Feuerungswärmeleistung |
+|  | Feuerungswärmeleistung |  |  |  |
 |---|---|---|---|---|
-|  |  | <br>bis 1 MW | über 1 MW <br>bis 10 MW | über <br>10 MW |
+|  | bis 1 MW | über 1 MW <br>bis 10 MW | über <br>10 MW |  |
 | – Bezugsgrösse: |  |  |  |  |
-| Die Grenzwerte beziehen sich auf einen Sauerstoffgehalt im Abgas von | <br>% vol | <br>13 | <br>11 | <br>11 |
+| Die Grenzwerte beziehen sich auf einen Sauerstoffgehalt im Abgas von | % vol | 13 | 11 | 11 |
 | – Feststoffe insgesamt: | mg/m<sup>3</sup> | 20 | 20 | 10 |
 | – Kohlenmonoxid (CO) | mg/m<sup>3</sup> | 500 | 250 | 150 |
-| – Stickoxide (NO<sub>x</sub>), angegeben als Stickstoffdioxid (NO<sub>2</sub>)<sup>1</sup> | <br>mg/m<sup>3</sup> | <br>250 | <br>250 | <br>150 |
+| – Stickoxide (NO<sub>x</sub>), angegeben als Stickstoffdioxid (NO<sub>2</sub>)<sup>1</sup> | mg/m<sup>3</sup> | 250 | 250 | 150 |
 | <sup>1</sup> Bei einem Massenstrom von 2500 g/h oder mehr |  |  |  |  |
 
 #### 743 Verbot der Verbrennung in Kleinanlagen
@@ -1885,7 +1885,7 @@ Feste biogene Abfälle und Erzeugnisse der Landwirtschaft nach Ziffer 741 dürfe
 
 ## 8 Weitere Anlagen
 
-### 81 Anlagen, in denen Güter durch unmittelbare Berührung <br>mit Feuerungsabgasen behandelt werden
+### 81 Anlagen, in denen Güter durch unmittelbare Berührung mit Feuerungsabgasen behandelt werden
 
 <sup>1</sup> Es dürfen nur Brennstoffe nach Anhang 5 verwendet werden.
 
@@ -1913,9 +1913,9 @@ Stationäre Verbrennungsmotoren dürfen nur mit Gasbrenn- und Gastreibstoffen na
 
 <sup>1</sup> Die Emissionen von stationären Verbrennungsmotoren dürfen folgende Grenzwerte nicht überschreiten:
 
-|  |  | Feuerungswärmeleistung |  |  |
+|  | Feuerungswärmeleistung |  |  |  |
 |---|---|---|---|---|
-|  |  | bis 100 kW | über 100 kW | über 1 MW |
+|  | bis 100 kW | über 100 kW | über 1 MW |  |
 | – Kohlenmonoxid (CO) | mg/m<sup>3</sup> |  |  |  |
 | – beim Betrieb mit Gasbrenn- oder Gastreibstoffen nach Anhang 5 Ziffer 41 Absatz 1 |  | 650 | 300 | 300 |
 | – beim Betrieb mit Gasbrenn- oder Gastreibstoffen nach Anhang 5 Ziffer 41 Absatz 1 Buchstaben d und e, wenn die Anlage jährlich mindestens zu 80 Prozent mit diesen Stoffen betrieben wird |  | 1300 | 650 | 300 |
@@ -1963,9 +1963,9 @@ Bei Einsatz von flüssigen Brenn- oder Treibstoffen dürfen die Emissionen von R
 
 Die Emissionen von Kohlenmonoxid dürfen folgende Grenzwerte nicht überschreiten:
 
-|  |  | Feuerungswärmeleistung |  |
+|  | Feuerungswärmeleistung |  |  |
 |---|---|---|---|
-|  |  | bis 40 MW | über 40 MW |
+|  | bis 40 MW | über 40 MW |  |
 | – Kohlenmonoxid (CO) | mg/m<sup>3</sup> |  |  |
 | – beim Betrieb mit Gasbrenn- oder Gastreibstoffen nach Anhang 5 Ziffer 41 Absatz 1 oder flüssigen Brenn- oder Treibstoffen |  | 100 | 35 |
 | – beim Betrieb mit Gasbrenn- oder Gastreibstoffen nach Anhang 5 Ziffer 41 Absatz 1 Buchstaben d und e, wenn die Anlage jährlich mindestens zu 80 Prozent mit diesen Stoffen betrieben wird |  | 240 | 35 |
@@ -1978,9 +1978,9 @@ Die Emissionen von Schwefeloxiden, angegeben als Schwefeldioxid, dürfen bei ein
 
 <sup>1</sup> Die Emissionen von Stickoxiden (Stickstoffmonoxid und Stickstoffdioxid), angegeben als Stickstoffdioxid, dürfen folgende Grenzwerte nicht überschreiten:
 
-|  |  | Feuerungswärmeleistung |  |
+|  | Feuerungswärmeleistung |  |  |
 |---|---|---|---|
-|  |  | bis 40 MW | über 40 MW |
+|  | bis 40 MW | über 40 MW |  |
 | – Stickoxide (NO<sub>x</sub>) | mg/m<sup>3</sup> |  |  |
 | – beim Betrieb mit Gasbrenn- oder Gastreibstoffen nach Anhang 5 Ziffer 41 Absatz 1 |  | 40 | 20 |
 | – beim Betrieb mit flüssigen Brenn- oder Treibstoffen |  | 50 | 40 |
@@ -2077,7 +2077,7 @@ Die Emissionen von Kohlenmonoxid dürfen 50 mg/m<sup>3</sup> nicht überschreite
 
 ### 87 Anlagen zur Oberflächenbehandlung
 
-<sup>1</sup> Die Bestimmungen dieser Ziffer gelten für Anlagen, in denen die Oberfläche von Gegenständen und Erzeugnissen aus Metall, Glas, Keramik, Kunststoff, Gummi oder anderen Stoffen mit halogenierten organischen Stoffen behandelt werden, die bei einem Druck von 1013 mbar einen Siedepunkt von weniger als 150 ºC aufweisen.
+<sup>1</sup> Die Bestimmungen dieser Ziffer gelten für Anlagen, in denen die Oberfläche von Gegenständen und Erzeugnissen aus Metall, Glas, Keramik, Kunststoff, Gummi oder anderen Stoffen mit halogenierten organischen Stoffen behandelt werden, die bei einem Druck von 1013 mbar einen Siedepunkt von weniger als 150 °C aufweisen.
 
 <sup>2</sup> Anlagen zur Oberflächenbehandlung sind wie folgt auszurüsten und zu betreiben:
 
@@ -2197,9 +2197,9 @@ Heizöl «Extra leicht Euro» darf nicht in Anlagen oder betrieblichen Einheiten
 
 <sup>1</sup> Die Emissionen von Feuerungen, die mit Heizöl «Mittel» oder «Schwer» betrieben werden, dürfen folgende Werte nicht überschreiten:
 
-|  |  | Feuerungswärmeleistung |  |  |  |
+|  | Feuerungswärmeleistung |  |  |  |  |
 |---|---|---|---|---|---|
-|  |  | über 5 MW bis 50 MW | über 50 MW bis 100 MW | über 100 MW bis 300 MW | über 300 MW |
+|  | über 5 MW <br>bis 50 MW | über 50 MW <br>bis 100 MW | über 100 MW <br>bis 300 MW | über <br>300 MW |  |
 | Heizöl «Mittel» und «Schwer» |  |  |  |  |  |
 | – Bezugsgrösse: |  |  |  |  |  |
 | Die Grenzwerte beziehen sich auf einen Sauerstoffgehalt im Abgas von | % vol | 3 | 3 | 3 | 3 |
@@ -2225,9 +2225,9 @@ Heizöl «Mittel» und «Schwer» dürfen nicht in Anlagen oder betrieblichen Ei
 
 <sup>1</sup> Die Emissionen von Feuerungen, die mit Kohle, Kohlebriketts oder Koks betrieben werden, dürfen folgende Werte nicht überschreiten:
 
-|  |  | Feuerungswärmeleistung |  |  |  |  |  |
+|  | Feuerungswärmeleistung |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|
-|  |  | bis 70 kW | über 70 kW bis 500 kW | über 500 kW bis 1 MW | über 1 MW bis 10 MW | über 10 MW bis 100 MW | über 100 MW |
+|  | bis <br>70 kW | über 70 kW <br>bis 500 kW | über 500 kW <br>bis 1 MW | über 1 MW <br>bis 10 MW | über 10 MW <br>bis 100 MW | über <br>100 MW |  |
 | Kohle, Kohlebriketts, Koks |  |  |  |  |  |  |  |
 | – Bezugsgrösse:Die Grenzwerte beziehen sich auf einen Sauerstoffgehalt im Abgas von | % vol | 7 | 7 | 7 | 7 | 7 | 6 |
 | – Feststoffe insgesamt: | mg/m<sup>3</sup> | 100 | 50 | 20 | 20 | 10 | 10 |
@@ -2266,9 +2266,9 @@ In Feuerungsanlagen mit einer Feuerungswärmeleistung unter 1 MW dürfen nur Koh
 
 <sup>1</sup> Die Emissionen von Feuerungen, die mit Holzbrennstoffen nach Anhang 5 Ziffer 31 Absatz 1 betrieben werden, dürfen folgende Werte nicht überschreiten:
 
-|  |  | Feuerungswärmeleistung |  |  |  |  |
+|  | Feuerungswärmeleistung |  |  |  |  |  |
 |---|---|---|---|---|---|---|
-|  |  | bis 70 kW | über 70 kW bis 500 kW | über 500 kW bis 1 MW | über 1 MW bis 10 MW | über 10 MW |
+|  | bis <br>70 kW | über 70 kW <br>bis 500 kW | über 500 kW <br>bis 1 MW | über 1 MW <br>bis 10 MW | über <br>10 MW |  |
 | Holzbrennstoffe |  |  |  |  |  |  |
 | – Bezugsgrösse:Die Grenzwerte beziehen sich auf einen Sauerstoffgehalt im Abgas von | % vol | 13 | 13 | 13 | 11 | 11 |
 | – Für Holzbrennstoffe nach Anhang 5 Ziff. 31 Abs. 1 Bst. a, b oder d Ziffer 1 |  |  |  |  |  |  |
@@ -2287,7 +2287,7 @@ In Feuerungsanlagen mit einer Feuerungswärmeleistung unter 1 MW dürfen nur Koh
 | – Stickoxide (NO<sub>x</sub>), angegeben als Stickstoffdioxid (NO<sub>2</sub>) | mg/m<sup>3</sup> | <sup>2</sup> | <sup>2</sup> | <sup>2</sup> | <sup>2</sup> | 150 |
 | – Gasförmige organische Stoffe, angegeben als Gesamtkohlenstoff | mg/m<sup>3</sup> | – | – | – | – | 50 |
 | – Ammoniak und Ammoniumverbindungen, angegeben als Ammoniak<sup>3</sup> | mg/m<sup>3</sup> | – | – | – | 30 | 30 |
-| Hinweise:– Die Angabe eines Strichs in der Tabelle bedeutet, dass weder nach Anhang 3 noch nach <br>Anhang 1 eine Begrenzung vorgeschrieben ist.<sup>1</sup> Bei ortsfest gesetzten Grundöfen nach der SN EN 15544 (Ortsfest gesetzte Kachelgrundöfen/Putzgrundöfen – Auslegung)[^83] gelten ungeachtet ihrer Feuerungswärmeleistung die Emissionsbegrenzungen für Feststoffe und CO bis 70 kW.<sup>2</sup> Siehe Stickoxid-Grenzwert Anhang 1 Ziffer 6.<sup>3</sup> Diese Emissionsbegrenzung ist nur für Feuerungsanlagen mit Entstickungseinrichtung von Bedeutung. |  |  |  |  |  |  |
+| Hinweise:– Die Angabe eines Strichs in der Tabelle bedeutet, dass weder nach Anhang 3 noch nach Anhang 1 eine Begrenzung vorgeschrieben ist.<sup>1</sup> Bei ortsfest gesetzten Grundöfen nach der SN EN 15544 (Ortsfest gesetzte Kachelgrundöfen/Putzgrundöfen – Auslegung)[^83] gelten ungeachtet ihrer Feuerungswärmeleistung die Emissionsbegrenzungen für Feststoffe und CO bis 70 kW.<sup>2</sup> Siehe Stickoxid-Grenzwert Anhang 1 Ziffer 6.<sup>3</sup> Diese Emissionsbegrenzung ist nur für Feuerungsanlagen mit Entstickungseinrichtung von Bedeutung. |  |  |  |  |  |  |
 
 <sup>2</sup> Die Emissionen von Schwefeloxiden, angegeben als Schwefeldioxid und bezogen auf einen Sauerstoffgehalt im Abgas von 6 %, dürfen folgende Werte nicht überschreiten:
 
@@ -2386,7 +2386,7 @@ Bei Staubabscheidesystemen für Anlagen über 70 kW Feuerungswärmeleistung muss
 
 <sup>2</sup> Bei Heiz- und Dampfkesseln mit einer Absicherungstemperatur wärmeträgerseitig von über 110 °C, bei denen die Anforderungen nach Absatz 1 technisch oder betrieblich nicht möglich oder wirtschaftlich nicht tragbar sind, kann die Behörde mildere Grenzwerte festlegen.
 
-## 7 Feuerungen für flüssige Brennstoffe nach Anhang 5<br>Ziffer 13
+## 7 Feuerungen für flüssige Brennstoffe nach Anhang 5 Ziffer 13
 
 <sup>1</sup> Für Feuerungen, in denen flüssige Brennstoffe nach Anhang 5 Ziffer 13 verbrannt werden, gelten die Anforderungen nach Ziffer 41.
 
@@ -2407,14 +2407,14 @@ Wird eine Einzelfeuerung abwechselnd mit verschiedenen Brennstoffen betrieben, s
 
 <sup>2</sup> Der Mischgrenzwert wird nach der folgenden Formel berechnet:
 
-G<sub>M</sub> = G<sub>1</sub> × <sub>[Bild]</sub> + G<sub>2</sub> × <sub>[Bild]</sub> + …. + G<sub>n</sub> × <sub>[Bild]</sub>
+Gm=G1×E1Etot+G2×E2(21−B1)Etot(21−B2)+⋯+Gn×En(21−B1)Etot(21−Bn)
 
 Dabei bedeuten:
 
 - G<sub>m</sub> = Mischgrenzwert, bezogen auf einen Sauerstoffgehalt B<sub>1</sub>
 - G<sub>1</sub>, G<sub>2</sub> … G<sub>n</sub> = Emissionsgrenzwert für die verschiedenen Brennstoffe[^86]
 - E<sub>1</sub>, E<sub>2</sub> … E<sub>n</sub> = Energie, die pro Stunde durch die einzelnen Brennstoffe zugeführt wird
-- E<sub>tot</sub> = E<sub>1</sub> + E<sub>2</sub> + …. E<sub>n</sub>
+- E<sub>tot</sub> = E<sub>1</sub> + E<sub>2</sub> + … E<sub>n</sub>
 - B<sub>1</sub>, B<sub>2</sub> … B<sub>n</sub> = Bezugsgrösse (Sauerstoffgehalt, auf den sich der Emissions-grenzwert für den ersten, den zweiten und die weiteren Brennstoffe bezieht)
 
 <sup>3</sup> Bei der Berechnung des massgebenden Schwefelemissionsgrades ist sinngemäss nach Absatz 2 vorzugehen.
@@ -2423,7 +2423,7 @@ Anhang 4
 
 (Art. 3 Abs. 2 Bst. c)
 
-# Anforderungen an Baumaschinen <br>und deren Partikelfiltersysteme sowie an Maschinen <br>und Geräte mit Verbrennungsmotor
+# Anforderungen an Baumaschinen und deren Partikelfiltersysteme sowie an Maschinen und Geräte mit Verbrennungsmotor
 
 ## 1 Geltungsbereich
 
@@ -2431,7 +2431,7 @@ Die Bestimmungen dieses Anhanges gelten für Baumaschinen und deren Partikelfilt
 
 ## 2 …
 
-## 3 Lufthygienische Anforderungen an Baumaschinen<br>und deren Partikelfiltersysteme
+## 3 Lufthygienische Anforderungen an Baumaschinen und deren Partikelfiltersysteme
 
 ### 31 Anforderungen an Baumaschinen
 
@@ -2450,7 +2450,7 @@ Die Bestimmungen dieses Anhanges gelten für Baumaschinen und deren Partikelfilt
 - a. 97 Prozent der Feststoffpartikel mit einem Durchmesser von 20 bis 300 nm im Neuzustand und nach einem Dauerlauf von 1000 Stunden bei einer typischen Anwendung abscheiden;
 - b. 90 Prozent der Feststoffpartikel während des Regenerationsvorgangs abscheiden;
 - c. über eine elektronische Überwachung verfügen, die funktionsgefährdende Druckverluste aufzeichnet und dabei Alarm auslöst, sowie bei einem Schaden die Zufuhr von Additiven unterbricht;
-- d. bei freier Beschleunigung des Motors den Trübungskoeffizienten von 0,15 m<sup>-1</sup> unterschreiten;
+- d. bei freier Beschleunigung des Motors den Trübungskoeffizienten von 0,15 m<sup>‑1</sup> unterschreiten;
 - e. so gebaut sein, dass ihr Einbau in umgekehrter Durchströmungsrichtung verunmöglicht ist;
 - f. über eine Reinigungs- und Wartungsanleitung verfügen;
 - g. ohne kupferhaltige Zusätze oder katalytische kupferhaltige Beschichtungen im Abgasbehandlungssystem betrieben werden; und
@@ -2603,7 +2603,7 @@ Holzpellets und -briketts, die als naturbelassenes Holz im Sinne von Ziffer 31 A
 - a. Erdgas, Erdölgas oder Stadtgas, das in der öffentlichen Gasversorgung eingespiesen wird;
 - b. Flüssiggas, bestehend aus Propan und/oder Butan;
 - c. Wasserstoff;
-- d. dem Erdgas, Erdölgas oder Stadtgas ähnliche Gase wie Biogas, Gas aus der Vergasung von Holzbrennstoffen nach Ziffer 31 Absatz 1 Buchstabe a, b <br> oder d Ziffer 1 oder Klärgase;
+- d. dem Erdgas, Erdölgas oder Stadtgas ähnliche Gase wie Biogas, Gas aus der Vergasung von Holzbrennstoffen nach Ziffer 31 Absatz 1 Buchstabe a, b oder d Ziffer 1 oder Klärgase;
 - e. Deponiegase, sofern deren Gehalt an anorganischen und organischen Chlor- und Fluorverbindungen, angegeben als Chlor- und Fluorwasserstoff, zusammen 50 mg/m<sup>3</sup> nicht überschreitet.
 
 <sup>2</sup> Alle übrigen Gase gelten als Abfallgase, bei deren Verbrennung die Anforderungen nach Anhang 2 Ziffer 71 eingehalten werden müssen. Dies gilt namentlich auch für Deponiegase, die den Anforderungen nach Absatz 1 Buchstabe e nicht entsprechen.
@@ -2616,7 +2616,7 @@ In Gasen nach Ziffer 41 Buchstaben a und b darf der Schwefelgehalt den Wert von 
 
 <sup>1</sup> Motorenbenzin darf gewerbsmässig nur eingeführt oder in Verkehr gebracht werden, wenn es den folgenden Anforderungen entspricht:
 
-| Merkmal | Einheit | Mindest-<br>wert <sup>a</sup> | Höchst-<br>wert <sup>a</sup> | Prüfverfahren <sup>b</sup> |
+| Merkmal | Einheit | Mindestwert <sup>a</sup> | Höchstwert <sup>a</sup> | Prüfverfahren <sup>b</sup> |
 |---|---|---|---|---|
 | Motorenbenzin |  |  |  |  |
 | – Research-Octanzahl, *ROZ* |  | 95,0<sup>c</sup> | – | EN ISO 5164 |
@@ -2629,16 +2629,16 @@ In Gasen nach Ziffer 41 Buchstaben a und b darf der Schwefelgehalt den Wert von 
 | – Analyse der Kohlenwasserstoffe: |  |  |  |  |
 | – Olefine | % (*V/V*) | – | 18,0 | EN 15553, EN ISO 22854 |
 | – Aromaten | % (*V/V*) | – | 35,0 | EN 15553, EN ISO 22854 |
-| – Benzol | % (*V/V*) | – | 1,00 | EN 12177, EN 238,<br>EN ISO 22854 |
-| – Sauerstoffgehalt | % (*m/m*) | – | 3,7 | EN 1601, EN 13132, <br>EN ISO 22854 |
-| – Sauerstoffhaltige <br>Komponenten: |  |  |  | EN 1601, EN 13132,<br>EN ISO 22854 |
+| – Benzol | % (*V/V*) | – | 1,00 | EN 12177, EN 238, EN ISO 22854 |
+| – Sauerstoffgehalt | % (*m/m*) | – | 3,7 | EN 1601, EN 13132, EN ISO 22854 |
+| – Sauerstoffhaltige Komponenten: |  |  |  | EN 1601, EN 13132, EN ISO 22854 |
 | – Methanol | % (*V/V*) | – | 3,0 |  |
 | – Ethanol | % (*V/V*) | – | 10,0 |  |
 | – Isopropylalkohol | % (*V/V*) | – | 12,0 |  |
 | – Tertiärer Butylalkohol | % (*V/V*) | – | 15,0 |  |
 | – Isobutylalkohol | % (*V/V*) | – | 15,0 |  |
-| – Ether (5 oder mehr <br>C-Atome) | <br>% (*V/V*) | <br>– | <br>22,0 |  |
-| – andere sauerstoffhaltige Verbindungen<sup>e</sup> | <br>% (*V/V*) | <br>– | <br>15,0 |  |
+| – Ether (5 oder mehr C‑Atome) | % (*V/V*) | – | 22,0 |  |
+| – andere sauerstoffhaltige Verbindungen<sup>e</sup> | % (*V/V*) | – | 15,0 |  |
 | – Schwefelgehalt | mg/kg | – | 10,0 | EN ISO 13032, EN ISO 20846, EN ISO 20884 |
 | – Bleigehalt | mg/l | – | 5,0 | EN 237 |
 | Hinweise:<sup>a</sup> Die Prüfergebnisse sind nach der Norm EN ISO 4259 «Petroleum products – determination and application of precision data in relation to methods of test» zu beurteilen. |  |  |  |  |
@@ -2647,7 +2647,7 @@ In Gasen nach Ziffer 41 Buchstaben a und b darf der Schwefelgehalt den Wert von 
 | <sup>d</sup> Gilt für Benzine, welche vom 1. Mai bis 30. September verbraucht werden. |  |  |  |  |
 | <sup>e</sup> Andere Monoalkohole und Ether mit einem Siedepunkt nicht höher als 210 °C. |  |  |  |  |
 
-<sup>1bis</sup> Wird dem Motorenbenzin Bioethanol beigemischt, so darf im Sommerhalbjahr bis am 30. September 2025 vom Dampfdruck-Höchstwert von 60,0 kPa nach Absatz 1 wie folgt abgewichen werden:
+<sup>1bis</sup> Wird dem Motorenbenzin Bioethanol beigemischt, so darf im Sommerhalbjahr bis am 30. September 2030 vom Dampfdruck-Höchstwert von 60,0 kPa nach Absatz 1 wie folgt abgewichen werden:
 
 | Bioethanolgehalt | % (*V/V*) | 1,0 | 2,0 | 3,0 | 4,0 | 5,0 | 6,0 | 7,0 | 8,0 | 9,0 | 10,0 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -2701,7 +2701,7 @@ S = Rechenwert nach Ziffer 9.
 
 <sup>2</sup> Die Grössen Q und F sind von den Emissionsbedingungen der Anlage abhängig. Für die Berechnung von H<sub>0</sub> werden die Werte bei Volllast und die für die Luftreinhaltung ungünstigsten Brennstoff- bzw. Emissionsbedingungen eingesetzt.
 
-<sup>3</sup> Mit der Grösse S werden die von der Anlage verursachten maximalen Kurzzeit-Immissionen auf einen bestimmten Wert (S-Wert) begrenzt. Für die Berechnung von H<sub>0</sub> werden die S-Werte nach Ziffer 9 eingesetzt.
+<sup>3</sup> Mit der Grösse S werden die von der Anlage verursachten maximalen Kurzzeit-Immissionen auf einen bestimmten Wert (S‑Wert) begrenzt. Für die Berechnung von H<sub>0</sub> werden die S‑Werte nach Ziffer 9 eingesetzt.
 
 ### 32 Bestimmung von H<sub>0</sub> im Einzelfall
 
@@ -2738,7 +2738,7 @@ I<sub>1</sub> = g × I
 
 Dabei bedeuten:
 
-I = Höhe des höchsten massgeblichen Hindernisbereiches im Einwirkungsgebiet <br>der Anlage. Für I werden Werte zwischen 0 (keine Hindernisse) und 30 m<br>(z. B. Wald) eingesetzt.
+I = Höhe des höchsten massgeblichen Hindernisbereiches im Einwirkungsgebiet der Anlage. Für I werden Werte zwischen 0 (keine Hindernisse) und 30 m (z. B. Wald) eingesetzt.
 
 g = Korrekturfaktor, mit Werten zwischen 0 und 1, nach Diagramm 2.
 
@@ -2768,11 +2768,11 @@ I (m) = Höhe des höchsten massgeblichen Hindernisbereiches
 
 I<sub>1</sub> (m) = Höhenzuschlag für Bebauung und Bewuchs
 
-f (–) = Korrekturfaktor für Langzeiteinwirkungen infolge Windkanalisie rung
+f (–) = Korrekturfaktor für Langzeiteinwirkungen infolge Windkanalisierung
 
 g (–) = Korrekturfaktor für Bebauung und Bewuchs
 
-Q (g/h) = Massenstrom des emittierten luftverunreinigenden Stoffes; Emis sionen von Stickoxiden (Stickstoffmonoxid und Stickstoffdioxid) werden auf Stickstoffdioxid umgerechnet
+Q (g/h) = Massenstrom des emittierten luftverunreinigenden Stoffes; Emissionen von Stickoxiden (Stickstoffmonoxid und Stickstoffdioxid) werden auf Stickstoffdioxid umgerechnet
 
 R<sub>n</sub> (m<sup>3</sup>/h) = Volumenstrom des Abgases im Normzustand (0 °C, 1013 mbar)
 
@@ -2837,25 +2837,25 @@ Anhang 7
 
 | Schadstoff | Immissionsgrenzwert | Statistische Definition |
 |---|---|---|
-| Schwefeldioxid (SO<sub>2</sub>) | 30 µg/m<sup>3</sup> | Jahresmittelwert <br>(arithmetischer Mittelwert) |
+| Schwefeldioxid (SO<sub>2</sub>) | 30 µg/m<sup>3</sup> | Jahresmittelwert (arithmetischer Mittelwert) |
 |  | 100 µg/m<sup>3</sup> | 95 % der ½-h-Mittelwerte eines Jahres ≤ 100 µg/m<sup>3</sup> |
-|  | 100 µg/m<sup>3</sup> | 24-h-Mittelwert; darf <br>höchstens einmal pro Jahr überschritten werden |
-| Stickstoffdioxid (NO<sub>2</sub>) | 30 µg/m<sup>3</sup> | Jahresmittelwert <br>(arithmetischer Mittelwert) |
+|  | 100 µg/m<sup>3</sup> | 24-h-Mittelwert; darf höchstens einmal pro Jahr überschritten werden |
+| Stickstoffdioxid (NO<sub>2</sub>) | 30 µg/m<sup>3</sup> | Jahresmittelwert (arithmetischer Mittelwert) |
 |  | 100 µg/m<sup>3</sup> | 95 % der ½-h-Mittelwerte eines Jahres ≤ 100 µg/m<sup>3</sup> |
-|  | 80 µg/m<sup>3</sup> | 24-h-Mittelwert; darf <br>höchstens einmal pro Jahr überschritten werden |
-| Kohlenmonoxid (CO) | 8 mg/m<sup>3</sup> | 24-h-Mittelwert; darf <br>höchstens einmal pro Jahr überschritten werden |
+|  | 80 µg/m<sup>3</sup> | 24-h-Mittelwert; darf höchstens einmal pro Jahr überschritten werden |
+| Kohlenmonoxid (CO) | 8 mg/m<sup>3</sup> | 24-h-Mittelwert; darf höchstens einmal pro Jahr überschritten werden |
 | Ozon(O<sub>3</sub>) | 100 µg/m<sup>3</sup> | 98 % der ½-h-Mittelwerte eines Monats ≤ 100 µg/m<sup>3</sup> |
-|  | 120 µg/m<sup>3</sup> | 1-h-Mittelwert; darf <br>höchstens einmal pro Jahr überschritten werden |
+|  | 120 µg/m<sup>3</sup> | 1-h-Mittelwert; darf höchstens einmal pro Jahr überschritten werden |
 | Schwebestaub (PM10)<sup>a</sup> | 20 µg/m<sup>3</sup> | Jahresmittelwert (arithmetischer Mittelwert) |
 |  | 50 µg/m<sup>3</sup> | 24-h-Mittelwert; darf höchstens dreimal pro Jahr überschritten werden |
 | Schwebestaub (PM2.5)<sup>b</sup> | 10 µg/m<sup>3</sup> | Jahresmittelwert (arithmetischer Mittelwert) |
-| Blei (Pb) im Schwebestaub (PM10) | 500 ng /m<sup>3</sup> | Jahresmittelwert <br>(arithmetischer Mittelwert) |
-| Cadmium (Cd) im Schwebestaub (PM10) | 1,5 ng/m<sup>3</sup> | Jahresmittelwert <br>(arithmetischer Mittelwert) |
-| Staubniederschlag insgesamt | 200 mg/(m<sup>2</sup> × d) | Jahresmittelwert <br>(arithmetischer Mittelwert) |
-| Blei (Pb) im Staubniederschlag | 100 µg/(m<sup>2</sup> × d) | Jahresmittelwert (arithmetischer Mittelwert) |
-| Cadmium (Cd) im Staubniederschlag | 2 µg/(m<sup>2</sup> × d) | Jahresmittelwert (arithmetischer Mittelwert) |
-| Zink (Zn) im Staubniederschlag | 400 µg/(m<sup>2</sup> × d) | Jahresmittelwert (arithmetischer Mittelwert) |
-| Thallium (Tl) im Staubniederschlag | 2 µg/(m<sup>2</sup> × d) | Jahresmittelwert (arithmetischer Mittelwert) |
+| Blei (Pb) im Schwebestaub (PM10) | 500 ng/m<sup>3</sup> | Jahresmittelwert (arithmetischer Mittelwert) |
+| Cadmium (Cd) im Schwebestaub (PM10) | 1,5 ng/m<sup>3</sup> | Jahresmittelwert (arithmetischer Mittelwert) |
+| Staubniederschlag insgesamt | 200 mg/(m<sup>2</sup> × d) | Jahresmittelwert (arithmetischer Mittelwert) |
+| Blei (Pb)<br>im Staubniederschlag | 100 µg/(m<sup>2</sup> × d) | Jahresmittelwert (arithmetischer Mittelwert) |
+| Cadmium (Cd)<br>im Staubniederschlag | 2 µg/(m<sup>2</sup> × d) | Jahresmittelwert (arithmetischer Mittelwert) |
+| Zink (Zn)<br>im Staubniederschlag | 400 µg/(m<sup>2</sup> × d) | Jahresmittelwert (arithmetischer Mittelwert) |
+| Thallium (Tl)<br>im Staubniederschlag | 2 µg/(m<sup>2</sup> × d) | Jahresmittelwert (arithmetischer Mittelwert) |
 | Hinweis: mg = Milligramm: 1 mg = 0,001 g µg = Mikrogramm: 1 µg = 0,001 mg ng = Nanogramm: 1 ng = 0,001 µg d = Tag Das Zeichen «≤» bedeutet «kleiner oder gleich». <sup>a</sup> Feindisperse Schwebestoffe mit einem aerodynamischen Durchmesser von weniger als 10 µm.<sup>b</sup> Feindisperse Schwebestoffe mit einem aerodynamischen Durchmesser von weniger als 2.5 µm. |  |  |
 
 [^1]: SR 814.01

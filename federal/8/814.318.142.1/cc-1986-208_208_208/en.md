@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinance of 16 December 1985 on Air Pollution Control (OAPC)"
 short: "OAPC"
 lang: "en"
-version: "2025-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20250901/en/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20250901-en-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20260101/en/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20260101-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -18,13 +18,13 @@ Ordinance <br>on Air Pollution Control
 
 (OAPC)
 
-of 16 December 1985 (Last amended on 1 September 2025)
+of 16 December 1985 (Last amended on 1 January 2026)
 
 The Swiss Federal Council,
 
 on the basis of Articles 12, 13, 16 and 39 of the Federal Act of 7 October 1983[^1] on the Protection of the Environment (the Act),
 
-ordains:1 Se
+ordains:
 
 # Chapter 1 General Provisions
 
@@ -228,7 +228,7 @@ The measurement or inspection is generally to be repeated as follows, without pr
 In the case of continuous measurements, emission limit values shall be regarded as having been complied with if, within a calendar year:
 
 - a. none of the daily mean values exceeds the emission limit value;
-- b. 97% of all the hourly mean values are no more than 1.2 times the limit value; and
+- b. 97 % of all the hourly mean values are no more than 1.2 times the limit value; and
 - c. none of the hourly mean values is more than twice the limit value.
 
 <sup>5</sup> The authorities shall take account of the particular circumstances when assessing emissions during start-up and shut-down periods.
@@ -261,7 +261,7 @@ If vehicles or transport infrastructure have been shown or are expected to cause
 
 <sup>1</sup> Machines and equipment for use on construction sites with internal combustion compression-ignition engines having a power output of more than 18 kW (construction machines) shall comply with the requirements specified in Annex 4 Number 3.
 
-<sup>2</sup> ...[^18]
+<sup>2</sup> …[^18]
 
 <sup>3</sup> Construction machines are only to be operated with a particle filter system whose conformity with the requirements specified in Annex 4 Numbers 32 and 33 has been demonstrated.
 
@@ -290,7 +290,7 @@ Proof of conformity comprises:
 
 <sup>3</sup> The manufacturer or importer shall retain the declaration of conformity for ten years after placing the construction machine or particle filter system on the market.
 
-## Section 5 ...
+## Section 5 …
 
 ###### Art. 20[^24]
 
@@ -315,7 +315,7 @@ Proof of conformity comprises:
 
 <sup>2</sup> Conformity may also be proven by means of a certificate issued by a conformity assessment body as specified in Article 18 TBA[^28] to the effect that the type of machine or equipment with internal combustion engine meets the requirements of Annex 4 Number 4 (certificate of conformity). In this case, the engine must bear the trade mark or trade name of the manufacturer of the engine and the name of the conformity assessment body.
 
-## Section 5b ...
+## Section 5b …
 
 ###### Art. 20d and 20e[^29]
 
@@ -511,7 +511,7 @@ The Ordinance of 10 December 1984[^54] on Air Pollution Control Measures for Com
 
 <sup>3</sup> In cases of existing excessive ambient air pollution levels, action plans shall be prepared in accordance with Article 31 within three years after the commencement of this Ordinance.
 
-## Section 3a ...
+## Section 3a …
 
 ###### Art. 42a[^55]
 
@@ -537,7 +537,7 @@ This Ordinance comes into force on 1 March 1986.
 
 <sup>1</sup> Notwithstanding Article 10, the authority shall grant time limits of six to ten years for the retrofitting of installations that become subject to mandatory retrofitting under the Amendment of 23 June 2004, but which already comply with the preventive emission limits based on the existing provisions. This is without prejudice to the provisions of Article 10 paragraph 2 letters a and c.
 
-<sup>2</sup> ...[^61]
+<sup>2</sup> …[^61]
 
 <sup>3</sup> Petrol and diesel oil which meet the existing requirements under Annex 5 of this Ordinance[^62] may be placed on the market from licensed storage stocks, compulsory stocks and army stocks until 31 December 2008.
 
@@ -625,7 +625,7 @@ Emissions are expressed in the following terms:
 - a. Concentration:<br> Mass of emitted substance in relation to the volume of flue gas (e.g. in milligrams per cubic metre [mg/m<sup>3</sup>]);
 - b. Mass flow: Mass of emitted substance per unit time (e.g. in grams per hour [g/h]);
 - c. Emission factor: Ratio of the mass of emitted substance to the mass of the products generated or processed (e.g. in kilograms per tonne [kg/t]);
-- d. Emission ratio: Ratio of the mass of an air polluting substance emitted to the mass of that substance supplied to the installation in fuels and feedstock (in % (m/m);
+- d. Emission ratio: Ratio of the mass of an air polluting substance emitted to the mass of that substance supplied to the installation in fuels and feedstock (in % [m/m]);
 - e. Smoke number: The degree of filter blackening caused by flue gases. The grey scale used to determine the Bacharach smoke number ranges from 0 to 9 in unit steps.
 
 ### 23 Reference value for emission concentrations
@@ -711,7 +711,7 @@ The requirements specified in Numbers 5, 7 and 8 apply to the limitation of emis
 
 | Substance |  | Expressed as | Class |
 |---|---|---|---|
-| Antimony<sup>1</sup> | and its compounds | Sb | 3 |
+| Antimony1 | and its compounds | Sb | 3 |
 | Arsenic<sup>1</sup> | and its compounds, except arsine | As | 2 |
 | Chromium<sup>1</sup> | and its compounds | Cr | 3 |
 | Cobalt<sup>1</sup> | and its compounds | Co | 2 |
@@ -731,8 +731,7 @@ The requirements specified in Numbers 5, 7 and 8 apply to the limitation of emis
 | Thallium | and its compounds | Tl | 1 |
 | Tin | and its compounds | Sn | 3 |
 | Vanadium | and its compounds | V | 3 |
-| <sup>1</sup> If not listed as a carcinogenic compound under Number 8. |  |  |  |
-| <sup>2</sup> If readily soluble. |  |  |  |
+| <sup>1</sup> If not listed as a carcinogenic compound under Number 8.<sup>2</sup> If readily soluble. |  |  |  |
 
 ## 6 Inorganic substances in gaseous or vaporous form
 
@@ -1015,107 +1014,57 @@ Annex 2
 
 ## Contents
 
-1 Non-metallic mineral products
-
-11 Cement and lime kilns
-
-12 Installations for firing ceramic products using clay
-
-13 Installations for the production of glass
-
-14 Asphalt mixing plants
-
-2 Chemistry
-
-21 Installations for the production of sulphuric acid
-
-22 Installations using the Claus process
-
-23 Installations for the production of chlorine
-
-24 Installations for the production of 1,2-dichloroethane and vinyl chloride
-
-25 ...
-
-26 Production and packaging of plant protection products
-
-27 Installations for the production of carbon black
-
-28 Installations for the production of carbon (hard-burnt coal) or electrographite by means of incineration
-
-29 Installations for the production of nitric acid
-
-3 Mineral oil industry
-
-31 Refineries
-
-32 Large storage tank installations
-
-33 Installations for transshipment of petrol
-
-4 Metals
-
-41 Foundries
-
-42 Cupolas
-
-43 Aluminium smelters
-
-44 Installations for refining non-ferrous metals
-
-45 Galvanising installations
-
-46 Installations for the production of lead-acid batteries
-
-47 Heating furnaces and heat treatment furnaces
-
-48 Electric steel plants
-
-5 Agriculture and foodstuffs
-
-51 Stock rearing
-
-52 Smoking installations
-
-53 Installations for rendering and for dung drying
-
-54 Installations for drying green fodder
-
-55 Installations for the storage and spreading of liquid farm manure
-
-56 Installations for roasting coffee and cocoa
-
-6 Coating and printing
-
+- **1** **Non-metallic mineral products**
+- 11 Cement and lime kilns
+- 12 Installations for firing ceramic products using clay
+- 13 Installations for the production of glass
+- 14 Asphalt mixing plants
+- **2** **Chemistry**
+- 21 Installations for the production of sulphuric acid
+- 22 Installations using the Claus process
+- 23 Installations for the production of chlorine
+- 24 Installations for the production of 1,2-dichloroethane and vinyl chloride
+- 25 …
+- 26 Production and packaging of plant protection products
+- 27 Installations for the production of carbon black
+- 28 Installations for the production of carbon (hard-burnt coal) or electrographite by means of incineration
+- 29 Installations for the production of nitric acid
+- **3** **Mineral oil industry**
+- 31 Refineries
+- 32 Large storage tank installations
+- 33 Installations for transshipment of petrol
+- **4** **Metals**
+- 41 Foundries
+- 42 Cupolas
+- 43 Aluminium smelters
+- 44 Installations for refining non-ferrous metals
+- 45 Galvanising installations
+- 46 Installations for the production of lead-acid batteries
+- 47 Heating furnaces and heat treatment furnaces
+- 48 Electric steel plants
+- **5** **Agriculture and foodstuffs**
+- 51 Stock rearing
+- 52 Smoking installations
+- 53 Installations for rendering and for dung drying
+- 54 Installations for drying green fodder
+- 55 Installations for the storage and spreading of liquid farm manure
+- 56 Installations for roasting coffee and cocoa
+- **6** **Coating and printing**
 - 61 Installations for coating and printing with organic substances
-
-7 Waste
-
-71 Installations for incineration of municipal and special waste
-
-72 Installations for incineration of waste wood, paper and similar waste
-
-73 Installations for incineration of sulphite waste liquor from pulp manufacture
-
-74 Installations for incineration of biogenic waste and products of agriculture
-
-8 Other installations
-
-81 Installations in which products are treated by direct contact with furnace flue gases
-
-82 Stationary internal combustion engines
-
-83 Gas turbines
-
-84 Installations for the production of wood particle board and wood fibre board
-
-85 Dry cleaning (clothes)
-
-86 Crematoria
-
-87 Surface treatment installations
-
-88 Construction sites
+- **7** **Waste**
+- 71 Installations for incineration of municipal and special waste
+- 72 Installations for incineration of waste wood, paper and similar waste
+- 73 Installations for incineration of sulphite waste liquor from pulp manufacture
+- 74 Installations for incineration of biogenic waste and products of agriculture
+- **8** **Other installations**
+- 81 Installations in which products are treated by direct contact with furnace flue gases
+- 82 Stationary internal combustion engines
+- 83 Gas turbines
+- 84 Installations for the production of wood particle board and wood fibre board
+- 85 Dry cleaning (clothes)
+- 86 Crematoria
+- 87 Surface treatment installations
+- 88 Construction sites
 
 ## 1 Non-metallic mineral products
 
@@ -1129,7 +1078,7 @@ Annex 2
 
 #### 111<sup>bis</sup> Reference value
 
-Emission limit values are based on a flue gas oxygen content of 10% (% vol).
+Emission limit values are based on a flue gas oxygen content of 10 % (% vol).
 
 #### 112 Nitrogen oxides and ammonia
 
@@ -1168,7 +1117,7 @@ Emissions of lead and zinc and compounds, expressed as metals, must not exceed 1
 
 #### 118 Dioxins and furans
 
-Emissions of polychlorinated dibenzo-p-dioxins (dioxins) and dibenzofurans (furans) expressed as the sum of the toxicity equivalents in accordance with EN 1948-1[^76] must not exceed 0.1 ng/m<sup>3</sup>.
+Emissions of polychlorinated dibenzo-p-dioxins (dioxins) and dibenzofurans (furans) expressed as the sum of the toxicity equivalents in accordance with EN 1948‑1[^76] must not exceed 0.1 ng/m<sup>3</sup>.
 
 #### 119 Monitoring
 
@@ -1232,7 +1181,7 @@ Emission limit values are based on the following flue gas oxygen contents:
 - a. container glass: 2.5 kg per tonne of glass produced
 - b. other glass: 6.5 kg per tonne of glass produced
 
-#### 134 ...
+#### 134 …
 
 #### 135 Sulphur oxides
 
@@ -1290,7 +1239,7 @@ The provisions of this Number apply to installations for the production of sulph
 
 <sup>1</sup> The emission limitation requirement specified for sulphur dioxide in Annex 1 Number 6 does not apply.
 
-<sup>2</sup> Emissions of sulphur dioxide must not exceed 2.6 kg per tonne of 100% sulphuric acid.
+<sup>2</sup> Emissions of sulphur dioxide must not exceed 2.6 kg per tonne of 100 % sulphuric acid.
 
 #### 213 Sulphur trioxide
 
@@ -1332,7 +1281,7 @@ With alkali metal chloride electrolysis by the amalgam process, mercury emission
 
 <sup>2</sup> The emission limitation requirement specified for 1,2-dichloroethane and vinyl chloride in Annex 1 apply irrespective of the mass flows specified therein.
 
-### 25 ...
+### 25 …
 
 ### 26 Production and packaging of plant protection products
 
@@ -1388,7 +1337,7 @@ The provisions of this Number apply to installations for the distillation or ref
 
 ##### 312.1 Reference values
 
-<sup>1</sup> The emission limit values are based on a flue gas oxygen content of 3% v/v.
+<sup>1</sup> The emission limit values are based on a flue gas oxygen content of 3 % v/v.
 
 <sup>2</sup> The emission limitation requirements for refinery furnaces are determined by the total rated thermal input of the refinery.
 
@@ -1429,7 +1378,7 @@ Emissions of nitrogen oxides (nitrogen monoxide and nitrogen dioxide), expressed
 
 <sup>1</sup> Gases from desulphurisation installations and other sources shall be further processed if they simultaneously meet the following conditions:
 
-- a. volume content of hydrogen sulphide more than 0.4%
+- a. volume content of hydrogen sulphide more than 0.4 %
 - b. mass flow of hydrogen sulphide more than 2 t/day
 
 <sup>2</sup> Emissions of hydrogen sulphide in gases which are not further processed must not exceed 10 mg/m<sup>3</sup>.
@@ -1585,7 +1534,7 @@ Dust emissions must not exceed a total of 5 mg/m<sup>3</sup>.
 
 #### 483 Dioxins and furans
 
-The emissions of polychlorinated dibenzo-p-dioxins (dioxins) and dibenzofurans (furans) produced in electric arc furnaces expressed as the sum of the toxicity equivalents in accordance with EN 1948-1[^78], must not exceed 0.1 ng/m<sup>3</sup>.
+The emissions of polychlorinated dibenzo-p-dioxins (dioxins) and dibenzofurans (furans) produced in electric arc furnaces expressed as the sum of the toxicity equivalents in accordance with EN 1948‑1[^78], must not exceed 0.1 ng/m<sup>3</sup>.
 
 ## 5 Agriculture and foodstuffs
 
@@ -1727,7 +1676,7 @@ Total dust emissions must not exceed the following limit values:
 
 <sup>2</sup> These emissions shall be expressed as total carbon and at a mass flow of 3 kg/h or more they must not exceed a total of 150 mg/m<sup>3</sup>.
 
-<sup>3</sup> If paints are used which, in addition to water, exclusively contain up to 15% (m/m) ethanol as a solvent, emissions of ethanol must not exceed 300 mg/m<sup>3</sup> at a mass flow of 3 kg/h or more.
+<sup>3</sup> If paints are used which, in addition to water, exclusively contain up to 15 % (m/m) ethanol as a solvent, emissions of ethanol must not exceed 300 mg/m<sup>3</sup> at a mass flow of 3 kg/h or more.
 
 #### 614 Flue gases from drying and stoving installations
 
@@ -1774,9 +1723,9 @@ The provisions of Number 81 also apply to installations in which products are tr
 
 <sup>1</sup> The emission limit values are based on the following flue gas oxygen contents:
 
-- a. Plants for incinerating liquid waste: 3% (v/v)
-- b. Plants for incinerating waste gases alone or together <br> with liquid waste: 3% (v/v)
-- c. Plants for incinerating solid waste alone or together <br> with liquid waste or waste gases: 11% (v/v)
+- a. Plants for incinerating liquid waste: 3 % (v/v)
+- b. Plants for incinerating waste gases alone or together <br> with liquid waste: 3 % (v/v)
+- c. Plants for incinerating solid waste alone or together <br> with liquid waste or waste gases: 11 % (v/v)
 
 <sup>2</sup> For the assessment of emissions, the values obtained shall be averaged over an operating period of several hours.
 
@@ -1842,7 +1791,7 @@ Strong-smelling waste and waste which emits dangerous vapours shall be stored in
 
 #### 722 Reference value
 
-The emission limit values are based on a flue gas oxygen content of 11% (v/v).
+The emission limit values are based on a flue gas oxygen content of 11 % (v/v).
 
 #### 723 Dust
 
@@ -1905,15 +1854,15 @@ For comparison with the emission limit values, the measured emissions shall be a
 
 Emissions must not exceed the following limit values:
 
-|  |  |  |  | Rated thermal input |
+|  | Rated thermal input |  |  |  |
 |---|---|---|---|---|
-|  |  | up to 1 MW | over 1 MW up to 10 MW | over 10 MW |
+|  | up to 1 MW | over 1 MW <br>up to 10 MW | over <br>10 MW |  |
 | – Reference value: |  |  |  |  |
-| The limit values are based on a flue gas oxygen content of | <br>% (v/v) | <br>13 | <br>11 | <br>11 |
+| The limit values are based on a flue gas oxygen content of | % (v/v) | 13 | 11 | 11 |
 | – Total solids: | mg/m<sup>3</sup> | 20 | 20 | 10 |
 | – Carbon monoxide (CO) | mg/m<sup>3</sup> | 500 | 250 | 150 |
 | – Nitrogen oxides (NO<sub>x</sub>), expressed as nitrogen dioxide (NO<sub>2</sub>)<sup>1</sup> | mg/m<sup>3</sup> | 250 | 250 | 150 |
-| <sup>1</sup> At a mass flow of 2500 g/h or more |  |  |  |  |
+| [tab]<sup>1</sup> At a mass flow of 2500 g/h or more |  |  |  |  |
 
 #### 743 Prohibition on incineration in small installations
 
@@ -1933,7 +1882,7 @@ Solid biogenic waste and products of agriculture as specified in Number 741 must
 
 #### 821 Reference value
 
-The emission limit values are based on a flue gas oxygen content of 5% (v/v).
+The emission limit values are based on a flue gas oxygen content of 5 % (v/v).
 
 #### 822 Thermal and motor fuels
 
@@ -1949,9 +1898,9 @@ Stationary internal combustion engines may only be operated with gaseous thermal
 
 <sup>1</sup> Emissions from stationary internal combustion engines must not exceed the following limit values:
 
-|  |  | Rated thermal input |  |  |
+|  | Rated thermal input |  |  |  |
 |---|---|---|---|---|
-|  |  | Up to 100 kW | Over 100 kW | Over 1 MW |
+|  | Up to 100 kW | Over 100 kW | Over 1 MW |  |
 | – Carbon monoxide (CO) | mg/m<sup>3</sup> |  |  |  |
 | – when operating on gaseous thermal or motor fuels as specified in Annex 5 Number 41 paragraph 1 |  | 650 | 300 | 300 |
 | – when operating on gaseous thermal or motor fuels as specified in Annex 5 Number 41 paragraph 1 letters d and e, if these fuels make up at least 80 % of the fuels used for annual operation |  | 1300 | 650 | 300 |
@@ -1985,7 +1934,7 @@ For test beds for internal combustion engines, the authorities shall specify pre
 
 #### 831 Reference value
 
-The emission limit values are based on a flue gas oxygen content of 15% (v/v).
+The emission limit values are based on a flue gas oxygen content of 15 % (v/v).
 
 #### 832 Fuels
 
@@ -1999,9 +1948,9 @@ When operating on liquid thermal or motor fuels, soot emissions must not exceed 
 
 Emissions of carbon monoxide must not exceed the following limit values:
 
-|  |  | Rated thermal input |  |
+|  | Rated thermal input |  |  |
 |---|---|---|---|
-|  |  | Up to 40 MW | Over 40 MW |
+|  | Up to 40 MW | Over 40 MW |  |
 | – Carbon monoxide (CO) | mg/m<sup>3</sup> |  |  |
 | – when operating on gaseous thermal or motor fuels as specified in Annex 5 Number 41 paragraph 1 or liquid thermal or motor fuels |  | 100 | 35 |
 | – when operating on gaseous thermal or motor fuels as specified in Annex 5 Number 41 paragraph 1 letters d and e, if these fuels make up at least 80 % of the fuels used for annual operation |  | 240 | 35 |
@@ -2014,9 +1963,9 @@ Emissions of sulphur oxides, expressed as sulphur dioxide, must not exceed 120 m
 
 <sup>1</sup> Emissions of nitrogen oxides (nitrogen monoxide and nitrogen dioxide), expressed as nitrogen dioxide, must not exceed the following limit values:
 
-|  |  | Rated thermal input |  |
+|  | Rated thermal input |  |  |
 |---|---|---|---|
-|  |  | Up to 40 MW | Over 40 MW |
+|  | Up to 40 MW | Over 40 MW |  |
 | – Nitrogen oxides (NO<sub>x</sub>) | mg/m<sup>3</sup> |  |  |
 | – when operating on gaseous thermal or motor fuels as specified in Annex 5 Number 41 paragraph 1 |  | 40 | 20 |
 | – when operating on liquid thermal or motor fuels |  | 50 | 40 |
@@ -2159,7 +2108,7 @@ Periodic measurements in accordance with Article 13 paragraph 3 are not required
 
 - a. combustion installations which are operated for less than 100 hours in a calendar year;
 - b. combustion installations with a rated thermal input of less than 12 kW which are used solely to heat individual rooms;
-- [tab] c. and d. ...
+- c. and d. …
 - e. coal-fired local space heaters;
 - f. solid-fuel-fired local space heaters, provided they operate solely on wood fuels as specified in Annex 5 Number 31 paragraph 1 letter a, b or d number 1.
 
@@ -2205,9 +2154,9 @@ Periodic measurements in accordance with Article 13 paragraph 3 are not required
 
 <sup>1</sup> The authorities may specify less stringent limit values for combustion installations with a heating medium temperature of more than 150 °C in cases where compliance with the limit value of 150 mg/m<sup>3</sup> specified for nitrogen oxides in Number 411 is not technically or operationally feasible, or is economically unacceptable. However, emissions of nitrogen oxides, expressed as nitrogen dioxide, must not exceed 250 mg/m<sup>3</sup>.
 
-<sup>2</sup> and <sup>3</sup> ...
+<sup>2</sup> and <sup>3</sup> …
 
-#### 413 ...
+#### 413 …
 
 #### 414 Energy requirements
 
@@ -2233,9 +2182,9 @@ Periodic measurements in accordance with Article 13 paragraph 3 are not required
 
 <sup>1</sup> Emissions from combustion installations operating on «medium» or «heavy» fuel oil must not exceed the following limit values:
 
-|  |  | Rated thermal input |  |  |  |
+|  | Rated thermal input |  |  |  |  |
 |---|---|---|---|---|---|
-|  |  | over 5 MW up to 50 MW | over 50 MW up to 100 MW | over 100 MW up to 300 MW | over 300 MW |
+|  | over 5 MW <br>up to 50 MW | over 50 MW <br>up to 100 MW | over 100 MW <br>up to 300 MW | over <br>300 MW |  |
 | «Medium» and «heavy» fuel oil |  |  |  |  |  |
 | – Reference value: |  |  |  |  |  |
 | The limit values are based on a flue gas oxygen content of | % vol | 3 | 3 | 3 | 3 |
@@ -2261,9 +2210,9 @@ Periodic measurements in accordance with Article 13 paragraph 3 are not required
 
 <sup>1</sup> Emissions from combustion installations which operate on coal, coal briquettes or coke must not exceed the following limit values:
 
-|  |  | Rated thermal input |  |  |  |  |  |
+|  | Rated thermal input |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|
-|  |  | up to 70 kW | over 70 kW up to 500 kW | over 500 kW up to 1 MW | over 1 MW up to 10 MW | over 10 MW up to 100 MW | over 100 MW |
+|  | up to <br>70 kW | over 70 kW <br>up to 500 kW | over 500 kW <br>up to 1 MW | over 1 MW <br>up to 10 MW | over 10 MW <br>up to 100 MW | over <br>100 MW |  |
 | Coal, coal briquettes, coke |  |  |  |  |  |  |  |
 | – Reference value: |  |  |  |  |  |  |  |
 | The limit values are based on a flue gas oxygen content of | % (v/v) | 7 | 7 | 7 | 7 | 7 | 6 |
@@ -2275,9 +2224,7 @@ Periodic measurements in accordance with Article 13 paragraph 3 are not required
 | – other installations | mg/m<sup>3</sup> | – | – | – | 1000 | 350 | 150 |
 | – Nitrogen oxides (NO<sub>x</sub>), expressed as nitrogen dioxide (NO<sub>2</sub>) | mg/m<sup>3</sup> | – | – | – | 500 | 200 | 150 |
 | – Ammonia and ammonium compounds, expressed as ammonia<sup>1</sup> | mg/m<sup>3</sup> | 30 | 30 | 30 | 30 | 30 | 30 |
-| *Notes:* |  |  |  |  |  |  |  |
-| – A dash in the table means that no limitations are specified either in Annex 3 or in Annex 1. |  |  |  |  |  |  |  |
-| <sup>1</sup> This emission limitation requirement is only relevant for combustion installations fitted with a denitrification system. |  |  |  |  |  |  |  |
+| Notes: – A dash in the table means that no limitations are specified either in Annex 3 or in Annex 1.<sup>1</sup> This emission limitation requirement is only relevant for combustion installations fitted with a denitrification system. |  |  |  |  |  |  |  |
 
 <sup>2</sup> The authorities shall specify preventive emission limitation requirements for inorganic substances mainly in the form of dust and also for chlorine and fluorine compounds in accordance with Article 4; Annex 1 Number 5 and the emission limitation requirements specified for chlorine and fluorine compounds in Annex 1 Number 6 do not apply.
 
@@ -2289,7 +2236,7 @@ The requirements specified in Number 524 apply by analogy to installations in te
 
 #### 513 Use of coal
 
-In combustion installations with a rated thermal input of less than 1 MW, only coal, coal briquettes or coke with a sulphur content not exceeding 1% (m/m) may be used.
+In combustion installations with a rated thermal input of less than 1 MW, only coal, coal briquettes or coke with a sulphur content not exceeding 1 % (m/m) may be used.
 
 ### 52 Wood-fired installations
 
@@ -2305,9 +2252,9 @@ In combustion installations with a rated thermal input of less than 1 MW, only c
 
 <sup>1</sup> Emissions from combustion installations operating on wood fuels as specified in Annex 5 Number 31 paragraph 1 must not exceed the following limit values:
 
-|  |  | Rated thermal input |  |  |  |  |
+|  | Rated thermal input |  |  |  |  |  |
 |---|---|---|---|---|---|---|
-|  |  | up to 70 kW | over 70 kW up to 500 kW | over 500 kW up to 1 MW | over 1 MW up to 10 MW | over 10 MW |
+|  | up to <br>70 kW | over 70 kW <br>up to 500 kW | over 500 kW <br>up to 1 MW | over 1 MW <br>up to 10 MW | over <br>10 MW |  |
 | Wood fuels |  |  |  |  |  |  |
 | – Reference value: |  |  |  |  |  |  |
 | The limit values are based on a flue gas oxygen content of | % (v/v) | 13 | 13 | 13 | 11 | 11 |
@@ -2327,12 +2274,7 @@ In combustion installations with a rated thermal input of less than 1 MW, only c
 | – Nitrogen oxides (NO<sub>x</sub>), expressed as nitrogen dioxide (NO<sub>2</sub>) | mg/m<sup>3</sup> | <sup>c</sup> | <sup>c</sup> | <sup>c</sup> | <sup>c</sup> | 150 |
 | – Gaseous organic substances, expressed as total carbon (C) | mg/m<sup>3</sup> | – | – | – | – | 50 |
 | – Ammonia and ammonium compounds, expressed as ammonia<sup>3</sup> | mg/m<sup>3</sup> | – | – | – | 30 | 30 |
-| [tab]*Notes:* |  |  |  |  |  |  |
-| – A dash in the table means that no limitations are specified either in Annex 3 or in Annex 1. |  |  |  |  |  |  |
-| <sup>1</sup> In the case of one off basic stoves as specified in SN EN 15544 (one off tiled/mortared stoves – dimensioning)[^83] the emission limits for solids and CO apply up to 70 kW irrespective of their rated thermal input. |  |  |  |  |  |  |
-| <sup>2</sup> Does not apply to central heating cookers. |  |  |  |  |  |  |
-| <sup>3</sup> See the limit value specified for nitrogen oxides in Annex 1 Number 6. |  |  |  |  |  |  |
-| <sup>4</sup> This emission limitation requirement is only relevant for combustion installations fitted with a denitrification system. |  |  |  |  |  |  |
+| Notes:– A dash in the table means that no limitations are specified either in Annex 3 or in Annex 1.<sup>1</sup> In the case of one off basic stoves as specified in SN EN 15544 (one off tiled/mortared stoves – dimensioning)[^83] the emission limits for solids and CO apply up to 70 kW irrespective of their rated thermal input.<sup>2</sup> Does not apply to central heating cookers.<sup>3</sup> See the limit value specified for nitrogen oxides in Annex 1 Number 6.<sup>4</sup> This emission limitation requirement is only relevant for combustion installations fitted with a denitrification system. |  |  |  |  |  |  |
 
 <sup>2</sup> Emissions of sulphur oxides, expressed as sulphur dioxide and based on a flue gas oxygen content of 6 %, must not exceed the following values:
 
@@ -2403,12 +2345,12 @@ Emissions from combustion installations operating on gaseous fuels must not exce
 <sup>2</sup> In derogation from paragraph 1, emissions from installations of over 50 MW must not exceed the following values:
 
 - a. Dust
-  - 1. when operated using gaseous fuels as specified in Annex 5 Number 41 paragraph 1 letters b–e 10 mg/m<sup>3</sup>
-  - 2. when operated using gaseous fuels as specified in Annex 5 Number 41 paragraph 1 letter a 5 mg/m<sup>3</sup>
+  - 1. when operated using gaseous fuels as specified <br> in Annex 5 Number 41 paragraph 1 letters b–e 10 mg/m<sup>3</sup>
+  - 2. when operated using gaseous fuels as specified <br> in Annex 5 Number 41 paragraph 1 letter a 5 mg/m<sup>3</sup>
 - b. Sulphur oxides, expressed as sulphur dioxide
-  - 1. when operated using gaseous fuels as specified in Annex 5 Number 41 paragraph 1 letters a and c–e 35 mg/m<sup>3</sup>
-  - 2. when operated using gaseous fuels as specified in Annex 5 Number 41 paragraph 1 letter b 5 mg/m<sup>3</sup>
-- c. Nitrogen oxides (nitrogen monoxide and nitrogen dioxide), expressed as nitrogen dioxide 100 mg/m<sup>3</sup>
+  - 1. when operated using gaseous fuels as specified <br> in Annex 5 Number 41 paragraph 1 letters a and c–e 35 mg/m<sup>3</sup>
+  - 2. when operated using gaseous fuels as specified <br> in Annex 5 Number 41 paragraph 1 letter b 5 mg/m<sup>3</sup>
+- c. Nitrogen oxides (nitrogen monoxide and nitrogen dioxide), <br> expressed as nitrogen dioxide 100 mg/m<sup>3</sup>
 
 ### 62 Additional provisions concerning nitrogen oxide emissions
 
@@ -2422,11 +2364,11 @@ Emissions from combustion installations operating on gaseous fuels must not exce
 
 <sup>1</sup> The flue gas losses from furnaces and boilers must not exceed the following limit values:
 
-- a. For forced draught burners with single-stage operation <br> and for gas burners 7%
+- a. For forced draught burners with single-stage operation <br> and for gas burners 7 %
 - b.
   For forced draught burners with two-stage operation:
-  - 1. during first-stage operation 6%
-  - 2. during second-stage operation 8%
+  - 1. during first-stage operation 6 %
+  - 2. during second-stage operation 8 %
 
 <sup>1bis</sup> Flue gas losses from boilers used to heat rooms or water that are commissioned from 1 January 2019 must not exceed 4 per cent.
 
@@ -2453,15 +2395,15 @@ If a single installation operates alternately on different kinds of fuel, the em
 
 <sup>2</sup> The composite limit value is calculated according to the following formula:
 
-[Bild]
+Gm=G1×E1Etot+G2×E2(21−B1)Etot(21−B2)+⋯+Gn×En(21−B1)Etot(21−Bn)
 
 where:
 
 - G<sub>m</sub> = composite limit value based on the oxygen content B<sub>1</sub>
-- G<sub>1</sub>, G<sub>2</sub> ... G<sub>n</sub> = emission limit value for the various fuels[^86]
-- E<sub>1</sub>, E<sub>2</sub> ... E<sub>n</sub> = energy supplied per hour by the individual fuels
-- E<sub>tot</sub> = E<sub>1</sub> + E<sub>2</sub> + .... E<sub>n</sub>
-- B<sub>1</sub>, B<sub>2</sub> ... B<sub>n</sub> = reference value (oxygen content on which the emission limit value for the first, second and subsequent fuels is based)
+- G<sub>1</sub>, G<sub>2</sub> … G<sub>n</sub> = emission limit value for the various fuels[^86]
+- E<sub>1</sub>, E<sub>2</sub> … E<sub>n</sub> = energy supplied per hour by the individual fuels
+- E<sub>tot</sub> = E<sub>1</sub> + E<sub>2</sub> + … E<sub>n</sub>
+- B<sub>1</sub>, B<sub>2</sub> … B<sub>n</sub> = reference value (oxygen content on which the emission limit value for the first, second and subsequent fuels is based)
 
 <sup>3</sup> To calculate the relevant sulphur emission ratio, the method described in paragraph 2 shall be adopted *mutatis mutandis*.
 
@@ -2496,13 +2438,13 @@ The provisions of this Annex apply construction machines and particle filter sys
 - a. filter 97 % of solid particles with a diameter of 20–300 nm when new and after 1000 hours of operation in a typical application (endurance test);
 - b. filter 90 % of solid particles during regeneration;
 - c. have an electronic on board control unit which records pressure losses that could compromise function and issues an alarm, and which switches off additive dosage in the event of filter damage;
-- d. have an opacity coefficient of less than 0.15 m<sup>-1</sup> during free acceleration of the engine;
+- d. have an opacity coefficient of less than 0.15 m<sup>–1</sup> during free acceleration of the engine;
 - e. be designed in such a way that it is impossible for the filter element to be installed in the reverse direction;
 - f. be supplied with cleaning and maintenance instructions;
 - g. be operated without additives containing copper or catalytic coatings containing copper in the exhaust treatment system; and
 - h. limit the secondary emissions arising during operation as far as is technically and operationally feasible and economically acceptable.
 
-<sup>2</sup> The measurement methods and test procedures shall be based on the best available technology, specifically in accordance with SN 277206[^90] or UNECE Regulation <br>No 132[^91].
+<sup>2</sup> The measurement methods and test procedures shall be based on the best available technology, specifically in accordance with SN 277206[^90] or UNECE Regulation No 132[^91].
 
 ### 33 Markings
 
@@ -2662,12 +2604,12 @@ The sulphur content of gases as specified in Number 41 letters a and b must not 
 
 <sup>1</sup> Petrol may only be imported or placed on the market if it complies with the following requirements:
 
-| Property | Unit | Minimum value<sup>a</sup> | Maximum value<sup>a</sup> | Test method<sup>b</sup> |
+| Property | Unit | Minimum value <sup>a</sup> | Maximum value <sup>a</sup> | Test method <sup>b</sup> |
 |---|---|---|---|---|
 | Petrol |  |  |  |  |
 | – Research octane number, *RON* |  | 95.0<sup>c</sup> | – | EN ISO 5164 |
 | – Motor octane number, *MON* |  | 85.0<sup>c</sup> | – | EN ISO 5163 |
-| – Vapour pressure (DVPE): |  |  |  | EN 13016-1 |
+| – Vapour pressure (DVPE): |  |  |  | EN 13016‑1 |
 | – Six summer months | kPa | – | 60.0<sup>d</sup> |  |
 | – Distillation characteristics: |  |  |  | EN ISO 3405 |
 | – evaporated at 100 °C | % *(V/V)* | 46.0 | – |  |
@@ -2684,9 +2626,6 @@ The sulphur content of gases as specified in Number 41 letters a and b must not 
 | – *tert*-Butyl alcohol | % *(V/V)* | – | 15.0 |  |
 | – Isobutyl alcohol | % *(V/V)* | – | 15.0 |  |
 | – Ethers (containing 5 or more carbon atoms) | % *(V/V)* | – | 22.0 |  |
-
-| Property | Unit | Minimum value<sup>a</sup> | Maximum value<sup>a</sup> | Test method<sup>b</sup> |
-|---|---|---|---|---|
 | – Other oxygenates<sup>e</sup> | % *(V/V)* | – | 15.0 |  |
 | – Sulphur content | mg/kg | – | 10.0 | EN ISO 20846, EN ISO 20884 |
 | – Lead content | mg/l | – | 5.0 | EN 237 |
@@ -2699,13 +2638,12 @@ The sulphur content of gases as specified in Number 41 letters a and b must not 
 | <sup>d</sup> Applies to petrols used between 1 May and 30 September. |  |  |  |  |
 | <sup>e</sup> Other monoalcohols and ethers having a boiling point not greater than 210 °C |  |  |  |  |
 
-<sup>1bis</sup> If bioethanol is added to petrol, the following deviations from the maximum vapour pressure of 60.0 kPa specified in paragraph 1 are permissible during the six summer months, until 30 September 2025:
+<sup>1bis</sup> If bioethanol is added to petrol, the following deviations from the maximum vapour pressure of 60.0 kPa specified in paragraph 1 are permissible during the six summer months, until 30 September 2030:
 
 | Bioethanol content | % *(V/V)* | 1.0 | 2.0 | 3.0 | 4.0 | 5.0 | 6.0 | 7.0 | 8.0 | 9.0 | 10.0 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Maximum permissible deviation<sup>a</sup> | kPa | 3.7 | 6.0 | 7.2 | 7.8 | 8.0 | 8.0 | 7.9 | 7.9 | 7.8 | 7.8 |
-| Notes: |  |  |  |  |  |  |  |  |  |  |  |
-| <sup>a</sup> Intermediate values are obtained by linear interpolation between the value immediately above and the value immediately below the bioethanol content. |  |  |  |  |  |  |  |  |  |  |  |
+| Notes:<sup>a</sup> Intermediate values are obtained by linear interpolation between the value immediately above and the value immediately below the bioethanol content. |  |  |  |  |  |  |  |  |  |  |  |
 
 <sup>2</sup> Aviation petrol shall only be imported or placed on the market if the lead content does not exceed 0.56 g/L and the benzene content does not exceed 1 % (*V/V*). Aviation petrol placed on the market shall be dyed blue.
 
@@ -2713,11 +2651,11 @@ The sulphur content of gases as specified in Number 41 letters a and b must not 
 
 Diesel oil shall only be imported or placed on the market if it complies with the following requirements:
 
-| Property | Unit | Minimum value<sup>a</sup> | Maximum value<sup>a</sup> | Test method<sup>b</sup> |
+| Property | Unit | Minimum value <sup>a</sup> | Maximum value <sup>a</sup> | Test method <sup>b</sup> |
 |---|---|---|---|---|
 | Diesel oil |  |  |  |  |
 | – Cetane number |  | 51.0<sup>c</sup> | – | EN ISO 5165, EN 15195, EN 16144, EN 16715 |
-| – Density at 15°C | kg/m<sup>3</sup> | – | 845.0 | EN ISO 3675, EN ISO 12185 |
+| – Density at 15 °C | kg/m<sup>3</sup> | – | 845.0 | EN ISO 3675, EN ISO 12185 |
 | – Distillation characteristics: 95 % (*V/V*) recovered at | °C | – | 360 | EN ISO 3405, EN ISO 3924 |
 | – Polycyclic aromatic hydrocarbons | % (*m/m*) | – | 8.0 | EN 12916 |
 | – Sulphur content | mg/kg | – | 10.0 | EN ISO 20846, EN ISO 20884, EN ISO 13032 |
@@ -2823,9 +2761,7 @@ g (–) = Correction factor for buildings and vegetation
 - Q (g/h) = Mass flow of the emitted air pollutant; emissions of nitrogen oxides (nitrogen monoxide and nitrogen dioxide) are expressed as nitrogen dioxide
 - R<sub>n</sub> (m<sup>3</sup>/h) = Volume flow of the flue gas under standard conditions (0 °C, 1013 mbar)
 - t (°C) = Flue gas temperature at the stack outlet
-
-Δt (°C) = t–10 °C
-
+- Δt (°C) = t–10 °C
 - F (m<sup>4</sup>/s<sup>3</sup>) = Lift flux; F = 3.18 × 10<sup>–6</sup> × R<sub>n</sub> × Δt
 - S (µg/m<sup>3</sup>) = S value (cf. Numbers 3 and 9)
 
@@ -2881,17 +2817,17 @@ Annex 7
 | Pollutant | Ambient air limit value | Statistical definition |
 |---|---|---|
 | Sulphur dioxide (SO<sub>2</sub>) | 30 µg/m<sup>3</sup> | Annual average (arithmetic mean) |
-|  | 100 µg/m<sup>3</sup> | 95% of half-hour means for one year ≤ 100 µg/m<sup>3</sup> |
+|  | 100 µg/m<sup>3</sup> | 95 % of half-hour means for one year ≤ 100 µg/m<sup>3</sup> |
 |  | 100 µg/m<sup>3</sup> | 24-hour mean; must not be exceeded more than once per year |
 | Nitrogen dioxide (NO<sub>2</sub>) | 30 µg/m<sup>3</sup> | Annual average (arithmetic mean) |
-|  | 100 µg/m<sup>3</sup> | 95% of half-hour means for one year ≤ 100 µg/m<sup>3</sup> |
+|  | 100 µg/m<sup>3</sup> | 95 % of half-hour means for one year ≤ 100 µg/m<sup>3</sup> |
 |  | 80 µg/m<sup>3</sup> | 24-hour mean; must not be exceeded more than once per year |
 | Carbon monoxide (CO) | 8 mg/m<sup>3</sup> | 24-hour mean; must not be exceeded more than once per year |
-| Ozone (O<sub>3</sub>) | 100 µg/m<sup>3</sup> | 98% of half-hour means for one month ≤ 100 µg/m<sup>3</sup> |
+| Ozone (O<sub>3</sub>) | 100 µg/m<sup>3</sup> | 98 % of half-hour means for one month ≤ 100 µg/m<sup>3</sup> |
 |  | 120 µg/m<sup>3</sup> | 1-hour mean; must not be exceeded more than once per year |
-| Suspended particulates (PM10)<sup>1</sup> | 20 µg/m<sup>a</sup> | Annual average (arithmetic mean) |
+| Suspended particulates <br>(PM10)<sup>1</sup> | 20 µg/m<sup>a</sup> | Annual average (arithmetic mean) |
 |  | 50 µg/m<sup>3</sup> | 24-hour mean; must not be exceeded more than once per year |
-| Suspended particulates<sup>b</sup> (PM2.5)<sup>b</sup> | 10 µg/m<sup>3</sup> | Annual average <br>(arithmetic mean) |
+| Suspended particulates<sup>b</sup> <br>(PM2.5)<sup>b</sup> | 10 µg/m<sup>3</sup> | Annual average (arithmetic mean) |
 | Lead (Pb) in PM10 | 500 ng /m<sup>3</sup> | Annual average (arithmetic mean) |
 | Cadmium (Cd) in PM10 | 1.5 ng/m<sup>3</sup> | Annual average (arithmetic mean) |
 | Total dust deposition | 200 mg/m<sup>2</sup> × day | Annual average (arithmetic mean) |
@@ -2899,12 +2835,7 @@ Annex 7
 | Cadmium (Cd) in dust fallout | 2 µg/m<sup>2</sup> × day | Annual average (arithmetic mean) |
 | Zinc (Zn) in dust fallout | 400 µg/m<sup>2</sup> × day | Annual average (arithmetic mean) |
 | Thallium (Tl) in dust fallout | 2 µg/m<sup>2</sup> × day | Annual average (arithmetic mean) |
-| Notes: |  |  |
-| mg = milligram: 1 mg = 0.001 g |  |  |
-| µg = microgram: 1 µg = 0.001 mg |  |  |
-| ng = nanogram: 1 ng = 0.001 µg d = day |  |  |
-| The sign ≤ means «less than or equal to». |  |  |
-| <sup>a</sup> Fine particulate matter with an aerodynamic diameter of less than 10 µm. <sup>b</sup> Fine particulate matter with an aerodynamic diameter of less than 2.5 µm. |  |  |
+| Notes: mg = milligram: 1 mg = 0.001 g µg = microgram: 1 µg = 0.001 mg ng = nanogram: 1 ng = 0.001 µg d = day The sign ≤ means «less than or equal to». <sup>a</sup> Fine particulate matter with an aerodynamic diameter of less than 10 µm. <sup>b</sup> Fine particulate matter with an aerodynamic diameter of less than 2.5 µm. |  |  |
 
 [^1]: SR 814.01
 [^2]: Inserted by No I of the O of 20 Nov. 1991, in force since 1 Feb. 1992 (AS 1992 124).
@@ -2977,7 +2908,7 @@ Annex 7
 [^69]: AS 2021 632
 [^70]: AS 2022 515
 [^71]: As a result of the amendment to Annex 4 this let. is obsolete (AS 2021 632).
-[^72]: Substances for which there is good cause to believe that they are carcinogenic means in particular those substances contained in Section III of the «List of MAK and BAT Values» (Maximum Concentrations and Biological Tolerance Values at the Workplace) issued by the German Research Foundation (DFG). Available from: VCH Verlags-AG, Postfach, CH-4020 Basel.
+[^72]: Substances for which there is good cause to believe that they are carcinogenic means in particular those substances contained in Section III of the «List of MAK and BAT Values» (Maximum Concentrations and Biological Tolerance Values at the Workplace) issued by the German Research Foundation (DFG). Available from: VCH Verlags-AG, Postfach, CH‑4020 Basel.
 [^73]: SR 814.81
 [^74]: List of limit values for exposure at the workplace, available from: Schweizerische Unfallversicherungsanstalt SUVA, Postfach, 6002 Luzern.
 [^75]: SR 814.600
@@ -2985,7 +2916,7 @@ Annex 7
 [^77]: ISO 13331 This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^78]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^79]: Available from: Forschungsanstalt Agroscope Reckenholz-Tänikon (ART), 8356 Ettenhausen.
-[^80]: Available from: Institute of Plant, Animal and Agroecosystem Sciences, Universitätstr.2, CH-8092 Zürich, Switzerland.
+[^80]: Available from: Institute of Plant, Animal and Agroecosystem Sciences, Universitätstr.2, CH‑8092 Zürich, Switzerland.
 [^81]: SR 814.610
 [^82]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^83]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
