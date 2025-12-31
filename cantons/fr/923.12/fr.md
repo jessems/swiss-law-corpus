@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.12"
 title: "Verordnung über die Ausübung der Patentfischerei in den Jahren 2025, 2026 und 2027"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250419/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257174/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5218"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 923.12
 Ordonnance sur l'exercice de la pêche à permis en 2025,
 2026 et 2027 (OPêche)
-du 01.10.2024 (version entrée en vigueur le 01.01.2025)
+du 01.10.2024 (version entrée en vigueur le 01.01.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 21 juin 1991 sur la pêche (LFSP) et son ordonnance
@@ -2021,19 +2021,23 @@ Elément touché
 
 01.10.2024
 29.10.2024
+15.12.2025
 
 Acte
 Art. 54 al. 2, b), 1.
+Annexe 3
 
 Type de
 modification
 acte de base
 modifié
+contenu modifié
 
 Entrée en
 vigueur
 01.01.2025
 01.01.2025
+01.01.2026
 
 Source (ROF depuis 2002)
 
@@ -2041,30 +2045,36 @@ Entrée en
 vigueur
 01.01.2025
 01.01.2025
+01.01.2026
 
 Source (ROF depuis 2002)
 
 2024_067
 2024_078
+2025_109
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 54 al. 2, b), 1.
+Annexe 3
 
 Type de
 modification
 acte de base
 modifié
+contenu modifié
 
 Adoption
 01.10.2024
 29.10.2024
+15.12.2025
 
 34
 
 2024_067
 2024_078
+2025_109
 
 923.12
 
@@ -2328,6 +2338,9 @@ Prix des permis de pêche (art. 4 al. 1 et 5 al. 2)
 PRIX PERMIS ADULTES
 selon lieu de domicile
 
+PRIX PERMIS MINEUR-E-S
+selon lieu de domicile
+
 Fribourg
 & Vaud
 
@@ -2344,108 +2357,6 @@ Dépôt
 Taxe
 (art. 5)
 
-A lacs et rivières
-
-160. –
-
-80. –
-
-320. –
-
-100. –
-
-B rivières
-
-140. –
-
-70. –
-
-280. –
-
-C lacs
-
-116. –
-
-58. –
-
-232. –
-
-44. –
-
-22. –
-
-88. –
-
-90. –
-
-exclus
-
-180. –
-
-55. –
-
-55. –
-
-110. –
-
-A lacs et rivières
-
-80. –
-
-40. –
-
-160. –
-
-100. –
-
-B rivières
-
-70. –
-
-35. –
-
-140. –
-
-C lacs
-
-58. –
-
-29. –
-
-116. –
-
-22. –
-
-11. –
-
-44. –
-
-45. –
-
-exclus
-
-90. –
-
-A lacs et rivières
-
-46. –
-
-23. –
-
-92. –
-
-D Embarcation
-(additionnel A)
-
-26. –
-
-exclus
-
-17. –
-
-PRIX PERMIS MINEUR-E-S
-selon lieu de domicile
-
 Fribourg
 & Vaud
 
@@ -2455,119 +2366,218 @@ canton
 Dépôt
 (art. 9)
 
-60. –
+A lacs et rivières
 
-80. –
+160.–
 
-160. –
+80.–
 
-100. –
+320.–
 
-100. –
+100.–
 
-60. –
+60.–
 
-70. –
+80.–
 
-140. –
+160.–
 
-100. –
+100.–
 
-100. –
+B rivières
 
-60. –
+140.–
 
-58. –
+70.–
 
-116. –
+280.–
 
-100. –
+100.–
 
-15. –
+60.–
 
-22. –
+70.–
 
-44. –
+140.–
 
-90. –
+100.–
 
-180. –
+C lacs
 
-30. –
+116.–
 
-40. –
+58.–
 
-80. –
+232.–
 
-100. –
+100.–
 
-100. –
+60.–
 
-30. –
+58.–
 
-35. –
+116.–
 
-70. –
+100.–
 
-100. –
+44.–
 
-100. –
+22.–
 
-30. –
+88.–
 
-29. –
+15.–
 
-58. –
+22.–
 
-100. –
+44.–
 
-7. –
-
-11. –
-
-22. –
-
-45. –
-
-90. –
-
-23. –
-
-46. –
-
-52. –
-
-26. –
-
-52. –
-
-8.50
-
-34. –
-
-8.50
-
-17. –
-
-6. –
-
-6. –
-
-6. –
-
-6. –
-
-6. –
-
-8. –
+90.–
 
 exclus
 
-16. –
+180.–
 
-8. –
+90.–
 
-16. –
+180 –
+
+55.–
+
+55.–
+
+110.–
+
+A lacs et rivières
+
+80.–
+
+40.–
+
+160.–
+
+100.–
+
+30.–
+
+40.–
+
+80.–
+
+100.–
+
+B rivières
+
+70.–
+
+35.–
+
+140.–
+
+100.–
+
+30.–
+
+35.–
+
+70.–
+
+100.–
+
+C lacs
+
+58.–
+
+29.–
+
+116.–
+
+100.–
+
+30.–
+
+29.–
+
+58.–
+
+100.–
+
+22.–
+
+11.–
+
+44.–
+
+7.–
+
+11.–
+
+22.–
+
+45.–
+
+exclus
+
+90.–
+
+45.–
+
+90.–
+
+A lacs et rivières
+
+46.–
+
+23.–
+
+92.–
+
+23.–
+
+46.–
+
+D Embarcation
+(additionnel A)
+
+26.–
+
+exclus
+
+52.–
+
+26.–
+
+52.–
+
+30.–
+
+15.–
+
+45.–
+
+15.–
+
+30.–
+
+15.–
+
+15.–
+
+15.–
+
+15.–
+
+15.–
+
+8.–
+
+exclus
+
+16.–
+
+8.–
+
+16.–
 
 Permis annuel
 
@@ -2586,10 +2596,9 @@ D Embarcation
 (additionnel A, C)
 Permis hebdomadaire
 
-15. –
+15.–
 
 Permis journalier
-
 A lacs et rivières
 F Grand Canal et
 canal de la Broye
