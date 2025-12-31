@@ -3,861 +3,384 @@ jurisdiction: "VD"
 number: "814.31.1"
 title: "RÈGLEMENT d'application de la loi du 17 septembre 1974 sur la protection des eaux contre la pollution"
 lang: "fr"
-version: "1993-12-03"
-source: "https://www.lexfind.ch/tolv/256215/fr"
+version: "2026-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/814.31.1?id=16de9ecf-f999-4ded-bdae-f5df6f651178"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20817"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 03.12.1993 jusqu'au 31.12.2025 (Actuelle)
-Document généré le : 04.11.2025
-
 RÈGLEMENT
-814.31.1
-d'application de la loi du 17 septembre 1974 sur la protection
-des eaux contre la pollution
+
+d'application de la loi du 17 septembre 1974 sur la protection des eaux contre la pollution
+
 (RLPEP)
+
 du 16 novembre 1979
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi du 17 septembre 1974 sur la protection des eaux contre la pollution [A]
-vu le préavis du Département des travaux publics [B] et du Département de l'intérieur et de la
-santé publique [C]
+
+vu la loi du 17 septembre 1974 sur la protection des eaux contre la pollution[^1]
+
+vu le préavis du Département des travaux publics[^2] et du Département de l'intérieur et de la santé publique[^2]
+
 arrête
-[A] Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
-[B] Voir l'organigramme de l'Etat de Vaud
-[C]
 
-Voir l'organigramme de l'Etat de Vaud
+# Titre I Dispositions préliminaires
 
-Titre I
-Art. 1
+###### Art. 1 Terminologie
 
-Dispositions préliminaires
-Terminologie
+<sup>1</sup> Dans le présent règlement:
 
-1 Dans le présent règlement:
+- Le Département des travaux publics[^2] est désigné par «le département»;
+- la loi fédérale sur la protection des eaux contre la pollution, du 8 octobre 1971[^3] , par «loi fédérale»;
+- l'ordonnance générale sur la protection des eaux, du 19 juin 1972[^4] , par «ordonnance générale»;
+- la loi cantonale sur la protection des eaux contre la pollution, du 17 septembre 1974[^1] , par «loi cantonale»;
+- la loi cantonale sur les constructions et l'aménagement du territoire, du 5 février 1941[^5] , par «LCAT».
 
--
+###### Art. 1bis Délégation de compétence[^6]
 
-Le Département des travaux publics [B] est désigné par «le département»;
+<sup>1</sup> Le Conseil d'Etat peut, par décision individuelle, déléguer la compétence de prendre les mesures nécessaires au sens de l'article 29, alinéa 1 de la loi fédérale[^3] , aux autorités communales territoriales ou aux propriétaires de captage.
 
--
+<sup>2</sup> La délégation est soumise aux conditions cumulatives suivantes:
 
-la loi fédérale sur la protection des eaux contre la pollution, du 8 octobre 1971 [D] , par «loi fédérale»;
+- a. elle est expressément requise,
+- b. elle est opportune,
+- c. elle définit avec précision l'étendue de la délégation quant au territoire concerné, quant aux mesures et quant à sa durée,
+- d. elle est publiée dans la «Feuille des avis officiels».
 
--
+<sup>3</sup> On entend par propriétaire d'un captage, les communes ou associations de communes au sens de la loi vaudoise sur les communes[^7] .
 
-l'ordonnance générale sur la protection des eaux, du 19 juin 1972 [E] , par «ordonnance générale»;
+# Titre II Études et recherches
 
--
+###### Art. 2
 
-la loi cantonale sur la protection des eaux contre la pollution, du 17 septembre 1974 [A] , par «loi
-cantonale»;
+<sup>1</sup> Les études et recherches de caractère général que le département juge utiles à la protection des eaux sont effectuées par l'office de la protection des eaux , avec la collaboration du Service des forêts et de la faune et du Laboratoire cantonal.
 
--
+<sup>2</sup> Elles portent notamment sur l'évolution de l'état chimique et biologique des eaux superficielles et sur leur capacité d'auto-épuration, ainsi que sur la qualité des eaux souterraines.
 
-la loi cantonale sur les constructions et l'aménagement du territoire, du 5 février 1941 [F] , par «LCAT».
-[A] Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
-[B] Voir l'organigramme de l'Etat de Vaud
-[D] Loi fédérale du 24.01.1991 sur la protection des eaux (RS 814.20)
-[E] Ordonnance du 28.10.1998 sur la protection des eaux (RS 814.201)
-[F] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+<sup>3</sup> L'office de la protection des eaux peut également ordonner des études régionales, locales ou particulières, notamment de rentabilité, pour lesquelles il pourra requérir le concours de spécialistes ou bureaux privés.
 
-1
+# Titre III Défense contre hydrocarbures
 
-Art. 1bis
+###### Art. 3 …[^8]
 
-Délégation de compétence 4
+###### Art. 4 …[^9]
 
-1 Le Conseil d'Etat peut, par décision individuelle, déléguer la compétence de prendre les mesures
+###### Art. 5 …[^10]
 
-nécessaires au sens de l'article 29, alinéa 1 de la loi fédérale [G] , aux autorités communales territoriales
-ou aux propriétaires de captage.
-2 La délégation est soumise aux conditions cumulatives suivantes:
+###### Art. 6 …[^11]
 
-a.
+###### Art. 7 …[^12]
 
-elle est expressément requise,
+###### Art. 8 …[^13]
 
-b.
+###### Art. 9 …[^14]
 
-elle est opportune,
+###### Art. 10 …[^15]
 
-c.
+# Titre IV Canalisations et collecteurs
 
-elle définit avec précision l'étendue de la délégation quant au territoire concerné, quant aux mesures
-et quant à sa durée,
+## Chapitre I Déversements et dépôts
 
-d.
+###### Art. 11 Dossier de demande d'autorisation
 
-elle est publiée dans la «Feuille des avis officiels».
+<sup>1</sup> Dans les cas prévus à l'article 14, alinéa 2, de la loi cantonale[^1] , le dossier transmis par la municipalité doit comprendre les pièces suivantes:
 
-3 On entend par propriétaire d'un captage, les communes ou associations de communes au sens de la
+- 1. un questionnaire ad hoc fourni par le département, complété et signé par le propriétaire ou son représentant;
+- 2. le plan de situation à l'échelle du plan cadastral, présenté en trois exemplaires, format 21 x 30 cm (héliographies), dressé par un géomètre officiel, portant l'emplacement de l'installation d'épuration et le tracé de la canalisation jusqu'à son déversement dans le collecteur ou dans les eaux superficielles publiques ou privées;
+- 3. les plans généraux du bâtiment permettant d'en déterminer l'importance, la surface et le volume;
+- 4. pour les bâtiments spéciaux, une note explicative donnant tous les renseignements nécessaires à la vérification du projet d'installation d'épuration présenté; pour un bâtiment industriel, on indiquera notamment la nature des déversements spéciaux provenant de l'industrie.
 
-loi vaudoise sur les communes [H] .
+###### Art. 12 Collecteurs de drainage
 
-[G] Loi fédérale du 24.01.1991 sur la protection des eaux (RS 814.20)
-[H] Loi du 28.02.1956 sur les communes (BLV 175.11)
+<sup>1</sup> Le raccordement d'eaux usées ou autres résidus liquides ou gazeux à un collecteur de drainage est interdit, sauf autorisation spéciale, délivrée par le département, qui prend l'avis du service des améliorations foncières ou autres services concernés.
 
-Titre II
+###### Art. 13 Substances polluantes
 
-Études et recherches
+<sup>1</sup> Il est interdit de déverser des substances polluantes, au sens de l'annexe 1 de l'ordonnance fédérale sur le déversement des eaux usées[^4] , dans les eaux publiques ou privées, ainsi que dans tout collecteur aboutissant directement ou indirectement dans ces dernières, notamment le purin, les eaux résiduaires des silos à fourrage et les résidus solides de distillation (pulpes et noyaux).
 
-Art. 2
-1 Les études et recherches de caractère général que le département juge utiles à la protection des eaux
+###### Art. 14 Installations agricoles
 
-sont effectuées par l'office de la protection des eaux , avec la collaboration du Service des forêts et de
-la faune et du Laboratoire cantonal.
+<sup>1</sup> Afin de prévenir tout écoulement, les fosses à purin, fumières et silos à fourrage doivent être conformes aux arrêtés en la matière[^16] et aux directives du département.
 
-2 Elles portent notamment sur l'évolution de l'état chimique et biologique des eaux superficielles et sur
+###### Art. 15 Résidus, ordures, déchets
 
-leur capacité d'auto-épuration, ainsi que sur la qualité des eaux souterraines.
+<sup>1</sup> Il est interdit de déverser des résidus solides ou liquides provenant d'installation de traitement ou d'élimination des déchets, des ordures, des déchets industriels, des boues, ou tous autres déchets solides, directement ou indirectement dans les eaux publiques ou privées, ainsi que d'en faire un dépôt dans le voisinage immédiat de celles-ci ou à proximité d'une installation d'alimentation en eau de boisson.
 
-3 L'office de la protection des eaux peut également ordonner des études régionales, locales ou
+<sup>2</sup> Demeurent réservées les décharges aménagées et contrôlées, ainsi que les décharges inertes, qui doivent faire l'objet d'une autorisation du département.
 
-particulières, notamment de rentabilité, pour lesquelles il pourra requérir le concours de spécialistes ou
-bureaux privés.
+###### Art. 16 Police
 
-4
+<sup>1</sup> La municipalité veille au respect des interdictions prévues aux articles 13, 14 et 15 et dénonce au préfet les infractions qu'elle constate.
 
-Modifié par le règlement du 24.01.1992 entré en vigueur le 24.01.1992
+<sup>2</sup> Dans les cas graves, elle avise immédiatement le département.
 
-2
+###### Art. 17 Chefs de secteur
 
-Titre III
+<sup>1</sup> Les chefs de secteur des lacs et cours d'eau, prévus par la loi sur la police des eaux dépendant du domaine public[^17] , signalent au département tout fait ou situation porté à leur connaissance et contraire au but fixé par les dispositions fédérales et cantonales sur la protection des eaux contre la pollution.
 
-Défense contre hydrocarbures
+<sup>2</sup> Les agents chargés de la police de la pêche exercent les compétences prévues par la loi sur la pêche[^18] .
 
-Art. 3
+## Chapitre II Plans des canalisations
 
-…5
+###### Art. 18 Plan à long terme
 
-Art. 4
+<sup>1</sup> Le plan à long terme des canalisations est établi à l'échelle 1:2500 au minimum, selon les directives édictées par le département. Il correspond au plan directeur d'extension prévu par la LCAT[^5] .
 
-…5
+###### Art. 19 Plan à court terme
 
-Art. 5
+<sup>1</sup> Le plan à court terme des canalisations est établi à la même échelle que le plan à long terme et selon la forme fixée par les directives du département.
 
-…5
+<sup>2</sup> Son périmètre doit correspondre au périmètre des zones à bâtir du plan d'extension légalisé ou, à défaut de celui-ci, au périmètre de la localité tel que défini à l'article 56 quinquies LCAT[^5] .
 
-Art. 6
+###### Art. 20 Modification du plan à court terme
 
-…5
+<sup>1</sup> Lorsqu'une commune veut modifier le périmètre du plan à court terme des canalisations, elle doit au préalable faire approuver, selon la LCAT[^5] , le plan d'extension qui correspond à cette modification, puis suivre la procédure fixée par l'article 22, alinéa 2, de la loi cantonale[^1] .
 
-Art. 7
+## Chapitre III Réseaux d'égouts
 
-…5
+###### Art. 21 Dossier d'enquête
 
-Art. 8
+<sup>1</sup> Le dossier soumis à l'enquête conformément à l'article 25 de la loi cantonale[^1] comprend les pièces suivantes:
 
-…5
+- 1. un plan de situation, à l'échelle du plan cadastral, mentionnant le tracé, le diamètre et la pente des collecteurs;
+- 2. les profils en long correspondants;
+- 3. un mémoire technique sur le système d'égouts, la forme et les dimensions, les matériaux employés, le mode de raccordement des embranchements privés et les mesures prévues pour la protection des eaux souterraines, s'il y a lieu.
 
-Art. 9
+# Titre V Installations d'épuration
 
-…5
+## Chapitre I Installations collectives d'épuration
 
-Art. 10
+###### Art. 22 Projets
 
-…5
+<sup>1</sup> Les projets d'installations collectives sont établis par un ingénieur reconnu au sens de l'article 71 LCAT[^5] ; ils doivent être conçus en tenant compte des progrès les plus récents de la technique et adaptés aux conditions locales.
 
-Titre IV
+###### Art. 23 Expertise
 
-Canalisations et collecteurs
+<sup>1</sup> Le département peut faire examiner d'office les projets d'installations collectives d'épuration par un expert de son choix. Les frais d'expertise font partie des frais d'études et sont subventionnés par l'Etat au même taux que les travaux.
 
-Chapitre I
+###### Art. 24 Degré et mode d'épuration
 
-Déversements et dépôts
+<sup>1</sup> Le département prescrit dans chaque cas, sur la base de l'ordonnance fédérale sur le déversement des eaux usées[^4] , le degré et le mode d'épuration, l'article 5, alinéa 1, de la loi cantonale[^1] demeurant réservé.
 
-Art. 11
+## Chapitre II Installations particulières d'épuration
 
-Dossier de demande d'autorisation
+###### Art. 25 Regards
 
-1 Dans les cas prévus à l'article 14, alinéa 2, de la loi cantonale [A] , le dossier transmis par la
+<sup>1</sup> Les regards de visite et de vidange des installations particulières doivent être aisément accessibles en tout temps. Il est notamment interdit de les recouvrir.
 
-municipalité doit comprendre les pièces suivantes:
-1.
+###### Art. 26 Installations non conformes
 
-un questionnaire ad hoc fourni par le département, complété et signé par le propriétaire ou son
-représentant;
+<sup>1</sup> Les installations particulières, situées hors du périmètre du plan à court terme des canalisations, doivent être modifiées, conformément à l'article 16 de la loi fédérale[^3] et aux directives du département, afin d'atteindre le degré d'épuration fixé par l'article 21 de l'ordonnance générale[^4] .
 
-2.
+###### Art. 27 Installations complémentaires
 
-le plan de situation à l'échelle du plan cadastral, présenté en trois exemplaires, format 21 x 30 cm
-(héliographies), dressé par un géomètre officiel, portant l'emplacement de l'installation d'épuration et
-le tracé de la canalisation jusqu'à son déversement dans le collecteur ou dans les eaux superficielles
-publiques ou privées;
+<sup>1</sup> Toute installation particulière doit être complétée, si la composition de l'eau usée l'exige, par des appareils spéciaux tels que dépotoir, séparateur d'hydrocarbures ou de graisse, propres à assurer une épuration suffisante.
 
-3.
+<sup>2</sup> Les garages professionnels et privés doivent être pourvus de séparateurs d'hydrocarbures et d'huile.
 
-les plans généraux du bâtiment permettant d'en déterminer l'importance, la surface et le volume;
+###### Art. 28 Infiltration d'eaux usées épurées
 
-4.
+<sup>1</sup> Le déversement de l'effluent d'une installation d'épuration dans un puits perdu ou une tranchée absorbante est interdit.
 
-pour les bâtiments spéciaux, une note explicative donnant tous les renseignements nécessaires à la
-vérification du projet d'installation d'épuration présenté; pour un bâtiment industriel, on indiquera
-notamment la nature des déversements spéciaux provenant de l'industrie.
-[A] Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
+<sup>2</sup> Lorsque les conditions prévues par l'article 14 de la loi fédérale[^3] sont réunies et à titre exceptionnel, le département peut autoriser le déversement par infiltration dans le sous-sol, sauf dans les cas suivants :
 
-5
+- 1. quand le raccordement à un collecteur communal peut être effectué sans frais excessifs ;
+- 2. quand une eau superficielle ou souterraine court le risque d'être polluée, et plus particulièrement à proximité des installations d'alimentation en eau de boisson ;
+- 3. quand le terrain n'est pas suffisamment absorbant ou que sa stabilité est menacée.
 
-Modifié par le règlement du 01.05.1992 entré en vigueur le 01.05.1992
+## Chapitre III Exploitation et entretien des installations d'épuration
 
-3
+###### Art. 29 Installations collectives
 
-Art. 12
+<sup>1</sup> Les communes ou groupements de communes sont tenus d'entretenir en parfait état de fonctionnement leurs installations collectives d'épuration, de façon que les eaux épurées répondent à l'ordonnance sur le déversement des eaux usées[^4] .
 
-Collecteurs de drainage
+###### Art. 30 Installations particulières
 
-1 Le raccordement d'eaux usées ou autres résidus liquides ou gazeux à un collecteur de drainage est
+<sup>1</sup> Les mêmes obligations sont imposées aux propriétaires d'installations particulières d'épuration et aux propriétaires des installations spéciales prévues à l'article 33 de la loi cantonale[^1] .
 
-interdit, sauf autorisation spéciale, délivrée par le département, qui prend l'avis du service des
-améliorations foncières ou autres services concernés.
+<sup>2</sup> Pour le surplus, l'arrêté sur la vidange obligatoire des installations particulières d'épuration des eaux usées[^19] est applicable.
 
-Art. 13
+###### Art. 31 Elimination des boues et résidus
 
-Substances polluantes
+<sup>1</sup> Il est interdit de mettre en décharge des boues ou résidus quelconques provenant d'une installation d'épuration.
 
-1 Il est interdit de déverser des substances polluantes, au sens de l'annexe 1 de l'ordonnance fédérale
+<sup>2</sup> Toutefois, l'office de la protection des eaux pourra délivrer une autorisation spéciale pour la mise en décharge aménagée et contrôlée de boues déshydratées qui n'auraient pu être ni compostées, ni incinérées. Suivant les conditions locales, elles peuvent être utilisées comme engrais. Leur épandage est soumis aux restrictions figurant dans le règlement suisse de livraison du lait[^20] .
 
-sur le déversement des eaux usées [E] , dans les eaux publiques ou privées, ainsi que dans tout
-collecteur aboutissant directement ou indirectement dans ces dernières, notamment le purin, les eaux
-résiduaires des silos à fourrage et les résidus solides de distillation (pulpes et noyaux).
-[E] Ordonnance du 28.10.1998 sur la protection des eaux (RS 814.201)
+<sup>3</sup> Les résidus extraits des séparateurs et autres installations spéciales sont détruits ou régénérés dans des installations appropriées.
 
-Art. 14
+# Titre VI Ouvrages intercommunaux d'épuration
 
-Installations agricoles
+###### Art. 32 Groupements intercommunaux
 
-1 Afin de prévenir tout écoulement, les fosses à purin, fumières et silos à fourrage doivent être
+<sup>1</sup> Les conventions intercommunales prévues à l'article 44 de la loi cantonale[^1] ou les statuts d'associations de communes doivent régler les conditions techniques et financières du raccordement, de l'acheminement et de l'épuration des eaux usées.
 
-conformes aux arrêtés en la matière [I] et aux directives du département.
+###### Art. 33
 
-[I] Arrêté du 25.02.1972 sur les mesures de protection des eaux à prendre lors de la construction et
+<sup>1</sup> La convention intercommunale ou les statuts de l'association de communes traitent également, s'il y a lieu, des points suivants:
 
-de l'exploitation de silos à fourrage (BLV 814.31.1.1) et arrêté du 22.11.1974 sur les silosenveloppes (BLV 814.31.3)
+- 1. organisation et compétences de l'organisme chargé de la réalisation des ouvrages communs;
+- 2. financement des travaux (emprunt, avance de fonds, etc.);
+- 3. répartition entre les communes des frais d'études et de dépenses de construction, ainsi que de mise en service des ouvrages;
+- 4. dispositions techniques réglant l'entretien et l'exploitation des ouvrages communs;
+- 5. répartition entre les communes des frais d'entretien et d'exploitation des ouvrages.
 
-Art. 15
+###### Art. 34 Principe de répartition
 
-Résidus, ordures, déchets
+<sup>1</sup> La participation financière des communes est déterminée par une clé de répartition qui tient compte du débit et de la charge polluante des eaux usées de chacune des communes intéressées raccordées aux ouvrages communs, compte tenu des industries éventuelles ou établissements spéciaux (établissements sanitaires, abattoirs, etc.). Ce facteur peut être majoré pour tenir compte de l'extension prévue par le plan à long terme des canalisations; il peut être soumis à révision périodique pour la répartition des frais d'entretien et d'exploitation.
 
-1 Il est interdit de déverser des résidus solides ou liquides provenant d'installation de traitement ou
+<sup>2</sup> Toutefois, l'économie générale d'un projet de concentration des eaux usées peut justifier un autre mode de calcul de la clé de répartition.
 
-d'élimination des déchets, des ordures, des déchets industriels, des boues, ou tous autres déchets
-solides, directement ou indirectement dans les eaux publiques ou privées, ainsi que d'en faire un dépôt
-dans le voisinage immédiat de celles-ci ou à proximité d'une installation d'alimentation en eau de
-boisson.
-2 Demeurent réservées les décharges aménagées et contrôlées, ainsi que les décharges inertes, qui
+###### Art. 35
 
-doivent faire l'objet d'une autorisation du département.
+<sup>1</sup> En cas de conflit, le département arrête la clé de répartition entre les communes, conformément à l'article 34 du présent règlement et par extension de l'article 26, alinéa 3, de la loi cantonale[^1] .
 
-Art. 16
+###### Art. 36
 
-Police
+<sup>1</sup> L'ensemble des frais d'investissement et d'exploitation capitalisés mis à charge des communes ne peut pas dépasser le total des dépenses qu'elles auraient à supporter pour réaliser, par leurs seuls moyens, une épuration conforme à l'ordonnance fédérale sur le déversement des eaux useés[^4] .
 
-1 La municipalité veille au respect des interdictions prévues aux articles 13, 14 et 15 et dénonce au
+# Titre VII Installations d'entreposage de liquides
 
-préfet les infractions qu'elle constate.
+###### Art. 37 Autorisation
 
-2 Dans les cas graves, elle avise immédiatement le département.
+<sup>1</sup> Toute demande d'autorisation de construire, de transformer, d'agrandir et de mettre en état les installations d'entreposage, de transvasement et de traitement de liquides pouvant altérer les eaux est du ressort du département.
 
-Art. 17
+<sup>2</sup> Font exception:
 
-Chefs de secteur
+- a. les réservoirs d'une capacité atteignant 400 litres au maximum, dont l'autorisation est de la compétence communale, aux conditions fixées par le département;
+- b. les grands dépôts servant au stockage des hydrocarbures et d'autres matières explosibles et inflammables dont l'autorisation est de la compétence de l'ECA.
 
-1 Les chefs de secteur des lacs et cours d'eau, prévus par la loi sur la police des eaux dépendant du
+<sup>3</sup> Dans tous les cas, les prescriptions en matière de prévention contre les incendies[^21] doivent être respectées.
 
-domaine public [J] , signalent au département tout fait ou situation porté à leur connaissance et
-contraire au but fixé par les dispositions fédérales et cantonales sur la protection des eaux contre la
-pollution.
-2 Les agents chargés de la police de la pêche exercent les compétences prévues par la loi sur la pêche
-[K] .
+# Titre VIII …[^22]
 
-4
+# Titre IX Subventions cantonales
 
-[J] Loi du 03.12.1957 sur la police des eaux dépendant du domaine public (BLV 721.01)
-[K] Loi du 29.11.1978 sur la pêche (BLV 923.01)
+## Chapitre I Installations d'épuration des eaux usées
 
-Chapitre II
-Art. 18
+###### Art. 45 Taux
 
-Plans des canalisations
+<sup>1</sup> Le taux de la subvention est déterminé au moyen d'un barème arrêté par le Conseil d'Etat[^23] , conformément à l'article 37 de la loi cantonale[^1] .
 
-Plan à long terme
+<sup>2</sup> La situation financière de la commune est déterminée suivant la classification établie par le Département de l'intérieur et de la santé publique[^24] .
 
-1 Le plan à long terme des canalisations est établi à l'échelle 1:2500 au minimum, selon les directives
+<sup>3</sup> Le barème est basé sur l'indice 220 de l'ECA en 1960[^25] .
 
-édictées par le département. Il correspond au plan directeur d'extension prévu par la LCAT [L] .
-[L] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+###### Art. 46 Paiement
 
-Art. 19
+<sup>1</sup> Les communes ne peuvent pas recevoir un acompte de subvention sur des travaux entrepris tant que les installations d'épuration proprement dites ne sont pas mises en chantier.
 
-Plan à court terme
+###### Art. 47 Décompte sur factures
 
-1 Le plan à court terme des canalisations est établi à la même échelle que le plan à long terme et selon
+<sup>1</sup> Le paiement de la subvention est possible en tout ou partie sur présentation d'un décompte conforme à l'ordonnance fédérale sur les demandes de subventions pour la protection des eaux[^4] , accompagné des factures et des quittances originales.
 
-la forme fixée par les directives du département.
+<sup>2</sup> Les décomptes sont établis par ouvrage et conformément à l'ordre observé dans la décision par laquelle l'autorité fédérale a alloué les subventions.
 
-2 Son périmètre doit correspondre au périmètre des zones à bâtir du plan d'extension légalisé ou, à
+###### Art. 48 Acompte sur situation
 
-défaut de celui-ci, au périmètre de la localité tel que défini à l'article 56 quinquies LCAT [L] .
+<sup>1</sup> A titre exceptionnel, une partie de la subvention est payable sur présentation d'une situation établie conformément aux instructions du département.
 
-[L] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+## Chapitre II Installations de traitement ou d'élimination des déchets ou résidus polluants
 
-Art. 20
+###### Art. 49 Taux
 
-Modification du plan à court terme
+<sup>1</sup> Le taux de la subvention est déterminé au moyen d'un barème arrêté par le Conseil d'Etat[^23] , conformément à l'article 59 de la loi cantonale[^1] .
 
-1 Lorsqu'une commune veut modifier le périmètre du plan à court terme des canalisations, elle doit au
+<sup>2</sup> La situation financière des communes est déterminée suivant la classification établie par le Département de l'intérieur et de la santé publique[^24] .
 
-préalable faire approuver, selon la LCAT [L] , le plan d'extension qui correspond à cette modification, puis
-suivre la procédure fixée par l'article 22, alinéa 2, de la loi cantonale [A] .
-[A] Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
-[L] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+###### Art. 50 …[^26]
 
-Chapitre III
-Art. 21
+###### Art. 51 …[^27]
 
-Réseaux d'égouts
+###### Art. 52 …[^28]
 
-Dossier d'enquête
+# Titre X Taxes et émoluments
 
-1 Le dossier soumis à l'enquête conformément à l'article 25 de la loi cantonale [A] comprend les pièces
+###### Art. 53 Communes[^29]
 
-suivantes:
-1.
+<sup>1</sup> Les communes titulaires d'une autorisation du département au sens de l'article 15 de la loi fédérale[^3] pour le déversement direct ou indirect dans les eaux publiques, des eaux usées épurées, paient à l'Etat une taxe unique, lors de l'octroi de l'autorisation, et une redevance annuelle de Fr. 40.-.
 
-un plan de situation, à l'échelle du plan cadastral, mentionnant le tracé, le diamètre et la pente des
-collecteurs;
+###### Art. 54 Particuliers[^30]
 
-2.
+<sup>1</sup> Les particuliers, titulaires d'une autorisation du département pour le déversement des eaux usées épurées provenant de leurs bâtiments dans une eau publique ou privée ou dans le sous-sol, paient à l'Etat une taxe unique, lors de l'octroi de l'autorisation, ainsi qu'une redevance annuelle calculée à raison de Fr. 0.20 par mille francs de valeur du bâtiment (valeur du jour suivant l'indice de l'Etablissement cantonal d'assurance contre l'incendie et les éléments naturels) et de Fr. 80.- au minimum.
 
-les profils en long correspondants;
+<sup>2</sup> La redevance annuelle est due dès l'octroi de l'autorisation. Elle est perçue au prorata temporis.
 
-3.
+- a. ...
+- b. ...
+- c. ...
 
-un mémoire technique sur le système d'égouts, la forme et les dimensions, les matériaux employés,
-le mode de raccordement des embranchements privés et les mesures prévues pour la protection des
-eaux souterraines, s'il y a lieu.
-[A] Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
+<sup>3</sup> Lors de la radiation de l'autorisation, la redevance annuelle est due au prorata temporis.
 
-5
+- a. ...
+- b. ...
+- c. ...
 
-Titre V
+###### Art. 55
 
-Installations d'épuration
+<sup>1</sup> Les particuliers, titulaires d'une autorisation du département pour le déversement des eaux usées provenant de leur bâtiment dans une fosse sans écoulement, paient à l'Etat un émolument lors de l'octroi de l'autorisation.
 
-Chapitre I
+###### Art. 56 Bâtiments communaux[^31]
 
-Installations collectives d'épuration
+<sup>1</sup> Les communes paient la taxe unique et la redevance annuelle minimum selon l'article 53 ci-dessus pour le déversement des eaux usées épurées des bâtiments d'utilité publique dont elles sont propriétaires. Dans les autres cas, elles sont assimilées aux propriétaires privés.
 
-Art. 22
+###### Art. 57 Réservoirs et places de transvasement
 
-Projets
+<sup>1</sup> Les titulaires d'une autorisation du département, au sens de l'article 25 de la loi fédérale[^3] , pour la construction, la transformation ou l'agrandissement d'installations d'entreposage de liquides pouvant altérer les eaux et d'installations servant au transvasement et au traitement de matières qui peuvent altérer les eaux, paient à l'Etat un émolument, lors de l'octroi de l'autorisation.
 
-1 Les projets d'installations collectives sont établis par un ingénieur reconnu au sens de l'article 71
+<sup>2</sup> Un émolument est également perçu pour la prescription et le contrôle des mesures d'assainissement pour lesdites installations.
 
-LCAT [L] ; ils doivent être conçus en tenant compte des progrès les plus récents de la technique et
-adaptés aux conditions locales.
-[L] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+###### Art. 58 Montant
 
-Art. 23
+<sup>1</sup> Les taxes uniques et annuelles, ainsi que les émoluments mentionnés aux articles 54 à 58 du présent règlement sont déterminés conformément au règlement fixant les émoluments en matière administrative[^32] .
 
-Expertise
+# Titre XI Dispositions finales et transitoires
 
-1 Le département peut faire examiner d'office les projets d'installations collectives d'épuration par un
+###### Art. 59 Subventions
 
-expert de son choix. Les frais d'expertise font partie des frais d'études et sont subventionnés par l'Etat
-au même taux que les travaux.
+<sup>1</sup> Sont pris en considération, pour l'octroi de la subvention prévue à l'article 75 de la loi cantonale[^1] , les frais d'étude et de construction initiaux des installations publiques intercommunales de traitement ou d'élimination des détritus solides, à l'exclusion de tous frais de modifications découlant des exigences d'exploitation après mise en service.
 
-Art. 24
+###### Art. 60 Dispositions abrogées
 
-Degré et mode d'épuration
+<sup>1</sup> Sont abrogés:
 
-1 Le département prescrit dans chaque cas, sur la base de l'ordonnance fédérale sur le déversement
+- 1. le règlement d'application du 26 décembre 1958 de la loi du 20 mai 1958 sur la protection des eaux contre la pollution;
+- 2. l'arrêté du 7 mai 1968 sur la protection des eaux contre leur pollution par des combustibles et carburants ou autres liquides entreposés qui peuvent altérer les eaux;
+- 3. l'arrêté du 8 décembre 1972 sur la protection des eaux lors de fuites ou pertes de liquides susceptibles de les altérer (défense contre hydrocarbures).
 
-des eaux usées [E] , le degré et le mode d'épuration, l'article 5, alinéa 1, de la loi cantonale [A] demeurant
-réservé.
-[A] Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
-[E] Ordonnance du 28.10.1998 sur la protection des eaux (RS 814.201)
+###### Art. 61 Exécution et entrée en vigueur
 
-Chapitre II
-Art. 25
+<sup>1</sup> Le Département des travaux publics[^2] est chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
 
-Installations particulières d'épuration
-
-Regards
-
-1 Les regards de visite et de vidange des installations particulières doivent être aisément accessibles
-
-en tout temps. Il est notamment interdit de les recouvrir.
-
-Art. 26
-
-Installations non conformes
-
-1 Les installations particulières, situées hors du périmètre du plan à court terme des canalisations,
-
-doivent être modifiées, conformément à l'article 16 de la loi fédérale [G] et aux directives du
-département, afin d'atteindre le degré d'épuration fixé par l'article 21 de l'ordonnance générale [M] .
-[G] Loi fédérale du 24.01.1991 sur la protection des eaux (RS 814.20)
-[M] Ordonnance du 28.10.1998 sur la protection des eaux (RS 814.201)
-
-Art. 27
-
-Installations complémentaires
-
-1 Toute installation particulière doit être complétée, si la composition de l'eau usée l'exige, par des
-
-appareils spéciaux tels que dépotoir, séparateur d'hydrocarbures ou de graisse, propres à assurer une
-épuration suffisante.
-6
-
-2 Les garages professionnels et privés doivent être pourvus de séparateurs d'hydrocarbures et d'huile.
-
-Art. 28
-
-Infiltration d'eaux usées épurées
-
-1 Le déversement de l'effluent d'une installation d'épuration dans un puits perdu ou une tranchée
-
-absorbante est interdit.
-
-2 Lorsque les conditions prévues par l'article 14 de la loi fédérale [G] sont réunies et à titre exceptionnel,
-
-le département peut autoriser le déversement par infiltration dans le sous-sol, sauf dans les cas
-suivants :
-1.
-
-quand le raccordement à un collecteur communal peut être effectué sans frais excessifs ;
-
-2.
-
-quand une eau superficielle ou souterraine court le risque d'être polluée, et plus particulièrement à
-proximité des installations d'alimentation en eau de boisson ;
-
-3.
-
-quand le terrain n'est pas suffisamment absorbant ou que sa stabilité est menacée.
-[G] Loi fédérale du 24.01.1991 sur la protection des eaux (RS 814.20)
-
-Chapitre III
-Art. 29
-
-Exploitation et entretien des installations d'épuration
-
-Installations collectives
-
-1 Les communes ou groupements de communes sont tenus d'entretenir en parfait état de
-
-fonctionnement leurs installations collectives d'épuration, de façon que les eaux épurées répondent à
-l'ordonnance sur le déversement des eaux usées [E] .
-[E] Ordonnance du 28.10.1998 sur la protection des eaux (RS 814.201)
-
-Art. 30
-
-Installations particulières
-
-1 Les mêmes obligations sont imposées aux propriétaires d'installations particulières d'épuration et
-
-aux propriétaires des installations spéciales prévues à l'article 33 de la loi cantonale [A] .
-
-2 Pour le surplus, l'arrêté sur la vidange obligatoire des installations particulières d'épuration des eaux
-
-usées [N] est applicable.
-
-[A] Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
-[N] Voir règlement du 19.01.1994 sur la vidange et l'entretien des installations particulières
-
-d'épuration d'eaux usées ménagères et résiduaires industrielles (BLV 814.31.1.2)
-
-Art. 31
-
-Elimination des boues et résidus
-
-1 Il est interdit de mettre en décharge des boues ou résidus quelconques provenant d'une installation
-
-d'épuration.
-
-2 Toutefois, l'office de la protection des eaux pourra délivrer une autorisation spéciale pour la mise en
-
-décharge aménagée et contrôlée de boues déshydratées qui n'auraient pu être ni compostées, ni
-incinérées. Suivant les conditions locales, elles peuvent être utilisées comme engrais. Leur épandage
-est soumis aux restrictions figurant dans le règlement suisse de livraison du lait [O] .
-7
-
-3 Les résidus extraits des séparateurs et autres installations spéciales sont détruits ou régénérés dans
-
-des installations appropriées.
-
-[O] Ordonnance du 20.10.2010 sur le contrôle du lait (RS 916.351.0)
-
-Titre VI
-Art. 32
-
-Ouvrages intercommunaux d'épuration
-Groupements intercommunaux
-
-1 Les conventions intercommunales prévues à l'article 44 de la loi cantonale [A] ou les statuts
-
-d'associations de communes doivent régler les conditions techniques et financières du raccordement,
-de l'acheminement et de l'épuration des eaux usées.
-[A] Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
-
-Art. 33
-1 La convention intercommunale ou les statuts de l'association de communes traitent également, s'il y
-
-a lieu, des points suivants:
-1.
-
-organisation et compétences de l'organisme chargé de la réalisation des ouvrages communs;
-
-2.
-
-financement des travaux (emprunt, avance de fonds, etc.);
-
-3.
-
-répartition entre les communes des frais d'études et de dépenses de construction, ainsi que de mise
-en service des ouvrages;
-
-4.
-
-dispositions techniques réglant l'entretien et l'exploitation des ouvrages communs;
-
-5.
-
-répartition entre les communes des frais d'entretien et d'exploitation des ouvrages.
-
-Art. 34
-
-Principe de répartition
-
-1 La participation financière des communes est déterminée par une clé de répartition qui tient compte
-
-du débit et de la charge polluante des eaux usées de chacune des communes intéressées raccordées
-aux ouvrages communs, compte tenu des industries éventuelles ou établissements spéciaux
-(établissements sanitaires, abattoirs, etc.). Ce facteur peut être majoré pour tenir compte de l'extension
-prévue par le plan à long terme des canalisations; il peut être soumis à révision périodique pour la
-répartition des frais d'entretien et d'exploitation.
-2 Toutefois, l'économie générale d'un projet de concentration des eaux usées peut justifier un autre
-
-mode de calcul de la clé de répartition.
-
-Art. 35
-1 En cas de conflit, le département arrête la clé de répartition entre les communes, conformément à
-
-l'article 34 du présent règlement et par extension de l'article 26, alinéa 3, de la loi cantonale [A] .
-[A] Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
-
-8
-
-Art. 36
-1 L'ensemble des frais d'investissement et d'exploitation capitalisés mis à charge des communes ne
-
-peut pas dépasser le total des dépenses qu'elles auraient à supporter pour réaliser, par leurs seuls
-moyens, une épuration conforme à l'ordonnance fédérale sur le déversement des eaux useés [E] .
-[E] Ordonnance du 28.10.1998 sur la protection des eaux (RS 814.201)
-
-Titre VII
-Art. 37
-
-Installations d'entreposage de liquides
-Autorisation
-
-1 Toute demande d'autorisation de construire, de transformer, d'agrandir et de mettre en état les
-
-installations d'entreposage, de transvasement et de traitement de liquides pouvant altérer les eaux est
-du ressort du département.
-2 Font exception:
-
-a.
-
-les réservoirs d'une capacité atteignant 400 litres au maximum, dont l'autorisation est de la
-compétence communale, aux conditions fixées par le département;
-
-b.
-
-les grands dépôts servant au stockage des hydrocarbures et d'autres matières explosibles et
-inflammables dont l'autorisation est de la compétence de l'ECA.
-
-3 Dans tous les cas, les prescriptions en matière de prévention contre les incendies [P] doivent être
-
-respectées.
-
-[P] Loi du 19.06.1970 sur la prévention des incendies et les dangers résultant des éléments
-
-naturels (BLV 963.11)
-
-Titre VIII
-
-…6
-
-Titre IX
-
-Subventions cantonales
-
-Chapitre I
-
-Installations d'épuration des eaux usées
-
-Art. 45
-
-Taux
-
-1 Le taux de la subvention est déterminé au moyen d'un barème arrêté par le Conseil d'Etat [Q] ,
-
-conformément à l'article 37 de la loi cantonale [A] .
-
-2 La situation financière de la commune est déterminée suivant la classification établie par le
-
-Département de l'intérieur et de la santé publique [R] .
-
-3 Le barème est basé sur l'indice 220 de l'ECA en 1960 [S] .
-
-6
-
-Modifié par le règlement du 03.12.1993 entré en vigueur le 03.12.1993
-
-9
-
-[A] Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
-[Q] Arrêté du 04.12.2003 fixant le taux de la subvention cantonale pour les installations
-
-d'évacuation et de traitement des eaux usées et claires des zones urbanisées, ainsi que pour les
-plans généraux d'évacuation des eaux des biens-fonds (BLV 814.31.2)
-[R] Voir arrêté du 05.03.2003 fixant pour 2004-2005 les critères de classification des communes
-
-selon leur capacté financière (non publié)
-[S] Voir FAO 1960 p.2145; ce barème est par ailleurs régulièrement adapté et peut être consulté
-
-auprès de l'ECA
-
-Art. 46
-
-Paiement
-
-1 Les communes ne peuvent pas recevoir un acompte de subvention sur des travaux entrepris tant que
-
-les installations d'épuration proprement dites ne sont pas mises en chantier.
-
-Art. 47
-
-Décompte sur factures
-
-1 Le paiement de la subvention est possible en tout ou partie sur présentation d'un décompte conforme
-
-à l'ordonnance fédérale sur les demandes de subventions pour la protection des eaux [E] , accompagné
-des factures et des quittances originales.
-2 Les décomptes sont établis par ouvrage et conformément à l'ordre observé dans la décision par
-
-laquelle l'autorité fédérale a alloué les subventions.
-
-[E] Ordonnance du 28.10.1998 sur la protection des eaux (RS 814.201)
-
-Art. 48
-
-Acompte sur situation
-
-1 A titre exceptionnel, une partie de la subvention est payable sur présentation d'une situation établie
-
-conformément aux instructions du département.
-
-Chapitre II
-Art. 49
-
-Installations de traitement ou d'élimination des déchets ou
-résidus polluants
-
-Taux
-
-1 Le taux de la subvention est déterminé au moyen d'un barème arrêté par le Conseil d'Etat [Q] ,
-
-conformément à l'article 59 de la loi cantonale [A] .
-
-2 La situation financière des communes est déterminée suivant la classification établie par le
-
-Département de l'intérieur et de la santé publique [R] .
-
-[A] Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
-[Q] Arrêté du 04.12.2003 fixant le taux de la subvention cantonale pour les installations
-
-d'évacuation et de traitement des eaux usées et claires des zones urbanisées, ainsi que pour les
-plans généraux d'évacuation des eaux des biens-fonds (BLV 814.31.2)
-[R] Voir arrêté du 05.03.2003 fixant pour 2004-2005 les critères de classification des communes
-
-selon leur capacté financière (non publié)
-10
-
-Art. 50
-
-…2
-
-Art. 51
-
-…6
-
-Art. 52
-
-…6
-
-Titre X
-Art. 53
-
-Taxes et émoluments
-Communes 1, 3
-
-1 Les communes titulaires d'une autorisation du département au sens de l'article 15 de la loi fédérale [G]
-
-pour le déversement direct ou indirect dans les eaux publiques, des eaux usées épurées, paient à l'Etat
-une taxe unique, lors de l'octroi de l'autorisation, et une redevance annuelle de Fr. 40.-.
-[G] Loi fédérale du 24.01.1991 sur la protection des eaux (RS 814.20)
-
-Art. 54
-
-Particuliers 1, 3
-
-1 Les particuliers, titulaires d'une autorisation du département pour le déversement des eaux usées
-
-épurées provenant de leurs bâtiments dans une eau publique ou privée ou dans le sous-sol, paient à
-l'Etat une taxe unique, lors de l'octroi de l'autorisation, ainsi qu'une redevance annuelle calculée à
-raison de Fr. 0.15 par mille francs de valeur du bâtiment (valeur du jour suivant l'indice de
-l'Etablissement cantonal d'assurance contre l'incendie et les éléments naturels) et de Fr. 40.- au
-minimum.
-2 La redevance annuelle est due dès l'octroi de l'autorisation selon les modalités suivantes:
-
-a.
-
-en cas d'octroi de l'autorisation entre le 1er janvier et le 30 juin, la redevance est perçue
-intégralement,
-
-b.
-
-en cas d'octroi de l'autorisation entre le 1er juillet et le 30 septembre, la redevance est perçue au
-prorata temporis,
-
-c.
-
-en cas d'octroi de l'autorisation entre le 1er octobre et le 31 décembre, la redevance annuelle est
-perçue à compter du 1er janvier de l'année suivante.
-
-3 La redevance annuelle reste due lors de la radiation de l'autorisation selon les modalités suivantes:
-
-2
-6
-1
-3
-
-a.
-
-en cas de radiation de l'autorisation entre le 1er janvier et le 31 mars, la redevance annuelle n'est
-plus perçue,
-
-b.
-
-en cas de radiation de l'autorisation entre le 1er avril et le 30 juin, la redevance est perçue prorata
-temporis,
-
-c.
-
-en cas de radiation de l'autorisation entre le 1er juillet et le 31 décembre, la redevance est perçue
-intégralement.
-
-Modifié par le règlement du 25.11.1988 entré en vigueur le 25.11.1988
-Modifié par le règlement du 03.12.1993 entré en vigueur le 03.12.1993
-Modifié par le règlement du 09.11.1983 entré en vigueur le 01.01.1984
-Modifié par le règlement du 13.12.1991 entré en vigueur le 01.01.1992
-
-11
-
-Art. 55
-1 Les particuliers, titulaires d'une autorisation du département pour le déversement des eaux usées
-
-provenant de leur bâtiment dans une fosse sans écoulement, paient à l'Etat un émolument lors de
-l'octroi de l'autorisation.
-
-Art. 56
-
-Bâtiments communaux 1, 3
-
-1 Les communes paient la taxe unique et la redevance annuelle minimum selon l'article 53 ci-dessus
-
-pour le déversement des eaux usées épurées des bâtiments d'utilité publique dont elles sont
-propriétaires. Dans les autres cas, elles sont assimilées aux propriétaires privés.
-
-Art. 57
-
-Réservoirs et places de transvasement
-
-1 Les titulaires d'une autorisation du département, au sens de l'article 25 de la loi fédérale [G] , pour la
-
-construction, la transformation ou l'agrandissement d'installations d'entreposage de liquides pouvant
-altérer les eaux et d'installations servant au transvasement et au traitement de matières qui peuvent
-altérer les eaux, paient à l'Etat un émolument, lors de l'octroi de l'autorisation.
-2 Un émolument est également perçu pour la prescription et le contrôle des mesures d'assainissement
-
-pour lesdites installations.
-
-[G] Loi fédérale du 24.01.1991 sur la protection des eaux (RS 814.20)
-
-Art. 58
-
-Montant
-
-1 Les taxes uniques et annuelles, ainsi que les émoluments mentionnés aux articles 54 à 58 du présent
-
-règlement sont déterminés conformément au règlement fixant les émoluments en matière
-administrative [T] .
-
-[T] Règlement du 08.01.2001fixant les émoluments en matière administrative (BLV 172.55.1)
-
-Titre XI
-Art. 59
-
-Dispositions finales et transitoires
-Subventions
-
-1 Sont pris en considération, pour l'octroi de la subvention prévue à l'article 75 de la loi cantonale [A] , les
-
-frais d'étude et de construction initiaux des installations publiques intercommunales de traitement ou
-d'élimination des détritus solides, à l'exclusion de tous frais de modifications découlant des exigences
-d'exploitation après mise en service.
-[A] Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
-
-Art. 60
-
-Dispositions abrogées
-
-1 Sont abrogés:
-
-1
-3
-
-Modifié par le règlement du 09.11.1983 entré en vigueur le 01.01.1984
-Modifié par le règlement du 13.12.1991 entré en vigueur le 01.01.1992
-
-12
-
-1.
-
-le règlement d'application du 26 décembre 1958 de la loi du 20 mai 1958 sur la protection des eaux
-contre la pollution;
-
-2.
-
-l'arrêté du 7 mai 1968 sur la protection des eaux contre leur pollution par des combustibles et
-carburants ou autres liquides entreposés qui peuvent altérer les eaux;
-
-3.
-
-l'arrêté du 8 décembre 1972 sur la protection des eaux lors de fuites ou pertes de liquides
-susceptibles de les altérer (défense contre hydrocarbures).
-
-Art. 61
-
-Exécution et entrée en vigueur
-
-1 Le Département des travaux publics [B] est chargé de l'exécution du présent règlement qui entre
-
-immédiatement en vigueur.
-
-13
+[^1]: Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Loi fédérale du 24.01.1991 sur la protection des eaux (RS 814.20)
+[^4]: Ordonnance du 28.10.1998 sur la protection des eaux (RS 814.201)
+[^5]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[^6]: Historique: Modif. 4 du 24.01.1992 (Introduction Art. 1bis; entrée en vigueur au 24.01.1992)
+[^7]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+[^8]: Historique: Modif. 5 du 01.05.1992 (Abrogation Art. 3; entrée en vigueur au 01.05.1992)
+[^9]: Historique: Modif. 5 du 01.05.1992 (Abrogation Art. 4; entrée en vigueur au 01.05.1992)
+[^10]: Historique: Modif. 5 du 01.05.1992 (Abrogation Art. 5; entrée en vigueur au 01.05.1992)
+[^11]: Historique: Modif. 5 du 01.05.1992 (Abrogation Art. 6; entrée en vigueur au 01.05.1992)
+[^12]: Historique: Modif. 5 du 01.05.1992 (Abrogation Art. 7; entrée en vigueur au 01.05.1992)
+[^13]: Historique: Modif. 5 du 01.05.1992 (Abrogation Art. 8; entrée en vigueur au 01.05.1992)
+[^14]: Historique: Modif. 5 du 01.05.1992 (Abrogation Art. 9; entrée en vigueur au 01.05.1992)
+[^15]: Historique: Modif. 5 du 01.05.1992 (Abrogation Art. 10; entrée en vigueur au 01.05.1992)
+[^16]: Arrêté du 25.02.1972 sur les mesures de protection des eaux à prendre lors de la construction et de l'exploitation de silos à fourrage (BLV 814.31.1.1) et arrêté du 22.11.1974 sur les silos-enveloppes (BLV 814.31.3)
+[^17]: Loi du 03.12.1957 sur la police des eaux dépendant du domaine public (BLV 721.01)
+[^18]: Loi du 29.11.1978 sur la pêche (BLV 923.01)
+[^19]: Voir règlement du 19.01.1994 sur la vidange et l'entretien des installations particulières d'épuration d'eaux usées ménagères et résiduaires industrielles (BLV 814.31.1.2)
+[^20]: Ordonnance du 20.10.2010 sur le contrôle du lait (RS 916.351.0)
+[^21]: Loi du 19.06.1970 sur la prévention des incendies et les dangers résultant des éléments naturels (BLV 963.11)
+[^22]: Historique: Modif. 6 du 03.12.1993 (Abrogation ; entrée en vigueur au 03.12.1993)
+[^23]: Arrêté du 04.12.2003 fixant le taux de la subvention cantonale pour les installations d'évacuation et de traitement des eaux usées et claires des zones urbanisées, ainsi que pour les plans généraux d'évacuation des eaux des biens-fonds (BLV 814.31.2)
+[^24]: Voir arrêté du 05.03.2003 fixant pour 2004-2005 les critères de classification des communes selon leur capacté financière (non publié)
+[^25]: Voir FAO 1960 p.2145; ce barème est par ailleurs régulièrement adapté et peut être consulté auprès de l'ECA
+[^26]: Historique: Modif. 2 du 25.11.1988 (Abrogation Art. 50; entrée en vigueur au 25.11.1988)
+[^27]: Historique: Modif. 6 du 03.12.1993 (Abrogation Art. 51; entrée en vigueur au 03.12.1993)
+[^28]: Historique: Modif. 6 du 03.12.1993 (Abrogation Art. 52; entrée en vigueur au 03.12.1993)
+[^29]: Historique: Modif. 1 du 09.11.1983 (Modification Art. 53; entrée en vigueur au 01.01.1984) / Modif. 3 du 13.12.1991 (Modification Art. 53; entrée en vigueur au 01.01.1992)
+[^30]: Historique: Modif. 1 du 09.11.1983 (Modification Art. 54; entrée en vigueur au 01.01.1984) / Modif. 3 du 13.12.1991 (Modification Art. 54; entrée en vigueur au 01.01.1992) / Modif. 7 du 08.10.2025 (Modification Al. 1-2; entrée en vigueur au 01.01.2026; Abrogation Al. 2, a-c; entrée en vigueur au 01.01.2026; Modification Al. 3; entrée en vigueur au 01.01.2026; Abrogation Al. 3, a-c; entrée en vigueur au 01.01.2026)
+[^31]: Historique: Modif. 1 du 09.11.1983 (Modification Art. 56; entrée en vigueur au 01.01.1984) / Modif. 3 du 13.12.1991 (Modification Art. 56; entrée en vigueur au 01.01.1992)
+[^32]: Règlement du 08.01.2001fixant les émoluments en matière administrative (BLV 172.55.1)
