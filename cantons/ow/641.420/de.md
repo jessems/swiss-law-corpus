@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.420"
 title: "Ausführungsbestimmungen über die Steuerveranlagung"
 lang: "de"
-version: "2025-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.420/versions/1898/show_as_json"
+version: "2026-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.420/versions/1946/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13561"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Steuerveranlagung \*
 
-vom 20.11.2012 (Stand 01.01.2025)
+vom 20.11.2012 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -21,9 +21,9 @@ gestützt auf Artikel 165 Absatz 2 des Steuergesetzes (StG) vom 30. Oktober 1994
 
 beschliesst:
 
-# 1. Steuerperiode 2024 \*
+# 1. Steuerperiode 2025 \*
 
-## 1.1. Steuererklärung 2024 \*
+## 1.1. Steuererklärung 2025 \*
 
 ###### Art. 1 Formulare
 
@@ -33,35 +33,35 @@ beschliesst:
 
 ###### Art. 2 Zustellung
 
-<sup>1</sup> Die Steuerverwaltung hat den steuerpflichtigen natürlichen Personen bis Ende Februar 2025 eine Mitteilung zuzustellen, dass die Steuererklärung 2024 einzureichen ist. Wer die Mitteilung bis Ende Februar 2025 nicht erhält, ist trotzdem verpflichtet, die Steuererklärung fristgerecht bei der Steuerverwaltung einzureichen. \*
+<sup>1</sup> Die Steuerverwaltung hat den steuerpflichtigen natürlichen Personen bis Ende Februar 2026 eine Mitteilung zuzustellen, dass die Steuererklärung 2025 einzureichen ist. Wer die Mitteilung bis Ende Februar 2026 nicht erhält, ist trotzdem verpflichtet, die Steuererklärung fristgerecht bei der Steuerverwaltung einzureichen. \*
 
 <sup>2</sup> Steuerpflichtige können bei der Steuerverwaltung eine Steuererklärung in Papierform beziehen. \*
 
 ###### Art. 3 Einreichung
 
-<sup>1</sup> Die steuerpflichtigen natürlichen Personen haben die Steuererklärung 2024 innert 60 Tagen nach Empfang der Mitteilung vollständig und wahrheitsgetreu ausgefüllt und mit den erforderlichen Beilagen versehen der kantonalen Steuerverwaltung zu übermitteln bzw. einzureichen. Gesuche um Fristerstreckung nach Art. 47 Abs. 2 StV sind bei der Steuerverwaltung einzureichen. \*
+<sup>1</sup> Die steuerpflichtigen natürlichen Personen haben die Steuererklärung 2025 innert 60 Tagen nach Empfang der Mitteilung vollständig und wahrheitsgetreu ausgefüllt und mit den erforderlichen Beilagen versehen der kantonalen Steuerverwaltung zu übermitteln bzw. einzureichen. Gesuche um Fristerstreckung nach Art. 47 Abs. 2 StV sind bei der Steuerverwaltung einzureichen. \*
 
 <sup>2</sup> Die Steuererklärungsformulare der juristischen Personen sind innerhalb von 30 Tagen seit Durchführung der Mitglieder- bzw. Generalversammlung direkt der kantonalen Steuerverwaltung zuzustellen.
 
 ###### Art. 4 Wegleitung und Auskünfte
 
-<sup>1</sup> Die Steuerverwaltung erlässt die Wegleitung über das Ausfüllen der Steuererklärung 2024. \*
+<sup>1</sup> Die Steuerverwaltung erlässt die Wegleitung über das Ausfüllen der Steuererklärung 2025. \*
 
 <sup>2</sup> Auskünfte erteilt die Steuerverwaltung. \*
 
-# 2. Steuerperiode 2025 \*
+# 2. Steuerperiode 2026 \*
 
 ## 2.1. Hauptveranlagung
 
 ###### Art. 5 Steuerperiode
 
-<sup>1</sup> Im Jahr 2025 erfolgt für die steuerpflichtigen natürlichen und juristischen Personen eine Neuveranlagung für die Kantons- und Gemeindesteuer 2025 und für die direkte Bundessteuer 2025. \*
+<sup>1</sup> Im Jahr 2026 erfolgt für die steuerpflichtigen natürlichen und juristischen Personen eine Neuveranlagung für die Kantons- und Gemeindesteuer 2026 und für die direkte Bundessteuer 2026. \*
 
 ## 2.2. Berechnungsgrundlagen
 
 ###### Art. 6 Einkommen a. Allgemeines
 
-<sup>1</sup> Für die Berechnung des steuerbaren Einkommens der natürlichen Personen sind die Einkünfte des Jahres 2025 massgebend. Zum steuerbaren Einkommen gehören sämtliche in Geld oder geldwerten (Naturaleinkünfte) bestehenden, wiederkehrenden oder einmaligen Einkünfte aus Erwerbstätigkeit, Vermögensertrag oder anderen Einnahmequellen. \*
+<sup>1</sup> Für die Berechnung des steuerbaren Einkommens der natürlichen Personen sind die Einkünfte des Jahres 2026 massgebend. Zum steuerbaren Einkommen gehören sämtliche in Geld oder geldwerten (Naturaleinkünfte) bestehenden, wiederkehrenden oder einmaligen Einkünfte aus Erwerbstätigkeit, Vermögensertrag oder anderen Einnahmequellen. \*
 
 ###### Art. 7 b. Eigenmietwert landwirtschaftlicher Gebäude
 
@@ -76,7 +76,7 @@ beschliesst:
 
 ###### Art. 8 Vermögen
 
-<sup>1</sup> Für das Vermögen ist der Stand am 31. Dezember 2025 massgebend. \*
+<sup>1</sup> Für das Vermögen ist der Stand am 31. Dezember 2026 massgebend. \*
 
 ## 2.3. Fälligkeit, Verzugszins sowie Ausgleichszins
 
@@ -88,7 +88,7 @@ beschliesst:
 
 ###### Art. 10 Verzugszins
 
-<sup>1</sup> Für Guthaben der Bezugsbehörden wird für Schlussrechnungen gemäss Art. 248 StG und Art. 37 Bst. b StV nach Ablauf der Zahlungsfrist im Kalenderjahr 2025 ein Verzugszins von fünf Prozent in Rechnung gestellt. \*
+<sup>1</sup> Für Guthaben der Bezugsbehörden wird für Schlussrechnungen gemäss Art. 248 StG und Art. 37 Bst. b StV nach Ablauf der Zahlungsfrist im Kalenderjahr 2026 ein Verzugszins von fünf Prozent in Rechnung gestellt. \*
 
 ###### Art. 11 Ausgleichszins
 
@@ -100,7 +100,7 @@ beschliesst:
 
 ###### Art. 12 Natürliche Personen
 
-<sup>1</sup> Natürliche Personen beantragen die Rückerstattung der Verrechnungssteuer mit dem Einreichen des Wertschriftenverzeichnisses. Wird der Antrag auf Rückerstattung mit der kantonalen Steuererklärung 2024 eingereicht, so wird er in der Regel mit den zu entrichtenden Kantons- und Gemeindesteuern 2025 verrechnet. Verbleibt nach Verrechnung mit diesen Steuern ein Überschuss, so wird er mit Bussen, Nachsteuern, Ausgleichs- und Verzugszinsen, ausstehenden Kantons- und Gemeindesteuern oder ausstehenden direkten Bundessteuern verrechnet. \*
+<sup>1</sup> Natürliche Personen beantragen die Rückerstattung der Verrechnungssteuer mit dem Einreichen des Wertschriftenverzeichnisses. Wird der Antrag auf Rückerstattung mit der kantonalen Steuererklärung 2025 eingereicht, so wird er in der Regel mit den zu entrichtenden Kantons- und Gemeindesteuern 2026 verrechnet. Verbleibt nach Verrechnung mit diesen Steuern ein Überschuss, so wird er mit Bussen, Nachsteuern, Ausgleichs- und Verzugszinsen, ausstehenden Kantons- und Gemeindesteuern oder ausstehenden direkten Bundessteuern verrechnet. \*
 
 ###### Art. 13 Juristische Personen
 
@@ -110,7 +110,7 @@ beschliesst:
 
 ###### Art. 14 Geltungsdauer \*
 
-<sup>1</sup> Diese Ausführungsbestimmungen gelten für die Steuerveranlagung für die Perioden 2024 und 2025. \*
+<sup>1</sup> Diese Ausführungsbestimmungen gelten für die Steuerveranlagung für die Perioden 2025 und 2026. \*
 
 **Informationen zum Erlass**
 
@@ -129,7 +129,8 @@ geändert durch:
 - Nachtrag vom 19. Oktober 2021, in Kraft seit 1. Januar 2022 (OGS 2021, 34),
 - Nachtrag vom 22. November 2022, in Kraft seit 1. Januar 2023 (OGS 2022, 27),
 - Nachtrag vom 14. November 2023, in Kraft seit 1. Januar 2024 (OGS 2023, 31),
-- Nachtrag vom 12. November 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 33)
+- Nachtrag vom 12. November 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 33),
+- Nachtrag vom 25. November 2025, in Kraft seit 1. Januar 2026 (OGS 2025, 20)
 
 OGS 2012, 67
 
@@ -314,6 +315,18 @@ OGS 2012, 67
 | 12.11.2024 | 01.01.2025 | Art. 11 Abs. 2 | geändert | OGS 2024, 33 |
 | 12.11.2024 | 01.01.2025 | Art. 12 Abs. 1 | geändert | OGS 2024, 33 |
 | 12.11.2024 | 01.01.2025 | Art. 14 Abs. 1 | geändert | OGS 2024, 33 |
+| 25.11.2025 | 01.01.2026 | Titel 1. | geändert | OGS 2025, 20 |
+| 25.11.2025 | 01.01.2026 | Titel 1.1. | geändert | OGS 2025, 20 |
+| 25.11.2025 | 01.01.2026 | Art. 2 Abs. 1 | geändert | OGS 2025, 20 |
+| 25.11.2025 | 01.01.2026 | Art. 3 Abs. 1 | geändert | OGS 2025, 20 |
+| 25.11.2025 | 01.01.2026 | Art. 4 Abs. 1 | geändert | OGS 2025, 20 |
+| 25.11.2025 | 01.01.2026 | Titel 2. | geändert | OGS 2025, 20 |
+| 25.11.2025 | 01.01.2026 | Art. 5 Abs. 1 | geändert | OGS 2025, 20 |
+| 25.11.2025 | 01.01.2026 | Art. 6 Abs. 1 | geändert | OGS 2025, 20 |
+| 25.11.2025 | 01.01.2026 | Art. 8 Abs. 1 | geändert | OGS 2025, 20 |
+| 25.11.2025 | 01.01.2026 | Art. 10 Abs. 1 | geändert | OGS 2025, 20 |
+| 25.11.2025 | 01.01.2026 | Art. 12 Abs. 1 | geändert | OGS 2025, 20 |
+| 25.11.2025 | 01.01.2026 | Art. 14 Abs. 1 | geändert | OGS 2025, 20 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -334,6 +347,7 @@ OGS 2012, 67
 | Titel 1. | 22.11.2022 | 01.01.2023 | geändert | OGS 2022, 28 |
 | Titel 1. | 14.11.2023 | 01.01.2024 | geändert | OGS 2023, 31 |
 | Titel 1. | 12.11.2024 | 01.01.2025 | geändert | OGS 2024, 33 |
+| Titel 1. | 25.11.2025 | 01.01.2026 | geändert | OGS 2025, 20 |
 | Titel 1.1. | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
 | Titel 1.1. | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 48 |
 | Titel 1.1. | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
@@ -346,6 +360,7 @@ OGS 2012, 67
 | Titel 1.1. | 22.11.2022 | 01.01.2023 | geändert | OGS 2022, 28 |
 | Titel 1.1. | 14.11.2023 | 01.01.2024 | geändert | OGS 2023, 31 |
 | Titel 1.1. | 12.11.2024 | 01.01.2025 | geändert | OGS 2024, 33 |
+| Titel 1.1. | 25.11.2025 | 01.01.2026 | geändert | OGS 2025, 20 |
 | Art. 1 Abs. 2 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
 | Art. 1 Abs. 2 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 48 |
 | Art. 1 Abs. 2 | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
@@ -363,6 +378,7 @@ OGS 2012, 67
 | Art. 2 Abs. 1 | 22.11.2022 | 01.01.2023 | geändert | OGS 2022, 28 |
 | Art. 2 Abs. 1 | 14.11.2023 | 01.01.2024 | geändert | OGS 2023, 31 |
 | Art. 2 Abs. 1 | 12.11.2024 | 01.01.2025 | geändert | OGS 2024, 33 |
+| Art. 2 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | OGS 2025, 20 |
 | Art. 2 Abs. 2 | 05.12.2017 | 01.01.2018 | eingefügt | OGS 2017, 59 |
 | Art. 3 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
 | Art. 3 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 48 |
@@ -376,6 +392,7 @@ OGS 2012, 67
 | Art. 3 Abs. 1 | 22.11.2022 | 01.01.2023 | geändert | OGS 2022, 28 |
 | Art. 3 Abs. 1 | 14.11.2023 | 01.01.2024 | geändert | OGS 2023, 31 |
 | Art. 3 Abs. 1 | 12.11.2024 | 01.01.2025 | geändert | OGS 2024, 33 |
+| Art. 3 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | OGS 2025, 20 |
 | Art. 4 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
 | Art. 4 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 48 |
 | Art. 4 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
@@ -388,6 +405,7 @@ OGS 2012, 67
 | Art. 4 Abs. 1 | 22.11.2022 | 01.01.2023 | geändert | OGS 2022, 28 |
 | Art. 4 Abs. 1 | 14.11.2023 | 01.01.2024 | geändert | OGS 2023, 31 |
 | Art. 4 Abs. 1 | 12.11.2024 | 01.01.2025 | geändert | OGS 2024, 33 |
+| Art. 4 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | OGS 2025, 20 |
 | Art. 4 Abs. 2 | 12.11.2024 | 01.01.2025 | geändert | OGS 2024, 33 |
 | Titel 2. | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
 | Titel 2. | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 48 |
@@ -401,6 +419,7 @@ OGS 2012, 67
 | Titel 2. | 22.11.2022 | 01.01.2023 | geändert | OGS 2022, 28 |
 | Titel 2. | 14.11.2023 | 01.01.2024 | geändert | OGS 2023, 31 |
 | Titel 2. | 12.11.2024 | 01.01.2025 | geändert | OGS 2024, 33 |
+| Titel 2. | 25.11.2025 | 01.01.2026 | geändert | OGS 2025, 20 |
 | Art. 5 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
 | Art. 5 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 48 |
 | Art. 5 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
@@ -413,6 +432,7 @@ OGS 2012, 67
 | Art. 5 Abs. 1 | 22.11.2022 | 01.01.2023 | geändert | OGS 2022, 28 |
 | Art. 5 Abs. 1 | 14.11.2023 | 01.01.2024 | geändert | OGS 2023, 31 |
 | Art. 5 Abs. 1 | 12.11.2024 | 01.01.2025 | geändert | OGS 2024, 33 |
+| Art. 5 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | OGS 2025, 20 |
 | Art. 6 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
 | Art. 6 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 48 |
 | Art. 6 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
@@ -425,6 +445,7 @@ OGS 2012, 67
 | Art. 6 Abs. 1 | 22.11.2022 | 01.01.2023 | geändert | OGS 2022, 28 |
 | Art. 6 Abs. 1 | 14.11.2023 | 01.01.2024 | geändert | OGS 2023, 31 |
 | Art. 6 Abs. 1 | 12.11.2024 | 01.01.2025 | geändert | OGS 2024, 33 |
+| Art. 6 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | OGS 2025, 20 |
 | Art. 7 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 72 |
 | Art. 7 Abs. 1 | 29.10.2019 | 01.01.2020 | geändert | OGS 2019, 51 |
 | Art. 7 Abs. 1, a. | 22.11.2016 | 01.01.2017 | eingefügt | OGS 2016, 72 |
@@ -449,6 +470,7 @@ OGS 2012, 67
 | Art. 8 Abs. 1 | 19.10.2021 | 01.01.2022 | geändert | OGS 2021, 34 |
 | Art. 8 Abs. 1 | 22.11.2022 | 01.01.2023 | geändert | OGS 2022, 28 |
 | Art. 8 Abs. 1 | 12.11.2024 | 01.01.2025 | geändert | OGS 2024, 33 |
+| Art. 8 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | OGS 2025, 20 |
 | Art. 9 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 72 |
 | Art. 10 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
 | Art. 10 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 48 |
@@ -462,6 +484,7 @@ OGS 2012, 67
 | Art. 10 Abs. 1 | 22.11.2022 | 01.01.2023 | geändert | OGS 2022, 28 |
 | Art. 10 Abs. 1 | 14.11.2023 | 01.01.2024 | geändert | OGS 2023, 31 |
 | Art. 10 Abs. 1 | 12.11.2024 | 01.01.2025 | geändert | OGS 2024, 33 |
+| Art. 10 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | OGS 2025, 20 |
 | Art. 11 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
 | Art. 11 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 72 |
 | Art. 11 Abs. 1 | 29.10.2019 | 01.01.2020 | geändert | OGS 2019, 51 |
@@ -482,6 +505,7 @@ OGS 2012, 67
 | Art. 12 Abs. 1 | 22.11.2022 | 01.01.2023 | geändert | OGS 2022, 28 |
 | Art. 12 Abs. 1 | 14.11.2023 | 01.01.2024 | geändert | OGS 2023, 31 |
 | Art. 12 Abs. 1 | 12.11.2024 | 01.01.2025 | geändert | OGS 2024, 33 |
+| Art. 12 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | OGS 2025, 20 |
 | Titel 3. | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
 | Art. 14 | 15.10.2013 | 01.01.2014 | Titel geändert | OGS 2013, 46 |
 | Art. 14 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
@@ -496,6 +520,7 @@ OGS 2012, 67
 | Art. 14 Abs. 1 | 22.11.2022 | 01.01.2023 | geändert | OGS 2022, 28 |
 | Art. 14 Abs. 1 | 14.11.2023 | 01.01.2024 | geändert | OGS 2023, 31 |
 | Art. 14 Abs. 1 | 12.11.2024 | 01.01.2025 | geändert | OGS 2024, 33 |
+| Art. 14 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | OGS 2025, 20 |
 
 [^1]: GDB 641.4
 [^2]: GDB 641.4
