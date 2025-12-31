@@ -3,16 +3,16 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/310"
 title: "Ordinanza della SEFRI del 7 giugno 2023 sulla formazione professionale di base Estetista con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/310/20240801/it/xml/fedlex-data-admin-ch-eli-cc-2023-310-20240801-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/310/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2023-310-20260101-it-xml.xml"
 format: "akn"
 ---
 
 412.101.220.39
 
-Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Estetista <br>con attestato federale di capacità (AFC)
+Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Estetista con attestato federale di capacità (AFC)
 
-del 7 giugno 2023 (Stato 1° agosto 2024)
+del 7 giugno 2023 (Stato 1° gennaio 2026)
 
 | 82113 | Estetista AFC Kosmetikerin EFZ / Kosmetiker EFZ Esthéticienne CFC / Esthéticien CFC |
 |---|---|
@@ -127,7 +127,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^8].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -141,13 +141,13 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 | Anno | Corsi | Denominazione del corso, campi di competenze operative | Num. giorni |
 |---|---|---|---|
-| 1 | 1 | Organizzazione, accoglienza e fidelizzazione della clientela Organizzazione dei processi aziendaliAccoglienza e fidelizzazione della clientela | 1 |
-| 1 | 2 | Pedicure e manicure; laccare le unghie Organizzazione dei processi aziendaliAccoglienza e fidelizzazione della clientelaRegistrazione delle informazioni relative allo stato della pelle e del corpo e pianificazione dei trattamentiTrattamenti di varie parti del corpo | 2 |
-| 1 | 3 | Epilare e depilare viso e corpo; tingere ciglia, sopracciglia e correggerne la forma; trucco Organizzazione dei processi aziendaliAccoglienza e fidelizzazione della clientelaRegistrazione delle informazioni relative allo stato della pelle e del corpo e pianificazione dei trattamentiTrattamenti viso, collo, nuca e décolletéTrattamenti di varie parti del corpo | 3 |
-| 2 | 4 | Trattamenti viso, collo, nuca, décolleté e corpo; trattare i problemi della pelle Organizzazione dei processi aziendaliAccoglienza e fidelizzazione della clientelaRegistrazione delle informazioni relative allo stato della pelle e del corpo e pianificazione dei trattamentiTrattamenti viso, collo, nuca e décolletéTrattamenti di varie parti del corpo | 2 |
-| 2 | 5 | Massaggio viso e corpo Organizzazione dei processi aziendaliAccoglienza e fidelizzazione della clientelaRegistrazione delle informazioni relative allo stato della pelle e del corpo e pianificazione dei trattamentiTrattamenti viso, collo, nuca e décolletéTrattamenti di varie parti del corpo | 2 |
-| 2 | 6 | Dall’anamnesi al trattamento viso, collo, nuca e décolleté; consulenza e vendita; Organizzazione dei processi aziendaliAccoglienza e fidelizzazione della clientelaRegistrazione delle informazioni relative allo stato della pelle e del corpo e pianificazione dei trattamentiTrattamenti viso, collo, nuca e décolleté | 4 |
-| 3 | 7 | Inestetismi del corpo; problemi della pelle; trucco adatto all’occasione specifica Organizzazione dei processi aziendaliAccoglienza e fidelizzazione della clientelaRegistrazione delle informazioni relative allo stato della pelle e del corpo e pianificazione dei trattamentiTrattamenti viso, collo, nuca e décolletéTrattamenti di varie parti del corpo | 2 |
+| 1 | 1 | Organizzazione, accoglienza e fidelizzazione della clientela Organizzazione dei processi aziendaliAccoglienza e fidelizzazione della clientela | 1 |
+| 1 | 2 | Pedicure e manicure; laccare le unghie Organizzazione dei processi aziendaliAccoglienza e fidelizzazione della clientelaRegistrazione delle informazioni relative allo stato della pelle e del corpo e pianificazione dei trattamentiTrattamenti di varie parti del corpo | 2 |
+| 1 | 3 | Epilare e depilare viso e corpo; tingere ciglia, sopracciglia e correggerne la forma; trucco Organizzazione dei processi aziendaliAccoglienza e fidelizzazione della clientelaRegistrazione delle informazioni relative allo stato della pelle e del corpo e pianificazione dei trattamentiTrattamenti viso, collo, nuca e décolletéTrattamenti di varie parti del corpo | 3 |
+| 2 | 4 | Trattamenti viso, collo, nuca, décolleté e corpo; trattare i problemi della pelle Organizzazione dei processi aziendaliAccoglienza e fidelizzazione della clientelaRegistrazione delle informazioni relative allo stato della pelle e del corpo e pianificazione dei trattamentiTrattamenti viso, collo, nuca e décolletéTrattamenti di varie parti del corpo | 2 |
+| 2 | 5 | Massaggio viso e corpo Organizzazione dei processi aziendaliAccoglienza e fidelizzazione della clientelaRegistrazione delle informazioni relative allo stato della pelle e del corpo e pianificazione dei trattamentiTrattamenti viso, collo, nuca e décolletéTrattamenti di varie parti del corpo | 2 |
+| 2 | 6 | Dall’anamnesi al trattamento viso, collo, nuca e décolleté; consulenza e vendita; Organizzazione dei processi aziendaliAccoglienza e fidelizzazione della clientelaRegistrazione delle informazioni relative allo stato della pelle e del corpo e pianificazione dei trattamentiTrattamenti viso, collo, nuca e décolleté | 4 |
+| 3 | 7 | Inestetismi del corpo; problemi della pelle; trucco adatto all’occasione specifica Organizzazione dei processi aziendaliAccoglienza e fidelizzazione della clientelaRegistrazione delle informazioni relative allo stato della pelle e del corpo e pianificazione dei trattamentiTrattamenti viso, collo, nuca e décolletéTrattamenti di varie parti del corpo | 2 |
 | Totale | **16** |  |  |
 
 <sup>3</sup> Nell’ultimo semestre della formazione professionale di base non si possono svolgere corsi interaziendali.
@@ -156,7 +156,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] delle competenti organizzazioni del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^9] delle competenti organizzazioni del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -269,7 +269,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 1 | Organizzazione dei processi aziendali <br>Registrazione delle informazioni relative allo stato della pelle e del corpo e pianificazione dei trattamenti <br>Trattamenti viso, collo, nuca e décolleté | 60 % |
 | 2 | Accoglienza e fidelizzazione della clientela <br>Trattamento di varie parti del corpo | 40 % |
 
-- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^11].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -376,7 +376,7 @@ Sono responsabili dei corsi interaziendali:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 12 dicembre 2006<sup>[^10]</sup> sulla formazione professionale di base Estetista con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 12 dicembre 2006<sup>[^12]</sup> sulla formazione professionale di base Estetista con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -384,9 +384,9 @@ L’ordinanza della SEFRI del 12 dicembre 2006<sup>[^10]</sup> sulla formazione 
 
 <sup>2</sup> Le persone che hanno iniziato la formazione di estetista prima dell’entrata in vigore della presente ordinanza la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2028.
 
-<sup>3</sup> Le persone che, dopo l’entrata in vigore della presente ordinanza, iniziano una formazione abbreviata che si conclude anteriormente alla prima applicazione delle disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (cpv. 1) la svolgono e la portano a termine secondo il diritto anteriore, al massimo però entro il 31 dicembre 2028.[^11]
+<sup>3</sup> Le persone che, dopo l’entrata in vigore della presente ordinanza, iniziano una formazione abbreviata che si conclude anteriormente alla prima applicazione delle disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (cpv. 1) la svolgono e la portano a termine secondo il diritto anteriore, al massimo però entro il 31 dicembre 2028.[^13]
 
-<sup>4</sup> I candidati che hanno portato a termine la procedura di qualificazione con esame finale per estetista AFC in base al diritto anteriore e che la ripetono entro il 31 dicembre 2028 sono valutati in base al diritto anteriore. I candidati che presentano un’apposita richiesta scritta sono valutati in base al nuovo diritto.[^12]
+<sup>4</sup> I candidati che hanno portato a termine la procedura di qualificazione con esame finale per estetista AFC in base al diritto anteriore e che la ripetono entro il 31 dicembre 2028 sono valutati in base al diritto anteriore. I candidati che presentano un’apposita richiesta scritta sono valutati in base al nuovo diritto.[^14]
 
 ###### Art. 26 Entrata in vigore
 
@@ -399,8 +399,10 @@ La presente ordinanza entra in vigore il 1° gennaio 2024.
 [^5]: La denominazione al femminile si applica a tutte le persone senza distinzione di genere.
 [^6]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^7]: RS 412.101.241
-[^8]: Il piano del 7 giu. 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z
-[^9]: RS 412.101.241
-[^10]: [RU 2007 353; 2016 3647]
-[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 3 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 276).
-[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 3 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 276).
+[^8]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^9]: Il piano del 7 giu. 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z
+[^10]: RS 412.101.241
+[^11]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^12]: [RU 2007 353; 2016 3647]
+[^13]: Nuovo testo giusta la cifra I dell’O della SEFRI del 3 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 276).
+[^14]: Nuovo testo giusta la cifra I dell’O della SEFRI del 3 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 276).
