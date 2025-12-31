@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/180"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers (OBNP)"
 short: "OBNP"
 lang: "fr"
-version: "2025-08-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20250814/fr/xml/fedlex-data-admin-ch-eli-cc-2017-180-20250814-fr-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-180-20260101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les denrées alimentaires destinées aux personnes ayan
 
 (OBNP)
 
-du 16 décembre 2016 (État le 14 août 2025)
+du 16 décembre 2016 (État le 1<sup>er</sup> janvier 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -671,19 +671,21 @@ L’ordonnance du DFI du 23 novembre 2005 sur les aliments spéciaux[^31] est ab
 
 <sup>2</sup> La mention visée à l’art. 8, al. 4, let. d, ne peut être utilisée que pour les préparations pour nourrissons mises sur le marché avant le 22 février 2025.
 
-###### Art. 43a[^32] Disposition transitoire de la modification du 8 décembre 2023
-
-Les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers qui ne sont pas conformes à la modification du 8 décembre 2023 de la présente ordonnance peuvent encore être fabriquées, importées et étiquetées selon l’ancien droit jusqu’au 31 janvier 2025. Elles peuvent encore être remises au consommateur selon l’ancien droit jusqu’à épuisement des stocks.
+###### Art. 43a[^32]
 
 ###### Art. 43b[^33] Disposition transitoire relative à la modification du 2 juin 2025
 
 Les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers qui ne sont pas conformes à la modification du 2 juin 2025 de la présente ordonnance peuvent encore être fabriquées, importées et étiquetées selon l’ancien droit jusqu’au 30 juin 2026. Elles peuvent encore être remises au consommateur selon l’ancien droit jusqu’à épuisement des stocks.
 
+###### Art. 43c[^34] Disposition transitoire de la modification du 26 novembre 2025
+
+Les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers qui ne sont pas conformes à la modification du 26 novembre 2025 de la présente ordonnance peuvent encore être fabriquées, importées et étiquetées selon l’ancien droit jusqu’au 31 décembre 2026. Elles peuvent encore être remises au consommateur selon l’ancien droit jusqu’à épuisement des stocks.
+
 ###### Art. 44 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2017.
 
-# Disposition transitoire de la modification du 27 mai 2020[^34]
+# Disposition transitoire de la modification du 27 mai 2020[^35]
 
 Les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers qui ne sont pas conformes à la modification du 27 mai 2020 de la présente ordonnance peuvent encore être fabriquées, importées et étiquetées selon l’ancien droit jusqu’au 30 juin 2022. Elles peuvent encore être remises au consommateur selon l’ancien droit jusqu’à épuisement des stocks.
 
@@ -703,6 +705,7 @@ Annexe 1
 | Biotine | D-biotine | x | x | x | x | x |
 | Folates | Acide folique ou acide ptéroylmonoglutamique | x | x | x | x | x |
 |  | L-méthylfolate de calcium | x | x | x | x | x |
+|  | Sel monosodique de l’acide L-5-méthyltétrahydrofolique[^36] | x | x | x | x | x |
 | Niacine | Acide nicotinique | x | x | x | x | x |
 |  | Chlorure de nicotinamide riboside |  |  | x | x | x |
 |  | Nicotinamide | x | x | x | x | x |
@@ -732,7 +735,7 @@ Annexe 1
 |  | DL-α-tocophérol | x | x | x | x | x |
 |  | Succinate acide de D-α-tocophérol |  |  | x | x | x |
 |  | Succinate de D-α-tocophéryl-polyéthylèneglycol 1000 (TPGS) |  |  | x |  |  |
-| Vitamine K | Ménaquinone[^35] |  |  | x | x | x |
+| Vitamine K | Ménaquinone[^37] |  |  | x | x | x |
 |  | Phylloquinone ou phytoménadione | x | x | x | x | x |
 | Sels minéraux |  |  |  |  |  |  |
 | Bore | Acide borique |  |  | x | x | x |
@@ -817,7 +820,7 @@ Annexe 1
 |  | Lactate de potassium | x | x | x | x | x |
 |  | Sels potassiques de l’acide orthophosphorique | x |  | x | x | x |
 | Sélénium | Hydrogénosélénite de sodium |  |  | x | x | x |
-|  | Levure enrichie en sélénium[^36] |  |  | x | x | x |
+|  | Levure enrichie en sélénium[^38] |  |  | x | x | x |
 |  | Sélénate de sodium | x |  | x | x | x |
 |  | Sélénite de sodium | x |  | x | x | x |
 | Sodium | Bicarbonate de sodium | x |  | x | x | x |
@@ -838,7 +841,7 @@ Annexe 1
 |  | Oxyde de zinc | x | x | x | x | x |
 |  | Sulfate de zinc | x | x | x | x | x |
 | Acides aminés |  |  |  |  |  |  |
-| Acides aminés[^37] | Cystine[^38] | x et ses chlorhydrates | x et ses chlorhydrates | x | x | x |
+| Acides aminés[^39] | Cystine[^40] | x et ses chlorhydrates | x et ses chlorhydrates | x | x | x |
 |  | Glycine |  |  | x |  |  |
 |  | L-acide aspartique |  |  | x |  |  |
 |  | L-acide glutamique |  |  | x | x | x |
@@ -1119,7 +1122,7 @@ En cas d’ajout de taurine à des préparations pour nourrissons, la concentrat
 | Magnésium (mg) | 1,2 | 3,6 | 5 | 15 |
 | Manganèse (µg) | 0,24 | 24 | 1 | 100 |
 | Molybdène (µg) | – | 3,3 | – | 14 |
-| Phosphore (mg)[^39] | 6 | 21,5 | 25 | 90 |
+| Phosphore (mg)[^41] | 6 | 21,5 | 25 | 90 |
 | Potassium (mg) | 19,1 | 38,2 | 80 | 160 |
 | Sélénium (µg) | 0,72 | 2 | 3 | 8,6 |
 | Sodium (mg) | 6 | 14,3 | 25 | 60 |
@@ -1133,7 +1136,7 @@ En cas d’ajout de taurine à des préparations pour nourrissons, la concentrat
 |---|---|---|---|---|
 |  | Minimum | Maximum | Minimum | Maximum |
 | Fer (mg) | 0,11 | 0,48 | 0,45 | 2 |
-| Phosphore (mg)[^40] | 7,2 | 24 | 30 | 100 |
+| Phosphore (mg)[^42] | 7,2 | 24 | 30 | 100 |
 | Zinc (mg) | 0,18 | 0,3 | 0,75 | 1,25 |
 
 - Le rapport molaire calcium/phosphore disponible n’est ni inférieur à 1 ni supérieur à 2. La quantité de phosphore disponible équivaut à 70 % du phosphore total pour les préparations pour nourrissons à base d’hydrolysats de protéines de soja.
@@ -1145,23 +1148,23 @@ En cas d’ajout de taurine à des préparations pour nourrissons, la concentrat
 |  | Minimum | Maximum | Minimum | Maximum |
 | Acide pantothénique (mg) | 0,10 | 0,48 | 0,4 | 2 |
 | Biotine (µg) | 0,24 | 1,8 | 1 | 7,5 |
-| Folate (µg-EFA)[^41] | 3,6 | 11,4 | 15 | 47,6 |
-| Niacine (mg)[^42] | 0,10 | 0,36 | 0,4 | 1,5 |
+| Folate (µg-EFA)[^43] | 3,6 | 11,4 | 15 | 47,6 |
+| Niacine (mg)[^44] | 0,10 | 0,36 | 0,4 | 1,5 |
 | Vitamine C (mg) | 0,96 | 7,2 | 4 | 30 |
-| Vitamine A (µg-ER)[^43] | 16,7 | 27,2 | 70 | 114 |
+| Vitamine A (µg-ER)[^45] | 16,7 | 27,2 | 70 | 114 |
 | Vitamine B<sub>1</sub> (thiamine) (µg) | 9,60 | 72 | 40 | 300 |
 | Vitamine B<sub>2</sub> (riboflavine) (µg) | 14,30 | 95,6 | 60 | 400 |
 | Vitamine B<sub>6</sub> (µg) | 4,8 | 41,8 | 20 | 175 |
 | Vitamine B<sub>12</sub> (µg) | 0,02 | 0,12 | 0,1 | 0,5 |
-| Vitamine D (µg)[^44] | 0,48 | 0,6 | 2 | 2.5 |
-| Vitamine E (mg-α-ET)[^45] | 0,14 | 1,2 | 0,6 | 5 |
+| Vitamine D (µg)[^46] | 0,48 | 0,6 | 2 | 2.5 |
+| Vitamine E (mg-α-ET)[^47] | 0,14 | 1,2 | 0,6 | 5 |
 | Vitamine K (µg) | 0,24 | 6 | 1 | 25 |
 
 ## 12 Nucléotides
 
 - Les nucléotides suivants peuvent être ajoutés:
 
-| Nucléotides | Maximum<sup>[^46]</sup> | Maximum<sup>[^47]</sup> |
+| Nucléotides | Maximum<sup>[^48]</sup> | Maximum<sup>[^49]</sup> |
 |---|---|---|
 |  | (mg/100 kJ) | (mg/100 kcal) |
 | Monophosphate 5’ d’adénosine | 0,36 | 1,50 |
@@ -1374,7 +1377,7 @@ Annexe 3
 | Magnésium (mg) | 1,2 | 3,6 | 5 | 15 |
 | Manganèse (µg) | 0,24 | 24 | 1 | 100 |
 | Molybdène (µg) | – | 3,3 | – | 14 |
-| Phosphore (mg)[^48] | 6 | 21,5 | 25 | 90 |
+| Phosphore (mg)[^50] | 6 | 21,5 | 25 | 90 |
 | Potassium (mg) | 19,1 | 38,2 | 80 | 160 |
 | Sélénium (µg) | 0,72 | 2 | 3 | 8,6 |
 | Sodium (mg) | 6 | 14,3 | 25 | 60 |
@@ -1388,7 +1391,7 @@ Annexe 3
 |---|---|---|---|---|
 |  | Minimum | Maximum | Minimum | Maximum |
 | Fer (mg) | 0,22 | 0,6 | 0,9 | 2,5 |
-| Phosphore (mg)[^49] | 7,2 | 24 | 30 | 100 |
+| Phosphore (mg)[^51] | 7,2 | 24 | 30 | 100 |
 | Zinc (mg) | 0,18 | 0,3 | 0,75 | 1,25 |
 
 - Le rapport molaire calcium/phosphore disponible n’est ni inférieur à 1 ni supérieur à 2. La quantité de phosphore disponible équivaut à 70 % du phosphore total pour les préparations pour nourrissons à base d’hydrolysats de protéines de soja.
@@ -1400,23 +1403,23 @@ Annexe 3
 |  | Minimum | Maximum | Minimum | Maximum |
 | Acide pantothénique (mg) | 0,1 | 0,48 | 0,4 | 2 |
 | Biotine (µg) | 0,24 | 1,8 | 1 | 7,5 |
-| Folate (µg-EFA)[^50] | 3,6 | 11,4 | 15 | 47,6 |
-| Niacine (mg)[^51] | 0,1 | 0,36 | 0,4 | 1,5 |
-| Vitamine A (µg-ER)[^52] | 16,7 | 27,2 | 70 | 114 |
+| Folate (µg-EFA)[^52] | 3,6 | 11,4 | 15 | 47,6 |
+| Niacine (mg)[^53] | 0,1 | 0,36 | 0,4 | 1,5 |
+| Vitamine A (µg-ER)[^54] | 16,7 | 27,2 | 70 | 114 |
 | Vitamine B<sub>1</sub> (thiamine) (µg) | 9,6 | 72 | 40 | 300 |
 | Vitamine B<sub>2</sub> (riboflavine) (µg) | 14,3 | 95,6 | 60 | 400 |
 | Vitamine B<sub>6</sub> (µg) | 4,8 | 41,8 | 20 | 175 |
 | Vitamine B<sub>12</sub> (µg) | 0,02 | 0,12 | 0,1 | 0,5 |
 | Vitamine C (mg) | 0,96 | 7,2 | 4 | 30 |
-| Vitamine D (µg)[^53] | 0,48 | 0,72 | 2 | 3 |
-| Vitamine E (mg-α-ET)[^54] | 0,14 | 1,2 | 0,6 | 5 |
+| Vitamine D (µg)[^55] | 0,48 | 0,72 | 2 | 3 |
+| Vitamine E (mg-α-ET)[^56] | 0,14 | 1,2 | 0,6 | 5 |
 | Vitamine K (µg) | 0,24 | 6 | 1 | 25 |
 
 ## 10 Nucléotides
 
 - Les nucléotides suivants peuvent être ajoutés:
 
-| Nucléotides | Maximum<sup>[^55]</sup> | Maximum<sup>[^56]</sup> |
+| Nucléotides | Maximum<sup>[^57]</sup> | Maximum<sup>[^58]</sup> |
 |---|---|---|
 |  | (mg/100 kJ) | (mg/100 kcal) |
 | Monophosphate 5’ d’adénosine | 0,36 | 1,50 |
@@ -1438,7 +1441,7 @@ Aux fins des annexes 2, ch. 2, et 3, ch. 2, le lait maternel sert de protéine d
 
 | Acides aminés | Préparations pour nourrissons et préparations de suite |  |
 |---|---|---|
-|  | mg/100 kJ[^57] | mg/100 kcal |
+|  | mg/100 kJ[^59] | mg/100 kcal |
 | Arginine | – | – |
 | Cystéine | 9 | 38 |
 | Histidine | 10 | 40 |
@@ -1457,7 +1460,7 @@ Aux fins des annexes 2, ch. 2, et 3, ch. 2, le lait maternel sert de protéine d
 
 | Acides aminés | Préparations pour nourrissons et préparations de suite |  |
 |---|---|---|
-|  | mg/100 kJ[^58] | mg/100 kcal |
+|  | mg/100 kJ[^60] | mg/100 kcal |
 | Arginine | 16 | 69 |
 | Cystéine | 6 | 24 |
 | Histidine | 11 | 45 |
@@ -1486,7 +1489,7 @@ Annexe 4
 | Chlore | (mg) | 500 | – |
 | Cuivre | (mg) | 0,5 | 0,4 |
 | Fer | (mg) | 8 | 6 |
-| Folate | (µg-EFA)[^59] | 125 | 100 |
+| Folate | (µg-EFA)[^61] | 125 | 100 |
 | Iode | (µg) | 80 | 70 |
 | Magnésium | (mg) | 80 | – |
 | Manganèse | (mg) | 1,2 | – |
@@ -1495,14 +1498,14 @@ Annexe 4
 | Potassium | (mg) | 1000 | – |
 | Sélénium | (µg) | 20 | 10 |
 | Sodium | (mg) | 400 | – |
-| Vitamine A | (g-ER)[^60] | 400 | 400 |
+| Vitamine A | (g-ER)[^62] | 400 | 400 |
 | Vitamine B<sub>1</sub> (thiamine) | (mg) | 0,5 | 0,5 |
 | Vitamine B<sub>2</sub> (riboflavine) | (mg) | 0,7 | 0,8 |
 | Vitamine B<sub>12</sub> | (µg) | 0,8 | 0,7 |
 | Vitamine B<sub>6</sub> | (mg) | 0,7 | 0,7 |
 | Vitamine C | (mg) | 45 | 25 |
 | Vitamine D | (µg) | 7 | 10 |
-| Vitamine E | (mg-α-ET)[^61] | 5 | – |
+| Vitamine E | (mg-α-ET)[^63] | 5 | – |
 | Vitamine K | (µg) | 12 | – |
 | Zinc | (mg) | 5 | 4 |
 
@@ -1572,8 +1575,8 @@ Annexe 5
 | Vitamines | par 100 kJ | par 100 kcal |  |  |
 |---|---|---|---|---|
 |  | min. | max. | min. | max. |
-| Vitamine A (µg-ER)[^62] | 14 | 43 | 60 | 180 |
-| Vitamine D (µg)[^63] | 0,25 | 0,75 | 1 | 3 |
+| Vitamine A (µg-ER)[^64] | 14 | 43 | 60 | 180 |
+| Vitamine D (µg)[^65] | 0,25 | 0,75 | 1 | 3 |
 
 - 6.3 Les valeurs maximales s’appliquent également en cas d’adjonction de vitamine A ou de vitamine D à d’autres préparations à base de céréales.
 
@@ -1634,7 +1637,7 @@ Annexe 6
 - 5.1 Vitamine C
 - Dans les jus de fruits, les nectars de fruits ou les jus de légumes, la teneur en vitamine C du produit fini ne peut pas être inférieure à 6 mg/100 kJ (25 mg/100 kcal) ou inférieure à 25 mg/100 g.
 - 5.2 Vitamine A
-- Dans les jus de légumes, la teneur en vitamine A du produit fini ne peut pas être inférieure à 25 g ER/100 kJ (100 g ER/100 kcal)[^64]. L’adjonction de vitamine A aux denrées alimentaires pour bébés n’est pas admise.
+- Dans les jus de légumes, la teneur en vitamine A du produit fini ne peut pas être inférieure à 25 g ER/100 kJ (100 g ER/100 kcal)[^66]. L’adjonction de vitamine A aux denrées alimentaires pour bébés n’est pas admise.
 - 5.3 Vitamine D
 - L’adjonction de vitamine D aux denrées alimentaires pour bébés destinées à des nourrissons et des enfants en bas âge n’est pas admise.
 
@@ -1651,7 +1654,7 @@ Annexe 7
 | Acide folique (µg) | 50 |
 | Acide pantothénique (mg) | 1,5 |
 | Biotine (µg) | 10 |
-| Calcium (mg) | 80/180[^65]/100[^66] |
+| Calcium (mg) | 80/180[^67]/100[^68] |
 | Cuivre (µg) | 40 |
 | Fer (mg) | 3 |
 | Iode (µg) | 35 |
@@ -1659,13 +1662,13 @@ Annexe 7
 | Manganèse (mg) | 0,6 |
 | Niacine (mg d’équivalent niacine) | 4,5 |
 | Potassium (mg) | 160 |
-| Vitamine A (µg d’équivalent rétinol) | 180[^67] |
-| Vitamine B<sub>1</sub> (thiamine) (mg) | 0,25/0,5[^68] |
+| Vitamine A (µg d’équivalent rétinol) | 180[^69] |
+| Vitamine B<sub>1</sub> (thiamine) (mg) | 0,25/0,5[^70] |
 | Vitamine B<sub>2</sub> (riboflavine) (mg) | 0,4 |
 | Vitamine B<sub>6</sub> (mg) | 0,35 |
 | Vitamine B<sub>12</sub> (µg) | 0,35 |
-| Vitamine C (mg) | 12,5/25[^69]/125[^70] |
-| Vitamine D (µg) | 3[^71] |
+| Vitamine C (mg) | 12,5/25[^71]/125[^72] |
+| Vitamine D (µg) | 3[^73] |
 | Vitamine E (mg d’équivalent α-tocophérol) | 3 |
 | Zinc (mg) | 2 |
 
@@ -1677,13 +1680,13 @@ Annexe 8
 
 ## Liste A: Produits phytosanitaires interdits
 
-| Dénomination chimique du composé parent de la substance[^72] |
+| Dénomination chimique du composé parent de la substance[^74] |
 |---|
 | – Aldrine– Dieldrine– Disulfoton– Endrine– Fensulfothion– Fentine– Haloxyfop– Heptachlore– Hexachlorbenzène– Nitrofène– Ométhoate– Terbufos |
 
 ## Liste B: Limites maximales de résidus
 
-| Dénomination chimique du composé parent de la substance[^73] | Limite maximale de résidus (mg/kg) |
+| Dénomination chimique du composé parent de la substance[^75] | Limite maximale de résidus (mg/kg) |
 |---|---|
 | Cadusafos | 0,006 |
 | Déméton-S-méthyle Déméton-S-méthylsulfone Oxydéméton-méthyle | 0,006 |
@@ -1702,7 +1705,7 @@ Annexe 9
 Les spécifications portent sur les produits prêts à l’emploi qui sont commercialisés tels quels ou qui doivent être reconstitués selon les instructions du fabricant.
 
 - 1.1 Pour les produits visés à l’art. 24, al. 1, let. a, destinés spécifiquement aux nourrissons, la teneur en vitamines et en minéraux doit être conforme aux données des tableaux sous les ch. 2.1 et 2.2.
-- Les produits destinés aux nourrissons prématurés doivent contenir des teneurs en vitamines, minéraux, ainsi qu’en d’autres micronutriments essentiels, conformes aux recommandations du comité de nutrition de l’European Society for Paediatric Gastroenterology, Hepatology, and Nutrition[^74].
+- Les produits destinés aux nourrissons prématurés doivent contenir des teneurs en vitamines, minéraux, ainsi qu’en d’autres micronutriments essentiels, conformes aux recommandations du comité de nutrition de l’European Society for Paediatric Gastroenterology, Hepatology, and Nutrition[^76].
 - 1.2 Pour les produits visés à l’art. 24, al. 1, let. b, destinés spécifiquement aux nourrissons, la teneur en vitamines et en minéraux doit être conforme aux données des tableaux sous les ch. 2.1 et 2.2; sont réservées les modifications, pour une ou plusieurs de ces substances, rendues nécessaires par la destination du produit.
 - 1.3 Les valeurs maximales des teneurs en vitamines et en sels minéraux des produits visés à l’art. 24, al. 1, let. c, destinés spécifiquement aux nourrissons, ne doivent pas dépasser les teneurs spécifiées aux tableaux sous les ch. 2.1 et 2.2; sont réservées les modifications, pour une ou plusieurs de ces substances, rendues nécessaires par la destination du produit.
 - 1.4 Lorsque cela n’est pas contraire aux exigences imposées par la destination du produit, les denrées alimentaires destinées à des fins médicales spéciales spécifiquement pour les nourrissons se conforment aux dispositions concernant d’autres substances applicables aux préparations pour nourrissons ou aux préparations de suite.
@@ -1719,24 +1722,24 @@ Les spécifications portent sur les produits prêts à l’emploi qui sont comme
 |  | Minimum | Maximum | Minimum | Maximum |
 | Acide pantothénique (mg) | 0,1 | 0,48 | 0,4 | 2 |
 | Biotine (µg) | 0,24 | 4,8 | 1 | 20 |
-| Folate (µg-EFA)[^75] | 3,6 | 11,4 | 15 | 47,6 |
-| Niacine (mg)[^76] | 0,1 | 0,72 | 0,4 | 3 |
+| Folate (µg-EFA)[^77] | 3,6 | 11,4 | 15 | 47,6 |
+| Niacine (mg)[^78] | 0,1 | 0,72 | 0,4 | 3 |
 | Vitamine K (µg) | 0,24 | 6 | 1 | 25 |
-| Vitamine A (µg-ER)[^77] | 16,7 | 43 | 70 | 180 |
+| Vitamine A (µg-ER)[^79] | 16,7 | 43 | 70 | 180 |
 | Vitamine B<sub>1</sub> (thiamine) (µg) | 9,6 | 72 | 40 | 300 |
 | Vitamine B<sub>2</sub> (riboflavine) (µg) | 14,3 | 107 | 60 | 450 |
 | Vitamine B<sub>6</sub> (µg) | 4,8 | 72 | 20 | 300 |
 | Vitamine B<sub>12</sub> (µg) | 0,02 | 0,12 | 0,1 | 0,5 |
 | Vitamine C (mg) | 0,96 | 7,2 | 4 | 30 |
-| Vitamine D (µg)[^78] | 0,48 | 0,72 | 2 | 3 |
-| Vitamine E (mg α-ET)[^79] | 0,14 | 1,2 | 0,6 | 5 |
+| Vitamine D (µg)[^80] | 0,48 | 0,72 | 2 | 3 |
+| Vitamine E (mg α-ET)[^81] | 0,14 | 1,2 | 0,6 | 5 |
 
 ### 2.2 Sels minéraux
 
 | Sels minéraux | Par 100 kJ |  | Par 100 kcal |  |
 |---|---|---|---|---|
 |  | Minimum | Maximum | Minimum | Maximum |
-| Calcium (mg)[^80] | 12 | 60 | 50 | 250 |
+| Calcium (mg)[^82] | 12 | 60 | 50 | 250 |
 | Chlorure (mg) | 14,3 | 38,2 | 60 | 160 |
 | Chrome (µg) | – | 2,4 | – | 10 |
 | Cuivre (µg) | 14,3 | 29 | 60 | 120 |
@@ -1746,7 +1749,7 @@ Les spécifications portent sur les produits prêts à l’emploi qui sont comme
 | Magnésium (mg) | 1,2 | 3,6 | 5 | 15 |
 | Manganèse (µg) | 0,24 | 24 | 1 | 100 |
 | Molybdène (µg) | – | 3,3 | – | 14 |
-| Phosphore (mg)[^81] | 6 | 24 | 25 | 100 |
+| Phosphore (mg)[^83] | 6 | 24 | 25 | 100 |
 | Potassium (mg) | 19,1 | 38,2 | 80 | 160 |
 | Sélénium (µg) | 0,72 | 2 | 3 | 8,6 |
 | Sodium (mg) | 6 | 14,3 | 25 | 60 |
@@ -1761,24 +1764,24 @@ Les spécifications portent sur les produits prêts à l’emploi qui sont comme
 |  | Minimum | Maximum | Minimum | Maximum |
 | Acide pantothénique (mg) | 0,035 | 0,35 | 0,15 | 1,5 |
 | Biotine (µg) | 0,18 | 1,8 | 0,75 | 7,5 |
-| Folate (µg-EFA)[^82] | 2,5 | 12,5 | 10 | 50 |
-| Niacine (mg-EN)[^83] | 0,22 | 0,75 | 0,9 | 3 |
+| Folate (µg-EFA)[^84] | 2,5 | 12,5 | 10 | 50 |
+| Niacine (mg-EN)[^85] | 0,22 | 0,75 | 0,9 | 3 |
 | Vitamine C (mg) | 0,54 | 5,25 | 2,25 | 22 |
 | Vitamine K (µg) | 0,85 | 5 | 3,5 | 20 |
-| Vitamine A (µg-ER)[^84] | 8,4 | 43 | 35 | 180 |
+| Vitamine A (µg-ER)[^86] | 8,4 | 43 | 35 | 180 |
 | Vitamine B<sub>1</sub> (thiamine) (mg) | 0,015 | 0,12 | 0,06 | 0,5 |
 | Vitamine B<sub>2</sub> (riboflavine) (mg) | 0,02 | 0,12 | 0,08 | 0,5 |
 | Vitamine B<sub>6</sub> (mg) | 0,02 | 0,12 | 0,08 | 0,5 |
 | Vitamine B<sub>12</sub> (µg) | 0,017 | 0,17 | 0,07 | 0,7 |
-| Vitamine D (µg)[^85] | 0,12 | 0,65/0,75[^86] | 0,5 | 2,5/3[^87] |
-| Vitamine E (mg α-ET)[^88] | 0,5/g d’acides gras polyinsaturés exprimés sous forme d’acide linoléique, mais en aucun cas inférieur à 0,1 mg par 100 kJ disponibles | 0,75 | 0,5/g d’acides gras polyinsaturés exprimés sous forme d’acide linoléique, mais en aucun cas inférieur à 0,5 mg par 100 kcal disponibles | 3 |
+| Vitamine D (µg)[^87] | 0,12 | 0,65/0,75[^88] | 0,5 | 2,5/3[^89] |
+| Vitamine E (mg α-ET)[^90] | 0,5/g d’acides gras polyinsaturés exprimés sous forme d’acide linoléique, mais en aucun cas inférieur à 0,1 mg par 100 kJ disponibles | 0,75 | 0,5/g d’acides gras polyinsaturés exprimés sous forme d’acide linoléique, mais en aucun cas inférieur à 0,5 mg par 100 kcal disponibles | 3 |
 
 ### 3.2 Sels minéraux
 
 | Sels minéraux | Par 100 kJ |  | Par 100 kcal |  |
 |---|---|---|---|---|
 |  | Minimum | Maximum | Minimum | Maximum |
-| Calcium (mg) | 8,4/12[^89] | 42/60[^90] | 35/50[^91] | 175/250[^92] |
+| Calcium (mg) | 8,4/12[^91] | 42/60[^92] | 35/50[^93] | 175/250[^94] |
 | Chlorure (mg) | 7,2 | 42 | 30 | 175 |
 | Chrome (µg) | 0,3 | 3,6 | 1,25 | 15 |
 | Cuivre (µg) | 15 | 125 | 60 | 500 |
@@ -1811,7 +1814,7 @@ L’apport énergétique des substituts de la ration journalière totale pour co
 - 2.1 L’apport en protéines des substituts de la ration journalière totale pour contrôle du poids n’est pas inférieur à 75 g ni supérieur à 105 g pour la ration journalière totale.
 - 2.2 Aux fins du ch. 2.1, le terme «protéines» se réfère aux protéines dont l’indice d’acides aminés corrigé en fonction de la digestibilité des protéines est de 1,0 par comparaison à celui de la protéine de référence mentionnée dans le tableau ci-dessous:
 
-| Besoins en acides aminés[^93] | en g/100 g protéine |
+| Besoins en acides aminés[^95] | en g/100 g protéine |
 |---|---|
 | Cystéine + méthionine | 2,2 |
 | Histidine | 1,5 |
@@ -1850,18 +1853,18 @@ L’apport en magnésium des substituts de la ration journalière totale pour co
 
 | Substances | Unité | Quantité |
 |---|---|---|
-| Folate | (µg-EFA[^94]) | 330 |
+| Folate | (µg-EFA[^96]) | 330 |
 | Acide pantothénique | (mg) | 5 |
 | Biotine | (µg) | 40 |
-| Niacine | (mg-EN[^95]) | 17 |
-| Vitamine A | (µg-ER[^96]) | 700 |
+| Niacine | (mg-EN[^97]) | 17 |
+| Vitamine A | (µg-ER[^98]) | 700 |
 | Vitamine B<sub>1</sub> (thiamine) | (mg) | 0,8 |
 | Vitamine B<sub>2</sub> (riboflavine) | (mg) | 1,6 |
 | Vitamine B<sub>6</sub> | (mg) | 1,6 |
 | Vitamine B<sub>12</sub> | (µg) | 3 |
 | Vitamine C | (mg) | 110 |
 | Vitamine D | (µg) | 10 |
-| Vitamine E | (mg[^97]) | 10 |
+| Vitamine E | (mg[^99]) | 10 |
 | Vitamine K | (µg) | 70 |
 | Calcium | (mg) | 950 |
 | Chlorure | (mg) | 830 |
@@ -1890,7 +1893,7 @@ L’apport énergétique des substituts de repas pour contrôle du poids est com
 ## 2 Protéines
 
 - 2.1 L’apport énergétique des substituts de repas pour contrôle du poids doit être composé d’au moins 25 % et d’au plus 50 % de protéines.
-- 2.2 L’indice chimique des protéines doit correspondre à l’indice des acides aminés défini par l’Organisation mondiale de la santé[^98]:
+- 2.2 L’indice chimique des protéines doit correspondre à l’indice des acides aminés défini par l’Organisation mondiale de la santé[^100]:
 
 | Acides aminés | en g/100 g de protéine |
 |---|---|
@@ -1915,7 +1918,7 @@ L’apport énergétique des substituts de repas pour contrôle du poids est com
 
 ## 4 Vitamines et sels minéraux
 
-Les substituts de repas pour contrôle du poids doivent contenir, par repas, au moins 30 % des valeurs nutritionnelles de référence des vitamines et sels minéraux spécifiées à l’annexe 10 OIDAI[^99]. Cette exigence ne s’applique pas au fluorure, au chrome, au chlorure ni au molybdène. La quantité de sodium fournie par la denrée alimentaire est au minimum de 172,5 mg par repas. La quantité de potassium fournie par le substitut de repas est au minimum de 500 mg par repas.
+Les substituts de repas pour contrôle du poids doivent contenir, par repas, au moins 30 % des valeurs nutritionnelles de référence des vitamines et sels minéraux spécifiées à l’annexe 10 OIDAI[^101]. Cette exigence ne s’applique pas au fluorure, au chrome, au chlorure ni au molybdène. La quantité de sodium fournie par la denrée alimentaire est au minimum de 172,5 mg par repas. La quantité de potassium fournie par le substitut de repas est au minimum de 500 mg par repas.
 
 Annexe 11
 
@@ -1923,7 +1926,7 @@ Annexe 11
 
 # Vitamines, sels minéraux et autres substances: quantités maximales admises pour les adultes
 
-Les critères de pureté fixés dans l’annexe 4 de l’OAdd<sup>[^100]</sup> s’appliquent. Pour les substances pour lesquelles aucun critère de pureté n’a été défini, les critères de pureté généralement reconnus et recommandés par des organismes internationaux comme l’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO), l’Organisation mondiale de la Santé (OMS) ou des pharmacopées internationales s’appliquent.
+Les critères de pureté fixés dans l’annexe 4 de l’OAdd<sup>[^102]</sup> s’appliquent. Pour les substances pour lesquelles aucun critère de pureté n’a été défini, les critères de pureté généralement reconnus et recommandés par des organismes internationaux comme l’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO), l’Organisation mondiale de la Santé (OMS) ou des pharmacopées internationales s’appliquent.
 
 | Vitamines, sels minéraux et autres substances | Quantités maximales admises pour les adultes par dose journalière recommandée | Avertissements (italique), mention concernant le groupe cible spécifique, conditions d’utilisation |
 |---|---|---|
@@ -1936,7 +1939,7 @@ Les critères de pureté fixés dans l’annexe 4 de l’OAdd<sup>[^100]</sup> s
 |  | dont 10 mg tel qu’acide nicotinique et hexanicotinate d’inositol (somme) |  |
 | Riboflavine (Vitamine B<sub>2</sub>) | aucune |  |
 | Thiamine (Vitamine B<sub>1</sub>) | aucune |  |
-| Vitamine A | 1360 μg[^101] (correspondant à 8,2 mg de β-carotène) | Uniquement comme <br>β-carotène |
+| Vitamine A | 1360 µg[^103] (correspondant à 8,2 mg de β-carotène) | Uniquement comme <br>β-carotène |
 | Vitamine B<sub>6</sub> | 15 mg |  |
 | Vitamine B<sub>12</sub> | aucune |  |
 | Vitamine C | 750 mg |  |
@@ -2043,15 +2046,15 @@ DL-α-tocophérol
 
 D-α-tocophérol
 
-Mélanges de tocophérols[^102]
+Mélanges de tocophérols[^104]
 
 Succinate acide de D-α-tocophérol
 
-Tocotriénol-tocophérol[^103]
+Tocotriénol-tocophérol[^105]
 
 ### 1.4 Vitamine K
 
-Ménaquinone[^104]
+Ménaquinone[^106]
 
 Phylloquinone ou phytoménadione
 
@@ -2405,7 +2408,7 @@ Acide sélénieux
 
 Hydrogénosélénite de sodium
 
-Levure enrichie en sélénium<sup>[^105]</sup>
+Levure enrichie en sélénium<sup>[^107]</sup>
 
 L-sélénométhionine
 
@@ -2561,7 +2564,7 @@ Inositol
 
 Isoflavones (extraits de soja ou de trèfle des prés)
 
-Lactase FCC<sup>[^106]</sup>
+Lactase FCC<sup>[^108]</sup>
 
 Lactulose
 
@@ -2603,7 +2606,7 @@ Annexe 13
 - 3.3
   L’espèce et la souche doivent être caractérisées par des méthodes de biologie moléculaire. En d’autres termes:
   - a. espèce: hybridation ADN-ADN ou analyse des séquences géniques 16SrRNA;
-  - b. souche: Méthode de biologie moléculaire reconnue internationalement telle que les techniques de l’empreinte digitale PFGE[^107] (électrophorèse en gel pulsé) ou RAPD[^108].
+  - b. souche: Méthode de biologie moléculaire reconnue internationalement telle que les techniques de l’empreinte digitale PFGE[^109] (électrophorèse en gel pulsé) ou RAPD[^110].
 
 Annexe 14
 
@@ -2675,80 +2678,82 @@ Annexe 14
 [^29]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 846).
 [^30]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 846).
 [^31]: [RO 2005 5953, 2006 4919, 2007 1065, 2008 961 6035, 2009 1997, 2010 973 4615, 2011 6253, 2013 4919, 2014 405]
-[^32]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 846).
+[^32]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023 (RO 2023 846). Abrogé par le ch. I de l’O de l’OSAV du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 807).
 [^33]: Introduit par le ch. I de l’O de l’OSAV du 2 juin 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 389).
-[^34]: RO 2020 2245
-[^35]: La ménaquinone se présente principalement sous la forme de ménaquinone-7 et, dans une moindre mesure, de ménaquinone-6.
-[^36]: Levures enrichies en sélénium produites par culture en présence de sélénite de sodium comme source de sélénium et dont la teneur en sélénium, sous la forme déshydratée telle que commercialisée, est de 2,5 mg/g au plus. L’espèce prédominante de sélénium organique présente dans la levure est la sélénométhionine, qui constitue entre 60 et 85 % de la totalité du sélénium extrait dans le produit. La teneur en autres composés contenant du sélénium organique, notamment la sélénocystéine, ne peut dépasser 10 % du total du sélénium extrait. Les teneurs en sélénium inorganique n’excèdent normalement pas 1 % du total du sélénium extrait.
-[^37]: Pour les acides aminés utilisés dans les préparations pour nourrissons, les préparations de suite, les préparations à base de céréales et les denrées alimentaires pour bébés, seul le chlorhydrate expressément mentionné peut être utilisé. Pour les acides aminés utilisés dans les denrées alimentaires destinées à des fins médicales spéciales et dans les substituts de la ration journalière totale pour contrôle du poids, s’il y a lieu, le sodium, le calcium, le potassium et les sels de magnésium ainsi que leurs chlorhydrates peuvent être utilisés.
-[^38]: Seule la forme L-cystine peut être utilisée dans les préparations pour nourrissons, les préparations de suite, les préparations à base de céréales et les denrées alimentaires pour bébés.
-[^39]: Teneur totale en phosphore
-[^40]: Teneur totale en phosphore
-[^41]: EFA = équivalents en folates alimentaires: 1 µg EFA = 1 µg de folates alimentaires = 0,6 µg d’acide folique synthétique dans les aliments
-[^42]: Niacine préformée
-[^43]: Vitamine A préformée; ER = équivalent rétinol tout-trans
-[^44]: Sous forme de cholécalciférol ou ergocalciférol, sachant que 10µg = 400 UI de vitamine D
-[^45]: α–ET= d–α–équivalent tocophérol
-[^46]: La concentration totale en nucléotides ne peut pas dépasser 1,2 mg/100 kJ.
-[^47]: La concentration totale en nucléotides ne peut pas dépasser 5 mg/100 kcal.
-[^48]: Teneur totale en phosphore
-[^49]: Teneur totale en phosphore
-[^50]: EFA = équivalents en folates alimentaires: 1 µg EFA = 1 µg de folates alimentaires = 0,6 µg d’acide folique synthétique dans les aliments.
-[^51]: Niacine préformée.
-[^52]: Vitamine A préformée; ER = équivalent rétinol tout-trans.
-[^53]: Sous forme de cholécalciférol ou ergocalciférol, sachant que 10µg = 400 UI de vitamine D.
-[^54]: α–ET= d–α–équivalent tocophérol.
-[^55]: La concentration totale en nucléotides ne peut pas dépasser 1,2 mg/100 kJ.
-[^56]: La concentration totale en nucléotides ne peut pas dépasser 5 mg/100 kcal.
-[^57]: 1 kJ = 0,239 kcal
-[^58]: 1 kJ = 0,239 kcal
-[^59]: EFA = équivalents en folates alimentaires: 1 µg EFA = 1 µg de folates alimentaires = 0,6 µg d’acide folique synthétique dans les aliments.
-[^60]: Vitamine A préformée; ER = équivalent rétinol tout-trans.
-[^61]: α–ET= d–α–équivalent tocophérol.
-[^62]: ER = équivalents rétinol tout-trans
-[^63]: sous forme de cholécalciférol ou d’ergocalciférol dont 10 µg = 400 UI de vitamine D
-[^64]: ER = tous les équivalents trans rétinol
-[^65]: Teneur maximale applicable aux produits visés à l’art. 19, al. 1, let. a et b.
-[^66]: Teneur maximale applicable aux produits visés à l’art. 19, al. 1, let. d.
-[^67]: Conformément aux dispositions des annexes 5 et 6.
-[^68]: Teneur maximale applicable aux préparations à base de céréales.
-[^69]: Teneur maximale applicable aux produits enrichis en fer.
-[^70]: Teneur maximale applicable aux préparations à base de fruits, aux jus de fruits, aux nectars de fruits et aux jus de légumes.
-[^71]: Conformément aux dispositions des annexes 5 et 6.
-[^72]: La définition des résidus (mentionnée entre parenthèses après le composé parent de la substance) s’applique telle qu’elle figure à l’annexe II, III, IV ou V du règlement (CE) no 396/2005 du Parlement européen et du Conseil du 23 février 2005 concernant les limites maximales applicables aux résidus de pesticides présents dans ou sur les denrées alimentaires et les aliments pour animaux d’origine végétale et animale et modifiant la directive 91/414/CEE du Conseil, JO L 70 du 16.3.2005, p. 1; modifié en dernier lieu par le règlement (UE) 2021/590, JO L 125 du 13.4.2021, p. 15.
-[^73]: La définition des résidus (mentionnée entre parenthèses après le composé parent de la substance) s’applique telle qu’elle figure à l’annexe II, III, IV ou V du règlement (CE) no 396/2005 du Parlement européen et du Conseil du 23 février 2005 concernant les limites maximales applicables aux résidus de pesticides présents dans ou sur les denrées alimentaires et les aliments pour animaux d’origine végétale et animale et modifiant la directive 91/414/CEE du Conseil, JO L 70 du 16.3.2005, p. 1; modifié en dernier lieu par le règlement (UE) 2021/590, JO L 125 du 13.4.2021, p. 15.
-[^74]: Enteral nutrient supply for preterm infants A comment of the ESPGHAN Committee on Nutrition, ESPGHAN Committee on Nutrition and invited expert guests: C. Agostoni; Buonocore G, Carnielli VP M. De Curtis, Darmaun D, T. Decsi; M. Domellöf, N.D. Embleton, C. Fusch, Genzel-Boroviczeny O, O. Goulet;Kalhan S.C. S. Kolacek; B. Koletzko, A. Lapillonne, W. Mihatsch, L. Moreno; Neu J, Poindexter B, J. Puntis, Putet G, J.Rigo, Riskin A, Salle B, Sauer P, R. Shamir; H. Szajewska; Thureen P, D. Turck, J.B. van Goudoever, Ziegler E (2010)
-[^75]: EFA = équivalents en folates alimentaires: 1 µg EFA = 1 µg de folates alimentaires = 0,6 µg d’acide folique synthétique dans les aliments.
-[^76]: Niacine préformée.
-[^77]: Vitamine A préformée; ER = équivalent rétinol tout-trans.
-[^78]: Sous forme de cholécalciférol ou ergocalciférol, sachant que 10µg = 400 UI de vitamine D.
-[^79]: α–ET= d–α–équivalent tocophérol.
-[^80]: Le rapport molaire calcium/phosphore disponible n’est ni inférieur à 1 ni supérieur à 2.
-[^81]: Teneur totale en phosphore
-[^82]: EFA = équivalents en folates alimentaires: 1 µg EFA = 1 µg de folates alimentaires = 0,6 µg d’acide folique synthétique dans les aliments.
-[^83]: EN = équivalent niacine
-[^84]: ER = équivalents rétinol tout-trans
-[^85]: Sous forme de cholécalciférol ou ergocalciférol, sachant que 10µg = 400 UI de vitamine D.
-[^86]: Pour les produits destinés aux enfants de 1 à 10 ans.
-[^87]: Pour les produits destinés aux enfants de 1 à 10 ans.
-[^88]: α–ET= d–α–équivalent tocophérol
-[^89]: Pour les produits destinés aux enfants de 1 à 10 ans
-[^90]: Pour les produits destinés aux enfants de 1 à 10 ans
+[^34]: Introduit par le ch. I de l’O de l’OSAV du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 807).
+[^35]: RO 2020 2245
+[^36]: Tel que figurant sur la liste de l’Union des nouveaux aliments établie par le règlement d’exécution (UE) 2017/2470 de la Commission du 20 décembre 2017 établissant la liste de l’Union des nouveaux aliments conformément au règlement (UE) 2015/2283 du Parlement européen et du Conseil relatif aux nouveaux aliments, JO L 351 du 30.12.2017, p. 72; modifié en dernier lieu par le règlement d’exécution (UE) 2024/1037, JO L, 2024/1037, 10.4.2024.
+[^37]: La ménaquinone se présente principalement sous la forme de ménaquinone-7 et, dans une moindre mesure, de ménaquinone-6.
+[^38]: Levures enrichies en sélénium produites par culture en présence de sélénite de sodium comme source de sélénium et dont la teneur en sélénium, sous la forme déshydratée telle que commercialisée, est de 2,5 mg/g au plus. L’espèce prédominante de sélénium organique présente dans la levure est la sélénométhionine, qui constitue entre 60 et 85 % de la totalité du sélénium extrait dans le produit. La teneur en autres composés contenant du sélénium organique, notamment la sélénocystéine, ne peut dépasser 10 % du total du sélénium extrait. Les teneurs en sélénium inorganique n’excèdent normalement pas 1 % du total du sélénium extrait.
+[^39]: Pour les acides aminés utilisés dans les préparations pour nourrissons, les préparations de suite, les préparations à base de céréales et les denrées alimentaires pour bébés, seul le chlorhydrate expressément mentionné peut être utilisé. Pour les acides aminés utilisés dans les denrées alimentaires destinées à des fins médicales spéciales et dans les substituts de la ration journalière totale pour contrôle du poids, s’il y a lieu, le sodium, le calcium, le potassium et les sels de magnésium ainsi que leurs chlorhydrates peuvent être utilisés.
+[^40]: Seule la forme L-cystine peut être utilisée dans les préparations pour nourrissons, les préparations de suite, les préparations à base de céréales et les denrées alimentaires pour bébés.
+[^41]: Teneur totale en phosphore
+[^42]: Teneur totale en phosphore
+[^43]: EFA = équivalents en folates alimentaires: 1 µg EFA = 1 µg de folates alimentaires = 0,6 µg d’acide folique synthétique dans les aliments
+[^44]: Niacine préformée
+[^45]: Vitamine A préformée; ER = équivalent rétinol tout-trans
+[^46]: Sous forme de cholécalciférol ou ergocalciférol, sachant que 10µg = 400 UI de vitamine D
+[^47]: α–ET= d–α–équivalent tocophérol
+[^48]: La concentration totale en nucléotides ne peut pas dépasser 1,2 mg/100 kJ.
+[^49]: La concentration totale en nucléotides ne peut pas dépasser 5 mg/100 kcal.
+[^50]: Teneur totale en phosphore
+[^51]: Teneur totale en phosphore
+[^52]: EFA = équivalents en folates alimentaires: 1 µg EFA = 1 µg de folates alimentaires = 0,6 µg d’acide folique synthétique dans les aliments.
+[^53]: Niacine préformée.
+[^54]: Vitamine A préformée; ER = équivalent rétinol tout-trans.
+[^55]: Sous forme de cholécalciférol ou ergocalciférol, sachant que 10µg = 400 UI de vitamine D.
+[^56]: α–ET= d–α–équivalent tocophérol.
+[^57]: La concentration totale en nucléotides ne peut pas dépasser 1,2 mg/100 kJ.
+[^58]: La concentration totale en nucléotides ne peut pas dépasser 5 mg/100 kcal.
+[^59]: 1 kJ = 0,239 kcal
+[^60]: 1 kJ = 0,239 kcal
+[^61]: EFA = équivalents en folates alimentaires: 1 µg EFA = 1 µg de folates alimentaires = 0,6 µg d’acide folique synthétique dans les aliments.
+[^62]: Vitamine A préformée; ER = équivalent rétinol tout-trans.
+[^63]: α–ET= d–α–équivalent tocophérol.
+[^64]: ER = équivalents rétinol tout-trans
+[^65]: sous forme de cholécalciférol ou d’ergocalciférol dont 10 µg = 400 UI de vitamine D
+[^66]: ER = tous les équivalents trans rétinol
+[^67]: Teneur maximale applicable aux produits visés à l’art. 19, al. 1, let. a et b.
+[^68]: Teneur maximale applicable aux produits visés à l’art. 19, al. 1, let. d.
+[^69]: Conformément aux dispositions des annexes 5 et 6.
+[^70]: Teneur maximale applicable aux préparations à base de céréales.
+[^71]: Teneur maximale applicable aux produits enrichis en fer.
+[^72]: Teneur maximale applicable aux préparations à base de fruits, aux jus de fruits, aux nectars de fruits et aux jus de légumes.
+[^73]: Conformément aux dispositions des annexes 5 et 6.
+[^74]: La définition des résidus (mentionnée entre parenthèses après le composé parent de la substance) s’applique telle qu’elle figure à l’annexe II, III, IV ou V du règlement (CE) no 396/2005 du Parlement européen et du Conseil du 23 février 2005 concernant les limites maximales applicables aux résidus de pesticides présents dans ou sur les denrées alimentaires et les aliments pour animaux d’origine végétale et animale et modifiant la directive 91/414/CEE du Conseil, JO L 70 du 16.3.2005, p. 1; modifié en dernier lieu par le règlement (UE) 2021/590, JO L 125 du 13.4.2021, p. 15.
+[^75]: La définition des résidus (mentionnée entre parenthèses après le composé parent de la substance) s’applique telle qu’elle figure à l’annexe II, III, IV ou V du règlement (CE) no 396/2005 du Parlement européen et du Conseil du 23 février 2005 concernant les limites maximales applicables aux résidus de pesticides présents dans ou sur les denrées alimentaires et les aliments pour animaux d’origine végétale et animale et modifiant la directive 91/414/CEE du Conseil, JO L 70 du 16.3.2005, p. 1; modifié en dernier lieu par le règlement (UE) 2021/590, JO L 125 du 13.4.2021, p. 15.
+[^76]: Enteral nutrient supply for preterm infants A comment of the ESPGHAN Committee on Nutrition, ESPGHAN Committee on Nutrition and invited expert guests: C. Agostoni; Buonocore G, Carnielli VP M. De Curtis, Darmaun D, T. Decsi; M. Domellöf, N.D. Embleton, C. Fusch, Genzel-Boroviczeny O, O. Goulet;Kalhan S.C. S. Kolacek; B. Koletzko, A. Lapillonne, W. Mihatsch, L. Moreno; Neu J, Poindexter B, J. Puntis, Putet G, J.Rigo, Riskin A, Salle B, Sauer P, R. Shamir; H. Szajewska; Thureen P, D. Turck, J.B. van Goudoever, Ziegler E (2010)
+[^77]: EFA = équivalents en folates alimentaires: 1 µg EFA = 1 µg de folates alimentaires = 0,6 µg d’acide folique synthétique dans les aliments.
+[^78]: Niacine préformée.
+[^79]: Vitamine A préformée; ER = équivalent rétinol tout-trans.
+[^80]: Sous forme de cholécalciférol ou ergocalciférol, sachant que 10µg = 400 UI de vitamine D.
+[^81]: α–ET= d–α–équivalent tocophérol.
+[^82]: Le rapport molaire calcium/phosphore disponible n’est ni inférieur à 1 ni supérieur à 2.
+[^83]: Teneur totale en phosphore
+[^84]: EFA = équivalents en folates alimentaires: 1 µg EFA = 1 µg de folates alimentaires = 0,6 µg d’acide folique synthétique dans les aliments.
+[^85]: EN = équivalent niacine
+[^86]: ER = équivalents rétinol tout-trans
+[^87]: Sous forme de cholécalciférol ou ergocalciférol, sachant que 10µg = 400 UI de vitamine D.
+[^88]: Pour les produits destinés aux enfants de 1 à 10 ans.
+[^89]: Pour les produits destinés aux enfants de 1 à 10 ans.
+[^90]: α–ET= d–α–équivalent tocophérol
 [^91]: Pour les produits destinés aux enfants de 1 à 10 ans
 [^92]: Pour les produits destinés aux enfants de 1 à 10 ans
-[^93]: Joint FAO/WHO/UNU Expert Consultation on Protein and Amino Acid Requirements in Human Nutrition (‎2002: Geneva, Switzerland)‎, Food and Agriculture Organization of the United Nations, World Health Organization & United Nations University. (‎2007)‎. Protein and amino acid requirements in human nutrition: report of a joint FAO/WHO/UNU expert consultation. Geneva: World Health Organization. (WHO Technical Report Series, 935, 284 p); le document peut être consulté en anglais à l’adresse suivante: https://apps.who.int/iris/handle/10665/43411?locale-attribute=fr& .
-[^94]: Équivalents en folate alimentaire: 1 µg EFA = 1 µg de folate alimentaire = 0,6 µg d’acide folique dans les substituts de la ration journalière totale pour contrôle du poids
-[^95]: Équivalents niacine
-[^96]: Équivalents rétinol
-[^97]: Activité de la vitamine E pour le RRR-α-tocophérol
-[^98]: Organisation mondiale de la santé. Besoins énergétiques et besoins en protéines: rapport d’une consultation conjointe FAO/OMS/ONU. Genève: Organisation mondiale de la santé, 1985 (OMS, série de rapports techniques, n°724).
-[^99]: RS 817.022.16
-[^100]: RS 817.022.31
-[^101]: Équivalents rétinol, facteur de conversion: β-carotène = 6 x équivalents rétinol
-[^102]: α-tocophérol < 20 %, β-tocophérol < 10 %, γ-tocophérol 50–70 % et δ-tocophérol 10–30 %
-[^103]: Niveaux typiques des différents tocophérols et tocotriénols: – 115 mg/g d’α-tocophérol (101 mg/g minimum); – 5 mg/g de β-tocophérol (< 1 mg/g minimum); – 45 mg/g de γ-tocophérol (25 mg/g minimum); – 12 mg/g de δ-tocophérol (3 mg/g minimum); – 67 mg/g d’α-tocotriénol (30 mg/g minimum); – < 1 mg/g de β-tocotriénol (< 1 mg/g minimum); – 82 mg/g de γ-tocotriénol (45 mg/g minimum); – 5 mg/g de δ-tocotriénol (1 mg/g minimum).
-[^104]: La ménaquinone se présente principalement sous la forme de ménaquinone-7 et, dans une moindre mesure, de ménaquinone-6.
-[^105]: Levures enrichies en sélénium produites par culture en présence de sélénite de sodium comme source de sélénium et dont la teneur en sélénium, sous la forme déshydratée telle que commercialisée, est de 2,5 mg/g au plus. L’espèce prédominante de sélénium organique présente dans la levure est la sélénométhionine, qui constitue entre 60 et 85 % de la totalité du sélénium extrait dans le produit. La teneur en autres composés contenant du sélénium organique, notamment la sélénocystéine, ne peut dépasser 10 % du total du sélénium extrait. Les teneurs en sélénium inorganique n’excèdent normalement pas 1 % du total du sélénium extrait.
-[^106]: FCC = Food Chemicals Codex
-[^107]: PFGE = Pulsed-Field Gel Electrophoresis
-[^108]: RAPD = Random Amplification of Polymorphic DNA
+[^93]: Pour les produits destinés aux enfants de 1 à 10 ans
+[^94]: Pour les produits destinés aux enfants de 1 à 10 ans
+[^95]: Joint FAO/WHO/UNU Expert Consultation on Protein and Amino Acid Requirements in Human Nutrition (‎2002: Geneva, Switzerland)‎, Food and Agriculture Organization of the United Nations, World Health Organization & United Nations University. (‎2007)‎. Protein and amino acid requirements in human nutrition: report of a joint FAO/WHO/UNU expert consultation. Geneva: World Health Organization. (WHO Technical Report Series, 935, 284 p); le document peut être consulté en anglais à l’adresse suivante: https://apps.who.int/iris/handle/10665/43411?locale-attribute=fr& .
+[^96]: Équivalents en folate alimentaire: 1 µg EFA = 1 µg de folate alimentaire = 0,6 µg d’acide folique dans les substituts de la ration journalière totale pour contrôle du poids
+[^97]: Équivalents niacine
+[^98]: Équivalents rétinol
+[^99]: Activité de la vitamine E pour le RRR-α-tocophérol
+[^100]: Organisation mondiale de la santé. Besoins énergétiques et besoins en protéines: rapport d’une consultation conjointe FAO/OMS/ONU. Genève: Organisation mondiale de la santé, 1985 (OMS, série de rapports techniques, n°724).
+[^101]: RS 817.022.16
+[^102]: RS 817.022.31
+[^103]: Équivalents rétinol, facteur de conversion: β-carotène = 6 x équivalents rétinol
+[^104]: α-tocophérol < 20 %, β-tocophérol < 10 %, γ-tocophérol 50–70 % et δ-tocophérol 10–30 %
+[^105]: Niveaux typiques des différents tocophérols et tocotriénols: – 115 mg/g d’α-tocophérol (101 mg/g minimum); – 5 mg/g de β-tocophérol (< 1 mg/g minimum); – 45 mg/g de γ-tocophérol (25 mg/g minimum); – 12 mg/g de δ-tocophérol (3 mg/g minimum); – 67 mg/g d’α-tocotriénol (30 mg/g minimum); – < 1 mg/g de β-tocotriénol (< 1 mg/g minimum); – 82 mg/g de γ-tocotriénol (45 mg/g minimum); – 5 mg/g de δ-tocotriénol (1 mg/g minimum).
+[^106]: La ménaquinone se présente principalement sous la forme de ménaquinone-7 et, dans une moindre mesure, de ménaquinone-6.
+[^107]: Levures enrichies en sélénium produites par culture en présence de sélénite de sodium comme source de sélénium et dont la teneur en sélénium, sous la forme déshydratée telle que commercialisée, est de 2,5 mg/g au plus. L’espèce prédominante de sélénium organique présente dans la levure est la sélénométhionine, qui constitue entre 60 et 85 % de la totalité du sélénium extrait dans le produit. La teneur en autres composés contenant du sélénium organique, notamment la sélénocystéine, ne peut dépasser 10 % du total du sélénium extrait. Les teneurs en sélénium inorganique n’excèdent normalement pas 1 % du total du sélénium extrait.
+[^108]: FCC = Food Chemicals Codex
+[^109]: PFGE = Pulsed-Field Gel Electrophoresis
+[^110]: RAPD = Random Amplification of Polymorphic DNA

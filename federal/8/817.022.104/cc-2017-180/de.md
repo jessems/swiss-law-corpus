@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/180"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Lebensmittel für Personen mit besonderem Ernährungsbedarf (VLBE)"
 short: "VLBE"
 lang: "de"
-version: "2025-08-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20250814/de/xml/fedlex-data-admin-ch-eli-cc-2017-180-20250814-de-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2017-180-20260101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über Lebensmittel für Personen<br>mit besonderem Ernähr
 
 (VLBE)
 
-vom 16. Dezember 2016 (Stand am 14. August 2025)
+vom 16. Dezember 2016 (Stand am 1. Januar 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -134,7 +134,7 @@ Zulässig sind zudem:
 Nicht zulässig sind:
 
 - a. das Kennzeichnen von Säuglingsanfangsnahrung in einer Weise, die vom Stillen abhalten könnte;
-- b. Bilder von Säuglingen, andere Bilder oder eine Wortlaut, die den Gebrauch dieser Nahrung idealisieren könnten;
+- b. Bilder von Säuglingen, andere Bilder oder Wortlaute, die den Gebrauch dieser Nahrung idealisieren könnten;
 - c. die Verwendung von Begriffen wie «humanisiert», «maternisiert» oder «adaptiert».
 
 <sup>6</sup> Die Kennzeichnung muss gewährleisten, dass Säuglingsanfangsnahrung eindeutig von Folgenahrungen unterschieden werden kann und jede Verwechslungsgefahr ausgeschlossen ist, insbesondere durch Text, Bilder und verwendete Farben.
@@ -671,19 +671,21 @@ Die Verordnung des EDI vom 23. November 2005[^29] über Speziallebensmittel wird
 
 <sup>2</sup> Der Hinweis nach Artikel 8 Absatz 4 Buchstabe d darf nur für Säuglingsanfangsnahrung verwendet werden, die vor dem 22. Februar 2025 in Verkehr gebracht wird.
 
-###### Art. 43a[^30] Übergangsbestimmung zur Änderung vom 8. Dezember 2023
-
-Lebensmittel für Personen mit besonderem Ernährungsbedarf, die der Änderung vom 8. Dezember 2023 dieser Verordnung nicht entsprechen, dürfen noch bis zum 31. Januar 2025 nach bisherigem Recht hergestellt, eingeführt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände nach bisherigem Recht an Konsumentinnen und Konsumenten abgegeben werden.
+###### Art. 43a[^30]
 
 ###### Art. 43b[^31] Übergangsbestimmung zur Änderung vom 2. Juni 2025
 
 Lebensmittel für Personen mit besonderem Ernährungsbedarf, die der Änderung vom 2. Juni 2025 dieser Verordnung nicht entsprechen, dürfen noch bis zum 30. Juni 2026 nach bisherigem Recht hergestellt, eingeführt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände nach bisherigem Recht an Konsumentinnen und Konsumenten abgegeben werden.
 
+###### Art. 43c[^32] Übergangsbestimmung zur Änderung vom 26. November 2025
+
+Lebensmittel für Personen mit besonderem Ernährungsbedarf, die der Änderung vom 26. November 2025 dieser Verordnung nicht entsprechen, dürfen noch bis zum 31. Dezember 2026 nach bisherigem Recht hergestellt, eingeführt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände nach bisherigem Recht an Konsumentinnen und Konsumenten abgegeben werden.
+
 ###### Art. 44 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
-# Übergangsbestimmung zur Änderung vom 27. Mai 2020[^32]
+# Übergangsbestimmung zur Änderung vom 27. Mai 2020[^33]
 
 Lebensmittel für Personen mit besonderem Ernährungsbedarf, die der Änderung vom 27. Mai 2020 dieser Verordnung nicht entsprechen, dürfen noch bis zum 30. Juni 2022 nach bisherigem Recht hergestellt, eingeführt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände nach bisherigem Recht an Konsumentinnen und Konsumenten abgegeben werden.
 
@@ -699,6 +701,7 @@ Anhang 1
 | Vitamine |  |  |  |  |  |  |
 | Biotin | D-Biotin | x | x | x | x | x |
 | Folat | Calcium-L-methylfolat |  |  | x | x | x |
+|  | Mononatriumsalz der L-5-Methyltetrahydrofolsäure[^34] | x | x | x | x | x |
 | Folsäure | Folsäure oder Pteroylmonoglutaminsäure | x | x | x | x | x |
 |  | Calcium-L-methylfolat | x | x | x | x | x |
 | Niacin | Nicotinamid | x | x | x | x | x |
@@ -733,7 +736,7 @@ Anhang 1
 |  | D-α-Tocopherylsäuresuccinat |  |  | x | x | x |
 |  | DL-α-Tocopherol | x | x | x | x | x |
 |  | DL-α-Tocopherylacetat | x | x | x | x | x |
-| Vitamin K | Menachinon<sup>[^33]</sup> |  |  | x | x | x |
+| Vitamin K | Menachinon<sup>[^35]</sup> |  |  | x | x | x |
 |  | Phyllochinon oder Phytomenadion | x | x | x | x | x |
 | Mineralstoffe |  |  |  |  |  |  |
 | Bor | Borsäure |  |  | x | x | x |
@@ -828,7 +831,7 @@ Anhang 1
 | Selen | Natriumhydrogenselenit |  |  | x | x | x |
 |  | Natriumselenat | x |  | x | x | x |
 |  | Natriumselenit | x |  | x | x | x |
-|  | Selenangereicherte Hefe[^34] |  |  | x | x | x |
+|  | Selenangereicherte Hefe[^36] |  |  | x | x | x |
 | Zink | Zinkacetat | x | x | x | x | x |
 |  | Zinkbisglycinat |  |  | x | x | x |
 |  | Zinkcarbonat |  |  | x | x | x |
@@ -839,7 +842,7 @@ Anhang 1
 |  | Zinkoxid | x | x | x | x | x |
 |  | Zinksulfat | x | x | x | x | x |
 | Aminosäuren |  |  |  |  |  |  |
-| Aminosäuren<sup>[^35]</sup> | Cystin<sup>[^36]</sup> | x und sein Hydrochlorid | x und sein Hydrochlorid | x | x | x |
+| Aminosäuren<sup>[^37]</sup> | Cystin<sup>[^38]</sup> | x und sein Hydrochlorid | x und sein Hydrochlorid | x | x | x |
 |  | Glycin |  |  | x |  |  |
 |  | L-Alanin |  | – | x | x | x |
 |  | L-Arginin | x und sein Hydrochlorid | x und sein Hydrochlorid | x | x | x |
@@ -1122,7 +1125,7 @@ Wird der Säuglingsanfangsnahrung Taurin zugesetzt, so darf der Gehalt nicht üb
 | Mangan (µg) | 0,24 | 24 | 1 | 100 |
 | Molybdän (µg) | – | 3,3 | – | 14 |
 | Natrium (mg) | 6 | 14,3 | 25 | 60 |
-| Phosphor (mg)[^37] | 6 | 21,5 | 25 | 90 |
+| Phosphor (mg)[^39] | 6 | 21,5 | 25 | 90 |
 | Selen (µg) | 0,72 | 2 | 3 | 8,6 |
 | Zink (mg) | 0,12 | 0,24 | 0,5 | 1 |
 
@@ -1134,7 +1137,7 @@ Wird der Säuglingsanfangsnahrung Taurin zugesetzt, so darf der Gehalt nicht üb
 |---|---|---|---|---|
 |  | Mindestens | Höchstens | Mindestens | Höchstens |
 | Eisen (mg) | 0,11 | 0,48 | 0,45 | 2 |
-| Phosphor (mg)[^38] Zink (mg) | 7,2 0,18 | 24 0,3 | 30 0,75 | 100 1,25 |
+| Phosphor (mg)[^40] Zink (mg) | 7,2 0,18 | 24 0,3 | 30 0,75 | 100 1,25 |
 
 - Das molare Verhältnis zwischen Kalzium und verwertbarem Phosphor beträgt mindestens 1,0 und höchstens 2,0. Die Menge des verwertbaren Phosphors in Säuglingsanfangsnahrungen aus Sojaproteinhydrolysaten beträgt 70 Prozent des Gesamtphosphorgehaltes.
 
@@ -1144,24 +1147,24 @@ Wird der Säuglingsanfangsnahrung Taurin zugesetzt, so darf der Gehalt nicht üb
 |---|---|---|---|---|
 |  | Mindestens | Höchstens | Mindestens | Höchstens |
 | Biotin (µg) | 0,24 | 1,8 | 1 | 7,5 |
-| Folat (µg-DFE)[^39] | 3,6 | 11,4 | 15 | 47,6 |
-| Niacin (mg)[^40] | 0,10 | 0,36 | 0,4 | 1,5 |
+| Folat (µg-DFE)[^41] | 3,6 | 11,4 | 15 | 47,6 |
+| Niacin (mg)[^42] | 0,10 | 0,36 | 0,4 | 1,5 |
 | Pantothensäure (mg) | 0,10 | 0,48 | 0,4 | 2 |
-| Vitamin A (µg-RE)[^41] | 16,7 | 27,2 | 70 | 114 |
+| Vitamin A (µg-RE)[^43] | 16,7 | 27,2 | 70 | 114 |
 | Vitamin B<sub>1</sub> (Thiamin) (µg) | 9,60 | 72 | 40 | 300 |
 | Vitamin B<sub>2</sub> (Riboflavin) (µg) | 14,30 | 95,6 | 60 | 400 |
 | Vitamin B<sub>6</sub> (µg) | 4,8 | 41,8 | 20 | 175 |
 | Vitamin B<sub>12</sub> (µg) | 0,02 | 0,12 | 0,1 | 0,5 |
 | Vitamin C (mg) | 0,96 | 7,2 | 4 | 30 |
-| Vitamin D (µg)[^42] | 0,48 | 0,6 | 2 | 2,5 |
-| Vitamin E (mg-á-TE)[^43] | 0,14 | 1,2 | 0,6 | 5 |
+| Vitamin D (µg)[^44] | 0,48 | 0,6 | 2 | 2,5 |
+| Vitamin E (mg-á-TE)[^45] | 0,14 | 1,2 | 0,6 | 5 |
 | Vitamin K (µg) | 0,24 | 6 | 1 | 25 |
 
 ## 12 Nukleotide
 
 - Folgende Nukleotide können verwendet werden:
 
-| Nukleotide | Höchstwert<sup>[^44]</sup> | Höchstwert<sup>[^45]</sup> |
+| Nukleotide | Höchstwert<sup>[^46]</sup> | Höchstwert<sup>[^47]</sup> |
 |---|---|---|
 |  | (mg/100 kJ) | (mg/100 kcal) |
 | Adenosin-5’monophosphat | 0,36 | 1,50 |
@@ -1378,7 +1381,7 @@ Anhang 3
 | Mangan (µg) | 0,24 | 24 | 1 | 100 |
 | Molybdän (µg) | – | 3,3 | – | 14 |
 | Natrium (mg) | 6 | 14,3 | 25 | 60 |
-| Phosphor (mg)[^46] | 6 | 21,5 | 25 | 90 |
+| Phosphor (mg)[^48] | 6 | 21,5 | 25 | 90 |
 | Selen (µg) | 0,72 | 2 | 3 | 8,6 |
 | Zink (mg) | 0,12 | 0,24 | 0,5 | 1 |
 
@@ -1390,7 +1393,7 @@ Anhang 3
 |---|---|---|---|---|
 |  | Mindestens | Höchstens | Mindestens | Höchstens |
 | Eisen (mg) | 0,22 | 0,6 | 0,9 | 2,5 |
-| Phosphor (mg)[^47] Zink (mg) | 7,2 0,18 | 24 0,3 | 30 0,75 | 100 1,25 |
+| Phosphor (mg)[^49] Zink (mg) | 7,2 0,18 | 24 0,3 | 30 0,75 | 100 1,25 |
 
 - Das molare Verhältnis zwischen Kalzium und verwertbarem Phosphor beträgt mindestens 1,0 und höchstens 2,0. Die Menge des verwertbaren Phosphors in Säuglingsanfangsnahrungen aus Sojaproteinhydrolysaten beträgt 70 Prozent des Gesamtphosphorgehaltes.
 
@@ -1400,24 +1403,24 @@ Anhang 3
 |---|---|---|---|---|
 |  | Mindestens | Höchstens | Mindestens | Höchstens |
 | Biotin (µg) | 0,24 | 1,8 | 1 | 7,5 |
-| Folat (µg-DFE)[^48] | 3,6 | 11,4 | 15 | 47,6 |
-| Niacin (mg)[^49] | 0,1 | 0,36 | 0,4 | 1,5 |
+| Folat (µg-DFE)[^50] | 3,6 | 11,4 | 15 | 47,6 |
+| Niacin (mg)[^51] | 0,1 | 0,36 | 0,4 | 1,5 |
 | Pantothensäure (mg) | 0,1 | 0,48 | 0,4 | 2 |
-| Vitamin A (µg-RE)[^50] | 16,7 | 27,2 | 70 | 114 |
+| Vitamin A (µg-RE)[^52] | 16,7 | 27,2 | 70 | 114 |
 | Vitamin B<sub>1</sub> (Thiamin) (µg) | 9,6 | 72 | 40 | 300 |
 | Vitamin B<sub>2</sub> (Riboflavin) (µg) | 14,3 | 95,6 | 60 | 400 |
 | Vitamin B<sub>6</sub> (µg) | 4,8 | 41,8 | 20 | 175 |
 | Vitamin B<sub>12</sub> (µg) | 0,02 | 0,12 | 0,1 | 0,5 |
 | Vitamin C (mg) | 0,96 | 7,2 | 4 | 30 |
-| Vitamin D (µg)[^51] | 0,48 | 0,72 | 2 | 3 |
-| Vitamin E (mg-α-TE)[^52] | 0,14 | 1,2 | 0,6 | 5 |
+| Vitamin D (µg)[^53] | 0,48 | 0,72 | 2 | 3 |
+| Vitamin E (mg-α-TE)[^54] | 0,14 | 1,2 | 0,6 | 5 |
 | Vitamin K (µg) | 0,24 | 6 | 1 | 25 |
 
 ## 10 Nukleotide
 
 - Folgende Nukleotide können verwendet werden:
 
-| Nukleotide | Höchstwert<sup>[^53]</sup> | Höchstwert<sup>[^54]</sup> |
+| Nukleotide | Höchstwert<sup>[^55]</sup> | Höchstwert<sup>[^56]</sup> |
 |---|---|---|
 |  | (mg/100 kJ) | (mg/100 kcal) |
 | Adenosin-5’monophosphat | 0,36 | 1,50 |
@@ -1439,7 +1442,7 @@ Für die Anhänge 2 Ziffer 2 und 3 Ziffer 2 dient Muttermilch unter den in den B
 
 | Aminosäuren | Säuglingsanfangsnahrung und Folgenahrung |  |
 |---|---|---|
-|  | mg/100 kJ[^55] | mg/100 kcal |
+|  | mg/100 kJ[^57] | mg/100 kcal |
 | Arginin | – | – |
 | Cystein | 9 | 38 |
 | Histidin | 10 | 40 |
@@ -1458,7 +1461,7 @@ Für die Anhänge 2 Ziffer 2 und 3 Ziffer 2 dient Muttermilch unter den in den B
 
 | Aminosäuren | Säuglingsanfangsnahrung und Folgenahrung |  |
 |---|---|---|
-|  | mg/100 kJ[^56] | mg/100 kcal |
+|  | mg/100 kJ[^58] | mg/100 kcal |
 | Arginin | 16 | 69 |
 | Cystein | 6 | 24 |
 | Histidin | 11 | 45 |
@@ -1484,7 +1487,7 @@ Anhang 4
 | Biotin | (µg) | 10 | – |
 | Chlorid | (mg) | 500 | – |
 | Eisen | (mg) | 8 | 6 |
-| Folat | (µg-DFE)[^57] | 125 | 100 |
+| Folat | (µg-DFE)[^59] | 125 | 100 |
 | Jod | (µg) | 80 | 70 |
 | Kalium | (mg) | 1000 | – |
 | Kalzium | (mg) | 550 | 400 |
@@ -1496,14 +1499,14 @@ Anhang 4
 | Pantothensäure | (mg) | 3 | – |
 | Phosphor | (mg) | 550 | – |
 | Selen | (µg) | 20 | 10 |
-| Vitamin A | (µg-RE)[^58] | 400 | 400 |
+| Vitamin A | (µg-RE)[^60] | 400 | 400 |
 | Vitamin B<sub>1</sub> (Thiamin) | (mg) | 0,5 | 0,5 |
 | Vitamin B<sub>2</sub> (Riboflavin) | (mg) | 0,7 | 0,8 |
 | Vitamin B<sub>6</sub> | (mg) | 0,7 | 0,7 |
 | Vitamin B<sub>12</sub> | (µg) | 0,8 | 0,7 |
 | Vitamin C | (mg) | 45 | 25 |
 | Vitamin D | (µg) | 7 | 10 |
-| Vitamin E | (mg-α-TE)[^59] | 5 | – |
+| Vitamin E | (mg-α-TE)[^61] | 5 | – |
 | Vitamin K | (µg) | 12 | – |
 | Zink | (mg) | 5 | 4 |
 
@@ -1573,8 +1576,8 @@ Anhang 5
 | Vitamine | je 100 kJ | je 100 kcal |  |  |
 |---|---|---|---|---|
 |  | min. | max. | min. | max. |
-| Vitamin A (µg RE)[^60] | 14 | 43 | 60 | 180 |
-| Vitamin D (µg)[^61] | 0,25 | 0,75 | 1 | 3 |
+| Vitamin A (µg RE)[^62] | 14 | 43 | 60 | 180 |
+| Vitamin D (µg)[^63] | 0,25 | 0,75 | 1 | 3 |
 
 - 6.3 Die Höchstwerte gelten auch, wenn Vitamin A oder Vitamin D anderer Getreidebeikost zugesetzt wird.
 
@@ -1635,7 +1638,7 @@ Anhang 6
 - 5.1 Vitamin C
 - Bei Fruchtsaft, Fruchtnektar oder Gemüsesaft muss der Gehalt an Vitamin C des Fertigprodukts mindestens 6 mg/100 kJ (25 mg/100 kcal) oder 25 mg/ 100 g betragen.
 - 5.2 Vitamin A
-- Bei Gemüsesaft muss der Gehalt an Vitamin A des Fertigprodukts mindestens 25 µg RE/100 kJ (100 µg RE/100 kcal)[^62] betragen. Anderer Beikost darf Vitamin A nicht zugesetzt werden.
+- Bei Gemüsesaft muss der Gehalt an Vitamin A des Fertigprodukts mindestens 25 µg RE/100 kJ (100 µg RE/100 kcal)[^64] betragen. Anderer Beikost darf Vitamin A nicht zugesetzt werden.
 - 5.3 Vitamin D
 - Vitamin D darf Beikost nicht zugesetzt werden.
 
@@ -1654,19 +1657,19 @@ Anhang 7
 | Folsäure (µg) | 50 |
 | Jod (µg) | 35 |
 | Kalium (mg) | 160 |
-| Kalzium (mg) | 80/180[^63]/100[^64] |
+| Kalzium (mg) | 80/180[^65]/100[^66] |
 | Kupfer (µg) | 40 |
 | Magnesium (mg) | 40 |
 | Mangan (mg) | 0,6 |
 | Niacin (mg NE) | 4,5 |
 | Pantothensäure (mg) | 1,5 |
-| Vitamin A (µg RE) | 180[^65] |
-| Vitamin B<sub>1</sub> (Thiamin) (mg) | 0,25/0,5[^66] |
+| Vitamin A (µg RE) | 180[^67] |
+| Vitamin B<sub>1</sub> (Thiamin) (mg) | 0,25/0,5[^68] |
 | Vitamin B<sub>2</sub> (Riboflavin) (mg) | 0,4 |
 | Vitamin B<sub>6</sub> (mg) | 0,35 |
 | Vitamin B<sub>12</sub> (µg) | 0,35 |
-| Vitamin C (mg) | 12,5/25[^67]/125[^68] |
-| Vitamin D (µg) | 3[^69] |
+| Vitamin C (mg) | 12,5/25[^69]/125[^70] |
+| Vitamin D (µg) | 3[^71] |
 | Vitamin E (mg α-TE) | 3 |
 | Zink (mg) | 2 |
 
@@ -1678,13 +1681,13 @@ Anhang 8
 
 ## Liste A: Verbotene Pflanzenschutzmittel
 
-| Chemische Bezeichnung der Ausgangsverbindung des Stoffes[^70] |
+| Chemische Bezeichnung der Ausgangsverbindung des Stoffes[^72] |
 |---|
 | – Aldrin– Dieldrin– Disulfoton– Endrin– Fensulfothion– Fentin– Haloxyfop– Heptachlor– Hexachlorbenzen– Nitrofen– Omethoat– Terbufos |
 
 ## Liste B: Rückstandshöchstgehalte
 
-| Chemische Bezeichnung der Ausgangsverbindung des Stoffes[^71] | Rückstandshöchstgehalt (mg/kg) |
+| Chemische Bezeichnung der Ausgangsverbindung des Stoffes[^73] | Rückstandshöchstgehalt (mg/kg) |
 |---|---|
 | Cadusafos | 0,006 |
 | Demeton-S-methyl Demeton-S-methylsulfon Oxydemethon-methyl | 0,006 |
@@ -1703,7 +1706,7 @@ Anhang 9
 Die Spezifikationen beziehen sich auf das gebrauchsfertige Erzeugnis, sei es als solches im Handel oder nach den Anweisungen der Herstellerin oder des Herstellers zubereitet.
 
 - 1.1 Erzeugnisse nach Artikel 24 Absatz 1 Buchstabe a, die eigens für Säuglinge bestimmt sind, enthalten Vitamine und Mineralstoffe nach den Tabellen 2.1 und 2.2.
-- Die Erzeugnisse für Frühgeborene müssen Vitamine, Mineralstoffe und andere essenzielle Mikronährstoffe gemäss den Empfehlungen der Ernährungskommission der European Society for Paediatric Gastroenterology, Hepatology, and Nutrition[^72] enthalten.
+- Die Erzeugnisse für Frühgeborene müssen Vitamine, Mineralstoffe und andere essenzielle Mikronährstoffe gemäss den Empfehlungen der Ernährungskommission der European Society for Paediatric Gastroenterology, Hepatology, and Nutrition[^74] enthalten.
 - 1.2 Erzeugnisse nach Artikel 24 Absatz 1 Buchstabe b, die eigens für Säuglinge bestimmt sind, enthalten Vitamine und Mineralstoffe nach den Tabellen unter den Ziffern 2.1 und 2.2; vorbehalten bleiben Änderungen hinsichtlich eines oder mehrerer dieser Stoffe, sofern sie aufgrund der Zweckbestimmung des Erzeugnisses erforderlich sind.
 - 1.3 Vitamine und Mineralstoffe dürfen in Erzeugnissen nach Artikel 24 Absatz 1 Buchstabe c, die eigens für Säuglinge bestimmt sind, nicht in höheren als den in den Tabellen unter den Ziffern 2.1 und 2.2 angegebenen Höchstmengen enthalten sein; vorbehalten bleiben Änderungen hinsichtlich eines oder mehrerer dieser Stoffe, sofern sie aufgrund der Zweckbestimmung des Erzeugnisses erforderlich sind.
 - 1.4 Sofern dies nicht den aus der Zweckbestimmung resultierenden Erfordernissen zuwiderläuft, sind Lebensmittel für besondere medizinische Zwecke, die eigens für Säuglinge bestimmt sind, mit den Vorschriften über andere Stoffe konform, die für Säuglingsanfangsnahrung oder Folgenahrung gelten.
@@ -1719,17 +1722,17 @@ Die Spezifikationen beziehen sich auf das gebrauchsfertige Erzeugnis, sei es als
 |---|---|---|---|---|---|
 |  | Minimum | Maximum |  | Minimum | Maximum |
 | Biotin (µg) | 0,24 | 4,8 |  | 1 | 20 |
-| Folat (µg-DFE)[^73] | 3,6 | 11,4 |  | 15 | 47,6 |
-| Niacin (mg)[^74] | 0,1 | 0,72 |  | 0,4 | 3 |
+| Folat (µg-DFE)[^75] | 3,6 | 11,4 |  | 15 | 47,6 |
+| Niacin (mg)[^76] | 0,1 | 0,72 |  | 0,4 | 3 |
 | Pantothensäure (mg) | 0,1 | 0,48 |  | 0,4 | 2 |
-| Vitamin A (µg-RE)[^75] | 16,7 | 43 |  | 70 | 180 |
+| Vitamin A (µg-RE)[^77] | 16,7 | 43 |  | 70 | 180 |
 | Vitamin B<sub>1</sub> (Thiamin) (µg) | 9,6 | 72 |  | 40 | 300 |
 | Vitamin B<sub>2</sub> (Riboflavin) (µg) | 14,3 | 107 |  | 60 | 450 |
 | Vitamin B<sub>6</sub> (µg) | 4,8 | 72 |  | 20 | 300 |
 | Vitamin B<sub>12</sub> (µg) | 0,02 | 0,12 |  | 0,1 | 0,5 |
 | Vitamin C (mg) | 0,96 | 7,2 |  | 4 | 30 |
-| Vitamin D (µg)[^76] | 0,48 | 0,72 |  | 2 | 3 |
-| Vitamin E <br>(mg α-TE)[^77] | 0,14 | 1,2 |  | 0,6 | 5 |
+| Vitamin D (µg)[^78] | 0,48 | 0,72 |  | 2 | 3 |
+| Vitamin E <br>(mg α-TE)[^79] | 0,14 | 1,2 |  | 0,6 | 5 |
 | Vitamin K (µg) | 0,24 | 6 |  | 1 | 25 |
 
 ### 2.2 Mineralstoffe
@@ -1743,13 +1746,13 @@ Die Spezifikationen beziehen sich auf das gebrauchsfertige Erzeugnis, sei es als
 | Fluorid (µg) | – | 47,8 |  | – | 200 |
 | Jod (µg) | 3,6 | 8,4 |  | 15 | 35 |
 | Kalium (mg) | 19,1 | 38,2 |  | 80 | 160 |
-| Kalzium (mg)[^78] | 12 | 60 |  | 50 | 250 |
+| Kalzium (mg)[^80] | 12 | 60 |  | 50 | 250 |
 | Kupfer (µg) | 14,3 | 29 |  | 60 | 120 |
 | Magnesium (mg) | 1,2 | 3,6 |  | 5 | 15 |
 | Mangan (µg) | 0,24 | 24 |  | 1 | 100 |
 | Molybdän (µg) | – | 3,3 |  | – | 14 |
 | Natrium (mg) | 6 | 14,3 |  | 25 | 60 |
-| Phosphor (mg)[^79] | 6 | 24 |  | 25 | 100 |
+| Phosphor (mg)[^81] | 6 | 24 |  | 25 | 100 |
 | Selen (µg) | 0,72 | 2 |  | 3 | 8,6 |
 | Zink (mg) | 0,12 | 0,6 |  | 0,5 | 2,4 |
 
@@ -1761,17 +1764,17 @@ Die Spezifikationen beziehen sich auf das gebrauchsfertige Erzeugnis, sei es als
 |---|---|---|---|---|---|
 |  | Minimum | Maximum |  | Minimum | Maximum |
 | Biotin (µg) | 0,18 | 1,8 |  | 0,75 | 7,5 |
-| Folat (µg-DFE)[^80] | 2,5 | 12,5 |  | 10 | 50 |
-| Niacin (mg NE)[^81] | 0,22 | 0,75 |  | 0,9 | 3 |
+| Folat (µg-DFE)[^82] | 2,5 | 12,5 |  | 10 | 50 |
+| Niacin (mg NE)[^83] | 0,22 | 0,75 |  | 0,9 | 3 |
 | Pantothensäure (mg) | 0,035 | 0,35 |  | 0,15 | 1,5 |
-| Vitamin A (µg RE)[^82] | 8,4 | 43 |  | 35 | 180 |
+| Vitamin A (µg RE)[^84] | 8,4 | 43 |  | 35 | 180 |
 | Vitamin B<sub>1</sub> (Thiamin) (mg) | 0,015 | 0,12 |  | 0,06 | 0,5 |
 | Vitamin B<sub>2</sub><br>(Riboflavin) (mg) | 0,02 | 0,12 |  | 0,08 | 0,5 |
 | Vitamin B<sub>6</sub> (mg) | 0,02 | 0,12 |  | 0,08 | 0,5 |
 | Vitamin B<sub>12</sub> (µg) | 0,017 | 0,17 |  | 0,07 | 0,7 |
 | Vitamin C (mg) | 0,54 | 5,25 |  | 2,25 | 22 |
-| Vitamin D (µg)[^83] | 0,12 | 0,65/0,75[^84] |  | 0,5 | 2,5/3[^85] |
-| Vitamin E (mg α-TE)[^86] | 0,5/g mehrfach ungesättigte Fettsäuren, ausgedrückt als Linolsäure, keinesfalls jedoch weniger als 0,1 mg pro 100 verwertbare kJ | 0,75 |  | 0,5/g mehrfach ungesättigte Fettsäuren, ausgedrückt als Linolsäure, keinesfalls jedoch weniger als 0,5 mg pro 100 verwertbare kcal | 3 |
+| Vitamin D (µg)[^85] | 0,12 | 0,65/0,75[^86] |  | 0,5 | 2,5/3[^87] |
+| Vitamin E (mg α-TE)[^88] | 0,5/g mehrfach ungesättigte Fettsäuren, ausgedrückt als Linolsäure, keinesfalls jedoch weniger als 0,1 mg pro 100 verwertbare kJ | 0,75 |  | 0,5/g mehrfach ungesättigte Fettsäuren, ausgedrückt als Linolsäure, keinesfalls jedoch weniger als 0,5 mg pro 100 verwertbare kcal | 3 |
 | Vitamin K (µg) | 0,85 | 5 |  | 3,5 | 20 |
 
 ### 3.2 Mineralstoffe
@@ -1785,7 +1788,7 @@ Die Spezifikationen beziehen sich auf das gebrauchsfertige Erzeugnis, sei es als
 | Fluorid (mg) | – | 0,05 |  | – | 0,2 |
 | Jod (µg) | 1,55 | 8,4 |  | 6,5 | 35 |
 | Kalium (mg) | 19 | 70 |  | 80 | 295 |
-| Kalzium (mg) | 8,4/12[^87] | 42/60[^88] |  | 35/50[^89] | 175/250[^90] |
+| Kalzium (mg) | 8,4/12[^89] | 42/60[^90] |  | 35/50[^91] | 175/250[^92] |
 | Kupfer (µg) | 15 | 125 |  | 60 | 500 |
 | Magnesium (mg) | 1,8 | 6 |  | 7,5 | 25 |
 | Mangan (mg) | 0,012 | 0,12 |  | 0,05 | 0,5 |
@@ -1812,7 +1815,7 @@ Der Energiewert einer Tagesration für gewichtskontrollierende Ernährung darf p
 - 2.1 Das in Tagesrationen für gewichtskontrollierende Ernährung enthaltene Protein darf pro Tagesration nicht weniger als 75 g betragen und 105 g nicht übersteigen.
 - 2.2 Für die Zwecke von Ziffer 2.1 ist «Protein» definiert als Protein, dessen um die Proteinverdaulichkeit berichtigter Aminosäureindex im Vergleich mit dem Referenzprotein gemäss untenstehender Tabelle bei 1,0 liegt:
 
-| Anforderungsschema für Aminosäuren[^91] | g/100 g Protein |
+| Anforderungsschema für Aminosäuren[^93] | g/100 g Protein |
 |---|---|
 | Cystein + Methionin | 2,2 |
 | Histidin | 1,5 |
@@ -1849,17 +1852,17 @@ Tagesrationen für gewichtskontrollierende Ernährung dürfen pro Tagesration ni
 | Stoff | Einheit | Menge |
 |---|---|---|
 | Biotin | (µg) | 40 |
-| Folat | µg-EFA[^92]) | 330 |
-| Niacin | (mg-EN[^93]) | 17 |
+| Folat | µg-EFA[^94]) | 330 |
+| Niacin | (mg-EN[^95]) | 17 |
 | Pantothensäure | (mg) | 5 |
-| Vitamin A | (µg-ER[^94]) | 700 |
+| Vitamin A | (µg-ER[^96]) | 700 |
 | Vitamin B<sub>1</sub> (Thiamin) | (mg) | 0,8 |
 | Vitamin B<sub>2</sub> (Riboflavin) | (mg) | 1,6 |
 | Vitamin B<sub>6</sub> | (mg) | 1,6 |
 | Vitamin B<sub>12</sub> | (µg) | 3 |
 | Vitamin C | (mg) | 110 |
 | Vitamin D | (µg) | 10 |
-| Vitamin E | (mg[^95]) | 10 |
+| Vitamin E | (mg[^97]) | 10 |
 | Vitamin K | (µg) | 70 |
 | Chlorid | (mg) | 830 |
 | Eisen | (mg) | 9 |
@@ -1888,7 +1891,7 @@ Der Energiewert eines Mahlzeitersatzes für gewichtskontrollierende Ernährung d
 ## 2 Proteine
 
 - 2.1 Der Energiewert eines Mahlzeitersatzes für gewichtskontrollierende Ernährung muss zu mindestens 25 und darf zu höchstens 50 Prozent auf Proteine entfallen.
-- 2.2 Der chemische Proteinindex muss dem Aminosäurenindex entsprechen, den die Weltgesundheitsorganisation<sup>[^96]</sup> festgelegt hat:
+- 2.2 Der chemische Proteinindex muss dem Aminosäurenindex entsprechen, den die Weltgesundheitsorganisation<sup>[^98]</sup> festgelegt hat:
 
 | Anforderungsschema für Aminosäuren | g/100 g Protein |
 |---|---|
@@ -1913,7 +1916,7 @@ Der Energiewert eines Mahlzeitersatzes für gewichtskontrollierende Ernährung d
 
 ## 4 Vitamine und Mineralstoffe
 
-Ein Mahlzeitersatz für gewichtskontrollierende Ernährung muss je Mahlzeit mindestens 30 Prozent der Nährstoffbezugswerte für Vitamine und Mineralstoffe nach Anhang 10 LIV[^97] enthalten. Diese Vorschrift gilt nicht für Fluorid, Chrom, Chlorid und Molybdän. Die Natriummenge in einem Lebensmittel muss je Mahlzeit mindestens 172,5 mg betragen. Die Kaliummenge in einem Mahlzeitersatz muss je Mahlzeit mindestens 500 mg betragen.
+Ein Mahlzeitersatz für gewichtskontrollierende Ernährung muss je Mahlzeit mindestens 30 Prozent der Nährstoffbezugswerte für Vitamine und Mineralstoffe nach Anhang 10 LIV[^99] enthalten. Diese Vorschrift gilt nicht für Fluorid, Chrom, Chlorid und Molybdän. Die Natriummenge in einem Lebensmittel muss je Mahlzeit mindestens 172,5 mg betragen. Die Kaliummenge in einem Mahlzeitersatz muss je Mahlzeit mindestens 500 mg betragen.
 
 Anhang 11
 
@@ -1921,7 +1924,7 @@ Anhang 11
 
 # Vitamine, Mineralstoffe und sonstige Stoffe in den für Erwachsene zulässigen Höchstmengen
 
-Es gelten die spezifischen Reinheitskriterien, die im Anhang 4 der ZuV[^98] für Zusatzstoffe festgelegt sind. Für Stoffe, für die keine Reinheitskriterien festgelegt wurden, gelten die allgemein anerkannten Reinheitskriterien, die von internationalen Gremien, wie der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO), der Weltgesundheitsorganisation (WHO) oder internationalen Pharmakopöen empfohlen werden.
+Es gelten die spezifischen Reinheitskriterien, die im Anhang 4 der ZuV[^100] für Zusatzstoffe festgelegt sind. Für Stoffe, für die keine Reinheitskriterien festgelegt wurden, gelten die allgemein anerkannten Reinheitskriterien, die von internationalen Gremien, wie der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO), der Weltgesundheitsorganisation (WHO) oder internationalen Pharmakopöen empfohlen werden.
 
 | Vitamine, Mineralstoffe und sonstige Stoffe | für Erwachsene zulässige Höchstmengen pro empfohlener täglicher Verzehrsmenge | Warnhinweise *(kursiv),*Hinweis auf spezifische Zielgruppe, Verwendungsbedingungen |
 |---|---|---|
@@ -1934,7 +1937,7 @@ Es gelten die spezifischen Reinheitskriterien, die im Anhang 4 der ZuV[^98] für
 | Pantothensäure | keine |  |
 | Riboflavin (Vitamin B<sub>2</sub><sub>)</sub> | keine |  |
 | Thiamin (Vitamin B<sub>1</sub><sub>)</sub> | keine |  |
-| Vitamin A | 1360 µg[^99] (entspricht 8,2 mg <br>β-Carotin) | Nur als β-Carotin |
+| Vitamin A | 1360 µg[^101] (entspricht 8,2 mg <br>β-Carotin) | Nur als β-Carotin |
 | Vitamin B<sub>6</sub> | 15 mg |  |
 | Vitamin B<sub>12</sub> | keine |  |
 | Vitamin C | 750 mg |  |
@@ -2043,13 +2046,13 @@ D-α-Tocopherylacetat
 
 D-α-Tocopherylsäuresuccinat
 
-Gemischte Tocopherole[^100]
+Gemischte Tocopherole[^102]
 
-Tocotrienol-Tocopherol[^101]
+Tocotrienol-Tocopherol[^103]
 
 ### 1.4 Vitamin K
 
-Menachinon[^102]
+Menachinon[^104]
 
 Phyllochinon oder Phytomenadion
 
@@ -2407,7 +2410,7 @@ Natriumselenat
 
 Natriumselenit
 
-Selenhefe[^103]
+Selenhefe[^105]
 
 Selenige Säure
 
@@ -2563,7 +2566,7 @@ Kreatinpyruvat
 
 Lactulose
 
-Laktase FCC[^104]
+Laktase FCC[^106]
 
 Linolsäure aus Speiseölen
 
@@ -2601,7 +2604,7 @@ Anhang 13
 - 3.3
   Species und Stamm müssen mit molekularbiologischen Methoden charakterisiert sein. Dies bedeutet:
   - a. Species: DNA-DNA Hybridisierung oder 16SrRNA Sequenzanalyse;
-  - b. Stamm: International akzeptierte molekular-biologische Methode wie molekulabiologisches Fingerprintverfahren PFGE[^105] oder RAPD[^106].
+  - b. Stamm: International akzeptierte molekular-biologische Methode wie molekulabiologisches Fingerprintverfahren PFGE[^107] oder RAPD[^108].
 
 Anhang 14
 
@@ -2671,80 +2674,82 @@ Anhang 14
 [^27]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 846).
 [^28]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 846).
 [^29]: [AS 2005 5953; 2006 4919; 2007 1065; 2008 961, 6035; 2009 1997; 2010 973, 4615; 2011 6253; 2013 4919; 2014 405]
-[^30]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 846).
+[^30]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023 (AS 2023 846). Aufgehoben durch Ziff. I der V des BLV vom 26. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 807).
 [^31]: Eingefügt durch Ziff. I der V des BLV vom 2. Juni 2025, in Kraft seit 1. Juli 2025 (AS 2025 389).
-[^32]: AS 2020 2245
-[^33]: Menachinon kommt in erster Linie als Menachinon-7 und in geringerem Masse als Menachinon-6 vor.
-[^34]: In Gegenwart von Natriumselenit als Selenquelle in Kultur gewonnene Selen-Hefen, die in handelsüblicher getrockneter Form nicht mehr als 2,5 mg Se/g enthalten. Die in der Hefe vorherrschende organische Selenart ist Selenmethionin (zwischen 60 und 85 Prozent des insgesamt im Produkt enthaltenen Selenextrakts). Der Gehalt an anderen organischen Selenverbindungen einschliesslich Selenocystein darf 10 Prozent des gesamten Selenextrakts nicht überschreiten. Der Gehalt an anorganischem Selen darf üblicherweise 1 Prozent des gesamten Selenextrakts nicht überschreiten.
-[^35]: Für Aminosäuren, die Säuglingsanfangsnahrung und Folgenahrung, Getreidebeikost und anderer Beikost zugesetzt werden, dürfen nur die ausdrücklich genannten Hydrochloride verwendet werden. Für Aminosäuren, die Lebensmitteln für besondere medizinische Zwecke und für Tagesrationen für gewichtskontrollierende Ernährung zugesetzt werden, dürfen gegebenenfalls auch die Natrium-, Kalium-, Calcium- und Magnesiumsalze sowie ihre Hydrochloride verwendet werden.
-[^36]: Im Falle der Verwendung in Säuglingsanfangsnahrung und Folgenahrung, Getreidebeikost und anderer Beikost darf Cystin nur in Form von L-Cystin zugesetzt werden.
-[^37]: Gesamtphosphorgehalt
-[^38]: Gesamtphosphorgehalt
-[^39]: Diätetisches Folat-Äquivalent; 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
-[^40]: Vorgebildetes Niacin.
-[^41]: Vorgebildetes Vitamin A; RE = Retinoläquivalent, all-trans.
-[^42]: In Form von Cholecalciferol oder Ergocalciferol, wobei davon 10 µg = 400 IE Vitamin D.
-[^43]: á-TE = d-á-Tocopheroläquivalent.
-[^44]: Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ nicht überschreiten.
-[^45]: Die Gesamtkonzentration an Nukleotiden darf 5 mg/100 kcal nicht überschreiten.
-[^46]: Gesamtphosphorgehalt
-[^47]: Gesamtphosphorgehalt
-[^48]: Diätetisches Folat-Äquivalent: 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
-[^49]: Vorgebildetes Niacin.
-[^50]: Vorgebildetes Vitamin A; RE = Retinoläquivalent, all-trans.
-[^51]: In Form von Cholecalciferol oder Ergocalciferol, wobei davon 10 µg = 400 IE Vitamin D.
-[^52]: α-TE = d-α-Tocopheroläquivalent.
-[^53]: Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ nicht überschreiten.
-[^54]: Die Gesamtkonzentration an Nukleotiden darf 5 mg/100 kcal nicht überschreiten.
-[^55]: 1 kJ = 0,239 kcal.
-[^56]: 1 kJ = 0,239 kcal.
-[^57]: Diätetisches Folat-Äquivalent: 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
-[^58]: Vorgebildetes Vitamin A; RE = Retinoläquivalent, all-trans.
-[^59]: α-TE = d-α-Tocopheroläquivalent.
-[^60]: RE = Retinoläquivalent, all-trans.
-[^61]: In Form von Cholecalciferol oder Ergocalciferol, davon 10 µg = 400 IE Vitamin D.
+[^32]: Eingefügt durch Ziff. I der V des BLV vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 807).
+[^33]: AS 2020 2245
+[^34]: Gemäss Liste der Union über neuartige Lebensmittel, erstellt durch die Durchführungsverordnung (EU) 2017/2470 der Kommission vom 20. Dezember 2017 zur Erstellung der Unionsliste der neuartigen Lebensmittel gemäss der Verordnung (EU) 2015/2283 des Europäischen Parlaments und des Rates über neuartige Lebensmittel, ABl. L 351 vom 30.12.2017, S. 72; zuletzt geändert durch die Durchführungsverordnung (EU) 2024/1037, ABl. L, 2024/1037, 10.4.2024.
+[^35]: Menachinon kommt in erster Linie als Menachinon-7 und in geringerem Masse als Menachinon-6 vor.
+[^36]: In Gegenwart von Natriumselenit als Selenquelle in Kultur gewonnene Selen-Hefen, die in handelsüblicher getrockneter Form nicht mehr als 2,5 mg Se/g enthalten. Die in der Hefe vorherrschende organische Selenart ist Selenmethionin (zwischen 60 und 85 Prozent des insgesamt im Produkt enthaltenen Selenextrakts). Der Gehalt an anderen organischen Selenverbindungen einschliesslich Selenocystein darf 10 Prozent des gesamten Selenextrakts nicht überschreiten. Der Gehalt an anorganischem Selen darf üblicherweise 1 Prozent des gesamten Selenextrakts nicht überschreiten.
+[^37]: Für Aminosäuren, die Säuglingsanfangsnahrung und Folgenahrung, Getreidebeikost und anderer Beikost zugesetzt werden, dürfen nur die ausdrücklich genannten Hydrochloride verwendet werden. Für Aminosäuren, die Lebensmitteln für besondere medizinische Zwecke und für Tagesrationen für gewichtskontrollierende Ernährung zugesetzt werden, dürfen gegebenenfalls auch die Natrium-, Kalium-, Calcium- und Magnesiumsalze sowie ihre Hydrochloride verwendet werden.
+[^38]: Im Falle der Verwendung in Säuglingsanfangsnahrung und Folgenahrung, Getreidebeikost und anderer Beikost darf Cystin nur in Form von L-Cystin zugesetzt werden.
+[^39]: Gesamtphosphorgehalt
+[^40]: Gesamtphosphorgehalt
+[^41]: Diätetisches Folat-Äquivalent; 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
+[^42]: Vorgebildetes Niacin.
+[^43]: Vorgebildetes Vitamin A; RE = Retinoläquivalent, all-trans.
+[^44]: In Form von Cholecalciferol oder Ergocalciferol, wobei davon 10 µg = 400 IE Vitamin D.
+[^45]: á-TE = d-á-Tocopheroläquivalent.
+[^46]: Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ nicht überschreiten.
+[^47]: Die Gesamtkonzentration an Nukleotiden darf 5 mg/100 kcal nicht überschreiten.
+[^48]: Gesamtphosphorgehalt
+[^49]: Gesamtphosphorgehalt
+[^50]: Diätetisches Folat-Äquivalent: 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
+[^51]: Vorgebildetes Niacin.
+[^52]: Vorgebildetes Vitamin A; RE = Retinoläquivalent, all-trans.
+[^53]: In Form von Cholecalciferol oder Ergocalciferol, wobei davon 10 µg = 400 IE Vitamin D.
+[^54]: α-TE = d-α-Tocopheroläquivalent.
+[^55]: Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ nicht überschreiten.
+[^56]: Die Gesamtkonzentration an Nukleotiden darf 5 mg/100 kcal nicht überschreiten.
+[^57]: 1 kJ = 0,239 kcal.
+[^58]: 1 kJ = 0,239 kcal.
+[^59]: Diätetisches Folat-Äquivalent: 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
+[^60]: Vorgebildetes Vitamin A; RE = Retinoläquivalent, all-trans.
+[^61]: α-TE = d-α-Tocopheroläquivalent.
 [^62]: RE = Retinoläquivalent, all-trans.
-[^63]: Dieser Höchstwert gilt für die in Artikel 19 Absatz 1 Buchstaben a und b genannten Erzeugnisse.
-[^64]: Dieser Höchstwert gilt für die in Artikel 19 Absatz 1 Buchstabe d genannten Erzeugnisse.
-[^65]: Im Einklang mit den Bestimmungen der Anhänge 5 und 6.
-[^66]: Dieser Höchstwert gilt für verarbeitete Lebensmittel auf Getreidebasis.
-[^67]: Dieser Höchstwert gilt für mit Eisen angereicherte Erzeugnisse.
-[^68]: Dieser Höchstwert gilt für Gerichte auf Fruchtbasis, Fruchtsäfte, Fruchtnektare und Gemüsesäfte.
-[^69]: Im Einklang mit den Bestimmungen der Anhänge 5 und 6.
-[^70]: Die Rückstandsdefinition (in Klammern nach der Ausgangsverbindung des Stoffes angegeben) gilt gemäss der Definition in den relevanten Anhängen II, III, IV oder V der Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und Rates vom 23. Februar 2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG des Rates, ABl. L 70 vom 16.3.2005, S. 1; zuletzt geändert durch Verordnung (EU) 2021/590, ABl. L 125 vom 13.4.2021, S. 15.
-[^71]: Die Rückstandsdefinition (in Klammern nach der Ausgangsverbindung des Stoffes angegeben) gilt gemäss der Definition in den relevanten Anhängen II, III, IV oder V der Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und Rates vom 23. Februar 2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG des Rates, ABl. L 70 vom 16.3.2005, S. 1; zuletzt geändert durch Verordnung (EU) 2021/590, ABl. L 125 vom 13.4.2021, S. 15.
-[^72]: Enteral nutrient supply for preterm infants A comment of the ESPGHAN Committee on Nutrition, ESPGHAN Committee on Nutrition and invited expert guests: C. Agostoni; Buonocore G, Carnielli VP M. De Curtis, Darmaun D, T. Decsi; M. Domellöf, N.D. Embleton, C. Fusch, Genzel-Boroviczeny O, O. Goulet;Kalhan S.C. S. Kolacek; B. Koletzko, A. Lapillonne, W. Mihatsch, L. Moreno; Neu J, Poindexter B, J. Puntis, Putet G, J.Rigo, Riskin A, Salle B, Sauer P, R. Shamir; H. Szajewska; Thureen P, D. Turck, J.B. van Goudoever, Ziegler E (2010).
-[^73]: Diätetisches Folat-Äquivalent; 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
-[^74]: Vorgebildetes Niacin.
-[^75]: Vorgebildetes Vitamin A; RE = Retinoläquivalent, all-trans.
-[^76]: In Form von Cholecalciferol oder Ergocalciferol, wobei wovon 10 µg = 400 IE Vitamin D.
-[^77]: α-TE = d-α-Tocopheroläquivalent.
-[^78]: Das molare Verhältnis zwischen Kalzium und verwertbarem Phosphor beträgt mindestens 1,0 und höchstens 2,0.
-[^79]: Gesamtphosphorgehalt.
-[^80]: Diätetisches Folat-Äquivalent; 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
-[^81]: NE = Niacinäquivalent.
-[^82]: RE = Retinoläquivalent, all-trans.
-[^83]: In Form von Cholecalciferol oder Ergocalciferol, wobei davon 10 µg = 400 IE Vitamin D.
-[^84]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind.
-[^85]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind.
-[^86]: α-TE = d-α-Tocopheroläquivalent.
-[^87]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind
-[^88]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind
+[^63]: In Form von Cholecalciferol oder Ergocalciferol, davon 10 µg = 400 IE Vitamin D.
+[^64]: RE = Retinoläquivalent, all-trans.
+[^65]: Dieser Höchstwert gilt für die in Artikel 19 Absatz 1 Buchstaben a und b genannten Erzeugnisse.
+[^66]: Dieser Höchstwert gilt für die in Artikel 19 Absatz 1 Buchstabe d genannten Erzeugnisse.
+[^67]: Im Einklang mit den Bestimmungen der Anhänge 5 und 6.
+[^68]: Dieser Höchstwert gilt für verarbeitete Lebensmittel auf Getreidebasis.
+[^69]: Dieser Höchstwert gilt für mit Eisen angereicherte Erzeugnisse.
+[^70]: Dieser Höchstwert gilt für Gerichte auf Fruchtbasis, Fruchtsäfte, Fruchtnektare und Gemüsesäfte.
+[^71]: Im Einklang mit den Bestimmungen der Anhänge 5 und 6.
+[^72]: Die Rückstandsdefinition (in Klammern nach der Ausgangsverbindung des Stoffes angegeben) gilt gemäss der Definition in den relevanten Anhängen II, III, IV oder V der Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und Rates vom 23. Februar 2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG des Rates, ABl. L 70 vom 16.3.2005, S. 1; zuletzt geändert durch Verordnung (EU) 2021/590, ABl. L 125 vom 13.4.2021, S. 15.
+[^73]: Die Rückstandsdefinition (in Klammern nach der Ausgangsverbindung des Stoffes angegeben) gilt gemäss der Definition in den relevanten Anhängen II, III, IV oder V der Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und Rates vom 23. Februar 2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG des Rates, ABl. L 70 vom 16.3.2005, S. 1; zuletzt geändert durch Verordnung (EU) 2021/590, ABl. L 125 vom 13.4.2021, S. 15.
+[^74]: Enteral nutrient supply for preterm infants A comment of the ESPGHAN Committee on Nutrition, ESPGHAN Committee on Nutrition and invited expert guests: C. Agostoni; Buonocore G, Carnielli VP M. De Curtis, Darmaun D, T. Decsi; M. Domellöf, N.D. Embleton, C. Fusch, Genzel-Boroviczeny O, O. Goulet;Kalhan S.C. S. Kolacek; B. Koletzko, A. Lapillonne, W. Mihatsch, L. Moreno; Neu J, Poindexter B, J. Puntis, Putet G, J.Rigo, Riskin A, Salle B, Sauer P, R. Shamir; H. Szajewska; Thureen P, D. Turck, J.B. van Goudoever, Ziegler E (2010).
+[^75]: Diätetisches Folat-Äquivalent; 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
+[^76]: Vorgebildetes Niacin.
+[^77]: Vorgebildetes Vitamin A; RE = Retinoläquivalent, all-trans.
+[^78]: In Form von Cholecalciferol oder Ergocalciferol, wobei wovon 10 µg = 400 IE Vitamin D.
+[^79]: α-TE = d-α-Tocopheroläquivalent.
+[^80]: Das molare Verhältnis zwischen Kalzium und verwertbarem Phosphor beträgt mindestens 1,0 und höchstens 2,0.
+[^81]: Gesamtphosphorgehalt.
+[^82]: Diätetisches Folat-Äquivalent; 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
+[^83]: NE = Niacinäquivalent.
+[^84]: RE = Retinoläquivalent, all-trans.
+[^85]: In Form von Cholecalciferol oder Ergocalciferol, wobei davon 10 µg = 400 IE Vitamin D.
+[^86]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind.
+[^87]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind.
+[^88]: α-TE = d-α-Tocopheroläquivalent.
 [^89]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind
 [^90]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind
-[^91]: Joint FAO/WHO/UNU Expert Consultation on Protein and Amino Acid Requirements in Human Nutrition (‎2002: Geneva, Switzerland)‎, Food and Agriculture Organization of the United Nations, World Health Organization & United Nations University. (‎2007)‎. Protein and amino acid requirements in human nutrition: report of a joint FAO/WHO/UNU expert consultation. Geneva: World Health Organization. (WHO Technical Report Series, 935, 284 pp); das Dokument ist in Englisch unter folgender Adresse verfügbar: https://apps.who.int/iris/handle/10665/43411?locale-attribute=fr& .
-[^92]: Diätetische Folat-Äquivalente: 1 μg DFE = 1 μg Nahrungsfolat = 0,6 μg Folsäure aus Tagesration für eine gewichtskontrollierende Ernährung.
-[^93]: Niacin-Äquivalente.
-[^94]: Retinol-Äquivalente.
-[^95]: Vitamin-E-Aktivität von RRR-α-Tocopherol.
-[^96]: Weltgesundheitsorganisation. Energy and protein requirements (Brennwert- und Proteinanforderungen). Bericht einer gemeinsamen FAO/WHO/UNU-Tagung. Genf: Weltgesundheitsorganisation, 1985 (WHO Technical Report Series: 724).
-[^97]: SR 817.022.16
-[^98]: SR 817.022.31
-[^99]: Retinol-Äquivalente, Umrechnungsfaktor: β-Carotin = 6 × Retinol-Äquivalente
-[^100]: α-Tocopherol < 20 Prozent, β-Tocopherol < 10 Prozent, γ-Tocopherol 50–70 Prozent, und δ-Tocopherol 10–30 Prozent.
-[^101]: Typische Mengen einzelner Tocopherole und Tocotrienole sind: – 115 mg/g α-Tocopherol (101 mg/g Mindestgehalt); – 5 mg/g β-Tocopherol (< 1 mg/g Mindestgehalt); – 45 mg/g γ-Tocopherol (25 mg/g Mindestgehalt); – 12 mg/g δ-Tocopherol (3 mg/g Mindestgehalt); – 67 mg/g α-Tocotrienol (30 mg/g Mindestgehalt); – < 1 mg/g β-Tocotrienol (< 1 mg/g Mindestgehalt); – 82 mg/g γ-Tocotrienol (45 mg/g Mindestgehalt); – 5 mg/g δ-Tocotrienol (1 mg/g Mindestgehalt).
-[^102]: Menachinon kommt in erster Linie als Menachinon-7 und in geringerem Masse als Menachinon-6 vor.
-[^103]: In Gegenwart von Natriumselenit als Selenquelle in Kultur gewonnene Arten Selenhefe, die in handelsüblicher getrockneter Form nicht mehr als 2,5 mg Se/g enthalten. Die in der Hefe vorherrschende organische Selenart ist Selenmethionin (zwischen 60 und 85 Prozent des im Produkt enthaltenen Selens). Der Gehalt an anderen organischen Selenverbindungen einschliesslich Selenocystein darf 10 Prozent des gesamten Selenextraktes nicht überschreiten. Der Gehalt an anorganischem Selen darf üblicherweise 1 Prozent des gesamten Selenextraktes nicht überschreiten.
-[^104]: FCC = Food Chemicals Codex
-[^105]: PFGE = Pulsed-Field-Gelelektrophorese
-[^106]: RAPD = Random Amplification of Polymorphic DNA
+[^91]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind
+[^92]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind
+[^93]: Joint FAO/WHO/UNU Expert Consultation on Protein and Amino Acid Requirements in Human Nutrition (‎2002: Geneva, Switzerland)‎, Food and Agriculture Organization of the United Nations, World Health Organization & United Nations University. (‎2007)‎. Protein and amino acid requirements in human nutrition: report of a joint FAO/WHO/UNU expert consultation. Geneva: World Health Organization. (WHO Technical Report Series, 935, 284 pp); das Dokument ist in Englisch unter folgender Adresse verfügbar: https://apps.who.int/iris/handle/10665/43411?locale-attribute=fr& .
+[^94]: Diätetische Folat-Äquivalente: 1 μg DFE = 1 μg Nahrungsfolat = 0,6 μg Folsäure aus Tagesration für eine gewichtskontrollierende Ernährung.
+[^95]: Niacin-Äquivalente.
+[^96]: Retinol-Äquivalente.
+[^97]: Vitamin-E-Aktivität von RRR-α-Tocopherol.
+[^98]: Weltgesundheitsorganisation. Energy and protein requirements (Brennwert- und Proteinanforderungen). Bericht einer gemeinsamen FAO/WHO/UNU-Tagung. Genf: Weltgesundheitsorganisation, 1985 (WHO Technical Report Series: 724).
+[^99]: SR 817.022.16
+[^100]: SR 817.022.31
+[^101]: Retinol-Äquivalente, Umrechnungsfaktor: β-Carotin = 6 × Retinol-Äquivalente
+[^102]: α-Tocopherol < 20 Prozent, β-Tocopherol < 10 Prozent, γ-Tocopherol 50–70 Prozent, und δ-Tocopherol 10–30 Prozent.
+[^103]: Typische Mengen einzelner Tocopherole und Tocotrienole sind: – 115 mg/g α-Tocopherol (101 mg/g Mindestgehalt); – 5 mg/g β-Tocopherol (< 1 mg/g Mindestgehalt); – 45 mg/g γ-Tocopherol (25 mg/g Mindestgehalt); – 12 mg/g δ-Tocopherol (3 mg/g Mindestgehalt); – 67 mg/g α-Tocotrienol (30 mg/g Mindestgehalt); – < 1 mg/g β-Tocotrienol (< 1 mg/g Mindestgehalt); – 82 mg/g γ-Tocotrienol (45 mg/g Mindestgehalt); – 5 mg/g δ-Tocotrienol (1 mg/g Mindestgehalt).
+[^104]: Menachinon kommt in erster Linie als Menachinon-7 und in geringerem Masse als Menachinon-6 vor.
+[^105]: In Gegenwart von Natriumselenit als Selenquelle in Kultur gewonnene Arten Selenhefe, die in handelsüblicher getrockneter Form nicht mehr als 2,5 mg Se/g enthalten. Die in der Hefe vorherrschende organische Selenart ist Selenmethionin (zwischen 60 und 85 Prozent des im Produkt enthaltenen Selens). Der Gehalt an anderen organischen Selenverbindungen einschliesslich Selenocystein darf 10 Prozent des gesamten Selenextraktes nicht überschreiten. Der Gehalt an anorganischem Selen darf üblicherweise 1 Prozent des gesamten Selenextraktes nicht überschreiten.
+[^106]: FCC = Food Chemicals Codex
+[^107]: PFGE = Pulsed-Field-Gelelektrophorese
+[^108]: RAPD = Random Amplification of Polymorphic DNA
