@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/463"
 title: "Ordinanza dell'UFSPO del 12 luglio 2012 concernente «Gioventù e Sport» (O-G+S-UFSPO)"
 short: "O-G+S-UFSPO"
 lang: "it"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/463/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2012-463-20221201-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/463/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2012-463-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFSPO<br>concernente «Gioventù e Sport»
 
 (O-G+S-UFSPO)
 
-del 12 luglio 2012 (Stato 1° dicembre 2022)
+del 12 luglio 2012 (Stato 1° gennaio 2026)
 
 L’Ufficio federale dello sport (UFSPO),
 
@@ -30,7 +30,7 @@ ordina:
 
 ###### Art. 2 Ripartizione delle discipline sportive per gruppi di utenti
 
-<sup>1</sup> Le discipline sportive del gruppo di utenti 1 sono: aikido, allround, artistic swimming, atletica leggera, badminton, balestra, baseball/softball, BMX, calcio, carabina, ciclismo artistico, ciclismo su pista, ciclismo su strada, ciclocross, ciclopalla, corsa d’orientamento, curling, danze standard/latine, equitazione, football americano, ginnastica, ginnastica acrobatica, ginnastica agli attrezzi, ginnastica artistica, ginnastica e danza, ginnastica ritmica, giochi nazionali, golf, hockey a rotelle, hockey inline, hockey su ghiaccio, hockey su prato, hornuss, judo, ju-jitsu, karate, kickboxing light, light contact boxing, lotta, lotta svizzera, monociclo, nuoto, nuoto di salvataggio, pallacanestro, pallacesto, pallamano, pallanuoto, pallapugno, pallavolo, parkour, pattinaggio artistico, pattinaggio artistico a rotelle, pattinaggio di velocità a rotelle, pattinaggio di velocità su ghiaccio, pattinaggio sincronizzato, pistola, rampichino, rock’n’roll, rugby, ruota di Rhön, scherma, squash, streethockey, tchoukball, tennis, tennistavolo, tiro con l’arco, trampolino, trial in bicicletta, triathlon, tuffi, unihockey, volteggio e wushu/kung fu.[^6]
+<sup>1</sup> Le discipline sportive del gruppo di utenti 1 sono: aikido, allround, artistic swimming, atletica leggera, badminton, balestra, baseball/softball, BMX, calcio, carabina, ciclismo artistico, ciclismo su pista, ciclismo su strada, ciclocross, ciclopalla, corsa d’orientamento, curling, danze standard/latine, equitazione, football americano, ginnastica, ginnastica acrobatica, ginnastica agli attrezzi, ginnastica artistica, ginnastica e danza, ginnastica ritmica, giochi nazionali, golf, hockey a rotelle, hockey inline, hockey su ghiaccio, hockey su prato, hornuss, judo, ju-jitsu, karate, kickboxing light, light contact boxing, lotta, lotta svizzera, monociclo, nuoto, nuoto di salvataggio, pallacanestro, pallacesto, pallamano, pallanuoto, pallapugno, pallavolo, parkour, pattinaggio artistico, pattinaggio artistico a rotelle, pattinaggio di velocità a rotelle, pattinaggio di velocità su ghiaccio, pattinaggio sincronizzato, pistola, rampichino, rock’n’roll, rugby, ruota di Rhön, scherma, squash, streethockey, tchoukball, tennis, tennistavolo, tiro con l’arco, trampolino, trial in bicicletta, triathlon, tuffi, unihockey, volteggio e wushu/kung-fu.[^6]
 
 <sup>2</sup> Le discipline sportive del gruppo di utenti 2 sono: alpinismo, arrampicata sportiva, biathlon, canoismo, canottaggio, gara nautica, salto con gli sci, sci, sci di fondo, sci escursionismo, snowboard, tavola a vela e vela.[^7]
 
@@ -129,11 +129,11 @@ La struttura della formazione e della formazione continua dei monitori G+S, degl
 
 <sup>2</sup> I cicli di formazione abbreviati sotto forma di corsi introduttivi durano da 1 a 4 giorni.
 
-<sup>3</sup> Di regola è possibile frequentare solo un livello di formazione superiore per anno civile. La direzione G+S dell’UFSPO decide in merito a eventuali eccezioni.
+<sup>3</sup> ...[^21]
 
 <sup>4</sup> La durata dell’insegnamento è di almeno 6 ore per una giornata di formazione e di almeno 3 ore per mezza giornata di formazione.
 
-###### Art. 11 Offerte riguardanti diverse discipline sportive[^21]
+###### Art. 11 Offerte riguardanti diverse discipline sportive[^22]
 
 Gli organizzatori di diverse offerte di formazione dei quadri possono svolgere in comune parti di esse.
 
@@ -154,60 +154,35 @@ Un corso o un modulo G+S si considerano superati se:
 
 <sup>2</sup> Su richiesta degli interessati, l’UFSPO decide in merito a eccezioni riguardanti l’obbligo di frequenza e di prova delle competenze.
 
-<sup>3</sup>
+<sup>3</sup> Le prestazioni del candidato in merito ai contenuti dei corsi e moduli esaminati sono giudicate con il giudizio «superato» o «non superato».[^23]
 
-Le prestazioni del candidato in merito ai contenuti dei corsi e moduli esaminati sono giudicate:
-
-- a.
-  con le note seguenti:
-  - 1. nota 1: insufficiente,
-  - 2. nota 2: sufficiente,
-  - 3. nota 3: buono,
-  - 4. nota 4: ottimo; o
-- b. con il giudizio «superato» o «non superato».
-
-###### Art. 14 Raccomandazione
-
-<sup>1</sup> Se la raccomandazione al termine di un modulo di formazione continua costituisce il presupposto per l’ammissione alle offerte di formazione superiore dei quadri G+S, la direzione del corso fornisce una raccomandazione in tal senso.
-
-<sup>2</sup>
-
-La raccomandazione è espressa con le seguenti formulazioni:
-
-- a. vivamente raccomandata;
-- b. raccomandata;
-- c. raccomandata con riserva;
-- d. non raccomandata.
-
-<sup>3</sup> Se anche gli altri requisiti per l’ammissione sono soddisfatti, la raccomandazione ai sensi del capoverso 2 lettere a e b abilita a partecipare alle offerte di formazione superiore dei quadri.
-
-<sup>4</sup> In presenza di una raccomandazione ai sensi del capoverso 2 lettera c, la direzione G+S dell’UFSPO decide se la partecipazione alle offerte di formazione superiore dei quadri deve essere assoggettata a ulteriori restrizioni o condizioni.[^22]
+###### Art. 14[^24]
 
 # Sezione 4: Monitori G+S
 
-###### Art. 15[^23] Riconoscimento quale monitore G+S
+###### Art. 15[^25] Riconoscimento quale monitore G+S
 
 Il riconoscimento quale monitore G+S è attribuito per una determinata disciplina sportiva G+S o nello sport scolastico e nei gruppi di destinatari «bambini» o «giovani».
 
-###### Art. 16[^24] Riconoscimento quale monitore G+S Sport scolastico
+###### Art. 16[^26] Riconoscimento quale monitore G+S Sport scolastico
 
-<sup>1</sup> Il riconoscimento quale monitore G+S Sport scolastico autorizza a svolgere attività nelle seguenti discipline sportive G+S: aikido, allround, artistic swimming, atletica leggera, badminton, baseball/softball, BMX, calcio, ciclismo artistico, ciclismo su pista, ciclismo su strada, ciclocross, ciclopalla, corsa d’orientamento, curling, danze standard/latine, football americano, ginnastica, ginnastica acrobatica, ginnastica agli attrezzi, ginnastica artistica, ginnastica e danza, ginnastica ritmica, giochi nazionali, golf, hockey a rotelle, hockey inline, hockey su ghiaccio, hockey su prato, hornuss, judo, ju-jitsu, karate, kickboxing light, light contact boxing, lotta, lotta svizzera, monociclo, nuoto, nuoto di salvataggio, pallacanestro, pallacesto, pallamano, pallanuoto, pallapugno, pallavolo, parkour, pattinaggio artistico, pattinaggio artistico a rotelle, pattinaggio di velocità a rotelle, pattinaggio di velocità su ghiaccio, pattinaggio sincronizzato, rampichino, rock’n’roll, rugby, ruota di Rhön, scherma, sci di fondo, squash, streethockey, tchoukball, tennis, tennistavolo, trampolino, trial in bicicletta, triathlon, tuffi, unihockey, e wushu/kung fu.
+<sup>1</sup> Il riconoscimento quale monitore G+S Sport scolastico autorizza a svolgere attività nelle seguenti discipline sportive G+S: aikido, allround, artistic swimming, atletica leggera, badminton, baseball/softball, BMX, calcio, ciclismo artistico, ciclismo su pista, ciclismo su strada, ciclocross, ciclopalla, corsa d’orientamento, curling, danze standard/latine, football americano, ginnastica, ginnastica acrobatica, ginnastica agli attrezzi, ginnastica artistica, ginnastica e danza, ginnastica ritmica, giochi nazionali, golf, hockey a rotelle, hockey inline, hockey su ghiaccio, hockey su prato, hornuss, judo, ju-jitsu, karate, kickboxing light, light contact boxing, lotta, lotta svizzera, monociclo, nuoto, nuoto di salvataggio, pallacanestro, pallacesto, pallamano, pallanuoto, pallapugno, pallavolo, parkour, pattinaggio artistico, pattinaggio artistico a rotelle, pattinaggio di velocità a rotelle, pattinaggio di velocità su ghiaccio, pattinaggio sincronizzato, rampichino, rock’n’roll, rugby, ruota di Rhön, scherma, sci di fondo, squash, streethockey, tchoukball, tennis, tennistavolo, trampolino, trial in bicicletta, triathlon, tuffi, unihockey, e wushu/kung-fu.[^27]
 
 <sup>2</sup> I monitori G+S di sport scolastico con un riconoscimento valido e che intendono svolgere l’attività di monitore G+S al di fuori dei gruppi di utenti 4 e 5 in discipline sportive G+S di cui al capoverso 1 possono richiedere il riconoscimento quali monitori G+S nella relativa disciplina sportiva per il corrispondente gruppo di destinatari. L’UFSPO rilascia il riconoscimento se la persona che ne fa richiesta soddisfa i requisiti per l’ammissione alla formazione di base quale monitore G+S nella relativa disciplina sportiva.
 
-###### Art. 17[^25]
+###### Art. 17[^28]
 
-###### Art. 18[^26] Riconoscimento quale monitore G+S per monitori di sport militare
+###### Art. 18[^29] Riconoscimento quale monitore G+S per monitori di sport militare
 
 <sup>1</sup> I monitori di sport militare secondo l’allegato 2 che vogliono svolgere un’attività di monitori G+S possono richiedere il riconoscimento quali monitori G+S per il gruppo di destinatari «giovani» nelle seguenti discipline sportive: aikido, artistic swimming, atletica leggera, badminton, baseball/softball, biathlon, BMX, calcio, ciclismo artistico, ciclismo su pista, ciclismo su strada, ciclocross, ciclopalla, corsa d’orientamento, curling, danze standard/latine, football americano, ginnastica, ginnastica acrobatica, ginnastica agli attrezzi, ginnastica artistica, ginnastica e danza, ginnastica ritmica, giochi nazionali, golf, hockey a rotelle, hockey inline, hockey su ghiaccio, hockey su prato, hornuss, judo, ju-jitsu, karate, kickboxing light, light contact boxing, lotta, lotta svizzera, monociclo, nuoto, nuoto di salvataggio, pallacanestro, pallacesto, pallamano, pallanuoto, pallapugno, pallavolo, parkour, pattinaggio artistico, pattinaggio artistico a rotelle, pattinaggio di velocità a rotelle, pattinaggio di velocità su ghiaccio, pattinaggio sincronizzato, rampichino, rock’n’roll, rugby, ruota di Rhön, scherma, sci di fondo, squash, streethockey, tchoukball, tennis, tennistavolo, trampolino, trial in bicicletta, triathlon, tuffi, unihockey, e wushu/kung fu.
 
 <sup>2</sup> L’UFSPO rilascia il riconoscimento di cui al capoverso 1 se la persona che ne fa richiesta soddisfa i requisiti per l’ammissione alla formazione di base quale monitore G+S nella relativa disciplina sportiva.
 
-###### Art. 19[^27] Riconoscimento quale monitore G+S per gli esperti G+S
+###### Art. 19[^30] Riconoscimento quale monitore G+S per gli esperti G+S
 
 Gli esperti G+S riconosciuti sono titolari del riconoscimento quali monitori G+S per le rispettive discipline sportive e per i rispettivi gruppi di destinatari.
 
-###### Art. 20[^28] Requisiti per dirigere le attività G+S
+###### Art. 20[^31] Requisiti per dirigere le attività G+S
 
 <sup>1</sup> Per dirigere le attività nei corsi e nei campi G+S, i monitori G+S impiegati devono disporre di una formazione ai sensi dell’allegato 3 per il rispettivo gruppo di destinatari.
 
@@ -215,21 +190,21 @@ Gli esperti G+S riconosciuti sono titolari del riconoscimento quali monitori G+S
 
 <sup>3</sup> I monitori G+S necessari ai sensi del capoverso 2 non sono considerati come monitori in più ai sensi dell’allegato 2 OPPSpo e per loro non si versa alcun importo di base ai sensi dell’allegato 3 lettera A OPPSpo.
 
-###### Art. 21[^29]
+###### Art. 21[^32]
 
-###### Art. 22[^30] Allenamenti complementari della condizione fisica e degli aspetti mentali
+###### Art. 22[^33] Allenamenti complementari della condizione fisica e degli aspetti mentali
 
 Nell’ambito dei corsi G+S, allenamenti complementari della condizione fisica e degli aspetti mentali possono essere dispensati da:
 
 - a. monitori G+S con una formazione continua specifica;
 - <sup>b.</sup> monitori G+S senza una formazione continua specifica nelle discipline sportive G+S nelle quali dispongono di un riconoscimento come monitori;
-- c.[^31] ...
+- c.[^34] ...
 
-###### Art. 23 e 24[^32]
+###### Art. 23 e 24[^35]
 
 # Sezione 5: ...
 
-###### Art. 25 e 26[^33]
+###### Art. 25 e 26[^36]
 
 # Sezione 6: Esperti G+S
 
@@ -239,7 +214,7 @@ Nell’ambito dei corsi G+S, allenamenti complementari della condizione fisica e
 
 <sup>2</sup> Adoperandosi come esperti G+S in un corso di formazione o di formazione continua per esperti G+S, gli esperti G+S adempiono anche il dovere di formazione continua cui è vincolato il riconoscimento quali esperti G+S.
 
-<sup>3</sup> ...[^34]
+<sup>3</sup> ...[^37]
 
 ###### Art. 28 Impiego di esperti nella formazione e nel formazione continua dei monitori G+S
 
@@ -248,7 +223,7 @@ Nell’ambito dei corsi G+S, allenamenti complementari della condizione fisica e
 Per le seguenti offerte di formazione e formazione continua dei monitori G+S sono previste eccezioni alla regola del numero massimo di partecipanti per esperto G+S:
 
 - a. nelle discipline sportive canoismo, canottaggio, sci, snowboard, sport di campo/trekking, tavola a vela e vela al massimo 12 partecipanti per esperto G+S;
-- b. nelle discipline sportive alpinismo, arrampicata sportiva e sci escursionismo al massimo 6 partecipanti per esperto G+S.[^35]
+- b. nelle discipline sportive alpinismo, arrampicata sportiva e sci escursionismo al massimo 6 partecipanti per esperto G+S.[^38]
 
 <sup>2</sup> Gli esperti G+S che si adoperano in un’offerta di formazione dei quadri possono essere chiamati ad impartire singole lezioni anche nell’ambito di un’altra offerta simultanea o quasi parallela. Per la loro attività ricevono un contributo globale una tantum.
 
@@ -258,19 +233,19 @@ Per le seguenti offerte di formazione e formazione continua dei monitori G+S son
 
 <sup>1</sup>
 
-Un’indennità ai sensi dell’articolo 1*a* capoverso 4 della legge del 25 settembre 1952[^36] sulle indennità di perdita di guadagno è versata in caso di partecipazione ai corsi e ai moduli della formazione dei quadri G+S indicati di seguito, a condizione che siano svolti in presenza o come evento online in diretta:[^37]
+Un’indennità ai sensi dell’articolo 1*a* capoverso 4 della legge del 25 settembre 1952[^39] sulle indennità di perdita di guadagno è versata in caso di partecipazione ai corsi e ai moduli della formazione dei quadri G+S indicati di seguito, a condizione che siano svolti in presenza o come evento online in diretta:[^40]
 
 - a. corsi per i monitori G+S svolti dall’UFSPO o dai Cantoni;
 - b. corsi per i coach G+S svolti dall’UFSPO o dai Cantoni;
-- c.[^38] ...
+- c.[^41] ...
 - d. corsi per gli esperti G+S svolti dall’UFSPO;
 - e. corsi per i quadri secondo l’articolo 43 capoverso 4 OPPSpo per un massimo di 5 giorni per anno civile;
 - f. moduli di formazione continua per i quadri G+S svolti dall’UFSPO o dai Cantoni, per un massimo di 30 giorni per anno civile;
-- g.[^39] corsi di formazione degli allenatori della Scuola universitaria federale dello sport di Macolin per la preparazione di esami federali di professione ed esami professionali superiori per l’ottenimento del titolo di «allenatore di sport di prestazione con attestato federale» e del titolo di «allenatore di sport di punta con diploma federale» per un massimo di 6 giorni per ciascun corso.
+- g.[^42] corsi di formazione degli allenatori della Scuola universitaria federale dello sport di Macolin per la preparazione di esami federali di professione ed esami professionali superiori per l’ottenimento del titolo di «allenatore di sport di prestazione con attestato federale» e del titolo di «allenatore di sport di punta con diploma federale» per un massimo di 6 giorni per ciascun corso.
 
 <sup>2</sup> Se un’offerta di formazione dei quadri G+S è parte integrante del ciclo formativo di un’istituzione di formazione cantonale, in deroga al capoverso 1 la partecipazione a tale offerta non dà diritto ad alcuna indennità.
 
-<sup>3</sup> Nessuna indennità per perdita di guadagno è corrisposta alle persone che sono state autorizzate a svolgere un’attività di quadro G+S in virtù dell’articolo 21 capoverso 2 OPPSpo, ma che non esercitano un’attività lucrativa in Svizzera.[^40]
+<sup>3</sup> Nessuna indennità per perdita di guadagno è corrisposta alle persone che sono state autorizzate a svolgere un’attività di quadro G+S in virtù dell’articolo 21 capoverso 2 OPPSpo, ma che non esercitano un’attività lucrativa in Svizzera.[^43]
 
 # Sezione 8: Disposizione finale
 
@@ -412,73 +387,70 @@ Allegato 3
 | Volteggio | Volteggio, equitazione |
 | Wushu/kung fu | Wushu/kung fu |
 
-1.2 Per lo svolgimento di un’attività G+S nelle discipline sportive alpinismo, sci escursionismo e sport di campo/trekking almeno uno dei monitori impiegati deve disporre, a complemento di quanto indicato al numero 1 ed entro il 31 dicembre 2025, di:
+1.2 Per lo svolgimento di un campo G+S nella disciplina sportiva sport di campo/trekking almeno uno dei monitori impiegati deve disporre, a complemento di quanto indicato al numero 1.1, di:
 
 - a) una formazione di base di durata superiore a 8 giorni; o
-- b) una formazione complementare come capocorso o capocampo.
+- b) una formazione complementare come capocampo.
 
 ## 2. Riconoscimento complementare «sicurezza» richiesto
 
-Per svolgere attività G+S con elevate disposizioni di sicurezza nelle seguenti discipline sportive almeno uno dei monitori G+S impiegati deve disporre, a complemento di quanto indicato al numero 1, del relativo riconoscimento complementare «sicurezza»:
+Per svolgere attività G+S con elevate disposizioni di sicurezza nelle seguenti discipline sportive almeno uno dei monitori G+S impiegati deve disporre, a complemento di quanto indicato al numero 1, del riconoscimento complementare «sicurezza» riportato qui di seguito:
 
 | Disciplina sportiva | Attività specifica | Riconoscimento complementare «sicurezza» richiesto |
 |---|---|---|
-| Canoismo | Attività in acque vive fino al grado di difficoltà II (escursioni) | Canoismo con qualifica complementare «escursioni» o canoismo con qualifica complementare «acque vive» |
-| Canoismo | Attività in acque vive con un grado di difficoltà superiore al II (acque vive) | Canoismo con qualifica complementare «acque vive» |
-| Sci/snowboard | Discese autonome fuori pista in terreno aperto fino con grado di difficoltà PD | Sci con qualifica complementare «freeride» |
-
-## 3. Formazione continua «sicurezza» richiesta
-
-Per svolgere attività G+S con elevate disposizioni di sicurezza nelle seguenti discipline sportive almeno uno dei monitori G+S impiegati deve disporre, a complemento di quanto indicato al numero 1, della relativa formazione continua «sicurezza»:
-
-| Disciplina sportiva | Attività specifica | Formazione continua «sicurezza» richiesta |
-|---|---|---|
-| Alpinismo | – Ascensioni alpinistiche fino al grado di difficoltà PD+– Vie attrezzate di arrampicata sportiva con più tiri– Parete di arrampicata | Capocorso 1 |
-| Alpinismo | Ascensioni alpinistiche senza limitazioni di difficoltà | Capocorso 2 |
-| Arrampicata sportiva | Arrampicata sportiva su roccia | Capocorso |
-| Sci escursionismo | Sci escursionismo senza ghiacciai e creste che richiedono il supporto di corde | Capocorso 1 |
-| Sci escursionismo | Sci escursionismo senza limitazioni di difficoltà | Capocorso 2 |
-| Sport di campo/trekking | Escursioni a piedi con pernottamento in bivacco al di sopra del limite della vegetazione, in un ambito fino al T3 compreso | Sport di campo/trekking con qualifica complementare nell’ambito di sicurezza «montagna» |
-| Sport di campo/trekking | – Attività in acque vive fino al grado di difficoltà II svolte con imbarcazioni aperte o su zattere– Trekking impegnativo su torrenti e fiumi– Nuoto impegnativo nei fiumi– Surf sul fiume | Sport di campo/trekking con qualifica complementare nell’ambito di sicurezza «acqua» |
-| Sport di campo/trekking | – Campo invernale in una zona isolata senza accesso garantito ai mezzi in inverno– Pernottamenti invernali in tenda, igloo ecc. senza che sia possibile raggiungere rapidamente un accampamento con accesso garantito ai mezzi in inverno– Escursione impegnativa o lunga con racchette da neve | Sport di campo/trekking con qualifica complementare nell’ambito di sicurezza «inverno» |
+| Alpinismo | – Gite di alta montagna dal grado di difficoltà PD- fino a PD+– Vie a più tiri assicurate | Alpinismo con complemento «gite PD» |
+| Alpinismo | – Gite di alta montagna con un grado di difficoltà da AD–– Vie a più tiri | Alpinismo con complemento «gite di alta montagna» |
+| Canoismo | Attività in acque vive fino al grado di difficoltà II (escursioni) | Canoismo con complemento «escursioni» o canoismo con complemento «acque vive» |
+| Canoismo | Attività in acque vive con un grado di difficoltà superiore al II (acque vive) | Canoismo con complemento «acque vive» |
+| Sport di campo/<br>trekking | Escursioni a piedi con pernottamento in bivacco al di sopra del limite della vegetazione, in un ambito fino al T3 compreso | Sport di campo/trekking con complemento nell’ambito di sicurezza «montagna» |
+| Sport di campo/<br>trekking | – Attività in acque vive fino al grado di difficoltà II svolte con imbarcazioni aperte o su zattere– Trekking impegnativo su torrenti e fiumi– Nuoto impegnativo nei fiumi– Surf sul fiume | Sport di campo/trekking con complemento nell’ambito di sicurezza «acqua» |
+| Sport di campo/<br>trekking | – Campo invernale in una zona isolata senza accesso garantito ai mezzi in inverno– Pernottamenti invernali in tenda, igloo ecc. senza che sia possibile raggiungere rapidamente un accampamento con accesso garantito ai mezzi in inverno– Escursione impegnativa o lunga con racchette da neve | Sport di campo/trekking con complemento nell’ambito di sicurezza «inverno» |
+| Sci | Discese autonome fuori pista in terreno aperto con grado di difficoltà fino a PD | Sci con complemento «freeride» |
+| Snowboard | Discese autonome fuori pista in terreno aperto con grado di difficoltà fino a PD | Snowboard con complemento «freeride» |
+| Sci escursionismo | Sci escursionismo con grado di difficoltà da PD a AD+ senza ghiacciai e creste che richiedono il supporto di corde | Sci escursionismo con complemento «gite AD» |
+| Sci escursionismo | Gite scialpinistiche di alta montagna con grado di difficoltà da D– | Sci escursionismo con complemento «gite scialpinistiche di alta montagna» |
+| Arrampicata sportiva | Arrampicata sportiva su roccia | Arrampicata sportiva con complemento «roccia» |
 
 [^1]: RS 415.01
 [^2]: RS 415.011
 [^3]: RS 834.11
-[^4]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 16 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6595).
-[^5]: Abrogato dal n. I dell’O dell’UFSPO del 26 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4129).
-[^6]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
-[^7]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
-[^8]: Abrogato dal n. I dell’O dell’UFSPO del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6595).
-[^9]: Nuovo testo giusta il n. I dell’O dell’UFSPO dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1537).
-[^10]: Nuovo testo giusta il n. I dell’O dell’UFSPO dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1537).
-[^11]: Abrogata dal n. I dell’O dell’UFSPO del 26 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4129).
-[^12]: Introdotto dal n. I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
-[^13]: Nuova espressione giusta il n. I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219). Di detta mod. é tenuto conto in tutto il presente testo.
-[^14]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4129).
-[^15]: Abrogato dal n. I dell’O dell’UFSPO del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6595).
-[^16]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4129).
-[^17]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
-[^18]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 16 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6595).
-[^19]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 16 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6595).
-[^20]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
-[^21]: Nuovo testo giusta il n. I dell’O dell’UFSPO dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1537).
-[^22]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 16 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6595).
-[^23]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
-[^24]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
-[^25]: Abrogato dal n. I dell’O dell’UFSPO del 30 mar. 2022, con effetto dal 1° dic. 2022 (RU 2022 219).
-[^26]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
-[^27]: Nuovo testo giusta il n. I dell’O dell’UFSPO dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1537).
-[^28]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
-[^29]: Abrogato dal n. I dell’O dell’UFSPO del 30 mar. 2022, con effetto dal 1° dic. 2022 (RU 2022 219).
-[^30]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4129).
-[^31]: Abrogata dal n. I dell’O dell’UFSPO del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6595).
-[^32]: Abrogati dal n. I dell’O dell’UFSPO del 26 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4129).
-[^33]: Abrogati dal n. I dell’O dell’UFSPO del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6595).
-[^34]: Abrogato dal n. I dell’O dell’UFSPO del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6595).
-[^35]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
-[^36]: RS 834.1
-[^37]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
-[^38]: Abrogata dal n. I dell’O dell’UFSPO del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6595).
-[^39]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
-[^40]: Nuovo testo giusta il n. I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
+[^4]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 16 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6595).
+[^5]: Abrogato dalla cifra I dell’O dell’UFSPO del 26 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4129).
+[^6]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 675).
+[^7]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
+[^8]: Abrogato dalla cifra I dell’O dell’UFSPO del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6595).
+[^9]: Nuovo testo giusta la cifra I dell’O dell’UFSPO dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1537).
+[^10]: Nuovo testo giusta la cifra I dell’O dell’UFSPO dell’8 apr. 2020, in vigore dal 1 ° ott. 2021 (RU 2020 1537).
+[^11]: Abrogata dalla cifra I dell’O dell’UFSPO del 26 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4129).
+[^12]: Introdotto dalla cifra I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
+[^13]: Nuova espressione giusta la cifra I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219). Di detta mod. é tenuto conto in tutto il presente testo.
+[^14]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4129).
+[^15]: Abrogato dalla cifra I dell’O dell’UFSPO del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6595).
+[^16]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4129).
+[^17]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
+[^18]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 16 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6595).
+[^19]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 16 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6595).
+[^20]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
+[^21]: Abrogato dalla cifra I dell’O dell’UFSPO del 29 ott. 2025, con effetto dal 1° gen. 2026 (RU 2025 675).
+[^22]: Nuovo testo giusta la cifra I dell’O dell’UFSPO dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1537).
+[^23]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 675).
+[^24]: Abrogato dalla cifra I dell’O dell’UFSPO del 29 ott. 2025, con effetto dal 1° gen. 2026 (RU 2025 675).
+[^25]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
+[^26]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
+[^27]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 675).
+[^28]: Abrogato dalla cifra I dell’O dell’UFSPO del 30 mar. 2022, con effetto dal 1° dic. 2022 (RU 2022 219).
+[^29]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
+[^30]: Nuovo testo giusta la cifra I dell’O dell’UFSPO dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1537).
+[^31]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
+[^32]: Abrogato dalla cifra I dell’O dell’UFSPO del 30 mar. 2022, con effetto dal 1° dic. 2022 (RU 2022 219).
+[^33]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4129).
+[^34]: Abrogata dalla cifra I dell’O dell’UFSPO del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6595).
+[^35]: Abrogati dalla cifra I dell’O dell’UFSPO del 26 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4129).
+[^36]: Abrogati dalla cifra I dell’O dell’UFSPO del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6595).
+[^37]: Abrogato dalla cifra I dell’O dell’UFSPO del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6595).
+[^38]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
+[^39]: RS 834.1
+[^40]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
+[^41]: Abrogata dalla cifra I dell’O dell’UFSPO del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6595).
+[^42]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
+[^43]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 219).
