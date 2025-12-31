@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 lang: "de"
-version: "2025-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/777/versions/4521/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/777/versions/4617/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11230"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenös
 
 (Strassenverkehrsverordnung)
 
-vom 09.12.1986 (Stand 01.09.2025)
+vom 09.12.1986 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -229,8 +229,9 @@ beschliesst:
 
 <sup>2</sup> Davon ausgenommen ist die Übertragung von solchen Kontrollschildern
 
-- a. \* auf Geschwister sowie auf Personen, die in gerader Linie mit dem alten Halter oder der alten Halterin verwandt sind,
-- b. \* auf Ehegatten und auf eingetragene Partner,
+- a. \* auf Geschwister sowie auf Personen, die in gerader Linie mit dem bisherigen Halter oder der bisherigen Halterin verwandt sind,
+- b. \* auf den Ehegatten oder die Ehegattin sowie auf den eingetragenen Partner oder die eingetragene Partnerin,
+- b<sup>bis</sup>. \* auf den Lebenspartner oder die Lebenspartnerin, der oder die mit dem bisherigen Halter oder der bisherigen Halterin seit mindestens fünf Jahren ununterbrochen einen gemeinsamen Haushalt führt,
 - c. \* bei Übernahme von Geschäftsfahrzeugen infolge Kauf, Umstrukturierung, Namensänderung eines Unternehmens und dergleichen, sofern der neue Halter oder die neue Halterin im Handelsregister eingetragen ist,
 - d. \* bei Firmengründungen, wenn der Gründer oder die Gründerin das private Fahrzeug in die Firma einbringt und diese im Handelsregister eingetragen ist.
 
@@ -442,7 +443,10 @@ G 1986 262
 | § 16b Abs. 1 | 15.10.2024 | 01.01.2025 | geändert | G 2024-064 |
 | § 16c | 12.12.2000 | 01.01.2001 | eingefügt | G 2000 408 |
 | § 16c Abs. 2, a. | 15.10.2024 | 01.01.2025 | geändert | G 2024-064 |
+| § 16c Abs. 2, a. | 09.12.2025 | 01.01.2026 | geändert | G 2025-101 |
 | § 16c Abs. 2, b. | 01.12.2006 | 01.01.2007 | geändert | G 2006 377 |
+| § 16c Abs. 2, b. | 09.12.2025 | 01.01.2026 | geändert | G 2025-101 |
+| § 16c Abs. 2, b<sup>bis</sup>. | 09.12.2025 | 01.01.2026 | eingefügt | G 2025-101 |
 | § 16c Abs. 2, c. | 15.10.2024 | 01.01.2025 | geändert | G 2024-064 |
 | § 16c Abs. 2, d. | 15.10.2024 | 01.01.2025 | geändert | G 2024-064 |
 | Titel 7 | 27.11.1987 | 01.01.1988 | eingefügt | G 1987 300 |
@@ -614,6 +618,9 @@ G 1986 262
 | 10.12.2024 | 01.01.2025 | § 26d Abs. 1 | geändert | G 2024-094 |
 | 01.07.2025 | 01.09.2025 | Titel 7.1a | eingefügt | G 2025-057 |
 | 01.07.2025 | 01.09.2025 | § 22a | eingefügt | G 2025-057 |
+| 09.12.2025 | 01.01.2026 | § 16c Abs. 2, a. | geändert | G 2025-101 |
+| 09.12.2025 | 01.01.2026 | § 16c Abs. 2, b. | geändert | G 2025-101 |
+| 09.12.2025 | 01.01.2026 | § 16c Abs. 2, b<sup>bis</sup>. | eingefügt | G 2025-101 |
 
 [^1]: SRL Nr. 776. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 680. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
