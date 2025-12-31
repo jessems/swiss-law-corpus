@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.442"
 title: "Geoinformationsverordnung"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/237269/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258443/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18539"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 211.442
 
 Geoinformationsverordnung * (TG GeoIV)
-vom 22. November 2011 (Stand 1. Juli 2020)
+vom 22. November 2011 (Stand 1. Januar 2026)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -30,8 +30,7 @@ und die Berichterstattung.
 Mitwirkung
 1 Eine beratende Mitwirkung des GIV ist insbesondere in folgenden Bereichen zu
 gewährleisten:
-1.
-Erstellung und Überarbeitung des Geobasisdatenkatalogs;
+1. * Erstellung und Überarbeitung des Geobasisdatenkatalogs und des Verzeichnisses der kantonalen Ergänzungen zum Katalog der Geobasisdaten des Bundesrechts;
 2.
 Festlegung der Normen für Geobasisdaten und Geometadaten;
 3.
@@ -43,12 +42,9 @@ Erarbeitung von technischen Vorschriften und Modellen für den Kataster der
 öffentlich-rechtlichen Eigentumsbeschränkungen und den Leitungskataster;
 6.
 Regelungen zur Finanzierung.
-§ 4
 
 1)
 2)
-
-Begriffe
 
 SR 510.62
 RB 211.441
@@ -61,44 +57,37 @@ RB 211.441
 
 TG GeoIV
 
-Die Bedeutung der in dieser Verordnung verwendeten Begriffe entspricht den Begriffsbestimmungen des Bundesgesetzes über Geoinformation 1) und des dazugehörenden Verordnungsrechts2).
-1
-
+§ 4
+Begriffe
+1 Die Bedeutung der in dieser Verordnung verwendeten Begriffe entspricht den Begriffsbestimmungen des Bundesgesetzes über Geoinformation 1) und des dazugehörenden Verordnungsrechts2).
 § 5
 Anhänge, Verzeichnis
-1 Die Anhänge zu dieser Verordnung enthalten:
-1.
-Anhang 1: Katalog der Geobasisdaten des kantonalen Rechts;
-2. * Anhang 2: Andere elektronisch direkt zugängliche Geodaten;
-3. * Anhang 3: Preisliste für Geodatenbezug.
-2 Das Amt für Geoinformation führt ein Verzeichnis der kantonalen Ergänzungen
-zum Katalog der Geobasisdaten des Bundesrechts.
-3 Die Anhänge und das Verzeichnis werden unter Mitwirkung der nach der Fachgesetzgebung zuständigen Stellen vom Departement periodisch überprüft.
-§ 6
-Geobasisdatenkatalog
-1 Der Katalog der Geobasisdaten des kantonalen Rechts umfasst folgende Spalten:
-1.
-Bezeichnung des Datensatzes;
-2.
-Rechtsgrundlage;
-3.
-zuständige Stelle;
-4.
-Georeferenzdaten;
-5.
-Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (Aufnahme und
-Information über laufende Änderungen);
-6.
-Zugangsberechtigungsstufe;
-7.
-Download-Dienst;
-8.
-Identifikator.
+1 Es werden die Geobasisdaten des kantonalen Rechts gemäss Anhang 1 geführt. *
+2 Es werden die Geodaten gemäss Anhang 2 geführt. *
+3 Für den Bezug von Geodaten gelten die Preise gemäss Anhang 3. *
+4 Das Amt für Geoinformation führt ein Verzeichnis der kantonalen Ergänzungen
+zum Katalog der Geobasisdaten des Bundesrechts. *
+§ 6*
+
+…
+
 § 7
 Verbindliche Normen
 1 Das Amt für Geoinformation bezeichnet unter Mitwirkung der übrigen zuständigen
-Ämter des Kantons die für Geobasisdaten und Geometadaten verbindlichen Normen.
+Ämter des Kantons die für Geobasisdaten, andere elektronisch direkt zugängliche
+Geodaten und Geometadaten verbindlichen Normen. *
 2 Es berücksichtigt dabei die Vorgaben des Bundes und den Stand der Technik.
+
+2. Bezugssysteme und Bezugsrahmen
+§ 8
+Amtlicher Lage- und Höhenbezug
+1 Der Lagebezug und der Höhenbezug der Geodaten richten sich unter Berücksichtigung der festgelegten Übergangsfristen nach den geodätischen Beschreibungen des
+Bundesrechts. *
+§ 9
+Transformation anderer Bezugssysteme
+1 Für Geodaten, die andere räumliche Bezugssysteme verwenden, muss die nach der
+jeweiligen Fachgesetzgebung zuständige Stelle die Transformation in die amtlichen
+Bezugssysteme und Bezugsrahmen gewährleisten. *
 
 1)
 2)
@@ -112,21 +101,11 @@ TG GeoIV
 
 211.442
 
-2. Bezugssysteme und Bezugsrahmen
-§ 8
-Amtlicher Lage- und Höhenbezug
-1 Der Lagebezug und der Höhenbezug der Geobasisdaten richten sich unter Berücksichtigung der festgelegten Übergangsfristen nach den geodätischen Beschreibungen
-des Bundesrechts.
-§ 9
-Transformation anderer Bezugssysteme
-1 Für Geobasisdaten, welche andere räumliche Bezugssysteme verwenden, muss die
-nach der jeweiligen Fachgesetzgebung zuständige Stelle die Transformation in die
-amtlichen Bezugssysteme und Bezugsrahmen gewährleisten.
-
 3. Geodaten- und Darstellungsmodelle
 § 10
 Grundsatz
-1 Jedem Thema des Geobasisdatenkatalogs wird mindestens ein Geodatenmodell zugeordnet.
+1 Jedem Thema des Geobasisdatenkatalogs und des Verzeichnisses der kantonalen
+Ergänzungen zu den Geobasisdaten des Bundesrechts wird mindestens ein Geodatenmodell zugeordnet. *
 § 11
 Geodatenmodelle
 1 Auf Antrag der nach der jeweiligen Fachgesetzgebung zuständigen kantonalen
@@ -134,14 +113,16 @@ Stelle gibt das Departement ein Geodatenmodell vor und beschreibt dieses. Es leg
 darin die Struktur und den Detaillierungsgrad fest.
 2 Ein Geodatenmodell wird innerhalb des fachgesetzlichen Rahmens bestimmt durch
 die fachlichen Anforderungen und den Stand der Technik.
+3 Das Departement kann den durch das Bundesrecht vorgeschriebenen Inhalt der
+amtlichen Vermessung in eigenständigen Geodatenmodellen erweitern und weitergehende Anforderungen an die Vermessung vorschreiben. *
 § 12
 Beschreibungssprache
 1 Das Departement legt die allgemeine Beschreibungssprache für Geobasisdaten fest.
 § 13
 Darstellungsmodelle
-1 Auf Antrag der nach der jeweiligen Fachgesetzgebung zuständigen kantonalen
-Stelle gibt das Departement ein oder mehrere Darstellungsmodelle vor und beschreibt diese. Es legt insbesondere den Detaillierungsgrad, die Signaturen und die
-Legenden fest.
+1 Die nach der jeweiligen Fachgesetzgebung zuständige kantonale Stelle kann in ihrem Fachbereich ein oder mehrere Darstellungsmodelle vorgeben und beschreibt
+diese. Die Beschreibung legt insbesondere den Detaillierungsgrad, die Signaturen
+und die Legenden fest. *
 2 Ein Darstellungsmodell wird innerhalb des fachgesetzlichen Rahmens bestimmt
 durch:
 1.
@@ -150,33 +131,30 @@ das Geodatenmodell;
 die fachlichen Normen und Anforderungen;
 3.
 die Bedürfnisse der Nutzerinnen und Nutzer;
+4.
+den Stand der Technik;
+5.
+allfällige interkantonale Übereinkünfte.
+§ 14
+Geometadaten
+1 Alle Geobasisdaten und die anderen elektronisch direkt zugänglichen Geodaten
+werden durch Geometadaten beschrieben. *
+2 Das Departement legt die Norm für die Geometadaten fest.
+3 Geometadaten unterstehen sinngemäss den gleichen Vorschriften wie die entsprechenden Geodaten. *
 
 3
 
 211.442
-4.
-5.
 
 TG GeoIV
-
-den Stand der Technik;
-allfällige interkantonale Übereinkünfte.
-
-§ 14
-Geometadaten
-1 Alle Geobasisdaten werden durch Geometadaten beschrieben.
-2 Das Departement legt die Norm für die Geometadaten fest.
-3 Geometadaten unterstehen sinngemäss den gleichen Vorschriften wie die entsprechenden Geobasisdaten.
 
 4. Verfügbarkeit und Archivierung
 § 15
 Nachhaltige Verfügbarkeit
-1 Geobasisdaten sind so aufzubewahren, dass sie in Bestand und Qualität erhalten
-bleiben.
-2 Die Geobasisdaten sind nach anerkannten Normen und nach dem Stand der Technik zu sichern. Insbesondere sind die Daten periodisch in geeignete Datenformate
-auszulagern und separat sicher aufzubewahren.
-3 Für die zuständigen kantonalen Stellen bewahrt das Amt für Geoinformation die
-Geobasisdaten auf.
+1 Geobasisdaten und andere elektronisch direkt zugängliche Geodaten sind so aufzubewahren, dass sie in Bestand und Qualität erhalten bleiben. *
+2 Die Geobasisdaten und die anderen elektronisch direkt zugänglichen Geodaten sind
+nach anerkannten Normen und nach dem Stand der Technik zu sichern. Insbesondere sind die Daten periodisch in geeignete Datenformate auszulagern und separat sicher aufzubewahren. *
+3 Die in der Zuständigkeit des Kantons liegenden Geobasisdaten und anderen elektronisch direkt zugänglichen Geodaten bewahrt das Amt für Geoinformation auf. *
 § 16
 Nachführung
 1 Enthalten die fachgesetzlichen Vorschriften keine Bestimmungen über Zeitpunkt
@@ -192,59 +170,58 @@ den Stand der Technik;
 die Kosten der Nachführung.
 § 17
 Historisierung
-1 Das Amt für Geoinformation stellt sicher, dass die Geobasisdaten, die eigentümeroder behördenverbindliche Beschlüsse abbilden, nach anerkannten Normen und
-nach dem Stand der Technik historisiert werden.
+1 Geobasisdaten, die eigentümer- oder behördenverbindliche Beschlüsse abbilden,
+werden so historisiert, dass jeder Rechtszustand mit hinreichender Sicherheit und
+vertretbarem Aufwand innert nützlicher Frist rekonstruiert werden kann. *
+2 Für die Historisierung der Geobasisdaten und der anderen elektronisch direkt zugänglichen Geodaten ist die nach § 9 TG GeoIG zuständige Stelle verantwortlich. *
+3 Bei Geobasisdaten, die in der Zuständigkeit der Gemeinden liegen, kann die Historisierung durch die nach § 9 TG GeoIG zuständige kantonale Stelle unter Beizug der
+Gemeinden wahrgenommen werden. *
+4 Die Historisierungsmethode wird dokumentiert. *
 § 18
 Archivierung
-1 Das Staatsarchiv ist zuständig für die Archivierung jener Geobasisdaten, für die
-nach der Fachgesetzgebung nicht der Bund zuständig ist.
-2 Es erstellt ein Archivierungskonzept nach den Vorgaben des Bundesrechts.
+1 Bei Geodaten, die in der Zuständigkeit des Kantons liegen, richtet sich die Archivierung nach dem Gesetz über Aktenführung und Archivierung (ArchivG)1). *
+1bis Bei Geobasisdaten, die in der Zuständigkeit der Gemeinden liegen, stellen diese
+gemäss ArchivG die Archivierung sicher. *
+1)
 
 4
 
-211.442
+RB 432.10
 
 TG GeoIV
+
+211.442
+
+Das Staatsarchiv erstellt ein Archivierungskonzept nach den Vorgaben des Bundesrechts. *
+2
 
 5. Zugang und Nutzung
 § 19
 Zugangsberechtigungsstufen
-1 Die Geobasisdaten werden folgenden Zugangsberechtigungsstufen zugewiesen:
-1.
-öffentlich zugängliche Geobasisdaten: Stufe A;
-2.
-beschränkt öffentlich zugängliche Geobasisdaten: Stufe B;
-3.
-nicht öffentlich zugängliche Geobasisdaten: Stufe C.
-2 Im Geobasisdatenkatalog sind die Zugangsberechtigungsstufen der Geobasisdaten
-festgelegt.
+1 Die Geobasisdaten und die anderen elektronisch direkt zugänglichen Geodaten
+werden folgenden Zugangsberechtigungsstufen zugewiesen: *
+1. * öffentlich zugänglich: Stufe A
+2. * beschränkt öffentlich zugänglich: Stufe B
+3. * nicht öffentlich zugänglich: Stufe C
+2 Im Geobasisdatenkatalog und im Verzeichnis der kantonalen Ergänzungen zum
+Katalog der Geobasisdaten des Bundesrechts sind die Zugangsberechtigungsstufen
+der Geobasisdaten und der anderen elektronisch direkt zugänglichen Geodaten festgelegt. *
 § 20
 Zugang
-1 Der Zugang zu den Geobasisdaten der einzelnen Zugangsberechtigungsstufen richtet sich nach den entsprechenden Regelungen des Bundes.
+1 Der Zugang zu den Geobasisdaten und den anderen elektronisch direkt zugänglichen Geodaten der einzelnen Zugangsberechtigungsstufen richtet sich nach den entsprechenden Regelungen des Bundes. *
 § 21
 Nutzung
 1 Die Regelungen des Bundes betreffend Nutzung, Einwilligung, Datenschutz, Quellenangabe, vertragliche Regelungen sowie Vernichtung widerrechtlich genutzter
 Geobasisdaten gelten sinngemäss.
+§ 21a * Offene Verwaltungsdaten
+1 Gemäss § 6 Abs. 3 Open Government Data Verordnung (OGDV) 1) macht das Amt
+für Geoinformation die im Zuständigkeitsbereich des Kantons liegenden Geobasisdaten und anderen elektronisch zugänglichen Geodaten der Zugangsberechtigungsstufe A durch Geodienste als offene Verwaltungsdaten zugänglich.
+2 Bei offenen Verwaltungsdaten gilt die Einwilligung zur Nutzung als erteilt.
+3 Bei übermässiger, unangemessener oder missbräuchlicher Nutzung kann der Zugang eingeschränkt oder verweigert werden.
+4 Zur Verhinderung von übermässiger, unangemessener oder missbräuchlicher Nutzung kann die zuständige Stelle den freien Zugang durch geeignete Instrumente, einschliesslich der Erfassung von IP-Adressen, überwachen.
+1)
 
-6. Geodienste
-§ 22
-Dienste für Geobasisdaten
-1 Die Geobasisdaten werden durch folgende Geodienste zugänglich und nutzbar gemacht:
-1.
-durch Darstellungsdienste: alle Geobasisdaten der Zugangsberechtigungsstufen A und B;
-2.
-durch Download-Dienste: die im Geobasisdatenkatalog entsprechend bezeichneten Geobasisdaten;
-3.
-durch Suchdienste: die Geometadaten der Geobasisdaten.
-§ 23
-Aufbau und Betrieb
-1 Die Zuständigkeit für den Aufbau und Betrieb der Geodienste liegt entsprechend
-der jeweiligen Fachgesetzgebung beim Kanton oder bei den Gemeinden.
-2 In den Bereichen des Kantons ist das Amt für Geoinformation zuständig.
-3 Die Gemeinden können die Aufgabe an Dritte übertragen.
-§ 24
-
-Bereichsübergreifende Geodienste
+RB 170.72
 
 5
 
@@ -252,34 +229,54 @@ Bereichsübergreifende Geodienste
 
 TG GeoIV
 
-Das Amt für Geoinformation betreibt die folgenden bereichsübergreifenden Geodienste:
-1.
-vernetzter Suchdienst für die Geometadaten aller Geobasisdaten;
-2.
-vernetzter Suchdienst für Geodienste im Sinne dieser Verordnung;
-3.
-Dienst für die Transformation zwischen den amtlichen Bezugsrahmen;
-4.
-vernetzter Zugang zu den Geobasisdaten.
-1
+6. Geodienste
+§ 22
 
+Dienste für Geobasisdaten und andere elektronisch direkt zugängliche
+Geodaten *
+1 Die Geobasisdaten und die anderen elektronisch direkt zugänglichen Geodaten
+werden durch folgende Geodienste zugänglich und nutzbar gemacht: *
+1. * durch Darstellungsdienste: alle Geodaten der Zugangsberechtigungsstufen A
+und B
+2. * durch Download-Dienste: die im Geobasisdatenkatalog und im Verzeichnis
+der kantonalen Ergänzungen zum Katalog der Geobasisdaten des Bundesrechts entsprechend bezeichneten Geodaten
+3. * durch Suchdienste: die Geometadaten der Geodaten
+§ 23
+Aufbau und Betrieb
+1 Die Zuständigkeit für den Aufbau und Betrieb der Geodienste liegt entsprechend
+der jeweiligen Fachgesetzgebung beim Kanton oder bei den Gemeinden.
+2 In den Bereichen des Kantons ist das Amt für Geoinformation zuständig.
+3 Die Gemeinden können die Aufgabe an Dritte übertragen.
+§ 24
+Bereichsübergreifende Geodienste
+1 Das Amt für Geoinformation betreibt die folgenden bereichsübergreifenden Geodienste für Geobasisdaten und andere elektronisch direkt zugängliche Geodaten: *
+1. * vernetzter Suchdienst für die Geometadaten aller Geodaten
+2. * vernetzter Suchdienst für Geodienste im Sinne dieser Verordnung
+3. * …
+4. * vernetzter Zugang zu den Geodaten
 § 25
 Ergänzende Weisungen
 1 Das Amt für Geoinformation kann für Geodienste Weisungen über die qualitativen
 und technischen Anforderungen im Hinblick auf eine optimale Vernetzung erlassen.
 2 Die nach der jeweiligen Fachgesetzgebung zuständige kantonale Stelle kann in ihrem Fachbereich ergänzende Weisungen erlassen.
 
+6
+
+TG GeoIV
+
+211.442
+
 7. Datenaustausch zwischen Kanton, Gemeinden und Betrieben
 § 26
 Unentgeltlicher Zugang
 1 Die nach der jeweiligen Fachgesetzgebung zuständigen Stellen von Kanton und
-Gemeinden sowie der von diesen beauftragten Ver- und Entsorgungsbetriebe gewähren sich auf Anfrage gegenseitig unentgeltlichen Zugang zu Geobasisdaten der Zugangsberechtigungsstufen A und B.
+Gemeinden sowie der von diesen beauftragten Ver- und Entsorgungsbetriebe gewähren sich auf Anfrage gegenseitig unentgeltlichen Zugang zu Geobasisdaten und
+anderen elektronisch direkt zugänglichen Geodaten der Zugangsberechtigungsstufen
+A und B. *
 § 27
 Einschränkung des Zugangs
-1 Zu Geobasisdaten der Zugangsberechtigungsstufe C wird der Zugang nur gewährt,
-soweit:
-1.
-die anfragende Stelle nachweist, dass sie die Daten für die Erfüllung ihres gesetzlichen Auftrages benötigt;
+1 Zu Geobasisdaten und anderen elektronisch direkt zugängliche Geodaten der Zugangsberechtigungsstufe C wird der Zugang nur gewährt, soweit *
+1. * die anfragende Stelle nachweist, dass sie die Daten für die Erfüllung ihres gesetzlichen Auftrages benötigt,
 2.
 der Zugang die innere oder äussere Sicherheit nicht gefährdet.
 
@@ -289,17 +286,6 @@ Bundesrecht
 1 Führung und Betrieb des Katasters richten sich nach Bundesrecht, insbesondere
 nach der Verordnung des Bundesrates über den Kataster der öffentlich-rechtlichen
 Eigentumsbeschränkungen (ÖREBKV)1).
-
-1)
-
-6
-
-SR 510.622.4
-
-TG GeoIV
-
-211.442
-
 § 29
 Verantwortliche Stelle
 1 Das Amt für Geoinformation ist die für den Kataster verantwortliche Stelle.
@@ -308,40 +294,11 @@ des Katasters sowie die erforderlichen Rahmen- und Datenmodelle.
 3 Es erlässt die notwendigen ergänzenden Regelungen, insbesondere bezüglich:
 1.
 Bereitstellung, Prüfung und Abgabe der Daten sowie Bestätigung der Anforderungserfüllung;
-2.
-Aufbau und Betrieb der Datensammelstellen;
+2. * Aufbau und Betrieb der Datenverwaltungsstellen
 3.
 Einzelheiten des Beglaubigungsverfahrens;
 4.
 Qualitätssicherung.
-§ 30
-Organisation
-1 Die Zuständigkeiten für die Führung und den Betrieb des Katasters gliedern sich
-nach folgenden Funktionen:
-1.
-Bereitstellung der Daten;
-2.
-Datensammelstellen;
-3.
-Katasterführung;
-4.
-Auszüge und Beglaubigungen.
-§ 31
-Bereitstellung der Daten
-1 Die Bereitstellung der Daten obliegt den nach der jeweiligen Fachgesetzgebung zuständigen Stellen von Kanton und Gemeinden. Diese können für die Bereitstellung
-der Daten Private beauftragen.
-2 Die Daten sind zeitgerecht und in der verlangten Qualität den Datensammelstellen
-zur Verfügung zu stellen.
-3 Im Übrigen richten sich die Aufgaben nach Art. 5 ÖREBKV1).
-§ 32
-Datensammelstellen
-1 Datensammelstelle für Daten im Zuständigkeitsbereich des Kantons ist das Amt für
-Geoinformation.
-2 Die Gemeinden betreiben für Daten in ihrem Zuständigkeitsbereich eine eigene
-Datensammelstelle oder beauftragen Private oder das Amt für Geoinformation mit
-dem Betrieb einer Datensammelstelle. *
-3 Die Datensammelstellen, die von den Gemeinden oder von beauftragten Privaten
-betrieben werden, prüfen die Daten gemäss den kantonalen Vorgaben und übermitteln sie an das Amt für Geoinformation. *
 
 1)
 
@@ -353,24 +310,58 @@ SR 510.622.4
 
 TG GeoIV
 
+§ 30
+Organisation
+1 Die Zuständigkeiten für die Führung und den Betrieb des Katasters gliedern sich
+nach folgenden Funktionen:
+1.
+Bereitstellung der Daten;
+2. * Verwaltung und Nachführung der Daten
+3.
+Katasterführung;
+4.
+Auszüge und Beglaubigungen.
+§ 31
+Bereitstellung der Daten
+1 Die Bereitstellung der Daten obliegt den nach der jeweiligen Fachgesetzgebung zuständigen Stellen von Kanton und Gemeinden. Diese können für die Bereitstellung
+der Daten Private beauftragen.
+2 Die Daten sind zeitgerecht und in der verlangten Qualität den Datenverwaltungsstellen zur Verfügung zu stellen. *
+3 Im Übrigen richten sich die Aufgaben nach Art. 5 ÖREBKV1).
+§ 32
+Verwaltung und Nachführung der Daten *
+1 Datenverwaltungsstelle für Daten im Zuständigkeitsbereich des Kantons ist das
+Amt für Geoinformation. *
+2 Die Gemeinden betreiben für Daten in ihrem Zuständigkeitsbereich eine eigene
+Datenverwaltungsstelle oder beauftragen Private oder das Amt für Geoinformation
+mit dem Betrieb einer Datenverwaltungsstelle. *
+3 Die Datenverwaltungsstellen, die von den Gemeinden oder von beauftragten Privaten betrieben werden, verwalten und führen die Daten nach, prüfen die Daten gemäss den kantonalen Vorgaben und übermitteln sie an das Amt für Geoinformation. *
 § 33
 Katasterführung
 1 Katasterführende Stelle für den ganzen Kanton ist das Amt für Geoinformation.
 § 34
 Auszüge und Beglaubigungen
 1 Auszüge aus dem Kataster werden vom Amt für Geoinformation mittels Darstellungsdienst zugänglich gemacht.
-2 Für die Beglaubigung der Auszüge nach Art. 14 und Art. 15 ÖREBKV1) sind die
-im betreffenden Gebiet zuständigen Nachführungsgeometer beziehungsweise deren
-stellvertretende Person berechtigt.
+2 Für die Beglaubigung der Auszüge nach Art. 14 ÖREBKV sind die im betreffenden Gebiet zuständigen Nachführungsgeometer beziehungsweise deren stellvertretende Person berechtigt. *
+
+1)
+
+8
+
+SR 510.622.4
+
+TG GeoIV
+
+211.442
+
 § 35
-Laufende Änderungen, Vorpublikation
-1 Der Geobasisdatenkatalog bezeichnet die Datensätze, bei denen Informationen
-über laufende Änderungen mit dem Kataster verknüpft sind (Vorpublikation).
+Laufende Änderungen *
+1 … *
 2 Die für den Erlass zuständige Stelle veranlasst spätestens mit Beginn der öffentlichen Auflage den entsprechenden Eintrag.
-3 Der Eintrag in den Kataster entfaltet keine Rechtswirkungen.
+3 Der Eintrag in den Kataster entfaltet keine Rechtswirkungen, ausser die Fachgesetzgebung sieht bei laufenden Änderungen mit Vorwirkung eine andere Regelung
+vor. *
 § 36
 Nachführung
-1 Die für den Erlass zuständige Stelle hat innert 20 Tagen nach Inkrafttreten einer öffentlich-rechtlichen Eigentumsbeschränkung deren Eintrag in den Kataster zu veranlassen. Der Kataster ist laufend zu aktualisieren.
+1 Nach Inkrafttreten einer öffentlich-rechtlichen Eigentumsbeschränkung ist diese innert 20 Tagen in den Kataster einzutragen. Der Kataster ist laufend zu aktualisieren. *
 § 37
 Programmvereinbarungen, Berichterstattung
 1 Das Departement überwacht die Einhaltung der Programmvereinbarungen mit dem
@@ -384,17 +375,6 @@ Digitaler Leitungskataster
 1 Der Leitungskataster ist eine digitale Darstellung der Lage der Leitungen mit ihren
 ober- und unterirdischen baulichen Anlagen zur Versorgung und Entsorgung im
 Gemeindegebiet.
-
-1)
-
-8
-
-SR 510.622.4
-
-TG GeoIV
-
-211.442
-
 § 39
 Aufsicht
 1 Die Aufsicht obliegt dem Amt für Geoinformation und umfasst insbesondere:
@@ -411,8 +391,17 @@ Bereitstellung von Werkzeugen zur technischen Qualitätsprüfung.
 Form
 1 Die Daten des Leitungskatasters werden in digitaler Form als Geobasisdaten nach
 kantonalem Recht geführt.
-2 Das Geodatenmodell beschreibt den Inhalt gemäss Objektkatalog und die Datenstruktur in der vom Departement festgelegten Beschreibungssprache.
+
+9
+
+211.442
+
+TG GeoIV
+
+Das Geodatenmodell beschreibt den Inhalt gemäss Objektkatalog und die Datenstruktur in der vom Departement festgelegten Beschreibungssprache.
 3 Das Darstellungsmodell legt Detaillierungsgrad, Signaturen und Legenden fest.
+2
+
 § 41
 Inhalt
 1 Der Leitungskataster umfasst:
@@ -430,6 +419,7 @@ Kommunikation;
 Fernwärme;
 7.
 Entwässerungen, die gemäss kantonalem Meliorationsrecht erstellt wurden.
+8. * Kantonale Strassenentwässerung
 § 42
 Erstmalige Erfassung
 1 Die erstmalige Erfassung bestehender Leitungen und die Erfassung neuer Leitungen erfolgt nach den festgelegten Qualitäts- und Genauigkeitsvorgaben sowie den
@@ -438,24 +428,21 @@ Mindestanforderungen.
 § 42a * Datensammelstellen
 1 Datensammelstelle für Daten im Zuständigkeitsbereich des Kantons ist das Amt für
 Geoinformation.
-
-9
-
-211.442
-
-TG GeoIV
-
-Die Gemeinden betreiben für Daten in ihrem Zuständigkeitsbereich eine eigene
+2 Die Gemeinden betreiben für Daten in ihrem Zuständigkeitsbereich eine eigene
 Datensammelstelle oder beauftragen Private oder das Amt für Geoinformation mit
 dem Betrieb einer Datensammelstelle.
-3 Die Datensammelstellen, die von den Gemeinden oder von beauftragten Privaten
-betrieben werden, prüfen die Daten gemäss den kantonalen Vorgaben und übermitteln sie an das Amt für Geoinformation.
-2
-
+3 Die Datensammelstellen prüfen die Daten gemäss den kantonalen Vorgaben und
+übermitteln sie an das Amt für Geoinformation. *
 § 43
 Nachführung
 1 Die Gemeinde stellt eine bedarfsgerechte Nachführung des Leitungskatasters sicher. *
 2 Sie liefert die nachgeführten Daten dem Amt für Geoinformation nach dessen Vorgaben. *
+
+10
+
+211.442
+
+TG GeoIV
 
 10. Finanzierung
 § 44
@@ -468,14 +455,7 @@ der im Geobasisdatenkatalog bezeichneten zuständigen Stelle zu tragen.
 1 Die Kosten für die Aufarbeitung und Bereitstellung von Geodaten können dem Bezüger oder der Bezügerin verrechnet werden, unter Vorbehalt von Regelungen, die
 einen unentgeltlichen Austausch von Geodaten vorsehen.
 2 Für den Bezug der Geodaten gemäss Anhang 3 können die dort festgelegten Beträge verlangt werden. Für den Bezug anderer aufgearbeiteter und bereitgestellter Geodaten kann der Betrag vereinbart werden.
-3 Für den Bezug von Geodaten über das Portal opendata.swiss werden keine Kosten
-erhoben.
-
-10
-
-TG GeoIV
-
-211.442
+3 Für den Bezug von Geodaten gemäss § 21a mit Ausnahme der im Anhang 3 bezeichneten Geodaten werden keine Kosten erhoben. *
 
 11. Schlussbestimmungen
 § 45
@@ -483,10 +463,10 @@ TG GeoIV
 1 Die Daten- und Darstellungsmodelle sind innerhalb von zwei Jahren ab Erlass umzusetzen. In begründeten Fällen kann das Departement diese Frist bis maximal fünf
 Jahre verlängern. *
 2 … *
-§ 46
-Inkrafttreten
-1 Diese Verordnung tritt zusammen mit dem Gesetz über Geoinformation auf den
-1. Januar 2012 in Kraft.
+3 Der Wechsel zum neuen Geodatenmodell der amtlichen Vermessung DMAV Version 1.0 ist bis zum 31. Dezember 2027 oder bis zum Ablauf einer vom Bund verlängerten Frist zu vollziehen. *
+§ 46 *
+
+…
 
 11
 
@@ -498,133 +478,501 @@ TG GeoIV
 Element
 Erlass
 Erlasstitel
+§ 3 Abs. 1, 1.
+§ 5 Abs. 1
+§ 5 Abs. 1, 1.
+§ 5 Abs. 1, 2.
 § 5 Abs. 1, 2.
 § 5 Abs. 1, 3.
-§ 32 Abs. 2
-§ 32 Abs. 2, 1.
-§ 32 Abs. 2, 2.
-§ 32 Abs. 3
-§ 42a
-§ 43 Abs. 1
-§ 43 Abs. 2
-§ 44
-§ 44a
-§ 45 Abs. 1
-§ 45 Abs. 1, 1.
-§ 45 Abs. 1, 2.
-§ 45 Abs. 1, 3.
-§ 45 Abs. 2
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 2
-Anhang 2
-Anhang 3
+§ 5 Abs. 1, 3.
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 5 Abs. 4
+§6
+§ 7 Abs. 1
+§ 8 Abs. 1
+§ 9 Abs. 1
+§ 10 Abs. 1
+§ 11 Abs. 3
+§ 13 Abs. 1
+§ 14 Abs. 1
+§ 14 Abs. 3
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 15 Abs. 3
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 17 Abs. 3
+§ 17 Abs. 4
+§ 18 Abs. 1
+§ 18 Abs. 1bis
+§ 18 Abs. 2
+§ 19 Abs. 1
+§ 19 Abs. 1, 1.
+§ 19 Abs. 1, 2.
+§ 19 Abs. 1, 3.
+§ 19 Abs. 2
+§ 20 Abs. 1
+§ 21a
+§ 22
+§ 22 Abs. 1
+§ 22 Abs. 1, 1.
+§ 22 Abs. 1, 2.
+§ 22 Abs. 1, 3.
+§ 24 Abs. 1
 
 12
 
 Beschluss
 22.11.2011
 24.03.2020
+09.12.2025
+09.12.2025
+09.12.2025
 12.12.2017
+09.12.2025
 12.12.2017
-23.06.2020
-23.06.2020
-23.06.2020
-23.06.2020
-23.06.2020
-23.06.2020
-23.06.2020
-12.12.2017
-12.12.2017
-24.03.2020
-24.03.2020
-24.03.2020
-24.03.2020
-24.03.2020
-27.10.2015
-24.03.2020
-23.06.2020
-27.10.2015
-24.03.2020
-12.12.2017
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
 
 Inkrafttreten
 01.01.2012
 01.04.2020
+01.01.2026
+01.01.2026
+01.01.2026
 01.01.2018
+01.01.2026
 01.01.2018
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.01.2018
-01.01.2018
-01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
-01.01.2016
-01.04.2020
-01.07.2020
-01.01.2016
-01.04.2020
-01.01.2018
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
 eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Amtsblatt
+ABl. 47/2011
+13/2020
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+50/2017
+ABl. 50/2025
+50/2017
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+
+211.442
+
+TG GeoIV
+
+Element
+§ 24 Abs. 1, 1.
+§ 24 Abs. 1, 2.
+§ 24 Abs. 1, 3.
+§ 24 Abs. 1, 4.
+§ 26 Abs. 1
+§ 27 Abs. 1
+§ 27 Abs. 1, 1.
+§ 29 Abs. 3, 2.
+§ 30 Abs. 1, 2.
+§ 31 Abs. 2
+§ 32
+§ 32 Abs. 1
+§ 32 Abs. 2
+§ 32 Abs. 2
+§ 32 Abs. 2, 1.
+§ 32 Abs. 2, 2.
+§ 32 Abs. 3
+§ 32 Abs. 3
+§ 34 Abs. 2
+§ 35
+§ 35 Abs. 1
+§ 35 Abs. 3
+§ 36 Abs. 1
+§ 41 Abs. 1, 8.
+§ 42a
+§ 42a Abs. 3
+§ 43 Abs. 1
+§ 43 Abs. 2
+§ 44
+§ 44a
+§ 44a Abs. 3
+§ 45 Abs. 1
+§ 45 Abs. 1, 1.
+§ 45 Abs. 1, 2.
+§ 45 Abs. 1, 3.
+§ 45 Abs. 2
+§ 45 Abs. 3
+§ 46
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+
+Beschluss
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+23.06.2020
+09.12.2025
+23.06.2020
+23.06.2020
+23.06.2020
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+23.06.2020
+09.12.2025
+23.06.2020
+23.06.2020
+12.12.2017
+12.12.2017
+09.12.2025
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
+09.12.2025
+09.12.2025
+27.10.2015
+24.03.2020
+23.06.2020
+09.12.2025
+
+Inkrafttreten
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.07.2020
+01.01.2026
+01.07.2020
+01.07.2020
+01.07.2020
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.07.2020
+01.01.2026
+01.07.2020
+01.07.2020
+01.01.2018
+01.01.2018
+01.01.2026
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.01.2026
+01.01.2026
+01.01.2016
+01.04.2020
+01.07.2020
+01.01.2026
+
+Anhang 2
+Anhang 2
+
+27.10.2015
+24.03.2020
+
+01.01.2016
+01.04.2020
+
+Änderung
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
 geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+geändert
 eingefügt
+eingefügt
+geändert
 geändert
 geändert
 Titel geändert
 eingefügt
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 eingefügt
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+Inhalt geändert
 
 Amtsblatt
-ABl. 47/2011
-13/2020
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+26/2020
+ABl. 50/2025
+26/2020
+26/2020
+26/2020
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+ABl. 50/2025
+26/2020
+ABl. 50/2025
+26/2020
+26/2020
 50/2017
 50/2017
-26/2020
-26/2020
-26/2020
-26/2020
-26/2020
-26/2020
-26/2020
-50/2017
-50/2017
+ABl. 50/2025
 13/2020
 13/2020
 13/2020
 13/2020
 13/2020
+ABl. 50/2025
+ABl. 50/2025
 44/2015
 13/2020
 26/2020
+ABl. 50/2025
 44/2015
 13/2020
+
+13
+
+211.442
+
+TG GeoIV
+
+Element
+Anhang 2
+
+Beschluss
+09.12.2025
+
+Inkrafttreten
+01.01.2026
+
+Anhang 3
+
+12.12.2017
+
+01.01.2018
+
+14
+
+Änderung
+Amtsblatt
+Name und Inhalt ABl. 50/2025
+geändert
+eingefügt
 50/2017
 
 211.442
@@ -632,1839 +980,1662 @@ ABl. 47/2011
 TG GeoIV
 
 Anhang 1
-
+Geobasisdaten des kantonalen Rechts
+Bezeichnung
 Einwohnerregister
+
+Grundlage
+
+ZS/FS
+
+RB 142.15
+PG/DS
+RB 142.151
+RB 187.11
+DIV
+RB 187.151
 
 Gebietseinteilungen der
 Evangelischen Landeskirche
-
-RB 142.15 Gemeinden /
-RB 142.151 Dienststelle
-für Statistik
-(STAT)
-RB 187.11 Departement
-RB 187.151 für Inneres
-und Volkswirtschaft
-(DIV)
-RB 188.21 DIV
-
 Gebietseinteilungen der
+RB 188.21
 Katholischen Landeskirche
-Grundbuchämter und
+Grundbuchämter und Notariate RB 210.1
+Grundbuch: Inhalte nach
 RB 210.1
-Notariate
-
-Grundbuchund Notariatsinspektorat (GNI)
-GNI
-
-Grundbuch: Inhalte nach RB 210.1
 kantonalem Recht
-Fixpunkte LFP2, HFP2 RB 211.441 Amt für
-X
-(amtliche Vermessung) RB 211.443 GeoinforErweiterung von 54A-CH
-mation
-(AGI)
-Fixpunkte LFP3, HFP3 RB 211.441 Gemeinden / X
-(amtliche Vermessung)
-AGI
-Erweiterung von 54B-CH
-Bodenbedeckung (amtli- RB 211.441 Gemeinden / X
-che Vermessung)
-AGI
-Erweiterung von 55-CH
+Notarialische Fertigungsgrenze
+RB 218.5
+ZH-TG
+RB 131.1
+Volksschulen Thurgau
+RB 411.11
+RB 450.1
+Geschützte Naturobjekte
+RB 450.11
+Geschützte Kulturobjekte
+RB 450.1
+Denkmalpflege
+RB 450.11
+Geschützte Kulturobjekte
+RB 450.1
+Archäologie
+RB 450.11
+Kantonales LandschaftsRB 450.1
+entwicklungskonzept
+RB 450.11
+RB 450.1
+Fischatlas
+RB 450.11
+RB 450.1
+Inventar der kirchlichen Kunst
+RB 450.11
+RB 450.1
+Hinweisinventar Bauten
+RB 450.11
+RB 450.1
+Archäologisches Objektinventar
+RB 450.11
+Naturwissenschaftliches
+RB 450.65
+Reservat Petribucht
+RB 520.1
+Zivilschutzregionen
+RB 520.11
+Schutzräume und SchutzraumRB 530.11
+zuweisung
+Sirenenstandorte
+RB 530.11
+
+R K
+
+S
+
+D
+
+ID
 
 C
 
-Identifikator
-
-Zuständige
-Stelle /
-Fachstelle
-des Kantons
-
-Download-Dienst
-
-Bezeichnung des Daten- Rechtssatzes
-grundlage
-
-Georeferenzdaten
-ÖREB-Kataster
-(V=Vorpublikation)
-Zugangsberechtigungsstufe
-
-Katalog der Geobasisdaten des kantonalen Rechts
-
 1-TG
 
-A
-
-X
+A X
 
 2-TG
 
-A
+DIV
 
-X
+A X
 
 3-TG
 
-A
+GNV
 
-X
+A X
 
 4-TG
+
+GNV
 
 B
 
 5-TG
 
-A
+GNV
 
-X
-
-6-TG
-
-A
-
-X
-
-7-TG
-
-A
-
-X
-
-8-TG
-
-1
-
-211.442
-Einzelobjekte (amtliche RB 211.441 Gemeinden /
-Vermessung)
-AGI
-Erweiterung von 56-CH
-Höhen (amtliche VerRB 211.441 AGI
-messung)
-Erweiterung von 57-CH
-Nomenklatur (amtliche RB 211.441 Gemeinden /
-Vermessung)
-RB 211.443 AGI
-Erweiterung von 58-CH
-Liegenschaften (amtliche RB 211.441 Gemeinden /
-Vermessung)
-AGI
-Erweiterung von 59-CH
-Rohrleitungen (amtliche RB 211.441 AGI
-Vermessung)
-RB 746.1
-Erweiterung von 64-CH
-Gebäudeadressen (amtli- RB 211.441 Gemeinden /
-che Vermessung) ErweiAGI
-terung von 60-CH
-Dauernde BodenverRB 211.441 AGI
-schiebungen (amtliche
-Vermessung)
-Erweiterung von 61-CH
-Hoheitsgrenzen, KanRB 211.441 AGI
-tons- und Bezirksgrenzen RB 211.443
-(amtliche Vermessung)
-Erweiterung von 62A-CH
-Hoheitsgrenzen, GeRB 211.441 Gemeinden /
-meindegrenzen (amtAGI
-liche Vermessung)
-Erweiterung von 62B-CH
-Administrative EinRB 211.441 Gemeinden /
-teilungen (amtliche
-AGI
-Vermessung)
-Erweiterung von 63-CH
-Plan für das Grundbuch RB 211.441 Gemeinden /
-(amtliche Vermessung)
-AGI
-Erweiterung von 51-CH
-Höhenkurven (amtliche RB 211.441 AGI
-Vermessung TG)
-Dienstbarkeiten (amtRB 211.441 Gemeinden /
-liche Vermessung TG)
-AGI
-Notarialische FerRB 218.5
-GNI
-tigungsgrenze ZH-TG
-
-2
-
-TG GeoIV
-
-X
-
-A
-
-X
-
-9-TG
-
-X
-
-A
-
-X
-
-10-TG
-
-X
-
-A
-
-X
-
-11-TG
-
-X
-
-A
-
-X
-
-12-TG
-
-X
-
-A
-
-X
-
-13-TG
-
-X
-
-A
-
-X
-
-14-TG
-
-X
-
-A
-
-X
-
-15-TG
-
-X
-
-A
-
-X
-
-16-TG
-
-X
-
-A
-
-X
-
-17-TG
-
-X
-
-A
-
-X
-
-18-TG
-
-X
-
-A
-
-X
-
-19-TG
-
-A
-
-X
-
-20-TG
-
-A
-
-X
-
-21-TG
-
-A
-
-X
+A X
 
 22-TG
 
-211.442
+AV
 
-TG GeoIV
-
-Volksschulen Thurgau
-
-RB 411.11
-RB 131.1
-
-Geschützte Naturobjekte RB 450.1
-RB 450.11
-
-Geschützte Kulturobjekte RB 450.1
-Denkmalpflege
-RB 450.11
-Geschützte Kulturobjekte RB 450.1
-Archäologie
-RB 450.11
-Kantonales Landschaftsentwicklungskonzept
-Fischatlas
-
-RB 450.1
-RB 450.11
-RB 450.1
-RB 450.11
-
-Inventar der kirchlichen
-Kunst
-Hinweisinventar Bauten
-
-RB 450.1
-RB 450.11
-RB 450.1
-RB 450.11
-Archäologisches Objekt- RB 450.1
-inventar
-RB 450.11
-Naturwissenschaftliches RB 450.65
-Reservat Petribucht
-Zivilschutzregionen
-
-RB 520.1
-RB 520.11
-
-Kataster der Schutzräume RB 530.11
-Sirenenstandorte
-RB 530.11
-Bezeichnung von Rayons RB 541.11
-von Sportveranstaltungen
-
-Amt für
-Volksschule
-(AV)
-Gemeinden /
-Amt für
-Raumentwicklung
-(ARE)
-Gemeinden /
-Amt für
-Denkmalpflege (DP)
-Gemeinden /
-Amt für
-Archäologie
-(AA)
-ARE
-
-A
-
-X
+A X
 
 23-TG
 
-X
+PG/ARE
 
-A
-
-X
+X A X
 
 24-TG
 
-X
+PG/ADP
 
-A
-
-X
+X A X
 
 25-TG
 
-X
+PG/AA
 
-A
-
-X
+X A X
 
 26-TG
 
-A
+ARE
 
-X
+A X
 
 27-TG
 
-Jagd- und
-Fischereiverwaltung
-(JFV)
-DP
+JFV
 
-A
-
-X
+A X
 
 28-TG
 
-DP
+ADP
 
-A
+B
+
+33-TG
+
+ADP
+
+A X
+
+34-TG
 
 AA
 
 B
 
-Departement
-für Bau und
-Umwelt
-(DBU)
-Amt für
-Bevölkerungsschutz
-und Armee
-(ABA)
-ABA
-Gemeinden /
-ABA
-Kantonspolizei (KPO)
+35-TG
 
-A
+DBU
 
-X
+A X
 
 37-TG
 
-A
+ABA
 
-X
+A X
 
 38-TG
 
-A
-A
+PG/ABA
 
-X
-X
+B X
 
 39-TG
+
+PG/ABA
+
+A X
+
 40-TG
 
-B
-
-B
-
-33-TG
-X
-
-34-TG
-35-TG
-
-42-TG
-
-3
+1
 
 211.442
+Bezeichnung
 
 TG GeoIV
 
-Polizeiregionen und
--posten Thurgau
-Grundstückschätzungen
+Grundlage
 
-RB 551.11
+Bezeichnung von Rayons von
+RB 541.11
+Sportveranstaltungen
+Polizeiposten und -postengrenRB 551.11
+zen
+RB 640.1
+Grundstückschätzungen
+RB 640.12
+Kommunaler Richtplan
+RB 700
+RB 700
+Baulinienplan
+RB 700.1
+RB 700
+Gestaltungsplan
+RB 700.1
+Feuerwehrstützpunkte
+RB 708.11
+und -stützpunktgebiete
+RB 721.1
+Gewässerkataster
+RB 721.11
+Korrektionsprojekte von
+RB 721.1
+Flüssen
+Korrektionsprojekte von
+RB 721.1
+Bächen
+Generelles Wasserversorgungs- RB 721.8
+projekt GWP
+RB 721.81
+Bootsstationierung
+RB 721.8
+Konzept Bootsstationierung
+RB 721.8
+inkl. Konzessionserteilung
+RB 725.1
+Kantonsstrassennetz
+RB 725.10
+RB 725.1
+Gemeindestrassennetz
+RB 725.10
+RB 725.1
+Gemeindewegenetz
+RB 725.10
+Kantonale Projektierungszonen
+RB 725.1
+für Kantonsstrassen und -wege
+Strassenunterhalt der KantonsRB 725.1
+strassen und -wege
+Bepflanzungsbeschränkungen
+RB 725.1
+an Aussichts- oder Uferwegen
+RB 725.10
+bei Kantonsstrassen und -wegen
+Bepflanzungsbeschränkungen
+an Aussichts- oder Uferwegen
+RB 725.1
+bei Gemeindestrassen und -wegen
+
+2
+
+ZS/FS
+
+R K
+
+S
+
+D
+
+ID
 
 KPO
 
-A
-
-RB 640.12
-
 B
 
-Kommunaler Richtplan
+42-TG
 
-RB 700
+KPO
 
-Baulinienplan
-
-RB 700
-RB 700.1
-RB 700
-
-Steuerverwaltung
-(SV)
-Gemeinden /
-ARE
-Gemeinden /
-ARE
-Gemeinden /
-ARE
-Feuerschutzamt
-(FSA)
-Amt für
-X
-Umwelt
-(AFU)
-AFU
-
-Gestaltungsplan
-FeuerwehrStützpunktgebiete
-
-RB 708.11
-
-Gewässerkataster
-
-RB 721.1
-RB 721.11
-
-Korrektionsprojekte von RB 721.1
-Flüssen
-Korrektionsprojekte von RB 721.1
-Bächen
-Generelles WasserRB 721.8
-versorgungsprojekt GWP RB 721.81
-Bootsstationierung
-RB 721.8
-Konzept BootsstaRB 721.8
-tionierung inkl. Konzessionserteilung
-Kantonsstrassennetz
-RB 725.1
-RB 725.10
-Kantonswegenetz
-RB 725.1
-RB 725.10
-Gemeindestrassennetz
-RB 725.1
-RB 725.10
-Gemeindewegenetz
-RB 725.1
-RB 725.10
-Kantonale ProjektieRB 725.1
-rungszonen für Kantonsstrassen und -wege
-Strassenunterhalt der
-RB 725.1
-Kantonsstrassen und
--wege
-
-4
-
-Gemeinden /
-AFU
-Gemeinden /
-AFU
-Gemeinden /
-AFU
-AFU
-
-X
+A X
 
 43-TG
-44-TG
+
+SV
 
 A
 
-X
+44-TG
+
+PG/ARE
+
+A X
 
 45-TG
 
-V
+PG/ARE
 
-A
-
-X
+X A X
 
 46-TG
 
-V
+PG/ARE
 
-A
-
-X
+X A X
 
 47-TG
 
-A
-
-X
+A X
 
 49-TG
 
-B
+A X
 
 53-TG
 
-A
+AFU
 
-X
+A X
 
 56-TG
 
-A
+PG/AFU
 
-X
+A X
 
 57-TG
+
+PG/AFU
 
 B
 
 59-TG
 
-A
+PG/AFU
 
-X
+A X
 
 60-TG
 
-A
+AFU
 
-X
+A X
 
 61-TG
 
+FSA
+AFU
+
 X
 
-A
+TBA
 
 X
+
+A X
 
 62-TG
 
-X
-
-A
+PG/TBA
 
 X
 
-63-TG
-
-Gemeinden / X
-TBA
-Gemeinden / X
-TBA
-TBA
-
-A
-
-X
+A X
 
 64-TG
 
-A
+PG/TBA
 
 X
+
+A X
 
 65-TG
 
-A
+TBA
 
-X
+A X
 
 66-TG
 
 TBA
 
-B
-
-Tiefbauamt
-(TBA)
-TBA
+B X
 
 67-TG
 
-211.442
-
-TG GeoIV
-
-Bepflanzungsbeschränkungen an Aussichts- oder Uferwegen
-bei Kantonsstrassen und
--wegen
-Bepflanzungsbeschränkungen an Aussichts- oder Uferwegen
-bei Gemeindestrassen
-und -wegen
-Bewilligte Strassenreklamen
-Energieanlagen
-
-RB 725.1
-RB 725.10
-
 TBA
 
-A
-
-X
+A X
 
 68-TG
 
-RB 725.1
-RB 725.10
+PG/TBA
 
-Gemeinden /
-TBA
-
-A
-
-X
+A X
 
 69-TG
-
-RB 725.1
-
-Gemeinden /
-TBA
-DIV, Energie
-DIV, Energie
-Gemeinden /
-DIV, Energie
-DIV, Energie
-Gemeinden /
-Landwirtschaftsamt
-(LA)
-TBA
-
-A
-
-X
-
-72-TG
-
-A
-
-X
-
-74-TG
-
-RB 731.1
-
-Förderprogramm Energie RB 731.1
-Gebiete mit Fernwärmeversorgung
-
-RB 731.1
-
-Heizanlagenkataster
-
-RB 731.1
-
-Flurstrassen
-
-RB 741.2
-
-Dauernde Strassenverkehrsanordnungen
-Netz des öffentlichen
-Verkehrs
-
-RB 741.2
-RB 725.1
-RB 742.1
-
-Tarifzonen Verkehrsverbund Ostwind
-
-RB 742.1
-
-Notfallarztregionen
-
-RB 810.1
-
-Anlagekataster der Feue- RB 814.03
-rungskontrolle
-Lärmbelastungskataster RB 814.03
-für Anlagen der Industrie
-und des Gewerbes
-
-DIV, Öffent- X
-licher Verkehr
-DIV, Öffentlicher Verkehr
-Amt für
-Gesundheit
-(GA)
-Gemeinden /
-AFU
-Amt für
-Wirtschaft
-und Arbeit
-(AWA)
-
-B
-
-75-TG
-
-A
-
-X
-
-76-TG
-
-A
-
-X
-
-77-TG
-
-A
-
-X
-
-79-TG
-
-A
-
-X
-
-80-TG
-
-A
-
-X
-
-81-TG
-
-A
-
-X
-
-82-TG
-
-A
-
-X
-
-83-TG
-
-B
-A
-
-84-TG
-X
-
-85-TG
-
-5
 
 211.442
 
 TG GeoIV
 
-Strassenwinterdienst bei RB 814.811 TBA
-Kantonsstrassen und
--wegen (Auftaumittel)
-Strassenwinterdienst bei RB 814.811 Gemeinden /
-Gemeindestrassen und
-TBA
--wegen (Auftaumittel)
-Einzugsgebiete von Ab- RB 814.04 AFU
-fallanlagen
+Bezeichnung
+
+Grundlage
+
+Bewilligte Strassenreklamen
+RB 725.1
+Energieanlagen
+RB 731.1
+Förderprogramm Energie
+RB 731.1
+Gebiete mit FernwärmeRB 731.1
+versorgung
+Heizanlagenkataster
+RB 731.1
+Flurstrassen
+RB 741.2
+Dauernde StrassenverkehrsRB 725.1
+anordnungen
+RB 741.2
+Netz des öffentlichen Verkehrs RB 742.1
+Tarifzonen Verkehrsverbund
+RB 742.1
+Ostwind
+Notfallarztregionen
+RB 810.1
+Anlagekataster der FeuerungsRB 814.03
+kontrolle
+Lärmbelastungskataster für Anlagen der Industrie und des Ge- RB 814.03
+werbes
+Strassenwinterdienst bei Kantonsstrassen und -wegen (Auf- RB 814.811
+taumittel)
+Strassenwinterdienst bei Gemeindestrassen und -wegen
+RB 814.811
+(Auftaumittel)
+Einzugsgebiete von
+RB 814.04
+Abfallanlagen
 RB 814.042
-Verdachtsflächenplan
-RB 814.041 AFU
-Altlasten (Vorstufe KbS)
-Sammelstellen für Sied- RB 814.041 Gemeinden /
-lungsabfälle
-AFU
-Grundwasserkarte TG,
-RB 814.20 AFU
-Mehrinhalte gegenüber
-dem Bundesrecht
-Kataster der AbwasRB 814.20 AFU
-serreinigungsanlagen
+Verdachtsflächenplan Altlasten
+RB 814.041
+(Vorstufe KbS)
+Sammelstellen für SiedlungsRB 814.041
+abfälle
+Grundwasserkarte TG, Mehrinhalte gegenüber dem Bundes- RB 814.20
+recht
+Kataster der
+Abwasserreinigungsanlagen
+RB 814.20
 (ARA/KLARA)
-Lageranlagen für wasser- RB 814.20 AFU
-gefährdende Flüssigkei- RB 814.211
-ten
-Parzellenverzeichnis
-RB 910.1
-LA
-agrarpolitische Massnahmen
-Rebbau UrsprungsbeRB 910.11 LA
-zeichnungen
-Beizugsgebiete BoRB 913.2
-LA
-denverbesserungen (Meliorationen)
-Forstkreise und Forstre- RB 921.1
-Forstamt
-viere
-RB 921.11 (KFA)
-Forstliche Bestandeskarte RB 921.11 KFA
-Forstliche Planung: Betriebspläne
-Fischereirechtliche Einteilung der Gewässer
-Fischereirechtliche
-Pachtreviere
-Fischereiaufsichtskreise
+Lageranlagen für wassergefähr- RB 814.20
+dende Flüssigkeiten
+RB 814.211
+Parzellenverzeichnis agrarRB 910.1
+politische Massnahmen
 
-6
+ZS/FS
 
-RB 921.1
-KFA
-RB 921.11
-RB 921.141
-RB 923.1
-JFV
-RB 923.11 Gemeinden /
-RB 923.421 JFV
-RB 923.11 JFV
+D
 
-A
+ID
 
-X
+PG/TBA
+AFE
+AFE
+
+A X
+A X
+B
+
+72-TG
+74-TG
+75-TG
+
+PG/AFE
+
+A X
+
+76-TG
+
+AFE
+PG/LA
+
+A X
+A X
+
+77-TG
+79-TG
+
+TBA
+
+A X
+
+80-TG
+
+A X
+
+81-TG
+
+ÖV
+
+A X
+
+82-TG
+
+GA
+
+A X
+
+83-TG
+
+PG/AFU
+
+B
+
+84-TG
+
+AWA
+
+A X
+
+85-TG
+
+TBA
+
+A X
 
 86-TG
 
-A
+PG/TBA
 
-X
+A X
 
 87-TG
 
-A
+AFU
 
-X
+A X
 
 88-TG
+
+AFU
 
 B
 
 89-TG
 
-A
+PG/AFU
 
-X
+A X
 
 90-TG
 
-A
+AFU
 
-X
+A X
 
 91-TG
 
-A
+AFU
 
-X
+A X
 
 92-TG
+
+AFU
 
 C
 
 94-TG
 
-A
+LA
 
-X
+A X
 
 97-TG
 
-A
+ÖV
+
+R K
 
 X
 
-99-TG
+S
 
-A
-
-X
-
-100TG
-
-A
-
-X
-
-A
-
-X
-
-101TG
-103TG
-104TG
-
-B
-A
-
-X
-
-A
-
-X
-
-A
-
-X
-
-105TG
-106TG
-107TG
+3
 
 211.442
+Bezeichnung
 
 TG GeoIV
 
-Konkordatsgebiet Erdöl- RB 931.1
-schürfung
-Ausgewählte Daten der RB 956.1
-Gebäudeversicherung
-RB 956.13
-Schätzungskreise Gebäudeversicherung
-Leitungskataster
-Forstliche Standortkarte
-Jagdreviere
+Grundlage
 
-RB 956.13
-
-DIV, Energie
-Gebäudeversicherung
-(GVTG)
-GVTG
-
-A
-
-X
-
-108TG
-109TG
-
-X
-
-110TG
-111TG
-113TG
-114TG
-115TG
-116TG
-117TG
-118TG
-
-C
-A
-
-RB 211.441 Gemeinden /
-RB 211.442 AGI
-RB 921.11 KFA
-
-B
-A
-
-X
-
-JFV
-
-A
-
-X
-
-A
-
-X
-
-A
-
-X
-
-A
-
-X
-
-Landumlegungsplan
-
-RB 922.1
-RB 922.11
-RB 700
-
-Regionaler Richtplan
-
-RB 700
-
-Neophytenstandorte
-
-RB 814.03
-
-Gemeinden /
-ARE
-Gemeinden /
-ARE
-AFU
-
-Forstliche Planung:
-Massnahmen Erhaltung
-und Förderung
-Bodenübersichtskarte
-
+Rebbau UrsprungsbezeichnunRB 910.11
+gen
+Beizugsgebiete BodenverbesseRB 913.2
+rungen (Meliorationen)
+RB 921.1
+Forstkreise und Forstreviere
 RB 921.11
+Forstliche Bestandeskarte
+RB 921.11
+RB 921.1
+Forstliche Planung: BetriebsRB 921.11
+pläne
+RB 921.141
+RB 923.1
+Besondere Fischereirechte
+RB 923.11
+RB 923.1
+Fischereirechtliche Pachtreviere
+RB 923.11
+Gemeindegewässer
+RB 923.421
+RB 923.1
+Fischereiaufsichtskreise
+RB 923.11
+Ausgewählte Daten der
+RB 956.1
+Gebäudeversicherung
+RB 956.13
+Schätzungskreise GebäudeRB 956.13
+versicherung
+RB 211.441
+Leitungskataster
+RB 211.442
+Forstliche Standortkarte
+RB 921.11
+RB 922.1
+Jagdreviere
+RB 922.11
+Landumlegungsplan
+RB 700
+Regionaler Richtplan
+RB 700
+Neophytenstandorte
+RB 814.03
+Forstliche Planung: MassnahRB 921.11
+men Erhaltung und Förderung
+Bodenübersichtskarte
+RB 814.03
+Personen- und Objektregister RB 142.15
+(PEROB)
+RB 142.151
+Schutzpläne der Hoch- und
+RB 450.1
+Übergangsmoore von nationaler
+RB 450.11
+Bedeutung
+Schutzpläne der Flachmoore
+RB 450.1
+von nationaler Bedeutung
+RB 450.11
+
+4
+
+ZS/FS
+
+R K
+
+S
+
+D
+
+ID
+
+LA
+
+A X
+
+99-TG
+
+LA
+
+A X 100-TG
+
+KFA
+
+A X 101-TG
+
+KFA
+
+A X 103-TG
 
 KFA
 
 B
 
-RB 814.03
+JFV
+
+A X 105-TG
+
+PG/JFV
+
+A X 106-TG
+
+JFV
+
+A X 107-TG
+
+GVTG
+
+C
+
+GVTG
+
+A X 110-TG
+
+PG/AGI
+
+B X 111-TG
+
+KFA
+
+A X 113-TG
+
+JFV
+
+A X 114-TG
+
+PG/ARE
+PG/ARE
+AFU
+
+A X 115-TG
+A X 116-TG
+A X 117-TG
+
+KFA
+
+B
 
 AFU
 
-A
+A X 119-TG
 
-Personen- und Objektre- RB 142.15 SV
-gister (PEROB)
-RB 142.151
-Schutzpläne der HochRB 450.1
+SV
+
+C
+
+104-TG
+
+109-TG
+
+118-TG
+120-TG
+
 ARE
-und Übergangsmoore von RB 450.11
-nationaler Bedeutung
-Schutzpläne der Flach- RB 450.1
+
+X A X 121-TG
+
 ARE
-moore von nationaler
-RB 450.11
-Bedeutung
-Schutzpläne der Amphi- RB 450.1
-ARE
-bienlaichgebiete von
+
+X A X 122-TG
+
+211.442
+
+TG GeoIV
+
+Bezeichnung
+
+Grundlage
+
+Schutzpläne der
+RB 450.1
+Amphibienlaichgebiete von
 RB 450.11
 nationaler Bedeutung
 Meliorationskataster
 RB 913.1
-Gemeinden /
-LA
-Bestandesaufnahme En- RB 450.11 DP
-sembles Thurgau (BETG)
-Strassenunterhalt der
-RB 725.1
-Gemeinden /
-Gemeindestrassen und
-TBA
--wege
-
-X
-
-C
-
-119TG
-120TG
-121TG
-
-X
-
-A
-
-X
-
-X
-
-A
-
-X
-
-122TG
-
-X
-
-A
-
-X
-
-123TG
-
-B
-A
-B
-
-X
-
-124TG
-125TG
-126TG
-
-7
-
-211.442
-Baugesuche die eine
+Bestandesaufnahme Ensembles
+RB 450.11
+Thurgau (BETG)
+Strassenunterhalt der GemeinRB 725.1
+destrassen und -wege
+Baugesuche die eine kantonale
 RB 700
-kantonale Beurteilung
-erfordern
-Perimeter der Regional- RB 700
-planungsgruppen
-Forstliche Geschäftskon- RB 921.1
-trolle
+Beurteilung erfordern
+Perimeter der RegionalplaRB 700
+nungsgruppen
+RB 921.1
+Forstliche Geschäftskontrolle
 RB 921.11
-Sitze und Amtsgebiete
+Sitze und Amtsgebiete der
 RB 311.61
-der Staatsanwaltschaften
+Staatsanwaltschaften
+Regionale Arbeitsvermittlungs- RB 837.1
+zentren und Regionen
+RB 837.11
+Spitexorganisationen
+RB 810.1
+und -regionen
+RB 832.10
+Nachführungsgeometer
+RB 211.443
+Badegewässerqualität
+RB 817.21
+Kindes- und ErwachsenenRB 210.1
+schutzbehörde
+Zivilstandsämter und
+RB 210.1
+Amtskreise
+RB 211.111
+Unterhaltskonzepte der Flüsse RB 721.1
+Unterhaltskonzepte der Bäche RB 721.1
+Korrektionsprojekte von
+RB 721.1
+stehenden Gewässern
+RB 721.1
+Pflichtstrecken an Gewässern RB 721.11
+RB 721.8
+Konzession räumliche Nutzung RB 721.8
+Raumbedarf der Gewässer
+RB 721.1
+RB 271.1
+Betreibungsämter
+RB 281.12
+Vorübergehende Strassenverkehrsanordnungen bei Kantons- RB 725.1
+strassen und -wegen
 
-TG GeoIV
-
+ZS/FS
 ARE
+
+R K
+
+S
+
+D
+
+ID
+
+X A X 123-TG
+
+PG/LA
 
 B
 
+124-TG
+
+DP
+
+A X 125-TG
+
+PG/TBA
+
+B
+
+126-TG
+
+DBU
+
+B
+
+127-TG
+
 ARE
 
-A
+A X 128-TG
 
 KFA
 
 B
 
-Staatsanwaltschaft
-(STT)
+STT
+
+A X 130-TG
+
 AWA
 
-A
+A X 131-TG
 
-X
+PG/GA
 
-A
+A X 132-TG
 
-X
+PG/AGI
+KLF
 
-131TG
+A X 133-TG
+A X 134-TG
 
-A
+KESB
 
-X
+A X 135-TG
 
-A
+HZ
 
-X
+A X 136-TG
 
-A
-
-X
-
-132TG
-133TG
-134TG
-
-A
-
-X
-
-135TG
-
-A
-
-X
-
-136TG
-
-A
-
-X
-
-A
-
-X
-
-A
-
-X
-
-A
-
-X
-
-137TG
-138TG
-139TG
-140TG
-141TG
-142TG
-
-Regionale ArbeitsverRB 837.1
-mittlungszentren und
-RB 837.11
-Regionen
-Spitexorganisationen und RB 810.1
-Gemeinden /
--regionen
-RB 832.10 GA
-Nachführungsgeometer RB 211.443 Gemeinden /
-AGI
-Badegewässerqualität
-RB 817.21 Kantonales
-Laboratorium (KLF)
-Kindes- und Erwachse- RB 210.1
-Kindes- und
-nenschutzbehörde
-Erwachsenenschutzbehörde
-(KESB)
-Zivilstandsämter und
-RB 210.1
-Amt für
-Amtskreise
-RB 211.111 Handelsregister und
-Zivilstandswesen (HZ)
-Unterhaltskonzepte der RB 721.1
 AFU
-Flüsse
-Unterhaltskonzepte der RB 721.1
-Gemeinden /
-Bäche
-AFU
-Korrektionsprojekte von RB 721.1
-Gemeinden /
-stehenden Gewässern
-AFU
-Pflichtstrecken an GeRB 721.1
-AFU
-wässern
-RB 721.11
-Konzessionen an Gewäs- RB 721.8
-AFU
-sern
-Raumbedarf der Gewäs- RB 721.1
-AFU
-ser
+PG/AFU
 
-8
+A X 137-TG
+A X 138-TG
 
+PG/AFU
+
+A X 139-TG
+
+AFU
+
+A X 140-TG
+
+AFU
+AFU
+
+A X 141-TG
 B
-B
-
-127TG
-X
-
-128TG
-129TG
-130TG
-
-211.442
-
-TG GeoIV
-
-Betreibungsämter und
-Aussenstellen
-
-RB 271.1
-RB 281.12
-
-Vorübergehende Stras- RB 725.1
-senverkehrsanordnungen
-bei Kantonsstrassen und
--wegen
-Vorübergehende Stras- RB 725.1
-senverkehrsanordnungen
-bei Gemeindestrassen
-und -wegen
-Bohrdaten
-RB 723.1
-RB 723.11
-Nutzung des Untergrun- RB 723.1
-des gemäss UNG
-RB 723.11
-Notfallplanung Naturge- RB 721.11
-fahren
-Kleinsiedlungen
-RB 700.3
-Friedensrichterämter
-
-RB 271.1
-RB 271.11
-
-Amt für
-Betreibungsund Konkurswesen
-(KA)
-TBA
-
-A
-
-X
-
-143TG
-
-A
-
-X
-
-144TG
-
-Gemeinden /
-TBA
-
-A
-
-X
-
-145TG
-
-AFU
-
-A
-
-X
-
-AFU
-
-A
-
-X
-
-Gemeinden /
-AFU
-ARE
-
-A
-
-X
-
-A
-
-X
-
-A
-
-X
-
-146TG
-147TG
-148TG
-149TG
-150TG
+142-TG
 
 KA
 
+A X 143-TG
+
+TBA
+
+A X 144-TG
+
+129-TG
+
+5
+
+211.442
+Bezeichnung
+
+TG GeoIV
+
+Grundlage
+
+Vorübergehende Strassenverkehrsanordnungen bei Gemein- RB 725.1
+destrassen und -wegen
+RB 723.1
+Bohrdaten
+RB 723.11
+Nutzung des Untergrundes ge- RB 723.1
+mäss UNG
+RB 723.11
+Notfallplanung gravitativer
+RB 721.11
+Naturgefahren
+RB 700.1
+Kleinsiedlungen
+RB 700.3
+RB 271.1
+Friedensrichterämter
+RB 271.11
+Sende- und Mobilfunkanlagen RB 814.03
+Grundwasser-Quantität-MessRB 721.1
+netz
+Unterhalt der Flüsse
+RB 721.1
+Unterhalt der Bäche
+RB 721.1
+Perimeter AgglomerationsRB 700
+programme
+Betrieblicher Unterhalt der
+Kantonsstrassen und -wege
+RB 725.1
+kommunal
+RB 700
+Kommunaler Energierichtplan
+RB 731.1
+Wassernutzungskonzessionen RB 721.8
+Datenverwaltungsstellen
+RB 211.442
+ÖREB-Kataster
+Schutzpläne der Auengebiete
+RB 450.1
+von nationaler Bedeutung
+RB 450.11
+Gebiete mit geringer Prävalenz RB 910.1
+(Feuerbrand)
+RB 910.11
+Fischereirechtliche PatentRB 923.1
+gewässer
+RB 923.11
+Fischereirechtliche Pachtreviere RB 923.1
+Staatsgewässer
+RB 923.11
+Fischereirechtliche Fangverbote RB 923.11
+Amtliche Vermessung TG
+RB 211.441
+Basisplan (Auszug amtliche
+RB 211.441
+Vermessung)
+
+6
+
+ZS/FS
+
+R K
+
+S
+
+D
+
+ID
+
+PG/TBA
+
+A X 145-TG
+
+AFU
+
+A X 146-TG
+
+AFU
+
+A X 147-TG
+
+PG/AFU
+
+B
+
+148-TG
+
+ARE
+
+X A X 149-TG
+
+AFW
+
+A X 150-TG
+
+AFU
+
+A X 151-TG
+
+AFU
+
+A X 152-TG
+
+AFU
+PG/AFU
+
+B
+B
+
+ARE
+
+A X 155-TG
+
+PG/TBA
+
+B
+
+PG/AFE
+
+A X 158-TG
+
+AFU
+
+B
+
+PG/AGI
+
+A X 160-TG
+
+KFA/ARE
+
+153-TG
+154-TG
+
+156-TG
+
+159-TG
+
+X A X 161-TG
+
+LA
+
+A X 162-TG
+
+JFV
+
+A X 163-TG
+
+JFV
+
+A X 164-TG
+
+JFV
+PG/AGI
+
 X
 
-9
+A X 165-TG
+A X 166-TG
+
+AGI
+
+X
+
+A X 167-TG
+
+TG GeoIV
+
+211.442
+
+AA
+Amt für Archäologie
+ABA Amt für Bevölkerungsschutz und Armee
+ABB Amt für Berufsbildung und Berufsberatung
+ADP Amt für Denkmalpflege
+AFE
+Amt für Energie
+AFU Amt für Umwelt
+AFW Amt für Friedensrichterwesen
+AGI
+Amt für Geoinformation
+ARE Amt für Raumentwicklung
+AV
+Amt für Volksschule
+AWA Amt für Wirtschaft und Arbeit
+D
+Download-Dienst
+DBU Departement für Bau und Umwelt
+DIV
+Departement für Inneres und Volkswirtschaft
+DS
+Amt für Daten und Statistik
+FSA
+Feuerschutzamt
+GA
+Amt für Gesundheit
+GNV Grundbuch- und Notariatsverwaltung
+GVTG Gebäudeversicherung
+HBA Hochbauamt
+HZ
+Amt für Handelsregister und Zivilstandswesen
+ID
+Identifikator
+JFV
+Jagd- und Fischereiverwaltung
+K
+ÖREB-Kataster
+KA
+Amt für Betreibungs- und Konkurswesen
+KESB Kindes- und Erwachsenenschutzbehörde
+KFA Forstamt
+KJF
+Fachstelle für Kinder-, Jugend- und Familienfragen
+KLF
+Kantonales Laboratorium
+KPO Kantonspolizei
+LA
+Landwirtschaftsamt
+MIA
+Migrationsamt
+ÖV
+Abteilung Öffentlicher Verkehr
+PG
+Politische Gemeinden
+R
+Georeferenzdaten
+SPA
+Sportamt
+S
+Zugangsberechtigungsstufe
+STT
+Staatsanwaltschaft
+SV
+Steuerverwaltung
+TBA Tiefbauamt
+VET
+Veterinäramt
+ZS/FS Zuständige Stelle / Fachstelle
+
+7
 
 211.442
 
 TG GeoIV
 
 Anhang 2
+Andere elektronisch direkt zugängliche Geodaten
+Bezeichnung
 
-Bezeichnung des Datensatzes
+ZS/FS
 
-Zuständige
-Stelle
+S
 
-Zugangsberechtigungsstufe
+D
 
-Download-Dienst
-
-Identifikator
-
-Andere elektronische, direkt zugängliche Geodaten
+ID
 
 Kantonale Orthofotos
-
-Amt für Geoinformation (AGI)
 AGI
-
-A
-
-X
-
-1-AGI
-
-A
-
-X
-
-2-AGI
-
+Historische Karten und Pläne des Kantons
 AGI
-AGI
-AGI
-AGI
-AGI
-
-A
-A
-A
-A
-A
-
-X
-X
-X
-X
-X
-
-3-AGI
-6-AGI
-7-AGI
-8-AGI
-9-AGI
-
-AGI
-Tiefbauamt (TBA)
-TBA
-Amt für Umwelt
-(AFU)
-Amt für Raumentwicklung (ARE)
-Gebäudeversicherung (GVTG)
-Amt für Denkmalpflege (DP)
-AFU
-AFU
-Dienststelle für
-Statistik (STAT)
-AGI
-GVTG
-AFU
-ARE
-
-B
-A
-A
-A
-
-X
-X
-X
-
-12-AGI
-17-AGI
-18-AGI
-20-AGI
-
-A
-
-X
-
-31-AGI
-
-Historische Karten und Pläne des
-Kantons
 Historische Gemeindegrenzen
+AGI
 Gemeindegrenzen
+AGI
 Bezirksgrenzen
+AGI
 Kantonsgrenze
-Hintergrundplan-AV (amtliche
-Vermessung)
+AGI
 Kantonale Höhendaten
-Mountainbike-Routen
+AGI
 Inline-Skating-Routen
+TBA
 Extremereignisstudie Thur
+AFU
 Vernetzungskorridore
+ARE
 Schadendaten Gebäudeversicherung
-Ortsbildschutzgebiete (Beurteilung
-Solaranlagen)
+GVTG
+Bewilligungspflicht Solaranlagen
+ADP
 Gülle Risikokarte
+AFU
 Geologische Übersichtskarte
+AFU
 Siedlungsverzeichnis
+DS
 Bodensee (Übersicht TG)
+AGI
 Gebäudeversicherungskreise
-Abwasserkataster AFU
+GVTG
 Fruchtfolgeflächen Hinweis
+ARE
+Hochwasser 1999 Bodensee Thur Sitter
+AFU
+Bodensee-Thurtalstrasse (BTS) und
+TBA
+Oberlandstrasse (OLS)
+Geothermie
+AFU
+Kreiselkataster
+TBA
+Sanitätsregionen
+GA
+Biomasse
+AFU
+Ortsbildinventar nach ISOS
+ADP
+Rückhaltesysteme Kantonsstrassen
+TBA
+Hochäcker
+ARE
+Nomenklatur Namenbuch
+AGI
+Bodenpunktzahl für landwirtschaftliche Ertragswerte LA
+Ostluft Perimeter
+AFU
+Meldepflichtige Tierseuchen
+VET
+Standorte Kantonale Verwaltung
+HBA
+Gebietszuständigkeit Bauberatung und
+ADP
+Ortsbildpflege
+Einzugsgebiete Berufsfachschulen
+ABB
 
+A
+A
+A
+A
+A
+A
 B
-
-33-AGI
-
-A
-
-X
-
-37-AGI
-
 A
 A
 A
-
-X
-X
-X
-
-39-AGI
-40-AGI
-43-AGI
-
 B
 A
+A
+A
+A
 B
+A
 C
+A
 
 X
 
-44-AGI
-49-AGI
-51-AGI
-52-AGI
+X
+
+1-GEO-TG
+2-GEO-TG
+3-GEO-TG
+6-GEO-TG
+7-GEO-TG
+8-GEO-TG
+12-GEO-TG
+18-GEO-TG
+20-GEO-TG
+31-GEO-TG
+33-GEO-TG
+37-GEO-TG
+39-GEO-TG
+40-GEO-TG
+43-GEO-TG
+44-GEO-TG
+49-GEO-TG
+52-GEO-TG
+53-GEO-TG
+
+B X
+
+54-GEO-TG
+
+A
+A
+A
+A
+A
+B
+B
+A
+B
+A
+A
+A
+
+X
+X
+X
+
+55-GEO-TG
+56-GEO-TG
+58-GEO-TG
+59-GEO-TG
+60-GEO-TG
+61-GEO-TG
+63-GEO-TG
+65-GEO-TG
+66-GEO-TG
+67-GEO-TG
+68-GEO-TG
+70-GEO-TG
+
+A X
+
+71-GEO-TG
+
+A X
+
+72-GEO-TG
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
 
 1
 
 211.442
-Hochwasser 1999 Bodensee Thur
-Sitter
-Bodensee-Thurtalstrasse (BTS) und
-Oberlandstrasse (OLS)
-Erdwärme
-Kreiselkataster
-Sanitätsregionen
-Biomasse
-Ortsbildinventar nach ISOS
-Rückhaltesysteme und Leiteinrichtungen
-Hochäcker
-Nomenklatur Namenbuch
-Bodenpunktzahl für landwirtschaftlichen Ertragswert
-Ostluft Perimeter
-Meldepflichtige Tierseuchen
-KVTG Standorte
-Einteilung Denkmalpfleger
-Einzugsgebiete Berufsfachschulen
-Analyse Verlust von Gewässern, Auen und Feuchtgebieten
-Einteilungen Kinder-, Jugend- und
-Familienfragen
-Hinweiskarte anthropogen veränderte
-Böden und Böden mit agronomischem Aufwertungspotenzial
+Bezeichnung
+Analyse Verlust von Gewässern, Auen und
+Feuchtgebieten
+Einteilungen Kinder-, Jugend- und Familienfragen
+Hinweiskarte anthropogen veränderte Böden
 Planquadrate Bodensee
-Historischer Quellenatlas 1912
-Forstliche Programm- und Leistungsvereinbarungen (NFA)
+Quellenatlas
+Forstliche Programm- und Leistungsvereinbarung
+(NFA)
 Grundbesitz Kanton Thurgau
 Hinweiskarte Bodenbelastungen
-(HKB)
+Lieferstand Leitungskataster
+Meteorologische Daten
+Ökomorphologie
+Fledermausschutz
+Waldfeststellungen
+Schadenfälle Umweltbereich
+First Responder Einsatzgebiete
+Heizsysteme
+Ackerterrassen
+Geotope
+Lärmbelastungskataster für zivile Schiessanlagen
+Borkenkäfernester
+Perimeter Wil West
+Risikoanalyse Naturgefahren
+Kantonales Strassenmodell
+Gefährdungskarte Oberflächenabfluss
+Fliessrichtungen
+Migration und Integration
+Bezugsgruppen Steuerwesen
+Amphibienzugstellen
+Virtuelle Funkmeldepunkte
+Bodensee Uferplanung
+Akustische Belagsgütemessungen CPX auf
+Kantonsstrassen
+Samenerntebestände
+Obstsortenmeldungen BLW
+Bekämpfung hochansteckender Tierseuchen
+Aufsicht Naturreservate
+Thermische Nutzung Bodensee und Rhein
 
 2
 
 TG GeoIV
 
+ZS/FS
+
+S
+
+D
+
+ID
+
 AFU
 
-A
+A X
 
-TBA
+73-GEO-TG
+
+KJF
+AFU
+KPO
+AFU
+
+B
+B X
+A X
+A X
+
+74-GEO-TG
+75-GEO-TG
+77-GEO-TG
+78-GEO-TG
+
+KFA
 
 B
 
+79-GEO-TG
+
+HBA
 AFU
-TBA
-Amt für Gesundheit (GA)
+AGI
 AFU
-DP
-TBA
-
-A
-A
-A
-
-X
-X
-X
-
-55-AGI
-56-AGI
-58-AGI
-
-A
-A
-B
-
-X
-X
-
-59-AGI
-60-AGI
-61-AGI
-
+AFU
 ARE
-AGI
-Landwirtschaftsamt (LA)
+KFA
 AFU
-Veterinäramt
-(VET)
-AGI
-DP
-Amt für Berufsbildung und Berufsberatung (ABB)
+GA
+AFE
+ARE
+ARE
+AWA
+KFA
+ARE
 AFU
+TBA
 
 B
 A
+A
+B
+A
+B
+A
+B
+B
+B
+A
+A
+A
+B
+B
+B
 B
 
-X
-
-63-AGI
-65-AGI
-66-AGI
-
-A
-A
-
-X
-X
-
-67-AGI
-68-AGI
-
-A
-A
-A
-
-X
-X
-X
-
-70-AGI
-71-AGI
-72-AGI
-
-A
-
-X
-
-73-AGI
-
-Fachstelle für Kinder-, Jugend- und
-Familienfragen
-(KJF)
 AFU
 
+A X 101-GEO-TG
+
+MIA
+SV
+TBA
+TBA
+ARE
+
+A X 102-GEO-TG
+B
+103-GEO-TG
+B
+104-GEO-TG
+B
+105-GEO-TG
+A X 106-GEO-TG
+
+TBA
+
 B
 
-74-AGI
+KFA
+LA
+VET
+ARE
+AFE
 
 B
-
-75-AGI
-
-Kantonspolizei
-(KPO)
-AFU
-Forstamt (KFA)
-
-A
-
-X
-
-77-AGI
-
-A
+109-GEO-TG
 B
-
-X
-
-78-AGI
-79-AGI
-
-Hochbauamt
-(HBA)
-AFU
-
+110-GEO-TG
+A X 115-GEO-TG
 B
-A
+116-GEO-TG
+A X 117-GEO-TG
 
+80-GEO-TG
+81-GEO-TG
+83-GEO-TG
+84-GEO-TG
+X 85-GEO-TG
+86-GEO-TG
+X 87-GEO-TG
+89-GEO-TG
+91-GEO-TG
+93-GEO-TG
+X 94-GEO-TG
+X 95-GEO-TG
+X 96-GEO-TG
+97-GEO-TG
+98-GEO-TG
+99-GEO-TG
+100-GEO-TG
+X
 X
 
-53-AGI
-54-AGI
-
-80-AGI
-X
-
-81-AGI
+107-GEO-TG
 
 211.442
 
 TG GeoIV
 
-Grundsteuer-Schätzung Routen (GST- Steuerverwaltung
-Routen)
-(SV)
-Lieferstand Leitungskataster
-AGI
-Meteorologische Daten
+Bezeichnung
+Maximalpreis Landwirtschaftliche Grundstücke
+gemäss BGBB
+Biberschutz
+Wasserversorgungsatlas
+Grundbesitz Politische Gemeinden
+Ortsbilder
+Bushaltestellen Kantonsstrassen Sanierung gemäss
+BehiG
+Notfalltreffpunkte
+Vegetationshöhenmodell
+Hochwasserschutz- und Revitalisierungskonzept
+Thurtal (Thur+)
+Ökologische Infrastruktur
+Risikoanalyse Hochwasserdämme
+Minimaler symmetrischer Gewässerraum Thur
+Unfallschwerpunkte und Überwachungszonen
+Hydropunkte
+Sportanlagen
+AED-Standorte
+Elemente mit Landschaftsqualität
+ICOMOS historische Gärten und Anlagen
+Feldhasen- und Feldlerchenschutz
+Gebäudebrüterschutz
+Klimakarten
+Fruchtfolgeflächen Kompensation
+
+ZS/FS
+
+S
+
+D
+
+ID
+
+LA
+
+B
+
+JFV
 AFU
-Ökomorphologie
-AFU
-Geschützte Pflanzen und Tiere
-ARE
-Waldfeststellungen
-KFA
-Wasserdargebot
-AFU
-Schadenfälle Umweltbereich
-AFU
-Bodenproben für landwirtschaftliche LA
-Bodenuntersuchungen
-First Responder Einsatzgebiete
-GA
-Bodensee Uferbewegung
-AFU
-Heizsysteme
-Departement für
-Inneres und
-Volkswirtschaft
-(DIV), Energie
-Ackerterrassen
-ARE
-Geotope
-ARE
-Lärmbelastungskataster für zivile
-Amt für Wirtschaft
-Schiessanlagen
-und Arbeit (AWA)
-Borkenkäfernester
-KFA
-Perimeter Wil West
-ARE
-Risikoanalyse Naturgefahren
-AFU
-Kantonales Strassenmodell
+GNV
+DP
+
+A X 119-GEO-TG
+B
+120-GEO-TG
+B
+121-GEO-TG
+B
+122-GEO-TG
+
 TBA
-Gefährdungskarte Oberflächenabfluss AFU
-Fliessrichtungen
 
 B
-A
-B
-A
-B
-A
-A
-B
-B
 
-82-AGI
-X
-X
-X
-X
+ABA
+KFA
 
-83-AGI
-84-AGI
-85-AGI
-86-AGI
-87-AGI
-88-AGI
-89-AGI
-90-AGI
+A X 124-GEO-TG
+B
+125-GEO-TG
+
+AFU
 
 B
-A
-B
 
-X
+127-GEO-TG
 
-91-AGI
-92-AGI
-93-AGI
-
-A
-A
-A
-
-X
-X
-X
-
-94-AGI
-95-AGI
-96-AGI
+ARE
+AFU
+AFU
+TBA
+AFU
+SPA
+GA
+LA
+DP
+ARE
+ARE
+AFU
+ARE
 
 B
 B
 B
 B
 A
+A
+B
+A
+A
+A
+A
+A
+B
 
-X
+128-GEO-TG
+129-GEO-TG
+131-GEO-TG
+132-GEO-TG
+X 133-GEO-TG
+X 134-GEO-TG
+135-GEO-TG
+X 136-GEO-TG
+X 137-GEO-TG
+X 138-GEO-TG
+139-GEO-TG
+X 140-GEO-TG
+141-GEO-TG
 
-97-AGI
-98-AGI
-99-AGI
-100AGI
-101AGI
+118-GEO-TG
+
+123-GEO-TG
 
 3
 
