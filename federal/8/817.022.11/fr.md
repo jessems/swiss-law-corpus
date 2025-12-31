@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/153"
 title: "Ordonnance du DFI du 16 décembre 2016 sur l'eau potable et l'eau des installations de baignade et de douche accessibles au public (OPBD)"
 short: "OPBD"
 lang: "fr"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-153-20240201-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-153-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur l’eau potable et l’eau des installations de baignad
 
 (OPBD)
 
-du 16 décembre 2016 (État le 1<sup>er</sup> février 2024)
+du 16 décembre 2016 (État le 1<sup>er</sup> janvier 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -47,7 +47,7 @@ Dans cette section, on entend par:
 - a. *eau potable:* eau, soit en l’état, soit après traitement, destinée à la boisson, à la cuisson, à la préparation de denrées alimentaires ou au nettoyage d’objets usuels selon l’art. 5, let. a, de la loi du 20 juin 2014 sur les denrées alimentaires[^2];
 - b. *eau chaude:* eau potable dont la température a été augmentée par un apport de chaleur;
 - c. *distributeur d’eau**:* prestataire alimentant les consommateurs intermédiaires ou finaux en eau potable;
-- d.[^3] *installation servant à la distribution d**’**eau:* installation de captage, de traitement, de stockage et de distribution d’eau potable ainsi que les installations domestiques;
+- d.[^3] *installation servant à la distribution d’eau:* installation de captage, de traitement, de stockage et de distribution d’eau potable ainsi que les installations domestiques;
 - e. *captage:* installation permettant l’approvisionnement en eau potable à partir d’une nappe ou d’un gisement souterrain;
 - f. *réseau de distribution**:* conduites jusqu’à l’interface avec les installations domestiques, composées de conduites de transport, d’amenée, principales et d’alimentation, pour le transport et la distribution d’eau potable;
 - g.[^4] *installations domestiques*: conduites jusqu’à l’interface avec le réseau de distribution, composées des conduites d’alimentation internes en eau potable, de la robinetterie et des installations pour traiter et stocker l’eau potable correspondantes ainsi que des conduites d’amenée domestique.
@@ -134,9 +134,9 @@ Les installations de traitement des eaux et les installations de douche doivent 
 
 ###### Art. 14 Exigences relatives au personnel des installations de baignade accessibles au public
 
-<sup>1</sup> Tout bain accessible au public doit disposer d’au moins un titulaire du permis prescrit par l’ordonnance du DFI du 28 juin 2005 relative au permis pour l’emploi des désinfectants pour l’eau des piscines publiques[^17], à l’exception des installations de baignade avec régénération biologique des eaux.
+<sup>1</sup> Tout bain accessible au public doit disposer d’au moins un titulaire du permis prescrit par l’ordonnance du DFI du 28 novembre 2025 relative au permis pour l’emploi des désinfectants pour l’eau des piscines publiques[^17], à l’exception des installations de baignade avec régénération biologique des eaux.[^18]
 
-<sup>2</sup> et <sup>3</sup> …[^18]
+<sup>2 et <sup>3</sup></sup> …[^19]
 
 # Section 4 Actualisation des annexes
 
@@ -167,7 +167,7 @@ art. 3, al. 2)
 | Ch. | Produit | Paramètre | Valeur maximale UFC<sup><sup>*</sup></sup> | Méthode d’analyse de référence<sup><sup>*</sup></sup>* | Remarques |
 |---|---|---|---|---|---|
 | 1 | Eau potable |  |  |  |  |
-| 1.1 | au captage, non traitée | Germes aérobies mésophiles Escherichia coli Entérocoques | 100/ml nd[^19]/100 ml nd/100 ml | EN ISO 6222 EN ISO 9308-1 EN ISO 7899-2 | Température d’incubation: 30 °C Durée d’incubation: 72 heures |
+| 1.1 | au captage, non traitée | Germes aérobies mésophiles Escherichia coli Entérocoques | 100/ml nd[^20]/100 ml nd/100 ml | EN ISO 6222 EN ISO 9308-1 EN ISO 7899-2 | Température d’incubation: 30 °C Durée d’incubation: 72 heures |
 | 1.2 | après traitement | Escherichia coli Entérocoques | nd/100 ml nd/100 ml | EN ISO 9308-1 EN ISO 7899-2 |  |
 | 1.3 | dans le réseau de distribution, traitée ou non traitée | Germes aérobies mésophiles Escherichia coli Entérocoques | 300/ml nd/100 ml nd/100 ml | EN ISO 6222 EN ISO 9308-1 EN ISO 7899-2 | Température d’incubation: 30 °C Durée d’incubation: 72 heures |
 | 1.4 | dans les installations domestiques | Escherichia coli Entérocoques | nd/100 ml nd/100 ml | EN ISO 9308-1 EN ISO 7899-2 |  |
@@ -236,13 +236,13 @@ Annexe 2
 | Perfluorohexanesulfonate (PFHxS) | 0,3 | µg/l |  |
 | Perfluorooctanesulfonate (PFOS) | 0,3 | µg/l |  |
 | Perfluorooctanoate (PFOA) | 0,5 | µg/l |  |
-| Pesticides | 0,1 | µg/l | Par «pesticides», on entend les substances actives définies à l’art. 2, al. 1, let. a de l’ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de pesticides présents dans ou sur les produits d’origine végétale ou animale (OPOVA)[^20], ainsi que les métabolites pertinents pour l’eau potable. La valeur maximale s’applique à chaque pesticide particulier. En ce qui concerne l’aldrine, la dieldrine, l’heptachlore et l’heptachlorépoxyde, la valeur maximale est de 0,030 *μ*g/l. |
+| Pesticides | 0,1 | µg/l | Par «pesticides», on entend les substances actives définies à l’art. 2, al. 1, let. a de l’ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de pesticides présents dans ou sur les produits d’origine végétale ou animale (OPOVA)[^21], ainsi que les métabolites pertinents pour l’eau potable. La valeur maximale s’applique à chaque pesticide particulier. En ce qui concerne l’aldrine, la dieldrine, l’heptachlore et l’heptachlorépoxyde, la valeur maximale est de 0,030 *μ*g/l. |
 | Pesticides (somme) | 0,5 | µg/l | Par «pesticides», on entend les substances actives définies à l’art. 2, al. 1, let. a, OPOVA, ainsi que les métabolites pertinents pour l’eau potable. Par la somme des pesticides, on entend la somme de tous les pesticides particuliers détectés et quantifiés dans le cadre de la procédure de contrôle. |
 | Phosphate | 1 | mg/l | Ajouté uniquement pour l’eau chaude, calculée en phosphore. |
 | Plomb | 10 | µg/l | Pour les analyses effectuées au niveau des installations domestiques, des échantillons d’un litre sont prélevés sans faire couler l’eau au préalable. |
 | Sélénium | 10 | µg/l |  |
 | Sodium | 200 | mg/l |  |
-| Substances figurant aux annexes 2, 9 et 13 de l’ordonnance du 16 décembre 2016 sur les matériaux et objets[^21] | LMS/20 | mg/l | Les concentrations de substances utilisées pour la fabrication de matériaux et objets en matière plastique et silicone ainsi que de substances contenues dans les vernis et revêtements ne doivent pas dépasser les valeurs limites de migration spécifiques (LMS) figurant aux annexes 2, 9 et 13 de l’ordonnance sur les matériaux et objets divisées par 20 (LMS<sub>eau</sub> = LMS/20), et en aucun cas la valeur de 0,5 mg/l exprimée en carbone organique total (v. annexe 3, carbone organique total). Cette valeur (0,5 mg/l) s’applique également aux substances pour lesquelles aucune valeur limite de migration spécifique n’est prévue aux annexes 2, 9 et 13 de l’ordonnance sur les matériaux et objets. |
+| Substances figurant aux annexes 2, 9 et 13 de l’ordonnance du 16 décembre 2016 sur les matériaux et objets[^22] | LMS/20 | mg/l | Les concentrations de substances utilisées pour la fabrication de matériaux et objets en matière plastique et silicone ainsi que de substances contenues dans les vernis et revêtements ne doivent pas dépasser les valeurs limites de migration spécifiques (LMS) figurant aux annexes 2, 9 et 13 de l’ordonnance sur les matériaux et objets divisées par 20 (LMS<sub>eau</sub> = LMS/20), et en aucun cas la valeur de 0,5 mg/l exprimée en carbone organique total (v. annexe 3, carbone organique total). Cette valeur (0,5 mg/l) s’applique également aux substances pour lesquelles aucune valeur limite de migration spécifique n’est prévue aux annexes 2, 9 et 13 de l’ordonnance sur les matériaux et objets. |
 | Tétra- et trichloroéthylène | 10 | µg/l | Somme des concentrations de paramètres spécifiés |
 | Tétrachlorométhane | 2 | µg/l |  |
 | Trihalométhanes (somme) THM | 50 | µg/l | Somme du chloroforme, du bromoforme, du dibromochlorométhane et du bromodichlorométhane. Une analyse de l’eau potable dans le réseau de distribution n’est pas nécessaire si la concentration en THM ne dépasse pas 10 µg/l au terme du traitement. |
@@ -263,7 +263,7 @@ Annexe 3
 | 2 Radioactivité |  |  | La surveillance du radon, du tritium ou de la valeur indicative de la dose globale (DI) n’est pas nécessaire si, par une surveillance représentative ou des informations fiables, il peut être démontré que ces valeurs pour le radon, le tritium ou la DI ne sont pas dépassées. |
 | Radon | ≤100 | Bq/l |  |
 | Tritium | ≤100 | Bq/l | Des niveaux élevés de tritium peuvent indiquer la présence d’autres radionucléides artificiels. Si la concentration de tritium est supérieure à sa valeur indicative, une analyse de la présence d’autres radionucléides artificiels est nécessaire. |
-| Valeur indicative de la dose globale (DI) selon l’art. 1*a* de l’ordonnance du 16 décembre 2016 sur les contaminants[^22] | ≤ 0,1 | mSv/an | Dose efficace engagée (pour une année d’ingestion) résultant de tous les radionucléïdes naturels et artificiels dont la présence a été détectée dans l’eau potable, à l’exclusion du tritium, du potassium-40, du radon et des descendants du radon à vie courte. |
+| Valeur indicative de la dose globale (DI) selon l’art. 1*a* de l’ordonnance du 16 décembre 2016 sur les contaminants[^23] | ≤ 0,1 | mSv/an | Dose efficace engagée (pour une année d’ingestion) résultant de tous les radionucléïdes naturels et artificiels dont la présence a été détectée dans l’eau potable, à l’exclusion du tritium, du potassium-40, du radon et des descendants du radon à vie courte. |
 
 Annexe 4
 
@@ -473,7 +473,7 @@ Annexe 5
 | Ch. | Catégorie | Critères d’examen | Valeurs maximales UFC* | Méthode d’analyse de référence** |
 |---|---|---|---|---|
 | 1 | Eau des bains | Germes aérobies mésophiles | 1000/ml | EN ISO 6222 Température d’incubation: 30 °C Durée d’incubation: 72 heures |
-|  |  | *Escherichia coli* | nd[^23]/100 ml | EN ISO 9308-1 |
+|  |  | *Escherichia coli* | nd[^24]/100 ml | EN ISO 9308-1 |
 |  |  | *Pseudomonas aeruginosa* | nd/100 ml | EN ISO 16266 |
 | 2 | Eau des installations de baignade avec régénération biologique des eaux | Entérocoques | 50/100 ml | EN ISO 7899-2 |
 |  |  | *Escherichia coli* | 100/100 ml | EN ISO 9308-1 |
@@ -538,7 +538,7 @@ Annexe 7
 | Ch. | Catégorie | Critères d’examen | Valeurs maximales |
 |---|---|---|---|
 | 1 | Eau dans les bains accessibles au public |  |  |
-|  | Tous les bains | Bromate | 0,2 mg/l[^24] |
+|  | Tous les bains | Bromate | 0,2 mg/l[^25] |
 |  | Tous les bains | Chlorate | 10 mg/l |
 |  | Tous les bains | Ozone | 0,02 mg/l |
 |  | Piscines en plein air | Urée | 3 mg/l |
@@ -570,10 +570,11 @@ Annexe 7
 [^15]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 843).
 [^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 843).
 [^17]: RS 814.812.31
-[^18]: Abrogés par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2287).
-[^19]: nd: non décelable
-[^20]: RS 817.021.23
-[^21]: RS 817.023.21
-[^22]: RS 817.022.15
-[^23]: nd: non décelable
-[^24]: Provenant du traitement de l’eau de baignade, sans compromettre la désinfection
+[^18]: Nouvelle teneur selon l’annexe 5 ch. II de l’O du DFI du 28 nov. 2025 relative au permis pour l’emploi des désinfectants pour l’eau des piscines publiques, en vigueur depuis le 1er janv. 2026 (RO 2025 793).
+[^19]: Abrogés par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2287).
+[^20]: nd: non décelable
+[^21]: RS 817.021.23
+[^22]: RS 817.023.21
+[^23]: RS 817.022.15
+[^24]: nd: non décelable
+[^25]: Provenant du traitement de l’eau de baignade, sans compromettre la désinfection
