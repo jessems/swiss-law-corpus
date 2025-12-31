@@ -4,8 +4,8 @@ sr: "412.101.221.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/819"
 title: "Ordinanza della SEFRI del 30 ottobre 2009 sulla formazione professionale di base Costruttrice di modelli e stampi/Costruttore di modelli e stampi con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/819/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2009-819-20240401-it-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/819/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2009-819-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Costruttrice di modelli e stampi/<br>Costruttore di modelli e stampi <br>con attestato federale di capacità (AFC)
 
-del 30 ottobre 2009 (Stato 1° aprile 2024)
+del 30 ottobre 2009 (Stato 1° gennaio 2026)
 
 | 30905 | Costruttrice di modelli e stampi AFC/ Costruttore di modelli e stampi AFC Formenbauerin EFZ/Formenbauer EFZ Mouleuse CFC/Mouleur CFC |
 |---|---|
@@ -125,17 +125,17 @@ Il piano di formazione:
 - c. designa l’ente responsabile dei corsi interaziendali e definisce l’organizzazione dei corsi e la loro ripartizione sulla durata della formazione professionale di base;
 - d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
 
-<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione dell’ente presso cui possono essere ottenuti. [^16]
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione dell’ente presso cui possono essere ottenuti.[^16]
 
 ###### Art. 8 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^17] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^17] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^18].
 
-# Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda[^18]
+# Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda[^19]
 
-###### Art. 9 Requisiti professionali richiesti ai formatori[^19]
+###### Art. 9 Requisiti professionali richiesti ai formatori[^20]
 
-Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^20]
+Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^21]
 
 - a. attestato federale di capacità di costruttore di modelli e stampi e almeno due anni di esperienza professionale nel campo d’insegnamento;
 - b. attestato federale di capacità di modellista tecnico qualificato e almeno due anni di esperienza professionale nel campo d’insegnamento;
@@ -145,27 +145,27 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 ###### Art. 10 Numero massimo di persone in formazione
 
-<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.[^21]
+<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.[^22]
 
-<sup>2</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.[^22]
+<sup>2</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.[^23]
 
-<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità, di un certificato federale di formazione pratica o di una qualifica equivalente nel campo della persona in formazione.[^23]
+<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità, di un certificato federale di formazione pratica o di una qualifica equivalente nel campo della persona in formazione.[^24]
 
-<sup>4</sup> Nelle aziende che possono impiegare solo una persona in formazione una seconda persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.[^24]
+<sup>4</sup> Nelle aziende che possono impiegare solo una persona in formazione una seconda persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.[^25]
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
 
-# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^25]
+# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^26]
 
-###### Art. 11 Documentazione dell’apprendimento[^26]
+###### Art. 11 Documentazione dell’apprendimento[^27]
 
 <sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
 
-<sup>2</sup> Almeno una volta al semestre il formatore controlla e firma la documentazione dell’apprendimento e la discute con la persona in formazione.[^27]
+<sup>2</sup> Almeno una volta al semestre il formatore controlla e firma la documentazione dell’apprendimento e la discute con la persona in formazione.[^28]
 
-<sup>3</sup> ...[^28]
+<sup>3</sup> ...[^29]
 
-###### Art. 11a[^29] Rapporto di formazione
+###### Art. 11a[^30] Rapporto di formazione
 
 <sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. Per farlo si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
@@ -175,7 +175,7 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 <sup>4</sup> Se gli obiettivi non sono stati raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
 
-###### Art. 12 Documentazione delle prestazioni nella formazione scolastica e nella formazione di base organizzata dalla scuola[^30]
+###### Art. 12 Documentazione delle prestazioni nella formazione scolastica e nella formazione di base organizzata dalla scuola[^31]
 
 Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
 
@@ -192,26 +192,26 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
   - 2. di tale esperienza professionale ha svolto almeno tre anni nel campo del costruttore di modelli e stampi AFC; e
   - 3. rende verosimile il possesso dei requisiti per l’esame finale (art. 15).
 
-###### Art. 14[^31] Oggetto
+###### Art. 14[^32] Oggetto
 
 Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze operative di cui all’articolo 3.
 
 ###### Art. 15 Durata e svolgimento della procedura di qualificazione con esame finale
 
-<sup>1</sup> ...[^32]
+<sup>1</sup> ...[^33]
 
 <sup>2</sup>
 
 L’esame finale valuta i campi di qualificazione sotto elencati nel modo seguente:
 
-- a.[^33] «lavoro pratico», sotto forma di lavoro pratico individuale della durata da<br>
+- a.[^34] «lavoro pratico», sotto forma di lavoro pratico individuale della durata da<br>
   36–120 ore; vale quanto segue:
   - 1. l’esame ha luogo verso la fine della formazione professionale di base,
   - 2. l’esame verte sulla competenza di base B4, sulle competenze S1 e S2 e su un’altra competenza sviluppata nella formazione approfondita,
   - 3. la persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione,
   - 4. è ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata da quattro a cinque ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame si svolge in forma scritta;
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^34] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^35] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^36].
 
 <sup>3</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -221,8 +221,8 @@ L’esame finale valuta i campi di qualificazione sotto elencati nel modo seguen
 
 La procedura di qualificazione con esame finale è superata se:
 
-- a.[^35] per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una nota superiore; e
-- b.[^36] ...
+- a.[^37] per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una nota superiore; e
+- b.[^38] ...
 - c. la nota complessiva raggiunge o supera il 4.
 
 <sup>2</sup>
@@ -230,7 +230,7 @@ La procedura di qualificazione con esame finale è superata se:
 Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto delle seguenti note:
 
 - a. la media arrotondata al punto o al mezzo punto delle otto note delle pagelle semestrali della materia «meccanica»;
-- b.[^37] la media arrotondata al punto o al mezzo punto delle otto note delle pagelle semestrali della materia «costruzione di stampi».[^38]
+- b.[^39] la media arrotondata al punto o al mezzo punto delle otto note delle pagelle semestrali della materia «costruzione di stampi».[^40]
 
 <sup>3</sup>
 
@@ -239,7 +239,7 @@ La nota complessiva è data dalla media, arrotondata a un decimale, delle note d
 - a. lavoro pratico: 40 per cento;
 - b. conoscenze professionali: 20 per cento;
 - c. cultura generale: 20 per cento;
-- d. nota relativa all’insegnamento professionale: 20 per cento.[^39]
+- d. nota relativa all’insegnamento professionale: 20 per cento.[^41]
 
 ###### Art. 17 Ripetizioni
 
@@ -255,8 +255,8 @@ La nota complessiva è data dalla media, arrotondata a un decimale, delle note d
 
 Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente ponderazione:
 
-- a.[^40] ...
-- b.[^41] lavoro pratico: 50 per cento;
+- a.[^42] ...
+- b.[^43] lavoro pratico: 50 per cento;
 - c. conoscenze professionali: 30 per cento;
 - d. cultura generale: 20 per cento.
 
@@ -266,16 +266,16 @@ Per il calcolo della nota complessiva valgono le note sotto elencate con la segu
 
 <sup>1</sup> Chi ha superato una procedura di qualificazione consegue l’attestato federale di capacità (AFC).
 
-<sup>2</sup> L’attestato federale di capacità conferisce al titolare il diritto di avvalersi della designazione legalmente protetta di «costruttrice di modelli e stampi AFC»/«costruttore di modelli e stampi AFC».[^42]
+<sup>2</sup> L’attestato federale di capacità conferisce al titolare il diritto di avvalersi della designazione legalmente protetta di «costruttrice di modelli e stampi AFC»/«costruttore di modelli e stampi AFC».[^44]
 
 <sup>3</sup>
 
-Se l’attestato federale di capacità è stato conseguito mediante procedura di qualificazione con esame finale, nel certificato delle note sono riportate:[^43]
+Se l’attestato federale di capacità è stato conseguito mediante procedura di qualificazione con esame finale, nel certificato delle note sono riportate:[^45]
 
 - a. la nota complessiva;
-- b.[^44] le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 18 capoverso 1, la nota relativa all’insegnamento professionale.
+- b.[^46] le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 18 capoverso 1, la nota relativa all’insegnamento professionale.
 
-# Sezione 10:[^45] Sviluppo della qualità e organizzazione
+# Sezione 10:[^47] Sviluppo della qualità e organizzazione
 
 ###### Art. 20
 
@@ -313,8 +313,8 @@ Essa svolge in particolare i compiti seguenti:
 
 Sono abrogati:
 
-- a il regolamento del 20 febbraio 1998[^46] concernente il tirocinio e l’esame finale di tirocinio – Modellista tecnico;
-- b. il programma del 20 febbraio 1998[^47] per l’insegnamento professionale – Modellista tecnico.
+- a il regolamento del 20 febbraio 1998[^48] concernente il tirocinio e l’esame finale di tirocinio – Modellista tecnico;
+- b. il programma del 20 febbraio 1998[^49] per l’insegnamento professionale – Modellista tecnico.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 16 aprile 1997 concernente i corsi d’introduzione per modellisti tecnici qualificati.
 
@@ -324,13 +324,13 @@ Sono abrogati:
 
 <sup>2</sup> Chi ripete l’esame finale di tirocinio per modellista tecnico qualificato entro il 31 dicembre 2015 viene valutato, su richiesta, in base al diritto anteriore.
 
-###### Art. 22a[^48] Disposizioni transitorie della modifica del 22 febbraio 2016
+###### Art. 22a[^50] Disposizioni transitorie della modifica del 22 febbraio 2016
 
 <sup>1</sup> Le persone che hanno iniziato la formazione prima dell’entrata in vigore della modifica del 22 febbraio 2016, la portano a termine in base al diritto anteriore.
 
 <sup>2</sup> Chi ripete l’esame finale di costruttore di modelli e stampi AFC entro il 31 dicembre 2021 viene valutato, su richiesta, in base al diritto anteriore.
 
-###### Art. 22b[^49] Disposizioni transitorie della modifica del 1° giugno 2021
+###### Art. 22b[^51] Disposizioni transitorie della modifica del 1° giugno 2021
 
 <sup>1</sup> Le persone che hanno iniziato la formazione di costruttore di modelli e stampi AFC prima dell’entrata in vigore della modifica del 1° giugno 2021, la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2026.
 
@@ -350,48 +350,50 @@ Sono abrogati:
 [^2]: RS 412.101
 [^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^4]: RS 822.115
-[^5]: Nuovo testo giusta il n. I 91 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta la cifra n. 91 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
-[^7]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
-[^8]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
-[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
-[^10]: Nuovo testo giusta il n. II 91 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^7]: Nuovo testo giusta la cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
+[^8]: Nuovo testo giusta la cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
+[^9]: Nuovo testo giusta la cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
+[^10]: Nuovo testo giusta la cifra n. 91 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^11]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
-[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
-[^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
+[^12]: Nuovo testo giusta la cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
+[^13]: Nuovo testo giusta la cifra I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
 [^14]: Il piano del 1° giu. 2021 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
-[^16]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
+[^15]: Nuovo testo giusta la cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
+[^16]: Nuovo testo giusta la cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
 [^17]: RS 412.101.241
-[^18]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
-[^19]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
-[^20]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
-[^21]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
-[^22]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
-[^23]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
-[^24]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
-[^25]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
-[^26]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
-[^27]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
-[^28]: Abrogato dal n. I dell’O della SEFRI del 22 feb. 2016, con effetto dal 1° apr. 2016 (RU 2016 997).
-[^29]: Introdotto dal n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
-[^30]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
-[^31]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
-[^32]: Abrogato dal n. I dell’O della SEFRI del 22 feb. 2016, con effetto dal 1° apr. 2016 (RU 2016 997).
-[^33]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
-[^34]: RS 412.101.241
-[^35]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
-[^36]: Abrogata dal n. I dell’O della SEFRI del 22 feb. 2016, con effetto dal 1° apr. 2016 (RU 2016 997).
-[^37]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
-[^38]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
-[^39]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
-[^40]: Abrogata dal n. I dell’O della SEFRI del 22 feb. 2016, con effetto dal 1° apr. 2016 (RU 2016 997).
-[^41]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
-[^42]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
-[^43]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
-[^44]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
-[^45]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
-[^46]: FF 1998 2883
-[^47]: FF 1998 2883
-[^48]: Introdotto dal n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
-[^49]: Introdotto dal n. I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
+[^18]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^19]: Nuovo testo giusta la cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
+[^20]: Nuovo testo giusta la cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
+[^21]: Nuovo testo giusta la cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
+[^22]: Nuovo testo giusta la cifra I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
+[^23]: Nuovo testo giusta la cifra I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
+[^24]: Nuovo testo giusta la cifra I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
+[^25]: Nuovo testo giusta la cifra I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
+[^26]: Nuovo testo giusta la cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
+[^27]: Nuovo testo giusta la cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
+[^28]: Nuovo testo giusta la cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1 ° lug. 2021 (RU 2021 343).
+[^29]: Abrogato dalla cifra I dell’O della SEFRI del 22 feb. 2016, con effetto dal 1° apr. 2016 (RU 2016 997).
+[^30]: Introdotto dalla cifra I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
+[^31]: Nuovo testo giusta la cifra I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
+[^32]: Nuovo testo giusta la cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
+[^33]: Abrogato dalla cifra I dell’O della SEFRI del 22 feb. 2016, con effetto dal 1° apr. 2016 (RU 2016 997).
+[^34]: Nuovo testo giusta la cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
+[^35]: RS 412.101.241
+[^36]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^37]: Nuovo testo giusta la cifra I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
+[^38]: Abrogata dalla cifra I dell’O della SEFRI del 22 feb. 2016, con effetto dal 1° apr. 2016 (RU 2016 997).
+[^39]: Nuovo testo giusta la cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
+[^40]: Nuovo testo giusta la cifra I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
+[^41]: Nuovo testo giusta la cifra I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
+[^42]: Abrogata dalla cifra I dell’O della SEFRI del 22 feb. 2016, con effetto dal 1° apr. 2016 (RU 2016 997).
+[^43]: Nuovo testo giusta la cifra I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
+[^44]: Nuovo testo giusta la cifra I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
+[^45]: Nuovo testo giusta la cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
+[^46]: Nuovo testo giusta la cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
+[^47]: Nuovo testo giusta la cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
+[^48]: FF 1998 2883
+[^49]: FF 1998 2883
+[^50]: Introdotto dalla cifra I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 997).
+[^51]: Introdotto dalla cifra I dell’O della SEFRI del 1° giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 343).
