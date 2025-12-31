@@ -1,106 +1,75 @@
 ---
 jurisdiction: "ZG"
 number: "141.2"
-title: "Kantonsratsbeschluss über die Entschädigung der Fraktionen des Kantonsrates"
+title: "Kantonsratsbeschluss über die Entschädigung der Fraktionen des Kantonsrats"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/110698/de"
+version: "2026-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/141.2/versions/2927/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20658"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 141.2
 
-Kantonsratsbeschluss über die Entschädigung der
-Fraktionen des Kantonsrates
-Vom 21. Oktober 1976 (Stand 1. Januar 2001)
+Kantonsratsbeschluss über die Entschädigung der Fraktionen des Kantonsrats \*
+
+Vom 21. Oktober 1976 (Stand 1. Januar 2026)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Buchstabe b der Kantonsverfassung1),
+
+gestützt auf § 41 Abs. 1 Bst. b der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1984[^1], \*
+
 beschliesst:
-§ 1
-1
-Der Kanton entrichtet den Fraktionen des Kantonsrates Beiträge als Entschädigung für geleistete Arbeit sowie zur teilweisen Deckung ihrer Unkosten.
-2
-Die Beiträge setzen sich zusammen: *
-a) aus einer für alle Fraktionen gleich hohen Grundentschädigung von
-Fr. 2500.– pro Jahr;
-b) aus einem Zuschuss von Fr. 500.– pro Fraktionsmitglied und Jahr.
-§ 2
-1
-An die Mitglieder des Kantonsrates, die keiner Fraktion angehören, wird
-eine Entschädigung von Fr. 500.– pro Person und Jahr ausgerichtet. *
-§ 3
-1
-Dieser Beschluss tritt unter dem Vorbehalt des Referendums gemäss § 34
-der Kantonsverfassung auf den 1. Januar 1977 in Kraft.
 
-1)
+###### § 1
 
-BGS 111.1
+<sup>1</sup> Der Kanton entrichtet den Fraktionen des Kantonsrates Beiträge als Entschädigung für geleistete Arbeit sowie zur teilweisen Deckung ihrer Unkosten.
+
+<sup>2</sup> Die Beiträge setzen sich zusammen: \*
+
+- a) \* aus einer für alle Fraktionen gleich hohen Grundentschädigung von Fr. 7500.– pro Jahr;
+- b) \* aus einem Zuschuss von Fr. 600.– pro Fraktionsmitglied und Jahr.
+
+###### § 2
+
+<sup>1</sup> An die Mitglieder des Kantonsrats, die keiner Fraktion angehören, wird eine Entschädigung von Fr. 600.– pro Person und Jahr ausgerichtet. \*
+
+###### § 3 \* …
+
+###### § 4 \* Teuerungsausgleich
+
+<sup>1</sup> Die Entschädigungen basieren auf einem Landesindex der Konsumentenpreise von 107.8 Punkten (Dezember 2020 = 100).
 
 GS 20, 757
 
-1
+# Änderungstabelle - Nach Beschluss
 
-141.2
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 21.10.1976 | 01.01.1977 | Erlass | Erstfassung | GS 20, 757 |
+| 28.09.2000 | 01.01.2001 | § 1 Abs. 2 | geändert | GS 26, 881 |
+| 28.09.2000 | 01.01.2001 | § 2 Abs. 1 | geändert | GS 26, 881 |
+| 28.08.2025 | 01.01.2026 | Erlasstitel | geändert | GS 2025/049 |
+| 28.08.2025 | 01.01.2026 | Ingress | geändert | GS 2025/049 |
+| 28.08.2025 | 01.01.2026 | § 1 Abs. 2, a) | geändert | GS 2025/049 |
+| 28.08.2025 | 01.01.2026 | § 1 Abs. 2, b) | geändert | GS 2025/049 |
+| 28.08.2025 | 01.01.2026 | § 2 Abs. 1 | geändert | GS 2025/049 |
+| 28.08.2025 | 01.01.2026 | § 3 | aufgehoben | GS 2025/049 |
+| 28.08.2025 | 01.01.2026 | § 4 | eingefügt | GS 2025/049 |
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-21.10.1976
-28.09.2000
-28.09.2000
+# Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.10.1976 | 01.01.1977 | Erstfassung | GS 20, 757 |
+| Erlasstitel | 28.08.2025 | 01.01.2026 | geändert | GS 2025/049 |
+| Ingress | 28.08.2025 | 01.01.2026 | geändert | GS 2025/049 |
+| § 1 Abs. 2 | 28.09.2000 | 01.01.2001 | geändert | GS 26, 881 |
+| § 1 Abs. 2, a) | 28.08.2025 | 01.01.2026 | geändert | GS 2025/049 |
+| § 1 Abs. 2, b) | 28.08.2025 | 01.01.2026 | geändert | GS 2025/049 |
+| § 2 Abs. 1 | 28.09.2000 | 01.01.2001 | geändert | GS 26, 881 |
+| § 2 Abs. 1 | 28.08.2025 | 01.01.2026 | geändert | GS 2025/049 |
+| § 3 | 28.08.2025 | 01.01.2026 | aufgehoben | GS 2025/049 |
+| § 4 | 28.08.2025 | 01.01.2026 | eingefügt | GS 2025/049 |
 
-Inkrafttreten
-01.01.1977
-01.01.2001
-01.01.2001
-
-Element
-Erlass
-§ 1 Abs. 2
-§ 2 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-GS Fundstelle
-GS 20, 757
-GS 26, 881
-GS 26, 881
-
-141.2
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-§ 1 Abs. 2
-§ 2 Abs. 1
-
-Beschluss
-21.10.1976
-28.09.2000
-28.09.2000
-
-Inkrafttreten
-01.01.1977
-01.01.2001
-01.01.2001
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-GS Fundstelle
-GS 20, 757
-GS 26, 881
-GS 26, 881
-
-3
+[^1]: BGS 111.1
