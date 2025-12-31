@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.63"
 title: "Gebührenordnung des Forensischen Instituts Zürich"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/551.63-115.html"
+version: "2026-01-01"
+source: "https://zh.odat.ch/cc/551.63-131.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33737"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -50,88 +50,70 @@ Erbrachte Leistungen werden spätestens 30 Tage nach der letzten Tätigkeit in R
 
 Die zuständige Fachbereichsleitung bzw. bei Gutachtertätigkeit die ernannte sachverständige Person ist für die korrekte Leistungserfassung, Gebührenfestsetzung und Rechnungstellung verantwortlich.
 
-# Anhang
+# Anhang[^4]
 
 # Gebühren Forensisches Institut Zürich
 
 |  | Stundenansätze |
 |---|---|
-| Fachspezialistin oder Fachspezialist | Fr. 140 |
-| Expertin oder Experte | Fr. 190 |
-| Mitarbeiterin oder Mitarbeiter Sekretariat | Fr. 100 |
+| Fachspezialistin oder Fachspezialist (FS) | Fr. 185 |
+| Expertin oder Experte (Exp) | Fr. 220 |
+| Mitarbeiterin oder Mitarbeiter Sekretariat | Fr. 130 |
 | Pauschalen Spurensicherung, Ausrücken, Instruktion |  |
-| Tagespauschale Fachspezialistin oder Fachspezialist | Fr. 1100 |
-| Tagespauschale Expertin oder Experte | Fr. 1500 |
+| Tagespauschale Fachspezialistin oder Fachspezialist | Fr. 1400 |
+| Tagespauschale Expertin oder Experte | Fr. 1800 |
 | Pauschalen Betäubungsmittel-Spurensicherung |  |
-| Fingernagelschmutz/Haarprobe, pro Person | Fr. 140 |
-| Spurensicherung Saug-Asservat, pro Person | Fr. 280 |
-| Spurensicherung an Kleidern, pro Person | Fr. 280 |
-| Pauschale Zürcher Entschärfungsdienst Vorsorgliche Durchsuchung (Private) | Fr. 700 |
+| Fingernagelschmutz/Haarprobe, pro Person | Fr. 100 |
+| Saug-Asservat | nach Zeitaufwand (FS) |
+| Pauschalen Zürcher Entschärfungsdienst |  |
+| Vorsorgliche Durchsuchung (Private) | nach Zeitaufwand (FS) |
+| Vorgezogene Entsorgungsgebühren Explosivstoffe und Pyrotechnika | Fr. 35/kg |
 | Pauschalen Fotografie/3D |  |
-| Fotos/Fotodokumentation, Standard: pro Seite | Fr. 15 |
-| Sonstige Aufträge nach Aufwand, mindestens | Fr. 70 |
-| Erstellung CAD-Plan, bis 4 Std., inkl. 1 Print | Fr. 400 |
-| Erstellung CAD-Plan, mehr als 4 Std. | nach Zeitaufwand |
-| Plan (Original vorhanden): pro Print | Fr. 100 |
-| Scannen Objekt, Grundgebühr | Fr. 500 |
-| Scannen Tat-/Unfallort, Grundgebühr | Fr. 1000 |
-| Täterhöhenrekonstruktion | Fr. 1500 |
-| Pauschale Erkennungsdienst |  |
-| Erkennungsdienstliche Behandlung für Private (für Visum) | Fr. 60 |
-| Pauschalen Daktyloskopie (Fingerabdrücke) und DNA |  |
-| Daktyloskopische Auswertung, einfach (Sichtbarmachung) | Fr. 280 |
-| DNA-Spurenverwaltung (inkl. Bericht) | Fr. 300 |
-| DNA-Abwaschen ab Munitionsteilen, pro Teil | Fr. 50 |
-| Pauschalen Unfalluntersuchungen |  |
-| Glühlampen, pro Stück (exkl. Labor) | Fr. 250 |
-| Aufzeichnungsgeräte, pro Stück | Fr. 250 |
-| Reifen/Räder, pro Stück | Fr. 1000 |
-| Sicherheitsgurten, pro Stück | Fr. 500 |
-| Tachoscheibenauswertung (Gutachten) | Fr. 1200 |
+| Fotos/Fotodokumentation und sonstige Aufträge | nach Zeitaufwand (FS) |
+| Scannen Objekt, Grundgebühr | Fr. 600 |
+| Scannen Tat-/Unfallort, Grundgebühr | Fr. 1200 |
+| Visualisierung von eingescannten Tatorten (Virtual Reality), Grundgebühr | Fr. 1400 |
+| Virtuelle Tatortbegehung (Augenschein) | nach Zeitaufwand (FS) |
+| Täterhöhenrekonstruktion | nach Zeitaufwand (Exp) |
+| Pauschalen Erkennungsdienst, Ausweisprüfung und Gesichtsvergleich |  |
+| Erkennungsdienstliche Erfassung (für Visum Private) | Fr. 60 |
+| Echtheitsprüfung Ausweisdokument | Fr. 100 |
+| Vorbeurteilung Gesichtsbildvergleich | Fr. 550 |
+| Interdisziplinäre Vorabsichtung von Videoaufzeichnungen | nach Zeitaufwand (FS) |
+| Pauschalen Daktyloskopie (Fingerabdrücke), DNA und Schusswaffen |  |
+| Daktyloskopische Auswertung, einfache Spur, Sichtbarmachung | Fr. 370 |
+| DNA-Spurenverwaltung (inkl. Bericht) | Fr. 370 |
+| DNA-Abwaschen ab Munitionsteilen/Schmuck, pro Asservat | Fr. 100 |
+| Schusswaffen: Aufnahme Spurenmaterial in Zentrale Sammlung (inkl. Abgleich) | Fr. 925 |
 
 Stundenansätze
 
-Laserpointer, Bestimmung Leistungsklasse Fr. 280
-
-Laserpointer, METAS-Untersuchung inkl. FOR-Bericht Fr. 450
-
-Auslesung Fahrzeug
-
-Fr. 500
-
-# Pauschalen Schusswaffen
-
-| Aufnahme Spurenmaterial in Zentrale Sammlung (inkl. Abgleich) | Fr. 820 |
+| Pauschalen Unfalluntersuchung |  |
 |---|---|
-| Beschuss: pro Waffe | Fr. 140 |
-| Schusswaffen-Vergleich, wenige offene Fälle, pro Waffe | Fr. 120 |
-| Schusswaffen-Vergleich, viele offene Fälle, pro Waffe | Fr. 360 |
-| Auslesen Destabilisierungsgerät | Fr. 440 |
-| Pauschalen Analytik und Betäubungsmitteluntersuchungen |  |
-| Laboranalytik, pro Untersuchung, pro Asservat | Fr. 300 |
-| Gehaltsbestimmung Heroin/Kokain, pro Asservat | Fr. 330 |
-| Gehaltsbestimmung übrige Betäubungsmittel, pro Asservat | Fr. 450 |
-| Identifikation (2 Methoden), pro Asservat | Fr. 450 |
-| Zusatzmethoden, pro Untersuchung | Fr. 250 |
-| Qualitative Untersuchung Cannabis, 1 bis 4 Proben | Fr. 280 |
-| Qualitative Untersuchung Cannabis, mehr als 4 Proben | nach Zeitaufwand |
-| Synthetische Cannabinoide, bis 4 Asservate | Fr. 280 |
-| – weitere Asservate | nach Zeitaufwand |
-| Profiling, Gehaltsbestimmung | nach Zeitaufwand |
-| Schmauch-Analyse (Rasterelektronenmikroskop), Grundgebühr | Fr. 250 |
-| – pro Analyse | Fr. 500 |
-| Brandschutt Voruntersuchung, bis 3 Proben | Fr. 250 |
-| Brandschuttanalytik komplett, pro Probe | Fr. 200 |
-| Fahrkosten |  |
+| Glühlampen, pro Asservat (exkl. Labor) | Fr. 500 |
+| Aufzeichnungsgeräte, pro Gerät | Fr. 370 |
+| Reifen/Räder, pro Asservat | Fr. 1100 |
+| Sicherheitsgurten, pro Asservat | Fr. 740 |
+| Laserpointer, METAS-Untersuchung inkl. FOR-Bericht | Fr. 800 |
+| Auslesung digitale Spuren aus Fahrzeug | Fr. 550 |
+| Pauschalen Analytik und Betäubungsmitteluntersuchung |  |
+| Gehaltsbestimmung Heroin/Kokain, pro Asservat | Fr. 400 |
+| Gehaltsbestimmung übrige Betäubungsmittel, pro Asservat | Fr. 530 |
+| Qualitative Untersuchung Cannabis, 1 bis 4 Asservate | Fr. 400 |
+| Qualitative Untersuchung Cannabis, mehr als 4 Asservate | nach Zeitaufwand (FS) |
+| Schmauch-Analyse (Rasterelektronenmikroskop), Grundgebühr | Fr. 600 |
+| Zusätzlich pro Schmauch-Analyse | Fr. 300 |
+| Brandschutt Voruntersuchung, bis 3 Asservate | Fr. 400 |
+| Brandschuttanalytik komplett, pro Asservat | Fr. 260 |
+| Fahrkosten | Stundenansätze |
 | Fahrkosten, normale Transporte, pro km | Fr. 1 |
 | Fahrkosten, ADR-Transporte, pro km | Fr. 1.30 |
-| Zuschläge |  |
-| Gerätezuschlag 1 (falls nicht inbegriffen in Pauschale) | Fr. 300 |
-| Gerätezuschlag 2 (falls nicht inbegriffen in Pauschale) | Fr. 600 |
-| Zuschlag für Express-Untersuchungen, höchstens bis | 50% |
+| Zuschlag |  |
+| Zuschlag für Express-Untersuchung | 50% |
 
 Sämtliche Angaben exkl. MWSt und inkl. Material
 
 [^1]: OS 76, 417; ABl 2021-06-18.
 [^2]: Inkrafttreten: 1. Januar 2022.
 [^3]: LS 551.60.
+[^4]: Fassung gemäss B vom 26. November 2024 (OS 80, 203; ABl 2025-05-23). In Kraft seit 1. Januar 2026.
