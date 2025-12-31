@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/208"
 title: "Ordinanza della SEFRI del 15 marzo 2022 sulla formazione professionale di base Operatrice di edifici e infrastrutture / Operatore di edifici e infrastrutture con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/208/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2022-208-20240401-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/208/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2022-208-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Operatrice di edifici e infrastrutture / <br>Operatore di edifici e infrastrutture <br>con attestato federale di capacità (AFC)
 
-del 15 marzo 2022 (Stato 1° aprile 2024)
+del 15 marzo 2022 (Stato 1° gennaio 2026)
 
 | 80202 | Operatrice / Operatore di edifici e infrastrutture AFC<br>Fachfrau / Fachmann Betriebsunterhalt EFZ<br>Agente / Agent d’exploitation CFC |
 |---|---|
@@ -159,7 +159,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -194,7 +194,7 @@ I corsi interaziendali comprendono:
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -294,7 +294,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 3 | Competenze operative relative all’orientamento | 30 % | 20 % | 30 % |
 | 4 | Colloquio professionale<br>Collaborazione con collaboratori e clienti | 20 % | 20 % | 20 % |
 
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -396,7 +396,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI dell’8 settembre 2014[^9] sulla formazione professionale di base per Operatore di edifici e infrastrutture con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI dell’8 settembre 2014[^11] sulla formazione professionale di base per Operatore di edifici e infrastrutture con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -416,6 +416,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2023.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Il piano del 15 marzo 2022 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A-Z.
-[^8]: RS 412.101.241
-[^9]: [RU 2014 3257; 2017 7331 I 26, II 26, III 9]
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: Il piano del 15 marzo 2022 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A-Z.
+[^9]: RS 412.101.241
+[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^11]: [RU 2014 3257; 2017 7331 cifra I n. 26, cifra II n. 26, cifra III n. 9]
