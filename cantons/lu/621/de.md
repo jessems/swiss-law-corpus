@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "621"
 title: "Steuerverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249258/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257280/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9794"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 621
 Steuerverordnung
 (StV)
-vom 12. Dezember 2000 (Stand 1. Januar 2025)
+vom 12. Dezember 2000 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 6 Absatz 1e, 28 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 72f Absatz 1,
@@ -322,9 +322,9 @@ der Steuerperiode oder der Steuerpflicht festgesetzt.
 
 Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den
 Abzug von Kinderbetreuungskosten, kann jeder Elternteil 1000 Franken für die eigene
-Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 10 000 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in
+Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 10 100 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in
 direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils
-stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 18 000 Franken, werden die Abzüge der Elternteile im Verhältnis
+stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 18 200 Franken, werden die Abzüge der Elternteile im Verhältnis
 der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt. *
 
 § 15
@@ -460,10 +460,9 @@ Sie stellen dies personell und organisatorisch dauerhaft und ausreichend sicher.
 a.
 Wer Veranlagungen vornimmt, verfügt über eine qualifizierte Ausbildung, vertiefte steuerrechtliche Kenntnisse sowie mehrjährige Erfahrung und Bewährung in
 der Steuerveranlagung.
-b.
-Auf dem Steueramt muss mindestens eine Person hauptamtlich im Steuerwesen
+b. * Auf dem Steueramt muss mindestens eine Person hauptamtlich im Steuerwesen
 tätig sein. Kann ein Steueramt keine Person hauptamtlich im Steuerwesen beschäftigen, reicht ein kleineres Pensum aus, sofern die als Veranlagungsbehörde
-zu wählende Person erhöhten fachlichen Anforderungen genügt. Die Dienststelle
+anzustellende Person erhöhten fachlichen Anforderungen genügt. Die Dienststelle
 Steuern des Kantons ist vor der Anstellung anzuhören.
 c.
 Die Stellvertretung ist gewährleistet.
@@ -471,8 +470,8 @@ d.
 Für den Datenaustausch beziehungsweise die Datenbearbeitung werden die von
 der Dienststelle Steuern des Kantons definierten Anforderungen erfüllt.
 2
-Die Dienststelle Steuern des Kantons wählt je Einwohnergemeinde mindestens eine
-Person als Veranlagungsbehörde. Sie bestimmt, inwieweit bestimmte Personenkategorien nicht von der Einwohnergemeinde veranlagt werden.
+Die Dienststelle Steuern des Kantons ermächtigt je Einwohnergemeinde mindestens eine Person, als Veranlagungsbehörde tätig zu sein. Sie bestimmt, inwieweit bestimmte
+Personenkategorien nicht von der Einwohnergemeinde veranlagt werden. *
 1
 
 3
@@ -1047,6 +1046,7 @@ Ingress
 § 14b Abs. 1
 § 14b Abs. 1
 § 14b Abs. 1
+§ 14b Abs. 1
 § 19
 § 20
 Titel 1.2.4
@@ -1061,6 +1061,8 @@ Titel 1.2.4
 § 24 Abs. 2
 § 24a
 § 25
+§ 25 Abs. 1, b.
+§ 25 Abs. 2
 § 26 Abs. 1
 § 26 Abs. 3
 § 30
@@ -1071,9 +1073,6 @@ Titel 1.2.4
 § 36
 § 36a
 § 36a Abs. 1
-§ 37 Abs. 3
-§ 41
-§ 41 Abs. 5
 
 Beschlussdatum
 12.12.2000
@@ -1109,6 +1108,7 @@ Beschlussdatum
 02.11.2022
 05.09.2023
 12.11.2024
+16.09.2025
 03.04.2007
 03.04.2007
 07.12.2004
@@ -1123,6 +1123,8 @@ Beschlussdatum
 18.11.2008
 12.11.2024
 30.04.2013
+18.11.2025
+18.11.2025
 30.04.2013
 30.04.2013
 27.10.2009
@@ -1133,9 +1135,6 @@ Beschlussdatum
 02.11.2022
 30.04.2013
 18.12.2018
-01.12.2006
-30.04.2013
-03.03.2015
 
 Inkrafttreten
 01.01.2001
@@ -1171,6 +1170,7 @@ Inkrafttreten
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
 01.01.2007
 01.01.2007
 01.01.2005
@@ -1185,6 +1185,8 @@ Inkrafttreten
 01.01.2009
 01.01.2025
 01.07.2013
+01.01.2026
+01.01.2026
 01.07.2013
 01.07.2013
 01.01.2011
@@ -1195,9 +1197,6 @@ Inkrafttreten
 01.01.2023
 01.07.2013
 01.01.2019
-01.01.2007
-01.07.2013
-01.01.2016
 
 Änderung
 Erstfassung
@@ -1233,6 +1232,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -1248,6 +1248,8 @@ aufgehoben
 eingefügt
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1257,9 +1259,6 @@ aufgehoben
 aufgehoben
 eingefügt
 geändert
-geändert
-geändert
-aufgehoben
 
 Fundstelle G
 G 2000 430
@@ -1295,6 +1294,7 @@ G 2017-051
 G 2022-062
 K 2023 2658
 G 2024-075
+K 2025 2817
 G 2007 42
 G 2007 42
 G 2004 580
@@ -1309,6 +1309,8 @@ G 2004 580
 G 2008 409
 G 2024-075
 G 2013 169
+G 2025-084
+G 2025-084
 G 2013 169
 G 2013 169
 G 2009 339
@@ -1319,12 +1321,12 @@ G 2016-51
 G 2022-062
 G 2013 169
 G 2018-103
-G 2006 377
-G 2013 169
-G 2015 89
 
 20
 Element
+§ 37 Abs. 3
+§ 41
+§ 41 Abs. 5
 § 42 Abs. 1
 § 43 Abs. 3
 § 49 Abs. 2
@@ -1340,6 +1342,9 @@ Titel 3.2
 
 Nr. 621
 Beschlussdatum
+01.12.2006
+30.04.2013
+03.03.2015
 18.12.2018
 30.04.2013
 30.04.2013
@@ -1354,6 +1359,9 @@ Beschlussdatum
 03.04.2007
 
 Inkrafttreten
+01.01.2007
+01.07.2013
+01.01.2016
 01.01.2019
 01.07.2013
 01.07.2013
@@ -1369,6 +1377,9 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
+aufgehoben
+geändert
 aufgehoben
 geändert
 geändert
@@ -1382,6 +1393,9 @@ aufgehoben
 aufgehoben
 
 Fundstelle G
+G 2006 377
+G 2013 169
+G 2015 89
 G 2018-103
 G 2013 169
 G 2013 169
@@ -1724,6 +1738,9 @@ Beschlussdatum
 12.11.2024
 12.11.2024
 12.11.2024
+16.09.2025
+18.11.2025
+18.11.2025
 
 Nr. 621
 Inkrafttreten
@@ -1739,6 +1756,9 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.01.2025
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 § 10 Abs. 3
@@ -1753,6 +1773,9 @@ Titel 2a
 § 51a
 § 51b
 § 51c
+§ 14b Abs. 1
+§ 25 Abs. 1, b.
+§ 25 Abs. 2
 
 Änderung
 aufgehoben
@@ -1767,6 +1790,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2022-062
@@ -1781,3 +1807,6 @@ G 2024-075
 G 2024-075
 G 2024-075
 G 2024-075
+K 2025 2817
+G 2025-084
+G 2025-084
