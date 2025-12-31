@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "210.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/254991/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13074"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz
 betreffend die Einführung des Schweizerischen
 Zivilgesetzbuches
 (EG ZGB)
-vom 30. April 1911 (Stand 1. April 2022)
+vom 30. April 1911 (Stand 1. Januar 2026)
 Die Landsgemeinde des Kantons Unterwalden ob dem Wald,
 in Vollziehung von Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches1),
 erlässt folgendes Gesetz:
@@ -1469,8 +1469,7 @@ l.
 Durchführung des öffentlichen Bereinigungsverfahrens (976c).
 3
 
-Das Grundbuchamt veröffentlicht im Amtsblatt, ausgenommen in der
-elektronischen Fassung im Internet, den Erwerb von Grundstücken.
+Das Grundbuchamt veröffentlicht im Amtsblatt den Erwerb von Grundstücken. *
 4
 
 Die Mitarbeiter des Grundbuchamts und der Grundbuchbereinigung sind
@@ -1795,8 +1794,15 @@ des Regierungsrats vom 7. April 2020, Kantonsratssitzungen vom 2. Dezember 2021 
 (OGS 2022, 4),
 - Nachtrag vom 27. Januar 2022 (OGS 2022, 1), Botschaft und Vorlage
 des Regierungsrats vom 7. April 2020, Kantonsratssitzungen vom 2. Dezember 2021 und 27. Januar 2022 (22.21.04), in Kraft seit 1. April 2022
-(OGS 2022, 5)
+(OGS 2022, 5),
+- das Gesetz über das Amtsblatt und die Gesetzessammlungen vom 23.
 35
+
+210.1
+Oktober 2025 (OGS 2025, 18), Botschaft und Vorlage des Regierungsrats vom 3. Juni 2005, Kantonsratssitzungen vom 11. September und 23.
+Oktober 2025 (22.25.04), in Kraft seit 1. Januar 2026 (OGS 2025, 23)
+
+36
 
 210.1
 
@@ -2005,8 +2011,7 @@ OGS 1986, 117
 OGS 1986, 117
 OGS 1986, 117
 OGS 1986, 117
-
-36
+37
 
 210.1
 
@@ -2229,7 +2234,8 @@ OGS 2001, 82
 OGS 2006, 69
 OGS 2006, 69
 OGS 2006, 69
-37
+
+38
 
 210.1
 
@@ -2452,8 +2458,7 @@ OGS 2012, 29
 OGS 2012, 29
 OGS 2012, 29
 OGS 2012, 29
-
-38
+39
 
 210.1
 
@@ -2676,7 +2681,8 @@ OGS 2016, 79
 OGS 2016, 79
 OGS 2016, 79
 OGS 2016, 79
-39
+
+40
 
 210.1
 
@@ -2756,6 +2762,7 @@ OGS 2022 4
 27.01.2022
 27.01.2022
 27.01.2022
+23.10.2025
 
 01.04.2022
 01.04.2022
@@ -2771,6 +2778,7 @@ OGS 2022 4
 01.04.2022
 01.04.2022
 01.04.2022
+01.01.2026
 
 Art. 171
 Art. 172
@@ -2799,6 +2807,8 @@ Art. 66 Abs. 1
 Art. 66 Abs. 2
 Art. 66 Abs. 3
 Art. 66 Abs. 4
+Art. 168b Abs.
+3
 
 eingefügt
 eingefügt
@@ -2814,6 +2824,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 OGS 2022 4
 OGS 2022 4
@@ -2829,8 +2840,9 @@ OGS 2022, 1
 OGS 2022, 1
 OGS 2022, 1
 OGS 2022, 1
+OGS 2025, 18
 
-40
+41
 
 210.1
 
@@ -3039,7 +3051,8 @@ OGS 2022 4
 OGS 2016, 35
 OGS 2016, 35
 OGS 1999, 103
-41
+
+42
 
 210.1
 
@@ -3262,8 +3275,7 @@ OGS 2012, 29
 OGS 2012, 29
 OGS 2012, 29
 OGS 2012, 29
-
-42
+43
 
 210.1
 
@@ -3483,7 +3495,7 @@ OGS 1973, 14
 OGS 1973, 14
 OGS 1973, 14
 
-43
+44
 
 210.1
 
@@ -3536,7 +3548,8 @@ Art. 168
 Art. 168 Abs. 1
 Art. 168a
 Art. 168b
-Art. 168c
+Art. 168b Abs.
+3
 
 04.06.1972
 04.06.1972
@@ -3577,7 +3590,7 @@ Art. 168c
 04.03.1973
 01.12.2016
 01.12.2016
-01.12.2016
+23.10.2025
 
 04.06.1972
 04.06.1972
@@ -3618,7 +3631,7 @@ Art. 168c
 01.01.1974
 01.06.2017
 01.06.2017
-01.06.2017
+01.01.2026
 
 aufgehoben
 aufgehoben
@@ -3659,7 +3672,7 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
-eingefügt
+geändert
 
 OGS 1973, 14
 OGS 1973, 14
@@ -3700,9 +3713,9 @@ OGS 2016, 79
 OGS 1973, 5
 OGS 2016, 79
 OGS 2016, 79
-OGS 2016, 79
+OGS 2025, 18
 
-44
+45
 
 210.1
 
@@ -3716,6 +3729,7 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 168c
 Art. 168c Abs.
 1
 Art. 168d
@@ -3745,12 +3759,16 @@ Art. 182
 Art. 182a
 Art. 182b
 
+01.12.2016
 28.10.2021
 
+01.06.2017
 01.01.2022
 
+eingefügt
 geändert
 
+OGS 2016, 79
 OGS 2021, 37
 
 01.12.2016
@@ -3861,4 +3879,4 @@ OGS 2006, 69
 OGS 2016, 79
 OGS 2022 4
 
-45
+46
