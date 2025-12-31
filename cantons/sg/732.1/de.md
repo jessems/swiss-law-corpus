@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "732.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/732.1/versions/3227/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/732.1/versions/3798/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16605"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Strassengesetz
 
 (StrG)
 
-vom 12.06.1988 (Stand 01.07.2021)
+vom 12.06.1988 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -25,9 +25,9 @@ erlässt
 
 in Ausführung von Art. 17 der Kantonsverfassung vom 16. November 1890[^2],
 
-in Vollzug des Bundesgesetzes über die Nationalstrassen vom 8. März 1960[^3] und des Bundesgesetzes über Fuss- und Wanderwege vom 4. Oktober 1985[^4]
+in Vollzug des Bundesgesetzes über die Nationalstrassen vom 8. März 1960[^3], des Bundesgesetzes über Fuss- und Wanderwege vom 4. Oktober 1985[^4] und des Bundesgesetzes über Velowege vom 18. März 2022[^5]\*
 
-als Gesetz:[^5]
+als Gesetz:[^6]
 
 # (1.) I. Allgemeine Bestimmungen
 
@@ -43,7 +43,7 @@ als Gesetz:[^5]
 
 <sup>1</sup> Strassen dienen dem allgemeinen Verkehr.
 
-<sup>2</sup> Wege liegen abseits von öffentlichen Strassen und dienen nicht dem Motorfahrzeugverkehr.
+<sup>2</sup> Wege liegen abseits von öffentlichen Strassen und dienen insbesondere dem Langsamverkehr. Sie stehen dem allgemeinen Motorfahrzeugverkehr nicht offen.\*
 
 ###### Art. 3 Strassenumfang
 
@@ -51,7 +51,7 @@ als Gesetz:[^5]
 
 ###### Art. 4\* Kantonsstrassen a) Umfang und Einteilung
 
-<sup>1</sup> Der Kantonsstrassenplan[^6] legt den Umfang des Kantonsstrassennetzes fest.
+<sup>1</sup> Der Kantonsstrassenplan[^7] legt den Umfang des Kantonsstrassennetzes fest.
 
 <sup>2</sup> Die Kantonsstrassen werden in zwei Klassen eingeteilt.
 
@@ -105,18 +105,28 @@ als Gesetz:[^5]
 
 <sup>1</sup> Wege erster und zweiter Klasse werden unterhalten.
 
-<sup>2</sup> Wege dritter Klasse erfordern keinen Unterhalt.
+<sup>2</sup> Wege dritter Klasse erfordern keinen Unterhalt. Vorbehalten bleibt der Unterhalt der Fuss-, Wander- und Velowege nach Art. 54 Abs. 1 Bst. a<sup>bis</sup> dieses Erlasses.\*
 
 <sup>3</sup> Es werden sachgemäss angewendet auf:
 
 - a) Wege erster Klasse die Vorschriften dieses Gesetzes über Gemeindestrassen erster Klasse;
 - b) Wege zweiter und dritter Klasse die Vorschriften dieses Gesetzes über Gemeindestrassen dritter Klasse.
 
-###### Art. 10\* d) Fuss-, Wander- und Radwege
+###### Art. 10\* d) Fuss-, Wander- und Velowegnetze\*
 
-<sup>1</sup> Die politische Gemeinde legt nach Anhören der zuständigen Stelle des Kantons und der interessierten privaten Fachorganisationen Fuss-, Wander- und Radwegnetze im Strassenplan fest.
+<sup>1</sup> Die politische Gemeinde legt nach Anhören der zuständigen Stelle des Kantons und der interessierten privaten Fachorganisationen Fuss-, Wander- und Velowegnetze im Strassenplan fest.\*
 
-<sup>2</sup> Das zuständige Departement bezeichnet nach Anhören der politischen Gemeinden und der interessierten privaten Fachorganisationen in einem besonderen Plan Fuss-, Wander- und Radwege von kantonaler oder regionaler Bedeutung.
+<sup>2</sup> …\*
+
+<sup>3</sup> Bei der Festlegung der Fuss-, Wander- und Velowegnetze werden die bundesrechtlichen Grundsätze[^8] für deren Planung, Anlage und Erhaltung angewendet.\*
+
+<sup>4</sup> Velowegnetze in Form von Mountainbike-Routen werden in der Regel auf Wegen festgelegt, die auch anderen Arten des Langsamverkehrs dienen. Sie können getrennt festgelegt werden, wenn sich eine gemeinsame Nutzung der Wege nicht eignet und es die örtlichen Verhältnisse zulassen.\*
+
+###### Art. 10<sup>bis</sup>\* d<sup>bis</sup>) Fuss-, Wander- und Velowegnetze von kantonaler Bedeutung
+
+<sup>1</sup> Das zuständige Departement legt nach Anhören der gebietsmässig betroffenen politischen Gemeinden und der interessierten privaten Fachorganisationen in einem Plan die Fuss-, Wander- und Velowegnetze von kantonaler Bedeutung fest.
+
+<sup>2</sup> Die Regierung bestimmt durch Verordnung die Kriterien für die Festlegung der Fuss-, Wander- und Velowegnetze von kantonaler Bedeutung und die Planungsinstrumente für deren Änderung.
 
 ###### Art. 11 e) Hoheit und Eigentum
 
@@ -132,9 +142,9 @@ als Gesetz:[^5]
 
 ###### Art. 13\* b) Verfahren
 
-<sup>1</sup> Der Kantonsrat erlässt den Kantonsstrassenplan.[^7]\*
+<sup>1</sup> Der Kantonsrat erlässt den Kantonsstrassenplan.[^9]\*
 
-<sup>2</sup> Für Erlass und Änderung des Gemeindestrassenplans wird das Planverfahren nach diesem Gesetz[^8] sachgemäss durchgeführt. Er bedarf der Genehmigung der zuständigen Stelle des Kantons.\*
+<sup>2</sup> Für Erlass und Änderung des Gemeindestrassenplans wird das Planverfahren nach diesem Gesetz[^10] sachgemäss durchgeführt. Er bedarf der Genehmigung der zuständigen Stelle des Kantons.\*
 
 <sup>3</sup> Die zuständige Stelle des Kantons prüft den Gemeindestrassenplan auf Rechtmässigkeit sowie auf Übereinstimmung mit der kantonalen Richtplanung und der Sachplanung des Bundes.\*
 
@@ -154,7 +164,7 @@ als Gesetz:[^5]
 
 ###### Art. 16\* Aufsicht
 
-<sup>1</sup> Das zuständige Departement[^9] hat die Aufsicht über die Kantonsstrassen. Es kann Aufsichtsbefugnisse seinen Dienststellen[^10] oder durch Vereinbarung den politischen Gemeinden übertragen.
+<sup>1</sup> Das zuständige Departement[^11] hat die Aufsicht über die Kantonsstrassen. Es kann Aufsichtsbefugnisse seinen Dienststellen[^12] oder durch Vereinbarung den politischen Gemeinden übertragen.
 
 <sup>2</sup> Die zuständige Gemeindebehörde hat die Aufsicht über die Gemeindestrassen.
 
@@ -164,19 +174,19 @@ als Gesetz:[^5]
 
 <sup>1</sup> Strassen stehen im Rahmen ihrer Zweckbestimmung dem Gemeingebrauch offen.
 
-<sup>2</sup> Sie sind schonend und unter Rücksichtnahme auf Verkehrsteilnehmer und Umgebung zu benutzen.
+<sup>2</sup> Sie sind schonend und unter Rücksichtnahme auf Verkehrsteilnehmerinnen und Verkehrsteilnehmer und Umgebung zu benutzen.\*
 
 ###### Art. 18 Beeinträchtigungen a) übermässige Beanspruchung
 
 <sup>1</sup> Wer Strassen übermässig beansprucht, hat den Schaden zu beheben oder Entschädigung zu leisten.
 
-<sup>2</sup> Schäden sind im Einvernehmen mit der zuständigen Behörde und dem Unterhaltspflichtigen zu beheben.
+<sup>2</sup> Schäden sind im Einvernehmen mit der zuständigen Behörde und der oder dem Unterhaltspflichtigen zu beheben.\*
 
 ###### Art. 19 b) Verschmutzung
 
 <sup>1</sup> Wer Strassen übermässig verschmutzt, hat sie unverzüglich zu reinigen.
 
-<sup>2</sup> Kommt der Verursacher dieser Pflicht trotz Aufforderung nicht nach, so wird die Reinigung auf seine Kosten vorgenommen.
+<sup>2</sup> Kommt die Verursacherin oder der Verursacher dieser Pflicht trotz Aufforderung nicht nach, so wird die Reinigung auf ihre oder seine Kosten vorgenommen.\*
 
 ###### Art. 20 Beschränkungen des Gemeingebrauchs
 
@@ -186,7 +196,7 @@ als Gesetz:[^5]
 - b) örtliche Verhältnisse;
 - c) Sicherheit und Ordnung;
 - d) Bedürfnisse des öffentlichen Verkehrs;
-- e) Schutz von Verkehrsteilnehmern;
+- e)\* Schutz von Verkehrsteilnehmerinnen und Verkehrsteilnehmern;
 - f) Durchführung von Veranstaltungen;
 - g) Umweltschutz;
 - h) Schutz von Orts- und Quartierzentren sowie Wohngebieten;
@@ -243,20 +253,20 @@ als Gesetz:[^5]
 <sup>1</sup> Die Konzession kann entzogen werden:
 
 - a) aus den in der Konzession genannten Gründen;
-- b) wenn die Voraussetzungen der Enteignung[^11] erfüllt sind.
+- b) wenn die Voraussetzungen der Enteignung[^13] erfüllt sind.
 
-###### Art. 27 Eigentum des Berechtigten
+###### Art. 27 Eigentum der oder des Berechtigten\*
 
-<sup>1</sup> Bewilligte oder konzessionierte Bauten und Anlagen sind Eigentum des Berechtigten.
+<sup>1</sup> Bewilligte oder konzessionierte Bauten und Anlagen sind Eigentum der oder des Berechtigten.\*
 
-###### Art. 28 Pflichten des Berechtigten
+###### Art. 28 Pflichten der oder des Berechtigten\*
 
-<sup>1</sup> Der Berechtigte trägt die Kosten, die durch seine Bauten und Anlagen entstehen.
+<sup>1</sup> Die oder der Berechtigte trägt die Kosten, die durch ihre oder seine Bauten und Anlagen entstehen.\*
 
-<sup>2</sup> Er hat insbesondere:
+<sup>2</sup> Sie oder er hat insbesondere:\*
 
-- a) seine Bauten und Anlagen auf eigene Kosten zu unterhalten und bei Änderungen der Strasse den neuen Verhältnissen anzupassen;
-- b) Mehrkosten des Strassenbaus oder -unterhalts zu tragen, die wegen seiner Bauten und Anlagen entstehen;
+- a)\* ihre oder seine Bauten und Anlagen auf eigene Kosten zu unterhalten und bei Änderungen der Strasse den neuen Verhältnissen anzupassen;
+- b)\* Mehrkosten des Strassenbaus oder -unterhalts zu tragen, die wegen ihrer oder seiner Bauten und Anlagen entstehen;
 - c) im Interesse der Verkehrssicherheit nötige Vorkehren, wie Abschrankungen, Signalisation und Beleuchtung, zu treffen.
 
 ###### Art. 29 Nutzungsabgabe a) Grundsatz
@@ -267,9 +277,9 @@ als Gesetz:[^5]
 
 - a) Nutzungsintensität;
 - b) Nutzungsdauer;
-- c) wirtschaftlichem Nutzen für den Berechtigten.
+- c)\* wirtschaftlichem Nutzen für die Berechtigte oder den Berechtigten.
 
-<sup>3</sup> Der Schutz von Anwohnern und von gleichermassen Betroffenen vor umweltbelastenden Immissionen kann als weiteres Bemessungskriterium berücksichtigt werden.
+<sup>3</sup> Der Schutz von Anwohnerinnen und Anwohnern und von gleichermassen Betroffenen vor umweltbelastenden Immissionen kann als weiteres Bemessungskriterium berücksichtigt werden.\*
 
 ###### Art. 30 b) Ausnahme
 
@@ -292,7 +302,7 @@ als Gesetz:[^5]
 - a) Zweckbestimmung;
 - b) Verkehrssicherheit;
 - c) Verkehrsaufkommen;
-- d) Schutz der schwächeren Verkehrsteilnehmer, insbesondere von Fussgängern, Radfahrern und Behinderten;
+- d)\* Schutz der schwächeren Verkehrsteilnehmerinnen und Verkehrsteilnehmer, insbesondere von Fussgängerinnen und Fussgängern, Velofahrerinnen und Velofahrern sowie Menschen mit Behinderung;
 - e) Interessen des öffentlichen Verkehrs;
 - f) Umweltschutz.
 
@@ -302,7 +312,7 @@ als Gesetz:[^5]
 
 - a) Schutz des Menschen und seiner natürlichen Umwelt;
 - b) Verkehrssicherheit;
-- c) Schutz der schwächeren Verkehrsteilnehmer, insbesondere von Fussgängern, Radfahrern und Behinderten;
+- c)\* Schutz der schwächeren Verkehrsteilnehmerinnen und Verkehrsteilnehmer, insbesondere von Fussgängerinnen und Fussgängern, Velofahrerinnen und Velofahrern sowie Menschen mit Behinderung;
 - d) Ortsbild- und Heimatschutz;
 - e) Natur- und Landschaftsschutz;
 - f) die anerkannten Grundsätze eines umwelt- und siedlungsgerechten Strassenbaus;
@@ -334,7 +344,7 @@ als Gesetz:[^5]
 
 ###### Art. 37\* d) Beschluss über Projekte
 
-<sup>1</sup> Die Regierung beschliesst über Projekte mit einer einmaligen neuen Ausgabe zulasten des Kantons, die den für das fakultative Finanzreferendum massgeblichen Betrag[^12] nicht erreicht.
+<sup>1</sup> Die Regierung beschliesst über Projekte mit einer einmaligen neuen Ausgabe zulasten des Kantons, die den für das fakultative Finanzreferendum massgeblichen Betrag[^14] nicht erreicht.
 
 ###### Art. 38 Gemeindestrassenbau
 
@@ -354,7 +364,7 @@ als Gesetz:[^5]
 
 ###### Art. 39<sup>bis</sup>\* Sondernutzungsplan
 
-<sup>1</sup> Politische Gemeinde und Kanton können anstelle des Planverfahrens nach diesem Erlass einen Sondernutzungsplan nach den Bestimmungen des Planungs- und Baugesetzes vom 5. Juli 2016[^13] erlassen. Das Sondernutzungsplanverfahren kann eingeleitet werden, wenn verschiedene Planungszwecke bestehen.
+<sup>1</sup> Politische Gemeinde und Kanton können anstelle des Planverfahrens nach diesem Erlass einen Sondernutzungsplan nach den Bestimmungen des Planungs- und Baugesetzes vom 5. Juli 2016[^15] erlassen. Das Sondernutzungsplanverfahren kann eingeleitet werden, wenn verschiedene Planungszwecke bestehen.
 
 ###### Art. 40 Projekt
 
@@ -363,7 +373,8 @@ als Gesetz:[^5]
 - a) Situationsplan;
 - b)\* Landbedarf für dauernde und vorübergehende Beanspruchung des Bodens;
 - c) allfällige Baulinien;
-- d) Einteilung von Gemeindestrassen.
+- d)\* Einteilung von Gemeindestrassen;
+- e)\* Kennzeichnung der Fuss-, Wander- und Velowege.
 
 ###### Art. 41 Auflage
 
@@ -375,7 +386,7 @@ als Gesetz:[^5]
 - b) Entwässerungsanlagen;
 - c) Leitplanken und Leitzäune;
 - d) Beleuchtung;
-- e)\* Geh- und Radwegen entlang öffentlicher Strassen;
+- e)\* Geh- und Velowegen entlang öffentlicher Strassen;
 - f)\* Buchten für Haltestellen des öffentlichen Verkehrs.
 
 ###### Art. 42 Anzeige
@@ -410,7 +421,7 @@ als Gesetz:[^5]
 
 ###### Art. 46 b) ergänzende Vorschriften
 
-<sup>1</sup> Der Rechtsschutz richtet sich im übrigen nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege.[^14]
+<sup>1</sup> Der Rechtsschutz richtet sich im übrigen nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege.[^16]
 
 ###### Art. 47 Projektänderungen
 
@@ -424,13 +435,13 @@ als Gesetz:[^5]
 
 <sup>1</sup> Private Rechte werden enteignet, wenn diese sonst nicht erworben werden können.
 
-<sup>2</sup> Das Enteignungsgesetz[^15] wird angewendet, soweit dieses Gesetz nichts anderes bestimmt.
+<sup>2</sup> Das Enteignungsgesetz[^17] wird angewendet, soweit dieses Gesetz nichts anderes bestimmt.
 
 ###### Art. 49 b) Schätzungsverfahren
 
-<sup>1</sup> Können sich die Beteiligten über die Entschädigung oder andere Begehren des Enteignungsverfahrens nicht einigen, so kann beim Präsidenten der Schätzungskommission für Enteignungen[^16] die Durchführung des Schätzungsverfahrens[^17] verlangt werden.
+<sup>1</sup> Können sich die Beteiligten über die Entschädigung oder andere Begehren des Enteignungsverfahrens nicht einigen, so kann bei der Präsidentin oder beim Präsidenten der Schätzungskommission für Enteignungen[^18] die Durchführung des Schätzungsverfahrens[^19] verlangt werden.\*
 
-<sup>2</sup> Der Präsident eröffnet den Beteiligten eine Frist zur Einreichung der Begehren.
+<sup>2</sup> Die Präsidentin oder der Präsident eröffnet den Beteiligten eine Frist zur Einreichung der Begehren.\*
 
 <sup>3</sup> Einsprache gegen die Zulässigkeit der Enteignung ist ausgeschlossen.
 
@@ -439,7 +450,7 @@ als Gesetz:[^5]
 <sup>1</sup> Mit dem Strassenbau kann begonnen werden, wenn:
 
 - a) das Projekt rechtskräftig ist;
-- b) die Abtretung privater Rechte geregelt ist oder derjenige, der private Rechte abtreten muss, dem Baubeginn schriftlich zugestimmt hat;
+- b)\* die Abtretung privater Rechte geregelt ist oder diejenige oder derjenige, die oder der private Rechte abtreten muss, dem Baubeginn schriftlich zugestimmt hat;
 - c) die Beitragspflichtigen mit persönlicher Anzeige vom Beitragsplan in Kenntnis gesetzt sind;
 - d) über beantragte Kantonsbeiträge verfügt ist oder die Bewilligung zum vorzeitigen Bau vorliegt.
 
@@ -471,7 +482,7 @@ als Gesetz:[^5]
 
 <sup>1</sup> Der Kanton unterhält die Kantonsstrassen.
 
-<sup>2</sup> Er sorgt für die Signalisation von Fuss-, Wander- und Radwegen von kantonaler und regionaler Bedeutung. Er kann sie privaten Fachorganisationen übertragen.
+<sup>2</sup> Er sorgt für die Signalisation von Wander- und Velowegen von kantonaler Bedeutung. Er kann sie privaten Fachorganisationen übertragen.\*
 
 <sup>3</sup> Der Kanton kann mit dem Bund und anderen Kantonen Vereinbarungen abschliessen über Übernahme und Übertragung des Unterhalts von National- und Kantonsstrassen auf dem Gebiet des Kantons St.Gallen und von Nachbarkantonen.
 
@@ -480,22 +491,23 @@ als Gesetz:[^5]
 <sup>1</sup> Die politische Gemeinde besorgt:
 
 - a) den Unterhalt der Gemeindestrassen erster und zweiter Klasse;
-- b) Reinigung und Winterdienst der Geh- und Radwege entlang den Kantonsstrassen.
+- a<sup>bis</sup>)\* den Unterhalt der Fuss-, Wander- und Velowege, soweit keine anderweitige Unterhaltspflicht besteht;
+- b)\* Reinigung und Winterdienst der Geh- und Velowege entlang den Kantonsstrassen.
 
 <sup>2</sup> Sie kann den Unterhalt von Gemeindestrassen dritter Klasse ganz oder teilweise selbst besorgen.
 
-###### Art. 55 Grundeigentümer a) Grundsatz
+###### Art. 55 Grundeigentümerinnen und Grundeigentümer a) Grundsatz\*
 
-<sup>1</sup> Die anstossenden Grundeigentümer unterhalten die Gemeindestrassen dritter Klasse, wenn diese nicht von der politischen Gemeinde, einer anderen öffentlich-rechtlichen Körperschaft oder Dritten unterhalten werden.
+<sup>1</sup> Die anstossenden Grundeigentümerinnen und Grundeigentümer unterhalten die Gemeindestrassen dritter Klasse, wenn diese nicht von der politischen Gemeinde, einer anderen öffentlich-rechtlichen Körperschaft oder Dritten unterhalten werden.\*
 
-<sup>2</sup> Die Unterhaltspflicht der Grundeigentümer wird als öffentlich-rechtliche Grundlast im Grundbuch angemerkt.[^18]
+<sup>2</sup> Die Unterhaltspflicht der Grundeigentümerinnen und Grundeigentümer wird als öffentlich-rechtliche Grundlast im Grundbuch angemerkt.[^20]\*
 
 ###### Art. 56 b) Perimeter
 
 <sup>1</sup> Für den Unterhalt von Gemeindestrassen dritter Klasse wird ein Perimeter errichtet oder geändert, wenn:
 
 - a) der zweckmässige Unterhalt es erfordert;
-- b) die Belastung einzelner Grundeigentümer in einem Missverhältnis zu ihren Sondervorteilen steht.
+- b)\* die Belastung einzelner Grundeigentümerinnen und Grundeigentümer in einem Missverhältnis zu ihren Sondervorteilen steht.
 
 <sup>2</sup> Wird ein Grundstück geteilt, so wird die Perimeterlast nach den Grundsätzen des Perimeters durch Verfügung der zuständigen Gemeindebehörde auf die von der Teilung betroffenen Grundstücke verlegt.
 
@@ -527,9 +539,9 @@ als Gesetz:[^5]
 
 <sup>3</sup> Die politische Gemeinde bezieht die nach ihrem Abwasserreglement für Kantonsstrassen zweiter Klasse geschuldeten Abwassergebühren aus den Beiträgen nach Art. 87 dieses Erlasses zu Gunsten der Spezialfinanzierung für Abwasseranlagen.
 
-###### Art. 62 Anstösser a) Grundsatz
+###### Art. 62 Anstösserinnen und Anstösser a) Grundsatz\*
 
-<sup>1</sup> Anstösser haben keine besonderen Rechte an Strassen, soweit dieses Gesetz nichts anderes bestimmt.
+<sup>1</sup> Anstösserinnen und Anstösser haben keine besonderen Rechte an Strassen, soweit dieses Gesetz nichts anderes bestimmt.\*
 
 ###### Art. 63 b) Bewilligung
 
@@ -560,13 +572,13 @@ als Gesetz:[^5]
 
 <sup>1</sup> Entsteht durch Beanspruchung des Grundeigentums, Beschränkung oder Aufhebung von Zufahrten und Zugängen Schaden, so wird er behoben oder Entschädigung geleistet. Ausgenommen sind verkehrspolizeiliche Anordnungen.
 
-<sup>2</sup> Können sich die Beteiligten über die Entschädigung nicht einigen, so kann beim Präsidenten der Schätzungskommission für Enteignungen[^19] die Durchführung des Schätzungsverfahrens[^20] verlangt werden.
+<sup>2</sup> Können sich die Beteiligten über die Entschädigung nicht einigen, so kann bei der Präsidentin oder beim Präsidenten der Schätzungskommission für Enteignungen[^21] die Durchführung des Schätzungsverfahrens[^22] verlangt werden.\*
 
-<sup>3</sup> Die Vorschriften über die Enteignung[^21] werden sachgemäss angewendet.
+<sup>3</sup> Die Vorschriften über die Enteignung[^23] werden sachgemäss angewendet.
 
 ###### Art. 67 f) Einfriedungen
 
-<sup>1</sup> Einfriedungen an Strassen bleiben in der Regel den Anstössern überlassen. Vorbehalten sind die strassenpolizeilichen Vorschriften.
+<sup>1</sup> Einfriedungen an Strassen bleiben in der Regel den Anstösserinnen und Anstössern überlassen. Vorbehalten sind die strassenpolizeilichen Vorschriften.\*
 
 # (6.) VI. Kosten
 
@@ -578,11 +590,11 @@ als Gesetz:[^5]
 
 ###### Art. 69\* b) Ausnahmen
 
-<sup>1</sup> Die politische Gemeinde leistet dem Kanton Beiträge von 35 Prozent der Baukosten für Geh- und Radwege entlang den Kantonsstrassen.
+<sup>1</sup> Die politische Gemeinde leistet dem Kanton Beiträge von 35 Prozent der Baukosten für Geh- und Velowege entlang den Kantonsstrassen.\*
 
 <sup>2</sup> Sie trägt die Unterhaltskosten für:
 
-- a) Reinigung und Winterdienst der Geh- und Radwege entlang den Kantonsstrassen;
+- a)\* Reinigung und Winterdienst der Geh- und Velowege entlang den Kantonsstrassen;
 - b) Betrieb der Beleuchtung an Kantonsstrassen zweiter Klasse innerhalb der Bauzonen.
 
 ###### Art. 70\* c) Finanzierung
@@ -612,18 +624,21 @@ als Gesetz:[^5]
 
 <sup>2</sup> Die zuständige Stelle des Kantons führt das Kostenverlegungsverfahren nach diesem Gesetz sachgemäss durch.
 
-###### Art. 72 Gemeindestrassen a) erster und zweiter Klasse
+###### Art. 72 Gemeindestrassen a) politische Gemeinde als Kostenträgerin\*
 
-<sup>1</sup> Die politische Gemeinde trägt die Kosten für Bau und Unterhalt der Gemeindestrassen erster und zweiter Klasse, soweit keine Beiträge zur Verfügung stehen.
+<sup>1</sup> Soweit keine Beiträge zur Verfügung stehen, trägt die politische Gemeinde die Kosten für Bau und Unterhalt:\*
 
-<sup>2</sup> Die Grundeigentümer leisten an die Baukosten folgende Beiträge:
+- a)\* der Gemeindestrassen erster und zweiter Klasse;
+- b)\* der Fuss-, Wander- und Velowege, soweit diese Funktion besondere Kosten verursacht.
+
+<sup>2</sup> Die Grundeigentümerinnen und Grundeigentümer leisten an die Baukosten folgende Beiträge:\*
 
 - a) Gemeindestrassen erster Klasse bis 50 Prozent, in sachgemässer Anwendung von Art. 71 dieses Gesetzes bis 100 Prozent;
 - b) Gemeindestrassen zweiter Klasse bis 100 Prozent.
 
-###### Art. 73 b) dritter Klasse
+###### Art. 73 b) Grundeigentümerinnen und Grundeigentümer als Kostenträgerinnen und Kostenträger\*
 
-<sup>1</sup> Die Grundeigentümer tragen die Kosten für Bau und Unterhalt der Gemeindestrassen dritter Klasse, soweit keine Beiträge zur Verfügung stehen.
+<sup>1</sup> Die Grundeigentümerinnen und Grundeigentümer tragen die Kosten für Bau und Unterhalt der Gemeindestrassen dritter Klasse, soweit keine Beiträge zur Verfügung stehen.\*
 
 <sup>2</sup> Die politische Gemeinde leistet Beiträge an die Unterhaltskosten. Sie werden bemessen nach:
 
@@ -631,21 +646,21 @@ als Gesetz:[^5]
 - b) Belastung der Unterhaltspflichtigen;
 - c) öffentlichem Interesse.
 
-<sup>3</sup> Besorgt die politische Gemeinde den Unterhalt selbst, so kann sie auf Leistungen der Grundeigentümer verzichten.
+<sup>3</sup> Besorgt die politische Gemeinde den Unterhalt selbst, so kann sie auf Leistungen der Grundeigentümerinnen und Grundeigentümer verzichten.\*
 
 ###### Art. 74 c) Gemeingebrauch
 
-<sup>1</sup> Die politische Gemeinde leistet Beiträge an Bau und Unterhalt der Gemeindestrassen, soweit den Grundeigentümern durch den Gemeingebrauch verursachte Kosten entstehen.
+<sup>1</sup> Die politische Gemeinde leistet Beiträge an Bau und Unterhalt der Gemeindestrassen, soweit den Grundeigentümerinnen und Grundeigentümern durch den Gemeingebrauch verursachte Kosten entstehen.\*
 
-###### Art. 75\* Ersatz für Fuss- und Wanderwege
+###### Art. 75\* Ersatz für Fuss-, Wander- und Velowege\*
 
-<sup>1</sup> Ist für Fuss- und Wanderwege angemessener Ersatz zu schaffen[^22], so trägt die Kosten, in wessen Interesse die Aufhebung erfolgt.
+<sup>1</sup> Ist für Fuss-, Wander- und Velowege angemessener Ersatz zu schaffen[^24], so trägt die Kosten, in wessen Interesse die Aufhebung erfolgt.\*
 
 <sup>2</sup> Liegt die Aufhebung im öffentlichen Interesse, so werden Kantonsbeiträge nach diesem Gesetz geleistet.
 
 ###### Art. 76\* Verkehrsknoten und Verkehrstrennungsanlagen
 
-<sup>1</sup> Baukosten neuer Verkehrsknoten werden vom Verursacher getragen.
+<sup>1</sup> Baukosten neuer Verkehrsknoten werden von der Verursacherin oder vom Verursacher getragen.\*
 
 <sup>2</sup> Nach Interessenlage werden aufgeteilt:
 
@@ -670,7 +685,7 @@ als Gesetz:[^5]
 
 ###### Art. 78 Beitragspflicht
 
-<sup>1</sup> Eigentümer von Grundstücken, denen ein Sondervorteil entsteht, sind beitragspflichtig.
+<sup>1</sup> Eigentümerinnen und Eigentümer von Grundstücken, denen ein Sondervorteil entsteht, sind beitragspflichtig.\*
 
 <sup>2</sup> Beiträge können von Dritten erhoben werden, soweit diesen ein Sondervorteil entsteht.
 
@@ -682,7 +697,7 @@ als Gesetz:[^5]
 
 - a) Kostenvoranschlag;
 - b) beitragspflichtige Grundstücke;
-- c) Anteile der Grundeigentümer;
+- c)\* Anteile der Grundeigentümerinnen und Grundeigentümer;
 - d) Anteil der politischen Gemeinde;
 - e) Anteile Dritter.
 
@@ -698,7 +713,7 @@ als Gesetz:[^5]
 
 <sup>2</sup> Über Einsprachen entscheidet die zuständige Gemeindebehörde oder die Schätzungskommission, wenn sie dazu ermächtigt ist.
 
-<sup>3</sup> Im übrigen richtet sich der Rechtsschutz nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege.[^23]
+<sup>3</sup> Im übrigen richtet sich der Rechtsschutz nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege.[^25]
 
 ###### Art. 82 Fälligkeit
 
@@ -706,7 +721,7 @@ als Gesetz:[^5]
 
 <sup>2</sup> Die zuständige Gemeindebehörde verfügt die Beiträge und die Zahlungsfrist mit persönlicher Anzeige.
 
-<sup>3</sup> Der Rechtsschutz richtet sich nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege.[^24]
+<sup>3</sup> Der Rechtsschutz richtet sich nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege.[^26]
 
 <sup>4</sup> Die Beiträge sind nach Ablauf der Zahlungsfrist zu verzinsen. Die Erhebung eines Rechtsmittels hemmt den Zinsenlauf nicht.
 
@@ -716,11 +731,11 @@ als Gesetz:[^5]
 
 ###### Art. 84\* Gesetzliches Grundpfandrecht
 
-<sup>1</sup> Für Beiträge besteht ein gesetzliches Grundpfandrecht, das allen eingetragenen Grundpfandrechten im Rang vorgeht.[^25]
+<sup>1</sup> Für Beiträge besteht ein gesetzliches Grundpfandrecht, das allen eingetragenen Grundpfandrechten im Rang vorgeht.[^27]
 
-###### Art. 85 Nachträgliche Baubeiträge a) Grundsätze
+###### Art. 85 Nachträgliche Baubeiträge a) Grundsatz\*
 
-<sup>1</sup> Grundeigentümer können nachträglich zu Baubeiträgen verpflichtet werden, wenn ihnen innert fünfzehn Jahren nach dem Bau der Strasse ein Sondervorteil entsteht.
+<sup>1</sup> Grundeigentümerinnen und Grundeigentümer können nachträglich zu Baubeiträgen verpflichtet werden, wenn ihnen innert fünfzehn Jahren nach dem Bau der Strasse ein Sondervorteil entsteht.\*
 
 ###### Art. 86 b) Verwendung
 
@@ -737,7 +752,7 @@ als Gesetz:[^5]
 <sup>1</sup> Der Kanton leistet den politischen Gemeinden pauschale Beiträge für:
 
 - a) die Unterhaltskosten des Betriebs der Beleuchtung an Kantonsstrassen zweiter Klasse innerhalb der Bauzonen;
-- b) Reinigung und Winterdienst der Geh- und Radwege entlang den Kantonsstrassen;
+- b)\* Reinigung und Winterdienst der Geh- und Velowege entlang den Kantonsstrassen;
 - c) die Entsorgung des Meteorwassers von Kantonsstrassen zweiter Klasse innerhalb der Bauzonen;
 - d) die allgemeinen Auswirkungen des Strassenverkehrs innerhalb der Bauzonen.
 
@@ -750,7 +765,7 @@ als Gesetz:[^5]
 <sup>1</sup> Für die Berechnung der Beiträge sind massgebend:
 
 - a) die Länge der Kantonsstrassen innerhalb der Bauzonen;
-- b) die Länge der Geh- und Radwege entlang den Kantonsstrassen.
+- b)\* die Länge der Geh- und Velowege entlang den Kantonsstrassen.
 
 <sup>2</sup> Die Regierung erlässt durch Verordnung ergänzende Vorschriften über die Berechnung der Beiträge und die Kontrolle.
 
@@ -773,13 +788,13 @@ als Gesetz:[^5]
 <sup>1</sup> Der Kanton leistet den politischen Gemeinden werkgebundene Beiträge an die Kosten:
 
 - a) der nach der Bundesgesetzgebung über den Umweltschutz an Strassen oder ersatzweise an Gebäuden erforderlichen Umweltschutzmassnahmen;
-- b)\* von durch den motorisierten Strassenverkehr bedingten Massnahmen zur Erhaltung, Schonung oder Wiederherstellung von Schutzgegenständen nach Art. 115 des Planungs- und Baugesetzes vom 5. Juli 2016[^26].
+- b)\* von durch den motorisierten Strassenverkehr bedingten Massnahmen zur Erhaltung, Schonung oder Wiederherstellung von Schutzgegenständen nach Art. 115 des Planungs- und Baugesetzes vom 5. Juli 2016[^28].
 
 <sup>2</sup> Die Vorschriften des Bundes werden sachgemäss angewendet.
 
-###### Art. 95\* b) Fuss-, Wander- und Radwege
+###### Art. 95\* b) Fuss-, Wander- und Velowege\*
 
-<sup>1</sup> Der Kanton leistet den politischen Gemeinden werkgebundene Beiträge an die Baukosten von Fuss-, Wander- und Radwegen von kantonaler und regionaler Bedeutung.
+<sup>1</sup> Der Kanton leistet den politischen Gemeinden werkgebundene Beiträge an die Baukosten von Fuss-, Wander- und Velowegen von kantonaler Bedeutung.\*
 
 ###### Art. 96\* c) Naturereignisse
 
@@ -787,15 +802,15 @@ als Gesetz:[^5]
 
 - a) Strassen durch Naturereignisse beschädigt oder gefährdet werden;
 - b) das Vorhaben einem dringenden Bedürfnis entspricht;
-- c) die Kosten für Grundeigentümer und politische Gemeinde nicht tragbar sind.
+- c)\* die Kosten für Grundeigentümerinnen und Grundeigentümer und politische Gemeinde nicht tragbar sind.
 
 ###### Art. 97\* d) Höhe
 
-<sup>1</sup> Die werkgebundenen Beiträge, einschliesslich allfälliger Bundesbeiträge, betragen:
+<sup>1</sup> Die werkgebundenen Beiträge werden anhand der anrechenbaren Kosten berechnet, die nach Abzug allfälliger Beiträge von Dritten verbleiben. Der Beitragssatz beträgt:\*
 
-- a) 50 Prozent der anrechenbaren Kosten von strassenverkehrsbedingten Umweltschutzmassnahmen;
-- b) 65 Prozent der anrechenbaren Kosten von Fuss-, Wander- und Radwegen;
-- c) höchstens 75 Prozent der anrechenbaren Kosten bei Naturereignissen.
+- a)\* 50 Prozent bei strassenverkehrsbedingten Umweltschutzmassnahmen;
+- b)\* 65 Prozent bei Fuss-, Wander- und Velowegen;
+- c)\* höchstens 75 Prozent bei Naturereignissen.
 
 <sup>2</sup> Die Regierung kann den Beitragssatz für strassenverkehrsbedingte Umweltschutzmassnahmen bei Schutzobjekten von überregionaler Bedeutung erhöhen.
 
@@ -816,7 +831,7 @@ als Gesetz:[^5]
 
 ###### Art. 100 Grundsätze
 
-<sup>1</sup> Der Bestand von Strassen und die Sicherheit ihrer Benützer dürfen nicht beeinträchtigt werden.
+<sup>1</sup> Der Bestand von Strassen und die Sicherheit ihrer Benützerinnen und Benützer dürfen nicht beeinträchtigt werden.\*
 
 <sup>2</sup> Unzulässig sind insbesondere Beeinträchtigungen durch:
 
@@ -848,15 +863,15 @@ als Gesetz:[^5]
 
 ###### Art. 102<sup>bis</sup>\* b) Baulinien
 
-<sup>1</sup> Erlass und Rechtswirkungen der Baulinien richten sich nach dem Planungs- und Baugesetz vom 5. Juli 2016[^27].\*
+<sup>1</sup> Erlass und Rechtswirkungen der Baulinien richten sich nach dem Planungs- und Baugesetz vom 5. Juli 2016[^29].\*
 
-<sup>2</sup> Die zuständige Stelle des Kantons erlässt Baulinienpläne für Kantonsstrassen. Die Vorschriften des Planungs- und Baugesetzes vom 5. Juli 2016[^28] über den Sondernutzungsplan werden sachgemäss angewendet.\*
+<sup>2</sup> Die zuständige Stelle des Kantons erlässt Baulinienpläne für Kantonsstrassen. Die Vorschriften des Planungs- und Baugesetzes vom 5. Juli 2016[^30] über den Sondernutzungsplan werden sachgemäss angewendet.\*
 
-<sup>3</sup> Für An- und Nebenbauten sowie Anlagen innerhalb der Baulinien kann die zuständige Behörde Ausnahmen bewilligen, wenn keine öffentlichen Interessen entgegenstehen. Sie kann den Bewilligungsnehmer verpflichten, An- und Nebenbauten sowie Anlagen auf Verlangen entschädigungslos zu entfernen, und meldet in diesem Fall die Bewilligung als öffentlich-rechtliche Eigentumsbeschränkung zur Anmerkung im Grundbuch an.
+<sup>3</sup> Für An- und Nebenbauten sowie Anlagen innerhalb der Baulinien kann die zuständige Behörde Ausnahmen bewilligen, wenn keine öffentlichen Interessen entgegenstehen. Sie kann die Bewilligungsnehmerin oder den Bewilligungsnehmer verpflichten, An- und Nebenbauten sowie Anlagen auf Verlangen entschädigungslos zu entfernen, und meldet in diesem Fall die Bewilligung als öffentlich-rechtliche Eigentumsbeschränkung zur Anmerkung im Grundbuch an.\*
 
 ###### Art. 103\* Planungszone
 
-<sup>1</sup> Erlass und Rechtswirkungen der Planungszone richten sich nach dem Planungs- und Baugesetz vom 5. Juli 2016[^29].\*
+<sup>1</sup> Erlass und Rechtswirkungen der Planungszone richten sich nach dem Planungs- und Baugesetz vom 5. Juli 2016[^31].\*
 
 <sup>2</sup> Die zuständige Stelle des Kantons erlässt Planungszonen für Kantonsstrassen.
 
@@ -872,7 +887,7 @@ als Gesetz:[^5]
 
 ###### Art. 105\* b) Bestandes- und Erweiterungsgarantie
 
-<sup>1</sup> Auf Umbauten, Zweckänderungen und Erweiterungen von Bauten und Anlagen, die den gesetzlichen Strassenabstand nicht einhalten, werden die Bestimmungen des Planungs- und Baugesetzes vom 5. Juli 2016[^30] über die Bestandesgarantie sachgemäss angewendet.\*
+<sup>1</sup> Auf Umbauten, Zweckänderungen und Erweiterungen von Bauten und Anlagen, die den gesetzlichen Strassenabstand nicht einhalten, werden die Bestimmungen des Planungs- und Baugesetzes vom 5. Juli 2016[^32] über die Bestandesgarantie sachgemäss angewendet.\*
 
 ###### Art. 106 c) Lichtraum
 
@@ -902,7 +917,7 @@ als Gesetz:[^5]
 <sup>2</sup> Die zuständige Behörde kann Ausnahmen von Strassenabstandsvorschriften bewilligen, wenn:
 
 - a) weder Verkehrssicherheit noch Strasse beeinträchtigt werden;
-- b)\* Schutzobjekte nach Art. 115 des Planungs- und Baugesetzes vom 5. Juli 2016[^31] zu erhalten sind;
+- b)\* Schutzobjekte nach Art. 115 des Planungs- und Baugesetzes vom 5. Juli 2016[^33] zu erhalten sind;
 - c)\* reduzierte Abstände für Lärmschutzanlagen der Einhaltung der Lärmschutzgesetzgebung dienen.
 
 # (8.) VIII. Schlussbestimmungen
@@ -917,44 +932,44 @@ als Gesetz:[^5]
 - c) Strassen beschädigt oder beeinträchtigt;
 - d) ohne Bewilligung Zufahrten zu Strassen erstellt oder ändert.
 
-###### Art. 110 [^32]
+###### Art. 110 [^34]
 
-###### Art. 111 [^33]
+###### Art. 111 [^35]
 
-###### Art. 112 [^34]
+###### Art. 112 [^36]
 
-###### Art. 113 [^35]
+###### Art. 113 [^37]
 
-###### Art. 114 [^36]
+###### Art. 114 [^38]
 
-###### Art. 115 [^37]
+###### Art. 115 [^39]
 
-###### Art. 116 [^38]
+###### Art. 116 [^40]
 
-###### Art. 117 [^39]
+###### Art. 117 [^41]
 
-###### Art. 118 [^40]
+###### Art. 118 [^42]
 
-###### Art. 119 [^41]
+###### Art. 119 [^43]
 
 ###### Art. 120 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) das Gesetz über das Strassenwesen vom 17. März 1930;[^42]
-- b) der Grossratsbeschluss über Interpretation der Art. 1, 6 und 7 des Strassengesetzes (Zuständigkeit zum Entscheid über die Öffentlichkeit eines Weges) vom 25. Februar 1946;[^43]
-- c) das Gesetz über die Finanzierung der Nationalstrassen vom 6. März 1961;[^44]
-- d) das Gesetz zur baupolizeilichen Sicherung des Staatsstrassenausbaues vom 28. März 1949.[^45]
+- a) das Gesetz über das Strassenwesen vom 17. März 1930;[^44]
+- b) der Grossratsbeschluss über Interpretation der Art. 1, 6 und 7 des Strassengesetzes (Zuständigkeit zum Entscheid über die Öffentlichkeit eines Weges) vom 25. Februar 1946;[^45]
+- c) das Gesetz über die Finanzierung der Nationalstrassen vom 6. März 1961;[^46]
+- d) das Gesetz zur baupolizeilichen Sicherung des Staatsstrassenausbaues vom 28. März 1949.[^47]
 
 ###### Art. 121 Übergangsbestimmungen a) Strassenplan
 
-<sup>1</sup> Der Grossratsbeschluss über den Staatsstrassenplan[^46] wird mit diesem Gesetz rechtsgültig.
+<sup>1</sup> Der Grossratsbeschluss über den Staatsstrassenplan[^48] wird mit diesem Gesetz rechtsgültig.
 
 <sup>2</sup> Der Gemeindestrassenplan wird innert zweier Jahre nach Vollzugsbeginn dieses Gesetzes öffentlich aufgelegt. Die Regierung kann die Frist auf Gesuch verlängern.\*
 
 ###### Art. 122 b) vorläufiger Strassenplan
 
-<sup>1</sup> Die politische Gemeinde reicht dem zuständigen Departement[^47] innert sechs Monaten nach Vollzugsbeginn dieses Gesetzes einen vorläufigen Strassenplan zur Genehmigung ein. Das Planverfahren nach diesem Gesetz wird nicht durchgeführt.
+<sup>1</sup> Die politische Gemeinde reicht dem zuständigen Departement[^49] innert sechs Monaten nach Vollzugsbeginn dieses Gesetzes einen vorläufigen Strassenplan zur Genehmigung ein. Das Planverfahren nach diesem Gesetz wird nicht durchgeführt.
 
 <sup>2</sup> Der vorläufige Strassenplan dient als Grundlage für die Ausrichtung der nicht werkgebundenen Beiträge nach diesem Gesetz, bis der Gemeindestrassenplan rechtsgültig ist.
 
@@ -988,7 +1003,13 @@ als Gesetz:[^5]
 
 ###### Art. 127<sup>bis</sup>\* Übergangsbestimmung des Nachtrags zum Wasserbaugesetz vom 13. April 2021
 
-<sup>1</sup> Auf Strassenbauprojekte, die bei Vollzugsbeginn des Nachtrags zum Wasserbaugesetz vom 13. April 2021[^48] nach Art. 41 des Strassengesetzes vom 12. Juni 1988[^49] bereits öffentlich aufgelegen sind, werden die Verfahrensvorschriften des bisherigen Rechts angewendet.
+<sup>1</sup> Auf Strassenbauprojekte, die bei Vollzugsbeginn des Nachtrags zum Wasserbaugesetz vom 13. April 2021[^50] nach Art. 41 des Strassengesetzes vom 12. Juni 1988[^51] bereits öffentlich aufgelegen sind, werden die Verfahrensvorschriften des bisherigen Rechts angewendet.
+
+###### Art. 127<sup>ter</sup>\* Übergangsbestimmung des VIII. Nachtrags vom 29. Juli 2025
+
+<sup>1</sup> Die politische Gemeinde erstellt die Pläne für die Velowegnetze nach Art. 5 Abs. 1 Bst. a des Bundesgesetzes über Velowege vom 18. März 2022[^52] bis am 31. Dezember 2027 und setzt sie bis am 31. Dezember 2042 um. Vorbehalten bleibt eine allfällige Verlängerung der Frist durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation.[^53]
+
+<sup>2</sup> Die bisherigen Fuss-, Wander- und Radwege von regionaler Bedeutung gelten bis zur Anpassung an das neue Recht als entsprechende Fuss-, Wander- und Velowege von kantonaler Bedeutung.
 
 ###### Art. 128 Vollzugsbeginn
 
@@ -996,7 +1017,7 @@ als Gesetz:[^5]
 
 ###### Art. 129 Finanzreferendum
 
-<sup>1</sup> Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und Initiative[^50] dem obligatorischen Finanzreferendum.
+<sup>1</sup> Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und Initiative[^54] dem obligatorischen Finanzreferendum.
 
 nGS 39–62
 
@@ -1005,50 +1026,111 @@ nGS 39–62
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 39–62 | 12.06.1988 | 01.01.1989 |
+| Ingress | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 2, Abs. 2 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 4 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 5 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 6 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 6<sup>bis</sup> | eingefügt | 47–142 | 31.01.2012 | 01.01.2013 |
 | Art. 6<sup>ter</sup> | eingefügt | 47–142 | 31.01.2012 | 01.01.2013 |
+| Art. 9, Abs. 2 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 10 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
+| Art. 10 | Artikeltitel geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 10, Abs. 1 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 10, Abs. 2 | aufgehoben | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 10, Abs. 3 | eingefügt | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 10, Abs. 4 | eingefügt | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 10<sup>bis</sup> | eingefügt | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 12 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 13 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 13, Abs. 1 | geändert | 2021-052 | 13.04.2021 | 01.07.2021 |
 | Art. 13, Abs. 2 | geändert | 2021-052 | 13.04.2021 | 01.07.2021 |
 | Art. 13, Abs. 3 | eingefügt | 2021-052 | 13.04.2021 | 01.07.2021 |
 | Art. 16 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
+| Art. 17, Abs. 2 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 18, Abs. 2 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 19, Abs. 2 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 20, Abs. 1, e) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 27 | Artikeltitel geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 27, Abs. 1 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 28 | Artikeltitel geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 28, Abs. 1 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 28, Abs. 2 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 28, Abs. 2, a) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 28, Abs. 2, b) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 29, Abs. 2, c) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 29, Abs. 3 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 32, Abs. 1, d) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 33, Abs. 1, c) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 33<sup>bis</sup> | eingefügt | 2021-052 | 13.04.2021 | 01.07.2021 |
 | Art. 34 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 36 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 37 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 39<sup>bis</sup> | eingefügt | 2017-049 | 05.07.2016 | 01.10.2017 |
 | Art. 40, Abs. 1, b) | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 40, Abs. 1, d) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 40, Abs. 1, e) | eingefügt | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 41, Abs. 1 | geändert | 2021-052 | 13.04.2021 | 01.07.2021 |
 | Art. 41, Abs. 2, e) | eingefügt | 32–61 | 20.06.1997 | *keine Angabe* |
+| Art. 41, Abs. 2, e) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 41, Abs. 2, f) | eingefügt | 32–61 | 20.06.1997 | *keine Angabe* |
 | Art. 43 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 45 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 45, Abs. 3 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 49, Abs. 1 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 49, Abs. 2 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 50 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
+| Art. 50, Abs. 1, b) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 53 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
+| Art. 53, Abs. 2 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 54 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
+| Art. 54, Abs. 1, a<sup>bis</sup>) | eingefügt | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 54, Abs. 1, b) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 55 | Artikeltitel geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 55, Abs. 1 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 55, Abs. 2 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 56, Abs. 1, b) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 59 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 60 | geändert | 43–38 | 23.09.2007 | *keine Angabe* |
 | Art. 61 | geändert | 43–38 | 23.09.2007 | *keine Angabe* |
+| Art. 62 | Artikeltitel geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 62, Abs. 1 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 66, Abs. 2 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 67, Abs. 1 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 68 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 69 | geändert | 43–38 | 23.09.2007 | *keine Angabe* |
+| Art. 69, Abs. 1 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 69, Abs. 2, a) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 70 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 70, Abs. 2, 1. | geändert | 2014-036 | 28.01.2014 | 01.01.2013 |
 | Art. 70<sup>bis</sup> | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 71 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
+| Art. 72 | Artikeltitel geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 72, Abs. 1 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 72, Abs. 1, a) | eingefügt | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 72, Abs. 1, b) | eingefügt | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 72, Abs. 2 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 73 | Artikeltitel geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 73, Abs. 1 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 73, Abs. 3 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 74, Abs. 1 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 75 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
+| Art. 75 | Artikeltitel geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 75, Abs. 1 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 76 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
+| Art. 76, Abs. 1 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 77 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
+| Art. 78, Abs. 1 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 79, Abs. 2, c) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 84 | geändert | 47–58 | 31.01.2012 | *keine Angabe* |
+| Art. 85 | Artikeltitel geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 85, Abs. 1 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Gliederungstitel 6.3. | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 87 | geändert | 43–38 | 23.09.2007 | *keine Angabe* |
+| Art. 87, Abs. 1, b) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 87, Abs. 2 | geändert | 2014-036 | 28.01.2014 | 01.01.2013 |
 | Art. 88 | geändert | 43–38 | 23.09.2007 | *keine Angabe* |
+| Art. 88, Abs. 1, b) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 89 | aufgehoben | 43–38 | 23.09.2007 | *keine Angabe* |
 | Art. 90 | aufgehoben | 43–38 | 23.09.2007 | *keine Angabe* |
 | Art. 91 | aufgehoben | 43–38 | 23.09.2007 | *keine Angabe* |
@@ -1057,9 +1139,17 @@ nGS 39–62
 | Art. 94 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 94, Abs. 1, b) | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
 | Art. 95 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
+| Art. 95 | Artikeltitel geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 95, Abs. 1 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 96 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
+| Art. 96, Abs. 1, c) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 97 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
+| Art. 97, Abs. 1 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 97, Abs. 1, a) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 97, Abs. 1, b) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
+| Art. 97, Abs. 1, c) | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 98 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
+| Art. 100, Abs. 1 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 102 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 102, Abs. 1, b) | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
 | Art. 102, Abs. 1, c) | aufgehoben | 2017-049 | 05.07.2016 | 01.10.2017 |
@@ -1067,6 +1157,7 @@ nGS 39–62
 | Art. 102<sup>bis</sup> | eingefügt | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 102<sup>bis</sup>, Abs. 1 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
 | Art. 102<sup>bis</sup>, Abs. 2 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 102<sup>bis</sup>, Abs. 3 | geändert | 2025-034 | 29.07.2025 | 01.01.2026 |
 | Art. 103 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 103, Abs. 1 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
 | Art. 104 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
@@ -1078,6 +1169,7 @@ nGS 39–62
 | Art. 109 | geändert | 47–142 | 31.01.2012 | 01.01.2013 |
 | Art. 121, Abs. 2 | geändert | 32–61 | 20.06.1997 | *keine Angabe* |
 | Art. 127<sup>bis</sup> | eingefügt | 2021-052 | 13.04.2021 | 01.07.2021 |
+| Art. 127<sup>ter</sup> | eingefügt | 2025-034 | 29.07.2025 | 01.01.2026 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -1157,40 +1249,111 @@ nGS 39–62
 | 13.04.2021 | 01.07.2021 | Art. 33<sup>bis</sup> | eingefügt | 2021-052 |
 | 13.04.2021 | 01.07.2021 | Art. 41, Abs. 1 | geändert | 2021-052 |
 | 13.04.2021 | 01.07.2021 | Art. 127<sup>bis</sup> | eingefügt | 2021-052 |
+| 29.07.2025 | 01.01.2026 | Ingress | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 2, Abs. 2 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 9, Abs. 2 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 10 | Artikeltitel geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 10, Abs. 1 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 10, Abs. 2 | aufgehoben | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 10, Abs. 3 | eingefügt | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 10, Abs. 4 | eingefügt | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 10<sup>bis</sup> | eingefügt | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 17, Abs. 2 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 18, Abs. 2 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 19, Abs. 2 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 20, Abs. 1, e) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 27 | Artikeltitel geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 27, Abs. 1 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 28 | Artikeltitel geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 28, Abs. 1 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 28, Abs. 2 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 28, Abs. 2, a) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 28, Abs. 2, b) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 29, Abs. 2, c) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 29, Abs. 3 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 32, Abs. 1, d) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 33, Abs. 1, c) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 40, Abs. 1, d) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 40, Abs. 1, e) | eingefügt | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 41, Abs. 2, e) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 49, Abs. 1 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 49, Abs. 2 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 50, Abs. 1, b) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 53, Abs. 2 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 54, Abs. 1, a<sup>bis</sup>) | eingefügt | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 54, Abs. 1, b) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 55 | Artikeltitel geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 55, Abs. 1 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 55, Abs. 2 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 56, Abs. 1, b) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 62 | Artikeltitel geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 62, Abs. 1 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 66, Abs. 2 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 67, Abs. 1 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 69, Abs. 1 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 69, Abs. 2, a) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 72 | Artikeltitel geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 72, Abs. 1 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 72, Abs. 1, a) | eingefügt | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 72, Abs. 1, b) | eingefügt | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 72, Abs. 2 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 73 | Artikeltitel geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 73, Abs. 1 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 73, Abs. 3 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 74, Abs. 1 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 75 | Artikeltitel geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 75, Abs. 1 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 76, Abs. 1 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 78, Abs. 1 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 79, Abs. 2, c) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 85 | Artikeltitel geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 85, Abs. 1 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 87, Abs. 1, b) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 88, Abs. 1, b) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 95 | Artikeltitel geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 95, Abs. 1 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 96, Abs. 1, c) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 97, Abs. 1 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 97, Abs. 1, a) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 97, Abs. 1, b) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 97, Abs. 1, c) | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 100, Abs. 1 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 102<sup>bis</sup>, Abs. 3 | geändert | 2025-034 |
+| 29.07.2025 | 01.01.2026 | Art. 127<sup>ter</sup> | eingefügt | 2025-034 |
 
 [^1]: ABl 1986, 1585 und 1706.
 [^2]: Aufgehoben, nGS 25-61 (sGS 111.1).
 [^3]: SR 725.11.
 [^4]: SR 704.
-[^5]: Abgekürzt StrG. nGS 23–81. Vom Grossen Rat erlassen am 30. September 1987; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 12. Juni 1988; vom Bundesrat soweit erforderlich genehmigt am 5. September 1988; in Vollzug ab 1. Januar1989.
-[^6]: Siehe GRB über den Staatsstrassenplan, sGS 732.15.
-[^7]: Siehe KRB über den Kantonsstrassenplan, sGS 732.15.
-[^8]: Art. 39 ff.
-[^9]: Bau- und Umweltdepartement, Art. 25 Bst. a GeschR, sGS 141.3.
-[^10]: Tiefbau- und Strassenverwaltung, Art. 1 StrV, sGS 732.11.
-[^11]: Siehe Art. 5 ff. EntG, sGS 735.1.
-[^12]: Fr. 6 000 000.– nach Art. 7<sup>bis</sup> RIG, sGS 125.1.
-[^13]: sGS 731.1.
-[^14]: sGS 951.1.
-[^15]: sGS 735.1.
-[^16]: Siehe Art. 2 ff. EntG, sGS 735.1.
-[^17]: Siehe Art. 34 EntG, sGS 735.1.
-[^18]: Vom Bundesrat am 5. September 1988 genehmigt; siehe Art. 784 Abs. 1 und Art. 962 Abs. 1 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
-[^19]: Siehe Art. 2 ff. EntG, sGS 735.1.
-[^20]: Siehe Art. 34 EntG, sGS 735.1.
-[^21]: Siehe EntG, sGS 735.1.
-[^22]: Siehe Art. 7 des BG über Fuss- und Wanderwege vom 4. Oktober 1985, SR 704.
-[^23]: sGS 951.1.
-[^24]: sGS 951.1.
-[^25]: Siehe Art. 836 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^26]: sGS 731.1.
-[^27]: sGS 731.1.
+[^5]: SR 705.
+[^6]: Abgekürzt StrG. nGS 23–81. Vom Grossen Rat erlassen am 30. September 1987; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 12. Juni 1988; vom Bundesrat soweit erforderlich genehmigt am 5. September 1988; in Vollzug ab 1. Januar 1989.
+[^7]: Siehe GRB über den Staatsstrassenplan, sGS 732.15.
+[^8]: Art. 2 ff. des Bundesgesetzes über Fuss- und Wanderwege vom 4. Oktober 1985, SR 704, und Art. 2 ff. des Bundesgesetzes über Velowege vom 18. März 2022, SR 705.
+[^9]: Siehe KRB über den Kantonsstrassenplan, sGS 732.15.
+[^10]: Art. 39 ff.
+[^11]: Bau- und Umweltdepartement, Art. 25 Bst. a GeschR, sGS 141.3.
+[^12]: Tiefbau- und Strassenverwaltung, Art. 1 StrV, sGS 732.11.
+[^13]: Siehe Art. 5 ff. EntG, sGS 735.1.
+[^14]: Fr. 6 000 000.– nach Art. 7<sup>bis</sup> RIG, sGS 125.1.
+[^15]: sGS 731.1.
+[^16]: sGS 951.1.
+[^17]: sGS 735.1.
+[^18]: Siehe Art. 2 ff. EntG, sGS 735.1.
+[^19]: Siehe Art. 34 EntG, sGS 735.1.
+[^20]: Vom Bundesrat am 5. September 1988 genehmigt; siehe Art. 784 Abs. 1 und Art. 962 Abs. 1 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+[^21]: Siehe Art. 2 ff. EntG, sGS 735.1.
+[^22]: Siehe Art. 34 EntG, sGS 735.1.
+[^23]: Siehe EntG, sGS 735.1.
+[^24]: Siehe Art. 7 des BG über Fuss- und Wanderwege vom 4. Oktober 1985, SR 704, und Art. 9 des Bundesgesetzes über Velowege vom 18. März 2022, SR 705.
+[^25]: sGS 951.1.
+[^26]: sGS 951.1.
+[^27]: Siehe Art. 836 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
 [^28]: sGS 731.1.
 [^29]: sGS 731.1.
 [^30]: sGS 731.1.
 [^31]: sGS 731.1.
-[^32]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^33]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^32]: sGS 731.1.
+[^33]: sGS 731.1.
 [^34]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^35]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^36]: Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -1199,12 +1362,16 @@ nGS 39–62
 [^39]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^40]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^41]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^42]: sGS 732.1.
-[^43]: sGS 732.11.
-[^44]: sGS 732.3.
-[^45]: sGS 732.5.
-[^46]: sGS 732.15.
-[^47]: Bau- und Umweltdepartement, Art. 25 Bst. a GeschR, sGS 141.3.
-[^48]: nGS 2021-052.
-[^49]: sGS 732.1.
-[^50]: sGS 125.1.
+[^42]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^43]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^44]: sGS 732.1.
+[^45]: sGS 732.11.
+[^46]: sGS 732.3.
+[^47]: sGS 732.5.
+[^48]: sGS 732.15.
+[^49]: Bau- und Umweltdepartement, Art. 25 Bst. a GeschR, sGS 141.3.
+[^50]: nGS 2021-052.
+[^51]: sGS 732.1.
+[^52]: SR 705.
+[^53]: Art. 19 Abs. 2 des Bundesgesetzes über Velowege vom 18. März 2022, SR 705.
+[^54]: sGS 125.1.
