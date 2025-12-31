@@ -4,8 +4,8 @@ sr: "412.101.220.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/394"
 title: "Ordonnance du SEFRI du 15 mai 2017 sur la formation professionnelle initiale de carrossière-peintre/carrossier-peintre* avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/394/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-394-20240401-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/394/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-394-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de carrossière‑peintre/carrossier-peintre[^1]* avec certificat fédéral de capacité (CFC)
 
-du 15 mai 2017 (État le 1<sup>er</sup> avril 2024)
+du 15 mai 2017 (État le 1<sup>er</sup> janvier 2026)
 
 | 45307 | Carrossière-peintre CFC/Carrossier-peintre CFC Carrosserielackiererin EFZ/Carrosserielackierer EFZ Carrozziera verniciatrice AFC/Carrozziere verniciatore AFC |
 |---|---|
@@ -118,7 +118,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école. Les cantons peuvent admettre, outre cette langue, d’autres langues d’enseignement.
 
@@ -170,7 +170,7 @@ Le plan de formation:
   - 2. la vue d’ensemble des domaines de compétences opérationnelles et des compétences opérationnelles,
   - 3. le niveau d’exigences de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation;
-- c.[^10] …
+- c.[^11] …
 
 <sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.
 
@@ -277,7 +277,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 4 | Réalisation de travaux de finition | 30 min |  | 10 % |
 | 5 | Mise en relation des domaines de compétences opérationnelles 1 à 4 (entretien professionnel) |  | 30 min | 20 % |
 
-- c. culture générale ; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^12] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -371,7 +371,7 @@ La Commission suisse pour le développement de la profession et la qualité de l
 
 Elle est notamment chargée des tâches suivantes:
 
-- a. examiner au moins tous les 5 ans l’ordonnance et le plan de formation en fonction des développements économiques, technologiques, écologiques et didactiques ; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
+- a. examiner au moins tous les 5 ans l’ordonnance et le plan de formation en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
 - b. demander à l’organisation du monde du travail compétente de proposer au SEFRI des modifications de l’ordonnance, pour autant que les développements constatés requièrent une adaptation de cette dernière;
 - c. proposer à l’organisation du monde du travail compétente de modifier le plan de formation, pour autant que les développements constatés requièrent une adaptation de ce dernier;
 - d. prendre position sur les instruments de validation des acquis de l’expérience;
@@ -396,7 +396,7 @@ Les organes responsables des cours interentreprises sont:
 
 ###### Art. 25 Abrogation d’un autre acte et révocation d’approbations
 
-<sup>1</sup> L’ordonnance du SEFRI du 31 mars 2005 sur la formation professionnelle initiale de carrossier-peintre avec certificat fédéral de capacité (CFC)[^12] est abrogée.
+<sup>1</sup> L’ordonnance du SEFRI du 31 mars 2005 sur la formation professionnelle initiale de carrossier-peintre avec certificat fédéral de capacité (CFC)[^14] est abrogée.
 
 <sup>2</sup> L’approbation du plan de formation pour les carrossiers-peintres CFC du 31 mars 2005 est révoquée.
 
@@ -420,7 +420,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 [^6]: Nouvelle teneur selon le ch. I 10 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Nouvelle teneur selon le ch. II 10 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^9]: RS 412.101.241
-[^10]: Abrogée par le ch. V 2 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, avec effet au 1er janv. 2018 (RO 2017 7331).
-[^11]: RS 412.101.241
-[^12]: [RO 2005 3353]
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: Abrogée par le ch. V 2 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, avec effet au 1er janv. 2018 (RO 2017 7331).
+[^12]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^13]: RS 412.101.241
+[^14]: [RO 2005 3353]
