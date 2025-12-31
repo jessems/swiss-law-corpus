@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.340"
 title: "Verordnung über die Ausrichtung von Unterhaltszulagen an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249089/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257109/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3005"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Lohn und Entschädigungen
 
 Verordnung über die Ausrichtung von Unterhaltszulagen an die
 Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
-Vom 11. November 2008 (Stand 1. Januar 2025)
+Vom 11. November 2008 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 17 Abs. 3 (in der Fassung des Grossratsbeschlusses vom 4. Juni 2008) des Lohngesetzes vom 18. Januar 1995 1),
 beschliesst:
@@ -231,6 +231,16 @@ Inhalt geändert
 
 KB 21.12.2024
 
+09.12.2025
+
+01.01.2026
+
+Anhang 164.340
+
+Inhalt geändert
+
+KB 20.12.2025
+
 4
 
 164.340
@@ -308,6 +318,16 @@ Inhalt geändert
 
 KB 21.12.2024
 
+Anhang 164.340
+
+09.12.2025
+
+01.01.2026
+
+Inhalt geändert
+
+KB 20.12.2025
+
 5
 
 Anhang 164.340
@@ -325,33 +345,33 @@ pro Jahr
 
 Bei einer Familienzulage bzw. zu unterstützenden verwandten Person
 
-Fr. 440.75
+Fr. 441.25
 
-Fr. 5'289
+Fr. 5'295
 
 Bei zwei Familienzulagen bzw. zu unterstützenden verwandten Personen
 
-Fr. 538.75
+Fr. 539.25
 
-Fr. 6'465
+Fr. 6'471
 
 Bei drei Familienzulagen bzw. zu unterstützenden verwandten Personen
 
-Fr. 576.50
+Fr. 577.00
 
-Fr. 6'918
+Fr. 6'924
 
 Bei vier und mehr Familienzulagen
 bzw. zu unterstützenden verwandten
 Personen
 
-Fr. 606.75
+Fr. 607.25
 
-Fr. 7'281
+Fr. 7'287
 
 Wegfall des Anspruchs auf eine Unterhaltszulage, wenn das jährliche Einkommen bzw. der Erwerbsersatz (z.B. Waisenrente) des Kindes höher ist als die maximale volle Altersrente der AHV
 (§ 2 Abs. 4 / Fr. 30'240).
 
 1)
 
-Fassung vom 10. Dezember 2024, in Kraft seit 1. Januar 2025 (KB 21.12.2024)
+Fassung vom 9. Dezember 2025, in Kraft seit 1. Januar 2026 (KB 20.12.2025)
