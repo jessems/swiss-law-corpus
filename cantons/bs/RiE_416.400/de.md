@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 416.400"
 title: "Reglement für die Fachkommission zur Förderung von Aktivitäten im Bereich Sport der Gemeinde Riehen"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20416.400/versions/4413/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20416.400/versions/6692/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4873"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 416.400
 
 Reglement für die Fachkommission zur Förderung von Aktivitäten im Bereich Sport der Gemeinde Riehen
 
-Vom 25. November 2003 (Stand 1. Mai 2018)
+Vom 25. November 2003 (Stand 1. Januar 2026)
 
 Der Gemeinderat Riehen
 
@@ -33,13 +33,19 @@ erlässt, gestützt auf § 26 der Gemeindeordnung der Einwohnergemeinde Riehen v
 
 <sup>2</sup> Das Präsidium wird ex officio vom zuständigen Mitglied des Gemeinderats ausgeübt. Die zuständige Mitarbeiterin oder der zuständige Mitarbeiter der Gemeinde hat das Vizepräsidium ex officio. Sie oder er ist stimmberechtigt. \*
 
-<sup>3</sup> Die Kommission setzt sich aus mindestens einer Vertretung der Interessengemeinschaft Riehener Sportvereine (IGSR), einer Vertretung des Swisslos-Sportfonds und weiteren Fachpersonen aus dem Bereich Sport zusammen. \*
+<sup>3</sup> Die weiteren Mitglieder setzen sich wie folgt zusammen: \*
+
+- a) \* eine Vertretung der Interessengemeinschaft Riehener Sportvereine (IGRS);
+- b) \* die delegierte Person der Gemeinde in der Swisslos-Sportfonds-Kommission;
+- c) \* Fachpersonen aus dem Bereich Sport.
 
 ###### § 4 Sitzungen
 
 <sup>1</sup> Die Kommission tritt auf Einladung des Präsidiums so oft zusammen, als es die Geschäfte erfordern, mindestens aber zweimal jährlich (Frühjahr und Herbst). \*
 
 <sup>2</sup> Sie ist bei Anwesenheit von vier Mitgliedern (inklusive Präsidium) beschlussfähig. \*
+
+<sup>3</sup> Das Sekretariat wird von der zuständigen Verwaltungsabteilung sichergestellt. \*
 
 ###### § 5 Aufgaben
 
@@ -91,6 +97,11 @@ KB 20.12.2003
 | 10.04.2018 | 01.05.2018 | § 4 Abs. 2 | eingefügt | KB 21.04.2018 |
 | 10.04.2018 | 01.05.2018 | § 5 Abs. 1 | geändert | KB 21.04.2018 |
 | 10.04.2018 | 01.05.2018 | § 6 Abs. 2 | eingefügt | KB 21.04.2018 |
+| 11.11.2025 | 01.01.2026 | § 3 Abs. 3 | geändert | KB 15.11.2025 |
+| 11.11.2025 | 01.01.2026 | § 3 Abs. 3, lit. a) | eingefügt | KB 15.11.2025 |
+| 11.11.2025 | 01.01.2026 | § 3 Abs. 3, lit. b) | eingefügt | KB 15.11.2025 |
+| 11.11.2025 | 01.01.2026 | § 3 Abs. 3, lit. c) | eingefügt | KB 15.11.2025 |
+| 11.11.2025 | 01.01.2026 | § 4 Abs. 3 | eingefügt | KB 15.11.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -100,8 +111,13 @@ KB 20.12.2003
 | § 3 Abs. 1 | 10.04.2018 | 01.05.2018 | geändert | KB 21.04.2018 |
 | § 3 Abs. 2 | 10.04.2018 | 01.05.2018 | eingefügt | KB 21.04.2018 |
 | § 3 Abs. 3 | 10.04.2018 | 01.05.2018 | eingefügt | KB 21.04.2018 |
+| § 3 Abs. 3 | 11.11.2025 | 01.01.2026 | geändert | KB 15.11.2025 |
+| § 3 Abs. 3, lit. a) | 11.11.2025 | 01.01.2026 | eingefügt | KB 15.11.2025 |
+| § 3 Abs. 3, lit. b) | 11.11.2025 | 01.01.2026 | eingefügt | KB 15.11.2025 |
+| § 3 Abs. 3, lit. c) | 11.11.2025 | 01.01.2026 | eingefügt | KB 15.11.2025 |
 | § 4 Abs. 1 | 10.04.2018 | 01.05.2018 | geändert | KB 21.04.2018 |
 | § 4 Abs. 2 | 10.04.2018 | 01.05.2018 | eingefügt | KB 21.04.2018 |
+| § 4 Abs. 3 | 11.11.2025 | 01.01.2026 | eingefügt | KB 15.11.2025 |
 | § 5 Abs. 1 | 10.04.2018 | 01.05.2018 | geändert | KB 21.04.2018 |
 | § 6 Abs. 2 | 10.04.2018 | 01.05.2018 | eingefügt | KB 21.04.2018 |
 
