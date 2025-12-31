@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "122.72.31"
-title: "Verordnung über die Festsetzung der Lohnskalen des Staatspersonals für das Jahr 2025"
+title: "Verordnung über die Festsetzung der Lohnskalen des Staatspersonals für das Jahr 2026"
 lang: "fr"
-version: "2025-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.31/versions/8107/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.31/versions/8323/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5502"
 format: "lexwork"
 ---
 
 122.72.31
 
-Ordonnance concernant la fixation des échelles de traitement du personnel de l'Etat pour l'année 2025
+Ordonnance concernant la fixation des échelles de traitements du personnel de l'Etat pour l'année 2026
 
-du 10.12.2024 (version entrée en vigueur le 01.01.2025)
+du 09.12.2025 (version entrée en vigueur le 01.01.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -21,19 +21,27 @@ Vu l'article 81 de la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers);
 
 Considérant:
 
-Dans le cadre du budget 2025, le Conseil d'Etat a décidé de ne pas adapter les salaires au renchérissement. Par conséquent, les échelles de traitement valables pour l'année 2024 sont maintenues pour l'année 2025.
+Dans le cadre des travaux relatifs à la loi sur l'assainissement des finances de l'État (LAFE), il était prévu que, pour les années 2026 et 2027, le Conseil d'État ne soit pas tenu de procéder à l'indexation des salaires tant que l'indice de référence des prix à la consommation n'avait pas atteint 117 points (base mai 2000 = 100 points).
+
+Le dépôt d'un référendum contre la LAFE ayant empêché son entrée en vigueur, les dispositions actuellement en vigueur de la LPers et du RPers demeurent applicables.
+
+En vertu de ces dispositions, l'Etat-employeur n'est pas tenu d'adapter les salaires au renchérissement lorsque la situation financière ne le permet pas.
+
+Par conséquent, les échelles de traitements applicables pour l'année 2025 sont reconduites à l'identique pour l'année 2026.
 
 Sur la proposition de la Direction des finances,
 
 Arrête:
 
-###### Art. 1 Adaptation des échelles de traitement
+###### Art. 1 Adaptation des échelles de traitements
 
-<sup>1</sup> Les échelles de traitement valables pour l'année 2024 sont maintenues pour l'année 2025.
+<sup>1</sup> L'échelle générale des traitements et l'échelle spéciale des traitements du personnel de l'Etat (échelles de traitements) sont maintenues au niveau de l'indice de novembre 2023, soit 114,2 points (base mai 2000 = 100 pts).
 
-###### Art. 2 Echelle générale au 1<sup>er</sup> janvier 2025
+<sup>2</sup> Les échelles de traitements valables pour l'année 2025 sont maintenues pour l'année 2026.
 
-<sup>1</sup> L'échelle générale déterminante pour la fixation du traitement de base du personnel de l'Etat au 1<sup>er</sup> janvier 2025 est consignée dans le tableau suivant:
+###### Art. 2 Echelle générale au 1<sup>er</sup> janvier 2026
+
+<sup>1</sup> L'échelle générale déterminante pour la fixation du traitement de base du personnel de l'Etat au 1<sup>er</sup> janvier 2026 est consignée dans le tableau suivant:
 
 | Echelle | Minimum en Fr. | Minimum en Fr. (y c. 13<sup>e</sup> salaire) | Maximum en Fr. | Maximum en Fr. (y c. 13<sup>e</sup> salaire) |
 |---|---|---|---|---|
@@ -76,9 +84,9 @@ Arrête:
 
 <sup>2</sup> L'échelle correspond à l'indice des prix à la consommation de novembre 2023, soit 114,2 points (base mai 2000 = 100 pts).
 
-###### Art. 3 Echelle spéciale au 1<sup>er</sup> janvier 2025
+###### Art. 3 Echelle spéciale au 1<sup>er</sup> janvier 2026
 
-<sup>1</sup> L'échelle spéciale déterminante pour la fixation du traitement de base de certaines catégories de personnel de l'Etat au 1<sup>er</sup> janvier 2025 est consignée dans le tableau suivant:
+<sup>1</sup> L'échelle spéciale déterminante pour la fixation du traitement de base de certaines catégories de personnel de l'Etat au 1<sup>er</sup> janvier 2026 est consignée dans le tableau suivant:
 
 | Echelle | Minimum en Fr. | Minimum en Fr. (y c. 13<sup>e</sup> salaire) | Maximum | Maximum en Fr. (y c. 13<sup>e</sup> salaire) |
 |---|---|---|---|---|
@@ -93,16 +101,16 @@ Arrête:
 
 <sup>1</sup> Lorsque l'Etat subventionne les charges salariales de certains secteurs, les subventions y relatives sont adaptées dans la même proportion que les traitements du personnel de l'Etat.
 
-2025_001
+2025_097
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 10.12.2024 | Acte | acte de base | 01.01.2025 | 2025_001 |
+| 09.12.2025 | Acte | acte de base | 01.01.2026 | 2025_097 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 10.12.2024 | 01.01.2025 | 2025_001 |
+| Acte | acte de base | 09.12.2025 | 01.01.2026 | 2025_097 |
