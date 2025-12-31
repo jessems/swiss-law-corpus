@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "730.1"
 title: "Energiegesetz"
 lang: "fr"
-version: "2025-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/730.1/versions/3369/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/730.1/versions/3556/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19082"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'énergie
 
 (LcEne)
 
-du 08.09.2023 (état 01.01.2025)
+du 08.09.2023 (état 01.01.2026)
 
 Le Grand Conseil du canton du Valais
 
@@ -576,10 +576,10 @@ ordonne:
 
 ###### Art. 52 Promotion des standards de qualité dans le domaine du bâtiment
 
-<sup>1</sup> Pour encourager la construction de bâtiments répondant à des critères de qualité déterminée, en particulier aux standards Minergie-P, Minergie-A ou CECB A/A, il est octroyé les incitations suivantes:
+<sup>1</sup> Pour encourager la construction de bâtiments répondant à des critères de qualité déterminée, en particulier aux standards Minergie-P, Minergie-A ou CECB A/A, il est octroyé les incitations suivantes: \*
 
-- a) un bonus de 10 pour cent sur l'indice brut d'utilisation du sol fixé par le RCCZ, sous réserve de ne pas dépasser une augmentation maximale de 0,1. Par analogie et dans la mesure du possible, les communes accordent d'autres mesures incitatives dans les zones sans indice d'utilisation du sol;
-- b) l'utilisation gratuite des eaux souterraines et de surface à des fins thermoénergétiques.
+- a) \* un bonus de 10 pour cent sur l'indice brut d'utilisation du sol fixé par le RCCZ, sous réserve de ne pas dépasser une augmentation maximale de 0,1. Par analogie et dans la mesure du possible, les communes accordent d'autres mesures incitatives dans les zones sans indice d'utilisation du sol;
+- b) \* l'utilisation gratuite des eaux souterraines et de surface publiques à des fins thermoénergétiques.
 
 # 7 Exécution, dispositions pénales, voies de droit et dispositions transitoires
 
@@ -644,9 +644,15 @@ RCV RO/AGS 2024-088
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 08.09.2023 | 01.01.2025 | Acte législatif | première version | RO/AGS 2024-088 |
+| 13.02.2025 | 01.01.2026 | Art. 52 al. 1 | modifié | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 52 al. 1, a) | modifié | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 52 al. 1, b) | modifié | RO/AGS 2025-118 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 08.09.2023 | 01.01.2025 | première version | RO/AGS 2024-088 |
+| Art. 52 al. 1 | 13.02.2025 | 01.01.2026 | modifié | RO/AGS 2025-118 |
+| Art. 52 al. 1, a) | 13.02.2025 | 01.01.2026 | modifié | RO/AGS 2025-118 |
+| Art. 52 al. 1, b) | 13.02.2025 | 01.01.2026 | modifié | RO/AGS 2025-118 |
