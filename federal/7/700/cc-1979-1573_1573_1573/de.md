@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
 title: "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)"
 short: "RPG"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20190101/de/xml/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20190101-de-xml-15.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20260101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Raumplanung
 
 (Raumplanungsgesetz, RPG)<sup>[^1]</sup>
 
-vom 22. Juni 1979 (Stand am 1. Januar 2019)
+vom 22. Juni 1979 (Stand am 1. Januar 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -84,6 +84,8 @@ Für die öffentlichen oder im öffentlichen Interesse liegenden Bauten und Anla
 - b. Einrichtungen wie Schulen, Freizeitanlagen oder öffentliche Dienste für die Bevölkerung gut erreichbar sein;
 - c. nachteilige Auswirkungen auf die natürlichen Lebensgrundlagen, die Bevölkerung und die Wirtschaft vermieden oder gesamthaft gering gehalten werden.
 
+<sup>5</sup> Die Nutzungen des Untergrundes, insbesondere die Nutzungen von Grundwasser, Rohstoffen, Energie und baulich nutzbaren Räumen, sind frühzeitig aufeinander sowie auf die oberirdischen Nutzungen und die entgegenstehenden Interessen abzustimmen.[^13]
+
 ###### Art. 4 Information und Mitwirkung
 
 <sup>1</sup> Die mit Planungsaufgaben betrauten Behörden unterrichten die Bevölkerung über Ziele und Ablauf der Planungen nach diesem Gesetz.
@@ -94,22 +96,22 @@ Für die öffentlichen oder im öffentlichen Interesse liegenden Bauten und Anla
 
 ###### Art. 5 Ausgleich und Entschädigung
 
-<sup>1</sup> Das kantonale Recht regelt einen angemessenen Ausgleich für erhebliche Vor- und Nachteile, die durch Planungen nach diesem Gesetz entstehen.
+<sup>1</sup> Das kantonale Recht regelt einen angemessenen Ausgleich für erhebliche Vor- und Nachteile, die durch Planungen nach diesem Gesetz entstehen. Die Mindestanforderungen richten sich nach den Absätzen 1<sup>bis</sup>−1<sup>sexies</sup>.[^14]
 
-<sup>1bis</sup> Planungsvorteile werden mit einem Satz von mindestens 20 Prozent ausgeglichen. Der Ausgleich wird bei der Überbauung des Grundstücks oder dessen Veräusserung fällig. Das kantonale Recht gestaltet den Ausgleich so aus, dass mindestens Mehrwerte bei neu und dauerhaft einer Bauzone zugewiesenem Boden ausgeglichen werden.[^13]
+<sup>1bis</sup> Planungsvorteile, die sich aus neu und dauerhaft einer Bauzone zugewiesenem Boden ergeben, werden mit einem Satz von mindestens 20 Prozent ausgeglichen. Der Ausgleich wird bei der Überbauung des Grundstücks oder dessen Veräusserung fällig.[^15]
 
-<sup>1ter</sup> Der Ertrag wird für Massnahmen nach Absatz 2 oder für weitere Massnahmen der Raumplanung nach Artikel 3, insbesondere Absätze 2 Buchstabe a und 3 Buchstabe a<sup>bis</sup>, verwendet.[^14]
+<sup>1ter</sup> Der Ertrag wird für Massnahmen nach Absatz 2 oder für weitere Massnahmen der Raumplanung nach Artikel 3, insbesondere Absätze 2 Buchstabe a und 3 Buchstabe a<sup>bis</sup>, verwendet.[^16]
 
-<sup>1quater</sup> Für die Bemessung der Abgabe ist der bei einer Einzonung errechnete Planungsvorteil um den Betrag zu kürzen, welcher innert angemessener Frist zur Beschaffung einer landwirtschaftlichen Ersatzbaute zur Selbstbewirtschaftung verwendet wird.[^15]
+<sup>1quater</sup> Für die Bemessung der Abgabe ist der bei einer Einzonung errechnete Planungsvorteil um den Betrag zu kürzen, welcher innert angemessener Frist zur Beschaffung einer landwirtschaftlichen Ersatzbaute zur Selbstbewirtschaftung verwendet wird.[^17]
 
 <sup>1quinquies</sup>
 
 Das kantonale Recht kann von der Erhebung der Abgabe absehen, wenn:
 
 - a. ein Gemeinwesen abgabepflichtig wäre; oder
-- b. der voraussichtliche Abgabeertrag in einem ungünstigen Verhältnis zum Erhebungsaufwand steht.[^16]
+- b. der voraussichtliche Abgabeertrag in einem ungünstigen Verhältnis zum Erhebungsaufwand steht.[^18]
 
-<sup>1sexies</sup> Die bezahlte Abgabe ist bei der Bemessung einer allfälligen Grundstückgewinnsteuer als Teil der Aufwendungen vom Gewinn in Abzug zu bringen.[^17]
+<sup>1sexies</sup> Die bezahlte Abgabe ist bei der Bemessung einer allfälligen Grundstückgewinnsteuer als Teil der Aufwendungen vom Gewinn in Abzug zu bringen.[^19]
 
 <sup>2</sup> Führen Planungen zu Eigentumsbeschränkungen, die einer Enteignung gleichkommen, so wird voll entschädigt.
 
@@ -121,26 +123,26 @@ Das kantonale Recht kann von der Erhebung der Abgabe absehen, wenn:
 
 ###### Art. 6 Grundlagen
 
-<sup>1</sup> …[^18]
+<sup>1</sup> …[^20]
 
 <sup>2</sup>
 
-Für die Erstellung ihrer Richtpläne erarbeiten die Kantone Grundlagen, in denen sie feststellen, welche Gebiete:[^19]
+Für die Erstellung ihrer Richtpläne erarbeiten die Kantone Grundlagen, in denen sie feststellen, welche Gebiete:[^21]
 
 - a. sich für die Landwirtschaft eignen;
 - b. besonders schön, wertvoll, für die Erholung oder als natürliche Lebensgrundlage bedeutsam sind;
-- b<sup>bis</sup>.[^20] sich für die Produktion von Elektrizität aus erneuerbaren Energien eignen;
+- b<sup>bis</sup>.[^22] sich für die Produktion von Elektrizität aus erneuerbaren Energien eignen;
 - c. durch Naturgefahren oder schädliche Einwirkungen erheblich bedroht sind.
 
 <sup>3</sup>
 
-In den Grundlagen geben sie auch Aufschluss über den Stand und die bisherige Entwicklung:[^21]
+In den Grundlagen geben sie auch Aufschluss über den Stand und die bisherige Entwicklung:[^23]
 
-- a.[^22] ihres Siedlungsgebietes;
-- b.[^23] des Verkehrs;
-- b<sup>bis</sup>.[^24] der Versorgung, insbesondere mit Elektrizität aus erneuerbaren Energien;
-- b<sup>ter</sup>.[^25] der öffentlichen Bauten und Anlagen;
-- c.[^26] ihres Kulturlandes.
+- a.[^24] ihres Siedlungsgebietes;
+- b.[^25] des Verkehrs;
+- b<sup>bis</sup>.[^26] der Versorgung, insbesondere mit Elektrizität aus erneuerbaren Energien;
+- b<sup>ter</sup>.[^27] der öffentlichen Bauten und Anlagen;
+- c.[^28] ihres Kulturlandes.
 
 <sup>4</sup> Sie berücksichtigen die Konzepte und Sachpläne des Bundes, die Richtpläne der Nachbarkantone sowie regionale Entwicklungskonzepte und Pläne.
 
@@ -152,7 +154,7 @@ In den Grundlagen geben sie auch Aufschluss über den Stand und die bisherige En
 
 <sup>3</sup> Die Grenzkantone suchen die Zusammenarbeit mit den regionalen Behörden des benachbarten Auslandes, soweit sich ihre Massnahmen über die Grenzen auswirken können.
 
-###### Art. 8[^27] Mindestinhalt der Richtpläne
+###### Art. 8[^29] Mindestinhalt der Richtpläne
 
 <sup>1</sup>
 
@@ -164,7 +166,7 @@ Jeder Kanton erstellt einen Richtplan, worin er mindestens festlegt:
 
 <sup>2</sup> Vorhaben mit gewichtigen Auswirkungen auf Raum und Umwelt bedürfen einer Grundlage im Richtplan.
 
-###### Art. 8a[^28] Richtplaninhalt im Bereich Siedlung
+###### Art. 8a[^30] Richtplaninhalt im Bereich Siedlung
 
 <sup>1</sup>
 
@@ -176,9 +178,9 @@ Der Richtplan legt im Bereich Siedlung insbesondere fest:
 - d. wie sichergestellt wird, dass die Bauzonen den Anforderungen von Artikel 15 entsprechen; und
 - e. wie die Siedlungserneuerung gestärkt wird.
 
-<sup>2 und <sup>3</sup></sup> …[^29]
+<sup>2 und <sup>3</sup></sup> …[^31]
 
-###### Art. 8b[^30] Richtplaninhalt im Bereich Energie
+###### Art. 8b[^32] Richtplaninhalt im Bereich Energie
 
 Der Richtplan bezeichnet die für die Nutzung erneuerbarer Energien geeigneten Gebiete und Gewässerstrecken.
 
@@ -194,7 +196,7 @@ Der Richtplan bezeichnet die für die Nutzung erneuerbarer Energien geeigneten G
 
 <sup>1</sup> Die Kantone ordnen Zuständigkeit und Verfahren.
 
-<sup>2</sup> Sie regeln, wie die Gemeinden, andere Träger raumwirksamer Aufgaben sowie die beschwerdeberechtigten Umwelt-, Natur- und Heimatschutzorganisationen nach Artikel 55 des Umweltschutzgesetzes vom 7. Oktober 1983[^31] und nach Artikel 12 des Bundesgesetzes vom 1. Juli 1966[^32] über den Natur- und Heimatschutz beim Erarbeiten der Richtpläne mitwirken.[^33]
+<sup>2</sup> Sie regeln, wie die Gemeinden, andere Träger raumwirksamer Aufgaben sowie die beschwerdeberechtigten Umwelt-, Natur- und Heimatschutzorganisationen nach Artikel 55 des Umweltschutzgesetzes vom 7. Oktober 1983[^33] und nach Artikel 12 des Bundesgesetzes vom 1. Juli 1966[^34] über den Natur- und Heimatschutz beim Erarbeiten der Richtpläne mitwirken.[^35]
 
 ###### Art. 11 Genehmigung des Bundesrates
 
@@ -228,7 +230,7 @@ Der Richtplan bezeichnet die für die Nutzung erneuerbarer Energien geeigneten G
 
 <sup>2</sup> Sie unterscheiden vorab Bau-, Landwirtschafts- und Schutzzonen.
 
-###### Art. 15[^34] Bauzonen
+###### Art. 15[^36] Bauzonen
 
 <sup>1</sup> Die Bauzonen sind so festzulegen, dass sie dem voraussichtlichen Bedarf für 15 Jahre entsprechen.
 
@@ -246,15 +248,17 @@ Land kann neu einer Bauzone zugewiesen werden, wenn:
 - d. seine Verfügbarkeit rechtlich sichergestellt ist; und
 - e. damit die Vorgaben des Richtplans umgesetzt werden.
 
+<sup>4bis</sup> Die Kantone können bei Ein- und Umzonungen Gebiete in Bauzonen bezeichnen, in denen die Geruchsbestimmungen weiterhin der ursprünglichen Nutzung entsprechen, sodass bestehende landwirtschaftliche und gewerbliche Betriebe erhalten und erneuert sowie auch zugunsten des Tierwohls angepasst werden können.[^37]
+
 <sup>5</sup> Bund und Kantone erarbeiten zusammen technische Richtlinien für die Zuweisung von Land zu den Bauzonen, namentlich die Berechnung des Bedarfs an Bauzonen.
 
-###### Art. 15a[^35] Förderung der Verfügbarkeit von Bauland
+###### Art. 15a[^38] Förderung der Verfügbarkeit von Bauland
 
 <sup>1</sup> Die Kantone treffen in Zusammenarbeit mit den Gemeinden die Massnahmen, die notwendig sind, um die Bauzonen ihrer Bestimmung zuzuführen, insbesondere bodenrechtliche Massnahmen wie Landumlegungen (Art. 20).
 
 <sup>2</sup> Das kantonale Recht sieht vor, dass, wenn das öffentliche Interesse es rechtfertigt, die zuständige Behörde eine Frist für die Überbauung eines Grundstücks setzen und, wenn die Frist unbenützt verstreicht, bestimmte Massnahmen anordnen kann.
 
-###### Art. 16[^36] Landwirtschaftszonen
+###### Art. 16[^39] Landwirtschaftszonen
 
 <sup>1</sup>
 
@@ -267,19 +271,29 @@ Landwirtschaftszonen dienen der langfristigen Sicherung der Ernährungsbasis des
 
 <sup>3</sup> Die Kantone tragen in ihren Planungen den verschiedenen Funktionen der Landwirtschaftszone angemessen Rechnung.
 
-###### Art. 16a[^37] Zonenkonforme Bauten und Anlagen in der Landwirtschaftszone
+<sup>4</sup> In Landwirtschaftszonen hat die Landwirtschaft mit ihren Bedürfnissen Vorrang gegenüber nicht landwirtschaftlichen Nutzungen.[^40]
+
+<sup>5</sup> Der Bundesrat legt fest, in welchen Fällen ausserhalb der Bauzonen bezüglich Geruchs- und Lärmimmissionen aus der Landwirtschaft Erleichterungen von den Bestimmungen des Umweltschutzgesetzes vom 7. Oktober 1983[^41] zulässig sind, um den Vorrang der Landwirtschaft zu gewährleisten.[^42]
+
+###### Art. 16a[^43] Zonenkonforme Bauten und Anlagen in der Landwirtschaftszone
 
 <sup>1</sup> Zonenkonform sind Bauten und Anlagen, die zur landwirtschaftlichen Bewirtschaftung oder für den produzierenden Gartenbau nötig sind. Vorbehalten bleibt eine engere Umschreibung der Zonenkonformität im Rahmen von Artikel 16 Absatz 3.
 
-<sup>1bis</sup> Bauten und Anlagen, die zur Gewinnung von Energie aus Biomasse oder für damit im Zusammenhang stehende Kompostanlagen nötig sind, können auf einem Landwirtschaftsbetrieb als zonenkonform bewilligt werden, wenn die verarbeitete Biomasse einen engen Bezug zur Landwirtschaft sowie zum Standortbetrieb hat. Die Bewilligungen sind mit der Bedingung zu verbinden, dass die Bauten und Anlagen nur zum bewilligten Zweck verwendet werden dürfen. Der Bundesrat regelt die Einzelheiten.[^38]
+<sup>1bis</sup>
 
-<sup>2</sup> Bauten und Anlagen, die der inneren Aufstockung eines landwirtschaftlichen oder eines dem produzierenden Gartenbau zugehörigen Betriebs dienen, sind zonenkonform. Der Bundesrat regelt die Einzelheiten.[^39]
+Bauten und Anlagen für die Gewinnung und den Transport von Energie aus Biomasse oder für damit im Zusammenhang stehende Kompostanlagen sind auf einem Landwirtschaftsbetrieb zonenkonform und unterliegen nicht der Planungspflicht, wenn:
+
+- a. die verarbeitete Biomasse einen engen Bezug zur Land- oder Forstwirtschaft des Standortbetriebes oder von Betrieben in der Umgebung hat;
+- b. Substratmengen von jährlich höchstens 45 000 Tonnen genutzt werden; und
+- c. die Bauten und die Anlagen nur zum bewilligten Zweck verwendet werden.[^44]
+
+<sup>2</sup> Bauten und Anlagen, die der inneren Aufstockung eines landwirtschaftlichen oder eines dem produzierenden Gartenbau zugehörigen Betriebs dienen, sind zonenkonform. Der zulässige Umfang der inneren Aufstockung wird bei der Tierhaltung anhand des Deckungsbeitrags oder anhand des Trockensubstanzpotenzials bestimmt.[^45] Der Bundesrat regelt die Einzelheiten.[^46]
 
 <sup>3</sup> Bauten und Anlagen, die über eine innere Aufstockung hinausgehen, können als zonenkonform bewilligt werden, wenn sie in einem Gebiet der Landwirtschaftszone erstellt werden sollen, das vom Kanton in einem Planungsverfahren dafür freigegeben wird.
 
-###### Art. 16a<sup>bis</sup>[^40] Bauten und Anlagen für die Haltung und Nutzung von Pferden
+###### Art. 16a<sup>bis</sup>[^47] Bauten und Anlagen für die Haltung und Nutzung von Pferden
 
-<sup>1</sup> Bauten und Anlagen, die zur Haltung von Pferden nötig sind, werden auf einem bestehenden landwirtschaftlichen Gewerbe im Sinne des Bundesgesetzes vom 4. Oktober 1991[^41] über das bäuerliche Bodenrecht als zonenkonform bewilligt, wenn dieses Gewerbe über eine überwiegend betriebseigene Futtergrundlage und Weiden für die Pferdehaltung verfügt.
+<sup>1</sup> Bauten und Anlagen, die zur Haltung von Pferden nötig sind, werden auf einem bestehenden landwirtschaftlichen Gewerbe im Sinne des Bundesgesetzes vom 4. Oktober 1991[^48] über das bäuerliche Bodenrecht als zonenkonform bewilligt, wenn dieses Gewerbe über eine überwiegend betriebseigene Futtergrundlage und Weiden für die Pferdehaltung verfügt.
 
 <sup>2</sup> Für die Nutzung der auf dem Betrieb gehaltenen Pferde können Plätze mit befestigtem Boden bewilligt werden.
 
@@ -287,11 +301,11 @@ Landwirtschaftszonen dienen der langfristigen Sicherung der Ernährungsbasis des
 
 <sup>4</sup> Der Bundesrat regelt die Einzelheiten.
 
-###### Art. 16b[^42] Benutzungsverbot und Beseitigung[^43]
+###### Art. 16b[^49] Benutzungsverbot und Beseitigung[^50]
 
-<sup>1</sup> Bauten und Anlagen, die nicht mehr zonenkonform verwendet werden und für die eine Nutzung im Sinne der Artikel 24–24*e* nicht zulässig ist, dürfen nicht mehr benutzt werden.[^44] Dieses Verbot entfällt, sobald sie wieder zonenkonform genutzt werden können.
+<sup>1</sup> Bauten und Anlagen, die nicht mehr zonenkonform verwendet werden und für die eine Nutzung im Sinne der Artikel 24–24*e* nicht zulässig ist, dürfen nicht mehr benutzt werden.[^51] Dieses Verbot entfällt, sobald sie wieder zonenkonform genutzt werden können.
 
-<sup>2</sup> Wurde die Bewilligung befristet oder mit einer auflösenden Bedingung erteilt, so sind die Bauten und Anlagen bei Wegfall der Bewilligung zu beseitigen, und der frühere Zustand ist wiederherzustellen.[^45]
+<sup>2</sup> Wurde die Bewilligung befristet oder mit einer auflösenden Bedingung erteilt, so sind die Bauten und Anlagen bei Wegfall der Bewilligung zu beseitigen, und der frühere Zustand ist wiederherzustellen.[^52]
 
 ###### Art. 17 Schutzzonen
 
@@ -314,16 +328,18 @@ Schutzzonen umfassen:
 
 <sup>3</sup> Das Waldareal ist durch die Forstgesetzgebung umschrieben und geschützt.
 
-###### Art. 18a[^46] Solaranlagen
+###### Art. 18a[^53] Solaranlagen und energetische Sanierungen[^54]
 
-<sup>1</sup> In Bau- und in Landwirtschaftszonen bedürfen auf Dächern genügend angepasste Solaranlagen keiner Baubewilligung nach Artikel 22 Absatz 1. Solche Vorhaben sind lediglich der zuständigen Behörde zu melden.
+<sup>1</sup> In Bau- und in Landwirtschaftszonen bedürfen auf Dächern oder an Fassaden genügend angepasste Solaranlagen keiner Baubewilligung nach Artikel 22 Absatz 1.[^55] Solche Vorhaben sind lediglich der zuständigen Behörde zu melden.
 
 <sup>2</sup>
 
 Das kantonale Recht kann:
 
-- a. bestimmte, ästhetisch wenig empfindliche Typen von Bauzonen festlegen, in denen auch andere Solaranlagen ohne Baubewilligung erstellt werden können;
+- a.[^56] bestimmte, ästhetisch wenig empfindliche Typen von Bauzonen festlegen, in denen auch andere Solaranlagen und energetische Sanierungen ohne Baubewilligung zulässig sind;
 - b. in klar umschriebenen Typen von Schutzzonen eine Baubewilligungspflicht vorsehen.
+
+<sup>2bis</sup> In Bauzonen sind Strukturen, welche die Gewinnung von Solarenergie über und am Rande von Parkplatzarealen mit 15 oder mehr Parkplätzen ermöglichen, grundsätzlich zonenkonform. Die Gemeinden können in ihrer Raumplanung Parkplatzareale bezeichnen, bei denen solche Strukturen nicht oder nur unter gewissen Voraussetzungen zulässig sind. Sie können solche Strukturen auf allen oder einem Teil der Parkplatzareale mit weniger als 15 Parkplätzen für grundsätzlich zonenkonform erklären.[^57]
 
 <sup>3</sup> Solaranlagen auf Kultur- und Naturdenkmälern von kantonaler oder nationaler Bedeutung bedürfen stets einer Baubewilligung. Sie dürfen solche Denkmäler nicht wesentlich beeinträchtigen.
 
@@ -333,15 +349,15 @@ Das kantonale Recht kann:
 
 <sup>1</sup> Land ist erschlossen, wenn die für die betreffende Nutzung hinreichende Zufahrt besteht und die erforderlichen Wasser-, Energie- sowie Abwasserleitungen so nahe heranführen, dass ein Anschluss ohne erheblichen Aufwand möglich ist.
 
-<sup>2</sup> Das Gemeinwesen hat die Bauzonen innerhalb der im Erschliessungsprogramm vorgesehenen Frist zu erschliessen; es kann die Erschliessung bei Bedarf etappieren. Das kantonale Recht regelt die Beiträge der Grundeigentümer.[^47]
+<sup>2</sup> Das Gemeinwesen hat die Bauzonen innerhalb der im Erschliessungsprogramm vorgesehenen Frist zu erschliessen; es kann die Erschliessung bei Bedarf etappieren. Das kantonale Recht regelt die Beiträge der Grundeigentümer.[^58]
 
-<sup>3</sup> Erschliesst das Gemeinwesen Bauzonen nicht fristgerecht, so ist den Grundeigentümern zu gestatten, ihr Land nach den vom Gemeinwesen genehmigten Plänen selber zu erschliessen oder die Erschliessung durch das Gemeinwesen nach den Bestimmungen des kantonalen Rechts zu bevorschussen.[^48]
+<sup>3</sup> Erschliesst das Gemeinwesen Bauzonen nicht fristgerecht, so ist den Grundeigentümern zu gestatten, ihr Land nach den vom Gemeinwesen genehmigten Plänen selber zu erschliessen oder die Erschliessung durch das Gemeinwesen nach den Bestimmungen des kantonalen Rechts zu bevorschussen.[^59]
 
 ###### Art. 20 Landumlegung
 
 Die Landumlegung kann von Amtes wegen angeordnet und auch durchgeführt werden, wenn Nutzungspläne dies erfordern.
 
-### 2. Abschnitt: Wirkungen
+### 2. Abschnitt: Allgemeine Wirkungen[^60]
 
 ###### Art. 21 Verbindlichkeit und Anpassung
 
@@ -366,14 +382,65 @@ Voraussetzung einer Bewilligung ist, dass:
 
 Ausnahmen innerhalb der Bauzonen regelt das kantonale Recht.
 
-###### Art. 24[^49] Ausnahmen für Bauten und Anlagen ausserhalb der Bauzonen
+### 2a. Abschnitt: Ausnahmebewilligungen ausserhalb der Bauzonen[^61]
+
+###### Art. 24[^62] Standortgebundene Bauten und Anlagen[^63]
+
+<sup>1</sup>
 
 Abweichend von Artikel 22 Absatz 2 Buchstabe a können Bewilligungen erteilt werden, Bauten und Anlagen zu errichten oder ihren Zweck zu ändern, wenn:
 
 - a. der Zweck der Bauten und Anlagen einen Standort ausserhalb der Bauzonen erfordert; und
 - b. keine überwiegenden Interessen entgegenstehen.
 
-###### Art. 24a[^50] Zweckänderungen ohne bauliche Massnahmen ausserhalb der Bauzonen
+<sup>2</sup> Der Bundesrat kann energetische Sanierungen für zulässig erklären, die keine Grundlage in einer anderen Bestimmung finden.[^64]
+
+###### Art. 24<sup>bis</sup>[^65] Bündelung von Infrastrukturanlagen und Mobilfunkanlagen
+
+<sup>1</sup> Infrastrukturanlagen sind soweit möglich zu bündeln. Der Bundesrat legt fest, unter welchen Voraussetzungen Mobilfunkanlagen auf bestehenden oder neuen Infrastrukturanlagen als standortgebunden gelten, unter Vorbehalt von Artikel 24 Absatz 1 Buchstabe b.
+
+<sup>2</sup> Mobilfunkanlagen können ausserhalb der Bauzonen bewilligt werden, sofern ein Standort ausserhalb der Bauzonen aufgrund einer umfassenden Interessenabwägung wesentlich vorteilhafter ist als ein Standort innerhalb der Bauzonen.
+
+<sup>3</sup> Anpassungen, Erneuerungen und Erweiterungen bestehender Mobilfunkanlagen ausserhalb der Bauzone gelten als standortgebunden.
+
+###### Art. 24<sup>ter</sup>[^66] Solaranlagen nicht von nationalem Interesse
+
+<sup>1</sup>
+
+Solaranlagen, die nicht von nationalem Interesse sind und die sich auf freien Flächen ausserhalb der Bauzone und ausserhalb der landwirtschaftlichen Nutzfläche befinden, gelten als standortgebunden, wenn:
+
+- a. sie in wenig empfindlichen oder in bereits mit anderen Bauten und Anlagen belasteten Gebieten gebaut werden; und
+- b. der Aufwand für die Erschliessung der betroffenen Grundstücke und für den Anschluss der Anlagen ans Stromnetz im Verhältnis zur Leistung der Anlage angemessen ist.
+
+<sup>2</sup>
+
+Solaranlagen, die sich innerhalb von landwirtschaftlichen Nutzflächen befinden, gelten als standortgebunden, wenn sie:
+
+- a. neben der Stromproduktion die landwirtschaftlichen Interessen nicht beeinträchtigen und Vorteile für die landwirtschaftliche Produktion bewirken; oder
+- b. landwirtschaftlichen Versuchs- und Forschungszwecken dienen.
+
+<sup>3</sup> Die Anlagen müssen bei endgültiger Ausserbetriebnahme zurückgebaut werden und die Ausgangslage muss wiederhergestellt werden.
+
+<sup>4</sup> Der Bundesrat regelt unter Berücksichtigung des Zubaubedarfs nach Artikel 2 des Energiegesetzes vom 30. September 2016[^67] die Einzelheiten, insbesondere auch zur finanziellen Sicherstellung der Massnahmen nach Absatz 3.
+
+###### Art. 24<sup>quater</sup>[^68] Weitere Bauten und Anlagen zur Nutzung erneuerbarer Energien
+
+<sup>1</sup> Anlagen zur Nutzung der Energie aus Biomasse sowie Anlagen zur Umwandlung von erneuerbarer Energie in Wasserstoff, Methan oder andere synthetische Kohlenwasserstoffe sind auch ausserhalb der Bauzonen zuzulassen, soweit dies für eine sichere Versorgung mit erneuerbarer Energie als zweckmässig erscheint.
+
+<sup>2</sup>
+
+Der Bundesrat regelt, unter welchen Voraussetzungen solche Anlagen in wenig empfindlichen oder in vorbelasteten Gebieten standortgebunden sind. Er legt dabei besonderes Gewicht auf:
+
+- a. die bestehende Erschliessung, insbesondere auf bestehende Gasanschlüsse: bei Anlagen zur Nutzung von Energie aus Biomasse;
+- b. die örtliche Nähe zu einer Anlage zur Produktion von erneuerbarer Elektrizität: bei Anlagen zur Umwandlung von erneuerbarer Energie in Wasserstoff oder Kohlenwasserstoffe.
+
+<sup>3</sup> Er kann festlegen, ab welcher Grösse und Bedeutung für die Bauten und Anlagen eine Planungspflicht besteht.
+
+###### Art. 24<sup>quinquies</sup>[^69] Bauten und Anlagen für thermische Netze
+
+Thermische Netze, die für die Reduktion des Verbrauchs nicht erneuerbarer Energien einen Beitrag erbringen, können wenn nötig ausserhalb der Bauzonen bewilligt werden. Der Bundesrat regelt die Einzelheiten.
+
+###### Art. 24a[^70] Zweckänderungen ohne bauliche Massnahmen ausserhalb der Bauzonen
 
 <sup>1</sup>
 
@@ -384,17 +451,17 @@ Erfordert die Änderung des Zwecks einer Baute oder Anlage ausserhalb der Bauzon
 
 <sup>2</sup> Die Ausnahmebewilligung ist unter dem Vorbehalt zu erteilen, dass bei veränderten Verhältnissen von Amtes wegen neu verfügt wird.
 
-###### Art. 24b[^51] Nichtlandwirtschaftliche Nebenbetriebe ausserhalb der Bauzonen
+###### Art. 24b[^71] Nichtlandwirtschaftliche Nebenbetriebe ausserhalb der Bauzonen
 
-<sup>1</sup> Können landwirtschaftliche Gewerbe im Sinne des Bundesgesetzes vom 4. Oktober 1991[^52] über das bäuerliche Bodenrecht ohne ein Zusatzeinkommen nicht weiter bestehen, so können bauliche Massnahmen zur Einrichtung eines betriebsnahen nichtlandwirtschaftlichen Nebenbetriebs in bestehenden Bauten und Anlagen bewilligt werden.[^53] Die Anforderung nach Artikel 24 Buchstabe a muss nicht erfüllt sein.
+<sup>1</sup> Können landwirtschaftliche Gewerbe im Sinne des Bundesgesetzes vom 4. Oktober 1991[^72] über das bäuerliche Bodenrecht ohne ein Zusatzeinkommen nicht weiter bestehen, so können bauliche Massnahmen zur Einrichtung eines betriebsnahen nichtlandwirtschaftlichen Nebenbetriebs in bestehenden Bauten und Anlagen bewilligt werden.[^73] Die Anforderung nach Artikel 24 Buchstabe a muss nicht erfüllt sein.
 
-<sup>1bis</sup> Unabhängig vom Erfordernis eines Zusatzeinkommens können Nebenbetriebe mit einem engen sachlichen Bezug zum landwirtschaftlichen Gewerbe bewilligt werden; dafür können massvolle Erweiterungen zugelassen werden, sofern in den bestehenden Bauten und Anlagen kein oder zu wenig Raum zur Verfügung steht.[^54]
+<sup>1bis</sup> Unabhängig vom Erfordernis eines Zusatzeinkommens können Nebenbetriebe mit einem engen sachlichen Bezug zum landwirtschaftlichen Gewerbe bewilligt werden; dafür können massvolle Erweiterungen zugelassen werden, sofern in den bestehenden Bauten und Anlagen kein oder zu wenig Raum zur Verfügung steht.[^74]
 
-<sup>1ter</sup> Bei temporären Betriebszentren können bauliche Massnahmen nur in den bestehenden Bauten und Anlagen und nur für gastwirtschaftliche Nebenbetriebe bewilligt werden.[^55]
+<sup>1ter</sup> Bei temporären Betriebszentren können bauliche Massnahmen nur in den bestehenden Bauten und Anlagen und nur für gastwirtschaftliche Nebenbetriebe bewilligt werden.[^75]
 
-<sup>1quater</sup> Um Wettbewerbsverzerrungen zu vermeiden, müssen nichtlandwirtschaftliche Nebenbetriebe den gleichen gesetzlichen Anforderungen und Rahmenbedingungen genügen wie Gewerbebetriebe in vergleichbaren Situationen in den Bauzonen.[^56]
+<sup>1quater</sup> Um Wettbewerbsverzerrungen zu vermeiden, müssen nichtlandwirtschaftliche Nebenbetriebe den gleichen gesetzlichen Anforderungen und Rahmenbedingungen genügen wie Gewerbebetriebe in vergleichbaren Situationen in den Bauzonen.[^76]
 
-<sup>2</sup> Der Nebenbetrieb darf nur vom Bewirtschafter oder von der Bewirtschafterin des landwirtschaftlichen Gewerbes beziehungsweise von der Lebenspartnerin oder dem Lebenspartner geführt werden. Personal, das überwiegend oder ausschliesslich für den Nebenbetrieb tätig ist, darf nur für Nebenbetriebe nach Absatz 1<sup>bis</sup> angestellt werden. In jedem Fall muss die in diesem Betriebsteil anfallende Arbeit zum überwiegenden Teil durch die Bewirtschafterfamilie geleistet werden.[^57]
+<sup>2</sup> Der Nebenbetrieb darf nur vom Bewirtschafter oder von der Bewirtschafterin des landwirtschaftlichen Gewerbes beziehungsweise von der Lebenspartnerin oder dem Lebenspartner geführt werden. Personal, das überwiegend oder ausschliesslich für den Nebenbetrieb tätig ist, darf nur für Nebenbetriebe nach Absatz 1<sup>bis</sup> angestellt werden. In jedem Fall muss die in diesem Betriebsteil anfallende Arbeit zum überwiegenden Teil durch die Bewirtschafterfamilie geleistet werden.[^77]
 
 <sup>3</sup> Die Existenz des Nebenbetriebs ist im Grundbuch anzumerken.
 
@@ -402,42 +469,64 @@ Erfordert die Änderung des Zwecks einer Baute oder Anlage ausserhalb der Bauzon
 
 <sup>5</sup> Die Bestimmungen des Bundesgesetzes vom 4. Oktober 1991 über das bäuerliche Bodenrecht betreffend die nichtlandwirtschaftlichen Nebengewerbe finden auf die Nebenbetriebe keine Anwendung.
 
-###### Art. 24c[^58] Bestehende zonenwidrige Bauten und Anlagen ausserhalb der Bauzonen
+###### Art. 24c[^78] Altrechtliche Bauten und Anlagen[^79]
 
 <sup>1</sup> Bestimmungsgemäss nutzbare Bauten und Anlagen ausserhalb der Bauzonen, die nicht mehr zonenkonform sind, werden in ihrem Bestand grundsätzlich geschützt.
 
-<sup>2</sup> Solche Bauten und Anlagen können mit Bewilligung der zuständigen Behörde erneuert, teilweise geändert, massvoll erweitert oder wiederaufgebaut werden, sofern sie rechtmässig erstellt oder geändert worden sind.[^59]
+<sup>2</sup> Solche Bauten und Anlagen können mit Bewilligung der zuständigen Behörde erneuert, teilweise geändert, massvoll erweitert oder wiederaufgebaut werden, sofern sie rechtmässig erstellt oder geändert worden sind.[^80]
 
-<sup>3</sup> Dies gilt auch für landwirtschaftliche Wohnbauten sowie angebaute Ökonomiebauten, die rechtmässig erstellt oder geändert worden sind, bevor das betreffende Grundstück Bestandteil des Nichtbaugebietes im Sinne des Bundesrechts wurde. Der Bundesrat erlässt Vorschriften, um negative Auswirkungen auf die Landwirtschaft zu vermeiden.[^60]
+<sup>3</sup> Dies gilt auch für landwirtschaftliche Wohnbauten sowie angebaute Ökonomiebauten, die rechtmässig erstellt oder geändert worden sind, bevor das betreffende Grundstück Bestandteil des Nichtbaugebietes im Sinne des Bundesrechts wurde. Der Bundesrat erlässt Vorschriften, um negative Auswirkungen auf die Landwirtschaft zu vermeiden.[^81]
 
-<sup>4</sup> Veränderungen am äusseren Erscheinungsbild müssen für eine zeitgemässe Wohnnutzung oder eine energetische Sanierung nötig oder darauf ausgerichtet sein, die Einpassung in die Landschaft zu verbessern.[^61]
+<sup>4</sup> Veränderungen am äusseren Erscheinungsbild müssen für eine zeitgemässe Wohnnutzung oder eine energetische Sanierung nötig oder darauf ausgerichtet sein, die Einpassung in die Landschaft zu verbessern.[^82]
 
-<sup>5</sup> In jedem Fall bleibt die Vereinbarkeit mit den wichtigen Anliegen der Raumplanung vorbehalten.[^62]
+<sup>5</sup> In jedem Fall bleibt die Vereinbarkeit mit den wichtigen Anliegen der Raumplanung vorbehalten.[^83]
 
-###### Art. 24d[^63] Landwirtschaftsfremde Wohnnutzung und schützenswerte Bauten und Anlagen[^64]
+###### Art. 24c<sup>bis</sup>[^84] Bauten in Streusiedlungsgebieten
 
-<sup>1</sup> In landwirtschaftlichen Wohnbauten, die in ihrer Substanz erhalten sind, können landwirtschaftsfremde Wohnnutzungen zugelassen werden.[^65]
+<sup>1</sup>
 
-<sup>1bis</sup> …[^66]
+In Gebieten mit traditioneller Streubauweise, die im kantonalen Richtplan räumlich festgelegt sind und in denen die Dauerbesiedlung im Hinblick auf die anzustrebende räumliche Entwicklung gestärkt werden soll, können die Kantone bewilligen:
+
+- a. die Änderung der Nutzung bestehender Bauten, die Wohnungen enthalten, zu landwirtschaftsfremden Wohnzwecken, wenn sie nach der Änderung ganzjährig bewohnt werden;
+- b. die Änderung der Nutzung bestehender Bauten oder Gebäudekomplexe, die Wohnungen enthalten, zu Zwecken des örtlichen Kleingewerbes; als örtliches Kleingewerbe gelten insbesondere Käsereien, holzverarbeitende Betriebe, mechanische Werkstätten, Schlossereien, Detailhandelsläden, Wirtshäuser; der Gewerbeteil darf in der Regel nicht mehr als die Hälfte der Baute oder des Gebäudekomplexes beanspruchen.
 
 <sup>2</sup>
 
-Die vollständige Zweckänderung von als schützenswert anerkannten Bauten und Anlagen kann zugelassen werden, wenn:[^67]
+Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn:
+
+- a. die Baute für den bisherigen zonenkonformen oder standortgebundenen Zweck nicht mehr benötigt wird oder sichergestellt wird, dass sie zu diesem Zweck erhalten bleibt;
+- b. die neue Nutzung keine Ersatzbaute zur Folge hat, die nicht notwendig ist;
+- c. die äussere Erscheinung und die bauliche Grundstruktur im Wesentlichen unverändert bleiben;
+- d. höchstens eine geringfügige Erweiterung der bestehenden Erschliessung notwendig ist und sämtliche Infrastrukturkosten, die im Zusammenhang mit der bewilligten Nutzung anfallen, auf die Eigentümerin oder den Eigentümer überwälzt werden;
+- e. die landwirtschaftliche Bewirtschaftung der umliegenden Grundstücke nicht gefährdet ist; und
+- f. keine überwiegenden Interessen entgegenstehen.
+
+<sup>3</sup> Für Bauten, die am 1. Januar 1980 ganzjährig bewohnt waren und die nach Artikel 24*c* in ihrem Bestand geschützt sind, kann in Streusiedlungsgebieten nach Absatz 1 eine Zufahrt bewilligt werden, sofern sie ganzjährig bewohnt werden. Die Zufahrt ist baulich auf das Minimum zu beschränken und darf den Boden nicht versiegeln. In steilen Lagen kann aus Sicherheitsgründen auf der ganzen Strecke oder auf Teilabschnitten ein versiegelter Bodenbelag bewilligt werden.
+
+###### Art. 24d[^85] Landwirtschaftsfremde Wohnnutzung und schützenswerte Bauten und Anlagen[^86]
+
+<sup>1</sup> In landwirtschaftlichen Wohnbauten, die in ihrer Substanz erhalten sind, können landwirtschaftsfremde Wohnnutzungen zugelassen werden.[^87]
+
+<sup>1bis</sup> …[^88]
+
+<sup>2</sup>
+
+Die vollständige Zweckänderung von als schützenswert anerkannten Bauten und Anlagen kann zugelassen werden, wenn:[^89]
 
 - a. diese von der zuständigen Behörde unter Schutz gestellt worden sind; und
 - b. ihre dauernde Erhaltung nicht anders sichergestellt werden kann.
 
 <sup>3</sup>
 
-Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn:[^68]
+Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn:[^90]
 
 - a. die Baute oder Anlage für den bisherigen Zweck nicht mehr benötigt wird, für die vorgesehene Nutzung geeignet ist und keine Ersatzbaute zur Folge hat, die nicht notwendig ist;
-- b. die äussere Erscheinung und die bauliche Grundstruktur im Wesentlichen unverändert bleiben;
+- b.[^91] die äussere Erscheinung, die bauliche Grundstruktur und die Umgebung in ihren wesentlichen Merkmalen erhalten bleiben;
 - c. höchstens eine geringfügige Erweiterung der bestehenden Erschliessung notwendig ist und sämtliche Infrastrukturkosten, die im Zusammenhang mit der vollständigen Zweckänderung der Bauten und Anlagen anfallen, auf deren Eigentümer überwälzt werden;
 - d. die landwirtschaftliche Bewirtschaftung des umliegenden Grundstücks nicht gefährdet ist;
 - e. keine überwiegenden Interessen entgegenstehen.
 
-###### Art. 24e[^69] Hobbymässige Tierhaltung
+###### Art. 24e[^92] Hobbymässige Tierhaltung
 
 <sup>1</sup> Bauliche Massnahmen werden bewilligt in unbewohnten Gebäuden oder Gebäudeteilen, die in ihrer Substanz erhalten sind, wenn sie Bewohnern oder Bewohnerinnen einer nahe gelegenen Wohnbaute zur hobbymässigen Tierhaltung dienen und eine tierfreundliche Haltung gewährleisten.
 
@@ -449,7 +538,7 @@ Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn:[^68]
 
 <sup>5</sup> Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn die Voraussetzungen von Artikel 24*d* Absatz 3 erfüllt sind.
 
-<sup>6</sup> Der Bundesrat regelt die Einzelheiten. Er legt namentlich fest, in welchem Verhältnis die Änderungsmöglichkeiten nach diesem Artikel zu denjenigen nach Artikel 24*c* und nach Artikel 24*d* Absatz 1 stehen.
+<sup>6</sup> Der Bundesrat regelt die Einzelheiten. Er legt namentlich fest, in welchem Verhältnis die Änderungsmöglichkeiten nach diesem Artikel zu denjenigen nach Artikel 24*c* stehen. Er kann vorsehen, dass die hobbymässige Kleintierhaltung nicht als Erweiterung der Wohnnutzung gilt und dass kleine Nebenbauten, die durch höhere Gewalt zerstört worden sind, wiederaufgebaut werden dürfen.[^93]
 
 ### 3. Abschnitt: Zuständigkeit und Verfahren
 
@@ -457,11 +546,15 @@ Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn:[^68]
 
 <sup>1</sup> Die Kantone ordnen Zuständigkeiten und Verfahren.
 
-<sup>1bis</sup> Sie legen für alle Verfahren zur Errichtung, Änderung oder Zweckänderung von Bauten und Anlagen Fristen und deren Wirkungen fest.[^70]
+<sup>1bis</sup> Sie legen für alle Verfahren zur Errichtung, Änderung oder Zweckänderung von Bauten und Anlagen Fristen und deren Wirkungen fest.[^94]
 
-<sup>2</sup> Die zuständige kantonale Behörde entscheidet bei allen Bauvorhaben ausserhalb der Bauzonen, ob sie zonenkonform sind oder ob für sie eine Ausnahmebewilligung erteilt werden kann.[^71]
+<sup>2</sup> Die zuständige kantonale Behörde entscheidet bei allen Bauvorhaben ausserhalb der Bauzonen, ob sie zonenkonform sind oder ob für sie eine Ausnahmebewilligung erteilt werden kann.[^95]
 
-###### Art. 25a[^72] Grundsätze der Koordination
+<sup>3 und <sup>4</sup></sup> ...[^96]
+
+<sup>5</sup> Der Anspruch auf Wiederherstellung des rechtmässigen Zustands verjährt nach 30 Jahren. Die Frist ist gewahrt, wenn die zuständige Behörde vor Ablauf der Frist erstmals einschreitet. Keine Verjährung tritt ein, wenn Polizeigüter, insbesondere die öffentliche Ordnung, Ruhe, Sicherheit oder Gesundheit, gefährdet sind.[^97]
+
+###### Art. 25a[^98] Grundsätze der Koordination
 
 <sup>1</sup> Erfordert die Errichtung oder die Änderung einer Baute oder Anlage Verfügungen mehrerer Behörden, so ist eine Behörde zu bezeichnen, die für ausreichende Koordination sorgt.
 
@@ -492,19 +585,19 @@ Die für die Koordination verantwortliche Behörde:
 
 <sup>2</sup> Planungszonen dürfen für längstens fünf Jahre bestimmt werden; das kantonale Recht kann eine Verlängerung vorsehen.
 
-###### Art. 27a[^73] Einschränkende Bestimmungen der Kantone zum Bauen ausserhalb der Bauzonen
+###### Art. 27a[^99] Einschränkende Bestimmungen der Kantone zum Bauen ausserhalb der Bauzonen
 
-Auf dem Weg der kantonalen Gesetzgebung können einschränkende Bestimmungen erlassen werden zu den Artikeln 16*a* Absatz 2, 24*b*, 24*c* und 24*d*.
+Das kantonale Recht kann einschränkende Bestimmungen zu den Artikeln 16*a*Absatz 2, 24*b*, 24*c*, 24*d* und 24*e* vorsehen.
 
 # 3. Titel: Bundesbeiträge
 
-###### Art. 28[^74]
+###### Art. 28[^100]
 
 ###### Art. 29 Beiträge an Entschädigungen für Schutzmassnahmen
 
 Der Bund kann an Entschädigungen für besonders bedeutsame Schutzmassnahmen nach Artikel 17 Beiträge leisten.
 
-###### Art. 29a[^75] Beiträge an Projekte
+###### Art. 29a[^101] Beiträge an Projekte
 
 <sup>1</sup> Der Bund kann in Zusammenarbeit mit den Kantonen, Städten und Gemeinden Projekte fördern, die nachhaltig der Verbesserung der Wohnqualität und des gesellschaftlichen Zusammenhalts in Wohngebieten dienen.
 
@@ -522,7 +615,7 @@ Die Kantone bezeichnen eine Fachstelle für Raumplanung.
 
 ###### Art. 32 Fachstelle des Bundes
 
-Fachstelle des Bundes ist das Bundesamt für Raumentwicklung[^76].
+Fachstelle des Bundes ist das Bundesamt für Raumentwicklung[^102].
 
 # 5. Titel: Rechtsschutz
 
@@ -536,12 +629,12 @@ Fachstelle des Bundes ist das Bundesamt für Raumentwicklung[^76].
 
 Es gewährleistet:
 
-- a.[^77] die Legitimation mindestens im gleichen Umfang wie für die Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht;
+- a.[^103] die Legitimation mindestens im gleichen Umfang wie für die Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht;
 - b. die volle Überprüfung durch wenigstens eine Beschwerdebehörde.
 
-<sup>4</sup> Für die Anfechtung von Verfügungen kantonaler Behörden, auf welche Artikel 25*a* Absatz 1 Anwendung findet, sind einheitliche Rechtsmittelinstanzen vorzusehen.[^78]
+<sup>4</sup> Für die Anfechtung von Verfügungen kantonaler Behörden, auf welche Artikel 25*a* Absatz 1 Anwendung findet, sind einheitliche Rechtsmittelinstanzen vorzusehen.[^104]
 
-###### Art. 34[^79] Bundesrecht
+###### Art. 34[^105] Bundesrecht
 
 <sup>1</sup> Für die Rechtsmittel an Bundesbehörden gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
 
@@ -551,30 +644,30 @@ Kantone und Gemeinden sind zur Beschwerde berechtigt gegen Entscheide letzter ka
 
 - a. Entschädigungen als Folge von Eigentumsbeschränkungen (Art. 5);
 - b. die Zonenkonformität von Bauten und Anlagen ausserhalb der Bauzonen;
-- c. Bewilligungen im Sinne der Artikel 24–24*d*[^80] und 37*a*.[^81]
+- c. Bewilligungen im Sinne der Artikel 24–24*d*[^106] und 37*a*.[^107]
 
-<sup>3</sup> Das Bundesamt für Landwirtschaft ist zur Beschwerde berechtigt gegen Entscheide über Vorhaben, die Fruchtfolgeflächen beanspruchen.[^82]
+<sup>3</sup> Das Bundesamt für Landwirtschaft ist zur Beschwerde berechtigt gegen Entscheide über Vorhaben, die Fruchtfolgeflächen beanspruchen.[^108]
 
 # 6. Titel: Schlussbestimmungen
 
-###### Art. 35 Fristen für Nutzungspläne[^83]
+###### Art. 35 Fristen für Nutzungspläne[^109]
 
 <sup>1</sup>
 
 Die Kantone sorgen dafür, dass:
 
-- a.[^84] …
+- a.[^110] …
 - b. die Nutzungspläne rechtzeitig erstellt werden, spätestens jedoch acht Jahre nach Inkrafttreten dieses Gesetzes vorliegen.
 
-<sup>2</sup> …[^85]
+<sup>2</sup> …[^111]
 
-<sup>3</sup> Nutzungspläne, die beim Inkrafttreten dieses Gesetzes gültig sind, bleiben nach kantonalem Recht in Kraft bis zur Genehmigung durch die zuständige Behörde.[^86]
+<sup>3</sup> Nutzungspläne, die beim Inkrafttreten dieses Gesetzes gültig sind, bleiben nach kantonalem Recht in Kraft bis zur Genehmigung durch die zuständige Behörde.[^112]
 
 ###### Art. 36 Einführende Massnahmen der Kantone
 
 <sup>1</sup> Die Kantone erlassen die für die Anwendung dieses Gesetzes nötigen Vorschriften.
 
-<sup>2</sup> Solange das kantonale Recht keine anderen Behörden bezeichnet, sind die Kantonsregierungen ermächtigt, vorläufige Regelungen zu treffen, insbesondere Planungszonen (Art. 27) zu bestimmen und einschränkende Bestimmungen zum Bauen ausserhalb der Bauzonen (Art. 27*a*) zu erlassen.[^87]
+<sup>2</sup> Solange das kantonale Recht keine anderen Behörden bezeichnet, sind die Kantonsregierungen ermächtigt, vorläufige Regelungen zu treffen, insbesondere Planungszonen (Art. 27) zu bestimmen und einschränkende Bestimmungen zum Bauen ausserhalb der Bauzonen (Art. 27*a*) zu erlassen.[^113]
 
 <sup>3</sup> Solange keine Bauzonen bestehen und das kantonale Recht nichts anderes vorsieht, gilt das weitgehend überbaute Gebiet als vorläufige Bauzone.
 
@@ -584,17 +677,17 @@ Die Kantone sorgen dafür, dass:
 
 <sup>2</sup> Sobald Nutzungspläne vorliegen, hebt der Bundesrat vorübergehende Nutzungszonen auf.
 
-###### Art. 37a[^88] Zonenfremde gewerbliche Bauten und Anlagen ausserhalb von Bauzonen
+###### Art. 37a[^114] Zonenfremde gewerbliche Bauten und Anlagen ausserhalb von Bauzonen
 
 Der Bundesrat regelt, unter welchen Voraussetzungen Zweckänderungen gewerblich genutzter Bauten und Anlagen zulässig sind, die vor dem 1. Januar 1980 erstellt wurden oder seither als Folge von Änderungen der Nutzungspläne zonenwidrig geworden sind.
 
-###### Art. 38<sup>[^89]</sup> Übergangsbestimmung der Änderung vom 17. Dezember 2010
+###### Art. 38<sup>[^115]</sup> Übergangsbestimmung der Änderung vom 17. Dezember 2010
 
 <sup>1</sup> Die betroffenen Kantone passen ihre Richtpläne innerhalb einer Frist von drei Jahren nach dem Inkrafttreten dieser Änderung an deren Anforderungen an und sorgen dafür, dass die betroffenen Gemeinden innerhalb der gleichen Frist geeignete Massnahmen treffen, insbesondere die Festlegung jährlicher Kontingente, die Festlegung von Erstwohnanteilen, die Ausscheidung spezieller Nutzungszonen oder die Erhebung von Lenkungsabgaben.
 
 <sup>2</sup> Nach Ablauf dieser Frist dürfen so lange keine Zweitwohnungen bewilligt werden, bis die Kantone und Gemeinden die nötigen Vorkehrungen getroffen haben.
 
-###### Art. 38a[^90] Übergangsbestimmungen zur Änderung vom 15. Juni 2012
+###### Art. 38a[^116] Übergangsbestimmungen zur Änderung vom 15. Juni 2012
 
 <sup>1</sup> Die Kantone passen innert fünf Jahren nach Inkrafttreten der Änderung vom 15. Juni 2012 ihre Richtpläne an die Anforderungen der Artikel 8 und 8*a* Absatz 1 an.
 
@@ -612,96 +705,122 @@ Der Bundesrat regelt, unter welchen Voraussetzungen Zweckänderungen gewerblich 
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1980[^91]
+Datum des Inkrafttretens: 1. Januar 1980[^117]
 
 [^1]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 965; BBl 1994 III 1075).
-[^2]: [AS 1969 1249, 1972 1481]. Den genannten Bestimmungen entsprechen heute die Art. 41, 75, 108 und 147 der BV vom 18. April 1999 (SR 101).
+[^2]: [AS 1969 1249; 1972 1481]. Den genannten Bestimmungen entsprechen heute die Art. 41, 75, 108 und 147 der BV vom 18. April 1999 (SR 101).
 [^3]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 965; BBl 1994 III 1075).
 [^4]: BBl 1978 I 1006
 [^5]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
 [^6]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
 [^7]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
 [^8]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
-[^9]: Eingefügt durch Anhang Ziff. 3 des BG vom 16. Dez. 2016 (Integration), in Kraft seit 1. Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^9]: Eingefügt durch Anhang Ziff. 3 des BG vom 16. Dez. 2016 (Integration), in Kraft seit 1. Jan. 2019 (AS 2017 6521; 2018 3171; BBl 2013 2397; 2016 2821).
 [^10]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
 [^11]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
 [^12]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
-[^13]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
-[^14]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
-[^15]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
+[^13]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^14]: Zweiter Satz eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^15]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012 (AS 2014 899; BBl 2010 1049). Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
 [^16]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
 [^17]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
-[^18]: Aufgehoben durch Ziff. I des BG vom 15. Juni 2012, mit Wirkung seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
-[^19]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
-[^20]: Eingefügt durch Anhang Ziff. II 5 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^18]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
+[^19]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
+[^20]: Aufgehoben durch Ziff. I des BG vom 15. Juni 2012, mit Wirkung seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
 [^21]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
-[^22]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
-[^23]: Fassung gemäss Anhang Ziff. II 5 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^24]: Eingefügt durch Anhang Ziff. II 5 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^25]: Eingefügt durch Anhang Ziff. II 5 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^26]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
-[^27]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
+[^22]: Eingefügt durch Anhang Ziff. II 5 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^23]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
+[^24]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
+[^25]: Fassung gemäss Anhang Ziff. II 5 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^26]: Eingefügt durch Anhang Ziff. II 5 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^27]: Eingefügt durch Anhang Ziff. II 5 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
 [^28]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
-[^29]: Urspünglich Art. 8 Abs. 2 und 3. Eingefügt durch Ziff. I des BG vom 17. Dez. 2010 (AS 2011 2913; BBl 2007 5765). Aufgehoben durch Art. 24 Ziff. 2 des Zweitwohnungsgesetzes vom 20. März 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5657; BBl 2014 2287).
-[^30]: Eingefügt durch Anhang Ziff. II 5 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^31]: SR 814.01
-[^32]: SR 451
-[^33]: Fassung gemäss Ziff. II 2 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391)
-[^34]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
-[^35]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
-[^36]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
-[^37]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
-[^38]: Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
-[^39]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
-[^40]: Eingefügt durch Ziff. I des BG vom 22. März 2013, in Kraft seit 1. Mai 2014 (AS 2014 905; BBl 2012 6589 6607).
-[^41]: SR 211.412.11
-[^42]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
-[^43]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
-[^44]: Fassung gemäss Ziff. I des BG vom 22. März 2013, in Kraft seit 1. Mai 2014 (AS 2014 905; BBl 2012 6589 6607).
-[^45]: Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
-[^46]: Eingefügt durch Ziff. II des BG vom 22. Juni 2007 (AS 2007 6095; BBl 2006 6337). Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
-[^47]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
-[^48]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. April 1996 (AS 1996 965; BBl 1994 III 1075).
-[^49]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
-[^50]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
-[^51]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
-[^52]: SR 211.412.11
-[^53]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
-[^54]: Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
-[^55]: Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
-[^56]: Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
-[^57]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
-[^58]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
-[^59]: Fassung gemäss Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012 (AS 2012 5535; BBl 2011 7083 7097).
-[^60]: Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012 (AS 2012 5535; BBl 2011 7083 7097).
-[^61]: Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012 (AS 2012 5535; BBl 2011 7083 7097).
-[^62]: Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012 (AS 2012 5535; BBl 2011 7083 7097).
-[^63]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
-[^64]: Fassung gemäss Ziff. I des BG vom 22. März 2013, in Kraft seit 1. Mai 2014 (AS 2014 905; BBl 2012 6589 6607).
-[^65]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
-[^66]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2007 3637; BBl 2005 7097). Aufgehoben durch Ziff. I des BG vom 22. März 2013, mit Wirkung seit 1. Mai 2014 (AS 2014 905; BBl 2012 6589 6607).
-[^67]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
-[^68]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
-[^69]: Eingefügt durch Ziff. I des BG vom 22. März 2013, in Kraft seit 1. Mai 2014 (AS 2014 905; BBl 2012 6589 6607).
-[^70]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1995 (AS 1996 965; BBl 1994 III 1075). Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
-[^71]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
-[^72]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 965; BBl 1994 III 1075).
-[^73]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2007 3637; BBl 2005 7097). Fassung gemäss Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012 (AS 2012 5535; BBl 2011 7083 7097).
-[^74]: Aufgehoben durch Ziff. I des BG vom 13. Dez. 2002, mit Wirkung seit 1. Juni 2003 (AS 2003 1021; BBl 2002 6965).
-[^75]: Eingefügt durch Anhang Ziff. 3 des BG vom 16. Dez. 2016 (Integration), in Kraft seit 1. Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^76]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 17. Mai 2000.
-[^77]: Fassung gemäss Anhang Ziff. 64 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^78]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 965; BBl 1994 III 1075).
-[^79]: Fassung gemäss Anhang Ziff. 64 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^80]: Heute: Art. 24–24e.
-[^81]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
-[^82]: Eingefügt durch Anhang Ziff. 5 des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^83]: Fassung gemäss Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^84]: Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^85]: Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^86]: Fassung gemäss Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^29]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
+[^30]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
+[^31]: Urspünglich Art. 8 Abs. 2 und 3. Eingefügt durch Ziff. I des BG vom 17. Dez. 2010 (AS 2011 2913; BBl 2007 5765). Aufgehoben durch Art. 24 Ziff. 2 des Zweitwohnungsgesetzes vom 20. März 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5657; BBl 2014 2287).
+[^32]: Eingefügt durch Anhang Ziff. II 5 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^33]: SR 814.01
+[^34]: SR 451
+[^35]: Fassung gemäss Ziff. II 2 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351, 5391)
+[^36]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
+[^37]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^38]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
+[^39]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
+[^40]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^41]: SR 814.01
+[^42]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^43]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
+[^44]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2007 3637; BBl 2005 7097). Fassung gemäss Ziff. III des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; 2025 636; BBl 2021 1666).
+[^45]: Zweiter Satz eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^46]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
+[^47]: Eingefügt durch Ziff. I des BG vom 22. März 2013, in Kraft seit 1. Mai 2014 (AS 2014 905; BBl 2012 6589, 6607).
+[^48]: SR 211.412.11
+[^49]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
+[^50]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
+[^51]: Fassung gemäss Ziff. I des BG vom 22. März 2013, in Kraft seit 1. Mai 2014 (AS 2014 905; BBl 2012 6589, 6607).
+[^52]: Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
+[^53]: Eingefügt durch Ziff. II des BG vom 22. Juni 2007 (AS 2007 6095; BBl 2006 6337). Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
+[^54]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^55]: Fassung gemäss Ziff. III des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; 2025 636; BBl 2021 1666).
+[^56]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^57]: Eingefügt durch Ziff. III des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; 2025 636; BBl 2021 1666).
+[^58]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
+[^59]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. April 1996 (AS 1996 965; BBl 1994 III 1075).
+[^60]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^61]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^62]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
+[^63]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^64]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^65]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^66]: Ursprünglich Art. 24bis. Eingefügt durch Ziff. III des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; 2025 636; BBl 2021 1666).
+[^67]: SR 730.0
+[^68]: Ursprünglich Art. 24ter. Eingefügt durch Ziff. III des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; 2025 636; BBl 2021 1666).
+[^69]: Eingefügt durch Ziff. I und II des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^70]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
+[^71]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
+[^72]: SR 211.412.11
+[^73]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
+[^74]: Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
+[^75]: Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
+[^76]: Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
+[^77]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
+[^78]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
+[^79]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^80]: Fassung gemäss Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012 (AS 2012 5535; BBl 2011 7083, 7097).
+[^81]: Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012 (AS 2012 5535; BBl 2011 7083, 7097).
+[^82]: Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012 (AS 2012 5535; BBl 2011 7083, 7097).
+[^83]: Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012 (AS 2012 5535; BBl 2011 7083, 7097).
+[^84]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^85]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
+[^86]: Fassung gemäss Ziff. I des BG vom 22. März 2013, in Kraft seit 1. Mai 2014 (AS 2014 905; BBl 2012 6589, 6607).
 [^87]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
-[^88]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
-[^89]: AS 2011 2913; BBl 2007 5765. Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
-[^90]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
-[^91]: BRB vom 14. Nov. 1979
+[^88]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2007 3637; BBl 2005 7097). Aufgehoben durch Ziff. I des BG vom 22. März 2013, mit Wirkung seit 1. Mai 2014 (AS 2014 905; BBl 2012 6589, 6607).
+[^89]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
+[^90]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
+[^91]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^92]: Eingefügt durch Ziff. I des BG vom 22. März 2013, in Kraft seit 1. Mai 2014 (AS 2014 905; BBl 2012 6589, 6607).
+[^93]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^94]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1995 (AS 1996 965; BBl 1994 III 1075). Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
+[^95]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
+[^96]: Treten am 1. Juli 2026 in Kraft (AS 2025 640; BBl 2018 7443).
+[^97]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^98]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 965; BBl 1994 III 1075).
+[^99]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2007 3637; BBl 2005 7097). Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 (AS 2025 640; BBl 2018 7443).
+[^100]: Aufgehoben durch Ziff. I des BG vom 13. Dez. 2002, mit Wirkung seit 1. Juni 2003 (AS 2003 1021; BBl 2002 6965).
+[^101]: Eingefügt durch Anhang Ziff. 3 des BG vom 16. Dez. 2016 (Integration), in Kraft seit 1. Jan. 2019 (AS 2017 6521; 2018 3171; BBl 2013 2397; 2016 2821).
+[^102]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 17. Mai 2000.
+[^103]: Fassung gemäss Anhang Ziff. 64 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197, 1069; BBl 2001 4202).
+[^104]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 965; BBl 1994 III 1075).
+[^105]: Fassung gemäss Anhang Ziff. 64 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^106]: Heute: Art. 24–24e.
+[^107]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
+[^108]: Eingefügt durch Anhang Ziff. 5 des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3463, 3863; BBl 2012 2075).
+[^109]: Fassung gemäss Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^110]: Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^111]: Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^112]: Fassung gemäss Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^113]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097).
+[^114]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513).
+[^115]: AS 2011 2913; BBl 2007 5765. Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
+[^116]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049).
+[^117]: BRB vom 14. Nov. 1979

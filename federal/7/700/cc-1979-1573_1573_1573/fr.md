@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
 title: "Loi fédérale du 22 juin 1979 sur l'aménagement du territoire (Loi sur l'aménagement du territoire, LAT)"
 short: "LAT"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20190101-fr-xml-15.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20260101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’aménagement du territoire
 
 (Loi sur l’aménagement du territoire, LAT)[^1]
 
-du 22 juin 1979 (État le 1<sup>er</sup> janvier 2019)
+du 22 juin 1979 (État le 1<sup>er</sup> janvier 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -84,6 +84,8 @@ Il importe de déterminer selon des critères rationnels l’implantation des co
 - b. de faciliter l’accès de la population aux établissements tels qu’écoles, centres de loisirs et services publics;
 - c. d’éviter ou de maintenir dans leur ensemble à un minimum les effets défavorables qu’exercent de telles implantations sur le milieu naturel, la population et l’économie.
 
+<sup>5</sup> Les utilisations du sous-sol, notamment des eaux souterraines, des matières premières, des énergies et des espaces constructibles, doivent être coordonnées entre elles à un stade précoce et avec les utilisations de surface, compte tenu des intérêts en présence.[^13]
+
 ###### Art. 4 Information et participation
 
 <sup>1</sup> Les autorités chargées de l’aménagement du territoire renseignent la population sur les plans dont la présente loi prévoit l’établissement, sur les objectifs qu’ils visent et sur le déroulement de la procédure.
@@ -94,22 +96,22 @@ Il importe de déterminer selon des critères rationnels l’implantation des co
 
 ###### Art. 5 Compensation et indemnisation
 
-<sup>1</sup> Le droit cantonal établit un régime de compensation permettant de tenir compte équitablement des avantages et des inconvénients majeurs qui résultent de mesures d’aménagement.
+<sup>1</sup> Le droit cantonal établit un régime de compensation permettant de tenir compte équitablement des avantages et des inconvénients majeurs qui résultent de mesures d’aménagement. Les exigences minimales sont régies par les al. 1<sup>bis</sup> à 1<sup>sexies</sup>.[^14]
 
-<sup>1bis</sup> Les avantages résultant de mesures d’aménagement sont compensés par une taxe d’au moins 20 %. La compensation est exigible lorsque le bien-fonds est construit ou aliéné. Le droit cantonal conçoit le régime de compensation de façon à compenser au moins les plus-values résultant du classement durable de terrains en zone à bâtir.[^13]
+<sup>1bis</sup> Les avantages résultant du classement durable de terrains en zone à bâtir dans le cadre de mesures d’aménagement sont compensés par une taxe d’au moins 20 %. La compensation est exigible lorsque le bien-fonds est construit ou aliéné.[^15]
 
-<sup>1ter</sup> Le produit de la taxe est utilisé pour financer les mesures prévues à l’al. 2, ou d’autres mesures d’aménagement du territoire prévues à l’art. 3, en particulier aux al. 2, let. a, et 3, let. a<sup>bis</sup>.[^14]
+<sup>1ter</sup> Le produit de la taxe est utilisé pour financer les mesures prévues à l’al. 2, ou d’autres mesures d’aménagement du territoire prévues à l’art. 3, en particulier aux al. 2, let. a, et 3, let. a<sup>bis</sup>.[^16]
 
-<sup>1quater</sup> Lors du calcul de la taxe, le montant qui est utilisé dans un délai approprié pour l’acquisition d’un bâtiment agricole de remplacement destiné à être exploité à titre personnel est déduit de l’avantage résultant d’un classement en zone à bâtir.[^15]
+<sup>1quater</sup> Lors du calcul de la taxe, le montant qui est utilisé dans un délai approprié pour l’acquisition d’un bâtiment agricole de remplacement destiné à être exploité à titre personnel est déduit de l’avantage résultant d’un classement en zone à bâtir.[^17]
 
 <sup>1quinquies</sup>
 
 Le droit cantonal peut prévoir une exemption de la taxe dans les cas suivants:
 
 - a. elle serait due par une collectivité publique;
-- b. son produit escompté serait insuffisant au regard du coût de son prélèvement.[^16]
+- b. son produit escompté serait insuffisant au regard du coût de son prélèvement.[^18]
 
-<sup>1sexies</sup> En cas d’impôt sur les gains immobiliers, la taxe perçue est déduite du gain en tant que partie des impenses.[^17]
+<sup>1sexies</sup> En cas d’impôt sur les gains immobiliers, la taxe perçue est déduite du gain en tant que partie des impenses.[^19]
 
 <sup>2</sup> Une juste indemnité est accordée lorsque des mesures d’aménagement apportent au droit de propriété des restrictions équivalant à une expropriation.
 
@@ -121,26 +123,26 @@ Le droit cantonal peut prévoir une exemption de la taxe dans les cas suivants:
 
 ###### Art. 6 Études de base
 
-<sup>1</sup> …[^18]
+<sup>1</sup> …[^20]
 
 <sup>2</sup>
 
-En vue d’établir leurs plans directeurs, les cantons élaborent des études de base dans lesquelles ils désignent les parties du territoire qui:[^19]
+En vue d’établir leurs plans directeurs, les cantons élaborent des études de base dans lesquelles ils désignent les parties du territoire qui:[^21]
 
 - a. se prêtent à l’agriculture;
 - b. se distinguent par leur beauté ou leur valeur, ont une importance pour le délassement ou exercent une fonction écologique marquante;
-- b<sup>bis</sup>.[^20] se prêtent à la production d’électricité à partir d’énergies renouvelables;
+- b<sup>bis</sup>.[^22] se prêtent à la production d’électricité à partir d’énergies renouvelables;
 - c. sont gravement menacées par des forces naturelles ou par des nuisances.
 
 <sup>3</sup>
 
-De plus, les cantons décrivent dans les études de base l’état et le développement:[^21]
+De plus, les cantons décrivent dans les études de base l’état et le développement:[^23]
 
-- a.[^22] des territoires urbanisés;
-- b.[^23] des transports;
-- b<sup>bis</sup>.[^24] de l’approvisionnement, notamment en électricité issue des énergies renouvelables;
-- b<sup>ter</sup>.[^25] des constructions et installations publiques;
-- c.[^26] des terres agricoles.
+- a.[^24] des territoires urbanisés;
+- b.[^25] des transports;
+- b<sup>bis</sup>.[^26] de l’approvisionnement, notamment en électricité issue des énergies renouvelables;
+- b<sup>ter</sup>.[^27] des constructions et installations publiques;
+- c.[^28] des terres agricoles.
 
 <sup>4</sup> Ils tiennent compte des conceptions et plans sectoriels de la Confédération, des plans directeurs des cantons voisins, ainsi que des programmes de développement régional et des plans d’aménagement régional.
 
@@ -152,7 +154,7 @@ De plus, les cantons décrivent dans les études de base l’état et le dévelo
 
 <sup>3</sup> Les cantons contigus à la frontière nationale s’emploient à collaborer avec les autorités des régions limitrophes des pays voisins lorsque les mesures qu’ils prennent peuvent avoir des effets au-delà de la frontière.
 
-###### Art. 8[^27] Contenu minimal des plans directeurs
+###### Art. 8[^29] Contenu minimal des plans directeurs
 
 <sup>1</sup>
 
@@ -164,7 +166,7 @@ Tous les cantons établissent un plan directeur dans lequel ils précisent au mo
 
 <sup>2</sup> Les projets qui ont des incidences importantes sur le territoire et l’environnement doivent avoir été prévus dans le plan directeur.
 
-###### Art. 8a[^28] Contenu du plan directeur dans le domaine de l’urbanisation
+###### Art. 8a[^30] Contenu du plan directeur dans le domaine de l’urbanisation
 
 <sup>1</sup>
 
@@ -176,9 +178,9 @@ Dans le domaine de l’urbanisation, le plan directeur définit notamment:
 - d. la manière d’assurer la conformité des zones à bâtir aux conditions de l’art. 15;
 - e. la manière de renforcer la requalification urbaine.
 
-<sup>2 et <sup>3</sup></sup> …[^29]
+<sup>2 et <sup>3</sup></sup> …[^31]
 
-###### Art. 8b[^30] Contenu du plan directeur dans le domaine de l’énergie
+###### Art. 8b[^32] Contenu du plan directeur dans le domaine de l’énergie
 
 Le plan directeur désigne les zones et les tronçons de cours d’eau qui se prêtent à l’utilisation d’énergies renouvelables.
 
@@ -194,7 +196,7 @@ Le plan directeur désigne les zones et les tronçons de cours d’eau qui se pr
 
 <sup>1</sup> Les cantons règlent la compétence et la procédure.
 
-<sup>2</sup> Ils règlent la manière dont les communes, les autres organismes qui exercent des activités ayant des effets sur l’organisation du territoire et les organisations de protection de l’environnement, de la nature ou du paysage ayant qualité pour recourir au sens de l’art. 55 de la loi du 7 octobre 1983 sur la protection de l’environnement[^31] et de l’art. 12 de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^32] sont appelés à coopérer à l’élaboration des plans directeurs.[^33]
+<sup>2</sup> Ils règlent la manière dont les communes, les autres organismes qui exercent des activités ayant des effets sur l’organisation du territoire et les organisations de protection de l’environnement, de la nature ou du paysage ayant qualité pour recourir au sens de l’art. 55 de la loi du 7 octobre 1983 sur la protection de l’environnement[^33] et de l’art. 12 de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^34] sont appelés à coopérer à l’élaboration des plans directeurs.[^35]
 
 ###### Art. 11 Approbation par le Conseil fédéral
 
@@ -228,7 +230,7 @@ Le plan directeur désigne les zones et les tronçons de cours d’eau qui se pr
 
 <sup>2</sup> Ils délimitent en premier lieu les zones à bâtir, les zones agricoles et les zones à protéger.
 
-###### Art. 15[^34] Zones à bâtir
+###### Art. 15[^36] Zones à bâtir
 
 <sup>1</sup> Les zones à bâtir sont définies de telle manière qu’elles répondent aux besoins prévisibles pour les quinze années suivantes.
 
@@ -246,15 +248,17 @@ De nouveaux terrains peuvent être classés en zone à bâtir si les conditions 
 - d. leur disponibilité est garantie sur le plan juridique;
 - e. ils permettent de mettre en œuvre le plan directeur.
 
+<sup>4bis</sup> Lors d’un classement en zone à bâtir ou d’un changement d’affectation de la zone, les cantons peuvent désigner dans les zones à bâtir des secteurs pour lesquels les dispositions concernant la concentration d’odeur correspond à l’affectation initiale, afin que les exploitations agricoles et artisanales existantes puissent être maintenues et rénovées mais aussi adaptées au bien-être animal.[^37]
+
 <sup>5</sup> La Confédération et les cantons élaborent ensemble des directives techniques relatives au classement de terrains en zone à bâtir, notamment à la manière de calculer la surface répondant aux besoins.
 
-###### Art. 15a[^35] Disponibilité des terrains constructibles
+###### Art. 15a[^38] Disponibilité des terrains constructibles
 
 <sup>1</sup> Les cantons prennent en collaboration avec les communes les mesures nécessaires pour que les zones à bâtir soient utilisées conformément à leur affectation, notamment en ordonnant des mesures d’amélioration foncières telles que le remembrement de terrains (art. 20).
 
 <sup>2</sup> Le droit cantonal prévoit que, si l’intérêt public le justifie, l’autorité compétente peut imposer un délai à la construction et, en cas d’inexécution, ordonner les mesures prévues par le droit cantonal.
 
-###### Art. 16[^36] Zones agricoles
+###### Art. 16[^39] Zones agricoles
 
 <sup>1</sup>
 
@@ -267,19 +271,29 @@ Les zones agricoles servent à garantir la base d’approvisionnement du pays à
 
 <sup>3</sup> Dans leurs plans d’aménagement, les cantons tiennent compte de façon adéquate des différentes fonctions des zones agricoles.
 
-###### Art. 16a[^37] Constructions et installations conformes à l’affectation de la zone agricole
+<sup>4</sup> En zone agricole, l’agriculture et ses besoins ont la priorité sur les utilisations non agricoles.[^40]
+
+<sup>5</sup> Le Conseil fédéral définit dans quels cas en dehors des zones à bâtir les dispositions de la loi du 7 octobre 1983 sur la protection de l’environnement[^41] peuvent être assouplies concernant les immissions d’odeurs et de bruit de l’agriculture, de manière à garantir la priorité de l’agriculture.[^42]
+
+###### Art. 16a[^43] Constructions et installations conformes à l’affectation de la zone agricole
 
 <sup>1</sup> Sont conformes à l’affectation de la zone agricole les constructions et installations qui sont nécessaires à l’exploitation agricole ou à l’horticulture productrice. Cette notion de conformité peut être restreinte en vertu de l’art. 16, al. 3.
 
-<sup>1bis</sup> Les constructions et installations nécessaires à la production d’énergie à partir de biomasse ou aux installations de compost qui leur sont liées peuvent être déclarées conformes à l’affectation de la zone et autorisées dans une exploitation agricole si la biomasse utilisée est en rapport étroit avec l’agriculture et avec l’exploitation. Les autorisations doivent être liées à la condition que ces constructions et installations ne serviront qu’à l’usage autorisé. Le Conseil fédéral règle les modalités.[^38]
+<sup>1bis</sup>
 
-<sup>2</sup> Les constructions et installations qui servent au développement interne d’une exploitation agricole ou d’une exploitation pratiquant l’horticulture productrice sont conformes à l’affectation de la zone. Le Conseil fédéral règle les modalités.[^39]
+Dans une exploitation agricole, les constructions et installations nécessaires à la production et au transport d’énergie à partir de biomasse ou aux installations de compost qui leur sont liées sont conformes à l’affectation de la zone et ne sont pas soumises à une obligation de planification, si:
+
+- a. la biomasse utilisée est en rapport étroit avec l’agriculture ou la sylviculture de l’exploitation du lieu ou des exploitations environnantes;
+- b. les quantités de substrat utilisées n’excèdent pas 45 000 tonnes par an, et
+- c. les constructions et installations ne servent qu’à l’usage autorisé.[^44]
+
+<sup>2</sup> Les constructions et installations qui servent au développement interne d’une exploitation agricole ou d’une exploitation pratiquant l’horticulture productrice sont conformes à l’affectation de la zone. Dans le domaine de la garde d’animaux de rente, la mesure dans laquelle un développement interne peut être autorisé est déterminée sur la base de la marge brute ou du potentiel en matières sèches.[^45] Le Conseil fédéral règle les modalités.[^46]
 
 <sup>3</sup> Les constructions et installations dépassant le cadre de ce qui peut être admis au titre du développement interne peuvent être déclarées conformes à l’affectation de la zone et autorisées lorsqu’elles seront implantées dans une partie de la zone agricole que le canton a désignée à cet effet moyennant une procédure de planification.
 
-###### Art. 16a<sup>bis</sup>[^40] Constructions et installations pour la détention et l’utilisation de chevaux
+###### Art. 16a<sup>bis</sup>[^47] Constructions et installations pour la détention et l’utilisation de chevaux
 
-<sup>1</sup> Les constructions et installations nécessaires à la détention de chevaux sont conformes à l’affectation de la zone et autorisées dans une entreprise agricole existante au sens de la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^41] si l’entreprise dispose de pâturages et d’une base fourragère provenant majoritairement de l’exploitation.
+<sup>1</sup> Les constructions et installations nécessaires à la détention de chevaux sont conformes à l’affectation de la zone et autorisées dans une entreprise agricole existante au sens de la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^48] si l’entreprise dispose de pâturages et d’une base fourragère provenant majoritairement de l’exploitation.
 
 <sup>2</sup> Des places à sol ferme peuvent être autorisées pour l’utilisation des chevaux détenus dans l’exploitation.
 
@@ -287,11 +301,11 @@ Les zones agricoles servent à garantir la base d’approvisionnement du pays à
 
 <sup>4</sup> Le Conseil fédéral règle les modalités.
 
-###### Art. 16b[^42] Interdiction d’utilisation et démolition[^43]
+###### Art. 16b[^49] Interdiction d’utilisation et démolition[^50]
 
-<sup>1</sup> Les constructions et les installations qui ne sont plus utilisées conformément à l’affectation de la zone et qui ne peuvent pas être affectées à un autre usage en vertu des art. 24 à 24*e* doivent cesser d’être utilisées.[^44] Cette interdiction est levée dès que ces constructions ou installations peuvent être réaffectées à un usage conforme à l’affectation de la zone.
+<sup>1</sup> Les constructions et les installations qui ne sont plus utilisées conformément à l’affectation de la zone et qui ne peuvent pas être affectées à un autre usage en vertu des art. 24 à 24*e* doivent cesser d’être utilisées.[^51] Cette interdiction est levée dès que ces constructions ou installations peuvent être réaffectées à un usage conforme à l’affectation de la zone.
 
-<sup>2</sup> Si l’autorisation est limitée dans le temps ou assortie d’une condition résolutoire, les constructions ou installations doivent être démolies et l’état antérieur rétabli dès que l’autorisation devient caduque.[^45]
+<sup>2</sup> Si l’autorisation est limitée dans le temps ou assortie d’une condition résolutoire, les constructions ou installations doivent être démolies et l’état antérieur rétabli dès que l’autorisation devient caduque.[^52]
 
 ###### Art. 17 Zones à protéger
 
@@ -314,16 +328,18 @@ Les zones à protéger comprennent:
 
 <sup>3</sup> L’aire forestière est définie et protégée par la législation sur les forêts.
 
-###### Art. 18a[^46] Installations solaires
+###### Art. 18a[^53] Installations solaires et assainissements énergétiques[^54]
 
-<sup>1</sup> Dans les zones à bâtir et les zones agricoles, les installations solaires suffisamment adaptées aux toits ne nécessitent pas d’autorisation selon l’art. 22, al. 1. De tels projets doivent être simplement annoncés à l’autorité compétente.
+<sup>1</sup> Dans les zones à bâtir et les zones agricoles, les installations solaires suffisamment adaptées aux toits ou aux façades ne nécessitent pas d’autorisation selon l’art. 22, al. 1.[^55] De tels projets doivent être simplement annoncés à l’autorité compétente.
 
 <sup>2</sup>
 
 Le droit cantonal peut:
 
-- a. désigner des types déterminés de zones à bâtir où l’aspect esthétique est mineur, dans lesquels d’autres installations solaires peuvent aussi être dispensées d’autorisation;
+- a.[^56] désigner des types déterminés de zones à bâtir dans lesquelles l’aspect esthétique est mineur, dans lesquels d’autres installations solaires et assainissements énergétiques peuvent aussi être dispensées d’autorisation;
 - b. prévoir une obligation d’autorisation dans des types précisément définis de zones à protéger.
+
+<sup>2bis</sup> Dans les zones à bâtir, les structures permettant la production d’énergie solaire au-dessus ou en bordure des aires de stationnement de 15 places et plus sont en principe conformes à la zone. Les communes peuvent désigner dans leur plan d’aménagement des aires de stationnement pour lesquels de telles structures ne sont pas admissibles ou ne le sont qu’à certaines conditions. Elles peuvent déclarer en principe conformes à la zone des structures sur tout ou partie d’aires de stationnement de moins de 15 places.[^57]
 
 <sup>3</sup> Les installations solaires sur des biens culturels ou dans des sites naturels d’importance cantonale ou nationale sont toujours soumises à une autorisation de construire. Elles ne doivent pas porter d’atteinte majeure à ces biens ou sites.
 
@@ -333,15 +349,15 @@ Le droit cantonal peut:
 
 <sup>1</sup> Un terrain est réputé équipé lorsqu’il est desservi d’une manière adaptée à l’utilisation prévue par des voies d’accès et par des conduites auxquelles il est possible de se raccorder sans frais disproportionnés pour l’alimentation en eau et en énergie, ainsi que pour l’évacuation des eaux usées.
 
-<sup>2</sup> Les zones à bâtir sont équipées par la collectivité intéressée dans le délai prévu par le programme d’équipement, si nécessaire de manière échelonnée. Le droit cantonal règle la participation financière des propriétaires fonciers.[^47]
+<sup>2</sup> Les zones à bâtir sont équipées par la collectivité intéressée dans le délai prévu par le programme d’équipement, si nécessaire de manière échelonnée. Le droit cantonal règle la participation financière des propriétaires fonciers.[^58]
 
-<sup>3</sup> Si la collectivité intéressée n’équipe pas les zones à bâtir dans les délais prévus, elle doit permettre aux propriétaires fonciers d’équiper eux-mêmes leur terrain selon les plans approuvés par elle ou les autoriser à lui avancer les frais des équipements selon les dispositions du droit cantonal.[^48]
+<sup>3</sup> Si la collectivité intéressée n’équipe pas les zones à bâtir dans les délais prévus, elle doit permettre aux propriétaires fonciers d’équiper eux-mêmes leur terrain selon les plans approuvés par elle ou les autoriser à lui avancer les frais des équipements selon les dispositions du droit cantonal.[^59]
 
 ###### Art. 20 Remembrement
 
 Lorsque la réalisation de plans d’affectation l’exige, le remembrement peut être ordonné d’office et au besoin exécuté par l’autorité compétente.
 
-### Section 2 Effets
+### Section 2 Effets en général[^60]
 
 ###### Art. 21 Force obligatoire et adaptation
 
@@ -366,14 +382,65 @@ L’autorisation est délivrée si:
 
 Le droit cantonal règle les exceptions prévues à l’intérieur de la zone à bâtir.
 
-###### Art. 24[^49] Exceptions prévues hors de la zone à bâtir
+### Section 2a Autorisations exceptionnelles hors de la zone à bâtir[^61]
+
+###### Art. 24[^62] Constructions et installations dont l’implantation est imposée par leur destination[^63]
+
+<sup>1</sup>
 
 En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être délivrées pour de nouvelles constructions ou installations ou pour tout changement d’affectation si:
 
 - a. l’implantation de ces constructions ou installations hors de la zone à bâtir est imposée par leur destination;
 - b. aucun intérêt prépondérant ne s’y oppose.
 
-###### Art. 24a[^50] Changement d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation
+<sup>2</sup> Le Conseil fédéral peut admettre les assainissements énergétiques qui ne sont pas fondés sur une autre disposition.[^64]
+
+###### Art. 24<sup>bis</sup>[^65] Regroupement des installations infrastructurelles et installations de télécommunication mobile
+
+<sup>1</sup> Il convient de regrouper autant que possible les installations infrastructurelles. Le Conseil fédéral fixe les conditions auxquelles les installations de télécommunication mobile aménagées sur des installations infrastructurelles existantes ou nouvelles doivent être considérées comme des installations dont l’emplacement est imposé par leur destination, sous réserve de l’art. 24, al. 1, let. b.
+
+<sup>2</sup> Les installations de télécommunication mobile peuvent être autorisées en dehors des zones à bâtir si un emplacement en dehors des zones à bâtir est, sur la base d’une pesée globale des intérêts, nettement plus avantageux qu’un emplacement à l’intérieur des zones à bâtir.
+
+<sup>3</sup> Les adaptations, renouvellements et extensions d’installations de télécommunication mobile existantes hors de la zone à bâtir sont considérées comme imposées par leur destination.
+
+###### Art. 24<sup>ter</sup>[^66] Installations solaires qui ne revêtent pas un intérêt national
+
+<sup>1</sup>
+
+Les installations solaires qui ne revêtent pas un intérêt national et qui sont situées dans des espaces ouverts hors des zones à bâtir et hors des surfaces agricoles utiles sont considérées comme des constructions dont l’implantation est imposée par leur destination si:
+
+- a. elles sont construites dans des zones peu sensibles ou dans des zones dans lesquelles se trouvent déjà d’autres constructions et installations, et
+- b. elles peuvent être équipées et raccordées au réseau à un coût raisonnable par rapport à leur puissance.
+
+<sup>2</sup>
+
+Les installations solaires situées sur des surfaces agricoles utiles sont considérées comme des constructions dont l’implantation est imposée par leur destination si:
+
+- a. outre la production d’électricité, ces installations ne portent pas préjudice aux intérêts liés à l’agriculture et ont des effets positifs pour la production agricole, ou
+- b. elles sont utilisées à des fins de recherche ou d’essais agricoles.
+
+<sup>3</sup> Lors de leur mise hors service définitive, ces installations doivent être démontées et la situation d’origine rétablie.
+
+<sup>4</sup> En tenant compte de l’objectif de développement au sens de l’art. 2 de la loi du 30 septembre 2016 sur l’énergie[^67], le Conseil fédéral règle les détails, en particulier aussi la garantie financière pour les mesures à prendre conformément à l’al. 3.
+
+###### Art. 24<sup>quater</sup>[^68] Autres constructions et installations permettant l’utilisation des énergies renouvelables
+
+<sup>1</sup> Les installations destinées à l’utilisation de l’énergie issue de la biomasse et celles destinées à transformer des énergies renouvelables en hydrogène, en méthane ou en d’autres hydrocarbures synthétiques doivent également être autorisées en dehors des zones à bâtir, dans la mesure où cela semble approprié pour garantir un approvisionnement sûr en énergie renouvelable.
+
+<sup>2</sup>
+
+Le Conseil fédéral définit les conditions auxquelles l’implantation de telles installations dans des zones peu sensibles ou dans des zones dans lesquelles se trouvent déjà d’autres constructions et installations est imposée par leur destination. Ce faisant, il met l’accent:
+
+- a. pour les installations destinées à l’utilisation de l’énergie issue de la biomasse: sur la desserte existante, en particulier sur le raccordement au gaz;
+- b. pour les installations destinées à transformer des énergies renouvelables en hydrogène ou en hydrocarbures, il met l’accent sur la proximité d’une installation de production d’électricité renouvelable.
+
+<sup>3</sup> Il peut déterminer à partir de quelle taille et de quelle importance il existe une obligation de planification pour les constructions et installations.
+
+###### Art. 24<sup>quinquies</sup>[^69] Constructions et installations pour réseaux thermiques
+
+Les réseaux thermiques qui apportent une contribution pour réduire la consommation d’énergies non renouvelables peuvent, si nécessaire, être construits hors de la zone à bâtir. Le Conseil fédéral règle les modalités.
+
+###### Art. 24a[^70] Changement d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation
 
 <sup>1</sup>
 
@@ -384,60 +451,82 @@ Lorsque le changement d’affectation de constructions et d’installations sise
 
 <sup>2</sup> L’autorisation est accordée sous réserve d’une nouvelle décision prise d’office en cas de modification des circonstances.
 
-###### Art. 24b[^51] Activités accessoires non agricoles hors de la zone à bâtir
+###### Art. 24b[^71] Activités accessoires non agricoles hors de la zone à bâtir
 
-<sup>1</sup> Lorsqu’une entreprise agricole au sens de la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^52] ne peut subsister sans un revenu complémentaire, les travaux de transformation destinés à l’exercice d’une activité accessoire non agricole proche de l’exploitation dans des constructions et installations existantes peuvent être autorisés.[^53] L’exigence découlant de l’art. 24, let. a, ne doit pas être satisfaite.
+<sup>1</sup> Lorsqu’une entreprise agricole au sens de la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^72] ne peut subsister sans un revenu complémentaire, les travaux de transformation destinés à l’exercice d’une activité accessoire non agricole proche de l’exploitation dans des constructions et installations existantes peuvent être autorisés.[^73] L’exigence découlant de l’art. 24, let. a, ne doit pas être satisfaite.
 
-<sup>1bis</sup> Les activités accessoires qui sont, par leur nature, étroitement liées à l’entreprise agricole peuvent être autorisées indépendamment de la nécessité d’un revenu complémentaire; des agrandissements mesurés sont admissibles lorsque les constructions et installations existantes sont trop petites.[^54]
+<sup>1bis</sup> Les activités accessoires qui sont, par leur nature, étroitement liées à l’entreprise agricole peuvent être autorisées indépendamment de la nécessité d’un revenu complémentaire; des agrandissements mesurés sont admissibles lorsque les constructions et installations existantes sont trop petites.[^74]
 
-<sup>1ter</sup> Dans les centres d’exploitation temporaires, les travaux de transformation ne peuvent être autorisés qu’à l’intérieur des constructions et installations existantes et uniquement pour des activités accessoires de restauration ou d’hébergement.[^55]
+<sup>1ter</sup> Dans les centres d’exploitation temporaires, les travaux de transformation ne peuvent être autorisés qu’à l’intérieur des constructions et installations existantes et uniquement pour des activités accessoires de restauration ou d’hébergement.[^75]
 
-<sup>1quater</sup> Pour éviter les distorsions de concurrence, les activités accessoires non agricoles doivent satisfaire aux mêmes exigences légales et conditions cadres que les entreprises commerciales ou artisanales en situation comparable dans la zone à bâtir.[^56]
+<sup>1quater</sup> Pour éviter les distorsions de concurrence, les activités accessoires non agricoles doivent satisfaire aux mêmes exigences légales et conditions cadres que les entreprises commerciales ou artisanales en situation comparable dans la zone à bâtir.[^76]
 
-<sup>2</sup> L’activité accessoire ne peut être exercée que par l’exploitant de l’entreprise agricole ou la personne avec laquelle il vit en couple. L’engagement de personnel affecté de façon prépondérante ou exclusive à l’activité accessoire n’est autorisé que pour les activités accessoires au sens de l’al. 1<sup>bis</sup>. Dans tous les cas, le travail dans ce secteur d’exploitation doit être accompli de manière prépondérante par la famille de l’exploitant de l’entreprise agricole.[^57]
+<sup>2</sup> L’activité accessoire ne peut être exercée que par l’exploitant de l’entreprise agricole ou la personne avec laquelle il vit en couple. L’engagement de personnel affecté de façon prépondérante ou exclusive à l’activité accessoire n’est autorisé que pour les activités accessoires au sens de l’al. 1<sup>bis</sup>. Dans tous les cas, le travail dans ce secteur d’exploitation doit être accompli de manière prépondérante par la famille de l’exploitant de l’entreprise agricole.[^77]
 
 <sup>3</sup> L’activité accessoire doit être mentionnée au registre foncier.
 
-<sup>4</sup> De telles activités accessoires font partie de l’entreprise agricole et sont soumises à l’interdiction de partage matériel et de morcellement au sens des art. 58 à 60 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^58].
+<sup>4</sup> De telles activités accessoires font partie de l’entreprise agricole et sont soumises à l’interdiction de partage matériel et de morcellement au sens des art. 58 à 60 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^78].
 
 <sup>5</sup> Les dispositions de la loi fédérale sur le droit foncier rural concernant les entreprises accessoires non agricoles ne s’appliquent pas aux activités accessoires.
 
-###### Art. 24c[^59] Constructions et installations existantes sises hors de la zone à bâtir et non conformes à l’affectation de la zone
+###### Art. 24c[^79] Constructions et installations érigées selon l’ancien droit[^80]
 
 <sup>1</sup> Hors de la zone à bâtir, les constructions et installations qui peuvent être utilisées conformément à leur destination mais qui ne sont plus conformes à l’affectation de la zone bénéficient en principe de la garantie de la situation acquise.
 
-<sup>2</sup> L’autorité compétente peut autoriser la rénovation de telles constructions et installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction, pour autant que les bâtiments aient été érigés ou transformés légalement.[^60]
+<sup>2</sup> L’autorité compétente peut autoriser la rénovation de telles constructions et installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction, pour autant que les bâtiments aient été érigés ou transformés légalement.[^81]
 
-<sup>3</sup> Il en va de même des bâtiments d’habitation agricoles et des bâtiments d’exploitation agricole qui leur sont contigus et ont été érigés ou transformés légalement avant l’attribution du bien-fonds à un territoire non constructible au sens du droit fédéral. Le Conseil fédéral édicte des dispositions pour éviter les conséquences négatives pour l’agriculture.[^61]
+<sup>3</sup> Il en va de même des bâtiments d’habitation agricoles et des bâtiments d’exploitation agricole qui leur sont contigus et ont été érigés ou transformés légalement avant l’attribution du bien-fonds à un territoire non constructible au sens du droit fédéral. Le Conseil fédéral édicte des dispositions pour éviter les conséquences négatives pour l’agriculture.[^82]
 
-<sup>4</sup> Les modifications apportées à l’aspect extérieur du bâtiment doivent être nécessaires à un usage d’habitation répondant aux normes usuelles ou à un assainissement énergétique ou encore viser à une meilleure intégration dans le paysage.[^62]
+<sup>4</sup> Les modifications apportées à l’aspect extérieur du bâtiment doivent être nécessaires à un usage d’habitation répondant aux normes usuelles ou à un assainissement énergétique ou encore viser à une meilleure intégration dans le paysage.[^83]
 
-<sup>5</sup> Dans tous les cas, les exigences majeures de l’aménagement du territoire doivent être remplies.[^63]
+<sup>5</sup> Dans tous les cas, les exigences majeures de l’aménagement du territoire doivent être remplies.[^84]
 
-###### Art. 24d[^64] Habitations sans rapport avec l’agriculture, constructions et installations dignes de protection [^65]
+###### Art. 24c<sup>bis</sup>[^85] Constructions dans les territoires à habitat traditionnellement dispersé
 
-<sup>1</sup> L’utilisation de bâtiments d’habitation agricoles conservés dans leur substance peut être autorisée à des fins d’habitation sans rapport avec l’agriculture.[^66]
+<sup>1</sup>
 
-<sup>1bis</sup> …[^67]
+Dans les territoires à habitat traditionnellement dispersé qui sont désignés dans le plan directeur cantonal et dans lesquels, compte tenu du développement spatial souhaité, l’habitat permanent doit être renforcé, les cantons peuvent autoriser:
+
+- a. les changements d’affectation, à des fins d’habitation sans rapport avec l’agriculture, de constructions existantes comportant des logements, si la construction après transformation est habitée à l’année;
+- b. les changements d’affectation de constructions ou de complexes de bâtiments existants comportant des logements, à des fins servant le petit artisanat et le commerce local; tels que les fromageries, les entreprises de transformation du bois, les ateliers mécaniques, les serrureries, les commerces de détail, les cafés; la partie réservée à l’artisanat ou au commerce ne doit en règle générale pas occuper plus de la moitié de la construction ou du complexe de bâtiments existants.
 
 <sup>2</sup>
 
-Le changement complet d’affectation de constructions et d’installations jugées dignes d’être protégées peut être autorisé à condition que:[^68]
+Des autorisations ne peuvent être délivrées sur la base du présent article que si les conditions suivantes sont remplies:
+
+- a. la construction n’est plus nécessaire à l’utilisation antérieure conforme à l’affectation de la zone ou imposée par sa destination ou le maintien de cette utilisation est assuré;
+- b. le changement d’affectation n’implique pas une construction de remplacement que n’imposerait aucune nécessité;
+- c. l’aspect extérieur et la structure architecturale de la construction demeurent inchangés pour l’essentiel;
+- d. tout au plus une légère extension des équipements existants est nécessaire et tous les coûts supplémentaires d’infrastructure occasionnés par l’utilisation autorisée sont à la charge du propriétaire;
+- e. l’exploitation agricole des terrains environnants n’est pas menacée;
+- f. aucun intérêt prépondérant ne s’y oppose.
+
+<sup>3</sup> Pour les constructions qui étaient habitées à l’année au 1<sup>er</sup> janvier 1980 et qui, en vertu de l’art. 24*c*, bénéficient de la garantie de la situation acquise, une voie d’accès peut être autorisée dans les territoires à habitat traditionnellement dispersé visés à l’al. 1, pour autant que les constructions soient habitées à l’année. La voie d’accès doit être limitée au minimum sur le plan de la construction et ne doit pas imperméabiliser le sol. En cas de forte déclivité, un revêtement de sol imperméable peut être autorisé sur tout ou partie du terrain pour des raisons de sécurité.
+
+###### Art. 24d[^86] Habitations sans rapport avec l’agriculture, constructions et installations dignes de protection [^87]
+
+<sup>1</sup> L’utilisation de bâtiments d’habitation agricoles conservés dans leur substance peut être autorisée à des fins d’habitation sans rapport avec l’agriculture.[^88]
+
+<sup>1bis</sup> …[^89]
+
+<sup>2</sup>
+
+Le changement complet d’affectation de constructions et d’installations jugées dignes d’être protégées peut être autorisé à condition que:[^90]
 
 - a. celles-ci aient été placées sous protection par l’autorité compétente;
 - b. leur conservation à long terme ne puisse être assurée d’une autre manière.
 
 <sup>3</sup>
 
-Les autorisations prévues par le présent article ne peuvent être délivrées que si:[^69]
+Les autorisations prévues par le présent article ne peuvent être délivrées que si:[^91]
 
 - a. la construction ou l’installation n’est plus nécessaire à son usage antérieur, qu’elle se prête à l’utilisation envisagée et qu’elle n’implique pas une construction de remplacement que n’imposerait aucune nécessité;
-- b. l’aspect extérieur et la structure architecturale du bâtiment demeurent pour l’essentiel inchangés;
+- b.[^92] les caractéristiques essentielles de l’aspect extérieur, de la structure architecturale et des environs sont conservées;
 - c. tout au plus une légère extension des équipements existants est nécessaire et que tous les coûts supplémentaires d’infrastructure occasionnés par le changement complet d’affectation de la construction ou de l’installation sont à la charge du propriétaire;
 - d. l’exploitation agricole des terrains environnants n’est pas menacée;
 - e. aucun intérêt prépondérant ne s’y oppose.
 
-###### Art. 24e[^70] Détention d’animaux à titre de loisir
+###### Art. 24e[^93] Détention d’animaux à titre de loisir
 
 <sup>1</sup> Des travaux de transformation sont autorisés dans les bâtiments et les parties de bâtiments inhabités et conservés dans leur substance s’ils permettent aux personnes qui habitent à proximité d’y détenir des animaux à titre de loisir dans des conditions respectueuses.
 
@@ -449,7 +538,7 @@ Les autorisations prévues par le présent article ne peuvent être délivrées 
 
 <sup>5</sup> Les autorisations prévues par le présent article ne peuvent être délivrées que si les conditions prévues à l’art. 24*d*, al. 3, sont remplies.
 
-<sup>6</sup> Le Conseil fédéral règle les modalités. Il définit notamment le rapport entre les possibilités de transformation prévues par le présent article et celles prévues aux art. 24*c* et 24*d*, al. 1.
+<sup>6</sup> Le Conseil fédéral règle les modalités. Il définit notamment le rapport entre les possibilités de transformation prévues par le présent article et celles prévues par l’art. 24*c*. Il peut prévoir que la détention de petits animaux à titre de loisir ne soit pas considérée comme une extension de l’usage d’habitation, et que des bâtiments annexes de petite taille détruits par les forces de la nature peuvent être reconstruits.[^94]
 
 ### Section 3 Compétence et procédure
 
@@ -457,11 +546,15 @@ Les autorisations prévues par le présent article ne peuvent être délivrées 
 
 <sup>1</sup> Les cantons règlent la compétence et la procédure.
 
-<sup>1bis</sup> Ils impartissent des délais dont ils règlent les effets dans toutes les procédures requises pour implanter, transformer ou changer d’affectation les constructions et installations.[^71]
+<sup>1bis</sup> Ils impartissent des délais dont ils règlent les effets dans toutes les procédures requises pour implanter, transformer ou changer d’affectation les constructions et installations.[^95]
 
-<sup>2</sup> Pour tous les projets de construction situés hors de la zone à bâtir, l’autorité cantonale compétente décide si ceux-ci sont conformes à l’affectation de la zone ou si une dérogation peut être accordée.[^72]
+<sup>2</sup> Pour tous les projets de construction situés hors de la zone à bâtir, l’autorité cantonale compétente décide si ceux-ci sont conformes à l’affectation de la zone ou si une dérogation peut être accordée.[^96]
 
-###### Art. 25a[^73] Principes de la coordination
+<sup>3 et <sup>4</sup></sup> …[^97]
+
+<sup>5</sup> Le droit au rétablissement de la situation conforme au droit se prescrit après 30 ans. Le délai est respecté lorsque l’autorité compétente intervient pour la première fois avant la fin de ce délai. Il n’y a pas de prescription si des biens de police, en particulier l’ordre public, la tranquillité, la sécurité ou la santé publics, sont mis en péril.[^98]
+
+###### Art. 25a[^99] Principes de la coordination
 
 <sup>1</sup> Une autorité chargée de la coordination est désignée lorsque l’implantation ou la transformation d’une construction ou d’une installation nécessite des décisions émanant de plusieurs autorités.
 
@@ -492,19 +585,19 @@ L’autorité chargée de la coordination:
 
 <sup>2</sup> Une zone réservée ne peut être prévue que pour cinq ans au plus; le droit cantonal peut prolonger ce délai.
 
-###### Art. 27a[^74] Restrictions des cantons concernant les constructions hors de la zone à bâtir
+###### Art. 27a[^100] Restrictions des cantons concernant les constructions hors de la zone à bâtir
 
-La législation cantonale peut prévoir des restrictions aux art. 16*a*, al. 2, 24*b*, 24*c* et 24*d*.
+Le droit cantonal peut prévoir des restrictions aux art. 16*a*, al. 2, 24*b*, 24*c*, 24*d* et 24*e*.
 
 # Titre 3 Contributions fédérales
 
-###### Art. 28[^75]
+###### Art. 28[^101]
 
 ###### Art. 29 Contribution aux indemnisations pour des mesures de protection
 
 La Confédération peut contribuer au versement d’indemnités résultant de mesures de protection au sens de l’art. 17, lorsque ces mesures de protection présentent une importance particulière.
 
-###### Art. 29a[^76] Contributions en faveur de projets
+###### Art. 29a[^102] Contributions en faveur de projets
 
 <sup>1</sup> En collaboration avec les cantons, les villes et les communes, la Confédération peut encourager, dans une perspective de développement durable, des projets qui améliorent la qualité de l’habitat et la cohésion sociale dans les zones d’habitation.
 
@@ -522,7 +615,7 @@ Les cantons désignent un service chargé de l’aménagement du territoire.
 
 ###### Art. 32 Service fédéral de l’aménagement du territoire
 
-Le service compétent de la Confédération est l’Office fédéral du développement territorial[^77].
+Le service compétent de la Confédération est l’Office fédéral du développement territorial[^103].
 
 # Titre 5 Protection juridique
 
@@ -536,12 +629,12 @@ Le service compétent de la Confédération est l’Office fédéral du dévelop
 
 Il prévoit:
 
-- a.[^78] que la qualité pour recourir est reconnue au moins dans les mêmes limites que pour le recours en matière de droit public devant le Tribunal fédéral;
+- a.[^104] que la qualité pour recourir est reconnue au moins dans les mêmes limites que pour le recours en matière de droit public devant le Tribunal fédéral;
 - b. qu’une autorité de recours au moins ait un libre pouvoir d’examen.
 
-<sup>4</sup> Les recours contre les décisions rendues par les autorités cantonales doivent être portés devant une autorité de recours unique lorsque l’art. 25*a*, al. 1, est applicable.[^79]
+<sup>4</sup> Les recours contre les décisions rendues par les autorités cantonales doivent être portés devant une autorité de recours unique lorsque l’art. 25*a*, al. 1, est applicable.[^105]
 
-###### Art. 34[^80] Droit fédéral
+###### Art. 34[^106] Droit fédéral
 
 <sup>1</sup> Les recours devant les autorités fédérales sont régis par les dispositions générales de la procédure fédérale.
 
@@ -551,30 +644,30 @@ Les cantons et les communes ont qualité pour recourir contre les décisions pri
 
 - a. des indemnisations résultant de restrictions apportées au droit de propriété (art. 5);
 - b. la reconnaissance de la conformité à l’affectation de la zone de constructions et d’installations sises hors de la zone à bâtir;
-- c. des autorisations visées aux art. 24 à 24*d*[^81] et 37*a*.[^82]
+- c. des autorisations visées aux art. 24 à 24*d*[^107] et 37*a*.[^108]
 
-<sup>3</sup> L’Office fédéral de l’agriculture a qualité pour recourir contre les décisions portant sur des projets qui requièrent des surfaces d’assolement.[^83]
+<sup>3</sup> L’Office fédéral de l’agriculture a qualité pour recourir contre les décisions portant sur des projets qui requièrent des surfaces d’assolement.[^109]
 
 # Titre 6 Dispositions finales
 
-###### Art. 35 Délai pour l’établissement des plans d’affectation[^84]
+###### Art. 35 Délai pour l’établissement des plans d’affectation[^110]
 
 <sup>1</sup>
 
 Les cantons veillent à ce que:
 
-- a.[^85] …
+- a.[^111] …
 - b. les plans d’affectation soient établis à temps, mais au plus tard dans un délai de huit ans à compter de l’entrée en vigueur de la présente loi.
 
-<sup>2</sup> …[^86]
+<sup>2</sup> …[^112]
 
-<sup>3</sup> Les plans d’affectation en force au moment de l’entrée en vigueur de la présente loi conservent leur validité selon le droit cantonal jusqu’à l’approbation, par l’autorité compétente, des plans établis selon cette loi.[^87]
+<sup>3</sup> Les plans d’affectation en force au moment de l’entrée en vigueur de la présente loi conservent leur validité selon le droit cantonal jusqu’à l’approbation, par l’autorité compétente, des plans établis selon cette loi.[^113]
 
 ###### Art. 36 Mesures introductives cantonales
 
 <sup>1</sup> Les cantons édictent les prescriptions nécessaires à l’application de la présente loi.
 
-<sup>2</sup> Aussi longtemps que le droit cantonal n’a pas désigné d’autres autorités compétentes, les gouvernements cantonaux sont autorisés à prendre des mesures provisionnelles, en particulier à prévoir des zones réservées (art. 27), et à édicter des restrictions concernant les constructions hors de la zone à bâtir (art. 27*a*).[^88]
+<sup>2</sup> Aussi longtemps que le droit cantonal n’a pas désigné d’autres autorités compétentes, les gouvernements cantonaux sont autorisés à prendre des mesures provisionnelles, en particulier à prévoir des zones réservées (art. 27), et à édicter des restrictions concernant les constructions hors de la zone à bâtir (art. 27*a*).[^114]
 
 <sup>3</sup> Tant que le plan d’affectation n’a pas délimité des zones à bâtir, est réputée zone à bâtir provisoire la partie de l’agglomération qui est déjà largement bâtie, sauf disposition contraire du droit cantonal.
 
@@ -584,17 +677,17 @@ Les cantons veillent à ce que:
 
 <sup>2</sup> Dès qu’un plan d’affectation est établi, le Conseil fédéral supprime la zone d’affectation de caractère temporaire.
 
-###### Art. 37a[^89] Constructions et installations à usage commercial sises hors zone à bâtir et non conformes à l’affectation de la zone
+###### Art. 37a[^115] Constructions et installations à usage commercial sises hors zone à bâtir et non conformes à l’affectation de la zone
 
 Le Conseil fédéral définit les conditions auxquelles sont autorisés les changements d’affectation de constructions et d’installations à usage commercial qui ont été érigées avant le 1<sup>er</sup> janvier 1980 ou qui sont devenues contraires à l’affectation de la zone en raison d’une modification du plan d’affectation.
 
-###### Art. 38[^90] Dispositions transitoires de la modification du 17 décembre 2010
+###### Art. 38[^116] Dispositions transitoires de la modification du 17 décembre 2010
 
 <sup>1</sup> Les cantons concernés adaptent leur plan directeur aux exigences de la présente loi dans un délai de trois ans à compter de l’entrée en vigueur de la présente modification et veillent, le cas échéant, à ce que les communes concernées prennent les mesures nécessaires dans le même délai, notamment par la fixation de contingents annuels ou d’un taux de résidences principales, par la délimitation de zones d’affectation spéciale ou par le prélèvement de taxes d’incitation.
 
 <sup>2</sup> À l’expiration de ce délai, aucune nouvelle résidence secondaire ne sera autorisée tant que les cantons et les communes n’auront pas pris les dispositions nécessaires.
 
-###### Art. 38a[^91] Dispositions transitoires de la modification du 15 juin 2012
+###### Art. 38a[^117] Dispositions transitoires de la modification du 15 juin 2012
 
 <sup>1</sup> Les cantons adaptent leurs plans directeurs aux art. 8 et 8*a*, al. 1, dans les cinq ans à compter de l’entrée en vigueur de la modification du 15 juin 2012.
 
@@ -612,7 +705,7 @@ Le Conseil fédéral définit les conditions auxquelles sont autorisés les chan
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1980[^92]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1980[^118]
 
 [^1]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965; FF 1994 III 1059).
 [^2]: [RS 1 3; RO 1969 1265, 1972 1509]. Aux disp. mentionnées correspondent actuellement les art. 41, 75, 108 et 147 de la Cst du 18 avril 1999 (RS 101).
@@ -626,83 +719,109 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1980[^92]
 [^10]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
 [^11]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
 [^12]: Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
-[^13]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
-[^14]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
-[^15]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
+[^13]: Introduit par le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^14]: Phrase introduite par le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^15]: Introduit par le ch. I de la LF du 15 juin 2012 (RO 2014 899; FF 2010 959). Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
 [^16]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
 [^17]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
-[^18]: Abrogé par le ch. I de la LF du 15 juin 2012, avec effet au 1er mai 2014 (RO 2014 899; FF 2010 959).
-[^19]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
-[^20]: Introduite par l’annexe ch. II 5 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^18]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
+[^19]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
+[^20]: Abrogé par le ch. I de la LF du 15 juin 2012, avec effet au 1er mai 2014 (RO 2014 899; FF 2010 959).
 [^21]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
-[^22]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
-[^23]: Nouvelle teneur selon l’annexe ch. II 5 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^24]: Introduite par l’annexe ch. II 5 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^25]: Introduite par l’annexe ch. II 5 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^26]: Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
-[^27]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
-[^28]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
-[^29]: Anciennement art. 8, al. 2 et 3. Introduits par le ch. I de la LF du 17 déc. 2010 (RO 2011 2913; FF 2007 5477). Abrogés par l’art. 24 ch. 2 de la LF du 20 mars 2015 sur les résidences secondaires, avec effet au 1er janv. 2016 (RO 2015 5657; FF 2014 2209).
-[^30]: Introduit par l’annexe ch. II 5 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^31]: RS 814.01
-[^32]: RS 451
-[^33]: Nouvelle teneur selon le ch. II 2 de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
-[^34]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
-[^35]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
-[^36]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
-[^37]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
-[^38]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
-[^39]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
-[^40]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er mai 2014 (RO 2014 905; FF 2012 6115 6133).
-[^41]: RS 211.412.11
-[^42]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
-[^43]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
-[^44]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er mai 2014 (RO 2014 905; FF 2012 6115 6133).
-[^45]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
-[^46]: Introduit par le ch. II de la LF du 22 juin 2007 (RO 2007 6095; FF 2006 6027). Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
-[^47]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
-[^48]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er avril 1996 (RO 1996 965; FF 1994 III 1059).
-[^49]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
-[^50]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
-[^51]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
-[^52]: RS 211.412.11
-[^53]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
-[^54]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
-[^55]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
-[^56]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
-[^57]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
-[^58]: RS 211.412.11
-[^59]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
-[^60]: Nouvelle teneur selon le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er nov. 2012 (RO 2012 5535; FF 2011 6533 6547).
-[^61]: Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er nov. 2012 (RO 2012 5535; FF 2011 6533 6547).
-[^62]: Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er nov. 2012 (RO 2012 5535; FF 2011 6533 6547)
-[^63]: Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er nov. 2012 (RO 2012 5535; FF 2011 6533 6547).
-[^64]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
-[^65]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er mai 2014 (RO 2014 905; FF 2012 6115 6133).
-[^66]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
-[^67]: Introduit par le ch. I de la LF du 23 mars 2007 (RO 2007 3637; FF 2005 6629). Abrogé par le ch. I de la LF du 22 mars 2013, avec effet au 1er mai 2014 (RO 2014 905; FF 2012 6115 6133).
-[^68]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
-[^69]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
-[^70]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er mai 2014 (RO 2014 905; FF 2012 6115 6133).
-[^71]: Introduit par le ch. I de la LF du 6 oct. 1995 (RO 1996 965; FF 1994 III 1059). Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
-[^72]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
-[^73]: Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965; FF 1994 III 1059)
-[^74]: Introduit par le ch. I de la LF du 23 mars 2007 (RO 2007 3637; FF 2005 6629). Nouvelle teneur selon le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er nov. 2012 (RO 2012 5535; FF 2011 6533 6547).
-[^75]: Abrogé par le ch. I de la LF du 13 déc. 2002, avec effet au 1er juin 2003 (RO 2003 1021; FF 2002 6482).
-[^76]: Introduit par l’annexe ch. 3 de la LF du 16 déc. 2016 (Intégration), en vigueur depuis le 1er janv. 2019 (RO 2017 6521, 2018 3171; FF 2013 2131, 2016 2665).
-[^77]: Nouvelle dénomination selon l’ACF du 17 mai 2000 (non publié).
-[^78]: Nouvelle teneur selon l’annexe ch. 64 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^79]: Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965; FF 1994 III 1059)
-[^80]: Nouvelle teneur selon l’annexe ch. 64 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^81]: Actuellement: art. 24 à 24e.
-[^82]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
-[^83]: Introduit par l’annexe ch. 5 de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^84]: Nouvelle teneur selon le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^85]: Abrogée par le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^86]: Abrogé par le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^87]: Nouvelle teneur selon le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^22]: Introduite par l’annexe ch. II 5 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^23]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
+[^24]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
+[^25]: Nouvelle teneur selon l’annexe ch. II 5 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^26]: Introduite par l’annexe ch. II 5 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^27]: Introduite par l’annexe ch. II 5 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^28]: Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
+[^29]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
+[^30]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
+[^31]: Anciennement art. 8, al. 2 et 3. Introduits par le ch. I de la LF du 17 déc. 2010 (RO 2011 2913; FF 2007 5477). Abrogés par l’art. 24 ch. 2 de la LF du 20 mars 2015 sur les résidences secondaires, avec effet au 1er janv. 2016 (RO 2015 5657; FF 2014 2209).
+[^32]: Introduit par l’annexe ch. II 5 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^33]: RS 814.01
+[^34]: RS 451
+[^35]: Nouvelle teneur selon le ch. II 2 de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
+[^36]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
+[^37]: Introduit par le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^38]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
+[^39]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
+[^40]: Introduit par le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^41]: RS 814.01
+[^42]: Introduit par le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^43]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
+[^44]: Introduit par le ch. I de la LF du 23 mars 2007 (RO 2007 3637; FF 2005 6629). Nouvelle teneur selon le ch. III de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; 2025 636; FF 2021 1666).
+[^45]: Phrase introduite par le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^46]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^47]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er mai 2014 (RO 2014 905; FF 2012 6115 6133).
+[^48]: RS 211.412.11
+[^49]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
+[^50]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^51]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er mai 2014 (RO 2014 905; FF 2012 6115 6133).
+[^52]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^53]: Introduit par le ch. II de la LF du 22 juin 2007 (RO 2007 6095; FF 2006 6027). Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
+[^54]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^55]: Nouvelle teneur selon le ch. III de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; 2025 636; FF 2021 1666).
+[^56]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^57]: Introduit par le ch. III de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; 2025 636; FF 2021 1666).
+[^58]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
+[^59]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er avril 1996 (RO 1996 965; FF 1994 III 1059).
+[^60]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^61]: Introduit par le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^62]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
+[^63]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^64]: Introduit par le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^65]: Introduit par le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^66]: Anciennement art. 24bis. Introduit par le ch. III de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; 2025 636; FF 2021 1666).
+[^67]: RS 730.0
+[^68]: Anciennement art. 24ter. Introduit par le ch. III de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; 2025 636; FF 2021 1666).
+[^69]: Introduit par le ch. I et II de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^70]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
+[^71]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
+[^72]: RS 211.412.11
+[^73]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^74]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^75]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^76]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^77]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^78]: RS 211.412.11
+[^79]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
+[^80]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^81]: Nouvelle teneur selon le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er nov. 2012 (RO 2012 5535; FF 2011 6533 6547).
+[^82]: Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er nov. 2012 (RO 2012 5535; FF 2011 6533 6547).
+[^83]: Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er nov. 2012 (RO 2012 5535; FF 2011 6533 6547)
+[^84]: Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er nov. 2012 (RO 2012 5535; FF 2011 6533 6547).
+[^85]: Introduit par le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^86]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
+[^87]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er mai 2014 (RO 2014 905; FF 2012 6115 6133).
 [^88]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
-[^89]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
-[^90]: RO 2011 2913; FF 2007 5477.Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
-[^91]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
-[^92]: ACF du 14 nov. 1979
+[^89]: Introduit par le ch. I de la LF du 23 mars 2007 (RO 2007 3637; FF 2005 6629). Abrogé par le ch. I de la LF du 22 mars 2013, avec effet au 1er mai 2014 (RO 2014 905; FF 2012 6115 6133).
+[^90]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^91]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^92]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^93]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er mai 2014 (RO 2014 905; FF 2012 6115 6133).
+[^94]: Introduit par le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^95]: Introduit par le ch. I de la LF du 6 oct. 1995 (RO 1996 965; FF 1994 III 1059). Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
+[^96]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
+[^97]: Entrent en vigueur le 1er juil. 2026 (RO 2025 640; FF 2018 7423).
+[^98]: Introduit par le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^99]: Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965; FF 1994 III 1059)
+[^100]: Introduit par le ch. I de la LF du 23 mars 2007 (RO 2007 3637; FF 2005 6629). Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er janv. 2026 (RO 2025 640; FF 2018 7423).
+[^101]: Abrogé par le ch. I de la LF du 13 déc. 2002, avec effet au 1er juin 2003 (RO 2003 1021; FF 2002 6482).
+[^102]: Introduit par l’annexe ch. 3 de la LF du 16 déc. 2016 (Intégration), en vigueur depuis le 1er janv. 2019 (RO 2017 6521, 2018 3171; FF 2013 2131, 2016 2665).
+[^103]: Nouvelle dénomination selon l’ACF du 17 mai 2000 (non publié).
+[^104]: Nouvelle teneur selon l’annexe ch. 64 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^105]: Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965; FF 1994 III 1059)
+[^106]: Nouvelle teneur selon l’annexe ch. 64 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^107]: Actuellement: art. 24 à 24e.
+[^108]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^109]: Introduit par l’annexe ch. 5 de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^110]: Nouvelle teneur selon le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^111]: Abrogée par le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^112]: Abrogé par le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^113]: Nouvelle teneur selon le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^114]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^115]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
+[^116]: RO 2011 2913; FF 2007 5477.Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
+[^117]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
+[^118]: ACF du 14 nov. 1979
