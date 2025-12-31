@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/164"
 title: "Verordnung vom 3. Juli 2001 über die Prämienverbilligung in der Krankenversicherung für Rentner und Rentnerinnen, die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen (VPVKEU)"
 short: "VPVKEU"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2002-164-20230101-de-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2002-164-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Prämienverbilligung in der Krankenversicherung <br>für
 
 (VPVKEU)
 
-vom 3. Juli 2001 (Stand am 1. Januar 2023)
+vom 3. Juli 2001 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -137,7 +137,7 @@ Erlöscht der Anspruch auf Prämienverbilligungen, so erhebt der Versicherer den
 
 ###### Art. 17 Abrechnung und Kontrolle der Verwendung der Bundesbeiträge
 
-<sup>1</sup> Artikel 5 Absätze 1 und 2 sowie Artikel 6 der Verordnung vom 7. November 2007[^21] über den Beitrag des Bundes zur Prämienverbilligung in der Krankenversicherung (VPVK) sind in Bezug auf die Abrechnung und Kontrolle der Verwendung der Bundesbeiträge sinngemäss anwendbar.[^22]
+<sup>1</sup> Artikel 21 Absätze 1 und 2 sowie Artikel 22 der Verordnung vom 12. September 2025[^21] über die Beiträge der Kantone und des Bundes zur Prämienverbilligung in der Krankenversicherung sind in Bezug auf die Abrechnung und Kontrolle der Verwendung der Bundesbeiträge sinngemäss anwendbar.[^22]
 
 <sup>2</sup> Die Angaben auf dem Formular, das für die Abrechnung benötigt wird, sind nach den Mitgliedstaaten der Europäischen Union, nach Island, nach Norwegen, nach dem Vereinigten Königreich und nach den Versicherern zu differenzieren.[^23]
 
@@ -188,7 +188,7 @@ v = u * r(a) / r(p)
 [^19]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901).
 [^20]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
 [^21]: SR 832.112.4
-[^22]: Fassung gemäss Art. 9 Abs. 2 der V vom 7. Nov. 2007 über den Bundesbeitrag zur Prämienverbilligung in der Krankenversicherung, in Kraft seit 1. Jan. 2008 (AS 2007 6071).
+[^22]: Fassung gemäss Art. 26 Ziff. 2 der V vom 12. Sept. 2025 über die Beiträge der Kantone und des Bundes zur Prämienverbilligung in der Krankenversicherung, in Kraft seit 1. Jan. 2026 (AS 2025 581).
 [^23]: Fassung gemäss Ziff. I 5 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
 [^24]: Fassung gemäss Ziff. I 5 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
 [^25]: Aufgehoben durch Ziff. IV 53 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
