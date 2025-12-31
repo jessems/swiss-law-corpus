@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "211.54"
 title: "Reglement über den Ausbildungsfonds für den Kanton St.Gallen"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/211.54/versions/3768/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/211.54/versions/3835/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35048"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über den Ausbildungsfonds für den Kanton St.Gallen
 
-vom 19.11.2024 (Stand 01.01.2025)
+vom 19.11.2024 (Stand 01.01.2026)
 
 Die Regierung des Kantons St.Gallen
 
@@ -25,7 +25,7 @@ als Reglement:[^1]
 
 <sup>1</sup> Dieser Erlass regelt den Ausbildungsfonds für den Kanton St.Gallen (nachfolgend Ausbildungsfonds).
 
-<sup>2</sup> Der Ausbildungsfonds ist eine unselbständige Stiftung, in dem die bisherigen Fonds Custer-Ritterscher Betriebsfonds, Bébié-Stiftung für Fachschulstipendien, Jean Reiser’scher Lehrlingsfonds, Otto-Weber-Fonds und Stipendienfonds Hof Oberkirch zusammengeführt sind.
+<sup>2</sup> Der Ausbildungsfonds ist eine unselbständige Stiftung, in dem die bisherigen Fonds Custer-Ritterscher Betriebsfonds, Bébié-Stiftung für Fachschulstipendien, Jean Reiser’scher Lehrlingsfonds, Otto-Weber-Fonds, Stipendienfonds Hof Oberkirch und Ernst-Schürpf-Stiftung zusammengeführt sind.\*
 
 ###### Art. 2 Zweck
 
@@ -83,11 +83,13 @@ nGS 2024-047
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2024-047 | 19.11.2024 | 01.01.2025 |
+| Art. 1, Abs. 2 | geändert | 2025-067 | 09.12.2025 | 01.01.2026 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 19.11.2024 | 01.01.2025 | Erlass | Grunderlass | 2024-047 |
+| 09.12.2025 | 01.01.2026 | Art. 1, Abs. 2 | geändert | 2025-067 |
 
 [^1]: In Vollzug ab 1. Januar 2025.
