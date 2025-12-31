@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "620"
 title: "Steuergesetz"
 lang: "de"
-version: "2025-06-01"
-source: "https://www.lexfind.ch/tolv/253157/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258110/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9796"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 620
 Steuergesetz
 (StG)
-vom 22. November 1999 (Stand 1. Juni 2025)
+vom 22. November 1999 (Stand 1. Januar 2026)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 19991, *
@@ -490,7 +490,7 @@ Die Steuer, die an die Stelle der Einkommenssteuer tritt, wird nach den jährlic
 der Bemessungsperiode im In- und Ausland entstandenen Lebenshaltungskosten der
 steuerpflichtigen Person und der von ihr unterhaltenen Personen, mindestens aber nach
 dem höchsten der folgenden Beträge bemessen: *
-a. * 646 700 Franken,
+a. * 647 100 Franken,
 b. * für Steuerpflichtige mit eigenem Haushalt: dem Siebenfachen des jährlichen Mietzinses oder des Mietwerts (100%) nach § 28 Absätze 2 und 3,
 c. * für die übrigen Steuerpflichtigen: dem Dreifachen des jährlichen Pensionspreises
 für Unterkunft und Verpflegung am Ort des Aufenthalts nach § 8.
@@ -932,13 +932,13 @@ die Bestimmungen des Grundstückgewinnsteuergesetzes,
 k. * die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach
 den Geldspielgesetz vom 29. September 201713 (BGS) zugelassen sind, sofern
 diese Gewinne nicht aus selbständiger Erwerbstätigkeit stammen,
-kbis. * die einzelnen Gewinne bis zum Betrag von 1 070 400 Franken aus der Teilnahme
+kbis. * die einzelnen Gewinne bis zum Betrag von 1 071 000 Franken aus der Teilnahme
 an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind,
 kter. * die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind,
 l. * der Sold der Milizfeuerwehrleute für Dienstleistungen im Zusammenhang mit der
 Erfüllung der Kernaufgabe der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen
 Schadenabwehr, Elementarschadenbewältigung und dergleichen) bis zum Betrag
-von jährlich 5300 Franken; ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt,
+von jährlich 5400 Franken; ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt,
 m. * die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Artikel 1 Absatz 2d und e BGS diesem nicht unterstehen, sofern die Grenze von 1100 Franken nicht überschritten wird,
 n. * Einkünfte aufgrund des Bundesgesetzes über Überbrückungsleistungen für ältere
 Arbeitslose vom 19. Juni 202014.
@@ -1187,7 +1187,7 @@ die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von 5600 Franken an
 197617 über die politischen Rechte eingetragen sind,
 2. * in einem kantonalen Parlament vertreten sind,
 3. * in einem Kanton bei den letzten Wahlen des kantonalen Parlaments mindestens 3 Prozent der Stimmen erreicht haben,
-l. * die nachgewiesenen Kosten bis 20 000 Franken für die Drittbetreuung jedes Kindes, welches das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese
+l. * die nachgewiesenen Kosten bis 20 200 Franken für die Drittbetreuung jedes Kindes, welches das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese
 Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, der Ausbildung oder der Erwerbsunfähigkeit der steuerpflichtigen Person stehen,
 m. * die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich der
 Umschulungskosten, bis zum Gesamtbetrag von 13 000 Franken, sofern:
@@ -1239,25 +1239,25 @@ Nr. 620
 Vom Reineinkommen werden abgezogen: *
 a. * für jedes minderjährige oder in Ausbildung stehende Kind, für dessen Unterhalt
 die steuerpflichtige Person sorgt,
-1. * 8 000 Franken,
+1. * 8 100 Franken,
 2. * …
 3. * 13 200 Franken, wenn das Kind in schulischer oder beruflicher Ausbildung
 steht und sich dafür ständig am auswärtigen Ausbildungsort aufhalten muss,
 b. * für jedes im eigenen Haushalt lebende Kind, welches das 14. Altersjahr noch nicht
 vollendet hat, 2000 Franken für die eigene Betreuung; der Abzug erhöht sich auf
-höchstens 20 000 Franken für die ungedeckten Kosten der Drittbetreuung jedes
+höchstens 20 200 Franken für die ungedeckten Kosten der Drittbetreuung jedes
 Kindes, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit oder Ausbildung der steuerpflichtigen Person stehen,
 c. * für jedes im eigenen Haushalt lebende Kind, welches das 14. Altersjahr noch nicht
 vollendet hat, 2000 Franken für die eigene Betreuung; der Abzug erhöht sich um
 die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in
 direktem kausalem Zusammenhang mit der Erwerbsunfähigkeit der steuerpflichtigen Person stehen,
 d. * für jede erwerbsunfähige oder beschränkt erwerbsfähige Person, an deren Unterhalt die steuerpflichtige Person mindestens einen Beitrag in der Höhe des Abzugs
-leistet, 2700 Franken; der Abzug kann nicht beansprucht werden für den Ehegatten oder für Kinder, für die der steuerpflichtigen Person ein Abzug gemäss Absatz
+leistet, 2800 Franken; der Abzug kann nicht beansprucht werden für den Ehegatten oder für Kinder, für die der steuerpflichtigen Person ein Abzug gemäss Absatz
 1a oder § 40 Absatz 1c zusteht; verwitweten, in getrennter Ehe lebenden, geschiedenen und ledigen Steuerpflichtigen ohne Kinder, denen der Tarif nach § 57 Absatz 2 zusteht, wird der Abzug nur für unterstützungsbedürftige Personen gewährt,
 die nicht im Haushalt der steuerpflichtigen Person leben,
-e. * 14 Prozent der Differenz zwischen 50 000 Franken und dem Reineinkommen bei
+e. * 14 Prozent der Differenz zwischen 50 400 Franken und dem Reineinkommen bei
 Personen, die zum Einkommenssteuertarif nach § 57 Absatz 1 besteuert werden,
-f. * 14 Prozent der Differenz zwischen 80 000 Franken und dem Reineinkommen bei
+f. * 14 Prozent der Differenz zwischen 80 700 Franken und dem Reineinkommen bei
 Personen, die zum Einkommenssteuertarif nach § 57 Absatz 2 besteuert werden.
 2
 Ehegatten in rechtlich und tatsächlich ungetrennter Ehe können die Abzüge gemäss
@@ -1595,9 +1595,8 @@ b. * 0,50 Prozent der nächsten:
 Fr. 2 400.–
 c. * 1,00 Prozent der nächsten:
 Fr. 3 200.–
-d.
-2,00 Prozent der nächsten:
-Fr. 1 100.–
+d. * 2,00 Prozent der nächsten:
+Fr. 1 200.–
 e. * 3,00 Prozent der nächsten:
 Fr. 1 200.–
 f. * 4,00 Prozent der nächsten:
@@ -1611,8 +1610,8 @@ Fr. 53 800.–
 k. * 5,50 Prozent der nächsten:
 Fr. 26 200.–
 l. * 5,80 Prozent der nächsten:
-Fr. 1 903 000.–
-Bei Einkommen über 2 093 000 Franken beträgt die Steuer je Einheit 5,7 Prozent des
+Fr. 1 906 700.–
+Bei Einkommen über 2 096 800 Franken beträgt die Steuer je Einheit 5,7 Prozent des
 Einkommens.
 2
 
@@ -1633,14 +1632,14 @@ Fr. 2 100.–
 f. * 3,50 Prozent der nächsten:
 Fr. 4 200.–
 g. * 4,50 Prozent der nächsten:
-Fr. 66 500.–
+Fr. 66 700.–
 h. * 5,00 Prozent der nächsten:
 Fr. 38 900.–
 i. * 5,50 Prozent der nächsten:
 Fr. 21 100.–
 k. * 5,80 Prozent der nächsten:
-Fr. 1 265 300.–
-Bei Einkommen über 1 424 300 Franken beträgt die Steuer je Einheit 5,6 Prozent des
+Fr. 1 266 300.–
+Bei Einkommen über 1 425 500 Franken beträgt die Steuer je Einheit 5,6 Prozent des
 Einkommens.
 3
 
@@ -3289,7 +3288,7 @@ Quelle besteuerten Personen.
 Der Regierungsrat regelt die Grundzüge der Veranlagung durch die Einwohnergemeinden in der Verordnung.
 3
 
-Die Dienststelle Steuern des Kantons wählt die zur Veranlagung befugten Personen.
+Die Dienststelle Steuern des Kantons ermächtigt die zur Veranlagung befugten Personen. *
 
 § 126
 
@@ -5839,6 +5838,7 @@ Ingress
 § 21 Abs. 3, a.
 § 21 Abs. 3, a.
 § 21 Abs. 3, a.
+§ 21 Abs. 3, a.
 § 21 Abs. 3, b.
 § 21 Abs. 3, c.
 § 21 Abs. 4
@@ -5867,7 +5867,6 @@ Ingress
 § 27 Abs. 4
 § 27 Abs. 5
 § 27 Abs. 6
-§ 27 Abs. 7
 
 Beschlussdatum
 22.11.1999
@@ -5901,6 +5900,7 @@ Beschlussdatum
 12.12.2016
 05.09.2023
 15.10.2024
+16.09.2025
 12.12.2016
 12.12.2016
 07.11.2011
@@ -5926,7 +5926,6 @@ Beschlussdatum
 09.03.2009
 12.12.2016
 09.03.2009
-17.06.2019
 17.06.2019
 17.06.2019
 17.06.2019
@@ -5963,6 +5962,7 @@ Inkrafttreten
 01.01.2018
 01.01.2024
 01.01.2025
+01.01.2026
 01.01.2018
 01.01.2018
 01.01.2013
@@ -5988,7 +5988,6 @@ Inkrafttreten
 01.01.2009
 01.01.2018
 01.01.2011
-01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
@@ -6025,33 +6024,33 @@ geändert
 eingefügt
 geändert
 geändert
-eingefügt
-eingefügt
 geändert
 eingefügt
 eingefügt
 geändert
 eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
 eingefügt
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 
@@ -6087,6 +6086,7 @@ G 2017-035
 G 2017-035
 K 2023 2658
 K 2024 3000
+K 2025 2817
 G 2017-035
 G 2017-035
 G 2012 117
@@ -6115,10 +6115,10 @@ G 2009 321
 G 2019-042
 G 2019-042
 G 2019-042
-G 2019-042
 
 Nr. 620
 Element
+§ 27 Abs. 7
 § 27 Abs. 8
 § 27 Abs. 9
 § 27a
@@ -6130,7 +6130,9 @@ Element
 § 31 Abs. 1, kbis.
 § 31 Abs. 1, kbis.
 § 31 Abs. 1, kbis.
+§ 31 Abs. 1, kbis.
 § 31 Abs. 1, kter.
+§ 31 Abs. 1, l.
 § 31 Abs. 1, l.
 § 31 Abs. 1, l.
 § 31 Abs. 1, m.
@@ -6181,12 +6183,10 @@ Element
 § 40 Abs. 1, k., 1.
 § 40 Abs. 1, k., 2.
 § 40 Abs. 1, k., 3.
-§ 40 Abs. 1, l.
-§ 40 Abs. 1, l.
-§ 40 Abs. 1, l.
 
 107
 Beschlussdatum
+17.06.2019
 17.06.2019
 18.03.2024
 09.03.2009
@@ -6198,9 +6198,11 @@ Beschlussdatum
 17.06.2019
 05.09.2023
 15.10.2024
+16.09.2025
 17.06.2019
 12.12.2016
 05.09.2023
+16.09.2025
 12.12.2016
 17.06.2019
 05.09.2023
@@ -6249,11 +6251,9 @@ Beschlussdatum
 05.09.2023
 12.12.2016
 12.12.2016
-12.12.2016
-06.09.2022
-05.09.2023
 
 Inkrafttreten
+01.01.2020
 01.01.2020
 01.01.2025
 01.01.2010
@@ -6265,9 +6265,11 @@ Inkrafttreten
 01.01.2020
 01.01.2024
 01.01.2025
+01.01.2026
 01.01.2020
 01.01.2018
 01.01.2024
+01.01.2026
 01.01.2018
 01.01.2020
 01.01.2024
@@ -6316,14 +6318,12 @@ Inkrafttreten
 01.01.2024
 01.01.2018
 01.01.2018
-01.01.2018
-01.01.2023
-01.01.2024
 
 Änderung
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -6332,8 +6332,10 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
+geändert
 geändert
 eingefügt
 geändert
@@ -6383,11 +6385,9 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-eingefügt
-geändert
-geändert
 
 Fundstelle G
+G 2019-042
 G 2019-042
 G 2024-074
 G 2009 321
@@ -6399,9 +6399,11 @@ G 2019-042
 G 2019-042
 K 2023 2658
 K 2024 3000
+K 2025 2817
 G 2019-042
 G 2017-035
 K 2023 2658
+K 2025 2817
 G 2017-035
 G 2019-042
 K 2023 2658
@@ -6450,12 +6452,13 @@ G 2017-035
 K 2023 2658
 G 2017-035
 G 2017-035
-G 2017-031
-K 2022 3251
-K 2023 2658
 
 108
 Element
+§ 40 Abs. 1, l.
+§ 40 Abs. 1, l.
+§ 40 Abs. 1, l.
+§ 40 Abs. 1, l.
 § 40 Abs. 1, l.
 § 40 Abs. 1, m.
 § 40 Abs. 1, m.
@@ -6478,21 +6481,26 @@ Element
 § 42 Abs. 1, a., 1.
 § 42 Abs. 1, a., 1.
 § 42 Abs. 1, a., 1.
+§ 42 Abs. 1, a., 1.
 § 42 Abs. 1, a., 2.
 § 42 Abs. 1, a., 2.
 § 42 Abs. 1, a., 2.
 § 42 Abs. 1, a., 3.
 § 42 Abs. 1, a., 3.
 § 42 Abs. 1, a., 3.
+§ 42 Abs. 1, b.
 § 42 Abs. 1, b.
 § 42 Abs. 1, b.
 § 42 Abs. 1, b.
 § 42 Abs. 1, b.
 § 42 Abs. 1, c.
 § 42 Abs. 1, c.
+§ 42 Abs. 1, d.
 § 42 Abs. 1, d.
 § 42 Abs. 1, d.
 § 42 Abs. 1, e.
+§ 42 Abs. 1, e.
+§ 42 Abs. 1, f.
 § 42 Abs. 1, f.
 § 42 Abs. 2
 § 42 Abs. 2
@@ -6512,19 +6520,14 @@ Element
 § 49a
 § 52 Abs. 1, a.
 § 52 Abs. 1, b.
-§ 52 Abs. 1, c.
-§ 52 Abs. 1, c.
-§ 57
-§ 57
-§ 57 Abs. 1
-§ 57 Abs. 1
-§ 57 Abs. 1
-§ 57 Abs. 1
-§ 57 Abs. 1, a.
 
 Nr. 620
 Beschlussdatum
+12.12.2016
+06.09.2022
+05.09.2023
 18.03.2024
+16.09.2025
 12.12.2016
 06.09.2022
 05.09.2023
@@ -6546,6 +6549,7 @@ Beschlussdatum
 06.09.2022
 05.09.2023
 18.03.2024
+16.09.2025
 06.09.2022
 05.09.2023
 18.03.2024
@@ -6556,12 +6560,16 @@ Beschlussdatum
 06.09.2022
 05.09.2023
 18.03.2024
+16.09.2025
 12.12.2016
 18.03.2024
 06.09.2022
 18.03.2024
+16.09.2025
 18.03.2024
+16.09.2025
 18.03.2024
+16.09.2025
 11.09.2006
 12.12.2016
 09.03.2009
@@ -6580,18 +6588,13 @@ Beschlussdatum
 09.09.2019
 17.06.2019
 17.06.2019
-11.09.2006
-17.06.2019
-06.09.2022
-05.09.2023
-09.03.2009
-06.09.2022
-05.09.2023
-15.10.2024
-06.09.2022
 
 Inkrafttreten
+01.01.2018
+01.01.2023
+01.01.2024
 01.01.2025
+01.01.2026
 01.01.2018
 01.01.2023
 01.01.2024
@@ -6613,6 +6616,7 @@ Inkrafttreten
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
 01.01.2023
 01.01.2024
 01.01.2025
@@ -6623,12 +6627,16 @@ Inkrafttreten
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
 01.01.2018
 01.01.2025
 01.01.2023
 01.01.2025
+01.01.2026
 01.01.2025
+01.01.2026
 01.01.2025
+01.01.2026
 01.01.2008
 01.01.2018
 01.01.2010
@@ -6647,17 +6655,12 @@ Inkrafttreten
 01.01.2022
 01.01.2020
 01.01.2020
-01.01.2008
-01.01.2020
-01.01.2023
-01.01.2024
-01.01.2011
-01.01.2023
-01.01.2024
-01.01.2025
-01.01.2023
 
 Änderung
+eingefügt
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -6682,6 +6685,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -6694,8 +6698,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -6712,20 +6720,15 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 
 Fundstelle G
+G 2017-031
+K 2022 3251
+K 2023 2658
 G 2024-074
+K 2025 2817
 G 2017-035
 K 2022 3251
 K 2023 2658
@@ -6747,6 +6750,7 @@ G 2012 45
 K 2022 3251
 K 2023 2658
 G 2024-074
+K 2025 2817
 K 2022 3251
 K 2023 2658
 G 2024-074
@@ -6757,12 +6761,16 @@ G 2017-031
 K 2022 3251
 K 2023 2658
 G 2024-074
+K 2025 2817
 G 2017-031
 G 2024-074
 K 2022 3251
 G 2024-074
+K 2025 2817
 G 2024-074
+K 2025 2817
 G 2024-074
+K 2025 2817
 G 2007 9
 G 2017-031
 G 2009 321
@@ -6781,23 +6789,25 @@ G 2007 9
 G 2021-064
 G 2019-042
 G 2019-042
-G 2007 9
-G 2019-042
-K 2022 3251
-K 2023 2658
-G 2009 321
-K 2022 3251
-K 2023 2658
-K 2024 3000
-K 2022 3251
 
 Nr. 620
 Element
+§ 52 Abs. 1, c.
+§ 52 Abs. 1, c.
+§ 57
+§ 57
+§ 57 Abs. 1
+§ 57 Abs. 1
+§ 57 Abs. 1
+§ 57 Abs. 1
+§ 57 Abs. 1
+§ 57 Abs. 1, a.
 § 57 Abs. 1, a.
 § 57 Abs. 1, a.
 § 57 Abs. 1, b.
 § 57 Abs. 1, c.
 § 57 Abs. 1, c.
+§ 57 Abs. 1, d.
 § 57 Abs. 1, e.
 § 57 Abs. 1, f.
 § 57 Abs. 1, f.
@@ -6814,6 +6824,8 @@ Element
 § 57 Abs. 1, l.
 § 57 Abs. 1, l.
 § 57 Abs. 1, l.
+§ 57 Abs. 1, l.
+§ 57 Abs. 2
 § 57 Abs. 2
 § 57 Abs. 2
 § 57 Abs. 2
@@ -6830,11 +6842,13 @@ Element
 § 57 Abs. 2, g.
 § 57 Abs. 2, g.
 § 57 Abs. 2, g.
+§ 57 Abs. 2, g.
 § 57 Abs. 2, h.
 § 57 Abs. 2, h.
 § 57 Abs. 2, h.
 § 57 Abs. 2, i.
 § 57 Abs. 2, i.
+§ 57 Abs. 2, k.
 § 57 Abs. 2, k.
 § 57 Abs. 2, k.
 § 57 Abs. 2, k.
@@ -6843,6 +6857,278 @@ Element
 § 58 Abs. 2
 § 59a
 § 59b
+
+109
+Beschlussdatum
+11.09.2006
+17.06.2019
+06.09.2022
+05.09.2023
+09.03.2009
+06.09.2022
+05.09.2023
+15.10.2024
+16.09.2025
+06.09.2022
+05.09.2023
+15.10.2024
+06.09.2022
+06.09.2022
+15.10.2024
+16.09.2025
+05.09.2023
+06.09.2022
+05.09.2023
+06.09.2022
+05.09.2023
+06.09.2022
+05.09.2023
+15.10.2024
+06.09.2022
+05.09.2023
+15.10.2024
+05.09.2023
+15.10.2024
+06.09.2022
+05.09.2023
+15.10.2024
+16.09.2025
+09.03.2009
+06.09.2022
+05.09.2023
+15.10.2024
+16.09.2025
+06.09.2022
+05.09.2023
+15.10.2024
+06.09.2022
+05.09.2023
+15.10.2024
+05.09.2023
+06.09.2022
+05.09.2023
+06.09.2022
+05.09.2023
+15.10.2024
+16.09.2025
+06.09.2022
+05.09.2023
+15.10.2024
+06.09.2022
+05.09.2023
+06.09.2022
+05.09.2023
+15.10.2024
+16.09.2025
+11.09.2006
+09.03.2009
+18.03.2024
+11.09.2006
+09.03.2009
+
+Inkrafttreten
+01.01.2008
+01.01.2020
+01.01.2023
+01.01.2024
+01.01.2011
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2026
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2023
+01.01.2023
+01.01.2025
+01.01.2026
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2024
+01.01.2025
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2026
+01.01.2011
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2026
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2026
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2023
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2026
+01.01.2008
+01.01.2009
+01.01.2025
+01.01.2008
+01.01.2011
+
+Änderung
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+
+Fundstelle G
+G 2007 9
+G 2019-042
+K 2022 3251
+K 2023 2658
+G 2009 321
+K 2022 3251
+K 2023 2658
+K 2024 3000
+K 2025 2817
+K 2022 3251
+K 2023 2658
+K 2024 3000
+K 2022 3251
+K 2022 3251
+K 2024 3000
+K 2025 2817
+K 2023 2658
+K 2022 3251
+K 2023 2658
+K 2022 3251
+K 2023 2658
+K 2022 3251
+K 2023 2658
+K 2024 3000
+K 2022 3251
+K 2023 2658
+K 2024 3000
+K 2023 2658
+K 2024 3000
+K 2022 3251
+K 2023 2658
+K 2024 3000
+K 2025 2817
+G 2009 321
+K 2022 3251
+K 2023 2658
+K 2024 3000
+K 2025 2817
+K 2022 3251
+K 2023 2658
+K 2024 3000
+K 2022 3251
+K 2023 2658
+K 2024 3000
+K 2023 2658
+K 2022 3251
+K 2023 2658
+K 2022 3251
+K 2023 2658
+K 2024 3000
+K 2025 2817
+K 2022 3251
+K 2023 2658
+K 2024 3000
+K 2022 3251
+K 2023 2658
+K 2022 3251
+K 2023 2658
+K 2024 3000
+K 2025 2817
+G 2007 9
+G 2009 321
+G 2024-074
+G 2007 9 | G 2007 286
+G 2009 321
+
+110
+Element
 § 59b Abs. 1
 § 60 Abs. 1
 § 60 Abs. 3
@@ -6858,278 +7144,6 @@ Element
 § 70 Abs. 1, c.
 § 70 Abs. 1, k.
 § 70 Abs. 1, l.
-
-109
-Beschlussdatum
-05.09.2023
-15.10.2024
-06.09.2022
-06.09.2022
-15.10.2024
-05.09.2023
-06.09.2022
-05.09.2023
-06.09.2022
-05.09.2023
-06.09.2022
-05.09.2023
-15.10.2024
-06.09.2022
-05.09.2023
-15.10.2024
-05.09.2023
-15.10.2024
-06.09.2022
-05.09.2023
-15.10.2024
-09.03.2009
-06.09.2022
-05.09.2023
-15.10.2024
-06.09.2022
-05.09.2023
-15.10.2024
-06.09.2022
-05.09.2023
-15.10.2024
-05.09.2023
-06.09.2022
-05.09.2023
-06.09.2022
-05.09.2023
-15.10.2024
-06.09.2022
-05.09.2023
-15.10.2024
-06.09.2022
-05.09.2023
-06.09.2022
-05.09.2023
-15.10.2024
-11.09.2006
-09.03.2009
-18.03.2024
-11.09.2006
-09.03.2009
-17.06.2019
-11.09.2006
-01.12.2014
-01.12.2014
-09.03.2009
-09.03.2009
-17.06.2019
-11.09.2006
-17.06.2019
-11.09.2006
-17.06.2019
-17.06.2019
-28.04.2008
-09.03.2009
-12.12.2016
-
-Inkrafttreten
-01.01.2024
-01.01.2025
-01.01.2023
-01.01.2023
-01.01.2025
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2025
-01.01.2023
-01.01.2024
-01.01.2025
-01.01.2024
-01.01.2025
-01.01.2023
-01.01.2024
-01.01.2025
-01.01.2011
-01.01.2023
-01.01.2024
-01.01.2025
-01.01.2023
-01.01.2024
-01.01.2025
-01.01.2023
-01.01.2024
-01.01.2025
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2025
-01.01.2023
-01.01.2024
-01.01.2025
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2025
-01.01.2008
-01.01.2009
-01.01.2025
-01.01.2008
-01.01.2011
-01.01.2020
-01.01.2009
-01.01.2016
-01.01.2016
-01.01.2011
-01.01.2010
-01.01.2020
-01.01.2008
-01.01.2020
-01.01.2008
-01.01.2020
-01.01.2020
-01.08.2008
-01.01.2010
-01.01.2018
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-
-Fundstelle G
-K 2023 2658
-K 2024 3000
-K 2022 3251
-K 2022 3251
-K 2024 3000
-K 2023 2658
-K 2022 3251
-K 2023 2658
-K 2022 3251
-K 2023 2658
-K 2022 3251
-K 2023 2658
-K 2024 3000
-K 2022 3251
-K 2023 2658
-K 2024 3000
-K 2023 2658
-K 2024 3000
-K 2022 3251
-K 2023 2658
-K 2024 3000
-G 2009 321
-K 2022 3251
-K 2023 2658
-K 2024 3000
-K 2022 3251
-K 2023 2658
-K 2024 3000
-K 2022 3251
-K 2023 2658
-K 2024 3000
-K 2023 2658
-K 2022 3251
-K 2023 2658
-K 2022 3251
-K 2023 2658
-K 2024 3000
-K 2022 3251
-K 2023 2658
-K 2024 3000
-K 2022 3251
-K 2023 2658
-K 2022 3251
-K 2023 2658
-K 2024 3000
-G 2007 9
-G 2009 321
-G 2024-074
-G 2007 9 | G 2007 286
-G 2009 321
-G 2019-042
-G 2007 9
-G 2015 60
-G 2015 61
-G 2009 321
-G 2009 321
-G 2019-042
-G 2007 9
-G 2019-042
-G 2007 9
-G 2019-042
-G 2019-042
-G 2008 294
-G 2009 321
-G 2017-035
-
-110
-Element
 § 70 Abs. 1, n.
 § 70 Abs. 2
 § 70 Abs. 3
@@ -7180,24 +7194,24 @@ Element
 § 87 Abs. 2
 § 87a
 § 88
-§ 90 Abs. 1
-§ 90 Abs. 2
-§ 92 Abs. 1, b.
-§ 92 Abs. 3
-§ 93 Abs. 1
-§ 93 Abs. 1
-§ 93 Abs. 1
-§ 93 Abs. 2
-§ 93 Abs. 3
-§ 93 Abs. 4
-§ 93 Abs. 4
-§ 94
-§ 94
-§ 95 Abs. 1
-§ 95 Abs. 1
 
 Nr. 620
 Beschlussdatum
+17.06.2019
+11.09.2006
+01.12.2014
+01.12.2014
+09.03.2009
+09.03.2009
+17.06.2019
+11.09.2006
+17.06.2019
+11.09.2006
+17.06.2019
+17.06.2019
+28.04.2008
+09.03.2009
+12.12.2016
 09.03.2009
 28.04.2008
 28.04.2008
@@ -7248,23 +7262,23 @@ Beschlussdatum
 12.12.2016
 12.12.2016
 09.03.2009
-17.06.2019
-17.06.2019
-09.03.2009
-11.09.2006
-11.09.2006
-17.06.2019
-18.03.2024
-09.03.2009
-12.12.2016
-17.06.2019
-18.03.2024
-13.09.2004
-17.06.2019
-09.03.2009
-17.06.2019
 
 Inkrafttreten
+01.01.2020
+01.01.2009
+01.01.2016
+01.01.2016
+01.01.2011
+01.01.2010
+01.01.2020
+01.01.2008
+01.01.2020
+01.01.2008
+01.01.2020
+01.01.2020
+01.08.2008
+01.01.2010
+01.01.2018
 01.01.2010
 01.08.2008
 01.08.2008
@@ -7315,23 +7329,23 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2012
-01.01.2020
-01.01.2020
-01.01.2010
-01.01.2007
-01.01.2010
-01.01.2020
-01.01.2025
-01.01.2010
-01.01.2018
-01.01.2020
-01.01.2025
-01.01.2005
-01.01.2020
-01.01.2011
-01.01.2020
 
 Änderung
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -7382,23 +7396,23 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
 
 Fundstelle G
+G 2019-042
+G 2007 9
+G 2015 60
+G 2015 61
+G 2009 321
+G 2009 321
+G 2019-042
+G 2007 9
+G 2019-042
+G 2007 9
+G 2019-042
+G 2019-042
+G 2008 294
+G 2009 321
+G 2017-035
 G 2009 321
 G 2008 294
 G 2008 294
@@ -7449,24 +7463,24 @@ G 2009 321
 G 2017-035
 G 2017-035
 G 2009 321
-G 2019-042
-G 2019-042
-G 2009 321
-G 2007 9
-G 2007 9
-G 2019-042
-G 2024-074
-G 2009 321
-G 2017-035
-G 2019-042
-G 2024-074
-G 2004 513
-G 2019-042
-G 2009 321
-G 2019-042
 
 Nr. 620
 Element
+§ 90 Abs. 1
+§ 90 Abs. 2
+§ 92 Abs. 1, b.
+§ 92 Abs. 3
+§ 93 Abs. 1
+§ 93 Abs. 1
+§ 93 Abs. 1
+§ 93 Abs. 2
+§ 93 Abs. 3
+§ 93 Abs. 4
+§ 93 Abs. 4
+§ 94
+§ 94
+§ 95 Abs. 1
+§ 95 Abs. 1
 § 95 Abs. 3
 § 95 Abs. 4
 § 97 Abs. 3
@@ -7517,24 +7531,24 @@ Titel 1.4.2
 § 112 Abs. 1, c.
 § 112 Abs. 2
 § 112 Abs. 3
-§ 112a
-§ 113
-§ 113 Abs. 1
-§ 114 Abs. 1, d.
-§ 114 Abs. 1, d.
-§ 114 Abs. 1, e.
-§ 114 Abs. 2
-§ 114 Abs. 4
-§ 115 Abs. 2
-§ 115 Abs. 3
-§ 116
-§ 116 Abs. 1
-§ 116 Abs. 1, a.
-§ 116 Abs. 1, b.
-§ 116 Abs. 1, c.
 
 111
 Beschlussdatum
+17.06.2019
+17.06.2019
+09.03.2009
+11.09.2006
+11.09.2006
+17.06.2019
+18.03.2024
+09.03.2009
+12.12.2016
+17.06.2019
+18.03.2024
+13.09.2004
+17.06.2019
+09.03.2009
+17.06.2019
 12.12.2016
 12.12.2016
 18.03.2024
@@ -7585,23 +7599,23 @@ Beschlussdatum
 17.06.2019
 17.06.2019
 17.06.2019
-17.06.2019
-17.06.2019
-17.06.2019
-12.12.2016
-17.06.2019
-12.12.2016
-17.06.2019
-17.06.2019
-17.06.2019
-17.06.2019
-17.06.2019
-17.06.2019
-17.06.2019
-17.06.2019
-17.06.2019
 
 Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2010
+01.01.2007
+01.01.2010
+01.01.2020
+01.01.2025
+01.01.2010
+01.01.2018
+01.01.2020
+01.01.2025
+01.01.2005
+01.01.2020
+01.01.2011
+01.01.2020
 01.01.2018
 01.01.2018
 01.01.2025
@@ -7652,23 +7666,23 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2018
-01.01.2021
-01.01.2018
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
 
 Änderung
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -7719,23 +7733,23 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 
 Fundstelle G
+G 2019-042
+G 2019-042
+G 2009 321
+G 2007 9
+G 2007 9
+G 2019-042
+G 2024-074
+G 2009 321
+G 2017-035
+G 2019-042
+G 2024-074
+G 2004 513
+G 2019-042
+G 2009 321
+G 2019-042
 G 2017-029
 G 2017-029
 G 2024-074
@@ -7786,24 +7800,24 @@ G 2019-042
 G 2019-042
 G 2019-042
 G 2019-042
-G 2019-042
-G 2019-042
-G 2019-042
-G 2017-035
-G 2019-042
-G 2017-035
-G 2019-042
-G 2019-042
-G 2019-042
-G 2019-042
-G 2019-042
-G 2019-042
-G 2019-042
-G 2019-042
-G 2019-042
 
 112
 Element
+§ 112a
+§ 113
+§ 113 Abs. 1
+§ 114 Abs. 1, d.
+§ 114 Abs. 1, d.
+§ 114 Abs. 1, e.
+§ 114 Abs. 2
+§ 114 Abs. 4
+§ 115 Abs. 2
+§ 115 Abs. 3
+§ 116
+§ 116 Abs. 1
+§ 116 Abs. 1, a.
+§ 116 Abs. 1, b.
+§ 116 Abs. 1, c.
 § 116 Abs. 2
 § 116 Abs. 3
 § 116 Abs. 4
@@ -7825,6 +7839,7 @@ Element
 § 123 Abs. 1
 § 124 Abs. 2
 § 125
+§ 125 Abs. 3
 § 126 Abs. 2
 § 132 Abs. 3
 § 134 Abs. 4
@@ -7853,25 +7868,24 @@ Titel 1.5.5.2
 § 178a
 § 181
 § 184 Abs. 3
-§ 186 Abs. 4
-§ 189 Abs. 1
-§ 189 Abs. 2
-§ 189 Abs. 3
-§ 190 Abs. 1
-§ 191 Abs. 1
-§ 196 Abs. 3
-§ 200 Abs. 3
-§ 201 Abs. 5
-§ 205 Abs. 1
-§ 209 Abs. 4
-§ 210 Abs. 1
-§ 210 Abs. 2
-§ 211 Abs. 3
-§ 211 Abs. 4
-§ 211 Abs. 5
 
 Nr. 620
 Beschlussdatum
+17.06.2019
+17.06.2019
+17.06.2019
+12.12.2016
+17.06.2019
+12.12.2016
+17.06.2019
+17.06.2019
+17.06.2019
+17.06.2019
+17.06.2019
+17.06.2019
+17.06.2019
+17.06.2019
+17.06.2019
 17.06.2019
 17.06.2019
 17.06.2019
@@ -7893,6 +7907,7 @@ Beschlussdatum
 18.03.2024
 25.01.2010
 25.01.2010
+20.10.2025
 17.06.2019
 16.06.2008
 21.10.2024
@@ -7921,24 +7936,23 @@ Beschlussdatum
 09.03.2009
 12.12.2016
 13.12.2011
-13.12.2011
-25.01.2010
-13.09.2004
-25.01.2010
-18.03.2024
-11.09.2006
-11.09.2006
-12.12.2016
-11.09.2006
-14.03.2017
-11.09.2006
-12.12.2016
-12.12.2016
-09.03.2009
-09.03.2009
-09.03.2009
 
 Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2018
+01.01.2021
+01.01.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -7960,6 +7974,7 @@ Inkrafttreten
 01.01.2025
 01.01.2013
 01.01.2013
+01.01.2026
 01.01.2020
 01.01.2009
 01.06.2025
@@ -7988,25 +8003,24 @@ Inkrafttreten
 01.01.2010
 01.01.2018
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2005
-01.01.2013
-01.01.2025
-01.01.2007
-01.01.2007
-01.01.2018
-01.01.2009
-01.04.2017
-01.01.2007
-01.01.2018
-01.01.2018
-01.01.2010
-01.01.2010
-01.01.2010
 
 Änderung
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 Titel geändert
@@ -8029,6 +8043,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -8055,24 +8070,23 @@ geändert
 eingefügt
 aufgehoben
 geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 
 Fundstelle G
+G 2019-042
+G 2019-042
+G 2019-042
+G 2017-035
+G 2019-042
+G 2017-035
+G 2019-042
+G 2019-042
+G 2019-042
+G 2019-042
+G 2019-042
+G 2019-042
+G 2019-042
+G 2019-042
+G 2019-042
 G 2019-042
 G 2019-042
 G 2019-042
@@ -8094,6 +8108,7 @@ G 2019-042
 G 2024-074
 G 2010 57
 G 2010 57
+G 2026-004
 G 2019-042
 G 2008 333
 G 2025-001
@@ -8122,25 +8137,25 @@ G 2009 321
 G 2009 321
 G 2017-035
 G 2012 45
-G 2012 45
-G 2010 57
-G 2004 513
-G 2010 57
-G 2024-074
-G 2007 9
-G 2007 9
-G 2017-035
-G 2007 9
-G 2017-049
-G 2007 9
-G 2017-035
-G 2017-035
-G 2009 321
-G 2009 321
-G 2009 321
 
 Nr. 620
 Element
+§ 186 Abs. 4
+§ 189 Abs. 1
+§ 189 Abs. 2
+§ 189 Abs. 3
+§ 190 Abs. 1
+§ 191 Abs. 1
+§ 196 Abs. 3
+§ 200 Abs. 3
+§ 201 Abs. 5
+§ 205 Abs. 1
+§ 209 Abs. 4
+§ 210 Abs. 1
+§ 210 Abs. 2
+§ 211 Abs. 3
+§ 211 Abs. 4
+§ 211 Abs. 5
 § 213 Abs. 3
 § 214 Abs. 1
 § 214 Abs. 4
@@ -8190,25 +8205,25 @@ Titel 4.3.2
 Titel 4.3.5
 § 257
 § 258 Abs. 3
-§ 258a
-§ 258b
-Titel 4.3.8
-§ 259a
-Titel 4.3.9
-§ 259b
-Titel 4.3.10
-§ 259c
-Titel 4.3.11
-§ 259d
-Titel 4.3.12
-§ 259e
-Titel 4.3.13
-§ 259f
-Titel 4.3.14
-§ 259g
 
 113
 Beschlussdatum
+13.12.2011
+25.01.2010
+13.09.2004
+25.01.2010
+18.03.2024
+11.09.2006
+11.09.2006
+12.12.2016
+11.09.2006
+14.03.2017
+11.09.2006
+12.12.2016
+12.12.2016
+09.03.2009
+09.03.2009
+09.03.2009
 09.03.2009
 09.03.2009
 09.03.2009
@@ -8258,24 +8273,24 @@ Beschlussdatum
 11.09.2006
 11.09.2006
 11.09.2006
-09.03.2009
-12.12.2016
-12.12.2016
-12.12.2016
-17.06.2019
-17.06.2019
-17.06.2019
-17.06.2019
-09.09.2019
-09.09.2019
-09.09.2019
-09.09.2019
-18.03.2024
-18.03.2024
-18.03.2024
-18.03.2024
 
 Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2005
+01.01.2013
+01.01.2025
+01.01.2007
+01.01.2007
+01.01.2018
+01.01.2009
+01.04.2017
+01.01.2007
+01.01.2018
+01.01.2018
+01.01.2010
+01.01.2010
+01.01.2010
 01.01.2010
 01.01.2010
 01.01.2010
@@ -8325,24 +8340,24 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2010
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
 
 Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -8391,25 +8406,25 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 
 Fundstelle G
+G 2012 45
+G 2010 57
+G 2004 513
+G 2010 57
+G 2024-074
+G 2007 9
+G 2007 9
+G 2017-035
+G 2007 9
+G 2017-049
+G 2007 9
+G 2017-035
+G 2017-035
+G 2009 321
+G 2009 321
+G 2009 321
 G 2009 321
 G 2009 321
 G 2009 321
@@ -8459,6 +8474,106 @@ G 2007 9
 G 2007 9
 G 2007 9
 G 2007 9
+
+114
+Element
+§ 258a
+§ 258b
+Titel 4.3.8
+§ 259a
+Titel 4.3.9
+§ 259b
+Titel 4.3.10
+§ 259c
+Titel 4.3.11
+§ 259d
+Titel 4.3.12
+§ 259e
+Titel 4.3.13
+§ 259f
+Titel 4.3.14
+§ 259g
+Titel 4.3.15
+§ 259h
+Titel 4.5
+§ 261
+Titel 4.6
+§ 262
+
+Nr. 620
+Beschlussdatum
+09.03.2009
+12.12.2016
+12.12.2016
+12.12.2016
+17.06.2019
+17.06.2019
+17.06.2019
+17.06.2019
+09.09.2019
+09.09.2019
+09.09.2019
+09.09.2019
+18.03.2024
+18.03.2024
+18.03.2024
+18.03.2024
+18.03.2024
+18.03.2024
+11.09.2006
+11.09.2006
+11.09.2006
+11.09.2006
+
+Inkrafttreten
+01.01.2010
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+Fundstelle G
 G 2009 321
 G 2017-035
 G 2017-035
@@ -8475,42 +8590,6 @@ G 2024-074
 G 2024-074
 G 2024-074
 G 2024-074
-
-114
-Element
-Titel 4.3.15
-§ 259h
-Titel 4.5
-§ 261
-Titel 4.6
-§ 262
-
-Nr. 620
-Beschlussdatum
-18.03.2024
-18.03.2024
-11.09.2006
-11.09.2006
-11.09.2006
-11.09.2006
-
-Inkrafttreten
-01.01.2025
-01.01.2025
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-
-Änderung
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-Fundstelle G
 G 2024-074
 G 2024-074
 G 2007 9
@@ -9504,8 +9583,8 @@ G 2017-035
 G 2017-035
 G 2017-035
 G 2017-035
-G 2017-035
 G 2017-031
+G 2017-035
 
 118
 Beschlussdatum
@@ -11200,6 +11279,22 @@ Beschlussdatum
 15.10.2024
 15.10.2024
 21.10.2024
+16.09.2025
+16.09.2025
+16.09.2025
+16.09.2025
+16.09.2025
+16.09.2025
+16.09.2025
+16.09.2025
+16.09.2025
+16.09.2025
+16.09.2025
+16.09.2025
+16.09.2025
+16.09.2025
+16.09.2025
+20.10.2025
 
 123
 Inkrafttreten
@@ -11209,6 +11304,22 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.06.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 § 57 Abs. 2, a.
@@ -11217,6 +11328,22 @@ Element
 § 57 Abs. 2, h.
 § 57 Abs. 2, k.
 § 134 Abs. 4
+§ 21 Abs. 3, a.
+§ 31 Abs. 1, kbis.
+§ 31 Abs. 1, l.
+§ 40 Abs. 1, l.
+§ 42 Abs. 1, a., 1.
+§ 42 Abs. 1, b.
+§ 42 Abs. 1, d.
+§ 42 Abs. 1, e.
+§ 42 Abs. 1, f.
+§ 57 Abs. 1
+§ 57 Abs. 1, d.
+§ 57 Abs. 1, l.
+§ 57 Abs. 2
+§ 57 Abs. 2, g.
+§ 57 Abs. 2, k.
+§ 125 Abs. 3
 
 Änderung
 geändert
@@ -11225,6 +11352,22 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 K 2024 3000
@@ -11233,3 +11376,19 @@ K 2024 3000
 K 2024 3000
 K 2024 3000
 G 2025-001
+K 2025 2817
+K 2025 2817
+K 2025 2817
+K 2025 2817
+K 2025 2817
+K 2025 2817
+K 2025 2817
+K 2025 2817
+K 2025 2817
+K 2025 2817
+K 2025 2817
+K 2025 2817
+K 2025 2817
+K 2025 2817
+K 2025 2817
+G 2026-004
