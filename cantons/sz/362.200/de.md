@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.200"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/219136/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260322/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16547"
 format: "pdf-layout"
 ---
@@ -47,7 +47,7 @@ Die Anspruchsberechtigung und -voraussetzungen richten sich nach Bundesrecht, so
 
 ###### § 4 2. Aufenthalts- und Pflegekosten – a) in Einrichtungen für Menschen mit Behinderungen
 
-<sup>1</sup> Als anrechenbare Tagestaxe werden in Einrichtungen für Menschen mit Behinderungen (Invalidenwohnheime) oder in einer ähnlichen Institution höchstens 210 % des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
+<sup>1</sup> Als anrechenbare Tagestaxe werden in Einrichtungen für Menschen mit Behinderungen (Invalidenwohnheime) oder in einer ähnlichen Institution höchstens 210% des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
 
 <sup>2</sup> Als Invalidenwohnheime gelten Einrichtungen, die in der Heimliste der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) aufgeführt sind oder mit denen eine Finanzierungsvereinbarung besteht.
 
@@ -55,7 +55,7 @@ Die Anspruchsberechtigung und -voraussetzungen richten sich nach Bundesrecht, so
 
 ###### § 5[^4] b) in Alters- und Pflegeheimen oder in heimähnlichen Institutionen
 
-<sup>1</sup> Als anrechenbare Tagestaxen werden bei nicht pflegebedürftigen Personen höchstens 210 % und bei pflegebedürftigen Personen höchstens 600 % des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
+<sup>1</sup> Als anrechenbare Tagestaxen werden bei nicht pflegebedürftigen Personen höchstens 210% und bei pflegebedürftigen Personen höchstens 600% des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
 
 <sup>2</sup> Der Regierungsrat kann im Rahmen von Abs. 1 für Grundleistungen und Pflegeaufwand unterschiedliche Begrenzungen festlegen.
 
@@ -63,7 +63,7 @@ Die Anspruchsberechtigung und -voraussetzungen richten sich nach Bundesrecht, so
 
 ###### § 6 3. Persönliche Auslagen
 
-<sup>1</sup> Als Betrag für persönliche Auslagen von Personen, die in einem Heim oder einem Spital leben, werden 27 % des Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
+<sup>1</sup> Als Betrag für persönliche Auslagen von Personen, die in einem Heim oder einem Spital leben, werden 27% des Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
 
 <sup>2</sup> Der Regierungsrat bestimmt die Höhe des Betrages für persönliche Auslagen für Personen, welche in einer heimähnlichen Institution leben.
 
@@ -106,9 +106,9 @@ Die Ergänzungsleistungen werden finanziert durch:
 
 # IV. Organisation und Verfahren
 
-###### § 12 1. Regierungsrat
+###### § 12[^7] 1. Regierungsrat
 
-<sup>1</sup> Der Regierungsrat übt die Aufsicht über die Durchführung dieses Gesetzes aus.
+<sup>1</sup> Die Verwaltungskommission der Sozialversicherungsanstalt Schwyz übt die Aufsicht über die Durchführung dieses Gesetzes aus.
 
 <sup>2</sup> Er regelt:
 
@@ -116,23 +116,17 @@ Die Ergänzungsleistungen werden finanziert durch:
 - b) die Vergütung von Krankheits- und Behinderungskosten sowie die Übernahme der Abklärungskosten bei den Krankheits- und Behinderungskosten;
 - c) den Anspruch in Sonderfällen.
 
-###### § 13 2. Departement
+###### § 13[^8]
 
-<sup>1</sup> Das vom Regierungsrat bezeichnete Departement nimmt für den Regierungsrat die Aufsicht über die Durchführung dieses Gesetzes wahr.
+###### § 14[^9] 3. Durchführungsstellen
 
-<sup>2</sup> Es kann im Rahmen von § 12 Weisungen erlassen.
+Die Durchführung dieses Gesetzes wird der Sozialversicherungsanstalt Schwyz übertragen.
 
-###### § 14 3. Durchführungsstellen
+###### § 15[^10] 4. Verfahren und Rechtsschutz
 
-<sup>1</sup> Die Durchführung dieses Gesetzes wird der kantonalen Ausgleichskasse übertragen.
+<sup>1</sup> Für das Verfahren gelten die Bestimmungen des Bundesgesetzes und des Verwaltungsrechtspflegegesetzes.[^11]
 
-<sup>2</sup> Die AHV-Zweigstellen nehmen die von der Ausgleichskasse übertragenen Aufgaben nach diesem Gesetz wahr.
-
-###### § 15 4. Verfahren und Rechtsschutz
-
-<sup>1</sup> Für das Verfahren gelten die Bestimmungen des Bundesgesetzes und des Verwaltungsrechtspflegegesetzes.[^7]
-
-<sup>2</sup> Das Verwaltungsgericht beurteilt Beschwerden gegen Entscheide der kantonalen Ausgleichskasse.
+<sup>2</sup> Das Verwaltungsgericht beurteilt Beschwerden gegen Entscheide der Sozialversicherungsanstalt Schwyz.
 
 ###### § 16 5. Information
 
@@ -146,29 +140,33 @@ Die Durchführungsstelle informiert mögliche Berechtigte regelmässig und in an
 
 # V. Übergangs- und Schlussbestimmungen
 
-###### § 18[^8]
+###### § 18[^12]
 
 ###### § 19 2. Aufhebung bisherigen Rechts
 
-Das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 17. September 1965[^9] wird aufgehoben.
+Das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 17. September 1965[^13] wird aufgehoben.
 
-###### § 20[^10] 3. Referendum, Publikation, Inkrafttreten
+###### § 20[^14] 3. Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund[^11] am 1. Januar 2008 in Kraft.[^12] Der Regierungsrat wird mit dem Vollzug beauftragt.
+<sup>3</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund[^15] am 1. Januar 2008 in Kraft.[^16] Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-[^1]: GS 21-122 mit Änderungen vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102a) und vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ag), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10c) und vom 28. April 2021 (GS 26-48).
+[^1]: GS 21-122 mit Änderungen vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102a) und vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ag), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10c), vom 28. April 2021 (GS 26-48) und vom 21. Mai 2025 (Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung, GS 27-67d).
 [^2]: Angenommen in der Volksabstimmung vom 17. Juni 2007 mit 24 327 Ja gegen 5833 Nein (Abl 2007 1086). Änderungen vom 28. April 2021 in der Volksabstimmung vom 29. September 2021 angenommen mit 30 491 Ja gegen 20 557 Nein (Abl 2021 2644).
 [^3]: SR 831.30.
 [^4]: Abs. 2 und 3 in der Fassung vom 20. Mai 2010.
 [^5]: Abs. 1 in der Fassung vom 21. Mai 2014.
 [^6]: Abs. 2 aufgehoben am 28. April 2021.
-[^7]: SRSZ 234.110.
-[^8]: Aufgehoben am 25. September 2013.
-[^9]: SRSZ 362.200; GS 15-169.
-[^10]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
-[^11]: Genehmigt vom Eidg. Departement des Innern am 21. August 2007.
-[^12]: Änderungen vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 2178) und vom 28. April 2021 am 1. Januar 2021 (Abl 2021 3027) in Kraft getreten.
+[^7]: Abs. 1 in der Fassung vom 21. Mai 2025.
+[^8]: Aufgehoben am 21. Mai 2025.
+[^9]: Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 21. Mai 2025.
+[^10]: Abs. 2 in der Fassung vom 21. Mai 2025.
+[^11]: SRSZ 234.110.
+[^12]: Aufgehoben am 25. September 2013.
+[^13]: SRSZ 362.200; GS 15-169.
+[^14]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^15]: Genehmigt vom Eidg. Departement des Innern am 21. August 2007.
+[^16]: Änderungen vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 2178), vom 28. April 2021 am 1. Januar 2021 (Abl 2021 3027) und vom 21. Mai 2025 am 1. Januar 2026 (Abl 2025 2274) in Kraft getreten.
