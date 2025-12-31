@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/822"
 title: "Ordinanza del 16 novembre 2016 concernente il riconoscimento delle omologazioni UE e le esigenze tecniche per motoveicoli, quadricicli leggeri a motore, quadricicli a motore, tricicli a motore e ciclomotori (OETV 3)"
 short: "OETV 3"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/822/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2016-822-20250701-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/822/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2016-822-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente il riconoscimento delle omologazioni UE <br>e le esigen
 
 (OETV 3)
 
-del 16 novembre 2016 (Stato 1° luglio 2025)
+del 16 novembre 2016 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -37,17 +37,17 @@ La presente ordinanza disciplina:
 
 ###### Art. 2 Esami del veicolo e manutenzione del sistema antinquinamento
 
-L’esame d’immatricolazione, l’esame successivo e la manutenzione del sistema antinquinamento dei veicoli di cui all’articolo 1 capoverso 2 sono disciplinati dall’OETV[^3].
+L’esame d’immatricolazione, l’esame successivo e la manutenzione del sistema antinquinamento dei veicoli di cui all’articolo 1 capoverso 2 sono disciplinati dall’OETV[^3].[^4]
 
 ###### Art. 3 Definizioni
 
-Si applicano le definizioni dell’ordinanza del 19 giugno 1995[^4] concernente l’approvazione del tipo di veicoli stradali.
+Si applicano le definizioni dell’ordinanza del 19 giugno 1995[^5] concernente l’approvazione del tipo di veicoli stradali.
 
 ###### Art. 4 Normative internazionali
 
-<sup>1</sup> Gli atti normativi dell’UE citati nella presente ordinanza si applicano nella versione stabilita nell’allegato 2 OETV[^5].
+<sup>1</sup> Gli atti normativi dell’UE citati nella presente ordinanza si applicano nella versione stabilita nell’allegato 2 OETV[^6].
 
-<sup>2</sup> Se questi atti normativi rimandano a loro volta a disposizioni di altri atti normativi UE o di regolamenti UNECE[^6], si applicano anche tali disposizioni; è determinante la versione stabilita nell’allegato 2 OETV.
+<sup>2</sup> Se questi atti normativi rimandano a loro volta a disposizioni di altri atti normativi UE o di regolamenti UNECE[^7], si applicano anche tali disposizioni; è determinante la versione stabilita nell’allegato 2 OETV.
 
 <sup>3</sup> Per l’applicazione delle normative internazionali elencate nell’allegato 2 OETV vigono le disposizioni transitorie di dette normative, fermo restando che per la data d’immatricolazione è determinante la data dell’importazione o della costruzione in Svizzera.
 
@@ -65,7 +65,7 @@ Non sono riconosciuti le omologazioni e i certificati per:
 
 - a. i tipi di veicoli di cui all’articolo 42 del regolamento (UE) n. 168/2013;
 - b. veicoli utilizzati anche su rotaie, sull’acqua o nell’aria;
-- c. veicoli speciali (art. 25 cpv. 1 OETV[^7]) e veicoli di lavoro (art. 13 cpv. 1 e art. 22 cpv. 1 OETV).
+- c. veicoli speciali (art. 25 cpv. 1 OETV[^8]) e veicoli di lavoro (art. 13 cpv. 1 e art. 22 cpv. 1 OETV).
 
 ###### Art. 7 Esigenze tecniche
 
@@ -81,11 +81,11 @@ Il capoverso 1 non si applica a:
 
 ###### Art. 8 Relazione con le esigenze tecniche secondo l’OETV
 
-Ai veicoli per i quali non è disponibile un’omologazione UE ai sensi dell’articolo 6 capoverso 1 o una dichiarazione di conformità del costruttore si applicano le esigenze tecniche dell’OETV[^8].
+Ai veicoli per i quali non è disponibile un’omologazione UE ai sensi dell’articolo 6 capoverso 1 o una dichiarazione di conformità del costruttore si applicano le esigenze tecniche dell’OETV[^9].
 
 ###### Art. 9 Abrogazione di un altro atto normativo
 
-L’ordinanza del 2 settembre 1998[^9] concernente le esigenze tecniche per motoveicoli, quadricicli leggeri a motore, quadricicli a motore e tricicli a motore è abrogata.
+L’ordinanza del 2 settembre 1998[^10] concernente le esigenze tecniche per motoveicoli, quadricicli leggeri a motore, quadricicli a motore e tricicli a motore è abrogata.
 
 ###### Art. 10 Entrata in vigore
 
@@ -99,7 +99,7 @@ Allegato 1
 
 | UE | Svizzera |
 |---|---|
-| motociclo a due ruote (L3e) | motoveicolo secondo l’articolo 14 lettera a OETV[^10] senza carrozzino laterale |
+| motociclo a due ruote (L3e) | motoveicolo secondo l’articolo 14 lettera a OETV[^11] senza carrozzino laterale |
 | motociclo a due ruote con sidecar (L4e) | motoveicolo secondo l’articolo 14 lettera a OETV con carrozzino laterale |
 | veicolo a motore leggero a due ruote (L1e) | motoleggera (art. 14 lett. b OETV) |
 | ciclomotore a due ruote (L1e-B) | motoleggera |
@@ -143,10 +143,11 @@ Allegato 3
 [^1]: RS 741.01
 [^2]: RS 741.41
 [^3]: RS 741.41
-[^4]: RS 741.511
-[^5]: RS 741.41
-[^6]: I regolamenti UNECE contenuti negli atti normativi UE citati sono disponibili gratuitamente sul sito web dell’UNECE www.unece.org > Our Work > Programmes > Transport > Vehicle Regulations > Regulations > UN Regulations (1958 Agreement) o possono essere richiesti, a pagamento, all’Ufficio federale delle strade, divisione Circolazione stradale, 3003 Berna.
-[^7]: RS 741.41
+[^4]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 649, 689).
+[^5]: RS 741.511
+[^6]: RS 741.41
+[^7]: I regolamenti UNECE contenuti negli atti normativi UE citati sono disponibili gratuitamente sul sito web dell’UNECE www.unece.org > Our Work > Programmes > Transport > Vehicle Regulations > Regulations > UN Regulations (1958 Agreement) o possono essere richiesti, a pagamento, all’Ufficio federale delle strade, divisione Circolazione stradale, 3003 Berna.
 [^8]: RS 741.41
-[^9]: [RU 1998 2487, 2000 2403, 2002 3184, 2003 1824, 2009 5803, 2012 1919, 2015 509]
-[^10]: RS 741.41
+[^9]: RS 741.41
+[^10]: [RU 1998 2487, 2000 2403, 2002 3184, 2003 1824, 2009 5803, 2012 1919, 2015 509]
+[^11]: RS 741.41

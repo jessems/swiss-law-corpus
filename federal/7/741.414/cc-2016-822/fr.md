@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/822"
 title: "Ordonnance du 16 novembre 2016 concernant la reconnaissance des réceptions UE et les exigences techniques requises pour les motocycles, quadricycles légers à moteur, quadricycles à moteur, tricycles à moteur ainsi que pour les cyclomoteurs (OETV 3)"
 short: "OETV 3"
 lang: "fr"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/822/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2016-822-20250701-fr-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/822/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-822-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant la reconnaissance des réceptions UE <br>et les exigenc
 
 (OETV 3)
 
-du 16 novembre 2016 (État le 1<sup>er</sup> juillet 2025)
+du 16 novembre 2016 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -37,17 +37,17 @@ La présente ordonnance règle:
 
 ###### Art. 2 Contrôle des véhicules et service antipollution
 
-Le contrôle en vue de l’immatriculation, le contrôle subséquent et le service antipollution des véhicules visés à l’art. 1, al. 2, sont régis par l’OETV[^3].
+Le contrôle en vue de l’immatriculation, le contrôle subséquent et le service antipollution des véhicules visés à l’art. 1, al. 2, sont régis par l’OETV[^3].[^4]
 
 ###### Art. 3 Définitions
 
-Les définitions de l’ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers[^4] s’appliquent.
+Les définitions de l’ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers[^5] s’appliquent.
 
 ###### Art. 4 Réglementations internationales
 
-<sup>1</sup> S’agissant des actes de l’UE mentionnés dans la présente ordonnance, c’estla version indiquée à l’annexe 2 OETV qui s’applique[^5].
+<sup>1</sup> S’agissant des actes de l’UE mentionnés dans la présente ordonnance, c’estla version indiquée à l’annexe 2 OETV qui s’applique[^6].
 
-<sup>2</sup> Si lesdits actes de l’UE renvoient à des dispositions figurant dans d’autres actes de l’UE ou dans des règlements CEE-ONU[^6], les dispositions en question s’appliquent également; à cet égard, la version indiquée à l’annexe 2 OETV est déterminante.
+<sup>2</sup> Si lesdits actes de l’UE renvoient à des dispositions figurant dans d’autres actes de l’UE ou dans des règlements CEE-ONU[^7], les dispositions en question s’appliquent également; à cet égard, la version indiquée à l’annexe 2 OETV est déterminante.
 
 <sup>3</sup> S’agissant de l’application des réglementations internationales mentionnées à l’annexe 2 OETV, les dispositions transitoires desdites réglementations s’appliquent; toutefois, la date de l’importation ou de la construction en Suisse est déterminante pour l’immatriculation.
 
@@ -65,7 +65,7 @@ Ne sont pas reconnus les réceptions et les certificats pour:
 
 - a. les véhicules appartenant à un type de véhicule défini à l’art. 42 du règlement (UE) n<sup>o</sup> 168/2013;
 - b. les véhicules utilisables également sur une voie ferrée, sur l’eau ou dans les airs;
-- c. les véhicules spéciaux (art. 25, al. 1, OETV[^7]) et les véhicules de travail (art. 13, al. 1, et 22, al. 1, OETV).
+- c. les véhicules spéciaux (art. 25, al. 1, OETV[^8]) et les véhicules de travail (art. 13, al. 1, et 22, al. 1, OETV).
 
 ###### Art. 7 Exigences techniques
 
@@ -81,11 +81,11 @@ L’al. 1 ne s’applique pas:
 
 ###### Art. 8 Relation avec les exigences techniques visées dans l’OETV
 
-Pour les véhicules ne bénéficiant pas de réceptions UE au sens de l’art. 6, al. 1, ni de déclarations de conformité idoines du constructeur, les exigences techniques de l’OETV[^8] s’appliquent.
+Pour les véhicules ne bénéficiant pas de réceptions UE au sens de l’art. 6, al. 1, ni de déclarations de conformité idoines du constructeur, les exigences techniques de l’OETV[^9] s’appliquent.
 
 ###### Art. 9 Abrogation d’un autre acte
 
-L’ordonnance du 2 septembre 1998 concernant les exigences techniques requises pour les motocycles, quadricycles légers à moteur, quadricycles à moteur et tricycles à moteur[^9] est abrogée.
+L’ordonnance du 2 septembre 1998 concernant les exigences techniques requises pour les motocycles, quadricycles légers à moteur, quadricycles à moteur et tricycles à moteur[^10] est abrogée.
 
 ###### Art. 10 Entrée en vigueur
 
@@ -99,7 +99,7 @@ Annexe 1
 
 | UE | Suisse |
 |---|---|
-| motocycle à deux roues (L3e) | motocycle au sens de l’art. 14, let. a, OETV[^10] sans side-car |
+| motocycle à deux roues (L3e) | motocycle au sens de l’art. 14, let. a, OETV[^11] sans side-car |
 | motocycle à deux roues avec side-car (L4e) | motocycle au sens de l’art. 14, let. a, OETV, avec side-car |
 | deux-roues motorisé léger (L1e) | motocycle léger (art. 14, let. b, OETV) |
 | cyclomoteur à deux roues (L1e-B) | motocycle léger |
@@ -143,10 +143,11 @@ Annexe 3
 [^1]: RS 741.01
 [^2]: RS 741.41
 [^3]: RS 741.41
-[^4]: RS 741.511
-[^5]: RS 741.41
-[^6]: Les textes des règlements CEE-ONU peuvent être consultés gratuitement sur le site www.unece.org > Our Work > Programmes > Transport > Vehicle Regulations > Regulations > UN Regulations (1958 Agreement), ou obtenus contre paiement auprès de l’Office fédéral des routes, division Circulation routière, 3003 Berne.
-[^7]: RS 741.41
+[^4]: La mod. du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 649), ne concerne que le texte italien.
+[^5]: RS 741.511
+[^6]: RS 741.41
+[^7]: Les textes des règlements CEE-ONU peuvent être consultés gratuitement sur le site www.unece.org > Our Work > Programmes > Transport > Vehicle Regulations > Regulations > UN Regulations (1958 Agreement), ou obtenus contre paiement auprès de l’Office fédéral des routes, division Circulation routière, 3003 Berne.
 [^8]: RS 741.41
-[^9]: [RO 1998 2487, 2000 2403, 2002 3184, 2003 1824, 2009 5803, 2012 1919, 2015 509]
-[^10]: RS 741.41
+[^9]: RS 741.41
+[^10]: [RO 1998 2487, 2000 2403, 2002 3184, 2003 1824, 2009 5803, 2012 1919, 2015 509]
+[^11]: RS 741.41
