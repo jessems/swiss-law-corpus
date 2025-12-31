@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.439"
 title: "Verordnung über das Institut für Rechtsmedizin der Universität Zürich"
 lang: "de"
-version: "2025-08-01"
-source: "https://zh.odat.ch/cc/415.439-129.html"
+version: "2026-01-01"
+source: "https://zh.odat.ch/cc/415.439-132.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35126"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -59,11 +59,11 @@ Das IRM gliedert sich in rechtsmedizinische Einheiten und verfügt über einen z
 
 <sup>1</sup> Das IRM verfügt über ein Aufsichtsgremium. Dieses beaufsichtigt die strategische und finanzielle Führung des IRM.
 
-<sup>2</sup> Es setzt sich zusammen aus der Direktorin oder dem Direktor Universitäre Medizin Zürich (UMZH), der Dekanin oder dem Dekan der MeF, der Leitung Finanzen und Controlling der MeF und der UMZH sowie der Direktorin oder dem Direktor Finanzen der Universität.
+<sup>2</sup> Das Aufsichtsgremium setzt sich zusammen aus der Dekanin oder dem Dekan der MeF, einer weiteren Vertretung aus dem Fakultätsvorstand der MeF, einer Vertretung der Direktion Finanzen der UZH sowie mindestens einer oder einem von der Universitätsleitung eingesetzten Expertin oder Experten aus dem rechtsmedizinischen oder betriebswirtschaftlichen Bereich.[^5]
 
 <sup>3</sup> Die Dekanin oder der Dekan führt den Vorsitz im Aufsichtsgremium.
 
-<sup>4</sup> Das Aufsichtsgremium bestimmt für jedes seiner Mitglieder eine Stellvertretung im Rahmen der geltenden organisationsrechtlichen Vorgaben.
+<sup>4</sup> Die Stellvertretungen der Mitglieder werden im Rahmen der geltenden organisationsrechtlichen Vorgaben gewährleistet.[^5]
 
 <sup>5</sup> Die Mitglieder der Direktion IRM nehmen mit beratender Stimme an den Sitzungen des Aufsichtsgremiums teil.
 
@@ -95,7 +95,7 @@ Das IRM gliedert sich in rechtsmedizinische Einheiten und verfügt über einen z
 
 <sup>1</sup> Die Direktion IRM führt das IRM gemeinsam unter Einbezug der Institutsleitung.
 
-<sup>2</sup> Die Direktion IRM ist zuständig für die Antragstellung an das gemäss Organisationsreglement der Medizinischen Fakultät der Universität Zürich (OrgR MeF)[^5] zuständige Fakultätsorgan in Bezug auf:
+<sup>2</sup> Die Direktion IRM ist zuständig für die Antragstellung an das gemäss Organisationsreglement der Medizinischen Fakultät der Universität Zürich (OrgR MeF)[^6] zuständige Fakultätsorgan in Bezug auf:
 
 - a. Entwicklungs- und Finanzplanung,
 - b. konsolidiertes Institutsbudget,
@@ -280,11 +280,11 @@ Die Institutsleitung, die Institutsversammlung und die Kommissionen beschliessen
 
 <sup>2</sup> Gegenüber Dritten erfolgt grundsätzlich keine Auskunft. Auskunftsgesuche von Dritten sind an die entsprechenden Auftraggebenden weiterzuleiten.
 
-<sup>3</sup> Informationen aufgrund gesetzlicher Meldepflichten und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 des Schweizerischen Strafgesetzbuches (StGB)[^6] bleiben vorbehalten.
+<sup>3</sup> Informationen aufgrund gesetzlicher Meldepflichten und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 des Schweizerischen Strafgesetzbuches (StGB)[^7] bleiben vorbehalten.
 
 ###### § 27 Weiterverwendung von gesundheitsbezogenen Daten oder biologischem Material
 
-Die Weiterverwendung von gesundheitsbezogenen Personendaten oder biologischem Material zu Forschungszwecken richtet sich grundsätzlich nach dem Humanforschungsgesetz[^7]. In der Regel ist dafür eine Bewilligung der zuständigen Ethikkommission notwendig.
+Die Weiterverwendung von gesundheitsbezogenen Personendaten oder biologischem Material zu Forschungszwecken richtet sich grundsätzlich nach dem Humanforschungsgesetz[^8]. In der Regel ist dafür eine Bewilligung der zuständigen Ethikkommission notwendig.
 
 # 5. Abschnitt: Dokumentation und Archivierung
 
@@ -316,7 +316,7 @@ Das IRM vernichtet oder anonymisiert Dokumentationen, die nicht archiviert werde
 
 ###### § 32 Einsichtsrecht
 
-<sup>1</sup> Betroffenen Personen sowie Dritten wird im Rahmen der gesetzlichen Vorgaben Einsicht in die Dokumentation gewährt. Bei Strafverfahren gelten die Regeln der Schweizerischen Strafprozessordnung[^8].
+<sup>1</sup> Betroffenen Personen sowie Dritten wird im Rahmen der gesetzlichen Vorgaben Einsicht in die Dokumentation gewährt. Bei Strafverfahren gelten die Regeln der Schweizerischen Strafprozessordnung[^9].
 
 <sup>2</sup> Angehörigen von verstorbenen Personen darf Einsicht in die Dokumentation nur nach vorgängiger Genehmigung durch die zuständige Verfahrensleitung und einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 StGB gewährt werden.
 
@@ -334,7 +334,8 @@ Für die Umsetzung von § 28 Abs. 2 gilt eine dreijährige Frist.
 [^2]: Inkrafttreten: 1. August 2025.
 [^3]: LS 415.11.
 [^4]: LS 415.112.
-[^5]: LS 415.431.
-[^6]: SR 311.0.
-[^7]: SR 810.30.
-[^8]: SR 312.0.
+[^5]: Fassung gemäss URB vom 11. Dezember 2025 (OS 81, 32; ABl 2025-12-19). In Kraft seit 1. Januar 2026.
+[^6]: LS 415.431.
+[^7]: SR 311.0.
+[^8]: SR 810.30.
+[^9]: SR 312.0.
