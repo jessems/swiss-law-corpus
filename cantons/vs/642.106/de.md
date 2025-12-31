@@ -3,288 +3,133 @@ jurisdiction: "VS"
 number: "642.106"
 title: "Beschluss über den ratenweisen Bezug der Kantons- und Gemeindesteuern"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/244416/de"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/642.106/versions/3545/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18870"
-format: "pdf"
+format: "lexwork"
 ---
 
 642.106
 
-Beschluss
-über den ratenweisen Bezug der Kantonsund Gemeindesteuern
-vom 26.08.1992 (Stand 01.01.2009)
+Beschluss<br>über den ratenweisen Bezug der Kantons- und Gemeindesteuern
+
+vom 26.08.1992 (Stand 01.01.2026)
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 161, 163 und 164 des Steuergesetzes vom 10. März
-1976;
+
+eingesehen die Artikel 161, 163 und 164 des Steuergesetzes vom 10. März 1976;
+
 eingesehen die Verpflichtung des Staatsrates, die Anwendungsbestimmungen des ratenweisen Steuerbezuges zu erlassen;
+
 auf Antrag des Finanzdepartements,
+
 beschliesst:
-Art. 1
-Die Kantons- und Gemeindesteuern auf das Einkommen und das Vermögen der natürlichen Personen und auf den Gewinn, das Kapital und die
-Grundstücke der juristischen Personen sowie die Kopf- und Grundstücksteuer der Gemeinden werden in fünf Raten bezogen.
-1
 
-Art. 2
-Der Betrag jeder Rate entspricht einem Fünftel der Steuer des Vorjahres
-oder der letzten Veranlagung oder des voraussichtlichen Steuerbetrages. *
-1
+###### Art. 1
 
-Für das Jahr 2009 werden die Steuersätze der kantonalen Einkommenssteuer um zehn Prozent korrigiert, um die kalte Progression auszugleichen.
-Der Kinderabzug auf die kantonale Einkommenssteuer wird verdoppelt, um
-den höheren Kinderabzügen Rechnung zu tragen. Es ist den Gemeinden
-freigestellt, ihre Bemessungsgrundlage zu bestimmen. *
-2
+<sup>1</sup> Die Kantons- und Gemeindesteuern auf das Einkommen und das Vermögen der natürlichen Personen und auf den Gewinn, das Kapital und die Grundstücke der juristischen Personen sowie die Kopf- und Grundstücksteuer der Gemeinden werden in fünf Raten bezogen.
 
-3
+###### Art. 2
 
-…*
+<sup>1</sup> Der Betrag jeder Rate entspricht einem Fünftel der Steuer des Vorjahres oder der letzten Veranlagung oder des voraussichtlichen Steuerbetrages. \*
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Für das Jahr 2009 werden die Steuersätze der kantonalen Einkommenssteuer um zehn Prozent korrigiert, um die kalte Progression auszugleichen. Der Kinderabzug auf die kantonale Einkommenssteuer wird verdoppelt, um den höheren Kinderabzügen Rechnung zu tragen. Es ist den Gemeinden freigestellt, ihre Bemessungsgrundlage zu bestimmen. \*
 
-1
+<sup>3</sup> … \*
 
-642.106
-Art. 3
-1
+###### Art. 3
 
-Vom ratenweisen Steuerbezug ausgenommen sind:
+<sup>1</sup> Vom ratenweisen Steuerbezug ausgenommen sind:
 
-a)
-b)
+- a) Steuerpflichtige, die einen Steuerbetrag von 300 Franken nicht erreichen;
+- b) Steuerpflichtige, die an der Quelle besteuert werden.
 
-Steuerpflichtige, die einen Steuerbetrag von 300 Franken nicht erreichen;
-Steuerpflichtige, die an der Quelle besteuert werden.
+###### Art. 4
 
-Art. 4
-1
+<sup>1</sup> Die Raten sind wie folgt fällig:
 
-Die Raten sind wie folgt fällig:
+- a) erste Rate
+- b) zweite Rate
+- c) dritte Rate
+- d) vierte Rate
+- e) fünfte Rate
 
-a)
-b)
-c)
-d)
-e)
+###### Art. 5 \*
 
-erste Rate
-zweite Rate
-dritte Rate
-vierte Rate
-fünfte Rate
+<sup>1</sup> Für die Verrechnungssteuer 2001-2002 wird die allgemeine Fälligkeit auf den 10. Dezember 2003 beschlossen.
 
-10. Februar
-10. April
-10. Juni
-10. August
-10. Oktober
+<sup>2</sup> Ab 2003 wird die allgemeine Fälligkeit für die Verrechnungssteuer auf den 10. Dezember des folgenden Jahres festgesetzt.
 
-Art. 5 *
-Für die Verrechnungssteuer 2001-2002 wird die allgemeine Fälligkeit auf
-den 10. Dezember 2003 beschlossen.
-1
+<sup>3</sup> Die Steuern werden den Pflichtigen je nach Stand der Veranlagungsarbeiten eröffnet.
 
-Ab 2003 wird die allgemeine Fälligkeit für die Verrechnungssteuer auf den
-10. Dezember des folgenden Jahres festgesetzt.
-2
+###### Art. 6
 
-Die Steuern werden den Pflichtigen je nach Stand der Veranlagungsarbeiten eröffnet.
-3
+<sup>1</sup> Zur Bezahlung der Raten und der gemäss Schlussabrechnung geschuldeten Steuer wird dem Steuerpflichtigen eine Zahlungsaufforderung mit Einzahlungsschein zugestellt.
 
-Art. 6
-Zur Bezahlung der Raten und der gemäss Schlussabrechnung geschuldeten Steuer wird dem Steuerpflichtigen eine Zahlungsaufforderung mit Einzahlungsschein zugestellt.
-1
+###### Art. 7
 
-Art. 7
-Die Ratenzahlungen und die gemäss Schlussabrechnung geschuldete
-Steuer sind innert 30 Tagen ab deren Fälligkeit zu begleichen.
-1
+<sup>1</sup> Die Ratenzahlungen und die gemäss Schlussabrechnung geschuldete Steuer sind innert 30 Tagen ab deren Fälligkeit zu begleichen.
 
-Für nicht oder verspätet geleistete Zahlungen ist nach Ablauf dieser Frist
-ein Verzugszins geschuldet.
-2
+<sup>2</sup> Für nicht oder verspätet geleistete Zahlungen ist nach Ablauf dieser Frist ein Verzugszins geschuldet.
 
-2
+###### Art. 8
 
-642.106
-Art. 8
-Zuviel einverlangte Beträge werden, nach Eröffnung der Schlussabrechnung, mit einem ab Zahlungsdatum berechneten Vergütungszins zurückerstattet. Der Zinssatz entspricht demjenigen des Verzugszinses.
-1
+<sup>1</sup> Zuviel einverlangte Beträge werden, nach Eröffnung der Schlussabrechnung, mit einem ab Zahlungsdatum berechneten Vergütungszins zurückerstattet. Der Zinssatz entspricht demjenigen des Verzugszinses.
 
-Art. 9 *
-Auf den Raten der Kantonssteuer der natürlichen Personen wird eine Verrechnungssteuer angenommen, die mit der erste Rate und ein allfälliger
-Überschuss mit den nachfolgenden Raten verrechnet wird.
-1
+###### Art. 9 \*
 
-Die ermittelte Verrechnungssteuer wird auf 80 Prozent der letzten, zurückerstatteten Verrechnungssteuer festgesetzt, unter Ausschluss der ausserordentlichen Einkünfte belastenden Steuer.
-2
+<sup>1</sup> … \*
 
-Die definitive Anrechnung der Verrechnungssteuer erfolgt bei der Schlussabrechnung.
-3
+<sup>2</sup> … \*
 
-Ergibt sich nach Anrechnung der Kantonssteuer und der Rückstände ein
-Überschuss der Verrechnungssteuer, wird dieser zurückerstattet.
-4
+<sup>3</sup> Die definitive Anrechnung der Verrechnungssteuer erfolgt bei der Schlussabrechnung.
 
-Art. 10
-1
+<sup>4</sup> Ergibt sich nach Anrechnung der Kantonssteuer und der Rückstände ein Überschuss der Verrechnungssteuer, wird dieser zurückerstattet.
 
-Der Gemeinderat kann über den Bezug der Steuern in Raten entscheiden.
+###### Art. 10
 
-Art. 11
-1
+<sup>1</sup> Der Gemeinderat kann über den Bezug der Steuern in Raten entscheiden.
 
-Der vorliegende Beschluss tritt am 1. Januar 1993 in Kraft.
+###### Art. 11
 
-3
+<sup>1</sup> Der vorliegende Beschluss tritt am 1. Januar 1993 in Kraft.
 
-642.106
+CSW RO/AGS 1992 f 357 | d 375
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-26.08.1992
-18.12.2002
-18.12.2002
-18.12.2002
-18.12.2002
-18.12.2002
-15.01.2003
-15.01.2003
-15.01.2003
-20.02.2008
-14.01.2009
-14.01.2009
+# Änderungstabelle - Nach Beschluss
 
-4
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 26.08.1992 | 01.01.1993 | Erlass | Erstfassung | RO/AGS 1992 f 357 \| d 375 |
+| 18.12.2002 | 01.01.2003 | Art. 2 Abs. 1 | geändert | RO/AGS 2003 f 231 \| d 239 |
+| 18.12.2002 | 01.01.2003 | Art. 2 Abs. 2 | geändert | RO/AGS 2003 f 231 \| d 239 |
+| 18.12.2002 | 01.01.2003 | Art. 2 Abs. 3 | eingefügt | RO/AGS 2003 f 231 \| d 239 |
+| 18.12.2002 | 01.01.2003 | Art. 5 | totalrevidiert | RO/AGS 2003 f 231 \| d 239 |
+| 18.12.2002 | 01.01.2003 | Art. 9 | totalrevidiert | RO/AGS 2003 f 231 \| d 239 |
+| 15.01.2003 | 01.01.2003 | Art. 2 Abs. 1 | geändert | RO/AGS 2003 f 238 \| d 247 |
+| 15.01.2003 | 01.01.2003 | Art. 2 Abs. 2 | geändert | RO/AGS 2003 f 238 \| d 247 |
+| 15.01.2003 | 01.01.2003 | Art. 2 Abs. 3 | aufgehoben | RO/AGS 2003 f 238 \| d 247 |
+| 20.02.2008 | 01.01.2008 | Art. 9 | totalrevidiert | BO/Abl. 22/2008 |
+| 14.01.2009 | 01.01.2009 | Art. 2 Abs. 1 | geändert | BO/Abl. 18/2009 |
+| 14.01.2009 | 01.01.2009 | Art. 2 Abs. 2 | geändert | BO/Abl. 18/2009 |
+| 26.11.2025 | 01.01.2026 | Art. 9 Abs. 1 | aufgehoben | RO/AGS 2025-120 |
+| 26.11.2025 | 01.01.2026 | Art. 9 Abs. 2 | aufgehoben | RO/AGS 2025-120 |
 
-Inkrafttreten
-01.01.1993
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2008
-01.01.2009
-01.01.2009
+# Änderungstabelle - Nach Artikel
 
-Element
-Erlass
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-Art. 2 Abs. 3
-Art. 5
-Art. 9
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-Art. 2 Abs. 3
-Art. 9
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-
-Änderung
-Erstfassung
-geändert
-geändert
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-geändert
-geändert
-
-Quelle Publikation
-RO/AGS 1992 f 357 | d 375
-RO/AGS 2003 f 231 | d 239
-RO/AGS 2003 f 231 | d 239
-RO/AGS 2003 f 231 | d 239
-RO/AGS 2003 f 231 | d 239
-RO/AGS 2003 f 231 | d 239
-RO/AGS 2003 f 238 | d 247
-RO/AGS 2003 f 238 | d 247
-RO/AGS 2003 f 238 | d 247
-BO/Abl. 22/2008
-BO/Abl. 18/2009
-BO/Abl. 18/2009
-
-642.106
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 2 Abs. 1
-Art. 2 Abs. 1
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-Art. 2 Abs. 2
-Art. 2 Abs. 2
-Art. 2 Abs. 3
-Art. 2 Abs. 3
-Art. 5
-Art. 9
-Art. 9
-
-Beschluss
-26.08.1992
-18.12.2002
-15.01.2003
-14.01.2009
-18.12.2002
-15.01.2003
-14.01.2009
-18.12.2002
-15.01.2003
-18.12.2002
-18.12.2002
-20.02.2008
-
-Inkrafttreten
-01.01.1993
-01.01.2003
-01.01.2003
-01.01.2009
-01.01.2003
-01.01.2003
-01.01.2009
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2008
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-totalrevidiert
-totalrevidiert
-totalrevidiert
-
-Quelle Publikation
-RO/AGS 1992 f 357 | d 375
-RO/AGS 2003 f 231 | d 239
-RO/AGS 2003 f 238 | d 247
-BO/Abl. 18/2009
-RO/AGS 2003 f 231 | d 239
-RO/AGS 2003 f 238 | d 247
-BO/Abl. 18/2009
-RO/AGS 2003 f 231 | d 239
-RO/AGS 2003 f 238 | d 247
-RO/AGS 2003 f 231 | d 239
-RO/AGS 2003 f 231 | d 239
-BO/Abl. 22/2008
-
-5
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 26.08.1992 | 01.01.1993 | Erstfassung | RO/AGS 1992 f 357 \| d 375 |
+| Art. 2 Abs. 1 | 18.12.2002 | 01.01.2003 | geändert | RO/AGS 2003 f 231 \| d 239 |
+| Art. 2 Abs. 1 | 15.01.2003 | 01.01.2003 | geändert | RO/AGS 2003 f 238 \| d 247 |
+| Art. 2 Abs. 1 | 14.01.2009 | 01.01.2009 | geändert | BO/Abl. 18/2009 |
+| Art. 2 Abs. 2 | 18.12.2002 | 01.01.2003 | geändert | RO/AGS 2003 f 231 \| d 239 |
+| Art. 2 Abs. 2 | 15.01.2003 | 01.01.2003 | geändert | RO/AGS 2003 f 238 \| d 247 |
+| Art. 2 Abs. 2 | 14.01.2009 | 01.01.2009 | geändert | BO/Abl. 18/2009 |
+| Art. 2 Abs. 3 | 18.12.2002 | 01.01.2003 | eingefügt | RO/AGS 2003 f 231 \| d 239 |
+| Art. 2 Abs. 3 | 15.01.2003 | 01.01.2003 | aufgehoben | RO/AGS 2003 f 238 \| d 247 |
+| Art. 5 | 18.12.2002 | 01.01.2003 | totalrevidiert | RO/AGS 2003 f 231 \| d 239 |
+| Art. 9 | 18.12.2002 | 01.01.2003 | totalrevidiert | RO/AGS 2003 f 231 \| d 239 |
+| Art. 9 | 20.02.2008 | 01.01.2008 | totalrevidiert | BO/Abl. 22/2008 |
+| Art. 9 Abs. 1 | 26.11.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-120 |
+| Art. 9 Abs. 2 | 26.11.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-120 |
