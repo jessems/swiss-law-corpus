@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.10"
 title: "Verordnung über Berichterstattung, Rechnung und Eigenkapital der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/238302/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17256"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über Berichterstattung, Rechnung und Eigenkapital der
 Pädagogischen Hochschule St.Gallen
-vom 8. Dezember 2015 (Stand 1. Januar 2023)
+vom 8. Dezember 2015 (Stand 1. Januar 2026)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -85,15 +85,20 @@ Art. 4
 
 Anhang zur Jahresrechnung
 
-Der Anhang zur Jahresrechnung enthält die Angaben nach Obligationenrecht4,
-einen Rückstellungsspiegel sowie Grundsätze, Art und Höhe der internen Verrechnungen zwischen den Teilbereichen der Pädagogischen Hochschule.*
+Der Anhang zur Jahresrechnung enthält:*
+a)* die Angaben nach Obligationenrecht4;
+b)* einen Rückstellungsspiegel;
+c)* eine Aufstellung über Verpflichtungen aus langfristigen Mietverträgen, aufgeteilt nach Fälligkeit innerhalb von einem Jahr, einem bis fünf Jahren und nach
+fünf Jahren;
+d)* Grundsätze, Art und Höhe der internen Verrechnungen zwischen den Teilbereichen der Pädagogischen Hochschule.
 1
 
 Art. 5
 
 Einreichung und Kenntnisnahme
 
-Der Geschäftsbericht und die Jahresrechnung des Vorjahres werden der Regierung bis Ende Juni vorgelegt.*
+Der Geschäftsbericht und die Jahresrechnung des Vorjahres werden dem Amt
+für Hochschulen bis Ende Juni zugestellt.*
 1
 
 Die Regierung nimmt den Geschäftsbericht und die Jahresrechnung zur Kenntnis.
@@ -112,6 +117,19 @@ andere monetäre Anreize vorgesehen sind, erfolgt die Verrechnung von Kosten zu
 Vollkosten.
 2
 
+3
+4
+5
+
+2
+
+Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
+Obligationenrecht) vom 30. März 1911, SR 220.
+Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
+Obligationenrecht) vom 30. März 1911, SR 220.
+Kostenrechnungsmodell für Pädagogische Hochschulen.
+
+216.10
 2. Bericht zur Leistungsperiode
 Art. 6
 
@@ -126,22 +144,8 @@ der gesamten Leistungsperiode.6
 
 2
 
-3
-4
-5
-6
-
-2
-
 Er enthält zumindest die Angaben nach Anhang 2 dieses Erlasses.
-Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
-Obligationenrecht) vom 30. März 1911, SR 220.
-Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
-Obligationenrecht) vom 30. März 1911, SR 220.
-Kostenrechnungsmodell für Pädagogische Hochschulen.
-Art. 12d Abs. 2 Bst. b GPHSG.
 
-216.10
 Art. 7
 
 Frist zur Einreichung
@@ -186,6 +190,13 @@ Das Grundkapital beträgt zu Beginn der Leistungsperiode höchstens 40 Prozent
 des durchschnittlichen jährlichen Kantonsbeitrags.*
 2
 
+6
+
+Art. 12d Abs. 2 Bst. b GPHSG.
+
+3
+
+216.10
 Ist das Grundkapital zu Beginn der Leistungsperiode tiefer als der Zielwert nach
 Abs. 2 dieser Bestimmung, kann der Leistungsauftrag:*
 a) eine Erhöhung des Kantonsbeitrags zur Aufstockung des Grundkapitals vorsehen;
@@ -199,13 +210,6 @@ Abs. 2 dieser Bestimmung, wird der übersteigende Teil dem Entwicklungskapital
 nach Art. 12 Abs. 1bis Bst. a dieses Erlasses zugewiesen.*
 4
 
-7
-
-sGS 216.0.
-
-3
-
-216.10
 Art. 11
 1
 
@@ -240,6 +244,13 @@ der selbsterwirtschafteten Umsätze der vier Jahre, die dem letzten Jahresabschl
 der Leistungsperiode vorangehen.
 2
 
+7
+
+4
+
+sGS 216.0.
+
+216.10
 Soweit dieser Erlass nichts anderes vorsieht, regelt der Rat der Pädagogischen
 Hochschule die Einzelheiten zum Eigenkapital aus unternehmerischer Tätigkeit
 und stellt deren Einhaltung sicher.
@@ -260,11 +271,8 @@ nach Art. 11a Abs. 1 dieses Erlasses übersteigen.
 
 3
 
-4
-
 Der Rat der Pädagogischen Hochschule regelt die Einzelheiten.
 
-216.10
 Art. 12
 
 Freies Kapital
@@ -304,6 +312,9 @@ Ein während der Leistungsperiode kumulierter Ertragsüberschuss wird dem
 Grundkapital zugewiesen, bis dieses den Zielwert nach Art. 11 Abs. 2 dieses Erlasses der nachfolgenden Leistungsperiode erreicht.
 1
 
+5
+
+216.10
 Ist der Zielwert erreicht, wird der verbleibende Ertragsüberschuss nach Anhang 3
 dieses Erlasses abhängig von der Kapitalisierung der Pädagogischen Hochschule
 verwendet. In Ausnahmefällen kann der Rat der Pädagogischen Hochschule der
@@ -318,7 +329,7 @@ Ein während der Leistungsperiode kumulierter Aufwandüberschuss wird über
 das Grundkapital ausgeglichen, soweit das freie Kapital hierzu nicht ausreicht.
 1
 
-5
+6
 
 216.10
 
@@ -329,6 +340,12 @@ Art. 3, Abs. 1
 Art. 3, Abs. 2
 Art. 3, Abs. 2bis
 Art. 4, Abs. 1
+Art. 4, Abs. 1
+Art. 4, Abs. 1, a)
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 1, c)
+Art. 4, Abs. 1, d)
+Art. 5, Abs. 1
 Art. 5, Abs. 1
 Art. 5a
 Art. 9, Abs. 1, bbis)
@@ -349,6 +366,8 @@ Art. 13
 Art. 14
 Art. 15
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 3
 
@@ -356,6 +375,12 @@ Anhang 3
 Grunderlass
 geändert
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -379,6 +404,8 @@ eingefügt
 eingefügt
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 eingefügt
 
 nGS-Fundstelle
@@ -387,7 +414,13 @@ nGS-Fundstelle
 2022-022
 2022-022
 2022-022
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
 2022-022
+2025-026
 2022-022
 2022-022
 2022-022
@@ -401,7 +434,13 @@ Erlassdatum
 05.04.2022
 05.04.2022
 05.04.2022
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
 05.04.2022
+12.08.2025
 05.04.2022
 05.04.2022
 05.04.2022
@@ -415,7 +454,13 @@ Vollzugsbeginn
 01.01.2023
 01.01.2023
 01.01.2022
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.01.2022
+01.01.2026
 01.01.2023
 01.01.2022
 01.01.2022
@@ -436,7 +481,9 @@ Vollzugsbeginn
 2022-022
 2022-022
 2022-022
+2025-026
 2022-022
+2025-026
 2022-022
 
 05.04.2022
@@ -452,7 +499,9 @@ Vollzugsbeginn
 05.04.2022
 05.04.2022
 05.04.2022
+12.08.2025
 05.04.2022
+12.08.2025
 05.04.2022
 
 01.01.2022
@@ -468,9 +517,14 @@ Vollzugsbeginn
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2026
 01.01.2022
+01.01.2026
 01.01.2022
 
+7
+
+216.10
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 08.12.2015
@@ -480,8 +534,11 @@ Erlassdatum
 05.04.2022
 05.04.2022
 05.04.2022
-
-6
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
 
 Vollzugsbeginn
 01.01.2016
@@ -491,6 +548,11 @@ Vollzugsbeginn
 01.01.2022
 01.01.2022
 01.01.2023
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Bestimmung
 Erlass
@@ -500,41 +562,6 @@ Art. 3, Abs. 2bis
 Art. 4, Abs. 1
 Art. 5, Abs. 1
 Art. 5a
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-
-nGS-Fundstelle
-2016-004
-2022-022
-2022-022
-2022-022
-2022-022
-2022-022
-2022-022
-
-216.10
-Erlassdatum
-05.04.2022
-05.04.2022
-05.04.2022
-05.04.2022
-05.04.2022
-
-Vollzugsbeginn
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-
-Bestimmung
 Art. 9, Abs. 1, bbis)
 Art. 10, Abs. 2
 Art. 10, Abs. 3
@@ -556,6 +583,14 @@ Art. 11
 05.04.2022
 05.04.2022
 05.04.2022
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
 
 01.01.2022
 01.01.2022
@@ -572,6 +607,14 @@ Art. 11
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Art. 11, Abs. 2, a)
 Art. 11, Abs. 2, b)
@@ -588,8 +631,25 @@ Art. 15
 Anhang 1
 Anhang 2
 Anhang 3
+Art. 4, Abs. 1
+Art. 4, Abs. 1, a)
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 1, c)
+Art. 4, Abs. 1, d)
+Art. 5, Abs. 1
+Anhang 1
+Anhang 2
+
+8
 
 Änderungstyp
+Grunderlass
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -610,8 +670,17 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2016-004
 2022-022
 2022-022
 2022-022
@@ -632,10 +701,22 @@ nGS-Fundstelle
 2022-022
 2022-022
 2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
 
-7
-
-216.10
+216.10
 Anhang 11
 
 Angaben im Geschäftsbericht
@@ -644,16 +725,9 @@ Der Geschäftsbericht enthält Angaben:
 – zur Zahl und zur Zusammensetzung der Studierenden;
 – zur Zahl und zur Zusammensetzung der Mitarbeitenden;
 – zu den Kosten der einzelnen Ausbildungen;
-–	zum Bestand des Eigenkapitals aus unternehmerischer Tätigkeit und zu dessen
-Ausschüttungen;
-–	zur Entwicklung und zur Verwendung des Fondskapitals, das durch Beschluss
-des Rates der Pädagogischen Hochschule einem klaren Zweck zugeordnet wurde
-und dessen Zuweisung von der Regierung genehmigt wurde;
-– zur Entwicklung und zur Verwendung des strategischen Investitionskapitals;
-– zur Entwicklung und zur Verwendung des Entwicklungskapitals;
+–	zu Bestand, Veränderung und Verwendung von Fondskapital nach Art. 11 Abs. 2
+Bst. c dieses Erlasses;
 – zu den genutzten Flächen;
-–	zum Mietobjektportfolio, das Auskunft über Laufzeit, Bruttomietkosten und
-Mietsubventionen gibt;
 – zu den Aufwendungen des Rates der Pädagogischen Hochschule.
 Der Geschäftsbericht informiert weiter über allfällige:
 – wesentliche Anpassungen des Grundauftrags;
@@ -661,7 +735,7 @@ Der Geschäftsbericht informiert weiter über allfällige:
 
 1
 
-Geändert durch Nachtrag vom 5. April 2022, nGS 2022-022.
+Geändert durch II. Nachtrag vom 12. August 2025, nGS 2025-026.
 
 216.10
 Anhang 21
@@ -670,24 +744,24 @@ Angaben im Bericht über die Erfüllung des Leistungsauftrags
 und die Verwendung des Kantonsbeitrags
 Der Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des Kantonsbeitrags enthält Angaben:
 –	zur Mittelverwendung gemäss Leistungsauftrag und zur Erfüllung des Grundauftrags;
+– zu allfällig wesentlichen Anpassungen des Grundauftrags;
 – zur Zahl und zur Zusammensetzung der Studierenden;
 – zur Zahl und zur Zusammensetzung der Mitarbeitenden;
 – zu den Kosten der Ausbildung;
 – zur Struktur und zur Entwicklung des Eigenkapitals;
 – zu den Drittmitteln;
 – zu den genutzten Flächen;
-– zur Entwicklung der Lehrerbildung;
-– zu wichtigen Forschungsresultaten;
-– zur Nutzung der Regionalen Didaktischen Zentren;
-– zur Entwicklung der wettbewerblichen Leistungen;
+– zur Situation und zu Entwicklungen in den Leistungsbereichen;
 – zur Erreichung der strategischen Ziele;
-–	zu allfällig unvorhersehbaren Entwicklungen oder ausserordentlichen Umständen, welche die Erfüllung des Leistungsauftrags in Frage stellen.
+zu allfällig unvorhersehbaren Entwicklungen oder ausserordentlichen Umständen,
+–	
+welche die Erfüllung des Leistungsauftrags in Frage stellen.
 Der Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des Kantonsbeitrags enthält eine gesamtheitliche Bewertung der Leistungserbringung der
 Leistungsperiode.
 
 1
 
-Geändert durch Nachtrag vom 5. April 2022, nGS 2022-022.
+Geändert durch II. Nachtrag vom 12. August 2025, nGS 2025-026.
 
 216.10
 Anhang 31
