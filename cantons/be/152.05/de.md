@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.05"
 title: "Gesetz über die zentralen Personendatensammlungen"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253761/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23212"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die zentralen Personendatensammlungen
 (Personendatensammlungsgesetz, PDSG)
-vom 10.03.2020 (Stand 01.01.2025)
+vom 10.03.2020 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf die Artikel 8 Absätze 2 bis 4, Artikel 10 Absatz 1, Artikel 12 Absatz
@@ -421,7 +421,7 @@ Bei der Erfüllung der Aufgaben gemäss den nachfolgenden Gesetzen ist die
 Bearbeitung der aufgelisteten Daten, Datenkategorien und Funktionalitäten zulässig, sofern die Verhältnismässigkeit gewahrt bleibt (Art. 5 Abs. 3 KDSG):
 Nr.
 
-Gesetz
+Gesetz *
 
 I.
 
@@ -460,7 +460,7 @@ a, c, d, e, f
 
 Nr.
 
-Gesetz
+Gesetz *
 
 Daten, Datenkategorien und
 Funktionalitäten (Abs. 1)
@@ -545,7 +545,7 @@ f
 
 Nr.
 
-Gesetz
+Gesetz *
 
 Daten, Datenkategorien und
 Funktionalitäten (Abs. 1)
@@ -631,7 +631,7 @@ c, d, e, f
 
 Nr.
 
-Gesetz
+Gesetz *
 
 Daten, Datenkategorien und
 Funktionalitäten (Abs. 1)
@@ -671,10 +671,9 @@ d
 
 19.
 
-Kantonales Bevölkerungsschutz- und Zivilschutzgesetz
-(KBZG; BSG 521.1)
+... *
 
-d, f
+... *
 
 20.
 
@@ -730,7 +729,7 @@ f
 
 Nr.
 
-Gesetz
+Gesetz *
 
 Daten, Datenkategorien und
 Funktionalitäten (Abs. 1)
@@ -984,6 +983,18 @@ Inkrafttreten
 
 01.01.2025
 
+11.09.2024
+
+01.01.2026
+
+11.09.2024
+
+01.01.2026
+
+11.09.2024
+
+01.01.2026
+
 Element
 Art. A1-1 Abs. 2,
 Tabelle, "10." /
@@ -995,6 +1006,16 @@ Tabelle, "33." /
 "Gesetz"
 Art. A1-1 Abs. 2,
 Tabelle, "33." /
+"Daten, Datenkategorien und
+Funktionalitäten
+(Abs. 1)"
+Art. A1-1 Abs. 2,
+Tabelle, "Gesetz"
+Art. A1-1 Abs. 2,
+Tabelle, "19." /
+"Gesetz"
+Art. A1-1 Abs. 2,
+Tabelle, "19." /
 "Daten, Datenkategorien und
 Funktionalitäten
 (Abs. 1)"
@@ -1012,6 +1033,18 @@ geändert
 geändert
 
 24-048
+
+umbenannt
+
+25-102
+
+geändert
+
+25-102
+
+geändert
+
+25-102
 
 17
 
@@ -1021,10 +1054,20 @@ geändert
 Element
 Erlass
 Art. A1-1 Abs. 2,
+Tabelle, "Gesetz"
+Art. A1-1 Abs. 2,
 Tabelle, "10." /
 "Gesetz"
 Art. A1-1 Abs. 2,
 Tabelle, "10." /
+"Daten, Datenkategorien und
+Funktionalitäten
+(Abs. 1)"
+Art. A1-1 Abs. 2,
+Tabelle, "19." /
+"Gesetz"
+Art. A1-1 Abs. 2,
+Tabelle, "19." /
 "Daten, Datenkategorien und
 Funktionalitäten
 (Abs. 1)"
@@ -1047,6 +1090,97 @@ Funktionalitäten
 Art. A1-1 Abs. 2,
 Tabelle, "33." /
 "Gesetz"
+
+Beschluss
+10.03.2020
+11.09.2024
+
+Inkrafttreten
+01.03.2021
+01.01.2026
+
+Änderung
+Erstfassung
+umbenannt
+
+BAG-Fundstelle
+21-005
+25-102
+
+13.09.2022
+
+01.04.2023
+
+geändert
+
+23-019
+
+13.09.2022
+
+01.04.2023
+
+geändert
+
+23-019
+
+11.09.2024
+
+01.01.2026
+
+geändert
+
+25-102
+
+11.09.2024
+
+01.01.2026
+
+geändert
+
+25-102
+
+15.06.2022
+
+01.01.2023
+
+geändert
+
+22-098
+
+15.06.2022
+
+01.01.2023
+
+geändert
+
+22-098
+
+07.03.2022
+
+01.01.2023
+
+geändert
+
+22-086
+
+07.03.2022
+
+01.01.2023
+
+geändert
+
+22-086
+
+05.03.2024
+
+01.01.2025
+
+geändert
+
+24-048
+
+152.05
+Element
 Art. A1-1 Abs. 2,
 Tabelle, "33." /
 "Daten, Datenkategorien und
@@ -1055,89 +1189,6 @@ Funktionalitäten
 Art. A1-1 Abs. 2,
 Tabelle, "35." /
 "Gesetz"
-
-Beschluss
-10.03.2020
-13.09.2022
-
-Inkrafttreten
-01.03.2021
-01.04.2023
-
-Änderung
-Erstfassung
-geändert
-
-BAG-Fundstelle
-21-005
-23-019
-
-13.09.2022
-
-01.04.2023
-
-geändert
-
-23-019
-
-15.06.2022
-
-01.01.2023
-
-geändert
-
-22-098
-
-15.06.2022
-
-01.01.2023
-
-geändert
-
-22-098
-
-07.03.2022
-
-01.01.2023
-
-geändert
-
-22-086
-
-07.03.2022
-
-01.01.2023
-
-geändert
-
-22-086
-
-05.03.2024
-
-01.01.2025
-
-geändert
-
-24-048
-
-05.03.2024
-
-01.01.2025
-
-geändert
-
-24-048
-
-09.03.2021
-
-01.01.2022
-
-geändert
-
-21-121
-
-152.05
-Element
 Art. A1-1 Abs. 2,
 Tabelle, "35." /
 "Daten, Datenkategorien und
@@ -1154,15 +1205,31 @@ Funktionalitäten
 
 18
 Beschluss
-09.03.2021
+05.03.2024
 
 Inkrafttreten
-01.01.2022
+01.01.2025
 
 Änderung
 geändert
 
 BAG-Fundstelle
+24-048
+
+09.03.2021
+
+01.01.2022
+
+geändert
+
+21-121
+
+09.03.2021
+
+01.01.2022
+
+geändert
+
 21-121
 
 15.06.2021

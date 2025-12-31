@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.05"
 title: "Gesetz über die zentralen Personendatensammlungen"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253761/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257000/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23212"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les fichiers centralisés de données personnelles (LFDP)
-du 10.03.2020 (état au 01.01.2025)
+du 10.03.2020 (état au 01.01.2026)
 
 Le Grand Conseil du canton de Berne,
 vu les articles 8, alinéas 2 à 4, 10, alinéa 1, 12, alinéa 1 et 21, alinéa 1 de la loi
@@ -441,7 +441,7 @@ Le traitement des données, catégories de données et fonctionnalités énumér
 le principe de la proportionnalité est respecté (art. 5, al. 3 LCPD).
 N°
 
-Loi
+Loi *
 
 I.
 
@@ -474,7 +474,7 @@ a, d, e, f
 
 N°
 
-Loi
+Loi *
 
 Données, catégories de données et fonctionnalités (al. 1)
 
@@ -563,7 +563,7 @@ f
 
 N°
 
-Loi
+Loi *
 
 Données, catégories de données et fonctionnalités (al. 1)
 
@@ -660,7 +660,7 @@ RSB 432.210)
 
 N°
 
-Loi
+Loi *
 
 Données, catégories de données et fonctionnalités (al. 1)
 
@@ -687,11 +687,9 @@ d
 
 19.
 
-Loi cantonale sur la protection
-de la population et sur la protection civile (LCPPCi;
-RSB 521.1)
+... *
 
-d, f
+... *
 
 20.
 
@@ -752,22 +750,22 @@ Loi sur les soins hospitaliers
 
 d, f
 
-13
-
-152.05
-
-N°
-
-Loi
-
-Données, catégories de données et fonctionnalités (al. 1)
-
 29.
 
 Loi cantonale sur la protection
 des eaux (LCPE; RSB 821.0)
 
 f
+
+13
+
+152.05
+
+N°
+
+Loi *
+
+Données, catégories de données et fonctionnalités (al. 1)
 
 30.
 
@@ -837,16 +835,6 @@ Loi sur l'hôtellerie et la restauration (LHR; RSB 935.11)
 
 d, e, f
 
-... *
-
-152.05
-
-14
-
-N°
-
-Loi
-
 41.
 
 Loi portant introduction de la loi c, d, e, f
@@ -855,10 +843,12 @@ fédérale sur les étrangers et
 l'intégration (Li LFAE;
 RSB 122.20)
 
+... *
+
+152.05
 Berne, le 10 mars 2020
 
-Données, catégories de données et fonctionnalités (al. 1)
-
+14
 Au nom du Grand Conseil,
 le président: Zaugg-Graf
 le secrétaire général: Trees
@@ -1008,6 +998,18 @@ Entrée en vigueur
 
 01.01.2025
 
+11.09.2024
+
+01.01.2026
+
+11.09.2024
+
+01.01.2026
+
+11.09.2024
+
+01.01.2026
+
 Elément
 
 Modification
@@ -1023,6 +1025,14 @@ Tableau, "33." /
 Art. A1-1 al. 2,
 Tableau, "33." /
 "Données, catégories de données et fonctionnalités (al. 1)"
+Art. A1-1 al. 2,
+Tableau, "Loi"
+Art. A1-1 al. 2,
+Tableau, "19." /
+"Loi"
+Art. A1-1 al. 2,
+Tableau, "19." /
+"Données, catégories de données et fonctionnalités (al. 1)"
 
 modifié
 
@@ -1035,6 +1045,18 @@ modifié
 modifié
 
 24-048
+
+renommé
+
+25-102
+
+modifié
+
+25-102
+
+modifié
+
+25-102
 
 17
 
@@ -1050,18 +1072,26 @@ Modification
 Référence ROB
 
 10.03.2020
-13.09.2022
+11.09.2024
 
 Entrée en vigueur
 01.03.2021
-01.04.2023
+01.01.2026
 
 Texte législatif
 Art. A1-1 al. 2,
+Tableau, "Loi"
+Art. A1-1 al. 2,
 Tableau, "10." /
 "Loi"
 Art. A1-1 al. 2,
 Tableau, "10." /
+"Données, catégories de données et fonctionnalités (al. 1)"
+Art. A1-1 al. 2,
+Tableau, "19." /
+"Loi"
+Art. A1-1 al. 2,
+Tableau, "19." /
 "Données, catégories de données et fonctionnalités (al. 1)"
 Art. A1-1 al. 2,
 Tableau, "21." /
@@ -1077,18 +1107,20 @@ Tableau, "22." /
 "Données, catégories de données et fonctionnalités (al. 1)"
 Art. A1-1 al. 2,
 Tableau, "33." /
-"Loi"
-Art. A1-1 al. 2,
-Tableau, "33." /
-"Données, catégories de données et fonctionnalités (al. 1)"
-Art. A1-1 al. 2,
-Tableau, "35." /
 "Loi"
 
 première version
-modifié
+renommé
 
 21-005
+25-102
+
+13.09.2022
+
+01.04.2023
+
+modifié
+
 23-019
 
 13.09.2022
@@ -1099,6 +1131,22 @@ modifié
 
 23-019
 
+11.09.2024
+
+01.01.2026
+
+modifié
+
+25-102
+
+11.09.2024
+
+01.01.2026
+
+modifié
+
+25-102
+
 15.06.2022
 
 01.01.2023
@@ -1138,22 +1186,6 @@ modifié
 modifié
 
 24-048
-
-05.03.2024
-
-01.01.2025
-
-modifié
-
-24-048
-
-09.03.2021
-
-01.01.2022
-
-modifié
-
-21-121
 
 152.05
 
@@ -1167,11 +1199,17 @@ Modification
 
 Référence ROB
 
-09.03.2021
+05.03.2024
 
 Entrée en vigueur
-01.01.2022
+01.01.2025
 
+Art. A1-1 al. 2,
+Tableau, "33." /
+"Données, catégories de données et fonctionnalités (al. 1)"
+Art. A1-1 al. 2,
+Tableau, "35." /
+"Loi"
 Art. A1-1 al. 2,
 Tableau, "35." /
 "Données, catégories de données et fonctionnalités (al. 1)"
@@ -1181,6 +1219,22 @@ Tableau, "37." /
 Art. A1-1 al. 2,
 Tableau, "37." /
 "Données, catégories de données et fonctionnalités (al. 1)"
+
+modifié
+
+24-048
+
+09.03.2021
+
+01.01.2022
+
+modifié
+
+21-121
+
+09.03.2021
+
+01.01.2022
 
 modifié
 
