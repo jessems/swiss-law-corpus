@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.200"
 title: "Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und der Justizleitung"
 lang: "de"
-version: "2024-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.200/versions/3341/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.200/versions/3884/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/803"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Grossen Rates und über den Verkehr zwische
 
 (Geschäftsverkehrsgesetz, GVG)
 
-Vom 19.06.1990 (Stand 01.01.2024)
+Vom 19.06.1990 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -99,7 +99,8 @@ beschliesst:
 - a) das Präsidium,
 - b) das Büro,
 - c) die Kommissionen,
-- d) die Fraktionen.
+- d) \* die Fraktionen,
+- e) \* die Präsidentenkonferenz.
 
 ## 2.1. Das Präsidium
 
@@ -183,7 +184,7 @@ beschliesst:
 
 ## 2.4. Fraktionen
 
-###### § 17 Zusammensetzung und Aufgabe
+###### § 17 Zusammensetzung und Zuständigkeit \*
 
 <sup>1</sup> Mindestens fünf Mitglieder des Grossen Rates können eine Fraktion bilden.
 
@@ -199,6 +200,14 @@ beschliesst:
 
 - a) \* jede Fraktion erhält Fr. 1'500.– pro Fraktionsmitglied;
 - b) der Restbetrag wird als Grundentschädigung zu gleichen Teilen auf die Fraktionen verteilt.
+
+## 2.4<sup>bis</sup>. Präsidentenkonferenz \*
+
+###### § 18a \* Zusammensetzung und Zuständigkeit
+
+<sup>1</sup> Die Präsidentenkonferenz setzt sich aus dem Ratspräsidium sowie den Präsidentinnen und Präsidenten der Fraktionen und Kommissionen zusammen.
+
+<sup>2</sup> Sie berät über Verfahrensfragen.
 
 ## 2.5. Protokollführung und Parlamentsdienst
 
@@ -270,15 +279,43 @@ beschliesst:
 
 <sup>1</sup> Der Präsident beruft den Grossen Rat von sich aus ein, ferner dann, wenn das Büro, mindestens 20 Mitglieder oder der Regierungsrat es begehren. \*
 
-<sup>2</sup> Die Mitglieder sind verpflichtet, den Sitzungen beizuwohnen.
+<sup>2</sup> Die Mitglieder sind verpflichtet, an den Sitzungen teilzunehmen. \*
+
+###### § 26a \* Virtuelle und hybride Sitzungen a) Grosser Rat
+
+<sup>1</sup> Ist eine physische Teilnahme der Mitglieder des Grossen Rats aufgrund einer Krisensituation nicht oder nur sehr erschwert möglich, kann die Ratspräsidentin beziehungsweise der Ratspräsident die virtuelle oder hybride Durchführung von Ratssitzungen beschliessen. Anderslautende Beschlüsse des Rats bleiben vorbehalten.
+
+<sup>2</sup> Eine Krisensituation gemäss Absatz 1 liegt namentlich vor bei
+
+- a) Schadensereignissen von grosser Tragweite (Grossereignis), Katastrophen, Notlagen und bewaffneten Konflikten gemäss Art. 2 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG) vom 20. Dezember 2019[^2],
+- b) natur- oder zivilisationsbedingten Schadensereignissen oder schweren Unglücksfällen, Notlagen, schweren Mangellagen, bewaffneten Konflikten oder Grossereignissen gemäss § 2 des Gesetzes über den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau (Bevölkerungsschutz- und Zivilschutzgesetz Aargau, BZG-AG) vom 4. Juli 2006[^3],
+- c) einer besonderen Lage gemäss Art. 6 oder einer ausserordentlichen Lage gemäss Art. 7 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012[^4].
+
+<sup>3</sup> Die virtuelle oder hybride Durchführung von Wahlen ist ausgeschlossen. Stille Wahlen im Rahmen von virtuellen oder hybriden Sitzungen sind zulässig.
+
+<sup>4</sup> Virtuell an Ratssitzungen teilnehmende Mitglieder haben dieselben Rechte wie physisch anwesende Mitglieder.
+
+###### § 26b \* b) Kommissionen, Büro und Präsidentenkonferenz
+
+<sup>1</sup> Für Sitzungen der Kommissionen kann deren Präsidentin beziehungsweise deren Präsident, für Sitzungen des Büros und der Präsidentenkonferenz die Ratspräsidentin beziehungsweise der Ratspräsident beschliessen, dass die Sitzungen ausnahmsweise virtuell oder hybrid durchgeführt werden.
+
+<sup>2</sup> Anderslautende Beschlüsse der Kommissionen, des Büros oder der Präsidentenkonferenz bleiben vorbehalten.
+
+###### § 26c \* c) Informatiksystem, Vertraulichkeit und Datenschutz
+
+<sup>1</sup> Die virtuellen oder hybriden Sitzungen sind in einem Verfahren und unter Einsatz eines Informatiksystems durchzuführen, welche die Authentifizierung der Teilnehmenden, den Schutz der verarbeiteten Daten, die Sicherheit der Abstimmungen und, sofern erforderlich, die Vertraulichkeit des Sitzungsinhalts gewährleisten.
+
+<sup>2</sup> Das Büro hat das Verfahren und das einzusetzende Informatiksystem jeweils im Voraus zu genehmigen.
 
 ###### § 27 Verhandlungsfähigkeit
 
-<sup>1</sup> Der Grosse Rat ist verhandlungsfähig, wenn mindestens 71 Mitglieder anwesend sind. \*
+<sup>1</sup> Der Grosse Rat ist verhandlungsfähig, wenn mindestens 71 Mitglieder anwesend sind. Als anwesend gilt, wer an den Sitzungen vor Ort oder virtuell gemäss § 26a teilnimmt. \*
 
 ###### § 28 Öffentlichkeit
 
 <sup>1</sup> Die Verhandlungen des Grossen Rates sind öffentlich.
+
+<sup>1<sup>bis</sup></sup> Virtuelle Sitzungen sind via elektronische Live-Übertragung zu veröffentlichen. \*
 
 <sup>2</sup> Bild- und Tonaufnahmen der Ratsverhandlungen sind unter Vorbehalt der Bestimmungen in der Geschäftsordnung gestattet. \*
 
@@ -288,7 +325,7 @@ beschliesst:
 
 <sup>2</sup> Die gleiche Ausstandspflicht gilt für Mitglieder von leitenden Organen von juristischen Personen des privaten und öffentlichen Rechts mit Ausnahme der Gemeinden und der Gemeindeverbände.
 
-<sup>3</sup> Das zum Ausstand verpflichtete Mitglied darf an der Beratung teilnehmen, hat aber vor der Abstimmung den Sitzungsraum unaufgefordert zu verlassen.
+<sup>3</sup> Das zum Ausstand verpflichtete Mitglied darf an der Beratung teilnehmen, hat aber vor der Abstimmung die Sitzung unaufgefordert zu verlassen. \*
 
 <sup>4</sup> Für die Wahlgültigkeitsprüfung gilt § 4 Abs. 2.
 
@@ -550,7 +587,7 @@ beschliesst:
 
 <sup>3</sup> Ein Mitglied der Justizleitung ist bei den Beratungen des Rats über den Aufgaben- und Finanzplan, das Budget, den Jahresbericht und die weiteren Vorlagen der richterlichen Behörden anwesend und hat das Recht, Anträge zu stellen. Es ist in der Regel auch zu den Sitzungen der vorberatenden Kommission einzuladen. \*
 
-<sup>4</sup> Im Übrigen gelten die §§ 28 ff. des Gerichtsorganisationsgesetzes (GOG) vom 6. Dezember 2011[^2]. \*
+<sup>4</sup> Im Übrigen gelten die §§ 28 ff. des Gerichtsorganisationsgesetzes (GOG) vom 6. Dezember 2011[^5]. \*
 
 # 6<sup>bis</sup>. Entschädigungen der Mitglieder des Grossen Rates \*
 
@@ -570,11 +607,11 @@ beschliesst:
 
 ###### § 59 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind alle diesem Gesetz widersprechenden Bestimmungen aufgehoben, insbesondere das Geschäftsreglement des Grossen Rates vom 16. September 1970[^3].
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind alle diesem Gesetz widersprechenden Bestimmungen aufgehoben, insbesondere das Geschäftsreglement des Grossen Rates vom 16. September 1970[^6].
 
 ###### § 60 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird in der Gesetzessammlung publiziert. Es tritt mit dem vom Grossen Rat zu erlassenden Dekret über die Geschäftsordnung[^4] in Kraft.
+<sup>1</sup> Dieses Gesetz wird in der Gesetzessammlung publiziert. Es tritt mit dem vom Grossen Rat zu erlassenden Dekret über die Geschäftsordnung[^7] in Kraft.
 
 Aarau, den 19. Juni 1990
 
@@ -724,6 +761,18 @@ Bd. 13 S. 531
 | 14.03.2023 | 01.01.2024 | § 34 Abs. 3 | eingefügt | 2023/09-02 |
 | 14.03.2023 | 01.01.2024 | § 50 Abs. 4, lit. k) | geändert | 2023/09-02 |
 | 14.03.2023 | 01.01.2024 | § 50 Abs. 4, lit. l) | eingefügt | 2023/09-02 |
+| 17.06.2025 | 01.01.2026 | § 9 Abs. 1, lit. d) | geändert | 2025/08-04 |
+| 17.06.2025 | 01.01.2026 | § 9 Abs. 1, lit. e) | eingefügt | 2025/08-04 |
+| 17.06.2025 | 01.01.2026 | § 17 | Titel geändert | 2025/08-04 |
+| 17.06.2025 | 01.01.2026 | Titel 2.4<sup>bis</sup>. | eingefügt | 2025/08-04 |
+| 17.06.2025 | 01.01.2026 | § 18a | eingefügt | 2025/08-04 |
+| 17.06.2025 | 01.01.2026 | § 26 Abs. 2 | geändert | 2025/08-04 |
+| 17.06.2025 | 01.01.2026 | § 26a | eingefügt | 2025/08-04 |
+| 17.06.2025 | 01.01.2026 | § 26b | eingefügt | 2025/08-04 |
+| 17.06.2025 | 01.01.2026 | § 26c | eingefügt | 2025/08-04 |
+| 17.06.2025 | 01.01.2026 | § 27 Abs. 1 | geändert | 2025/08-04 |
+| 17.06.2025 | 01.01.2026 | § 28 Abs. 1<sup>bis</sup> | eingefügt | 2025/08-04 |
+| 17.06.2025 | 01.01.2026 | § 29 Abs. 3 | geändert | 2025/08-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -736,6 +785,8 @@ Bd. 13 S. 531
 | § 3 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 5 Abs. 3 | 18.01.2022 | 01.01.2023 | geändert | 2022/18-03 |
 | § 7a | 18.01.2022 | 01.01.2023 | eingefügt | 2022/18-03 |
+| § 9 Abs. 1, lit. d) | 17.06.2025 | 01.01.2026 | geändert | 2025/08-04 |
+| § 9 Abs. 1, lit. e) | 17.06.2025 | 01.01.2026 | eingefügt | 2025/08-04 |
 | § 9a | 18.01.2022 | 01.01.2023 | eingefügt | 2022/18-04 |
 | § 9b | 18.01.2022 | 01.01.2023 | eingefügt | 2022/18-04 |
 | § 10 | 18.01.2022 | 01.01.2023 | Titel geändert | 2022/18-04 |
@@ -760,8 +811,11 @@ Bd. 13 S. 531
 | § 13 Abs. 3 | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-03 |
 | § 15 Abs. 2 | 24.10.2006 | 01.07.2008 | geändert | 2008 S. 65 |
 | § 16 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 17 | 17.06.2025 | 01.01.2026 | Titel geändert | 2025/08-04 |
 | § 18 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 18 Abs. 2, lit. a) | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
+| Titel 2.4<sup>bis</sup>. | 17.06.2025 | 01.01.2026 | eingefügt | 2025/08-04 |
+| § 18a | 17.06.2025 | 01.01.2026 | eingefügt | 2025/08-04 |
 | § 19 Abs. 2 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 203 |
 | § 20 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 20 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
@@ -778,9 +832,16 @@ Bd. 13 S. 531
 | § 25 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 25 Abs. 2 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 26 Abs. 1 | 08.06.2004 | 01.11.2004 | geändert | 2004 S. 124 |
+| § 26 Abs. 2 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-04 |
+| § 26a | 17.06.2025 | 01.01.2026 | eingefügt | 2025/08-04 |
+| § 26b | 17.06.2025 | 01.01.2026 | eingefügt | 2025/08-04 |
+| § 26c | 17.06.2025 | 01.01.2026 | eingefügt | 2025/08-04 |
 | § 27 Abs. 1 | 08.06.2004 | 01.11.2004 | geändert | 2004 S. 124 |
+| § 27 Abs. 1 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-04 |
+| § 28 Abs. 1<sup>bis</sup> | 17.06.2025 | 01.01.2026 | eingefügt | 2025/08-04 |
 | § 28 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 29 Abs. 1 | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 318 |
+| § 29 Abs. 3 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-04 |
 | § 30 Abs. 2 | 26.08.2014 | 01.03.2015 | aufgehoben | 2015/1-03 |
 | § 30 Abs. 2, lit. a) | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 203 |
 | § 32 Abs. 3 | 14.03.2023 | 01.01.2024 | eingefügt | 2023/09-02 |
@@ -859,6 +920,9 @@ Bd. 13 S. 531
 | § 58b | 24.02.2009 | 01.04.2009 | eingefügt | 2009 S. 162 |
 
 [^1]: SAR 152.100
-[^2]: SAR 155.200
-[^3]: AGS Bd. 7 S. 477; Bd. 8 S. 276, 783; Bd. 9 S. 363, 389, 466, 615; Bd. 10 S. 378; Bd. 11 S. 52, 449, 475; Bd. 13 S. 21, 171
-[^4]: AGS Bd. 13 S. 570
+[^2]: SR 520.1
+[^3]: SAR 515.200
+[^4]: SR 818.101
+[^5]: SAR 155.200
+[^6]: AGS Bd. 7 S. 477; Bd. 8 S. 276, 783; Bd. 9 S. 363, 389, 466, 615; Bd. 10 S. 378; Bd. 11 S. 52, 449, 475; Bd. 13 S. 21, 171
+[^7]: AGS Bd. 13 S. 570
