@@ -1,120 +1,135 @@
 ---
 jurisdiction: "BL"
 number: "971.11"
-title: "Verordnung über die Gebühren des Kantonalen Laboratoriums"
+title: "Verordnung über die Gebühren des Amts für Lebensmittelsicherheit und Veterinärwesen im Bereich Labor und Inspektorate"
 lang: "de"
-version: "2006-02-01"
-source: "https://www.lexfind.ch/tolv/252723/de"
+version: "2026-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/971.11/versions/4381/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3267"
-format: "pdf"
+format: "lexwork"
 ---
 
 971.11
 
-1
+Verordnung<br>über die Gebühren des Amts für Lebensmittelsicherheit und Veterinärwesen im Bereich Labor und Inspektorate \*
 
-Verordnung
-über die Gebühren des Kantonalen Laboratoriums
-(Gebührenverordnung Labor)
-Vom 7. Februar 2006 (Stand 1. Februar 2006)
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf Artikel 45 Absatz 2 des Bundesgesetzes vom 9. Oktober 19921) über Lebensmittel und Gebrauchsgegenstände sowie Artikel 75 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 20052), beschliesst:
-§ 1
-1
-Für die Erhebung von Gebühren wird der Gebührentarif und der aktuelle
-Kostenfaktor für die amtlichen Laboratorien der Lebensmittelkontrolle der
-Schweiz 19993) als verbindlich erklärt.
-2
-Den Gemeinden wird ein Rabatt von 50% der Untersuchungskosten gewährt.
-3
-Für eine Probenerhebung werden pro Probe (bei Wasserproben pro Entnahmestelle) 15 Aufwandpunkte verrechnet.
-4
-Für Administration und Beurteilung wird ein kostendeckender Zeitzuschlag
-verrechnet.
-5
-Für Exportzertifikate wird der aktuelle gesamtschweizerisch einheitliche Tarif
-gemäss Beschluss des Verbandes der Kantonschemiker der Schweiz berechnet.
-6
-Für die Kellerkontrolle nach der Verordnung über die Kontrolle des Handels
-mit Wein4) wird der wird der zeitliche Aufwand in Minuten mal der Kostenfaktor
-nach § 1 Absatz 1 verrechnet.
-§ 2
-1
-Privataufträge werden nach Aufwand verrechnet.
-§ 3
-1
-Die Verordnung vom 14. Dezember 19995) über die Gebühren des Kantonalen Laboratoriums (Gebührenverordnung Labor) wird aufgehoben.
-2
-Diese Verordnung tritt rückwirkend auf den 1. Februar 2006 in Kraft.
-1)
-2)
-3)
-4)
-5)
+(Gebührenverordnung Labor und Inspektorate)
 
-SR 817.0
-SR 817.02
-Erhältlich beim Kantonalen Laboratorium, Hammerstrasse 25, 4410 Liestal
-SR 916.146
-GS 33.938, SGS 971.11
+Vom 07.02.2006 (Stand 01.01.2026)
 
-* Änderungstabellen am Schluss des Erlasses
+Der Regierungsrat des Kantons Basel-Landschaft,
 
-GS 35.0893
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], das Bundesgesetz über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG) vom 20. Juni 2014[^2], die Verordnung über den Vollzug der Lebensmittelgesetzgebung vom 27. Mai 2020[^3], das Bundesgesetz über Tabakprodukte und elektronische Zigaretten (Tabakproduktegesetz, TabPG) vom 1. Oktober 2021[^4] und das Bundesgesetz über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall (NISSG) vom 16. Juni 2017[^5], \*
 
-971.11
+beschliesst:
 
-2
+###### § 1 Leistungen gemäss Gebührentarif für die amtliche Lebensmittelkontrolle \*
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+<sup>1</sup> Verrechnet werden gemäss dem Gebührentarif und dem aktuellen Kostenfaktor für die amtlichen Laboratorien der Lebensmittelkontrolle der Schweiz 1999[^6]: \*
 
-Inkraft seit
+- a. \* Gebühren im Bereich des Vollzugs des Lebensmittelgesetzes inklusive die Untersuchung von Selbstkontrollproben für die Wasserversorgungen;
+- b. \* Gebühren im Bereich des Vollzugs des Tabakproduktegesetzes;
+- c. \* Gebühren im Bereich des Vollzugs des Bundesgesetzes über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall;
+- d. \* Probenahmen;
+- e. \* Exportzertifikate;
+- f. \* Wasseruntersuchungen für die Gemeinden.
 
-Element
+<sup>2</sup> … \*
 
-Wirkung
+<sup>3</sup> … \*
 
-Publiziert mit
+<sup>4</sup> … \*
 
-07.02.2006
+<sup>5</sup> … \*
 
-01.02.2006
+<sup>6</sup> … \*
 
-Erlass
+###### § 2 Auftragsleistungen \*
 
-Erstfassung
+<sup>1</sup> … \*
+
+<sup>2</sup> Analyseaufträge werden zu CHF 150.– pro Stunde verrechnet. \*
+
+<sup>3</sup> Expertisenaufträge werden zu CHF 250.– pro Stunde verrechnet. \*
+
+###### § 3 Pauschale Leistungen \*
+
+<sup>1</sup> … \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Radonmessungen werden mit CHF 100.– pro ausgelegtes Dosimeter verrechnet. \*
+
+<sup>4</sup> Für die Erstellung und den Versand von Berichten werden folgende Pauschalen verrechnet: \*
+
+- a. Bericht Standard
+- b. Bericht komplex
 
 GS 35.0893
 
-* Änderungstabellen am Schluss des Erlasses
+# Änderungstabelle - Nach Beschlussdatum
 
-GS 35.0893
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 07.02.2006 | 01.02.2006 | Erlass | Erstfassung | GS 35.0893 |
+| 16.12.2025 | 01.01.2026 | Erlasstitel | geändert | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | Ingress | geändert | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 1 | Titel geändert | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 1 Abs. 1 | geändert | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 1 Abs. 1, Bst. a. | eingefügt | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 1 Abs. 1, Bst. b. | eingefügt | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 1 Abs. 1, Bst. c. | eingefügt | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 1 Abs. 1, Bst. d. | eingefügt | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 1 Abs. 1, Bst. e. | eingefügt | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 1 Abs. 1, Bst. f. | eingefügt | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 1 Abs. 2 | aufgehoben | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 1 Abs. 3 | aufgehoben | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 1 Abs. 4 | aufgehoben | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 1 Abs. 5 | aufgehoben | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 1 Abs. 6 | aufgehoben | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 2 | Titel geändert | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 2 Abs. 1 | aufgehoben | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 2 Abs. 2 | eingefügt | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 2 Abs. 3 | eingefügt | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 3 | Titel geändert | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 3 Abs. 1 | aufgehoben | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 3 Abs. 2 | aufgehoben | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 3 Abs. 3 | eingefügt | GS 2025.074 |
+| 16.12.2025 | 01.01.2026 | § 3 Abs. 4 | eingefügt | GS 2025.074 |
 
-971.11
+# Änderungstabelle - Nach Paragraf
 
-3
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 07.02.2006 | 01.02.2006 | Erstfassung | GS 35.0893 |
+| Erlasstitel | 16.12.2025 | 01.01.2026 | geändert | GS 2025.074 |
+| Ingress | 16.12.2025 | 01.01.2026 | geändert | GS 2025.074 |
+| § 1 | 16.12.2025 | 01.01.2026 | Titel geändert | GS 2025.074 |
+| § 1 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | GS 2025.074 |
+| § 1 Abs. 1, Bst. a. | 16.12.2025 | 01.01.2026 | eingefügt | GS 2025.074 |
+| § 1 Abs. 1, Bst. b. | 16.12.2025 | 01.01.2026 | eingefügt | GS 2025.074 |
+| § 1 Abs. 1, Bst. c. | 16.12.2025 | 01.01.2026 | eingefügt | GS 2025.074 |
+| § 1 Abs. 1, Bst. d. | 16.12.2025 | 01.01.2026 | eingefügt | GS 2025.074 |
+| § 1 Abs. 1, Bst. e. | 16.12.2025 | 01.01.2026 | eingefügt | GS 2025.074 |
+| § 1 Abs. 1, Bst. f. | 16.12.2025 | 01.01.2026 | eingefügt | GS 2025.074 |
+| § 1 Abs. 2 | 16.12.2025 | 01.01.2026 | aufgehoben | GS 2025.074 |
+| § 1 Abs. 3 | 16.12.2025 | 01.01.2026 | aufgehoben | GS 2025.074 |
+| § 1 Abs. 4 | 16.12.2025 | 01.01.2026 | aufgehoben | GS 2025.074 |
+| § 1 Abs. 5 | 16.12.2025 | 01.01.2026 | aufgehoben | GS 2025.074 |
+| § 1 Abs. 6 | 16.12.2025 | 01.01.2026 | aufgehoben | GS 2025.074 |
+| § 2 | 16.12.2025 | 01.01.2026 | Titel geändert | GS 2025.074 |
+| § 2 Abs. 1 | 16.12.2025 | 01.01.2026 | aufgehoben | GS 2025.074 |
+| § 2 Abs. 2 | 16.12.2025 | 01.01.2026 | eingefügt | GS 2025.074 |
+| § 2 Abs. 3 | 16.12.2025 | 01.01.2026 | eingefügt | GS 2025.074 |
+| § 3 | 16.12.2025 | 01.01.2026 | Titel geändert | GS 2025.074 |
+| § 3 Abs. 1 | 16.12.2025 | 01.01.2026 | aufgehoben | GS 2025.074 |
+| § 3 Abs. 2 | 16.12.2025 | 01.01.2026 | aufgehoben | GS 2025.074 |
+| § 3 Abs. 3 | 16.12.2025 | 01.01.2026 | eingefügt | GS 2025.074 |
+| § 3 Abs. 4 | 16.12.2025 | 01.01.2026 | eingefügt | GS 2025.074 |
 
-Änderungstabelle - Nach Paragraf
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-07.02.2006
-
-01.02.2006
-
-Erstfassung
-
-GS 35.0893
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0893
+[^1]: SGS 100
+[^2]: SR 817.0
+[^3]: SR 817.042
+[^4]: SR 818.32
+[^5]: SR 814.71
+[^6]: Erhältlich beim Kantonalen Labor, Gräubernstrasse 12, 4410 Liestal.
