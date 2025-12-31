@@ -3,1523 +3,874 @@ jurisdiction: "NE"
 number: "831.0"
 title: "Loi sur l'action sociale"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/251416/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/831.0.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10370"
-format: "pdf"
+format: "portal-html"
 ---
 
-831.0
-25
-juin
-1996
+25 juin 1996
 
-Loi
-sur l'action sociale (LASoc)1)
+Loi<br>sur l'action sociale (LASoc)[^1]
 
-Etat au
-1er janvier 2025
+[^2]
+
+Etat au<br>1<sup>er</sup> janvier 2026
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la compétence en matière d'assistance des personnes dans
-le besoin, du 24 juin 19772);
+
+vu la loi fédérale sur la compétence en matière d'assistance des personnes dans le besoin, du 24 juin 1977[^3];
+
 sur la proposition du Conseil d'Etat, du 8 mai 1996,
+
 décrète:
 
-CHAPITRE PREMIER
-Dispositions générales
-But
+# CHAPITRE PREMIER Dispositions générales
 
-Article premier La présente loi a pour but:
-a) d'assurer la coordination de l'action sociale dans le canton;
-b) de prévenir les causes d'indigence et d'exclusion sociale;
-c) de favoriser l'autonomie et l'intégration sociale et professionnelle des
-personnes dans le besoin;
-d) d'apporter l'aide sociale nécessaire aux personnes domiciliées, séjournant ou
-de passage dans le canton.
+###### Article premier But
 
-Action sociale
+La présente loi a pour but:
 
-Art. 2 L'action sociale comprend l'ensemble des mesures de prévention, d'aide
-et de réinsertion dispensées par l'Etat, les communes et d'autres institutions
-publiques ou privées pour répondre aux besoins de la population du canton en
-matière sociale.
+- a) d'assurer la coordination de l'action sociale dans le canton;
+- b) de prévenir les causes d'indigence et d'exclusion sociale;
+- c) de favoriser l'autonomie et l'intégration sociale et professionnelle des personnes dans le besoin;
+- d) d'apporter l'aide sociale nécessaire aux personnes domiciliées, séjournant ou de passage dans le canton.
 
-Prévention
+###### Art. 2 Action sociale
 
-Art. 3 La prévention comprend toute mesure générale ou particulière visant à
-supprimer les causes d'indigence et d'exclusion sociale, ou à en atténuer les
-effets, et à éviter le recours à l'aide personnelle et matérielle.
+L'action sociale comprend l'ensemble des mesures de prévention, d'aide et de réinsertion dispensées par l'Etat, les communes et d'autres institutions publiques ou privées pour répondre aux besoins de la population du canton en matière sociale.
 
-Aide sociale
+###### Art. 3 Prévention
 
-Art. 43)
+La prévention comprend toute mesure générale ou particulière visant à supprimer les causes d'indigence et d'exclusion sociale, ou à en atténuer les effets, et à éviter le recours à l'aide personnelle et matérielle.
 
-1
+###### Art. 4[^4] Aide sociale
 
-L'aide sociale peut prendre la forme:
+<sup>1</sup> L'aide sociale peut prendre la forme:
 
-a) d'une aide personnelle, notamment l'écoute, l'information et le conseil, au
-besoin l'intervention auprès d'autres organismes;
-b) d'une aide matérielle allouée sous forme pécuniaire ou en nature.
-Le type d’aide est déterminé en fonction du but à atteindre et de la situation
-personnelle de l'intéressé.
-2
+- a) d'une aide personnelle, notamment l'écoute, l'information et le conseil, au besoin l'intervention auprès d'autres organismes;
+- b) d'une aide matérielle allouée sous forme pécuniaire ou en nature.
 
-L’aide sociale assure au besoin une sépulture décente aux personnes
-décédées.
-3
+<sup>2</sup> Le type d’aide est déterminé en fonction du but à atteindre et de la situation personnelle de l'intéressé.
 
-1)
+<sup>3</sup> L’aide sociale assure au besoin une sépulture décente aux personnes décédées.
 
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
-FO 1996 No 49
-2) RS 851.1
-3) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+###### Art. 5 Personne dans le besoin
 
-1
+Une personne est dans le besoin lorsqu'elle éprouve des difficultés matérielles ou sociales ou ne peut subvenir à son entretien, d'une manière suffisante ou à temps, par ses propres moyens.
 
-831.0
-Personne dans le
-besoin
+###### Art. 6[^5] Subsidiarité
 
-Art. 5 Une personne est dans le besoin lorsqu'elle éprouve des difficultés
-matérielles ou sociales ou ne peut subvenir à son entretien, d'une manière
-suffisante ou à temps, par ses propres moyens.
+L’aide sociale matérielle est accordée dans la mesure où la personne dans le besoin ne peut faire valoir ou obtenir une prestation découlant d’une obligation d’entretien en application du code civil, de la loi fédérale sur le partenariat enregistré entre personnes du même sexe (LPart), du 18 juin 2004[^6], ou d’autres prestations légales.
 
-Subsidiarité
+# CHAPITRE 2 Organisation
 
-Art. 64) L’aide sociale matérielle est accordée dans la mesure où la personne
-dans le besoin ne peut faire valoir ou obtenir une prestation découlant d’une
-obligation d’entretien en application du code civil, de la loi fédérale sur le
-partenariat enregistré entre personnes du même sexe (LPart), du 18 juin 20045),
-ou d’autres prestations légales.
+## Section 1: Organisation cantonale
 
-CHAPITRE 2
-Organisation
-Section 1: Organisation cantonale
-Conseil d'Etat
+###### Art. 7[^7] Conseil d'Etat
 
-Art. 76) 1Sous réserve des compétences du Grand Conseil, le Conseil d'Etat
-définit la politique cantonale en matière d'action sociale et en exerce la haute
-surveillance.
-2
+<sup>1</sup> Sous réserve des compétences du Grand Conseil, le Conseil d'Etat définit la politique cantonale en matière d'action sociale et en exerce la haute surveillance.
 
-Il pourvoit à l'exécution des conventions internationales, du droit fédéral et du
-droit cantonal.
-2bis
+<sup>2</sup> Il pourvoit à l'exécution des conventions internationales, du droit fédéral et du droit cantonal.
 
-Il détermine la qualification des personnes appelées à délivrer les diverses
-formes d'aide.
-3
+<sup>2bis</sup> Il détermine la qualification des personnes appelées à délivrer les diverses formes d'aide.
 
-Il est autorisé à conclure avec d'autres cantons des conventions
-administratives.
-4
-
-Il peut confier des mandats à des institutions privées.
-
-Département
-
-Art. 8 1Le département désigné par le Conseil d'Etat (ci-après: le département)
-conseille et surveille les autorités communales en matière d'action sociale. Il
-examine la gestion des dossiers et contrôle les comptes. Il répartit les charges
-d'aide sociale entre l'Etat et les communes.
-2
-
-Le département est seul compétent pour correspondre avec les autorités
-d'action sociale extérieures au canton.
-3
-
-Il veille à ce que les personnes dans le besoin dont l'Etat a la charge, selon
-l'article 21, bénéficient de l'aide sociale prévue par la présente loi.
-Service
-
-Art. 9 Pour l'accomplissement de ses tâches, le département dispose d'un
-service spécialisé (ci-après: le service).
-
-Commission
-cantonale de
-l'action sociale
-a) composition
-
-Art. 107) 1Le Conseil d'Etat nomme au début de chaque période administrative
-une commission cantonale de l'action sociale de 15 membres choisis dans les
-différentes régions du canton et comprenant des représentants des communes
-ainsi que des organisations concernées.
-
-4)
-5)
-6)
-7)
-
-2
-
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-RS 211.231
-Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-
-831.0
-2
-
-La commission est présidée par la cheffe ou le chef du département. Son
-secrétariat est assumé par le service.
-3
-
-Les cheffes et les chefs des services concernés de l'administration cantonale
-participent aux travaux de la commission en fonction des besoins.
-b) organisation
-
-Art. 11 1La commission cantonale de l'action sociale peut désigner un bureau
-de cinq à sept membres choisis en son sein.
-2
+<sup>3</sup> Il est autorisé à conclure avec d'autres cantons des conventions administratives.
 
-La commission cantonale de l'action sociale peut s'organiser en souscommissions pour l'étude de questions particulières, de nature plus technique.
-Elle peut, dans ce cadre, faire appel à des personnes extérieures suivant les
-domaines traités.
-c) compétences
-
-Art. 12
+<sup>4</sup> Il peut confier des mandats à des institutions privées.
 
-1
+###### Art. 8 Département
 
-La commission est un organe consultatif.
+<sup>1</sup> Le département désigné par le Conseil d'Etat (ci-après: le département) conseille et surveille les autorités communales en matière d'action sociale. Il examine la gestion des dossiers et contrôle les comptes. Il répartit les charges d'aide sociale entre l'Etat et les communes.
 
-2
+<sup>2</sup> Le département est seul compétent pour correspondre avec les autorités d'action sociale extérieures au canton.
 
-Elle est consultée sur les mesures propres à assurer l'application et la
-coordination de l'action sociale ainsi que sur d'autres questions s'y rapportant.
-Elle préavise les projets de lois et de règlements en matière d'aide sociale.
-3
+<sup>3</sup> Il veille à ce que les personnes dans le besoin dont l'Etat a la charge, selon l'article 21, bénéficient de l'aide sociale prévue par la présente loi.
 
-Elle recherche et analyse les causes d'indigence et d'exclusion et signale les
-insuffisances du système social. Elle propose des mesures de prévention et
-d'action assorties le cas échéant d'une procédure d'évaluation.
-Conseil des
-autorités d’action
-sociale
-1. Généralités
+###### Art. 9 Service
 
-Art. 12a8) 1Le Conseil d’Etat nomme au début de chaque période
-administrative un conseil des autorités d'action sociale chargé d'analyser
-l'évolution des prestations et des coûts liés aux domaines de la prévoyance
-sociale qui font l'objet d'une harmonisation de la prise en charge des dépenses
-entre l'Etat et les communes.
-2
-
-Les charges de la prévoyance sociale dont le financement est partagé entre
-l’État et les communes selon une clé harmonisée constituent la facture sociale.
-Cette dernière couvre les domaines suivants:
-a) aide sociale;
-b) programmes d'insertion au sens de l'article 53;
-c) subsides pour les primes de l'assurance obligatoire des soins;
-d) bourses d'études et d'apprentissage ainsi que de perfectionnement et de
-reconversion professionnels;
-e) avances de contributions d'entretien;
-f) participation financière du canton prévue par la LACI à l'exécution, aux
-mesures et, cas échéant, aux indemnités de l'assurance-chômage, ainsi que
-les dépenses entraînées par les mesures cantonales d'intégration
-professionnelle;
-g) indemnités financières aux organismes du social ambulatoire privé qui sont
-au bénéfice d'un contrat de prestations passé avec le département
-compétent;
-h) allocations familiales versées aux personnes sans activité lucrative;
-
-8)
-
-Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021, A du 28 juin
-2022 (FO 2022 N° 27) avec effet au 1 er septembre 2022 et L du 7 décembre 2022 (FO 2022
-N° 51) avec effet au 1er janvier 2023
-
-3
-
-831.0
-i) frais d’exécution selon la loi fédérale sur les prestations transitoires pour les
-chômeurs âgés (LPtra), du 19 juin 20209);
-j) lutte contre le surendettement, pour les axes et compétences qui relèvent du
+Pour l'accomplissement de ses tâches, le département dispose d'un service spécialisé (ci-après: le service).
 
-département en charge de l’action sociale.
-2. Composition
+###### Art. 10[^8] Commission cantonale de l'action sociale – a) composition
 
-Art. 12b10) 1Le conseil des autorités d'action sociale est composé de la cheffe
-ou du chef du département en charge de l'action sociale et d’une conseillère ou
-d'un conseiller communal pour chacune des régions desservie par un guichet
-social régional reconnu, sur proposition des communes.
-2
-
-Il est présidé par la cheffe ou le chef de département.
-
-3. Compétences
-
-Art. 12c11)
-
-1
-
-Le conseil des autorités d'action sociale est compétent pour:
-
-a) être informé et consulté lors de décisions importantes dans les domaines
-concernés par la facture sociale;
-b) procéder à un examen régulier de la facture sociale;
-c) servir de lieu d'information réciproque et d'échange entre l'Etat et les
-communes sur les domaines concernés par la facture sociale.
-
-Section 2: Organisation communale
-Tâches des
-communes
-
-Art. 13 Les communes prennent les dispositions nécessaires pour que les
-personnes dans le besoin dont elles ont la charge, selon les articles 20 et 22,
-bénéficient de l'aide sociale prévue par la présente loi.
-
-Moyens
-
-Art. 1412) 1Pour accomplir leurs tâches, les communes disposent d'un service
-social doté des personnels qualifiés nécessaires.
-2
-
-Un service social doit englober un bassin de population suffisant.
-
-Collaboration
-
-Art. 1513) 1Les communes peuvent se regrouper, par le biais de syndicats
-intercommunaux ou de conventions, pour créer des services sociaux régionaux.
-2
-
-Elles peuvent également recourir à des structures ou à des organismes
-existants publics ou privés.
-Commission
-sociale régionale
-a) composition
-
-Art. 15a14) 1Les communes qui se regroupent par convention se dotent d'une
-commission sociale régionale, composée de trois à neuf membres.
-Les regroupements comprenant au moins une commune dotée d’un exécutif
-professionnel peuvent être dispensés de cette obligation par le Conseil d'Etat.
-2
-
-9)
-
-RS 837.2
-Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er janvier 2015 et modifié par
-L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-11) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er janvier 2015 et modifié par
-L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-12) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
-du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
-13) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et
-modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-14) Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
-10)
+<sup>1</sup> Le Conseil d'Etat nomme au début de chaque période administrative une commission cantonale de l'action sociale de 15 membres choisis dans les différentes régions du canton et comprenant des représentants des communes ainsi que des organisations concernées.
 
-4
+<sup>2</sup> La commission est présidée par la cheffe ou le chef du département. Son secrétariat est assumé par le service.
 
-831.0
-3
+<sup>3</sup> Les cheffes et les chefs des services concernés de l'administration cantonale participent aux travaux de la commission en fonction des besoins.
 
-Les conseillers communaux et conseillères communales responsables des
-affaires sociales se réunissent en assemblée pour désigner les membres de la
-commission. Ceux-ci sont choisis en son sein.
-4
+###### Art. 11 b) organisation
 
-Participent à titre consultatif aux séances de la commission:
+<sup>1</sup> La commission cantonale de l'action sociale peut désigner un bureau de cinq à sept membres choisis en son sein.
 
-a) le-la responsable du service social régional;
-b) un-une représentant-e du service spécialisé de l'Etat.
-b) compétences
+<sup>2</sup> La commission cantonale de l'action sociale peut s'organiser en sous-commissions pour l'étude de questions particulières, de nature plus technique. Elle peut, dans ce cadre, faire appel à des personnes extérieures suivant les domaines traités.
 
-Art. 15b15) 1La commission est l'autorité d'aide sociale pour le compte et au
-nom des communes regroupées.
-2
+###### Art. 12 c) compétences
 
-Chaque commune conserve un droit de regard sur les dossiers la concernant
-et peut demander à être entendue sur ceux-ci par la commission.
+<sup>1</sup> La commission est un organe consultatif.
 
-Section 3: Coordination de l'action sociale
-Principe
+<sup>2</sup> Elle est consultée sur les mesures propres à assurer l'application et la coordination de l'action sociale ainsi que sur d'autres questions s'y rapportant. Elle préavise les projets de lois et de règlements en matière d'aide sociale.
 
-Art. 16 Le Conseil d'Etat assure la coordination interdépartementale de la
-politique sociale et veille à la coordination de l'action sociale publique et privée.
+<sup>3</sup> Elle recherche et analyse les causes d'indigence et d'exclusion et signale les insuffisances du système social. Elle propose des mesures de prévention et d'action assorties le cas échéant d'une procédure d'évaluation.
 
-Coordination
-interdépartementale
+###### Art. 12a[^9] Conseil des autorités d’action sociale – 1. Généralités
 
-Art. 17 La coordination interdépartementale de la politique sociale a pour but:
-a) d'assurer la cohérence de l'activité des différents services de l'administration
-cantonale dans le domaine de l'action sociale;
-b) d'harmoniser les normes de calcul et les conditions d'octroi des aides
-individuelles prévues par la législation cantonale.
+<sup>1</sup> Le Conseil d’Etat nomme au début de chaque période administrative un conseil des autorités d'action sociale chargé d'analyser l'évolution des prestations et des coûts liés aux domaines de la prévoyance sociale qui font l'objet d'une harmonisation de la prise en charge des dépenses entre l'Etat et les communes.
 
-Coordination de
-l'action sociale
-publique et privée
+<sup>2</sup> Les charges de la prévoyance sociale dont le financement est partagé entre l’État et les communes selon une clé harmonisée constituent la facture sociale. Cette dernière couvre les domaines suivants:
 
-Art. 18 La coordination de l'action sociale publique et privée a pour but de
-favoriser:
-a) la création d'un réseau social cohérent et harmonisé entre services publics et
-privés;
-b) l'échange d'informations, de savoirs et de compétences;
-c) la participation des institutions privées à la réalisation de la politique sociale,
-selon le principe de la complémentarité;
-d) l'accessibilité des personnes dans le besoin aux organismes sociaux.
+- a) aide sociale;
+- b) programmes d'insertion au sens de l'article 53;
+- c) subsides pour les primes de l'assurance obligatoire des soins;
+- d) bourses d'études et d'apprentissage ainsi que de perfectionnement et de reconversion professionnels;
+- e) avances de contributions d'entretien;
+- f) participation financière du canton prévue par la LACI à l'exécution, aux mesures et, cas échéant, aux indemnités de l'assurance-chômage, ainsi que les dépenses entraînées par les mesures cantonales d'intégration professionnelle;
+- g) indemnités financières aux organismes du social ambulatoire privé qui sont au bénéfice d'un contrat de prestations passé avec le département compétent;
+- h) allocations familiales versées aux personnes sans activité lucrative;
+- i) frais d’exécution selon la loi fédérale sur les prestations transitoires pour les chômeurs âgés (LPtra), du 19 juin 2020[^10];
+- j) lutte contre le surendettement, pour les axes et compétences qui relèvent du département en charge de l’action sociale.
 
-Aide de l'Etat
+###### Art. 12b[^11] 2. Composition
 
-Art. 19 L'Etat peut soutenir par des contributions financières ou d'une autre
-manière les institutions privées qu'il reconnaît et qu'il associe à l'action sociale
-du canton.
+<sup>1</sup> Le conseil des autorités d'action sociale est composé de la cheffe ou du chef du département en charge de l'action sociale et d’une conseillère ou d'un conseiller communal pour chacune des régions desservie par un guichet social régional reconnu, sur proposition des communes.
 
-CHAPITRE 3
-Aide sociale
-Section 1: Autorités d'aide sociale
-Personnes
-Art. 20 1L'aide sociale aux personnes dans le besoin, domiciliées dans le
-domiciliées dans le canton, incombe à la commune de domicile.
-canton
+<sup>2</sup> Il est présidé par la cheffe ou le chef de département.
 
-15)
+###### Art. 12c[^12] 3. Compétences
 
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
+<sup>1</sup> Le conseil des autorités d'action sociale est compétent pour:
 
-5
+- a) être informé et consulté lors de décisions importantes dans les domaines concernés par la facture sociale;
+- b) procéder à un examen régulier de la facture sociale;
+- c) servir de lieu d'information réciproque et d'échange entre l'Etat et les communes sur les domaines concernés par la facture sociale.
 
-831.0
-2
+## Section 2: Organisation communale
 
-Par domicile, on entend le domicile d'assistance au sens de la loi fédérale sur
-la compétence en matière d'assistance des personnes dans le besoin (loi
-fédérale en matière d'assistance, LAS), du 24 juin 1977.
-Personnes sans
-domicile
-d'assistance
+###### Art. 13 Tâches des communes
 
-Art. 21 L'aide sociale aux personnes dans le besoin qui n'ont pas de domicile
-d'assistance et qui se trouvent dans le canton incombe à l'Etat.
+Les communes prennent les dispositions nécessaires pour que les personnes dans le besoin dont elles ont la charge, selon les articles 20 et 22, bénéficient de l'aide sociale prévue par la présente loi.
 
-Cas d'urgence
+###### Art. 14[^13] Moyens
 
-Art. 22 Dans les cas d'urgence, l'aide sociale immédiate est apportée par la
-commune sur le territoire de laquelle le besoin d'aide s'est manifesté.
+<sup>1</sup> Pour accomplir leurs tâches, les communes disposent d'un service social doté des personnels qualifiés nécessaires.
 
-Délégation
+<sup>2</sup> Un service social doit englober un bassin de population suffisant.
 
-Art. 22a16) 1L'Etat peut déléguer, par contrat, à des institutions privées le
-mandat d'apporter l'aide sociale nécessaire à certains groupes de personnes,
-notamment celles soumises à la législation en matière d'asile.
-Les institutions privées mandatées ont la qualité d’autorité d’aide sociale.
+###### Art. 15[^14] Collaboration
 
-2
+<sup>1</sup> Les communes peuvent se regrouper, par le biais de syndicats intercommunaux ou de conventions, pour créer des services sociaux régionaux.
 
-Références
+<sup>2</sup> Elles peuvent également recourir à des structures ou à des organismes existants publics ou privés.
 
-Art. 22b17) La loi sur l’harmonisation et la coordination des prestations sociales
-(LHaCoPS), du 23 février 200518), s’applique notamment à la procédure, à
-l’instruction et à l’échange d’informations.
+###### Art. 15a[^15] Commission sociale régionale – a) composition
 
-Substitution
+<sup>1</sup> Les communes qui se regroupent par convention se dotent d'une commission sociale régionale, composée de trois à neuf membres.
 
-Art. 23 1L'Etat peut se substituer à la commune qui, après y avoir été dûment
-invitée, ne prend pas les mesures que la présente loi lui impose.
-2
+<sup>2</sup> Les regroupements comprenant au moins une commune dotée d’un exécutif professionnel peuvent être dispensés de cette obligation par le Conseil d'Etat.
 
-Les frais incombent à la commune défaillante.
+<sup>3</sup> Les conseillers communaux et conseillères communales responsables des affaires sociales se réunissent en assemblée pour désigner les membres de la commission. Ceux-ci sont choisis en son sein.
 
-Section 2: Devoirs généraux des autorités
-En général
+<sup>4</sup> Participent à titre consultatif aux séances de la commission:
 
-Art. 2419) 1L'autorité tenue à l'aide sociale fournit à la personne dans le besoin
-l'aide personnelle ou/et matérielle nécessaire.
-2
+- a) le-la responsable du service social régional;
+- b) un-une représentant-e du service spécialisé de l'Etat.
 
-Si l'autorité saisie n'est pas tenue à l'aide sociale, elle indique au requérant
-l'autorité qu'elle tient pour compétente. Elle lui indique au besoin les autres
-personnes, services ou institutions susceptibles de lui procurer l'aide requise.
-3
+###### Art. 15b[^16] b) compétences
 
-Si nécessaire, l'autorité sollicite elle-même en faveur de la personne dans le
-besoin, l'intervention des personnes, services ou institutions compétents.
-Intervention
-d'office
+<sup>1</sup> La commission est l'autorité d'aide sociale pour le compte et au nom des communes regroupées.
 
-Art. 25 En cas d'urgence ou de besoin manifeste, l'aide est accordée d'office.
+<sup>2</sup> Chaque commune conserve un droit de regard sur les dossiers la concernant et peut demander à être entendue sur ceux-ci par la commission.
 
-Collaboration
+## Section 3: Coordination de l'action sociale
 
-Art. 26 1Pour accomplir ses tâches, l'autorité tenue à l'aide sociale recourt,
-autant que possible, à des institutions et établissements spécialisés publics ou
-privés.
-2
+###### Art. 16 Principe
 
-Avec le consentement de l'intéressé, ou sur sa proposition, elle peut confier la
-gestion du dossier à un tiers.
-Biens du
-bénéficiaire
+Le Conseil d'Etat assure la coordination interdépartementale de la politique sociale et veille à la coordination de l'action sociale publique et privée.
 
-16)
+###### Art. 17 Coordination interdéparte-mentale
 
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006 et
-modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-17) Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
-18) RSN 831.4
-19) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+La coordination interdépartementale de la politique sociale a pour but:
 
-6
+- a) d'assurer la cohérence de l'activité des différents services de l'administration cantonale dans le domaine de l'action sociale;
+- b) d'harmoniser les normes de calcul et les conditions d'octroi des aides individuelles prévues par la législation cantonale.
 
-831.0
-Art. 27 1Les membres des autorités et les personnes chargées de l'aide sociale
-ne peuvent disposer du revenu et de la fortune du bénéficiaire d'une aide sans
-le consentement de l'intéressé ou de son représentant légal.
-2
+###### Art. 18 Coordination de l'action sociale publique et privée
 
-Ils ne peuvent disposer de sa succession sans le consentement des héritiers.
+La coordination de l'action sociale publique et privée a pour but de favoriser:
 
-3
+- a) la création d'un réseau social cohérent et harmonisé entre services publics et privés;
+- b) l'échange d'informations, de savoirs et de compétences;
+- c) la participation des institutions privées à la réalisation de la politique sociale, selon le principe de la complémentarité;
+- d) l'accessibilité des personnes dans le besoin aux organismes sociaux.
 
-Demeurent réservées les dispositions relatives aux prestations d'assurances
-versées aux autorités d'aide sociale.
-Devoir de réserve
-et de discrétion
+###### Art. 19 Aide de l'Etat
 
-Art. 2820) 1Les membres des autorités et les personnes chargées de l'aide
-sociale sont tenus à un devoir général de réserve et de discrétion.
-2
+L'Etat peut soutenir par des contributions financières ou d'une autre manière les institutions privées qu'il reconnaît et qu'il associe à l'action sociale du canton.
 
-Ils ne peuvent divulguer sans l'accord de l'intéressé ou de l'autorité compétente
-les faits dont ils ont eu connaissance dans le cadre de leur activité et qui doivent
-rester secrets.
-3
+# CHAPITRE 3 Aide sociale
 
-Sont réservées les demandes de renseignements provenant du service et du
-service chargé des contrôles, ainsi que les échanges d’informations entre
-collectivités publiques ou à l’intérieur de celles-ci lorsque cette communication
-est nécessaire à l’exécution de leur tâche. Ces collectivités sont désignées par
-le Conseil d’État, après consultation du conseil des autorités d’action sociale.
-Signalement
+## Section 1: Autorités d'aide sociale
 
-Art. 2921) L'autorité tenue à l'aide sociale signale sans délai à l'Autorité de
-protection de l'enfant et de l'adulte ou au juge tout fait pouvant motiver une
-intervention.
+###### Art. 20 Personnes domiciliées dans le canton
 
-Section 3: Procédure
-Demande d'aide
-sociale
+<sup>1</sup> L'aide sociale aux personnes dans le besoin, domiciliées dans le canton, incombe à la commune de domicile.
 
-Art. 30 Toute personne qui sollicite une aide sociale s'adresse verbalement ou
-par écrit à l'autorité compétente au sens des articles 20 à 22.
+<sup>2</sup> Par domicile, on entend le domicile d'assistance au sens de la loi fédérale sur la compétence en matière d'assistance des personnes dans le besoin (loi fédérale en matière d'assistance, LAS), du 24 juin 1977.
 
-Instruction de la
-demande
+###### Art. 21 Personnes sans domicile d'assistance
 
-Art. 31 1L'autorité tenue à l'aide sociale procède sans délai à l'instruction de la
-demande.
-2
+L'aide sociale aux personnes dans le besoin qui n'ont pas de domicile d'assistance et qui se trouvent dans le canton incombe à l'Etat.
 
-Dans les cas d'urgence, elle peut accorder immédiatement une aide provisoire.
+###### Art. 22 Cas d'urgence
 
-Obligation de
-renseigner
-a) personne
-demandeuse
+Dans les cas d'urgence, l'aide sociale immédiate est apportée par la commune sur le territoire de laquelle le besoin d'aide s'est manifesté.
 
-Art. 3222) 1La personne qui sollicite une aide matérielle est tenue de renseigner
-l'autorité, respectivement le guichet social régional, sur sa situation personnelle
-et financière de manière complète et de produire les documents nécessaires.
-2
+###### Art. 22a[^17] Délégation
 
-Elle doit, en outre, donner à l'autorité la possibilité de prendre toute information
-utile.
-3
+<sup>1</sup> L'Etat peut déléguer, par contrat, à des institutions privées le mandat d'apporter l'aide sociale nécessaire à certains groupes de personnes, notamment celles soumises à la législation en matière d'asile.
 
-A défaut, l'autorité peut refuser d'intervenir.
+<sup>2</sup> Les institutions privées mandatées ont la qualité d’autorité d’aide sociale.
 
-b) communes et
-services de
-l'Etat
+###### Art. 22b[^18] Références
 
-Art. 3323) 1Les communes et les services de l'Etat sont tenus de fournir
-gratuitement aux autorités d'aide sociale les renseignements nécessaires.
-2
+La loi sur l’harmonisation et la coordination des prestations sociales (LHaCoPS), du 23 février 2005[^19], s’applique notamment à la procédure, à l’instruction et à l’échange d’informations.
 
-Abrogé
+###### Art. 23 Substitution
 
-20)
+<sup>1</sup> L'Etat peut se substituer à la commune qui, après y avoir été dûment invitée, ne prend pas les mesures que la présente loi lui impose.
 
-Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-Teneur selon L du 6 novembre 2012 (RSN 231.32; FO 2012 N° 46) avec effet au 1 er janvier
-2013
-22) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1er janvier 2014 et L du 24
-juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
-23) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
-21)
+<sup>2</sup> Les frais incombent à la commune défaillante.
 
-7
+## Section 2: Devoirs généraux des autorités
 
-831.0
-Décision
+###### Art. 24[^20] En général
 
-Art. 34 Lorsque l'instruction est terminée, l'autorité statue sur la demande
-d'aide sociale et prend les mesures commandées par les circonstances.
+<sup>1</sup> L'autorité tenue à l'aide sociale fournit à la personne dans le besoin l'aide personnelle ou/et matérielle nécessaire.
 
-Modification de
-l'aide
+<sup>2</sup> Si l'autorité saisie n'est pas tenue à l'aide sociale, elle indique au requérant l'autorité qu'elle tient pour compétente. Elle lui indique au besoin les autres personnes, services ou institutions susceptibles de lui procurer l'aide requise.
 
-Art. 35 L'autorité d'aide sociale ne peut réduire ou supprimer l'aide ou en
-modifier la nature sans avoir entendu le bénéficiaire.
+<sup>3</sup> Si nécessaire, l'autorité sollicite elle-même en faveur de la personne dans le besoin, l'intervention des personnes, services ou institutions compétents.
 
-Gratuité
+###### Art. 25 Intervention d'office
 
-Art. 36 La procédure d'aide sociale est gratuite.
+En cas d'urgence ou de besoin manifeste, l'aide est accordée d'office.
 
-Section 4: Aide personnelle et matérielle24)
-Aide personnelle
+###### Art. 26 Collaboration
 
-Art. 36a25) L’aide personnelle est octroyée sous forme de conseil,
-d’encadrement et d’information. Elle intervient sous forme d’entretiens
-individuels ou collectifs.
+<sup>1</sup> Pour accomplir ses tâches, l'autorité tenue à l'aide sociale recourt, autant que possible, à des institutions et établissements spécialisés publics ou privés.
 
-Aide matérielle
+<sup>2</sup> Avec le consentement de l'intéressé, ou sur sa proposition, elle peut confier la gestion du dossier à un tiers.
 
-Art. 3726)
+###### Art. 27 Biens du bénéficiaire
 
-1
+<sup>1</sup> Les membres des autorités et les personnes chargées de l'aide sociale ne peuvent disposer du revenu et de la fortune du bénéficiaire d'une aide sans le consentement de l'intéressé ou de son représentant légal.
 
-En principe, l'aide matérielle est accordée sous forme pécuniaire.
+<sup>2</sup> Ils ne peuvent disposer de sa succession sans le consentement des héritiers.
 
-2
+<sup>3</sup> Demeurent réservées les dispositions relatives aux prestations d'assurances versées aux autorités d'aide sociale.
 
-L'autorité d'aide sociale peut payer directement certaines charges.
+###### Art. 28[^21] Devoir de réserve et de discrétion
 
-Dans des situations particulières, elle peut octroyer tout ou partie de l’aide en
-nature.
-3
+<sup>1</sup> Les membres des autorités et les personnes chargées de l'aide sociale sont tenus à un devoir général de réserve et de discrétion.
 
-Normes de calcul
+<sup>2</sup> Ils ne peuvent divulguer sans l'accord de l'intéressé ou de l'autorité compétente les faits dont ils ont eu connaissance dans le cadre de leur activité et qui doivent rester secrets.
 
-Art. 38 Le Conseil d'Etat arrête les normes pour le calcul de l'aide matérielle.
+<sup>3</sup> Sont réservées les demandes de renseignements provenant du service et du service chargé des contrôles, ainsi que les échanges d’informations entre collectivités publiques ou à l’intérieur de celles-ci lorsque cette communication est nécessaire à l’exécution de leur tâche. Ces collectivités sont désignées par le Conseil d’État, après consultation du conseil des autorités d’action sociale.
 
-Minimum
-d'existence
+###### Art. 29[^22] Signalement
 
-Art. 39 Une aide matérielle minimum ne peut être refusée à une personne dans
-le besoin, même si celle-ci est personnellement responsable de son état.
+L'autorité tenue à l'aide sociale signale sans délai à l'Autorité de protection de l'enfant et de l'adulte ou au juge tout fait pouvant motiver une intervention.
 
-Garantie aux
-institutions
+## Section 3: Procédure
 
-Art. 40 1Les autorités d'aide sociale garantissent aux institutions d'utilité
-publique le paiement des frais de soins, d'hospitalisation ou de placement pour
-les personnes dans le besoin qu'elles ont accueillies d'urgence ou sur demande
-officielle.
-2
+###### Art. 30 Demande d'aide sociale
 
-L'admission doit être notifiée immédiatement à l'autorité d'aide sociale
-compétente.
+Toute personne qui sollicite une aide sociale s'adresse verbalement ou par écrit à l'autorité compétente au sens des articles 20 à 22.
 
-Section 5: Devoirs d'information et contrôles27)
-Devoir de l'autorité Art. 41
+###### Art. 31 Instruction de la demande
 
-1
+<sup>1</sup> L'autorité tenue à l'aide sociale procède sans délai à l'instruction de la demande.
 
-L'autorité d'aide sociale informe le bénéficiaire de ses droits et de ses
-obligations.
-2
+<sup>2</sup> Dans les cas d'urgence, elle peut accorder immédiatement une aide provisoire.
 
-Elle lui indique les effets légaux de l'aide matérielle et l'informe des démarches
-qu'elle entreprend.
-3
+###### Art. 32[^23] Obligation de renseigner – a) personne demandeuse
 
-Elle le rend attentif aux conséquences que peut entraîner l'inobservation des
-obligations qui lui incombent.
-Devoir du
-bénéficiaire
+<sup>1</sup> La personne qui sollicite une aide matérielle est tenue de renseigner l'autorité, respectivement le guichet social régional, sur sa situation personnelle et financière de manière complète et de produire les documents nécessaires.
 
-Art. 4228) 1Le bénéficiaire est tenu de signaler sans retard à l'autorité d'aide
-sociale, respectivement au guichet social régional, tout changement dans sa
-situation pouvant entraîner la modification de l'aide.
-24)
+<sup>2</sup> Elle doit, en outre, donner à l'autorité la possibilité de prendre toute information utile.
 
-Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-26) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-27) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
-28) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
-25)
+<sup>3</sup> A défaut, l'autorité peut refuser d'intervenir.
 
-8
+###### Art. 33[^24] b) communes et services de l'Etat
 
-831.0
-2
+<sup>1</sup> Les communes et les services de l'Etat sont tenus de fournir gratuitement aux autorités d'aide sociale les renseignements nécessaires.
 
-Il doit également signaler tout changement de lieu de séjour ou de domicile.
+<sup>2</sup> *Abrogé*
 
-Contrôles
+###### Art. 34 Décision
 
-Art. 42a29) 1Les autorités d’aide sociale, par le service, peuvent charger le
-service désigné par le Conseil d'Etat d'effectuer des contrôles portant sur les
-conditions d'octroi de l’aide matérielle, sur la conformité de l'utilisation des
-prestations d’aide sociale ou sur les conditions d’un remboursement de l’aide
-fournie au sens de la présente loi.
-Les autorités d’aide sociale et le service chargé des contrôles procèdent à des
-échanges d'informations relatifs aux dossiers concernés.
-2
+Lorsque l'instruction est terminée, l'autorité statue sur la demande d'aide sociale et prend les mesures commandées par les circonstances.
 
-3
+###### Art. 35 Modification de l'aide
 
-Les résultats des contrôles sont consignés dans un rapport que le service
-chargé des contrôles remet à l’autorité d’aide sociale ayant requis l'inspection.
-4
+L'autorité d'aide sociale ne peut réduire ou supprimer l'aide ou en modifier la nature sans avoir entendu le bénéficiaire.
 
-Dans l'exercice de leurs fonctions, les collaboratrices et collaborateurs du
-service chargé des contrôles ont qualité d'agentes et agents de la police
-judiciaire.
-5
+###### Art. 36 Gratuité
 
-Le Conseil d'Etat arrête les conditions et les modalités d'exécution des
-contrôles.
-Suspension
+La procédure d'aide sociale est gratuite.
 
-Art. 42b30) 1L’autorité d’aide sociale peut suspendre ou modifier l’aide lorsque
-les contrôles effectués révèlent que les conditions d’octroi ne sont pas réunies
-et qu’ils donnent lieu à une dénonciation pénale.
-Les conditions d’indigence doivent impérativement ne plus être réunies pour
-suspendre l’aide.
-2
+## Section 4: Aide personnelle et matérielle[^25]
 
-La suspension est directement exécutoire. Un éventuel recours n’a pas d’effet
-suspensif.
-3
+###### Art. 36a[^26] Aide personnelle
 
-Le droit à l’aide est réexaminé lorsqu’une décision définitive est rendue suite à
-la dénonciation pénale.
-4
+L’aide personnelle est octroyée sous forme de conseil, d’encadrement et d’information. Elle intervient sous forme d’entretiens individuels ou collectifs.
 
-Dans tous les cas, le bénéficiaire doit disposer d’un montant correspondant au
-moins à l’aide d’urgence.
-5
+###### Art. 37[^27] Aide matérielle
 
-Section 6: Remboursement
-Conditions
+<sup>1</sup> En principe, l'aide matérielle est accordée sous forme pécuniaire.
 
-Art. 4331) 1L'aide matérielle fournie aux personnes
-remboursable que dans l’une des situations suivantes:
+<sup>2</sup> L'autorité d'aide sociale peut payer directement certaines charges.
 
-majeures
+<sup>3</sup> Dans des situations particulières, elle peut octroyer tout ou partie de l’aide en nature.
 
-n'est
+###### Art. 38 Normes de calcul
 
-a) lorsque l'aide a été obtenue indûment;
-b) lorsque le bénéficiaire, par suite d'un héritage, d'un don, d'un gain de loterie
-ou d'autres revenus extraordinaires ne provenant pas de son travail, peut
-s'acquitter de tout ou partie de sa dette;
-c) lorsque l'équité l'exige, dans d'autres circonstances ou pour d'autres motifs.
-2
+Le Conseil d'Etat arrête les normes pour le calcul de l'aide matérielle.
 
-En outre, l'autorité d'aide sociale peut réclamer le remboursement de la dette,
-aux conditions prévues, lorsque le bénéficiaire s'y est engagé au moment où il
-a reçu l'aide.
-3
+###### Art. 39 Minimum d'existence
 
-Les modalités de restitution sont fixées en tenant compte des capacités
-économiques du bénéficiaire.
+Une aide matérielle minimum ne peut être refusée à une personne dans le besoin, même si celle-ci est personnellement responsable de son état.
 
-29)
+###### Art. 40 Garantie aux institutions
 
-Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
-Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-31) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-30)
+<sup>1</sup> Les autorités d'aide sociale garantissent aux institutions d'utilité publique le paiement des frais de soins, d'hospitalisation ou de placement pour les personnes dans le besoin qu'elles ont accueillies d'urgence ou sur demande officielle.
 
-9
+<sup>2</sup> L'admission doit être notifiée immédiatement à l'autorité d'aide sociale compétente.
 
-831.0
-Avances
+## Section 5: Devoirs d'information et contrôles[^28]
 
-Art. 43a32) L'aide matérielle versée à titre d'avances dans l'attente de
-prestations d'assurances sociales ou d’autres prestations financières est
-remboursable dès que celles-ci sont accordées.
+###### Art. 41 Devoir de l'autorité
 
-Intérêt
+<sup>1</sup> L'autorité d'aide sociale informe le bénéficiaire de ses droits et de ses obligations.
 
-Art. 44 La dette à rembourser ne produit pas d'intérêts, sauf si l'aide a été
-obtenue indûment.
+<sup>2</sup> Elle lui indique les effets légaux de l'aide matérielle et l'informe des démarches qu'elle entreprend.
 
-Obligation des
-conjoints,
-concubins et
-partenaires
+<sup>3</sup> Elle le rend attentif aux conséquences que peut entraîner l'inobservation des obligations qui lui incombent.
 
-Art. 4533) 1Les conjoints, les concubins stables et les partenaires enregistrés
-sont solidairement responsables du remboursement de la dette contractée
-durant la vie commune.
-2
+###### Art. 42[^29] Devoir du bénéficiaire
 
-Abrogé.
+<sup>1</sup> Le bénéficiaire est tenu de signaler sans retard à l'autorité d'aide sociale, respectivement au guichet social régional, tout changement dans sa situation pouvant entraîner la modification de l'aide.
 
-3
+<sup>2</sup> Il doit également signaler tout changement de lieu de séjour ou de domicile.
 
-En cas de séparation, cette responsabilité n'excède pas le montant de la
-contribution d'entretien fixé par le juge.
-Obligation des
-parents
+###### Art. 42a[^30] Contrôles
 
-Art. 46 Dans les limites de leur obligation d'entretien, les père et mère
-répondent de la dette résultant de l'aide accordée à leurs enfants mineurs.
+<sup>1</sup> Les autorités d’aide sociale, par le service, peuvent charger le service désigné par le Conseil d'Etat d'effectuer des contrôles portant sur les conditions d'octroi de l’aide matérielle, sur la conformité de l'utilisation des prestations d’aide sociale ou sur les conditions d’un remboursement de l’aide fournie au sens de la présente loi.
 
-Obligation des
-héritiers
+<sup>2</sup> Les autorités d’aide sociale et le service chargé des contrôles procèdent à des échanges d'informations relatifs aux dossiers concernés.
 
-Art. 47 Les héritiers doivent rembourser l'aide matérielle dont a bénéficié le
-défunt dans la mesure où ils tirent profit de la succession.
+<sup>3</sup> Les résultats des contrôles sont consignés dans un rapport que le service chargé des contrôles remet à l’autorité d’aide sociale ayant requis l'inspection.
 
-Compétence
+<sup>4</sup> Dans l'exercice de leurs fonctions, les collaboratrices et collaborateurs du service chargé des contrôles ont qualité d'agentes et agents de la police judiciaire.
 
-Art. 4834)
+<sup>5</sup> Le Conseil d'Etat arrête les conditions et les modalités d'exécution des contrôles.
 
-1
+###### Art. 42b[^31] Suspension
 
-Le remboursement est du ressort:
+<sup>1</sup> L’autorité d’aide sociale peut suspendre ou modifier l’aide lorsque les contrôles effectués révèlent que les conditions d’octroi ne sont pas réunies et qu’ils donnent lieu à une dénonciation pénale.
 
-a) de l’autorité qui a accordé l’aide dans les cas prévus à l’article 43, alinéa 1,
-lettres a et c :
-b) du service, dans les cas prévus à l'article 43, alinéa 1, lettre b. Il intervient
-d’office ou à la demande de l’autorité qui a accordé l’aide.
-2
+<sup>2</sup> Les conditions d’indigence doivent impérativement ne plus être réunies pour suspendre l’aide.
 
-Abrogé.
+<sup>3</sup> La suspension est directement exécutoire. Un éventuel recours n’a pas d’effet suspensif.
 
-Décision
+<sup>4</sup> Le droit à l’aide est réexaminé lorsqu’une décision définitive est rendue suite à la dénonciation pénale.
 
-Art. 4935) 1Lorsqu'elle estime que les conditions de remboursement sont
-réalisées, l'autorité compétente fait valoir son droit auprès du débiteur.
-2
+<sup>5</sup> Dans tous les cas, le bénéficiaire doit disposer d’un montant correspondant au moins à l’aide d’urgence.
 
-En cas de contestation, elle rend une décision.
+## Section 6: Remboursement
 
-3
+###### Art. 43[^32] Conditions
 
-La décision entrée en force est assimilée à un jugement exécutoire au sens de
-l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite.
-Prescription
+<sup>1</sup> L'aide matérielle fournie aux personnes majeures n'est remboursable que dans l’une des situations suivantes:
 
-Art. 5036) 1Le droit au remboursement se prescrit par deux ans à partir du jour
-où l’autorité compétente a eu connaissance de son droit, mais au plus tard par
-dix ans après le jour où l’aide matérielle a pris fin.
-Si le droit au remboursement naît d’un acte punissable pour lequel le droit pénal
-prévoit un délai de prescription plus long, ce délai est déterminant.
-2
+- a) lorsque l'aide a été obtenue indûment;
+- b) lorsque le bénéficiaire, par suite d'un héritage, d'un don, d'un gain de loterie ou d'autres revenus extraordinaires ne provenant pas de son travail, peut s'acquitter de tout ou partie de sa dette;
+- c) lorsque l'équité l'exige, dans d'autres circonstances ou pour d'autres motifs.
 
-32)
+<sup>2</sup> En outre, l'autorité d'aide sociale peut réclamer le remboursement de la dette, aux conditions prévues, lorsque le bénéficiaire s'y est engagé au moment où il a reçu l'aide.
 
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et
-modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-33) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 24 juin 2020 (FO 2020 N° 28)
-avec effet au 1er janvier 2021
-34) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
-du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
-35) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-36) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+<sup>3</sup> Les modalités de restitution sont fixées en tenant compte des capacités économiques du bénéficiaire.
 
-10
+###### Art. 43a[^33] Avances
 
-831.0
-Section 7: Participation
-Principe
+L'aide matérielle versée à titre d'avances dans l'attente de prestations d'assurances sociales ou d’autres prestations financières est remboursable dès que celles-ci sont accordées.
 
-Art. 5137) 1Les personnes tenues de fournir des aliments conformément aux
-articles 328 et 329 du code civil suisse (CCS)38), ainsi que les parents tenus à
-l'obligation d'entretien selon les articles 276 ss CCS, doivent participer à la prise
-en charge de l'aide matérielle accordée au bénéficiaire.
-2
+###### Art. 44 Intérêt
 
-L'autorité d'aide sociale détermine le montant de la participation d'entente avec
-le débiteur.
-3
+La dette à rembourser ne produit pas d'intérêts, sauf si l'aide a été obtenue indûment.
 
-En cas de désaccord, le litige est porté devant l'Autorité de protection de l'enfant
-et de l'adulte.
-Modification
+###### Art. 45[^34] Obligation des conjoints, concubins et partenaires
 
-Art. 52 1Le montant de la participation peut être revu lorsque les circonstances
-qui l'ont déterminé se sont notablement et durablement modifiées.
-2
+<sup>1</sup> Les conjoints, les concubins stables et les partenaires enregistrés sont solidairement responsables du remboursement de la dette contractée durant la vie commune.
 
-La modification ne peut entraîner une demande de paiement de la dette
-antérieure à la nouvelle situation.
+<sup>2</sup> *Abrogé*.
 
-CHAPITRE 4
-Contrat d'insertion
-Programmes
-d'insertion
+<sup>3</sup> En cas de séparation, cette responsabilité n'excède pas le montant de la contribution d'entretien fixé par le juge.
 
-Art. 53 1L'Etat met en place des programmes d'activité, d'occupation et de
-formation, ainsi que des stages et d'autres actions susceptibles de permettre
-aux bénéficiaires de l'aide sociale de retrouver ou de développer leur capacité
-de travail et leur autonomie sociale.
-2
+###### Art. 46 Obligation des parents
 
-Il peut collaborer avec les communes, ou avec des organisations privées, dans
-le cadre de programmes préparés par celles-ci.
-3
+Dans les limites de leur obligation d'entretien, les père et mère répondent de la dette résultant de l'aide accordée à leurs enfants mineurs.
 
-Le service assure la coordination nécessaire.
+###### Art. 47 Obligation des héritiers
 
-Contrat
-a) contenu
+Les héritiers doivent rembourser l'aide matérielle dont a bénéficié le défunt dans la mesure où ils tirent profit de la succession.
 
-Art. 5439) 1La participation au programme d'insertion fait l'objet d'un contrat
-auquel sont parties notamment l'autorité d'aide sociale et le bénéficiaire.
-2
+###### Art. 48[^35] Compétence
 
-Ce contrat porte sur un projet d'insertion défini en principe d'entente avec le
-bénéficiaire.
-b) projet
+<sup>1</sup> Le remboursement est du ressort:
 
-Art. 5540)
+- a) de l’autorité qui a accordé l’aide dans les cas prévus à l’article 43, alinéa 1, lettres *a* et *c* :
+- b) du service, dans les cas prévus à l'article 43, alinéa 1, lettre *b*. Il intervient d’office ou à la demande de l’autorité qui a accordé l’aide.
 
-1
+<sup>2</sup> *Abrogé*.
 
-Le projet d'insertion peut notamment prendre la forme:
+###### Art. 49[^36] Décision
 
-a) d'activités auprès de collectivités publiques ou d'institutions d'utilité publique
-sans but lucratif;
-b) d'activités ou de stages dans des entreprises, définis en accord avec cellesci;
-c) de stages en vue de l'acquisition ou de l'amélioration de la formation
-professionnelle;
-d) d'actions destinées à aider les bénéficiaires à retrouver ou à développer leur
-capacité de travail et leur autonomie sociale;
+<sup>1</sup> Lorsqu'elle estime que les conditions de remboursement sont réalisées, l'autorité compétente fait valoir son droit auprès du débiteur.
 
-37)
+<sup>2</sup> En cas de contestation, elle rend une décision.
 
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011 et L du 6
-novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 er janvier 2013
-38) RS 210
-39) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
-40) Teneur selon L du 1er octobre 2024 (FO 2024 N° 43) avec effet au 1 er janvier 2025
+<sup>3</sup> La décision entrée en force est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite.
 
-11
+###### Art. 50[^37] Prescription
 
-831.0
-e) d’activités ou de stages favorisant le développement de compétences
-notamment en lien avec les métiers induits par la transition énergétique et le
-changement climatique.
-2
+<sup>1</sup> Le droit au remboursement se prescrit par deux ans à partir du jour où l’autorité compétente a eu connaissance de son droit, mais au plus tard par dix ans après le jour où l’aide matérielle a pris fin.
 
-L'autorité d'aide sociale peut prendre en considération des projets d'insertion
-particuliers proposés par les bénéficiaires.
-c) prestations
+<sup>2</sup> Si le droit au remboursement naît d’un acte punissable pour lequel le droit pénal prévoit un délai de prescription plus long, ce délai est déterminant.
 
-Art. 5641) 1Pendant la durée du contrat, l'autorité d'aide sociale verse au
-bénéficiaire les prestations arrêtées par le Conseil d'Etat.
-2
+## Section 7: Participation
 
-Ces prestations sont au moins équivalentes au montant maximum de l'aide
-matérielle auquel le bénéficiaire pourrait prétendre.
-3
+###### Art. 51[^38] Principe
 
-Abrogé.
+<sup>1</sup> Les personnes tenues de fournir des aliments conformément aux articles 328 et 329 du code civil suisse (CCS)[^39], ainsi que les parents tenus à l'obligation d'entretien selon les articles 276 ss CCS, doivent participer à la prise en charge de l'aide matérielle accordée au bénéficiaire.
 
-4
+<sup>2</sup> L'autorité d'aide sociale détermine le montant de la participation d'entente avec le débiteur.
 
-L'article 37 est applicable par analogie.
+<sup>3</sup> En cas de désaccord, le litige est porté devant l'Autorité de protection de l'enfant et de l'adulte.
 
-Situation de droit
+###### Art. 52 Modification
 
-Art. 57 1Le bénéficiaire de l'aide sociale n'a pas un droit à un projet d'insertion,
-mais il peut y être assujetti.
-2
+<sup>1</sup> Le montant de la participation peut être revu lorsque les circonstances qui l'ont déterminé se sont notablement et durablement modifiées.
 
-S'il refuse le projet proposé, l'aide matérielle peut être réduite au minimum.
+<sup>2</sup> La modification ne peut entraîner une demande de paiement de la dette antérieure à la nouvelle situation.
 
-Surveillance
+# CHAPITRE 4 Contrat d'insertion
 
-Art. 58
+###### Art. 53 Programmes d'insertion
 
-1
+<sup>1</sup> L'Etat met en place des programmes d'activité, d'occupation et de formation, ainsi que des stages et d'autres actions susceptibles de permettre aux bénéficiaires de l'aide sociale de retrouver ou de développer leur capacité de travail et leur autonomie sociale.
 
-L'autorité d'aide sociale veille à l'exécution du contrat.
+<sup>2</sup> Il peut collaborer avec les communes, ou avec des organisations privées, dans le cadre de programmes préparés par celles-ci.
 
-2
+<sup>3</sup> Le service assure la coordination nécessaire.
 
-Elle examine périodiquement la situation avec le bénéficiaire.
+###### Art. 54[^40] Contrat – a) contenu
 
-Résiliation
+<sup>1</sup> La participation au programme d'insertion fait l'objet d'un contrat auquel sont parties notamment l'autorité d'aide sociale et le bénéficiaire.
 
-Art. 59 Si le bénéficiaire ne remplit pas ses obligations ou s'en révèle incapable
-et qu'une révision s'avère impossible, l'autorité d'aide sociale met fin au contrat.
-Art. 6042)
+<sup>2</sup> Ce contrat porte sur un projet d'insertion défini en principe d'entente avec le bénéficiaire.
 
-CHAPITRE 5
-Répartition des dépenses
-Principe
+###### Art. 55[^41] b) projet
 
-Art. 6143) Font l'objet d'une répartition entre l'Etat et les communes:
-a) les dépenses nettes de l'aide matérielle accordée par les autorités d'aide
-sociale;
-b) les frais de personnel des services sociaux;
-c) le financement des programmes d'insertion;
-d) les contributions financières au sens de l'article 19, qui font l'objet d'un contrat
-de prestations.
+<sup>1</sup> Le projet d'insertion peut notamment prendre la forme:
 
-Exceptions
+- a) d'activités auprès de collectivités publiques ou d'institutions d'utilité publique sans but lucratif;
+- b) d'activités ou de stages dans des entreprises, définis en accord avec celles-ci;
+- c) de stages en vue de l'acquisition ou de l'amélioration de la formation professionnelle;
+- d) d'actions destinées à aider les bénéficiaires à retrouver ou à développer leur capacité de travail et leur autonomie sociale;
+- e) d’activités ou de stages favorisant le développement de compétences notamment en lien avec les métiers induits par la transition énergétique et le changement climatique.
 
-Art. 6244) Ne font pas l'objet de la répartition:
-a) l'aide matérielle qui ne correspond manifestement pas aux conditions,
-directives ou principes applicables dans le canton;
+<sup>2</sup> L'autorité d'aide sociale peut prendre en considération des projets d'insertion particuliers proposés par les bénéficiaires.
 
-41)
+###### Art. 56[^42] c) prestations
 
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
-du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
-42) Abrogé par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
-43) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
-du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er janvier 2015
-44) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
+<sup>1</sup> Pendant la durée du contrat, l'autorité d'aide sociale verse au bénéficiaire les prestations arrêtées par le Conseil d'Etat.
 
-12
+<sup>2</sup> Ces prestations sont au moins équivalentes au montant maximum de l'aide matérielle auquel le bénéficiaire pourrait prétendre.
 
-831.0
-b) l'aide matérielle dont l'annonce au service par l'autorité d'aide sociale n'a
-manifestement pas respecté le délai ou la forme prévus par les dispositions
-d'application;
-c) les frais de personnel des services sociaux qui ne correspondent pas aux
-critères d'organisation définis par la loi et les dispositions d'application;
-d) les frais administratifs des autorités d'aide sociale.
-1
+<sup>3</sup> *Abrogé*.
 
-Dépenses
-soumises à la
-répartition
+<sup>4</sup> L'article 37 est applicable par analogie.
 
-Art. 63
+###### Art. 57 Situation de droit
 
-Décompte annuel
+<sup>1</sup> Le bénéficiaire de l'aide sociale n'a pas un droit à un projet d'insertion, mais il peut y être assujetti.
 
-Art. 64 1L'Etat et les communes établissent chaque année le montant de leurs
-dépenses nettes à répartir.
+<sup>2</sup> S'il refuse le projet proposé, l'aide matérielle peut être réduite au minimum.
 
-Le service détermine les dépenses soumises à la répartition.
+###### Art. 58 Surveillance
 
-2
+<sup>1</sup> L'autorité d'aide sociale veille à l'exécution du contrat.
 
-En cas de désaccord entre le service et une commune, le litige est porté devant
-le département. Les décisions de ce dernier peuvent faire l'objet d'un recours au
-Conseil d'Etat.
+<sup>2</sup> Elle examine périodiquement la situation avec le bénéficiaire.
 
-2
+###### Art. 59 Résiliation
 
-Les montants sont additionnés.
+Si le bénéficiaire ne remplit pas ses obligations ou s'en révèle incapable et qu'une révision s'avère impossible, l'autorité d'aide sociale met fin au contrat.
 
-Répartition avec
-l'Etat
+###### Art. 60[^43]
 
-Art. 6545) 1La somme totale des dépenses nettes de l'aide matérielle accordée
-par les autorités d'aide sociale du canton, le financement des programmes
-d'insertion et les contributions au sens de l'article 19 sont supportés à raison de
-60% par l'Etat et de 40% par l'ensemble des communes.
-2
+# CHAPITRE 5 Répartition des dépenses
 
-Les frais de personnel des services sociaux sont supportés à raison de 40%
-par l'Etat et de 60% par l'ensemble des communes.
-Répartition entre
-les communes
+###### Art. 61[^44] Principe
 
-Art. 6646) 1La part incombant aux communes est répartie entre elles en fonction
-de la population.
-2
+Font l'objet d'une répartition entre l'Etat et les communes:
 
-Pour les calculs, sont pris en considération les chiffres du dernier recensement
-cantonal.
-Art. 6747)
-Bonification
+- a) les dépenses nettes de l'aide matérielle accordée par les autorités d'aide sociale;
+- b) les frais de personnel des services sociaux;
+- c) le financement des programmes d'insertion;
+- d) les contributions financières au sens de l'article 19, qui font l'objet d'un contrat de prestations.
 
-Art. 68 1Si la quote-part incombant à une commune est inférieure au montant
-de ses dépenses nettes, l'Etat lui bonifie la différence.
-2
+###### Art. 62[^45] Exceptions
 
-Si au contraire la quote-part est supérieure aux dépenses, la commune bonifie
-la différence à l'Etat.
-Avances
+Ne font pas l'objet de la répartition:
 
-Art. 69 L'Etat peut verser des avances aux communes dont les dépenses
-d'aide matérielle grèvent trop lourdement la trésorerie courante.
+- a) l'aide matérielle qui ne correspond manifestement pas aux conditions, directives ou principes applicables dans le canton;
+- b) l'aide matérielle dont l'annonce au service par l'autorité d'aide sociale n'a manifestement pas respecté le délai ou la forme prévus par les dispositions d'application;
+- c) les frais de personnel des services sociaux qui ne correspondent pas aux critères d'organisation définis par la loi et les dispositions d'application;
+- d) les frais administratifs des autorités d'aide sociale.
 
-45)
+###### Art. 63 Dépenses soumises à la répartition
 
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49), L du 24 janvier 2006 (FO 2006 N° 9) avec
-effet rétroactif au 1er janvier 2006 et L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er
-janvier 2015
-46) Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-47) Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+<sup>1</sup> Le service détermine les dépenses soumises à la répartition.
 
-13
+<sup>2</sup> En cas de désaccord entre le service et une commune, le litige est porté devant le département. Les décisions de ce dernier peuvent faire l'objet d'un recours au Conseil d'Etat.
 
-831.0
-CHAPITRE 6
-Système d’information48)
-Généralités
+###### Art. 64 Décompte annuel
 
-Art. 69a49) 1Les données nécessaires à l'application de l'aide sociale
-neuchâteloise sont gérées dans une base centralisée de données.
-2
+<sup>1</sup> L'Etat et les communes établissent chaque année le montant de leurs dépenses nettes à répartir.
 
-La base centralisée traite, pour les prestations requises et octroyées au sens
-de la présente loi, les données des personnes prises en considération, les
-charges, revenus et fortune à prendre en compte pour le ménage ainsi que les
-autres données nécessaires pour l'examen du droit et le calcul des prestations.
-3
+<sup>2</sup> Les montants sont additionnés.
 
-Elle traite les prestations accordées ou refusées et indique, le cas échéant, le
-montant de chacune d'elles et la période pour laquelle elles sont octroyées.
-4
+###### Art. 65[^46] Répartition avec l'Etat
 
-Elle traite de même les données nécessaires contenues dans la base
-centralisée de données sociales (BaCeDoS).
-5
+<sup>1</sup> La somme totale des dépenses nettes de l'aide matérielle accordée par les autorités d'aide sociale du canton, le financement des programmes d'insertion et les contributions au sens de l'article 19 sont supportés à raison de 60% par l'Etat et de 40% par l'ensemble des communes.
 
-Le service en charge de l'action sociale est le maître de la base centralisée.
+<sup>2</sup> Les frais de personnel des services sociaux sont supportés à raison de 40% par l'Etat et de 60% par l'ensemble des communes.
 
-Traitement des
-données et droits
-d’accès
+###### Art. 66[^47] Répartition entre les communes
 
-Art. 69b50) 1Les services sociaux régionaux, les institutions privées auxquelles
-l’État a délégué le mandat d’apporter l’aide sociale et le service échangent en
-ligne, par l'intermédiaire de la base centralisée, les données mentionnées à
-l'article 69a qui leur sont nécessaires. Ils enregistrent ces données dans la base
-centralisée.
-2
+<sup>1</sup> La part incombant aux communes est répartie entre elles en fonction de la population.
 
-Les données sont conservées tant qu'elles sont nécessaires.
+<sup>2</sup> Pour les calculs, sont pris en considération les chiffres du dernier recensement cantonal.
 
-3
+###### Art. 67[^48]
 
-Le Conseil d'État désigne les entités qui ont accès en ligne aux données de la
-base de données. Peuvent avoir accès en ligne:
-a) les autorités cantonales en charge de l’octroi de prestations sociales;
-b) le service chargé des contrôles au sens de l’article 42a de la présente loi;
-c) le service en charge de l’application de la législation fédérale et cantonale sur
-le séjour et l'établissement des étrangers.
-Les données auxquelles accèdent les entités en application de l’article 69b,
-alinéa 3, ne peuvent être utilisées que pour l’accomplissement des tâches
-légales qui leur incombent.
-4
+###### Art. 68 Bonification
 
-5
+<sup>1</sup> Si la quote-part incombant à une commune est inférieure au montant de ses dépenses nettes, l'Etat lui bonifie la différence.
 
-Les organes responsables de l'organisation, la gestion et l'exploitation de la
-base de données ont accès à cette base et exploitent les données sensibles ou
-non qui y sont répertoriées pour l'exécution de leurs tâches. Ces organes sont
-désignés par le Conseil d’État.
-Le Conseil d’État, après consultation du Conseil des autorités d’action sociale,
-définit:
-6
+<sup>2</sup> Si au contraire la quote-part est supérieure aux dépenses, la commune bonifie la différence à l'Etat.
 
-a) le catalogue des données traitées;
-b) les organes habilités à traiter les données et les modalités d’accès;
-c) la responsabilité pour le traitement des données;
-d) les mesures nécessaires pour garantir la protection et la sécurité des
-données;
-e) la durée et les modalités de conservation des données;
+###### Art. 69 Avances
 
-48)
+L'Etat peut verser des avances aux communes dont les dépenses d'aide matérielle grèvent trop lourdement la trésorerie courante.
 
-Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-50) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-49)
+# CHAPITRE 6 Système d’information[^49]
 
-14
+###### Art. 69a[^50] Généralités
 
-831.0
-f) leur archivage et leur destruction.
-7
+<sup>1</sup> Les données nécessaires à l'application de l'aide sociale neuchâteloise sont gérées dans une base centralisée de données.
 
-Pour le surplus, la Convention intercantonale relative à la protection des
-données et à la transparence dans les cantons du Jura et de Neuchâtel (CPDTJUNE), du 9 mai 2012, s'applique.
+*<sup>2</sup>*La base centralisée traite, pour les prestations requises et octroyées au sens de la présente loi, les données des personnes prises en considération, les charges, revenus et fortune à prendre en compte pour le ménage ainsi que les autres données nécessaires pour l'examen du droit et le calcul des prestations.
 
-CHAPITRE 751)
-Voies de droit et disposition pénale
-Procédure
+*<sup>3</sup>*Elle traite les prestations accordées ou refusées et indique, le cas échéant, le montant de chacune d'elles et la période pour laquelle elles sont octroyées.
 
-Art. 70 Sous réserve des dispositions particulières prévues par la présente loi,
-la procédure est régie par la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 197952).
+*<sup>4</sup>*Elle traite de même les données nécessaires contenues dans la base centralisée de données sociales (BaCeDoS).
 
-Recours
+*<sup>5</sup>*Le service en charge de l'action sociale est le maître de la base centralisée.
 
-Art. 7153) 1Les décisions de l'autorité d'aide sociale peuvent faire l'objet d'un
-recours au département, puis au Tribunal cantonal.
-2
+###### Art. 69b[^51] Traitement des données et droits d’accès
 
-Les articles 51, alinéa 3 et 63, alinéa 2, sont réservés.
+<sup>1</sup> Les services sociaux régionaux, les institutions privées auxquelles l’État a délégué le mandat d’apporter l’aide sociale et le service échangent en ligne, par l'intermédiaire de la base centralisée, les données mentionnées à l'article 69a qui leur sont nécessaires. Ils enregistrent ces données dans la base centralisée.
 
-Conflits entre
-communes
+<sup>2</sup> Les données sont conservées tant qu'elles sont nécessaires.
 
-Art. 72 Les conflits d'aide sociale entre communes sont tranchés par le Conseil
-d'Etat.
+<sup>3</sup> Le Conseil d'État désigne les entités qui ont accès en ligne aux données de la base de données. Peuvent avoir accès en ligne:
 
-Contraventions
+- a) les autorités cantonales en charge de l’octroi de prestations sociales;
+- b) le service chargé des contrôles au sens de l’article 42a de la présente loi;
+- c) le service en charge de l’application de la législation fédérale et cantonale sur le séjour et l'établissement des étrangers.
 
-Art. 7354)
+<sup>4</sup> Les données auxquelles accèdent les entités en application de l’article 69b, alinéa 3, ne peuvent être utilisées que pour l’accomplissement des tâches légales qui leur incombent.
 
-1
+<sup>5</sup> Les organes responsables de l'organisation, la gestion et l'exploitation de la base de données ont accès à cette base et exploitent les données sensibles ou non qui y sont répertoriées pour l'exécution de leurs tâches. Ces organes sont désignés par le Conseil d’État.
 
-Celui qui, intentionnellement ou par négligence:
+<sup>6</sup> Le Conseil d’État, après consultation du Conseil des autorités d’action sociale, définit:
 
-a) aura fait, oralement ou par écrit, une déclaration inexacte ou incomplète en
-vue d'obtenir ou de faire obtenir à un tiers une aide matérielle;
-b) aura omis, alors qu'il était au bénéfice d'une telle aide, de signaler à l'autorité
-un changement de situation pouvant entraîner la modification de l'aide;
-c) aura, plus généralement, contrevenu à la présente loi ou à ses dispositions
-d'exécution;
+- a) le catalogue des données traitées;
+- b) les organes habilités à traiter les données et les modalités d’accès;
+- c) la responsabilité pour le traitement des données;
+- d) les mesures nécessaires pour garantir la protection et la sécurité des données;
+- e) la durée et les modalités de conservation des données;
+- f) leur archivage et leur destruction.
+
+<sup>7</sup> Pour le surplus, la Convention intercantonale relative à la protection des données et à la transparence dans les cantons du Jura et de Neuchâtel (CPDT-JUNE), du 9 mai 2012, s'applique.
+
+# CHAPITRE 7[^52] Voies de droit et disposition pénale
+
+###### Art. 70 Procédure
+
+Sous réserve des dispositions particulières prévues par la présente loi, la procédure est régie par la loi sur la procédure administrative (LPA), du 18 mars 2025[^53].
+
+###### Art. 71[^54] Recours
+
+<sup>1</sup> Les décisions de l'autorité d'aide sociale peuvent faire l'objet d'un recours au département, puis au Tribunal cantonal.
+
+<sup>2</sup> Les articles 51, alinéa 3 et 63, alinéa 2, sont réservés.
+
+###### Art. 72 Conflits entre communes
+
+Les conflits d'aide sociale entre communes sont tranchés par le Conseil d'Etat.
+
+###### Art. 73[^55] Contraventions
+
+<sup>1</sup> Celui qui, intentionnellement ou par négligence:
+
+- a) aura fait, oralement ou par écrit, une déclaration inexacte ou incomplète en vue d'obtenir ou de faire obtenir à un tiers une aide matérielle;
+- b) aura omis, alors qu'il était au bénéfice d'une telle aide, de signaler à l'autorité un changement de situation pouvant entraîner la modification de l'aide;
+- c) aura, plus généralement, contrevenu à la présente loi ou à ses dispositions d'exécution;
+
 sera passible de l'amende jusqu'à 40.000 francs.
-2
 
-La tentative et la complicité sont punissables.
+<sup>2</sup> La tentative et la complicité sont punissables.
 
-Procédure pénale
+###### Art. 73a[^56] Procédure pénale
 
-Art. 73a55) L’autorité d’aide sociale a qualité de partie, avec tous les droits
-rattachés à cette qualité, dans toute procédure pénale traitant d’infractions liées
-à des prestations d’aide sociale touchées indûment.
+L’autorité d’aide sociale a qualité de partie, avec tous les droits rattachés à cette qualité, dans toute procédure pénale traitant d’infractions liées à des prestations d’aide sociale touchées indûment.
 
-CHAPITRE 856)
-Dispositions d'exécution, transitoires et finales
-Dispositions
-d'exécution
+# CHAPITRE 8[^57] Dispositions d'exécution, transitoires et finales
 
-Art. 74 Le Conseil d'Etat arrête les dispositions nécessaires à l'exécution de la
-présente loi.
+###### Art. 74 Dispositions d'exécution
 
-51)
+Le Conseil d'Etat arrête les dispositions nécessaires à l'exécution de la présente loi.
 
-Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-RSN 152.130
-53) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-54) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
-45) avec effet au 1er janvier 2011
-55) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-56) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-52)
+###### Art. 75[^58] Service social communal
 
-15
+###### Art. 76 Dispositions transitoires – a) aide octroyée
 
-831.0
-Service social
-communal
+En matière de prestations d'assistance, les décisions prises avant l'entrée en vigueur de la présente loi sont maintenues, à moins qu'elles ne soient contraires aux dispositions nouvelles. Dans ce cas, elles doivent être adaptées sans délai.
 
-Art. 7557)
+###### Art. 77 b) remboursement
 
-Dispositions
-transitoires
-a) aide octroyée
+<sup>1</sup> L'obligation de rembourser des prestations d'assistance est soumise au nouveau droit dès son entrée en vigueur.
 
-Art. 76 En matière de prestations d'assistance, les décisions prises avant
-l'entrée en vigueur de la présente loi sont maintenues, à moins qu'elles ne soient
-contraires aux dispositions nouvelles. Dans ce cas, elles doivent être adaptées
-sans délai.
+<sup>2</sup> Toutefois les décisions de remboursement prises avant l'entrée en vigueur de la présente loi sont maintenues.
 
-b) remboursement Art. 77
+###### Art. 78 Abrogation
 
-1
+La loi sur l'assistance publique, du 2 février 1965[^59], est abrogée.
 
-L'obligation de rembourser des prestations d'assistance est soumise
-au nouveau droit dès son entrée en vigueur.
-2
+###### Art. 79 Référendum et entrée en vigueur
 
-Toutefois les décisions de remboursement prises avant l'entrée en vigueur de
-la présente loi sont maintenues.
-Abrogation
+<sup>1</sup> La présente loi est soumise au référendum facultatif.
 
-Art. 78 La loi sur l'assistance publique, du 2 février 196558), est abrogée.
-
-Référendum et
-entrée en vigueur
-
-Art. 79
-
-1
-
-La présente loi est soumise au référendum facultatif.
-
-2
-
-Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il
-fixe la date de son entrée en vigueur.
+<sup>2</sup> Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 4 septembre 1996.
-L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
 
-Disposition transitoire à la modification du 24 janvier 200659)
-Les communes disposent d'un délai de deux ans dès l'entrée en vigueur de la
-modification du 24 janvier 2006 pour organiser leur action sociale selon le
-nouveau droit.
+L'entrée en vigueur est fixée avec effet au 1<sup>er</sup> janvier 1997.
 
-57)
+**Disposition transitoire à la modification du 24 janvier 2006**[^60]
 
-Abrogé par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
-RLN III 522
-59) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
-58)
+Les communes disposent d'un délai de deux ans dès l'entrée en vigueur de la modification du 24 janvier 2006 pour organiser leur action sociale selon le nouveau droit.
 
-16
+**TABLE DES MATIERES**
 
-831.0
-TABLE DES MATIERES
+**Loi sur l'action sociale (LASoc)**
 
-Loi sur l'action sociale (LASoc)
-CHAPITRE PREMIER
-Dispositions générales
-But ....................................................................................................
-Action sociale ....................................................................................
-Prévention ........................................................................................
-Aide sociale ......................................................................................
-Personne dans le besoin ...................................................................
-Subsidiarité .......................................................................................
-CHAPITRE 2
-Organisation
-Section 1: Organisation cantonale
-Conseil d'Etat ....................................................................................
-Département .....................................................................................
-Service ..............................................................................................
-Commission cantonale de l'action sociale
-a) composition ..................................................................................
-b) organisation ..................................................................................
-c) compétences ................................................................................
-Conseil des autorités sociales
-1. Généralités ...................................................................................
-2. Composition .................................................................................
-3. Compétences ................................................................................
+| CHAPITRE PREMIER | *Article* |
+|---|---|
+| **Dispositions générales** |  |
+| But ........................................................................................................ | 1 |
+| Action sociale ....................................................................................... | 2 |
+| Prévention ............................................................................................ | 3 |
+| Aide sociale .......................................................................................... | 4 |
+| Personne dans le besoin ..................................................................... | 5 |
+| Subsidiarité .......................................................................................... | 6 |
+| CHAPITRE 2 |  |
+| **Organisation** |  |
+| *Section 1: Organisation cantonale* |  |
+| Conseil d'Etat ....................................................................................... | 7 |
+| Département ........................................................................................ | 8 |
+| Service ................................................................................................. | 9 |
+| Commission cantonale de l'action sociale |  |
+| a) composition ..................................................................................... | 10 |
+| b) organisation ..................................................................................... | 11 |
+| c) compétences ................................................................................... | 12 |
+| Conseil des autorités sociales |  |
+| 1. Généralités ...................................................................................... | 12a |
+| 2. Composition ..................................................................................... | 12b |
+| 3. Compétences................................................................................... | 12c |
+| *Section 2: Organisation communale* |  |
+| Tâches des communes ........................................................................ | 13 |
+| Moyens ................................................................................................. | 14 |
+| Collaboration ........................................................................................ | 15 |
+| Commission sociale régionale |  |
+| a) composition ..................................................................................... | 15a |
+| b) compétences ................................................................................... | 15b |
+| *Section 3: Coordination de l'action sociale* |  |
+| Principe ................................................................................................ | 16 |
+| Coordination interdépartementale ....................................................... | 17 |
+| Coordination de l'action sociale publique et privée ............................. | 18 |
+| Aide de l'Etat ........................................................................................ | 19 |
+| CHAPITRE 3 |  |
+| **Aide sociale** |  |
+| *Section 1: Autorités d'aide sociale* |  |
+| Personnes domiciliées dans le canton ................................................ | 20 |
+| Personnes sans domicile d'assistance ................................................ | 21 |
+| Cas d'urgence ...................................................................................... | 22 |
+| Délégation ............................................................................................ | 22a |
+| Références ........................................................................................... | 22b |
+| Substitution .......................................................................................... | 23 |
+| *Section 2: Devoirs généraux des autorités* |  |
+| En général ............................................................................................ | 24 |
+| Intervention d'office .............................................................................. | 25 |
+| Collaboration ........................................................................................ | 26 |
+| Biens du bénéficiaire ............................................................................ | 27 |
+| Devoir de réserve et de discrétion ....................................................... | 28 |
+| Signalement ......................................................................................... | 29 |
+| *Section 3: Procédure* |  |
+| Demande d'aide sociale ....................................................................... | 30 |
+| Instruction de la demande .................................................................... | 31 |
+| Obligation de renseigner |  |
+| a) personne demandeuse ................................................................... | 32 |
+| b) communes et services de l'Etat ...................................................... | 33 |
+| Décision ................................................................................................ | 34 |
+| Modification de l'aide ............................................................................ | 35 |
+| Gratuité ................................................................................................. | 36 |
+| Aide personnelle .................................................................................. | 36a |
+| *Section 4: Aide matérielle* |  |
+| Aide matérielle ..................................................................................... | 37 |
+| Normes de calcul ................................................................................. | 38 |
+| Minimum d'existence ............................................................................ | 39 |
+| Garantie aux institutions ...................................................................... | 40 |
+| *Section 5: Information* |  |
+| Devoir de l'autorité ............................................................................... | 41 |
+| Devoir du bénéficiaire .......................................................................... | 42 |
+| Contrôles .............................................................................................. | 42a |
+| Suspension .......................................................................................... | 42b |
+| *Section 6: Remboursement* |  |
+| Conditions ............................................................................................ | 43 |
+| Avances ................................................................................................ | 43a |
+| Intérêt ................................................................................................... | 44 |
+| Obligation des conjoints, concubins et partenaires ............................. | 45 |
+| Obligation des parents ......................................................................... | 46 |
+| Obligation des héritiers ........................................................................ | 47 |
+| Compétence ......................................................................................... | 48 |
+| Décision ................................................................................................ | 49 |
+| Prescription .......................................................................................... | 50 |
+| *Section 7: Participation* |  |
+| Principe ................................................................................................ | 51 |
+| Modification .......................................................................................... | 52 |
+| CHAPITRE 4 |  |
+| **Contrat d'insertion** |  |
+| Programmes d'insertion ....................................................................... | 53 |
+| Contrat |  |
+| a) contenu ............................................................................................ | 54 |
+| b) projet ................................................................................................ | 55 |
+| c) prestations ....................................................................................... | 56 |
+| Situation de droit .................................................................................. | 57 |
+| Surveillance .......................................................................................... | 58 |
+| Résiliation ............................................................................................. | 59 |
+| *Abrogé ..................................................................................................* | 60 |
+| CHAPITRE 5 |  |
+| **Répartition des dépenses** |  |
+| Principe ................................................................................................ | 61 |
+| Exceptions ............................................................................................ | 62 |
+| Dépenses soumises à la répartition .................................................... | 63 |
+| Décompte annuel ................................................................................. | 64 |
+| Répartition avec l'Etat .......................................................................... | 65 |
+| Répartition entre les communes .......................................................... | 66 |
+| *Abrogé ..................................................................................................* | 67 |
+| Bonification ........................................................................................... | 68 |
+| Avances ................................................................................................ | 69 |
+| Généralités ........................................................................................... | 69a |
+| Traitement des données et droits d’accès ........................................... | 69b |
+| CHAPITRE 7 |  |
+| **Voies de droit et disposition pénale** |  |
+| Procédure ............................................................................................. | 70 |
+| Recours ................................................................................................ | 71 |
+| Conflits entre communes ..................................................................... | 72 |
+| Contraventions ..................................................................................... | 73 |
+| Procédure pénale ................................................................................. | 73a |
+| CHAPITRE 8 |  |
+| **Dispositions d'exécution, transitoires et finales** |  |
+| Dispositions d'exécution ...................................................................... | 74 |
+| *Abrogé ..................................................................................................* | 75 |
+| Dispositions transitoires |  |
+| a) aide octroyée ................................................................................... | 76 |
+| b) remboursement ............................................................................... | 77 |
+| Abrogation ............................................................................................ | 78 |
+| Référendum et entrée en vigueur ........................................................ | 79 |
 
-Article
-1
-2
-3
-4
-5
-6
-
-7
-8
-9
-10
-11
-12
-12a
-12b
-12c
-
-Section 2: Organisation communale
-Tâches des communes .....................................................................
-Moyens .............................................................................................
-Collaboration .....................................................................................
-Commission sociale régionale
-a) composition ..................................................................................
-b) compétences ................................................................................
-
-15a
-15b
-
-Section 3: Coordination de l'action sociale
-Principe .............................................................................................
-Coordination interdépartementale .....................................................
-Coordination de l'action sociale publique et privée ............................
-Aide de l'Etat .....................................................................................
-
-16
-17
-18
-19
-
-CHAPITRE 3
-Aide sociale
-Section 1: Autorités d'aide sociale
-Personnes domiciliées dans le canton ..............................................
-Personnes sans domicile d'assistance ..............................................
-Cas d'urgence ...................................................................................
-Délégation ........................................................................................
-Références .......................................................................................
-Substitution .......................................................................................
-
-20
-21
-22
-22a
-22b
-23
-
-Section 2: Devoirs généraux des autorités
-En général ........................................................................................
-Intervention d'office ...........................................................................
-
-24
-25
-
-13
-14
-15
-
-17
-
-831.0
-Collaboration .....................................................................................
-Biens du bénéficiaire .........................................................................
-Devoir de réserve et de discrétion .....................................................
-Signalement ......................................................................................
-Section 3: Procédure
-Demande d'aide sociale ....................................................................
-Instruction de la demande .................................................................
-Obligation de renseigner
-a) personne demandeuse .................................................................
-b) communes et services de l'Etat ....................................................
-Décision ............................................................................................
-Modification de l'aide .........................................................................
-Gratuité .............................................................................................
-Aide personnelle ...............................................................................
-
-32
-33
-34
-35
-36
-36a
-
-Section 4: Aide matérielle
-Aide matérielle ..................................................................................
-Normes de calcul ..............................................................................
-Minimum d'existence .........................................................................
-Garantie aux institutions ....................................................................
-
-37
-38
-39
-40
-
-Section 5: Information
-Devoir de l'autorité ............................................................................
-Devoir du bénéficiaire .......................................................................
-Contrôles ..........................................................................................
-Suspension .......................................................................................
-
-41
-42
-42a
-42b
-
-Section 6: Remboursement
-Conditions .........................................................................................
-Avances ............................................................................................
-Intérêt ...............................................................................................
-Obligation des conjoints, concubins et partenaires ............................
-Obligation des parents ......................................................................
-Obligation des héritiers .....................................................................
-Compétence .....................................................................................
-Décision ............................................................................................
-Prescription .......................................................................................
-
-43
-43a
-44
-45
-46
-47
-48
-49
-50
-
-Section 7: Participation
-Principe .............................................................................................
-Modification .......................................................................................
-
-51
-52
-
-CHAPITRE 4
-Contrat d'insertion
-Programmes d'insertion ....................................................................
-Contrat
-a) contenu ........................................................................................
-b) projet ............................................................................................
-c) prestations ....................................................................................
-Situation de droit ...............................................................................
-Surveillance ......................................................................................
-Résiliation .........................................................................................
-Abrogé ..............................................................................................
-CHAPITRE 5
-Répartition des dépenses
-18
-
-26
-27
-28
-29
-30
-31
-
-53
-54
-55
-56
-57
-58
-59
-60
-
-831.0
-Principe .............................................................................................
-Exceptions ........................................................................................
-Dépenses soumises à la répartition ..................................................
-Décompte annuel ..............................................................................
-Répartition avec l'Etat .......................................................................
-Répartition entre les communes ........................................................
-Abrogé ..............................................................................................
-Bonification .......................................................................................
-Avances ............................................................................................
-Généralités .......................................................................................
-Traitement des données et droits d’accès .........................................
-
-61
-62
-63
-64
-65
-66
-67
-68
-69
-69a
-69b
-
-CHAPITRE 7
-Voies de droit et disposition pénale
-Procédure .........................................................................................
-Recours ............................................................................................
-Conflits entre communes ..................................................................
-Contraventions ..................................................................................
-Procédure pénale ..............................................................................
-
-70
-71
-72
-73
-73a
-
-CHAPITRE 8
-Dispositions d'exécution, transitoires et finales
-Dispositions d'exécution ....................................................................
-Abrogé ..............................................................................................
-Dispositions transitoires
-a) aide octroyée ................................................................................
-b) remboursement ............................................................................
-Abrogation ........................................................................................
-Référendum et entrée en vigueur ......................................................
-
-74
-75
-76
-77
-78
-79
-
-19
+[^1]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1<sup>er</sup> janvier 2011
+[^2]: FO 1996 No 49
+[^3]: RS 851.1
+[^4]: Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^5]: Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+[^6]: RS 211.231
+[^7]: Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^8]: Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^9]: Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021, A du 28 juin 2022 (FO 2022 N° 27) avec effet au 1<sup>er</sup> septembre 2022 et L du 7 décembre 2022 (FO 2022 N° 51) avec effet au 1<sup>er</sup> janvier 2023
+[^10]: RS 837.2
+[^11]: Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1<sup>er</sup> janvier 2015 et modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^12]: Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1<sup>er</sup> janvier 2015 et modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^13]: Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1<sup>er</sup> janvier 2006 et L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^14]: Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1<sup>er</sup> janvier 2006 et modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^15]: Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1<sup>er</sup> janvier 2006
+[^16]: Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1<sup>er</sup> janvier 2006
+[^17]: Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1<sup>er</sup> janvier 2006 et modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^18]: Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1<sup>er</sup> janvier 2014
+[^19]: RSN 831.4
+[^20]: Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^21]: Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^22]: Teneur selon L du 6 novembre 2012 (RSN 231.32; FO 2012 N° 46) avec effet au 1<sup>er</sup> janvier 2013
+[^23]: Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1<sup>er</sup> janvier 2014 et L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^24]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1<sup>er</sup> janvier 2011
+[^25]: Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^26]: Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^27]: Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^28]: Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1<sup>er</sup> janvier 2014
+[^29]: Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1<sup>er</sup> janvier 2014
+[^30]: Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1<sup>er</sup> janvier 2014
+[^31]: Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^32]: Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^33]: Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1<sup>er</sup> janvier 2006 et modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^34]: Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^35]: Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1<sup>er</sup> janvier 2006 et L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^36]: Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^37]: Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^38]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1<sup>er</sup> janvier 2011 et L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1<sup>er</sup> janvier 2013
+[^39]: RS 210
+[^40]: Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1<sup>er</sup> janvier 2006
+[^41]: Teneur selon L du 1<sup>er</sup> octobre 2024 (FO 2024 N° 43) avec effet au 1<sup>er</sup> janvier 2025
+[^42]: Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1<sup>er</sup> janvier 2006 et L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^43]: Abrogé par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^44]: Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1<sup>er</sup> janvier 2006 et L du 18 février 2014 (FO 2014 N° 11) avec effet au 1<sup>er</sup> janvier 2015
+[^45]: Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1<sup>er</sup> janvier 2006
+[^46]: Teneur selon L du 20 juin 2000 (FO 2000 N° 49), L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1<sup>er</sup> janvier 2006 et L du 18 février 2014 (FO 2014 N° 11) avec effet au 1<sup>er</sup> janvier 2015
+[^47]: Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
+[^48]: Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+[^49]: Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^50]: Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^51]: Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^52]: Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^53]: RSN 152.130
+[^54]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+[^55]: Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1<sup>er</sup> janvier 2011
+[^56]: Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^57]: Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1<sup>er</sup> janvier 2021
+[^58]: Abrogé par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1<sup>er</sup> janvier 2006
+[^59]: RLN III 522
+[^60]: Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1<sup>er</sup> janvier 2006
