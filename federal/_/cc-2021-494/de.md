@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/494"
 title: "Verordnung des SBFI vom 13. August 2021 über die berufliche Grundbildung Gestalterin Werbetechnik / Gestalter Werbetechnik mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/494/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2021-494-20240401-de-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/494/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2021-494-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Gestalterin Werbetechnik / Gestalter Werbetechnik <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 13. August 2021 (Stand am 1. April 2024)
+vom 13. August 2021 (Stand am 1. Januar 2026)
 
 | 53109 | Gestalterin Werbetechnik EFZ / Gestalter Werbetechnik EFZ Réalisatrice publicitaire CFC / Réalisateur publicitaire CFC Operatrice pubblicitaria AFC / Operatore pubblicitario AFC |
 |---|---|
@@ -117,7 +117,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -142,7 +142,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisationen der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisationen der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -262,7 +262,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 1 | Ausarbeiten von werbetechnischen Konzepten Gestalten werbetechnischer Produkte | 90 Min. | 40 % |
 | 2 | Planen und Vorbereiten der Erstellung und Montage werbetechnischer Produkte Erstellen werbetechnischer Produkte Montieren und Unterhalten werbetechnischer Produkte | 150 Min. | 60 % |
 
-- c. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^10].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -382,7 +382,7 @@ Träger für die überbetrieblichen Kurse sind:
 
 ###### Art. 26 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 1. Oktober 2014[^9] über die berufliche Grundbildung Gestalterin Werbetechnik / Gestalter Werbetechnik mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 1. Oktober 2014[^11] über die berufliche Grundbildung Gestalterin Werbetechnik / Gestalter Werbetechnik mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 27 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -402,6 +402,8 @@ Diese Verordnung tritt am 1. Januar 2022 in Kraft.
 [^4]: SR 822.115
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
-[^7]: Der Bildungsplan vom 13. August 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
-[^8]: SR 412.101.241
-[^9]: [AS 2014 3623; 2017 7331 Ziff. I 18, II 18 und III 4]
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^8]: Der Bildungsplan vom 13. August 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
+[^9]: SR 412.101.241
+[^10]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^11]: [AS 2014 3623; 2017 7331 Ziff. I 18, II 18 und III 4]
