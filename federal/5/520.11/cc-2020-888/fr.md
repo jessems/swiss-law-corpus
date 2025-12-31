@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/888"
 title: "Ordonnance du 11 novembre 2020 sur la protection civile (OPCi)"
 short: "OPCi"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-888-20240101-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-888-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la protection civile
 
 (OPCi)
 
-du 11 novembre 2020 (État le 1<sup>er</sup> janvier 2024)
+du 11 novembre 2020 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -78,7 +78,11 @@ Elle apprécie l’aptitude au service de protection civile des personnes suivan
 
 - a. les personnes souhaitant effectuer du service de protection civile volontaire dont la demande a été acceptée et qui ont déjà participé à un recrutement;
 - b. les personnes qui souhaitent effectuer du service volontaire au sein d’une équipe d’aide psychologique d’urgence (*care team*).
-- [tab] <sup>3</sup> Elle apprécie également l’aptitude au service de protection civile des personnes suivantes:
+
+<sup>3</sup>
+
+Elle apprécie également l’aptitude au service de protection civile des personnes suivantes:
+
 - a. les personnes astreintes s’il existe un doute sur leur aptitude;
 - b. les personnes inaptes au service de protection civile qui souhaitent un réexamen de leur aptitude;
 - c. les personnes recrutées pour le service militaire qui ont été déclarées inaptes après le recrutement et qui n’ont pas encore accompli l’école de recrues.
@@ -671,6 +675,8 @@ Le nombre de places protégées à réaliser dans les nouveaux immeubles est dé
 - a. pour les maisons d’habitation comptant au moins 38 pièces: 2 places protégées pour 3 pièces;
 - b. pour les hôpitaux et les établissements médico-sociaux: 1 place protégée par lit de patient.
 
+<sup>1bis</sup> Sont également considérés comme nouveaux immeubles les extensions, les surélévations, les transformations et les changements d’affectation entraînant la création d’une surface habitable supplémentaire ou une augmentation du nombre de lits de patients.[^13]
+
 <sup>2</sup> Les demi-pièces ne sont pas prises en compte dans le calcul.
 
 <sup>3</sup> Le calcul du nombre de places protégées ne tient pas compte des fractions de place protégée.
@@ -687,13 +693,15 @@ Les places protégées excédentaires qui remplissent les critères suivants son
 
 <sup>6</sup> Si les frais supplémentaires reconnus pour la réalisation de l’abri dépassent 5 % des coûts de construction de l’immeuble, le nombre de places protégées est réduit en conséquence. Si le nombre de places protégées qui subsiste est inférieur à 25, le propriétaire doit verser une contribution de remplacement conformément à l’art. 61, al. 1, LPPCI.
 
-<sup>7</sup> Dans les communes ou les zones d’appréciation (art. 74, al. 1) de moins de 1000 habitants, les cantons peuvent ordonner au surplus la réalisation d’abris dans des maisons d’habitation comptant moins de 38 pièces.
+<sup>7</sup> Dans les communes ou les zones d’appréciation (art. 74, al. 1) connaissant un déficit en places protégées, les cantons peuvent ordonner la réalisation d’abris également dans les maisons d’habitation de moins de 38 pièces.[^14]
 
 ###### Art. 71 Exceptions
 
 <sup>1</sup> Les cantons peuvent prévoir que, dans des cas particuliers, aucun abri ne doive être construit et que des contributions de remplacement doivent être versées, notamment dans les bâtiments situés dans des zones particulièrement menacées.
 
-<sup>2</sup> Ils peuvent prévoir qu’aucun abri ne doive être construit dans les bâtiments isolés dans lesquels des personnes ne séjournent que temporairement et qu’aucune contribution de remplacement ne doive être versée pour ces bâtiments.
+<sup>1bis</sup> Si, lors d’une extension, d’une surélévation, d’une transformation ou d’un changement d’affectation, la réalisation d’un abri entraîne des frais disproportionnés ou s’avère impossible, l’obligation de construire peut être satisfaite par le versement d’une contribution de remplacement.[^15]
+
+<sup>2</sup> Concernant les bâtiments isolés dans lesquels des personnes ne séjournent que temporairement, les cantons peuvent ordonner qu’il soit renoncé à la construction d’abris et au versement de la contribution de remplacement correspondante.[^16]
 
 <sup>3</sup> L’OFPP peut fixer les conditions pour les exceptions à l’obligation de construire des abris.
 
@@ -711,7 +719,9 @@ Les places protégées excédentaires qui remplissent les critères suivants son
 
 <sup>2</sup> Les abris réalisés avant le 1<sup>er</sup> janvier 1987 qui répondent aux exigences minimales ne doivent être équipés que si le Conseil fédéral l’ordonne.
 
-<sup>3</sup> Les abris ou places protégées réalisés avant le 1<sup>er</sup> janvier 1987 qui répondent aux exigences minimales mais qui ne sont pas équipés doivent l’être s’ils sont intégrés dans une nouvelle construction sur le même terrain.
+<sup>2bis</sup> Des toilettes sèches et des lits doivent être installés dans les abris publics qui n’en sont pas encore dotés.[^17]
+
+<sup>3</sup> Si, lors d’une nouvelle construction sur le même terrain, des abris ou des places protégées privés réalisés avant le 1<sup>er</sup> janvier 1987 qui répondent aux exigences minimales mais qui sont équipés de manière insuffisante sont pris en compte dans le calcul selon l’art. 70, al. 4 et 5, leur équipement doit être complété.[^18]
 
 <sup>4</sup> L’OFPP édicte des directives concernant l’équipement des abris par les propriétaires d’hôpitaux et d’établissements médico-sociaux.
 
@@ -748,7 +758,7 @@ L’OFPP fixe le cadre pour la gestion de la construction d’abris et la planif
 
 <sup>1</sup> Les contributions de remplacement au sens de l’art. 61 LPPCi doivent être versées au plus tard 3 mois après le début de la construction.
 
-<sup>2</sup> Elles se montent à 400 francs au moins et à 800 francs au plus par place protégée non construite. Les cantons fixent le montant dans cette fourchette.
+<sup>2</sup> Elles se montent à 1400 francs par place protégée non construite.[^19]
 
 <sup>3</sup> Lorsqu’une maison d’habitation, un établissement médico-social ou un hôpital est aliéné, les arriérés sur la contribution de remplacement sont transférés au nouveau propriétaire.
 
@@ -813,7 +823,7 @@ L’OFPP fixe le cadre, notamment:
 
 <sup>4</sup>
 
-Les cantons remettent sur demande à l’OFPP une liste comportant au moins les informations suivantes:
+Les cantons remettent sur demande à l’OFPP une liste par zone d’appréciation et par catégorie d’abri, comportant au moins les informations suivantes:[^20]
 
 - a. le nombre d’abris et de places protégées contrôlés;
 - b. le nombre d’abris et de places protégées opérationnels.
@@ -865,7 +875,7 @@ L’OFPP approuve le projet si les conditions suivantes sont réunies:
 
 <sup>3</sup> Les éventuels dommages causés par des événements plus rares, qui se produisent tous les 1000 ans au plus, doivent être réduits au minimum par des mesures architecturales et organisationnelles.
 
-<sup>4</sup> Les abris pour biens culturels doivent correspondre à l’état actuel de la technique pour résister aux conséquences d’événements dommageables, notamment liés aux dangers naturels, et doivent être réalisés au minimum dans la classe d’ouvrage II selon la norme SIA 261[^13].
+<sup>4</sup> Les abris pour biens culturels doivent correspondre à l’état actuel de la technique pour résister aux conséquences d’événements dommageables, notamment liés aux dangers naturels, et doivent être réalisés au minimum dans la classe d’ouvrage II selon la norme SIA 261[^21].
 
 <sup>5</sup> L’enveloppe de protection doit être conçue pour une durée d’utilisation d’au moins 100 ans.
 
@@ -907,6 +917,15 @@ L’OFPP contrôle les nouveaux abris et les abris rénovés.
 <sup>1</sup> Les cantons veillent à assurer, conformément à l’art. 81, le contrôle périodique de la disponibilité opérationnelle et de l’entretien des abris pour biens culturels destinés aux archives cantonales et aux collections d’importance nationale.
 
 <sup>2</sup> À des fins de protection des biens culturels, l’OFPP peut fixer d’autres exigences spécifiques s’appliquant au contrôle périodique des abris.
+
+<sup>3</sup>
+
+Les cantons remettent sur demande à l’OFPP une liste de tous les abris pour biens culturels destinés aux archives cantonales et aux collections d’importance nationale, comportant pour chaque abri pour biens culturels au moins les informations suivantes:
+
+- a. le dernier contrôle effectué;
+- b. la disponibilité opérationnelle;
+- c. le lieu, le nom et l’exploitant;
+- d. le propriétaire.[^22]
 
 ###### Art. 89 Désaffectation
 
@@ -1057,6 +1076,26 @@ Avant de désaffecter une construction protégée, les points suivants doivent �
 
 <sup>5</sup> Il peut régler les conditions et édicter des directives.
 
+###### Art. 102a[^23] Désaffectation, réaffectation et mise hors service de constructions protégées dans le cadre de l’approbation de la planification des besoins
+
+<sup>1</sup> La demande d’approbation de la planification des besoins vaut également comme demande de désaffectation des constructions protégées qui ne sont plus prévues dans la planification des besoins.
+
+<sup>2</sup> Ces dernières sont désaffectées dans leur ensemble lors de l’approbation de la planification des besoins.
+
+<sup>3</sup> Si une construction protégée doit être mise hors service, une demande distincte doit être adressée à l’OFPP.
+
+<sup>4</sup>
+
+Lors de la mise hors service d’une construction protégée, les points suivants doivent être examinés, et le résultat de la vérification doit être joint à la demande visée à l’al. 3:
+
+- a. possibilité de réaffectation en totalité ou en partie en faveur de la protection civile;
+- b. possibilité de réaffectation à des fins proches de celles de la protection civile (art. 76, al. 2);
+- c. possibilité d’une autre utilisation.
+
+<sup>5</sup> L’OFPP décide de la mise hors service.
+
+<sup>6</sup> Il peut édicter des directives concernant la désaffectation et la mise hors service.
+
 ###### Art. 103 Démontage des équipements techniques des constructions protégées
 
 <sup>1</sup>
@@ -1089,6 +1128,18 @@ Les ouvrages de protection doivent garantir une protection minimale contre les e
 ###### Art. 105 Entretien et disponibilité opérationnelle des ouvrages de protection
 
 L’OFPP peut régler les modalités techniques concernant l’entretien et la disponibilité opérationnelle des ouvrages de protection.
+
+###### Art. 105a[^24] Maintien de la valeur
+
+<sup>1</sup> Pour les ouvrages de protection de 40 ans ou plus, l’ensemble des composants, à l’exception des fermetures, ainsi que des équipements doivent être remplacés. Dans les cas où des éléments ou équipements ont déjà été remplacés, une dérogation peut être envisagée.
+
+<sup>2</sup> Pour les abris qui ont 40 ans ou plus au moment du contrôle périodique, le remplacement doit intervenir dans les 5 ans.
+
+<sup>3</sup> S’agissant des constructions protégées, le remplacement est effectué en se fondant sur la planification des besoins approuvée.
+
+<sup>4</sup> Au moins tous les 10 ans, les cantons collectent pour chaque ouvrage de protection les données nécessaires à la mise en œuvre du maintien de la valeur et remettent chaque année à l’OFPP les données de l’ensemble des ouvrages de protection sous une forme structurée.
+
+<sup>5</sup> L’OFPP établit des directives concernant la mise en œuvre du maintien de la valeur et la collecte de données décrite à l’al. 4.
 
 ###### Art. 106 Utilisation d’ouvrages de protection à des fins étrangères <br>à la protection civile
 
@@ -1146,6 +1197,8 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 <sup>2</sup> Jusqu’au transfert des fonctions, les personnes qui exercent les fonctions équivalentes de l’ancien droit définies dans l’annexe 5 sont réputées remplir les conditions d’admission à l’instruction des cadres définies dans l’annexe 2.
 
 <sup>3</sup> Les bases de l’instruction doivent être adaptées d’ici au 31 décembre 2022.
+
+<sup>4</sup> Les cantons qui n’ont pas, pour leurs postes de commandement et leurs postes d’attente, de planification des besoins approuvée au sens de l’art. 69, al. 2, LPPCi, en relation avec les art. 91, 92 et 94 de la présente ordonnance ainsi que l’art. 99, al. 4, première phrase, LPPCi, perçoivent le montant forfaitaire annuel (annexe 4) conformément à l’ancien droit jusqu’au 31 décembre 2026.[^25]
 
 ###### Art. 113 Entrée en vigueur
 
@@ -1296,25 +1349,29 @@ Annexe 4
 
 # Contributions forfaitaires destinées à assurer la disponibilité opérationnelle des constructions protégées en cas de conflit armé
 
-## 1. Contributions forfaitaires annuelles pour les constructions <br>protégées: niveaux de contribution
+## 1. Contributions forfaitaires annuelles pour les constructions protégées: niveaux de contribution
 
-| Niveau de contribution | Type de construction | Montant forfaitaire en francs |
+| Niveau de contribution | Type de construction | Montant forfaitaire <br>en francs |
 |---|---|---|
-| 1 | – po att II*– po att II– po att III– petits centres sanitaires protégés sans alimentation électrique de secours 1) | 2550.– |
-| 2 | – PC I– PC II– PC IIréd– po att I*– po att I– PC IIréd/po att II*– PC IIréd/po att II– PC IIréd/po att III | 3000.– |
-| 3 | – PC I/po att I*– PC I/po att I– PC I/po att II*– PC I/po att II– PC II/po att I*– PC II/po att I– PC II/po att II*– PC II/po att II– PC II/po att III– PC du gouvernement 2) | 3500.– |
+| 1 | – Poste de commandement du gouvernement | 7100.– |
+| 2 | – PC I– PC II– po att I*– po att I– PC IIréd/po att II*– PC IIréd/po att II | 5000.– |
+| 3 | – PC I/po att I*– PC I/po att I– PC I/po att II*– PC I/po att II– PC II/po att I*– PC II/po att I– PC II/po att II*– PC II/po att II | 6600.– |
 | 4 | – CSP | 4400.– |
-| 5 | – UHP 2) 3)– PC I (PC II) / po att I* (po att I) / CSP– PC I (PC II) / CSP– po att I* (po att I) / CSP | 5800.– |
+| 5 | – UHP | 5800.– |
+| 6 | – PC I (PC II) / po att I* (po att I) / CSP– PC I (PC II) / CSP– po att I* (po att I) / CSP | 9000.– |
 
 ## 2. Légendes
 
-| po att: poste d’attente PC: poste de commandement CSP: centre sanitaire protégé UHP: unité d’hôpital protégée réd: réduit *: plus grand | 1) Anciens centres sanitaires (po san) utilisés comme petits centres sanitaires protégés2) Pour les constructions protégées dont la surface est 2 fois plus grande, le montant du forfait est multiplié par 1,53) Pour les constructions protégées dont la surface est 3 fois plus grande, le montant du forfait est multiplié par 2 |
-|---|---|
-
-## 3. Définitions
-
-| 3.1 PC I: aménagé pour les organes de conduite cantonaux et régionaux de la protection de la population; effectif: 70 à 80 personnes.3.2 PC II: aménagé pour les éléments d’intervention autonomes dans des régions géographiquement isolées, poste de conduite de la protection civile pour l’engagement ou le perfectionnement; effectif: 55 personnes.3.3 PC II réd: aménagé pour les éléments d’intervention autonomes dans des régions géographiquement isolées, poste de conduite de la protection civile pour l’engagement ou le perfectionnement; effectif: 30 personnes.3.4 Po att / postes d’attente: bases logistiques de la protection civile servant à abriter le personnel et le matériel des formations d’intervention de la protection civile, en particulier les membres de l’appui technique, et utilisés en général pour l’entrée en service, l’organisation et la conduite d’interventions ou pour l’accomplissement de cours de répétition. 3.5 Po att I*: aménagés pour le personnel et le matériel de 3 ou 4 sections de pionniers; effectif: 170 personnes.3.6 Po att I: aménagés pour le personnel et le matériel de 2 ou 3 sections de pionniers; effectif: 130 personnes.3.7 Po att II*: aménagés pour le personnel et le matériel de 1 ou 2 sections de pionniers; effectif: 80 personnes.3.8 Po att II: aménagés pour le personnel et le matériel de 1 section de pionniers; effectif: 45 personnes.3.9 Po att III: aménagé pour 1 section de pionniers; effectif: 30 personnes; en règle générale, combiné avec PC II, PC IIréd et abri. 3.10 Les CSP sont des extensions des bases logistiques de la protection civile et servent à l’hébergement protégé de formations d’intervention de la protection civile qui ne peuvent pas être hébergées dans les postes d’attente, en particulier des membres des formations d’assistance. S’ils sont intégrés dans le dispositif cantonal en cas de catastrophe ou de situation d’urgence et disposent de suffisamment de personnel formé pour assurer leur exploitation, ils peuvent être utilisés comme lieu d’hébergement provisoire pour des personnes en quête de protection, comme cabinets médicaux protégés, comme compléments aux points de rencontre d’urgence, etc. En cas de conflit armé, ils peuvent également compléter et renforcer les dispositifs des services de la santé publique.3.11 Les UHP peuvent être utilisées en cas de catastrophe ou de situation d’urgence pour compléter l’infrastructure hôtelière des hôpitaux, pour autant qu’elles soient équipées en conséquence et intégrées dans le dispositif en cas de catastrophe du canton et qu’il y ait suffisamment de personnel formé pour assurer leur exploitation. |
-|---|
+- 2.1 PC I: poste de commandement pour les organes de conduite cantonaux et régionaux de la protection de la population, aménagé pour un effectif de 70 à 80 personnes.
+- 2.2 PC II: PC pour les éléments d’intervention autonomes dans des régions isolées, poste de conduite de la protection civile pour l’engagement ou le perfectionnement, aménagé pour un effectif de 55 personnes.
+- 2.3 PC II réd: PC pour les éléments d’intervention autonomes dans des régions isolées, poste de conduite de la protection civile pour l’engagement ou le perfectionnement, aménagé pour un effectif de 30 personnes.
+- 2.4 Po att: poste d’attente (art. 90, al. 2).
+- 2.5 Po att I*: po att aménagé pour un effectif de 170 personnes et le matériel de 3 ou 4 sections de pionniers.
+- 2.6 Po att I: po att aménagé pour un effectif de 130 personnes et le matériel de 2 ou 3 sections de pionniers.
+- 2.7 Po att II*: po att aménagé pour un effectif de 80 personnes et le matériel de 1 ou 2 sections de pionniers.
+- 2.8 Po att II: po att aménagé pour un effectif de 45 personnes et le matériel de 1 section de pionniers.
+- 2.9 CSP: centre sanitaire protégé; les CSP sont des extensions des bases logistiques de la protection civile et servent à l’hébergement protégé de formations d’intervention de la protection civile qui ne peuvent pas être hébergées dans les postes d’attente, en particulier des membres des formations d’assistance. S’ils sont intégrés dans le dispositif cantonal en cas de catastrophe ou de situation d’urgence et disposent de suffisamment de personnel formé, ils peuvent être utilisés comme lieu d’hébergement provisoire pour des personnes en quête de protection, comme cabinets médicaux protégés ou comme compléments aux points de rencontre d’urgence. En cas de conflit armé, ils peuvent également compléter ou renforcer les dispositifs des services de la santé publique.
+- 2.10 UHP: unité d’hôpital protégée; les UHP complètent l’infrastructure hôtelière des hôpitaux en cas de catastrophe ou de situation d’urgence. Une UHP doit être équipée en conséquence, être intégrée dans le dispositif en cas de catastrophe du canton et disposer de suffisamment de personnel formé.
 
 Annexe 5
 
@@ -1326,12 +1383,12 @@ Annexe 5
 |---|---|---|
 | Commandant (échelon du bataillon) | – Commandant de bataillon– Remplaçant du commandant de bataillon | – Commandant de bataillon– Suppléant du commandant de bataillon |
 | Commandant (échelon de la compagnie) | – Commandant de compagnie– Remplaçant du commandant de compagnie | – Commandant de compagnie– Suppléant du commandant de compagnie |
-| Aide de commandement (échelon de l’organe de conduite / du bataillon) | – Officier de l’organe de conduite[tab][tab][tab][tab][tab][tab][tab][tab][tab][tab]– Chef du service de l’aide à la conduite[tab][tab][tab]– Chef du service de l’assistance[tab]– Chef du service de l’appui technique[tab]– Chef du service de la logistique[tab]– Tâche supplémentaire sans modification de fonction[tab]– Incorporation sans modification de fonction | – Officier à la disposition de l’organe de conduiteChef de l’aide à la conduiteChef du suivi de la situationChef de la télématiqueChef de l’informationChef de la protection ABCChef de la coordination logistiqueChef de la protection des biens culturelsChef du service sanitaireChef de l’équipe *care*[tab]– Chef de l’aide à la conduiteChef du suivi de la situationChef de la télématique[tab]– Chef de l’assistance[tab]– Chef pionniers[tab]– Chef de la coordination logistique[tab]– Chef du personnel[tab][tab]– Officier à la disposition du commandant |
-| Chef de section | – Officier de l’aide à la conduite[tab]– Officier de l’assistance[tab]– Officier *care*– Officier sanitaire[tab][tab]– Officier pionnier[tab]– Officier NBC[tab]– Officier de la logistique[tab]– Officier de la protection des biens culturels[tab][tab]– Tâche supplémentaire sans modification de fonction | – Officier de l’aide à la conduite[tab]– Officier d’assistance[tab]– Chef de l’équipe *care* – Officier sanitaireChef du service sanitaire[tab]– Officier pionnier[tab]– Chef de la protection ABC[tab]– Officier de la logistique[tab]– Officier de la protection des biens culturelsChef de la protection des biens culturels[tab]– Officier de la sécurité |
+| Aide de commandement (échelon de l’organe de conduite / du bataillon) | – Officier de l’organe de conduite– Chef du service de l’aide à la conduite– Chef du service de l’assistance– Chef du service de l’appui technique– Chef du service de la logistique– Tâche supplémentaire sans modification de fonction– Incorporation sans modification de fonction | – Officier à la disposition de l’organe de conduiteChef de l’aide à la conduiteChef du suivi de la situationChef de la télématiqueChef de l’informationChef de la protection ABCChef de la coordination logistiqueChef de la protection des biens culturelsChef du service sanitaireChef de l’équipe *care*– Chef de l’aide à la conduiteChef du suivi de la situationChef de la télématique– Chef de l’assistance– Chef pionniers– Chef de la coordination logistique– Chef du personnel– Officier à la disposition du commandant |
+| Chef de section | – Officier de l’aide à la conduite– Officier de l’assistance– Officier *care*– Officier sanitaire– Officier pionnier– Officier NBC– Officier de la logistique– Officier de la protection des biens culturels– Tâche supplémentaire sans modification de fonction | – Officier de l’aide à la conduite– Officier d’assistance– Chef de l’équipe *care* – Officier sanitaireChef du service sanitaire– Officier pionnier– Chef de la protection ABC– Officier de la logistique– Officier de la protection des biens culturelsChef de la protection des biens culturels– Officier de la sécurité |
 | Sergent-major | – Sergent-major | – Sergent-major |
 | Fourrier | – Fourrier | – Fourrier |
-| Chef de groupe | – Sous-officier de l’aide à la conduite[tab]– Sous-officier de l’assistance– Sous-officier *care*[tab]– Sous-officier sanitaire[tab]– Sous-officier pionnier[tab]– Sous-officier NBC[tab]– Sous-officier de cuisine[tab]– Sous-officier du matériel[tab]– Sous-officier de l’infrastructure[tab]– Sous-officier des transports[tab]– Sous-officier de la protection des biens culturels– Tâche supplémentaire sans modification de fonction | – Sous-officier de la télématiqueSous-officier de l’aide à la conduite– Sous-officier d’assistance– Pas de fonction équivalente[tab]– Sous-officier sanitaire[tab]– Sous-officier pionnier[tab]– Pas de fonction équivalente[tab]– Chef de cuisine[tab]– Sous-officier du matériel[tab]– Sous-officier des constructions[tab]– Sous-officier des transports[tab]– Sous-officier de la protection des biens culturels– Sous-officier de la sécurité |
-| Spécialiste (échelon du personnel) | – Spécialiste *care*[tab][tab][tab]– Spécialiste sanitaire[tab][tab]– Spécialiste NBC[tab][tab][tab][tab]– Ordonnance de bureau[tab]– Chauffeur[tab]– Spécialiste de la protection des biens culturels– Tâche supplémentaire sans modification de fonction[tab] | – Spécialiste en *care*Préposé à l’aide psychologique d’urgenceSpécialiste en assistance spirituelle d’urgence[tab]– SanitaireAuxiliaire de transport[tab]– Détecteur ASpécialiste en radioprotectionSpécialiste en décontaminationSpécialiste en défense contre les épizooties[tab]– Pas de fonction équivalente[tab]– Conducteur[tab]– Spécialiste de la protection des biens culturels[tab]– Spécialiste PolycomSpécialiste en *care*TéléphonisteSpécialiste en abrisBûcheronSpécialiste en sécurité antichuteSpécialiste en sauvetage en profondeurSpécialiste en sécurité |
+| Chef de groupe | – Sous-officier de l’aide à la conduite– Sous-officier de l’assistance– Sous-officier *care*– Sous-officier sanitaire– Sous-officier pionnier– Sous-officier NBC– Sous-officier de cuisine– Sous-officier du matériel– Sous-officier de l’infrastructure– Sous-officier des transports– Sous-officier de la protection des biens culturels– Tâche supplémentaire sans modification de fonction | – Sous-officier de la télématiqueSous-officier de l’aide à la conduite– Sous-officier d’assistance– Pas de fonction équivalente– Sous-officier sanitaire– Sous-officier pionnier– Pas de fonction équivalente– Chef de cuisine– Sous-officier du matériel– Sous-officier des constructions– Sous-officier des transports– Sous-officier de la protection des biens culturels– Sous-officier de la sécurité |
+| Spécialiste (échelon du personnel) | – Spécialiste *care*– Spécialiste sanitaire– Spécialiste NBC– Ordonnance de bureau– Chauffeur– Spécialiste de la protection des biens culturels– Tâche supplémentaire sans modification de fonction | – Spécialiste en *care*Préposé à l’aide psychologique d’urgenceSpécialiste en assistance spirituelle d’urgence– SanitaireAuxiliaire de transport– Détecteur ASpécialiste en radioprotectionSpécialiste en décontaminationSpécialiste en défense contre les épizooties– Pas de fonction équivalente– Conducteur– Spécialiste de la protection des biens culturels– Spécialiste PolycomSpécialiste en *care*TéléphonisteSpécialiste en abrisBûcheronSpécialiste en sécurité antichuteSpécialiste en sauvetage en profondeurSpécialiste en sécurité |
 | Fonctions de base (échelon du personnel) | – Préposé à l’aide à la conduite– Préposé à l’assistance– Pionnier– Cuisinier– Préposé à l’infrastructure– Préposé au matériel | – Collaborateur d’état-major– Préposé à l’assistance– Pionnier– Cuisinier– Préposé aux constructions– Préposé au matériel |
 
 Annexe 6
@@ -1344,16 +1401,16 @@ I
 
 Les actes suivants sont abrogés:
 
-- 1. ordonnance du 5 décembre 2003 sur la protection civile[^14];
-- 2. ordonnance du DDPS du 9 décembre 2003 sur les fonctions, les grades et la solde dans la protection civile[^15];
-- 3. ordonnance du 6 juin 2008 sur les interventions de la protection civile en faveur de la collectivité[^16];
-- 4. ordonnance du 5 décembre 2003 concernant l’appréciation médicale de l’aptitude au service de protection civile et de l’aptitude à faire du service de protection civile[^17].
+- 1. ordonnance du 5 décembre 2003 sur la protection civile[^26];
+- 2. ordonnance du DDPS du 9 décembre 2003 sur les fonctions, les grades et la solde dans la protection civile[^27];
+- 3. ordonnance du 6 juin 2008 sur les interventions de la protection civile en faveur de la collectivité[^28];
+- 4. ordonnance du 5 décembre 2003 concernant l’appréciation médicale de l’aptitude au service de protection civile et de l’aptitude à faire du service de protection civile[^29].
 
 II
 
 Les actes suivants sont modifiés comme suit:
 
-...[^18]
+...[^30]
 
 [^1]: RS 520.1
 [^2]: RS 511.12
@@ -1367,9 +1424,21 @@ Les actes suivants sont modifiés comme suit:
 [^10]: Nouvelle teneur selon l’annexe 2 ch. II 66 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^11]: RS 834.1
 [^12]: Erratum du 22 janv. 2021 (RO 2021 27).
-[^13]: La norme SIA 261 peut être obtenue contre paiement auprès de la Société suisse des ingénieurs et des architectes (www.sia.ch > sia.shop > Collection des normes > Architecte > 261).
-[^14]: [RO 2003 5147, 2006 4705 ch. II 41, 2008 2887 art. 15, 2009 6667 annexe 36 ch. 7, 2011 5903, 2012 6493 annexe 2 ch. 3, 2015 195, 2018 641 ch. III]
-[^15]: [RO 2003 5161, 2012 449, 2015 3933]
-[^16]: [RO 2008 2887, 2015 195 annexe ch.2]
-[^17]: [RO 2003 5179, 2005 2885 annexe ch. 6, 2012 6493 annexe 2 ch. 4]
-[^18]: Les mod. peuvent être consultées au RO 2020 5031.
+[^13]: Introduit par le ch. I de l’O du 22 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 657).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 657).
+[^15]: Introduit par le ch. I de l’O du 22 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 657).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 657).
+[^17]: Introduit par le ch. I de l’O du 22 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 657).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 657).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 657).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 657).
+[^21]: La norme SIA 261 peut être obtenue contre paiement auprès de la Société suisse des ingénieurs et des architectes ( www.sia.ch > sia.shop > Collection des normes > Architecte > 261).
+[^22]: Introduit par le ch. I de l’O du 22 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 657).
+[^23]: Introduit par le ch. I de l’O du 22 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 657).
+[^24]: Introduit par le ch. I de l’O du 22 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 657).
+[^25]: Introduit par le ch. I de l’O du 22 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 657).
+[^26]: [RO 2003 5147, 2006 4705 ch. II 41, 2008 2887 art. 15, 2009 6667 annexe 36 ch. 7, 2011 5903, 2012 6493 annexe 2 ch. 3, 2015 195, 2018 641 ch. III]
+[^27]: [RO 2003 5161, 2012 449, 2015 3933]
+[^28]: [RO 2008 2887, 2015 195 annexe ch.2]
+[^29]: [RO 2003 5179, 2005 2885 annexe ch. 6, 2012 6493 annexe 2 ch. 4]
+[^30]: Les mod. peuvent être consultées au RO 2020 5031.
