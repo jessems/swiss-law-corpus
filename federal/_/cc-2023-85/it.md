@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/85"
 title: "Ordinanza della SEFRI del 16 febbraio 2023 sulla formazione professionale di base Disegnatrice AFC / Disegnatore AFC"
 lang: "it"
-version: "2025-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/85/20250905/it/xml/fedlex-data-admin-ch-eli-cc-2023-85-20250905-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/85/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2023-85-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Disegnatrice AFC / Disegnatore AFC
 
-del 16 febbraio 2023 (Stato 5 settembre 2025)
+del 16 febbraio 2023 (Stato 1° gennaio 2026)
 
 | 64013 | Disegnatrice AFC / Disegnatore AFC Zeichnerin EFZ / Zeichner EFZ Dessinatrice CFC / Dessinateur CFC |
 |---|---|
@@ -174,7 +174,7 @@ Indirizzi professionali Architettura, Ingegneria civile e Architettura del paesa
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -226,7 +226,7 @@ Indirizzi professionali Architettura, Ingegneria civile e Architettura del paesa
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione<sup>[^7]</sup> della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione<sup>[^8]</sup> della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -355,7 +355,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 1 | Elaborazione di principi di base e di possibili soluzioni | 180 min. | 75 % |
 | 2 | Realizzazione di modelli digitali e di piani Realizzazione di visualizzazioni e plastici Assistenza ai responsabili del progetto | 60 min. | 25 % |
 
-- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.[^9]
+- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].[^11]
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -458,7 +458,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 23 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 28 settembre 2009<sup>[^10]</sup> sulla formazione professionale di base Disegnatrice/Disegnatore nel campo professionale pianificazione del territorio e della costruzione con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 28 settembre 2009<sup>[^12]</sup> sulla formazione professionale di base Disegnatrice/Disegnatore nel campo professionale pianificazione del territorio e della costruzione con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 24 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -478,7 +478,9 @@ La presente ordinanza entra in vigore il 1° gennaio 2024.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Il piano del 16 febbraio 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^8]: RS 412.101.241
-[^9]: Correzione del 5 set. 2025 (RU 2025 545).
-[^10]: [RU 2009 5689; 2017 7331 n. I 83, II 83]
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: Il piano del 16 febbraio 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^9]: RS 412.101.241
+[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^11]: Correzione del 5 set. 2025 (RU 2025 545).
+[^12]: [RU 2009 5689; 2017 7331 cifra I n. 83, cifra II n. 83]
