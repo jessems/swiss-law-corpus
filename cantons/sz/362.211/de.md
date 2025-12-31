@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.211"
 title: "Vollzugsverordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/245267/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16533"
 format: "pdf"
 ---
@@ -15,60 +15,37 @@ Vollzugsverordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlas
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf § 12 ff. des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 28. März 2007,2
 beschliesst:
-
 I. Organisation
-§1
+§13
+§ 24
 
-Departement
+Sozialversicherungsanstalt Schwyz
 
-Das Departement des Innern ist das zuständige Departement gemäss § 13 des
-Gesetzes.
-§2
+1 Die Sozialversicherungsanstalt Schwyz als kantonale Durchführungsstelle gemäss
 
-Ausgleichskasse Schwyz
+§ 14 Abs. 2 des Gesetzes erstattet jährlich Bericht und legt die Jahresrechnung vor.
+2 Sie kann Vereinbarungen mit beratenden Fachpersonen abschliessen.
 
-1 Die
-
-Ausgleichskasse Schwyz als kantonale Durchführungsstelle gemäss § 14
-Abs. 2 des Gesetzes erstattet jährlich Bericht und legt die Jahresrechnung vor.
-2 Sie kann Weisungen für die AHV-Zweigstellen erlassen.
-3 Sie kann Vereinbarungen mit beratenden Fachpersonen abschliessen.
-§3
-
-AHV-Zweigstellen
-
-1 Die Zweigstellen der Ausgleichskasse Schwyz gemäss § 12 des Einführungsge-
-
-setzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung
-und über die Invalidenversicherung vom 24. März 19943 erfüllen die Aufgaben
-gemäss den gesetzlichen Bestimmungen und den Weisungen der Ausgleichskasse
-Schwyz.
-2 Sie nehmen die Anmeldungen zum Bezug von Ergänzungsleistungen entgegen
-und sind nötigenfalls beim Ausfüllen der Anmeldeformulare behilflich.
-3 Sie melden von sich aus der Ausgleichskasse Schwyz jede Änderung der persönlichen und der wirtschaftlichen Verhältnisse der Anspruchsberechtigten und der
-an der Leistung beteiligten Familienmitgliedern.
-§4
+§35
+§ 46
 
 Finanzierung und Revision
 
-1 Der Kanton überweist der Ausgleichskasse Schwyz rechtzeitig die zur Auszah-
+1 Der Kanton überweist der Sozialversicherungsanstalt Schwyz rechtzeitig die zur
 
-lung der Ergänzungsleistungen erforderlichen Mittel.
-2 Die Geschäftsführung ist jährlich einmal durch die Revisionsstelle der Ausgleichskasse Schwyz zu überprüfen.
-SRSZ 1.2.2024
+Auszahlung der Ergänzungsleistungen erforderlichen Mittel.
+2 Die Geschäftsführung ist jährlich einmal durch die Revisionsstelle der Sozialver-
 
-1
-
-362.211
+sicherungsanstalt Schwyz zu überprüfen.
 §5
 
 Bemessung der Gemeindeanteile
 
 Für die Berechnung der einzelnen Gemeindeanteile (§ 10 Abs. 2 des Gesetzes) ist
-die Einwohnerzahl gemäss der jährlichen Statistik des Volkswirtschaftsdepartements über die Personen mit zivilrechtlichem Wohnsitz in den Gemeinden massgebend.
-
+die Einwohnerzahl gemäss der jährlichen Statistik des Volkswirtschaftsdepartements
+über die Personen mit zivilrechtlichem Wohnsitz in den Gemeinden massgebend.
 II. Heimtaxen und Betrag für persönliche Auslagen
-§64
+§ 67
 
 Tagestaxen und Betrag für persönliche Auslagen in heimähnlichen
 Einrichtungen
@@ -79,7 +56,12 @@ Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende
 1bis Die Tagestaxe beinhaltet die Aufwendungen für Kost, Logis, Pflege und Betreuung vor Ort sowie die Verwaltungs- und Betreuungskosten durch die vom Kanton anerkannte Vermittlungsstelle.
 2 Der Betrag für persönliche Auslagen entspricht dem Ansatz gemäss § 6 Abs. 1
 des Gesetzes.
-§75
+SRSZ 1.2.2026
+
+1
+
+362.211
+§ 78
 
 Vorübergehender Heimaufenthalt
 
@@ -92,7 +74,7 @@ nach Abzug der Leistungen Dritter und eines angemessenen Betrages für den
 Lebensunterhalt vergütet.
 3 Für die Tagesbetreuung von pflegebedürftigen Personen in einem anerkannten
 Heim werden pro Kalenderjahr maximal 90 Tage vergütet.
-§ 7a 6
+§ 7a 9
 
 Tagestaxe bei Aufenthalt in einem Alters- und Pflegeheim
 
@@ -101,13 +83,11 @@ Tagestaxe bei Aufenthalt in einem Alters- und Pflegeheim
 Pensionstaxe und der Kostenbeteiligung der versicherten Person an den Pflegekosten zusammen.
 2 Die Pensionstaxe beträgt höchstens 345 Prozent des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende. Als Pensionstaxe werden Aufwendungen für Unterkunft (Logis), Verpflegung und Betreuung
 gemäss Taxordnung der Heiminstitution anerkannt. Zuschläge für Einzelzimmer
-oder für nicht Gemeinde- bzw. Kantonseinwohner werden berücksichtigt.7
+oder für nicht Gemeinde- bzw. Kantonseinwohner werden berücksichtigt.10
 3 Bei der Kostenbeteiligung der versicherten Person an den Pflegekosten werden
 maximal 20 Prozent des höchsten, vom Bundesrat festgesetzten Pflegebeitrages
-anerkannt. Die Finanzierung der Pflegerestkosten richtet sich nach der Pflegefinanzierungsverordnung vom 3. November 20108.
-2
-
-362.211
+anerkannt. Die Finanzierung der Pflegerestkosten richtet sich nach der Pflege­
+finanzierungsverordnung vom 3. November 201011.
 III. Krankheits- und Behinderungskosten
 1. Allgemeine Bestimmungen
 §8
@@ -116,8 +96,9 @@ Zeitlich massgebende Kosten
 
 Ausgewiesene Krankheits- und Behinderungskosten werden vergütet, wenn die
 Vergütung innert 15 Monaten nach Rechnungsstellung geltend gemacht wird und
-die Kosten in einem Zeitabschnitt entstanden sind, während dem die Voraussetzungen nach den Artikeln 4 bis 6 des Bundesgesetz über Ergänzungsleistungen
-zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 20069 erfüllt sind.
+die Kosten in einem Zeitabschnitt entstanden sind, während dem die Voraussetzungen nach den Artikeln 4 bis 6 des Bundesgesetzes über Ergänzungsleistungen
+zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 200612 erfüllt sind.
+
 §9
 
 Verhältnis zu Leistungen anderer Versicherungen
@@ -128,17 +109,22 @@ besteht nur, soweit nicht andere Versicherungen für die Kosten aufkommen. Der
 Bezug einer Hilflosenentschädigung der AHV, der IV, der Unfall- oder der Militärversicherung gilt nicht als Kostenvergütung einer anderen Versicherung.
 2 Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4 des Bundesgesetzes, so wird die Hilflosenentschädigung der IV und der Unfallversicherung
 von den ausgewiesenen Pflege- und Betreuungskosten abgezogen.
-3 Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der IV oder der Unfallversicherung
+2
+
+362.211
+3 Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungs-
+
+kosten zu Hause die Hilflosenentschädigung der IV oder der Unfallversicherung
 angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung
 nicht von den ausgewiesenen Kosten abgezogen.
-§ 9a 10
+§ 9a 13
 
 Koordination mit dem Assistenzbeitrag der IV
 
 1 Der Assistenzbeitrag gemäss Art. 42quater ff. des Bundesgesetzes über die Inva-
 
-lidenversicherung vom 19. Juni 195911 (IVG) ist bei der Vergütung von Kosten für
-Hilfe, Pflege und Betreuung zu Hause nach Art. 14 Abs. 1 Bst. b des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 200612 (ELG) in Abzug zu bringen.
+lidenversicherung vom 19. Juni 195914 (IVG) ist bei der Vergütung von Kosten für
+Hilfe, Pflege und Betreuung zu Hause nach Art. 14 Abs. 1 Bst. b des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 200615 (ELG) in Abzug zu bringen.
 2 Nicht in Abzug gebracht wird der Assistenzbeitrag, wenn die Hilfe, Pflege und
 Betreuung zu Hause durch Familienangehörige erbracht wird.
 § 10
@@ -149,12 +135,6 @@ Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen
 Ergänzungsleistungen einbezogen war, so werden die von ihr verursachten Krankheits- und Behinderungskosten sowie Kosten für Hilfsmittel vergütet, wenn dies
 ihre Rechtsnachfolger innert 15 Monaten nach dem Tod der versicherten Person
 verlangen.
-
-SRSZ 1.2.2024
-
-3
-
-362.211
 § 11
 
 Im Ausland entstandene Krankheits- und Behinderungskosten
@@ -162,7 +142,9 @@ Im Ausland entstandene Krankheits- und Behinderungskosten
 1 Im Ausland entstandene Kosten werden ausnahmsweise vergütet, wenn sie wäh-
 
 rend eines Auslandaufenthaltes notwendig werden.
-2 Nicht vergütet werden im Ausland entstandene Kosten für krankheits- oder unfallbedingte Transporte zum medizinischen Behandlungsort oder Rücktransporte
+2 Nicht vergütet werden im Ausland entstandene Kosten für krankheits- oder un-
+
+fallbedingte Transporte zum medizinischen Behandlungsort oder Rücktransporte
 in die Schweiz, ausgenommen Notfalltransporte.
 3 Im Ausland entstandene Kosten für Bade- und Erholungskuren oder die Kosten
 für die Anschaffung von Hilfsmitteln im Ausland werden nicht vergütet.
@@ -176,13 +158,19 @@ Vergütung von Zahnbehandlungskosten
 die Vergütung sind der Unfall-, Militär- und Invalidenversicherungs-Tarif
 (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen sowie für zahntechnische Arbeiten massgebend.
 2 Liegen die Kosten einer Zahnbehandlung (inklusive Labor) voraussichtlich höher
-als Fr. 2 500.--, so ist der EL-Stelle vor der Behandlung ein Kostenvoranschlag
+als Fr. 2500.--, so ist der EL-Stelle vor der Behandlung ein Kostenvoranschlag
 einzureichen.
-3 Wurde eine Behandlung von über Fr. 2 500.-- ohne genehmigten Kostenvoranschlag durchgeführt, werden höchstens Fr. 2 500.-- vergütet. Eine höhere Vergütung ist möglich, wenn der Versicherte nachweisen kann, dass eine höhere Vergütung aufgrund einer notwendigen, zweckmässigen und wirtschaftlichen
-Behandlung gerechtfertigt ist.
+3 Wurde eine Behandlung von über Fr. 2500.-- ohne genehmigten Kostenvoranschlag durchgeführt, werden höchstens Fr. 2500.-- vergütet. Eine höhere Ver­
+gütung ist möglich, wenn der Versicherte nachweisen kann, dass eine höhere
+Vergütung aufgrund einer notwendigen, zweckmässigen und wirtschaftlichen Behandlung gerechtfertigt ist.
+SRSZ 1.2.2026
+
+3
+
+362.211
 3. Kosten für Hilfe, Pflege und Betreuung zu Hause sowie in Tagesstrukturen
 (Art. 14 Abs. 1 Bst. b ELG)
-§ 13 13
+§ 13 16
 
 Haushalthilfe
 
@@ -192,9 +180,9 @@ wenn die Hilfe durch eine anerkannte Spitexorganisation erbracht wird.
 2 Wird die Hilfe durch eine Person erbracht, welche nicht im gleichen Haushalt
 
 wohnt oder nicht über eine anerkannte Spitexorganisation eingesetzt wird, können
-pro Stunde höchstens Fr. 25.-- und pro Jahr höchstens Fr. 4 800.-- vergütet werden.
+pro Stunde höchstens Fr. 25.-- und pro Jahr höchstens Fr. 4800.-- vergütet werden.
 3 Die Beiträge des Arbeitgebers an die obligatorischen Sozialversicherungen werden im Rahmen des Höchstbetrages vergütet.
-§ 14 14
+§ 14 17
 
 Kosten für Hilfe, Pflege und Betreuung zu Hause (Art. 14 Abs. 1
 Bst. b ELG)
@@ -204,15 +192,11 @@ a) Öffentlicher oder gemeinnütziger Träger
 
 Krankheit notwendig und von öffentlichen oder gemeinnützigen Trägern erbracht
 wird, werden vergütet.
-4
-
-362.211
 2 Pflege- und Betreuungskosten, die in einem öffentlichen oder gemeinnützigen
-
 Tagesheim, Tagesspital oder Ambulatorium entstanden sind, werden ebenfalls vergütet.
 3 Die Kosten für Leistungen privater Träger werden vergütet, soweit sie notwendig
 sind und den Kosten öffentlicher oder gemeinnütziger Träger entsprechen.
-§ 15
+§ 15 18
 
 b) Kosten für direkt angestelltes Pflegepersonal
 
@@ -222,9 +206,10 @@ zügern, die eine Hilflosenentschädigung für schwere oder mittelschwere Hilflo
 eine anerkannte Spitexorganisation erbracht werden kann.
 2 Eine Fachperson legt die Pflege und Betreuung, die im konkreten Fall nicht von
 einer anerkannten Spitexorganisation erbracht werden kann, und das Anforderungsprofil der anzustellenden Person fest.
-3 Wird die von der Ausgleichskasse Schwyz bestimmte Fachperson nicht beigezogen oder werden deren Vorgaben nicht eingehalten, so werden die Kosten nicht
-vergütet.
-§ 16 15
+3 Wird die von der Sozialversicherungsanstalt Schwyz bestimmte Fachperson
+nicht beigezogen oder werden deren Vorgaben nicht eingehalten, so werden die
+Kosten nicht vergütet.
+§ 16 19
 
 c) Kosten für Pflege und Betreuung durch Familienangehörige
 
@@ -235,9 +220,15 @@ werden kann, werden nur vergütet, wenn die betreffenden Familienangehörigen:
 a) nicht in der Berechnung der Ergänzungsleistung eingeschlossen sind;
 b) durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden; und
 c) keine Altersrente gemäss AHVG beziehen.
+4
+
+362.211
 2 Die Kosten werden höchstens im Umfang des Erwerbsausfalls vergütet, der dem
+
 von der Fachperson festgelegten zeitlichen Pflegeaufwand entspricht.
-3 Die Beiträge des Arbeitgebers an die obligatorischen Sozialversicherungen werden im Rahmen des Höchstbetrages vergütet.
+3 Die Beiträge des Arbeitgebers an die obligatorischen Sozialversicherungen wer-
+
+den im Rahmen des Höchstbetrages vergütet.
 § 17
 
 d) Kosten für Hilfe, Pflege und Betreuung von Behinderten in Tagesstrukturen
@@ -246,17 +237,13 @@ d) Kosten für Hilfe, Pflege und Betreuung von Behinderten in Tagesstrukturen
 
 den vergütet, wenn die Einrichtung vom Kanton anerkannt ist.
 2 Angerechnet werden Kosten bis höchstens Fr. 45.-- pro Tag, an dem sich die
+
 behinderte Person in der Tagesstruktur aufgehalten hat.
 3 Keine Kosten werden vergütet:
+
 a) bei Beschäftigungen mit einer Entlöhnung in Geld von über Fr. 50.-- pro
 Monat;
 b) bei Heimaufenthalt mit EL-Berechnung nach Art. 10 Abs. 2 ELG.
-
-SRSZ 1.2.2024
-
-5
-
-362.211
 4. Kosten für Bade- und Erholungskuren (Art. 14 Abs. 1 Bst. c ELG)
 § 18
 
@@ -284,17 +271,27 @@ tungen Dritter und eines angemessenen Betrages für den Lebensunterhalt vergüte
 KVG, so kann höchsten pro Tag der Ansatz gemäss § 5 Abs. 1 des Gesetzes für
 nicht pflegebedürftige Personen vergütet werden.
 5. Diätkosten (Art. 14 Abs. 1 Bst. d ELG)
-§ 20 16
+§ 20 20
 
 Diätkosten
 
-1 Ausgewiesene Mehrkosten für ärztlich verordnete, lebensnotwendige Diät von
+1 Ausgewiesene
 
+Mehrkosten für ärztlich verordnete, lebensnotwendige Diät von
 Personen, die weder in einem Heim noch Spital leben, gelten als Krankheitskosten.
-2 Für Personen, die an Diabetes mellitus Typ 2 erkrankt sind, werden keine Mehrkosten für Diät vergütet.
+
+SRSZ 1.2.2026
+
+5
+
+362.211
+2 Für Personen, die an Diabetes mellitus Typ 2 erkrankt sind, werden keine Mehr-
+
+kosten für Diät vergütet.
 3 Es wird höchstens ein jährlicher Pauschalbetrag von Fr. 2100.-- vergütet.
-6. Transportkosten zur nächstgelegenen Behandlungsstelle
-(Art. 14 Abs. 1 Bst. e ELG)
+
+6. Transportkosten zur nächstgelegenen Behandlungsstelle (Art. 14 Abs. 1
+Bst. e ELG)
 § 21
 
 Transportkosten
@@ -308,14 +305,9 @@ medizinischen Behandlungsort. Vergütet werden die Kosten, die den Preisen der
 öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. Ist
 die versicherte Person wegen ihrer Behinderung auf die Benützung eines anderen
 Transportmittels angewiesen, so werden diese Kosten vergütet.
-6
-
-362.211
-3 Transportkosten zu den Tagesstrukturen sind den medizinischen Behandlungs-
-
-orten gleichgestellt.
+3 Transportkosten zu den Tagesstrukturen sind den medizinischen Behandlungsorten gleichgestellt.
 7. Hilfsmittel (Art. 14 Abs. 1 Bst. f ELG)
-§ 22 17
+§ 22 21
 
 Anspruch
 
@@ -331,7 +323,7 @@ Hilfsmittels einfach und zweckmässig sind.
 4 Stehen Hilfsmittel leihweise zur Verfügung, besteht in der Regel kein Anspruch
 auf ein neues Gerät.
 
-§ 23 18
+§ 23 22
 
 Besondere Bestimmungen
 
@@ -339,12 +331,20 @@ Besondere Bestimmungen
 
 Höhe eines Drittels des Kostenbeitrages der AHV bei Hilfsmitteln:
 a) die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln durch die
-Altersversicherung19 aufgeführt sind; und
+Altersversicherung23 aufgeführt sind; und
 b) an welche die AHV einen Kostenbeitrag geleistet hat.
 2 Vergütet werden ferner die Kosten für Ersatzteile und Behelfe, die im Rahmen
 eines chirurgischen Eingriffes eingesetzt werden.
-3 Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrainingskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
-4 Zusatzkosten für Materialien, welche für den Betrieb eines Hilfsmittels notwendig sind, können übernommen werden, sofern der Bedarf ausgewiesen und die
+
+6
+
+362.211
+3 Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchs-
+
+trainingskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
+4 Zusatzkosten für Materialien, welche für den Betrieb eines Hilfsmittels notwen-
+
+dig sind, können übernommen werden, sofern der Bedarf ausgewiesen und die
 Kosten für die Materialien verhältnismässig hoch sind.
 5 Die Abgabe von Zweitgeräten ist bei ausgewiesenem Bedarf möglich.
 § 24
@@ -358,12 +358,6 @@ sen Ausführung einfach und zweckmässig ist, hat der Versicherte die Bescheinig
 einem von der IV-Stelle für die Begutachtung von Hörmitteln anerkannten Experten bescheinigt sein.
 3 Die Kosten für die Abklärung gelten als Kosten im Sinne von Art. 14 Abs. 1
 Bst. f ELG.
-
-SRSZ 1.2.2024
-
-7
-
-362.211
 § 25
 
 Abgabe aus IV-Depots und Rücknahme
@@ -372,8 +366,9 @@ Abgabe aus IV-Depots und Rücknahme
 
 handen, so besteht kein Anspruch auf die Abgabe eines neuen Gerätes.
 2 Für die Rücknahme, Einlagerung und Weiterverwendung leihweise abgegebener
+
 Hilfsmittel oder Hilfsgeräte sind die Vorschriften der Invalidenversicherung massgebend.
-§ 25a 20
+§ 25a 24
 
 Liste der Hilfsmittel
 
@@ -390,20 +385,39 @@ Hauspflege eine absolute Notwendigkeit darstellt,
 g) Nachtstühle,
 h) Coxarthrosestühle,
 i) Aufzugständer (Bettgalgen).
+
+SRSZ 1.2.2026
+
+7
+
+362.211
 8. Kostenbeteiligung in der Krankenpflegeversicherung (Art. 14 Abs. 1 Bst. g ELG)
 § 26
 
 Franchise und Selbstbehalt
 
 Vergütet werden höchstens die minimalen Kostenbeteiligungen der Versicherten
-(Franchise und Selbstbehalt) nach Art. 64 des Bundesgesetzes über die Krankenversicherung.21
+(Franchise und Selbstbehalt) nach Art. 64 des Bundesgesetzes über die Krankenversicherung.25
+IV. Übergangs- und Schlussbestimmungen 26
+§ 26a 27
 
-IV. Schlussbestimmungen
+Übergangsbestimmung zur Teilrevision vom 10. Dezember 2025
+
+1 Die Zweigstellen gemäss § 21 des Einführungsgesetzes zu den Bundesgesetzen
+
+über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung vom 21. Mai 202528 erfüllen in der Übergangszeit die Aufgaben gemäss den
+gesetzlichen Bestimmungen und den Weisungen der Sozialversicherungsanstalt
+Schwyz.
+2 Sie nehmen die Anmeldungen zum Bezug von Ergänzungsleistungen entgegen
+und sind nötigenfalls beim Ausfüllen der Anmeldeformulare behilflich.
+3 Sie melden von sich aus der Sozialversicherungsanstalt Schwyz jede Änderung
+der persönlichen und wirtschaftlichen Verhältnisse der Anspruchsberechtigten
+und der an der Leistung beteiligten Familienmitglieder.
 § 27
 
 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 21. Dezember 197022 wird aufgehoben.
+Die Vollzugsverordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 21. Dezember 197029 wird aufgehoben.
 § 28
 
 Inkrafttreten
@@ -411,49 +425,55 @@ Inkrafttreten
 1 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 
 aufgenommen.
+2 Sie tritt unter Vorbehalt der Genehmigung durch den Bund30 am 1. Januar 2008
+
+in Kraft.31
+Anhang 32
+
 8
 
 362.211
-2 Sie tritt unter Vorbehalt der Genehmigung durch den Bund23 am 1. Januar 2008
-
-in Kraft.24
-Anhang 25
-
-1 GS
-
-21-158 mit Änderung vom 3. November 2010 (PflegefinanzierungsV, GS 22-123a), vom
-5. November 2013 (GS 23-92), vom 15. September 2020 (PflegefinanzierungsV, GS 26-18a) und
-vom 22. August 2023 (GS 27-14).
-2 GS 21-122.
-3 SRSZ 362.100.
-4 Abs. 1 in der Fassung vom und Abs. 1bis neu eingefügt am 5. November 2013.
-5 Abs. 1 in der Fassung vom und Abs. 2 und 3 neu eingefügt am 5. November 2013; Abs. 2 in der
+﻿1 GS 21-158 mit Änderung vom 3. November 2010 (PflegefinanzierungsV, GS 22-123a), vom
+5. November 2013 (GS 23-92), vom 15. September 2020 (PflegefinanzierungsV, GS 26-18a), vom
+22. August 2023 (GS 27-14) und vom 10. Dezember 205 (RRB betr. die Anpassung von Verordnungen infolge der Schaffung der Sozialversicherungsanstalt Schwyz, GS 27-86d).
+﻿2 GS 21-122.
+﻿3 Aufgehoben am 10. Dezember 2025.
+﻿4 Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 aufgehoben am 10. Dezember 2025, bisheriger Abs. 3 wird zu Abs. 2.
+﻿5 Aufgehoben am 10. Dezember 2025.
+﻿6 Abs. 1 und 2 in der Fassung vom 10. Dezember 2025.
+﻿7 Abs. 1 in der Fassung vom und Abs. 1bis neu eingefügt am 5. November 2013.
+﻿8 Abs. 1 in der Fassung vom und Abs. 2 und 3 neu eingefügt am 5. November 2013; Abs. 2 in der
 Fassung vom 15. September 2020.
-6 Überschrift in der Fassung vom 5. November 2013, Abs. 1 und 3 in der Fassung vom, Abs. 4
+﻿9 Überschrift in der Fassung vom 5. November 2013, Abs. 1 und 3 in der Fassung vom, Abs. 4
 aufgehoben am 15. September 2020; Abs. 2 in der Fassung vom 22. August 2023.
-7 Mit Verfügung vom 25. September 2023 durch das Eidgenössische Departement des Innern genehmigt.
-8 SRSZ 361.511.
-9 BBl 2006, S. 8389 ff.
-10 Neu eingefügt am 5. November 2013.
-11 SR 831.20.
-12 SR 831.30.
-13 Abs. 3 neu eingefügt am 5. November 2013.
-14 Abs. 1 und 3 neu eingefügt am 5. November 2013.
-15 Abs. 1 und 2 in der Fassung vom 5. November 2013.
-16 Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 5. November 2013.
-17 Abs. 1 in der Fassung vom und Abs. 4 neu eingefügt am 3. November 2010.
-18 Abs. 4 und 5 neu eingefügt am 3. November 2010.
-19 Verordnung vom 28. August 1978, SR 831.135.1.
-20 Neu eingefügt am 3. November 2010.
-21 SR 832.10.
-22 GS 15-827.
-23 Vom Eidg. Departement des Innern genehmigt am 15. Januar 2008.
-24 Abl 2008 26. Änderungen vom 3. November 2010 am 1. Januar 2011 (Abl 2010 2425), vom
+﻿10 Mit Verfügung vom 25. September 2023 durch das Eidgenössische Departement des Innern
+genehmigt.
+﻿11 SRSZ 361.511.
+﻿12 BBl 2006, S. 8389 ff.
+﻿13 Neu eingefügt am 5. November 2013.
+﻿14 SR 831.20.
+﻿15 SR 831.30.
+﻿16 Abs. 3 neu eingefügt am 5. November 2013.
+﻿17 Abs. 1 und 3 neu eingefügt am 5. November 2013.
+﻿18 Abs. 3 in der Fassung vom 10. Dezember 2025.
+﻿19 Abs. 1 und 2 in der Fassung vom 5. November 2013.
+﻿20 Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 5. November 2013.
+﻿21 Abs. 1 in der Fassung vom und Abs. 4 neu eingefügt am 3. November 2010.
+﻿22 Abs. 4 und 5 neu eingefügt am 3. November 2010.
+﻿23 Verordnung vom 28. August 1978, SR 831.135.1.
+﻿24 Neu eingefügt am 3. November 2010.
+﻿25 SR 832.10.
+﻿26 Haupttitel in der Fassung vom 10. Dezember 2025.
+﻿27 Neu eingefügt am 10. Dezember 2025.
+﻿28 SRSZ 362.100.
+﻿29 GS 15-827.
+﻿30 Vom Eidg. Departement des Innern genehmigt am 15. Januar 2008.
+﻿31 Abl 2008 26. Änderungen vom 3. November 2010 am 1. Januar 2011 (Abl 2010 2425), vom
 5. November 2013 am 1. Januar 2014 (Abl 2013 2599), vom 15. September 2020 am 1. Januar
-2021 (Abl 2020 2372) und vom 22. August 2023 am 1. Januar 2024 (Abl 2023 1923) in Kraft
-getreten.
-25 Aufgehoben am 3. November 2010.
+2021 (Abl 2020 2372), vom 22. August 2023 am 1. Januar 2024 (Abl 2023 1923) und vom
+10. Dezember 2025 am 1. Januar 2026 (Abl 2025 3179) in Kraft getreten.
+﻿32 Aufgehoben am 3. November 2010.
 
-SRSZ 1.2.2024
+SRSZ 1.2.2026
 
 9
