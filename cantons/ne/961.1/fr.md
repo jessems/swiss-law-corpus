@@ -3,535 +3,329 @@ jurisdiction: "NE"
 number: "961.1"
 title: "Loi sur la Caisse cantonale d'assurance populaire"
 lang: "fr"
-version: "2025-05-01"
-source: "https://www.lexfind.ch/tolv/252070/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/961.1.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10491"
-format: "pdf"
+format: "portal-html"
 ---
 
-961.1
-1er
-septembre
-2009
+1<sup>er</sup> septembre 2009
 
-Loi
-sur la Caisse cantonale d'assurance populaire (LCCAP)
+Loi<br>sur la Caisse cantonale d'assurance populaire (LCCAP)
 
-Etat au
-1er mai 2025
+[^1]
+
+Etat au<br>1<sup>er</sup> janvier 2026
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu les articles 5, alinéa 1, lettre h, et 55 de la Constitution de la République et
-Canton de Neuchâtel (Cst. NE), du 24 septembre 20001);
-vu le préavis du Conseil d’administration et de la commission de contrôle de la
-CCAP, du 10 avril 2008;
+
+vu les articles 5, alinéa 1, lettre *h,* et 55 de la Constitution de la République et Canton de Neuchâtel (Cst. NE), du 24 septembre 2000[^2];
+
+vu le préavis du Conseil d’administration et de la commission de contrôle de la CCAP, du 10 avril 2008;
+
 sur la proposition du Conseil d'Etat, du 16 février 2009,
+
 décrète:
 
-CHAPITRE PREMIER
-Dispositions générales
-Dénomination,
-statut et siège
+# chapitre premier Dispositions générales
 
-Article premier 1La Caisse cantonale d'assurance populaire (ci-après: la
-CCAP) est un établissement autonome de droit public indépendant de l'Etat et
-doté de la personnalité juridique.
-2
+###### Article premier Dénomination, statut et siège
 
-Elle a son siège à Neuchâtel.
+<sup>1</sup> La Caisse cantonale d'assurance populaire (ci-après: la CCAP) est un établissement autonome de droit public indépendant de l'Etat et doté de la personnalité juridique.
 
-But
+<sup>2</sup> Elle a son siège à Neuchâtel.
 
-Art. 2 1La CCAP a un caractère social et a pour but de pratiquer toutes les
-formes de l’assurance sur la vie et combinaisons d’assurance de personnes,
-conformément au principe de la mutualité.
-2
+###### Art. 2 But
 
-Pour accomplir ses tâches, elle peut assumer la gérance et la gestion
-d’institutions de prévoyance.
-Garantie
+<sup>1</sup> La CCAP a un caractère social et a pour but de pratiquer toutes les formes de l’assurance sur la vie et combinaisons d’assurance de personnes, conformément au principe de la mutualité.
 
-Art. 3
+<sup>2</sup> Pour accomplir ses tâches, elle peut assumer la gérance et la gestion d’institutions de prévoyance.
 
-L’Etat peut garantir les engagements financiers de la CCAP.
+###### Art. 3 Garantie
 
-1
+<sup>1</sup> L’Etat peut garantir les engagements financiers de la CCAP.
 
-2
+<sup>2</sup> Le Conseil d'Etat en fixe les modalités.
 
-Le Conseil d'Etat en fixe les modalités.
+###### Art. 4 Patrimoine
 
-Patrimoine
+Le patrimoine de la CCAP est constitué des biens dont elle est propriétaire et qu’elle gère de manière autonome.
 
-Art. 4 Le patrimoine de la CCAP est constitué des biens dont elle est
-propriétaire et qu’elle gère de manière autonome.
-La CCAP est exonérée de tout impôt direct à l’exception des droits de
-mutation sur les transferts immobiliers et des impôts fonciers perçus par le
-canton et les communes.
+###### Art. 5 Exonération fiscale
 
-Exonération fiscale Art. 5
+La CCAP est exonérée de tout impôt direct à l’exception des droits de mutation sur les transferts immobiliers et des impôts fonciers perçus par le canton et les communes.
 
-CHAPITRE 2
-Organisation
-Conseil d’Etat
+# CHAPITRE 2 Organisation
 
-Art. 6
+###### Art. 6 Conseil d’Etat
 
-Le Conseil d’Etat exerce la haute surveillance de la CCAP.
+<sup>1</sup> Le Conseil d’Etat exerce la haute surveillance de la CCAP.
 
-1
+<sup>2</sup> Il peut exiger du Conseil d’administration ou des organes de contrôle fiduciaire et actuariel tous les renseignements et documents dont il a besoin dans l’exercice de sa tâche.
 
-FO 2009 No 36
-1) RSN 101
+<sup>3</sup> Il donne décharge au Conseil d’administration sur la base de son rapport annuel et celui de la commission de contrôle.
 
-1
+<sup>4</sup> Il nomme les représentants de l’Etat au sein du Conseil d’administration et les membres de la commission de contrôle.
 
-961.1
-Il peut exiger du Conseil d’administration ou des organes de contrôle fiduciaire
-et actuariel tous les renseignements et documents dont il a besoin dans
-l’exercice de sa tâche.
-2
+###### Art. 7 Organes
 
-Il donne décharge au Conseil d’administration sur la base de son rapport annuel
-et celui de la commission de contrôle.
-3
+Les organes de la CCAP sont:
 
-Il nomme les représentants de l’Etat au sein du Conseil d’administration et les
-membres de la commission de contrôle.
-4
+- a) l’assemblée générale des assurés;
+- b) le Conseil d'administration;
+- c) la commission de contrôle;
+- d) le directeur.
 
-Organes
+###### Art. 8 Assemblée générale des assurés – 1. Généralités
 
-Art. 7 Les organes de la CCAP sont:
-a) l’assemblée générale des assurés;
-b) le Conseil d'administration;
-c) la commission de contrôle;
-d) le directeur.
+<sup>1</sup> L'assemblée générale est composée de l’ensemble des assurés de la CCAP.
 
-Assemblée
-générale des
-assurés
-1. Généralités
+<sup>2</sup> Elle se réunit obligatoirement au début de chaque période administrative.
 
-Art. 8 1L'assemblée générale est composée de l’ensemble des assurés de la
-CCAP.
-2
+<sup>3</sup> Pour le surplus, l’organisation est fixée dans le règlement.
 
-Elle se réunit obligatoirement au début de chaque période administrative.
-Pour le surplus, l’organisation est fixée dans le règlement.
+###### Art. 9 2. Compétences
 
-3
+L’assemblée générale des assurés est compétente pour:
 
-2. Compétences
+- a) élire les représentants des assurés au Conseil d’administration;
+- b) soumettre au Conseil d’administration toute proposition de nature à contribuer à l’amélioration et au développement de la CCAP;
+- c) se prononcer sur tout objet soumis à son examen par les autres organes.
 
-Art. 9 L’assemblée générale des assurés est compétente pour:
-a) élire les représentants des assurés au Conseil d’administration;
-b) soumettre au Conseil d’administration toute proposition de nature à
-contribuer à l’amélioration et au développement de la CCAP;
-c) se prononcer sur tout objet soumis à son examen par les autres organes.
+###### Art. 10[^3] Conseil d’administration – 1. Composition
 
-Conseil
-d’administration
-1. Composition
+<sup>1</sup> Le Conseil d'administration est composé de quatre membres élus par l’assemblée générale des assurés et trois membres nommés par le Conseil d'Etat pour une période administrative.
 
-Art. 102) 1Le Conseil d'administration est composé de quatre membres élus par
-l’assemblée générale des assurés et trois membres nommés par le Conseil
-d'Etat pour une période administrative.
-Les membres du Conseil d’administration sont immédiatement rééligibles. La
-durée totale des mandats est limitée à douze années consécutives.
-2
+<sup>2</sup> Les membres du Conseil d’administration sont immédiatement rééligibles. La durée totale des mandats est limitée à douze années consécutives.
 
-3
+<sup>3</sup> Le président est nommé par le Conseil d'Etat, sur proposition du Conseil d'administration.
 
-Le président est nommé par le Conseil d'Etat, sur proposition du Conseil
-d'administration.
-Dans la mesure du possible, la composition du Conseil d’administration est
-représentative de la population, notamment au niveau de l’âge et du genre.
-4
+<sup>4</sup> Dans la mesure du possible, la composition du Conseil d’administration est représentative de la population, notamment au niveau de l’âge et du genre.
 
-2. Compétences
+###### Art. 11 2. Compétences
 
-Art. 11
+<sup>1</sup> Le Conseil d’administration est compétent pour:
 
-Le Conseil d’administration est compétent pour:
+- a) définir la politique générale de la CCAP et prendre les mesures nécessaires à l’accomplissement du but défini par la loi;
+- b) arrêter les tarifs et les conditions générales d’assurance dans les limites prévues par la loi;
+- c) nommer le directeur et le cas échéant, le révoquer;
+- d) édicter les règlements internes et veiller à leur application;
+- e) mandater un actuaire-conseil et expert en prévoyance professionnelle, chargé d'établir son rapport annuel et le transmettre à l’autorité de surveillance au sens de la législation;
+- f) prendre connaissance des rapports de la commission de contrôle, de l’organe de contrôle et de l’actuaire-conseil;
+- g) ratifier le budget et les comptes annuels après approbation de la commission de contrôle;
+- h) établir et transmettre son rapport annuel au Conseil d’Etat;
+- i) définir les compétences de la direction et du personnel en matière de signature.
 
-1
+<sup>2</sup> Le Conseil d’administration dispose en outre de toutes les compétences que le droit fédéral ou le droit cantonal ne réserve pas à un autre organe ou à une autre autorité ou qu’il n’a pas lui-même délégué à un autre organe.
 
-a) définir la politique générale de la CCAP et prendre les mesures nécessaires
-à l’accomplissement du but défini par la loi;
-b) arrêter les tarifs et les conditions générales d’assurance dans les limites
-prévues par la loi;
-c) nommer le directeur et le cas échéant, le révoquer;
-d) édicter les règlements internes et veiller à leur application;
+###### Art. 12 3. Organisation
 
-2)
+<sup>1</sup> Le Conseil d’administration s’organise lui-même, notamment en désignant son vice-président et son secrétaire. Ce dernier peut être désigné en dehors des membres du conseil.
 
-2
+<sup>2</sup> Pour le surplus, l’organisation est fixée dans le règlement.
 
-Teneur selon L du 18 février 2025 (FO 2025 N° 10) avec effet au 1er mai 2025
+###### Art. 13[^4] Commission de contrôle – 1. Composition
 
-961.1
-e) mandater un actuaire-conseil et expert en prévoyance professionnelle,
-chargé d'établir son rapport annuel et le transmettre à l’autorité de
-surveillance au sens de la législation;
-f) prendre connaissance des rapports de la commission de contrôle, de l’organe
-de contrôle et de l’actuaire-conseil;
-g) ratifier le budget et les comptes annuels après approbation de la commission
-de contrôle;
-h) établir et transmettre son rapport annuel au Conseil d’Etat;
-i) définir les compétences de la direction et du personnel en matière de
-signature.
-Le Conseil d’administration dispose en outre de toutes les compétences que le
-droit fédéral ou le droit cantonal ne réserve pas à un autre organe ou à une autre
-autorité ou qu’il n’a pas lui-même délégué à un autre organe.
-2
+<sup>1</sup> La commission de contrôle est composée de trois membres nommés par le Conseil d'Etat pour une période administrative.
 
-3. Organisation
+<sup>2</sup> Les membres de la commission de contrôle sont immédiatement rééligibles. La durée totale des mandats est limitée à douze années consécutives.
 
-Art. 12 1Le Conseil d’administration s’organise lui-même, notamment en
-désignant son vice-président et son secrétaire. Ce dernier peut être désigné en
-dehors des membres du conseil.
-Pour le surplus, l’organisation est fixée dans le règlement.
+<sup>3</sup> Son organisation est fixée dans le règlement.
 
-2
+<sup>4</sup> La composition de la commission de contrôle est représentative de la population, notamment au niveau de l’âge et du genre.
 
-Commission de
-contrôle
-1. Composition
+###### Art. 14 2. Compétences
 
-Art. 133) 1La commission de contrôle est composée de trois membres nommés
-par le Conseil d'Etat pour une période administrative.
-2
+<sup>1</sup> La commission de contrôle est compétente pour:
 
-Les membres de la commission de contrôle sont immédiatement rééligibles. La
-durée totale des mandats est limitée à douze années consécutives.
-3
+- a) contrôler la gestion, les opérations de la CCAP et l’emploi des fonds;
+- b) ratifier et contrôler la politique de placements décidée par le Conseil d’administration;
+- c) approuver le budget;
+- d) approuver les comptes de chaque exercice sur la base du rapport d’un organe de contrôle externe;
+- e) rendre compte de son mandat dans un rapport annuel adressé au Conseil d’Etat.
 
-Son organisation est fixée dans le règlement.
+<sup>2</sup> En cas de divergence entre la commission de contrôle et le Conseil d’administration, la commission de contrôle fait un rapport au Conseil d’Etat qui décide.
 
-4
+###### Art. 15 Directeur – 1. Statut
 
-La composition de la commission de contrôle est représentative de la
-population, notamment au niveau de l’âge et du genre.
-2. Compétences
-
-Art. 14
-
-1
-
-La commission de contrôle est compétente pour:
+Le directeur est nommé par le Conseil d’administration et placé sous son contrôle.
 
-a) contrôler la gestion, les opérations de la CCAP et l’emploi des fonds;
-b) ratifier et contrôler la politique de placements décidée par le Conseil
-d’administration;
-c) approuver le budget;
-d) approuver les comptes de chaque exercice sur la base du rapport d’un
-organe de contrôle externe;
-e) rendre compte de son mandat dans un rapport annuel adressé au Conseil
-d’Etat.
-2
+###### Art. 16 2. Compétences
 
-En cas de divergence entre la commission de contrôle et le Conseil
-d’administration, la commission de contrôle fait un rapport au Conseil d’Etat qui
-décide.
-Directeur
-1. Statut
+<sup>1</sup> Le directeur est compétent pour:
 
-Art. 15 Le directeur est nommé par le Conseil d’administration et placé sous
-son contrôle.
+- a) diriger la CCAP dans les limites fixées par la loi, ses dispositions d’exécution, les règlements de la CCAP et les instructions du Conseil d’administration;
+- b) représenter la CCAP vis-à-vis des tiers;
+- c) engager, gérer le personnel et fixer sa rémunération;
+- d) élaborer le projet de budget et soumettre les comptes annuels;
+- e) proposer notamment l’introduction de nouvelles combinaisons d’assurances, la modification des tarifs en vigueur.
 
-2. Compétences
+<sup>2</sup> Il est responsable de la gestion de la CCAP vis-à-vis du Conseil d’administration et de la commission de contrôle.
 
-Art. 16
-3)
+<sup>3</sup> Il participe avec voix consultative aux séances du Conseil d’administration et de la commission de contrôle.
 
-1
+###### Art. 17 Statut du personnel
 
-Le directeur est compétent pour:
+<sup>1</sup> Le directeur et le personnel de la CCAP sont engagés sur la base d'un contrat de droit privé soumis au code des obligations.
 
-Teneur selon L du 18 février 2025 (FO 2025 N° 10) avec effet au 1er mai 2025
+<sup>2</sup> Les conditions de travail font l’objet d’une réglementation interne.
 
-3
+# CHAPITRE 3 Autres dispositions
 
-961.1
-a) diriger la CCAP dans les limites fixées par la loi, ses dispositions d’exécution,
-les règlements de la CCAP et les instructions du Conseil d’administration;
-b) représenter la CCAP vis-à-vis des tiers;
-c) engager, gérer le personnel et fixer sa rémunération;
-d) élaborer le projet de budget et soumettre les comptes annuels;
-e) proposer notamment l’introduction de nouvelles combinaisons d’assurances,
-la modification des tarifs en vigueur.
-Il est responsable de la gestion de la CCAP vis-à-vis du Conseil d’administration
-et de la commission de contrôle.
-2
+###### Art. 18 Devoir de discrétion
 
-Il participe avec voix consultative aux séances du Conseil d’administration et
-de la commission de contrôle.
-3
+<sup>1</sup> Toutes les personnes qui, en raison de leur fonction ou de leur emploi, ont connaissance des affaires de la CCAP ont un devoir de discrétion.
 
-Statut du
-personnel
+<sup>2</sup> Cette obligation subsiste au-delà du terme de la fonction ou de l’emploi à la CCAP.
 
-Art. 17 1Le directeur et le personnel de la CCAP sont engagés sur la base d'un
-contrat de droit privé soumis au code des obligations.
-Les conditions de travail font l’objet d’une réglementation interne.
+###### Art. 19 Incompatibilités
 
-2
-
-CHAPITRE 3
-Autres dispositions
-Devoir de
-discrétion
-
-Art. 18 1Toutes les personnes qui, en raison de leur fonction ou de leur emploi,
-ont connaissance des affaires de la CCAP ont un devoir de discrétion.
-Cette obligation subsiste au-delà du terme de la fonction ou de l’emploi à la
-CCAP.
-2
+<sup>1</sup> Les membres du Conseil d’administration, de la commission de contrôle, le directeur et le personnel ne peuvent faire partie des organes ou du personnel d’autres établissements actifs dans le domaine de l’assurance de personnes, sans l’autorisation du Conseil d’administration.
 
-Incompatibilités
-
-Art. 19 1Les membres du Conseil d’administration, de la commission de
-contrôle, le directeur et le personnel ne peuvent faire partie des organes ou du
-personnel d’autres établissements actifs dans le domaine de l’assurance de
-personnes, sans l’autorisation du Conseil d’administration.
-2
+<sup>2</sup> Les membres du Conseil d'administration et de la commission de contrôle ne doivent être ni directement, ni indirectement fournisseurs de la CCAP, ou chargés de mandats pour son compte.
 
-Les membres du Conseil d'administration et de la commission de contrôle ne
-doivent être ni directement, ni indirectement fournisseurs de la CCAP, ou
-chargés de mandats pour son compte.
-3
-
-Les membres du personnel actif et retraité ne peuvent pas siéger au conseil
-d’administration de la CCAP.
-Inhabilités
-
-Art. 20 Les membres des organes de la CCAP ne peuvent pas prendre part à
-une décision:
-a) qui les concerne directement ou indirectement, à titre personnel, comme
-organe d'une personne morale ou comme membre de l'organe exécutif d'une
-collectivité publique;
-b) qui concerne leur conjoint, même divorcé, leur partenaire enregistré au sens
-de la législation fédérale ou cantonale sur le partenariat, même après
-dissolution ou radiation du partenariat, l’un de leurs parents ou alliés jusqu’au
-troisième degré inclusivement;
-c) qui concerne une personne dont ils sont les représentants légaux, les
-associés ou les mandataires.
-
-4
+<sup>3</sup> Les membres du personnel actif et retraité ne peuvent pas siéger au conseil d’administration de la CCAP.
 
-961.1
-Responsabilité
+###### Art. 20 Inhabilités
 
-Art. 21 1La CCAP est responsable des actes illicites commis par ses organes,
-par ses employés et par ses mandataires dans l'exercice de leurs fonctions.
-2
+Les membres des organes de la CCAP ne peuvent pas prendre part à une décision:
 
-Elle a une action récursoire contre les personnes qui ont causé le dommage
-intentionnellement ou par négligence grave.
-
-CHAPITRE 4
-Assurés et prestations
-Section 1: Les assurés
-Assurés
-individuels
+- a) qui les concerne directement ou indirectement, à titre personnel, comme organe d'une personne morale ou comme membre de l'organe exécutif d'une collectivité publique;
+- b) qui concerne leur conjoint, même divorcé, leur partenaire enregistré au sens de la législation fédérale ou cantonale sur le partenariat, même après dissolution ou radiation du partenariat, l’un de leurs parents ou alliés jusqu’au troisième degré inclusivement;
+- c) qui concerne une personne dont ils sont les représentants légaux, les associés ou les mandataires.
 
-Art. 22
-
-Peuvent s’assurer auprès de la CCAP:
+###### Art. 21 Responsabilité
 
-1
-
-a) les personnes physiques domiciliées dans le canton ou;
-b) les personnes d’origine neuchâteloise ou;
-c) les personnes exerçant une activité lucrative dans le canton ou;
-d) d’autres personnes à titre exceptionnel.
-Toute personne titulaire d’une police d’assurance qui ne remplit plus l’un des
-critères de l’alinéa 1 peut rester assurée.
-2
-
-Assurés collectifs
-
-Art. 23 1Les collectivités, les associations, les indépendants et les personnes
-morales ayant leur siège ou une succursale dans le canton peuvent assurer leur
-personnel ou leurs membres auprès de la CCAP.
-Les effets de l’assurance peuvent être étendus au personnel de sièges situés
-dans d’autres cantons.
-2
-
-D’autres collectivités, associations, indépendants ou personnes morales
-peuvent assurer, à titre exceptionnel, leur personnel ou leurs membres auprès
-de la CCAP.
-3
-
-L’assurance peut être conclue directement par une institution de prévoyance
-en faveur du personnel.
-4
+<sup>1</sup> La CCAP est responsable des actes illicites commis par ses organes, par ses employés et par ses mandataires dans l'exercice de leurs fonctions.
 
-Section 2: Prestations
-Activités
-
-Art. 24 1La CCAP pratique l’assurance sur la vie à savoir, l’assurance de
-capitaux, l’assurance de rentes ainsi que les assurances complémentaires.
-2
-
-Elle déploie également des activités dans le cadre de la prévoyance
-professionnelle vieillesse, survivants et invalidité.
-Contrats-types et
-conditions
-générales
-
-Art. 25 Les formes d’assurance pratiquées par la CCAP font l’objet de contratstypes et de conditions générales.
-
-CHAPITRE 5
-Bilan technique, rapport annuel et placements
-Bilan technique et
-rapport annuel
+<sup>2</sup> Elle a une action récursoire contre les personnes qui ont causé le dommage intentionnellement ou par négligence grave.
 
-Art. 26 La CCAP établit chaque année le bilan technique de ses opérations,
-ainsi qu’un rapport détaillé sur celles-ci, sa situation financière et la nature de
-ses placements.
+# CHAPITRE 4 Assurés et prestations
 
-Placements
-
-Art. 27 La CCAP administre sa fortune de manière à garantir la sécurité des
-placements, un rendement raisonnable, une répartition appropriée des risques
-5
-
-961.1
-et la couverture des besoins prévisibles de liquidités, tout en veillant à préserver
-l’équilibre des investissements dans les différentes régions du canton et en étant
-attentif aux principes de développement durable.
+## Section 1: Les assurés
 
-CHAPITRE 6
-Mesures d’exécution
-Subrogation
+###### Art. 22 Assurés individuels
 
-Art. 28 La CCAP peut exiger de celui qui demande des prestations de
-survivants ou d’invalidité qu’il lui cède ses droits envers le tiers responsable du
-dommage jusqu’à concurrence du montant de ses prestations.
+<sup>1</sup> Peuvent s’assurer auprès de la CCAP:
 
-Droit supplétif
+- a) les personnes physiques domiciliées dans le canton ou;
+- b) les personnes d’origine neuchâteloise ou;
+- c) les personnes exerçant une activité lucrative dans le canton ou;
+- d) d’autres personnes à titre exceptionnel.
 
-Art. 29 La loi fédérale sur le contrat d'assurance (LCA)4), la loi sur la
-prévoyance professionnelle vieillesse, survivants et invalidité (LPP)5) et le code
-fédéral des obligations (CO)6) sont applicables pour tout ce qui n'est pas prévu
-par la présente loi ou son règlement d'exécution, par les conditions générales
-d’assurance, par la police et ses avenants.
+<sup>2</sup> Toute personne titulaire d’une police d’assurance qui ne remplit plus l’un des critères de l’alinéa 1 peut rester assurée.
 
-Restitution de
-prestations
+###### Art. 23 Assurés collectifs
 
-Art. 30 1Les prestations indûment touchées doivent être restituées dans les
-limites des articles 62 et ss CO.
-2
+<sup>1</sup> Les collectivités, les associations, les indépendants et les personnes morales ayant leur siège ou une succursale dans le canton peuvent assurer leur personnel ou leurs membres auprès de la CCAP.
 
-Des intérêts sont dus lorsque des prestations ont été obtenues de manière
-abusive.
-L’intéressé peut être libéré de tout ou partie de la restitution due en vertu de
-l’alinéa premier, lorsqu’il était de bonne foi et serait mis dans une situation
-difficile.
-3
+<sup>2</sup> Les effets de l’assurance peuvent être étendus au personnel de sièges situés dans d’autres cantons.
 
-4
+<sup>3</sup> D’autres collectivités, associations, indépendants ou personnes morales peuvent assurer, à titre exceptionnel, leur personnel ou leurs membres auprès de la CCAP.
 
-Les dispositions de la loi sur la prévoyance professionnelle vieillesse,
-survivants et invalidité (LPP) sont réservées.
+<sup>4</sup> L’assurance peut être conclue directement par une institution de prévoyance en faveur du personnel.
 
-CHAPITRE 7
-Voies de droit
-Section 1: En général
-Réclamation
+## Section 2: Prestations
 
-Art. 31 1Tout assuré ou ayant droit peut déposer une réclamation contre une
-communication de la CCAP portant sur ses droits et ses obligations.
-2
+###### Art. 24 Activités
 
-La réclamation doit être écrite, brièvement motivée et adressée à la CCAP dans
-les 30 jours dès la notification de la communication.
-Après examen de la réclamation, la CCAP notifie à l’intéressé une décision
-motivée qui indique les voies et délai de recours prévus à l’article 32.
-3
+<sup>1</sup> La CCAP pratique l’assurance sur la vie à savoir, l’assurance de capitaux, l’assurance de rentes ainsi que les assurances complémentaires.
 
-4
+<sup>2</sup> Elle déploie également des activités dans le cadre de la prévoyance professionnelle vieillesse, survivants et invalidité.
 
-A défaut de réclamation ou de recours, la décision est exécutoire au sens de
-l’article 80 de la loi fédérale sur la poursuite pour dettes et faillite, du 11 avril
-18897).
-Recours
+###### Art. 25 Contrats-types et conditions générales
 
-4)
-5)
-6)
-7)
+Les formes d’assurance pratiquées par la CCAP font l’objet de contrats-types et de conditions générales.
 
-6
+# CHAPITRE 5 Bilan technique, rapport annuel et placements
 
-RS 221.229.1
-RS 831.40
-RS 220
-RS 281.1
+###### Art. 26 Bilan technique et rapport annuel
 
-961.1
-Art. 328) 1Tout assuré ou ayant droit peut interjeter recours auprès du Tribunal
-cantonal contre les décisions portant sur ses droits et ses obligations.
-2
+La CCAP établit chaque année le bilan technique de ses opérations, ainsi qu’un rapport détaillé sur celles-ci, sa situation financière et la nature de ses placements.
 
-Le recours doit être adressé par écrit dans les 30 jours à compter de la
-notification de la décision attaquée.
-3
+###### Art. 27 Placements
 
-La procédure est régie par la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19799).
+La CCAP administre sa fortune de manière à garantir la sécurité des placements, un rendement raisonnable, une répartition appropriée des risques et la couverture des besoins prévisibles de liquidités, tout en veillant à préserver l’équilibre des investissements dans les différentes régions du canton et en étant attentif aux principes de développement durable.
 
-Section 2: En matière de prévoyance professionnelle
-Action
+# CHAPITRE 6 Mesures d’exécution
 
-Art. 33 Le Tribunal cantonal connaît en instance unique, conformément aux
-articles 58 ss LPJA, des contestations relevant de la prévoyance
-professionnelle.
+###### Art. 28 Subrogation
 
-CHAPITRE 8
-Dispositions finales
-Abrogation
+La CCAP peut exiger de celui qui demande des prestations de survivants ou d’invalidité qu’il lui cède ses droits envers le tiers responsable du dommage jusqu’à concurrence du montant de ses prestations.
 
-Art. 34 La loi sur la Caisse cantonale d'assurance populaire, du 21 avril
-194910), est abrogée.
+###### Art. 29 Droit supplétif
 
-Entrée en vigueur
+La loi fédérale sur le contrat d'assurance (LCA)[^5], la loi sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^6] et le code fédéral des obligations (CO)[^7] sont applicables pour tout ce qui n'est pas prévu par la présente loi ou son règlement d'exécution, par les conditions générales d’assurance, par la police et ses avenants.
 
-Art. 35 La présente loi entre en vigueur le 1er janvier 2010.
+###### Art. 30 Restitution de prestations
 
-Disposition
-transitoire
+<sup>1</sup> Les prestations indûment touchées doivent être restituées dans les limites des articles 62 et ss CO.
 
-Art. 35a11) Durant la période du 1er janvier 2026 au 31 décembre 2029, les
+<sup>2</sup> Des intérêts sont dus lorsque des prestations ont été obtenues de manière abusive.
 
-Référendum,
-promulgation et
-exécution
+<sup>3</sup> L’intéressé peut être libéré de tout ou partie de la restitution due en vertu de l’alinéa premier, lorsqu’il était de bonne foi et serait mis dans une situation difficile.
 
-Art. 36
+<sup>4</sup> Les dispositions de la loi sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP) sont réservées.
 
-articles 10, alinéa 2, dernière phrase, et 13, alinéa 2, dernière phrase, ne sont
-pas applicables aux membres en place lors de l’entrée en vigueur de ces
-dispositions.
-1
+# CHAPITRE 7 Voies de droit
 
-La présente loi est soumise au référendum facultatif.
+## Section 1: En général
 
-2
+###### Art. 31 Réclamation
 
-Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+<sup>1</sup> Tout assuré ou ayant droit peut déposer une réclamation contre une communication de la CCAP portant sur ses droits et ses obligations.
+
+<sup>2</sup> La réclamation doit être écrite, brièvement motivée et adressée à la CCAP dans les 30 jours dès la notification de la communication.
+
+<sup>3</sup> Après examen de la réclamation, la CCAP notifie à l’intéressé une décision motivée qui indique les voies et délai de recours prévus à l’article 32.
+
+<sup>4</sup> A défaut de réclamation ou de recours, la décision est exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et faillite, du 11 avril 1889[^8].
+
+###### Art. 32[^9] Recours
+
+<sup>1</sup> Tout assuré ou ayant droit peut interjeter recours auprès du Tribunal cantonal contre les décisions portant sur ses droits et ses obligations.
+
+<sup>2</sup> Le recours doit être adressé par écrit dans les 30 jours à compter de la notification de la décision attaquée.
+
+<sup>3</sup> La procédure est régie par la loi sur la procédure administrative (LPA), du 18 mars 2025[^10].
+
+## Section 2: En matière de prévoyance professionnelle
+
+###### Art. 33 Action
+
+Le Tribunal cantonal connaît en instance unique, conformément aux articles 86 ss LPA, des contestations relevant de la prévoyance professionnelle.
+
+# CHAPITRE 8 Dispositions finales
+
+###### Art. 34 Abrogation
+
+La loi sur la Caisse cantonale d'assurance populaire, du 21 avril 1949[^11], est abrogée.
+
+###### Art. 35 Entrée en vigueur
+
+La présente loi entre en vigueur le 1<sup>er</sup> janvier 2010.
+
+###### Art. 35a[^12] Disposition transitoire
+
+Durant la période du 1<sup>er</sup> janvier 2026 au 31 décembre 2029, les articles 10, alinéa 2, dernière phrase, et 13, alinéa 2, dernière phrase, ne sont pas applicables aux membres en place lors de l’entrée en vigueur de ces dispositions.
+
+###### Art. 36 Référendum, promulgation et exécution
+
+<sup>1</sup> La présente loi est soumise au référendum facultatif.
+
+<sup>2</sup> Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d'Etat le 14 octobre 2009.
 
-8)
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-RSN 152.130
-10) RLN II 186
-11) Introduit par L du 18 février 2025 (FO 2025 N° 10) avec effet au 1 er mai 2025
-9)
-
-7
+[^1]: FO 2009 No 36
+[^2]: RSN 101
+[^3]: Teneur selon L du 18 février 2025 (FO 2025 N° 10) avec effet au 1<sup>er</sup> mai 2025
+[^4]: Teneur selon L du 18 février 2025 (FO 2025 N° 10) avec effet au 1<sup>er</sup> mai 2025
+[^5]: RS 221.229.1
+[^6]: RS 831.40
+[^7]: RS 220
+[^8]: RS 281.1
+[^9]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+[^10]: RSN 152.130
+[^11]: RLN II 186
+[^12]: Introduit par L du 18 février 2025 (FO 2025 N° 10) avec effet au 1<sup>er</sup> mai 2025
