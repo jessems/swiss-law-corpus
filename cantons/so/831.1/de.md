@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "831.1"
 title: "Sozialgesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249401/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257451/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16393"
 format: "pdf"
 ---
 
 831.1
 Sozialgesetz (SG)
-Vom 31. Januar 2007 (Stand 1. Januar 2025)
+Vom 31. Januar 2007 (Stand 1. Januar 2026)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 124 Absatz 2 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG) vom 16. Dezember 20051), Artikel 80 des Asylgesetzes (AsylG)
@@ -1988,9 +1988,10 @@ Voraussetzungen zur Ausrichtung von Vorschüssen nicht mehr erfüllt sind.
 § 99
 Inkasso in Bevorschussungsfällen
 1
-Die Bevorschussungs- und Inkassostelle treibt die bevorschussten Unterhaltsbeiträge beim Unterhaltsschuldner oder der Unterhaltsschuldnerin ein.
+Die zuständige Fachstelle gemäss § 104 Absatz 1bis treibt die bevorschussten
+Unterhaltsbeiträge beim Unterhaltsschuldner oder der Unterhaltsschuldnerin ein.*
 2
-Die Bevorschussungs- und Inkassostelle schöpft alle rechtlichen Möglichkeiten aus und erwirkt Zahlungen, indem sie insbesondere:
+Sie schöpft alle rechtlichen Möglichkeiten aus und erwirkt Zahlungen, indem sie insbesondere:*
 a)
 Rechtshandlungen nach dem Bundesgesetz über die Schuldbetreibung und den Konkurs 1) vornimmt;
 b)
@@ -2011,49 +2012,90 @@ tragen.
 3.5.2. Inkassohilfe
 § 100 Ziel und Zweck
 1
-Die Inkassohilfe bezweckt, den Unterhaltsanspruch des Kindes und den Unterhaltsanspruch geschiedener Ehegatten zu vollstrecken.
-§ 101 Inkassoaufträge
+Die Inkassohilfe bezweckt, Unterhaltsansprüche gemäss dem Kindesrecht,
+dem Ehe- und Scheidungsrecht nach dem ZGB3) sowie dem Bundesgesetz
+über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG) vom 18. Juni 20044) zu vollstrecken.*
+§ 100bis* Anwendbares Recht
 1
-Auf Gesuch hin führt die Bevorschussungs- und Inkassostelle in geeigneter
-Weise auch das Inkasso nicht bevorschusster Kinderalimente und anderer
-nicht einbringbarer Unterhaltsbeiträge in der Schweiz, die einer unterhaltsberechtigten Person persönlich zustehen.
-2
-Die Bevorschussungs- und Inkassostelle bearbeitet auch Gesuche vom und
-ins Ausland. Der Regierungsrat bestimmt die kantonale Verbindungsstelle.
-§ 102 Kostentragung
-1
-Die mit dem Inkassoauftrag zusammenhängenden Vollstreckungs- und
-Verfahrenskosten werden von der unterhaltsberechtigten Person getragen.
-2
-Bei Erwachsenenalimenten wird zur Deckung des Verwaltungsaufwandes
-eine Gebühr von 4% des Inkassoerfolges erhoben. In Härtefällen und aus
-Billigkeitsgründen kann die Gebühr erlassen werden.
+Die Inkassohilfe richtet sich nach den Vorschriften der Verordnung über die
+Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen (InkHV) vom 6.
+Dezember 20195). Ergänzend kommen die nachfolgenden Bestimmungen
+zur Anwendung.
+
 1)
 2)
+3)
+4)
+5)
 
 34
 
 SR 281.1.
 SR 831.40.
+SR 210.
+SR 211.231.
+SR 211.214.32.
 
 831.1
-3
-
-Die Inkassohilfe für Kinderunterhaltsbeiträge erfolgt unentgeltlich.
-
-§ 103 Einstellung des Inkassoauftrages
+§ 101 Gegenstand*
 1
-Der Inkassoauftrag wird eingestellt bei Rückzug des Inkassoauftrags und
-bei objektiver Uneinbringlichkeit, in jedem Fall aber ein Jahr nach Eingang
-der letzten Zahlung.
+Gegenstand der Inkassohilfe bilden Unterhaltsansprüche gemäss dem Kindesrecht, dem Ehe- und Scheidungsrecht nach dem ZGB1) sowie dem PartG2)
+nach Artikel 3 Absätze 1-3 InkHV3) sowie Ansprüche auf besondere Beiträge
+für nicht vorhergesehene ausserordentliche Bedürfnisse des Kindes gemäss
+Artikel 286 Absatz 3 ZGB4) und Ansprüche der unverheirateten Mutter gemäss Artikel 295 ZGB.*
 2
-Ein allfälliger Verlustschein wird der unterhaltsberechtigten Person ausgehändigt, sobald die Betreibungskosten gedeckt sind.
+Die zuständige Fachstelle bearbeitet auch Gesuche bei grenzüberschreitenden Verhältnissen.*
+§ 102 Kostentragung
+1
+…*
+2
+…*
+3
+Die Leistungen der zuständigen Fachstelle zur Inkassohilfe für Unterhaltsbeiträge für Kinder sind unentgeltlich.*
+4
+Die Leistungen der zuständigen Fachstelle zur Inkassohilfe für Unterhaltsbeiträge für andere berechtigte Personen sind in der Regel unentgeltlich.
+Verfügt die berechtigte Person über die erforderlichen Mittel, hat sie sich an
+den Kosten der Leistungen der zuständigen Fachstelle zu beteiligen.*
+5
+Die Kosten für Leistungen Dritter, namentlich Betreibungs-, Verfahrensund Übersetzungskosten, werden vom Gemeinwesen bevorschusst und sind
+von der verpflichteten Person zu tragen. Können sie von dieser nicht erhältlich gemacht werden, sind sie der berechtigten Person aufzuerlegen, wenn
+diese über die erforderlichen Mittel verfügt.*
+6
+Der Regierungsrat bestimmt die massgebenden finanziellen Verhältnisse,
+bei welchen die berechtigte Person über die erforderlichen Mittel verfügt,
+und den Umfang der Kostenbeteiligung gemäss Absatz 4 in einer Verordnung.*
+7
+In Bezug auf die Kosten der Inkassohilfe für familienrechtliche Ansprüche
+gemäss Artikel 286 Absatz 3 und Artikel 295 ZGB5) sind die Absätze 4 und 5
+dieser Bestimmung sinngemäss anwendbar.*
+§ 103* …
 § 104 Organisation der Alimentenbevorschussung und Inkassohilfe
 1
 Der Kanton gewährt im Namen der Einwohnergemeinden die Hilfeleistung.
+1bis
+Der Regierungsrat bezeichnet die für die Inkassohilfe zuständige Fachstelle gemäss Artikel 2 Absatz 2 InkHV6) sowie die fachlichen Anforderungen
+an deren Mitarbeitende in einer Verordnung.*
 2
-Die mit der Hilfeleistung beauftragte kantonale Stelle hört die kommunalen oder regionalen Sozialorgane an.
+Die mit der Hilfeleistung beauftragte Fachstelle hört die kommunalen oder
+regionalen Sozialorgane an.*
 
+1)
+2)
+3)
+4)
+5)
+6)
+
+SR 210.
+SR 211.231.
+SR 211.214.32.
+SR 210.
+SR 210.
+SR 211.214.32.
+
+35
+
+831.1
 4. Unterstützung und Hilfe in Lebens- und
 Problemlagen
 4.1. Familie, Kinder, Jugend und Alter
@@ -2080,11 +2122,8 @@ die gesunde Entwicklung bei den Kindern zu fördern.
 § 106bis* Elternbildung
 1
 Der Kanton bietet Eltern Bildungsmöglichkeiten, die sie in ihren Kompetenzen für die Familienarbeit stärken.
-
-35
-
-831.1
 § 106bisbis* Frühe Sprachförderung
+1
 Für Kinder mit unzureichenden Deutschkenntnissen besteht spätestens ein
 Jahr vor dem obligatorischen Schuleintritt ein freiwilliges Angebot der frühen Sprachförderung. Die Einwohnergemeinden können mittels Verfügung
 Kinder mit unzureichenden Deutschkenntnissen gemäss Sprachstanderhebung spätestens im Jahr vor dem obligatorischen Schuleintrittsalter verpflichten, ein solches Angebot der frühen Sprachförderung zu besuchen.
@@ -2097,7 +2136,12 @@ b)
 die Sicherstellung eines bedarfsgerechten Angebots der frühen
 Sprachförderung, wobei die Förderung in Spielgruppen oder im Rahmen von Angeboten der familienergänzenden Kinderbetreuung zu
 erfolgen hat.
+
+36
+
+831.1
 3
+
 Verzichten die Einwohnergemeinden auf eine Verpflichtung des Besuchs
 eines Angebots der frühen Förderung, können sie von den Erziehungsberechtigen einen ihrer finanziellen Leistungsfähigkeit entsprechenden Beitrag verlangen, soweit dadurch nicht in das Existenzminimum eingegriffen
 wird. Erfolgt der Besuch eines Angebots der frühen Sprachförderung auf
@@ -2108,8 +2152,6 @@ Der Regierungsrat regelt die Einzelheiten zur Erhebung der Deutschkenntnisse in 
 Er führt nach drei Jahren seit Inkrafttreten der Bestimmungen zur frühen
 Sprachförderung eine Evaluation zu den Auswirkungen durch und erstellt
 im Anschluss einen entsprechenden Bericht.
-1
-
 § 106ter* Koordination und Weiterentwicklung*
 1
 Der Kanton koordiniert die Angebote für Familien, der frühen Förderung
@@ -2138,11 +2180,7 @@ Kindertagesstätten.
 1
 Die Einwohnergemeinden können an den öffentlichen Volksschulen im
 Rahmen der Jugendhilfe für die Schulsozialarbeit sorgen.*
-36
-
-831.1
 2
-
 Die Schulsozialarbeit
 a)
 hilft mit, soziale und kulturelle Schwierigkeiten bei der Lebensbewältigung von Schülern und Schülerinnen frühzeitig zu erkennen, zu verhindern oder zu bewältigen;
@@ -2153,6 +2191,10 @@ Die Schulsozialarbeit arbeitet mit den Kindern und Jugendlichen, Eltern
 betroffener Kinder und Jugendlichen, Lehrpersonen, schul- und jugendpsychologischen und –psychiatrischen Diensten sowie sozialen Diensten situativ
 zusammen.
 § 109* …
+
+37
+
+831.1
 § 110 Pflegekinder
 1
 Der Kanton bewilligt und beaufsichtigt die Aufnahme von unmündigen
@@ -2190,14 +2232,6 @@ haben. An Pflegefamilien oder Heime ohne Betriebs- oder Pflegeplatzbewilligung w
 6
 Für den Zugang und die Finanzierung von ausserkantonalen Angeboten
 gelten die Vorgaben gemäss § 46 Absatz 3.
-
-1)
-
-SR 211.222.238.
-
-37
-
-831.1
 § 110ter* Koordination und Beratung
 1
 Der Kanton führt eine Fachstelle für Angebote in der Familien- und Heimpflege mit dem Auftrag,
@@ -2210,6 +2244,14 @@ das Angebot zu koordinieren, zu evaluieren und gemäss Planung zu
 entwickeln.
 2
 Die Kindesschutzbehörden, Sozialregionen, Beistandspersonen und weitere berechtigte Personen vollziehen Platzierungen, die durch Betreuungszulagen finanziert sind, in Zusammenarbeit mit der Fachstelle.
+
+1)
+
+38
+
+SR 211.222.238.
+
+831.1
 § 111 Versicherung für Pflegekinder
 1
 Pflegekinder in Heim- oder Familienpflege sind angemessen gegen die Folgen von Krankheit, Unfall und Haftpflicht zu versichern.
@@ -2249,12 +2291,7 @@ Die Einwohnergemeinden legen fest, in welchem Umfang Beiträge ausgerichtet und 
 2
 Kantonale Beiträge sind subsidiär. Sofern die Voraussetzungen gegeben
 sind, richtet der Kanton aus den Erträgen staatlicher Fonds Beiträge aus.
-
-38
-
-831.1
 3
-
 Die Beiträge können einseitig oder vertraglich an Bedingungen geknüpft,
 mit Auflagen oder mit einer Leistungsvereinbarung verbunden werden.
 4.1.3. Alter
@@ -2265,7 +2302,11 @@ Kanton und Einwohnergemeinden unterstützen die spezifischen Anliegen
 § 117 Einwohnergemeinden
 1
 Die Einwohnergemeinden können eine Ansprechstelle für Altersfragen bestimmen.
+39
+
+831.1
 2
+
 Sie fördern Projekte zum Alter, zur Alterskultur und -partizipation, indem
 sie
 a)
@@ -2274,16 +2315,7 @@ b)
 Raum und Infrastruktur zur Verfügung stellen;
 c)
 Kompetenzzentren für ältere Menschen schaffen.
-§ 118 Kanton
-1
-Der Kanton führt eine Koordinationsstelle mit dem Ziel
-a)
-Gemeinden, öffentliche und private Institutionen fachlich zu beraten;
-b)
-Institutionen und Aktivitäten von älteren Menschen zu unterstützen;
-c)
-Projekte zum Alter, zur Alterskultur und -partizipation zu begleiten
-und zu fördern.
+§ 118* …
 § 119 Finanzierung
 1
 Die Einwohnergemeinden legen fest, in welchem Umfang Beiträge ausgerichtet und Raum und Infrastrukturen zur Verfügung gestellt werden.
@@ -2309,10 +2341,6 @@ berät Behörden, öffentliche und private Institutionen sowie andere
 Strukturen;
 c)
 kann Projekte fördern und unterstützen.
-
-39
-
-831.1
 § 119ter* Anlauf- und Koordinationsstelle für Religionsfragen
 1
 Der Kanton führt eine Anlauf- und Koordinationsstelle für Religionsfragen
@@ -2330,6 +2358,9 @@ berät Behörden, öffentliche und private Institutionen sowie Privatpersonen;
 c)
 kann Projekte fördern und unterstützen.
 
+40
+
+831.1
 4.2. Integration der ausländischen Bevölkerung*
 4.2.1. Allgemeines*
 § 120 Grundsätze*
@@ -2367,23 +2398,22 @@ b)*
 Projekte und Angebote zur sozialen Integration unterstützen;
 c)
 Raum und Infrastruktur zur Verfügung stellen;
-40
-
-831.1
 d)*
-e)*
-f)*
-
 auf die Partizipation der ausländischen Bevölkerung hinwirken;
+e)*
 die kommunalen und regionalen Strukturen beraten;
+f)*
 die Bevölkerung über die Integrationspolitik und über die besondere
 Situation der ausländischen Staatsangehörigen informieren.
-
 § 121bis* Erstinformation
 1
 Die Ansprechstelle für Integrationsfragen informiert alle neu aus dem Ausland zugezogenen ausländischen Staatsangehörigen über ihre Rechte und
 Pflichten, die Lebens- und Arbeitsbedingungen in der Schweiz sowie über
 die Angebote zur Integrationsförderung.
+
+41
+
+831.1
 § 121ter* Integrationsbedarf und -gespräch
 1
 Stellt die Ansprechstelle für Integrationsfragen bei der Erstinformation
@@ -2419,10 +2449,6 @@ den Weisungen des Departements.
 Bei der Beurteilung, ob ein besonderes Integrationsdefizit vorliegt, sind
 insbesondere das persönliche Verschulden, die Art und Anzahl der das Integrationsdefizit begründenden Handlungen oder Unterlassungen sowie
 deren Auswirkungen auf die Integration zu berücksichtigen.
-
-41
-
-831.1
 4.2.3. Aufgaben des Kantons*
 § 122 Anlauf- und Koordinationsstelle für Integration*
 1
@@ -2445,11 +2471,17 @@ Die Anlauf- und Koordinationsstelle für Integration*
 a)
 berät und unterstützt die Ansprechstellen für Integrationsfragen in
 Angelegenheiten der Integrationsförderung;
+42
+
+831.1
 b)
+
 unterstützt Sprach- und Integrationskurse für ausländische Staatsangehörige;
-c)
 unterstützt Institutionen und Aktivitäten von und für ausländische
 Staatsangehörige.
+
+c)
+
 § 123* …
 § 124* …
 4.2.4. Amtshilfe*
@@ -2468,15 +2500,6 @@ Die Förderung von Wohnraum für Haushalte mit geringem Einkommen sowie des Zuga
 allein erziehenden Personen, Menschen mit Behinderungen, bedürftigen älteren Menschen und Personen in Ausbildung, richtet sich nach den Bestimmungen des Bundesgesetzes über die Förderung von preisgünstigem Wohnraum2).
 § 126* …
 
-1)
-2)
-
-42
-
-SR 142.20.
-SR 842.
-
-831.1
 4.4. Arbeitslosenhilfe und Arbeitsvermittlung
 § 127
 
@@ -2496,6 +2519,15 @@ c)
 Kosten für die Arbeitsvermittlung und Kosten und Entschädigungen
 aus arbeitsmarktlichen Massnahmen, welche betroffene Personen
 nicht oder nur teilweise bezahlen können, als Sozialhilfeleistung verrechnen.
+1)
+2)
+
+SR 142.20.
+SR 842.
+
+43
+
+831.1
 § 128 Private Arbeitsvermittlung und Personalverleih
 1
 Der Regierungsrat regelt die Aufsicht über die im Kanton tätigen privaten
@@ -2527,14 +2559,6 @@ Beratung übernimmt.
 Die Beratungsstellen geben andern anerkannten Beratungsstellen auf Anfrage Auskunft, ob eine Person von ihnen betreut wird. Die Auskunfts- und
 Schweigepflicht richtet sich dabei nach dem Bundesgesetz über die Hilfe an
 Opfer von Straftaten.
-
-1)
-
-SR 312.5.
-
-43
-
-831.1
 § 131 Soforthilfe und längerfristige Hilfe
 1
 Die Soforthilfe wird unmittelbar nach der Straftat oder bei akut aufbrechenden Spätfolgen unentgeltlich und zeitlich befristet geleistet. Sie umfasst Erstberatung, Notfallunterbringung, Vermittlung von spezialisierten
@@ -2552,7 +2576,15 @@ Ein Entschädigungsvorschuss wird an die Schlussentschädigung angerechnet.
 § 133 Inkasso bei der Täterschaft (Regress)
 1
 Leistet der Kanton eine Entschädigung oder Genugtuung, macht das Departement die Ansprüche des Kantons gegenüber der Täterschaft geltend.
+1)
+
+44
+
+SR 312.5.
+
+831.1
 2
+
 Der Kanton verzichtet von Amtes wegen darauf, seine Ansprüche gegenüber der Täterschaft geltend zu machen, wenn glaubhaft nachgewiesen ist,
 dass der Verzicht für deren Wiedereingliederung notwendig ist.
 § 134 Schutz und Rechte des Opfers im Strafverfahren
@@ -2587,13 +2619,6 @@ Angeboten, welche Schaden und Risiken der Sucht mindern;
 b)
 teilstationäre und stationäre Suchthilfe angeboten wird, welche
 suchtkranke Menschen behandelt und therapiert.
-1)
-
-44
-
-SR 312.0.
-
-831.1
 § 137 Kanton
 1
 Der Kanton führt eine Anlauf- und Koordinationsstelle für Suchthilfe mit
@@ -2606,7 +2631,7 @@ c)
 Projekte der Suchthilfe fachlich begleiten und zu unterstützen.
 2
 Suchtmittelabhängige Personen können nach den Bestimmungen über die
-fürsorgerische Unterbringung1) zwangshospitalisiert oder in eine geeignete
+fürsorgerische Unterbringung2) zwangshospitalisiert oder in eine geeignete
 Institution eingewiesen werden.*
 § 138 Finanzierung
 1
@@ -2614,7 +2639,18 @@ Die Einwohnergemeinden
 a)
 gewähren Subventionen an Beratungsinstitutionen, ambulante
 Dienste und Projekte, die im Rahmen der Sozialplanung eine anerkannte Suchthilfe anbieten und über eine Bewilligung des Departementes verfügen;
+
+1)
+2)
+
+SR 312.0.
+SR 210; BGS 211.1.
+
+45
+
+831.1
 b)
+
 verrechnen Kosten für den stationären Aufenthalt, welche betroffene
 Personen nicht oder nur teilweise bezahlen können, als Sozialhilfeleistung.
 
@@ -2622,14 +2658,14 @@ Personen nicht oder nur teilweise bezahlen können, als Sozialhilfeleistung.
 § 139 Ziel und Zweck
 1
 Kanton und Gemeinden sorgen dafür, dass Benachteiligungen von Menschen mit Behinderungen beseitigt oder verringert werden. Sie treffen in
-ihren Zuständigkeitsbereichen gestützt auf das Behindertengleichstellungsgesetz des Bundes2) Massnahmen, um Benachteiligungen von Menschen mit
+ihren Zuständigkeitsbereichen gestützt auf das Behindertengleichstellungsgesetz des Bundes1) Massnahmen, um Benachteiligungen von Menschen mit
 Behinderungen zu verringern oder zu beseitigen.
 2
 Kanton und Gemeinden ermöglichen, dass erwachsene Menschen mit einer Behinderung in privaten und öffentlich-rechtlichen Institutionen und
 Heimen diejenigen Leistungen erhalten, die ihrer besonderen Situation angepasst sind.
 § 140 Früherfassung und Sonderschulung für Kinder und Jugendliche
 1
-Das Volksschulgesetz3) regelt die Massnahmen für die Schulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen
+Das Volksschulgesetz2) regelt die Massnahmen für die Schulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen
 mit Behinderungen sowie die Früherfassung von vorschulpflichtigen Kindern.
 § 141
 
@@ -2639,22 +2675,9 @@ Der Kanton sichert Menschen mit Behinderungen in Ergänzung der nach §
 9 vorbehaltenen Leistungen mit Betreuungszulagen den Besuch und Aufenthalt in geschützten Werkstätten, Wohnheimen und Tagesstätten.
 2
 Die Betreuungszulagen für Menschen mit Behinderungen sind keine Sozialhilfeleistungen.
-
-1)
-2)
-3)
-
-SR 210; BGS 211.1.
-SR 151.3.
-BGS 413.111.
-
-45
-
-831.1
 3
-
 Als Menschen mit Behinderung gelten Personen, deren Behinderung nach
-der Invalidenversicherungsgesetzgebung1) des Bundes einen Leistungsanspruch begründet sowie Personen im Rentenalter der AHV, die im Zeitpunkt
+der Invalidenversicherungsgesetzgebung3) des Bundes einen Leistungsanspruch begründet sowie Personen im Rentenalter der AHV, die im Zeitpunkt
 des Heimeintritts einen Anspruch auf eine Rente der Invalidenversicherung
 gehabt haben.
 § 141bis* Alternative Wohnformen
@@ -2670,7 +2693,19 @@ a)
 Projektbeiträge leistet;
 b)
 Dienstleistungen vergünstigt;
+1)
+2)
+3)
+
+46
+
+SR 151.3.
+BGS 413.111.
+SR 831.20.
+
+831.1
 c)
+
 Raum und Infrastruktur zur Verfügung stellt.
 
 4.8. Pflege
@@ -2711,13 +2746,6 @@ e)
 weitere Dienst- und Sachleistungen.
 3
 Auf die Basisdienste hat Anspruch, wer in seiner Selbsthilfe oder Autonomie eingeschränkt ist oder medizinisch behandelt werden muss.
-1)
-
-46
-
-SR 831.20.
-
-831.1
 § 143bis* Teilstationäre Dienste: Tagesstätten
 1
 Die Einwohnergemeinden sichern in ihrer Selbsthilfe oder Autonomie eingeschränkten Personen ab 65 Jahren mit Wohnsitz im Kanton Solothurn, die
@@ -2736,7 +2764,11 @@ Tagesstätten im Kanton Solothurn erhalten bei effektiver Nutzung ihres
 Angebotes durch Personen gemäss § 143bis Abs. 1 pro Tag oder Nacht einen
 Betreuungsbeitrag. Es kann pro bewilligtem Tages- oder Nachtplatz immer
 nur ein Beitrag auf 24 Stunden in Rechnung gestellt werden.
+47
+
+831.1
 2
+
 An Tagesstätten ohne Betriebsbewilligung werden keine Betreuungsbeiträge ausgerichtet.
 3
 Der Regierungsrat legt den Betreuungsbeitrag nach Anhörung der Einwohnergemeinden fest und stuft diesen in der Höhe nach folgenden Personenkategorien ab:
@@ -2769,9 +2801,6 @@ Die Betreuungszulagen für Menschen in Pflegeheimen sind Sozialhilfeleistungen
 3
 Als Pflegeheime gelten Institutionen, für den dauernden Aufenthalt von
 pflegebedürftigen Personen, deren Pflege und Betreuung nicht von der Invalidenversicherung oder vom Kanton gestützt auf § 141 mitfinanziert werden.
-47
-
-831.1
 § 144bis* Regelung der Finanzierung der häuslichen Pflege
 Die verrechenbaren Kosten der häuslichen Pflege setzen sich zusammen
 aus:
@@ -2789,7 +2818,17 @@ Patientenbeteiligung der versicherten Person von höchstens 20%
 nach Artikel 25a Absatz 5 KVG 1);
 c)*
 Pflegekostenbeiträgen als Restfinanzierung der Einwohnergemeinden am zivilrechtlichen Wohnsitz der versicherten Person.
+1
+
+1)
+
+48
+
+SR 832.10.
+
+831.1
 3
+
 Die Patientenbeteiligung von Kindern und Jugendlichen bis zum vollendeten 18. Altersjahr wird von der Einwohnergemeinde am zivilrechtlichen
 Wohnsitz der versicherten Person getragen.
 4
@@ -2800,7 +2839,7 @@ geltenden Leistungskatalog.*
 Die Beiträge der Einwohnergemeinden an ambulante Dienstleister mit
 Grundversorgungsauftrag berechnen sich pro Leistung nach der Formel
 "vereinbarte Taxe abzüglich Krankenkassenbeitrag und durchschnittliche
-Patientenbeteiligung". Darin sind auch die Pflegekostenbeiträge gemäss Artikel 25a KVG2) eingeschlossen.*
+Patientenbeteiligung". Darin sind auch die Pflegekostenbeiträge gemäss Artikel 25a KVG1) eingeschlossen.*
 6
 Die Pflegekostenbeiträge an ambulante Dienstleister ohne Grundversorgungsauftrag berechnen sich analog Absatz 5 mit einer Kürzung auf den
 Rechnungsbetrag um maximal 40%.*
@@ -2809,8 +2848,6 @@ Erbringt ein ambulanter Dienstleister für eine Person während eines Aufenthalt
 von der Einwohnergemeinde derjenige Pflegekostenbeitrag zu leisten, der
 für den ambulanten Dienstleister am Aufenthaltsort von der öffentlichen
 Hand übernommen würde.*
-1
-
 § 144ter* Regelung der Restfinanzierung der Pflegeleistungen für die stationäre Pflege nach Artikel 25a KVG
 1
 Die verrechenbaren Kosten der stationären Heimpflege setzen sich zusammen aus:
@@ -2821,18 +2858,7 @@ Betreuungskosten;
 c)
 Pflegekosten (Krankenversicherungsbeitrag, Patientenbeteiligung,
 Pflegekostenbeitrag der Einwohnergemeinden).
-
-1)
-2)
-
-48
-
-SR 832.10.
-SR 832.10.
-
-831.1
 2
-
 Die Pflegekosten setzen sich zusammen aus:
 a)
 Beiträgen der Krankenversicherung im Rahmen von 40-60%;
@@ -2850,7 +2876,16 @@ geltenden Kostenansätze angewendet.
 Der Regierungsrat legt bei der stationären Pflege die jeweiligen Anteile
 der Patientenbeteiligung, der Pflegekosten und der Betreuungskosten
 fest.*
+
+1)
+
+SR 832.10.
+
+49
+
+831.1
 2
+
 Der Regierungsrat legt bei der häuslichen Pflege Höchsttaxen für Leistungen der Grundversorgung, die Patientenbeteiligung, den Taxzuschlag für
 die Ausbildungspflicht und die Wegkosten sowie den Prozentsatz der Kürzung gemäss § 144bis Absatz 6 fest.*
 3
@@ -2881,9 +2916,6 @@ ausserhalb des zivilrechtlichen Wohnsitzes offenzulegen haben.*
 Die Einwohnergemeinden vergüten dem Kanton die Vollzugsaufwendungen im ambulanten Bereich in Abhängigkeit der Anzahl Personen, die ambulante Pflegeleistungen bezogen haben, und im stationären Bereich nach
 der Einwohnerzahl.*
 
-49
-
-831.1
 4.9. Bestattung
 § 145 Ziel und Zweck
 1
@@ -2905,13 +2937,20 @@ a)
 ein Arzt oder eine Ärztin den Tod festgestellt hat;
 b)
 nach dem Hinschied mindestens 48 Stunden verstrichen sind.
+
+50
+
+831.1
+2bis
+
+Eine würdige Bestattung wird auch bei Totgeburten und Fehlgeburten
+gewährleistet.*
 3
 Eine Exhumierung erdbestatteter Personen ist von einem Organ der Einwohnergemeinde zu bewilligen.
 4.10 Budget- und Schuldenberatung*
 § 146bis* Ziel und Zweck
-Die Einwohnergemeinden fördern bei der Bevölkerung den verantwortungsbewussten Umgang mit Geld.
 1
-
+Die Einwohnergemeinden fördern bei der Bevölkerung den verantwortungsbewussten Umgang mit Geld.
 § 146ter* Prävention und Beratung
 1
 Sie unterstützen geeignete Angebote zur Schuldenprävention.
@@ -2933,10 +2972,6 @@ persönliche Selbständigkeit und unterstützt die berufliche und gesellschaftli
 Vorbehalten bleiben die einschränkenden Bestimmungen dieses Gesetzes
 über asyl- und schutzsuchende Personen ohne Aufenthaltsbewilligung, über
 vorläufig aufgenommene Personen sowie über Personen mit einem rechtskräftigen Nichteintretensentscheid.
-
-50
-
-831.1
 § 148 Individualisierung und Gegenleistung
 1
 Sozialhilfe wird auf der Basis einer individuellen Zielvereinbarung (Hilfeplan) gewährt und berücksichtigt angemessen die persönlichen Verhältnisse.
@@ -2955,7 +2990,12 @@ Beratungsstellen aufzusuchen und sich notwendigen Behandlungen
 zu unterziehen;
 e)*
 die Geldleistung für einen bestimmten Zweck zu verwenden;
+
+51
+
+831.1
 f)*
+
 sich einer ärztlichen oder einer zahnärztlichen Untersuchung zu unterziehen, wobei die Einwohnergemeinde eine entsprechende Gesundheitsfachperson bezeichnen kann und die Untersuchung folgenden Zwecken dient:
 1.
 Abklärung der Fähigkeit der hilfesuchenden Person, eine bestimmte Auflage zu erfüllen,
@@ -2987,11 +3027,7 @@ sowie Verhaltensauffälligkeit*
 1
 Massnahmen des Kindes- und Erwachsenenschutzes sowie Betreuungsmassnahmen und Heimaufenthalte von verhaltensauffälligen Menschen
 ohne IV-Anspruch gelten unter Vorbehalt der Spezialgesetzgebung als Sozialhilfeleistung, unabhängig davon, ob sie vom Kanton oder den Einwohnergemeinden finanziert werden.*
-51
-
-831.1
 2
-
 Die Kosten für den Strafvollzug und strafrechtliche Massnahmen werden
 vom Kanton getragen.
 § 152 Richtlinien für die Bemessung
@@ -3002,6 +3038,10 @@ den Richtlinien der Schweizerischen Konferenz für öffentliche Sozialhilfe
 2
 Der Regierungsrat kann Ausnahmen von der generellen Anwendbarkeit
 der SKOS-Richtlinien festlegen.
+
+52
+
+831.1
 § 153 Abtretung von Ansprüchen und Sicherstellung
 1
 Geldleistungen sind davon abhängig zu machen, dass die hilfesuchende
@@ -3034,10 +3074,6 @@ im Verhältnis zu den Einwohnerzahlen für eine gleichmässige Verteilung
 3
 Die Einwohnergemeinden betreuen und unterstützen asyl- und schutzsuchende Personen, soweit diese ihren Unterhalt nicht eigenständig bestreiten
 können.
-
-52
-
-831.1
 § 156
 
 Sozialhilfeleistungen an asyl- und schutzsuchende Personen ohne
@@ -3054,6 +3090,13 @@ Sozialhilfeleistungen an schutzsuchende Personen mit Aufenthaltsbewilligung und 
 Die Sozialhilfe an schutzsuchende Personen mit Aufenthaltsbewilligung
 sowie an Flüchtlinge wird nach den Bestimmungen über die Sozialhilfe gewährt.
 
+1)
+
+SR 142.31.
+
+53
+
+831.1
 5.4. Leistungen an Personen mit illegalem Aufenthalt
 § 158 Illegaler Aufenthalt
 1
@@ -3065,7 +3108,7 @@ Die Notlage muss glaubwürdig nachgewiesen werden.
 6. Rechtsschutz
 § 159 Rechtsmittel im Allgemeinen
 1
-Der Rechtsschutz richtet sich nach dem Gesetz über die Gerichtsorganisation2) und dem Verwaltungsrechtspflegegesetz3), sofern nicht Bundesrecht
+Der Rechtsschutz richtet sich nach dem Gesetz über die Gerichtsorganisation1) und dem Verwaltungsrechtspflegegesetz2), sofern nicht Bundesrecht
 anwendbar ist oder dieses Gesetz nichts anderes bestimmt.
 2
 Gegen erstinstanzliche Verfügungen der Behörden der Einwohnergemeinden und der Sozialregionen kann innert zehn Tagen beim Departement Beschwerde geführt werden.
@@ -3077,32 +3120,32 @@ Gegen erstinstanzliche Verfügungen von Dritten, denen Entscheidkompetenz übert
 1
 Gegen Verfügungen der Sozialversicherungsträger, die gestützt auf das
 Sozialversicherungsrecht des Bundes und das ELG ergehen, kann nach den
-Vorschriften des Bundesgesetzes über den allgemeinen Teil des Sozialversicherungsrechts (ATSG)4) und der Spezialgesetzgebung des Bundes ein
+Vorschriften des Bundesgesetzes über den allgemeinen Teil des Sozialversicherungsrechts (ATSG)3) und der Spezialgesetzgebung des Bundes ein
 Rechtsmittel erhoben werden; davon ausgenommen sind prozess- und verfahrensleitende Verfügungen.
+2
+Auf Verfügungen der Sozialversicherungsträger über die Kinderzulagen
+nach kantonalem Recht, Verfügungen über Ergänzungsleistungen für einkommensschwache Familien und über die Prämienverbilligungen nach KVG
+sind die Bestimmungen des ATSG4) sinngemäss anwendbar.*
+3
+Gegen Einspracheentscheide und verfahrensleitende Verfügungen der Sozialversicherungsträger kann beim Versicherungsgericht Beschwerde geführt werden.
+
 1)
 2)
 3)
 4)
 
-SR 142.31.
+54
+
 BGS 125.12.
 BGS 124.11.
 SR 830.1.
-
-53
+SR 830.1.
 
 831.1
-2
-
-Auf Verfügungen der Sozialversicherungsträger über die Kinderzulagen
-nach kantonalem Recht, Verfügungen über Ergänzungsleistungen für einkommensschwache Familien und über die Prämienverbilligungen nach KVG
-sind die Bestimmungen des ATSG1) sinngemäss anwendbar.*
-3
-Gegen Einspracheentscheide und verfahrensleitende Verfügungen der Sozialversicherungsträger kann beim Versicherungsgericht Beschwerde geführt werden.
 § 161 Schiedsgerichte
 1
 Der Kantonsrat setzt die Schiedsgerichte für Streitigkeiten nach Artikel 26
-IVG2) Artikel 89 KVG3), Artikel 57 UVG 4) und Artikel 27 MVG 5) ein. Er bezeichnet für alle Schiedsgerichte einen gemeinsamen Obmann und ein gemeinsames Sekretariat. Er bestimmt das Verfahren und die Organisation.
+IVG1) Artikel 89 KVG2), Artikel 57 UVG 3) und Artikel 27 MVG 4) ein. Er bezeichnet für alle Schiedsgerichte einen gemeinsamen Obmann und ein gemeinsames Sekretariat. Er bestimmt das Verfahren und die Organisation.
 § 162* …
 § 163* …
 
@@ -3116,7 +3159,7 @@ Geldleistungen, die trotz festgelegter Bedingungen und Auflagen und
 nach Mahnung zweckwidrig verwendet werden, sind zurückzuerstatten.
 2bis
 Personen, die in ungerechtfertigter Weise Geldleistungen erhalten haben, sind zur Rückerstattung der Bereicherung verpflichtet. Die Artikel 62
-Absatz 2 und Artikel 63-66 des Obligationenrechts6) sind sinngemäss anwendbar.*
+Absatz 2 und Artikel 63-66 des Obligationenrechts5) sind sinngemäss anwendbar.*
 2ter
 Unrechtmässig bezogene Geldleistungen der Sozialhilfe und unrechtmässig bezogene Ergänzungsleistungen für einkommensschwache Familien gemäss den Absätzen 1 und 2*
 a)*
@@ -3128,28 +3171,9 @@ können bei laufender Unterstützung zeitlich befristet mit dieser verrechnet we
 1.
 bei Geldleistungen der Sozialhilfe der Verrechnungsbetrag
 30 Prozent des Grundbedarfs nicht überschreiten darf,
-
-1)
-2)
-3)
-4)
-5)
-6)
-
-54
-
-SR 830.1.
-SR 831.20.
-SR 832.10.
-SR 832.20.
-SR 833.1.
-SR 220.
-
-831.1
 2.
-
 bei Ergänzungsleistungen für einkommensschwache Familien
-der Verrechnungsbetrag 20 Prozent des allgemeinen Lebensbedarfs gemäss Artikel 10 Absatz 1 Buchstabe a ELG1) nicht
+der Verrechnungsbetrag 20 Prozent des allgemeinen Lebensbedarfs gemäss Artikel 10 Absatz 1 Buchstabe a ELG6) nicht
 überschreiten darf.
 2quater
 Der Kanton klärt periodisch die Voraussetzungen der Rückerstattung
@@ -3158,7 +3182,25 @@ a)
 Abschluss einer Vereinbarung über die Rückerstattung und deren Modalitäten;
 b)
 Erlass einer Rückerstattungsverfügung.
+1)
+2)
+3)
+4)
+5)
+6)
+
+SR 831.20.
+SR 832.10.
+SR 832.20.
+SR 833.1.
+SR 220.
+SR 831.30.
+
+55
+
+831.1
 2quinquies
+
 Im Bereich der kommunal getragenen Sozialhilfe sind die Einwohnergemeinden für die periodische Prüfung der Voraussetzungen der Rückerstattung und die Durchführung des Rückerstattungsverfahrens zuständig.
 Das Vorgehen richtet sich nach Absatz 2quater.*
 3
@@ -3197,13 +3239,6 @@ und private oder öffentliche Institutionen zulasten der Einwohnergemeinden beau
 3
 Verweigert eine Einwohnergemeinde die rechtzeitige notwendige individuelle Not-, Notfall-, Soforthilfe oder allgemeine Hilfeleistung, sorgt das Departement zulasten der Einwohnergemeinde für die erforderliche Hilfe.
 
-1)
-
-SR 831.30.
-
-55
-
-831.1
 § 168bis* Ausgleichszahlung bei Aus- und Weiterbildungsverpflichtung*
 Erfüllt ein gemäss § 22bis zur Aus- und Weiterbildung verpflichteter Betrieb
 die festgelegte Aus- und Weiterbildungsleistung nicht, hat er eine Ausgleichszahlung an den vom Departement oder von der gemäss § 22ter mit
@@ -3216,12 +3251,16 @@ und erbrachter Aus- und Weiterbildungsleistung einen Toleranzwert von
 höchstens 10 % nicht überschreitet.*
 2
 …*
+1
+
+56
+
+831.1
 3
+
 Übertrifft ein Betrieb gemäss Absatz 1 die festgelegte Aus- und Weiterbildungsleistung, erhält er einen Beitrag aus dem Ausgleichsfonds.*
 4
 Überschüsse im Ausgleichsfonds können für die Finanzierung von Massnahmen und Projekten zugunsten der nicht-universitären Gesundheitsberufe im Kanton Solothurn eingesetzt werden.*
-1
-
 § 169 Zuweisung zu einer Sozialregion
 1
 Erbringen Einwohnergemeinden fünf Jahre nach Inkrafttreten dieses Gesetzes die zugewiesenen Aufgaben der Sozialhilfe, der interinstitutionellen
@@ -3255,14 +3294,8 @@ die Auskunftspflicht verletzt, indem er wissentlich unwahre Auskunft
 erteilt oder die Auskunft verweigert;
 g)
 sich einer von der zuständigen Stelle angeordneten Kontrolle widersetzt oder diese auf andere Weise verunmöglicht;
-
-56
-
-831.1
 h)
-
 die vorgeschriebenen Formulare absichtlich nicht oder nicht wahrheitsgetreu ausfüllt.
-
 § 171 Strafbestimmungen nach Bundesrecht
 1
 Die Strafbestimmungen des Bundesrechtes bleiben vorbehalten, insbesondere die mit einer höheren Strafe bedrohten Verbrechen oder Vergehen des
@@ -3273,13 +3306,21 @@ des Bundes.
 § 172
 1
 …*
+1)
 
 Verteilschlüssel Ergänzungsleistungen
 
+SR 311.0.
+
+57
+
+831.1
 § 172bis* Befristete Bestimmungen
-1
 Die §§ 22bis Absatz 1 Satz 2 und 22quater gelten bis zum Ausserkrafttreten des
-EG Ausbildungsfördergesetz Pflege2).
+EG Ausbildungsfördergesetz Pflege1).
+
+1
+
 § 173 Sozialverordnung
 1
 Der Regierungsrat regelt den Vollzug in einer Sozialverordnung. Er erlässt
@@ -3296,19 +3337,29 @@ Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben,
 insbesondere
 a)
 das Gesetz über die Aufgabenreform "soziale Sicherheit" Kanton und
-Einwohnergemeinden3);
+Einwohnergemeinden2);
 b)
-die Verordnung zum Bundesgesetz über die Krankenversicherung4);
+die Verordnung zum Bundesgesetz über die Krankenversicherung3);
 c)
 das Einführungsgesetz zu den Bundesgesetzen über die Alters- und
 Hinterlassenenversicherung und über die Invalidenversicherung (EG
-AHV/IV - SO) 5);
+AHV/IV - SO) 4);
 d)
-das Gesetz über die Ergänzungsleistungen zur Alters- und Hinterlassenen- und Invalidenversicherung6);
+das Gesetz über die Ergänzungsleistungen zur Alters- und Hinterlassenen- und Invalidenversicherung5);
 e)
-die Verordnung zur Einführung des Opferhilfegesetzes7)
+die Verordnung zur Einführung des Opferhilfegesetzes6)
 f)
-das Kinderzulagengesetz8)
+das Kinderzulagengesetz7)
+g)
+das Gesetz über die öffentliche Sozialhilfe8);
+h)
+das Alters- und Pflegeheimgesetz 9)
+i)
+das Gesetz über Vorschüsse für den Unterhalt von Kindern (Alimentenbevorschussungsgesetz) 10);
+j)
+das Suchthilfegesetz11);
+k)
+das Gesetz über die Säuglingsfürsorge, Familienfürsorge und Schwangerschaftsberatung 12);
 
 1)
 2)
@@ -3318,8 +3369,13 @@ das Kinderzulagengesetz8)
 6)
 7)
 8)
+9)
+10)
+11)
+12)
 
-SR 311.0.
+58
+
 BGS 811.17.
 GS 94, 473 (BGS 131.81).
 GS 93, 930 (BGS 832.13).
@@ -3327,29 +3383,22 @@ GS 92, 904 (BGS 831.11).
 GS 94, 983 (BGS 831.31).
 GS 92, 730 (BGS 321.2).
 GS 88, 85 (BGS 833.11).
-
-57
+GS 91, 388 (BGS 835.221).
+GS 91, 847 (BGS 838.11).
+GS 88, 461 (BGS 212.222).
+GS 92, 895 (BGS 835.41).
+GS 89, 628 (BGS 835.31).
 
 831.1
-das Gesetz über die öffentliche Sozialhilfe1);
-das Alters- und Pflegeheimgesetz 2)
-das Gesetz über Vorschüsse für den Unterhalt von Kindern (Alimentenbevorschussungsgesetz) 3);
-j)
-das Suchthilfegesetz4);
-k)
-das Gesetz über die Säuglingsfürsorge, Familienfürsorge und Schwangerschaftsberatung 5);
 l)
+
 das Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum
 Bundesgesetz über die Arbeitsvermittlung und den Personalverleih
-(EG AVIG/AVG) 6).
+(EG AVIG/AVG) 1).
 2
 Die Bestimmungen des Gesetzes über heilpädagogische Institutionen
-(HIG) 7) werden aufgehoben, mit Ausnahme der Bestimmungen über die
+(HIG) 2) werden aufgehoben, mit Ausnahme der Bestimmungen über die
 Früherfassung, die Sonderschulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen.
-g)
-h)
-i)
-
 § 177 Inkrafttreten
 1
 Das Gesetz tritt auf einen vom Regierungsrat zu bestimmenden Zeitpunkt
@@ -3371,36 +3420,26 @@ rückwirkend auf den Tag des Inkrafttretens dieses Gesetzes.
 1
 Einwohnergemeinden und ambulante Dienstleister müssen innert dreier
 Jahre ab Inkrafttreten der Gesetzesbestimmungen auf die in § 144 ff. verankerte Subjektfinanzierung umgestellt haben.
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-58
-
-GS 91, 388 (BGS 835.221).
-GS 91, 847 (BGS 838.11).
-GS 88, 461 (BGS 212.222).
-GS 92, 895 (BGS 835.41).
-GS 89, 628 (BGS 835.31).
-GS 99, 260 (BGS 834.11).
-GS 85, 197 (BGS 837.11).
-
-831.1
 2
-
 Während der Übergangsfrist gibt der Regierungsrat für die Höchsttaxen
 betreffend die Leistungen für die Grundversorgung nur eine unverbindliche
 Empfehlung ab. Diese ist jedoch für die Berechnung der Pflegekostenbeiträge an ambulante Dienstleister ohne Grundversorgungsauftrag unter Berücksichtigung einer Kürzung um 40% gemäss § 144bis Absatz 6 verbindlich,
 so lange in der einzelnen Einwohnergemeinde noch keine Umstellung auf
 die Subjektfinanzierung erfolgt ist.
+
 § 181* Übergangsbestimmung zu den Änderungen vom 31. August 2021
 1
 Einwohnergemeinden müssen innert zweier Jahre ab Inkrafttreten der Paragraphen 146bis und 146ter die nötigen Angebote der Prävention und Beratung aufgebaut haben.
+
+1)
+2)
+
+GS 99, 260 (BGS 834.11).
+GS 85, 197 (BGS 837.11).
+
+59
+
+831.1
 § 182* Übergangsbestimmung zu den Änderungen vom 8. November
 2023
 1
@@ -3418,7 +3457,7 @@ Die Referendumsfrist ist am 12. Oktober 2007 unbenutzt abgelaufen.
 § 55 Absatz 4 tritt am 1. Januar 2009 in Kraft.
 Publiziert im Amtsblatt vom 19. Oktober 2007.
 
-59
+60
 
 831.1
 * Änderungstabelle - Nach Beschluss
@@ -3581,8 +3620,6 @@ b), 5.
 § 162
 § 163
 
-60
-
 Änderung
 eingefügt
 geändert
@@ -3644,6 +3681,8 @@ aufgehoben
 -
 
 -
+
+61
 
 831.1
 Beschluss
@@ -3749,14 +3788,14 @@ Inkrafttreten
 30.10.2012
 30.10.2012
 30.10.2012
-30.10.2012
 
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
+
+62
 
 Element
 § 22 Abs. 2, f)
@@ -3811,7 +3850,6 @@ Ingress
 § 39 Abs. 2, a)
 § 39 Abs. 2, b)
 § 39 Abs. 2, d)
-§ 42 Abs. 1bis
 
 Änderung
 geändert
@@ -3909,9 +3947,7 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
-GS 2012, 75
 GS 2012, 75
 GS 2012, 75
 GS 2012, 75
@@ -3924,11 +3960,10 @@ GS 2012, 8
 GS 2012, 8
 GS 2012, 75
 GS 2012, 75
-
-61
 
 831.1
 Beschluss
+30.10.2012
 30.10.2012
 30.10.2012
 30.10.2012
@@ -3942,6 +3977,7 @@ Beschluss
 24.06.2014
 
 Inkrafttreten
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -4036,9 +4072,8 @@ Inkrafttreten
 
 01.01.2019
 
-62
-
 Element
+§ 42 Abs. 1bis
 § 42 Abs. 2, b)
 § 42 Abs. 2, c)
 § 71 Abs. 1
@@ -4064,6 +4099,7 @@ Titel 3.3.2.
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4074,6 +4110,7 @@ geändert
 geändert
 
 GS Fundstelle
+GS 2012, 75
 GS 2012, 75
 GS 2012, 75
 GS 2012, 75
@@ -4110,8 +4147,7 @@ eingefügt
 eingefügt
 § 22ter
 eingefügt
-bis
-§ 144 Abs. 1, geändert
+§ 144bis Abs. 1, geändert
 a)
 § 159 Abs. 4
 eingefügt
@@ -4132,10 +4168,10 @@ c)
 eingefügt
 § 144bis Abs. 5
 eingefügt
-bis
-§ 144 Abs. 6
+§ 144bis Abs. 6
 eingefügt
-§ 144bis Abs. 7
+bis
+§ 144 Abs. 7
 eingefügt
 § 144quater Abs. geändert
 1
@@ -4174,6 +4210,8 @@ GS 2018, 11
 GS 2018, 11
 GS 2018, 11
 GS 2018, 11
+
+63
 
 831.1
 Beschluss
@@ -4278,7 +4316,6 @@ Inkrafttreten
 11.09.2019
 11.09.2019
 11.09.2019
-11.09.2019
 
 01.01.2020
 01.01.2020
@@ -4286,7 +4323,8 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
+
+64
 
 Element
 § 144quater Abs.
@@ -4335,7 +4373,8 @@ geändert
 eingefügt
 § 110ter
 eingefügt
-§ 141bis
+bis
+§ 141
 eingefügt
 § 141ter
 eingefügt
@@ -4358,8 +4397,7 @@ eingefügt
 § 14 Abs. 1, c)
 eingefügt
 § 14 Abs. 1, d) eingefügt
-bis
-§ 14 Abs. 1
+§ 14 Abs. 1bis
 eingefügt
 § 14 Abs. 1ter
 eingefügt
@@ -4387,8 +4425,6 @@ geändert
 § 148 Abs. 2, f) eingefügt
 § 150 Abs. 3
 geändert
-§ 153 Abs. 2
-aufgehoben
 
 GS Fundstelle
 GS 2018, 11
@@ -4440,12 +4476,10 @@ GS 2019, 33
 GS 2019, 33
 GS 2019, 33
 GS 2019, 33
-GS 2019, 33
-
-63
 
 831.1
 Beschluss
+11.09.2019
 11.09.2019
 11.09.2019
 11.09.2019
@@ -4456,8 +4490,10 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2020
 
 Element
+§ 153 Abs. 2
 § 164 Abs. 1
 § 164 Abs. 2bis
 § 164 Abs. 2ter
@@ -4608,12 +4644,14 @@ Titel 4.1.2.
 § 114
 
 Änderung
+aufgehoben
 geändert
 eingefügt
 eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2019, 33
 GS 2019, 33
 GS 2019, 33
 GS 2019, 33
@@ -4700,24 +4738,24 @@ GS 2021, 36
 
 ter
 
-64
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
 
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
+65
 
 831.1
 Beschluss
@@ -4826,11 +4864,11 @@ Inkrafttreten
 
 15.05.2024
 15.05.2024
-15.05.2024
 
 01.07.2024
 01.07.2024
-01.07.2024
+
+66
 
 Element
 § 114 Abs. 1
@@ -4884,7 +4922,6 @@ d)
 1bis
 § 168bis Abs. 2
 § 168bis Abs. 3
-§ 168bis Abs. 4
 
 Änderung
 geändert
@@ -4986,9 +5023,7 @@ GS 2024, 13
 
 aufgehoben
 eingefügt
-eingefügt
 
-GS 2024, 13
 GS 2024, 13
 GS 2024, 13
 
@@ -4997,16 +5032,16 @@ GS 2023, 51
 
 GS 2024, 13
 GS 2024, 13
-
-65
 
 831.1
 Beschluss
+15.05.2024
 15.05.2024
 25.06.2024
 25.06.2024
 
 Inkrafttreten
+01.07.2024
 01.07.2024
 01.01.2025
 01.01.2025
@@ -5040,6 +5075,7 @@ Inkrafttreten
 01.01.2025
 
 Element
+§ 168bis Abs. 4
 § 172bis
 Ingress
 § 2 Abs. 1, d),
@@ -5133,6 +5169,8 @@ Titel 4.2.3.
 25.06.2024
 25.06.2024
 25.06.2024
+07.05.2025
+03.09.2025
 
 01.01.2025
 01.01.2025
@@ -5146,6 +5184,8 @@ Titel 4.2.3.
 01.01.2025
 01.01.2025
 01.01.2025
+01.01.2026
+01.01.2026
 
 § 122 Abs. 1
 § 122 Abs. 1, a)
@@ -5159,15 +5199,17 @@ Titel 4.2.3.
 § 124
 Titel 4.2.4.
 § 124bis
-
-66
+§ 146 Abs. 2bis
+§ 99 Abs. 1
 
 Änderung
+eingefügt
 eingefügt
 geändert
 geändert
 
 GS Fundstelle
+GS 2024, 13
 GS 2024, 13
 GS 2024, 17
 GS 2024, 17
@@ -5219,6 +5261,8 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
+geändert
 
 GS 2024, 17
 GS 2024, 18
@@ -5264,6 +5308,112 @@ GS 2024, 17
 GS 2024, 17
 GS 2024, 17
 GS 2024, 17
+GS 2025, 15
+GS 2025, 34
+
+67
+
+831.1
+Beschluss
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+
+Inkrafttreten
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+Element
+§ 99 Abs. 2
+§ 100 Abs. 1
+§ 100bis
+§ 101
+
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+§ 101 Abs. 1
+§ 101 Abs. 2
+§ 102 Abs. 1
+§ 102 Abs. 2
+§ 102 Abs. 3
+§ 102 Abs. 4
+§ 102 Abs. 5
+§ 102 Abs. 6
+§ 102 Abs. 7
+§ 103
+§ 104 Abs. 1bis
+§ 104 Abs. 2
+§ 118
+
+68
+
+Änderung
+geändert
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+
+GS Fundstelle
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 31
 
 831.1
 * Änderungstabelle - Nach Artikel
@@ -5531,7 +5681,7 @@ GS 2018, 34
 GS 2011, 21
 GS 2011, 21
 
-67
+69
 
 831.1
 Element
@@ -5794,7 +5944,7 @@ geändert
 geändert
 geändert
 
-68
+70
 
 GS 2012, 75
 GS 2012, 75
@@ -6064,7 +6214,7 @@ GS 2012, 75
 GS 2012, 75
 -
 
-69
+71
 
 831.1
 Element
@@ -6187,11 +6337,11 @@ GS 2016, 24
 § 91 Abs. 2
 § 93 Abs. 2
 § 93 Abs. 3
-Titel 4.1.1.
-§ 105 Abs. 1
-§ 105 Abs. 1
-§ 105 Abs. 2
-§ 106
+§ 99 Abs. 1
+§ 99 Abs. 2
+§ 100 Abs. 1
+§ 100bis
+§ 101
 
 24.06.2014
 28.06.2016
@@ -6203,11 +6353,11 @@ Titel 4.1.1.
 09.11.2011
 27.06.2007
 27.06.2007
-31.08.2021
-31.08.2021
-08.11.2023
-08.11.2023
-31.08.2021
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
 
 01.01.2015
 01.01.2018
@@ -6219,11 +6369,163 @@ Titel 4.1.1.
 01.01.2012
 15.10.2007
 15.10.2007
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+§ 101 Abs. 1
+§ 101 Abs. 2
+§ 102 Abs. 1
+§ 102 Abs. 2
+§ 102 Abs. 3
+§ 102 Abs. 4
+§ 102 Abs. 5
+§ 102 Abs. 6
+§ 102 Abs. 7
+§ 103
+§ 104 Abs. 1bis
+§ 104 Abs. 2
+Titel 4.1.1.
+
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+31.08.2021
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.01.2022
+
+eingefügt
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+
+72
+
+GS 2014, 26
+GS 2016, 24
+GS 2023, 36
+GS 2023, 36
+GS 2020, 5
+GS 2011, 30
+GS 2011, 30
+GS 2011, 30
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2025, 34
+GS 2021, 36
+
+831.1
+Element
+§ 105 Abs. 1
+§ 105 Abs. 1
+§ 105 Abs. 2
+§ 106
+
+Beschluss
+31.08.2021
+08.11.2023
+08.11.2023
+31.08.2021
+
+Inkrafttreten
 01.01.2022
 01.08.2024
 01.08.2024
 01.01.2022
+
+GS Fundstelle
+GS 2021, 36
+GS 2023, 51
+GS 2023, 51
+GS 2021, 36
+
+01.08.2024
+01.08.2024
+
+Änderung
+geändert
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
 
 § 106 Abs. 1
 § 106 Abs. 1, a)
@@ -6255,74 +6557,6 @@ Titel 4.1.1.
 § 106ter Abs. 1
 § 106ter Abs. 1,
 a)
-
-08.11.2023
-08.11.2023
-
-01.08.2024
-01.08.2024
-
-eingefügt
-geändert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-
-70
-
-GS 2014, 26
-GS 2016, 24
-GS 2023, 36
-GS 2023, 36
-GS 2020, 5
-GS 2011, 30
-GS 2011, 30
-GS 2011, 30
-GS 2021, 36
-GS 2021, 36
-GS 2023, 51
-GS 2023, 51
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2023, 51
-GS 2021, 36
-GS 2023, 51
-GS 2023, 51
-GS 2023, 51
-
-831.1
-Element
 § 106ter Abs. 1,
 b)
 § 106ter Abs. 1,
@@ -6341,16 +6575,14 @@ Titel 4.1.2.
 § 112
 § 113
 
-Beschluss
+08.11.2023
+08.11.2023
 08.11.2023
 
-Inkrafttreten
 01.08.2024
 
-Änderung
 geändert
 
-GS Fundstelle
 GS 2023, 51
 
 08.11.2023
@@ -6429,6 +6661,7 @@ GS 2021, 36
 § 114 Abs. 1
 § 114 Abs. 1, e)
 § 114 Abs. 1, f)
+§ 118
 Titel 4.1bis
 § 119bis
 § 119ter
@@ -6439,6 +6672,7 @@ Titel 4.2.1.
 31.08.2021
 31.08.2021
 31.08.2021
+03.09.2025
 25.06.2024
 25.06.2024
 25.06.2024
@@ -6449,6 +6683,7 @@ Titel 4.2.1.
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2026
 01.01.2025
 01.01.2025
 01.01.2025
@@ -6457,6 +6692,76 @@ Titel 4.2.1.
 01.01.2025
 
 § 120 Abs. 1
+
+25.06.2024
+
+01.01.2025
+
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2023, 51
+GS 2021, 36
+GS 2023, 51
+GS 2023, 51
+GS 2023, 51
+
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2021, 36
+GS 2025, 31
+GS 2024, 17
+GS 2024, 17
+GS 2024, 17
+GS 2024, 17
+GS 2024, 17
+GS 2024, 17
+GS 2024, 17
+
+73
+
+831.1
+Element
 § 120 Abs. 1, a)
 § 120 Abs. 1, b)
 § 120 Abs. 1bis
@@ -6464,7 +6769,7 @@ Titel 4.2.1.
 Titel 4.2.2.
 § 121
 
-25.06.2024
+Beschluss
 25.06.2024
 25.06.2024
 25.06.2024
@@ -6472,7 +6777,7 @@ Titel 4.2.2.
 25.06.2024
 25.06.2024
 
-01.01.2025
+Inkrafttreten
 01.01.2025
 01.01.2025
 01.01.2025
@@ -6491,124 +6796,32 @@ Titel 4.2.2.
 § 121quater
 § 121quinquies
 Titel 4.2.3.
-
-25.06.2024
-25.06.2024
-25.06.2024
-25.06.2024
-25.06.2024
-25.06.2024
-25.06.2024
-25.06.2024
-25.06.2024
-25.06.2024
-25.06.2024
-
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2021, 36
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-GS 2024, 17
-
-71
-
-831.1
-Element
 § 122
 
-Beschluss
+25.06.2024
+25.06.2024
+25.06.2024
+25.06.2024
+25.06.2024
+25.06.2024
+25.06.2024
+25.06.2024
+25.06.2024
+25.06.2024
+25.06.2024
 25.06.2024
 
-Inkrafttreten
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2025
 
 § 122 Abs. 1
@@ -6644,24 +6857,6 @@ c)
 § 144bis Abs. 4
 § 144bis Abs. 5
 § 144bis Abs. 6
-§ 144bis Abs. 7
-§ 144ter
-§ 144quater
-§ 144quater Abs.
-1
-§ 144quater Abs.
-2
-§ 144quater Abs.
-3
-§ 144quater Abs.
-4
-§ 144quater Abs.
-5
-§ 144quinquies
-§ 144quinquies
-Abs. 1
-§ 144quinquies
-Abs. 4
 
 25.06.2024
 26.01.2022
@@ -6686,9 +6881,14 @@ Abs. 4
 09.11.2011
 05.07.2017
 
-72
+74
 
 GS Fundstelle
+GS 2024, 17
+GS 2024, 17
+GS 2024, 17
+GS 2024, 17
+GS 2024, 17
 GS 2024, 17
 
 01.01.2025
@@ -6715,6 +6915,24 @@ GS 2024, 17
 01.01.2018
 
 Änderung
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 Sachüberschrift
 geändert
 geändert
@@ -6771,87 +6989,31 @@ GS 2018, 11
 08.05.2018
 08.05.2018
 08.05.2018
-08.05.2018
-09.11.2011
-09.11.2011
-08.05.2018
 
 01.01.2019
 01.01.2019
-01.01.2019
-01.01.2019
-01.01.2012
-01.01.2012
 01.01.2019
 
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
 
 GS 2018, 11
 GS 2018, 11
 GS 2018, 11
-GS 2018, 11
-GS 2011, 29
-GS 2011, 29
-GS 2018, 11
 
-08.05.2018
-
-01.01.2019
-
-geändert
-
-GS 2018, 11
-
-08.05.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018, 11
-
-08.05.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018, 11
-
-08.05.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018, 11
-
-08.05.2018
-06.09.2023
-
-01.01.2019
-01.01.2024
-
-eingefügt
-geändert
-
-GS 2018, 11
-GS 2023, 36
-
-06.09.2023
-
-01.01.2024
-
-geändert
-
-GS 2023, 36
-
+GS 2024, 17
+GS 2024, 17
+GS 2024, 17
+GS 2024, 17
+GS 2024, 17
+GS 2024, 17
+GS 2024, 17
+GS 2024, 17
+GS 2024, 17
+GS 2024, 17
+GS 2024, 17
+GS 2024, 17
 GS 2024, 17
 GS 2022, 3
 GS 2024, 17
@@ -6876,8 +7038,27 @@ GS 2017, 35
 
 831.1
 Element
+§ 144bis Abs. 7
+§ 144ter
+§ 144quater
+§ 144quater Abs.
+1
+§ 144quater Abs.
+2
+§ 144quater Abs.
+3
+§ 144quater Abs.
+4
+§ 144quater Abs.
+5
+§ 144quinquies
+§ 144quinquies
+Abs. 1
+§ 144quinquies
+Abs. 4
 § 144quinquies
 Abs. 5
+§ 146 Abs. 2bis
 Titel 4.10
 § 146bis
 § 146ter
@@ -6888,17 +7069,90 @@ Titel 4.10
 § 151
 
 Beschluss
-06.09.2023
+08.05.2018
+09.11.2011
+09.11.2011
+08.05.2018
 
 Inkrafttreten
-01.01.2024
+01.01.2019
+01.01.2012
+01.01.2012
+01.01.2019
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
 geändert
 
 GS Fundstelle
+GS 2018, 11
+GS 2011, 29
+GS 2011, 29
+GS 2018, 11
+
+08.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018, 11
+
+08.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018, 11
+
+08.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018, 11
+
+08.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018, 11
+
+08.05.2018
+06.09.2023
+
+01.01.2019
+01.01.2024
+
+eingefügt
+geändert
+
+GS 2018, 11
 GS 2023, 36
 
+06.09.2023
+
+01.01.2024
+
+geändert
+
+GS 2023, 36
+
+06.09.2023
+
+01.01.2024
+
+geändert
+
+GS 2023, 36
+
+07.05.2025
 31.08.2021
 31.08.2021
 31.08.2021
@@ -6908,6 +7162,7 @@ GS 2023, 36
 11.09.2019
 25.01.2012
 
+01.01.2026
 01.01.2022
 01.01.2022
 01.01.2022
@@ -6917,6 +7172,7 @@ GS 2023, 36
 01.01.2020
 01.01.2013
 
+GS 2025, 15
 GS 2021, 36
 GS 2021, 36
 GS 2021, 36
@@ -6979,6 +7235,7 @@ a)
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -7009,13 +7266,6 @@ eingefügt
 
 GS 2019, 33
 
-§ 164 Abs.
-2quinquies
-§ 164 Abs. 4
-§ 164 Abs. 5
-§ 168bis
-§ 168bis
-
 11.09.2019
 
 01.01.2020
@@ -7027,17 +7277,52 @@ GS 2019, 33
 11.09.2019
 11.09.2019
 05.07.2017
-15.05.2024
 
 01.01.2020
 01.01.2020
 01.01.2018
-01.07.2024
+
+geändert
+eingefügt
+eingefügt
 
 GS 2019, 33
 GS 2019, 33
 GS 2017, 35
-GS 2024, 13
+
+GS 2012, 8
+GS 2019, 32
+GS 2019, 33
+GS 2012, 8
+GS 2019, 32
+GS 2012, 8
+GS 2017, 35
+GS 2023, 36
+GS 2012, 75
+GS 2019, 33
+GS 2019, 33
+GS 2019, 33
+GS 2023, 36
+
+ter
+
+§ 164 Abs.
+2quinquies
+§ 164 Abs. 4
+§ 164 Abs. 5
+§ 168bis
+
+75
+
+831.1
+Element
+§ 168bis
+
+Beschluss
+15.05.2024
+
+Inkrafttreten
+01.07.2024
 
 § 168bis Abs. 1
 § 168bis Abs.
@@ -7060,19 +7345,19 @@ b), 5.
 15.05.2024
 15.05.2024
 
+76
+
+GS Fundstelle
+GS 2024, 13
+
 01.07.2024
 01.07.2024
 
-geändert
-eingefügt
-eingefügt
+Änderung
 Sachüberschrift
 geändert
 geändert
 eingefügt
-
-GS 2024, 13
-GS 2024, 13
 
 15.05.2024
 15.05.2024
@@ -7133,20 +7418,5 @@ GS 2018, 11
 GS 2021, 36
 GS 2023, 51
 
-GS 2012, 8
-GS 2019, 32
-GS 2019, 33
-GS 2012, 8
-GS 2019, 32
-GS 2012, 8
-GS 2017, 35
-GS 2023, 36
-GS 2012, 75
-GS 2019, 33
-GS 2019, 33
-GS 2019, 33
-GS 2023, 36
-
-ter
-
-73
+GS 2024, 13
+GS 2024, 13
