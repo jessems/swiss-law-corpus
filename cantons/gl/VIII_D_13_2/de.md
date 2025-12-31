@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2025-02-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/2/versions/2528/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/2/versions/2614/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7365"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Erg
 
 (Kantonale Ergänzungsleistungsverordnung, KELV)
 
-Vom 27.11.2007 (Stand 01.02.2025)
+Vom 27.11.2007 (Stand 01.01.2026)
 
 Der Regierungsrat,
 
@@ -148,7 +148,24 @@ verordnet:
 
 <sup>6</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht diesen Ansprüchen vor. \*
 
-###### Art. 14–15 \* … \*
+###### Art. 14 \* … \*
+
+###### Art. 14a \* Kosten für direkt angestelltes Pflegepersonal und von Leistungen Familienangehöriger
+
+<sup>1</sup> Zu Hause wohnenden Bezügern mit einer Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit werden die Kosten nur für den Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitexorganisation im Sinne von Artikel 51 KVV erbracht werden kann.
+
+<sup>2</sup> Erbringen Familienangehörige derartige Pflege- und Betreuungsleistungen, werden diese nur vergütet, wenn die betreffenden Familienangehörigen:
+
+- a. nicht in der EL-Berechnung eingeschlossen sind; und
+- b. durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden.
+
+<sup>3</sup> Der Spitex-Kantonalverband Glarus legt den Umfang der Pflege und Betreuung sowie das Anforderungsprofil der Betreuungsperson im konkreten Fall fest. Wird dieser Verband nicht beigezogen oder werden dessen Vorgaben nicht eingehalten, werden die Kosten nicht vergütet.
+
+<sup>4</sup> Je Stunde werden 25 Franken vergütet. Die Kosten werden im ausgewiesenen Umfang, höchstens aber in der Höhe des Erwerbsausfalls berücksichtigt.
+
+<sup>5</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht diesen Ansprüchen vor.
+
+###### Art. 15 \* …
 
 ###### Art. 16 Kosten für Hilfe, Pflege und Betreuung von behinderten Personen in Tagesstrukturen
 
@@ -260,15 +277,15 @@ verordnet:
 
 | EL-Maxima in Franken | APGS | APG | Salem | APGN |
 |---|---|---|---|---|
-| Pension | 139.00 | 140.42 | 132.00 | 139.00 |
-| Pension Pflegeabteilung Schwanden | 148.00 |  |  |  |
-| Pension Wohngruppe Schwanden / Demenz | 158.00 |  |  |  |
+| Pension | 135.00 \* | 144.52 \* | 139.00 \* | 141.00 \* |
+| Pension Pflegeabteilung Schwanden | 153.00 \* |  |  |  |
+| Pension Wohngruppe Schwanden / Demenz | 163.00 \* |  |  |  |
 | Pension Salem Hospiz |  |  | 157.85 |  |
-| Betreuung | 36.00 | 34.66 | 36.80 | 34.30 |
+| Betreuung | 40.05 \* | 36.40 \* | 40.55 \* | 37.50 \* |
 | Betreuung Salem Hospiz |  |  | 64.80 |  |
 | Pflege |  |  |  |  |
-| Pflegestufe 1 | 3.54 | 2.84 | 1.85 | 3.58 |
-| Pflegestufe 2 | 18.95 | 16.93 | 14.05 | 19.07 |
+| Pflegestufe 1 | 3.96 \* | 4.33 \* | 3.18 \* | 3.67 \* |
+| Pflegestufe 2 | 20.16 \* | 21.25 \* | 17.92 \* | 19.32 \* |
 | ab Pflegestufe 3 | 23.00 | 23.00 | 23.00 | 23.00 |
 
 <sup>2</sup> Dabei gilt:
@@ -304,8 +321,8 @@ verordnet:
 <sup>1</sup> Die EL-Beiträge pro Stunde entsprechen den jeweiligen Restkosten, maximal jedoch:
 
 - a. Pflegeleistungen
-- b. hauswirtschaftliche Leistungen
-- c. Betreuungsleistungen
+- b. \* hauswirtschaftliche Leistungen
+- c. \* Betreuungsleistungen
 
 # A2. … \*
 
@@ -491,6 +508,27 @@ SBE X/6 414
 | 07.01.2025 | 01.02.2025 | Art. A1-1 Abs. 1a | eingefügt | SBE 2025 1 |
 | 07.01.2025 | 01.02.2025 | Art. A1-1a | aufgehoben | SBE 2025 1 |
 | 07.01.2025 | 01.02.2025 | Art. A1-3 | eingefügt | SBE 2025 1 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pension" / "APGS" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pension" / "APG" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pension" / "Salem" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pension" / "APGN" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pension Pflegeabteilung Schwanden" / "APGS" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pension Wohngruppe Schwanden / Demenz" / "APGS" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Betreuung" / "APGS" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Betreuung" / "APG" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Betreuung" / "Salem" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Betreuung" / "APGN" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 1" / "APGS" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 1" / "APG" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 1" / "Salem" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 1" / "APGN" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 2" / "APGS" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 2" / "APG" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 2" / "Salem" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 2" / "APGN" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-3 Abs. 1, b. | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-3 Abs. 1, c. | geändert | SBE 2025 44 |
+| 09.12.2025 | 01.01.2026 | Art. 14a | eingefügt | SBE 2025 48 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -566,6 +604,7 @@ SBE X/6 414
 | Art. 14 Abs. 3 | 15.11.2011 | 01.01.2012 | eingefügt | SBE XII/3 207 |
 | Art. 14 Abs. 3 | 29.10.2013 | 01.01.2014 | geändert | SBE 2013 39 |
 | Art. 14 Abs. 3 | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
+| Art. 14a | 09.12.2025 | 01.01.2026 | eingefügt | SBE 2025 48 |
 | Art. 15 | 29.10.2013 | 01.01.2014 | aufgehoben | SBE 2013 39 |
 | Art. 15 Abs. 3 | 15.11.2011 | 01.01.2012 | eingefügt | SBE XII/3 207 |
 | Art. 16 Abs. 1 | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
@@ -636,6 +675,24 @@ SBE X/6 414
 | Art. A1-1 Abs. 1, c., 3. | 03.01.2023 | 01.01.2023 | geändert | SBE 2023 02 |
 | Art. A1-1 Abs. 1, c., 4. | 01.10.2019 | 01.01.2020 | aufgehoben | SBE 2019 30 |
 | Art. A1-1 Abs. 1a | 07.01.2025 | 01.02.2025 | eingefügt | SBE 2025 1 |
+| Art. A1-1 Abs. 1a, Tabelle, "Pension" / "APGS" | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
+| Art. A1-1 Abs. 1a, Tabelle, "Pension" / "APG" | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
+| Art. A1-1 Abs. 1a, Tabelle, "Pension" / "Salem" | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
+| Art. A1-1 Abs. 1a, Tabelle, "Pension" / "APGN" | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
+| Art. A1-1 Abs. 1a, Tabelle, "Pension Pflegeabteilung Schwanden" / "APGS" | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
+| Art. A1-1 Abs. 1a, Tabelle, "Pension Wohngruppe Schwanden / Demenz" / "APGS" | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
+| Art. A1-1 Abs. 1a, Tabelle, "Betreuung" / "APGS" | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
+| Art. A1-1 Abs. 1a, Tabelle, "Betreuung" / "APG" | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
+| Art. A1-1 Abs. 1a, Tabelle, "Betreuung" / "Salem" | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
+| Art. A1-1 Abs. 1a, Tabelle, "Betreuung" / "APGN" | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
+| Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 1" / "APGS" | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
+| Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 1" / "APG" | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
+| Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 1" / "Salem" | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
+| Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 1" / "APGN" | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
+| Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 2" / "APGS" | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
+| Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 2" / "APG" | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
+| Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 2" / "Salem" | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
+| Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 2" / "APGN" | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
 | Art. A1-1 Abs. 2, 1. | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
 | Art. A1-1 Abs. 2, 1. | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
 | Art. A1-1 Abs. 2, 2. | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
@@ -656,6 +713,8 @@ SBE X/6 414
 | Art. A1-1a Abs. 2 | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
 | Art. A1-2 | 01.12.2015 | 01.01.2016 | eingefügt | SBE 2015 58 |
 | Art. A1-3 | 07.01.2025 | 01.02.2025 | eingefügt | SBE 2025 1 |
+| Art. A1-3 Abs. 1, b. | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
+| Art. A1-3 Abs. 1, c. | 11.11.2025 | 01.01.2026 | geändert | SBE 2025 44 |
 | Titel A2. | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
 | Titel A2. | 03.01.2023 | 01.01.2023 | aufgehoben | SBE 2023 02 |
 | Art. A2-1 | 03.01.2023 | 01.01.2023 | aufgehoben | SBE 2023 02 |
