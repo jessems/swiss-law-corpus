@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 440.100"
 title: "Reglement für die Gemeindebibliothek Riehen"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20440.100/versions/4419/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20440.100/versions/6693/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4919"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 440.100
 
 Reglement für die Gemeindebibliothek Riehen
 
-Vom 16. Februar 1999 (Stand 1. Mai 2018)
+Vom 16. Februar 1999 (Stand 1. Januar 2026)
 
 Der Gemeinderat Riehen,
 
@@ -41,7 +41,7 @@ beschliesst:
 
 <sup>1</sup> Der Gemeinderat wählt, auf seine eigene Amtsdauer, eine Bibliothekskommission.
 
-<sup>2</sup> Die Kommission besteht aus einem Präsidium, einem Vizepräsidium und sechs weiteren Mitgliedern. \*
+<sup>2</sup> Die Kommission besteht aus einem Präsidium, einem Vizepräsidium und mindestens fünf weiteren Mitgliedern. \*
 
 <sup>3</sup> Das Präsidium wird ex officio vom zuständigen Mitglied des Gemeinderats ausgeübt. Die Bibliotheksleitung hat das Vizepräsidium ex officio. Sie ist stimmberechtigt. \*
 
@@ -50,6 +50,8 @@ beschliesst:
 <sup>5</sup> Die Leitungen der Geschäftsstellen wohnen den Sitzungen mit beratender Stimme bei. \*
 
 <sup>6</sup> Die Kommission tritt auf Einladung des Präsidiums so oft zusammen, als es die Geschäfte erfordern, mindestens einmal jährlich. Sie ist bei Anwesenheit von fünf Mitgliedern beschlussfähig. \*
+
+<sup>7</sup> Das Sekretariat wird durch die zuständige Verwaltungsabteilung sichergestellt. \*
 
 ###### § 4 Aufgaben der Bibliothekskommission \*
 
@@ -128,6 +130,8 @@ KB 03.03.1999
 | 17.04.2018 | 01.05.2018 | § 8 Abs. 2 | aufgehoben | KB 25.04.2018 |
 | 17.04.2018 | 01.05.2018 | § 8 Abs. 3 | aufgehoben | KB 25.04.2018 |
 | 17.04.2018 | 01.05.2018 | § 9 | aufgehoben | KB 25.04.2018 |
+| 11.11.2025 | 01.01.2026 | § 3 Abs. 2 | geändert | KB 15.11.2025 |
+| 11.11.2025 | 01.01.2026 | § 3 Abs. 7 | eingefügt | KB 15.11.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -142,10 +146,12 @@ KB 03.03.1999
 | § 2 Abs. 2 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
 | § 2 Abs. 3 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
 | § 3 Abs. 2 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| § 3 Abs. 2 | 11.11.2025 | 01.01.2026 | geändert | KB 15.11.2025 |
 | § 3 Abs. 3 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
 | § 3 Abs. 4 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
 | § 3 Abs. 5 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
 | § 3 Abs. 6 | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
+| § 3 Abs. 7 | 11.11.2025 | 01.01.2026 | eingefügt | KB 15.11.2025 |
 | § 4 | 19.09.2017 | 01.10.2017 | Titel geändert | KB 27.09.2017 |
 | § 4 | 17.04.2018 | 01.05.2018 | Titel geändert | KB 25.04.2018 |
 | § 4 Abs. 1 | 19.09.2017 | 01.10.2017 | geändert | KB 27.09.2017 |
