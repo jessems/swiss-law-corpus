@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/764"
 title: "Ordinanza del 2 dicembre 2005 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell'uomo e l'aiuto umanitario (OPers-PRA)"
 short: "OPers-PRA"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2005-764-20220101-it-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2005-764-20260101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul personale impiegato per la promozione<br>della pace, il rafforz
 
 (OPers-PRA)
 
-del 2 dicembre 2005 (Stato 1° gennaio 2022)
+del 2 dicembre 2005 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -36,7 +36,7 @@ La presente ordinanza disciplina:
 
 ###### Art. 2[^9] Diritto applicabile
 
-<sup>1</sup> Oltre alle presenti disposizioni si applicano per analogia gli articoli 3, 9, 25, 27, 29–31*a*, 35, 36, 38*a*, 44, 44*a*, 51, 51*a*, 56–60, 61–63, 77, 80, 88*a*, 88*b*, 91–103*a* e 113 dell’ordinanza del 3 luglio 2001[^10] sul personale federale (OPers).[^11]
+<sup>1</sup> Oltre alle presenti disposizioni si applicano per analogia gli articoli 3, 9, 25, 27, 29–31*a*, 35, 36, 38*a*, 44, 44*a*, 51, 51*a*, 56–60, 60*b*, 61−63, 77, 80, 88*a*, 88*b*, 91–103*a* e 113 dell’ordinanza del 3 luglio 2001[^10] sul personale federale (OPers).[^11]
 
 <sup>2</sup> Se il rapporto di lavoro del personale messo a disposizione è disciplinato da un’organizzazione internazionale o da terzi, il servizio competente precisa nel contratto di lavoro il diritto applicabile.
 
@@ -56,7 +56,7 @@ I servizi competenti per decidere in qualità di datori di lavoro e assistere le
 
 - a.[^12] il Dipartimento federale degli affari esteri (DFAE) per gli impieghi civili, inclusi gli impieghi di personale di polizia, e per la parte civile degli impieghi civili-militari;
 - b. il Dipartimento federale della difesa, della protezione della popolazione e dello sport (DPPS) per gli impieghi militari e per la parte militare degli impieghi civili-militari; alla presente ordinanza non sono soggetti i militari che prestano servizio di promovimento della pace in base all’articolo 65*a* capoverso 1 della legge militare del 3 febbraio 1995;
-- c.[^13] ...
+- c.[^13] …
 - d.[^14] il Dipartimento federale delle finanze (DFF), d’intesa con il DFAE, per gli impieghi del personale dell’Ufficio federale della dogana e della sicurezza dei confini[^15].
 
 <sup>2</sup> Il DFAE coordina le questioni di politica estera connesse con gli impieghi e partecipa al trattamento delle questioni relative alla situazione internazionale e al diritto internazionale.
@@ -77,7 +77,7 @@ I seguenti uffici sono autorizzati a concludere trattati internazionali in merit
 - b. la Direzione dello sviluppo e della cooperazione del DFAE in virtù dell’articolo 21 dell’ordinanza del 12 dicembre 1977[^19] sulla cooperazione allo sviluppo e l’aiuto umanitario internazionali e dell’articolo 11 del decreto federale del 24 dicembre 1995 concernente la cooperazione con gli Stati dell’Europa dell’Est;
 - c.[^20] l’Aggruppamento Difesa e il Settore politica di sicurezza del DDPS nell’ambito dei rispettivi compiti;
 - d.[^21] l’l’Ufficio federale della dogana e della sicurezza dei confini del DFF per l’impiego del proprio personale;
-- e.[^22] ...
+- e.[^22] …
 
 # Capitolo 2: Politica del personale
 
@@ -137,7 +137,7 @@ La persona in via d’assunzione deve compilare un questionario medico. Deve sot
 
 <sup>2</sup> Il dipartimento competente assegna ogni funzione a una classe di stipendio. La valutazione delle funzioni della classe di stipendio 32 o di una classe superiore sottostà all’approvazione del DFF.[^32]
 
-<sup>3</sup> ... [^33]
+<sup>3</sup> …[^33]
 
 <sup>4</sup> Per le persone impiegate a tempo determinato e a scopo di formazione, valgono le disposizioni del DFF per i praticanti.
 
@@ -173,7 +173,7 @@ La persona in via d’assunzione deve compilare un questionario medico. Deve sot
 
 <sup>3</sup> Il dipartimento competente ne stabilisce l’ammontare previo coordinamento con gli altri dipartimenti. L’importo non deve superare i 900 franchi al mese.[^37]
 
-<sup>4</sup> ... [^38]
+<sup>4</sup> …[^38]
 
 ###### Art. 19 Indennità di rischio
 
@@ -181,7 +181,7 @@ La persona in via d’assunzione deve compilare un questionario medico. Deve sot
 
 <sup>2</sup> Il dipartimento competente ne stabilisce l’ammontare previo coordinamento con gli altri dipartimenti. L’importo non deve sperare i 900 franchi al mese.[^39]
 
-<sup>3</sup> ... [^40]
+<sup>3</sup> …[^40]
 
 ###### Art. 20[^41] Indennità versate da terzi
 
@@ -255,7 +255,7 @@ Il personale ha diritto al massimo a:
 
 - a. due giorni lavorativi per fare e disfare i bagagli, sia all’inizio che al termine dell’impiego;
 - b.[^53] un giorno lavorativo per il proprio matrimonio, compreso il matrimonio civile, o per la registrazione dell’unione domestica;
-- c.[^54] dieci giorni lavorativi per la nascita di un figlio proprio (congedo parternità) oppure di quello del partner registrato; questi giorni devono essere presi di seguito o singolarmente, nei dodici mesi successivi alla nascita di uno o più figli;
+- c.[^54] …
 - d.[^55] tre giorni lavorativi per organizzare la cura di familiari (coniuge, partner registrato, convivente, figli o genitori) colpiti inaspettatamente da una malattia grave o da un infortunio;
 - e.[^56] tre giorni lavorativi per il decesso di un familiare di cui alla lettera d;
 - f. fino a un giorno di lavoro per la partecipazione ai funerali di un altro parente o di terzi;
@@ -325,7 +325,7 @@ Il servizio competente può rifondere un importo massimo di 450 franchi al mese 
 
 <sup>1</sup> Durante l’impiego, possono essere indennizzati il danneggiamento, il furto o la perdita di oggetti appartenenti alla persona assunta, senza che questa ne abbia colpa alcuna, fino a un importo di 5000 franchi se i danni non sono coperti dall’assicurazione militare, da un’assicurazione privata o dalla responsabilità civile di terzi.
 
-<sup>2</sup> ...[^70]
+<sup>2</sup> …[^70]
 
 <sup>3</sup> Su richiesta il servizio competente può rifondere a chi esercita un’attività indipendente le spese comprovate derivanti dal mantenimento del proprio ufficio o studio durante il periodo d’impiego. Il servizio competente determina caso per caso il contributo mensile. Detto contributo non può superare i 6000 franchi al mese ed è concesso al massimo per un anno.[^71]
 
@@ -359,7 +359,7 @@ L’ordinanza del 24 aprile 1996[^75] sull’impiego di personale in azioni di p
 
 ###### Art. 42 Modifica del diritto vigente
 
-...[^76]
+…[^76]
 
 ###### Art. 43[^77]
 
@@ -405,76 +405,76 @@ Allegato 2
 [^2]: RS 172.010
 [^3]: RS 510.10
 [^4]: RS 974.0
-[^5]: [RU 1998 868, 2000 1915 all. n. 3. RU 2006 2387 art. 20]. Vedi ora la LF del 30 set. 2016 sulla cooperazione con gli Stati dell’Europa dell’Est (RS 974.1).
+[^5]: [RU 1998 868; 2000 1915 all. n. 3. RU 2007 2387 art. 20]
 [^6]: RS 193.9
-[^7]: Nuovo testo giusta il n. I 1 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^8]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^9]: Nuovo testo giusta il n. II 4 dell’O del 21 mag. 2008 concernente modifiche del diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal 1° lug. 2008 (RU 2008 2181).
+[^7]: Nuovo testo giusta la cifra I n. 1 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^8]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^9]: Nuovo testo giusta la cifra II n. 4 dell’O del 21 mag. 2008 concernente modifiche del diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal 1° lug. 2008 (RU 2008 2181).
 [^10]: RS 172.220.111.3
-[^11]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^12]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 15 lug. 2010 (RU 2010 2945).
-[^13]: Abrogata dal n. I dell’O del 30 giu. 2010, con effetto dal 15 lug. 2010 (RU 2010 2945).
-[^14]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^11]: Nuovo testo giusta la cifra III dell’O del 3 set. 2025, in vigore dal 1° gen. 2026 (RU 2025 569).
+[^12]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 15 lug. 2010 (RU 2010 2945).
+[^13]: Abrogata dalla cifra I dell’O del 30 giu. 2010, con effetto dal 15 lug. 2010 (RU 2010 2945).
+[^14]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
 [^15]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
 [^16]: Nuovo testo giusta l’all. n. 5 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
-[^17]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 15 lug. 2010 (RU 2010 2945).
+[^17]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 15 lug. 2010 (RU 2010 2945).
 [^18]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2021.
 [^19]: RS 974.01
-[^20]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^21]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^22]: Abrogata dal n. I dell’O del 30 giu. 2010, con effetto dal 15 lug. 2010 (RU 2010 2945).
-[^23]: Introdotto dal n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^24]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^25]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^26]: Nuovo testo giusta l’all. 7 n. II 1 dell’O del 22 nov. 2017 concernente l’obbligo di prestare servizio militare, in vigore dal 1° gen. 2018 (RU 2017 7405).
+[^20]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^21]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^22]: Abrogata dalla cifra I dell’O del 30 giu. 2010, con effetto dal 15 lug. 2010 (RU 2010 2945).
+[^23]: Introdotto dalla cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^24]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^25]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^26]: Nuovo testo giusta l’all. 7 cifra II n. 1 dell’O del 22 nov. 2017 concernente l’obbligo di prestare servizio militare, in vigore dal 1° gen. 2018 (RU 2017 7405).
 [^27]: RS 512.21
-[^28]: Abrogato dall’all. 8 n. II 3 dell’O del 22 nov. 2017 sulla protezione dei dati personali del personale federale, con effetto dal 1° gen. 2018 (RU 2017 7271).
+[^28]: Abrogato dall’all. 8 cifra II n. 3 dell’O del 22 nov. 2017 sulla protezione dei dati personali del personale federale, con effetto dal 1° gen. 2018 (RU 2017 7271).
 [^29]: Health & Medical Service (HMS)
-[^30]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^31]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^32]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2021 (RU 2020 3717).
-[^33]: Abrogato dal n. I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717).
-[^34]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^30]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^31]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^32]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2021 (RU 2020 3717).
+[^33]: Abrogato dalla cifra I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717).
+[^34]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
 [^35]: RS 172.220.111.3
-[^36]: Nuovo testo giusta il n. I 5 dell’O del 5 nov. 2008 concernente l’ottimizzazione del sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
-[^37]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^38]: Abrogato dal n. I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717).
-[^39]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^40]: Abrogato dal n. I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717).
-[^41]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^36]: Nuovo testo giusta la cifra I n. 5 dell’O del 5 nov. 2008 concernente l’ottimizzazione del sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
+[^37]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^38]: Abrogato dalla cifra I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717).
+[^39]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^40]: Abrogato dalla cifra I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717).
+[^41]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
 [^42]: RS 172.220.111.3
-[^43]: Nuovo testo giusta il n. II 4 dell’O del 21 mag. 2008 concernente modifiche del diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal 1° lug. 2008 (RU 2008 2181).
+[^43]: Nuovo testo giusta la cifra II n. 4 dell’O del 21 mag. 2008 concernente modifiche del diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal 1° lug. 2008 (RU 2008 2181).
 [^44]: RS 172.220.141.1
 [^45]: RS 833.1
-[^46]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^47]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^48]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^49]: Introdotto dal n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^50]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^51]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^52]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^53]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^54]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^55]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^56]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^57]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^58]: Introdotta dal n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^59]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^60]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^61]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^46]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^47]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^48]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^49]: Introdotto dalla cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^50]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^51]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^52]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^53]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^54]: Abrogata dalla cifra III dell’O del 3 set. 2025, con effetto dal 1° gen. 2026 (RU 2025 569).
+[^55]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^56]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^57]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^58]: Introdotta dalla cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^59]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^60]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^61]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
 [^62]: RS 172.220.111.31
-[^63]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^64]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^65]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^66]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^63]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^64]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^65]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^66]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
 [^67]: RS 172.220.111.3
-[^68]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^68]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
 [^69]: RS 172.220.111.343.3
-[^70]: Abrogato dal n. III 2 dell’O del 2 dic. 2016 sul personale federale, con effetto dal 1° gen. 2017 (RU 2016 4507).
-[^71]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^70]: Abrogato dalla cifra III n. 2 dell’O del 2 dic. 2016 sul personale federale, con effetto dal 1° gen. 2017 (RU 2016 4507).
+[^71]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
 [^72]: RS 170.32
 [^73]: RS 321.0
-[^74]: Abrogato dal n. I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717).
+[^74]: Abrogato dalla cifra I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717).
 [^75]: [RU 1996 1343, 1999 2449, 2001 121]
 [^76]: Le mod. possono essere consultate alla RU 2005 5607.
-[^77]: Abrogato dal n. I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717)
+[^77]: Abrogato dalla cifra I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717)
