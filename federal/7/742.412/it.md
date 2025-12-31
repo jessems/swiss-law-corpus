@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/785"
 title: "Ordinanza del 31 ottobre 2012 concernente il trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune (RSD)"
 short: "RSD"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2012-785-20250101-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2012-785-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>concernente il trasporto di merci pericolose per ferrovia<br>e tram
 
 (RSD)
 
-del 31 ottobre 2012 (Stato 1° gennaio 2025)
+del 31 ottobre 2012 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 5 capoverso 1, 20 capoverso 3 e 24 capoverso 1 della legge del 25 settembre 2015[^1] sul trasporto di merci; <br>visto l’articolo 48*a* capoverso 1 della legge del 21 marzo 1997[^2] sull’organizzazione del Governo e dell’Amministrazione,[^3]
+visti gli articoli 7 capoverso 1, 26 capoverso 3 e 31 capoverso 1 <br>della legge del 21 marzo 2025[^1] sul trasporto di merci;<br>visto l’articolo 48*a* capoverso 1 della legge del 21 marzo 1997[^2] <br>sull’organizzazione del Governo e dell’Amministrazione,[^3]
 
 ordina:
 
@@ -177,7 +177,7 @@ Le ordinanze qui appresso sono modificate come segue:
 
 [^1]: RS 742.41
 [^2]: RS 172.010
-[^3]: Nuovo testo giusta l’all. cifra II n. 6 dell’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
+[^3]: Nuovo testo giusta l’all. cifra II n. 5 dell’O del 19 nov. 2025 sul trasporto merci, in vigore dal 1° gen. 2026 (RU 2025 776).
 [^4]: RS 741.622
 [^5]: RS 0.742.403.1
 [^6]: RS 0.742.403.12

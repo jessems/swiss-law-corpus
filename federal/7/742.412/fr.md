@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/785"
 title: "Ordonnance du 31 octobre 2012 sur le transport de marchandises dangereuses par chemin de fer et par installation à câbles (RSD)"
 short: "RSD"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-785-20250101-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-785-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance <br>sur le transport de marchandises dangereuses par chemin de fer et
 
 (RSD)
 
-du 31 octobre 2012 (État le 1<sup>er</sup> janvier 2025)
+du 31 octobre 2012 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
-vu les art. 5, al. 1, 20, al. 3, et 24, al. 1, de la loi du 25 septembre 2015 sur le transport de marchandises[^1],<br>vu l’art. 48*a*, al. 1, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^2],[^3]
+vu l’art. 7, al. 1, 26, al. 3, et 31, al 1, de la loi du 21 mars 2025 <br>sur le transport de marchandises[^1]<br>vu l’art. 48*a*, al. 1, de la loi du 21 mars 1997sur l’organisation du gouvernement <br>et de l’administration[^2],[^3]
 
 arrête:
 
@@ -185,7 +185,7 @@ Les ordonnances ci-après sont modifiées comme suit:
 
 [^1]: RS 742.41
 [^2]: RS 172.010
-[^3]: Nouvelle teneur selon l’annexe ch. II 6 de l’O du 25 mai 2016 sur le transport de marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
+[^3]: Nouvelle teneur selon l’annexe ch. II 5 de l’O du 19 nov. 2025 sur le transport de marchandises, en vigueur depuis le 1er janv. 2026 (RO 2025 776).
 [^4]: RS 741.622
 [^5]: RS 0.742.403.1
 [^6]: RS 0.742.403.12
