@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "146.11"
 title: "Dienstordnung der Bildungs-, Kultur- und Sportdirektion"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/252339/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3103"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Bildungs-, Kultur- und Sportdirektion (Do BKSD)
-Vom 14. Dezember 2021 (Stand 1. Januar 2022)
+Vom 14. Dezember 2021 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und § 24 Abs. 1 des Gesetzes über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft vom 28. September 20172),
@@ -681,24 +681,27 @@ Organisation
 Die Dienststelle BMH gliedert sich in:
 a.
 die Hauptabteilung Berufsbildung;
-b.
-die Hauptabteilung Mittelschulen;
-c.
-die Hauptabteilung Hochschulen.
+b. * die Hauptabteilung Berufs- und Mittelschulen;
+c. * die Hauptabteilung Hochschulen;
+d. * die Hauptabteilung Laufbahnzentrum;
+e. * die Stabsstelle BMH.
 § 31
 Aufgaben
 1
-Die Dienststelle BMH ist zuständig für die Planung der Bildungspolitik in den
-Bereichen Berufsbildung, inklusive Berufsfachschulen, betriebliche Ausbildung,
-Laufbahn und Integration sowie Ausbildungsbeiträge, Mittelschulen und Hochschulen und verfolgt dazu die Entwicklungen auf kantonaler, eidgenössischer
-und internationaler Ebene.
+Die Dienststelle BMH ist die kantonale Behörde für den nachobligatorischen
+Bildungsbereich sowie die Berufs-, Studien- und Laufbahnberatung im
+Kanton. *
 2
-Sie vertritt die Berufsbildung, Mittelschulen sowie Hochschulen in der Öffentlichkeit und gegenüber den Behörden, setzt die Entscheide der vorgesetzten
-Behörde um und koordiniert die schulübergreifenden Geschäfte der Berufsbildung, Mittel- und Hochschulen des Kantons.
+Sie ist insbesondere zuständig für die Planung, die Entwicklung, das
+Gewährleisten, die Aufsicht, die Qualitätssicherung und die Wirtschaftlichkeit
+des Leistungsangebots im nachobligatorischen Bildungsbereich sowie in der
+Berufs-, Studien- und Laufbahnberatung im Kanton. *
 3
-Sie ist zuständig für die Koordination, Planung und Weiterentwicklung der
-Berufsbildung, Mittelschulen und Hochschulen inklusive der Allgemeinen Weiterbildung in pädagogischen, organisatorischen, personellen, qualitativen,
-administrativen und finanziellen Belangen.
+Sie vertritt die Berufsbildung, Berufs- und Mittelschulen, Hochschulen sowie
+Berufs-, Studien- und Laufbahnberatung in der Öffentlichkeit und gegenüber
+den Behörden. *
+4
+Sie übt die Aufsicht über die Gymnasien, die Berufsfachschulen und die höhere Berufsbildung aus. Zudem ist sie für allfällige Anerkennungen zuständig. *
 
 81) SGS 640
 82) SGS 641.11
@@ -720,30 +723,40 @@ GS 2021.118
 § 32
 Aufgaben
 1
-Die Hauptabteilung Berufsbildung verantwortet die von Bund und Kanton der
-Direktion übertragenen Aufgaben in den Bereichen Berufsbildung, Berufs-, Studien- und Laufbahnberatung, Berufsintegration und Ausrichtung von Ausbildungsbeiträgen.
+Die Hauptabteilung Berufsbildung ist zuständig für die kantonalen Aufgaben
+innerhalb der Verbundpartnerschaft (Bund, Kantone und Organisationen der
+Arbeitswelt) in den Bereichen Berufsbildung und Berufsintegration. Zudem ist
+sie für die Ausrichtung von Ausbildungsbeiträgen verantwortlich. *
 2
 Ihre Aufgaben ergeben sich insbesondere:
-a.
-betreffend die berufliche Grundbildung und die höhere Berufsbildung aus
-dem Bundesgesetz über die Berufsbildung (Berufsbildungsgesetz, BBG)
-vom 13. Dezember 200288) mit sämtlichen Ausführungserlassen und Rahmenlehrplänen, dem Bundesgesetz über die Weiterbildung (WeBiG) vom
-20. Juni 201489), dem Bildungsgesetz vom 6. Juni 200290), der Verordnung
-für die Berufsbildung vom 17. März 200991) und weiteren, die berufliche
+a. * für die berufliche Grundbildung und die höhere Berufsbildung aus dem
+Bundesgesetz über die Berufsbildung (Berufsbildungsgesetz, BBG) vom
+13. Dezember 200288) mit sämtlichen Ausführungserlassen und Rahmenlehrplänen, dem Bundesgesetz über die Weiterbildung (WeBiG) vom 20.
+Juni 201489), dem Bildungsgesetz vom 6. Juni 200290), der Verordnung für
+die Berufsbildung vom 17. März 200991) und weiteren, die berufliche
 Grundbildung betreffenden, kantonalen Erlassen sowie interkantonalen
-Vereinbarungen;
-b.
-betreffend die Brückenangebote und die Berufsintegration aus dem Bildungsgesetz vom 6. Juni 200292) und der Verordnung für die Berufsbildung vom 17. März 200993);
-c.
-betreffend die Ausbildungsbeiträge aus dem Gesetz über Ausbildungsbeiträge vom 5. Dezember 199494), der Verordnung zum Gesetz über Ausbildungsbeiträge vom 23. Mai 199595) sowie interkantonalen Vereinbarungen;
+Vereinbarungen.
+b. * für die Brückenangebote und die Berufsintegration aus dem Bildungsgesetz vom 6. Juni 200292) und der Verordnung für die Berufsbildung vom
+17. März 200993);
+c. * für die Ausbildungsbeiträge aus dem Gesetz über Ausbildungsbeiträge
+vom 5. Dezember 199494), der Verordnung zum Gesetz über Ausbildungsbeiträge vom 23. Mai 199595) sowie interkantonalen Vereinbarungen.
+*
 d.
-betreffend die Berufs-, Studien- und Laufbahnberatung aus dem Bundesgesetz über die Berufsbildung (Berufsbildungsgesetz, BBG) vom 13. Dezember 200296) mit sämtlichen Ausführungserlassen, dem Bildungsgesetz
-vom 6. Juni 200297), der Verordnung für die Berufsbildung vom
-17. März 200998) und weiteren kantonalen Erlassen.
+…
 3
-Der Hauptabteilung Berufsbildung sind die kantonalen Berufsfachschulen unterstellt.
+…*
 4
-Bei den Berufsfachschulen in privatrechtlicher Trägerschaft übt sie die Aufsicht aus.
+…*
+2.6.2 Hauptabteilung Berufs- und Mittelschulen *
+§ 33
+Aufgaben
+1
+Die Hauptabteilung Berufs- und Mittelschulen ist grundsätzlich zuständig für
+die kantonalen Aufgaben im Bereich der Gymnasien (Maturitätsschulen und
+Fachmittelschulen) sowie der Berufsfachschulen. *
+2
+Ihr sind die kantonalen Gymnasien sowie die kantonalen Berufsfachschulen
+unterstellt. *
 
 88) SR 412.10
 89) SR 419.1
@@ -753,9 +766,6 @@ Bei den Berufsfachschulen in privatrechtlicher Trägerschaft übt sie die Aufsic
 93) SGS 681.11
 94) SGS 365
 95) SGS 365.11
-96) SR 412.10
-97) SGS 640
-98) SGS 681.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -765,16 +775,21 @@ GS 2021.118
 
 146.11
 
-2.6.2 Hauptabteilung Mittelschulen
-§ 33
-Aufgaben
-1
-Die Hauptabteilung Mittelschulen ist zuständig für die Planung der Bildungspolitik im Bereich der Gymnasien (Maturitätsschulen und Fachmittelschulen) im
-kantonalen, eidgenössischen, und internationalen Kontext sowie für die Koordination, Planung und Weiterentwicklung der Gymnasien in pädagogischen, organisatorischen, personellen, administrativen und finanziellen Belangen.
-2
-Ihr sind die kantonalen Gymnasien unterstellt.
+Ihre Aufgaben ergeben sich insbesondere: *
+a. * für die Gymnasien aus der Verordnung über die Anerkennung von gymnasialen
+Maturitätsausweisen
+(Maturitäts-Anerkennungsverordnung,
+MAV) vom 15. Februar 199596), dem Bildungsgesetz vom 6. Juni 200297),
+der Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule) vom 13. Mai 200398) und weiteren, die Mittelschulen betreffenden,
+kantonalen Erlassen, interkantonalen Vereinbarungen und Reglementen;
+b. * für die berufliche Grundbildung und die höhere Berufsbildung aus dem
+Bundesgesetz über die Berufsbildung (Berufsbildungsgesetz, BBG) vom
+13. Dezember 200299) mit sämtlichen Ausführungserlassen und Rahmenlehrplänen, dem Bildungsgesetz vom 6. Juni 2002100), der Verordnung für
+die Berufsbildung vom 17. März 2009101) und weiteren, die berufliche
+Grundbildung betreffenden, kantonalen Erlassen sowie interkantonalen
+Vereinbarungen.
 3
-Ihre Aufgaben ergeben sich insbesondere aus der Verordnung über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV) vom 15. Februar 199599), dem Bildungsgesetz vom 6. Juni 2002100), der Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule) vom 13. Mai 2003101) und weiteren, die Mittelschulen betreffenden, kantonalen Erlassen, interkantonalen Vereinbarungen und Reglementen.
+
 2.6.3 Hauptabteilung Hochschulen
 § 34
 Aufgaben
@@ -783,24 +798,14 @@ Die Hauptabteilung Hochschulen ist zuständig für die Trägerschaftsverantwortu
 und für das Swiss Tropical and Public Health Institute sowie für die finanzielle
 Unterstützung der Stiftung Volkshochschule.
 2
-Die Hauptabteilung Hochschulen ist im Weiteren zuständig für die Allgemeine
-Weiterbildung.
-3
-Ihre Aufgaben ergeben sich insbesondere aus:
-a.
-dem Bundesgesetz über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und
--koordinationsgesetz, HFKG) vom 30. September 2011102) mit sämtlichen
-Ausführungserlassen, dem Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität
-Basel vom 27. Juni 2006103), dem Vertrag zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt und Solothurn über die Fachhochschule Nordwestschweiz (FHNW) vom 9. November 2004104), dem Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die
-gemeinsame Trägerschaft des Schweizerischen Tropen- und Public
-Health-Instituts vom 5. April 2016105) sowie weiteren interkantonalen Vereinbarungen den Hochschulbereich betreffend;
-99) SR 413.11
+…*
+
+96) SR 413.11
+97) SGS 640
+98) SGS 643.11
+99) SR 412.10
 100)SGS 640
-101)SGS 643.11
-102)SR 414.20
-103)SGS 664.1
-104)SGS 649.22
-105)SGS 665.1
+101)SGS 681.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -810,16 +815,66 @@ GS 2021.118
 
 146.11
 
+Ihre Aufgaben ergeben sich insbesondere aus:
+a. * dem Bundesgesetz über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und
+-koordinationsgesetz, HFKG) vom 30. September 2011102) mit sämtlichen
+Ausführungserlassen, dem Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität
+Basel vom 27. Juni 2006103), dem Vertrag zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt und Solothurn über die Fachhochschule Nordwestschweiz (FHNW) vom 9. November 2004104), dem Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die
+gemeinsame Trägerschaft des Schweizerischen Tropen- und Public
+Health-Instituts vom 5. April 2016105), dem Stiftungsstatut der Stiftung
+Volkshochschule und Senioren-Universität beider Basel (VHS BB) vom
+28. August 2002106) sowie weiteren interkantonalen Vereinbarungen den
+Hochschulbereich betreffend.
+b. * …
+3
+
+2.6.4 Hauptabteilung Laufbahnzentrum *
+§ 34a * Aufgaben
+1
+Die Hauptabteilung Laufbahnzentrum ist zuständig für die kantonalen Aufgaben im Bereich der Berufs-, Studien- und Laufbahnberatung sowie der Allgemeinen Weiterbildung.
+2
+Die Aufgaben ergeben sich insbesondere:
+a.
+für die Berufs-, Studien- und Laufbahnberatung aus dem Bundesgesetz
+über die Berufsbildung (Berufsbildungsgesetz, BBG) vom 13. Dezember
+2002107) mit sämtlichen Ausführungserlassen, dem Bildungsgesetz vom 6.
+Juni 2002108)), der Verordnung für die Berufsbildung vom 17. März
+2009109) und weiteren kantonalen Erlassen;
+
+102)SR 414.20
+103)SGS 664.1
+104)SGS 649.22
+105)SGS 665.1
+106)SGS 664.155
+107)SR 412.10
+108)SGS 640
+109)SGS 681.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.118
+
+18
+
+146.11
+
 b.
 
-dem Bundesgesetz über die Weiterbildung (WeBiG) vom 20. Juni 2014106)
-und dem Bundesgesetz über die Ausländerinnen und Ausländer und über
-die Integration (Ausländer- und Integrationsgesetz, AIG) vom 16. Dezember 2005107) mit ihren sämtlichen Ausführungserlassen, dem Bildungsgesetz vom 6. Juni 2002108), der Verordnung über die Allgemeine Weiterbildung Basel-Landschaft (AWeBiV BL) vom 28. November 2017109), dem
-Gesetz über die Einführung der Integrationsbestimmungen des Bundesgesetzes über die Ausländerinnen und Ausländer (Integrationsgesetz)
-vom 19. April 2007110), der Verordnung zum Integrationsgesetz (Integrationsverordnung) vom 18. Dezember 2007111) und dem Stiftungsstatut der
-Stiftung Volkshochschule und Senioren-Universität beider Basel
-(VHS BB) vom 28. August 2002112) die Allgemeine Weiterbildung betreffend.
+für die Allgemeine Weiterbildung aus dem Bundesgesetz über die Weiterbildung (WeBiG) vom 20. Juni 2014110) und dem Bundesgesetz über die
+Ausländerinnen und Ausländer und über die Integration (Ausländer- und
+Integrationsgesetz, AIG) vom 16. Dezember 2005 111) mit ihren sämtlichen
+Ausführungserlassen, dem Bildungsgesetz vom 6. Juni 2002112), der Verordnung über die Allgemeine Weiterbildung Basel-Landschaft (AWeBiV
+BL) vom 28. November 2017113), dem Gesetz über die Einführung der Integrationsbestimmungen des Bundesgesetzes über die Ausländerinnen
+und Ausländer (Integrationsgesetz) vom 19. April 2007 114) und der Verordnung zum Integrationsgesetz (Integrationsverordnung) vom 18. Dezember 2007115).
 
+2.6.5 Stabsstelle BMH *
+§ 34b * Aufgaben
+1
+Die Stabsstelle BMH ist in Zusammenarbeit mit den Hauptabteilungen zuständig für die Bereiche Finanzen, Monitoring, politische Geschäfte, Organisations- und Strategieentwicklung, Projektmanagement und Kommunikation innerhalb der BMH.
+2
+Ihre Aufgaben ergeben sich aus den für die Hauptabteilungen massgebenden
+Rechtsgrundlagen gemäss § 32 Abs. 2, § 33 Abs. 3, § 34 Abs. 3 sowie
+§ 34a Abs. 2.
 2.7 Dienststelle Sportamt
 § 35
 Organisation
@@ -834,21 +889,30 @@ Aufgaben
 1
 Das Sportamt besorgt alle Aufgaben und Geschäfte, die der Direktion auf
 dem Gebiet der Sportförderung im Allgemeinen, der Sportpolitik und der Sportentwicklung, insbesondere im Bereich des Kinder-, Jugend- und Erwachsenensports, und des Swisslos Sportfonds übertragen sind.
-2
-Seine Aufgaben ergeben sich aus dem Gesetz über die Sportförderung vom
-7. März 1991113), der Verordnung über die Sportförderung vom 9. Februar 2021114), der Verordnung über den Swisslos Sportfonds vom 21. Januar 2020115) und dem Bundesgesetz über die Förderung von Sport und Bewegung (Sportförderungsgesetz, SpoFöG) vom 17. Juni 2011116).
 
-106)SR 419.1
-107)SR 142.20
-108)SGS 640
-109)SGS 691.11
-110)SGS 114
-111)SGS 114.11
-112)SGS 664.155
-113)SGS 630
-114)SGS 630.11
-115)SGS 369.11
-116)SR 415.0
+110)SR 419.1
+111)SR 142.20
+112)SGS 640
+113)SGS 691.11
+114)SGS 114
+115)SGS 114.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.118
+
+19
+
+146.11
+
+Seine Aufgaben ergeben sich aus dem Gesetz über die Sportförderung vom
+7. März 1991116), der Verordnung über die Sportförderung vom 9. Februar 2021117), der Verordnung über den Swisslos Sportfonds vom 21. Januar 2020118) und dem Bundesgesetz über die Förderung von Sport und Bewegung (Sportförderungsgesetz, SpoFöG) vom 17. Juni 2011119).
+2
+
+116)SGS 630
+117)SGS 630.11
+118)SGS 369.11
+119)SR 415.0
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -856,7 +920,7 @@ GS 2021.118
 
 146.11
 
-18
+20
 
 Änderungstabelle - Nach Beschlussdatum
 Beschlussdatum
@@ -879,13 +943,293 @@ Erstfassung
 
 GS 2021.118
 
+18.12.2025
+
+01.01.2026
+
+§ 30 Abs. 1, Bst. b.
+
+geändert
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 30 Abs. 1, Bst. c.
+
+geändert
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 30 Abs. 1, Bst. d.
+
+eingefügt
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 30 Abs. 1, Bst. e.
+
+eingefügt
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 31 Abs. 1
+
+geändert
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 31 Abs. 2
+
+geändert
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 31 Abs. 3
+
+geändert
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 31 Abs. 4
+
+eingefügt
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 32 Abs. 1
+
+geändert
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 32 Abs. 2, Bst. a.
+
+geändert
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 32 Abs. 2, Bst. b.
+
+geändert
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 32 Abs. 2, Bst. c.
+
+geändert
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 32 Abs. 2, Bst. d.
+
+aufgehoben
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 32 Abs. 3
+
+aufgehoben
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 32 Abs. 4
+
+aufgehoben
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+Titel 2.6.2
+
+geändert
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 33 Abs. 1
+
+geändert
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 33 Abs. 2
+
+geändert
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 33 Abs. 3
+
+geändert
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 33 Abs. 3, Bst. a.
+
+eingefügt
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 33 Abs. 3, Bst. b.
+
+eingefügt
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 34 Abs. 2
+
+aufgehoben
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 34 Abs. 3, Bst. a.
+
+geändert
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 34 Abs. 3, Bst. b.
+
+aufgehoben
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+Titel 2.6.4
+
+eingefügt
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 34a
+
+eingefügt
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+Titel 2.6.5
+
+eingefügt
+
+2026.002
+
+18.12.2025
+
+01.01.2026
+
+§ 34b
+
+eingefügt
+
+2026.002
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.118
 
 146.11
 
-19
+21
 
 Änderungstabelle - Nach Paragraf
 Element
@@ -907,6 +1251,286 @@ Erlass
 Erstfassung
 
 GS 2021.118
+
+§ 30 Abs. 1, Bst. b.
+
+18.12.2025
+
+01.01.2026
+
+geändert
+
+2026.002
+
+§ 30 Abs. 1, Bst. c.
+
+18.12.2025
+
+01.01.2026
+
+geändert
+
+2026.002
+
+§ 30 Abs. 1, Bst. d.
+
+18.12.2025
+
+01.01.2026
+
+eingefügt
+
+2026.002
+
+§ 30 Abs. 1, Bst. e.
+
+18.12.2025
+
+01.01.2026
+
+eingefügt
+
+2026.002
+
+§ 31 Abs. 1
+
+18.12.2025
+
+01.01.2026
+
+geändert
+
+2026.002
+
+§ 31 Abs. 2
+
+18.12.2025
+
+01.01.2026
+
+geändert
+
+2026.002
+
+§ 31 Abs. 3
+
+18.12.2025
+
+01.01.2026
+
+geändert
+
+2026.002
+
+§ 31 Abs. 4
+
+18.12.2025
+
+01.01.2026
+
+eingefügt
+
+2026.002
+
+§ 32 Abs. 1
+
+18.12.2025
+
+01.01.2026
+
+geändert
+
+2026.002
+
+§ 32 Abs. 2, Bst. a.
+
+18.12.2025
+
+01.01.2026
+
+geändert
+
+2026.002
+
+§ 32 Abs. 2, Bst. b.
+
+18.12.2025
+
+01.01.2026
+
+geändert
+
+2026.002
+
+§ 32 Abs. 2, Bst. c.
+
+18.12.2025
+
+01.01.2026
+
+geändert
+
+2026.002
+
+§ 32 Abs. 2, Bst. d.
+
+18.12.2025
+
+01.01.2026
+
+aufgehoben
+
+2026.002
+
+§ 32 Abs. 3
+
+18.12.2025
+
+01.01.2026
+
+aufgehoben
+
+2026.002
+
+§ 32 Abs. 4
+
+18.12.2025
+
+01.01.2026
+
+aufgehoben
+
+2026.002
+
+Titel 2.6.2
+
+18.12.2025
+
+01.01.2026
+
+geändert
+
+2026.002
+
+§ 33 Abs. 1
+
+18.12.2025
+
+01.01.2026
+
+geändert
+
+2026.002
+
+§ 33 Abs. 2
+
+18.12.2025
+
+01.01.2026
+
+geändert
+
+2026.002
+
+§ 33 Abs. 3
+
+18.12.2025
+
+01.01.2026
+
+geändert
+
+2026.002
+
+§ 33 Abs. 3, Bst. a.
+
+18.12.2025
+
+01.01.2026
+
+eingefügt
+
+2026.002
+
+§ 33 Abs. 3, Bst. b.
+
+18.12.2025
+
+01.01.2026
+
+eingefügt
+
+2026.002
+
+§ 34 Abs. 2
+
+18.12.2025
+
+01.01.2026
+
+aufgehoben
+
+2026.002
+
+§ 34 Abs. 3, Bst. a.
+
+18.12.2025
+
+01.01.2026
+
+geändert
+
+2026.002
+
+§ 34 Abs. 3, Bst. b.
+
+18.12.2025
+
+01.01.2026
+
+aufgehoben
+
+2026.002
+
+Titel 2.6.4
+
+18.12.2025
+
+01.01.2026
+
+eingefügt
+
+2026.002
+
+§ 34a
+
+18.12.2025
+
+01.01.2026
+
+eingefügt
+
+2026.002
+
+Titel 2.6.5
+
+18.12.2025
+
+01.01.2026
+
+eingefügt
+
+2026.002
+
+§ 34b
+
+18.12.2025
+
+01.01.2026
+
+eingefügt
+
+2026.002
 
 * Änderungstabellen am Schluss des Erlasses
 
