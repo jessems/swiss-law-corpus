@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2025-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/832.111/versions/2032/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/832.111/versions/2035/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
-Vom 09.07.1996 (Stand 01.01.2025)
+Vom 09.07.1996 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -255,7 +255,7 @@ beschliesst:
 
 <sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
 
-# A1 Anhang 1: Durchführung der Prämienverbilligung im Jahre 2025 \*
+# A1 Anhang 1: Durchführung der Prämienverbilligung im Jahre 2026 \*
 
 ###### § A1-0.1 \* Schwellenwert für den Bezug der Steuer- und Personendaten gemäss § 14 Abs. 1 und 1<sup>bis</sup> des Dekrets
 
@@ -268,35 +268,35 @@ beschliesst:
 
 <sup>1</sup> Die anrechenbaren Prämien gemäss § 11 des Dekrets (Jahresprämien) werden für die Prämienregion 1 (Stadt Schaffhausen und Neuhausen am Rheinfall) wie folgt festgelegt: \*
 
-- a) \* Personen der Jahrgänge 1999 und älter:
-- b) \* Personen der Jahrgänge 2000–2006:
-- c) \* Kinder (Jahrgänge 2007 und jünger):
+- a) \* Personen der Jahrgänge 2000 und älter:
+- b) \* Personen der Jahrgänge 2001 – 2007:
+- c) \* Kinder (Jahrgänge 2008 und jünger):
 
 <sup>2</sup> Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden) gelten folgende Richtprämien:
 
-- a) \* Personen der Jahrgänge 1999 und älter:
-- b) \* Personen der Jahrgänge 2000–2006:
-- c) \* Kinder (Jahrgänge 2007 und jünger):
+- a) \* Personen der Jahrgänge 2000 und älter:
+- b) \* Personen der Jahrgänge 2001 – 2007:
+- c) \* Kinder (Jahrgänge 2008 und jünger):
 
-<sup>3</sup> Zur Bestimmung des anrechenbaren Einkommens im Sinne von § 12 des Dekrets wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2025 verfügbar sind. \*
+<sup>3</sup> Zur Bestimmung des anrechenbaren Einkommens im Sinne von § 12 des Dekrets wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2026 verfügbar sind. \*
 
 ###### § A1-2 \* Versand Antragsformulare
 
 <sup>1</sup> Antragsformulare sind durch die AHV-Ausgleichskasse in der Prämienregion 1 zumindest jenen direkt besteuerten Personen zuzustellen, deren anrechenbares Einkommen im Sinne von § 12 des Dekrets über den Vollzug des Krankenversicherungsgesetzes die folgenden Grenzwerte unterschreitet:
 
-- a) \* Alleinstehende Jahrgang 1999 und älter:
-- b) \* Alleinstehende Jahrgang 2000 bis 2004:
+- a) \* Alleinstehende Jahrgang 2000 und älter:
+- b) \* Alleinstehende Jahrgang 2001 bis 2005:
 - c) \* Verheiratete (gemeinsam besteuert):
-- d) \* Zuschlag pro Kind Jahrgang 2007 und jünger:
-- e) \* Zuschlag pro Kind Jahrgang 2005 / 2006:
+- d) \* Zuschlag pro Kind Jahrgang 2008 und jünger:
+- e) \* Zuschlag pro Kind Jahrgang 2006 / 2007:
 
 <sup>2</sup> Für die Prämienregion 2 gelten folgende Grenzwerte:
 
-- a) \* Alleinstehende Jahrgang 1999 und älter:
-- b) \* Alleinstehende Jahrgang 2000 bis 2004:
+- a) \* Alleinstehende Jahrgang 2000 und älter:
+- b) \* Alleinstehende Jahrgang 2001 bis 2005:
 - c) \* Verheiratete (gemeinsam besteuert):
-- d) \* Zuschlag pro Kind Jahrgang 2007 und jünger:
-- e) \* Zuschlag pro Kind Jahrgang 2005 / 2006:
+- d) \* Zuschlag pro Kind Jahrgang 2008 und jünger:
+- e) \* Zuschlag pro Kind Jahrgang 2006 / 2007:
 
 ###### § A1-3 \* Fristen
 
@@ -401,6 +401,27 @@ Abl. 1996, S. 939
 | 17.12.2024 | 01.01.2025 | § A1-3 Abs. 1, a) | geändert | 2024-12 |
 | 17.12.2024 | 01.01.2025 | § A1-3 Abs. 1, b) | geändert | 2024-12 |
 | 17.12.2024 | 01.01.2025 | § A1-3 Abs. 1, c) | geändert | 2024-12 |
+| 18.11.2025 | 01.01.2026 | Titel A1 | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-1 Abs. 1, a) | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-1 Abs. 1, b) | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-1 Abs. 1, c) | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-1 Abs. 2, a) | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-1 Abs. 2, b) | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-1 Abs. 2, c) | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-1 Abs. 3 | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-2 Abs. 1, a) | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-2 Abs. 1, b) | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-2 Abs. 1, c) | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-2 Abs. 1, d) | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-2 Abs. 1, e) | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-2 Abs. 2, a) | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-2 Abs. 2, b) | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-2 Abs. 2, c) | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-2 Abs. 2, d) | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-2 Abs. 2, e) | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-3 Abs. 1, a) | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-3 Abs. 1, b) | geändert | 2025-25 |
+| 18.11.2025 | 01.01.2026 | § A1-3 Abs. 1, c) | geändert | 2025-25 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -470,31 +491,52 @@ Abl. 1996, S. 939
 | Titel 5 | 22.05.2012 | 01.06.2012 | geändert | Abl. 2012, S. 745 |
 | Titel A1 | 12.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2187 |
 | Titel A1 | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| Titel A1 | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-0.1 | 17.12.2024 | 01.01.2025 | eingefügt | 2024-12 |
 | § A1-1 | 12.12.2023 | 01.01.2024 | totalrevidiert | Abl. 2023, S. 2187 |
 | § A1-1 Abs. 1 | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
 | § A1-1 Abs. 1, a) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-1 Abs. 1, a) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-1 Abs. 1, b) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-1 Abs. 1, b) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-1 Abs. 1, c) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-1 Abs. 1, c) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-1 Abs. 2, a) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-1 Abs. 2, a) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-1 Abs. 2, b) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-1 Abs. 2, b) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-1 Abs. 2, c) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-1 Abs. 2, c) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-1 Abs. 3 | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-1 Abs. 3 | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-2 | 12.12.2023 | 01.01.2024 | totalrevidiert | Abl. 2023, S. 2187 |
 | § A1-2 Abs. 1, a) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-2 Abs. 1, a) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-2 Abs. 1, b) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-2 Abs. 1, b) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-2 Abs. 1, c) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-2 Abs. 1, c) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-2 Abs. 1, d) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-2 Abs. 1, d) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-2 Abs. 1, e) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-2 Abs. 1, e) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-2 Abs. 2, a) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-2 Abs. 2, a) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-2 Abs. 2, b) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-2 Abs. 2, b) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-2 Abs. 2, c) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-2 Abs. 2, c) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-2 Abs. 2, d) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-2 Abs. 2, d) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-2 Abs. 2, e) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-2 Abs. 2, e) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-3 | 12.12.2023 | 01.01.2024 | totalrevidiert | Abl. 2023, S. 2187 |
 | § A1-3 Abs. 1, a) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-3 Abs. 1, a) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-3 Abs. 1, b) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-3 Abs. 1, b) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 | § A1-3 Abs. 1, c) | 17.12.2024 | 01.01.2025 | geändert | 2024-12 |
+| § A1-3 Abs. 1, c) | 18.11.2025 | 01.01.2026 | geändert | 2025-25 |
 
 [^1]: SHR 832.110.
 [^2]: SR 832.10.
