@@ -1,58 +1,34 @@
 ---
 jurisdiction: "SH"
 number: "743.110"
-title: "Beschluss über die Einführung des integralen Tarifverbundes Schaffhausen (FlexTax) und den Anschluss an den Zürcher Verkehrsverbund (Z-Pass)"
+title: "Beschluss über den Beitrag an den Ortsverkehr im Kanton Schaffhausen"
 lang: "de"
-version: "2016-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/743.110/versions/1182/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/743.110/versions/2111/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14799"
 format: "lexwork"
 ---
 
 743.110
 
-Beschluss über die Einführung des integralen Tarifverbundes Schaffhausen (FlexTax) und den Anschluss an den Zürcher Verkehrsverbund (Z-Pass)
+Beschluss über den Beitrag an den Ortsverkehr im Kanton Schaffhausen
 
-Vom 06.04.2009 (Stand 01.01.2016)
+Vom 25.08.2025 (Stand 01.01.2026)
 
-Der Kantonsrat Schaffhausen,
+###### Art. 1.
 
-beschliesst:
+<sup>1</sup> Der maximale Staatsbeitrag an die ungedeckten Betriebskosten des Ortsverkehrs wir gestützt auf Art. 9 Abs. 3 des Gesetzes über die Förderung des öffentlichen Verkehrs auf 4.5 Mio. Franken festgelegt.
 
-###### § 1
-
-<sup>1</sup> Zur Einführung des integralen Tarifverbundes Schaffhausen und dessen Verknüpfung mit dem Zürcher Verkehrsverbund wird ein jährlicher Staatsbeitrag von Fr. 300'000.00 bewilligt[^1].
-
-###### § 2
-
-<sup>1</sup> Der Staatsbeitrag an die ungedeckten Betriebskosten des Ortsverkehrs der Stadt Schaffhausen und der Gemeinde Neuhausen am Rheinfall wird gestützt auf Art. 9 Abs. 2 des Gesetzes über die Förderung des öffentlichen Verkehrs auf 18 Prozent festgelegt. \*
-
-<sup>2</sup> Vorbehalten bleibt die Zustimmung der Einwohnergemeinde Schaffhausen, die Tarifhoheit für den Ortsverkehr dem Tarifverbund Schaffhausen zu übertragen.
-
-###### § 3
-
-<sup>1</sup> Gestützt auf Art. 13 Abs. 2 des Gesetzes über die Förderung des öffentlichen Verkehrs befindet der Kantonsrat abschliessend über diesen Beschluss.
-
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten[^2].
-
-<sup>3</sup> Der Beschluss ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
-
-Abl. 2009, S. 535, S. 813
+Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 06.04.2009 | 01.01.2010 | Erlass | Erstfassung | Abl. 2009, S. 535, S. 813 |
-| 11.01.2016 | 01.01.2016 | § 2 Abs. 1 | geändert | Abl. 2016, S. 79, S. 171 |
+| 25.08.2025 | 01.01.2026 | Erlass | Erstfassung | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 06.04.2009 | 01.01.2010 | Erstfassung | Abl. 2009, S. 535, S. 813 |
-| § 2 Abs. 1 | 11.01.2016 | 01.01.2016 | geändert | Abl. 2016, S. 79, S. 171 |
-
-[^1]: Gegenstandslos geworden infolge Wegfalls der Tariferleichterungen an den Z-Pass und Finanzierung von Einnahmenausfällen in Tarifverbünden gemäss Art. 32 ARPV (SR 745.16).
-[^2]: In Kraft getreten am 1. Januar 2010 (Amtsblatt 2009, S. 813).
-[^3]: Amtsblatt 2009, S. 535.
+| Erlass | 25.08.2025 | 01.01.2026 | Erstfassung | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
