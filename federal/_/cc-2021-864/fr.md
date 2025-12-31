@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/864"
 title: "Ordonnance du 3 décembre 2021 sur l’encouragement des activités extrascolaires des enfants et des jeunes (Ordonnance sur l’encouragement de l’enfance et de la jeunesse, OEEJ)"
 short: "OEEJ"
 lang: "fr"
-version: "2022-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/864/20220826/fr/xml/fedlex-data-admin-ch-eli-cc-2021-864-20220826-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/864/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-864-20260101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur l’encouragement des activités extrascolaires <br>des enfant
 
 (Ordonnance sur l’encouragement de l’enfance et de la jeunesse, OEEJ)
 
-du 3 décembre 2021 (État le 26 août 2022)
+du 3 décembre 2021 (Etat le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -80,7 +80,7 @@ Il est chargé:
 
 <sup>3</sup> L’OFAS tient compte de l’allocation d’aides financières par d’autres autorités fédérales dans l’appréciation des demandes d’octroi d’aides financières, conformément à l’art. 12, al. 1 et 2, LSu.
 
-<sup>4</sup> …[^3]
+<sup>4</sup> Il tient compte des réserves des organismes privés dans le calcul des aides financières.[^3]
 
 ###### Art. 5 Répartition des moyens financiers relatifs aux art. 7 à 11 LEEJ
 
@@ -689,8 +689,8 @@ Définition: nombre de membres de moins de 25 ans
 | 0 à | 499 | membres | 0 point |
 |---|---|---|---|
 | 500 à | 2 999 | membres | 1 point |
-| 3 000 à | 11 999 | membres | 2 points |
-| plus de | 11 999 | membres | 3 points |
+| 3 000 à | 11 999 | membres | 2 point |
+| plus de | 11 999 | membres | 3 point |
 
 ##### B. Activité dans plusieurs régions linguistiques
 
@@ -1004,6 +1004,6 @@ Les caractéristiques spécifiques pouvant donner droit à un supplément sont l
 
 [^1]: RS 446.1
 [^2]: RS 616.1
-[^3]: Entre en vigueur le 1er janv. 2026 (art. 48, al. 2).
+[^3]: En vigueur depuis le 1er janv. 2026 (art. 48, al. 2).
 [^4]: RS 415.0
 [^5]: [RO 2012 5967]

@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/864"
 title: "Verordnung vom 3. Dezember 2021 über die Förderung der ausserschulischen Arbeit mit Kindern und Jugendlichen (Kinder- und Jugendförderungsverordnung, KJFV)"
 short: "KJFV"
 lang: "de"
-version: "2022-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/864/20220826/de/xml/fedlex-data-admin-ch-eli-cc-2021-864-20220826-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/864/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2021-864-20260101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Förderung der ausserschulischen Arbeit <br>mit Kindern
 
 (Kinder- und Jugendförderungsverordnung, KJFV)
 
-vom 3. Dezember 2021 (Stand am 26. August 2022)
+vom 3. Dezember 2021 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -80,7 +80,7 @@ Es ist zuständig:
 
 <sup>3</sup> Bei der Beurteilung der Finanzhilfegesuche berücksichtigt das BSV gemäss Artikel 12 Absätze 1 und 2 SuG Finanzhilfen, die von anderen Bundesbehörden gewährt werden.
 
-<sup>4</sup> …[^3]
+<sup>4</sup> Es berücksichtigt bei der Bemessung der Finanzhilfen die Reserven der privaten Trägerschaft.[^3]
 
 ###### Art. 5 Aufteilung der Finanzmittel nach den Artikeln 7–11 KJFG
 
@@ -701,7 +701,7 @@ Gewichtung: 1
 
 | sprachregional gemäss Art. 1 Bst. a | 0 Punkte |
 |---|---|
-| in allen Kantonen einer Sprachregion | 1 Punkt |
+| in allen Kantonen einer Sprachregion | 1 Punkte |
 | in zwei Sprachregionen | 2 Punkte |
 | in mehr als zwei Sprachregionen | 3 Punkte |
 
@@ -998,6 +998,6 @@ Die folgenden spezifischen Merkmale können einen Zuschlag rechtfertigen:
 
 [^1]: SR 446.1
 [^2]: SR 616.1
-[^3]: Tritt am 1. Jan. 2026 in Kraft (Art. 48 Abs. 2).
+[^3]: In Kraft seit 1. Jan. 2026 (Art. 48 Abs. 2).
 [^4]: SR 415.0
 [^5]: [AS 2012 5967]
