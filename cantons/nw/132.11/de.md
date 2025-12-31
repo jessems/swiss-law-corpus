@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "132.11"
 title: "Vollzugsverordnung zum Gesetz über die Verhältniswahl des Landrates"
 lang: "de"
-version: "2017-08-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/132.11/versions/631/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/132.11/versions/1449/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13316"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Gesetz über die Verhältniswahl des Landrates
 
 (Proporzverordnung, PropV)
 
-vom 15.10.2013 (Stand 01.08.2017)
+vom 15.10.2013 (Stand 01.01.2026)
 
 Der Regierungsrat von Nidwalden,
 
@@ -65,7 +65,7 @@ beschliesst:
 
 ###### § 6 Zustellung der Wahlunterlagen
 
-<sup>1</sup> Die Wahlunterlagen sind den Stimmberechtigten durch den Gemeinderat zuzustellen.
+<sup>1</sup> Die Gemeinde stellt die Wahlunterlagen den Stimmberechtigten zu. \*
 
 <sup>2</sup> Die Wahlunterlagen umfassen:
 
@@ -139,7 +139,7 @@ beschliesst:
 
 <sup>2</sup> Das kantonale Abstimmungsbüro erlässt Weisungen für eine einheitliche Zusammenstellung der Wahlergebnisse durch die kommunalen Abstimmungsbüros.
 
-<sup>3</sup> Der Gemeinderat hat ein Exemplar des Protokolls über die Landratswahlen unverzüglich dem kantonalen Abstimmungsbüro einzusenden; ein Exemplar ist im Gemeindearchiv aufzubewahren.
+<sup>3</sup> Das kommunale Abstimmungsbüro hat ein Exemplar des Protokolls über die Landratswahlen unverzüglich dem kantonalen Abstimmungsbüro einzureichen. Ein Exemplar ist im Gemeindearchiv aufzubewahren. \*
 
 <sup>4</sup> Die Wahlunterlagen sind durch die Gemeinden aufzubewahren, bis die Erwahrung aller Wahlen durch den Landrat erfolgt ist.
 
@@ -183,6 +183,8 @@ A 2013, 1712
 |---|---|---|---|---|
 | 15.10.2013 | 01.11.2013 | Erlass | Erstfassung | A 2013, 1712 |
 | 04.07.2017 | 01.08.2017 | § 1 | totalrevidiert | A 2017, 1264 |
+| 02.12.2025 | 01.01.2026 | § 6 Abs. 1 | geändert | 2025-054 |
+| 02.12.2025 | 01.01.2026 | § 13 Abs. 3 | geändert | 2025-054 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -190,5 +192,7 @@ A 2013, 1712
 |---|---|---|---|---|
 | Erlass | 15.10.2013 | 01.11.2013 | Erstfassung | A 2013, 1712 |
 | § 1 | 04.07.2017 | 01.08.2017 | totalrevidiert | A 2017, 1264 |
+| § 6 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | 2025-054 |
+| § 13 Abs. 3 | 02.12.2025 | 01.01.2026 | geändert | 2025-054 |
 
 [^1]: NG 132.1
