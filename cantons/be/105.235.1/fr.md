@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "105.235.1"
 title: "Regierungsratsbeschluss über den Beitritt zu den Vollzugsvereinbarungen zwischen den Kantonen Bern und Jura im Zusammenhang mit dem Wechsel der Einwohnergemeinde Moutier zum Kanton Jura"
 lang: "fr"
-version: "2025-11-01"
-source: "https://www.lexfind.ch/tolv/256132/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256996/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34855"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Arrêté du Conseil-exécutif
 concernant l’adhésion aux accords d’exécution entre le canton de Berne
 et la République et Canton du Jura relatifs au transfert de la commune
 municipale de Moutier dans le canton du Jura
-du 27.11.2024 (état au 01.11.2025)
+du 27.11.2024 (état au 01.01.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 30 du concordat des 14 et 15 novembre 2023 entre le canton de
@@ -282,6 +282,181 @@ privés à Moutier *
 
 105.235.1-18
 
+Accord d’exécu26.11.2025
+tion n° 19 concernant le partage
+des biens *
+
+01.01.2026
+
+25-119
+
+105.235.1-19
+
+Accord d’exécu26.11.2025
+tion n° 20 concernant l’adaptation
+des flux financiers *
+
+01.01.2026
+
+25-120
+
+105.235.1-20
+
+Accord d’exécu26.11.2025
+tion n° 21 concernant le domaine
+des écoles de
+musique *
+
+01.01.2026
+
+25-121
+
+105.235.1-21
+
+Accord d’exécu26.11.2025
+tion n° 22 concernant le domaine
+de la protection
+de la nature et
+des forêts *
+
+01.01.2026
+
+25-122
+
+105.235.1-22
+
+5
+Accord d'exécution
+
+105.235.1
+Adoption
+
+Entrée en vigueur
+
+N° ROB
+
+N° RSB
+
+Accord d’exécu26.11.2025
+tion n° 23 concernant la modification des décisions
+et jugements de
+droit public entrés
+en force *
+
+01.01.2026
+
+25-123
+
+105.235.1-23
+
+Accord d’exécu03.12.2025
+tion n° 24 concernant les domaines du registre foncier et
+du droit notarial *
+
+01.01.2026
+
+25-125
+
+105.235.1-24
+
+Accord d’exécu03.12.2025
+tion n° 25 concernant le domaine
+du sauvetage *
+
+01.01.2026
+
+25-126
+
+105.235.1-25
+
+Accord d’exécu03.12.2025
+tion n° 26 concernant la formation
+des personnels
+médical et soignant *
+
+01.01.2026
+
+25-127
+
+105.235.1-26
+
+Accord d’exécu03.12.2025
+tion n° 27 concernant le domaine
+agricole *
+
+01.01.2026
+
+25-128
+
+105.235.1-27
+
+Accord d’exécu03.12.2025
+tion n° 28 concernant les procédures pendantes
+devant les autorités judiciaires *
+
+01.01.2026
+
+25-129
+
+105.235.1-28
+
+Accord d’exécu03.12.2025
+tion n° 29 concernant le domaine
+des affaires sociales *
+
+01.01.2026
+
+25-130
+
+105.235.1-29
+
+105.235.1
+Accord d'exécution
+
+6
+Adoption
+
+Entrée en vigueur
+
+N° ROB
+
+N° RSB
+
+Accord d’exécu10.12.2025
+tion n° 30 concernant le traitement
+des procédures
+de poursuite pour
+dettes et de faillite
+pendantes *
+
+01.01.2026
+
+25-132
+
+105.235.1-30
+
+Accord d’exécu10.12.2025
+tion n° 31 concernant les procédures pénales se
+trouvant au stade
+de la procédure
+préliminaire *
+
+01.01.2026
+
+25-133
+
+105.235.1-31
+
+Accord d’exécu10.12.2025
+tion n° 32 concernant le domaine
+de la santé *
+
+01.01.2026
+
+25-134
+
+105.235.1-32
+
 Art. 2 Entrée en vigueur
 1
 Le présent arrêté entre en vigueur le 1er janvier 2025.
@@ -302,7 +477,7 @@ Au nom du Conseil-exécutif,
 la présidente: Allemann
 le chancelier: Auer
 
-5
+7
 
 105.235.1
 
@@ -397,7 +572,7 @@ introduit
 105.235.1
 Décision
 
-6
+8
 
 28.05.2025
 
@@ -473,7 +648,7 @@ introduit
 
 25-064
 
-7
+9
 Décision
 
 105.235.1
@@ -494,6 +669,14 @@ Entrée en vigueur
 22.10.2025
 
 01.11.2025
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
 
 Elément
 
@@ -522,6 +705,14 @@ du domaine de
 l’asile hébergée
 dans des logements privés à
 Moutier"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 19
+concernant le partage des biens"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 20
+concernant
+l’adaptation des
+flux financiers"
 
 introduit
 
@@ -538,10 +729,187 @@ introduit
 introduit
 
 25-081
+
+introduit
+
+25-118
+
+introduit
+
+25-118
+
+105.235.1
+Décision
+
+10
+
+26.11.2025
+
+Entrée en vigueur
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+03.12.2025
+
+01.01.2026
+
+03.12.2025
+
+01.01.2026
+
+03.12.2025
+
+01.01.2026
+
+03.12.2025
+
+01.01.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 21
+concernant le domaine des écoles
+de musique"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 22
+concernant le domaine de la protection de la nature et des forêts"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 23
+concernant la modification des décisions et jugements de droit public entrés en
+force"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 24
+concernant les
+domaines du registre foncier et
+du droit notarial"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 25
+concernant le domaine du sauvetage"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 26
+concernant la formation des personnels médical
+et soignant"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 27
+concernant le domaine agricole"
+
+introduit
+
+25-118
+
+introduit
+
+25-118
+
+introduit
+
+25-118
+
+introduit
+
+25-124
+
+introduit
+
+25-124
+
+introduit
+
+25-124
+
+introduit
+
+25-124
+
+11
+Décision
 
 105.235.1
 
-8
+03.12.2025
+
+Entrée en vigueur
+01.01.2026
+
+03.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 28
+concernant les
+procédures pendantes devant les
+autorités judiciaires"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 29
+concernant le domaine des affaires sociales"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 30
+concernant le traitement des procédures de poursuite pour dettes
+et de faillite pendantes"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 31
+concernant les
+procédures pénales se trouvant
+au stade de la
+procédure préliminaire"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 32
+concernant le domaine de la santé"
+
+introduit
+
+25-124
+
+introduit
+
+25-124
+
+introduit
+
+25-131
+
+introduit
+
+25-131
+
+introduit
+
+25-131
+
+105.235.1
+
+12
 
 Tableau des modifications par disposition
 Elément
@@ -632,7 +1000,7 @@ introduit
 
 25-043
 
-9
+13
 
 105.235.1
 
@@ -714,7 +1082,7 @@ introduit
 
 105.235.1
 
-10
+14
 
 Elément
 
@@ -750,6 +1118,14 @@ du domaine de
 l’asile hébergée
 dans des logements privés à
 Moutier"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 19
+concernant le partage des biens"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 20
+concernant
+l’adaptation des
+flux financiers"
 
 introduit
 
@@ -778,3 +1154,190 @@ introduit
 introduit
 
 25-081
+
+26.11.2025
+
+01.01.2026
+
+introduit
+
+25-118
+
+26.11.2025
+
+01.01.2026
+
+introduit
+
+25-118
+
+15
+
+105.235.1
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+26.11.2025
+
+Entrée en vigueur
+01.01.2026
+
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 21
+concernant le domaine des écoles
+de musique"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 22
+concernant le domaine de la protection de la nature et des forêts"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 23
+concernant la modification des décisions et jugements de droit public entrés en
+force"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 24
+concernant les
+domaines du registre foncier et
+du droit notarial"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 25
+concernant le domaine du sauvetage"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 26
+concernant la formation des personnels médical
+et soignant"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 27
+concernant le domaine agricole"
+
+introduit
+
+25-118
+
+26.11.2025
+
+01.01.2026
+
+introduit
+
+25-118
+
+26.11.2025
+
+01.01.2026
+
+introduit
+
+25-118
+
+03.12.2025
+
+01.01.2026
+
+introduit
+
+25-124
+
+03.12.2025
+
+01.01.2026
+
+introduit
+
+25-124
+
+03.12.2025
+
+01.01.2026
+
+introduit
+
+25-124
+
+03.12.2025
+
+01.01.2026
+
+introduit
+
+25-124
+
+105.235.1
+
+16
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+03.12.2025
+
+Entrée en vigueur
+01.01.2026
+
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 28
+concernant les
+procédures pendantes devant les
+autorités judiciaires"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 29
+concernant le domaine des affaires sociales"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 30
+concernant le traitement des procédures de poursuite pour dettes
+et de faillite pendantes"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 31
+concernant les
+procédures pénales se trouvant
+au stade de la
+procédure préliminaire"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 32
+concernant le domaine de la santé"
+
+introduit
+
+25-124
+
+03.12.2025
+
+01.01.2026
+
+introduit
+
+25-124
+
+10.12.2025
+
+01.01.2026
+
+introduit
+
+25-131
+
+10.12.2025
+
+01.01.2026
+
+introduit
+
+25-131
+
+10.12.2025
+
+01.01.2026
+
+introduit
+
+25-131
