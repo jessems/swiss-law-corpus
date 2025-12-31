@@ -3,325 +3,209 @@ jurisdiction: "SH"
 number: "743.101"
 title: "Verordnung zum Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/246645/de"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/743.101/versions/2106/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14628"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Schaffhausen
-
 743.101
 
-Verordnung zum Gesetz über die Förderung
-des öffentlichen Verkehrs
-Vom 20. Dezember 2005 (Stand 1. Januar 2006)
+Verordnung zum Gesetz über die Förderung des öffentlichen Verkehrs
+
+Vom 20.12.2005 (Stand 01.01.2026)
+
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 13 Abs. 3 des Gesetzes über die Förderung des öffentlichen
-Verkehrs vom 9. Mai 2005,
+
+gestützt auf Art. 13 Abs. 3 des Gesetzes über die Förderung des öffentlichen Verkehrs vom 9. Mai 2005,
+
 verordnet:
 
-1 Zuständigkeit
-§ 1
+# 1 Zuständigkeit
 
-Departement
+###### § 1 Departement
 
-Das Baudepartement leitet und beaufsichtigt den Vollzug des Gesetzes
-über die Förderung des öffentlichen Verkehrs und legt die Gemeindebeiträge fest.
-1
+<sup>1</sup> Das Baudepartement leitet und beaufsichtigt den Vollzug des Gesetzes über die Förderung des öffentlichen Verkehrs. \*
 
-§ 2
-1
+###### § 2 Koordination
 
-Koordination
+<sup>1</sup> Der Vollzug und die Festlegung der Gemeindebeiträge obliegt der Koordinationsstelle Öffentlicher Verkehr. \*
 
-Der Vollzug obliegt der Koordinationsstelle öffentlicher Verkehr.
+# 2 Begriffe
 
-2 Begriffe
-§ 3
+###### § 3 Öffentlicher Verkehr
 
-Öffentlicher Verkehr
+<sup>1</sup> Unter den öffentlichen Verkehr fallen Transportunternehmen mit einer eidgenössischen Konzession oder Bewilligung nach dem Eisenbahngesetz vom 20. Dezember 1957 oder nach dem Personenbeförderungsgesetz vom 20. März 2009. \*
 
-Unter den öffentlichen Verkehr fallen Transportunternehmen mit einer eidgenössischen Konzession oder Bewilligung nach dem Eisenbahngesetz vom
-20. Dezember 1957 oder nach dem Personenbeförderungsgesetz vom
-18. Juni 1993.
-1
+<sup>2</sup> Zusätzlich gehören dazu auch Transportunternehmen, die aufgrund von Staatsverträgen Leistungen des öffentlichen Verkehrs erbringen.
 
-Zusätzlich gehören dazu auch Transportunternehmen, die aufgrund von
-Staatsverträgen Leistungen des öffentlichen Verkehrs erbringen.
-2
+###### § 4 Regionaler Personenverkehr
 
-1
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Regionaler Personenverkehr umfasst öffentliche Verkehrsverbindungen zwischen mindestens zwei Ortschaften oder zwischen einer Ortschaft und einem Verknüpfungspunkt mit dem Netz des öffentlichen Verkehrs.
 
-743.101
-§ 4
+###### § 5 Ortsverkehr
 
-Kanton Schaffhausen
-Regionaler Personenverkehr
+<sup>1</sup> Der Ortsverkehr umfasst öffentliche Verkehrsverbindungen, die der Feinerschliessung von Ortschaften dienen. Der Feinerschliessung dient eine Linie des Personenverkehrs, wenn sie kurze Abstände zwischen den Haltestellen aufweist und die Haltestellen nicht mehr als 1.5 km von der jeweils nächstgelegenen Haltestelle einer Regionalverkehrslinie entfernt sind. \*
 
-Regionaler Personenverkehr umfasst öffentliche Verkehrsverbindungen
-zwischen mindestens zwei Ortschaften oder zwischen einer Ortschaft und
-einem Verknüpfungspunkt mit dem Netz des öffentlichen Verkehrs.
-1
+###### § 6 \* …
 
-§ 5
+###### § 7 Güterverkehr
 
-Ortsverkehr
+<sup>1</sup> Der Güterverkehr umfasst den Transport von Gütern auf der Schiene sowie den kombinierten Verkehr auf der Schiene.
 
-Der Ortsverkehr umfasst öffentliche Verkehrsverbindungen, die der Feinerschliessung von Ortschaften dienen. Der Feinerschliessung dient eine Linie
-des Personenverkehrs, wenn sie kurze Abstände zwischen den Haltestellen
-aufweist und die Haltestellen in der Regel nicht mehr als 1.5 km von der jeweils nächstgelegenen Haltestelle einer Regionalverkehrslinie entfernt sind.
-1
+###### § 8 Ausflugsverkehr
 
-§ 6
+<sup>1</sup> Der Ausflugsverkehr umfasst öffentliche Verkehrsverbindungen, die keine Erschliessungsfunktion für Ortschaften haben.
 
-Agglomerationsverkehr
+# 3 Förderungsmassnahmen
 
-Der Agglomerationsverkehr umfasst Massnahmen zur Verbesserung der
-Verkehrsinfrastruktur in Städten und Agglomerationen.
-1
+###### § 9 Grundsatz
 
-§ 7
+<sup>1</sup> Bei den Förderungsmassnahmen sind die Grundsätze der Nachhaltigkeit, die Ziele der Raumplanung sowie die Nachfrage und das Nachfragepotenzial zu berücksichtigen.
 
-Güterverkehr
+###### § 10 Koordination
 
-Der Güterverkehr umfasst den Transport von Gütern auf der Schiene sowie
-den kombinierten Verkehr auf der Schiene.
-1
+<sup>1</sup> Die Gemeinden stimmen die Fahrpläne des Ortsverkehrs auf jene des übrigen Personenverkehrs ab.
 
-§ 8
+###### § 11 Vereinbarungen
 
-Ausflugsverkehr
+<sup>1</sup> In den Vereinbarungen über die vom Kanton bestellten Leistungsangebote werden das Liniennetz, die Haltepunkte, das Fahrplanangebot, die Verkehrsmittel, das Platzangebot, die Abgeltung, die Verkehrszählungen, die Einsichtnahme in Betrieb und Rechnung, die Kündigungsfrist sowie gegebenenfalls weitere Auflagen und Bedingungen geregelt. \*
 
-Der Ausflugsverkehr umfasst öffentliche Verkehrsverbindungen, die keine
-Erschliessungsfunktion für Ortschaften haben.
-1
+<sup>2</sup> … \*
 
-3 Förderungsmassnahmen
-§ 9
+###### § 12 Abgeltung
 
-Grundsatz
+<sup>1</sup> Die Transportunternehmen erstellen zur Festlegung der Abgeltung eine Planrechnung.
 
-Bei den Förderungsmassnahmen sind die Grundsätze der Nachhaltigkeit,
-die Ziele der Raumplanung sowie die Nachfrage und das Nachfragepotenzial zu berücksichtigen.
-1
+<sup>2</sup> Die maximale Höhe der Abgeltung wird im Voraus verbindlich festgelegt. Die Auszahlung wird individuell mit dem jeweiligen Transportunternehmen geregelt. \*
 
-§ 10
+###### § 13 Kürzung der Abgeltung
 
-Koordination
+<sup>1</sup> Die Abgeltung kann gekürzt werden, wenn:
 
-Die Gemeinden stimmen die Fahrpläne des Ortsverkehrs auf jene des übrigen Personenverkehrs ab.
-1
+- a) sich ein Transportunternehmen unwirtschaftlich verhält
+- b) Vereinbarungen nicht eingehalten werden
 
-2
+###### § 14 Anhörung der Gemeinden
 
-Kanton Schaffhausen
-§ 11
+<sup>1</sup> Die Koordinationsstelle Öffentlicher Verkehr unterbreitet den Gemeinden die Fahrplanprojekte der Transportunternehmen im Rahmen des ordentlichen Fahrplanverfahrens zur Stellungnahme. \*
 
-743.101
+<sup>2</sup> Grössere Angebotsänderungen unterbreitet sie den betroffenen Gemeinden rechtzeitig vor Beginn des Bestellverfahrens. \*
 
-Vereinbarungen
+<sup>3</sup> Die Gemeinden sind aufgefordert, ihre Begehren betreffend grösserer Änderungen des Angebots zeitgerecht, spätestens aber einen Monat vor Beginn des Bestellverfahrens, bei der Koordinationsstelle Öffentlicher Verkehr einzureichen. \*
 
-In den Vereinbarungen über die vom Kanton bestellten Leistungsangebote
-werden das Liniennetz, die Haltepunkte, das Fahrplanangebot, die Verkehrsmittel, das Platzangebot, die Tarife, die Abgeltung, die Verkehrszählungen, die Einsichtnahme in Betrieb und Rechnung, die Kündigungsfrist sowie
-gegebenenfalls weitere Auflagen und Bedingungen geregelt.
-1
+###### § 15 Investitionsbeiträge
 
-Die Vereinbarungen zum Ortsverkehr werden in der Regel für zwei Jahre
-festgelegt.
-2
+<sup>1</sup> Beitragsgesuche sind vor Baubeginn eines Vorhabens bei der Koordinationsstelle Öffentlicher Verkehr einzureichen. Dem Gesuch sind Projektbeschrieb, Baupläne, Kostenvoranschlag und Angaben über die Finanzierung beizulegen. \*
 
-§ 12
+<sup>2</sup> Die Beiträge können an Auflagen und Bedingungen geknüpft werden.
 
-Abgeltung
+<sup>3</sup> Teilzahlungen sind nach dem Stand der Arbeiten möglich.
 
-Die Transportunternehmen erstellen zur Festlegung der Abgeltung eine
-Planrechnung.
-1
+###### § 16 Beiträge an den Orts- und Ausflugsverkehr \*
 
-Die maximale Höhe der Abgeltung wird im Voraus verbindlich festgelegt.
-Die Auszahlung erfolgt vor Ablauf der Abgeltungsperiode in der Regel in
-zwei Raten.
-2
+<sup>1</sup> Für Beiträge im Folgejahr ist ein Beitragsgesuch, zusammen mit der Planrechnung und den Tarifbestimmungen, bis Ende April des laufenden Jahres bei der Koordinationsstelle Öffentlicher Verkehr einzureichen. \*
 
-§ 13
-1
+<sup>2</sup> Der Kanton kann im Ausflugsverkehr Beiträge gewähren, sofern ein überwiegendes kantonales Interesse besteht. Eine Anschubfinanzierung kann während der ersten drei Betriebsjahre bis zu 60 % der ungedeckten Betriebskosten betragen. Danach kann ein Beitrag von bis zu 40 % der ungedeckten Betriebskosten gewährt werden. Die Höhe des Beitrags richtet sich insbesondere nach:
 
-Kürzung der Abgeltung
+a) der ökologischen Wirkung (insbesondere der Reduktion von CO2-Emissionen),
 
-Die Abgeltung kann gekürzt werden, wenn:
+b) der Einbindung in das bestehende Angebot des öffentlichen Verkehrs,
 
-a)
-b)
-§ 14
+c) der Bedeutung für den Tourismus im Kanton.
 
-sich ein Transportunternehmen unwirtschaftlich verhält
-Vereinbarungen nicht eingehalten werden
-Anhörung der Gemeinden
+Sie kann sich zudem an weiteren sachlich gerechtfertigten Kriterien orientieren, insbesondere an den verkehrs- und tourismuspolitischen Zielsetzungen des Kantons. Das Baudepartement entscheidet im Rahmen dieser Kriterien sowie der verfügbaren Mittel über die Gewährung und die Höhe der Beiträge. Bei beschränkten Mitteln werden Vorhaben mit höherem kantonalem Nutzen bevorzugt. Bereits zugesprochene Beiträge für laufende Projekte bleiben im Rahmen der bewilligten Verpflichtungen unberührt; vorbehalten bleiben Anpassungen gestützt auf die jeweilige Vereinbarung. \*
 
-Die Koordinationsstelle öffentlicher Verkehr unterbreitet den Gemeinden
-die Fahrplanprojekte der Transportunternehmen im Rahmen des ordentlichen Fahrplanverfahrens zur Stellungnahme.
-1
+<sup>3</sup> Der Kanton kann die öffentliche Kursschifffahrt unterstützen. Er stimmt sich dabei mit den angrenzenden Körperschaften, insbesondere dem Kanton Thurgau und betroffenen Gemeinden auf schweizerischem und deutschem Gebiet ab. Die Beiträge werden in der Regel jährlich auf der Grundlage einer Vereinbarung mit dem jeweiligen Schifffahrtsunternehmen festgelegt. Diese kann kantonsspezifische Vorgaben enthalten, die an die Ausrichtung der Beiträge geknüpft sind. \*
 
-Grössere Angebotsänderungen unterbreitet sie den betroffenen Gemeinden bereits in der Konzeptphase.
-2
+<sup>4</sup> Die Koordinationsstelle Öffentlicher Verkehr teilt dem Gesuchsteller bis Ende September des Eingangsjahres den Entscheid über die Gewährung und die Höhe eines Beitrags mit. Die Einzelheiten der Förderung werden in einer Vereinbarung geregelt. \*
 
-§ 15
+# 4 Beiträge der Gemeinden
 
-Investitionsbeiträge
+###### § 17 Beiträge an den regionalen Personenverkehr
 
-Beitragsgesuche sind vor Inangriffnahme eines Vorhabens bei der Koordinationsstelle öffentlicher Verkehr einzureichen. Dem Gesuch sind Projektbeschrieb, Baupläne, Kostenvoranschlag und Angaben über die Finanzierung
-beizulegen.
-1
+<sup>1</sup> Für die Berechnung der auf die Gemeinden fallenden Anteile gemäss Art. 11 Abs. 1 des Gesetzes sind die Aufwendungen des Kantons pro Kalenderjahr basierend auf den akzeptierten Offerten der Transportunternehmen massgebend. \*
 
-2
+<sup>2</sup> Die Zahl der Einwohner berechnet sich nach der vom Regierungsrat auf Ende des Vorjahres erstellten Einwohnerstatistik.
 
-Die Beiträge können an Auflagen und Bedingungen geknüpft werden.
+<sup>3</sup> Das Verkehrsangebot berechnet sich nach der Anzahl der fahrplanmässigen Kurse, mit denen die Gemeinde im laufenden Jahr bedient wird.
 
-3
+###### § 18 Beiträge an den Güterverkehr
 
-743.101
-3
+<sup>1</sup> Für die Berechnung der auf die Gemeinden fallenden Anteile sind die wegfallenden Güterverkehrstransporte auf der Strasse zu berücksichtigen.
 
-Kanton Schaffhausen
+###### § 19 Beiträge an den Ausflugsverkehr
 
-Teilzahlungen sind nach dem Stand der Arbeiten möglich.
+<sup>1</sup> Für die Berechnung der auf die Gemeinden fallenden Anteile sind die Ein- und Aussteiger je Haltestelle zu berücksichtigen.
 
-§ 16
+###### § 20 Beiträge an Investitionen
 
-Beiträge an den Ortsverkehr
+<sup>1</sup> Die Gemeinden haben sich im Sinne von Art. 11 Abs. 3 des Gesetzes an den kantonalen Investitionsbeiträgen für folgende Anlagen und Einrichtungen zu beteiligen:
 
-Beitragsgesuche sind zusammen mit der Planrechnung und den Tarifbestimmungen bis Ende April im Jahr vor der Betriebsaufnahme bei der Koordinationsstelle öffentlicher Verkehr einzureichen.
-1
+- a) Bau und Erneuerung von Bahnstationen und ‑haltestellen
+- b) Publikumsanlagen für Bahnreisende
+- c) Anschlussgeleise und dazugehörige Umschlagseinrichtungen
 
-4 Beiträge der Gemeinden
-§ 17
+<sup>2</sup> Für die Berechnung der auf die Gemeinden anfallenden Anteile sind die Erschliessungsfunktion und die Nutzung der jeweiligen Anlagen und Einrichtungen zu berücksichtigen.
 
-Beiträge an den regionalen Personenverkehr
+# 5 Schlussbestimmungen
 
-Für die Berechnung der auf die Gemeinden fallenden Anteile gemäss
-Art. 11 Abs. 1 des Gesetzes sind die Aufwendungen des Kantons pro Kalenderjahr massgebend.
-1
+###### § 21 In-Kraft-Treten
 
-Die Zahl der Einwohner berechnet sich nach der vom Regierungsrat auf
-Ende des Vorjahres erstellten Einwohnerstatistik.
-2
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-Das Verkehrsangebot berechnet sich nach der Anzahl der fahrplanmässigen Kurse, mit denen die Gemeinde im laufenden Jahr bedient wird.
-3
+<sup>2</sup> Sie ersetzt die Verordnung des Regierungsrates des Kantons Schaffhausen betreffend die Gemeindebeiträge an die Kosten des regionalen öffentlichen Verkehrs vom 28. Dezember 1987.
 
-§ 18
-
-Beiträge an den Güterverkehr
-
-Für die Berechnung der auf die Gemeinden fallenden Anteile sind die wegfallenden Güterverkehrstransporte auf der Strasse zu berücksichtigen.
-1
-
-§ 19
-
-Beiträge an den Ausflugsverkehr
-
-Für die Berechnung der auf die Gemeinden fallenden Anteile sind die Einund Aussteiger je Haltestelle zu berücksichtigen.
-1
-
-§ 20
-
-Beiträge an Investitionen
-
-Die Gemeinden haben sich im Sinne von Art. 11 Abs. 3 des Gesetzes an
-den kantonalen Investitionsbeiträgen für folgende Anlagen und Einrichtungen zu beteiligen:
-1
-
-a)
-b)
-c)
-
-4
-
-Bau und Erneuerung von Bahnstationen und -haltestellen
-Publikumsanlagen für Bahnreisende
-Anschlussgeleise und dazugehörige Umschlagseinrichtungen
-
-Kanton Schaffhausen
-
-743.101
-
-Für die Berechnung der auf die Gemeinden anfallenden Anteile sind die
-Erschliessungsfunktion und die Nutzung der jeweiligen Anlagen und Einrichtungen zu berücksichtigen.
-2
-
-5 Schlussbestimmungen
-§ 21
-1
-
-In-Kraft-Treten
-
-Diese Verordnung tritt am 1. Januar 2006 in Kraft.
-
-Sie ersetzt die Verordnung des Regierungsrates des Kantons Schaffhausen betreffend die Gemeindebeiträge an die Kosten des regionalen öffentlichen Verkehrs vom 28. Dezember 1987.
-2
-
-Diese Verordnung ist im Amtsblatt zu veröffentlichen 1) und in die kantonale
-Gesetzessammlung aufzunehmen.
-3
-
-1)
-
-Amtsblatt 2005, S. 1779.
-
-5
-
-743.101
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-20.12.2005
-
-01.01.2006
-
-Erlass
-
-Erstfassung
+<sup>3</sup> Diese Verordnung ist im Amtsblatt zu veröffentlichen[^1] und in die kantonale Gesetzessammlung aufzunehmen.
 
 Abl. 2005, S. 1779
 
-6
+# Änderungstabelle - Nach Beschluss
 
-743.101
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 20.12.2005 | 01.01.2006 | Erlass | Erstfassung | Abl. 2005, S. 1779 |
+| 26.05.2026 | 01.01.2026 | § 1 Abs. 1 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 2 Abs. 1 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 3 Abs. 1 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 5 Abs. 1 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 6 | aufgehoben | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 11 Abs. 1 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 11 Abs. 2 | aufgehoben | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 12 Abs. 2 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 14 Abs. 1 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 14 Abs. 2 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 14 Abs. 3 | eingefügt | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 15 Abs. 1 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 16 | Titel geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 16 Abs. 1 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 16 Abs. 2 | eingefügt | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 16 Abs. 3 | eingefügt | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 16 Abs. 4 | eingefügt | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 17 Abs. 1 | geändert | 2026-15 |
 
-Kanton Schaffhausen
+# Änderungstabelle - Nach Artikel
 
-Änderungstabelle - Nach Artikel
-Element
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.12.2005 | 01.01.2006 | Erstfassung | Abl. 2005, S. 1779 |
+| § 1 Abs. 1 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 2 Abs. 1 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 3 Abs. 1 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 5 Abs. 1 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 6 | 26.05.2026 | 01.01.2026 | aufgehoben | 2026-15 |
+| § 11 Abs. 1 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 11 Abs. 2 | 26.05.2026 | 01.01.2026 | aufgehoben | 2026-15 |
+| § 12 Abs. 2 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 14 Abs. 1 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 14 Abs. 2 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 14 Abs. 3 | 26.05.2026 | 01.01.2026 | eingefügt | 2026-15 |
+| § 15 Abs. 1 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 16 | 26.05.2026 | 01.01.2026 | Titel geändert | 2026-15 |
+| § 16 Abs. 1 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 16 Abs. 2 | 26.05.2026 | 01.01.2026 | eingefügt | 2026-15 |
+| § 16 Abs. 3 | 26.05.2026 | 01.01.2026 | eingefügt | 2026-15 |
+| § 16 Abs. 4 | 26.05.2026 | 01.01.2026 | eingefügt | 2026-15 |
+| § 17 Abs. 1 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
 
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-20.12.2005
-
-01.01.2006
-
-Erstfassung
-
-Abl. 2005, S. 1779
-
-7
+[^1]: Amtsblatt 2005, S. 1779.
