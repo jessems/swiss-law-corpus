@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 152.110"
 title: "Ausführungsbestimmungen zur Geschäftsordnung des Bürgergemeinderates der Stadt Basel"
 lang: "de"
-version: "2024-10-01"
-source: "https://www.lexfind.ch/tolv/245867/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257104/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5104"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ BaB 152.110
 
 Ausführungsbestimmungen zur Geschäftsordnung des
 Bürgergemeinderates der Stadt Basel
-Vom 9. September 1986 (Stand 1. Oktober 2024)
+Vom 9. September 1986 (Stand 1. Januar 2026)
 Der Bürgergemeinderat der Stadt Basel
 erlässt in Ausführung von § 42 seiner Geschäftsordnung vom 9. September 1986 1) folgende Ausführungsbestimmungen:
 
@@ -149,6 +149,24 @@ Büro
 
 Für die Behandlung der Geschäfte des Büros gelten sinngemäss die Vorschriften der §§ 30–38.
 
+§ 9a *
+1
+
+Offenlegung der Interessenbindungen, Umfang
+
+Die Mitglieder des Bürgergemeinderats machen Angaben zu:
+a)
+ihrer beruflichen Tätigkeit;
+b)
+Tätigkeiten in Führungs- und Aufsichtsgremien in in- und ausländischen Unternehmungen, Körperschaften, Genossenschaften, Anstalten und Stiftungen des privaten und öffentlichen Rechts;
+c)
+Tätigkeiten in Kommissionen oder anderen Organen des Staates (Bund, Kanton,
+Gemeinde), sofern die Wahl nicht durch den Bürgergemeinderat erfolgt.
+
+Die Kanzlei des Bürgergemeinderats führt aufgrund der Angaben ein Verzeichnis und aktualisiert
+dieses laufend.
+2
+
 § 10
 
 Medien
@@ -156,6 +174,16 @@ Medien
 Den Vertretern der Medien wird die Berichterstattung über die Verhandlungen des Bürgergemeinderates nach Möglichkeit erleichtert. Diese Erleichterungen und die Voraussetzungen, unter welchen sie
 gewährt werden, regelt das Büro.
 1
+
+4)
+
+Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
+
+2
+
+Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
+
+BaB 152.110
 
 II. Behandlung der Geschäfte
 § 11
@@ -167,17 +195,7 @@ ihrer Behandlung an die Mitglieder des Bürgergemeinderates versandt werden. In 
 kann der Bürgergemeinderat mit einer Mehrheit von zwei Dritteln der Stimmen auch dann die Behandlung eines Geschäftes beschliessen, wenn diese Frist nicht eingehalten worden ist.
 1
 
-4)
-
-Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
-
-2
-
-Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
-
 § 12
-
-BaB 152.110
 
 Beratung
 
@@ -242,7 +260,19 @@ Die Mitglieder des Bürgerrates sind, soweit keine besonderen Regelungen gelten,
 des Bürgergemeinderates bezüglich Worterteilung, Antragstellung und Redezeit gleichgestellt.
 1
 
+5)
+6)
+
+Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
+Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
+
+3
+
+Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
+
 § 19
+
+BaB 152.110
 
 Stimmabgabe
 
@@ -252,27 +282,10 @@ wenn ein Ratsmitglied dies verlangt. Stimmenzähler ist der Protokollführer.
 2
 Liegt zu einem Gegenstand nur ein einziger Antrag vor, stellt die Präsidentin oder der Präsident 8)
 dessen stillschweigende Annahme fest.
-1
-
-5)
-6)
-7)
-8)
-
-Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
-Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
-Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
-Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
-
 3
-
-Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
-
-BaB 152.110
-
 Schlussabstimmungen über Vorlagen sowie Abstimmungen über Bürgeraufnahmen sind immer
 durch Abmehrung durchzuführen.
-3
+1
 
 § 20
 
@@ -328,20 +341,16 @@ Auftrag
 Ein Auftrag ist schriftlich einzureichen.
 Wird der Auftrag mindestens 20 Tage vor einer Sitzung eingereicht, so wird er in dieser Sitzung behandelt. Er ist gemäss § 3 auf die vorgeschlagene Tagesordnung zu setzen und sein Wortlaut binnen
 der Frist von § 11 den Mitgliedern des Bürgergemeinderates zur Kenntnis zu bringen.
-3
-Wird der Auftrag später oder während einer Sitzung eingereicht, so gibt die Präsidentin oder der Prä sident 12) dem Plenum unverzüglich Kenntnis vom Wortlaut des Auftrags. Die Behandlung erfolgt in
-der folgenden Sitzung, doch kann der Bürgergemeinderat mit zwei Dritteln der Stimmen Behandlung
-in der gleichen Sitzung beschliessen.
-4
-Ein Auftrag kann von der erstunterzeichnenden Person während der Beratung im Wortlaut abgeändert werden. *
 1
 2
 
+7)
+8)
 9)
 10)
 11)
-12)
 
+Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
 Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
 Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
 Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
@@ -353,12 +362,18 @@ Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
 
 BaB 152.110
 
+Wird der Auftrag später oder während einer Sitzung eingereicht, so gibt die Präsidentin oder der Prä sident 12) dem Plenum unverzüglich Kenntnis vom Wortlaut des Auftrags. Die Behandlung erfolgt in
+der folgenden Sitzung, doch kann der Bürgergemeinderat mit zwei Dritteln der Stimmen Behandlung
+in der gleichen Sitzung beschliessen.
+4
+Ein Auftrag kann von der erstunterzeichnenden Person während der Beratung im Wortlaut abgeändert werden. *
+4bis
 Zieht ihn die erstunterzeichnende Person vor oder während der Beratung zurück, so kann er von einem anderen Ratsmitglied aufgenommen werden. *
 5
 Eine Diskussion findet nur statt, wenn der Auftrag bestritten ist. Nach einer Diskussion hat der Erst unterzeichner bzw. das vom Büro oder einer Kommission zur Vertretung des Auftrags bestimmte Mitglied das Schlusswort.
 6
 Der Auftrag ist erledigt, wenn er vom Bürgergemeinderat abgeschrieben worden ist.
-4bis
+3
 
 § 25
 
@@ -412,9 +427,26 @@ Einberufung
 
 Die Kommissionen werden rechtzeitig durch ihre Präsidentinnen oder Präsidenten 15) unter Angabe
 der Traktanden eingeladen. Ein Viertel der Kommissionsmitglieder, mindestens zwei, können die Ein berufung einer Sitzung verlangen.
-2
-Die Kommissionen können zur Vorbereitung einzelner Geschäfte Subkommissionen bilden.
 1
+
+12)
+13)
+14)
+15)
+
+Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
+Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
+Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
+Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
+
+5
+
+Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
+2
+
+BaB 152.110
+
+Die Kommissionen können zur Vorbereitung einzelner Geschäfte Subkommissionen bilden.
 
 § 31
 
@@ -427,23 +459,7 @@ Beschlüsse können mit einfachem Mehr in Wiedererwägung gezogen werden.
 1
 2
 
-13)
-14)
-15)
-16)
-
-Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
-Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
-Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
-Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
-
-5
-
-Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
-
 § 32
-
-BaB 152.110
 
 Teilnahme von Mitgliedern des Bürgerrates
 
@@ -489,7 +505,19 @@ Die Protokolle von ständigen und Spezialkommissionen sind auch den Zentralen Di
 welchen sie eingeladen worden sind. *
 1
 
+16)
+17)
+
+Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
+Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
+
+6
+
+Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
+
 § 36
+
+BaB 152.110
 
 Zwischenberichte
 
@@ -504,28 +532,13 @@ Anträge an den Bürgergemeinderat; Berichterstattung
 Die Berichte von ständigen und Spezialkommissionen, welche die Anträge der Kommissionen und
 eventuelle Minderheitsanträge samt Abstimmungsergebnissen zu enthalten haben, sind der Präsidentin
 oder dem Präsidenten 19) des Bürgergemeinderates schriftlich einzureichen.
-1
-
-17)
-18)
-19)
-
-Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
-Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
-Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
-
-6
-
-Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
-
-BaB 152.110
-
+2
 Wenn die Kommission keinen andern Referenten bestimmt, erstattet die Präsidentin oder der Präsident 20) dem Bürgergemeinderat Bericht. Eine Minderheit von mindestens zwei Kommissionsmitgliedern kann einen eigenen Bericht vorlegen und durch einen von ihr bestimmten Referenten vertreten
 lassen.
 3
 Nur mündliche Berichterstattung ist in dringenden Fällen, sonst mit Zustimmung der Präsidentin oder
 des Präsidenten 21) des Bürgergemeinderates, zulässig.
-2
+1
 
 § 38 *
 
@@ -558,10 +571,14 @@ Durch diese Ausführungsbestimmungen werden diejenigen vom 13. Dezember 1977 auf
 
 Diese Ausführungsbestimmungen sind zu publizieren; sie werden gleichzeitig mit der Geschäftsordnung des Bürgergemeinderates vom 9. September 1986 wirksam. 22)
 
+18)
+19)
 20)
 21)
 22)
 
+Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
+Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
 Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
 Die Paarform wurde auf Anweisung der Bürgergemeinde der Stadt Basel redaktionell ergänzt.
 Wirksam seit 12. 11. 1986.
@@ -853,6 +870,16 @@ eingefügt
 
 KB 27.07.2024
 
+25.03.2025
+
+01.01.2026
+
+§ 9a
+
+eingefügt
+
+KB 26.07.2025
+
 bis
 
 8
@@ -1002,6 +1029,16 @@ eingefügt
 
 -
 
+§ 9a
+
+25.03.2025
+
+01.01.2026
+
+eingefügt
+
+KB 26.07.2025
+
 § 24
 
 02.11.2004
@@ -1022,7 +1059,7 @@ geändert
 
 KB 27.07.2024
 
-§ 24 Abs. 4bis
+§ 24 Abs. 4
 
 18.06.2024
 
@@ -1141,6 +1178,8 @@ totalrevidiert
 aufgehoben
 
 -
+
+bis
 
 9
 
