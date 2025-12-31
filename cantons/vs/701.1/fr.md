@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "701.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Raumplanung"
 lang: "fr"
-version: "2019-04-15"
-source: "https://www.lexfind.ch/tolv/244386/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258054/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19251"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 d'application de la loi fédérale sur
 l'aménagement du territoire
 (LcAT)
-du 23.01.1987 (état 15.04.2019)
+du 23.01.1987 (état 01.01.2026)
 
 Le Grand Conseil du canton du Valais
 vu la loi fédérale sur l'aménagement du territoire du 22 juin 1979 (LAT);
@@ -223,6 +223,94 @@ commission thématique du Grand Conseil traitant des questions d'aménagement du
 du Conseil fédéral. *
 2
 
+Art. 9a *
+
+Plans d’affectation cantonaux
+a) Conditions et compétence
+
+Le département peut élaborer un plan d’affectation cantonal dans les cas
+prévus par le plan directeur cantonal ou par la loi. Le règlement qui accom pagne le plan d’affectation cantonal fait partie intégrante du plan.
+1
+
+Le plan d’affectation cantonal peut définir une nouvelle affectation primaire
+ou, si ses objectifs et les buts de l’aménagement du territoire l’autorisent, se
+superposer à l’affectation primaire de son périmètre.
+2
+
+La procédure est conduite par le service en charge du développement territorial.
+3
+
+Art. 9b *
+
+b) Elaboration du plan et du règlement
+
+Le service en charge du développement territorial est en charge de l’élaboration du plan et du règlement. Il réunit les préavis des différents services
+cantonaux et des communes concernés.
+1
+
+Les communes dont le territoire est touché par le plan d’affectation cantonal sont entendues sur le projet de plan et de règlement et invitées à faire
+valoir leurs observations et propositions.
+2
+
+Le service en charge du développement territorial informe la population
+des communes dont le territoire est touché par le plan d’affectation cantonal
+sur le plan à établir, les objectifs que celui-ci vise, et sur le déroulement de
+la procédure. Il veille à ce que la population puisse participer de manière
+adéquate à l’établissement des plans.
+3
+
+Si le projet est modifié après la consultation, les services et les communes
+concernés sont à nouveau consultés sur le projet destiné à être mis à l’enquête publique.
+4
+
+5
+
+701.1
+Art. 9c *
+
+c) Enquête publique et oppositions
+
+Une fois le plan et le règlement établis, le service en charge du développement territorial les met à l’enquête publique pendant 30 jours par publication
+dans le Bulletin officiel.
+1
+
+Peuvent former opposition les personnes dont les intérêts pourraient être
+lésés par les mesures d’aménagement et qui ont un intérêt digne de protec tion à ce qu’elles soient annulées ou modifiées. Les communes dont le territoire est touché par le plan et le règlement ont également qualité pour former
+opposition.
+2
+
+Les oppositions doivent être adressées par écrit à l’organe d’instruction désigné par le Conseil d’Etat dans le délai de mise à l’enquête publique. Elles
+doivent être motivées et se fonder sur la violation de normes de droit public.
+3
+
+Art. 9d *
+
+d) Conciliation et traitement des oppositions
+
+La procédure de traitement des oppositions comprend une séance de
+conciliation.
+1
+
+Le Conseil d’Etat tranche les oppositions, pour autant qu’elles ne relèvent
+pas du droit privé ou qu’elles ne concluent pas à l’octroi d’une indemnité, sur
+proposition de l’organe d’instruction.
+2
+
+Art. 9e *
+1
+
+e) Adoption et voies de recours
+
+Le plan et le règlement sont adoptés par le Conseil d’Etat.
+
+La décision du Conseil d’Etat peut faire l’objet d’un recours auprès du Tribunal cantonal, qui dispose d’un plein pouvoir d’examen. Les personnes qui
+n’ont pas fait opposition n’ont pas qualité pour recourir.
+2
+
+La commune dont le territoire est touché par le plan dispose de la qualité
+pour recourir au Tribunal cantonal.
+3
+
 Art. 10
 
 Mesures d'encouragement
@@ -234,6 +322,9 @@ Il décide de la participation sous forme de subventions aux frais d'élaboratio
 loi. *
 2
 
+6
+
+701.1
 Le taux de participation n'excède pas 50 pour cent. Il est fixé en tenant
 compte du degré d'intérêt général des études et de l'importance de leur
 coût. *
@@ -255,9 +346,6 @@ applicables dans la mesure où elles ne sont pas contraires à la loi sur les
 subventions.
 1
 
-5
-
-701.1
 2.2 Compensation de la plus- et de la moins-value *
 Art. 10b * Principe *
 Les avantages et les inconvénients majeurs résultant de mesures d'aménagement du territoire font l'objet d'une compensation équitable. *
@@ -282,6 +370,9 @@ Les terrains mis en zone d'affectation différée ou dézonés et remis en zone
 suite à l'entrée en vigueur de la présente loi ne donnent pas lieu au prélèvement de la plus-value, sauf s'ils ont fait l'objet d'une indemnisation pour expropriation matérielle.
 2
 
+7
+
+701.1
 Le Conseil d'Etat fixe le montant de la plus-value en-dessous duquel aucune taxe n'est perçue.
 3
 
@@ -305,9 +396,6 @@ Le taux de prélèvement est de 20 pour cent de la plus-value dans les cas
 de l'article 10c alinéa 1 lettres a et b.
 1
 
-6
-
-701.1
 La commune peut prélever une taxe sur la plus-value d'au maximum 20
 pour cent dans le cas de l'article 10c alinéa 1 lettre c.
 2
@@ -338,6 +426,9 @@ Lorsque plusieurs personnes sont propriétaires d'un bien-fonds, elles sont
 solidairement responsables de la taxe sur la plus-value.
 4
 
+8
+
+701.1
 Art. 10g * Taxation et perception
 Dès l'entrée en force de la mesure d'aménagement du territoire et sur proposition de la commission d'estimation désignée par le bureau du collège
 d'experts en matière d'expropriation, le Conseil d'Etat fixe par décision la
@@ -355,9 +446,6 @@ L'exigibilité de la taxe peut être contestée auprès du Conseil d'Etat qui re
 une décision de constatation pouvant faire l'objet d'une réclamation. La décision sur réclamation peut faire l'objet d'un recours au Tribunal cantonal.
 3
 
-7
-
-701.1
 Art. 10h * Mention au registre foncier
 Le Service du développement territorial fait inscrire au registre foncier une
 mention sur toutes les parcelles concernées par une procédure de taxation
@@ -394,6 +482,9 @@ Le produit de la taxe sur la plus-value dans le cas de l'article 10c alinéa 1
 lettre c est attribué à la commune concernée.
 2
 
+9
+
+701.1
 Il est affecté prioritairement au financement des indemnisations pour expropriation matérielle et à celui d'autres mesures au sens de l'article 3 LAT.
 3
 
@@ -414,9 +505,6 @@ monte à l'équivalent de la plus-value d'équipement effectivement encaissée
 par la commune.
 2
 
-8
-
-701.1
 L'indemnisation est assurée à raison de 50 pour cent par le canton, au
 moyen du fonds cantonal, et de 50 pour cent par la commune concernée.
 3
@@ -442,6 +530,9 @@ peuvent régler le cas des territoires non affectés ou de ceux dont l'affectati
 zones de hameaux et de maintien de l'habitat rural. *
 2
 
+10
+
+701.1
 Elles prévoient à titre indicatif les zones régies par la législation spéciale,
 notamment l'aire forestière, les zones de danger, de nuisances et de protection des eaux. *
 3
@@ -468,9 +559,6 @@ communal des mesures particulières d'aménagement et règle dans le détail
 l'affectation du sol.
 2
 
-9
-
-701.1
 Le plan de quartier règle la construction, l'équipement et, le cas échéant,
 également l'aménagement et l'infrastructure de certaines parties de la zone
 à bâtir et de zones de constructions à caractéristiques spéciales. Il indique
@@ -496,6 +584,9 @@ La commune a un droit d'expropriation sur les surfaces désignées selon
 l'alinéa 2. Le droit d'expropriation peut être transféré par contrat de droit ad ministratif à des personnes chargées de concrétiser les objectifs.
 3
 
+11
+
+701.1
 La commune peut conclure des contrats avec les propriétaires concernés
 pour éviter l'expropriation et faciliter l'atteinte des objectifs du périmètre de
 développement.
@@ -519,19 +610,15 @@ c)
 d)
 e)
 
-10
+f)
+g)
+h)
 
 le mode et le degré d'utilisation du sol;
 les distances de construction et la possibilité de construire en contiguïté;
 l'équipement (art. 19 LAT);
 l'aspect et le gabarit des constructions;
 les exigences relatives à l'aménagement des espaces extérieurs (plantations, places de jeux, voies cyclables, chemins pédestres, revêtements de sol, aires de stationnement et de circulation);
-
-701.1
-f)
-g)
-h)
-
 les modalités de la sauvegarde du paysage et des sites ainsi que des
 ouvrages dignes de protection;
 les contributions de remplacement;
@@ -559,6 +646,9 @@ En cas de besoin avéré, les secteurs désignés pour la deuxième étape
 d'équipement peuvent passer en première étape d'équipement. *
 1ter
 
+12
+
+701.1
 L'attribution de secteurs de la zone à bâtir à une deuxième étape
 d'équipement ainsi que le retour à la première étape d'équipement suit la
 procédure selon les articles 34ss de la présente loi. *
@@ -580,9 +670,6 @@ Les communes équipent les zones à bâtir dans le délai prévu par le programm
 toute la mesure nécessaire, à des remembrements parcellaires, à des rectifications de limites et à la création, au rachat ou au transfert de toutes servitudes. *
 3
 
-11
-
-701.1
 La réalisation des équipements est régie par la législation spéciale. Les
 procédures doivent être introduites dans un délai compatible avec le respect
 du programme des équipements et permettant, le cas échéant, l'appel à
@@ -608,6 +695,10 @@ notamment les modalités d'exécution des travaux, le droit de propriété
 sur les équipements, les conditions auxquelles les voisins peuvent se
 raccorder et le transfert des droits et des obligations à la collectivité
 publique;
+
+13
+
+701.1
 b) * faire l'avance des frais d'équipement en arrêtant avec la commune, par
 convention, notamment le montant à sa charge, le droit de propriété
 sur les équipements jusqu'au remboursement de l'avance, les conditions auxquelles les voisins peuvent se raccorder et les intérêts dus en
@@ -635,9 +726,6 @@ Politique foncière active: Principe *
 Les communes oeuvrent en faveur de la réalisation effective de leur planification par une politique foncière active adaptée aux circonstances du lieu. *
 1
 
-12
-
-701.1
 Elles adoptent des mesures afin de garantir la disponibilité du sol, notamment lors de nouvelles mises en zone ou de changements d'affectation.
 Elles peuvent le faire par le biais de contrats. *
 2
@@ -660,6 +748,9 @@ non encore construit ou sous-utilisé. Elle le fait dans le cadre d'une décisio
 Le délai minimum est fixé à dix ans. Les détails sont réglés dans le RCCZ.
 1
 
+14
+
+701.1
 2
 
 L'intérêt public est notamment donné dans les cas suivants:
@@ -687,9 +778,6 @@ le plan directeur cantonal, le canton peut exercer ce droit d'emption, si la
 commune n'en a pas fait usage. La décision est prise par le Conseil d'État.
 2
 
-13
-
-701.1
 Si les terrains ne sont pas construits et sont situés en dehors du milieu bâti, la commune peut les déclasser.
 3
 
@@ -722,6 +810,9 @@ Mention en est faite au registre foncier.
 
 Le remembrement est, pour le surplus, régi par une loi spéciale. *
 
+15
+
+701.1
 Art. 18
 
 Rectification de limites
@@ -751,9 +842,6 @@ Les zones réservées peuvent être décidées par le conseil municipal pour
 une durée de cinq ans. Ce délai peut être prolongé de trois ans par l'assemblée primaire. *
 2
 
-14
-
-701.1
 La création d'une zone réservée et la prolongation de sa durée de validité
 doivent faire l'objet d'une mise à l'enquête publique. La publication doit désigner le territoire concerné et le but poursuivi par la création de la zone réservée. Dans les trente jours qui suivent la publication, les opposants éventuels
 peuvent faire valoir que la zone réservée prévue n'est pas nécessaire, que
@@ -778,6 +866,9 @@ Les plans directeurs intercommunaux définissent le développement spatial
 souhaité et assurent la coordination des activités qui ont des effets sur l'organisation du territoire. Ils traitent au minimum de l'urbanisation, de la mobilité et de l'environnement.
 3
 
+16
+
+701.1
 Sont notamment considérées comme des incidences importantes au sens
 de l'alinéa 2:
 4
@@ -809,9 +900,6 @@ prendre connaissance et faire valoir des propositions ou observations écrites
 auprès des autorités communales concernées.
 2
 
-15
-
-701.1
 Les plans directeurs intercommunaux sont décidés par le conseil communal de chaque commune concernée et approuvés par le Conseil d'Etat.
 3
 
@@ -829,6 +917,10 @@ Les zones à bâtir sont définies de telle manière qu'elles répondent aux bes
 
 a) * …
 b) * …
+
+17
+
+701.1
 Elles sont déterminées conformément aux articles 8a et 15 LAT ainsi
 qu'aux dispositions du plan directeur cantonal. Elles doivent en particulier
 être comprises dans le périmètre d'urbanisation défini par le plan directeur
@@ -856,9 +948,6 @@ pays à long terme, à sauvegarder le paysage et les espaces de délassement ou 
 1
 
 a) * qui se prêtent à l'exploitation agricole, viticole ou horticole et sont nécessaires à l'accomplissement des différentes tâches dévolues à l'agriculture, ou
-16
-
-701.1
 b) * qui, dans l'intérêt général, doivent être exploités pour l'agriculture.
 Dans la zone agricole, les constructions et installations non conformes à la
 zone peuvent être autorisées si elles servent à assurer l'existence de la population paysanne et de ses auxiliaires, permettent la viabilité de l'exploitation et satisfont les besoins liés à cette exploitation. *
@@ -867,8 +956,6 @@ zone peuvent être autorisées si elles servent à assurer l'existence de la pop
 Art. 23
 1
 
-Zones à protéger
-
 Les zones à protéger comprennent:
 
 a)
@@ -876,6 +963,9 @@ b)
 
 c)
 d)
+18
+
+Zones à protéger
 
 les cours d'eau, les lacs et leurs rives;
 les paysages d'une beauté particulière, d'un grand intérêt pour les
@@ -884,6 +974,7 @@ les localités typiques, les lieux historiques, les monuments naturels ou
 culturels;
 les biotopes des animaux et des plantes dignes d'être protégés.
 
+701.1
 Dans ces zones, les communes adoptent les plans et les prescriptions correspondant au but de protection visé.
 2
 
@@ -907,9 +998,6 @@ Ces zones excluent l'habitat permanent, à l'exception des logements directement
 dévolues à l'habitat.
 2
 
-17
-
-701.1
 Art. 25 *
 
 Zones destinées à la pratique des activités sportives
@@ -936,6 +1024,20 @@ Les communes fixent des conditions limitant l'atteinte au paysage et à l'enviro
 Les équipements et les constructions indispensables à leur exploitation
 pourront y être autorisés pendant la durée de l'exploitation des lieux.
 3
+
+19
+
+701.1
+Les zones d’extraction et de dépôt de matériaux peuvent faire l’objet d’un
+plan d’affectation cantonal. *
+4
+
+Si une autorisation de construire relative à une zone d’extraction et de dépôt de matériaux est rendue avant l’homologation de cette dernière, elle est
+notifiée par l'autorité d'homologation en même temps que sa décision et en
+fait partie intégrante. Elle ouvre une voie de recours unique. Le requérant de
+l'autorisation de construire peut toutefois y renoncer. Si l'homologation est
+refusée, l'autorisation de construire est caduque. *
+5
 
 Art. 27
 
@@ -967,9 +1069,6 @@ Art. 30 *
 
 …
 
-18
-
-701.1
 3.2.3 Zones d'affectation au sens de l'article 11 alinéa 3
 Art. 31
 
@@ -982,6 +1081,9 @@ Elles font l'objet de plans et de prescriptions fixant les restrictions du droit
 de propriété et les exigences en matière de construction. *
 2
 
+20
+
+701.1
 La procédure d'élaboration et d'approbation des zones de danger se déroule selon les dispositions de la législation spéciale et particulièrement de
 la législation sur l'aménagement des cours d'eau. *
 3
@@ -1011,9 +1113,6 @@ caractéristiques du paysage valaisan constituent des zones à protéger superpo
 OAT.
 1
 
-19
-
-701.1
 Elles comprennent les périmètres où le paysage et les constructions
 forment un ensemble digne de protection et dans lesquels le maintien des
 constructions qui ne sont plus nécessaires à l'agriculture garantit l'aspect du
@@ -1027,6 +1126,9 @@ et la structure architecturale de la construction demeurent pour l'essentiel inc
 l'aménagement du territoire. Dans ces zones, l'exploitation agricole est assurée.
 3
 
+21
+
+701.1
 3.3 Procédure
 Art. 33
 
@@ -1069,9 +1171,6 @@ public par insertion dans le Bulletin officiel et par affichage public dans la
 commune. *
 1
 
-20
-
-701.1
 Ont qualité pour former opposition, les personnes touchées par les mesures d'aménagement et qui possèdent un intérêt digne de protection à ce
 qu'elles soient annulées ou modifiées.
 2
@@ -1085,8 +1184,11 @@ Mention en est faite dans la publication.
 
 4
 
+22
+
 …*
 
+701.1
 Art. 35
 1
 
@@ -1134,9 +1236,6 @@ primaire au plan d'affectation de zones et aux règlements et qui possèdent
 un intérêt digne de protection à ce qu'elles soient annulées ou modifiées.
 2
 
-21
-
-701.1
 Le recours doit être exercé dans les 30 jours dès la publication des décisions de l'assemblée primaire. Demeurent réservés les délais de recours
 prévus par la législation sur les élections et les votations (régularité du vote).
 3
@@ -1146,6 +1245,9 @@ LAT). Sa décision peut faire l'objet d'un recours au Tribunal cantonal dont le
 pouvoir d'examen se limite à la légalité. *
 4
 
+23
+
+701.1
 Art. 38
 
 Homologation
@@ -1190,9 +1292,6 @@ Si elle n'obtempère pas, il fait exécuter les travaux nécessaires aux frais d
 la commune et charge le département compétent de conduire la procédure.
 3
 
-22
-
-701.1
 3.4 … *
 Art. 41 *
 
@@ -1206,6 +1305,9 @@ Art. 43 *
 
 …
 
+24
+
+701.1
 4 Dispositions finales *
 Art. 44
 1
@@ -1249,9 +1351,6 @@ l'enquête publique est en cours lors de l'entrée en vigueur de la présente lo
 sont poursuivies selon l'ancien droit.
 1
 
-23
-
-701.1
 T1 Dispositions transitoires de la modification du 01.12.1998 *
 Art. T1-1 *
 L'adaptation de la nomenclature des actes législatifs auxquels la présente
@@ -1260,12 +1359,15 @@ loi fait référence s'opère comme il suit:
 
 a)
 
+le décret concernant les objectifs d'aménagement du territoire du 2 octobre 1992 s'intitule: décision concernant les objectifs d'aménagement
+du territoire du 2 octobre 1992;
+25
+
+701.1
 b)
 
 c)
 
-le décret concernant les objectifs d'aménagement du territoire du 2 octobre 1992 s'intitule: décision concernant les objectifs d'aménagement
-du territoire du 2 octobre 1992;
 le décret concernant la perception des contributions de propriétaires
 fonciers aux frais d'équipements et aux frais d'autres ouvrages publics
 du 15 novembre 1988 (décret sur les contributions des propriétaires
@@ -1288,7 +1390,7 @@ Les procédures déjà introduites auprès du Conseil d'Etat lors de l'entrée e
 vigueur de la modification du 9 septembre 2016 sont poursuivies selon l'ancien droit.
 1
 
-24
+26
 
 701.1
 
@@ -1497,7 +1599,7 @@ RO/AGS 1999 f 19,
 RO/AGS 1999 f 19,
 346 | d 19, 353
 
-25
+27
 
 701.1
 Adoption
@@ -1612,7 +1714,7 @@ Art. 22 al. 1, b)
 
 Art. 22 al. 2
 
-26
+28
 
 Modification
 introduit
@@ -1892,7 +1994,7 @@ modifié
 BO/Abl. 15/2014,
 47/2014
 
-27
+29
 
 701.1
 Adoption
@@ -2007,7 +2109,7 @@ Art. 10j
 
 Art. 10k
 
-28
+30
 
 Modification
 modifié
@@ -2329,7 +2431,7 @@ RO/AGS 2019-023,
 RO/AGS 2019-023,
 2019-024
 
-29
+31
 
 701.1
 Adoption
@@ -2474,7 +2576,39 @@ Art. T2-1
 
 introduit
 
-30
+13.02.2025
+13.02.2025
+13.02.2025
+13.02.2025
+13.02.2025
+13.02.2025
+13.02.2025
+
+Art. 9a
+Art. 9b
+Art. 9c
+Art. 9d
+Art. 9e
+Art. 26 al. 4
+Art. 26 al. 5
+
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+32
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 modifié
 bis
@@ -2530,6 +2664,13 @@ RO/AGS 2019-023,
 2019-024
 RO/AGS 2019-023,
 2019-024
+RO/AGS 2025-118
+RO/AGS 2025-118
+RO/AGS 2025-118
+RO/AGS 2025-118
+RO/AGS 2025-118
+RO/AGS 2025-118
+RO/AGS 2025-118
 
 701.1
 
@@ -2713,7 +2854,7 @@ Art. 7 al. 2
 
 01.12.1998 01.06.1999
 
-31
+33
 
 701.1
 Elément
@@ -2780,10 +2921,32 @@ Art. 9 al. 2
 
 modifié
 
+Art. 9a
+Art. 9b
+Art. 9c
+Art. 9d
+Art. 9e
 Art. 10 al. 1
 
-01.12.1998 01.06.1999
+13.02.2025
+13.02.2025
+13.02.2025
+13.02.2025
+13.02.2025
+01.12.1998
 
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.06.1999
+
+introduit
+introduit
+introduit
+introduit
+introduit
 modifié
 
 Art. 10 al. 2
@@ -2862,30 +3025,12 @@ Art. 10d
 
 introduit
 
-Art. 10e
-
-09.09.2016 15.04.2019
-
-introduit
-
-Art. 10f
-
-09.09.2016 15.04.2019
-
-introduit
-
-Art. 10g
-
-09.09.2016 15.04.2019
-
-introduit
-
 Art. 8 al. 2
 Art. 8 al. 2
 
 Art. 10a
 
-32
+34
 
 bis
 
@@ -2914,6 +3059,11 @@ RO/AGS 1999 f 19,
 346 | d 19, 353
 BO/Abl. 15/2014,
 47/2014
+RO/AGS 2025-118
+RO/AGS 2025-118
+RO/AGS 2025-118
+RO/AGS 2025-118
+RO/AGS 2025-118
 RO/AGS 1999 f 19,
 346 | d 19, 353
 RO/AGS 1999 f 19,
@@ -2942,20 +3092,32 @@ RO/AGS 2019-023,
 2019-024
 RO/AGS 2019-023,
 2019-024
-RO/AGS 2019-023,
-2019-024
-RO/AGS 2019-023,
-2019-024
-RO/AGS 2019-023,
-2019-024
 
 701.1
 Elément
-Art. 10h
+Art. 10e
 
 Adoption
 Entrée en vigueur Modification
 09.09.2016 15.04.2019
+introduit
+
+Art. 10f
+
+09.09.2016 15.04.2019
+
+introduit
+
+Art. 10g
+
+09.09.2016 15.04.2019
+
+introduit
+
+Art. 10h
+
+09.09.2016 15.04.2019
+
 introduit
 
 Art. 10i
@@ -3048,13 +3210,17 @@ Art. 14 al. 1
 
 modifié
 
-Art. 14 al. 1bis
+Art. 14 al. 1
+
+bis
 
 09.09.2016 15.04.2019
 
 introduit
 
-Art. 14 al. 1ter
+Art. 14 al. 1
+
+ter
 
 09.09.2016 15.04.2019
 
@@ -3106,24 +3272,6 @@ Art. 15 al. 1
 
 modifié
 
-Art. 15 al. 2
-
-01.12.1998 01.06.1999
-
-modifié
-
-Art. 15 al. 3
-
-01.12.1998 01.06.1999
-
-modifié
-
-Art. 15 al. 3, a)
-
-01.12.1998 01.06.1999
-
-introduit
-
 Source publication
 RO/AGS 2019-023,
 2019-024
@@ -3133,32 +3281,6 @@ RO/AGS 2019-023,
 2019-024
 RO/AGS 2019-023,
 2019-024
-RO/AGS 1999 f 19,
-346 | d 19, 353
-RO/AGS 2019-023,
-2019-024
-RO/AGS 1999 f 19,
-346 | d 19, 353
-RO/AGS 2019-023,
-2019-024
-RO/AGS 2019-023,
-2019-024
-RO/AGS 1999 f 19,
-346 | d 19, 353
-RO/AGS 1999 f 19,
-346 | d 19, 353
-RO/AGS 1999 f 19,
-346 | d 19, 353
-RO/AGS 2019-023,
-2019-024
-RO/AGS 1999 f 19,
-346 | d 19, 353
-RO/AGS 1999 f 19,
-346 | d 19, 353
-RO/AGS 1999 f 19,
-346 | d 19, 353
-RO/AGS 2019-023,
-2019-024
 RO/AGS 2019-023,
 2019-024
 RO/AGS 2019-023,
@@ -3171,10 +3293,36 @@ RO/AGS 2019-023,
 2019-024
 RO/AGS 1999 f 19,
 346 | d 19, 353
+RO/AGS 2019-023,
+2019-024
+RO/AGS 2019-023,
+2019-024
 RO/AGS 1999 f 19,
 346 | d 19, 353
 RO/AGS 1999 f 19,
 346 | d 19, 353
+RO/AGS 1999 f 19,
+346 | d 19, 353
+RO/AGS 2019-023,
+2019-024
+RO/AGS 1999 f 19,
+346 | d 19, 353
+RO/AGS 1999 f 19,
+346 | d 19, 353
+RO/AGS 1999 f 19,
+346 | d 19, 353
+RO/AGS 2019-023,
+2019-024
+RO/AGS 2019-023,
+2019-024
+RO/AGS 2019-023,
+2019-024
+RO/AGS 2019-023,
+2019-024
+RO/AGS 1999 f 19,
+346 | d 19, 353
+RO/AGS 2019-023,
+2019-024
 RO/AGS 1999 f 19,
 346 | d 19, 353
 RO/AGS 1999 f 19,
@@ -3182,16 +3330,28 @@ RO/AGS 1999 f 19,
 RO/AGS 1999 f 19,
 346 | d 19, 353
 
-33
+35
 
 701.1
 Elément
-Art. 15 al. 3, b)
+Art. 15 al. 2
 
 Adoption
 Entrée en vigueur Modification
 01.12.1998 01.06.1999
-introduit
+modifié
+
+Art. 15 al. 3
+
+01.12.1998 01.06.1999
+
+Art. 15 al. 3, a)
+
+01.12.1998 01.06.1999
+
+Art. 15 al. 3, b)
+
+01.12.1998 01.06.1999
 
 Art. 15 al. 4
 
@@ -3289,21 +3449,18 @@ Art. 22 al. 1, a)
 
 01.12.1998 01.06.1999
 
-Art. 22 al. 1, b)
-
-01.12.1998 01.06.1999
-
-Art. 22 al. 2
-
-01.12.1998 01.06.1999
-
-Art. 24a
-
-09.09.2016 15.04.2019
-
-34
+36
 
 Source publication
+RO/AGS 1999 f 19,
+346 | d 19, 353
+modifié
+RO/AGS 1999 f 19,
+346 | d 19, 353
+introduit
+RO/AGS 1999 f 19,
+346 | d 19, 353
+introduit
 RO/AGS 1999 f 19,
 346 | d 19, 353
 introduit
@@ -3375,168 +3532,269 @@ RO/AGS 1999 f 19,
 modifié
 RO/AGS 1999 f 19,
 346 | d 19, 353
-modifié
-RO/AGS 1999 f 19,
-346 | d 19, 353
-modifié
-RO/AGS 1999 f 19,
-346 | d 19, 353
-introduit
-RO/AGS 2019-023,
-2019-024
 
 701.1
 Elément
-Art. 25
-Art. 27
-Art. 27 al. 1
-Art. 27 al. 2
-Art. 27 al. 2
-Art. 27 al. 3
-Art. 28
-Art. 28
-Art. 29
-Art. 29
-Art. 30
-Art. 30
-Art. 31 al. 1
-Art. 31 al. 1
-Art. 31 al. 2
-Art. 31 al. 3
-Art. 31 al. 4
-Art. 31 al. 5
-Art. 32 al. 1
-Art. 32 al. 2
-Art. 32a
-Art. 33 al. 1
-Art. 33 al. 1bis
-Art. 33 al. 2
-Art. 33 al. 2
-Art. 33 al. 3
-Art. 33 al. 4
-Art. 33 al. 4
+Art. 22 al. 1, b)
 
 Adoption
 Entrée en vigueur Modification
-Source publication
-01.12.1998 01.06.1999
-révisé totalement RO/AGS 1999 f 19,
-346 | d 19, 353
-09.09.2016 15.04.2019
-titre modifié
-RO/AGS 2019-023,
-2019-024
-09.09.2016 15.04.2019
-modifié
-RO/AGS 2019-023,
-2019-024
 01.12.1998 01.06.1999
 modifié
-RO/AGS 1999 f 19,
-346 | d 19, 353
-09.09.2016 15.04.2019
-modifié
-RO/AGS 2019-023,
-2019-024
-09.09.2016 15.04.2019
-modifié
-RO/AGS 2019-023,
-2019-024
-01.12.1998 01.06.1999
-révisé totalement RO/AGS 1999 f 19,
-346 | d 19, 353
-09.09.2016 15.04.2019
-abrogé
-RO/AGS 2019-023,
-2019-024
-01.12.1998 01.06.1999
-révisé totalement RO/AGS 1999 f 19,
-346 | d 19, 353
-09.09.2016 15.04.2019
-abrogé
-RO/AGS 2019-023,
-2019-024
-01.12.1998 01.06.1999
-révisé totalement RO/AGS 1999 f 19,
-346 | d 19, 353
-09.09.2016 15.04.2019
-abrogé
-RO/AGS 2019-023,
-2019-024
-01.12.1998 01.06.1999
-modifié
-RO/AGS 1999 f 19,
-346 | d 19, 353
-09.09.2016 15.04.2019
-modifié
-RO/AGS 2019-023,
-2019-024
-09.09.2016 15.04.2019
-modifié
-RO/AGS 2019-023,
-2019-024
-09.09.2016 15.04.2019
-modifié
-RO/AGS 2019-023,
-2019-024
-09.09.2016 15.04.2019
-modifié
-RO/AGS 2019-023,
-2019-024
-09.09.2016 15.04.2019
-introduit
-RO/AGS 2019-023,
-2019-024
-01.12.1998 01.06.1999
-modifié
-RO/AGS 1999 f 19,
-346 | d 19, 353
-01.12.1998 01.06.1999
-modifié
-RO/AGS 1999 f 19,
-346 | d 19, 353
-09.09.2016 15.04.2019
-introduit
-RO/AGS 2019-023,
-2019-024
-09.09.2016 15.04.2019
-modifié
-RO/AGS 2019-023,
-2019-024
-09.09.2016 15.04.2019
-introduit
-RO/AGS 2019-023,
-2019-024
-01.12.1998 01.06.1999
-modifié
-RO/AGS 1999 f 19,
-346 | d 19, 353
-09.09.2016 15.04.2019
-modifié
-RO/AGS 2019-023,
-2019-024
-09.09.2016 15.04.2019
-modifié
-RO/AGS 2019-023,
-2019-024
-01.12.1998 01.06.1999
-modifié
-RO/AGS 1999 f 19,
-346 | d 19, 353
-09.09.2016 15.04.2019
-abrogé
-RO/AGS 2019-023,
-2019-024
 
-35
+Art. 22 al. 2
+
+01.12.1998 01.06.1999
+
+modifié
+
+Art. 24a
+
+09.09.2016 15.04.2019
+
+introduit
+
+Art. 25
+
+01.12.1998 01.06.1999
+
+révisé totalement
+
+Art. 26 al. 4
+Art. 26 al. 5
+Art. 27
+
+13.02.2025 01.01.2026
+13.02.2025 01.01.2026
+09.09.2016 15.04.2019
+
+introduit
+introduit
+titre modifié
+
+Art. 27 al. 1
+
+09.09.2016 15.04.2019
+
+modifié
+
+Art. 27 al. 2
+
+01.12.1998 01.06.1999
+
+modifié
+
+Art. 27 al. 2
+
+09.09.2016 15.04.2019
+
+modifié
+
+Art. 27 al. 3
+
+09.09.2016 15.04.2019
+
+modifié
+
+Art. 28
+
+01.12.1998 01.06.1999
+
+révisé totalement
+
+Art. 28
+
+09.09.2016 15.04.2019
+
+abrogé
+
+Art. 29
+
+01.12.1998 01.06.1999
+
+révisé totalement
+
+Art. 29
+
+09.09.2016 15.04.2019
+
+abrogé
+
+Art. 30
+
+01.12.1998 01.06.1999
+
+révisé totalement
+
+Art. 30
+
+09.09.2016 15.04.2019
+
+abrogé
+
+Art. 31 al. 1
+
+01.12.1998 01.06.1999
+
+modifié
+
+Art. 31 al. 1
+
+09.09.2016 15.04.2019
+
+modifié
+
+Art. 31 al. 2
+
+09.09.2016 15.04.2019
+
+modifié
+
+Art. 31 al. 3
+
+09.09.2016 15.04.2019
+
+modifié
+
+Art. 31 al. 4
+
+09.09.2016 15.04.2019
+
+modifié
+
+Art. 31 al. 5
+
+09.09.2016 15.04.2019
+
+introduit
+
+Art. 32 al. 1
+
+01.12.1998 01.06.1999
+
+modifié
+
+Art. 32 al. 2
+
+01.12.1998 01.06.1999
+
+modifié
+
+Art. 32a
+
+09.09.2016 15.04.2019
+
+introduit
+
+Art. 33 al. 1
+
+09.09.2016 15.04.2019
+
+modifié
+
+Art. 33 al. 1bis
+
+09.09.2016 15.04.2019
+
+introduit
+
+Art. 33 al. 2
+
+01.12.1998 01.06.1999
+
+modifié
+
+Source publication
+RO/AGS 1999 f 19,
+346 | d 19, 353
+RO/AGS 1999 f 19,
+346 | d 19, 353
+RO/AGS 2019-023,
+2019-024
+RO/AGS 1999 f 19,
+346 | d 19, 353
+RO/AGS 2025-118
+RO/AGS 2025-118
+RO/AGS 2019-023,
+2019-024
+RO/AGS 2019-023,
+2019-024
+RO/AGS 1999 f 19,
+346 | d 19, 353
+RO/AGS 2019-023,
+2019-024
+RO/AGS 2019-023,
+2019-024
+RO/AGS 1999 f 19,
+346 | d 19, 353
+RO/AGS 2019-023,
+2019-024
+RO/AGS 1999 f 19,
+346 | d 19, 353
+RO/AGS 2019-023,
+2019-024
+RO/AGS 1999 f 19,
+346 | d 19, 353
+RO/AGS 2019-023,
+2019-024
+RO/AGS 1999 f 19,
+346 | d 19, 353
+RO/AGS 2019-023,
+2019-024
+RO/AGS 2019-023,
+2019-024
+RO/AGS 2019-023,
+2019-024
+RO/AGS 2019-023,
+2019-024
+RO/AGS 2019-023,
+2019-024
+RO/AGS 1999 f 19,
+346 | d 19, 353
+RO/AGS 1999 f 19,
+346 | d 19, 353
+RO/AGS 2019-023,
+2019-024
+RO/AGS 2019-023,
+2019-024
+RO/AGS 2019-023,
+2019-024
+RO/AGS 1999 f 19,
+346 | d 19, 353
+
+37
 
 701.1
 Elément
+Art. 33 al. 2
+
+Adoption
+Entrée en vigueur Modification
+09.09.2016 15.04.2019
+modifié
+
+Art. 33 al. 3
+
+09.09.2016 15.04.2019
+
+modifié
+
+Art. 33 al. 4
+
+01.12.1998 01.06.1999
+
+modifié
+
+Art. 33 al. 4
+
+09.09.2016 15.04.2019
+
+abrogé
+
 Art. 33 al. 5
 
-Adoption
-Entrée en vigueur Modification
 01.12.1998 01.06.1999
+
 introduit
 
 Art. 33 al. 5
@@ -3674,9 +3932,17 @@ Art. T2-1
 
 introduit
 
-36
+38
 
 Source publication
+RO/AGS 2019-023,
+2019-024
+RO/AGS 2019-023,
+2019-024
+RO/AGS 1999 f 19,
+346 | d 19, 353
+RO/AGS 2019-023,
+2019-024
 RO/AGS 1999 f 19,
 346 | d 19, 353
 RO/AGS 2019-023,
@@ -3724,3 +3990,7 @@ RO/AGS 2019-023,
 2019-024
 RO/AGS 2019-023,
 2019-024
+
+701.1
+
+39
