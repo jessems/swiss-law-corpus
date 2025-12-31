@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.10"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2025-04-09"
-source: "https://www.lexfind.ch/tolv/252064/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258254/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11135"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur la formation professionnelle (LFP)
 
 Etat au
-9 avril 2025
+1er janvier 2026
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021);
@@ -39,11 +39,11 @@ La réalisation de cette tâche implique une participation active de tous les ac
 du travail. Celles-ci définissent les besoins en matière de qualifications
 professionnelles et participent notamment à la recherche ainsi qu'à la mise en
 place de filières de formation correspondantes.
+3
+
 Dans la mise en œuvre de sa politique, le canton veille à une application
 coordonnée du droit fédéral et s'appuie également sur les recommandations
 émanant d'instances intercantonales.
-3
-
 Champ
 d'application
 
@@ -208,7 +208,7 @@ législations fédérale et cantonale relatives à l'assurance-chômage.
 b) en général
 3)
 
-Teneur selon L du 26 septembre 2023 (FO 2023 N° 42) avec effet au 1 er janvier 2024
+Teneur selon L du 26 septembre 2023 (FO 2023 N° 42) avec effet au 1er janvier 2024
 
 3
 
@@ -346,7 +346,8 @@ manifestent dans un domaine professionnel spécifique, ou d'en supprimer
 lorsque leur utilité n'est plus démontrée.
 Formation
 Art. 165) 1La formation continue à des fins professionnelles permet à des
-continue à des fins adultes d’acquérir, de compléter, d’approfondir et d’actualiser des qualifications
+continue à des fins
+adultes d’acquérir, de compléter, d’approfondir et d’actualiser des qualifications
 professionnelles
 
 professionnelles afin notamment de:
@@ -359,9 +360,9 @@ de leur activité professionnelle.
 Elle leur permet notamment d'acquérir des titres de formation professionnelle
 initiale ou supérieure ou d'élargir leurs connaissances à travers des attestations
 de fréquentation de cours ou des évaluations de cours.
-Elle s’acquiert en principe en intégrant une formation structurée non formelle.
-
 3
+
+Elle s’acquiert en principe en intégrant une formation structurée non formelle.
 
 4)
 5)
@@ -502,11 +503,11 @@ l'objet d'un contrat conformément à l'article 28.
 
 Au surplus, elles sont soumises à la réglementation de l'institution qu'elles
 fréquentent.
+4
+
 Les personnes effectuant une formation modulaire au sens de l’article 13a
 suivent leur formation en établissement scolaire et sont en principe domiciliées
 dans le canton, sous réserve d’accords intercantonaux.
-4
-
 Les personnes en
 maturité
 professionnelle
@@ -786,10 +787,12 @@ formation
 2
 Le canton veille à ce que ces enseignant-e-s possèdent les titres requis et
 professionnelle
-remplissent les exigences de formation pédagogique. Il précise au besoin les
+remplissent
+les exigences de formation pédagogique. Il précise au besoin les
 initiale
 
 exigences de formation.
+
 Enseignement de
 la culture générale
 et des branches
@@ -812,7 +815,8 @@ CHAPITRE 2
 Formation supérieure et continue
 Enseignement
 Art. 41 1L'enseignement dans les filières de formation professionnelle
-dans les filières de supérieure est assuré par des enseignant-e-s dont la formation est définie dans
+dans les filières de
+supérieure est assuré par des enseignant-e-s dont la formation est définie dans
 formation
 une ordonnance fédérale.
 professionnelle
@@ -825,7 +829,8 @@ cette ordonnance. Il précise au besoin les exigences de formation.
 
 Enseignement
 Art. 42 1L'enseignement dans les filières de formation continue à des fins
-dans les filières de professionnelles est assuré par des formateur-trice-s ou des enseignant-e-s.
+dans les filières de
+professionnelles est assuré par des formateur-trice-s ou des enseignant-e-s.
 formation continue
 2
 à des fins
@@ -894,11 +899,11 @@ Organisation
 Art. 47 1Les autorités cantonales définies au titre VII de la présente loi sont
 responsables de la formation professionnelle et de la formation continue dans
 son ensemble.
+2
+
 Elles sont responsables de la gestion et de la mise en œuvre de l'offre de
 formation professionnelle conformément aux prescriptions fédérales et
 cantonales.
-2
-
 3
 
 Des tâches d'exécution peuvent être déléguées à des tiers, notamment à des
@@ -933,10 +938,10 @@ Lorsqu'une profession n'est pas représentée par une organisation du monde du
 travail ou lorsque celle-ci n'est pas active, les autorités cantonales peuvent
 prendre des mesures au sens de l'alinéa 2 si des actions d'encouragement
 s'avèrent nécessaires.
-Elles encouragent spécialement les formations continues en vue de l’obtention
-d’un titre de formation professionnelle initiale.
 4
 
+Elles encouragent spécialement les formations continues en vue de l’obtention
+d’un titre de formation professionnelle initiale.
 5
 
 Elles encouragent également:
@@ -1220,6 +1225,10 @@ prend en considération leurs besoins dans l'organisation des offres de formatio
 
 La direction générale du CPNE met en place des commissions sur des
 thématiques particulières dans chaque pôle ou site.
+5
+
+La moitié au moins des membres de la direction d’un pôle a une charge
+d’enseignement.
 Conseil et
 commissions
 
@@ -1253,25 +1262,26 @@ Tous les coûts engendrés par les prestations assumées par les autres
 établissements sont supportés par chacun d'eux après déduction des
 contributions cantonales, lesquelles comprennent les contributions fédérales et
 autres montants perçus.
-Formation
-modulaire
 8)
 
 16
 
-Teneur selon L du 26 septembre 2023 (FO 2023 N° 42) avec effet au 1 er janvier 2024
+Teneur selon L du 26 septembre 2023 (FO 2023 N° 42) avec effet au 1er janvier 2024
 
 414.10
+Formation
+modulaire
+
 Art. 63a9) 1L’Etat prend en charge le coût de la formation modulaire qui mène
 à l’obtention d’un premier titre de formation professionnelle initiale, pour les
 formations des prestataires qu’il détermine, lorsque cette mesure apparaît
 proportionnée et de nature à maintenir ou insérer la personne bénéficiaire dans
 la vie professionnelle.
+2
+
 L’Etat participe au coût de la formation modulaire pour les personnes déjà au
 bénéfice d’un premier titre à raison de 90% du coût. La personne bénéficiaire
 prend en charge le coût résiduel, mais au maximum 1'000 francs.
-2
-
 3
 
 La prise en charge de la formation modulaire est subsidiaire aux autres
@@ -1317,11 +1327,11 @@ l’obtention d’un premier titre de formation professionnelle initiale, y comp
 financement des compétences de base, pour les formations des prestataires
 qu’il détermine, lorsque cette mesure apparaît proportionnée et de nature à
 maintenir ou insérer la personne bénéficiaire dans la vie professionnelle.
+2
+
 L’Etat participe au coût de la formation continue pour les personnes déjà au
 bénéfice d’un premier titre à raison de 90% du coût. La personne bénéficiaire
 prend en charge le coût résiduel, mais maximum 1'000 francs.
-2
-
 3
 
 La prise en charge au titre de la formation continue est subsidiaire aux autres
@@ -1340,7 +1350,6 @@ forme d'un forfait versé au canton.
 Le canton octroie en principe des enveloppes financières liées aux mandats de
 prestations attribués aux établissements reconnus de la formation
 professionnelle et de la formation continue.
-
 9)
 
 Introduit par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er janvier 2022 et modifié par L
@@ -1389,6 +1398,7 @@ moyens
 d'enseignement moyens d'enseignement qui leur sont nécessaires pour suivre les cours
 
 dispensés au sein de l'établissement scolaire qu'elles fréquentent.
+
 Procédures de
 reconnaissance et
 de validation des
@@ -1492,8 +1502,8 @@ Art. 7314) 1Les décisions prises en application de la présente loi peuvent fai
 l'objet d'un recours au département puis auprès du Tribunal cantonal.
 2
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 197915),
-s'applique pour le surplus.
+La loi sur la procédure administrative (LPA), du 18 mars 202515), s'applique pour
+le surplus.
 Abrogation
 
 Art. 74 Sont abrogées:
