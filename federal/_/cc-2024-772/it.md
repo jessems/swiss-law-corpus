@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/772"
 title: "Ordinanza del 27 novembre 2024 concernente la legge federale sugli obiettivi in materia di protezione del clima, l’innovazione e il rafforzamento della sicurezza energetica (Ordinanza sulla protezione del clima, OOCli)"
 short: "OOCli"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/772/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2024-772-20250101-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/772/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2024-772-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente la legge federale sugli obiettivi in materia di protezi
 
 (Ordinanza sulla protezione del clima, OOCli)
 
-del 27 novembre 2024 (Stato 1° gennaio 2025)
+del 27 novembre 2024 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -183,10 +183,10 @@ Agli operatori indicati di seguito è concesso un aiuto finanziario soltanto se 
 
 <sup>3</sup>
 
-Un’associazione di categoria può presentare domanda per un programma di settore se i provvedimenti sono realizzati esclusivamente in imprese del settore che occupano meno di 250 collaboratori e che:
+Un’associazione di categoria può presentare domanda per un programma di settore se i provvedimenti sono realizzati esclusivamente in imprese del settore che:
 
-- a. presentano un consumo annuo di calore pari al massimo a 5 GWh; o
-- b. presentano un consumo annuo di elettricità pari al massimo a 0,5 GWh.
+- a. occupano meno di 250 collaboratori; e
+- b. presentano un consumo annuo di calore pari al massimo a 5 Gwh e di elettricità pari al massimo a 0,5 GWh.[^6]
 
 <sup>4</sup>
 
@@ -465,7 +465,7 @@ Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle 
 
 ###### Art. 34 Modifica di un altro atto normativo
 
-La modifica dell’ordinanza del 1° novembre 2017[^6] sull’energia è disciplinata nell’allegato 3.
+La modifica dell’ordinanza del 1° novembre 2017[^7] sull’energia è disciplinata nell’allegato 3.
 
 ###### Art. 35 Entrata in vigore
 
@@ -479,7 +479,7 @@ Allegato 1
 
 ## 1 Categorizzazione: principio
 
-La categorizzazione delle emissioni a monte e a valle si basa sullo stato della scienza, segnatamente sullo standard «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» (2011)[^7] del Greenhouse Gas Protocol.
+La categorizzazione delle emissioni a monte e a valle si basa sullo stato della scienza, segnatamente sullo standard «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» (2011)[^8] del Greenhouse Gas Protocol.
 
 ## 2 Categorie di emissioni a monte
 
@@ -543,7 +543,7 @@ Allegato 2
 - 3.1
   Il CO<sub>2</sub> catturato deve provenire da uno degli impianti o da una delle fonti riportati qui di seguito:
   - a. impianti con emissioni di CO<sub>2</sub> derivanti da processi, come gli impianti per la produzione di clinker di cemento;
-  - b. impianti il cui scopo principale consiste nello smaltimento dei rifiuti urbani o speciali secondo l’articolo 3 lettere a e c dell’ordinanza del 4 dicembre 2015[^8] sui rifiuti;
+  - b. impianti il cui scopo principale consiste nello smaltimento dei rifiuti urbani o speciali secondo l’articolo 3 lettere a e c dell’ordinanza del 4 dicembre 2015[^9] sui rifiuti;
   - c. impianti esistenti per la produzione di calore di processo ad alta temperatura (800 gradi Celsius o superiore);
   - d. fonti biogene; o
   - e. l’atmosfera.
@@ -567,14 +567,15 @@ Allegato 3
 
 # Modifica di un altro atto normativo
 
-...[^9]
+...[^10]
 
 [^1]: RS 814.310
 [^2]: RS 641.71
 [^3]: RS 641.711
 [^4]: RS 221.434
 [^5]: RS 641.711
-[^6]: RS 730.01
-[^7]: Lo standard «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» del Greenhouse Gas Protocol può essere consultato gratuitamente all’indirizzo Internet www.ghgprotocol.org > Standards & Guidance > Scope 3 Standard.
-[^8]: RS 814.600
-[^9]: La mod. può essere consultata nella RU 2024 772
+[^6]: Nuovo testo giusta la cifra III dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^7]: RS 730.01
+[^8]: Lo standard «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» del Greenhouse Gas Protocol può essere consultato gratuitamente all’indirizzo Internet www.ghgprotocol.org > Standards & Guidance > Scope 3 Standard.
+[^9]: RS 814.600
+[^10]: La mod. può essere consultata nella RU 2024 772
