@@ -1,355 +1,602 @@
 ---
 jurisdiction: "BS"
 number: "497.120"
-title: "Verordnung betreffend die kantonale Archäologie"
+title: "Archäologieverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/240705/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257119/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4689"
 format: "pdf"
 ---
 
-Archäologie: Verordnung
+Denkmalschutz / Archäologische Forschung
 
 497.120
 
-Verordnung betreffend die kantonale Archäologie
-Vom 9. Dezember 2008 (Stand 1. Januar 2009)
+Archäologieverordnung
+(AV)
+Vom 16. Dezember 2025 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf das Gesetz über den Denkmalschutz vom 20. März 1980 1), beschliesst nachfolgende
-Verordnung:
+gestützt auf das Gesetz über den Denkmalschutz vom 20. März 1980 1), unter Verweis auf seine Erläuterungen Nr. P251662,
+beschliesst:
 
-I. Organisation und Kompetenzen
+1. Allgemeine Bestimmungen
 § 1
 
-Bezeichnung der zuständigen Organe
+Geltungsbereich
 
-Das Präsidialdepartement ist das für die kantonale Archäologie zuständige Departement. Ihm untersteht die Archäologische Bodenforschung.
+Diese Verordnung regelt den Vollzug des Gesetzes über den Denkmalschutz, soweit Fragen der
+kantonalen Archäologie betroffen sind.
 2
-Dem Präsidialdepartement steht als beratendes Organ die Kommission für Bodenfunde zur Seite.
+Die kantonale Archäologie umfasst Fragen betreffend archäologische und naturgeschichtliche Denkmäler auf Kantonsgebiet.
 1
 
-(I.)1. Kommission für Bodenfunde 2)
 § 2
 
-Organisation
+Begriffe
 
-Die Kommission besteht aus sieben Mitgliedern. Der Regierungsrat wählt auf Antrag des Präsidialdepartements die Präsidentin oder den Präsidenten und die Mitglieder der Kommission, wobei namentlich das Bau- und Verkehrsdepartement, das Historische Museum, das Seminar für Ur- und Frühgeschichte, die Industriellen Werke Basel, die Historische und Antiquarische Gesellschaft vertreten
-sein sollen.
-2
-Die Amtsdauer beträgt vier Jahre.
-3
-Die Kantonsarchäologin oder der Kantonsarchäologe nimmt an den Sitzungen der Kommission für
-Bodenfunde mit beratender Stimme teil.
-4
-Die Denkmalpflegerin oder der Denkmalpfleger kann mit beratender Stimme an den Sitzungen teil nehmen.
+Dem Gesetz über den Denkmalschutz sowie der vorliegenden Verordnung liegen die folgenden Be griffsbedeutungen zugrunde:
+a)
+Zu den archäologischen Denkmälern gehören namentlich archäologische Funde, Fundkomplexe, Befunde sowie Fundstellen, die Aufschluss über die Existenz des Menschen
+oder sein Handeln in der Vergangenheit geben.
+b)
+Zu den naturgeschichtlichen Denkmälern gehören namentlich herausragende geologische
+und paläontologische Funde und Befunde, die Aufschluss über die Entwicklung der
+Landschaft sowie tierischen und pflanzlichen Lebens der Vergangenheit geben.
+c)
+Ein archäologischer oder naturgeschichtlicher Fund ist eine einzelne bewegliche Sache,
+die für sich alleine betrachtet von wissenschaftlichem Wert ist und die sich im Erdreich
+befindet oder aus dem Erdreich geborgen wurde.
+d)
+Ein archäologischer oder naturgeschichtlicher Fundkomplex umfasst mehrere Funde, die
+in einem engen Zusammenhang zueinanderstehen, denen als Gesamtheit wissenschaftlicher Wert zukommt und die sich im Erdreich befinden oder aus dem Erdreich geborgen
+wurden.
+e)
+Als archäologischer Befund wird die Gesamtheit der archäologischen Strukturen, wie
+Kulturschichten, Mauerreste, Böden, Brunnen, Gräber bezeichnet.
+f)
+Als naturgeschichtlicher Befund wird die Gesamtheit der naturgeschichtlichen Strukturen
+wie Schichten, Gesteinsformationen bezeichnet.
+g)
+Als archäologische oder naturgeschichtliche Fundstelle wird ein Gebiet bezeichnet, in
+dem Funde, Fundkomplexe sowie Befunde einer oder mehrerer Epochen im Boden vorhanden sind. Die Fundstelle umfasst im Wesentlichen den Untergrund.
 1
 
 § 3
-1
-2
 
-Aufgaben
+Zuständigkeit und Organisation
 
-Die Kommission für Bodenfunde erfüllt die ihr von Gesetzes wegen obliegenden Aufgaben.
-Sie hat dem Präsidialdepartement jährlich über ihre Tätigkeit Bericht zu erstatten.
-
-(I.)2. Archäologische Bodenforschung
-§ 4
-
-Aufgaben
-
-Die Archäologische Bodenforschung erfüllt die ihr nach Gesetz zustehenden Aufgaben. Im Hinblick
-auf die Denkmäler gemäss § 5 Abs. 2 Ziff. 7 des Gesetzes hat sie insbesondere die folgenden Pflich ten:
-1.
-Einleitung und Durchführung von archäologischen Untersuchungen als Bestandesaufnahme archäologischer Substanz sowie zur Erforschung der Stadtgeschichte. Über grössere
-Grabungen sind die Kommission für Bodenfunde und allenfalls die betroffenen Gemeinden zu orientieren. Die Kosten gehen zu Lasten der im Budget bewilligten Beträge; für
-grössere Vorhaben bleiben Spezialvorlagen vorbehalten.
-2.
-Erstellung und Nachführung des archäologischen Planes.
+Das Präsidialdepartement ist das für die kantonale Archäologie zuständige Departement. Die Archäologische Bodenforschung ist das zuständige Amt.
 1
 
 1)
-2)
 
-SG 497.100.
-Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
+SG 497.100
 
 1
 
-Archäologie: Verordnung
-
-3.
-
-4.
-5.
-
-6.
-7.
-8.
-§ 5
+Denkmalschutz / Archäologische Forschung
 
 497.120
 
-Bergen von Funden, Erstellung einer Dokumentation über die Befunde, Auswertung der
-Funde und Befunde in einem Grabungsbericht, gegebenenfalls Publikation in geeigneter
-Form.
-Inventarisation archäologischer Funde und Fundkomplexe.
-Fachliche Bearbeitung im Verfahren auf Eintragung ins Denkmalverzeichnis zuhanden
-der Kommission für Bodenfunde; Überwachung der eingetragenen archäologischen und
-naturgeschichtlichen Denkmäler.
-Beratung von Privaten und Behörden sowie Öffentlichkeitsarbeit in Fragen, welche die
-kantonale Archäologie betreffen.
-Erstattung des Jahresberichtes zuhanden der Kommission für Bodenfunde und des Präsidialdepartements.
-Abgrenzung der Bereiche Denkmalpflege und kantonale Archäologie.
-Grundsatz
-
-Für Untersuchungen am aufgehenden Mauerwerk ist in der Regel die Denkmalpflege zuständig, für
-Grabungen die Archäologische Bodenforschung.
-2
-Bei sich überschneidenden Aufgaben legen die beiden Ämter die Art der Zusammenarbeit und die
-Abgrenzung der Zuständigkeiten fest. Können sich die beiden Ämter nicht einigen, so entscheidet der
-Regierungsrat endgültig.
-1
-
-II. Denkmäler
-(II.)1. Denkmalverzeichnis, eingetragene archäologische oder naturgeschichtliche Denkmäler
-§ 6
-
-Antrag auf Eintragung ins Denkmalverzeichnis
-
-Die Kommission für Bodenfunde unterbreitet dem Präsidialdepartement von sich aus oder auf Gesuch der Archäologischen Bodenforschung oder der Eigentümerschaft das Antragsbegehren auf Eintragung ins Denkmalverzeichnis.
-2
-Das Begehren muss insbesondere enthalten:
-1.
-Begründung;
-2.
-Wissenschaftliche Würdigung des Objektes durch die Archäologische Bodenforschung;
-3.
-Schutzumfang.
-1
-
-Das Präsidialdepartement gibt der betroffenen Eigentümerin oder dem betroffenen Eigentümer
-Kenntnis vom Begehren. Das Schreiben soll insbesondere enthalten:
-1.
-Die wissenschaftliche Würdigung und Begründung;
-2.
-Orientierung über die Rechtsfolgen;
-3.
-Eine Frist zur schriftlichen Stellungnahme.
+Für die kantonale Archäologie und entsprechende Grabungen ist die Archäologische Bodenforschung, für die kantonale Denkmalpflege und entsprechende Untersuchungen am aufgehenden Mauerwerk ist die Kantonale Denkmalpflege zuständig.
 3
-
-Der Regierungsrat legt fest, welche Departemente in einem Mitberichtsverfahren angehört werden.
-Nach Vorliegen dieser Mitberichte und der Stellungnahme der Eigentümerschaft legt das Präsidialdepartement dem Regierungsrat seinen Antrag über die Eintragung in das Denkmalverzeichnis zur Be schlussfassung vor.
+Die Archäologische Bodenforschung kann die Erfüllung von Aufgaben gemäss dieser Verordnung,
+soweit sie archäologische und naturgeschichtliche Funde betreffen, an Dritte übertragen. Entsprechende Vereinbarungen unterstehen der Genehmigung durch die Vorsteherin oder den Vorsteher des Präsidialdepartements.
 4
-5
+Archäologische Untersuchungen sowie systematisches Auflesen von Funden oder Fundkomplexen,
+insbesondere mit Hilfsmitteln wie Metalldetektoren, dürfen nur von der Archäologischen Bodenforschung oder in deren Auftrag durchgeführt werden.
+2
+
+§ 4
+
+Sorgfaltspflicht
+
+Der Kanton, die Gemeinden und Private haben in ihrer Tätigkeit dafür zu sorgen, dass archäologische
+und naturgeschichtliche Denkmäler geschont und, wo das öffentliche Interesse an diesen überwiegt,
+ungeschmälert erhalten bleiben. Zu diesem Zweck beziehen sie die Archäologische Bodenforschung
+frühzeitig in die Planung ihrer Tätigkeit ein.
+1
+
+§ 5
+
+Kostentragung
+
+Die Kosten, die bei Bodeneingriffen für archäologische Untersuchungen, archäologische Grabungen
+und vorsorgliche Massnahmen gemäss § 38 anfallen, trägt der Kanton.
+2
+Kosten, die im Rahmen eines Bodeneingriffs ohnehin angefallen wären, sind von der Verursacherin
+oder dem Verursacher zu tragen.
+3
+Für Bodeneingriffe im öffentlichen Raum gilt die Kostentragungsregelung von § 32 Gesetz über die
+Nutzung des öffentlichen Raumes (NöRG) vom 16. Oktober 2013 2).
+1
+
+2. Die Archäologische Bodenforschung
+§ 6
+1
+
+2)
+
+Aufgaben der Archäologischen Bodenforschung
+
+Der Archäologischen Bodenforschung obliegen insbesondere folgende Aufgaben:
+a)
+Aufsicht über die Erhaltung und die Sicherung der archäologischen und naturgeschichtlichen Denkmäler;
+b)
+Beratung von Privaten und Behörden in Fragen, welche die kantonale Archäologie betreffen;
+c)
+Einleitung und Durchführung von Untersuchungen und Erstellung einer Dokumentation
+über Befunde als Bestandesaufnahme archäologischer und naturgeschichtlicher Funde,
+Fundkomplexe und Befunde sowie zur Erforschung der Stadtgeschichte;
+d)
+Bergen von archäologischen und naturgeschichtlichen Funden und Fundkomplexen und
+deren Integration in die archäologische Sammlung der Archäologischen Bodenforschung
+respektive einer anderen kantonalen Sammlung, soweit sie nicht an Ort und Stelle belassen werden;
+e)
+Inventarisation und Konservierung archäologischer und naturgeschichtlicher Funde und
+Fundkomplexe. Vorbehalten bleiben die Zuständigkeit der staatlichen Museen sowie Vereinbarungen mit diesen gemäss § 7;
+f)
+Auswertung der archäologischen und naturgeschichtlichen Funde und Fundkomplexe sowie der Befunde in einem Grabungsbericht, gegebenenfalls Publikation in geeigneter
+Form;
+g)
+Archivierung archäologischer und naturgeschichtlicher Dokumentationen;
+
+SG 724.100
+
+2
+
+Denkmalschutz / Archäologische Forschung
+
+h)
+
+i)
+j)
+k)
+
+l)
 
 § 7
 
-Schutzumfang
+497.120
 
-Der Eintragungsbeschluss des Regierungsrates bezeichnet den Schutzumfang. Sollen nur Teile von
-Objekten in das Denkmalverzeichnis aufgenommen werden, sind diese genau zu bezeichnen.
+Betreuung der archäologischen Sammlung, namentlich die Aufbewahrung, Pflege,
+Erschliessung und Ausleihe der auf Kantonsgebiet geborgenen archäologischen und naturgeschichtlichen Funde. Vorbehalten bleiben die Zuständigkeit der staatlichen Museen
+sowie Vereinbarungen mit diesen gemäss § 7;
+Öffentlichkeitsarbeit in Bezug auf die kantonale Archäologie;
+Erstellung und Nachführung des Archäologischen Planes gemäss § 24b des Gesetzes über
+den Denkmalschutz;
+Prüfung von Massnahmen im Zusammenhang mit Baubegehren sowie mit dem Erlass
+von Bebauungsplänen gemäss § 101 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 3);
+Fachliche Bearbeitung im Verfahren auf Eintragung ins Denkmalverzeichnis zuhanden
+der Kommission für Bodenfunde.
+Zusammenarbeit mit den staatlichen Museen und der Forschung
+
+Die Archäologische Bodenforschung und die kantonalen staatlichen Museen können miteinander
+Vereinbarungen über die Betreuung von kantonalen archäologischen und naturgeschichtlichen Funden
+aus den musealen Sammlungen abschliessen.
+2
+Die Museen des Kantons Basel-Stadt haben ein vorrangiges Ausleihrecht über bisherige und zukünftige Funde sowie Fundkomplexe der von der Archäologischen Bodenforschung betreuten archäologischen Sammlung.
+3
+Die Archäologische Bodenforschung gewährt der Forschung Zugang zur archäologischen Sammlung
+und zu den Archiven. Dabei ist die Betriebsordnung der Archäologischen Bodenforschung zu beachten.
 1
 
 § 8
 
-Mitteilung des Beschlusses
+Öffentlichkeitsarbeit
 
-Die Staatskanzlei teilt den Beschluss des Regierungsrates der Eigentümerschaft und den rekursberechtigten Organisationen schriftlich mit.
+Die Archäologische Bodenforschung betreibt sachdienliche Öffentlichkeitsarbeit in Bezug auf
+archäologische und naturgeschichtliche Denkmäler und ermöglicht Teilhabe insbesondere durch:
+a)
+Veröffentlichung und Vermittlung von Resultaten von Grabungs- und Forschungsprojekten;
+b)
+Medieninformationen;
+c)
+Angebote für Bildungseinrichtungen der Primär- bis Tertiärbildungsstufe;
+d)
+Einrichtung und Unterhalt von Archäologischen Informationsstellen.
 1
-
-2
-
-Archäologie: Verordnung
-
-497.120
-
-Die Mitteilung hat eine Begründung und eine Rechtsmittelbelehrung zu enthalten. Für die Begründung kann auf die Unterlagen verwiesen werden, die der Eigentümerschaft bei der Aufforderung zur
-Stellungnahme zugestellt worden sind.
-3
-Die Staatskanzlei veröffentlicht den Beschluss über die Eintragung mit Rechtsmittelbelehrung im
-Kantonsblatt.
-2
 
 § 9
 
-Streichung
+Einsehbarkeit des Plans der Archäologiezonen
 
-Beabsichtigt der Regierungsrat von sich aus oder auf Begehren der Eigentümerschaft, ein archäologisches oder naturgeschichtliches Denkmal aus dem Verzeichnis zu streichen, wird das Präsidialdepartement beauftragt, die Stellungnahme der Kommission für Bodenfunde einzuholen.
+Die Archäologische Bodenforschung erstellt den Plan der Archäologiezonen gemäss § 24b des Gesetzes über den Denkmalschutz.
 2
-Die Kommission für Bodenfunde holt ihrerseits die Stellungnahme der Archäologischen Bodenforschung ein.
-3
-Nach Einholen der Stellungnahmen der im Mitberichtsverfahren anzuhörenden Departemente stellt
-das Präsidialdepartement dem Regierungsrat Antrag.
-4
-Die Staatskanzlei teilt den Beschluss des Regierungsrates der antragstellenden Eigentümerschaft und
-den rekursberechtigten Organisationen mit.
-5
-Die Staatskanzlei veröffentlicht den Streichungsbeschluss mit Rechtsmittelbelehrung im Kantonsblatt.
+Der Plan der Archäologiezonen ist mittels direkten elektronischen Zugriffs öffentlich zugänglich.
+Ausgenommen sind Unterlagen, welche die Privatsphäre betreffen, beispielsweise Pläne oder Fotografien.
 1
 
 § 10
 
-Veränderungen an einem eingetragenen archäologischen oder naturgeschichtlichen
-Denkmal
+Stellungnahme zu Baubegehren
 
-Für jede Veränderung an einem archäologischen oder naturgeschichtlichen Denkmal hat die Bauherrschaft dem Bauinspektorat 3) ein Baubegehren oder ein Gesuch einzureichen.
-2
-Vor Einreichen des Baubegehrens bzw. des Gesuches hat die Bauherrschaft die Archäologische Bodenforschung über das Vorhaben mündlich oder schriftlich zu informieren. Die Archäologische Bodenforschung ist zur Beratung der Bauherrschaft verpflichtet.
-1
-
-§ 11
-
-Nicht archäologische oder naturgeschichtliche Denkmäler
-
-Das Verfahren bezüglich nicht archäologischer oder naturgeschichtlicher Denkmäler richtet sich nach
-der Verordnung betreffend die Denkmalpflege.
-1
-
-(II.)2. Archäologischer Plan, nicht eingetragene archäologische oder naturgeschichtliche Denkmäler
-§ 12
-
-Archäologischer Plan
-
-Die Archäologische Bodenforschung erstellt einen Plan, in dem die Gebiete bezeichnet werden, in
-denen archäologische und naturgeschichtliche Funde von erheblichem wissenschaftlichem Wert zu erwarten sind. Dieser Plan ist der Vorsteherin oder dem Vorsteher des Präsidialdepartements zur Kenntnis zu bringen. Er ist bei der Archäologischen Bodenforschung und beim Bauinspektorat 4) öffentlich
-aufzulegen. Für die Gemeinden Bettingen und Riehen ist der Plan ausserdem in der Gemeindekanzlei
-öffentlich aufzulegen.
-2
-Das Bauinspektorat 5) überweist alle Baugesuche in diesen Gebieten der Archäologischen Bodenforschung. Diese orientiert und berät die Eigentümerschaft und die Bauleitung und überwacht erforderlichenfalls die Ausgrabungsarbeiten.
+Das Bau- und Gastgewerbeinspektorat respektive die Allmendverwaltung überweist alle Baubegehren, die Archäologiezonen oder Grossbauprojekte betreffen und die Bodeneingriffe vorsehen, an die
+Archäologische Bodenforschung zur Stellungnahme.
 1
 
 3)
-4)
-5)
 
-§ 10 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 12 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 12 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
+SG 730.100
 
 3
 
-Archäologie: Verordnung
-
-§ 13
+Denkmalschutz / Archäologische Forschung
 
 497.120
 
-Vorsorgliche Massnahmen
+3. Die Kommission für Bodenfunde
+§ 11
 
-Der Antrag auf eine vorsorgliche Massnahme ist von der Kommission für Bodenfunde mit Begrün dung dem Präsidialdepartement einzureichen. Bei Objekten, die auf Gemeindegebiet liegen, ist vorgängig die Stellungnahme des Gemeinderates einzuholen.
+Zusammensetzung der Kommission
+
+Das Präsidialdepartement stellt dem Regierungsrat Antrag auf Wahl der Präsidentin oder des Präsi denten und der weiteren Mitglieder der Kommission.
 2
-Liegt Gefahr im Verzug, so kann der Antrag auch durch die Archäologische Bodenforschung direkt
-an das Präsidialdepartement erfolgen.
+In der Kommission sollen nach Möglichkeit namentlich das Bau- und Verkehrsdepartement, die Universität Basel sowie mindestens ein kantonales Museum vertreten sein.
+3
+Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich.
+4
+An den Sitzungen der Kommission für Bodenfunde können mit beratender Stimme teilnehmen:
+a)
+die Kantonsarchäologin oder der Kantonsarchäologe;
+b)
+die Kantonale Denkmalpflegerin oder der Kantonale Denkmalpfleger;
+c)
+die Leiterin oder der Leiter Abteilung Kultur des Präsidialdepartements;
+d)
+jeweils eine Vertretung der Einwohnergemeinden Bettingen und Riehen bei Angelegenheiten betreffend archäologische und naturgeschichtliche Denkmäler auf Gemeindegebiet.
 1
 
-(II.)3. Funde
-§ 14
+§ 12
+
+Aufgaben der Kommission
+
+Die Kommission für Bodenfunde berät die Archäologische Bodenforschung und erfüllt die ihr von
+Gesetzes wegen übertragenen Aufgaben.
+1
+
+4. Entdeckung archäologischer oder naturgeschichtlicher Denkmäler
+§ 13
 
 Meldepflicht
 
-Die Meldepflicht besteht für Fundobjekte und Befunde mit kulturellem, geschichtlichem, künstlerischem, städtebaulichem, naturwissenschaftlichem und anthropologischem Wert. Sie sind wie vorgefunden unverändert zu belassen.
+Wer ein archäologisches oder naturgeschichtliches Denkmal im Sinne von § 2 entdeckt oder von der
+Entdeckung Kenntnis hat, muss dies unverzüglich der Archäologischen Bodenforschung melden.
 2
-Der Meldepflicht unterstehen die Finderin oder der Finder und allfällige weitere Betroffene, insbesondere die Eigentümerschaft und bei Bauten die Bauleitung.
-3
-Objekte, welche unterirdisch gelegen sind, sind der Archäologischen Bodenforschung zu melden, die
-übrigen der Denkmalpflege.
-4
-Die Meldung hat unverzüglich, mündlich oder schriftlich, zu erfolgen.
+Zu melden sind insbesondere:
+a)
+einzelne Funde oder Fundkomplexe archäologischer Objekte aus Keramik, Metall, Glas,
+Knochen, Stein, Holz, Textilien, die sich im Erdreich befinden oder befunden haben;
+b)
+archäologische Befunde, wie Mauerreste, Gräber, Böden, Brunnen, Kulturschichten, die
+sich im Erdreich befinden;
+c)
+naturgeschichtliche Funde wie Versteinerungen und andere Überreste von Tieren und
+Pflanzen, die sich im Erdreich befinden oder befunden haben.
+1
+
+§ 14
+
+Unterlassungspflicht
+
+Ab dem Zeitpunkt der Entdeckung des archäologischen oder naturgeschichtlichen Denkmals darf
+nichts unternommen werden, das dessen Erhaltung oder dessen Untersuchung gefährdet. Alles ist wie
+vorgefunden unverändert zu belassen bis zur Freigabe durch die Archäologische Bodenforschung. Objekte dürfen nicht entfernt werden und sind im Erdreich zu belassen.
 1
 
 § 15
 
-Zuständigkeit für Funde
+Information
 
-Die beiden Ämter regeln ihre Zuständigkeiten im Einzelfall.
-Ist dies nicht möglich, so entscheidet der Regierungsrat endgültig über die Zuständigkeit nach Anhörung des Denkmalrates und der Kommission für Bodenfunde.
-3
-Ist die Archäologische Bodenforschung das zuständige Amt, richtet sich das Verfahren nach der vorliegenden Verordnung. Ist die Denkmalpflege das zuständige Amt, richtet sich das Verfahren nach der
-Verordnung betreffend die Denkmalpflege.
+Die Archäologische Bodenforschung informiert die Eigentümerschaft der Fundortliegenschaft respektive allfällige weitere Betroffene, soweit diese davon nicht bereits Kenntnis haben, über die Entdeckung von Denkmälern.
 1
-2
 
 § 16
 
-Prüfung der archäologischen und naturgeschichtlichen Funde und weitere Massnahmen
+Prüfung und Massnahmen
 
-Die Archäologische Bodenforschung entscheidet über den Wert und die Bedeutung des Fundes und
-trifft unverzüglich die weiteren Massnahmen, im Einvernehmen mit der Kommission für Bodenfunde.
-2
-Die Archäologische Bodenforschung überweist den Fund, soweit er nicht an Ort und Stelle belassen
-wird, an die Sammlung des zuständigen staatlichen Museums im Kanton Basel-Stadt. Archäologische
-Funde werden nach der Bearbeitung an das Historische Museum Basel übergeben.
-3
-Die Konservierung, Restaurierung, definitive Magazinierung und Ausstellung der Funde in den Museen erfolgt unter deren alleiniger Verantwortung.
-4
-Bei Meinungsverschiedenheiten entscheidet die Vorsteherin oder der Vorsteher des Präsidialdepartements endgültig.
+Die Archäologische Bodenforschung beurteilt die Bedeutung des archäologischen oder naturgeschichtlichen Denkmals und trifft unverzüglich die weiteren Vorkehrungen zur Sicherstellung einer
+adäquaten Untersuchung oder Erhaltung.
 1
+
+4
+
+Denkmalschutz / Archäologische Forschung
 
 § 17
 
-Entschädigungspflicht, Finderlohn
-
-Die Archäologische Bodenforschung nimmt die Begehren um Entschädigung und Finderlohn entgegen und legt diese der Kommission für Bodenfunde vor.
-2
-Die Kommission für Bodenfunde hat dem Präsidialdepartement über Entschädigung und Finderlohn
-Antrag zu stellen, sofern im Einzelfall der Betrag von CHF 2000 überschritten wird.
-3
-Das Präsidialdepartement unterbreitet diese Begehren dem Regierungsrat zum Entscheid.
-4
-Das Verfahren gemäss Enteignungsgesetz bleibt vorbehalten.
-1
-
-4
-
-Archäologie: Verordnung
-
 497.120
 
-III. Rechte der Gemeinden
+Duldungspflicht
+
+Die zur Untersuchung oder Erhaltung eines archäologischen oder naturgeschichtlichen Denkmals
+notwendigen Massnahmen sind von den Betroffenen zu dulden.
+1
+
 § 18
 
-Rechte
+Finderlohn
 
-Anträge auf Eintragung oder Streichung im Denkmalverzeichnis und auf Erlass einer vorsorglichen
-Verfügung der archäologischen und naturgeschichtlichen Denkmäler im Gemeindegebiet hat das Präsidialdepartement dem Gemeinderat zur Stellungnahme vorzulegen.
-2
-Will der Gemeinderat von sich aus einen Antrag auf Eintragung oder Streichung im Denkmalverzeichnis von archäologischen oder naturgeschichtlichen Denkmälern, die auf dem Gemeindegebiet liegen, stellen, so reicht er dem Präsidialdepartement diesen Antrag ein. Das Präsidialdepartement holt
-die Stellungnahme der Kommission für Bodenfunde und der Archäologischen Bodenforschung ein.
-3
-Das Gleiche gilt für den Erlass vorsorglicher Verfügungen zum Schutz eines gefährdeten archäologischen und naturgeschichtlichen Denkmals im Gemeindegebiet.
-4
-Das Verfahren bezüglich nicht archäologischer und naturgeschichtlicher Denkmäler richtet sich nach
-der Verordnung betreffend die Denkmalpflege.
+Die Archäologische Bodenforschung entscheidet über Anträge auf Gewährung eines Finderlohns bei
+der Entdeckung archäologischer oder naturgeschichtlicher Funde.
 1
 
-IV. Rekursberechtigte Organisationen
+5. Eintragung ins Denkmalverzeichnis
+5.1 Eintragungsfähigkeit
 § 19
-
-Anmeldung und Verfahren
-
-Private Organisationen, welche in die Liste der rekursberechtigten Organisationen (Anhang dieser
-Verordnung) aufgenommen werden wollen, haben in einem Gesuch an den Regierungsrat nachzuweisen, dass sie die gesetzlichen Voraussetzungen erfüllen.
+Eintragungsfähig sind besonders erhaltungswürdige archäologische und naturgeschichtliche Denkmäler sowie Teile davon.
 1
 
-V. Schlussbestimmung
+5.2 Eintragung durch öffentlich-rechtlichen Vertrag
 § 20
 
-Publikation und Wirksamkeit
+Verhandlung und Abschluss
 
-Die Verordnung ist samt Anhang zu publizieren. Sie wird gleichzeitig mit der Änderung vom 10. Dezember 2008 des Organisationsgesetzes rückwirkend auf den 1. Januar 2009 wirksam. 6)
+Die Archäologische Bodenforschung führt für den Kanton die Verhandlungen über die vertragliche
+Eintragung eines archäologischen oder naturgeschichtlichen Denkmals ins Denkmalverzeichnis.
+2
+Die Archäologische Bodenforschung informiert bei wichtigen Vertragsverhandlungen die Kommission für Bodenfunde.
+3
+Sie schliesst den Vertrag unter Vorbehalt der Genehmigung durch den Regierungsrat ab.
 1
 
-6)
+§ 21
 
-Publiziert am 14. 3. 2009.
+Genehmigung durch den Regierungsrat
+
+Das Präsidialdepartement legt die von der Archäologischen Bodenforschung abgeschlossenen Unterschutzstellungsverträge dem Regierungsrat zur Genehmigung vor.
+2
+Bei Objekten auf Gemeindegebiet ist dem Bericht eine Stellungnahme der betroffenen Gemeinde beizulegen.
+1
+
+§ 22
+
+Publikation
+
+Die Staatskanzlei veröffentlicht den Genehmigungsbeschluss des Regierungsrates mit Rechtsmittelbelehrung im Kantonsblatt.
+1
+
+§ 23
+
+Akteneinsicht während der Rekursfrist
+
+Während der Rekursfrist werden die Unterlagen, insbesondere der genehmigte Vertrag, vom Präsidialdepartement für Interessierte in geeigneter Weise zur Einsichtnahme aufgelegt.
+1
+
+5.3 Eintragung durch Verfügung
+§ 24
+
+Antrag der Kommission für Bodenfunde
+
+Kann der Schutz eines archäologischen oder naturgeschichtlichen Denkmals weder vertraglich noch
+planerisch sichergestellt werden, legt die Archäologische Bodenforschung das Geschäft der Kommission für Bodenfunde vor.
+2
+Die Kommission für Bodenfunde prüft das Geschäft und unterbreitet der Vorsteherin oder dem Vorsteher des Präsidialdepartements gegebenenfalls ein Antragsbegehren mit Schutzumfang.
+1
 
 5
 
+Denkmalschutz / Archäologische Forschung
+
+§ 25
+
 497.120
 
-Archäologie: Verordnung
+Einholung der Stellungnahme der Eigentümerschaft
+
+Das Präsidialdepartement stellt der betroffenen Eigentümerschaft das Antragsbegehren der Kommission für Bodenfunde sowie alle weiteren Verfahrensunterlagen zu und setzt ihr Frist zur schriftlichen
+Stellungnahme.
+2
+Sind Staatsliegenschaften betroffen, nimmt das Finanzdepartement (Immobilien Basel-Stadt) Stellung. Es entscheidet über den Einbezug der Nutzenden der betroffenen Liegenschaft.
+1
+
+§ 26
+
+Einholung weiterer Stellungnahmen
+
+Das Präsidialdepartement lädt das Bau- und Verkehrsdepartement, das Finanzdepartement und bei
+Objekten auf Gemeindegebiet die betroffene Gemeinde zu einer Stellungnahme ein.
+2
+Die Frist zur Einreichung einer Stellungnahme beträgt zwei Monate.
+1
+
+§ 27
+
+Beschluss über die Eintragung
+
+Nach Vorliegen aller Stellungnahmen legt das Präsidialdepartement dem Regierungsrat das Geschäft
+zur Beschlussfassung vor.
+2
+Weicht der Antrag des Präsidialdepartements vom Antrag der Kommission für Bodenfunde ab, ist im
+Bericht darauf hinzuweisen und die Abweichung zu begründen.
+3
+Der Regierungsrat nimmt bei Bedarf einen Augenschein vor.
+1
+
+§ 28
+
+Mitteilung des Beschlusses und Publikation
+
+Die Staatskanzlei teilt den Beschluss des Regierungsrates mit Begründung und Rechtmittelbelehrung
+der betroffenen Eigentümerschaft schriftlich mit.
+2
+Die Staatskanzlei veröffentlicht den Beschluss über die Eintragung mit Rechtmittelbelehrung im
+Kantonsblatt.
+1
+
+§ 29
+
+Akteneinsicht während der Rekursfrist
+
+Während der Rekursfrist werden die Unterlagen, insbesondere der begründete Beschluss des Regierungsrates, vom Präsidialdepartement für Interessierte in geeigneter Weise zur Einsichtnahme aufgelegt.
+1
+
+§ 30
+
+Verfahren nach Erlass einer vorsorglichen Massnahme
+
+Erfolgt das Verfahren auf Eintragung durch Verfügung nach Erlass einer vorsorglichen Massnahme,
+werden alle Stellungnahmen parallel eingeholt.
+2
+Die Frist zur Stellungnahme beträgt 30 Tage und ist nicht erstreckbar.
+3
+Im Übrigen richtet sich das Verfahren nach den §§ 24 bis 29.
+1
+
+5.4 Eintragung durch Bebauungsplan
+§ 31
+Die zuständige planende Behörde informiert die Archäologische Bodenforschung frühzeitig über geplante Erlasse von Bebauungsplänen, sofern Anhaltspunkte für eine Betroffenheit von archäologischen
+oder naturgeschichtlichen Denkmälern vorliegen.
+2
+Die planende Behörde und die Archäologische Bodenforschung erarbeiten die entsprechenden Planentwürfe und die dazugehörenden Berichte und Erläuterungen gemeinsam.
+3
+Die Archäologische Bodenforschung informiert die Kommission für Bodenfunde.
+4
+Im Übrigen richtet sich das Verfahren nach dem Bau- und Planungsgesetz.
+1
+
+6
+
+Denkmalschutz / Archäologische Forschung
+
+497.120
+
+5.5 Gemeinsame Bestimmungen
+§ 32
+
+Schutzumfang
+
+Im Rahmen des Eintragungsverfahrens wird der Schutzumfang in inhaltlicher und räumlicher Weise
+festgelegt.
+2
+Insbesondere ist die Fläche des unter Schutz zu stellenden Denkmals genau zu bezeichnen. Sollen nur
+Teile eines Denkmals geschützt werden, sind deren Flächen ebenfalls genau zu bezeichnen.
+1
+
+§ 33
+
+Grundbuch- und ÖREB-Katastereintragungen
+
+Nach Eintritt der Rechtskraft des Genehmigungsbeschlusses, der Unterschutzstellungsverfügung oder
+des Bebauungsplanes veranlasst die Archäologische Bodenforschung die Aufnahme in den Kataster
+der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREB-Kataster) und die Eintragung der Anmerkung «Denkmalschutz» im Grundbuch.
+1
+
+§ 34
+
+Aufnahme ins Denkmalverzeichnis
+
+Zum gleichen Zeitpunkt veranlasst das Justiz- und Sicherheitsdepartement die Aufnahme des geschützten archäologischen oder naturgeschichtlichen Denkmals ins Denkmalverzeichnis.
+1
+
+6. Veränderungen an eingetragenen archäologischen und naturgeschichtlichen
+Denkmälern
+§ 35
+
+Vorgängige Information und Beratung
+
+Wer eine Veränderung an einem eingetragenen archäologischen oder naturgeschichtlichen Denkmal
+beabsichtigt, informiert die Archäologische Bodenforschung möglichst frühzeitig, jedenfalls vor Einreichen eines entsprechenden Gesuchs.
+2
+Die Archäologische Bodenforschung berät die Betroffenen.
+1
+
+§ 36
+
+Bewilligungspflicht
+
+Für jede Veränderung an einem eingetragenen archäologischen oder naturgeschichtlichen Denkmal
+hat die Eigentümerschaft dem Bau- und Gastgewerbeinspektorat bzw. der Allmendverwaltung ein entsprechendes Gesuch einzureichen.
+2
+Bedarf die Veränderung keiner Baubewilligung, leitet das Bau- und Gastgewerbeinspektorat bzw. die
+Allmendverwaltung das Gesuch an die Archäologische Bodenforschung zur direkten Erledigung weiter.
+3
+Bedarf die Veränderung einer Baubewilligung, unterbreitet das Bau- und Gastgewerbeinspektorat
+bzw. die Allmendverwaltung das Baubegehren der Archäologischen Bodenforschung im Rahmen des
+Baubewilligungsverfahren zur Stellungnahme. Die Anordnungen der Archäologischen Bodenforschung sind für das Bau- und Gastgewerbeinspektorat bzw. die Allmendverwaltung verbindlich.
+1
+
+§ 37
+
+Zulässigkeit
+
+Veränderungen an einem eingetragenen archäologischen oder naturgeschichtlichen Denkmal sind zulässig, wenn sie den Denkmalcharakter nicht beeinträchtigen. Dies ist dann der Fall, wenn sie mit dem
+festgelegten Schutzumfang vereinbar sind.
+2
+Die Archäologische Bodenforschung prüft Gesuche um Veränderung von archäologischen und naturgeschichtlichen Denkmälern. Sie beurteilt dabei insbesondere die folgenden Kriterien:
+a)
+Mass der Schutzwürdigkeit der von der beantragten Veränderung betroffenen Substanz;
+b)
+Interesse der Eigentümerschaft an der beantragten Veränderung;
+c)
+allfälliges öffentliches Interesse an der beantragten Veränderung;
+d)
+Bedeutung der beantragten Veränderung für die Weiternutzung des Denkmals;
+e)
+Auswirkungen der beantragten Veränderungen auf den Denkmalcharakter.
+1
+
+7
+
+Denkmalschutz / Archäologische Forschung
+
+497.120
+
+7. Vollzug und Abwehrmassnahmen
+§ 38
+
+Vorsorgliche Massnahmen
+
+Auf Antrag der Archäologischen Bodenforschung verfügt das Präsidialdepartement eine vorsorgliche
+Massnahme zur Sicherstellung einer möglichen Unterschutzstellung.
+2
+Die Archäologische Bodenforschung nimmt unverzüglich die notwendigen archäologischen Abklärungen vor. Gegebenenfalls führt sie mit der Eigentümerschaft Verhandlungen über die vertragliche
+Eintragung des archäologischen oder naturgeschichtlichen Denkmals ins Denkmalverzeichnis.
+3
+Kann die Eintragung des archäologischen oder naturgeschichtlichen Denkmals vertraglich nicht vereinbart werden, beantragt das Präsidialdepartement innerhalb eines Jahres beim Regierungsrat die Unterschutzstellung durch Verfügung. Falls die Ausstellung einer Verfügung innert dieser Frist nicht
+beim Regierungsrat beantragt wird, fällt die vorsorgliche Massnahme dahin.
+4
+Mit Zustimmung der betroffenen Eigentümerschaft des Denkmals kann die Vorsteherin oder der Vorsteher des Präsidialdepartements die einjährige Frist zur Antragstellung an den Regierungsrat verlängern.
+1
+
+§ 39
+
+Ersatzvornahme
+
+Der Regierungsrat ordnet auf Antrag des Präsidialdepartements eine Ersatzvornahme auf Kosten der
+säumigen Eigentümerschaft an, wenn diese nach schriftlicher Aufforderung nicht binnen 30 Tagen
+schriftlich bestätigt, dass sie die verlangten Massnahmen innerhalb der gesetzten Frist selber ausführen
+lässt, oder wenn die gesetzte Frist unbenützt verstreicht.
+2
+Liegt Gefahr im Verzug, kann die Vorsteherin oder der Vorsteher des Präsidialdepartements die Anordnung treffen.
+3
+Die Archäologische Bodenforschung setzt die Kosten für die Ersatzvornahme durch besondere Verfügung fest.
+1
+
+8. Rekursberechtigte Organisationen
+§ 40
+Private Organisationen, die in die Liste der rekursberechtigten Organisationen (Anhang dieser Verordnung) aufgenommen werden wollen, haben in einem Gesuch an den Regierungsrat nachzuweisen,
+dass sie die gesetzlichen Voraussetzungen erfüllen.
+1
+
+9. Übergangs- und Schlussbestimmungen
+§ 41
+
+Übergangsbestimmung
+
+Für Verfahren, die zum Zeitpunkt des Inkrafttretens dieser Verordnung hängig sind, gelten die Vorschriften der Verordnung betreffend die kantonale Archäologie vom 9. Dezember 2008 (Stand 1. Januar 2009).
+1
+
+Schlussbestimmung
+Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 2026 in Kraft. Auf den gleichen Zeitpunkt
+wird die Verordnung betreffend die kantonale Archäologie vom 9. Dezember 2008 aufgehoben.
+
+8
+
+497.120
+
+Denkmalschutz / Archäologische Forschung
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -362,21 +609,21 @@ Element
 
 Fundstelle
 
-09.12.2008
+16.12.2025
 
-01.01.2009
+01.01.2026
 
 Erlass
 
 Erstfassung
 
-KB 14.03.2009
+KB 20.12.2025
 
-6
+9
 
 497.120
 
-Archäologie: Verordnung
+Denkmalschutz / Archäologische Forschung
 
 Änderungstabelle - Nach Artikel
 Element
@@ -391,22 +638,22 @@ Fundstelle
 
 Erlass
 
-09.12.2008
+16.12.2025
 
-01.01.2009
+01.01.2026
 
 Erstfassung
 
-KB 14.03.2009
+KB 20.12.2025
 
-7
+10
 
-Archäologie: Verordnung
+Archäologieverordnung
 
 Anhang 497.120
 
-Anhang der Verordnung betreffend die kantonale Archäologie
-Liste der rekursberechtigten Organisationen
+Anhang zur Archäologieverordnung
+Liste der rekursberechtigten Organisationen (§ 40 AV)
 Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 29 Abs. 2 des Gesetzes über den Denkmalschutz vom 20. März 1980 1), nimmt folgende Organisationen in die Liste der rekursberechtigten Organisationen auf:
 - Stiftung für das Basler Stadtbild
 - Basler Heimatschutz
@@ -414,6 +661,6 @@ Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 29 Abs. 2 des Gesetz
 
 1)
 
-SG 497.100.
+SG 497.100
 
 1
