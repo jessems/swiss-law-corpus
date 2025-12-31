@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga"
 title: "Costituzione del Cantone di Berna, del 6 giugno 1993 (CostC)"
 short: "CostC"
 lang: "it"
-version: "2024-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga/20240303/it/xml/fedlex-data-admin-ch-eli-cc-1994-1_401_401_361_fga-20240303-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1994-1_401_401_361_fga-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Traduzione[^1]
 
 Costituzione<br>del Cantone di Berna (CostC)[^2]
 
-del 6 giugno 1993 (Stato 3 marzo 2024)[^3]
+del 6 giugno 1993 (Stato 1° gennaio 2026)[^3]
 
 Nell’intento di tutelare la libertà e il diritto, nonché di forgiare una collettività solidale in cui tutti vivano consapevoli della loro responsabilità verso il creato,
 
@@ -46,7 +46,7 @@ il Popolo del Cantone di Berna si è dato la presente Costituzione:
 
 <sup>1</sup> Il territorio del Cantone di Berna è quello che gli è garantito dalla Confederazione.
 
-<sup>2</sup> Il Cantone è suddiviso in regioni amministrative, circondari amministrativi, distretti e Comuni.[^4]
+<sup>2</sup> Il Cantone è suddiviso in regioni amministrative, circondari amministrativi e Comuni.[^4]
 
 <sup>3</sup> Per compiti particolari possono essere costituite organizzazioni regionali.
 
@@ -983,7 +983,7 @@ Il Gran Consiglio:
 
 <sup>1</sup> Il Consiglio di Stato si compone di sette membri.
 
-<sup>2</sup> Un seggio è garantito al Giura Bernese. Sono eleggibili gli aventi diritto di voto francofoni residenti nei distretti di Courtelary, Moutier o La Neuveville.
+<sup>2</sup> Un seggio è garantito al Giura Bernese. Sono eleggibili gli aventi diritto di voto francofoni residenti nella regione amministrativa del Giura bernese.[^40]
 
 ### Elezione e durata del mandato
 
@@ -1036,7 +1036,7 @@ Il Consiglio di Stato fissa gli obiettivi dell’operato statale, fatte salve le
 
 ###### Art. 89
 
-<sup>1</sup> Il Consiglio di Stato elabora la programmazione dei compiti e finanziaria e licenzia il bilancio di previsione e il rapporto di gestione a destinazione del Gran Consiglio.[^40]
+<sup>1</sup> Il Consiglio di Stato elabora la programmazione dei compiti e finanziaria e licenzia il bilancio di previsione e il rapporto di gestione a destinazione del Gran Consiglio.[^41]
 
 <sup>2</sup>
 
@@ -1083,9 +1083,9 @@ Il Consiglio di Stato può, anche senza base legale, prendere provvedimenti per 
 
 <sup>3</sup> Una quota adeguata del personale dev’essere di lingua francese.
 
-### Amministrazione distrettuale
+### Amministrazione decentralizzata[^42]
 
-###### Art. 93[^41]
+###### Art. 93[^43]
 
 <sup>1</sup> Le regioni amministrative e i circondari amministrativi sono le unità amministrative decentrate ordinarie del Cantone. Sono designate dalla legge.
 
@@ -1093,9 +1093,9 @@ Il Consiglio di Stato può, anche senza base legale, prendere provvedimenti per 
 
 <sup>3</sup> La legge stabilisce i compiti dei prefetti.
 
-<sup>4</sup> Essa determina quali altre autorità regionali o circondariali sono elette dagli aventi diritto di voto.
+<sup>4</sup> Essa determina quali altre autorità regionali o circondariali sono elette dagli aventi diritto di voto.[^44]
 
-<sup>5</sup> Essa designa i distretti.
+<sup>5</sup> *...*[^45]
 
 ### Esecuzione regionale dei compiti
 
@@ -1132,23 +1132,23 @@ Devono essere in particolare disciplinate dalla legge:
 
 La legge può prevedere l’istituzione di un difensore civico.
 
-## 5.5 Tribunali e Pubblico ministero[^42]
+## 5.5 Tribunali e Pubblico ministero[^46]
 
 ### In genere
 
 ###### Art. 97
 
-<sup>1</sup> I tribunali e il Pubblico ministero sono indipendenti nella loro attività giurisdizionale e di perseguimento penale e sottostanno soltanto al diritto.[^43]
+<sup>1</sup> I tribunali e il Pubblico ministero sono indipendenti nella loro attività giurisdizionale e di perseguimento penale e sottostanno soltanto al diritto.[^47]
 
-<sup>1a</sup> Si amministrano autonomamente, sempre che la legge non preveda altrimenti.[^44]
+<sup>1a</sup> Si amministrano autonomamente, sempre che la legge non preveda altrimenti.[^48]
 
 <sup>2</sup> Le udienze sono pubbliche. Le sentenze devono essere motivate per scritto. La legge determina le eccezioni.
 
-<sup>3</sup> La legge disciplina l’organizzazione e la competenza dei tribunali e del Pubblico ministero.[^45]
+<sup>3</sup> La legge disciplina l’organizzazione e la competenza dei tribunali e del Pubblico ministero.[^49]
 
 ### Direzione amministrativa della magistratura
 
-###### Art. 97a[^46]
+###### Art. 97a[^50]
 
 <sup>1</sup> La Direzione amministrativa della magistratura è l’organo congiunto di amministrazione autonoma della giustizia della Corte suprema, del Tribunale amministrativo e della Procura generale.
 
@@ -1172,9 +1172,9 @@ La giurisdizione civile è esercitata da:
 
 - a. le autorità di conciliazione;
 - b. i tribunali regionali;
-- c. la Corte suprema.[^47]
+- c. la Corte suprema.[^51]
 
-<sup>2</sup> La legge può istituire autorità giudiziarie speciali.[^48]
+<sup>2</sup> La legge può istituire autorità giudiziarie speciali.[^52]
 
 ### Tribunali penali
 
@@ -1184,13 +1184,13 @@ La giurisdizione civile è esercitata da:
 
 La giurisdizione penale è esercitata da:
 
-- a.[^49] i tribunali regionali;
-- [tab] b. a d.[^50] ...
+- a.[^53] i tribunali regionali;
+- [tab] b. a d.[^54] ...
 - e. la Corte suprema.
 
-<sup>1a</sup> La legge può istituire autorità giudiziarie speciali.[^51]
+<sup>1a</sup> La legge può istituire autorità giudiziarie speciali.[^55]
 
-<sup>2</sup> Competenze in materia di diritto penale amministrativo possono essere attribuite dalla legge anche alle autorità amministrative del Cantone e dei Comuni. Rimane salvo il controllo in sede giudiziaria.[^52]
+<sup>2</sup> Competenze in materia di diritto penale amministrativo possono essere attribuite dalla legge anche alle autorità amministrative del Cantone e dei Comuni. Rimane salvo il controllo in sede giudiziaria.[^56]
 
 ### Tribunale amministrativo
 
@@ -1202,7 +1202,7 @@ La giurisdizione penale è esercitata da:
 
 ### Pubblico ministero
 
-###### Art. 100a[^53]
+###### Art. 100a[^57]
 
 Il Pubblico ministero adempie i compiti attribuitigli per legge nell’ambito del perseguimento penale.
 
@@ -1222,7 +1222,7 @@ Il Pubblico ministero adempie i compiti attribuitigli per legge nell’ambito de
 
 ## Freno all’indebitamento per il conto economico
 
-###### Art. 101a[^54]
+###### Art. 101a[^58]
 
 <sup>1</sup> Il bilancio di previsione può presentare un’eccedenza di uscite soltanto se questa è coperta da un’eccedenza di bilancio.
 
@@ -1236,21 +1236,21 @@ Il Pubblico ministero adempie i compiti attribuitigli per legge nell’ambito de
 
 ## Freno all’indebitamento per il conto degli investimenti
 
-###### Art. 101b[^55]
+###### Art. 101b[^59]
 
 <sup>1</sup> L’autofinanziamento degli investimenti netti deve ammontare almeno al 100 per cento a medio termine.
 
-<sup>2</sup> Un grado preventivato di autofinanziamento degli investimenti netti inferiore al 100 per cento dev’essere compensato nella programmazione dei compiti e finanziaria sempre che non sia coperto da eccedenze di finanziamento dei cinque anni precedenti l’anno del bilancio di previsione.[^56]
+<sup>2</sup> Un grado preventivato di autofinanziamento degli investimenti netti inferiore al 100 per cento dev’essere compensato nella programmazione dei compiti e finanziaria sempre che non sia coperto da eccedenze di finanziamento dei cinque anni precedenti l’anno del bilancio di previsione.[^60]
 
-<sup>3</sup> Un disavanzo di finanziamento esposto nel rapporto di gestione deve essere compensato entro cinque anni sempre che non sia coperto da eccedenze di finanziamento dei cinque anni precedenti il periodo di riferimento.[^57]
+<sup>3</sup> Un disavanzo di finanziamento esposto nel rapporto di gestione deve essere compensato entro cinque anni sempre che non sia coperto da eccedenze di finanziamento dei cinque anni precedenti il periodo di riferimento.[^61]
 
-<sup>4</sup> Con l’approvazione dei tre quinti dei suoi membri, il Gran Consiglio può decidere se protrarre a nove anni il termine di compensazione del disavanzo di finanziamento o rinunciare interamente alla compensazione.[^58]
+<sup>4</sup> Con l’approvazione dei tre quinti dei suoi membri, il Gran Consiglio può decidere se protrarre a nove anni il termine di compensazione del disavanzo di finanziamento o rinunciare interamente alla compensazione.[^62]
 
-<sup>5</sup> I capoversi da 1 a 4 si applicano allorché la quota dell’indebitamento netto, definita come debito netto I rapportato al prodotto interno lordo cantonale, eccede il sei per cento. È determinante la quota alla fine dell’anno civile precedente.[^59]
+<sup>5</sup> I capoversi da 1 a 4 si applicano allorché la quota dell’indebitamento netto, definita come debito netto I rapportato al prodotto interno lordo cantonale, eccede il sei per cento. È determinante la quota alla fine dell’anno civile precedente.[^63]
 
 ## Freno all’aumento<br>delle imposte
 
-###### Art. 101c[^60]
+###### Art. 101c[^64]
 
 Qualsiasi aumento dell’aliquota d’imposta da parte del Gran Consiglio, se comporta globalmente un aumento del gettito fiscale del Cantone, richiede l’approvazione della maggioranza dei membri del Gran Consiglio.
 
@@ -1334,13 +1334,13 @@ Nel Cantone di Berna vi sono i seguenti tipi di Comune:
 
 <sup>1</sup> L’esistenza, il territorio e il demanio dei Comuni sono garantiti.
 
-<sup>2</sup> Il Consiglio di Stato approva la creazione, la soppressione o la modifica del territorio dei Comuni nonché la loro fusione, se i Comuni direttamente interessati vi hanno acconsentito. Se nega l’approvazione, decide il Gran Consiglio.[^61]
+<sup>2</sup> Il Consiglio di Stato approva la creazione, la soppressione o la modifica del territorio dei Comuni nonché la loro fusione, se i Comuni direttamente interessati vi hanno acconsentito. Se nega l’approvazione, decide il Gran Consiglio.[^65]
 
-<sup>3</sup> Il Gran Consiglio può disporre la fusione di Comuni contro la loro volontà, laddove lo esigano interessi comunali, regionali o cantonali. I Comuni direttamente interessati devono essere previamente sentiti.[^62]
+<sup>3</sup> Il Gran Consiglio può disporre la fusione di Comuni contro la loro volontà, laddove lo esigano interessi comunali, regionali o cantonali. I Comuni direttamente interessati devono essere previamente sentiti.[^66]
 
-<sup>4</sup> La legge disciplina i dettagli, in particolare le condizioni e la procedura per disporre una fusione tra Comuni contro la loro volontà.[^63]
+<sup>4</sup> La legge disciplina i dettagli, in particolare le condizioni e la procedura per disporre una fusione tra Comuni contro la loro volontà.[^67]
 
-<sup>5</sup> Il Cantone promuove la fusione di Comuni.[^64]
+<sup>5</sup> Il Cantone promuove la fusione di Comuni.[^68]
 
 ### Autonomia comunale
 
@@ -1364,7 +1364,7 @@ Nel Cantone di Berna vi sono i seguenti tipi di Comune:
 
 ### Cooperazione regionale
 
-###### Art. 110a[^65]
+###### Art. 110a[^69]
 
 <sup>1</sup> Il Cantone prevede speciali comunità comprensoriali per la cooperazione regionale vincolante dei Comuni.
 
@@ -1402,7 +1402,7 @@ Nel Cantone di Berna vi sono i seguenti tipi di Comune:
 
 <sup>2</sup> Essi possono riscuotere altre imposte, sempre che la legge lo preveda.
 
-<sup>3</sup> Mediante la perequazione finanziaria devono essere compensate le diversità di capacità fiscale dei singoli Comuni e ricercate condizioni equilibrate d’imposizione fiscale. Nei casi previsti dalla legge è possibile ridurre o rifiutare prestazioni vincolate alla perequazione finanziaria.[^66]
+<sup>3</sup> Mediante la perequazione finanziaria devono essere compensate le diversità di capacità fiscale dei singoli Comuni e ricercate condizioni equilibrate d’imposizione fiscale. Nei casi previsti dalla legge è possibile ridurre o rifiutare prestazioni vincolate alla perequazione finanziaria.[^70]
 
 #### Diritto di voto
 
@@ -1622,8 +1622,8 @@ Amministrazione
 - [tab] – astensione 68
 - [tab] – cantonale 67, 68, 71, 92 ss
 - [tab] – centrale 92
+- [tab] – decentralizzata 93
 - [tab] – direzione, da parte del Consiglio di Stato, dell’ 87
-- [tab] – distrettuale 93
 - [tab] – enti incaricati di compiti pubblici 95
 - [tab] – incompatibilità 68
 - [tab] – nomina del personale dell’ 67
@@ -1698,7 +1698,7 @@ Cantone
 - [tab] – altri enti incaricati di compiti pubblici 95
 - [tab] – amministrazione
   - [tab] – centrale del 92
-  - [tab] – distrettuale 93
+  - [tab] – decentralizzata 93
 - [tab] – approvvigionamento idrico 35
 - [tab] – asili infantili 43
 - [tab] – assetto
@@ -1783,7 +1783,6 @@ Cantone
 - [tab] – suddivisione in
   - [tab] – circondari amministrativi 3
   - [tab] – Comuni 3
-  - [tab] – distretti 3
   - [tab] – regioni amministrative 3
 - [tab] – svolgimento dei compiti Comuni politici 112
 - [tab] – territorio del 3
@@ -1834,7 +1833,7 @@ Compiti
 - [tab] – adempimento dei compiti familiari 30
 - [tab] – altre attribuzioni del Gran Consiglio 79
 - [tab] – altri enti incaricati di 95
-- [tab] – amministrazione distrettuale 93
+- [tab] – amministrazione decentralizzata 93
 - [tab] – attribuzioni finanziarie del Consiglio di Stato 89
 - [tab] – banca cantonale 53
 - [tab] – commissioni 81
@@ -2052,7 +2051,7 @@ Diritto (i)
 - [tab] – altre istituzioni di diritto
   - [tab] – privato 95
   - [tab] – pubblico 95
-- [tab] – amministrazione distrettuale 93
+- [tab] – amministrazione decentralizzata 93
 - [tab] – attività normativa del Consiglio di Stato 88
 - [tab] – autonomia comunale 109
 - [tab] – aventi 1
@@ -2345,7 +2344,7 @@ Istruzione (i)
 
 - [tab] – altri enti 107
 - [tab] – altri enti incaricati di compiti pubblici 95
-- [tab] – amministrazione distrettuale 93
+- [tab] – amministrazione decentralizzata 93
 - [tab] – attività legislativa del Gran Consiglio 74
 - [tab] – attività legislativa in caso di urgenza del Gran Consiglio 74*a*
 - [tab] – autorità
@@ -2737,66 +2736,70 @@ Voto
 [^1]: Accettata nella votazione popolare del 6 giu. 1993. Garanzia dell'AF del 22 set. 1994 (FF 1994 I 361, III 1688). Il testo nella lingua originale è pubblicato sotto lo stesso numero nelle ediz. franc. e ted. della presente Raccolta.
 [^2]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
 [^3]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi.
-[^4]: Accettato nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2010. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1 1187).
-[^5]: Accettato nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2010. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1 1187).
-[^6]: Accettato nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2010. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1 1187).
-[^7]: Accettato nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2010. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1 1187).
+[^4]: Accettato nella votazione popolare del 22 set. 2024, in vigore dal 1° gen. 2026. Garanzia dell’AF del 16 giu. 2026 (FF 2026 1668 art. 1, 771).
+[^5]: Accettato nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2010. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1, 1187).
+[^6]: Accettato nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2010. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1, 1187).
+[^7]: Accettato nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2010. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1, 1187).
 [^8]: Originario cpv. 3.
 [^9]: Originario cpv. 4.
-[^10]: Accettato nella votazione popolare del 24 nov. 2013, in vigore dall’11 dic. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 1, 2014 7845).
-[^11]: Accettato nella votazione popolare del 24 nov. 2013, in vigore dall’11 dic. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 1, 2014 7845).
-[^12]: Accettato nella votazione popolare del 24 nov. 2013, in vigore dall’11 dic. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 1, 2014 7845).
+[^10]: Accettato nella votazione popolare del 24 nov. 2013, in vigore dall’11 dic. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 1; 2014 7845).
+[^11]: Accettato nella votazione popolare del 24 nov. 2013, in vigore dall’11 dic. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 1; 2014 7845).
+[^12]: Accettato nella votazione popolare del 24 nov. 2013, in vigore dall’11 dic. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 1; 2014 7845).
 [^13]: Accettato nella votazione popolare del 26 set. 2021, in vigore dal 26 set. 2021. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 1, 1203).
 [^14]: Accettato nella votazione popolare del 26 set. 2021, in vigore dal 26 set. 2021. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 1, 1203).
 [^15]: Accettato nella votazione popolare del 3 mar. 2024, in vigore dal 3 mar. 2024. Garanzia dell’AF del 17 mar. 2025 (FF 2025 966 art. 2; 2024 2852).
-[^16]: Accettato nella votazione popolare del 22 set. 2002, in vigore dal 1° giu. 2006. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 1 2908).
-[^17]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
+[^16]: Accettato nella votazione popolare del 22 set. 2002, in vigore dal 1° giu. 2006. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 1, 2908).
+[^17]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1; 2008 5277).
 [^18]: Accettato nella votazione popolare del 15 mag. 2022, in vigore dal 15 mag. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 2, 1495).
 [^19]: Accettato nella votazione popolare del 15 mag. 2022, in vigore dal 15 mag. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 2, 1495).
 [^20]: Accettata nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
-[^21]: Accettata nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2010. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1 1187).
+[^21]: Accettata nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2010. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1, 1187).
 [^22]: Accettata nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
 [^23]: Accettata nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
 [^24]: Accettata nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
 [^25]: Accettata nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
-[^26]: Accettato nella votazione popolare del 22 set. 2002, in vigore dal 1° gen. 2006. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 1 2908).
-[^27]: Accettato nella votazione popolare del 22 set. 2002, in vigore dal 1° gen. 2006. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 1 2908).
-[^28]: Accettato nella votazione popolare del 22 set. 2002, in vigore dal 1° gen. 2006. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 1 2908).
-[^29]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 1° gen. 2010. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 1 5165).
+[^26]: Accettato nella votazione popolare del 22 set. 2002, in vigore dal 1° gen. 2006. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 1, 2908).
+[^27]: Accettato nella votazione popolare del 22 set. 2002, in vigore dal 1° gen. 2006. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 1, 2908).
+[^28]: Accettato nella votazione popolare del 22 set. 2002, in vigore dal 1° gen. 2006. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 1, 2908).
+[^29]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 1° gen. 2010. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 1, 5165).
 [^30]: Accettato nella votazione popolare del 3 mar. 2024, in vigore dal 3 mar. 2024. Garanzia dell’AF del 17 mar. 2025 (FF 2025 966 art. 2; 2024 2852).
-[^31]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
-[^32]: Accettata nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
+[^31]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1; 2008 5277).
+[^32]: Accettata nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1; 2008 5277).
 [^33]: Accettata nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
 [^34]: Accettata nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
 [^35]: Accettata nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
 [^36]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
 [^37]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
-[^38]: Abrogata nella votazione popolare del 25 set. 2005, con effetto dal 1° giu. 2006. Garanzia dell’AF il 18 giu. 2007 (FF 2007 4533 art. 1 n. 1 593).
+[^38]: Abrogata nella votazione popolare del 25 set. 2005, con effetto dal 1° giu. 2006. Garanzia dell’AF il 18 giu. 2007 (FF 2007 4533 art. 1 n. 1, 593).
 [^39]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
-[^40]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
-[^41]: Accettato nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2010. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1 1187).
-[^42]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
-[^43]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
-[^44]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
-[^45]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
+[^40]: Secondo per. accettato nella votazione popolare del 22 set. 2024, in vigore dal 1° gen. 2026. Garanzia dell’AF del 16 giu. 2026 (FF 2026 1668 art. 1, 771).
+[^41]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1; 2008 5277).
+[^42]: Accettato nella votazione popolare del 22 set. 2024, in vigore dal 1° gen. 2026. Garanzia dell’AF del 16 giu. 2026 (FF 2026 1668 art. 1, 771).
+[^43]: Accettato nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2010. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1, 1187).
+[^44]: Accettato nella votazione popolare del 22 set. 2024, in vigore dal 1° gen. 2026. Garanzia dell’AF del 16 giu. 2026 (FF 2026 1668 art. 1, 771).
+[^45]: Abrogato nella votazione popolare del 22 set. 2024, con effetto dal 1° gen. 2026. Garanzia dell’AF del 16 giu. 2026 (FF 2026 1668 art. 1, 771).
 [^46]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
 [^47]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
 [^48]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
 [^49]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
-[^50]: Abrogate nella votazione popolare del 12 mar. 2023, con effetto dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
+[^50]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
 [^51]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
 [^52]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
 [^53]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
-[^54]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 1,1245).
-[^55]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
-[^56]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 1,1245).
-[^57]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 1,1245).
-[^58]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 1,1245).
-[^59]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 1,1245).
-[^60]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
-[^61]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 2 3183).
-[^62]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 2 3183).
-[^63]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 2 3183).
-[^64]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 2 3183).
-[^65]: Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1 1187).
-[^66]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 2 3183).
+[^54]: Abrogate nella votazione popolare del 12 mar. 2023, con effetto dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
+[^55]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
+[^56]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
+[^57]: Accettato nella votazione popolare del 12 mar. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 1; 2023 2671).
+[^58]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 1° gen. 2024.Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 1,1245).
+[^59]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1; 2008 5277).
+[^60]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 1,1245).
+[^61]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 1,1245).
+[^62]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 1,1245).
+[^63]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 1° gen. 2024. Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 1,1245).
+[^64]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1; 2008 5277).
+[^65]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 2 3183).
+[^66]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 2, 3183).
+[^67]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 2, 3183).
+[^68]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 2, 3183).
+[^69]: Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1, 1187).
+[^70]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 2, 3183).
