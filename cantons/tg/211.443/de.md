@@ -1,371 +1,297 @@
 ---
 jurisdiction: "TG"
 number: "211.443"
-title: "Verordnung des Regierungsrates über die amtliche Vermessung"
+title: "Vermessungsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/237290/de"
+version: "2026-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.443/versions/2966/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18244"
-format: "pdf"
+format: "lexwork"
 ---
 
 211.443
 
-Verordnung des Regierungsrates über die amtliche
-Vermessung
-vom 22. November 2011 (Stand 1. Januar 2018)
+Vermessungsverordnung \*
 
-1. Allgemeine Bestimmungen
-§ 1
-Departement
-1 Zuständiges Departement ist das Departement für Inneres und Volkswirtschaft.
-§ 2
-Amt für Geoinformation
-1 Das Amt für Geoinformation übt die Aufsicht über die amtliche Vermessung aus
-und erlässt die notwendigen technischen und administrativen Weisungen.
-2 Es koordiniert Vermessungsvorhaben mit anderen Geodatenprojekten.
-§ 3
-Kantonsgeometer
-1 Als Kantonsgeometer bezeichnet das Departement eine im eidgenössischen Register der Ingenieur-Geometerinnen und Ingenieur-Geometer eingetragene Person.
+(VV)
 
-2. Vermarkung
-§ 4
-Grenzfeststellung
-1 Liegenschaftsgrenzen sind unter der Leitung einer im eidgenössischen Register der
-Ingenieur-Geometerinnen und Ingenieur-Geometer eingetragenen Person festzustellen und anschliessend zu verpflocken.
-2 Grundeigentümerinnen und -eigentümer wirken bei der Grenzfeststellung mit. Wer
-die Mitwirkung verweigert, haftet für die entstehenden Mehrkosten.
-§ 5
-Einsprache und Klage
-1 Nach dem Anbringen der Grenzzeichen ist den Grundeigentümerinnen und -eigentümern eine Einsprachefrist von 30 Tagen zu eröffnen, innert welcher sie die Grenzfestsetzung beim Gemeinderat anfechten können.
-2 Erfolgt eine Einsprache und erzielt der Gemeinderat keine Einigung, ist eine Frist
-von 30 Tagen zur Einreichung der zivilrechtlichen Klage anzusetzen.
+vom 22.11.2011 (Stand 01.01.2026)
 
-* Änderungstabelle am Schluss des Erlasses
+# 1. Allgemeine Bestimmungen
 
-1
+###### § 1 Departement
 
-211.443
-3
+<sup>1</sup> Zuständiges Departement ist das Departement für Inneres und Volkswirtschaft.
 
-RRV Amtliche Vermessung (RRV AV)
+###### § 2 Amt für Geoinformation
 
-Bei unbenütztem Fristablauf wird die Grenzfestsetzung rechtsgültig.
+<sup>1</sup> Das Amt für Geoinformation übt die Aufsicht über die amtliche Vermessung aus und erlässt die notwendigen technischen und administrativen Weisungen.
 
-§ 6
-Grenzzeichen
-1 Grundstücksgrenzen sind entsprechend den Vorgaben des Bundes zu vermarken.
-2 Die Gemeinden können entlang von Flur- und Waldstrassen auf das Anbringen von
-Grenzzeichen in Absprache mit dem Amt für Geoinformation teilweise verzichten.
-3 Auf das Anbringen von Grenzzeichen kann verzichtet werden, wenn dadurch die
-Bausubstanz beschädigt oder gefährdet wird. *
-§ 7
-Gemeindegrenzen
-1 Die Gemeindegrenzen sind entlang von natürlichen oder künstlichen Grenzen wie
-Bächen, Strassen und Eisenbahnlinien sowie entlang von Grundstücksgrenzen zu
-verlegen.
-2 Wo dies nicht möglich ist, sind die Grenzlinien als möglichst lange Geraden oder
-als Kreisbogen zu definieren.
-3 Grundstücke, die durch Gemeindegrenzen zerschnitten werden, sind entlang der
-Gemeindegrenzen aufzuteilen.
+<sup>2</sup> Es koordiniert Vermessungsvorhaben mit anderen Geodatenprojekten.
 
-3. Prüfung, Auflage und Genehmigung
-§ 8
-Verifikation
-1 Alle Bestandteile der amtlichen Vermessung unterliegen der Prüfung durch das
-Amt für Geoinformation.
-2 Die Verifikation ist in der Regel innerhalb eines Jahres nach Abschluss der Ersterhebung und Erneuerung abzuschliessen.
-3 Festgestellte Mängel sind vor der öffentlichen Auflage zu beseitigen.
-§ 9
-Öffentliche Auflage
-1 Der Plan für das Grundbuch und die weiteren zum Zweck der Grundbuchführung
-erstellten Auszüge aus dem Grunddatensatz sind nach einer Ersterhebung oder Erneuerung, bei denen Grundeigentümerinnen oder -eigentümer in ihren Rechten berührt sind, während 30 Tagen öffentlich aufzulegen.
-2 Die Auflage ist im kantonalen Amtsblatt und im Publikationsorgan der Gemeinde
-anzukündigen.
-3 Zu Beginn der Auflage ist den Grundeigentümerinnen und -eigentümern, deren
-Adresse bekannt ist, unter Eröffnung einer Einsprachefrist von 30 Tagen ein Güterzettel mit der Grundstücksbeschreibung zuzustellen.
+###### § 3 Kantonsgeometerin oder Kantonsgeometer \*
 
-2
+<sup>1</sup> Als Kantonsgeometerin oder Kantonsgeometer bezeichnet das Departement eine im eidgenössischen Register der Ingenieur-Geometerinnen und Ingenieur-Geometer eingetragene Person. \*
 
-RRV Amtliche Vermessung (RRV AV)
+<sup>2</sup> Die Kantonsgeometerin oder der Kantonsgeometer leitet die für die Aufsicht über die amtliche Vermessung zuständige Stelle fachlich weisungsungebunden. \*
 
-211.443
+# 2. Vermarkung
 
-§ 10
-Einsprache
-1 Gegen das aufgelegte Vermessungswerk und die Angaben im Güterzettel kann innerhalb der angesetzten Frist beim Gemeinderat Einsprache erhoben werden.
-§ 11
-Genehmigung
-1 Der Plan für das Grundbuch und die weiteren zum Zwecke der Grundbuchführung
-erstellten Auszüge aus dem Grunddatensatz unterliegen der Genehmigung des Regierungsrates.
-2 Werden nicht rechtsrelevante Informationsebenen bearbeitet, erfolgt die Genehmigung durch das Departement. *
-3 Die Genehmigung erfolgt gestützt auf den Verifikationsbericht des Amtes für Geoinformation und eine Bescheinigung der auftraggebenden Stelle über die erfolgte öffentliche Auflage des Vermessungswerkes und die Erledigung aller Rechtsmittel, die
-gerichtlich anhängigen Fälle ausgenommen.
+###### § 4 Grenzfeststellung
 
-4. Geografische Namen
-§ 12
-Zuständiges Amt
-1 Das Amt für Geoinformation ist zuständige kantonale Behörde für geografische
-Namen, soweit die Fachgesetzgebung nichts anderes bestimmt.
-2 Es ist insbesondere zuständig für die Festlegung der geografischen Namen der amtlichen Vermessung (Flurnamen, Ortsnamen, Geländenamen, Bodenbedeckung und
-Einzelobjekte).
-3 Es verwaltet die Daten des Thurgauer Namenbuchs, publiziert diese im ThurGIS
-und stellt sie berechtigten Dritten zur Verfügung. Die Nachführung dieser Daten hat
-es mit dem Schweizerischen Idiotikon abzusprechen und zu koordinieren. *
-§ 13
-Nomenklaturkommission
-1 Die Nomenklaturkommission ist Fachstelle des Kantons für die geografischen Namen der amtlichen Vermessung.
-2 Sie besteht aus zwei vom Departement bestimmten und zwei von der betroffenen
-Gemeinde bestimmten Mitgliedern. Sind mehrere Gemeinden betroffen, bestimmt
-jede Gemeinde ein Mitglied.
-3 Das Departement bestimmt:
-1.
-für das Präsidium eine geeignete Person aus dem Amt für Geoinformation;
-2.
-eine Fachperson aus dem Bereich der Sprachwissenschaften.
+<sup>1</sup> Liegenschaftsgrenzen sind unter der Leitung einer im eidgenössischen Register der Ingenieur-Geometerinnen und Ingenieur-Geometer eingetragenen Person festzustellen und anschliessend zu verpflocken.
 
-3
+<sup>2</sup> Grundeigentümerinnen und -eigentümer wirken bei der Grenzfeststellung mit. Wer die Mitwirkung verweigert, haftet für die entstehenden Mehrkosten.
 
-211.443
+###### § 5 Einsprache und Klage
 
-RRV Amtliche Vermessung (RRV AV)
+<sup>1</sup> Nach dem Anbringen der Grenzzeichen ist den Grundeigentümerinnen und -eigentümern eine Einsprachefrist von 30 Tagen zu eröffnen, innert welcher sie die Grenzfestsetzung beim Gemeinderat anfechten können.
 
-5. Nachführung und Unterhalt
-5.1. Nachführungsmandat
-§ 14
-Vergabe
-1 Die Gemeinde beauftragt eine im eidgenössischen Register der Ingenieur-Geometerinnen und Ingenieur-Geometer eingetragene Person (Nachführungsgeometer) mit
-der Nachführung der amtlichen Vermessung (Nachführungsmandat).
-2 Das Nachführungsmandat wird in der Regel direkt vergeben.
-3 Wird eine Ausschreibung durchgeführt, sind die von der Konferenz der kantonalen
-Vermessungsämter und den Ingenieur-Geometern Schweiz erarbeiteten Empfehlungen für die Ausschreibung von Nachführungsmandaten in der amtlichen Vermessung einzuhalten.
-4 Der Zuschlag ist im Amtsblatt zu publizieren.
-§ 15
-Vertrag
-1 Der Vertrag regelt den Inhalt des Nachführungsmandates und die Stellvertretung.
-Er ist mit einer Kündigungsfrist von zwölf Monaten jeweils per Ende eines Kalenderjahres kündbar.
-2 Zum Nachführungsmandat gehört die Verwaltung des originalen und massgeblichen Datenbestandes.
-3 Die Nachführungsverträge unterliegen der Genehmigung des Amtes für Geoinformation.
+<sup>2</sup> Erfolgt eine Einsprache und erzielt der Gemeinderat keine Einigung, ist eine Frist von 30 Tagen zur Einreichung der zivilrechtlichen Klage anzusetzen.
 
-5.2. Laufende Nachführung
-§ 16
-Zuständige Person
-1 Der von der Gemeinde beauftragte Nachführungsgeometer ist für die fachgerechte
-laufende Nachführung der amtlichen Vermessung zuständig.
-§ 17
-Meldepflicht der Gemeinde
-1 Die Gemeinde meldet dem Nachführungsgeometer:
-1.
-Bewilligung und Vollendung oder Abbruch von Bauten und Anlagen, die eine
-Änderung des Inhalts der amtlichen Vermessung bewirken;
-2.
-Änderungen von Strassennamen;
-3.
-neue und geänderte Gebäudeadressen.
+<sup>3</sup> Bei unbenütztem Fristablauf wird die Grenzfestsetzung rechtsgültig.
 
-4
+###### § 6 Grenzzeichen
 
-RRV Amtliche Vermessung (RRV AV)
+<sup>1</sup> Grundstücksgrenzen sind entsprechend den Vorgaben des Bundes zu vermarken.
 
-211.443
+<sup>2</sup> Die Gemeinden können entlang von Flur- und Waldstrassen auf das Anbringen von Grenzzeichen in Absprache mit dem Amt für Geoinformation teilweise verzichten.
 
-§ 18
-Meldepflicht der Fachstellen
-1 Die nach der Fachgesetzgebung zuständigen Stellen melden dem Nachführungsgeometer:
-1.
-Änderungen von Bauten, Strassen, Wegen und anderen Objekten der Bodenbedeckung;
-2.
-Änderungen am Waldwegnetz, Rodungen, Aufforstungen und Waldfeststellungen;
-3.
-bauliche Veränderungen von Verkehrsanlagen und öffentlichen Gewässern;
-4.
-Änderungen von Lage- und Höhenfixpunkten 1 und 2;
-5.
-Änderungen von Hoheitsgrenzen.
-§ 19
-Weitere Meldepflichten
-1 Die Werke melden dem Nachführungsgeometer Erstellung und Abbruch von oberirdischen Starkstromleitungen sowie Rohrleitungen, die dem Bundesgesetz über
-Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe1) unterstellt sind.
-2 Die kantonale Gebäudeversicherung meldet alle neuen und geänderten Gebäudeversicherungsnummern.
-3 Verursacherinnen oder Verursacher melden gefährdete oder zerstörte Lage- oder
-Höhenfixpunkte.
-§ 20
-Grenzänderungen
-1 Grundeigentümerinnen und -eigentümer haben dem Grundbuchamt zuhanden des
-Nachführungsgeometers für geplante Grenzänderungen einen Vermessungsauftrag
-einzureichen.
-2 Das Grundbuchamt bestätigt dem Nachführungsgeometer die grundbuchliche Erledigung der Grenzänderungen innert Wochenfrist.
-§ 21
-Rückmutation
-1 Können Grenzänderungen nicht innert einem Jahr seit Abgabe des Mutationsplanes
-im Grundbuch eingetragen werden, setzt das Grundbuchamt unter der Androhung
-der Rückmutation eine Frist von höchstens drei Monaten an.
-2 Nach unbenütztem Fristablauf erteilt das Grundbuchamt dem Nachführungsgeometer den Auftrag zur Rückmutation der Grenzänderung.
-3 Die Kosten gehen zu Lasten der Person, die den ursprünglichen Vermessungsauftrag erteilt hat.
+<sup>3</sup> Auf das Anbringen von Grenzzeichen kann verzichtet werden, wenn dadurch die Bausubstanz beschädigt oder gefährdet wird. \*
 
-1)
+###### § 7 Gemeindegrenzen
 
-SR 746.1
+<sup>1</sup> Die Gemeindegrenzen sind entlang von natürlichen oder künstlichen Grenzen wie Bächen, Strassen und Eisenbahnlinien sowie entlang von Grundstücksgrenzen zu verlegen.
 
-5
+<sup>2</sup> Wo dies nicht möglich ist, sind die Grenzlinien als möglichst lange Geraden oder als Kreisbogen zu definieren.
 
-211.443
+<sup>3</sup> Grundstücke, die durch Gemeindegrenzen zerschnitten werden, sind entlang der Gemeindegrenzen aufzuteilen.
 
-RRV Amtliche Vermessung (RRV AV)
+# 3. Prüfung, Auflage und Genehmigung
 
-§ 22
-Berichtigungsmutation
-1 Zur Behebung von Widersprüchen in der amtlichen Vermessung reicht das Amt für
-Geoinformation dem Grundbuchamt zuhanden des Nachführungsgeometers den
-Auftrag für eine Berichtigungsmutation ein.
-§ 23
-Kosten der Nachführung, Inkasso
-1 Die Kosten der Nachführung werden nach einem vom Regierungsrat genehmigten
-Tarif berechnet.
-2 Der Nachführungsgeometer stellt die Kosten mittels Entscheid in Rechnung und
-besorgt das Inkasso. Bei Grenzänderungen kann er einen Kostenvorschuss verlangen.
-3 Nach erfolgloser Betreibung geht die Forderung gegen Vergütung der Nachführungs- und Betreibungskosten auf die Gemeinde über.
-§ 24
-Erhaltung der Vermessungszeichen
-1 Im Rahmen der Nachführung sind Vermarkung und Fixpunkte zu überprüfen.
-2 Festgestellte Mängel sind auf Kosten jener Person zu beheben, welche die Mängel
-verursacht hat.
+###### § 8 Verifikation
 
-5.3. Periodische Nachführung
-§ 25
-Zuständigkeit des Kantons
-1 Das Amt für Geoinformation ist für die periodische Nachführung und für besondere Anpassungen von aussergewöhnlich hohem nationalem Interesse zuständig.
-§ 26
-Information der Grundeigentümerinnen und -eigentümer *
-1 Der Abschluss der periodischen Nachführung ist im Amtsblatt zu publizieren mit
-dem Hinweis, dass ausschliesslich nicht rechtsverbindliche Angaben zu den Liegenschaften aktualisiert worden sind. *
-2 … *
-3 Auf Verlangen ist den Grundeigentümerinnen und -eigentümern gegen Gebühr ein
-Planausschnitt über ihre Liegenschaften oder flächenmässig ausgeschiedene selbständige und dauernde Rechte zuzustellen.
-§ 27–28 * …
+<sup>1</sup> Alle Bestandteile der amtlichen Vermessung unterliegen der Prüfung durch das Amt für Geoinformation.
 
-6
+<sup>2</sup> Die Verifikation ist in der Regel innerhalb eines Jahres nach Abschluss der Ersterhebung und Erneuerung abzuschliessen.
 
-RRV Amtliche Vermessung (RRV AV)
+<sup>3</sup> Festgestellte Mängel sind vor der öffentlichen Auflage zu beseitigen.
 
-211.443
+###### § 9 Öffentliche Auflage
 
-5.4. Unterhalt
-§ 29
-Aufgaben der Gemeinden
-1 Den Gemeinden obliegt der Unterhalt der amtlichen Vermessung, insbesondere:
-1.
-Ergänzung des Netzes der Lagefixpunkte 3;
-2.
-Reparatur von Lagefixpunkten 3;
-3.
-Nachtrag und Änderung von Gebäudeversicherungsnummern und eidgenössischem Gebäudeidentifikator;
-4.
-Ersatz ungenauer Daten durch lokale Entzerrungen;
-5.
-Erfassung und Änderung von Strassennamen und Hausnummern;
-6.
-Planaufbewahrung;
-7.
-Datenhaltung (Verwaltung, Sicherung und Aufbewahrung).
-§ 30
-Aufgaben des Kantons
-1 Dem Amt für Geoinformation obliegt der Unterhalt der Lage- und Höhenfixpunkte
-2 sowie der Kantonsgrenze.
-2 Es regelt den Unterhalt und die Dokumentation der historischen Hoheitsgrenzzeichen in Zusammenarbeit mit dem Amt für Denkmalpflege und dem Staatsarchiv. *
+<sup>1</sup> Der Plan für das Grundbuch und die weiteren zum Zweck der Grundbuchführung erstellten Auszüge aus dem Grunddatensatz sind nach einer Ersterhebung oder Erneuerung, bei denen Grundeigentümerinnen oder -eigentümer in ihren Rechten berührt sind, während 30 Tagen öffentlich aufzulegen.
 
-6. Weitere Bestimmungen
-§ 31
-Beglaubigung
-1 Einen Auszug aus der amtlichen Vermessung darf nur amtlich beglaubigen, wer
-das Nachführungsmandat beziehungsweise die Stellvertretung für das entsprechende
-Gebiet hat.
-§ 32
-Beitragskürzung
-1 Das Departement kann Beiträge an die Kosten der amtlichen Vermessung verweigern oder kürzen, wenn nicht das wirtschaftlich günstigste Angebot berücksichtigt
-wurde.
-2 Die Angebote sind dem Amt für Geoinformation auf Verlangen einzureichen.
+<sup>2</sup> Die Auflage ist im kantonalen Amtsblatt und im Publikationsorgan der Gemeinde anzukündigen.
 
-7. Schlussbestimmungen
-§ 33
-Aufhebung bisherigen Rechtes
-1 Die Verordnung des Regierungsrates über die amtliche Vermessung vom 28. November 1998 wird aufgehoben.
+<sup>3</sup> Zu Beginn der Auflage ist den Grundeigentümerinnen und -eigentümern, deren Adresse bekannt ist, unter Eröffnung einer Einsprachefrist von 30 Tagen ein Güterzettel mit der Grundstücksbeschreibung zuzustellen.
 
-7
+###### § 10 Einsprache
 
-211.443
+<sup>1</sup> Gegen das aufgelegte Vermessungswerk und die Angaben im Güterzettel kann innerhalb der angesetzten Frist beim Gemeinderat Einsprache erhoben werden.
 
-RRV Amtliche Vermessung (RRV AV)
+###### § 11 Genehmigung
 
-§ 34
-Inkrafttreten
-1 Diese Verordnung tritt auf den 1. Januar 2012 in Kraft.
+<sup>1</sup> Der Plan für das Grundbuch und die weiteren zum Zwecke der Grundbuchführung erstellten Auszüge aus dem Grunddatensatz unterliegen der Genehmigung des Regierungsrates.
 
-8
+<sup>2</sup> Werden Daten bearbeitet, die nicht den Mindestbestand des Plans für das Grundbuch nach Art. 7 Abs. 2 der Verordnung über die amtliche Vermessung (VAV)[^1] oder Hoheitsgrenzen betreffen, erfolgt die Genehmigung durch das Departement. \*
 
-211.443
+<sup>3</sup> Die Genehmigung erfolgt gestützt auf den Verifikationsbericht des Amtes für Geoinformation und eine Bescheinigung der auftraggebenden Stelle über die erfolgte öffentliche Auflage des Vermessungswerkes und die Erledigung aller Rechtsmittel, die gerichtlich anhängigen Fälle ausgenommen.
 
-RRV Amtliche Vermessung (RRV AV)
+# 4. Geografische Namen
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-§ 6 Abs. 3
-§ 11 Abs. 2
-§ 12 Abs. 3
-§ 26
-§ 26 Abs. 1
-§ 26 Abs. 2
-§ 27
-§ 28
-§ 30 Abs. 2
+###### § 12 Zuständiges Amt
 
-Beschluss
-22.11.2011
-12.12.2017
-12.12.2017
-12.12.2017
-12.12.2017
-12.12.2017
-12.12.2017
-12.12.2017
-12.12.2017
-12.12.2017
+<sup>1</sup> Das Amt für Geoinformation ist zuständige kantonale Behörde für geografische Namen, soweit die Fachgesetzgebung nichts anderes bestimmt.
 
-Inkrafttreten
-01.01.2012
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
+<sup>2</sup> Es ist insbesondere zuständig für die Festlegung der geografischen Namen der amtlichen Vermessung (Flurnamen, Ortsnamen, Geländenamen, Bodenbedeckung und Einzelobjekte).
 
-Änderung
-Erstfassung
-eingefügt
-geändert
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
+<sup>3</sup> Es verwaltet die Daten des Thurgauer Namenbuchs, publiziert diese im ThurGIS und stellt sie berechtigten Dritten zur Verfügung. Die Nachführung dieser Daten hat es mit dem Schweizerischen Idiotikon abzusprechen und zu koordinieren. \*
 
-Amtsblatt
+###### § 13 Nomenklaturkommission
+
+<sup>1</sup> Die Nomenklaturkommission ist Fachstelle des Kantons für die geografischen Namen der amtlichen Vermessung.
+
+<sup>2</sup> Sie besteht aus zwei vom Departement bestimmten und zwei von der betroffenen Gemeinde bestimmten Mitgliedern. Sind mehrere Gemeinden betroffen, bestimmt jede Gemeinde ein Mitglied.
+
+<sup>3</sup> Das Departement bestimmt:
+
+- 1. für das Präsidium eine geeignete Person aus dem Amt für Geoinformation;
+- 2. eine Fachperson aus dem Bereich der Sprachwissenschaften.
+
+# 5. Nachführung und Unterhalt
+
+## 5.1. Nachführungsmandat
+
+###### § 14 Vergabe
+
+<sup>1</sup> Die Gemeinde beauftragt eine im eidgenössischen Register der Ingenieur-Geometerinnen und Ingenieur-Geometer eingetragene Person (Nachführungsgeometerin oder Nachführungsgeometer) mit der Nachführung der amtlichen Vermessung (Nachführungsmandat). \*
+
+<sup>2</sup> Das Nachführungsmandat wird in der Regel direkt vergeben.
+
+<sup>3</sup> Wird eine Ausschreibung durchgeführt, sind die von der Konferenz der kantonalen Vermessungsämter und den Ingenieur-Geometern Schweiz erarbeiteten Empfehlungen für die Ausschreibung von Nachführungsmandaten in der amtlichen Vermessung einzuhalten.
+
+<sup>4</sup> Der Zuschlag ist im Amtsblatt zu publizieren.
+
+###### § 15 Vertrag
+
+<sup>1</sup> Der Vertrag regelt den Inhalt des Nachführungsmandates und die Stellvertretung. Er ist mit einer Kündigungsfrist von zwölf Monaten jeweils per Ende eines Kalenderjahres kündbar.
+
+<sup>2</sup> Zum Nachführungsmandat gehört die Verwaltung des originalen und massgeblichen Datenbestandes sowie die regelmässige Datenabgabe an das Amt für Geoinformation. \*
+
+<sup>3</sup> Die Nachführungsverträge unterliegen der Genehmigung des Amtes für Geoinformation.
+
+## 5.2. Laufende Nachführung
+
+###### § 16 Zuständige Person
+
+<sup>1</sup> Die von der Gemeinde beauftragte Nachführungsgeometerin oder der von der Gemeinde beauftragte Nachführungsgeometer ist für die fachgerechte laufende Nachführung der amtlichen Vermessung zuständig. \*
+
+###### § 17 Meldepflicht der Gemeinde
+
+<sup>1</sup> Die Gemeinde meldet der Nachführungsgeometerin oder dem Nachführungsgeometer: \*
+
+- 1. Bewilligung und Vollendung oder Abbruch von Bauten und Anlagen, die eine Änderung des Inhalts der amtlichen Vermessung bewirken;
+- 2. Änderungen von Strassennamen;
+- 3. neue und geänderte Gebäudeadressen.
+
+###### § 18 Meldepflicht der Fachstellen
+
+<sup>1</sup> Die nach der Fachgesetzgebung zuständigen Stellen melden der Nachführungsgeometerin oder dem Nachführungsgeometer: \*
+
+- 1. Änderungen von Bauten, Strassen, Wegen und anderen Objekten der Bodenbedeckung;
+- 2. Änderungen am Waldwegnetz, Rodungen, Aufforstungen und Waldfeststellungen;
+- 3. bauliche Veränderungen von Verkehrsanlagen und öffentlichen Gewässern;
+- 4. Änderungen von Lage- und Höhenfixpunkten 1 und 2;
+- 5. Änderungen von Hoheitsgrenzen.
+
+###### § 19 Weitere Meldepflichten
+
+<sup>1</sup> Die Werke melden der Nachführungsgeometerin oder dem Nachführungsgeometer Erstellung und Abbruch von oberirdischen Starkstromleitungen sowie Rohrleitungen, die dem Bundesgesetz über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe[^2] unterstellt sind. \*
+
+<sup>2</sup> Die kantonale Gebäudeversicherung meldet alle neuen und geänderten Gebäudeversicherungsnummern.
+
+<sup>3</sup> Verursacherinnen oder Verursacher melden gefährdete oder zerstörte Lage- oder Höhenfixpunkte.
+
+###### § 20 Grenzänderungen
+
+<sup>1</sup> Grundeigentümerinnen und -eigentümer haben dem Grundbuchamt zuhanden der Nachführungsgeometerin oder des Nachführungsgeometers für geplante Grenzänderungen einen Vermessungsauftrag einzureichen. \*
+
+<sup>2</sup> Das Grundbuchamt bestätigt der Nachführungsgeometerin oder dem Nachführungsgeometer die grundbuchliche Erledigung der Grenzänderungen innert Wochenfrist. \*
+
+###### § 21 Rückmutation
+
+<sup>1</sup> Können Grenzänderungen nicht innert einem Jahr seit Abgabe des Mutationsplanes im Grundbuch eingetragen werden, setzt das Grundbuchamt unter der Androhung der Rückmutation eine Frist von höchstens drei Monaten an.
+
+<sup>2</sup> Nach unbenütztem Fristablauf erteilt das Grundbuchamt der Nachführungsgeometerin oder dem Nachführungsgeometer den Auftrag zur Rückmutation der Grenzänderung. \*
+
+<sup>3</sup> Die Kosten gehen zu Lasten der Person, die den ursprünglichen Vermessungsauftrag erteilt hat.
+
+###### § 22 Berichtigungsmutation
+
+<sup>1</sup> Zur Behebung von Widersprüchen in der amtlichen Vermessung reicht das Amt für Geoinformation dem Grundbuchamt zuhanden der Nachführungsgeometerin oder des Nachführungsgeometers den Auftrag für eine Berichtigungsmutation ein. \*
+
+###### § 23 Kosten der Nachführung, Inkasso
+
+<sup>1</sup> Die Kosten der Nachführung werden nach einem vom Regierungsrat genehmigten Tarif berechnet.
+
+<sup>2</sup> Die Nachführungsgeometerin oder der Nachführungsgeometer stellt die Kosten mittels Entscheid in Rechnung und besorgt das Inkasso. Bei Grenzänderungen kann er einen Kostenvorschuss verlangen. \*
+
+<sup>3</sup> Nach erfolgloser Betreibung geht die Forderung gegen Vergütung der Nachführungs- und Betreibungskosten auf die Gemeinde über.
+
+###### § 24 Erhaltung der Vermessungszeichen
+
+<sup>1</sup> Im Rahmen der Nachführung sind Vermarkung und Fixpunkte zu überprüfen.
+
+<sup>2</sup> Festgestellte Mängel sind auf Kosten jener Person zu beheben, welche die Mängel verursacht hat.
+
+## 5.3. Periodische Nachführung
+
+###### § 25 Zuständigkeit des Kantons
+
+<sup>1</sup> Das Amt für Geoinformation ist für die periodische Nachführung und für besondere Anpassungen von aussergewöhnlich hohem nationalem Interesse zuständig.
+
+###### § 26 Information der Grundeigentümerinnen und -eigentümer \*
+
+<sup>1</sup> Der Abschluss der periodischen Nachführung ist im Amtsblatt zu publizieren mit dem Hinweis, dass ausschliesslich nicht rechtsverbindliche Angaben zu den Liegenschaften aktualisiert worden sind. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Auf Verlangen ist den Grundeigentümerinnen und -eigentümern gegen Gebühr ein Planausschnitt über ihre Liegenschaften oder flächenmässig ausgeschiedene selbständige und dauernde Rechte zuzustellen.
+
+###### § 27–28 \* …
+
+## 5.4. Unterhalt
+
+###### § 29 Aufgaben der Gemeinden
+
+<sup>1</sup> Den Gemeinden obliegt der Unterhalt der amtlichen Vermessung, insbesondere:
+
+- 1. Ergänzung des Netzes der Lagefixpunkte 3;
+- 2. Reparatur von Lagefixpunkten 3;
+- 3. Nachtrag und Änderung von Gebäudeversicherungsnummern und eidgenössischem Gebäudeidentifikator;
+- 4. Ersatz ungenauer Daten durch lokale Entzerrungen;
+- 5. Erfassung und Änderung von Strassennamen und Hausnummern;
+- 6. Planaufbewahrung;
+- 7. Datenhaltung (Verwaltung, Sicherung und Aufbewahrung).
+
+###### § 30 Aufgaben des Kantons
+
+<sup>1</sup> Dem Amt für Geoinformation obliegt der Unterhalt der Lage- und Höhenfixpunkte 2 sowie der Kantonsgrenze.
+
+<sup>2</sup> Es regelt den Unterhalt und die Dokumentation der historischen Hoheitsgrenzzeichen in Zusammenarbeit mit dem Amt für Denkmalpflege und dem Staatsarchiv. \*
+
+# 6. Weitere Bestimmungen
+
+###### § 31 Beglaubigung
+
+<sup>1</sup> Einen Auszug aus der amtlichen Vermessung sowie Mutationsurkunden darf nur amtlich beglaubigen, wer das Nachführungsmandat beziehungsweise die Stellvertretung für das entsprechende Gebiet hat. \*
+
+###### § 32 Beitragskürzung
+
+<sup>1</sup> Das Departement kann Beiträge an die Kosten der amtlichen Vermessung verweigern oder kürzen, wenn nicht das wirtschaftlich günstigste Angebot berücksichtigt wurde.
+
+<sup>2</sup> Die Angebote sind dem Amt für Geoinformation auf Verlangen einzureichen.
+
+# 7. … \*
+
+###### § 33–34 \* …
+
 ABl. 47/2011
-50/2017
-50/2017
-50/2017
-50/2017
-50/2017
-50/2017
-50/2017
-50/2017
-50/2017
 
-9
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 22.11.2011 | 01.01.2012 | Erstfassung | ABl. 47/2011 |
+| Erlasstitel | 09.12.2025 | 01.01.2026 | geändert | ABl. 50/2025 |
+| § 3 | 09.12.2025 | 01.01.2026 | Titel geändert | ABl. 50/2025 |
+| § 3 Abs. 1 | 09.12.2025 | 01.01.2026 | geändert | ABl. 50/2025 |
+| § 3 Abs. 2 | 09.12.2025 | 01.01.2026 | eingefügt | ABl. 50/2025 |
+| § 6 Abs. 3 | 12.12.2017 | 01.01.2018 | eingefügt | 50/2017 |
+| § 11 Abs. 2 | 12.12.2017 | 01.01.2018 | geändert | 50/2017 |
+| § 11 Abs. 2 | 09.12.2025 | 01.01.2026 | geändert | ABl. 50/2025 |
+| § 12 Abs. 3 | 12.12.2017 | 01.01.2018 | eingefügt | 50/2017 |
+| § 14 Abs. 1 | 09.12.2025 | 01.01.2026 | geändert | ABl. 50/2025 |
+| § 15 Abs. 2 | 09.12.2025 | 01.01.2026 | geändert | ABl. 50/2025 |
+| § 16 Abs. 1 | 09.12.2025 | 01.01.2026 | geändert | ABl. 50/2025 |
+| § 17 Abs. 1 | 09.12.2025 | 01.01.2026 | geändert | ABl. 50/2025 |
+| § 18 Abs. 1 | 09.12.2025 | 01.01.2026 | geändert | ABl. 50/2025 |
+| § 19 Abs. 1 | 09.12.2025 | 01.01.2026 | geändert | ABl. 50/2025 |
+| § 20 Abs. 1 | 09.12.2025 | 01.01.2026 | geändert | ABl. 50/2025 |
+| § 20 Abs. 2 | 09.12.2025 | 01.01.2026 | geändert | ABl. 50/2025 |
+| § 21 Abs. 2 | 09.12.2025 | 01.01.2026 | geändert | ABl. 50/2025 |
+| § 22 Abs. 1 | 09.12.2025 | 01.01.2026 | geändert | ABl. 50/2025 |
+| § 23 Abs. 2 | 09.12.2025 | 01.01.2026 | geändert | ABl. 50/2025 |
+| § 26 | 12.12.2017 | 01.01.2018 | Titel geändert | 50/2017 |
+| § 26 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | 50/2017 |
+| § 26 Abs. 2 | 12.12.2017 | 01.01.2018 | aufgehoben | 50/2017 |
+| § 27 | 12.12.2017 | 01.01.2018 | aufgehoben | 50/2017 |
+| § 28 | 12.12.2017 | 01.01.2018 | aufgehoben | 50/2017 |
+| § 30 Abs. 2 | 12.12.2017 | 01.01.2018 | eingefügt | 50/2017 |
+| § 31 Abs. 1 | 09.12.2025 | 01.01.2026 | geändert | ABl. 50/2025 |
+| Titel 7. | 09.12.2025 | 01.01.2026 | aufgehoben | ABl. 50/2025 |
+| § 33 | 09.12.2025 | 01.01.2026 | aufgehoben | ABl. 50/2025 |
+| § 34 | 09.12.2025 | 01.01.2026 | aufgehoben | ABl. 50/2025 |
+
+[^1]: SR 211.432.2
+[^2]: SR 746.1
