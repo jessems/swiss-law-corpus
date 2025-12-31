@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "161.1"
 title: "Gesetz über die kantonalen und kommunalen Behörden"
 lang: "de"
-version: "2017-08-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/161.1/versions/615/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/161.1/versions/1433/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13249"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die kantonalen und kommunalen Behörden \*
 
 (Behördengesetz, BehG)
 
-vom 25.04.1971 (Stand 01.08.2017)
+vom 25.04.1971 (Stand 01.01.2026)
 
 Die Landsgemeinde,
 
@@ -85,7 +85,17 @@ beschliesst:
 
 <sup>1</sup> Jeder wahlfähige Aktivbürger ist verpflichtet, das ihm verfassungsgemäss übertragene Amt für eine Amtsdauer zu übernehmen, soweit es sich um ein Nebenamt handelt.
 
-<sup>2</sup> Sofern ein Behördenmitglied die Wahl angenommen oder die neue Amtsdauer angetreten hat, ist es unter Vorbehalt von Art. 6 verpflichtet, das übertragene Amt während der ganzen Amtsdauer auszuüben. Für die Genehmigung des vorzeitigen Rücktritts ist die Wahlbehörde zuständig; für die Genehmigung des vorzeitigen Rücktritts von Mitgliedern des Landrates, des Regierungsrates, der Abordnung in den Ständerat, des Obergerichts, des Kantonsgerichts oder des Verwaltungsgerichts ist der Landrat zuständig. \*
+<sup>2</sup> Sofern ein Behördenmitglied die Wahl angenommen oder die neue Amtsdauer angetreten hat, ist es unter Vorbehalt von Art. 6 verpflichtet, das übertragene Amt während der ganzen Amtsdauer auszuüben. \*
+
+<sup>3</sup> Wer vorzeitig vom Amt zurücktreten will, braucht hierfür eine Genehmigung. Für diese ist die Wahlbehörde zuständig; vorbehalten bleibt Abs. 4. \*
+
+<sup>4</sup> Für die Genehmigung des vorzeitigen Rücktritts ist zuständig: \*
+
+- 1. der Landrat bei Mitgliedern des Landrates, des Regierungsrates und der Abordnung in den Ständerat;
+- 2. der Regierungsrat bei einem Mitglied des administrativen Rates;
+- 3. der administrative Rat für kommunale Kommissionen.
+
+<sup>5</sup> Mit der Genehmigung wird der Zeitpunkt des Rücktritts festgelegt. \*
 
 ###### Art. 8 2. Wahlablehnung a) Voraussetzungen
 
@@ -153,12 +163,9 @@ beschliesst:
 
 ###### Art. 15 Verfahren
 
-<sup>1</sup> Bei Erneuerungswahlen von Behörden sind die verbleibenden Mitglieder in der Reihenfolge ihres Wahlalters zur Wahl zu bringen; die Ersatzwahl für zurücktretende Mitglieder wird anschliessend vorgenommen.
+<sup>1</sup> Bei Erneuerungswahlen von Behörden sind die verbleibenden Mitglieder in der absteigenden Reihenfolge ihres Wahlalters zur Wahl zu bringen; die Wahl für zurücktretende Mitglieder wird anschliessend vorgenommen. \*
 
-<sup>2</sup> Werden für eine Wahl drei oder mehr Vorschläge gemacht, fällt bei jedem Wahlgang jener Kandidat aus der Wahl, der am wenigsten Stimmen auf sich vereinigt; diese Regelung gilt nicht:
-
-- 1. wenn auf einen der Vorgeschlagenen die Mehrheit sämtlicher Stimmen entfällt und damit die Wahl zustande gekommen ist;
-- 2. wenn ausgesprochen geringe Stimmenzahlen es ermöglichen, gleichzeitig mehr als einen der Vorgeschlagenen aus der Wahl zu nehmen.
+<sup>2</sup> Werden für eine Wahl drei oder mehr Vorschläge gemacht, fällt bei jedem Wahlgang jene Kandidatin oder jener Kandidat mit den wenigsten Stimmen aus der Wahl. Erreicht die Kandidatin oder der Kandidat in einem Wahlgang die Mehrheit sämtlicher Stimmen, ist die Wahl zustande gekommen. \*
 
 <sup>3</sup> Die Durchführung von geheimen Wahlen durch die kantonalen Behörden und die Gemeinden hat der Landrat auf dem Verordnungsweg zu ordnen.
 
@@ -223,7 +230,7 @@ beschliesst:
 - 5 . \* in Sachen, in denen es mit der Anwältin oder dem Anwalt beziehungsweise der bevollmächtigten Person einer Partei in einem Verwandtschaftsverhältnis gemäss Ziff. 2, 2a und 2b steht;
 - 6. in Sachen, in denen es selbst oder eine Partei aus begründeten Bedenken gegen seine Unbefangenheit den Ausstand verlangt.
 
-<sup>2</sup> Über Anstände entscheidet die betreffende Gesamtbehörde.
+<sup>2</sup> Über einen strittigen Ausstand entscheidet die betreffende Gesamtbehörde. Das betroffene Mitglied stimmt nicht mit. \*
 
 <sup>3</sup> Weitergehende Bestimmungen der Gesetzgebung bleiben vorbehalten.
 
@@ -232,6 +239,8 @@ beschliesst:
 <sup>1</sup> Die Behörden sind beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist.
 
 <sup>2</sup> Die Beschlussfähigkeit der Gerichte wird durch das Gerichtsgesetz geregelt.
+
+<sup>3</sup> Sind zu viele Mitglieder des administrativen Rates im Ausstand oder ist der administrative Rat aus anderen Gründen dauerhaft nicht beschlussfähig, hat der Regierungsrat eine Ersatzverwaltung einzusetzen. \*
 
 ###### Art. 24 Beratung
 
@@ -273,7 +282,9 @@ beschliesst:
 
 - 1. der Regierungsrat für Direktionsvorsteherinnen beziehungsweise Direktionsvorsteher, für Mitglieder von Kommissionen unter Vorbehalt von Ziffer 2 sowie für Personen, die in einem öffentlichrechtlichen Arbeitsverhältnis stehen;
 - 2. das Landratsbüro für Mitglieder des Landrates und Mitglieder von Kommissionen, die vom Landrat gewählt werden;
-- 3. \* das Obergericht für Richterinnen und Richter, für die Gerichtsschreiberinnen und Gerichtsschreiber sowie für die Mitglieder der Staatsanwaltschaft und der Schlichtungsbehörde.
+- 3. \* das Obergericht für Richterinnen und Richter, für die Gerichtsschreiberinnen und Gerichtsschreiber sowie für die Mitglieder der Staatsanwaltschaft und der Schlichtungsbehörde;
+- 4. \* der administrative Rat für die einzelnen Mitglieder des administrativen Rates;
+- 5. \* der Regierungsrat für den administrativen Rat.
 
 <sup>2</sup> Die Behörde darf am Amtsgeheimnis nur festhalten, soweit die Geheimhaltung zur Wahrung überwiegender Interessen, zum Schutz der Persönlichkeit von Privaten oder aus Rücksicht auf ein hängiges Verfahren geboten ist.
 
@@ -488,6 +499,19 @@ A 1971, 701
 | 29.06.2016 | 01.01.2017 | Art. 35 Abs. 1, 6. | geändert | A 2016, 1180, 1604 |
 | 12.04.2017 | 01.08.2017 | Art. 16 Abs. 3 | geändert | A 2017, 593, 1263 |
 | 12.04.2017 | 01.08.2017 | Art. 16 Abs. 4 | geändert | A 2017, 593, 1263 |
+| 23.10.2024 | 01.01.2026 | Art. 7 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 7 Abs. 3 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 7 Abs. 4 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 7 Abs. 5 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 15 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 15 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 15 Abs. 2, 1. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 15 Abs. 2, 2. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 22 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 23 Abs. 3 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 27a Abs. 1, 3. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 27a Abs. 1, 4. | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 27a Abs. 1, 5. | eingefügt | 2025-052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -500,12 +524,20 @@ A 1971, 701
 | Art. 5 | 09.06.2010 | 01.01.2011 | totalrevidiert | A 2010, 1031, 1575 |
 | Art. 6 | 09.06.2010 | 01.01.2011 | totalrevidiert | A 2010, 1031, 1575 |
 | Art. 7 Abs. 2 | 26.03.1997 | 15.06.1997 | geändert | A 1997, 509, 859 |
+| Art. 7 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 7 Abs. 3 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 7 Abs. 4 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 7 Abs. 5 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
 | Art. 8 Abs. 1, 4. | 04.02.1998 | 04.02.1998 | geändert | A 1998, 216 |
 | Art. 12 Abs. 1, 4. | 23.06.1999 | 01.07.2000 | totalrevidiert | A 1999, 941, 1906 |
 | Art. 13 Abs. 1, 1. | 24.04.1988 | 01.07.1988 | geändert | A 1988, 873 |
 | Art. 13 Abs. 1, 2. | 26.03.1997 | 15.06.1997 | geändert | A 1997, 509, 859 |
 | Art. 13 Abs. 1, 2a. | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1031, 1575 |
 | Art. 13 Abs. 1, 3. | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
+| Art. 15 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 15 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 15 Abs. 2, 1. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 15 Abs. 2, 2. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
 | Art. 16 Abs. 3 | 12.04.2017 | 01.08.2017 | geändert | A 2017, 593, 1263 |
 | Art. 16 Abs. 4 | 12.04.2017 | 01.08.2017 | geändert | A 2017, 593, 1263 |
 | Art. 20 | 26.03.1997 | 15.06.1997 | aufgehoben | A 1997, 509, 859 |
@@ -514,8 +546,13 @@ A 1971, 701
 | Art. 22 Abs. 1, 2b. | 23.01.2008 | 01.05.2008 | eingefügt | A 2008, 179, 694 |
 | Art. 22 Abs. 1, 3. | 14.12.2011 | 01.01.2013 | geändert | A 2011, 1743; A 2012, 558 |
 | Art. 22 Abs. 1, 5 . | 23.01.2008 | 01.05.2008 | geändert | A 2008, 179, 694 |
+| Art. 22 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 23 Abs. 3 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
 | Art. 27a | 04.02.1998 | 01.07.1998 | totalrevidiert | A 1998, 197, 699 |
 | Art. 27a Abs. 1, 3. | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
+| Art. 27a Abs. 1, 3. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 27a Abs. 1, 4. | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 27a Abs. 1, 5. | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
 | Art. 28 | 09.06.2010 | 01.01.2011 | totalrevidiert | A 2010, 1031, 1575 |
 | Art. 30 | 05.05.2004 | 01.07.2004 | aufgehoben | A 2004, 807, 1270 |
 | Art. 35 | 04.02.1998 | 01.07.1998 | totalrevidiert | A 1998, 197, 699 |
