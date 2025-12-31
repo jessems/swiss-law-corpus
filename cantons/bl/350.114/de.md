@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350.114"
 title: "Reglement über die Tarife der Basellandschaftlichen Gebäudeversicherung"
 lang: "de"
-version: "2023-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/350.114/versions/3566/show_as_json"
+version: "2026-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/350.114/versions/4378/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34232"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Tarife der Basellandschaftlichen Gebäudeversicherung
 
 (Tarifreglement, TR)
 
-Vom 21.09.2022 (Stand 01.01.2023)
+Vom 21.09.2022 (Stand 01.01.2026)
 
 Der Verwaltungsrat der Basellandschaftlichen Gebäudeversicherung (BGV),
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### § 2 Index für die Versicherungswerte
 
-<sup>1</sup> Der Index für die Versicherungswerte der Gebäude sowie der freiwillig zusätzlich versicherten weiteren baulichen Objekte beträgt 146 Punkte.
+<sup>1</sup> Der Index für die Versicherungswerte der Gebäude sowie der freiwillig zusätzlich versicherten weiteren baulichen Objekte beträgt 155 Punkte. \*
 
 <sup>2</sup> Die Index-Basis von 100 Punkten bezieht sich auf den 1. Oktober 1988.
 
@@ -127,7 +127,8 @@ beschliesst:
 
 - a. das Jahr 2023: CHF 0.–;
 - b. das Jahr 2024: CHF 0.–;
-- c. das Jahr 2025: CHF 0.–.
+- c. \* das Jahr 2025: CHF 0.–;
+- d. \* das Jahr 2026: CHF 0.–.
 
 ###### § 10 Maximaler Risikozuschlag (§ 25 Abs. 3 GVG BL)
 
@@ -180,12 +181,18 @@ GS 2023.022
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 21.09.2022 | 01.01.2023 | Erlass | Erstfassung | GS 2023.022 |
+| 12.12.2025 | 01.01.2026 | § 2 Abs. 1 | geändert | GS 2025.072 |
+| 12.12.2025 | 01.01.2026 | § 9 Abs. 1, Bst. c. | geändert | GS 2025.072 |
+| 12.12.2025 | 01.01.2026 | § 9 Abs. 1, Bst. d. | eingefügt | GS 2025.072 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 21.09.2022 | 01.01.2023 | Erstfassung | GS 2023.022 |
+| § 2 Abs. 1 | 12.12.2025 | 01.01.2026 | geändert | GS 2025.072 |
+| § 9 Abs. 1, Bst. c. | 12.12.2025 | 01.01.2026 | geändert | GS 2025.072 |
+| § 9 Abs. 1, Bst. d. | 12.12.2025 | 01.01.2026 | eingefügt | GS 2025.072 |
 
 [^1]: SGS 350
 [^2]: SGS 350.1
