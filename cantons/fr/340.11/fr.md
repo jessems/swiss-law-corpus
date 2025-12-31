@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/340.11/versions/7274/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/340.11/versions/8482/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6678"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance relative à l'exécution des peines et des mesures
 
 (OEPM)
 
-du 05.12.2017 (version entrée en vigueur le 01.02.2022)
+du 05.12.2017 (version entrée en vigueur le 01.01.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -29,32 +29,54 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> La présente ordonnance précise les principes et modalités d'application de la loi sur l'exécution des peines et des mesures.
+<sup>1</sup> La présente ordonnance précise les principes et modalités d'application de la loi sur l'exécution des peines et des mesures[^1].
+
+<sup>2</sup> La présente ordonnance règle en outre la compétence relative à l'exécution des peines et des mesures fondées sur le code pénal militaire du 13 juin 1927 (CPM)[^2].
 
 # 2 Autorités compétentes
 
 ## 2.1 Service de l'exécution des sanctions pénales et de la probation
 
-###### Art. 2 Tâches (art. 7 LEPM)
+###### Art. 2 Tâches (art. 7 LEPM[^3])
 
 <sup>1</sup> Le Service de l'exécution des sanctions pénales et de la probation (ci-après: le SESPP) a, en particulier, les tâches suivantes:
 
 - a) fixer le début de l'exécution des peines et des mesures et placer les personnes condamnées dans les établissements d'exécution des peines et des mesures (ordre d'écrou);
 - b) établir la planification de l'exécution de la peine ou de la mesure ou de l'exécution à titre anticipée;
-- c) approuver le plan d'exécution de la peine ou de la mesure (art. 67 LEPM);
+- c) approuver le plan d'exécution de la peine ou de la mesure (art. 67 LEPM[^4]);
 - d) statuer sur le transfert des personnes détenues;
 - e) statuer sur les formes d'exécution dérogatoires;
 - f) statuer sur l'interruption de l'exécution des peines et mesures;
 - g) autoriser une formation professionnelle ou un perfectionnement lorsqu'une prise en charge financière est sollicitée auprès de l'Etat;
 - h) présenter aux autorités judiciaires les requêtes et rapports dans les cas prévus par le droit fédéral;
 - i) statuer sur les différents allégements de l'exécution des sanctions pénales et ordonner toutes les mesures annexes;
-- j) garantir l'application des mesures de substitution au sens des articles 237 et suivants du code de procédure pénale suisse du 5 octobre 2007;
+- j) garantir l'application des mesures de substitution au sens des articles 237 et suivants du code de procédure pénale suisse du 5 octobre 2007[^5];
 - k) statuer sur toutes les questions liées au recouvrement des peines pécuniaires et des amendes;
 - l) coordonner le traitement des données enregistrées dans le casier judiciaire, conformément à la législation fédérale;
-- m) garantir l'application de l'assistance de probation et des règles de conduite (art. 93s. du code pénal suisse du 21 décembre 1937, CP) ordonnées par les autorités;
+- m) garantir l'application de l'assistance de probation et des règles de conduite (art. 93s. du code pénal suisse du 21 décembre 1937, CP[^6]) ordonnées par les autorités;
 - n) statuer sur l'octroi ou la révocation, promouvoir, organiser et superviser l'exécution des peines sous forme de travail d'intérêt général, de semi-détention et de surveillance électronique;
-- o) statuer sur les demandes d'information des victimes, des proches de la victime et des tiers ayant un intérêt digne de protection, selon l'article 92a CP.
-- p) exécuter la surveillance électronique ordonnée en vertu de l'article 28c du code civil suisse du 10 décembre 1907 (CC) dans le domaine de la violence, des menaces et du harcèlement.
+- o) statuer sur les demandes d'information des victimes, des proches de la victime et des tiers ayant un intérêt digne de protection, selon l'article 92a CP[^7].
+- p) exécuter la surveillance électronique ordonnée en vertu de l'article 28c du code civil suisse du 10 décembre 1907 (CC)[^8] dans le domaine de la violence, des menaces et du harcèlement.
+
+## 2.1a Service de la sécurité civile et militaire
+
+###### Art. 2a Tâches
+
+<sup>1</sup> Le Service de la sécurité civile et militaire (ci-après: le SSCM) est compétent pour l'exécution des peines et des mesures rendues en application du CPM[^9].
+
+<sup>2</sup> A cet effet, les décisions rendues par la justice militaire lui sont directement transmises.
+
+<sup>3</sup> Dans l'accomplissement de cette tâche, le SSCM peut si nécessaire requérir le soutien de la Police cantonale, notamment pour la recherche du lieu de séjour, le mandat d'amener et le mandat d'arrêt.
+
+<sup>4</sup> Le SESPP est compétent pour les tâches suivantes qui lui sont signalées par le SSCM et rend les décisions y relatives:
+
+- a) l'exécution des peines privatives de liberté fermes, des mesures thérapeutiques et de l'internement;
+- b) l'exécution des peines privatives de liberté de substitution prononcées en conversion d'amendes ou de peines pécuniaires;
+- c) toute autre mesure d'exécution, notamment l'assistance de probation, les règles de conduite et leur contrôle, les interdictions diverses, l'expulsion judiciaire, les signalements particuliers, moyennant concertation entre les deux entités.
+
+###### Art. 2b Exécution des sanctions pénales militaires
+
+<sup>1</sup> Sauf disposition contraire, dans le domaine de l'exécution des sanctions pénales militaires, la LEPM[^10] s'applique par analogie.
 
 ## 2.2 Service de la population et des migrants
 
@@ -68,13 +90,13 @@ Arrête:
 
 ###### Art. 4 Interdiction de conduire
 
-<sup>1</sup> L'Office de la circulation et de la navigation est compétent pour la mise en application de l'interdiction de conduire au sens de l'article 67e CP.
+<sup>1</sup> L'Office de la circulation et de la navigation est compétent pour la mise en application de l'interdiction de conduire au sens de l'article 67e CP[^11].
 
 ## 2.4 Commission consultative de libération conditionnelle et d'examen de la dangerosité
 
-###### Art. 5 Composition (art. 8 LEPM)
+###### Art. 5 Composition (art. 8 LEPM[^12])
 
-<sup>1</sup> La Commission consultative de libération conditionnelle et d'examen de la dangerosité (ci-après: la Commission) peut constituer une sous-commission pour l'examen de la dangerosité de la personne condamnée dans le cas prévu à l'article 8 al. 4 LEPM.
+<sup>1</sup> La Commission consultative de libération conditionnelle et d'examen de la dangerosité (ci-après: la Commission) peut constituer une sous-commission pour l'examen de la dangerosité de la personne condamnée dans le cas prévu à l'article 8 al. 4 LEPM[^13].
 
 <sup>2</sup> Le ou la chef-fe du SESPP assiste aux séances avec voix consultative.
 
@@ -94,7 +116,7 @@ Arrête:
 
 ## 3.1 Dispositions générales
 
-###### Art. 7 Commission administrative (art. 16 LEPM)
+###### Art. 7 Commission administrative (art. 16 LEPM[^14])
 
 <sup>1</sup> La Commission administrative se réunit aussi souvent que nécessaire, mais au moins trois fois par année. En outre, elle est convoquée sur décision de son président ou de sa présidente ou à la demande de trois membres.
 
@@ -148,7 +170,7 @@ Arrête:
 
 <sup>6</sup> Les effets, documents d'identité et espèces de la personne évadée ou en fuite ne sont envoyés ou transmis ni à l'intéressé-e, ni à son ou sa mandataire, ni à une tierce personne.
 
-###### Art. 12 Rémunération et indemnité (art. 40 et 42 LEPM)
+###### Art. 12 Rémunération et indemnité (art. 40 et 42 LEPM[^15])
 
 <sup>1</sup> La personne en exécution d'une peine privative de liberté reçoit une rémunération pour son travail ou une indemnité équitable en cas de participation à un programme reconnu de formation.
 
@@ -164,7 +186,7 @@ Arrête:
 
 <sup>3</sup> La compensation par sa rémunération ou par son avoir déposé sur les comptes de l'établissement pour couvrir les dommages est possible dans les limites des dispositions concordataires applicables.
 
-###### Art. 14 Relations avec l'extérieur (art. 41 LEPM)
+###### Art. 14 Relations avec l'extérieur (art. 41 LEPM[^16])
 
 <sup>1</sup> Les règles relatives aux relations avec l'extérieur, en particulier la correspondance écrite, l'utilisation du téléphone, les colis postaux et les visites, sont définies dans les règlements internes.
 
@@ -178,11 +200,11 @@ Arrête:
 
 <sup>6</sup> Le visiteur ou la visiteuse a droit à une équitable indemnité pour ses frais de déplacement.
 
-###### Art. 15 Dossier de santé (art. 44 et 54 LEPM)
+###### Art. 15 Dossier de santé (art. 44 et 54 LEPM[^17])
 
 <sup>1</sup> Les données concernant la santé de chaque personne détenue doivent être contenues dans un dossier électronique géré par le service infirmier de l'établissement de détention, en collaboration avec tous les professionnel-le-s de la santé concernés.
 
-## 3.3 Mesures de contrainte (art. 33 LEPM)
+## 3.3 Mesures de contrainte (art. 33 LEPM[^18])
 
 ###### Art. 16 En général
 
@@ -308,9 +330,9 @@ Arrête:
 
 <sup>3</sup> Le recours doit être formulé par écrit et contenir des motifs, des conclusions et des moyens de preuve. Il doit être adressé à l'autorité compétente dans les trente jours à compter de la communication de la décision.
 
-<sup>4</sup> Le code de procédure et de juridiction administrative s'applique pour le surplus. Toutefois, le recours n'a pas d'effet suspensif, et le motif d'inopportunité ne peut pas être soulevé.
+<sup>4</sup> Le code de procédure et de juridiction administrative[^19] s'applique pour le surplus. Toutefois, le recours n'a pas d'effet suspensif, et le motif d'inopportunité ne peut pas être soulevé.
 
-## 3.4 Mesures de sûreté particulières (art. 34 LEPM)
+## 3.4 Mesures de sûreté particulières (art. 34 LEPM[^20])
 
 ###### Art. 31 Plainte
 
@@ -328,7 +350,7 @@ Arrête:
 
 <sup>2</sup> Le recours doit être formulé par écrit et contenir des motifs, des conclusions et des moyens de preuve. Il doit être adressé à l'autorité compétente dans les trente jours à compter de la communication de la décision.
 
-<sup>3</sup> Le code de procédure et de juridiction administrative s'applique pour le surplus. Toutefois, le recours n'a pas d'effet suspensif, et le motif d'inopportunité ne peut pas être soulevé.
+<sup>3</sup> Le code de procédure et de juridiction administrative[^21] s'applique pour le surplus. Toutefois, le recours n'a pas d'effet suspensif, et le motif d'inopportunité ne peut pas être soulevé.
 
 ## 3.5 Personnel de l'EDFR
 
@@ -343,7 +365,7 @@ Arrête:
 
 <sup>2</sup> Ces prescriptions font l'objet d'une ordonnance séparée du Conseil d'Etat.
 
-###### Art. 34 Habillement et armement (art. 24 LEPM)
+###### Art. 34 Habillement et armement (art. 24 LEPM[^22])
 
 <sup>1</sup> L'EDFR fournit aux collaborateurs et collaboratrices chargés de la surveillance et de l'encadrement les effets d'habillement, d'équipement et d'armement nécessaires à l'accomplissement de leurs tâches.
 
@@ -353,13 +375,13 @@ Arrête:
 
 <sup>1</sup> Le directeur ou la directrice de l'EDFR veille à ce que le personnel de l'EDFR soit régulièrement informé sur la marche de l'établissement.
 
-# 4 Exécution des peines privatives de liberté et des mesures (art. 59 à 71 LEPM)
+# 4 Exécution des peines privatives de liberté et des mesures (art. 59 à 71 LEPM[^23])
 
 ###### Art. 36 Ordre d'écrou
 
 <sup>1</sup> L'ordre d'exécuter la condamnation (ordre d'écrou) est notifié à la personne condamnée.
 
-<sup>2</sup> La personne condamnée peut, dans les vingt jours, requérir du SESPP, pour un motif grave, l'ajournement du début de l'exécution de la sanction pénale ou l'exécution sous la forme de la semi-détention, du travail d'intérêt général ou de la surveillance électronique. La décision du SESPP est sujette à recours (art. 74 al. 2 LEPM).
+<sup>2</sup> La personne condamnée peut, dans les vingt jours, requérir du SESPP, pour un motif grave, l'ajournement du début de l'exécution de la sanction pénale ou l'exécution sous la forme de la semi-détention, du travail d'intérêt général ou de la surveillance électronique. La décision du SESPP est sujette à recours (art. 74 al. 2 LEPM[^24]).
 
 <sup>3</sup> Si nécessaire, les ordres d'écrou peuvent donner lieu à des mandats d'arrêts, exécutés par la Police cantonale.
 
@@ -423,7 +445,7 @@ Arrête:
 
 ###### Art. 43 Assistance matérielle
 
-<sup>1</sup> L'assistance matérielle des personnes sous assistance de probation est régie par la législation sur l'aide sociale (art. 96 CP).
+<sup>1</sup> L'assistance matérielle des personnes sous assistance de probation est régie par la législation sur l'aide sociale (art. 96 CP[^25]).
 
 <sup>2</sup> Toutefois, au besoin, le SESPP fournit aux personnes sous assistance de probation une aide matérielle ponctuelle, en espèces ou en nature.
 
@@ -439,25 +461,25 @@ Arrête:
 
 <sup>4</sup> Les données récoltées sont conservées douze mois après la fin de la surveillance électronique. Le SESPP peut extraire et enregistrer les données sur un support indépendant en cas de contestation liée à l'exécution de la sanction. Il en va de même si une autorité judiciaire l'exige dans le cadre d'une procédure pénale.
 
-# 5 Frais de détention, émoluments et débours (art. 31 et 72 à 75 LEPM)
+# 5 Frais de détention, émoluments et débours (art. 31 et 72 à 75 LEPM[^26])
 
 ## 5.1 Frais de détention
 
-###### Art. 45 Prix de pension des personnes placées à des fins d'assistance (art. 31 al. 3 LEPM)
+###### Art. 45 Prix de pension des personnes placées à des fins d'assistance (art. 31 al. 3 LEPM[^27])
 
-<sup>1</sup> Pour les personnes placées par une autorité judiciaire en application de l'article 426 du code civil suisse du 10 décembre 1907, le prix de pension journalier est fixé à 260 francs.
+<sup>1</sup> Pour les personnes placées par une autorité judiciaire en application de l'article 426 du code civil suisse du 10 décembre 1907[^28], le prix de pension journalier est fixé à 260 francs.
 
 <sup>2</sup> Ce prix comprend les frais médicaux et pharmaceutiques inhérents à la visite médicale d'entrée et aux premiers soins urgents ainsi que la prime d'assurance-accidents.
 
 <sup>3</sup> Il ne comprend pas les autres frais médicaux, dentaires, pharmaceutiques et d'hospitalisation dans un établissement non concordataire.
 
-###### Art. 46 Participation de la personne condamnée aux frais de détention (art. 72 LEPM)
+###### Art. 46 Participation de la personne condamnée aux frais de détention (art. 72 LEPM[^29])
 
 <sup>1</sup> La personne condamnée doit s'acquitter d'une participation aux frais d'exécution de la peine ou de la mesure, conformément aux règles concordataires.
 
 <sup>2</sup> Le SESPP procède à la facturation et à l'encaissement des montants prévus auprès des personnes qui bénéficient d'une exécution facilitée de leur peine.
 
-###### Art. 47 Participation de la personne détenue à titre provisoire ou pour des motifs de sûreté aux frais de détention (art. 73 al. 2 LEPM)
+###### Art. 47 Participation de la personne détenue à titre provisoire ou pour des motifs de sûreté aux frais de détention (art. 73 al. 2 LEPM[^30])
 
 <sup>1</sup> La personne détenue à titre provisoire ou pour des motifs de sûreté ayant un salaire, une rémunération ou une fortune suffisante doit payer une participation aux frais de sa détention.
 
@@ -469,7 +491,7 @@ Arrête:
 
 <sup>5</sup> En cas d'acquittement de la personne, la participation perçue est remboursée.
 
-###### Art. 48 Frais médicaux, pharmaceutiques et dentaires (art. 54 LEPM)
+###### Art. 48 Frais médicaux, pharmaceutiques et dentaires (art. 54 LEPM[^31])
 
 <sup>1</sup> Les règles concordataires s'appliquent à toute personne détenue, qu'elle soit en exécution à titre anticipé ou en force d'une sanction pénale ou qu'elle soit détenue à titre provisoire ou pour des motifs de sûreté.
 
@@ -493,7 +515,7 @@ Arrête:
 
 <sup>4</sup> L'autorité de décision peut réduire ou renoncer à percevoir un émolument si des motifs particuliers le justifient.
 
-<sup>5</sup> Le code de procédure et de juridiction administrative s'applique en cas de contestation.
+<sup>5</sup> Le code de procédure et de juridiction administrative[^32] s'applique en cas de contestation.
 
 ## 5.3 Débours
 
@@ -565,11 +587,52 @@ Arrête:
 | 05.12.2017 | Acte | acte de base | 01.01.2018 | 2017_107 |
 | 25.08.2020 | Art. 2 al. 1, p) | introduit | 01.01.2022 | 2020_099 |
 | 25.02.2022 | Art. 10 al. 2 | modifié | 01.02.2022 | 2022_025 |
+| 10.11.2025 | Art. 1 al. 2 | introduit | 01.01.2026 | 2025_082 |
+| 10.11.2025 | Section 2.1a | introduit | 01.01.2026 | 2025_082 |
+| 10.11.2025 | Art. 2a | introduit | 01.01.2026 | 2025_082 |
+| 10.11.2025 | Art. 2b | introduit | 01.01.2026 | 2025_082 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 05.12.2017 | 01.01.2018 | 2017_107 |
+| Art. 1 al. 2 | introduit | 10.11.2025 | 01.01.2026 | 2025_082 |
 | Art. 2 al. 1, p) | introduit | 25.08.2020 | 01.01.2022 | 2020_099 |
+| Section 2.1a | introduit | 10.11.2025 | 01.01.2026 | 2025_082 |
+| Art. 2a | introduit | 10.11.2025 | 01.01.2026 | 2025_082 |
+| Art. 2b | introduit | 10.11.2025 | 01.01.2026 | 2025_082 |
 | Art. 10 al. 2 | modifié | 25.02.2022 | 01.02.2022 | 2022_025 |
+
+[^1]: RSF 340.1
+[^2]: RS 321.0
+[^3]: RSF 340.1
+[^4]: RSF 340.1
+[^5]: RS 312.0
+[^6]: RS 311.0
+[^7]: RS 311.0
+[^8]: RS 210
+[^9]: RS 321.0
+[^10]: RSF 340.1
+[^11]: RS 311.0
+[^12]: RSF 340.1
+[^13]: RSF 340.1
+[^14]: RSF 340.1
+[^15]: RSF 340.1
+[^16]: RSF 340.1
+[^17]: RSF 340.1
+[^18]: RSF 340.1
+[^19]: RSF 150.1
+[^20]: RSF 340.1
+[^21]: RSF 150.1
+[^22]: RSF 340.1
+[^23]: RSF 340.1
+[^24]: RSF 340.1
+[^25]: RS 311.0
+[^26]: RSF 340.1
+[^27]: RSF 340.1
+[^28]: RS 210
+[^29]: RSF 340.1
+[^30]: RSF 340.1
+[^31]: RSF 340.1
+[^32]: RSF 150.1

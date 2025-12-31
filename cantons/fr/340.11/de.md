@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/340.11/versions/7274/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/340.11/versions/8482/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6678"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Straf- und Massnahmenvollzug
 
 (SMVV)
 
-vom 05.12.2017 (Fassung in Kraft getreten am 01.02.2022)
+vom 05.12.2017 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,32 +29,54 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> In dieser Verordnung werden die Grundsätze und die Einzelheiten für die Umsetzung des Gesetzes über den Straf- und Massnahmenvollzug festgelegt.
+<sup>1</sup> In dieser Verordnung werden die Grundsätze und die Einzelheiten für die Umsetzung des Gesetzes über den Straf- und Massnahmenvollzug[^1] festgelegt.
+
+<sup>2</sup> In ihr wird ausserdem die Zuständigkeit für den Vollzug von Strafen und Massnahmen nach dem Militärstrafgesetz vom 13. Juni 1927 (MStG)[^2] geregelt.
 
 # 2 Zuständige Behörden
 
 ## 2.1 Amt für Justizvollzug und Bewährungshilfe
 
-###### Art. 2 Aufgaben (Art. 7 SMVG)
+###### Art. 2 Aufgaben (Art. 7 SMVG[^3])
 
 <sup>1</sup> Das Amt für Justizvollzug und Bewährungshilfe (das JVBHA) hat insbesondere folgende Aufgaben:
 
 - a) Es bestimmt den Beginn des Vollzugs der Strafen und Massnahmen und ordnet die Einweisung der verurteilten Personen in eine Straf- oder Massnahmenvollzugseinrichtung an (Strafvollstreckungsbefehl).
 - b) Es erstellt die Planung für den ordentlichen oder vorzeitigen Vollzug von Strafen und Massnahmen.
-- c) Es genehmigt den Vollzugsplan für Strafen und Massnahmen (Art. 67 SMVG).
+- c) Es genehmigt den Vollzugsplan für Strafen und Massnahmen (Art. 67 SMVG[^4]).
 - d) Es entscheidet über die Verlegung von Gefangenen.
 - e) Es entscheidet über abweichende Vollzugsformen.
 - f) Es entscheidet über die Unterbrechung des Straf- und Massnahmenvollzugs.
 - g) Es bewilligt berufliche Aus- und Weiterbildungen, wenn die Übernahme der Kosten durch den Staat beantragt wird.
 - h) Es legt den Gerichtsbehörden in den vom Bundesrecht vorgesehenen Fällen Gesuche und Berichte vor.
 - i) Es entscheidet über die verschiedenen Vollzugsöffnungen der strafrechtlichen Sanktionen und ordnet alle Begleitmassnahmen an.
-- j) Es stellt die Umsetzung der Ersatzmassnahmen im Sinne der Artikel 237 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 sicher.
+- j) Es stellt die Umsetzung der Ersatzmassnahmen im Sinne der Artikel 237 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^5] sicher.
 - k) Es entscheidet über alle Fragen zur Eintreibung von Geldstrafen und Bussen.
 - l) Es koordiniert gemäss der Bundesgesetzgebung die Bearbeitung der Daten im Strafregister.
-- m) Es stellt die Umsetzung der Bewährungshilfe und der Weisungen (Art. 93 f. des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, StGB), die von den Behörden angeordnet wurden, sicher.
+- m) Es stellt die Umsetzung der Bewährungshilfe und der Weisungen (Art. 93 f. des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, StGB[^6]), die von den Behörden angeordnet wurden, sicher.
 - n) Es gewährt oder widerruft, fördert, organisiert und überwacht den Strafvollzug in Form von gemeinnütziger Arbeit, Halbgefangenschaft und elektronischer Überwachung.
-- o) Es entscheidet über Informationsgesuche eines Opfers, von Angehörigen eines Opfers und Drittpersonen mit einem schutzwürdigen Interesse gemäss Artikel 92a StGB.
-- p) Es vollzieht bei Gewalt, Drohungen und Nachstellungen die elektronische Überwachung gemäss Artikel 28c des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907 (ZGB).
+- o) Es entscheidet über Informationsgesuche eines Opfers, von Angehörigen eines Opfers und Drittpersonen mit einem schutzwürdigen Interesse gemäss Artikel 92a StGB[^7].
+- p) Es vollzieht bei Gewalt, Drohungen und Nachstellungen die elektronische Überwachung gemäss Artikel 28c des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907 (ZGB[^8]).
+
+## 2.1a Amt für zivile Sicherheit und Militär
+
+###### Art. 2a Aufgaben
+
+<sup>1</sup> Das Amt für zivile Sicherheit und Militär (AZSM) ist für den Vollzug von Strafen und Massnahmen, die in Anwendung des MStG[^9] verhängt werden, zuständig.
+
+<sup>2</sup> Die Militärjustiz lässt ihm dafür direkt ihre Entscheide zukommen.
+
+<sup>3</sup> Bei der Erfüllung dieser Aufgabe kann das AZSM bei Bedarf die Unterstützung der Kantonspolizei anfordern, namentlich für die Ermittlung des Aufenthaltsortes, den Vorführungsbefehl und den Haftbefehl.
+
+<sup>4</sup> Das JVBHA ist für die folgenden Aufgaben, die ihm vom AZSM gemeldet werden, zuständig und erlässt die entsprechenden Entscheide:
+
+- a) Vollzug von unbedingten Freiheitsstrafen, therapeutischen Massnahmen und Verwahrungen;
+- b) Vollzug von Ersatzfreiheitsstrafen nach Umwandlung von Bussen oder Geldstrafen;
+- c) alle übrigen Vollzugsmassnahmen, namentlich Bewährungshilfe, Weisungen und ihre Kontrolle, verschiedene Verbote, gerichtliche Landesverweisungen und besondere Meldungen, nach Absprache der beiden Behörden.
+
+###### Art. 2b Vollzug der militärstrafrechtlichen Sanktionen
+
+<sup>1</sup> Soweit nichts anderes bestimmt ist, gilt für den Vollzug der militärstrafrechtlichen Sanktionen sinngemäss das SMVG[^10].
 
 ## 2.2 Amt für Bevölkerung und Migration
 
@@ -68,13 +90,13 @@ beschliesst:
 
 ###### Art. 4 Fahrverbot
 
-<sup>1</sup> Das Amt für Strassenverkehr und Schifffahrt ist für die Durchsetzung des Fahrverbots im Sinne von Artikel 67e StGB zuständig.
+<sup>1</sup> Das Amt für Strassenverkehr und Schifffahrt ist für die Durchsetzung des Fahrverbots im Sinne von Artikel 67e StGB[^11] zuständig.
 
 ## 2.4 Beratende Kommission für die bedingte Strafentlassung und die Abklärung der Gemeingefährlichkeit
 
-###### Art. 5 Zusammensetzung (Art. 8 SMVG)
+###### Art. 5 Zusammensetzung (Art. 8 SMVG[^12])
 
-<sup>1</sup> Die beratende Kommission für die bedingte Strafentlassung und die Abklärung der Gemeingefährlichkeit (die Kommission) kann gemäss Artikel 8 Abs. 4 SMVG eine Subkommission zur Abklärung der Gemeingefährlichkeit der verurteilten Person bilden.
+<sup>1</sup> Die beratende Kommission für die bedingte Strafentlassung und die Abklärung der Gemeingefährlichkeit (die Kommission) kann gemäss Artikel 8 Abs. 4 SMVG[^13] eine Subkommission zur Abklärung der Gemeingefährlichkeit der verurteilten Person bilden.
 
 <sup>2</sup> Die Vorsteherin oder der Vorsteher des JVBHA nimmt an den Sitzungen der Kommission mit beratender Stimme teil.
 
@@ -94,7 +116,7 @@ beschliesst:
 
 ## 3.1 Allgemeine Bestimmungen
 
-###### Art. 7 Verwaltungskommission (Art. 16 SMVG)
+###### Art. 7 Verwaltungskommission (Art. 16 SMVG[^14])
 
 <sup>1</sup> Die Verwaltungskommission tagt so oft wie nötig, jedoch mindestens dreimal pro Jahr. Sie tritt ausserdem zusammen, wenn ihre Präsidentin oder ihr Präsident sie einberuft oder wenn drei Mitglieder darum ersuchen.
 
@@ -148,7 +170,7 @@ beschliesst:
 
 <sup>6</sup> Die persönlichen Effekten, die Identitätsausweise und das Bargeld der entwichenen oder geflüchteten Person werden weder der betroffenen Person noch ihrer Rechtsvertretung noch einer Drittperson zugeschickt oder übergeben.
 
-###### Art. 12 Arbeitsentgelt und Vergütung (Art. 40 und 42 SMVG)
+###### Art. 12 Arbeitsentgelt und Vergütung (Art. 40 und 42 SMVG[^15])
 
 <sup>1</sup> Personen im Freiheitsentzug erhalten für ihre Arbeit ein Arbeitsentgelt oder, wenn sie an einem anerkannten Ausbildungsprogramm teilnehmen, eine angemessene Vergütung.
 
@@ -164,7 +186,7 @@ beschliesst:
 
 <sup>3</sup> Innerhalb der geltenden konkordatsrechtlichen Grenzen kann der Schaden durch eine Kompensation mit dem Arbeitsentgelt oder dem Guthaben dieser Person auf den Konten der Anstalt gedeckt werden.
 
-###### Art. 14 Beziehungen zur Aussenwelt (Art. 41 SMVG)
+###### Art. 14 Beziehungen zur Aussenwelt (Art. 41 SMVG[^16])
 
 <sup>1</sup> Die Regeln für den Kontakt zur Aussenwelt, insbesondere für Briefwechsel, Benutzung des Telefons, Postpakete und Besuche, werden in internen Reglementen festgelegt.
 
@@ -178,11 +200,11 @@ beschliesst:
 
 <sup>6</sup> Die Besucherinnen und Besucher haben Anspruch auf eine angemessene Entschädigung für ihre Reisekosten.
 
-###### Art. 15 Gesundheitsdossier (Art. 44 und 54 SMVG)
+###### Art. 15 Gesundheitsdossier (Art. 44 und 54 SMVG[^17])
 
 <sup>1</sup> Die Daten über die Gesundheit jeder gefangenen Person müssen in einem elektronischen Dossier, das vom Pflegedienst in Zusammenarbeit mit allen betroffenen Gesundheitsfachpersonen geführt wird, enthalten sein.
 
-## 3.3 Zwangsmassnahmen (Art. 33 SMVG)
+## 3.3 Zwangsmassnahmen (Art. 33 SMVG[^18])
 
 ###### Art. 16 Allgemeine Bestimmungen
 
@@ -308,9 +330,9 @@ beschliesst:
 
 <sup>3</sup> Die Beschwerde muss schriftlich abgefasst sein und Beschwerdegründe, Anträge und Beweismittel enthalten. Sie muss innert dreissig Tagen ab Eröffnung des Entscheids bei der zuständigen Behörde eingereicht werden.
 
-<sup>4</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege. Die Beschwerde hat jedoch keine aufschiebende Wirkung, und die Rüge der Unangemessenheit ist nicht zulässig.
+<sup>4</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege[^19]. Die Beschwerde hat jedoch keine aufschiebende Wirkung, und die Rüge der Unangemessenheit ist nicht zulässig.
 
-## 3.4 Besondere Sicherheitsmassnahmen (Art. 34 SMVG)
+## 3.4 Besondere Sicherheitsmassnahmen (Art. 34 SMVG[^20])
 
 ###### Art. 31 Aufsichtsbeschwerde
 
@@ -328,7 +350,7 @@ beschliesst:
 
 <sup>2</sup> Die Beschwerde muss schriftlich abgefasst sein und Beschwerdegründe, Anträge und Beweismittel enthalten. Sie muss innert dreissig Tagen ab Eröffnung des Entscheids bei der zuständigen Behörde eingereicht werden.
 
-<sup>3</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege. Die Beschwerde hat jedoch keine aufschiebende Wirkung, und die Rüge der Unangemessenheit ist nicht zulässig.
+<sup>3</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege[^21]. Die Beschwerde hat jedoch keine aufschiebende Wirkung, und die Rüge der Unangemessenheit ist nicht zulässig.
 
 ## 3.5 Personal der FRSA
 
@@ -343,7 +365,7 @@ beschliesst:
 
 <sup>2</sup> Diese Bestimmungen werden in einer eigenen Verordnung des Staatsrats geregelt.
 
-###### Art. 34 Bekleidung und Bewaffnung (Art. 24 SMVG)
+###### Art. 34 Bekleidung und Bewaffnung (Art. 24 SMVG[^22])
 
 <sup>1</sup> Die FRSA besorgt den Mitarbeiterinnen und Mitarbeitern, die mit der Aufsicht und Betreuung der Gefangenen beauftragt sind, die Bekleidung, die Ausrüstung und die Bewaffnung, die für die Erfüllung ihrer Aufgaben erforderlich sind.
 
@@ -353,13 +375,13 @@ beschliesst:
 
 <sup>1</sup> Die Direktorin oder der Direktor der FRSA sorgt dafür, dass das Personal der FRSA regelmässig über den Betrieb der Strafanstalt informiert wird.
 
-# 4 Vollzug von Freiheitsstrafen und Massnahmen (Art. 59–71 SMVG)
+# 4 Vollzug von Freiheitsstrafen und Massnahmen (Art. 59–71 SMVG[^23])
 
 ###### Art. 36 Strafvollstreckungsbefehl
 
 <sup>1</sup> Die Anordnung der Urteilsvollstreckung (Strafvollstreckungsbefehl) wird der verurteilten Person zugestellt.
 
-<sup>2</sup> Die verurteilte Person kann bei Vorliegen schwerwiegender Gründe innert zwanzig Tagen beim JVBHA die Verschiebung des Strafantritts oder den Vollzug in Form von Halbgefangenschaft, gemeinnütziger Arbeit oder elektronischer Überwachung beantragen. Gegen den Entscheid des JVBHA kann Beschwerde geführt werden (Art. 74 Abs. 2 SMVG).
+<sup>2</sup> Die verurteilte Person kann bei Vorliegen schwerwiegender Gründe innert zwanzig Tagen beim JVBHA die Verschiebung des Strafantritts oder den Vollzug in Form von Halbgefangenschaft, gemeinnütziger Arbeit oder elektronischer Überwachung beantragen. Gegen den Entscheid des JVBHA kann Beschwerde geführt werden (Art. 74 Abs. 2 SMVG[^24]).
 
 <sup>3</sup> Wenn nötig können die Strafvollstreckungsbefehle mit Haftbefehlen vollstreckt werden, die von der Kantonspolizei ausgeführt werden.
 
@@ -423,7 +445,7 @@ beschliesst:
 
 ###### Art. 43 Materielle Unterstützung
 
-<sup>1</sup> Die materielle Unterstützung von Personen, für die eine Bewährungshilfe angeordnet wurde, wird in der Gesetzgebung über die Sozialhilfe geregelt (Art. 96 StGB).
+<sup>1</sup> Die materielle Unterstützung von Personen, für die eine Bewährungshilfe angeordnet wurde, wird in der Gesetzgebung über die Sozialhilfe geregelt (Art. 96 StGB[^25]).
 
 <sup>2</sup> Bei Bedarf erbringt das JVBHA jedoch für Personen, für die eine Bewährungshilfe angeordnet wurde, eine punktuelle materielle Unterstützung in Form von Geld- oder Naturalleistungen.
 
@@ -439,25 +461,25 @@ beschliesst:
 
 <sup>4</sup> Die gesammelten Daten werden nach Beendigung der elektronischen Überwachung zwölf Monate aufbewahrt. Bei Streitigkeiten in Zusammenhang mit dem Vollzug der strafrechtlichen Sanktion kann das JVBHA die Daten exportieren und auf einem separaten Datenträger abspeichern. Dies gilt auch, wenn eine Gerichtsbehörde dies im Rahmen eines Strafverfahrens verlangt.
 
-# 5 Haftkosten, Gebühren und Auslagen (Art. 31 und 72–75 SMVG)
+# 5 Haftkosten, Gebühren und Auslagen (Art. 31 und 72–75 SMVG[^26])
 
 ## 5.1 Haftkosten
 
-###### Art. 45 Pensionspreis für fürsorgerisch untergebrachte Personen (Art. 31 Abs. 3 SMVG)
+###### Art. 45 Pensionspreis für fürsorgerisch untergebrachte Personen (Art. 31 Abs. 3 SMVG[^27])
 
-<sup>1</sup> Für Personen, die in Anwendung von Artikel 426 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907 von einer Gerichtsbehörde fürsorgerisch untergebracht werden, wird der Pensionspreis auf 260 Franken pro Tag festgesetzt.
+<sup>1</sup> Für Personen, die in Anwendung von Artikel 426 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907[^28] von einer Gerichtsbehörde fürsorgerisch untergebracht werden, wird der Pensionspreis auf 260 Franken pro Tag festgesetzt.
 
 <sup>2</sup> Der Pensionspreis umfasst die Arzt- und Medikamentenkosten, die bei der Eintrittsvisite und bei dringenden Erste-Hilfe-Massnahmen anfallen, und die Prämie für die Unfallversicherung.
 
 <sup>3</sup> Er umfasst keine weiteren Arzt-, Zahnarzt-, Medikamenten- oder Spitalkosten in einer Anstalt, die nicht dem Konkordat angehört.
 
-###### Art. 46 Beteiligung von verurteilten Personen an den Haftkosten (Art. 72 SMVG)
+###### Art. 46 Beteiligung von verurteilten Personen an den Haftkosten (Art. 72 SMVG[^29])
 
 <sup>1</sup> Verurteilte Personen müssen sich gemäss den Bestimmungen des Konkordatsrechts an den Straf- oder Massnahmenvollzugskosten beteiligen.
 
 <sup>2</sup> Das JVBHA führt die Rechnungstellung und das Inkasso der vorgesehenen Beträge bei den Personen im erleichterten Strafvollzug durch.
 
-###### Art. 47 Beteiligung von Personen in Untersuchungs- oder Sicherheitshaft an den Haftkosten (Art. 73 Abs. 2 SMVG)
+###### Art. 47 Beteiligung von Personen in Untersuchungs- oder Sicherheitshaft an den Haftkosten (Art. 73 Abs. 2 SMVG[^30])
 
 <sup>1</sup> Personen in Untersuchungs- oder Sicherheitshaft, die über einen Lohn, ein Entgelt oder ein ausreichendes Vermögen verfügen, müssen eine Beteiligung an ihren Haftkosten zahlen.
 
@@ -469,7 +491,7 @@ beschliesst:
 
 <sup>5</sup> Bei einem Freispruch der Person wird die bereits geleistete Kostenbeteiligung zurückerstattet.
 
-###### Art. 48 Arzt-, Zahnarzt- und Medikamentenkosten (Art. 54 SMVG)
+###### Art. 48 Arzt-, Zahnarzt- und Medikamentenkosten (Art. 54 SMVG[^31])
 
 <sup>1</sup> Die konkordatsrechtlichen Bestimmungen gelten für alle Gefangenen, unabhängig davon, ob sie sich im vorzeitigen oder im ordentlichen Vollzug, in Untersuchungs- oder Sicherheitshaft befinden.
 
@@ -493,7 +515,7 @@ beschliesst:
 
 <sup>4</sup> Die Entscheidbehörde kann die Gebühr senken oder auf ihre Erhebung verzichten, wenn es aus besonderen Gründen gerechtfertigt ist.
 
-<sup>5</sup> Im Fall einer Anfechtung gilt das Gesetz über die Verwaltungsrechtspflege.
+<sup>5</sup> Im Fall einer Anfechtung gilt das Gesetz über die Verwaltungsrechtspflege[^32].
 
 ## 5.3 Auslagen
 
@@ -565,11 +587,52 @@ beschliesst:
 | 05.12.2017 | Erlass | Grunderlass | 01.01.2018 | 2017_107 |
 | 25.08.2020 | Art. 2 Abs. 1, p) | eingefügt | 01.01.2022 | 2020_099 |
 | 25.02.2022 | Art. 10 Abs. 2 | geändert | 01.02.2022 | 2022_025 |
+| 10.11.2025 | Art. 1 Abs. 2 | eingefügt | 01.01.2026 | 2025_082 |
+| 10.11.2025 | Abschnitt 2.1a | eingefügt | 01.01.2026 | 2025_082 |
+| 10.11.2025 | Art. 2a | eingefügt | 01.01.2026 | 2025_082 |
+| 10.11.2025 | Art. 2b | eingefügt | 01.01.2026 | 2025_082 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 05.12.2017 | 01.01.2018 | 2017_107 |
+| Art. 1 Abs. 2 | eingefügt | 10.11.2025 | 01.01.2026 | 2025_082 |
 | Art. 2 Abs. 1, p) | eingefügt | 25.08.2020 | 01.01.2022 | 2020_099 |
+| Abschnitt 2.1a | eingefügt | 10.11.2025 | 01.01.2026 | 2025_082 |
+| Art. 2a | eingefügt | 10.11.2025 | 01.01.2026 | 2025_082 |
+| Art. 2b | eingefügt | 10.11.2025 | 01.01.2026 | 2025_082 |
 | Art. 10 Abs. 2 | geändert | 25.02.2022 | 01.02.2022 | 2022_025 |
+
+[^1]: SGF 340.1
+[^2]: SR 321.0
+[^3]: SGF 340.1
+[^4]: SGF 340.1
+[^5]: SR 312.0
+[^6]: SR 311.0
+[^7]: SR 311.0
+[^8]: SR 210
+[^9]: SR 321.0
+[^10]: SGF 340.1
+[^11]: SR 311.0
+[^12]: SGF 340.1
+[^13]: SGF 340.1
+[^14]: SGF 340.1
+[^15]: SGF 340.1
+[^16]: SGF 340.1
+[^17]: SGF 340.1
+[^18]: SGF 340.1
+[^19]: SGF 150.1
+[^20]: SGF 340.1
+[^21]: SGF 150.1
+[^22]: SGF 340.1
+[^23]: SGF 340.1
+[^24]: SGF 340.1
+[^25]: SR 311.0
+[^26]: SGF 340.1
+[^27]: SGF 340.1
+[^28]: SR 210
+[^29]: SGF 340.1
+[^30]: SGF 340.1
+[^31]: SGF 340.1
+[^32]: SGF 150.1
