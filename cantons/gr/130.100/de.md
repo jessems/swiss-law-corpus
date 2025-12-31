@@ -3,404 +3,260 @@ jurisdiction: "GR"
 number: "130.100"
 title: "Bürgerrechtsgesetz des Kantons Graubünden"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249159/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263041/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9553"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-130.100
-
 Bürgerrechtsgesetz des Kantons Graubünden (KBüG)
-Vom 13. Juni 2017 (Stand 1. Januar 2025)
 
-Der Grosse Rat des Kantons Graubünden1),
-gestützt auf Art. 31 Abs. 1 der Kantonsverfassung2),
-nach Einsicht in die Botschaft der Regierung vom 21. Februar 20173),
+Vom 13. Juni 2017 (Stand 1. Januar 2026)
+
+Der Grosse Rat des Kantons Graubünden[^1],
+
+gestützt auf Art. 31 Abs. 1 der Kantonsverfassung[^2],
+
+nach Einsicht in die Botschaft der Regierung vom 21. Februar 2017[^3],
+
 beschliesst:
 
-1. Grundlagen
-Art. 1
-Geltungsbereich
-1
-Dieses Gesetz regelt den Erwerb und den Verlust des Kantons- und Gemeindebürgerrechts, soweit der Bund keine Regelung getroffen hat.
-Art. 2
-Verhältnis von Kantons- und Gemeindebürgerrecht
-1
-Das Gemeindebürgerrecht und das Kantonsbürgerrecht bedingen sich gegenseitig.
-Art. 3
-Gemeinderecht
-1
-Soweit die Gesetzgebungen des Bundes und des Kantons keine Bestimmungen enthalten, haben die Bürgergemeinden Vorschriften über die Erteilung, Zusicherung
-und Verweigerung des Gemeindebürgerrechts zu erlassen.
-2
-Sie haben insbesondere die Zuständigkeiten, das Verfahren und die Gebühren zu
-regeln.
-3
-Artikel 86 Absatz 2 des Gemeindegesetzes4) findet entsprechende Anwendung. *
+# 1. Grundlagen
 
-1)
-2)
-3)
-4)
+###### Art. 1 Geltungsbereich
 
-GRP 2016/2017, 980
-BR 110.100
-Seite 723
-BR 175.050
+<sup>1</sup> Dieses Gesetz regelt den Erwerb und den Verlust des Kantons- und Gemeindebürgerrechts, soweit der Bund keine Regelung getroffen hat.
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 2 Verhältnis von Kantons- und Gemeindebürgerrecht
 
-1
+<sup>1</sup> Das Gemeindebürgerrecht und das Kantonsbürgerrecht bedingen sich gegenseitig.
 
-130.100
-2. Erwerb des Bürgerrechts
-2.1. ERWERB DURCH ORDENTLICHE EINBÜRGERUNG
-2.1.1. Voraussetzungen
-Art. 4
+###### Art. 3 Gemeinderecht
 
-Ausländerinnen und Ausländer
-1. Wohnsitzerfordernisse
-1
-Der Erwerb des Kantons- und Gemeindebürgerrechts bedingt neben der Niederlassungsbewilligung einen Wohnsitz von mindestens fünf Jahren in der Einbürgerungsgemeinde, wovon zwei Jahre unmittelbar vor der Gesuchseinreichung.
-2
-Sofern die gesamte Wohnsitzdauer in der Gemeinde zwölf Jahre nicht überschreitet, können die Bürgergemeinden einen ununterbrochenen Wohnsitz bis zu fünf
-Jahren vor der Gesuchseinreichung verlangen.
-3
-Bei Personen, die mit einer Schweizer Bürgerin oder einem Schweizer Bürger in
-einer seit mindestens drei Jahren bestehenden eingetragenen Partnerschaft leben, genügt in jedem Fall ein Wohnsitz von zwei Jahren in der Einbürgerungsgemeinde unmittelbar vor der Gesuchseinreichung.
-Art. 5
-2. Materielle Voraussetzungen
-1
-Die Aufnahme in das Bürgerrecht setzt voraus, dass die Gesuchstellerin oder der
-Gesuchsteller nach Prüfung der persönlichen Verhältnisse als geeignet erscheint.
-2
-Dies erfordert insbesondere, dass sie oder er:
-a)
-erfolgreich in die kantonale und kommunale Gemeinschaft integriert ist;
-b)
-mit den kantonalen und kommunalen Verhältnissen vertraut ist; und
-c)
-in den vergangenen zehn Jahren bezogene Sozialhilfegelder zurückbezahlt
-hat.
-Art. 6
-3. Integrationskriterien
-1
-Eine erfolgreiche Integration zeigt sich insbesondere:
-a)
-im Beachten der öffentlichen Sicherheit und Ordnung;
-b)
-in der Respektierung der Werte der Bundesverfassung;
-c)
-in der Fähigkeit, sich im Alltag in Wort und Schrift in einer Kantonssprache
-zu verständigen;
-d)
-in der gesicherten Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung sowie geordneten finanziellen Verhältnissen; und
-e)
-in der Förderung und Unterstützung der Integration der Ehefrau oder des Ehemannes, der eingetragenen Partnerin oder des eingetragenen Partners oder der
-minderjährigen Kinder, über welche die elterliche Sorge ausgeübt wird.
+<sup>1</sup> Soweit die Gesetzgebungen des Bundes und des Kantons keine Bestimmungen enthalten, haben die Bürgergemeinden Vorschriften über die Erteilung, Zusicherung und Verweigerung des Gemeindebürgerrechts zu erlassen.
 
-2
+<sup>2</sup> Sie haben insbesondere die Zuständigkeiten, das Verfahren und die Gebühren zu regeln.
 
-130.100
-Art. 7
-Schweizerinnen und Schweizer
-1
-Schweizer Bürgerinnen und Bürger, die nicht schwerwiegend mit dem Strafrecht in
-Konflikt geraten sind und ihren finanziellen Verpflichtungen nachkommen, können
-um Aufnahme in das Kantons- und Gemeindebürgerrecht nachsuchen, wenn sie seit
-mindestens zwei Jahren in der Einbürgerungsgemeinde wohnen.
-2
-Die Bürgergemeinden können zusätzliche Voraussetzungen vorsehen, wobei diese
-nicht weiter gehen dürfen als jene für Ausländerinnen und Ausländer.
-Art. 8
-Ausnahmen
-1
-Kann eine Person einzelne Einbürgerungsvoraussetzungen aufgrund einer Behinderung oder Krankheit oder anderer gewichtiger persönlicher Umstände nicht oder nur
-unter erschwerten Bedingungen erfüllen, ist ihren Fähigkeiten angemessen Rechnung zu tragen.
+<sup>3</sup> Artikel 86 Absatz 2 des Gemeindegesetzes[^4] findet entsprechende Anwendung. \*
 
-2.1.2. Verfahren
-Art. 9
+# 2. Erwerb des Bürgerrechts
 
-Ausländerinnen und Ausländer
-1. Gesuchseinreichung
-1
-Das Einbürgerungsgesuch ist mit den erforderlichen Unterlagen beim zuständigen
-kantonalen Amt einzureichen.
-2
-Das zuständige kantonale Amt leitet das Gesuch nach Prüfung der Wohnsitzfristen,
-des strafrechtlichen Leumunds und der sprachlichen Integration an die zuständige
-Bürgergemeinde weiter.
-Art. 10
-2. Gemeindebürgerrecht
-1
-Die Bürgergemeinde tätigt innert sechs Monaten nach Erhalt des Einbürgerungsgesuchs die Erhebungen, welche für die Beurteilung der Einbürgerungsvoraussetzungen nötig sind.
-2
-Innert weiterer sechs Monate entscheidet die Bürgergemeindeversammlung mit
-Mehrheitsbeschluss über die Zusicherung oder Verweigerung des Gemeindebürgerrechts.
-3
-Gegenanträge sind zu begründen. Die Begründung hat sich auf die gesetzlichen
-Einbürgerungsvoraussetzungen zu beziehen, für deren Beurteilung die Bürgergemeinde zuständig ist.
-4
-Die Bürgergemeinde kann diese Kompetenzen dem Bürgervorstand oder einer besonderen Kommission übertragen.
+## 2.1. ERWERB DURCH ORDENTLICHE EINBÜRGERUNG
 
-3
+### 2.1.1. Voraussetzungen
 
-130.100
-Art. 11
-3. Kantonsbürgerrecht
-1
-Nach Einholung der eidgenössischen Einbürgerungsbewilligung entscheidet die
-Regierung über die Erteilung oder Verweigerung des Kantonsbürgerrechts. Sie kann
-diese Kompetenzen dem zuständigen Departement übertragen.
-2
-Mit der Erteilung des Kantonsbürgerrechts wird auch das Gemeindebürgerrecht
-rechtswirksam.
-Art. 12
-Schweizerinnen und Schweizer
-1
-Das Einbürgerungsgesuch ist mit den erforderlichen Unterlagen bei der Bürgergemeinde einzureichen.
-2
-Bei Kantonsbürgerinnen und -bürgern entscheidet die Bürgergemeinde rechtswirksam über die Erteilung oder Verweigerung des Gemeindebürgerrechts.
-3
-Im Übrigen gelten die Artikel 10 und 11 sinngemäss.
-Art. 13
-Wohnsitzwechsel
-1
-Liegt die Zusicherung des Gemeindebürgerrechts vor, bleibt die bisherige Zuständigkeit auch bei einem Wegzug in eine andere Gemeinde oder einen anderen Kanton
-bestehen.
-2
-Das Verfahren wird gegenstandslos, wenn der Wohnsitz ins Ausland verlegt wird.
+###### Art. 4 Ausländerinnen und Ausländer 1. Wohnsitzerfordernisse
 
-2.2. ANDERER ERWERB
-Art. 14
-Findelkind
-1
-Ein im Kanton gefundenes minderjähriges Kind unbekannter Abstammung erhält
-das Bürgerrecht derjenigen Gemeinde, auf deren Gebiet es gefunden wurde.
-Art. 15
+<sup>1</sup> Der Erwerb des Kantons- und Gemeindebürgerrechts bedingt neben der Niederlassungsbewilligung einen Wohnsitz von mindestens fünf Jahren in der Einbürgerungsgemeinde, wovon zwei Jahre unmittelbar vor der Gesuchseinreichung.
 
-Ehrenbürgerrecht mit Wirkung auf den Personenstand
-1. Voraussetzung
-1
-Die Bürgergemeinde kann Personen, welche sich besonders um die Öffentlichkeit
-oder das Gemeinwohl verdient gemacht haben, ehrenhalber das Gemeindebürgerrecht zusichern beziehungsweise wenn diese das Kantonsbürgerrecht bereits besitzen, verleihen.
-Art. 16
-2. Verzicht auf Wohnsitzerfordernisse
-1
-Es sind keine kommunalen Wohnsitzerfordernisse zu erfüllen.
-2
-Über den Verzicht auf die kantonalen Wohnsitzvoraussetzungen entscheidet die
-Regierung im Rahmen der Erteilung des Kantonsbürgerrechts.
+<sup>2</sup> Sofern die gesamte Wohnsitzdauer in der Gemeinde zwölf Jahre nicht überschreitet, können die Bürgergemeinden einen ununterbrochenen Wohnsitz bis zu fünf Jahren vor der Gesuchseinreichung verlangen.
 
-4
+<sup>3</sup> Bei Personen, die mit einer Schweizer Bürgerin oder einem Schweizer Bürger in einer seit mindestens drei Jahren bestehenden eingetragenen Partnerschaft leben, genügt in jedem Fall ein Wohnsitz von zwei Jahren in der Einbürgerungsgemeinde unmittelbar vor der Gesuchseinreichung.
 
-130.100
-Art. 17
-3. Wirkung und Verfahren
-1
-Das Ehrenbürgerrecht hat die gleiche Wirkung wie das im ordentlichen Verfahren
-durch Einbürgerung erlangte Bürgerrecht.
-2
-Bei Ausländerinnen und Ausländern bleibt die Erteilung der eidgenössischen Einbürgerungsbewilligung vorbehalten.
-3
-Das Ehrenbürgerrecht steht ausschliesslich der Person zu, der es verliehen wird.
-4
-Das Verfahren und die Zuständigkeit richten sich sinngemäss nach dem Bestimmungen der ordentlichen Einbürgerung.
-Art. 18
-Ehrenbürgerrecht ohne Wirkung auf den Personenstand
-1
-Die Bürgergemeinde und die Regierung sind frei, Personen, welche sich besonders
-um die Öffentlichkeit oder das Gemeinwohl verdient gemacht haben, ein kommunales beziehungsweise kantonales Ehrenbürgerrecht ohne Auswirkung auf den Personenstand zu verleihen.
-Art. 19
-Privilegierte Einbürgerung
-1
-Privilegiert eingebürgert werden kann, wer die Voraussetzungen von Artikel 7 Absatz 1 erfüllt, eng mit der Bürgergemeinde verbunden ist und:
-a)
-das Kantons- und/oder Gemeindebürgerrecht durch Entlassung oder von Gesetzes wegen verloren hat;
-b)
-während fünf Jahren im guten Glauben gelebt hat, das Bürgerrecht einer
-Bündner Gemeinde zu besitzen, und während dieser Zeit von kantonalen oder
-Gemeindebehörden tatsächlich als Bürgerin oder Bürger der entsprechenden
-Gemeinde behandelt worden ist; oder
-c)
-den Ledignamen eines Elternteils führt, welcher das Gemeindebürgerrecht
-durch Abstammung besitzt.
-2
-Wohnsitz im Kanton oder in der Bürgergemeinde ist nicht erforderlich.
-3
-Das Verfahren und die Zuständigkeit richten sich nach Artikel 12.
+###### Art. 5 2. Materielle Voraussetzungen
 
-3. Entlassung aus dem Bürgerrecht
-Art. 20
-Voraussetzungen
-1
-Wer ein anderes Kantons- oder Gemeindebürgerrecht besitzt oder zugesichert erhalten hat, kann auf schriftliches Begehren hin aus dem Kantons- oder Gemeindebürgerrecht entlassen werden.
-Art. 21
-Zuständigkeit
-1
-Das zuständige kantonale Amt verfügt die Entlassung aus dem Kantons- oder
-Gemeindebürgerrecht.
+<sup>1</sup> Die Aufnahme in das Bürgerrecht setzt voraus, dass die Gesuchstellerin oder der Gesuchsteller nach Prüfung der persönlichen Verhältnisse als geeignet erscheint.
 
-5
+<sup>2</sup> Dies erfordert insbesondere, dass sie oder er:
 
-130.100
-4. Gemeinsame Bestimmungen
-Art. 22
+- a) erfolgreich in die kantonale und kommunale Gemeinschaft integriert ist;
+- b) mit den kantonalen und kommunalen Verhältnissen vertraut ist; und
+- c) in den vergangenen zehn Jahren bezogene Sozialhilfegelder zurückbezahlt hat.
 
-Minderjährige
-1. Einbezug
-1
-In die Einbürgerung oder die Entlassung aus dem Bürgerrecht werden in der Regel
-die minderjährigen Kinder der Gesuchstellerin oder des Gesuchstellers einbezogen,
-wenn sie mit dieser oder diesem zusammenleben.
-2
-Der Einbezug gilt auch bezüglich minderjähriger Kinder ohne Bündner Bürgerrecht, deren Bündner Elternteil um die Erteilung eines weiteren Gemeindebürgerrechts nachsucht.
-3
-Für Minderjährige über 16 Jahre gilt dies nur, wenn sie schriftlich zustimmen.
-4
-Bei Kindern ab vollendetem 12. Altersjahr sind die materiellen Voraussetzungen
-von Artikel 5 bis 7 eigenständig und altersgerecht zu prüfen.
-Art. 23
-2. Selbständiges Gesuch
-1
-Selbständige Gesuche von minderjährigen Kindern zur Einbürgerung oder Entlassung aus dem Bürgerrecht sind frühestens ab dem vollendeten 12. Altersjahr möglich und von der gesetzlichen Vertreterin oder dem gesetzlichen Vertreter einzureichen. Minderjährige über 16 Jahre haben schriftlich zuzustimmen.
-2
-Bei der altersgerechten Prüfung der materiellen Voraussetzungen nach den Artikeln 5 bis 7 kann auf die finanziellen Verhältnisse der Eltern abgestellt werden.
-Art. 24
-Bearbeitung von Personendaten
-1
-Die zuständigen kantonalen und kommunalen Behörden sowie die von ihnen beauftragten Stellen können für die Erfüllung ihrer Aufgaben nach diesem Gesetz Daten bearbeiten, einschliesslich der Persönlichkeitsprofile und der besonders geschützten Personendaten über:
-a)
-religiöse und weltanschauliche Ansichten;
-b)
-politische Tätigkeiten;
-c)
-die Gesundheit, soweit Ausnahmen von den Einbürgerungsvoraussetzungen
-geltend gemacht werden;
-d)
-die Vernachlässigung von familienrechtlichen Unterhaltspflichten;
-e)
-Massnahmen der Sozialhilfe;
-f)
-Betreibungs- und Konkursverfahren;
-g)
-Steuerakten, insbesondere Steuerrückstände und Steuerstrafen;
-h)
-administrative oder strafrechtliche Verfolgungen und Sanktionen.
-2
-Kantonale und kommunale Behörden sowie Dritte sind verpflichtet, die dafür erforderlichen Auskünfte zu erteilen.
+###### Art. 6 3. Integrationskriterien
 
-6
+<sup>1</sup> Eine erfolgreiche Integration zeigt sich insbesondere:
 
-130.100
-Art. 25
-Gebühren
-1
-Der Kanton und die Bürgergemeinden können für ihre Arbeitsaufwendungen und
-Entscheide kostendeckende Gebühren erheben.
-2
-Die Gebühren des Kantons und der Bürgergemeinden dürfen je höchstens 2000
-Franken pro ausländische Person und 1000 Franken pro schweizerische Person betragen.
-3
-Der Kanton und die Bürgergemeinden können angemessene Kostenvorschüsse verlangen.
-4
-Für die Verleihung des Ehrenbürgerrechts und die damit in Zusammenhang stehende Erteilung des Kantonsbürgerrechts dürfen keine Gebühren erhoben werden.
-Art. 26
-Rechtsschutz
-1
-Ablehnende Entscheide sind zu begründen.
-2
-Entscheide der Bürgergemeinde können mit Beschwerde an das Obergericht weitergezogen werden. *
-3
-Entscheide des zuständigen kantonalen Amtes oder Departements können mit Verwaltungsbeschwerde weitergezogen werden. Regierungsentscheide können mit Beschwerde beim Obergericht angefochten werden. *
+- a) im Beachten der öffentlichen Sicherheit und Ordnung;
+- b) in der Respektierung der Werte der Bundesverfassung;
+- c) in der Fähigkeit, sich im Alltag in Wort und Schrift in einer Kantonssprache zu verständigen;
+- d) in der gesicherten Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung sowie geordneten finanziellen Verhältnissen; und
+- e) in der Förderung und Unterstützung der Integration der Ehefrau oder des Ehemannes, der eingetragenen Partnerin oder des eingetragenen Partners oder der minderjährigen Kinder, über welche die elterliche Sorge ausgeübt wird.
 
-5. Schlussbestimmungen
-Art. 27
+###### Art. 7 Schweizerinnen und Schweizer
 
-Übergangsbestimmungen
-1. Anpassung der kommunalen Bürgerrechtsordnung
-1
-Die Bürgergemeinden haben innert eines Jahres seit Inkrafttreten dieses Gesetzes
-die bestehenden Bürgerrechtsordnungen anzupassen oder neue zu erlassen und diese
-dem zuständigen Amt zur Kenntnis zu zustellen.
-Art. 28
-2. Einbürgerungen
-1
-Die bei Inkrafttreten dieses Gesetzes hängigen Verfahren werden nach den Bestimmungen des bisherigen Rechts behandelt.
-2
-Gesuche von Schweizerinnen und Schweizern, welche während des ersten Jahres
-nach Inkrafttreten des Gesetzes, aber vor Erlass der angepassten oder neuen kommunalen Bürgerrechtsordnung eingereicht werden, sind in Anwendung des bisherigen
-Rechts zu beurteilen.
+<sup>1</sup> Schweizer Bürgerinnen und Bürger, die nicht schwerwiegend mit dem Strafrecht in Konflikt geraten sind und ihren finanziellen Verpflichtungen nachkommen, können um Aufnahme in das Kantons- und Gemeindebürgerrecht nachsuchen, wenn sie seit mindestens zwei Jahren in der Einbürgerungsgemeinde wohnen.
 
-7
+<sup>2</sup> Die Bürgergemeinden können zusätzliche Voraussetzungen vorsehen, wobei diese nicht weiter gehen dürfen als jene für Ausländerinnen und Ausländer.
 
-130.100
+###### Art. 8 Ausnahmen
+
+<sup>1</sup> Kann eine Person einzelne Einbürgerungsvoraussetzungen aufgrund einer Behinderung oder Krankheit oder anderer gewichtiger persönlicher Umstände nicht oder nur unter erschwerten Bedingungen erfüllen, ist ihren Fähigkeiten angemessen Rechnung zu tragen.
+
+### 2.1.2. Verfahren
+
+###### Art. 9 Ausländerinnen und Ausländer 1. Gesuchseinreichung
+
+<sup>1</sup> Das Einbürgerungsgesuch ist mit den erforderlichen Unterlagen beim zuständigen kantonalen Amt einzureichen.
+
+<sup>2</sup> Das zuständige kantonale Amt leitet das Gesuch nach Prüfung der Wohnsitzfristen, des strafrechtlichen Leumunds und der sprachlichen Integration an die zuständige Bürgergemeinde weiter.
+
+###### Art. 10 2. Gemeindebürgerrecht
+
+<sup>1</sup> Die Bürgergemeinde tätigt innert sechs Monaten nach Erhalt des Einbürgerungsgesuchs die Erhebungen, welche für die Beurteilung der Einbürgerungsvoraussetzungen nötig sind.
+
+<sup>2</sup> Innert weiterer sechs Monate entscheidet die Bürgergemeindeversammlung mit Mehrheitsbeschluss über die Zusicherung oder Verweigerung des Gemeindebürgerrechts.
+
+<sup>3</sup> Gegenanträge sind zu begründen. Die Begründung hat sich auf die gesetzlichen Einbürgerungsvoraussetzungen zu beziehen, für deren Beurteilung die Bürgergemeinde zuständig ist.
+
+<sup>4</sup> Die Bürgergemeinde kann diese Kompetenzen dem Bürgervorstand oder einer besonderen Kommission übertragen.
+
+###### Art. 11 3. Kantonsbürgerrecht
+
+<sup>1</sup> Nach Einholung der eidgenössischen Einbürgerungsbewilligung entscheidet die Regierung über die Erteilung oder Verweigerung des Kantonsbürgerrechts. Sie kann diese Kompetenzen dem zuständigen Departement übertragen.
+
+<sup>2</sup> Mit der Erteilung des Kantonsbürgerrechts wird auch das Gemeindebürgerrecht rechtswirksam.
+
+###### Art. 12 Schweizerinnen und Schweizer
+
+<sup>1</sup> Das Einbürgerungsgesuch ist mit den erforderlichen Unterlagen bei der Bürgergemeinde einzureichen.
+
+<sup>2</sup> Bei Kantonsbürgerinnen und -bürgern entscheidet die Bürgergemeinde rechtswirksam über die Erteilung oder Verweigerung des Gemeindebürgerrechts.
+
+<sup>3</sup> Im Übrigen gelten die Artikel 10 und 11 sinngemäss.
+
+###### Art. 13 Wohnsitzwechsel
+
+<sup>1</sup> Liegt die Zusicherung des Gemeindebürgerrechts vor, bleibt die bisherige Zuständigkeit auch bei einem Wegzug in eine andere Gemeinde oder einen anderen Kanton bestehen.
+
+<sup>2</sup> Das Verfahren wird gegenstandslos, wenn der Wohnsitz ins Ausland verlegt wird.
+
+## 2.2. ANDERER ERWERB
+
+###### Art. 14 Findelkind
+
+<sup>1</sup> Ein im Kanton gefundenes minderjähriges Kind unbekannter Abstammung erhält das Bürgerrecht derjenigen Gemeinde, auf deren Gebiet es gefunden wurde.
+
+###### Art. 15 Ehrenbürgerrecht mit Wirkung auf den Personenstand 1. Voraussetzung
+
+<sup>1</sup> Die Bürgergemeinde kann Personen, welche sich besonders um die Öffentlichkeit oder das Gemeinwohl verdient gemacht haben, ehrenhalber das Gemeindebürgerrecht zusichern beziehungsweise wenn diese das Kantonsbürgerrecht bereits besitzen, verleihen.
+
+###### Art. 16 2. Verzicht auf Wohnsitzerfordernisse
+
+<sup>1</sup> Es sind keine kommunalen Wohnsitzerfordernisse zu erfüllen.
+
+<sup>2</sup> Über den Verzicht auf die kantonalen Wohnsitzvoraussetzungen entscheidet die Regierung im Rahmen der Erteilung des Kantonsbürgerrechts.
+
+###### Art. 17 3. Wirkung und Verfahren
+
+<sup>1</sup> Das Ehrenbürgerrecht hat die gleiche Wirkung wie das im ordentlichen Verfahren durch Einbürgerung erlangte Bürgerrecht.
+
+<sup>2</sup> Bei Ausländerinnen und Ausländern bleibt die Erteilung der eidgenössischen Einbürgerungsbewilligung vorbehalten.
+
+<sup>3</sup> Das Ehrenbürgerrecht steht ausschliesslich der Person zu, der es verliehen wird.
+
+<sup>4</sup> Das Verfahren und die Zuständigkeit richten sich sinngemäss nach dem Bestimmungen der ordentlichen Einbürgerung.
+
+###### Art. 18 Ehrenbürgerrecht ohne Wirkung auf den Personenstand
+
+<sup>1</sup> Die Bürgergemeinde und die Regierung sind frei, Personen, welche sich besonders um die Öffentlichkeit oder das Gemeinwohl verdient gemacht haben, ein kommunales beziehungsweise kantonales Ehrenbürgerrecht ohne Auswirkung auf den Personenstand zu verleihen.
+
+###### Art. 19 Privilegierte Einbürgerung
+
+<sup>1</sup> Privilegiert eingebürgert werden kann, wer die Voraussetzungen von Artikel 7 Absatz 1 erfüllt, eng mit der Bürgergemeinde verbunden ist und:
+
+- a) das Kantons- und/oder Gemeindebürgerrecht durch Entlassung oder von Gesetzes wegen verloren hat;
+- b) während fünf Jahren im guten Glauben gelebt hat, das Bürgerrecht einer Bündner Gemeinde zu besitzen, und während dieser Zeit von kantonalen oder Gemeindebehörden tatsächlich als Bürgerin oder Bürger der entsprechenden Gemeinde behandelt worden ist; oder
+- c) den Ledignamen eines Elternteils führt, welcher das Gemeindebürgerrecht durch Abstammung besitzt.
+
+<sup>2</sup> Wohnsitz im Kanton oder in der Bürgergemeinde ist nicht erforderlich.
+
+<sup>3</sup> Das Verfahren und die Zuständigkeit richten sich nach Artikel 12.
+
+# 3. Entlassung aus dem Bürgerrecht
+
+###### Art. 20 Voraussetzungen
+
+<sup>1</sup> Wer ein anderes Kantons- oder Gemeindebürgerrecht besitzt oder zugesichert erhalten hat, kann auf schriftliches Begehren hin aus dem Kantons- oder Gemeindebürgerrecht entlassen werden.
+
+###### Art. 21 Zuständigkeit
+
+<sup>1</sup> Das zuständige kantonale Amt verfügt die Entlassung aus dem Kantons- oder Gemeindebürgerrecht.
+
+# 4. Gemeinsame Bestimmungen
+
+###### Art. 22 Minderjährige 1. Einbezug
+
+<sup>1</sup> In die Einbürgerung oder die Entlassung aus dem Bürgerrecht werden in der Regel die minderjährigen Kinder der Gesuchstellerin oder des Gesuchstellers einbezogen, wenn sie mit dieser oder diesem zusammenleben.
+
+<sup>2</sup> Der Einbezug gilt auch bezüglich minderjähriger Kinder ohne Bündner Bürgerrecht, deren Bündner Elternteil um die Erteilung eines weiteren Gemeindebürgerrechts nachsucht.
+
+<sup>3</sup> Für Minderjährige über 16 Jahre gilt dies nur, wenn sie schriftlich zustimmen.
+
+<sup>4</sup> Bei Kindern ab vollendetem 12. Altersjahr sind die materiellen Voraussetzungen von Artikel 5 bis 7 eigenständig und altersgerecht zu prüfen.
+
+###### Art. 23 2. Selbständiges Gesuch
+
+<sup>1</sup> Selbständige Gesuche von minderjährigen Kindern zur Einbürgerung oder Entlassung aus dem Bürgerrecht sind frühestens ab dem vollendeten 12. Altersjahr möglich und von der gesetzlichen Vertreterin oder dem gesetzlichen Vertreter einzureichen. Minderjährige über 16 Jahre haben schriftlich zuzustimmen.
+
+<sup>2</sup> Bei der altersgerechten Prüfung der materiellen Voraussetzungen nach den Artikeln 5 bis 7 kann auf die finanziellen Verhältnisse der Eltern abgestellt werden.
+
+###### Art. 24 Bearbeitung von Personendaten
+
+<sup>1</sup> Die zuständigen kantonalen und kommunalen Behörden sowie die von ihnen beauftragten Stellen können für die Erfüllung ihrer Aufgaben nach diesem Gesetz Daten bearbeiten, einschliesslich der Persönlichkeitsprofile und der besonders schützenswerten Personendaten über: \*
+
+- a) religiöse und weltanschauliche Ansichten;
+- b) politische Tätigkeiten;
+- c) die Gesundheit, soweit Ausnahmen von den Einbürgerungsvoraussetzungen geltend gemacht werden;
+- d) die Vernachlässigung von familienrechtlichen Unterhaltspflichten;
+- e) Massnahmen der Sozialhilfe;
+- f) Betreibungs- und Konkursverfahren;
+- g) Steuerakten, insbesondere Steuerrückstände und Steuerstrafen;
+- h) administrative oder strafrechtliche Verfolgungen und Sanktionen.
+
+<sup>2</sup> Kantonale und kommunale Behörden sowie Dritte sind verpflichtet, die dafür erforderlichen Auskünfte zu erteilen.
+
+###### Art. 25 Gebühren
+
+<sup>1</sup> Der Kanton und die Bürgergemeinden können für ihre Arbeitsaufwendungen und Entscheide kostendeckende Gebühren erheben.
+
+<sup>2</sup> Die Gebühren des Kantons und der Bürgergemeinden dürfen je höchstens 2000 Franken pro ausländische Person und 1000 Franken pro schweizerische Person betragen.
+
+<sup>3</sup> Der Kanton und die Bürgergemeinden können angemessene Kostenvorschüsse verlangen.
+
+<sup>4</sup> Für die Verleihung des Ehrenbürgerrechts und die damit in Zusammenhang stehende Erteilung des Kantonsbürgerrechts dürfen keine Gebühren erhoben werden.
+
+###### Art. 26 Rechtsschutz
+
+<sup>1</sup> Ablehnende Entscheide sind zu begründen.
+
+<sup>2</sup> Entscheide der Bürgergemeinde können mit Beschwerde an das Obergericht weitergezogen werden. \*
+
+<sup>3</sup> Entscheide des zuständigen kantonalen Amtes oder Departements können mit Verwaltungsbeschwerde weitergezogen werden. Regierungsentscheide können mit Beschwerde beim Obergericht angefochten werden. \*
+
+# 5. Schlussbestimmungen
+
+###### Art. 27 Übergangsbestimmungen 1. Anpassung der kommunalen Bürgerrechtsordnung
+
+<sup>1</sup> Die Bürgergemeinden haben innert eines Jahres seit Inkrafttreten dieses Gesetzes die bestehenden Bürgerrechtsordnungen anzupassen oder neue zu erlassen und diese dem zuständigen Amt zur Kenntnis zu zustellen.
+
+###### Art. 28 2. Einbürgerungen
+
+<sup>1</sup> Die bei Inkrafttreten dieses Gesetzes hängigen Verfahren werden nach den Bestimmungen des bisherigen Rechts behandelt.
+
+<sup>2</sup> Gesuche von Schweizerinnen und Schweizern, welche während des ersten Jahres nach Inkrafttreten des Gesetzes, aber vor Erlass der angepassten oder neuen kommunalen Bürgerrechtsordnung eingereicht werden, sind in Anwendung des bisherigen Rechts zu beurteilen.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-13.06.2017
-17.10.2017
-14.06.2022
-14.06.2022
 
-8
-
-Inkrafttreten
-01.01.2018
-01.07.2018
-01.01.2025
-01.01.2025
-
-Element
-Erlass
-Art. 3 Abs. 3
-Art. 26 Abs. 2
-Art. 26 Abs. 3
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-
-AGS Fundstelle
-2017-045
-2018-002
-2023-008
-2023-008
-
-130.100
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 13.06.2017 | 01.01.2018 | Erlass | Erstfassung | 2017-045 |
+| 17.10.2017 | 01.07.2018 | Art. 3 Abs. 3 | geändert | 2018-002 |
+| 14.06.2022 | 01.01.2025 | Art. 26 Abs. 2 | geändert | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 26 Abs. 3 | geändert | 2023-008 |
+| 10.02.2025 | 01.01.2026 | Art. 24 Abs. 1 | geändert | 2025-049 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 3 Abs. 3
-Art. 26 Abs. 2
-Art. 26 Abs. 3
 
-Beschluss
-13.06.2017
-17.10.2017
-14.06.2022
-14.06.2022
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.06.2017 | 01.01.2018 | Erstfassung | 2017-045 |
+| Art. 3 Abs. 3 | 17.10.2017 | 01.07.2018 | geändert | 2018-002 |
+| Art. 24 Abs. 1 | 10.02.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 26 Abs. 2 | 14.06.2022 | 01.01.2025 | geändert | 2023-008 |
+| Art. 26 Abs. 3 | 14.06.2022 | 01.01.2025 | geändert | 2023-008 |
 
-Inkrafttreten
-01.01.2018
-01.07.2018
-01.01.2025
-01.01.2025
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-
-AGS Fundstelle
-2017-045
-2018-002
-2023-008
-2023-008
-
-9
+[^1]: GRP 2016/2017, 980
+[^2]: BR 110.100
+[^3]: Seite 723
+[^4]: BR 175.050
