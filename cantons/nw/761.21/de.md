@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "761.21"
 title: "Vollzugsverordnung zum Gesetz über die Angebote für Personen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/761.21/versions/915/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/761.21/versions/1455/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13609"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Gesetz über die Angebote für Personen mit besonderen
 
 (Betreuungsverordnung, BetrV)
 
-vom 16.12.2014 (Stand 01.01.2020)
+vom 16.12.2014 (Stand 01.01.2026)
 
 Der Regierungsrat von Nidwalden,
 
@@ -181,7 +181,7 @@ beschliesst:
 
 <sup>2</sup> Die Eigenleistung beträgt bei stationären Betreuungsangeboten:
 
-- 1. \* bei Bezügerinnen und Bezügern von Invalidenrenten Fr. 133.– je Tag;
+- 1. \* bei Bezügerinnen und Bezügern von Invalidenrenten Fr. 140.– je Tag;
 - 2. bei minderjährigen Personen Fr. 700.– je Monat;
 - 3. \* bei kranken Personen mit einem besonders grossen Betreuungsaufwand gemäss Art. 2 Abs. 1 Ziff. 4 BetrG[^16] Fr. 20.– je Tag;
 - 4. bei weiteren Personen Fr. 80.– je Tag.
@@ -208,6 +208,7 @@ A 2014, 2365
 | 16.12.2014 | 01.01.2015 | Erlass | Erstfassung | A 2014, 2365 |
 | 24.09.2018 | 01.01.2019 | § A1-1 Abs. 2, 3. | geändert | A 2018, 1662 |
 | 29.10.2019 | 01.01.2020 | § A1-1 Abs. 2, 1. | geändert | A 2019, 1898 |
+| 16.12.2025 | 01.01.2026 | § A1-1 Abs. 2, 1. | geändert | 2025-056 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -215,6 +216,7 @@ A 2014, 2365
 |---|---|---|---|---|
 | Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | A 2014, 2365 |
 | § A1-1 Abs. 2, 1. | 29.10.2019 | 01.01.2020 | geändert | A 2019, 1898 |
+| § A1-1 Abs. 2, 1. | 16.12.2025 | 01.01.2026 | geändert | 2025-056 |
 | § A1-1 Abs. 2, 3. | 24.09.2018 | 01.01.2019 | geändert | A 2018, 1662 |
 
 [^1]: NG 761.2
