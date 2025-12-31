@@ -1,11 +1,11 @@
 ---
 jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/772"
-title: "Verordnung vom 27. November 2024 zum Bundesgesetz über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit (Klimaschutz-Verordnung, KIV)"
-short: "KIV"
+title: "Verordnung vom 27. November 2024 zum Bundesgesetz über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit (Klimaschutz-Verordnung, KlV)"
+short: "KlV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/772/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2024-772-20250101-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/772/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2024-772-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>zum Bundesgesetz über die Ziele im Klimaschutz, die Innovation u
 
 (Klimaschutz-Verordnung, KlV)
 
-vom 27. November 2024 (Stand am 1. Januar 2025)
+vom 27. November 2024 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -183,10 +183,10 @@ Den folgenden Betreibern wird eine Finanzhilfe nur ausgerichtet, wenn sie zusät
 
 <sup>3</sup>
 
-Ein Branchenverband kann ein Gesuch für ein Branchenprogramm einreichen, sofern die Massnahmen ausschliesslich in Unternehmen der Branche umgesetzt werden, die weniger als 250 Mitarbeitende beschäftigen und höchstens folgenden Energieverbrauch haben:
+Ein Branchenverband kann ein Gesuch für ein Branchenprogramm einreichen, sofern die Massnahmen ausschliesslich in Unternehmen der Branche umgesetzt werden, die:
 
-- a. jährlicher Wärmeverbrauch von höchstens fünf Gigawattstunden; oder
-- b. jährlicher Elektrizitätsverbrauch von höchstens einer halben Gigawattstunde.
+- a. weniger als 250 Mitarbeitende beschäftigen; und
+- b. jährlich höchstens fünf Gigawattstunden Wärme und jährlich höchstens eine halbe Gigawattstunde Elektrizität verbrauchen.[^6]
 
 <sup>4</sup>
 
@@ -465,7 +465,7 @@ Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation 
 
 ###### Art. 34 Änderungen eines anderen Erlasses
 
-Die Änderung der Energieverordnung vom 1. November 2017[^6] wird in Anhang 3 geregelt.
+Die Änderung der Energieverordnung vom 1. November 2017[^7] wird in Anhang 3 geregelt.
 
 ###### Art. 35 Inkrafttreten
 
@@ -479,7 +479,7 @@ Anhang 1
 
 ## 1 Kategorisierung: Grundsatz
 
-Die Kategorisierung der vor- und nachgelagerten Emissionen richtet sich nach dem Stand der Wissenschaft, namentlich nach dem Standard «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» (2011)[^7] des Greenhouse Gas Protocol.
+Die Kategorisierung der vor- und nachgelagerten Emissionen richtet sich nach dem Stand der Wissenschaft, namentlich nach dem Standard «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» (2011)[^8] des Greenhouse Gas Protocol.
 
 ## 2 Kategorien vorgelagerter Emissionen
 
@@ -543,7 +543,7 @@ Anhang 2
 - 3.1
   Das abgeschiedene CO<sub>2</sub> muss aus einer der folgenden Anlagen oder Quellen stammen:
   - a. Anlagen mit prozessbedingten CO<sub>2</sub>-Emissionen, wie Anlagen zur Herstellung von Zementklinkern;
-  - b. Anlagen, deren Hauptzweck die Entsorgung von Siedlungs- oder Sonderabfällen nach Artikel 3 Buchstaben a und c der Abfallverordnung vom 4. Dezember 2015[^8] ist;
+  - b. Anlagen, deren Hauptzweck die Entsorgung von Siedlungs- oder Sonderabfällen nach Artikel 3 Buchstaben a und c der Abfallverordnung vom 4. Dezember 2015[^9] ist;
   - c. bestehende Anlagen für die Produktion von Hochtemperaturprozesswärme von 800 Grad Celsius oder mehr;
   - d. biogene Quellen;
   - e. Atmosphäre.
@@ -567,14 +567,15 @@ Anhang 3
 
 # Änderung eines anderen Erlasses
 
-…[^9]
+…[^10]
 
 [^1]: SR 814.310
 [^2]: SR 641.71
 [^3]: SR 641.711
 [^4]: SR 221.434
 [^5]: SR 641.711
-[^6]: SR 730.01
-[^7]: Der «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» des Greenhouse Gas Protocol kann kostenlos abgerufen werden unter: www.ghgprotocol.org > Standards & Guidance > Scope 3 Standard.
-[^8]: SR 814.600
-[^9]: Die Änd. kann unter AS 2024 772 konsultiert werden.
+[^6]: Fassung gemäss Ziff. III der V vom 19. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 788).
+[^7]: SR 730.01
+[^8]: Der «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» des Greenhouse Gas Protocol kann kostenlos abgerufen werden unter: www.ghgprotocol.org > Standards & Guidance > Scope 3 Standard.
+[^9]: SR 814.600
+[^10]: Die Änd. kann unter AS 2024 772 konsultiert werden.
