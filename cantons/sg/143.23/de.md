@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "143.23"
-title: "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2025"
+title: "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2026"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249336/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257374/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15676"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ Gesetzessammlung des Kantons St.Gallen
 143.23
 
 Verordnung
-über die Bemessung des Lohns des Staatspersonals im Jahr 2025
-vom 17. Dezember 2024 (Stand 1. Januar 2025)
+über die Bemessung des Lohns des Staatspersonals im Jahr 2026
+vom 16. Dezember 2025 (Stand 1. Januar 2026)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -25,16 +25,16 @@ Art. 1
 
 Lohn
 
-Der Lohn des Staatspersonals bemisst sich im Jahr 2025 nach den Ansätzen gemäss Anhang zu diesem Erlass.
+Der Lohn des Staatspersonals bemisst sich im Jahr 2026 nach den Ansätzen gemäss Anhang zu diesem Erlass.
 1
 
 1
 2
 
 sGS 143.1.
-In Vollzug ab 1. Januar 2025.
+In Vollzug ab 1. Januar 2026.
 
-nGS 2024-069
+nGS 2025-081
 
 143.23
 
@@ -46,16 +46,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2024-069
+2025-081
 
 Erlassdatum Vollzugsbeginn
-17.12.2024
-01.01.2025
+16.12.2025
+01.01.2026
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
-17.12.2024
-01.01.2025
+16.12.2025
+01.01.2026
 Erlass
 
 2
@@ -64,15 +64,15 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2024-069
+2025-081
 
 143.23
 Anhang
 
-Lohntabelle für das Jahr 20251
+Lohntabelle für das Jahr 20261
 
 nach Art. 35 Bst. a des Personalgesetzes2 sowie in Anwendung der Verordnung über
-die Bemessung des Lohns des Staatspersonals im Jahr 2025.
+die Bemessung des Lohns des Staatspersonals im Jahr 2026.
 Ansätze der Lohnklassen
 Klasse
 
@@ -239,5 +239,5 @@ bis
 1
 2
 
-Ansätze gegenüber 2024 verändert.
+Ansätze gegenüber 2025 unverändert.
 sGS 143.1.
