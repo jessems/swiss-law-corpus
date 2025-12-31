@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "750a"
 title: "Gebäudeversicherungsverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224116/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11312"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 Nr. 750a
 Gebäudeversicherungsverordnung
 (GVV)
-vom 10. September 1976 (Stand 1. Januar 2023)
+vom 10. September 1976 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf das Gebäudeversicherungsgesetz (GVG) vom 29. Juni 1976 1,
+gestützt auf das Gebäudeversicherungsgesetz (GVG) vom 29. Juni 19761,
 auf den Antrag des Finanzdepartementes,
 beschliesst:
 
@@ -26,18 +26,19 @@ Mitwirkung staatlicher Institutionen und der Gemeinden
 Die Gemeinden haben darüber zu wachen, dass alle Gebäude auf ihrem Gebiet versichert sind. Sie können zur Mitwirkung bei der Auszahlung von Entschädigungen verpflichtet werden. *
 1
 
-Die Grundbuchämter haben der Gebäudeversicherung die erforderlichen Grundbuchauszüge zu liefern. *
 2
+
+Die Grundbuchämter haben der Gebäudeversicherung die erforderlichen Grundbuchauszüge zu liefern. *
+3
 
 Die Polizei oder die Feuerwehr haben der Gebäudeversicherung Schäden unverzüglich
 zu melden. *
-3
-
-Die amtliche Untersuchung über die Schadenursache erfolgt nach den strafprozessualen Vorschriften. *
 4
 
-Die Gebäudeversicherung hat dem Kanton und den Gemeinden eine der Inanspruchnahme entsprechende Entschädigung auszurichten.
+Die amtliche Untersuchung über die Schadenursache erfolgt nach den strafprozessualen Vorschriften. *
 5
+
+Die Gebäudeversicherung hat dem Kanton und den Gemeinden eine der Inanspruchnahme entsprechende Entschädigung auszurichten.
 
 1
 
@@ -61,6 +62,8 @@ zur Aufnahme von Menschen, Tieren oder Sachen geeignet und einem bleibenden
 Zweck zu dienen bestimmt ist.
 1
 
+2
+
 Nicht als Gebäude im Sinne des Gesetzes gelten:
 a.
 Fahrnisbauten;
@@ -68,21 +71,21 @@ b.
 Bauten mit einem Versicherungswert unter 5000 Franken (vgl. § 7);
 c.
 Bauten mit einem Versicherungswert unter 20 000 Franken, wenn sie ohne Baurecht auf fremdem Boden erstellt worden sind (vgl. § 7).
-2
 
 § 3
 
 Mit dem Gebäude versicherte Einrichtungen
 Mit dem Gebäude sind versichert:
-a.
-im Wohnhaus: alle Einrichtungen mit Ausnahme der Möblierung und kleinerer
+a. * im Wohnhaus: alle Einrichtungen mit Ausnahme der Möblierung und kleinerer
 Haushaltapparate sowie mit Ausnahme aller Einrichtungen, die vom Mieter oder
-Pächter installiert worden sind und die nicht ins Eigentum des Gebäudeeigentümers übergehen;
-b.
-in allen andern Gebäuden: die gebäudevollendenden, ortsgebundenen sowie alle
-dem Eigentümer gehörenden und mit dem Gebäude fest verbundenen Einrichtungen, mit Ausnahme der ausschliesslich betrieblichen Zwecken dienenden Anlagen
-wie Maschinen und Apparate. Für Wohnungen in derartigen Gebäuden gilt lit. a
-sinngemäss.
+von der Mieterin, vom Pächter oder von der Pächterin installiert worden sind und
+die nicht ins Eigentum des Gebäudeeigentümers oder der Gebäudeeigentümerin
+übergehen;
+b. * in allen andern Gebäuden: die gebäudevollendenden, ortsgebundenen sowie alle
+dem Eigentümer oder der Eigentümerin gehörenden und mit dem Gebäude fest
+verbundenen Einrichtungen, mit Ausnahme der ausschliesslich betrieblichen
+Zwecken dienenden Anlagen wie Maschinen und Apparate. Für Wohnungen in
+derartigen Gebäuden gilt Absatz 1a sinngemäss.
 1
 
 § 4
@@ -97,48 +100,51 @@ Beginn und Ende der Versicherung
 Die Baubewilligungsbehörden haben der Gebäudeversicherung eine Kopie der Baubewilligung oder der Bauanzeige zuzustellen.
 1
 
-Gestützt darauf sendet die Gebäudeversicherung dem Eigentümer die Versicherungsbestätigung für die Bauversicherung (Versicherung zum steigenden Wert).
 2
+
+Gestützt darauf sendet die Gebäudeversicherung dem Eigentümer oder der Eigentümerin die Versicherungsbestätigung für die Bauversicherung (Versicherung zum steigenden
+Wert). *
+3
 
 In der Bauversicherung sind Gebäudeteile und -einrichtungen von dem Zeitpunkt an
 mit dem Gebäude versichert, wo sie eingebaut oder sonst wie mit dem Gebäude dauernd
 verbunden sind.
-3
-
-Die Vollendung des Gebäudes hat der Eigentümer der Gebäudeversicherung zu melden
-(vgl. § 12). Als vollendet gilt ein Gebäude, wenn es bezogen ist oder beziehbar wäre.
 4
+
+Die Vollendung des Gebäudes hat der Eigentümer oder die Eigentümerin der Gebäudeversicherung zu melden (vgl. § 12). Als vollendet gilt ein Gebäude, wenn es bezogen ist
+oder beziehbar wäre. *
 
 Nr. 750a
 
 3
 
-Ein vollständiger oder teilweiser Abbruch eines Gebäudes ist der Gebäudeversicherung
-vom Eigentümer zu melden. Die Gebäudeversicherung kann von der Gemeinde eine Bestätigung der Abbruchmeldung verlangen. *
 5
+
+Ein vollständiger oder teilweiser Abbruch eines Gebäudes ist der Gebäudeversicherung
+vom Eigentümer oder von der Eigentümerin zu melden. Die Gebäudeversicherung kann
+von der Gemeinde eine Bestätigung der Abbruchmeldung verlangen. *
 
 § 5a *
 
-Vertretung des Eigentümers
-Sind mehrere Personen Eigentümer eines Gebäudes oder hat der Eigentümer Wohnsitz
-oder Sitz im Ausland oder hält er sich für länger als ein Jahr nicht an seinem Domizil in
-der Schweiz auf, ist für den Geschäftsverkehr mit der Gebäudeversicherung ein Vertreter mit Wohnsitz oder Sitz in der Schweiz zu bevollmächtigen.
+Vertretung des Eigentümers oder der Eigentümerin *
+Beteiligen sich mehrere Personen am Eigentum eines Gebäudes oder hat der Eigentümer oder die Eigentümerin Wohnsitz oder Sitz im Ausland oder hält sich für länger als
+ein Jahr nicht am Domizil in der Schweiz auf, ist für den Geschäftsverkehr mit der Gebäudeversicherung eine Vertretung mit Wohnsitz oder Sitz in der Schweiz zu bevollmächtigen. *
 1
 
 § 6
 
 Ausschluss, Verfahren
-Der Ausschluss eines Gebäudes darf erst verfügt werden, wenn der Eigentümer erfolglos aufgefordert worden ist, den Gefahrenzustand innert angemessener Frist zu beheben.
+Der Ausschluss eines Gebäudes darf erst verfügt werden, wenn der Eigentümer oder
+die Eigentümerin erfolglos aufgefordert worden ist, den Gefahrenzustand innert angemessener Frist zu beheben. *
 1
 
 2
 
 In besondern Fällen kann der Ausschluss sofort verfügt werden.
 
-Sobald der Eigentümer den Nachweis erbracht hat, dass der Gefahrenzustand beseitigt
-ist, hat die Gebäudeversicherung das Gebäude wieder in die Versicherung aufzunehmen.
 3
 
+Sobald der Eigentümer oder die Eigentümerin den Nachweis erbracht hat, dass der Gefahrenzustand beseitigt ist, hat die Gebäudeversicherung das Gebäude wieder in die Versicherung aufzunehmen. *
 4
 
 Der Ausschluss und die Wiederaufnahme sind im Kantonsblatt zu veröffentlichen.
@@ -168,16 +174,16 @@ c.
 es sich um historische und kulturell wertvolle Gebäude handelt.
 1
 
+4
+
+Nr. 750a
+
 § 9
 
 Neuwert
 Als Neuwert gelten die Kosten, die für die Erstellung des Gebäudes in gleicher Art,
 gleicher Grösse und gleichem Ausbau erforderlich sind.
 1
-
-4
-
-Nr. 750a
 
 § 10
 
@@ -195,15 +201,16 @@ Die Verwaltungskommission bestimmt den massgebenden Baukostenindex.
 § 12
 
 Meldepflicht
-Der Eigentümer hat der Gebäudeversicherung nicht nur die Vollendung des Gebäudes
-zu melden (vgl. § 5 Abs. 4), sondern auch von allen sonstigen wertvermehrenden Umund Ausbauten Kenntnis zu geben. Der Eigentümer ist von der Gebäudeversicherung in
-geeigneter Form auf diese Meldepflicht hinzuweisen.
+Der Eigentümer oder die Eigentümerin hat der Gebäudeversicherung nicht nur die
+Vollendung des Gebäudes zu melden (vgl. § 5 Abs. 4), sondern auch von allen sonstigen
+wertvermehrenden Um- und Ausbauten Kenntnis zu geben. Die Gebäudeversicherung
+hat in geeigneter Form auf diese Meldepflicht hinzuweisen. *
 1
 
-Ab dem Zeitpunkt der Übergabe der schriftlichen Meldung des Eigentümers an die
-Post, die Gebäudeversicherung oder die Gemeinde oder ab dem Zeitpunkt der Sendung
-der elektronischen Meldung an die Gebäudeversicherung gelten die gemeldeten Mehrwerte als versichert. *
 2
+
+Ab dem Zeitpunkt der Übergabe der schriftlichen Meldung an die Post, die Gebäudeversicherung oder die Gemeinde oder ab dem Zeitpunkt der Sendung der elektronischen
+Meldung an die Gebäudeversicherung gelten die gemeldeten Mehrwerte als versichert. *
 
 § 13
 
@@ -218,21 +225,22 @@ Wenn die Akten hiefür ausreichen, kann die Direktion die Versicherungswerte auf
 Grund der Akten festsetzen.
 1
 
-Fälle, welche die Direktion nicht nach Abs. 1 erledigt, überweist sie zur Ermittlung der
-Versicherungswerte an die zuständigen Gebäudeschätzer.
 2
+
+Fälle, welche die Direktion nicht nach Absatz 1 erledigt, überweist sie zur Ermittlung
+der Versicherungswerte an die zuständige Schätzungsperson. *
 
 § 15
 
 Überprüfung der Versicherungswerte
-Der Eigentümer und die Gebäudeversicherung sind jederzeit berechtigt, die Versicherungswerte eines Gebäudes überprüfen zu lassen.
+Der Eigentümer oder die Eigentümerin und die Gebäudeversicherung sind jederzeit berechtigt, die Versicherungswerte eines Gebäudes überprüfen zu lassen. *
 1
 
 § 16
 
 Kosten
-Der Eigentümer hat die Kosten der Schätzung zu tragen, wenn er eine beschleunigte
-Schätzung wünscht oder die Neubewertung nicht wenigstens 3 % von der bisherigen abweicht.
+Der Eigentümer oder die Eigentümerin hat die Kosten der Schätzung zu tragen, wenn
+er oder sie eine beschleunigte Schätzung wünscht oder die Neubewertung nicht wenigstens 3 % von der bisherigen abweicht. *
 1
 
 Nr. 750a
@@ -254,7 +262,7 @@ Prämien *
 
 3
 
-Die Prämie für Gebäude beträgt 0,55 ‰ des Versicherungswertes. *
+Die Prämie für Gebäude beträgt 0,51 ‰ des Versicherungswertes. *
 
 4
 
@@ -268,15 +276,16 @@ Vereinigung Kantonaler Feuerversicherungen (VKF)2 nicht erfüllen, stellen Gebä
 mit erhöhter Schadengefahr dar und werden mit Prämienzuschlägen belastet. *
 1
 
+2
+
 Bei bestehenden Gebäuden kann auf Prämienzuschläge verzichtet werden, *
 a. * solange keine baulichen Veränderungen vorgenommen werden oder
 b. * wenn die Behebung der feuerpolizeilichen Mängel unverhältnismässig wäre.
 3
 Der Prämienzuschlag beträgt maximal 2 ‰ des Versicherungswertes. *
-2
+4
 
 Die Gebäudeversicherung erlässt ein Reglement über die Festlegung der Prämienzuschläge. *
-4
 
 § 19
 
@@ -297,15 +306,13 @@ Für die Berechnung der Prämien der Bau- und der freiwilligen Versicherung gelt
 Prämienbezug
 Die Prämien werden von der Direktion erhoben.
 
-Die Prämien werden mit der Rechnungsstellung fällig und sind innert 30 Tagen zu bezahlen.
 2
 
-Wird die Prämie nicht fristgerecht bezahlt, so ist der Eigentümer zu mahnen. Wenn die
-Umstände es erfordern, erlässt die Direktion einen Prämienentscheid.
+Die Prämien werden mit der Rechnungsstellung fällig und sind innert 30 Tagen zu bezahlen.
 3
 
-Säumige haben nach Ablauf einer 14tägigen Nachfrist einen angemessenen Verzugszins zu bezahlen. Die Verwaltungskommission bestimmt die Höhe des Zinssatzes.
-4
+Wird die Prämie nicht fristgerecht bezahlt, so ist der Eigentümer oder die Eigentümerin
+zu mahnen. Wenn die Umstände es erfordern, erlässt die Direktion einen Prämienentscheid. *
 
 2
 
@@ -315,6 +322,10 @@ https://www.bsvonline.ch
 
 Nr. 750a
 
+4
+
+Säumige haben nach Ablauf einer 14tägigen Nachfrist einen angemessenen Verzugszins zu bezahlen. Die Verwaltungskommission bestimmt die Höhe des Zinssatzes.
+
 § 22
 
 Reservefonds, risikotragendes Kapital *
@@ -322,20 +333,21 @@ Der Reservefonds bildet zusammen mit den Rückstellungen das risikotragende Kapi
 der Gebäudeversicherung. *
 1
 
+2
+
 Die Verwaltungskommission berechnet das Risikomass, die Mindesthöhe und die maximale Höhe des risikotragenden Kapitals nach der in Anhang 1 festgelegten Methode
 und publiziert diese Werte im Geschäftsbericht. *
-2
+3
 
 Unterschreitet das risikotragende Kapital die festgelegte Mindesthöhe, sind Massnahmen zur Sicherung und zur Erhöhung des Kapitals zu ergreifen. Liegt das risikotragende
 Kapital zwischen der Mindesthöhe und der maximalen Höhe, kann die Verwaltungskommission, unter dem Vorbehalt der Genehmigung durch den Regierungsrat, je nach
 zu erwartendem Jahresergebnis einen Prämienrabatt gewähren. Wird die maximale Höhe
 überschritten, hat die Verwaltungskommission dem Regierungsrat eine Prämiensenkung
 zu beantragen oder ihm ist darzulegen, inwiefern andere Massnahmen, wie beispielsweise die Gewährung eines Prämienrabatts, angezeigt sind. *
-3
+4
 
 Die Berechnungsmethode und die Werte des risikotragenden Kapitals sind regelmässig
 durch eine externe Stelle überprüfen zu lassen. *
-4
 
 5 Versicherte Gefahren
 § 23
@@ -349,23 +361,24 @@ des Gebäudes durch Rückstau aus Abwasserkanalisationen oder durch Grundwasser 
 § 24
 
 Wiederherstellung
-Ein Gebäude ist wiederhergestellt, wenn es vom Eigentümer oder von einer ihm
+Ein Gebäude ist wiederhergestellt, wenn es von der Eigentümerschaft oder einer ihr
 gleichzustellenden Person am alten Ort oder in der Umgebung, zum gleichen Zweck, in
 wenigstens gleicher Grösse und wenigstens in gleichwertigem Ausbau wiederhergestellt
-worden ist.
+worden ist. *
 1
-
-Erfolgt der Wiederaufbau an einem andern Ort oder zu einem andern Zweck und erwachsen dem Geschädigten daraus wesentliche wirtschaftliche Vorteile, sind ihm diese
-bei der Festsetzung der Entschädigung angemessen anzurechnen.
-2
 
 Nr. 750a
 
 7
 
+2
+
+Erfolgt der Wiederaufbau an einem andern Ort oder zu einem andern Zweck und erwachsen der geschädigten Person daraus wesentliche wirtschaftliche Vorteile, sind ihr
+diese bei der Festsetzung der Entschädigung angemessen anzurechnen. *
+3
+
 Die Anrechnung unterbleibt, wenn das Gebäude wegen nachträglicher öffentlich-rechtlicher Baubeschränkung nicht mehr am alten Ort oder in der Nähe aufgebaut werden
 darf oder eine Verlegung im öffentlichen Interesse liegt.
-3
 
 § 25
 
@@ -377,20 +390,23 @@ Kosten ihres Abbruchs übersteigt.
 § 26
 
 Selbstbehalt
-Bei Elementarschaden hat der Eigentümer 10 % des Schadens, mindestens
-aber Fr. 200.– und höchstens Fr. 2000.– je Gebäude und Ereignis, selbst zu tragen.
+Bei Elementarschaden hat der Eigentümer oder die Eigentümerin 10 % des Schadens,
+mindestens aber Fr. 200.– und höchstens Fr. 2000.– je Gebäude und Ereignis, selbst zu
+tragen. *
 1
 
 § 27
 
 Verzinsung
-Entschädigungen über Fr. 10 000.– sind dem Eigentümer in dem Umfang zu verzinsen,
-als er die Wiederaufbaukosten bevorschusst hat, längstens jedoch drei Jahre.
+Entschädigungen über Fr. 10 000.– sind dem Eigentümer oder der Eigentümerin in
+dem Umfang zu verzinsen, als er oder sie die Wiederaufbaukosten bevorschusst hat,
+längstens jedoch drei Jahre. *
 1
+
+2
 
 Massgebend für die Verzinsung ist der Zinssatz für erste Hypotheken der Luzerner
 Kantonalbank.
-2
 
 7 Verfahren im Schadenfall
 § 28
@@ -400,8 +416,9 @@ Wenn die Akten hiefür ausreichen, kann die Direktion die Schadensumme auf Grund
 der Akten festsetzen.
 1
 
-Schadenfälle, welche die Direktion nicht nach Abs. 1 erledigt, überweist sie zur Festsetzung der Schadensumme an die zuständigen Gebäudeschätzer.
 2
+
+Schadenfälle, welche die Direktion nicht nach Absatz 1 erledigt, überweist sie zur Festsetzung der Schadensumme an die zuständige Schätzungsperson. *
 
 § 29
 
@@ -409,22 +426,22 @@ Verwirkung und Kürzung
 Ist der Schaden rechtskräftig ermittelt, so entscheidet die Direktion über die Verwirkung oder Kürzung der Entschädigung.
 1
 
+8
+
+Nr. 750a
+
 § 30
 
 Behebung des Schadens
 Ein Schaden gilt als behoben, wenn das Gebäude oder beschädigte Teile davon wiederhergestellt sind.
 1
 
-8
-
-Nr. 750a
-
 8 Prävention *
 § 31
 
 Beiträge *
 Die Gebäudeversicherung entrichtet Präventionsbeiträge zur Förderung des Feuer- und
-Elementarschadenschutzes in der Höhe von 15 Rappen je 1000 Franken Versicherungswert der Gebäude. *
+Elementarschadenschutzes in der Höhe von 13 Rappen je 1000 Franken Versicherungswert der Gebäude. *
 a. * …
 b. * …
 2
@@ -433,9 +450,28 @@ Feuerschäden versichern, entrichten Präventionsbeiträge zur Förderung des Fe
 sind der Gebäudeversicherung zu bezahlen. *
 1
 
-Die Gebäudeversicherung hat über die Präventionsbeiträge gesondert Rechnung zu
-führen und über deren Einnahmen und Verwendung jährlich Bericht zu erstatten. *
 3
+
+Die Gebäudeversicherung hat über die Präventionsbeiträge gesondert Rechnung zu
+führen. Zu diesem Zweck führt sie zwei Fonds gemäss § 31a. Über die Einnahmen und
+die Verwendung der Mittel aus den beiden Fonds hat die Gebäudeversicherung jährlich
+Bericht zu erstatten. *
+
+§ 31a *
+
+Verwaltung der Fonds
+Die Gebäudeversicherung verwaltet die Präventionsbeiträge im Fonds für Feuer- und
+Elementarschadenschutz im Sinne von § 43a Absätze 1 und 2b GVG sowie im Fonds für
+erweiterte Objektschutzmassnahmen im Sinne von § 43a Absatz 2a GVG.
+1
+
+2
+
+Übersteigt der Saldo des Fonds für erweiterte Objektschutzmassnahmen nach den jährlichen Auszahlungen der Beiträge an Kanton und Gemeinden das Dreifache der jährlichen Einlagen in den Fonds, ist der entsprechende Saldoüberschuss in den allgemeinen
+Fonds für den Feuer- und Elementarschadenschutz zu übertragen.
+3
+
+Reichen in einem Jahr die im Fonds für erweiterte Objektschutzmassnahmen verfügbaren Mittel nicht aus, um die von Kanton und Gemeinden beantragten Beiträge an Massnahmen zum Schutz vor Naturgefahren zu decken, ist eine Beitragszusicherung für künftige Jahre mit einer Aufteilung der Auszahlung auf mehrere Jahre möglich.
 
 § 32
 
@@ -443,16 +479,31 @@ Verwendung der Beiträge *
 Die Verwendung der Präventionsbeiträge richtet sich nach § 43a GVG. *
 a. * …
 b. * …
+1
+
+Nr. 750a
+
+9
+
 c. * …
 d. * …
 e. * …
 2
-Mindestens 30 Prozent der Präventionsbeiträge gemäss § 31 Absatz 1 sind für Massnahmen des Kantons und der Gemeinden zum Schutz vor Naturgefahren zu verwenden.
-Über die Mitfinanzierung einzelner Massnahmen entscheidet die Verwaltungskommission auf Gesuch des Bau-, Umwelt- und Wirtschaftsdepartementes. *
-1
+30 Prozent der Präventionsbeiträge gemäss § 31 Absatz 1 sind für Massnahmen des
+Kantons und der Gemeinden zum Schutz vor Naturgefahren zu verwenden. Über die
+Mitfinanzierung einzelner Massnahmen entscheidet die Verwaltungskommission auf
+Gesuch des Bau-, Umwelt- und Wirtschaftsdepartementes. *
+2a
+
+Fahrzeuge der Feuerwehren für den Strassenrettungsdienst der regionalen Stützpunkte
+sind gemäss § 9c Absatz 2c der Verordnung zum Gesetz über den Feuerschutz vom 16.
+Juni 19953 durch die Präventionsbeiträge mitzufinanzieren. *
+2a(1)
+
+Mit diesem Anteil leistet die Gebäudeversicherung Beiträge im Umfang von mindestens 25 Prozent an die Kostenanteile von Kanton und Gemeinden an Schutz- und Sofortmassnahmen, die das Elementarschadenrisiko von Gebäuden massgeblich reduzieren. *
+3
 
 Die Gebäudeversicherung erlässt ein Reglement über die Verwendung der Präventionsbeiträge. *
-3
 
 9 Schlussbestimmungen *
 § 33
@@ -461,39 +512,33 @@ Aufhebung bisherigen Rechts
 Durch diese Verordnung werden aufgehoben:
 a.
 die Vollziehungsverordnung zum Gesetze über die Brandversicherungsanstalt
-(Brandversicherungsgesetz) vom 17. Juli 1922, vom 8. November 19223;
-1
-
-3
-
-G X 415. Änderung: V XIII 530.
-
-Nr. 750a
+(Brandversicherungsgesetz) vom 17. Juli 1922, vom 8. November 19224;
 b.
-
-die Vollziehungsverordnung zum Brandversicherungsgesetz betreffend die Zusatz-Neuwertversicherung vom 6. März 19634;
-die Verordnung über die Bauversicherung vom 12. Juli 19265;
-der Beschluss betreffend die Auszahlung der Brandentschädigungen vom 8. Oktober 19346;
-das Geschäftsreglement der kantonalen Brandversicherungsanstalt vom 12. Januar
-19247.
-
+die Vollziehungsverordnung zum Brandversicherungsgesetz betreffend die Zusatz-Neuwertversicherung vom 6. März 19635;
 c.
+die Verordnung über die Bauversicherung vom 12. Juli 19266;
 d.
+der Beschluss betreffend die Auszahlung der Brandentschädigungen vom 8. Oktober 19347;
 e.
+das Geschäftsreglement der kantonalen Brandversicherungsanstalt vom 12. Januar
+19248.
+1
 
 § 34
 1
 
+3
 4
 5
 6
 7
-
-9
+8
 
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1977 in Kraft. Sie ist zu veröffentlichen.
 
+SRL Nr. 740a
+G X 415. Änderung: V XIII 530.
 V XVI 630
 V X 259
 V XI 190. Änderung: V XVIII 325.
@@ -511,13 +556,35 @@ Erlass
 § 1 Abs. 3
 § 1 Abs. 3
 § 1 Abs. 4
+§ 3 Abs. 1, a.
+§ 3 Abs. 1, a.
+§ 3 Abs. 1, b.
+§ 5 Abs. 2
+§ 5 Abs. 4
+§ 5 Abs. 5
+§ 5 Abs. 5
 § 5 Abs. 5
 § 5a
+§ 5a
+§ 5a Abs. 1
+§ 5a Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 3
+§ 12 Abs. 1
+§ 12 Abs. 1
 § 12 Abs. 2
+§ 12 Abs. 2
+§ 12 Abs. 2
+§ 14 Abs. 2
+§ 14 Abs. 2
+§ 15 Abs. 1
+§ 16 Abs. 1
+§ 16 Abs. 1
 § 17
 § 17
 § 17 Abs. 1
 § 17 Abs. 2
+§ 17 Abs. 3
 § 17 Abs. 3
 § 17 Abs. 3
 § 17 Abs. 3
@@ -529,6 +596,7 @@ Erlass
 § 18 Abs. 2, b.
 § 18 Abs. 3
 § 18 Abs. 4
+§ 21 Abs. 3
 § 22
 § 22 Abs. 1
 § 22 Abs. 2
@@ -536,25 +604,12 @@ Erlass
 § 22 Abs. 3
 § 22 Abs. 3
 § 22 Abs. 4
-Titel 8
-§ 31
-§ 31 Abs. 1
-§ 31 Abs. 1, a.
-§ 31 Abs. 1, b.
-§ 31 Abs. 2
-§ 31 Abs. 3
-§ 32
-§ 32 Abs. 1
-§ 32 Abs. 1, a.
-§ 32 Abs. 1, b.
-§ 32 Abs. 1, c.
-§ 32 Abs. 1, d.
-§ 32 Abs. 1, e.
-§ 32 Abs. 2
-§ 32 Abs. 3
-Titel 9
-Anhang 1
-Anhang 1
+§ 24 Abs. 1
+§ 24 Abs. 1
+§ 24 Abs. 2
+§ 24 Abs. 2
+§ 26 Abs. 1
+§ 26 Abs. 1
 
 Beschlussdatum
 10.09.1976
@@ -563,9 +618,30 @@ Beschlussdatum
 14.12.2010
 04.09.2018
 14.12.2010
+18.02.2025
+25.11.2025
+18.02.2025
+18.02.2025
+18.02.2025
 11.12.2007
+18.02.2025
+25.11.2025
 04.09.2018
+18.02.2025
+18.02.2025
+25.11.2025
+18.02.2025
+18.02.2025
+18.02.2025
+25.11.2025
 04.09.2018
+18.02.2025
+25.11.2025
+18.02.2025
+25.11.2025
+18.02.2025
+18.02.2025
+25.11.2025
 21.09.2010
 02.11.2022
 02.11.2022
@@ -573,6 +649,7 @@ Beschlussdatum
 21.09.2010
 06.09.2016
 02.11.2022
+25.11.2025
 21.09.2010
 02.11.2022
 04.09.2018
@@ -581,6 +658,7 @@ Beschlussdatum
 04.09.2018
 04.09.2018
 04.09.2018
+18.02.2025
 04.09.2018
 04.09.2018
 04.09.2018
@@ -588,25 +666,12 @@ Beschlussdatum
 04.09.2018
 02.11.2022
 04.09.2018
-17.02.2017
-17.02.2017
-17.02.2017
-17.02.2017
-17.02.2017
-17.02.2017
-17.02.2017
-17.02.2017
-17.02.2017
-17.02.2017
-17.02.2017
-17.02.2017
-17.02.2017
-17.02.2017
-17.02.2017
-17.02.2017
-17.02.2017
-04.09.2018
-02.11.2022
+18.02.2025
+25.11.2025
+18.02.2025
+25.11.2025
+18.02.2025
+25.11.2025
 
 Inkrafttreten
 01.01.1977
@@ -615,9 +680,30 @@ Inkrafttreten
 01.01.2011
 01.01.2019
 01.01.2011
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.01.2008
+01.01.2026
+01.01.2026
 01.01.2019
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.01.2019
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.01.2011
 01.01.2023
 01.01.2023
@@ -625,6 +711,7 @@ Inkrafttreten
 01.01.2011
 01.01.2017
 01.01.2023
+01.01.2026
 01.01.2011
 01.01.2023
 01.01.2019
@@ -633,6 +720,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2026
 01.01.2019
 01.01.2019
 01.01.2019
@@ -640,25 +728,12 @@ Inkrafttreten
 01.01.2019
 01.01.2023
 01.01.2019
-01.03.2017
-01.03.2017
-01.03.2017
-01.03.2017
-01.03.2017
-01.03.2017
-01.03.2017
-01.03.2017
-01.03.2017
-01.03.2017
-01.03.2017
-01.03.2017
-01.03.2017
-01.03.2017
-01.03.2017
-01.03.2017
-01.03.2017
-01.01.2019
-01.01.2023
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Änderung
 Erstfassung
@@ -668,7 +743,28 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 Titel geändert
 Titel geändert
@@ -677,6 +773,7 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -685,6 +782,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 Titel geändert
 geändert
 eingefügt
@@ -693,24 +791,11 @@ eingefügt
 geändert
 eingefügt
 geändert
-Titel geändert
 geändert
-aufgehoben
-aufgehoben
 geändert
-eingefügt
-Titel geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
-eingefügt
-eingefügt
-eingefügt
-Inhalt geändert
+geändert
 
 Fundstelle G
 G 1976 179
@@ -719,9 +804,30 @@ G 2015 189
 G 2010 358
 G 2018-050
 G 2010 358
+G 2025-024
+G 2025-092
+G 2025-024
+G 2025-024
+G 2025-024
 G 2007 445
+G 2025-024
+G 2025-092
 G 2018-050
+G 2025-024
+G 2025-024
+G 2025-092
+G 2025-024
+G 2025-024
+G 2025-024
+G 2025-092
 G 2018-050
+G 2025-024
+G 2025-092
+G 2025-024
+G 2025-092
+G 2025-024
+G 2025-024
+G 2025-092
 G 2010 228
 G 2022-061
 G 2022-061
@@ -729,6 +835,7 @@ G 2022-061
 G 2010 228
 G 2016-41
 G 2022-061
+G 2025-092
 G 2010 228
 G 2022-061
 G 2018-050
@@ -737,6 +844,7 @@ G 2018-050
 G 2018-050
 G 2018-050
 G 2018-050
+G 2025-024
 G 2018-050
 G 2018-050
 G 2018-050
@@ -744,29 +852,168 @@ G 2022-061
 G 2018-050
 G 2022-061
 G 2018-050
-G 2017-042
-G 2017-042
-G 2017-042
-G 2017-042
-G 2017-042
-G 2017-042
-G 2017-042
-G 2017-042
-G 2017-042
-G 2017-042
-G 2017-042
-G 2017-042
-G 2017-042
-G 2017-042
-G 2017-042
-G 2017-042
-G 2017-042
-G 2018-050
-G 2022-061
+G 2025-024
+G 2025-092
+G 2025-024
+G 2025-092
+G 2025-024
+G 2025-092
 
 Nr. 750a
+Element
+§ 27 Abs. 1
+§ 28 Abs. 2
+§ 28 Abs. 2
+Titel 8
+§ 31
+§ 31 Abs. 1
+§ 31 Abs. 1
+§ 31 Abs. 1, a.
+§ 31 Abs. 1, b.
+§ 31 Abs. 2
+§ 31 Abs. 3
+§ 31 Abs. 3
+§ 31a
+§ 32
+§ 32 Abs. 1
+§ 32 Abs. 1, a.
+§ 32 Abs. 1, b.
+§ 32 Abs. 1, c.
+§ 32 Abs. 1, d.
+§ 32 Abs. 1, e.
+§ 32 Abs. 2
+§ 32 Abs. 2
+§ 32 Abs. 2a
+§ 32 Abs. 2a(1)
+§ 32 Abs. 3
+Titel 9
+Anhang 1
+Anhang 1
 
 11
+Beschlussdatum
+18.02.2025
+18.02.2025
+25.11.2025
+17.02.2017
+17.02.2017
+17.02.2017
+25.11.2025
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+25.11.2025
+25.11.2025
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+25.11.2025
+18.02.2025
+25.11.2025
+17.02.2017
+17.02.2017
+04.09.2018
+02.11.2022
+
+Inkrafttreten
+01.01.2026
+01.01.2026
+01.01.2026
+01.03.2017
+01.03.2017
+01.03.2017
+01.01.2026
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.01.2026
+01.01.2026
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.01.2026
+01.01.2026
+01.01.2026
+01.03.2017
+01.03.2017
+01.01.2019
+01.01.2023
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+
+Fundstelle G
+G 2025-024
+G 2025-024
+G 2025-092
+G 2017-042
+G 2017-042
+G 2017-042
+G 2025-092
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2025-092
+G 2025-092
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2025-092
+G 2025-024
+G 2025-092
+G 2017-042
+G 2017-042
+G 2018-050
+G 2022-061
+
+12
+
+Nr. 750a
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -820,6 +1067,16 @@ Beschlussdatum
 02.11.2022
 02.11.2022
 02.11.2022
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
 
 Inkrafttreten
 01.01.1977
@@ -872,6 +1129,16 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Erlass
@@ -924,6 +1191,16 @@ Anhang 1
 § 22 Abs. 2
 § 22 Abs. 3
 Anhang 1
+§ 3 Abs. 1, a.
+§ 3 Abs. 1, b.
+§ 5 Abs. 2
+§ 5 Abs. 4
+§ 5 Abs. 5
+§ 5a
+§ 5a Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 3
+§ 12 Abs. 1
 
 Änderung
 Erstfassung
@@ -976,6 +1253,16 @@ aufgehoben
 geändert
 geändert
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 1976 179
@@ -1028,6 +1315,168 @@ G 2022-061
 G 2022-061
 G 2022-061
 G 2022-061
+G 2025-024
+G 2025-024
+G 2025-024
+G 2025-024
+G 2025-024
+G 2025-024
+G 2025-024
+G 2025-024
+G 2025-024
+G 2025-024
+
+Nr. 750a
+Beschlussdatum
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+
+13
+Inkrafttreten
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+Element
+§ 12 Abs. 2
+§ 14 Abs. 2
+§ 15 Abs. 1
+§ 16 Abs. 1
+§ 21 Abs. 3
+§ 24 Abs. 1
+§ 24 Abs. 2
+§ 26 Abs. 1
+§ 27 Abs. 1
+§ 28 Abs. 2
+§ 32 Abs. 2a
+§ 3 Abs. 1, a.
+§ 5 Abs. 5
+§ 5a Abs. 1
+§ 12 Abs. 1
+§ 12 Abs. 2
+§ 14 Abs. 2
+§ 16 Abs. 1
+§ 17 Abs. 3
+§ 24 Abs. 1
+§ 24 Abs. 2
+§ 26 Abs. 1
+§ 28 Abs. 2
+§ 31 Abs. 1
+§ 31 Abs. 3
+§ 31a
+§ 32 Abs. 2
+§ 32 Abs. 2a(1)
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+
+Fundstelle G
+G 2025-024
+G 2025-024
+G 2025-024
+G 2025-024
+G 2025-024
+G 2025-024
+G 2025-024
+G 2025-024
+G 2025-024
+G 2025-024
+G 2025-024
+G 2025-092
+G 2025-092
+G 2025-092
+G 2025-092
+G 2025-092
+G 2025-092
+G 2025-092
+G 2025-092
+G 2025-092
+G 2025-092
+G 2025-092
+G 2025-092
+G 2025-092
+G 2025-092
+G 2025-092
+G 2025-092
+G 2025-092
 
 Nr. 750a-A1
 
