@@ -3,969 +3,575 @@ jurisdiction: "JU"
 number: "651"
 title: "Loi concernant la péréquation financière"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/255857/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258225/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9241"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-651
+Loi concernant la péréquation financière (LPF)[^1]
 
-Loi
-concernant la péréquation financière (LPF)33)
 du 20 octobre 2004
 
 Le Parlement de la République et Canton du Jura,
-vu l'article 126 de la Constitution cantonale1),
+
+vu l'article 126 de la Constitution cantonale[^2],
+
 arrête :
 
-CHAPITRE PREMIER : Champ d'application
-Champ
-d'application
-
-Article premier La présente loi s'applique à la péréquation financière directe
-et à la péréquation financière indirecte.
-
-Cadre
-
-Art. 2 1 La péréquation financière a pour but :
-a) de permettre aux communes de disposer des ressources nécessaires pour
-accomplir leurs tâches sans devoir appliquer une fiscalité trop lourde;
-b) d'atténuer les disparités importantes dans les ressources des communes;
-c) d'instaurer une solidarité entre les communes dans les secteurs d'activité
-où les charges sont partagées entre les communes et l'Etat.
-2
-
-Les mesures de la péréquation financière sont prises dans le cadre des
-moyens financiers disponibles, de l'intérêt général prépondérant de
-l'ensemble du canton et d'une gestion administrative et financière communale
-économe et efficiente.
-CHAPITRE II : Péréquation financière directe
-SECTION 1 : Dispositions générales
-Buts
-
-Art. 3 La péréquation financière directe vise à réduire les disparités de
-ressources entre les communes par :
-a) l'allocation des moyens financiers aux communes ayant le moins de
-ressources;
-b) la compensation des charges structurelles.
-
-1
-
-651
-
-Fonds de
-péréquation
-financière
-
-Art. 4 Un fonds de péréquation financière est créé afin d’atteindre ces
-objectifs.
-SECTION 2 : Péréquation des ressources
-
-Péréquation des
-ressources,
-principe
-
-Art. 5 La péréquation des ressources vise à réduire les disparités de
-ressources entre les communes et à leur assurer une dotation minimale.
-
-Indice des
-ressources
-
-Art. 6 1 L'indice des ressources est égal, pour chaque commune, au rapport
-entre son revenu fiscal harmonisé par habitant et le revenu fiscal harmonisé
-moyen par habitant de l'ensemble des communes, multiplié par 100.
-2 Le revenu fiscal harmonisé équivaut au rendement net des recettes fiscales
-
-ordinaires, divisé par la quotité ordinaire de la commune et multiplié par la
-quotité ordinaire moyenne pondérée de l’ensemble des communes.
-Ecart des
-ressources
-
-Art. 7 L'écart des ressources exprime la différence existant entre l'indice des
-ressources de la commune et l'indice des ressources moyen de l'ensemble
-des communes.
-
-Indice supérieur
-à la moyenne
-
-Art. 8 1 Les communes dont l'indice des ressources est supérieur à la
-moyenne de l'ensemble des communes alimentent le fonds de péréquation
-financière en fonction de leur écart des ressources, d’un coefficient progressif,
-du revenu fiscal harmonisé moyen par habitant de l'ensemble des communes
-et de leur population.
-2
-
-Sur proposition du Service des communes, le Gouvernement fixe
-annuellement, par voie d'arrêté, le coefficient progressif d'alimentation.
-Zone neutre
-
-Art. 9 1 Les communes dont l'indice des ressources est inférieur à la
-moyenne, mais proche de celle-ci, appartiennent à la zone neutre.
-2 Les communes de la zone neutre n'alimentent pas le fonds de péréquation
-
-financière et n’en bénéficient pas.
-3
-
-Sur proposition du Service des communes, le Gouvernement définit
-annuellement, par voie d'arrêté, la zone neutre dans les limites des moyens
-disponibles.
-
-2
-
-651
-
-Indice inférieur à
-la zone neutre
-
-Art. 10 1 Seules les communes dont l'indice des ressources est inférieur à la
-zone neutre bénéficient des prestations du fonds de péréquation financière
-visant à réduire les disparités.
-La réduction des disparités correspond à la différence entre l’indice des
-ressources de la commune et un indice qui tient compte du niveau de la
-dotation minimale, de la limite inférieure de la zone neutre, de la population de
-la commune et du revenu fiscal harmonisé moyen par habitant de l'ensemble
-des communes.
-2
-
-Dotation
-minimale
-
-Art. 11 1 La dotation minimale est une allocation de moyens permettant
-d'atteindre la limite d’indice des ressources que les prestations du fonds de
-péréquation financière assurent à chaque commune.
-2
-
-Sur proposition du Service des communes, le Gouvernement détermine
-annuellement, par voie d'arrêté, la limite d'indice de la dotation minimale.
-Limitation de la
-redistribution
-
-Art. 12 1 Les prestations du fonds de péréquation financière sont dégressives
-pour les communes qui verraient leur quotité générale d’impôt être inférieure
-à la quotité générale moyenne si les prestations leur étaient versées en plein.
-La dégressivité concerne également les communes qui se trouvent audessous de la limite de la dotation minimale.
-2 La réduction ne peut pas aller jusqu'à annuler la prestation reçue.
-3
-
-Sur proposition du Service des communes, le Gouvernement fixe
-annuellement, par voie d'arrêté, la limitation de la redistribution.
-Procédures de
-calcul
-
-Art. 13 Le Gouvernement arrête, par voie d'ordonnance, les procédures de
-calcul relatives à :
-a) l’indice des ressources;
-b) l’alimentation du fonds de péréquation financière;
-c) la réduction des disparités;
-d) la dotation minimale;
-e) la limitation de la redistribution.
-
-3
-
-651
-
-SECTION 3 : Compensation des charges structurelles
-Principe
-
-Art. 14 La compensation des charges structurelles vise à réduire les
-disparités de situations entre communes concernées, soit :
-a) les communes défavorisées en raison de la topographie;
-b) les communes supportant des charges spécifiques liées à leur fonction de
-communes-centres.
-
-Redistribution
-des prestations
-liées à la
-topographie
+# CHAPITRE PREMIER : Champ d'application
 
-Art. 15 1 Les communes dont la charge structurelle liée à la topographie
-dépasse la limite retenue reçoivent une aide proportionnelle au nombre
-d’habitants et à l'écart par rapport à cette limite.
-2 La
+###### Article premier Champ d'application
 
-limite donnant droit aux prestations et le montant total à répartir sont
-définis annuellement par arrêté du Gouvernement sur proposition du Service
-des communes.
-Critères
-
-Art. 16 Le critère des charges structurelles liées à la topographie se fonde
-sur :
-a) la surface par habitant;
-b) la charge de déneigement.
-
-Surface
+La présente loi s'applique à la péréquation financière directe et à la péréquation financière indirecte.
 
-Art. 17 La surface déterminante correspond à la mesure de l'Office fédéral de
-la statistique.
+###### Art. 2 Cadre
 
-Charges de
-déneigement
+<sup>1</sup> La péréquation financière a pour but :
 
-Art. 18 La compensation des charges de déneigement intervient grâce à la
-répartition annuelle d'un montant forfaitaire, proportionnellement à la
-population des communes dont l'altitude est égale ou dépasse 800 mètres.
+- a) de permettre aux communes de disposer des ressources nécessaires pour accomplir leurs tâches sans devoir appliquer une fiscalité trop lourde;
+- b) d'atténuer les disparités importantes dans les ressources des communes;
+- c) d'instaurer une solidarité entre les communes dans les secteurs d'activité où les charges sont partagées entre les communes et l'Etat.
 
-Charge nette de
-commune-centre
-
-Art. 19 1 Les communes de Delémont et de Porrentruy bénéficient d’une
-compensation des charges de commune-centre.
-2
-
-La compensation des charges de commune-centre est supportée, d'une
-part, par les communes de la couronne urbaine, et, d’autre part, par les autres
-communes du district en fonction de leur éloignement de la commune-centre.
-Les communes concernées sont consultées sur les modifications des critères
-liés à la compensation des charges de commune-centre.
-
-4
-
-651
-
-3 Le Gouvernement détermine, par voie d'ordonnance, les charges qu'il y a
-
-lieu de compenser et les communes qui font partie de la couronne urbaine. Si
-les circonstances le justifient, il peut sortir une commune périphérique du
-district et l'intégrer dans les calculs au district voisin.
-Calcul des
-montants,
-évaluation
-
-Art. 20 1 Le Gouvernement détermine périodiquement, par voie d'arrêté, la
-pondération du critère de l’éloignement en vue du calcul des montants à
-répartir.
-2 Sur proposition du Service des communes, le Gouvernement arrête chaque
-
-année les montants à répartir.
-3 Le Service des communes gère la problématique des charges structurelles
-
-et évalue régulièrement le degré de réalisation des objectifs.
-SECTION 4 : Fonds de péréquation financière
-Alimentation
-
-Art. 21 1 Le fonds de péréquation financière est alimenté par l'Etat et les
-communes dont l'indice des ressources est supérieur à la moyenne de
-l'ensemble des communes.
-2
-
-Sur proposition du Service des communes, le Gouvernement définit
-annuellement, par voie d'arrêté, les contributions de l'Etat et des communes.
-3
-
-La contribution de l'Etat tient compte des besoins futurs du fonds de
-péréquation financière, de la politique de fusion de communes et de la
-situation des finances cantonales et communales.28)
-Allocations
-
-Art. 22 Sur proposition du Service des communes, le Gouvernement fixe
-annuellement, par voie d'arrêté, dans les limites des disponibilités, le montant
-des allocations à charge du fonds de péréquation financière.
-
-Gestion et
-fonctionnement
-
-Art. 23 1 Le Gouvernement gère le fonds de péréquation financière.
-2 Il en détermine les règles de fonctionnement par voie d'ordonnance.
+<sup>2</sup> Les mesures de la péréquation financière sont prises dans le cadre des moyens financiers disponibles, de l'intérêt général prépondérant de l'ensemble du canton et d'une gestion administrative et financière communale économe et efficiente.
 
-Commission
+# CHAPITRE II : Péréquation financière directe
 
-Art. 24 1 Une commission du fonds de péréquation financière est créée.
+## SECTION 1 : Dispositions générales
 
-5
+###### Art. 3 Buts
 
-651
+La péréquation financière directe vise à réduire les disparités de ressources entre les communes par :
 
-2 Elle donne son préavis sur les propositions du Service des communes à
+- a) l'allocation des moyens financiers aux communes ayant le moins de ressources;
+- b) la compensation des charges structurelles.
 
-l'intention du Gouvernement relatives aux paramètres et aux montants de la
-péréquation financière directe et indirecte.
-3 Elle se détermine sur les propositions émises par le Service des communes
+###### Art. 4 Fonds de péréquation financière
 
-en application de l'article 27, alinéa 3.
-4 La commission est composée de neuf membres, dont quatre sont désignés
+Un fonds de péréquation financière est créé afin d’atteindre ces objectifs.
 
-par le Parlement et quatre par le Gouvernement en tant que représentants
-des communes. La commission est présidée par le chef du département
-auquel est rattaché le Service des communes.
-5 Le Gouvernement définit, par voie de règlement, le fonctionnement de la
+## SECTION 2 : Péréquation des ressources
 
-commission.
-SECTION 5 : Fonds de soutien stratégique
-Constitution
+###### Art. 5 Péréquation des ressources, principe
 
-Art. 25 1 Un fonds de soutien stratégique est institué.
-2 Il est alimenté par le fonds de péréquation financière.
+La péréquation des ressources vise à réduire les disparités de ressources entre les communes et à leur assurer une dotation minimale.
 
-Objectifs
+###### Art. 6 Indice des ressources
 
-Art. 26 Le fonds de soutien stratégique a pour but :
-a)
+<sup>1</sup> L'indice des ressources est égal, pour chaque commune, au rapport entre son revenu fiscal harmonisé par habitant et le revenu fiscal harmonisé moyen par habitant de l'ensemble des communes, multiplié par 100.
 
-d'offrir un soutien financier conditionnel aux communes confrontées à
-des événements extraordinaires et à effets durables qui compromettent
-gravement leur équilibre financier;
-b)
-de faciliter la transition entre l’ancien et le nouveau système de
-péréquation financière, en offrant une aide financière aux communes
-possédant un indice des ressources inférieur à la moyenne et répondant
-aux conditions fixées dans les dispositions transitoires de la présente loi;
-c)29) de compenser, en faveur des communes fusionnées et pendant deux
-années consécutives après l'entrée en force de la fusion, les éventuelles
-pertes liées à la péréquation financière directe.
-Fonctionnement
-et gestion
+<sup>2</sup> Le revenu fiscal harmonisé équivaut au rendement net des recettes fiscales ordinaires, divisé par la quotité ordinaire de la commune et multiplié par la quotité ordinaire moyenne pondérée de l’ensemble des communes.
 
-Art. 27 1 Le Gouvernement détermine, par voie d’ordonnance, les règles de
-fonctionnement du fonds de soutien stratégique.
-Il subordonne l’octroi d’allocations du fonds à certaines conditions,
-notamment en ce qui concerne l’assainissement de la situation financière de
-la commune ou la mise en œuvre d’un projet de fusion.
-2
+###### Art. 7 Ecart des ressources
 
-6
+L'écart des ressources exprime la différence existant entre l'indice des ressources de la commune et l'indice des ressources moyen de l'ensemble des communes.
 
-651
+###### Art. 8 Indice supérieur à la moyenne
 
-3
+<sup>1</sup> Les communes dont l'indice des ressources est supérieur à la moyenne de l'ensemble des communes alimentent le fonds de péréquation financière en fonction de leur écart des ressources, d’un coefficient progressif, du revenu fiscal harmonisé moyen par habitant de l'ensemble des communes et de leur population.
 
-Il gère le fonds de soutien stratégique et fixe chaque année, par voie
-d'arrêté, les versements de prestations sur proposition du Service des
-communes.
-Contrôle des
-objectifs
+<sup>2</sup> Sur proposition du Service des communes, le Gouvernement fixe annuellement, par voie d'arrêté, le coefficient progressif d'alimentation.
 
-Art. 28 Le Service des communes évalue régulièrement le degré de
-réalisation des objectifs et en rapporte au Gouvernement.
-CHAPITRE III : Péréquation financière indirecte
+###### Art. 9 Zone neutre
 
-Objectifs
+<sup>1</sup> Les communes dont l'indice des ressources est inférieur à la moyenne, mais proche de celle-ci, appartiennent à la zone neutre.
 
-Art. 29 Le système de péréquation financière indirecte a pour principaux
-objectifs :
-a) la simplicité et l'unification des procédures de calcul;
-b) la mise en commun des efforts des communes et de l'Etat dans les
-secteurs d'activité qui le justifient.
+<sup>2</sup> Les communes de la zone neutre n'alimentent pas le fonds de péréquation financière et n’en bénéficient pas.
 
-Domaines et clés
-de répartition
+<sup>3</sup> Sur proposition du Service des communes, le Gouvernement définit annuellement, par voie d'arrêté, la zone neutre dans les limites des moyens disponibles.
 
-Art. 3027) La péréquation financière indirecte régit la répartition des charges
-entre l’Etat et les communes dans les domaines et selon les clés suivants :
-Domaine
+###### Art. 10 Indice inférieur à la zone neutre
 
-Etat
-%
+<sup>1</sup> Seules les communes dont l'indice des ressources est inférieur à la zone neutre bénéficient des prestations du fonds de péréquation financière visant à réduire les disparités.
 
-Communes
-%
+<sup>2</sup> La réduction des disparités correspond à la différence entre l’indice des ressources de la commune et un indice qui tient compte du niveau de la dotation minimale, de la limite inférieure de la zone neutre, de la population de la commune et du revenu fiscal harmonisé moyen par habitant de l'ensemble des communes.
 
-1.
-1.1.
+###### Art. 11 Dotation minimale
 
-Action sociale
-Service dentaire scolaire25)
+<sup>1</sup> La dotation minimale est une allocation de moyens permettant d'atteindre la limite d’indice des ressources que les prestations du fonds de péréquation financière assurent à chaque commune.
 
-72
-50
+<sup>2</sup> Sur proposition du Service des communes, le Gouvernement détermine annuellement, par voie d'arrêté, la limite d'indice de la dotation minimale.
 
-28
-50
+###### Art. 12 Limitation de la redistribution
 
-2.
+<sup>1</sup> Les prestations du fonds de péréquation financière sont dégressives pour les communes qui verraient leur quotité générale d’impôt être inférieure à la quotité générale moyenne si les prestations leur étaient versées en plein. La dégressivité concerne également les communes qui se trouvent au-dessous de la limite de la dotation minimale.
 
-Assurances sociales
+<sup>2</sup> La réduction ne peut pas aller jusqu'à annuler la prestation reçue.
 
-67,5
+<sup>3</sup> Sur proposition du Service des communes, le Gouvernement fixe annuellement, par voie d'arrêté, la limitation de la redistribution.
 
-32,5
+###### Art. 13 Procédures de calcul
 
-3.
+Le Gouvernement arrête, par voie d'ordonnance, les procédures de calcul relatives à :
 
-Allocations familiales dans
-l'agriculture après couverture
-par les contributions de
-l'agriculture
+- a) l’indice des ressources;
+- b) l’alimentation du fonds de péréquation financière;
+- c) la réduction des disparités;
+- d) la dotation minimale;
+- e) la limitation de la redistribution.
 
-100
+## SECTION 3 : Compensation des charges structurelles
 
-0
+###### Art. 14 Principe
 
-4.
+La compensation des charges structurelles vise à réduire les disparités de situations entre communes concernées, soit :
 
-Santé
+- a) les communes défavorisées en raison de la topographie;
+- b) les communes supportant des charges spécifiques liées à leur fonction de communes-centres.
 
-100
+###### Art. 15 Redistribution des prestations liées à la topographie
 
-0
+<sup>1</sup> Les communes dont la charge structurelle liée à la topographie dépasse la limite retenue reçoivent une aide proportionnelle au nombre d’habitants et à l'écart par rapport à cette limite.
 
-5.
+<sup>2</sup> La limite donnant droit aux prestations et le montant total à répartir sont définis annuellement par arrêté du Gouvernement sur proposition du Service des communes.
 
-Enseignement (dépenses dites
-générales selon les articles
-152 et 153 de la loi scolaire2)
-et frais d’exploitation et
-dépenses d’investissement des
-institutions selon l’article 40
-de la loi scolaire)24)
+###### Art. 16 Critères
 
-36,5
+Le critère des charges structurelles liées à la topographie se fonde sur :
 
-63,5
+- a) la surface par habitant;
+- b) la charge de déneigement.
 
-Mesures en faveur des
-demandeurs d'emploi
+###### Art. 17 Surface
 
-50
+La surface déterminante correspond à la mesure de l'Office fédéral de la statistique.
 
-50
+###### Art. 18 Charges de déneigement
 
-6.
+La compensation des charges de déneigement intervient grâce à la répartition annuelle d'un montant forfaitaire, proportionnellement à la population des communes dont l'altitude est égale ou dépasse 800 mètres.
 
-7
+###### Art. 19 Charge nette de commune-centre
 
-651
+<sup>1</sup> Les communes de Delémont et de Porrentruy bénéficient d’une compensation des charges de commune-centre.
 
-Critère de
-répartition entre
-communes
+<sup>2</sup> La compensation des charges de commune-centre est supportée, d'une part, par les communes de la couronne urbaine, et, d’autre part, par les autres communes du district en fonction de leur éloignement de la commune-centre. Les communes concernées sont consultées sur les modifications des critères liés à la compensation des charges de commune-centre.
 
-Art. 31 La population résidante conformément aux données du Bureau
-cantonal de la statistique constitue le critère de répartition de l'ensemble des
-charges appartenant au système de péréquation financière indirecte entre les
-communes.
-CHAPITRE IV : Décompte et versements
+<sup>3</sup> Le Gouvernement détermine, par voie d'ordonnance, les charges qu'il y a lieu de compenser et les communes qui font partie de la couronne urbaine. Si les circonstances le justifient, il peut sortir une commune périphérique du district et l'intégrer dans les calculs au district voisin.
 
-Part des
-communes et
-modalités de
-paiement
+###### Art. 20 Calcul des montants, évaluation
 
-Art. 32 Le Gouvernement détermine annuellement, par voie d'arrêté, les
-parts des charges dévolues aux communes et les modalités de paiement.
+<sup>1</sup> Le Gouvernement détermine périodiquement, par voie d'arrêté, la pondération du critère de l’éloignement en vue du calcul des montants à répartir.
 
-Base de calcul
+<sup>2</sup> Sur proposition du Service des communes, le Gouvernement arrête chaque année les montants à répartir.
 
-Art. 33 1 L'indice des ressources et les calculs de la péréquation financière
-indirecte sont déterminés en prenant en considération les éléments de
-chaque commune arrêtés pour l'année la plus proche de l'année durant
-laquelle le décompte est effectué.
-2 Pour la population, il est tenu compte pour chaque commune de la dernière
+<sup>3</sup> Le Service des communes gère la problématique des charges structurelles et évalue régulièrement le degré de réalisation des objectifs.
 
-population résidante au 31 décembre, conformément aux données du Bureau
-cantonal de la statistique.
-Décompte
+## SECTION 4 : Fonds de péréquation financière
 
-Art. 34 Les contributions des communes au fonds de péréquation financière
-et la redistribution des ressources aux communes bénéficiaires font l’objet
-d’un seul décompte.
+###### Art. 21 Alimentation
 
-Publication
+<sup>1</sup> Le fonds de péréquation financière est alimenté par l'Etat et les communes dont l'indice des ressources est supérieur à la moyenne de l'ensemble des communes.
 
-Art. 35 Les prestations octroyées aux communes sont publiées dans le
-Journal officiel.
-CHAPITRE V : Dispositions transitoires et finales
-SECTION 1 : Fonds d'aide aux fusions
+<sup>2</sup> Sur proposition du Service des communes, le Gouvernement définit annuellement, par voie d'arrêté, les contributions de l'Etat et des communes.
 
-Constitution
+<sup>3</sup> La contribution de l'Etat tient compte des besoins futurs du fonds de péréquation financière, de la politique de fusion de communes et de la situation des finances cantonales et communales.[^3]
 
-Art. 36 1 Dès l'année d'entrée en vigueur de la présente loi, et pour les trois
-premières années, un montant de 1 million de francs est affecté annuellement
-au fonds d'aide aux fusions (art. 10 du décret sur la fusion de communes 3))
-par le fonds de péréquation financière. Dès la quatrième année, l'alimentation
-passe à 0,5 million de francs jusqu'à ce que l'alimentation totale du fonds
-d'aide aux fusions atteigne 13 millions de francs.34)
+###### Art. 22 Allocations
 
-8
+Sur proposition du Service des communes, le Gouvernement fixe annuellement, par voie d'arrêté, dans les limites des disponibilités, le montant des allocations à charge du fonds de péréquation financière.
 
-651
+###### Art. 23 Gestion et fonctionnement
 
-2
+<sup>1</sup> Le Gouvernement gère le fonds de péréquation financière.
 
-Si les besoins dépassent temporairement la fortune du fonds d'aide aux
-fusions, le Gouvernement procède à une avance, conformément à l'article 35,
-alinéa 4, de la loi sur les finances cantonales4). Les futures recettes affectées
-au fonds d'aide aux fusions servent prioritairement à rembourser les
-éventuelles avances effectuées.
-Renvoi
+<sup>2</sup> Il en détermine les règles de fonctionnement par voie d'ordonnance.
 
-Art. 37 1 La loi sur les communes5) et le décret sur la fusion de communes3)
-règlent l’utilisation et la gestion du fonds d’aide aux fusions.
-2 Le Service des communes évalue régulièrement le degré de réalisation des
+###### Art. 24 Commission
 
-objectifs et en rapporte au Gouvernement.
-SECTION 2 : Aide de transition
-Conditions
+<sup>1</sup> Une commission du fonds de péréquation financière est créée.
 
-Art. 38 1 L’aide de transition à charge du fonds de soutien stratégique est
-accordée pendant cinq ans dès l'entrée en vigueur de la présente loi.
-2
+<sup>2</sup> Elle donne son préavis sur les propositions du Service des communes à l'intention du Gouvernement relatives aux paramètres et aux montants de la péréquation financière directe et indirecte.
 
-Elle est accordée aux communes possédant un indice des ressources
-inférieur à la moyenne et dont les contribuables devraient supporter une
-charge supplémentaire qui dépasse 1,5 dixième de quotité ordinaire. Il est
-tenu compte de la charge fiscale globale supportée par le contribuable.
-3 Les
+<sup>3</sup> Elle se détermine sur les propositions émises par le Service des communes en application de l'article 27, alinéa 3.
 
-prestations du fonds de soutien stratégique liées à la transition sont
-linéairement dégressives.
-SECTION 3 : Evaluation
-Evaluation du
-système
+<sup>4</sup> La commission est composée de neuf membres, dont quatre sont désignés par le Parlement et quatre par le Gouvernement en tant que représentants des communes. La commission est présidée par le chef du département auquel est rattaché le Service des communes.
 
-Art. 39 1 Après trois ans d'exercice du nouveau système de péréquation
-financière, le Gouvernement procède à une évaluation en se basant sur les
-travaux d’un comité de suivi composé de représentants de l’Etat et des
-communes.
-2 Il
+<sup>5</sup> Le Gouvernement définit, par voie de règlement, le fonctionnement de la commission.
 
-fait part, dans l’année qui suit, de ses conclusions au Parlement et lui
-propose, le cas échéant, les adaptations nécessaires.
+## SECTION 5 : Fonds de soutien stratégique
 
-9
+###### Art. 25 Constitution
 
-651
+<sup>1</sup> Un fonds de soutien stratégique est institué.
 
-SECTION 4 : Autres dispositions transitoires et finales
-Ancien droit
+<sup>2</sup> Il est alimenté par le fonds de péréquation financière.
 
-Art. 40 1 Les dispositions contraires de péréquation financière directe ou
-indirecte et de répartition des charges contenues dans d’autres textes
-législatifs antérieurs à l'entrée en vigueur de la présente loi ne sont plus
-applicables.
-2 Dans le calcul du montant des subventions cantonales aux communes ou
+###### Art. 26 Objectifs
 
-aux syndicats de communes, l'indice des ressources au sens de la présente
-loi s'applique en lieu et place de la capacité contributive et de la capacité
-économique et financière. Au surplus, les dispositions spéciales relatives à
-ces subventions, notamment les critères autres que la capacité contributive et
-la capacité économique et financière, ne sont pas touchées par la présente
-loi.
-Dissolution de
-fonds
+Le fonds de soutien stratégique a pour but :
 
-Art. 41 1 Le fonds de péréquation financière reprend les avoirs du fonds de
-compensation financière qui est dissous.
-2 Le fonds de soutien stratégique reprend les avoirs du fonds de secours aux
+- a) d'offrir un soutien financier conditionnel aux communes confrontées à des événements extraordinaires et à effets durables qui compromettent gravement leur équilibre financier;
+- b) de faciliter la transition entre l’ancien et le nouveau système de péréquation financière, en offrant une aide financière aux communes possédant un indice des ressources inférieur à la moyenne et répondant aux conditions fixées dans les dispositions transitoires de la présente loi;
 
-communes et du fonds spécial de compensation financière qui sont dissous.
-Quotités
-recommandées
+c)[^4] de compenser, en faveur des communes fusionnées et pendant deux années consécutives après l'entrée en force de la fusion, les éventuelles pertes liées à la péréquation financière directe.
 
-Art. 42 1 Afin d'assurer le passage au nouveau système de péréquation
-financière dans les meilleures conditions possibles, le Gouvernement établit
-une liste des quotités communales recommandées pour l'année d'entrée en
-vigueur de la présente loi.
-2
+###### Art. 27 Fonctionnement et gestion
 
-Les quotités communales d'impôt recommandées sont portées à la
-connaissance des autorités législative et exécutive communales appelées à
-déterminer la quotité communale d'impôt applicable au budget de la première
-année du nouveau régime de péréquation.
-3 Les
+<sup>1</sup> Le Gouvernement détermine, par voie d’ordonnance, les règles de fonctionnement du fonds de soutien stratégique.
 
-alinéas qui précèdent s'appliquent par analogie aux taux des impôts
-ecclésiastiques.
-Régime
-transitoire
+<sup>2</sup> Il subordonne l’octroi d’allocations du fonds à certaines conditions, notamment en ce qui concerne l’assainissement de la situation financière de la commune ou la mise en œuvre d’un projet de fusion.
 
-Art. 42a26) 1 Sauf disposition légale contraire, les charges relatives aux
-années précédant l'entrée en vigueur d'une modification de la présente loi
-sont réparties entre l'Etat et les communes selon l'ancien droit.
-2
+<sup>3</sup> Il gère le fonds de soutien stratégique et fixe chaque année, par voie d'arrêté, les versements de prestations sur proposition du Service des communes.
 
-L'article 26, lettre c, prend effet au 1er janvier 2009 et s'applique en
-particulier aux communes pour lesquelles la fusion est devenue effective à
-cette date.29)
+###### Art. 28 Contrôle des objectifs
 
-10
+Le Service des communes évalue régulièrement le degré de réalisation des objectifs et en rapporte au Gouvernement.
 
-651
+# CHAPITRE III : Péréquation financière indirecte
 
-Domaines et clés
-de répartition
-utilisés pour les
-paiements 2008
+###### Art. 29 Objectifs
 
-Art. 42b26) La péréquation financière indirecte régit la répartition des charges
-entre l’Etat et les communes dans les domaines et selon les clés
-suivants pour les paiements 2008 :
-Domaine
+Le système de péréquation financière indirecte a pour principaux objectifs :
 
-Etat
-%
+- a) la simplicité et l'unification des procédures de calcul;
+- b) la mise en commun des efforts des communes et de l'Etat dans les secteurs d'activité qui le justifient.
 
-Communes
-%
+###### Art. 30[^5] Domaines et clés de répartition
 
-1.
-1.1
+La péréquation financière indirecte régit la répartition des charges entre l’Etat et les communes dans les domaines et selon les clés suivants :
 
-Action sociale
-Service dentaire scolaire25)
+| Domaine | Etat<br>% | Communes<br>% |  |
+|---|---|---|---|
+| 1. | Action sociale | 72 | 28 |
+| 1.1. | Service dentaire scolaire25) | 50 | 50 |
+| 2. | Assurances sociales | 67,5 | 32,5 |
+| 3. | Allocations familiales dans l'agriculture après couverture par les contributions de l'agriculture | 100 | 0 |
+| 4. | Santé | 100 | 0 |
+| 5. | Enseignement (dépenses dites générales selon les articles 152 et 153 de la loi scolaire2) et frais d’exploitation et dépenses d’investissement des institutions selon l’article 40 de la loi scolaire)24) | 36,5 | 63,5 |
+| 6. | Mesures en faveur des demandeurs d'emploi | 50 | 50 |
 
-62
-50
+###### Art. 31 Critère de répartition entre communes
 
-38
-50
+La population résidante conformément aux données du Bureau cantonal de la statistique constitue le critère de répartition de l'ensemble des charges appartenant au système de péréquation financière indirecte entre les communes.
 
-2.
+# CHAPITRE IV : Décompte et versements
 
-Assurances sociales
+###### Art. 32 Part des communes et modalités de paiement
 
-66,66 (deux tiers)
+Le Gouvernement détermine annuellement, par voie d'arrêté, les parts des charges dévolues aux communes et les modalités de paiement.
 
-33,33 (un tiers)
+###### Art. 33 Base de calcul
 
-3.
+<sup>1</sup> L'indice des ressources et les calculs de la péréquation financière indirecte sont déterminés en prenant en considération les éléments de chaque commune arrêtés pour l'année la plus proche de l'année durant laquelle le décompte est effectué.
 
-Allocations familiales dans
-l'agriculture après couverture
-par les contributions de
-l'agriculture
+<sup>2</sup> Pour la population, il est tenu compte pour chaque commune de la dernière population résidante au 31 décembre, conformément aux données du Bureau cantonal de la statistique.
 
-100
+###### Art. 34 Décompte
 
-0
+Les contributions des communes au fonds de péréquation financière et la redistribution des ressources aux communes bénéficiaires font l’objet d’un seul décompte.
 
-4.
+###### Art. 35 Publication
 
-Santé
+Les prestations octroyées aux communes sont publiées dans le Journal officiel.
 
-100
+# CHAPITRE V : Dispositions transitoires et finales
 
-0
+## SECTION 1 : Fonds d'aide aux fusions
 
-5.
+###### Art. 36 Constitution
 
-Enseignement (dépenses dites
-générales selon les articles
-152 et 153 de la loi scolaire2)
-et frais d’exploitation et
-dépenses d’investissement des
-institutions selon l’article 40
-de la loi scolaire)24)
+<sup>1</sup> Dès l'année d'entrée en vigueur de la présente loi, et pour les trois premières années, un montant de 1 million de francs est affecté annuellement au fonds d'aide aux fusions (art. 10 du décret sur la fusion de communes[^6]) par le fonds de péréquation financière. Dès la quatrième année, l'alimentation passe à 0,5 million de francs jusqu'à ce que l'alimentation totale du fonds d'aide aux fusions atteigne 13 millions de francs.[^7]
 
-36,5
+<sup>2</sup> Si les besoins dépassent temporairement la fortune du fonds d'aide aux fusions, le Gouvernement procède à une avance, conformément à l'article 35, alinéa 4, de la loi sur les finances cantonales[^8]. Les futures recettes affectées au fonds d'aide aux fusions servent prioritairement à rembourser les éventuelles avances effectuées.
 
-63,5
+###### Art. 37 Renvoi
 
-Mesures en faveur des
-demandeurs d'emploi
+<sup>1</sup> La loi sur les communes[^9] et le décret sur la fusion de communes[^6] règlent l’utilisation et la gestion du fonds d’aide aux fusions.
 
-50
+<sup>2</sup> Le Service des communes évalue régulièrement le degré de réalisation des objectifs et en rapporte au Gouvernement.
 
-50
+## SECTION 2 : Aide de transition
 
-6.
+###### Art. 38 Conditions
 
-Domaines et clés
-de répartition
-utilisés pour les
-paiements 2009
-et 2010
+<sup>1</sup> L’aide de transition à charge du fonds de soutien stratégique est accordée pendant cinq ans dès l'entrée en vigueur de la présente loi.
 
-Art. 42c26) La péréquation financière indirecte régit la répartition des charges
-entre l’Etat et les communes dans les domaines et selon les clés
-suivants pour les paiements 2009 et 2010 :
-Domaine
+<sup>2</sup> Elle est accordée aux communes possédant un indice des ressources inférieur à la moyenne et dont les contribuables devraient supporter une charge supplémentaire qui dépasse 1,5 dixième de quotité ordinaire. Il est tenu compte de la charge fiscale globale supportée par le contribuable.
 
-Etat
-%
+<sup>3</sup> Les prestations du fonds de soutien stratégique liées à la transition sont linéairement dégressives.
 
-Communes
-%
+## SECTION 3 : Evaluation
 
-1.
-1.1
+###### Art. 39 Evaluation du système
 
-Action sociale
-Service dentaire scolaire25)
+<sup>1</sup> Après trois ans d'exercice du nouveau système de péréquation financière, le Gouvernement procède à une évaluation en se basant sur les travaux d’un comité de suivi composé de représentants de l’Etat et des communes.
 
-72
-50
+<sup>2</sup> Il fait part, dans l’année qui suit, de ses conclusions au Parlement et lui propose, le cas échéant, les adaptations nécessaires.
 
-28
-50
+## SECTION 4 : Autres dispositions transitoires et finales
 
-2.
+###### Art. 40 Ancien droit
 
-Assurances sociales
+<sup>1</sup> Les dispositions contraires de péréquation financière directe ou indirecte et de répartition des charges contenues dans d’autres textes législatifs antérieurs à l'entrée en vigueur de la présente loi ne sont plus applicables.
 
-67,5
+<sup>2</sup> Dans le calcul du montant des subventions cantonales aux communes ou aux syndicats de communes, l'indice des ressources au sens de la présente loi s'applique en lieu et place de la capacité contributive et de la capacité économique et financière. Au surplus, les dispositions spéciales relatives à ces subventions, notamment les critères autres que la capacité contributive et la capacité économique et financière, ne sont pas touchées par la présente loi.
 
-32,5
+###### Art. 41 Dissolution de fonds
 
-3.
+<sup>1</sup> Le fonds de péréquation financière reprend les avoirs du fonds de compensation financière qui est dissous.
 
-Allocations familiales dans
-l'agriculture après couverture
-par les contributions de
-l'agriculture
+<sup>2</sup> Le fonds de soutien stratégique reprend les avoirs du fonds de secours aux communes et du fonds spécial de compensation financière qui sont dissous.
 
-100
+###### Art. 42 Quotités recommandées
 
-0
+<sup>1</sup> Afin d'assurer le passage au nouveau système de péréquation financière dans les meilleures conditions possibles, le Gouvernement établit une liste des quotités communales recommandées pour l'année d'entrée en vigueur de la présente loi.
 
-11
+<sup>2</sup> Les quotités communales d'impôt recommandées sont portées à la connaissance des autorités législative et exécutive communales appelées à déterminer la quotité communale d'impôt applicable au budget de la première année du nouveau régime de péréquation.
 
-651
-4.
+<sup>3</sup> Les alinéas qui précèdent s'appliquent par analogie aux taux des impôts ecclésiastiques.
 
-Santé
+###### Art. 42a[^10] Régime transitoire
 
-100
+<sup>1</sup> Sauf disposition légale contraire, les charges relatives aux années précédant l'entrée en vigueur d'une modification de la présente loi sont réparties entre l'Etat et les communes selon l'ancien droit.
 
-0
+<sup>2</sup> L'article 26, lettre c, prend effet au 1er janvier 2009 et s'applique en particulier aux communes pour lesquelles la fusion est devenue effective à cette date.[^4]
 
-5.
+###### Art. 42b[^10] Domaines et clés de répartition utilisés pour les paiements 2008
 
-Enseignement (dépenses dites
-générales selon les articles
-152 et 153 de la loi scolaire2)
-et frais d’exploitation et
-dépenses d’investissement des
-institutions selon l’article 40
-de la loi scolaire)24)
+La péréquation financière indirecte régit la répartition des charges entre l’Etat et les communes dans les domaines et selon les clés suivants pour les paiements 2008 :
 
-36,5
+| Domaine | Etat<br>% | Communes<br>% |  |
+|---|---|---|---|
+| 1. | Action sociale | 62 | 38 |
+| 1.1 | Service dentaire scolaire25) | 50 | 50 |
+| 2. | Assurances sociales | 66,66 (deux tiers) | 33,33 (un tiers) |
+| 3. | Allocations familiales dans l'agriculture après couverture par les contributions de l'agriculture | 100 | 0 |
+| 4. | Santé | 100 | 0 |
+| 5. | Enseignement (dépenses dites générales selon les articles 152 et 153 de la loi scolaire2) et frais d’exploitation et dépenses d’investissement des institutions selon l’article 40 de la loi scolaire)24) | 36,5 | 63,5 |
+| 6. | Mesures en faveur des demandeurs d'emploi | 50 | 50 |
 
-63,5
+###### Art. 42c[^10] Domaines et clés de répartition utilisés pour les paiements 2009 et 2010
 
-Mesures en faveur des
-demandeurs d'emploi
+La péréquation financière indirecte régit la répartition des charges entre l’Etat et les communes dans les domaines et selon les clés suivants pour les paiements 2009 et 2010 :
 
-50
+| Domaine | Etat<br>% | Communes<br>% |  |
+|---|---|---|---|
+| 1. | Action sociale | 72 | 28 |
+| 1.1 | Service dentaire scolaire25) | 50 | 50 |
+| 2. | Assurances sociales | 67,5 | 32,5 |
+| 3. | Allocations familiales dans l'agriculture après couverture par les contributions de l'agriculture | 100 | 0 |
 
-50
+| 4. | Santé | 100 | 0 |
+|---|---|---|---|
+| 5. | Enseignement (dépenses dites générales selon les articles 152 et 153 de la loi scolaire2) et frais d’exploitation et dépenses d’investissement des institutions selon l’article 40 de la loi scolaire)24) | 36,5 | 63,5 |
+| 6. | Mesures en faveur des demandeurs d'emploi | 50 | 50 |
 
-6.
+###### Art. 42d[^11] Compensation appropriée aux communes (art. 196, al. 1bis, LIFD)
 
-Compensation
-appropriée aux
-communes (art.
-196, al. 1bis,
-LIFD)
+<sup>1</sup> Dès l'entrée en vigueur de la loi fédérale du 28 septembre 2018 relative à la réforme fiscale et au financement de l'AVS (RFFA)[^12], l'Etat alloue aux communes une compensation appropriée au sens de l'article 196, alinéa 1bis, de la loi fédérale sur l'impôt fédéral direct[^13].Cette compensation est allouée jusqu'au terme de l'année 2032.[^14]
 
-Art. 42d30) 1 Dès l'entrée en vigueur de la loi fédérale du 28 septembre 2018
-relative à la réforme fiscale et au financement de l'AVS (RFFA)31), l'Etat alloue
-aux communes une compensation appropriée au sens de l'article 196, alinéa
-1bis, de la loi fédérale sur l'impôt fédéral direct 32).Cette compensation est
-allouée jusqu'au terme de l'année 2032.35)
-2 La compensation correspond aux 40 % du montant résultant de la diminution
+<sup>2</sup> La compensation correspond aux 40 % du montant résultant de la diminution de 83 % à 78,8 % du taux fixé à l'article 196, alinéa 1, de la loi fédérale sur l'impôt fédéral direct[^13].
 
-de 83 % à 78,8 % du taux fixé à l'article 196, alinéa 1, de la loi fédérale sur
-l'impôt fédéral direct32).
-3 Sur proposition du délégué aux affaires communales, le département auquel
+<sup>3</sup> Sur proposition du délégué aux affaires communales, le département auquel celui-ci est rattaché fixe annuellement, par voie d'arrêté, la répartition du montant de la compensation entre les communes proportionnellement aux pertes fiscales attendues par ces dernières dans le cadre de l'imposition des personnes morales, sur la base des acomptes facturés aux personnes morales pour l'année considérée.[^14]
 
-celui-ci est rattaché fixe annuellement, par voie d'arrêté, la répartition du
-montant de la compensation entre les communes proportionnellement aux
-pertes fiscales attendues par ces dernières dans le cadre de l'imposition des
-personnes morales, sur la base des acomptes facturés aux personnes
-morales pour l'année considérée.35)
-Modification du
-droit en vigueur
+###### Art. 42e[^15] Intégration de Moutier a) Fixation du revenu fiscal harmonisé
 
-Art. 43 1 La loi du 20 décembre 1990 sur l'école enfantine, l'école primaire et
-l'école secondaire (loi scolaire)2) est modifiée comme il suit :
+<sup>1</sup> Pour la fixation du revenu fiscal harmonisé des années 2026 et 2027 de la commune municipale de Moutier, le rendement net des recettes fiscales ordinaires des années 2024 et 2025 est calculé sur la base des comptes 2024 et 2025 approuvés par l’organe communal compétent.
+
+<sup>2</sup> Sur proposition du délégué aux affaires communales, le Gouvernement arrête une quotité technique à appliquer aux comptes des années 2024 et 2025, en lieu et place de la quotité ordinaire de la commune municipale de Moutier au sens de l’article 6, alinéa 2.
+
+<sup>3</sup> Le Gouvernement fixe les modalités par voie d’ordonnance si nécessaire.
+
+###### Art. 42f[^15] b) Utilisation du fonds de péréquation financière
+
+<sup>1</sup> Durant les années 2026 à 2031, le fonds de péréquation financière peut être utilisé pour compenser les éventuels effets défavorables occasionnés aux communes en raison de l’intégration de la commune municipale de Moutier dans le système de la péréquation des ressources.
+
+<sup>2</sup> Durant le deuxième semestre de l’année 2028, le Gouvernement effectue un bilan intermédiaire concernant l’utilisation du fonds de péréquation financière.
+
+<sup>3</sup> Le Gouvernement fixe les modalités par voie d’ordonnance.
+
+###### Art. 43 Modification du droit en vigueur
+
+<sup>1</sup> La loi du 20 décembre 1990 sur l'école enfantine, l'école primaire et l'école secondaire (loi scolaire)[^16] est modifiée comme il suit :
+
 Article 153, alinéa 2
-…6)
+
+…[^17]
+
 Article 154, alinéas 1 et 3
-…6)
 
-12
+…[^17]
 
-651
+<sup>2</sup> Le décret du 14 décembre 1994 fixant la répartition des dépenses scolaires[^18] entre les communes est modifié comme il suit :
 
-2 Le décret du 14 décembre 1994 fixant la répartition des dépenses scolaires 7)
-
-entre les communes est modifié comme il suit :
 Article 2
-… 8)
+
+…[^19]
+
 Articles 3, 4, 8 et 9
+
 Abrogés.
-3 Le décret du 6 décembre 1978 concernant le service dentaire scolaire 9) est
 
-modifié comme il suit :
+<sup>3</sup> Le décret du 6 décembre 1978 concernant le service dentaire scolaire[^20] est modifié comme il suit :
+
 Article 19, alinéa 4
-… 8)
-4 La loi du 26 octobre 1978 sur la construction et l'entretien des routes 10) est
 
-modifiée comme il suit :
+…[^19]
+
+<sup>4</sup> La loi du 26 octobre 1978 sur la construction et l'entretien des routes[^21] est modifiée comme il suit :
+
 Article 39, alinéa 4
-…6)
-5 La loi sanitaire du 14 décembre 1990 11) est modifiée comme il suit :
+
+…[^17]
+
+<sup>5</sup> La loi sanitaire du 14 décembre 1990[^22] est modifiée comme il suit :
 
 Article 13, lettre a
-…6)
+
+…[^17]
+
 Article 39, lettre a
-…6)
+
+…[^17]
+
 Article 64, alinéa 8
-…6)
+
+…[^17]
+
 Article 65, alinéa 6
+
 Abrogé
+
 Article 68
-…6)
-6 La loi sur les hôpitaux du 22 juin 1994 12) est modifiée comme il suit :
+
+…[^17]
+
+<sup>6</sup> La loi sur les hôpitaux du 22 juin 1994[^23] est modifiée comme il suit :
 
 Article 67, note marginale et alinéa 2
-…6)
-13
 
-651
+…[^17]
+
 Article 68
+
 Abrogé
+
 Article 99
-…6)
-7 L'arrêté du 31 mars 1988 portant création de l'Ecole de soins infirmiers de la
 
-République et Canton du Jura13) est modifié comme il suit :
+…[^17]
+
+<sup>7</sup> L'arrêté du 31 mars 1988 portant création de l'Ecole de soins infirmiers de la République et Canton du Jura[^24] est modifié comme il suit :
+
 Article 6
-…14)
-8 Le décret du 24 mars 1999 sur le financement de la gestion des déchets 15)
 
-est modifié comme il suit :
+…[^25]
+
+<sup>8</sup> Le décret du 24 mars 1999 sur le financement de la gestion des déchets[^26] est modifié comme il suit :
+
 Article 9, alinéa 3
-…8)
-9
 
-La loi du 26 octobre 1978 portant introduction de la loi fédérale du
-20 décembre 194616) sur l'assurance vieillesse et survivants est modifiée
-comme il suit :
+…[^19]
+
+<sup>9</sup> La loi du 26 octobre 1978 portant introduction de la loi fédérale du 20 décembre 1946[^27] sur l'assurance vieillesse et survivants est modifiée comme il suit :
+
 Article 23
-…6)
+
+…[^17]
+
 Article 24
-Abrogé.
-10 La loi du 26 octobre 1978 portant introduction de la loi fédérale du 19 juin
 
-195917) sur l'assurance invalidité est modifiée comme il suit :
+Abrogé.
+
+<sup>10</sup> La loi du 26 octobre 1978 portant introduction de la loi fédérale du 19 juin 1959[^28] sur l'assurance invalidité est modifiée comme il suit :
+
 Article 7, alinéa 1
-…6)
+
+…[^17]
+
 Article 7, alinéa 2
+
 Abrogé.
 
-14
+<sup>11</sup> La loi du 9 décembre 1998 portant introduction à la loi fédérale sur les prestations complémentaires à l'assurance vieillesse, survivants et invalidité[^29] est modifiée comme il suit :
 
-651
-
-11 La
-
-loi du 9 décembre 1998 portant introduction à la loi fédérale sur les
-prestations complémentaires à l'assurance vieillesse, survivants et invalidité 18)
-est modifiée comme il suit :
 Article 11, alinéa 1
-…6)
-12 La
 
-loi du 6 décembre 2000 portant introduction de la loi fédérale sur le
-service de l'emploi et la location de services et de la loi fédérale sur
-l'assurance chômage obligatoire et l'indemnité en cas d'insolvabilité 19) est
-modifiée comme il suit :
+…[^17]
+
+<sup>12</sup> La loi du 6 décembre 2000 portant introduction de la loi fédérale sur le service de l'emploi et la location de services et de la loi fédérale sur l'assurance chômage obligatoire et l'indemnité en cas d'insolvabilité[^30] est modifiée comme il suit :
+
 Article 22, alinéa 2
-…6)
-13 La loi du 15 décembre 2000 sur l'action sociale 20) est modifiée comme il
 
-suit :
+…[^17]
+
+<sup>13</sup> La loi du 15 décembre 2000 sur l'action sociale[^31] est modifiée comme il suit :
+
 Article 69, alinéa 2
-…6)
+
+…[^17]
+
 Article 70, alinéa 2
-…6)
-14 Le décret du 21 novembre 2001 sur la répartition des dépenses de l'action
 
-sociale21) est modifié comme il suit :
+…[^17]
+
+<sup>14</sup> Le décret du 21 novembre 2001 sur la répartition des dépenses de l'action sociale[^32] est modifié comme il suit :
+
 Article 2
-…8)
-15 La loi du 26 octobre 1978 sur les allocations familiales dans l'agriculture 22)
 
-est modifiée comme il suit :
+…[^19]
+
+<sup>15</sup> La loi du 26 octobre 1978 sur les allocations familiales dans l'agriculture[^33] est modifiée comme il suit :
+
 Article 10, alinéa 1
-…6)
+
+…[^17]
+
 Article 10, alinéa 2
+
 Abrogé.
 
-15
+###### Art. 44 Abrogation
 
-651
+Sont abrogés :
 
-Abrogation
+- − la loi du 26 octobre 1978 concernant la compensation financière en faveur des communes;
+- − le décret du 6 décembre 1978 concernant le fonds de secours aux communes.
 
-Art. 44 Sont abrogés :
-− la loi du 26 octobre 1978 concernant la compensation financière en faveur
-des communes;
-− le décret du 6 décembre 1978 concernant le fonds de secours aux
-communes.
+###### Art. 45 Référendum
 
-Référendum
+La présente loi est soumise au référendum facultatif.
 
-Art. 45 La présente loi est soumise au référendum facultatif.
+###### Art. 46 Entrée en vigueur
 
-Entrée en
-vigueur
+Le Gouvernement fixe l'entrée en vigueur[^34] de la présente loi.
 
-Art. 46 Le Gouvernement fixe l'entrée en vigueur23) de la présente loi.
 Delémont, le 20 octobre 2004
 
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Pierre-André Comte
-Le vice-chancelier : Jean-Claude Montavon
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Pierre-André Comte Le vice-chancelier : Jean-Claude Montavon
 
-1)
-
-RSJU 101
-RSJU 410.11
-3) RSJU 190.31
-4) RSJU 611
-5) RSJU 190.11
-6) Texte inséré dans ladite loi
-7) RSJU 410.16
-8) Texte inséré dans ledit décret
-9) RSJU 410.72
-10) RSJU 722.11
-11) RSJU 810.01
-12) RSJU 810.11
-13) RSJU 811.21
-14) Texte inséré dans ledit arrêté
-15) RSJU 814.015.6
-16) RSJU 831.10
-17) RSJU 831.20
-18) RSJU 831.30
-19) RSJU 837.0
-20) RSJU 850.1
-2)
-
-16
-
-651
-21) RSJU 857.1
-22) RSJU 917.14
-23) 1er janvier 2005
-24) Nouvelle
-
-teneur selon le ch. l de la loi du 22 novembre 2006, en vigueur depuis le
-1er février 2007
-25) Nouvelle teneur selon le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1 er mars
-2007
-26) Introduit par le ch. l de la loi du 26 septembre 2007, en vigueur depuis le 1 er janvier 2008
-27) Nouvelle teneur selon le ch. l de la loi du 20 octobre 2010, en vigueur depuis le 1 er janvier
-2011
-28) Nouvelle teneur selon le ch. l de la loi du 28 septembre 2011, en vigueur depuis le
-6 décembre 2011
-29) Introduit(e) par le ch. l de la loi du 28 septembre 2011, en vigueur depuis le 6 décembre
-2011
-30) Introduit par le ch. l de la loi du 4 septembre 2019, en vigueur depuis le 1 er janvier 2020
-31) RO 2019 2395. Cette loi est entrée en vigueur le 1 er janvier 2020 (RO 2019 2413)
-32) RS 642.11
-33) Nouvelle teneur du titre selon le ch. l de la loi du 4 septembre 2019, en vigueur depuis le
-1er janvier 2020
-34) Nouvelle teneur selon le ch. l de la loi du 9 décembre 2020, en vigueur depuis le 1 er mars
-2021
-35) Nouvelle teneur selon le ch. l de la loi du 18 juin 2025, en vigueur depuis le 1 er janvier
-2025
-
-17
-
-651
-
-18
+[^1]: Nouvelle teneur du titre selon le ch. l de la loi du 4 septembre 2019, en vigueur depuis le 1er janvier 2020
+[^2]: RSJU 101
+[^3]: Nouvelle teneur selon le ch. l de la loi du 28 septembre 2011, en vigueur depuis le 6 décembre 2011
+[^4]: Introduit(e) par le ch. l de la loi du 28 septembre 2011, en vigueur depuis le 6 décembre 2011
+[^5]: Nouvelle teneur selon le ch. l de la loi du 20 octobre 2010, en vigueur depuis le 1er janvier 2011
+[^6]: RSJU 190.31
+[^7]: Nouvelle teneur selon le ch. l de la loi du 9 décembre 2020, en vigueur depuis le 1er mars 2021
+[^8]: RSJU 611
+[^9]: RSJU 190.11
+[^10]: Introduit par le ch. l de la loi du 26 septembre 2007, en vigueur depuis le 1er janvier 2008
+[^11]: Introduit par le ch. l de la loi du 4 septembre 2019, en vigueur depuis le 1er janvier 2020
+[^12]: RO 2019 2395. Cette loi est entrée en vigueur le 1er janvier 2020 (RO 2019 2413)
+[^13]: RS 642.11
+[^14]: Nouvelle teneur selon le ch. l de la loi du 18 juin 2025, en vigueur depuis le 1er janvier 2025
+[^15]: Introduit par le ch. l de la loi du 24 septembre 2025, en vigueur depuis le 1er janvier 2026
+[^16]: RSJU 410.11
+[^17]: Texte inséré dans ladite loi
+[^18]: RSJU 410.16
+[^19]: Texte inséré dans ledit décret
+[^20]: RSJU 410.72
+[^21]: RSJU 722.11
+[^22]: RSJU 810.01
+[^23]: RSJU 810.11
+[^24]: RSJU 811.21
+[^25]: Texte inséré dans ledit arrêté
+[^26]: RSJU 814.015.6
+[^27]: RSJU 831.10
+[^28]: RSJU 831.20
+[^29]: RSJU 831.30
+[^30]: RSJU 837.0
+[^31]: RSJU 850.1
+[^32]: RSJU 857.1
+[^33]: RSJU 917.14
+[^34]: 1er janvier 2005
+[^35]: Nouvelle teneur selon le ch. l de la loi du 22 novembre 2006, en vigueur depuis le 1er février 2007
+[^36]: Nouvelle teneur selon le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1er mars 2007
