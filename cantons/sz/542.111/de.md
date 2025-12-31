@@ -3,13 +3,13 @@ jurisdiction: "SZ"
 number: "542.111"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele"
 lang: "de"
-version: "2024-10-01"
-source: "https://www.lexfind.ch/tolv/255167/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260342/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33221"
 format: "pdf-layout"
 ---
 
-# Verordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele (Geldspielverordnung, GSV)[^1]
+# Verordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele (Gel dspielverordnung, GSV)[^1]
 
 (Vom 10. November 2020)
 
@@ -48,18 +48,18 @@ Das Finanzdepartement verwaltet den Spielsuchtpräventions- und den Lotteriefond
 
 ## B. Sportfonds- und Kulturkommission
 
-###### § 4 1. Zusammensetzung
+###### § 4[^3] 1. Zusammensetzung
 
 <sup>1</sup> Der Vorsteher des Bildungsdepartements präsidiert die Sportfonds- und die Kulturkommission von Amtes wegen.
 
 <sup>2</sup> Die weiteren Mitglieder werden vom Regierungsrat gewählt:
 
 - a) die Sportfondskommission besteht aus zehn Mitgliedern;
-- b) die Kulturkommission besteht aus sieben Mitgliedern.
+- b) die Kulturkommission besteht aus sieben bis neun Mitgliedern.
 
 <sup>3</sup> Die Kommissionen konstituieren sich im Übrigen selbst und erlassen für ihre Tätigkeit ein Reglement, welches dem Regierungsrat zur Genehmigung vorzulegen ist.
 
-###### § 5 2.Aufgaben – a) Sportfondskommission
+###### § 5 2. Aufgaben – a) Sportfondskommission
 
 <sup>1</sup> Die Sportfondskommission prüft und sichert Beiträge aus dem Sportfonds zu.
 
@@ -83,7 +83,7 @@ Das Finanzdepartement verwaltet den Spielsuchtpräventions- und den Lotteriefond
 
 ## C. Zuständigkeiten
 
-###### § 7[^3] 1. Prüfung von Beitragsgesuchen
+###### § 7[^4] 1. Prüfung von Beitragsgesuchen
 
 <sup>1</sup> Gesuche an den Lotteriefonds werden durch die folgenden Stellen geprüft:
 
@@ -95,38 +95,38 @@ Das Finanzdepartement verwaltet den Spielsuchtpräventions- und den Lotteriefond
 
 <sup>2</sup> Gesuche an den Spielsuchtpräventionsfonds werden vom Amt für Gesundheit und Soziales geprüft.
 
-###### § 8 2. Zusicherung von Beiträgen – a) Sport- und Kulturförderung
+###### § 8[^5] 2. Zusicherung von Beiträgen – a) Sport- und Kulturförderung
 
-<sup>1</sup> Beiträge über Fr. 20 000.-- und Auszeichnungen in der Kulturförderung sichert der Regierungsrat auf Antrag der prüfenden Stelle zu.
+<sup>1</sup> Beiträge über Fr. 50 000.-- und Auszeichnungen in der Kulturförderung sichert der Regierungsrat auf Antrag der prüfenden Stelle zu.
 
-<sup>2</sup> Beiträge bis und mit Fr. 20 000.-- sichert die zuständige Kommission zu.
+<sup>2</sup> Beiträge bis und mit Fr. 50 000.-- sichert die zuständige Kommission zu.
 
-<sup>3</sup> Die zuständige Kommission kann die Zusicherungskompetenz für Beiträge bis höchstens Fr. 5000.-- dem Kommissionspräsidenten oder der Geschäftsstelle übertragen.
+<sup>3</sup> Die zuständige Kommission kann die Zusicherungskompetenz für Beiträge bis höchstens Fr. 15 000.-- dem Kommissionspräsidenten oder der Geschäftsstelle übertragen.
 
-###### § 9 b) Archäologie
+###### § 9[^6] b) Archäologie
 
-<sup>1</sup> Beiträge über Fr. 20 000.-- sichert der Regierungsrat auf Antrag der prüfenden Stelle zu.
+<sup>1</sup> Beiträge über Fr. 25 000.-- sichert der Regierungsrat auf Antrag der prüfenden Stelle zu.
 
-<sup>2</sup> Beiträge bis und mit Fr. 20 000.-- sichert das Bildungsdepartement zu.
+<sup>2</sup> Beiträge bis und mit Fr. 25 000.-- sichert das Bildungsdepartement zu.
 
-<sup>3</sup> Das Bildungsdepartement kann die Zusicherungskompetenz für Beiträge an operative Kleingeschäfte bis höchstens Fr. 10 000.-- dem Amt für Kultur übertragen.
+<sup>3</sup> Das Bildungsdepartement kann die Zusicherungskompetenz für Beiträge an operative Kleingeschäfte bis höchstens Fr. 15 000.-- dem Amt für Kultur übertragen.
 
-###### § 10[^4]
+###### § 10[^7]
 
-###### § 11 d) Karitatives, Soziales und weitere Bereiche
+###### § 11[^8] d) Karitatives, Soziales und weitere Bereiche
 
-<sup>1</sup> Beiträge über Fr. 10 000.-- sichert der Regierungsrat auf Antrag der prüfenden Stelle zu.
+<sup>1</sup> Beiträge über Fr. 25 000.-- sichert der Regierungsrat auf Antrag der prüfenden Stelle zu.
 
-<sup>2</sup> Beiträge bis und mit Fr. 10 000.-- sichert zu:
+<sup>2</sup> Beiträge bis und mit Fr. 25 000.-- sichert zu:
 
 - a) Bereich Karitatives und Soziales: Departement des Innern;
 - b) weitere Bereiche: Finanzdepartement.
 
-###### § 12 e) Spielsuchtpräventionsfonds
+###### § 12[^9] e) Spielsuchtpräventionsfonds
 
-<sup>1</sup> Beiträge über Fr. 10 000.-- sichert der Regierungsrat auf Antrag der prüfenden Stelle zu.
+<sup>1</sup> Beiträge über Fr. 25 000.-- sichert der Regierungsrat auf Antrag der prüfenden Stelle zu.
 
-<sup>2</sup> Beiträge bis und mit Fr. 10 000.-- sichert das Departement des Innern zu.
+<sup>2</sup> Beiträge bis und mit Fr. 25 000.-- sichert das Departement des Innern zu.
 
 ###### § 13 3. Fachstelle
 
@@ -163,7 +163,7 @@ Die Ausrichtung von Beiträgen ist ausgeschlossen für:
 
 <sup>3</sup> Die Beiträge werden gebührenfrei und ohne Rückzahlungspflicht gewährt.
 
-###### § 17[^5] d) Vergabepraxis
+###### § 17[^10] d) Vergabepraxis
 
 <sup>1</sup> Die prüfende Stelle sorgt für eine einheitliche und unabhängige Prüfungs- und Vergabepraxis.
 
@@ -197,7 +197,7 @@ Bei der Zusicherung der Beiträge aus dem Spielsuchtpräventionsfonds sind der W
 
 <sup>3</sup> Das Finanzdepartement erstattet dem Regierungsrat, unter Einbezug des Prüfergebnisses der Finanzkontrolle, jährlich Bericht über die Verwendung der Lotterie- und Spielsuchtpräventionsfondsmittel.
 
-<sup>4</sup> Es legt die Mittelverwendung in geeigneter Form gemäss Art. 128 Abs. 2 des Bundesgesetzes über Geldspiele vom 29. September 2017 (BGS)[^6] offen.
+<sup>4</sup> Es legt die Mittelverwendung in geeigneter Form gemäss Art. 128 Abs. 2 des Bundesgesetzes über Geldspiele vom 29. September 2017 (BGS)[^11] offen.
 
 ###### § 22 3. Rückerstattungspflicht
 
@@ -272,15 +272,15 @@ Das Amt für Arbeit ist die Aufsichts- und Vollzugsbehörde gemäss § 10 Abs. 1
 
 ###### § 31 1. Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über den Fonds zur Förderung der Kultur vom 25. Juni 1996[^7] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über den Fonds zur Förderung der Kultur vom 25. Juni 1996[^12] aufgehoben.
 
 ###### § 32 2. Änderung bisherigen Rechts
 
-Die Verordnung über die Förderung des Sports vom 18. Dezember 2018 (SFV)[^8] wird wie folgt geändert:
+Die Verordnung über die Förderung des Sports vom 18. Dezember 2018 (SFV)[^13] wird wie folgt geändert:
 
 ## Erlasstitel Verordnung über den Sport (Sportverordnung)
 
-Ingress Der Regierungsrat des Kantons Schwyz, gestützt auf das Bundesgesetz über die die Förderung von Sport und Bewegung vom 17. Juni 2011[^9], beschliesst:
+Ingress Der Regierungsrat des Kantons Schwyz, gestützt auf das Bundesgesetz über die die Förderung von Sport und Bewegung vom 17. Juni 2011[^14], beschliesst:
 
 | § 1 | Sportförderkonzept |
 |---|---|
@@ -319,17 +319,22 @@ Das Bildungsdepartement führt die Aufsicht über das Programm «Jugend+Sport».
 
 ###### § 33 Veröffentlichung, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2021 in Kraft.[^10]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2021 in Kraft.[^15]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 26-26 mit Änderungen vom 20. August 2024 (DSV, GS 27-43a).
+[^1]: GS 26-26 mit Änderungen vom 20. August 2024 (DSV, GS 27-43a) und vom 10. Dezember 2025 (GS 27-85).
 [^2]: SRSZ 542.100.
-[^3]: Abs. 1 Bst. c in der Fassung vom 20. August 2024.
-[^4]: Aufgehoben am 20. August 2024.
-[^5]: Abs. 3 in der Fassung vom 20. August 2024.
-[^6]: SR 935.51.
-[^7]: GS 19-143.
-[^8]: SRSZ 681.211.
-[^9]: SR 415.0.
-[^10]: Abl 2020 2843; Änderungen vom 20. August 2024 am 1. Oktober 2024 (Abl 2024 2084) in Kraft getreten.
+[^3]: Abs. 2 Bst. b in der Fassung vom 10. Dezember 2025.
+[^4]: Abs. 1 Bst. c in der Fassung vom 20. August 2024.
+[^5]: Abs. 1 bis 3 in der Fassung vom 10. Dezember 2025.
+[^6]: Abs. 1 bis 3 in der Fassung vom 10. Dezember 2025.
+[^7]: Aufgehoben am 20. August 2024.
+[^8]: Abs. 1 und 2 in der Fassung vom 10. Dezember 2025.
+[^9]: Abs. 1 und 2 in der Fassung vom 10. Dezember 2025.
+[^10]: Abs. 3 in der Fassung vom 20. August 2024.
+[^11]: SR 935.51.
+[^12]: GS 19-143.
+[^13]: SRSZ 681.211.
+[^14]: SR 415.0.
+[^15]: Abl 2020 2843; Änderungen vom 20. August 2024 am 1. Oktober 2024 (Abl 2024 2084) und vom 10. Dezember 2025 am 1. Januar 2026 (Abl 2025 3174) in Kraft getreten.
