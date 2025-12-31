@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.12"
 title: "Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2025-12-02"
-source: "https://www.lexfind.ch/tolv/256430/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258339/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18329"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung über die Einschränkung der Zulassung von
 Leistungserbringern zur Tätigkeit zulasten der
 obligatorischen Krankenpflegeversicherung (TG VEZL)
-vom 20. Juni 2023 (Stand 2. Dezember 2025)
+vom 20. Juni 2023 (Stand 1. Januar 2026)
 
 § 1
 Geltungsbereich1) *
@@ -40,7 +40,7 @@ das Total ihrer Stellenprozente im beschränkten Fachgebiet nicht überschritten
 1)
 
 Diese Verordnung ist gemäss RRB Nr. 346 vom 20. Juni 2023 S. 3 befristet bis zum 30. Juni 2025, verlängert mit RRB Nr. 375 vom 1. Juli 2025 bis zum 31. Dezember 2025 und mit
-RRB Nr. 641 vom 2. Dezember bis zum 31. Januar 2026.
+RRB Nr. 641 vom 2. Dezember 2025 bis zum 31. Januar 2026.
 2)
 SR 832.10
 
@@ -85,7 +85,7 @@ Beschluss
 Inkrafttreten
 01.07.2023
 01.07.2025
-02.12.2025
+01.01.2026
 
 Änderung
 Erstfassung
