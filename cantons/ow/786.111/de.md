@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "786.111"
 title: "Ausführungsbestimmungen über ökologische Ausgleichszahlungen"
 lang: "de"
-version: "2017-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/786.111/versions/1232/show_as_json"
+version: "2026-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/786.111/versions/1953/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13509"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über ökologische Ausgleichszahlungen
 
-vom 03.09.2002 (Stand 01.07.2017)
+vom 03.09.2002 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -37,32 +37,40 @@ beschliesst:
 
 - a. extensiv genutzte Wiesen und Weiden (Magerwiesen und Magerweiden);
 - b. Feuchtgebiete (Ried- und Streuewiesen, Verlandungs- und Ufergesellschaften);
-- c. hochstämmige Obstbäume;
+- c. \* hochstämmige Obstbäume und landschaftsprägende einheimische Einzelbäume im Offenland von hohem naturschützerischem Wert;
 - d. \* Hecken, Feld- und Ufergehölze;
 - e. Trockenmauern;
 - f. Lebensräume geschützter Tier- und Pflanzenarten gemäss den Ausführungsbestimmungen über geschützte Tier- und Pflanzenarten[^3].
 
 ###### Art. 3 Extensiv genutzte Wiesen und Weiden
 
-<sup>1</sup> Extensiv genutzte Wiesen und Weiden müssen folgende pflanzensoziologischen Einheiten aufweisen: Trespen-Halbtrockenrasen (Mesobromion), Trespen-Trockenrasen (Xerobromion), Blaugrasrasen (Seslerion), Rostseggenrasen (Caricetum ferrugineae), artenreiche Borstgrasrasen (Nardion), artenreiche Rotschwingel-Straussgraswiesen (Agrostio-Festucetum).
+<sup>1</sup> Folgende pflanzensoziologische Einheiten können als extensiv genutzte Wiesen und Weiden anerkannt werden: Trespen-Halbtrockenrasen (Mesobromion), Trespen-Trockenrasen (Xerobromion), Blaugrasrasen (Seslerion), Rostseggenrasen (Caricetum ferrugineae), artenreiche Borstgrasrasen (Nardion), artenreiche Rotschwingel-Straussgraswiesen (Agrostio-Festucetum). \*
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Pflegebeiträge setzen eine Parzelle von mindestens fünf Aren voraus.
+<sup>2a</sup> Das Amt für Wald und Landschaft kann auf weiteren extensiv genutzten Wiesen oder Weiden mit hohem naturschützerischem Wert Pflegevereinbarungen abschliessen. \*
+
+<sup>3</sup> Pflegebeiträge setzen eine Fläche von mindestens fünf Aren voraus. \*
 
 ###### Art. 4 Feuchtgebiete
 
-<sup>1</sup> Feuchtgebiete müssen folgende pflanzensoziologischen Einheiten aufweisen: Röhrichte (Phragmition), Grosseggenried (Caricion), Davallseggenried (Caricetum davallianae), Kopfbinsenried (Primulo-Schoenetum), Flohseggenried (Caricetum pulicaris), Braunseggenried (Caricetum fuscae), Spierstaudenried (Filipendulo-Juncetum inflexi), Waldsimsenflur (Filipendulo-Scirpetum), Trollblumen-Bachdistelwiese (Trollio-Cirsietum), Knöterich-Hahnenfusswiese (Polygono-Ranunculetum), Pfeifengraswiesen (Molinion).
+<sup>1</sup> Folgende pflanzensoziologische Einheiten können als Feuchtgebiete anerkannt werden: Röhrichte (Phragmition), Grosseggenried (Caricion), Davallseggenried (Caricetum davallianae), Kopfbinsenried (Primulo-Schoenetum), Flohseggenried (Caricetum pulicaris), Braunseggenried (Caricetum fuscae), Spierstaudenried (Filipendulo-Juncetum inflexi), Waldsimsenflur (Filipendulo-Scirpetum), Trollblumen-Bachdistelwiese (Trollio-Cirsietum), Knöterich-Hahnenfusswiese (Polygono-Ranunculetum), Pfeifengraswiesen (Molinion). \*
 
-<sup>2</sup> Pflegebeiträge setzen eine Parzelle von mindestens fünf Aren voraus.
+<sup>1a</sup> Das Amt für Wald und Landschaft kann auf weiteren Feuchtgebietsflächen von hohem naturschützerischem Wert Pflegevereinbarungen abschliessen. \*
 
-###### Art. 5 Hochstämmige Obstbäume
+<sup>2</sup> Pflegebeiträge setzen eine Fläche von mindestens fünf Aren voraus. \*
 
-<sup>1</sup> Als hochstämmige Obstbäume gelten Kernobst-, Steinobst- und Nussbäume.
+###### Art. 5 Hochstämmige Obstbäume und Einzelbäume im Offenland \*
+
+<sup>1</sup> Die Pflege von Obstbäumen und landschaftsprägenden einheimischen Einzelbäumen im Offenland von hohem naturschützerischem Wert kann gestützt auf eine Vereinbarung gemäss Art. 19 dieser Ausführungsbestimmungen mit Beiträgen unterstützt werden. \*
+
+<sup>1a</sup> Als hochstämmige Obstbäume gelten Kernobst-, Steinobst- und Nussbäume, als landschaftsprägende einheimische Einzelbäume gelten alle einheimischen Laubbaumarten, insbesondere Eichen, Linden, Ahorne und Ulmen. \*
 
 <sup>2</sup> Pflegebeiträge erhalten nur Jungpflanzungen bis zum 15. Standjahr.
 
 <sup>3</sup> Pro Betrieb müssen mindestens fünf Neupflanzungen unterstützungsberechtigt sein, damit eine Auszahlung erfolgt.
+
+<sup>4</sup> Der Pflegebeitrag wird nicht ausgerichtet, wenn Beiträge nach der Direktzahlungsverordnung[^4] ausgerichtet werden. \*
 
 ###### Art. 6 Hecken, Feld- und Ufergehölze \*
 
@@ -70,7 +78,7 @@ beschliesst:
 
 ###### Art. 7 Trockenmauern
 
-<sup>1</sup> Der jährliche Unterhalt von Trockenmauern kann gestützt auf eine Vereinbarung gemäss Art. 19 dieser Ausführungsbestimmungen mit Beiträgen unterstützt werden. \*
+<sup>1</sup> Der Unterhalt von Trockenmauern kann gestützt auf eine Vereinbarung gemäss Art. 19 dieser Ausführungsbestimmungen mit Beiträgen unterstützt werden. \*
 
 ###### Art. 8 Lebensräume geschützter Tier- und Pflanzenarten
 
@@ -80,7 +88,7 @@ beschliesst:
 
 ###### Art. 9 Grundsatz
 
-<sup>1</sup> Für die Bewirtschaftung und Pflege gelten grundsätzlich die Bestimmungen der Verordnung über die Direktzahlungen an die Landwirtschaft (DZV)[^4] als Minimalanforderung.
+<sup>1</sup> Für die Bewirtschaftung und Pflege gelten grundsätzlich die Bestimmungen der Direktzahlungsverordnung als Minimalanforderung. \*
 
 <sup>2</sup> Abweichungen sind im Rahmen von Vereinbarungen nach Art. 19 dieser Ausführungsbestimmungen zulässig, sofern die faunistische oder floristische Vielfalt dadurch erhalten oder gefördert werden kann.
 
@@ -116,7 +124,7 @@ beschliesst:
 
 <sup>3</sup> Die Höhe des Pflegebeitrages wird in einer Vereinbarung nach Art und Umfang des Aufwandes abgestuft.
 
-###### Art. 13 Pflegebeiträge für Magerwiesen und Feuchtgebiete \*
+###### Art. 13 Pflegebeiträge für Magerwiesen und -weiden sowie Feuchtgebiete \*
 
 <sup>1</sup> Pflegebeiträge setzen sich zusammen aus einem Grundbeitrag und Zuschlägen für:
 
@@ -126,22 +134,29 @@ beschliesst:
 
 <sup>2</sup> Der Grundbeitrag beträgt: \*
 
-- a. Fr. 1 000.– pro ha bei ausschliesslicher Mähnutzung bzw. Fr. 500.– bei zusätzlicher Beweidung;
+- a. \* Fr. 1 000.– pro ha bei ausschliesslicher Mähnutzung;
 - b. \* …
+- c. \* Fr. 500.– bei zusätzlicher Beweidung;
+- d. \* Fr. 100.– bei reiner Beweidung.
 
-Der Grundbeitrag wird nicht ausgerichtet, wenn die beantragte Fläche eine beitragsberechtigte Landwirtschaftliche Nutzfläche nach DZV darstellt.
+Der Grundbeitrag nach Buchstabe a und c wird nicht ausgerichtet, wenn für die beantragte Fläche Beiträge nach der Direktzahlungsverordnung ausgerichtet werden.
 
 <sup>3</sup> Der Zuschlag für Mähhindernisse beträgt:
 
 - a. Fr. 150.– pro ha bei leichten Mäherschwernissen (5 bis 50 Hindernisse pro ha);
-- b. Fr. 300.– pro ha bei mittleren Mäherschwernissen (über 50 Hindernisse pro ha; aber noch grösstenteils mit Motormäher ausführbar);
-- c. Fr. 500.– pro ha bei grossen Mäherschwernissen (grösstenteils Handarbeit).
+- b. \* Fr. 300.– pro ha bei mittleren Mäherschwernissen (über 50 Hindernisse pro ha oder Hanglagen zwischen 35 und 50 Prozent, noch grösstenteils mit Motormäher ausführbar);
+- c. \* Fr. 500.– pro ha bei grossen Mäherschwernissen, insbesondere durch starke Vernässung;
+- d. \* Fr. 700.– pro ha bei Hangneigungen über 50 Prozent, grösstenteils Handarbeit.
 
-<sup>4</sup> Der Zuschlag für erschwerten Erntegutabtransport beträgt Fr. 300.– bis Fr. 500.– pro ha; der Erntegutabtransport ist erschwert, wenn das Erntegut über eine Distanz von mindestens 50 m von Hand, mit Heuplane oder mit dem Heuseil befördert werden muss. Massgebend ist die Luftlinie.
+<sup>4</sup> Der Zuschlag für erschwerten Erntegutabtransport beträgt: \*
+
+- a. \* Fr. 300.– pro ha, wenn das Erntegut über eine Distanz von mehr als 50 m von Hand befördert werden muss;
+- b. \* Fr. 500.– pro ha, wenn das Erntegut in Burden oder Heuplanen gefasst und über eine Distanz von mehr als 50 m befördert werden muss;
+- c. \* Fr. 700.– pro ha, wenn das Erntegut in Burden gefasst und über eine Distanz von mehr als 50 m mit dem Heuseil oder Schlitten befördert werden muss.
 
 <sup>5</sup> Der Zuschlag für die Verminderung einer übermässigen Verbuschung beträgt einmalig Fr. 200.– pro ha. Als übermässige Verbuschung gilt ein Bestand von kleinen Bäumen, Sträuchern und Adlerfarn, der zwischen 3 und 20 Prozent der Fläche bedeckt.
 
-###### Art. 14 Pflegebeiträge für hochstämmige Obstbäume
+###### Art. 14 Pflegebeiträge für hochstämmige Obstbäume und landschaftsprägende einheimische Einzelbäume \*
 
 <sup>1</sup> Pro Baum werden Fr. 150.– nach dem 5., 10. und 15. Standjahr ausgerichtet, sofern die Obstbäume in gepflegtem Zustand sind.
 
@@ -151,11 +166,15 @@ Der Grundbeitrag wird nicht ausgerichtet, wenn die beantragte Fläche eine beitr
 
 ###### Art. 15 Pflegebeiträge für Hecken, Feld- und Ufergehölze \*
 
-<sup>1</sup> Der Pflegebeitrag beträgt Fr. 50.– pro Are je sachgerecht ausgeführtem Pflegeeingriff.
+<sup>1</sup> Der Pflegebeitrag je sachgerecht ausgeführtem Pflegeeingriff beträgt Fr. 50.– pro Are Hecke, Feld- oder Ufergehölz inkl. Krautsaum. \*
+
+<sup>2</sup> Der Krautsaum darf nur extensiv bewirtschaftet und maximal jedes zweite Jahr gemäht werden. \*
+
+<sup>3</sup> Der Pflegebeitrag wird nicht ausgerichtet, wenn für die beantragte Fläche Beiträge nach der Direktzahlungsverordnung ausgerichtet werden. \*
 
 ###### Art. 16 Weitere Pflegebeiträge
 
-<sup>1</sup> Weitere Pflegebeiträge können nach Aufwand ausgerichtet werden, wenn der Bund sich an der Finanzierung beteiligt und/oder die Schutzmassnahmen vom Amt für Wald und Landschaft angeordnet werden. Darunter fallen insbesondere Beiträge für die Instandhaltung von Trockensteinmauern und spezielle Massnahmen zum Erhalt von Lebensräumen seltener Pflanzen- und Tierarten. \*
+<sup>1</sup> Weitere Pflegebeiträge können nach Aufwand ausgerichtet werden, wenn der Bund sich an der Finanzierung beteiligt und/oder die Schutzmassnahmen vom Amt für Wald und Landschaft angeordnet werden. Darunter fallen insbesondere Beiträge für die Instandhaltung von Trockensteinmauern, spezielle Massnahmen zum Erhalt von Lebensräumen seltener Pflanzen- und Tierarten oder Artenschutzmassnahmen. \*
 
 <sup>2</sup> Pro Laufmeter Moorzaun zum Schutz von Hochmooren wird ein jährlicher Unterhaltsbeitrag von Fr. 1.50 entrichtet. \*
 
@@ -174,8 +193,8 @@ Der Grundbeitrag wird nicht ausgerichtet, wenn die beantragte Fläche eine beitr
 <sup>2</sup> Die Geltungsdauer der Vereinbarungen beträgt höchstens:
 
 - a. für Abgeltungsbeiträge zehn Jahre;
-- b. für Pflegebeiträge mit Ausnahme derjenigen für hochstämmige Obstbäume fünf Jahre;
-- c. für Pflegebeiträge für hochstämmige Obstbäume 15 Jahre.
+- b. \* für Pflegebeiträge mit Ausnahme derjenigen für hochstämmige Obstbäume und landschaftsprägende einheimische Einzelbäume fünf Jahre;
+- c. \* für Pflegebeiträge für hochstämmige Obstbäume und landschaftsprägende einheimische Einzelbäume 15 Jahre.
 
 <sup>3</sup> Die Kündigung einer Vereinbarung kann auf das Ende der Vereinbarungsdauer unter Beachtung einer Frist von einem halben Jahr erfolgen. Sie hat schriftlich zu erfolgen. Ohne Kündigung läuft die Vereinbarung jeweils um fünf Jahre weiter.
 
@@ -183,7 +202,7 @@ Der Grundbeitrag wird nicht ausgerichtet, wenn die beantragte Fläche eine beitr
 
 <sup>1</sup> Die Bewirtschafterinnen oder Bewirtschafter melden die Ausführung der Pflegearbeiten bis spätestens Mitte Oktober.
 
-<sup>2</sup> Vertragsflächen, die erst nach diesem Datum geschnitten werden, werden mit der Abrechnung des folgenden Jahres abgegolten.
+<sup>2</sup> Pflegeeingriffe, die erst nach diesem Datum erfolgen, werden mit der Abrechnung des folgenden Jahres abgegolten. \*
 
 ###### Art. 21 Auszahlung und Abrechnung
 
@@ -196,6 +215,10 @@ Der Grundbeitrag wird nicht ausgerichtet, wenn die beantragte Fläche eine beitr
 <sup>2</sup> Sie kann Dritte beiziehen, die für eine sachgemässe und unabhängige Kontrolle Gewähr bieten.
 
 # 7. Schlussbestimmungen
+
+###### Art. 22a \* Übergangsbestimmung zum Nachtrag vom 2. Dezember 2025
+
+<sup>1</sup> Anpassungen der bestehenden öffentlich-rechtlichen Vereinbarungen zwischen dem Amt für Wald und Landschaft und der betroffenen Grundeigentümerschaft oder Bewirtschaftenden an die revidierten Vorgaben dieser Ausführungsbestimmungen gemäss Nachtrag vom 2. Dezember 2025 finden in der Regel im Rahmen der regulär stattfindenden Vertragsüberarbeitungen zehn Jahre nach Vertragsabschluss statt.
 
 ###### Art. 23 Aufhebung bisherigen Rechts
 
@@ -214,7 +237,8 @@ geändert durch
 - die Ausführungsbestimmungen über die Bereinigung des Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007 (OGS 2007, 26 und 35),
 - Nachtrag vom 9. Dezember 2008, in Kraft rückwirkend seit 1. Januar 2008 (OGS 2008, 117),
 - Nachtrag vom 8. April 2014, in Kraft seit 1. Mai 2014 (OGS 2014, 16),
-- Nachtrag vom 20. Juni 2017, in Kraft seit 1. Juli 2017 (OGS 2017, 39)
+- Nachtrag vom 20. Juni 2017, in Kraft seit 1. Juli 2017 (OGS 2017, 39),
+- Nachtrag vom 2. Dezember 2025, in Kraft seit 1. Januar 2026 (OGS 2025, 31)
 
 OGS 2002, 43
 
@@ -252,6 +276,40 @@ OGS 2002, 43
 | 08.04.2014 | 01.05.2014 | Art. 22 Abs. 1 | geändert | OGS 2014, 16 |
 | 20.06.2017 | 01.07.2017 | Art. 16 Abs. 1 | geändert | OGS 2017, 39 |
 | 20.06.2017 | 01.07.2017 | Art. 16 Abs. 2 | eingefügt | OGS 2017, 39 |
+| 02.12.2025 | 01.01.2026 | Art. 2 Abs. 1, c. | geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 3 Abs. 1 | geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 3 Abs. 2a | eingefügt | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 3 Abs. 3 | geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 4 Abs. 1 | geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 4 Abs. 1a | eingefügt | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 4 Abs. 2 | geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 5 | Titel geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 5 Abs. 1 | geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 5 Abs. 1a | eingefügt | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 5 Abs. 4 | eingefügt | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 7 Abs. 1 | geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 9 Abs. 1 | geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 13 | Titel geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 13 Abs. 2 | geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 13 Abs. 2, a. | geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 13 Abs. 2, c. | eingefügt | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 13 Abs. 2, d. | eingefügt | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 13 Abs. 3, b. | geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 13 Abs. 3, c. | geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 13 Abs. 3, d. | eingefügt | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 13 Abs. 4 | geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 13 Abs. 4, a. | eingefügt | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 13 Abs. 4, b. | eingefügt | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 13 Abs. 4, c. | eingefügt | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 14 | Titel geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 15 Abs. 1 | geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 15 Abs. 2 | eingefügt | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 15 Abs. 3 | eingefügt | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 16 Abs. 1 | geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 19 Abs. 2, b. | geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 19 Abs. 2, c. | geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 20 Abs. 2 | geändert | OGS 2025, 31 |
+| 02.12.2025 | 01.01.2026 | Art. 22a | eingefügt | OGS 2025, 31 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -260,24 +318,54 @@ OGS 2002, 43
 | Erlass | 03.09.2002 | 01.09.2002 | Erstfassung | OGS 2002, 43 |
 | Ingress | 08.04.2014 | 01.05.2014 | geändert | OGS 2014, 16 |
 | Art. 1 Abs. 1, c. | 08.04.2014 | 01.05.2014 | aufgehoben | OGS 2014, 16 |
+| Art. 2 Abs. 1, c. | 02.12.2025 | 01.01.2026 | geändert | OGS 2025, 31 |
 | Art. 2 Abs. 1, d. | 08.04.2014 | 01.05.2014 | geändert | OGS 2014, 16 |
+| Art. 3 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | OGS 2025, 31 |
 | Art. 3 Abs. 2 | 08.04.2014 | 01.05.2014 | aufgehoben | OGS 2014, 16 |
+| Art. 3 Abs. 2a | 02.12.2025 | 01.01.2026 | eingefügt | OGS 2025, 31 |
+| Art. 3 Abs. 3 | 02.12.2025 | 01.01.2026 | geändert | OGS 2025, 31 |
+| Art. 4 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | OGS 2025, 31 |
+| Art. 4 Abs. 1a | 02.12.2025 | 01.01.2026 | eingefügt | OGS 2025, 31 |
+| Art. 4 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | OGS 2025, 31 |
+| Art. 5 | 02.12.2025 | 01.01.2026 | Titel geändert | OGS 2025, 31 |
+| Art. 5 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | OGS 2025, 31 |
+| Art. 5 Abs. 1a | 02.12.2025 | 01.01.2026 | eingefügt | OGS 2025, 31 |
+| Art. 5 Abs. 4 | 02.12.2025 | 01.01.2026 | eingefügt | OGS 2025, 31 |
 | Art. 6 | 08.04.2014 | 01.05.2014 | Titel geändert | OGS 2014, 16 |
 | Art. 6 Abs. 1 | 08.04.2014 | 01.05.2014 | geändert | OGS 2014, 16 |
 | Art. 7 Abs. 1 | 08.04.2014 | 01.05.2014 | geändert | OGS 2014, 16 |
+| Art. 7 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | OGS 2025, 31 |
+| Art. 9 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | OGS 2025, 31 |
 | Art. 9 Abs. 3 | 01.05.2007 | 01.08.2007 | geändert | OGS 2007, 26 und 35 |
 | Art. 9 Abs. 3 | 08.04.2014 | 01.05.2014 | geändert | OGS 2014, 16 |
 | Art. 10 Abs. 3 | 08.04.2014 | 01.05.2014 | aufgehoben | OGS 2014, 16 |
 | Art. 11 Abs. 2 | 08.04.2014 | 01.05.2014 | geändert | OGS 2014, 16 |
 | Art. 13 | 08.04.2014 | 01.05.2014 | Titel geändert | OGS 2014, 16 |
+| Art. 13 | 02.12.2025 | 01.01.2026 | Titel geändert | OGS 2025, 31 |
 | Art. 13 Abs. 1, c. | 08.04.2014 | 01.05.2014 | geändert | OGS 2014, 16 |
 | Art. 13 Abs. 2 | 08.04.2014 | 01.05.2014 | geändert | OGS 2014, 16 |
+| Art. 13 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | OGS 2025, 31 |
+| Art. 13 Abs. 2, a. | 02.12.2025 | 01.01.2026 | geändert | OGS 2025, 31 |
 | Art. 13 Abs. 2, b. | 08.04.2014 | 01.05.2014 | aufgehoben | OGS 2014, 16 |
+| Art. 13 Abs. 2, c. | 02.12.2025 | 01.01.2026 | eingefügt | OGS 2025, 31 |
+| Art. 13 Abs. 2, d. | 02.12.2025 | 01.01.2026 | eingefügt | OGS 2025, 31 |
+| Art. 13 Abs. 3, b. | 02.12.2025 | 01.01.2026 | geändert | OGS 2025, 31 |
+| Art. 13 Abs. 3, c. | 02.12.2025 | 01.01.2026 | geändert | OGS 2025, 31 |
+| Art. 13 Abs. 3, d. | 02.12.2025 | 01.01.2026 | eingefügt | OGS 2025, 31 |
+| Art. 13 Abs. 4 | 02.12.2025 | 01.01.2026 | geändert | OGS 2025, 31 |
+| Art. 13 Abs. 4, a. | 02.12.2025 | 01.01.2026 | eingefügt | OGS 2025, 31 |
+| Art. 13 Abs. 4, b. | 02.12.2025 | 01.01.2026 | eingefügt | OGS 2025, 31 |
+| Art. 13 Abs. 4, c. | 02.12.2025 | 01.01.2026 | eingefügt | OGS 2025, 31 |
+| Art. 14 | 02.12.2025 | 01.01.2026 | Titel geändert | OGS 2025, 31 |
 | Art. 14 Abs. 2 | 01.05.2007 | 01.08.2007 | geändert | OGS 2007, 26 und 35 |
 | Art. 14 Abs. 3 | 01.05.2007 | 01.08.2007 | geändert | OGS 2007, 26 und 35 |
 | Art. 15 | 08.04.2014 | 01.05.2014 | Titel geändert | OGS 2014, 16 |
+| Art. 15 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | OGS 2025, 31 |
+| Art. 15 Abs. 2 | 02.12.2025 | 01.01.2026 | eingefügt | OGS 2025, 31 |
+| Art. 15 Abs. 3 | 02.12.2025 | 01.01.2026 | eingefügt | OGS 2025, 31 |
 | Art. 16 Abs. 1 | 01.05.2007 | 01.08.2007 | geändert | OGS 2007, 26 und 35 |
 | Art. 16 Abs. 1 | 20.06.2017 | 01.07.2017 | geändert | OGS 2017, 39 |
+| Art. 16 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | OGS 2025, 31 |
 | Art. 16 Abs. 2 | 20.06.2017 | 01.07.2017 | eingefügt | OGS 2017, 39 |
 | Titel 5. | 08.04.2014 | 01.05.2014 | aufgehoben | OGS 2014, 16 |
 | Art. 17 | 08.04.2014 | 01.05.2014 | aufgehoben | OGS 2014, 16 |
@@ -285,12 +373,16 @@ OGS 2002, 43
 | Art. 17 Abs. 3 | 01.05.2007 | 01.08.2007 | geändert | OGS 2007, 26 und 35 |
 | Art. 18 | 09.12.2008 | 01.01.2008 | totalrevidiert | OGS 2008, 117 |
 | Art. 18 Abs. 1 | 08.04.2014 | 01.05.2014 | aufgehoben | OGS 2014, 16 |
+| Art. 19 Abs. 2, b. | 02.12.2025 | 01.01.2026 | geändert | OGS 2025, 31 |
+| Art. 19 Abs. 2, c. | 02.12.2025 | 01.01.2026 | geändert | OGS 2025, 31 |
+| Art. 20 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | OGS 2025, 31 |
 | Art. 21 Abs. 1 | 01.05.2007 | 01.08.2007 | geändert | OGS 2007, 26 und 35 |
 | Art. 22 Abs. 1 | 08.04.2014 | 01.05.2014 | geändert | OGS 2014, 16 |
+| Art. 22a | 02.12.2025 | 01.01.2026 | eingefügt | OGS 2025, 31 |
 
 [^1]: GDB 101.0
 [^2]: GDB 786.11
 [^3]: GDB 786.112
-[^4]: SR 910.13
+[^4]: Verordnung über die Direktzahlungen an die Landwirtschaft (DZV), SR 910.13
 [^5]: Die Amtsbezeichnung wurde gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) im gesamten Erlass formlos angepasst
 [^6]: OGS 1991, 44, OGS 1993, 39
