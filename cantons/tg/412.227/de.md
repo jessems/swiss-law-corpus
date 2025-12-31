@@ -1,414 +1,149 @@
 ---
 jurisdiction: "TG"
 number: "412.227"
-title: "Reglement des Departementes für Erziehung und Kultur über die Ausbildung zur diplomierten Pflegefachperson HF"
+title: "Reglement des Departements für Erziehung und Kultur über die Ausbildung zur diplomierten Pflegefachperson HF"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213360/de"
+version: "2026-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.227/versions/3007/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18558"
-format: "pdf"
+format: "lexwork"
 ---
 
 412.227
 
-Reglement des Departementes für Erziehung und Kultur
-über die Ausbildung zur diplomierten Pflegefachperson HF
-vom 30. August 2010 (Stand 1. Januar 2022)
+Reglement des Departements für Erziehung und Kultur über die Ausbildung zur diplomierten Pflegefachperson HF
 
-1. Allgemeines
-§ 1*
-Geltungsbereich
-1 Dieses Reglement regelt in Ergänzung zu den bundesrechtlichen Vorschriften die
-Ausbildung zur Pflegefachperson HF am Bildungszentrum für Gesundheit und
-Soziales (BfGS).
-§ 2
-Umfang und Dauer der Ausbildung
-1 Die Ausbildung umfasst 5'400 Lernstunden während sechs bis acht Semestern. *
-2 Für Personen, die über ein eidgenössisches Fähigkeitszeugnis als Fachfrau/Fachmann Gesundheit oder einen gleichwertigen Abschluss verfügen, kann sie auf vier
-Semester mit 3'600 Lernstunden verkürzt werden. *
-3 Andere Vorleistungen können individuell angerechnet werden. *
-4 Die Ausbildung kann in Teilzeit absolviert werden.
-§ 3*
-Organisation *
-1 Die regulären Bildungsgänge beginnen im September, die berufsbegleitenden im
-Januar. Sie verlaufen in Blockkursen. *
-2 Der Betrieb läuft ganzjährig, mit Ausnahme der unterrichtsfreien Kalenderwochen
-1, 11, 37 und 52. *
-§ 4*
-Ausbildungsvereinbarung
-1 Das BfGS schliesst mit den Praktikumsbetrieben eine Ausbildungsvereinbarung ab.
-Diese regelt die gegenseitigen Verpflichtungen. *
-§ 5*
+vom 19.12.2025 (Stand 01.01.2026)
 
-…
+# 1. Allgemeines
 
-* Änderungstabelle am Schluss des Erlasses
+###### § 1 Geltungsbereich
 
-1
+<sup>1</sup> Dieses Reglement regelt in Ergänzung zu den bundesrechtlichen Vorschriften die Ausbildung zur diplomierten Pflegefachperson HF am Bildungszentrum für Gesundheit und Soziales (BfGS).
 
-412.227
+###### § 2 Umfang und Dauer der Ausbildung
 
-Reglement DEK Ausbildung Pflegefachperson HF
+<sup>1</sup> Die Ausbildung umfasst 5'400 Lernstunden während sechs bis acht Semestern.
 
-2. Zulassungsbedingungen
-§ 6
-Generelle Zulassungsbedingungen
-1 Die Aufnahme wird von folgenden Voraussetzungen abhängig gemacht:
-1. * erfolgreicher Abschluss einer Ausbildung auf Sekundarstufe II, mindestens
-auf Stufe Eidgenössisches Fähigkeitszeugnis
-2.
-bestandene Eignungsabklärung
-3. * Vertrag mit einem vom BfGS anerkannten Praktikumsbetrieb
-4.
-ausreichende physische und psychische Gesundheit
-§ 7
-Zulassung zur verkürzten Ausbildung
-1 Die Aufnahme in den verkürzten Ausbildungsgang wird zusätzlich von folgenden
-Voraussetzungen abhängig gemacht:
-1. * Besitz eines eidgenössischen Fähigkeitszeugnisses als Fachfrau/Fachmann
-Gesundheit
-2. * Notendurchschnitt von mindestens 5.0 im Zeugnis des vierten Semesters der
-beruflichen Grundbildung
-3.
-Empfehlung der Berufsfachschule und des Lehrbetriebes oder mindestens
-zweijährige Berufserfahrung
-§ 8
-Eignungsabklärung
-1 Die Eignungsabklärung umfasst Gespräche sowie schriftliche und mündliche Prüfungen in folgenden Bereichen:
-1.
-Selbstkompetenz mit den Erfassungsbereichen psychische und physische Belastbarkeit, Eigenständigkeit/Reife, Berufswahl
-2.
-Sozialkompetenz mit den Erfassungsbereichen Beziehungsfähigkeit, Teamfähigkeit und Kommunikationsfähigkeit
-3.
-Sachkompetenz mit den Erfassungsbereichen intellektuelle Leistungsfähigkeit, Fähigkeit zu methodischem und vernetztem Denken, Arbeitsverhalten
-und praktische Fähigkeiten
-2 Zur Beurteilung können neben dem Bewerbungsdossier weitere Unterlagen und
-Referenzauskünfte beigezogen werden.
-3 Ist das Resultat der Eignungsabklärung ungenügend, ist es auf Antrag mit den Kandidatinnen und Kandidaten zu besprechen. Das Gespräch ist zu protokollieren. *
-§ 9*
+<sup>2</sup> Für Personen, die über ein eidgenössisches Fähigkeitszeugnis als Fachfrau/Fachmann Gesundheit oder einen gleichwertigen Abschluss verfügen, kann die Ausbildung auf vier bis sechs Semester mit 3'600 Lernstunden verkürzt werden.
 
-2
+<sup>3</sup> Andere Vorleistungen können individuell angerechnet werden.
 
-…
+<sup>4</sup> Die Ausbildung kann in Teilzeit absolviert werden.
 
-Reglement DEK Ausbildung Pflegefachperson HF
+###### § 3 Organisation
 
-412.227
+<sup>1</sup> Die HF-Bildungsgänge werden von der Abteilung Höhere Fachschule des BfGS geführt.
 
-3. Kompetenznachweise (Promotion)
-§ 10
-Zeitpunkt
-1 Am Ende jedes Ausbildungsjahres wird festgestellt, ob die erforderlichen Kompetenznachweise erbracht wurden. *
-§ 11
-Kompetenznachweise
-1 Kompetenznachweise werden erbracht durch:
-1.
-Praktikumsqualifikation
-2.
-praxisorientierte Projektarbeit
-3.
-sechs Leistungsprüfungen in allen Kompetenzfeldern
-2 In der verkürzten Ausbildung sind sechs Leistungsprüfungen im ersten Ausbildungsjahr abzulegen. *
-§ 12
-Praktikumsqualifikation
-1 Das Praktikum jedes Ausbildungsjahres wird durch die Berufsbildungsverantwortlichen und die zuständigen Berufsbildnerinnen und Berufsbildner gemäss den in der
-Praktikumsqualifikation aufgeführten Kompetenzfeldern beurteilt.
-§ 13
-Praxisorientierte Projektarbeit
-1 Die Fallstudie wird von zwei Lehrpersonen beurteilt.
-§ 14
-Leistungsprüfungen
-1 Die Leistungsprüfungen erfolgen in Form von schriftlichen und mündlichen Prüfungen sowie von Fertigkeitsprüfungen. *
-§ 15
-Beurteilungsraster
-1 Als Raster für die Beurteilung gilt:
-1.
-A: hervorragend
-2.
-B: sehr gut
-3.
-C: gut
-4.
-D: befriedigend
-5.
-E: ausreichend
-6.
-F: nicht bestanden
-§ 16
-Unredlichkeit bei der Prüfung
-1 Wer in einer Prüfung unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte Vorteile verschafft, hat sie nicht bestanden.
+<sup>2</sup> Sie beginnen in der Regel im September (Vollzeit) und Januar (berufsbegleitend). Sie verlaufen in Blockkursen.
 
-3
+# 2. Zulassungsbedingungen
 
-412.227
-§ 17
+###### § 4 Voraussetzungen für die Zulassung
 
-Reglement DEK Ausbildung Pflegefachperson HF
+<sup>1</sup> Zu den HF-Bildungsgängen wird zugelassen,
 
-Wiederholung
+- 1. wer über einen in der Schweiz anerkannten Abschluss der Sekundarstufe II verfügt,
+- 2. wer die Eignungsabklärung erfolgreich durchlaufen hat,
+- 3. wer über einen Vertrag mit einem vom BfGS anerkannten Praktikumsbetrieb verfügt und
+- 4. wer über Deutschkenntnisse auf mindestens Niveau C1 verfügt.
 
-Ein nicht bestandener Kompetenznachweis kann spätestens bis Mitte des nächsten
-Semesters einmal wiederholt werden.
-2 Mit Ausnahme des ersten Praktikums kann ein nicht bestandenes Praktikum einmal
-wiederholt werden.
-3 Das erste Praktikum kann nicht wiederholt werden. *
-1
+<sup>2</sup> Sind die Voraussetzungen nach § 4 Abs. 1 nicht erfüllt oder unklar, prüft das BfGS die Anrechnung von Bildungsleistungen und Kompetenznachweisen.
 
-§ 18
-Ausschluss
-1 Erbringt jemand auch nach der Wiederholung den geforderten Kompetenznachweis
-nicht, kann die Ausbildung nicht weitergeführt werden.
-§ 19
-Ausnahmen
-1 Aus wichtigen Gründen kann ausnahmsweise zugunsten einer Studentin oder eines
-Studenten von den Bestimmungen dieses Kapitels abgewichen werden.
+###### § 5 Eignungsabklärung
 
-4. Abschliessendes Qualifikationsverfahren
-§ 20
-Organisation
-1 Das Rektorat organisiert das Qualifikationsverfahren.
-2 Das Qualifikationsverfahren richtet sich nach den Vorgaben des massgeblichen
-Rahmenlehrplans. *
-§ 21–22
+<sup>1</sup> Die Eignungsabklärung findet in den jeweiligen Praktikumsbetrieben statt. Der Ausbildungsvertrag wird zwischen der angehenden diplomierten Pflegefachperson HF und der Institution geschlossen.
 
-…
+<sup>2</sup> Die Aufnahmekommission des BfGS überprüft die Erfüllung der formalen Zulassungsvoraussetzungen und entscheidet über die Aufnahme.
 
-§ 23
-Beurteilung
-1 Die Diplomarbeit wird von zwei Lehrpersonen beurteilt.
-2–3 … *
-§ 24 *
+# 3. Promotion und Qualifikationsverfahren
 
-…
+###### § 6 Grundlagen
 
-§ 25
-Wiederholung
-1 Ist das abschliessende Qualifikationsverfahren definitiv nicht bestanden, kann das
-letzte Ausbildungsjahr einmal wiederholt werden. *
-2–3 … *
+<sup>1</sup> Promoviert wird, wer in den Lernbereichen Schule und Praxis ausreichende Leistungen erbringt.
 
-4
+<sup>2</sup> Die Prüfungskommission erlässt ein Prüfungsreglement, das die Ausführungsbestimmungen festlegt.
 
-Reglement DEK Ausbildung Pflegefachperson HF
+<sup>3</sup> Die HF-Bildungsgänge werden mit dem Bestehen des Qualifikationsverfahrens gemäss § 13 abgeschlossen.
 
-§ 26 *
+###### § 7 Promotion
 
-412.227
+<sup>1</sup> In den nächsten Ausbildungsabschnitt wird befördert, wer die Promotionsbedingungen erfüllt hat und im absolvierten Schulblock eine Anwesenheit von mindestens 80 % aufweist.
 
-Diplom
+<sup>2</sup> Wurden weniger als 80 % des Unterrichts besucht, kann die Schulleitung die Promotion in den folgenden Ausbildungsabschnitt verweigern oder eine Zusatzleistung einfordern, die als Pflichtleistung gilt.
 
-Wer alle Prüfungsteile bestanden und nicht mehr als 10 % der Ausbildungszeit versäumt hat, erhält ein von der zuständigen Regierungsrätin oder dem zuständigen Regierungsrat und vom BfGS unterzeichnetes Diplom als «dipl. Pflegefachfrau»/«dipl.
-Pflegefachmann HF». *
-1
+###### § 8 Leistungsnachweise
 
-5. …
-§ 27–29 * …
+<sup>1</sup> Leistungsnachweise werden erbracht durch:
 
-5
+- 1. Praktikumsqualifikation
+- 2. schulische Leistungsnachweise
 
-412.227
+<sup>2</sup> Anzahl und Form der schulischen Leistungsnachweise richten sich nach dem Prüfungsreglement.
 
-Reglement DEK Ausbildung Pflegefachperson HF
+###### § 9 Praktikumsqualifikation
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-§1
-§ 2 Abs. 1
-§ 2 Abs. 2
-§ 2 Abs. 2
-§ 2 Abs. 3
-§3
-§3
-§ 3 Abs. 1
-§ 3 Abs. 1
-§ 3 Abs. 2
-§4
-§ 4 Abs. 1
-§5
-§ 6 Abs. 1, 1.
-§ 6 Abs. 1, 3.
-§ 7 Abs. 1, 1.
-§ 7 Abs. 1, 1.
-§ 7 Abs. 1, 2.
-§ 8 Abs. 3
-§9
-§ 10 Abs. 1
-§ 11 Abs. 2
-§ 14 Abs. 1
-§ 17 Abs. 3
-§ 20 Abs. 2
-§ 21 Abs. 1
-§ 22 Abs. 1
-§ 23 Abs. 2
-§ 23 Abs. 3
-§ 24
-§ 25 Abs. 1
-§ 25 Abs. 2
-§ 25 Abs. 3
-§ 26
-§ 26 Abs. 1
-§ 27
-§ 29
+<sup>1</sup> Die Beurteilung im Lernbereich Praxis erfolgt in schriftlicher Form.
 
-6
+<sup>2</sup> Die Leistungen im Lernbereich Praxis werden am Ende jedes Ausbildungsjahrs bewertet.
 
-Beschluss
-30.08.2010
-04.07.2012
-16.07.2021
-04.07.2012
-28.08.2019
-28.08.2019
-04.07.2012
-08.12.2017
-08.12.2017
-16.07.2021
-08.12.2017
-04.07.2012
-28.08.2019
-28.08.2019
-28.08.2019
-28.08.2019
-04.07.2012
-28.08.2019
-28.08.2019
-28.08.2019
-28.08.2019
-28.08.2019
-04.07.2012
-28.08.2019
-28.08.2019
-28.08.2019
-28.08.2019
-28.08.2019
-28.08.2019
-28.08.2019
-28.08.2019
-28.08.2019
-28.08.2019
-28.08.2019
-04.07.2012
-28.08.2019
-04.07.2012
-28.08.2019
+<sup>3</sup> Die Beurteilung der Leistungen beruht auf den zu erreichenden Kompetenzen gemäss Kompetenzenkatalog des Rahmenlehrplans.
 
-Inkrafttreten
-11.09.2011
-01.08.2012
-01.01.2022
-01.08.2012
-07.09.2019
-07.09.2019
-01.08.2012
-01.01.2018
-01.01.2018
-01.01.2022
-01.01.2018
-01.08.2012
-07.09.2019
-07.09.2019
-07.09.2019
-07.09.2019
-01.08.2012
-07.09.2019
-07.09.2019
-07.09.2019
-07.09.2019
-07.09.2019
-01.08.2012
-07.09.2019
-07.09.2019
-07.09.2019
-07.09.2019
-07.09.2019
-07.09.2019
-07.09.2019
-07.09.2019
-07.09.2019
-07.09.2019
-07.09.2019
-01.08.2012
-07.09.2019
-01.08.2012
-07.09.2019
+###### § 10 Beurteilungsraster
 
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
+<sup>1</sup> Als Raster für die Beurteilung gilt:
 
-Amtsblatt
-ABl. 36/2010
-28/2012
-4/2022
-28/2012
-36/2019
-36/2019
-28/2012
-50/2017
-50/2017
-4/2022
-50/2017
-28/2012
-36/2019
-36/2019
-36/2019
-36/2019
-28/2012
-36/2019
-36/2019
-36/2019
-36/2019
-36/2019
-28/2012
-36/2019
-36/2019
-36/2019
-36/2019
-36/2019
-36/2019
-36/2019
-36/2019
-36/2019
-36/2019
-36/2019
-28/2012
-36/2019
-28/2012
-36/2019
+- 1. A: hervorragend
+- 2. B: sehr gut
+- 3. C: gut
+- 4. D: befriedigend
+- 5. E: ausreichend
+- 6. F: nicht bestanden
+
+###### § 11 Wiederholungen
+
+<sup>1</sup> Ein nicht bestandener schulischer Leistungsnachweis kann einmal wiederholt werden.
+
+<sup>2</sup> Ist die Promotion nicht erfüllt, kann der Ausbildungsabschnitt oder das Semester einmal wiederholt werden.
+
+<sup>3</sup> Mit Ausnahme des ersten Praktikums kann ein nicht bestandenes Praktikum einmal wiederholt werden.
+
+###### § 12 Unredlichkeit bei der Prüfung
+
+<sup>1</sup> Wer bei einer Prüfung unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte Vorteile verschafft, hat die Prüfung nicht bestanden.
+
+<sup>2</sup> Wer unentschuldigt nicht zu einer Prüfung erscheint, hat sie nicht bestanden.
+
+###### § 13 Bestehen des Qualifikationsverfahrens
+
+<sup>1</sup> Die Prüfungskommission erlässt eine Wegleitung zum Qualifikationsverfahren.
+
+<sup>2</sup> Das Qualifikationsverfahren besteht aus folgenden Prüfungsteilen:
+
+- 1. Praktikumsqualifikation
+- 2. praxisorientierte Diplomarbeit
+- 3. Fachgespräch
+
+<sup>3</sup> Das Diplom wird erteilt, wenn jeder Prüfungsteil mindestens mit dem Prädikat E beurteilt wurde.
+
+###### § 14 Wiederholung des Qualifikationsverfahrens
+
+<sup>1</sup> Eine nicht bestandene praxisorientierte Diplomarbeit kann einmalig überarbeitet und ein nicht bestandenes Prüfungsgespräch kann einmalig wiederholt werden.
+
+<sup>2</sup> Eine nicht bestandene Praktikumsqualifikation kann frühestens sechs Monate nach der ersten Durchführung absolviert werden. Die effektive Dauer des Wiederholungspraktikums wird von der Schule und der Praxis gemeinsam festgelegt.
+
+<sup>3</sup> Ist ein Prüfungsteil bei der Wiederholung erneut nicht bestanden, ist das Qualifikationsverfahren definitiv nicht bestanden.
+
+<sup>4</sup> Ist das abschliessende Qualifikationsverfahren definitiv nicht bestanden, kann das letzte Ausbildungsjahr einmal wiederholt werden.
+
+###### § 15 Diplom
+
+<sup>1</sup> Wer alle Prüfungsteile bestanden hat, erhält ein von der Departementschefin oder vom Departementschef und vom Rektorat unterzeichnetes Diplom, das zur Führung des geschützten Titels «Dipl. Pflegefachfrau HF» oder «Dipl. Pflegefachmann HF» berechtigt.
+
+3/2026
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 19.12.2025 | 01.01.2026 | Erstfassung | 3/2026 |
