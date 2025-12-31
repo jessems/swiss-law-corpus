@@ -3,19 +3,15 @@ jurisdiction: "LU"
 number: "501"
 title: "Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/501/versions/3817/show_as_json"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258108/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10045"
-format: "lexwork"
+format: "pdf-tagged"
 ---
 
-501
+Gesetz über die Gymnasialbildung (GymBG)
 
-Gesetz<br>über die Gymnasialbildung
-
-(GymBG)
-
-vom 12.02.2001 (Stand 01.01.2020)
+vom 12. Februar 2001 (Stand 1. Januar 2026)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -180,7 +176,7 @@ beschliesst:
 
 <sup>1</sup> Die Schulleitung und die Lehrpersonen gestalten und organisieren miteinander die gesamte Schule und beteiligen sich an besonderen Schulveranstaltungen.
 
-<sup>2</sup> Sie wirken in den Organen der Schule, denen sie angehören oder in die sie gewählt wurden, mit.
+<sup>2</sup> Sie wirken in den Organen der Schule mit, denen sie angehören. \*
 
 <sup>3</sup> Sie wirken bei der Entwicklung und Evaluation der Schule mit und übernehmen für diese besondere Aufgaben.
 
@@ -218,7 +214,7 @@ beschliesst:
 
 <sup>1</sup> Das Angebot des Kantons in der Gymnasialbildung umfasst die Kantonsschulen und eine Maturitätsschule für Erwachsene sowie die Schulberatung und die Berufs-, Studien- und Laufbahnberatung. \*
 
-<sup>1<sup>bis</sup></sup> Der Kanton erbringt das Angebot in der Regel in eigener Trägerschaft; er kann es auch teilweise durch Dritte erbringen lassen. \*
+<sup>1bis</sup> Der Kanton erbringt das Angebot in der Regel in eigener Trägerschaft; er kann es auch teilweise durch Dritte erbringen lassen. \*
 
 <sup>2</sup> Der Kantonsrat[^3] errichtet durch Dekret neue Kantonsschulen und Maturitätsschulen für Erwachsene und hebt bestehende durch Dekret auf.
 
@@ -257,8 +253,8 @@ beschliesst:
 - a. erlässt die zum Vollzug dieses Gesetzes erforderlichen Regelungen,
 - b. regelt das Angebot, die Ausbildungsgänge und die allgemeine Organisation der Kantonsschulen sowie die Grundsätze für den Schulbetrieb,
 - c. strukturiert das Schulsystem gestützt auf die Ergebnisse der gesamtschweizerischen und der regionalen Schulkoordination,
-- d. \* …
-- e. \* …
+- d. \*…
+- e. \*…
 - f. bewilligt zeitlich und örtlich beschränkte Schulversuche und legt allenfalls notwendige Abweichungen von diesem Gesetz und seinen Folgeerlassen in Versuchsanordnungen fest.
 - g. \* wählt für jede Kantonsschule eine Schulkommission,
 - h. legt für die Klassenorganisation Mindest- und Höchstzahlen fest.
@@ -285,8 +281,8 @@ beschliesst:
 - f. berät das Bildungs- und Kulturdepartement in allen Fragen der Gymnasialbildung,
 - g. informiert die Öffentlichkeit über das kantonale Gymnasialangebot,
 - h. nimmt bei Bedarf Schulortszuweisungen vor,
-- i. \* wählt den Rektor oder die Rektorin unter Mitwirkung der Schulkommission, der Schulleitung und einer Vertretung der Lehrpersonen,
-- j. \* wählt den Schulleiter oder die Schulleiterin der Maturitätsschule für Erwachsene unter Mitwirkung der Schulkommission und des Rektors oder der Rektorin derjenigen Kantonsschule, welcher die Maturitätsschule für Erwachsene angegliedert ist, sowie einer Vertretung der Lehrpersonen der Maturitätsschule für Erwachsene.
+- i. \* stellt den Rektor oder die Rektorin unter Mitwirkung der Schulkommission, der Schulleitung und einer Vertretung der Lehrpersonen an,
+- j. \* stellt den Schulleiter oder die Schulleiterin der Maturitätsschule für Erwachsene unter Mitwirkung der Schulkommission und des Rektors oder der Rektorin derjenigen Kantonsschule, welcher die Maturitätsschule für Erwachsene angegliedert ist, sowie einer Vertretung der Lehrpersonen der Maturitätsschule für Erwachsene an.
 
 <sup>2</sup> Sie arbeitet mit den Schulleitungen und den Schulkommissionen zusammen.
 
@@ -312,15 +308,17 @@ beschliesst:
 
 <sup>1</sup> Jede Kantonsschule hat eine Schulleitung, die für die pädagogische und betriebliche Leitung, Führung und Entwicklung der Schule im Rahmen der Gesetzgebung, des Leitbilds und des Leistungsauftrags verantwortlich ist.
 
-<sup>1<sup>bis</sup></sup> Die Schulleitung besteht aus dem Rektor oder der Rektorin und weiteren Schulleitungsmitgliedern. Der Schulleiter oder die Schulleiterin der Maturitätsschule für Erwachsene gehört der Schulleitung derjenigen Kantonsschule an, der sie angegliedert ist. \*
+<sup>1bis</sup> Die Schulleitung besteht aus dem Rektor oder der Rektorin und weiteren Schulleitungsmitgliedern. Der Schulleiter oder die Schulleiterin der Maturitätsschule für Erwachsene gehört der Schulleitung derjenigen Kantonsschule an, der sie angegliedert ist. \*
 
-<sup>1<sup>ter</sup></sup> Der Rektor oder die Rektorin ist den übrigen Schulleitungsmitgliedern vorgesetzt und wählt diese – mit Ausnahme des Schulleiters oder der Schulleiterin der Maturitätsschule für Erwachsene – unter Mitwirkung der Schulkommission, der zuständigen Dienststelle und einer Vertretung der Lehrpersonen. \*
+<sup>1ter</sup> Der Rektor oder die Rektorin ist den übrigen Schulleitungsmitgliedern vorgesetzt und stellt diese – mit Ausnahme des Schulleiters oder der Schulleiterin der Maturitätsschule für Erwachsene – unter Mitwirkung der Schulkommission, der zuständigen Dienststelle und einer Vertretung der Lehrpersonen an. \*
 
 <sup>2</sup> Die Schulleitung
 
 - a. legt die Angebote und die Organisation der Schule im Rahmen der kantonalen Vorgaben fest und fördert deren Entwicklung,
 - b. fördert die Zusammenarbeit und koordiniert die Tätigkeiten in der Schule,
-- b<sup>bis</sup>. \* wählt die Lehrpersonen unter Mitwirkung der Schulkommission,
+
+b<sup>bis</sup>. \* stellt die Lehrpersonen unter Mitwirkung der Schulkommission an,
+
 - c. unterstützt im Rahmen ihrer Möglichkeiten die Lernenden und die Lehrpersonen in schulischen und persönlichen Belangen und stellt die Beratung der Erziehungsberechtigten in Fragen der Ausbildung und Erziehung sicher,
 - d. informiert innerhalb der Schule und betreibt Öffentlichkeitsarbeit,
 - e. sorgt für die Durchführung der internen Evaluation sowohl der Unterrichtstätigkeit als auch der übrigen Schulveranstaltungen,
@@ -332,7 +330,7 @@ beschliesst:
 
 <sup>3</sup> Die Schulleitung bezieht bei ihrer Aufgabenerfüllung die an der Schule beteiligten Personen, Gremien und Behörden angemessen mit ein.
 
-###### § 29 \* …
+###### § 29 \*…
 
 # 9 Private Anbieterinnen
 
@@ -429,14 +427,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^9]
 
-K 2001 367 | G 2001 153
-
-# Anhänge
-
-- [Anhang 1: Grafik § 2](#)
-- [Anhang 2: Grafik § 5](#)
-
-# Änderungstabelle - nach Paragraf
+Änderungstabelle - nach Paragraf
 
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
@@ -446,6 +437,7 @@ K 2001 367 | G 2001 153
 | § 7 Abs. 1, a. | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
 | § 7 Abs. 1, b. | 13.09.2005 | 01.01.2008 | geändert | G 2005 445 |
 | § 7 Abs. 2 | 13.09.2005 | 01.01.2008 | geändert | G 2005 445 |
+| § 17 Abs. 2 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 20a | 14.03.2016 | 01.08.2016 | eingefügt | G 2016 73 |
 | § 21 Abs. 1 | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
 | § 21 Abs. 1<sup>bis</sup> | 18.02.2019 | 01.01.2020 | eingefügt | G 2019-017 |
@@ -457,20 +449,24 @@ K 2001 367 | G 2001 153
 | § 26 | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
 | § 26a | 06.11.2007 | 20.01.2008 | eingefügt | G 2008 3 |
 | § 26a Abs. 1, i. | 30.10.2017 | 01.02.2018 | geändert | G 2018-004 |
+| § 26a Abs. 1, i. | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 26a Abs. 1, j. | 30.10.2017 | 01.02.2018 | eingefügt | G 2018-004 |
+| § 26a Abs. 1, j. | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 27 Abs. 2, a. | 30.10.2017 | 01.02.2018 | geändert | G 2018-004 |
 | § 27 Abs. 2, c. | 30.10.2017 | 01.02.2018 | geändert | G 2018-004 |
 | § 27 Abs. 2, d. | 30.10.2017 | 01.02.2018 | geändert | G 2018-004 |
 | § 27 Abs. 2, g. | 30.10.2017 | 01.02.2018 | geändert | G 2018-004 |
 | § 28 Abs. 1<sup>bis</sup> | 30.10.2017 | 01.02.2018 | eingefügt | G 2018-004 |
 | § 28 Abs. 1<sup>ter</sup> | 30.10.2017 | 01.02.2018 | eingefügt | G 2018-004 |
+| § 28 Abs. 1<sup>ter</sup> | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 28 Abs. 2, b<sup>bis</sup>. | 30.10.2017 | 01.02.2018 | eingefügt | G 2018-004 |
+| § 28 Abs. 2, b<sup>bis</sup>. | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 28 Abs. 2, f. | 30.10.2017 | 01.02.2018 | geändert | G 2018-004 |
 | § 28 Abs. 2, g. | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
 | § 28 Abs. 2, k. | 30.10.2017 | 01.02.2018 | geändert | G 2018-004 |
 | § 29 | 10.05.2010 | 01.01.2011 | aufgehoben | G 2010 188 |
 
-# Änderungstabelle - nach Beschlussdatum
+Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
@@ -503,6 +499,11 @@ K 2001 367 | G 2001 153
 | 30.10.2017 | 01.02.2018 | § 28 Abs. 2, f. | geändert | G 2018-004 |
 | 30.10.2017 | 01.02.2018 | § 28 Abs. 2, k. | geändert | G 2018-004 |
 | 18.02.2019 | 01.01.2020 | § 21 Abs. 1<sup>bis</sup> | eingefügt | G 2019-017 |
+| 20.10.2025 | 01.01.2026 | § 17 Abs. 2 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 26a Abs. 1, i. | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 26a Abs. 1, j. | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 28 Abs. 1<sup>ter</sup> | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 28 Abs. 2, b<sup>bis</sup>. | geändert | G 2026-004 |
 
 [^1]: GR 1997 1383
 [^2]: SRL Nr. 800
