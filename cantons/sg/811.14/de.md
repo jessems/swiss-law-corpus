@@ -3,90 +3,56 @@ jurisdiction: "SG"
 number: "811.14"
 title: "Regierungsbeschluss über die Ausgleichs-, Verzugs- und Rückerstattungszinsen für Steuerbeträge"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249363/de"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.14/versions/3858/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15378"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung des Kantons St.Gallen
-
 811.14
 
-Regierungsbeschluss
-über die Ausgleichs-, Verzugs- und Rückerstattungszinsen für
-Steuerbeträge
-vom 26. November 2024 (Stand 1. Januar 2025)
+Regierungsbeschluss<br>über die Ausgleichs-, Verzugs- und Rückerstattungszinsen für Steuerbeträge
+
+vom 09.12.2025 (Stand 01.01.2026)
 
 Die Regierung des Kantons St.Gallen
+
 erlässt
-in Anwendung von Art. 221 Abs. 2 des Steuergesetzes vom 9. April 19981
-als Beschluss:2
-Art. 1
 
-Ausgleichszins
+in Anwendung von Art. 221 Abs. 2 des Steuergesetzes vom 9. April 1998[^1]
 
-Der Ausgleichszins zugunsten und zulasten des Steuerpflichtigen beträgt 0,75
-Prozent.
-1
+als Beschluss:[^2]
 
-Art. 2
-1
+###### Art. 1 Ausgleichszins
 
-Verzugszins
+<sup>1</sup> Der Ausgleichszins zugunsten und zulasten des Steuerpflichtigen beträgt 0,25 Prozent.
 
-Der Verzugszins beträgt 4,0 Prozent.
+###### Art. 2 Verzugszins
 
-Dieser Zinssatz gilt anteilmässig für die Steuerbeträge, die während der Gültigkeitsdauer dieses Beschlusses ausstehend sind.
-2
+<sup>1</sup> Der Verzugszins beträgt 4,0 Prozent.
 
-Art. 3
+<sup>2</sup> Dieser Zinssatz gilt anteilmässig für die Steuerbeträge, die während der Gültigkeitsdauer dieses Beschlusses ausstehend sind.
 
-Rückerstattungszins
+###### Art. 3 Rückerstattungszins
 
-Für Steuerbeträge, die aufgrund einer Schlussrechnung, einer Revision, einer Berichtigung oder nach Art. 87 Abs. 2 der Steuerverordnung vom 20. Oktober 19983
-zurückzuzahlen sind, wird ein Rückerstattungszins von 0,75 Prozent gutgeschrieben.
-1
+<sup>1</sup> Für Steuerbeträge, die aufgrund einer Schlussrechnung, einer Revision, einer Berichtigung oder nach Art. 87 Abs. 2 der Steuerverordnung vom 20. Oktober 1998[^3] zurückzuzahlen sind, wird ein Rückerstattungszins von 0,25 Prozent gutgeschrieben.
 
-Dieser Zinssatz gilt anteilmässig für die Steuerbeträge, die während der Gültigkeitsdauer dieses Beschlusses zurückzuzahlen sind.
-2
+<sup>2</sup> Dieser Zinssatz gilt anteilmässig für die Steuerbeträge, die während der Gültigkeitsdauer dieses Beschlusses zurückzuzahlen sind.
 
-1
-2
-3
+nGS 2025-068
 
-sGS 811.1.
-In Vollzug ab 1. Januar 2025.
-sGS 811.11.
+# \* Änderungstabelle - Nach Bestimmung
 
-nGS 2024-054
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2025-068 | 09.12.2025 | 01.01.2026 |
 
-811.14
+# \* Änderungstabelle - Nach Erlassdatum
 
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 09.12.2025 | 01.01.2026 | Erlass | Grunderlass | 2025-068 |
 
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2024-054
-
-Erlassdatum Vollzugsbeginn
-26.11.2024
-01.01.2025
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-26.11.2024
-01.01.2025
-Erlass
-
-2
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2024-054
+[^1]: sGS 811.1.
+[^2]: In Vollzug ab 1. Januar 2026.
+[^3]: sGS 811.11.
