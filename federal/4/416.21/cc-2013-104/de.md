@@ -4,8 +4,8 @@ sr: "416.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/104"
 title: "Verordnung vom 30. Januar 2013 über Stipendien für ausländische Studierende und Kunstschaffende in der Schweiz"
 lang: "de"
-version: "2018-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/104/20180901/de/xml/fedlex-data-admin-ch-eli-cc-2013-104-20180901-de-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/104/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2013-104-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Stipendien für ausländische Studierende <br>und Kunstschaffende in der Schweiz
 
-vom 30. Januar 2013 (Stand am 1. September 2018)
+vom 30. Januar 2013 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -77,9 +77,12 @@ Einmal zugesprochene Stipendien können verlängert werden. Die Verlängerung be
 
 Die monatlichen Grundbeträge der Stipendien belaufen sich auf:
 
-- a. 1920 Franken für Personen, die ein Doktorat in der Schweiz vorbereiten (Art. 3 Abs. 2 Bst. a Ziff. 1) oder ein Forschungspraktikum in der Schweiz absolvieren (Art. 3 Abs. 2 Bst. a Ziff. 2);
+- a.[^2]
+  2450 Franken für Personen, die:
+  - 1. ein Doktorat in der Schweiz vorbereiten (Art. 3 Abs. 2 Bst. a Ziff. 1), oder
+  - 2. ein Forschungspraktikum in der Schweiz absolvieren (Art. 3 Abs. 2 Bst. a Ziff. 2);
 - b. 3500 Franken für Personen, die über ein Doktorat verfügen (Art. 3 Abs. 2 Bst. b);
-- c. 1920 Franken für Kunstschaffende (Art. 3 Abs. 3).
+- c.[^3] 2450 Franken für Kunstschaffende (Art. 3 Abs. 3).
 
 ###### Art. 8 Art und Höhe der Zulagen
 
@@ -87,10 +90,10 @@ Die monatlichen Grundbeträge der Stipendien belaufen sich auf:
 
 Das WBF gewährt den Stipendiatinnen und Stipendiaten folgende Zulagen:
 
-- a. einen einmaligen Beitrag von 300 Franken an die Wohnkosten;
+- a.[^4] einen einmaligen Beitrag von 600 Franken an die Wohnkosten;
 - b. die Prämien für die Kranken- und die Unfallversicherung für Stipendiatinnen und Stipendiaten aus Ländern ausserhalb der EU und der EFTA.
 
-<sup>2</sup> Es kann auf begründetes Gesuch hin weitere Zulagen für ausserordentliche Kosten gewähren, namentlich Kosten für den endgültigen Rückflug von Stipendiatinnen und Stipendiaten in ihr Herkunftsland. Für Forschungsreisen der Stipendiatinnen und Stipendiaten werden keine Zulagen gewährt.[^2]
+<sup>2</sup> Es kann auf begründetes Gesuch hin weitere Zulagen für ausserordentliche Kosten gewähren, namentlich Kosten für den endgültigen Rückflug von Stipendiatinnen und Stipendiaten in ihr Herkunftsland. Für Forschungsreisen der Stipendiatinnen und Stipendiaten werden keine Zulagen gewährt.[^5]
 
 <sup>3</sup> Die Zulagen nach Absatz 2 werden in Abhängigkeit von der wirtschaftlichen Lage der Stipendiatin oder des Stipendiaten gewährt.
 
@@ -102,12 +105,15 @@ Das WBF unterstützt die Stellen der Hochschulen, die Stipendiatinnen und Stipen
 
 ###### Art. 10 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 14. Dezember 1987[^3] über Stipendien an ausländische Studierende und Kunstschaffende in der Schweiz wird aufgehoben.
+Die Verordnung vom 14. Dezember 1987[^6] über Stipendien an ausländische Studierende und Kunstschaffende in der Schweiz wird aufgehoben.
 
 ###### Art. 11 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2013 in Kraft.
 
 [^1]: SR 416.2
-[^2]: Fassung gemäss Ziff. I der V vom 20. Juni 2018, in Kraft seit 1. Sept. 2018 (AS 2018 2543).
-[^3]: [AS 1988 165, 2007 2413]
+[^2]: Fassung gemäss Ziff. I der V vom 19. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 783).
+[^3]: Fassung gemäss Ziff. I der V vom 19. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 783).
+[^4]: Fassung gemäss Ziff. I der V vom 19. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 783).
+[^5]: Fassung gemäss Ziff. I der V vom 20. Juni 2018, in Kraft seit 1. Sept. 2018 (AS 2018 2543).
+[^6]: [AS 1988 165; 2007 2413]
