@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 25.03"
 title: "Règlement sur l'organisation des offices cantonaux chargés de l’agriculture, de la nature et de l’eau"
 lang: "fr"
-version: "2025-02-26"
-source: "https://www.lexfind.ch/tolv/251179/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258101/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31349"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 5 25.03: Règlement sur l'organisation des offices cantonaux chargés de 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 26 février 2025
+Dernières modifications au 1er janvier 2026
 
 Règlement sur l'organisation des
 offices cantonaux chargés de
@@ -31,15 +31,15 @@ du 25 avril 2018
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur l'exercice des compétences du Conseil d'Etat et l'organisation de l'administration, du 16 septembre
 1993;
-vu la loi sur les gardes de l'environnement et autres agents techniques chargés de fonctions de police, du 31
-août 2017;
+vu la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du
+pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973; (9)
 vu la loi sur la biodiversité, du 14 septembre 2012;
 vu la loi sur les forêts, du 20 mai 1999;
 vu la loi sur la faune, du 7 octobre 1993;
 vu la loi sur la pêche, du 20 octobre 1994;
 vu la loi instituant une commission consultative de la diversité biologique, du 20 mai 1999;
 vu la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976;
-vu la loi sur la navigation dans les eaux genevoises, du 17 mars 2006;
+vu la loi sur la navigation dans les eaux genevoises, du 14 février 2025; (8)
 vu la loi sur l’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre,
 du 4 décembre 1998;
 vu la loi sur l'occupation des eaux publiques, du 19 septembre 2008,
@@ -51,42 +51,33 @@ Dispositions générales
 
 Art. 1
 Compétences
-1
-Les offices cantonaux(2) chargés de l’agriculture et de la nature, ainsi que de l’eau, sont rattachés au
+1 Les offices cantonaux (2) chargés de l’agriculture et de la nature, ainsi que de l’eau, sont rattachés au
 département du territoire(1) (ci-après : département).
 Office cantonal de l’agriculture et de la nature(2)
-2
-L’office cantonal de l’agriculture et de la nature(2) constitue l'autorité compétente pour l'exécution, sur le
+2 L’office cantonal de l’agriculture et de la nature (2) constitue l'autorité compétente pour l'exécution, sur le
 territoire du canton de Genève, de la législation fédérale et des dispositions cantonales d'application relatives :
 a) à la biodiversité;
 b) aux forêts;
 c) à la protection du paysage, des milieux naturels, de la végétation arborée et de la flore;
 d) à la faune.
-3
-Il est également compétent pour la compensation écologique dans l'agriculture et en ville, les activités de plein
+3 Il est également compétent pour la compensation écologique dans l'agriculture et en ville, les activités de plein
 air, en particulier la randonnée et les campings, l'entretien et l'aménagement de certaines propriétés de l'Etat,
 en particulier les forêts et les sites protégés, ainsi que la police rurale.
-4
-Il est chargé de la police des forêts, haies, arbres isolés, flore, faune, pêche, sites et paysages naturels.
-5
-Sont réservées les dispositions fédérales et cantonales dont il est chargé dans le domaine de l'agriculture.
+4 Il est chargé de la police des forêts, haies, arbres isolés, flore, faune, pêche, sites et paysages naturels.
+5 Sont réservées les dispositions fédérales et cantonales dont il est chargé dans le domaine de l'agriculture.
 Office cantonal de l’eau(2)
-6
-L’office cantonal de l’eau(2) constitue l'autorité compétente pour l'exécution, sur le territoire du canton de
+6 L’office cantonal de l’eau (2) constitue l'autorité compétente pour l'exécution, sur le territoire du canton de
 Genève, de la législation fédérale et des dispositions cantonales d'application relatives à la pêche et à
 l'occupation des eaux publiques. Il est également compétent en matière de navigation.
-7
-Les dispositions fédérales et cantonales dont il est chargé dans le domaine des eaux sont réservées.
+7 Les dispositions fédérales et cantonales dont il est chargé dans le domaine des eaux sont réservées.
 Source SILGENEVE PUBLIC, 1
 
 rsGE M 5 25.03: Règlement sur l'organisation des offices cantonaux chargés de l’agriculture, de la ...
 Art. 1A(7) Dissémination dans l'environnement
-1
-L'office cantonal de l'agriculture et de la nature est l'autorité cantonale compétente au sens des articles 37,
+1 L'office cantonal de l'agriculture et de la nature est l'autorité cantonale compétente au sens des articles 37,
 41, 46, alinéa 4, 49, 51, 52 et 56, alinéa 2, de l'ordonnance fédérale sur l'utilisation d'organismes dans
 l'environnement, du 10 septembre 2008.
-2
-Il assure le contrôle ultérieur au sens des articles 47 et 48 de l'ordonnance fédérale sur l'utilisation
+2 Il assure le contrôle ultérieur au sens des articles 47 et 48 de l'ordonnance fédérale sur l'utilisation
 d'organismes dans l'environnement, du 10 septembre 2008, dans les cas où le service du pharmacien cantonal
 ou le service de la consommation et des affaires vétérinaires ne l’effectuent pas déjà en vertu d’autres
 prescriptions.
@@ -97,18 +88,15 @@ Organisation
 
 Art. 2
 Exercice des compétences – Ordres de service
-1
-L’office cantonal de l’agriculture et de la nature et l’office cantonal de l’eau répartissent au sein des directions
-et services qui les composent l'exercice des compétences citées à l'article 1, alinéas 2, 3, 4 et 6.(6)
-2
-Ils désignent les fonctions comportant des compétences de police et les agents devant être assermentés.
-3
-Des ordres de service fixent la répartition des tâches et la marche de ces offices cantonaux(2), en particulier en
-ce qui concerne les armes, les véhicules, les transmissions, les horaires irréguliers et les services de piquet.
-Art. 3
+1 L’office cantonal de l’agriculture et de la nature et l’office cantonal de l’eau répartissent au sein des directions
+et services qui les composent l'exercice des compétences citées à l'article 1, alinéas 2, 3, 4 et 6. (6)
+2 Ils désignent les fonctions comportant des compétences de police et les agents devant être assermentés.
+3 Des ordres de service fixent la répartition des tâches et la marche de ces offices cantonaux, en particulier en
+ce qui concerne les armes, les véhicules et les transmissions. (9)
+Art. 3(8)
 Gardes-ports
-Les gardes-ports sont rattachés à l’office cantonal de l’eau(2) et leur fonction est principalement régie par la loi
-sur la navigation dans les eaux genevoises, du 17 mars 2006.
+Les gardes-ports sont rattachés à l’office cantonal de l’eau et leur fonction est principalement régie par la loi sur
+la navigation dans les eaux genevoises, du 14 février 2025.
 Art. 4
 Moyens de transmission, de transport et d’engagement
 L’office cantonal de l’agriculture et de la nature(2) et l’office cantonal de l’eau(2) disposent des moyens de
@@ -117,8 +105,8 @@ tâches.
 
 Chapitre III
 
-Gardes de l'environnement et agents techniques chargés de fonctions
-de police
+Gardes de l'environnement et agents techniques chargés de
+fonctions de police
 
 Section 1
 
@@ -126,7 +114,7 @@ Gardes de l'environnement
 
 Art. 5
 Rattachement
-Les gardes de l'environnement sont rattachés à l’office cantonal de l’agriculture et de la nature(2). Leur fonction
+Les gardes de l'environnement sont rattachés à l’office cantonal de l’agriculture et de la nature (2). Leur fonction
 est notamment régie par la loi sur les gardes de l'environnement et autres agents techniques chargés de
 fonctions de police, du 31 août 2017, ainsi que par le présent règlement.
 Art. 6
@@ -158,7 +146,7 @@ Source SILGENEVE PUBLIC, 2
 
 rsGE M 5 25.03: Règlement sur l'organisation des offices cantonaux chargés de l’agriculture, de la ...
 a) à la loi fédérale sur les forêts, du 4 octobre 1991, et à son ordonnance, du 30 novembre 1992;
-b) à loi fédérale sur la protection de la nature et du paysage, du 1er juillet 1966, et à son ordonnance, du 16
+b) à loi fédérale sur la protection de la nature et du paysage, du 1 er juillet 1966, et à son ordonnance, du 16
 janvier 1991;
 c) à l'ordonnance fédérale sur la protection des zones alluviales d’importance nationale, du 28 octobre 1992;
 d) à l'ordonnance fédérale sur la protection des bas-marais d’importance nationale, du 7 septembre 1994;
@@ -199,7 +187,7 @@ Compétence matérielle – droit fédéral
 Les agents techniques chargés de fonctions de police à l’office cantonal de l’agriculture et de la nature (2) sont
 habilités à traiter les contraventions :
 a) à la loi fédérale sur les forêts, du 4 octobre 1991, et à son ordonnance, du 30 novembre 1992;
-b) à loi fédérale sur la protection de la nature et du paysage, du 1er juillet 1966 et à son ordonnance, du 16
+b) à loi fédérale sur la protection de la nature et du paysage, du 1 er juillet 1966 et à son ordonnance, du 16
 janvier 1991;
 c) à l'ordonnance fédérale sur la protection des zones alluviales d’importance nationale, du 28 octobre 1992;
 d) à l'ordonnance fédérale sur la protection des bas-marais d’importance nationale, du 7 septembre 1994;
@@ -212,14 +200,14 @@ qui parviennent à leur connaissance dans l'exercice de leurs compétences maté
 Sous-section 2 Office cantonal de l’eau(2)
 Art. 10
 Compétence matérielle – droit cantonal
-Les agents techniques chargés de fonctions de police à l’office cantonal de l’eau(2) sont habilités à faire appliquer
+Les agents techniques chargés de fonctions de police à l’office cantonal de l’eau (2) sont habilités à faire appliquer
 les dispositions suivantes de droit cantonal :
 a) loi sur la pêche, du 20 octobre 1994, et son règlement d'application, du 15 décembre 1999;
 b) règlement d’application de la loi fédérale sur la protection des animaux, du 15 juin 2011;
 c) loi sur les eaux, du 5 juillet 1961, et son règlement d'exécution, du 15 mars 2006.
 Art. 11
 Compétence matérielle – droit international, fédéral et intercantonal
-Les agents techniques chargés de fonctions de police à l’office cantonal de l’eau(2) sont habilités à traiter les
+Les agents techniques chargés de fonctions de police à l’office cantonal de l’eau (2) sont habilités à traiter les
 contraventions :
 a) à la loi fédérale sur la pêche, du 21 juin 1991, et à son ordonnance, du 24 novembre 1993;
 Source SILGENEVE PUBLIC, 3
@@ -236,44 +224,75 @@ Droits et devoirs
 
 Art. 12
 Armes de chasse et autres engins
-1
-L’office cantonal de l’agriculture et de la nature(2) peut, en cas de nécessité, désigner, par ordre de service,
+1 L’office cantonal de l’agriculture et de la nature (2) peut, en cas de nécessité, désigner, par ordre de service,
 des collaborateurs, ayant les compétences nécessaires, habilités à utiliser toutes les armes de chasse,
 systèmes particuliers de visée et engins spéciaux de capture, pour les besoins du service.
-2
-Les conditions d'emploi, en particulier le contrôle et l'aptitude dans le maniement de ces armes et engins,
+2 Les conditions d'emploi, en particulier le contrôle et l'aptitude dans le maniement de ces armes et engins,
 relèvent d'un ordre de service.
-Art. 13
-Animaux
-L’office cantonal de l’agriculture et de la nature(2) peut autoriser, par ordre de service, l'utilisation d'animaux pour
-les interventions.
-Art. 14
+Art. 13(9)
+
+Chiens de service
+Conditions d’admission
+1 Dans le cadre de leurs activités, les gardes de l’environnement peuvent intervenir avec des chiens reconnus,
+après examen, aptes au service.
+2 L'office cantonal de l'agriculture et de la nature détermine le nombre de chiens en fonction des besoins du
+service et définit les conditions d’admission.
+3 Les chiens sont la propriété des conductrices et conducteurs de chien, qui les acquièrent à leurs frais. La
+conductrice ou le conducteur de chien ne peut travailler qu'avec le chien dont elle ou il est propriétaire.
+Rôle
+4 Un rôle des chiens aptes au service doit être tenu par l’office cantonal de l’agriculture et de la nature, avec au
+minimum le nom du chien, sa date de naissance, le numéro de la puce, le nom de la ou du propriétaire, l’autorité
+qui a reconnu son aptitude au service et la date de la déclaration d’aptitude.
+5 La cessation d'activité d’une conductrice ou d'un conducteur de chien au sein des gardes de l’environnement
+entraîne le retrait automatique de l’inscription au rôle du ou des chiens.
+Entraînement et qualification
+6 Les conductrices et conducteurs de chien doivent soumettre les chiens à un entraînement régulier, selon un
+programme établi par l’office cantonal de l’agriculture et de la nature.
+7 Les conductrices et conducteurs de chien sont évalués par l’office cantonal de l’agriculture et de la nature
+avec leur chien, une fois par année, sur les disciplines pour lesquelles le chien est formé. Si l'évaluation de la
+conductrice ou du conducteur de chien ou de son chien se révèle insuffisante, les entraînements nécessaires
+sont organisés. En cas d'échec répété dans les 2 mois, le chien est retiré du rôle, avec la possibilité de repasser
+l'examen d'aptitude au service après un délai d’attente de 4 mois.
+Responsabilité civile
+8 Lors des engagements opérationnels, les conductrices et conducteurs de chien sont assurés en responsabilité
+civile par l’employeur.
+Autres conditions
+9 L'office cantonal de l'agriculture et de la nature définit les conditions d’admission des chiens en formation.
+Art. 13A(9) Prise en charge financière des chiens de service
+1 Un montant unique de 700 francs est versé à la conductrice ou au conducteur de chien après l’inscription du
+chien au rôle.
+2 En cas de mort d’un chien reconnu apte au service durant un engagement opérationnel, un montant unique
+pour perte du chien de 1 000 francs est versé à la ou au propriétaire pour autant que sa responsabilité ne soit
+pas engagée.
+3 Tant que le chien est inscrit au rôle, la conductrice ou le conducteur de chien a droit à :
+a) la prise en charge de l’impôt annuel sur les chiens;
+b) une allocation mensuelle forfaitaire de 65 francs (valeur au 1er janvier 2026); cette dernière est indexée au
+coût de la vie.
+4 L’employeur prend entièrement à sa charge les frais de vétérinaire et de médicaments résultant d’un accident
+ou d’une mort durant la période d’engagement opérationnel d’un chien apte au service pour autant :
+a) qu’une annonce soit faite immédiatement auprès de la hiérarchie;
+b) qu’un justificatif des frais soit fourni.
+Art. 14(9)
+
 Indemnités
-1
-Le personnel de l'office cantonal de l'agriculture et de la nature et de l'office cantonal de l'eau exerçant des
-fonctions manuelles bénéficie d’une indemnité pour inconvénients de service selon le système prévu par le
-règlement fixant le statut des membres du personnel exerçant des fonctions manuelles, du 21 juin 1976.(6)
-2
-Pour compenser les horaires irréguliers, notamment ceux effectués de nuit, les week-ends et jours fériés, les
-gardes de l’environnement et les gardes-ports bénéficient d’une indemnité pour inconvénients de service
-calculée selon le système prévu par le règlement fixant le statut des membres du personnel exerçant des
-fonctions manuelles, du 21 juin 1976.
-3
-Le personnel portant une arme de défense personnelle ainsi que le personnel titulaire du titre d'instructeur de
-tir perçoit une indemnité forfaitaire mensuelle de 113 francs (valeur au 1er janvier 2013).(a)
-4
-Le personnel de l'office cantonal de l'agriculture et de la nature et de l'office cantonal de l'eau mettant à
-disposition des locaux privés pour des véhicules professionnels, ou devant entretenir des vêtements de travail
-et uniformes, reçoit une indemnité forfaitaire mensuelle de 113 francs (valeur au 1er janvier 2013).(6)
-5
-L’office cantonal de l’agriculture et de la nature(2) fixe l’indemnité à laquelle ont droit les gardes de
-l'environnement autorisés à utiliser un chien ou d’autres animaux pour les besoins du service.
-6
-Les indemnités mentionnées aux alinéas 3 et 4 sont indexées au coût de la vie. Leur versement est suspendu
-dès le deuxième mois d'absence pour cause de maladie ou d’accident.
+Source SILGENEVE PUBLIC, 4
+
+rsGE M 5 25.03: Règlement sur l'organisation des offices cantonaux chargés de l’agriculture, de la ...
+1 Les gardes de l’environnement et les gardes-ports, munis d’une arme de défense personnelle dans le cadre
+
+de leurs missions, perçoivent une indemnité forfaitaire mensuelle de 118 francs (valeur au 1er janvier 2026).
+2 Le membre du personnel mettant à disposition des locaux privés pour des véhicules professionnels, ou devant
+entretenir des vêtements de travail et uniformes, et dont la classe salariale est égale ou inférieure à 17 reçoit
+une indemnité forfaitaire mensuelle de 118 francs (valeur au 1er janvier 2026).
+3 Ces indemnités sont indexées au coût de la vie.
+4 Le versement des indemnités prévues aux alinéas 1 et 2 cesse après 60 jours d'absence consécutifs du
+membre du personnel, quel qu'en soit le motif.
+Art. 14A(9) Service de piquet des gardes de l’environnement
+En fonction des besoins avérés de l’office cantonal de l’agriculture et de la nature, les gardes de l’environnement
+peuvent être soumis à des services de piquet en dehors de leur horaire de travail.
 Art. 15
 Permis de pêche
-Le département peut réglementer l'exercice de la pêche pour le personnel de l’office cantonal de l’eau(2).
+Le département peut réglementer l'exercice de la pêche pour le personnel de l’office cantonal de l’eau (2).
 
 Chapitre V
 
@@ -285,10 +304,8 @@ Le règlement d’application de la loi sur l’organisation des directions gén
 et de la nature, du 11 septembre 2013, est abrogé.
 Art. 17
 Entrée en vigueur
-1
-Le présent règlement entre en vigueur le 1er mai 2018.
-2
-Fait exception l'article 14, alinéas 3 et 4, qui entre en vigueur avec effet au 15 mai 2016.
+1 Le présent règlement entre en vigueur le 1er mai 2018.
+2 Fait exception l'article 14, alinéas 3 et 4, qui entre en vigueur avec effet au 15 mai 2016.
 
 RSG
 
@@ -302,6 +319,21 @@ Modifications et commentaire :
 a. ad 14/3, 14/4 : (autre date d’entrée en
 vigueur)
 1. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+2. n.t. : rectification selon 7C/1, B 2 05
+(intitulé du règlement, 1/1, 1/2 (sousnote), 1/2 phr. 1, 1/6 (sous-note), 1/6,
+2/1, 2/3, 3, 4, 5, sous-section 1 de la
+section 2 du chap. III, 8 phr. 1, 9 phr. 1,
+sous-section 2 de la section 2 du
+chap. III, 10 phr. 1, 11 phr. 1, 12/1, 13,
+14/5, 15)
+3. n.t. : 6/a, 8/a
+4. n. : 8/h
+5. n.t. : rectification selon 7C/1, B 2 05
+(14/1, 14/4)
+6. n.t. : 2/1, 14/1, 14/4
+7. n. : 1A
+8. n.t. : 9°cons., 3
+9. n. : 13A, 14A; n.t. : 2°cons., 2/3, 13, 14
 
 Date
 d'adoption
@@ -318,27 +350,9 @@ vigueur
 15.05.2016
 
 04.09.2018
-
-04.09.2018
-Source SILGENEVE PUBLIC, 4
-
-rsGE M 5 25.03: Règlement sur l'organisation des offices cantonaux chargés de l’agriculture, de la ...
-2. n.t. : rectification selon 7C/1, B 2 05
-(intitulé du règlement, 1/1, 1/2 (sousnote), 1/2 phr. 1, 1/6 (sous-note), 1/6,
-2/1, 2/3, 3, 4, 5, sous-section 1 de la
-section 2 du chap. III, 8 phr. 1, 9 phr. 1,
-sous-section 2 de la section 2 du
-chap. III, 10 phr. 1, 11 phr. 1, 12/1, 13,
-14/5, 15)
-3. n.t. : 6/a, 8/a
-4. n. : 8/h
-5. n.t. : rectification selon 7C/1, B 2 05
-(14/1, 14/4)
-6. n.t. : 2/1, 14/1, 14/4
-7. n. : 1A
-
 18.02.2019
 
+04.09.2018
 18.02.2019
 
 18.09.2019
@@ -351,8 +365,12 @@ chap. III, 10 phr. 1, 11 phr. 1, 12/1, 13,
 
 20.03.2024
 15.01.2025
+15.10.2025
+17.12.2025
 
 01.04.2024
 26.02.2025
+01.01.2026
+01.01.2026
 
 Source SILGENEVE PUBLIC, 5
