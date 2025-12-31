@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/822"
 title: "Verordnung vom 16. November 2016 über die Anerkennung von EU-Genehmigungen und über technische Anforderungen an Motorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge sowie Motorfahrräder (TAFV 3)"
 short: "TAFV 3"
 lang: "de"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/822/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2016-822-20250701-de-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/822/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2016-822-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Anerkennung von EU-Genehmigungen und <br>über technisch
 
 (TAFV 3)
 
-vom 16. November 2016 (Stand am 1. Juli 2025)
+vom 16. November 2016 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -37,17 +37,17 @@ Diese Verordnung regelt:
 
 ###### Art. 2 Fahrzeugprüfung und Abgaswartung
 
-Die Zulassungsprüfung, die Nachprüfung und die Abgaswartung von Fahrzeugen nach Artikel 1 Absatz 2 richten sich nach der VTS[^3].
+Die Zulassungsprüfung, die Nachprüfung und die Abgaswartung von Fahrzeugen nach Artikel 1 Absatz 2 richten sich nach der VTS[^3].[^4]
 
 ###### Art. 3 Begriffe
 
-Es gelten die Begriffsbestimmungen der Verordnung vom 19. Juni 1995[^4] über die Typengenehmigung von Strassenfahrzeugen.
+Es gelten die Begriffsbestimmungen der Verordnung vom 19. Juni 1995[^5] über die Typengenehmigung von Strassenfahrzeugen.
 
 ###### Art. 4 Internationale Regelungen
 
-<sup>1</sup> Die in dieser Verordnung aufgeführten EU-Rechtsakte gelten in der in Anhang 2 VTS[^5] festgelegten Fassung.
+<sup>1</sup> Die in dieser Verordnung aufgeführten EU-Rechtsakte gelten in der in Anhang 2 VTS[^6] festgelegten Fassung.
 
-<sup>2</sup> Verweisen diese EU-Rechtsakte ihrerseits auf Bestimmungen anderer EU-Rechtsakte oder auf Bestimmungen von UNECE-Reglementen[^6], so gelten auch diese Bestimmungen; massgebend ist dabei die in Anhang 2 VTS festgelegte Fassung.
+<sup>2</sup> Verweisen diese EU-Rechtsakte ihrerseits auf Bestimmungen anderer EU-Rechtsakte oder auf Bestimmungen von UNECE-Reglementen[^7], so gelten auch diese Bestimmungen; massgebend ist dabei die in Anhang 2 VTS festgelegte Fassung.
 
 <sup>3</sup> Für die Anwendung der in Anhang 2 VTS aufgeführten internationalen Regelungen gelten die in den jeweiligen Regelungen enthaltenen Übergangsbestimmungen, wobei für die Zulassung auf den Zeitpunkt der Einfuhr oder der Herstellung in der Schweiz abgestellt wird.
 
@@ -65,7 +65,7 @@ Nicht anerkannt werden Genehmigungen und Bescheinigungen für:
 
 - a. Fahrzeuge eines Fahrzeugtyps nach Artikel 42 der Verordnung (EU) Nr. 168/2013;
 - b. Fahrzeuge, die auch auf Schienen, zu Wasser oder in der Luft verwendet werden;
-- c. Ausnahmefahrzeuge (Art. 25 Abs. 1 VTS[^7]) und Arbeitsfahrzeuge (Art. 13 Abs. 1 und 22 Abs. 1 VTS).
+- c. Ausnahmefahrzeuge (Art. 25 Abs. 1 VTS[^8]) und Arbeitsfahrzeuge (Art. 13 Abs. 1 und 22 Abs. 1 VTS).
 
 ###### Art. 7 Technische Anforderungen
 
@@ -81,11 +81,11 @@ Absatz 1 gilt nicht für:
 
 ###### Art. 8 Verhältnis zu den technischen Anforderungen nach der VTS
 
-Für Fahrzeuge, für die keine EU-Genehmigungen nach Artikel 6 Absatz 1 oder entsprechende Konformitätserklärungen des Herstellers oder der Herstellerin vorliegen, gelten die technischen Anforderungen der VTS[^8].
+Für Fahrzeuge, für die keine EU-Genehmigungen nach Artikel 6 Absatz 1 oder entsprechende Konformitätserklärungen des Herstellers oder der Herstellerin vorliegen, gelten die technischen Anforderungen der VTS[^9].
 
 ###### Art. 9 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 2. September 1998[^9] über technische Anforderungen an Motorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge wird aufgehoben.
+Die Verordnung vom 2. September 1998[^10] über technische Anforderungen an Motorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge wird aufgehoben.
 
 ###### Art. 10 Inkrafttreten
 
@@ -99,7 +99,7 @@ Anhang 1
 
 | EU | Schweiz |
 |---|---|
-| zweirädriges Kraftrad (L3e) | Motorrad nach Artikel 14 Buchstabe a VTS[^10] ohne Seitenwagen |
+| zweirädriges Kraftrad (L3e) | Motorrad nach Artikel 14 Buchstabe a VTS[^11] ohne Seitenwagen |
 | zweirädriges Kraftrad mit Beiwagen (L4e) | Motorrad nach Artikel 14 Buchstabe a VTS mit Seitenwagen |
 | leichtes zweirädriges Kraftfahrzeug (L1e) | Kleinmotorrad (Art. 14 Bst. b VTS) |
 | zweirädriges Kleinkraftrad (L1e-B) | Kleinmotorrad |
@@ -143,10 +143,11 @@ Anhang 3
 [^1]: SR 741.01
 [^2]: SR 741.41
 [^3]: SR 741.41
-[^4]: SR 741.511
-[^5]: SR 741.41
-[^6]: Textausgaben der UNECE-Reglemente können beim Bundesministerium für Verkehr und digitale Infrastruktur der Bundesrepublik Deutschland kostenlos abgerufen werden unter www.bmvi.de > Verkehr und Mobilität > Verkehrsteilnehmer > Fahrzeuge > KfZ‑technische Vorschriften > UN/ECE-Regelungen, oder sie können gegen Bezahlung bezogen werden beim Bundesamt für Strassen, Abteilung Strassenverkehr, 3003 Bern.
-[^7]: SR 741.41
+[^4]: Die Änd. vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 betrifft nur den italienischen Text (AS 2025 649).
+[^5]: SR 741.511
+[^6]: SR 741.41
+[^7]: Textausgaben der UNECE-Reglemente können beim Bundesministerium für Verkehr und digitale Infrastruktur der Bundesrepublik Deutschland kostenlos abgerufen werden unter www.bmvi.de > Verkehr und Mobilität > Verkehrsteilnehmer > Fahrzeuge > KfZ‑technische Vorschriften > UN/ECE-Regelungen, oder sie können gegen Bezahlung bezogen werden beim Bundesamt für Strassen, Abteilung Strassenverkehr, 3003 Bern.
 [^8]: SR 741.41
-[^9]: [AS 1998 2487, 2000 2403, 2002 3184, 2003 1824, 2009 5803, 2012 1919, 2015 509]
-[^10]: SR 741.41
+[^9]: SR 741.41
+[^10]: [AS 1998 2487; 2000 2403; 2002 3184; 2003 1824; 2009 5803; 2012 1919; 2015 509]
+[^11]: SR 741.41
