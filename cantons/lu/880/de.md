@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "880"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/880/versions/3309/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/880/versions/4670/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11006"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zu den Bundesgesetzen über die Alters- und Hinterlassenen
 
 (Gesetz über das Sozialversicherungszentrum; SoVZG)
 
-vom 10.09.2018 (Stand 01.01.2019)
+vom 10.09.2018 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -88,14 +88,14 @@ beschliesst:
 
 <sup>2</sup> Der Verwaltungsrat
 
-- a. wählt die Geschäftsleitung und deren Vorsitzenden oder Vorsitzende,
-- b. erteilt und widerruft die Genehmigung der Wahl des Personals der zweiten Hierarchiestufe des Sozialversicherungszentrums,
+- a. \* stellt die Geschäftsleitung und deren Vorsitzenden oder Vorsitzende an,
+- b. \* erteilt und widerruft die Genehmigung der Anstellung des Personals der zweiten Hierarchiestufe des Sozialversicherungszentrums,
 - c. bezeichnet die Revisionsstelle,
 - d. erlässt die notwendigen Reglemente, wie das Geschäftsreglement und das Personalreglement,
 - e. genehmigt das Organigramm und den Stellenplan des Sozialversicherungszentrums,
 - f. stellt Gesuche für die Ausführung von Aufgaben der Ausgleichskasse durch Dritte nach Artikel 63 Absatz 5 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^5],
 - g. legt die Grundsätze zur Erhebung der Verwaltungskostenbeiträge nach Artikel 69 Absatz 1 AHVG fest,
-- h. erteilt und widerruft die Genehmigung der Wahl der Leiterinnen und Leiter der AHV-Zweigstellen,
+- h. \* erteilt und widerruft die Genehmigung der Anstellung der Leiterinnen und Leiter der AHV-Zweigstellen,
 - i. legt den Beitrag an die Kosten der AHV-Zweigstellen fest,
 - j. beschliesst das Budget, die Jahresrechnung und den Jahresbericht des Sozialversicherungszentrums und der Ausgleichskasse; vorbehalten bleibt der Beschluss des Budgets der IV-Stelle sowie des Budgets des Geschäftsfeldes Wirtschaft und Arbeit betreffend die obligatorische Arbeitslosenversicherung durch den Bund,
 - k. nimmt von den Berichten der Revisionsstelle Kenntnis,
@@ -162,11 +162,11 @@ beschliesst:
 
 ###### § 14 Führung
 
-<sup>1</sup> Der Gemeinderat wählt zur Sicherstellung der ordnungsgemässen Führung der AHV-Zweigstelle einen Leiter oder eine Leiterin und stellt das notwendige Personal zur Verfügung.
+<sup>1</sup> Der Gemeinderat stellt zur Sicherstellung der ordnungsgemässen Führung der AHV-Zweigstelle einen Leiter oder eine Leiterin an und stellt das notwendige Personal zur Verfügung. \*
 
-<sup>2</sup> Die Wahl des Leiters oder der Leiterin der AHV-Zweigstelle ist vom Verwaltungsrat zu genehmigen. Die Genehmigung erfolgt nach dem Bestehen einer von der Ausgleichskasse durchgeführten Fähigkeitsprüfung.
+<sup>2</sup> Die Anstellung des Leiters oder der Leiterin der AHV-Zweigstelle ist vom Verwaltungsrat zu genehmigen. Die Genehmigung erfolgt nach dem Bestehen einer von der Ausgleichskasse durchgeführten Fähigkeitsprüfung. \*
 
-<sup>3</sup> Ist die ordnungsgemässe Führung einer Zweigstelle nicht gewährleistet, trifft die Ausgleichskasse die erforderlichen Massnahmen und beantragt dem Verwaltungsrat nötigenfalls den Widerruf der Genehmigung der Wahl des Leiters oder der Leiterin der AHV-Zweigstelle.
+<sup>3</sup> Ist die ordnungsgemässe Führung einer Zweigstelle nicht gewährleistet, trifft die Ausgleichskasse die erforderlichen Massnahmen und beantragt dem Verwaltungsrat nötigenfalls den Widerruf der Genehmigung der Anstellung des Leiters oder der Leiterin der AHV-Zweigstelle. \*
 
 ## 1.6 Arbeitgeberkontrolle
 
@@ -257,12 +257,24 @@ K 2018 2952 | G 2018-066
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 10.09.2018 | 01.01.2019 | Erstfassung | K 2018 2952 \| G 2018-066 |
+| § 7 Abs. 2, a. | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 7 Abs. 2, b. | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 7 Abs. 2, h. | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 14 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 14 Abs. 2 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 14 Abs. 3 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 10.09.2018 | 01.01.2019 | Erlass | Erstfassung | K 2018 2952 \| G 2018-066 |
+| 20.10.2025 | 01.01.2026 | § 7 Abs. 2, a. | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 7 Abs. 2, b. | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 7 Abs. 2, h. | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 14 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 14 Abs. 2 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 14 Abs. 3 | geändert | G 2026-004 |
 
 [^1]: SR 831.10
 [^2]: SR 831.20
