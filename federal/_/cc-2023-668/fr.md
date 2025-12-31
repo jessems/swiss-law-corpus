@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/668"
 title: "Ordonnance du SEFRI du 3 novembre 2023 sur la formation professionnelle initiale d’agente de propreté AFP / agent de propreté AFP"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/668/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2023-668-20240401-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/668/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2023-668-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’agente de propreté AFP / agent de propreté AFP
 
-du 3 novembre 2023 (État le 1<sup>er</sup> avril 2024)
+du 3 novembre 2023 (État le 1<sup>er</sup> janvier 2026)
 
 | 80105 | Agente de propreté AFP / <br>Agent de propreté AFP Praktikerin Reinigungstechnik EBA / <br>Praktiker Reinigungstechnik EBA Addetta tecnica di pulizia CFP / <br>Addetto tecnico di pulizia CFP |
 |---|---|
@@ -111,7 +111,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -125,10 +125,10 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 | Année | Cours | Intitulé du cours et domaines de compétences opérationnelles | Nombre de jours |
 |---|---|---|---|
-| 1 | 1 | Préparation et réalisation de prestations de nettoyage: bases Préparation de prestations de nettoyageNettoyage de bâtiments et d’objets | 4 |
-| 1 | 2 | Préparation, réalisation et clôture de prestations de nettoyage: approfondissement Préparation de prestations de nettoyage Nettoyage de bâtiments et d’objetsClôture de prestations de nettoyage | 4 |
-| 2 | 3 | Appareils, machines et accessoires pour les prestations de nettoyage Nettoyage de bâtiments et d’objetsClôture de prestations de nettoyage Préparation d’appareils, de machines et d’accessoires | 4 |
-| 2 | 4 | Utilisation et association de techniques de nettoyage Préparation de prestations de nettoyage Nettoyage de bâtiments et d’objetsClôture de prestations de nettoyage Préparation d’appareils, de machines et d’accessoires | 4 |
+| 1 | 1 | Préparation et réalisation de prestations de nettoyage: bases Préparation de prestations de nettoyageNettoyage de bâtiments et d’objets | 4 |
+| 1 | 2 | Préparation, réalisation et clôture de prestations de nettoyage: approfondissement Préparation de prestations de nettoyage Nettoyage de bâtiments et d’objetsClôture de prestations de nettoyage | 4 |
+| 2 | 3 | Appareils, machines et accessoires pour les prestations de nettoyage Nettoyage de bâtiments et d’objetsClôture de prestations de nettoyage Préparation d’appareils, de machines et d’accessoires | 4 |
+| 2 | 4 | Utilisation et association de techniques de nettoyage Préparation de prestations de nettoyage Nettoyage de bâtiments et d’objetsClôture de prestations de nettoyage Préparation d’appareils, de machines et d’accessoires | 4 |
 | Total | **16** |  |  |
 
 <sup>3</sup> Aucun cours interentreprises ne doit avoir lieu durant le dernier semestre de la formation professionnelle initiale.
@@ -137,7 +137,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^7] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -160,7 +160,7 @@ Le plan de formation:
 Les personnes ci-après remplissent les exigences posées aux formateurs:
 
 - a. les agents de propreté CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
-- b. les agents de propreté CFC selon l’ancien droit[^8] justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- b. les agents de propreté CFC selon l’ancien droit[^9] justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - c. les titulaires d’un CFC dans une profession apparentée justifiant des connaissances professionnelles requises propres aux agents de propreté CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - d. les titulaires d’un titre correspondant de la formation professionnelle supérieure justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent.
 
@@ -239,7 +239,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 2 | Nettoyage de bâtiments et d’objets<br>Clôture de prestations de nettoyage | 60 % |
 | 3 | Entretien professionnel | 20 % |
 
-- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^10] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
@@ -336,7 +336,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 15 septembre 2010 sur la formation professionnelle initiale d’agente de propreté / agent de propreté avec attestation fédérale de formation professionnelle (AFP)[^10] est abrogée.
+L’ordonnance du SEFRI du 15 septembre 2010 sur la formation professionnelle initiale d’agente de propreté / agent de propreté avec attestation fédérale de formation professionnelle (AFP)[^12] est abrogée.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -355,8 +355,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2024.
 [^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^4]: RS 822.115
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^6]: RS 412.101.241
-[^7]: Le plan de formation du 3 novembre 2023 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^8]: RO 2010 5453; 2017 7331
-[^9]: RS 412.101.241
-[^10]: [RO 2010 5451; 2017 7331 ch. I 102 et II 102]
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: Le plan de formation du 3 novembre 2023 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^9]: RO 2010 5453; 2017 7331
+[^10]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^11]: RS 412.101.241
+[^12]: [RO 2010 5451; 2017 7331 ch. I 102 et II 102]
