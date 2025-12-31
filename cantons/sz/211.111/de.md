@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "211.111"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188170/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260329/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16817"
 format: "pdf-layout"
 ---
@@ -105,7 +105,15 @@ Wer ein Kind unbestimmter Abstammung findet, hat sofort die Kindesschutzbehörde
 
 ###### § 11[^13] Inländische Gerichtsurteile, Verwaltungsverfügungen und Einbürgerungen
 
-Im Kanton ergangene Gerichtsurteile, Verwaltungsverfügungen und Einbürgerungen oder entsprechende Mitteilungen sind dem zuständigen Zivilstandsamt zur weiteren Veranlassung zuzustellen.
+<sup>1</sup> Für die Beurkundung der im Kanton ergangenen Gerichtsurteile, Verwaltungsverfügungen und Einbürgerungen sind die Zivilstandsämter in folgender Reihenfolge zuständig:
+
+- 1. das Zivilstandsamt am schwyzerischen Wohnsitz einer der beteiligten Personen;
+- 2. das Zivilstandsamt am schwyzerischen Heimatort einer der beteiligten Personen;
+- 3. das Zivilstandsamt am Sitz der Behörde, die erstinstanzlich entschieden hat.
+
+<sup>2</sup> Vorbehalten bleiben die geregelten Zuständigkeiten gemäss der eidgenössischen Zivilstandsverordnung.
+
+<sup>3</sup> Die Mitteilung ist direkt dem für die Beurkundung zuständigen Zivilstandsamt zuzustellen.
 
 ###### § 12[^14] Ausländische Entscheidungen oder Urkunden
 
@@ -144,8 +152,17 @@ Die Zivilstandsämter haben bis 31. Dezember 2010 alle lebenden Personen des Fam
 
 <sup>2</sup> Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Verordnung über die Ausstellung von Ausweisschriften vom 2. November 1959:[^22] § 1 Abs. 1 [^1] Der Heimatschein wird von dem für die Heimatgemeinde zuständigen Zivilstandsbeamten ausgestellt und unterzeichnet.
-- b) Verordnung über das Bestattungs- und Friedhofwesen vom 16. Januar 1990:[^23] § 21 Abs. 2 [^2] Die Bewilligung wird von der von der Gemeinde bezeichneten Amtsstelle erteilt und setzt eine ärztliche Todesbescheinigung voraus.
+- a) Verordnung über die Ausstellung von Ausweisschriften vom 2. November 1959:[^22]
+
+§ 1 Abs. 1
+
+<sup>1</sup> Der Heimatschein wird von dem für die Heimatgemeinde zuständigen Zivilstandsbeamten ausgestellt und unterzeichnet.
+
+- b) Verordnung über das Bestattungs- und Friedhofwesen vom 16. Januar 1990:[^23]
+
+§ 21 Abs. 2
+
+<sup>2</sup> Die Bewilligung wird von der von der Gemeinde bezeichneten Amtsstelle erteilt und setzt eine ärztliche Todesbescheinigung voraus.
 
 ###### § 18 Veröffentlichung und Inkrafttreten
 
@@ -153,7 +170,7 @@ Die Zivilstandsämter haben bis 31. Dezember 2010 alle lebenden Personen des Fam
 
 <sup>2</sup> Sie tritt unter Vorbehalt der Genehmigung durch den Bund[^24] am 1. Januar 2004[^25] in Kraft.
 
-[^1]: GS 20-434 mit Änderungen vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111a), vom 23. März 2010 (GS 22-106), vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131j), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63f), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 20. August 2019 (GS 25-59).
+[^1]: GS 20-434 mit Änderungen vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111a), vom 23. März 2010 (GS 22-106), vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131j), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63f), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 20. August 2019 (GS 25-59) und vom 25. November 2025 (GS 27-82).
 [^2]: SR 210.
 [^3]: SR 210.
 [^4]: SR 211.112.2.
@@ -165,7 +182,7 @@ Die Zivilstandsämter haben bis 31. Dezember 2010 alle lebenden Personen des Fam
 [^10]: Fassung vom 18. Dezember 2012.
 [^11]: Abs. 2 in der Fassung vom 20. August 2019.
 [^12]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 20. August 2019.
-[^13]: Fassung vom 23. März 2010.
+[^13]: Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 25. November 2025.
 [^14]: Bst. a und b in der Fassung vom 23. März 2010; Einleitungssatz in der Fassung vom 20. August 2019.
 [^15]: Abs. 1 in der Fassung vom 17. Dezember 2013; Abs. 2 in der Fassung vom 20. August 2019.
 [^16]: SRSZ 234.110.
@@ -177,4 +194,4 @@ Die Zivilstandsämter haben bis 31. Dezember 2010 alle lebenden Personen des Fam
 [^22]: SRSZ 113.111.
 [^23]: SRSZ 575.111.
 [^24]: Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 8. Dezember 2003 und Änderung vom 23. März 2010 am 17. Mai 2010.
-[^25]: Abl 2003 1838; Änderungen vom 19. Dezember 2006 sind am 1. Januar 2007 (Abl 2007 51), vom 23. März 2010 am 1. Januar 2010 (Abl 2010 1267), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 20. August 2019 am 31. August 2019 (§ 2 Abs. 3, Abl 2019 2021) bzw. 1. Januar 2020 (§ 2 Abs. 1 und 2, § 3 Überschrift, Abs. 1 und 3, § 9 Abs. 2, § 10 Abs. 1 und 2, § 12 Einleitungssatz, § 13 Abs. 2 und § 14 Abs. 1, Abl 2019 2021) in Kraft getreten.
+[^25]: Abl 2003 1838; Änderungen vom 19. Dezember 2006 sind am 1. Januar 2007 (Abl 2007 51), vom 23. März 2010 am 1. Januar 2010 (Abl 2010 1267), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 20. August 2019 am 31. August 2019 (§ 2 Abs. 3, Abl 2019 2021) bzw. 1. Januar 2020 (§ 2 Abs. 1 und 2, § 3 Überschrift, Abs. 1 und 3, § 9 Abs. 2, § 10 Abs. 1 und 2, § 12 Einleitungssatz, § 13 Abs. 2 und § 14 Abs. 1, Abl 2019 2021) und vom 25. November 2025 am 1. Januar 2026 (Abl 2025 3026) in Kraft getreten.
