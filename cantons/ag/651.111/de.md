@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/3705/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/3915/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/642"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Steuergesetz
 
 (StGV)
 
-Vom 11.09.2000 (Stand 01.01.2025)
+Vom 11.09.2000 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -409,7 +409,7 @@ beschliesst:
 
 ###### § 62 \* …
 
-###### § 63 Auskunfts- und Meldepflichten (§§ 150 Abs. 1, 171 Abs. 4 und 185 Abs. 3 StG) \*
+###### § 63 Melde- und Bescheinigungspflichten (§§ 171 Abs. 4 und 183 Abs. 1 StG) \*
 
 <sup>1</sup> … \*
 
@@ -418,6 +418,8 @@ beschliesst:
 <sup>3</sup> Die Aargauische Gebäudeversicherung (AGV) meldet dem Kantonalen Steueramt die Empfänger, die Beträge sowie das Zahlungsdatum der ausgerichteten Versicherungsleistungen der obligatorischen Gebäudeversicherung. \*
 
 <sup>4</sup> Die Gerichte des Kantons haben dem Kantonalen Steueramt Tatsachen zu melden, für die aufgrund von Wahrnehmungen, die sie im Rahmen ihrer amtlichen Tätigkeit machen, die Wahrscheinlichkeit einer unvollständigen Besteuerung besteht. \*
+
+<sup>5</sup> Die Abnehmer von Solarstrom stellen den Empfängern von Solarstromerträgen jährlich eine Bescheinigung über den gesamten gutgeschriebenen Betrag des Vorjahrs unaufgefordert und unentgeltlich aus. \*
 
 ## 6.2. Veranlagung im ordentlichen Verfahren
 
@@ -485,6 +487,16 @@ beschliesst:
 <sup>3</sup> Das Verfahren richtet sich sinngemäss nach den §§ 203 und 204 des Gesetzes.
 
 ###### § 70 \* …
+
+###### § 70a \* Kleinere Nachsteuerverfahren (§ 209 Abs. 2 StG)
+
+<sup>1</sup> ​Für die Durchführung von kleineren Nachsteuerverfahren gegen natürliche Personen sind die Veranlagungsbehörden der Gemeinden zuständig, wenn die als Nachsteuer geschuldete einfache Kantonssteuer weniger als Fr. 2'000.– beträgt.
+
+<sup>2</sup> ​Im Einverständnis mit dem Kantonalen Steueramt können die Veranlagungsbehörden der Gemeinden die Durchführung von kleineren Nachsteuerverfahren gemäss Absatz 1 dem Kantonalen Steueramt übertragen.
+
+<sup>3</sup> ​Wird in einem durch das Kantonale Steueramt eröffneten Nachsteuerverfahren im Nachhinein festgestellt, dass die als Nachsteuer geschuldete einfache Kantonssteuer weniger als Fr. 2'000.– beträgt, verbleibt die Zuständigkeit für die Durchführung des Nachsteuerverfahrens beim Kantonalen Steueramt.
+
+<sup>4</sup> Eine durch die Veranlagungsbehörde der Gemeinde vorgenommene Eröffnung behält auch im Falle der Übertragung des Nachsteuerverfahrens an das Kantonale Steueramt ihre Gültigkeit.
 
 # 7. Bezug, Erlass und Sicherung der Steuern und Bussen
 
@@ -826,6 +838,9 @@ Pfirter
 | 20.11.2024 | 01.01.2025 | § 43 | aufgehoben | 2024/10-21 |
 | 20.11.2024 | 01.01.2025 | § 45 Abs. 1 | geändert | 2024/10-21 |
 | 20.11.2024 | 01.01.2025 | § 52 Abs. 1 | geändert | 2024/10-21 |
+| 20.11.2024 | 01.01.2026 | § 63 | Titel geändert | 2024/10-21 |
+| 20.11.2024 | 01.01.2026 | § 63 Abs. 5 | eingefügt | 2024/10-21 |
+| 29.10.2025 | 01.01.2026 | § 70a | eingefügt | 2025/08-15 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -896,10 +911,12 @@ Pfirter
 | § 62 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 423 |
 | § 62 | 06.11.2019 | 01.01.2020 | aufgehoben | 2019/7-14 |
 | § 63 | 11.11.2015 | 01.01.2016 | Titel geändert | 2015/6-24 |
+| § 63 | 20.11.2024 | 01.01.2026 | Titel geändert | 2024/10-21 |
 | § 63 Abs. 1 | 11.11.2015 | 01.01.2016 | aufgehoben | 2015/6-24 |
 | § 63 Abs. 2 | 11.11.2015 | 01.01.2016 | eingefügt | 2015/6-24 |
 | § 63 Abs. 3 | 11.11.2015 | 01.01.2016 | eingefügt | 2015/6-24 |
 | § 63 Abs. 4 | 06.11.2019 | 01.01.2020 | eingefügt | 2019/7-14 |
+| § 63 Abs. 5 | 20.11.2024 | 01.01.2026 | eingefügt | 2024/10-21 |
 | § 65 Abs. 4 | 17.10.2018 | 01.01.2019 | geändert | 2018/7-10 |
 | § 65a | 17.10.2018 | 01.01.2019 | eingefügt | 2018/7-10 |
 | § 65a | 13.03.2024 | 01.07.2024 | Titel geändert | 2024/04-03 |
@@ -908,6 +925,7 @@ Pfirter
 | § 67 Abs. 1 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
 | § 68 Abs. 1 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
 | § 70 | 17.10.2018 | 01.01.2019 | aufgehoben | 2018/7-10 |
+| § 70a | 29.10.2025 | 01.01.2026 | eingefügt | 2025/08-15 |
 | § 74 | 11.11.2015 | 01.01.2016 | aufgehoben | 2015/6-24 |
 | § 75 Abs. 2 | 11.11.2015 | 01.01.2016 | aufgehoben | 2015/6-24 |
 | § 77 | 21.11.2012 | 01.01.2014 | Titel geändert | 2012/7-37 |
