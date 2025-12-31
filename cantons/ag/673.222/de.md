@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.222"
 title: "Vergütungsreglement des Verwaltungsrats und der Geschäftsleitung der Aargauischen Gebäudeversicherung"
 lang: "de"
-version: "2017-10-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.222/versions/3775/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.222/versions/3925/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1801"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Vergütungsreglement des Verwaltungsrats und der Geschäftsleitung der Aargauischen Gebäudeversicherung
 
-Vom 04.05.2017 (Stand 01.10.2017)
+Vom 04.05.2017 (Stand 01.01.2026)
 
 Der Verwaltungsrat,
 
-gestützt auf § 45 Abs. 4 lit. b des Gesetzes über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006 [^1] und § 9 Abs. 1 lit. c und Abs. 2 lit. d des Allgemeinen Geschäftsreglements (AGR) vom 6. Dezember 2012 [^2],
+gestützt auf § 45 Abs. 4 lit. b des Gesetzes über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006[^1] und § 9 Abs. 1 lit. c und Abs. 2 lit. d des Allgemeinen Geschäftsreglements (AGR) vom 6. Dezember 2012[^2],
 
 beschliesst:
 
@@ -33,19 +33,19 @@ beschliesst:
 
 ###### § 2 Verwaltungsratspräsidium
 
-<sup>1</sup> Jahreshonorar pauschal Fr. 40'000.–.
+<sup>1</sup> Jahreshonorar pauschal Fr. 42'000.–. \*
 
 ###### § 3 Vizepräsidium
 
-<sup>1</sup> Jahreshonorar pauschal Fr. 26'000.–.
+<sup>1</sup> Jahreshonorar pauschal Fr. 27'300.–. \*
 
 ###### § 4 Mitglied des Verwaltungsrats
 
-<sup>1</sup> Jahreshonorar pauschal Fr. 20'000.–.
+<sup>1</sup> Jahreshonorar pauschal Fr. 21'000.–. \*
 
 ###### § 5 Ausschüsse
 
-<sup>1</sup> Die Präsidentin oder der Präsident eines Ausschusses wird zusätzlich pauschal mit Fr. 5'000.– entschädigt. Mitglieder von Ausschüssen werden zusätzlich pauschal mit Fr. 3'000.– entschädigt.
+<sup>1</sup> Die Präsidentin oder der Präsident eines Ausschusses wird zusätzlich pauschal mit Fr. 5'250.– entschädigt. Mitglieder von Ausschüssen werden zusätzlich pauschal mit Fr. 3'150.– entschädigt. \*
 
 ###### § 6 Sitzungsgeld
 
@@ -55,7 +55,7 @@ beschliesst:
 
 <sup>1</sup> Der Verwaltungsrat kann Mitglieder des Verwaltungsrats mit der Durchführung spezieller Aufgaben beauftragen, sofern diese mit ihrer Funktion in Zusammenhang stehen. Sonderaufträge, die nicht in Zusammenhang mit der Funktion stehen, sind ausgeschlossen.
 
-<sup>2</sup> Ausserordentlicher Zeitaufwand, der den ordentlichen Zeitaufwand um mehr als 20 % überschreitet, sowie Sonderaufträge werden mit Beschluss des Verwaltungsrats mit Fr. 180.– pro Stunde separat vergütet.
+<sup>2</sup> Ausserordentlicher Zeitaufwand, der den ordentlichen Zeitaufwand um mehr als 20 % überschreitet, sowie Sonderaufträge werden mit Beschluss des Verwaltungsrats mit Fr. 190.– pro Stunde separat vergütet. \*
 
 ###### § 8 Nebenleistungen
 
@@ -65,8 +65,8 @@ beschliesst:
 
 <sup>1</sup> Die pauschalen Spesen betragen pro Jahr:
 
-- a) für das Verwaltungsratspräsidium Fr. 2'500.–,
-- b) für die übrigen Verwaltungsratsmitglieder Fr. 1'500.–.
+- a) \* für das Verwaltungsratspräsidium Fr. 2'650.–,
+- b) \* für die übrigen Verwaltungsratsmitglieder Fr. 1'600.–.
 
 ###### § 10 Auszahlung
 
@@ -125,12 +125,26 @@ Christina Troglia
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 04.05.2017 | 01.10.2017 | Erlass | Erstfassung | 2017/7-01 |
+| 18.03.2025 | 01.01.2026 | § 2 Abs. 1 | geändert | 2026/01-02 |
+| 18.03.2025 | 01.01.2026 | § 3 Abs. 1 | geändert | 2026/01-02 |
+| 18.03.2025 | 01.01.2026 | § 4 Abs. 1 | geändert | 2026/01-02 |
+| 18.03.2025 | 01.01.2026 | § 5 Abs. 1 | geändert | 2026/01-02 |
+| 18.03.2025 | 01.01.2026 | § 7 Abs. 2 | geändert | 2026/01-02 |
+| 18.03.2025 | 01.01.2026 | § 9 Abs. 1, lit. a) | geändert | 2026/01-02 |
+| 18.03.2025 | 01.01.2026 | § 9 Abs. 1, lit. b) | geändert | 2026/01-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.05.2017 | 01.10.2017 | Erstfassung | 2017/7-01 |
+| § 2 Abs. 1 | 18.03.2025 | 01.01.2026 | geändert | 2026/01-02 |
+| § 3 Abs. 1 | 18.03.2025 | 01.01.2026 | geändert | 2026/01-02 |
+| § 4 Abs. 1 | 18.03.2025 | 01.01.2026 | geändert | 2026/01-02 |
+| § 5 Abs. 1 | 18.03.2025 | 01.01.2026 | geändert | 2026/01-02 |
+| § 7 Abs. 2 | 18.03.2025 | 01.01.2026 | geändert | 2026/01-02 |
+| § 9 Abs. 1, lit. a) | 18.03.2025 | 01.01.2026 | geändert | 2026/01-02 |
+| § 9 Abs. 1, lit. b) | 18.03.2025 | 01.01.2026 | geändert | 2026/01-02 |
 
 [^1]: SAR 673.100
 [^2]: SAR 673.221
