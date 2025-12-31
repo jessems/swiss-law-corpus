@@ -3,494 +3,361 @@ jurisdiction: "BS"
 number: "442.410"
 title: "Vereinbarung über das Immobilienwesen der Universität Basel"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/241101/de"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/442.410/versions/6749/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33820"
-format: "pdf"
+format: "lexwork"
 ---
-
-Hochschulförderung · Finanzmittel · Gebühren
 
 442.410
 
 Vereinbarung über das Immobilienwesen der Universität Basel
+
 (Immobilienvereinbarung, ImmoV)
-Vom 25. Mai 2021 (Stand 1. Januar 2022)
-Der Kanton Basel-Landschaft, handelnd durch den Regierungsrat, sowie der Kanton Basel-Stadt
-und die Einwohnergemeinde der Stadt Basel, handelnd durch den Regierungsrat des Kantons BaselStadt, gestützt auf § 39 Abs. 5, § 40 Abs. 7 und § 40a Abs. 5 des Vertrags zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel vom 27. Juni 2006 1), vereinbaren:
-
-I. Allgemeines
-§ 1
-
-Gegenstand und Geltungsbereich
-
-Die Vereinbarung regelt in Ergänzung zum Vertrag zwischen den Kantonen Basel-Landschaft und
-Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel (nachfolgend Universitätsvertrag)
-den Umgang mit den von der Universität genutzten Liegenschaften, namentlich:
-a)
-das Mietmodell und die Festlegung der Mietabgeltung für Liegenschaften im Eigentum
-eines Vertragskantons;
-b)
-den Grundausbau sowie den Mietausbau der Universität in Liegenschaften im Eigentum
-eines Vertragskantons;
-c)
-die Investitionen in Liegenschaften im Eigentum eines Vertragskantons;
-d)
-die Neuinvestitionen der Universität;
-e)
-die Einmietung der Universität in Drittliegenschaften und Investitionsobjekten eines Vertragskantons;
-f)
-die Aufgaben und Kompetenzen sowie die Zusammensetzung und Organisation des Immobiliengremiums.
-1
-
-Die Liegenschaften der Einwohnergemeinde der Stadt Basel werden den Liegenschaften eines Vertragskantons gleichgestellt und von dieser Vereinbarung ebenfalls erfasst.
-2
-
-§ 2
 
-Zweck
-
-Zweck dieser Vereinbarung ist es, eine für die Vertragskantone transparente, optimale räumliche und
-betriebswirtschaftliche Nutzung der Liegenschaften durch die Universität sicherzustellen.
-1
-
-§ 3
-
-Spartenrechnung Immobilien
-
-Die Universität führt eine Spartenrechnung «Immobilien».
-In der Spartenrechnung sind sämtliche immobilienspezifischen Aufwendungen und Erträge der Uni versität getrennt und einzeln auszuweisen.
-3
-Die Spartenrechnung beinhaltet insbesondere:
-a)
-die Beiträge der Vertragskantone für Immobilienaufwendungen;
-b)
-die Beiträge des Bundes für Immobilienaufwendungen;
-c)
-die Grundmiete für Liegenschaften im Eigentum eines Vertragskantons;
-d)
-den Mietaufwand für Drittliegenschaften;
-e)
-den Aufwand für Unterhalt und Investitionen innerhalb des Ausbaufonds (Liegenschafen
-der Vertragskantone);
-f)
-den Aufwand für Unterhalt und Investitionen ausserhalb des Ausbaufonds (Drittliegenschaften, Liegenschaften im Eigentum der Universität);
-g)
-den Aufwand für Mobiliar, Betriebseinrichtungen und Betriebskosten;
-1
-2
+Vom 25. Mai 2021 (Stand 1. Januar 2026)
 
-1)
+Der Kanton Basel-Stadt und die Einwohnergemeinde der Stadt Basel, handelnd durch den Regierungsrat des Kantons Basel-Stadt, sowie der Kanton Basel-Landschaft, handelnd durch den Regierungsrat beschliessen: \*
 
-SGS 664.1, SG 442.400
+# I. Allgemeines
 
-1
-
-Hochschulförderung · Finanzmittel · Gebühren
-
-h)
-i)
-
-442.410
-
-die Abschreibungen und Zinsen auf Investitionen im Eigentum der Universität;
-die Auflösung und Bildung von Rücklagen (inkl. Ausbaufonds und Ausgleichskonto).
-
-Die Einzelheiten zu Umfang und Detaillierungsgrad der Spartenrechnung Immobilien legen die Vertragskantone in Absprache mit der Universität fest.
-5
-Die Spartenrechnung schliesst jeweils mit einem ausgeglichenen Ergebnis ab. Über- und Unterdeckungen sind einem Ausgleichskonto zuzuführen.
-6
-Die Spartenrechnung sowie die Ausbaufondseinlagen und -entnahmen sind im Anhang zur Bilanz separat auszuweisen.
-4
-
-§ 4
-
-Liegenschaftsverzeichnis
-
-Die Universität führt ein Verzeichnis der von ihr genutzten Liegenschaften und bringt dieses im Rahmen der Berichterstattung gemäss § 7 Abs. 4 des Universitätsvertrags den Regierungen zur Kenntnis.
-1
-
-§ 5
-
-Umsetzungsplanung
-
-Der Universitätsrat unterbreitet den Regierungen der Vertragskantone im Hinblick auf die Erneuerung des Leistungsauftrags die aktualisierte Umsetzungsplanung der Bauvorhaben auf Basis der gültigen Immobilienstrategie der Universität.
-2
-Bei vorgesehenen Neu- und Ersatzbauten mit einem Investitionsvolumen von mehr als 3 Millionen
-Franken sowie Neueinmietungen mit einem Volumen von über 200’000 Franken pro Jahr gibt das Im mobiliengremium unter Berücksichtigung der geltenden Umsetzungsplanung eine Empfehlung zum
-Investitionsmodell zuhanden der Universität ab.
-3
-Bei vorgesehenen Neu- und Ersatzbauten mit einem Investitionsvolumen von mehr als 40 Millionen
-Franken sowie Neueinmietungen mit einem Volumen von über 1,4 Millionen Franken pro Jahr und einer Mindestvertragsdauer von zehn Jahren entscheiden die Regierungen der Vertragskantone im frühen Planungsstadium auf der Grundlage einer Empfehlung des Immobiliengremiums über das Investitionsmodell.
-1
-
-§ 6
-
-Beurteilung der Projektorganisation und Einsatz einer Bautreuhandstelle
-
-Die Projektorganisationen von Neu- und Ersatzbauten der Universität werden dem Immobiliengremium vorgängig zur Beurteilung unterbreitet.
-2
-Komplexe Bauvorhaben sind von einer externen Bautreuhandstelle zu begleiten.
-1
-
-§ 7
-
-Ausschreibung von Aufträgen
-
-Bei der Ausschreibung von Aufträgen und bei der Auftragsvergabe im Rahmen von Einladungsverfahren sowie bei freihändigen Vergaben von Aufträgen sind die Anbietenden in den Kantonen BaselLandschaft und Basel-Stadt gleichwertig zu behandeln. Den gesetzlichen Rahmen für die Auftragsvergaben bilden das Beschaffungsgesetz des Kantons Basel-Stadt sowie die übergeordneten Rechtserlasse
-und Abkommen.
-1
-
-II. Einmietung in Liegenschaften eines Vertragskantons
-§ 8
-
-Mietmodell
-
-Die Vermietung von Liegenschaften im Eigentum eines Vertragskantons an die Universität orientiert
-sich an der Trennung von Grundausbau und Mietausbau. Der Grundausbau ist in der Verantwortung
-des vermietenden Vertragskantons. Der Mietausbau ist in der Verantwortung der Universität als Mieterin.
-2
-Der vermietende Vertragskanton und die Universität regeln in Rahmenmietverträgen für unterschiedliche Raumtypen die allgemeinen Rechte und Pflichten der Vertragsparteien sowie die Abgrenzung
-des Mietausbaus vom Grundausbau.
-3
-Die Rahmenmietverträge sind vor Abschluss dem Immobiliengremium zur Beurteilung vorzulegen.
-1
-
-2
-
-Hochschulförderung · Finanzmittel · Gebühren
+###### § 1 Gegenstand und Geltungsbereich
 
-§ 9
-
-442.410
-
-Objektspezifische Regelungen
-
-Objektspezifische Regelungen werden in Einzelmietverträgen zwischen dem vermietenden Vertragskanton und der Universität festgelegt.
-2
-Die Einzelmietverträge sind vor Abschluss dem Immobiliengremium zur Beurteilung vorzulegen.
-3
-Die Mietverhältnisse werden jeweils auf eine befristete Dauer abgeschlossen, die auf einen FünfJahres-Zyklus abgestimmt ist. Der Universität als Mieterin wird in der Regel einmalig ein einseitiges
-Optionsrecht für weitere fünf Jahre eingeräumt.
-4
-Zum Zweck des Investitionsschutzes können Mietverhältnisse über mehrere Fünf-Jahres-Zyklen vereinbart werden.
-1
-
-§ 10
-
-Mietabgeltung
-
-Die Mietabgeltungen werden grundsätzlich auf Basis des Kostenrechnungsmodells der Schweizerischen Hochschulkonferenz (SHK) für die universitären Hochschulen (Kostenrechnungsmodell SHK)
-festgelegt.
-2
-Das Kostenrechnungsmodell SHK wird brutto (ohne Abzug der Bundessubventionen) angewandt und
-die dem vermietenden Vertragskanton effektiv angefallenen oder anfallenden Bundessubventionen sowie weitere Beiträge Dritter werden bei der Berechnung der Mietabgeltung in Abzug gebracht.
-3
-Die Mietabgeltung bezieht sich auf die effektiv gemieteten Flächen (Hauptnutzflächen nach SIA 416)
-und wird bei Veränderung der Flächen dem aktuellen Stand angepasst.
-4
-Massgebend für die Festlegung der Mietabgeltung ist die Gesamtmiete gemäss dem Kostenrechnungsmodell SHK (SHK-Gesamtmiete). Die SHK-Gesamtmiete wird aufgeteilt in einen Anteil Grundausbau und einen Anteil Mietausbau. Der Anteil Grundausbau geht als Mietabgeltung an den vermietenden Vertragskanton. Der Anteil Mietausbau wird dem Ausbaufonds zugewiesen.
-5
-Die Aufteilung der SHK-Gesamtmiete in Anteil Grundausbau und Anteil Mietausbau wird in den
-Einzelmietverträgen einvernehmlich festgelegt. Die Aufteilung kann jeweils auf Beginn einer neuen
-Leistungsauftragsperiode gesamthaft überprüft und angepasst werden. Das Verhältnis der Aufteilung
-hat keinen Einfluss auf die SHK-Gesamtmiete.
-6
-Differenzen aus der Überprüfung werden in der Verteilung der SHK-Gesamtmiete der nächsten Leistungsauftragsperiode berücksichtigt.
-7
-Die Mietnebenkosten sind nicht in der Gesamtmiete enthalten. Sie werden ausserhalb des Ausbaufonds der Spartenrechnung «Immobilien» belastet.
-1
-
-III. Grund- und Mietausbau in Liegenschaften eines Vertragskantons
-§ 11
-
-Grundausbau
-
-Der Grundausbau in Liegenschaften, die an die Universität vermietet werden, berücksichtigt die Nut zungsbedürfnisse der Universität.
-2
-Der Vertragskanton hat die an die Universität vermieteten Liegenschaften werterhaltend und der Nutzung entsprechend angemessen zu unterhalten.
-1
-
-§ 12
-
-Mietausbau
-
-Die Universität trägt die Verantwortung für den Mietausbau, dessen Unterhalt und allfällige Rückbauten.
-2
-Die Universität plant und realisiert den Mietausbau sowie dessen Unterhalt unter Berücksichtigung
-des Grundsatzes der Nachhaltigkeit.
-3
-Sie hat für beabsichtigte Mietausbauten frühzeitig die Zustimmung des vermietenden Vertragskantons einzuholen.
-4
-Der vermietende Vertragskanton prüft eine Koordination des Mietausbaus mit Grundausbauten, einschliesslich Unterhaltsarbeiten.
-1
-
-3
-
-Hochschulförderung · Finanzmittel · Gebühren
-
-§ 13
-
-442.410
-
-Mehrkosten infolge Schutzwürdigkeit von Liegenschaften, Altlasten oder verdeckten
-Mängeln
-
-Verursacht die Schutzwürdigkeit von Liegenschaften zusätzliche Kosten, gehen diese zu Lasten des
-vermietenden Vertragskantons.
-2
-Treten an den unter diese Vereinbarung fallenden Liegenschaften im Eigentum eines Vertragskantons
-verdeckte Mängel oder Altlasten auf, gelangen die Gewährleistungsregelungen gemäss Universitätsvertrag zur Anwendung.
-1
-
-§ 14
-
-Ausbaufonds
-
-Die Universität führt einen Ausbaufonds zur Finanzierung von Mietausbauten sowie deren Unterhalt
-und erforderlichen Rückbauten in Liegenschaften eines Vertragskantons.
-2
-Der Fonds wird gespiesen durch den Anteil Mietausbau an der SHK-Gesamtmiete.
-1
-
-IV. Investitionen in Liegenschaften eines Vertragskantons
-§ 15
-
-Finanzierung
-
-Neu- und Umbauten zur anschliessenden Vermietung an die Universität werden in der Regel von
-dem Vertragskanton finanziert, der Gebäudeeigentümer ist bzw. wird. Den Mietausbau finanziert die
-Universität aus dem Ausbaufonds.
-2
-Die Bundessubventionen kommen vollumfänglich der Universität zugute. Die Umsetzung wird objektspezifisch zwischen dem vermietenden Vertragskanton und der Universität geregelt und dem Immobiliengremium vorgängig zur Beurteilung unterbreitet.
-1
-
-§ 16
-
-Projektorganisation und Planung
-
-Die Bauherrschaft liegt beim Vertragskanton, der Gebäudeeigentümer ist bzw. wird, sofern die Vertragskantone keine andere Regelung über die Projektorganisation treffen.
-2
-Die Universität wird als Nutzerin in das Projekt eingebunden. Sie ist verantwortlich für die Definition der betrieblichen Anforderungen und des Mietausbaus inkl. Betriebseinrichtungen und Mobilien.
-3
-Die Projektanträge müssen den Standards der Vertragskantone entsprechen und bezüglich
-Wirtschaftlichkeit, Leistungen, Leistungsstandards und Synergien auf jede Projektphase angewendet
-werden.
-1
-
-V. Neuinvestitionen durch die Universität
-§ 17
-
-Finanzierung
-
-Die Universität kann bei begründetem, zusätzlichem Bedarf mit Zustimmung der Regierungen der
-Vertragskantone Investitionen für eigene Neubauten einschliesslich Erwerb von Liegenschaften inklusive deren Sanierung tätigen.
-2
-Sie finanziert diese Investitionen durch:
-a)
-Fremdfinanzierung auf Basis einer paritätischen Kreditsicherungsgarantie der Vertragskantone;
-b)
-ein zu verzinsendes und amortisierendes Kontokorrent-Darlehen der Vertragskantone
-oder
-c)
-Eigenkapital.
-1
-
-§ 18
-
-Projektorganisation und -planung
-
-Die Bauherrschaft liegt bei der Universität.
-Die Universität stellt sicher, dass ihre Standort- und Bauentscheide auf transparenten Planungsgrund lagen basieren und auf die strategische Planung der Universität abgestimmt sind.
-1
-2
-
-4
-
-Hochschulförderung · Finanzmittel · Gebühren
-
-442.410
-
-Sie hat in den Planungsunterlagen insbesondere aufzuzeigen, welche Kostenfolgen die Investitionsausgaben haben und wie sich die Investitionen auf die Kosten des laufenden Betriebs der Universität
-auswirken.
-4
-Sie berücksichtigt bei der Standortevaluation geeignete Areale in beiden Vertragskantonen.
-5
-Sie setzt den Ausbaustandard von Neuinvestitionen so an, dass die Kosten der kapitalisierten Ansät ze gemäss dem Kostenrechnungsmodell SHK und der Bemessungsrichtlinien des Bundes für Bausubventionen nicht überschritten werden.
-6
-Sie erstattet den Vertragskantonen regelmässig Bericht über den Projektfortschritt.
-3
-
-VI. Einmietung der Universität in Drittliegenschaften und Investitions-objekten eines
-Vertragskantons
-§ 19
-
-Abschluss von Mietverträgen
-
-Die Universität kann Mietverträge in Drittliegenschaften abschliessen.
-Die Mietzinsen müssen verhältnismässig sein. Sie dürfen marktübliche Preise nicht überschreiten.
-3
-Ausnahmsweise und im gegenseitigen Einvernehmen der Vertragskantone kann ein Vertragskanton
-als Investor auftreten und vom Mietmodell gemäss § 8 und von der Mietabgeltung gemäss § 10 abge wichen werden. In diesem Fall müssen Bundessubventionen vollumfänglich in der Mietzinsberechnung berücksichtigt werden.
-1
-2
-
-§ 20
-
-Mietausbauten
-
-Der Mietausbau wird entweder durch die Universität analog § 17 Abs. 2 oder durch die Vermietenden finanziert.
-2
-Für durch die Universität finanzierte Mietausbauten ist vorgängig eine Übernahme- bzw. Rückbauregelung für das Mietobjekt zu treffen.
-1
-
-VII. Immobiliengremium
-§ 21
-1
-
-Aufgaben
-
-Das Immobiliengremium hat insbesondere die folgenden Aufgaben:
-a)
-es verschafft sich einen umfassenden Überblick über die Immobilienbelange der Universität;
-b)
-es beurteilt und plausibilisiert Anträge, Berichterstattungen und weitere Informationen an
-Regierungen und Universitätsrat;
-c)
-es überprüft das Liegenschaftsportfolio der Universität (Miete und Eigentum);
-d)
-es erarbeitet Empfehlungen zuhanden der Universität und der Vertragskantone in strategischen Immobilienfragen;
-e)
-es tauscht sich regelmässig mit dem Fachausschuss Immobilien des Universitätsrates aus;
-f)
-es erstattet jährlich Bericht an den Fachausschuss Immobilien, den Universitätsrat und
-den Lenkungsausschuss.
-
-Es berücksichtigt dabei die finanziellen Möglichkeiten und weitere übergeordnete Interessen der Vertragskantone und der Universität.
-2
-
-§ 22
-
-Pflichtenheft
-
-Die Regierungen der Vertragskantone und der Universitätsrat legen in einem Pflichtenheft die weiteren Aufgaben und Kompetenzen sowie die Zusammensetzung und Organisation des Immobiliengremiums fest.
-1
-
-5
-
-Hochschulförderung · Finanzmittel · Gebühren
-
-442.410
-
-VIII. Übergangs- und Schlussbestimmungen
-§ 23
-
-Wertvermehrende Investitionen bis 31. Dezember 2021
-
-Wertvermehrende Investitionen, die die Universität seit Inkrafttreten des Universitätsvertrags bis
-zum 31. Dezember 2021 in Liegenschaften eines Vertragskantons getätigt hat, hat der Vertragskanton
-der Universität zum Zeitpunkt einer Handänderung oder Rückgabe der Liegenschaft in dem Umfang
-zu entschädigen, als sie noch nicht abgeschrieben sind.
-2
-Die getätigten wertvermehrenden Investitionen in die Liegenschaften eines Vertragskantons sollen
-bis zum 31. Dezember 2021 erfasst werden mit Summe, Inhalt und Zeitpunkt der Investition. Dies gilt
-nur für Liegenschaften, für die derzeit eine Handänderung oder eine Rückgabe an den Vertragskanton
-beabsichtigt ist.
-3
-Für die übrigen Liegenschaften mit wertvermehrenden Investitionen gemäss Abs. 1 ist der Zugriff
-auf die entsprechenden Daten im Hinblick auf eine mögliche Handänderung oder Rückgabe der Lie genschaft sicherzustellen.
-1
-
-§ 24
-
-Überführung von Liegenschaften in das neue Mietmodell
-
-Bestehende Mietverhältnisse zwischen dem Kanton Basel-Stadt und der Universität werden bis
-31. Dezember 2023 in das neue Mietmodell überführt.
-2
-Die Überführung der Mietverhältnisse ist den Regierungen der Vertragskantone vorgängig zur Genehmigung vorzulegen.
-1
-
-§ 25
-
-Kündigung
-
-Diese Vereinbarung kann von jeder der beiden Kantonsregierungen jeweils auf das Ende einer Leistungsauftragsperiode gekündigt werden.
-2
-Die Kündigung muss mindestens zwei Jahre vor dem Ende der entsprechenden Leistungsauftragsperiode ausgesprochen werden.
-1
-
-§ 26
-
-Regelmässige Überprüfung
-
-Die Regierungen der Vertragskantone überprüfen diese Vereinbarung regelmässig im Zuge der Verhandlung der Leistungsaufträge an die Universität.
-1
-
-Schlussbestimmung
-Diese Vereinbarung ist zu publizieren. Sie tritt nach entsprechenden, gleichlautenden Beschlüssen
-durch die Regierungsräte der Kantone Basel-Stadt und Basel-Landschaft mit der Änderung des Uni versitätsvertrags vom 25. Mai 2021 am 1. Januar 2022 in Kraft.
+<sup>1</sup> Die Vereinbarung regelt in Ergänzung zum Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel (nachfolgend Universitätsvertrag) den Umgang mit den von der Universität genutzten Liegenschaften, namentlich:
+
+- a) das Mietmodell und die Festlegung der Mietabgeltung für Liegenschaften im Eigentum eines Vertragskantons;
+- b) \* die Zuständigkeit für bauliche und betriebliche Infrastruktur in Liegenschaften im Eigentum eines Vertragskantons;
+- c) die Investitionen in Liegenschaften im Eigentum eines Vertragskantons;
+- d) die Neuinvestitionen der Universität;
+- e) die Einmietung der Universität in Drittliegenschaften und Investitionsobjekten eines Vertragskantons;
+- f) die Aufgaben und Kompetenzen sowie die Zusammensetzung und Organisation des Immobiliengremiums.
+
+<sup>2</sup> Die Liegenschaften der Einwohnergemeinde der Stadt Basel werden den Liegenschaften eines Vertragskantons gleichgestellt und von dieser Vereinbarung ebenfalls erfasst.
+
+###### § 2 Zweck
+
+<sup>1</sup> Zweck dieser Vereinbarung ist es, eine für die Vertragskantone transparente, optimale räumliche und betriebswirtschaftliche Nutzung der Liegenschaften durch die Universität sicherzustellen.
+
+###### § 3 Spartenrechnung Immobilien
+
+<sup>1</sup> Die Universität führt eine Spartenrechnung «Immobilien».
+
+<sup>2</sup> In der Spartenrechnung sind sämtliche immobilienspezifischen Aufwendungen und Erträge der Universität getrennt und einzeln auszuweisen.
+
+<sup>3</sup> Die Spartenrechnung beinhaltet insbesondere:
+
+- a) die Beiträge der Vertragskantone für Immobilienaufwendungen;
+- b) die Beiträge des Bundes für Immobilienaufwendungen;
+- c) \* die Mietabgeltung gemäss Kostenrechnungsmodell der Schweizerischen Hochschulkonferenz (SHK) für die universitären Hochschulen (Kostenrechnungsmodell SHK) und weitere Mietkosten (ausserhalb Kostenrechnungsmodell SHK) für Liegenschaften im Eigentum eines Vertragskantons;
+- d) den Mietaufwand für Drittliegenschaften;
+- d<sup>bis</sup>) \* den Aufwand für Mietnebenkosten;
+- e) \* den Aufwand für Unterhalt und Investitionen innerhalb des Fonds für Instandhaltung und Instandsetzung (Liegenschaften der Vertragskantone);
+- f) \* den Aufwand für Unterhalt und Investitionen ausserhalb des Fonds für Instandhaltung und Instandsetzung (Drittliegenschaften, Liegenschaften im Eigentum der Universität);
+- g) den Aufwand für Mobiliar, Betriebseinrichtungen und Betriebskosten;
+- h) die Abschreibungen und Zinsen auf Investitionen im Eigentum der Universität;
+- i) \* die Auflösung und Bildung von Rücklagen (inkl. Fonds für Instandhaltung und Instandsetzung und Ausgleichskonto).
+
+<sup>4</sup> Die Einzelheiten zu Umfang und Detaillierungsgrad der Spartenrechnung Immobilien legen die Vertragskantone in Absprache mit der Universität fest.
+
+<sup>5</sup> Die Spartenrechnung schliesst jeweils mit einem ausgeglichenen Ergebnis ab. Über- und Unterdeckungen sind einem Ausgleichskonto zuzuführen.
+
+<sup>6</sup> Die Spartenrechnung sowie die Fondseinlagen und -entnahmen sind im Anhang zur Bilanz separat auszuweisen. \*
+
+###### § 4 Liegenschaftsverzeichnis
+
+<sup>1</sup> Die Universität führt ein Verzeichnis der von ihr genutzten Liegenschaften und bringt dieses im Rahmen der Berichterstattung gemäss § 7 Abs. 4 des Universitätsvertrags den Regierungen zur Kenntnis.
+
+###### § 5 Umsetzungsplanung
+
+<sup>1</sup> Der Universitätsrat unterbreitet den Regierungen der Vertragskantone im Hinblick auf die Erneuerung des Leistungsauftrags die aktualisierte Umsetzungsplanung der Bauvorhaben auf Basis der gültigen Immobilienstrategie der Universität.
+
+<sup>2</sup> Bei vorgesehenen Neu- und Ersatzbauten mit einem Investitionsvolumen von mehr als 3 Millionen Franken sowie Neueinmietungen mit einem Volumen von über 200’000 Franken pro Jahr gibt das Immobiliengremium unter Berücksichtigung der geltenden Umsetzungsplanung eine Empfehlung zum Investitionsmodell zuhanden der Universität ab.
+
+<sup>3</sup> Bei vorgesehenen Neu- und Ersatzbauten mit einem Investitionsvolumen von mehr als 40 Millionen Franken sowie Neueinmietungen mit einem Volumen von über 1,4 Millionen Franken pro Jahr und einer Mindestvertragsdauer von zehn Jahren entscheiden die Regierungen der Vertragskantone im frühen Planungsstadium auf der Grundlage einer Empfehlung des Immobiliengremiums über das Investitionsmodell.
+
+###### § 6 Beurteilung der Projektorganisation und Einsatz einer Bautreuhandstelle
+
+<sup>1</sup> Die Projektorganisationen von Neu- und Ersatzbauten der Universität werden dem Immobiliengremium vorgängig zur Beurteilung unterbreitet.
+
+<sup>2</sup> Komplexe Bauvorhaben sind von einer externen Bautreuhandstelle zu begleiten.
+
+###### § 7 Ausschreibung von Aufträgen
+
+<sup>1</sup> Bei der Ausschreibung von Aufträgen und bei der Auftragsvergabe im Rahmen von Einladungsverfahren sowie bei freihändigen Vergaben von Aufträgen sind die Anbietenden in den Kantonen Basel-Landschaft und Basel-Stadt gleichwertig zu behandeln. Den gesetzlichen Rahmen für die Auftragsvergaben bilden das Beschaffungsgesetz des Kantons Basel-Stadt sowie die übergeordneten Rechtserlasse und Abkommen.
+
+# II. Einmietung in Liegenschaften eines Vertragskantons
+
+###### § 8 Mietmodell
+
+<sup>1</sup> Liegenschaften im Eigentum eines Vertragskantons werden grundsätzlich nach verschiedenen Miet-Typen mit unterschiedlichen Verantwortlichkeiten an die Universität vermietet. Die Typisierung orientiert sich an Schnittstellen, welche mit den Elementen des Kostenrechnungsmodells SHK kompatibel sind. \*
+
+<sup>2</sup> Der vermietende Vertragskanton und die Universität regeln in einem Rahmenmietvertrag die Schnittstellen und Zuständigkeiten für die definierten Miet-Typen. Im Rahmenmietvertrag definieren die Parteien auch die Berechnung der Mietabgeltung für sämtliche Miet-Typen. \*
+
+<sup>2<sup>bis</sup></sup> Der Rahmenmietvertrag gilt mindestens bis zum 31. Dezember 2029. Anschliessend richtet sich die Geltungsdauer des Rahmenmietvertrages nach den Leistungsauftragsperioden der Universität. \*
+
+<sup>3</sup> Der Rahmenmietvertrag und dessen Änderungen sind vor Abschluss dem Immobiliengremium zur Beurteilung vorzulegen. \*
+
+###### § 9 Objektspezifische Regelungen
+
+<sup>1</sup> Objektspezifische Regelungen werden in Einzelmietverträgen zwischen dem vermietenden Vertragskanton und der Universität festgelegt.
+
+<sup>2</sup> Die Muster-Einzelmietverträge pro Miet-Typ sind dem Immobiliengremium zur Beurteilung vorzulegen. \*
+
+<sup>3</sup> Die Mietverhältnisse werden grundsätzlich mit einer festen Laufzeit von vier Jahren abgeschlossen, welche auf die Laufzeit des Rahmenmietvertrages (resp. der Leistungsauftragsperioden) abgestimmt ist. Weitere Regelungen bezüglich der Geltungsdauer der Mietverträge sowie der Kündigungsmodalitäten werden im Rahmenmietvertrag festgelegt. \*
+
+<sup>4</sup> Zum Zweck des Investitionsschutzes kann vom vermietenden Vertragskanton eine längere Mindestvertragslaufzeit verbindlich festgelegt werden. \*
+
+###### § 10 Mietabgeltung
+
+<sup>1</sup> Die Mietabgeltungen werden grundsätzlich auf Basis des Kostenrechnungsmodells SHK festgelegt. Die Mietabgeltung setzt sich zusammen aus Kostenanteilen für Kapitalverzinsung, Instandhaltung, Instandsetzung und Landanteil. \*
+
+<sup>2</sup> Die Methodik zur Festlegung der Mietabgeltung pro Miet-Typ sowie die Aufteilung der Gesamtmiete gemäss dem Kostenrechnungsmodell SHK (SHK-Ge-samtmiete) wird im Rahmenmietvertrag definiert. Wenn der Bau oder einzelne Massnahmen des Baus subventioniert wurden resp. werden, finden die subventionierten SHK-Mietansätze Anwendung. \*
+
+<sup>3</sup> Die Mietabgeltung bezieht sich auf die effektiv gemieteten Flächen (Nutzflächen) und SHK-Raumt-penliste (Anhang 1 der Verordnung des WBF vom 23. November 2016 über die Bauinvestitions- und Baunutzungsbeiträge für Hochschulbauten (Hochschulbauten-Beitrags-Verordnung, HSBBV [^1])). Veränderungen der Flächen und Raumtypenzuteilung werden jeweils auf Beginn einer Leistungsauftragsperiode gemäss Rahmenmietvertrag angepasst. \*
+
+<sup>4</sup> Für jeden Miet-Typ wird im Rahmenmietvertrag die für jeden Raumtyp geltende Mietabgeltung, jeweils mit und ohne Abzug Bundessubvention, festgelegt. Die Festlegung der Mietabgeltungen hat unter Berücksichtigung der Elemente Kapitalverzinsung, Instandhaltung, Instandsetzung und Landanteil zu erfolgen. \*
+
+<sup>5</sup> Die Aufteilung der SHK-Gesamtmiete erfolgt entsprechend der Zuständigkeit und Verantwortung für Instandhaltung und Instandsetzung. Die Anteile für Kapitalanteil und Landanteil verbleiben immer beim vermietenden Vertragskanton (Eigentümer). \*
+
+<sup>6</sup> Aktualisierungen des SHK-Modells sowie Flächen-und/oder Nutzungsänderungen mit Auswirkungen auf die Mietabgeltung werden jeweils auf eine Leistungsauftragsperiode hin nachvollzogen. \*
+
+<sup>7</sup> Die Mietnebenkosten sowie weitere Kosten ausserhalb des SHK-Modells sind nicht in der Gesamtmiete enthalten. Sie werden der Spartenrechnung «Immobilien» belastet. \*
+
+# III. Grund- und Mietausbau in Liegenschaften eines Vertragskantons
+
+###### § 11 \* …
+
+###### § 12 \* …
+
+###### § 13 Mehrkosten infolge Bauherrenaltlasten, Altlasten oder verdeckten Mängeln \*
+
+<sup>1</sup> Mehrkosten infolge einer Belastung mit Altlasten oder Bauherrenaltlasten gehen zu Lasten des vermietenden Vertragskantons, sofern nicht die Universität die Belastung seit 2007 verursacht hat. \*
+
+<sup>2</sup> Treten an den unter diese Vereinbarung fallenden Liegenschaften im Eigentum eines Vertragskantons verdeckte Mängel auf, gelangen die Gewährleistungsregelungen gemäss Universitätsvertrag zur Anwendung. \*
+
+###### § 14 Fonds für Instandhaltung und Instandsetzung \*
+
+<sup>1</sup> Die Universität führt einen Fonds zur Finanzierung von Instandhaltung und Instandsetzung von Liegenschaften im Eigentum eines Vertragskantons, für welche die Universität gemäss Rahmenmietvertrag zuständig ist. \*
+
+<sup>2</sup> Der Fonds wird gespiesen durch den Anteil für Instandhaltung und Instandsetzung der effektiven SHK-Raumtypen der SHK-Gesamtmiete, welcher gemäss Rahmenmietvertrag bei der Universität verbleibt. \*
+
+<sup>3</sup> Die Verwendung von Mitteln des Fonds für Instandhaltung und Instandsetzung für Mobiliar (BKP 9) und gemäss Schnittstellenpapier Bau ist ausgeschlossen. Diese Kosten werden über den Globalbeitrag finanziert und in der Spartenrechnung „Immobilien“ ausgewiesen. \*
+
+<sup>4</sup> Die Äufnung und Mittelverwendung des Fonds ist bei Bedarf zu prüfen. \*
+
+# IV. Investitionen in Liegenschaften eines Vertragskantons
+
+###### § 15 Finanzierung
+
+<sup>1</sup> Erstinvestitionen und zwischen den Trägerkantonen und der Universität gemeinsam beschlossene Neupositionierungen von Liegenschaften zur anschliessenden Vermietung an die Universität werden in der Regel von dem Vertragskanton finanziert, der Gebäudeeigentümer ist bzw. wird. \*
+
+<sup>2</sup> Bundessubventionen werden in der Mietabgeltung berücksichtigt und kommen so vollumfänglich der Universität zugute. \*
+
+<sup>3</sup> Die anschliessende Vermietung erfolgt grundsätzlich nach den Bestimmungen gemäss Kapitel II. Wird objektspezifisch vom Rahmenmietvertrag abgewichen, wird der abzuschliessende Einzelmietvertrag dem Immobiliengremium vorgängig zur Beurteilung unterbreitet. \*
+
+###### § 16 Projektorganisation und Planung
+
+<sup>1</sup> Die Bauherrschaft liegt beim Vertragskanton, der Gebäudeeigentümer ist bzw. wird, sofern die Vertragskantone keine andere Regelung über die Projektorganisation treffen.
+
+<sup>2</sup> Die Universität wird als Nutzerin in das Projekt eingebunden. Sie ist verantwortlich für die Definition der betrieblichen Anforderungen inkl. Betriebseinrichtungen und Mobilien. \*
+
+<sup>3</sup> Die Projektanträge müssen den Standards der Vertragskantone entsprechen und bezüglich Wirtschaftlichkeit, Leistungen, Leistungsstandards und Synergien auf jede Projektphase angewendet werden.
+
+# V. Neuinvestitionen durch die Universität
+
+###### § 17 Finanzierung
+
+<sup>1</sup> Die Universität kann bei begründetem, zusätzlichem Bedarf mit Zustimmung der Regierungen der Vertragskantone Investitionen für eigene Neubauten einschliesslich Erwerb von Liegenschaften inklusive deren Sanierung tätigen.
+
+<sup>2</sup> Sie finanziert diese Investitionen durch:
+
+- a) Fremdfinanzierung auf Basis einer paritätischen Kreditsicherungsgarantie der Vertragskantone;
+- b) ein zu verzinsendes und amortisierendes Kontokorrent-Darlehen der Vertragskantone oder
+- c) Eigenkapital.
+
+###### § 18 Projektorganisation und -planung
+
+<sup>1</sup> Die Bauherrschaft liegt bei der Universität.
+
+<sup>2</sup> Die Universität stellt sicher, dass ihre Standort- und Bauentscheide auf transparenten Planungsgrundlagen basieren und auf die strategische Planung der Universität abgestimmt sind.
+
+<sup>3</sup> Sie hat in den Planungsunterlagen insbesondere aufzuzeigen, welche Kostenfolgen die Investitionsausgaben haben und wie sich die Investitionen auf die Kosten des laufenden Betriebs der Universität auswirken.
+
+<sup>4</sup> Sie berücksichtigt bei der Standortevaluation geeignete Areale in beiden Vertragskantonen.
+
+<sup>5</sup> Sie setzt den Ausbaustandard von Neuinvestitionen so an, dass die Kosten der kapitalisierten Ansätze gemäss dem Kostenrechnungsmodell SHK und der Bemessungsrichtlinien des Bundes für Bausubventionen nicht überschritten werden.
+
+<sup>6</sup> Sie erstattet den Vertragskantonen regelmässig Bericht über den Projektfortschritt.
+
+# VI. Einmietung der Universität in Drittliegenschaften und Investitions-objekten eines Vertragskantons
+
+###### § 19 Abschluss von Mietverträgen
+
+<sup>1</sup> Die Universität kann Mietverträge in Drittliegenschaften abschliessen.
+
+<sup>2</sup> Die Mietzinsen müssen verhältnismässig sein. Sie dürfen marktübliche Preise nicht überschreiten.
+
+<sup>3</sup> Ausnahmsweise und im gegenseitigen Einvernehmen der Vertragskantone kann ein Vertragskanton als Investor auftreten und es kann vom Mietmodell gemäss § 8 und von der Mietabgeltung gemäss § 10 abgewichen werden. Bundessubventionen sind in der Mietzinsberechnung analog der Vereinbarung gemäss § 10 zu berücksichtigen. \*
+
+###### § 20 Mietausbauten
+
+<sup>1</sup> Der Mietausbau wird entweder durch die Universität analog § 17 Abs. 2 oder durch die Vermietenden finanziert.
+
+<sup>2</sup> Für durch die Universität finanzierte Mietausbauten ist vorgängig eine Übernahme- bzw. Rückbauregelung für das Mietobjekt zu treffen.
+
+# VII. Immobiliengremium
+
+###### § 21 Aufgaben
+
+<sup>1</sup> Das Immobiliengremium hat insbesondere die folgenden Aufgaben:
+
+- a) es verschafft sich einen umfassenden Überblick über die Immobilienbelange der Universität;
+- b) es beurteilt und plausibilisiert Anträge, Berichterstattungen und weitere Informationen an Regierungen und Universitätsrat;
+- c) es überprüft das Liegenschaftsportfolio der Universität (Miete und Eigentum);
+- d) es erarbeitet Empfehlungen zuhanden der Universität und der Vertragskantone in strategischen Immobilienfragen;
+- e) es tauscht sich regelmässig mit dem Fachausschuss Immobilien des Universitätsrates aus;
+- f) es erstattet jährlich Bericht an den Fachausschuss Immobilien, den Universitätsrat und den Lenkungsausschuss.
+
+<sup>2</sup> Es berücksichtigt dabei die finanziellen Möglichkeiten und weitere übergeordnete Interessen der Vertragskantone und der Universität.
+
+###### § 22 Pflichtenheft
+
+<sup>1</sup> Die Regierungen der Vertragskantone und der Universitätsrat legen in einem Pflichtenheft die weiteren Aufgaben und Kompetenzen sowie die Zusammensetzung und Organisation des Immobiliengremiums fest.
+
+# VIII. Übergangs- und Schlussbestimmungen
+
+###### § 23 Übergangsbestimmung Ausbaufonds \*
+
+<sup>1</sup> Der Fonds für Instandhaltung und Instandsetzung löst den Ausbaufonds zum 1. Januar 2026 ab. Der Bestand des Ausbaufonds per 31. Dezember 2025 wird vollumfänglich dem Fonds für Instandhaltung und Instandsetzung gutgeschrieben. Sämtliche vor dem 1. Januar 2026 bewilligten und laufenden Projekte und Aufträge (auch diejenigen in Typ1 Liegenschaften gemäss Schnittstellenpapier) werden bis zu ihrer Schlussabrechnung auch nach dem 1. Januar 2026 dem Fonds für Instandhaltung und Instandsetzung belastet. Die Kosten aller ab dem 1. Januar 2026 bewilligten Projekte, die in Typ1 Liegenschaften durchgeführt werden und gemäss Schnittstellenpapier von der Universität zu tragen sind, werden ab dem 1. Januar 2026 der Sparte «Immobilien» belastet. \*
+
+<sup>2</sup> Die getätigten wertvermehrenden Investitionen in die Liegenschaften eines Vertragskantons sollen bis zum 31. Dezember 2021 erfasst werden mit Summe, Inhalt und Zeitpunkt der Investition. Dies gilt nur für Liegenschaften, für die derzeit eine Handänderung oder eine Rückgabe an den Vertragskanton beabsichtigt ist.
+
+<sup>3</sup> Für die übrigen Liegenschaften mit wertvermehrenden Investitionen gemäss Abs. 1 ist der Zugriff auf die entsprechenden Daten im Hinblick auf eine mögliche Handänderung oder Rückgabe der Liegenschaft sicherzustellen.
+
+###### § 24 \* …
+
+###### § 25 Kündigung
+
+<sup>1</sup> Diese Vereinbarung kann von jeder der beiden Kantonsregierungen jeweils auf das Ende einer Leistungsauftragsperiode gekündigt werden.
+
+<sup>2</sup> Die Kündigung muss mindestens zwei Jahre vor dem Ende der entsprechenden Leistungsauftragsperiode ausgesprochen werden.
+
+###### § 26 Regelmässige Überprüfung
+
+<sup>1</sup> Die Regierungen der Vertragskantone überprüfen diese Vereinbarung regelmässig im Zuge der Verhandlung der Leistungsaufträge an die Universität.
+
+*Schlussbestimmung*
+
+Diese Vereinbarung ist zu publizieren. Sie tritt nach entsprechenden, gleichlautenden Beschlüssen durch die Regierungsräte der Kantone Basel-Stadt und Basel-Landschaft mit der Änderung des Universitätsvertrags vom 25. Mai 2021 am 1. Januar 2022 in Kraft.
+
 Liestal, den 25. Mai 2021
+
 Im Namen des Regierungsrates des Kantons Basel-Landschaft
+
 Der Präsident: Dr. Anton Lauber
+
 Die Landschreiberin: Elisabeth Heer Dietrich
+
 Basel, den 25. Mai 2021
+
 Im Namen des Regierungsrates des Kantons Basel-Stadt
+
 Der Regierungspräsident: Beat Jans
+
 Die Staatsschreiberin: Barbara Schüpbach-Guggenbühl
 
-6
-
-442.410
-
-Hochschulförderung · Finanzmittel · Gebühren
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-25.05.2021
-
-01.01.2022
-
-Erlass
-
-Erstfassung
-
 KB 22.01.2022
 
-7
+# Änderungstabelle - Nach Beschluss
 
-442.410
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 25.05.2021 | 01.01.2022 | Erlass | Erstfassung | KB 22.01.2022 |
+| 16.12.2025 | 01.01.2026 | Ingress | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 1 Abs. 1, lit. b) | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 3 Abs. 3, lit. c) | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 3 Abs. 3, lit. d<sup>bis</sup>) | eingefügt | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 3 Abs. 3, lit. e) | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 3 Abs. 3, lit. f) | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 3 Abs. 3, lit. i) | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 3 Abs. 6 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 8 Abs. 1 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 8 Abs. 2 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 8 Abs. 2<sup>bis</sup> | eingefügt | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 8 Abs. 3 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 9 Abs. 2 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 9 Abs. 3 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 9 Abs. 4 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 10 Abs. 1 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 10 Abs. 2 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 10 Abs. 3 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 10 Abs. 4 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 10 Abs. 5 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 10 Abs. 6 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 10 Abs. 7 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 11 | aufgehoben | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 12 | aufgehoben | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 13 | Titel geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 13 Abs. 1 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 13 Abs. 2 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 14 | Titel geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 14 Abs. 1 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 14 Abs. 2 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 14 Abs. 3 | eingefügt | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 14 Abs. 4 | eingefügt | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 15 Abs. 1 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 15 Abs. 2 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 15 Abs. 3 | eingefügt | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 16 Abs. 2 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 19 Abs. 3 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 23 | Titel geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 23 Abs. 1 | geändert | KB 20.12.2025 |
+| 16.12.2025 | 01.01.2026 | § 24 | aufgehoben | KB 20.12.2025 |
 
-Hochschulförderung · Finanzmittel · Gebühren
+# Änderungstabelle - Nach Artikel
 
-Änderungstabelle - Nach Artikel
-Element
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.05.2021 | 01.01.2022 | Erstfassung | KB 22.01.2022 |
+| Ingress | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 1 Abs. 1, lit. b) | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 3 Abs. 3, lit. c) | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 3 Abs. 3, lit. d<sup>bis</sup>) | 16.12.2025 | 01.01.2026 | eingefügt | KB 20.12.2025 |
+| § 3 Abs. 3, lit. e) | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 3 Abs. 3, lit. f) | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 3 Abs. 3, lit. i) | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 3 Abs. 6 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 8 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 8 Abs. 2 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 8 Abs. 2<sup>bis</sup> | 16.12.2025 | 01.01.2026 | eingefügt | KB 20.12.2025 |
+| § 8 Abs. 3 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 9 Abs. 2 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 9 Abs. 3 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 9 Abs. 4 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 10 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 10 Abs. 2 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 10 Abs. 3 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 10 Abs. 4 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 10 Abs. 5 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 10 Abs. 6 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 10 Abs. 7 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 11 | 16.12.2025 | 01.01.2026 | aufgehoben | KB 20.12.2025 |
+| § 12 | 16.12.2025 | 01.01.2026 | aufgehoben | KB 20.12.2025 |
+| § 13 | 16.12.2025 | 01.01.2026 | Titel geändert | KB 20.12.2025 |
+| § 13 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 13 Abs. 2 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 14 | 16.12.2025 | 01.01.2026 | Titel geändert | KB 20.12.2025 |
+| § 14 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 14 Abs. 2 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 14 Abs. 3 | 16.12.2025 | 01.01.2026 | eingefügt | KB 20.12.2025 |
+| § 14 Abs. 4 | 16.12.2025 | 01.01.2026 | eingefügt | KB 20.12.2025 |
+| § 15 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 15 Abs. 2 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 15 Abs. 3 | 16.12.2025 | 01.01.2026 | eingefügt | KB 20.12.2025 |
+| § 16 Abs. 2 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 19 Abs. 3 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 23 | 16.12.2025 | 01.01.2026 | Titel geändert | KB 20.12.2025 |
+| § 23 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
+| § 24 | 16.12.2025 | 01.01.2026 | aufgehoben | KB 20.12.2025 |
 
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-25.05.2021
-
-01.01.2022
-
-Erstfassung
-
-KB 22.01.2022
-
-8
+[^1]: SR 414.201.1.
