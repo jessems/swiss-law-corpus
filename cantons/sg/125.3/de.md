@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "125.3"
 title: "Gesetz über Wahlen und Abstimmungen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/125.3/versions/2500/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/125.3/versions/3838/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16194"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Wahlen und Abstimmungen
 
 (WAG)
 
-vom 05.12.2018 (Stand 01.01.2019)
+vom 05.12.2018 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -75,7 +75,7 @@ als Gesetz:[^2]
 
 ## (2.2.) 2. Stimmregister
 
-###### Art. 7 Führung und Eintrag
+###### Art. 7 Stimmregister der Gemeinden a) Führung und Eintrag\*
 
 <sup>1</sup> Jede Gemeinde führt ein Verzeichnis der Stimmberechtigten. Das Stimmregister kann elektronisch geführt werden.
 
@@ -85,13 +85,19 @@ als Gesetz:[^2]
 
 <sup>4</sup> Eintragungen und Streichungen werden von Amtes wegen vorgenommen. Stimmberechtigte werden bis zum fünften Tag vor dem Wahl- oder Abstimmungstag eingetragen, wenn sie die Voraussetzungen zur Teilnahme am Wahl- oder Abstimmungstag erfüllen.
 
-###### Art. 8 Öffentlichkeit
+###### Art. 8 b) Öffentlichkeit\*
 
 <sup>1</sup> Das Stimmregister steht den Stimmberechtigten der entsprechenden Gemeinde, der Staatskanzlei und dem für Beschwerden zuständigen Departement zur Einsicht offen. Eine Vervielfältigung des Stimmregisters ist nicht zulässig.
 
-###### Art. 9 Abgabe von Adressen
+###### Art. 9 c) Abgabe von Adressen\*
 
 <sup>1</sup> Die Stimmregisterführerin oder der Stimmregisterführer gibt die Adressen der Stimmberechtigten auf Gesuch hin gegen Bezahlung der Selbstkosten ab, wenn die Gesuchstellerin oder der Gesuchsteller glaubhaft macht, dass die Adressen ausschliesslich für Wahl- oder Abstimmungswerbung verwendet werden.
+
+###### Art. 9a\* Stimmregister des Kantons
+
+<sup>1</sup> Der Kanton führt ein stehendes Stimmregister. Darin werden die elektronischen Stimmregister der politischen Gemeinden täglich automatisiert zusammengeführt.
+
+<sup>2</sup> Die Regierung regelt Einzelheiten, insbesondere zur Datenbekanntgabe, durch Verordnung.
 
 ## (2.3.) 3. Behörden
 
@@ -513,7 +519,7 @@ als Gesetz:[^2]
 <sup>1</sup> Wer seine Stimme brieflich abgibt:
 
 - a) legt den oder die Stimmzettel in das Stimmzettelkuvert;
-- b) unterschreibt den Stimmrechtsausweis.
+- b)\* unterzeichnet den Stimmrechtsausweis.
 
 <sup>2</sup> Das Stimmzettelkuvert und der Stimmrechtsausweis werden in das Zustellkuvert oder in ein privates Zustellkuvert gelegt.
 
@@ -1051,12 +1057,22 @@ nGS 2019-001
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2019-001 | 05.12.2018 | 01.01.2019 |
+| Art. 7 | Artikeltitel geändert | 2025-057 | 11.11.2025 | 01.01.2026 |
+| Art. 8 | Artikeltitel geändert | 2025-057 | 11.11.2025 | 01.01.2026 |
+| Art. 9 | Artikeltitel geändert | 2025-057 | 11.11.2025 | 01.01.2026 |
+| Art. 9a | eingefügt | 2025-057 | 11.11.2025 | 01.01.2026 |
+| Art. 59, Abs. 1, b) | geändert | 2025-057 | 11.11.2025 | 01.01.2026 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 05.12.2018 | 01.01.2019 | Erlass | Grunderlass | 2019-001 |
+| 11.11.2025 | 01.01.2026 | Art. 7 | Artikeltitel geändert | 2025-057 |
+| 11.11.2025 | 01.01.2026 | Art. 8 | Artikeltitel geändert | 2025-057 |
+| 11.11.2025 | 01.01.2026 | Art. 9 | Artikeltitel geändert | 2025-057 |
+| 11.11.2025 | 01.01.2026 | Art. 9a | eingefügt | 2025-057 |
+| 11.11.2025 | 01.01.2026 | Art. 59, Abs. 1, b) | geändert | 2025-057 |
 
 [^1]: ABl 2018, 1743 ff.
 [^2]: Abgekürzt WAG. Vom Kantonsrat erlassen am 19. September 2018; nach unbenützter Referendumsfrist und Genehmigung durch den Bund am 5. Dezember 2018 rechtsgültig geworden; in Vollzug ab 1. Januar 2019.
