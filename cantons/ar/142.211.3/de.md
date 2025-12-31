@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211.3"
 title: "Weisungen über die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen"
 lang: "de"
-version: "2020-08-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.211.3/versions/1323/show_as_json"
+version: "2026-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.211.3/versions/1596/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2650"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Weisungen<br>über die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen
 
-vom 26.05.2010 (Stand 01.08.2020)
+vom 26.05.2010 (Stand 01.01.2026)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -68,7 +68,7 @@ beschliesst:
 - a) im Rahmen des Mitarbeitendengesprächs die Leistungen als gut beurteilt worden sind;
 - b) aufgrund des Ergebnisses des Laufbahnqualifikationsverfahrens eine Beförderung erfolgt ist.
 
-<sup>2</sup> Lohnmassnahmen nach Abs. 1 können ausgesetzt werden, wenn der Regierungsrat im Rahmen der Gesamtsumme, die für Lohnerhöhungen oder -kürzungen zur Verfügung steht[^4], keinen Anteil für individuelle Lohnmassnahmen vorsieht.
+<sup>2</sup> Der Regierungsrat kann Lohnmassnahmen für alle Lehrpersonen an kantonalen Schulen aussetzen, wenn entsprechende Massnahmen für das gesamte Personal der kantonalen Verwaltung getroffen werden. \*
 
 <sup>3</sup> … \*
 
@@ -104,7 +104,7 @@ beschliesst:
 
 ###### Art. 11 Eröffnung der Entscheide aus der Laufbahnqualifikation
 
-<sup>1</sup> Im Anschluss an das Beurteilungsgespräch eröffnet die beurteilende Person der oder dem Lehrenden mündlich den Antrag an die Schulleitung auf Beförderung oder Nichtbeförderung sowie allfällig beantragte Massnahmen. Die Beförderung setzt eine gute Leistung voraus.[^5]
+<sup>1</sup> Im Anschluss an das Beurteilungsgespräch eröffnet die beurteilende Person der oder dem Lehrenden mündlich den Antrag an die Schulleitung auf Beförderung oder Nichtbeförderung sowie allfällig beantragte Massnahmen. Die Beförderung setzt eine gute Leistung voraus.[^4]
 
 <sup>2</sup> Die Schulleitung entscheidet über die Beförderung oder Nichtbeförderung und eröffnet der oder dem Lehrenden schriftlich ihren Entscheid. Bei Nichtbeförderung werden die Gründe dargelegt. Weiter gibt die Schulleitung allfällig angeordnete Massnahmen bekannt.
 
@@ -112,7 +112,7 @@ beschliesst:
 
 <sup>1</sup> Lehrende, die mit Entscheiden nach Art. 11 nicht einverstanden sind, können bei der Schulleitung innert 14 Tagen schriftlich und unter Angabe der Gründe Einsprache erheben.
 
-<sup>2</sup> Kommt keine Einigung zustande, erlässt die Schulleitung eine anfechtbare Verfügung.[^6] Hinsichtlich der aufschiebenden Wirkung, der Kosten und der weiteren Verfahrensbestimmungen kommen das Personalgesetz[^7] und das Gesetz über die Verwaltungsrechtspflege[^8] zur Anwendung.
+<sup>2</sup> Kommt keine Einigung zustande, erlässt die Schulleitung eine anfechtbare Verfügung.[^5] Hinsichtlich der aufschiebenden Wirkung, der Kosten und der weiteren Verfahrensbestimmungen kommen das Personalgesetz[^6] und das Gesetz über die Verwaltungsrechtspflege[^7] zur Anwendung.
 
 ###### Art. 13 Folgen bei Ausbleiben von guten Leistungen oder Nichtbestehen der Laufbahnqualifikation
 
@@ -120,13 +120,13 @@ beschliesst:
 
 <sup>2</sup> Besteht eine Lehrende oder ein Lehrender das Laufbahnqualifikationsverfahren nicht, so ordnet die Schulleitung im nächsten Kalenderjahr eine Wiederholung der Laufbahnqualifikation an. Individuelle Lohnmassnahmen werden erst dann wieder gewährt, wenn das Laufbahnqualifikationsverfahren bestanden ist.
 
-<sup>3</sup> Bei wiederholter Nichtbeförderung oder bei deutlich ungenügenden Leistungen prüft die Schulleitung die Auflösung des Arbeitsverhältnisses. Vorbehalten bleiben weitere Massnahmen.[^9]
+<sup>3</sup> Bei wiederholter Nichtbeförderung oder bei deutlich ungenügenden Leistungen prüft die Schulleitung die Auflösung des Arbeitsverhältnisses. Vorbehalten bleiben weitere Massnahmen.[^8]
 
 # (3.) III. Besoldung
 
 ###### Art. 14 Laufbahnstufen und Besoldungshöhe
 
-<sup>1</sup> Der Arbeitgeber richtet den kantonalen Lehrenden der Kategorien A, B, C und D[^10] bei vollem Pensum jährlich die Besoldung nach Anhang 3 der Besoldungsverordnung[^11] aus. \*
+<sup>1</sup> Der Arbeitgeber richtet den kantonalen Lehrenden der Kategorien A, B, C und D[^9] bei vollem Pensum jährlich die Besoldung nach Anhang 3 der Besoldungsverordnung[^10] aus. \*
 
 <sup>2</sup> … \*
 
@@ -146,7 +146,7 @@ beschliesst:
 
 ###### Art. 16
 
-<sup>1</sup> Abschnitt III tritt für alle am 1. August 2010 oder später eintretenden Lehrenden am 1. August 2010 in Kraft; für Lehrende mit bestehenden Arbeitsverträgen am 1. Januar 2011. Die bestehenden Löhne sind garantiert.[^12] Die bestehenden Arbeitsverträge werden beibehalten.
+<sup>1</sup> Abschnitt III tritt für alle am 1. August 2010 oder später eintretenden Lehrenden am 1. August 2010 in Kraft; für Lehrende mit bestehenden Arbeitsverträgen am 1. Januar 2011. Die bestehenden Löhne sind garantiert.[^11] Die bestehenden Arbeitsverträge werden beibehalten.
 
 <sup>2</sup> Die weiteren Bestimmungen treten am 1. Januar 2011 in Kraft.
 
@@ -231,6 +231,7 @@ Lf. Nr. / Abl. 1161
 | 03.03.2020 | 01.08.2020 | Art. 14 Abs. 2 | aufgehoben | 1395 / 2020, S. 278 |
 | 03.03.2020 | 01.08.2020 | Art. 14 Abs. 4 | aufgehoben | 1395 / 2020, S. 278 |
 | 03.03.2020 | 01.08.2020 | Art. 14 Abs. 5 | geändert | 1395 / 2020, S. 278 |
+| 25.11.2025 | 01.01.2026 | Art. 6 Abs. 2 | geändert | 1534 / 28.11.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -240,6 +241,7 @@ Lf. Nr. / Abl. 1161
 | Art. 5 Abs. 2, b) | 20.03.2012 | 01.05.2012 | geändert | 1218 / 2012, S. 364 |
 | Art. 5 Abs. 2, b1) | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
 | Art. 5 Abs. 3 | 20.03.2012 | 01.05.2012 | eingefügt | 1218 / 2012, S. 364 |
+| Art. 6 Abs. 2 | 25.11.2025 | 01.01.2026 | geändert | 1534 / 28.11.2025 |
 | Art. 6 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 6 Abs. 3 | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1 | 03.03.2020 | 01.08.2020 | geändert | 1395 / 2020, S. 278 |
@@ -310,12 +312,11 @@ Lf. Nr. / Abl. 1161
 [^1]: BVO (bGS 142.211)
 [^2]: Art. 1 Abs. 2 Anstellungsverordnung Volksschule (bGS 412.21)
 [^3]: Art. 55 Personalgesetz (PG; bGS 142.21), Art. 21 Personalverordnung (PGV; bGS 142.212)
-[^4]: Art. 35 Abs. 2 Personalgesetz (PG; bGS 142.21)
-[^5]: Art. 7 Abs. 1 BVO
-[^6]: Art. 70 Abs. 1 Personalgesetz (PG; bGS 142.21)
-[^7]: insb. Art. 70 Abs. 4 und 5 Personalgesetz (PG; bGS 142.21)
-[^8]: VRPG (bGS 143.1)
-[^9]: Art. 69 Personalgesetz (PG; bGS 142.21)
-[^10]: Art. 18 Abs. 1 und 2 BVO
-[^11]: bGS 142.211
-[^12]: Art. 24 Abs. 2 BVO
+[^4]: Art. 7 Abs. 1 BVO
+[^5]: Art. 70 Abs. 1 Personalgesetz (PG; bGS 142.21)
+[^6]: insb. Art. 70 Abs. 4 und 5 Personalgesetz (PG; bGS 142.21)
+[^7]: VRPG (bGS 143.1)
+[^8]: Art. 69 Personalgesetz (PG; bGS 142.21)
+[^9]: Art. 18 Abs. 1 und 2 BVO
+[^10]: bGS 142.211
+[^11]: Art. 24 Abs. 2 BVO
