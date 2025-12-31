@@ -4,8 +4,8 @@ sr: "412.101.221.58"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/102"
 title: "Verordnung des SBFI vom 1. Februar 2011 über die berufliche Grundbildung Veranstaltungsfachfrau/Veranstaltungsfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/102/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2011-102-20240401-de-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/102/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2011-102-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Veranstaltungsfachfrau/Veranstaltungsfachmann <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 1. Februar 2011 (Stand am 1. April 2024)
+vom 1. Februar 2011 (Stand am 1. Januar 2026)
 
 | 66500 | Veranstaltungsfachfrau EFZ/ Veranstaltungsfachmann EFZ Techniscéniste CFC Operatrice di palcoscenico AFC/ Operatore di palcoscenico AFC |
 |---|---|
@@ -31,7 +31,7 @@ verordnet:[^5]
 Veranstaltungsfachfrauen auf Stufe EFZ/Veranstaltungsfachmänner auf Stufe EFZ beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
 
 - a.[^6] Sie installieren ton-, video-, beleuchtungs- und bühnentechnische Anlagen, richten sie ein und bedienen sie.
-- b.[^7] ...
+- b.[^7] …
 - c. Sie integrieren neue Medien und deren Steuerungen im Veranstaltungsbereich und setzen diese bei Bedarf in einfacherem Umfang ein.
 - d. Sie beurteilen und bewerten den Einsatz von Spezialeffekten während der Veranstaltung oder Produktion und setzen sie in Teilen ein.
 - e. Sie beurteilen die sicherheitstechnischen Einrichtungen sowie die Sicherheit der räumlichen Gegebenheiten. Ausserdem setzen sie die einschlägigen Vorschriften zur Sicherheit und zum Gesundheitsschutz in ihrer täglichen Arbeit um.
@@ -100,7 +100,7 @@ Die Ausbildung umfasst nachfolgende Handlungskompetenzbereiche mit den jeweilige
   - 4. Software und Hardware für externe Daten- und Mediensteuerung auswählen und einsetzen.
 - f. Bewerten und Einsetzen der Spezialeffekte
   - 1. Spezialeffekte wie Rauch- oder Nebeleffekte auswählen und einsetzen;
-  - 2.[^9] ...
+  - 2.[^9] …
   - 3. Einsatzmöglichkeiten für Lasereffekte gemäss Vorschriften bewerten
   - 4. Aufbau einer Laseranlage beurteilen.
 - g. Beurteilen und Umsetzen der Sicherheitstechnik
@@ -187,20 +187,20 @@ Der Bildungsplan hat folgenden Inhalt:
 
 ###### Art. 9 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^15] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^15] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^16].
 
-# 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb[^16]
+# 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb[^17]
 
-###### Art. 10 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^17]
+###### Art. 10 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^18]
 
-Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^18]
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^19]
 
 - a. Veranstaltungsfachfrau EFZ/Veranstaltungsfachmann EFZ mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 - b. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Veranstaltungsfachfrau EFZ/des Veranstaltungsfachmannes EFZ und mit mindestens 5 Jahren beruflicher Praxis im Lehrgebiet;
 - c. einschlägiger Abschluss der höheren Berufsbildung;
 - d. einschlägiger Abschluss einer Fachhochschule oder universitären Hochschule mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet.
 
-###### Art. 11[^19] Höchstzahl der Lernenden
+###### Art. 11[^20] Höchstzahl der Lernenden
 
 <sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
@@ -212,15 +212,15 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentationen[^20]
+# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentationen[^21]
 
-###### Art. 12[^21] Lerndokumentation
+###### Art. 12[^22] Lerndokumentation
 
 <sup>1</sup> Die lernende Person führt während der Bildung in beruflicher Praxis eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit den zu erwerbenden Handlungskompetenzen festhält.
 
 <sup>2</sup> Mindestens einmal pro Semester kontrolliert und unterzeichnet die Berufsbildnerin oder der Berufsbildner die Lerndokumentation und bespricht sie mit der lernenden Person.
 
-###### Art. 12a[^22] Bildungsbericht
+###### Art. 12a[^23] Bildungsbericht
 
 <sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
@@ -230,11 +230,11 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 <sup>4</sup> Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
 
-###### Art. 13 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^23]
+###### Art. 13 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^24]
 
 Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
-###### Art. 14 Leistungsdokumentation in den überbetrieblichen Kursen[^24]
+###### Art. 14 Leistungsdokumentation in den überbetrieblichen Kursen[^25]
 
 <sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in der Form von Kompetenznachweisen nach den Ausführungen des Bildungsplans.
 
@@ -252,7 +252,7 @@ Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung 
   ausserhalb eines geregelten Bildungsganges und:
   - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
   - 2. von dieser beruflichen Erfahrung mindestens 3 Jahre im Bereich der Veranstaltungsfachfrau EFZ/des Veranstaltungsfachmannes EFZ erworben hat,
-  - 3.[^25] glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
+  - 3.[^26] glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
 
 ###### Art. 16 Gegenstand der Qualifikationsverfahren
 
@@ -266,7 +266,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 8 Stunden oder als individuelle praktische Arbeit (IPA) im Umfang von 16–40 Stunden. Die zuständige kantonale Behörde entscheidet in Absprache mit der zuständigen Organisation der Arbeitswelt über die Prüfungsform. Der Qualifikationsbereich praktische Arbeit wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation, die Fachliteratur und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 3–4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1/2 Stunde.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^26] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^27] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^28].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -295,7 +295,7 @@ Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
 - a. den berufskundlichen Unterricht;
 - b. die überbetrieblichen Kurse.
 
-<sup>4</sup> Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der acht Semesterzeugnisnoten des berufskundlichen Unterrichts.[^27]
+<sup>4</sup> Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der acht Semesterzeugnisnoten des berufskundlichen Unterrichts.[^29]
 
 <sup>5</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
 
@@ -325,7 +325,7 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 <sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
 
-<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Veranstaltungsfachfrau EFZ» oder «Veranstaltungsfachmann EFZ» zu führen.[^28]
+<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Veranstaltungsfachfrau EFZ» oder «Veranstaltungsfachmann EFZ» zu führen.[^30]
 
 <sup>3</sup>
 
@@ -336,7 +336,7 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 
 # 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität
 
-###### Art. 22[^29]
+###### Art. 22[^31]
 
 <sup>1</sup>
 
@@ -366,7 +366,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 # 11. Abschnitt: Schlussbestimmungen
 
-###### Art. 22a[^30] Übergangsbestimmungen zur Änderung vom 16. November 2020 und erstmalige Anwendung einzelner geänderter Bestimmungen
+###### Art. 22a[^32] Übergangsbestimmungen zur Änderung vom 16. November 2020 und erstmalige Anwendung einzelner geänderter Bestimmungen
 
 <sup>1</sup> Lernende, die ihre Bildung als Veranstaltungsfachfrau oder Veranstaltungsfachmann EFZ vor dem Inkrafttreten der Änderung vom 16. November 2020 begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2026.
 
@@ -393,18 +393,20 @@ Sie hat insbesondere folgende Aufgaben:
 [^13]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
 [^14]: Der Bildungsplan vom 1. Febr. 2011 (Stand 1. Jan. 2021) ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
 [^15]: SR 412.101.241
-[^16]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^16]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
 [^17]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
 [^18]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
 [^19]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
 [^20]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
 [^21]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
-[^22]: Eingefügt durch Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
-[^23]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^22]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^23]: Eingefügt durch Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
 [^24]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
 [^25]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
-[^26]: SR 412.101.241
-[^27]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
-[^28]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^26]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^27]: SR 412.101.241
+[^28]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
 [^29]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
-[^30]: Eingefügt durch Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^30]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^31]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^32]: Eingefügt durch Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
