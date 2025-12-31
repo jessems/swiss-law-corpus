@@ -4,8 +4,8 @@ sr: "412.101.221.79"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/852"
 title: "Verordnung des SBFI vom 4. November 2011 über die berufliche Grundbildung Müllerin/Müller mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/852/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2011-852-20240401-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/852/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2011-852-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Müllerin/Müller <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 4. November 2011 (Stand am 1. April 2024)
+vom 4. November 2011 (Stand am 1. Januar 2026)
 
 | 21005 | Müllerin EFZ/Müller EFZ Meunière CFC/Meunier CFC Mugnaia AFC/Mugnaio AFC |
 |---|---|
@@ -152,7 +152,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 9 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^10].
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
@@ -223,7 +223,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 11–13 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 3 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^11] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^12].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -281,7 +281,7 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 
 - a. die Gesamtnote;
 - b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 19 Absatz 1, die Erfahrungsnote;
-- c. die Fachrichtung[^11].
+- c. die Fachrichtung[^13].
 
 # 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität
 
@@ -291,7 +291,7 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 
 Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich zusammen aus:
 
-- a. 7–10 Vertreterinnen oder Vertretern des Schweizerischen Vereins Arbeitswelt Müller/in VAM[^12];
+- a. 7–10 Vertreterinnen oder Vertretern des Schweizerischen Vereins Arbeitswelt Müller/in VAM[^14];
 - b. 2 Vertreterinnen oder Vertretern der Fachlehrerschaft; davon ist 1 Vertreterin oder Vertreter aus der deutschsprachigen Schweiz und 1 Vertreterin oder Vertreter aus der französischsprachigen Schweiz;
 - c. je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
 
@@ -312,8 +312,8 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 23. Oktober 2000[^13] über die Ausbildung und die Lehrabschlussprüfung Müller/Müllerin;
-- b. der Lehrplan vom 23. Oktober 2000[^14] für den beruflichen Unterricht Müller/Müllerin.
+- a. das Reglement vom 23. Oktober 2000[^15] über die Ausbildung und die Lehrabschlussprüfung Müller/Müllerin;
+- b. der Lehrplan vom 23. Oktober 2000[^16] für den beruflichen Unterricht Müller/Müllerin.
 
 ###### Art. 23 Übergangsbestimmungen
 
@@ -336,8 +336,10 @@ Es werden aufgehoben:
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: Fassung vom 25. November 2013, in Kraft seit dem 1. Januar 2014
 [^9]: SR 412.101.241
-[^10]: SR 412.101.241
-[^11]: Eingefügt durch die Änderung vom 25. November 2013, in Kraft seit dem 1. Januar 2014
-[^12]: Fassung vom 25. November 2013, in Kraft seit dem 1. Januar 2014
-[^13]: BBl 2001 225
-[^14]: BBl 2001 225
+[^10]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^11]: SR 412.101.241
+[^12]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^13]: Eingefügt durch die Änderung vom 25. November 2013, in Kraft seit dem 1. Januar 2014
+[^14]: Fassung vom 25. November 2013, in Kraft seit dem 1. Januar 2014
+[^15]: BBl 2001 225
+[^16]: BBl 2001 225
