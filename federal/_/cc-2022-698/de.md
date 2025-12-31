@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/698"
 title: "Verordnung vom 19. Oktober 2022 über das Strafregister-Informationssystem VOSTRA (Strafregisterverordnung, StReV)"
 short: "StReV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/698/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2022-698-20250101-de-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/698/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2022-698-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das Strafregister-Informationssystem VOSTRA
 
 (Strafregisterverordnung, StReV)
 
-vom 19. Oktober 2022 (Stand am 1. Januar 2025)
+vom 19. Oktober 2022 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -317,9 +317,9 @@ Folgende nachträglichen Entscheide müssen in VOSTRA eingetragen werden:
   - 9. die Erteilung einer Weisung (Art. 46 Abs. 2 dritter Satz StGB, Art. 46 Abs. 4 i. V. m. Art. 95 Abs. 4 Bst. c StGB, Art. 95 Abs. 4 Bst. c StGB, Art. 40 Abs. 2 dritter Satz MStG, Art. 54 MStG),
   - 10. die Aufhebung einer Weisung (Art. 46 Abs. 4 i. V. m. Art. 95 Abs. 4 Bst. c StGB, Art. 95 Abs. 4 Bst. c StGB, Art. 54 MStG),
   - 11. die Änderung einer Weisung (Art. 46 Abs. 4 i. V. m. Art. 95 Abs. 4 Bst. c StGB, Art. 95 Abs. 4 Bst. c StGB, Art. 54 MStG);
-- g. die Aufhebung einer therapeutischen Massnahme, einer Verwahrung oder einer eintragungspflichtigen Schutzmassnahme nach JStG (Art. 56 Abs. 6 StGB, Art. 61 Abs. 4 dritter Satz StGB, Art. 62*a* Abs. 1 Bst. b StGB, Art. 62*a* Abs. 1 Bst. c StGB, Art. 62*c* Abs. 1 Bst. a–c StGB, Art. 63*a* Abs. 2 Bst. a–c StGB, Art. 63*a* Abs. 3 StGB, Art. 64 Abs. 3 StGB, Art. 64*c* Abs. 6 StGB, Art. 47 Abs. 1 MStG, Art. 19 Abs. 1 zweiter Satz JStG, Art. 19 Abs. 2 JStG);
-- h. die Änderung einer therapeutischen Massnahme, einer Verwahrung oder einer eintragungspflichtigen Schutzmassnahme nach JStG (Art. 62*a* Abs. 1 Bst. b StGB, Art. 62*c* Abs. 3 StGB, Art. 62*c* Abs. 4 StGB, Art. 62*c* Abs. 6 StGB, Art. 63*b* Abs. 5 StGB, Art. 64*c* Abs. 3 StGB, Art. 65 Abs. 1 erster Satz StGB, Art. 47 Abs. 1 MStG, Art. 18 Abs. 1 erster Satz JStG);
-- i. die nachträgliche Anordnung einer therapeutischen Massnahme oder einer Verwahrung (Art. 65 Abs. 1 erster und zweiter Satz StGB, Art. 65 Abs. 2 StGB, Art. 47 Abs. 1 MStG);
+- g.[^20] die Aufhebung einer therapeutischen Massnahme, einer Verwahrung oder einer eintragungspflichtigen Schutzmassnahme nach JStG (Art. 56 Abs. 6 StGB, Art. 61 Abs. 4 dritter Satz StGB, Art. 62*a* Abs. 1 Bst. b StGB, Art. 62*a* Abs. 1 Bst. c StGB, Art. 62*c* Abs. 1 Bst. a–c StGB, Art. 63*a* Abs. 2 Bst. a–c StGB, Art. 63*a* Abs. 3 StGB, Art. 64 Abs. 3 StGB, Art. 64*c* Abs. 6 StGB, Art. 47 Abs. 1 MStG, Art. 19 Abs. 1 zweiter Satz JStG, Art. 19 Abs. 2 JStG, Art. 19*c* Abs. 3 JStG);
+- h.[^21] die Änderung einer therapeutischen Massnahme, einer Verwahrung oder einer eintragungspflichtigen Schutzmassnahme nach JStG (Art. 62*a* Abs. 1 Bst. b StGB, Art. 62*c* Abs. 3 StGB, Art. 62*c* Abs. 4 StGB, Art. 62*c* Abs. 6 StGB, Art. 63*b* Abs. 5 StGB, Art. 64*c* Abs. 3 StGB, Art. 65 Abs. 1 erster Satz StGB, Art. 47 Abs. 1 MStG, Art. 15 Abs. 5 JStG, Art. 18 Abs. 1 erster Satz JStG, Art. 19*c* Abs. 1 und 3 JStG);
+- i.[^22] die nachträgliche Anordnung einer therapeutischen Massnahme oder einer Verwahrung (Art. 65 Abs. 1 erster und zweiter Satz StGB, Art. 65 Abs. 2 StGB, Art. 47 Abs. 1 MStG, Art. 19*c* Abs. 1 JStG, Art. 27*a* Abs. 1 JStG);
 - j.
   folgende flankierende Anordnungen während einer laufendenambulanten Behandlung:
   - 1. die Anordnung von Bewährungshilfe (Art. 63*a* Abs. 4 i. V. m. Art. 95 Abs. 4 Bst. b StGB),
@@ -338,9 +338,9 @@ Folgende nachträglichen Entscheide müssen in VOSTRA eingetragen werden:
   - 1. die Aufhebung des Verbots (Art. 67*c* Abs. 4–6 StGB, Art. 50*c* Abs. 4–6 MStG, Art. 19 Abs. 1 zweiter Satz JStG, Art. 19 Abs. 2 JStG),
   - 2. die inhaltliche Einschränkung des Verbots (Art. 67*c* Abs. 4 und 5 StGB, Art. 50*c* Abs. 4 und 5 MStG, Art. 18 Abs. 1 erster Satz JStG),
   - 3. die zeitliche Einschränkung des Verbots (Art. 67*c* Abs. 4 und 5 StGB, Art. 50*c* Abs. 4 und 5 MStG, Art. 18 Abs. 1 erster Satz JStG),
-  - 4. die inhaltliche Erweiterung des Verbots (Art. 67*d* Abs. 1 StGB, Art. 50*d* Abs. 1 MStG, Art. 18 Abs. 1 erster Satz JStG),
-  - 5. die Verlängerung des Verbots (Art. 67 Abs. 2<sup>bis</sup> und Art. 67*b* Abs. 5 StGB, Art. 50 Abs. 2<sup>bis</sup> und Art. 50*b* Abs. 5 MStG, Art. 18 Abs. 1 erster Satz JStG),
-  - 6. die Anordnung eines neuen Verbots (Art. 67*d* Abs. 1 und 2 StGB, Art. 50*d* Abs. 1 und 2 MStG, Art. 18 Abs. 1 erster Satz JStG, Art. 19 Abs. 4 JStG),
+  - 4.[^23] die inhaltliche Erweiterung des Verbots (Art. 67*d* Abs. 1 StGB, Art. 50*d* Abs. 1 MStG, Art. 18 Abs. 1 erster Satz JStG, Art. 19*b* Abs. 3 JStG),
+  - 5.[^24] die Verlängerung des Verbots (Art. 67 Abs. 2<sup>bis</sup> und Art. 67*b* Abs. 5 StGB, Art. 50 Abs. 2<sup>bis</sup> und Art. 50*b* Abs. 5 MStG, Art. 18 Abs. 1 erster Satz JStG, Art. 19*b* Abs. 2 JStG),
+  - 6.[^25] die Anordnung eines neuen Verbots (Art. 67*d* Abs. 1 und 2 StGB, Art. 50*d* Abs. 1 und 2 MStG, Art. 18 Abs. 1 erster Satz JStG, Art. 19*b* Abs. 1 und 3 JStG),
   - 7. der Widerruf des bedingten oder teilbedingten Vollzugs einer Sanktion oder einer bedingten Entlassung (Art. 67*c* Abs. 8 i. V. m. Art. 95 Abs. 5 StGB, Art. 50*c* Abs. 8 MStG i. V. m. Art. 95 Abs. 5 StGB),
   - 8. die Verlängerung der Probezeit des bedingten oder teilbedingten Vollzugs einer Sanktion oder einer bedingten Entlassung (Art. 67*c* Abs. 8 i. V. m. Art. 95 Abs. 4 Bst. a StGB, Art. 50*c* Abs. 8 MStG i. V. m. Art. 95 Abs. 4 Bst. a StGB),
   - 9. die Anordnung der Bewährungshilfe (Art. 67*c* Abs. 7 und 7<sup>bis</sup> StGB, Art. 50*c* Abs. 7 und 7<sup>bis</sup> MStG),
@@ -349,12 +349,13 @@ Folgende nachträglichen Entscheide müssen in VOSTRA eingetragen werden:
   - 12. die Aufhebung einer Weisung (Art. 67*c* Abs. 8 i. V. m. Art. 95 Abs. 4 Bst. c StGB, Art. 50*c* Abs. 8 MStG i. V. m. Art. 95 Abs. 4 Bst. c StGB),
   - 13. die Änderung einer Weisung (Art. 67*c* Abs. 8 i. V. m. Art. 95 Abs. 4 Bst. c StGB, Art. 50*c* Abs. 8 MStG i. V. m. Art. 95 Abs. 4 Bst. c StGB);
 - m. die Begnadigung (Art. 383 StGB, Art. 232*a* MStG) und die Amnestie (Art. 384 StGB, Art. 232*e* MStG);
-- n. die Erklärung zur Vollstreckbarkeit des Grundurteils in der Schweiz (Art. 106 des Rechtshilfegesetzes vom 20. März 1981[^20]);
+- n. die Erklärung zur Vollstreckbarkeit des Grundurteils in der Schweiz (Art. 106 des Rechtshilfegesetzes vom 20. März 1981[^26]);
 - o.
   folgende Entscheide im Zusammenhang mit der Landesverweisung:
   - 1. der Aufschub des Vollzugs der Landesverweisung (Art. 66*d* StGB),
   - 2. die Aufhebung des Aufschubs des Vollzugs der Landesverweisung (Art. 66*d* StGB);
-- p. die nachträgliche Anordnung einer Strafe nach Artikel 100<sup>ter</sup> Ziffer 4 StGB in der Fassung vom 18. März 1971[^21].
+- p. die nachträgliche Anordnung einer Strafe nach Artikel 100<sup>ter</sup> Ziffer 4 StGB in der Fassung vom 18. März 1971[^27];
+- q.[^28] die Aufhebung des Verwahrungsvorbehalts (Art. 25a Abs. 4 JStG).
 
 <sup>2</sup> Die Datensätze und die dazugehörigen Datenfelder von eintragungspflichtigen nachträglichen Entscheiden, die in einem Zugangsprofil sichtbar sind, sind in Anhang 3 geregelt.
 
@@ -400,7 +401,7 @@ Die Datensätze und die dazugehörigen Datenfelder von Systemdaten, die in einem
 | c. eine wöchentliche Meldung nach Artikel 23 Absatz 1 Buchstabe c StReG <br>an die zuständigen Massnahmenvollzugsbehörden, <br>falls bei stationären Massnahmen oder bei ambulanten Behandlungen nach 5 Jahren seit der Anordnung der Massnahme noch kein Massnahmenende in VOSTRA erfasst ist; die Meldung wird wenn nötig alle 5 Jahre wiederholt: | zur Kontrolle, ob die Massnahme tatsächlich noch vollzogen wird und zur Nacherfassung fehlender nachträglicher Entscheide betreffend das Massnahmenende, die zur Berechnung der Fristen für das Erscheinen von Grundurteilen nach Artikel 30 Absatz 3 Buchstabe b oder Artikel 38 Absatz 4 Buchstabe b StReG benötigt werden; |
 | d. eine jährliche Meldung<br>an die registerführende Stelle, <br>falls eine Person in VOSTRA eingetragen ist, die im betreffenden Meldejahr das 80., 85., 90. und 95. Altersjahr vollendet hat: | zur Überprüfung nach Artikel 29 Absatz 3 StReG, ob diese Person noch am Leben ist und zur Entfernung des Dossiers nach Artikel 29 Absatz 1 StReG; |
 | e. eine unverzügliche Meldung nach Artikel 23 Absatz 1 Buchstabe d StReG <br>an die registerführende Stelle, <br>falls die automatische Zuteilung einer AHV-Nummer an eine in VOSTRA erfasste Hauptidentität oder die Änderung einzelner Hauptattribute von der Zentralen Ausgleichsstelle (ZAS) abgelehnt wird: | zur Korrektur der entsprechenden identifizierenden Angaben zur Person oder zur Neuzuweisung der Strafdaten an eine andere Person; |
-| f. eine wöchentliche Meldung nach Artikel 23 Absatz 1 Buchstabe e StReG<br>an alle Vollzugsbehörden von eingetragenen Grundurteilen oder nachträglichen Entscheiden, die eine freiheitsentziehende Sanktion betreffen,<br>falls gegen die betroffene Person ein schweizerisches Tätigkeits- oder Kontakt- und Rayonverbot nach StGB[^22] oder MStG[^23] neu in VOSTRA erfasst worden ist, es sei denn, es handelt sich um ein lebenslängliches und nicht zeitlich einschränkbares Tätigkeitsverbot nach Artikel 67 Absatz 3 oder 4 StGB oder Artikel 50 Absatz 3 oder 4 MStG, oder <br>falls ein solches Verbot bereits vorhanden ist, sobald die Anordnung oder das Vollzugsende einer freiheitsentziehenden Sanktion neu in VOSTRA erfasst worden ist: | mit der Aufforderung, bei allen freiheitsentziehenden Sanktionen in diesem Dossier die Vollzugszeiten nach Artikel 20 Absatz 2 StReG in VOSTRA zu erfassen, damit VOSTRA das Ruhen von Tätigkeits-, Kontakt- und Rayonverboten nach Artikel 67*c* Absatz 2 StGB oder Artikel 50*c* Absatz 2 MStG berechnen kann; |
+| f. eine wöchentliche Meldung nach Artikel 23 Absatz 1 Buchstabe e StReG<br>an alle Vollzugsbehörden von eingetragenen Grundurteilen oder nachträglichen Entscheiden, die eine freiheitsentziehende Sanktion betreffen,<br>falls gegen die betroffene Person ein schweizerisches Tätigkeits- oder Kontakt- und Rayonverbot nach StGB[^29] oder MStG[^30] neu in VOSTRA erfasst worden ist, es sei denn, es handelt sich um ein lebenslängliches und nicht zeitlich einschränkbares Tätigkeitsverbot nach Artikel 67 Absatz 3 oder 4 StGB oder Artikel 50 Absatz 3 oder 4 MStG, oder <br>falls ein solches Verbot bereits vorhanden ist, sobald die Anordnung oder das Vollzugsende einer freiheitsentziehenden Sanktion neu in VOSTRA erfasst worden ist: | mit der Aufforderung, bei allen freiheitsentziehenden Sanktionen in diesem Dossier die Vollzugszeiten nach Artikel 20 Absatz 2 StReG in VOSTRA zu erfassen, damit VOSTRA das Ruhen von Tätigkeits-, Kontakt- und Rayonverboten nach Artikel 67*c* Absatz 2 StGB oder Artikel 50*c* Absatz 2 MStG berechnen kann; |
 | g. eine wöchentliche Meldung<br>an die registerführende Stelle, <br>falls ein Dossier entfernt wird, bei dem die Angabe nach Anhang 2 Ziffer 3.4.5.5 enthalten ist: | mit der Aufforderung, die bei der registerführenden Stelle aufbewahrten Unterlagen betreffend die Bewilligung des Gesuchs um Berechnung der Frist für die Entfernung des Grundurteils nach Artikel 30 Absatz 2 Buchstabe n zweiter Teilsatz StReG zu vernichten; |
 | h. eine mindestens jährliche Meldung aller schweizerischen Grundurteile mit Landesverweisung<br>an die für den Vollzug der Landesverweisung zuständigen Behörden, <br>falls bei diesen Grundurteilen 5 Jahre nach Anordnung der Landesverweisung noch kein Ausreisedatum in VOSTRA erfasst ist. | zur Erfassung der Vollzugsdaten über den Beginn der Dauer der Landesverweisung (Anhang 2 Ziff. 3.4.5.2 und 3.4.5.3) in VOSTRA; |
 | i. eine wöchentliche Meldung<br>an die registerführende Stelle, <br>falls eine neue Einziehung in VOSTRA erfasst worden ist: | zur Kontrolle der Eintragungsvoraussetzungen nach Artikel 20 Absatz 2 Buchstabe b dieser Verordnung und zur Weiterleitung von elektronischen Urteilskopien nach Artikel 61 StReG und Artikel 57 dieser Verordnung; |
@@ -477,7 +478,7 @@ Die folgenden Grundurteile, nachträglichen Entscheide und Vollzugsdaten sind in
 | d. die Übersetzung des vorerst nur in der Originalsprache erfassten Inhalts eines Tätigkeitsverbotes sowie eines Kontakt- und Rayonverbotes in die anderen in VOSTRA verwendeten Sprachen: | innerhalb von 10 Arbeitstagen nach Eingang des Grundurteils beim zuständigen Übersetzungsdienst des Bundes; |
 | e. elektronische Kopien nach Artikel 22 StReG: | gleichzeitig mit den strukturierten Daten, auf die sie sich beziehen; |
 | f. elektronische Kopien von erst nach Eintritt der Rechtskraft begründeten Entscheiden nach Artikel 23 Absatz 2: | innerhalb von 10 Arbeitstagen nach ihrer Ausfertigung; |
-| g. Ruhezeiten nach Artikel 20 Absatz 2 StReG: | innerhalb von 10 Arbeitstagen nach dem Antritt bzw. dem Austritt aus der freiheitsentziehenden Sanktion oder nach Eingang der entsprechenden Systemmeldung, wenn die zuständige Behörde erst später Kenntnis erhält, dass ein Tätigkeits- oder Kontakt- und Rayonverbot nach StGB[^24] oder MStG[^25] ausgesprochen worden ist; |
+| g. Ruhezeiten nach Artikel 20 Absatz 2 StReG: | innerhalb von 10 Arbeitstagen nach dem Antritt bzw. dem Austritt aus der freiheitsentziehenden Sanktion oder nach Eingang der entsprechenden Systemmeldung, wenn die zuständige Behörde erst später Kenntnis erhält, dass ein Tätigkeits- oder Kontakt- und Rayonverbot nach StGB[^31] oder MStG[^32] ausgesprochen worden ist; |
 | h. Vollzugsdaten nach Artikel 20 Absatz 3 Buchstabe a StReG, die zur Berechnung der Dauer einer schweizerischen Landesverweisung benötigt werden: | innerhalb von 10 Arbeitstagen, nachdem die zuständige Behörde vom Ausreisegrund Kenntnis erhalten hat; |
 | i. die Gutheissung eines Gesuchs um Berechnung der Frist für die Entfernung des Grundurteils nach Artikel 30 Absatz 2 Buchstabe n zweiter Teilsatz StReG: | unverzüglich. |
 
@@ -658,7 +659,7 @@ In welche automatisch generierten Systemdaten nach Artikel 24 die jeweiligen Zug
 
 ###### Art. 48 Privat- und Sonderprivatauszüge mit elektronischer Signatur
 
-Auf Wunsch des Bestellers wird anstelle eines gedruckten Privat- oder Sonderprivatauszuges ein Auszug übermittelt, der mit einer geregelten elektronischen Signatur oder mit einem geregelten elektronischen Siegel nach dem Bundesgesetz vom 18. März 2016[^26] über die elektronische Signatur versehen ist.
+Auf Wunsch des Bestellers wird anstelle eines gedruckten Privat- oder Sonderprivatauszuges ein Auszug übermittelt, der mit einer geregelten elektronischen Signatur oder mit einem geregelten elektronischen Siegel nach dem Bundesgesetz vom 18. März 2016[^33] über die elektronische Signatur versehen ist.
 
 ###### Art. 49 Validierung von Privat- und Sonderprivatauszügen, die keine Grundurteile enthalten
 
@@ -672,7 +673,7 @@ Auf Wunsch des Bestellers wird anstelle eines gedruckten Privat- oder Sonderpriv
 
 <sup>1</sup>
 
-Die kantonalen Migrationsbehörden und das Staatssekretariat für Migration (SEM) dürfen die zum Vollzug des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^27] (AIG) einsehbaren VOSTRA-Daten in Anwendung von Artikel 46 Buchstabe f Ziffer 2 und Buchstabe h StReG zu folgenden Zwecken nutzen:
+Die kantonalen Migrationsbehörden und das Staatssekretariat für Migration (SEM) dürfen die zum Vollzug des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^34] (AIG) einsehbaren VOSTRA-Daten in Anwendung von Artikel 46 Buchstabe f Ziffer 2 und Buchstabe h StReG zu folgenden Zwecken nutzen:
 
 - a. zur Prüfung der Bedingungen für die Einreise in die Schweiz und die Erteilung von Visa;
 - b. zur Prüfung der Erteilung, der Verlängerung und des Widerrufs von Kurzaufenthaltsbewilligungen, Aufenthaltsbewilligungen, Niederlassungsbewilligungen und Grenzgängerbewilligungen;
@@ -680,12 +681,12 @@ Die kantonalen Migrationsbehörden und das Staatssekretariat für Migration (SEM
 - d. für die Erteilung von Bewilligungen zur Ausübung einer Erwerbstätigkeit oder zur Teilnahme an einem Beschäftigungsprogramm für Asylsuchende;
 - e. zur Prüfung der Verhängung oder Aufhebung eines Einreiseverbots in die Schweiz;
 - f. zur Prüfung der Verfügung oder Aufhebung einer vorläufigen Aufnahme;
-- g. zum Vollzug von Wegweisungen und Ausweisungen nach Artikel 68 AIG sowie von Landesverweisungen nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB[^28] oder 49*a* oder 49*a*<sup>bis</sup> MStG[^29], insbesondere zur Prüfung von Zwangsmassnahmen;
+- g. zum Vollzug von Wegweisungen und Ausweisungen nach Artikel 68 AIG sowie von Landesverweisungen nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB[^35] oder 49*a* oder 49*a*<sup>bis</sup> MStG[^36], insbesondere zur Prüfung von Zwangsmassnahmen;
 - h. zur Prüfung der Gesuche um Ausstellung von Reisedokumenten und der Erteilung von Rückreisevisa.
 
 <sup>2</sup>
 
-Das SEM darf die zum Vollzug des Asylgesetzes vom 26. Juni 1998[^30] einsehbaren VOSTRA-Daten in Anwendung von Artikel 46 Buchstabe f Ziffer 3 StReG zu folgenden Zwecken nutzen:
+Das SEM darf die zum Vollzug des Asylgesetzes vom 26. Juni 1998[^37] einsehbaren VOSTRA-Daten in Anwendung von Artikel 46 Buchstabe f Ziffer 3 StReG zu folgenden Zwecken nutzen:
 
 - a. zur Prüfung der Gewährung, des Widerrufs und des Erlöschens des Asyls oder zur Prüfung der Anerkennung, der Aberkennung oder des Erlöschens der Flüchtlingseigenschaft;
 - b. zur Prüfung der Gewährung, des Widerrufs und des Erlöschens von vorübergehendem Schutz;
@@ -751,13 +752,13 @@ Für folgende Dienstleistungen wird die Gebühr um den nachstehenden Betrag erh�
 
 - a. für den Versand per Einschreiben: um 5 Franken pro Sendung;
 - b. für den Versand mit Kurierdienst ins Ausland: um 40 Franken pro Sendung;
-- c. für die Beglaubigung von Auszügen durch die Bundeskanzlei: um den nach Artikel 18 der Verordnung vom 10. September 1969[^31] über Kosten und Entschädigungen im Verwaltungsverfahren festgelegten Betrag pro Auszug.
+- c. für die Beglaubigung von Auszügen durch die Bundeskanzlei: um den nach Artikel 18 der Verordnung vom 10. September 1969[^38] über Kosten und Entschädigungen im Verwaltungsverfahren festgelegten Betrag pro Auszug.
 
 <sup>4</sup> Alle anderen Auslagen sind in der Gebühr enthalten, namentlich die Kosten für beigezogene Dritte, die Leistungen im Zahlungsverkehr, beim Inkasso sowie im Bereich der Übermittlung, der Kommunikation und der Abwicklung des Bestellwesens erbringen.
 
 <sup>5</sup> Entrichtete Gebühren werden nicht zurückerstattet.
 
-<sup>6</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^32].
+<sup>6</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^39].
 
 ## 4. Abschnitt: Automatische Weiterleitung von Daten aus VOSTRA an Behörden
 
@@ -777,7 +778,7 @@ Basierend auf dieser Liste meldet VOSTRA täglich folgende Daten von neuen oder 
 
 ###### Art. 56 Meldung an die Strassenverkehrsbehörden (Art. 60 StReG)
 
-<sup>1</sup> VOSTRA meldet der registerführenden Stelle täglich schweizerische Grundurteile, bei denen ein Fahrverbot im Sinne von Artikel 67*e* StGB[^33] oder Artikel 50*e* MStG[^34] neu erfasst oder mutiert worden ist.
+<sup>1</sup> VOSTRA meldet der registerführenden Stelle täglich schweizerische Grundurteile, bei denen ein Fahrverbot im Sinne von Artikel 67*e* StGB[^40] oder Artikel 50*e* MStG[^41] neu erfasst oder mutiert worden ist.
 
 <sup>2</sup> Die Meldung erscheint in VOSTRA am gleichen Ort wie die Systemmeldungen nach Artikel 25.
 
@@ -832,7 +833,7 @@ VOSTRA meldet dem SEM über eine elektronische Schnittstelle zum ZEMIS täglich 
 
 ###### Art. 60 Meldung an die kantonalen Waffenbehörden (Art. 63 StReG)
 
-<sup>1</sup> Das harmonisierte Informationssystem über den Erwerb und den Besitz von Feuerwaffen nach Artikel 32*a* Absatz 3 des Waffengesetzes vom 20. Juni 1997 (WG)[^35] meldet an VOSTRA über eine elektronische Schnittstelle täglich eine aktualisierte Liste mit den AHV-Nummern derjenigen Personen, die in diesem Informationssystem mit ihrer AHV-Nummer erfasst sind, unter Angabe derjenigen Kantone, deren Waffenbehörden Daten über die gelisteten Personen bearbeiten.
+<sup>1</sup> Das harmonisierte Informationssystem über den Erwerb und den Besitz von Feuerwaffen nach Artikel 32*a* Absatz 3 des Waffengesetzes vom 20. Juni 1997 (WG)[^42] meldet an VOSTRA über eine elektronische Schnittstelle täglich eine aktualisierte Liste mit den AHV-Nummern derjenigen Personen, die in diesem Informationssystem mit ihrer AHV-Nummer erfasst sind, unter Angabe derjenigen Kantone, deren Waffenbehörden Daten über die gelisteten Personen bearbeiten.
 
 <sup>2</sup>
 
@@ -873,9 +874,9 @@ Die Meldung enthält die folgenden Daten:
 
 <sup>5</sup> Die registerführende Stelle leitet die Meldung mindestens monatlich manuell an die zuständige Behörde des Heimatstaats weiter.
 
-###### Art. 61a[^36] Meldung an die Oberaufsichtsbehörde des Bundes über das Handelsregister (Art. 64a StReG)
+###### Art. 61a[^43] Meldung an die Oberaufsichtsbehörde des Bundes über das Handelsregister (Art. 64a StReG)
 
-<sup>1</sup> Die zentrale Datenbank Personen nach Artikel 928*b* des Obligationenrechts[^37] meldet an VOSTRA über eine elektronische Schnittstelle alle drei Monate eine aktualisierte Liste mit den AHV-Nummern derjenigen Personen, die in diesem Informationssystem mit ihrer AHV-Nummer erfasst sind.
+<sup>1</sup> Die zentrale Datenbank Personen nach Artikel 928*b* des Obligationenrechts[^44] meldet an VOSTRA über eine elektronische Schnittstelle alle drei Monate eine aktualisierte Liste mit den AHV-Nummern derjenigen Personen, die in diesem Informationssystem mit ihrer AHV-Nummer erfasst sind.
 
 <sup>2</sup>
 
@@ -1174,10 +1175,10 @@ Anhang 2
 | 3.3.4.2 Zusätzliche Anordnungen während Probezeit<br>mit Angabe, ob Bewährungshilfe, Begleitperson, Weisung oder ambulante Behandlung | — | B1–B4 | alle Auszüge |
 | 3.3.5 Zusätzlich nur bei teilbedingten Strafen:<br>Höhe des bedingten Teils der Strafe (analog Gesamthöhe nach Ziff. 3.3.1 und 3.3.2) | — | B1–B4 | alle Auszüge |
 | 3.3.6 Zusätzlich nur bei Bussen:<br>im GU verhängte Ersatzfreiheitsstrafe mit Gesamthöhe nach Ziff. 3.3.1 | — | B1–B4 | alle Auszüge |
-| 3.3.7 Zusätzlich nur beim qualifizierten Verweis nach Art. 22 Abs. 1 JStG[^38]:<br>Angaben zur Probezeit nach Ziff. 3.3.4.1 sowie<br>Angabe, ob Begleitperson oder Weisung | — | B1–B4 | alle Auszüge |
-| 3.3.7 Zusätzlich nur bei Berufsverbot nach Art. 54 Abs. 1 StGB in der Fassung vom 5. Okt. 1950[^39]:<br>Angaben nach Ziff. 3.4.4 | — | B1–B4 | alle Auszüge |
+| 3.3.7 Zusätzlich nur beim qualifizierten Verweis nach Art. 22 Abs. 1 JStG[^45]:<br>Angaben zur Probezeit nach Ziff. 3.3.4.1 sowie<br>Angabe, ob Begleitperson oder Weisung | — | B1–B4 | alle Auszüge |
+| 3.3.7 Zusätzlich nur bei Berufsverbot nach Art. 54 Abs. 1 StGB in der Fassung vom 5. Okt. 1950[^46]:<br>Angaben nach Ziff. 3.4.4 | — | B1–B4 | alle Auszüge |
 | 3.4 Zusätzliche Angaben bei Massnahmen<br>(neben den in Ziff. 3.1 gemachten Angaben): |  |  |  |
-| 3.4.1 Bei allen therapeutischen Erwachsenenmassnahmen, bei der Verwahrung nach Art. 43 Ziff. 1 Abs. 2 StGB in der Fassung vom 18. März 1971[^40] sowie bei Jugendmassnahmen nach Art. 12–15 JStG:<br>Angabe, ob «Aufschub des Vollzugs der Strafe zugunsten dieser Massnahme» | — | B1–B4 | alle Auszüge |
+| 3.4.1 Bei allen therapeutischen Erwachsenenmassnahmen, bei der Verwahrung nach Art. 43 Ziff. 1 Abs. 2 StGB in der Fassung vom 18. März 1971[^47] sowie bei Jugendmassnahmen nach Art. 12–15 JStG:<br>Angabe, ob «Aufschub des Vollzugs der Strafe zugunsten dieser Massnahme» | — | B1–B4 | alle Auszüge |
 | 3.4.2 Bei der ambulanten Behandlung:<br>Angabe, ob Bewährungshilfe, Begleitperson, Weisung | — | B1–B4 | alle Auszüge |
 | 3.4.3 Beim Fahrverbot:<br>Dauer des Fahrverbots (Anzahl Jahre, Monate, Tage) | — | B1–B4 | alle Auszüge |
 | 3.4.4 Beim Tätigkeitsverbot (TV) sowie Kontakt- und Rayonverbot (KRV): |  |  |  |
@@ -1187,7 +1188,7 @@ Anhang 2
 | 3.4.4.2 Angaben zur Dauer des TV und KRV: |  |  |  |
 | 3.4.4.2.1 Grunddauer gemäss Urteilsdispositiv<br>mit Anzahl Jahre, Monate, Wochen, Tage, Stunden oder <br>lebenslänglich oder unbestimmte Dauer | — | B1–B4 | alle Auszüge |
 | 3.4.4.2.2 Angaben zur Wirksamkeit des Verbots<br>mit Datum, ab wann Verbot wirksam ist (Rechtskraftdatum)<br>mit Datum gemäss Urteilsdispositiv, bis wann Verbot wirksam ist | — | B1–B4 | alle Auszüge |
-| 3.4.4.2.3 Ev. Angaben zum Ruhen des Verbots nach Art. 67*c* Abs. 2 StGB bzw. Art. 50*c* Abs. 2 MStG[^41]<br>mit Datum des Antritts des Vollzugs, Datum des Austritts aus dem Vollzug, erfassende Behörde | — | B1<br>(Relevante Ruhezeiten sind auch via die Rubrik Zusatzinformationen der HI nach Anhang 1 Ziff. 1.4.7.3.2 ersichtlich.) | nicht auszugsrelevant |
+| 3.4.4.2.3 Ev. Angaben zum Ruhen des Verbots nach Art. 67*c* Abs. 2 StGB bzw. Art. 50*c* Abs. 2 MStG[^48]<br>mit Datum des Antritts des Vollzugs, Datum des Austritts aus dem Vollzug, erfassende Behörde | — | B1<br>(Relevante Ruhezeiten sind auch via die Rubrik Zusatzinformationen der HI nach Anhang 1 Ziff. 1.4.7.3.2 ersichtlich.) | nicht auszugsrelevant |
 | 3.4.4.2.4 Ev. berechnungsrelevanter Neubeginn des Verbots nach Art. 67*c* Abs. 3 StGB bzw. Art. 50*c* Abs. 3 MStG<br>mit Datum | X | —<br>(via die Rubrik Zusatzinformationen der HI nach Anhang 1 Ziff. 1.4.7.3.1 ersichtlich) | nicht auszugsrelevant |
 | 3.4.4.2.5 Voraussichtliches Enddatum des Verbots<br>mit Datum, an dem Verbot, unter Berücksichtigung sämtlicher vorhandener Angaben, nicht mehr gültig ist <br>oder Angabe, dass Enddatum nicht berechnet werden kann | X | —<br>(via die Rubrik Zusatzinformationen der HI nach Anhang 1 Ziff. 1.4.7.3.3 ersichtlich) | alle Auszüge |
 | 3.4.4.3 Zusätzliche Anordnungen (während der Verbotsdauer)<br>mit Angabe, ob Bewährungshilfe, Begleitperson, Weisung | — | B1–B4 | alle Auszüge |
@@ -1283,7 +1284,7 @@ Anhang 3
 | 2.1 Falls Reststrafe im NEN ausgewiesen ist:<br>Dauer der Reststrafe<br>mit Angabe der Jahre, Monate, Wochen, Tage | — | B1–B4 | alle Auszüge |
 | 2.2 Falls keine Reststrafe im NEN ausgewiesen ist:<br>Vermerk, dass keine Angaben vorhanden sind | — | B1–B4 | nicht auszugsrelevant |
 | 3. **Beim NEN «Amnestie»:** |  |  |  |
-| 3.1 Angabe, ob Amnestie zur direkten Entlassung aus dem Strafvollzug führt<br>(zur Berechnung des Neubeginns des Fristenlaufs nach Art. 67*c* Abs. 3 StGB[^42]) | — | B1–B4 | alle Auszüge |
+| 3.1 Angabe, ob Amnestie zur direkten Entlassung aus dem Strafvollzug führt<br>(zur Berechnung des Neubeginns des Fristenlaufs nach Art. 67*c* Abs. 3 StGB[^49]) | — | B1–B4 | alle Auszüge |
 | 4. **Beim NEN «Änderung der Massnahme»:****<br>**(zur gleichzeitigen Aufhebung und Neuanordnung von Massnahmen; nicht für Tätigkeits-, Kontakt- und Rayonverbote geeignet) |  |  |  |
 | 4.1 Bezeichnung der aufgehobenen Massnahme | — | B1–B4 | alle Auszüge |
 | 4.2 Bezeichnung der neu angeordneten Massnahme | — | B1–B4 | alle Auszüge |
@@ -1296,7 +1297,6 @@ Anhang 3
 | 4.4.3.2 Eröffnungsdatum des NEN<br>(Beginn der Probezeit) | — | B1–B4 | alle Auszüge |
 | 4.4.3.3 Ende der Probezeit | — | B1–B4 | alle Auszüge |
 | 4.4.3.4 Zusätzliche Anordnungen während der Probezeit<br>mit Angabe, ob Bewährungshilfe, Begleitperson, Weisung oder ambulante Behandlung | — | B1–B4 | alle Auszüge |
-| [tab] |  |  |  |
 | 5. **Beim NEN «Änderung der Weisung»:** |  |  |  |
 | 5.1 Vermerk, falls NEN nicht wegen einer Nichtbewährung ausgesprochen wurde | — | B1–B4 | alle Auszüge |
 | 6. **Beim NEN «Anordnung der Zuteilung einer Begleitperson»:****<br>**(Es sind keine zusätzlichen Felder vorhanden.) |  |  |  |
@@ -1306,11 +1306,11 @@ Anhang 3
 | 8.1 Vermerk, falls NEN nicht wegen einer Nichtbewährung ausgesprochen wurde | — | B1–B4 | alle Auszüge |
 | 9. **Beim NEN «Anordnung eines neuen Verbots»:**<br>(bezieht sich auf ein Tätigkeitsverbot oder Kontakt- und Rayonverbot) |  |  |  |
 | 9.1 Bezeichnung des neu angeordneten Verbots | — | B1–B4 | alle Auszüge |
-| 9.2 Alle Felder nach Anhang 2 Ziff. 3.4.4 | (siehe Anhang 2<br>Ziff. 3.4.4) | (siehe Anhang 2<br>Ziff. 3.4.4) | (siehe Anhang 2<br>Ziff. 3.4.4) |
+| 9.2 Alle Felder nach Anhang 2 Ziff. 3.4.4 | (siehe Anhang 2 <br>Ziff. 3.4.4) | (siehe Anhang 2 <br>Ziff. 3.4.4) | (siehe Anhang 2 <br>Ziff. 3.4.4) |
+| 9<sup>bis</sup>. **Beim NEN «Aufhebung des Verwahrungsvorbehalts»:**<br>(Es sind keine zusätzlichen Felder vorhanden.) |  |  |  |
 | 10. **Beim NEN «Aufhebung der Zuteilung der Begleitperson»:**<br>(Es sind keine zusätzlichen Felder vorhanden.) |  |  |  |
 | 11. **Beim NEN «Aufhebung der Bewährungshilfe»:** |  |  |  |
 | 11.1 Vermerk, falls NEN nicht wegen einer Nichtbewährung ausgesprochen wurde | — | B1–B4 | alle Auszüge |
-| [tab] |  |  |  |
 | 12. **Beim NEN «Aufhebung der Massnahme»:**<br>(nicht für Tätigkeits-, Kontakt- und Rayonverbote geeignet) |  |  |  |
 | 12.1 Bezeichnung der aufgehobenen Massnahme | — | B1–B4 | alle Auszüge |
 | 12.2 Entlassungsdatum | — | B1–B4 | alle Auszüge |
@@ -1362,7 +1362,6 @@ Anhang 3
 | 21.4.3.2 Eröffnungsdatum des NEN<br>(Beginn der Probezeit) | — | B1–B4 | alle Auszüge |
 | 21.4.3.3 Ende der Probezeit | — | B1–B4 | alle Auszüge |
 | 21.4.3.4 Zusätzliche Anordnungen während der Probezeit<br>mit Angabe, ob Bewährungshilfe, Begleitperson, Weisung oder ambulante Behandlung | — | B1–B4 | alle Auszüge |
-| [tab] |  |  |  |
 | 22. **Beim NEN «Erklärung zur Vollstreckbarkeit des Grundurteils in der Schweiz»:**<br>(nur bei ausländischen Grundurteilen, welche in der Schweiz vollstreckt werden) |  |  |  |
 | 22.1 Angabe, ob zur Vollstreckung des Grundurteils eine Anpassung der Sanktion ausgesprochen wurde oder nicht | — | B1–B4 | alle Auszüge |
 | 22.2 Falls Anpassung ausgesprochen: |  |  |  |
@@ -1388,7 +1387,7 @@ Anhang 3
 | 27.1 Bezeichnung der neu angeordneten Massnahme | — | B1–B4 | alle Auszüge |
 | 27.2 Auswirkungen auf Vollzug der Reststrafe<br>mit Angabe, ob Aufschub des Vollzugs der Reststrafe zu Gunsten dieser Massnahme, Absehen vom Vollzug der Reststrafe, Vollzug der Reststrafe, keine Angaben vorhanden | — | B1–B4 | alle Auszüge<br>(ausser wenn: «keine Angaben vorhanden») |
 | 27.3 Zusätzliche Anordnungen<br>Angabe, ob Bewährungshilfe, Begleitperson, Weisung | — | B1–B4 | alle Auszüge |
-| 28. **Beim NEN «Nachträgliche Anordnung einer Strafe nach Art. 100****<sup>ter</sup>****Ziff. 4 StGB****in der Fassung****vom 18. März 1971**[^43]**»**:<br>(altrechtlicher NEN) |  |  |  |
+| 28. **Beim NEN «Nachträgliche Anordnung einer Strafe nach Art. 100****<sup>ter</sup>****Ziff. 4 StGB****in der Fassung****vom 18. März 1971**[^50]**»**:<br>(altrechtlicher NEN) |  |  |  |
 | 28.1 Dauer der altrechtlichen, unbedingt vollziehbaren Freiheitsstrafe<br>mit Angabe von Jahren, Monaten, Wochen, Tagen | — | B1–B4 | alle Auszüge |
 | 29. **Beim NEN «Nicht widerrufen»:**<br>(bezieht sich auf Verzicht auf Widerruf des bedingten bzw. teilbedingten Straf- oder Massnahmenvollzugs trotz Nichtbewährung) |  |  |  |
 | 29.1 Bezeichnung der Sanktion, auf die Bezug genommen wird | — | B1–B4 | alle Auszüge |
@@ -1802,13 +1801,13 @@ Anhang 10
 
 I
 
-Die Verordnung vom 29. September 2006[^44] über das Strafregister wird aufgehoben.
+Die Verordnung vom 29. September 2006[^51] über das Strafregister wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^45]
+…[^52]
 
 [^1]: SR 330
 [^2]: SR 311.0
@@ -1829,29 +1828,36 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^17]: SR 311.0
 [^18]: SR 311.1
 [^19]: SR 321.0
-[^20]: SR 351.1
-[^21]: AS 1971 777
-[^22]: SR 311.0
-[^23]: SR 321.0
-[^24]: SR 311.0
-[^25]: SR 321.0
-[^26]: SR 943.03
-[^27]: SR 142.20
-[^28]: SR 311.0
-[^29]: SR 321.0
-[^30]: SR 142.31
-[^31]: SR 172.041.0
-[^32]: SR 172.041.1
-[^33]: SR 311.0
-[^34]: SR 321.0
-[^35]: SR 514.54
-[^36]: Eingefügt durch Anhang der V vom 25. Okt. 2023, in Kraft seit 1. Jan. 2025 (AS 2023 634).
-[^37]: SR 220
-[^38]: SR 311.1
-[^39]: AS 1951 1
-[^40]: AS 1971 777
+[^20]: Fassung gemäss Ziff. I der V vom 12. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 775).
+[^21]: Fassung gemäss Ziff. I der V vom 12. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 775).
+[^22]: Fassung gemäss Ziff. I der V vom 12. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 775).
+[^23]: Fassung gemäss Ziff. I der V vom 12. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 775).
+[^24]: Fassung gemäss Ziff. I der V vom 12. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 775).
+[^25]: Fassung gemäss Ziff. I der V vom 12. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 775).
+[^26]: SR 351.1
+[^27]: AS 1971 777
+[^28]: Eingefügt durch Ziff. I der V vom 12. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 775).
+[^29]: SR 311.0
+[^30]: SR 321.0
+[^31]: SR 311.0
+[^32]: SR 321.0
+[^33]: SR 943.03
+[^34]: SR 142.20
+[^35]: SR 311.0
+[^36]: SR 321.0
+[^37]: SR 142.31
+[^38]: SR 172.041.0
+[^39]: SR 172.041.1
+[^40]: SR 311.0
 [^41]: SR 321.0
-[^42]: SR 311.0
-[^43]: AS 1971 777
-[^44]: [AS 2006 4503; 2008 51, 6305 Anhang Ziff. 13; 2009 6937 Anhang 4 Ziff. II 13; 2010 5971 Ziff. I 2; 2011 1031 Anhang 3 Ziff. 3, 3637 Anhang Ziff. II 2; 2012 6071 Ziff. II; 2014 4461; 2017 563 Ziff. I 10, 4151 Anhang 4 Ziff. II 4; 2018 4779; 2020 2929 Art. 55; 2021 132 Anhang Ziff. 15]
-[^45]: Die Änderungen können unter AS 2022 698 eingesehen werden.
+[^42]: SR 514.54
+[^43]: Eingefügt durch Anhang der V vom 25. Okt. 2023, in Kraft seit 1. Jan. 2025 (AS 2023 634).
+[^44]: SR 220
+[^45]: SR 311.1
+[^46]: AS 1951 1
+[^47]: AS 1971 777
+[^48]: SR 321.0
+[^49]: SR 311.0
+[^50]: AS 1971 777
+[^51]: [AS 2006 4503; 2008 51, 6305 Anhang Ziff. 13; 2009 6937 Anhang 4 Ziff. II 13; 2010 5971 Ziff. I 2; 2011 1031 Anhang 3 Ziff. 3, 3637 Anhang Ziff. II 2; 2012 6071 Ziff. II; 2014 4461; 2017 563 Ziff. I 10, 4151 Anhang 4 Ziff. II 4; 2018 4779; 2020 2929 Art. 55; 2021 132 Anhang Ziff. 15]
+[^52]: Die Änderungen können unter AS 2022 698 eingesehen werden.
