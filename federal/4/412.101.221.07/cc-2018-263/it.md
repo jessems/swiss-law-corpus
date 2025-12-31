@@ -4,8 +4,8 @@ sr: "412.101.221.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/263"
 title: "Ordinanza della SEFRI del 15 marzo 2018 sulla formazione professionale di base Assistente di studio medico con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/263/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2018-263-20240401-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/263/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2018-263-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Assistente di studio medico <br>con attestato federale di capacità (AFC)
 
-del 15 marzo 2018 (Stato 1° aprile 2024)
+del 15 marzo 2018 (Stato 1° gennaio 2026)
 
 | 86915 | Assistente di studio medico AFC Medizinische Praxisassistentin EFZ / <br>Medizinischer Praxisassistent EFZ Assistante médicale CFC / Assistant médical CFC |
 |---|---|
@@ -130,7 +130,7 @@ La formazione professionale pratica in azienda comprende in media 3½ giornate a
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -152,7 +152,7 @@ La formazione professionale pratica in azienda comprende in media 3½ giornate a
 | 2. | Corso 6 | Controllare, utilizzare, pulire ed effettuare la manutenzione degli apparecchi per le analisi di laboratorio Eseguire analisi di laboratorio specifiche rispettando le direttive in materia di gestione della qualità e valutare i risultati Validare i risultati delle analisi, confrontarli con i valori di riferimento, interpretarli, valutarne la plausibilità e trasmetterli al medico | 4 giorni |
 | 2. | Corso 7 | Eseguire esami di diagnostica per immagini a basso dosaggio in formato analogico e digitale su torace ed estremità rispettando le prescrizioni in materia di radioprotezione Valutare la qualità delle immagini e trasmetterle al medico | 6 giorni |
 | 2. | Corso 8 | Eseguire i processi terapeutici secondo le prescrizioni e in base al paziente | 1 giorno |
-| 3. | Corso 9[^7] | Preparare i pazienti e la sala consultazione per i processi diagnostici e terapeutici specifici da parte del medico Istruire i pazienti in merito ai preparativi necessari e allo svolgimento previsto della consultazione Assistere il medico durante la consultazione ed eseguire processi diagnostici | 1 giorno |
+| 3. | Corso 9[^8] | Preparare i pazienti e la sala consultazione per i processi diagnostici e terapeutici specifici da parte del medico Istruire i pazienti in merito ai preparativi necessari e allo svolgimento previsto della consultazione Assistere il medico durante la consultazione ed eseguire processi diagnostici | 1 giorno |
 | 3. | Corso 10 | Controllare, utilizzare, pulire ed effettuare la manutenzione degli apparecchi per le analisi di laboratorio Eseguire analisi di laboratorio specifiche rispettando le direttive in materia di gestione della qualità e valutare i risultati Validare i risultati delle analisi, confrontarli con i valori di riferimento, interpretarli, valutarne la plausibilità e trasmetterli al medico | 2 giorni |
 | 3. | Corso 11 | Eseguire esami di diagnostica per immagini a basso dosaggio in formato analogico e digitale su torace ed estremità rispettando le prescrizioni in materia di radioprotezione Valutare la qualità delle immagini e trasmetterle al medico | 1 giorno |
 | 3. | Corso 12 | Eseguire i processi terapeutici secondo le prescrizioni e in base al paziente Pianificare e svolgere secondo le prescrizioni i trattamenti successivi e la prevenzione di complicazioni. | 2 giorni |
@@ -164,7 +164,7 @@ La formazione professionale pratica in azienda comprende in media 3½ giornate a
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8], della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^9], della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -175,7 +175,7 @@ Il piano di formazione:
   - 1. il profilo professionale,
   - 2. la tabella delle competenze operative e dei relativi campi,
   - 3. il livello richiesto per la professione;
-- b. precisa i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente; precisa anche, in caso di utilizzo di radiazioni ionizzanti, i requisiti relativi alla formazione in radioprotezione che devono soddisfare le persone nel settore della medicina di cui all’articolo 182 capoverso 1 lettera i dell’ordinanza del 26 aprile 2017<sup>[^9]</sup> sulla radioprotezione nonché i contenuti formativi secondo l’allegato 2 tabelle 1−4 dell’ordinanza del 26 aprile 2017[^10] sulla formazione in radioprotezione;
+- b. precisa i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente; precisa anche, in caso di utilizzo di radiazioni ionizzanti, i requisiti relativi alla formazione in radioprotezione che devono soddisfare le persone nel settore della medicina di cui all’articolo 182 capoverso 1 lettera i dell’ordinanza del 26 aprile 2017<sup>[^10]</sup> sulla radioprotezione nonché i contenuti formativi secondo l’allegato 2 tabelle 1−4 dell’ordinanza del 26 aprile 2017[^11] sulla formazione in radioprotezione;
 - c. determina quali competenze operative sono trasmesse e apprese in ciascun luogo di formazione.
 
 <sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione delle fonti.
@@ -267,7 +267,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | Voce | Campi di competenze operative | Tipo di esame e durata |  | Ponderazione |
 |---|---|---|---|---|
 |  |  | esame pratico | orale |  |
-| 1[^11] | Organizzazione e amministrazione dello studio medico Assistenza al medico durante la consultazione e svolgimento di processi diagnostici | 20 min. | 10 min. | 15 % |
+| 1[^12] | Organizzazione e amministrazione dello studio medico Assistenza al medico durante la consultazione e svolgimento di processi diagnostici | 20 min. | 10 min. | 15 % |
 | 2 | Svolgimento di analisi di laboratorio e valutazione dei risultati | 60 min. |  | 30 % |
 | 3 | Svolgimento degli esami di diagnostica per immagini a basso dosaggio e valutazione della qualità delle immagini | 30 min. | 15 min. | 40 % |
 | 4 | Svolgimento di processi terapeutici | 45 min. |  | 15 % |
@@ -285,7 +285,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 4 | Svolgimento degli esami di diagnostica per immagini a basso dosaggio e valutazione della qualità delle immagini | 30 min. | 30 % |
 | 5 | Svolgimento di processi terapeutici | 30 min. | 15 % |
 
-- c. «cultura generale». A questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^12] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». A questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^13] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^14].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -394,13 +394,13 @@ Essa svolge in particolare i seguenti compiti:
 
 ###### Art. 25 Abrogazione di altri atti normativi
 
-L’ordinanza della SEFRI dell’8 luglio 2009[^13] sulla formazione professionale di base assistente di studio medico con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI dell’8 luglio 2009[^15] sulla formazione professionale di base assistente di studio medico con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 26 Disposizioni transitorie e prima applicazione di singole disposizioni
 
-<sup>1</sup> Il diploma di aiuto medico DFMS con autorizzazione a effettuare radiografie conseguito da coloro che hanno terminato la formazione prima del 31 dicembre 1998 è equiparato all’attestato federale di capacità secondo il regolamento del 12 settembre 1994[^14] concernente il tirocinio e l’esame finale di tirocinio per assistenti di studio medico.
+<sup>1</sup> Il diploma di aiuto medico DFMS con autorizzazione a effettuare radiografie conseguito da coloro che hanno terminato la formazione prima del 31 dicembre 1998 è equiparato all’attestato federale di capacità secondo il regolamento del 12 settembre 1994[^16] concernente il tirocinio e l’esame finale di tirocinio per assistenti di studio medico.
 
-<sup>2</sup> Le persone che hanno iniziato la formazione di assistente di studio medico prima del 1° gennaio 2019 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2023.[^15]
+<sup>2</sup> Le persone che hanno iniziato la formazione di assistente di studio medico prima del 1° gennaio 2019 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2023.[^17]
 
 <sup>3</sup> I candidati che ripetono la procedura di qualificazione con esame finale per assistente di studio medico entro il 31 dicembre 2023 sono valutati in base al diritto anteriore. I candidati che presentano un’apposita richiesta scritta sono valutati in base al nuovo diritto.
 
@@ -416,12 +416,14 @@ La presente ordinanza entra in vigore il 1° gennaio 2019.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: La correzione del 28 ago. 2018 concerne soltanto il testo francese (RU 2018 3077).
-[^8]: Il piano del 15 marzo 2018 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^9]: RS 814.501
-[^10]: RS 814.501.261
-[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 21 mag. 2019, in vigore dal 1° lug. 2019 (RU 2019 1655).
-[^12]: RS 412.101.241
-[^13]: [RU 2009 4545, 2012 4577, 2017 7331]
-[^14]: FF 1995 III 314
-[^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 21 mag. 2019, in vigore dal 1° lug. 2019 (RU 2019 1655).
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: La correzione del 28 ago. 2018 concerne soltanto il testo francese (RU 2018 3077).
+[^9]: Il piano del 15 marzo 2018 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^10]: RS 814.501
+[^11]: RS 814.501.261
+[^12]: Nuovo testo giusta la cifra I dell’O della SEFRI del 21 mag. 2019, in vigore dal 1° lug. 2019 (RU 2019 1655).
+[^13]: RS 412.101.241
+[^14]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^15]: [RU 2009 4545; 2012 4577; 2017 7331]
+[^16]: FF 1995 III 314
+[^17]: Nuovo testo giusta la cifra I dell’O della SEFRI del 21 mag. 2019, in vigore dal 1° lug. 2019 (RU 2019 1655).
