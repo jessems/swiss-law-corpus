@@ -3,17 +3,15 @@ jurisdiction: "SZ"
 number: "380.200"
 title: "Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/219127/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16862"
 format: "pdf"
 ---
 
 380.200
 Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen 1
-
 (Vom 23. Juni 2021)
-
 Der Kantonsrat des Kantons Schwyz,
 gestützt auf die Art. 131, 290 und 293 Abs. 2 des Schweizerischen Zivilgesetzbuches (ZGB) und nach Einsicht in Bericht und Vorlage des Regierungsrates,
 beschliesst:
@@ -53,7 +51,8 @@ diese weiter, soweit dies für die Erfüllung ihrer Aufgaben erforderlich ist.
 2 Verwaltungsbehörden haben den für die Inkassohilfe und Bevorschussung zuständigen Behörden, ungeachtet einer allfälligen Geheimhaltungspflicht, auf Verlangen kostenlos Auskunft zu erteilen, Einsicht in die Daten zu gewähren und
 diese weiterzuleiten, soweit dies für den Vollzug dieses Gesetzes erforderlich ist.
 3 Die Daten werden einzeln, auf Listen oder elektronischen Datenträgern übermittelt. Sie können auch mittels eines Abrufverfahrens zugänglich gemacht werden.
-SRSZ 1.2.2022
+
+SRSZ 1.2.2026
 
 1
 
@@ -65,7 +64,9 @@ Aufsicht
 1 Der Regierungsrat übt die Oberaufsicht über die Inkassohilfe und die Bevor-
 
 schussung von Unterhaltsbeiträgen aus.
-2 Dem Departement des Innern obliegt die Aufsicht über den Vollzug dieses Gesetzes und es kann administrative Weisungen und Richtlinien erlassen.
+2 Dem Departement des Innern obliegt die Aufsicht über den Vollzug dieses Ge-
+
+setzes und es kann administrative Weisungen und Richtlinien erlassen.
 §6
 
 Verfahrensrecht
@@ -85,43 +86,43 @@ Reihenfolge zu verwenden:
 a) zur Deckung der Verfahrenskosten, die die Bevorschussung betreffen;
 b) zur Tilgung ausgerichteter Vorschüsse;
 c) zur Deckung der Verfahrenskosten, die die Inkassohilfe betreffen;
-d) zur Tilgung von Unterhaltsbeiträgen.
+zur Tilgung von Unterhaltsbeiträgen.
 2 Hat der unterhaltspflichtige Schuldner an mehrere Berechtigte zu leisten, werden die eingehenden Zahlungen anteilmässig an die einzelnen Verpflichtungen
 angerechnet.
 
 II. Inkassohilfe
-§8
+§ 82
 
 Zuständigkeit
 a) Allgemein
 
-1 Die Inkassohilfe ist Sache der Gemeinden. Der Vollzug wird der Ausgleichskasse
+1 Die Inkassohilfe ist Sache der Gemeinden. Der Vollzug wird der Sozialversiche-
 
-Schwyz übertragen.
-2 Die Ausgleichskasse Schwyz:
+rungsanstalt Schwyz übertragen.
+2 Die Sozialversicherungsanstalt Schwyz:
 
 a) leistet für die in einem Unterhaltstitel festgelegten Unterhaltsbeiträge Inkassohilfe gemäss der Verordnung über die Inkassohilfe bei familienrechtlichen
 Unterhaltsansprüchen vom 6. Dezember 2019 (Inkassohilfeverordnung,
-InkHV);2
+InkHV);3
 b) ist die nach Art. 217 Abs. 2 des Schweizerischen Strafgesetzbuches (StGB)
 bezeichnete Stelle;
 c) ist die kantonale Übermittlungs- und Empfangsstelle nach dem Übereinkommen über die Geltendmachung von Unterhaltsansprüchen im Ausland vom
-20. Juni 1956.3
+20. Juni 1956.4
 3 Der Regierungsrat erlässt die notwendigen Vollzugsbestimmungen.
 
 2
 
 380.200
-§9
+§ 95
 
 b) Finanzierung und Revision
 
-1 Die Kosten der Ausgleichskasse Schwyz für die Inkassohilfe werden von den
+1 Die Kosten der Sozialversicherungsanstalt Schwyz für die Inkassohilfe werden
 
-Gemeinden nach ihrer Einwohnerzahl getragen.
-Geschäftsführung ist jährlich einmal durch die Revisionsstelle der Ausgleichskasse Schwyz zu überprüfen
-2 Die
+von den Gemeinden nach ihrer Einwohnerzahl getragen.
+2 Die Geschäftsführung ist jährlich einmal durch die Revisionsstelle der Sozialver-
 
+sicherungsanstalt Schwyz zu überprüfen.
 § 10
 
 Anspruch
@@ -130,8 +131,9 @@ Anspruch auf Inkassohilfe haben folgende Personen mit zivilrechtlichem Wohnsitz
 im Kanton Schwyz:
 a) das unterhaltsberechtigte Kind im Sinne von Art. 276 ZGB;
 b) die aus dem Ehe-, Scheidungs- oder Partnerschaftsrecht unterhaltsberechtigte Person.
+
 III. Bevorschussung
-§ 11
+§ 11 6
 
 Zuständigkeit
 
@@ -139,9 +141,9 @@ Zuständigkeit
 
 im Sinne von Art. 276 ZGB ist für die Bevorschussung zuständig.
 2 Die Höhe und Dauer werden von der Fürsorgebehörde festgelegt.
-3 Die Gemeinden können die Bevorschussung vertraglich an die Ausgleichskasse
+3 Die Gemeinden können die Bevorschussung vertraglich an die Sozialversiche-
 
-Schwyz übertragen. Diese trifft die gesetzlich und verfahrensrechtlich vorgesehenen Anordnungen.
+rungsanstalt Schwyz übertragen. Diese trifft die gesetzlich und verfahrensrechtlich vorgesehenen Anordnungen.
 § 12
 
 Gegenstand
@@ -159,7 +161,8 @@ Anspruch
 1 Das unterhaltsberechtigte Kind hat längstens bis zum vollendeten 25. Altersjahr
 
 Anspruch auf Vorschuss für elterliche Unterhaltsbeiträge, wenn:
-a) ein vollstreckbarer Entscheid einer schweizerischen oder ausländischen Behörde oder ein schriftlicher Unterhaltsvertrag, der in der Schweiz zur definitiven Rechtsöffnung berechtigt, vorliegt, und
+a) ein vollstreckbarer Entscheid einer schweizerischen oder ausländischen Behörde oder ein schriftlicher Unterhaltsvertrag, der in der Schweiz zur definitiven
+Rechtsöffnung berechtigt, vorliegt, und
 b) der zu Unterhaltsbeiträgen verpflichtete Elternteil seiner Unterhaltspflicht
 trotz angemessener Inkassoversuche nicht rechtzeitig nachgekommen ist.
 2 Kein Anspruch auf Vorschuss besteht, wenn:
@@ -167,7 +170,7 @@ a) das Kind wirtschaftlich selbstständig ist;
 b) der Unterhalt des Kindes anderweitig gesichert ist;
 c) das Kind sich dauernd im Ausland aufhält;
 d) die erforderlichen Auskünfte vorenthalten werden.
-SRSZ 1.2.2022
+SRSZ 1.2.2026
 
 3
 
@@ -201,8 +204,11 @@ Rückerstattung und Verwendung
 
 fordert.
 2 Bezahlt der Schuldner bevorschusste Unterhaltsbeiträge, so sind die Vorschüsse
+
 zurückzuerstatten.
-3 Vorbehalten bleibt die Pflicht zur Rückerstattung, wenn ein Vorschuss unrechtmässig bezogen wurde oder das unterhaltsberechtigte Kind den pflichtigen Elternteil beerbt.
+3 Vorbehalten bleibt die Pflicht zur Rückerstattung, wenn ein Vorschuss unrecht-
+
+mässig bezogen wurde oder das unterhaltsberechtigte Kind den pflichtigen Elternteil beerbt.
 IV. Übergangsbestimmungen und Schlussbestimmungen
 § 17
 
@@ -217,10 +223,11 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a) § 22b des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom
-14. September 1978;4
-b) §§ 8 Bst. d und 10 Bst. d des Sozialhilfegesetzes vom 18. Mai 1983;5
+14. September 1978; 7
+b) §§ 8 Bst. d und 10 Bst. d des Sozialhilfegesetzes vom 18. Mai 1983; 8
 c) Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für
-Kinder vom 24. April 1985.6
+Kinder vom 24. April 1985.9
+
 4
 
 380.200
@@ -231,18 +238,26 @@ Referendum, Veröffentlichung und Inkrafttreten
 1 Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantons-
 
 verfassung.
-2 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+2 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsamm-
+
+lung aufgenommen.
 3 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens.7
 
-1 GS 26-50.
-2 BBl 2019 2390 ff.
-3 SR 0.274.15.
-4 SRSZ 210.100.
-5 SRSZ 380.100.
-6 GS 17-552.
-7 1. Januar 2022 (Abl 2021 2579).
+des Inkrafttretens.10
 
-SRSZ 1.2.2022
+﻿1 GS 26-50 mit Änderungen vom 21. Mai 2025 (Einführungsgesetz zu den Bundesgesetzen über
+die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung, GS 27-67g).
+﻿2 Abs. 1 und Abs. 2 Einleitungssatz in der Fassung vom 21. Mai 2025.
+﻿3 BBl 2019 2390 ff.
+﻿4 SR 0.274.15.
+﻿5 Abs. 1 und 2 in der Fassung vom 21. Mai 2025.
+﻿6 Abs. 3 in der Fassung vom 21. Mai 2025.
+﻿7 SRSZ 210.100.
+﻿8 SRSZ 380.100.
+﻿9 GS 17-552.
+﻿10 1. Januar 2022 (Abl 2021 2579); Änderungen vom 21. Mai 2025 am 1. Januar 2026 (Abl 2025
+2274) in Kraft getreten.
+
+SRSZ 1.2.2026
 
 5
