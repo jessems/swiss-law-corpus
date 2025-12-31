@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "146.111"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Bildungs-, Kultur- und Sportdirektion"
 lang: "de"
-version: "2022-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/146.111/versions/4273/show_as_json"
+version: "2026-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/146.111/versions/4413/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4192"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Bildungs-, Kultur- und Sportdirektion
 
-Vom 14.03.2018 (Stand 01.01.2022)
+Vom 14.03.2018 (Stand 01.01.2026)
 
 Die Vorsteherin der Bildungs-, Kultur- und Sportdirektion des Kantons Basel-Landschaft,
 
@@ -52,7 +52,7 @@ beschliesst:
 
 <sup>1</sup> Für die Bewilligung der Ausgaben gemäss § 39 Abs. 5 Vo FHG sind folgende Stellen zuständig: \*
 
-- a. \* für die interkantonalen Schulabkommen die Dienststelle Berufsbildung, Mittelschulen und Hochschulen, Hauptabteilung Berufsbildung und Berufsberatung zusammen mit dem Generalsekretariat;
+- a. \* für die interkantonalen Schulabkommen die Dienststelle Berufsbildung, Mittelschulen und Hochschulen, Stabsstelle, zusammen mit dem Generalsekretariat;
 - b. \* für die Lehrmittel die jeweils zuständige Organisationseinheit;
 - c. \* für das Schul- und Büromaterial das Generalsekretariat, Abteilung Rechnungswesen, Einkauf und Logistik;
 - d. \* für die schulischen Aufgaben- und Leistungschecks das Amt für Volksschulen;
@@ -76,17 +76,19 @@ beschliesst:
 
 ###### § 6a \* Zuständigkeiten innerhalb Berufsbildung, Mittelschulen und Hochschulen (BMH)
 
-<sup>1</sup> Der Leiter oder die Leiterin der Hauptabteilung Berufsbildung und Berufsberatung ist zuständig für die Bewilligung von einmaligen Ausgaben bis CHF 100‘000.– und wiederkehrenden Ausgaben bis CHF 50‘000.– in seinem bzw. ihrem Aufgabenbereich.
+<sup>1</sup> Der Leiter oder die Leiterin der Hauptabteilung Berufsbildung ist zuständig für die Bewilligung von einmaligen Ausgaben bis CHF 100‘000.– und wiederkehrenden Ausgaben bis CHF 50‘000.– in seinem bzw. ihrem Aufgabenbereich. \*
 
-<sup>2</sup> In der Hauptabteilung Berufsbildung und Berufsberatung sind der Leiter oder die Leiterin der Abteilung Ausbildungsbeiträge zuständig für die Bewilligung von einmaligen Ausgaben bis CHF 100‘000.– und wiederkehrenden Ausgaben bis CHF 50‘000.– im Bereich der Stipendien und Ausbildungsbeiträge.
+<sup>2</sup> In der Hauptabteilung Berufsbildung sind der Leiter oder die Leiterin der Abteilung Ausbildungsbeiträge zuständig für die Bewilligung von einmaligen Ausgaben bis CHF 100‘000.– und wiederkehrenden Ausgaben bis CHF 50‘000.– im Bereich der Stipendien und Ausbildungsbeiträge. \*
 
-<sup>3</sup> In der Hauptabteilung Berufsbildung und Berufsberatung sind die Rektoren und die Rektorinnen der Berufsfachschulen zuständig für die Bewilligung von einmaligen Ausgaben bis CHF 100‘000.– und wiederkehrenden Ausgaben bis CHF 50‘000.– in ihrem Aufgabenbereich.
+<sup>3</sup> … \*
 
-<sup>4</sup> Der Leiter oder die Leiterin der Hauptabteilung Mittelschulen ist zuständig für die Bewilligung von einmaligen Ausgaben bis CHF 100‘000.– und wiederkehrenden Ausgaben bis CHF 50‘000.– in seinem bzw. ihrem Aufgabenbereich.
+<sup>4</sup> Der Leiter oder die Leiterin der Hauptabteilung Berufs- und Mittelschulen ist zuständig für die Bewilligung von einmaligen Ausgaben bis CHF 100‘000.– und wiederkehrenden Ausgaben bis CHF 50‘000.– in seinem bzw. ihrem Aufgabenbereich. \*
 
-<sup>5</sup> In der Hauptabteilung Mittelschulen sind die Rektoren und die Rektorinnen der Gymnasien zuständig für die Bewilligung von einmaligen Ausgaben bis CHF 100‘000.– und wiederkehrenden Ausgaben bis CHF 50‘000.– in ihrem Aufgabenbereich.
+<sup>5</sup> In der Hauptabteilung Berufs- und Mittelschulen sind die Rektoren und die Rektorinnen der Gymnasien und der Berufsfachschulen zuständig für die Bewilligung von einmaligen Ausgaben bis CHF 100‘000.– und wiederkehrenden Ausgaben bis CHF 50‘000.– in ihrem Aufgabenbereich. \*
 
 <sup>6</sup> Der Leiter oder die Leiterin der Hauptabteilung Hochschulen ist zuständig für die Bewilligung von einmaligen Ausgaben bis CHF 100‘000.– und wiederkehrenden Ausgaben bis CHF 50‘000.– in seinem bzw. ihrem Aufgabenbereich.
+
+<sup>7</sup> Der Leiter oder die Leiterin der Hauptabteilung Laufbahnzentrum ist zuständig für die Bewilligung von einmaligen Ausgaben bis CHF 100‘000.– und wiederkehrenden Ausgaben bis CHF 50‘000.– in seinem bzw. ihrem Aufgabenbereich. \*
 
 ###### § 7 \* …
 
@@ -152,6 +154,13 @@ GS 2018.018
 | 06.01.2022 | 01.01.2022 | § 9 Abs. 1 | geändert | GS 2022.025 |
 | 06.01.2022 | 01.01.2022 | § 9 Abs. 2 | geändert | GS 2022.025 |
 | 06.01.2022 | 01.01.2022 | § 9 Abs. 3 | geändert | GS 2022.025 |
+| 18.12.2025 | 01.01.2026 | § 3 Abs. 1, Bst. a. | geändert | 2026.006 |
+| 18.12.2025 | 01.01.2026 | § 6a Abs. 1 | geändert | 2026.006 |
+| 18.12.2025 | 01.01.2026 | § 6a Abs. 2 | geändert | 2026.006 |
+| 18.12.2025 | 01.01.2026 | § 6a Abs. 3 | aufgehoben | 2026.006 |
+| 18.12.2025 | 01.01.2026 | § 6a Abs. 4 | geändert | 2026.006 |
+| 18.12.2025 | 01.01.2026 | § 6a Abs. 5 | geändert | 2026.006 |
+| 18.12.2025 | 01.01.2026 | § 6a Abs. 7 | eingefügt | 2026.006 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -162,6 +171,7 @@ GS 2018.018
 | § 1 Abs. 1<sup>bis</sup> | 06.01.2022 | 01.01.2022 | eingefügt | GS 2022.025 |
 | § 3 Abs. 1 | 06.01.2022 | 01.01.2022 | geändert | GS 2022.025 |
 | § 3 Abs. 1, Bst. a. | 06.01.2022 | 01.01.2022 | geändert | GS 2022.025 |
+| § 3 Abs. 1, Bst. a. | 18.12.2025 | 01.01.2026 | geändert | 2026.006 |
 | § 3 Abs. 1, Bst. b. | 06.01.2022 | 01.01.2022 | geändert | GS 2022.025 |
 | § 3 Abs. 1, Bst. c. | 06.01.2022 | 01.01.2022 | geändert | GS 2022.025 |
 | § 3 Abs. 1, Bst. d. | 06.01.2022 | 01.01.2022 | geändert | GS 2022.025 |
@@ -176,6 +186,12 @@ GS 2018.018
 | § 5 Abs. 1 | 06.01.2022 | 01.01.2022 | geändert | GS 2022.025 |
 | § 6 | 12.02.2019 | 01.03.2019 | aufgehoben | GS 2019.011 |
 | § 6a | 12.02.2019 | 01.03.2019 | eingefügt | GS 2019.011 |
+| § 6a Abs. 1 | 18.12.2025 | 01.01.2026 | geändert | 2026.006 |
+| § 6a Abs. 2 | 18.12.2025 | 01.01.2026 | geändert | 2026.006 |
+| § 6a Abs. 3 | 18.12.2025 | 01.01.2026 | aufgehoben | 2026.006 |
+| § 6a Abs. 4 | 18.12.2025 | 01.01.2026 | geändert | 2026.006 |
+| § 6a Abs. 5 | 18.12.2025 | 01.01.2026 | geändert | 2026.006 |
+| § 6a Abs. 7 | 18.12.2025 | 01.01.2026 | eingefügt | 2026.006 |
 | § 7 | 12.02.2019 | 01.03.2019 | aufgehoben | GS 2019.011 |
 | § 8 | 12.02.2019 | 01.03.2019 | aufgehoben | GS 2019.011 |
 | § 9 Abs. 1 | 12.02.2019 | 01.03.2019 | geändert | GS 2019.011 |
