@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "611"
 title: "Loi sur les finances cantonales"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224725/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258197/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9312"
 format: "pdf"
 ---
@@ -182,9 +182,8 @@ Art. 12 1 L'Etat applique le modèle de compte harmonisé des cantons.
 
 611
 
-3 Le compte administratif
+3 Le compte administratif comprend le compte de fonctionnement et le
 
-comprend le compte de fonctionnement et le
 compte des investissements.
 Patrimoine
 administratif et
@@ -565,7 +564,7 @@ rémunérés à un taux d'intérêt interne.
 
 frais découlant de l'administration (temps de travail, frais divers, etc.) de
 ces financements spéciaux. Le Gouvernement peut, pour certains
-financements spéciaux, y renoncer en tout ou partie. 11)
+financements spéciaux, y renoncer en tout ou partie.11)
 Amortissements
 du patrimoine
 administratif
@@ -1090,7 +1089,8 @@ a)
 
 faire un usage efficace, efficient et rentable des moyens financiers et
 des éléments de patrimoine mis à leur disposition;
-b)4) défendre de manière adéquate les intérêts pécuniaires de l'Etat,
+4)
+b) défendre de manière adéquate les intérêts pécuniaires de l'Etat,
 notamment en conduisant des procès, au besoin avec l'appui du
 Service juridique;
 c) contrôler le respect des crédits et des allocations budgétaires;
@@ -1225,9 +1225,7 @@ organismes et coordonne les activités de contrôle.
 
 611
 
-2 Le Contrôle des finances ne peut, en règle générale, être
-
-chargé de
+2 Le Contrôle des finances ne peut, en règle générale, être chargé de
 
 missions qui incombent à l'administration.
 3 Le Contrôle des finances a tous pouvoirs d'investigation, y compris en
@@ -1353,7 +1351,59 @@ organes soumis au contrôle.
 
 du Gouvernement. Le rapport est transmis au Parlement en même temps
 que les comptes annuels.
-CHAPITRE X : Dispositions finales
+CHAPITRE X : Dispositions transitoires et finales16)
+Intégration de
+Moutier
+a) Neutralisation
+des effets
+
+Art. 80a17) 1 Pendant les années 2026 à 2031, le résultat du compte de
+fonctionnement au sens de l’article 17a, alinéa 2, lettre b, est augmenté
+de la part supplémentaire de revenus provenant de la péréquation
+financière fédérale que le canton du Jura aurait reçue s’il avait été tenu
+compte dès l’année 2026 du potentiel de ressources de la commune de
+Moutier.
+2 Pendant les années 2026 à 2031, les investissements en lien avec le
+
+déplacement d’unités administratives sur le territoire de la commune de
+Moutier sont soustraits du montant total des investissements nets au sens
+de l’article 17a, alinéa 2, lettre c.
+3 Les montants neutralisés et leur amortissement au sens des alinéas 1 et
+
+2 font l'objet d'un suivi dans un compte de compensation fonctionnant
+comme un instrument de contrôle hors bilan.
+b) Modalités de
+compensation
+après la période
+de neutralisation
+
+Art. 80b17) 1 L'excédent obtenu par la dissolution du fonds en vue du
+transfert de la commune de Moutier dans le canton du Jura est utilisé
+pour l'amortissement du compte de compensation.
+25
+
+611
+2 Une
+
+charge d'amortissement annuelle d'au minimum trois millions de
+francs intitulée "Amortissement du compte de compensation" est inscrite
+au compte de résultat, avec une contrepartie au bilan dans le résultat
+cumulé des années précédentes. Lorsque plus aucun montant n'est
+concerné par la neutralisation des effets en application de l'article 80a,
+alinéa 1, la charge d'amortissement est inscrite dès le premier budget qui
+intègre les recettes supplémentaires prévues par la Confédération. En
+tous les cas, elle doit être inscrite au plus tard dès le budget de l'année
+2032.
+3
+
+En fonction de la situation financière du canton, un amortissement
+supplémentaire du compte de compensation est autorisé.
+4
+
+Le solde négatif cumulé du compte de compensation doit être
+entièrement compensé au plus tard à la clôture du dixième exercice
+comptable à partir du premier amortissement annuel du compte de
+compensation, mais au plus tard en 2042.
 Clause
 dérogatoire
 
@@ -1378,11 +1428,6 @@ biens à une unité administrative et prévoir la transmission et l'échange
 des données nécessaire à l'accomplissement de ces tâches, y compris
 les données sensibles, telles que celles relatives à des condamnations
 pénales ou à l'octroi de l'aide sociale.10)
-
-25
-
-611
-
 2 Il gère l'introduction progressive du contrôle de gestion et des tableaux
 
 de bord, selon les priorités qu'il a fixées et les ressources dont il dispose.
@@ -1392,14 +1437,17 @@ abrogatoire
 Art. 83 La présente loi abroge la loi du 26 octobre 1978 sur les finances
 de la République et Canton du Jura et des communes.
 
+26
+
+611
+
 Clause
 référendaire
 et entrée en
 vigueur
 
 Art. 84 1 La présente loi est soumise au référendum facultatif.
-
-2 Le Gouvernement en fixe l'entrée en vigueur2).
+2 Le Gouvernement en fixe l'entrée en vigueur 2).
 
 Delémont, le 18 octobre 2000
 
@@ -1407,6 +1455,7 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 La présidente : Elisabeth Baume-Schneider
 Le vice-chancelier : Jean-Claude Montavon
+
 1)
 
 RSJU 101
@@ -1436,4 +1485,15 @@ législatifs liés à la prolongation de la législature, en vigueur depuis le 1
 15) Introduit par le ch. I de la loi du 31 août 2022, en vigueur depuis le 1 er janvier 2023
 2)
 
-26
+27
+
+611
+
+16) Nouvelle teneur selon le ch. I de la loi du 24 septembre 2025, en vigueur depuis le
+
+1er janvier 2026
+17) Introduit par le ch. I de la loi du 24 septembre 2025, en vigueur depuis le 1er janvier
+
+2026
+
+28
