@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.21"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.21/versions/3732/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.21/versions/3830/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16956"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Pflegefinanzierung
 
-vom 14.12.2010 (Stand 01.01.2025)
+vom 14.12.2010 (Stand 01.01.2026)
 
 Die Regierung des Kantons St.Gallen
 
@@ -164,6 +164,7 @@ als Verordnung:[^2]
 | Abklärung und Beratung | 112.35\* |
 | Untersuchung und Behandlung | 94.50\* |
 | Grundpflege | 79.80\* |
+| Grundpflege durch pflegende Angehörige\* | 68.90 |
 
 ###### Art. 12 b) Bedarfsermittlungssystem
 
@@ -175,6 +176,8 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die Leistungserbringer stellen der politischen Gemeinde die von dieser zu tragenden Pflegekosten in Rechnung.
 
+<sup>2</sup> Sie weisen in der Rechnung die Leistungen von pflegenden Angehörigen gesondert aus.\*
+
 # (3.) III. Schlussbestimmungen
 
 ###### Art. 14 [^18]
@@ -184,6 +187,10 @@ als Verordnung:[^2]
 ###### Art. 15a\* Übergangsbestimmung des VI. Nachtrags vom 28. September 2021
 
 <sup>1</sup> Die Bedarfsermittlung in Pflegeheimen kann bis zum 31. Dezember 2023 nach bisherigem Recht durchgeführt werden.
+
+###### Art. 15b\* Übergangsbestimmung des X. Nachtrags vom 18. November 2025
+
+<sup>1</sup> Ambulante Pflegeleistungen, die vor dem 1. Januar 2026 erbracht wurden, werden nach der bis zum 31. Dezember 2025 geltenden Fassung dieses Erlasses entschädigt.
 
 ###### Art. 16 Aufhebung bisherigen Rechts
 
@@ -288,7 +295,10 @@ nGS 46–8
 | Art. 11, Abs. 1, Tabelle, "Untersuchung und Behandlung" / "Franken je Pflegestunde" | geändert | 2024-070 | 17.12.2024 | 01.01.2025 |
 | Art. 11, Abs. 1, Tabelle, "Grundpflege" / "Franken je Pflegestunde" | geändert | 2022-082 | 20.12.2022 | 01.01.2023 |
 | Art. 11, Abs. 1, Tabelle, "Grundpflege" / "Franken je Pflegestunde" | geändert | 2024-070 | 17.12.2024 | 01.01.2025 |
+| Art. 11, Abs. 1, Tabelle, "Grundpflege durch pflegende Angehörige" | eingefügt | 2025-060 | 18.11.2025 | 01.01.2026 |
+| Art. 13, Abs. 2 | eingefügt | 2025-060 | 18.11.2025 | 01.01.2026 |
 | Art. 15a | eingefügt | 2021-078 | 28.09.2021 | 01.01.2022 |
+| Art. 15b | eingefügt | 2025-060 | 18.11.2025 | 01.01.2026 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -384,6 +394,9 @@ nGS 46–8
 | 17.12.2024 | 01.01.2025 | Art. 11, Abs. 1, Tabelle, "Abklärung und Beratung" / "Franken je Pflegestunde" | geändert | 2024-070 |
 | 17.12.2024 | 01.01.2025 | Art. 11, Abs. 1, Tabelle, "Untersuchung und Behandlung" / "Franken je Pflegestunde" | geändert | 2024-070 |
 | 17.12.2024 | 01.01.2025 | Art. 11, Abs. 1, Tabelle, "Grundpflege" / "Franken je Pflegestunde" | geändert | 2024-070 |
+| 18.11.2025 | 01.01.2026 | Art. 11, Abs. 1, Tabelle, "Grundpflege durch pflegende Angehörige" | eingefügt | 2025-060 |
+| 18.11.2025 | 01.01.2026 | Art. 13, Abs. 2 | eingefügt | 2025-060 |
+| 18.11.2025 | 01.01.2026 | Art. 15b | eingefügt | 2025-060 |
 
 [^1]: sGS 331.2.
 [^2]: Im Amtsblatt veröffentlicht am 3. Januar 2011, ABl 2011, 21 ff.; in Vollzug ab 1. Januar 2011.
