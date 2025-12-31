@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/659"
 title: "Ordinanza del DFI del 6 novembre 2024 sui premi medi dell’assicurazione delle cure medico-sanitarie per il calcolo delle prestazioni complementari e delle prestazioni transitorie per i disoccupati anziani"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/659/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2024-659-20250101-it-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/659/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2024-659-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza del DFI<br>sui premi medi dell’assicurazione delle cure medico-sanitarie per il calcolo delle prestazioni complementari e delle prestazioni transitorie per i disoccupati anziani
 
-del 6 novembre 2024 (Stato 1° gennaio 2025)
+del 6 novembre 2024 (Stato 1° gennaio 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -50,4 +50,4 @@ Allegato
 [^4]: RS 837.2
 [^5]: RS 832.10
 [^6]: RS 832.102
-[^7]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/659 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^7]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/711 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
