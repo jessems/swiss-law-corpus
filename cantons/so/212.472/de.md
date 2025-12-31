@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.472"
 title: "Verordnung über die Führung des Grundbuches"
 lang: "de"
-version: "2023-05-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/212.472/versions/5328/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/212.472/versions/5547/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16337"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Führung des Grundbuches
 
-Vom 26.09.1995 (Stand 01.05.2023)
+Vom 26.09.1995 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -118,7 +118,7 @@ beschliesst:
 - a) Handänderungen sowie grundbuchliche Vorgänge, die Auswirkungen auf die Katasterschätzung haben, dem Sekretariat der Katasterschätzung; bei Handänderungen wird auch die Gegenleistung gemeldet;
 - b) Handänderungen sowie Änderungen der Grundbuchnummer von Gebäudegrundstücken der Solothurnischen Gebäudeversicherung;
 - c) Handänderungen sowie Änderungen der Grundbuchnummer von Grundstücken mit der Anmerkung Altertümerschutz der zuständigen kantonalen Stelle;
-- d) Handänderungen sowie Änderungen der Grundbuchnummer von Grundstücken mit der Anmerkung eines öffentlichen Vermessungszeichens dem Kantonsgeometer;
+- d)\* …
 - e)\* rechtsgeschäftliche Übertragungen von Wasserrechten an öffentlichen Gewässern dem Amt für Umwelt zuhanden des Wasserrechtskatasters;
 - f)\* Handänderungen, an denen eine solothurnische Gemeinde als Partei beteiligt ist, mit Angabe der Gegenleistung, dem Amt für Gemeinden;
 - g)\* Handänderungen an die Einwohnergemeinde, in deren Gebiet das Grundstück liegt.
@@ -309,6 +309,7 @@ GS 93, 655
 | 23.01.2023 | 01.05.2023 | § 27 Abs. 2 | geändert | GS 2023, 3 |
 | 23.01.2023 | 01.05.2023 | § 27 Abs. 3 | geändert | GS 2023, 3 |
 | 23.01.2023 | 01.05.2023 | § 27 Abs. 4 | geändert | GS 2023, 3 |
+| 29.04.2025 | 01.01.2026 | § 15 Abs. 1, d) | aufgehoben | GS 2025, 14 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -338,6 +339,7 @@ GS 93, 655
 | § 12 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
 | § 13 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
 | § 13 Abs. 1 | 20.10.2014 | 01.04.2015 | geändert | GS 2014, 45 |
+| § 15 Abs. 1, d) | 29.04.2025 | 01.01.2026 | aufgehoben | GS 2025, 14 |
 | § 15 Abs. 1, e) | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
 | § 15 Abs. 1, f) | 18.05.1999 | 01.09.1999 | eingefügt | - |
 | § 15 Abs. 1, f) | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
