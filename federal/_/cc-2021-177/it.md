@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/177"
 title: "Regolamento du 15 février 2021 dell’autorità di vigilanza sul Ministero pubblico della Confederazione"
 lang: "it"
-version: "2024-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20240715/it/xml/fedlex-data-admin-ch-eli-cc-2021-177-20240715-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2021-177-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Regolamento<br>dell’autorità di vigilanza sul Ministero pubblico<br>della Confederazione
 
-del 15 febbraio 2021 (Stato 15 luglio 2024)
+del 15 febbraio 2021 (Stato 1° gennaio 2026)
 
 L’autorità di vigilanza sul Ministero pubblico della Confederazione <br>(autorità di vigilanza),
 
@@ -61,7 +61,7 @@ L’autorità di vigilanza, nel quadro dei compiti conferiteli dalla legge, può
 
 - a. accertamenti;
 - b. ispezioni;
-- c. inchieste amministrative;
+- c.[^4] ...
 - d. procedimenti disciplinari.
 
 ###### Art. 5 Accertamenti
@@ -80,9 +80,7 @@ Per le inchieste su singole questioni l’autorità di vigilanza può svolgere a
 
 <sup>5</sup> L’autorità di vigilanza regolamenta i dettagli dello svolgimento delle ispezioni in una guida.
 
-###### Art. 7 Inchieste amministrative
-
-Lo svolgimento delle inchieste amministrative è retto per analogia dagli articoli 27*a*–27*d* dell’ordinanza del 25 novembre 1998[^4] sull’organizzazione del Governo e dell’Amministrazione e sussidiariamente dalla legge federale del 20 dicembre 1968[^5] sulla procedura amministrativa.
+###### Art. 7[^5]
 
 ###### Art. 8 Procedimenti disciplinari
 
@@ -241,12 +239,12 @@ Il presente regolamento entra in vigore il 15 aprile 2021.
 
 [^1]: RS 173.71
 [^2]: RS 173.712.24
-[^3]: Nuovo testo giusta il n. I della dec. dell’autorità di vigilanza del 1° set. 2021, in vigore dal 1° ott. 2021 (RU 2021 532).
-[^4]: RS 172.010.1
-[^5]: RS 172.021
+[^3]: Nuovo testo giusta la cifra I della dec. dell’autorità di vigilanza del 1° set. 2021, in vigore dal 1° ott. 2021 (RU 2021 532).
+[^4]: Abrogata dalla cifra I d della dec. dell’autorità di vigilanza del 17 nov. 2025, con effetto al 1° gen. 2026 (RU 2025 731).
+[^5]: Abrogato dalla cifra I della dec. dell’autorità di vigilanza del 17 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 731).
 [^6]: RS 172.021
 [^7]: RS 172.220.1
-[^8]: Introdotto dal n. I della dec. dell’autorità di vigilanza del 22 nov. 2021, in vigore dal 15 feb. 2022 (RU 2022 10).
+[^8]: Introdotto dalla cifra I della dec. dell’autorità di vigilanza del 22 nov. 2021, in vigore dal 15 feb. 2022 (RU 2022 10).
 [^9]: RS 312.0
-[^10]: Introdotto dal n. I della dec. dell’autorità di vigilanza del 15 mag. 2024, in vigore dal 15 lug. 2024 (RU 2024 275).
+[^10]: Introdotto dalla cifra I della dec. dell’autorità di vigilanza del 15 mag. 2024, in vigore dal 15 lug. 2024 (RU 2024 275).
 [^11]: [RU 2010 5801]

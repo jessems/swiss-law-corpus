@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/177"
 title: "Règlement du 15 février 2021 de l’autorité de surveillance du Ministère public de la Confédération"
 lang: "fr"
-version: "2024-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20240715/fr/xml/fedlex-data-admin-ch-eli-cc-2021-177-20240715-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-177-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Règlement<br>de l’autorité de surveillance du Ministère <br>public de la Confédération
 
-du 15 février 2021 (État le 15 juillet 2024)
+du 15 février 2021 (État le 1<sup>er</sup> janvier 2026)
 
 L’autorité de surveillance du Ministère public de la Confédération <br>(autorité de surveillance),
 
@@ -61,7 +61,7 @@ Dans le cadre de ses tâches légales, l’autorité de surveillance peut condui
 
 - a. vérifications;
 - b. inspections;
-- c. enquêtes administratives;
+- c.[^4] …
 - d. procédures disciplinaires.
 
 ###### Art. 5 Vérifications
@@ -80,9 +80,7 @@ Dans le cadre d’enquêtes sur des questions spécifiques, l’autorité de sur
 
 <sup>5</sup> L’autorité de surveillance fixe les modalités des inspections dans un guide.
 
-###### Art. 7 Enquêtes administratives
-
-La réalisation d’enquêtes administratives est régie par les art. 27*a* à 27*d*de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^4] et, subsidiairement, par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^5].
+###### Art. 7[^5]
 
 ###### Art. 8 Procédures disciplinaires
 
@@ -242,8 +240,8 @@ Le présent règlement entre en vigueur le 15 avril 2021.
 [^1]: RS 173.71
 [^2]: RS 173.712.24
 [^3]: Nouvelle teneur selon le ch. I de la D de l’autorité de surveillance du 1er sept. 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 532).
-[^4]: RS 172.010.1
-[^5]: RS 172.021
+[^4]: Abrogée par le ch. I de la D de l’autorité de surveillance du 17 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 731).
+[^5]: Abrogé par le ch. I de la D de l’autorité de surveillance du 17 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 731).
 [^6]: RS 172.021
 [^7]: RS 172.220.1
 [^8]: Introduit par le ch. I de la D de l’autorité de surveillance du 22 nov. 2021, en vigueur depuis le 15 fév. 2022 (RO 2022 10).
