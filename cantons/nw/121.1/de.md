@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "121.1"
 title: "Gesetz über das Kantons- und das Gemeindebürgerrecht"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/121.1/versions/1171/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/121.1/versions/1425/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13343"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über das Kantons- und das Gemeindebürgerrecht
 
 (Kantonales Bürgerrechtsgesetz, kBüG)
 
-vom 28.06.2017 (Stand 01.01.2018)
+vom 28.06.2017 (Stand 01.01.2026)
 
 Der Landrat von Nidwalden,
 
-gestützt auf Art. 12 und 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 20. Juni 2014 über das Schweizer Bürgerrecht (Bürgerrechtsgesetz, BüG)[^1],
+gestützt auf Art. 12 und Art. 60 Abs. 1 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 20. Juni 2014 über das Schweizer Bürgerrecht (Bürgerrechtsgesetz, BüG)[^1], \*
 
 beschliesst:
 
@@ -49,9 +49,12 @@ beschliesst:
 
 <sup>3</sup> Das Amt tritt auf das Einbürgerungsgesuch nicht ein, wenn:
 
-- 1. die Gesuchsunterlagen zur Person nicht oder nicht vollständig vorhanden sind und das Gesuch nicht gültig unterzeichnet ist;
+- 1. \* die Gesuchsunterlagen zur Person nicht oder nicht vollständig vorhanden sind oder das Gesuch nicht gültig unterzeichnet ist;
 - 2. die formellen Voraussetzungen nicht erfüllt sind;
-- 3. es im Abrufverfahren im Strafregister[^3] Einträge feststellt oder ein Strafverfahren hängig ist;
+- 3. \* es im Strafregister-Informationssystem VOSTRA[^3] gestützt auf das Erwachsenenstrafrecht Einträge zu Grundurteilen, nachträglichen Entscheiden oder hängigen Strafverfahren feststellt, über einen Zeitraum von:
+  -  zehn Jahren vor der Gesuchseinreichung durch volljährige ausländische Bewerberinnen und Bewerber;
+  -  fünf Jahren vor der Gesuchseinreichung durch volljährige Schweizer Bewerberinnen und Bewerber;
+- 3a. \* es im Strafregister-Informationssystem VOSTRA gestützt auf das Jugendstrafrecht Einträge zu Grundurteilen, nachträglichen Entscheiden oder hängigen Strafverfahren feststellt, über einen Zeitraum von fünf Jahren vor der Gesuchseinreichung durch alle Bewerberinnen und Bewerber;
 - 4. der erforderliche Sprachnachweis nicht vorliegt, soweit die Bewerberin oder der Bewerber davon nicht befreit ist; oder
 - 5. ein ungenügender Sprachnachweis vorliegt.
 
@@ -65,9 +68,9 @@ beschliesst:
 
 <sup>1</sup> Jede Bewerberin oder jeder Bewerber, die oder der in ein Einbürgerungsgesuch einbezogen ist, hat die Einbürgerungsvoraussetzungen altersentsprechend und während der gesamten Dauer des Einbürgerungsverfahrens zu erfüllen.
 
-<sup>2</sup> Erfüllt eine Bewerberin oder ein Bewerber die Einbürgerungsvoraussetzungen nicht oder nicht mehr, ist das Gesuch mit allen einbezogenen Bewerberinnen oder Bewerbern abzuweisen.
+<sup>2</sup> Erfüllt eine Bewerberin oder ein Bewerber die Einbürgerungsvoraussetzungen in einem gemeinsamen Gesuch nicht oder nicht mehr, kann das Verfahren von den übrigen einbezogenen Bewerberinnen und Bewerbern selbständig fortgeführt werden. \*
 
-<sup>3</sup> Wird gegen eine Bewerberin oder einen Bewerber während eines hängigen Einbürgerungsverfahrens ein Strafverfahren eröffnet, wird das Einbürgerungsverfahren bis zur rechtskräftigen Erledigung des Strafverfahrens sistiert.
+<sup>3</sup> Wird gegen eine Bewerberin oder einen Bewerber während eines hängigen Einbürgerungsverfahrens ein Strafverfahren eröffnet, wird deren oder dessen Einbürgerungsverfahren bis zur rechtskräftigen Erledigung des Strafverfahrens sistiert. Bei einem gemeinsamen Gesuch kann das Verfahren von den übrigen einbezogenen Bewerberinnen und Bewerbern selbständig fortgeführt werden. \*
 
 ###### Art. 6 2. formelle Voraussetzungen
 
@@ -78,29 +81,42 @@ beschliesst:
 
 <sup>2</sup> Art. 9 Abs. 2 BüG ist für die Berechnung der Aufenthaltsdauer in der Gemeinde nicht anwendbar.
 
-###### Art. 7 3. materielle Voraussetzungen a) allgemein
+###### Art. 7 3. materielle Voraussetzungen a) ausländische Bewerberinnen und Bewerber \*
 
-<sup>1</sup> Die Gemeinden und der Kanton sichern die Einbürgerungsbewilligung zu oder erteilen diese, wenn die Bewerberin oder der Bewerber:
+<sup>1</sup> Die Gemeinden und der Kanton sichern die Einbürgerungsbewilligung zu beziehungsweise erteilen diese, wenn ausländische Bewerberinnen und Bewerber: \*
 
-- 1. die Voraussetzungen gemäss Art. 11 und 12 BüG erfüllt;
-- 2. erfolgreich integriert ist, indem sie oder er insbesondere:
-  -  mit den schweizerischen, kantonalen und kommunalen Lebensverhältnissen, Sitten und Gebräuchen vertraut ist;
-  -  die Rechtsordnung beachtet und einen unbescholtenen Leumund besitzt; und
-  -  fähig ist, sich im Alltag in Wort und Schrift in deutscher Sprache verständlich auszudrücken;
-- 3. ihren oder seinen Verpflichtungen nachgekommen ist und voraussichtlich auch inskünftig nachkommen kann; und
-- 4. sich wirtschaftlich erhalten kann und geordnete finanzielle Verhältnisse ausweist.
+- 1. \* die Voraussetzungen gemäss Art. 11 und 12 BüG[^5] erfüllen;
+- 2. \* erfolgreich integriert sind, indem sie insbesondere:
+  -  mit den schweizerischen, kantonalen und kommunalen Lebensverhältnissen, Sitten und Gebräuchen vertraut sind;
+  -  die öffentliche Sicherheit und Ordnung beachten; und
+  -  fähig sind, sich im Alltag in Wort und Schrift in deutscher Sprache verständlich auszudrücken;
+- 3. \* ihren Verpflichtungen nachgekommen sind und voraussichtlich auch inskünftig nachkommen können; und
+- 4. \* sich wirtschaftlich erhalten können sowie geordnete finanzielle Verhältnisse ausweisen.
 
 <sup>2</sup> Der Regierungsrat legt in einer Verordnung fest, wie die Verpflichtungen gemäss Abs. 1 Ziff. 3 zu erfüllen sind.
 
-###### Art. 8 b) im Besonderen
+###### Art. 7a \* b) Schweizer Bewerberinnen und Bewerber
 
-<sup>1</sup> Reicht eine minderjährige Person selbständig ein Einbürgerungsgesuch ein, sind die Voraussetzungen gemäss Art. 7 Abs. 1 Ziff. 3 und 4 bei den Eltern zu prüfen.
+<sup>1</sup> Die Gemeinden und der Kanton sichern die Einbürgerungsbewilligung zu beziehungsweise erteilen diese, wenn Schweizer Bewerberinnen und Bewerber:
+
+- 1. erfolgreich integriert sind, indem sie insbesondere:
+  -  mit den kantonalen und kommunalen Lebensverhältnissen, Sitten und Gebräuchen vertraut sind;
+  -  die öffentliche Sicherheit und Ordnung beachten; und
+  -  fähig sind, sich im Alltag in Wort und Schrift in deutscher Sprache verständlich auszudrücken;
+- 2. ihren Verpflichtungen nachgekommen sind und voraussichtlich auch inskünftig nachkommen können; und
+- 3. geordnete finanzielle Verhältnisse ausweisen.
+
+<sup>2</sup> Der Regierungsrat legt in einer Verordnung fest, wie die Verpflichtungen gemäss Abs. 1 Ziff. 2 zu erfüllen sind.
+
+###### Art. 8 c) besondere Fälle \*
+
+<sup>1</sup> Reicht eine minderjährige Person selbständig ein Einbürgerungsgesuch ein, sind die Voraussetzungen gemäss Art. 7 Abs. 1 Ziff. 3 und 4 beziehungsweise Art. 7a Abs. 1 Ziff. 2 und 3 bei den Eltern zu prüfen. \*
 
 <sup>2</sup> Bewerberinnen oder Bewerber bis zum vollendeten 25. Altersjahr, die sich in Ausbildung befinden, haben entweder ihre wirtschaftliche Erhaltungsfähigkeit oder diejenige der Eltern im Rahmen der familienrechtlichen Unterhaltsansprüche zu belegen.
 
 <sup>3</sup> Der Situation von Personen, welche die Integrationskriterien aufgrund einer Behinderung oder Krankheit nicht erfüllen können, ist angemessen Rechnung zu tragen.
 
-###### Art. 9 c) Sprachnachweis
+###### Art. 9 d) Sprachnachweis \*
 
 <sup>1</sup> Zum Nachweis der erfolgreichen Verständigung in Wort und Schrift hat die Bewerberin oder der Bewerber auf eigene Kosten einen Sprachnachweis einer durch die Direktion anerkannten Sprachinstitution zu erbringen.
 
@@ -113,45 +129,51 @@ beschliesst:
 
 <sup>4</sup> Analphabeten haben einen Alphabetisierungskurs zu absolvieren und den erforderlichen mündlichen Sprachnachweis zu erbringen.
 
+###### Art. 9a \* e) Beachten der öffentlichen Sicherheit und Ordnung
+
+<sup>⁠1</sup> Die öffentliche Sicherheit und Ordnung gilt von den Bewerberinnen und Bewerbern als beachtet, sofern im Strafregister-Informationssystem⁠ VOSTRA[^6] kein Eintrag gemäss Art. 3 Abs. 3 Ziff. 3 oder 3a besteht.
+
+<sup>2</sup> Die Bewerberinnen und Bewerber haben in einer Erklärung zusätzlich zu bestätigen, dass sie auch im Ausland keine strafbaren Handlungen begangen haben, die in der Schweiz zu einem Eintrag im Strafregister-Informationssystem VOSTRA führen würden.
+
 ###### Art. 10 Einbürgerungsverfahren 1. gemeinsamer Bürgerrechtserwerb
 
-<sup>1</sup> Ausländerinnen und Ausländer können das Schweizer Bürgerrecht nur gemeinsam mit dem Kantons- und dem Gemeindebürgerrecht erwerben.
+<sup>1</sup> Ausländische Bewerberinnen und Bewerber können das Schweizer Bürgerrecht nur gemeinsam mit dem Kantons- und dem Gemeindebürgerrecht erwerben. \*
 
-<sup>2</sup> Schweizer Bürgerinnen und Bürger können das Kantonsbürgerrecht nur gemeinsam mit dem Gemeindebürgerrecht erwerben.
+<sup>2</sup> Schweizer Bewerberinnen und Bewerber können das Kantonsbürgerrecht nur gemeinsam mit dem Gemeindebürgerrecht erwerben. \*
 
 ###### Art. 11 2. Zeitpunkt des Bürgerrechtserwerbs
 
 <sup>1</sup> Mit Eintritt der Rechtskraft des kantonalen Einbürgerungsentscheids erwerben:
 
-- 1. die Schweizer Bürgerinnen und Bürger das Gemeinde- und das Kantonsbürgerrecht;
-- 2. die Ausländerinnen und Ausländer das Schweizer, das Kantons- und das Gemeindebürgerrecht.
+- 1. \* die Schweizer Bewerberinnen und Bewerber das Gemeinde- und das Kantonsbürgerrecht;
+- 2. \* die ausländischen Bewerberinnen und Bewerber das Bürgerrecht der Schweiz, des Kantons und der Gemeinde.
 
 <sup>2</sup> Kantonsbürgerinnen und Kantonsbürger erwerben das Gemeindebürgerrecht mit Eintritt der Rechtskraft des kommunalen Einbürgerungsentscheids.
 
 ###### Art. 12 3. Zuständigkeit a) Gemeindebürgerrecht
 
-<sup>1</sup> Über das Gemeindebürgerrecht entscheidet:
+<sup>1</sup> Der Gemeinderat entscheidet über: \*
 
-- 1. der Gemeinderat bei Gesuchen von Nidwaldner Bürgerinnen und Bürgern;
-- 2. der Gemeinderat durch Zusicherung bei Gesuchen:
-  -  ausserkantonaler Schweizer Bürgerinnen und Bürger;
-  -  minderjähriger Ausländerinnen und Ausländer;
-- 3. die Gemeindeversammlung durch Zusicherung bei Gesuchen volljähriger Ausländerinnen und Ausländer sowie in das Gesuch einbezogener, minderjähriger Kinder.
+- 1. \* die Erteilung des Gemeindebürgerrechts für Kantonsbürgerinnen und Kantonsbürger;
+- 2. \* die Zusicherung des Gemeindebürgerrechts in den übrigen ordentlichen Einbürgerungsverfahren.
+- 3. \* …
+
+<sup>2</sup> Die Gemeinden können diese Zuständigkeit in der Gemeindeordnung einer vom Gemeinderat gewählten Einbürgerungskommission mit mindestens fünf Mitgliedern übertragen. Ein Mitglied hat dem Gemeinderat anzugehören. \*
 
 ###### Art. 13 b) Kantonsbürgerrecht
 
-<sup>1</sup> Über das Kantonsbürgerrecht entscheidet:
+<sup>1</sup> Die Direktion entscheidet über: \*
 
-- 1. die Direktion bei Gesuchen von:
-  -  ausserkantonalen Schweizer Bürgerinnen und Bürgern;
-  -  minderjährigen Ausländerinnen und Ausländern.
-- 2. der Landrat durch Zusicherung bei Gesuchen von volljährigen Ausländerinnen und Ausländern sowie in das Gesuch einbezogener, minderjähriger Kinder beziehungsweise der Regierungsrat gemäss Art. 17 Abs. 2.
+- 1. \* die Erteilung des Kantonsbürgerrechts an Schweizer Bürgerinnen und Bürger, wenn die Zusicherung des Gemeindebürgerrechts vorliegt;
+- 2. \* die Zusicherung des Kantonsbürgerrechts an ausländische Bewerberinnen und Bewerbern, wenn die Zusicherung des Gemeindebürgerrechts vorliegt.
 
-###### Art. 14 c) massgebender Zeitpunkt
+<sup>2</sup> Der Regierungsrat entscheidet über die Erteilung des Kantonsbürgerrechts an ausländische Bewerberinnen und Bewerber, sobald die eidgenössische Einbürgerungsbewilligung vorliegt. \*
+
+###### Art. 14 c) Eintritt der Volljährigkeit \*
 
 <sup>1</sup> Die Zuständigkeit der Instanzen richtet sich im kantonalen und im kommunalen Einbürgerungsverfahren ausländischer Bewerberinnen oder Bewerber nach dem Alter zum Zeitpunkt des jeweiligen Einbürgerungsentscheides.
 
-<sup>2</sup> Werden in ein Gesuch ihrer Eltern oder Elternteile einbezogene Minderjährige während eines Einbürgerungsverfahrens volljährig, bleibt das Gesuch unverändert bestehen.
+<sup>2</sup> \*
 
 ###### Art. 15 4. Zusicherung des Gemeindebürgerrechts
 
@@ -159,19 +181,7 @@ beschliesst:
 
 <sup>2</sup> Die Zusicherung des Gemeindebürgerrechts verliert nach Ablauf von zwei Jahren ihre Gültigkeit, sofern das Kantonsbürgerrecht noch nicht erteilt worden ist; sie kann vom Gemeinderat in begründeten Fällen um ein Jahr verlängert werden.
 
-###### Art. 16 5. Verfahren innerhalb der Gemeindeversammlung
-
-<sup>1</sup> Liegt an einer Gemeindeversammlung kein Antrag oder nur ein nicht hinreichend oder nicht zulässig begründeter Antrag auf Abweisung des Einbürgerungsgesuchs vor, entfällt eine Abstimmung; die kommunale Einbürgerung gilt als zugesichert.
-
-<sup>2</sup> Liegt ein hinreichend und zulässig begründeter Antrag auf Abweisung des Einbürgerungsgesuchs vor, ist darüber an der Urne innerhalb der Gemeindeversammlung abzustimmen.
-
-<sup>3</sup> Werden in einem Abweisungsantrag hinreichende Gründe vorgebracht, zu denen sich die Bewerberin oder der Bewerber bisher noch nicht äussern konnte beziehungsweise die vorberatende Behörde keine Stellung nehmen kann, geht das Gesuch zu weiteren Abklärungen an diese zurück.
-
-###### Art. 17 6. Beurteilung auf kantonaler Ebene
-
-<sup>1</sup> Liegt die Zusicherung des Gemeindebürgerrechts vor, entscheidet der Landrat auf Antrag des Regierungsrates über die Zusicherung des Kantonsbürgerrechts an volljährige Ausländerinnen und Ausländer.
-
-<sup>2</sup> Nach der Erteilung der eidgenössischen Einbürgerungsbewilligung entscheidet der Regierungsrat über das Kantonsbürgerrecht.
+###### Art. 16–17 \* …
 
 ###### Art. 18 7. Meldepflicht
 
@@ -180,26 +190,13 @@ beschliesst:
 - 1. Änderungen im Personen- oder Familienstand, des Namens oder der Wohnadresse;
 - 2. Tatsachen, welche für den Einbürgerungsentscheid erheblich sind wie insbesondere Betreibungen, Sozialhilfeabhängigkeit oder die Eröffnung eines Strafverfahrens.
 
-###### Art. 19 8. Schutz der Privatsphäre
-
-<sup>1</sup> Die Einbürgerungsbehörden haben die Privatsphäre der Bewerberinnen und Bewerber zu achten.
-
-<sup>2</sup> Den Stimmberechtigten können die folgenden Daten über die Bewerberinnen oder Bewerber bekannt gegeben werden:
-
-- 1. Name, Vorname;
-- 2. Geburtsdatum, Geburtsort;
-- 3. Zivilstand, Familienverhältnisse;
-- 4. Staatsangehörigkeit;
-- 5. Wohnadresse;
-- 6. Wohnsitzdauer in der Schweiz, im Kanton und in der Gemeinde;
-- 7. Lebenslauf;
-- 8. Einbürgerungsmotiv.
+###### Art. 19 \* …
 
 ## 3.2 Erleichterte Einbürgerung
 
 ###### Art. 20 Irrtümlich angenommenes Schweizer Bürgerrecht
 
-<sup>1</sup> Die Bewerberin oder der Bewerber erhält gemäss Art. 22 BüG[^5] in dieser Reihenfolge das Gemeindebürgerrecht:
+<sup>1</sup> Die Bewerberin oder der Bewerber erhält gemäss Art. 22 BüG[^7] in dieser Reihenfolge das Gemeindebürgerrecht:
 
 - 1. der für den Irrtum verantwortlichen Gemeinde;
 - 2. der Gemeinde, in der sie oder er zuletzt Wohnsitz hatte;
@@ -207,17 +204,17 @@ beschliesst:
 
 ###### Art. 21 Anhörung
 
-<sup>1</sup> Das Amt kann bei der Anhörung durch den Bund gemäss Art. 25 Abs. 1 BüG[^6] vor der Gutheissung eines Gesuches um erleichterte Einbürgerung Stellung nehmen.
+<sup>1</sup> Das Amt kann bei der Anhörung durch den Bund gemäss Art. 25 Abs. 1 BüG[^8] vor der Gutheissung eines Gesuches um erleichterte Einbürgerung Stellung nehmen.
 
-<sup>2</sup> Es hört bei Bedarf den Gemeinderat der betroffenen Gemeinde an.
+<sup>2</sup> Es hört bei Bedarf die betroffene Gemeinde an. \*
 
 ## 3.3 Wiedereinbürgerung
 
 ###### Art. 22 Anhörung
 
-<sup>1</sup> Das Amt kann bei der Anhörung durch den Bund gemäss Art. 29 Abs. 1 BüG[^7] vor der Gutheissung eines Gesuches um Wiedereinbürgerung Stellung nehmen.
+<sup>1</sup> Das Amt kann bei der Anhörung durch den Bund gemäss Art. 29 Abs. 1 BüG[^9] vor der Gutheissung eines Gesuches um Wiedereinbürgerung Stellung nehmen.
 
-<sup>2</sup> Es hört bei Bedarf den Gemeinderat der betroffenen Gemeinde an.
+<sup>2</sup> Es hört bei Bedarf die betroffene Gemeinde an. \*
 
 ## 3.4 Gemeinsame Bestimmungen
 
@@ -227,14 +224,14 @@ beschliesst:
 
 - 1. die Entgegennahme aller bürgerrechtlichen Gesuche, soweit sie nicht beim Bund einzureichen sind;
 - 2. die formelle Prüfung der Gesuche um ordentliche Einbürgerung;
-- 3. die Koordination der kantonalen Erhebungen gemäss Art. 34 BüG[^8];
+- 3. die Koordination der kantonalen Erhebungen gemäss Art. 34 BüG[^10];
 - 4. die Koordination mit kommunalen, kantonalen und eidgenössischen Instanzen.
 
 <sup>2</sup> Es vollzieht alle dem Kanton gemäss der Bürgerrechtsgesetzgebung zufallenden Aufgaben, soweit diese nicht einer anderen Instanz übertragen sind.
 
 ###### Art. 24 Nachträglicher Einbezug von Kindern
 
-<sup>1</sup> Wird die Einbürgerungsbewilligung des Bundes wegen des Einbezugs von Kindern, die nach der Einreichung des Gesuches geboren worden sind, gemäss Art. 13 Abs. 4 BüG[^9] nachträglich geändert, sind auch die kantonale und die kommunale Einbürgerungsbewilligungen beziehungsweise Zusicherungen anzupassen.
+<sup>1</sup> Wird die Einbürgerungsbewilligung des Bundes wegen des Einbezugs von Kindern, die nach der Einreichung des Gesuches geboren worden sind, gemäss Art. 13 Abs. 4 BüG[^11] nachträglich geändert, sind auch die kantonale und die kommunale Einbürgerungsbewilligungen beziehungsweise Zusicherungen anzupassen.
 
 <sup>2</sup> Kinder, die während eines kommunalen oder kantonalen Einbürgerungsverfahrens der Eltern geboren werden, sind ins Verfahren einzubeziehen.
 
@@ -242,9 +239,9 @@ beschliesst:
 
 ###### Art. 25 Nichtigerklärung
 
-<sup>1</sup> Ordentliche Einbürgerungen können vom Regierungsrat nichtig erklärt werden, wenn sie durch falsche Angaben oder Verheimlichung erheblicher Tatsachen erschlichen worden sind. Die weiteren Voraussetzungen richten sich nach Art. 36 BüG[^10].
+<sup>1</sup> Ordentliche Einbürgerungen können vom Regierungsrat nichtig erklärt werden, wenn sie durch falsche Angaben oder Verheimlichung erheblicher Tatsachen erschlichen worden sind. Die weiteren Voraussetzungen richten sich nach Art. 36 BüG[^12].
 
-<sup>2</sup> Der Regierungsrat kann bei Bedarf den Gemeinderat der betroffenen Gemeinde anhören.
+<sup>2</sup> Er hört bei Bedarf die betroffene Gemeinde an. \*
 
 # 4 Verlust durch behördlichen Beschluss
 
@@ -252,13 +249,13 @@ beschliesst:
 
 ###### Art. 26 Entlassung aus dem Schweizer Bürgerrecht
 
-<sup>1</sup> Die Direktion verfügt gemäss Art. 37 ff. BüG[^11] die Entlassung aus dem Schweizer Bürgerrecht und erstellt die Entlassungsurkunde.
+<sup>1</sup> Die Direktion verfügt gemäss Art. 37 ff. BüG[^13] die Entlassung aus dem Schweizer Bürgerrecht und erstellt die Entlassungsurkunde.
 
 ###### Art. 27 Entlassung aus dem Kantons- und Gemeindebürgerrecht 1. Zuständigkeit
 
-<sup>1</sup> Kantonsbürgerinnen und Kantonsbürger, die unter Beibehaltung eines anderen Kantonsbürgerrechts auf das Nidwaldner Kantons- und Gemeindebürgerrecht verzichten wollen, können auf Gesuch hin durch die Direktion entlassen werden.
+<sup>1</sup> Die Direktion kann auf Gesuch hin Kantonsbürgerinnen und Kantonsbürger, die unter Beibehaltung eines anderen Kantonsbürgerrechts auf das Nidwaldner Kantons- und Gemeindebürgerrecht verzichten wollen, aus diesem entlassen. \*
 
-<sup>2</sup> Kantonsbürgerinnen und Kantonsbürger, die unter Beibehaltung eines Nidwaldner Gemeindebürgerrechts auf das Bürgerrecht einer anderen Nidwaldner Gemeinde verzichten wollen, können auf Gesuch hin durch den Gemeinderat entlassen werden.
+<sup>2</sup> Die Gemeinde kann auf Gesuch hin Kantonsbürgerinnen und Kantonsbürger, die unter Beibehaltung eines anderen Nidwaldner Gemeindebürgerrechts auf ihr Bürgerrecht verzichten wollen, aus diesem entlassen. \*
 
 ###### Art. 28 2. Entlassung von Minderjährigen und Personen unter umfassender Beistandschaft
 
@@ -272,15 +269,15 @@ beschliesst:
 
 ###### Art. 29 Zuständigkeit
 
-<sup>1</sup> Der Regierungsrat ist beim Entzug des Bürgerrechts die kantonale Behörde gemäss Art. 42 BüG[^12].
+<sup>1</sup> Der Regierungsrat ist beim Entzug des Bürgerrechts die kantonale Behörde gemäss Art. 42 BüG[^14].
 
 # 5 Feststellungsverfahren
 
 ###### Art. 30 Zuständigkeit
 
-<sup>1</sup> Der Regierungsrat entscheidet gemäss Art. 43 BüG[^13] über den Besitz des Kantons- und Gemeindebürgerrechts, wenn dieser fraglich ist.
+<sup>1</sup> Der Regierungsrat entscheidet gemäss Art. 43 BüG[^15] über den Besitz des Kantons- und Gemeindebürgerrechts, wenn dieser fraglich ist.
 
-<sup>2</sup> Er hört den Gemeinderat der betroffenen Gemeinde an.
+<sup>2</sup> Er hört die betroffenen Gemeinden an. \*
 
 # 6 Bearbeitung von Personendaten und Amtshilfe
 
@@ -291,7 +288,7 @@ beschliesst:
 - 1. religiöse und weltanschauliche Ansichten;
 - 2. politische Tätigkeiten;
 - 3. die Gesundheit;
-- 4. Massnahmen der Sozialhilfe;
+- 4. \* Massnahmen der Sozialhilfe bei ausländischen Bewerberinnen und Bewerbern;
 - 5. Beachtung familienrechtlicher Unterhaltspflichten;
 - 6. Betreibungs- und Konkursverfahren;
 - 7. Steuerakten, insbesondere Steuerrückstände, Steuerstrafen und Zahlungsverhalten bei Steuerrechnungen;
@@ -311,22 +308,22 @@ beschliesst:
 
 ###### Art. 33 Beschwerde
 
-<sup>1</sup> Gegen ablehnende Entscheide der Gemeindeversammlung kann binnen 20 Tagen nach erfolgter Zustellung Beschwerde beim Regierungsrat erhoben werden.
+<sup>1</sup> Das Rechtsmittelverfahren richtet sich nach dem Verwaltungsrechtspflegegesetz[^16]. \*
 
-<sup>2</sup> Gegen ablehnende Entscheide des Landrates kann binnen 20 Tagen nach erfolgter Zustellung Beschwerde beim Verwaltungsgericht erhoben werden.
+<sup>2</sup> Eine Beschwerde ist nur gegen ablehnende Entscheide zulässig. Vorbehalten bleibt die Kostenbeschwerde gemäss Gebührengesetzgebung[^17]. \*
 
-<sup>3</sup> Im Übrigen richten sich die Rechtsmittel nach dem Verwaltungsrechtspflegegesetz[^14].
+<sup>3</sup> … \*
 
 ###### Art. 34 Beschwerde auf Bundesebene
 
-<sup>1</sup> Für die Beschwerdeführung gemäss Art. 47 Abs. 2 BüG[^15] sind zuständig:
+<sup>1</sup> Für die Beschwerdeführung gemäss Art. 47 Abs. 2 BüG[^18] sind zuständig:
 
 - 1. der Regierungsrat für den Kanton;
 - 2. der Gemeinderat für die Gemeinde.
 
 ###### Art. 35 Gebühren, Vorauszahlung
 
-<sup>1</sup> Die Erhebung amtlicher Kosten richtet sich nach der Gebührengesetzgebung[^16].
+<sup>1</sup> Die Erhebung amtlicher Kosten richtet sich nach der Gebührengesetzgebung[^19].
 
 <sup>2</sup> Kanton und Gemeinden können für ihre Verfahren einen Kostenvorschuss verlangen.
 
@@ -358,20 +355,20 @@ beschliesst:
 
 ###### Art. 40 Änderung des Gemeindesgesetzes
 
-<sup>1</sup> Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz, GemG)[^17] wird wie folgt geändert: ...
+<sup>1</sup> Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz, GemG)[^20] wird wie folgt geändert: ...
 
 ###### Art. 41 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- 1. das Gesetz vom 27. April 1969[^18] über Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts (Kantonales Bürgerrechtsgesetz, kBüG);
-- 2. die Vollziehungsverordnung vom 14. Juni 1969[^19] zum Gesetz über Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts (Kantonale Bürgerrechtsverordnung, kBüV).
+- 1. das Gesetz vom 27. April 1969[^21] über Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts (Kantonales Bürgerrechtsgesetz, kBüG);
+- 2. die Vollziehungsverordnung vom 14. Juni 1969[^22] zum Gesetz über Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts (Kantonale Bürgerrechtsverordnung, kBüV).
 
 ###### Art. 42 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^20].
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^23].
 
 A 2017, 1159, 1612
 
@@ -380,19 +377,127 @@ A 2017, 1159, 1612
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 28.06.2017 | 01.01.2018 | Erlass | Erstfassung | A 2017, 1159, 1612 |
+| 27.08.2025 | 01.01.2026 | Ingress | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 3 Abs. 3, 1. | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 3 Abs. 3, 3. | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 3 Abs. 3, 3., a) | eingefügt | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 3 Abs. 3, 3., b) | eingefügt | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 3 Abs. 3, 3a. | eingefügt | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 5 Abs. 2 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 5 Abs. 3 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 7 | Titel geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 7 Abs. 1 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 7 Abs. 1, 1. | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 7 Abs. 1, 2. | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 7 Abs. 1, 2., a) | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 7 Abs. 1, 2., b) | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 7 Abs. 1, 2., c) | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 7 Abs. 1, 3. | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 7 Abs. 1, 4. | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 7a | eingefügt | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 8 | Titel geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 8 Abs. 1 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 9 | Titel geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 9a | eingefügt | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 10 Abs. 1 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 10 Abs. 2 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 11 Abs. 1, 1. | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 11 Abs. 1, 2. | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 12 Abs. 1 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 12 Abs. 1, 1. | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 12 Abs. 1, 2. | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 12 Abs. 1, 2., a) | aufgehoben | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 12 Abs. 1, 2., b) | aufgehoben | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 12 Abs. 1, 3. | aufgehoben | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 12 Abs. 2 | eingefügt | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 13 Abs. 1 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 13 Abs. 1, 1. | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 13 Abs. 1, 1., a) | aufgehoben | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 13 Abs. 1, 1., b) | aufgehoben | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 13 Abs. 1, 2. | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 13 Abs. 2 | eingefügt | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 14 | Titel geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 14 Abs. 2 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 16 | aufgehoben | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 17 | aufgehoben | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 19 | aufgehoben | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 21 Abs. 2 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 22 Abs. 2 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 25 Abs. 2 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 27 Abs. 1 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 27 Abs. 2 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 30 Abs. 2 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 31 Abs. 1, 4. | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 33 Abs. 1 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 33 Abs. 2 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 33 Abs. 3 | aufgehoben | 2025-049 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.06.2017 | 01.01.2018 | Erstfassung | A 2017, 1159, 1612 |
+| Ingress | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 3 Abs. 3, 1. | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 3 Abs. 3, 3. | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 3 Abs. 3, 3., a) | 27.08.2025 | 01.01.2026 | eingefügt | 2025-049 |
+| Art. 3 Abs. 3, 3., b) | 27.08.2025 | 01.01.2026 | eingefügt | 2025-049 |
+| Art. 3 Abs. 3, 3a. | 27.08.2025 | 01.01.2026 | eingefügt | 2025-049 |
+| Art. 5 Abs. 2 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 5 Abs. 3 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 7 | 27.08.2025 | 01.01.2026 | Titel geändert | 2025-049 |
+| Art. 7 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 7 Abs. 1, 1. | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 7 Abs. 1, 2. | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 7 Abs. 1, 2., a) | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 7 Abs. 1, 2., b) | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 7 Abs. 1, 2., c) | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 7 Abs. 1, 3. | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 7 Abs. 1, 4. | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 7a | 27.08.2025 | 01.01.2026 | eingefügt | 2025-049 |
+| Art. 8 | 27.08.2025 | 01.01.2026 | Titel geändert | 2025-049 |
+| Art. 8 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 9 | 27.08.2025 | 01.01.2026 | Titel geändert | 2025-049 |
+| Art. 9a | 27.08.2025 | 01.01.2026 | eingefügt | 2025-049 |
+| Art. 10 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 10 Abs. 2 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 11 Abs. 1, 1. | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 11 Abs. 1, 2. | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 12 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 12 Abs. 1, 1. | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 12 Abs. 1, 2. | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 12 Abs. 1, 2., a) | 27.08.2025 | 01.01.2026 | aufgehoben | 2025-049 |
+| Art. 12 Abs. 1, 2., b) | 27.08.2025 | 01.01.2026 | aufgehoben | 2025-049 |
+| Art. 12 Abs. 1, 3. | 27.08.2025 | 01.01.2026 | aufgehoben | 2025-049 |
+| Art. 12 Abs. 2 | 27.08.2025 | 01.01.2026 | eingefügt | 2025-049 |
+| Art. 13 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 13 Abs. 1, 1. | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 13 Abs. 1, 1., a) | 27.08.2025 | 01.01.2026 | aufgehoben | 2025-049 |
+| Art. 13 Abs. 1, 1., b) | 27.08.2025 | 01.01.2026 | aufgehoben | 2025-049 |
+| Art. 13 Abs. 1, 2. | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 13 Abs. 2 | 27.08.2025 | 01.01.2026 | eingefügt | 2025-049 |
+| Art. 14 | 27.08.2025 | 01.01.2026 | Titel geändert | 2025-049 |
+| Art. 14 Abs. 2 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 16 | 27.08.2025 | 01.01.2026 | aufgehoben | 2025-049 |
+| Art. 17 | 27.08.2025 | 01.01.2026 | aufgehoben | 2025-049 |
+| Art. 19 | 27.08.2025 | 01.01.2026 | aufgehoben | 2025-049 |
+| Art. 21 Abs. 2 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 22 Abs. 2 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 25 Abs. 2 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 27 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 27 Abs. 2 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 30 Abs. 2 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 31 Abs. 1, 4. | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 33 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 33 Abs. 2 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 33 Abs. 3 | 27.08.2025 | 01.01.2026 | aufgehoben | 2025-049 |
 
 [^1]: SR 141.0
 [^2]: SR 141.0
 [^3]: SR 331
 [^4]: SR 141.0
 [^5]: SR 141.0
-[^6]: SR 141.0
+[^6]: SR 331
 [^7]: SR 141.0
 [^8]: SR 141.0
 [^9]: SR 141.0
@@ -400,10 +505,13 @@ A 2017, 1159, 1612
 [^11]: SR 141.0
 [^12]: SR 141.0
 [^13]: SR 141.0
-[^14]: NG 265.1
+[^14]: SR 141.0
 [^15]: SR 141.0
-[^16]: NG 265.5
-[^17]: NG 171.1
-[^18]: A 1969, 469
-[^19]: A 1969, 714, 914
-[^20]: in Kraft seit 1. Januar 2018
+[^16]: NG 265.1
+[^17]: NG 265.5
+[^18]: SR 141.0
+[^19]: NG 265.5
+[^20]: NG 171.1
+[^21]: A 1969, 469
+[^22]: A 1969, 714, 914
+[^23]: in Kraft seit 1. Januar 2018
