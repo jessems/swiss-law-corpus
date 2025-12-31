@@ -4,8 +4,8 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protocole de 1978 relatif à la Convention internationale de 1973 pour la prévention de la pollution par les navires, du 17 février 1978 (avec annexes)"
 lang: "fr"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20250801-fr-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20260101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 15 décembre 1987
 
 Entré en vigueur pour la Suisse le 15 mars 1988
 
-(État le 1<sup>er</sup> août 2025)
+(État le 1<sup>er</sup> janvier 2026)
 
 Les Parties au présent Protocole,
 
@@ -398,58 +398,9 @@ Fait à Londres ce deux novembre mil neuf cent soixante‑treize.
 
 # Protocole I<sup>[^10]</sup>
 
-**Dispositions concernant l’envoi de rapports sur les événements entraînant ou pouvant entraîner le rejet de substances nuisibles**
+**Dispositions concernant l’envoi de rapports sur les événements entraînant ou pouvant entraîner le rejet de substances nuisibles**[^11]
 
 (en application de l’article 8 de la Convention)
-
-###### Art. I Obligation d’établir un rapport
-
-<sup>1.</sup> Le capitaine de tout navire auquel est survenu un des événements visés à l’article II du présent Protocole, ou toute autre personne ayant charge du navire, fait rapport sans retard sur les circonstances de l’événement, conformément aux dispositions du présent Protocole, avec tous les détails possibles.
-
-<sup>2.</sup> En cas d’abandon du navire mentionné au paragraphe 1) du présent article, ou lorsque le rapport de ce navire est incomplet ou impossible à obtenir, le propriétaire, l’affréteur, l’administrateur, l’exploitant du navire, ou leurs agents, assument, dans toute la mesure du possible, les obligations qui incombent au capitaine aux termes des dispositions du présent Protocole.
-
-###### Art. II Quand faut‑il établir des rapports?
-
-<sup>1.</sup>
-
-Un rapport doit être établi chaque fois qu’un événement entraîne:
-
-- a) le rejet ou la probabilité de rejet d’hydrocarbures ou de substances liquides nocives transportées en vrac, par suite d’une avarie du navire ou de son équipement ou en vue d’assurer la sécurité du navire ou de sauvegarder des vies en mer, ou
-- b) le rejet ou la probabilité de rejet de substances nuisibles en colis, y compris dans des conteneurs, des citernes mobiles, des camions, des wagons ou des barges de navire, ou
-- c) le rejet au cours de l’exploitation du navire d’hydrocarbures ou de substances liquides nocives dépassant la quantité ou le taux instantané autorisés aux termes de la présente Convention.
-
-<sup>2.</sup>
-
-Aux fins du présent Protocole:
-
-- a) Les «hydrocarbures» visés à l’alinéa 1 a) du présent article désignent les hydrocarbures tels que définis au paragraphe 1 de la règle 1 de l’Annexe I de la Convention.
-- b) Les «substances liquides nocives» visées à l’alinéa 1 a) du présent article désignent les substances liquides nocives telles que définies au paragraphe 6 de la règle 1 de l’Annexe II de la Convention.
-
-Ou
-
-- c) Les «substances nuisibles» en colis visées à l’alinéa 1 b) du présent article désignent les substances identifiées comme polluants marins dans le Code maritime international des marchandises dangereuses.
-
-###### Art. III Nature du rapport
-
-Les rapports contiennent en tout état de cause les renseignements suivants:
-
-- a) identité des navires concernés;
-- b) heure, nature et lieu de l’événement;
-- c) quantité et type des substances nuisibles concernées;
-- d) mesures d’assistance et de sauvetage.
-
-###### Art. IV Rapport complémentaire
-
-Toute personne qui est tenue, conformément aux dispositions du présent Protocole, d’envoyer un rapport doit, lorsque cela est possible:
-
-- a) compléter le rapport initial, si cela est nécessaire, et communiquer des renseignements sur les faits nouveaux, et
-- b) satisfaire dans toute la mesure du possible aux demandes de renseignements complémentaires émanant des États touchés par l’événement.
-
-###### Art. V Procédures de notification
-
-<sup>1.</sup> Il est fait rapport à l’État côtier le plus proche par les voies de télécommunications les plus rapides dont on dispose et avec le plus haut degré de priorité possible.
-
-<sup>2.</sup> Aux fins de l’application des dispositions du présent Protocole, les Parties à la présente Convention émettent ou font émettre des règles ou des instructions sur les procédures à suivre lorsqu’il est fait rapport sur des événements entraînant ou pouvant entraîner le rejet de substances nuisibles, en se fondant sur les directives élaborées par l’Organisation.
 
 # Protocole II
 
@@ -697,15 +648,16 @@ Champ d’application le 20 novembre 2024
 | Vanuatu | 13 avril | 1989 A | 13 juillet | 1989 |
 | Venezuela | 29 juillet | 1994 A | 29 octobre | 1994 |
 | Vietnam | 29 mai | 1991 A | 29 août | 1991 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Ces informations ainsi que celles relatives à l’acceptation par les États parties des annexes facultatives I–VI peuvent être consultées en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): www.imo.org/fr > Qui nous sommes > Conventions > État des conventions > Status Book ou obtenues à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.[tab] |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Ces informations ainsi que celles relatives à l’acceptation par les États parties des annexes facultatives I–VI peuvent être consultées en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): www.imo.org/fr > Qui nous sommes > Conventions > État des conventions > Status Book ou obtenues à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: Art. 3 let. a de l’AF du 9 mars 1987 (RO 1988 1240).
-[^2]: Cette annexe et ses amendements ne sont pas publiés au RO (RO 1989 636; 1993 2522; 2024 618; 2025 286). Le texte des amendements peut être consulté en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . Le texte français ainsi qu’une version consolidée en anglais peut être consulté auprès de l’Office suisse de la navigation maritime, Elisabethenstrasse 31, 4010 Bâle.
+[^2]: Cette annexe et ses amendements ne sont pas publiés au RO (RO 1989 636; 1993 2522; 2024 618; 2025 286). Le texte des amendements peut être consulté en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . Le texte français ainsi qu’une version consolidée en anglais peut être consulté auprès de l’Office suisse de la navigation maritime, Elisabethenstrasse 33, 4010 Bâle.
 [^3]: Depuis le 22 mai 1982, l’Organisation porte le nom d’Organisation Maritime Internationale.
 [^4]: RS 0.120
 [^5]: RS 0.814.288.1
-[^6]: Ces annexes et leurs amendements ne sont pas publiés au RO (RO 1989 866; 1990 1366; 1991 2077; 1992 937; 1996 943; 2003 3229; 2013 5525; 2024 618). Le texte des amendements peut être consulté en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . Le texte français ainsi qu’une version consolidée en anglais peut être consulté auprès de l’Office suisse de la navigation maritime, Elisabethenstrasse 31, 4010 Bâle.
+[^6]: Ces annexes et leurs amendements ne sont pas publiés au RO (RO 1989 866; 1990 1366; 1991 2077; 1992 937; 1996 943; 2003 3229; 2013 5525; 2024 618). Le texte des amendements peut être consulté en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . Le texte français ainsi qu’une version consolidée en anglais peut être consulté auprès de l’Office suisse de la navigation maritime, Elisabethenstrasse 33, 4010 Bâle.
 [^7]: RS 0.814.287
 [^8]: Depuis le 22 mai 1982, l’Organisation porte le nom d’Organisation Maritime Internationale.
 [^9]: RS 0.120
-[^10]: Nouvelle teneur selon Amendements adoptés le 5 déc. 1985 (RO 1989 492).
+[^10]: Nouvelle teneur selon Am. adoptés le 5 déc. 1985 (RO 1989 492). Mise à jour par les Am. adoptés le 22 mars 2024, en vigueur depuis le 1er janv. 2026 (RO 2025 847).
+[^11]: Le texte de ce protocole n’est pas publié au RO. Il peut être consulté en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . ou auprès de l’Office suisse de la navigation maritime, Elisabethenstrasse 33, 4010 Bâle.
