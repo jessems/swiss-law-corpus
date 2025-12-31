@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "50.5115"
 title: "Verordnung zum Verkehrsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/50.5115/versions/972/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/50.5115/versions/1126/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17706"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Verkehrsgesetz
 
-Vom 04.06.1997 (Stand 01.01.2008)
+Vom 04.06.1997 (Stand 01.01.2026)
 
 Der Landrat des Kantons Uri,
 
@@ -27,10 +27,7 @@ beschliesst:
 
 ###### Artikel 2 \* Gemeindeanteil
 
-<sup>1</sup> Die an der betreffenden Transportunternehmung direkt interessierten Gemeinden beteiligen sich am Anteil, den der Kanton für bestellte Verkehrsleistungen zu bezahlen hat. Davon übernehmen sie:
-
-- a) 10 Prozent bei Abgeltungen zugunsten der Matterhorn-Gotthard-Bahn
-- b) 30 Prozent bei Abgeltungen zugunsten der SBB, der Auto AG Uri, des Postautodienstes, der Schifffahrtsgesellschaft Vierwaldstättersee, der Treib-Seelisberg-Bahn und der Luftseilbahn Schattdorf-Haldi
+<sup>1</sup> Die an den Leistungen der SBB, der Matterhorn Gotthard Bahn, der Auto AG Uri, der Postautobetriebe, der Treib-Seelisberg-Bahn und der Luftseilbahn Schattdorf-Haldi direkt interessierten Gemeinden übernehmen 30 Prozent der Abgeltungen, die der Kanton für bestellte Verkehrsleistungen zu bezahlen hat. \*
 
 <sup>2</sup> Bevor der Regierungsrat mit Transportunternehmungen, die in Absatz 1 nicht erwähnt sind, Angebotsvereinbarungen abschliesst, legt er im Einvernehmen mit den direkt interessierten Gemeinden deren Beitragssatz fest.
 
@@ -84,6 +81,9 @@ AB 13.06.1997
 | 15.12.1999 | 01.01.2001 | Artikel 4 Abs. 5 | geändert | AB 24.12.1999 |
 | 24.09.2007 | 01.01.2008 | Artikel 2 | totalrevidiert | AB 05.10.2007 |
 | 24.09.2007 | 01.01.2008 | Artikel 3 | totalrevidiert | AB 05.10.2007 |
+| 27.08.2025 | 01.01.2026 | Artikel 2 Abs. 1 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 2 Abs. 1, a) | aufgehoben | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 2 Abs. 1, b) | aufgehoben | AB 05.09.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -91,6 +91,9 @@ AB 13.06.1997
 |---|---|---|---|---|
 | Erlass | 04.06.1997 | 01.10.1997 | Erstfassung | AB 13.06.1997 |
 | Artikel 2 | 24.09.2007 | 01.01.2008 | totalrevidiert | AB 05.10.2007 |
+| Artikel 2 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 2 Abs. 1, a) | 27.08.2025 | 01.01.2026 | aufgehoben | AB 05.09.2025 |
+| Artikel 2 Abs. 1, b) | 27.08.2025 | 01.01.2026 | aufgehoben | AB 05.09.2025 |
 | Artikel 3 | 24.09.2007 | 01.01.2008 | totalrevidiert | AB 05.10.2007 |
 | Artikel 4 Abs. 5 | 15.12.1999 | 01.01.2001 | geändert | AB 24.12.1999 |
 
