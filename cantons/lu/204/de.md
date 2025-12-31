@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "204"
 title: "Verordnung über die Aufnahme von Pflegekindern"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/237011/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257262/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32109"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 204
 Verordnung
 über die Aufnahme von Pflegekindern
-vom 25. September 2001 (Stand 1. Januar 2020)
+vom 25. September 2001 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 33 Absatz 3 und 98 Absatz 2d des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 20001,
@@ -28,12 +28,10 @@ a. * die Erteilung und den Widerruf der Bewilligungen für Pflegekinder in Famil
 Pflegekindern vom 19. Oktober 1977, PAVO3),
 b.
 die Entgegennahme der Meldungen über die Aufnahme von Pflegekindern in Tagespflege (Art. 12 PAVO),
-c.
-die Erteilung und den Widerruf der Bewilligungen zur Führung von Kinderkrippen, Kinderhorten und dergleichen (Art. 13 Abs. 1b PAVO),
+c. * …
 d.
 die Bezeichnung der Aufsichtsperson (Art. 10 PAVO),
-e.
-die Aufsicht über die Familien- und die Tagespflege, die Kinderkrippen, Kinderhorte und dergleichen (Art. 10, 12 Abs. 2 und 19 PAVO).
+e. * die Aufsicht über die Familien- und die Tagespflege (Art. 10 und 12 Abs. 2 PAVO).
 1
 
 1
@@ -88,11 +86,9 @@ Gemeinden und Fachpersonen werden angemessen entschädigt. *
 
 Dienststelle Soziales und Gesellschaft *
 Die Dienststelle Soziales und Gesellschaft ist zuständig für *
-a.
-die Erteilung und den Widerruf der Bewilligungen zum Betrieb von Kinder- und
-Jugendheimen (Art. 13 Abs. 1a und 20 PAVO),
-b.
-die Aufsicht über diese Heime (Art. 19 PAVO),
+a. * die Erteilung und den Widerruf der Bewilligungen zum Betrieb von Kinder- und
+Jugendheimen sowie zur Führung von Kinderkrippen, Kinderhorten und dergleichen (Art. 13 Abs. 1 und 20 PAVO),
+b. * die Aufsicht über diese Heime und Betreuungsangebote (Art. 19 PAVO),
 c.
 die Entgegennahme von Meldungen und die Aufsicht für Dienstleistungsangebote
 in der Familienpflege (Art. 2 Abs. 1b und 20a ff. PAVO).
@@ -182,6 +178,8 @@ Ingress
 Ingress
 §1
 § 1 Abs. 1, a.
+§ 1 Abs. 1, c.
+§ 1 Abs. 1, e.
 § 1 Abs. 2
 § 1 Abs. 3
 §2
@@ -192,6 +190,8 @@ Ingress
 §3
 §3
 § 3 Abs. 1
+§ 3 Abs. 1, a.
+§ 3 Abs. 1, b.
 § 4 Abs. 2
 § 5 Abs. 2
 § 6 Abs. 2
@@ -202,6 +202,8 @@ Beschlussdatum
 07.01.2020
 04.12.2012
 07.04.2014
+09.12.2025
+09.12.2025
 07.04.2014
 07.04.2014
 07.04.2014
@@ -212,6 +214,8 @@ Beschlussdatum
 12.11.2013
 07.01.2020
 07.01.2020
+09.12.2025
+09.12.2025
 04.12.2012
 07.01.2020
 07.01.2020
@@ -222,6 +226,8 @@ Inkrafttreten
 01.01.2020
 01.01.2013
 01.07.2014
+01.01.2026
+01.01.2026
 01.07.2014
 01.07.2014
 01.07.2014
@@ -232,6 +238,8 @@ Inkrafttreten
 01.01.2014
 01.01.2020
 01.01.2020
+01.01.2026
+01.01.2026
 01.01.2013
 01.01.2020
 01.01.2020
@@ -241,6 +249,8 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -253,6 +263,8 @@ geändert
 Titel geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 
@@ -262,6 +274,8 @@ G 2004 428
 G 2020-002
 G 2012 353
 G 2014 181
+G 2025-096
+G 2025-096
 G 2014 181
 G 2014 181
 G 2014 181
@@ -272,6 +286,8 @@ G 2017-108
 G 2013 587
 G 2020-002
 G 2020-002
+G 2025-096
+G 2025-096
 G 2012 353
 G 2020-002
 G 2020-002
@@ -300,6 +316,10 @@ Beschlussdatum
 07.01.2020
 07.01.2020
 07.01.2020
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
 
 Inkrafttreten
 01.01.2002
@@ -320,6 +340,10 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Erlass
@@ -340,6 +364,10 @@ Ingress
 § 3 Abs. 1
 § 5 Abs. 2
 § 6 Abs. 2
+§ 1 Abs. 1, c.
+§ 1 Abs. 1, e.
+§ 3 Abs. 1, a.
+§ 3 Abs. 1, b.
 
 Änderung
 Erstfassung
@@ -359,6 +387,10 @@ geändert
 Titel geändert
 geändert
 aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
 geändert
 
 Fundstelle G
@@ -380,3 +412,7 @@ G 2020-002
 G 2020-002
 G 2020-002
 G 2020-002
+G 2025-096
+G 2025-096
+G 2025-096
+G 2025-096
