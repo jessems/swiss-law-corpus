@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/611"
 title: "Ordonnance du 2 septembre 2015 sur l'utilisation des indications de provenance suisses pour les denrées alimentaires (OIPSD)"
 short: "OIPSD"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-611-20250101-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-611-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’utilisation des indications de provenance suisses pour les
 
 (OIPSD)
 
-du 2 septembre 2015 (État le 1<sup>er</sup> janvier 2025)
+du 2 septembre 2015 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -158,6 +158,10 @@ Les denrées alimentaires qui ont été fabriquées avant l’entrée en vigueur
 
 L’utilisation d’indications de provenance suisses pour les denrées alimentaires peut encore se faire selon l’ancien droit jusqu’au 31 décembre 2023. Les denrées alimentaires étiquetées correspondantes peuvent être remises aux consommateurs jusqu’à épuisement des stocks.
 
+###### Art. 11b[^14] Disposition transitoire relative à la modification du 29 octobre 2025
+
+L’utilisation d’indications de provenance suisses pour les denrées alimentaires peut encore se faire selon l’ancien droit jusqu’au 31 décembre 2026. Les denrées alimentaires étiquetées correspondantes peuvent être remises aux consommateurs jusqu’à épuisement des stocks.
+
 ###### Art. 12 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2017.
@@ -170,32 +174,32 @@ Annexe 1
 
 Les produits naturels visés à l’art. 6, qui ne peuvent être produits en Suisse en raison des conditions naturelles (produits naturels non disponibles), sont signalés au moyen d’un «x».
 
-| Groupe | Sous-groupe | Produit naturel | Produits naturels non disponibles (art. 6) | Taux d’auto-approvisionnement en % (art. 7) |
+| Groupe | Sous-groupe | Produit naturel | Produits <br>naturels <br>non dispo-<br>nibles <br>(art. 6) | Taux d’auto-<br>approvision-<br>nement en %<br>(art. 7) |
 |---|---|---|---|---|
-| Céréales |  | Avoine |  | 9,6 |
+| Céréales |  | Avoine |  | 9,4 |
 |  |  | Blé dur |  | < 5 |
-|  |  | Blé tendre |  | 57,8 |
-|  |  | Épeautre |  | 45,0 |
+|  |  | Blé tendre |  | 55,1 |
+|  |  | Épeautre |  | 49,4 |
 |  |  | Maïs, sans le maïs-légume |  | < 5 |
 |  |  | Orge |  | < 5 |
 |  |  | Riz |  | < 5 |
-|  |  | Seigle |  | 80,7 |
-|  |  | Céréales, autres, comme le riz sauvage |  | 29,1 |
-| Pommes de terre, autres racines et tubercules |  | Pommes de terre |  | 66,7 |
+|  |  | Seigle |  | 86,6 |
+|  |  | Céréales, autres, comme le riz sauvage |  | 30,7 |
+| Pommes de terre, autres racines <br>et tubercules |  | Pommes de terre |  | 68,1 |
 |  |  | Racines de chicorée |  | < 5 |
 |  |  | Racines et tubercules, autres |  | < 5 |
-| Sucre et miel |  | Betterave sucrière |  | 46,6 |
+| Sucre et miel |  | Betterave sucrière |  | 44,7 |
 |  |  | Canne à sucre | x |  |
 |  |  | Glucose |  | < 5 |
-|  |  | Miel |  | 25,5 |
-|  |  | Saccharose |  | 44,4 |
+|  |  | Miel |  | 30,6 |
+|  |  | Saccharose |  | 42,6 |
 | Légumineuses séchées |  | Caroubes |  | < 5 |
-|  |  | Lentilles |  | 5,9 |
-|  |  | Pois chiches |  | 7,5 |
+|  |  | Lentilles |  | 5,6 |
+|  |  | Pois chiches |  | 5,2 |
 |  |  | Légumineuses séchées, autres |  | < 5 |
 | Noix | Noix non tropicales | Châtaignes |  | < 5 |
 |  |  | Noisettes |  | < 5 |
-|  |  | Noix |  | 10,7 |
+|  |  | Noix |  | 10,6 |
 |  | Noix tropicales | Amandes | x |  |
 |  |  | Noix de cajou | x |  |
 |  |  | Noix de cola | x |  |
@@ -206,99 +210,99 @@ Les produits naturels visés à l’art. 6, qui ne peuvent être produits en Sui
 | Fruits oléagineux |  | Amandes de palmiste | x |  |
 |  |  | Arachides | x |  |
 |  |  | Graines de carthame |  | < 5 |
-|  |  | Graines de colza |  | 59,7 |
+|  |  | Graines de colza |  | 58,1 |
 |  |  | Graines de coton | x |  |
-|  |  | Graines de lin |  | 13,9 |
-|  |  | Graines de pavot |  | 8,5 |
+|  |  | Graines de lin |  | 13,1 |
+|  |  | Graines de pavot |  | 9,9 |
 |  |  | Graines de ricin | x |  |
 |  |  | Graines de sésame | x |  |
-|  |  | Graines de tournesol |  | 8,3 |
+|  |  | Graines de tournesol |  | 9,3 |
 |  |  | Noix de coco | x |  |
 |  |  | Noix de karité | x |  |
 |  |  | Olives |  | < 5 |
 |  |  | Semences de moutarde |  | < 5 |
-|  |  | Soja |  | 11,0 |
+|  |  | Soja |  | 12,7 |
 |  |  | Fruits oléagineux, autres |  | < 5 |
-| Légumes, y compris champignons | Légumes-racines et légumes-tubercules | Betteraves rouges |  | 88,0 |
-|  |  | Carottes |  | 90,5 |
-|  |  | Céleris-pommes |  | 94,0 |
-|  |  | Fenouils |  | 41,7 |
-|  |  | Navets |  | 95,1 |
-|  |  | Radis |  | 86,6 |
-|  |  | Radis longs |  | 62,0 |
-|  |  | Scorsonères |  | 39,7 |
-|  |  | Légumes-racines, autres, comme le persil racine |  | 76,3 |
+| Légumes, y compris champignons | Légumes-racines et légumes-tubercules | Betteraves rouges |  | 96,0 |
+|  |  | Carottes |  | 101,4 |
+|  |  | Céleris-pommes |  | 102,4 |
+|  |  | Fenouils |  | 40,8 |
+|  |  | Navets |  | 94,0 |
+|  |  | Radis |  | 87,4 |
+|  |  | Radis longs |  | 62,7 |
+|  |  | Scorsonères |  | 51,2 |
+|  |  | Légumes-racines, autres, comme le persil racine |  | 78,5 |
 |  | Légumes du genre Allium | Ail |  | < 5 |
-|  |  | Oignons |  | 65,2 |
-|  |  | Poireaux |  | 76,9 |
-|  |  | Légumes du genre Allium, autres |  | 33,9 |
-|  | Choux | Brocoli |  | 29,2 |
-|  |  | Chou blanc |  | 82,5 |
-|  |  | Chou chinois |  | 79,7 |
-|  |  | Chou de Bruxelles |  | 18,0 |
-|  |  | Chou de Milan |  | 91,7 |
-|  |  | Chou rouge |  | 84,5 |
-|  |  | Chou vert |  | 68,1 |
-|  |  | Chou-fleur |  | 41,6 |
-|  |  | Chou-rave |  | 56,4 |
-|  |  | Pakchoi |  | 35,7 |
+|  |  | Oignons |  | 66,9 |
+|  |  | Poireaux |  | 78,8 |
+|  |  | Légumes du genre Allium, autres |  | 28,2 |
+|  | Choux | Brocoli |  | 29,6 |
+|  |  | Chou blanc |  | 92,0 |
+|  |  | Chou chinois |  | 89,3 |
+|  |  | Chou de Bruxelles |  | 22,7 |
+|  |  | Chou de Milan |  | 95,4 |
+|  |  | Chou rouge |  | 91,6 |
+|  |  | Chou vert |  | 68,8 |
+|  |  | Chou-fleur |  | 42,0 |
+|  |  | Chou-rave |  | 55,4 |
+|  |  | Pakchoi |  | 38,3 |
 |  |  | Choux, autres |  | < 5 |
 |  | Salades | Arroche des jardins |  | < 5 |
-|  |  | Chicorée de Trévise |  | 29,6 |
-|  |  | Chicorée endive |  | 43,5 |
-|  |  | Chicorée Witloof |  | 59,4 |
-|  |  | Laitue iceberg |  | 52,9 |
-|  |  | Mâche/rampon |  | 84,6 |
-|  |  | Pain de sucre |  | 57,1 |
-|  |  | Radicchio |  | 72,7 |
-|  |  | Salade pommée |  | 66,5 |
+|  |  | Chicorée de Trévise |  | 25,4 |
+|  |  | Chicorée endive |  | 46,2 |
+|  |  | Chicorée Witloof |  | 57,5 |
+|  |  | Laitue iceberg |  | 54,3 |
+|  |  | Mâche/rampon |  | 83,4 |
+|  |  | Pain de sucre |  | 68,6 |
+|  |  | Radicchio |  | 69,3 |
+|  |  | Salade pommée |  | 66,4 |
 |  |  | Salades à feuilles, autres |  | 100 |
-|  | Autres légumes à feuilles et à tiges | Asperges |  | 6,7 |
-|  |  | Bettes |  | 71,0 |
-|  |  | Céleris en branches |  | 50,7 |
-|  |  | Épinards |  | 85,2 |
-|  |  | Rhubarbes |  | 71,1 |
-|  |  | Légumes à feuilles et à tige, autres, comme cressons, persils, artichauts, pissenlits, fines herbes |  | 42,6 |
-|  | Légumes-fruits | Aubergines |  | 30,5 |
-|  |  | Concombres |  | 34,8 |
-|  |  | Courges |  | 49,9 |
-|  |  | Courgettes |  | 29,6 |
+|  | Autres légumes à feuilles et à tiges | Asperges |  | 7,2 |
+|  |  | Bettes |  | 70,7 |
+|  |  | Céleris en branches |  | 47,6 |
+|  |  | Épinards |  | 82,5 |
+|  |  | Rhubarbes |  | 56,4 |
+|  |  | Légumes à feuilles et à tige, autres, comme cressons, persils, artichauts, pissenlits, fines herbes |  | 41,1 |
+|  | Légumes-fruits | Aubergines |  | 29,7 |
+|  |  | Concombres |  | 34,0 |
+|  |  | Courges |  | 55,9 |
+|  |  | Courgettes |  | 31,2 |
 |  |  | Melons |  | < 5 |
 |  |  | Pastèques | x |  |
 |  |  | Poivrons |  | < 5 |
-|  |  | Tomates |  | 24,4 |
-|  | Légumineuses | Haricots |  | 48,9 |
-|  |  | Petits pois |  | 43,5 |
+|  |  | Tomates |  | 24,3 |
+|  | Légumineuses | Haricots |  | 52,5 |
+|  |  | Petits pois |  | 41,9 |
 |  |  | Pois mange-tout |  | < 5 |
 |  | Maïs (légume) | Maïs doux |  | < 5 |
-|  | Champignons | Champignons de Paris |  | 48,9 |
-|  |  | Champignons, autres |  | 7,5 |
+|  | Champignons | Champignons de Paris |  | 48,5 |
+|  |  | Champignons, autres |  | 8,1 |
 |  | Autres types de légumes | Légumes, autres |  | < 5 |
-| Fruits | Fruits à pépins | Coings |  | 59,6 |
-|  |  | Poires à cidre |  | 79,8 |
-|  |  | Poires pour la distillation |  | 73,6 |
-|  |  | Poires, autres |  | 55,3 |
-|  |  | Pommes à cidre |  | 66,0 |
-|  |  | Pommes pour la distillation |  | 81,1 |
-|  |  | Pommes, autres |  | 87,0 |
-|  | Fruits à noyau | Abricots |  | 25,4 |
-|  |  | Cerises de table |  | 38,2 |
-|  |  | Cerises pour la distillation |  | 42,9 |
-|  |  | Cerises, autres, comme cerises en conserves |  | 31,3 |
+| Fruits | Fruits à pépins | Coings |  | 63,7 |
+|  |  | Poires à cidre |  | 111,2 |
+|  |  | Poires pour la distillation |  | 70,7 |
+|  |  | Poires, autres |  | 59,7 |
+|  |  | Pommes à cidre |  | 83,7 |
+|  |  | Pommes pour la distillation |  | 78,8 |
+|  |  | Pommes, autres |  | 90,8 |
+|  | Fruits à noyau | Abricots |  | 31,2 |
+|  |  | Cerises de table |  | 45,5 |
+|  |  | Cerises pour la distillation |  | 32,0 |
+|  |  | Cerises, autres, comme cerises en conserves |  | 28,4 |
 |  |  | Pêches |  | < 5 |
-|  |  | Prunes et pruneaux pour la distillation |  | 50,8 |
-|  |  | Prunes de table et pruneaux de table |  | 19,7 |
-|  | Petits fruits et kiwis | Cassis |  | 77,8 |
-|  |  | Fraises |  | 33,4 |
-|  |  | Framboises |  | 42,9 |
-|  |  | Groseilles à maquereau |  | 88,6 |
-|  |  | Groseilles rouges |  | 88,2 |
-|  |  | Mûres |  | 77,2 |
-|  |  | Myrtilles |  | 6,0 |
+|  |  | Prunes et pruneaux pour la distillation |  | 44,1 |
+|  |  | Prunes de table et pruneaux de table |  | 27,7 |
+|  | Petits fruits et kiwis | Cassis |  | 74,6 |
+|  |  | Fraises |  | 34,3 |
+|  |  | Framboises |  | 43,6 |
+|  |  | Groseilles à maquereau |  | 89,7 |
+|  |  | Groseilles rouges |  | 87,1 |
+|  |  | Mûres |  | 75,5 |
+|  |  | Myrtilles |  | 6,2 |
 |  |  | Petits fruits, autres, comme baies de sureau, cynorhodons, mûroises et mûres (fruits du mûrier), ainsi que kiwis |  | < 5 |
 |  | Raisins | Raisins de table |  | < 5 |
-|  |  | Raisins pour le vin blanc |  | 66,2 |
-|  |  | Raisins pour le vin rouge |  | 48,5 |
+|  |  | Raisins pour le vin blanc |  | 71,2 |
+|  |  | Raisins pour le vin rouge |  | 51,5 |
 |  |  | Raisins, autres |  | < 5 |
 |  | Bananes | Bananes | x |  |
 |  |  | Bananes plantain | x |  |
@@ -312,25 +316,24 @@ Les produits naturels visés à l’art. 6, qui ne peuvent être produits en Sui
 |  |  | Thé noir | x |  |
 |  | Stimulants, autres | Stimulants, autres |  | < 5 |
 | Épices | Épices | Épices |  | < 5 |
-| Animaux |  | Bovins |  | 74,6 |
-|  |  | Cheval |  | 7,5 |
-|  |  | Chèvre |  | 75,3 |
-|  |  | Mouton |  | 41,7 |
-|  |  | Porc |  | 76,7 |
-|  |  | Veau |  | 96,5 |
+| Animaux |  | Bovins |  | 75,5 |
+|  |  | Cheval |  | 7,4 |
+|  |  | Chèvre |  | 79,0 |
+|  |  | Mouton |  | 42,1 |
+|  |  | Porc |  | 76,1 |
+|  |  | Veau |  | 97,1 |
 |  | Volailles | Dinde |  | 19,3 |
-|  |  | Poulet de chair et poule pondeuse |  | 60,4 |
+|  |  | Poulet de chair et poule pondeuse |  | 60,3 |
 |  |  | Volailles, autres, comme canard, oie, pintade |  | < 5 |
-|  | Lapins | Lapin |  | 48,3 |
-|  | Gibier | Gibier |  | 34,6 |
+|  | Lapins | Lapin |  | 45,6 |
+|  | Gibier | Gibier |  | 33,3 |
 |  | Animaux sans les poissons, autres | Animaux sans les poissons, autres |  | < 5 |
-| Œufs |  | Œufs de poule (*Gallus domes**ticus*) |  | 62,1 |
-|  |  | Œufs, autres, comme d’autruche, de caille, de canard |  | 92,6 |
-| Poissons et animaux aquatiques |  | Poissons d’eau douce |  | 23,9 |
+| Œufs |  | Œufs de poule (*Gallus domes**ticus*) |  | 60,9 |
+|  |  | Œufs, autres, comme d’autruche, de caille, de canard |  | 92,0 |
+| Poissons et animaux aquatiques |  | Poissons d’eau douce |  | 24,9 |
 |  |  | Poissons et animaux <br>aquatiques, autres | x |  |
-| Laits (vache, chèvre, brebis, bufflonne) |  | Lait de vache, de chèvre, de brebis et de bufflonne |  | 83,7 |
-| Autres |  | Éthanol |  | < 5 |
-|  |  | Maltodextrine |  | < 5 |
+| Laits (vache, chèvre, brebis, bufflonne) |  | Lait de vache, de chèvre, de brebis et de bufflonne |  | 83,6 |
+| Autres |  | Maltodextrine |  | < 5 |
 |  |  | Sel de cuisine (excepté le sel marin) |  | 100 |
 
 [^1]: RS 232.11
@@ -346,3 +349,4 @@ Les produits naturels visés à l’art. 6, qui ne peuvent être produits en Sui
 [^11]: Abrogé par le ch. I de l’O du 18 mai 2022, avec effet au 1er janv. 2023 (RO 2022 318).
 [^12]: Introduit par le ch. I de l’O du 18 mai 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 318).
 [^13]: Introduit par le ch. I de l’O du 18 mai 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 318).
+[^14]: Introduit par le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 713).
