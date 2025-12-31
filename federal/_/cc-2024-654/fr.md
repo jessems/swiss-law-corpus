@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/654"
 title: "Ordonnance du 6 novembre 2024 sur les contributions à la réduction des primes des assurances récoltes (OPAR)"
 short: "OPAR"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/654/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-654-20250101-fr-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/654/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-654-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les contributions à la réduction des primes des assurances 
 
 (OPAR)
 
-du 6 novembre 2024 (État le 1<sup>er</sup> janvier 2025)
+du 6 novembre 2024 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -33,7 +33,7 @@ La présente ordonnance définit les conditions et la procédure d’octroi des 
 
 <sup>1</sup> La contribution est octroyée dans le cadre des crédits autorisés pour la partie d’une assurance récolte qui assure les rendements des cultures contre les risques liés à la sécheresse et au gel.
 
-<sup>2</sup> Elle s’élève à 30 % des primes annuelles fixées dans la police d’assurance pour les pertes de rendement dues à la sécheresse et au gel.
+<sup>2</sup> Elle s’élève à 30 % des primes annuelles brutes fixées dans la police d’assurance pour les pertes de rendement dues à la sécheresse et au gel.[^2]
 
 <sup>3</sup> Si les moyens à disposition pour le versement des contributions ne suffisent pas, les contributions à verser sont réduites proportionnellement, en dérogation du taux fixé à l’al. 2.
 
@@ -41,13 +41,13 @@ La présente ordonnance définit les conditions et la procédure d’octroi des 
 
 ###### Art. 3 Exigences applicables à l’exploitant
 
-La contribution est octroyée si, l’année précédant l’année de contributions, l’exploitant a respecté les dispositions des art. 3 à 7 et 10 à 34 de l’ordonnance du 23 octobre 2013 sur les paiements directs[^2] et si les surfaces assurées sont situées sur le territoire suisse.
+La contribution est octroyée si, l’année précédant l’année de contributions, l’exploitant a respecté les dispositions des art. 3 à 7 et 10 à 34 de l’ordonnance du 23 octobre 2013 sur les paiements directs[^3] et si les surfaces assurées sont situées sur le territoire suisse.
 
 ###### Art. 4 Exigences applicables à l’assurance récolte
 
-<sup>1</sup> La contribution est octroyée lorsque l’assurance récolte est proposée par un assureur qui dispose d’une autorisation de l’Autorité fédérale de surveillance des marchés financiers pour la branche d’assurance B9 «Autres dommages aux biens» visée à l’annexe 1 de l’ordonnance du 9 novembre 2005 sur la surveillance[^3].
+<sup>1</sup> La contribution est octroyée lorsque l’assurance récolte est proposée par un assureur qui dispose d’une autorisation de l’Autorité fédérale de surveillance des marchés financiers pour la branche d’assurance B9 «Autres dommages aux biens» visée à l’annexe 1 de l’ordonnance du 9 novembre 2005 sur la surveillance[^4].
 
-<sup>2</sup> L’assurance récolte doit prévoir une franchise d’au moins 15 % de la somme d’assurance ou de la valeur de remplacement.
+<sup>2</sup> L’assurance récolte doit prévoir, pour la partie de l’assurance donnant droit à une réduction des primes, une franchise d’au moins 15 % de la somme d’assurance ou de la valeur de remplacement.[^5]
 
 # Section 3 Procédure
 
@@ -71,7 +71,7 @@ Si les exigences de l’art. 4 sont remplies, l’OFAG conclut avec l’assureur
 
 ###### Art. 6 Liste des entreprises d’exploitants ayant droit à une réduction
 
-<sup>1</sup> L’OFAG met à la disposition des assureurs inscrits, au plus tard le 31 décembre de l’année précédant l’année de contributions, la liste des numéros d’exploitation de toutes les entreprises agricoles dont les exploitants remplissent les conditions de l’art. 3. Le numéro d’exploitation utilisé est le numéro d’identification du Registre des entreprises et des établissements (REE) visé dans l’ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements[^4].
+<sup>1</sup> L’OFAG met à la disposition des assureurs inscrits, au plus tard le 31 janvier de l’année de contributions, la liste des numéros d’exploitation de toutes les entreprises agricoles dont les exploitants remplissent les conditions de l’art. 3. Le numéro d’exploitation utilisé est le numéro d’identification du Registre des entreprises et des établissements (REE) visé dans l’ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements[^6].[^7]
 
 <sup>2</sup> La liste des numéros REE sert aux assureurs à vérifier si un exploitant a droit aux paiements directs et donc à une réduction des primes.
 
@@ -90,11 +90,11 @@ La police d’assurance ou les documents contractuels comprennent au moins les i
 - a. les éléments utiles à l’identification de l’assureur;
 - b.
   les éléments utiles à l’identification:
-  - 1. de l’exploitant assuré, notamment le numéro d’identification des entreprises, les nom et prénom, le numéro de téléphone et l’adresse électronique,
+  - 1.[^8] de l’exploitant assuré, notamment les nom et prénom,
   - 2. de l’exploitation agricole, notamment le numéro REE et le site de l’exploitation, y compris la rue, le code postal et la localité;
 - c. la date de début et de fin de la police ou du contrat;
 - d.
-  pour la partie de l’assurance donnant droit à une réduction des primes, et si possible pour chaque culture:
+  pour la partie de l’assurance donnant droit à une réduction des primes:[^9]
   - 1. la surface utile,
   - 2. la somme d’assurance à l’hectare,
   - 3. la somme d’assurance totale,
@@ -117,7 +117,7 @@ La facture doit contenir les données suivantes:
 - b.
   pour chaque exploitant:
   - 1. les données mentionnées à l’art. 7, al. 4, let. b,
-  - 2. pour la partie de l’assurance donnant droit à une réduction des primes, et pour chaque culture, la surface utile et le montant de la réduction des primes octroyée,
+  - 2.[^10] pour la partie de l’assurance donnant droit à une réduction des primes, la surface utile et le montant de la réduction des primes octroyée,
   - 3. la prime pour la partie de l’assurance donnant droit à une réduction des primes,
   - 4. le montant total de la réduction des primes octroyée.
 
@@ -138,17 +138,20 @@ En cas de soupçon d’infraction aux prescriptions de la présente ordonnance, 
 
 L’OFAG est chargé de l’exécution de la présente ordonnance.
 
-###### Art. 12 Dispositions transitoires
-
-<sup>1</sup> L’assureur qui souhaite proposer une assurance récolte en 2025 donnant droit à une contribution doit s’inscrire au plus tard le 15 janvier 2025 auprès de l’OFAG conformément à l’art. 5, al.1.
-
-<sup>2</sup> L’OFAG met à la disposition des assureurs inscrits pour 2025, au plus tard le 31 janvier 2025, la liste visée à l’art. 6.
+###### Art. 12[^11]
 
 ###### Art. 13 Entrée en vigueur et durée de validité
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2025 et a effet jusqu’au 31 décembre 2032.
 
 [^1]: RS 910.1
-[^2]: RS 910.13
-[^3]: RS 961.011
-[^4]: RS 431.903
+[^2]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2026, en vigueur depuis le 1er janv. 2026 (RO 2026 640).
+[^3]: RS 910.13
+[^4]: RS 961.011
+[^5]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2026, en vigueur depuis le 1er janv. 2026 (RO 2026 640).
+[^6]: RS 431.903
+[^7]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2026, en vigueur depuis le 1er janv. 2026 (RO 2026 640).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2026, en vigueur depuis le 1er janv. 2026 (RO 2026 640).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2026, en vigueur depuis le 1er janv. 2026 (RO 2026 640).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2026, en vigueur depuis le 1er janv. 2026 (RO 2026 640).
+[^11]: Abrogé par le ch. I de l’O du 28 oct. 2026, avec effet au 1er janv. 2026 (RO 2026 640).
