@@ -4,8 +4,8 @@ sr: "412.101.221.80"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/56"
 title: "Verordnung des SBFI vom 16. Dezember 2011 über die berufliche Grundbildung Boden-Parkettlegerin/Boden-Parkettleger mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/56/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2012-56-20240401-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/56/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2012-56-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Boden-Parkettlegerin/Boden-Parkettleger <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 16. Dezember 2011 (Stand am 1. April 2024)
+vom 16. Dezember 2011 (Stand am 1. Januar 2026)
 
 | 51706 | Boden-Parkettlegerin EFZ/Boden-Parkettleger EFZ Poseuse de sol – parquet CFC/Poseur de sol – parquet CFC Posatrice di pavimenti – parquet AFC/ Posatore di pavimenti – parquet AFC |
 |---|---|
@@ -139,7 +139,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 9 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
@@ -220,7 +220,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 20 bis 24 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 2 bis 3 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 30 Minuten.
 - c. Arbeitsaufträge analysieren und Planunterlagen erstellen, im Umfang von 2 bis 3 Stunden. Dieser Qualifikationsbereich wird fachrichtungsspezifisch gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich geprüft.
-- d. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- d. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -322,8 +322,8 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 3. August 2001[^10] über die Ausbildung und die Lehrabschlussprüfung des Bodenlegers (textile und elastische Beläge)/der Bodenlegerin (textile und elastische Beläge) und des Bodenlegers (Parkett)/der Bodenlegerin (Parkett);
-- b. der Lehrplan vom 3. August 2001[^11] für den beruflichen Unterricht des Bodenlegers (textile und elastische Beläge)/der Bodenlegerin (textile und elastische Beläge) und des Bodenlegers (Parkett)/der Bodenlegerin (Parkett).
+- a. das Reglement vom 3. August 2001[^12] über die Ausbildung und die Lehrabschlussprüfung des Bodenlegers (textile und elastische Beläge)/der Bodenlegerin (textile und elastische Beläge) und des Bodenlegers (Parkett)/der Bodenlegerin (Parkett);
+- b. der Lehrplan vom 3. August 2001[^13] für den beruflichen Unterricht des Bodenlegers (textile und elastische Beläge)/der Bodenlegerin (textile und elastische Beläge) und des Bodenlegers (Parkett)/der Bodenlegerin (Parkett).
 
 <sup>2</sup> Die Genehmigung des Reglements vom 10. September 2003 über die Einführungskurse für Bodenleger (textile und elastische Beläge)/Bodenlegerin (textile und elastische Beläge) und für Bodenleger (Parkett)/Bodenlegerin (Parkett) wird widerrufen.
 
@@ -347,6 +347,8 @@ Es werden aufgehoben:
 [^6]: Fassung gemäss Ziff. II 130 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: SR 412.101.241
-[^9]: SR 412.101.241
-[^10]: BBl 2001 4952
-[^11]: BBl 2001 4952
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^12]: BBl 2001 4952
+[^13]: BBl 2001 4952

@@ -4,8 +4,8 @@ sr: "412.101.221.80"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/56"
 title: "Ordinanza della SEFRI del 16 dicembre 2011 sulla formazione professionale di base Posatrice di pavimenti-parquet/Posatore di pavimenti-parquet con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/56/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2012-56-20240401-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/56/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2012-56-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Posatrice di pavimenti-parquet/<br>Posatore di pavimenti-parquet <br>con attestato federale di capacità (AFC)
 
-del 16 dicembre 2011 (Stato 1° aprile 2024)
+del 16 dicembre 2011 (Stato 1° gennaio 2026)
 
 | 51706 | Posatrice di pavimenti-parquet AFC/ Posatore di pavimenti-parquet AFC Boden-Parkettlegerin EFZ/Boden-Parkettleger EFZ Poseuse de sol-parquet CFC/Poseur de sol-parquet CFC |
 |---|---|
@@ -140,7 +140,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -220,7 +220,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da 20 a 24 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata da due a tre ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di 30 minuti;
 - c. «analizzare incarichi e redigere documenti di pianificazione», della durata da due a tre ore. L’esame, specifico a ogni indirizzo professionale, ha luogo verso la fine della formazione professionale di base. L’esame si svolge in forma scritta;
-- d. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- d. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 9 aprile 2025[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^11].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -322,8 +322,8 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 3 agosto 2001[^10] concernente il tirocinio e l’esame finale di tirocinio per posatore/trice di pavimenti (rivestimenti tessili ed elastici) e posatore/trice di pavimenti (parquet);
-- b. il programma del 3 agosto 2001[^11] d’insegnamento professionale per posatore/trice di pavimenti (rivestimenti tessili ed elastici) e posatore/trice di pavimenti (parquet).
+- a. il regolamento del 3 agosto 2001[^12] concernente il tirocinio e l’esame finale di tirocinio per posatore/trice di pavimenti (rivestimenti tessili ed elastici) e posatore/trice di pavimenti (parquet);
+- b. il programma del 3 agosto 2001[^13] d’insegnamento professionale per posatore/trice di pavimenti (rivestimenti tessili ed elastici) e posatore/trice di pavimenti (parquet).
 
 <sup>2</sup> L’approvazione del regolamento del 10 settembre 2003 concernente i corsi d’introduzione per posatori di pavimenti (rivestimenti tessili ed elastici) e per posatori di pavimenti (parquet) è revocata.
 
@@ -347,6 +347,8 @@ Sono abrogati:
 [^6]: Nuovo testo giusta il n. II 130 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: RS 412.101.241
-[^10]: FF 2001 4430
-[^11]: FF 2001 4430
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: RS 412.101.241
+[^11]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^12]: FF 2001 4430
+[^13]: FF 2001 4430
