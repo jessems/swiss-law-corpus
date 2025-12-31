@@ -3,28 +3,30 @@ jurisdiction: "SZ"
 number: "572.211"
 title: "Vollzugsverordnung zur Verordnung über die Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/245266/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263565/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16624"
 format: "pdf"
 ---
 
 572.211
 Vollzugsverordnung zur Verordnung über die Festlegung der Höchstzahlen für
-­Ärztinnen und Ärzte im ambulanten Bereich (HöVV) 1
+Ärztinnen und Ärzte im ambulanten Bereich (HöVV) 1
 (Vom 13. Juni 2023)
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf Art. 36 und 55a des Bundesgesetzes über die Krankenversicherung
 vom 18. März 1994 (KVG)2, die Verordnung über die Festlegung der Höchstzahlen
 für Ärztinnen und Ärzte im ambulanten Bereich vom 23. Juni 2021 (Höchstzahlenverordnung)3 sowie § 4 Abs. 2 Bst. a des Gesundheitsgesetzes vom 16. Oktober 2002 (GesG)4,
 beschliesst:
-§1
+
+§ 15
 
 Gegenstand
 
 Diese Verordnung regelt:
 a) das Verfahren der Zulassung oder Berechtigung von ambulant tätigen Ärzten
-zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (OKP);
+zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (OKP),
+soweit nicht in der Gesundheitsverordnung vom 19. August 20256 geregelt;
 b) die Festlegung von Höchstzahlen für Ärzte im ambulanten Bereich.
 §2
 
@@ -52,7 +54,7 @@ sau, Illgau, Ingenbohl, Küssnacht, Lauerz, Morschach, Muotathal, Riemenstalden,
 2 Der Versorgungsregion Ausserschwyz gehören folgende Gemeinden an: Alpthal,
 Altendorf, Einsiedeln, Feusisberg, Freienbach, Galgenen, Innerthal, Lachen,
 Oberiberg, Reichenburg, Rothenthurm, Schübelbach, Tuggen, Unteriberg, Vorderthal, Wangen und Wollerau.
-SRSZ 1.2.2024
+SRSZ 1.2.2026
 
 1
 
@@ -107,18 +109,18 @@ Verlängerung um weitere sechs Monate ersuchen.
 c) Priorisierung
 
 1 Bei Praxisübernahmen kann das Amt für Gesundheit und Soziales von § 7 Abs. 2
+
 abweichen, wenn folgende Voraussetzungen erfüllt sind:
 a) die Übernahme erfolgt in derselben Gemeinde und im selben Fachgebiet, und
 b) ein Verzichtsschreiben zur Zulassung zur Tätigkeit zulasten der OKP des bisherigen Praxisinhabers zugunsten der die Praxis übernehmenden Person liegt
 vor.
 2 Bei Praxen mit einem einzelnen Leistungserbringer kann ausnahmsweise in Abweichung von § 8 Abs. 1 für die Praxisübergabe eine Übergangsfrist von drei Monaten vorgesehen werden.
+3 Das Amt für Gesundheit und Soziales kann weitere Kriterien zur Priorisierung
+von Gesuchen definieren.
 
 2
 
 572.211
-3 Das Amt für Gesundheit und Soziales kann weitere Kriterien zur Priorisierung
-
-von Gesuchen definieren.
 § 10
 
 Datenbearbeitung
@@ -149,26 +151,7 @@ Angabe des Pensums zu melden.
 2 Die Leistungserbringer im ambulanten Bereich melden dem Amt zeitnah jede
 Änderung von Zahlstellenregister- oder Kontrollnummern, von Anstellungsperiode,
 Fachgebiet oder Pensum der tätigen Ärzte.
-§ 12
-
-Verfall der Zulassung und Berechtigung
-
-1 Wird die Zulassung oder Berechtigung innert einer Frist von zwölf Monaten ab
-
-dem Zeitpunkt der Erteilung nicht genutzt, verfällt sie.
-2 Zulassungen und Berechtigungen zur Tätigkeit zulasten der OKP verfallen bei
-
-Inaktivität nach sechs Monaten. Das zuständige Amt kann in begründeten Einzelfällen über Ausnahmen bis höchstens zwölf Monate entscheiden.
-3 Die Zulassung oder Berechtigung erlischt:
-a) im Todesfall;
-b) mit Entzug der Bewilligung, der Zulassung oder der Berechtigung;
-c) mit dem schriftlichen Verzicht.
-
-SRSZ 1.2.2024
-
-3
-
-572.211
+§ 12 7
 § 13
 
 Besitzstand
@@ -181,35 +164,48 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zur Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
 zulasten der obligatorischen Krankenpflegeversicherung vom 10. September
-20135 aufgehoben.
+20138 aufgehoben.
 § 15
 
 Inkrafttreten
 
-1 Diese Vollzugsverordnung tritt am 1. Juli 2023 in Kraft.6
-2 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+1 Diese Vollzugsverordnung tritt am 1. Juli 2023 in Kraft.9
+2 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsamm-
 
+lung aufgenommen.
+SRSZ 1.2.2026
+
+3
+
+572.211
 Anhang: Höchstzahlen
 Versorgungsregion Ausserschwyz
 Facharzttitel
-Kardiologie
 
 Obergrenze in Vollzeitäquivalenten
+
+Kardiologie
+
 7.9
 
 Versorgungsregion Innerschwyz
 Facharzttitel
-Orthopädische Chirurgie und Trau­
-matologie des Bewegungsapparates
-
-1 GS 27-8.
-2 SR 832.10.
-3 SR 832.107.
-4 SRSZ 571.110.
-5 GS 23-78.
-6 Abl 2023 1352.
-
-4
 
 Obergrenze in Vollzeitäquivalenten
-6.0
+
+Orthopädische Chirurgie und Trauma- 6.0
+tologie des Bewegungsapparates
+
+﻿1 GS 27-8 mit Änderungen vom 19. August 2025 (GesV, GS 27-73d).
+﻿2 SR 832.10.
+﻿3 SR 832.107.
+﻿4 SRSZ 571.110.
+﻿5 Abs. 1 Bst. a in der Fassung vom 19. August 2025.
+﻿6 SRSZ 571.111.
+﻿7 Aufgehoben am 19. August 2025.
+﻿8 GS 23-78.
+﻿9 Abl 2023 1352; Änderungen vom 19. August 2025 am 1. Januar 2026 (Abl 2025 2144) in Kraft
+
+getreten.
+
+4
