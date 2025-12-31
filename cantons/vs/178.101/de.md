@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "de"
-version: "2025-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/3509/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/3510/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>betreffend das Notariatsgesetz
 
 (RNG)
 
-vom 07.09.2005 (Stand 01.09.2025)
+vom 07.09.2005 (Stand 01.01.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -96,7 +96,7 @@ beschliesst:
 
 <sup>1</sup> Es finden jährlich zwei Prüfungssessionen statt, die eine im Frühling und die andere im Herbst.
 
-<sup>2</sup> Die schriftliche Prüfung ist computergestützt und findet in der ersten Hälfte des Monats Mai und November statt. \*
+<sup>2</sup> Die schriftliche Prüfung ist computergestützt und findet in der ersten Hälfte des Monats April und Oktober statt. \*
 
 <sup>3</sup> Das Datum der mündlichen Prüfungen wird durch die Prüfungskommission festgelegt. Die Kandidaten werden mindestens eine Woche im Voraus darüber unterrichtet.
 
@@ -104,7 +104,7 @@ beschliesst:
 
 <sup>1</sup> Das Departement entscheidet erstinstanzlich über die Zulassung eines Kandidaten zur Prüfung.
 
-<sup>2</sup> Zulassungsgesuche sind schriftlich an das Departement zu richten. Für die Frühjahrssession bis spätestens am 15. März und für die Herbstsession bis spätestens am 15. September. \*
+<sup>2</sup> Zulassungsgesuche sind schriftlich an das Departement zu richten. Für die Frühjahrssession bis spätestens am 1. März und für die Herbstsession bis spätestens am 1. September. \*
 
 <sup>3</sup> Sie werden nur zugelassen, wenn mittels Überprüfung festgestellt wurde, dass die Bedingungen nach Einsicht in die Praktikumsbestätigungen im Sinne von Artikel 4 erfüllt sind und die folgende Gebühr gezahlt wurde: \*
 
@@ -564,6 +564,8 @@ CSW BO/Abl. 46/2005
 | 06.12.2023 | 01.01.2024 | Art. 46 Abs. 1, c) | geändert | RO/AGS 2023-120 |
 | 06.12.2023 | 01.01.2024 | Titel T3 | eingefügt | RO/AGS 2023-120 |
 | 06.12.2023 | 01.01.2024 | Art. T3-1 | eingefügt | RO/AGS 2023-120 |
+| 06.11.2024 | 01.01.2026 | Art. 7 Abs. 2 | geändert | RO/AGS 2024-124 |
+| 06.11.2024 | 01.01.2026 | Art. 8 Abs. 2 | geändert | RO/AGS 2024-124 |
 | 27.08.2025 | 01.09.2025 | Art. 26 Abs. 1 | geändert | RO/AGS 2025-085 |
 | 27.08.2025 | 01.09.2025 | Titel T4 | eingefügt | RO/AGS 2025-085 |
 | 27.08.2025 | 01.09.2025 | Art. T4-1 | eingefügt | RO/AGS 2025-085 |
@@ -578,7 +580,9 @@ CSW BO/Abl. 46/2005
 | Art. 1 Abs. 5 | 01.06.2011 | 17.06.2011 | eingefügt | BO/Abl. 24/2011 |
 | Art. 2 Abs. 1<sup>bis</sup> | 01.12.2021 | 01.01.2022 | eingefügt | RO/AGS 2021-164 |
 | Art. 7 Abs. 2 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-088 |
+| Art. 7 Abs. 2 | 06.11.2024 | 01.01.2026 | geändert | RO/AGS 2024-124 |
 | Art. 8 Abs. 2 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-088 |
+| Art. 8 Abs. 2 | 06.11.2024 | 01.01.2026 | geändert | RO/AGS 2024-124 |
 | Art. 8 Abs. 3 | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
 | Art. 8 Abs. 3 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-088 |
 | Art. 8 Abs. 3, a) | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-088 |
