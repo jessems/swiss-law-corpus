@@ -4,8 +4,8 @@ sr: "412.101.220.34"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/842"
 title: "Verordnung des SBFI vom 25. Oktober 2006 über die berufliche Grundbildung Landmaschinenmechanikerin/Landmaschinenmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/842/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2006-842-20240401-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/842/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2006-842-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Landmaschinenmechanikerin/Landmaschinenmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 25. Oktober 2006 (Stand am 1. April 2024)
+vom 25. Oktober 2006 (Stand am 1. Januar 2026)
 
 | 43905 | Landmaschinenmechanikerin EFZ/Landmaschinenmechaniker EFZ |
 |---|---|
@@ -145,7 +145,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 # 6. Abschnitt: Anforderungen an die Anbieter der Bildung im Lehrbetrieb
 
@@ -217,7 +217,7 @@ In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie fol
 - c. Berufskenntnisse
 - Die Berufskenntnisse werden mittels einer 4 Stunden dauernder Prüfung geprüft; davon insgesamt höchstens 1 Stunde mündlich. Die Erfahrungsnote berufskundlicher Unterricht ist das Mittel aller Semesternoten in den Fächern Grundlagen/Facharbeiten 1 und Grundlagen/Facharbeiten 2. Die Erfahrungsnote wird im Qualifikationsbereich Berufskenntnisse mitgewertet.
 - d. Allgemeinbildung
-- Die Abschlussprüfung im Qualifikationsbereich Allgemeinbildung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- Die Abschlussprüfung im Qualifikationsbereich Allgemeinbildung richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 ###### Art. 18 Bestehen
 
@@ -276,7 +276,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für Landmasc
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^10]. Sie konstituiert sich selbst.
+<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^12]. Sie konstituiert sich selbst.
 
 <sup>4</sup>
 
@@ -293,8 +293,8 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 22. April 1991[^11] über die Ausbildung und die Lehrabschlussprüfung der Landmaschinenmechanikerinnen und Landmaschinenmechaniker;
-- b. der Lehrplan vom 22. April 1991[^12] für den beruflichen Unterricht der Landmaschinenmechanikerinnen und Landmaschinenmechaniker.
+- a. das Reglement vom 22. April 1991[^13] über die Ausbildung und die Lehrabschlussprüfung der Landmaschinenmechanikerinnen und Landmaschinenmechaniker;
+- b. der Lehrplan vom 22. April 1991[^14] für den beruflichen Unterricht der Landmaschinenmechanikerinnen und Landmaschinenmechaniker.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 11. Juni 1991 über die Einführungskurse für Landmaschinemechanikerinnen und Landmaschinenmechaniker wird widerrufen.
 
@@ -317,8 +317,10 @@ Es werden aufgehoben:
 [^5]: Fassung gemäss Ziff. I 23 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^6]: Fassung gemäss Ziff. II 23 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
-[^8]: SR.412.101.241
-[^9]: SR.412.101.241
-[^10]: SR 172.31
-[^11]: BBI 1991 III 1214
-[^12]: BBI 1991 III 1214
+[^8]: SR 412.101.241
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^12]: SR 172.31
+[^13]: BBI 1991 III 1214
+[^14]: BBI 1991 III 1214
