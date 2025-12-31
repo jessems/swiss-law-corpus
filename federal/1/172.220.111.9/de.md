@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/764"
 title: "Verordnung vom 2. Dezember 2005 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe (PVFMH)"
 short: "PVFMH"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2005-764-20220101-de-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2005-764-20260101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das Personal für die Friedensförderung, <br>die Stärkung
 
 (PVFMH)
 
-vom 2. Dezember 2005 (Stand am 1. Januar 2022)
+vom 2. Dezember 2005 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -36,7 +36,7 @@ Diese Verordnung regelt:
 
 ###### Art. 2[^9] Anwendbares Recht
 
-<sup>1</sup> Zusätzlich zu dieser Verordnung gelten sinngemäss die Artikel 3, 9, 25, 27, 29–31*a*, 35, 36, 38*a*, 44, 44*a*, 51, 51*a*, 56–60, 61−63, 77, 80, 88*a*, 88*b*, 91–103*a* und 113 der Bundespersonalverordnung vom 3. Juli 2001[^10] (BPV).[^11]
+<sup>1</sup> Zusätzlich zu dieser Verordnung gelten sinngemäss die Artikel 3, 9, 25, 27, 29–31*a*, 35, 36, 38*a*, 44, 44*a*, 51, 51*a*, 56–60, 60*b*, 61−63, 77, 80, 88*a*, 88*b*, 91–103*a* und 113 der Bundespersonalverordnung vom 3. Juli 2001[^10] (BPV).[^11]
 
 <sup>2</sup> Regeln eine Internationale Organisation oder Dritte das Arbeitsverhältnis, so legt die zuständige Stelle das anwendbare Recht im Arbeitsvertrag fest.
 
@@ -255,7 +255,7 @@ Das Personal hat Anspruch auf höchstens:
 
 - a. je zwei Arbeitstage für das Ein- und Auspacken vor Beginn und am Ende des Einsatzes;
 - b.[^55] einen Arbeitstag bei der Heirat, einschliesslich der zivilen Trauung, oder bei der Eintragung der Partnerschaft;
-- c.[^56] zehn Arbeitstage bei der Geburt eines eigenen Kindes (Vaterschaftsurlaub) oder desjenigen des eingetragenen Partners oder der eingetragenen Partnerin; diese sind in den ersten zwölf Monaten nach der Geburt eines oder mehrerer Kinder einzeln oder zusammen zu beziehen;
+- c.[^56] …
 - d.[^57] drei Arbeitstage für die Organisation der Pflege von unerwartet schwer erkrankten oder von verunfallten Familienangehörigen (Ehegatte, Ehegattin, eingetragener Partner, eingetragene Partnerin, Lebenspartner, Lebenspartnerin, Kinder oder ein Elternteil);
 - e.[^58] drei Arbeitstage beim Tod eines oder einer Familienangehörigen nach Buchstabe d;
 - f. einen Arbeitstag beim Tod anderer Verwandten oder von Dritten zur Teilnahme an der Trauerfeier;
@@ -407,13 +407,13 @@ Anhang 2
 [^2]: SR 172.010
 [^3]: SR 510.10
 [^4]: SR 974.0
-[^5]: [AS 1998 868, 2000 1915 Anhang Ziff. 3. AS 2007 2387 Art. 20]. Siehe heute: das BG vom 30. Sept 2016 (SR 974.1).
+[^5]: [AS 1998 868, 2000 1915 Anhang Ziff. 3. AS 2007 2387 Art. 20].
 [^6]: SR 193.9
 [^7]: Fassung gemäss Ziff. I 1 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
 [^8]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
 [^9]: Fassung gemäss Ziff. II 4 der V vom 21. Mai 2008 über Änderungen des Bundesrechts infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008 (AS 2008 2181).
 [^10]: SR 172.220.111.3
-[^11]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
+[^11]: Fassung gemäss Ziff. III der V vom 3. Sept. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 569).
 [^12]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 15. Juli 2010 (AS 2010 2945).
 [^13]: Aufgehoben durch Ziff. I der V vom 30. Juni 2010, mit Wirkung seit 15. Juli 2010 (AS 2010 2945).
 [^14]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
@@ -458,7 +458,7 @@ Anhang 2
 [^53]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
 [^54]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
 [^55]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
-[^56]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
+[^56]: Aufgehoben durch Ziff. III der V vom 3. Sept. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 569).
 [^57]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
 [^58]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
 [^59]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
