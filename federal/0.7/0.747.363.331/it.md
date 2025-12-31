@@ -4,8 +4,8 @@ sr: "0.747.363.331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321"
 title: "Protocollo del 1978 del 17 febbraio 1978 relativo alla Convenzione internazionale del 1974 per la salvaguardia della vita umana in mare"
 lang: "it"
-version: "2025-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20250225/it/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20250225-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocollo del 1978<br>relativo alla Convenzione internazionale del 1974<br>per 
 
 Conchiuso a Londra il 17 febbraio 1978<br>Strumento d’adesione depositato dalla Svizzera il 1° aprile 1982<br>Entrato in vigore per la Svizzera il 1° luglio 1982
 
-(Stato 25 febbraio 2025)
+(Stato 1° gennaio 2026)
 
 Le Parti contraenti del presente Protocollo,
 
@@ -110,7 +110,7 @@ Fatto a Londra il diciassette febbraio millenovecentosettantotto.
 
 Campo d’applicazione il 25 febbraio 2025
 
-| Stati partecipanti | Ratifica<br>Adesione (A)<br> Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 7 giugno | 2004 A | 7 settembre | 2004 |
 | Algeria | 3 novembre | 1983 A | 3 febbraio | 1984 |
@@ -201,7 +201,7 @@ Campo d’applicazione il 25 febbraio 2025
 | Paesi Bassi | 8 luglio | 1980 | 1° maggio | 1981 |
 | Aruba | 8 luglio | 1980 | 1° maggio | 1981 |
 | Curaçao | 8 luglio | 1980 | 1° maggio | 1981 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 8 luglio | 1980 | 1° maggio | 1981 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 8 luglio | 1980 | 1° maggio | 1981 |
 | Sint Maarten | 8 luglio | 1980 | 1° maggio | 1981 |
 | Pakistan | 10 aprile | 1985 A | 10 luglio | 1985 |
 | Palau | 29 settembre | 2011 A | 29 dicembre | 2011 |
@@ -250,8 +250,6 @@ Campo d’applicazione il 25 febbraio 2025
 | <sup>a</sup> Dal 25 nov. 1981 al 30 giu. 1997, il protocollo era applicabile a Hong Kong in base a una<br>dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è <br>diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, il protocollo è applicabile anche alla<br>RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
 | <sup>b</sup> Dal 24 ago. 1999 al 19 dic. 1999, il protocollo era applicabile a Macao in base a una <br>dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è <br>diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 dic. 1999, il Protocollo è applicabile anche alla<br>RAS Macao dal 20 dic. 1999. |  |  |  |  |
 
-- [tab]
-
 [^1]: RS 0.747.363.33
-[^2]: Questo allegato e i suoi emendamenti non sono pubblicati nella RU (RU 1987 930; 1993 2514; 2024 618). Può essere consultato in inglese sul sito Internet dell’Organizzazione marittima internazionale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx. Il testo in francese e una versione consolidata in inglese sono disponibili per la consultazione presso l’Ufficio svizzero della navigazione marittima, Elisabethenstrasse 31, 4010 Basilea.
+[^2]: Questo all. e i suoi emendamenti non sono pubblicati nella RU (RU 1987 930; 1993 2514; 2024 618; 2025 847). Possono essere consultati in inglese sul sito Internet dell’Organizzazione marittima internazionale (OMI): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . Lì viene aggiornato nelle risoluzioni del comitato competente dell’OMI. Il testo in francese e una versione consolidata in inglese sono disponibili per la consultazione presso l’Ufficio svizzero della navigazione marittima, Elisabethenstrasse 33, 4010 Basilea.
 [^3]: RS 0.120
