@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/150"
 title: "Verordnung vom 27. März 2024 über die Schwerverkehrsabgabe (Schwerverkehrsabgabeverordnung, SVAV)"
 short: "SVAV"
 lang: "de"
-version: "2025-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/150/20251001/de/xml/fedlex-data-admin-ch-eli-cc-2024-150-20251001-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/150/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2024-150-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Schwerverkehrsabgabe
 
 (Schwerverkehrsabgabeverordnung, SVAV)
 
-vom 27. März 2024 (Stand am 1. Oktober 2025)
+vom 27. März 2024 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -227,43 +227,9 @@ Die Rückerstattungsperiode für Fahrzeuge, mit denen nicht ausschliesslich Rohh
 
 <sup>2</sup> Sämtliche für die Rückerstattung wesentlichen Unterlagen und Belege sind während fünf Jahren aufzubewahren und dem BAZG auf Verlangen vorzuweisen.
 
-### 3. Abschnitt: Fahrten im unbegleiteten kombinierten Verkehr (Art. 4 Abs. 3 SVAG)
+### 3. Abschnitt: …
 
-###### Art. 15 Rückerstattung für im unbegleiteten kombinierten Verkehr eingesetzte Fahrzeuge
-
-<sup>1</sup> Halterinnen und Halter von der Abgabe unterliegenden Fahrzeugen, mit denen Fahrten im unbegleiteten kombinierten Verkehr (UKV) ausgeführt werden, erhalten für die Fahrten im Vor- und Nachlauf des UKV auf Gesuch hin eine Rückerstattung.
-
-<sup>2</sup> Pro Ladebehälter und pro Sattelanhänger, der von der Strasse auf die Bahn oder das Schiff oder von der Bahn oder dem Schiff auf die Strasse umgeschlagen wird, beträgt die Rückerstattung:
-
-|  | Franken |
-|---|---|
-| a. für Ladebehälter oder Sattelanhänger mit einer Länge von 4,8 bis 5,5 m: | 15 |
-| b. für Ladebehälter oder Sattelanhänger mit einer Länge von über 5,5 bis 6,1 m: | 22 |
-| c. für Ladebehälter oder Sattelanhänger mit einer Länge von über 6,1 m: | 33 |
-
-###### Art. 16 Fahrten im Vor- oder Nachlauf des UKV
-
-Als Fahrt im Vor- und Nachlauf des UKV gilt eine Fahrt, die von Strassenfahrzeugen mit Ladebehältern oder mit Sattelanhängern zwischen dem Verlade- oder Entladeort und einem Umschlagsbahnhof oder Rheinhafen ausgeführt wird.
-
-###### Art. 17 Verbot des Wechsels des Transportgefässes
-
-Das Ladegut darf beim Übergang vom einen zum anderen Verkehrsträger den Ladebehälter oder den Sattelanhänger nicht wechseln.
-
-###### Art. 18 Rückerstattungsgesuch und Verrechnung des Rückerstattungsbetrags
-
-<sup>1</sup> Das Gesuch um Rückerstattung muss innerhalb eines Jahres nach Ablauf des Kalendermonats, in dem die Fahrt stattgefunden hat, beim BAZG eingereicht werden.
-
-<sup>2</sup> Es muss die Anzahl Ladebehälter und Sattelanhänger enthalten, aufgeschlüsselt nach den Kategorien nach Artikel 15 Absatz 2.
-
-<sup>3</sup> Es muss sämtliche Fahrten im Vor- und Nachlauf des UKV aller Fahrzeuge der Halterin oder des Halters in einem Kalendermonat umfassen.
-
-<sup>4</sup> Das BAZG kann den Rückerstattungsbetrag mit der geschuldeten Abgabe verrechnen.
-
-###### Art. 19 Nachweis
-
-<sup>1</sup> Für jede Fahrt im Vor- und Nachlauf des UKV, für die eine Rückerstattung beantragt wird, muss die gesuchstellende Person dem BAZG auf Verlangen einen Nachweis vorlegen. Das BAZG kann zusätzliche Angaben und Unterlagen verlangen.
-
-<sup>2</sup> Sämtliche für die Rückerstattung wesentlichen Unterlagen und Belege sind während fünf Jahren aufzubewahren und dem BAZG auf Verlangen vorzuweisen.
+###### Art. 15–19[^17]
 
 # 2. Titel: Erhebung der leistungsabhängigen Abgabe
 
@@ -390,7 +356,7 @@ Halterinnen und Halter ausländischer Motorfahrzeuge mit einem fahrzeugseitigen 
 
 ###### Art. 32 Übermittlung von Angaben zu inländischen Ersatzfahrzeugen
 
-Wer ein inländisches Ersatzfahrzeug nach Artikel 9 Absatz 4 VVV[^17] zur Verfügung stellt oder besitzt, muss dem BAZG vor jedem Einsatz des Fahrzeugs die folgenden Angaben übermitteln:
+Wer ein inländisches Ersatzfahrzeug nach Artikel 9 Absatz 4 VVV[^18] zur Verfügung stellt oder besitzt, muss dem BAZG vor jedem Einsatz des Fahrzeugs die folgenden Angaben übermitteln:
 
 - a. die Angaben nach Artikel 31 Absatz 1;
 - b. die Unternehmens-Identifikationsnummer (UID) der Nutzerin oder des Nutzers oder, wenn die Nutzerin oder der Nutzer über keine UID verfügt, die Geschäftspartner-Nummer des BAZG;
@@ -526,7 +492,7 @@ Kommt es zu einem Defekt oder Ausfall des fahrzeugseitigen Erfassungssystems (Ar
 
 ### 3. Abschnitt: Korrektur der Anmeldung
 
-###### [Bild]Art. 43
+###### Art. 43
 
 Die im Hinblick auf die Anmeldung erfassten Daten können bis zum Zeitpunkt, zu dem die Anmeldung verbindlich wird, korrigiert werden.
 
@@ -662,7 +628,7 @@ Das BAZG kann zur Deckung von Abgaben, Zinsen und Kosten, auch solche, die weder
 - a. die Bezahlung als gefährdet erscheint;
 - b. die abgabepflichtige Person mit der Zahlung der Abgabe und allfälliger Zinsen in Verzug ist.
 
-<sup>2</sup> In der Sicherstellungsverfügung sind der Rechtsgrund der Sicherstellung, der sicherzustellende Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben; sie gilt als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes vom 11. April 1889<sup>[^18]</sup> über Schuldbetreibung und Konkurs.
+<sup>2</sup> In der Sicherstellungsverfügung sind der Rechtsgrund der Sicherstellung, der sicherzustellende Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben; sie gilt als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes vom 11. April 1889<sup>[^19]</sup> über Schuldbetreibung und Konkurs.
 
 <sup>3</sup> Die Beschwerde gegen Sicherstellungsverfügungen richtet sich nach Artikel 23 SVAG. Sie hat keine aufschiebende Wirkung.
 
@@ -804,7 +770,7 @@ Das BAZG kann vom EETS-Anbieter Sicherheitsleistungen verlangen, wenn Zweifel an
 
 ###### Art. 67
 
-Für die Vergabe des Auftrags an den Anbieter nach Artikel 11*a* Absatz 1 SVAG ist das Bundesgesetz vom 21. Juni 2019[^19] über das öffentliche Beschaffungswesen anwendbar.
+Für die Vergabe des Auftrags an den Anbieter nach Artikel 11*a* Absatz 1 SVAG ist das Bundesgesetz vom 21. Juni 2019[^20] über das öffentliche Beschaffungswesen anwendbar.
 
 ## 6. Kapitel: Frist für die Übermittlung von Daten durch die NETS-Anbieter
 
@@ -884,7 +850,7 @@ Die Anmeldung muss folgende Angaben enthalten:
 
 <sup>1</sup> Die Anmeldung muss bis zum Ende des zweiten Quartals des auf die Abgabeperiode folgenden Jahres erfolgen.
 
-<sup>2</sup> Reicht die Fahrzeughalterin oder der Fahrzeughalter ein Gesuch um Rückerstattung der Mineralölsteuer nach Artikel 18 Absatz 1<sup>bis</sup> des Mineralölsteuergesetzes vom 21. Juni 1996[^20] fristgerecht ein, so gilt dieses Gesuch als Anmeldung.
+<sup>2</sup> Reicht die Fahrzeughalterin oder der Fahrzeughalter ein Gesuch um Rückerstattung der Mineralölsteuer nach Artikel 18 Absatz 1<sup>bis</sup> des Mineralölsteuergesetzes vom 21. Juni 1996[^21] fristgerecht ein, so gilt dieses Gesuch als Anmeldung.
 
 <sup>3</sup> Bleibt die Anmeldung aus, so erhebt das BAZG die Abgabe in der Höhe nach Artikel 3 für die ganze Periode.
 
@@ -963,7 +929,7 @@ Als Reinertrag gelten die laufenden Einnahmen aus der Abgabe abzüglich:
 - d. der Beiträge an die Durchführung von Schwerverkehrskontrollen durch die Kantone (Art. 99);
 - e. der Debitorenverluste.
 
-<sup>2</sup> Als laufende Einnahmen gelten die Bruttoeingänge aus der Abgabe abzüglich der Rückerstattungen der Abgabe sowie des Anteils des Fürstentum Liechtensteins nach Artikel 6 Absatz 2 des Vertrags vom 11. April 2000[^21] zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein betreffend die leistungsabhängige Schwerverkehrsabgabe im Fürstentum Liechtenstein.
+<sup>2</sup> Als laufende Einnahmen gelten die Bruttoeingänge aus der Abgabe abzüglich der Rückerstattungen der Abgabe sowie des Anteils des Fürstentum Liechtensteins nach Artikel 6 Absatz 2 des Vertrags vom 11. April 2000[^22] zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein betreffend die leistungsabhängige Schwerverkehrsabgabe im Fürstentum Liechtenstein.
 
 ###### Art. 85 Verteilung des Anteils der Kantone am Reinertrag
 
@@ -992,7 +958,7 @@ Als Reinertrag gelten die laufenden Einnahmen aus der Abgabe abzüglich:
 Massgebend für die Strassenlängen sind die neuesten Angaben über:
 
 - a. die Nationalstrassen nach den Erhebungen des Bundesamtes für Statistik;
-- b. das Hauptstrassennetz nach Anhang 2 der Verordnung vom 7. November 2007[^22] über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassenverkehr zweckgebundener Mittel (MinVV);
+- b. das Hauptstrassennetz nach Anhang 2 der Verordnung vom 7. November 2007[^23] über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassenverkehr zweckgebundener Mittel (MinVV);
 - c. die Kantonsstrassen, abzüglich Hauptstrassen, und die übrigen für den Motorfahrzeugverkehr geöffneten Strassen nach den Erhebungen des Bundesamtes für Statistik.
 
 <sup>3</sup> Bezüglich der Strassenlasten gilt Artikel 30 MinVV.
@@ -1161,7 +1127,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 5 geregelt.
 
 ###### Art. 102 Geräte zur Ermittlung der Fahrleistung
 
-<sup>1</sup> Das BAZG kann Erfassungsgeräte zur Ermittlung der Fahrleistung nach Artikel 15 der Schwerverkehrsabgabeverordnung vom 6. März 2000[^23] (bisherige SVAV) bis zur Ausserbetriebnahme der Infrastruktur für den Einbau dieser Geräte, längstens jedoch bis zum 31. Dezember 2024, abgeben.
+<sup>1</sup> Das BAZG kann Erfassungsgeräte zur Ermittlung der Fahrleistung nach Artikel 15 der Schwerverkehrsabgabeverordnung vom 6. März 2000[^24] (bisherige SVAV) bis zur Ausserbetriebnahme der Infrastruktur für den Einbau dieser Geräte, längstens jedoch bis zum 31. Dezember 2024, abgeben.
 
 <sup>2</sup> Erfassungsgeräte zur Ermittlung der Fahrleistung, die das BAZG gestützt auf die bisherige SVAV abgibt, dürfen noch bis zum Einsatz eines fahrzeugseitigen Erfassungssystems eines NETS- oder EETS-Anbieters, längstens jedoch bis zum 31. Dezember 2025, für die Ermittlung der gefahrenen Kilometer verwendet werden. Danach müssen sie dem BAZG auf Verlangen zurückgegeben werden.
 
@@ -1181,16 +1147,14 @@ Bewilligungen, mit denen des BAZG vor Inkrafttreten dieser Verordnung gestützt 
 
 ###### Art. 106 Bewilligungen für Befreiung von der Pflicht zur Entrichtung der Abgabe
 
-<sup>[Bild]</sup>
-
 Bewilligungen, mit denen das BAZG vor Inkrafttreten dieser Verordnung Fahrzeuge von der Abgabepflicht ausgenommen hat (Art. 3 Abs. 2 bisherige SVAV), sind längstens gültig bis zum:
 
 - a. 31. Dezember 2025 für die leistungsabhängig erhobene Abgabe
 - b. 31. Dezember 2026 für die pauschal erhobene Abgabe.
 
-###### Art. 107 Rückerstattung der Abgabe für Fahrten im Vor- und Nachlauf des UKV
+###### Art. 107[^25] Rückerstattung der Abgabe für Fahrten im Vor- und Nachlauf des UKV
 
-Für Motorfahrzeuge, die mit einem vom BAZG gestützt auf die bisherige SVAV abgegebenen Erfassungsgerät ausgerüstet sind und mit denen Fahrten im Vor- und Nachlauf des UKV ausgeführt werden, richtet sich das Rückerstattungsverfahren nach neuem Recht, sofern die gesuchstellende Person Halterin oder Halter von mindestens einem Motorfahrzeug ist, das mit einem fahrzeugseitigen Erfassungssystem nach neuem Recht ausgerüstet ist.
+Für die Rückerstattung der Abgabe für Fahrten im Vor- und Nachlauf des UKV, welche im Jahr 2025 durchgeführt worden sind, gelten die Bestimmungen nach bisherigem Recht.
 
 ###### Art. 108 Rückerstattung der für zehn frei wählbare Tage pauschal erhobenen Abgabe
 
@@ -1219,7 +1183,7 @@ Anhang 1
 
 # Abgabekategorien
 
-Die vollständigen Titel und Fundstellen der Rechtsvorschriften der EU, die in Kraft sind, sowie die Titel der UNECE-Reglemente und ihre Ergänzungen sind in Anhang 2 VTS[^24] aufgelistet.
+Die vollständigen Titel und Fundstellen der Rechtsvorschriften der EU, die in Kraft sind, sowie die Titel der UNECE-Reglemente und ihre Ergänzungen sind in Anhang 2 VTS[^26] aufgelistet.
 
 Die Stelle, bei der die UNECE-Reglemente eingesehen und bezogen werden können, ist in Artikel 3*a* Absatz 2 VTS genannt.
 
@@ -1392,7 +1356,7 @@ Anhang 3
 |  | Strassenlänge (20 %) |  |  |  |  | Strassenlasten (15 %) |  | Bevölkerung (60 %) |  | Motorfahrzeugsteuerbelastung (5 %) |  |  |  | Kantonsanteil <br>gemäss Masszahlen total (76,5 %) |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Kanton | National- und Hauptstrassen in km | Kantonsanteil in 1000 Fr. | Kantons- und <br>Gemeindestrassen in km | Kantonsanteil in 1000 Fr. | Total Kantonsanteil in 1000 Fr. | Strassenausgaben netto in 1000 Fr. | Kantonsanteil in 1000 Fr. | Mittlere Wohnbevölkerung | Kantonsanteil in 1000 Fr. | Bestand Motorfahrzeuge und Anhänger | Motorfahrzeugsteuer in 1000 Fr. | Motorfahrzeug-Steuerbelastungsindex | Masszahl Bestand <br>Belastung | Kantonsanteil in 1000 Fr. | in 1000 Fr. |
-| ZH[^25] | 245.21 | 452[^26] | 8138.10 | 779[^27] | 1231[^28] | 2 826 939 | 1856[^29] | 1 545 171 | 8209[^30] | 1 029 419 | 334 571 | 95.31[^31] | 98 114 596[^32] | 554[^33] | 11 850[^34] |
+| ZH[^27] | 245.21 | 452[^28] | 8138.10 | 779[^29] | 1231[^30] | 2 826 939 | 1856[^31] | 1 545 171 | 8209[^32] | 1 029 419 | 334 571 | 95.31[^33] | 98 114 596[^34] | 554[^35] | 11 850[^36] |
 | Total aller Kantone | 4151 | 7650 | 79 963 | 7650 | 17 000 | 17 481 938 | 11 475 | 8 639 331 | 45 900 | 6 771 267 | 2 308 452 | 100 | 676 965 286 | 3825 | 76 500 |
 | Datenquelle: | National-, Kantons- und Gemeindestrassen: Bundesamt für Statistik (BFS) Hauptstrassen: Bundesamt für Strassen (ASTRA) | Netzfertigstellung, Bundesbeiträge für Hauptstrassen und Kantone ohne Nationalstrasse: ASTRA Kantonsausgaben für Kantons- und Gemeindestrassen: BFS Lärmschutz: Bundesamt für Umwelt | BFS | BFS |  |  |  |  |  |  |  |  |  |  |  |
 
@@ -1443,15 +1407,15 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Schwerverkehrsabgabeverordnung vom 6. März 2000[^35]
-- 2. Verordnung vom 1. September 2000[^36] über die Rückerstattung der Schwerverkehrsabgabe für Transporte im Vor- und Nachlauf des unbegleiteten kombinierten Verkehrs
-- 3. Verordnung vom 16. Oktober 2000[^37] über die Rückerstattung der Schwerverkehrsabgabe für Rohholztransporte
+- 1. Schwerverkehrsabgabeverordnung vom 6. März 2000[^37]
+- 2. Verordnung vom 1. September 2000[^38] über die Rückerstattung der Schwerverkehrsabgabe für Transporte im Vor- und Nachlauf des unbegleiteten kombinierten Verkehrs
+- 3. Verordnung vom 16. Oktober 2000[^39] über die Rückerstattung der Schwerverkehrsabgabe für Rohholztransporte
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^38]
+…[^40]
 
 [^1]: SR 641.81
 [^2]: SR 631.0
@@ -1469,25 +1433,27 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^14]: Fassung gemäss Ziff. I der V vom 20. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 522).
 [^15]: SR 741.41
 [^16]: SR 741.412
-[^17]: SR 741.31
-[^18]: SR 281.1
-[^19]: SR 172.056.1
-[^20]: SR 641.61
-[^21]: SR 0.641.851.41
-[^22]: SR 725.116.21
-[^23]: [AS 2000 1170; 2004 4525; 2007 4695, 5011, 5987 Art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 Anhang Ziff. II 2, 3275; 2017 2649 Ziff. II, 6789; 2018 1521; 2019 237; 2021 55, 589; 2023 803]
-[^24]: SR 741.41
-[^25]: Beispiel anhand der Daten für den Kanton Zürich für das Jahr 2022.
-[^26]: Total Kantonsanteil in 1000 Fr. dividiert durch Total Km der National- und Hauptstrassen multipliziert mit Km der National- und Hauptstrassen auf Kantonsgebiet.
-[^27]: Total Kantonsanteil in 1000 Fr. dividiert durch Total Km der Kantons- und Gemeindestrassen multipliziert mit Km der Kantons- und Gemeindestrassen auf Kantonsgebiet.
-[^28]: Kantonsanteil des Kantons in 1000 Fr. (National- und Hauptstrasse) addiert mit Kantonsanteil des Kantons in 1000 Fr (Kantons- und Gemeindestrassen).
-[^29]: Total Kantonsanteil in 1000 Fr. dividiert durch Total Strassenausgaben in 1000 Fr. multipliziert mit Strassenausgaben des Kantons in 1000 Fr.
-[^30]: Total Kantonsanteil in 1000 Fr. dividiert durch Total der mittleren Wohnbevölkerung multipliziert mit der mittleren Wohnbevölkerung des Kantons.
-[^31]: (Motorfahrzeugsteuer des Kantons multipliziert mit 1000 dividiert durch Bestand Motorfahrzeuge und Anhänger des Kantons) dividiert durch (Total Motorfahrzeugsteuern multipliziert mit 1000 dividiert durch Total Bestand Motorfahrzeuge und Anhänger) multipliziert mit 100.
-[^32]: Bestand Motorfahrzeuge und Anhänger des Kantons multipliziert mit Motorfahrzeug Belastungsindex des Kantons.
-[^33]: Total Kantonsanteil in 1000 Fr. dividiert durch Total Masszahl Bestand Belastung multipliziert mit Masszahl Bestand Belastung des Kantons.
-[^34]: Total Kantonsanteil des Kantons in 1000 Fr.
-[^35]: [AS 2000 1170; 2004 4525; 2007 4695, 5011, 5987 Art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 Anhang Ziff. II 2, 3275; 2017 2649 Ziff. II, 6789; 2018 1521; 2019 237; 2021 55, 589; 2023 803]
-[^36]: [AS 2000 2621]
-[^37]: [AS 2000 2739]
-[^38]: Die Änderungen können unter AS 2024 150 konsultiert werden.
+[^17]: Aufgehoben durch Anhang Ziff. II 2 der Gütertransportverordnung vom 19. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 776).
+[^18]: SR 741.31
+[^19]: SR 281.1
+[^20]: SR 172.056.1
+[^21]: SR 641.61
+[^22]: SR 0.641.851.41
+[^23]: SR 725.116.21
+[^24]: [AS 2000 1170; 2004 4525; 2007 4695, 5011, 5987 Art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 Anhang Ziff. II 2, 3275; 2017 2649 Ziff. II, 6789; 2018 1521; 2019 237; 2021 55, 589; 2023 803]
+[^25]: Fassung gemäss Anhang Ziff. II 2 der Gütertransportverordnung vom 19. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 776).
+[^26]: SR 741.41
+[^27]: Beispiel anhand der Daten für den Kanton Zürich für das Jahr 2022.
+[^28]: Total Kantonsanteil in 1000 Fr. dividiert durch Total Km der National- und Hauptstrassen multipliziert mit Km der National- und Hauptstrassen auf Kantonsgebiet.
+[^29]: Total Kantonsanteil in 1000 Fr. dividiert durch Total Km der Kantons- und Gemeindestrassen multipliziert mit Km der Kantons- und Gemeindestrassen auf Kantonsgebiet.
+[^30]: Kantonsanteil des Kantons in 1000 Fr. (National- und Hauptstrasse) addiert mit Kantonsanteil des Kantons in 1000 Fr (Kantons- und Gemeindestrassen).
+[^31]: Total Kantonsanteil in 1000 Fr. dividiert durch Total Strassenausgaben in 1000 Fr. multipliziert mit Strassenausgaben des Kantons in 1000 Fr.
+[^32]: Total Kantonsanteil in 1000 Fr. dividiert durch Total der mittleren Wohnbevölkerung multipliziert mit der mittleren Wohnbevölkerung des Kantons.
+[^33]: (Motorfahrzeugsteuer des Kantons multipliziert mit 1000 dividiert durch Bestand Motorfahrzeuge und Anhänger des Kantons) dividiert durch (Total Motorfahrzeugsteuern multipliziert mit 1000 dividiert durch Total Bestand Motorfahrzeuge und Anhänger) multipliziert mit 100.
+[^34]: Bestand Motorfahrzeuge und Anhänger des Kantons multipliziert mit Motorfahrzeug Belastungsindex des Kantons.
+[^35]: Total Kantonsanteil in 1000 Fr. dividiert durch Total Masszahl Bestand Belastung multipliziert mit Masszahl Bestand Belastung des Kantons.
+[^36]: Total Kantonsanteil des Kantons in 1000 Fr.
+[^37]: [AS 2000 1170; 2004 4525; 2007 4695, 5011, 5987 Art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 Anhang Ziff. II 2, 3275; 2017 2649 Ziff. II, 6789; 2018 1521; 2019 237; 2021 55, 589; 2023 803]
+[^38]: [AS 2000 2621]
+[^39]: [AS 2000 2739]
+[^40]: Die Änderungen können unter AS 2024 150 konsultiert werden.

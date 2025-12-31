@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/150"
 title: "Ordonnance du 27 mars 2024 concernant la redevance sur le trafic des poids lourds (ORPL)"
 short: "ORPL"
 lang: "fr"
-version: "2025-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/150/20251001/fr/xml/fedlex-data-admin-ch-eli-cc-2024-150-20251001-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/150/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-150-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>concernant la redevance sur le trafic des poids lourds
 
 (ORPL)
 
-du 27 mars 2024 (État le 1<sup>er</sup> octobre 2025)
+du 27 mars 2024 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -227,43 +227,9 @@ La période de remboursement pour les véhicules qui ne transportent pas exclusi
 
 <sup>2</sup> Tous les documents et justificatifs essentiels pour le remboursement doivent être conservés durant cinq ans et présentés à l’OFDF sur demande.
 
-### Section 3 Courses effectuées en transport combiné non accompagné (art. 4, al. 3, LRPL)
+### Section 3 …
 
-###### Art. 15 Remboursement pour les véhicules affectés au transport combiné non accompagné
-
-<sup>1</sup> Les détenteurs de véhicules soumis à la redevance à l’aide desquels sont effectuées des courses en transport combiné non accompagné (TCNA) bénéficient sur demande d’un remboursement pour les parcours initiaux ou terminaux du TCNA.
-
-<sup>2</sup> Le montant suivant est remboursé par unité de chargement et par semi-remorque transbordée de la route au trafic ferroviaire ou fluvial, ou du trafic ferroviaire ou fluvial à la route:
-
-|  | Francs |
-|---|---|
-| a. pour les unités de chargement ou semi-remorques d’une longueur de 4,8 à 5,5 m | 15 |
-| b. pour les unités de chargement ou semi-remorques d’une longueur de plus de 5,5 à 6,1 m | 22 |
-| c. pour les unités de chargement ou semi-remorques d’une longueur supérieure à 6,1 m | 33 |
-
-###### Art. 16 Parcours initiaux ou terminaux du TCNA
-
-Est considéré comme parcours initial et terminal du TCNA le parcours que des véhicules routiers chargés d’unités de chargement ou tractant des semi-remorques effectuent entre le lieu de chargement ou de déchargement et une gare de transbordement ou un port rhénan.
-
-###### Art. 17 Interdiction du changement de contenant
-
-La marchandise transportée ne doit pas changer d’unité de chargement ou de semi-remorque lors du passage d’un mode de transport à l’autre.
-
-###### Art. 18 Demande de remboursement et déduction du montant du remboursement
-
-<sup>1</sup> La demande de remboursement doit être présentée à l’OFDF dans un délai d’une année à compter de l’expiration du mois civil au cours duquel la course a eu lieu.
-
-<sup>2</sup> Elle doit indiquer le nombre d’unités de chargement et de semi-remorques, ventilé selon les catégories visées à l’art. 15, al. 2.
-
-<sup>3</sup> Elle doit comprendre tous les parcours initiaux et terminaux du TCNA de tous les véhicules du détenteur au cours d’un mois civil.
-
-<sup>4</sup> L’OFDF peut déduire le montant du remboursement de la redevance due.
-
-###### Art. 19 Preuve
-
-<sup>1</sup> Pour chaque parcours initial et terminal du TCNA pour lequel un remboursement est demandé, le requérant doit présenter une preuve à l’OFDF sur demande. Ce dernier peut exiger des informations et des documents supplémentaires.
-
-<sup>2</sup> Tous les documents et justificatifs essentiels pour le remboursement doivent être conservés durant cinq ans et présentés à l’OFDF sur demande.
+###### Art. 15 à 19[^17]
 
 # Titre 2 Perception de la redevance liée aux prestations
 
@@ -390,7 +356,7 @@ Les détenteurs de véhicules à moteur étrangers équipés d’un système d�
 
 ###### Art. 32 Transmission d’informations sur les véhicules de remplacement suisses
 
-Quiconque met à disposition ou possède un véhicule de remplacement suisse au sens de l’art. 9, al. 4, OAV[^17] doit transmettre à l’OFDF les informations suivantes avant chaque utilisation du véhicule:
+Quiconque met à disposition ou possède un véhicule de remplacement suisse au sens de l’art. 9, al. 4, OAV[^18] doit transmettre à l’OFDF les informations suivantes avant chaque utilisation du véhicule:
 
 - a. les données visées à l’art. 31, al. 1;
 - b. le numéro d’identification des entreprises (IDE) de l’utilisateur ou le numéro de partenaire commercial de l’OFDF si l’utilisateur ne dispose pas d’un IDE;
@@ -526,7 +492,7 @@ En cas de défectuosité ou de panne du système de saisie embarqué (art. 28), 
 
 ### Section 3 Correction de la déclaration
 
-###### [Bild]Art. 43
+###### Art. 43
 
 Les données saisies pour la déclaration peuvent être corrigées jusqu’au moment où la déclaration devient contraignante.
 
@@ -662,7 +628,7 @@ L’OFDF peut exiger une garantie pour couvrir les redevances, les intérêts et
 - a. le paiement semble compromis;
 - b. l’assujetti est en retard de paiement pour ce qui est de la redevance et d’éventuels intérêts.
 
-<sup>2</sup> La décision relative à la fourniture d’une sûreté doit indiquer la cause de cette mesure, le montant à garantir et l’office qui accepte les sûretés; elle est réputée ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^18].
+<sup>2</sup> La décision relative à la fourniture d’une sûreté doit indiquer la cause de cette mesure, le montant à garantir et l’office qui accepte les sûretés; elle est réputée ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^19].
 
 <sup>3</sup> Le recours contre des décisions relatives à la fourniture d’une sûreté est régi par l’art. 23 LRPL. Le recours n’a pas d’effet suspensif.
 
@@ -804,7 +770,7 @@ L’OFDF peut exiger du prestataire du SET qu’il fournisse des sûretés si de
 
 ###### Art. 67
 
-Pour l’adjudication du mandat au prestataire visé à l’art. 11*a*, al. 1, LRPL, c’est la loi fédérale du 21 juin 2019 sur les marchés publics[^19] qui s’applique.
+Pour l’adjudication du mandat au prestataire visé à l’art. 11*a*, al. 1, LRPL, c’est la loi fédérale du 21 juin 2019 sur les marchés publics[^20] qui s’applique.
 
 ## Chapitre 6 <br>Délai de transmission des données par les prestataires du NETS
 
@@ -884,7 +850,7 @@ La déclaration comprend les données suivantes:
 
 <sup>1</sup> La déclaration doit être remise avant la fin du deuxième trimestre de l’année suivant la période fiscale.
 
-<sup>2</sup> Si le détenteur dépose dans les délais une demande de remboursement de l’impôt sur les huiles minérales en vertu de l’art. 18, al. 1<sup>bis</sup>, de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^20], cette demande est considérée comme une déclaration.
+<sup>2</sup> Si le détenteur dépose dans les délais une demande de remboursement de l’impôt sur les huiles minérales en vertu de l’art. 18, al. 1<sup>bis</sup>, de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^21], cette demande est considérée comme une déclaration.
 
 <sup>3</sup> Si la déclaration fait défaut, l’OFDF perçoit la redevance selon l’art. 3 pour la période entière.
 
@@ -963,7 +929,7 @@ Par produit net, on entend les recettes courantes provenant de la perception de 
 - d. les contributions aux contrôles des poids lourds par les cantons (art. 99);
 - e. les pertes sur débiteurs.
 
-<sup>2</sup> Par recettes courantes, on entend les rentrées brutes provenant de la perception de la redevance moins les remboursements de la redevance ainsi que la part de la Principauté de Liechtenstein visée à l’art. 6, al. 2, du Traité du 11 avril 2000 entre la Confédération suisse et la Principauté de Liechtenstein relatif à la redevance sur le trafic des poids lourds liée aux prestations dans la Principauté de Liechtenstein[^21].
+<sup>2</sup> Par recettes courantes, on entend les rentrées brutes provenant de la perception de la redevance moins les remboursements de la redevance ainsi que la part de la Principauté de Liechtenstein visée à l’art. 6, al. 2, du Traité du 11 avril 2000 entre la Confédération suisse et la Principauté de Liechtenstein relatif à la redevance sur le trafic des poids lourds liée aux prestations dans la Principauté de Liechtenstein[^22].
 
 ###### Art. 85 Répartition de la part du produit net destinée aux cantons
 
@@ -992,7 +958,7 @@ La part de 76,5 % de la part des cantons est répartie entre les cantons comme s
 Sont déterminants pour établir la longueur des routes les chiffres les plus récents concernant:
 
 - a. les routes nationales selon les relevés de l’Office fédéral de la statistique;
-- b. le réseau des routes principales selon l’annexe 2 de l’ordonnance du 7 novembre 2007 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière (OUMin)[^22];
+- b. le réseau des routes principales selon l’annexe 2 de l’ordonnance du 7 novembre 2007 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière (OUMin)[^23];
 - c. les routes cantonales, sans les routes principales et les autres routes ouvertes au trafic motorisé selon les relevés de l’Office fédéral de la statistique.
 
 <sup>3</sup> L’art. 30 OUMin s’applique aux charges routières.
@@ -1161,7 +1127,7 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 ###### Art. 102 Appareils servant à établir les kilomètres parcourus
 
-<sup>1</sup> L’OFDF peut délivrer des appareils de saisie servant à établir les kilomètres parcourus en vertu de l’art. 15 de l’ordonnance du 6 mars 2000 relative à une redevance sur le trafic des poids lourds[^23] (ancienne ORPL) jusqu’à la mise hors service de l’infrastructure nécessaire à l’installation de ces appareils, mais au plus tard jusqu’au 31 décembre 2024.
+<sup>1</sup> L’OFDF peut délivrer des appareils de saisie servant à établir les kilomètres parcourus en vertu de l’art. 15 de l’ordonnance du 6 mars 2000 relative à une redevance sur le trafic des poids lourds[^24] (ancienne ORPL) jusqu’à la mise hors service de l’infrastructure nécessaire à l’installation de ces appareils, mais au plus tard jusqu’au 31 décembre 2024.
 
 <sup>2</sup> Les appareils de saisie servant à établir les kilomètres parcourus qui sont délivrés par l’OFDF sur la base de l’ancienne ORPL peuvent encore être utilisés pour établir les kilomètres parcourus jusqu’à la mise en place d’un système de saisie embarqué d’un prestataire du NETS ou du SET, mais au plus tard jusqu’au 31 décembre 2025. Ces appareils doivent ensuite être restitués à l’OFDF à sa demande.
 
@@ -1181,16 +1147,14 @@ Les autorisations par lesquelles l’OFDF, avant l’entrée en vigueur de la pr
 
 ###### Art. 106 Autorisations de déroger à l’obligation de payer la redevance
 
-<sup>[Bild]</sup>
-
 Les autorisations par lesquelles l’OFDF, avant l’entrée en vigueur de la présente ordonnance, a exempté des véhicules de l’assujettissement à la redevance (art. 3, al. 2, de l’ancienne ORPL) sont valables au plus tard jusqu’au:
 
 - a. 31 décembre 2025 pour la redevance liée aux prestations;
 - b. 31 décembre 2026 pour la redevance forfaitaire.
 
-###### Art. 107 Remboursement de la redevance pour les parcours initiaux et terminaux du TCNA
+###### Art. 107[^25] Remboursement de la redevance pour les parcours initiaux et terminaux du TCNA
 
-Pour les véhicules à moteur équipés d’un appareil de saisie remis par l’OFDF en vertu de l’ancienne ORPL et avec lesquels sont effectués des parcours initiaux et terminaux du TCNA, la procédure de remboursement est régie par le nouveau droit, pour autant que le requérant soit détenteur d’au moins un véhicule à moteur équipé d’un système de saisie embarqué conforme au nouveau droit.
+Les dispositions de l’ancien droit s’appliquent au remboursement de la redevance pour les parcours initiaux et terminaux du TCNA effectués en 2025.
 
 ###### Art. 108 Remboursement de la redevance forfaitaire pour dix jours librement choisis
 
@@ -1219,7 +1183,7 @@ Annexe 1
 
 # Catégories de redevances
 
-Les titres complets et les références du droit de l’UE ainsi que les titres des règlements UNECE et leurs compléments sont mentionnés à l’annexe 2 OETV[^24].
+Les titres complets et les références du droit de l’UE ainsi que les titres des règlements UNECE et leurs compléments sont mentionnés à l’annexe 2 OETV[^26].
 
 Le service où peuvent être consultés et obtenus les règlements de l’UNECE est mentionné à l’art. 3*a*, al. 2, OETV.
 
@@ -1392,7 +1356,7 @@ Annexe 3
 |  | Longueur des routes (20 %) |  |  |  |  | Charges routières (15 %) |  | Population (60 %) |  | Imposition des véhicules à moteur (5 %) |  |  |  | Quote-part cantonale totale selon coefficient (76,5 %) |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Canton | Routes nationales et principales en km | Quote-part du canton en 1000 fr. | Routes cantonales et communales en km | Quote-part du canton en 1000 fr. | Quote-part totale du canton en 1000 fr. | Dépenses routières nettes en 1000 fr. | Quote-part du canton en 1000 fr. | Population résidente moyenne | Quote-part du canton en 1000 fr. | Nombre de véhicules à moteur et de remorques | Impôts sur les vhc. à moteur en 1000 fr. | Indice charge fiscale impôt sur véhicules à moteur | Rapport flotte/charges | Quote-part du canton en 1000 fr. | en 1000 fr. |
-| ZH[^25] | 245.21 | 452[^26] | 8138.1 | 779[^27] | 1231[^28] | 2 826 939 | 1856[^29] | 1 545 171 | 8209[^30] | 1 029 419 | 334 571 | 95.31[^31] | 98 114 596[^32] | 554[^33] | 11 850[^34] |
+| ZH[^27] | 245.21 | 452[^28] | 8138.1 | 779[^29] | 1231[^30] | 2 826 939 | 1856[^31] | 1 545 171 | 8209[^32] | 1 029 419 | 334 571 | 95.31[^33] | 98 114 596[^34] | 554[^35] | 11 850[^36] |
 | Total de tous les cantons | 4 151 | 7650 | 79 963 | 7650 | 17 000 | 17 481 938 | 11 475 | 8 639 331 | 45 900 | 6 771 267 | 2 308 452 | 100 | 676 965 286 | 3825 | 76 500 |
 | Source de données: | Routes nationales, cantonales et communales: Office fédéral de la statistique (OFS) Routes principales: Office fédéral des routes (OFROU) | Achèvement du réseau, contributions fédérales pour les routes principales et les cantons sans route nationale: OFROU. Dépenses cantonales pour les routes cantonales et communales: OFS. Protection contre le bruit: OFEV | OFS | OFS |  |  |  |  |  |  |  |  |  |  |  |
 
@@ -1443,15 +1407,15 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 6 mars 2000 relative à une redevance sur le trafic des poids lourds[^35];
-- 2. l’ordonnance du 1<sup>er</sup> septembre 2000 sur le remboursement de la redevance sur le trafic des poids lourds pour les transports effectués sur les parcours initiaux et terminaux du trafic combiné non accompagné[^36];
-- 3. l’ordonnance du 16 octobre 2000 sur le remboursement de la redevance sur le trafic des poids lourds pour les transports de bois brut[^37].
+- 1. l’ordonnance du 6 mars 2000 relative à une redevance sur le trafic des poids lourds[^37];
+- 2. l’ordonnance du 1<sup>er</sup> septembre 2000 sur le remboursement de la redevance sur le trafic des poids lourds pour les transports effectués sur les parcours initiaux et terminaux du trafic combiné non accompagné[^38];
+- 3. l’ordonnance du 16 octobre 2000 sur le remboursement de la redevance sur le trafic des poids lourds pour les transports de bois brut[^39].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^38]
+…[^40]
 
 [^1]: RS 641.81
 [^2]: RS 631.0
@@ -1469,25 +1433,27 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^14]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 522).
 [^15]: RS 741.41
 [^16]: RS 741.412
-[^17]: RS 741.31
-[^18]: RS 281.1
-[^19]: RS 172.056.1
-[^20]: RS 641.61
-[^21]: RS 0.641.851.41
-[^22]: RS 725.116.21
-[^23]: [RO 2000 1170; 2004 4525; 2007 4695, 5011, 5987 art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 annexe ch. II 2, 3275; 2017 2649 ch. II, 6789; 2018 1521; 2019 237; 2021 55, 589; 2023 803]
-[^24]: RS 741.41
-[^25]: Exemple basé sur les données du canton de Zurich pour l’année 2022.
-[^26]: Quote-part totale du canton en 1000 fr. divisée par le nombre total de km de routes nationales et principales, multiplié par le nombre de km de routes nationales et principales sur le territoire cantonal.
-[^27]: Quote-part totale du canton en 1000 fr. divisée par le nombre total de km de routes nationales et communales, multiplié par le nombre de km de routes nationales et communales sur le territoire cantonal.
-[^28]: Quote-part du canton en 1000 fr. (routes nationales et principales) additionnée à la quote-part du canton en 1000 fr. (routes cantonales et communales).
-[^29]: Quote-part totale du canton en 1000 fr. divisée par les dépenses routières totales en 1000 fr., multiplié par les dépenses routières du canton en 1000 fr.
-[^30]: Quote-part totale du canton en 1000 fr. divisée par la population moyenne totale, multiplié par la population moyenne du canton.
-[^31]: (Impôts sur les véhicules à moteur du canton multiplié par 1000, divisé par le nombre de véhicules à moteur et de remorques du canton) divisé par (total des impôts sur les véhicules à moteur multiplié par 1000, divisé par le nombre total de véhicules à moteur et de remorques), multiplié par 100.
-[^32]: Nombre de véhicules à moteur et de remorques du canton multiplié par l’indice de charge des véhicules à moteur du canton.
-[^33]: Quote-part totale du canton en 1000 fr. divisée par le total des rapports flotte/charges, multiplié par le rapport flotte/charges du canton.
-[^34]: Quote-part totale des cantons en 1000 fr.
-[^35]: [RO 2000 1170; 2004 4525; 2007 4695, 5011, 5987 art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 annexe ch. II 2, 3275; 2017 2649 ch. II, 6789; 2018 1521; 2019 237; 2021 55, 589, 623; 2023 803]
-[^36]: [RO 2000 2621]
-[^37]: [RO 2000 2739]
-[^38]: Les mod. peuvent être consultées au RO 2024 150.
+[^17]: Abrogés par l’annexe ch. II 2 de l’O du 19 nov. 2025 sur le transport de marchandises, avec effet au 1er janv. 2026 (RO 2025 776).
+[^18]: RS 741.31
+[^19]: RS 281.1
+[^20]: RS 172.056.1
+[^21]: RS 641.61
+[^22]: RS 0.641.851.41
+[^23]: RS 725.116.21
+[^24]: [RO 2000 1170; 2004 4525; 2007 4695, 5011, 5987 art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 annexe ch. II 2, 3275; 2017 2649 ch. II, 6789; 2018 1521; 2019 237; 2021 55, 589; 2023 803]
+[^25]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 19 nov. 2025 sur le transport de marchandises, en vigueur depuis le 1er janv. 2026 (RO 2025 776).
+[^26]: RS 741.41
+[^27]: Exemple basé sur les données du canton de Zurich pour l’année 2022.
+[^28]: Quote-part totale du canton en 1000 fr. divisée par le nombre total de km de routes nationales et principales, multiplié par le nombre de km de routes nationales et principales sur le territoire cantonal.
+[^29]: Quote-part totale du canton en 1000 fr. divisée par le nombre total de km de routes nationales et communales, multiplié par le nombre de km de routes nationales et communales sur le territoire cantonal.
+[^30]: Quote-part du canton en 1000 fr. (routes nationales et principales) additionnée à la quote-part du canton en 1000 fr. (routes cantonales et communales).
+[^31]: Quote-part totale du canton en 1000 fr. divisée par les dépenses routières totales en 1000 fr., multiplié par les dépenses routières du canton en 1000 fr.
+[^32]: Quote-part totale du canton en 1000 fr. divisée par la population moyenne totale, multiplié par la population moyenne du canton.
+[^33]: (Impôts sur les véhicules à moteur du canton multiplié par 1000, divisé par le nombre de véhicules à moteur et de remorques du canton) divisé par (total des impôts sur les véhicules à moteur multiplié par 1000, divisé par le nombre total de véhicules à moteur et de remorques), multiplié par 100.
+[^34]: Nombre de véhicules à moteur et de remorques du canton multiplié par l’indice de charge des véhicules à moteur du canton.
+[^35]: Quote-part totale du canton en 1000 fr. divisée par le total des rapports flotte/charges, multiplié par le rapport flotte/charges du canton.
+[^36]: Quote-part totale des cantons en 1000 fr.
+[^37]: [RO 2000 1170; 2004 4525; 2007 4695, 5011, 5987 art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 annexe ch. II 2, 3275; 2017 2649 ch. II, 6789; 2018 1521; 2019 237; 2021 55, 589, 623; 2023 803]
+[^38]: [RO 2000 2621]
+[^39]: [RO 2000 2739]
+[^40]: Les mod. peuvent être consultées au RO 2024 150.
