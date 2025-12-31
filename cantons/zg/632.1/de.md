@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "632.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/632.1/versions/2510/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/632.1/versions/2956/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20298"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuergesetz
 
-Vom 25. Mai 2000 (Stand 1. Januar 2024)
+Vom 25. Mai 2000 (Stand 1. Januar 2026)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -40,6 +40,8 @@ beschliesst:
 <sup>2</sup> Der gesetzliche Steuerfuss für die Kantonssteuer beträgt 82 Prozent der einfachen Steuer. Der Kantonsrat kann den gesetzlichen Steuerfuss jeweils für ein Budgetjahr erhöhen oder herabsetzen. Ein solcher Beschluss bedarf der einmaligen Beratung. Er unterliegt dem fakultativen Referendum. Bei Ablehnung eines solchen Beschlusses durch das Volk gilt für das betreffende Budgetjahr der Steuerfuss des Vorjahres.
 
 <sup>2a</sup> In Abweichung von Abs. 2 beträgt der Steuerfuss für die Steuerjahre 2021 bis 2023 80 Prozent der einfachen Steuer. \*
+
+<sup>2b</sup> In Abweichung von Abs. 2 beträgt der Steuerfuss für die Steuerjahre 2026 bis 2029 78 Prozent der einfachen Steuer. \*
 
 <sup>3</sup> … \*
 
@@ -461,7 +463,7 @@ beschliesst:
 
 ###### § 30 Allgemeine Abzüge – unabhängig von der Einkommenshöhe
 
-<sup>1</sup> Von den Einkünften werden abgezogen \*
+<sup>1</sup> Von den Einkünften werden abgezogen: \*
 
 - a) \* die privaten Schuldzinsen im Umfang des nach §§ 19, 19<sup>bis</sup> und 20 steuerbaren Vermögensertrages und weiterer 50’000 Franken;
 - b) die dauernden Lasten sowie 40 Prozent der bezahlten Leibrenten;
@@ -469,7 +471,7 @@ beschliesst:
 - d) \* die gemäss Gesetz, Statut oder Reglement geleisteten Einlagen, Prämien und Beiträge an die Alters-, Hinterlassenen- und Invalidenversicherung und an Einrichtungen der beruflichen Vorsorge;
 - e) Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus anerkannten Formen der gebundenen Selbstvorsorge nach Massgabe der bundesrechtlichen Vorschriften über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge;
 - f) die Prämien und Beiträge für die Erwerbsersatzordnung, die Arbeitslosenversicherung und die obligatorische Unfallversicherung;
-- g) die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die nicht unter Bst. f fallende Unfallversicherung sowie die Zinsen von Sparkapitalien der steuerpflichtigen Person und der von ihr unterhaltenen Personen, bis zum Gesamtbetrag von: 6000 Franken für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben; 3000 Franken für die übrigen steuerpflichtigen Personen. Für steuerpflichtige Personen ohne Beiträge gemäss den Bst. d und e erhöhen sich diese Ansätze um die Hälfte. Diese Abzüge erhöhen sich um 1000 Franken für jedes Kind oder jede unterstützungsbedürftige Person, für welche die steuerpflichtige Person einen Abzug gemäss § 33 Abs. 1 geltend machen kann;
+- g) \* die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die nicht unter Bst. f fallende Unfallversicherung sowie die Zinsen von Sparkapitalien der steuerpflichtigen Person und der von ihr unterhaltenen Personen bis zum Gesamtbetrag von: 9200 Franken für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben; 4600 Franken für die übrigen steuerpflichtigen Personen. Für steuerpflichtige Personen ohne Beiträge gemäss den Bst. d und e erhöhen sich diese Ansätze um die Hälfte. Diese Abzüge erhöhen sich um 1600 Franken für jedes Kind oder jede unterstützungsbedürftige Person, für welche die steuerpflichtige Person einen Abzug gemäss § 33 Abs. 1 geltend machen kann;
 - h) bis zu 4000 Franken pro Jahr vom niedrigeren der beiden Erwerbseinkommen von in ungetrennter Ehe lebenden Eheleuten. Bei Mitarbeit des einen Eheteils im Beruf, Geschäft oder Gewerbe des andern Eheteils werden vom selbstständigen Erwerbseinkommen der Eheleute höchstens 4000 Franken nicht besteuert. Die beiden Abzüge können nicht gleichzeitig geltend gemacht werden;
 - i) \* die behinderungsbedingten Kosten der steuerpflichtigen Person oder der von ihr unterhaltenen Personen mit Behinderungen im Sinne des Behindertengleichstellungsgesetzes vom 13. Dezember 2002, soweit die steuerpflichtige Person die Kosten selber trägt;
 - k) \* die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von 20’000 Franken an politische Parteien, die
@@ -509,9 +511,9 @@ beschliesst:
 - 1a. \* Für die Steuerjahre 2021 bis 2023 betragen die Abzüge nach Ziff. 1 Bst. a Fr. 22 200.– und nach Ziff. 1 Bst. b Fr. 11 100.–.
 - 2. \* als Kinderabzug (Dieser Abzug erhöht sich ab der Steuerperiode, in der das Kind das 15. Altersjahr vollendet, um 12 000 Franken):
   -  für minderjährige unter der elterlichen Sorge oder Obhut der steuerpflichtigen Person oder für volljährige und in der beruflichen Ausbildung stehende Kinder, für deren Unterhalt die steuerpflichtige Person zur Hauptsache aufkommt: Fr. 12 000.–.
-- 3. als AHV-/IV-Rentenabzug: für Steuerpflichtige mit Anspruch auf AHV-/IV-Renten mit einem Reinvermögen von höchstens 250 000 Franken und einem Reineinkommen bis zu
-  -  Fr. 30 000.–: Fr. 3 000.–
-  -  Fr. 50 000.–: Fr. 1 500.–
+- 3. \* als AHV-/IV-Rentenabzug: 6000 Franken pro Person mit Anspruch auf AHV-/IV-Renten mit einem Reinvermögen von höchstens 400 000 Franken und einem Reineinkommen bis zu
+  -  Fr. 120 000.– für Steuerpflichtige mit einem persönlichen Abzug gemäss Ziff. 1 Bst. a;
+  -  Fr. 60 000.– für Steuerpflichtige mit einem persönlichen Abzug gemäss Ziff. 1 Bst. b.
 - 4. als Unterstützungsabzug (Der Abzug kann nicht beansprucht werden für den Eheteil und für Kinder, für die ein Abzug nach Ziff. 1 und 2 oder § 30 Bst. c gewährt wird.):
   -  für erwerbsunfähige oder beschränkt erwerbsfähige Personen, an deren Unterhalt die steuerpflichtige Person mindestens in der Höhe des Abzuges beiträgt: Fr. 3 000.–
 - 5. \* als Mieterabzug für die selbstbewohnte Wohnung der steuerpflichtigen Person an ihrem Wohnsitz im Kanton Zug:
@@ -3093,6 +3095,12 @@ GS 26, 755
 | 06.07.2023 | 01.01.2024 | § 110<sup>ter</sup> | eingefügt | GS 2023/076 |
 | 06.07.2023 | 01.01.2024 | § 121 Abs. 2 | aufgehoben | GS 2023/076 |
 | 06.07.2023 | 01.01.2024 | § 125 Abs. 2 | geändert | GS 2023/076 |
+| 28.08.2025 | 01.01.2026 | § 2 Abs. 2b | eingefügt | GS 2025/059 |
+| 28.08.2025 | 01.01.2026 | § 30 Abs. 1 | geändert | GS 2025/059 |
+| 28.08.2025 | 01.01.2026 | § 30 Abs. 1, g) | geändert | GS 2025/059 |
+| 28.08.2025 | 01.01.2026 | § 33 Abs. 1, 3. | geändert | GS 2025/059 |
+| 28.08.2025 | 01.01.2026 | § 33 Abs. 1, 3., a) | geändert | GS 2025/059 |
+| 28.08.2025 | 01.01.2026 | § 33 Abs. 1, 3., b) | geändert | GS 2025/059 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -3103,6 +3111,7 @@ GS 26, 755
 | Ingress | 25.06.2015 | 01.01.2016 | geändert | GS 2015/042 |
 | Ingress | 06.07.2023 | 01.01.2024 | geändert | GS 2023/076 |
 | § 2 Abs. 2a | 27.08.2020 | 01.01.2021 | eingefügt | GS 2021/015 |
+| § 2 Abs. 2b | 28.08.2025 | 01.01.2026 | eingefügt | GS 2025/059 |
 | § 2 Abs. 3 | 31.08.2006 | 01.01.2007 | aufgehoben | GS 28, 819 |
 | § 2<sup>bis</sup> | 29.03.2007 | 01.01.2007 | eingefügt | GS 29, 203 |
 | § 4 Abs. 1, b) | 27.06.2019 | 01.01.2020 | geändert | GS 2019/052 |
@@ -3196,8 +3205,10 @@ GS 26, 755
 | § 29 Abs. 2 | 27.06.2019 | 01.01.2020 | geändert | GS 2019/052 |
 | § 29 Abs. 2a | 27.06.2019 | 01.01.2020 | eingefügt | GS 2019/052 |
 | § 30 Abs. 1 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 30 Abs. 1 | 28.08.2025 | 01.01.2026 | geändert | GS 2025/059 |
 | § 30 Abs. 1, a) | 25.08.2011 | 01.01.2012 | geändert | GS 31, 289 |
 | § 30 Abs. 1, d) | 29.05.2008 | 01.01.2009 | geändert | GS 29, 989 |
+| § 30 Abs. 1, g) | 28.08.2025 | 01.01.2026 | geändert | GS 2025/059 |
 | § 30 Abs. 1, i) | 30.03.2006 | 01.01.2007 | eingefügt | GS 28, 859 |
 | § 30 Abs. 1, k) | 25.08.2011 | 01.01.2012 | eingefügt | GS 31, 289 |
 | § 30 Abs. 1, l) | 25.08.2011 | 01.01.2012 | eingefügt | GS 31, 289 |
@@ -3218,6 +3229,9 @@ GS 26, 755
 | § 33 Abs. 1, 2. | 06.07.2023 | 01.01.2024 | geändert | GS 2023/076 |
 | § 33 Abs. 1, 2., a) | 29.05.2008 | 01.01.2009 | geändert | GS 29, 989 |
 | § 33 Abs. 1, 2., a) | 06.07.2023 | 01.01.2024 | geändert | GS 2023/076 |
+| § 33 Abs. 1, 3. | 28.08.2025 | 01.01.2026 | geändert | GS 2025/059 |
+| § 33 Abs. 1, 3., a) | 28.08.2025 | 01.01.2026 | geändert | GS 2025/059 |
+| § 33 Abs. 1, 3., b) | 28.08.2025 | 01.01.2026 | geändert | GS 2025/059 |
 | § 33 Abs. 1, 5. | 25.08.2011 | 01.01.2012 | geändert | GS 31, 289 |
 | § 33 Abs. 1, 5. | 27.08.2020 | 01.01.2021 | geändert | GS 2021/015 |
 | § 33 Abs. 1, 5., a) | 29.05.2008 | 01.01.2009 | geändert | GS 29, 989 |
