@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/11"
 title: "Accord du 17 novembre 2022 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité"
 lang: "fr"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/11/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-2023-11-20230201-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/11/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2023-11-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Accord<br>entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne e
 
 Conclu le 17 novembre 2022<br>Appliqué provisoirement dès le 1<sup>er</sup> janvier 2023<br>Entré en vigueur par échange de notes le 1<sup>er</sup> fév. 2023[^1]
 
-(État le 1<sup>er</sup> février 2023)
+(État le 1<sup>er</sup> janvier 2026)
 
 La Confédération suisse <br>(la «Suisse»)<br>et <br>le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord <br>(le «Royaume-Uni»),
 
@@ -332,7 +332,7 @@ Si une Partie constate que l’autre Partie ne respecte pas les conditions du pr
 
 <sup>1</sup> Le présent Accord est ratifié ou approuvé par les Parties selon les procédures qui leur sont propres. Il entre en vigueur le 1<sup>er</sup> janvier 2023 ou à la date de réception de la dernière des notifications des Parties confirmant l’accomplissement de leurs procédures internes, la date postérieure étant retenue.
 
-<sup>2</sup> Le présent Accord est conclu pour une période initiale de trois ans. Chaque Partie peut demander par écrit sa prolongation au plus tard six mois avant l’expiration de cette période initiale.
+<sup>2</sup> Le présent Accord est conclu pour une période initiale de trois ans.[^7] Chaque Partie peut demander par écrit sa prolongation au plus tard six mois avant l’expiration de cette période initiale.
 
 <sup>3</sup> Nonobstant le par. 2, le Royaume-Uni ou la Suisse peuvent dénoncer le présent Accord, en tout ou en partie, par notification écrite à l’autre Partie moyennant un préavis de six mois.
 
@@ -568,3 +568,4 @@ Annexe III
 [^4]: RS 0.632.20 annexe 1A.6
 [^5]: Organisation internationale de normalisation
 [^6]: Commission électrotechnique internationale
+[^7]: Par échange de notes du 11 déc. 2025, la Suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord ont convenu de prolonger l’accord jusqu’au 31 déc. 2026. L’échange de notes est entré en vigueur le 1er janv. 2026 (RO 2026 6).

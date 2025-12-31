@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/11"
 title: "Abkommen vom 17. November 2022 zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die gegenseitige Anerkennung von Konformitätsbewertungen"
 lang: "de"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/11/20230201/de/xml/fedlex-data-admin-ch-eli-cc-2023-11-20230201-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/11/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2023-11-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Abkommen<br>zwischen der Schweizerischen Eidgenossenschaft und <br>dem Vereinigt
 
 Abgeschlossen am 17. November 2022 <br>Vorläufig angewendet ab dem 1. Januar 2023 <br>In Kraft getreten durch Notenaustausch am 1. Februar 2023[^1]
 
-(Stand am 1. Februar 2023)
+(Stand am 1. Januar 2026)
 
 Die Schweizerische Eidgenossenschaft <br>(die «Schweiz») <br>und <br>das Vereinigte Königreich von Grossbritannien und Nordirland <br>(das «Vereinigte Königreich»),
 
@@ -332,7 +332,7 @@ Stellt eine Partei fest, dass die andere Partei die Bestimmungen dieses Abkommen
 
 <sup>1</sup> Dieses Abkommen bedarf der Ratifikation oder Genehmigung durch die Parteien gemäss ihren eigenen Verfahren. Es tritt am 1. Januar 2023 oder am Datum des Eingangs der Mitteilung der zweiten Partei über den Abschluss ihrer internen Verfahren in Kraft, je nachdem, welcher Zeitpunkt der spätere ist.
 
-<sup>2</sup> Dieses Abkommen wird für eine anfängliche Dauer von drei Jahren geschlossen. Jede Partei kann spätestens sechs Monate vor Ablauf dieser anfänglichen Dauer schriftlich um eine Verlängerung dieses Abkommens ersuchen.
+<sup>2</sup> Dieses Abkommen wird für eine anfängliche Dauer von drei Jahren geschlossen.[^6] Jede Partei kann spätestens sechs Monate vor Ablauf dieser anfänglichen Dauer schriftlich um eine Verlängerung dieses Abkommens ersuchen.
 
 <sup>3</sup> Ungeachtet Absatz 2 können das Vereinigte Königreich oder die Schweiz dieses Abkommen ganz oder teilweise unter Einhaltung einer sechsmonatigen Kündigungsfrist durch schriftliche Notifizierung an die andere Partei kündigen.
 
@@ -457,7 +457,7 @@ Jede Partei führt eine aktuelle Online-Liste der ihrer Zuständigkeit unterstel
 | Vereinigtes Königreich | Schweiz |
 |---|---|
 | Bezeichnende Behörde The Vehicle Certification Agency (VCA) The VCA Dangerous Goods Office Cleeve Road Leatherhead Surrey KT22 7NF United Kingdom tanks@vca.gov.uk | Bezeichnende Behörde Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation CH-3003 Bern Schweiz Telefon: +41 58 462 55 11 E-Mail: info@gs-uvek.admin.ch |
-| Für den Informationsaustausch zur Marktüberwachung zuständige Behörde Health and Safety Executive Redgrave Court Merton Road Bootle Merseyside L20 7HS United Kingdom | Für den Informationsaustausch zur Marktüberwachung zuständige Behörde Bundesamt für Verkehr Abteilung Sicherheit Sektion Umwelt CH-3003 Bern Schweiz Telefon: +41 58 462 57 11 E-Mail: umwelt@bav.admin.ch |
+| Für den Informationsaustausch zur Marktüberwachung zuständige Behörde Health and Safety Executive Redgrave Court Merton Road Bootle Merseyside L20 7HS United Kingdom | Für den Informationsaustausch zur Marktüberwachung zuständige Behörde Bundesamt für Verkehr Abteilung Sicherheit Sektion Umwelt CH-3003 Bern Schweiz Telefon: +41 58 462 57 11 E-Mail: umwelt@bav. admin .ch |
 
 ### Abschnitt IV Besondere Grundsätze für die Bezeichnung der Konformitätsbewertungsstellen
 
@@ -484,7 +484,7 @@ Jede Partei führt eine aktuelle Online-Liste der ihrer Zuständigkeit unterstel
 
 | Vereinigtes Königreich | Schweiz |
 |---|---|
-| Bezeichnende Behörde Department for Business, Energy and Industrial Strategy (BEIS) 1 Victoria Street London SW1H OET United Kingdom approvedbodies@beis.gov.uk | Bezeichnende Behörde Bundesamt für Umwelt BAFU Sektion Flug-, Industrie- und Schiesslärm CH-3003 Bern Schweiz Telefon: +41 58 462 93 11 E-Mail: noise@bafu.admin.ch |
+| Bezeichnende Behörde Department for Business, Energy and Industrial Strategy (BEIS) 1 Victoria Street London SW1H OET United Kingdom approvedbodies@beis.gov.uk | Bezeichnende Behörde Bundesamt für Umwelt BAFU Sektion Flug-, Industrie- und Schiesslärm CH-3003 Bern Schweiz Telefon: +41 58 462 93 11 E-Mail: noise @bafu.admin.ch |
 | Für den Informationsaustausch zur Marktüberwachung zuständige Behörde UK Product Safety Contact Point Office for Product Safety and Standards Department for Business, Energy and Industrial Strategy (BEIS) 1 Victoria Street London SW1H OET United Kingdom +44 121 345 1201 ukproductsafetycp@beis.gov.uk | Für den Informationsaustausch zur Marktüberwachung zuständige Behörde Bundesamt für Umwelt BAFU Sektion Flug-, Industrie- und Schiesslärm CH-3003 Bern Schweiz Telefon: +41 58 462 93 11 E-Mail: noise@bafu.admin.ch |
 
 ### Abschnitt IV Besondere Grundsätze für die Bezeichnung der Konformitätsbewertungsstellen
@@ -567,3 +567,4 @@ Anhang III
 [^3]: SR 0.632.20
 [^4]: SR 0.632.20, Anhang 1A.6
 [^5]: ISO = Internationale Organisation für Normung IEC = Internationale Elektrotechnische Kommission
+[^6]: Mit Notenaustausch vom 11. Dez. 2025 haben die Schweiz und das Vereinigte Königreich von Grossbritannien und Nordirland vereinbart, das Abkommen bis zum 31. Dez. 2026 zu verlängern. Der Notenaustausch ist am 1. Jan. 2026 in Kraft getreten (AS 2026 6).
