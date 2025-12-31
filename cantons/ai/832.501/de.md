@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "832.501"
 title: "Standeskommissionsbeschluss über die individuelle Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2025-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/832.501/versions/2328/show_as_json"
+version: "2026-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/832.501/versions/2395/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über die individuelle Prämienverbilligung in der K
 
 (StKB IPV)
 
-vom 02.04.1996 (Stand 01.01.2025)
+vom 02.04.1996 (Stand 01.01.2026)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -105,7 +105,7 @@ beschliesst:
 
 ###### Art. 6 \* Sonderfälle
 
-<sup>1</sup> Für die Berechnung des Anspruchs von Personen, die an der Quelle besteuert werden, ist das der Quellensteuer zugrundeliegende auf ein Jahr umgerechnete Einkommen massgebend. Bei quellenbesteuerten Personen mit einem nachträglich ordentlichen Steuerverfahren gelten die Einkommens- und Vermögensverhältnisse gemäss entsprechender Steuerveranlagung. \*
+<sup>1</sup> Für die Berechnung des Anspruchs von Personen, die an der Quelle besteuert werden, ist das der Quellensteuer zugrundeliegende auf ein Jahr umgerechnete Einkommen abzüglich 20% massgebend. Bei quellenbesteuerten Personen mit einem nachträglich ordentlichen Steuerverfahren gelten die Einkommens- und Vermögensverhältnisse gemäss entsprechender Steuerveranlagung. \*
 
 <sup>2</sup> Bezüger von Ergänzungsleistungen haben keinen Anspruch auf Prämienverbilligung nach diesem Standeskommissionsbeschluss. Die von der Kantonalen Ausgleichskasse verfügten Ergänzungsleistungen beinhalten bereits eine Prämienpauschale für die Krankenversicherung.
 
@@ -220,12 +220,12 @@ Die Ausgleichskasse meldet dem Gesundheits- und Sozialdepartement monatlich die 
 
 ###### Art. A1-1 \*
 
-<sup>1</sup> Für die Ermittlung des Prämienverbilligungsanspruchs im Jahr 2025 gilt: \*
+<sup>1</sup> Für die Ermittlung des Prämienverbilligungsanspruchs im Jahr 2026 gilt: \*
 
-- 1. \* Die Richtprämien betragen für das Jahr 2025:
-  -  für Kinder (Jahrgang 2007 und jünger) Fr. 1'004.--;
-  -  für junge Erwachsene (Jahrgang 2000 bis 2006) Fr. 3'248.--;
-  -  für Erwachsene (Jahrgang 1999 und älter) Fr. 4'197.--.
+- 1. \* Die Richtprämien betragen für das Jahr 2026:
+  -  für Kinder (Jahrgang 2008 und jünger) Fr. 1'034.--;
+  -  für junge Erwachsene (Jahrgang 2001 bis 2007) Fr. 3'446.--;
+  -  für Erwachsene (Jahrgang 2000 und älter) Fr. 4'640.--.
 - 2. Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird wie folgt festgelegt:
   -  7% bei einem massgebenden Gesamteinkommen unter Fr. 45'000.--;
   -  12% bei einem massgebenden Gesamteinkommen von Fr. 85'000.-- und darüber;
@@ -389,6 +389,12 @@ cGS -
 | 03.12.2024 | 01.01.2025 | Art. A1-1 Abs. 1, 1., a) | geändert | 2025-4 |
 | 03.12.2024 | 01.01.2025 | Art. A1-1 Abs. 1, 1., b) | geändert | 2025-4 |
 | 03.12.2024 | 01.01.2025 | Art. A1-1 Abs. 1, 1., c) | geändert | 2025-4 |
+| 02.12.2025 | 01.01.2026 | Art. 6 Abs. 1 | geändert | 2025-33 |
+| 02.12.2025 | 01.01.2026 | Art. A1-1 Abs. 1 | geändert | 2025-33 |
+| 02.12.2025 | 01.01.2026 | Art. A1-1 Abs. 1, 1. | geändert | 2025-33 |
+| 02.12.2025 | 01.01.2026 | Art. A1-1 Abs. 1, 1., a) | geändert | 2025-33 |
+| 02.12.2025 | 01.01.2026 | Art. A1-1 Abs. 1, 1., b) | geändert | 2025-33 |
+| 02.12.2025 | 01.01.2026 | Art. A1-1 Abs. 1, 1., c) | geändert | 2025-33 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -445,6 +451,7 @@ cGS -
 | Art. 6 | 16.12.2014 | 01.01.2015 | geändert | - |
 | Art. 6 | 08.05.2018 | 01.01.2018 | geändert | - |
 | Art. 6 Abs. 1 | 03.12.2024 | 01.01.2025 | geändert | 2025-4 |
+| Art. 6 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | 2025-33 |
 | Art. 6 Abs. 2 | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 | Art. 6 Abs. 2 | 23.11.2021 | 01.01.2022 | geändert | 2021-38 |
 | Art. 6 Abs. 2 | 05.07.2022 | 05.07.2022 | geändert | 2022-26 |
@@ -510,6 +517,7 @@ cGS -
 | Art. A1-1 Abs. 1 | 08.11.2022 | 01.01.2023 | geändert | 2022-39 |
 | Art. A1-1 Abs. 1 | 05.12.2023 | 01.01.2024 | geändert | 2023-22 |
 | Art. A1-1 Abs. 1 | 03.12.2024 | 01.01.2025 | geändert | 2025-4 |
+| Art. A1-1 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | 2025-33 |
 | Art. A1-1 Abs. 1, 1. | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 1. | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1, 1. | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
@@ -517,6 +525,7 @@ cGS -
 | Art. A1-1 Abs. 1, 1. | 08.11.2022 | 01.01.2023 | geändert | 2022-39 |
 | Art. A1-1 Abs. 1, 1. | 05.12.2023 | 01.01.2024 | geändert | 2023-22 |
 | Art. A1-1 Abs. 1, 1. | 03.12.2024 | 01.01.2025 | geändert | 2025-4 |
+| Art. A1-1 Abs. 1, 1. | 02.12.2025 | 01.01.2026 | geändert | 2025-33 |
 | Art. A1-1 Abs. 1, 1., a) | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 1., a) | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1, 1., a) | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
@@ -524,6 +533,7 @@ cGS -
 | Art. A1-1 Abs. 1, 1., a) | 08.11.2022 | 01.01.2023 | geändert | 2022-39 |
 | Art. A1-1 Abs. 1, 1., a) | 05.12.2023 | 01.01.2024 | geändert | 2023-22 |
 | Art. A1-1 Abs. 1, 1., a) | 03.12.2024 | 01.01.2025 | geändert | 2025-4 |
+| Art. A1-1 Abs. 1, 1., a) | 02.12.2025 | 01.01.2026 | geändert | 2025-33 |
 | Art. A1-1 Abs. 1, 1., b) | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 1., b) | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1, 1., b) | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
@@ -531,6 +541,7 @@ cGS -
 | Art. A1-1 Abs. 1, 1., b) | 08.11.2022 | 01.01.2023 | geändert | 2022-39 |
 | Art. A1-1 Abs. 1, 1., b) | 05.12.2023 | 01.01.2024 | geändert | 2023-22 |
 | Art. A1-1 Abs. 1, 1., b) | 03.12.2024 | 01.01.2025 | geändert | 2025-4 |
+| Art. A1-1 Abs. 1, 1., b) | 02.12.2025 | 01.01.2026 | geändert | 2025-33 |
 | Art. A1-1 Abs. 1, 1., c) | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 1., c) | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1, 1., c) | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
@@ -538,6 +549,7 @@ cGS -
 | Art. A1-1 Abs. 1, 1., c) | 08.11.2022 | 01.01.2023 | geändert | 2022-39 |
 | Art. A1-1 Abs. 1, 1., c) | 05.12.2023 | 01.01.2024 | geändert | 2023-22 |
 | Art. A1-1 Abs. 1, 1., c) | 03.12.2024 | 01.01.2025 | geändert | 2025-4 |
+| Art. A1-1 Abs. 1, 1., c) | 02.12.2025 | 01.01.2026 | geändert | 2025-33 |
 | Art. A1-1 Abs. 1, 2., a) | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 2., a) | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 | Art. A1-1 Abs. 1, 2., a) | 05.12.2023 | 01.01.2024 | geändert | 2023-22 |
