@@ -3,341 +3,163 @@ jurisdiction: "SH"
 number: "743.100"
 title: "Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "2011-11-01"
-source: "https://www.lexfind.ch/tolv/246326/de"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/743.100/versions/2107/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14160"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Schaffhausen
-
 743.100
 
-Gesetz
-über die Förderung des öffentlichen Verkehrs
-Vom 9. Mai 2005 (Stand 1. November 2011)
+Gesetz<br>über die Förderung des öffentlichen Verkehrs
+
+Vom 09.05.2005 (Stand 01.01.2026)
+
 Der Kantonsrat Schaffhausen,
+
 in Ausführung von Art. 83 der Kantonsverfassung,
+
 beschliesst:
-Art. 1
 
-Zweck
+###### Art. 1 Zweck
 
-Dieses Gesetz regelt die Förderung des öffentlichen Verkehrs durch den
-Kanton und die Gemeinden.
-1
+<sup>1</sup> Dieses Gesetz regelt die Förderung des öffentlichen Verkehrs durch den Kanton und die Gemeinden.
 
-Art. 2
+###### Art. 2 Grundsatz
 
-Grundsatz
+<sup>1</sup> Der Kanton und die Gemeinden fördern unter Berücksichtigung der Nachhaltigkeit und der Ziele der Raumplanung den öffentlichen Verkehr.
 
-Der Kanton und die Gemeinden fördern unter Berücksichtigung der Nachhaltigkeit und der Ziele der Raumplanung den öffentlichen Verkehr.
-1
+<sup>2</sup> Die Förderung verfolgt namentlich folgende Zielsetzungen:
 
-2
+- a) Gewährleistung des Anschlusses des Kantons an das nationale und internationale Netz des öffentlichen Verkehrs
+- b) Erschliessung des Kantonsgebietes mit attraktiven und leistungsfähigen öffentlichen Verkehrsverbindungen
+- c) Schaffung von Anreizen zur vermehrten Benützung der öffentlichen Verkehrsmittel
 
-Die Förderung verfolgt namentlich folgende Zielsetzungen:
+###### Art. 3 Leistungsangebot, Vereinbarungen
 
-a)
-b)
-c)
+<sup>1</sup> Der Kanton bestellt aufgrund der Nachfrage und des Nachfragepotenzials ein Angebot des regionalen Personenverkehrs. Die betroffenen Gemeinden sind bei massgeblichen Fahrplanänderungen oder Veränderungen in der Linienführung rechtzeitig vor dem Start des Fahrplanfestlegungsverfahrens anzuhören. \*
 
-Art. 3
+<sup>2</sup> Der Kanton gilt den Transportunternehmen die laut Planrechnung ungedeckten Kosten des von ihm bestellten Leistungsangebotes ab. Das Leistungsangebot und die Abgeltung für die einzelnen Sparten werden im Voraus in einer Vereinbarung verbindlich festgelegt.
 
-Gewährleistung des Anschlusses des Kantons an das nationale und
-internationale Netz des öffentlichen Verkehrs
-Erschliessung des Kantonsgebietes mit attraktiven und leistungsfähigen öffentlichen Verkehrsverbindungen
-Schaffung von Anreizen zur vermehrten Benützung der öffentlichen
-Verkehrsmittel
-Leistungsangebot, Vereinbarungen
+<sup>3</sup> Für den Güterverkehr, die Kursschifffahrt und den Ausflugsverkehr kann der Kanton bei vorrangigem kantonalen Interesse Vereinbarungen abschliessen und sich an den ungedeckten Kosten beteiligen. Details sind in der Verordnung über das Gesetz zur Förderung des öffentlichen Verkehrs geregelt. \*
 
-Der Kanton bestellt aufgrund der Nachfrage und des Nachfragepotenzials
-ein Angebot des regionalen Personenverkehrs. Die betroffenen Gemeinden
-sind vor der Festlegung des Angebotes anzuhören.
-1
+<sup>4</sup> Die Gemeinden oder weitere Interessierte können mit den Unternehmen Vereinbarungen über zusätzliche Leistungsangebote abschliessen.
 
-Der Kanton gilt den Transportunternehmen die laut Planrechnung ungedeckten Kosten des von ihm bestellten Leistungsangebotes ab. Das Leistungsangebot und die Abgeltung für die einzelnen Sparten werden im Voraus in einer Vereinbarung verbindlich festgelegt.
-2
+###### Art. 4 Investitionsbeiträge
 
-Sofern ein vorrangiges kantonales Interesse besteht, kann er auch für den
-Güterverkehr und den Ausflugsverkehr Vereinbarungen abschliessen.
-1
-3
+<sup>1</sup> Der Kanton kann Darlehen und Beiträge für Investitionen der Transportunternehmen, Gemeinden oder von Dritten gewähren.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Investitionsbeiträge werden in der Regel nur für Investitionen gewährt, die abgeltungsberechtigten Leistungen dienen.
 
-743.100
+###### Art. 5 Beteiligung
 
-Kanton Schaffhausen
+<sup>1</sup> Kanton und Gemeinden können sich an Unternehmen des öffentlichen Verkehrs gegen Aktien oder andere Rechte beteiligen.
 
-Die Gemeinden oder weitere Interessierte können mit den Unternehmen
-Vereinbarungen über zusätzliche Leistungsangebote abschliessen.
-4
+###### Art. 6 Zusammenarbeit und Tarifmassnahmen
 
-Art. 4
+<sup>1</sup> Der Kanton fördert die Zusammenarbeit zwischen den Unternehmen.
 
-Investitionsbeiträge
+<sup>2</sup> Der Kanton, die Gemeinden oder weitere Interessierte können Tarifmassnahmen treffen oder Tariferleichterungen verlangen. Insbesondere können sie sich an Tarif- oder Verkehrsverbunden beteiligen.
 
-Der Kanton kann Darlehen und Beiträge für Investitionen der Transportunternehmen, Gemeinden oder von Dritten gewähren.
-1
+<sup>3</sup> Sie zahlen den Unternehmen dafür eine entsprechende Entschädigung.
 
-Investitionsbeiträge werden in der Regel nur für Investitionen gewährt, die
-abgeltungsberechtigten Leistungen dienen.
-2
+###### Art. 7 Information
 
-Art. 5
+<sup>1</sup> Der Kanton betreibt Information zugunsten des öffentlichen Verkehrs oder beteiligt sich an solchen Massnahmen.
 
-Beteiligung
+###### Art. 8 Agglomerationsverkehr
 
-Kanton und Gemeinden können sich an Unternehmen des öffentlichen Verkehrs gegen Aktien oder andere Rechte beteiligen.
-1
+<sup>1</sup> Der Kanton, die Gemeinden oder weitere Interessierte können für den Agglomerationsverkehr Zweckverbände gründen, sie unterstützen oder sich an solchen beteiligen.
 
-Art. 6
-1
+###### Art. 9 Ortsverkehr
 
-Zusammenarbeit und Tarifmassnahmen
+<sup>1</sup> Der Ortsverkehr fällt in die Zuständigkeit der Gemeinden.
 
-Der Kanton fördert die Zusammenarbeit zwischen den Unternehmen.
+<sup>2</sup> Der Kanton leistet aufgrund von Vereinbarungen Beiträge in der Höhe von 22.5 Prozent der ungedeckten Betriebskosten. \*
 
-Der Kanton, die Gemeinden oder weitere Interessierte können Tarifmassnahmen treffen oder Tariferleichterungen verlangen. Insbesondere können
-sie sich an Tarif- oder Verkehrsverbunden beteiligen.
-2
+<sup>3</sup> Die Höhe des maximalen jährlichen Beitrages an die ungedeckten Betriebskosten legt der Kantonsrat in einem Beschluss fest. \*
 
-3
+<sup>4</sup> Die für den Ortsverkehr zuständigen Gemeinden können beim Regierungsrat einen Antrag zur Anpassung des maximalen jährlichen Beitrages stellen. Der Regierungsrat stellt dem Kantonsrat Antrag auf Anpassung des Beitrages. \*
 
-Sie zahlen den Unternehmen dafür eine entsprechende Entschädigung.
+###### Art. 10 Beiträge des Kantons
 
-Art. 7
+<sup>1</sup> Der Kanton trägt die in diesem Gesetz vorgesehenen Leistungen, soweit diese nicht vom Bund, von Nachbarkantonen, von Gemeinden oder von weiteren Interessierten übernommen werden.
 
-Information
+<sup>2</sup> Die finanziellen Leistungen des Kantons können davon abhängig gemacht werden, dass auch der Bund, Nachbarkantone, Gemeinden oder weitere Interessierte angemessene Leistungen erbringen.
 
-Der Kanton betreibt Information zugunsten des öffentlichen Verkehrs oder
-beteiligt sich an solchen Massnahmen.
-1
+<sup>3</sup> Die Kantonsleistungen werden aus allgemeinen Staatsmitteln und mit einem Anteil von mindestens 75 Prozent des Kantonsanteils am Reinertrag der leistungsabhängigen Schwerverkehrsabgabe finanziert.
 
-Art. 8
+###### Art. 11 Beiträge der Gemeinden
 
-Agglomerationsverkehr
+<sup>1</sup> Die durch ein Angebot des regionalen Personenverkehrs erschlossenen Gemeinden haben zusammen 22.5 Prozent an die Aufwendungen zu leisten, welche dem Kanton erwachsen aus: \*
 
-Der Kanton, die Gemeinden oder weitere Interessierte können für den Agglomerationsverkehr Zweckverbände gründen, sie unterstützen oder sich an
-solchen beteiligen.
-1
+- a) Abgeltungen der ungedeckten Kosten im regionalen Personenverkehr
+- b) Beteiligungen an Tarif- oder Verkehrsverbunden
+- c) weiteren Tarifmassnahmen oder Tariferleichterungen
 
-Art. 9
-1
+<sup>2</sup> Die Leistungen an Abgeltungen für den Güter- und den Ausflugsverkehr richten sich nach den Vorteilen, die den betroffenen Gemeinden erwachsen.
 
-Ortsverkehr
+<sup>3</sup> Sofern den Gemeinden aus dem Bau oder der Erneuerung von standortgebundenen Anlagen oder Einrichtungen für den öffentlichen Verkehr Vorteile erwachsen, haben sie sich mit 10 bis 50 Prozent an den kantonalen Investitionsbeiträgen zu beteiligen.
 
-Der Ortsverkehr fällt in die Zuständigkeit der Gemeinden.
+###### Art. 12 Bemessung der Gemeindebeiträge
 
-Der Kanton leistet aufgrund von Vereinbarungen Beiträge zwischen 15 und
-25 Prozent der ungedeckten Betriebskosten.
-2
+<sup>1</sup> Die Beiträge gemäss Art. 11 Abs. 1 werden je zur Hälfte nach dem Verkehrsangebot und der Zahl der Einwohner festgelegt. Die Berechnung wird alle zwei Jahre den veränderten Verhältnissen angepasst.
 
-2
+<sup>2</sup> Die Beiträge gemäss Art. 11 Abs. 2 und 3 werden nach dem Umfang der Vorteile festgelegt.
 
-Kanton Schaffhausen
+###### Art. 13 Zuständigkeiten
 
-743.100
+<sup>1</sup> Die Zuständigkeiten und Finanzbefugnisse von Kantonsrat und Regierungsrat richten sich grundsätzlich nach der Kantonsverfassung.
 
-Pro Jahr dürfen diese Mittel Fr. 2'500'000.00 nicht übersteigen. Dieser Betrag entspricht dem Landesindex der Konsumentenpreise vom November
-2005; er verändert sich jährlich gemäss der Entwicklung dieses Indexes.
-3
+<sup>2</sup> Der Kantonsrat befindet abschliessend über neue jährlich wiederkehrende Ausgaben bis Fr. 1'000'000.00 und Darlehen bis zu einem Betrag von Fr. 15'000'000.00 gemäss diesem Gesetz sowie Beteiligungen an Tarif- oder Verkehrsverbünden und weitere Tarifmassnahmen oder Tariferleichterungen, soweit nicht der Regierungsrat zuständig ist. \*
 
-Die Beiträge werden für mindestens zwei Jahre festgelegt und der
-Angebotsentwicklung angepasst.
-4
+<sup>3</sup> Der Regierungsrat erlässt die zum Vollzug des Gesetzes erforderlichen weiteren Bestimmungen.
 
-Art. 10
+###### Art. 14 Koordination
 
-Beiträge des Kantons
+<sup>1</sup> Das zuständige Departement leitet und beaufsichtigt den Vollzug dieses Gesetzes und legt die Gemeindebeiträge gemäss Art. 12 fest.
 
-Der Kanton trägt die in diesem Gesetz vorgesehenen Leistungen, soweit
-diese nicht vom Bund, von Nachbarkantonen, von Gemeinden oder von weiteren Interessierten übernommen werden.
-1
+<sup>2</sup> Der Vollzug obliegt der Koordinationsstelle öffentlicher Verkehr.
 
-Die finanziellen Leistungen des Kantons können davon abhängig gemacht
-werden, dass auch der Bund, Nachbarkantone, Gemeinden oder weitere Interessierte angemessene Leistungen erbringen.
-2
+###### Art. 15 \* …
 
-Die Kantonsleistungen werden aus allgemeinen Staatsmitteln und mit einem Anteil von mindestens 75 Prozent des Kantonsanteils am Reinertrag
-der leistungsabhängigen Schwerverkehrsabgabe finanziert.
-3
+###### Art. 16 In-Kraft-Treten
 
-Art. 11
+<sup>1</sup> Dieses Gesetz untersteht dem Referendum.
 
-Beiträge der Gemeinden
+<sup>2</sup> Der Regierungsrat bestimmt das In-Kraft-Treten[^1].
 
-Die durch ein Angebot des regionalen Personenverkehrs erschlossenen
-Gemeinden haben zusammen 25 Prozent an die Aufwendungen zu leisten,
-welche dem Kanton erwachsen aus:
-1
-
-a)
-b)
-c)
-
-Abgeltungen der ungedeckten Kosten im regionalen Personenverkehr
-Beteiligungen an Tarif- oder Verkehrsverbunden
-weiteren Tarifmassnahmen oder Tariferleichterungen
-
-Die Leistungen an Abgeltungen für den Güter- und den Ausflugsverkehr
-richten sich nach den Vorteilen, die den betroffenen Gemeinden erwachsen.
-2
-
-Sofern den Gemeinden aus dem Bau oder der Erneuerung von standortgebundenen Anlagen oder Einrichtungen für den öffentlichen Verkehr Vorteile
-erwachsen, haben sie sich mit 10 bis 50 Prozent an den kantonalen Investitionsbeiträgen zu beteiligen.
-3
-
-Art. 12
-
-Bemessung der Gemeindebeiträge
-
-Die Beiträge gemäss Art. 11 Abs. 1 werden je zur Hälfte nach dem Verkehrsangebot und der Zahl der Einwohner festgelegt. Die Berechnung wird
-alle zwei Jahre den veränderten Verhältnissen angepasst.
-1
-
-3
-
-743.100
-
-Kanton Schaffhausen
-
-Die Beiträge gemäss Art. 11 Abs. 2 und 3 werden nach dem Umfang der
-Vorteile festgelegt.
-2
-
-Art. 13
-
-Zuständigkeiten
-
-Die Zuständigkeiten und Finanzbefugnisse von Kantonsrat und Regierungsrat richten sich grundsätzlich nach der Kantonsverfassung.
-1
-
-Der Kantonsrat befindet abschliessend über neue jährlich wiederkehrende
-Ausgaben bis Fr. 1'000'000.00 und Darlehen bis zu einem Betrag von
-Fr. 15'000'000.00 gemäss diesem Gesetz sowie Beteiligungen an Tarif- oder
-Verkehrsverbünden und weitere Tarifmassnahmen oder Tariferleichterungen, soweit nicht der Regierungsrat zuständig ist. *
-2
-
-Der Regierungsrat erlässt die zum Vollzug des Gesetzes erforderlichen
-weiteren Bestimmungen.
-3
-
-Art. 14
-
-Koordination
-
-Das zuständige Departement leitet und beaufsichtigt den Vollzug dieses
-Gesetzes und legt die Gemeindebeiträge gemäss Art. 12 fest.
-1
-
-2
-
-Der Vollzug obliegt der Koordinationsstelle öffentlicher Verkehr.
-
-Art. 15
-
-Aufhebung bisheriger Erlasse
-
-Das Gesetz über eine begrenzte Defizitgarantie zugunsten der Schweizerischen Schifffahrtsgesellschaft Untersee und Rhein vom 18. September 1978
-und das Gesetz über die Förderung des regionalen öffentlichen Verkehrs
-vom 5. Mai 1986 werden auf einen vom Regierungsrat festzusetzenden Zeitpunkt aufgehoben.
-1
-
-Art. 16
-
-In-Kraft-Treten
-
-1
-
-Dieses Gesetz untersteht dem Referendum.
-
-2
-
-Der Regierungsrat bestimmt das In-Kraft-Treten1).
-
-Das Gesetz ist im Amtsblatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung aufzunehmen.
-3
-
-1)
-2)
-
-4
-
-In Kraft getreten am 1. Januar 2006 (Amtsblatt 2005, S. 1784).
-Amtsblatt 2005, S. 637.
-
-743.100
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-09.05.2005
-
-01.01.2006
-
-Erlass
-
-Erstfassung
+<sup>3</sup> Das Gesetz ist im Amtsblatt zu veröffentlichen[^2] und in die kantonale Gesetzessammlung aufzunehmen.
 
 Abl. 2005, S. 637, S. 1784
 
-06.06.2011
+# Änderungstabelle - Nach Beschluss
 
-01.11.2011
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 09.05.2005 | 01.01.2006 | Erlass | Erstfassung | Abl. 2005, S. 637, S. 1784 |
+| 06.06.2011 | 01.11.2011 | Art. 13 Abs. 2 | geändert | Abl. 2011, S. 759, S. 1436 |
+| 25.08.2025 | 01.01.2026 | Art. 3 Abs. 1 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| 25.08.2025 | 01.01.2026 | Art. 3 Abs. 3 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| 25.08.2025 | 01.01.2026 | Art. 9 Abs. 2 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| 25.08.2025 | 01.01.2026 | Art. 9 Abs. 3 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| 25.08.2025 | 01.01.2026 | Art. 9 Abs. 4 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| 25.08.2025 | 01.01.2026 | Art. 11 Abs. 1 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| 25.08.2025 | 01.01.2026 | Art. 15 | aufgehoben | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
 
-Art. 13 Abs. 2
+# Änderungstabelle - Nach Artikel
 
-geändert
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.05.2005 | 01.01.2006 | Erstfassung | Abl. 2005, S. 637, S. 1784 |
+| Art. 3 Abs. 1 | 25.08.2025 | 01.01.2026 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| Art. 3 Abs. 3 | 25.08.2025 | 01.01.2026 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| Art. 9 Abs. 2 | 25.08.2025 | 01.01.2026 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| Art. 9 Abs. 3 | 25.08.2025 | 01.01.2026 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| Art. 9 Abs. 4 | 25.08.2025 | 01.01.2026 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| Art. 11 Abs. 1 | 25.08.2025 | 01.01.2026 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| Art. 13 Abs. 2 | 06.06.2011 | 01.11.2011 | geändert | Abl. 2011, S. 759, S. 1436 |
+| Art. 15 | 25.08.2025 | 01.01.2026 | aufgehoben | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
 
-Abl. 2011, S. 759, S. 1436
-
-5
-
-743.100
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-09.05.2005
-
-01.01.2006
-
-Erstfassung
-
-Abl. 2005, S. 637, S. 1784
-
-Art. 13 Abs. 2
-
-06.06.2011
-
-01.11.2011
-
-geändert
-
-Abl. 2011, S. 759, S. 1436
-
-6
+[^1]: In Kraft getreten am 1. Januar 2006 (Amtsblatt 2005, S. 1784).
+[^2]: Amtsblatt 2005, S. 637.
