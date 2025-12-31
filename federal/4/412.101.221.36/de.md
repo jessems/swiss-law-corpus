@@ -4,8 +4,8 @@ sr: "412.101.221.36"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/758"
 title: "Verordnung des SBFI vom 20. September 2010 über die berufliche Grundbildung Drogistin/Drogist mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/758/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2010-758-20240401-de-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/758/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2010-758-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Drogistin/Drogist <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 20. September 2010 (Stand am 1. April 2024)
+vom 20. September 2010 (Stand am 1. Januar 2026)
 
 | 70604 | Drogistin EFZ/Drogist EFZ Droguiste CFC Droghiera AFC/Droghiere AFC |
 |---|---|
@@ -142,20 +142,20 @@ Der Bildungsplan hat folgenden Inhalt:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^12] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^12] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^13].
 
-# 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb[^13]
+# 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb[^14]
 
-###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^14]
+###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^15]
 
-Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^15]
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^16]
 
 - a. Drogistin EFZ/Drogist EFZ mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
 - b. gelernte Drogistin/gelernter Drogist mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
-- c.[^16] eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Drogistin und des Drogisten EFZ und mit mindestens 5 Jahren beruflicher Praxis im Lehrgebiet;
+- c.[^17] eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Drogistin und des Drogisten EFZ und mit mindestens 5 Jahren beruflicher Praxis im Lehrgebiet;
 - d. einschlägiger Abschluss der höheren Berufsbildung.
 
-###### Art. 13[^17] Höchstzahl der Lernenden
+###### Art. 13[^18] Höchstzahl der Lernenden
 
 <sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
@@ -167,9 +167,9 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentationen[^18]
+# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentationen[^19]
 
-###### Art. 14 Lerndokumentation[^19]
+###### Art. 14 Lerndokumentation[^20]
 
 <sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
 
@@ -177,7 +177,7 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 <sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
 
-###### Art. 14a[^20] Bildungsbericht
+###### Art. 14a[^21] Bildungsbericht
 
 <sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
@@ -187,11 +187,11 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 <sup>4</sup> Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
 
-###### Art. 15 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^21]
+###### Art. 15 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^22]
 
 Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
-###### Art. 16 Leistungsdokumentation in den überbetrieblichen Kursen[^22]
+###### Art. 16 Leistungsdokumentation in den überbetrieblichen Kursen[^23]
 
 <sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in der Form von Kompetenznachweisen nach den Ausführungen des Bildungsplans.
 
@@ -199,7 +199,7 @@ Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Gr
 
 # 8. Abschnitt: Qualifikationsverfahren
 
-###### Art. 17[^23] Zulassung
+###### Art. 17[^24] Zulassung
 
 Zu den Qualifikationsverfahren wird zugelassen, wer:
 
@@ -212,7 +212,7 @@ Zu den Qualifikationsverfahren wird zugelassen, wer:
     - – die nach Artikel 32 BBV erforderliche Erfahrung erworben hat
     - – von dieser beruflichen Erfahrung mindestens 4 Jahre im Bereich der Drogistin und des Drogisten EFZ erworben hat und
     - – glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein; und
-- b. das Zertifikat zum Nachweis des erforderlichen Grundwissens gemäss der Verordnung des EDI vom 28. Juni 2005[^24] über die erforderliche Sachkenntnis zur Abgabe bestimmter gefährlicher Stoffe und Zubereitungen erworben hat.
+- b. das Zertifikat zum Nachweis des erforderlichen Grundwissens gemäss der Verordnung des EDI vom 28. Juni 2005[^25] über die erforderliche Sachkenntnis zur Abgabe bestimmter gefährlicher Stoffe und Zubereitungen erworben hat.
 
 ###### Art. 18 Gegenstand der Qualifikationsverfahren
 
@@ -226,7 +226,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 1–2 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^25] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^26] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^27].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -258,7 +258,7 @@ Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
 
 <sup>4</sup> Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
 
-<sup>5</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der drei benoteten Kompetenznachweise.[^26]
+<sup>5</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der drei benoteten Kompetenznachweise.[^28]
 
 ###### Art. 21 Wiederholungen
 
@@ -295,7 +295,7 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 - a. die Gesamtnote;
 - b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 22 Absatz 1, die Erfahrungsnote.
 
-# 10. Abschnitt:[^27] Qualitätsentwicklung und Organisation
+# 10. Abschnitt:[^29] Qualitätsentwicklung und Organisation
 
 ###### Art. 24
 
@@ -333,8 +333,8 @@ Sie hat insbesondere folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 20. März 1996[^28] über die Ausbildung und die Lehrabschlussprüfung des Drogisten/der Drogistin;
-- b. der Lehrplan vom 20. März 1996[^29] für den beruflichen Unterricht des Drogisten/der Drogistin.
+- a. das Reglement vom 20. März 1996[^30] über die Ausbildung und die Lehrabschlussprüfung des Drogisten/der Drogistin;
+- b. der Lehrplan vom 20. März 1996[^31] für den beruflichen Unterricht des Drogisten/der Drogistin.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 29. September 1998 über die Einführungskurse für den Drogisten/die Drogistin wird widerrufen.
 
@@ -344,7 +344,7 @@ Es werden aufgehoben:
 
 <sup>2</sup> Wer die Lehrabschlussprüfung für Drogistin/Drogist bis zum 31. Dezember 2016 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
-###### Art. 26a[^30] Übergangsbestimmungen zur Änderung vom 20. Mai 2020
+###### Art. 26a[^32] Übergangsbestimmungen zur Änderung vom 20. Mai 2020
 
 <sup>1</sup> Berufsbildnerinnen und Berufsbildner nach Artikel 12 Buchstabe c, die im Zeitpunkt des Inkrafttretens der Änderung vom 20. Mai 2020 bereits im Besitz einer gültigen Ausbildungsbewilligung sind, dürfen weiterhin als Berufsbildnerin oder Berufsbildner tätig sein.
 
@@ -366,25 +366,27 @@ Es werden aufgehoben:
 [^6]: Fassung gemäss Ziff. II 98 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
-[^9]: Der Bildungsplan vom 20. Mai 2020 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
+[^9]: Der Bildungsplan vom 20. Mai 2020 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
 [^10]: SR 813.11
 [^11]: SR 813.131.21
 [^12]: SR 412.101.241
-[^13]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^13]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
 [^14]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
 [^15]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
 [^16]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
 [^17]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
 [^18]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
 [^19]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
-[^20]: Eingefügt durch Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
-[^21]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^20]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^21]: Eingefügt durch Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
 [^22]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
 [^23]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
-[^24]: SR 813.131.21
-[^25]: SR 412.101.241
-[^26]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
-[^27]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
-[^28]: BBl 1996 1418
-[^29]: BBl 1996 1418
-[^30]: Eingefügt durch Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^24]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^25]: SR 813.131.21
+[^26]: SR 412.101.241
+[^27]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^28]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^29]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^30]: BBl 1996 1418
+[^31]: BBl 1996 1418
+[^32]: Eingefügt durch Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
