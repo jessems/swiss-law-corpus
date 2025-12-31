@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/256111/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257230/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.000
 
 Polizeigesetz des Kantons Graubünden (PolG)
-Vom 20. Oktober 2004 (Stand 1. Januar 2025)
+Vom 20. Oktober 2004 (Stand 1. Januar 2026)
 
 Der Grosse Rat des Kantons Graubünden,
 gestützt auf Art. 79 der Kantonsverfassung1),
@@ -37,9 +37,8 @@ Die Kantonspolizei erfüllt folgende Aufgaben:
 a)
 Sie ergreift Massnahmen, um Gefahren für Mensch, Tier, Umwelt und Sachen
 oder Störungen der öffentlichen Sicherheit und Ordnung zu erkennen, zu verhindern und zu beseitigen;
-b)
-Sie übt die Funktion der gerichtlichen Polizei aus und trifft Massnahmen zur
-Verhinderung und Bekämpfung von Straftaten;
+b) * Sie übt die Funktion der gerichtlichen Polizei aus und trifft Massnahmen zur
+Erkennung und Verhinderung von Straftaten;
 c)
 Sie trifft bereits vor der Aufnahme gerichtspolizeilicher Ermittlungen oder zur
 Gefahrenabwehr die notwendigen Abklärungen;
@@ -212,11 +211,14 @@ Befragung, Vorladung und Vorführung
 1
 Die Kantonspolizei kann Personen im Rahmen ihrer polizeilichen Aufgaben befragen. Sie hat die Personen dabei auf ihre Rechte hinzuweisen.
 2
-Sie kann Personen unter Hinweis auf den Gegenstand für Befragungen vorladen.
-Der Gegenstand der Befragung ist auf der Vorladung anzugeben.
+Die Kantonspolizei kann Personen zu Befragungen vorladen. Der Gegenstand der
+Befragung ist in der Vorladung bekanntzugeben. *
 3
 Leistet eine Person einer Vorladung ohne hinreichenden Grund nicht Folge, kann
 die Kantonspolizei sie nach vorgängigem schriftlichen Hinweis vorführen.
+4
+Die Vorführung kann ohne Vorladung angeordnet werden, wenn Gefahr im Verzug
+ist. *
 Art. 11
 Erkennungsdienstliche Massnahmen
 1
@@ -253,6 +255,46 @@ den Aufenthalt in Objekten, Grundstücken oder Gebieten untersagen.
 3
 Sie kann bei Nichtbefolgung der Anweisung diese mit den erforderlichen und
 angemessenen Mitteln durchsetzen.
+
+5
+
+613.000
+Art. 12a *
+Ausgrenzung
+1
+Die Kantonspolizei kann gegenüber einer Person eine Ausgrenzung anordnen,
+wenn:
+a)
+sie eine oder mehrere Personen an allgemein zugänglichen Orten stört oder
+unmittelbar gefährdet;
+b)
+sie eine oder mehrere Personen an allgemein zugänglichen Orten belästigt
+oder unberechtigterweise an der bestimmungsgemässen Nutzung hindert;
+c)
+sie Einsatzkräfte, wie Polizei, Feuerwehr oder Rettungskräfte, stört oder unmittelbar gefährdet;
+d)
+sie sich selber erheblich und unmittelbar gefährdet;
+e)
+sie sich rechtswidrig verhält.
+2
+Mit einer Ausgrenzung kann die Kantonspolizei:
+a)
+Personen anweisen, einen bestimmten Ort oder ein bestimmtes Gebiet zu verlassen;
+b)
+das Betreten von Objekten, Grundstücken oder Gebieten untersagen;
+c)
+den Aufenthalt in Objekten, Grundstücken oder Gebieten untersagen.
+3
+Ausgrenzungen können nur angeordnet werden, wenn weder eine Wegweisung
+noch eine Fernhaltung oder eine besondere Massnahme gegen Gewalt, Drohungen
+oder Nachstellungen angeordnet werden kann.
+4
+Ausgrenzungen dürfen nur solange dauern, wie sie zur Wahrung der öffentlichen
+Sicherheit und Ordnung oder zum Schutz der gefährdeten Person erforderlich sind,
+längstens aber 30 Tage.
+5
+Die Kantonspolizei ordnet Ausgrenzungen schriftlich an, wenn sie länger als 24
+Stunden dauern.
 Art. 13
 Ausschreibung
 1
@@ -260,12 +302,7 @@ Die Kantonspolizei schreibt eine Person aus, deren Aufenthaltsort unbekannt ist,
 wenn:
 a)
 die Gesetzgebung es vorsieht;
-
-5
-
-613.000
 b)
-
 die Voraussetzungen für eine Vorführung oder den polizeilichen Gewahrsam
 gegeben sind;
 c)
@@ -282,6 +319,13 @@ ihr amtliche Dokumente zugestellt werden müssen.
 Die Art der Ausschreibung richtet sich nach den konkreten Bedürfnissen.
 3
 Personen und Sachen können zwecks verdeckter Registrierung im Sinne von Artikel 33 und Artikel 34 der Bundesverordnung über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro3) ausgeschrieben werden. *
+3)
+
+6
+
+SR 362.0
+
+613.000
 Art. 14 *
 Zuführung Minderjähriger
 1
@@ -291,9 +335,8 @@ Art. 15
 Polizeigewahrsam
 1
 Die Kantonspolizei kann eine Person vorübergehend in polizeilichen Gewahrsam
-nehmen, wenn:
-a)
-dies zum Schutz dieser oder einer anderen Person gegen eine Gefahr für Leib,
+nehmen, wenn: *
+a) * dies zum Schutz dieser oder einer anderen Person gegen eine Gefahr für Leib,
 Leben oder die psychische Unversehrtheit sowie für die Verhinderung oder
 Beseitigung einer erheblichen Gefährdung der öffentlichen Sicherheit und
 Ordnung erforderlich ist;
@@ -302,8 +345,11 @@ dies zur Verhinderung der unmittelbar bevorstehenden Begehung oder Fortsetzung e
 c)
 sie sich dem Vollzug einer Freiheitsstrafe oder einer freiheitsentziehenden
 Massnahme durch Flucht entzogen hat oder entziehen will;
-d)
-dies zur Sicherstellung des Vollzugs einer durch die zuständige Behörde angeordneten Wegweisung, Ausweisung oder Auslieferung erforderlich ist.
+d) * dies zur Sicherstellung des Vollzugs einer durch eine andere Behörde angeordneten Wegweisung, Ausweisung, Landesverweisung, Auslieferung, einer
+Vorführung oder Zuführung erforderlich ist;
+e) * dies zur Sicherstellung des Vollzugs einer Wegweisung, einer Ausgrenzung,
+einer Zuführung Minderjähriger oder einer besonderen Massnahme gegen
+Gewalt, Drohungen oder Nachstellungen erforderlich ist.
 2
 Die in Gewahrsam genommene Person ist über den Grund dieser Massnahme in
 Kenntnis zu setzen, und es ist ihr, sofern die Umstände es erlauben, die Gelegenheit
@@ -311,45 +357,91 @@ zu geben, eine Person ihres Vertrauens zu benachrichtigen.
 3
 Die Person darf nicht länger als unbedingt notwendig in polizeilichem Gewahrsam
 gehalten werden, höchstens jedoch 24 Stunden.
-
-3)
-
-6
-
-SR 362.0
-
-613.000
 Art. 16 *
 
-Häusliche Gewalt
-1. Eingreifen *
+Besondere Massnahmen gegen Gewalt, Drohungen oder Nachstellungen
+1. Ausweisung, Orts-, Annäherungs- und Kontaktverbot *
 1
-Die Kantonspolizei kann die sofortige Ausweisung gemäss Artikel 28b Absatz 4
-ZGB4) für längstens 14 Tage verfügen. Die Verfügung ist mit einer Rechtsmittelbelehrung zu versehen und: *
-a)
-der ausgewiesenen Person und dem Opfer spätestens nach dem Einschreiten
-schriftlich abzugeben;
-b) * der Einzelrichterin oder dem Einzelrichter am Regionalgericht und, sofern
-Minderjährige betroffen sind oder Massnahmen des Kindes- und Erwachsenenschutzes in Betracht kommen, der Kindes- und Erwachsenenschutzbehörde innert 24 Stunden zu übermitteln;
-c)
-der Beratungsstelle für Gewalt ausübende Personen mit allenfalls weiteren
-notwendigen Unterlagen zu übermitteln.
+Die Kantonspolizei kann gegenüber einer Person eine besondere Massnahme gegen
+Gewalt, Drohungen oder Nachstellungen anordnen, wenn: *
+a) * aufgrund konkreter und aktueller Anhaltspunkte davon ausgegangen werden
+muss, dass sie eine Straftat gegen Leib, Leben, die sexuelle Integrität oder die
+Freiheit einer anderen Person begehen wird;
+b) * aufgrund konkreter und aktueller Anhaltspunkte davon ausgegangen werden
+muss, dass sie eine andere Person auf eine Weise beharrlich verfolgt, belästigt
+oder bedroht, die geeignet ist, jemanden erheblich in seiner Lebensgestaltungsfreiheit zu beschränken.
+c) * …
+
+7
+
+613.000
 2
-Die Verfügung der Kantonspolizei kann während der Ausweisung mit Beschwerde
-bei der Einzelrichterin oder dem Einzelrichter am Regionalgericht schriftlich angefochten werden. In der Beschwerde ist mit kurzer Begründung anzugeben, welche
-Punkte angefochten und welche Abänderungen beantragt werden. *
+
+Mit einer Massnahme gegen Gewalt, Drohungen oder Nachstellungen kann die
+Kantonspolizei: *
+a) * die gefährdende Person aus der Wohnung oder dem Haus ausweisen (Ausweisung);
+b) * der gefährdenden Person verbieten, sich an einem bestimmten Ort, namentlich
+in der unmittelbaren Umgebung von bezeichneten Wohnungen, bestimmten
+Strassen, Plätzen oder Quartieren, aufzuhalten (Ortsverbot);
+c) * der gefährdenden Person verbieten, sich einer anderen Person anzunähern
+(Annäherungsverbot);
+d) * der gefährdenden Person verbieten, mit einer anderen Person direkt oder indirekt in Kontakt zu treten (Kontaktverbot).
 3
-Die Kantonspolizei informiert:
-a)
-das Opfer über die möglichen weiteren Verfahrensschritte;
-b)
-das Opfer und die Gewalt ausübende Person über Beratungsangebote.
+…*
 4
 …*
 Art. 16a *
-2. Meldung
+2. Dauer der Massnahmen *
 1
-Die Kantonspolizei meldet nach einem Einsatz wegen häuslicher Gewalt den Namen, die Adresse und die Telefonnummer der Gewalt ausübenden Person der Beratungsstelle für Gewalt ausübende Personen.
+Massnahmen gegen Gewalt, Drohungen oder Nachstellungen dürfen nur solange
+dauern, wie sie zum Schutz der gefährdeten Person erforderlich sind, längstens aber
+14 Tage. *
+2
+Beantragt die gefährdete Person während der Massnahmendauer die Anordnung einer gleichgerichteten zivilrechtlichen Schutzmassnahme, verlängern sich die Massnahmen gegen Gewalt, Drohungen oder Nachstellungen automatisch bis zum vollstreckbaren gerichtlichen Entscheid, längstens aber um 20 Tage. Die angerufenen
+Zivilgerichte informieren die Beteiligten und die Kantonspolizei über die gesetzliche
+Verlängerung der Massnahmendauer. *
+3
+Dieselbe Massnahme kann erneut angeordnet werden, wenn neue Anhaltspunkte
+für eine unmittelbare Gefahrenlage gemäss Artikel 16 Absatz 1 vorliegen. *
+Art. 16b *
+3. Anordnung der Massnahmen
+1
+Die Kantonspolizei ordnet Massnahmen gegen Gewalt, Drohungen oder Nachstellungen schriftlich an.
+2
+Die Kantonspolizei teilt den Entscheid mit:
+a)
+den Beteiligten;
+b)
+der Beratungsstelle für gewaltausübende Personen;
+c)
+der Opferhilfe Beratungsstelle Graubünden;
+d)
+den von der Regierung bezeichneten Behörden.
+3
+Die Kantonspolizei informiert:
+a)
+die betroffenen Personen über Beratungsangebote für gewaltausübende Personen und Opfer von Gewalt;
+b)
+die gefährdete Person über die möglichen weiteren Verfahrensschritte.
+
+8
+
+613.000
+Art. 16c *
+4. Meldung an die Beratungsstelle für gewaltausübende Personen
+1
+Die Kantonspolizei meldet der Beratungsstelle für gewaltausübende Personen (Beratungsstelle) den Namen, die Adresse und die Telefonnummer einer Person mit einer kurzen Sachverhaltsschilderung, wenn sie aufgrund eines Polizeieinsatzes ein
+Ermittlungsverfahren einleitet:
+a)
+weil die zu meldende Person durch die Ausübung häuslicher Gewalt eine
+Straftat gegen Leib, Leben, die sexuelle Integrität, die Ehre, den Geheimbereich, den Privatbereich oder die Freiheit begangen haben könnte;
+b)
+weil die zu meldende Person ein Verbrechen gegen Leib, Leben, die Freiheit
+oder die sexuelle Integrität begangen haben könnte.
+2
+Nimmt eine Person das Angebot der Beratungsstelle in Anspruch, gibt die
+Kantonspolizei der Beratungsstelle weitere für die Beratung erforderliche Angaben
+bekannt.
 Art. 17
 Durchsuchen von Personen
 1
@@ -366,13 +458,6 @@ der Identität erforderlich ist.
 2
 Die Durchsuchung ist von einer Person gleichen Geschlechts vorzunehmen, es sei
 denn, die Massnahme ertrage keinen Aufschub.
-4)
-
-SR 210
-
-7
-
-613.000
 Art. 18
 Durchsuchen von Sachen
 1
@@ -388,6 +473,10 @@ Verdacht besteht, dass sich in ihnen ein Gegenstand befindet, der sicherzustelle
 Die Massnahme wird wenn möglich in Gegenwart der Person durchgeführt, welche
 die Sachherrschaft ausübt. Erfolgt die Massnahme in Abwesenheit dieser Person,
 wird ein Protokoll erstellt.
+
+9
+
+613.000
 Art. 19
 Betreten von Grundstücken
 1
@@ -427,10 +516,6 @@ Kantonspolizei die Sachen an die berechtigte Person herauszugeben.
 Werden diese Sachen trotz Aufforderung mit Fristansetzung nicht abgeholt, erhebt
 niemand Anspruch auf die Sachen oder sind sie schneller Wertverminderung ausgesetzt, dürfen sie verwertet oder, wenn eine Verwertung nicht möglich ist, vernichtet
 werden.
-
-8
-
-613.000
 Art. 21a *
 
 Präventive Überwachungsmassnahmen
@@ -447,7 +532,12 @@ c)
 verdeckten Vorermittlungen, soweit es um die Erkennung und Verhinderung
 von Straftaten im Sinne von Artikel 286 Absatz 2 der Strafprozessordnung
 geht;
+
+10
+
+613.000
 d)
+
 präventiven technischen Überwachungsgeräten, soweit es um die Erkennung
 und Verhinderung von Straftaten im Sinne von Artikel 269 Absatz 2 der Strafprozessordnung geht.
 2
@@ -475,12 +565,7 @@ Art. 21c *
 3. Präventive verdeckte Fahndung
 1
 Auf den Begriff der präventiven verdeckten Fahndung ist Artikel 298a der Strafprozessordnung sinngemäss anwendbar.
-
-9
-
-613.000
 2
-
 Präventive verdeckte Fahndungen ordnet eine Polizeioffizierin oder ein Polizeioffizier an.
 3
 Dauern sie länger als einen Monat, entscheidet die Polizeikommandantin oder der
@@ -492,7 +577,12 @@ Art. 21d *
 4. Verdeckte Vorermittlung
 1
 Auf den Begriff der verdeckten Vorermittlung ist Artikel 285a der Strafprozessordnung sinngemäss anwendbar.
+
+11
+
+613.000
 2
+
 Die Einsätze von verdeckten Ermittlerinnen und Ermittlern ordnet die Polizeikommandantin oder der Polizeikommandant an.
 3
 Die Anordnung bedarf der Genehmigung durch das kantonale Zwangsmassnahmengericht. Auf das Genehmigungsverfahren ist Artikel 289 der Strafprozessordnung sinngemäss anwendbar.
@@ -523,9 +613,6 @@ oder verändert werden.
 Von der Legende darf erst Gebrauch gemacht werden, wenn die Genehmigung für
 den Einsatz nach Artikel 21d Absatz 3 dieses Gesetzes oder nach Artikel 289 der
 Strafprozessordnung vorliegt.
-10
-
-613.000
 Art. 21g *
 Informantinnen und Informanten, Vertrauenspersonen
 1
@@ -537,9 +624,11 @@ Informationen weiter.
 3
 Vertrauenspersonen beschaffen auf Anordnung der Kantonspolizei Informationen.
 Art. 22 *
+12
 
 …
 
+613.000
 Art. 22a *
 Verdeckte Überwachung allgemein zugänglicher Orte
 1
@@ -576,9 +665,6 @@ Die automatisiert erfassten Daten werden vernichtet: *
 a) * bei fehlender Übereinstimmung mit einer Datenbank spätestens nach 90 Tagen;
 b) * bei Übereinstimmung mit einer Datenbank nach den Bestimmungen des
 betreffenden Verwaltungs- oder Strafverfahrens.
-11
-
-613.000
 Art. 22c *
 Einsatzbezogene Informationsbeschaffung und Überwachung
 1
@@ -589,11 +675,15 @@ um ihre Angehörigen sowie Dritte vor einer erheblichen Gefahr zu schützen.
 Sie kann allgemein zugängliche Orte mit körpernah getragenen Bild- und Tonaufzeichnungsgeräten überwachen, um Straftaten zu verhindern.
 3
 Werden Personendaten erhoben, richtet sich ihre Bearbeitung nach Artikel 22a.
+
+13
+
+613.000
 Art. 22d *
 Überwachung des Post- und Fernmeldeverkehrs
 1
 Die Kantonspolizei ordnet die Überwachung des Post- und Fernmeldeverkehrs für
-eine Notsuche und für die Fahndung nach verurteilten Personen nach dem Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs5) an.
+eine Notsuche und für die Fahndung nach verurteilten Personen nach dem Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs4) an.
 2
 Die Einzelrichterin oder der Einzelrichter des kantonalen Zwangsmassnahmengerichts genehmigt diese Anordnung und trifft die für die Wahrung des Berufsgeheimnisses erforderlichen Massnahmen.
 3
@@ -624,15 +714,7 @@ Schusswaffengebrauch
 Der Einsatz von Schusswaffen ist zulässig:
 a)
 bei einem unmittelbaren gefährlichen Angriff oder einer entsprechenden Drohung gegen Angehörige der Kantonspolizei oder gegen Dritte;
-5)
-
-12
-
-SR 780.1
-
-613.000
 b)
-
 zur Anhaltung von Personen, die ein schweres Verbrechen oder ein schweres
 Vergehen begangen haben oder dessen dringend verdächtigt werden und die
 der Festnahme oder dem Freiheitsentzug zu entfliehen versuchen;
@@ -643,7 +725,15 @@ Leben darstellen und der Festnahme oder dem Freiheitsentzug zu entfliehen
 versuchen;
 d)
 zur Befreiung von Geiseln;
+4)
+
+14
+
+SR 780.1
+
+613.000
 e)
+
 zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder
 schweren Vergehens an Einrichtungen, die für die Allgemeinheit wegen ihres
 Schadenpotentials eine besondere Gefahr darstellen.
@@ -675,10 +765,6 @@ Die Datenbearbeitung umfasst auch die besonders schützenswerten Personendaten u
 3
 Daten, welche im Zusammenhang mit den gerichtspolizeilichen Aufgaben stehen,
 sind von den übrigen Daten getrennt zu bearbeiten.
-
-13
-
-613.000
 Art. 27a *
 Datenbeschaffung
 1
@@ -690,13 +776,13 @@ Sie kann Daten ausländischer, eidgenössischer und kantonaler Polizei-, Strafve
 3
 Öffentliche Organe oder Behörden sowie Private geben der Kantonspolizei Daten
 bekannt, soweit dies zur Erfüllung der polizeilichen Aufgabe notwendig ist. Sie können ihr die Daten im Abrufverfahren zugänglich machen.
-Art. 28
-Daten über gewaltbereite Personen
-1
-Die Kantonspolizei ist ermächtigt, Daten über gewaltbereite Personen zu bearbeiten und an gefährdete Stellen und Personen weiterzuleiten.
-2
-Behörden, Ämter und Einzelpersonen sind berechtigt, der Kantonspolizei über
-gewaltbereite Personen Meldung zu erstatten und Auskünfte zu erteilen.
+15
+
+613.000
+Art. 28 *
+
+…
+
 Art. 29
 Datenbekanntgabe *
 1
@@ -724,10 +810,6 @@ eine längere Aufbewahrungsdauer im Interesse der Betroffenen liegt; oder
 c)
 überwiegende gerichts- oder sicherheitspolizeiliche Interessen eine längere
 Aufbewahrungsdauer erfordern.
-
-14
-
-613.000
 Art. 29b *
 Datenaustausch in der automatisierten Fahrzeugfahndung
 1
@@ -740,6 +822,131 @@ Sie kann den in Absatz 1 genannten Behörden, ausgenommen dem Bundesamt für
 Strassen, Daten der automatisierten Fahrzeugfahndung zu den in Artikel 22b Absatz 1 genannten Zwecken im Abrufverfahren bekanntgeben.
 3
 Dazu kann sie Schnittstellen mit den Systemen zur automatisierten Fahrzeugerfassung dieser Behörden einrichten.
+Art. 29c *
+
+Bedrohungsmanagement
+1. Begriffe
+1
+Als potenziell gewaltbereite Person gilt eine Person, die ein bedrohliches Verhalten
+zeigt. Bedrohlich verhält sich insbesondere:
+a)
+wer Gewalt gegen eine Person androht;
+b)
+wer eine Person verfolgt, belästigt oder bedroht;
+c)
+wer Gewaltphantasien äussert;
+d)
+wer Gewalt gegen eine Person anwendet.
+16
+
+613.000
+2
+
+Als gewaltbereite Person gilt eine Person, wenn ihr Verhalten oder ihre Äusserungen die Annahme rechtfertigen, dass sie eine schwere Gewalttat begehen wird.
+Schwere Gewalttaten sind:
+a)
+Verbrechen oder schwere Vergehen, durch welche die physische, psychische
+oder sexuelle Integrität einer Person schwer beeinträchtigt wird;
+b)
+Verbrechen oder Vergehen, durch welche die physische, psychische oder sexuelle Integrität einer Person beeinträchtigt wird, wenn dadurch terroristische
+oder gewalttätig-extremistische Aktivitäten im Sinne des Bundesgesetzes über
+den Nachrichtendienst5) unterstützt werden.
+3
+Als gewaltbetroffene Person gilt das potenzielle Opfer einer gewaltbereiten Person.
+4
+Die zuständige Stelle ist die Organisationseinheit, die bei der Kantonspolizei für
+das Bedrohungsmanagement zuständig ist.
+Art. 29d *
+2. Datenbearbeitung
+1
+Die zuständige Stelle darf Daten, einschliesslich besonders schützenswerter Personendaten, über potenziell gewaltbereite und gewaltbereite sowie gewaltbetroffene
+Personen bearbeiten und Persönlichkeitsprofile über gewaltbereite Personen erstellen, soweit dies notwendig ist, um eine schwere Gewalttat gemäss Artikel 29c Absatz 2 zu erkennen oder zu verhindern.
+2
+Daten, einschliesslich besonders schützenswerter Personendaten, über andere Personen darf die zuständige Stelle bearbeiten, wenn die gewaltbereite oder gewaltbetroffene Person mit diesen Personen in Kontakt steht oder gestanden ist und die Datenbearbeitung notwendig ist, um eine schwere Gewalttat gemäss Artikel 29c Absatz 2 zu erkennen oder zu verhindern.
+Art. 29e *
+3. Meldung
+1
+Personen, die öffentliche Aufgaben wahrnehmen, und Gesundheitsfachpersonen
+gemäss Artikel 4 Absatz 1 Litera b des Gesetzes zum Schutz der Gesundheit im
+Kanton Graubünden6) sowie deren Hilfspersonen können der zuständigen Stelle potenziell gewaltbereite Personen melden.
+2
+Die Meldung kann den Namen, die Adresse oder den Aufenthaltsort und die Telefonnummer der potenziell gewaltbereiten Person sowie alle für die Beurteilung des
+Gewaltpotenzials relevanten Umstände beinhalten.
+3
+Wenn die zuständige Stelle sich für unzuständig hält, leitet sie Meldungen an die
+für zuständig erachtete Behörde weiter.
+
+5)
+6)
+
+SR 121
+BR 500.000
+
+17
+
+613.000
+Art. 29f *
+4. Aufnahme
+1
+Um entscheiden zu können, ob eine potenziell gewaltbereite Person in das Bedrohungsmanagement aufzunehmen ist, kann die zuständige Stelle folgende Abklärungen treffen:
+a)
+Daten der Kantonspolizei einsehen und im Abrufverfahren abfragen;
+b)
+bei der meldenden Person Informationen einholen;
+c)
+bei der Person, deren Informationen dazu geführt haben, dass eine Person als
+potenziell gewaltbereite Person eingestuft wurde, Informationen einholen.
+2
+Die zuständige Stelle kann Personen gemäss Absatz 1 Litera b und Litera c über
+das Ergebnis der Aufnahmeprüfung informieren, soweit dies sachlich gerechtfertigt
+ist.
+Art. 29g *
+5. Datenbeschaffung und Datenbekanntgabe
+1
+Die zuständige Stelle kann bei Behörden des Bundes, der Kantone, der Gemeinden
+oder eines anderen Staates, Fachpersonen, privaten Organisationen und Privatpersonen Auskünfte über gewaltbereite und gewaltbetroffene Personen einholen und ihnen Daten, einschliesslich besonders schützenswerter Personendaten, über die
+gewaltbereite und die gewaltbetroffene Person bekanntgeben, soweit dies notwendig
+ist, um:
+a)
+das Gewaltpotenzial einer gewaltbereiten Person einzuschätzen;
+b)
+die Massnahmen zur Gefahrenabwehr zu bestimmen;
+c)
+das Vorgehen zur Gefahrenabwehr umzusetzen und zu koordinieren.
+2
+Die zuständige Stelle kann zur Datenbeschaffung und Datenbekanntgabe gemäss
+Absatz 1 Fallkonferenzen mit Behörden, Fachpersonen und privaten Organisationen
+durchführen. Die Teilnehmenden sind berechtigt, Daten, einschliesslich besonders
+schützenswerter Personendaten, auszutauschen.
+3
+Die zuständige Stelle kann Personen aus dem privaten Umfeld der gewaltbereiten
+und der gewaltbetroffenen Person befragen, wenn die Gefahrenlage aufgrund anderer Abklärungen nicht oder nur mit unverhältnismässig grossem Aufwand zuverlässig eingeschätzt werden kann. Befragungen im Umfeld der gewaltbetroffenen Person sind nur mit der Zustimmung der gewaltbetroffenen Person zulässig.
+4
+Beschafft die zuständige Stelle Daten nicht bei der gewaltbereiten Person, informiert sie die gewaltbereite Person über den Grund, die Art und die Dauer der Datenbearbeitung, sobald der mit der Datenbearbeitung verbundene Zweck dies zulässt.
+Die Mitteilung unterbleibt, wenn dies zum Schutz überwiegender öffentlicher oder
+privater Interessen notwendig ist.
+Art. 29h *
+6. Information und Beratung
+1
+Die zuständige Stelle informiert die gewaltbetroffene Person über die Gefährdung
+und berät sie bezüglich der zu treffenden Schutzmassnahmen, wenn dies notwendig
+ist, um sie vor einer Gefahr für ihre physische, psychische oder sexuelle Integrität zu
+schützen.
+
+18
+
+613.000
+2
+
+Die zuständige Stelle wahrt bei der Information und Beratung soweit möglich die
+Persönlichkeitsrechte der gewaltbereiten Person.
+Art. 29i *
+7. Anzeigerecht
+1
+Die zuständige Stelle ist berechtigt, bei einer Strafverfolgungsbehörde von Amtes
+wegen zu verfolgende Verbrechen und Vergehen, von denen sie im Rahmen des Bedrohungsmanagements Kenntnis erhalten hat und durch welche die physische,
+psychische oder sexuelle Integrität einer Person mutmasslich beeinträchtigt wurde,
+anzuzeigen, ohne vom Amtsgeheimnis entbunden werden zu müssen.
 Art. 30
 Einzelheiten
 1
@@ -758,7 +965,7 @@ In gerichtspolizeilichen Angelegenheiten untersteht die Kantonspolizei den Organ
 Art. 32
 Personalrecht
 1
-Soweit dieses Gesetz und die dazugehörigen Ausführungsbestimmungen 6) keine
+Soweit dieses Gesetz und die dazugehörigen Ausführungsbestimmungen 7) keine
 besonderen Bestimmungen enthalten, gilt für Polizistinnen und Polizisten das kantonale Personalrecht.
 2
 Für Polizistinnen und Polizisten besteht eine Wohnsitz- und Versetzungspflicht.
@@ -770,11 +977,12 @@ Art. 33
 Ausweispflicht
 1
 Polizistinnen und Polizisten haben sich bei jeder Amtshandlung auszuweisen, uniformierte Polizistinnen und Polizisten nur auf Verlangen.
-6)
+
+7)
 
 BR 613.100
 
-15
+19
 
 613.000
 8. Rechte und Pflichten Dritter
@@ -813,7 +1021,7 @@ Erfüllung ihrer Aufgaben Hilfe geleistet haben, den Schaden, den sie bei der Hi
 Der Kanton und die Gemeinden nehmen Rückgriff auf Dritte, die für den Schaden
 haften.
 
-16
+20
 
 613.000
 10. Übertretungsstrafrecht *
@@ -863,7 +1071,7 @@ Mit Busse wird bestraft, wer:
 a)
 einer Behörde oder einer Amtsperson, die sich gehörig ausweisen, auf berechtigte Aufforderung hin die Angabe des Namens oder der Wohnung oder andere Auskünfte zur Person verweigert oder darüber vorsätzlich unrichtige Angaben macht;
 
-17
+21
 
 613.000
 b)
@@ -884,7 +1092,7 @@ Art. 36h *
 Verunreinigung fremden Eigentums
 1
 Wer vorsätzlich öffentliche Sachen oder fremdes Privateigentum verunreinigt,
-wird, sofern nicht Sachbeschädigung gemäss Art. 144 StGB7) vorliegt, mit Busse bestraft.
+wird, sofern nicht Sachbeschädigung gemäss Art. 144 StGB8) vorliegt, mit Busse bestraft.
 2
 Die Verunreinigung von Privateigentum wird nur auf Antrag verfolgt.
 Art. 36i *
@@ -905,9 +1113,9 @@ Die Gemeinden sind auf ihrem Gebiet befugt, Verstösse gegen Artikel 36c, Artike
 Die Widerhandlungen können im Ordnungsbussenverfahren nach kantonalem
 Recht geahndet werden. *
 
-7)
+8)
 
-18
+22
 
 SR 311.0
 
@@ -946,7 +1154,7 @@ einer Busse bis zu 10 000 Franken bestraft.
 11. Schlussbestimmungen *
 Art. 37
 
-Änderung bisherigen Rechts8)
+Änderung bisherigen Rechts9)
 
 Art. 38
 Übergangsbestimmung
@@ -956,23 +1164,23 @@ ihre Ausbildung und Ausrüstung anzupassen.
 Art. 39
 Ausführungsbestimmungen
 1
-Die Regierung erlässt die notwendigen Ausführungsbestimmungen9).
+Die Regierung erlässt die notwendigen Ausführungsbestimmungen10).
 Art. 40
 Referendum und In-Kraft-Treten
 1
 Dieses Gesetz untersteht dem fakultativen Referendum.
 2
-Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens10) dieses Gesetzes.
-8)
+Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens11) dieses Gesetzes.
+9)
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 BR 613.100
-10)
+11)
 Die Referendumsfrist ist am 26. Januar 2005 unbenutzt abgelaufen; Mit RB vom 21. Juni
 2005 auf den 1. Juli 2005 in Kraft gesetzt.
-9)
+10)
 
-19
+23
 
 613.000
 
@@ -1040,7 +1248,7 @@ Beschluss
 31.08.2018
 31.08.2018
 
-20
+24
 
 Inkrafttreten
 01.07.2005
@@ -1310,6 +1518,39 @@ Beschluss
 27.08.2021
 27.08.2021
 14.06.2022
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
 
 Inkrafttreten
 01.01.2019
@@ -1330,6 +1571,39 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Art. 29a
@@ -1350,6 +1624,39 @@ Art. 22b Abs. 3, a)
 Art. 22b Abs. 3, b)
 Art. 29b
 Art. 22d Abs. 3
+Art. 2 Abs. 1, b)
+Art. 10 Abs. 2
+Art. 10 Abs. 4
+Art. 12a
+Art. 15 Abs. 1
+Art. 15 Abs. 1, a)
+Art. 15 Abs. 1, d)
+Art. 15 Abs. 1, e)
+Art. 16
+Art. 16 Abs. 1
+Art. 16 Abs. 1, a)
+Art. 16 Abs. 1, b)
+Art. 16 Abs. 1, c)
+Art. 16 Abs. 2
+Art. 16 Abs. 2, a)
+Art. 16 Abs. 2, b)
+Art. 16 Abs. 2, c)
+Art. 16 Abs. 2, d)
+Art. 16 Abs. 3
+Art. 16a
+Art. 16a Abs. 1
+Art. 16a Abs. 2
+Art. 16a Abs. 3
+Art. 16b
+Art. 16c
+Art. 28
+Art. 29c
+Art. 29d
+Art. 29e
+Art. 29f
+Art. 29g
+Art. 29h
+Art. 29i
 
 Änderung
 eingefügt
@@ -1370,6 +1677,39 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2018-023
@@ -1390,8 +1730,41 @@ AGS Fundstelle
 2021-049
 2021-049
 2023-008
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
 
-21
+25
 
 613.000
 
@@ -1399,6 +1772,7 @@ AGS Fundstelle
 Element
 Erlass
 Art. 1 Abs. 3
+Art. 2 Abs. 1, b)
 Art. 2 Abs. 1, g)
 Art. 3
 Art. 3 Abs. 1
@@ -1410,19 +1784,43 @@ Art. 4
 Art. 4 Abs. 6
 Art. 5
 Art. 5a
+Art. 10 Abs. 2
+Art. 10 Abs. 4
+Art. 12a
 Art. 13 Abs. 3
 Art. 14
+Art. 15 Abs. 1
+Art. 15 Abs. 1, a)
+Art. 15 Abs. 1, d)
+Art. 15 Abs. 1, e)
+Art. 16
 Art. 16
 Art. 16
 Art. 16 Abs. 1
 Art. 16 Abs. 1
+Art. 16 Abs. 1
+Art. 16 Abs. 1, a)
 Art. 16 Abs. 1, b)
 Art. 16 Abs. 1, b)
 Art. 16 Abs. 1, b)
+Art. 16 Abs. 1, b)
+Art. 16 Abs. 1, c)
 Art. 16 Abs. 2
 Art. 16 Abs. 2
+Art. 16 Abs. 2
+Art. 16 Abs. 2, a)
+Art. 16 Abs. 2, b)
+Art. 16 Abs. 2, c)
+Art. 16 Abs. 2, d)
+Art. 16 Abs. 3
 Art. 16 Abs. 4
 Art. 16a
+Art. 16a
+Art. 16a Abs. 1
+Art. 16a Abs. 2
+Art. 16a Abs. 3
+Art. 16b
+Art. 16c
 Art. 21a
 Art. 21b
 Art. 21c
@@ -1433,6 +1831,259 @@ Art. 21g
 Art. 22
 Art. 22 Abs. 2
 Art. 22a
+
+26
+
+Beschluss
+20.10.2004
+16.10.2010
+27.08.2025
+31.08.2018
+17.10.2017
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+17.10.2017
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+27.08.2025
+27.08.2025
+27.08.2025
+31.08.2018
+07.12.2011
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2009
+27.08.2021
+27.08.2025
+02.02.2016
+31.08.2018
+27.08.2025
+27.08.2025
+07.12.2011
+02.02.2016
+31.08.2018
+27.08.2025
+27.08.2025
+16.06.2010
+02.02.2016
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2021
+27.08.2021
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+16.06.2010
+31.08.2018
+
+Inkrafttreten
+01.07.2005
+01.01.2011
+01.01.2026
+01.01.2019
+01.07.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.07.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2019
+01.01.2013
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2010
+01.01.2022
+01.01.2026
+01.01.2017
+01.01.2019
+01.01.2026
+01.01.2026
+01.01.2013
+01.01.2017
+01.01.2019
+01.01.2026
+01.01.2026
+01.01.2011
+01.01.2017
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2022
+01.01.2022
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2011
+01.01.2019
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+eingefügt
+Titel geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+
+AGS Fundstelle
+2010, 2407
+2025-071
+2018-023
+2018-002
+2018-023
+2018-023
+2018-023
+2018-023
+2018-002
+2018-023
+2018-023
+2018-023
+2018-023
+2025-071
+2025-071
+2025-071
+2018-023
+2025-071
+2025-071
+2025-071
+2025-071
+2021-049
+2025-071
+2016-001
+2018-023
+2025-071
+2025-071
+2016-001
+2018-023
+2025-071
+2025-071
+2010, 2491
+2016-001
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2021-049
+2021-049
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2010, 2407
+2018-023
+
+613.000
+Element
 Art. 22b
 Art. 22b
 Art. 22b Abs. 1
@@ -1451,266 +2102,21 @@ Art. 26a
 Art. 27 Abs. 1bis
 Art. 27 Abs. 2
 Art. 27a
+Art. 28
 Art. 29
 Art. 29 Abs. 1
 Art. 29 Abs. 2
 Art. 29 Abs. 3
 Art. 29a
 Art. 29b
+Art. 29c
+Art. 29d
+Art. 29e
+Art. 29f
+Art. 29g
+Art. 29h
+Art. 29i
 Titel 10.
-
-22
-
-Beschluss
-20.10.2004
-16.10.2010
-31.08.2018
-17.10.2017
-31.08.2018
-31.08.2018
-31.08.2018
-31.08.2018
-17.10.2017
-31.08.2018
-31.08.2018
-31.08.2018
-31.08.2018
-31.08.2018
-07.12.2011
-27.08.2009
-27.08.2021
-02.02.2016
-31.08.2018
-07.12.2011
-02.02.2016
-31.08.2018
-16.06.2010
-02.02.2016
-27.08.2021
-27.08.2021
-31.08.2018
-31.08.2018
-31.08.2018
-31.08.2018
-31.08.2018
-31.08.2018
-31.08.2018
-31.08.2018
-16.06.2010
-31.08.2018
-31.08.2018
-27.08.2021
-27.08.2021
-27.08.2021
-27.08.2021
-27.08.2021
-27.08.2021
-27.08.2021
-27.08.2021
-27.08.2021
-31.08.2018
-31.08.2018
-14.06.2022
-16.06.2010
-31.08.2018
-31.08.2018
-31.08.2018
-31.08.2018
-31.08.2018
-31.08.2018
-31.08.2018
-31.08.2018
-31.08.2018
-27.08.2021
-16.06.2010
-
-Inkrafttreten
-01.07.2005
-01.01.2011
-01.01.2019
-01.07.2018
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.07.2018
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2013
-01.01.2010
-01.01.2022
-01.01.2017
-01.01.2019
-01.01.2013
-01.01.2017
-01.01.2019
-01.01.2011
-01.01.2017
-01.01.2022
-01.01.2022
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2011
-01.01.2019
-01.01.2019
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2019
-01.01.2019
-01.01.2025
-01.01.2011
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2022
-01.01.2011
-
-Änderung
-Erstfassung
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-Titel geändert
-eingefügt
-Titel geändert
-eingefügt
-eingefügt
-totalrevidiert
-totalrevidiert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-
-AGS Fundstelle
-2010, 2407
-2018-023
-2018-002
-2018-023
-2018-023
-2018-023
-2018-023
-2018-002
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2021-049
-2016-001
-2018-023
-2016-001
-2018-023
-2010, 2491
-2016-001
-2021-049
-2021-049
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2010, 2407
-2018-023
-2018-023
-2021-049
-2021-049
-2021-049
-2021-049
-2021-049
-2021-049
-2021-049
-2021-049
-2021-049
-2018-023
-2018-023
-2023-008
-2010, 2407
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2021-049
-2010, 2407
-
-613.000
-Element
 Art. 36a
 Art. 36b
 Art. 36c
@@ -1731,6 +2137,39 @@ Art. 36n
 Titel 11.
 
 Beschluss
+31.08.2018
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+31.08.2018
+31.08.2018
+14.06.2022
+16.06.2010
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+27.08.2025
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+27.08.2021
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+27.08.2025
+16.06.2010
 16.06.2010
 16.06.2010
 16.06.2010
@@ -1751,6 +2190,39 @@ Beschluss
 16.06.2010
 
 Inkrafttreten
+01.01.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2019
+01.01.2019
+01.01.2025
+01.01.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2026
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2022
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1772,6 +2244,39 @@ Inkrafttreten
 
 Änderung
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1791,6 +2296,39 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2018-023
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2018-023
+2018-023
+2023-008
+2010, 2407
+2018-023
+2018-023
+2018-023
+2018-023
+2025-071
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2021-049
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2010, 2407
 2010, 2407
 2010, 2407
 2010, 2407
@@ -1810,4 +2348,4 @@ AGS Fundstelle
 2017-023
 2010, 2407
 
-23
+27
