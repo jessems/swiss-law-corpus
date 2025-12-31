@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 451.200"
 title: "Reglement für die Museen im Wettsteinhaus der Gemeinde Riehen"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20451.200/versions/4417/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20451.200/versions/6694/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4881"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 451.200
 
 Reglement für die Museen im Wettsteinhaus der Gemeinde Riehen \*
 
-Vom 26. September 1995 (Stand 1. Mai 2018)
+Vom 26. September 1995 (Stand 1. Januar 2026)
 
 Der Gemeinderat Riehen,
 
@@ -47,11 +47,11 @@ beschliesst:
 
 ###### § 5 Zusammensetzung \*
 
-<sup>1</sup> Die Kommission besteht aus einem Präsidium, einem Vizepräsidium und sieben weiteren Mitgliedern. \*
+<sup>1</sup> Die Kommission besteht aus einem Präsidium, einem Vizepräsidium und mindestens vier weiteren Mitgliedern. \*
 
 <sup>2</sup> Das Präsidium wird ex officio vom zuständigen Mitglied des Gemeinderats ausgeübt. Die Museumsleitung hat das Vizepräsidium ex officio. Sie ist stimmberechtigt. \*
 
-<sup>3</sup> Ein Mitglied wird vom Museum der Kulturen delegiert. \*
+<sup>3</sup> Ein Mitglied wird vom Museum der Kulturen delegiert. Die weiteren Mitglieder sind Fachpersonen aus den Bereichen Kultur und Kulturvermittlung. \*
 
 ###### § 6 Organisation und Beschlussfähigkeit \*
 
@@ -97,6 +97,8 @@ KB 14.10.1995
 | 17.04.2018 | 01.05.2018 | § 7 Abs. 1, lit. a) | eingefügt | KB 25.04.2018 |
 | 17.04.2018 | 01.05.2018 | § 7 Abs. 1, lit. b) | eingefügt | KB 25.04.2018 |
 | 17.04.2018 | 01.05.2018 | § 7 Abs. 1, lit. c) | eingefügt | KB 25.04.2018 |
+| 11.11.2025 | 01.01.2026 | § 5 Abs. 1 | geändert | KB 15.11.2025 |
+| 11.11.2025 | 01.01.2026 | § 5 Abs. 3 | geändert | KB 15.11.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -115,8 +117,10 @@ KB 14.10.1995
 | § 3 Abs. 1 | 17.04.2018 | 01.05.2018 | aufgehoben | KB 25.04.2018 |
 | § 5 | 17.04.2018 | 01.05.2018 | Titel geändert | KB 25.04.2018 |
 | § 5 Abs. 1 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| § 5 Abs. 1 | 11.11.2025 | 01.01.2026 | geändert | KB 15.11.2025 |
 | § 5 Abs. 2 | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
 | § 5 Abs. 3 | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
+| § 5 Abs. 3 | 11.11.2025 | 01.01.2026 | geändert | KB 15.11.2025 |
 | § 6 | 17.04.2018 | 01.05.2018 | Titel geändert | KB 25.04.2018 |
 | § 6 Abs. 1 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
 | § 6 Abs. 2 | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
