@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "741.111"
 title: "Kantonale Energieverordnung"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/253557/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20307"
 format: "pdf"
 ---
@@ -14,14 +14,16 @@ format: "pdf"
 741.111
 
 Kantonale Energieverordnung (KEnV)
-vom 26.10.2011 (Stand 01.03.2023)
+vom 26.10.2011 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 60 Absatz 2 des eidgenössischen Energiegesetzes vom 30.
 September 2016 (EnG)1), Artikel 12 Absatz 1, Artikel 13 Absatz 5 und 6, Artikel
-35, Artikel 40a Absatz 3, Artikel 41 Absatz 2, Artikel 42 Absatz 1 und 3, Artikel
-44 Absatz 1, Artikel 51 Absatz 2, Artikel 54 Absatz 2, Artikel 56 Absatz 3, Artikel 61 Absatz 1 und Artikel T1-1 Absatz 2 des kantonalen Energiegesetzes
-vom 15. Mai 2011 (Energiegesetz, KEnG)2),
+35, Artikel 39a Absatz 6, Artikel 39d Absatz 2, Artikel 39e Absatz 4, Artikel 40a
+Absatz 3, Artikel 41 Absatz 2, Artikel 42 Absatz 1 und 3, Artikel 44 Absatz 1,
+Artikel 51 Absatz 2, Artikel 54 Absatz 2, Artikel 56 Absatz 3, Artikel 61 Absatz 1
+und Artikel T1-1 Absatz 2 des kantonalen Energiegesetzes vom 15. Mai 2011
+(Energiegesetz, KEnG)2),
 auf Antrag der Bau-, Verkehrs- und Energiedirektion, *
 beschliesst:
 
@@ -287,9 +289,8 @@ Bei allen Räumen sind die Anforderungen an den Gesamtenergiedurchlassgrad (g-We
 
 2
 
-Bei gekühlten Räumen oder bei Räumen, bei denen eine Kühlung notwendig
-oder erwünscht ist, sind zusätzlich die Anforderungen an die Steuerung und die
-Windfestigkeit des Sonnenschutzes nach dem Stand der Technik einzuhalten.
+Bei gekühlten Räumen sind die Anforderungen an die Steuerung und die
+Windfestigkeit des Sonnenschutzes nach dem Stand der Technik einzuhalten. *
 Art. 17 Erleichterungen und Befreiung
 1
 Auf Gesuch hin können Erleichterungen vom winterlichen Wärmeschutz nach
@@ -350,6 +351,110 @@ Für Kühlräume mit weniger als 30 Kubikmeter Nutzvolumen sind die Anforderunge
 3
 
 4.1.2 Gebäudetechnische Anlagen und Beleuchtung *
+Art. 19a *
+Solarenergienutzung bei neuen auf Dauer angelegten Bauten
+1. Grundsatz
+1
+Neubauten und Erweiterungen nach Artikel 39a Absatz 1 KEnG sind mit Anlagen zur Solarenergienutzung im Umfang von mindestens zehn Prozent der anrechenbaren Gebäudefläche auszustatten.
+2
+
+Die Anlagen zur Solarenergienutzung sind an der neu gebauten oder erweiterten Baute zu installieren.
+Art. 19b *
+2. Geeignete Dachflächen
+1
+Als geeignet gelten Dachflächen mit einer mittleren jährlichen Sonneneinstrahlung von mindestens 1000 Kilowattstunden pro Quadratmeter.
+2
+
+Geeignete Dachflächen von Neubauten und Erweiterungen sind im Umfang
+von mindestens 60 Prozent ihrer Bruttofläche mit Anlagen zur Solarenergienutzung auszustatten.
+3
+
+Die effektiv auszustattende Fläche berechnet sich in Abhängigkeit von Wirkungsgrad und Neigungswinkel nach Anhang 9a.
+4
+
+Die minimal auszustattende Fläche kann auch an Fassaden oder auf anderen
+Dachflächen der Baute realisiert werden.
+Art. 19c *
+Kleine Wohnbauten
+1
+Der Normbedarf entspricht der Summe
+a
+
+des berechneten Wärmebedarfs für Heizung und Warmwasser nach SIANorm 380/1 «Heizwärmebedarf», Ausgabe 2016 und
+b
+des Strombedarfs für Beleuchtung, Geräte und allgemeine Gebäudetechnik nach Anhang 7.
+2
+Aus dem halben Normbedarf ergibt sich der minimal erforderliche Jahresertrag der Solaranlage.
+
+9
+
+741.111
+
+Art. 19d *
+Meldepflicht bei Erneuerungen
+1. Meldepflicht
+1
+Eine umfassende Erneuerung einer Dachfläche liegt vor, wenn mindestens 50
+Prozent deren Bruttofläche von einer Erneuerung der Eindeckung oder Abdichtung betroffen sind.
+2
+
+Von der Meldepflicht befreit sind Dachflächen mit einer Bruttofläche unter 20
+Quadratmetern.
+Art. 19e *
+2. Verfahren
+1
+Die Meldung nach Artikel 39d KEnG ist in elektronischer Form im kantonalen
+Übermittlungssystem für das Baubewilligungsverfahren einzureichen.
+2
+
+Bei baubewilligungspflichtigen Vorhaben ist die Meldung spätestens mit dem
+Baugesuch bei der Baubewilligungsbehörde einzureichen.
+3
+
+Bei baubewilligungsfreien Vorhaben ist die Meldung spätestens sieben
+Arbeitstage vor Baubeginn einzureichen.
+Art. 19f *
+3. Inhalt der Meldung
+1
+In der Meldung ist die Eignung der Dachflächen zur Solarenergienutzung mit
+den prognostizierten Energieerträgen und den geschätzten Kosten einer Anlage zur Solarenergienutzung pro Dachfläche nachzuweisen.
+2
+
+Für den Nachweis ist der Solarrechner des Bundesamtes für Energie zu verwenden.
+Art. 19g *
+Solarenergienutzung bei Parkplätzen
+1. Ausstattungspflicht
+1
+Parkplätze nach Artikel 39e Absatz 1 und 2 KEnG sind zur Solarenergienutzung geeignet, wenn sie
+a
+
+eine mittlere jährliche Sonneneinstrahlung von mindestens 1000 Kilowattstunden pro Quadratmeter aufweisen und
+b
+über einen befestigten Untergrund verfügen.
+2
+Bestehende Park-and-ride-Anlagen nach Artikel 39e Absatz 2 KEnG sind mit
+solaraktiven Überdachungen auszustatten, wenn sie umfassend saniert werden, spätestens innert zehn Jahren ab Inkrafttreten von Artikel T2-2 KEnG.
+3
+
+Keine Pflicht zur Ausstattung besteht für Parkplätze, die regelmässig für Veranstaltungen genutzt werden, die durch eine solaraktive Überdachung erheblich eingeschränkt würden.
+
+741.111
+
+10
+
+Art. 19h *
+2. Umfang und Gestaltung
+1
+Geeignete Parkflächen sind mit einer solaraktiven Überdachung im Umfang
+von mindestens 50 Prozent der gesamten Fläche auszustatten.
+2
+
+Als solaraktive Überdachung gelten über dem Parkplatz installierte fixe oder
+bewegliche Photovoltaik- oder Solarthermieanlagen.
+3
+
+Die Anforderungen an die Sicherheit für den Bau und Betrieb der solaraktiven
+Überdachungen richten sich nach dem Stand der Technik.
 Art. 20 Heizkessel
 1
 Mit fossilen Brennstoffen betriebene Heizkessel müssen die Kondensationswärme ausnützen. *
@@ -365,33 +470,37 @@ Beim Ersatz eines Wärmeerzeugers zur Gebäudebeheizung nach Artikel 40a
 Absatz 3 KEnG sind alle Gebäude, die zum Wohnen, als Verwaltung, als Schule, zum Verkauf oder als Restaurant nach der SIA-Norm 380/1 «Heizwärmebedarf», Ausgabe 2016, genutzt werden, betroffen.
 2
 
-Als Ersatz eines Wärmeerzeugers gilt, wenn entweder der Kessel, der Brenner, der Kamin oder der Öltank ersetzt werden.
-3
+Als Ersatz eines Wärmeerzeugers gilt, wenn entweder der Kessel, der Brenner, der Kamin, der Öltank oder das gesamte Heizungssystem ersetzt werden. *
+2a
 
-Die Anforderungen nach Artikel 40a Absatz 2 KEnG werden erfüllt
+Massgebend für die Bestimmung des Alters des Gebäudes ist der Zeitpunkt
+der Rechtskraft der Baubewilligung. *
+3
 
 a
 b
+c
 
+Die Anforderungen nach Artikel 40a Absatz 2 KEnG werden erfüllt
 durch die fachgerechte Umsetzung einer Standardlösung nach Anhang 4,
 durch den Nachweis, dass mindestens die Gesamtenergieeffizienzklasse
 D nach dem Gebäudeenergieausweis der Kantone (GEAK) erreicht wird
 oder ein gültiges Minergie-Zertifikat vorliegt,
-c
 wenn gegenüber dem Standardprodukt des Gasversorgers zusätzlich
 mindestens 50 Prozent erneuerbares Gas aus der Schweiz mit Herkunftsnachweis bezogen wird.
+
+11
+
+741.111
+
 4
+
 Gas gilt als erneuerbar, wenn es vollständig aus erneuerbaren Energien
 gewonnen oder mit erneuerbaren Energien produziert worden ist. Anrechenbar
 ist der zusätzlich bezogene Anteil erneuerbaren Gases gegenüber dem Standardprodukt des Gasversorgers.
 5
 
 Für die vertragliche Sicherstellung und Gewährleistung des Gasbezugs während der Nutzungsdauer der Wärmeerzeugung ist der Energieversorger verantwortlich.
-
-9
-
-741.111
-
 Art. 20b *
 Fernwärme
 1
@@ -427,24 +536,22 @@ Wassererwärmer mit weniger als 100 Litern Inhalt oder
 die Wassererwärmung mit mindestens 50 Prozent erneuerbarem Strom
 aus Eigenerzeugung.
 
+741.111
 Art. 22–26 *
 
+12
 …
-
-741.111
-
-10
 
 Art. 27 Kühlen, Be- und Entfeuchten
 1
 Anlagen zur Kühlung, Befeuchtung oder Entfeuchtung sind in bestehenden
 Bauten zulässig, *
 a * wenn der elektrische Leistungsbedarf für die Medienförderung und die
-Medienaufbereitung, einschliesslich allfälliger Kühlung, Befeuchtung, Entfeuchtung und Wasseraufbereitung zwölf Watt pro Quadratmeter Energiebezugsfläche nicht überschreitet,
+Medienaufbereitung, einschliesslich allfälliger Kühlung, Befeuchtung, Entfeuchtung und Wasseraufbereitung, zwölf Watt pro Quadratmeter Energiebezugsfläche nicht überschreitet, und
 b * die Kaltwassertemperaturen und die Leistungszahlen für die Kälteerzeugung nach dem Stand der Technik ausgelegt sind sowie die Planung und
 der Betrieb nach dem Stand der Technik erfolgen, oder
-c * eine Photovoltaikanlage zur Eigenstromerzeugung installiert wird, die den
-elektrischen Leistungsbedarf abdeckt.
+c * wenn eine Photovoltaikanlage zur Eigenstromerzeugung installiert wird,
+die den elektrischen Leistungsbedarf nach Buchstabe a abdeckt.
 2
 …*
 Art. 27a *
@@ -477,7 +584,7 @@ werden. *
 
 SN 565 387/4
 
-11
+13
 
 741.111
 
@@ -534,7 +641,7 @@ und Gebäudeautomation. Gegebenenfalls sind die Anlagen neu einzustellen.
 
 741.111
 
-12
+14
 
 4
 
@@ -581,7 +688,7 @@ KEnG richtet sich nach Anhang 7. *
 
 Elektrizität aus erneuerbarer Eigenstromerzeugung oder aus Wärmekraftkopplungsanlagen wird in die Berechnung der gewichteten Gesamtenergieeffizienz miteinbezogen. *
 
-13
+15
 
 741.111
 
@@ -593,17 +700,7 @@ Energie an die gewichtete Gesamtenergieeffizienz beträgt: *
 3
 
 Für die Gewichtung der Energieträger gelten die nationalen Gewichtungsfaktoren gemäss Anhang 7. *
-Art. 31a *
-Pflicht zur Nutzung der Sonnenenergie bei Gebäuden
-1
-Bei Neubauten mit einer anrechenbaren Gebäudefläche von mehr als 300
-Quadratmetern besteht gemäss Artikel 45a EnG die Pflicht, Sonnenenergie zu
-nutzen, wobei mindestens zehn Prozent der anrechenbaren Gebäudefläche mit
-Photovoltaik- oder Solarthermieanlagen auszurüsten sind.
-2
-
-Von der Pflicht zur Nutzung der Sonnenenergie nach Absatz 1 können Ausnahmen erteilt werden, wenn die Erstellung einer Photovoltaik- oder Solarthermieanlage wirtschaftlich unverhältnismässig ist.
-Art. 32 * … *
+Art. 31a–32 * … *
 
 4.1.4 Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
 Art. 33 Ausrüstungspflicht
@@ -626,11 +723,6 @@ pro Gebäude auszurüsten, wenn mindestens 75 Prozent der Gebäudehülle eines d
 Art. 34 Abrechnung
 1
 Für die Abrechnungen dürfen nur Geräte verwendet werden, deren Konformität durch das Eidgenössische Institut für Metrologie METAS anerkannt ist. *
-
-741.111
-
-14
-
 2
 
 Für die Verteilung der Kosten sind die Grundsätze des Abrechnungsmodells
@@ -644,6 +736,10 @@ Gebäude und Gebäudegruppen mit weniger als fünf angeschlossenen
 Nutzeinheiten sowie
 b * Heizungsanlagen, deren installierte Wärmeerzeugerleistung (inkl. Warmwasser) 20 Watt pro Quadratmeter Energiebezugsfläche nicht übersteigt.
 
+741.111
+
+16
+
 4.1.5 Weitere Befreiungen von den Minimalanforderungen
 Art. 36 Wärmekraftkopplung
 1
@@ -656,11 +752,9 @@ sowie deren Betrieb für Probeläufe von höchstens 50 Stunden pro Jahr ist ohne
 Art. 38 Ortsfeste elektrische Widerstandsheizungen
 1
 Vom Verbot ortsfester elektrischer Widerstandsheizungen nach Artikel 40 Absatz 2 KEnG befreit sind
-a
-
-die Beheizung einzelner Arbeitsplätze in ungenügend oder nicht beheizten Räumen sowie
-b
-die Notheizungen nach den Absätzen 2 und 3.
+a * die Beheizung einzelner Arbeitsplätze in ungenügend oder nicht beheizten Räumen,
+b * die Notheizungen nach den Absätzen 2 und 3 sowie
+c * elektrische Widerstandsheizungen, die ausschliesslich mit eigenproduziertem Solarstrom betrieben werden.
 2
 Bei Wärmepumpen dürfen Notheizungen bei Aussentemperaturen unter der
 Auslegetemperatur eingesetzt werden.
@@ -672,11 +766,6 @@ von 50 Prozent des Leistungsbedarfs zulässig.
 
 Wenn die Hauptheizung nicht den ganzen Leistungsbedarf decken kann, gilt
 eine zusätzliche elektrische Widerstandsheizung nicht als Notheizung.
-
-15
-
-741.111
-
 Art. 39 Heizungen im Freien
 1
 Mobile Heizungen im Freien sind von den Anforderungen gemäss Artikel 48
@@ -688,11 +777,15 @@ b
 für die Beheizung einzelner, nicht ständiger Arbeitsplätze im Freien oder
 im Interesse des Gastgewerbes.
 
+17
+
+741.111
+
 4.2 Erhöhte Anforderungen
 Art. 40
 1
 Für Neubauten, die unter Artikel 52 Absatz 3 KEnG fallen, gelten mindestens
-die Anforderungen des Minergie-P-Standards gemäss dem Reglement zur Nutzung des Produkts MINERGIE-P der Marke MINERGIE.6) *
+die Anforderungen des Minergie-A-Standards gemäss dem Reglement zur Nutzung des Produkts MINERGIE-A der Marke MINERGIE6). *
 2
 
 Für Gesamtrenovationen von bestehenden Gebäuden, die unter Artikel 52
@@ -720,15 +813,6 @@ Befreiung von den Minimalanforderungen,
 Vertragsdauer.
 3
 Die Wirtschafts-, Energie- und Umweltdirektion kann den Vertrag durch Verfügung kündigen, wenn die Verbrauchsziele nicht erreicht werden. *
-
-6)
-
-www.minergie.ch
-
-741.111
-
-16
-
 Art. 42 Befreiung
 1
 Für die Dauer des Vertrags können die Grossverbraucher von der Einhaltung
@@ -737,13 +821,22 @@ a
 b*
 c
 d
+6)
 
 Artikel 40 Absatz 2 KEnG (ortsfeste elektrische Widerstandsheizungen),
 …
 Artikel 44 Absatz 2 KEnG (Abwärmenutzung),
 Artikel 46 KEnG (Wärmenutzung bei mit erneuerbaren gasförmigen
 Brennstoffen betriebenen Elektrizitätserzeugungsanlagen),
+
+www.minergie.ch
+
+741.111
+
+18
+
 e
+
 Artikel 47 KEnG (Wärmenutzung bei mit erneuerbaren festen oder flüssigen Brennstoffen betriebenen Elektrizitätserzeugungsanlagen),
 f
 Artikel 48 KEnG (Heizungen im Freien),
@@ -772,14 +865,6 @@ Art. 44 Staatsbeiträge an Bürgschaftsgenossenschaften
 Staatsbeiträge an Bürgschaftsgenossenschaften für energietechnische Gebäudeanpassungen nach Artikel 60 KEnG richten sich nach den besonderen
 Bestimmungen des Regierungsrats.
 
-7)
-
-BSG 706.111
-
-17
-
-741.111
-
 5.1.2 Allgemeine Bestimmungen
 Art. 45 Form der Staatsbeiträge
 1
@@ -789,6 +874,14 @@ Art. 46 Empfängerinnen der Staatsbeiträge
 1
 Empfängerinnen und Empfänger von Staatsbeiträgen können Gemeinden,
 Planungsregionen, Regionalkonferenzen, Gemeindeverbindungen, andere juristische Personen oder natürliche Personen sein.
+7)
+
+BSG 706.111
+
+19
+
+741.111
+
 2
 
 Für Gebäude und Anlagen, die ganz oder mehrheitlich im Eigentum des Bundes oder des Kantons stehen, werden keine Beiträge gewährt.
@@ -823,11 +916,6 @@ Die für die Bewilligung der Ausgabe zuständige Behörde setzt in der Beitragsz
 den anwendbaren Beitragssatz fest. Es gelten dabei die durch die zuständige
 Behörde definierten Bedingungen und Auflagen im Zeitpunkt der Einreichung
 des Gesuchs. *
-
-741.111
-
-18
-
 Art. 50 Auszahlung
 1
 Staatsbeiträge werden nur aufgrund von vollständigen Abrechnungsunterlagen ausbezahlt.
@@ -835,6 +923,10 @@ Staatsbeiträge werden nur aufgrund von vollständigen Abrechnungsunterlagen aus
 
 Finanzhilfen werden im Rahmen der zur Verfügung stehenden finanziellen
 Mittel ausbezahlt.
+
+741.111
+
+20
 
 5.1.3 Information, Weiterbildung und Energieberatungsstellen
 Art. 51 Information
@@ -846,6 +938,13 @@ Art. 52 Aus- und Weiterbildung
 Veranstaltungen Dritter zur Aus- und Weiterbildung von Berufsfachleuten im
 Energiebereich, wie Fachleuten aus Hochbau und Gebäudetechnik, sowie von
 Baubehörden können mit Finanzhilfen unterstützt werden.
+Art. 52a *
+Finanzhilfen für Gemeinden
+1
+Der Kanton kann Gemeinden Finanzhilfen für die Erarbeitung von Strategien,
+Konzepten und Beurteilungen sowie für die Durchführung von weiteren
+Projekten in den Bereichen Energie, Klima und nachhaltige Entwicklung
+gewähren.
 Art. 53 Energieberatungsstellen
 1. Abgeltungen
 1
@@ -861,7 +960,8 @@ Das Amt für Umwelt und Energie kann mit den Planungsregionen und Regionalkonfer
 Art. 54 2. Aufgaben und Qualitätsanforderungen
 1
 Die Energieberatungsstellen beraten Privatpersonen, Unternehmen und
-Gemeinden in allen Energiefragen und unterstützen Bund und Kanton bei Informationskampagnen.
+Gemeinden in Energie- und Klimafragen und unterstützen Bund und Kanton
+bei Informationskampagnen. *
 2
 
 a
@@ -873,7 +973,7 @@ bei der Beratung die Zielsetzungen des KEnG berücksichtigt werden,
 die Beratung firmen- und produktneutral erfolgt,
 Personen, die für die Energieberatungsstelle im Auftragsverhältnis beratend tätig sind, diese Beratung klar von ihrer übrigen Tätigkeit trennen.
 
-19
+21
 
 741.111
 
@@ -908,7 +1008,7 @@ für die Erhöhung der Energieeffizienz setzen sich aus den Kosten für Planung,
 Lieferung und Ausführung zusammen.
 Art. 58 Besonders energieeffiziente Gebäude
 1
-Als besonders energieeffizient im Sinne von Artikel 58 Absatz 2 KEnG gelten:
+Als besonders energieeffizient im Sinne von Artikel 59 Absatz 4 KEnG gelten: *
 a
 b
 
@@ -918,7 +1018,7 @@ Erneuerung hinsichtlich Gebäudehülle und Gesamtenergieeffizienz mindestens zur
 
 741.111
 
-20
+22
 
 Art. 59 Gebäudeanpassung und Information über Finanzhilfen
 1
@@ -935,6 +1035,13 @@ Art. 60 Zuständige Stelle
 1
 Zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion für den
 Vollzug der Energiegesetzgebung ist das Amt für Umwelt und Energie. *
+Art. 60a *
+Datenbearbeitung
+1
+Das Amt für Umwelt und Energie kann auf die zum Vollzug der Energie- und
+Klimagesetzgebung erforderlichen energierelevanten Daten der öffentlichen
+Verwaltungen und des kantonalen Übermittlungssystems für das Baubewilligungsverfahren zugreifen und die benötigten Daten bearbeiten. Der Zugriff auf
+das kantonale Übermittlungssystem erfolgt im Abrufverfahren.
 Art. 61 Nachweis der Einhaltung der Minimalanforderungen
 1
 Die Einhaltung der Minimalanforderungen ist im Baubewilligungsverfahren
@@ -952,18 +1059,24 @@ Art. 64 Ausnahmen
 1
 Das Amt für Umwelt und Energie entscheidet über Ausnahmen *
 a
+
 von den Vorschriften über die Energienutzung gemäss Artikel 36 KEnG,
+
+23
+
+741.111
+
 b
 von der Anpassungspflicht für Baudenkmäler gemäss Artikel 38 KEnG,
 c * für Heizungen im Freien gemäss Artikel 48 Absatz 2 KEnG,
-d * von der Pflicht zur Nutzung der Sonnenenergie gemäss Artikel 31a.
+d* …
 2
 Zu Ausnahmegesuchen gemäss Artikel 38 KEnG hört das Amt für Umwelt
 und Energie die kantonale Denkmalpflege an. *
+3
 
-21
-
-741.111
+Die Baubewilligungsbehörde entscheidet über Ausnahmen gemäss Artikel
+39c und 39e KEnG. *
 
 7 Übergangs- und Schlussbestimmungen
 Art. 65 Änderung von Erlassen
@@ -1004,7 +1117,7 @@ Der Staatsschreiber: Nuspliger
 
 741.111
 
-22
+24
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1227,7 +1340,7 @@ BAG-Fundstelle
 16-037
 16-037
 
-23
+25
 
 741.111
 
@@ -1512,7 +1625,7 @@ Beschluss
 16.11.2022
 16.11.2022
 
-24
+26
 Inkrafttreten
 01.01.2023
 01.01.2023
@@ -1701,7 +1814,7 @@ BAG-Fundstelle
 22-097
 22-097
 
-25
+27
 
 741.111
 
@@ -1759,14 +1872,92 @@ Anhang 7
 16.11.2022
 16.11.2022
 11.01.2023
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
 
 01.01.2023
 01.01.2023
 01.03.2023
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Anhang 8
 Anhang 9
 Art. 47 Abs. 1
+Ingress
+Art. 16 Abs. 2
+Art. 19a
+Art. 19b
+Art. 19c
+Art. 19d
+Art. 19e
+Art. 19f
+Art. 19g
+Art. 19h
+Art. 20a Abs. 2
+Art. 20a Abs. 2a
+Art. 27 Abs. 1
+Art. 27 Abs. 1, a
+Art. 27 Abs. 1, c
+Art. 31a
+Art. 38 Abs. 1, a
+Art. 38 Abs. 1, b
+Art. 38 Abs. 1, c
+Art. 40 Abs. 1
+Art. 52a
+Art. 54 Abs. 1
+Art. 58 Abs. 1
+Art. 60a
+Art. 64 Abs. 1, d
+Art. 64 Abs. 3
 
 Änderung
 aufgehoben
@@ -1788,6 +1979,32 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
 
 BAG-Fundstelle
 22-097
@@ -1807,14 +2024,63 @@ BAG-Fundstelle
 22-097
 22-097
 23-006
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
 
 741.111
+Beschluss
+22.10.2025
+22.10.2025
 
-26
+28
+Inkrafttreten
+01.01.2026
+01.01.2026
+
+Element
+Anhang 7
+Anhang 9a
+
+Änderung
+Inhalt geändert
+eingefügt
+
+BAG-Fundstelle
+25-089
+25-089
+
+29
+
+741.111
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
 Ingress
 Art. 1 Abs. 4
 Art. 1 Abs. 5
@@ -1844,22 +2110,22 @@ Art. 12 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1, b
 Art. 15 Abs. 1
+Art. 16 Abs. 2
 Art. 17 Abs. 2, c
 Titel 4.1.2
-Art. 20 Abs. 1
-Art. 20 Abs. 2
-Art. 20a
-Art. 20b
-Art. 21 Abs. 1
-Art. 21 Abs. 3
-Art. 21 Abs. 3
-Art. 21 Abs. 4
-Art. 21 Abs. 4, a
-Art. 21 Abs. 4, b
+Art. 19a
+Art. 19b
+Art. 19c
+Art. 19d
+Art. 19e
+Art. 19f
+Art. 19g
+Art. 19h
 
 Beschluss
 26.10.2011
 16.11.2022
+22.10.2025
 16.11.2022
 16.11.2022
 16.11.2022
@@ -1888,22 +2154,22 @@ Beschluss
 16.11.2022
 18.05.2016
 18.05.2016
+22.10.2025
 18.05.2016
 16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-18.05.2016
-16.11.2022
-18.05.2016
-18.05.2016
-18.05.2016
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
 
 Inkrafttreten
 01.01.2012
 01.01.2023
+01.01.2026
 01.01.2023
 01.01.2023
 01.01.2023
@@ -1932,18 +2198,17 @@ Inkrafttreten
 01.01.2023
 01.09.2016
 01.09.2016
+01.01.2026
 01.09.2016
 01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.09.2016
-01.01.2023
-01.09.2016
-01.09.2016
-01.09.2016
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Änderung
 Erstfassung
@@ -1958,6 +2223,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1979,19 +2245,19 @@ geändert
 geändert
 geändert
 geändert
-geändert
 eingefügt
 eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 11-126
 22-097
+25-089
 22-097
 22-097
 22-097
@@ -2020,21 +2286,32 @@ BAG-Fundstelle
 22-097
 16-037
 16-037
+25-089
 16-037
 22-097
-22-097
-22-097
-22-097
-22-097
-22-097
-16-037
-22-097
-16-037
-16-037
-16-037
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
+25-089
 
-27
+741.111
 Element
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 20a
+Art. 20a Abs. 2
+Art. 20a Abs. 2a
+Art. 20b
+Art. 21 Abs. 1
+Art. 21 Abs. 3
+Art. 21 Abs. 3
+Art. 21 Abs. 4
+Art. 21 Abs. 4, a
+Art. 21 Abs. 4, b
 Art. 21a
 Art. 22
 Art. 22 Abs. 3
@@ -2051,8 +2328,11 @@ Art. 26
 Art. 26 Abs. 1
 Art. 26 Abs. 2
 Art. 27 Abs. 1
+Art. 27 Abs. 1
+Art. 27 Abs. 1, a
 Art. 27 Abs. 1, a
 Art. 27 Abs. 1, b
+Art. 27 Abs. 1, c
 Art. 27 Abs. 1, c
 Art. 27 Abs. 2
 Art. 27a
@@ -2065,6 +2345,198 @@ Art. 28a
 Art. 28a Abs. 1
 Art. 28a Abs. 2, e
 Art. 28a Abs. 2, f
+
+30
+Beschluss
+16.11.2022
+16.11.2022
+16.11.2022
+22.10.2025
+22.10.2025
+16.11.2022
+16.11.2022
+18.05.2016
+16.11.2022
+18.05.2016
+18.05.2016
+18.05.2016
+16.11.2022
+16.11.2022
+18.05.2016
+16.11.2022
+18.05.2016
+18.05.2016
+18.05.2016
+16.11.2022
+18.05.2016
+18.05.2016
+16.11.2022
+18.05.2016
+16.11.2022
+18.05.2016
+18.05.2016
+16.11.2022
+22.10.2025
+16.11.2022
+22.10.2025
+16.11.2022
+16.11.2022
+22.10.2025
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+18.05.2016
+16.11.2022
+16.11.2022
+16.11.2022
+
+Inkrafttreten
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2026
+01.01.2026
+01.01.2023
+01.01.2023
+01.09.2016
+01.01.2023
+01.09.2016
+01.09.2016
+01.09.2016
+01.01.2023
+01.01.2023
+01.09.2016
+01.01.2023
+01.09.2016
+01.09.2016
+01.09.2016
+01.01.2023
+01.09.2016
+01.09.2016
+01.01.2023
+01.09.2016
+01.01.2023
+01.09.2016
+01.09.2016
+01.01.2023
+01.01.2026
+01.01.2023
+01.01.2026
+01.01.2023
+01.01.2023
+01.01.2026
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.09.2016
+01.01.2023
+01.01.2023
+01.01.2023
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+22-097
+22-097
+22-097
+25-089
+25-089
+22-097
+22-097
+16-037
+22-097
+16-037
+16-037
+16-037
+22-097
+22-097
+16-037
+22-097
+16-037
+16-037
+16-037
+22-097
+16-037
+16-037
+22-097
+16-037
+22-097
+16-037
+16-037
+22-097
+25-089
+22-097
+25-089
+22-097
+22-097
+25-089
+22-097
+22-097
+22-097
+22-097
+22-097
+22-097
+22-097
+16-037
+22-097
+22-097
+22-097
+
+31
+Element
 Art. 28b
 Art. 28b Abs. 2
 Titel 4.1.3
@@ -2080,210 +2552,23 @@ Art. 30 Abs. 3
 Art. 31
 Art. 31 Abs. 1
 Art. 31 Abs. 1
-
-741.111
-Beschluss
-16.11.2022
-16.11.2022
-18.05.2016
-16.11.2022
-18.05.2016
-18.05.2016
-18.05.2016
-16.11.2022
-18.05.2016
-18.05.2016
-16.11.2022
-18.05.2016
-16.11.2022
-18.05.2016
-18.05.2016
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-18.05.2016
-16.11.2022
-16.11.2022
-16.11.2022
-18.05.2016
-16.11.2022
-16.11.2022
-18.05.2016
-16.11.2022
-18.05.2016
-16.11.2022
-18.05.2016
-18.05.2016
-18.05.2016
-16.11.2022
-18.05.2016
-18.05.2016
-18.05.2016
-16.11.2022
-
-Inkrafttreten
-01.01.2023
-01.01.2023
-01.09.2016
-01.01.2023
-01.09.2016
-01.09.2016
-01.09.2016
-01.01.2023
-01.09.2016
-01.09.2016
-01.01.2023
-01.09.2016
-01.01.2023
-01.09.2016
-01.09.2016
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.09.2016
-01.01.2023
-01.01.2023
-01.01.2023
-01.09.2016
-01.01.2023
-01.01.2023
-01.09.2016
-01.01.2023
-01.09.2016
-01.01.2023
-01.09.2016
-01.09.2016
-01.09.2016
-01.01.2023
-01.09.2016
-01.09.2016
-01.09.2016
-01.01.2023
-
-Änderung
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-
-BAG-Fundstelle
-22-097
-22-097
-16-037
-22-097
-16-037
-16-037
-16-037
-22-097
-16-037
-16-037
-22-097
-16-037
-22-097
-16-037
-16-037
-22-097
-22-097
-22-097
-22-097
-22-097
-22-097
-22-097
-22-097
-22-097
-22-097
-22-097
-16-037
-22-097
-22-097
-22-097
-16-037
-22-097
-22-097
-16-037
-22-097
-16-037
-22-097
-16-037
-16-037
-16-037
-22-097
-16-037
-16-037
-16-037
-22-097
-
-741.111
-Element
 Art. 31 Abs. 2
 Art. 31 Abs. 2
 Art. 31 Abs. 2a
 Art. 31 Abs. 3
 Art. 31 Abs. 3
 Art. 31a
+Art. 31a
 Art. 32
 Art. 32
 Art. 32 Abs. 1
 Art. 34 Abs. 1
 Art. 35 Abs. 1, b
+Art. 38 Abs. 1, a
+Art. 38 Abs. 1, b
+Art. 38 Abs. 1, c
 Art. 39 Abs. 1
+Art. 40 Abs. 1
 Art. 40 Abs. 1
 Art. 40 Abs. 2
 Art. 41 Abs. 1
@@ -2297,42 +2582,42 @@ Art. 42 Abs. 1, o
 Art. 42 Abs. 1, p
 Art. 42 Abs. 1, q
 Art. 42 Abs. 1, q
-Art. 47 Abs. 1
-Art. 47 Abs. 1
-Art. 47 Abs. 4
-Art. 48 Abs. 1
-Art. 49 Abs. 1
-Art. 53 Abs. 3
-Art. 54 Abs. 3
-Art. 55 Abs. 1
-Art. 55 Abs. 1
-Art. 55 Abs. 1, a
-Art. 55 Abs. 1, b
-Art. 55 Abs. 1, c
-Art. 55 Abs. 1, d
-Art. 59 Abs. 2
-Art. 60 Abs. 1
-Art. 62 Abs. 1
-Art. 64 Abs. 1
-Art. 64 Abs. 1, c
-Art. 64 Abs. 1, d
-Art. 64 Abs. 2
 
-28
+741.111
 Beschluss
 18.05.2016
 16.11.2022
 16.11.2022
 18.05.2016
 16.11.2022
-16.11.2022
 18.05.2016
 16.11.2022
 18.05.2016
 18.05.2016
 18.05.2016
 16.11.2022
+18.05.2016
+18.05.2016
+18.05.2016
 16.11.2022
+18.05.2016
+16.11.2022
+16.11.2022
+18.05.2016
+16.11.2022
+16.11.2022
+22.10.2025
+18.05.2016
+16.11.2022
+18.05.2016
+18.05.2016
+18.05.2016
+22.10.2025
+22.10.2025
+22.10.2025
+16.11.2022
+16.11.2022
+22.10.2025
 16.11.2022
 17.02.2021
 17.02.2021
@@ -2345,26 +2630,6 @@ Beschluss
 18.05.2016
 18.05.2016
 16.11.2022
-18.05.2016
-11.01.2023
-16.11.2022
-17.02.2021
-16.11.2022
-17.02.2021
-16.11.2022
-17.02.2021
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-17.02.2021
-17.02.2021
-16.11.2022
-17.02.2021
-16.11.2022
-16.11.2022
-17.02.2021
 
 Inkrafttreten
 01.09.2016
@@ -2372,14 +2637,34 @@ Inkrafttreten
 01.01.2023
 01.09.2016
 01.01.2023
-01.01.2023
 01.09.2016
 01.01.2023
 01.09.2016
 01.09.2016
 01.09.2016
 01.01.2023
+01.09.2016
+01.09.2016
+01.09.2016
 01.01.2023
+01.09.2016
+01.01.2023
+01.01.2023
+01.09.2016
+01.01.2023
+01.01.2023
+01.01.2026
+01.09.2016
+01.01.2023
+01.09.2016
+01.09.2016
+01.09.2016
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2023
+01.01.2023
+01.01.2026
 01.01.2023
 01.04.2021
 01.04.2021
@@ -2392,34 +2677,30 @@ Inkrafttreten
 01.09.2016
 01.09.2016
 01.01.2023
-01.09.2016
-01.03.2023
-01.01.2023
-01.04.2021
-01.01.2023
-01.04.2021
-01.01.2023
-01.04.2021
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.04.2021
-01.04.2021
-01.01.2023
-01.04.2021
-01.01.2023
-01.01.2023
-01.04.2021
 
 Änderung
+eingefügt
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
 geändert
 geändert
 eingefügt
+aufgehoben
 Titel geändert
 aufgehoben
 geändert
@@ -2427,6 +2708,10 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2437,26 +2722,6 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
 geändert
 
@@ -2466,14 +2731,34 @@ BAG-Fundstelle
 22-097
 16-037
 22-097
-22-097
 16-037
 22-097
 16-037
 16-037
 16-037
 22-097
+16-037
+16-037
+16-037
 22-097
+16-037
+22-097
+22-097
+16-037
+22-097
+22-097
+25-089
+16-037
+22-097
+16-037
+16-037
+16-037
+25-089
+25-089
+25-089
+22-097
+22-097
+25-089
 22-097
 21-016
 21-016
@@ -2486,32 +2771,38 @@ BAG-Fundstelle
 16-037
 16-037
 22-097
-16-037
-23-006
-22-097
-21-016
-22-097
-21-016
-22-097
-21-016
-22-097
-22-097
-22-097
-22-097
-22-097
-21-016
-21-016
-22-097
-21-016
-22-097
-22-097
-21-016
-
-29
 
 741.111
 
+32
+
 Element
+Art. 47 Abs. 1
+Art. 47 Abs. 1
+Art. 47 Abs. 4
+Art. 48 Abs. 1
+Art. 49 Abs. 1
+Art. 52a
+Art. 53 Abs. 3
+Art. 54 Abs. 1
+Art. 54 Abs. 3
+Art. 55 Abs. 1
+Art. 55 Abs. 1
+Art. 55 Abs. 1, a
+Art. 55 Abs. 1, b
+Art. 55 Abs. 1, c
+Art. 55 Abs. 1, d
+Art. 58 Abs. 1
+Art. 59 Abs. 2
+Art. 60 Abs. 1
+Art. 60a
+Art. 62 Abs. 1
+Art. 64 Abs. 1
+Art. 64 Abs. 1, c
+Art. 64 Abs. 1, d
+Art. 64 Abs. 1, d
+Art. 64 Abs. 2
+Art. 64 Abs. 3
 Titel T1
 Art. T1-1
 Anhang 1
@@ -2521,6 +2812,32 @@ Anhang 3
 Anhang 4
 
 Beschluss
+18.05.2016
+11.01.2023
+16.11.2022
+17.02.2021
+16.11.2022
+22.10.2025
+17.02.2021
+22.10.2025
+16.11.2022
+17.02.2021
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+22.10.2025
+17.02.2021
+17.02.2021
+22.10.2025
+16.11.2022
+17.02.2021
+16.11.2022
+16.11.2022
+22.10.2025
+17.02.2021
+22.10.2025
 16.11.2022
 16.11.2022
 18.05.2016
@@ -2530,6 +2847,32 @@ Beschluss
 16.11.2022
 
 Inkrafttreten
+01.09.2016
+01.03.2023
+01.01.2023
+01.04.2021
+01.01.2023
+01.01.2026
+01.04.2021
+01.01.2026
+01.01.2023
+01.04.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2026
+01.04.2021
+01.04.2021
+01.01.2026
+01.01.2023
+01.04.2021
+01.01.2023
+01.01.2023
+01.01.2026
+01.04.2021
+01.01.2026
 01.01.2023
 01.01.2023
 01.09.2016
@@ -2556,27 +2899,53 @@ Anhang 7
 
 01.01.2023
 
+Anhang 7
 Anhang 8
 
+22.10.2025
 18.05.2016
 
+01.01.2026
 01.09.2016
 
 Anhang 8
 Anhang 9
-Anhang 9
 
 16.11.2022
 18.05.2016
-16.11.2022
 
 01.01.2023
 01.09.2016
-01.01.2023
 
 Änderung
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
 eingefügt
 eingefügt
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2589,28 +2958,76 @@ Name und Inhalt
 geändert
 Name und Inhalt
 geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 aufgehoben
 eingefügt
+
+BAG-Fundstelle
+16-037
+23-006
+22-097
+21-016
+22-097
+25-089
+21-016
+25-089
+22-097
+21-016
+22-097
+22-097
+22-097
+22-097
+22-097
+25-089
+21-016
+21-016
+25-089
+22-097
+21-016
+22-097
+22-097
+25-089
+21-016
+25-089
+22-097
+22-097
+16-037
+16-037
+16-037
+22-097
+22-097
+22-097
+22-097
+16-037
+22-097
+25-089
+16-037
+22-097
+16-037
+
+33
+Element
+Anhang 9
+Anhang 9a
+
+741.111
+Beschluss
+16.11.2022
+22.10.2025
+
+Inkrafttreten
+01.01.2023
+01.01.2026
+
+Änderung
 aufgehoben
+eingefügt
 
 BAG-Fundstelle
 22-097
-22-097
-16-037
-16-037
-16-037
-22-097
-22-097
-22-097
-22-097
-16-037
-22-097
-16-037
-22-097
-16-037
-22-097
+25-089
 
 1
 
@@ -2997,7 +3414,7 @@ Wenn gegenüber dem Standardprodukt des Gasversorgers mindestens 50 Prozent erne
 741.111-A7
 
 Anhang 7 zu Artikel 30 Absatz 1 und Artikel 31 Absatz 3
-(Stand 01.01.2023)
+(Stand 01.01.2026)
 
 Die gewichtete Gesamtenergieeffizienz pro Jahr für Heizung, Warmwasser, Lüftung, Klimatisierung, Beleuchtung, Geräte und allgemeine Gebäudetechnik in Neubauten darf den folgenden Wert nicht überschreiten:
 Grenzwerte für Neubauten
@@ -3043,9 +3460,9 @@ gGEE = gewichtete Gesamtenergieeffizienz (in kWh/m2 EBF) für Heizung, Warmwasse
 Lüftung und Klimatisierung, Beleuchtung, Geräte und allgemeine Gebäudetechnik, abzüglich Anteil Eigenstromerzeugung.
 
 Berechnung der gewichteten Gesamtenergieeffizienz pro Jahr:
-Zur Berechnung der gewichteten Gesamtenergieeffizienz pro Jahr für Heizung,
-Warmwasser, Lüftung, Klimatisierung, Beleuchtung, Geräte und allgemeine Gebäudetechnik, wird die Gesamtbilanz berechnet aus der Summe der zugeführten
-Energien, abzüglich der eigengenutzten Energie und anteilsmässigen Netzeinspeisung aus eigenerzeugter Energie.
+Zur Berechnung der gewichteten Gesamtenergieeffizienz (gEEE) pro Jahr für
+Heizung, Warmwasser, Lüftung, Klimatisierung, Beleuchtung, Geräte und allgemeine Gebäudetechnik, wird die Gesamtbilanz berechnet aus der Summe der
+zugeführten Energien, abzüglich der Summe der anrechenbaren Eigenenergieerzeugung von erneuerbarer Energie (Eigenverbrauch und anteilsmässige Netzeinspeisung).
 Für die Standardnutzung Wohnen l + ll nach der SIA-Norm 380/1 «Heizwärmebedarf», Ausgabe 2016, wird der Strom für Beleuchtung, Geräte und allgemeine
 Gebäudetechnik in Abhängigkeit der Anzahl Wohnung und Wohnungsgrössen
 als Gesamtwert EWohnen ausgewiesen.
@@ -3054,46 +3471,62 @@ als Gesamtwert EWohnen ausgewiesen.
 
 741.111-A7
 
-Nichtwohnbauten:
-Berechnungsformel:
+Berechnungsformel gGEE (in kWh/m2, a):
+für Wohnbauten:
 
-gGEE (in kWh/m2) = Ehwlk + EBel + EG + EAGT - EProdE
+Qh,eff × g / η + QW × g / η + ELK × g + EWohnen × g – EprodE × g
 
-Gewichtete Gesamtenergieeffizienz Nichtwohnbauten:
-= gewichteter Energiebedarf (Heizung + WW + Lüftung + Klimatisierung); Ehwlk
-+ gewichteter Energiebedarf Beleuchtung; EBel
-+ gewichteter Energiebedarf Geräte; EG
-+ gewichteter Energiebedarf allgemeine Gebäudetechnik; EAGT
-- gewichtete, anrechenbare Eigenstromerzeugung; EProdE
+für Nichtwohnbauten:
 
-Wohnbauten:
-Berechnungsformel:
+Qh,eff × g / η + QW × g / η + ELK × g + E B,G,AGT × g – EprodE × g
 
-gGEE (in kWh/m2) = Ehwlk + EWohnen - EProdE
+Qh,eff
 
-Gewichtete Gesamtenergieeffizienz Wohnbauten:
-= gewichteter Energiebedarf (Heizung + WW + Lüftung + Klimatisierung); Ehwlk
-+ gewichteter Energiebedarf Strom für Wohnbauten; EWohnen
-- gewichtete, anrechenbare Eigenstromerzeugung; EProdE
-EWohnen = (We x 800 kWh/a + 20 kWh(m 2a) x AW) + EAufzug
+Heizwärmebedarf mit effektivem Luftwechsel nach SIA-Norm
+380/1:2016; bei Nichtwohnbauten kann eine Geschosshöhenkorrektur
+angewendet werden.
+
+QW
+
+Wärmebedarf für Warmwasser nach SIA-Norm 380/1:2016
+
+g
+
+Nationaler Gewichtungsfaktor des betreffenden Energieträgers
+
+η
+
+Nutzungsgrad
+
+ELK
+
+projektspezifischer Elektrizitätsaufwand für Lüftung und Klimatisierung
+
+EWohnen
+
+(feff × (We × 800 kWh/a + 20 kWh/(m²a) × AW) + EAufzug) / AE
+feff
 We
 AW
 AE
 EAufzug
 
+Faktor für Neubauten = 0.85
 Anzahl Wohneinheiten
-Gesamtwohnfläche im m 2 (zulässige Annahme: AW = 0.8 x AE)
+Gesamtwohnfläche in m2 (zulässige Annahme: AW =
+0.8 × AE)
 Energiebezugsfläche (EBF)
-= We x 100 kWh/a; nur für Wohnen l (MFH)
+We × 100 kWh/a; nur für Wohnen l (MFH)
 
-Gewichtete, anrechenbare Eigenstromerzeugung; EProdE
-Eigenerzeugter Strom wird bei der Berechnung der gGEE in Abzug gebracht:
-EProdE = EEB • g + ENetz • 0.4 • g
-EEB
-ENetz
+EB,G,AGT
 
-Eigenverbrauch des eigenerzeugten Stroms
-Ins Netz eingespiesener Strom aus der eigenen Anlage
+standardisierter Elektrizitätsaufwand pro Nutzungskategorie für Beleuchtung (EB), Geräte (EG) und allgemeine Gebäudetechnik (EAGT);
+EB bei Nichtwohnbauten und AE > 1'000 m2; projektspezifischer EB nach
+SIA-Norm 387/4:2017
+
+EprodE
+
+Eigenstromerzeugung; Eigenverbrauch + 40% der Netzeinspeisung
 
 3
 
@@ -3127,3 +3560,82 @@ Sonne, Umweltwärme, Geothermie
 0,6
 0,8
 1,0
+
+Anhang 9a zu Artikel 19b Absatz 3
+(Stand 01.01.2026)
+
+Berechnung der effektiv auszustattenden Fläche nach Artikel 19b
+Anlagentyp*
+
+Wirkungsgrad
+Modul/Kollektor
+(in Prozent)
+
+Faktor
+
+Faktor
+
+[Wirkungsgrad]
+
+[Neigungswinkel]
+Neigungswinkel
+Modul/Kollektor
+(in Grad):
+
+Solarthermie:
+- Vakuum-Röhrenkollektoren
+- Solarkonzentratoren
+
+> 50
+
+0.3
+
+25-50
+
+0.5
+
+0-75
+
+75-90
+
+1
+
+0.67
+
+PVT- / Hybridkollektoren
+Solarthermie:
+- Flachkollektoren
+Photovoltaik:
+- Hocheffiziente Module
+Photovoltaik:
+- Standard Module
+- Solarziegel
+- Transparente Module (Bifazial)
+
+15-25
+
+1
+
+Photovoltaik (Spezial-Module):
+- Gemusterte oder kolorierte Module
+- Transparente Module (Monofazial)
+- Dünnschicht Module
+
+10-15
+
+1.5
+
+Solarthermie:
+- Solarmatten, Schwimmbadabsorber
+
+< 10
+
+2
+
+*Die Aufzählung von Anlagetypen ist nicht abschliessend.
+Berechnungsformel:
+Effektiv auszustattende Fläche (in m 2) = Bruttodachfläche (in m 2) * 0.6 * Faktor [Wirkungsgrad] * Faktor
+[Neigungswinkel]
+Erläuterung:
+Die effektiv auszustattende Fläche ergibt sich aus der Multiplikation der minimal auszustattenden Fläche
+nach Artikel 19b Absatz 2 (60 Prozent der Bruttodachfläche) mit den obenstehenden Faktoren für Wirkungsgrad und Neigungswinkel der Module bzw. Kollektoren.
