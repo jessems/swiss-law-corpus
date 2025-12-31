@@ -3,257 +3,129 @@ jurisdiction: "BL"
 number: "792.1"
 title: "Vertrag über die Römerstadt Augusta Raurica"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/252599/de"
+version: "2026-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/792.1/versions/4358/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3530"
-format: "pdf"
+format: "lexwork"
 ---
-
-1
 
 792.1
 
 Vertrag über die Römerstadt Augusta Raurica
+
 (Römervertrag)
-Vom 24. März 1998 (Stand 1. Januar 1999)
-Der Kanton Basel-Landschaft, der Kanton Basel-Stadt, der Kanton Aargau, die
-Historische und Antiquarische Gesellschaft und die Stiftung Pro Augusta Raurica schliessen folgenden Vertrag über die Römerstadt Augusta Raurica:
-§ 1
-Zweck
-1
-Die römische Stadt Augusta Raurica und das Kastell Kaiseraugst sind als
-Kulturdenkmäler von nationaler Bedeutung der Nachwelt zu erhalten.
-2
-Der Öffentlichkeitsarbeit und der sorgfältigen archäologischen Betreuung aller
-Bodeneingriffe ist besondere Beachtung zu schenken.
-3
-Die antiken Fundgegenstände sind zu erhalten, wissenschaftlich zu bearbeiten und der Oeffentlichkeit zugänglich zu machen.
-§ 2
-Grundsatz
-1
-Die Vertragsparteien verpflichten sich, die in diesem Vertrag übernommenen
-Aufgaben im Rahmen ihrer Rechtsordnungen beziehungsweise ihrer Stiftungsoder Vereinsstatute in zeit- und zweckmässiger Art und Weise zu erfüllen.
-2
-Diese vertragliche Verpflichtung umfasst insbesondere:
-a.
-die Durchführung von vorgängigen Rettungsgrabungen bei anstehenden
-Bauprojekten und gegebenenfalls von Forschungsgrabungen;
-b.
-die Dokumentation, Inventarisierung und wissenschaftliche Bearbeitung
-der Grabungsbefunde und der Fundgegenstände;
-c.
-die Ausführung der notwendigen Arbeiten zur Erhaltung der Denkmäler
-(Ruinen) und Fundgegenstände;
-d.
-die Führung des Römermuseums mit dem Römerhaus;
-e.
-die Vermittlung der Kulturgeschichte der Römerstadt;
-f.
-die Anbringung eines angemessenen Hinweises an beweglichen und unbeweglichen Objekten sowie in Publikationen auf die Vertragspartner und
-Vertragspartnerinnen, die finanziell oder ideell beteiligt sind.
-§ 3
-Grabungen
-1
-Der Kanton Basel-Landschaft:
-a.
-führt die Koordination der Dokumentationsarbeiten und der Archivierung
-aller Grabungen im Vertragsgebiet durch;
-* Änderungstabellen am Schluss des Erlasses
 
-GS 34.0070
+Vom 13.10.2025 (Stand 01.01.2026)
 
-2
+Zwischen den Kantonen Basel-Stadt, Basel-Landschaft und Aargau sowie der Historischen und Antiquarischen Gesellschaft und der Stiftung Pro Augusta Raurica wird,
 
-792.1
+gestützt auf § 3 Abs. 1 i. V. m. § 4 Abs. 1 Bst. b des Kulturfördergesetzes des Kantons Basel-Stadt vom 21. Oktober 2009[^1], § 17 des Gesetzes über die Kulturförderung des Kantons Basel-Landschaft (KFG BL) vom 4. Juni 2015[^2] sowie § 3 Abs. 2 des Kulturgesetzes des Kantons Aargau (KG) vom 31. März 2009[^3],
 
-b.
+folgender Vertrag abgeschlossen:
 
-betreibt die zentrale Archivierung aller Grabungsdokumente der Römerstadt;
-c.
-führt die Grabungen auf dem Gebiet der Einwohnergemeinden Augst und
-angrenzender Gebiete der Einwohnergemeinden Pratteln, Füllinsdorf und
-Giebenach durch.
-2
-Der Kanton Aargau führt die Grabungen auf seinem Kantonsgebiet durch.
-§ 4
-Römermuseum
-1
-Hauptaufgaben des Römermuseums sind die Vermittlung der Kulturgeschichte der Römerstadt sowie die wissenschaftliche Betreuung und Aufbewahrung
-aller inventarisierten Fundbestände.
-2
-Im Römermuseum werden die römerzeitlichen und spätantiken Fundgegenstände aus dem Vertragsgebiet wissenschaftlich betreut, inventarisiert, aufbewahrt und ausgestellt. Der Kanton Basel-Landschaft haftet für die erforderliche
-Sorgfalt gegen Schaden und Verlust.
-3
-Prähistorische und mittelalterlich-neuzeitliche Fundgegenstände aus dem
-Vertragsgebiet fallen unter dieselbe Regelung, soweit sie für die Erreichung
-des Vertragszweckes unmittelbar von Bedeutung sind.
-4
-Die Vertragsparteien stellen die in ihrem Besitz befindlichen Fundgegenstände aus dem Vertragsgebiet dem Römermuseum zur vertragsgemässen Verwendung als Deposita zur Verfügung. Über die Ausleihe von Gegenständen
-mit einem Versicherungswert von über 10'000 Fr. (z.B. sämtliche Teile des Silberschatzes) an Dritte entscheidet der Eigentümer oder die Eigentümerin. Er
-oder sie entscheidet auch über die Anfertigung von Repliken zu Verkaufszwecken, wenn der Versicherungswert der ihnen zugrunde liegenden Originale
-mehr als 1'000 Fr. beträgt.
-5
-Das Römermuseum steht für weitere Ausstellungen und Aktivitäten über diese Epoche offen.
-6
-Das Römermuseum wird vom Kanton Basel-Landschaft betrieben.
-§ 5
+###### § 1 Gegenstand
 
-Konservierung und Restaurierung der römischen Ruinen und
-der Fundgegenstände
-1
-Die römischen Ruinen und die Fundgegenstände im Vertragsgebiet werden
-nach wissenschaftlichen Grundsätzen konserviert, restauriert und unterhalten.
-2
-Der Kanton Basel-Landschaft führt die Aufsicht über alle Konservierungen
-und Restaurierungen im Vertragsgebiet.
-3
-Er betreibt die Werkstätten zur Fundkonservierung.
+<sup>1</sup> Der Vertrag regelt die Aufgaben und Zuständigkeiten der Vertragsparteien im Zusammenhang mit der Römerstadt Augusta Raurica (römische Stadt) und des spätantiken Kastells Kaiseraugst (Kastell).
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Der Vertragsperimeter umfasst im Kanton Basel-Landschaft die Einwohnergemeinde Augst sowie angrenzende Gebiete der Einwohnergemeinden Pratteln, Füllinsdorf und Giebenach und im Kanton Aargau die Einwohnergemeinde Kaiseraugst.
 
-GS 34.0070
+###### § 2 Grundsatz
 
-3
+<sup>1</sup> Die Vertragsparteien verpflichten sich, die in diesem Vertrag übernommenen Aufgaben im Rahmen ihrer Rechtsordnungen beziehungsweise ihrer Stiftungs- oder Vereinsstatute zeit- und sachgerecht zu erfüllen.
 
-792.1
+<sup>2</sup> Die Vertragsparteien sowie Dritte, die sich finanziell oder auf andere Weise an der Aufgabenerfüllung beteiligen, werden in angemessener Weise sichtbar gemacht.
 
-§ 6
-Grundeigentum
-1
-Der Kanton Basel-Landschaft verwaltet die von den Vertragsparteien zum
-archäologischen Schutz erworbenen Grundstücke im Vertragsgebiet und nutzt
-sie im Rahmen des Vertragszweckes unentgeltlich.
-2
-Der Kanton Basel-Landschaft übernimmt die Werkeigentümerhaftung. Er tritt
-gegenüber Dritten im Rahmen seiner vertraglichen Verpflichtungen als Bevollmächtigter der Eigentümer und Eigentümerinnen auf.
-3
-Beabsichtigte Veränderungen in den Eigentumsverhältnissen an den Grundstücken und in ihrer jeweiligen Nutzung sind allen Vertragsparteien frühzeitig
-zur Kenntnis zu bringen.
-§ 7
-Finanzielles
-1
-Der Kanton Basel-Landschaft trägt, unter Vorbehalt der nachfolgenden Bestimmungen, alle sich aus diesem Vertrag ergebenden Kosten.
-2
-Der Kanton Basel-Stadt leistet einen Pauschalbeitrag von 100'000 Fr. per annum.
-3
-Der Kanton Aargau übernimmt:
-a.
-die effektiven Kosten für die Ausgrabungen auf seinem Kantonsgebiet;
-b.
-die effektiven Kosten für den Ruinendienst und die Konservierungen und
-Restaurierungen an Fundgegenständen und Denkmälern aus bzw. auf
-seinem Kantonsgebiet;
-c.
-einen jährlichen Pauschalbeitrag von 80'000 Fr. an das Römermuseum
-für die Inventarisierung, Lagerbewirtschaftung und museologische Aufbereitung der Kaiseraugster Fundgegenstände.
-4
-Die Einzelheiten gemäss Absatz 3 werden zwischen dem Kanton Basel-Landschaft und dem Kanton Aargau geregelt.
-5
-Die Stiftung Pro Augusta Raurica und die Historische und Antiquarische Gesellschaft zu Basel verpflichten sich im Rahmen ihres jeweiligen Stiftungs- und
-Vereinszweckes zur Mithilfe bei der Erreichung des Vertragszieles.
-§ 8
-Kommission Augusta Raurica
-1
-Die Kommission Augusta Raurica amtet als Experten-, Informations- und Koordinationsgremium im Interesse der Römerstadt Augusta Raurica und des
-Kastells Kaiseraugst.
-2
-Die Kommission wird von den zuständigen Stellen regelmässig über die
-Angelegenheiten von Augusta Raurica informiert. Sie wird vor wichtigen Entscheidungen rechtzeitig angehört.
-3
-Sie besteht aus je einem Mitglied der Vertragspartner.
-4
-Der Kanton Basel-Landschaft und der Kanton Aargau entsenden je ein weiteres Mitglied in die Kommission.
-* Änderungstabellen am Schluss des Erlasses
+###### § 3 Schutz und Erhalt
 
-GS 34.0070
+<sup>1</sup> Die Monumente und Bodendenkmäler der römischen Stadt und des Kastells sind zu schützen und als Kulturdenkmäler von nationaler Bedeutung der Nachwelt langfristig zu erhalten.
 
-4
+<sup>2</sup> Die Konservierung und Restaurierung der Monumente und Bodendenkmäler erfolgen nach aktuellen wissenschaftlichen Standards.
 
-792.1
+<sup>3</sup> Der Kanton Basel-Landschaft beaufsichtigt sämtliche Konservierungen und Restaurierungen inklusive der zugehörigen Dokumentationen im Vertragsperimeter.
 
-Die Einwohnergemeinden Augst und Kaiseraugst entsenden je ein Mitglied in
-die Kommission.
-6
-Alle Mitglieder werden vom Regierungsrat des Kantons Basel-Landschaft auf
-Vorschlag des jeweiligen Vertragspartners und der beiden Einwohnergemeinden gewählt.
-7
-Die Kommission konstituiert sich selbst.
-8
-Die Leitung der Römerstadt Augusta Raurica nimmt beratend an den Sitzungen der Kommission teil und führt das Sekretariat der Kommission.
-5
+###### § 4 Untersuchung und Dokumentation
 
-§ 9
-Kündigung
-1
-Dieser Vertrag kann unter Einhaltung einer Kündigungsfrist von 4 Jahren jeweils auf das Jahresende gekündigt werden.
-§ 10
-Schlussbestimmungen
-1
-Der Vertrag vom 10. März/29. April/3. Juni/12. August/ 11. September 1975 1)
-über die Römerforschung wird aufgehoben.
-2
-Dieser Vertrag tritt am 1. Januar 1999 in Kraft.
+<sup>1</sup> Sämtliche Bodeneingriffe sind auf ihre archäologische Bedeutsamkeit hin zu prüfen und gegebenenfalls gemäss aktuellen archäologischen Standards zu untersuchen und zu dokumentieren. Archäologische Funde sind zu bergen und zu inventarisieren.
 
-1) GS 25.986, SGS 792.1
+<sup>2</sup> Die Kantone Basel-Landschaft und Aargau führen die Ausgrabungen auf ihrem Kantonsgebiet durch.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Der Kanton Basel-Landschaft koordiniert die Dokumentationsarbeiten und die Archivierung sämtlicher Ausgrabungen im Vertragsperimeter.
 
-GS 34.0070
+###### § 5 Sammlung und Archiv
 
-792.1
+<sup>1</sup> Die archäologischen Funde (Sammlung) und die archäologischen Dokumentationen (Archiv) sind sachgerecht aufzubewahren, zu inventarisieren und zu erschliessen.
 
-5
+<sup>2</sup> Der Kanton Basel-Landschaft ist verantwortlich für die Konservierung und Restaurierung der von ihm verwalteten Fundgegenstände aus dem Vertragsperimeter. Er haftet für die Beschädigung und den Verlust dieser Objekte.
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+<sup>3</sup> Der Kanton Basel-Landschaft führt in Augst ein zentrales Sammlungszentrum, welches die Sammlung und das Archiv betreut, und betreibt die zur Fundkonservierung erforderlichen Werkstätten.
 
-Inkraft seit
+<sup>4</sup> Die Vertragsparteien stellen die in ihrem Besitz befindlichen Fundgegenstände aus dem Vertragsperimeter dem Sammlungszentrum zur vertragsgemässen Verwendung als Deposita zur Verfügung.
 
-Element
+<sup>5</sup> Über die Ausleihe von Gegenständen mit einem Versicherungswert von über CHF 25'000.– an Dritte und die Anfertigung von Repliken zu Verkaufszwecken, wenn der Versicherungswert der ihnen zugrundeliegenden Originale mehr als CHF 2'500.– beträgt, entscheidet die Eigentümerschaft.
 
-Wirkung
+###### § 6 Auswertung und Forschung
 
-Publiziert mit
+<sup>1</sup> Der Kanton Basel-Landschaft koordiniert die Grundlagenerhebung sowie die Auswertungs- und Forschungsarbeiten zur Erweiterung des historischen Wissens über die römische Stadt und das Kastell. Er stellt der Wissenschaft alle verfügbaren Informationsquellen zur Verfügung.
 
-24.03.1998
+<sup>2</sup> Die Berichterstattung umfasst insbesondere die Herausgabe von Jahresberichten und Publikationen, die über die Ergebnisse der wissenschaftlichen Arbeit informieren.
 
-01.01.1999
+###### § 7 Vermittlung und Öffentlichkeitsarbeit
 
-Erlass
+<sup>1</sup> Der Kanton Basel-Landschaft betreibt in Augst ein Museum und ein Vermittlungszentrum für römische Kulturgeschichte und Archäologie.
 
-Erstfassung
+<sup>2</sup> Der Öffentlichkeit werden archäologische Methoden, kulturgeschichtliches Wissen und die Ergebnisse der wissenschaftlichen Arbeit mittels Ausstellungen, Vermittlungsangeboten, Publikationen und anderen Medien auf lebendige Art präsentiert und erläutert.
 
-GS 34.0070
+<sup>3</sup> Das Museum ist als Freilichtmuseum ein nachhaltiger und naturnaher Begegnungs- und Erlebnisort.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>4</sup> Die Zusammenarbeit des Museums und des Vermittlungszentrums mit Museen in den Kantonen Basel-Stadt und Aargau wird vertraglich geregelt.
 
-GS 34.0070
+<sup>5</sup> Der Kanton Basel-Landschaft legt die Gebühren für den Eintritt und die Dienstleistungen des Museums und des Vermittlungszentrums fest. Für Bildungsinstitutionen aus den 3 Vertragskantonen ist der Museumseintritt unentgeltlich.
 
-792.1
+###### § 8 Grundeigentum
 
-6
+<sup>1</sup> Der Kanton Basel-Landschaft verwaltet die von den Vertragsparteien zum archäologischen Schutz erworbenen Grundstücke im Vertragsperimeter und nutzt sie im Rahmen des Vertragszwecks unentgeltlich.
 
-Änderungstabelle - Nach Paragraf
-Element
+<sup>2</sup> Die Kantone Basel-Landschaft und Aargau übernehmen die Werkeigentümerhaftung für die Grundstücke auf ihrem Kantonsgebiet und treten gegenüber Dritten im Rahmen ihrer vertraglichen Verpflichtungen als Bevollmächtigte der Eigentümerschaft auf.
 
-Beschlussdatum
+<sup>3</sup> Beabsichtigte Veränderungen bei den Eigentumsverhältnissen an den Grundstücken und ihrer jeweiligen Nutzung sind allen Vertragsparteien frühzeitig zur Kenntnis zu bringen.
 
-Inkraft seit
+###### § 9 Finanzierung und Mithilfe
 
-Wirkung
+<sup>1</sup> Der Kanton Basel-Landschaft trägt, unter Vorbehalt der nachfolgenden Bestimmungen, alle sich aus diesem Vertrag ergebenden Kosten.
 
-Publiziert mit
+<sup>2</sup> Der Kanton Aargau übernimmt:
 
-Erlass
+- a. bei den Monumenten und Bodendenkmälern auf seinem Kantonsgebiet die Kosten für:
+  -  Schutz und Erhalt (§ 3);
+  -  Untersuchung und Dokumentation (§ 4);
+- b. einen Kostenanteil für Sammlung und Archiv (§ 5).
 
-24.03.1998
+<sup>3</sup> Die Kantone Basel-Landschaft und Aargau regeln die Einzelheiten zur Kostenübernahme und zum Kostenanteil gemäss Abs. 2 in einem Leistungsvertrag.
 
-01.01.1999
+<sup>4</sup> Der Kanton Basel-Stadt leistet einen Pauschalbeitrag in der Höhe von CHF 100'000.– pro Kalenderjahr.
 
-Erstfassung
+<sup>5</sup> Die Stiftung Pro Augusta Raurica und die Historische und Antiquarische Gesellschaft zu Basel verpflichten sich im Rahmen ihres jeweiligen Stiftungs- beziehungsweise Vereinszwecks zur Mithilfe bei der Aufgabenerfüllung.
 
-GS 34.0070
+###### § 10 Kündigung
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Der Vertrag kann von jeder Vertragspartei unter Einhaltung einer Kündigungsfrist von 4 Jahren jeweils auf das Jahresende hin gekündigt werden.
 
-GS 34.0070
+<sup>2</sup> Die verbleibenden Vertragsparteien verständigen sich rechtzeitig über Weiterführung, Anpassung oder Auflösung des Vertrags.
+
+GS 2025.055
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 13.10.2025 | 01.01.2026 | Erlass | Erstfassung | GS 2025.055 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 13.10.2025 | 01.01.2026 | Erstfassung | GS 2025.055 |
+
+[^1]: SG 494.300
+[^2]: SGS 600
+[^3]: SAR 495.200
