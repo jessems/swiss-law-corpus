@@ -4,8 +4,8 @@ sr: "412.101.221.36"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/758"
 title: "Ordinanza della SEFRI del 20 settembre 2010 sulla formazione professionale di base Droghiera/Droghiere con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/758/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2010-758-20240401-it-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/758/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2010-758-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Droghiera/Droghiere <br>con attestato federale di capacità (AFC)
 
-del 20 settembre 2010 (Stato 1° aprile 2024)
+del 20 settembre 2010 (Stato 1° gennaio 2026)
 
 | 70604 | Droghiera AFC/Droghiere AFC Drogistin EFZ/Drogist EFZ Droguiste CFC |
 |---|---|
@@ -143,20 +143,20 @@ Il piano di formazione:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^12] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^12] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^13].
 
-# Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda[^13]
+# Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda[^14]
 
-###### Art. 12 Requisiti professionali richiesti ai formatori[^14]
+###### Art. 12 Requisiti professionali richiesti ai formatori[^15]
 
-Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^15]
+Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^16]
 
 - a. attestato federale di capacità di droghiere con almeno due anni di esperienza professionale nel campo d’insegnamento;
 - b. attestato federale di capacità di droghiere qualificato con almeno due anni di esperienza professionale nel campo d’insegnamento;
-- c.[^16] attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività del droghiere AFC e almeno 5 anni di esperienza professionale nel campo d’insegnamento;
+- c.[^17] attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività del droghiere AFC e almeno 5 anni di esperienza professionale nel campo d’insegnamento;
 - d. titolo della formazione professionale superiore in ambito pertinente.
 
-###### Art. 13[^17] Numero massimo di persone in formazione in azienda
+###### Art. 13[^18] Numero massimo di persone in formazione in azienda
 
 <sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
@@ -168,9 +168,9 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare un numero maggiore di persone in formazione nelle aziende che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
 
-# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^18]
+# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^19]
 
-###### Art. 14 Documentazione dell’apprendimento[^19]
+###### Art. 14 Documentazione dell’apprendimento[^20]
 
 <sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
 
@@ -178,7 +178,7 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 <sup>3</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione.
 
-###### Art. 14a[^20] Rapporto di formazione
+###### Art. 14a[^21] Rapporto di formazione
 
 <sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. A tal fine si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
@@ -188,11 +188,11 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 <sup>4</sup> Se nonostante le misure concordate gli obiettivi non sono raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
 
-###### Art. 15 Documentazione delle prestazioni nella formazione scolastica e nella formazione di base organizzata dalla scuola[^21]
+###### Art. 15 Documentazione delle prestazioni nella formazione scolastica e nella formazione di base organizzata dalla scuola[^22]
 
 Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
 
-###### Art. 16 Documentazione delle prestazioni nei corsi interaziendali[^22]
+###### Art. 16 Documentazione delle prestazioni nei corsi interaziendali[^23]
 
 <sup>1</sup> Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione mediante controlli delle competenze secondo le disposizioni del piano di formazione.
 
@@ -200,7 +200,7 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 
 # Sezione 8: Procedure di qualificazione
 
-###### Art. 17[^23] Ammissione
+###### Art. 17[^24] Ammissione
 
 È ammesso alle procedure di qualificazione chi:
 
@@ -213,7 +213,7 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
     - – ha maturato l’esperienza di cui all’articolo 32 OFPr,
     - – ha svolto almeno quattro anni di tale esperienza nel campo del droghiere AFC, e
     - – rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione; e
-- b. ha conseguito il certificato che comprova il possesso delle nozioni fondamentali secondo l’ordinanza del DFI del 28 giugno 2005[^24] sulle conoscenze specifiche richieste per la fornitura di determinate sostanze e preparati pericolosi.
+- b. ha conseguito il certificato che comprova il possesso delle nozioni fondamentali secondo l’ordinanza del DFI del 28 giugno 2005[^25] sulle conoscenze specifiche richieste per la fornitura di determinate sostanze e preparati pericolosi.
 
 ###### Art. 18 Oggetto
 
@@ -227,7 +227,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da 1 a 2 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di quattro ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di un’ora;
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^25] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 9 aprile 2025[^26] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^27].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -259,7 +259,7 @@ Per nota dei luoghi di formazione si intende la media arrotondata a un decimale 
 
 <sup>4</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto di tutte le note semestrali ottenute per l’insegnamento professionale.
 
-<sup>5</sup> Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al mezzo punto delle note conseguite nei tre controlli delle competenze.[^26]
+<sup>5</sup> Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al mezzo punto delle note conseguite nei tre controlli delle competenze.[^28]
 
 ###### Art. 21 Ripetizioni
 
@@ -296,7 +296,7 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 - a. la nota complessiva;
 - b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 22 capoverso 1, la nota dei luoghi di formazione.
 
-# Sezione 10:[^27] Sviluppo della qualità e organizzazione
+# Sezione 10:[^29] Sviluppo della qualità e organizzazione
 
 ###### Art. 24
 
@@ -334,8 +334,8 @@ Essa svolge in particolare i compiti seguenti:
 
 Sono abrogati:
 
-- a. il regolamento del 20 marzo 1996[^28] concernente il tirocinio e l’esame finale di tirocinio – Droghiere;
-- b. il programma del 20 marzo 1996[^29] d’insegnamento professionale – Droghiere.
+- a. il regolamento del 20 marzo 1996[^30] concernente il tirocinio e l’esame finale di tirocinio – Droghiere;
+- b. il programma del 20 marzo 1996[^31] d’insegnamento professionale – Droghiere.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 29 settembre 1998 concernente i corsi d’introduzione per droghieri.
 
@@ -345,7 +345,7 @@ Sono abrogati:
 
 <sup>2</sup> Chi ripete l’esame finale di tirocinio per droghiere entro il 31 dicembre 2016 viene valutato, su richiesta, in base al diritto anteriore.
 
-###### Art. 26a[^30] Disposizioni transitorie della modifica del 20 maggio 2020
+###### Art. 26a[^32] Disposizioni transitorie della modifica del 20 maggio 2020
 
 <sup>1</sup> I formatori di cui all’articolo 12 lettera c che al momento dell’entrata in vigore della modifica del 20 maggio 2020 sono già titolari di un’autorizzazione valida per formare apprendisti continuano a svolgere l’attività di formatore.
 
@@ -371,21 +371,23 @@ Sono abrogati:
 [^10]: RS 813.11
 [^11]: RS 813.131.21
 [^12]: RS 412.101.241
-[^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^13]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
 [^14]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
 [^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
 [^16]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
 [^17]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
 [^18]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
 [^19]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
-[^20]: Introdotto dal n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
-[^21]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^20]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^21]: Introdotto dal n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
 [^22]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
 [^23]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
-[^24]: RS 813.131.21
-[^25]: RS 412.101.241
-[^26]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
-[^27]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
-[^28]: FF 1996 1271
-[^29]: FF 1996 1271
-[^30]: Introdotto dal n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^24]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^25]: RS 813.131.21
+[^26]: RS 412.101.241
+[^27]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^28]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^29]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^30]: FF 1996 1271
+[^31]: FF 1996 1271
+[^32]: Introdotto dal n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
