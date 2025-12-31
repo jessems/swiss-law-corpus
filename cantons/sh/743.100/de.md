@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "743.100"
 title: "Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "2011-11-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/743.100/versions/1366/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/743.100/versions/2107/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14160"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Förderung des öffentlichen Verkehrs
 
-Vom 09.05.2005 (Stand 01.11.2011)
+Vom 09.05.2005 (Stand 01.01.2026)
 
 Der Kantonsrat Schaffhausen,
 
@@ -37,11 +37,11 @@ beschliesst:
 
 ###### Art. 3 Leistungsangebot, Vereinbarungen
 
-<sup>1</sup> Der Kanton bestellt aufgrund der Nachfrage und des Nachfragepotenzials ein Angebot des regionalen Personenverkehrs. Die betroffenen Gemeinden sind vor der Festlegung des Angebotes anzuhören.
+<sup>1</sup> Der Kanton bestellt aufgrund der Nachfrage und des Nachfragepotenzials ein Angebot des regionalen Personenverkehrs. Die betroffenen Gemeinden sind bei massgeblichen Fahrplanänderungen oder Veränderungen in der Linienführung rechtzeitig vor dem Start des Fahrplanfestlegungsverfahrens anzuhören. \*
 
 <sup>2</sup> Der Kanton gilt den Transportunternehmen die laut Planrechnung ungedeckten Kosten des von ihm bestellten Leistungsangebotes ab. Das Leistungsangebot und die Abgeltung für die einzelnen Sparten werden im Voraus in einer Vereinbarung verbindlich festgelegt.
 
-<sup>3</sup> Sofern ein vorrangiges kantonales Interesse besteht, kann er auch für den Güterverkehr und den Ausflugsverkehr Vereinbarungen abschliessen.
+<sup>3</sup> Für den Güterverkehr, die Kursschifffahrt und den Ausflugsverkehr kann der Kanton bei vorrangigem kantonalen Interesse Vereinbarungen abschliessen und sich an den ungedeckten Kosten beteiligen. Details sind in der Verordnung über das Gesetz zur Förderung des öffentlichen Verkehrs geregelt. \*
 
 <sup>4</sup> Die Gemeinden oder weitere Interessierte können mit den Unternehmen Vereinbarungen über zusätzliche Leistungsangebote abschliessen.
 
@@ -75,11 +75,11 @@ beschliesst:
 
 <sup>1</sup> Der Ortsverkehr fällt in die Zuständigkeit der Gemeinden.
 
-<sup>2</sup> Der Kanton leistet aufgrund von Vereinbarungen Beiträge zwischen 15 und 25 Prozent der ungedeckten Betriebskosten.
+<sup>2</sup> Der Kanton leistet aufgrund von Vereinbarungen Beiträge in der Höhe von 22.5 Prozent der ungedeckten Betriebskosten. \*
 
-<sup>3</sup> Pro Jahr dürfen diese Mittel Fr. 2'500'000.00 nicht übersteigen. Dieser Betrag entspricht dem Landesindex der Konsumentenpreise vom November 2005; er verändert sich jährlich gemäss der Entwicklung dieses Indexes.
+<sup>3</sup> Die Höhe des maximalen jährlichen Beitrages an die ungedeckten Betriebskosten legt der Kantonsrat in einem Beschluss fest. \*
 
-<sup>4</sup> Die Beiträge werden für mindestens zwei Jahre festgelegt und der Angebotsentwicklung angepasst.
+<sup>4</sup> Die für den Ortsverkehr zuständigen Gemeinden können beim Regierungsrat einen Antrag zur Anpassung des maximalen jährlichen Beitrages stellen. Der Regierungsrat stellt dem Kantonsrat Antrag auf Anpassung des Beitrages. \*
 
 ###### Art. 10 Beiträge des Kantons
 
@@ -91,7 +91,7 @@ beschliesst:
 
 ###### Art. 11 Beiträge der Gemeinden
 
-<sup>1</sup> Die durch ein Angebot des regionalen Personenverkehrs erschlossenen Gemeinden haben zusammen 25 Prozent an die Aufwendungen zu leisten, welche dem Kanton erwachsen aus:
+<sup>1</sup> Die durch ein Angebot des regionalen Personenverkehrs erschlossenen Gemeinden haben zusammen 22.5 Prozent an die Aufwendungen zu leisten, welche dem Kanton erwachsen aus: \*
 
 - a) Abgeltungen der ungedeckten Kosten im regionalen Personenverkehr
 - b) Beteiligungen an Tarif- oder Verkehrsverbunden
@@ -121,9 +121,7 @@ beschliesst:
 
 <sup>2</sup> Der Vollzug obliegt der Koordinationsstelle öffentlicher Verkehr.
 
-###### Art. 15 Aufhebung bisheriger Erlasse
-
-<sup>1</sup> Das Gesetz über eine begrenzte Defizitgarantie zugunsten der Schweizerischen Schifffahrtsgesellschaft Untersee und Rhein vom 18. September 1978 und das Gesetz über die Förderung des regionalen öffentlichen Verkehrs vom 5. Mai 1986 werden auf einen vom Regierungsrat festzusetzenden Zeitpunkt aufgehoben.
+###### Art. 15 \* …
 
 ###### Art. 16 In-Kraft-Treten
 
@@ -141,13 +139,27 @@ Abl. 2005, S. 637, S. 1784
 |---|---|---|---|---|
 | 09.05.2005 | 01.01.2006 | Erlass | Erstfassung | Abl. 2005, S. 637, S. 1784 |
 | 06.06.2011 | 01.11.2011 | Art. 13 Abs. 2 | geändert | Abl. 2011, S. 759, S. 1436 |
+| 25.08.2025 | 01.01.2026 | Art. 3 Abs. 1 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| 25.08.2025 | 01.01.2026 | Art. 3 Abs. 3 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| 25.08.2025 | 01.01.2026 | Art. 9 Abs. 2 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| 25.08.2025 | 01.01.2026 | Art. 9 Abs. 3 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| 25.08.2025 | 01.01.2026 | Art. 9 Abs. 4 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| 25.08.2025 | 01.01.2026 | Art. 11 Abs. 1 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| 25.08.2025 | 01.01.2026 | Art. 15 | aufgehoben | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.05.2005 | 01.01.2006 | Erstfassung | Abl. 2005, S. 637, S. 1784 |
+| Art. 3 Abs. 1 | 25.08.2025 | 01.01.2026 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| Art. 3 Abs. 3 | 25.08.2025 | 01.01.2026 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| Art. 9 Abs. 2 | 25.08.2025 | 01.01.2026 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| Art. 9 Abs. 3 | 25.08.2025 | 01.01.2026 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| Art. 9 Abs. 4 | 25.08.2025 | 01.01.2026 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
+| Art. 11 Abs. 1 | 25.08.2025 | 01.01.2026 | geändert | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
 | Art. 13 Abs. 2 | 06.06.2011 | 01.11.2011 | geändert | Abl. 2011, S. 759, S. 1436 |
+| Art. 15 | 25.08.2025 | 01.01.2026 | aufgehoben | Abl. 29.08.2025, S. 13, Abl. 29.05.2026, S. 14 |
 
 [^1]: In Kraft getreten am 1. Januar 2006 (Amtsblatt 2005, S. 1784).
 [^2]: Amtsblatt 2005, S. 637.
