@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.410"
 title: "Reglement über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2022-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.410/versions/3003/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.410/versions/3600/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19086"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über den Erwerb von Grundstücken durch Personen im Ausland
 
 (REwG)
 
-vom 21.11.2012 (Stand 01.01.2022)
+vom 21.11.2012 (Stand 01.01.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -248,7 +248,7 @@ beschliesst:
 | Sankt-Niklaus \* |  |
 | Stalden \* |  |
 | Staldenried \* |  |
-| Täsch \* |  |
+| \* |  |
 | Törbel \* |  |
 | Visperterminen \* | Visperterminen \* |
 | Zeneggen \* | \* |
@@ -298,7 +298,7 @@ beschliesst:
 | Sion \* | Les Agettes, Mayens de l'Hôpital, Les Fontannets, l'Orée des Bois, Trois Rois \* |
 | Veysonnaz \* | \* |
 | Chamoson \* | Mayens de Chamoson, Le Patier, Vérines, Neimia \* |
-| Conthey \* | Le Praly \* |
+| \* | \* |
 | Nendaz \* | Nendaz-Station (ohne die Dörfer von Cerisier und La Crettaz), Saclentse (ohne das Dorf), Magrappé, Siviez \* |
 | Veysonnaz \* | … |
 | Chamoson \* | … |
@@ -312,7 +312,7 @@ beschliesst:
 | Isérables |  |
 | Leytron | Ovronnaz, Dugny |
 | Martigny-Combe | Ravoire |
-| Riddes | La Tzoumaz, Villy, l'Eterpay \* |
+| Riddes | La Tzoumaz \* |
 | Saillon | Les Bains |
 | Saxon | Die Bauzone oberhalb 850 Meter |
 | Trient |  |
@@ -455,7 +455,7 @@ CSW BO/Abl. 48/2012
 | 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 1, Tabelle, "Sankt-Niklaus" | umbenannt | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 1, Tabelle, "Stalden" | umbenannt | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 1, Tabelle, "Staldenried" | umbenannt | BO/Abl. 52/2017 |
-| 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 1, Tabelle, "Täsch" | umbenannt | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 1, Tabelle, "" | umbenannt | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 1, Tabelle, "Törbel" | umbenannt | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 1, Tabelle, "Visperterminen" | umbenannt | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 1, Tabelle, "Visperterminen" / "Region" | geändert | BO/Abl. 52/2017 |
@@ -525,8 +525,8 @@ CSW BO/Abl. 48/2012
 | 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 2, Tabelle, "Veysonnaz" / "Region" | geändert | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 2, Tabelle, "Chamoson" | umbenannt | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 2, Tabelle, "Chamoson" / "Region" | geändert | BO/Abl. 52/2017 |
-| 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 2, Tabelle, "Conthey" | umbenannt | BO/Abl. 52/2017 |
-| 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 2, Tabelle, "Conthey" / "Region" | geändert | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 2, Tabelle, "" | umbenannt | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 2, Tabelle, "" / "Region" | geändert | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 2, Tabelle, "Nendaz" | umbenannt | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 2, Tabelle, "Nendaz" / "Region" | geändert | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 2, Tabelle, "Veysonnaz" | aufgehoben | BO/Abl. 52/2017 |
@@ -545,6 +545,10 @@ CSW BO/Abl. 48/2012
 | 20.12.2017 | 01.01.2018 | Art. A3-1 Abs. 1, Tabelle, "Zentralwallis" / "Anzahl Einheiten" | geändert | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A3-1 Abs. 1, Tabelle, "Unterwallis" / "Anzahl Einheiten" | geändert | BO/Abl. 52/2017 |
 | 22.12.2021 | 01.01.2022 | Art. A1-1 Abs. 2, Tabelle, "Hérémence" / "Region" | geändert | RO/AGS 2021-179 |
+| 22.04.2026 | 01.01.2026 | Art. A1-1 Abs. 1, Tabelle, "" | umbenannt | RO/AGS 2026-053 |
+| 22.04.2026 | 01.01.2026 | Art. A1-1 Abs. 2, Tabelle, "" | umbenannt | RO/AGS 2026-053 |
+| 22.04.2026 | 01.01.2026 | Art. A1-1 Abs. 2, Tabelle, "" / "Region" | geändert | RO/AGS 2026-053 |
+| 22.04.2026 | 01.01.2026 | Art. A1-1 Abs. 3, Tabelle, "Riddes" / "Region" | geändert | RO/AGS 2026-053 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -595,7 +599,8 @@ CSW BO/Abl. 48/2012
 | Art. A1-1 Abs. 1, Tabelle, "Sankt-Niklaus" | 20.12.2017 | 01.01.2018 | umbenannt | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 1, Tabelle, "Stalden" | 20.12.2017 | 01.01.2018 | umbenannt | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 1, Tabelle, "Staldenried" | 20.12.2017 | 01.01.2018 | umbenannt | BO/Abl. 52/2017 |
-| Art. A1-1 Abs. 1, Tabelle, "Täsch" | 20.12.2017 | 01.01.2018 | umbenannt | BO/Abl. 52/2017 |
+| Art. A1-1 Abs. 1, Tabelle, "" | 20.12.2017 | 01.01.2018 | umbenannt | BO/Abl. 52/2017 |
+| Art. A1-1 Abs. 1, Tabelle, "" | 22.04.2026 | 01.01.2026 | umbenannt | RO/AGS 2026-053 |
 | Art. A1-1 Abs. 1, Tabelle, "Törbel" | 20.12.2017 | 01.01.2018 | umbenannt | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 1, Tabelle, "Visperterminen" | 20.12.2017 | 01.01.2018 | umbenannt | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 1, Tabelle, "Visperterminen" / "Region" | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
@@ -666,8 +671,10 @@ CSW BO/Abl. 48/2012
 | Art. A1-1 Abs. 2, Tabelle, "Veysonnaz" / "Region" | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 2, Tabelle, "Chamoson" | 20.12.2017 | 01.01.2018 | umbenannt | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 2, Tabelle, "Chamoson" / "Region" | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
-| Art. A1-1 Abs. 2, Tabelle, "Conthey" | 20.12.2017 | 01.01.2018 | umbenannt | BO/Abl. 52/2017 |
-| Art. A1-1 Abs. 2, Tabelle, "Conthey" / "Region" | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
+| Art. A1-1 Abs. 2, Tabelle, "" | 20.12.2017 | 01.01.2018 | umbenannt | BO/Abl. 52/2017 |
+| Art. A1-1 Abs. 2, Tabelle, "" | 22.04.2026 | 01.01.2026 | umbenannt | RO/AGS 2026-053 |
+| Art. A1-1 Abs. 2, Tabelle, "" / "Region" | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
+| Art. A1-1 Abs. 2, Tabelle, "" / "Region" | 22.04.2026 | 01.01.2026 | geändert | RO/AGS 2026-053 |
 | Art. A1-1 Abs. 2, Tabelle, "Nendaz" | 20.12.2017 | 01.01.2018 | umbenannt | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 2, Tabelle, "Nendaz" / "Region" | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 2, Tabelle, "Veysonnaz" | 20.12.2017 | 01.01.2018 | aufgehoben | BO/Abl. 52/2017 |
@@ -675,6 +682,7 @@ CSW BO/Abl. 48/2012
 | Art. A1-1 Abs. 2, Tabelle, "Conthey" | 20.12.2017 | 01.01.2018 | aufgehoben | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 2, Tabelle, "Nendaz" | 20.12.2017 | 01.01.2018 | aufgehoben | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 3, Tabelle, "Riddes" / "Region" | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
+| Art. A1-1 Abs. 3, Tabelle, "Riddes" / "Region" | 22.04.2026 | 01.01.2026 | geändert | RO/AGS 2026-053 |
 | Art. A1-1 Abs. 3, Tabelle, "Bagnes" | 20.12.2017 | 01.01.2018 | umbenannt | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 3, Tabelle, "Bagnes" / "Region" | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 3, Tabelle, "Bourg-Saint-Pierre" | 20.12.2017 | 01.01.2018 | umbenannt | BO/Abl. 52/2017 |

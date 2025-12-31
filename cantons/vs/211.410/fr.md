@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.410"
 title: "Reglement über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "fr"
-version: "2022-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.410/versions/3003/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.410/versions/3600/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19086"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>sur l'acquisition d'immeubles par des personnes à l'étranger
 
 (RAIE)
 
-du 21.11.2012 (état 01.01.2022)
+du 21.11.2012 (état 01.01.2026)
 
 Le Conseil d'Etat du Canton du Valais
 
@@ -248,7 +248,7 @@ décide:
 | Sankt-Niklaus \* |  |
 | Stalden \* |  |
 | Staldenried \* |  |
-| Täsch \* |  |
+| \* |  |
 | Törbel \* |  |
 | Visperterminen \* | Visperterminen \* |
 | Zeneggen \* | \* |
@@ -298,7 +298,7 @@ décide:
 | Sion \* | Les Agettes, Mayens de l'Hôpital, Les Fontannets, l'Orée des Bois, Trois Rois \* |
 | Veysonnaz \* | \* |
 | Chamoson \* | Mayens de Chamoson, Le Patier, Vérines, Neimia \* |
-| Conthey \* | Le Praly \* |
+| \* | \* |
 | Nendaz \* | Nendaz-Station (sans les villages de Cerisier et La Crettaz), Saclentse (sans le village), Magrappé, Siviez \* |
 | Veysonnaz \* | … |
 | Chamoson \* | … |
@@ -312,7 +312,7 @@ décide:
 | Isérables |  |
 | Leytron | Ovronnaz, Dugny |
 | Martigny-Combe | Ravoire |
-| Riddes | La Tzoumaz, Villy, l'Eterpay \* |
+| Riddes | La Tzoumaz \* |
 | Saillon | Les Bains |
 | Saxon | La zone à bâtir au-dessus de la cote d'altitude 850 |
 | Trient |  |
@@ -455,7 +455,7 @@ RCV BO/Abl. 48/2012
 | 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, Tableau, "Sankt-Niklaus" | renommé | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, Tableau, "Stalden" | renommé | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, Tableau, "Staldenried" | renommé | BO/Abl. 52/2017 |
-| 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, Tableau, "Täsch" | renommé | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, Tableau, "" | renommé | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, Tableau, "Törbel" | renommé | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, Tableau, "Visperterminen" | renommé | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, Tableau, "Visperterminen" / "Région" | modifié | BO/Abl. 52/2017 |
@@ -525,8 +525,8 @@ RCV BO/Abl. 48/2012
 | 20.12.2017 | 01.01.2018 | Art. A1-1 al. 2, Tableau, "Veysonnaz" / "Région" | modifié | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 al. 2, Tableau, "Chamoson" | renommé | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 al. 2, Tableau, "Chamoson" / "Région" | modifié | BO/Abl. 52/2017 |
-| 20.12.2017 | 01.01.2018 | Art. A1-1 al. 2, Tableau, "Conthey" | renommé | BO/Abl. 52/2017 |
-| 20.12.2017 | 01.01.2018 | Art. A1-1 al. 2, Tableau, "Conthey" / "Région" | modifié | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A1-1 al. 2, Tableau, "" | renommé | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A1-1 al. 2, Tableau, "" / "Région" | modifié | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 al. 2, Tableau, "Nendaz" | renommé | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 al. 2, Tableau, "Nendaz" / "Région" | modifié | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 al. 2, Tableau, "Veysonnaz" | abrogé | BO/Abl. 52/2017 |
@@ -545,6 +545,10 @@ RCV BO/Abl. 48/2012
 | 20.12.2017 | 01.01.2018 | Art. A3-1 al. 1, Tableau, "Valais Central" / "Nombre d'unités" | modifié | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A3-1 al. 1, Tableau, "Bas-Valais" / "Nombre d'unités" | modifié | BO/Abl. 52/2017 |
 | 22.12.2021 | 01.01.2022 | Art. A1-1 al. 2, Tableau, "Hérémence" / "Région" | modifié | RO/AGS 2021-179 |
+| 22.04.2026 | 01.01.2026 | Art. A1-1 al. 1, Tableau, "" | renommé | RO/AGS 2026-053 |
+| 22.04.2026 | 01.01.2026 | Art. A1-1 al. 2, Tableau, "" | renommé | RO/AGS 2026-053 |
+| 22.04.2026 | 01.01.2026 | Art. A1-1 al. 2, Tableau, "" / "Région" | modifié | RO/AGS 2026-053 |
+| 22.04.2026 | 01.01.2026 | Art. A1-1 al. 3, Tableau, "Riddes" / "Région" | modifié | RO/AGS 2026-053 |
 
 # Tableau des modifications par disposition
 
@@ -595,7 +599,8 @@ RCV BO/Abl. 48/2012
 | Art. A1-1 al. 1, Tableau, "Sankt-Niklaus" | 20.12.2017 | 01.01.2018 | renommé | BO/Abl. 52/2017 |
 | Art. A1-1 al. 1, Tableau, "Stalden" | 20.12.2017 | 01.01.2018 | renommé | BO/Abl. 52/2017 |
 | Art. A1-1 al. 1, Tableau, "Staldenried" | 20.12.2017 | 01.01.2018 | renommé | BO/Abl. 52/2017 |
-| Art. A1-1 al. 1, Tableau, "Täsch" | 20.12.2017 | 01.01.2018 | renommé | BO/Abl. 52/2017 |
+| Art. A1-1 al. 1, Tableau, "" | 20.12.2017 | 01.01.2018 | renommé | BO/Abl. 52/2017 |
+| Art. A1-1 al. 1, Tableau, "" | 22.04.2026 | 01.01.2026 | renommé | RO/AGS 2026-053 |
 | Art. A1-1 al. 1, Tableau, "Törbel" | 20.12.2017 | 01.01.2018 | renommé | BO/Abl. 52/2017 |
 | Art. A1-1 al. 1, Tableau, "Visperterminen" | 20.12.2017 | 01.01.2018 | renommé | BO/Abl. 52/2017 |
 | Art. A1-1 al. 1, Tableau, "Visperterminen" / "Région" | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
@@ -666,8 +671,10 @@ RCV BO/Abl. 48/2012
 | Art. A1-1 al. 2, Tableau, "Veysonnaz" / "Région" | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
 | Art. A1-1 al. 2, Tableau, "Chamoson" | 20.12.2017 | 01.01.2018 | renommé | BO/Abl. 52/2017 |
 | Art. A1-1 al. 2, Tableau, "Chamoson" / "Région" | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
-| Art. A1-1 al. 2, Tableau, "Conthey" | 20.12.2017 | 01.01.2018 | renommé | BO/Abl. 52/2017 |
-| Art. A1-1 al. 2, Tableau, "Conthey" / "Région" | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
+| Art. A1-1 al. 2, Tableau, "" | 20.12.2017 | 01.01.2018 | renommé | BO/Abl. 52/2017 |
+| Art. A1-1 al. 2, Tableau, "" | 22.04.2026 | 01.01.2026 | renommé | RO/AGS 2026-053 |
+| Art. A1-1 al. 2, Tableau, "" / "Région" | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
+| Art. A1-1 al. 2, Tableau, "" / "Région" | 22.04.2026 | 01.01.2026 | modifié | RO/AGS 2026-053 |
 | Art. A1-1 al. 2, Tableau, "Nendaz" | 20.12.2017 | 01.01.2018 | renommé | BO/Abl. 52/2017 |
 | Art. A1-1 al. 2, Tableau, "Nendaz" / "Région" | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
 | Art. A1-1 al. 2, Tableau, "Veysonnaz" | 20.12.2017 | 01.01.2018 | abrogé | BO/Abl. 52/2017 |
@@ -675,6 +682,7 @@ RCV BO/Abl. 48/2012
 | Art. A1-1 al. 2, Tableau, "Conthey" | 20.12.2017 | 01.01.2018 | abrogé | BO/Abl. 52/2017 |
 | Art. A1-1 al. 2, Tableau, "Nendaz" | 20.12.2017 | 01.01.2018 | abrogé | BO/Abl. 52/2017 |
 | Art. A1-1 al. 3, Tableau, "Riddes" / "Région" | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
+| Art. A1-1 al. 3, Tableau, "Riddes" / "Région" | 22.04.2026 | 01.01.2026 | modifié | RO/AGS 2026-053 |
 | Art. A1-1 al. 3, Tableau, "Bagnes" | 20.12.2017 | 01.01.2018 | renommé | BO/Abl. 52/2017 |
 | Art. A1-1 al. 3, Tableau, "Bagnes" / "Région" | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
 | Art. A1-1 al. 3, Tableau, "Bourg-Saint-Pierre" | 20.12.2017 | 01.01.2018 | renommé | BO/Abl. 52/2017 |
