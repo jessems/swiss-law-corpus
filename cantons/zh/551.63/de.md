@@ -3,231 +3,117 @@ jurisdiction: "ZH"
 number: "551.63"
 title: "Gebührenordnung des Forensischen Instituts Zürich"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211938/de"
+version: "2026-01-01"
+source: "https://zh.odat.ch/cc/551.63-131.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33737"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
 Gebührenordnung des Forensischen Instituts Zürich
 
-551.63
+(vom 11. Juni 2021)[^1][^2]
 
-Gebührenordnung
-des Forensischen Instituts Zürich
-(vom 11. Juni 2021)1, 2
 Der Institutsrat,
-gestützt auf § 6 Abs. 2 lit. d der Vereinbarung zwischen dem Kanton
-Zürich und der Stadt Zürich über Errichtung und Betrieb des Forensischen Instituts Zürich vom 14. September 2018 (Vereinbarung FOR)3,
+
+gestützt auf § 6 Abs. 2 lit. d der Vereinbarung zwischen dem Kanton Zürich und der Stadt Zürich über Errichtung und Betrieb des Forensischen Instituts Zürich vom 14. September 2018 (Vereinbarung FOR)[^3],
+
 beschliesst:
-§ 1. Die Gebührenordnung regelt die Gebührenerhebung für Gegenstand
-Dienstleistungen des Forensischen Instituts Zürich (FOR) zugunsten
-der Stammkorps sowie der anderen öffentlichen und privaten Auftraggeberinnen und Auftraggebern.
-§ 2. Die Gebührenfestsetzung erfolgt nach marktüblichen Krite- Allgemeine
-rien und berücksichtigt die Wettbewerbsfähigkeit. Sie orientiert sich Vorgaben
-an kantonalen Verordnungen für vergleichbare Organisationseinheiten
-und den branchenüblichen Ansätzen von privaten Gutachterstellen.
-Vorbehalten bleiben die von Gesetzes wegen anwendbaren Gebührentarife.
-§ 3. 1 Die Gebührenfestsetzung erfolgt für Dienstleistungen des GebührenGrundauftrages gemäss § 3 Abs. 1 und 2 Vereinbarung FOR kosten- festsetzung
-deckend.
-2 Die Gebührenfestsetzung erfolgt für Dienstleistungen ausserhalb
-des Grundauftrages gemäss § 3 Abs. 3 und 4 Vereinbarung FOR mindestens kostendeckend.
-3 Für standardisierte Leistungen werden Gebühren gemäss Anhang
-erhoben. Aufträge, die vom üblichen Umfang in bedeutendem Mass
-abweichen, werden nach Zeitaufwand verrechnet.
-4 Die Gebührenfestsetzung für die übrigen Leistungen erfolgt nach
-Zeitaufwand gemäss Ansätzen im Anhang.
-5 Verbrauchsmaterial, Aufwendungen für die Entsorgung von sichergestellten Materialien und Transportkosten werden kostendeckend verrechnet.
-6 Der Institutsrat überprüft die Höhe der Gebühren regelmässig.
-Er teilt Anpassungen den betroffenen Behörden rechtzeitig mit.
 
-1. 1. 22 - 115
+###### § 1 Gegenstand
 
-1
+Die Gebührenordnung regelt die Gebührenerhebung für Dienstleistungen des Forensischen Instituts Zürich (FOR) zugunsten der Stammkorps sowie der anderen öffentlichen und privaten Auftraggeberinnen und Auftraggebern.
 
-551.63
+###### § 2 Allgemeine Vorgaben
 
-Gebührenordnung des Forensischen Instituts Zürich
+Die Gebührenfestsetzung erfolgt nach marktüblichen Kriterien und berücksichtigt die Wettbewerbsfähigkeit. Sie orientiert sich an kantonalen Verordnungen für vergleichbare Organisationseinheiten und den branchenüblichen Ansätzen von privaten Gutachterstellen. Vorbehalten bleiben die von Gesetzes wegen anwendbaren Gebührentarife.
 
-Rechnungstellung
+###### § 3 Gebührenfestsetzung
 
-§ 4. Erbrachte Leistungen werden spätestens 30 Tage nach der
-letzten Tätigkeit in Rechnung gestellt. Zugunsten der Stammkorps werden sie quartalsweise verrechnet.
+<sup>1</sup> Die Gebührenfestsetzung erfolgt für Dienstleistungen des Grundauftrages gemäss § 3 Abs. 1 und 2 Vereinbarung FOR kostendeckend.
 
-Verantwortlichkeiten
+<sup>2</sup> Die Gebührenfestsetzung erfolgt für Dienstleistungen ausserhalb des Grundauftrages gemäss § 3 Abs. 3 und 4 Vereinbarung FOR mindestens kostendeckend.
 
-§ 5. Die zuständige Fachbereichsleitung bzw. bei Gutachtertätigkeit die ernannte sachverständige Person ist für die korrekte Leistungserfassung, Gebührenfestsetzung und Rechnungstellung verantwortlich.
+<sup>3</sup> Für standardisierte Leistungen werden Gebühren gemäss Anhang erhoben. Aufträge, die vom üblichen Umfang in bedeutendem Mass abweichen, werden nach Zeitaufwand verrechnet.
 
-1
+<sup>4</sup> Die Gebührenfestsetzung für die übrigen Leistungen erfolgt nach Zeitaufwand gemäss Ansätzen im Anhang.
 
-OS 76, 417; ABl 2021-06-18.
-Inkrafttreten: 1. Januar 2022.
-3 LS 551.60.
-2
+<sup>5</sup> Verbrauchsmaterial, Aufwendungen für die Entsorgung von sichergestellten Materialien und Transportkosten werden kostendeckend verrechnet.
 
-2
+<sup>6</sup> Der Institutsrat überprüft die Höhe der Gebühren regelmässig. Er teilt Anpassungen den betroffenen Behörden rechtzeitig mit.
 
-551.63
+###### § 4 Rechnungstellung
 
-Gebührenordnung des Forensischen Instituts Zürich
+Erbrachte Leistungen werden spätestens 30 Tage nach der letzten Tätigkeit in Rechnung gestellt. Zugunsten der Stammkorps werden sie quartalsweise verrechnet.
 
-Anhang
-Gebühren Forensisches Institut Zürich
-Stundenansätze
-Fachspezialistin oder Fachspezialist
-Expertin oder Experte
-Mitarbeiterin oder Mitarbeiter Sekretariat
+###### § 5 Verantwortlichkeiten
 
-Fr. 140
-Fr. 190
-Fr. 100
+Die zuständige Fachbereichsleitung bzw. bei Gutachtertätigkeit die ernannte sachverständige Person ist für die korrekte Leistungserfassung, Gebührenfestsetzung und Rechnungstellung verantwortlich.
 
-Pauschalen Spurensicherung, Ausrücken, Instruktion
-Tagespauschale Fachspezialistin oder Fachspezialist
-Tagespauschale Expertin oder Experte
+# Anhang[^4]
 
-Fr. 1100
-Fr. 1500
+# Gebühren Forensisches Institut Zürich
 
-Pauschalen Betäubungsmittel-Spurensicherung
-Fingernagelschmutz/Haarprobe, pro Person
-Spurensicherung Saug-Asservat, pro Person
-Spurensicherung an Kleidern, pro Person
-
-Fr. 140
-Fr. 280
-Fr. 280
-
-Pauschale Zürcher Entschärfungsdienst
-Vorsorgliche Durchsuchung (Private)
-
-Fr. 700
-
-Pauschalen Fotografie/3D
-Fotos/Fotodokumentation, Standard: pro Seite
-Sonstige Aufträge nach Aufwand, mindestens
-Erstellung CAD-Plan, bis 4 Std., inkl. 1 Print
-Erstellung CAD-Plan, mehr als 4 Std.
-Plan (Original vorhanden): pro Print
-Scannen Objekt, Grundgebühr
-Scannen Tat-/Unfallort, Grundgebühr
-Täterhöhenrekonstruktion
-
-Fr. 15
-Fr. 70
-Fr. 400
-nach Zeitaufwand
-Fr. 100
-Fr. 500
-Fr. 1000
-Fr. 1500
-
-Pauschale Erkennungsdienst
-Erkennungsdienstliche Behandlung für Private (für Visum)
-
-Fr.
-
-Pauschalen Daktyloskopie (Fingerabdrücke) und DNA
-Daktyloskopische Auswertung, einfach (Sichtbarmachung)
-DNA-Spurenverwaltung (inkl. Bericht)
-DNA-Abwaschen ab Munitionsteilen, pro Teil
-
-Fr. 280
-Fr. 300
-Fr. 50
-
-Pauschalen Unfalluntersuchungen
-Glühlampen, pro Stück (exkl. Labor)
-Aufzeichnungsgeräte, pro Stück
-Reifen/Räder, pro Stück
-Sicherheitsgurten, pro Stück
-Tachoscheibenauswertung (Gutachten)
-
-Fr. 250
-Fr. 250
-Fr. 1000
-Fr. 500
-Fr. 1200
-
-1. 1. 22 - 115
-
-60
-
-3
-
-551.63
-
-Gebührenordnung des Forensischen Instituts Zürich
+|  | Stundenansätze |
+|---|---|
+| Fachspezialistin oder Fachspezialist (FS) | Fr. 185 |
+| Expertin oder Experte (Exp) | Fr. 220 |
+| Mitarbeiterin oder Mitarbeiter Sekretariat | Fr. 130 |
+| Pauschalen Spurensicherung, Ausrücken, Instruktion |  |
+| Tagespauschale Fachspezialistin oder Fachspezialist | Fr. 1400 |
+| Tagespauschale Expertin oder Experte | Fr. 1800 |
+| Pauschalen Betäubungsmittel-Spurensicherung |  |
+| Fingernagelschmutz/Haarprobe, pro Person | Fr. 100 |
+| Saug-Asservat | nach Zeitaufwand (FS) |
+| Pauschalen Zürcher Entschärfungsdienst |  |
+| Vorsorgliche Durchsuchung (Private) | nach Zeitaufwand (FS) |
+| Vorgezogene Entsorgungsgebühren Explosivstoffe und Pyrotechnika | Fr. 35/kg |
+| Pauschalen Fotografie/3D |  |
+| Fotos/Fotodokumentation und sonstige Aufträge | nach Zeitaufwand (FS) |
+| Scannen Objekt, Grundgebühr | Fr. 600 |
+| Scannen Tat-/Unfallort, Grundgebühr | Fr. 1200 |
+| Visualisierung von eingescannten Tatorten (Virtual Reality), Grundgebühr | Fr. 1400 |
+| Virtuelle Tatortbegehung (Augenschein) | nach Zeitaufwand (FS) |
+| Täterhöhenrekonstruktion | nach Zeitaufwand (Exp) |
+| Pauschalen Erkennungsdienst, Ausweisprüfung und Gesichtsvergleich |  |
+| Erkennungsdienstliche Erfassung (für Visum Private) | Fr. 60 |
+| Echtheitsprüfung Ausweisdokument | Fr. 100 |
+| Vorbeurteilung Gesichtsbildvergleich | Fr. 550 |
+| Interdisziplinäre Vorabsichtung von Videoaufzeichnungen | nach Zeitaufwand (FS) |
+| Pauschalen Daktyloskopie (Fingerabdrücke), DNA und Schusswaffen |  |
+| Daktyloskopische Auswertung, einfache Spur, Sichtbarmachung | Fr. 370 |
+| DNA-Spurenverwaltung (inkl. Bericht) | Fr. 370 |
+| DNA-Abwaschen ab Munitionsteilen/Schmuck, pro Asservat | Fr. 100 |
+| Schusswaffen: Aufnahme Spurenmaterial in Zentrale Sammlung (inkl. Abgleich) | Fr. 925 |
 
 Stundenansätze
-Laserpointer, Bestimmung Leistungsklasse
-Laserpointer, METAS-Untersuchung inkl. FOR-Bericht
-Auslesung Fahrzeug
 
-Fr. 280
-Fr. 450
-Fr. 500
-
-Pauschalen Schusswaffen
-Aufnahme Spurenmaterial in Zentrale Sammlung (inkl. Abgleich)
-Beschuss: pro Waffe
-Schusswaffen-Vergleich, wenige offene Fälle, pro Waffe
-Schusswaffen-Vergleich, viele offene Fälle, pro Waffe
-Auslesen Destabilisierungsgerät
-
-Fr. 820
-Fr. 140
-Fr. 120
-Fr. 360
-Fr. 440
-
-Pauschalen Analytik und Betäubungsmitteluntersuchungen
-Laboranalytik, pro Untersuchung, pro Asservat
-Gehaltsbestimmung Heroin/Kokain, pro Asservat
-Gehaltsbestimmung übrige Betäubungsmittel, pro Asservat
-Identifikation (2 Methoden), pro Asservat
-Zusatzmethoden, pro Untersuchung
-Qualitative Untersuchung Cannabis, 1 bis 4 Proben
-Qualitative Untersuchung Cannabis, mehr als 4 Proben
-Synthetische Cannabinoide, bis 4 Asservate
-– weitere Asservate
-Profiling, Gehaltsbestimmung
-Schmauch-Analyse (Rasterelektronenmikroskop), Grundgebühr
-– pro Analyse
-Brandschutt Voruntersuchung, bis 3 Proben
-Brandschuttanalytik komplett, pro Probe
-
-Fr. 300
-Fr. 330
-Fr. 450
-Fr. 450
-Fr. 250
-Fr. 280
-nach Zeitaufwand
-Fr. 280
-nach Zeitaufwand
-nach Zeitaufwand
-Fr. 250
-Fr. 500
-Fr. 250
-Fr. 200
-
-Fahrkosten
-Fahrkosten, normale Transporte, pro km
-Fahrkosten, ADR-Transporte, pro km
-
-Fr. 1
-Fr. 1.30
-
-Zuschläge
-Gerätezuschlag 1 (falls nicht inbegriffen in Pauschale)
-Gerätezuschlag 2 (falls nicht inbegriffen in Pauschale)
-Zuschlag für Express-Untersuchungen, höchstens bis
-
-Fr. 300
-Fr. 600
-50%
+| Pauschalen Unfalluntersuchung |  |
+|---|---|
+| Glühlampen, pro Asservat (exkl. Labor) | Fr. 500 |
+| Aufzeichnungsgeräte, pro Gerät | Fr. 370 |
+| Reifen/Räder, pro Asservat | Fr. 1100 |
+| Sicherheitsgurten, pro Asservat | Fr. 740 |
+| Laserpointer, METAS-Untersuchung inkl. FOR-Bericht | Fr. 800 |
+| Auslesung digitale Spuren aus Fahrzeug | Fr. 550 |
+| Pauschalen Analytik und Betäubungsmitteluntersuchung |  |
+| Gehaltsbestimmung Heroin/Kokain, pro Asservat | Fr. 400 |
+| Gehaltsbestimmung übrige Betäubungsmittel, pro Asservat | Fr. 530 |
+| Qualitative Untersuchung Cannabis, 1 bis 4 Asservate | Fr. 400 |
+| Qualitative Untersuchung Cannabis, mehr als 4 Asservate | nach Zeitaufwand (FS) |
+| Schmauch-Analyse (Rasterelektronenmikroskop), Grundgebühr | Fr. 600 |
+| Zusätzlich pro Schmauch-Analyse | Fr. 300 |
+| Brandschutt Voruntersuchung, bis 3 Asservate | Fr. 400 |
+| Brandschuttanalytik komplett, pro Asservat | Fr. 260 |
+| Fahrkosten | Stundenansätze |
+| Fahrkosten, normale Transporte, pro km | Fr. 1 |
+| Fahrkosten, ADR-Transporte, pro km | Fr. 1.30 |
+| Zuschlag |  |
+| Zuschlag für Express-Untersuchung | 50% |
 
 Sämtliche Angaben exkl. MWSt und inkl. Material
 
-4
+[^1]: OS 76, 417; ABl 2021-06-18.
+[^2]: Inkrafttreten: 1. Januar 2022.
+[^3]: LS 551.60.
+[^4]: Fassung gemäss B vom 26. November 2024 (OS 80, 203; ABl 2025-05-23). In Kraft seit 1. Januar 2026.
