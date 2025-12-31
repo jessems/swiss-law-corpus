@@ -3,492 +3,219 @@ jurisdiction: "NW"
 number: "152.51"
 title: "Verordnung zum Gesetz für den Fall von Katastrophen und kriegerischen Ereignissen"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/229223/de"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/152.51/versions/1432/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13256"
-format: "pdf"
+format: "lexwork"
 ---
 
 152.51
-Verordnung
-zum Gesetz für den Fall von Katastrophen und
-kriegerischen Ereignissen
+
+Verordnung<br>zum Gesetz für den Fall von Katastrophen und kriegerischen Ereignissen
+
 (Notstandsverordnung)
-vom 11. März 1998 (Stand 1. Juli 2018)
+
+vom 11.03.1998 (Stand 01.01.2026)
 
 Der Landrat,
-gestützt auf Art. 19 des Gesetzes vom 28. April 1974 für den Fall von
-Katastrophen und kriegerischen Ereignissen (Notstandsgesetz)1),
+
+gestützt auf Art. 19 des Gesetzes vom 28. April 1974 für den Fall von Katastrophen und kriegerischen Ereignissen (Notstandsgesetz)[^1],
+
 beschliesst:
-1 Allgemeine Bestimmungen
-§ 1
 
-Grundsatz
+# 1 Allgemeine Bestimmungen
 
-Für die Organisation der Hilfe bei Katastrophen sind die Gemeinden
-zuständig; die Gemeinden haben zusammenzuarbeiten.
-1
+###### § 1 Grundsatz
 
-Reichen die Mittel der Gemeinden zur Bekämpfung von Katastrophen
-nicht aus, hat der Kanton die Gemeinden zu unterstützen und die Koordination der Hilfeleistungen sicherzustellen; der Kanton ist zuständig für
-die Zusammenarbeit mit den Nachbarkantonen und dem Bund.
-2
+<sup>1</sup> Für die Organisation der Hilfe bei Katastrophen sind die Gemeinden zuständig; die Gemeinden haben zusammenzuarbeiten.
 
-Bei kriegerischen Ereignissen ist der Kanton für die Durchführung der
-Hilfeleistungen zuständig; die Gemeinden sind verpflichtet, mit den
-kantonalen Instanzen zusammenzuarbeiten.
-3
+<sup>2</sup> Reichen die Mittel der Gemeinden zur Bekämpfung von Katastrophen nicht aus, hat der Kanton die Gemeinden zu unterstützen und die Koordination der Hilfeleistungen sicherzustellen; der Kanton ist zuständig für die Zusammenarbeit mit den Nachbarkantonen und dem Bund.
 
-§ 2
+<sup>3</sup> Bei kriegerischen Ereignissen ist der Kanton für die Durchführung der Hilfeleistungen zuständig; die Gemeinden sind verpflichtet, mit den kantonalen Instanzen zusammenzuarbeiten.
 
-Amtsdauer
+###### § 2 Amtsdauer
 
-Läuft die Amtsdauer während eines Notstandes ab, verbleiben die bisherigen Behördenmitglieder in ihrem Amt, bis eine ordentliche Wahl
-durchgeführt werden kann.
-1
+<sup>1</sup> Läuft die Amtsdauer während eines Notstandes ab, verbleiben die bisherigen Behördenmitglieder in ihrem Amt, bis eine ordentliche Wahl durchgeführt werden kann.
 
-1)
+###### § 3 Einsatzleitung
 
-NG 152.5
+<sup>1</sup> Nach erfolgter Feststellung des Notstandes gemäss Art. 3 des Notstandsgesetzes ist der Gemeinderat beziehungsweise der Regierungsrat zuständig, die Einsatzleitung zu bestimmen.
 
-* Änderungstabellen am Schluss des Erlasses
+###### § 4 Kostentragung 1. Normalfall und Katastrophenfall
 
-1
+<sup>1</sup> Der Kanton und die Gemeinden haben je die Kosten der kantonalen und kommunalen Führungsstäbe zu tragen.
 
-152.51
-§ 3
+<sup>2</sup> Die Mitglieder der Führungsstäbe und der Einsatzdienste sind gegen Unfälle zu versichern.
 
-Einsatzleitung
+<sup>3</sup> Die Mitglieder der Führungsstäbe und der Einsatzdienste haben folgende Entschädigungsansprüche:
 
-Nach erfolgter Feststellung des Notstandes gemäss Art. 3 des Notstandsgesetzes ist der Gemeinderat beziehungsweise der Regierungsrat zuständig, die Einsatzleitung zu bestimmen.
-1
+- 1. Zivilschutzangehörige (Schutzdienstpflichtige und Zugewiesene): gemäss den Bestimmungen der eidgenössischen Zivilschutzgesetzgebung[^2];
+- 2. \* Feuerwehrdienstpflichtige: gemäss der Brandschutz- und Feuerwehrgesetzgebung[^3];
+- 3. \* Personen mit einem öffentlich-rechtlichen Anstellungsverhältnis: gemäss der Personalgesetzgebung[^4];
+- 4. \* übrige Personen: gemäss der Entschädigungsgesetzgebung[^5]; vorbehalten bleiben besondere Entschädigungsvereinbarungen für private Organisationen und deren Mitglieder.
 
-§ 4
+###### § 5 Kriegszustand
 
-Kostentragung
-1. Normalfall und Katastrophenfall
+<sup>1</sup> Die Kostentragung ist vom Regierungsrat gemäss Art. 17 des Notstandsgesetzes festzulegen.
 
-Der Kanton und die Gemeinden haben je die Kosten der kantonalen
-und kommunalen Führungsstäbe zu tragen.
-1
+# 2 Notorganisation der Gemeinde
 
-Die Mitglieder der Führungsstäbe und der Einsatzdienste sind gegen
-Unfälle zu versichern.
-2
+###### § 6 Allgemein
 
-Die Mitglieder der Führungsstäbe und der Einsatzdienste haben folgende Entschädigungsansprüche:
-1.
-Zivilschutzangehörige (Schutzdienstpflichtige und Zugewiesene):
-gemäss den Bestimmungen der eidgenössischen Zivilschutzgesetzgebung2);
-2. * Feuerwehrdienstpflichtige: gemäss der Brandschutz- und Feuerwehrgesetzgebung3);
-3. * Personen mit einem öffentlich-rechtlichen Anstellungsverhältnis:
-gemäss der Personalgesetzgebung4);
-4. * übrige Personen: gemäss der Entschädigungsgesetzgebung 5);
-vorbehalten bleiben besondere Entschädigungsvereinbarungen
-für private Organisationen und deren Mitglieder.
-3
+<sup>1</sup> Jede politische Gemeinde hat für die Bewältigung einer Katastrophe sowie für die Zusammenarbeit mit dem Kanton bei kriegerischen Ereignissen einen Führungsstab zu bilden.
 
-§ 5
+<sup>2</sup> Die Gemeinden werden für die Erfüllung ihrer Aufgaben vom Kanton beratend unterstützt.
 
-Kriegszustand
+###### § 7 Gemeinderat
 
-Die Kostentragung ist vom Regierungsrat gemäss Art. 17 des Notstandsgesetzes festzulegen.
-1
+<sup>1</sup> Der Gemeinderat wählt die Mitglieder des Führungsstabes.
 
-2 Notorganisation der Gemeinde
-§ 6
+<sup>2</sup> Die Zuständigkeit und das Verfahren des Gemeinderates richtet sich nach der Gemeindegesetzgebung[^6]; nach erfolgter Feststellung des Notstandes gemäss Art. 3 des Notstandsgesetzes ist für das Zustandekommen von Beschlüssen des Gemeinderates nur noch das einfache Mehr der anwesenden Mitglieder erforderlich.
 
-Allgemein
+###### § 8 Führungsstab 1. Funktion
 
-Jede politische Gemeinde hat für die Bewältigung einer Katastrophe
-sowie für die Zusammenarbeit mit dem Kanton bei kriegerischen Ereignissen einen Führungsstab zu bilden.
-1
+<sup>1</sup> Der Führungsstab ist dem Gemeinderat als beratendes Organ unterstellt.
 
-SR 520.1
-NG 613.1
-4)
-NG 165.1
-5)
-NG 161.3
-2)
-3)
+###### § 9 2. Zusammensetzung
 
-2
+<sup>1</sup> Die Zusammensetzung des Führungsstabes ist vom Gemeinderat auf der Grundlage der Richtlinien des Regierungsrates zu regeln.
 
-152.51
-Die Gemeinden werden für die Erfüllung ihrer Aufgaben vom Kanton
-beratend unterstützt.
-2
+###### § 10 3. Aufgaben a) Normalfall
 
-§ 7
-1
+<sup>1</sup> Der Führungsstab ist zuständig für die Vorbereitung der erforderlichen Massnahmen für den Fall von Katastrophen und kriegerischen Ereignissen.
 
-Gemeinderat
+###### § 11 b) nach erfolgtem Aufgebot
 
-Der Gemeinderat wählt die Mitglieder des Führungsstabes.
+<sup>1</sup> Der Führungsstab ist zuständig für:
 
-Die Zuständigkeit und das Verfahren des Gemeinderates richtet sich
-nach der Gemeindegesetzgebung 6); nach erfolgter Feststellung des Notstandes gemäss Art. 3 des Notstandsgesetzes ist für das Zustandekommen von Beschlüssen des Gemeinderates nur noch das einfache Mehr
-der anwesenden Mitglieder erforderlich.
-2
+- 1. die Beratung des Gemeinderates;
+- 2. die Koordination der Hilfe;
+- 3. die Zusammenarbeit der kommunalen Einsatzdienste mit dem Zivilschutz und dem Militär.
 
-§ 8
+<sup>2</sup> Im Auftrag der zuständigen Behörden obliegt dem Führungsstab die Ernennung der Einsatzleitung.
 
-Führungsstab
-1. Funktion
+###### § 12 Aufgebot der Führungsorgane und Einsatzdienste
 
-Der Führungsstab ist dem Gemeinderat als beratendes Organ unterstellt.
-1
+<sup>1</sup> Der Gemeinderat oder das Feuerwehrkommando sind zuständig, die Behördenmitglieder, den Führungsstab und die Einsatzdienste aufzubieten.
 
-§ 9
+<sup>1a</sup> Die Gemeinden können diese Zuständigkeit in ihrer Gesetzgebung dem Gemeinderatspräsidium, dem zuständigen Mitglied des Gemeinderates oder der Leitung des Gemeindeführungsstabs übertragen. \*
 
-2. Zusammensetzung
+<sup>2</sup> Die Gemeinden sind verpflichtet, die erforderliche Infrastruktur für das Aufgebot der Einsatzdienste bereitzustellen.
 
-Die Zusammensetzung des Führungsstabes ist vom Gemeinderat auf
-der Grundlage der Richtlinien des Regierungsrates zu regeln.
-1
+###### § 13 Alarmierung der Bevölkerung
 
-§ 10
+<sup>1</sup> Die Gemeinden sind verpflichtet, die Alarmierung der Bevölkerung zu gewährleisten und die erforderlichen Mittel bereitzustellen.
 
-3. Aufgaben
-a) Normalfall
+# 3 Notorganisation des Kantons
 
-Der Führungsstab ist zuständig für die Vorbereitung der erforderlichen
-Massnahmen für den Fall von Katastrophen und kriegerischen Ereignissen.
-1
+###### § 14 Regierungsrat
 
-§ 11
+<sup>1</sup> Der Regierungsrat wählt die Mitglieder des Führungsstabes.
 
-b) nach erfolgtem Aufgebot
+<sup>2</sup> Die Zuständigkeit und das Verfahren des Regierungsrates richtet sich nach der kantonalen Gesetzgebung, nach erfolgter Feststellung des Notstandes sind die Aufgaben und Befugnisse des Regierungsrates durch die Dreierdelegation gemäss Art. 9 Abs. 3 des Notstandsgesetzes zu übernehmen, wenn der Regierungsrat nicht mehr beschlussfähig im Sinne von Art. 23 des Behördengesetzes[^7] ist.
 
-Der Führungsstab ist zuständig für:
-1.
-die Beratung des Gemeinderates;
-2.
-die Koordination der Hilfe;
-3.
-die Zusammenarbeit der kommunalen Einsatzdienste mit dem Zivilschutz und dem Militär.
-1
+###### § 15 Führungsstab 1. Funktion
 
-Im Auftrag der zuständigen Behörden obliegt dem Führungsstab die
-Ernennung der Einsatzleitung.
-2
+<sup>1</sup> Der Führungsstab ist dem Regierungsrat als beratendes Organ unterstellt.
 
-6)
+###### § 16 2. Zusammensetzung
 
-NG 171.1
+<sup>1</sup> Der Regierungsrat erlässt Weisungen über die bedürfnisorientierte Gliederung des Führungsstabes.
 
-3
+###### § 17 3. Aufgaben a) Normalfall
 
-152.51
-§ 12
+<sup>1</sup> Der Führungsstab ist zuständig für die Vorbereitung der erforderlichen Massnahmen für den Fall von Katastrophen und kriegerischen Ereignissen.
 
-Aufgebot der Führungsorgane und Einsatzdienste
+###### § 18 b) nach erfolgtem Aufgebot
 
-Der Gemeinderat oder das Feuerwehrkommando sind zuständig, die
-Behördenmitglieder, den Führungsstab und die Einsatzdienste aufzubieten.
-1
+<sup>1</sup> Der Führungsstab ist zuständig für:
 
-Die Gemeinden sind verpflichtet, die erforderliche Infrastruktur für das
-Aufgebot der Einsatzdienste bereitzustellen.
-2
+- 1. die Beratung des Regierungsrates;
+- 2. die Koordination der kantonalen und regionalen Hilfe;
+- 3. die Zusammenarbeit der zivilen Einsatzdienste mit dem Zivilschutz und dem Militär.
 
-§ 13
+<sup>2</sup> Im Auftrag der zuständigen Behörden obliegt dem Führungsstab die Ernennung der Einsatzleitung.
 
-Alarmierung der Bevölkerung
+###### § 19 Koordinationsstelle
 
-Die Gemeinden sind verpflichtet, die Alarmierung der Bevölkerung zu
-gewährleisten und die erforderlichen Mittel bereitzustellen.
-1
+<sup>1</sup> Der Regierungsrat bezeichnet eine Koordinationsstelle für die Notorganisation.
 
-3 Notorganisation des Kantons
-§ 14
-1
+###### § 20 Aufgebot
 
-Regierungsrat
+<sup>1</sup> Der Regierungsrat oder die Kantonspolizei sind zuständig, den Führungsstab aufzubieten.
 
-Der Regierungsrat wählt die Mitglieder des Führungsstabes.
+###### § 20a \* Sanitätsdispositiv
 
-Die Zuständigkeit und das Verfahren des Regierungsrates richtet sich
-nach der kantonalen Gesetzgebung, nach erfolgter Feststellung des
-Notstandes sind die Aufgaben und Befugnisse des Regierungsrates
-durch die Dreierdelegation gemäss Art. 9 Abs. 3 des Notstandsgesetzes
-zu übernehmen, wenn der Regierungsrat nicht mehr beschlussfähig im
-Sinne von Art. 23 des Behördengesetzes7) ist.
-2
+<sup>1</sup> Der Regierungsrat erlässt zur Sicherung des Koordinierten Sanitätsdienstes ein kantonales Sanitätsdispositiv.
 
-§ 15
+<sup>2</sup> In diesem Dispositiv sind insbesondere festzulegen:
 
-Führungsstab
-1. Funktion
+- 1. Anzahl und Ort der zu erstellenden sanitätsdienstlichen Anlagen;
+- 2. Art und Umfang von mobilen Einsatzelementen;
+- 3. personelle Zusammensetzung der mobilen, kantonalen Sanitätshilfsstellen.
 
-Der Führungsstab ist dem Regierungsrat als beratendes Organ unterstellt.
-1
+<sup>3</sup> Vor dem Erlass dieses Dispositivs werden die Gemeinden, die Gesundheits- und Sozialdirektion und die zuständigen Bundesämter angehört.
 
-§ 16
+# 4 Requisition
 
-2. Zusammensetzung
+###### § 21 Grundsatz
 
-Der Regierungsrat erlässt Weisungen über die bedürfnisorientierte
-Gliederung des Führungsstabes.
-1
+<sup>1</sup> Nach erfolgter Feststellung des Notstandes ist jedermann verpflichtet, dem Kanton für die Bekämpfung des Notstandes bewegliche und unbewegliche Sachen zur Verfügung zu stellen und auch deren Unbrauchbarmachung zu dulden.
 
-§ 17
+###### § 22 Entschädigung[^8]
 
-3. Aufgaben
-a) Normalfall
+<sup>1</sup> Der Kanton leistet für Gebrauch, Wertverminderung und Verlust des Eigentums eine angemessene Entschädigung.
 
-Der Führungsstab ist zuständig für die Vorbereitung der erforderlichen
-Massnahmen für den Fall von Katastrophen und kriegerischen Ereignissen.
-1
+<sup>2</sup> Alle im Zusammenhang mit der Requisition gemäss § 21 vom Regierungsrat beziehungsweise vom kantonalen Führungsstab erlassenen Verfügungen und Anordnungen sind mit Ausnahme der Behandlung von Schadenersatzansprüchen endgültig und sofort vollstreckbar.
 
-7)
+# 5 Schlussbestimmungen
 
-4
+###### § 23 Vollzug
 
-NG 161.1
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug der kantonalen Notstandsgesetzgebung erforderlichen Reglemente, insbesondere Reglemente betreffend die Notorganisation des Kantons beziehungsweise der Gemeinde.
 
-152.51
-§ 18
+###### § 24 Änderung der Feuerschutzverordnung
 
-b) nach erfolgtem Aufgebot
+<sup>1</sup> Die Vollziehungsverordnung vom 14. Oktober 1978 zum Gesetz über den Feuerschutz (Feuerschutzverordnung)[^9] lautet neu: …
 
-Der Führungsstab ist zuständig für:
-1.
-die Beratung des Regierungsrates;
-2.
-die Koordination der kantonalen und regionalen Hilfe;
-3.
-die Zusammenarbeit der zivilen Einsatzdienste mit dem Zivilschutz und dem Militär.
-1
+###### § 25 Rechtskraft
 
-Im Auftrag der zuständigen Behörden obliegt dem Führungsstab die
-Ernennung der Einsatzleitung.
-2
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
 
-§ 19
+<sup>2</sup> Sie tritt auf den 1. April 1998 in Kraft und ist in die Gesetzessammlung aufzunehmen.
 
-Koordinationsstelle
-
-Der Regierungsrat bezeichnet eine Koordinationsstelle für die Notorganisation.
-1
-
-§ 20
-
-Aufgebot
-
-Der Regierungsrat oder die Kantonspolizei sind zuständig, den Führungsstab aufzubieten.
-1
-
-§ 20a *
-
-Sanitätsdispositiv
-
-Der Regierungsrat erlässt zur Sicherung des Koordinierten Sanitätsdienstes ein kantonales Sanitätsdispositiv.
-1
-
-In diesem Dispositiv sind insbesondere festzulegen:
-1.
-Anzahl und Ort der zu erstellenden sanitätsdienstlichen Anlagen;
-2.
-Art und Umfang von mobilen Einsatzelementen;
-3.
-personelle Zusammensetzung der mobilen, kantonalen Sanitätshilfsstellen.
-2
-
-Vor dem Erlass dieses Dispositivs werden die Gemeinden, die Gesundheits- und Sozialdirektion und die zuständigen Bundesämter angehört.
-3
-
-4 Requisition
-§ 21
-
-Grundsatz
-
-Nach erfolgter Feststellung des Notstandes ist jedermann verpflichtet,
-dem Kanton für die Bekämpfung des Notstandes bewegliche und unbewegliche Sachen zur Verfügung zu stellen und auch deren Unbrauchbarmachung zu dulden.
-1
-
-5
-
-152.51
-§ 22
-
-Entschädigung8)
-
-Der Kanton leistet für Gebrauch, Wertverminderung und Verlust des
-Eigentums eine angemessene Entschädigung.
-1
-
-Alle im Zusammenhang mit der Requisition gemäss § 21 vom Regierungsrat beziehungsweise vom kantonalen Führungsstab erlassenen
-Verfügungen und Anordnungen sind mit Ausnahme der Behandlung von
-Schadenersatzansprüchen endgültig und sofort vollstreckbar.
-2
-
-5 Schlussbestimmungen
-§ 23
-
-Vollzug
-
-Der Regierungsrat erlässt die zum Vollzug der kantonalen Notstandsgesetzgebung erforderlichen Reglemente, insbesondere Reglemente
-betreffend die Notorganisation des Kantons beziehungsweise der
-Gemeinde.
-1
-
-§ 24
-
-Änderung der Feuerschutzverordnung
-
-Die Vollziehungsverordnung vom 14. Oktober 1978 zum Gesetz über
-den Feuerschutz (Feuerschutzverordnung)9) lautet neu: …
-1
-
-§ 25
-
-Rechtskraft
-
-Diese Verordnung untersteht dem fakultativen Referendum; sie ist im
-Amtsblatt zu veröffentlichen.
-1
-
-Sie tritt auf den 1. April 1998 in Kraft und ist in die Gesetzessammlung
-aufzunehmen.
-2
-
-Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben.
-3
-
-8)
-9)
-
-6
-
-vgl. Art. 80 Militärgesetz (SR 510.10)
-NG 613.11
-
-152.51
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-11.03.1998
-
-01.04.1998
-
-Erlass
-
-Erstfassung
+<sup>3</sup> Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben.
 
 A 1998, 463, 1048
 
-22.10.2003
+# Änderungstabelle - Nach Beschluss
 
-01.01.2004
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 11.03.1998 | 01.04.1998 | Erlass | Erstfassung | A 1998, 463, 1048 |
+| 22.10.2003 | 01.01.2004 | § 20a | eingefügt | A 2003, 1377; A 2004, 56 |
+| 13.12.2017 | 01.07.2018 | § 4 Abs. 3, 2. | geändert | A 2017, 2188; 2018, 584 |
+| 13.12.2017 | 01.07.2018 | § 4 Abs. 3, 3. | geändert | A 2017, 2188; 2018, 584 |
+| 13.12.2017 | 01.07.2018 | § 4 Abs. 3, 4. | geändert | A 2017, 2188; 2018, 584 |
+| 23.10.2024 | 01.01.2026 | § 12 Abs. 1a | eingefügt | 2025-052 |
 
-§ 20a
+# Änderungstabelle - Nach Artikel
 
-eingefügt
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.03.1998 | 01.04.1998 | Erstfassung | A 1998, 463, 1048 |
+| § 4 Abs. 3, 2. | 13.12.2017 | 01.07.2018 | geändert | A 2017, 2188; 2018, 584 |
+| § 4 Abs. 3, 3. | 13.12.2017 | 01.07.2018 | geändert | A 2017, 2188; 2018, 584 |
+| § 4 Abs. 3, 4. | 13.12.2017 | 01.07.2018 | geändert | A 2017, 2188; 2018, 584 |
+| § 12 Abs. 1a | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| § 20a | 22.10.2003 | 01.01.2004 | eingefügt | A 2003, 1377; A 2004, 56 |
 
-A 2003, 1377; A 2004, 56
-
-13.12.2017
-
-01.07.2018
-
-§ 4 Abs. 3, 2.
-
-geändert
-
-A 2017, 2188; 2018, 584
-
-13.12.2017
-
-01.07.2018
-
-§ 4 Abs. 3, 3.
-
-geändert
-
-A 2017, 2188; 2018, 584
-
-13.12.2017
-
-01.07.2018
-
-§ 4 Abs. 3, 4.
-
-geändert
-
-A 2017, 2188; 2018, 584
-
-7
-
-152.51
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-11.03.1998
-
-01.04.1998
-
-Erstfassung
-
-A 1998, 463, 1048
-
-§ 4 Abs. 3, 2.
-
-13.12.2017
-
-01.07.2018
-
-geändert
-
-A 2017, 2188; 2018, 584
-
-§ 4 Abs. 3, 3.
-
-13.12.2017
-
-01.07.2018
-
-geändert
-
-A 2017, 2188; 2018, 584
-
-§ 4 Abs. 3, 4.
-
-13.12.2017
-
-01.07.2018
-
-geändert
-
-A 2017, 2188; 2018, 584
-
-§ 20a
-
-22.10.2003
-
-01.01.2004
-
-eingefügt
-
-A 2003, 1377; A 2004, 56
-
-8
+[^1]: NG 152.5
+[^2]: SR 520.1
+[^3]: NG 613.1
+[^4]: NG 165.1
+[^5]: NG 161.3
+[^6]: NG 171.1
+[^7]: NG 161.1
+[^8]: vgl. Art. 80 Militärgesetz (SR 510.10)
+[^9]: NG 613.11
