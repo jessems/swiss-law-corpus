@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII E/1/2"
 title: "Verordnung zum Energiegesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20E/1/2/versions/2387/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20E/1/2/versions/2605/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7227"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VII E/1/2
 
 Verordnung zum Energiegesetz
 
-Vom 27.06.2001 (Stand 01.01.2023)
+Vom 27.06.2001 (Stand 01.01.2026)
 
 Der Landrat erlässt,
 
@@ -288,11 +288,19 @@ folgende Verordnung:
 
 <sup>2</sup> Bei Blockheizkraftwerken (Wärme-Kraftkoppelungsanlagen) ist die elektrische Leistung massgebend.
 
-<sup>3</sup> Für Fotovoltaikanlagen, Wärme-Kraft-Koppelungsanlagen, Anlagen zur Nutzung der Abwärme der Kehrichtverbrennungsanlagen oder zur Nutzung von Wind ermässigen sich die Gebühren auf einen Viertel. Notstromgruppen sind gebührenfrei. \*
+<sup>3</sup> Für Wärme-Kraft-Koppelungsanlagen ermässigen sich die Gebühren auf einen Viertel. \*
 
 <sup>4</sup> Für die Berechnung der Gebühren ist die theoretische elektrische oder thermische Leistung, ohne Berücksichtigung von Wirkungsgraden, massgebend. Bei der Erweiterung einer bestehenden Anlage ist für die Berechnung der Gebühr die Erhöhung der installierten Leistung massgebend.
 
 <sup>5</sup> Bei förderungswürdigen Anlagen kann der Regierungsrat die Bewilligungsgebühr reduzieren.
+
+<sup>6</sup> Gebührenfrei sind: \*
+
+- a. Fotovoltaikanlagen;
+- b. thermische Solaranlagen;
+- c. Anlagen zur Nutzung der Abwärme der Kehrichtverbrennungsanlagen;
+- d. Anlagen zur Nutzung von Wind;
+- e. Notstromgruppen.
 
 ###### Art. 27 Verordnung des Regierungsrates
 
@@ -426,6 +434,8 @@ SBE IX/6 309
 | 23.11.2022 | 01.01.2023 | Art. 21d | eingefügt | SBE 2022 59 |
 | 23.11.2022 | 01.01.2023 | Art. 26 Abs. 1 | geändert | SBE 2022 59 |
 | 23.11.2022 | 01.01.2023 | Art. 26 Abs. 3 | geändert | SBE 2022 59 |
+| 06.11.2024 | 01.01.2026 | Art. 26 Abs. 3 | geändert | SBE 2025 39 |
+| 06.11.2024 | 01.01.2026 | Art. 26 Abs. 6 | eingefügt | SBE 2025 39 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -522,6 +532,8 @@ SBE IX/6 309
 | Art. 25a | 23.09.2009 | 01.01.2010 | eingefügt | SBE XI/4 268 |
 | Art. 26 Abs. 1 | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 59 |
 | Art. 26 Abs. 3 | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 59 |
+| Art. 26 Abs. 3 | 06.11.2024 | 01.01.2026 | geändert | SBE 2025 39 |
+| Art. 26 Abs. 6 | 06.11.2024 | 01.01.2026 | eingefügt | SBE 2025 39 |
 | Art. 27 Abs. 2 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 309 |
 | Art. 27 Abs. 3 | 23.09.2009 | 01.01.2010 | aufgehoben | SBE XI/4 268 |
 | Art. 27 Abs. 4 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 309 |
