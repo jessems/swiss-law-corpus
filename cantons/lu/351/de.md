@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2025-12-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/4545/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/4579/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Luzerner Polizei \*
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.12.2025)
+vom 06.04.2004 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -192,9 +192,9 @@ beschliesst:
 
 <sup>2</sup> Jede Abteilung wird von einem Leiter oder einer Leiterin geführt. \*
 
-###### § 8a \* Wahl der Abteilungsleiterinnen und -leiter sowie des stellvertretenden Kommandanten oder der stellvertretenden Kommandantin \*
+###### § 8a \* Anstellung der Abteilungsleiterinnen und -leiter sowie des stellvertretenden Kommandanten oder der stellvertretenden Kommandantin \*
 
-<sup>1</sup> Der Vorsteher oder die Vorsteherin des Justiz- und Sicherheitsdepartementes wählt auf Antrag des Kommandanten oder der Kommandantin die Abteilungsleiterinnen und -leiter sowie aus ihrem Kreis den stellvertretenden Kommandanten oder die stellvertretende Kommandantin. \*
+<sup>1</sup> Der Vorsteher oder die Vorsteherin des Justiz- und Sicherheitsdepartementes stellt auf Antrag des Kommandanten oder der Kommandantin die Abteilungsleiterinnen und -leiter an und bestimmt aus ihrem Kreis den stellvertretenden Kommandanten oder die stellvertretende Kommandantin. \*
 
 ###### § 9 Polizeiregionen und Postenkreise
 
@@ -263,7 +263,7 @@ beschliesst:
 - o. Oberstleutnant
 - p. Oberst
 
-<sup>3</sup> Soweit keine besondere Regelung besteht, ist die Wahlbehörde für die Zuweisung der Dienstgrade zuständig.
+<sup>3</sup> Soweit keine besondere Regelung besteht, weist die für die Anstellung zuständige Behörde die Dienstgrade zu. \*
 
 ###### § 11 Zuordnung der Dienstgrade
 
@@ -277,7 +277,7 @@ beschliesst:
 | Leitung Teilbereich Polizei: | Wachtmeister mbV, Feldweibel, Feldweibel mbV, Adjutant, Leutnant |
 | Leitung spezialisierter Fachbereich: | Oberleutnant, Hauptmann, Major, Oberstleutnant |
 
-<sup>2</sup> Ist zur Ausübung einer Tätigkeit ein höherer Dienstgrad angezeigt, kann die zuständige Wahlbehörde in Einzelfällen nach eigenem Ermessen einen höheren Dienstgrad zuweisen.
+<sup>2</sup> Ist zur Ausübung einer Tätigkeit ein höherer Dienstgrad angezeigt, kann die zuständige Anstellungsbehörde in Einzelfällen nach eigenem Ermessen einen höheren Dienstgrad zuweisen. \*
 
 <sup>3</sup> Der Dienstgrad der Kommandantin oder des Kommandanten wird von der Vorsteherin oder vom Vorsteher des Justiz- und Sicherheitsdepartementes festgelegt.
 
@@ -370,7 +370,9 @@ G 2004 293
 | § 8 Abs. 2 | 27.11.2018 | 01.01.2019 | geändert | G 2018-097 |
 | § 8a | 07.04.2014 | 01.09.2014 | eingefügt | G 2014 194 |
 | § 8a | 27.11.2018 | 01.01.2019 | Titel geändert | G 2018-097 |
+| § 8a | 18.11.2025 | 01.01.2026 | Titel geändert | G 2025-084 |
 | § 8a Abs. 1 | 27.11.2018 | 01.01.2019 | geändert | G 2018-097 |
+| § 8a Abs. 1 | 18.11.2025 | 01.01.2026 | geändert | G 2025-084 |
 | § 9 Abs. 1, a. | 10.11.2009 | 01.01.2010 | eingefügt | G 2009 369 |
 | § 9 Abs. 1, b. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
 | § 9 Abs. 1, b., 1. | 10.11.2020 | 01.01.2021 | aufgehoben | G 2020-085 |
@@ -400,6 +402,8 @@ G 2004 293
 | § 9 Abs. 1, h., 2. | 25.04.2023 | 01.09.2023 | aufgehoben | G 2023-040 |
 | § 9 Abs. 1, h., 3. | 04.12.2012 | 01.01.2013 | geändert | G 2012 349 |
 | § 9 Abs. 1, h., 3. | 25.04.2023 | 01.09.2023 | aufgehoben | G 2023-040 |
+| § 10 Abs. 3 | 18.11.2025 | 01.01.2026 | geändert | G 2025-084 |
+| § 11 Abs. 2 | 18.11.2025 | 01.01.2026 | geändert | G 2025-084 |
 | Titel 5 | 14.12.2010 | 01.01.2011 | eingefügt | G 2010 358 |
 | § 13 | 14.12.2010 | 01.01.2011 | eingefügt | G 2010 358 |
 | § 13a | 14.12.2010 | 01.01.2011 | eingefügt | G 2010 358 |
@@ -487,6 +491,10 @@ G 2004 293
 | 18.08.2025 | 01.12.2025 | § 9 Abs. 1, b., 4. | aufgehoben | G 2025-073 |
 | 18.08.2025 | 01.09.2025 | § 9 Abs. 1, g., 1. | geändert | G 2025-066 |
 | 18.08.2025 | 01.09.2025 | § 9 Abs. 1, g., 3. | aufgehoben | G 2025-066 |
+| 18.11.2025 | 01.01.2026 | § 8a | Titel geändert | G 2025-084 |
+| 18.11.2025 | 01.01.2026 | § 8a Abs. 1 | geändert | G 2025-084 |
+| 18.11.2025 | 01.01.2026 | § 10 Abs. 3 | geändert | G 2025-084 |
+| 18.11.2025 | 01.01.2026 | § 11 Abs. 2 | geändert | G 2025-084 |
 
 [^1]: SRL Nr. 350
 [^2]: SRL Nr. 51
