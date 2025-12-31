@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "16.1"
 title: "Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/220345/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257133/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5829"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 16.1
 Loi sur la responsabilité civile des collectivités publiques et
 de leurs agents (LResp)
-du 16.09.1986 (version entrée en vigueur le 01.07.2015)
+du 16.09.1986 (version entrée en vigueur le 01.01.2026)
 
 Le Grand Conseil du canton de Fribourg
 Vu l'article 14bis de la Constitution cantonale;
@@ -34,7 +34,7 @@ fonctions;
 b) la responsabilité de l'agent pour le dommage qu'il cause à la collectivité
 publique en violant ses devoirs de fonction.
 2
-Elle régit aussi la réparation du préjudice causé à autrui par certains actes licites.
+Elle régit aussi la réparation du préjudice causé à autrui par certains actes li cites.
 Art. 2
 Collectivités publiques
 1
@@ -202,14 +202,23 @@ Sauf prescriptions de la présente loi, la procédure est régie par le code de
 procédure et de juridiction administrative.
 2
 …
-Art. 19
 
-…
 4
 
 Responsabilité civile des collectivités publiques – L
 
 16.1
+
+Les actions en responsabilité civile médicale dirigées contre les établissements hospitaliers publics sont régies par le code de procédure civile, sous réserve des dispositions suivantes:
+a) les faits sont établis d'office;
+b) l'action est déposée au lieu du siège de l'établissement hospitalier
+concerné;
+c) en première instance, il n'est pas prélevé de frais de procédure.
+3
+
+Art. 19
+
+…
 
 Art. 20
 Prétentions d'un tiers – Demande d'indemnité
@@ -223,7 +232,8 @@ contre la commune ou l'association de communes;
 c) auprès de l'organe exécutif, ses prétentions contre une autre corporation
 de droit public;
 d) auprès de l'organe supérieur, ses prétentions contre un établissement de
-droit public.
+droit public, sous réserve de la lettre e du présent alinéa;
+e) auprès des tribunaux civils, ses prétentions en responsabilité civile médicale contre les établissements hospitaliers publics.
 2
 Si l'organe saisi n'est pas compétent, il transmet d'office la demande à l'autorité compétente.
 3
@@ -238,6 +248,13 @@ compter du jour où le lésé a fait valoir sa prétention. Ce délai peut excep
 Si l'organe saisi entend rejeter totalement ou partiellement la demande ou ne
 pas entrer en matière, il en indique le motif au lésé et lui fixe un délai pour se
 déterminer.
+
+5
+
+Responsabilité civile des collectivités publiques – L
+
+16.1
+
 Art. 21
 Prétentions d'un tiers – Recours
 1
@@ -255,12 +272,6 @@ La collectivité publique informe l'agent par écrit dès qu'un lésé fait valo
 une prétention, puis, le cas échéant, dès qu'un recours est interjeté.
 2
 L'agent a le droit de se constituer intervenant dans la procédure.
-5
-
-Responsabilité civile des collectivités publiques – L
-
-16.1
-
 Art. 23a Prétentions d'un tiers – Transaction
 1
 Si la demande d'indemnité semble fondée dans son principe, l'organe saisi et
@@ -279,6 +290,17 @@ b) au plus tard, dans le délai de dix ans dès le jour où le fait préjudiciab
 s'est produit.
 2
 …
+Art. 24a Responsabilité civile médicale – Prescription
+1
+L'article 24 de la présente loi n'est pas applicable aux actions en responsabilité civile médicale dirigées contre les établissements hospitaliers publics, qui
+se prescrivent conformément à l'article 60 du code des obligations.
+
+6
+
+Responsabilité civile des collectivités publiques – L
+
+16.1
+
 Art. 25
 Péremption – Prétention de la collectivité publique
 1
@@ -304,13 +326,6 @@ Abrogation
 1
 La loi du 5 octobre 1850 sur la responsabilité du Conseil d'Etat, de ses
 agents et des justices de paix comme autorité pupillaire est abrogée.
-
-6
-
-Responsabilité civile des collectivités publiques – L
-
-16.1
-
 Art. 28
 
 Modifications – Loi sur l'organisation du Conseil d'Etat et de ses
@@ -330,6 +345,13 @@ Modifications – Loi d'organisation judiciaire
 La loi du 22 novembre 1949 d'organisation judiciaire est modifiée comme
 suit:
 ...
+
+7
+
+Responsabilité civile des collectivités publiques – L
+
+16.1
+
 Art. 31
 Modifications – Loi d'organisation tutélaire
 1
@@ -356,12 +378,6 @@ Modifications – Loi sur le statut du personnel de l'Etat
 1
 La loi du 22 mai 1975 sur le statut du personnel de l'Etat est modifiée
 comme suit:
-7
-
-Responsabilité civile des collectivités publiques – L
-
-16.1
-
 ...
 Art. 36
 
@@ -383,6 +399,13 @@ constructions
 1
 La loi du 9 mai 1983 sur l'aménagement du territoire et les constructions est
 modifiée comme suit:
+
+8
+
+Responsabilité civile des collectivités publiques – L
+
+16.1
+
 ...
 Art. 39
 Modifications – Loi sur les hôpitaux
@@ -407,21 +430,10 @@ Art. 42
 Droit transitoire
 1
 La procédure est régie par le nouveau droit dès l'entrée en vigueur de la révision du 19 décembre 2014, même si le dommage est antérieur à cette date.
-1)
-
-Disposition devenue sans objet (cf. votation populaire du 28 septembre 1986).
-
-8
-
-Responsabilité civile des collectivités publiques – L
-
-16.1
-
+2
 L'ancien droit s'applique aux procédures pendantes au moment de l'entrée en
 vigueur de la révision du 19 décembre 2014, si une action a déjà été introduite devant le Tribunal cantonal ou si le délai pour l'intenter selon l'article
 21 de la loi dans sa version en vigueur jusque-là court déjà.
-2
-
 Art. 43
 Entrée en vigueur
 1
@@ -433,8 +445,10 @@ Approbation
 Les articles 17 al. 2 et 18 al. 2, dans leur teneur originale, ont été approuvés
 par l'Assemblée fédérale le 03.03.1988.
 
+1)
 2)
 
+Disposition devenue sans objet (cf. votation populaire du 28 septembre 1986).
 Date d'entrée en vigueur: 1er janvier 1987 (ACE 09.01.1987).
 
 9
@@ -471,6 +485,10 @@ Elément touché
 19.12.2014
 19.12.2014
 19.12.2014
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
 
 Acte
 Art. 13
@@ -496,6 +514,10 @@ Art. 23a
 Art. 24
 Art. 42
 Art. 43
+Art. 18 al. 3
+Art. 20 al. 1, d)
+Art. 20 al. 1, e)
+Art. 24a
 
 Type de
 modification
@@ -523,6 +545,10 @@ introduit
 modifié
 modifié
 modifié
+introduit
+modifié
+introduit
+introduit
 
 Entrée en
 vigueur
@@ -550,6 +576,10 @@ vigueur
 01.07.2015
 01.07.2015
 01.07.2015
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Source (ROF depuis 2002)
 
@@ -568,10 +598,6 @@ vigueur
 01.01.1992
 01.01.2008
 01.01.2009
-01.07.2015
-01.01.1992
-01.07.2015
-01.07.2015
 
 Source (ROF depuis 2002)
 
@@ -599,6 +625,10 @@ BL/AGS 1991 f 448 / d 455
 2014_103
 2014_103
 2014_103
+2025_068
+2025_068
+2025_068
+2025_068
 
 Tableau des modifications – Par article
 Elément touché
@@ -615,10 +645,6 @@ Art. 17
 Art. 18
 Art. 18
 Art. 18
-Art. 18
-Art. 19
-Art. 20
-Art. 20a
 
 Type de
 modification
@@ -635,10 +661,6 @@ abrogé
 modifié
 modifié
 modifié
-modifié
-abrogé
-modifié
-introduit
 
 Adoption
 16.09.1986
@@ -654,10 +676,6 @@ Adoption
 25.09.1991
 08.01.2008
 09.10.2008
-19.12.2014
-25.09.1991
-19.12.2014
-19.12.2014
 
 10
 
@@ -674,39 +692,59 @@ BL/AGS 1991 f 448 / d 455
 BL/AGS 1991 f 448 / d 455
 2008_001
 2008_118
-2014_103
-BL/AGS 1991 f 448 / d 455
-2014_103
-2014_103
 
 16.1
 
 Responsabilité civile des collectivités publiques – L
 Elément touché
+Art. 18
+Art. 18 al. 3
+Art. 19
+Art. 20
+Art. 20 al. 1, d)
+Art. 20 al. 1, e)
+Art. 20a
 Art. 21
 Art. 21
 Art. 23
 Art. 23a
 Art. 24
+Art. 24a
 Art. 42
 Art. 43
 
 Type de
 modification
 modifié
+introduit
+abrogé
 modifié
 modifié
+introduit
 introduit
 modifié
 modifié
 modifié
+introduit
+modifié
+introduit
+modifié
+modifié
 
 Adoption
+19.12.2014
+02.09.2025
+25.09.1991
+19.12.2014
+02.09.2025
+02.09.2025
+19.12.2014
 25.09.1991
 19.12.2014
 19.12.2014
 19.12.2014
 19.12.2014
+02.09.2025
 19.12.2014
 19.12.2014
 
@@ -714,19 +752,35 @@ Adoption
 
 Entrée en
 vigueur
+01.07.2015
+01.01.2026
+01.01.1992
+01.07.2015
+01.01.2026
+01.01.2026
+01.07.2015
 01.01.1992
 01.07.2015
 01.07.2015
 01.07.2015
 01.07.2015
+01.01.2026
 01.07.2015
 01.07.2015
 
 Source (ROF depuis 2002)
+2014_103
+2025_068
+BL/AGS 1991 f 448 / d 455
+2014_103
+2025_068
+2025_068
+2014_103
 BL/AGS 1991 f 448 / d 455
 2014_103
 2014_103
 2014_103
 2014_103
+2025_068
 2014_103
 2014_103

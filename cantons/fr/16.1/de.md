@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "16.1"
 title: "Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/220345/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257133/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5829"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 16.1
 Gesetz über die Haftung der Gemeinwesen und ihrer
 Amtsträger (HGG)
-vom 16.09.1986 (Fassung in Kraft getreten am 01.07.2015)
+vom 16.09.1986 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf Artikel 14bis der Staatsverfassung des Kantons Freiburg;
@@ -173,7 +173,10 @@ Art. 16
 Ergänzendes Recht
 1
 Im Übrigen sind die Bestimmungen des Obligationenrechts anwendbar.
-4 Zuständigkeit und Verfahren
+4
+
+Zuständigkeit und Verfahren
+
 Art. 17
 
 …
@@ -188,9 +191,14 @@ nach dem Gesetz über die Verwaltungsrechtspflege.
 16.1
 
 Haftung der Gemeinwesen – G
-2
 
 …
+Arzthaftungsklagen gegen öffentliche Spitäler werden durch die Zivilprozessordnung geregelt; folgende Bestimmungen bleiben vorbehalten:
+a) die Tatsachen werden von Amtes wegen festgestellt;
+b) die Klage wird am Ort des Sitzes des betroffenen Spitals eingereicht;
+c) in erster Instanz werden keine Verfahrenskosten erhoben.
+2
+3
 
 Art. 19
 
@@ -205,7 +213,8 @@ und bei den Direktionen des Staatsrats für einen kleineren Betrag;
 b) beim Gemeinderat oder beim Vorstand des Gemeindeverbandes für Ansprüche gegen die Gemeinde oder gegen den Gemeindeverband;
 c) beim vollziehenden Organ einer anderen öffentlich-rechtlichen Körperschaft für Ansprüche gegen diese;
 d) beim obersten Organ einer öffentlich-rechtlichen Anstalt für Ansprüche
-gegen diese.
+gegen diese; Buchstabe e dieses Absatzes bleibt vorbehalten;
+e) bei Zivilgerichten für Arzthaftungsansprüche gegen öffentliche Spitäler.
 2
 Ist das angegangene Organ nicht zuständig, so leitet es den Antrag von
 Amtes wegen an die zuständige Behörde weiter.
@@ -220,6 +229,13 @@ einen Entscheid fällen. Diese Frist kann ausnahmsweise überschritten werden, i
 Will das angegangene Organ den Antrag ganz oder teilweise ablehnen oder
 nicht darauf eintreten, so gibt es der geschädigten Person einen Grund an und
 setzt eine Frist für die Stellungnahme.
+
+5
+
+16.1
+
+Haftung der Gemeinwesen – G
+
 Art. 21
 Klage von Dritten – Beschwerde
 1
@@ -229,12 +245,6 @@ Art. 22
 Klage von Dritten – Überprüfung der Rechtmäsigkeit
 1
 Die Rechtmässigkeit einer Verfügung oder eines Urteils kann in einem Verantwortlichkeitsverfahren nicht mehr überprüft werden, wenn eine Rekursinstanz endgültig über die Verfügung oder das Urteil entschieden hat.
-5
-
-16.1
-
-Haftung der Gemeinwesen – G
-
 Art. 23
 
 Klage von Dritten – Benachrichtigung und Intervention des
@@ -263,6 +273,16 @@ b) spätestens aber innerhalb zehn Jahren seit dem Tag des schädigenden
 Ereignisses.
 2
 …
+Art. 24a Arzthaftung – Verjährung
+1
+Artikel 24 dieses Gesetzes ist nicht anwendbar auf Arzthaftungsklagen gegen öffentliche Spitäler, die gemäss Artikel 60 des Obligationenrechts verjähren.
+
+6
+
+16.1
+
+Haftung der Gemeinwesen – G
+
 Art. 25
 Verwirkung – Anspruch des Gemeinwesens
 1
@@ -274,20 +294,16 @@ aber mit Ablauf von zehn Jahren seit dem Tag der schädigenden Handlung des Amts
 b) bei indirektem Schaden (Art. 11) mit Ablauf eines Jahres seit dem Tag,
 an dem das Gemeinwesen seine Entschädigungspflicht anerkannt hat
 oder rechtskräftig zur Entschädigungsleistung verurteilt worden ist, jedenfalls aber mit Ablauf von zehn Jahren seit dem Tag der schädigenden Handlung des Amtsträgers.
-
-6
-
-16.1
-
-Haftung der Gemeinwesen – G
-
 Art. 26
 Verwirkung – Ruhen der Fristen
 1
 Die in den Artikeln 24 und 25 vorgesehenen Fristen ruhen während der
 Dauer eines auf Grund desselben Sachverhalts durchgeführten Straf- oder
 Disziplinarverfahrens.
-5 Schluss- und Übergangsbestimmungen
+5
+
+Schluss- und Übergangsbestimmungen
+
 Art. 27
 Aufhebung
 1
@@ -312,6 +328,12 @@ Art. 30
 1
 Das Gesetz vom 22. November 1949 über die Gerichtsorganisation wird wie
 folgt geändert:
+7
+
+16.1
+
+Haftung der Gemeinwesen – G
+
 ...
 Art. 31
 
@@ -325,12 +347,6 @@ Art. 32
 Das Gesetz vom 28. April 1950 betreffend die unentgeltliche Rechtspflege
 (Armenrecht) wird wie folgt geändert:
 ...
-7
-
-16.1
-
-Haftung der Gemeinwesen – G
-
 Art. 33
 Änderungen – Gesetz über die Freiburgischen Elektrizitätswerke
 1
@@ -360,6 +376,12 @@ Art. 37
 1
 Das Gesetz vom 25. September 1980 über die Gemeinden wird wie folgt geändert:
 ...
+8
+
+16.1
+
+Haftung der Gemeinwesen – G
+
 Art. 38
 Änderungen – Raumplanungs- und Baugesetz
 1
@@ -370,13 +392,6 @@ Art. 39
 1
 Das Spitalgesetz vom 23. Februar 1984 wird wie folgt geändert:
 ...
-
-8
-
-16.1
-
-Haftung der Gemeinwesen – G
-
 Art. 40
 
 Änderungen – Gesetz betreffend die Beziehungen zwischen den
@@ -397,8 +412,7 @@ Art. 42
 Für das Verfahren gilt die neue Gesetzgebung ab Inkrafttreten der Änderung
 vom 19. Dezember 2014, auch wenn der Schaden vor diesem Datum eingetreten ist.
 2
-Die frühere Gesetzgebung gilt für Verfahren, die zum Zeitpunkt des Inkrafttretens der Änderung vom 19. Dezember 2014 hängig waren, wenn bereits
-eine Klage beim Kantonsgericht eingereicht worden ist oder die Frist für die
+Die frühere Gesetzgebung gilt für Verfahren, die zum Zeitpunkt des Inkrafttretens der Änderung vom 19. Dezember 2014 hängig waren, wenn bereits eine Klage beim Kantonsgericht eingereicht worden ist oder die Frist für die
 Einreichung der Klage gemäss Artikel 21 dieses Gesetzes in seiner geltenden
 Fassung schon läuft.
 Art. 43
@@ -408,10 +422,6 @@ Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 2
 Er bestimmt den Zeitpunkt seines Inkrafttretens. 2)
 
-Genehmigung
-Die Artikel 17 Abs. 2 und 18 Abs. 2 wurden im ursprünglichen Wortlaut von
-der Bundesversammlung am 03.03.1988 genehmigt.
-
 1)
 2)
 
@@ -419,6 +429,16 @@ Gegenstandslos gewordene Bestimmung (s. Volksabstimmung vom 27. September 1986).
 Datum des Inkrafttretens: 1. Januar 1987 (StRB 09.01.1987).
 
 9
+
+16.1
+
+Haftung der Gemeinwesen – G
+
+Genehmigung
+Die Artikel 17 Abs. 2 und 18 Abs. 2 wurden im ursprünglichen Wortlaut von
+der Bundesversammlung am 03.03.1988 genehmigt.
+
+10
 
 16.1
 
@@ -449,6 +469,10 @@ Beschluss
 19.12.2014
 19.12.2014
 19.12.2014
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
 
 Berührtes Element
 Erlass
@@ -475,6 +499,10 @@ Art. 23a
 Art. 24
 Art. 42
 Art. 43
+Art. 18 Abs. 3
+Art. 20 Abs. 1, d)
+Art. 20 Abs. 1, e)
+Art. 24a
 
 Änderungstyp
 Grunderlass
@@ -501,6 +529,10 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 Inkrafttreten
 01.01.1987
@@ -527,6 +559,10 @@ Inkrafttreten
 01.07.2015
 01.07.2015
 01.07.2015
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Quelle (ASF seit 2002)
 BL/AGS 1986 f 252 / d 258
@@ -553,6 +589,10 @@ BL/AGS 1991 f 448 / d 455
 2014_103
 2014_103
 2014_103
+2025_068
+2025_068
+2025_068
+2025_068
 
 Inkrafttreten
 01.01.1987
@@ -569,11 +609,7 @@ Inkrafttreten
 01.01.2008
 01.01.2009
 01.07.2015
-01.01.1992
-01.07.2015
-01.07.2015
-01.01.1992
-01.07.2015
+01.01.2026
 
 Quelle (ASF seit 2002)
 BL/AGS 1986 f 252 / d 258
@@ -590,11 +626,7 @@ BL/AGS 1991 f 448 / d 455
 2008_001
 2008_118
 2014_103
-BL/AGS 1991 f 448 / d 455
-2014_103
-2014_103
-BL/AGS 1991 f 448 / d 455
-2014_103
+2025_068
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -612,11 +644,7 @@ Art. 18
 Art. 18
 Art. 18
 Art. 18
-Art. 19
-Art. 20
-Art. 20a
-Art. 21
-Art. 21
+Art. 18 Abs. 3
 
 Änderungstyp
 Grunderlass
@@ -633,11 +661,7 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-geändert
 eingefügt
-geändert
-geändert
 
 Beschluss
 16.09.1986
@@ -654,50 +678,86 @@ Beschluss
 08.01.2008
 09.10.2008
 19.12.2014
-25.09.1991
-19.12.2014
-19.12.2014
-25.09.1991
-19.12.2014
+02.09.2025
 
-10
+11
 
 16.1
 
 Haftung der Gemeinwesen – G
 Berührtes Element
+Art. 19
+Art. 20
+Art. 20 Abs. 1, d)
+Art. 20 Abs. 1, e)
+Art. 20a
+Art. 21
+Art. 21
 Art. 23
 Art. 23a
 Art. 24
+Art. 24a
 Art. 42
 Art. 43
 
 Änderungstyp
+aufgehoben
 geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
 
 Beschluss
+25.09.1991
+19.12.2014
+02.09.2025
+02.09.2025
+19.12.2014
+25.09.1991
 19.12.2014
 19.12.2014
 19.12.2014
+19.12.2014
+02.09.2025
 19.12.2014
 19.12.2014
 
-11
+12
 
 Inkrafttreten
+01.01.1992
+01.07.2015
+01.01.2026
+01.01.2026
+01.07.2015
+01.01.1992
 01.07.2015
 01.07.2015
 01.07.2015
+01.07.2015
+01.01.2026
 01.07.2015
 01.07.2015
 
 Quelle (ASF seit 2002)
+BL/AGS 1991 f 448 / d 455
+2014_103
+2025_068
+2025_068
+2014_103
+BL/AGS 1991 f 448 / d 455
 2014_103
 2014_103
 2014_103
+2014_103
+2025_068
 2014_103
 2014_103
