@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "fr"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254782/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/259196/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
 
 122.70.11
 Règlement du personnel de l'Etat (RPers)
-du 17.12.2002 (version entrée en vigueur le 01.08.2025)
+du 17.12.2002 (version entrée en vigueur le 01.01.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers);
@@ -2685,6 +2685,14 @@ Tant que le traitement est augmenté chaque année conformément à l'article
 moitié de l'augmentation. La diminution est calculée au prorata du taux d'activité du collaborateur ou de la collaboratrice.
 3
 
+10a
+
+Mesures d'assainissement des finances de l'Etat 2026-2028
+
+Art. 155a Suspension de l'ajustement des indemnités
+1
+Durant les années 2026, 2027 et 2028, les montants des indemnités prévues
+à l'article 132 alinéas 1 à 3 restent inchangés. Aucune augmentation n'est accordée durant cette période.
 11
 
 Dispositions finales
@@ -2698,11 +2706,16 @@ suggestions du personnel. 1)
 2
 Sont en outre abrogés:
 a) le règlement du 23 avril 1991 fixant les rapports de service du personnel auxiliaire et temporaire (RSF 122.70.42);
-b) l'arrêté du 23 avril 1991 concernant les compétences d'engagement du
+b)
+
+c)
+
+l'arrêté du 23 avril 1991 concernant les compétences d'engagement du
 personnel de l'Etat non soumis à la loi sur le statut du personnel de
 l'Etat (RSF 122.70.41);
-c) l'arrêté du 17 novembre 1981 fixant le statut du personnel de nettoyage
+l'arrêté du 17 novembre 1981 fixant le statut du personnel de nettoyage
 engagé sous contrat de droit privé (RSF 122.70.53).
+
 Art. 157 Entrée en vigueur
 1
 Le présent règlement entre en vigueur le 1 er janvier 2003, à l'exception des
@@ -2710,22 +2723,29 @@ articles 36 et 76 à 157 qui entrent en vigueur le 1er janvier 2004.
 
 ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
-Annexe 2:
-Annexe 3:
-Annexe 4:
-
 1)
 
 Barème pour le calcul de la durée des vacances (art. 61 al. 2)
-Barème pour le calcul de l'indemnité kilométrique (art. 126)
-Indemnités diverses
-Dispositions du règlement du 10 juillet 1985 du personnel de
-l'Etat relatives aux inventions et suggestions (art. 156 al. 1)
 
 Voir art. 32 al. 2 de l'ordonnance du 30.05.2012 relative à la formation continue du personnel
 de l'Etat (RSF 122.70.13).
 
 57
+
+122.70.11
+
+Personnel de l'Etat – R
+
+Annexe 2:
+Annexe 3:
+Annexe 4:
+
+Barème pour le calcul de l'indemnité kilométrique (art. 126)
+Indemnités diverses
+Dispositions du règlement du 10 juillet 1985 du personnel de
+l'Etat relatives aux inventions et suggestions (art. 156 al. 1)
+
+58
 
 122.70.11
 
@@ -2887,7 +2907,7 @@ modifié
 modifié
 introduit
 
-58
+59
 
 Entrée en
 vigueur
@@ -3157,7 +3177,7 @@ introduit
 introduit
 introduit
 
-59
+60
 
 Entrée en
 vigueur
@@ -3431,7 +3451,7 @@ introduit
 introduit
 contenu modifié
 
-60
+61
 
 Entrée en
 vigueur
@@ -3472,8 +3492,8 @@ vigueur
 01.01.2008
 01.01.2008
 01.07.2008
-01.01.2011
 01.01.2009
+01.01.2011
 01.01.2009
 01.01.2009
 01.01.2009
@@ -3705,7 +3725,7 @@ modifié
 modifié
 modifié
 
-61
+62
 
 Entrée en
 vigueur
@@ -3916,10 +3936,14 @@ Annexe 4
 14.12.2021
 17.06.2025
 17.06.2025
+01.09.2025
+01.09.2025
 
 Art. 2 al. 1, e)
 Art. 2 al. 1, l)
 Art. 3 al. 1, j)
+Section 10a
+Art. 155a
 
 Type de
 modification
@@ -3971,8 +3995,10 @@ titre et contenu modifiés
 modifié
 abrogé
 modifié
+introduit
+introduit
 
-62
+63
 
 Entrée en
 vigueur
@@ -4027,10 +4053,14 @@ Source (ROF depuis 2002)
 01.01.2022
 01.08.2025
 01.08.2025
+01.01.2026
+01.01.2026
 
 2021_186
 2025_038
 2025_038
+2025_063
+2025_063
 
 2021_133
 2021_133
@@ -4236,7 +4266,7 @@ Adoption
 11.11.2003
 28.06.2011
 
-63
+64
 
 Entrée en
 vigueur
@@ -4504,7 +4534,7 @@ Adoption
 12.10.2021
 11.11.2003
 
-64
+65
 
 Entrée en
 vigueur
@@ -4776,7 +4806,7 @@ Adoption
 12.10.2021
 11.11.2003
 
-65
+66
 
 Entrée en
 vigueur
@@ -5048,7 +5078,7 @@ Adoption
 11.11.2003
 11.11.2003
 
-66
+67
 
 Entrée en
 vigueur
@@ -5194,6 +5224,8 @@ Art. 152
 Art. 153
 Art. 154
 Art. 155
+Section 10a
+Art. 155a
 Section 11
 Art. 156
 Art. 156 al. 1
@@ -5241,6 +5273,8 @@ introduit
 modifié
 introduit
 modifié
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -5295,6 +5329,8 @@ Adoption
 11.11.2003
 11.11.2003
 11.11.2003
+01.09.2025
+01.09.2025
 11.11.2003
 11.11.2003
 12.10.2021
@@ -5311,7 +5347,7 @@ Adoption
 30.05.2012
 12.10.2021
 
-67
+68
 
 Entrée en
 vigueur
@@ -5348,6 +5384,8 @@ vigueur
 01.01.2004
 01.01.2004
 01.01.2004
+01.01.2026
+01.01.2026
 01.01.2004
 01.01.2004
 01.01.2022
@@ -5398,6 +5436,8 @@ Source (ROF depuis 2002)
 2003_162
 2003_162
 2003_162
+2025_063
+2025_063
 2003_162
 2003_162
 2021_133
@@ -5416,7 +5456,13 @@ Source (ROF depuis 2002)
 
 122.70.11
 
-Personnel de l’Etat - R
+Personnel de l'Etat – R
+
+69
+
+122.70.11
+
+Personnel de l’Etat – R
 
 ANNEXE 1
 Barème pour le calcul de la durée des vacances (art. 61 al. 2)
@@ -5474,7 +5520,7 @@ Pour déterminer le droit aux vacances, le résultat obtenu selon le barème cid
 
 122.70.11
 
-Personnel de l’Etat - R
+Personnel de l’Etat – R
 
 ANNEXE 2
 Barème pour le calcul de l'indemnité kilométrique (art. 126)
@@ -5560,7 +5606,7 @@ forfaitaire prévue à l’article 126 al. 2
 
 122.70.11
 
-Personnel de l’Etat - R
+Personnel de l’Etat – R
 
 ANNEXE 3
 Indemnités diverses
@@ -5617,19 +5663,22 @@ légales, l’entretien de
 personnes vivant dans
 son ménage
 1350 francs
+
+état au 1.1.2000
+
 – pour tout autre
 collaborateur ou toute
-338 francs
 autre collaboratrice
+
+338 francs
 
 1
 
 état au 1.1.2000
-état au 1.1.2000
 
 122.70.11
 
-Personnel de l’Etat - R
+Personnel de l’Etat – R
 
 Indemnité de subsistance (art. 129)
 – pour le petit déjeuner
@@ -5646,13 +5695,14 @@ Indemnité de subsistance (art. 129)
 Indemnités de repas au lieu de travail
 1. Indemnité de repas le jour en cas de lieu de travail mobile (art.129a)
 – en dehors d’un restaurant
-– dans un restaurant sur
-ordre du supérieur
-hiérarchique
 
 20 francs
 
 état au 1.1.2007
+
+– dans un restaurant sur
+ordre du supérieur
+hiérarchique
 
 23 francs
 
@@ -5661,18 +5711,22 @@ hiérarchique
 2. Indemnité de collation et de repas la nuit (art. 129b)
 – durant le travail de nuit
 pour une collation
+
 4 francs
-– durant le travail de nuit
-pour un repas
-11 fr. 50
 
 état au 1.1.2007
+
+– durant le travail de nuit
+pour un repas
+
+11 fr. 50
+
 état au 1.1.2007
 
 Indemnité de service des agents et agentes de détention du Service des
 prisons (art. 136)
 – pour les agents et agentes
-engagés jusqu’au 1er
+engagés jusqu’au 1 er
 janvier 1992,
 par mois
 
@@ -5716,7 +5770,6 @@ Suggestions
 
 méthodes ou les moyens de travail de manière durablement avantageuse pour
 un service, une rétribution équitable peut lui être octroyée.
-
 2 La compétence d’allouer la rétribution et d’en arrêter le montant appartient
 
 au Conseil d’Etat.
