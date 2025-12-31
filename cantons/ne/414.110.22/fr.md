@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.22"
 title: "Règlement concernant les filières CFC à plein temps en quatre ans du pôle Arts Appliqués"
 lang: "fr"
-version: "2025-05-27"
-source: "https://www.lexfind.ch/tolv/254316/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258705/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12147"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les filières CFC à plein temps en quatre ans du
 pôle Arts Appliqués
 
 État au
-27 mai 2025
+1er janvier 2026
 
 La conseillère d’État, cheffe du Département de la formation, de la digitalisation
 et des sports,
@@ -383,8 +383,8 @@ Les décisions prises dans le cadre de l'examen de fin de formation peuvent
 faire l'objet d'un recours auprès du Département de la formation et des finances.
 3
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19799),
-s'applique pour le surplus.
+La loi sur la procédure administrative (LPA), du 18 mars 20259), s'applique pour
+le surplus.
 Abrogation
 
 Art. 24 Le présent règlement abroge le règlement des études pour les
