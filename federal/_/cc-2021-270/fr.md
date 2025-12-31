@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/270"
 title: "Ordonnance du SEFRI du 23 avril 2021 sur la formation professionnelle initiale de spécialiste en photomédias avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/270/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-270-20220101-fr-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/270/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-270-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale de<br>spécialiste en photomédias <br>avec certificat fédéral de capacité (CFC)
 
-du 23 avril 2021 (État le 1<sup>er</sup> janvier 2022)
+du 23 avril 2021 (État le 1<sup>er</sup> janvier 2026)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
@@ -98,7 +98,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 | Enseignement | 1<sup>re</sup> année | 2<sup>e</sup> année | 3<sup>e</sup> année | Total |
 |---|---|---|---|---|
-| a. Connaissances professionnelles | [tab] | [tab] | [tab] | [tab] |
+| a. Connaissances professionnelles |  |  |  |  |
 | – Réception des commandes <br>et préparation du travail– Réalisation des mesures de vente <br>et de marketing | <br> <br>100 | <br> <br> 90 | <br> <br> 60 | <br> <br>250 |
 | – Saisie des données photographiques <br>et audiovisuelles– Traitement des données photographiques et audiovisuelles | <br> <br>100 | <br> <br>110 | <br> <br>140 | <br> <br>350 |
 | Total Connaissances professionnelles | 200 | 200 | 200 | **600** |
@@ -108,7 +108,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^3].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^3] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -133,7 +133,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^4] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^5] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -242,7 +242,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Réception des commandes et préparation du travail <br>Réalisation des mesures de vente et de marketing | 50 % |
 | 2 | Saisie des données photographiques et audiovisuelles <br>Traitement des données photographiques et audiovisuelles | 50 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -252,7 +252,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 
 La procédure de qualification avec examen final est réussie si les conditions suivantes sont réunies:
 
-- a. la note du domaine de qualification « travail pratique » est supérieure ou égale à 4;
+- a. la note du domaine de qualification «travail pratique» est supérieure ou égale à 4;
 - b. la note globale est supérieure ou égale à 4.
 
 <sup>2</sup>
@@ -292,7 +292,7 @@ Pour le calcul de la note globale, les notes sont pondérées de la manière sui
 
 <sup>1</sup> La personne qui a réussi une procédure de qualification reçoit le certificat fédéral de capacité (CFC).
 
-<sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé de « spécialiste en photomédias CFC ».
+<sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé de «spécialiste en photomédias CFC».
 
 <sup>3</sup>
 
@@ -345,7 +345,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 8 décembre 2004 sur la formation professionnelle initiale de spécialiste en photographie avec certificat fédéral de capacité (CFC)[^6] est abrogée.
+L’ordonnance du SEFRI du 8 décembre 2004 sur la formation professionnelle initiale de spécialiste en photographie avec certificat fédéral de capacité (CFC)[^8] est abrogée.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -361,7 +361,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2022.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 412.101.241
-[^4]: Le plan de formation du 23 avril 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^5]: RS 412.101.241
-[^6]: [RO 2005 13; 2012 5265]
+[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^4]: RS 412.101.241.
+[^5]: Le plan de formation du 23 avril 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: [RO 2005 13; 2012 5265]
