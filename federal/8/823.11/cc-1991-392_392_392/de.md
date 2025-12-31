@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/392_392_392"
 title: "Bundesgesetz vom 6. Oktober 1989 über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG)"
 short: "AVG"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20240101-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Arbeitsvermittlung und den Personalverleih
 
 (Arbeitsvermittlungsgesetz, AVG)
 
-vom 6. Oktober 1989 (Stand am 1. Januar 2024)
+vom 6. Oktober 1989 (Stand am 1. Januar 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -348,9 +348,9 @@ Die öffentliche Arbeitsvermittlung ist unentgeltlich. Den Benützern dürfen nu
 
 <sup>2</sup> Die Kantone können für Arbeitslose, deren Vermittlung unmöglich oder stark erschwert ist, Kurse zur Umschulung, Weiterbildung und Eingliederung organisieren.
 
-<sup>3</sup> Sie können durch die Organisation von Programmen zur Arbeitsbeschaffung im Rahmen von Artikel 72 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^16] für die vorübergehende Beschäftigung von Arbeitslosen sorgen.
+<sup>3</sup> Sie können durch Beschäftigungsmassnahmen nach Artikel 64*a* des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^16] (AVIG) für die vorübergehende Beschäftigung von Arbeitslosen sorgen.[^17]
 
-<sup>4</sup> Die Arbeitsämter setzen ihre Bemühungen um Arbeitsvermittlung in geeigneter Weise fort, auch wenn der Arbeitslose im Rahmen der Massnahmen nach den Artikeln 59–72 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982 einen Kurs besucht oder einer vorübergehenden Beschäftigung nachgeht.
+<sup>4</sup> Die Arbeitsämter setzen ihre Bemühungen um Arbeitsvermittlung in geeigneter Weise fort, auch wenn die arbeitslose Person im Rahmen der Massnahmen nach den Artikeln 59–71*d* AVIG einen Kurs besucht oder einer vorübergehenden Beschäftigung nachgeht.[^18]
 
 ###### Art. 29 Meldepflicht der Arbeitgeber bei Entlassungen <br>und Betriebsschliessungen
 
@@ -374,7 +374,7 @@ Die öffentliche Arbeitsvermittlung ist unentgeltlich. Den Benützern dürfen nu
 
 <sup>3</sup> Es beaufsichtigt die private Auslandsvermittlung und den Personalverleih ins Ausland.
 
-<sup>4</sup> Es kann in Zusammenarbeit mit den Kantonen Kurse für die Aus- und Weiterbildung des Personals der Arbeitsmarktbehörden durchführen.[^17]
+<sup>4</sup> Es kann in Zusammenarbeit mit den Kantonen Kurse für die Aus- und Weiterbildung des Personals der Arbeitsmarktbehörden durchführen.[^19]
 
 ###### Art. 32 Kantone
 
@@ -390,11 +390,11 @@ Die öffentliche Arbeitsvermittlung ist unentgeltlich. Den Benützern dürfen nu
 
 <sup>3</sup> Der Bundesrat regelt die Zuständigkeit der Arbeitsmarktbehörden und der Institutionen der Invalidenversicherung für die Vermittlung von Invaliden und Behinderten.
 
-###### Art. 33a[^18] Bearbeiten von Personendaten
+###### Art. 33a[^20] Bearbeiten von Personendaten
 
 <sup>1</sup>
 
-Die mit der Durchführung oder mit der Kontrolle oder Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe sind befugt, Personendaten zu bearbeiten oder bearbeiten zu lassen, die sie benötigen, um die ihnen nach diesem Gesetz übertragenen Aufgaben zu erfüllen, namentlich um:[^19]
+Die mit der Durchführung oder mit der Kontrolle oder Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe sind befugt, Personendaten zu bearbeiten oder bearbeiten zu lassen, die sie benötigen, um die ihnen nach diesem Gesetz übertragenen Aufgaben zu erfüllen, namentlich um:[^21]
 
 - a. Stellensuchende zu erfassen, zu vermitteln und zu beraten;
 - b. offene Stellen zu erfassen, bekannt zu geben und zuzuweisen;
@@ -408,25 +408,25 @@ Die mit der Durchführung oder mit der Kontrolle oder Beaufsichtigung der Durchf
 Besonders schützenswerte Personendaten dürfen bearbeitet werden:
 
 - a. über die Gesundheit und die Religionszugehörigkeit der Stellensuchenden, wenn diese Daten für die Vermittlung erforderlich sind;
-- b. über Massnahmen, die im Rahmen des Vollzugs dieses Gesetzes und des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^20] verfügt werden oder vorgesehen sind, wenn diese Daten eine direkte Auswirkung auf die Leistung der Arbeitslosenversicherung haben.
+- b.[^22] über Massnahmen, die im Rahmen des Vollzugs dieses Gesetzes und des AVIG[^23] verfügt werden oder vorgesehen sind, wenn diese Daten eine direkte Auswirkung auf die Leistung der Arbeitslosenversicherung haben.
 
-<sup>3</sup> Ausserdem dürfen die mit der Durchführung oder mit der Kontrolle oder Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe Personendaten, die die Beurteilung der persönlichen und der wirtschaftlichen Situation der Empfänger von Beratungsleistungen nach diesem Gesetz erlauben, bearbeiten oder bearbeiten lassen.[^21]
+<sup>3</sup> Ausserdem dürfen die mit der Durchführung oder mit der Kontrolle oder Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe Personendaten, die die Beurteilung der persönlichen und der wirtschaftlichen Situation der Empfänger von Beratungsleistungen nach diesem Gesetz erlauben, bearbeiten oder bearbeiten lassen.[^24]
 
-###### Art. 34[^22] Schweigepflicht
+###### Art. 34[^25] Schweigepflicht
 
 Personen, die an der Durchführung, der Kontrolle oder an der Beaufsichtigung der öffentlichen Arbeitsvermittlung beteiligt sind, müssen die Angaben über Stellensuchende, Arbeitgeber und offene Stellen gegenüber Dritten geheim halten.
 
-###### Art. 34a[^23] Datenbekanntgabe
+###### Art. 34a[^26] Datenbekanntgabe
 
 <sup>1</sup>
 
 Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Daten im Einzelfall und auf schriftliches und begründetes Gesuch hin bekannt gegeben werden an:
 
-- a. die Organe der Invalidenversicherung, wenn sich eine Pflicht zur Bekanntgabe aus dem Bundesgesetz vom 19. Juni 1959[^24] über die Invalidenversicherung ergibt;
+- a. die Organe der Invalidenversicherung, wenn sich eine Pflicht zur Bekanntgabe aus dem Bundesgesetz vom 19. Juni 1959[^27] über die Invalidenversicherung ergibt;
 - b. Sozialhilfebehörden, wenn sie für die Festsetzung, Änderung oder Rückforderung von Leistungen beziehungsweise für die Verhinderung ungerechtfertigter Bezüge erforderlich sind;
 - c. Zivilgerichte, wenn sie für die Beurteilung eines familien- oder erbrechtlichen Streitfalles erforderlich sind;
 - d. Strafgerichte und Strafuntersuchungsbehörden, wenn sie für die Abklärung eines Verbrechens oder eines Vergehens erforderlich sind;
-- e.[^25] die Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4 des Zivilgesetzbuchs[^26].
+- e.[^28] die Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4 des Zivilgesetzbuchs[^29].
 
 <sup>2</sup>
 
@@ -434,7 +434,7 @@ Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Daten bekanntg
 
 - a. andere mit der Durchführung sowie der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe, wenn sie für die Erfüllung der ihnen nach diesem Gesetz übertragenen Aufgaben erforderlich sind;
 - b. Organe einer Sozialversicherung, wenn sich eine Pflicht zur Bekanntgabe aus einem Bundesgesetz ergibt;
-- c. Organe der Bundesstatistik, nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^27];
+- c. Organe der Bundesstatistik, nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^30];
 - d. Strafuntersuchungsbehörden, wenn es die Anzeige oder die Abwendung eines Verbrechens erfordert.
 
 <sup>3</sup> Daten, die von allgemeinem Interesse sind und sich auf die Anwendung dieses Gesetzes beziehen, dürfen veröffentlicht werden. Die Anonymität der Stellensuchenden und der Arbeitgeber muss gewahrt bleiben.
@@ -452,7 +452,9 @@ In den übrigen Fällen dürfen Daten an Dritte wie folgt bekannt gegeben werden
 
 <sup>7</sup> Die Datenbekanntgabe erfolgt in der Regel schriftlich und kostenlos. Der Bundesrat kann die Erhebung einer Gebühr vorsehen, wenn besonders aufwendige Arbeiten erforderlich sind.
 
-###### Art. 34b[^28] Akteneinsicht
+<sup>8</sup> Die Datenbekanntgabe kann auf elektronischem Weg erfolgen.[^31]
+
+###### Art. 34b[^32] Akteneinsicht
 
 <sup>1</sup>
 
@@ -465,11 +467,11 @@ Sofern überwiegende Privatinteressen gewahrt bleiben, steht die Akteneinsicht z
 
 <sup>2</sup> Handelt es sich um Gesundheitsdaten, deren Bekanntgabe sich für die zur Einsicht berechtigte Person gesundheitlich nachteilig auswirken könnte, so kann von ihr verlangt werden, dass sie eine Ärztin oder einen Arzt bezeichnet, die oder der ihr diese Daten bekannt gibt.
 
-###### Art. 35[^29] Informationssysteme[^30]
+###### Art. 35[^33] Informationssysteme[^34]
 
 <sup>1</sup>
 
-Die Ausgleichsstelle der Arbeitslosenversicherung (Art. 83 Abs. 3 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^31] [AVIG]) betreibt Informationssysteme für Dienstleistungen:
+Die Ausgleichsstelle der Arbeitslosenversicherung (Art. 83 Abs. 3 AVIG[^35]) betreibt Informationssysteme für Dienstleistungen:[^36]
 
 - a.
   der öffentlichen Arbeitsvermittlung (Art. 83 Abs. 1<sup>bis</sup> Bst. b AVIG), um:
@@ -484,26 +486,13 @@ Die Ausgleichsstelle der Arbeitslosenversicherung (Art. 83 Abs. 3 des Arbeitslos
   - 2. Einsicht in die meldepflichtigen Stellen zu haben,
   - 3. offene Stellen zu melden,
   - 4. Stellensuchende zu kontaktieren,
-  - 5. die offenen Stellen zu bewirtschaften.[^32]
+  - 5. die offenen Stellen zu bewirtschaften.[^37]
 
-<sup>2</sup> Im Informationssystem nach Absatz 1 Buchstabe a dürfen Personendaten, einschliesslich besonders schützenswerter Personendaten nach Artikel 33a Absatz 2, bearbeitet werden.[^33]
+<sup>2</sup> Im Informationssystem nach Absatz 1 Buchstabe a dürfen Personendaten, einschliesslich besonders schützenswerter Personendaten nach Artikel 33a Absatz 2, bearbeitet werden.[^38]
 
-<sup>3</sup>
+<sup>3</sup> Die Durchführungsorgane nach Artikel 76 Absatz 1 Buchstaben a und c AVIG haben Zugriff auf die Informationssysteme nach Artikel 83 Absatz 1<sup>bis</sup> AVIG, soweit dies zur Erfüllung ihrer Aufgaben nach den Artikeln 81 und 85 AVIG erforderlich ist.[^39]
 
-Folgende Stellen und Organe haben Zugriff auf das System der öffentlichen Arbeitsvermittlung und können Daten bearbeiten:
-
-- a. und b.[^34] …
-- c.[^35] die kantonalen Arbeitsämter (Art. 32 Abs. 2) zur Erfüllung ihrer gesetzlichen Aufgaben (Art. 85 AVIG);
-- d.[^36] die Logistikstellen für arbeitsmarktliche Massnahmen zur Erfüllung ihrer gesetzlichen Aufgaben (Art. 85*c* AVIG);
-- e.[^37] die Regionalen Arbeitsvermittlungszentren (RAV) zur Erfüllung ihrer gesetzlichen Aufgaben (Art. 85*b* AVIG);
-- f.[^38] …
-- g.[^39] die Organe der Invalidenversicherung im Hinblick auf die berufliche Wiedereingliederung von Personen im Rahmen der interinstitutionellen Zusammenarbeit nach Artikel 35*a*;
-- [tab] h. und i.[^40] …
-- j. [^41] …
-- j<sup>bis</sup>.[^42] die Organe der Sozialhilfe im Hinblick auf die berufliche Wiedereingliederung von Personen im Rahmen der interinstitutionellen Zusammenarbeit nach Artikel 35*a*;
-- k.[^43] …
-
-<sup>3bis</sup> Soweit es für den Vollzug dieses Gesetzes und des AVIG notwendig ist, dürfen Personendaten, einschliesslich besonders schützenswerter Personendaten, zwischen den Informationssystemen der öffentlichen Arbeitsvermittlung und den Informationssystemen der Arbeitslosenversicherung ausgetauscht werden.[^44]
+<sup>3bis</sup> Soweit es für den Vollzug dieses Gesetzes und des AVIG notwendig ist, dürfen Personendaten, einschliesslich besonders schützenswerter Personendaten, zwischen den Informationssystemen der öffentlichen Arbeitsvermittlung und den Informationssystemen der Arbeitslosenversicherung ausgetauscht werden.[^40]
 
 <sup>3ter</sup>
 
@@ -512,8 +501,16 @@ Folgende Personen und Stellen haben einen gesicherten Zugriff auf die Plattform 
 - a. die bei einem RAV erfassten Stellensuchenden für den Zugriff auf die gemeldeten Stelleninformationen;
 - b. die Arbeitgeber, zur Meldung von offenen Stellen und zur Kontaktaufnahme mit Stellensuchenden;
 - c. die privaten Arbeitsvermittler, die eine Vermittlungsbewilligung haben, zur Einsichtnahme in nicht anonymisierte Profile von Stellensuchenden;
-- d. die RAV für die Bewirtschaftung der Stellenanzeigen;
-- e. die konsularische Direktion des EDA für die Erfüllung ihrer Aufgaben nach Artikel 25 Absatz 1.[^45]
+- d.[^41] …
+- e. die konsularische Direktion des EDA für die Erfüllung ihrer Aufgaben nach Artikel 25 Absatz 1;
+- f.[^42] die Organisatoren von arbeitsmarktlichen Massnahmen, zum Hochladen von Teilnahmebescheinigungen der versicherten Personen (Art. 59*b* und 59*c*<sup>bis</sup> Abs. 3 AVIG).[^43]
+
+<sup>3quater</sup>
+
+Folgende Organe haben für Zugriff auf das Informationssystem der öffentlichen Arbeitsvermittlung und können Daten bearbeiten:
+
+- a. die Organe der Invalidenversicherung: im Hinblick auf die berufliche Wiedereingliederung von Personen im Rahmen der interinstitutionellen Zusammenarbeit nach Artikel 35*a*;
+- b. die Organe der Sozialhilfe: im Hinblick auf die berufliche Wiedereingliederung von Personen im Rahmen der interinstitutionellen Zusammenarbeit nach Artikel 35*a*.[^44]
 
 <sup>4</sup> Der Bund beteiligt sich an den Kosten, soweit diese durch Bundesaufgaben bedingt sind.
 
@@ -524,16 +521,16 @@ Der Bundesrat regelt:
 - a. die Verantwortung für den Datenschutz;
 - b. die zu erfassenden Daten;
 - c. die Aufbewahrungsfrist;
-- d.[^46] den Umfang der Zugriffs- und Bearbeitungsrechte für Personendaten, einschliesslich besonders schützenswerter Personendaten, der genannten Personen, Stellen und Organe nach den Absätzen 3 und 3<sup>ter</sup>;
+- d.[^45] den Umfang der Zugriffs- und Bearbeitungsrechte für Personendaten, einschliesslich besonders schützenswerter Personendaten, der genannten Personen, Stellen und Organe nach den Absätzen 3 und 3<sup>ter</sup>;
 - e. die Organisation und den Betrieb des Informationssystems;
 - f. die Zusammenarbeit zwischen den beteiligten Behörden;
 - g. die Datensicherheit.
 
-###### Art. 35a[^47] Interinstitutionelle Zusammenarbeit und Zusammenarbeit <br>mit privaten Arbeitsvermittlern[^48]
+###### Art. 35a[^46] Interinstitutionelle Zusammenarbeit und Zusammenarbeit <br>mit privaten Arbeitsvermittlern[^47]
 
 <sup>1</sup>
 
-Zum Zwecke der interinstitutionellen Zusammenarbeit nach Artikel 85*f* des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^49] kann den Berufsberatungsstellen, den Sozialdiensten der Kantone und Gemeinden, den Durchführungsorganen der kantonalen Arbeitslosenhilfegesetze, der Invaliden- und Krankenversicherung und der Asylgesetzgebung, den kantonalen Berufsbildungsbehörden, der Schweizerischen Unfallversicherungsanstalt sowie anderen für die Eingliederung Versicherter wichtigen privaten und öffentlichen Institutionen im Einzelfall Zugriff auf die erforderlichen Daten aus dem Informationssystem gewährt werden, sofern:
+Zum Zwecke der interinstitutionellen Zusammenarbeit nach Artikel 85*f* AVIG[^48] kann den Berufsberatungsstellen, den Sozialdiensten der Kantone und Gemeinden, den Durchführungsorganen der kantonalen Arbeitslosenhilfegesetze, der Invaliden- und Krankenversicherung und der Asylgesetzgebung, den kantonalen Berufsbildungsbehörden, der Schweizerischen Unfallversicherungsanstalt sowie anderen für die Eingliederung von versicherten Personen wichtigen privaten und öffentlichen Institutionen im Einzelfall Zugriff auf die erforderlichen Daten aus dem Informationssystem gewährt werden, sofern:[^49]
 
 - a. die betroffene Person Leistungen von einer dieser Stellen bezieht und der Gewährung des Zugriffs zustimmt; und
 - b. die genannten Stellen den Durchführungsorganen der Arbeitslosenversicherung Gegenrecht gewähren.[^50]
@@ -668,39 +665,39 @@ Datum des Inkrafttretens: <br>Art. 42 Absatz 1: 1. Januar 1992[^69] <sup><br></s
 [^14]: Eingefügt durch Anhang Ziff. III 5 des Auslandschweizergesetzes vom 26. Sept. 2014, in Kraft seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
 [^15]: Aufgehoben durch Anhang Ziff. 1 des BG vom 19. Juni 2020, mit Wirkung seit 1. Juli 2021 (AS 2021 338; BBl 2019 4413).
 [^16]: SR 837.0
-[^17]: Fassung gemäss Anhang Ziff. 35 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
-[^18]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2744; BBl 2000 255).
-[^19]: Fassung gemäss Anhang 1 Ziff. II 79 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^20]: SR 837.0
-[^21]: Eingefügt durch Anhang 1 Ziff. II 79 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^22]: Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2744; BBl 2000 255).
-[^23]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2744; BBl 2000 255).
-[^24]: SR 831.20
-[^25]: Eingefügt durch Anhang Ziff. 25 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^26]: SR 210
-[^27]: SR 431.01
-[^28]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2744; BBl 2000 255).
-[^29]: Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2744; BBl 2000 255).
-[^30]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Juli 2021 (AS 2021 338; BBl 2019 4413).
-[^31]: SR 837.0
-[^32]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Juli 2021 (AS 2021 338; BBl 2019 4413).
-[^33]: Fassung gemäss Anhang 2 Ziff. 4 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^34]: Aufgehoben durch Anhang Ziff. 1 des BG vom 19. Juni 2020, mit Wirkung seit 1. Juli 2021 (AS 2021 338; BBl 2019 4413).
-[^35]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Juli 2021 (AS 2021 338; BBl 2019 4413).
-[^36]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Juli 2021 (AS 2021 338; BBl 2019 4413).
+[^17]: Fassung gemäss Anhang des BG vom 14. Juni 2024 (Entschädigungssystem der Arbeitslosenkassen), in Kraft seit 1. Jan. 2026 (AS 2025 764; BBl 2023 2862).
+[^18]: Fassung gemäss Anhang des BG vom 14. Juni 2024 (Entschädigungssystem der Arbeitslosenkassen), in Kraft seit 1. Jan. 2026 (AS 2025 764; BBl 2023 2862).
+[^19]: Fassung gemäss Anhang Ziff. 35 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
+[^20]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2744; BBl 2000 255).
+[^21]: Fassung gemäss Anhang 1 Ziff. II 79 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^22]: Fassung gemäss Anhang des BG vom 14. Juni 2024 (Entschädigungssystem der Arbeitslosenkassen), in Kraft seit 1. Jan. 2026 (AS 2025 764; BBl 2023 2862).
+[^23]: SR 837.0
+[^24]: Eingefügt durch Anhang 1 Ziff. II 79 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^25]: Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2744; BBl 2000 255).
+[^26]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2744; BBl 2000 255).
+[^27]: SR 831.20
+[^28]: Eingefügt durch Anhang Ziff. 25 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^29]: SR 210
+[^30]: SR 431.01
+[^31]: Eingefügt durch Anhang des BG vom 14. Juni 2024 (Entschädigungssystem der Arbeitslosenkassen), in Kraft seit 1. Jan. 2026 (AS 2025 764; BBl 2023 2862).
+[^32]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2744; BBl 2000 255).
+[^33]: Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2744; BBl 2000 255).
+[^34]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Juli 2021 (AS 2021 338; BBl 2019 4413).
+[^35]: SR 837.0
+[^36]: Fassung gemäss Anhang des BG vom 14. Juni 2024 (Entschädigungssystem der Arbeitslosenkassen), in Kraft seit 1. Jan. 2026 (AS 2025 764; BBl 2023 2862).
 [^37]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Juli 2021 (AS 2021 338; BBl 2019 4413).
-[^38]: Aufgehoben durch Anhang Ziff. 1 des BG vom 19. Juni 2020, mit Wirkung seit 1. Juli 2021 (AS 2021 338; BBl 2019 4413).
-[^39]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Juli 2021 (AS 2021 338; BBl 2019 4413).
-[^40]: Aufgehoben durch Anhang Ziff. 1 des BG vom 19. Juni 2020, mit Wirkung seit 1. Juli 2021 (AS 2021 338; BBl 2019 4413).
-[^41]: Eingefügt durch Anhang Ziff. III 5 des Auslandschweizergesetzes vom 26. Sept. 2014 (AS 2015 3857; BBl 2014 1915 2617). Aufgehoben durch Anhang Ziff. 1 des BG vom 19. Juni 2020, mit Wirkung seit 1. Juli 2021 (AS 2021 338; BBl 2019 4413).
-[^42]: Eingefügt durch Anhang Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Juli 2021 (AS 2021 338; BBl 2019 4413).
-[^43]: Eingefügt durch Art. 4 Ziff. 2 des BG vom 27. Sept. 2019 über die Beiträge an die Kosten der Kantone für die Kontrolle der Einhaltung der Stellenmeldepflicht, in Kraft vom 1. Jan. 2020 bis zum 31. Dez. 2023 (AS 2020 811; BBl 2019 2711).
-[^44]: Eingefügt durch Ziff. II 1 des BG vom 19. März 2010 (AS 2011 1167; BBl 2008 7733). Fassung gemäss Anhang 2 Ziff. 4 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^45]: Eingefügt durch Anhang Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Juli 2021 (AS 2021 338; BBl 2019 4413).
-[^46]: Fassung gemäss Anhang 2 Ziff. 4 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^47]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2744; BBl 2000 255).
-[^48]: Fassung gemäss Ziff. II des BG vom 22. März 2002, in Kraft seit 1. Juli 2003 (AS 2003 1728 1755; BBl 2001 2245).
-[^49]: SR 837.0
+[^38]: Fassung gemäss Anhang 2 Ziff. 4 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^39]: Fassung gemäss Anhang des BG vom 14. Juni 2024 (Entschädigungssystem der Arbeitslosenkassen), in Kraft seit 1. Jan. 2026 (AS 2025 764; BBl 2023 2862).
+[^40]: Eingefügt durch Ziff. II 1 des BG vom 19. März 2010 (AS 2011 1167; BBl 2008 7733). Fassung gemäss Anhang 2 Ziff. 4 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^41]: Aufgehoben gemäss Anhang des BG vom 14. Juni 2024 (Entschädigungssystem der Arbeitslosenkassen), mit Wirkung seit 1. Jan. 2026 (AS 2025 764; BBl 2023 2862).
+[^42]: Eingefügt durch Anhang des BG vom 14. Juni 2024 (Entschädigungssystem der Arbeitslosenkassen), in Kraft seit 1. Jan. 2026 (AS 2025 764; BBl 2023 2862).
+[^43]: Eingefügt durch Anhang Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Juli 2021 (AS 2021 338; BBl 2019 4413).
+[^44]: Eingefügt durch Anhang des BG vom 14. Juni 2024 (Entschädigungssystem der Arbeitslosenkassen), in Kraft seit 1. Jan. 2026 (AS 2025 764; BBl 2023 2862).
+[^45]: Fassung gemäss Anhang 2 Ziff. 4 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^46]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2744; BBl 2000 255).
+[^47]: Fassung gemäss Ziff. II des BG vom 22. März 2002, in Kraft seit 1. Juli 2003 (AS 2003 1728 1755; BBl 2001 2245).
+[^48]: SR 837.0
+[^49]: Fassung gemäss Anhang des BG vom 14. Juni 2024 (Entschädigungssystem der Arbeitslosenkassen), in Kraft seit 1. Jan. 2026 (AS 2025 764; BBl 2023 2862).
 [^50]: Fassung gemäss Ziff. II des BG vom 22. März 2002, in Kraft seit 1. Juli 2003 (AS 2003 1728; BBl 2001 2245).
 [^51]: Eingefügt durch Ziff. II des BG vom 22. März 2002, in Kraft seit 1. Juli 2003 (AS 2003 1728; BBl 2001 2245).
 [^52]: Eingefügt durch Ziff. II des BG vom 22. März 2002, in Kraft seit 1. Juli 2003 (AS 2003 1728; BBl 2001 2245).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/392_392_392"
 title: "Loi fédérale du 6 octobre 1989 sur le service de l'emploi et la location de services (LSE)"
 short: "LSE"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20240101-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur le service de l’emploi et la location de services
 
 (LSE)
 
-du 6 octobre 1989 (État le 1<sup>er</sup> janvier 2024)
+du 6 octobre 1989 (État le 1<sup>er</sup> janvier 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -350,9 +350,9 @@ Le service public de l’emploi est gratuit. Les personnes qui y recourent ne so
 
 <sup>2</sup> Les cantons peuvent organiser des cours de reconversion, de formation continue et d’intégration pour les demandeurs d’emploi dont le placement est impossible ou très difficile.[^17]
 
-<sup>3</sup> Ils peuvent organiser des programmes de travail aux conditions fixées à l’art. 72 de la loi du 25 juin 1982 sur l’assurance-chômage[^18] afin de pourvoir à l’occupation temporaire de chômeurs.
+<sup>3</sup> Ils peuvent organiser des mesures d’emploi prévues à l’art. 64*a* de la loi du 25 juin 1982 sur l’assurance-chômage (LACI)[^18] afin de pourvoir à l’occupation temporaire de chômeurs.[^19]
 
-<sup>4</sup> Les offices du travail poursuivent dans une mesure appropriée les efforts visant à placer un chômeur, même lorsque ce dernier suit un cours ou travaille temporairement dans le cadre des mesures prévues aux art. 59 à 72 de la loi du 25 juin 1982 sur l’assurance-chômage.
+<sup>4</sup> Les offices du travail poursuivent dans une mesure appropriée les efforts visant à placer un chômeur, même lorsque ce dernier suit un cours ou travaille temporairement dans le cadre des mesures prévues aux art. 59 à 71*d* LACI.[^20]
 
 ###### Art. 29 Obligation des employeurs de déclarer les licenciements et fermetures d’entreprise
 
@@ -376,7 +376,7 @@ Les annonces publiques, les manifestations ou autres procédés destinés ou pro
 
 <sup>3</sup> Il surveille le placement privé de personnel intéressant l’étranger et la location de services vers l’étranger.
 
-<sup>4</sup> Il peut organiser, avec la collaboration des cantons, des cours de formation et de formation continue pour le personnel des autorités dont relève le marché du travail.[^19]
+<sup>4</sup> Il peut organiser, avec la collaboration des cantons, des cours de formation et de formation continue pour le personnel des autorités dont relève le marché du travail.[^21]
 
 ###### Art. 32 Cantons
 
@@ -392,11 +392,11 @@ Les annonces publiques, les manifestations ou autres procédés destinés ou pro
 
 <sup>3</sup> Le Conseil fédéral règle les compétences des autorités dont relève le marché du travail ainsi que celles des institutions de l’assurance-invalidité en matière de placement des invalides et des handicapés.
 
-###### Art. 33a[^20] Traitement de données personnelles
+###### Art. 33a[^22] Traitement de données personnelles
 
 <sup>1</sup>
 
-Les organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’exécution sont habilités à traiter ou à faire traiter les données personnelles qui leur sont nécessaires pour accomplir les tâches que leur assigne la présente loi, notamment pour:[^21]
+Les organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’exécution sont habilités à traiter ou à faire traiter les données personnelles qui leur sont nécessaires pour accomplir les tâches que leur assigne la présente loi, notamment pour:[^23]
 
 - a. enregistrer, conseiller et placer les demandeurs d’emploi;
 - b. enregistrer, annoncer ou attribuer les places vacantes;
@@ -407,28 +407,28 @@ Les organes chargés d’appliquer la présente loi ou d’en contrôler ou surv
 
 <sup>2</sup>
 
-Peuvent être traitées les données personnelles sensibles qui concernent:
+Peuvent être traitées les données sensibles qui concernent:[^24]
 
 - a. la santé et l’appartenance religieuse du demandeur d’emploi, lorsqu’elles sont nécessaires au placement;
-- b. les mesures prises ou prévues dans le cadre de l’exécution de la présente loi et de la loi du 25 juin 1982 sur l’assurance-chômage[^22], lorsqu’elles sont susceptibles d’influer directement sur les prestations de l’assurance-chômage.
+- b.[^25] les mesures prises ou prévues dans le cadre de l’exécution de la présente loi et de la LACI[^26], lorsqu’elles sont susceptibles d’influer directement sur les prestations de l’assurance-chômage.
 
-<sup>3</sup> Au surplus, les organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’exécution sont habilités à traiter ou à faire traiter des données personnelles qui permettent d’évaluer la situation personnelle et économique des bénéficiaires de prestations de conseil au sens de la présente loi.[^23]
+<sup>3</sup> Au surplus, les organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’exécution sont habilités à traiter ou à faire traiter des données personnelles qui permettent d’évaluer la situation personnelle et économique des bénéficiaires de prestations de conseil au sens de la présente loi.[^27]
 
-###### Art. 34[^24] Obligation de garder le secret
+###### Art. 34[^28] Obligation de garder le secret
 
 Les personnes qui participent aux activités, au contrôle ou à la surveillance du service public de l’emploi sont tenues de garder le secret à l’égard des tiers sur les indications concernant les demandeurs d’emploi, les employeurs et les places vacantes.
 
-###### Art. 34a[^25] Communication de données
+###### Art. 34a[^29] Communication de données
 
 <sup>1</sup>
 
 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données peuvent être communiquées, dans des cas d’espèce et sur demande écrite et motivée:
 
-- a. aux organes de l’assurance-invalidité, lorsqu’il existe une obligation de les communiquer en vertu de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité[^26];
+- a. aux organes de l’assurance-invalidité, lorsqu’il existe une obligation de les communiquer en vertu de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité[^30];
 - b. aux autorités compétentes en matière d’aide sociale, lorsqu’elles leur sont nécessaires pour fixer ou modifier des prestations, en exiger la restitution ou prévenir des versements indus;
 - c. aux tribunaux civils, lorsqu’elles leur sont nécessaires pour régler un litige relevant du droit de la famille ou des successions;
 - d. aux tribunaux pénaux et aux organes d’instruction pénale, lorsqu’elles leur sont nécessaires pour établir les faits en cas de crime ou de délit;
-- e.[^27] aux autorités de protection de l’enfant et de l’adulte visées à l’art. 448, al. 4, du code civil[^28];
+- e.[^31] aux autorités de protection de l’enfant et de l’adulte visées à l’art. 448, al. 4, du code civil[^32];
 
 <sup>2</sup>
 
@@ -436,7 +436,7 @@ Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des do
 
 - a. aux autres organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’exécution, lorsqu’elles sont nécessaires à l’accomplissement des tâches que leur assigne cette loi;
 - b. aux organes d’une assurance sociale, lorsque l’obligation de les communiquer résulte d’une loi fédérale;
-- c. aux organes de la statistique fédérale, conformément à la loi du 9 octobre 1992 sur la statistique fédérale[^29];
+- c. aux organes de la statistique fédérale, conformément à la loi du 9 octobre 1992 sur la statistique fédérale[^33];
 - d. aux autorités d’instruction pénale, lorsqu’il s’agit de dénoncer ou de prévenir un crime.
 
 <sup>3</sup> Les données d’intérêt général qui se rapportent à l’application de la présente loi peuvent être publiées. L’anonymat des demandeurs d’emploi et des employeurs doit être garanti.
@@ -454,7 +454,9 @@ Dans les autres cas, des données peuvent être communiquées à des tiers:
 
 <sup>7</sup> Les données sont communiquées en principe par écrit et gratuitement. Le Conseil fédéral peut prévoir la perception d’émoluments pour les cas nécessitant des travaux particulièrement importants.
 
-###### Art. 34b[^30] Consultation du dossier
+<sup>8</sup> Les données peuvent être communiquées par voie électronique.[^34]
+
+###### Art. 34b[^35] Consultation du dossier
 
 <sup>1</sup>
 
@@ -467,11 +469,11 @@ Ont le droit de consulter le dossier, dans la mesure où les intérêts privés 
 
 <sup>2</sup> S’il s’agit de données sur la santé dont la communication pourrait entraîner une atteinte à la santé de la personne autorisée à consulter le dossier, celle-ci peut être tenue de désigner un médecin qui les lui communiquera.
 
-###### Art. 35[^31] Systèmes d’information[^32]
+###### Art. 35[^36] Systèmes d’information[^37]
 
 <sup>1</sup>
 
-L’organe de compensation de l’assurance-chômage (art. 83, al. 3, de la loi du 25 juin 1982 sur l’assurance-chômage [LACI][^33]) gère des systèmes d’information servant:
+L’organe de compensation de l’assurance-chômage (art. 83, al. 3, LACI[^38]) gère des systèmes d’information servant:[^39]
 
 - a.
   au placement public (art. 83, al. 1<sup>bis</sup>, let. b, LACI) aux fins:
@@ -486,26 +488,13 @@ L’organe de compensation de l’assurance-chômage (art. 83, al. 3, de la loi 
   - 2. de consulter les postes vacants soumis à l’obligation d’annonce,
   - 3. d’annoncer les postes vacants,
   - 4. de contacter les demandeurs d’emploi,
-  - 5. de gérer les postes vacants.[^34]
+  - 5. de gérer les postes vacants.[^40]
 
-<sup>2</sup> Des données personnelles, y compris des données sensibles au sens de l’art. 33*a*, al. 2, peuvent être traitées dans le système d’information visé à l’al. 1, let. a.[^35]
+<sup>2</sup> Des données personnelles, y compris des données sensibles au sens de l’art. 33*a*, al. 2, peuvent être traitées dans le système d’information visé à l’al. 1, let. a.[^41]
 
-<sup>3</sup>
+<sup>3</sup> Les organes d’exécution visés à l’art. 76, al. 1, let. a et c, LACI ont accès aux systèmes d’information prévus à l’art. 83, al. 1<sup>bis</sup>, LACI, dans la mesure où cela est nécessaire à l’exécution des tâches qui leur sont attribuées aux art. 81 et 85 LACI.[^42]
 
-Les organes suivants ont le droit d’accéder au système servant au placement public et d’y traiter des données:[^36]
-
-- a. et b.[^37] …
-- c.[^38] les offices cantonaux du travail (art. 32, al. 2), pour l’accomplissement de leurs tâches légales (art. 85 LACI);
-- d.[^39] les services de logistique des mesures relatives au marché du travail, pour l’accomplissement de leurs tâches légales (art. 85*c* LACI);
-- e.[^40] les offices régionaux de placement (ORP), pour l’accomplissement de leurs tâches légales (art. 85*b* LACI);
-- f.[^41] …
-- g.[^42] les organes de l’assurance-invalidité, en vue de la réinsertion professionnelle des personnes dans le cadre de la collaboration interinstitutionnelle prévue à l’art. 35*a*;
-- h. et i.[^43] …
-- j.[^44] …
-- j<sup>bis</sup>.[^45] les organes de l’aide sociale, en vue de la réinsertion professionnelle des personnes dans le cadre de la collaboration interinstitutionnelle prévue à l’art. 35*a*;
-- k.[^46] …
-
-<sup>3bis</sup> L’échange de données personnelles, y compris de données sensibles, entre les systèmes d’information du service public de l’emploi et ceux de l’assurance-chômage est autorisé dans la mesure où il est nécessaire à l’exécution de la présente loi et de la LACI.[^47]
+<sup>3bis</sup> L’échange de données personnelles, y compris de données sensibles, entre les systèmes d’information du service public de l’emploi et ceux de l’assurance-chômage est autorisé dans la mesure où il est nécessaire à l’exécution de la présente loi et de la LACI.[^43]
 
 <sup>3ter</sup>
 
@@ -514,8 +503,16 @@ Les personnes et les organes suivants disposent d’un accès sécurisé à la p
 - a. les personnes enregistrées en tant que demandeurs d’emploi auprès de l’ORP, pour accéder aux annonces de postes vacants;
 - b. les employeurs, pour annoncer les postes vacants et contacter les demandeurs d’emploi;
 - c. les placeurs privés qui possèdent une autorisation, pour consulter les profils non anonymisés des demandeurs d’emploi;
-- d. les ORP, pour gérer les annonces;
-- e. la Direction consulaire du DFAE, pour accomplir les tâches prévues par l’art. 25, al. 1.[^48]
+- d.[^44] …
+- e. la Direction consulaire du DFAE, pour accomplir les tâches prévues par l’art. 25, al. 1;
+- f.[^45] les organisateurs de mesures relatives au marché du travail, pour téléverser les attestations de participation des assurés à ces mesures (art. 59*b* et 59*c*<sup>bis</sup>, al. 3, LACI).[^46]
+
+<sup>3quater</sup>
+
+Les organes suivants ont le droit d’accéder au système d’information servant au placement public et d’y traiter des données:
+
+- a. les organes de l’assurance-invalidité, en vue de la réinsertion professionnelle des personnes dans le cadre de la collaboration interinstitutionnelle visée à l’art. 35*a*;
+- b. les organes de l’aide sociale, en vue de la réinsertion professionnelle des personnes dans le cadre de la collaboration interinstitutionnelle visée à l’art. 35*a*.[^47]
 
 <sup>4</sup> La Confédération participe aux frais dans la mesure où ceux-ci sont occasionnés par l’accomplissement de tâches qui lui incombent.
 
@@ -526,16 +523,16 @@ Le Conseil fédéral règle:
 - a. la responsabilité de la protection des données;
 - b. les données à saisir;
 - c. la durée de conservation des données;
-- d.[^49] l’étendue des droits d’accès et de traitement de données personnelles, y compris des données sensibles, octroyés aux personnes, aux services et aux organes mentionnés aux al. 3 et 3<sup>ter</sup>;
+- d.[^48] l’étendue des droits d’accès et de traitement de données personnelles, y compris des données sensibles, octroyés aux personnes, aux services et aux organes mentionnés aux al. 3 et 3<sup>ter</sup>;
 - e. l’organisation et l’exploitation du système d’information;
 - f. la collaboration entre les autorités concernées;
 - g. la sécurité des données.
 
-###### Art. 35a[^50] Collaboration interinstitutionnelle et collaboration avec les placeurs privés[^51]
+###### Art. 35a[^49] Collaboration interinstitutionnelle et collaboration avec les placeurs privés[^50]
 
 <sup>1</sup>
 
-Aux fins de la collaboration interinstitutionnelle prévue à l’art. 85*f*de la loi du 25 juin 1982 sur l’assurance-chômage[^52], les données nécessaires du système d’information peuvent être communiquées cas par cas aux services d’orientation professionnelle, aux services sociaux des cantons et des communes, aux organes d’exécution des lois cantonales relatives à l’aide aux chômeurs et de la législation sur l’asile, aux organes d’exécution de l’assurance-invalidité et de l’assurance-maladie, aux autorités cantonales responsables en matière de formation professionnelle, à la Caisse nationale suisse d’assurance en cas d’accidents ainsi qu’à d’autres institutions publiques ou privées importantes pour l’intégration des chômeurs, aux conditions suivantes:
+Aux fins de la collaboration interinstitutionnelle prévue à l’art. 85*f* LACI[^51], les données nécessaires du système d’information peuvent être communiquées au cas par cas aux services d’orientation professionnelle, aux services sociaux des cantons et des communes, aux organes d’exécution des lois cantonales relatives à l’aide aux chômeurs et de la législation sur l’asile, aux organes d’exécution de l’assurance-invalidité et de l’assurance-maladie, aux autorités cantonales responsables en matière de formation professionnelle, à la Caisse nationale suisse d’assurance en cas d’accidents ainsi qu’à d’autres institutions publiques ou privées importantes pour l’intégration des chômeurs, aux conditions suivantes:[^52]
 
 - a. l’intéressé reçoit des prestations de l’organe concerné et donne son accord;
 - b. l’organe concerné accorde la réciprocité aux organes d’exécution de l’assurance-chômage.[^53]
@@ -670,40 +667,40 @@ Art. 42, al. 1: 1<sup>er</sup> janv. 1992[^73]
 [^16]: Nouvelle teneur selon l’annexe ch. 35 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
 [^17]: Nouvelle teneur selon l’annexe ch. 35 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
 [^18]: RS 837.0
-[^19]: Nouvelle teneur selon l’annexe ch. 35 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
-[^20]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
-[^21]: Nouvelle teneur selon l’annexe 1 ch. II 79 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^22]: RS 837.0
-[^23]: Introduit par l’annexe 1 ch. II 79 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^24]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
-[^25]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
-[^26]: RS 831.20
-[^27]: Introduite par l’annexe ch. 25 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^28]: RS 210
-[^29]: RS 431.01
-[^30]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
-[^31]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
-[^32]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^33]: RS 837.0
-[^34]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^35]: Nouvelle teneur selon l’annexe 2 ch. 4 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^36]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^37]: Abrogées par l’annexe ch. 1 de la LF du 19 juin 2020, avec effet au 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^38]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^39]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^19]: Nouvelle teneur selon l’annexe de la LF du 14 juin 2024 (Système d’indemnisation des caisses de chômage), en vigueur depuis le 1er janv. 2026 (RO 2025 764; FF 2023 2862).
+[^20]: Nouvelle teneur selon l’annexe de la LF du 14 juin 2024 (Système d’indemnisation des caisses de chômage), en vigueur depuis le 1er janv. 2026 (RO 2025 764; FF 2023 2862).
+[^21]: Nouvelle teneur selon l’annexe ch. 35 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^22]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
+[^23]: Nouvelle teneur selon l’annexe 1 ch. II 79 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^24]: Nouvelle teneur selon l’annexe de la LF du 14 juin 2024 (Système d’indemnisation des caisses de chômage), en vigueur depuis le 1er janv. 2026 (RO 2025 764; FF 2023 2862).
+[^25]: Nouvelle teneur selon l’annexe de la LF du 14 juin 2024 (Système d’indemnisation des caisses de chômage), en vigueur depuis le 1er janv. 2026 (RO 2025 764; FF 2023 2862).
+[^26]: RS 837.0
+[^27]: Introduit par l’annexe 1 ch. II 79 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^28]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
+[^29]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
+[^30]: RS 831.20
+[^31]: Introduite par l’annexe ch. 25 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^32]: RS 210
+[^33]: RS 431.01
+[^34]: Introduit par l’annexe de la LF du 14 juin 2024 (Système d’indemnisation des caisses de chômage), en vigueur depuis le 1er janv. 2026 (RO 2025 764; FF 2023 2862).
+[^35]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
+[^36]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
+[^37]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^38]: RS 837.0
+[^39]: Nouvelle teneur selon l’annexe de la LF du 14 juin 2024 (Système d’indemnisation des caisses de chômage), en vigueur depuis le 1er janv. 2026 (RO 2025 764; FF 2023 2862).
 [^40]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^41]: Abrogée par l’annexe ch. 1 de la LF du 19 juin 2020, avec effet au 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^42]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^43]: Abrogées par l’annexe ch. 1 de la LF du 19 juin 2020, avec effet au 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^44]: Introduite par l’annexe ch. III 5 de la L du 26 sept. 2014 sur les Suisses de l’étranger (RO 2015 3857; FF 2014 1851 2541). Abrogée par l’annexe ch. 1 de la LF du 19 juin 2020, avec effet au 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^45]: Introduite par l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^46]: Introduite par l’art. 4 ch. 2 de la LF du 27 sept. 2019 sur la participation aux frais des cantons pour les contrôles relatifs à l’obligation d’annoncer les postes vacants, en vigueur du 1er janv. 2020 au 31 déc. 2023 (RO 2020 811; FF 2019 2671).
-[^47]: Introduit par le ch. II 1 de la LF du 19 mars 2010 (RO 2011 1167; FF 2008 7029). Nouvelle teneur selon l’annexe 2 ch. 4 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^48]: Introduit par l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
-[^49]: Nouvelle teneur selon l’annexe 2 ch. 4 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^50]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
-[^51]: Nouvelle teneur selon le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
-[^52]: RS 837.0
+[^41]: Nouvelle teneur selon l’annexe 2 ch. 4 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^42]: Nouvelle teneur selon l’annexe de la LF du 14 juin 2024 (Système d’indemnisation des caisses de chômage), en vigueur depuis le 1er janv. 2026 (RO 2025 764; FF 2023 2862).
+[^43]: Introduit par le ch. II 1 de la LF du 19 mars 2010 (RO 2011 1167; FF 2008 7029). Nouvelle teneur selon l’annexe 2 ch. 4 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^44]: Abrogée par l’annexe de la LF du 14 juin 2024 (Système d’indemnisation des caisses de chômage), avec effet au 1er janv. 2026 (RO 2025 764; FF 2023 2862).
+[^45]: Introduite par l’annexe de la LF du 14 juin 2024 (Système d’indemnisation des caisses de chômage), en vigueur depuis le 1er janv. 2026 (RO 2025 764; FF 2023 2862).
+[^46]: Introduit par l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^47]: Introduit par l’annexe de la LF du 14 juin 2024 (Système d’indemnisation des caisses de chômage), en vigueur depuis le 1er janv. 2026 (RO 2025 764; FF 2023 2862).
+[^48]: Nouvelle teneur selon l’annexe 2 ch. 4 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^49]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
+[^50]: Nouvelle teneur selon le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
+[^51]: RS 837.0
+[^52]: Nouvelle teneur selon l’annexe de la LF du 14 juin 2024 (Système d’indemnisation des caisses de chômage), en vigueur depuis le 1er janv. 2026 (RO 2025 764; FF 2023 2862).
 [^53]: Nouvelle teneur selon le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
 [^54]: Introduit par le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
 [^55]: Introduit par le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
