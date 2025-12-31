@@ -4,8 +4,8 @@ sr: "152.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordinance of 8 September 1999 to the Federal Act on Archiving (Archiving Ordinance)"
 lang: "en"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20250101/en/xml/fedlex-data-admin-ch-eli-cc-1999-371-20250101-en-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20260101/en/xml/fedlex-data-admin-ch-eli-cc-1999-371-20260101-en-xml.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance <br>to the Federal Act on Archiving
 
 (Archiving Ordinance)
 
-of 8 September 1999 (Status as of 1 January 2025)
+of 8 September 1999 (Status as of 1 January 2026)
 
 The Swiss Federal Council,
 
@@ -333,7 +333,7 @@ Federal Department of Economic Affairs, Education and Research[^16]
 
 Federal Department of the Environment, Transport, Energy and Communications
 
-- – Swiss Transportation Safety Investigation Board
+- Swiss Transportation Safety Investigation Board
 - – Federal Communications Commission
 
 ## c. Armed Forces Units
@@ -347,7 +347,7 @@ Federal Department of the Environment, Transport, Energy and Communications
 
 ## e. Federal Appeals and Arbitration Commissions
 
-- – Federal Arbitration Commission for the Exploitation of Copyrights and Related Rights
+- Federal Arbitration Commission for the Exploitation of Copyrights and Related Rights
 - – Railways Arbitration Commission
 - – Independent Complaints Authority for Radio and Television (ICA)
 
