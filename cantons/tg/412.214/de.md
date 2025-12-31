@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.214"
 title: "Verordnung über die Brückenangebote, die niederschwelligen Ausbildungsangebote und die kantonalen Integrationskurse"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.214/versions/2729/show_as_json"
+version: "2026-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.214/versions/2948/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18566"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Brückenangebote, die niederschwelligen Ausbildungsangebote
 
 (BbB)
 
-vom 25.11.2014 (Stand 01.01.2024)
+vom 25.11.2014 (Stand 01.01.2026)
 
 # 1. Brückenangebote \*
 
@@ -230,7 +230,7 @@ vom 25.11.2014 (Stand 01.01.2024)
 
 ###### § 30 \* Verordnung über die berufliche Grundbildung
 
-<sup>1</sup> § 1 bis § 10 der Verordnung des Regierungsrates über die berufliche Grundbildung (BbG)[^1] gelten sinngemäss, soweit diese Verordnung keine anderslautende Regelung trifft.
+<sup>1</sup> § 1 bis § 10 der Verordnung über die berufliche Grundbildung (BbG)[^1] gelten sinngemäss, soweit diese Verordnung keine anderslautende Regelung trifft. In Abweichung von § 7 bis § 10 BbG wird zwischen entschuldigten und unentschuldigten Absenzen unterschieden. \*
 
 48/2014
 
@@ -304,5 +304,6 @@ vom 25.11.2014 (Stand 01.01.2024)
 | § 29 | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
 | Titel 4. | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
 | § 30 | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 30 Abs. 1 | 21.10.2025 | 01.01.2026 | geändert | 43/2025 |
 
 [^1]: RB 412.212
