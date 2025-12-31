@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254089/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257578/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22647"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ im betreffenden Gemeinwesen politischen Wohnsitz hat,
 von der Ausübung der politischen Rechte auf Bundesebene nicht
 ausgeschlossen ist.
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 1
 
@@ -138,9 +138,8 @@ Wahlleitende
 Behörde
 a. der Regierungsrat für kantonale Wahlen und Abstimmungen,
 b. der Bezirksrat für Wahlen im Bezirk,
-c.21 der Gemeindevorstand34 der Sitzgemeinde eines Zweckverbandes,
-eines Notariatskreises oder eines Betreibungskreises bei Wahlen
-und Abstimmungen in dessen Gebiet,
+c.53 der Gemeindevorstand der Sitzgemeinde eines Zweckverbands,
+eines Notariatskreises, eines Friedensrichterkreises oder eines Betreibungskreises bei Wahlen und Abstimmungen in dessen Gebiet,
 d. der Gemeindevorstand34 für Wahlen und Abstimmungen in der
 Gemeinde.
 2 Die wahlleitende Behörde ist für die korrekte Durchführung der
@@ -148,12 +147,8 @@ Wahl oder Abstimmung verantwortlich. Bei Unregelmässigkeiten ordnet sie das Nö
 3 Für kantonale Wahlen und Abstimmungen regelt die Verordnung,
 welche Aufgaben des Regierungsrates durch die Direktion wahrgenommen werden.
 § 13.51
-§ 14. 1 In jeder politischen Gemeinde besteht ein Wahlbüro von Gemeindewahlbüro
-mindestens fünf Mitgliedern.
-a. Im
-Allgemeinen
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 3
 
@@ -161,6 +156,12 @@ Allgemeinen
 
 Gesetz über die politischen Rechte (GPR)
 
+Gemeindewahlbüro
+a. Im
+Allgemeinen
+
+§ 14. 1 In jeder politischen Gemeinde besteht ein Wahlbüro von
+mindestens fünf Mitgliedern.
 2 Die Gemeindeordnung kann die Mitgliederzahl erhöhen oder dies
 dem Gemeindevorstand übertragen.50
 3 Die Präsidentin oder der Präsident des Gemeindevorstands steht
@@ -200,18 +201,15 @@ als Vorsteherin oder Vorsteher des Stimmkreises. Diese oder dieser
 hat im Stimmkreis die Rechte und Pflichten der Präsidentin oder des
 Präsidenten des Wahlbüros.
 
-Delegation
-von Aufgaben
-
-§ 18.42 1 Die Schulgemeinden können die Aufgaben der Wahlleitung ganz oder teilweise einer politischen Gemeinde übertragen, die in
-ihrem Gebiet liegt oder in deren Gebiet sie liegen.
-
 4
 
 Gesetz über die politischen Rechte (GPR)
 
 161
 
+§ 18.42 1 Die Schulgemeinden können die Aufgaben der Wahllei- Delegation
+tung ganz oder teilweise einer politischen Gemeinde übertragen, die in von Aufgaben
+ihrem Gebiet liegt oder in deren Gebiet sie liegen.
 2 Die Aufgaben des Wahlbüros werden in jedem Fall durch die
 Wahlbüros der politischen Gemeinden erledigt.
 3 Die politischen Gemeinden sind verpflichtet, die Aufgaben gegen
@@ -240,7 +238,7 @@ e. die erforderlichen statistischen Auswertungen vornimmt.
 Verfügung gestellt. Sie sind verpflichtet, es bei allen Urnenwahlen und
 -abstimmungen auf der Ebene des Kantons und der Bezirke zu verwenden.
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 5
 
@@ -316,7 +314,7 @@ oder den Datenschutzbeauftragten gegenüber jedem anderen Amt
 und jeder anderen Anstellung auf der Ebene des Kantons, eines
 Bezirks oder einer Gemeinde,
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 7
 
@@ -402,7 +400,7 @@ die Mitglieder der übrigen Organe vier Jahre.25
 mit der Konstituierung des neu gewählten Organs, bei Organen mit
 einem Mitglied mit dem Amtsantritt.
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 9
 
@@ -499,7 +497,7 @@ und Staatsanwälte,
 c. die Notarinnen und Notare.
 a.
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 11
 
@@ -590,7 +588,7 @@ Wahl gemäss § 57 Abs. 2 eine Frist von 40 Tagen an, innert welcher a. Einreich
 Wahlvorschläge bei ihr eingereicht werden können.
 2 Die Gemeindeordnung kann für kommunale Wahlen eine kürzere Frist vorsehen.
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 13
 
@@ -645,9 +643,12 @@ Gesetz über die politischen Rechte (GPR)
 
 161
 
-§ 54.50 1 Die stille Wahl ist möglich bei Wahlen gemäss § 39 lit. b Stille Wahl
-und c.
-a. Anwendungs2 Sie ist möglich bei Gemeindewahlen, soweit die Gemeindeordnung bereich
+§ 54. 1 Die stille Wahl ist möglich bei Wahlen gemäss53
+Stille Wahl
+a. Anwendungsa. § 39 lit. b und c,
+bereich
+b. § 40 lit. a Ziff. 5, wenn sich mehrere Gemeinden zu einem Friedensrichterkreis zusammengeschlossen haben.
+2 Sie ist möglich bei Gemeindewahlen, soweit die Gemeindeordnung
 die stille Wahl vorsieht.
 § 54 a.49 1 Die wahlleitende Behörde erklärt die vorgeschlagenen b. Voraussetzungen und
 Personen als gewählt, wenn
@@ -678,12 +679,7 @@ von Abs. 1 zusätzlich einen leeren Wahlzettel.
 auf den Wahlvorschlägen, dem Wahlzettel und dem Beiblatt ergänzt Angaben
 werden.
 
-B. Anordnung, Wahl- und Abstimmungsunterlagen
-§ 57.50 1 Wahlen und Abstimmungen an der Urne werden von der Anordnung
-wahlleitenden Behörde angeordnet.
-a. Zuständigkeit, Inhalt
-und Veröffentlichung
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 15
 
@@ -691,23 +687,22 @@ und Veröffentlichung
 
 Gesetz über die politischen Rechte (GPR)
 
-2
+B. Anordnung, Wahl- und Abstimmungsunterlagen
+Anordnung
+a. Zuständigkeit, Inhalt
+und Veröffentlichung
 
-Die Anordnung umfasst insbesondere:
-den Gegenstand der Wahl oder Abstimmung,
-den Wahl- oder Abstimmungstag,
-den Ort und die Frist zur Einreichung von Wahlvorschlägen,
-den Hinweis zur Möglichkeit der stillen Wahl gemäss § 54,
-das Datum für den zweiten Wahlgang sowie den Ort und die Frist
+§ 57.50 1 Wahlen und Abstimmungen an der Urne werden von der
+wahlleitenden Behörde angeordnet.
+2 Die Anordnung umfasst insbesondere:
+a. den Gegenstand der Wahl oder Abstimmung,
+b. den Wahl- oder Abstimmungstag,
+c. den Ort und die Frist zur Einreichung von Wahlvorschlägen,
+d. den Hinweis zur Möglichkeit der stillen Wahl gemäss § 54,
+e. das Datum für den zweiten Wahlgang sowie den Ort und die Frist
 zum Rückzug von bestehenden Wahlvorschlägen oder zur Einreichung von neuen Wahlvorschlägen gemäss § 84 a Abs. 2.
 3 Die Anordnung der Wahl wird mindestens zwölf Wochen, diejenige der Abstimmung mindestens sechs Wochen vor dem Wahl- oder
 Abstimmungstag veröffentlicht.
-
-a.
-b.
-c.
-d.
-e.
 
 b. Wahl- und
 Abstimmungstag
@@ -735,8 +730,6 @@ c. . . .31
 frühestens nach dem rechtskräftigen Abschluss des Verfahrens fest.
 3 Die Fristvorgaben der §§ 132 und 137 sowie von Art. 37 Abs. 2
 KV5 bleiben vorbehalten.
-4 Liegen zwei einander ausschliessende Vorlagen vor, bringt sie der
-Regierungsrat gleichzeitig zur Abstimmung.
 
 16
 
@@ -744,23 +737,33 @@ Gesetz über die politischen Rechte (GPR)
 
 161
 
+4 Liegen zwei einander ausschliessende Vorlagen vor, bringt sie der
+Regierungsrat gleichzeitig zur Abstimmung.
 5 Liegen mehr als zwei einander ausschliessende Vorlagen vor, legt
 der Regierungsrat das Abstimmungsverfahren fest. Er stellt dabei
 sicher, dass die Stimmberechtigten ihren Willen eindeutig und unverfälscht ausdrücken können.
 
 § 60. 1 Wahl- und Abstimmungsunterlagen sind:
 Wahl- und
-Abstimmungsa. die Abstimmungsvorlage mit dem Beleuchtenden Bericht,
+Abstimmungsdie Abstimmungsvorlage mit dem Beleuchtenden Bericht,
 unterlagen
-b. die Wahl- und Stimmzettel,
+die Wahl- und Stimmzettel,
 a. Bestand
-c. der Stimmrechtsausweis,
-d. die Wahlanleitung,
-e. das Beiblatt,
-f. das verschliessbare Stimmzettelkuvert,
-g. das portofreie Antwortkuvert für die briefliche Stimmabgabe.
+der Stimmrechtsausweis,
+die Wahlanleitung,
+das Beiblatt,
+das verschliessbare Stimmzettelkuvert,
+das portofreie Antwortkuvert für die briefliche Stimmabgabe.
 2 Die wahlleitende Behörde stellt den Gemeinden rechtzeitig und
 in genügender Anzahl die Wahl- und Abstimmungsvorlagen, die Wahlund Stimmzettel, das Beiblatt, die Wahlanleitung und die Beleuchtenden Berichte zur Verfügung.
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+
 § 60 a.20 1 Bei der Abstimmung über eine Vorlage werden die b. Stimmzettel
 Stimmberechtigten auf dem Stimmzettel gefragt, ob sie der Vorlage
 zustimmen.
@@ -778,7 +781,7 @@ Abstimmungstag zu.
 2 Die Wahl- und Stimmzettel und der Stimmrechtsausweis dürfen
 frühestens vier Wochen vor dem Abstimmungstag zugestellt werden.
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 17
 
@@ -866,7 +869,7 @@ wird ein weitergehender Nachweis der Identität verlangt. Im Zweifelsfall entsch
 3 Eine stimmberechtigte Person kann höchstens zwei weitere Personen an der Urne vertreten. Die vertretene Person hat sich damit auf
 dem Stimmrechtsausweis schriftlich einverstanden zu erklären.
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 19
 
@@ -960,7 +963,7 @@ E. Ermittlung des Wahl- und Abstimmungsergebnisses
 § 75.50 1 Die wahlleitende Behörde ermittelt das Ergebnis der Wahl Zuständigkeit
 oder Abstimmung.
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 21
 
@@ -1057,7 +1060,7 @@ ten erhalten einen leeren Wahlzettel mit einem Beiblatt.
 Tage) können gültige Wahlvorschläge zurückgezogen oder neue Wahl- Ständerates
 vorschläge eingereicht werden.
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 23
 
@@ -1155,8 +1158,9 @@ c. Prüfung
 § 92.
 Die bereinigten Wahlvorschläge heissen Listen.
 Listen
-2 Listen, die in der laufenden Amtsdauer im Rat vertreten sind, er- a. Listenhalten Listennummern in der Reihenfolge der bei der letzten Wahl im nummern
-Kanton erhaltenen Parteistimmen, beginnend mit der Liste mit den meisten Parteistimmen.50
+2 Listen, die in der laufenden Amtsdauer im Rat vertreten sind, a. Listenerhalten Listennummern in der Reihenfolge der bei der letzten Wahl im nummern
+Kanton erreichten Wählerzahl gemäss § 103, beginnend mit der Liste
+mit der höchsten Wählerzahl.54
 3 Den übrigen Listen wird unter Aufsicht der Vorsteherin oder des
 Vorstehers der Direktion durch Losentscheid eine Listennummer
 zugewiesen. Listen aus verschiedenen Wahlkreisen, aber mit gleicher
@@ -1164,7 +1168,7 @@ Bezeichnung, erhalten dieselbe Listennummer.
 4 Die Vertreterinnen und Vertreter der Wahlvorschläge können bei
 der Losziehung anwesend sein.
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 25
 
@@ -1252,7 +1256,8 @@ eine Listengruppe.
 3 Eine Listengruppe nimmt an der Sitzverteilung nur teil, wenn entweder47
 a. wenigstens eine ihrer Listen mindestens 5% aller Parteistimmen
 des betreffenden Wahlkreises erhalten hat oder
-b. ihre Listen zusammen mindestens 3% aller Parteistimmen im ganzen Kanton erhalten haben.
+b.54 ihre Wählerzahl gemäss § 103 mindestens 3% der Wählerzahlen
+aller Listengruppen im ganzen Kanton entspricht.
 § 103. 1 Die Parteistimmenzahl einer Liste wird durch die Zahl c. Oberzuteilung
 der im betreffenden Wahlkreis zu vergebenden Sitze geteilt. Das unge- auf die Listengruppen
 rundete Ergebnis heisst Wählerzahl der Liste.48
@@ -1266,7 +1271,7 @@ Sitze vergeben werden, wenn gemäss Abs. 2 vorgegangen wird.
 gelegenen ganzen Zahl gerundet. Das Ergebnis bezeichnet die Zahl auf die Listen
 der Sitze dieser Liste.
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 27
 
@@ -1343,8 +1348,8 @@ sind, erhalten Listennummern in der Reihenfolge der bei der letzten
 Wahl erhaltenen Parteistimmen im Kanton, beginnend mit der Liste
 mit den meisten Parteistimmen.
 3 Listen, die in der laufenden Amtsdauer nicht im Nationalrat, aber
-im Kantonsrat vertreten sind, erhalten die nachfolgenden Listennummern in der Reihenfolge der bei der letzten Kantonsratswahl erhaltenen
-Parteistimmen.
+im Kantonsrat vertreten sind, erhalten die nachfolgenden Listennummern in der Reihenfolge der bei der letzten Kantonsratswahl erreichten
+Wählerzahl gemäss § 103.54
 4 Listen, die nicht unter Abs. 2 oder 3 fallen und die in einer Unterlistenverbindung mit einer Liste stehen, die in der laufenden Amtszeit
 im Nationalrat vertreten ist, erhalten die nachfolgenden Listennummern in der Reihenfolge der bei der letzten Nationalratswahl erhaltenen Parteistimmen.
 5 Den übrigen Listen wird unter Aufsicht der Vorsteherin oder des
@@ -1363,7 +1368,7 @@ die Gemeindeordnung von den Quoren gemäss § 102 Abs. 3 abweichen.47
 § 112.26
 § 113.43
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 29
 
@@ -1452,7 +1457,7 @@ Prüfung ihrer Unterzeichnung in der Gemeinde, die auf der Liste
 angegeben ist, politischen Wohnsitz hat und wenn die Person die Initiative nicht bereits einmal unterzeichnet hat.
 3 Die Direktion lässt so viele Unterzeichnungen durch die Stimmregisterführenden auf ihre Gültigkeit hin prüfen, wie für das Zustandekommen der Initiative erforderlich ist.
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 31
 
@@ -1545,7 +1550,7 @@ Volksabstimmung über die Initiative statt.
 3 Beschliesst er einen Gegenvorschlag zur Initiative, findet eine
 Volksabstimmung über die beiden Vorlagen statt.
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 33
 
@@ -1643,7 +1648,7 @@ Kantonsrat dazu einen dem fakultativen Referendum unterstehenden Rückzug
 Gegenvorschlag beschlossen, kann das Komitee die Initiative unter
 der Bedingung zurückziehen, dass gegen den Gegenvorschlag kein
 Referendum zustande kommt.
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 35
 
@@ -1733,7 +1738,7 @@ die erforderliche Anzahl Unterschriften für das Volksreferendum einreichte.49
 und veröffentlicht den Entscheid.
 § 144.21 1 Die Unterschriftenliste für das Kantonsratsreferendum Kantonsratsnennt die Bezeichnung und das Datum des Beschlusses, über den die referendum
 Volksabstimmung verlangt wird.
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 37
 
@@ -1827,7 +1832,7 @@ der Urnenabstimmung untersteht, bringt der Gemeindevorstand die der UrnenInitiat
 ten einen Gegenvorschlag beantragen. Für den Gegenvorschlag gilt
 § 138 b.40
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 39
 
@@ -1915,7 +1920,7 @@ a. An die Stelle der Direktion tritt der Verbandsvorstand, an die
 Stelle des Kantonsrates die Delegiertenversammlung.
 b. An die Stelle des Kantonsratsreferendums tritt das Delegiertenreferendum.
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 41
 
@@ -2016,7 +2021,7 @@ Ablauf der ordentlichen Amtsdauer eines der beiden Ämter.
 Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine
 Vorlage beschlossen, so gilt für das Referendum das bisherige Recht.
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 43
 
@@ -2102,7 +2107,7 @@ Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 568; ABl 2009,
 der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 7
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 45
 
@@ -2166,7 +2171,11 @@ seit 1. Oktober 2022.
 52 Eingefügt durch Gesetz über die Anpassung der Wählbarkeitsvoraussetzungen
 für die obersten kantonalen Gerichte vom 25. September 2023 (OS 79, 217).
 In Kraft seit 1. Juli 2025.
+53 Fassung gemäss G vom 12. Mai 2025 (OS 80, 289; ABl 2023-11-10). In Kraft
+seit 1. Januar 2026.
+54 Fassung gemäss G vom 30. Juni 2025 (OS 80, 292; ABl 2024-04-12). In Kraft
+seit 1. Januar 2026.
 
-1. 7. 25 - 129
+1. 1. 26 - 131
 
 47
