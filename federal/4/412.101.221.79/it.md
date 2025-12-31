@@ -4,8 +4,8 @@ sr: "412.101.221.79"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/852"
 title: "Ordinanza della SEFRI del 4 novembre 2011 sulla formazione professionale di base Mugnaia/Mugnaio con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/852/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2011-852-20240401-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/852/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2011-852-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Mugnaia/Mugnaio <br>con attestato federale di capacità (AFC)
 
-del 4 novembre 2011 (Stato 1° aprile 2024)
+del 4 novembre 2011 (Stato 1° gennaio 2026)
 
 | 21005 | Mugnaia AFC/Mugnaio AFC Müllerin EFZ/Müller EFZ Meunière CFC/Meunier CFC |
 |---|---|
@@ -149,7 +149,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -220,7 +220,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito (LPP) della durata di 11–13 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di tre ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di un’ora;
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^12].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -278,7 +278,7 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 
 - a. la nota complessiva;
 - b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 19 capoverso 1, la nota relativa all’insegnamento professionale;
-- c. l’indirizzo professionale[^11].
+- c. l’indirizzo professionale[^13].
 
 # Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità
 
@@ -288,7 +288,7 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 
 La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguente composizione:
 
-- a. da sette a dieci rappresentanti dell’associazione *Schweizerischer Verein**Arbeitswelt**Müller/in VAM*[^12];
+- a. da sette a dieci rappresentanti dell’associazione *Schweizerischer Verein**Arbeitswelt**Müller/in VAM*[^14];
 - b. due rappresentanti dei docenti di materie professionali, di cui uno proveniente dalla Svizzera tedesca e uno dalla Svizzera francese;
 - c. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
 
@@ -309,8 +309,8 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 23 ottobre 2000[^13] di tirocinio e d’esame di fine di tirocinio – Mugnaio/Mugnaia;
-- b. il programma del 23 ottobre 2000[^14] d’insegnamento professionale – Mugnaio/Mugnaia.
+- a. il regolamento del 23 ottobre 2000[^15] di tirocinio e d’esame di fine di tirocinio – Mugnaio/Mugnaia;
+- b. il programma del 23 ottobre 2000[^16] d’insegnamento professionale – Mugnaio/Mugnaia.
 
 ###### Art. 23 Disposizioni transitorie
 
@@ -333,8 +333,10 @@ Sono abrogati:
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: Versione del 25 nov. 2013, in vigore dal 1° gen. 2014.
 [^9]: RS 412.101.241
-[^10]: RS 412.101.241
-[^11]: Introdotta dalla mod. del 25 nov. 2013, in vigore dal 1° gen. 2014.
-[^12]: Versione del 25 nov. 2013, in vigore dal 1° gen. 2014.
-[^13]: FF 2001 171
-[^14]: FF 2001 171
+[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^11]: RS 412.101.241
+[^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^13]: Introdotta dalla mod. del 25 nov. 2013, in vigore dal 1° gen. 2014.
+[^14]: Versione del 25 nov. 2013, in vigore dal 1° gen. 2014.
+[^15]: FF 2001 171
+[^16]: FF 2001 171

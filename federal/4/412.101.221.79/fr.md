@@ -4,8 +4,8 @@ sr: "412.101.221.79"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/852"
 title: "Ordonnance du SEFRI du 4 novembre 2011 sur la formation professionnelle initiale de meunière/meunier avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/852/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2011-852-20240401-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/852/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-852-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale<br>de meunière/meunier <br>avec certificat fédéral de capacité (CFC)[^1]*
 
-du 4 novembre 2011 (État le 1<sup>er</sup> avril 2024)
+du 4 novembre 2011 (État le 1<sup>er</sup> janvier 2026)
 
 | 21005 | Meunière CFC/Meunier CFC Müllerin EFZ/Müller EFZ Mugnaia AFC/Mugnaio AFC |
 |---|---|
@@ -153,7 +153,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^10] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -224,7 +224,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 11 à 13 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 1 heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^12] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -282,7 +282,7 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 
 - a. la note globale;
 - b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 19, al. 1, la note d’expérience;
-- c. l’orientation[^12].
+- c. l’orientation[^14].
 
 # Section 10 Commission suisse pour le développement professionnel et la qualité
 
@@ -292,7 +292,7 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 
 La Commission suisse pour le développement professionnel et la qualité (commission) comprend:
 
-- a. sept à dix représentants de l’Association suisse du monde du travail de la meunerie (AMTM)[^13];
+- a. sept à dix représentants de l’Association suisse du monde du travail de la meunerie (AMTM)[^15];
 - b. deux représentants du corps des enseignants spécialisés, dont un représentant de la Suisse alémanique et un représentant de la Suisse romande;
 - c. au moins un représentant de la Confédération et au moins un représentant des cantons.
 
@@ -313,8 +313,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 23 octobre 2000 concernant l’apprentissage et l’examen de fin d’apprentissage de meunier[^14];
-- b. le programme d’enseignement professionnel du 23 octobre 2000 pour les meuniers[^15].
+- a. le règlement du 23 octobre 2000 concernant l’apprentissage et l’examen de fin d’apprentissage de meunier[^16];
+- b. le programme d’enseignement professionnel du 23 octobre 2000 pour les meuniers[^17].
 
 ###### Art. 23 Dispositions transitoires
 
@@ -337,9 +337,11 @@ Sont abrogés:
 [^7]: Nouvelle teneur selon le ch. II 129 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^9]: Version du 25 nov. 2013, en vigueur depuis le 1er janv. 2014.
-[^10]: RS 412.101.241
+[^10]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
 [^11]: RS 412.101.241
-[^12]: Introduit par la mod. du 25 nov. 2013, en vigueur depuis le 1er janv. 2014.
-[^13]: Version du 25 nov. 2013, en vigueur depuis le 1er janv. 2014.
-[^14]: FF 2001 207
-[^15]: FF 2001 207
+[^12]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^13]: RS 412.101.241
+[^14]: Introduit par la mod. du 25 nov. 2013, en vigueur depuis le 1er janv. 2014.
+[^15]: Version du 25 nov. 2013, en vigueur depuis le 1er janv. 2014.
+[^16]: FF 2001 207
+[^17]: FF 2001 207
