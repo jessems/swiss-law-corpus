@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.17"
 title: "Beschluss über die Gebühren für die Schlussprüfungen an den Schulen der Sekundarstufe 2"
 lang: "fr"
-version: "2025-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.17/versions/8205/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.17/versions/8350/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5521"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté fixant les taxes d'examens finals des écoles du secondaire du deuxième degré
 
-du 16.01.1990 (version entrée en vigueur le 01.08.2025)
+du 16.01.1990 (version entrée en vigueur le 01.01.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -49,7 +49,7 @@ Arrête:
 
 <sup>1</sup> Les taxes des examens finals des écoles du secondaire du deuxième degré dépendant de la Direction de la formation et des affaires culturelles (ci-après: la Direction) s'élèvent à:
 
-- a) 250 francs pour les élèves dont les parents sont domiciliés dans le canton;
+- a) 280 francs pour les élèves dont les parents sont domiciliés dans le canton;
 - b) 650 francs pour les élèves dont les parents sont domiciliés dans un autre canton;
 - c) 900 francs pour les élèves dont les parents sont domiciliés à l'étranger.
 
@@ -97,6 +97,7 @@ BL/AGS 1990 f 20 / d 20
 | 13.12.2011 | Art. 1 | modifié | 01.04.2012 | 2011_142 |
 | 04.03.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_026 |
 | 23.06.2025 | Art. 3 al. 2 | introduit | 01.08.2025 | 2025_044 |
+| 15.12.2025 | Art. 1 al. 1, a) | modifié | 01.01.2026 | 2025_109 |
 
 # Tableau des modifications – Par article
 
@@ -109,5 +110,6 @@ BL/AGS 1990 f 20 / d 20
 | Art. 1 | modifié | 16.12.2003 | 01.09.2004 | 2003_187 |
 | Art. 1 | modifié | 13.12.2011 | 01.04.2012 | 2011_142 |
 | Art. 1 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 1 al. 1, a) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 al. 2 | introduit | 23.06.2025 | 01.08.2025 | 2025_044 |
