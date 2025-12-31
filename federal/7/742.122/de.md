@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/142"
 title: "Eisenbahn-Netzzugangsverordnung vom 25. November 1998 (NZV)"
 short: "NZV"
 lang: "de"
-version: "2025-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20250219/de/xml/fedlex-data-admin-ch-eli-cc-1999-142-20250219-de-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1999-142-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Eisenbahn-Netzzugangsverordnung
 
 (NZV)
 
-vom 25. November 1998 (Stand am 19. Februar 2025)
+vom 25. November 1998 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -237,7 +237,7 @@ Dauert die Kapazitätsbeschränkung mindestens ein ganzes Fahrplanjahr, trägt d
 
 <sup>4</sup> Bei einer Streckenüberlastung ermittelt die Trassenvergabestelle unter Einbezug der betroffenen Infrastrukturbetreiberin die Gründe in einer Kapazitätsanalyse und legt darin kurz- und mittelfristige Massnahmen zur Beseitigung der Überlastung dar. Sie veröffentlicht die Kapazitätsanalyse innerhalb von drei Monaten, nachdem die Strecke für überlastet erklärt worden ist. Sie kann die in der Kapazitätsanalyse dargelegten Massnahmen für die Nutzerinnen als verbindlich erklären.[^41]
 
-<sup>5</sup> und <sup>6</sup> …[^42]
+<sup>5 und <sup>6</sup></sup> …[^42]
 
 ###### Art. 12b[^43] Kapazitätserklärung und Rahmenvereinbarung
 
@@ -519,8 +519,8 @@ Die Infrastrukturbetreiberin legt die Preise für folgende Zusatzleistungen in F
 Sie legt die Preise für folgende Zusatzleistungen diskriminierungsfrei und gemäss den Grundsätzen nach Artikel 19 fest und publiziert sie:
 
 - a. stationäre Versorgung von Fahrzeugen mit Wasser, Druckluft und Strom;
-- b. Einstellen von Rangierfahrstrassen;
-- c. Rangieren in Rangierbahnhöfen;
+- b.[^95] Einstellen von Rangierfahrstrassen, das nicht den Güterverkehr betrifft;
+- c.[^96] Rangieren in Rangierbahnhöfen, das nicht den Güterverkehr betrifft;
 - d. Offenhaltung einer Strecke ausserhalb der üblichen Betriebszeiten;
 - e. Zusatzaufwand bei Trassenbestellungen, die nach 17 Uhr des Vortages erfolgen (Art. 11 Abs. 3 Bst. a);
 - f. Zusatzaufwand bei nachträglichen Änderungen an bereits zugeteilten Trassen;
@@ -541,7 +541,7 @@ Sie legt die Preise für folgende Zusatzleistungen, soweit diese mit der vorhand
 
 Die Serviceleistungen können von den Eisenbahnverkehrsunternehmen zu frei aushandelbaren Preisen auch bei anderen Unternehmen als der Infrastrukturbetreiberin zugekauft werden. Sie gehören nicht zum Netzzugang und umfassen insbesondere:
 
-- a.[^95] …
+- a.[^97] …
 - b. Distributionsleistungen;
 - c. Reisegepäck-handling;
 - d. Störungsintervention bei nicht betriebsbehindernden Mängeln, Kleinunterhalt, Grossunterhalt, Reinigung der Fahrzeuge;
@@ -549,51 +549,51 @@ Die Serviceleistungen können von den Eisenbahnverkehrsunternehmen zu frei ausha
 
 # 7. Abschnitt: Überwachung des Netzzuganges
 
-###### Art. 24[^96] Kontrollrecht der Infrastrukturbetreiberin
+###### Art. 24[^98] Kontrollrecht der Infrastrukturbetreiberin
 
-<sup>1</sup> Die Infrastrukturbetreiberin kann kontrollieren, ob die Eisenbahnverkehrsunternehmen die Vorschriften einhalten. Die Kontrollen dürfen, ausser bei objektiv erhärtetem Verdacht, den Betrieb nicht behindern.[^97]
+<sup>1</sup> Die Infrastrukturbetreiberin kann kontrollieren, ob die Eisenbahnverkehrsunternehmen die Vorschriften einhalten. Die Kontrollen dürfen, ausser bei objektiv erhärtetem Verdacht, den Betrieb nicht behindern.[^99]
 
 <sup>2</sup> Die Infrastrukturbetreiberinnen teilen dem BAV im Rahmen dieser Kontrollen festgestellte Unregelmässigkeiten mit.
 
 <sup>3</sup> Bei offensichtlicher Gefährdung von Passagieren, Dritten, Anlagen oder anderen Zügen kann die Infrastrukturbetreiberin die Weiterfahrt eines Zuges verbieten. Sie informiert das BAV innert drei Arbeitstagen darüber.
 
-###### Art. 25[^98] RailCom
+###### Art. 25[^100] RailCom
 
 <sup>1</sup> Die Kommission für den Eisenbahnverkehr (RailCom) eröffnet ihren Entscheid den Parteien innert zwei Monaten nach Abschluss der Instruktion.
 
-<sup>2</sup> Hat sie grundsätzliche Fragen zu beurteilen, die das Kartellgesetz vom 6. Oktober 1995[^99] berühren, so lädt sie die Wettbewerbskommission zur Stellungnahme ein. Sie führt deren Stellungnahme in ihrem Entscheid an.
+<sup>2</sup> Hat sie grundsätzliche Fragen zu beurteilen, die das Kartellgesetz vom 6. Oktober 1995[^101] berühren, so lädt sie die Wettbewerbskommission zur Stellungnahme ein. Sie führt deren Stellungnahme in ihrem Entscheid an.
 
-<sup>3</sup> Sie nimmt die Aufgaben nach Artikel 20 der Verordnung (EU) Nr. 913/2010[^100] wahr. Sie tauscht die erforderlichen Informationen und Daten mit den anderen zuständigen Regulierungsstellen aus.
+<sup>3</sup> Sie nimmt die Aufgaben nach Artikel 20 der Verordnung (EU) Nr. 913/2010[^102] wahr. Sie tauscht die erforderlichen Informationen und Daten mit den anderen zuständigen Regulierungsstellen aus.
 
 ###### Art. 26 Einsicht in die Vereinbarungen
 
-<sup>1</sup> …[^101]
+<sup>1</sup> …[^103]
 
 <sup>2</sup> Wer ein schutzwürdiges Interesse nachweist, insbesondere selbst eine Strecke befährt oder zu befahren plant, kann die Bekanntgabe der Trassenpreise verlangen. Ist ein Einsichtsrecht streitig, entscheidet die Schiedskommission.
 
-# 8. Abschnitt: Entzug der Netzzugangsbewilligung[^102]
+# 8. Abschnitt: Entzug der Netzzugangsbewilligung[^104]
 
 ###### Art. 27
 
-<sup>1</sup> Das BAV entzieht die Netzzugangsbewilligung, wenn die Bewilligungsinhaberin die Voraussetzungen nicht mehr erfüllt.[^103]
+<sup>1</sup> Das BAV entzieht die Netzzugangsbewilligung, wenn die Bewilligungsinhaberin die Voraussetzungen nicht mehr erfüllt.[^105]
 
 <sup>2</sup> Erfüllt die Inhaberin einer ausländischen Bewilligung die Anforderungen der Artikel 4–8 nicht mehr, verbietet ihr das BAV den Netzzugang. Das BAV teilt dies der Stelle mit, welche die Bewilligung ausgestellt hat.
 
-<sup>3</sup> Der Entzug einer ausländischen Bewilligung, die in der Schweiz anerkannt wird, gilt auch für die Schweiz.[^104]
+<sup>3</sup> Der Entzug einer ausländischen Bewilligung, die in der Schweiz anerkannt wird, gilt auch für die Schweiz.[^106]
 
 # 9. Abschnitt: Schlussbestimmungen
 
 ###### Art. 28 Änderung bisherigen Rechts
 
-…[^105]
+…[^107]
 
 ###### Art. 29 Übergangsbestimmungen
 
-<sup>1</sup> Für den aufgrund der Abgeltungsverordnung vom 18. Dezember 1995[^106] bestellten Verkehr bleiben die beim Inkrafttreten dieser Verordnung gültigen Trassenpreise und die Entschädigungen für die bisherigen Gemeinschaftsbahnhöfe und ‑strecken bis zum Fahrplanwechsel 1999 in Kraft. Die Frist nach Artikel 20 Absatz 1 Buchstabe a gilt erstmals für das Fahrplanjahr 2001/2002.
+<sup>1</sup> Für den aufgrund der Abgeltungsverordnung vom 18. Dezember 1995[^108] bestellten Verkehr bleiben die beim Inkrafttreten dieser Verordnung gültigen Trassenpreise und die Entschädigungen für die bisherigen Gemeinschaftsbahnhöfe und ‑strecken bis zum Fahrplanwechsel 1999 in Kraft. Die Frist nach Artikel 20 Absatz 1 Buchstabe a gilt erstmals für das Fahrplanjahr 2001/2002.
 
 <sup>2</sup> Für Transportunternehmen, die vor Inkrafttreten dieser Verordnung ihre Fahrzeuge auf fremden Strecken einsetzten, wird das Gesuch um Erteilung einer Netzzugangsbewilligung als Gesuch um Erneuerung dieser Bewilligung behandelt. Für notwendige Anpassungen, welche sich aus dem neuen Recht ergeben, gewährt das BAV den Unternehmen eine Frist von 6–24 Monaten. Während dieser Frist ist noch keine Sicherheitsbescheinigung erforderlich.
 
-###### Art. 29a[^107] Übergangsbestimmungen zur Änderung vom 29. Mai 2013
+###### Art. 29a[^109] Übergangsbestimmungen zur Änderung vom 29. Mai 2013
 
 <sup>1</sup> Nach bisherigem Recht erteilte Netzzugangsbewilligungen bleiben bis zu ihrem Ablauf gültig.
 
@@ -723,16 +723,18 @@ Anhang 2
 [^92]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
 [^93]: Fassung gemäss Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4331).
 [^94]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
-[^95]: Aufgehoben durch Ziff. I der V vom 16. Juni 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 2479).
-[^96]: Fassung gemäss Ziff. I 4 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), in Kraft seit 1. Jan. 2010 (AS 2009 5959).
-[^97]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).
-[^98]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
-[^99]: SR 251
-[^100]: Verordnung (EU) Nr. 913/2010 des Europäischen Parlaments und des Rates vom 22. September 2010 zur Schaffung eines europäischen Schienennetzes für einen wettbewerbsfähigen Güterverkehr, Fassung gemäss ABl. L 276 vom 20.10.2010, S. 22.
-[^101]: Aufgehoben durch Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1915).
-[^102]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
-[^103]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
+[^95]: Fassung gemäss Anhang Ziff. II 4 der Gütertransportverordnung vom 19. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 776).
+[^96]: Fassung gemäss Anhang Ziff. II 4 der Gütertransportverordnung vom 19. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 776).
+[^97]: Aufgehoben durch Ziff. I der V vom 16. Juni 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 2479).
+[^98]: Fassung gemäss Ziff. I 4 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), in Kraft seit 1. Jan. 2010 (AS 2009 5959).
+[^99]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).
+[^100]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
+[^101]: SR 251
+[^102]: Verordnung (EU) Nr. 913/2010 des Europäischen Parlaments und des Rates vom 22. September 2010 zur Schaffung eines europäischen Schienennetzes für einen wettbewerbsfähigen Güterverkehr, Fassung gemäss ABl. L 276 vom 20.10.2010, S. 22.
+[^103]: Aufgehoben durch Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1915).
 [^104]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
-[^105]: Die Änderungen können unter AS 1999 1070 konsultiert werden.
-[^106]: [AS 1996 443 2747, 1999 1070 Art. 28 Ziff. 1. AS 2009 5981 Art. 26 Bst. a]. Siehe heute die V vom 14. Oktober 2015 über die Konzessionierung, Planung und Finanzierung der Bahninfrastruktur (SR 742.120).
-[^107]: Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).
+[^105]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
+[^106]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
+[^107]: Die Änderungen können unter AS 1999 1070 konsultiert werden.
+[^108]: [AS 1996 443 2747, 1999 1070 Art. 28 Ziff. 1. AS 2009 5981 Art. 26 Bst. a]. Siehe heute die V vom 14. Oktober 2015 über die Konzessionierung, Planung und Finanzierung der Bahninfrastruktur (SR 742.120).
+[^109]: Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).

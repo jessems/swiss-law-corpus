@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/142"
 title: "Ordonnance du 25 novembre 1998 sur l'accès au réseau ferroviaire (OARF)"
 short: "OARF"
 lang: "fr"
-version: "2025-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20250219/fr/xml/fedlex-data-admin-ch-eli-cc-1999-142-20250219-fr-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-142-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’accès au réseau ferroviaire
 
 (OARF)
 
-du 25 novembre 1998 (État le 19 février 2025)
+du 25 novembre 1998 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -237,13 +237,13 @@ Si la limitation de capacité dure au moins une année d’horaire entière, le 
 
 <sup>4</sup> Lorsqu’une ligne est surchargée, le service d’attribution des sillons recherche les raisons de la surcharge avec la collaboration du gestionnaire d’infrastructure concerné moyennant une analyse des capacités et expose dans celle-ci les mesures à court et à moyen terme propres à y remédier. Il publie ladite analyse dans un délai de trois mois après que la ligne a été déclarée surchargée. Il peut déclarer obligatoires pour les utilisateurs les mesures exposées dans l’analyse de capacités.[^46]
 
-<sup>5</sup> et <sup>6</sup> …[^47]
+<sup>5 et <sup>6</sup></sup> …[^47]
 
 ###### Art. 12b[^48] Déclaration de capacité et convention-cadre
 
-<sup>1</sup>
+<sup>1<sup></sup></sup>
 
-<sup></sup>Dans une vue d’ensemble des capacités-cadre attribuées (déclaration de capacité), le service d’attribution des sillons indique:
+Dans une vue d’ensemble des capacités-cadre attribuées (déclaration de capacité), le service d’attribution des sillons indique:
 
 - a. les capacités attribuées et le nombre de sillons;
 - b. la capacité probablement encore disponible en vue de la conclusion de conventions-cadre.
@@ -519,8 +519,8 @@ Le gestionnaire d’infrastructure définit et publie, de manière non discrimin
 Il définit et publie, de manière non discriminatoire et dans le respect des principes visés à l’art. 19, les prix des prestations complémentaires suivantes:
 
 - a. approvisionnement stationnaire des véhicules en eau, en air comprimé et en électricité;
-- b. mise à disposition de voies de circulation destinées au triage;
-- c. triage dans les gares de triage;
+- b.[^100] mise à disposition de voies de circulation destinées au triage ne concernant pas le transport de marchandises;
+- c.[^101] triage dans les gares de triage ne concernant pas le transport de marchandises;
 - d. mise à disposition d’un tronçon en dehors des heures d’exploitation habituelles;
 - e. surcroît de travail pour les commandes de sillons passées après 17 heures pour le jour suivant (art. 11, al. 3, let. a);
 - f. surcroît de travail pour la modification de sillons déjà attribués;
@@ -541,7 +541,7 @@ Il définit de manière non discriminatoire les prix des prestations complément
 
 Les prestations de service peuvent aussi être achetées à des prix librement négociables auprès d’autres entreprises que les gestionnaires d’infrastructure. Elles ne font pas partie de l’accès au réseau et comprennent notamment:
 
-- a.[^100] …
+- a.[^102] …
 - b. les prestations de distribution;
 - c. la manutention des bagages;
 - d. le service de dépannage pour les défauts n’entravant pas l’exploitation, le petit et le grand entretien, le nettoyage des véhicules;
@@ -549,25 +549,25 @@ Les prestations de service peuvent aussi être achetées à des prix librement n
 
 # Section 7 Surveillance de l’accès au réseau
 
-###### Art. 24[^101] Droit de contrôle du gestionnaire d’infrastructure
+###### Art. 24[^103] Droit de contrôle du gestionnaire d’infrastructure
 
-<sup>1</sup> Le gestionnaire d’infrastructure peut contrôler si les entreprises de transport ferroviaire respectent les prescriptions. À moins de soupçons objectivement fondés, les contrôles ne doivent pas entraver l’exploitation.[^102]
+<sup>1</sup> Le gestionnaire d’infrastructure peut contrôler si les entreprises de transport ferroviaire respectent les prescriptions. À moins de soupçons objectivement fondés, les contrôles ne doivent pas entraver l’exploitation.[^104]
 
 <sup>2</sup> Les gestionnaires d’infrastructure signalent à l’OFT les irrégularités constatées à l’occasion de ces contrôles.
 
 <sup>3</sup> Si des passagers, des tiers, des installations ou d’autres trains sont manifestement mis en danger, le gestionnaire d’infrastructure peut interdire à un train de poursuivre sa course. Il en informe l’OFT dans un délai de trois jours ouvrables.
 
-###### Art. 25[^103] RailCom
+###### Art. 25[^105] RailCom
 
 <sup>1</sup> La Commission des chemins de fer (RailCom) notifie sa décision aux parties dans les deux mois qui suivent la fin de l’instruction.
 
-<sup>2</sup> Lorsqu’elle doit apprécier des questions de principe qui touchent la loi du 6 octobre 1995 sur les cartels[^104], elle invite la commission de la concurrence à prendre position. Elle mentionne l’avis de celle-ci dans sa décision.
+<sup>2</sup> Lorsqu’elle doit apprécier des questions de principe qui touchent la loi du 6 octobre 1995 sur les cartels[^106], elle invite la commission de la concurrence à prendre position. Elle mentionne l’avis de celle-ci dans sa décision.
 
-<sup>3</sup> Elle assume les tâches énumérées à l’art. 20 du règlement (UE) n<sup>o</sup> 913/2010[^105]. Elle échange les informations et les données requises avec les autres organismes de contrôle compétents.
+<sup>3</sup> Elle assume les tâches énumérées à l’art. 20 du règlement (UE) n<sup>o</sup> 913/2010[^107]. Elle échange les informations et les données requises avec les autres organismes de contrôle compétents.
 
 ###### Art. 26 Consultation des conventions
 
-<sup>1</sup> …[^106]
+<sup>1</sup> …[^108]
 
 <sup>2</sup> Celui qui peut justifier d’un intérêt digne de protection, notamment celui qui utilise un tronçon ou envisage de l’utiliser, peut demander qu’on lui communique les prix des sillons. La commission d’arbitrage statue sur les litiges concernant le droit de consultation.
 
@@ -585,15 +585,15 @@ Les prestations de service peuvent aussi être achetées à des prix librement n
 
 ###### Art. 28 Modification du droit en vigueur
 
-…[^107]
+…[^109]
 
 ###### Art. 29 Dispositions transitoires
 
-<sup>1</sup> Pour les services de transport commandés en vertu de l’ordonnance du 18 décembre 1995 sur les indemnités[^108], les prix des sillons valables lors de l’entrée en vigueur de la présente ordonnance et les indemnités pour les gares et tronçons communs actuels resteront en vigueur jusqu’au changement d’horaire de 1999. Le délai mentionné à l’art. 20, al. 1, let. a, s’appliquera la première fois à l’année de l’horaire 2001/2002.
+<sup>1</sup> Pour les services de transport commandés en vertu de l’ordonnance du 18 décembre 1995 sur les indemnités[^110], les prix des sillons valables lors de l’entrée en vigueur de la présente ordonnance et les indemnités pour les gares et tronçons communs actuels resteront en vigueur jusqu’au changement d’horaire de 1999. Le délai mentionné à l’art. 20, al. 1, let. a, s’appliquera la première fois à l’année de l’horaire 2001/2002.
 
 <sup>2</sup> Les entreprises de transport concessionnaires dont les véhicules circulaient sur des voies étrangères avant l’entrée en vigueur de la présente ordonnance verront leurs demandes d’autorisation d’accès au réseau être traitées comme des demandes de renouvellement de cette autorisation. L’OFT accordera un délai de 6 à 24 mois pour les adaptations nécessaires qui résultent du nouveau droit. Aucun certificat de sécurité n’est nécessaire pendant ce délai.
 
-###### Art. 29a[^109] Dispositions transitoires de la modification du 29 mai 2013
+###### Art. 29a[^111] Dispositions transitoires de la modification du 29 mai 2013
 
 <sup>1</sup> Les autorisations d’accès au réseau octroyées conformément à l’ancien droit restent valables jusqu’à leur expiration.
 
@@ -728,13 +728,15 @@ Annexe 2
 [^97]: Introduit par le ch. I de l’O du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 46).
 [^98]: Nouvelle teneur selon le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4331).
 [^99]: Nouvelle teneur selon le ch. I de l’O du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 46).
-[^100]: Abrogée par le ch. I de l’O du 16 juin 2003, avec effet au 1er janv. 2004 (RO 2003 2479).
-[^101]: Nouvelle teneur selon le ch. I 4 de l’O du 4 nov. 2009 (1e phase de la réforme des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
-[^102]: Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1651).
-[^103]: Nouvelle teneur selon le ch. I 4 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1915).
-[^104]: RS 251
-[^105]: Règlement (UE) no 913/2010 du Parlement européen et du Conseil du 22 septembre 2010 relatif au réseau ferroviaire européen pour un fret compétitif, version du JO L 276 du 20.10.2010, p. 22.
-[^106]: Abrogé par le ch. I 4 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, avec effet au 1er juil. 2020 (RO 2020 1915).
-[^107]: Les mod. peuvent être consultées au RO 1999 1070.
-[^108]: [RO 1996 443, 1999 1070 art. 28 ch. 1. RO 2009 5981 art. 26 let. a]. Voir actuellement l’O du 14 oct. 2015 sur les concessions, la planification et le financement de l’infrastructure ferroviaire (RS 742.120).
-[^109]: Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1651).
+[^100]: Nouvelle teneur selon l’annexe ch. II 4 de l’O du 19 nov. 2025 sur le transport de marchandises, en vigueur depuis le 1er janv. 2026 (RO 2025 776).
+[^101]: Nouvelle teneur selon l’annexe ch. II 4 de l’O du 19 nov. 2025 sur le transport de marchandises, en vigueur depuis le 1er janv. 2026 (RO 2025 776).
+[^102]: Abrogée par le ch. I de l’O du 16 juin 2003, avec effet au 1er janv. 2004 (RO 2003 2479).
+[^103]: Nouvelle teneur selon le ch. I 4 de l’O du 4 nov. 2009 (1e phase de la réforme des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
+[^104]: Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1651).
+[^105]: Nouvelle teneur selon le ch. I 4 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1915).
+[^106]: RS 251
+[^107]: Règlement (UE) no 913/2010 du Parlement européen et du Conseil du 22 septembre 2010 relatif au réseau ferroviaire européen pour un fret compétitif, version du JO L 276 du 20.10.2010, p. 22.
+[^108]: Abrogé par le ch. I 4 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, avec effet au 1er juil. 2020 (RO 2020 1915).
+[^109]: Les mod. peuvent être consultées au RO 1999 1070.
+[^110]: [RO 1996 443, 1999 1070 art. 28 ch. 1. RO 2009 5981 art. 26 let. a]. Voir actuellement l’O du 14 oct. 2015 sur les concessions, la planification et le financement de l’infrastructure ferroviaire (RS 742.120).
+[^111]: Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1651).
