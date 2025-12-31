@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.43"
 title: "Regierungsbeschluss über die Spitalliste Rehabilitation"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250741/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258949/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17249"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Spitalliste Rehabilitation
-vom 17. Dezember 2024 (Stand 1. Januar 2025)
+vom 17. Dezember 2024 (Stand 1. Januar 2026)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -50,62 +50,61 @@ nGS 2024-071
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Anhang 1
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 2024-071
+Inhalt geändert 2025-082
 
 Erlassdatum Vollzugsbeginn
 17.12.2024
 01.01.2025
+16.12.2025
+01.01.2026
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
 17.12.2024
 01.01.2025
 Erlass
+16.12.2025
+01.01.2026
+Anhang 1
 
 2
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 2024-071
+Inhalt geändert 2025-082
 
-Pulmonale
-Rehabilitation
+Klinik Hof Weissbad
 
-Kardiovaskuläre
-Rehabilitation
+Valens, Rehaklinik
+Walzenhausen
 
-Neurologische
-Rehabilitation
+Valens, Rehaklinik Gais
 
-Muskuloskelettale
-Rehabilitation
+Berit Klinik
 
-PNR2 Pulmonale Hypertonie/Lungentransplantation
+Geändert durch Nachtrag vom 16. Dezember 2025, nGS 2025-082.
 
-PNR1 Allgemein pulmonal
-
-RKA2 Kardiovaskulär nach Herztransplantation/Kunstherz
+RKA2 Kardiovaskulär nach Herztransplantation/
+Kunstherz
 
 RKA1 Allgemein kardiovaskulär
 
 NER6 Querschnittlähmung
 
-NER5 Polytrauma mit neurologischen Verletzungen
+NER5 Polytrauma mit neurologischen
+Verletzungen
 
-NER4 Parkinson und ähnliche Bewegungsstörungen
-(Spätphase)
+NER4 Parkinson und ähnliche Bewegungsstörungen (Spätphase)
 
 NER3 Multiple Sklerose (Spätphase)
 
-NER2 Neurologisch mit schweren neuropsychiatrischen
-Symptomen
+NER2 Neurologisch mit schweren neuropsychiatrischen Symptomen
 
 NER1 Allgemein neurologisch
 
@@ -113,13 +112,8 @@ MSK5 Verbrennungen
 
 MSK4 Amputationen
 
-MSK3 Polytrauma ohne neurologische Verletzungen
-
-MSK2 Entzündliches Rheuma
-
-MSK1 Allgemein muskuloskelettal
-
-Leistungsgruppen
+MSK3 Polytrauma ohne neurologische
+Verletzungen
 
 Rehaklinik Bellikon
 
@@ -131,13 +125,30 @@ c)
 
 b)
 
-Anhang 1
 
+
+1
+
+Kardiovaskuläre
+Rehabilitation
+
+Neurologische
+Rehabilitation
+
+Muskuloskelettale
+Rehabilitation
+
+MSK2 Entzündliches Rheuma
+
+MSK1 Allgemein muskuloskelettal
+
+Leistungsgruppen
+
+Anhang 11
 331.43
 
 Spitalliste Rehabilitation für den Kanton St.Gallen
-Zürcher RehaZentren,
-Klinik Wald
+Valens, Rehaklinik Wald
 
 Universitätsklinik Balgrist
 
@@ -149,32 +160,26 @@ Rehaklinik Dussnang
 
 Klinik Schloss Mammern
 
-Zürcher RehaZentren,
-Klinik Davos
 Schweizer
 Paraplegiker-Zentrum
+
+Valens, Rehaklinik
+Davos Clavadel
 
 Rehaklinik Seewis
 
 Hochgebirgsklinik Davos
 
-Rehazentrum Walenstadtberg
+Valens, Rehaklinik
+Walenstadtberg
 
-Rehazentrum Valens
+Valens, Rehaklinik Valens
 
-Rehazentrum St.Gallen
+Valens, Rehaklinik St.Gallen
 
 Klinik Oberwaid
 
-Clinic Bad Ragaz
-
-Klinik Hof Weissbad
-
-Rheinburg-Klinik
-
-Klinik Gais
-
-Berit Klinik
+Valens, Clinic Bad Ragaz
 
 UEB Überwachungspflichtige Rehabilitation
 
@@ -182,21 +187,25 @@ GER Geriatrische Rehabilitation
 
 ERW Erwachsenenrehabilitation
 
-Rehazentrum Walenstadtberg
+Rehaklinik Bellikon
 
-Rehazentrum Valens
+Valens, Rehaklinik
+Walenstadtberg
 
-Rehazentrum St.Gallen
+Valens, Rehaklinik Valens
+
+Valens, Rehaklinik St.Gallen
 
 Klinik Oberwaid
 
-Clinic Bad Ragaz
+Valens, Clinic Bad Ragaz
 
 Klinik Hof Weissbad
 
-Rheinburg-Klinik
+Valens, Rehaklinik
+Walzenhausen
 
-Klinik Gais
+Valens, Rehaklinik Gais
 
 Berit Klinik
 
@@ -213,20 +222,28 @@ Legende zur Tabelle
 
 Querschnittsbereiche
 
-SOM1 Somatoforme Störungen und chronische Schmerzen
-
-Somatoforme
-Störungen
+SOM1 Somatoforme Störungen und chronische
+Schmerzen
 
 PÄD Pädiatrische Rehabilitation
 
 INO2 Onkologisch
 
+Somatoforme
+Störungen
+
+INO1 Internistisch
+
+PNR2 Pulmonale Hypertonie/Lungentransplantation
+
+PNR1 Allgemein pulmonal
+
 Internistische
 und onkologische
 Rehabilitation
 
-INO1 Internistisch
+Pulmonale
+Rehabilitation
 
 Leistungsgruppen
 
@@ -236,8 +253,7 @@ d)
 
 331.43
 
-Zürcher RehaZentren,
-Klinik Wald
+Valens, Rehaklinik Wald
 
 Universitätsklinik Balgrist
 
@@ -250,16 +266,15 @@ Rehaklinik Dussnang
 
 Klinik Schloss Mammern
 
-Zürcher RehaZentren,
-Klinik Davos
 Schweizer
 Paraplegiker-Zentrum
+
+Valens, Rehaklinik
+Davos Clavadel
 
 Rehaklinik Seewis
 
 REHAB Basel
-
-Rehaklinik Bellikon
 
 331.43
 Anhang 2
