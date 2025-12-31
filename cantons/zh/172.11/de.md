@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/251542/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257579/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 1
 
@@ -134,7 +134,7 @@ Beilagen als Teil des Geschäftsberichtes.
 Erreichen seiner Legislaturziele sowie zur Einhaltung des Budgets des
 laufenden Jahres erforderlichen Korrekturmassnahmen.
 
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 3
 
@@ -221,7 +221,7 @@ dem jeweils massgebenden Rechnungslegungsstandard.
 § 15. 1 Die Direktionen berichten im Rahmen der jährlichen Be- d.53 Vermögensrichterstattung über die für die Werterhaltung erforderlichen Massnah- controlling
 men.
 
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 5
 
@@ -310,7 +310,7 @@ Unterstützung der Mitglieder des Regierungsrates bei der Wahrnehmung ihrer Vert
 b. Betreuung von Aussenbeziehungen, die nicht in den Zuständigkeitsbereich einer Direktion fallen,
 a.
 
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 7
 
@@ -396,7 +396,7 @@ ein Semester.
 mittwochs statt. Die Staatskanzlei erstellt am Ende der Vorwoche die Klausurtagungen
 Traktandenliste.
 
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 9
 
@@ -498,7 +498,7 @@ und nimmt dazu innert sechs Monaten Stellung. Betrifft die Petition
 ein hängiges Rechtsmittelverfahren, wird lediglich der Eingang der
 Petition bestätigt und dabei auf die Hängigkeit dieses Verfahrens hingewiesen.
 
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 11
 
@@ -590,7 +590,7 @@ nach der Behandlung durch den Regierungsrat geändert, ist die neue neue Anträg
 Fassung als geänderter Antrag zu bezeichnen. Die Änderungen sind
 nachvollziehbar zu kennzeichnen.35
 
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 13
 
@@ -676,7 +676,7 @@ a. Herausgabe der amtlichen Publikationsorgane,
 b. Förderung und Koordination der Nutzung von elektronischen Mitteln für den durchgängigen Geschäftsverkehr mit der Öffentlichkeit
 (E-Government) sowie der digitalen Transformation der Verwaltung (Digitale Verwaltung),
 
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 15
 
@@ -780,7 +780,7 @@ zuständig ist,
 b. die Unterstellung der Leitungen der Verwaltungseinheiten gemäss
 Anhang 2 dieser Verordnung,
 
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 17
 
@@ -868,7 +868,7 @@ Unterschriftsberechtigung.
 3 Sie stellen in ihren Verwaltungseinheiten die Geschäftskontrolle
 und die Nachvollziehbarkeit des Verwaltungshandelns sicher.
 
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 19
 
@@ -953,7 +953,7 @@ Geschäften interkantonaler und internationaler Konferenzen und
 Gremien und zu Europa- und grenzüberschreitenden Fragen,
 b. Koordination der Umsetzung von interkantonalen und internationalen Verträgen und bei Bedarf Begleitung ihres Vollzugs,
 
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 21
 
@@ -1046,7 +1046,7 @@ seit 1. Juli 2010.
 seit 1. Juli 2011.
 2
 
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 23
 
@@ -1152,7 +1152,7 @@ Kraft seit 1. Januar 2021.
 56 Fassung gemäss RRB vom 2. Dezember 2020 (OS 75, 650; ABl 2020-12-11). In
 Kraft seit 1. Januar 2021.
 
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 25
 
@@ -1187,6 +1187,8 @@ seit 1. Januar 2024.
 seit 1. Januar 2024.
 69 Fassung gemäss RRB vom 29. Januar 2025 (OS 80, 53; ABl 2025-02-14). In
 Kraft seit 1. April 2025.
+70 Eingefügt durch RRB vom 9. Juli 2025 (OS 80, 250; ABl 2025-08-22). In Kraft
+seit 1. Januar 2026.
 
 26
 
@@ -1222,7 +1224,7 @@ Erwachsenenschutzrecht, Strafrecht, Zivil-, Straf- und Verwaltungsverfahrensrech
 22. Rechtsetzungstechnik
 23. Übertretungsstrafrecht und Aufsicht über die Statthalterämter
 
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 27
 
@@ -1301,7 +1303,7 @@ Arbeitszeitbewilligungen (Vollzug ArG und UVG)
 weiterer Risikoaktivitäten
 18. Aufsicht über das Konsumkreditgewerbe sowie die private Arbeitsvermittlung und den Personalverleih
 
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 29
 
@@ -1390,7 +1392,7 @@ Beiträge)
 17. Wasserbau, Gewässernutzung, Gewässerschutz
 18. Abfallwirtschaft
 19. Störfallvorsorge und biologische Sicherheit
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 31
 
@@ -1429,7 +1431,8 @@ g. Staatsarchiv
 a.63 Fachstelle Gleichstellung
 b.63 Fachstelle Integration
 c. Fachstelle Kultur
-d. Kantonale Opferhilfestelle
+d.70 Fachstelle Religion
+e. Kantonale Opferhilfestelle
 1.3 Administrativ angegliederte Einheiten14
 a. Bezirksratskanzleien
 b.17 Statthalterämter
@@ -1442,7 +1445,7 @@ d. Amt für Militär und Zivilschutz
 e. Sozialamt
 f.21 Sportamt
 
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 33
 
@@ -1504,7 +1507,7 @@ f. Amt für Landschaft und Natur
 7.2 Weitere Verwaltungseinheiten
 a.32 Koordination Bau und Umwelt
 
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 35
 
@@ -1609,7 +1612,7 @@ Gesamter Aufgabenbereich.
 6.1 Hochschulamt
 6.2 Mittelschul- und Berufsbildungsamt
 
-1. 4. 25 - 128
+1. 1. 26 - 131
 
 Anordnungen im Vollzug des Fachhochschulgesetzes.
 Gesamter Aufgabenbereich der Mittelschulen
