@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.1"
 title: "Gesetz über das öffentliche Unterrichtswesen"
 lang: "fr"
-version: "2021-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.1/versions/2943/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.1/versions/3597/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19129"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'instruction publique
 
 (LIP)
 
-du 04.07.1962 (état 01.08.2021)
+du 04.07.1962 (état 01.01.2026)
 
 Le Grand Conseil du canton du Valais
 
@@ -84,7 +84,7 @@ ordonne:
 - a) l'enseignement primaire;
 - b) l'enseignement secondaire du premier degré;
 - c) l'enseignement secondaire du deuxième degré;
-- d) l'enseignement supérieur.
+- d) \* l'enseignement tertiaire.
 
 ###### Art. 5 Enseignement primaire
 
@@ -101,14 +101,14 @@ ordonne:
 
 <sup>1</sup> L'enseignement secondaire du premier degré est donné par les écoles du cycle d'orientation, sous réserve des dispositions de l'article 8. \*
 
-###### Art. 7 Enseignement secondaire du deuxième degré et enseignement supérieur
+###### Art. 7 Enseignement secondaire du deuxième degré et enseignement tertiaire \*
 
 <sup>1</sup> L'enseignement secondaire du deuxième degré est donné par:
 
 - a) \* …
 - b) les établissements d'instruction ayant des sections littéraire, scientifique et commerciale.
 
-<sup>2</sup> Le Grand Conseil peut créer par décret d'autres divisions de l'enseignement. Il peut, en particulier, ouvrir une ou plusieurs sections d'un technicum et de l'enseignement universitaire.
+<sup>2</sup> Le Grand Conseil peut créer par décret d'autres divisions de l'enseignement. \*
 
 <sup>3</sup> Le Grand Conseil peut charger le Conseil d'Etat de passer convention avec des collectivités publiques ou des établissements pour organiser en commun certaines divisions de l'enseignement.
 
@@ -256,6 +256,12 @@ ordonne:
 ###### Art. 26 Autorisation
 
 <sup>1</sup> Aussi longtemps que leur plan d'études s'étend sur la période de scolarité obligatoire, les écoles secondaires privées du premier degré peuvent être soumises au régime de l'autorisation, par le Conseil d'Etat agissant d'office ou à la requête de la commune. Les articles 19 à 21 sont applicables par analogie. \*
+
+### 1.4.3a Dispositions applicables aux institutions tertiaires privées \*
+
+###### Art. 26a \* Institutions tertiaires privées offrant des formations conduisant à l'obtention de diplômes de niveau haute école
+
+<sup>1</sup> L'article 16 de la loi sur l’encouragement des hautes écoles et de la recherche (LEHER) s’applique aux institutions tertiaires privées offrant des formations conduisant à l'obtention de diplômes de niveau haute école.
 
 ### 1.4.4 Ecoles de l'Eglise réformée
 
@@ -1156,6 +1162,11 @@ RCV RO/AGS 1962 f 196 | d 196, 1963 f 100 | d 98
 | 10.09.2020 | 01.08.2021 | Art. 115 al. 5 | abrogé | RO/AGS 2021-111, 2021-112 |
 | 10.09.2020 | 01.08.2021 | Art. 115 al. 6 | abrogé | RO/AGS 2021-111, 2021-112 |
 | 10.09.2020 | 01.08.2021 | Art. 115 al. 7 | modifié | RO/AGS 2021-111, 2021-112 |
+| 15.05.2024 | 01.01.2026 | Art. 4 al. 1, d) | modifié | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 7 | titre modifié | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 7 al. 2 | modifié | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Titre 1.4.3a | introduit | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 26a | introduit | RO/AGS 2024-107 |
 
 # Tableau des modifications par disposition
 
@@ -1170,13 +1181,16 @@ RCV RO/AGS 1962 f 196 | d 196, 1963 f 100 | d 98
 | Art. 3 al. 3 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
 | Art. 3a | 16.05.1986 | 01.09.1987 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
 | Art. 3b | 13.11.1995 | 01.05.1996 | introduit | RO/AGS 1996 f 54 \| d 55 |
+| Art. 4 al. 1, d) | 15.05.2024 | 01.01.2026 | modifié | RO/AGS 2024-107 |
 | Art. 5 al. 1, a) | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
 | Art. 5 al. 1, b) | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
 | Art. 5 al. 1, c) | 16.05.1986 | 01.09.1987 | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
 | Art. 5 al. 1, d) | 16.05.1986 | 01.09.1987 | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
 | Art. 5 al. 2 | 16.05.1986 | 01.09.1987 | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
 | Art. 6 al. 1 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 7 | 15.05.2024 | 01.01.2026 | titre modifié | RO/AGS 2024-107 |
 | Art. 7 al. 1, a) | 17.11.1994 | 01.07.1997 | abrogé | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 7 al. 2 | 15.05.2024 | 01.01.2026 | modifié | RO/AGS 2024-107 |
 | Art. 8 al. 1 | 15.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011, 52/2011 |
 | Art. 8 al. 1, a) | 15.09.2011 | 01.01.2012 | introduit | BO/Abl. 38/2011, 52/2011 |
 | Art. 8 al. 1, b) | 15.09.2011 | 01.01.2012 | introduit | BO/Abl. 38/2011, 52/2011 |
@@ -1208,6 +1222,8 @@ RCV RO/AGS 1962 f 196 | d 196, 1963 f 100 | d 98
 | Art. 21 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
 | Art. 24 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
 | Art. 26 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Titre 1.4.3a | 15.05.2024 | 01.01.2026 | introduit | RO/AGS 2024-107 |
+| Art. 26a | 15.05.2024 | 01.01.2026 | introduit | RO/AGS 2024-107 |
 | Art. 28 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
 | Art. 29 | 15.11.1996 | 01.07.1997 | abrogé | RO/AGS 1997 f 43, 336 \| d 45, 344 |
 | Art. 31 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
