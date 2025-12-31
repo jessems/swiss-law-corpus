@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/659"
 title: "Verordnung des EDI vom 6. November 2024 über die Durchschnittsprämien der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen und der Überbrückungsleistungen für ältere Arbeitslose"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/659/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2024-659-20250101-de-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/659/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2024-659-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des EDI<br>über die Durchschnittsprämien der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen und der Überbrückungsleistungen für ältere Arbeitslose
 
-vom 6. November 2024 (Stand am 1. Januar 2025)
+vom 6. November 2024 (Stand am 1. Januar 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -50,4 +50,4 @@ Anhang
 [^4]: SR 837.2
 [^5]: SR 832.10
 [^6]: SR 832.102
-[^7]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/659 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^7]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/711 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
