@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordinanza del 30 ottobre 2002 concernente l'estensione delle misure di solidarietà delle organizzazioni di categoria e delle organizzazioni di produttori (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni di produttori, OOCOP)"
 short: "OOCOP"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2002-703-20230101-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2002-703-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’estensione delle misure di solidarietà<br>delle or
 
 (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni<br>di produttori, OOCOP)
 
-del 30 ottobre 2002 (Stato 1° gennaio 2023)
+del 30 ottobre 2002 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -219,7 +219,7 @@ Il servizio d’amministrazione ai sensi dell’articolo 12 dell’ordinanza del
 
 ## 4. Validità
 
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2025.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2029.
 
 # B. Organizzazione di produttori Unione svizzera dei contadini
 
@@ -242,7 +242,7 @@ L’Ufficio federale trasmette su richiesta all’USC gli indirizzi dei detentor
 
 ## 4. Validità
 
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2025.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2029.
 
 # C. Organizzazione di produttori GalloSuisse
 
@@ -250,7 +250,7 @@ L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2025.
 
 1.1. I non membri devono versare a GalloSuisse, quale organizzazione di produttori ai sensi dell’articolo 2 capoverso 2, i seguenti contributi:
 
-- a. 30 centesimi per animale presso gli acquirenti di pulcini femmina o di pollastrelle;
+- a. 40 centesimi per animale presso gli acquirenti di pulcini femmina o di pollastrelle;
 - b. 12 centesimi per uovo presso gli acquirenti di uova da cova.
 
 1.2. Soltanto gli acquirenti che detengono almeno 500 galline da allevamento delle razze ovaiole o 500 galline ovaiole soggiacciono all’obbligo contributivo.
@@ -268,7 +268,7 @@ L’Ufficio federale trasmette a GalloSuisse, su richiesta, i seguenti dati:
 
 ## 4. Validità
 
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2025.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2029.
 
 # D. Organizzazione di categoria Emmentaler Switzerland
 
@@ -298,9 +298,9 @@ Il servizio d’amministrazione ai sensi dell’articolo 12 OSL trasmette all’
 - f. il quantitativo di «formaggio a pasta dura, materia prima per formaggio fuso, grasso» le cui forme pesano più di 70 chilogrammi (peso dopo la pressatura) e il numero di forme;
 - g. il quantitativo di latte trasformato in «formaggio a pasta dura, materia prima per formaggio fuso, grasso» le cui forme pesano di più di 70 chilogrammi.
 
-4. Validità
+## 4. Validità
 
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2025.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2029.
 
 # E. Organizzazione di categoria Interprofession du Vacherin Fribourgeois
 
@@ -348,7 +348,7 @@ L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2025.
 
 ## 2. Utilizzo dei contributi
 
-Il contributo versato conformemente al numero 1 può essere impiegato solo per le campagne pubblicitarie annuali di promozione dei vini svizzeri negli anni 2023–2025. I fondi rimasti inutilizzati al termine di ogni anno possono essere riportati a nuovo per finanziare le stesse misure.
+Il contributo versato conformemente al numero 1 può essere impiegato solo per le campagne pubblicitarie annuali di promozione dei vini svizzeri negli anni 2026–2028. I fondi rimasti inutilizzati al termine di ogni anno possono essere riportati a nuovo per finanziare le stesse misure.
 
 ## 3. Trasmissione di dati
 
@@ -359,16 +359,16 @@ I servizi cantonali competenti della vitivinicoltura e del controllo della vende
 
 ## 4. Validità
 
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2025.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2028.
 
 [^1]: RS 910.1
-[^2]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6465).
-[^3]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6465).
-[^4]: Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6465).
-[^5]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5581).
+[^2]: Nuovo testo giusta la cifra I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6465).
+[^3]: Nuovo testo giusta la cifra I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6465).
+[^4]: Introdotto dalla cifra I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6465).
+[^5]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5581).
 [^6]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^7]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5581).
-[^8]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 5481).
+[^7]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5581).
+[^8]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 5481).
 [^9]: [RU 1999 459, 2000 2239, 2001 3574, 2002 3577].
 [^10]: RS 916.350.2
 [^11]: [RU 1998 3205, 2000 187 art. 22 cpv. 1 n. 23, 2002 4311, 2003 5415. RU 2006 2695 art. 19]. Vedi ora l’O del 9 giu. 2006 concernente il sostegno alla promozione dello smercio di prodotti agricoli (RS 916.010).
