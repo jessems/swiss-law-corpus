@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/459"
 title: "Verordnung vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (MNKPV)"
 short: "MNKPV"
 lang: "de"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2020-459-20250201-de-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2020-459-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den mehrjährigen nationalen Kontrollplan <br>für die Lebe
 
 (MNKPV)
 
-vom 27. Mai 2020 (Stand am 1. Februar 2025)
+vom 27. Mai 2020 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -475,7 +475,7 @@ Anhang 2
 | 1.3 Hygiene in der Milchproduktion | Verordnung vom 23. November 2005 über die Primärproduktion Milchprüfungsverordnung vom 20. Oktober 2010[^29] |
 | 1.4 Tierarzneimittel | Tierarzneimittelverordnung vom 18. August 2004[^30] |
 | 1.5 Tiergesundheit und Tierseuchen | Tierseuchenverordnung vom 27. Juni 1995[^31] |
-| 1.6 Tierverkehr | TVD-Verordnung vom 26. Oktober 2011[^32] |
+| 1.6 Tierverkehr | Verordnung vom 3. November 2021[^32] über die Identitas AG und die Tierverkehrsdatenbank |
 | 1.7 Tierschutz <br>(auch als Teil des ökologischen Leistungsnach-<br>weises und als Bedingung für Beiträge zur <br>Erhaltung der Freibergerrasse) | Tierschutzverordnung vom 23. April 2008[^33] |
 
 Anhang 3
@@ -510,7 +510,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^8]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
 [^9]: SR 817.02
 [^10]: SR 946.512
-[^11]: Die genannten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^11]: Die genannten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
 [^12]: SR 455.1
 [^13]: SR 812.212.27
 [^14]: SR 916.020
