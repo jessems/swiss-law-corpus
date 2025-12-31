@@ -4,8 +4,8 @@ sr: "412.101.221.93"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/46"
 title: "Verordnung des SBFI vom 6. Dezember 2012 über die berufliche Grundbildung Gusstechnologin/Gusstechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/46/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2013-46-20240401-de-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/46/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2013-46-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Gusstechnologin/Gusstechnologe <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 6. Dezember 2012 (Stand am 1. April 2024)
+vom 6. Dezember 2012 (Stand am 1. Januar 2026)
 
 | 41211 | Gusstechnologin EFZ/Gusstechnologe EFZ Technologue de fonderie CFC Tecnologa di fonderia AFC/Tecnologo di fonderia AFC |
 |---|---|
@@ -175,13 +175,13 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 9 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
-###### Art. 10 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^9]
+###### Art. 10 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^10]
 
-Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^10]
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^11]
 
 - a. Gusstechnologin EFZ/Gusstechnologe EFZ mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
 - b. gelernte Gusstechnologin/gelernter Gusstechnologe mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
@@ -190,7 +190,7 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 - e. einschlägiger Abschluss einer Fachhochschule mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
 - f. einschlägiger Abschluss einer universitären Hochschule mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet.
 
-###### Art. 11[^11] Höchstzahl der Lernenden
+###### Art. 11[^12] Höchstzahl der Lernenden
 
 <sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
@@ -202,19 +202,19 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-# 7. Abschnitt: Lerndokumentation, Praktikumsbericht, Bildungsbericht und Leistungsdokumentation[^12]
+# 7. Abschnitt: Lerndokumentation, Praktikumsbericht, Bildungsbericht und Leistungsdokumentation[^13]
 
-###### Art. 12 Lerndokumentation und Praktikumsbericht[^13]
+###### Art. 12 Lerndokumentation und Praktikumsbericht[^14]
 
 <sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
 
 <sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
 
-<sup>3</sup> …[^14]
+<sup>3</sup> …[^15]
 
 <sup>4</sup> Am Ende des Praktikums erstellt der Praktikumsbetrieb einen Praktikumsbericht.
 
-###### Art. 12a[^15] Bildungsbericht
+###### Art. 12a[^16] Bildungsbericht
 
 <sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
@@ -224,7 +224,7 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 <sup>4</sup> Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
 
-###### Art. 13 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^16]
+###### Art. 13 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^17]
 
 Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
@@ -254,7 +254,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit als individuelle praktische Arbeit (IPA) im Umfang von 24–80 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich befragt.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^17] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^18] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^19].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -274,7 +274,7 @@ Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der folgenden Noten:
 
 - a. des auf eine ganze oder halbe Note gerundeten Mittels der acht Semesterzeugnisnoten des Unterrichtsbereichs Mechanik;
-- b. des auf eine ganze oder halbe Note gerundeten Mittels der acht Semesterzeugnisnoten des Unterrichtsbereichs Gusstechnik.[^18]
+- b. des auf eine ganze oder halbe Note gerundeten Mittels der acht Semesterzeugnisnoten des Unterrichtsbereichs Gusstechnik.[^20]
 
 <sup>4</sup>
 
@@ -361,7 +361,7 @@ Es werden aufgehoben:
 
 <sup>2</sup> Wer die Lehrabschlussprüfung für Gusstechnologin/Gusstechnologe bis zum 31. Dezember 2018 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
-###### Art. 23a[^19] Übergangsbestimmungen zur Änderung vom 12. Oktober 2017
+###### Art. 23a[^21] Übergangsbestimmungen zur Änderung vom 12. Oktober 2017
 
 <sup>1</sup> Lernende, die ihre Bildung als Gusstechnologin EFZ/Gusstechnologe EFZ vor dem Inkrafttreten der Änderung vom 12. Oktober 2017 begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2022.
 
@@ -381,14 +381,16 @@ Es werden aufgehoben:
 [^6]: Fassung gemäss Ziff. II 141 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: SR 412.101.241
-[^9]: Fassung gemäss Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
 [^10]: Fassung gemäss Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
 [^11]: Fassung gemäss Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
 [^12]: Fassung gemäss Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
 [^13]: Fassung gemäss Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
-[^14]: Aufgehoben durch Ziff. I der V des SBFI vom 12. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5819).
-[^15]: Eingefügt durch Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
-[^16]: Fassung gemäss Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
-[^17]: SR 412.101.241
-[^18]: Fassung gemäss Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
-[^19]: Eingefügt durch Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
+[^14]: Fassung gemäss Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
+[^15]: Aufgehoben durch Ziff. I der V des SBFI vom 12. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5819).
+[^16]: Eingefügt durch Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
+[^17]: Fassung gemäss Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
+[^18]: SR 412.101.241
+[^19]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^20]: Fassung gemäss Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
+[^21]: Eingefügt durch Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
