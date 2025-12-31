@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "2.3121"
 title: "Geschäftsordnung des Landrats"
 lang: "de"
-version: "2022-01-01"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.3121/versions/952/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.3121/versions/1113/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17929"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsordnung des Landrats
 
 (GO)
 
-Vom 04.04.2012 (Stand 01.01.2022)
+Vom 04.04.2012 (Stand 01.01.2026)
 
 Der Landrat des Kantons Uri,
 
@@ -120,9 +120,25 @@ beschliesst:
 
 <sup>3</sup> Die Namen der abwesenden Mitglieder werden protokolliert.
 
+###### Artikel 11a \* Offenlegung der Interessenbindungen
+
+<sup>1</sup> Die Ratsmitglieder unterrichten zu Beginn der Amtsdauer, bei Neueintritt und bei Veränderungen schriftlich die Standeskanzlei über die Interessenbindungen, die das Amt betreffen könnten.
+
+<sup>2</sup> Offenzulegen sind insbesondere:
+
+- a) Berufliche Tätigkeiten sowie Arbeitgeberin und Arbeitgeber
+- b) Tätigkeiten in Führungs- und Aufsichtsgremien von Unternehmungen, Körperschaften, Anstalten und Stiftungen des privaten und des öffentlichen Rechts
+- c) Mehrheitsbeteiligungen an juristischen Personen des Privatrechts
+- d) andauernde Leitungs- und Beratungsfunktionen in kommunalen, kantonalen, nationalen oder internationalen Organisationen, Interessengruppen, Verbänden und Vereinen sowie
+- e) andere politische Ämter
+
+<sup>3</sup> Die Standeskanzlei erstellt ein öffentliches Register über die Angaben der Ratsmitglieder. Sie veröffentlicht die Interessenbindungen im Internet[^3].
+
+<sup>4</sup> Das Berufsgeheimnis im Sinne des Schweizerischen Strafgesetzbuchs[^4] bleibt vorbehalten.
+
 ###### Artikel 12 Ausstand
 
-<sup>1</sup> Die Ausstandspflicht der Mitglieder des Landrats und des Regierungsrats richtet sich nach dem Gesetz über den Ausstand (RB 2.2321)[^3].
+<sup>1</sup> Die Ausstandspflicht der Mitglieder des Landrats und des Regierungsrats richtet sich nach dem Gesetz über den Ausstand (RB 2.2321)[^5].
 
 ###### Artikel 13 Entschädigung
 
@@ -162,7 +178,7 @@ beschliesst:
 
 ###### Artikel 18 Wahl
 
-<sup>1</sup> Der Landrat wählt das Präsidium in der ersten Sitzung nach der Gesamterneuerung bzw. jährlich in der ersten Sitzung im Juni[^4].
+<sup>1</sup> Der Landrat wählt das Präsidium in der ersten Sitzung nach der Gesamterneuerung bzw. jährlich in der ersten Sitzung im Juni[^6].
 
 ###### Artikel 19 Aufgaben
 
@@ -207,7 +223,7 @@ beschliesst:
 
 ###### Artikel 22 Wahl
 
-<sup>1</sup> Der Landrat wählt die Ratsleitung in der ersten Sitzung nach der Gesamterneuerung bzw. jährlich in der ersten Sitzung im Juni[^5].
+<sup>1</sup> Der Landrat wählt die Ratsleitung in der ersten Sitzung nach der Gesamterneuerung bzw. jährlich in der ersten Sitzung im Juni[^7].
 
 ###### Artikel 23 Vorsitz
 
@@ -372,7 +388,7 @@ beschliesst:
 
 ###### Artikel 42 Informationsrechte
 
-<sup>1</sup> Die Informationsrechte der Kommissionen richten sich nach der Verordnung über den Landrat (RB 2.3111)[^6].
+<sup>1</sup> Die Informationsrechte der Kommissionen richten sich nach der Verordnung über den Landrat (RB 2.3111)[^8].
 
 ###### Artikel 43 Auskunftsrecht
 
@@ -402,7 +418,7 @@ beschliesst:
 
 <sup>4</sup> Die Kommissionsmitglieder sind berechtigt, ihre Fraktion oder ihre Gruppierung über den Gang der Verhandlungen im Allgemeinen und über die Beschlüsse der Kommission zu orientieren.
 
-<sup>5</sup> Soweit das Amtsgeheimnis betroffen ist, richtet sich die Geheimhaltungspflicht nach der Verordnung über den Landrat (RB 2.3111)[^7].
+<sup>5</sup> Soweit das Amtsgeheimnis betroffen ist, richtet sich die Geheimhaltungspflicht nach der Verordnung über den Landrat (RB 2.3111)[^9].
 
 <sup>6</sup> Nach Erledigung der Arbeit in der Kommission sind vertrauliche Kommissionsakten geheim zu halten. Sie können der Standeskanzlei abgeliefert werden.
 
@@ -553,7 +569,7 @@ beschliesst:
 
 ###### Artikel 62 Wahl und Unterstellung
 
-<sup>1</sup> Der Landrat wählt auf Antrag der Ratsleitung das Ratssekretariat[^8], das ausschliesslich dem Landrat, der Ratsleitung, dem Landratspräsidium und den Kommissionen zur Verfügung steht.
+<sup>1</sup> Der Landrat wählt auf Antrag der Ratsleitung das Ratssekretariat[^10], das ausschliesslich dem Landrat, der Ratsleitung, dem Landratspräsidium und den Kommissionen zur Verfügung steht.
 
 <sup>2</sup> Das Ratssekretariat wird im Auftragsverhältnis nach der Nebenamtsverordnung (RB 2.2251) beschäftigt oder nach der Personalverordnung (RB 2.4211) angestellt.
 
@@ -727,7 +743,7 @@ beschliesst:
 
 ###### Artikel 83 Beschlussfähigkeit
 
-<sup>1</sup> Der Landrat ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist[^9].
+<sup>1</sup> Der Landrat ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist[^11].
 
 <sup>2</sup> Das Landratspräsidium und die Stimmenzähler oder Stimmenzählerinnen wachen darüber, dass die Beschlussfähigkeit gegeben ist.
 
@@ -1023,7 +1039,7 @@ beschliesst:
 <sup>1</sup> Eine Initiative kann ergriffen werden, um:
 
 - a) eine formulierte Vorlage einzureichen für einen Rechtserlass der Verfassungs-, Gesetzes- oder Verordnungsstufe
-- b) den Entscheid des Landrats darüber zu erwirken, ob die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte ausgeübt werden sollen[^10], namentlich das Recht, ein fakultatives Gesetzesreferendum zu unterstützen[^11] oder eine Standesinitiative einzureichen[^12]
+- b) den Entscheid des Landrats darüber zu erwirken, ob die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte ausgeübt werden sollen[^12], namentlich das Recht, ein fakultatives Gesetzesreferendum zu unterstützen[^13] oder eine Standesinitiative einzureichen[^14]
 
 <sup>2</sup> Die Initiative muss von mindestens 15 Ratsmitgliedern unterzeichnet sein.
 
@@ -1102,7 +1118,7 @@ beschliesst:
 
 <sup>2</sup> Wenn eine Kommission mit ihrem Antrag eine parlamentarische Empfehlung verbindet, erfolgt deren Begründung sofort nach der Behandlung dieses Geschäfts.
 
-<sup>3</sup> Zur Behandlung der parlamentarischen Empfehlung erhält das erstunterzeichnete Ratsmitglied oder, wenn es verhindert ist, das nächstfolgende, das Wort, um zur schriftlichen Antwort des Regierungsrats Stellung zu nehmen. Danach erfolgt die allgemeine Beratung. Anschliessend stimmt der Landrat darüber ab, ob er die parlamentarische Empfehlung[^13] ganz oder teilweise überweisen will. \*
+<sup>3</sup> Zur Behandlung der parlamentarischen Empfehlung erhält das erstunterzeichnete Ratsmitglied oder, wenn es verhindert ist, das nächstfolgende, das Wort, um zur schriftlichen Antwort des Regierungsrats Stellung zu nehmen. Danach erfolgt die allgemeine Beratung. Anschliessend stimmt der Landrat darüber ab, ob er die parlamentarische Empfehlung[^15] ganz oder teilweise überweisen will. \*
 
 <sup>4</sup> Ist die parlamentarische Empfehlung inhaltlich teilbar, kann über die einzelnen Punkte getrennt beraten und abgestimmt werden.
 
@@ -1329,6 +1345,7 @@ AB 13.04.2012
 | 30.06.2021 | 01.01.2022 | Artikel 145 | totalrevidiert | AB 09.07.2021 |
 | 30.06.2021 | 01.01.2022 | Artikel 146 | aufgehoben | AB 09.07.2021 |
 | 30.06.2021 | 01.01.2022 | Artikel 147 | aufgehoben | AB 09.07.2021 |
+| 24.09.2025 | 01.01.2026 | Artikel 11a | eingefügt | AB 03.10.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1337,6 +1354,7 @@ AB 13.04.2012
 | Erlass | 04.04.2012 | 01.06.2012 | Erstfassung | AB 13.04.2012 |
 | Artikel 3 Abs. 1 | 24.05.2017 | 01.06.2017 | geändert | AB 02.06.2017 |
 | Artikel 3 Abs. 2 | 24.05.2017 | 01.06.2017 | geändert | AB 02.06.2017 |
+| Artikel 11a | 24.09.2025 | 01.01.2026 | eingefügt | AB 03.10.2025 |
 | Artikel 25a | 24.03.2021 | 01.04.2021 | eingefügt | AB 01.04.2021 |
 | Artikel 28 Abs. 2 | 24.05.2017 | 01.06.2017 | geändert | AB 02.06.2017 |
 | Artikel 34 Abs. 1 | 04.09.2019 | 01.10.2019 | geändert | AB 13.09.2019 |
@@ -1376,14 +1394,16 @@ AB 13.04.2012
 
 [^1]: Art. 83 und 84 Kantonsverfassung (RB 1.1101).
 [^2]: Redaktionelle Änderung gemäss Beschluss der Ratsleitung vom 17. Dezember 2020.
-[^3]: Redaktionelle Änderung gemäss Beschluss der Ratsleitung vom 17. Dezember 2020.
-[^4]: Siehe Art. 89 Kantonsverfassung (RB 1.1101).
-[^5]: Siehe Art. 89 Kantonsverfassung (RB 1.1101).
-[^6]: Redaktionelle Änderung gemäss Beschluss der Ratsleitung vom 17. Dezember 2020.
-[^7]: Redaktionelle Änderung gemäss Beschluss der Ratsleitung vom 17. Dezember 2020.
-[^8]: Vom Landrat gewählt wird «Ratssekretärin bzw. Ratssekretär»; Beschluss der GO-Kommission vom 15. Mai 2012.
-[^9]: Art. 80 Abs. 1 Kantonsverfassung (RB 1.1101).
-[^10]: Siehe dazu Art. 93 Buchstabe c Kantonsverfassung (RB 1.1101).
-[^11]: Siehe dazu Art. 141 der Bundesverfassung (BV, SR 101).
-[^12]: Siehe dazu Art. 160 der Bundesverfassung (BV, SR 101).
-[^13]: Redaktionelle Änderung.
+[^3]: Die bestehenden Interessenbindungen sind innerhalb von sechs Monaten ab Inkrafttreten des neuen Rechts offenzulegen.
+[^4]: Artikel 321 StGB, SR 311.0
+[^5]: Redaktionelle Änderung gemäss Beschluss der Ratsleitung vom 17. Dezember 2020.
+[^6]: Siehe Art. 89 Kantonsverfassung (RB 1.1101).
+[^7]: Siehe Art. 89 Kantonsverfassung (RB 1.1101).
+[^8]: Redaktionelle Änderung gemäss Beschluss der Ratsleitung vom 17. Dezember 2020.
+[^9]: Redaktionelle Änderung gemäss Beschluss der Ratsleitung vom 17. Dezember 2020.
+[^10]: Vom Landrat gewählt wird «Ratssekretärin bzw. Ratssekretär»; Beschluss der GO-Kommission vom 15. Mai 2012.
+[^11]: Art. 80 Abs. 1 Kantonsverfassung (RB 1.1101).
+[^12]: Siehe dazu Art. 93 Buchstabe c Kantonsverfassung (RB 1.1101).
+[^13]: Siehe dazu Art. 141 der Bundesverfassung (BV, SR 101).
+[^14]: Siehe dazu Art. 160 der Bundesverfassung (BV, SR 101).
+[^15]: Redaktionelle Änderung.
