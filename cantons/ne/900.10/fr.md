@@ -3,259 +3,165 @@ jurisdiction: "NE"
 number: "900.10"
 title: "Règlement d'exécution de la loi sur l'appui au développement économique"
 lang: "fr"
-version: "2025-05-27"
-source: "https://www.lexfind.ch/tolv/254453/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/900.10.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11582"
-format: "pdf"
+format: "portal-html"
 ---
 
-900.10
-21
-décembre
-2016
+21 décembre 2016
 
-Règlement
-d'exécution de la loi sur l'appui au développement
-économique (RELADE)
+Règlement d'exécution de la loi sur l'appui au développement économique (RELADE)
 
-État au
-27 mai 2025
+[^1]
+
+État au 1<sup>er</sup> janvier 2026
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
-vu la loi sur l'appui au développement économique (LADE), du 29 septembre
-20151) ;
-vu la loi sur les subventions (LSub), du 1er février 19992) ;
-sur la proposition du conseiller d'État, chef du Département de l'économie et de
-l'action sociale,
+
+vu la loi sur l'appui au développement économique (LADE), du 29 septembre 2015[^2] ;
+
+vu la loi sur les subventions (LSub), du 1<sup>er</sup>février 1999[^3] ;
+
+sur la proposition du conseiller d'état, chef du Département de l'économie et de l'action sociale,
+
 arrête :
 
-CHAPITRE PREMIER
-Objet et organisation
-Objet
+# chapitre premier Objet et organisation
 
-Article premier Le présent règlement fixe les conditions auxquelles sont
-soumises les aides financières, l’acquisition d'immeubles et la participation à
-l'équipement de terrains prévues par la LADE.
+###### Article premier Objet
 
-Organisation
+Le présent règlement fixe les conditions auxquelles sont soumises les aides financières, l’acquisition d'immeubles et la participation à l'équipement de terrains prévues par la LADE.
 
-Art. 23) 1Le Département de l’économie et de la cohésion sociale (ci-après : le
-département) est chargé de l'application de la loi.
-2
+###### Art. 2[^4] Organisation
 
-Le service de l'économie (ci-après : le service) est l'organe d'exécution du
-département.
-Délégation de
-compétences
+<sup>1</sup> Le Département de l’économie et de la cohésion sociale (ci-après : le département) est chargé de l'application de la loi.
 
-Art. 3 1Le département est compétent pour accorder les aides financières à
-fonds perdus représentant des engagements financiers inférieurs à 400'000
-francs.
-2
+<sup>2</sup> Le service de l'économie (ci-après : le service) est l'organe d'exécution du département.
 
-Le service est compétent pour accorder les aides financières à fonds perdus
-représentant des engagements financiers ne dépassant pas 100'000 francs pour
-autant que ces aides ne dérogent pas à l'article 4 et ne relèvent pas de l'article
-8, alinéa 2, LADE.
+###### Art. 3[^5] Délégation de compétences
 
-CHAPITRE 2
-Aides financières
-Bénéficiaires
-FO 2016 No 51
-1) RSN 900.1
-2) RSN 601.8
-3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
-immédiat.
+<sup>1</sup> Le département est compétent pour accorder, après préavis du service financier, les aides financières représentant des engagements financiers jusqu’à 400'000 francs.
 
-1
+<sup>2</sup> Le service est compétent pour accorder les aides financières représentant des engagements financiers jusqu’à 100'000 francs pour autant que ces aides ne dérogent pas à l'article 4 et ne relèvent pas de l'article 8, alinéa 2, LADE.
 
-900.10
-Art. 4 1Pour pouvoir bénéficier d'un soutien, les activités doivent en principe
-relever des secteurs suivants :
-a) horlogerie ;
-b) industrie de luxe ;
-c) industrie des machines ;
-d) industrie des produits médicaux ;
-e) industrie pharmaceutique ;
-f) électronique et microtechnique ;
-g) informatique et télécommunications ;
-h) énergies renouvelables ;
-i) industrie agroalimentaire ;
-j) services stratégiques et financiers aux entreprises.
-2
+# chapitre 2 Aides financières
 
-Les projets peuvent provenir d'entreprises déjà établies dans le canton ou
-d'entreprises désireuses de s'y établir.
-3
+###### Art. 4[^6] Bénéficiaires
 
-L’État peut également apporter du soutien à des organismes qui concourent
-aux buts de la LADE, notamment dans les domaines des capital-risque, capital
-de proximité, transfert de technologies et de savoir, innovation,
-accompagnement à la gestion et à la définition de stratégies de développement.
-Activités
-soutenues
-1. En général
+<sup>1</sup> Pour pouvoir bénéficier d'un soutien, les activités doivent en principe relever des secteurs suivants :
 
-Art. 5 1L'appui sous forme d'aide financière se réalise par la participation à des
-frais d'études, de développement ou d'investissement.
-2
+- a) horlogerie ;
+- b) industrie du luxe ;
+- c) industrie des machines ;
+- d) industrie des produits médicaux ;
+- e) industrie pharmaceutique ;
+- f) électronique et microtechnique ;
+- g) informatique et télécommunications ;
+- h) énergies renouvelables ;
+- i) industrie agroalimentaire ;
+- j) services stratégiques et financiers aux entreprises.
 
-L'appui ne peut pas porter sur les besoins en liquidités destinés à couvrir les
-frais d'exploitation et l'aide est en principe limitée à 50% du coût total.
-3
+<sup>2</sup> Les projets peuvent provenir d'entreprises déjà établies dans le canton ou d'entreprises désireuses de s'y établir.
 
-Les investissements ou les dépenses réalisés ou engagés avant la soumission
-du projet au service ne sont pas pris en compte.
-4
+<sup>3</sup> L’État peut également apporter du soutien à des organismes qui concourent aux buts de la LADE, notamment dans les domaines des capital-risque, capital de proximité, transfert de technologies et de savoir, innovation, accompagnement à la gestion et à la définition de stratégies de développement.
 
-Pour les frais de recherche et de développement, l'appui sous forme d'aide
-financière en application de la LADE est subsidiaire par rapport à l'aide versée
-par la Confédération conformément à l'ordonnance sur l’octroi de subsides pour
-l’encouragement de la technologie et de l’innovation, du 17 décembre 1982.
-2. Organismes
+###### Art. 5[^7] Activités soutenues – 1. en général
 
-Art. 6 1Lorsque l'État apporte son soutien à un organisme conformément à
-l'article 4, alinéa 3, les articles 5, alinéa 2 et 7, alinéa 4 ne sont pas applicables.
-2
+<sup>1</sup> L'appui sous forme d'aide financière se réalise par la participation à des frais d'études, de développement ou d'investissement.
 
-Lorsqu'un organisme sollicite un soutien pour un projet ponctuel, il sera soumis
-aux conditions ordinaires pour l'octroi d'une aide financière.
-Conditions
+<sup>2</sup> L'appui ne peut pas porter sur les besoins en liquidités destinés à couvrir les frais d'exploitation.
 
-Art. 7 1L'octroi d’une aide est soumis à l’adéquation du projet avec le respect
-des conditions du développement durable, des conventions collectives de travail
-et de la législation en vigueur.
-2
+<sup>3</sup> L'aide est en principe limitée à 50% du coût total pour les aides à fonds perdus et à 80% des investissements pour les prêts d’industrialisation.
 
-Pour bénéficier d'une participation de l'État aux frais, les études et projets
-doivent par exemple concerner la faisabilité du projet, la recherche appliquée et
-le développement, les études de marchés et de développement d’affaires, ou
-toute thématique pouvant servir au développement de l'économie cantonale.
-3
+<sup>4</sup> Les investissements ou les dépenses réalisés ou engagés avant la soumission du projet au service ne sont pas pris en compte.
 
-Aucune aide n'est versée si le porteur de projet, ou le propriétaire de celui-ci s'il
-a des fonctions dirigeantes, a des dettes auprès d'organismes publics.
-4
+<sup>5</sup> L'appui sous forme d'aide financière en application de la LADE est subsidiaire par rapport aux aides versées par la Confédération, en particulier dans le soutien à l’innovation.
 
-En règle générale, sauf circonstances nouvelles, une entreprise bénéficiaire
-d'une aide ne peut recevoir une autre aide avant un délai de trois ans.
-Procédure
-1. Demande
+###### Art. 6[^8] 2. organismes
 
-2
+<sup>1</sup> Lorsque l'État apporte son soutien à un organisme conformément à l'article 4, alinéa 3, les articles 5, alinéa 3, et 7, alinéa 4 ne sont pas applicables.
 
-900.10
-Art. 8 La demande doit être déposée auprès du service par le porteur de projet.
-Elle doit comprendre un dossier complet comprenant les informations
-suivantes :
-a) identité du promoteur du projet, son activité actuelle, ses antécédents, sa
-situation financière ;
-b) descriptif du projet, soit technologie appliquée, produits à réaliser, budget
-global, financement (fonds propres, crédits bancaires et autres sources) et
-preuve de la viabilité (budget d’exploitation, marchés perspectives) ;
-c) forme et importance de l'aide.
-2. Convention
+<sup>2</sup> Lorsqu'un organisme sollicite un soutien pour un projet ponctuel, il sera soumis aux conditions ordinaires pour l'octroi d'une aide financière.
 
-Art. 9 1Les relations entre l’État et le porteur de projet font l’objet d’une
-convention, qui spécifie notamment les obligations du bénéficiaire de l’aide en
-matière de renseignements à fournir sur la réalisation du projet et de ses
-objectifs.
-2
+###### Art. 7 Conditions
 
-En cas de non-respect des clauses de la convention, l'aide peut être supprimée.
-La convention prévoit les cas dans lesquels l’aide doit être remboursée ; tel est
-notamment le cas lors de cessation volontaire des activités dans le canton.
-Forme de l'aide
-1. Règle générale
+<sup>1</sup> L'octroi d’une aide est soumis à l’adéquation du projet avec le respect des conditions du développement durable, des conventions collectives de travail et de la législation en vigueur.
 
-Art. 10 Les aides sont en général octroyées sous forme de versement de
-prestations à fonds perdus.
+<sup>2</sup> Pour bénéficier d'une participation de l'État aux frais, les études et projets doivent par exemple concerner la faisabilité du projet, la recherche appliquée et le développement, les études de marchés et de développement d’affaires, ou toute thématique pouvant servir au développement de l'économie cantonale.
 
-2. Exceptions
+<sup>3</sup> Aucune aide n'est versée si le porteur de projet, ou le propriétaire de celui-ci s'il a des fonctions dirigeantes, a des dettes auprès d'organismes publics.
 
-Art. 11 1L'aide peut être octroyée sous forme de cautionnement ou de prêt pour
-financer des investissements fixes, tels que terrains, bâtiments, machines,
-installations, à l'exclusion des fonds de roulement et des frais de recherche et
-de développement.
-2
+<sup>4</sup> En règle générale, sauf circonstances nouvelles, une entreprise bénéficiaire d'une aide ne peut recevoir une autre aide avant un délai de trois ans.
 
-Lorsqu’il accorde une caution ou un prêt, l’État peut exiger des garanties de la
-part des bénéficiaires de cette aide (engagements personnels, hypothèques ou
-autres sûretés). En cas de caution, celle-ci fait l’objet d’une rémunération.
-3
+###### Art. 8 Procédure – 1. demande
 
-Pour bénéficier d'un cautionnement, le porteur de projet doit en principe
-démontrer la nécessité pour lui de combler une lacune de financement ou
-alléguer une charge financière trop lourde pour elle durant la phase de
-réalisation du projet. Le cautionnement de l’État ne peut pas dépasser en
-principe le tiers de l’investissement total. Sa durée est au maximum de dix ans.
-Le solde est financé par des fonds propres et d’autres crédits bancaires.
-4
+La demande doit être déposée auprès du service par le porteur de projet. Elle doit comprendre un dossier complet comprenant les informations suivantes :
 
-La demande d’attribution d’un prêt ne peut être présentée qu’en raison d’un
-resserrement exceptionnel du marché monétaire et financier.
+- a) identité du promoteur du projet, son activité actuelle, ses antécédents, sa situation financière ;
+- b) descriptif du projet, soit technologie appliquée, produits à réaliser, budget global, financement (fonds propres, crédits bancaires et autres sources) et preuve de la viabilité (budget d’exploitation, marchés perspectives) ;
+- c) forme et importance de l'aide.
 
-CHAPITRE 3
-Politique immobilière et foncière
-Généralités
+###### Art. 9[^9] 2. contrats
 
-Art. 12 L'État peut procéder à tout type d’opérations immobilières et foncières
-pour acquérir des terrains et des bâtiments qui seront voués à un usage
-industriel ou commercial.
+<sup>1</sup> Les relations entre l’État et le porteur de projet font l’objet d’un contrat, qui spécifie notamment les obligations du bénéficiaire de l’aide en matière de renseignements à fournir sur la réalisation du projet et de ses objectifs.
 
-Aides aux
-communes
+<sup>2</sup> En cas de non-respect des clauses du contrat, l'aide peut être supprimée. Le contrat prévoit les cas dans lesquels l’aide doit être remboursée ; tel est notamment le cas lors de cessation volontaire des activités dans le canton.
 
-Art. 13 1Pour favoriser la création de zones industrielles, dont la responsabilité
-première appartient aux communes, l'État peut aider les communes à acquérir
-des terrains dans ces zones.
+###### Art. 10[^10] Forme de l'aide
 
-3
+<sup>1</sup> Les aides sont octroyées sous forme de versement de prestations à fonds perdus et de prêts d’industrialisation ; à titre exceptionnel, des prêts pour investissements fixes et des cautionnements peuvent être octroyés.
 
-900.10
-2
+<sup>2</sup> Les prêts d’industrialisation portent sur des investissements d’industrialisation, soit des coûts internes et externes nécessaires à l’acquisition et à l’installation d’un équipement, d’une machine de production ou d’un procédé de fabrication. L’octroi des prêts d’industrialisation est motivé par un besoin de modernisation des outils de production.
 
-Il peut également les soutenir financièrement dans leur obligation
-d’équipement, les modalités de remboursement des aides accordées étant
-définies dans une convention.
-3
+<sup>3</sup> Les prêts pour investissements fixes et les cautionnements portent sur des investissements fixes, tels que terrains ou bâtiments.
 
-En règle générale, la participation de l’État en application de la LADE est
-subsidiaire par rapport aux aides versées en application de la loi fédérale sur la
-politique régionale, du 6 octobre 20064).
+###### Art. 11[^11] Conditions particulières
 
-CHAPITRE 4
-Dispositions finales
-Exécution
+<sup>1</sup> Lorsqu’il accorde une caution ou un prêt, l’État peut exiger des garanties de la part des bénéficiaires de cette aide (engagements personnels, hypothèques ou autres sûretés).
 
-Art. 14 Le département est chargé de l'exécution du présent règlement.
+<sup>2</sup> Pour bénéficier d'un cautionnement, le porteur de projet doit en principe démontrer la nécessité pour lui de combler une lacune de financement ou alléguer une charge financière trop lourde pour lui durant la phase de réalisation du projet. Le cautionnement de l’État ne peut pas dépasser en principe le tiers de l’investissement total. Sa durée est au maximum de dix ans. Le solde est financé par des fonds propres et d’autres crédits bancaires.
 
-Abrogation
+# chapitre 3 Politique immobilière et foncière
 
-Art. 15 Le règlement d’application de la loi sur la promotion de l’économie
-cantonale, du 25 août 19835), est abrogé.
+###### Art. 12 Généralités
 
-Entrée en vigueur
-et publication
+L'État peut procéder à tout type d’opérations immobilières et foncières pour acquérir des terrains et des bâtiments qui seront voués à un usage industriel ou commercial.
 
-Art. 16
+###### Art. 13 Aides aux communes
 
-Le présent règlement entre en vigueur le 1er janvier 2017.
+<sup>1</sup> Pour favoriser la création de zones industrielles, dont la responsabilité première appartient aux communes, l'État peut aider les communes à acquérir des terrains dans ces zones.
 
-2
+<sup>2</sup> Il peut également les soutenir financièrement dans leur obligation d’équipement, les modalités de remboursement des aides accordées étant définies dans une convention.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+<sup>3</sup> En règle générale, la participation de l’État en application de la LADE est subsidiaire par rapport aux aides versées en application de la loi fédérale sur la politique régionale, du 6 octobre 2006[^12].
 
-4)
-5)
+# chapitre 4 Dispositions finales
 
-4
+###### Art. 14 Exécution
 
-1
+Le département est chargé de l'exécution du présent règlement.
 
-RS 901.0
-RLN IX 370
+###### Art. 15 Abrogation
+
+Le règlement d’application de la loi sur la promotion de l’économie cantonale, du 25 août 1983[^13], est abrogé.
+
+###### Art. 16 Entrée en vigueur et publication
+
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2017.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2016 No 51
+[^2]: RSN 900.1
+[^3]: RSN 601.8
+[^4]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^5]: Teneur selon A du 14 mai 2025 (FO 2025 N° 20) avec effet au 1<sup>er</sup> janvier 2026
+[^6]: Teneur selon A du 14 mai 2025 (FO 2025 N° 20) avec effet au 1<sup>er</sup> janvier 2026
+[^7]: Teneur selon A du 14 mai 2025 (FO 2025 N° 20) avec effet au 1<sup>er</sup> janvier 2026
+[^8]: Teneur selon A du 14 mai 2025 (FO 2025 N° 20) avec effet au 1<sup>er</sup> janvier 2026
+[^9]: Teneur selon A du 14 mai 2025 (FO 2025 N° 20) avec effet au 1<sup>er</sup> janvier 2026
+[^10]: Teneur selon A du 14 mai 2025 (FO 2025 N° 20) avec effet au 1<sup>er</sup> janvier 2026
+[^11]: Teneur selon A du 14 mai 2025 (FO 2025 N° 20) avec effet au 1<sup>er</sup> janvier 2026
+[^12]: RS 901.0
+[^13]: RLN IX 370
