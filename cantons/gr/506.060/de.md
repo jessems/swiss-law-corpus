@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/251043/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über die Förderung der
 Krankenpflege und der Betreuung von betagten und
 pflegebedürftigen Personen (Verordnung zum
 Krankenpflegegesetz, VOzKPG)
-Vom 19. Dezember 2017 (Stand 1. Januar 2025)
+Vom 19. Dezember 2017 (Stand 1. Januar 2026)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 19. Dezember 2017
@@ -1213,6 +1213,8 @@ Beschluss
 18.02.2025
 18.02.2025
 18.02.2025
+28.04.2026
+28.04.2026
 
 20
 
@@ -1240,6 +1242,8 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.01.2025
+01.01.2026
+01.01.2026
 
 Element
 Art. 29 Abs. 1, b)
@@ -1263,6 +1267,8 @@ Art. 29c
 Titel 8a.
 Art. 30a
 Art. 30b
+Anhang 1
+Anhang 2
 Anhang 1
 Anhang 2
 
@@ -1290,6 +1296,8 @@ eingefügt
 eingefügt
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2024-001
@@ -1315,6 +1323,8 @@ AGS Fundstelle
 2025-023
 2025-023
 2025-023
+2026-010
+2026-010
 
 506.060
 
@@ -1653,6 +1663,8 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
@@ -1680,6 +1692,7 @@ Beschluss
 31.01.2023
 23.01.2024
 18.02.2025
+28.04.2026
 11.12.2018
 17.12.2019
 15.12.2020
@@ -1687,6 +1700,7 @@ Beschluss
 31.01.2023
 23.01.2024
 18.02.2025
+28.04.2026
 11.12.2018
 
 Inkrafttreten
@@ -1705,6 +1719,7 @@ Inkrafttreten
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
 01.01.2019
 01.01.2020
 01.01.2021
@@ -1712,6 +1727,7 @@ Inkrafttreten
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
 01.01.2019
 
 Änderung
@@ -1723,6 +1739,8 @@ geändert
 geändert
 geändert
 geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1755,6 +1773,7 @@ AGS Fundstelle
 2023-003
 2024-001
 2025-023
+2026-010
 2018-020
 2019-034
 2020-061
@@ -1762,13 +1781,14 @@ AGS Fundstelle
 2023-003
 2024-001
 2025-023
+2026-010
 2018-020
 
 506.060-A1
 
 Anhang 1: Alters- und Pflegeheime und Pflegegruppen
 (Art. 16 Abs. 7)
-(Stand 1. Januar 2025)
+(Stand 1. Januar 2026)
 
 Pension
 
@@ -1815,70 +1835,70 @@ keine
 > 220
 
 Fr./Tag
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
 
 Fr./Tag
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
 
 Fr./Tag
 0.–
-14.30
-42.90
-71.50
-100.10
-128.70
-157.30
-185.90
-214.50
-243.10
-271.70
-300.30
-328.90
+14.40
+43.20
+72.–
+100.80
+129.60
+158.40
+187.20
+216.–
+244.80
+273.60
+302.40
+331.20
 
 Fr./Tag
-187.–
-201.30
-229.90
-258.50
-287.10
-315.70
-344.30
-372.90
-401.50
-430.10
-458.70
-487.30
-515.90
+189.–
+203.40
+232.20
+261.–
+289.80
+318.60
+347.40
+376.20
+405.–
+433.80
+462.60
+491.40
+520.20
 
 1
 
 506.060-A1
 
-Für die Pflege und Betreuung von ausserordentlich pflege- oder betreuungsaufwendigen Bewohnerinnen und Bewohnern können zusätzlich 85.80 Franken pro Stunde anerkannt werden.
+Für die Pflege und Betreuung von ausserordentlich pflege- oder betreuungsaufwendigen Bewohnerinnen und Bewohnern können zusätzlich 86.40 Franken pro Stunde anerkannt werden.
 Zusätzliche Kosten können bis zu einem Aufwand von 7,5 Stunden pro Tag
 abzüglich des Aufwands gemäss der festgelegten Pflegebedarfsstufe anerkannt
 werden.
@@ -1930,38 +1950,38 @@ keine
 > 220
 
 Fr./Tag
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
 
 Fr./Tag
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
 
 Fr./Tag
 0.–
-4.70
+4.80
 23.–
 23.–
 23.–
@@ -1975,19 +1995,19 @@ Fr./Tag
 23.–
 
 Fr./Tag
-187.–
-191.70
-210.–
-210.–
-210.–
-210.–
-210.–
-210.–
-210.–
-210.–
-210.–
-210.–
-210.–
+189.–
+193.80
+212.–
+212.–
+212.–
+212.–
+212.–
+212.–
+212.–
+212.–
+212.–
+212.–
+212.–
 
 506.060-A1
 3. Zu- und Abschläge auf den anerkannten Kosten
@@ -1997,8 +2017,8 @@ inklusive Vorplatz und Nasszelle beziehungsweise eines zusätzlichen Zimmers:
 1 Franken pro m2 und Pflegetag für die 30m2 übersteigende Grundfläche;
 b) individuelle Zuschläge für Komfortleistungen (z.B. nicht krankheits- beziehungsweise behinderungsbedingter Service im Zimmer): 20 Prozent Zuschlag
 auf die ausgewiesenen Vollkosten;
-c) für einen Ferienaufenthalt von weniger als vier Wochen Dauer: 250 Franken
-oder 10 Franken pro Tag.
+c) für einen Ferienaufenthalt von weniger als vier Wochen Dauer: 300 Franken
+oder 20 Franken pro Tag.
 Die individuellen Zuschläge müssen einzeln ausgewiesen und dürfen nicht generell
 pro Pflegebedarfsstufe erhoben werden. Sie sind klar und verständlich in den Verträgen zwischen den Pflegeheimen und den Heimbewohnerinnen und Heimbewohnern festzulegen. Es ist dabei auch auf die finanzielle Situation der Heimbewohnerinnen und Heimbewohner zu achten, da die Infrastruktur- und individuellen Komfortzuschläge nicht über die Ergänzungsleistungs-Beiträge finanziert werden.
 Die Erhebung weiterer Zuschläge ist nicht zulässig.
@@ -2008,7 +2028,7 @@ Auf die anerkannten Kosten müssen mindestens folgende Abschläge vorgenommen
 werden:
 a) für Zweier- und Dreierzimmer: 10 Franken pro Pflegetag;
 b) keine eigene Nasszelle: 10 Franken pro Pflegetag;
-c) bei Abwesenheiten dürfen ab dem ersten Abwesenheitstag lediglich die Pensionskosten abzüglich 15 Franken (maximal Fr. 130.– pro Tag) in Rechnung gestellt werden.
+c) bei Abwesenheiten dürfen ab dem ersten Abwesenheitstag lediglich die Pensionskosten abzüglich 15 Franken (maximal Fr. 131.– pro Tag) in Rechnung gestellt werden.
 
 4. Tages- und Nachtstrukturen der Alters- und Pflegeheime und
 Pflegegruppen
@@ -2033,69 +2053,65 @@ b) Betreuungskosten 100%.
 
 Anhang 2: Dienste der häuslichen Pflege und Betreuung
 (Art. 20 Abs. 3)
-(Stand 1. Januar 2025)
+(Stand 1. Januar 2026)
 
-KLVc-Leistungen3
+1. Anerkannte Kosten der Dienste der häuslichen Pflege und Betreuung
+
+KLVb-Leistungen 2
 (Fr. pro Stunde)
 
-Durchschnitt der
-Pflegeleistungen
+KLVc-Leistungen 3
 (Fr. pro Stunde)
-
-121.40
-
-111.90
-
-99.20
-
-(104.80)
-
-Dienste der häuslichen Pflege und Betreuung ohne kommunalen Leistungsauftrag
-
-103.20
-
-95.10
-
-84.30
-
-Anerkannte Pflegefachpersonen
-
-Mahlzeitendienst
-(Fr. pro Mahlzeit)
-
-KLVb-Leistungen2
-(Fr. pro Stunde)
-
-Dienste der häuslichen Pflege und Betreuung mit kommunalem Leistungsauftrag
-
-Hauswirtschaftliche und
-betreuerische Leistungen
-(Fr. pro Stunde)
-
-KLVa-Leistungen1
-(Fr. pro Stunde)
-
-Pflegeleistungen
 
 Leistungen der Akut- und
 Übergangspflege
 (Fr. pro Stunde)
 
-1. Anerkannte Kosten der Dienste der häuslichen Pflege und Betreuung
+Hauswirtschaftliche und
+betreuerische Leistungen
+(Fr. pro Stunde)
+
+Mahlzeitendienst
+(Fr. pro Mahlzeit)
+
+Dienste der häuslichen Pflege und Betreuung mit kommunalem Leistungsauftrag
+
+118.30
+
+111.80
+
+101.20 (105.90)
 
 100.–
 
-89.10
+91.50
 
 22.90
 
+Dienste der häuslichen Pflege und Betreuung ohne kommunalen Leistungsauftrag
+
+100.60
+
+95.–
+
+86.–
+
 85.–
 
-94.30
+Anerkannte Pflegefachpersonen
+
+Durchschnitt der
+Pflegeleistungen
+(Fr. pro Stunde)
+
+KLVa-Leistungen 1
+(Fr. pro Stunde)
+
+Pflegeleistungen
+
+95.30
 
 90.–
-
-1
 
 Massnahmen der Abklärung, Beratung und Koordination (Art. 7 Abs. 2 lit. a der Verordnung des EDI
 über Leistungen in der obligatorischen Krankenpflegeversicherung [Krankenpflege-Leistungsverordnung, KLV, SR 832.112.31])
@@ -2103,10 +2119,16 @@ Massnahmen der Abklärung, Beratung und Koordination (Art. 7 Abs. 2 lit. a der V
 Massnahmen der Untersuchung und der Behandlung (Art. 7 Abs. 2 lit. b KLV)
 3
 Massnahmen der Grundpflege (Art. 7 Abs. 2 lit. c KLV)
+1
 
 1
 
 506.060-A2
+Für Leistungen im Zusammenhang mit Massnahmen der Grundpflege nach Art. 7 Abs. 2 lit. c
+der Verordnung des Eidgenössischen Departements des Inneren (EDI) über Leistungen in der
+obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV; SR
+832.112.31), bei denen keine Wegzeiten anfallen, werden die anerkannten Kosten bei Diensten mit kommunalem Leistungsauftrag um 14.– Franken pro Stunde und bei Diensten ohne
+kommunalen Leistungsauftrag um 11.90 Franken pro Stunde reduziert.
 
 Pflegeleistungen
 (Fr. pro Stunde)
