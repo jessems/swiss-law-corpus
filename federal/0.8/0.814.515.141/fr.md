@@ -4,14 +4,14 @@ sr: "0.814.515.141"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/809"
 title: "Accord du 14 septembre 2010 entre le Conseil fédéral suisse et le Gouvernement de la Principauté de Liechtenstein concernant la collaboration dans le domaine de la radioprotection (avec annexes)"
 lang: "fr"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/809/20180801/fr/xml/fedlex-data-admin-ch-eli-cc-2010-809-20180801-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/809/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-809-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
 0.814.515.141
 
-RO **2010** 5713
+<sup></sup>RO **2020** 5713
 
 Traduction
 
@@ -21,7 +21,7 @@ Conclu le 14 septembre 2010
 
 Entrée en vigueur le 1<sup>er</sup> décembre 2010
 
-(Etat le 1<sup>er</sup> août 2018)
+(État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse<br>et<br>le Gouvernement de la Principauté de Liechtenstein
 
@@ -49,7 +49,7 @@ Les dispositions légales suisses applicables au Liechtenstein sur la base du pr
 
 <sup>(2)</sup> Les annexes au présent accord sont complétées ou modifiées d’un mutuel accord entre les autorités et services mentionnés aux annexes 2 et 3.
 
-<sup>(3)</sup> Les annexes revues sont publiées dans le Journal officiel national, *Landesg**e**setzblat**t* du Liechtenstein. Les annexes font partie intégrante du présent accord.
+<sup>(3)</sup> Les annexes revues sont publiées dans le Journal officiel national, *Landesgesetzblatt* du Liechtenstein. Les annexes font partie intégrante du présent accord.
 
 <sup>(4)</sup> Les questions en suspens concernant l’interprétation et l’application du présent accord seront réglées par la voie diplomatique.
 
@@ -128,7 +128,7 @@ Annexe 2
 
 # Autorités compétentes dans la Principauté de Liechtenstein selon l’art. 3 de l’accord
 
-(1) Sont compétents dans la Principauté de Liechtenstein pour l’application et la surveillance: l’Office de la santé publique *(Amt für Gesundheit, AG)*, l’Office de l’inspection alimentaire et des affaires vétérinaires *(Amt für Lebensmittelkontrolle und Veterinärwesen, ALKVW)*, l’Office de l’économie nationale *(Amt für Volks**wirtschaft, AVW)*, l’Office de la protection de l’environnement *(Amt für**Umwelt**, AU)* ainsi que l’Office de protection de la population *(Amt für Bevölkerungsschutz, ABS)*.
+(1) Sont compétents dans la Principauté de Liechtenstein pour l’application et la surveillance: l’Office de la santé publique *(Amt für Gesundheit, AG)*, l’Office de l’inspection alimentaire et des affaires vétérinaires *(Amt für Lebensmittelkontrolle und Veterinärwesen, ALKVW)*, l’Office de l’économie nationale *(Amt für Volks**wirtschaft, AVW)*, l’Office de la protection de l’environnement *(Amt für**Umwelt**, AU)**[^2]* ainsi que l’Office de protection de la population *(Amt für Bevölkerungsschutz, ABS)*.
 
 (2) L’AG est compétent pour les autorisations et la surveillance dans le domaine de la médecine et de la recherche, et pour la surveillance des centres de formation.
 
@@ -158,7 +158,7 @@ Annexe 3
 
 L’OFSP intervient dans la Principauté de Liechtenstein pour la surveillance de l’environnement et en cas de rejet de matières radioactives dans l’environnement; il soutient l’AU pour les tâches suivantes:
 
-- – participation du Liechtenstein au réseau automatique de mesure (art. 192 ORaP[^2])
+- – participation du Liechtenstein au réseau automatique de mesure (art. 192 ORaP[^3])
 - – établissement d’un programme de prélèvement d’échantillons et de mesures en collaboration avec l’AU (art. 193, al. 1, ORaP)
 - – organisation des prélèvements d’échantillons et enquête (art. 193, al. 2, ORaP)
 - – interprétation des données (art. 194, al. 1, ORaP)
@@ -206,7 +206,7 @@ L’OFSP et l’ALKVW collaborent de la manière suivante pour la surveillance d
 
 L’OFSP intervient dans le domaine de la radioprotection en médecine, recherche et formation dans la Principauté de Liechtenstein et soutient l’AG dans les tâches suivantes:
 
-- – examen des conditions pour délivrer les autorisations concernant l’utilisation de rayonnements ionisants (art. 31 LRaP[^3])
+- – examen des conditions pour délivrer les autorisations concernant l’utilisation de rayonnements ionisants (art. 31 LRaP[^4])
 - – fixation des conditions et charges éventuelles auxquelles l’autorisation concernant l’utilisation de rayonnements ionisants est liée (art. 32, al. 2, LRaP)
 - – examen des conditions ou expertise en vue de transmettre à un nouveau titulaire l’autorisation existante concernant l’utilisation de rayonnements ionisants (art. 32, al. 3, LRaP)
 - – examen des conditions pour la modification d’une autorisation existante concernant l’utilisation de rayonnements ionisants (art. 33 LRaP)
@@ -216,7 +216,7 @@ L’OFSP intervient dans le domaine de la radioprotection en médecine, recherch
 - – expertises, suivi de projets et activités de conseil dans le domaine de la radioprotection pour la formation, la recherche et la médecine
 - – commande des audits cliniques (art. 41 ORaP)
 - – coordination, préparation et réalisation des audits cliniques (art. 42 et 189 ORaP)
-- – examen des conditions pour la reconnaissance d’une institution visant à dispenser des formations en radioprotection (art. 4 de l’ordonnance sur la formation en radioprotection[^4])
+- – examen des conditions pour la reconnaissance d’une institution visant à dispenser des formations en radioprotection (art. 4 de l’ordonnance sur la formation en radioprotection[^5])
 - – autorisation de type pour les sources de rayonnement (art. 15 ORaP).
 
 ## 8. Collaboration pour les autorisations et la surveillance dans les entreprises industrielles et artisanales
@@ -236,7 +236,7 @@ La Suva intervient dans le domaine de la radioprotection pour les entreprises de
 
 - a)
   La Pharmacie de l’armée intervient dans le domaine de l’approvisionnement en comprimés d’iode de la population de la Principauté de Liechtenstein et soutient l’AG dans les tâches suivantes:
-  - – acquisition de comprimés d’iode (art. 2 et 4 de l’ordonnance sur les comprimés d’iode[^5])
+  - – acquisition de comprimés d’iode (art. 2 et 4 de l’ordonnance sur les comprimés d’iode[^6])
   - – intégration du Liechtenstein dans le concept de contrôle de qualité et dans le concept d’échange, de reprise et d’élimination des comprimés stockés (art. 7 de l’ordonnance sur les comprimés d’iode)
   - – garantie de la mise à disposition des documents nécessaires et soutien de l’AG pour l’information des spécialistes et de la population au sujet de la prévention (art. 9 de l’ordonnance sur les comprimés d’iode).
 - b) L’AG indique à la Pharmacie de l’armée les lieux d’entreposage et les réserves de comprimés stockés conformément à l’art. 5 de l’ordonnance sur les comprimés d’iode.
@@ -255,20 +255,19 @@ Annexe 4
 
 # Règlement des dépenses des autorités et services suisses dans le cadre de l’Accord selon l’art. 5 de ce même accord
 
-Les prestations fournies par l’OFSP qui sont mentionnées dans l’annexe 3 sont rémunérées par un forfait à hauteur de 40 000 francs par année. Si les dépenses occasionnées par ces prestations dépassent nettement le cadre usuel, une rémunération séparée et appropriée pourra être facturée en fonction de ces dépenses, au cas par cas et après accord.
-
-La rémunération des auditeurs qui effectuent les audits est facturée séparément.
+Les prestations fournies par l’OFSP qui sont mentionnées dans l’annexe 3 sont rémunérées par un forfait à hauteur de 40 000 francs par année. De plus, un forfait de 36 400 francs par an sera facturé entre 2026 et 2029 pour le développement et l’utilisation conjointe du Radiation Portal Switzerland. À partir de 2030, des coûts annuels récurrents de 5500 francs seront facturés pour l’utilisation conjointe du Radiation Portal Switzerland, en sus de la rémunération forfaitaire des prestations mentionnées dans l’annexe 3. Si les dépenses occasionnées par ces prestations dépassent nettement le cadre usuel, une rémunération séparée et appropriée pourra être facturée en fonction de ces dépenses, au cas par cas et après accord. La rémunération des auditeurs qui effectuent les audits est facturée séparément.
 
 La Suva est rémunérée par un forfait qui est fixé dans un accord séparé entre l’AVW et la Suva.
 
-Le Centre fédéral de ramassage (déchets à livrer) prélève les émoluments pour l’élimination des déchets radioactifs directement chez celui qui est à l’origine de la mesure selon l’OE-RaP[^6] et le principe de causalité (art. 4 LRaP[^7]).
+Le Centre fédéral de ramassage (déchets à livrer) prélève les émoluments pour l’élimination des déchets radioactifs directement chez celui qui est à l’origine de la mesure selon l’OE-RaP[^7] et le principe de causalité (art. 4 LRaP[^8]).
 
 Les coûts occasionnés par l’approvisionnement de la population de la Principauté de Liechtenstein en comprimés d’iode sont rémunérés sur facture.
 
 [^1]: RS 0.631.112.514
-[^2]: RS 814.501
-[^3]: RS 814.50
-[^4]: RS 814.501.261
-[^5]: RS 814.52
-[^6]: RS 814.56
-[^7]: RS 814.50
+[^2]: Depuis le 1er août 2026: Office de la protection de l’environnement (Amt für Umweltschutz, AUS).
+[^3]: RS 814.501
+[^4]: RS 814.50
+[^5]: RS 814.501.261
+[^6]: RS 814.52
+[^7]: RS 814.56
+[^8]: RS 814.50

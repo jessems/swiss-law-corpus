@@ -4,8 +4,8 @@ sr: "0.814.515.141"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/809"
 title: "Vereinbarung vom 14. September 2010 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein betreffend die Zusammenarbeit im Bereich des Strahlenschutzes (mit Anlagen)"
 lang: "de"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/809/20180801/de/xml/fedlex-data-admin-ch-eli-cc-2010-809-20180801-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/809/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2010-809-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 14. September 2010
 
 In Kraft getreten am 1. Dezember 2010
 
-(Stand am 1. August 2018)
+(Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung des Fürstentums Liechtenstein
 
@@ -128,7 +128,7 @@ Anlage 2
 
 # Zuständige Behörden im Fürstentum Liechtenstein nach Art. 3 der Vereinbarung
 
-(1) Zuständig für den Vollzug und die Aufsicht im Fürstentum Liechtenstein sind das Amt für Gesundheit (AG), das Amt für Lebensmittelkontrolle und Veterinärwesen (ALKVW), das Amt für Volkswirtschaft (AVW), das Amt für Umwelt (AU) sowie das Amt für Bevölkerungsschutz (ABS).
+(1) Zuständig für den Vollzug und die Aufsicht im Fürstentum Liechtenstein sind das Amt für Gesundheit (AG), das Amt für Lebensmittelkontrolle und Veterinärwesen (ALKVW), das Amt für Volkswirtschaft (AVW), das Amt für Umwelt (AU)[^2] sowie das Amt für Bevölkerungsschutz (ABS).
 
 (2) Das AG ist zuständig für die Bewilligungen und die Aufsicht im Bereich von Medizin und Forschung und für die Aufsicht in Ausbildungsstätten.
 
@@ -158,7 +158,7 @@ Anlage 3
 
 Das BAG wird bei der Überwachung der Umwelt und im Falle der Abgabe von radioaktivem Material an die Umwelt im Fürstentum Liechtenstein beigezogen und unterstützt das AU bei folgenden Aufgaben:
 
-- – Einbezug Liechtensteins in das automatische Messnetz (Art. 192 StSV[^2])
+- – Einbezug Liechtensteins in das automatische Messnetz (Art. 192 StSV[^3])
 - – Erstellung eines Probenahme- und Messprogramms in Zusammenarbeit mit dem AU (Art. 193 Abs. 1 StSV)
 - – Organisation der Probenahme und Untersuchung (Art. 193 Abs. 2 StSV)
 - – Interpretation der Daten (Art. 194 Abs. 1 StSV)
@@ -206,7 +206,7 @@ Das BAG und das ALKVW arbeiten bei der Überwachung von Wasser für den menschli
 
 Das BAG wird im Bereich des Strahlenschutzes in der Medizin, Forschung und Lehre im Fürstentum Liechtenstein beigezogen und unterstützt das AG bei folgenden Aufgaben:
 
-- – Prüfung der Voraussetzungen für die Erteilung von Bewilligungen für den Umgang mit ionisierender Strahlung (Art. 31 StSG[^3])
+- – Prüfung der Voraussetzungen für die Erteilung von Bewilligungen für den Umgang mit ionisierender Strahlung (Art. 31 StSG[^4])
 - – Definition von allfälligen Bedingungen und Auflagen zur Erteilung einer Bewilligung für den Umgang mit ionisierender Strahlung (Art. 32 Abs. 2 StSG)
 - – Prüfung der Voraussetzungen oder Expertise zur Übertragung einer bestehenden Bewilligung für den Umgang mit ionisierender Strahlung (Art. 32 Abs. 3 StSG)
 - – Prüfung der Voraussetzungen zur Änderung einer bestehenden Bewilligung für den Umgang mit ionisierender Strahlung (Art. 33 StSG)
@@ -216,7 +216,7 @@ Das BAG wird im Bereich des Strahlenschutzes in der Medizin, Forschung und Lehre
 - – Expertisen, Projektbetreuung und Beratungstätigkeiten im Bereich des Strahlenschutzes in Lehre, Forschung und Medizin
 - – Veranlassung von klinischen Audits (Art. 41 StSV)
 - – Koordination, Vorbereitung und Durchführung von klinischen Audits (Art. 42 und 189 StSV)
-- – Prüfung der Voraussetzungen für die Anerkennung einer Institution zur Durchführung von Strahlenschutzausbildungen (Art. 4 Strahlenschutz-Ausbildungsverordnung[^4])
+- – Prüfung der Voraussetzungen für die Anerkennung einer Institution zur Durchführung von Strahlenschutzausbildungen (Art. 4 Strahlenschutz-Ausbildungsverordnung[^5])
 - – Typenbewilligung von Strahlungsquellen (Art. 15 StSV).
 
 ## 8. Zusammenarbeit bei Bewilligungen und Aufsicht in Industrie- und Gewerbebetrieben
@@ -236,7 +236,7 @@ Die Suva wird im Bereich des Strahlenschutzes in Betrieben im Fürstentum Liecht
 
 - a)
   Die Armeeapotheke wird im Bereich Versorgung der Bevölkerung des Fürstentums Liechtenstein mit Jodtabletten beigezogen und unterstützt das AG bei folgenden Aufgaben:
-  - – Beschaffung von Jodtabletten (Art. 2 und Art. 4 Jodtabletten-Verordnung[^5])
+  - – Beschaffung von Jodtabletten (Art. 2 und Art. 4 Jodtabletten-Verordnung[^6])
   - – Integration von Liechtenstein in das Konzept zur Qualitätssicherung und in das Konzept zum Austausch, Ersatz und Entsorgung der eingelagerten Tabletten (Art. 7 Jodtabletten-Verordnung)
   - – Sicherstellung der Verfügbarkeit von benötigten Unterlagen und Unterstützung des AG bei der Orientierung von Fachleuten und der Bevölkerung über die Jod-Prophylaxe (Art. 9 Jodtabletten-Verordnung).
 - b) Das AG meldet der Armeeapotheke die Lagerorte und den Bestand der eingelagerten Tabletten gemäss Artikel 5 Jodtabletten-Verordnung.
@@ -250,26 +250,24 @@ Die Suva wird im Bereich des Strahlenschutzes in Betrieben im Fürstentum Liecht
 - b)
   Das BAG übernimmt folgende Aufgabe:
   - – Führung des zentralen Dosisregisters für beruflich strahlenexponierte Personen im Fürstentum Liechtenstein (Art. 72 StSV).
-  - [tab]
 
 Anlage 4
 
 # Abgeltung des Aufwands der schweizerischen Behörden und Fachstellen im Rahmen der Vereinbarung nach Art. 5 der Vereinbarung
 
-Die in der Anlage 3 aufgeführten Dienstleistungen des BAG werden pauschal mit 40 000 Franken pro Jahr abgegolten. Sollte der Aufwand dieser Dienstleistungen den üblichen Rahmen deutlich überschreiten, so kann dafür im Einzelfall und nach Absprache eine angemessene separate Abgeltung nach Aufwand in Rechnung gestellt werden.
+Die in der Anlage 3 aufgeführten Dienstleistungen des BAG werden pauschal mit 40 000 Franken pro Jahr abgegolten. Zusätzlich werden in den Jahren 2026 bis 2029 für die Entwicklung und Mitnutzung des Radiation Portals Switzerland pauschal 36 400 Franken pro Jahr verrechnet. Ab dem Jahr 2030 werden für die Mitnutzung des Radiation Portals Switzerland zusätzlich zur pauschalen Abgeltung der in Anlage 3 aufgeführten Dienstleistungen jährlich wiederkehrende Kosten von 5500 Franken verrechnet. Sollte der Aufwand dieser Dienstleistungen den üblichen Rahmen deutlich überschreiten, so kann dafür im Einzelfall und nach Absprache eine angemessene separate Abgeltung nach Aufwand in Rechnung gestellt werden. Die Abgeltung der Auditorinnen und Auditoren, welche die klinischen Audits durchführen, wird separat in Rechnung gestellt.
 
-Die Abgeltung der Auditorinnen und Auditoren, welche die klinischen Audits durchführen, wird separat in Rechnung gestellt.
+Die Entgeltung der Suva erfolgt mittels Pauschalbetrags, welcher in einer separaten Vereinbarung zwischen dem AVW und der Suva festgelegt wird.
 
-Die Entgeltung der Suva erfolgt mittels Pauschalbetrag, welcher in einer separaten Vereinbarung zwischen dem AVW und der Suva festgelegt wird.
-
-Sammelstelle des Bundes (ablieferungspflichtige Abfälle): die Sammelstelle erhebt gemäss Strahlenschutz-Gebührenverordnung[^6] und dem Verursacherprinzip (Art. 4 StSG[^7]) die Gebühren für die Entsorgung der radioaktiven Abfälle direkt beim Verursacher.
+Sammelstelle des Bundes (ablieferungspflichtige Abfälle): die Sammelstelle erhebt gemäss Strahlenschutz-Gebührenverordnung[^7] und dem Verursacherprinzip (Art. 4 StSG[^8]) die Gebühren für die Entsorgung der radioaktiven Abfälle direkt beim Verursacher.
 
 Die im Rahmen der Versorgung der Bevölkerung des Fürstentums Liechtenstein mit Jodtabletten anfallenden Kosten werden nach Rechnung vergütet.
 
 [^1]: SR 0.631.112.514
-[^2]: SR 814.501
-[^3]: SR 814.50
-[^4]: SR 814.501.261
-[^5]: SR 814.52
-[^6]: SR 814.56
-[^7]: SR 814.50
+[^2]: Seit dem 1. Aug. 2026: Amt für Umweltschutz (AUS).
+[^3]: SR 814.501
+[^4]: SR 814.50
+[^5]: SR 814.501.261
+[^6]: SR 814.52
+[^7]: SR 814.56
+[^8]: SR 814.50
