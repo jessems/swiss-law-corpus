@@ -3,758 +3,332 @@ jurisdiction: "NW"
 number: "133.12"
 title: "Vollzugsverordnung über Urnenabstimmungen in kommunalen Angelegenheiten"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/229211/de"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/133.12/versions/1450/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13480"
-format: "pdf"
+format: "lexwork"
 ---
 
 133.12
-Vollzugsverordnung
-über Urnenabstimmungen in kommunalen
-Angelegenheiten *
+
+Vollzugsverordnung<br>über Urnenabstimmungen in kommunalen Angelegenheiten \*
+
 (Urnenabstimmungsverordnung, UAV)
-vom 1. Dezember 2009 (Stand 1. August 2017)
+
+vom 01.12.2009 (Stand 01.01.2026)
 
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 82
-des Gesetzes vom 28. April 1974 über Organisation und Verwaltung der
-Gemeinden (Gemeindegesetz)1),
+
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 82 des Gesetzes vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz)[^1],
+
 beschliesst:
-1 Allgemeine Bestimmungen
-§ 1
 
-Geltungsbereich
+# 1 Allgemeine Bestimmungen
 
-Diese Verordnung gilt für Urnenabstimmungen in kommunalen Angelegenheiten, sowohl innerhalb als auch ausserhalb der Gemeindeversammlung.
-1
+###### § 1 Geltungsbereich
 
-§ 2
+<sup>1</sup> Diese Verordnung gilt für Urnenabstimmungen in kommunalen Angelegenheiten, sowohl innerhalb als auch ausserhalb der Gemeindeversammlung.
 
-Begriff
+###### § 2 Begriff
 
-Abstimmungen im Sinne dieser Verordnung sind sowohl Wahlen als
-auch Entscheide über Sachgeschäfte.
-1
+<sup>1</sup> Abstimmungen im Sinne dieser Verordnung sind sowohl Wahlen als auch Entscheide über Sachgeschäfte.
 
-§ 3
+###### § 3 Unterschriftensammlung
 
-Unterschriftensammlung
+<sup>1</sup> Die Stimmberechtigten können bereits vor der Veröffentlichung der Geschäftsordnung für die Gemeindeversammlung mit der Unterschriftensammlung gemäss Art. 21–29 des Gemeindegesetzes[^2] für die Durchführung einer Urnenabstimmung beginnen.
 
-Die Stimmberechtigten können bereits vor der Veröffentlichung der
-Geschäftsordnung für die Gemeindeversammlung mit der Unterschriftensammlung gemäss Art. 21–29 des Gemeindegesetzes 2) für die
-Durchführung einer Urnenabstimmung beginnen.
-1
+###### § 4 Stimmregister 1. für die politischen Gemeinden
 
-1)
-2)
+<sup>1</sup> Jede politische Gemeinde führt mit dem Stimmregister ein Verzeichnis jener Personen, die in kommunalen Angelegenheiten stimmberechtigt sind und ihren politischen Wohnsitz in der Gemeinde haben. \*
 
-NG 171.1
-NG 171.1
+<sup>2</sup> Eintragungen ins Stimmregister sind jeweils bis spätestens fünf Tage vor dem Wahl- oder Abstimmungstag zulässig, wenn feststeht, dass die Voraussetzungen zur Teilnahme an der Abstimmung erfüllt sind.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Das Stimmregister steht den Stimmberechtigten zur Einsicht offen.
 
-1
+###### § 5 2. für die Schul-, Kirch- und Kapellgemeinden
 
-133.12
-§ 4
+<sup>1</sup> Die politischen Gemeinden stellen den übrigen Gemeinden ihre Stimmregister sowie auf Grund der Einwohnerregister die weiteren erforderlichen Angaben zur Verfügung.
 
-Stimmregister
-1. für die politischen Gemeinden
+<sup>2</sup> Sie können jenen Gemeinden ihre Kosten in Rechnung stellen.
 
-Jede politische Gemeinde führt mit dem Stimmregister ein Verzeichnis
-jener Personen, die in kommunalen Angelegenheiten stimmberechtigt
-sind und ihren politischen Wohnsitz in der Gemeinde haben. *
-1
+###### § 6 Urnen
 
-Eintragungen ins Stimmregister sind jeweils bis spätestens fünf Tage
-vor dem Wahl- oder Abstimmungstag zulässig, wenn feststeht, dass die
-Voraussetzungen zur Teilnahme an der Abstimmung erfüllt sind.
-2
+<sup>1</sup> Für die Abstimmungen sind verschliessbare Urnen zu verwenden.
 
-3
+<sup>2</sup> Einwurföffnung und Verschluss müssen versiegelt oder plombiert werden können.
 
-Das Stimmregister steht den Stimmberechtigten zur Einsicht offen.
+###### § 7 Ermittlung der Abstimmungsergebnisse
 
-§ 5
+<sup>1</sup> Für die Urnen von Nebenlokalen, das kommunale Abstimmungsbüro und die vorgängigen Feststellungen gelten die Art. 25–28 des Einführungsgesetzes zur Bundesgesetzgebung über die politischen Rechte[^3].
 
-2. für die Schul-, Kirch- und Kapellgemeinden
+<sup>2</sup> Die Ermittlung der Abstimmungsergebnisse richtet sich bei Sachvorlagen nach Art. 49 und bei Wahlen sinngemäss nach den Art. 71–73 des Wahl- und Abstimmungsgesetzes (WAG)[^4].
 
-Die politischen Gemeinden stellen den übrigen Gemeinden ihre
-Stimmregister sowie auf Grund der Einwohnerregister die weiteren erforderlichen Angaben zur Verfügung.
-1
+###### § 8 Abstimmungsprotokoll
 
-2
+<sup>1</sup> Das Abstimmungsprotokoll ist nach den Vorgaben von Art. 31 Abs. 1 und 2 des Einführungsgesetzes zur Bundesgesetzgebung über die politischen Rechte[^5] zu erstellen.
 
-Sie können jenen Gemeinden ihre Kosten in Rechnung stellen.
+###### § 9 Veröffentlichung der Abstimmungsergebnisse
 
-§ 6
-1
+<sup>1</sup> Das Abstimmungsbüro beziehungsweise die oder der Vorsitzende der Gemeindeversammlung veröffentlicht unmittelbar nach Beendigung der Auszählung die Abstimmungsergebnisse.
 
-Urnen
+<sup>2</sup> Bei Wahlen ist die Stimmenzahl aller Kandidierenden anzugeben.
 
-Für die Abstimmungen sind verschliessbare Urnen zu verwenden.
+###### § 10 Aufbewahrung der Abstimmungsunterlagen
 
-Einwurföffnung und Verschluss müssen versiegelt oder plombiert werden können.
-2
+<sup>1</sup> Die eingegangenen Abstimmungsunterlagen sind nach der Erstellung des Abstimmungsprotokolls zu verpacken, zuzukleben und mit einer den Inhalt bezeichnenden Aufschrift zu versehen.
 
-§ 7
+<sup>2</sup> Bei mehreren Abstimmungen werden die eingegangenen Stimmzettel getrennt aufbewahrt.
 
-Ermittlung der Abstimmungsergebnisse
+<sup>3</sup> Die Abstimmungsunterlagen sind bis zur Erledigung eingereichter Abstimmungsbeschwerden aufzubewahren.
 
-Für die Urnen von Nebenlokalen, das kommunale Abstimmungsbüro
-und die vorgängigen Feststellungen gelten die Art. 25–28 des Einführungsgesetzes zur Bundesgesetzgebung über die politischen Rechte 3).
-1
+# 2 Urnenabstimmungen ausserhalb der Gemeindeversammlung
 
-Die Ermittlung der Abstimmungsergebnisse richtet sich bei Sachvorlagen nach Art. 49 und bei Wahlen sinngemäss nach den Art. 71–73 des
-Wahl- und Abstimmungsgesetzes (WAG)4).
-2
+## 2.1 Organisation
 
-§ 8
+###### § 11 Abstimmungsbüro, Abstimmungslokal
 
-Abstimmungsprotokoll
+<sup>1</sup> Die Vorschriften über das Abstimmungsbüro und das Abstimmungslokal richten sich nach den Art. 5, 9 und 10 des Einführungsgesetzes zur Bundesgesetzgebung über die politischen Rechte[^6].
 
-Das Abstimmungsprotokoll ist nach den Vorgaben von Art. 31 Abs. 1
-und 2 des Einführungsgesetzes zur Bundesgesetzgebung über die politischen Rechte5) zu erstellen.
-1
+###### § 12 Abstimmungszeit
 
-NG 131.1
-NG 132.2
-5)
-NG 131.1
-3)
-4)
+<sup>1</sup> Am Abstimmungstag sind die Urnen in den Haupt- und Nebenlokalen jeweils von 09.30 Uhr bis 11.00 Uhr geöffnet.
 
-2
+## 2.2 Verfahren
 
-133.12
-§ 9
+###### § 13 Abstimmungsanordnung 1. Inhalt
 
-Veröffentlichung der Abstimmungsergebnisse
+<sup>1</sup> Die Abstimmungsanordnung des administrativen Rates hat zu enthalten:
 
-Das Abstimmungsbüro beziehungsweise die oder der Vorsitzende der
-Gemeindeversammlung veröffentlicht unmittelbar nach Beendigung der
-Auszählung die Abstimmungsergebnisse.
-1
+- 1. den Gegenstand der Abstimmung;
+- 2. die Art des Verfahrens;
+- 3. den Abstimmungstag und die Abstimmungszeit;
+- 4. den Hinweis auf die Auflage der Abstimmungsunterlagen;
+- 5. den letzten Tag für die Einreichung von Wahlvorschlägen;
+- 6. den Tag eines allfälligen zweiten Wahlganges.
 
-2
+###### § 14 2. Veröffentlichung
 
-Bei Wahlen ist die Stimmenzahl aller Kandidierenden anzugeben.
+<sup>1</sup> Die Abstimmungsanordnung ist spätestens wie folgt im Amtsblatt zu veröffentlichen:
 
-§ 10
+- 1. bei Wahlen in der siebten Woche vor dem Abstimmungstag;
+- 2. bei Sachabstimmungen in der dritten Woche vor dem Abstimmungstag.
 
-Aufbewahrung der Abstimmungsunterlagen
+###### § 15 Zustellung des Stimmmaterials
 
-Die eingegangenen Abstimmungsunterlagen sind nach der Erstellung
-des Abstimmungsprotokolls zu verpacken, zuzukleben und mit einer
-den Inhalt bezeichnenden Aufschrift zu versehen.
-1
+<sup>1</sup> Das Stimmmaterial ist den Stimmberechtigten spätestens sieben Tage vor dem Abstimmungstag gemäss Art. 40 WAG[^7] zuzustellen.
 
-Bei mehreren Abstimmungen werden die eingegangenen Stimmzettel
-getrennt aufbewahrt.
-2
+###### § 16 Abstimmungshandlungen
 
-Die Abstimmungsunterlagen sind bis zur Erledigung eingereichter Abstimmungsbeschwerden aufzubewahren.
-3
+<sup>1</sup> Die Eröffnung des Urnenganges darf nicht vor dem festgesetzten Zeitpunkt erfolgen.
 
-2 Urnenabstimmungen ausserhalb der Gemeindeversammlung
-2.1 Organisation
-§ 11
+<sup>2</sup> Im Übrigen richtet sich die Stimmabgabe nach den Art. 16–21 des Einführungsgesetzes zur Bundesgesetzgebung über die politischen Rechte[^8].
 
-Abstimmungsbüro, Abstimmungslokal
+###### § 17 Schliessung der Urne
 
-Die Vorschriften über das Abstimmungsbüro und das Abstimmungslokal richten sich nach den Art. 5, 9 und 10 des Einführungsgesetzes zur
-Bundesgesetzgebung über die politischen Rechte6).
-1
+<sup>1</sup> Die Abstimmungslokale sind zur festgesetzten Zeit zu schliessen.
 
-§ 12
+<sup>2</sup> Die im Abstimmungslokal anwesenden Stimmberechtigten können ihr Stimmrecht noch ausüben.
 
-Abstimmungszeit
+<sup>3</sup> Nach Schluss der Abstimmung dürfen keine Stimmkuverts mehr angenommen werden.
 
-Am Abstimmungstag sind die Urnen in den Haupt- und Nebenlokalen
-jeweils von 09.30 Uhr bis 11.00 Uhr geöffnet.
-1
+## 2.3 Wahlen
 
-6)
+###### § 18 Grundsatz
 
-NG 131.1
+<sup>1</sup> Das Verfahren betreffend Wahlvorschläge, Wahlzettel und Ausübung des Wahlrechts richtet sich nach den Art. 60–70 WAG[^9] mit folgenden Vorbehalten:
 
-3
+- 1. das kommunale Abstimmungsbüro vollzieht alle dem kantonalen Abstimmungsbüro zugewiesenen Aufgaben (Art. 62 Abs. 1, Art. 63, Art. 64 Abs. 1 und Art. 66 Abs. 1 WAG);
+- 2. die öffentliche Auflage der Wahlvorschläge erfolgt auf der Verwaltung der politischen Gemeinde (Art. 65 WAG);
+- 3. \* der administrative Rat vollzieht die dem Regierungsrat zugewiesenen Aufgaben (Art. 68 und Art. 69 Abs. 2 WAG);
+- 4. der zweite Wahlgang erfolgt frühestens zwei Wochen nach dem ersten Wahlgang (Art. 70 Abs. 1 WAG).
 
-133.12
-2.2 Verfahren
-§ 13
+<sup>2</sup> … \*
 
-Abstimmungsanordnung
-1. Inhalt
+###### § 19 Wahlen von Präsidium und Vizepräsidium
 
-Die Abstimmungsanordnung des administrativen Rates hat zu enthalten:
-1.
-den Gegenstand der Abstimmung;
-2.
-die Art des Verfahrens;
-3.
-den Abstimmungstag und die Abstimmungszeit;
-4.
-den Hinweis auf die Auflage der Abstimmungsunterlagen;
-5.
-den letzten Tag für die Einreichung von Wahlvorschlägen;
-6.
-den Tag eines allfälligen zweiten Wahlganges.
-1
+<sup>1</sup> Wenn neben den Mitgliedern einer Behörde gleichzeitig auch das Präsidium oder das Vizepräsidium zu wählen sind:
 
-§ 14
+- a. sind für diese Wahlen jeweils eigene Stimmzettel zu verwenden;
+- b. können Stimmberechtigte einer vorgeschlagenen Person als Präsidentin beziehungsweise Präsident oder als Vizepräsidentin beziehungsweise Vizepräsident die Stimme geben, ohne für sie oder ihn auch als Mitglied zu stimmen.
 
-2. Veröffentlichung
+<sup>2</sup> Das massgebende Stimmenmehr wird für die Mitgliedschaft und das einzelne Amt getrennt nach der Zahl der in Betracht fallenden Stimmen ermittelt. \*
 
-Die Abstimmungsanordnung ist spätestens wie folgt im Amtsblatt zu
-veröffentlichen:
-1.
-bei Wahlen in der siebten Woche vor dem Abstimmungstag;
-2.
-bei Sachabstimmungen in der dritten Woche vor dem Abstimmungstag.
-1
+<sup>3</sup> Als Präsidentin beziehungsweise Präsident oder Vizepräsidentin beziehungsweise Vizepräsident kann nur gewählt erklärt werden, wer zugleich auch als Mitglied der Behörde gewählt ist; wenn diese Voraussetzung nicht erfüllt ist, muss die Wahl neu angeordnet werden.
 
-§ 15
+# 3 Urnenabstimmungen innerhalb der Gemeindeversammlung
 
-Zustellung des Stimmmaterials
+## 3.1 Organisation
 
-Das Stimmmaterial ist den Stimmberechtigten spätestens sieben Tage
-vor dem Abstimmungstag gemäss Art. 40 WAG7) zuzustellen.
-1
+###### § 20 Abstimmungsbüro
 
-§ 16
+<sup>1</sup> Der administrative Rat wählt ein Abstimmungsbüro von mindestens drei Mitgliedern sowie dessen Präsidium.
 
-Abstimmungshandlungen
+###### § 21 Abstimmungslokal
 
-Die Eröffnung des Urnenganges darf nicht vor dem festgesetzten Zeitpunkt erfolgen.
-1
+<sup>1</sup> Die Urnenabstimmung ist innerhalb des Lokals durchzuführen, in welchem die Gemeindeversammlung stattfindet.
 
-Im Übrigen richtet sich die Stimmabgabe nach den Art. 16–21 des Einführungsgesetzes zur Bundesgesetzgebung über die politischen Rechte8).
-2
+<sup>2</sup> Die Urnen sind so aufzustellen, dass jeder stimmberechtigten Person ungehindert die Möglichkeit offen steht, ihre Stimme abzugeben.
 
-§ 17
-1
+###### § 22 Abstimmungszeit
 
-Schliessung der Urne
+<sup>1</sup> Die Abstimmungszeit beschränkt sich auf den Zeitraum, während welchem die Verhandlung der Gemeindeversammlung für die Durchführung der Urnenabstimmung unterbrochen wird.
 
-Die Abstimmungslokale sind zur festgesetzten Zeit zu schliessen.
+<sup>2</sup> Die Verhandlungsleitung hat, bevor sie den Urnengang für beendet erklärt, festzustellen, dass keine Stimmberechtigten mehr ihre Stimme abgeben wollen.
 
-Die im Abstimmungslokal anwesenden Stimmberechtigten können ihr
-Stimmrecht noch ausüben.
-2
+## 3.2 Verfahren
 
-7)
-8)
+###### § 23 Abstimmungsanordnung
 
-4
+<sup>1</sup> Sind Abstimmungen an der Urne durchzuführen, hat der administrative Rat dies bei der erstmaligen Veröffentlichung der Geschäftsordnung für die Gemeindeversammlung hinter jedem einzelnen Geschäft mit dem Zusatz «Urnenabstimmung» öffentlich bekanntzugeben.
 
-NG 132.2
-NG 131.1
+<sup>2</sup> Sofern das Begehren auf Durchführung der Urnenabstimmung gemäss § 3 nach der Veröffentlichung der Geschäftsordnung eingereicht wird, erfolgt die Bekanntmachung an der Gemeindeversammlung bei der Bereinigung der Geschäftsordnung.
 
-133.12
-Nach Schluss der Abstimmung dürfen keine Stimmkuverts mehr angenommen werden.
-3
+###### § 24 Abgabe des Stimmmaterials
 
-2.3 Wahlen
-§ 18
+<sup>1</sup> Das Stimmmaterial wird den Stimmberechtigten in der Regel beim Zutritt zum Versammlungslokal abgegeben. Das Stimmmaterial kann Stimmberechtigten auch noch vor der Eröffnung des Urnenganges abgegeben werden, soweit sie noch nicht darüber verfügen.
 
-Grundsatz
+<sup>2</sup> Das Stimmmaterial besteht aus dem amtlichen Stimmkuvert und dem amtlichen Stimmzettel.
 
-Das Verfahren betreffend Wahlvorschläge, Wahlzettel und Ausübung
-des Wahlrechts richtet sich nach den Art. 60–70 WAG 9) mit folgenden
-Vorbehalten:
-1.
-das kommunale Abstimmungsbüro vollzieht alle dem kantonalen
-Abstimmungsbüro zugewiesenen Aufgaben (Art. 62 Abs. 1, Art.
-63, Art. 64 Abs. 1 und Art. 66 Abs. 1 WAG);
-2.
-die öffentliche Auflage der Wahlvorschläge erfolgt auf der Verwaltung der politischen Gemeinde (Art. 65 WAG);
-3. * der administrative Rat vollzieht die dem Regierungsrat zugewiesenen Aufgaben (Art. 68 und Art. 69 Abs. 2 WAG);
-4.
-der zweite Wahlgang erfolgt frühestens zwei Wochen nach dem
-ersten Wahlgang (Art. 70 Abs. 1 WAG).
-1
+<sup>3</sup> Bestehen über die Stimmberechtigung einer Person Zweifel, hat sich diese auszuweisen.
 
-2
+###### § 25 Stimmabgabe
 
-…*
+<sup>1</sup> Die Stimmabgabe erfolgt persönlich.
 
-§ 19
+<sup>2</sup> Sobald die Verhandlungsleitung den Urnengang als eröffnet erklärt, können die Stimmberechtigten den handschriftlich ausgefüllten Stimmzettel gefaltet oder im unverschlossenen Stimmkuvert in die Urne legen. \*
 
-Wahlen von Präsidium und Vizepräsidium
+<sup>3</sup> Wenn die Verhandlungsleitung den Urnengang für beendet erklärt hat, dürfen keine Stimmkuverts mehr angenommen werden.
 
-Wenn neben den Mitgliedern einer Behörde gleichzeitig auch das Präsidium oder das Vizepräsidium zu wählen sind:
-a.
-sind für diese Wahlen jeweils eigene Stimmzettel zu verwenden;
-b.
-können Stimmberechtigte einer vorgeschlagenen Person als Präsidentin beziehungsweise Präsident oder als Vizepräsidentin beziehungsweise Vizepräsident die Stimme geben, ohne für sie
-oder ihn auch als Mitglied zu stimmen.
-1
+###### § 26 Abstimmungsbüro
 
-Das massgebende Stimmenmehr wird für die Mitgliedschaft und das
-einzelne Amt getrennt nach der Zahl der in Betracht fallenden Stimmen
-ermittelt. *
-2
+<sup>1</sup> Das Abstimmungsbüro hat während des Urnengangs bei den Urnen anwesend zu sein und für eine vorschriftsgemässe Durchführung der Abstimmung zu sorgen.
 
-Als Präsidentin beziehungsweise Präsident oder Vizepräsidentin beziehungsweise Vizepräsident kann nur gewählt erklärt werden, wer zugleich auch als Mitglied der Behörde gewählt ist; wenn diese Voraussetzung nicht erfüllt ist, muss die Wahl neu angeordnet werden.
-3
+## 3.3 Wahlen
 
-9)
+###### § 27 Wahlvorschläge
 
-NG 132.2
+<sup>1</sup> Wahlvorschläge können die an der Gemeindeversammlung teilnehmenden, stimmberechtigten Personen vorbringen.
 
-5
+<sup>2</sup> Hat die Verhandlungsleitung die Wahlumfrage als geschlossen erklärt, können keine weiteren Wahlvorschläge mehr vorgebracht werden.
 
-133.12
-3 Urnenabstimmungen innerhalb der Gemeindeversammlung
-3.1 Organisation
-§ 20
+###### § 28 Kandidatenliste
 
-Abstimmungsbüro
+<sup>1</sup> Die Wahlvorschläge sind für alle sichtbar aufzuschreiben.
 
-Der administrative Rat wählt ein Abstimmungsbüro von mindestens
-drei Mitgliedern sowie dessen Präsidium.
-1
+<sup>2</sup> Werden bei Erneuerungswahlen von Behörden bisherige Mitglieder vorgeschlagen, sind diese in der Reihenfolge ihres Wahlalters an die Spitze der Kandidatenliste zu setzen.
 
-§ 21
+<sup>3</sup> Im Übrigen sind die Wahlvorschläge in der Reihenfolge ihres Eingangs aufzuführen.
 
-Abstimmungslokal
+###### § 29 Ausübung des Wahlrechts 1. Grundsatz
 
-Die Urnenabstimmung ist innerhalb des Lokals durchzuführen, in welchem die Gemeindeversammlung stattfindet.
-1
+<sup>1</sup> Stimmen dürfen nur für Kandidatinnen und Kandidaten auf der Kandidatenliste abgegeben werden.
 
-Die Urnen sind so aufzustellen, dass jeder stimmberechtigten Person
-ungehindert die Möglichkeit offen steht, ihre Stimme abzugeben.
-2
+###### § 30 2. Bereinigung
 
-§ 22
+<sup>1</sup> Die Wahlzettel sind inhaltlich zu bereinigen.
 
-Abstimmungszeit
+<sup>2</sup> Zu diesem Zweck sind zu streichen:
 
-Die Abstimmungszeit beschränkt sich auf den Zeitraum, während welchem die Verhandlung der Gemeindeversammlung für die Durchführung
-der Urnenabstimmung unterbrochen wird.
-1
+- 1. die mehr als einmal aufgeschriebenen Namen der Kandidatinnen und Kandidaten;
+- 2. Namen, die auf keiner Liste aufgeführt sind;
+- 3. unleserliche Namen oder ungenau bezeichnete Kandidatinnen und Kandidaten;
+- 4. auf Wahlzetteln mit mehr Namen als Sitze zu vergeben sind: die letzten überzähligen Namen. Die Streichungen erfolgen von unten nach oben und von rechts nach links.
 
-Die Verhandlungsleitung hat, bevor sie den Urnengang für beendet erklärt, festzustellen, dass keine Stimmberechtigten mehr ihre Stimme abgeben wollen.
-2
+<sup>3</sup> Die Streichungen sind vom Abstimmungsbüro deutlich zu kennzeichnen.
 
-3.2 Verfahren
-§ 23
+###### § 31 3. stille Wahl
 
-Abstimmungsanordnung
+<sup>1</sup> Überschreitet die Gesamtzahl der Kandidatinnen und Kandidaten auf der Kandidatenliste die Zahl der zu besetzenden Sitze nicht, erklärt die Verhandlungsleitung die Vorgeschlagenen ohne Wahlgang als gewählt.
 
-Sind Abstimmungen an der Urne durchzuführen, hat der administrative
-Rat dies bei der erstmaligen Veröffentlichung der Geschäftsordnung für
-die Gemeindeversammlung hinter jedem einzelnen Geschäft mit dem
-Zusatz «Urnenabstimmung» öffentlich bekanntzugeben.
-1
+###### § 32 4. erster und zweiter Wahlgang
 
-Sofern das Begehren auf Durchführung der Urnenabstimmung gemäss
-§ 3 nach der Veröffentlichung der Geschäftsordnung eingereicht wird,
-erfolgt die Bekanntmachung an der Gemeindeversammlung bei der Bereinigung der Geschäftsordnung.
-2
+<sup>1</sup> Das Verfahren richtet sich nach den Art. 69–73 WAG[^10] mit folgenden Vorbehalten:
 
-6
+- 1. wenn durch eine stille Wahl nicht alle Sitze besetzt werden können, kann für die bei der stillen Wahl unbesetzt gebliebenen Sitze für beliebige wahlfähige Personen die Stimme abgegeben werden (Art. 69 Abs. 2 WAG);
+- 2. der zweite Wahlgang erfolgt im Anschluss an den ersten Wahlgang (Art. 70 Abs. 1 WAG);
+- 3. der administrative Rat bereinigt die Kandidatenliste für den zweiten Wahlgang; auf diese hat er alle Vorgeschlagenen zu setzen, die im ersten Wahlgang nicht gewählt worden sind (Art. 70 Abs. 2–4 WAG).
 
-133.12
-§ 24
+# 4 Aufsicht, Rechtspflege
 
-Abgabe des Stimmmaterials
+###### § 33 Aufsicht
 
-Das Stimmmaterial wird den Stimmberechtigten in der Regel beim Zutritt zum Versammlungslokal abgegeben. Das Stimmmaterial kann
-Stimmberechtigten auch noch vor der Eröffnung des Urnenganges abgegeben werden, soweit sie noch nicht darüber verfügen.
-1
+<sup>1</sup> Die Aufsicht über die Durchführung von Urnenabstimmungen obliegt dem Regierungsrat.
 
-Das Stimmmaterial besteht aus dem amtlichen Stimmkuvert und dem
-amtlichen Stimmzettel.
-2
+<sup>2</sup> Wird eine Abstimmung nicht ordnungsgemäss durchgeführt oder wegen Störungen vorzeitig abgebrochen, trifft der Regierungsrat die nötigen Anordnungen.
 
-Bestehen über die Stimmberechtigung einer Person Zweifel, hat sich
-diese auszuweisen.
-3
+<sup>3</sup> Er kann insbesondere die Abstimmung neu ansetzen und einen oder mehrere Sachwalter mit der Vorbereitung, Beaufsichtigung oder Leitung der Abstimmung beauftragen.
 
-§ 25
-1
+###### § 34 Abstimmungsbeschwerde
 
-Stimmabgabe
+<sup>1</sup> In Abstimmungsangelegenheiten kann nach Art. 69 der Kantonsverfassung und den Art. 219–222 des Gemeindegesetzes[^11] Beschwerde beim Regierungsrat erhoben werden. \*
 
-Die Stimmabgabe erfolgt persönlich.
+<sup>2</sup> Mit der Beschwerde können alle Verfahrensmängel bei der Vorbereitung und der Durchführung von Abstimmungen gerügt werden.
 
-Sobald die Verhandlungsleitung den Urnengang als eröffnet erklärt,
-können die Stimmberechtigten den handschriftlich ausgefüllten
-Stimmzettel im unverschlossenen Stimmkuvert in die Urne legen.
-2
+<sup>3</sup> Die Beschwerde hat einen Antrag und eine kurzgefasste Darstellung des beanstandeten Sachverhalts zu enthalten.
 
-Wenn die Verhandlungsleitung den Urnengang für beendet erklärt hat,
-dürfen keine Stimmkuverts mehr angenommen werden.
-3
+###### § 35 Anordnungen vor der Abstimmung
 
-§ 26
+<sup>1</sup> Stellt der Regierungsrat auf Beschwerde hin oder von Amtes wegen Verfahrensmängel bei der Anordnung oder Vorbereitung einer Abstimmung fest, sorgt er nach Möglichkeit vor dem Abstimmungstag für die Behebung der Mängel.
 
-Abstimmungsbüro
+<sup>2</sup> Er kann die angeordnete Abstimmung absagen oder verschieben.
 
-Das Abstimmungsbüro hat während des Urnengangs bei den Urnen
-anwesend zu sein und für eine vorschriftsgemässe Durchführung der
-Abstimmung zu sorgen.
-1
+###### § 36 Berichtigung
 
-3.3 Wahlen
-§ 27
+<sup>1</sup> Unrichtig festgestellte Abstimmungsergebnisse werden im Beschwerdeentscheid richtiggestellt.
 
-Wahlvorschläge
+###### § 37 Aufhebung
 
-Wahlvorschläge können die an der Gemeindeversammlung teilnehmenden, stimmberechtigten Personen vorbringen.
-1
+<sup>1</sup> Die Abstimmung wird durch den Beschwerdeentscheid ganz oder teilweise aufgehoben, wenn Verfahrensmängel festgestellt sind, welche das Abstimmungsergebnis entscheidend verändert haben könnten und deren Auswirkungen sich durch den Beschwerdeentscheid nicht beseitigen lassen.
 
-Hat die Verhandlungsleitung die Wahlumfrage als geschlossen erklärt,
-können keine weiteren Wahlvorschläge mehr vorgebracht werden.
-2
+<sup>2</sup> Bei Aufhebung einer Abstimmung trifft der Regierungsrat die erforderlichen Anordnungen.
 
-§ 28
-1
+# 5 Schlussbestimmungen
 
-Kandidatenliste
+###### § 38 Aufhebung bisherigen Rechts
 
-Die Wahlvorschläge sind für alle sichtbar aufzuschreiben.
+<sup>1</sup> Die Weisungen vom 15. Februar 1982 über die Urnenabstimmungen in den Gemeinden[^12] werden aufgehoben.
 
-Werden bei Erneuerungswahlen von Behörden bisherige Mitglieder
-vorgeschlagen, sind diese in der Reihenfolge ihres Wahlalters an die
-Spitze der Kandidatenliste zu setzen.
-2
+###### § 39 Inkrafttreten
 
-7
-
-133.12
-Im Übrigen sind die Wahlvorschläge in der Reihenfolge ihres Eingangs
-aufzuführen.
-3
-
-§ 29
-
-Ausübung des Wahlrechts
-1. Grundsatz
-
-Stimmen dürfen nur für Kandidatinnen und Kandidaten auf der Kandidatenliste abgegeben werden.
-1
-
-§ 30
-1
-
-2. Bereinigung
-
-Die Wahlzettel sind inhaltlich zu bereinigen.
-
-Zu diesem Zweck sind zu streichen:
-1.
-die mehr als einmal aufgeschriebenen Namen der Kandidatinnen
-und Kandidaten;
-2.
-Namen, die auf keiner Liste aufgeführt sind;
-3.
-unleserliche Namen oder ungenau bezeichnete Kandidatinnen
-und Kandidaten;
-4.
-auf Wahlzetteln mit mehr Namen als Sitze zu vergeben sind: die
-letzten überzähligen Namen. Die Streichungen erfolgen von unten nach oben und von rechts nach links.
-2
-
-Die Streichungen sind vom Abstimmungsbüro deutlich zu kennzeichnen.
-3
-
-§ 31
-
-3. stille Wahl
-
-Überschreitet die Gesamtzahl der Kandidatinnen und Kandidaten auf
-der Kandidatenliste die Zahl der zu besetzenden Sitze nicht, erklärt die
-Verhandlungsleitung die Vorgeschlagenen ohne Wahlgang als gewählt.
-1
-
-§ 32
-
-4. erster und zweiter Wahlgang
-
-Das Verfahren richtet sich nach den Art. 69–73 WAG 10) mit folgenden
-Vorbehalten:
-1.
-wenn durch eine stille Wahl nicht alle Sitze besetzt werden können, kann für die bei der stillen Wahl unbesetzt gebliebenen Sitze
-für beliebige wahlfähige Personen die Stimme abgegeben werden
-(Art. 69 Abs. 2 WAG);
-2.
-der zweite Wahlgang erfolgt im Anschluss an den ersten Wahlgang (Art. 70 Abs. 1 WAG);
-1
-
-10)
-
-8
-
-NG 132.2
-
-133.12
-3.
-
-der administrative Rat bereinigt die Kandidatenliste für den zweiten Wahlgang; auf diese hat er alle Vorgeschlagenen zu setzen,
-die im ersten Wahlgang nicht gewählt worden sind (Art. 70 Abs.
-2–4 WAG).
-
-4 Aufsicht, Rechtspflege
-§ 33
-
-Aufsicht
-
-Die Aufsicht über die Durchführung von Urnenabstimmungen obliegt
-dem Regierungsrat.
-1
-
-Wird eine Abstimmung nicht ordnungsgemäss durchgeführt oder wegen Störungen vorzeitig abgebrochen, trifft der Regierungsrat die nötigen Anordnungen.
-2
-
-Er kann insbesondere die Abstimmung neu ansetzen und einen oder
-mehrere Sachwalter mit der Vorbereitung, Beaufsichtigung oder Leitung
-der Abstimmung beauftragen.
-3
-
-§ 34
-
-Abstimmungsbeschwerde
-
-In Abstimmungsangelegenheiten kann nach Art. 69 der Kantonsverfassung und den Art. 219–222 des Gemeindegesetzes 11) Beschwerde beim
-Regierungsrat erhoben werden. *
-1
-
-Mit der Beschwerde können alle Verfahrensmängel bei der Vorbereitung und der Durchführung von Abstimmungen gerügt werden.
-2
-
-Die Beschwerde hat einen Antrag und eine kurzgefasste Darstellung
-des beanstandeten Sachverhalts zu enthalten.
-3
-
-§ 35
-
-Anordnungen vor der Abstimmung
-
-Stellt der Regierungsrat auf Beschwerde hin oder von Amtes wegen
-Verfahrensmängel bei der Anordnung oder Vorbereitung einer Abstimmung fest, sorgt er nach Möglichkeit vor dem Abstimmungstag für die
-Behebung der Mängel.
-1
-
-2
-
-Er kann die angeordnete Abstimmung absagen oder verschieben.
-
-§ 36
-
-Berichtigung
-
-Unrichtig festgestellte Abstimmungsergebnisse werden im Beschwerdeentscheid richtiggestellt.
-1
-
-11)
-
-NG 171.1
-
-9
-
-133.12
-§ 37
-
-Aufhebung
-
-Die Abstimmung wird durch den Beschwerdeentscheid ganz oder teilweise aufgehoben, wenn Verfahrensmängel festgestellt sind, welche
-das Abstimmungsergebnis entscheidend verändert haben könnten und
-deren Auswirkungen sich durch den Beschwerdeentscheid nicht beseitigen lassen.
-1
-
-Bei Aufhebung einer Abstimmung trifft der Regierungsrat die erforderlichen Anordnungen.
-2
-
-5 Schlussbestimmungen
-§ 38
-
-Aufhebung bisherigen Rechts
-
-Die Weisungen vom 15. Februar 1982 über die Urnenabstimmungen in
-den Gemeinden12) werden aufgehoben.
-1
-
-§ 39
-1
-
-Inkrafttreten
-
-Diese Verordnung tritt auf den 1. Januar 2010 in Kraft.
-
-12)
-
-NG 133.2
-
-10
-
-133.12
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-01.12.2009
-
-01.01.2010
-
-Erlass
-
-Erstfassung
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2010 in Kraft.
 
 A 2009, 2183
 
-03.11.2015
-
-01.01.2016
-
-Erlasstitel
-
-geändert
-
-A 2015, 1771
-
-03.11.2015
-
-01.01.2016
-
-§ 34 Abs. 1
-
-geändert
-
-A 2015, 1771
-
-04.07.2017
-
-01.08.2017
-
-§ 4 Abs. 1
-
-geändert
-
-A 2017, 1264
-
-04.07.2017
-
-01.08.2017
-
-§ 18 Abs. 1, 3.
-
-geändert
-
-A 2017, 1264
-
-04.07.2017
-
-01.08.2017
-
-§ 18 Abs. 2
-
-aufgehoben
-
-A 2017, 1264
-
-04.07.2017
-
-01.08.2017
-
-§ 19 Abs. 2
-
-geändert
-
-A 2017, 1264
-
-11
-
-133.12
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-01.12.2009
-
-01.01.2010
-
-Erstfassung
-
-A 2009, 2183
-
-Erlasstitel
-
-03.11.2015
-
-01.01.2016
-
-geändert
-
-A 2015, 1771
-
-§ 4 Abs. 1
-
-04.07.2017
-
-01.08.2017
-
-geändert
-
-A 2017, 1264
-
-§ 18 Abs. 1, 3.
-
-04.07.2017
-
-01.08.2017
-
-geändert
-
-A 2017, 1264
-
-§ 18 Abs. 2
-
-04.07.2017
-
-01.08.2017
-
-aufgehoben
-
-A 2017, 1264
-
-§ 19 Abs. 2
-
-04.07.2017
-
-01.08.2017
-
-geändert
-
-A 2017, 1264
-
-§ 34 Abs. 1
-
-03.11.2015
-
-01.01.2016
-
-geändert
-
-A 2015, 1771
-
-12
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 01.12.2009 | 01.01.2010 | Erlass | Erstfassung | A 2009, 2183 |
+| 03.11.2015 | 01.01.2016 | Erlasstitel | geändert | A 2015, 1771 |
+| 03.11.2015 | 01.01.2016 | § 34 Abs. 1 | geändert | A 2015, 1771 |
+| 04.07.2017 | 01.08.2017 | § 4 Abs. 1 | geändert | A 2017, 1264 |
+| 04.07.2017 | 01.08.2017 | § 18 Abs. 1, 3. | geändert | A 2017, 1264 |
+| 04.07.2017 | 01.08.2017 | § 18 Abs. 2 | aufgehoben | A 2017, 1264 |
+| 04.07.2017 | 01.08.2017 | § 19 Abs. 2 | geändert | A 2017, 1264 |
+| 02.12.2025 | 01.01.2026 | § 25 Abs. 2 | geändert | 2025-054 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.12.2009 | 01.01.2010 | Erstfassung | A 2009, 2183 |
+| Erlasstitel | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
+| § 4 Abs. 1 | 04.07.2017 | 01.08.2017 | geändert | A 2017, 1264 |
+| § 18 Abs. 1, 3. | 04.07.2017 | 01.08.2017 | geändert | A 2017, 1264 |
+| § 18 Abs. 2 | 04.07.2017 | 01.08.2017 | aufgehoben | A 2017, 1264 |
+| § 19 Abs. 2 | 04.07.2017 | 01.08.2017 | geändert | A 2017, 1264 |
+| § 25 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | 2025-054 |
+| § 34 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
+
+[^1]: NG 171.1
+[^2]: NG 171.1
+[^3]: NG 131.1
+[^4]: NG 132.2
+[^5]: NG 131.1
+[^6]: NG 131.1
+[^7]: NG 132.2
+[^8]: NG 131.1
+[^9]: NG 132.2
+[^10]: NG 132.2
+[^11]: NG 171.1
+[^12]: NG 133.2
