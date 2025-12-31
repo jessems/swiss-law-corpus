@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "548"
 title: "Gesetz über die Erhebung einer Gasttaxe"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/253304/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257090/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3896"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Erhebung einer Gasttaxe (Gasttaxengesetz)
-Vom 29. November 2012 (Stand 1. Januar 2014)
+Vom 29. November 2012 (Stand 1. Januar 2026)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Abs. 1 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -70,7 +70,7 @@ Steuerbetrag
 Die Gasttaxe beträgt pro Logiernacht CHF 3.50.
 2
 Der Regierungsrat wird beauftragt, den Betrag der Gasttaxe periodisch der
-Teuerung anzupassen.
+Teuerung anzupassen.3) *
 § 5
 Erhebungspflichtige
 1
@@ -107,10 +107,11 @@ Ausführungsvorschriften ergeben, entscheidet der Regierungsrat.
 § 9
 Änderung bisherigen Rechts
 1
-Das Gastgewerbegesetz vom 5. Juni 20033) wird wie folgt geändert: ...4)
-
-3) SGS 540
-4) GS 38.135
+Das Gastgewerbegesetz vom 5. Juni 20034) wird wie folgt geändert: ...5)
+3) Vom Regierungsrat am 10. Juni 2025 mit RRB Nr. 2025-847 auf CHF 3.80 pro Person und Nacht erhöht mit Inkrafttreten
+per 1. Januar 2026.
+4) SGS 540
+5) GS 38.135
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -123,12 +124,12 @@ GS 38.0134
 § 10
 Schlussbestimmung
 1
-Gemeinden mit Saison- und Kurbetrieb, die aufgrund von § 25 des Gastgewerbegesetzes vom 5. Juni 20035) von der Möglichkeit Gebrauch gemacht haben, eine lokale Kurtaxe einzuführen, können diese weiter erheben.
+Gemeinden mit Saison- und Kurbetrieb, die aufgrund von § 25 des Gastgewerbegesetzes vom 5. Juni 20036) von der Möglichkeit Gebrauch gemacht haben, eine lokale Kurtaxe einzuführen, können diese weiter erheben.
 2
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes.6)
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes.7)
 
-5) SGS 540
-6) Vom Regierungsrat am 4. Juni 2013 auf den 1. Januar 2014 in Kraft gesetzt.
+6) SGS 540
+7) Vom Regierungsrat am 4. Juni 2013 auf den 1. Januar 2014 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -159,6 +160,26 @@ Erstfassung
 
 GS 38.0134
 
+10.06.2025
+
+01.01.2026
+
+§ 4 Abs. 2
+
+geändert
+
+GS 2025.023
+
+10.06.2025
+
+01.01.2026
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2025.023
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0134
@@ -187,6 +208,26 @@ Erlass
 Erstfassung
 
 GS 38.0134
+
+§ 4 Abs. 2
+
+10.06.2025
+
+01.01.2026
+
+geändert
+
+GS 2025.023
+
+Anhang 1
+
+10.06.2025
+
+01.01.2026
+
+Inhalt geändert
+
+GS 2025.023
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -226,4 +267,7 @@ Datum
 
 GS-Nr.
 
+10.06.2025 2025.023
+
 In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
+01.01.2026 RRB 2025-847, Erhöhung Gasttaxe
