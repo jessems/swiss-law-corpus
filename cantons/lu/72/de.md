@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "72"
 title: "Besoldungsordnung für die Magistratspersonen und den Staatsschreiber oder die Staatsschreiberin"
 lang: "de"
-version: "2024-03-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/72/versions/4178/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/72/versions/4613/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11454"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Besoldungsordnung<br>für die Magistratspersonen und den Staatsschreiber oder di
 
 (BOM)
 
-vom 11.09.1989 (Stand 01.03.2024)
+vom 11.09.1989 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -85,9 +85,9 @@ beschliesst:
 
 <sup>2</sup> Der Anspruch auf Fortzahlung der Besoldung oder die Entschädigung wird um die Höhe allfälliger Sonderleistungen des Kantons gemäss dem Grossratsbeschluss über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers (Magistratenpensionsordnung) vom 31. März 2003[^7] gekürzt. Taggeld- und Rentenleistungen von in- und ausländischen Sozialversicherungen sind von den Anspruchsberechtigten geltend zu machen und fallen an den Kanton. Sie können mit der Besoldung verrechnet werden, sofern sie bereits ausbezahlt worden sind. \*
 
-###### § 6 Sozialzulagen, Dienstaltersgeschenk und Leistungen im Todesfall \*
+###### § 6 Weitere Leistungen \*
 
-<sup>1</sup> Für die Sozialzulagen, das Dienstaltersgeschenk und die Leistungen im Todesfall gelten die Bestimmungen für das Staatspersonal. \*
+<sup>1</sup> Für die Sozialzulagen, das Dienstaltersgeschenk, die überobligatorischen Leistungen bei Berufsunfällen und Berufskrankheiten sowie für die Leistungen im Todesfall gelten die Bestimmungen für das Staatspersonal. \*
 
 ###### § 7 Aufhebung eines Erlasses
 
@@ -131,7 +131,9 @@ K 1989 1734 | G 1989 318
 | § 5c | 18.06.2019 | 01.07.2019 | eingefügt | G 2019-024 |
 | § 5c Abs. 2 | 11.09.2023 | 01.03.2024 | geändert | G 2023-109 |
 | § 6 | 18.06.2019 | 01.07.2019 | Titel geändert | G 2019-024 |
+| § 6 | 01.12.2025 | 01.01.2026 | Titel geändert | G 2025-097 |
 | § 6 Abs. 1 | 18.06.2019 | 01.07.2019 | geändert | G 2019-024 |
+| § 6 Abs. 1 | 01.12.2025 | 01.01.2026 | geändert | G 2025-097 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -166,6 +168,8 @@ K 1989 1734 | G 1989 318
 | 11.09.2023 | 01.03.2024 | § 5a | Titel geändert | G 2023-109 |
 | 11.09.2023 | 01.03.2024 | § 5a Abs. 1 | geändert | G 2023-109 |
 | 11.09.2023 | 01.03.2024 | § 5c Abs. 2 | geändert | G 2023-109 |
+| 01.12.2025 | 01.01.2026 | § 6 | Titel geändert | G 2025-097 |
+| 01.12.2025 | 01.01.2026 | § 6 Abs. 1 | geändert | G 2025-097 |
 
 [^1]: SRL Nr. 50
 [^2]: GR 1989 738
