@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/455"
 title: "Ordonnance du SEFRI du 9 juillet 2021 sur la formation professionnelle initiale dans le champ professionnel «création de bijoux et d’objets» avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/455/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2021-455-20240401-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/455/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-455-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>dans le champ professionnel «création de bijoux <br>et d’objets» avec certificat fédéral de capacité (CFC)
 
-du 9 juillet 2021 (État le 1<sup>er</sup> avril 2024)
+du 9 juillet 2021 (État le 1<sup>er</sup> janvier 2026)
 
 | 50007 | Bijoutière-joaillière CFC / Bijoutier-joaillier CFC Goldschmiedin EFZ / Goldschmied EFZ Orafa AFC / Orafo AFC |
 |---|---|
@@ -166,7 +166,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -198,26 +198,26 @@ Les cours interentreprises comprennent, selon la profession, le nombre ci-après
 |  |  | d. fabrication, réparation et modification <br>de bijoux et d’objets apparentés |  | X |  |  |
 |  |  | e. fabrication, réparation et modification d’objets d’orfèvrerie et d’objets apparentés |  |  | X |  |
 |  |  | f. fabrication, réparation et modification <br>de bijoux et d’objets apparentés sertis de pierres précieuses |  |  |  | X |
-|  |  | [tab] | Durée<br>(jours) | 6 | 7 | 8 |
+|  |  |  | Durée<br>(jours) | 6 | 7 | 8 |
 | 2 | 3 | c. planification et préparation de la fabrication, de la réparation et de la modification <br>de bijoux, d’objets d’orfèvrerie et d’objets apparentés |  | X | X |  |
 |  |  | d. fabrication, réparation et modification <br>de bijoux et d’objets apparentés |  | X |  |  |
 |  |  | e. fabrication, réparation et modification d’objets d’orfèvrerie et d’objets apparentés |  |  | X |  |
-|  |  | [tab] | Durée<br>(jours) | 12 | 8 |  |
+|  |  |  | Durée<br>(jours) | 12 | 8 |  |
 | 3 | 4 | b. conception de bijoux, d’objets d’orfèvrerie <br>et d’objets apparentés |  | X | X | X |
 |  |  | c. planification et préparation de la fabrication, de la réparation et de la modification <br>de bijoux, d’objets d’orfèvrerie et d’objets apparentés |  | X | X | X |
-|  |  | [tab] | Durée<br>(jours) | 4 | 4 | 4 |
+|  |  |  | Durée<br>(jours) | 4 | 4 | 4 |
 | 3 | 5 | c. planification et préparation de la fabrication, de la réparation et de la modification <br>de bijoux, d’objets d’orfèvrerie et d’objets apparentés |  | X | X | X |
 |  |  | d. fabrication, réparation et modification <br>de bijoux et d’objets apparentés |  | X |  |  |
 |  |  | e. fabrication, réparation et modification d’objets d’orfèvrerie et d’objets apparentés |  |  | X |  |
 |  |  | f. fabrication, réparation et modification <br>de bijoux et d’objets apparentés sertis de pierres précieuses |  |  |  | X |
-|  |  | [tab] | Durée<br>(jours) | 16 | 16 | 8 |
+|  |  |  | Durée<br>(jours) | 16 | 16 | 8 |
 | 4 | 6 | b. conception de bijoux, d’objets d’orfèvrerie et d’objets apparentés |  | X | X | X |
 |  |  | c. planification et préparation de la fabrication, de la réparation et de la modification de bijoux, d’objets d’orfèvrerie et d’objets apparentés |  | X | X | X |
-|  |  | [tab] | Durée<br>(jours) | 8 | 8 | 8 |
+|  |  |  | Durée<br>(jours) | 8 | 8 | 8 |
 | 4 | 7 | Mise en application des compétences opérationnelles des domaines de compétences opérationnelles c et d |  | X |  |  |
 |  |  | Mise en application des compétences opérationnelles des domaines de compétences opérationnelles c et e |  |  | X |  |
 |  |  | Mise en application des compétences opérationnelles des domaines de compétences opérationnelles c et f |  |  |  | X |
-|  |  | [tab] | Durée<br>(jours) | 8 | 8 | 8 |
+|  |  |  | Durée<br>(jours) | 8 | 8 | 8 |
 | Total (jours) | 74 | 71 | 60 |  |  |  |
 
 <sup>3</sup> Aucun cours interentreprises ne doit avoir lieu durant le dernier semestre de la formation professionnelle initiale.
@@ -226,7 +226,7 @@ Les cours interentreprises comprennent, selon la profession, le nombre ci-après
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^7] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -249,7 +249,7 @@ Le plan de formation:
 Les personnes ci-après remplissent les exigences posées aux formateurs:
 
 - a. les titulaires d’un CFC de la profession correspondante dans le champ professionnel «création de bijoux et d’objets» justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent ou les titulaires d’un CFC d’une autre profession du même champ professionnel justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
-- b. les titulaires d’un CFC de bijoutier dans l’orientation correspondante selon l’ordonnance du SEFRI du 8 juillet 2009 sur la formation professionnelle initiale de bijoutière / bijoutier avec certificat fédéral de capacité (CFC)<sup>[^8]</sup> justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent ou les titulaires d’un CFC dans une autre orientation de la même profession justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- b. les titulaires d’un CFC de bijoutier dans l’orientation correspondante selon l’ordonnance du SEFRI du 8 juillet 2009 sur la formation professionnelle initiale de bijoutière / bijoutier avec certificat fédéral de capacité (CFC)<sup>[^9]</sup> justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent ou les titulaires d’un CFC dans une autre orientation de la même profession justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - c. les titulaires d’un CFC dans une profession apparentée justifiant des connaissances professionnelles requises propres au champ professionnel «création de bijoux et d’objets» de niveau CFC et d’au moins 4 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - d. les titulaires d’un titre correspondant de la formation professionnelle supérieure justifiant d’au moins 4 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - e. les titulaires d’un diplôme correspondant d’une haute école justifiant d’au moins 4 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent.
@@ -332,7 +332,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3 | Domaine de compétences opérationnelles spécifique à la profession <br>(d, e ou f) | 45 % |
 | 4 | Entretien professionnel | 10 % |
 
-- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^10] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -451,7 +451,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 8 juillet 2009 sur la formation professionnelle initiale de bijoutière / bijoutier avec certificat fédéral de capacité (CFC)[^10] est abrogée.
+L’ordonnance du SEFRI du 8 juillet 2009 sur la formation professionnelle initiale de bijoutière / bijoutier avec certificat fédéral de capacité (CFC)[^12] est abrogée.
 
 ###### Art. 26 Dispositions transitoires et première application de dispositions particulières
 
@@ -470,8 +470,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2022
 [^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^4]: RS 822.115
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^6]: RS 412.101.241
-[^7]: Le plan de formation du 9 juillet 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^8]: RO 2009 4779, 2012 445, 2015 551, 2017 7331
-[^9]: RS 412.101.241
-[^10]: [RO 2009 4779; 2012 445; 2015 551; 2017 7331 ch. I 77 et II 77]
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: Le plan de formation du 9 juillet 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^9]: RO 2009 4779, 2012 445, 2015 551, 2017 7331
+[^10]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^11]: RS 412.101.241
+[^12]: [RO 2009 4779; 2012 445; 2015 551; 2017 7331 ch. I 77 et II 77]
