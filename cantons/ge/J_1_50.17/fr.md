@@ -3,243 +3,137 @@ jurisdiction: "GE"
 number: "J 1 50.17"
 title: "Contrat-type de travail avec salaires minimaux impératifs pour le secteur du commerce de détail"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249920/fr"
+version: "2026-01-01"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_j1_50p17.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31920"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE J 1 50.17: Contrat-type de travail avec salaires minimaux impératifs pour le secteur du ...
+**Dernières modifications au 1<sup>er</sup> janvier 2026**
 
-Source SILGENEVE PUBLIC
+Contrat-type de travail avec salaires minimaux impératifs pour le secteur du commerce de détail<br>(CTT-CD)
 
-Dernières modifications au 1er janvier 2025
+du 13 juin 2017[^1]
 
-Contrat-type de travail avec
-salaires minimaux impératifs
-pour le secteur du commerce de
-détail
-(CTT-CD)
-
-J 1 50.17
-
-du 13 juin 2017(a)
-(Entrée en vigueur : 1er juillet 2017)
+(Entrée en vigueur : 1<sup>er</sup> juillet 2017)
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
-vu les articles 359 à 360f du code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre
-des relations collectives de travail, du 29 avril 1999,
+
+vu les articles 359 à 360f du code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999,
+
 édicte le présent contrat-type de travail :
 
-Chapitre I
+# Chapitre I Dispositions générales
 
-Dispositions générales
+###### Art. 1 Champ d’application
 
-Art. 1
+*Employeurs*
 
-Champ d’application
-Employeurs
-1 Le présent contrat-type de travail s’applique à toutes les entreprises du commerce de détail du canton de
-Genève, à l'exclusion des commerces suivants :
-– la vente par correspondance;
-– la réparation d'articles personnels et domestiques, à savoir :
-– la réparation de vélos,
-– la réparation et la retouche d'articles d'habillement,
-– la réparation d'articles optiques et photographiques non professionnels,
-– la copie de clés,
-– la réparation de téléphones portables,
-– l'accordage de pianos,
-– les services « minute », y compris d'impression sur des articles en textile,
-– l'entretien et la réparation d'appareils ménagers non électriques.(1)
-Employés
-2 Le présent contrat-type de travail s'applique :
-– au personnel de vente fixe à plein temps;
-– au personnel de vente fixe à temps partiel;
-– au personnel de vente au bénéfice d'un contrat de durée déterminée;
-– au personnel de vente dont les services ont été loués;(2)
-– aux apprentis.
-On entend par personnel de vente les employés qui exercent leur activité principale de vente ou de préparation
-sur la surface de vente, y compris les zones de stock.
-3 Le contrat-type de travail ne s'applique ni aux pharmaciens diplômés, ni aux préparateurs en pharmacie.
-Conflits de normes
-4 Les employeurs soumis à une convention collective de travail de la branche (CCT d'entreprises notamment)
-continuent d'appliquer cette dernière. Ils ne peuvent toutefois pas déroger aux salaires minimaux prescrits à
-l'article 2 du présent contrat-type de travail en défaveur du travailleur.(2)
-5 Le présent contrat-type de travail ne s'applique pas aux travailleurs soumis à une convention collective de
-travail étendue, sous réserve de la convention collective de la branche du travail temporaire.(2)
-Art. 1A(1) Dérogations
-1 Les dispositions auxquelles il ne peut être dérogé que par écrit en défaveur du travailleur sont imprimées en
-italiques.
-Source SILGENEVE PUBLIC, 1
+<sup>1</sup> Le présent contrat-type de travail s’applique à toutes les entreprises du commerce de détail du canton de Genève, à l'exclusion des commerces suivants :
 
-rsGE J 1 50.17: Contrat-type de travail avec salaires minimaux impératifs pour le secteur du ...
-2 Sont réservées les dispositions impératives du droit fédéral et cantonal.
+- la vente par correspondance;
+- la réparation d'articles personnels et domestiques, à savoir :
+  - la réparation de vélos,
+  - la réparation et la retouche d'articles d'habillement,
+  - la réparation d'articles optiques et photographiques non professionnels,
+  - la copie de clés,
+  - la réparation de téléphones portables,
+  - l'accordage de pianos,
+  - les services « minute », y compris d'impression sur des articles en textile,
+  - l'entretien et la réparation d'appareils ménagers non électriques.[^2]
 
-Chapitre II
+*Employés*
 
-Obligations de l’employeur
+<sup>2</sup> Le présent contrat-type de travail s'applique :
 
-Art. 2
-Salaires (art. 322 et 360a CO)
-1 Les salaires minimaux bruts sont les suivants :
-Catégories salariales
-fr. x 12
-fr. x 13
+- au personnel de vente fixe à plein temps;
+- au personnel de vente fixe à temps partiel;
+- au personnel de vente au bénéfice d'un contrat de durée déterminée;
+- au personnel de vente dont les services ont été loués;[^3]
+- aux apprentis.
 
-fr./h.
+On entend par personnel de vente les employés qui exercent leur activité principale de vente ou de préparation sur la surface de vente, y compris les zones de stock.
 
-Personnel qualifié porteur
-d'un CFC ou d'un titre
-équivalent (durée de
-formation équivalente)
+<sup>3</sup> Le contrat-type de travail ne s'applique ni aux pharmaciens diplômés, ni aux préparateurs en pharmacie.
 
-4 557,28
+*Conflits de normes*
 
-4 206,72
+<sup>4</sup> Les employeurs soumis à une convention collective de travail de la branche (CCT d'entreprises notamment) continuent d'appliquer cette dernière. Ils ne peuvent toutefois pas déroger aux salaires minimaux prescrits à l'article 2 du présent contrat-type de travail en défaveur du travailleur.[^3]
 
-25,04
+<sup>5</sup> Le présent contrat-type de travail ne s'applique pas aux travailleurs soumis à une convention collective de travail étendue, sous réserve de la convention collective de la branche du travail temporaire.[^3]
 
-Personnel qualifié porteur
-d'une AFP, d'un titre
-équivalent (durée de
-formation équivalente) ou
-avec 4 ans d'expérience
-professionnelle
+###### Art. 1A[^2] Dérogations
 
-4 506,32
+<sup>1</sup> Les dispositions auxquelles il ne peut être dérogé que par écrit en défaveur du travailleur sont imprimées en italiques.
 
-4 159,68
+<sup>2</sup> Sont réservées les dispositions impératives du droit fédéral et cantonal.
 
-24,76
+# Chapitre II Obligations de l’employeur
 
-Personnel sans qualification
-ou avec une expérience
-professionnelle inférieure à
-4 ans
+###### Art. 2 Salaires (art. 322 et 360a CO)
 
-4 455,36
+<sup>1</sup> Les salaires minimaux bruts sont les suivants :
 
-4 112,64
+| **Catégories salariales** | **fr. x 12** | **fr. x 13** | **fr./h.** |
+|---|---|---|---|
+| Personnel qualifié porteur d'un CFC ou d'un titre équivalent (durée de formation équivalente) | 4 577,30 | 4 225,20 | 25,15 |
+| Personnel qualifié porteur d'une AFP, d'un titre équivalent (durée de formation équivalente) ou avec 4 ans d'expérience professionnelle | 4 526,34 | 4 178,16 | 24,87 |
+| Personnel sans qualification ou avec une expérience professionnelle inférieure à 4 ans | 4 475,38 | 4 131,12 | 24,59 |
+| Apprenti 1<sup>re</sup> année CFC/AFP | 854,30 | 788,58 |  |
+| Apprenti 2<sup>e</sup> année CFC/AFP | 1 068,85 | 986,63 |  |
+| Apprenti 3<sup>e</sup> année CFC | 1 282,45 | 1 183,80<sup>[^4]</sup> |  |
 
-24,48
+<sup>2</sup> Les salaires minimaux mensualisés sont calculés pour une durée hebdomadaire de travail de 42 heures; ils comprennent les gratifications, primes et commissions prévues contractuellement.[^5]
 
-Apprenti 1re année CFC/AFP
+<sup>3</sup> Les salaires minimaux bruts ont un caractère impératif au sens de l'article 360a du code des obligations pour une durée prorogée de 3 ans, soit jusqu'au 31 décembre 2026.[^6]
 
-854,30
+###### Art. 2A[^7] Travail dominical exceptionnel
 
-788,58
+En cas de dérogation accordée par l'autorité compétente pour une ouverture dominicale exceptionnelle en application de la loi sur les heures d'ouverture des magasins, du 15 novembre 1968, l'employeur qui occupe du personnel de manière exceptionnelle le dimanche doit accorder au travailleur soit son salaire majoré de 100%, soit un congé compensatoire majoré de 100% des heures travaillées. Il doit, au préalable, obtenir le consentement du travailleur.
 
-Apprenti 2e année CFC/AFP
+###### Art. 3[^2] Durée du travail
 
-1 068,85
+La durée hebdomadaire de travail est répartie sur 5 jours au maximum. Sont réservées les exceptions prévues pour les commerces soumis à une obligation légale de service de garde, pour l'accomplissement de ce service.
 
-986,63
+###### Art. 3A[^2] Maladie
 
-Apprenti 3e année CFC
+*Le travailleur est assuré pour la perte de gain en cas de maladie. La couverture est de 80% du salaire pendant 720 jours dans une période de 900 jours. Les primes sont payées paritairement chaque mois, sauf accord écrit mettant la totalité des primes à la charge de l’employeur.*
 
-1 282,45
+# Chapitre III Autorités
 
-1 183,80(7)
+###### Art. 4[^3] Surveillance
 
-2 Les salaires minimaux mensualisés sont calculés pour une durée hebdomadaire de travail de 42 heures; ils
+<sup>1</sup> L'office cantonal de l'inspection et des relations du travail ainsi que l'inspection paritaire des entreprises instituée à l'article 2A de la loi sur l'inspection et les relations du travail, du 12 mars 2004, sont les organes de surveillance.
 
-comprennent les gratifications, primes et commissions prévues contractuellement. (4)
-3 Les salaires minimaux bruts ont un caractère impératif au sens de l'article 360a du code des obligations pour
-une durée prorogée de 3 ans, soit jusqu'au 31 décembre 2026.(5)
-Art. 2A(6) Travail dominical exceptionnel
-En cas de dérogation accordée par l'autorité compétente pour une ouverture dominicale exceptionnelle en
-application de la loi sur les heures d'ouverture des magasins, du 15 novembre 1968, l'employeur qui occupe du
-personnel de manière exceptionnelle le dimanche doit accorder au travailleur soit son salaire majoré de 100%,
-soit un congé compensatoire majoré de 100% des heures travaillées. Il doit, au préalable, obtenir le
-consentement du travailleur.
-Art. 3(1)
-Durée du travail
-La durée hebdomadaire de travail est répartie sur 5 jours au maximum. Sont réservées les exceptions prévues
-pour les commerces soumis à une obligation légale de service de garde, pour l'accomplissement de ce service.
-Art. 3A(1) Maladie
-Le travailleur est assuré pour la perte de gain en cas de maladie. La couverture est de 80% du salaire pendant
-720 jours dans une période de 900 jours. Les primes sont payées paritairement chaque mois, sauf accord écrit
-mettant la totalité des primes à la charge de l’employeur.
+<sup>2</sup> Ils sont chargés notamment de contrôler le respect des salaires minimaux, les conditions de travail des jeunes gens et des personnes en formation ainsi que la sécurité des installations.
 
-Chapitre III
+###### Art. 5 Juridiction
 
-Autorités
+Le Tribunal des prud'hommes est compétent pour statuer sur les différends individuels se rapportant au présent contrat-type de travail.
 
-Art. 4(2)
-Surveillance
-1 L'office cantonal de l'inspection et des relations du travail ainsi que l'inspection paritaire des entreprises
-instituée à l'article 2A de la loi sur l'inspection et les relations du travail, du 12 mars 2004, sont les organes de
-surveillance.
-2 Ils sont chargés notamment de contrôler le respect des salaires minimaux, les conditions de travail des jeunes
-gens et des personnes en formation ainsi que la sécurité des installations.
-Art. 5
-Juridiction
-Le Tribunal des prud'hommes est compétent pour statuer sur les différends individuels se rapportant au présent
-contrat-type de travail.
-Source SILGENEVE PUBLIC, 2
+# Chapitre IV Disposition finale
 
-rsGE J 1 50.17: Contrat-type de travail avec salaires minimaux impératifs pour le secteur du ...
+###### Art. 6 Entrée en vigueur
 
-Chapitre IV
+Le présent contrat-type de travail entre en vigueur le 1<sup>er</sup> juillet 2017.
 
-Disposition finale
-
-Art. 6
-Entrée en vigueur
-Le présent contrat-type de travail entre en vigueur le 1er juillet 2017.
 Certifié conforme
-Le président de la Chambre :
-Laurent MOUTINOT
 
-RSG
+Le président de la Chambre :<br>Laurent MOUTINOT
 
-Intitulé
+# Tableau des modifications
 
-J 1 50.17 CTT avec salaires minimaux
-impératifs pour le secteur du
-commerce de détail
-a. contrat-type édicté par la Chambre des
-relations collectives de travail
-Modifications et commentaires :
-1. n. : 1A, 3A; n.t. : 1/1, 2/1, 2/3, 3
-b. confirmation de l’indexation de 1,7% des
-salaires, entrée en vigueur le 1er janvier
-2019 (ad 2/1) (Arrêt TF 4C_1/2019)
-2. n.t. : 1/2 4e tiret, 1/4, 1/5, 2/1, 2/3, 4
-3. n.t. : 2/1, 2/2
-4. n.t. : 2/1, 2/2
-5. n.t. : 2/1, 2/3
-6. n. : 2A
-7. n.t. : 2/1
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| J 1 50.17 CTT avec salaires minimaux impératifs pour le secteur du commerce de détail | 13.06.2017 | 01.07.2017 |
 
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-13.06.2017
-
-01.07.2017
-
-14.12.2018
-06.05.2019
-
-01.01.2019
-06.05.2019
-
-15.12.2020
-17.12.2021
-15.12.2022
-14.11.2023
-11.10.2024
-18.11.2024
-
-01.01.2021
-01.01.2022
-01.01.2023
-01.01.2024
-01.11.2024
-01.01.2025
-
-Source SILGENEVE PUBLIC, 3
+[^1]: contrat-type édicté par la Chambre des relations collectives de travail
+[^2]: *n.* : 1A, 3A; *n.t.* : 1/1, 2/1, 2/3, 3 (adopté 14.12.2018, en vigueur 01.01.2019)
+[^3]: *n.t.* : 1/2 4<sup>e</sup> tiret, 1/4, 1/5, 2/1, 2/3, 4 (adopté 15.12.2020, en vigueur 01.01.2021)
+[^4]: *n.t.* : 2/1 (adopté 10.12.2025, en vigueur 01.01.2026)
+[^5]: *n.t.* : 2/1, 2/2 (adopté 15.12.2022, en vigueur 01.01.2023)
+[^6]: *n.t.* : 2/1, 2/3 (adopté 14.11.2023, en vigueur 01.01.2024)
+[^7]: *n.* : 2A (adopté 11.10.2024, en vigueur 01.11.2024)
+[^8]: confirmation de l’indexation de 1,7% des salaires, entrée en vigueur le 1<sup>er</sup> janvier 2019 (ad 2/1) (Arrêt TF 4C_1/2019) (adopté 06.05.2019, en vigueur 06.05.2019)
+[^9]: *n.t.* : 2/1, 2/2 (adopté 17.12.2021, en vigueur 01.01.2022)
+[^10]: *n.t.* : 2/1 (adopté 18.11.2024, en vigueur 01.01.2025)
