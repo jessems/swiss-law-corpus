@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.7"
 title: "Direktionsverordnung über die Berechtigungen der Wirtschafts-, Energie- und Umweltdirektion für die zentralen Personendatensammlungen"
 lang: "de"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/253892/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257001/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33867"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Berechtigungen der Wirtschafts-, Energie- und Umweltdirektion
 für die zentralen Personendatensammlungen (PDS DV WEU)
-vom 07.03.2022 (Stand 01.10.2022)
+vom 07.03.2022 (Stand 01.01.2026)
 
 Die Wirtschafts-, Energie- und Umweltdirektion des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1) und Artikel 18 Absatz 1 der Verordnung vom 20. Januar 2021 über die Gemeinderegistersysteme-Plattform (GERES V)2),
@@ -78,22 +78,27 @@ Der Wirtschafts-, Energie- und Umweltdirektor: Ammann
 Beschluss
 07.03.2022
 16.09.2022
+25.11.2025
 
 Inkrafttreten
 01.03.2022
 01.10.2022
+01.01.2026
 
 Element
 Erlass
+Anhang 1
 Anhang 1
 
 Änderung
 Erstfassung
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 22-024
 22-083
+25-138
 
 152.053.7
 
@@ -103,35 +108,41 @@ BAG-Fundstelle
 Element
 Erlass
 Anhang 1
+Anhang 1
 
 Beschluss
 07.03.2022
 16.09.2022
+25.11.2025
 
 Inkrafttreten
 01.03.2022
 01.10.2022
+01.01.2026
 
 Änderung
 Erstfassung
+Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
 22-024
 22-083
+25-138
 
 1
 Anhang 1 zu Artikel 2 Absatz 2 PDS DV WEU
 
 152.053.7-A1
 
-(Stand 01.10.2022)
+(Stand 01.01.2026)
 
 1 Amt für Arbeitslosenversicherung
 1.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Abteilungsleitung und Stellvertretung
-1.1.1 Abteilung RAV (Empfänge)
+1.1.1 Abteilung Recht und Dienste (Empfänge)
 Zweck: Prüfung, ob Stellensuchende im Kanton Wohnsitz haben (Art. 85 AVIG3)
-1.1.2 Abteilung Arbeitslosenkasse (ALK) (Mitarbeiterinnen und Mitarbeitern Arbeitslosenentschädigung, Insolvenzentschädigung und Finanzen)
+1.1.2 Abteilung Arbeitslosenkasse (Mitarbeiterinnen und
+Mitarbeitern Arbeitslosenentschädigung, Insolvenzentschädigung und Finanzen)
 Zweck: Betrieb einer öffentlichen Arbeitslosenkasse gemäss Artikel 77ff AVIG und der damit verbundenen
 Vollzugsaufgaben
 
@@ -532,9 +543,11 @@ Produktion (Ziff. 3.1.2) des LANAT
 Datum Version
 28.02.2022
 01.10.2022
+01.01.2026
 Datum Stellungnahme
 02.03.2022
 09.09.2022
+21.11.2025
 X
 
 Stellungnahmen der Datenschutzaufsichtsstelle:
