@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.20"
 title: "Loi sur le Conservatoire de musique neuchâtelois"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/224925/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258715/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10323"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur le Conservatoire de musique neuchâtelois (LCMN)1)
 
 Etat au
-1er janvier 2011
+1er janvier 2026
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 10 mai 2006,
@@ -43,9 +43,9 @@ assimilé à un service de l'Etat, sous réserve des spécificités prévues ci-
 
 Entité administrative unique, il dispense son enseignement principalement à
 Neuchâtel et à la Chaux-de-Fonds.
-Il peut organiser des cours et ouvrir des classes en d’autres lieux du canton.
-
 3
+
+Il peut organiser des cours et ouvrir des classes en d’autres lieux du canton.
 
 But
 
@@ -72,10 +72,10 @@ Département
 
 Art. 5 1Le département désigné par le Conseil d’Etat contrôle la bonne marche
 du Conservatoire de musique neuchâtelois.
-Il prend toute disposition utile qui n’est pas expressément réservée au Conseil
-d’Etat.
 2
 
+Il prend toute disposition utile qui n’est pas expressément réservée au Conseil
+d’Etat.
 Commission du
 Conservatoire de
 musique
@@ -99,19 +99,19 @@ La commission comprend sept membres.
 
 Font en outre partie de la commission, avec voix consultative, un représentant
 du corps enseignant et un représentant des élèves.
-Cette commission assiste les organes de l’Etat dans tout ce qui se rapporte au
-Conservatoire.
 4
 
+Cette commission assiste les organes de l’Etat dans tout ce qui se rapporte au
+Conservatoire.
 Compétences de
 la commission
 
 Art. 7 1La commission est consultée sur les questions essentielles concernant
 l’enseignement donné au sein du Conservatoire de musique neuchâtelois.
-Elle suit la bonne marche de l’établissement et examine les rapports qui lui sont
-soumis par la direction.
 2
 
+Elle suit la bonne marche de l’établissement et examine les rapports qui lui sont
+soumis par la direction.
 3
 
 Elle donne son préavis en matière de plans de développement de
@@ -126,10 +126,11 @@ publique, du 28 juin 19952)
 
 Il assume la responsabilité pédagogique, artistique et administrative de
 l’établissement. Il est assisté par un administrateur.
+3
+
 Le département peut désigner des chargés de mission lorsque le besoin s’en
 fait sentir. Ces derniers assistent le directeur dans les domaines qui leur sont
 confiés.
-3
 
 III. Personnel enseignant et personnel administratif
 Personnel
@@ -146,11 +147,11 @@ enseignants du Conservatoire en particulier.
 
 Les chargés de cours et les remplaçants des professeurs sont engagés par la
 direction.
+4
+
 Les enseignants se réunissent en conférence à l’initiative de la direction ou à
 la demande de cinq d’entre eux adressée à la direction. Cette conférence est
 consultée sur la marche de l’établissement chaque fois que cela est nécessaire.
-4
-
 Personnel
 administratif
 
@@ -189,9 +190,9 @@ VI. Procédure et voies de recours
 Procédure et voies
 de recours
 
-Art. 153) 1Les dispositions de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19794), sont applicables aux décisions prises
-en application de la présente loi.
+Art. 153) 1Les dispositions de la loi sur la procédure administrative (LPA), du 18
+mars 20254), sont applicables aux décisions prises en application de la présente
+loi.
 2
 
 Les décisions de la direction peuvent faire l'objet d'un recours au département,
@@ -241,12 +242,11 @@ Art. 19
 
 La présente loi entre en vigueur le 1er janvier 2007.
 
-Le Conseil d’État pourvoit s’il y a lieu à sa promulgation et à son exécution.
-
 2
 
-3)
+Le Conseil d’État pourvoit s’il y a lieu à sa promulgation et à son exécution.
 
+3)
 4)
 5)
 
