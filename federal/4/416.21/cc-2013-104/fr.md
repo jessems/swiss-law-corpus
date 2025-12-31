@@ -4,8 +4,8 @@ sr: "416.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/104"
 title: "Ordonnance du 30 janvier 2013 concernant l'attribution de bourses à des étudiants et artistes étrangers en Suisse"
 lang: "fr"
-version: "2018-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/104/20180901/fr/xml/fedlex-data-admin-ch-eli-cc-2013-104-20180901-fr-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/104/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-104-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>concernant l’attribution de bourses à des étudiants et artistes étrangers en Suisse
 
-du 30 janvier 2013 (État le 1<sup>er</sup> septembre 2018)
+du 30 janvier 2013 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -77,9 +77,12 @@ Les bourses octroyées peuvent être renouvelées. La durée de renouvellement e
 
 Les montants mensuels de base s’élèvent à:
 
-- a. 1920 francs, pour les personnes qui préparent un doctorat en Suisse (art. 3, al. 2, let. a, ch. 1) ou qui effectuent un stage de recherche en Suisse (art. 3, al. 2, let. a, ch. 2);
+- a.[^2]
+  2450 francs pour les personnes:
+  - 1. qui préparent un doctorat en Suisse (art. 3, al. 2, let. a, ch. 1), ou
+  - 2. qui effectuent un stage de recherche en Suisse (art. 3, al. 2, let. a, ch. 2);
 - b. 3500 francs, pour les personnes titulaires d’un doctorat (art. 3, al. 2, let. b);
-- c. 1920 francs, pour les artistes (art. 3, al. 3).
+- c.[^3] 2450 francs pour les artistes (art. 3, al. 3).
 
 ###### Art. 8 Nature et montant des allocations
 
@@ -87,10 +90,10 @@ Les montants mensuels de base s’élèvent à:
 
 Le DEFR octroie aux boursiers les allocations suivantes:
 
-- a. aide au logement unique de 300 francs;
+- a.[^4] aide au logement unique de 600 francs;
 - b. primes d’assurance-maladie et d’assurance-accident lorsque le boursier est ressortissant d’un Etat non membre de l’UE ou de l’AELE.
 
-<sup>2</sup> Il peut en outre leur octroyer, sur présentation d’une demande motivée, d’autres allocations pour le financement de frais extraordinaires, notamment des frais du vol de retour définitif des boursiers dans leur pays d’origine. Les frais de voyage des boursiers ne sont pas financés.[^2]
+<sup>2</sup> Il peut en outre leur octroyer, sur présentation d’une demande motivée, d’autres allocations pour le financement de frais extraordinaires, notamment des frais du vol de retour définitif des boursiers dans leur pays d’origine. Les frais de voyage des boursiers ne sont pas financés.[^5]
 
 <sup>3</sup> Les allocations visées à l’al. 2 sont octroyées en fonction de la situation économique du boursier.
 
@@ -102,12 +105,15 @@ Le DEFR octroie aux services des hautes écoles qui s’occupent de l’accueil 
 
 ###### Art. 10 Abrogation du droit en vigueur
 
-L’ordonnance du 14 décembre 1987 concernant l’attribution de bourses à des étudiants et artistes étrangers en Suisse[^3] est abrogée.
+L’ordonnance du 14 décembre 1987 concernant l’attribution de bourses à des étudiants et artistes étrangers en Suisse[^6] est abrogée.
 
 ###### Art. 11 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2013.
 
 [^1]: RS 416.2
-[^2]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2018, en vigueur depuis le 1er sept. 2018 (RO 2018 2543).
-[^3]: [RO 1988 165, 2007 2413]
+[^2]: Nouvelle teneur selon le ch. I de l’O du 19 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 783).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 19 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 783).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 19 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 783).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2018, en vigueur depuis le 1er sept. 2018 (RO 2018 2543).
+[^6]: [RO 1988 165, 2007 2413]
