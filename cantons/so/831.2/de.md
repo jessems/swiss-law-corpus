@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2025-09-01"
-source: "https://www.lexfind.ch/tolv/255430/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257452/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "pdf"
 ---
 
 831.2
 Sozialverordnung (SV)
-Vom 29. Oktober 2007 (Stand 1. September 2025)
+Vom 29. Oktober 2007 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 173 des Sozialgesetzes (SG) vom 31. Januar 20071)
@@ -1172,11 +1172,28 @@ Solothurn. Das Amt regelt dazu die Einzelheiten im Rahmen des vom Regierungsrat 
 Die Aktenaufbewahrung der von der Ausgleichskasse verwalteten und erstellten Akten betreffend Prämienverbilligung richtet sich nach den Richtlinien und Weisungen zum AHVG.
 
 3.5. Alimentenbevorschussung und Inkassohilfe
-§ 79
-Bevorschussungs- und Inkassostelle, § 99 SG
+§ 78bis* Erforderliche Mittel und Kostenbeteiligung, § 102 Abs. 6 SG
 1
-Kantonale Bevorschussungs- und Inkassostelle namens des Departementes ist das Oberamt.*
+Die berechtigte Person verfügt über die erforderlichen Mittel, wenn sie
+gestützt auf die sinngemäss anwendbaren Kriterien von § 96 SG die Voraussetzungen für die Gewährung der Alimentenbevorschussung nicht erfüllt.
+2
+Die Kostenbeteiligung für die Leistungen der Fachstelle beträgt 4% des
+Inkassoerfolgs, maximal aber 800 Franken pro Jahr. In Härtefällen kann auf
+die Gebühr verzichtet werden.
+§ 79
 
+Zuständige Fachstelle und fachliche Anforderungen, § 104 Abs.
+1bis SG*
+1
+Zuständige Fachstelle namens des Departementes ist das Oberamt.*
+2
+Die Mitarbeitenden der Fachstelle haben über einen Abschluss als Alimentenfachperson des Schweizerischen Verbandes für Alimentenfachleute
+(SVA) oder eine vergleichbare Ausbildung zu verfügen oder eine solche
+zum nächstmöglichen Zeitpunkt berufsbegleitend zu absolvieren.*
+
+22
+
+831.2
 4. Unterstützung in Lebens- und Problemlagen
 4.1. Familie, Kinder, Jugend und Alter
 § 79bis* Sprachstanderhebung, § 106bisbis SG
@@ -1193,9 +1210,7 @@ Die durch den Kanton mit der Auswertung der Fragebögen beauftragte
 externe Stelle stellt den Einwohnergemeinden die auszufüllenden Fragebögen zur Verfügung. Sie werden den Erziehungsberechtigten durch die
 Einwohnergemeinden zum Ausfüllen übermittelt. Die ausgefüllten Fragebögen werden der externen Stelle durch die Erziehungsberechtigten oder
 die Einwohnergemeinden zur Auswertung in pseudonymisierter Form zugestellt. Die Ergebnisse werden den Einwohnergemeinden übermittelt.
-22
-
-831.2
+4
 Ergibt die Auswertung einen Bedarf an Sprachförderung, empfehlen
 oder, sofern das selektive Obligatorium eingeführt worden ist, verfügen
 die Einwohnergemeinden den Besuch eines Angebots der frühen Sprachförderung. Der für die Beurteilung des Sprachförderbedarfs massgebende
@@ -1208,8 +1223,6 @@ sie zudem deren Einhaltung.
 6
 Die Kosten für den Fragebogen sowie dessen Auswertung werden vollumfänglich durch den Kanton getragen, sofern die Kinder nicht älter als
 48 Monate sind und die für die Nacherfassung festgelegte Frist nicht abgelaufen ist.
-4
-
 § 79ter* Zugriffsberechtigung und Aufbewahrung, § 106bisbis SG
 1
 Der Zugriff auf die im Rahmen der Sprachstanderhebung bearbeiteten
@@ -1222,9 +1235,14 @@ b)
 Überprüfung der Einhaltung eines verfügten Angebotsbesuchs;
 c)
 Evaluation durch den Kanton.
-3
+
+23
+
+831.2
 Sämtliche im Zusammenhang mit der Sprachstanderhebung bearbeiteten
 Daten sind nach drei Jahren seit deren Auswertung zu vernichten.
+3
+
 § 79quater* Evaluation, § 106bisbis SG
 1
 Die Evaluation bezieht sich namentlich auf die Wirksamkeit des eingeführten Modells der frühen Sprachförderung. Evaluiert werden insbesondere die spezifischen kantonalen und kommunalen Rahmenbedingungen,
@@ -1240,12 +1258,7 @@ Einwohnerin jährlich mindestens 50 Rappen der vom Bund gewährten Mittel zur Ve
 a)
 maximal 90 Prozent der zur Verfügung stehenden Mittel für Massnahmen und Projekte, die zur Erhöhung der Qualität der Angebote
 der frühen Sprachförderung beitragen sowie für solche, welche deren Bedarfsgerechtigkeit und Zugänglichkeit optimieren sollen;
-
-23
-
-831.2
 b)
-
 maximal 30 Prozent der zur Verfügung stehenden Mittel für Massnahmen und Projekte zur Optimierung der Durchführung der
 Sprachstanderhebung sowie für solche, die der Vernetzung und Förderung des Austauschs zentraler Akteure im Bereich der frühen
 Sprachförderung dienen sollen.
@@ -1272,7 +1285,11 @@ Die Massnahme oder das Projekt:
 trägt mindestens zu einem der Ziele nach Absatz 2 bei;
 2.
 ist politisch und konfessionell neutral sowie nichtdiskriminierend ausgestaltet;
+24
+
+831.2
 3.
+
 wirkt sich direkt oder indirekt für die im Kanton Solothurn
 wohnhaften Kinder im Vorschulalter aus.
 c)
@@ -1297,9 +1314,6 @@ Pflegekinder, § 110 SG
 Die Aufnahme verwandter Kinder ist im Bereich der Tagespflege von der
 Bewilligungspflicht ausgenommen.
 
-24
-
-831.2
 4.2. Wohnen und Miete
 § 81*
 
@@ -1341,7 +1355,12 @@ genehmigt die Formulare für Mietzinserhöhungen (Art. 269 d OR)
 und für die Kündigung des Vermieters (Art. 266 l OR) und sorgt dafür, dass in den Gemeinden Formulare in genügender Zahl zur Verfügung stehen (Art. 9 Abs 2 und Art. 19 Abs. 4 VMWG);
 b)
 leitet die Aus- und Weiterbildung der Mitglieder der Schlichtungsstellen;
+
+25
+
+831.2
 c)
+
 berichtet dem Eidgenössischen Volkswirtschaftsdepartement halbjährlich über die Tätigkeit der Schlichtungsstellen (Art. 23 Abs. 1 VMWG).
 3
 Wenn die Vermieterschaft den Mietzins auf Grund der vereinbarten Staffelung erhöht, gilt als rechtsgenügendes Formular für die Mitteilung die
@@ -1365,11 +1384,7 @@ b)
 sich die Bücher vorlegen zu lassen;
 c)
 Inspektionen vorzunehmen;
-25
-
-831.2
 d)
-
 für Untersuchungen und Abklärungen die zuständigen Polizeibehörden beizuziehen.
 4
 Der Nachweis der nach bundesrechtlichen Vorschriften geleisteten Kaution ist beim Amt für Wirtschaft und Arbeit einzureichen.
@@ -1397,6 +1412,9 @@ Partnerschaft eingetragen, so wird bei der Bemessung des massgebenden
 Einkommens in der Regel dessen oder deren Einkommen und Vermögen
 nicht berücksichtigt.
 
+26
+
+831.2
 4.5. Menschen mit einer Behinderung*
 § 91bis* Beiträge an Beförderungs- und Transportdienste
 1
@@ -1409,9 +1427,6 @@ An die Kosten von Fahrten für Menschen mit Behinderungen mit zivilrechtlichem W
 einen maximalen Beitrag von 500 Franken pro Monat. Das Departement
 regelt die Einzelheiten.
 
-26
-
-831.2
 4.6. Pflege*
 § 91ter* Daten zur Abrechnung ambulanter und stationärer Pflegeleistungen*
 1
@@ -1438,16 +1453,27 @@ Wohnsitzes haben die ambulanten Dienstleister folgende Daten über die
 gepflegte Person zu melden:
 a)
 Name und Vorname;
-abis)* Geburtsdatum;
-ater)* Geschlecht;
+1)
+
+SR 832.112.31.
+
+27
+
+831.2
+abis)*
+ater)*
 b)
-Adresse am zivilrechtlichen Wohnsitz;
 c)
-Adresse am Aufenthaltsort;
-cbis)* AHV-Nummer;
+cbis)*
 d)
-Zeitraum und voraussichtliche Dauer des Aufenthaltes;
 e)
+
+Geburtsdatum;
+Geschlecht;
+Adresse am zivilrechtlichen Wohnsitz;
+Adresse am Aufenthaltsort;
+AHV-Nummer;
+Zeitraum und voraussichtliche Dauer des Aufenthaltes;
 ambulanter Dienstleister am Aufenthaltsort.
 
 5. Sozialhilfe
@@ -1457,17 +1483,9 @@ Amt*
 Das Amt nimmt alle Aufgaben namens des Departementes wahr, beaufsichtigt die Sozialkommission in fachlicher und finanzieller Hinsicht, nimmt
 die Prüfhandlungen vor und erstellt alle für den Vollzug notwendigen
 Merkblätter und Formulare.*
-1)
-
-SR 832.112.31.
-
-27
-
-831.2
+2
 Das Amt reicht die Forderungen aufgrund des von der Amtschreiberei
 angezeigten Inventars über den Vermögensnachlass ein.*
-2
-
 § 93
 Abweichungen von den SKOS-Richtlinien, § 152 SG*
 1
@@ -1498,7 +1516,11 @@ g)* Integrationszulagen (IZU, MIZ): Eine Integrationszulage von maximal
 Integrationsprogramm ausgerichtet werden. Andere Integrationszulagen sind ausgeschlossen.
 h)* Einkommensfreibetrag: Für ein volles Pensum sind 400 Franken pro
 Monat anzurechnen. Lehrlingslohn und Entschädigung für ein Praktikum berechtigen nicht zu einem Einkommensfreibetrag.
+28
+
+831.2
 i)*
+
 Kumulation: Die Obergrenze der kumulierten Einkommensfreibeträge und Integrationszulagen beträgt 600 Franken pro Haushalt.
 j)*
 Vermögensfreibetrag: Der Vermögensfreibetrag beträgt 2'000 Franken für Einzelpersonen, 4'000 für Ehepaare und 1'000 Franken für
@@ -1515,12 +1537,7 @@ Auslagen für Urlaub und Erholungsaufenthalte werden nicht über
 Sozialhilfe finanziert.
 m)* Die Richtlinien zur Berechnung von Elternbeiträgen werden nicht
 angewendet.
-28
-
-831.2
-n)*
-
-Die Pauschale für bedürftige Personen in stationären Einrichtungen
+n)* Die Pauschale für bedürftige Personen in stationären Einrichtungen
 beträgt 300 Franken.
 1bis
 Junge Erwachsene erhalten nur im Ausnahmefall Unterstützungsleistungen, die ein eigenständiges Wohnen ausserhalb des Elternhauses ermöglichen. Ist das eigenständige Wohnen gerechtfertigt, gelten zusätzlich die
@@ -1550,6 +1567,10 @@ Darlehen
 Bei einer vorübergehenden Notlage nach sozialhilferechtlichen Kriterien
 können die Sozialorgane der hilfesuchenden Person zur Sicherung des
 Lebensunterhaltes ein Darlehen gewähren.
+
+29
+
+831.2
 § 95
 Mitteilung und Abrechnung mit den Sozialregionen
 1
@@ -1566,9 +1587,6 @@ Doppelbürgerrecht
 Besitzt die hilfeempfangende Person das Bürgerrecht mehrerer solothurnischer Gemeinden, ohne im Kanton zu wohnen, so ist die Einwohnergemeinde des Heimatortes ersatzpflichtig, deren Bürgerrecht sie oder ihre
 Vorfahren zuletzt erworben haben.
 
-29
-
-831.2
 6. Schlussbestimmungen
 § 97
 Aufhebung bisherigen Rechts
@@ -1597,21 +1615,6 @@ vom 29. September 19878);
 i)
 die Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-,
 Hinterlassenen- und Invalidenversicherung vom 7. Januar 19669);
-j)
-die Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 199710);
-k)
-die Verordnung zum Bundesgesetz über die Unfallversicherung vom
-6. Dezember 198311);
-l)
-die Vollzugsverordnung zum Kinderzulagengesetz vom 12. Juni
-197912);
-m)
-die Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz
-über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG) vom 14. Dezember
-200413);
-n)
-die Vollzugsverordnung zum Gesetz über die öffentliche Sozialhilfe
-vom 23. Oktober 199514);
 1)
 2)
 3)
@@ -1621,11 +1624,6 @@ vom 23. Oktober 199514);
 7)
 8)
 9)
-10)
-11)
-12)
-13)
-14)
 
 30
 
@@ -1638,21 +1636,32 @@ GS 84, 304 (BGS 512.61).
 GS 94, 154 (BGS 831.12).
 GS 90, 988 (BGS 831.25).
 GS 83, 265 (BGS 831.32).
-GS 94, 222 (BGS 832.213).
-GS 89, 387 (BGS 832.32).
-GS 88, 130 (BGS 833.12).
-GS 99, 235 (BGS 834.13).
-GS 93, 808 (BGS 835.222).
 
 831.2
-o)
+j)
 
-die Vollzugsverordnung zum Gesetz über die Staats- und Gemeindebeiträge an den Bau und Betrieb von Jugendheimen, Eingliederungszentren und Geschützten Werkstätten vom 5. Juli 19711);
-die Verordnung über die Jugendförderung vom 24. März 19922);
-die Verordnung über die Organisation der kantonalen Behindertendienste vom 13. Januar 19973);
+die Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 19971);
+die Verordnung zum Bundesgesetz über die Unfallversicherung vom
+6. Dezember 19832);
+die Vollzugsverordnung zum Kinderzulagengesetz vom 12. Juni
+19793);
+die Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz
+über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG) vom 14. Dezember
+20044);
+die Vollzugsverordnung zum Gesetz über die öffentliche Sozialhilfe
+vom 23. Oktober 19955);
+die Vollzugsverordnung zum Gesetz über die Staats- und Gemeindebeiträge an den Bau und Betrieb von Jugendheimen, Eingliederungszentren und Geschützten Werkstätten vom 5. Juli 19716);
+die Verordnung über die Jugendförderung vom 24. März 19927);
+die Verordnung über die Organisation der kantonalen Behindertendienste vom 13. Januar 19978);
 die Vollzugsverordnung zum Alters- und Pflegeheimgesetz vom
-23. September 20024).
+23. September 20029).
 
+k)
+l)
+m)
+
+n)
+o)
 p)
 q)
 r)
@@ -1675,6 +1684,30 @@ Kraft. Die zuständige Behörde kann diese erneut vollständig überprüfen.
 Die Prämienverbilligung wird für Personen, die wirtschaftliche Hilfe nach
 Sozialhilferecht gemäss § 71 Absatz 3 beziehen, erstmals für das Jahr 2026
 nach den geänderten Bestimmungen abgewickelt.
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+
+GS 94, 222 (BGS 832.213).
+GS 89, 387 (BGS 832.32).
+GS 88, 130 (BGS 833.12).
+GS 99, 235 (BGS 834.13).
+GS 93, 808 (BGS 835.222).
+GS 85, 626 (BGS 837.12).
+GS 92, 436 (BGS 837.23).
+GS 94, 8 (BGS 837.41).
+GS 97, 244 (BGS 838.12).
+
+31
+
+831.2
 § 101 Inkrafttreten
 1
 Diese Verordnung tritt nach Genehmigung der einschlägigen Bestimmungen durch den Bund am 1. Januar 2008 in Kraft. Vorbehalten bleibt das
@@ -1691,17 +1724,8 @@ Publiziert im Amtsblatt vom 18. Dezember 2007.
 Bundesgenehmigung der Änderungen vom:
 - 31. März 2009 am 26. November 2009;
 - 7. Dezember 2009 am 1. April 2010.
-1)
-2)
-3)
-4)
 
-GS 85, 626 (BGS 837.12).
-GS 92, 436 (BGS 837.23).
-GS 94, 8 (BGS 837.41).
-GS 97, 244 (BGS 838.12).
-
-31
+32
 
 831.2
 * Änderungstabelle - Nach Beschluss
@@ -1825,6 +1849,7 @@ Titel 3.2.1.
 07.12.2009
 05.01.2010
 05.01.2010
+31.10.2011
 
 01.01.2009
 01.01.2009
@@ -1841,6 +1866,7 @@ Titel 3.2.1.
 01.01.2010
 01.04.2010
 01.04.2010
+01.01.2012
 
 § 59 Abs. 1
 § 59bis
@@ -1857,8 +1883,7 @@ Titel 3.2.2.
 § 100
 Titel 4.5.
 § 91bis
-
-32
+§ 70 Abs. 1
 
 Änderung
 totalrevidiert
@@ -1910,13 +1935,15 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
--
+GS 2011, 54
+
+33
 
 831.2
 Beschluss
-31.10.2011
 31.10.2011
 03.09.2012
 03.09.2012
@@ -1927,7 +1954,6 @@ Beschluss
 
 Inkrafttreten
 01.01.2012
-01.01.2012
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1936,7 +1962,6 @@ Inkrafttreten
 01.01.2013
 
 Element
-§ 70 Abs. 1
 § 70 Abs. 2
 § 38 Abs. 2, b)
 § 99bis Abs. 1
@@ -2083,8 +2108,9 @@ Titel 4.6.
 
 § 9 Abs. 1
 
+34
+
 Änderung
-geändert
 geändert
 geändert
 geändert
@@ -2141,7 +2167,6 @@ geändert
 
 GS Fundstelle
 GS 2011, 54
-GS 2011, 54
 GS 2012, 55
 GS 2012, 55
 GS 2012, 81
@@ -2191,8 +2216,6 @@ GS 2019, 36
 GS 2020, 69
 GS 2021, 24
 GS 2021, 24
-
-33
 
 831.2
 Beschluss
@@ -2349,7 +2372,9 @@ d)
 18.06.2024
 18.06.2024
 18.06.2024
+18.06.2024
 
+01.07.2024
 01.07.2024
 01.07.2024
 01.07.2024
@@ -2359,8 +2384,7 @@ d)
 § 3bis Abs. 1, a)
 § 3bis Abs. 1, b)
 § 3bis Abs. 1bis
-
-34
+§ 3bis Abs. 5
 
 Änderung
 geändert
@@ -2438,6 +2462,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 
 GS 2024, 15
 
@@ -2470,6 +2495,9 @@ GS 2024, 15
 GS 2024, 15
 GS 2024, 15
 GS 2024, 15
+GS 2024, 15
+
+35
 
 831.2
 Beschluss
@@ -2479,10 +2507,8 @@ Beschluss
 18.06.2024
 18.06.2024
 18.06.2024
-18.06.2024
 
 Inkrafttreten
-01.07.2024
 01.07.2024
 01.07.2024
 01.07.2024
@@ -2501,7 +2527,6 @@ Inkrafttreten
 01.01.2025
 
 Element
-§ 3bis Abs. 5
 § 3bis Abs. 6
 § 3ter Abs. 2
 § 3quater Abs. 1
@@ -2558,15 +2583,31 @@ c)
 
 27.05.2025
 27.05.2025
+23.09.2025
+23.09.2025
 
 01.09.2025
 01.09.2025
+01.01.2026
+01.01.2026
 
 § 71 Abs. 3
 § 100bis
+§ 78bis
+§ 79
+
+23.09.2025
+23.09.2025
+
+01.01.2026
+01.01.2026
+
+§ 79 Abs. 1
+§ 79 Abs. 2
+
+36
 
 Änderung
-eingefügt
 eingefügt
 geändert
 geändert
@@ -2581,7 +2622,6 @@ GS 2024, 15
 GS 2024, 15
 GS 2024, 15
 GS 2024, 15
-GS 2024, 15
 
 geändert
 
@@ -2606,6 +2646,11 @@ Sachüberschrift
 geändert
 geändert
 eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
 
 GS 2024, 31
 GS 2024, 31
@@ -2624,8 +2669,10 @@ GS 2024, 31
 GS 2024, 31
 GS 2025, 17
 GS 2025, 17
-
-35
+GS 2025, 41
+GS 2025, 41
+GS 2025, 41
+GS 2025, 41
 
 831.2
 * Änderungstabelle - Nach Artikel
@@ -2808,16 +2855,19 @@ GS 2021, 24
 § 35bis
 § 35ter
 § 35quater
+§ 36 Abs. 1, a)
 
 25.10.2021
 24.09.2024
 24.09.2024
 24.09.2024
+23.08.2022
 
 01.01.2022
 01.01.2025
 01.01.2025
 01.01.2025
+01.10.2022
 
 totalrevidiert
 geändert
@@ -2846,8 +2896,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-
-36
+geändert
 
 GS 2024, 15
 GS 2024, 15
@@ -2873,10 +2922,12 @@ GS 2021, 47
 GS 2024, 31
 GS 2024, 31
 GS 2024, 31
+GS 2022, 27
+
+37
 
 831.2
 Element
-§ 36 Abs. 1, a)
 § 36 Abs. 1, b)
 § 36 Abs. 1, c)
 § 36 Abs. 1, d)
@@ -2903,7 +2954,6 @@ Beschluss
 23.08.2022
 23.08.2022
 23.08.2022
-23.08.2022
 17.06.2008
 25.08.2014
 03.09.2012
@@ -2916,7 +2966,6 @@ Beschluss
 25.11.2008
 
 Inkrafttreten
-01.10.2022
 01.10.2022
 01.10.2022
 01.10.2022
@@ -3043,8 +3092,9 @@ Titel 3.3.2.
 01.01.2015
 01.01.2015
 
+38
+
 Änderung
-geändert
 geändert
 geändert
 aufgehoben
@@ -3107,7 +3157,6 @@ GS 2022, 27
 GS 2022, 27
 GS 2022, 27
 GS 2022, 27
-GS 2022, 27
 GS 2014, 32
 GS 2012, 55
 GS 2014, 32
@@ -3119,8 +3168,6 @@ GS 2012, 81
 GS 2014, 43
 GS 2014, 43
 GS 2014, 43
-
-37
 
 831.2
 Element
@@ -3150,11 +3197,84 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 
+GS Fundstelle
+GS 2014, 43
+GS 2011, 54
+GS 2011, 54
+GS 2020, 69
+GS 2025, 17
+GS 2021, 47
+GS 2021, 47
+
+01.08.2024
+01.10.2023
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+
 § 76 Abs. 1
 § 76 Abs. 2
 § 77 Abs. 1
 § 78 Abs. 1
+§ 78bis
+§ 79
+
+25.10.2021
+25.10.2021
+25.10.2021
+25.10.2021
+23.09.2025
+23.09.2025
+
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2026
+01.01.2026
+
 § 79 Abs. 1
+§ 79 Abs. 1
+§ 79 Abs. 2
 § 79bis
 § 79ter
 § 79quater
@@ -3169,10 +3289,8 @@ Inkrafttreten
 § 88
 
 25.10.2021
-25.10.2021
-25.10.2021
-25.10.2021
-25.10.2021
+23.09.2025
+23.09.2025
 11.06.2024
 11.06.2024
 11.06.2024
@@ -3187,10 +3305,8 @@ Inkrafttreten
 24.09.2024
 
 01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
+01.01.2026
+01.01.2026
 01.08.2024
 01.08.2024
 01.08.2024
@@ -3240,65 +3356,9 @@ d)
 1, ater)
 § 91quater Abs.
 1, cbis)
-§ 92
 
 11.06.2024
 06.06.2023
-
-§ 92 Abs. 1
-§ 92 Abs. 2
-
-38
-
-GS Fundstelle
-GS 2014, 43
-GS 2011, 54
-GS 2011, 54
-GS 2020, 69
-GS 2025, 17
-GS 2021, 47
-GS 2021, 47
-
-01.08.2024
-01.10.2023
-
-Änderung
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-geändert
-eingefügt
-
 11.06.2024
 
 01.08.2024
@@ -3347,28 +3407,15 @@ eingefügt
 
 GS 2024, 14
 
-25.10.2021
-
-01.01.2022
-
-25.10.2021
-25.10.2021
-
-01.01.2022
-01.01.2022
-
-Sachüberschrift GS 2021, 47
-geändert
-geändert
-GS 2021, 47
-geändert
-GS 2021, 47
-
 GS 2021, 47
 GS 2021, 47
 GS 2021, 47
 GS 2021, 47
+GS 2025, 41
+GS 2025, 41
 GS 2021, 47
+GS 2025, 41
+GS 2025, 41
 GS 2024, 14
 GS 2024, 14
 GS 2024, 14
@@ -3388,14 +3435,28 @@ GS 2024, 14
 GS 2024, 14
 GS 2023, 20
 
+39
+
 831.2
 Element
-§ 93
+§ 92
 
 Beschluss
-16.09.2014
+25.10.2021
 
 Inkrafttreten
+01.01.2022
+
+§ 92 Abs. 1
+§ 92 Abs. 2
+§ 93
+
+25.10.2021
+25.10.2021
+16.09.2014
+
+01.01.2022
+01.01.2022
 01.01.2015
 
 § 93 Abs. 1
@@ -3485,7 +3546,13 @@ Inkrafttreten
 01.09.2025
 01.01.2016
 
+40
+
 Änderung
+Sachüberschrift
+geändert
+geändert
+geändert
 Sachüberschrift
 geändert
 geändert
@@ -3518,6 +3585,9 @@ eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2021, 47
+GS 2021, 47
+GS 2021, 47
 GS 2014, 41
 GS 2014, 41
 GS 2014, 41
@@ -3544,5 +3614,3 @@ GS 2014, 32
 GS 2012, 55
 GS 2025, 17
 GS 2015, 33
-
-39
