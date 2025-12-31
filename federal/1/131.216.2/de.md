@@ -4,8 +4,8 @@ sr: "131.216.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/3_619_631_611_fga"
 title: "Verfassung des Kantons Nidwalden, vom 10. Oktober 1965"
 lang: "de"
-version: "2023-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/3_619_631_611_fga/20230313/de/xml/fedlex-data-admin-ch-eli-cc-1965-3_619_631_611_fga-20230313-de-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/3_619_631_611_fga/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1965-3_619_631_611_fga-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verfassung des Kantons Nidwalden<sup>[^1]</sup>
 
-Vom 10. Oktober 1965 (Stand am 13. März 2023)[^2]
+Vom 10. Oktober 1965 (Stand am 1. Januar 2026)[^2]
 
 Im Namen Gottes des Allmächtigen!
 
@@ -114,7 +114,7 @@ Der Aktivbürger kann im Kanton und in seiner Wohnsitzgemeinde:
 
 Jedermann ist berechtigt, an die Behörden Petitionen zu richten.
 
-### Erwerb und Verlust des<br>Bürgerrechts
+### Erwerb und Verlust des <br>Bürgerrechts
 
 ###### Art. 12
 
@@ -468,7 +468,7 @@ Das Gesetz kann für den Fall von Katastrophen und kriegerischen Ereignissen dem
 
 <sup>1</sup> Die Aktivbürgerinnen und Aktivbürger üben ihr Stimm- und Wahlrecht in den Politischen Gemeinden aus.
 
-<sup>2</sup> Sie können ihre Stimme persönlich an der Urne oder brieflich abgeben.
+<sup>2</sup> …[^18]
 
 #### Wahlen
 
@@ -481,9 +481,9 @@ Die Stimmberechtigten wählen:
 - 1. den Landrat;
 - 2. den Regierungsrat;
 - 3. die Abordnung in den Ständerat;
-- 4.[^18] …[^19]
+- 4.[^19] …[^20]
 
-<sup>2</sup> …[^20]
+<sup>2</sup> …[^21]
 
 #### Obligatorische Abstimmungen
 
@@ -493,7 +493,7 @@ Der obligatorischen Abstimmung unterliegen:
 
 - 1. der Erlass und die Änderung der Kantonsverfassung sowie der Beschluss der Gesamtrevision der Kantonsverfassung;
 - 2. Anträge gemäss Artikel 54, denen der Landrat nicht zustimmt;
-- 3.[^21] vom Landrat erlassene oder abgeänderte Gesetze, denen die Aktivbürgerschaft einen Gegenantrag gemäss Artikel 54*a* Absatz 3 gegenüberstellt;
+- 3.[^22] vom Landrat erlassene oder abgeänderte Gesetze, denen die Aktivbürgerschaft einen Gegenantrag gemäss Artikel 54*a* Absatz 3 gegenüberstellt;
 - 4. unter Vorbehalt von Artikel 61 Ziffer 4 die Beschlüsse über einmalige Ausgaben, die 5 000 000 Franken, und über jährlich wiederkehrende Aufgaben, die 500 000 Franken übersteigen;
 - 5. die Verabschiedung von Vernehmlassungen des Regierungsrates zuhanden des Bundes, soweit sie sich auf Atomanlagen, insbesondere Lagerstätten für radioaktive Abfälle, und sie vorbereitende Handlungen auf dem Gebiete des Kantons beziehen;
 - 6. die Genehmigung von Verleihungen zur Benützung des Untergrundes für Ausbeutung, Produktion und Lagerung sowie deren vorbereitende Handlungen mit Ausnahme der Grundwasser- und Erdwärmenutzung.
@@ -506,9 +506,9 @@ Der obligatorischen Abstimmung unterliegen:
 
 Der Abstimmung unterliegen, wenn es binnen zweier Monate seit Veröffentlichung des Erlasses oder Beschlusses von 250 Aktivbürgerinnen und Aktivbürgern verlangt oder vom Landrat beschlossen wird:
 
-- 1.[^22] die vom Landrat erlassenen Gesetze und die von ihm genehmigten interkantonalen Verträge;
+- 1.[^23] die vom Landrat erlassenen Gesetze und die von ihm genehmigten interkantonalen Verträge;
 - 2. die Beschlüsse des Landrates, die frei bestimmbare einmalige Ausgaben von mehr als 250 000 Franken oder jährlich wiederkehrende Ausgaben von mehr als 50 000 Franken zur Folge haben;
-- 3.[^23] die Beschlüsse des Landrates über die Festsetzung des Kantonssteuerfusses und des Kirchensteuerfusses für juristische Personen.
+- 3.[^24] die Beschlüsse des Landrates über die Festsetzung des Kantonssteuerfusses und des Kirchensteuerfusses für juristische Personen.
 
 <sup>2</sup> Die Abstimmung ist binnen eines Jahres seit Veröffentlichung des Erlasses oder Beschlusses durchzuführen.
 
@@ -550,7 +550,7 @@ Anträge können stellen:
 
 <sup>2</sup> 500 Aktivbürgerinnen und Aktivbürger können einem Antrag des Landrates betreffend Teilrevision der Verfassung einen Gegenvorschlag gegenüberstellen.
 
-<sup>3</sup> 250 Aktivbürgerinnen und Aktivbürger können vom Landrat erlassenen oder abgeänderten Gesetzen einen Gegenvorschlag gegenüberstellen.[^24]
+<sup>3</sup> 250 Aktivbürgerinnen und Aktivbürger können vom Landrat erlassenen oder abgeänderten Gesetzen einen Gegenvorschlag gegenüberstellen.[^25]
 
 <sup>4</sup> Bei Gegenvorschlägen der Aktivbürgerschaft sind die Unterschriften binnen zweier Monate seit der Hinterlegung des Gegenvorschlages auf der Standeskanzlei einzureichen; die Hinterlegung hat binnen zweier Monate seit Veröffentlichung der Vorlage des Landrates zu erfolgen.
 
@@ -592,13 +592,13 @@ Der Landrat besteht aus 60 Mitgliedern.
 
 <sup>1</sup> Für die Wahlen in den Landrat bildet jede politische Gemeinde einen Wahlkreis.
 
-<sup>2</sup> Jeder Wahlkreis wählt nach den Vorschriften des Gesetzes die Mitglieder, die ihm aufgrund der Einwohnerzahl zukommen; massgebend ist die kantonale Einwohnerstatistik vom 31. Dezember des zweiten der Wahl vorausgehenden Kalenderjahres.[^25]
+<sup>2</sup> Jeder Wahlkreis wählt nach den Vorschriften des Gesetzes die Mitglieder, die ihm aufgrund der Einwohnerzahl zukommen; massgebend ist die kantonale Einwohnerstatistik vom 31. Dezember des zweiten der Wahl vorausgehenden Kalenderjahres.[^26]
 
-<sup>3</sup> Jeder Wahlkreis hat Anspruch auf mindestens zwei Sitze.[^26]
+<sup>3</sup> Jeder Wahlkreis hat Anspruch auf mindestens zwei Sitze.[^27]
 
 #### Konstituierung
 
-###### Art. 59[^27]
+###### Art. 59[^28]
 
 <sup>1</sup> Der Landrat wählt auf die Dauer von einem Jahr die Präsidentin oder den Präsidenten, die Vizepräsidentin oder den Vizepräsidenten und die übrigen Mitglieder des Landratsbüros.
 
@@ -606,23 +606,23 @@ Der Landrat besteht aus 60 Mitgliedern.
 
 #### Wahlen
 
-###### Art. 59a[^28]
+###### Art. 59a[^29]
 
 <sup>1</sup>
 
 Der Landrat wählt:
 
 - 1. den Landammann und die Landesstatthalterin oder den Landesstatthalter auf die Amtsdauer von einem Jahr aus der Mitte des Regierungsrates; für die nächste einjährige Amtsdauer ist die bisherige Amtsinhaberin oder der bisherige Amtsinhaber als Landammann nicht wieder wählbar;
-- 2.[^29] die Präsidentin oder den Präsidenten und die weiteren Mitglieder des Obergerichts;
-- 3.[^30] die Präsidentinnen oder die Präsidenten und die weiteren Mitglieder des Kantonsgerichts;
-- 4.[^31] die Präsidentin oder den Präsidenten und die weiteren Mitglieder des Verwaltungsgerichts;
+- 2.[^30] die Präsidentin oder den Präsidenten und die weiteren Mitglieder des Obergerichts;
+- 3.[^31] die Präsidentinnen oder die Präsidenten und die weiteren Mitglieder des Kantonsgerichts;
+- 4.[^32] die Präsidentin oder den Präsidenten und die weiteren Mitglieder des Verwaltungsgerichts;
 - 5. die weiteren Behörden sowie die Beamtinnen und Beamten nach Massgabe der Gesetzgebung.
 
-<sup>2</sup> Die Wahlen von Richterinnen und Richtern sowie die Besetzung der Gerichtspräsidien sind jeweils zwei Jahre nach den Wahlen des Landrates und des Regierungsrates durchzuführen.[^32]
+<sup>2</sup> Die Wahlen von Richterinnen und Richtern sowie die Besetzung der Gerichtspräsidien sind jeweils zwei Jahre nach den Wahlen des Landrates und des Regierungsrates durchzuführen.[^33]
 
 #### Rechtsetzung
 
-###### Art. 60[^33]
+###### Art. 60[^34]
 
 <sup>1</sup>
 
@@ -638,19 +638,19 @@ Der Landrat erlässt in Form des Gesetzes:
 
 #### Weitere <br>Aufgaben
 
-###### Art. 61[^34]
+###### Art. 61[^35]
 
 In die Zuständigkeit des Landrates fallen weiter:
 
 - 1. die Ausübung der dem Kanton zustehenden Rechte der Initiative und des Referendums in der Eidgenossenschaft;
 - 2. der Entscheid über die verfassungsmässige Zulässigkeit der Anträge und Gegenvorschläge gemäss Artikel 54 und 54*a*;
-- 3.[^35] die Erläuterung der Kantonsverfassung und der Gesetze, jedoch nie in einem vor dem Gericht anhängigen Fall;
+- 3.[^36] die Erläuterung der Kantonsverfassung und der Gesetze, jedoch nie in einem vor dem Gericht anhängigen Fall;
 - 4. die Beschlussfassung über alle Ausgaben, die durch das Bundesrecht dem Kanton verbindlich vorgeschrieben sind, über alle ausgaben, für die dem Landrat durch das Gesetz Vollmacht erteilt ist, sowie über alle frei bestimmbaren einmaligen Ausgaben bis 5 000 000 Franken und jährlich wiederkehrenden Ausgaben bis 500 000 Franken;
 - 5. das Verfügungsrecht über das Finanzvermögen sowie im Rahmen von Ziffer 4 über das Verwaltungsvermögen, unter Vorbehalt von Artikel 65 Absatz 2 Ziffer 10;
 - 6. die Beschlussfassung über den Unterhalt der im Besitz des Kantons stehenden Gebäude und Anlagen ohne Rücksicht auf Ziffer 4, jedoch unter Vorbehalt von Artikel 65 Absatz 2 Ziffer 9;
-- 7. [^36] der Beschluss über die Festsetzung des Kantonssteuerfusses und des Kirchensteuerfusses für juristische Personen;
+- 7. [^37] der Beschluss über die Festsetzung des Kantonssteuerfusses und des Kirchensteuerfusses für juristische Personen;
 - 8. die Festsetzung des jährlichen Voranschlags und die Genehmigung der Staatsrechnung;
-- 9.[^37] die Genehmigung von interkantonalen Verträgen im Rahmen von Ziffer 4, unter Vorbehalt von Artikel 65 Absatz 2 Ziffer 9;
+- 9.[^38] die Genehmigung von interkantonalen Verträgen im Rahmen von Ziffer 4, unter Vorbehalt von Artikel 65 Absatz 2 Ziffer 9;
 - 10. die Beurteilung von Kompetenzkonflikten, in denen das Verfassungsgericht Partei ist;
 - 11. das Recht der Begnadigung für Freiheitsstrafen;
 - 12. die Oberaufsicht über die kantonale Verwaltung und die selbständigen Anstalten, insbesondere die Genehmigung der jährlichen Rechenschaftsberichte;
@@ -669,7 +669,7 @@ In die Zuständigkeit des Landrates fallen weiter:
 
 #### Zusammensetzung
 
-###### Art. 62a[^38]
+###### Art. 62a[^39]
 
 Der Regierungsrat besteht aus sieben Mitgliedern.
 
@@ -685,7 +685,7 @@ Der Regierungsrat besteht aus sieben Mitgliedern.
 
 #### Rechtsetzung
 
-###### Art. 64[^39]
+###### Art. 64[^40]
 
 <sup>1</sup>
 
@@ -706,15 +706,15 @@ Der Regierungsrat erlässt:
 
 Er ist namentlich befugt und beauftragt:
 
-- 1.[^40] die Erlasse durch eigene Verfügungen und durch Anweisungen an die ihm unterstellte Verwaltung zu vollziehen;
+- 1.[^41] die Erlasse durch eigene Verfügungen und durch Anweisungen an die ihm unterstellte Verwaltung zu vollziehen;
 - 2. die Beschlüsse und die Entscheidungen anderer kantonaler Behörden zu vollstrecken, soweit diese Befugnis nicht besondern Organen vorbehalten ist;
-- 3.[^41] die Beamtinnen und Beamten sowie die Angestellten der kantonalen Verwaltung zu wählen, soweit deren Wahl nicht durch die Gesetzgebung einer anderen Behörde übertragen ist;
-- 4.[^42] unter Vorbehalt von Artikel 52 Ziffer 5 Vernehmlassungen zu erstatten, zu denen der Bund den Kanton auffordert;
+- 3.[^42] die Beamtinnen und Beamten sowie die Angestellten der kantonalen Verwaltung zu wählen, soweit deren Wahl nicht durch die Gesetzgebung einer anderen Behörde übertragen ist;
+- 4.[^43] unter Vorbehalt von Artikel 52 Ziffer 5 Vernehmlassungen zu erstatten, zu denen der Bund den Kanton auffordert;
 - 5. die gesamte Staatsverwaltung zu überwachen und die sich selbst verwaltenden Anstalten nach Massgabe der Gesetzgebung zu beaufsichtigen;
-- 6.[^43] die Gemeinden und Korporationen nach Massgabe der Gesetzgebung zu beaufsichtigen und bei schwerer Pflichtverletzung die notwendigen Massnahmen unter Vorbehalt der Beschwerde an den Landrat anzuordnen;
+- 6.[^44] die Gemeinden und Korporationen nach Massgabe der Gesetzgebung zu beaufsichtigen und bei schwerer Pflichtverletzung die notwendigen Massnahmen unter Vorbehalt der Beschwerde an den Landrat anzuordnen;
 - 7. die Beschwerden gegen die Gemeinden und Korporationen sowie gegen die Departemente zu beurteilen, soweit nicht ein Gericht zuständig ist;
-- 8.[^44] unter Vorbehalt von Artikel 52 Ziffer 6 die kantonalen Bewilligungen, Konzessionen und Verleihungen zu erteilen, soweit diese Aufgabe nicht nach Gesetz einer anderen Behörde übertragen ist;
-- 9.[^45] unter Vorbehalt weitergehender ihm durch die Gesetzgebung oder durch Beschluss des Landrates übertragenen Vollmachten frei bestimmbare einmalige Ausgaben bis 200 000 Franken und jährlich wiederkehrende Ausgaben bis 40 000 Franken zu beschliessen;
+- 8.[^45] unter Vorbehalt von Artikel 52 Ziffer 6 die kantonalen Bewilligungen, Konzessionen und Verleihungen zu erteilen, soweit diese Aufgabe nicht nach Gesetz einer anderen Behörde übertragen ist;
+- 9.[^46] unter Vorbehalt weitergehender ihm durch die Gesetzgebung oder durch Beschluss des Landrates übertragenen Vollmachten frei bestimmbare einmalige Ausgaben bis 200 000 Franken und jährlich wiederkehrende Ausgaben bis 40 000 Franken zu beschliessen;
 - 10. das Kantonsvermögen zu verwalten und im Rahmen von Ziffer 9 darüber zu verfügen;
 - 11. alle weitern durch die Gesetzgebung ihm übertragenen Aufgaben zu erfüllen.
 
@@ -726,11 +726,11 @@ Er ist namentlich befugt und beauftragt:
 
 <sup>1</sup> Die Gerichte sind unabhängig und nur der Gesetzgebung unterworfen.
 
-<sup>2</sup> Gesetze, die gegen diese Verfassung verstossen oder bundesrechtswidrig sind, und ebenso verfassungs- und gesetzwidrige Erlasse sind für die Gerichte unverbindlich.[^46]
+<sup>2</sup> Gesetze, die gegen diese Verfassung verstossen oder bundesrechtswidrig sind, und ebenso verfassungs- und gesetzwidrige Erlasse sind für die Gerichte unverbindlich.[^47]
 
 #### Zivilrechtspflege
 
-###### Art. 67[^47]
+###### Art. 67[^48]
 
 <sup>1</sup>
 
@@ -743,7 +743,7 @@ Die Zivilgerichtsbarkeit wird ausgeübt durch:
 
 #### Strafrechtspflege
 
-###### Art. 67a[^48]
+###### Art. 67a[^49]
 
 <sup>1</sup>
 
@@ -761,7 +761,7 @@ Die Gesetzgebung:
 
 #### Verwaltungsrechtspflege
 
-###### Art. 68[^49]
+###### Art. 68[^50]
 
 Die Gerichtsbarkeit bei verwaltungs- und sozialversicherungsrechtlichen Streitigkeiten wird durch das Verwaltungsgericht ausgeübt.
 
@@ -779,12 +779,12 @@ Das Verfassungsgericht beurteilt:
 - 2. Streitigkeiten über die Rechtmässigkeit von Gesetzen und Verordnungen des Kantons, der Gemeinden und Korporationen;
 - 3. Kompetenzkonflikte zwischen kantonalen Instanzen, sofern da Verfassungsgericht nicht Partei ist;
 - 4. Streitigkeiten über die Selbständigkeit der Gemeinden, Korporationen und öffentlichrechtlich anerkannten Kirchen;
-- 5.[^50] Beschwerden gegen Entscheide des Landrates oder des administrativen Rates über die verfassungsmässige Zulässigkeit der Anträge und Gegenvorschläge gemäss Artikel 61 Ziffer 2 oder Artikel 83 Absatz 2 Ziffer 5;
+- 5.[^51] Beschwerden gegen Entscheide des Landrates oder des administrativen Rates über die verfassungsmässige Zulässigkeit der Anträge und Gegenvorschläge gemäss Artikel 61 Ziffer 2 oder Artikel 83 Absatz 2 Ziffer 5;
 - 6. die weitern durch Gesetz dem Verfassungsgericht zugewiesenen Angelegenheiten.
 
 #### Organisation
 
-###### Art. 69a[^51]
+###### Art. 69a[^52]
 
 <sup>1</sup> Die Gesetzgebung regelt die Organisation und die Zuständigkeiten der Gerichte.
 
@@ -819,12 +819,12 @@ Der Bestand und die Selbständigkeit der Gemeinden ist gewährleistet.
 
 Sie sind im Rahmen der Gesetzgebung befugt:
 
-- 1. die eigene Organisation frei zu bestimmen und ihre Behörden, Beamten und Angestellten selbst zu wählen;
+- 1.[^53] die eigene Organisation frei zu bestimmen und ihre Behörden sowie Mitarbeitenden selbst zu wählen;
 - 2. die in ihren Wirkungsbereich fallenden Aufgaben nach freiem Ermessen zu erfüllen.
 
 ##### Zusammenwirken mit andern <br>Gemeinden
 
-###### Art. 72[^52]
+###### Art. 72[^54]
 
 Die Gemeinden können für die gemeinsame Aufgabenerfüllung mit Gemeinden innerhalb und ausserhalb des Kantons im Rahmen der Gesetzgebung Verträge abschliessen, Gemeindeverbände bilden oder gemeinsame Anstalten errichten.
 
@@ -846,11 +846,11 @@ Die Gemeindeversammlung, der administrative Rat und dessen Präsident sind die n
 
 ##### Durchführung
 
-###### Art. 75[^53]
+###### Art. 75[^55]
 
 <sup>1</sup> Die Gemeindeversammlung ist jährlich mindestens zweimal einzuberufen.
 
-<sup>2</sup> Ausserordentliche Gemeindeversammlungen sind einzuberufen, wenn es der administrative Rat beschliesst, oder wenn es ein Zwanzigstel der Stimmberechtigten unter Nennung der zu behandelnden Gegenstände verlangt; im letzten Fall hat die Gemeindeversammlung binnen dreier Monate stattzufinden.
+<sup>2</sup> Ausserordentliche Gemeindeversammlungen sind einzuberufen, wenn es der administrative Rat beschliesst, oder wenn es ein Zwanzigstel der Stimmberechtigten unter Nennung der zu behandelnden Gegenstände schriftlich verlangt; im letzten Fall hat die Gemeindeversammlung binnen vier Monaten stattzufinden.[^56]
 
 <sup>3</sup> Die Verhandlungen leitet die Präsidentin beziehungsweise der Präsident oder die Vizepräsidentin beziehungsweise der Vizepräsident oder das in der Wahl nächstfolgende Mitglied des administrativen Rates.
 
@@ -860,20 +860,14 @@ Die Gemeindeversammlung, der administrative Rat und dessen Präsident sind die n
 
 In die Zuständigkeit der Gemeindeversammlung fallen:
 
-- 1. der Erlass von Verordnungen und Reglementen, soweit hiezu nicht durch die Gesetzgebung oder durch Beschluss der Gemeindeversammlung der administrative Rat zuständig erklärt wird;
-- 2. die Wahl der Behörden und der nach Massgabe der Gesetzgebung von der Gemeindeversammlung zu wählenden Beamten; es steht den Gemeinden frei, die Wahl für die administrativen Räte und die Rechnungsrevisoren so festzulegen, dass alle zwei Jahre die Hälfte der Mandatsinhaber zu wählen ist;
-- 3. die Festsetzung des Gemeindesteueransatzes;
-- 4.[^54] die Beschlüsse über Ausgaben und finanzielle Verfügungen, welche die Finanzkompetenzen des administrativen Rates übersteigen;
-- 5.[^55] die Festsetzung des jährlichen Voranschlages;
+- 1.[^57] der Erlass der Gemeindeordnung und der Reglemente;
+- 2.[^58] die Wahl der Behörden und der gemäss der Gesetzgebung von der Gemeindeversammlung zu wählenden Mitarbeitenden; es steht den Gemeinden frei, die Wahl für den administrativen Rat und die für die Rechnungsrevision zuständige Kommission so festzulegen, dass alle zwei Jahre die Hälfte der Mitglieder zu wählen ist;
+- 3.[^59] die Festsetzung des Gemeindesteuerfusses;
+- 4.[^60] die Beschlüsse über Ausgaben und finanzielle Verfügungen, welche die Finanzkompetenzen des administrativen Rates übersteigen;
+- 5.[^61] die Festsetzung des jährlichen Budgets;
 - 6. die Genehmigung der Gemeinderechnung.
 
-##### Fakultative <br>Abstimmung
-
-###### Art. 77
-
-<sup>1</sup> Der Gemeindeversammlung sind die vom administrativen Rat erlassenen oder abgeänderten Verordnungen und Reglemente zu unterbreiten, wenn es binnen zweier Monate seit der Veröffentlichung des Erlasses von einem Zwanzigstel der Stimmberechtigten verlangt wird.[^56]
-
-<sup>2</sup> Die Abstimmung ist an der nächsten Gemeindeversammlung durchzuführen.
+###### Art. 77[^62]
 
 ##### Antragsrecht
 
@@ -881,13 +875,15 @@ In die Zuständigkeit der Gemeindeversammlung fallen:
 
 <sup>1</sup> Anträge können als allgemeine Anregung oder als ausgearbeitete Vorlage eingereicht werden; wird eine allgemeine Anregung zum Beschluss erhoben, so ist der Gemeindeversammlung binnen Jahresfrist die ausgearbeitete Vorlage zu unterbreiten.
 
+<sup>1a</sup> Das Gesetz kann die Verlängerung dieser Frist vorsehen.[^63]
+
 <sup>2</sup> Die Anträge dürfen sich nur auf einen einzigen Gegenstand beziehen und müssen eine Begründung enthalten.
 
 <sup>3</sup>
 
 Anträge können stellen:
 
-- 1.[^57] jeder Aktivbürger, jede Kommission und der administrative Rat der zuständigen Gemeinde;
+- 1.[^64] jede Aktivbürgerin und jeder Aktivbürger, jede Kommission und der administrative Rat der zuständigen Gemeinde;
 - 2. juristische Personen des privaten und öffentlichen Rechts, die in der Gemeinde ihren Sitz haben, sofern es sich um einen Finanzbeschluss zugunsten eines gemeinnützigen oder genossenschaftlichen Zwecks handelt.
 
 <sup>4</sup> Die Anträge dürfen nichts enthalten, was dem Bundesrecht oder dem kantonalen Recht widerspricht.
@@ -912,7 +908,7 @@ Das Gesetz bestimmt die Voraussetzungen, unter denen Gemeinden die Gemeindeversa
 
 <sup>1</sup> Der administrative Rat (Gemeinderat, Schulrat, Kirchenrat oder Kapellrat) besteht aus drei bis elf Mitgliedern.
 
-<sup>2</sup> Aus dessen Mitte wählt die Gemeindeversammlung auf eine Amtsdauer von zwei Jahren den Präsidenten und den Vizepräsidenten.
+<sup>2</sup> Aus dessen Mitte wählt die Gemeindeversammlung das Präsidium und das Vizepräsidium. Das Gesetz regelt die Amtsdauer.[^65]
 
 <sup>3</sup> Es steht dem administrativen Rat im Rahmen der Gesetzgebung zu, den Aufgabenbereich seiner Mitglieder zu umschreiben sowie Kommissionen zu bilden.
 
@@ -920,10 +916,7 @@ Das Gesetz bestimmt die Voraussetzungen, unter denen Gemeinden die Gemeindeversa
 
 ###### Art. 82
 
-Der administrative Rat erlässt unter Vorbehalt von Artikel 77:
-
-- 1. Verordnungen und Reglemente, zu denen er durch die Gesetzgebung oder durch Beschluss der Gemeindeversammlung zuständig erklärt wird;
-- 2. Reglemente in nebengeordneten Fragen im Rahmen von Artikel 83 Ziffer 7.
+Der administrative Rat erlässt Verordnungen, zu denen er durch die Gesetzgebung zuständig erklärt wird.[^66]
 
 ##### Verwaltungsbefugnisse
 
@@ -938,12 +931,12 @@ Er ist, unter Vorbehalt von Artikel 80, namentlich befugt und beauftragt:
 - 1. das Protokoll der Gemeindeversammlung zu genehmigen;
 - 2. die Gesetze, Verordnungen und Reglemente zu vollziehen;
 - 3. die Beschlüsse und Entscheidungen der kantonalen Behörden und der Gemeindeversammlung zu vollziehen, soweit diese Befugnis nicht besondern Organen vorbehalten ist;
-- 4. die Beamten und die Angestellten zu wählen, soweit deren Wahl nicht durch die Gesetzgebung einer andern Instanz übertragen ist;
+- 4.[^67] die Mitarbeitenden zu wählen, soweit deren Wahl nicht durch die Gesetzgebung einer anderen Instanz übertragen ist;
 - 5. über die verfassungsmässige Zulässigkeit der Anträge an die Gemeindeversammlung gemäss Artikel 78 Absatz 4 zu entscheiden;
 - 6. Vernehmlassungen zu erstatten, zu denen der Kanton die Gemeinde auffordert;
-- 7.[^58] im Rahmen der in der Gesetzgebung der Gemeinde umschriebenen Finanzkompetenzen frei bestimmbare einmalige Ausgaben und jährlich wiederkehrende Ausgaben zu beschliessen, ferner Ausgaben, die der Gemeinde durch die Gesetzgebung verbindlich vorgeschrieben oder für welche durch die Gesetzgebung oder den Beschluss der Gemeindeversammlung dem administrativen Rat weitergehende Vollmachten übertragen sind;
+- 7.[^68] im Rahmen der in der Gesetzgebung der Gemeinde umschriebenen Finanzkompetenzen frei bestimmbare einmalige Ausgaben und jährlich wiederkehrende Ausgaben zu beschliessen, ferner Ausgaben, die der Gemeinde durch die Gesetzgebung verbindlich vorgeschrieben oder für welche durch die Gesetzgebung oder den Beschluss der Gemeindeversammlung dem administrativen Rat weitergehende Vollmachten übertragen sind;
 - 8. das Gemeindevermögen zu verwalten und im Rahmen von Ziffer 7 darüber zu verfügen;
-- 9. Ausgaben für den Unterhalt der im Besitz der Gemeinde stehenden Gebäude und Anlagen ohne Rücksicht auf Ziffer 7 zu beschliessen;
+- 9.[^69] …
 - 10. alle weitern durch die Gesetzgebung ihm übertragenen Aufgaben zu erfüllen.
 
 ### 2. Gemeindearten
@@ -952,7 +945,7 @@ Er ist, unter Vorbehalt von Artikel 80, namentlich befugt und beauftragt:
 
 ##### Bestand
 
-###### Art. 84[^59]
+###### Art. 84[^70]
 
 Eine politische Gemeinde darf nicht ohne Zustimmung der Aktivbürgerschaft der Gemeinde und des Kantons aufgeteilt oder mit einer andern Gemeinde vereinigt werden.
 
@@ -970,9 +963,9 @@ Die politische Gemeinde regelt im Rahmen der Gesetzgebung alle örtlichen Angele
 
 <sup>1</sup> Das Gebiet der Schulgemeinde deckt sich mit jenem der politischen Gemeinde.
 
-<sup>2</sup> Die Schulgemeinde kann aufgehoben und deren Aufgaben und Befugnisse durch die politische Gemeinde übernommen werden, sofern die Stimmberechtigten dieser Zusammenlegung zustimmen; die Zusammenlegung kann durch Beschluss der Stimmberechtigten rückgängig gemacht werden.[^60]
+<sup>2</sup> Die Schulgemeinde kann aufgehoben und deren Aufgaben und Befugnisse durch die politische Gemeinde übernommen werden, sofern die Stimmberechtigten dieser Zusammenlegung zustimmen; die Zusammenlegung kann durch Beschluss der Stimmberechtigten rückgängig gemacht werden.[^71]
 
-###### Art. 87[^61]
+###### Art. 87[^72]
 
 #### c. Kirchgemeinde oder Kapellgemeinde
 
@@ -982,13 +975,13 @@ Die politische Gemeinde regelt im Rahmen der Gesetzgebung alle örtlichen Angele
 
 <sup>1</sup> Die Glieder der öffentlichrechtlich anerkannten Kirchen bilden Kirchgemeinden oder Kapellgemeinden.
 
-<sup>2</sup> Die Neubildung, Zusammenlegung oder Teilung von Kirchgemeinden oder Kapellgemeinden bedarf der Zustimmung der Stimmberechtigten sowie des Landrates.[^62]
+<sup>2</sup> Die Neubildung, Zusammenlegung oder Teilung von Kirchgemeinden oder Kapellgemeinden bedarf der Zustimmung der Stimmberechtigten sowie des Landrates.[^73]
 
 ##### Stimm- und Wahlrecht
 
 ###### Art. 89
 
-<sup>1</sup> Stimm- und Wahlrecht richtet sich nach den Bestimmungen dieser Verfassung; es kann durch die Kirchenverfassung auf weitere Kirchenglieder ausgedehnt werden.[^63]
+<sup>1</sup> Stimm- und Wahlrecht richtet sich nach den Bestimmungen dieser Verfassung; es kann durch die Kirchenverfassung auf weitere Kirchenglieder ausgedehnt werden.[^74]
 
 <sup>2</sup> Der zuständige Pfarrer oder Kaplan ist von Amtes wegen Mitglied des Kirchen- oder Kapellrates.
 
@@ -1000,7 +993,7 @@ Die politische Gemeinde regelt im Rahmen der Gesetzgebung alle örtlichen Angele
 
 <sup>1</sup> Kirchgemeinden oder Kapellgemeinden können Kirchensteuern nur von den Kirchengliedern beziehen.
 
-<sup>2</sup> Der Kanton erhebt im Rahmen der Gesetzgebung einen Zuschlag zu den Ertrags- und Kapitalsteuern der juristischen Personen; die Gesetzgebung regelt die Verteilung des Steuerertrags unter den öffentlich-rechtlich anerkannten Kirchen.[^64]
+<sup>2</sup> Der Kanton erhebt im Rahmen der Gesetzgebung einen Zuschlag zu den Ertrags- und Kapitalsteuern der juristischen Personen; die Gesetzgebung regelt die Verteilung des Steuerertrags unter den öffentlich-rechtlich anerkannten Kirchen.[^75]
 
 # V. Korporationen
 
@@ -1026,19 +1019,19 @@ Die politische Gemeinde regelt im Rahmen der Gesetzgebung alle örtlichen Angele
 
 ###### Art. 93
 
-<sup>1</sup> Wird die Gesamtrevision der Verfassung gemäss Artikel 54 verlangt, ist das Begehren der Urnenabstimmung zu unterstellen.[^65]
+<sup>1</sup> Wird die Gesamtrevision der Verfassung gemäss Artikel 54 verlangt, ist das Begehren der Urnenabstimmung zu unterstellen.[^76]
 
 <sup>2</sup> Ist die Gesamtrevision beschlossen, so obliegt die Ausarbeitung der neuen Verfassung dem Landrat, sofern nicht durch den Revisionsbeschluss ein Verfassungsrat mit dieser Aufgabe betraut wird.
 
-<sup>3</sup> Der Verfassungsrat zählt gleich viele Mitglieder wie der Landrat und ist binnen 90 Tagen nach den für die Wahl des Landrates geltenden Vorschriften zu wählen.[^66]
+<sup>3</sup> Der Verfassungsrat zählt gleich viele Mitglieder wie der Landrat und ist binnen 90 Tagen nach den für die Wahl des Landrates geltenden Vorschriften zu wählen.[^77]
 
-<sup>4</sup> Die revidierte Verfassung ist der Urnenabstimmung zu unterstellen.[^67]
+<sup>4</sup> Die revidierte Verfassung ist der Urnenabstimmung zu unterstellen.[^78]
 
 ## Annahme der Verfassungsbestimmungen
 
-###### Art. 94[^68]
+###### Art. 94[^79]
 
-<sup>1</sup> Über die Annahme oder die Verwerfung der neuen Verfassungsbestimmungen oder der neuen Verfassung entscheiden die Aktivbürgerinnen und Aktivbürger an der Urne.[^69]
+<sup>1</sup> Über die Annahme oder die Verwerfung der neuen Verfassungsbestimmungen oder der neuen Verfassung entscheiden die Aktivbürgerinnen und Aktivbürger an der Urne.[^80]
 
 <sup>2</sup>
 
@@ -1079,7 +1072,7 @@ Diese Verfassung tritt mit der Annahme durch die Landsgemeinde in Kraft.
 
 Bis zum Erlass der neuen Gesetzgebung über die Haftung öffentlichrechtlicher Körperschaften und Anstalten gemäss Artikel 6 gilt die Regelung der bisherigen Verfassung (Art. 22 Abs. 2).
 
-###### Art. 99 und 100[^70]
+###### Art. 99 und 100[^81]
 
 ## Gemeinden
 
@@ -1111,7 +1104,7 @@ Wenn der zur römisch-katholischen Kirchgemeinde Stans gehörende Teil der Gemei
 
 ## Steuerfüsse für die Kantons- und Kirchensteuer
 
-###### Art. 104[^71]
+###### Art. 104[^82]
 
 Bis zum Inkrafttreten des Landratsbeschlusses über die Festsetzung des Kantonssteuerfusses und eines Landratsbeschlusses über die Festsetzung des Kirchensteuerfusses für die juristischen Personen bleiben die bisherigen Steuerfüsse in Kraft.
 
@@ -1125,7 +1118,7 @@ Bis zum Inkrafttreten des Landratsbeschlusses über die Festsetzung des Kantonss
 
 ## Wahlen
 
-###### Art. 106[^72]
+###### Art. 106[^83]
 
 <sup>1</sup> Die Amtsdauer für die Friedensrichter und den Einzelrichter für Schuldbetreibung und Konkurs wird bis Ende Dezember 2010 verlängert.
 
@@ -1135,7 +1128,7 @@ Bis zum Inkrafttreten des Landratsbeschlusses über die Festsetzung des Kantonss
 
 ###### Art. 107
 
-Der Landrat wird bevollmächtigt, jene Verfassungsbestimmungen mit der Bundesverfassung[^73] in Übereinstimmung zu bringen, die allenfalls durch die Bundesversammlung als mit der Bundesverfassung in Widerspruch stehend erklärt werden.
+Der Landrat wird bevollmächtigt, jene Verfassungsbestimmungen mit der Bundesverfassung[^84] in Übereinstimmung zu bringen, die allenfalls durch die Bundesversammlung als mit der Bundesverfassung in Widerspruch stehend erklärt werden.
 
 # Sachregister
 
@@ -1202,7 +1195,6 @@ Beamte
 - – Wahl
   - – durch den Landrat 59*a*<sup>1</sup>*/*<sup>5.</sup>
   - – durch den Regierungsrat 65<sup>2/</sup><sup>3.</sup>
-  - – durch die Gemeindeversammlung 76<sup>2</sup>
 - – Wählbarkeit 10<sup>3</sup>
 
 Begnadigung
@@ -1256,7 +1248,7 @@ Bürger
   - – Voraussetzungen 8
 - – Bürgerpflicht 13
 - – Kantonsbürgerrecht, Gemeindebürgerrecht 12
-- – Niederlassungsfreiheit 1<sup>2/4.</sup>
+- – Niederlassungsfreiheit 1<sup>2</sup><sup>/4.</sup>
 - – Stimmberechtigung 8
 
 **Departemente** Direktionen des Regierungsrates 63
@@ -1264,9 +1256,9 @@ Bürger
 **Eigentum** (private Rechte)
 
 - – Entschädigung bei Enteignung 7
-- – Garantie 1<sup>2/7.</sup>
+- – Garantie 1<sup>2</sup><sup>/7.</sup>
 
-**Enteignung** 1<sup>2/7.</sup>, 7
+**Enteignung** 1<sup>2</sup><sup>/7.</sup>, 7
 
 **Entwurf** ausgearbeiteter
 
@@ -1276,7 +1268,7 @@ Bürger
 
 **Erziehungswesen**s. Schulwesen
 
-**Expropriation** 1<sup>2/7.</sup>, 7
+**Expropriation** 1<sup>2</sup><sup>/7.</sup>, 7
 
 **Familie**, Schutz 29
 
@@ -1290,7 +1282,7 @@ Finanzen
 Gemeinden
 
 - – Allgemeines 70–74
-- – Aufsicht durch den Regierungsrat 65<sup>2/</sup><sup>6.</sup>,74
+- – Aufsicht durch den Regierungsrat 65<sup>2/</sup><sup>6.</sup>, 74
 - – Gemeindebehörden
   - – administrativer Rat 81–83
   - – Gemeindeversammlung 75–80
@@ -1303,7 +1295,7 @@ Gerichte
 
 - – Allgemeines 66–69*a*
 - – Kantonsgericht
-  - – Kompetenzen 67, 67*a*,
+  - – Kompetenzen 67, 67*a*
   - – Wahl 59a<sup>1/</sup><sup>3.</sup>
 - – Obergericht
   - – Kompetenzen 67, 67*a*, 69
@@ -1319,7 +1311,7 @@ Gesetze
 - – Beschluss durch den Landrat 60
 - – des Volkes (Antragsrecht) 52<sup>3.</sup>, 54
 - – Erläuterung 61<sup>3.</sup>
-- – Gesetzesinitiative 52<sup>2</sup><sup>.</sup>, 54, 55
+- – Gesetzesinitiative 52<sup>2.</sup>, 54, 55
 - – Verbot rückwirkender Gesetze 5
 - – verfassungsmässige Zulässigkeit 61<sup>2.</sup>
 - – Volksabstimmung 52*a*<sup>1/</sup><sup>1.</sup>
@@ -1330,17 +1322,17 @@ Gesetze
 
 **Gewaltentrennung**41, 66
 
-**Gewerbefreiheit** 1<sup>2/8.</sup>
+**Gewerbefreiheit** 1<sup>2</sup><sup>/8.</sup>
 
-**Glaubens- und Gewissensfreiheit** 1<sup>2/1.</sup>
+**Glaubens- und Gewissensfreiheit** 1<sup>2</sup><sup>/1.</sup>
 
 **Gleichheit** vor dem Gesetz 2
 
-**Handels**- und Gewerbefreiheit 1<sup>2/8.</sup>
+**Handels**- und Gewerbefreiheit 1<sup>2</sup><sup>/8.</sup>
 
 **Hausrecht**
 
-- – Gewährleistung 1<sup>2/6.</sup>
+- – Gewährleistung 1<sup>2</sup><sup>/6.</sup>
 
 **Heimat**, Schutz 21, 22
 
@@ -1391,7 +1383,7 @@ Korporationen
 - – Förderung 23
 - – Schutz 21, 22
 
-**Kultusfreiheit** 1<sup>2/1.</sup>
+**Kultusfreiheit** 1<sup>2</sup><sup>/1.</sup>
 
 Landammann
 
@@ -1417,11 +1409,13 @@ Landrat
 
 **Medizin** 28
 
-**Meinungsfreiheit** 1<sup>2/2.</sup>
+**Meinungsfreiheit** 1<sup>2</sup><sup>/2.</sup>
+
+**Mitarbeitende** 71<sup>2/</sup><sup>1.</sup>, 76<sup>2.</sup>, 83<sup>2/</sup><sup>4.</sup>
 
 **Natur**, Schutz 21, 22
 
-**Niederlassungsfreiheit** 1<sup>2/4.</sup>
+**Niederlassungsfreiheit** 1<sup>2</sup><sup>/4.</sup>
 
 **Notstand** 49*a*
 
@@ -1435,7 +1429,7 @@ Landrat
 
 **Politische** Rechte s. Rechte
 
-**Pressefreiheit** 1<sup>2/2.</sup>
+**Pressefreiheit** 1<sup>2</sup><sup>/2.</sup>
 
 **Proportionalwahl** des Landrates 58
 
@@ -1457,18 +1451,18 @@ Rechte
     - – durch die Stimmberechtigten 51
   - – Wählbarkeit 10<sup>3</sup>
 - – verfassungsmässige
-  - – Bewegungsfreiheit, Hausrecht 1<sup>2/6.</sup>
-  - – Eigentumsgarantie 1<sup>2/7.</sup>
+  - – Bewegungsfreiheit, Hausrecht 1<sup>2</sup><sup>/6.</sup>
+  - – Eigentumsgarantie 1<sup>2</sup><sup>/7.</sup>
   - – Gewaltentrennung 41
-  - – Glaubens-, Gewissens-, Kultusfreiheit 1<sup>2/1.</sup>
+  - – Glaubens-, Gewissens-, Kultusfreiheit 1<sup>2</sup><sup>/1.</sup>
   - – Gleichheit vor dem Gesetz 2
-  - – Handels- und Gewerbefreiheit 1<sup>2/8.</sup>
-  - – körperliche Unversehrtheit 1<sup>2/5.</sup>
-  - – Meinungs-, Pressefreiheit 1<sup>2/2.</sup>
-  - – Niederlassungsfreiheit 1<sup>2/4.</sup>
+  - – Handels- und Gewerbefreiheit 1<sup>2</sup><sup>/8.</sup>
+  - – körperliche Unversehrtheit 1<sup>2</sup><sup>/5.</sup>
+  - – Meinungs-, Pressefreiheit 1<sup>2</sup><sup>/2.</sup>
+  - – Niederlassungsfreiheit 1<sup>2</sup><sup>/4.</sup>
   - – Petitionsrecht 11
   - – Recht auf verfassungsmässigen <br> Richter, rechtliches Gehör 3
-  - – Vereins- und Versammlungsrecht 1<sup>2/3.</sup>
+  - – Vereins- und Versammlungsrecht 1<sup>2</sup><sup>/3.</sup>
 
 Rechtspflege
 
@@ -1489,7 +1483,6 @@ Referendum
   - – Finanzreferendum 52*a*<sup>1/</sup><sup>2.</sup>
   - – gegen Bundesgesetze und Bundesbeschlüsse 61<sup>1.</sup>
   - – gegen kantonale Gesetze, <br> Beschlüsse, interkantonale Verträge 52*a*
-  - – gegen Verordnungen des administrativen Rates 77
 
 Regierungsrat
 
@@ -1507,7 +1500,7 @@ Regierungsrat
 Religion
 
 - – Allgemeines s. Kirchen
-- – Religionsfreiheit 1<sup>2/1.</sup>
+- – Religionsfreiheit 1<sup>2</sup><sup>/1.</sup>
 
 Revision
 
@@ -1578,7 +1571,7 @@ Stimmrecht
 
 **Verantwortlichkeit** von öffentlichrechtlichen Körperschaften und Anstalten 6
 
-**Vereinsrecht** 1<sup>2/3.</sup>
+**Vereinsrecht** 1<sup>2</sup><sup>/3.</sup>
 
 Verfassung
 
@@ -1622,7 +1615,6 @@ Volk
 
 - – Volksabstimmung
   - – an der Gemeindeversammlung
-    - – fakultative 77
     - – obligatorische 76
   - – kantonal
     - – fakultative 52*a*
@@ -1675,7 +1667,7 @@ Wirtschaft
 
 **Zivilrechtspflege** 67
 
-**Zwangsabtretung** 1<sup>2/7.</sup>, 7
+**Zwangsabtretung** 1<sup>2</sup><sup>/7.</sup>, 7
 
 [^1]: Angenommen in der Volksabstimmung vom 2. Mai 2010, in Kraft seit 2. Mai 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 1, 2010 7945).
 [^2]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen.
@@ -1694,59 +1686,70 @@ Wirtschaft
 [^15]: Angenommen in der Volksabstimmung vom 2. Mai 2010, in Kraft seit 2. Mai 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 1, 2010 7945).
 [^16]: Angenommen an der Landsgemeinde vom 28. April 1974, in Kraft seit 28. April 1974. Gewährleistungsbeschluss vom 12. Dez. 1974 (BBl 1974 II 1527 Art. 1 Ziff. 1, 973).
 [^17]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
-[^18]: Aufgehoben in der Volksabstimmung vom 28. Nov. 1999, mit Wirkung seit 28. Nov. 1999. Gewährleistungsbeschluss vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 1 3529).
-[^19]: Angenommen in der Volksabstimmung vom 8. Juni 1997, in Kraft seit 8. Juni 1997. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
-[^20]: Aufgehoben in der Volksabstimmung vom 28. Nov. 1999, mit Wirkung seit 28. Nov. 1999. Gewährleistungsbeschluss vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 1 3529).
-[^21]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
+[^18]: Aufgehoben in der Volksabstimmung vom 22. Sept. 2024, mit Wirkung seit 1. Jan. 2026. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 1, 1707).
+[^19]: Aufgehoben in der Volksabstimmung vom 28. Nov. 1999, mit Wirkung seit 28. Nov. 1999. Gewährleistungsbeschluss vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 1 3529).
+[^20]: Angenommen in der Volksabstimmung vom 8. Juni 1997, in Kraft seit 8. Juni 1997. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
+[^21]: Aufgehoben in der Volksabstimmung vom 28. Nov. 1999, mit Wirkung seit 28. Nov. 1999. Gewährleistungsbeschluss vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 1 3529).
 [^22]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
-[^23]: Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 24. Sept. 2000. Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 2 4879).
-[^24]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
-[^25]: Angenommen an der Landsgemeinde vom 24. April 1988, in Kraft seit 24. April 1988. Gewährleistungsbeschluss vom 21. Juni 1989 (BBl 1989 II 954 Art. 1 Ziff. 3 I 565).
+[^23]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
+[^24]: Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 24. Sept. 2000. Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 2 4879).
+[^25]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
 [^26]: Angenommen an der Landsgemeinde vom 24. April 1988, in Kraft seit 24. April 1988. Gewährleistungsbeschluss vom 21. Juni 1989 (BBl 1989 II 954 Art. 1 Ziff. 3 I 565).
-[^27]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
-[^28]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
-[^29]: Angenommen in der Volksabstimmung vom 28. Nov. 1999, in Kraft seit 28. Nov. 1999. Gewährleistungsbeschluss vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 1 3529).
+[^27]: Angenommen an der Landsgemeinde vom 24. April 1988, in Kraft seit 24. April 1988. Gewährleistungsbeschluss vom 21. Juni 1989 (BBl 1989 II 954 Art. 1 Ziff. 3 I 565).
+[^28]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
+[^29]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
 [^30]: Angenommen in der Volksabstimmung vom 28. Nov. 1999, in Kraft seit 28. Nov. 1999. Gewährleistungsbeschluss vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 1 3529).
 [^31]: Angenommen in der Volksabstimmung vom 28. Nov. 1999, in Kraft seit 28. Nov. 1999. Gewährleistungsbeschluss vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 1 3529).
-[^32]: Angenommen in der Volksabstimmung vom 2. Mai 2010, in Kraft seit 2. Mai 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 1, 2010 7945).
-[^33]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
-[^34]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
-[^35]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
-[^36]: Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 24. Sept. 2000. Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 2 4879).
-[^37]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
-[^38]: Angenommen in der Volksabstimmung vom 8. Juni 1997, in Kraft seit 8. Juni 1997. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
-[^39]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
+[^32]: Angenommen in der Volksabstimmung vom 28. Nov. 1999, in Kraft seit 28. Nov. 1999. Gewährleistungsbeschluss vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 1 3529).
+[^33]: Angenommen in der Volksabstimmung vom 2. Mai 2010, in Kraft seit 2. Mai 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 1, 2010 7945).
+[^34]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
+[^35]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
+[^36]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
+[^37]: Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 24. Sept. 2000. Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 2 4879).
+[^38]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
+[^39]: Angenommen in der Volksabstimmung vom 8. Juni 1997, in Kraft seit 8. Juni 1997. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
 [^40]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
-[^41]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
+[^41]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
 [^42]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
 [^43]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
 [^44]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
 [^45]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
-[^46]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
-[^47]: Angenommen in der Volksabstimmung vom 2. Mai 2010, in Kraft seit 2. Mai 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 1, 2010 7945).
+[^46]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
+[^47]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
 [^48]: Angenommen in der Volksabstimmung vom 2. Mai 2010, in Kraft seit 2. Mai 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 1, 2010 7945).
 [^49]: Angenommen in der Volksabstimmung vom 2. Mai 2010, in Kraft seit 2. Mai 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 1, 2010 7945).
-[^50]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
-[^51]: Angenommen in der Volksabstimmung vom 2. Mai 2010, in Kraft seit 2. Mai 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 1, 2010 7945).
-[^52]: Angenommen an der Landsgemeinde vom 26. April 1992, in Kraft seit 26. April 1992. Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 4 II 180).
-[^53]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
-[^54]: Angenommen an der Landsgemeinde vom 28. April 1974, in Kraft seit 28. April 1974. Gewährleistungsbeschluss vom 12. Dez. 1974 (BBl 1974 II 1527 Art. 1 Ziff. 1, 973).
-[^55]: Angenommen an der Landsgemeinde vom 28. April 1974, in Kraft seit 28. April 1974. Gewährleistungsbeschluss vom 12. Dez. 1974 (BBl 1974 II 1527 Art. 1 Ziff. 1, 973).
-[^56]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
-[^57]: Angenommen an der Landsgemeinde vom 28. April 1974, in Kraft seit 28. April 1974. Gewährleistungsbeschluss vom 12. Dez. 1974 (BBl 1974 II 1527 Art. 1 Ziff. 1, 973).
-[^58]: Angenommen an der Landsgemeinde vom 28. April 1974, in Kraft seit 28. April 1974. Gewährleistungsbeschluss vom 12. Dez. 1974 (BBl 1974 II 1527 Art. 1 Ziff. 1 973).
-[^59]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
-[^60]: Angenommen an der Landsgemeinde vom 28. April 1974, in Kraft seit 28. April 1974. Gewährleistungsbeschluss vom 12. Dez. 1974 (BBl 1974 II 1527 Art. 1 Ziff. 1 973).
-[^61]: Aufgehoben an der Landsgemeinde vom 26. April 1992, mit Wirkung seit 26. April 1992. Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 4 II 180).
-[^62]: Angenommen an der Landsgemeinde vom 28. April 1974, in Kraft seit 28. April 1974. Gewährleistungsbeschluss vom 12. Dez. 1974 (BBl 1974 II 1527 Art. 1 Ziff. 1 973).
-[^63]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
-[^64]: Angenommen an der Landsgemeinde vom 28. April 1974, in Kraft seit 28. April 1974. Gewährleistungsbeschluss vom 12. Dez. 1974 (BBl 1974 II 1527 Art. 1 Ziff. 1 973).
-[^65]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
-[^66]: Angenommen an der Landsgemeinde vom 23. Okt. 1994, in Kraft seit 24. Okt. 1994. Gewährleistungsbeschluss vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 3, 1995 III 1413).
-[^67]: Angenommen an der Landsgemeinde vom 23. Okt. 1994, in Kraft seit 24. Okt. 1994. Gewährleistungsbeschluss vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 3, 1995 III 1413).
-[^68]: Angenommen an der Landsgemeinde vom 23. Okt. 1994, in Kraft seit 24. Okt. 1994. Gewährleistungsbeschluss vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 3, 1995 III 1413).
-[^69]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
-[^70]: Aufgehoben in der Volksabstimmung vom 2. Mai 2010, mit Wirkung seit 2. Mai 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 1, 2010 7945).
-[^71]: Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 24. Sept. 2000. Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 2 4879).
-[^72]: Angenommen in der Volksabstimmung vom 2. Mai 2010, in Kraft seit 2. Mai 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 1, 2010 7945).
-[^73]: SR 101
+[^50]: Angenommen in der Volksabstimmung vom 2. Mai 2010, in Kraft seit 2. Mai 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 1, 2010 7945).
+[^51]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
+[^52]: Angenommen in der Volksabstimmung vom 2. Mai 2010, in Kraft seit 2. Mai 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 1, 2010 7945).
+[^53]: Angenommen in der Volksabstimmung vom 22. Sept. 2024, in Kraft seit 1. Jan. 2026. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 1, 1707).
+[^54]: Angenommen an der Landsgemeinde vom 26. April 1992, in Kraft seit 26. April 1992. Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 4 II 180).
+[^55]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 7. Juni 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 2 2514).
+[^56]: Angenommen in der Volksabstimmung vom 22. Sept. 2024, in Kraft seit 1. Jan. 2026. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 1, 1707).
+[^57]: Angenommen in der Volksabstimmung vom 22. Sept. 2024, in Kraft seit 1. Jan. 2026. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 1, 1707).
+[^58]: Angenommen in der Volksabstimmung vom 22. Sept. 2024, in Kraft seit 1. Jan. 2026. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 1, 1707).
+[^59]: Angenommen in der Volksabstimmung vom 22. Sept. 2024, in Kraft seit 1. Jan. 2026. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 1, 1707).
+[^60]: Angenommen an der Landsgemeinde vom 28. April 1974, in Kraft seit 28. April 1974. Gewährleistungsbeschluss vom 12. Dez. 1974 (BBl 1974 II 1527 Art. 1 Ziff. 1, 973).
+[^61]: Angenommen in der Volksabstimmung vom 22. Sept. 2024, in Kraft seit 1. Jan. 2026. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 1, 1707).
+[^62]: Aufgehoben in der Volksabstimmung vom 22. Sept. 2024, mit Wirkung seit 1. Jan. 2026. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 1, 1707).
+[^63]: Angenommen in der Volksabstimmung vom 22. Sept. 2024, in Kraft seit 1. Jan. 2026. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 1, 1707).
+[^64]: Angenommen in der Volksabstimmung vom 22. Sept. 2024, in Kraft seit 1. Jan. 2026. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 1, 1707).
+[^65]: Angenommen in der Volksabstimmung vom 22. Sept. 2024, mit Wirkung in Kraft seit 1. Jan. 2026. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 1, 1707).
+[^66]: Angenommen in der Volksabstimmung vom 22. Sept. 2024, in Kraft seit 1. Jan. 2026. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 1, 1707).
+[^67]: Angenommen in der Volksabstimmung vom 22. Sept. 2024, in Kraft seit 1. Jan. 2026. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 1, 1707).
+[^68]: Angenommen an der Landsgemeinde vom 28. April 1974, in Kraft seit 28. April 1974. Gewährleistungsbeschluss vom 12. Dez. 1974 (BBl 1974 II 1527 Art. 1 Ziff. 1 973).
+[^69]: Aufgehoben in der Volksabstimmung vom 22. Sept. 2024, mit Wirkung seit 1. Jan. 2026. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 1, 1707).
+[^70]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
+[^71]: Angenommen an der Landsgemeinde vom 28. April 1974, in Kraft seit 28. April 1974. Gewährleistungsbeschluss vom 12. Dez. 1974 (BBl 1974 II 1527 Art. 1 Ziff. 1 973).
+[^72]: Aufgehoben an der Landsgemeinde vom 26. April 1992, mit Wirkung seit 26. April 1992. Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 4 II 180).
+[^73]: Angenommen an der Landsgemeinde vom 28. April 1974, in Kraft seit 28. April 1974. Gewährleistungsbeschluss vom 12. Dez. 1974 (BBl 1974 II 1527 Art. 1 Ziff. 1 973).
+[^74]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
+[^75]: Angenommen an der Landsgemeinde vom 28. April 1974, in Kraft seit 28. April 1974. Gewährleistungsbeschluss vom 12. Dez. 1974 (BBl 1974 II 1527 Art. 1 Ziff. 1 973).
+[^76]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
+[^77]: Angenommen an der Landsgemeinde vom 23. Okt. 1994, in Kraft seit 24. Okt. 1994. Gewährleistungsbeschluss vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 3, 1995 III 1413).
+[^78]: Angenommen an der Landsgemeinde vom 23. Okt. 1994, in Kraft seit 24. Okt. 1994. Gewährleistungsbeschluss vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 3, 1995 III 1413).
+[^79]: Angenommen an der Landsgemeinde vom 23. Okt. 1994, in Kraft seit 24. Okt. 1994. Gewährleistungsbeschluss vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 3, 1995 III 1413).
+[^80]: Angenommen in der Volksabstimmung vom 1. Dez. 1996, in Kraft seit 1. Dez. 1996. Gewährleistungsbeschluss vom 4. Dez. 1997 (BBl 1998 103 Art. 1 Ziff. 2, 1997 III 1157).
+[^81]: Aufgehoben in der Volksabstimmung vom 2. Mai 2010, mit Wirkung seit 2. Mai 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 1, 2010 7945).
+[^82]: Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 24. Sept. 2000. Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 2 4879).
+[^83]: Angenommen in der Volksabstimmung vom 2. Mai 2010, in Kraft seit 2. Mai 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 1, 2010 7945).
+[^84]: SR 101
