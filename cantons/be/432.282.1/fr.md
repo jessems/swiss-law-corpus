@@ -3,258 +3,168 @@ jurisdiction: "BE"
 number: "432.282.1"
 title: "Direktionsverordnung über das besondere Volksschulangebot"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/253882/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/261159/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33699"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance de Direction sur l'offre spécialisée de l'école obligatoire (ODOSEO)
 
-432.282.1
-
-Ordonnance de Direction
-sur l'offre spécialisée de l'école obligatoire (ODOSEO)
-du 23.11.2021 (état au 01.01.2022)
+du 23.11.2021 (état au 01.01.2026)
 
 La Direction de l'instruction publique et de la culture du canton de Berne,
-vu les articles 21m, alinéa 2, 21o, alinéa 4 et 21q, alinéa 3 de la loi du 19 mars
-1992 sur l’école obligatoire (LEO)1) et les articles 20, alinéa 2, 38, alinéa 3, 46,
-alinéa 3, 47, alinéa 3 et 58, alinéa 1 de l'ordonnance du 10 novembre 2021 sur
-l'offre spécialisée de l'école obligatoire (OOSEO)2),
+
+vu les articles 21m, alinéa 2, 21o, alinéa 4 et 21q, alinéa 3 de la loi du 19 mars 1992 sur l’école obligatoire (LEO)[^1] et les articles 20, alinéa 2, 38, alinéa 3, 46, alinéa 3, 47, alinéa 3 et 58, alinéa 1 de l'ordonnance du 10 novembre 2021 sur l'offre spécialisée de l'école obligatoire (OOSEO)[^2],
+
 arrête:
 
-1 Objet
-Art. 1
-1
-La présente ordonnance régit
-a
-b
-c
-d
-e
+# 1 Objet
 
-f
+###### Art. 1
 
-l’indemnisation kilométrique du transport d’élèves,
-le rapport à établir et le controlling,
-l'émolument pour les repas,
-le supplément pour les mesures de psychomotricité et de logopédie ainsi
-que pour l’enseignement par sections de classe,
-la taille des classes et le montant des forfaits pour les leçons de soutien,
-les frais d’exploitation généraux et les frais d’infrastructure visant à indemniser les frais supportés par les établissements particuliers de la scolarité
-obligatoire,
-l'autorisation des dépenses.
+<sup>1</sup> La présente ordonnance régit
 
-2 Indemnisation kilométrique du transport d’élèves
-Art. 2 Transports d’élèves organisés par les communes ou les établissements particuliers de la scolarité obligatoire
-1
-Le tarif au kilomètre applicable aux transports d’élèves qui sont organisés par
-les communes ou les établissements particuliers de la scolarité obligatoire est
-fondé sur les prix du marché en vigueur dans la région pour une prestation
-comparable.
-1)
+- a l’indemnisation kilométrique du transport d’élèves,
+- b le rapport à établir et le controlling,
+- c l'émolument pour les repas,
+- d \*…
+- e la taille des classes et le montant des forfaits pour les leçons de soutien, les frais d’exploitation généraux et les frais d’infrastructure visant à indem-niser les frais supportés par les établissements particuliers de la scolarité obligatoire,
+- f l'autorisation des dépenses.
 
-RSB 432.210
-RSB 432.282
-* Tableaux des modifications à la fin du document
-21-118
-2)
+# 2 Indemnisation kilométrique du transport d’élèves
 
-432.282.1
-2
+###### Art. 2 Transports d’élèves organisés par les communes ou les établissements particuliers de la scolarité obligatoire
 
-a
-b
+<sup>1</sup> Le tarif au kilomètre applicable aux transports d’élèves qui sont organisés par les communes ou les établissements particuliers de la scolarité obligatoire est fondé sur les prix du marché en vigueur dans la région pour une prestation comparable.
 
-2
+<sup>2</sup> Il se monte, TVA incluse, au maximum à
 
-Il se monte, TVA incluse, au maximum à
-2.50 francs pour les transports avec une voiture de quatre places ou
-moins,
-3.00 francs pour les transports avec un véhicule de plus de quatre places
-ou un véhicule muni d’un équipement spécial.
+- a 2.50 francs pour les transports avec une voiture de quatre places ou moins,
+- b 3.00 francs pour les transports avec un véhicule de plus de quatre places ou un véhicule muni d’un équipement spécial.
 
-Art. 3 Transports d’élèves effectués par des personnes privées
-1
-Les transports d’élèves effectués par les personnes privées sont indemnisés
-au tarif de 70 centimes le kilomètre.
+###### Art. 3 Transports d’élèves effectués par des personnes privées
 
-3 Rapport et controlling
-Art. 4 Rapport
-1
-Les établissements particuliers de la scolarité obligatoire
-a
+<sup>1</sup> Les transports d’élèves effectués par les personnes privées sont indemnisés au tarif de 70 centimes le kilomètre.
 
-présentent à l’inspection scolaire compétente, tous les trois ans, un rapport sur le contrôle des résultats et les mesures prises;
-b
-évaluent, dans le rapport, la mise en œuvre des priorités et prescriptions
-cantonales.
-2
-L’inspection scolaire compétente examine ce rapport, se rend dans les
-classes de l’établissement concerné et donne un retour écrit sur le rapport et
-sur sa visite.
-Art. 5 Controlling
-1
-L’inspection scolaire compétente détermine si nécessaire la suite de la procédure et convient de mesures pour le prochain cycle de controlling avec l’établissement particulier de la scolarité obligatoire concerné.
-2
+# 3 Rapport et controlling
 
-Tous les ans, elle mène un entretien de bilan, notamment consacré à la mise
-en œuvre des mesures, avec l’organe stratégique et la direction de l’établissement.
-3
+###### Art. 4 Rapport
 
-Lors de la troisième année du cycle de controlling, l’entretien de bilan est
-remplacé par un entretien de controlling.
+<sup>1</sup> Les établissements particuliers de la scolarité obligatoire
 
-4 Emolument pour les repas
-Art. 6
-1
-Le montant de l’émolument à prélever par les établissements particuliers de
-la scolarité obligatoire pour les repas de midi s’élève à 9.50 francs, y compris
-dans le cadre de l’école à journée continue.
+- a présentent à l’inspection scolaire compétente, tous les trois ans, un rapport sur le contrôle des résultats et les mesures prises;
+- b évaluent, dans le rapport, la mise en œuvre des priorités et prescriptions cantonales.
 
-3
+<sup>2</sup> L’inspection scolaire compétente examine ce rapport, se rend dans les classes de l’établissement concerné et donne un retour écrit sur le rapport et sur sa visite.
 
-432.282.1
+###### Art. 5 Controlling
 
-2
+<sup>1</sup> L’inspection scolaire compétente détermine si nécessaire la suite de la procédure et convient de mesures pour le prochain cycle de controlling avec l’établissement particulier de la scolarité obligatoire concerné.
 
-Pour les autres repas pris dans le cadre de l’école à journée continue, les établissements particuliers de la scolarité obligatoire peuvent prélever des émoluments ne dépassant pas les coûts effectifs.
+<sup>2</sup> Tous les ans, elle mène un entretien de bilan, notamment consacré à la mise en œuvre des mesures, avec l’organe stratégique et la direction de l’établissement.
 
-5 Indemnisation des frais supportés par les établissements
-particuliers de la scolarité obligatoire
-5.1 Supplément pour les mesures de psychomotricité et de logopédie
-ainsi que pour l’enseignement par sections de classe
-Art. 7
-1
-Le supplément au sens de l’article 49 OOSEO s’élève à
-a
-b
-c
+<sup>3</sup> Lors de la troisième année du cycle de controlling, l’entretien de bilan est remplacé par un entretien de controlling.
 
-12,5 leçons pour le cycle 1,
-7,75 leçons pour le cycle 2,
-3,5 leçons pour le cycle 3.
+# 4 Emolument pour les repas
 
-5.2 Taille des classes
-Art. 8
-1
-La taille des classes est déterminée en fonction de l’orientation des offres.
-2
+###### Art. 6
 
-a
-b
-c
+<sup>1</sup> Le montant de l’émolument à prélever par les établissements particuliers de la scolarité obligatoire pour les repas de midi s’élève à 9.50 francs, y compris dans le cadre de l’école à journée continue.
 
-Les classes comptent généralement
-entre sept et douze enfants lorsque ces derniers souffrent de troubles de
-l’apprentissage ou du développement;
-entre cinq et huit enfants lorsque ces derniers souffrent de handicaps physiques, de troubles de l’audition, de troubles de la vue ou de troubles cognitifs complexes;
-entre quatre et sept enfants lorsque ces derniers sont en situation de polyhandicap et ont besoin de soins spéciaux ou qu’ils souffrent de troubles
-de la perception, ou bien lorsque la classe se compose d’enfants ayant
-des troubles différents.
+<sup>2</sup> Pour les autres repas pris dans le cadre de l’école à journée continue, les établissements particuliers de la scolarité obligatoire peuvent prélever des émoluments ne dépassant pas les coûts effectifs.
 
-5.3 Montant des forfaits pour les leçons de soutien, pour les frais
-d’exploitation généraux et pour les frais d’infrastructure
-Art. 9 Leçons de soutien
-1
-Le forfait pour les leçons de soutien s’élève à 2450 francs par enfant, semaine d’école et leçon de soutien.
-2
+# 5 Indemnisation des frais supportés par les établissements particuliers de la scolarité obligatoire
 
-Le nombre de leçons de soutien par enfant est fixé dans la convention de
-prestations.
+## 5.1 … \*
 
-432.282.1
+###### Art. 7 \*…
 
-4
+## 5.2 Taille des classes
 
-Art. 10 Frais d’exploitation généraux
-1
-Le forfait pour les frais d’exploitation généraux s’élève à 85'000 francs par
-classe pour l’année civile 2022.
-2
+###### Art. 8
 
-Le nombre de classes est fixé dans la convention de prestations.
+<sup>1</sup> La taille des classes est déterminée en fonction de l’orientation des offres.
 
-Art. 11 Frais d’infrastructure pour les biens meubles
-1
-Le forfait pour les frais d’infrastructures pour les biens meubles s’élève à
-9080 francs par classe pour l’année civile 2022.
-2
+<sup>2</sup> Les classes comptent généralement
 
-Le nombre de classes est fixé dans la convention de prestations.
+- a entre sept et douze enfants lorsque ces derniers souffrent de troubles de l’apprentissage ou du développement;
+- b entre cinq et huit enfants lorsque ces derniers souffrent de handicaps physiques, de troubles de l’audition, de troubles de la vue ou de troubles cognitifs complexes;
+- c entre quatre et sept enfants lorsque ces derniers sont en situation de polyhandicap et ont besoin de soins spéciaux ou qu’ils souffrent de troubles de la perception, ou bien lorsque la classe se compose d’enfants ayant des troubles différents.
 
-Art. 12 Frais d’infrastructure pour les immeubles
-1
-Le forfait pour les frais d’infrastructure pour les immeubles s’élève à 43'875
-francs par classe pour l’année civile 2022, l’alinéa 2 étant réservé.
-2
+## 5.3 Montant des forfaits pour les leçons de soutien, pour les frais d’exploitation généraux et pour les frais d’infrastructure
 
-Pour les offres avec hébergement qui sont utilisées à plein temps, le forfait
-s’élève à 40'500 francs par classe pour l’année civile 2022.
-3
+###### Art. 9 Leçons de soutien
 
-Le nombre de classes est fixé dans la convention de prestations.
+<sup>1</sup> Le forfait pour les leçons de soutien s’élève à 2607,80 francs par enfant, semaine d’école et leçon de soutien pour l’année civile 2026. \*
 
-6 Autorisation des dépenses
-Art. 13
-1
-L’Office de l’école obligatoire et du conseil autorise les dépenses fixées dans
-le cadre de la convention de prestations.
+<sup>2</sup> Le nombre de leçons de soutien par enfant est fixé dans la convention de prestations.
 
-7 Entrée en vigueur
-Art. 14
-1
-La présente ordonnance de Direction entre en vigueur le 1er janvier 2022.
+<sup>3</sup> Le forfait est adapté chaque année à la hausse des salaires et à la compensation du renchérissement pour le personnel du canton. \*
 
-Berne, le 23 novembre 2021
+###### Art. 10 Frais d’exploitation généraux
 
-La directrice de l'instruction publique et de la
-culture: Häsler
+<sup>1</sup> Le forfait pour les frais d’exploitation généraux s’élève à 92'770,90 francs par classe pour l’année civile 2026. \*
 
-5
+<sup>2</sup> Le nombre de classes est fixé dans la convention de prestations.
 
-432.282.1
+###### Art. 11 Frais d’infrastructure pour les biens meubles
+
+<sup>1</sup> Le forfait pour les frais d’infrastructures pour les biens meubles s’élève à 10'308 francs par classe pour l’année civile 2026. \*
+
+<sup>2</sup> Le nombre de classes est fixé dans la convention de prestations.
+
+###### Art. 12 Frais d’infrastructure pour les immeubles
+
+<sup>1</sup> Le forfait pour les frais d’infrastructure pour les immeubles s’élève à 49'811 francs par classe pour l’année civile 2026, l’alinéa 2 étant réservé. \*
+
+<sup>2</sup> Pour les offres avec hébergement qui sont utilisées à plein temps, le forfait s’élève à 45'979 francs par classe pour l’année civile 2026. \*
+
+<sup>3</sup> Le nombre de classes est fixé dans la convention de prestations.
+
+# 6 Autorisation des dépenses
+
+###### Art. 13
+
+<sup>1</sup> L’Office de l’école obligatoire et du conseil autorise les dépenses fixées dans le cadre de la convention de prestations.
+
+# 7 Entrée en vigueur
+
+###### Art. 14
+
+<sup>1</sup> La présente ordonnance de Direction entre en vigueur le 1<sup>er</sup> janvier 2022.
+
+Berne, le 23 novembre 2021 La directrice de l'instruction publique et de la culture: Häsler
 
 Tableau des modifications par date de décision
-Décision
-23.11.2021
 
-Entrée en vigueur
-01.01.2022
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-21-118
-
-432.282.1
-
-6
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 23.11.2021 | 01.01.2022 | Texte législatif | première version | 21-118 |
+| 26.06.2026 | 01.01.2026 | Art. 1 al. 1, d | abrogé | 26-044 |
+| 26.06.2026 | 01.01.2026 | Titre 5.1 | abrogé | 26-044 |
+| 26.06.2026 | 01.01.2026 | Art. 7 | abrogé | 26-044 |
+| 26.06.2026 | 01.01.2026 | Art. 9 al. 1 | modifié | 26-044 |
+| 26.06.2026 | 01.01.2026 | Art. 9 al. 3 | introduit | 26-044 |
+| 26.06.2026 | 01.01.2026 | Art. 10 al. 1 | modifié | 26-044 |
+| 26.06.2026 | 01.01.2026 | Art. 11 al. 1 | modifié | 26-044 |
+| 26.06.2026 | 01.01.2026 | Art. 12 al. 1 | modifié | 26-044 |
+| 26.06.2026 | 01.01.2026 | Art. 12 al. 2 | modifié | 26-044 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 23.11.2021 | 01.01.2022 | première version | 21-118 |
+| Art. 1 al. 1, d | 26.06.2026 | 01.01.2026 | abrogé | 26-044 |
+| Titre 5.1 | 26.06.2026 | 01.01.2026 | abrogé | 26-044 |
+| Art. 7 | 26.06.2026 | 01.01.2026 | abrogé | 26-044 |
+| Art. 9 al. 1 | 26.06.2026 | 01.01.2026 | modifié | 26-044 |
+| Art. 9 al. 3 | 26.06.2026 | 01.01.2026 | introduit | 26-044 |
+| Art. 10 al. 1 | 26.06.2026 | 01.01.2026 | modifié | 26-044 |
+| Art. 11 al. 1 | 26.06.2026 | 01.01.2026 | modifié | 26-044 |
+| Art. 12 al. 1 | 26.06.2026 | 01.01.2026 | modifié | 26-044 |
+| Art. 12 al. 2 | 26.06.2026 | 01.01.2026 | modifié | 26-044 |
 
-Texte législatif
-
-23.11.2021
-
-Entrée en vigueur
-01.01.2022
-
-Modification
-
-Référence ROB
-
-première version
-
-21-118
+[^1]: RSB 432.210
+[^2]: RSB 432.282
