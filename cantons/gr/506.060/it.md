@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "it"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/251043/it"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260010/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordinanza della legge sulla promozione della cura degli
 ammalati e dell'assistenza alle persone anziane e bisognose
 di cure (Ordinanza della legge sulla cura degli ammalati,
 OLCA)
-del 19 dicembre 2017 (stato 1 gennaio 2025)
+del 19 dicembre 2017 (stato 1 gennaio 2026)
 
 emanata dal Governo il 19 dicembre 2017
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -757,7 +757,8 @@ Incidente maggiore
 In caso di incidenti maggiori il posto di coordinamento è l'organo di allarme e di
 coordinamento per il soccorso pre-ospedaliero. Esso allarma un capo medico
 d'urgenza, nonché un capo intervento di pronto soccorso e, allo scopo di rafforzare
-dal punto di vista del personale e del materiale i servizi di salvataggio regionali, mobilita le sezioni sanitarie di pronto intervento e gli specialisti del Care Team Grischun.
+dal punto di vista del personale e del materiale i servizi di salvataggio regionali,
+mobilita le sezioni sanitarie di pronto intervento e gli specialisti del Care Team Grischun.
 
 10.2. ORGANIZZAZIONE DEL SERVIZIO DI SALVATAGGIO
 Art. 37
@@ -1224,6 +1225,8 @@ Decisione
 18.02.2025
 18.02.2025
 18.02.2025
+28.04.2026
+28.04.2026
 
 20
 
@@ -1251,6 +1254,8 @@ Entrata in vigore
 01.01.2025
 01.01.2025
 01.01.2025
+01.01.2026
+01.01.2026
 
 Elemento
 Art. 29 cpv. 1, b)
@@ -1274,6 +1279,8 @@ Art. 29c
 Titolo 8a.
 Art. 30a
 Art. 30b
+Allegato 1
+Allegato 2
 Allegato 1
 Allegato 2
 
@@ -1301,6 +1308,8 @@ introduzione
 introduzione
 contenuto modificato
 contenuto modificato
+contenuto modificato
+contenuto modificato
 
 Rimando AGS
 2024-001
@@ -1326,6 +1335,8 @@ Rimando AGS
 2025-023
 2025-023
 2025-023
+2026-010
+2026-010
 
 506.060
 
@@ -1664,6 +1675,8 @@ Allegato 1
 Allegato 1
 Allegato 1
 Allegato 1
+Allegato 1
+Allegato 2
 Allegato 2
 Allegato 2
 Allegato 2
@@ -1691,6 +1704,7 @@ Decisione
 31.01.2023
 23.01.2024
 18.02.2025
+28.04.2026
 11.12.2018
 17.12.2019
 15.12.2020
@@ -1698,6 +1712,7 @@ Decisione
 31.01.2023
 23.01.2024
 18.02.2025
+28.04.2026
 11.12.2018
 
 Entrata in vigore
@@ -1716,6 +1731,7 @@ Entrata in vigore
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
 01.01.2019
 01.01.2020
 01.01.2021
@@ -1723,6 +1739,7 @@ Entrata in vigore
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
 01.01.2019
 
 Cambiamento
@@ -1734,6 +1751,8 @@ modifica
 modifica
 modifica
 modifica
+contenuto modificato
+contenuto modificato
 contenuto modificato
 contenuto modificato
 contenuto modificato
@@ -1766,6 +1785,7 @@ Rimando AGS
 2023-003
 2024-001
 2025-023
+2026-010
 2018-020
 2019-034
 2020-061
@@ -1773,51 +1793,14 @@ Rimando AGS
 2023-003
 2024-001
 2025-023
+2026-010
 2018-020
 
 506.060-A1
 
 Allegato 1: Case per anziani e di cura e unità di cura
 (art. 16 cpv. 7)
-(Stato 1° gennaio 2025)
-
-Cure
-
-Costi complessivi riconosciuti
-
-Pensione
-
-min./giorno di
-fr./giorno
-cura
-nessuno
-145.–
-0 - 20
-145.–
-21 - 40
-145.–
-41 - 60
-145.–
-61 - 80
-145.–
-81 - 100
-145.–
-101 - 120
-145.–
-121 - 140
-145.–
-145.–
-141 - 160
-145.–
-161 - 180
-145.–
-181 - 200
-145.–
-201 - 220
-145.–
-> 220
-
-Assistenza
+(stato 1° gennaio 2026)
 
 0
 1
@@ -1833,6 +1816,14 @@ Assistenza
 11
 12
 
+Costi complessivi riconosciuti
+
+Cure
+
+Assistenza
+
+Pensione
+
 Bisogno di cure in minuti
 
 Livello di cura
@@ -1840,59 +1831,80 @@ Livello di cura
 1. Costi riconosciuti delle case per anziani e di cura e delle unità
 di cura
 
-fr./giorno
-
-fr./giorno
-
-fr./giorno
-
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-
+min./giorno di
+fr./giorno fr./giorno fr./giorno fr./giorno
+cura
 0.–
-14.30
-42.90
-71.50
-100.10
-128.70
-157.30
-185.90
-214.50
-243.10
-271.70
-300.30
-328.90
-
-187.–
-201.30
-229.90
-258.50
-287.10
-315.70
-344.30
-372.90
-401.50
-430.10
-458.70
-487.30
-515.90
+189.–
+nessuno
+146.–
+43.–
+14.40
+203.40
+0 - 20
+146.–
+43.–
+43.20
+232.20
+21 - 40
+146.–
+43.–
+72.–
+261.–
+41 - 60
+146.–
+43.–
+100.80
+289.80
+61 - 80
+146.–
+43.–
+129.60
+318.60
+81 - 100
+146.–
+43.–
+158.40
+347.40
+101 - 120
+146.–
+43.–
+187.20
+376.20
+121 - 140
+146.–
+43.–
+146.–
+216.–
+405.–
+141 - 160
+43.–
+146.–
+244.80
+433.80
+161 - 180
+43.–
+146.–
+273.60
+462.60
+181 - 200
+43.–
+146.–
+302.40
+491.40
+201 - 220
+43.–
+146.–
+331.20
+520.20
+> 220
+43.–
 
 1
 
 506.060-A1
 
-Per la cura e l'assistenza a ospiti straordinariamente bisognosi di cure e assistenza possono essere riconosciuti in aggiunta 85.80 franchi all'ora.
+Per la cura e l'assistenza a ospiti straordinariamente bisognosi di cure e assistenza possono essere riconosciuti in aggiunta 86.40 franchi all'ora.
 Costi supplementari possono essere riconosciuti fino a un onere di 7,5 ore al
 giorno, al netto dell'onere conformemente al livello di cura stabilito.
 
@@ -1951,36 +1963,36 @@ fr./giorno
 
 fr./giorno
 
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
-145.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
+146.–
 
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
-42.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
 
 0.–
-4.70
+4.80
 23.–
 23.–
 23.–
@@ -1993,19 +2005,19 @@ fr./giorno
 23.–
 23.–
 
-187.–
-191.70
-210.–
-210.–
-210.–
-210.–
-210.–
-210.–
-210.–
-210.–
-210.–
-210.–
-210.–
+189.–
+193.80
+212.–
+212.–
+212.–
+212.–
+212.–
+212.–
+212.–
+212.–
+212.–
+212.–
+212.–
 
 506.060-A1
 3. Supplementi e riduzioni sui costi riconosciuti
@@ -2015,8 +2027,8 @@ a) infrastruttura: locazione di una camera con una superficie di base superiore 
 giorno di cura per la superficie di base che supera i 30m2;
 b) supplementi individuali per comfort (ad es. servizio in camera non dovuto a
 malattia o disabilità): 20 per cento di supplemento sui costi complessivi dimostrati;
-c) per un soggiorno a scopo di vacanze inferiore a quattro settimane: 250 franchi o
-10 franchi al giorno.
+c) per un soggiorno a scopo di vacanze inferiore a quattro settimane: 300 franchi o
+20 franchi al giorno.
 I supplementi individuali devono essere indicati singolarmente e non possono essere
 riscossi in generale per livello di cura. Essi vanno stabiliti in modo chiaro e comprensibile negli accordi tra le case di cura e i loro ospiti. Si deve anche badare alla
 situazione finanziaria degli ospiti, poiché i supplementi per infrastruttura e quelli
@@ -2030,7 +2042,7 @@ Sui costi riconosciuti devono essere applicate almeno le seguenti riduzioni:
 a) per camere doppie e triple: 10 franchi per giorno di cura;
 b) senza bagno privato: 10 franchi per giorno di cura;
 c) in caso di assenza possono essere fatturati a partire dal primo giorno soltanto i
-costi di pensione dedotti 15 franchi (al massimo fr. 130.– al giorno).
+costi di pensione dedotti 15 franchi (al massimo fr. 131.– al giorno).
 
 4. Strutture diurne e notturne delle case per anziani e di cura e
 delle unità di cura
@@ -2054,21 +2066,14 @@ b) costi per l'assistenza 100%.
 506.060-A2
 
 Allegato 2: Servizi di cura e assistenza a domicilio (art. 20 cpv. 3)
-(Stato 1° gennaio 2025)
+(stato 1° gennaio 2026)
 
 1. Costi riconosciuti dei servizi di cura e assistenza a domicilio
 
-Prestazioni OPre a1
+Prestazioni OPre b 2
 (fr. all'ora)
 
-Prestazioni OPre b2
-(fr. all'ora)
-
-Prestazioni OPre c3
-(fr. all'ora)
-
-Media delle
-prestazioni di cura
+Prestazioni OPre c 3
 (fr. all'ora)
 
 Prestazioni di cure acute e
@@ -2078,24 +2083,21 @@ Prestazioni di economia
 domestica e di assistenza
 (fr. all'ora)
 
-Servizio pasti (fr. per pasto)
-
-Prestazioni di cura
+Servizio pasti
+(fr. per pasto)
 
 Servizi di cura e assistenza a domicilio
 con mandato di prestazioni comunale
 
-121.40
+118.30
 
-111.90
+111.80
 
-99.20
-
-(104.80)
+101.20 (105.90)
 
 100.–
 
-89.10
+91.50
 
 22.90
 
@@ -2103,22 +2105,29 @@ Servizi di cura e assistenza a domicilio
 senza mandato di
 prestazioni comunale
 
-103.20
+100.60
 
-95.10
+95.–
 
-84.30
+86.–
+
+85.–
 
 Infermieri diplomati
 riconosciuti
 
-85.–
+Media delle
+prestazioni di cura
+(fr. all'ora)
 
-94.30
+Prestazioni OPre a 1
+(fr. all'ora)
+
+Prestazioni di cura
+
+95.30
 
 90.–
-
-1
 
 Valutazione, consigli e coordinamento (art. 7 cpv. 2 lett. a dell'ordinanza del DFI sulle prestazioni
 dell'assicurazione obbligatoria delle cure medico-sanitarie [ordinanza sulle prestazioni, OPre,
@@ -2127,16 +2136,24 @@ RS 832.112.31])
 Esami e cure (art. 7 cpv. 2 lett. b OPre)
 3
 Cure di base (art. 7 cpv. 2 lett. c OPre)
+1
 
 1
 
 506.060-A2
+Per prestazioni in relazione a cure di base secondo l'art. 7 cpv. 2 lett. c dell'ordinanza del Dipartimento federale dell'interno (DFI) sulle prestazioni dell'assicurazione obbligatoria delle
+cure medico-sanitarie (ordinanza sulle prestazioni, OPre; RS 832.112.31) che non comportano
+tempi di trasferta, i costi riconosciuti vengono ridotti di 14.– franchi all'ora nel caso di servizi
+con mandato di prestazioni comunale e di 11.90 franchi all'ora nel caso di servizi senza mandato di prestazioni comunale.
 
 Prestazioni di cura (fr. all'ora)
 
-Prestazioni di cure acute e transitorie (fr. all'ora)
+Prestazioni di cure acute
+e transitorie (fr. all'ora)
 
-Prestazioni di economia domestica e di assistenza (fr. all'ora)
+Prestazioni di economia
+domestica e di assistenza
+(fr. all'ora)
 
 Servizio pasti (fr. per pasto)
 
