@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)"
 short: "StromVG"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2007-418-20250101-de-xml-10.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2007-418-20260101-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Stromversorgung
 
 (Stromversorgungsgesetz, StromVG)
 
-vom 23. März 2007 (Stand am 1. Januar 2025)
+vom 23. März 2007 (Stand am 1. Januar 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -67,7 +67,7 @@ In diesem Gesetz bedeuten:
 - e*.*[^7] *Regelenergie:* automatisch oder manuell abrufbarer Einsatz von Elektrizität zur Einhaltung des geplanten Elektrizitätsaustausches und zur Gewährleistung des sicheren Netzbetriebes;
 - e<sup>bis</sup>.[^8] *Bilanzgruppe:* rechtlicher Zusammenschluss von Teilnehmern am Elektrizitätsmarkt, um gegenüber der nationalen Netzgesellschaft eine gemeinsame Mess- und Abrechnungseinheit innerhalb der Regelzone Schweiz zu bilden;
 - e<sup>ter</sup>.[^9] *Ausgleichsenergie:* Elektrizität, die zum Ausgleich der Differenz zwischen dem effektiven Bezug oder der effektiven Lieferung einer Bilanzgruppe und deren Bezug beziehungsweise deren Lieferung nach Fahrplan in Rechnung gestellt wird.
-- f. *Regelzone*: Gebiet, für dessen Netzregelung die nationale Netzgesellschaft verantwortlich ist. Die Regelzone wird physikalisch durch Messstellen festgelegt;
+- f.[^10] *Regelzone:* Gebiet, für dessen Netzregelung die nationale Netzgesellschaft verantwortlich ist; die Regelzone wird physikalisch durch Messpunkte festgelegt;
 - g. *Systemdienstleistungen*: Die für den sicheren Betrieb der Netze notwendigen Hilfsdienste. Diese umfassen insbesondere Systemkoordination, Bilanzmanagement, Primärregelung, Schwarzstart- und Inselbetriebsfähigkeit von Erzeugern, Spannungshaltung (inkl. Anteil Blindenergie), betriebliche Messungen und Ausgleich der Wirkverluste;
 - h. *Übertragungsnetz*: Elektrizitätsnetz, das der Übertragung von Elektrizität über grössere Distanzen im Inland sowie dem Verbund mit den ausländischen Netzen dient und in der Regel auf der Spannungsebene 220/380 kV betrieben wird;
 - i. *Verteilnetz*: Elektrizitätsnetz hoher, mittlerer oder niederer Spannung zum Zwecke der Belieferung von Endverbrauchern oder Elektrizitätsversorgungsunternehmen.
@@ -80,7 +80,7 @@ In diesem Gesetz bedeuten:
 
 ###### Art. 5 Netzgebiete und Anschlussgarantie
 
-<sup>1</sup> Die Kantone bezeichnen die Netzgebiete der auf ihrem Gebiet tätigen Netzbetreiber. Die Zuteilung eines Netzgebietes muss diskriminierungsfrei und transparent erfolgen; sie kann mit einem Leistungsauftrag an den Netzbetreiber verbunden werden.[^10]
+<sup>1</sup> Die Kantone bezeichnen die Netzgebiete der auf ihrem Gebiet tätigen Netzbetreiber. Die Zuteilung eines Netzgebietes muss diskriminierungsfrei und transparent erfolgen; sie kann mit einem Leistungsauftrag an den Netzbetreiber verbunden werden.[^11]
 
 <sup>2</sup> Netzbetreiber sind verpflichtet, in ihrem Netzgebiet alle Endverbraucher innerhalb der Bauzone und ganzjährig bewohnte Liegenschaften und Siedlungen ausserhalb der Bauzone sowie alle Elektrizitätserzeuger an das Elektrizitätsnetz anzuschliessen.
 
@@ -90,24 +90,24 @@ In diesem Gesetz bedeuten:
 
 <sup>5</sup> Der Bundesrat legt transparente und diskriminierungsfreie Regeln für die Zuordnung von Endverbrauchern zu einer bestimmten Spannungsebene fest. Er kann entsprechende Regeln für Elektrizitätserzeuger und Netzbetreiber festlegen. Er kann die Endverbraucher und Netzbetreiber beim Wechsel von Anschlüssen zur anteilsmässigen Abgeltung von Kapitalkosten nicht mehr oder nur noch teilweise genutzter Anlagen und zeitlich befristet zum Ausgleich der Beeinträchtigung der Netznutzungsentgelte verpflichten.
 
-###### Art. 6 Lieferpflicht und Tarifgestaltung in der Grundversorgung[^11]
+###### Art. 6 Lieferpflicht und Tarifgestaltung in der Grundversorgung[^12]
 
-<sup>1</sup> Die Verteilnetzbetreiber treffen die erforderlichen Massnahmen, damit sie in ihrem Netzgebiet den festen Endverbrauchern und den Endverbrauchern, die auf den Netzzugang verzichten, jederzeit die gewünschte Menge an Elektrizität mit der erforderlichen Qualität und zu angemessenen Tarifen liefern können.[^12]
+<sup>1</sup> Die Verteilnetzbetreiber treffen die erforderlichen Massnahmen, damit sie in ihrem Netzgebiet den festen Endverbrauchern und den Endverbrauchern, die auf den Netzzugang verzichten, jederzeit die gewünschte Menge an Elektrizität mit der erforderlichen Qualität und zu angemessenen Tarifen liefern können.[^13]
 
 <sup>2</sup> Als feste Endverbraucher im Sinne dieses Artikels gelten die Haushalte und die anderen Endverbraucher mit einem Jahresverbrauch von weniger als 100 MWh pro Verbrauchsstätte.
 
-<sup>2bis</sup> Die Verteilnetzbetreiber bieten in der Grundversorgung als Standard ein Elektrizitätsprodukt an, das insbesondere auf der Nutzung von inländischer erneuerbarer Energie beruht (Standardstromprodukt).[^13]
+<sup>2bis</sup> Die Verteilnetzbetreiber bieten in der Grundversorgung als Standard ein Elektrizitätsprodukt an, das insbesondere auf der Nutzung von inländischer erneuerbarer Energie beruht (Standardstromprodukt).[^14]
 
-<sup>3</sup> Die Verteilnetzbetreiber legen in ihren Netzgebieten für feste Endverbraucher mit gleichartiger Verbrauchscharakteristik, die von der gleichen Spannungsebene Elektrizität beziehen, einen einheitlichen Elektrizitätstarif fest.[^14] Die Elektrizitätstarife sind für mindestens ein Jahr fest und sind aufgeschlüsselt nach Netznutzung, Energielieferung, Abgaben und Leistungen an Gemeinwesen zu veröffentlichen.
+<sup>3</sup> Die Verteilnetzbetreiber legen in ihren Netzgebieten für feste Endverbraucher mit gleichartiger Verbrauchscharakteristik, die von der gleichen Spannungsebene Elektrizität beziehen, einen einheitlichen Elektrizitätstarif fest.[^15] Die Elektrizitätstarife sind für mindestens ein Jahr fest und sind aufgeschlüsselt nach Netznutzung, Energielieferung, Abgaben und Leistungen an Gemeinwesen zu veröffentlichen.
 
-<sup>4</sup> Für die Festlegung des Tarifbestandteils der Netznutzung gelten die Artikel 14−15*a*. Für den Tarifbestandteil der Energielieferung haben die Verteilnetzbetreiber eine Kostenträgerrechnung zu führen.[^15] Der Umstand, dass feste Endverbraucher gegebenenfalls auch Energie einspeisen, darf bei der Festlegung des Tarifbestandteils der Energielieferung nicht berücksichtigt werden.[^16]
+<sup>4</sup> Für die Festlegung des Tarifbestandteils der Netznutzung gelten die Artikel 14−15*a*. Für den Tarifbestandteil der Energielieferung haben die Verteilnetzbetreiber eine Kostenträgerrechnung zu führen.[^16] Der Umstand, dass feste Endverbraucher gegebenenfalls auch Energie einspeisen, darf bei der Festlegung des Tarifbestandteils der Energielieferung nicht berücksichtigt werden.[^17]
 
 <sup>5</sup>
 
 Die Verteilnetzbetreiber setzen in der Grundversorgung die folgenden, durch den Bundesrat festzulegenden Mindestanteile an Elektrizität ab:
 
 - a. einen Mindestanteil von ihrer erweiterten Eigenproduktion aus erneuerbaren Energien aus dem Inland;
-- b. einen Mindestanteil Elektrizität aus erneuerbaren Energien aus Anlagen im Inland; reicht ihre erweiterte Eigenproduktion dafür nicht, so beschaffen sie die nötigen inländischen Mengen über mittel- und langfristige Bezugsverträge.[^17]
+- b. einen Mindestanteil Elektrizität aus erneuerbaren Energien aus Anlagen im Inland; reicht ihre erweiterte Eigenproduktion dafür nicht, so beschaffen sie die nötigen inländischen Mengen über mittel- und langfristige Bezugsverträge.[^18]
 
 <sup>5bis</sup>
 
@@ -120,15 +120,15 @@ Die Verteilnetzbetreiber beachten ausserdem die folgenden Grundsätze:
   In die Grundversorgungstarife dürfen nebst einem angemessenen Gewinn eingerechnet werden:
   - 1. bei eigenen Anlagen oder beteiligungsbedingten Bezügen: die durchschnittlichen Gestehungskosten dieser ganzen Produktion;
   - 2. bei Bezugsverträgen: die Beschaffungskosten;
-  - 3. bei Abnahmen nach Artikel 15 EnG[^18]: die entsprechende Vergütung.[^19]
+  - 3. bei Abnahmen nach Artikel 15 EnG[^19]: die entsprechende Vergütung.[^20]
 
-<sup>5ter</sup> Die Verteilnetzbetreiber dürfen Kosten aufgrund von Zielvorgaben zur Steigerung der Effizienz nach Artikel 46*b* EnG nur anteilsmässig den festen Endverbrauchern und den Endverbrauchern, die auf den Netzzugang verzichten, belasten. Der Bundesrat kann diese Kosten begrenzen.[^20]
+<sup>5ter</sup> Die Verteilnetzbetreiber dürfen Kosten aufgrund von Zielvorgaben zur Steigerung der Effizienz nach Artikel 46*b* EnG nur anteilsmässig den festen Endverbrauchern und den Endverbrauchern, die auf den Netzzugang verzichten, belasten. Der Bundesrat kann diese Kosten begrenzen.[^21]
 
 <sup>6</sup> Feste Endverbraucher haben keinen Anspruch auf Netzzugang nach Artikel 13 Absatz 1.
 
-<sup>7</sup> Für den Zusammenschluss zum Eigenverbrauch gelten die Artikel 17 und 18 EnG.[^21]
+<sup>7</sup> Für den Zusammenschluss zum Eigenverbrauch gelten die Artikel 17 und 18 EnG.[^22]
 
-###### Art. 7[^22]
+###### Art. 7[^23]
 
 ## 2. Abschnitt: Sicherstellung der Versorgung
 
@@ -143,23 +143,23 @@ Die Netzbetreiber koordinieren ihre Tätigkeiten. Ihnen obliegt insbesondere:
 - c. die Bereitstellung der benötigten Reserveleitungskapazität;
 - d. die Erarbeitung der technischen und betrieblichen Mindestanforderungen für den Netzbetrieb. Sie berücksichtigen dabei internationale Normen und Empfehlungen anerkannter Fachorganisationen.
 
-<sup>1bis</sup> Die Erzeuger, die Endverbraucher und die Speicherbetreiber unterstützen ihren Netzbetreiber bei Massnahmen zur Gewährleistung des sicheren Netzbetriebs. Sie befolgen seine Anweisungen bei Anordnungen nach Artikel 20*a*. Diese Pflichten gelten sinngemäss auch zwischen Netzbetreibern mit verbundenen Netzen.[^23]
+<sup>1bis</sup> Die Erzeuger, die Endverbraucher und die Speicherbetreiber unterstützen ihren Netzbetreiber bei Massnahmen zur Gewährleistung des sicheren Netzbetriebs. Sie befolgen seine Anweisungen bei Anordnungen nach Artikel 20*a*. Diese Pflichten gelten sinngemäss auch zwischen Netzbetreibern mit verbundenen Netzen.[^24]
 
-<sup>2</sup> …[^24]
+<sup>2</sup> …[^25]
 
-<sup>3</sup> Die Netzbetreiber orientieren die Eidgenössische Elektrizitätskommission (ElCom) jährlich über den Betrieb und die Belastung der Netze sowie über ausserordentliche Ereignisse.[^25]
+<sup>3</sup> Die Netzbetreiber orientieren die Eidgenössische Elektrizitätskommission (ElCom) jährlich über den Betrieb und die Belastung der Netze sowie über ausserordentliche Ereignisse.[^26]
 
-<sup>4</sup> Der Bundesrat kann für Betreiber kleiner Verteilnetze Erleichterungen in Bezug auf die Pflichten nach Absatz 3 vorsehen.[^26]
+<sup>4</sup> Der Bundesrat kann für Betreiber kleiner Verteilnetze Erleichterungen in Bezug auf die Pflichten nach Absatz 3 vorsehen.[^27]
 
 <sup>5</sup> Der Bundesrat sieht für Pflichtverletzungen Sanktionen einschliesslich Ersatzvornahmen vor.
 
-###### Art. 8a[^27] Schutz vor Cyberbedrohungen
+###### Art. 8a[^28] Schutz vor Cyberbedrohungen
 
 <sup>1</sup> Die Netzbetreiber, die Erzeuger und die Speicherbetreiber müssen Massnahmen für einen angemessenen Schutz ihrer Anlagen vor Cyberbedrohungen treffen.
 
 <sup>2</sup> Der Bundesrat kann Ausnahmen vorsehen und, sofern zur Sicherstellung der Versorgung notwendig, die Pflicht nach Absatz 1 auf andere Dienstleister im Bereich der Elektrizitätsversorgung ausdehnen.
 
-###### Art. 8b[^28] Energiereserve für kritische Versorgungssituationen
+###### Art. 8b[^29] Energiereserve für kritische Versorgungssituationen
 
 <sup>1</sup> Zur Absicherung gegen ausserordentliche Situationen wie kritische Versorgungsengpässe oder -ausfälle kann eine Energiereserve gebildet werden.
 
@@ -192,7 +192,7 @@ Der Bundesrat regelt die Einzelheiten und kann insbesondere Folgendes vorsehen:
 - h. ein Aufgeld zulasten der Bilanzgruppen, die einen Abruf veranlasst haben;
 - i. die allfällige Vorhaltung von Leistung.
 
-###### Art. 8c[^29] Erfassung und Weitergabe der Speicherseedaten
+###### Art. 8c[^30] Erfassung und Weitergabe der Speicherseedaten
 
 <sup>1</sup> Der Bundesrat bezeichnet eine Stelle für die Erfassung von Füllstands-, Abfluss- und Zuflussdaten der Speicherseen. Die Kraftwerksbetreiber stellen ihr alle dazu erforderlichen Daten und Informationen zur Verfügung.
 
@@ -223,7 +223,7 @@ Wird ein Gewinn erwirtschaftet, so müssen allfällige Abgeltungen für Mehrkost
 - a. die Reduktion der Übertragungskosten der Hochspannungsnetze;
 - b. die Verstärkung oder den Ausbau der Hochspannungsnetze.
 
-###### Art. 9a[^30] Zubau für die Stromproduktion im Winter
+###### Art. 9a[^31] Zubau für die Stromproduktion im Winter
 
 <sup>1</sup> Zur Stärkung der Versorgungssicherheit im Winter soll per 2040 ein Zubau von Kraftwerken zur Erzeugung von erneuerbarer Energie von mindestens 6 TWh realisiert und unterstützt werden. Davon müssen mindestens 2 TWh sicher abrufbar sein.
 
@@ -233,7 +233,7 @@ Wird ein Gewinn erwirtschaftet, so müssen allfällige Abgeltungen für Mehrkost
 
 Für Speicherwasserkraftwerke nach Anhang 2 sowie für das Wasserkraftwerk Chlus gilt, dass:
 
-- a. sie nur planungspflichtig sind, wenn eine Anlage an einem neuen Standort vorgesehen ist; dabei beschränkt sich die Planungspflicht auf die Durchführung eines Richtplanverfahrens nach Artikel 8 Absatz 2 des Raumplanungsgesetzes vom 22. Juni 1979[^31];
+- a. sie nur planungspflichtig sind, wenn eine Anlage an einem neuen Standort vorgesehen ist; dabei beschränkt sich die Planungspflicht auf die Durchführung eines Richtplanverfahrens nach Artikel 8 Absatz 2 des Raumplanungsgesetzes vom 22. Juni 1979[^32];
 - b. ihr Bedarf ausgewiesen ist;
 - c. sie standortgebunden sind;
 - d. das Interesse an ihrer Realisierung anderen nationalen Interessen grundsätzlich vorgeht; und
@@ -241,7 +241,7 @@ Für Speicherwasserkraftwerke nach Anhang 2 sowie für das Wasserkraftwerk Chlus
 
 <sup>4</sup>
 
-Für Solar- und Windkraftanlagen von nationalem Interesse nach Artikel 12 EnG[^32], die in einem geeigneten Gebiet nach Artikel 10 Absatz 1 EnG und Artikel 8*b* des Raumplanungsgesetzes vom 22. Juni 1979, aber ausserhalb von Objekten nach Artikel 5 des Bundesgesetzes vom 1. Juli 1966[^33] über den Natur- und Heimatschutz vorgesehen sind, gilt dass:
+Für Solar- und Windkraftanlagen von nationalem Interesse nach Artikel 12 EnG[^33], die in einem geeigneten Gebiet nach Artikel 10 Absatz 1 EnG und Artikel 8*b* des Raumplanungsgesetzes vom 22. Juni 1979, aber ausserhalb von Objekten nach Artikel 5 des Bundesgesetzes vom 1. Juli 1966[^34] über den Natur- und Heimatschutz vorgesehen sind, gilt dass:
 
 - a. ihr Bedarf ausgewiesen ist;
 - b. sie standortgebunden sind; und
@@ -251,17 +251,17 @@ Für Solar- und Windkraftanlagen von nationalem Interesse nach Artikel 12 EnG[^3
 
 <sup>6</sup> Der Bundesrat regelt die Einzelheiten. Er kann insbesondere vorsehen, dass Unternehmen, die Projekte nach Absatz 5 nicht realisieren, die Projektunterlagen anderen Interessierten zugänglich machen müssen.
 
-###### Art. 9a<sup>bis</sup>[^34] Versorgungssicherheit durch Energieeffizienz
+###### Art. 9a<sup>bis</sup>[^35] Versorgungssicherheit durch Energieeffizienz
 
 <sup>1</sup> Zur Stärkung der Versorgungssicherheit im Winter sind Massnahmen der Energieeffizienz umzusetzen, die bis spätestens 2035 zu einer Reduktion des Stromverbrauchs um 2 TWh führen.
 
-<sup>2</sup> Zeichnet sich ab, dass die angestrebten Effizienzgewinne nach Absatz 1 nicht erreicht werden können, so kann der Ausbau erneuerbarer Kraftwerke nach dem EnG[^35] intensiviert werden.
+<sup>2</sup> Zeichnet sich ab, dass die angestrebten Effizienzgewinne nach Absatz 1 nicht erreicht werden können, so kann der Ausbau erneuerbarer Kraftwerke nach dem EnG[^36] intensiviert werden.
 
-## 3. Abschnitt:[^36] Netzentwicklung
+## 3. Abschnitt:[^37] Netzentwicklung
 
-###### Art. 9a<sup>ter</sup>[^37] Szenariorahmen
+###### Art. 9a<sup>ter</sup>[^38] Szenariorahmen
 
-<sup>1</sup> Das BFE erstellt einen Szenariorahmen als Grundlage für die Netzplanung der Übertragungsnetze und Verteilnetze hoher Spannung. Es stützt sich dabei auf die energiepolitischen Ziele des Bundes und auf die gesamtwirtschaftlichen Rahmendaten und berücksichtigt das internationale Umfeld. Der Szenariorahmen geht von einer Gesamtenergiebetrachtung aus.[^38]
+<sup>1</sup> Das BFE erstellt einen Szenariorahmen als Grundlage für die Netzplanung der Übertragungsnetze und Verteilnetze hoher Spannung. Es stützt sich dabei auf die energiepolitischen Ziele des Bundes und auf die gesamtwirtschaftlichen Rahmendaten und berücksichtigt das internationale Umfeld. Der Szenariorahmen geht von einer Gesamtenergiebetrachtung aus.[^39]
 
 <sup>2</sup> Bei der Erstellung des Szenariorahmens bezieht das BFE die Kantone, die nationale Netzgesellschaft, die übrigen Netzbetreiber und weitere Betroffene angemessen mit ein. Diese stellen dem BFE die dafür erforderlichen Auskünfte und Unterlagen unentgeltlich zur Verfügung.
 
@@ -277,7 +277,7 @@ Für Solar- und Windkraftanlagen von nationalem Interesse nach Artikel 12 EnG[^3
 
 <sup>1</sup> Jeder Netzbetreiber bestimmt die Grundsätze, die bei der Netzplanung anzuwenden sind.
 
-<sup>2</sup> Bei der Bestimmung der Grundsätze ist namentlich zu berücksichtigen, dass das Netz in der Regel nur dann auszubauen ist, wenn die Gewährleistung eines sicheren, leistungsfähigen und effizienten Netzes während des gesamten Planungshorizontes nicht durch eine Optimierung oder Verstärkung erreicht werden kann.
+<sup>2</sup> Bei der Bestimmung der Grundsätze ist namentlich zu berücksichtigen, dass das Netz in der Regel nur dann auszubauen ist, wenn die Gewährleistung eines sicheren, leistungsfähigen und effizienten Netzes während des gesamten Planungshorizonts nicht durch eine Optimierung, einschliesslich der Nutzung von Flexibilität, oder eine Verstärkung erreicht werden kann.[^40]
 
 <sup>3</sup> Die ElCom kann Minimalanforderungen festlegen.
 
@@ -291,7 +291,7 @@ Für Solar- und Windkraftanlagen von nationalem Interesse nach Artikel 12 EnG[^3
 
 ###### Art. 9d Mehrjahrespläne
 
-<sup>1</sup> Die Netzbetreiber erstellen für ihre Netze mit einer Nennspannung von über 36 kV auf der Grundlage des Szenariorahmens und entsprechend dem weiteren Bedarf für ihr Netzgebiet einen auf den Zeitraum des Szenariorahmens ausgelegten Entwicklungsplan (Mehrjahresplan). Die nationale Netzgesellschaft legt ihren Mehrjahresplan innerhalb von zwölf Monaten nach Genehmigung des letzten Szenariorahmens durch den Bundesrat der ElCom zur Prüfung vor.[^39]
+<sup>1</sup> Die Netzbetreiber erstellen für ihre Netze mit einer Nennspannung von über 36 kV auf der Grundlage des Szenariorahmens und entsprechend dem weiteren Bedarf für ihr Netzgebiet einen auf den Zeitraum des Szenariorahmens ausgelegten Entwicklungsplan (Mehrjahresplan). Die nationale Netzgesellschaft legt ihren Mehrjahresplan innerhalb von zwölf Monaten nach Genehmigung des letzten Szenariorahmens durch den Bundesrat der ElCom zur Prüfung vor.[^41]
 
 <sup>2</sup>
 
@@ -334,7 +334,7 @@ Die nationale Netzgesellschaft veröffentlicht ihren von der ElCom geprüften Me
 
 <sup>2</sup> Der Bundesrat kann Mindestanforderungen für die Vereinheitlichung der Rechnungslegung und Kostenrechnung erlassen.
 
-###### Art. 12[^40] Information und Rechnungsstellung
+###### Art. 12[^42] Information und Rechnungsstellung
 
 <sup>1</sup>
 
@@ -342,7 +342,7 @@ Die Netzbetreiber stellen die für die Netznutzung nötigen Informationen leicht
 
 - a. die Netznutzungstarife;
 - b. die Elektrizitätstarife;
-- c. …
+- c. die Messtarife;
 - d. die Jahressumme der Netznutzungsentgelte;
 - e. die technischen und betrieblichen Mindestanforderungen für den Netzanschluss;
 - f. die Grundlagen zur Berechnung allfälliger Netzkostenbeiträge; und
@@ -354,12 +354,12 @@ Die Rechnungen, die den Endverbrauchern gestellt werden, müssen transparent und
 
 - a. das Entgelt für die Elektrizität;
 - b. das Netznutzungsentgelt;
-- c. …
+- c. das Messentgelt;
 - d. die Abgaben und Leistungen an Gemeinwesen;
-- e. der Netzzuschlag nach Artikel 35 EnG[^41];
+- e. der Netzzuschlag nach Artikel 35 EnG[^43];
 - f. die Kosten der Energiereserve nach Artikel 8*b*;
 - g. die Kosten für Netz- und Anschlussverstärkungen nach Artikel 15*b*;
-- h.[^42] die Kosten der Unterstützungsmassnahmen gemäss Artikel 14<sup>bis</sup>.
+- h.[^44] die Kosten der Unterstützungsmassnahmen gemäss Artikel 14<sup>bis</sup>.
 
 <sup>3</sup> Die Netzbetreiber dürfen den Endverbrauchern bei einem Lieferantenwechsel auf den vertraglich vorgesehenen Kündigungstermin keine Kosten für den Wechsel auferlegen.
 
@@ -378,31 +378,31 @@ Der Netzzugang kann mit schriftlicher Begründung innert zehn Arbeitstagen seit 
 - c. bei grenzüberschreitender Netznutzung vom ausländischen Staat kein Gegenrecht gewährt wird; oder
 - d. eine Ausnahme nach Artikel 17 Absatz 6 vorliegt.
 
-<sup>3</sup> …[^43]
+<sup>3</sup> …[^45]
 
-###### Art. 14 Netznutzungsentgelt
+###### Art. 14 Netznutzungsentgelt und Netznutzungstarife[^46]
 
-<sup>1</sup> Das Entgelt für die Netznutzung darf die anrechenbaren Kosten sowie die Abgaben und Leistungen an Gemeinwesen nicht übersteigen.
+<sup>1</sup> Das Netznutzungsentgelt darf die anrechenbaren Kosten sowie die Abgaben und Leistungen an Gemeinwesen nicht übersteigen. Deckungsdifferenzen sind zeitnah auszugleichen.[^47]
 
 <sup>2</sup> Das Netznutzungsentgelt ist von den Endverbrauchern je Ausspeisepunkt zu entrichten.
 
 <sup>3</sup>
 
-Für die Festlegung der Netznutzungstarife gilt:
+Es wird auf der Basis der Netznutzungstarife erhoben. Diese sind für ein Jahr fest und von den Netzbetreibern gemäss den folgenden Grundsätzen festzulegen:[^48]
 
-- a. Sie müssen einfache Strukturen aufweisen und die von den Endverbrauchern verursachten Kosten widerspiegeln.
+- a.[^49] Sie müssen nachvollziehbare Strukturen aufweisen und die von den Endverbrauchern verursachten Kosten widerspiegeln.
 - b. Sie müssen unabhängig von der Distanz zwischen Ein- und Ausspeisepunkt sein.
-- c.[^44] Sie müssen sich am Bezugsprofil orientieren und im Netz eines Netzbetreibers pro Spannungsebene und Kundengruppe einheitlich sein.
-- d.[^45] …
-- e.[^46] Sie müssen den Zielen einer effizienten Netzinfrastruktur und Elektrizitätsverwendung Rechnung tragen.
+- c.[^50] Sie müssen sich am Bezugsprofil orientieren und im Netz eines Netzbetreibers pro Spannungsebene und Kundengruppe einheitlich sein.
+- d.[^51] …
+- e.[^52] Sie müssen den Zielen einer effizienten Netzinfrastruktur und Elektrizitätsverwendung Rechnung tragen und Anreize für einen stabilen und sicheren Netzbetrieb setzen.
 
-<sup>3bis</sup> Kosten, die die Netzbetreiber individuell in Rechnung stellen, dürfen bei der Festlegung des Netznutzungsentgelts nicht berücksichtigt werden.[^47]
+<sup>3bis</sup> Kosten, die die Netzbetreiber individuell in Rechnung stellen, dürfen bei der Festlegung der Netznutzungstarife nicht berücksichtigt werden.[^53]
 
 <sup>4</sup> Die Kantone treffen die geeigneten Massnahmen zur Angleichung unverhältnismässiger Unterschiede der Netznutzungstarife in ihrem Gebiet. Falls diese Massnahmen nicht ausreichen, trifft der Bundesrat andere geeignete Massnahmen. Er kann insbesondere einen Ausgleichsfonds mit obligatorischer Beteiligung aller Netzbetreiber anordnen. Die Effizienz des Netzbetriebs muss gewahrt bleiben. Bei Zusammenschlüssen von Netzbetreibern besteht eine Übergangsfrist von fünf Jahren ab dem Zusammenschluss.
 
 <sup>5</sup> Die im Zusammenhang mit geltenden Wasserrechtsverleihungen (Konzessionsverträge) vereinbarten Leistungen, insbesondere die Energielieferungen, werden durch die Bestimmungen über das Netznutzungsentgelt nicht berührt.
 
-###### Art. 14<sup>bis</sup>[^48] Überbrückungshilfen für Eisen-, Stahl- und Aluminiumproduzenten von strategischer Bedeutung
+###### Art. 14<sup>bis</sup>[^54] Überbrückungshilfen für Eisen-, Stahl- und Aluminiumproduzenten von strategischer Bedeutung
 
 <sup>1</sup>
 
@@ -419,7 +419,7 @@ Für Unternehmen, die mindestens seit dem Jahr 2023 Eisen-, Stahl- oder Aluminiu
 Für die Gewährung der Reduktion müssen folgende Auflagen erfüllt werden:
 
 - a. Erhaltung des Produktionsstandorts, die anhand eines Geschäftsplans aufgezeigt wird;
-- b. Erarbeitung eines Netto-Null- Fahrplans nach Artikel 5 Absatz 2 des Bundesgesetzes vom 30. September 2022[^49] über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit;
+- b. Erarbeitung eines Netto-Null- Fahrplans nach Artikel 5 Absatz 2 des Bundesgesetzes vom 30. September 2022[^55] über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit;
 - c. Verzicht auf die Beschlussfassung über oder die Auszahlung von Dividenden und Tantiemen für die Jahre 2025–2028;
 - d. Verzicht auf die Beschlussfassung über oder Auszahlung von Sondervergütungen und variablen Vergütungen für die Mitglieder der Geschäftsleitung und des Verwaltungsrats für die Jahre 2025–2028;
 - e. Verzicht auf andere Mittelabflüsse wie die Gewährung von Darlehen an die und die Rückzahlung von Darlehen der Eigentümerinnen und Eigentümer oder der nahestehenden Personen für die Jahre 2025–2028;
@@ -451,7 +451,7 @@ Der Bundesrat kann weitere Kriterien festlegen. Er regelt die Einzelheiten, insb
 
 <sup>9</sup> Die durch die Reduktion entgangenen Netznutzungsentgelte gelten als anrechenbare Kosten des Übertragungsnetzes. Der Bundesrat regelt die Einzelheiten.
 
-###### Art. 14a[^50] Speicher, Bahnstromnetz und weitere Anlagen als Spezialfälle beim Netznutzungsentgelt und beim Elektrizitätsbezug
+###### Art. 14a[^56] Speicher, Bahnstromnetz und weitere Anlagen als Spezialfälle beim Netznutzungsentgelt und beim Elektrizitätsbezug
 
 <sup>1</sup>
 
@@ -473,44 +473,51 @@ Beim Bahnstromnetz ist analog zu Absatz 1 kein Netznutzungsentgelt geschuldet, w
 - b. für den Antrieb von Pumpen in Pumpspeicherkraftwerken und die anschliessend erzeugte Elektrizitätsmenge wieder in das 50‑Hz-Netz zurückgespeist wird; oder
 - c. aus Effizienzgründen ersatzweise aus dem 50‑Hz-Netz anstatt aus einem Pumpspeicherkraftwerk selbst; vorausgesetzt ist, dass dadurch innerhalb des Pumpspeicherkraftwerks ein zeitgleiches Pumpen und Turbinieren vermieden wird.
 
-<sup>4</sup> …
+<sup>4</sup>
+
+In den folgenden Fällen erstatten die Netzbetreiber den Betreibern der betreffenden Anlagen das Netznutzungsentgelt auf Antrag zurück, dies höchstens zum massgeblichen Tarif im Zeitpunkt des Bezugs aus dem Netz:
+
+- a. bei Speichern mit Endverbrauch: Rückerstattung für die Elektrizitätsmenge, die nach dem Bezug aus dem Netz und nach der Speicherung zurückgespeist wird;
+- b. bei Anlagen zur Umwandlung von Elektrizität in Wasserstoff oder synthetische Gase oder Brennstoffe: Rückerstattung für die Elektrizitätsmenge, die nach einer Rückverstromung ins Netz zurückgespeist wird;
+- c. bei Anlagen zur Umwandlung von Elektrizität in Wasserstoff, synthetische Gase, Brenn- oder Treibstoffe: Rückerstattung für die Elektrizitätsmenge, die für die Umwandlung in diese speicherbaren chemischen Substrate aus dem Netz bezogen wird; dieses Recht auf Rückerstattung ist auf Pilot- und Demonstrationsanlagen, die mit Elektrizität aus erneuerbaren Energien betrieben werden und insgesamt höchstens eine Leistung von 200 MW aufweisen, beschränkt.
 
 <sup>5</sup>
 
 Der Bundesrat kann:
 
-- a. …
+- a. die Kosten für die Messungen, die zum Nachweis der Elektrizitätsmengen nach Absatz 4 erforderlich sind, den Betreibern der Anlagen auferlegen;
 - b. weitere Einzelheiten des Zusammenspiels zwischen 50‑Hz- und 16,7‑Hz-Netz regeln.
 
-<sup>6</sup> …
+<sup>6</sup> Er erlässt ausserdem die erforderliche Rückerstattungsregelung zu den Pilot- und Demonstrationsanlagen (Abs. 4 Bst. c) und befristet sie so, dass nur Anlagen darunterfallen, die am 31. Dezember 2034 bereits von der Rückerstattung profitieren.
 
 ###### Art. 15 Anrechenbare Netzkosten
 
-<sup>1</sup> Als anrechenbare Kosten gelten die Betriebs- und Kapitalkosten eines sicheren, leistungsfähigen und effizienten Netzes sowie ausnahmsweise die Kosten innovativer Massnahmen für intelligente Netze, sofern sie die vom Bundesrat bestimmten Funktionalitäten aufweisen. Sie beinhalten einen angemessenen Betriebsgewinn.[^51]
+<sup>1</sup> Als anrechenbare Kosten gelten die Betriebs- und Kapitalkosten eines sicheren, leistungsfähigen und effizienten Netzes.[^57]
 
 <sup>2</sup>
 
 Als Betriebskosten gelten die Kosten für die mit dem Betrieb der Netze direkt zusammenhängenden Leistungen. Dazu zählen insbesondere:
 
-- a.[^52] die Kosten für Systemdienstleistungen und die Energiereserve;
+- a.[^58] die Kosten für Systemdienstleistungen und die Energiereserve;
 - b. die Kosten für den Unterhalt der Netze;
-- c. die Entgelte für die Einräumung von Rechten und Dienstbarkeiten im Zusammenhang mit dem Netzbetrieb.[^53]
+- c. die Entgelte für die Einräumung von Rechten und Dienstbarkeiten im Zusammenhang mit dem Netzbetrieb;
+- d.[^59] die Kosten für die Nutzung von Flexibilität.[^60]
 
 <sup>3</sup>
 
 Die Kapitalkosten müssen auf der Basis der ursprünglichen Anschaffungs- beziehungsweise Herstellkosten der bestehenden Anlagen ermittelt werden. Als Kapitalkosten anrechenbar sind höchstens:
 
 - a. die kalkulatorischen Abschreibungen;
-- b. die kalkulatorischen Zinsen auf den für den Betrieb der Netze notwendigen Vermögenswerten.
+- b.[^61] die kalkulatorischen Zinsen auf den für den Betrieb der Netze notwendigen Vermögenswerten, einschliesslich eines angemessenen Betriebsgewinns.
 
 <sup>3bis</sup>
 
-Der Bundesrat regelt unter welchen Bedingungen und in welchem Umfang folgende Kosten anrechenbar und wie sie den Betriebs- und Kapitalkosten zuzuordnen sind:
+Der Bundesrat regelt den Umgang mit Deckungsdifferenzen aus vergangenen Tarifperioden, namentlich ob und wie sie verzinst werden und in welchem Zeitraum sie auszugleichen sind. Weiter regelt er, unter welchen Bedingungen und in welchem Umfang folgende Kosten an die Betriebs- und Kapitalkosten anrechenbar und wie sie diesen zuzuordnen sind:[^62]
 
-- a. die Kosten intelligenter Mess-, Steuer- und Regelsysteme, einschliesslich bestimmter Kosten für die Sensibilisierung im Bereich der Verbrauchsreduktion;
-- b. die Kosten für notwendige Informationsmassnahmen, die der Netzbetreiber für genehmigungspflichtige Vorhaben nach Artikel 16 des Elektrizitätsgesetzes vom 24. Juni 1902[^54] projektspezifisch trifft;
+- a.[^63] die Kosten intelligenter Steuer- und Regelsysteme;
+- b. die Kosten für notwendige Informationsmassnahmen, die der Netzbetreiber für genehmigungspflichtige Vorhaben nach Artikel 16 des Elektrizitätsgesetzes vom 24. Juni 1902[^64] projektspezifisch trifft;
 - c. die Gebühren, die der Netzbetreiber nach Artikel 3*a* Absatz 2 des Elektrizitätsgesetzes entrichtet;
-- d. die Kosten innovativer Massnahmen nach Absatz 1.[^55]
+- d.[^65] die Kosten innovativer Massnahmen für intelligente Netze mit bestimmten Funktionalitäten; diese Kosten sind nur ausnahmsweise anrechenbar.[^66]
 
 <sup>4</sup>
 
@@ -519,20 +526,20 @@ Der Bundesrat legt die Grundlagen fest zur:
 - a. Berechnung der Betriebs- und Kapitalkosten;
 - b. einheitlichen und verursachergerechten Überwälzung der Kosten sowie der Abgaben und Leistungen an Gemeinwesen. Dabei ist der Einspeisung von Elektrizität auf unteren Spannungsebenen Rechnung zu tragen.
 
-###### Art. 15a[^56] Besondere Kosten des Übertragungsnetzes im Zusammenhang mit der Versorgungssicherheit
+###### Art. 15a[^67] Besondere Kosten des Übertragungsnetzes im Zusammenhang mit der Versorgungssicherheit
 
 <sup>1</sup>
 
 Als anrechenbare Betriebskosten des Übertragungsnetzes gelten auch, soweit eine Kostendeckung durch andere Finanzierungsinstrumente nicht möglich ist:
 
 - a. die Kosten der bezeichneten Stelle für die Erfassung und Weitergabe der Speicherseedaten (Art. 8*c*);
-- b. die Kosten, die den Netzbetreibern, Erzeugern und Speicherbetreibern unmittelbar durch Massnahmen entstehen, die nach dem Landesversorgungsgesetz vom 17. Juni 2016[^57] zur Sicherstellung der Elektrizitätsversorgung notwendig sind.
+- b. die Kosten, die den Netzbetreibern, Erzeugern und Speicherbetreibern unmittelbar durch Massnahmen entstehen, die nach dem Landesversorgungsgesetz vom 17. Juni 2016[^68] zur Sicherstellung der Elektrizitätsversorgung notwendig sind.
 
 <sup>2</sup> Das Bundesamt für wirtschaftliche Landesversorgung prüft vorab, ob die Voraussetzungen nach Absatz 1 Buchstabe b erfüllt sind. Es entscheidet nach Anhörung der ElCom, ob die Kosten als Übertragungsnetzkosten anrechenbar sind.
 
 <sup>3</sup> Der Bundesrat regelt, wie die dem Übertragungsnetz zugeordneten Kosten auszuweisen sind und wie sie den Berechtigten von der nationalen Netzgesellschaft erstattet werden.
 
-###### Art. 15b[^58] Erzeugungsbedingte Verstärkungen im Verteilnetz und von Anschlussleitungen
+###### Art. 15b[^69] Erzeugungsbedingte Verstärkungen im Verteilnetz und von Anschlussleitungen
 
 <sup>1</sup> Die Kosten für notwendige Netzverstärkungen im Zusammenhang mit Produktionsanlagen sind anrechenbare Netzkosten des Netzbetreibers.
 
@@ -552,14 +559,14 @@ Der Bundesrat regelt die Einzelheiten zu diesen Vorgaben und namentlich zur paus
 - b. Buchführungs- und Abschreibungsvorgaben zulasten der Verteilnetzbetreiber, um mehrfache Anrechnungen zu verhindern;
 - c. die Informationspflichten der Verteilnetzbetreiber zu den realisierten Netzverstärkungen, deren Kosten und den angeschlossenen Anlagen.
 
-###### Art. 15c[^59] Individuell in Rechnung zu stellende Kosten
+###### Art. 15c[^70] Individuell in Rechnung zu stellende Kosten
 
 <sup>1</sup>
 
 Die nationale Netzgesellschaft stellt individuell in Rechnung:
 
 - a. den Bilanzgruppen: die Kosten für Ausgleichsenergie;
-- b. den Verteilnetzbetreibern und den direkt am Übertragungsnetz angeschlossenen Endverbrauchern: die Kosten, die sie für den Ausgleich von Wirkverlusten und im Zusammenhang mit Blindenergie verursacht haben.[^60]
+- b. den Verteilnetzbetreibern und den direkt am Übertragungsnetz angeschlossenen Endverbrauchern: die Kosten, die sie für den Ausgleich von Wirkverlusten und im Zusammenhang mit Blindenergie verursacht haben.[^71]
 
 <sup>2</sup> Sie legt die Preise für die Ausgleichsenergie so fest, dass ein Anreiz besteht, gesamtschweizerisch Regelenergie und Regelleistung effizient einzusetzen, und dass Missbräuche verhindert werden. Die Preise für die Ausgleichsenergie orientieren sich an den Kosten für Regelenergie.
 
@@ -577,7 +584,7 @@ Die nationale Netzgesellschaft stellt individuell in Rechnung:
 
 <sup>1</sup> Überschreitet die Nachfrage nach grenzüberschreitender Übertragungskapazität die verfügbare Kapazität, so kann die nationale Netzgesellschaft die verfügbare Kapazität nach marktorientierten Verfahren wie Auktionen zuteilen. Die ElCom kann das Verfahren regeln.
 
-<sup>2</sup> Bei der Zuteilung von Kapazitäten im grenzüberschreitenden Übertragungsnetz haben Lieferungen aufgrund von internationalen Bezugs- und Lieferverträgen, die vor dem 31. Oktober 2002 abgeschlossen worden sind, Vorrang. Vorrang haben auch Lieferungen aus Grenzwasserkraftwerken, soweit die grenzüberschreitende Übertragung zur Sicherstellung der jeweiligen Hoheitsanteile nötig ist.[^61]
+<sup>2</sup> Bei der Zuteilung von Kapazitäten im grenzüberschreitenden Übertragungsnetz haben Lieferungen aufgrund von internationalen Bezugs- und Lieferverträgen, die vor dem 31. Oktober 2002 abgeschlossen worden sind, Vorrang. Vorrang haben auch Lieferungen aus Grenzwasserkraftwerken, soweit die grenzüberschreitende Übertragung zur Sicherstellung der jeweiligen Hoheitsanteile nötig ist.[^72]
 
 <sup>3</sup> Die Nutzung zugeteilter Kapazität darf nur eingeschränkt werden, wenn die Sicherheit des Übertragungsnetzes gefährdet ist und die nationale Netzgesellschaft keine anderen zumutbaren und wirtschaftlich vertretbaren Massnahmen zum Ausgleich der Netzbelastung ergreifen kann.
 
@@ -591,27 +598,49 @@ Einnahmen aus marktorientierten Zuteilungsverfahren sind zu verwenden für:
 - b. Aufwendungen für den Erhalt oder den Ausbau des Übertragungsnetzes;
 - c. die Deckung der anrechenbaren Kosten des Übertragungsnetzes nach Artikel 15.
 
-<sup>6</sup> Der Bundesrat kann zur Förderung des Ausbaus der Kapazitäten im grenzüberschreitenden Übertragungsnetz zeitlich befristete Ausnahmen beim Netzzugang und bei den anrechenbaren Netzkosten vorsehen.[^62]
+<sup>6</sup> Der Bundesrat kann zur Förderung des Ausbaus der Kapazitäten im grenzüberschreitenden Übertragungsnetz zeitlich befristete Ausnahmen beim Netzzugang und bei den anrechenbaren Netzkosten vorsehen.[^73]
 
-## 2a. Abschnitt:[^63] Messwesen und Steuersysteme
+## 2a. Abschnitt:[^74] Messwesen
 
-###### Art. 17a Intelligente Messsysteme
+###### Art. 17a Zuständigkeit, Messtarife und Messentgelt
 
-<sup>1</sup> Ein intelligentes Messsystem beim Endverbraucher, Erzeuger oder Speicher ist eine Messeinrichtung zur Erfassung elektrischer Energie, die eine bidirektionale Datenübertragung unterstützt und den tatsächlichen Energiefluss und dessen zeitlichen Verlauf erfasst.
+<sup>1</sup> Die Netzbetreiber sind in ihrem Netzgebiet für das Messwesen zuständig.
 
-<sup>2</sup> Der Bundesrat kann Vorgaben zur Einführung solcher intelligenten Messsysteme machen. Er berücksichtigt dabei internationale Normen und Empfehlungen anerkannter Fachorganisationen. Er kann insbesondere die Netzbetreiber dazu verpflichten, bis zu einem bestimmten Zeitpunkt bei allen Endverbrauchern, Erzeugern und Speichern oder bei gewissen Gruppen davon die Installation intelligenter Messsysteme zu veranlassen.
+<sup>2</sup> Sie legen verursachergerechte Messtarife fest.
 
-<sup>3</sup>
+<sup>3</sup> Auf der Basis dieser Tarife erheben sie je Messpunkt das Messentgelt. Das erhobene Messentgelt darf die anrechenbaren Messkosten nicht übersteigen. Deckungsdifferenzen sind zeitnah auszugleichen.
+
+<sup>4</sup> Anrechenbar sind die Betriebs- und Kapitalkosten, die durch die zuverlässige und effiziente Messung bei Endverbrauchern, Erzeugern und Speicherbetreibern anfallen; die Kapitalkosten enthalten einen angemessenen Betriebsgewinn.
+
+<sup>5</sup> Der Bundesrat legt die Grundlagen zur Berechnung der anrechenbaren Messkosten fest. Er kann Tarifobergrenzen festlegen und regeln, ob und wie Deckungsdifferenzen aus vergangenen Tarifperioden verzinst werden.
+
+###### Art. 17a<sup>bis</sup> Intelligente Messsysteme
+
+<sup>1</sup> Ein intelligentes Messsystem beim Endverbraucher, Erzeuger oder Speicherbetreiber ist eine Messeinrichtung zur Erfassung elektrischer Energie, die eine bidirektionale Datenübertragung unterstützt und den tatsächlichen Energiefluss und dessen zeitlichen Verlauf erfasst.
+
+<sup>2</sup> Der Bundesrat kann Vorgaben zur Einführung solcher intelligenten Messsysteme machen. Er berücksichtigt dabei internationale Normen und Empfehlungen anerkannter Fachorganisationen. Er verpflichtet die Netzbetreiber dazu, ab einem bestimmten Zeitpunkt bei allen Endverbrauchern, Erzeugern und Speicherbetreibern oder bei gewissen Gruppen davon intelligente Messsysteme zu verwenden.
+
+<sup>3</sup> Die Netzbetreiber müssen die Teilnehmer eines Zusammenschlusses zum Eigenverbrauch oder für eine lokale Elektrizitätsgemeinschaft sowie Speicherbetreiber auf deren Verlangen mit einem intelligenten Messsystem ausstatten. Der Bundesrat legt für diese Ausstattung, ungeachtet der Ausführungsbestimmungen des bisherigen Rechts, eine angemessene Frist von wenigen Monaten fest.
+
+<sup>4</sup>
 
 Er kann unter Berücksichtigung der Bundesgesetzgebung über das Messwesen festlegen, welchen technischen Mindestanforderungen die intelligenten Messsysteme zu genügen haben und welche weiteren Eigenschaften, Ausstattungen und Funktionalitäten sie aufweisen müssen, insbesondere im Zusammenhang mit:
 
-- a. der Übermittlung von Messdaten;
+- a. der Übermittlung von Messdaten, einschliesslich des Abrufs der eigenen Messdaten und deren Qualität;
 - b. der Unterstützung von Tarifsystemen;
 - c. der Unterstützung weiterer Dienste und Anwendungen.
 
-## 2b. Abschnitt: …[^64]
+<sup>5</sup> Der Bundesrat legt mindestens fest, dass bei der Einführung der intelligenten Messsysteme den Endverbrauchern eine kundenfreundliche digitale Übersicht über ihre Lastgangwerte, ein Vergleich mit Endverbrauchern mit einem ähnlichen Profil und dem Verbrauch in den Vorjahren sowie eine Identifikation möglicher Einsparpotenziale zur Verfügung stehen.
 
-###### Art. 17b[^65] Intelligente Steuer- und Regelsysteme
+<sup>6</sup> Endverbraucher, Erzeuger und Speicherbetreiber müssen ihre Messdaten zum Zeitpunkt ihrer Erfassung über eine Schnittstelle am intelligenten Messsystem in einem international üblichen Datenformat abrufen können.
+
+<sup>7</sup> Diejenigen, bei denen der Abruf der eigenen Messdaten mit dem vom Netzbetreiber eingesetzten intelligenten Messsystem nicht in der gesetzlich vorgeschriebenen Form gewährleistet ist, haben Anspruch, das Messsystem auf dessen Kosten, für die der Bundesrat eine Obergrenze festlegt, durch einen zusätzlichen Elektrizitätszähler zu ergänzen. Diese Kosten sind keine anrechenbaren Messkosten des Netzbetreibers.
+
+<sup>8</sup> Die Zählerergänzung bedarf der Bewilligung durch die ElCom. Diese setzt dem Netzbetreiber vorgängig eine Frist von 30 Tagen zur Mängelbehebung.
+
+## 2b. Abschnitt: Steuer- und Regelsysteme sowie Flexibilität[^75]
+
+###### Art. 17b[^76] Intelligente Steuer- und Regelsysteme
 
 <sup>1</sup> Intelligente Steuer- und Regelsysteme sind Einrichtungen, mit denen ferngesteuert auf den Verbrauch, die Erzeugung oder die Speicherung von Strom, namentlich zur Optimierung des Eigenverbrauchs oder zur Sicherstellung eines stabilen Netzbetriebs, Einfluss genommen werden kann.
 
@@ -625,21 +654,66 @@ Der Bundesrat kann Vorgaben zum Einsatz von intelligenten Steuer- und Regelsyste
 
 <sup>3</sup> Der Einsatz von intelligenten Steuer- und Regelsystemen bei Endverbrauchern, Erzeugern und Speichern bedarf der Zustimmung der Betroffenen. Der Bundesrat kann Ausnahmen vorsehen.
 
-###### Art. 17c[^66] Datenschutz
+###### Art. 17c[^77] Nutzung von Flexibilität
 
-<sup>1</sup> Auf die Bearbeitung von Personendaten im Zusammenhang mit intelligenten <br>Mess-, Steuer- oder Regelsystemen findet das Datenschutzgesetz vom 25. September 2020[^67] (DSG) Anwendung. Das DSG findet sinngemäss Anwendung auf die Bearbeitung von Daten juristischer Personen.[^68]
+<sup>1</sup> Die Endverbraucher, die Erzeuger und die Speicherbetreiber sind die Inhaber der Flexibilität (Flexibilitätsinhaber), die sich dank der Steuerbarkeit des Bezugs, der Speicherung oder der Einspeisung von Elektrizität nutzen lässt. Wer Flexibilität nutzen will, erschliesst sich die Nutzung durch Vertrag.
 
-<sup>2</sup> Der Bundesrat erlässt die Ausführungsbestimmungen über die Bearbeitung der Daten. Er kann besondere Bestimmungen vorsehen, namentlich im Zusammenhang mit Lastgangmessungen.
+<sup>2</sup> Die Verteilnetzbetreiber können in ihrem Netzgebiet die Flexibilität netzdienlich nutzen. Dazu schliessen sie mit den Flexibilitätsinhabern diskriminierungsfreie Verträge ab, einschliesslich Vergütung.
 
-## 2c. Abschnitt: …
+<sup>3</sup> Der Einsatz von intelligenten Steuer- und Regelsystemen durch die Verteilnetzbetreiber ist in Abweichung von Artikel 17*b* Absatz 3 für bestehende Flexibilitäten möglich, solange die Flexibilitätsinhaber diesen Einsatz nicht untersagen. Der Bundesrat regelt, wie die Verteilnetzbetreiber die Flexibilitätsinhaber über diesen Einsatz informieren und die Modalitäten für ein Untersagen. Zeigt sich, dass die Zugriffsmöglichkeiten der Verteilnetzbetreiber und deren effektive Flexibilitätsnutzung dazu beitragen, dass das Potenzial für andere Flexibilitätsnutzungen nur wenig erschlossen ist, so kann der Bundesrat Massnahmen für die bessere Erschliessung dieses Potenzials vorsehen. Diese Massnahmen können zulasten der Verteilnetzbetreiber gehen und insbesondere in einer Beschränkung der Abweichung von Artikel 17*b* Absatz 3 oder der Einführung geeigneter Vermarktungsformen für Flexibilität bestehen. Der Bundesrat erstattet darüber jährlich Bericht.
 
-###### Art. 17d und 17e[^69]
+<sup>4</sup>
 
-## 2d. Abschnitt:[^70] Datenaustausch und Datenplattform
+Den Verteilnetzbetreibern stehen in ihrem Netzgebiet die folgenden garantierten Nutzungen netzdienlicher Flexibilität zu:
+
+- a. Abregelung eines bestimmten Anteils der Einspeisung am Anschlusspunkt;
+- b. Nutzung bei einer unmittelbaren erheblichen Gefährdung des sicheren Netzbetriebs.
+
+<sup>5</sup> Die garantierten Nutzungen stehen ihnen auch bei entgegenstehenden Nutzungsrechten Dritter zu sowie gegen den Willen des Flexibilitätsinhabers. Die Verteilnetzbetreiber informieren die ElCom jährlich über die getätigten Nutzungen nach Absatz 4 Buchstabe b.
+
+<sup>6</sup> Der Bundesrat regelt die Einzelheiten in Bezug auf die Absätze 3−5.
+
+## 2c. Abschnitt:[^78] Lokale Elektrizitätsgemeinschaften
+
+###### Art. 17d Bildung von lokalen Elektrizitätsgemeinschaften
+
+<sup>1</sup> Endverbraucher, Erzeuger von Elektrizität aus erneuerbaren Energien und Speicherbetreiber können sich zu einer lokalen Elektrizitätsgemeinschaft zusammenschliessen und die selbst erzeugte Elektrizität innerhalb dieser Gemeinschaft absetzen.
+
+<sup>2</sup>
+
+Vorausgesetzt ist, dass die Teilnehmer:
+
+- a. im gleichen Netzgebiet, auf der gleichen Netzebene und örtlich nahe beieinander am Elektrizitätsnetz angeschlossen sind;
+- b. alle mit einem intelligenten Messsystem ausgestattet sind; und
+- c. gemeinsam eine vom Bundesrat festgelegte Mindestgrösse an Elektrizitätserzeugung im Verhältnis zur Anschlussleistung aufweisen.
+
+<sup>3</sup> Der Bundesrat legt die zulässige geografische Ausdehnung einer lokalen Elektrizitätsgemeinschaft und damit die erforderliche örtliche Nähe der Teilnehmer fest. Die Ausdehnung kann maximal das Gebiet einer Gemeinde umfassen.
+
+<sup>4</sup> Der Verteilnetzbetreiber stattet jeden Teilnehmer einer lokalen Elektrizitätsgemeinschaft mit einem intelligenten Messsystem aus.
+
+<sup>5</sup> Die Teilnehmer der lokalen Elektrizitätsgemeinschaft regeln das Verhältnis untereinander, insbesondere die Versorgung aus selbst erzeugter Elektrizität. Sie ernennen eine Person, die die Gemeinschaft gegenüber dem Verteilnetzbetreiber vertritt.
+
+<sup>6</sup> Der Bundesrat regelt die Einzelheiten, insbesondere zum Verhältnis der Teilnehmer untereinander und zur Aufteilung von Verwaltungs- und Vertriebskosten zwischen dem Verteilnetzbetreiber, der lokalen Elektrizitätsgemeinschaft und ihren Teilnehmern.
+
+###### Art. 17e Versorgung der Gemeinschaft, Beanspruchung des Netzes und Entgelte
+
+<sup>1</sup> Die selbst erzeugte Elektrizität kann innerhalb der lokalen Elektrizitätsgemeinschaft frei abgesetzt werden. Dazu darf das Verteilnetz genutzt werden.
+
+<sup>2</sup> Zur Deckung des verbleibenden Elektrizitätsbedarfs können die netzzugangsberechtigten Endverbraucher ihren Anspruch auf Netzzugang selbstständig ausüben. Die Deckung des verbleibenden Elektrizitätsbedarfs der festen Endverbraucher und der Endverbraucher, die auf den Netzzugang verzichten, erfolgt in der Grundversorgung.
+
+<sup>3</sup> Für die Inanspruchnahme des Verteilnetzes können die Teilnehmer der lokalen Elektrizitätsgemeinschaft einen reduzierten Netznutzungstarif beanspruchen mit einem Abschlag für den Bezug der selbst erzeugten Elektrizität. Der Abschlag beträgt maximal 60 Prozent des sonst üblichen Tarifs. Der Bundesrat legt, abgestuft für die verschiedenen netztopologischen Konfigurationen von lokalen Elektrizitätsgemeinschaften, die Höhe des Abschlags fest; der Abschlag fällt tiefer aus, je mehr Netzebenen bei den betreffenden Konfigurationen involviert sind.
+
+<sup>4</sup> Das Netznutzungsentgelt und das Entgelt für Elektrizitätslieferungen in der Grundversorgung sind dem Verteilnetzbetreiber von den einzelnen Endverbrauchern geschuldet.
+
+<sup>5</sup> Für die Rechnungstellung ermittelt der Verteilnetzbetreiber die Anteile der selbst erzeugten Elektrizität, die innerhalb der lokalen Elektrizitätsgemeinschaft unter Inanspruchnahme des Verteilnetzes abgesetzt wurde, und der gesamten übrigen Bezüge der Gemeinschaft. Unter Anwendung dieses Verteilschlüssels berechnet er bei jedem Endverbraucher die für dessen Bezüge geschuldeten Beträge. Die Endverbraucher können untereinander eine davon abweichende Aufteilung dieser Kosten vereinbaren.
+
+<sup>6</sup> Auf Verlangen des Verteilnetzbetreibers oder der lokalen Elektrizitätsgemeinschaft erfolgt die Rechnungstellung sowohl für die Netznutzung als auch für die Elektrizitätslieferungen in der Grundversorgung, aufgeschlüsselt nach den Bezügen der einzelnen Endverbraucher, an die Gemeinschaft. Die einzelnen Endverbraucher bleiben Schuldner gegenüber dem Netzbetreiber.
+
+## 2d. Abschnitt:[^79] Datenaustausch und Datenplattform
 
 ###### Art. 17f Grundsatz
 
-<sup>1</sup> Die Netzbetreiber geben einander, den Unternehmen der Elektrizitätswirtschaft, den Bilanzgruppen, der nationalen Netzgesellschaft und der Vollzugsstelle nach Artikel 64 EnG[^71] unmittelbar, unentgeltlich, diskriminierungsfrei und in der notwendigen Qualität alle Daten und Informationen bekannt, soweit dies für eine ordnungsgemässe Elektrizitätsversorgung nötig ist.
+<sup>1</sup> Die Netzbetreiber geben einander, den Unternehmen der Elektrizitätswirtschaft, den Bilanzgruppen, der nationalen Netzgesellschaft und der Vollzugsstelle nach Artikel 64 EnG[^80] unmittelbar, unentgeltlich, diskriminierungsfrei und in der notwendigen Qualität alle Daten und Informationen bekannt, soweit dies für eine ordnungsgemässe Elektrizitätsversorgung nötig ist.
 
 <sup>2</sup> Der Zugang der Endverbraucher, der Erzeuger und der Speicherbetreiber zu ihren eigenen Messdaten richtet sich nach Artikel 17*a*<sup>bis</sup> Absätze 4 Buchstabe a, 5 und 6.
 
@@ -688,23 +762,23 @@ Der Bundesrat regelt die Prozesse des Datenaustausches und die näheren Aufgaben
 
 <sup>4</sup> Der Bundesrat erlässt weitere Bestimmungen zur Organisation, zur Unabhängigkeit und zur Finanzierung des Datenplattformbetreibers.
 
-## 2e. Abschnitt:[^72] Datenschutz und Datensicherheit
+## 2e. Abschnitt:[^81] Datenschutz und Datensicherheit
 
 ###### Art. 17j
 
-<sup>1</sup> Auf die Bearbeitung von Personendaten im Zusammenhang mit intelligenten Mess‑, Steuer- oder Regelsystemen findet das Datenschutzgesetz vom 25. September 2020[^73] (DSG) Anwendung. Das DSG findet sinngemäss Anwendung auf die Bearbeitung von Daten juristischer Personen.
+<sup>1</sup> Auf die Bearbeitung von Personendaten im Zusammenhang mit intelligenten Mess‑, Steuer- oder Regelsystemen findet das Datenschutzgesetz vom 25. September 2020[^82] (DSG) Anwendung. Das DSG findet sinngemäss Anwendung auf die Bearbeitung von Daten juristischer Personen.
 
 <sup>2</sup> Der Datenplattformbetreiber kann zur Erfüllung seiner Aufgaben Daten juristischer Personen sowie Personendaten bearbeiten. Die Beteiligten nach Artikel 17*f* Absatz 1 erteilen ihm die für den Vollzug seiner Aufgaben notwendigen Auskünfte und stellen die dazu notwendigen Unterlagen zur Verfügung.
 
 <sup>3</sup> Der Bundesrat kann Bestimmungen zum Datenschutz, zur Datensicherheit und zur Prüfung ihrer Einhaltung vorsehen, namentlich für die Datenplattform und für die intelligenten Mess-, Steuer- und Regelsysteme, einschliesslich der damit verbundenen Einrichtungen.
 
-## 3. Abschnitt: Schweizerisches Übertragungsnetz und nationale Netzgesellschaft[^74]
+## 3. Abschnitt: Schweizerisches Übertragungsnetz und nationale Netzgesellschaft[^83]
 
 ###### Art. 18 Nationale Netzgesellschaft
 
 <sup>1</sup> Das Übertragungsnetz auf gesamtschweizerischer Ebene wird von der nationalen Netzgesellschaft betrieben; diese hat die Rechtsform einer privatrechtlichen Aktiengesellschaft mit Sitz in der Schweiz.
 
-<sup>2</sup> Die Netzgesellschaft muss Eigentümerin des von ihr betriebenen Netzes sein. Davon ausgenommen sind durch Dritte erstellte Leitungen, während der Dauer, für die ihnen eine Ausnahme nach Artikel 17 Absatz 6 gewährt wurde.[^75]
+<sup>2</sup> Die Netzgesellschaft muss Eigentümerin des von ihr betriebenen Netzes sein. Davon ausgenommen sind durch Dritte erstellte Leitungen, während der Dauer, für die ihnen eine Ausnahme nach Artikel 17 Absatz 6 gewährt wurde.[^84]
 
 <sup>3</sup> Die Netzgesellschaft muss sicherstellen, dass ihr Kapital und die damit verbundenen Stimmrechte direkt oder indirekt mehrheitlich Kantonen und Gemeinden gehören.
 
@@ -714,13 +788,13 @@ Werden Aktien der nationalen Netzgesellschaft veräussert, so haben an diesen Ak
 
 - a. die Kantone;
 - b. die Gemeinden;
-- c. die schweizerisch beherrschten Elektrizitätsversorgungsunternehmen mit Sitz in der Schweiz.[^76]
+- c. die schweizerisch beherrschten Elektrizitätsversorgungsunternehmen mit Sitz in der Schweiz.[^85]
 
-<sup>4bis</sup> Die Statuten der nationalen Netzgesellschaft regeln die Einzelheiten des Vorkaufsrechts.[^77]
+<sup>4bis</sup> Die Statuten der nationalen Netzgesellschaft regeln die Einzelheiten des Vorkaufsrechts.[^86]
 
 <sup>5</sup> Die Anteile der Netzgesellschaft dürfen nicht an einer Börse kotiert sein.
 
-<sup>6</sup> Die Netzgesellschaft darf weder Tätigkeiten in den Bereichen Elektrizitätserzeugung, -verteilung oder -handel ausüben noch Beteiligungen an Unternehmen besitzen, die in diesen Bereichen tätig sind. Der Bezug und die Lieferung von Elektrizität aus betriebsnotwendigen Gründen, insbesondere zur Bereitstellung der Systemdienstleistungen, sind zulässig. Ebenfalls zulässig ist die regelzonenübergreifende Beschaffung von Systemdienstleistungen gemeinsam mit ausländischen Übertragungsnetzbetreibern.[^78]
+<sup>6</sup> Die Netzgesellschaft darf weder Tätigkeiten in den Bereichen Elektrizitätserzeugung, -verteilung oder -handel ausüben noch Beteiligungen an Unternehmen besitzen, die in diesen Bereichen tätig sind. Der Bezug und die Lieferung von Elektrizität aus betriebsnotwendigen Gründen, insbesondere zur Bereitstellung der Systemdienstleistungen, sind zulässig. Ebenfalls zulässig ist die regelzonenübergreifende Beschaffung von Systemdienstleistungen gemeinsam mit ausländischen Übertragungsnetzbetreibern.[^87]
 
 <sup>7</sup> Die Mehrheit der Mitglieder und der Präsident des Verwaltungsrates sowie die Mitglieder der Geschäftsleitung dürfen nicht Organen von juristischen Personen angehören, die Tätigkeiten in den Bereichen Elektrizitätserzeugung oder -handel ausüben, oder in einem Dienstleistungsverhältnis zu solchen juristischen Personen stehen.
 
@@ -749,19 +823,19 @@ Der Bundesrat prüft dabei insbesondere, ob die Statuten oder deren Änderung ge
 Insbesondere hat sie folgende Aufgaben:
 
 - a. Sie betreibt und überwacht das gesamtschweizerische Übertragungsnetz und führt es als eine Regelzone. Sie hat die Verantwortung für die Planung und Kontrolle des gesamten Übertragungsnetzes.
-- b.[^79] Sie ist für das Bilanzmanagement verantwortlich und stellt die weiteren Systemdienstleistungen einschliesslich der Bereitstellung von Regelenergie sicher; sofern sie die Systemdienstleistungen nicht selber erbringt, beschafft sie diese nach marktorientierten, transparenten und diskriminierungsfreien Verfahren; verbrauchsseitig berücksichtigt sie dabei vorab Angebote mit effizienter Energienutzung.
-- c.[^80] Sie begegnet einer Gefährdung des sicheren Betriebs des Übertragungsnetzes mit den notwendigen Massnahmen (Art. 20*a*).
+- b.[^88] Sie ist für das Bilanzmanagement verantwortlich und stellt die weiteren Systemdienstleistungen einschliesslich der Bereitstellung von Regelenergie sicher; sofern sie die Systemdienstleistungen nicht selber erbringt, beschafft sie diese nach marktorientierten, transparenten und diskriminierungsfreien Verfahren; verbrauchsseitig berücksichtigt sie dabei vorab Angebote mit effizienter Energienutzung.
+- c.[^89] Sie begegnet einer Gefährdung des sicheren Betriebs des Übertragungsnetzes mit den notwendigen Massnahmen (Art. 20*a*).
 - d. Sie erarbeitet transparente und diskriminierungsfreie Verfahren zur Handhabung von Engpässen.
 - e. Sie arbeitet mit den ausländischen Übertragungsnetzbetreibern zusammen und vertritt die Interessen der Schweiz in den entsprechenden Gremien.
-- f. [^81] Sie beteiligt sich an der Planung der europäischen Übertragungsnetze und stellt unter Berücksichtigung des Szenariorahmens die ausreichende internationale Vernetzung des schweizerischen Übertragungsnetzes sicher.
-- g.[^82] Sie informiert die Öffentlichkeit über die Begründung und den Stand der von ihr gemäss dem Mehrjahresplan geführten Projekte und legt deren Bedeutung für die Stromversorgung in der Schweiz dar.
-- h.[^83] Sie erteilt dem BFE und den Kantonen die für die Öffentlichkeitsarbeit nach Artikel 9*e* notwendigen Auskünfte und stellt ihnen die entsprechenden Unterlagen zur Verfügung.
+- f. [^90] Sie beteiligt sich an der Planung der europäischen Übertragungsnetze und stellt unter Berücksichtigung des Szenariorahmens die ausreichende internationale Vernetzung des schweizerischen Übertragungsnetzes sicher.
+- g.[^91] Sie informiert die Öffentlichkeit über die Begründung und den Stand der von ihr gemäss dem Mehrjahresplan geführten Projekte und legt deren Bedeutung für die Stromversorgung in der Schweiz dar.
+- h.[^92] Sie erteilt dem BFE und den Kantonen die für die Öffentlichkeitsarbeit nach Artikel 9*e* notwendigen Auskünfte und stellt ihnen die entsprechenden Unterlagen zur Verfügung.
 
-<sup>3</sup> …[^84]
+<sup>3</sup> …[^93]
 
-<sup>4</sup> Die nationale Netzgesellschaft kann zur Erfüllung ihrer Aufgaben im Einzelfall bei der ElCom die Enteignung beantragen. Die Verfahrensbestimmungen des Bundesgesetzes vom 20. Juni 1930[^85] über die Enteignung sind nicht anwendbar.
+<sup>4</sup> Die nationale Netzgesellschaft kann zur Erfüllung ihrer Aufgaben im Einzelfall bei der ElCom die Enteignung beantragen. Die Verfahrensbestimmungen des Bundesgesetzes vom 20. Juni 1930[^94] über die Enteignung sind nicht anwendbar.
 
-###### Art. 20a[^86] Massnahmen bei Gefährdung des sicheren Übertragungsnetzbetriebs
+###### Art. 20a[^95] Massnahmen bei Gefährdung des sicheren Übertragungsnetzbetriebs
 
 <sup>1</sup> Die nationale Netzgesellschaft vereinbart mit den an das Übertragungsnetz angeschlossenen Verteilnetzbetreibern, Erzeugern, Endverbrauchern und Speicherbetreibern auf einheitliche Weise alle notwendigen Massnahmen, die sie zur Vermeidung oder zur Beseitigung einer Gefährdung des sicheren Betriebs des Übertragungsnetzes ergreift.
 
@@ -773,13 +847,13 @@ Insbesondere hat sie folgende Aufgaben:
 
 <sup>5</sup> Im Übrigen und sofern es keine abweichende Vereinbarung zwischen der nationalen Netzgesellschaft und den Akteuren nach Absatz 1 gibt, sind die Kosten der Vorbereitung und der Durchführung von Massnahmen nach diesem Artikel den Kosten des Übertragungsnetzes zuzuordnen und nach Massgabe von Artikel 15 anrechenbar. Der Bundesrat kann Ausnahmen von der Zuordnung der Kosten vorsehen.
 
-###### Art. 20b[^87] Prüfung der Vertrauenswürdigkeit
+###### Art. 20b[^96] Prüfung der Vertrauenswürdigkeit
 
 <sup>1</sup> Personen, die von der nationalen Netzgesellschaft in kritischen oder höchstkritischen Funktionen eingesetzt werden, werden zur Beurteilung des Sicherheitsrisikos periodisch auf ihre Vertrauenswürdigkeit hin geprüft.
 
 <sup>2</sup> Der Bundesrat legt fest, welche Personengruppen geprüft werden müssen. Er beschränkt sich dabei auf das erforderliche Mindestmass.
 
-<sup>3</sup> Die Vertrauenswürdigkeitsprüfungen werden von der Fachstelle nach Artikel 31 Absatz 2 des Informationssicherheitsgesetzes vom 18. Dezember 2020[^88] (ISG) durchgeführt. Das Verfahren richtet sich sinngemäss nach den entsprechenden Bestimmungen des ISG.
+<sup>3</sup> Die Vertrauenswürdigkeitsprüfungen werden von der Fachstelle nach Artikel 31 Absatz 2 des Informationssicherheitsgesetzes vom 18. Dezember 2020[^97] (ISG) durchgeführt. Das Verfahren richtet sich sinngemäss nach den entsprechenden Bestimmungen des ISG.
 
 <sup>4</sup> Die nationale Netzgesellschaft ersucht um Prüfung. Das Ergebnis ist ihr mitzuteilen und kurz zu begründen.
 
@@ -791,7 +865,7 @@ Insbesondere hat sie folgende Aufgaben:
 
 <sup>2</sup> Die ElCom untersteht in ihren Entscheiden keinen Weisungen vom Bundesrat und vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation. Sie ist von den Verwaltungsbehörden unabhängig. Sie verfügt über ein eigenes Sekretariat.
 
-<sup>3</sup> …[^89]
+<sup>3</sup> …[^98]
 
 <sup>4</sup> Die ElCom erlässt ein Reglement über ihre Organisation und Geschäftsführung, das der Genehmigung des Bundesrates bedarf.
 
@@ -806,12 +880,17 @@ Insbesondere hat sie folgende Aufgaben:
 Sie hat sowohl im Streitfall als auch von Amtes wegen insbesondere folgende Aufgaben:
 
 - a. Sie entscheidet über den Netzzugang und die Netznutzungsbedingungen; sie kann den Netzzugang vorsorglich verfügen.
-- b.–d. …[^90]
+- b. Sie überprüft die Tarife und die Entgelte für die Netznutzung und für die Elektrizitätslieferungen in der Grundversorgung sowie die Messtarife und das Messentgelt nach Artikel 17*a* Absätze 2 und 3; vorbehalten bleiben Abgaben und Leistungen an Gemeinwesen; sie kann die Absenkung von Tarifen verfügen oder deren Erhöhung untersagen.
+- c. Sie erteilt die Bewilligungen für die Vergütungen nach Artikel 15*b* Absatz 3 und für Zählerergänzungen nach Artikel 17*a*<sup>bis</sup> Absatz 8 und entscheidet über die Verwendung der Einnahmen nach Artikel 17 Absatz 5.
+- d.
+  Bei der netzdienlichen Nutzung von Flexibilität trifft sie Entscheide über:
+  - 1. die garantierten Nutzungen;
+  - 2. die Anpassung missbräuchlicher Vergütungen.
 - e. Im Zusammenhang mit Massnahmen bei Gefährdung des sicheren Übertragungsnetzbetriebs (Art. 20*a*) verfügt sie nötigenfalls den Abschluss einer Vereinbarung zwischen den jeweiligen Parteien, einschliesslich der Vorgaben zum notwendigen Mindestinhalt; ausserdem entscheidet sie über die Zulässigkeit und die Kostenfolgen von angeordneten Massnahmen und von bei Nichtbefolgung solcher Anordnungen getroffenen Ersatzmassnahmen.
 - f. Sie trifft die Entscheide zur Energiereserve (Art. 8*b*), insbesondere auferlegt sie Sanktionen oder ordnet andere Massnahmen an.
-- g. Sie prüft die Kosten und Entgelte des Datenplattformbetreibers nach Artikel 17*h* Absatz 1 für die Errichtung und den Betrieb der Datenplattform, seine Unabhängigkeit und die Beschränkung seiner Tätigkeit auf die vorgesehenen Aufgaben.[^91]
+- g. Sie prüft die Kosten und Entgelte des Datenplattformbetreibers nach Artikel 17*h* Absatz 1 für die Errichtung und den Betrieb der Datenplattform, seine Unabhängigkeit und die Beschränkung seiner Tätigkeit auf die vorgesehenen Aufgaben.[^99]
 
-<sup>2bis</sup> Die ElCom prüft den von der nationalen Netzgesellschaft vorgelegten Mehrjahresplan, insbesondere den Bedarf an den darin vorgesehenen Projekten. Sie teilt der nationalen Netzgesellschaft das Ergebnis der Prüfung innerhalb von neun Monaten nach Einreichung schriftlich mit.[^92]
+<sup>2bis</sup> Die ElCom prüft den von der nationalen Netzgesellschaft vorgelegten Mehrjahresplan, insbesondere den Bedarf an den darin vorgesehenen Projekten. Sie teilt der nationalen Netzgesellschaft das Ergebnis der Prüfung innerhalb von neun Monaten nach Einreichung schriftlich mit.[^100]
 
 <sup>3</sup> Die ElCom beobachtet und überwacht die Entwicklung der Elektrizitätsmärkte im Hinblick auf eine sichere und erschwingliche Versorgung in allen Landesteilen. Sie überprüft zu diesem Zweck insbesondere den Zustand und Unterhalt des Übertragungsnetzes sowie die regionale Ausgewogenheit der Investitionen der nationalen Netzgesellschaft.
 
@@ -821,7 +900,7 @@ Sie hat sowohl im Streitfall als auch von Amtes wegen insbesondere folgende Aufg
 
 <sup>6</sup> Die ElCom orientiert die Öffentlichkeit über ihre Tätigkeit und erstattet dem Bundesrat jährlich einen Tätigkeitsbericht.
 
-###### Art. 22a[^93] Veröffentlichung von Qualitäts- und Effizienzvergleichen
+###### Art. 22a[^101] Veröffentlichung von Qualitäts- und Effizienzvergleichen
 
 <sup>1</sup> Die ElCom vergleicht in ihrem Regulierungsbereich (Art. 22 Abs. 1 und 2) die Verteilnetzbetreiber mit dem Ziel, die Transparenz für die Endverbraucher zu verbessern und zu einer angemessenen Qualität und einer erhöhten Effizienz der Leistungen beizutragen. Sie veröffentlicht die Ergebnisse, bezogen auf einzelne Verteilnetzbetreiber oder Gruppen von Verteilnetzbetreibern, mittels einer vergleichenden Darstellung.
 
@@ -839,13 +918,13 @@ Die ElCom stellt insbesondere in den folgenden Bereichen Vergleiche an:
 
 <sup>3</sup> Das BFE evaluiert die Vergleiche alle vier Jahre in einem Bericht. Sind keine genügenden Effizienzsteigerungen im Netzbereich mit entsprechenden Auswirkungen auf die Netzkosten feststellbar, so unterbreitet der Bundesrat der Bundesversammlung einen Erlassentwurf für die Einführung einer Anreizregulierung.
 
-###### Art. 23[^94] Rechtspflege
+###### Art. 23[^102] Rechtspflege
 
 <sup>1</sup> Gegen die Verfügungen der ElCom kann nach den allgemeinen Bestimmungen über die Bundesrechtspflege Beschwerde geführt werden.
 
 <sup>2</sup> Die ElCom ist zur Beschwerde an das Bundesgericht berechtigt.
 
-# 4a. Kapitel:[^95] Pilotprojekte
+# 4a. Kapitel:[^103] Pilotprojekte
 
 ###### Art. 23a
 
@@ -863,27 +942,27 @@ Die ElCom stellt insbesondere in den folgenden Bereichen Vergleiche an:
 
 ###### Art. 24
 
-Der Bundesrat kann unter Vorbehalt von Artikel 7*a* Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^96] internationale Vereinbarungen, die in den Anwendungsbereich dieses Gesetzes fallen, abschliessen.
+Der Bundesrat kann unter Vorbehalt von Artikel 7*a* Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^104] internationale Vereinbarungen, die in den Anwendungsbereich dieses Gesetzes fallen, abschliessen.
 
 # 6. Kapitel: Auskunftspflicht, Amts- und Geschäftsgeheimnis, Aufsichtsabgabe
 
 ###### Art. 25 Auskunftspflicht und Amtshilfe
 
-<sup>1</sup> Die Unternehmen der Elektrizitätswirtschaft und der Datenplattformbetreiber sind verpflichtet, den zuständigen Behörden die für den Vollzug dieses Gesetzes, einschliesslich seiner Weiterentwicklung, erforderlichen Auskünfte zu erteilen und die notwendigen Unterlagen zur Verfügung zu stellen.[^97]
+<sup>1</sup> Die Unternehmen der Elektrizitätswirtschaft und der Datenplattformbetreiber sind verpflichtet, den zuständigen Behörden die für den Vollzug dieses Gesetzes, einschliesslich seiner Weiterentwicklung, erforderlichen Auskünfte zu erteilen und die notwendigen Unterlagen zur Verfügung zu stellen.[^105]
 
-<sup>2</sup> Amtsstellen des Bundes und der Kantone sind verpflichtet, an Abklärungen der ElCom und des BFE[^98] mitzuwirken und die notwendigen Unterlagen zur Verfügung zu stellen.
+<sup>2</sup> Amtsstellen des Bundes und der Kantone sind verpflichtet, an Abklärungen der ElCom und des BFE[^106] mitzuwirken und die notwendigen Unterlagen zur Verfügung zu stellen.
 
 ###### Art. 26 Amts- und Geschäftsgeheimnis
 
-<sup>1</sup> Personen, die mit dem Vollzug dieses Gesetzes, einschliesslich seiner Weiterentwicklung, beauftragt sind, unterstehen dem Amtsgeheimnis.[^99]
+<sup>1</sup> Personen, die mit dem Vollzug dieses Gesetzes, einschliesslich seiner Weiterentwicklung, beauftragt sind, unterstehen dem Amtsgeheimnis.[^107]
 
 <sup>2</sup> Sie dürfen keine Fabrikations- oder Geschäftsgeheimnisse preisgeben.
 
-###### Art. 27 Datenbearbeitung[^100]
+###### Art. 27 Datenbearbeitung[^108]
 
-<sup>1</sup> Das BFE und die ElCom bearbeiten im Rahmen der Zweckbestimmung dieses Gesetzes Personendaten sowie Daten juristischer Personen, einschliesslich besonders schützenswerter Daten über strafrechtliche Verfolgungen und Sanktionen (Art. 29).[^101]
+<sup>1</sup> Das BFE und die ElCom bearbeiten im Rahmen der Zweckbestimmung dieses Gesetzes Personendaten sowie Daten juristischer Personen, einschliesslich besonders schützenswerter Daten über strafrechtliche Verfolgungen und Sanktionen (Art. 29).[^109]
 
-<sup>1bis</sup> Sie geben einander auf Anfrage die Daten weiter, welche die jeweils andere Behörde für die Erfüllung ihrer Aufgaben beschaffen dürfte. Entgegenstehende Vorschriften bleiben vorbehalten.[^102]
+<sup>1bis</sup> Sie geben einander auf Anfrage die Daten weiter, welche die jeweils andere Behörde für die Erfüllung ihrer Aufgaben beschaffen dürfte. Entgegenstehende Vorschriften bleiben vorbehalten.[^110]
 
 <sup>2</sup> Sie können diese Daten elektronisch aufbewahren.
 
@@ -899,20 +978,20 @@ Zur Deckung notwendiger Kosten aus der Zusammenarbeit der ElCom und des BFE mit 
 
 Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 
-- a.[^103] …
+- a.[^111] …
 - b. die buchhalterische und rechtliche Entflechtung der Netzbereiche nicht oder falsch vornimmt oder Informationen aus dem Netzbetrieb für andere Tätigkeitsbereiche nutzt (Art. 10 und 33 Abs. 1);
 - c. die kostenrechnungsmässige Entflechtung der Netzbereiche nicht oder falsch vornimmt (Art. 11);
 - d. die Kosten für die Netznutzung in der Rechnung nicht oder falsch ausweist, oder für den Lieferantenwechsel widerrechtlich Kosten erhebt (Art. 12);
 - e. den Netzzugang widerrechtlich verweigert (Art. 13);
-- f.[^104] von den zuständigen Behörden verlangte Auskünfte verweigert oder unrichtige Angaben macht (Art. 25 Abs. 1) oder die entsprechenden Pflichten gegenüber der nationalen Netzgesellschaft im Zusammenhang mit der Energiereserve verletzt (Art. 8*b* Abs. 4[^105]);
-- f<sup>bis</sup>.[^106] Energie aus einem Abruf der Energiereserve mit Gewinn oder ins Ausland verkauft (Art. 8*b* Abs. 6);
+- f.[^112] von den zuständigen Behörden verlangte Auskünfte verweigert oder unrichtige Angaben macht (Art. 25 Abs. 1) oder die entsprechenden Pflichten gegenüber der nationalen Netzgesellschaft im Zusammenhang mit der Energiereserve verletzt (Art. 8*b* Abs. 4[^113]);
+- f<sup>bis</sup>.[^114] Energie aus einem Abruf der Energiereserve mit Gewinn oder ins Ausland verkauft (Art. 8*b* Abs. 6);
 - g. gegen eine Ausführungsvorschrift, deren Übertretung für strafbar erklärt wird, oder eine unter Hinweis auf die Strafandrohung dieses Artikels an ihn gerichtete Verfügung verstösst.
 
 <sup>2</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 20 000 Franken.
 
-<sup>2bis</sup> Kommt eine Busse von höchstens 20 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^107] über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann das BFE von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art. 7 VStR) zur Bezahlung der Busse verurteilen.[^108]
+<sup>2bis</sup> Kommt eine Busse von höchstens 20 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^115] über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann das BFE von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art. 7 VStR) zur Bezahlung der Busse verurteilen.[^116]
 
-<sup>3</sup> Das BFE verfolgt und beurteilt Widerhandlungen nach dem Bundesgesetz vom 22. März 1974[^109] über das Verwaltungsstrafrecht.
+<sup>3</sup> Das BFE verfolgt und beurteilt Widerhandlungen nach dem Bundesgesetz vom 22. März 1974[^117] über das Verwaltungsstrafrecht.
 
 # 8. Kapitel: Schlussbestimmungen
 
@@ -920,7 +999,7 @@ Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 
 <sup>1</sup> Die Kantone vollziehen die Artikel 5 Absätze 1–4 und 14 Absatz 4 erster Satz.
 
-<sup>1bis</sup> Das UVEK vollzieht Artikel 23*a*.[^110]
+<sup>1bis</sup> Das UVEK vollzieht Artikel 23*a*.[^118]
 
 <sup>2</sup> Der Bundesrat erlässt die erforderlichen Ausführungsbestimmungen.
 
@@ -946,23 +1025,23 @@ Die Einnahmen aus marktorientierten Zuteilungsverfahren nach Artikel 17 Absatz 5
 
 <sup>4</sup> Die Elektrizitätsversorgungsunternehmen überführen bis spätestens fünf Jahre nach dem Inkrafttreten dieses Gesetzes das Übertragungsnetz auf gesamtschweizerischer Ebene auf die nationale Netzgesellschaft. Dafür werden ihnen Aktien an der Netzgesellschaft und zusätzlich allenfalls andere Rechte zugewiesen. Darüber hinaus gehende Wertverminderungen werden von der nationalen Netzgesellschaft ausgeglichen.
 
-<sup>5</sup> Kommen die Elektrizitätsversorgungsunternehmen ihrer Verpflichtung nach Absatz 4 nicht nach, erlässt die ElCom auf Antrag der nationalen Netzgesellschaft oder von Amtes wegen die erforderlichen Verfügungen. Die Verfahrensbestimmungen des Bundesgesetzes vom 20. Juni 1930[^111] über die Enteignung sind nicht anwendbar.
+<sup>5</sup> Kommen die Elektrizitätsversorgungsunternehmen ihrer Verpflichtung nach Absatz 4 nicht nach, erlässt die ElCom auf Antrag der nationalen Netzgesellschaft oder von Amtes wegen die erforderlichen Verfügungen. Die Verfahrensbestimmungen des Bundesgesetzes vom 20. Juni 1930[^119] über die Enteignung sind nicht anwendbar.
 
 <sup>6</sup> Die nach den Absätzen 1 und 4 erforderlichen Umstrukturierungen sind von jeglichen direkten und indirekten Steuern des Bundes, der Kantone und Gemeinden befreit.
 
-###### Art. 33a[^112] Übergangsbestimmung zur Änderung vom 12. Dezember 2014
+###### Art. 33a[^120] Übergangsbestimmung zur Änderung vom 12. Dezember 2014
 
 Die Anlastung von Kosten für die Ausgleichsenergie, die gestützt auf das bisherige Recht erfolgt ist, behält ihre Gültigkeit.
 
-###### Art. 33b[^113] Übergangsbestimmung zur Änderung vom 17. März 2017
+###### Art. 33b[^121] Übergangsbestimmung zur Änderung vom 17. März 2017
 
-<sup>1</sup> Gesuche, mit denen gemäss bisherigem Artikel 17 Absatz 2[^114] im grenzüberschreitenden Übertragungsnetz ein Vorrang für Lieferungen nach Artikel 13 Absatz 3 beantragt wird und die beim Inkrafttreten der Änderung vom 17. März 2017 hängig sind, werden nach bisherigem Recht beurteilt.
+<sup>1</sup> Gesuche, mit denen gemäss bisherigem Artikel 17 Absatz 2[^122] im grenzüberschreitenden Übertragungsnetz ein Vorrang für Lieferungen nach Artikel 13 Absatz 3 beantragt wird und die beim Inkrafttreten der Änderung vom 17. März 2017 hängig sind, werden nach bisherigem Recht beurteilt.
 
 <sup>2</sup> Beschwerden gegen Entscheide zu Gesuchen nach Absatz 1 werden ebenfalls nach bisherigem Recht beurteilt.
 
 <sup>3</sup> Vorränge, die gemäss bisherigem Artikel 17 Absatz 2 im grenzüberschreitenden Übertragungsnetz für Lieferungen nach Artikel 13 Absatz 3 gewährt wurden oder noch gewährt werden, gelten längstens zwölf Monate ab Inkrafttreten der Änderung vom 17. März 2017.
 
-###### Art. 33c[^115] Übergangsbestimmungen zur Änderung vom 29. September 2023
+###### Art. 33c[^123] Übergangsbestimmungen zur Änderung vom 29. September 2023
 
 <sup>1</sup> Die neuen Vorgaben zur Grundversorgung nach Artikel 6 sind erstmals für das Tarifjahr anwendbar, das auf das Inkrafttreten der Änderung vom 29. September 2023 folgt. Der Bundesrat kann für einzelne Vorgaben eine längere Übergangszeit vorsehen, wenn dies für die Anpassung durch die Verteilnetzbetreiber nötig ist.
 
@@ -974,11 +1053,11 @@ Die Anlastung von Kosten für die Ausgleichsenergie, die gestützt auf das bishe
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.[^116]
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.[^124]
 
-<sup>3</sup> …[^117]
+<sup>3</sup> …[^125]
 
-Datum des Inkrafttretens:[^118] 1. Januar 2008 <br>Art. 21 und 22: 15. Juli 2007 <br>Anhang Ziff. 2 (Art. 8 Abs. 1 Einleitungssatz und 3): 1. April 2008 <br>Anhang Ziff. 2 (Art. 7*a* Abs. 2 und 3): 1. Mai 2008 <br>Art. 13 Abs. 1 und 2; Anhang Ziff. 2 (restliche Bestimmungen): 1. Januar 2009
+Datum des Inkrafttretens:[^126] 1. Januar 2008 <br>Art. 21 und 22: 15. Juli 2007 <br>Anhang Ziff. 2 (Art. 8 Abs. 1 Einleitungssatz und 3): 1. April 2008 <br>Anhang Ziff. 2 (Art. 7*a* Abs. 2 und 3): 1. Mai 2008 <br>Art. 13 Abs. 1 und 2; Anhang Ziff. 2 (restliche Bestimmungen): 1. Januar 2009
 
 Anhang 1
 
@@ -988,7 +1067,7 @@ Anhang 1
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^119]
+…[^127]
 
 Anhang 2
 
@@ -1067,113 +1146,121 @@ Neuer Speichersee Trift, neue Fassung des Steingletschers, neue unterirdische Ze
 [^7]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
 [^8]: Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Juni 2015 (AS 2015 1309; BBl 2014 3967 3977).
 [^9]: Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Juni 2015 (AS 2015 1309; BBl 2014 3967 3977).
-[^10]: Fassung gemäss Ziff. I 2 des BG vom 23. Dez. 2011, in Kraft seit 1. Juli 2012 (AS 2012 3229; BBl 2011 2901 3907).
-[^11]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^10]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^11]: Fassung gemäss Ziff. I 2 des BG vom 23. Dez. 2011, in Kraft seit 1. Juli 2012 (AS 2012 3229; BBl 2011 2901 3907).
 [^12]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^13]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^14]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^15]: Fassung des ersten und zweiten Satzes gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^16]: Fassung gemäss Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^17]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^18]: SR 730.0
-[^19]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze (AS 2019 1349; BBl 2016 3865). Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^20]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^21]: Eingefügt durch Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016 (AS 2017 6839; BBl 2013 7561). Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^22]: Nicht in Kraft gesetzt.
-[^23]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^24]: Aufgehoben durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, mit Wirkung seit 1. Juni 2021 (AS 2019 1349; BBl 2016 3865).
-[^25]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^26]: Fassung gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2021 (AS 2019 1349; BBl 2016 3865).
-[^27]: Eingefügt durch Ziff. II 4 des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. Juli 2024 (AS 2024 257; BBl 2023 84).
-[^28]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^13]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^14]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^15]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^16]: Fassung des ersten und zweiten Satzes gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^17]: Fassung gemäss Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^18]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^19]: SR 730.0
+[^20]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze (AS 2019 1349; BBl 2016 3865). Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^21]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^22]: Eingefügt durch Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016 (AS 2017 6839; BBl 2013 7561). Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^23]: Nicht in Kraft gesetzt.
+[^24]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^25]: Aufgehoben durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, mit Wirkung seit 1. Juni 2021 (AS 2019 1349; BBl 2016 3865).
+[^26]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^27]: Fassung gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2021 (AS 2019 1349; BBl 2016 3865).
+[^28]: Eingefügt durch Ziff. II 4 des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. Juli 2024 (AS 2024 257; BBl 2023 84).
 [^29]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
 [^30]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^31]: SR 700
-[^32]: SR 730.0
-[^33]: SR 451
-[^34]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^35]: SR 730.0
-[^36]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019, Art. 9d seit 1. Juni 2021 (AS 2019 1349; BBl 2016 3865).
-[^37]: Urprünglich: Art. 9a.
-[^38]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^31]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^32]: SR 700
+[^33]: SR 730.0
+[^34]: SR 451
+[^35]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^36]: SR 730.0
+[^37]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019, Art. 9d seit 1. Juni 2021 (AS 2019 1349; BBl 2016 3865).
+[^38]: Urprünglich: Art. 9a.
 [^39]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^40]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025, Abs. 1 Bst. c und 2 Bst. c seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
-[^41]: SR 730.0
-[^42]: Eingefügt durch Ziff. I der BG vom 20. Dez. 2024 (Dringliche Überbrückungshilfen für Eisen-, Stahl- und Aluminiumproduzenten von strategischer Bedeutung), in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2028 (AS 2024 787; BBl 2024 710).
-[^43]: Aufgehoben durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, mit Wirkung seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^44]: Fassung gemäss Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^45]: Aufgehoben durch Ziff. I des BG vom 12. Dez. 2014, mit Wirkung seit 1. Juni 2015 (AS 2015 1309; BBl 2014 3967 3977).
-[^46]: Fassung gemäss Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^47]: Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Juni 2015 (AS 2015 1309; BBl 2014 3967 3977).
-[^48]: Eingefügt durch Ziff. I der BG vom 20. Dez. 2024 (Dringliche Überbrückungshilfen für Eisen-, Stahl- und Aluminiumproduzenten von strategischer Bedeutung), in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2028 (AS 2024 787; BBl 2024 710).
-[^49]: SR 814.310
-[^50]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025, Abs. 4, 5 Bst. a und 6 seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
-[^51]: Fassung gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
-[^52]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^53]: Fassung gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
-[^54]: SR 734.0
-[^55]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
-[^56]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^57]: SR 531
-[^58]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^59]: Urprünglich: Art. 15a. Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Juni 2015 (AS 2015 1309; BBl 2014 3967 3977).
-[^60]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^61]: Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4999; BBl 2016 8313 8333).
-[^62]: Fassung gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
-[^63]: Eingefügt durch Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016 (AS 2017 6839; BBl 2013 7561). Fassung gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
-[^64]: Tritt am 1. Jan. 2026 ist Kraft (AS 2024 679; BBl 2021 1666).
-[^65]: Eingefügt durch Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016 (AS 2017 6839; BBl 2013 7561). Fassung gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
-[^66]: Eingefügt durch Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016 (AS 2017 6839; BBl 2013 7561). Fassung gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
-[^67]: SR 235.1
-[^68]: Fassung gemäss Anhang 1 Ziff. II 59 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^69]: Tritt am 1. Jan. 2026 ist Kraft (AS 2024 679; BBl 2021 1666).
-[^70]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^71]: SR 730.0
-[^72]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^73]: SR 235.1
-[^74]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^75]: Fassung gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
-[^76]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^77]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^78]: Dritter Satz eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^79]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^80]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^81]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2021 (AS 2019 1349; BBl 2016 3865).
-[^82]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2021 (AS 2019 1349; BBl 2016 3865).
-[^83]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
-[^84]: Aufgehoben durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, mit Wirkung seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^85]: SR 711
+[^40]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^41]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^42]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025, Abs. 1 Bst. c und 2 Bst. c seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^43]: SR 730.0
+[^44]: Eingefügt durch Ziff. I der BG vom 20. Dez. 2024 (Dringliche Überbrückungshilfen für Eisen-, Stahl- und Aluminiumproduzenten von strategischer Bedeutung), in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2028 (AS 2024 787; BBl 2024 710).
+[^45]: Aufgehoben durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, mit Wirkung seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^46]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^47]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^48]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^49]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^50]: Fassung gemäss Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^51]: Aufgehoben durch Ziff. I des BG vom 12. Dez. 2014, mit Wirkung seit 1. Juni 2015 (AS 2015 1309; BBl 2014 3967 3977).
+[^52]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^53]: Eingefügt durch Ziff. I des BG vom 12. Dez. 2014 (AS 2015 1309; BBl 2014 3967 3977). Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^54]: Eingefügt durch Ziff. I der BG vom 20. Dez. 2024 (Dringliche Überbrückungshilfen für Eisen-, Stahl- und Aluminiumproduzenten von strategischer Bedeutung), in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2028 (AS 2024 787; BBl 2024 710).
+[^55]: SR 814.310
+[^56]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025, Abs. 4, 5 Bst. a und 6 seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^57]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^58]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^59]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^60]: Fassung gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
+[^61]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^62]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^63]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^64]: SR 734.0
+[^65]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^66]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
+[^67]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^68]: SR 531
+[^69]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^70]: Urprünglich: Art. 15a. Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Juni 2015 (AS 2015 1309; BBl 2014 3967 3977).
+[^71]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^72]: Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4999; BBl 2016 8313 8333).
+[^73]: Fassung gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
+[^74]: Eingefügt durch Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016 (AS 2017 6839; BBl 2013 7561). Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^75]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^76]: Eingefügt durch Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016 (AS 2017 6839; BBl 2013 7561). Fassung gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
+[^77]: Eingefügt durch Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016 (AS 2017 6839; BBl 2013 7561). Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^78]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^79]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^80]: SR 730.0
+[^81]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^82]: SR 235.1
+[^83]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^84]: Fassung gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
+[^85]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
 [^86]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^87]: Ursprünglich: Art. 20a. Eingefügt durch Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016 (AS 2017 6839; BBl 2013 7561). Fassung gemäss Anhang 1 Ziff. 15 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
-[^88]: SR 128
-[^89]: Aufgehoben durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, mit Wirkung seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^90]: Bis zum 31. Dez. 2025 gilt die bisherige Fassung der Bst. b und c aus AS 2007 3425: 2 Sie ist insbesondere zuständig für: b. die Überprüfung der Netznutzungstarife und –entgelte sowie der Elektrizitätstarife von Amtes wegen. Vorbehalten bleiben Abgaben und Leistungen an Gemeinwesen. Sie kann Absenkungen verfügen oder Erhöhungen untersagen; c. den Entscheid über die Verwendung der Einnahmen nach Artikel 17 Absatz 5.
-[^91]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025, Bst. b–d ab 1. Jan. 2026 (AS 2024 679, 789; BBl 2021 1666).
-[^92]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2021 (AS 2019 1349; BBl 2016 3865).
-[^93]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^94]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^95]: Eingefügt durch Ziff. III des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^96]: SR 172.010
-[^97]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^98]: Ausdruck gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^99]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^100]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^101]: Fassung gemäss Anhang 1 Ziff. II 59 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^102]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^103]: Aufgehoben durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, mit Wirkung seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^104]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^105]: Berichtigung der RedK der BVers vom 15. November 2023.
-[^106]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^107]: SR 313.0
-[^108]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^109]: SR 313.0
+[^87]: Dritter Satz eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^88]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^89]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^90]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2021 (AS 2019 1349; BBl 2016 3865).
+[^91]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2021 (AS 2019 1349; BBl 2016 3865).
+[^92]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
+[^93]: Aufgehoben durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, mit Wirkung seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^94]: SR 711
+[^95]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^96]: Ursprünglich: Art. 20a. Eingefügt durch Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016 (AS 2017 6839; BBl 2013 7561). Fassung gemäss Anhang 1 Ziff. 15 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
+[^97]: SR 128
+[^98]: Aufgehoben durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, mit Wirkung seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^99]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025, Bst. b.–d. seit 1. Jan. 2026 (AS 2024 679; BBl 2021 1666).
+[^100]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2021 (AS 2019 1349; BBl 2016 3865).
+[^101]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^102]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^103]: Eingefügt durch Ziff. III des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^104]: SR 172.010
+[^105]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^106]: Ausdruck gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^107]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^108]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^109]: Fassung gemäss Anhang 1 Ziff. II 59 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^110]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^111]: SR 711
-[^112]: Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Juni 2015 (AS 2015 1309; BBl 2014 3967 3977).
-[^113]: Eingefügt durch Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4999; BBl 2016 8313 8333).
-[^114]: AS 2007 3425
-[^115]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^116]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^117]: Aufgehoben durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, mit Wirkung seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^118]: BRB vom 27. Juni 2007, V vom 28. Nov. 2007 (AS 2007 6827, 2008 45) und V vom 14. März 2008 (AS 2008 775)
-[^119]: Die Änderungen können unter AS 2007 3425 konsultiert werden.
+[^111]: Aufgehoben durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, mit Wirkung seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^112]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^113]: Berichtigung der RedK der BVers vom 15. November 2023.
+[^114]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^115]: SR 313.0
+[^116]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^117]: SR 313.0
+[^118]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^119]: SR 711
+[^120]: Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Juni 2015 (AS 2015 1309; BBl 2014 3967 3977).
+[^121]: Eingefügt durch Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4999; BBl 2016 8313 8333).
+[^122]: AS 2007 3425
+[^123]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^124]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^125]: Aufgehoben durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, mit Wirkung seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^126]: BRB vom 27. Juni 2007, V vom 28. Nov. 2007 (AS 2007 6827, 2008 45) und V vom 14. März 2008 (AS 2008 775)
+[^127]: Die Änderungen können unter AS 2007 3425 konsultiert werden.
