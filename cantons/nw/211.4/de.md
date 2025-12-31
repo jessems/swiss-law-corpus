@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.4"
 title: "Gesetz über die Flurgenossenschaften"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/211.4/versions/837/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/211.4/versions/1437/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13574"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Flurgenossenschaften
 
 (Flurgenossenschaftsgesetz, FlurG)
 
-vom 19.12.2012 (Stand 01.01.2016)
+vom 19.12.2012 (Stand 01.01.2026)
 
 Der Landrat von Nidwalden,
 
@@ -44,6 +44,8 @@ beschliesst:
 ###### Art. 3 Gründungsversammlung 1. Allgemeines
 
 <sup>1</sup> Ein Mitglied des Gemeinderates übernimmt den Vorsitz; die Gemeindeschreiberin oder der Gemeindeschreiber führt das Protokoll.
+
+<sup>1a</sup> Der Gemeinderat kann diese Aufgaben anderen fachkundigen Personen übertragen. \*
 
 <sup>2</sup> Die Grundeigentümerinnen und ‑eigentümer können sich an der Gründungsversammlung schriftlich vertreten lassen.
 
@@ -267,12 +269,14 @@ A 2013, 5, 521
 | 21.05.2014 | 01.01.2015 | Art. 16 | totalrevidiert | A 2014, 874, 2227, 2228 |
 | 21.05.2014 | 01.01.2015 | Art. 17 Abs. 4 | geändert | A 2014, 874, 2227, 2228 |
 | 27.05.2015 | 01.01.2016 | Art. 26 | totalrevidiert | A 2015, 881, 1338 |
+| 23.10.2024 | 01.01.2026 | Art. 3 Abs. 1a | eingefügt | 2025-052 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.12.2012 | 12.03.2013 | Erstfassung | A 2013, 5, 521 |
+| Art. 3 Abs. 1a | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
 | Art. 10 Abs. 2 | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
 | Art. 10 Abs. 3 | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
 | Art. 11 Abs. 2 | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
