@@ -3,304 +3,161 @@ jurisdiction: "GR"
 number: "640.110"
 title: "Verordnung zum Zivilschutzgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/245165/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263343/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9911"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-640.110
-
 Verordnung zum Zivilschutzgesetz (VOzZSG)
-Vom 1. Dezember 2015 (Stand 1. Januar 2016)
 
-Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 18 des Zivilschutzgesetzes2)
+Vom 1. Dezember 2015 (Stand 1. Januar 2026)
+
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung[^1] und Art. 18 des Zivilschutzgesetzes[^2]
+
 von der Regierung erlassen am 1. Dezember 2015
 
-1. Allgemeine Bestimmungen
-Art. 1
-Regierung
-1
-Die Regierung übt die Aufsicht über den Zivilschutz aus.
-2
-Sie stellt die Hilfegesuche an den Bund, andere Kantone oder das grenznahe Ausland, wenn die Schutzdienstpflichtigen des Kantons die dem Zivilschutz obliegenden Aufgaben nicht zu erfüllen vermögen.
-3
-Sie entscheidet über die Gesuche des Bundes, anderer Kantone und des grenznahen
-Auslandes um Gewährung von Unterstützung im Bereich des Zivilschutzes.
-Art. 2
-Departement
-1
-Zuständiges Departement ist das Departement für Justiz, Sicherheit und Gesundheit.
-Art. 3
-Amt
-1
-Zuständige Dienststelle ist das Amt für Militär und Zivilschutz (Amt).
-2
-Es vollzieht die Erlasse des Zivilschutzes und trifft die notwendigen Massnahmen
-und Verfügungen, sofern diese Aufgaben nicht ausdrücklich der Regierung, dem
-Departement, anderen Dienststellen oder den Gemeinden übertragen sind.
+# 1. Allgemeine Bestimmungen
 
-1)
-2)
+###### Art. 1 Regierung
 
-BR 110.100
-BR 640.100
+<sup>1</sup> Die Regierung übt die Aufsicht über den Zivilschutz aus.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Sie stellt die Hilfegesuche an den Bund, andere Kantone oder das grenznahe Ausland, wenn die Schutzdienstpflichtigen des Kantons die dem Zivilschutz obliegenden Aufgaben nicht zu erfüllen vermögen.
 
-1
+<sup>3</sup> Sie entscheidet über die Gesuche des Bundes, anderer Kantone und des grenznahen Auslandes um Gewährung von Unterstützung im Bereich des Zivilschutzes.
 
-640.110
-2. Schutzdienst
-Art. 4
-Organisation
-1
-Das Departement legt die Organisation des Schutzdienstes fest.
-Art. 5
-Kontrollführung
-1
-Die Gemeinden geben dem Amt zur Durchführung der Kontrollführung folgende
-Daten der Schutzdienstpflichtigen bekannt:
-a)
-Versicherungsnummer;
-b)
-Name, Vorname, Adresse, Postleitzahl und Wohnort;
-c)
-Geburtsdatum;
-d)
-Heimatort;
-e)
-Zuzugs- beziehungsweise Wegzugsdaten.
-Art. 6
-Form der Aufgebote
-1
-Die Dienstvoranzeige und die Aufgebote zu den ordentlichen Ausbildungsdiensten
-erfolgen schriftlich.
-2
-Bei besonderen und ausserordentlichen Lagen sowie zu Instandstellungsarbeiten
-werden die Schutzdienstpflichtigen telefonisch, mit elektronischer Post und schriftlich aufgeboten.
-Art. 7
+###### Art. 2 Departement
 
-Einsätze zur Bewältigung von besonderen und ausserordentlichen
-Lagen
-1
-Über Einsätze von Schutzdienstpflichtigen zur Bewältigung von besonderen und
-ausserordentlichen Lagen, die 150 Diensttage übersteigen, entscheidet das Departement.
-Art. 8
+<sup>1</sup> Zuständiges Departement ist das Departement für Justiz, Sicherheit und Gesundheit.
 
-Arbeitsleistungen während der Wiederholungskurse zu Gunsten der
-Gemeinden
-1
-Das Amt informiert die Gemeinden frühzeitig über die geplanten Einsätze der Zivilschutzorganisationen.
-2
-Interessierte Gemeinden haben dem Amt bis spätestens Ende November Gesuche
-für Einsätze zu Gunsten ihrer Gemeinde im Folgejahr einzureichen.
-Art. 9
-Einsätze zu Gunsten der Gemeinschaft
-1
-Gesuche für Einsätze zu Gunsten der Gemeinschaft sind spätestens zwei Jahre vor
-dem Beginn des Einsatzes dem Amt einzureichen. In begründeten Fällen kann auch
-auf nach dieser Frist eingereichte Gesuche eingetreten werden.
-2
-Einsätze zu Gunsten der Gemeinschaft, die 150 Diensttage übersteigen, bedürfen
-der Genehmigung des Departements.
+###### Art. 3 Amt
 
-2
+<sup>1</sup> Zuständige Dienststelle ist das Amt für Bevölkerungsschutz und Militär (Amt).
 
-640.110
-3
+<sup>2</sup> Es vollzieht die Erlasse des Zivilschutzes und trifft die notwendigen Massnahmen und Verfügungen, sofern diese Aufgaben nicht ausdrücklich der Regierung, dem Departement, anderen Dienststellen oder den Gemeinden übertragen sind.
 
-Einsätze zu Gunsten der Gemeinschaft dürfen insgesamt 1000 Diensttage pro Jahr
-nicht übersteigen.
-4
-Finden in einem Jahr Grossveranstaltungen mit internationaler Bedeutung statt,
-kann das Departement im betreffenden Jahr die maximale Anzahl Diensttage entsprechend der dafür bewilligten Diensttage erhöhen.
+# 2. Schutzdienst
 
-3. Schutzbauten
-Art. 10
-Betriebsbereitschaft
-1
-Die Gemeinden haben dafür zu sorgen, dass die für die Ausbildung, für die Einsät ze bei besonderen und ausserordentlichen Lagen und für die Instandstellungseinsätze
-der Schutzdienstpflichtigen benötigten Schutzanlagen bei der Übernahme durch die
-Zivilschutzeinheiten betriebsbereit sind.
-Art. 11
-Baulicher Zivilschutz
-1
-Die Gemeinden teilen dem Amt den Namen und die Adresse der für den baulichen
-Zivilschutz bezeichneten Person mit.
-Art. 12
-Baubewilligung für Wohnhäuser
-1
-Die Gemeinde bewilligt Baugesuche für Wohnhäuser erst, nachdem das Amt über
-die Schutzraumbaupflicht entschieden hat. Zu diesem Zweck stellt sie dem Amt die
-für die Beurteilung der Schutzraumbaupflicht notwendigen Pläne zu.
-Art. 13
-Kulturgüterschutz
-1
-Das Amt für Kultur:
-a)
-erstellt ein Kulturgüterschutzdispositiv;
-b)
-bildet Kulturgüterspezialisten des Zivilschutzes aus;
-c)
-überwacht den Kulturgüterschutz.
+###### Art. 4 Organisation
 
-4. Ersatzbeiträge
-Art. 14
-Höhe
-1
-Die Höhe der pro Schutzplatz zu leistenden Ersatzbeiträge wird im Anhang 1 geregelt.
+<sup>1</sup> Das Departement legt die Organisation des Schutzdienstes fest.
 
-3
+###### Art. 5 Kontrollführung
 
-640.110
-5. Gebühren
-Art. 15
-Ansätze
-1
-Die Gebühren für die Leistungen des Amts werden im Anhang 2 geregelt.
+<sup>1</sup> Die Gemeinden geben dem Amt zur Durchführung der Kontrollführung folgende Daten der Schutzdienstpflichtigen bekannt:
 
-4
+- a) Versicherungsnummer;
+- b) Name, Vorname, Adresse, Postleitzahl und Wohnort;
+- c) Geburtsdatum;
+- d) Heimatort;
+- e) Zuzugs- beziehungsweise Wegzugsdaten.
 
-640.110
+###### Art. 6 Form der Aufgebote
+
+<sup>1</sup> Die Dienstvoranzeige und die Aufgebote zu den ordentlichen Ausbildungsdiensten erfolgen postalisch oder elektronisch. \*
+
+<sup>2</sup> Bei besonderen und ausserordentlichen Lagen sowie zu Instandstellungsarbeiten werden die Schutzdienstpflichtigen telefonisch, postalisch oder elektronisch aufgeboten. \*
+
+###### Art. 7 Einsätze zur Bewältigung von besonderen und ausserordentlichen Lagen
+
+<sup>1</sup> Über Einsätze von Schutzdienstpflichtigen zur Bewältigung von besonderen und ausserordentlichen Lagen, die 150 Diensttage übersteigen, entscheidet das Departement.
+
+###### Art. 8 Arbeitsleistungen während der Wiederholungskurse zu Gunsten der Gemeinden
+
+<sup>1</sup> Das Amt informiert die Gemeinden frühzeitig über die geplanten Einsätze der Zivilschutzorganisationen.
+
+<sup>2</sup> Interessierte Gemeinden haben dem Amt bis spätestens Ende November Gesuche für Einsätze zu Gunsten ihrer Gemeinde im Folgejahr einzureichen.
+
+###### Art. 9 Einsätze zu Gunsten der Gemeinschaft
+
+<sup>1</sup> Gesuche für Einsätze zu Gunsten der Gemeinschaft sind spätestens zwei Jahre vor dem Beginn des Einsatzes dem Amt einzureichen. In begründeten Fällen kann auch auf nach dieser Frist eingereichte Gesuche eingetreten werden.
+
+<sup>2</sup> Einsätze zu Gunsten der Gemeinschaft, die 150 Diensttage übersteigen, bedürfen der Genehmigung des Departements.
+
+<sup>3</sup> Einsätze zu Gunsten der Gemeinschaft dürfen insgesamt 1000 Diensttage pro Jahr nicht übersteigen.
+
+<sup>4</sup> Finden in einem Jahr Grossveranstaltungen mit internationaler Bedeutung statt, kann das Departement im betreffenden Jahr die maximale Anzahl Diensttage entsprechend der dafür bewilligten Diensttage erhöhen.
+
+# 3. Schutzbauten
+
+###### Art. 10 Betriebsbereitschaft
+
+<sup>1</sup> Die Gemeinden haben dafür zu sorgen, dass die für die Ausbildung, für die Einsätze bei besonderen und ausserordentlichen Lagen und für die Instandstellungseinsätze der Schutzdienstpflichtigen benötigten Schutzanlagen bei der Übernahme durch die Zivilschutzeinheiten betriebsbereit sind.
+
+###### Art. 11 Baulicher Zivilschutz
+
+<sup>1</sup> Die Gemeinden teilen dem Amt den Namen und die Adresse der für den baulichen Zivilschutz bezeichneten Person mit.
+
+###### Art. 12 Baubewilligung für Wohnhäuser
+
+<sup>1</sup> Die Gemeinde bewilligt Baugesuche für Wohnhäuser erst, nachdem das Amt über die Schutzraumbaupflicht entschieden hat. Zu diesem Zweck stellt sie dem Amt die für die Beurteilung der Schutzraumbaupflicht notwendigen Pläne zu.
+
+###### Art. 13 Kulturgüterschutz
+
+<sup>1</sup> Das Amt für Kultur:
+
+- a) erstellt ein Kulturgüterschutzdispositiv;
+- b) bildet Kulturgüterspezialisten des Zivilschutzes aus;
+- c) überwacht den Kulturgüterschutz.
+
+# 4. Ersatzbeiträge
+
+###### Art. 14 Höhe
+
+<sup>1</sup> Die Höhe der pro Schutzplatz zu leistenden Ersatzbeiträge entspricht dem in Artikel 75 Absatz 2 der Verordnung über den Zivilschutz[^3] festgelegten Betrag. \*
+
+# 5. Gebühren
+
+###### Art. 15 Ansätze
+
+<sup>1</sup> Die Gebühren für die Leistungen des Amts werden im Anhang 2 geregelt.
+
+# A2 Anhang 2: Gebühren für die Leistungen des Amts (Art. 15)
+
+###### Art. A2-1 Gebühren für den Vollzug des Pflichtschutzraumbaus
+
+<sup>1</sup> Für den kantonalen Vollzug des Pflichtschutzraumbaus gemäss dem Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz und dem kantonalen Zivilschutzgesetz werden folgende Gebühren erhoben:
+
+- a) Für die Prüfung von Schutzraumbauprojekten:
+  - 1. bis 13 Schutzplätze: Fr. 250.00
+  - 2. 14–30 Schutzplätze: Fr. 350.00
+  - 3. 31–50 Schutzplätze: Fr. 400.00
+  - 4. 51–100 Schutzplätze: Fr. 550.00
+  - 5. 101–200 Schutzplätze: Fr. 750.00
+  - 6. über 200 Schutzplätze: Verrechnung des Aufwandes, mindestens aber Fr. 1'000.00
+- b) Für die Prüfung von Änderungen von Schutzraumprojekten: Verrechnung nach Aufwand zum Ansatz von Fr. 100.00 pro Stunde, höchstens jedoch die Ansätze gemäss litera a
+- c) Für den Erlass einer Verfügung betreffend Schutzraumbaupflicht oder Leistung von Ersatzbeiträgen: Fr. 100.00
+- d) Für die Prüfung und Genehmigung eines Ersatzbeitragsgesuches: Fr. 60.00
+- e) Für die periodischen Schutzraumkontrollen und die Nachkontrollen:
+  - 1. Schutzräume ohne Schleuse: Fr. 120.00
+  - 2. Schutzräume mit Schleuse: Fr. 160.00
+  - 3. Zuschlag für die Nachkontrolle: Fr. 60.00
+
+###### Art. A2-2 Gebühren für weitere Verrichtungen
+
+<sup>1</sup> Für Verrichtungen, die in den Gebühren für den Vollzug des Pflichtschutzraumbaus nicht geregelt sind, wird der Aufwand zu einem Ansatz von Fr. 100.00 pro Stunde in Rechnung gestellt.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-01.12.2015
 
-Inkrafttreten
-01.01.2016
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-AGS Fundstelle
-2015-040
-
-5
-
-640.110
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 01.12.2015 | 01.01.2016 | Erlass | Erstfassung | 2015-040 |
+| 16.12.2025 | 01.01.2026 | Art. 6 Abs. 1 | geändert | 2025-070 |
+| 16.12.2025 | 01.01.2026 | Art. 6 Abs. 2 | geändert | 2025-070 |
+| 16.12.2025 | 01.01.2026 | Art. 14 Abs. 1 | geändert | 2025-070 |
+| 16.12.2025 | 01.01.2026 | Anhang 1 | aufgehoben | 2025-070 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
 
-6
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.12.2015 | 01.01.2016 | Erstfassung | 2015-040 |
+| Art. 6 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | 2025-070 |
+| Art. 6 Abs. 2 | 16.12.2025 | 01.01.2026 | geändert | 2025-070 |
+| Art. 14 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | 2025-070 |
+| Anhang 1 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-070 |
 
-Beschluss
-01.12.2015
-
-Inkrafttreten
-01.01.2016
-
-Änderung
-Erstfassung
-
-AGS Fundstelle
-2015-040
-
-640.110-A1
-
-Anhang 1: Höhe der pro Schutzplatz zu leistenden
-Ersatzbeiträge (Art. 14)
-(Stand 1. Januar 2016)
-
-Ersatzbeiträge Kanton Graubünden
-1 - 10
-11 - 20
-21 - 30
-31 - 40
-41 - 50
-51 - 60
-ab 61
-
-Schutzplätze
-Schutzplätze
-Schutzplätze
-Schutzplätze
-Schutzplätze
-Schutzplätze
-Schutzplätzen
-
-800 Franken pro Schutzplatz
-700 Franken pro Schutzplatz
-650 Franken pro Schutzplatz
-600 Franken pro Schutzplatz
-550 Franken pro Schutzplatz
-500 Franken pro Schutzplatz
-450 Franken pro Schutzplatz
-
-1
-
-640.110-A2
-
-Anhang 2: Gebühren für die Leistungen des Amts (Art. 15)
-(Stand 1. Januar 2016)
-
-1. Gebühren für den Vollzug des Pflichtschutzraumbaus
-Für den kantonalen Vollzug des Pflichtschutzraumbaus gemäss dem Bundesgesetz
-über den Bevölkerungsschutz und den Zivilschutz und dem kantonalen Zivilschutzgesetz werden folgende Gebühren erhoben:
-1. Für die Prüfung von Schutzraumbauprojekten:
-a)
-bis 13 Schutzplätze
-Fr.
-250.00
-b)
-14 - 30 Schutzplätze
-Fr.
-350.00
-c)
-31 - 50 Schutzplätze
-Fr.
-400.00
-d)
-51 - 100 Schutzplätze
-Fr.
-550.00
-e)
-101 - 200 Schutzplätze
-Fr.
-750.00
-f)
-über 200 Schutzplätze
-Verrechnung des Aufwandes, mindestens aber Fr. 1000.00
-2.
-Für die Prüfung von Änderungen
-Verrechnung nach Aufwand zum
-von Schutzraumprojekten
-Ansatz von 100 Franken pro Stunde, höchstens jedoch die Ansätze
-gemäss Ziffer 1
-3.
-Für den Erlass einer Verfügung betreffend Schutzraumbaupflicht oder
-Fr.
-100.00
-Leistung von Ersatzbeiträgen
-4.
-Für die Prüfung und Genehmigung
-eines Ersatzbeitragsgesuches
-Fr.
-60.00
-5.
-Für die periodischen Schutzraumkontrollen und die Nachkontrollen:
-a) Schutzräume ohne Schleuse
-Fr.
-120.00
-b) Schutzräume mit Schleuse
-Fr.
-160.00
-c) Zuschlag für die Nachkontrolle
-Fr.
-60.00
-
-1
-
-640.110-A2
-2. Gebühren für weitere Verrichtungen
-Für Verrichtungen, die in den Gebühren für den Vollzug des Pflichtschutzraumbaus
-nicht geregelt sind, wird der Aufwand zu einem Ansatz von 100 Franken pro Stunde
-in Rechnung gestellt.
-
-2
+[^1]: BR 110.100
+[^2]: BR 640.100
+[^3]: SR 520.11
