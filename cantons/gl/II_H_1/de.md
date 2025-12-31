@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II H/1"
 title: "Gesetz über die digitale Verwaltung"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20H/1/versions/2396/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20H/1/versions/2584/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34108"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die digitale Verwaltung
 
 (DVG)
 
-Vom 01.05.2022 (Stand 01.01.2023)
+Vom 01.05.2022 (Stand 01.01.2026)
 
 Die Landsgemeinde,
 
@@ -38,7 +38,10 @@ erlässt:
 
 <sup>1</sup> Dieses Gesetz gilt für Behörden und Träger öffentlicher Aufgaben des Kantons und der Gemeinden unabhängig von ihrer Rechtsform (Behörden).
 
-<sup>2</sup> Es gilt nicht für die gerichtlichen Behörden gemäss Gerichtsorganisationsgesetz (GOG)[^2].
+<sup>2</sup> Es gilt nicht für: \*
+
+- a. \* die gerichtlichen Behörden gemäss Gerichtsorganisationsgesetz[^2];
+- b. \* die öffentlich-rechtlichen Korporationen gemäss Gemeindegesetz[^3].
 
 # 2. Grundsätze
 
@@ -125,7 +128,7 @@ erlässt:
 
 <sup>1</sup> Der Informatikdienst des Kantons (Informatikdienst) erbringt zentrale Informatik- und Kommunikationsdienstleistungen für:
 
-- a. die kantonale Verwaltung gemäss Artikel 15 Absatz 1 und 2 des Regierungs- und Verwaltungsorganisationsgesetzes[^3];
+- a. die kantonale Verwaltung gemäss Artikel 15 Absatz 1 und 2 des Regierungs- und Verwaltungsorganisationsgesetzes[^4];
 - b. die gerichtlichen Behörden gemäss GOG;
 - c. die Gemeinden.
 
@@ -215,12 +218,12 @@ erlässt:
 
 ###### Art. 22 Zugriff auf amtliche Register
 
-<sup>1</sup> Die Behörden dürfen Daten der kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz[^4] abfragen und sich systematisch melden lassen für:
+<sup>1</sup> Die Behörden dürfen Daten der kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz[^5] abfragen und sich systematisch melden lassen für:
 
 - a. die Identifizierung von Nutzerinnen und Nutzern;
 - b. die Abklärung der Zuständigkeit.
 
-<sup>2</sup> Die Abfrage darf mit der Versichertennummer gemäss Artikel 50c des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^5] (AHV-13-Nr.) getätigt werden, wenn die abfragende Behörde die Versichertennummer für die Erfüllung ihrer Aufgaben verwenden darf.
+<sup>2</sup> Die Abfrage darf mit der Versichertennummer gemäss Artikel 50c des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^6] (AHV-13-Nr.) getätigt werden, wenn die abfragende Behörde die Versichertennummer für die Erfüllung ihrer Aufgaben verwenden darf.
 
 <sup>3</sup> Die Behörden dürfen durch ein automatisiertes Verfahren Einsicht in Daten von weiteren amtlichen Registern nehmen, die sie zur Erfüllung ihrer Aufgaben benötigen, sofern die Nutzerin oder der Nutzer dem Abruf zugestimmt hat.
 
@@ -358,15 +361,22 @@ SBE 2022 64
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 01.05.2022 | 01.01.2023 | Erlass | Erstfassung | SBE 2022 64 |
+| 04.05.2025 | 01.01.2026 | Art. 2 Abs. 2 | geändert | SBE 2025 30 |
+| 04.05.2025 | 01.01.2026 | Art. 2 Abs. 2, a. | eingefügt | SBE 2025 30 |
+| 04.05.2025 | 01.01.2026 | Art. 2 Abs. 2, b. | eingefügt | SBE 2025 30 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.05.2022 | 01.01.2023 | Erstfassung | SBE 2022 64 |
+| Art. 2 Abs. 2 | 04.05.2025 | 01.01.2026 | geändert | SBE 2025 30 |
+| Art. 2 Abs. 2, a. | 04.05.2025 | 01.01.2026 | eingefügt | SBE 2025 30 |
+| Art. 2 Abs. 2, b. | 04.05.2025 | 01.01.2026 | eingefügt | SBE 2025 30 |
 
 [^1]: GS I A/1/1
 [^2]: GS III A/2
-[^3]: GS II A/3/2
-[^4]: GS I C/21/2
-[^5]: SR 831.10
+[^3]: GS II E/2
+[^4]: GS II A/3/2
+[^5]: GS I C/21/2
+[^6]: SR 831.10
