@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/432"
 title: "Ordinanza della SEFRI del 10 luglio 2023 sulla formazione professionale di base Addetta del settore alberghiero-economia domestica / Addetto del settore alberghiero-economia domestica con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/432/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2023-432-20240401-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/432/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2023-432-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Addetta del settore alberghiero-economia domestica / <br>Addetto del settore alberghiero-economia domestica <br>con certificato federale di formazione pratica (CFP)
 
-del 10 luglio 2023 (Stato 1° aprile 2024)
+del 10 luglio 2023 (Stato 1° gennaio 2026)
 
 | 78405 | Addetta del settore alberghiero-economia domestica CFP /<br>Addetto del settore alberghiero-economia domestica CFP Praktikerin Hotellerie-Hauswirtschaft EBA /<br>Praktiker Hotellerie-Hauswirtschaft EBA Employée en hôtellerie-intendance AFP /<br>Employé en hôtellerie-intendance AFP |
 |---|---|
@@ -118,7 +118,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -144,7 +144,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] delle competenti organizzazioni del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] delle competenti organizzazioni del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -252,7 +252,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 2 | Pulizia e allestimento di ambienti<br>Compiti nel ciclo della biancheria<br>Implementazione delle procedure aziendali | 50 % |
 | 3 | Colloquio professionale | 20 % |
 
-- b*.* «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b*.* «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -355,7 +355,7 @@ Sono responsabili dei corsi interaziendali:
 
 ###### Art. 24 Abrogazione di altri atti normativi
 
-L’ordinanza della SEFRI del 7 dicembre 2004<sup>[^9]</sup> sulla formazione professionale di base Addetta d’albergo / Addetto d’albergo con certificato federale di formazione pratica (CFP) e l’ordinanza della SEFRI del 10 settembre 2015<sup>[^10]</sup> sulla formazione professionale di base Addetta / Addetto d’economia domestica con certificato federale di formazione pratica (CFP) sono abrogate.
+L’ordinanza della SEFRI del 7 dicembre 2004<sup>[^11]</sup> sulla formazione professionale di base Addetta d’albergo / Addetto d’albergo con certificato federale di formazione pratica (CFP) e l’ordinanza della SEFRI del 10 settembre 2015<sup>[^12]</sup> sulla formazione professionale di base Addetta / Addetto d’economia domestica con certificato federale di formazione pratica (CFP) sono abrogate.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -379,7 +379,9 @@ La presente ordinanza entra in vigore il 1° ottobre 2023.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Il piano del 10 lug. 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^8]: RS 412.101.241
-[^9]: [RU 2005 1033; 2017 7331 n. I 2 II 2]
-[^10]: [RU 2015 3919; 2017 7331 n. I 19 II 19 III 5]
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: Il piano del 10 lug. 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^9]: RS 412.101.241
+[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^11]: [RU 2005 1033; 2017 7331 cifra I n. 2, cifra II n. 2]
+[^12]: [RU 2015 3919; 2017 7331 cifra I n. 19, cifra II n. 19, cifra III n. 5]
