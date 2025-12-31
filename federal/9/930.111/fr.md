@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/348"
 title: "Ordonnance du 19 mai 2010 sur la sécurité des produits (OSPro)"
 short: "OSPro"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/348/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-348-20220101-fr-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/348/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-348-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la sécurité des produits
 
 (OSPro)
 
-du 19 mai 2010 (État le 1<sup>er</sup> janvier 2022)
+du 19 mai 2010 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -233,13 +233,13 @@ Les émoluments suivants sont calculés en fonction du temps consacré:
 - a. les émoluments selon art. 27;
 - b. les émoluments pour la désignation et les contrôles d’organismes d’évaluation de la conformité selon les art. 24 à 33 OAccD[^15], qui se rapportent à des produits conformément à cette section.
 
-<sup>2</sup> Le taux horaire est de 200 francs.
+<sup>2</sup> Le taux horaire est de 300 francs.[^16]
 
 <sup>3</sup> Un supplément allant jusqu’à 50 % de l’émolument ordinaire peut être perçu pour les contrôles urgents ou qui doivent être effectués en dehors des horaires de travail normaux.
 
 ###### Art. 29 Applicabilité de l’ordonnance générale sur les émoluments
 
-<sup>1</sup> Sauf disposition particulière de la présente ordonnance, les dispositions de l’ordonnance générale du 8 septembre 2004[^16] sur les émoluments (OGEmol) s’appliquent.
+<sup>1</sup> Sauf disposition particulière de la présente ordonnance, les dispositions de l’ordonnance générale du 8 septembre 2004[^17] sur les émoluments (OGEmol) s’appliquent.
 
 <sup>2</sup> Les art. 2 et 6 à 14 de l’OGEmol s’appliquent par analogie aux contrôles et aux décisions des organes de contrôle en vertu de l’art. 20.
 
@@ -269,15 +269,15 @@ I
 
 Les actes suivants sont abrogés:
 
-- 1. l’ordonnance du 12 juin 1995 sur la sécurité d’installations et d’appareils techniques[^17];
-- 2. l’ordonnance du DFE du 12 juin 1995 sur les procédures d’évaluation de la conformité des appareils à gaz et des équipements de protection individuelle[^18];
-- 3. l’ordonnance du DFE du 16 juin 2006 relative aux émoluments perçus en matière d’installations et d’appareils techniques[^19].
+- 1. l’ordonnance du 12 juin 1995 sur la sécurité d’installations et d’appareils techniques[^18];
+- 2. l’ordonnance du DFE du 12 juin 1995 sur les procédures d’évaluation de la conformité des appareils à gaz et des équipements de protection individuelle[^19];
+- 3. l’ordonnance du DFE du 16 juin 2006 relative aux émoluments perçus en matière d’installations et d’appareils techniques[^20].
 
 II
 
 Les ordonnances suivantes sont modifiées comme suit:
 
-…[^20]
+…[^21]
 
 [^1]: RS 930.11
 [^2]: RS 946.51
@@ -294,8 +294,9 @@ Les ordonnances suivantes sont modifiées comme suit:
 [^13]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
 [^14]: RS 172.021
 [^15]: RS 946.512
-[^16]: RS 172.041.1
-[^17]: [RO 1995 2770; 1996 1867; 2000 187 art. 21 ch. 8 et 22 al. 1 ch. 5; 2002 853; 2008 1785 annexe 2 ch. 1].
-[^18]: [RO 1995 2783; 2009 2571].
-[^19]: [RO 2006 2681]
-[^20]: Les mod. peuvent être consultées au RO 2010 2583.
+[^16]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 815).
+[^17]: RS 172.041.1
+[^18]: [RO 1995 2770; 1996 1867; 2000 187 art. 21 ch. 8 et 22 al. 1 ch. 5; 2002 853; 2008 1785 annexe 2 ch. 1].
+[^19]: [RO 1995 2783; 2009 2571].
+[^20]: [RO 2006 2681]
+[^21]: Les mod. peuvent être consultées au RO 2010 2583.

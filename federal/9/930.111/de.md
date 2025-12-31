@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/348"
 title: "Verordnung vom 19. Mai 2010 über die Produktesicherheit (PrSV)"
 short: "PrSV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/348/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2010-348-20220101-de-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/348/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2010-348-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Produktesicherheit
 
 (PrSV)
 
-vom 19. Mai 2010 (Stand am 1. Januar 2022)
+vom 19. Mai 2010 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -233,13 +233,13 @@ Die folgenden Gebühren werden nach dem Zeitaufwand bemessen:
 - a. die Gebühren nach Artikel 27;
 - b. die Gebühren für die Bezeichnung und die Kontrollen von Konformitätsbewertungsstellen nach den Artikeln 24–33 AkkBV[^15], die sich auf Produkte nach diesem Abschnitt beziehen;
 
-<sup>2</sup> Der Stundenansatz beträgt 200 Franken.
+<sup>2</sup> Der Stundenansatz beträgt 300 Franken.[^16]
 
 <sup>3</sup> Für Kontrollen, die dringlich oder ausserhalb der normalen Arbeitszeit durchgeführt werden, können Zuschläge bis zu 50 Prozent der ordentlichen Gebühr erhoben werden.
 
 ###### Art. 29 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-<sup>1</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^16] (AllgGebV).
+<sup>1</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^17] (AllgGebV).
 
 <sup>2</sup> Für die Kontrollen und die Verfügungen der Kontrollorgane nach Artikel 20 gelten die Artikel 2 und 6–14 AllgGebV sinngemäss.
 
@@ -269,15 +269,15 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 12. Juni 1995[^17] über die Sicherheit von technischen Einrichtungen und Geräten;
-- 2. Verordnung des EVD vom 12. Juni 1995[^18] über die Verfahren der Konformitätsbewertung von Gasgeräten und persönlichen Schutzausrüstungen;
-- 3. Verordnung des EVD vom 16. Juni 2006[^19] über die Gebühren für technische Einrichtungen und Geräte.
+- 1. Verordnung vom 12. Juni 1995[^18] über die Sicherheit von technischen Einrichtungen und Geräten;
+- 2. Verordnung des EVD vom 12. Juni 1995[^19] über die Verfahren der Konformitätsbewertung von Gasgeräten und persönlichen Schutzausrüstungen;
+- 3. Verordnung des EVD vom 16. Juni 2006[^20] über die Gebühren für technische Einrichtungen und Geräte.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^20]
+…[^21]
 
 [^1]: SR 930.11
 [^2]: SR 946.51
@@ -294,8 +294,9 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^13]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
 [^14]: SR 172.021
 [^15]: SR 946.512
-[^16]: SR 172.041.1
-[^17]: [AS 1995 2770;1996 1867; 2000 187 Art. 21 Ziff. 8; 22 Abs. 1 Ziff. 5; 2002 853; 2008 1785 Anhang 2 Ziff. 1]
-[^18]: [AS 1995 2783; 2009 2571]
-[^19]: [AS 2006 2681]
-[^20]: Die Änd. können unter AS 2010 2583 konsultiert werden.
+[^16]: Fassung gemäss Ziff. I der V vom 5. Dez. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 815).
+[^17]: SR 172.041.1
+[^18]: [AS 1995 2770;1996 1867; 2000 187 Art. 21 Ziff. 8; 22 Abs. 1 Ziff. 5; 2002 853; 2008 1785 Anhang 2 Ziff. 1]
+[^19]: [AS 1995 2783; 2009 2571]
+[^20]: [AS 2006 2681]
+[^21]: Die Änd. können unter AS 2010 2583 konsultiert werden.
