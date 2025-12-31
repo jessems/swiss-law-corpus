@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.111"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2025-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.111/versions/3784/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.111/versions/3827/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14324"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung
 
-vom 12.12.1995 (Stand 01.07.2025)
+vom 12.12.1995 (Stand 01.01.2026)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -56,7 +56,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Zuständig ist die Kontrollstelle für Krankenversicherung jener politischen Gemeinde, in der die versicherungspflichtige Person ihren zivilrechtlichen Wohnsitz hat.
 
-<sup>2</sup> Für Grenzgängerinnen und Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union ist die Kontrollstelle am Arbeitsort der versicherungspflichtigen Person zuständig.\*
+<sup>2</sup> Für Grenzgängerinnen und Grenzgänger ist die Kontrollstelle am Arbeitsort der versicherungspflichtigen Person zuständig.\*
 
 <sup>3</sup> Die Kontrollstelle kann Verfügungen mit Wirkung sowohl gegenüber der versicherungspflichtigen Person als auch gegenüber dem Versicherer erlassen.
 
@@ -66,7 +66,7 @@ als Verordnung:[^2]
 
 ###### Art. 5<sup>bis</sup>\* 2. der kantonalen Stelle
 
-<sup>1</sup> Die zuständige kantonale Stelle[^7] meldet der Kontrollstelle die Grenzgängerinnen und Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union.\*
+<sup>1</sup> Das Migrationsamt meldet der Kontrollstelle die Grenzgängerinnen und Grenzgänger.\*
 
 ###### Art. 6\* c) Registrierung
 
@@ -77,39 +77,39 @@ als Verordnung:[^2]
 
 ###### Art. 7 Ausnahme von der Versicherungspflicht
 
-<sup>1</sup> Wer eine Ausnahme von der Versicherungspflicht[^8] beansprucht, reicht das Gesuch der Kontrollstelle ein.
+<sup>1</sup> Wer eine Ausnahme von der Versicherungspflicht[^7] beansprucht, reicht das Gesuch der Kontrollstelle ein.
 
 ###### Art. 8 Freiwillige Versicherung
 
-<sup>1</sup> Wer sich freiwillig der Versicherung unterstellt[^9], reicht das Gesuch der Kontrollstelle am Wohnort ein.\*
+<sup>1</sup> Wer sich freiwillig der Versicherung unterstellt[^8], reicht das Gesuch der Kontrollstelle am Wohnort ein.\*
 
-<sup>2</sup> Grenzgängerinnen und Grenzgänger reichen das Gesuch[^10] der Kontrollstelle am Arbeitsort ein.\*
+<sup>2</sup> Grenzgängerinnen und Grenzgänger reichen das Gesuch[^9] der Kontrollstelle am Arbeitsort ein.\*
 
 ## (2.2.) 2. Prämienverbilligung
 
 ###### Art. 9\* Anspruchsberechtigung a) Personen mit Wohnsitz oder Aufenthaltsberechtigung im Kanton\*
 
-<sup>1</sup> Massgebend für die Anspruchsberechtigung auf Prämienverbilligung für Personen mit zivilrechtlichem Wohnsitz oder einer fremdenpolizeilichen Bewilligung zum Jahresaufenthalt (Ausweis B) im Kanton sowie für erwerbstätige vorläufig aufgenommene Ausländerinnen und Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N), erwerbstätige Schutzbedürftige (Ausweis S) sowie Kurzaufenthalterinnen und Kurzaufenthalter (Ausweis L) mit einer bewilligten ununterbrochenen Aufenthaltsdauer von wenigstens 365 Tagen sind die persönlichen und familiären Verhältnisse einer Person am 1. Januar des Jahres, für das die Prämienverbilligung beansprucht wird.\*
+<sup>1</sup> …\*
 
 <sup>2</sup> …\*
 
 <sup>3</sup> Massgebend für die Anspruchsberechtigung auf Prämienverbilligung für Personen, die nach dem 1. Januar aus dem Ausland in den Kanton ziehen, sind die persönlichen und familiären Verhältnisse zum Zeitpunkt der Antragstellung.\*
 
+<sup>3<sup>bis</sup></sup> Der Anspruch der mitversicherten Familienangehörigen mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich leitet sich von der Person mit Aufenthalt im Kanton ab.\*
+
 <sup>4</sup> …\*
 
 ###### Art. 9a\* b) Grenzgängerinnen und Grenzgänger\*
 
-<sup>1</sup> Massgebend für Grenzgängerinnen und Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, die am 1. Januar des Jahres, für das die Prämienverbilligung beansprucht wird, in einem Arbeitsverhältnis im Kanton stehen, sind die persönlichen und familiären Verhältnisse am 1. Januar.\*
+<sup>1</sup> Massgebend für Grenzgängerinnen und Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich, die am 1. Januar des Jahres, für das die Prämienverbilligung beansprucht wird, in einem Arbeitsverhältnis im Kanton stehen, sind die persönlichen und familiären Verhältnisse am 1. Januar.\*
 
-<sup>2</sup> Massgebend für Grenzgängerinnen und Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union und mit einer Erwerbsaufnahme während des Kalenderjahres in der Schweiz sowie einem Anknüpfungspunkt an den Kanton sind die persönlichen und familiären Verhältnisse zum Zeitpunkt der Antragstellung.\*
+<sup>2</sup> Massgebend für Grenzgängerinnen und Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich und mit einer Erwerbsaufnahme während des Kalenderjahres in der Schweiz sowie einem Anknüpfungspunkt an den Kanton sind die persönlichen und familiären Verhältnisse zum Zeitpunkt der Antragstellung.\*
 
-<sup>3</sup> Der Anspruch der mitversicherten Familienangehörigen von Grenzgängerinnen und Grenzgängern mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union leitet sich von der Person mit Anbindung an den Kanton ab.\*
+<sup>3</sup> Der Anspruch der mitversicherten Familienangehörigen von Grenzgängerinnen und Grenzgängern mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich leitet sich von der Person mit Anbindung an den Kanton ab.\*
 
-###### Art. 10\* Beginn der Anspruchsberechtigung\*
+<sup>4</sup> Abs. 1–3 dieser Bestimmung werden sachgemäss auf Beziehende einer Leistung der schweizerischen Arbeitslosenversicherung mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich und deren Familienangehörige angewendet.\*
 
-<sup>1</sup> Für Personen nach Art. 9 Abs. 3 und Art. 9 a Abs. 2 dieses Erlasses beginnt der Anspruch auf Prämienverbilligung mit Beginn des Monats der Antragstellung.\*
-
-<sup>2</sup> Für Personen nach Art. 9 Abs. 1 und Art. 9a Abs. 1 dieses Erlasses beginnt der Anspruch auf Prämienverbilligung am 1. Januar des Jahres, für das die Prämienverbilligung beansprucht wird.\*
+###### Art. 10\* …\*
 
 ###### Art. 10<sup>bis</sup>\* …
 
@@ -123,7 +123,7 @@ als Verordnung:[^2]
 
 ###### Art. 12\* Massgebendes Einkommen a) Grundlagen 1. ordentlich besteuerte Personen aa) Grundsatz\*
 
-<sup>1</sup> Grundlage für die Berechnung des massgebenden Einkommens bildet das nach kantonalem Steuerrecht[^11] ermittelte Reineinkommen der Steuerperiode des vorletzten Jahres vor dem Bezugsjahr für:\*
+<sup>1</sup> Grundlage für die Berechnung des massgebenden Einkommens bildet das nach kantonalem Steuerrecht[^10] ermittelte Reineinkommen der Steuerperiode des vorletzten Jahres vor dem Bezugsjahr für:\*
 
 - a) noch nicht definitiv veranlagte Personen gemäss Steuerdeklaration;
 - b) definitiv veranlagte Personen gemäss Veranlagung.
@@ -134,13 +134,13 @@ als Verordnung:[^2]
 - 2. zuzüglich die Beiträge an die Gebundene Selbstvorsorge Säule 3a;
 - 3. zuzüglich die Leistungen und Einkaufsbeiträge an Einrichtungen der beruflichen Vorsorge;
 - 4. zuzüglich den Liegenschaftsaufwand, soweit dieser den Pauschalabzug von 20 Prozent der Mieteinnahmen übersteigt;
-- 5. zuzüglich den Vorjahresverlusten nach Art. 42 des Steuergesetzes vom 9. April 1998;[^12]
-- 5<sup>bis</sup>. zuzüglich 75 Prozent des im vereinfachten Verfahren nach Art. 3 des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005[^13] abgerechneten Bruttolohns;
-- 5<sup>ter</sup>\* zuzüglich die freiwilligen Zuwendungen und Parteispenden nach Art. 46 Abs. 1 Bst. c des Steuergesetzes vom 9. April 1998[^14];
+- 5. zuzüglich den Vorjahresverlusten nach Art. 42 des Steuergesetzes vom 9. April 1998;[^11]
+- 5<sup>bis</sup>. zuzüglich 75 Prozent des im vereinfachten Verfahren nach Art. 3 des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005[^12] abgerechneten Bruttolohns;
+- 5<sup>ter</sup>\* zuzüglich die freiwilligen Zuwendungen und Parteispenden nach Art. 46 Abs. 1 Bst. c des Steuergesetzes vom 9. April 1998[^13];
 - 5<sup>quater</sup>.\* …
-- 5<sup>quinquies</sup>.\* zuzüglich den Abzug von 30 Prozent auf den Mietwert des selbstbewohnten Eigenheims nach Art. 34 Abs. 3 des Steuergesetzes vom 9. April 1998[^15];
-- 5<sup>sexies</sup>.\* zuzüglich den Abzug von 30 Prozent auf den Erträgen von qualifizierten Beteiligungen des Geschäftsvermögens nach Art. 31<sup>bis</sup> Abs. 1 des Steuergesetzes vom 9. April 1998[^16];
-- 5<sup>septies</sup>.\* zuzüglich den Abzug von 30 Prozent auf den Erträgen von qualifizierten Beteiligungen des Privatvermögens nach Art. 33 Abs. 1<sup>bis</sup> des Steuergesetzes vom 9. April 1998[^17];
+- 5<sup>quinquies</sup>.\* zuzüglich den Abzug von 30 Prozent auf den Mietwert des selbstbewohnten Eigenheims nach Art. 34 Abs. 3 des Steuergesetzes vom 9. April 1998[^14];
+- 5<sup>sexies</sup>.\* zuzüglich den Abzug von 30 Prozent auf den Erträgen von qualifizierten Beteiligungen des Geschäftsvermögens nach Art. 31<sup>bis</sup> Abs. 1 des Steuergesetzes vom 9. April 1998[^15];
+- 5<sup>septies</sup>.\* zuzüglich den Abzug von 30 Prozent auf den Erträgen von qualifizierten Beteiligungen des Privatvermögens nach Art. 33 Abs. 1<sup>bis</sup> des Steuergesetzes vom 9. April 1998[^16];
 - 6. abzüglich den Kinderabzug nach Art. 14 dieses Erlasses.
 
 <sup>3</sup> Personen mit einem steuerbaren Vermögen von über Fr. 100 000.– haben keinen Anspruch auf Prämienverbilligung. Für Personen, die einen Kinderabzug nach Art. 14 dieses Erlasses geltend machen können, erhöht sich die Vermögensobergrenze wie folgt, höchstens jedoch bis zum Betrag von Fr. 150 000.–:\*
@@ -172,9 +172,11 @@ als Verordnung:[^2]
 
 <sup>3</sup> Ist die Veranlagung rechtskräftig, führt die Sozialversicherungsanstalt die Neuberechnung der Prämienverbilligung nach Art. 12 Abs. 2 und Abs. 3 dieses Erlasses durch.\*
 
+<sup>4</sup> Bei einem Wegzug aus dem Kanton St.Gallen während des Bezugsjahres wird auf das massgebende Einkommen des Jahres vor dem Bezugsjahr abgestellt, wenn ein nach kantonalem Steuerrecht ermitteltes Reineinkommen der Steuerperiode des Bezugsjahres fehlt.\*
+
 ###### Art. 12<sup>bis</sup>\* 2. quellenbesteuerte Personen\*
 
-<sup>1</sup> Als massgebendes Einkommen gilt das der Quellensteuer zugrunde liegende definitive Brutto-Einkommen des vorletzten Jahres zuzüglich des im vereinfachten Verfahren nach Art. 3 des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005[^18] abgerechneten Bruttolohns des vorletzten Jahres.\*
+<sup>1</sup> Als massgebendes Einkommen gilt das der Quellensteuer zugrunde liegende definitive Brutto-Einkommen des vorletzten Jahres zuzüglich des im vereinfachten Verfahren nach Art. 3 des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005[^17] abgerechneten Bruttolohns des vorletzten Jahres.\*
 
 <sup>2</sup> Es werden sachgemäss angewendet:\*
 
@@ -186,7 +188,7 @@ als Verordnung:[^2]
 
 <sup>4</sup> Die Steuerbehörde stellt die für die Berechnung der Anspruchsberechtigung notwendigen Steuerdaten zur Verfügung.
 
-<sup>5</sup> Das für Grenzgängerinnen und Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union ermittelte Einkommen wird in die Kaufkraft des Wohnlandes umgerechnet. Massgebend ist der Index nach Art. 1 der Verordnung des Eidgenössischen Departementes des Innern über die Preisniveauindizes und die Durchschnittsprämien für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen[^19].\*
+<sup>5</sup> Das für Grenzgängerinnen und Grenzgänger und für Beziehende einer Leistung der schweizerischen Arbeitslosenversicherung mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich ermittelte Einkommen wird in die Kaufkraft des Wohnlandes umgerechnet. Massgebend ist der Index nach Art. 1 der Verordnung des Eidgenössischen Departementes des Innern über die Preisniveauindizes und die Durchschnittsprämien für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island, in Norwegen und im Vereinigten Königreich[^18].\*
 
 <sup>5<sup>bis</sup></sup> Bei einer nachträglichen Veränderung des massgebenden Einkommens nach Abs. 1 und 2 dieser Bestimmung führt die Sozialversicherungsanstalt die Neuberechnung der Prämienverbilligung auf Basis des veränderten Einkommens durch.\*
 
@@ -196,7 +198,7 @@ als Verordnung:[^2]
 
 ###### Art. 12<sup>quater</sup>\* 4. Abweichung des massgebenden Einkommens von der wirtschaftlichen Leistungsfähigkeit
 
-<sup>1</sup> Auf die wirtschaftliche Leistungsfähigkeit anstelle des ermittelten Einkommens wird nach Art. 11 Abs. 3 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995[^20] abgestellt, wenn sich die Einkommensgrundlagen dauerhaft verändert haben.
+<sup>1</sup> Auf die wirtschaftliche Leistungsfähigkeit anstelle des ermittelten Einkommens wird nach Art. 11 Abs. 3 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995[^19] abgestellt, wenn sich die Einkommensgrundlagen dauerhaft verändert haben.
 
 <sup>2</sup> Die Abweichung muss im Bezugsjahr wenigstens einen Viertel des massgebenden Einkommens des vorletzten Jahres betragen.
 
@@ -208,7 +210,7 @@ als Verordnung:[^2]
 
 ###### Art. 14\* c) Kinderabzug
 
-<sup>1</sup> Für jedes in der Schweiz wohnhafte Kind bis zum vollendeten 18. Altersjahr oder für jede in der Schweiz wohnhafte junge erwachsene Person bis zum vollendeten 25. Altersjahr, für das oder für die eine Familienzulage nach dem Bundesgesetz über die Familienzulagen und Finanzhilfen an Familienorganisationen vom 24. März 2006[^21] oder nach dem Bundesgesetz über Familienzulagen in der Landwirtschaft vom 20. Juni 1952[^22] bezogen wird, vermindert sich das massgebende Einkommen um Fr. 4000.–.\*
+<sup>1</sup> Für jedes in der Schweiz wohnhafte Kind bis zum vollendeten 18. Altersjahr oder für jede in der Schweiz wohnhafte junge erwachsene Person bis zum vollendeten 25. Altersjahr, für das oder für die eine Familienzulage nach dem Bundesgesetz über die Familienzulagen und Finanzhilfen an Familienorganisationen vom 24. März 2006[^20] oder nach dem Bundesgesetz über Familienzulagen in der Landwirtschaft vom 20. Juni 1952[^21] bezogen wird, vermindert sich das massgebende Einkommen um Fr. 4000.–.\*
 
 <sup>2</sup> …\*
 
@@ -218,7 +220,9 @@ als Verordnung:[^2]
 
 <sup>3</sup> …\*
 
-<sup>4</sup> Für jedes in der Schweiz obligatorisch krankenversicherte nicht schulpflichtige Kind, in schulischer oder beruflicher Ausbildung stehende Kind oder für jede in der Schweiz obligatorisch krankenversicherte in schulischer oder beruflicher Ausbildung stehende junge erwachsene Personen einer Grenzgängerin oder eines Grenzgängers mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, für das oder für die in der Schweiz oder in einem Mitgliedstaat der Europäischen Union Familienzulagen bezogen werden, vermindert sich das massgebende Einkommen um Fr. 4000.–.\*
+<sup>4</sup> Für jedes in der Schweiz obligatorisch krankenversicherte nicht schulpflichtige Kind, in schulischer oder beruflicher Ausbildung stehende Kind oder für jede in der Schweiz obligatorisch krankenversicherte in schulischer oder beruflicher Ausbildung stehende junge erwachsene Personen einer Grenzgängerin oder eines Grenzgängers mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich, für das oder für die in der Schweiz oder in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich Familienzulagen bezogen werden, vermindert sich das massgebende Einkommen um Fr. 4000.–.\*
+
+<sup>5</sup> Abs. 4 dieser Bestimmung wird sachgemäss auf Beziehende einer Leistung der schweizerischen Arbeitslosenversicherung mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich angewendet.\*
 
 ###### Art. 15\* …
 
@@ -226,14 +230,7 @@ als Verordnung:[^2]
 
 ###### Art. 17\* …
 
-###### Art. 17<sup>bis</sup>\* g) Bezüger von Sozialhilfeleistungen
-
-<sup>1</sup> …\*
-
-<sup>2</sup> Art. 14 a des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995[^23] wird auch angewendet auf:\*
-
-- a) Ortsgemeinden, wenn diese nach Art. 6 des Sozialhilfegesetzes vom 27. September 1998[^24] persönliche Sozialhilfe leisten;
-- b) Einrichtungen, wenn diese nach Art. 80 ff. des Asylgesetzes vom 26. Juni 1998[^25] Sozialhilfe leisten.
+###### Art. 17<sup>bis</sup>\* …
 
 ###### Art. 18\* Belastungsgrenze
 
@@ -245,10 +242,10 @@ als Verordnung:[^2]
 
 - a) die Referenzprämien;
 - b) die Belastungsgrenze;
-- c) die Obergrenze des Einkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994;[^26]
+- c) die Obergrenze des Einkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994;[^22]
 - d) den Selbstbehalt für die Krankenpflege-Grundversicherung.
 
-<sup>2</sup> Die Verbilligung der Referenzprämien nach Art. 65 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^27] beträgt 80 Prozent für Kinder und 50 Prozent für junge Erwachsene in Ausbildung. Vorbehalten bleibt eine weiter gehende Verbilligung nach Art. 65 Abs. 1 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994.\*
+<sup>2</sup> Die Verbilligung der Referenzprämien nach Art. 65 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^23] beträgt 80 Prozent für Kinder und 50 Prozent für junge Erwachsene in Ausbildung. Vorbehalten bleibt eine weiter gehende Verbilligung nach Art. 65 Abs. 1 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994.\*
 
 ###### Art. 20 Mindestbetrag der Prämienverbilligung
 
@@ -266,7 +263,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die Sozialversicherungsanstalt stellt der voraussichtlich anspruchsberechtigten Person, die am 1. Januar des Jahres der Prämienverbilligung ihren zivilrechtlichen Wohnsitz oder eine fremdenpolizeiliche Bewilligung zum Jahresaufenthalt (Ausweis B) im Kanton hat, bis spätestens 10. Januar einen Zugang zu einem vorausgefüllten elektronischen Anmeldeformular zu.\*
 
-<sup>2</sup> Keinen Zugang zu einem vorausgefüllten elektronischen Anmeldeformular erhalten versicherungspflichtige Grenzgängerinnen und Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, erwerbstätige vorläufig aufgenommene Ausländerinnen und Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N), erwerbstätige Schutzbedürftige (Ausweis S), Kurzaufenthalterinnen und Kurzaufenthalter (Ausweis L) mit einer bewilligten ununterbrochenen Aufenthaltsdauer von wenigstens 365 Tagen und Personen, die nach Art. 177 des Steuergesetzes vom 9. April 1998[^28] nach Ermessen veranlagt werden sowie Personen mit Einkommen und Vermögen Null.\*
+<sup>2</sup> Keinen Zugang zu einem vorausgefüllten elektronischen Anmeldeformular erhalten versicherungspflichtige Personen mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich, erwerbstätige vorläufig aufgenommene Ausländerinnen und Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N), erwerbstätige Schutzbedürftige (Ausweis S), Kurzaufenthalterinnen und Kurzaufenthalter (Ausweis L) mit einer bewilligten ununterbrochenen Aufenthaltsdauer von wenigstens drei Monaten und Personen, die nach Art. 177 des Steuergesetzes vom 9. April 1998[^24] nach Ermessen veranlagt werden sowie Personen mit Einkommen und Vermögen Null.\*
 
 <sup>3</sup> Personen, die keinen Zugang zu einem vorausgefüllten elektronischen Anmeldeformular erhalten haben, können über die Webseite der Sozialversicherungsanstalt ein Anmeldeformular in elektronischer Form ausfüllen.\*
 
@@ -276,28 +273,18 @@ als Verordnung:[^2]
 
 ###### Art. 22a\* Anmeldung junger erwachsener Personen in Ausbildung bis zum vollendeten 25. Altersjahr
 
-<sup>1</sup> Die Anmeldung nach Art. 11<sup>bis</sup> des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995[^29] für eine in Ausbildung stehende junge erwachsene Person bis zum vollendeten 25. Altersjahr erfolgt:
+<sup>1</sup> Die Anmeldung nach Art. 11<sup>bis</sup> des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995[^25] für eine in Ausbildung stehende junge erwachsene Person bis zum vollendeten 25. Altersjahr erfolgt:
 
-- a) gemeinsam mit der Anmeldung der Eltern, wenn für die Person eine Ausbildungszulage nach dem Bundesgesetz über die Familienzulagen und Finanzhilfen an Familienorganisationen vom 24. März 2006[^30] oder nach dem Bundesgesetz über die Familienzulagen in der Landwirtschaft vom 20. Juni 1952[^31] bezogen wird;
+- a) gemeinsam mit der Anmeldung der Eltern, wenn für die Person eine Ausbildungszulage nach dem Bundesgesetz über die Familienzulagen und Finanzhilfen an Familienorganisationen vom 24. März 2006[^26] oder nach dem Bundesgesetz über die Familienzulagen in der Landwirtschaft vom 20. Juni 1952[^27] bezogen wird;
 - b) in anderen Fällen mit einer separaten Anmeldung der in Ausbildung stehenden Person.
 
-<sup>2</sup> Bei einer fristgerecht erfolgten Anmeldung durch die nicht zuständigen Eltern oder die nicht zuständige in Ausbildung stehende Person, bleibt die Anmeldefrist nach Art. 11<sup>bis</sup> des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995[^32] gewahrt, wenn die korrekte Anmeldung innert drei Monaten nach der Aufforderung der Sozialversicherungsanstalt nachgeholt wird.
+<sup>2</sup> Bei einer fristgerecht erfolgten Anmeldung durch die nicht zuständigen Eltern oder die nicht zuständige in Ausbildung stehende Person, bleibt die Anmeldefrist nach Art. 11<sup>bis</sup> des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995[^28] gewahrt, wenn die korrekte Anmeldung innert drei Monaten nach der Aufforderung der Sozialversicherungsanstalt nachgeholt wird.
 
-###### Art. 23\* Geltendmachung der Prämienverbilligung
-
-<sup>1</sup> Personen nach Art. 9 Abs. 1 und Art. 9a Abs. 1 dieses Erlasses reichen das Anmeldeformular mit Angabe des Versicherers bis 31. März des Jahres der Prämienverbilligung ein.\*
-
-<sup>2</sup> Personen nach Art. 9 Abs. 3 und Art. 9a Abs. 2 dieses Erlasses reichen das Anmeldeformular mit Angabe des Versicherers bis 31. Dezember des Jahres der Prämienverbilligung ein.\*
-
-<sup>3</sup> …\*
+###### Art. 23\* …
 
 ###### Art. 24\* …
 
-###### Art. 24<sup>bis</sup>\* Anrechenbarkeit der Ersatzleistungen an die Prämienverbilligung
-
-<sup>1</sup> Die von der politischen Gemeinde, der Ortsgemeinde oder von Einrichtungen nach Art. 17<sup>bis</sup> Abs. 2 Bst. b dieser Verordnung bezahlten Prämien der obligatorischen Krankenpflegeversicherung und Verzugszinsen werden an die Prämienverbilligung vollständig angerechnet.
-
-<sup>2</sup> Der Anspruch wird bis 15. Dezember des Jahres der Auszahlung bei der Sozialversicherungsanstalt geltend gemacht.
+###### Art. 24<sup>bis</sup>\* …
 
 ###### Art. 25 Vorprüfung
 
@@ -341,14 +328,14 @@ als Verordnung:[^2]
 
 ###### Art. 32<sup>bis</sup>\* Meldungen der Sozialversicherungsanstalt an die Versicherer
 
-<sup>1</sup> Die Sozialversicherungsanstalt meldet den Versicherern die Daten nach Art. 106 b Abs. 2 der Verordnung über die Krankenversicherung vom 27. Juni 1995[^33] ab dem Zeitpunkt, an dem der Anspruch auf Prämienverbilligung verfügt wurde, laufend.
+<sup>1</sup> Die Sozialversicherungsanstalt meldet den Versicherern die Daten nach Art. 106 b Abs. 2 der Verordnung über die Krankenversicherung vom 27. Juni 1995[^29] ab dem Zeitpunkt, an dem der Anspruch auf Prämienverbilligung verfügt wurde, laufend.
 
 ###### Art. 32<sup>ter</sup>\* Meldungen der Versicherer an die Sozialversicherungsanstalt
 
 <sup>1</sup> Die Versicherer melden der Sozialversicherungsanstalt:
 
 - a) ob sie die Meldungen nach Art. 32bis dieses Erlasses den versicherten Personen zuordnen können innert 10 Tagen;
-- b) wesentliche Änderungen im Verhältnis zu den versicherten Personen nach Art. 106 c Abs. 2 der Verordnung über die Krankenversicherung vom 27. Juni 1995[^34] innert 10 Tagen;
+- b) wesentliche Änderungen im Verhältnis zu den versicherten Personen nach Art. 106 c Abs. 2 der Verordnung über die Krankenversicherung vom 27. Juni 1995[^30] innert 10 Tagen;
 - c)\* den gesamten Versichertenbestand im Kanton bis 15. Dezember jeden Jahres;
 - d)\* auf deren Anfrage hin innert 10 Tagen, ob für eine bestimmte Person für einen bestimmten Zeitraum ein Versicherungsverhältnis besteht.
 
@@ -362,7 +349,7 @@ als Verordnung:[^2]
 
 ###### Art. 35\* Verwaltungskostenbeitrag Kanton b) Geltendmachung\*
 
-<sup>1</sup> Die Sozialversicherungsanstalt rechnet den Verwaltungskostenbeitrag nach Art. 3 Abs. 3 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^35] bis 31. Januar des Jahres nach der Auszahlung der Prämienverbilligung mit dem Gesundheitsdepartement ab.
+<sup>1</sup> Die Sozialversicherungsanstalt rechnet den Verwaltungskostenbeitrag nach Art. 3 Abs. 3 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^31] bis 31. Januar des Jahres nach der Auszahlung der Prämienverbilligung mit dem Gesundheitsdepartement ab.
 
 ###### Art. 36\* c) Auszahlung
 
@@ -388,13 +375,13 @@ als Verordnung:[^2]
 
 ###### Art. 38<sup>quater</sup>\* Vergütung der ausstehenden Forderungen
 
-<sup>1</sup> Der Anteil der politischen Gemeinden an der Forderung nach Art. 8h Abs. 3 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995[^36] wird nach der neuesten definitiven Statistik der ständigen Wohnbevölkerung jeweils per 31. Dezember berechnet.\*
+<sup>1</sup> Der Anteil der politischen Gemeinden an der Forderung nach Art. 8h Abs. 3 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995[^32] wird nach der neuesten definitiven Statistik der ständigen Wohnbevölkerung jeweils per 31. Dezember berechnet.\*
 
-<sup>2</sup> Die Sozialversicherungsanstalt vergütet dem Versicherer die Forderungen nach Art. 8h Abs. 1 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995[^37] jährlich.\*
+<sup>2</sup> Die Sozialversicherungsanstalt vergütet dem Versicherer die Forderungen nach Art. 8h Abs. 1 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995[^33] jährlich.\*
 
 ###### Art. 38<sup>quinquies</sup>\* Verwaltungskostenbeitrag politische Gemeinden
 
-<sup>1</sup> Für den Verwaltungskostenbeitrag nach Art. 3 Abs. 4 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^38] leistet die politische Gemeinde der Sozialversicherungsanstalt jeweils bis 31. Januar eine Akontozahlung in der Höhe der voraussichtlichen Verwaltungskosten gemäss Voranschlag der Sozialversicherungsanstalt.
+<sup>1</sup> Für den Verwaltungskostenbeitrag nach Art. 3 Abs. 4 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^34] leistet die politische Gemeinde der Sozialversicherungsanstalt jeweils bis 31. Januar eine Akontozahlung in der Höhe der voraussichtlichen Verwaltungskosten gemäss Voranschlag der Sozialversicherungsanstalt.
 
 <sup>2</sup> Die Sozialversicherungsanstalt stellt der politischen Gemeinde den definitiven Verwaltungskostenbeitrag eines Jahres bis 31. Januar des Folgejahres in Rechnung.
 
@@ -402,7 +389,7 @@ als Verordnung:[^2]
 
 ###### Art. 38<sup>sexies</sup>\* Übernahme der ausstehenden Forderungen
 
-<sup>1</sup> Die politischen Gemeinden teilen der Sozialversicherungsanstalt in der von ihr vorgegebenen Form jeweils bis zum 31. Oktober mit, wenn sie zusätzlich 5 Prozent der Forderungen übernehmen möchten, die im Folgejahr Gegenstand einer Meldung nach Art. 64a Abs. 3 und 3<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^39] sein werden. Die Mitteilung gilt für ein Kalenderjahr.
+<sup>1</sup> Die politischen Gemeinden teilen der Sozialversicherungsanstalt in der von ihr vorgegebenen Form jeweils bis zum 31. Oktober mit, wenn sie zusätzlich 5 Prozent der Forderungen übernehmen möchten, die im Folgejahr Gegenstand einer Meldung nach Art. 64a Abs. 3 und 3<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^35] sein werden. Die Mitteilung gilt für ein Kalenderjahr.
 
 <sup>2</sup> Die Sozialversicherungsanstalt übernimmt die zusätzlichen 5 Prozent der Forderungen, wenn dies von allen politischen Gemeinden verlangt wird. Sie informiert die politischen Gemeinden über die Übernahme.
 
@@ -410,30 +397,30 @@ als Verordnung:[^2]
 
 <sup>4</sup> Der Versicherer tritt die Forderungen an die Sozialversicherungsanstalt ab. Die Information zu den abgetretenen Forderungen erfolgt elektronisch in der von der Sozialversicherungsanstalt vorgegebenen Form.\*
 
-<sup>5</sup> Die Sozialversicherungsanstalt tritt die vom Versicherer an sie abgetretenen Forderungen innerhalb von 30 Tagen nach deren Abtretung an die zuständige politische Gemeinde oder an eine von dieser bezeichneten Stelle ab. Diese ist zur Übernahme verpflichtet. Zuständig ist die Wohnsitzgemeinde zum Zeitpunkt der Ausstellung des Verlustscheins. Die Information zu den abgetretenen Forderungen erfolgt elektronisch in der von der Sozialversicherungsanstalt vorgegebenen Form.\*
+<sup>5</sup> Die Sozialversicherungsanstalt tritt die vom Versicherer an sie abgetretenen Forderungen innerhalb von 30 Tagen nach deren Abtretung an die zuständige politische Gemeinde oder an eine von dieser bezeichneten Stelle ab. Diese ist zur Übernahme verpflichtet. Zuständig ist die Wohnsitzgemeinde zum Zeitpunkt des Fortsetzungsbegehrens, das zum Verlustschein führte. Die Information zu den abgetretenen Forderungen erfolgt elektronisch in der von der Sozialversicherungsanstalt vorgegebenen Form.\*
 
-<sup>6</sup> Die Übermittlung der Verlustscheine durch die Versicherer in schriftlicher oder elektronischer Form erfolgt an die zuständige politische Gemeinde oder an eine von dieser bezeichneten Stelle. Zuständig ist die Wohnsitzgemeinde zum Zeitpunkt der Ausstellung des Verlustscheins.\*
+<sup>6</sup> Die Übermittlung der Verlustscheine durch die Versicherer in schriftlicher oder elektronischer Form erfolgt an die Sozialversicherungsanstalt. Die Sozialversicherungsanstalt übermittelt die Verlustscheine in schriftlicher oder elektronischer Form an die zuständige politische Gemeinde oder an eine von dieser bezeichneten Stelle. Zuständig ist die Wohnsitzgemeinde zum Zeitpunkt des Fortsetzungsbegehrens, das zum Verlustschein führte.\*
 
 <sup>7</sup> Die politische Gemeinde informiert die betroffenen Versicherten über die Gläubigerwechsel.\*
 
-<sup>8</sup> Die Sozialversicherungsanstalt informiert die nach Abs. 5 dieser Bestimmung zuständige politische Gemeinde über vom Versicherer nach Art. 105k Abs. 6 der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995[^40] der Sozialversicherungsanstalt vergütete Beträge. Die Beträge werden von der politischen Gemeinde oder von der von der politischen Gemeinde bezeichneten Stelle vollumfänglich vom Verlustschein oder dem gleichwertigen Rechtstitel abgezogen. Die der Sozialversicherungsanstalt vergüteten Beträge werden von den Forderungen nach Art. 8h Abs. 3 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995[^41] in Abzug gebracht.\*
+<sup>8</sup> Die Sozialversicherungsanstalt informiert die nach Abs. 5 dieser Bestimmung zuständige politische Gemeinde über vom Versicherer nach Art. 105k Abs. 6 der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995[^36] der Sozialversicherungsanstalt vergütete Beträge. Die Beträge werden von der politischen Gemeinde oder von der von der politischen Gemeinde bezeichneten Stelle vollumfänglich vom Verlustschein oder dem gleichwertigen Rechtstitel abgezogen. Die der Sozialversicherungsanstalt vergüteten Beträge werden von den Forderungen nach Art. 8h Abs. 3 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995[^37] in Abzug gebracht.\*
 
 ###### Art. 38<sup>septies</sup>\* Meldung über Verlustscheine und andere Forderungen
 
-<sup>1</sup> Der Versicherer übermittelt der zuständigen politischen Gemeinde oder der von dieser bezeichneten Stelle die zur Geltendmachung der an sie abgetretenen Forderungen erforderlichen Informationen und Dokumente nach Art. 105f Abs. 5 Bst. b der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995[^42] kostenlos.
+<sup>1</sup> Der Versicherer übermittelt der Sozialversicherungsanstalt die zur Geltendmachung der an sie abgetretenen Forderungen erforderlichen Informationen und Dokumente nach Art. 105f Abs. 5 Bst. b der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995[^38] kostenlos. Die Sozialversicherungsanstalt übermittelt die Informationen und Dokumente der zuständigen politischen Gemeinde oder der von dieser bezeichneten Stelle.\*
 
 # (3.) III. Schlussbestimmungen
 
-###### Art. 39 [^43]
+###### Art. 39 [^39]
 
-###### Art. 40 [^44]
+###### Art. 40 [^40]
 
 ###### Art. 41 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Aufgehoben werden:
 
-- a) die Vollzugsverordnung zur Gesetzgebung über die Krankenversicherung vom 3. Januar 1967;[^45]
-- b) Art. 16 Abs. 2 der Verordnung über die Vergütungen ärztlicher und verwandter Leistungen an Unterstützte vom 21. November 1967.[^46]
+- a) die Vollzugsverordnung zur Gesetzgebung über die Krankenversicherung vom 3. Januar 1967;[^41]
+- b) Art. 16 Abs. 2 der Verordnung über die Vergütungen ärztlicher und verwandter Leistungen an Unterstützte vom 21. November 1967.[^42]
 
 ###### Art. 42 Übergangsbestimmungen a) Kontrolle und Zuweisung der Versicherten
 
@@ -485,7 +472,11 @@ als Verordnung:[^2]
 
 <sup>1</sup> Art. 38<sup>ter</sup> dieses Erlasses in der Fassung vor der Aufhebung durch den XXXV. Nachtrag zu diesem Erlass vom 10. September 2024 wird auf Prämien oder Kostenbeteiligungen mit Fälligkeit vor dem 1. Januar 2012 angewendet, für welche die politische Gemeinde Ersatz geleistet hat. Der Anteil des Kantons wird von der politischen Gemeinde jährlich bis zum 15. Dezember mit der Sozialversicherungsanstalt abgerechnet.
 
-<sup>2</sup> Auf Verlangen der zuständigen politischen Gemeinde übernimmt die Sozialversicherungsanstalt zusätzlich 3 Prozent einer Forderung, für die sie nach Art. 64a Abs. 4 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^47] in der Fassung vor Inkrafttreten der Änderung vom 18. März 2022 bereits 85 Prozent übernommen hat. Der Sozialversicherungsanstalt wird die zusätzliche Forderung durch die politische Gemeinde vergütet, die deren Übernahme verlangt. Die Sozialversicherungsanstalt tritt eine an sie abgetretene Forderung innerhalb von drei Monaten nach der Abtretung durch den Versicherer an die zuständige politische Gemeinde oder an eine von dieser bezeichneten Stelle ab.
+<sup>2</sup> Auf Verlangen der zuständigen politischen Gemeinde übernimmt die Sozialversicherungsanstalt zusätzlich 3 Prozent einer Forderung, für die sie nach Art. 64a Abs. 4 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^43] in der Fassung vor Inkrafttreten der Änderung vom 18. März 2022 bereits 85 Prozent übernommen hat. Der Sozialversicherungsanstalt wird die zusätzliche Forderung durch die politische Gemeinde vergütet, die deren Übernahme verlangt. Die Sozialversicherungsanstalt tritt eine an sie abgetretene Forderung innerhalb von drei Monaten nach der Abtretung durch den Versicherer an die zuständige politische Gemeinde oder an eine von dieser bezeichneten Stelle ab.
+
+###### Art. 51\* Übergangsbestimmung des XXXVI. Nachtrags vom 13. Mai 2025
+
+<sup>1</sup> Die von den politischen Gemeinden nach Art. 14a des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995[^44] in der Fassung vor Aufhebung durch den XIII. Nachtrag bis zum 31. Dezember 2025 bezahlten Prämien und Verzugszinsen können bei der Sozialversicherungsanstalt längstens bis zum 30. Juni 2026 geltend gemacht werden.
 
 nGS 31–8
 
@@ -505,10 +496,12 @@ nGS 31–8
 | Art. 4 | geändert | 43–10 | 11.12.2007 | *keine Angabe* |
 | Art. 4, Abs. 2 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 4, Abs. 2 | geändert | 2024-034 | 10.09.2024 | 01.07.2025 |
+| Art. 4, Abs. 2 | geändert | 2025-019 | 13.05.2025 | 01.01.2026 |
 | Art. 5 | geändert | 37–8 | 04.12.2001 | *keine Angabe* |
 | Art. 5<sup>bis</sup> | eingefügt | 37–8 | 04.12.2001 | *keine Angabe* |
 | Art. 5<sup>bis</sup>, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 5<sup>bis</sup>, Abs. 1 | geändert | 2024-034 | 10.09.2024 | 01.07.2025 |
+| Art. 5<sup>bis</sup>, Abs. 1 | geändert | 2025-019 | 13.05.2025 | 01.01.2026 |
 | Art. 6 | geändert | 37–8 | 04.12.2001 | *keine Angabe* |
 | Art. 8, Abs. 1 | geändert | 2024-034 | 10.09.2024 | 01.07.2025 |
 | Art. 8, Abs. 2 | geändert | 2024-034 | 10.09.2024 | 01.07.2025 |
@@ -517,17 +510,24 @@ nGS 31–8
 | Art. 9, Abs. 1 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 9, Abs. 1 | geändert | 2022-026 | 26.04.2022 | 01.03.2022 |
 | Art. 9, Abs. 1 | geändert | 2024-034 | 10.09.2024 | 01.07.2025 |
+| Art. 9, Abs. 1 | aufgehoben | 2025-019 | 13.05.2025 | 01.01.2026 |
 | Art. 9, Abs. 2 | aufgehoben | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 9, Abs. 3 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 9, Abs. 3 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
+| Art. 9, Abs. 3<sup>bis</sup> | eingefügt | 2025-019 | 13.05.2025 | 01.01.2026 |
 | Art. 9, Abs. 4 | aufgehoben | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 9a | eingefügt | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 9a | Artikeltitel geändert | 2024-034 | 10.09.2024 | 01.07.2025 |
 | Art. 9a, Abs. 1 | geändert | 2024-034 | 10.09.2024 | 01.07.2025 |
+| Art. 9a, Abs. 1 | geändert | 2025-019 | 13.05.2025 | 01.01.2026 |
 | Art. 9a, Abs. 2 | geändert | 2024-034 | 10.09.2024 | 01.07.2025 |
+| Art. 9a, Abs. 2 | geändert | 2025-019 | 13.05.2025 | 01.01.2026 |
 | Art. 9a, Abs. 3 | geändert | 2024-034 | 10.09.2024 | 01.07.2025 |
+| Art. 9a, Abs. 3 | geändert | 2025-019 | 13.05.2025 | 01.01.2026 |
+| Art. 9a, Abs. 4 | eingefügt | 2025-019 | 13.05.2025 | 01.01.2026 |
 | Art. 10 | geändert | 39–15 | 09.12.2003 | *keine Angabe* |
 | Art. 10 | Artikeltitel geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
+| Art. 10 | aufgehoben | 2025-019 | 13.05.2025 | 01.01.2026 |
 | Art. 10, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 10, Abs. 2 | eingefügt | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 10<sup>bis</sup> | eingefügt | 42–11 | 12.12.2006 | *keine Angabe* |
@@ -562,6 +562,7 @@ nGS 31–8
 | Art. 12c, Abs. 2 | geändert | 2016-092 | 06.09.2016 | 01.01.2017 |
 | Art. 12c, Abs. 2 | geändert | 2024-034 | 10.09.2024 | 01.07.2025 |
 | Art. 12c, Abs. 3 | eingefügt | 2016-092 | 06.09.2016 | 01.01.2017 |
+| Art. 12c, Abs. 4 | eingefügt | 2025-019 | 13.05.2025 | 01.01.2026 |
 | Art. 12<sup>bis</sup> | geändert | 40-9 | 06.12.2004 | *keine Angabe* |
 | Art. 12<sup>bis</sup> | Artikeltitel geändert | 2015-083 | 11.08.2015 | 01.01.2016 |
 | Art. 12<sup>bis</sup>, Abs. 1 | geändert | 2022-073 | 06.12.2022 | 01.01.2024 |
@@ -573,6 +574,7 @@ nGS 31–8
 | Art. 12<sup>bis</sup>, Abs. 3 | geändert | 2022-073 | 06.12.2022 | 01.01.2023 |
 | Art. 12<sup>bis</sup>, Abs. 5 | eingefügt | 2015-083 | 11.08.2015 | 01.01.2016 |
 | Art. 12<sup>bis</sup>, Abs. 5 | geändert | 2024-034 | 10.09.2024 | 01.07.2025 |
+| Art. 12<sup>bis</sup>, Abs. 5 | geändert | 2025-019 | 13.05.2025 | 01.01.2026 |
 | Art. 12<sup>bis</sup>, Abs. 5<sup>bis</sup> | eingefügt | 2022-073 | 06.12.2022 | 01.01.2023 |
 | Art. 12<sup>bis</sup>, Abs. 6 | eingefügt | 2016-092 | 06.09.2016 | 01.01.2017 |
 | Art. 12<sup>ter</sup> | eingefügt | 37-8 | 04.12.2001 | *keine Angabe* |
@@ -598,11 +600,14 @@ nGS 31–8
 | Art. 14, Abs. 4 | geändert | 2014-027 | 10.12.2013 | 01.01.2014 |
 | Art. 14, Abs. 4 | geändert | 2019-007 | 11.12.2018 | 01.01.2019 |
 | Art. 14, Abs. 4 | geändert | 2024-034 | 10.09.2024 | 01.07.2025 |
+| Art. 14, Abs. 4 | geändert | 2025-019 | 13.05.2025 | 01.01.2026 |
+| Art. 14, Abs. 5 | eingefügt | 2025-019 | 13.05.2025 | 01.01.2026 |
 | Art. 15 | aufgehoben | 41-9 | 13.12.2005 | *keine Angabe* |
 | Art. 16 | aufgehoben | 37-8 | 04.12.2001 | *keine Angabe* |
 | Art. 17 | geändert | 41-9 | 13.12.2005 | *keine Angabe* |
 | Art. 17 | aufgehoben | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 17<sup>bis</sup> | geändert | 37-8 | 04.12.2001 | *keine Angabe* |
+| Art. 17<sup>bis</sup> | aufgehoben | 2025-019 | 13.05.2025 | 01.01.2026 |
 | Art. 17<sup>bis</sup>, Abs. 1 | aufgehoben | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 17<sup>bis</sup>, Abs. 2 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 18 | geändert | 37-8 | 04.12.2001 | *keine Angabe* |
@@ -622,6 +627,7 @@ nGS 31–8
 | Art. 22, Abs. 2 | geändert | 2015-083 | 11.08.2015 | 01.01.2016 |
 | Art. 22, Abs. 2 | geändert | 2022-026 | 26.04.2022 | 01.03.2022 |
 | Art. 22, Abs. 2 | geändert | 2024-034 | 10.09.2024 | 01.07.2025 |
+| Art. 22, Abs. 2 | geändert | 2025-019 | 13.05.2025 | 01.01.2026 |
 | Art. 22, Abs. 3 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 22, Abs. 3 | geändert | 2024-034 | 10.09.2024 | 01.07.2025 |
 | Art. 22, Abs. 3<sup>bis</sup> | eingefügt | 2024-034 | 10.09.2024 | 01.07.2025 |
@@ -629,6 +635,7 @@ nGS 31–8
 | Art. 22, Abs. 4 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 22a | eingefügt | 2024-034 | 10.09.2024 | 01.07.2025 |
 | Art. 23 | geändert | 39–80 | 15.06.2004 | *keine Angabe* |
+| Art. 23 | aufgehoben | 2025-019 | 13.05.2025 | 01.01.2026 |
 | Art. 23, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 23, Abs. 1 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 23, Abs. 2 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
@@ -637,6 +644,7 @@ nGS 31–8
 | Art. 23, Abs. 3 | aufgehoben | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 24 | aufgehoben | 37-8 | 04.12.2001 | *keine Angabe* |
 | Art. 24<sup>bis</sup> | geändert | 47-9 | 13.12.2011 | *keine Angabe* |
+| Art. 24<sup>bis</sup> | aufgehoben | 2025-019 | 13.05.2025 | 01.01.2026 |
 | Art. 25, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 26 | aufgehoben | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 27 | geändert | 37-8 | 04.12.2001 | *keine Angabe* |
@@ -680,12 +688,16 @@ nGS 31–8
 | Art. 38<sup>sexies</sup>, Abs. 3 | eingefügt | 2024-034 | 10.09.2024 | 01.07.2025 |
 | Art. 38<sup>sexies</sup>, Abs. 4 | eingefügt | 2024-034 | 10.09.2024 | 01.07.2025 |
 | Art. 38<sup>sexies</sup>, Abs. 5 | eingefügt | 2024-034 | 10.09.2024 | 01.07.2025 |
+| Art. 38<sup>sexies</sup>, Abs. 5 | geändert | 2025-056 | 11.11.2025 | 01.01.2026 |
 | Art. 38<sup>sexies</sup>, Abs. 6 | eingefügt | 2024-034 | 10.09.2024 | 01.07.2025 |
+| Art. 38<sup>sexies</sup>, Abs. 6 | geändert | 2025-056 | 11.11.2025 | 01.01.2026 |
 | Art. 38<sup>sexies</sup>, Abs. 7 | eingefügt | 2024-034 | 10.09.2024 | 01.07.2025 |
 | Art. 38<sup>sexies</sup>, Abs. 8 | eingefügt | 2024-034 | 10.09.2024 | 01.07.2025 |
 | Art. 38<sup>septies</sup> | eingefügt | 2024-034 | 10.09.2024 | 01.07.2025 |
+| Art. 38<sup>septies</sup>, Abs. 1 | geändert | 2025-056 | 11.11.2025 | 01.01.2026 |
 | Art. 43 | Artikeltitel geändert | 2024-034 | 10.09.2024 | 01.07.2025 |
 | Art. 50 | eingefügt | 2024-034 | 10.09.2024 | 01.07.2025 |
+| Art. 51 | eingefügt | 2025-019 | 13.05.2025 | 01.01.2026 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -883,7 +895,28 @@ nGS 31–8
 | 10.12.2024 | 01.01.2025 | Art. 1, Abs. 2, c) | aufgehoben | 2024-068 |
 | 10.12.2024 | 01.01.2025 | Art. 2 | aufgehoben | 2024-068 |
 | 10.12.2024 | 01.01.2025 | Art. 2a | aufgehoben | 2024-068 |
+| 13.05.2025 | 01.01.2026 | Art. 4, Abs. 2 | geändert | 2025-019 |
+| 13.05.2025 | 01.01.2026 | Art. 5<sup>bis</sup>, Abs. 1 | geändert | 2025-019 |
+| 13.05.2025 | 01.01.2026 | Art. 9, Abs. 1 | aufgehoben | 2025-019 |
+| 13.05.2025 | 01.01.2026 | Art. 9, Abs. 3<sup>bis</sup> | eingefügt | 2025-019 |
+| 13.05.2025 | 01.01.2026 | Art. 9a, Abs. 1 | geändert | 2025-019 |
+| 13.05.2025 | 01.01.2026 | Art. 9a, Abs. 2 | geändert | 2025-019 |
+| 13.05.2025 | 01.01.2026 | Art. 9a, Abs. 3 | geändert | 2025-019 |
+| 13.05.2025 | 01.01.2026 | Art. 9a, Abs. 4 | eingefügt | 2025-019 |
+| 13.05.2025 | 01.01.2026 | Art. 10 | aufgehoben | 2025-019 |
 | 13.05.2025 | 01.07.2025 | Art. 11, Abs. 3 | eingefügt | 2025-019 |
+| 13.05.2025 | 01.01.2026 | Art. 12c, Abs. 4 | eingefügt | 2025-019 |
+| 13.05.2025 | 01.01.2026 | Art. 12<sup>bis</sup>, Abs. 5 | geändert | 2025-019 |
+| 13.05.2025 | 01.01.2026 | Art. 14, Abs. 4 | geändert | 2025-019 |
+| 13.05.2025 | 01.01.2026 | Art. 14, Abs. 5 | eingefügt | 2025-019 |
+| 13.05.2025 | 01.01.2026 | Art. 17<sup>bis</sup> | aufgehoben | 2025-019 |
+| 13.05.2025 | 01.01.2026 | Art. 22, Abs. 2 | geändert | 2025-019 |
+| 13.05.2025 | 01.01.2026 | Art. 23 | aufgehoben | 2025-019 |
+| 13.05.2025 | 01.01.2026 | Art. 24<sup>bis</sup> | aufgehoben | 2025-019 |
+| 13.05.2025 | 01.01.2026 | Art. 51 | eingefügt | 2025-019 |
+| 11.11.2025 | 01.01.2026 | Art. 38<sup>sexies</sup>, Abs. 5 | geändert | 2025-056 |
+| 11.11.2025 | 01.01.2026 | Art. 38<sup>sexies</sup>, Abs. 6 | geändert | 2025-056 |
+| 11.11.2025 | 01.01.2026 | Art. 38<sup>septies</sup>, Abs. 1 | geändert | 2025-056 |
 
 [^1]: sGS 331.11.
 [^2]: nGS 31–8; nGS 34–28; nGS 37–28; nGS 40–43; nGS 42–68. Im Amtsblatt veröffentlicht am 27. Dezember 1995, ABl 1995, 3083; in Vollzug ab 1. Januar 1996.
@@ -891,44 +924,41 @@ nGS 31–8
 [^4]: Art. 65 Abs. 1 und Art. 66 des BG über die Krankenversicherung vom 18. März 1994, SR 832.10.
 [^5]: Art. 36 und Art. 38 des BG über die Krankenversicherung vom 18. März 1994, 832.10.
 [^6]: Art. 44 Abs. 2 des BG über die Krankenversicherung vom 18. März 1994, SR 832.10.
-[^7]: Amt für Wirtschaft.
-[^8]: Art. 3 Abs. 2 des BG über die Krankenversicherung vom 18. März 1994, SR 832.10; Art. 2 der eidgV über die Krankenversicherung vom 27. Juni 1995, SR 832.102.
-[^9]: Art. 6 der eidgV über die Krankenversicherung vom 27. Juni 1995, SR 832.102.
-[^10]: Art. 3 der eidgV über die Krankenversicherung vom 27. Juni 1995, SR 832.102.
-[^11]: Art. 13, Art. 18 Abs. 1 und Art. 30 bis 46 StG, sGS 811.1.
-[^12]: sGS 811.1.
-[^13]: SR 822.41.
+[^7]: Art. 3 Abs. 2 des BG über die Krankenversicherung vom 18. März 1994, SR 832.10; Art. 2 der eidgV über die Krankenversicherung vom 27. Juni 1995, SR 832.102.
+[^8]: Art. 6 der eidgV über die Krankenversicherung vom 27. Juni 1995, SR 832.102.
+[^9]: Art. 3 der eidgV über die Krankenversicherung vom 27. Juni 1995, SR 832.102.
+[^10]: Art. 13, Art. 18 Abs. 1 und Art. 30 bis 46 StG, sGS 811.1.
+[^11]: sGS 811.1.
+[^12]: SR 822.41.
+[^13]: sGS 811.1.
 [^14]: sGS 811.1.
 [^15]: sGS 811.1.
 [^16]: sGS 811.1.
-[^17]: sGS 811.1.
-[^18]: SR 822.41.
-[^19]: SR 832.112.51.
-[^20]: sGS 331.11.
-[^21]: SR 836.2.
-[^22]: SR 836.1.
-[^23]: sGS 331.11.
-[^24]: sGS 381.1.
-[^25]: SR 142.31.
-[^26]: SR 832.10.
-[^27]: SR 832.10.
-[^28]: sGS 811.1.
-[^29]: sGS 331.11.
-[^30]: SR 836.2.
-[^31]: SR 836.1.
+[^17]: SR 822.41.
+[^18]: SR 832.112.51.
+[^19]: sGS 331.11.
+[^20]: SR 836.2.
+[^21]: SR 836.1.
+[^22]: SR 832.10.
+[^23]: SR 832.10.
+[^24]: sGS 811.1.
+[^25]: sGS 331.11.
+[^26]: SR 836.2.
+[^27]: SR 836.1.
+[^28]: sGS 331.11.
+[^29]: SR 830.1.
+[^30]: SR 832.102.
+[^31]: sGS 331.111.
 [^32]: sGS 331.11.
-[^33]: SR 830.1.
-[^34]: SR 832.102.
-[^35]: sGS 331.111.
-[^36]: sGS 331.11.
+[^33]: sGS 331.11.
+[^34]: sGS 331.11.
+[^35]: SR 832.10.
+[^36]: SR 832.102.
 [^37]: sGS 331.11.
-[^38]: sGS 331.11.
-[^39]: SR 832.10.
-[^40]: SR 832.102.
-[^41]: sGS 331.11.
-[^42]: SR 832.102.
-[^43]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^44]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^45]: nGS 27–12 (sGS 331.111).
-[^46]: nGS 13–43 (sGS 381.15).
-[^47]: SR 832.10.
+[^38]: SR 832.102.
+[^39]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^40]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^41]: nGS 27–12 (sGS 331.111).
+[^42]: nGS 13–43 (sGS 381.15).
+[^43]: SR 832.10.
+[^44]: sGS 331.11.
