@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.312"
 title: "Anforderungsprofil für die vom Regierungsrat gewählten Mitglieder des Vorstands der Zuger Pensionskasse"
 lang: "de"
-version: "2014-02-22"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.312/versions/1298/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.312/versions/2690/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21563"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Anforderungsprofil für die vom Regierungsrat gewählten Mitglieder des Vorstands der Zuger Pensionskasse
 
-Vom 18. Februar 2014 (Stand 22. Februar 2014)
+Vom 18. Februar 2014 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf § 11 Abs. 1 des Gesetzes über die Zuger Pensionskasse vom 29. August 2013[^1],
+gestützt auf § 11 Abs. 1 des Gesetzes über die Zuger Pensionskasse (Pensionskassengesetz, PKG) vom 29. August 2013[^1], \*
 
 beschliesst:
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>1</sup> Nimmt ein Mitglied des Regierungsrats Einsitz im Vorstand der Zuger Pensionskasse, so regelt sich die Entschädigung nach § 5 Abs. 4 des Gesetzes über die Rechtsstellung der Mitglieder des Regierungsrates (Rechtsstellungsgesetz) vom 1. Februar 1990[^3].
 
-<sup>2</sup> Andere vom Regierungsrat gewählte Mitglieder des Vorstands der Zuger Pensionskasse erfüllen ihre Aufgabe für den Vorstand ausserhalb der Arbeitszeit ohne Entlöhnung. Sie erhalten die von der Zuger Pensionskasse auszurichtende übliche Entschädigung.
+<sup>2</sup> Andere vom Regierungsrat gewählte Mitglieder des Vorstands der Zuger Pensionskasse erfüllen ihre Aufgabe für den Vorstand während der Arbeitszeit. Die von der Zuger Pensionskasse auszurichtende übliche Entschädigung fällt in die Staatskasse. \*
 
 GS 2014/006
 
@@ -62,12 +62,16 @@ GS 2014/006
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 18.02.2014 | 18.02.2014 | Erlass | Erstfassung | GS 2014/006 |
+| 29.04.2025 | 01.01.2026 | Ingress | geändert | GS 2025/015 |
+| 29.04.2025 | 01.01.2026 | § 4 Abs. 2 | geändert | GS 2025/015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.02.2014 | 18.02.2014 | Erstfassung | GS 2014/006 |
+| Ingress | 29.04.2025 | 01.01.2026 | geändert | GS 2025/015 |
+| § 4 Abs. 2 | 29.04.2025 | 01.01.2026 | geändert | GS 2025/015 |
 
 [^1]: BGS 154.31
 [^2]: SR 831.40
