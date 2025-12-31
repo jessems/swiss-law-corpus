@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/270"
 title: "Ordinanza della SEFRI del 23 aprile 2021 sulla formazione professionale di base Operatrice in fotomedia / Operatore in fotomedia con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/270/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-270-20220101-it-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/270/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2021-270-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Operatrice in fotomedia / Operatore in fotomedia<br>con attestato federale di capacità (AFC)
 
-del 23 aprile 2021 (Stato 1° gennaio 2022)
+del 23 aprile 2021 (Stato 1° gennaio 2026)
 
 | 35214 | Operatrice in fotomedia AFC / Operatore in fotomedia AFC Fotomedienfachfrau EFZ / Fotomedienfachmann EFZ Spécialiste en photomédias CFC |
 |---|---|
@@ -101,7 +101,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 | Insegnamento | 1° anno | 2° anno | 3° anno | Totale |
 |---|---|---|---|---|
-| a. Conoscenze professionali | [tab] | [tab] | [tab] | [tab] |
+| a. Conoscenze professionali |  |  |  |  |
 | – Ricezione di mandati e preparazione del lavoro– Realizzazione di operazioni di vendita e di marketing | 100 | 90 | 60 | 250 |
 | – Realizzazione di prodotti fotografici e audiovisivi– Elaborazione di prodotti fotografici e audiovisivi | 100 | 110 | 140 | 350 |
 | Totale conoscenze professionali | 200 | 200 | 200 | **600** |
@@ -111,7 +111,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^3] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^3] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^4].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -136,7 +136,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^4] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^5] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -245,7 +245,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 1 | Ricezione di mandati e preparazione del lavoro<br>Realizzazione di operazioni di vendita e di marketing | 50 % |
 | 2 | Realizzazione di prodotti fotografici e audiovisivi <br>Elaborazione di prodotti fotografici e audiovisivi | 50 % |
 
-- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -348,7 +348,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI dell’8 dicembre 2004[^6] sulla formazione professionale di base Specialista in fotografia con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI dell’8 dicembre 2004[^8] sulla formazione professionale di base Specialista in fotografia con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -365,6 +365,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2022.
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 412.101.241
-[^4]: Il piano del 23 aprile 2021 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
-[^5]: RS 412.101.241
-[^6]: [RU 2005 13; 2012 5265]
+[^4]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2026 (vedi RU 2025 593).
+[^5]: Il piano del 23 aprile 2021 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
+[^6]: RS 412.101.241
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2026 (vedi RU 2025 593).
+[^8]: [RU 2005 13; 2012 5265]
