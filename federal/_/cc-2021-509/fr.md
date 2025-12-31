@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/509"
 title: "Ordonnance du SEFRI du 16 août 2021 sur la formation professionnelle initiale d’employée / employé de commerce avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/509/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-509-20230101-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/509/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-509-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale<br>d’employée/employé de commerce<br>avec attestation fédérale de formation professionnelle (AFP)
 
-du 16 août 2021 (État le 1<sup>er</sup> janvier 2023)
+du 16 août 2021 (État le 1<sup>er</sup> janvier 2026)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
@@ -112,7 +112,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et l’organisation du monde du travail compétente. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^3].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^3] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
 
 <sup>4</sup> Les contenus de la culture générale sont intégrés dans tous les domaines de compétences opérationnelles de l’école professionnelle; le profil spécifique à la profession d’employé de commerce de niveau AFP ainsi que les besoins et les expériences professionnels requis pour cette profession sont pris en compte. Les contenus reposent sur le plan d’études cadre pour l’enseignement de la culture générale dans la formation professionnelle initiale et sont précisés dans le plan de formation.
 
@@ -138,7 +138,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^4] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^5] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -261,7 +261,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 2 | Communication avec des personnes issues de différents groupes d’intérêts |  | 20 min | 25 % |
 | 3 | Collaboration au sein de processus de travail en entreprise Gestion d’infrastructures et utilisation d’applications Traitement d’informations et de contenus | 60 min |  | 50 % |
 
-- 3. la culture générale est régie par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5]; le travail personnel d’approfondissement au sens de l’art. 10 de ladite ordonnance est présenté et évalué dans le cadre du point d’appréciation 1.
+- 3. la culture générale est régie par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6]; le travail personnel d’approfondissement au sens de l’art. 10 de ladite ordonnance est présenté et évalué dans le cadre du point d’appréciation 1.
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -379,7 +379,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 26 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 11 juillet 2007 sur la formation professionnelle initiale d’assistante de bureau / assistant de bureau avec attestation fédérale de formation professionnelle (AFP)[^6] est abrogée.
+L’ordonnance du SEFRI du 11 juillet 2007 sur la formation professionnelle initiale d’assistante de bureau / assistant de bureau avec attestation fédérale de formation professionnelle (AFP)[^7] est abrogée.
 
 ###### Art. 27 Dispositions transitoires et première application de dispositions particulières
 
@@ -395,7 +395,8 @@ L’ordonnance du SEFRI du 11 juillet 2007 sur la formation professionnelle init
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 412.101.241
-[^4]: Le plan de formation du 30 juin 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^5]: RS 412.101.241
-[^6]: [RO 2007 4683; 2010 2821; 2018 2953]
+[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^4]: RS 412.101.241
+[^5]: Le plan de formation du 30 juin 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^6]: [RO 2006 3301; 2014 255, 557]
+[^7]: [RO 2007 4683; 2010 2821; 2018 2953]
