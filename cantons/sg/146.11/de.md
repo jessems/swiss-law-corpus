@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "146.11"
 title: "Statistikverordnung"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/146.11/versions/2074/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/146.11/versions/3855/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17080"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Statistikverordnung
 
-vom 19.06.2012 (Stand 01.06.2016)
+vom 19.06.2012 (Stand 01.01.2026)
 
 Die Regierung des Kantons St.Gallen
 
@@ -44,7 +44,7 @@ als Verordnung:[^2]
 
 ###### Art. 3 Organisatorische Zuordnung
 
-<sup>1</sup> Kantonale Statistikstelle ist die Fachstelle für Statistik im Volkswirtschaftsdepartement.
+<sup>1</sup> Kantonale Statistikstelle ist das Amt für Daten und Statistik im Volkswirtschaftsdepartement.\*
 
 ###### Art. 4 Aufgaben
 
@@ -179,6 +179,7 @@ nGS 47–83
 |---|---|---|---|---|
 | Erlass | Grunderlass | 47–83 | 19.06.2012 | 01.07.2012 |
 | Art. 2, Abs. 1 | geändert | 2016-041 | 15.03.2016 | 01.06.2016 |
+| Art. 3, Abs. 1 | geändert | 2025-063 | 09.12.2025 | 01.01.2026 |
 | Art. 7, Abs. 1 | geändert | 2016-041 | 15.03.2016 | 01.06.2016 |
 | Art. 7, Abs. 2 | geändert | 2016-041 | 15.03.2016 | 01.06.2016 |
 | Anhang 1 | aufgehoben | 2016-041 | 15.03.2016 | 01.06.2016 |
@@ -192,6 +193,7 @@ nGS 47–83
 | 15.03.2016 | 01.06.2016 | Art. 7, Abs. 1 | geändert | 2016-041 |
 | 15.03.2016 | 01.06.2016 | Art. 7, Abs. 2 | geändert | 2016-041 |
 | 15.03.2016 | 01.06.2016 | Anhang 1 | aufgehoben | 2016-041 |
+| 09.12.2025 | 01.01.2026 | Art. 3, Abs. 1 | geändert | 2025-063 |
 
 [^1]: sGS 146.1.
 [^2]: Im Amtsblatt veröffentlicht am 2. Juli 2012, ABl 2012, 2260 ff.; in Vollzug ab 1. Juli 2012.
