@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2025-02-15"
-source: "https://www.lexfind.ch/tolv/251027/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258325/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 15 février 2025
+Dernières modifications au 1er janvier 2026
 
 Loi de procédure fiscale
 (LPFisc)
@@ -78,7 +78,7 @@ rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 
 le Tribunal administratif de première instance(21).
 2 La chambre administrative de la Cour de justice (21) est l'autorité de seconde instance compétente pour
-connaître des recours contre les décisions du Tribunal administratif de première instance(21).
+connaître des recours contre les décisions du Tribunal administratif de première instance (21).
 Art. 8
 Autorité en matière d’inventaire au décès
 L’inventaire est établi et les scellés apposés par l’autorité compétente mentionnée à l’article 8 du règlement
@@ -107,9 +107,9 @@ Récusation
 décision ou d’un prononcé conformément à la législation fiscale est tenue de se récuser :
 a) si elle a un intérêt personnel dans l’affaire;
 b) si elle est le conjoint ou le partenaire enregistré d’une partie ou mène de fait une vie de couple avec elle; (15)
-c) si elle est parente ou alliée d'une partie en ligne directe ou en ligne collatérale jusqu'au troisième degré;(15)
+c) si elle est parente ou alliée d'une partie en ligne directe ou en ligne collatérale jusqu'au troisième degré; (15)
 d) si elle représente une partie ou a agi pour une partie dans la même affaire; (15)
-e) si, pour d’autres raisons, elle pourrait avoir une opinion préconçue dans l’affaire.(15)
+e) si, pour d’autres raisons, elle pourrait avoir une opinion préconçue dans l’affaire. (15)
 2 La récusation peut être demandée par toute personne participant à la procédure.
 3 Les litiges en matière de récusation sont tranchés par l’autorité compétente selon la loi sur la procédure
 administrative, du 12 septembre 1985, et en vertu de la procédure prévue par cette loi.
@@ -188,7 +188,7 @@ p) à l’office cantonal de l’inspection et des relations du travail(5);
 q) au personnel de l’autorité compétente chargée de l’application de la loi sur l’énergie, du 18 septembre
 1986;
 r) au personnel du service cantonal d’avance et de recouvrement des pensions alimentaires, au sens de la
-loi sur l’avance et le recouvrement des pensions alimentaires, du 22 avril 1977;(31)
+loi sur l’avance et le recouvrement des pensions alimentaires, du 22 avril 1977; (31)
 s) au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant unifié, du
 19 mai 2005;(31)
 t) au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en
@@ -483,7 +483,7 @@ d’assurance, du 2 avril 1908, ils doivent fournir en outre une attestation sur
 contrat, sur le montant de la rente viagère garantie, sur la part totale de rendement imposable au sens de
 l’article 25, alinéa 3, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009, ainsi que
 sur les prestations excédentaires et la part de rendement provenant de ces prestations au sens de l’article
-25, alinéa 3, lettre b, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009;(46)
+25, alinéa 3, lettre b, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009; (46)
 d) les fiduciaires, gérants de fortune, créanciers gagistes, mandataires et autres personnes qui ont ou avaient
 la possession ou l’administration de la fortune du contribuable, sur cette fortune et ses revenus;
 e) les personnes qui sont ou étaient en relation d’affaires avec le contribuable, sur leurs prétentions et
@@ -493,6 +493,12 @@ exiger directement du tiers. Le secret professionnel protégé légalement est r
 Source SILGENEVE PUBLIC, 7
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
+3 En cas de départ en cours d’année d’un travailleur visé à l’article 6, alinéas 1 et 2, de la loi sur l’imposition à
+
+la source des personnes physiques et morales, du 16 janvier 2020, l’ancien employeur doit, au moment de la
+fin des rapports de travail, lui délivrer, s’il en fait la demande, une attestation contenant les données pertinentes
+relatives à l’activité lucrative dépendante nécessaires à l’application de l’accord fiscal international concerné.
+Les modalités sont fixées par le Département fédéral des finances en collaboration avec les cantons.(47)
 Art. 33
 Renseignements de tiers
 Les associés, les copropriétaires et les propriétaires communs doivent donner gratuitement à la demande du
@@ -512,7 +518,9 @@ société;
 d) les employeurs qui accordent des participations de collaborateur à leurs employés, sur toutes les données
 nécessaires à la taxation. Les dispositions arrêtées par le Conseil fédéral sur la base de l’article 129, alinéa
 1, lettre d, de la loi fédérale sur l’impôt fédéral direct, du 14 décembre 1990, s’appliquent par analogie;(28)
-e) (a)
+e) les employeurs, sur les données salariales relatives aux travailleurs visés à l’article 6, alinéas 1 et 2, de la
+loi sur l’imposition à la source des personnes physiques et morales, du 16 janvier 2020, pour lesquels un
+accord fiscal international prévoit l’échange automatique de renseignements sur ces données.(47)
 2 Un double de l’attestation doit être adressé au contribuable. (a)
 3 Les placements collectifs de capitaux qui possèdent des immeubles en propriété directe doivent remettre au
 département, pour chaque période fiscale, une attestation portant sur tous les éléments déterminants pour
@@ -550,15 +558,16 @@ expérimentaux, l’évolution de la fortune et le train de vie du contribuable,
 économique, à l’exclusion des formes juridiques qui servent à éluder l’impôt.
 2 La sommation est notifiée au contribuable sous forme d’un rappel recommandé avec fixation d’un délai de 10
 jours et à ses frais.
+Source SILGENEVE PUBLIC, 8
+
+rsGE D 3 17: Loi de procédure fiscale (LPFisc)
+
 Art. 38
 Taxation provisoire
 1 Le département peut procéder à une taxation provisoire sur la base des éléments déclarés, sans modification.
 2 A défaut d’une taxation définitive à l’échéance d’un délai d’une année dès la notification de la taxation
 provisoire, celle-ci devient définitive.
 3 Nonobstant les dispositions de l’alinéa 2 ci-dessus, le délai d’un an est prolongé de six mois :
-Source SILGENEVE PUBLIC, 8
-
-rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 a) si le contribuable personne physique dépose sa formule de déclaration après la fin du premier semestre
 qui suit l’année fiscale;
 b) si le contribuable personne morale dépose sa formule de déclaration après la fin du neuvième mois qui
@@ -614,6 +623,10 @@ exerçait son activité à la fin de la période fiscale ou de l’assujettissem
 c) pour les travailleurs au sens de l’alinéa 2 du présent article : le canton dans lequel le contribuable séjournait
 à la semaine à la fin de la période fiscale ou de l’assujettissement.
 Art. 38C(38) Collaboration du contribuable et du débiteur de la prestation imposable
+
+Source SILGENEVE PUBLIC, 9
+
+rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 Le contribuable et le débiteur de la prestation imposable doivent, sur demande de l’autorité fiscale, donner tous
 renseignements oraux ou écrits sur les éléments déterminants pour la perception de l’impôt à la source. Les
 articles 25 à 34 s’appliquent par analogie.
@@ -621,9 +634,6 @@ Art. 38D(38) Obligation d’être représenté
 Les personnes qui demandent une taxation ordinaire ultérieure en application de l’article 15 de la loi sur
 l’imposition à la source des personnes physiques et morales, du 16 janvier 2020, doivent fournir les documents
 requis et indiquer une adresse de notification en Suisse. A défaut d’une telle adresse ou si l’adresse indiquée
-Source SILGENEVE PUBLIC, 9
-
-rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 perd de sa validité pendant la procédure de taxation, l’autorité fiscale impartit au contribuable un délai approprié
 pour l’indication d’une nouvelle adresse de notification. Si ce délai échoit sans avoir été utilisé, l’impôt à la
 source se substitue à l’impôt cantonal et communal sur le revenu de l’activité lucrative perçu selon la procédure
@@ -672,18 +682,18 @@ aucune et que l’autorité fiscale n’est pas en mesure de recouvrer ultérieu
 elle oblige le contribuable à acquitter l’impôt à la source dû.
 3 Si le débiteur de la prestation imposable a opéré une retenue trop élevée, il doit restituer la différence au
 contribuable.
+Source SILGENEVE PUBLIC, 10
+
+rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 4 Si le débiteur de la prestation imposable a procédé à une retenue d’impôt trop élevée et a déjà remis la liste
+
 récapitulative visée à l’article 38A, alinéa 1, lettre c, à l’autorité fiscale compétente, celle-ci restitue le surplus
 directement au contribuable.
 Art. 38J(38) Relations intercantonales
 1 Le canton compétent pour la taxation en vertu de l’article 38B, alinéa 4, a droit aux montants d’impôt à la
 source retenus par d’autres cantons au cours de l’année civile. Si l’impôt perçu est trop élevé, la différence est
 remboursée au travailleur; s’il est insuffisant, la différence est réclamée a posteriori.
-Source SILGENEVE PUBLIC, 10
-
-rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 2 Les cantons se prêtent gratuitement l’assistance administrative et l’entraide judiciaire pour le prélèvement de
-
 l’impôt à la source.
 Art. 38K(38) Voies de droit
 Le contribuable ou le débiteur de la prestation imposable peut s’opposer à une décision en matière d’imposition
@@ -695,9 +705,9 @@ Réclamation
 
 Art. 39
 Conditions
-1 Le contribuable peut adresser au département une réclamation écrite contre la décision d’assujettissement ou
-de taxation, dans les 30 jours qui suivent sa notification. Il en va de même de la décision fixant le montant des
-réserves latentes et de la plus-value, prévue à l’article 45B, alinéa 2, de la loi sur l’imposition des personnes
+1 Le contribuable peut adresser au département une réclamation écrite contre la décision d’assujettissement
+ou de taxation, dans les 30 jours qui suivent sa notification. Il en va de même de la décision fixant le montant
+des réserves latentes et de la plus-value, prévue à l’article 45B, alinéa 2, de la loi sur l’imposition des personnes
 morales, du 23 septembre 1994.(37)
 2 Le contribuable qui a été taxé d’office peut déposer une réclamation contre cette taxation uniquement pour le
 motif qu’elle est manifestement inexacte. La réclamation doit être motivée et indiquer, le cas échéant, les
@@ -736,7 +746,12 @@ Décision
 les éléments de l’impôt et, après avoir entendu le contribuable, également modifier la taxation au désavantage
 de celui-ci.
 2 La décision doit être motivée et notifiée par écrit au contribuable.
-3 La procédure de réclamation est gratuite. Toutefois, tout ou partie des frais entraînés par des mesures
+Source SILGENEVE PUBLIC, 11
+
+rsGE D 3 17: Loi de procédure fiscale (LPFisc)
+3 La
+
+procédure de réclamation est gratuite. Toutefois, tout ou partie des frais entraînés par des mesures
 d’instruction peuvent être mis à la charge du contribuable ou de toute autre personne astreinte à fournir des
 renseignements, lorsque ceux-ci ont rendu nécessaires ces mesures d’instruction par un manquement
 coupable aux obligations de procédure.
@@ -749,15 +764,11 @@ Chapitre I
 
 Tribunal administratif de première instance
 
-(21)
-
-Source SILGENEVE PUBLIC, 11
-
-rsGE D 3 17: Loi de procédure fiscale (LPFisc)
-
 Section 1
 
 Organisation et compétence
+
+(21)
 
 Art. 44(19) Composition
 Lorsqu’il est compétent pour statuer en matière fiscale, le Tribunal administratif de première instance siège
@@ -780,11 +791,11 @@ remédier, sous peine d’irrecevabilité.
 4 L’article 41 s’applique par analogie.
 Art. 50
 Procédure
-1 Le Tribunal administratif de première instance(21) invite le département à se déterminer et à lui faire parvenir le
+1 Le Tribunal administratif de première instance (21) invite le département à se déterminer et à lui faire parvenir le
 dossier. Lorsque l'avis présenté par le département en réponse au recours du contribuable contient de
 nouveaux arguments de fait ou de droit, le Tribunal administratif de première instance (21) invite le contribuable à
 s'exprimer également sur ceux-ci.(12)
-2 Dans la procédure de recours, le Tribunal administratif de première instance (21) a les mêmes compétences que
+2 Dans la procédure de recours, le Tribunal administratif de première instance(21) a les mêmes compétences que
 le département dans la procédure de taxation.(12)
 3 Le droit du contribuable de consulter le dossier est régi par l’article 17.
 Art. 51
@@ -801,7 +812,7 @@ partie qui succombe; lorsque le recours est partiellement admis, ils sont répar
 aux obligations qui lui incombaient, il aurait pu obtenir satisfaction dans la procédure de taxation ou de
 réclamation déjà ou lorsqu'il a entravé l'instruction du Tribunal administratif de première instance (21) par son
 attitude dilatoire.(12)
-3 Le Tribunal administratif de première instance(21) peut renoncer à prononcer des frais lorsque des circonstances
+3 Le Tribunal administratif de première instance (21) peut renoncer à prononcer des frais lorsque des circonstances
 spéciales le justifient.(12)
 
 Chapitre II
@@ -814,6 +825,9 @@ Art. 53(12) Recours à la chambre administrative de la Cour de justice(21)
 En cas de recours du contribuable ou du département à la chambre administrative de la Cour de justice (21), si le
 contribuable n'a pas encore acquitté la somme qu'il reconnaît devoir, l'Etat peut, à la première audience, obtenir
 par provision jugement pour la somme reconnue. Ce jugement est immédiatement exécutoire.
+Source SILGENEVE PUBLIC, 12
+
+rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 Art. 54(12) Pouvoir de décision de la chambre administrative de la Cour de justice(21)
 La chambre administrative de la Cour de justice(21) prend sa décision après instruction du recours. Elle peut à
 nouveau déterminer tous les éléments imposables et, après avoir entendu le contribuable, elle peut également
@@ -826,9 +840,6 @@ Modification des décisions et prononcés entrés en force
 Chapitre I
 
 Révision
-Source SILGENEVE PUBLIC, 12
-
-rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 
 Art. 55
 Motifs
@@ -886,8 +897,12 @@ Procédure
 en main propre au contribuable par le département.
 2 Si, au moment de l’ouverture de la procédure en rappel d’impôt, aucune procédure pénale pour soustraction
 d’impôt n’est ouverte ni pendante ni ne peut être exclue d’emblée, le contribuable est avisé qu’une procédure
-pénale pour soustraction d’impôt pourra ultérieurement être ouverte contre lui. (18)
+pénale pour soustraction d’impôt pourra ultérieurement être ouverte contre lui.(18)
+Source SILGENEVE PUBLIC, 13
+
+rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 3 Lorsqu’au décès du contribuable, la procédure n’est pas encore introduite ou qu’elle n’est pas terminée, elle
+
 peut être ouverte ou continuée contre les héritiers.(18)
 4 Au surplus, les dispositions concernant les principes généraux de procédure et les procédures de taxation et
 de recours s’appliquent par analogie.(18)
@@ -896,11 +911,7 @@ Péremption
 1 Le droit d’introduire une procédure de rappel d’impôt s’éteint 10 ans après la fin de la période fiscale pour
 laquelle la taxation n’a pas été effectuée, alors qu’elle aurait dû l’être, ou pour laquelle la taxation entrée en
 force était incomplète.
-Source SILGENEVE PUBLIC, 13
-
-rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 2 L’introduction d’une procédure de poursuite pénale ensuite de soustraction d’impôt ou de délit fiscal entraîne
-
 également l’ouverture de la procédure de rappel d’impôt.
 3 Le droit de procéder au rappel de l’impôt s’éteint 15 ans après la fin de la période fiscale à laquelle il se
 rapporte.
@@ -952,6 +963,9 @@ par le notaire est remise au département, si celui-ci le demande.(35)
 les inventaires dressés par le notaire, sont supportés par la succession.
 12 L’inventaire doit être clos dans les 30 jours qui suivent le décès; ce délai peut être prolongé par le
 département.
+Source SILGENEVE PUBLIC, 14
+
+rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 
 Chapitre II
 
@@ -965,9 +979,7 @@ des enfants mineurs sous son autorité parentale, estimées au jour du décès.
 Chapitre III
 
 Procédure
-Source SILGENEVE PUBLIC, 14
 
-rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 Art. 64
 Mesures conservatoires
 1 Les héritiers et les personnes qui administrent ou ont la garde des biens successoraux ne peuvent pas en
@@ -989,11 +1001,11 @@ et meubles.
 ou l’exécuteur testamentaire qui, après l’établissement de l’inventaire, apprennent l’existence de biens
 successoraux qui n’y figurent pas, doivent en informer l’autorité compétente dans les dix jours.
 4 Au moins un des héritiers ayant l’exercice des droits civils ainsi que le représentant légal des héritiers mineurs
-ou sous curatelle de portée générale ou le mandataire pour cause d’inaptitude doivent assister à l’inventaire.(27)
+ou sous curatelle de portée générale ou le mandataire pour cause d’inaptitude doivent assister à l’inventaire. (27)
 5 En cas d’absence de tout héritier et des représentants légaux des héritiers mineurs ou sous curatelle de portée
 générale et à défaut d’un mandataire désigné par la Justice de paix, le département fait procéder à l’inventaire,
 en demandant à la Justice de paix de commettre un notaire à cette fin. Lorsque les héritiers sont connus,
-l’administration fiscale procède au préalable à une nouvelle convocation.(27)
+l’administration fiscale procède au préalable à une nouvelle convocation. (27)
 6 L’autorité chargée de dresser l’inventaire attire l’attention des personnes qui assistent à la prise d’inventaire
 sur :
 a) les obligations de collaboration qui leur sont imposées;
@@ -1019,6 +1031,9 @@ complété.(27)
 3 Les offices d’état civil signalent sans retard tout décès à l’autorité fiscale compétente du lieu où, au regard du
 droit fiscal, le défunt avait son dernier domicile ou se trouvait en séjour au moment de son décès.
 4 Le Conseil d’Etat arrête les dispositions d’exécution du présent titre.
+Source SILGENEVE PUBLIC, 15
+
+rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 
 Partie III
 
@@ -1033,11 +1048,7 @@ Chapitre I
 Violation des obligations de procédure
 
 Art. 68
-Source SILGENEVE PUBLIC, 15
-
-rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 1 Sera puni d’une amende celui qui, malgré sommation, enfreint intentionnellement ou par négligence une
-
 obligation qui lui incombe en vertu de la législation fiscale ou d’une mesure prise en application de celle-ci,
 notamment :
 a) en ne déposant pas une déclaration d’impôt ou les annexes qui doivent l’accompagner;
@@ -1091,7 +1102,11 @@ Dissimulation ou distraction de biens successoraux dans la procédure d’invent
 ou distrait des biens successoraux dont il est tenu d’annoncer l’existence dans la procédure d’inventaire, dans
 le dessein de les soustraire à l’inventaire,
 celui qui incite à un tel acte, y prête son assistance ou le favorise, sera puni d’une amende.
+Source SILGENEVE PUBLIC, 16
+
+rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 2 L’amende est de 10 000 francs au plus, fixée indépendamment de la peine encourue par le contribuable; dans
+
 les cas graves ou en cas de récidive, l’amende est de 50 000 francs au plus.
 3 La tentative de dissimuler ou de distraire des biens successoraux est également punissable. Une peine plus
 légère que celle encourue en cas d’infraction consommée peut être prononcée.
@@ -1100,9 +1115,6 @@ poursuite pénale pour dissimulation ou distraction de biens successoraux dans l
 les autres infractions commises dans le cadre de cette procédure (dénonciation spontanée non punissable), à
 condition :
 a) qu’aucune autorité fiscale n’ait connaissance de l’infraction;
-Source SILGENEVE PUBLIC, 16
-
-rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 b) que la personne concernée collabore sans réserve avec l’administration pour corriger l’inventaire. (18)
 Art. 73(18) Responsabilité des époux en cas de soustraction
 Le contribuable marié qui vit en ménage commun avec son conjoint ne répond que de la soustraction des
@@ -1159,19 +1171,20 @@ Art. 75
 En général
 1 Le département est l’autorité compétente en matière de poursuite en cas de soustraction d’impôt et de violation
 des règles de procédure.
+Source SILGENEVE PUBLIC, 17
+
+rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 2 L'instruction terminée, l'autorité compétente rend une décision, qui est notifiée par écrit à l'intéressé. (18)
-3 Les dispositions sur les principes généraux de procédure, les procédures de taxation et de recours
+3 Les
+
+dispositions sur les principes généraux de procédure, les procédures de taxation et de recours
 s’appliquent par analogie.
 Art. 76
 En cas de soustraction d’impôt
 1 L'ouverture d'une procédure pénale pour soustraction d'impôt est communiquée par écrit à la personne
 concernée. Celle-ci est invitée à s’exprimer sur les griefs retenus à son encontre et informée de son droit de
 refuser de déposer et de collaborer.(18)
-Source SILGENEVE PUBLIC, 17
-
-rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 2 Les moyens de preuve rassemblés dans le cadre de la procédure en rappel d’impôt ne peuvent être utilisés
-
 dans la procédure pénale pour soustraction d’impôt que s’ils n’ont été rassemblés ni sous la menace d’une
 taxation d’office (art. 37) avec inversion du fardeau de la preuve au sens de l’article 39, alinéa 2, ni sous la
 menace d’une amende en cas de violation d’une obligation de procédure. (18)
@@ -1191,8 +1204,9 @@ a) en cas de violation des obligations de procédure par 3 ans et en cas de tent
 par 6 ans à compter de la clôture définitive de la procédure au cours de laquelle la violation des obligations
 de procédure ou la tentative de soustraction a été commise;
 b) en cas de soustraction d’impôt consommée, par 10 ans :
-1° à compter de la fin de la période fiscale pour laquelle la taxation n’a pas été effectuée ou l’a été de façon
-incomplète ou pour laquelle l’impôt à la source n’a pas été perçu conformément à la loi (art. 69, al. 1),
+1° à compter de la fin de la période fiscale pour laquelle la taxation n’a pas été effectuée ou l’a été de
+façon incomplète ou pour laquelle l’impôt à la source n’a pas été perçu conformément à la loi (art. 69,
+al. 1),
 2° à compter de la fin de l’année civile au cours de laquelle une restitution d’impôt illégale ou une remise
 d’impôt injustifiée a été obtenue (art. 69, al. 1), ou des biens successoraux ont été dissimulés ou distraits
 dans la procédure d’inventaire (art. 72, al. 1 à 3).
@@ -1228,6 +1242,9 @@ sera puni d’une peine privative de liberté de 3 ans au plus ou d’une peine 
 peut être assortie d’une amende de 10 000 francs au plus.
 2 En cas de dénonciation spontanée au sens des articles 69, alinéa 3, ou 74A, alinéa 1, il est renoncé à la
 poursuite pénale pour détournement de l’impôt à la source et pour les autres infractions commises dans le but
+Source SILGENEVE PUBLIC, 18
+
+rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 de détourner des impôts à la source. Cette disposition s’applique également aux cas visés aux articles 71,
 alinéa 3, et 74A, alinéas 3 et 4.
 Art. 80(4) Procédure
@@ -1236,11 +1253,7 @@ Art. 80(4) Procédure
 Art. 81(40) Prescription de la poursuite pénale
 1 La poursuite pénale des délits fiscaux se prescrit par 15 ans à compter du jour où l’auteur a commis sa dernière
 infraction.
-Source SILGENEVE PUBLIC, 18
-
-rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 2 La prescription ne court plus si un jugement de première instance a été rendu avant l’échéance du délai de
-
 prescription.
 
 Titre III
@@ -1274,7 +1287,9 @@ Art. 87
 Voies de droit
 Les possibilités de recours et leurs modalités se déterminent en fonction des règles applicables à l’échéance
 du délai de 30 jours à partir de la notification de la décision attaquable.
-Art. 88(18) Dispositions transitoires
+Art. 88(18)
+
+Dispositions transitoires
 Modification du 23 septembre 2010
 Les dispositions de l’article 61A s’appliquent aux successions ouvertes après le 31 décembre 2009.
 
@@ -1282,7 +1297,8 @@ RSG
 
 Intitulé
 
-D 3 17 L de procédure fiscale
+D 3 17
+L de procédure fiscale
 Modifications et commentaire :
 1. n. : 12/1r; n.t. : 12/1, 12/1c
 2. n.t. : rectification selon 7C/1, B 2 05 (12)
@@ -1292,14 +1308,6 @@ Modifications et commentaire :
 (12/1p)
 6. n.t. : 12/1 phr. 1, 12/1i
 7. n.t. : 12/1 phr. 1
-8. n.: 12/1s; n.t. : 12/1 phr. 1; a. : 12/1l
-9. n.t. : 12/1 phr. 1
-10. n.t. : 78; a. : 23
-11. n.: 12/1t; n.t. : 12/1 phr. 1
-12. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44,
-49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3,
-53, 54;
-a. : 45, 46, 47, 48, 52/4
 
 Date
 d'adoption
@@ -1325,23 +1333,20 @@ vigueur
 
 22.03.2007
 15.06.2007
-25.01.2008
-25.04.2008
-26.06.2008
-26.06.2008
-18.09.2008
 
 19.06.2007
 01.01.2008
-08.04.2008
-24.06.2008
-01.01.2009
-01.02.2010
-01.01.2009
-
 Source SILGENEVE PUBLIC, 19
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
+8. n.: 12/1s; n.t. : 12/1 phr. 1; a. : 12/1l
+9. n.t. : 12/1 phr. 1
+10. n.t. : 78; a. : 23
+11. n.: 12/1t; n.t. : 12/1 phr. 1
+12. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44,
+49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3,
+53, 54;
+a. : 45, 46, 47, 48, 52/4
 13. n.t. : rectification selon 7C/1, B 2 05
 (12/1f, 12/1n)
 14. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1
@@ -1392,15 +1397,18 @@ prestations sociales cantonales » par
 « loi sur le revenu déterminant unifié » :
 12/1 phr. 1;
 n.t. : 12/1s
-32. n.t. : 34/3
-33. n.: 34/1e; n.t. : 34/2; a. : 34/4
-34. n.t. : Adjonction de « de la loi sur
-l'administration des communes, du 13
-avril 1984 » : 12/1 phr. 1;
-n.t. : 12/1k
-35. n.t. : 62/10
-a. annulation de la loi 11803 (ad 34/1e,
-34/2, 34/4)
+
+25.01.2008
+25.04.2008
+26.06.2008
+26.06.2008
+18.09.2008
+
+08.04.2008
+24.06.2008
+01.01.2009
+01.02.2010
+01.01.2009
 
 11.11.2008
 
@@ -1460,22 +1468,18 @@ a. annulation de la loi 11803 (ad 34/1e,
 
 06.09.2014
 
-29.01.2016
-04.11.2016
-25.01.2018
-
-30.03.2016
-01.01.2017
-24.03.2018
-
-27.04.2018
-—
-
-01.01.2019
-—
 Source SILGENEVE PUBLIC, 20
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
+32. n.t. : 34/3
+33. n.: 34/1e; n.t. : 34/2; a. : 34/4
+34. n.t. : Adjonction de « de la loi sur
+l'administration des communes, du 13
+avril 1984 » : 12/1 phr. 1;
+n.t. : 12/1k
+35. n.t. : 62/10
+a. annulation de la loi 11803 (ad 34/1e,
+34/2, 34/4)
 (Arrêt de la chambre constitutionnelle
 de la Cour de justice ACST/20/2017
 du 30.10.2017, confirmé par Arrêt TF
@@ -1495,6 +1499,21 @@ n.t. : 69/1
 44. n.t. : 29/2, 31/3
 45. n. : 41/4
 46. n.t. : 32/1c
+47. n. : 32/3, 34/1e
+
+29.01.2016
+04.11.2016
+25.01.2018
+
+30.03.2016
+01.01.2017
+24.03.2018
+
+27.04.2018
+—
+
+01.01.2019
+—
 
 18.02.2019
 
@@ -1514,6 +1533,7 @@ n.t. : 69/1
 13.10.2023
 01.11.2024
 13.12.2024
+31.10.2025
 
 27.03.2021
 16.09.2023
@@ -1523,5 +1543,6 @@ n.t. : 69/1
 01.01.2024
 20.01.2025
 15.02.2025
+01.01.2026
 
 Source SILGENEVE PUBLIC, 21
