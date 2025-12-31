@@ -4,8 +4,8 @@ sr: "412.101.220.60"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/585"
 title: "Ordonnance du SEFRI du 9 octobre 2019 sur la formation professionnelle initiale dans le champ professionnel «facture d'instruments de musique» avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/585/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2019-585-20240401-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/585/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-585-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale dans le champ professionnel «facture d’instruments de musique» <br>avec certificat fédéral de capacité (CFC)
 
-du 9 octobre 2019 (État le 1<sup>er</sup> avril 2024)
+du 9 octobre 2019 (État le 1<sup>er</sup> janvier 2026)
 
 | 54215 | Factrice d’instruments à vent CFC /<br>Facteur d’instruments à vent CFC Blasinstrumentenbauerin EFZ / Blasinstrumentenbauer EFZ Fabbricante di strumenti a fiato AFC |
 |---|---|
@@ -45,17 +45,17 @@ Les spécialistes du champ professionnel «facture d’instruments de musique» 
 
 Le champ professionnel «facture d’instruments de musique» de niveau CFC englobe les professions suivantes:
 
-- a. facteur d’instruments à vent CFC;
-- b. facteur de pianos CFC;
-- c. facteur d’orgues CFC;
+- facteur d’instruments à vent CFC;
+- facteur de pianos CFC;
+- facteur d’orgues CFC;
 - d. facteur de tuyaux d’orgues CFC.
 
 <sup>3</sup>
 
 Les facteurs d’instruments à vent de niveau CFC peuvent choisir entre les domaines spécifiques suivants:
 
-- a. facture d’instruments à vent;
-- b. réparation d’instruments à vent.
+- facture d’instruments à vent;
+- réparation d’instruments à vent.
 
 <sup>4</sup> Le domaine spécifique est inscrit dans le contrat d’apprentissage et indiqué lors de l’inscription à l’examen final.
 
@@ -233,7 +233,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> L’enseignement est bilingue; il est donné dans la langue nationale du lieu où se trouve l’école et dans une autre langue nationale. Selon les besoins, les cantons permettent la mise en place de mesures adéquates afin de soutenir l’enseignement dans une troisième langue nationale ou en anglais.
 
@@ -246,8 +246,8 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 Ils comprennent le nombre suivant de jours de cours par profession, à raison de 8 heures de cours par jour:
 
 - a. facteur d’instruments à vent CFC: 42 jours, dont
-  - 1. 8 jours de cours communs (cours «C»),
-  - 2. 34 jours de cours spécifiques (cours «V»);
+  - 8 jours de cours communs (cours «C»),
+  - 34 jours de cours spécifiques (cours «V»);
 - b.
   facteur de pianos CFC: 58 jours, dont:
   - 1. 13 jours de cours communs (cours «C»),
@@ -331,7 +331,7 @@ Les cours spécifiques à la profession sont organisés comme suit:
 
 ###### Art. 12
 
-<sup>1</sup> Un plan de formation[^7] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -436,7 +436,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 2 | Fabrication et réparation d’instruments de musique Maintenance et réglage d’instruments de musique Préparation d’instruments de musique | 80 % |
 | 3 | Entretien professionnel | 10 % |
 
-- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -556,7 +556,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 28 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 8 août 2007 sur la formation professionnelle initiale de facteur d’instruments de musique avec certificat fédéral de capacité (CFC)[^9] est abrogée.
+L’ordonnance du SEFRI du 8 août 2007 sur la formation professionnelle initiale de facteur d’instruments de musique avec certificat fédéral de capacité (CFC)[^11] est abrogée.
 
 ###### Art. 29 Dispositions transitoires et première application de dispositions particulières
 
@@ -575,7 +575,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2020.
 [^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^4]: RS 822.115
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^6]: RS 412.101.241
-[^7]: Le plan de formation du 4 avril 2007 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^8]: RS 412.101.241
-[^9]: [RO 2007 4939, 2017 7331 ch. I 39 et II 39]
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: Le plan de formation du 4 avril 2007 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: [RO 2007 4939, 2017 7331 ch. I 39 et II 39]
