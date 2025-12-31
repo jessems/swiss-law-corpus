@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/441"
 title: "Verordnung des SBFI über die berufliche Grundbildung der Berufe mit EFZ im Berufsfeld Gebäudetechnikplanung"
 lang: "de"
-version: "2025-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/441/20250904/de/xml/fedlex-data-admin-ch-eli-cc-2024-441-20250904-de-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/441/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2024-441-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI<br>über die berufliche Grundbildung der Berufe mit EFZ im Berufsfeld Gebäudetechnikplanung
 
-vom 6. August 2024 (Stand am 4. September 2025)
+vom 6. August 2024 (Stand am 1. Januar 2026)
 
 | 64619 | Gebäudetechnikplanerin Heizung EFZ / <br>Gebäudetechnikplaner Heizung EFZ |
 |---|---|
@@ -154,7 +154,7 @@ Die Handlungskompetenzen in den Handlungskompetenzbereichen nach Absatz 1 Buchst
 
 <sup>2</sup> Bei der Anzahl Lektionen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^5] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^5] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^6].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulorts in ihrer Standardform. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -180,7 +180,7 @@ Die Handlungskompetenzen in den Handlungskompetenzbereichen nach Absatz 1 Buchst
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^6] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -284,7 +284,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 2 | Berufsspezifischer Handlungskompetenzbereich | 40 % |
 | 3 | Fachgespräch | 20 % |
 
-- b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verord-nung des SBFI vom 27. April 2006[^7] über Mindestvorschriften für die Allge-meinbildung in der beruflichen Grundbildung.[^8]
+- b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verord-nung des SBFI vom 9. April 2025[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].[^10]
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -399,7 +399,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 6. Oktober 2009[^9] über die berufliche Grundbildung Berufsfeld «Gebäudetechnikplanung» mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 6. Oktober 2009[^11] über die berufliche Grundbildung Berufsfeld «Gebäudetechnikplanung» mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 25 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -420,7 +420,9 @@ Diese Verordnung tritt am 1. Januar 2025 in Kraft.
 [^3]: SR 822.115
 [^4]: Berichtigung vom 18. Dez. 2024 (AS 2024 780).
 [^5]: SR 412.101.241
-[^6]: Der Bildungsplan vom 6. August 2024 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^7]: SR 412.101.241
-[^8]: Berichtigung vom 4. Sept. 2025 (AS 2025 542).
-[^9]: [AS 2009 6597; 2017 7331 Ziff. I 89 und II 89; 2018 2899; 2024 156]
+[^6]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^7]: Der Bildungsplan vom 6. August 2024 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^8]: SR 412.101.241
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: Berichtigung vom 4. Sept. 2025 (AS 2025 542).
+[^11]: [AS 2009 6597; 2017 7331 Ziff. I 89 und II 89; 2018 2899; 2024 156]
