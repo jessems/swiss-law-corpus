@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/11/529_488_529"
 title: "Federal Act of 11 April 1889 on Debt Enforcement and Bankruptcy (DEBA)"
 short: "DEBA"
 lang: "en"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20250101/en/xml/fedlex-data-admin-ch-eli-cc-11-529_488_529-20250101-en-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20260101/en/xml/fedlex-data-admin-ch-eli-cc-11-529_488_529-20260101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Debt Enforcement and Bankruptcy
 
 (DEBA)<sup>[^1]</sup>
 
-of 11 April 1889 (Status as of 1 January 2025)
+of 11 April 1889 (Status as of 1 January 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -100,7 +100,7 @@ The remuneration of debt enforcement and bankruptcy officers and their deputies 
 
 <sup>2</sup> If the person who caused the damage has committed a criminal offence through his conduct, the claim for damages shall become time-barred at the earliest when the right to prosecute becomes time-barred. If this no longer applies as a result of a first-instance criminal judgment, the claim shall become time-barred at the earliest three years after notice of the judgment was served.
 
-#### 3 Jurisdiction of the Federal Supreme Court
+#### 3. Jurisdiction of the Federal Supreme Court
 
 ###### Art. 7[^11]
 
@@ -133,7 +133,7 @@ The offices shall not provide third parties with information about debt enforcem
 - a. the debt enforcement proceedings are null and void or have been annulled as the result of an appeal or a court decision[^14];
 - b. the debtor succeeded with an action for restitution of money paid without legal cause;
 - c. the creditor has withdrawn the debt enforcement proceedings;
-- d.[^15] the debtor has submitted a request not to provide information after three months has elapsed since the summons for payment was served, unless the creditor provides proof that proceedings to set aside the objection (Arts 79-84) were initiated in good time after a period of 20 days set by the debt enforcement office has elapsed; if this proof is subsequently provided or if the debt enforcement continues, it will be brought to the attention of third parties again.
+- d.[^15] the debtor has filed an objection and has within three months of the summons for payment being served and before the third-party right to inspect has expired submitted a request that information should not be provided, unless the creditor proves within a period of 20 days set by the debt enforcement office that proceedings to set aside the objection (Arts 79–84) were initiated in good time; if this proof is subsequently provided or if the debt enforcement continues, the proceedings may be brought to the attention of third parties again, unless the debtor proves that a binding decision has been taken to reject a request from the creditor to have the objection set aside.
 
 <sup>4</sup> The right to inspect of third parties expires five years after the conclusion of the proceedings. Judicial and administrative authorities may still request extracts in the interests of proceedings pending before them.
 
@@ -200,7 +200,7 @@ Officers and employees of the debt enforcement and the bankruptcy offices, and m
 The following disciplinary measures may be taken against an officer or employee:[^23]
 
 - 1. reprimand;
-- 2.<sup>[^24]</sup> fine not exceeding 1000 francs;
+- 2.[^24] fine not exceeding 1000 francs;
 - 3. suspension for a maximum of six months;
 - 4. removal from office.
 
@@ -214,7 +214,7 @@ The following disciplinary measures may be taken against an officer or employee:
 
 <sup>3</sup> It may issue directives to the cantonal supervisory authorities and request annual reports from them.
 
-<sup>4</sup> …[^26]
+<sup>4</sup> ...[^26]
 
 <sup>5</sup> It shall coordinate electronic communication between the debt enforcement and bankruptcy offices, the land register and commercial register offices, the courts and the public.[^27]
 
@@ -278,7 +278,7 @@ The following provisions apply to the procedure before the cantonal supervisory 
 
 <sup>3</sup> The cantons shall otherwise regulate the procedure.
 
-#### 6 Decision on appeal
+#### 6. Decision on appeal
 
 ###### Art. 21
 
@@ -368,11 +368,11 @@ The computation of and compliance with deadlines are governed by the provisions 
 
 ###### Art. 32[^52]
 
-<sup>1</sup> …[^53]
+<sup>1</sup> ...[^53]
 
 <sup>2</sup> A deadline is also complied with if a debt enforcement or bankruptcy office without jurisdiction is seised before its expiry; this office shall transfer the case immediately to the office that has jurisdiction.[^54]
 
-<sup>3</sup> …[^55]
+<sup>3</sup> ...[^55]
 
 <sup>4</sup> In the case of written submissions that contain errors that can be corrected, an opportunity must be given to correct them.
 
@@ -441,11 +441,11 @@ No appeal of any form shall have suspensive effect unless this is specifically o
 
 ###### Art. 37[^65]
 
-<sup>1</sup> The term "mortgage" in this Act comprises mortgages, mortgage certificates, mortgage rights under the previous law, real burdens and any preferential rights to specific immovable properties as well as the pledge on the appurtenances of an immovable property.[^66]
+<sup>1</sup> The term «mortgage» in this Act comprises mortgages, mortgage certificates, mortgage rights under the previous law, real burdens and any preferential rights to specific immovable properties as well as the pledge on the appurtenances of an immovable property.[^66]
 
-<sup>2</sup> The term "pledge of chattels" also includes the pledge of livestock, the special lien and the pledge on claims and other rights.
+<sup>2</sup> The term «pledge of chattels» also includes the pledge of livestock, the special lien and the pledge on claims and other rights.
 
-<sup>3</sup> The term "pledge" comprises both the mortgage and the pledge of chattels.
+<sup>3</sup> The term «pledge» comprises both the mortgage and the pledge of chattels.
 
 # Title Two Debt Enforcement
 
@@ -469,13 +469,13 @@ No appeal of any form shall have suspensive effect unless this is specifically o
 
 <sup>1</sup>
 
-Debt enforcement proceedings are continued by way of bankruptcy proceedings, either in the form of "ordinary bankruptcy proceedings" (Arts 159–176) or of "debt enforcement proceedings based on a bill of exchange" (Arts 177–189) if the debtor is registered in the Commercial Register as any of the following:
+Debt enforcement proceedings are continued by way of bankruptcy proceedings, either in the form of «ordinary bankruptcy proceedings» (Arts 159–176) or of «debt enforcement proceedings based on a bill of exchange» (Arts 177–189) if the debtor is registered in the Commercial Register as any of the following:
 
 - 1. as the owner of a sole proprietorship (Arts 934 and 935 CO[^67]);
 - 2. as a member of a general partnership (Art. 554 CO);
 - 3. as a member of a limited partnership with unlimited liability (Art. 596 CO);
 - 4. as a director of a partnership limited by shares (Art. 765 CO);
-- 5. [^68] ...
+- 5.[^68] ...
 - 6. as a general partnership (Art. 552 CO);
 - 7. as a limited partnership (Art. 594 CO);
 - 8. as a company limited by shares or a partnership limited by shares (Arts 620 and 764 CO);
@@ -483,10 +483,10 @@ Debt enforcement proceedings are continued by way of bankruptcy proceedings, eit
 - 10. as a cooperative (Art. 828 CO);
 - 11. as an association (Art. 60 Swiss Civil Code (CC)[^69]);
 - 12. as a foundation (Art. 80 CC);
-- 13.[^70] as an investment company with variable capital (Art. 36 Collective Investments Act of 23 June 2006[^71] (CISA));
+- 13.[^70] as an investment company with variable capital (Art. 36 Collective Investments Act of 23 June 2006[^71], CISA);
 - 14.[^72] as a limited partnership for collective investment (Art. 98 CISA).[^73]
 
-<sup>2</sup> …[^74]
+<sup>2</sup> ...[^74]
 
 <sup>3</sup> Registration takes effect on the day after notice thereof in published in the Swiss Official Gazette of Commerce.
 
@@ -539,7 +539,7 @@ The realisation of items that have been seized under criminal or fiscal provisio
 
 ###### Art. 45[^85]
 
-The pursuit of pawnbrokers’ claims is governed by Article 910 of the Civil Code (Swiss Civil Code)[^86].
+The pursuit of pawnbrokers’ claims is governed by Article 910 CC[^86].
 
 ## II. Place of Debt Enforcement
 
@@ -653,7 +653,7 @@ Other than in attachment proceedings or in the case of urgent measures to preser
 
 <sup>2</sup> The command office concerned shall notify the debt enforcement office on request of the debtor’s discharge or leave.
 
-<sup>3</sup> …[^108]
+<sup>3</sup> ...[^108]
 
 ##### c. Security under a mortgage
 
@@ -770,9 +770,9 @@ Service shall be replaced by public notice if:
 
 - 1. the debtor's place of residence is unknown;
 - 2. the debtor persistently evades service;
-- 3. the debtor lives abroad and service in accordance with paragraph 3 is not possible within a reasonable period of time.<sup>[^129]</sup>
+- 3. the debtor lives abroad and service in accordance with paragraph 3 is not possible within a reasonable period of time.[^129]
 
-<sup>5</sup> …[^130]
+<sup>5</sup> ...[^130]
 
 ## V. Initiating Debt Enforcement
 
@@ -811,15 +811,15 @@ The request for debt enforcement must be filed in writing or made orally to the 
 
 <sup>2</sup> Either spouse may file an objection to the summons.
 
-<sup>3</sup> …[^134]
+<sup>3</sup> ...[^134]
 
 ### B. Special <br>provisions
 
 ###### Art. 68b[^135]
 
-<sup>1</sup> Either spouse may assert in the third-party claims procedure (Arts 106-109) that a distrained asset is the personal property of the debtor’s spouse.
+<sup>1</sup> Either spouse may assert in the third-party claims procedure (Arts 106–109) that a distrained asset is the personal property of the debtor’s spouse.
 
-<sup>2</sup> If the debt enforcement proceedings are limited to the debtor’s share of the common property in addition to his individual property, either spouse may also oppose the distraint of items of common property under the third-party claims procedure (Arts 106-109).
+<sup>2</sup> If the debt enforcement proceedings are limited to the debtor’s share of the common property in addition to his individual property, either spouse may also oppose the distraint of items of common property under the third-party claims procedure (Arts 106–109).
 
 <sup>3</sup> If debt enforcement proceedings for satisfaction from individual property and the share in the common property are continued, distraint and realisation of the share in the common property are governed by Article 132; the right to distrain the future earned income of the spouse subject to debt enforcement remains reserved (Art. 93).[^136]
 
@@ -849,7 +849,7 @@ The request for debt enforcement must be filed in writing or made orally to the 
 
 ###### Art. 68e
 
-If the debtor is only liable with his free assets, it may be claimed in the third-party claims procedure (Arts 106-109) that a distrained asset is not a part thereof.
+If the debtor is only liable with his free assets, it may be claimed in the third-party claims procedure (Arts 106–109) that a distrained asset is not a part thereof.
 
 ## VIII.[^141] Summons for Payment and Filing an Objection to the Summons
 
@@ -977,9 +977,9 @@ If the debtor files an objection to the summons for payment, the creditor must p
 The following are equivalent to court judgments:[^156]
 
 - 1. court settlements and recognition of debts in court;
-- 1<sup>bis</sup>[^157] enforceable public records under Articles 347–352 CPC[^158];
+- [tab] 1<sup>bis</sup>.[^157] enforceable public records under Articles 347–352 CPC[^158];
 - 2.[^159] orders issued by Swiss administrative authorities;
-- 3.[^160] …
+- 3.[^160] ...
 - 4.[^161] the final decisions of the inspectorates taken in application of Article 16 paragraph 1 of the Federal Act of 17 June 2005[^162] on Illegal Employment and which relate to inspection costs;
 - 5.[^163] in relation to value added tax: tax returns and assessment notices that have become legally binding by prescription, and assessment notices that have become legally binding through their written acceptance by the taxable person.
 
@@ -989,7 +989,7 @@ The following are equivalent to court judgments:[^156]
 
 <sup>1</sup> If the claim is based on an enforceable decision of a Swiss court or a Swiss administrative authority, the objection shall be set aside definitively unless the debtor provides documentary evidence that the debt has been repaid or deferred since the decision was issued or invokes the statute of limitations.
 
-<sup>2</sup> If the claim is based on an enforceable public record, the debtor may assert further defences against the obligation to perform, provided they can be proven immediately. <br>
+<sup>2</sup> If the claim is based on an enforceable public record, the debtor may assert further defences against the obligation to perform, provided they can be proven immediately.
 
 <sup>3</sup> If a decision has been issued in another state, the debtor may also claim the defences provided for in the relevant international treaty or, in the absence of such a treaty, in the Federal Act of 18 December 1987[^165] on Private International Law, unless a Swiss court has already ruled on these defences.[^166]
 
@@ -1013,7 +1013,7 @@ The following are equivalent to court judgments:[^156]
 
 <sup>3</sup> If the debtor fails to do this or if the action to have the debt declared unfounded is dismissed, the provisional decision to set aside the objection and if applicable the provisional distraint proceedings shall become definitive.[^168]
 
-<sup>4</sup> The deadline under Article 165 paragraph 2 shall be suspended between the initiation of and the decision on the action being raised to have the debt declared unfounded. However, the bankruptcy court shall annul the effects of the inventory if the requirements for ordering it are no longer met.[^169] <br>
+<sup>4</sup> The deadline under Article 165 paragraph 2 shall be suspended between the initiation of and the decision on the action being raised to have the debt declared unfounded. However, the bankruptcy court shall annul the effects of the inventory if the requirements for ordering it are no longer met.[^169]
 
 #### 4. Procedure for setting aside the objection
 
@@ -1035,7 +1035,7 @@ If the debtor proves by official documents that the debt together with interest 
 
 ###### Art. 85a[^173]
 
-<sup>1</sup> Irrespective of whether an objection to the summons for payment is filed, the debtor may at any time have the court at the place of debt enforcement declare that the debt does not exist or no longer exists or has been deferred. [^174]
+<sup>1</sup> Irrespective of whether an objection to the summons for payment is filed, the debtor may at any time have the court at the place of debt enforcement declare that the debt does not exist or no longer exists or has been deferred.[^174]
 
 <sup>2</sup>
 
@@ -1046,7 +1046,7 @@ On the action being filed, the court shall hear the parties and assess the evide
 
 <sup>3</sup> If the court upholds the action, it shall cancel or discontinue the debt enforcement proceedings.
 
-<sup>4</sup> …[^175]
+<sup>4</sup> ...[^175]
 
 ### F. Action for restitution of money paid without legal cause
 
@@ -1056,13 +1056,13 @@ On the action being filed, the court shall hear the parties and assess the evide
 
 <sup>2</sup> The plaintiff has the choice of bringing the action for restitution to court either at the place of debt enforcement or at the place where the defendant has his ordinary place of jurisdiction.
 
-<sup>3</sup> In derogation from Article 63 of the Swiss Code of Obligations (CO)[^177], this right of restitution is not dependent on any condition other than proof that the debt was not due.[^178]
+<sup>3</sup> In derogation from Article 63 CO[^177], this right of restitution is not dependent on any condition other than proof that the debt was not due.[^178]
 
 ### G. Debt enforcement proceedings to realise a pledge and debt enforcement proceedings based on a bill of exchange
 
 ###### Art. 87
 
-The special provisions of Articles 151-153 apply to the summons for payment in debt enforcement proceedings to realise a pledge, and those of Articles 178-189 apply to the summons for payment and filing an objection to debt enforcement proceedings based on a bill of exchange.
+The special provisions of Articles 151–153 apply to the summons for payment in debt enforcement proceedings to realise a pledge, and those of Articles 178–189 apply to the summons for payment and filing an objection to debt enforcement proceedings based on a bill of exchange.
 
 ## IX. Continuation of Debt Enforcement[^179]
 
@@ -1123,23 +1123,23 @@ The debtor is obliged, subject to criminal penalties for failing to do so:
 
 The following are exempt from distraint:
 
-- 1.<sup>[^187]</sup> items for the personal use of the debtor and his family, such as clothing, personal effects, household appliances, furniture or other movable items, insofar as they are indispensable;
-- 1*a*.<sup>[^188]</sup> animals kept for domestic purposes and not for property or profit;
-- 2.<sup>[^189]</sup> books of religious edification and items of worship;
-- 3.<sup>[^190]</sup> tools, equipment, instruments and books, insofar as they are necessary for the debtor and his family to practise their profession;
-- 4.<sup>[^191]</sup> at the choice of the debtor, either two dairy cows or other cattle, or four goats or sheep, as well as small animals, together with the fodder and straw necessary for their subsistence and bedding for four months, provided the animals are indispensable to the debtor and his family or for the maintenance of his business;
-- 5.<sup>[^192]</sup> the food and combustible fuels required by the debtor and his family for the two months following the distraint proceedings or the cash or claims required to purchase them;
-- 6.<sup>[^193]</sup> the clothing, equipment and weapons, the service horse and the pay of a member of the armed forces, the pocket money of a person performing civilian service as well as the clothing and equipment and allowance of a person performing civil protection service;
-- 7.<sup>[^194]</sup> the underlying right to the life annuities created in accordance with Articles 516˗520 CO<sup>[^195]</sup>;
-- 8.<sup>[^196]</sup> welfare benefits and support from relief, health and welfare funds, death benefit organisations and similar institutions;
-- 9.<sup>[^197]</sup> pensions, lump-sum settlements and other benefits paid to victims or their relatives for bodily injury, health disorders or the death of a person, insofar as such benefits constitute satisfaction, compensation for medical expenses or for the purchase of aids;
-- 9*a*.<sup>[^198]</sup> pensions pursuant to Article 20 of the Federal Act of 20 December 1946<sup>[^199]</sup> on Old Age and Survivors’ Insurance or pursuant to Article 50 of the Federal Act of 19 June 1959<sup>[^200]</sup> on Invalidity Insurance, benefits pursuant to Article 12 of the Federal Act of 19 March 1965<sup>[^201]</sup> on Benefits Supplementary to the Old Age, Survivors’ and Disability Insurance and benefits from family compensation funds;
-- 10.<sup>[^202]</sup> claims to pension and vested benefits against an occupational pension scheme before they fall due;
-- 11.<sup>[^203]</sup> assets of a foreign state or a foreign central bank that serve sovereign purposes.
+- 1.[^187] items for the personal use of the debtor and his family, such as clothing, personal effects, household appliances, furniture or other movable items, insofar as they are indispensable;
+- 1*a*.[^188] animals kept for domestic purposes and not for property or profit;
+- 2.[^189] books of religious edification and items of worship;
+- 3.[^190] tools, equipment, instruments and books, insofar as they are necessary for the debtor and his family to practise their profession;
+- 4.[^191] at the choice of the debtor, either two dairy cows or other cattle, or four goats or sheep, as well as small animals, together with the fodder and straw necessary for their subsistence and bedding for four months, provided the animals are indispensable to the debtor and his family or for the maintenance of his business;
+- 5.[^192] the food and combustible fuels required by the debtor and his family for the two months following the distraint proceedings or the cash or claims required to purchase them;
+- 6.[^193] the clothing, equipment and weapons, the service horse and the pay of a member of the armed forces, the pocket money of a person performing civilian service as well as the clothing and equipment and allowance of a person performing civil protection service;
+- 7.[^194] the underlying right to the life annuities created in accordance with Articles 516˗520 CO[^195];
+- 8.[^196] welfare benefits and support from relief, health and welfare funds, death benefit organisations and similar institutions;
+- 9.[^197] pensions, lump-sum settlements and other benefits paid to victims or their relatives for bodily injury, health disorders or the death of a person, insofar as such benefits constitute satisfaction, compensation for medical expenses or for the purchase of aids;
+- 9*a*.[^198] pensions pursuant to Article 20 of the Federal Act of 20 December 1946[^199] on Old Age and Survivors’ Insurance or pursuant to Article 50 of the Federal Act of 19 June 1959[^200] on Invalidity Insurance, benefits pursuant to Article 12 of the Federal Act of 19 March 1965[^201] on Benefits Supplementary to the Old Age, Survivors’ and Disability Insurance and benefits from family compensation funds;
+- 10.[^202] claims to pension and vested benefits against an occupational pension scheme before they fall due;
+- 11.[^203] assets of a foreign state or a foreign central bank that serve sovereign purposes.
 
 <sup>2</sup> Items for which it can be assumed from the outset that the surplus of the realisation proceeds over the costs would be so small that removal is not justified may not be distrained. However, they must be noted in the deed of distraint together with the estimated amount.[^204]
 
-<sup>3</sup> High-value items in accordance with paragraph 1, numbers 1-3 are distrainable; However, they may only be taken away from the debtor if the creditor provides replacement items of the same utility value or the amount required to purchase them before they are taken away.[^205]
+<sup>3</sup> High-value items in accordance with paragraph 1, numbers 1–3 are distrainable; However, they may only be taken away from the debtor if the creditor provides replacement items of the same utility value or the amount required to purchase them before they are taken away.[^205]
 
 <sup>4</sup> The special provisions on undistrainability of the Federal Act of 2 April 1908[^206] on Insurance Policies (Arts 79 para. 2 and 80 IPA), the Copyright Act of 9 October 1992[^207] (Art. 18 CopA) and the Swiss Criminal Code[^208] (Art. 378 para. 2 SCC) remain reserved.[^209]
 
@@ -1193,7 +1193,7 @@ Hanging and standing crops may not be distrained:
 
 ###### Art. 95a[^217]
 
-Claims of the debtor against his or her spouse or registered partner shall only be distrained if his or her other assets are insufficient. <br>
+Claims of the debtor against his or her spouse or registered partner shall only be distrained if his or her other assets are insufficient.
 
 ### B. Effects of distraint
 
@@ -1263,7 +1263,7 @@ The debt enforcement office shall ensure that the distrained rights are maintain
 
 <sup>1</sup> The debt enforcement office shall ensure that the crops are harvested (Arts 94 and 102).[^226]
 
-<sup>2</sup> If necessary, the crop shall be used for the subsistence of the debtor and his family. <br>
+<sup>2</sup> If necessary, the crop shall be used for the subsistence of the debtor and his family.
 
 #### 5. In the case of communal rights
 
@@ -1295,7 +1295,9 @@ On request, the creditor shall advance the costs of storage and maintenance of d
 
 ###### Art. 107[^230]
 
-<sup>1</sup> The debtor and creditor may contest the third party’s claim at the debt enforcement office if the claim relates to
+<sup>1</sup>
+
+The debtor and creditor may contest the third party’s claim at the debt enforcement office if the claim relates to:
 
 - 1. a movable item in the exclusive custody of the debtor;
 - 2. a claim or other right, provided that the debtor’s entitlement is more likely than that of the third party;
@@ -1309,11 +1311,13 @@ On request, the creditor shall advance the costs of storage and maintenance of d
 
 <sup>5</sup> If the claim is contested, the debt enforcement office shall set the third party a time limit of 20 days within which it may bring an action against the disputing party to establish its claim. If he does not file an action, the claim shall not be considered in the debt enforcement proceedings in question.
 
-##### b. In the case of the third party’s custody or co-custody
+##### b. In the case of the third party’s custody or <br>co-custody
 
 ###### Art. 108[^231]
 
-<sup>1</sup> The creditor and debtor may bring an action against the third party to have his claim declared unfounded if the claim relates to
+<sup>1</sup>
+
+The creditor and debtor may bring an action against the third party to have his claim declared unfounded if the claim relates to:
 
 - 1. a movable item in the custody or joint custody of the third party;
 - 2. a claim or other right, provided that the third party’s entitlement is more likely than that of the debtor;
@@ -1375,7 +1379,7 @@ The following persons may participate in the distraint proceedings within 40 day
 
 <sup>4</sup> The debt enforcement office shall notify the debtor and the creditors of any such claim that is made and allow them ten days within which to dispute the claim.
 
-<sup>5</sup> If the claim is contested, the claimant may only participate with the rights under provisional distraint proceedings, and the claimant must bring an action within 20 days in the court at the place of debt enforcement; if he fails to meet this deadline, his right to participate becomes invalid. …[^242]
+<sup>5</sup> If the claim is contested, the claimant may only participate with the rights under provisional distraint proceedings, and the claimant must bring an action within 20 days in the court at the place of debt enforcement; if he fails to meet this deadline, his right to participate becomes invalid. ...[^242]
 
 ### G. Deed of distraint
 
@@ -1648,7 +1652,7 @@ The debt enforcement office shall send a copy of the announcement by standard po
 
 <sup>1</sup> Prior to the auction, the debt enforcement officer shall determine the encumbrances (easements, real burdens, mortgages and registered personal rights) resting on the property on the basis of the submissions of the entitled parties and an extract from the land register.
 
-<sup>2</sup> He shall send the list of encumbrances to the parties involved and at the same time set them a deadline of ten days to contest the list. Articles 106-109 apply.
+<sup>2</sup> He shall send the list of encumbrances to the parties involved and at the same time set them a deadline of ten days to contest the list. Articles 106–09 apply.
 
 <sup>3</sup> In addition, the debt enforcement officer shall order a valuation of the property and inform the parties concerned of the result.
 
@@ -1674,7 +1678,7 @@ The debt enforcement office shall send a copy of the announcement by standard po
 
 ###### Art. 142a[^284]
 
-The provisions on the sale and the coverage principle (Art. 126) and on the waiver of realisation (Art. 127) apply. <br>
+The provisions on the sale and the coverage principle (Art. 126) and on the waiver of realisation (Art. 127) apply.
 
 #### 5. Consequences of default in payment
 
@@ -1738,7 +1742,7 @@ Articles 123 and 132*a* also apply to the realisation of immovable property.
 
 ###### Art. 147[^292]
 
-The schedule of claims and the distribution list shall be made available for public inspection at the debt enforcement office. The office shall notify the parties of this and issue each creditor with an extract in respect of his claim. <br>
+The schedule of claims and the distribution list shall be made available for public inspection at the debt enforcement office. The office shall notify the parties of this and issue each creditor with an extract in respect of his claim.
 
 ##### c. Contesting by legal action
 
@@ -1746,13 +1750,13 @@ The schedule of claims and the distribution list shall be made available for pub
 
 <sup>1</sup> If a creditor wishes to contest the claim or the rank of another creditor, he must file an action to contest the schedule of claims against that other creditor within 20 days of receiving the extract in the court at the place of debt enforcement.[^293]
 
-<sup>2</sup> …[^294]
+<sup>2</sup> ...[^294]
 
 <sup>3</sup> If the court upholds the action, it shall assign to the plaintiff the share of the proceeds of realisation allocated to the defendant in the distribution list that is required to cover the plaintiff’s loss shown in the distribution list and the legal costs. Any surplus remains with the defendant.[^295]
 
 #### 4. Unpaid debt certificate
 
-##### a. Issue and effect
+##### a. Issue and <br>effect
 
 ###### Art. 149
 
@@ -1766,7 +1770,7 @@ The schedule of claims and the distribution list shall be made available for pub
 
 <sup>4</sup> The debtor is not required to pay interest on the claim documented by the unpaid debt certificate. Joint debtors, guarantors and other persons entitled to take recourse who are required to pay interest in the debtor’s stead may not require him to reimburse the same.
 
-<sup>5</sup> …[^298]
+<sup>5</sup> ...[^298]
 
 ##### b. Statute of limitations <br>and deletion
 
@@ -1799,7 +1803,7 @@ The schedule of claims and the distribution list shall be made available for pub
 Any person who initiates debt enforcement proceedings for a claim secured by a pledge (Art. 37) must, in addition to the details listed in Article 67, specify the pledged asset in the request for debt enforcement. In addition, the following must be stated in the request where applicable:
 
 - a. the name of the third party who created the pledge or acquired ownership of the pledged asset;
-- b.[^303] the use of pledged immovable property as a family home (Art. 169 CC[^304]) or as a joint home (Art. 14 Same-Sex Partnership Act of 18 June 2004[^305]) for the debtor or the third party.
+- [tab] b.[^303] the use of pledged immovable property as a family home (Art. 169 CC[^304]) or as a joint home (Art. 14 Same-Sex Partnership Act of 18 June 2004[^305]) for the debtor or the third party.
 
 <sup>2</sup> If a creditor initiates debt enforcement proceedings on the basis of a pledge on which a third party has a subordinate pledge (Art. 886 CC), the creditor must notify the third party of the initiation of the debt enforcement proceedings.
 
@@ -1829,7 +1833,7 @@ On receipt of the request for debt enforcement, the debt enforcement office shal
 The debt enforcement office shall also serve a summons for payment on the following persons:
 
 - a. a third party who has created the pledge or acquired ownership of the pledged asset;
-- b.[^309] the spouse, the registered partner of the debtor or the third party if pledged immovable property serves as a family home (Art. 169 CC[^310]) or as a joint home (Art. 14 Same-Sex Partnership Act of 18 June 2004[^311]).
+- [tab] b.[^309] the spouse, the registered partner of the debtor or the third party if pledged immovable property serves as a family home (Art. 169 CC[^310]) or as a joint home (Art. 14 Same-Sex Partnership Act of 18 June 2004[^311]).
 
 The third party and the spouse may file an objection to the summons in the same way as the debtor.[^312]
 
@@ -1881,7 +1885,7 @@ The third party and the spouse may file an objection to the summons in the same 
 
 <sup>1</sup> The costs of administration, realisation and distribution are paid in advance from the pledge proceeds.[^321]
 
-<sup>2</sup> The net proceeds shall be paid to the pledgees up to the amount of their claims, including interest up to the time of the last realisation and the costs of enforcement.[^322] <br>
+<sup>2</sup> The net proceeds shall be paid to the pledgees up to the amount of their claims, including interest up to the time of the last realisation and the costs of enforcement.[^322]
 
 <sup>3</sup> If not all the pledgees can be satisfied, the debt enforcement officer shall determine the ranking of the creditors and their shares, taking account of Article 219 paragraphs 2 and 3.
 
@@ -1932,7 +1936,7 @@ The notice of impending bankruptcy contains:
 
 <sup>2</sup> A copy thereof shall be served on the creditor as soon as service has been effected on the debtor.
 
-<sup>3</sup> …[^331]
+<sup>3</sup> ...[^331]
 
 ### B. Inventory of assets
 
@@ -1948,7 +1952,7 @@ The court responsible for opening bankruptcy proceedings (bankruptcy court) shal
 
 <sup>1</sup> The debt enforcement office shall record the inventory of assets. It may not begin until the notice of impending bankruptcy has been served, except in the cases referred to in Articles 83 paragraph 1 and 183.[^332]
 
-<sup>2</sup> Articles 90-92 apply accordingly.
+<sup>2</sup> Articles 90–92 apply accordingly.
 
 #### 3. Effects
 
@@ -1988,7 +1992,7 @@ If the creditor withdraws the bankruptcy petition, he may not file it again befo
 
 ###### Art. 168
 
-If the bankruptcy petition has been filed, the parties shall be given notice of a court hearing at least three days in advance. They shall be free to appear in court, either in person or by proxy. <br>
+If the bankruptcy petition has been filed, the parties shall be given notice of a court hearing at least three days in advance. They shall be free to appear in court, either in person or by proxy.
 
 #### 4. Liability for the bankruptcy costs
 
@@ -2010,7 +2014,7 @@ Immediately after the petition for bankruptcy has been filed, the court may issu
 
 ###### Art. 171[^338]
 
-The court shall issue its decision without delay, even in the absence of the parties. It shall declare bankruptcy unless one of the cases mentioned in Articles 172-173*a* applies.
+The court shall issue its decision without delay, even in the absence of the parties. It shall declare bankruptcy unless one of the cases mentioned in Articles 172–173*a* applies.
 
 #### 2. Dismissal of the bankruptcy petition
 
@@ -2042,7 +2046,7 @@ The court shall dismiss the bankruptcy petition:
 
 <sup>2</sup> The court may also defer the decision on bankruptcy *ex officio* if direct debt restructuring or the conclusion of a composition agreement appears to be possible; it shall transfer the files to the composition court.[^344]
 
-<sup>3</sup> …[^345]
+<sup>3</sup> ...[^345]
 
 #### 3<sup>bis</sup>. Jurisdiction of the Swiss Financial Market Supervisory Authority
 
@@ -2074,7 +2078,7 @@ The appellate court may revoke the declaration of bankruptcy if the debtor provi
 
 <sup>1</sup> Bankruptcy is declared at the time that the ruling is issued.
 
-<sup>2</sup> The court shall state this point in time in the declaration of bankruptcy.
+<sup>2</sup> The court shall state this point in time in the declaration of bankruptcy. <br>
 
 ### F. Notice of the court decisions
 
@@ -2115,7 +2119,7 @@ The summons for payment shall contain:
 - 1. the details of the request for debt enforcement;
 - 2.[^353] the request to satisfy the creditor within five days by settling the claim including debt enforcement costs;
 - 3.[^354] notice that the debtor may file an objection to the summons (Art. 179) or file an appeal with the supervisory authority for failure to comply with the law (Arts 17 and 20);
-- 4.[^355] notice that the creditor may file a petition for bankruptcy if the debtor fails to comply with the summons even though he has not filed an objection to the summons or his objection to the summons has been set aside (Art. 188).
+- [tab] 4.[^355] notice that the creditor may file a petition for bankruptcy if the debtor fails to comply with the summons even though he has not filed an objection to the summons or his objection to the summons has been set aside (Art. 188).
 
 <sup>3</sup> Articles 70 and 72 apply.
 
@@ -2160,7 +2164,7 @@ The court shall approve the objection to the summons for payment:
 
 ###### Art. 183
 
-<sup>1</sup> If the court refuses to approve the objection to the summons for payment, it may take interim measures, and in particular order the recording of an inventory of assets in accordance with Articles 162-165.
+<sup>1</sup> If the court refuses to approve the objection to the summons for payment, it may take interim measures, and in particular order the recording of an inventory of assets in accordance with Articles 162–165.
 
 <sup>2</sup> If necessary, the court may also require the creditor to provide security.[^360]
 
@@ -2218,7 +2222,7 @@ A creditor may request the court to declare bankruptcy without prior debt enforc
 
 - 1. against any debtor whose whereabouts are unknown or who has fled in order to evade his debts, or who has committed or attempted to commit fraudulent acts to the detriment of creditors, or who has concealed any of his assets in the course of debt enforcement proceedings by distraint;
 - 2. against a debtor subject to debt enforcement through bankruptcy who has stopped making payments;
-- 3.[^365] …
+- 3.[^365] ...
 
 <sup>2</sup> If the debtor lives in Switzerland or has a representative in Switzerland, he shall be summoned to court within a short period of time and questioned.
 
@@ -2228,7 +2232,7 @@ A creditor may request the court to declare bankruptcy without prior debt enforc
 
 <sup>1</sup> The debtor may himself apply to be declared bankrupt by declaring to the court that he is insolvent.
 
-<sup>2</sup> The court shall declare bankruptcy if there is no prospect of a debt settlement in accordance with Article 333 ff. <br>
+<sup>2</sup> The court shall declare bankruptcy if there is no prospect of a debt settlement in accordance with Article 333 ff.
 
 ### C. Ex officio
 
@@ -2249,13 +2253,13 @@ The competent authority shall notify the bankruptcy court if:
 
 <sup>2</sup> In such cases, the court shall order liquidation by the bankruptcy office.
 
-<sup>3</sup> A creditor or an heir may also request liquidation by the bankruptcy office.
+<sup>3</sup> A creditor or an heir may also request liquidation by the bankruptcy office. <br>
 
 ### E. Procedure
 
 ###### Art. 194[^370]
 
-<sup>1</sup> Articles 169, 170 and 173*a*-176 apply to bankruptcies that have been declared without prior debt enforcement proceedings. However, if bankruptcy is declared in accordance with Article 192, Article 169 does not apply.
+<sup>1</sup> Articles 169, 170 and 173*a*–176 apply to bankruptcies that have been declared without prior debt enforcement proceedings. However, if bankruptcy is declared in accordance with Article 192, Article 169 does not apply.
 
 <sup>2</sup> Notification of the Commercial Register Office (Art. 176) is not required if the debtor is not subject to debt enforcement through bankruptcy.
 
@@ -2309,13 +2313,13 @@ Assets subject to pledge shall be included in the bankruptcy estate, subject to 
 
 <sup>1</sup> Assets secured by a pledge which have not been realised by the time of declaration of bankruptcy and attached assets shall be included in the bankruptcy estate.
 
-<sup>2</sup> However, distrained cash amounts, amounts surrendered in the case of distraint proceedings of claims and income and the proceeds of assets already realised shall be distributed in accordance with Articles 144-150, provided the time limits for participating in distraint proceedings (Arts 110 and 111) have expired; any surplus falls into the bankruptcy estate.[^375]
+<sup>2</sup> However, distrained cash amounts, amounts surrendered in the case of distraint proceedings of claims and income and the proceeds of assets already realised shall be distributed in accordance with Articles 144–150, provided the time limits for participating in distraint proceedings (Arts 110 and 111) have expired; any surplus falls into the bankruptcy estate.[^375]
 
 #### 4. Avoidance claims
 
 ###### Art. 200
 
-The bankruptcy estate also includes any assets and claims that are subject of an action for avoidance in accordance with Articles 214 and 285-292.
+The bankruptcy estate also includes any assets and claims that are subject of an action for avoidance in accordance with Articles 214 and 285–292.
 
 #### 5. Bearer securities and instruments to order
 
@@ -2399,7 +2403,7 @@ If the debtor has sold an item that does not belong to him and has still to rece
 
 <sup>1</sup> Claims subject to a condition precedent shall be admitted in bankruptcy for the full amount; however, the creditor is not entitled to receive his share of the bankruptcy estate unless the condition has been met.
 
-<sup>2</sup> Article 518 paragraph 3 CO applies to life annuity claims[^381].
+<sup>2</sup> Article 518 paragraph 3 CO[^381] applies to life annuity claims.
 
 ### D. Conversion of claims
 
@@ -2442,12 +2446,12 @@ A seller who has transferred the sold item to the debtor before bankruptcy is de
 However, offsetting is not permitted:
 
 - 1.[^388] if a debtor of the bankrupt becomes his creditor only after bankruptcy is declared, unless the debtor has fulfilled an obligation entered into beforehand or redeemed an item that is liable as a pledge for the debtor’s debt and to which it is entitled to ownership or a limited right in rem (Art. 110 no 1 CO[^389]);
-- 2. if a creditor of the debtor only becomes a debtor of the debtor or the bankruptcy estate after bankruptcy is declared.
-- 3.[^390] …
+- 2. if a creditor of the debtor only becomes a debtor of the debtor or the bankruptcy estate after bankruptcy is declared;
+- 3.[^390] ...
 
 <sup>3</sup> Offsetting against claims arising from bearer securities is permitted if and insofar as the creditor proves that he acquired them in good faith prior to bankruptcy being declared.[^391]
 
-<sup>4</sup> In the event of the bankruptcy of a limited partnership, a company limited by shares, a partnership limited by shares, a limited liability company or a co-operative, the partners’ specific contributions or the share capital that have not been fully paid up and contributions to the co-operative may not be offset.[^392] [^393]
+<sup>4</sup> In the event of the bankruptcy of a limited partnership, a company limited by shares, a partnership limited by shares, a limited liability company or a co-operative, the partners’ specific contributions or the share capital that have not been fully paid up and contributions to the co-operative may not be offset.[^392]<sup>,</sup> [^393]
 
 #### 2. Contestability
 
@@ -2570,7 +2574,7 @@ The following are not taken into account when calculating the deadlines set in t
 
 <sup>5</sup> Public authorities are obliged to provide information to the same extent as the debtor.
 
-<sup>6</sup> The bankruptcy office shall expressly draw the attention of the persons concerned to their obligations and to the criminal penalties for failing to comply.
+<sup>6</sup> The bankruptcy office shall expressly draw the attention of the persons concerned to their obligations and to the criminal penalties for failing to comply. <br>
 
 ### B<sup>bis</sup>. Delivery and opening of post
 
@@ -2598,7 +2602,7 @@ The following are not taken into account when calculating the deadlines set in t
 
 ###### Art. 224
 
-The assets referred to in Article 92 shall be left at the debtor’s free disposal but shall nevertheless be recorded in the inventory. <br>
+The assets referred to in Article 92 shall be left at the debtor’s free disposal but shall nevertheless be recorded in the inventory.
 
 ### E. Rights of third parties
 
@@ -2682,7 +2686,7 @@ The bankruptcy office shall apply to the bankruptcy court for summary proceeding
 Summary bankruptcy proceedings shall be conducted in accordance with the provisions governing ordinary proceedings, subject to the following exceptions:
 
 - Creditors’ meetings are generally not convened. However, if it appears desirable to hear the creditors because of special circumstances, the bankruptcy office may invite them to a meeting or obtain a creditor resolution by circular letter.
-- 2. On expiry of the time limit for filing (Art. 232 para. 2 no 2), the bankruptcy office shall carry out the realisation; it shall take account of Article 256 paragraphs 2-4 and safeguard the interests of creditors as far as possible. It may only realise immovable property once the list of encumbrances has been drawn up.
+- 2. On expiry of the time limit for filing (Art. 232 para. 2 no 2), the bankruptcy office shall carry out the realisation; it shall take account of Article 256 paragraphs 2–4 and safeguard the interests of creditors as far as possible. It may only realise immovable property once the list of encumbrances has been drawn up.
 - 3. The bankruptcy office shall designate the items essential for subsistence in the inventory and publish it together with the schedule of claims.
 - 4. the distribution list need not be published.
 
@@ -2787,7 +2791,7 @@ The bankruptcy administration is responsible for all transactions relating to th
 
 ###### Art. 241[^445]
 
-Articles 8-11, 13, 14 paragraph 2 numbers 1, 2 and 4 as well as Articles 17-19, 34 and 35 also apply to a non-official bankruptcy administration.
+Articles 8–11, 13, 14 paragraph 2 numbers 1, 2 and 4 as well as Articles 17–19, 34 and 35 also apply to a non-official bankruptcy administration.
 
 #### 3. Segregation and adding to the estate
 
@@ -2850,7 +2854,7 @@ After expiry of the deadline for filing, the bankruptcy administration shall exa
 
 ###### Art. 245
 
-The bankruptcy administration shall decide on whether to recognise the claims. It is not bound by the declaration of the bankruptcy debtor.
+The bankruptcy administration shall decide on whether to recognise the claims. It is not bound by the declaration of the bankruptcy debtor. <br>
 
 ### C. Ex officio inclusion
 
@@ -2896,7 +2900,7 @@ Rejected claims shall also be noted in the schedule of claims, together with the
 
 <sup>2</sup> If he wishes to contest the admission or ranking of another creditor, he must bring the action against that creditor. If the court approves the claim, the amount by which the defendant’s share of the bankruptcy estate is reduced shall serve to satisfy the plaintiff’s claim up to its full amount, including the legal costs. Any surplus shall be distributed in accordance with the revised schedule of claims.
 
-<sup>3</sup> …[^454]
+<sup>3</sup> ...[^454]
 
 #### 5. Late filing of claims
 
@@ -2964,7 +2968,7 @@ Further creditors’ meetings shall be convened if a quarter of the creditors or
 
 <sup>3</sup> Assets of significant value and immovable property may only be sold privately if the creditors have first been given the opportunity to make higher offers.[^460]
 
-<sup>4</sup> Avoidance claims under Articles 286-288 may not be auctioned or otherwise disposed of.[^461]
+<sup>4</sup> Avoidance claims under Articles 286–288 may not be auctioned or otherwise disposed of.[^461]
 
 ### E. Auction
 
@@ -2990,7 +2994,7 @@ Further creditors’ meetings shall be convened if a quarter of the creditors or
 
 ###### Art. 259[^464]
 
-Articles 128, 129, 132*a*, 134-137 and 143 apply *mutatis mutandis* to the auction terms. The debt enforcement office is replaced by the bankruptcy administration.
+Articles 128, 129, 132*a*, 134–137 and 143 apply *mutatis mutandis* to the auction terms. The debt enforcement office is replaced by the bankruptcy administration.
 
 ### F. Assignment <br>of rights
 
@@ -3046,7 +3050,7 @@ After receipt of the proceeds of the entire bankruptcy estate and after the sche
 
 <sup>2</sup> The unpaid debt certificate entitles the holder to carry out an attachment and has the legal effects specified in Articles 149 paragraph 4 and 149*a*. However, new debt enforcement proceedings may only be initiated on the basis of the certificate if the debtor has acquired new assets. New assets also include assets over which the debtor has economic control.[^467]
 
-<sup>3</sup> …[^468]
+<sup>3</sup> ...[^468]
 
 #### 2. Establishing new assets
 
@@ -3278,7 +3282,7 @@ If objects have been removed secretly or by force, they may be returned to the r
 
 ###### Art. 284b
 
-In the event of a trustee’s bankruptcy, the trust assets shall be segregated from the bankruptcy estate after deduction of the trustee’s claims against the trust assets.
+In the event of a trustee’s bankruptcy, the trust assets shall be segregated from the bankruptcy estate after deduction of the trustee’s claims against the trust assets. <br>
 
 # Title Ten Avoidance[^504]
 
@@ -3477,7 +3481,7 @@ The commissioner shall have the following duties in particular:
 
 <sup>3</sup> The composition court may assign the commissioner further duties.
 
-<sup>4</sup> Articles 8, 8*a*, 10, 11, 14, 17-19, 34 and 35 apply *mutatis mutandis* to the commissioner’s management.[^535]
+<sup>4</sup> Articles 8, 8*a*, 10, 11, 14, 17–19, 34 and 35 apply *mutatis mutandis* to the commissioner’s management.[^535]
 
 #### 3. Creditors’ committee
 
@@ -3543,7 +3547,7 @@ Bankruptcy shall be declared *ex officio* before the moratorium expires if:
 
 <sup>2</sup> Article 199 paragraph 2 applies *mutatis mutandis* to distrained assets.
 
-<sup>3</sup> Attachment and other protective measures are excluded for composition claims.
+<sup>3</sup> Attachment and other protective measures are excluded for composition claims. <br>
 
 <sup>4</sup> If the assignment of a future claim was agreed before the composition moratorium was authorised, this assignment shall have no effect if the claim only arises after the composition moratorium was authorised.
 
@@ -3567,7 +3571,7 @@ The debtor may, with the consent of the commissioner, terminate a long-term cont
 
 ###### Art. 298[^546]
 
-<sup>1</sup> The debtor may continue his business activities under the supervision of the commissioner. However, the composition court may order that certain acts may only be validly carried out with the involvement of the commissioner, or authorise the commissioner to take over management in place of the debtor.
+<sup>1</sup> The debtor may continue his business activities under the supervision of the commissioner. However, the composition court may order that certain acts may only be validly carried out with the involvement of the commissioner, or authorise the commissioner to take over management in place of the debtor. <br>
 
 <sup>2</sup> Without the authorisation of the composition court or the creditors’ committee, capital assets may no longer be alienated or encumbered in a legally valid manner, pledges and sureties may not be granted or gratuitous dispositions be made during the moratorium.
 
@@ -3603,7 +3607,7 @@ The debtor may, with the consent of the commissioner, terminate a long-term cont
 
 <sup>2</sup> The commissioner shall send a copy of the notice by standard post to each creditor whose name and place of residence are known.[^550]
 
-###### Art. 301a-301d
+###### Art. 301a – 301d
 
 Repealed
 
@@ -3666,8 +3670,8 @@ The composition agreement is accepted if it has been approved by the time of the
 
 Confirmation of the composition agreement is subject to the following requirements:
 
-- 1. the value of the payments offered must be in the right proportion to the debtor’s capabilities; the composition court may also take into account the debtor’s expectancies when assessing these.
-- 2. the full satisfaction of the registered privileged creditors and the fulfilment of the liabilities incurred during the moratorium with the consent of the commissioner must be adequately secured, unless individual creditors expressly waive security for their claim; Article 305 paragraph 3 applies *mutatis mutandis*.
+- 1. The value of the payments offered must be in the right proportion to the debtor’s capabilities; the composition court may also take into account the debtor’s expectancies when assessing these.
+- 2. The full satisfaction of the registered privileged creditors and the fulfilment of the liabilities incurred during the moratorium with the consent of the commissioner must be adequately secured, unless individual creditors expressly waive security for their claim; Article 305 paragraph 3 applies *mutatis mutandis*.
 - 3. In the case of an ordinary composition agreement (Art. 314 para. 1), the shareholders must make an appropriate restructuring contribution.
 
 <sup>2</sup> The composition court may amend an inadequate arrangement on request or *ex officio*.
@@ -3733,7 +3737,7 @@ If the composition agreement is rejected, the composition court shall declare ba
 
 ###### Art. 311
 
-With the confirmation of the composition agreement, all debt enforcement proceedings initiated against the debtor prior to the moratorium shall lapse, with the exception of those for the realisation of pledges; Article 199 paragraph 2 applies *mutatis mutandis*.
+With the confirmation of the composition agreement, all debt enforcement proceedings initiated against the debtor prior to the moratorium shall lapse, with the exception of those for the realisation of pledges; Article 199 paragraph 2 applies *mutatis mutandis*. <br>
 
 ##### c. Nullity of parallel promises
 
@@ -3747,7 +3751,7 @@ Any promise in which the debtor offers a creditor more than he is entitled to un
 
 <sup>1</sup> Any creditor may request the composition court to revoke a composition agreement that was concluded in bad faith (Arts 20, 28, 29 CO[^565]).
 
-<sup>2</sup> Articles 307-309 apply *mutatis mutandis*.
+<sup>2</sup> Articles 307–309 apply *mutatis mutandis*.
 
 ## III. Ordinary Composition Agreement
 
@@ -3791,7 +3795,9 @@ Any promise in which the debtor offers a creditor more than he is entitled to un
 
 ###### Art. 318
 
-<sup>1</sup> The composition agreement shall contain provisions on
+<sup>1</sup>
+
+The composition agreement shall contain provisions on:
 
 - 1. the waiver by the creditors of the amount of the claim not covered by the liquidation proceeds or by the proceeds from transferring the assets or the precise regulation of their right to make supplementary claims;
 - 2. the appointment of the liquidators and the number of members of the creditors’ committee as well as the extent of their respective powers;
@@ -3808,7 +3814,7 @@ Any promise in which the debtor offers a creditor more than he is entitled to un
 
 <sup>1</sup> When confirmation of the composition agreement with assignment of assets becomes enforceable, the debtor’s right of disposal and the signatory powers of the previously authorised persons lapse.[^569]
 
-<sup>2</sup> If the debtor is entered in the commercial register, the words "in composition liquidation" must be added to the business name. The estate can be made subject to debt enforcement proceedings under this name for debts not covered by the composition agreement.
+<sup>2</sup> If the debtor is entered in the commercial register, the words «in composition liquidation» must be added to the business name. The estate can be made subject to debt enforcement proceedings under this name for debts not covered by the composition agreement.
 
 <sup>3</sup> The liquidators must carry out all the transactions required to preserve and realise the assets and for any transfer of the assigned assets.
 
@@ -3830,7 +3836,7 @@ Any promise in which the debtor offers a creditor more than he is entitled to un
 
 <sup>1</sup> In order to establish which creditors are participating in the liquidation result and their ranking and without making an additional call to creditors, a schedule of claims shall be drawn up by the liquidators based on the debtor’s business accounts and the submissions made and shall be made available for inspection by the creditors.
 
-<sup>2</sup> Articles 244-251 apply *mutatis mutandis*.
+<sup>2</sup> Articles 244–251 apply *mutatis mutandis*.
 
 ### F. Realisation
 
@@ -3846,7 +3852,7 @@ Any promise in which the debtor offers a creditor more than he is entitled to un
 
 ###### Art. 323
 
-With the exception of cases in which the assets have been assigned to a third party, pledged immovable property may only be sold by private sale with the consent of the mortgagees whose claims are not covered by the purchase price. Otherwise, the property must be realised by public auction (Arts 134-137, 142, 143, 257 and 258). The schedule of claims (Art. 321) is decisive for the existence and ranking of the encumbrances on the property (easements, real burdens, mortgages and registered personal rights).
+With the exception of cases in which the assets have been assigned to a third party, pledged immovable property may only be sold by private sale with the consent of the mortgagees whose claims are not covered by the purchase price. Otherwise, the property must be realised by public auction (Arts 134–137, 142, 143, 257 and 258). The schedule of claims (Art. 321) is decisive for the existence and ranking of the encumbrances on the property (easements, real burdens, mortgages and registered personal rights).
 
 #### 3. Pledges of chattels
 
@@ -3892,7 +3898,7 @@ A final account, including details of the costs shall be made available for insp
 
 <sup>1</sup> Amounts that have not been claimed by the deadline set by the liquidators must be deposited in the official depositary.
 
-<sup>2</sup> After ten years, unclaimed amounts must be distributed by the bankruptcy office; Article 269 applies *mutatis mutandis*. <br>
+<sup>2</sup> After ten years, unclaimed amounts must be distributed by the bankruptcy office; Article 269 applies *mutatis mutandis*.
 
 ### H. Accountability report
 
@@ -3906,9 +3912,9 @@ A final account, including details of the costs shall be made available for insp
 
 ###### Art. 331
 
-<sup>1</sup> Legal acts performed by the debtor prior to confirmation of the composition agreement shall be subject to avoidance in accordance with the principles of Articles 285-292.
+<sup>1</sup> Legal acts performed by the debtor prior to confirmation of the composition agreement shall be subject to avoidance in accordance with the principles of Articles 285–292.
 
-<sup>2</sup> The deadlines in accordance with Articles 286-288 shall be calculated on the basis of the date of authorisation of a composition moratorium instead of distraint or the declaration of bankruptcy.[^571]
+<sup>2</sup> The deadlines in accordance with Articles 286–288 shall be calculated on the basis of the date of authorisation of a composition moratorium instead of distraint or the declaration of bankruptcy.[^571]
 
 <sup>3</sup> Insofar as avoidance claims by the estate lead to the full or partial rejection of claims, the liquidators shall be authorised and required to assert them as a defence.
 
@@ -3918,7 +3924,7 @@ A final account, including details of the costs shall be made available for insp
 
 <sup>1</sup> The debtor or a creditor may propose a composition agreement. The bankruptcy administration shall assess the proposal for submission to the creditors’ meeting. The negotiations on the same shall take place at the earliest at the second creditors’ meeting.[^572]
 
-<sup>2</sup> Articles 302-307 and 310-331 apply *mutatis mutandis*. However, the commissioner is replaced by the bankruptcy administration. Realisation is suspended until the composition court has decided on the confirmation of the composition agreement.
+<sup>2</sup> Articles 302–307 and 310–331 apply *mutatis mutandis*. However, the commissioner is replaced by the bankruptcy administration. Realisation is suspended until the composition court has decided on the confirmation of the composition agreement.
 
 <sup>3</sup> The decision on the composition agreement shall be communicated to the bankruptcy administration. If the composition agreement is confirmed, the bankruptcy administration shall apply to the bankruptcy court for revocation of the bankruptcy.
 
@@ -4157,7 +4163,7 @@ The privileges under the previous law (Arts 146 and 219) continue to apply if ba
 
 The privileges under the previous law continue to apply if bankruptcy is declared, distraint is executed or the moratorium on debt enforcement is authorised before this Amendment comes into force.
 
-# Final Provision to the Amendment of 17 June 2005[^589] [^590]
+# Final Provision to the Amendment of 17 June 2005[^589]<sup>,</sup>[^590]
 
 The implementing ordinances of the Federal Supreme Court remain in force to the extent that their content does not contradict the new law and unless the Federal Council provides otherwise.
 
@@ -4171,12 +4177,12 @@ The previous law applies to the composition proceedings if the application for a
 
 # Transitional Provision to the Amendment <br>of 19 June 2020[^593]
 
-Composition moratoriums granted before the Amendment of 19 June 2020 came into force are subject to the previous law.
+Composition moratoriums granted before the Amendment of 19 June 2020 came into force are subject to the previous law..
 
 [^1]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^2]: [BS 1 3]. This provision corresponds to Art. 122 para. 1 of the Federal Constitution of 18 April 1999 (SR 101).
 [^3]: Amended by No I of the FA of 24 March 2000, in force since 1 Jan. 2001 (AS 2000 2531; BBl 1999 9126 9547).
-[^4]: All articles were provided with margin titles by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997, (AS 1995 1227; BBl 1991 III 1).
+[^4]: All articles were provided with margin titles by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^5]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^6]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^7]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4186,8 +4192,8 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^11]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^12]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^13]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^14]: Term pursuant to Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^15]: Inserted by No I of the FA of 16 Dec. 2016, in force since 1 Jan. 2019 (AS 2018 4583; BBl 2015 3209 5785).
+[^14]: Term pursuant to Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^15]: Inserted by No I of the FA of 16 Dec. 2016 (AS 2018 4583; BBl 2015 3209 5785). Amended by No I of the FA of 21 March 2025 (Non-disclosure of Debt Enforcement Records), in force since 1 Jan. 2026 (AS 2025 522; BBl 2024 1797, 1978).
 [^16]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^17]: Amended by Annex No 16 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^18]: Inserted by Annex No 16 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
@@ -4198,8 +4204,8 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^23]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^24]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^25]: Amended by Annex No 6 of the Federal Supreme Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 1205; BBl 2001 4202).
-[^26]: Repealed by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^27]: Inserted by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^26]: Repealed by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^27]: Inserted by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^28]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^29]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^30]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4213,32 +4219,32 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^38]: Inserted by Annex No 6 of the Federal Supreme Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 1205; BBl 2001 4202).
 [^39]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^40]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^41]: Repealed by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^41]: Repealed by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^42]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^43]: Amended by Annex No 16 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^44]: Amended by No I of the FA of 25 Sept. 2015 (Commercial Representation in Enforcement Proceedings), in force since 1 Jan. 2018 (AS 2016 3643; BBl 2014 8669).
 [^45]: Amended by No I 6 of the Federal Assembly Ordinance of 20 Dec. 2006 on the adaptation of decrees to the provisions of the Federal Supreme Court Act and the Administrative Court Act, in force since 1 Jan. 2007 (AS 2006 5599; BBl 2006 7759).
-[^46]: Repealed by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^46]: Repealed by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^47]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^48]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^49]: SR 291
-[^50]: Amended by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^50]: Amended by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^51]: SR 272
 [^52]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^53]: Repealed by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^54]: Amended by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^55]: Repealed by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^53]: Repealed by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^54]: Amended by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^55]: Repealed by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^56]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^57]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^58]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^59]: Inserted by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008 (AS 2010 1739; BBl 2006 7221). Amended by Annex II 6 of the FA of 18 March 2016 on the electronic signature, in force since 1 Jan. 2017 (AS 2016 4651; BBl 2014 1001).
+[^59]: Inserted by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008 (AS 2010 1739; BBl 2006 7221). Amended by Annex II 6 of the FA of 18 March 2016 on the electronic signature, in force since 1 Jan. 2017 (AS 2016 4651; BBl 2014 1001).
 [^60]: SR 943.03
-[^61]: Amended by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^61]: Amended by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^62]: SR 943.03
 [^63]: Amended by Annex II 6 of the FA of 18 March 2016 on Electronic Signatures, in force since 1 Jan. 2017 (AS 2016 4651; BBl 2014 1001).
 [^64]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^65]: Amended by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1, 1907 VI 367).
-[^66]: Amended by no II 4 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and Other Amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^65]: Amended by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1; 1907 VI 367).
+[^66]: Amended by No II 4 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and Other Amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^67]: SR 220
 [^68]: Repealed by Annex No 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 [^69]: SR 210
@@ -4246,7 +4252,7 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^71]: SR 951.31
 [^72]: Inserted by Annex No II 3 of the Collective Investment Schemes Act of 23 June 2006, in force since 1 Jan. 2007 (AS 2006 5379; BBl 2005 6395).
 [^73]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^74]: Repealed by Art. 15 No 1 Final and Transitional Provisions to Titles XXIV–XXXIII CO (AS 53 185; BBl 1928 I 205, 1932 I 217).
+[^74]: Repealed by Art. 15 No 1 Final and Transitional Provisions to Titles XXIV–XXXIII CO (AS 53 185; BBl 1928 I 205; 1932 I 217).
 [^75]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^76]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^77]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4255,14 +4261,14 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^80]: Inserted by No I of the FA of 3 Oct. 2003 (AS 2004 2757; BBl 2002 7107 7116). Repealed by No I 2 of the FA of 18 March 2022 on Combating Bankruptcy Fraud, with effect from 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
 [^81]: Amended by Annex No 16 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^82]: SR 211.231
-[^83]: Amended by Annex No 2 of the FA of 1 Oct. 2010 on the Restitution of Assets Obtained Unlawfully by Politically Exposed Persons, in force since 1 Feb. 2011 (AS 2011 275; BBl 2010 3309).
+[^83]: Amended by Art. 31 para. 2 No 2 of the FA of 18 Dec. 2015 on the Freezing and the Restitution of Illicit Assets held by Foreign Politically Exposed Persons, in force since 1 July 2016 (AS 2016 1803; BBl 2014 5265).
 [^84]: SR 196.1
 [^85]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^86]: SR 210
-[^87]: Inserted by Art. 58 Final Title Civil Code, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title Civil Code; BBl 1904 IV 1, 1907 VI 367).
+[^87]: Inserted by Art. 58 Final Title Civil Code, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title Civil Code; BBl 1904 IV 1; 1907 VI 367).
 [^88]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^89]: Repealed by No I of the FA of 16 Dec. 1994 (AS 1995 1227; BBl 1991 III 1).
-[^90]: Amended by Art. 58 Final Title Civil Code, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title Civil Code; BBl 1904 IV 1, 1907 VI 367).
+[^90]: Amended by Art. 58 Final Title Civil Code, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title Civil Code; BBl 1904 IV 1; 1907 VI 367).
 [^91]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^92]: Term pursuant to No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1). This amendment has been made throughout the text.
 [^93]: Term pursuant to No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1). This amendment has been made throughout the text.
@@ -4272,7 +4278,7 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^97]: SR 272
 [^98]: Inserted by No II 2 of the FA of 17 March 2023 (Improving Efficiency and Law Enforcement), in force since 1 Jan. 2025 (AS 2023 491; BBl 2020 2697).
 [^99]: Term pursuant to Annex No 4 des Civilian Service Act of 6 Oct. 1995, in force since 1 Oct. 1996 (AS 1996 1445; BBl 1994 III 1609). This amendment has been made throughout the text.
-[^100]: Amended by Art. 2 of the FA of 28 Sept. 1949, in force since 1 Feb. 1950 (AS 1950 57; BBl 1948 I 1218).
+[^100]: Amended by Art. 2 of the FA of 28 Sept. 1949, in force since 1 Feb. 1950 (AS 1950 I 57; BBl 1948 I 1218).
 [^101]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^102]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^103]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4293,21 +4299,21 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^118]: Inserted by Art. 2 of the FA of 28 Sept. 1949 (AS 1950 I 57; BBl 1948 I 1218). Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^119]: Amended by Annex No 16 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^120]: Amended by Art. 2 of the FA of 28 Sept. 1949, in force since 1 Feb. 1950 (AS 1950 I 57; BBl 1948 I 1218).
-[^121]: Amended by Art. 58 Final Title Civil Code, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title Civil Code; BBl 1904 IV 1, 1907 VI 367).
+[^121]: Amended by Art. 58 Final Title Civil Code, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title Civil Code; BBl 1904 IV 1; 1907 VI 367).
 [^122]: Amended by Annex No 12 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 [^123]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^124]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^125]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^126]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^127]: Inserted by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1, 1907 VI 367).
+[^127]: Inserted by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1; 1907 VI 367).
 [^128]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^129]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^130]: Repealed by No I of the FA of 16 Dec. 1994, with effect from 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^131]: Amended by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1, 1907 VI 367).
-[^132]: Originally No Vbis. Inserted by Art. 15 no 3 Final and Transitional Provisions to Titles XXIV-XXXIII CO (AS 53 185; BBl 1928 I 205, 1932 I 217). Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^133]: Originally Art.68bis. Inserted by Art. 15 no 3 Final and Transitional Provisions to Titles XXIV-XXXIII CO (AS 53 185; BBl 1928 I 205, 1932 I 217). Amended by no II 3 of the FA of 5 Oct. 1984 on the Amendment of the Civil Code, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^131]: Amended by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1; 1907 VI 367).
+[^132]: Originally No Vbis. Inserted by Art. 15 No 3 Final and Transitional Provisions to Titles XXIV–XXXIII CO (AS 53 185; BBl 1928 I 205; 1932 I 217). Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^133]: Originally Art.68bis. Inserted by Art. 15 No 3 Final and Transitional Provisions to Titles XXIV–XXXIII CO (AS 53 185; BBl 1928 I 205, 1932 I 217). Amended by No II 3 of the FA of 5 Oct. 1984 on the Amendment of the Civil Code, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 [^134]: Repealed by No I of the FA of 16 Dec. 1994, with effect from 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^135]: Inserted by no II 3 of the FA of 5 Oct. 1984 on the Amendment of the Civil Code, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^135]: Inserted by No II 3 of the FA of 5 Oct. 1984 on the Amendment of the Civil Code, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 [^136]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^137]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^138]: Amended by Annex No 12 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
@@ -4317,7 +4323,7 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^142]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^143]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^144]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^145]: Amended by No I of the FA of 16. Dez. 2016, in force since 1 Jan. 2019 (AS 2018 4583; BBl 2015 3209 5785).
+[^145]: Amended by No I of the FA of 16 Dec. 2016, in force since 1 Jan. 2019 (AS 2018 4583; BBl 2015 3209 5785).
 [^146]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^147]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^148]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4336,19 +4342,19 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^161]: Inserted by Annex No 3 of the FA of 17 June 2005 on Illegal Employment, in force since 1 Jan. 2008 (AS 2007 359; BBl 2002 3605).
 [^162]: SR 822.41
 [^163]: Inserted by Annex No 2 of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^164]: Amended by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^164]: Amended by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^165]: SR 291
-[^166]: Amended by Art. 3 no 2 of the FedD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^166]: Amended by Art. 3 No 2 of the FedD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
 [^167]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^168]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^169]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^170]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^171]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^172]: Amended by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^172]: Amended by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^173]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^174]: Amended by No I of the FA of 16 Dec. 2016, in force since 1 Jan. 2019 (AS 2018 4583; BBl 2015 3209 5785).
-[^175]: Repealed by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^176]: Amended by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^175]: Repealed by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^176]: Amended by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^177]: SR 220
 [^178]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^179]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4360,7 +4366,7 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^185]: SR 311.0
 [^186]: AS 2005 79
 [^187]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^188]: Inserted by no IV of the FA of 4 Oct. 2002 (Article on Animals), in force since 1 April 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^188]: Inserted by No IV of the FA of 4 Oct. 2002 (Article on Animals), in force since 1 April 2003 (AS 2003 463; BBl 2002 4164 5806).
 [^189]: Amended by Art. 3 of the FA of 28 Sept. 1949, in force since 1 Feb. 1950 (AS 1950 I 57; BBl 1948 I 1218).
 [^190]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^191]: Amended by Art. 3 of the FA of 28 Sept. 1949, in force since 1 Feb. 1950 (AS 1950 I 57; BBl 1948 I 1218).
@@ -4373,9 +4379,9 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^198]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^199]: SR 831.10
 [^200]: SR 831.20
-[^201]: [AS 1965 537, 1971 32, 1972 2483 no III, 1974 1589 no II, 1978 391 no II 2, 1985 2017, 1986 699, 1996 2466 Annex No 4, 1997 2952, 2000 2687, 2002 701 No I 6 3371 Annex No 9 3453, 2003 3837 Annex No 4, 2006 979 Art. 2 No 8. AS 2007 6055 Art. 35]. Today: in accordance with Art. 20 of the FA of 6 Oct. 2006 (SR 831.30).
+[^201]: [AS 1965 537; 1971 32; 1972 2483 No III; 1974 1589 No II; 1978 391 No II 2; 1985 2017; 1986 699; 1996 2466 Annex No 4; 1997 2952; 2000 2687; 2002 701 No I 6 3371 Annex No 9 3453; 2003 3837 Annex No 4; 2006 979 Art. 2 No 8. AS 2007 6055 Art. 35]. Today: in accordance with Art. 20 of the FA of 6 Oct. 2006 (SR 831.30).
 [^202]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^203]: Inserted by Art. 3 of the FA of 28 Sept. 1949 (AS 1950 I 57; BBl 1948 I 1218). Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^203]: Inserted by Art. 3 of the FA of 28 Sept. 1949 (AS 1950 I 57; BBl 1948 I 1218). Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1
 [^204]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^205]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^206]: SR 221.229.1
@@ -4385,18 +4391,18 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^210]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^211]: Inserted by No III of the FA of 18 March 2022 (Enforcing the Obligation to Pay Premiums), in force since 1 July 2024 (AS 2023 678; BBl 2021 745, 1058).
 [^212]: Term pursuant to No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^213]: Amended by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1, 1907 VI 367).
+[^213]: Amended by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1; 1907 VI 367).
 [^214]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^215]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^216]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^217]: Inserted by No II 3 of the FA of 5 Oct. 1984 on the Amendment of the Civil Code (AS 1986 122; BBl 1979 II 1191). Last amended by Annex No 16 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^217]: Inserted by No II 3 of the FA of 5 Oct. 1984 on the Amendment of the Civil Code (AS 1986 122 153 Art. 1; BBl 1979 II 1191). Last amended by Annex No 16 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^218]: SR 311.0
 [^219]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^220]: Inserted by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1, 1907 VI 367).
+[^220]: Inserted by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1; 1907 VI 367).
 [^221]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^222]: Amended by No I of the FA of 3 April 1924, in force since 1 Jan. 1925 (AS 40 391; BBl 1921 I 507).
 [^223]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^224]: Amended by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1, 1907 VI 367).
+[^224]: Amended by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1; 1907 VI 367).
 [^225]: Term pursuant to No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1). This amendment has been made throughout the text.
 [^226]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^227]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4405,7 +4411,7 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^230]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^231]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^232]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^233]: Second sentence repealed by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^233]: Second sentence repealed by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^234]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^235]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^236]: Amended by Annex No 16 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
@@ -4449,9 +4455,9 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^274]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^275]: Amended by No I 3 of the FA of 12 Dec. 2014 on the Implementation of the 2012 Revised Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
 [^276]: SR 955.0
-[^277]: Amended by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1, 1907 VI 367).
+[^277]: Amended by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1; 1907 VI 367).
 [^278]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^279]: Amended by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1, 1907 VI 367).
+[^279]: Amended by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1; 1907 VI 367).
 [^280]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^281]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^282]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4460,7 +4466,7 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^285]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^286]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^287]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^288]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^288]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 11).
 [^289]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^290]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^291]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4470,9 +4476,9 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^295]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^296]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^297]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^298]: Repealed by No I of the FA of 16 Dec. 1994 (AS 1995 1227; BBl 1991 III 1).
+[^298]: Repealed by No I of the FA of 16 Dec. 1994, with effect from 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^299]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^300]: Amended by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1, 1907 VI 367).
+[^300]: Amended by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1; 1907 VI 367).
 [^301]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^302]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^303]: Amended by Annex No 16 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
@@ -4480,16 +4486,16 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^305]: SR 211.231
 [^306]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^307]: SR 210
-[^308]: Inserted by Art. 58 Final Title CC (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1, 1907 VI 367). Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^308]: Inserted by Art. 58 Final Title CC (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1; 1907 VI 367). Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^309]: Amended by Annex No 16 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^310]: SR 210
 [^311]: SR 211.231
 [^312]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^313]: Inserted by Annex No 16 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^314]: Inserted by Art. 58 Final Title CC (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1, 1907 VI 367). Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^314]: Inserted by Art. 58 Final Title CC (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1; 1907 VI 367). Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^315]: Originally para. 3.
 [^316]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^317]: Term pursuant to Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221). This amendment has been made throughout the text.
+[^317]: Term pursuant to Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221). This amendment has been made throughout the text.
 [^318]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^319]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^320]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4497,7 +4503,7 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^322]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^323]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^324]: SR 210
-[^325]: Amended by no II 4 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and Other Amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^325]: Amended by No II 4 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and Other Amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^326]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^327]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^328]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4525,14 +4531,14 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^350]: SR 272
 [^351]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^352]: Amended by No I of the FA of 19 March 2004 (Recording of Bankruptcy in the Land Register), in force since 1 Jan. 2005 (AS 2004 4033; BBl 2003 6501 6509).
-[^353]: Amended by Art. 15 para. 4 Final and Transitional Provisions to Titles XXIV-XXXIII CO, in force since 1 July 1937(AS 53 185; BBl 1928 I 205, 1932 I 217).
+[^353]: Amended by Art. 15 para. 4 Final and Transitional Provisions to Titles XXIV–XXXIII CO, in force since 1 July 1937(AS 53 185; BBl 1928 I 205; 1932 I 217).
 [^354]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^355]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^356]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^357]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^358]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^359]: SR 220
-[^360]: Amended by Art. 15 para. 6 Final and Transitional Provisions to Titles XXIV-XXXIII CO, in force since 1 July 1937(AS 53 185; BBl 1928 I 205, 1932 I 217).
+[^360]: Amended by Art. 15 para. 6 Final and Transitional Provisions to Titles XXIV–XXXIII CO, in force since 1 July 1937(AS 53 185; BBl 1928 I 205; 1932 I 217).
 [^361]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^362]: Amended by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^363]: SR 272
@@ -4550,7 +4556,7 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^375]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^376]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^377]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^378]: Amended by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1, 1907 VI 367).
+[^378]: Amended by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1; 1907 VI 367).
 [^379]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^380]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^381]: SR 220
@@ -4562,7 +4568,7 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^387]: Inserted by No I of the FA of 21 June 2013, in force since 1 Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^388]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^389]: SR 220
-[^390]: Repealed by Art. 13 of the FA of 28 Sept. 1949 (AS 1950 I 57; BBl 1948 I 1218).
+[^390]: Repealed by Art. 13 of the FA of 28 Sept. 1949, with effect from 1 Feb. 1950 (AS 1950 I 57; BBl 1948 I 1218).
 [^391]: Inserted by Art. 13 of the FA of 28 Sept. 1949, in force since 1 Feb. 1950 (AS 1950 I 57; BBl 1948 I 1218).
 [^392]: Originally para. 3.
 [^393]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4570,10 +4576,10 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^395]: SR 220
 [^396]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^397]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^398]: Amended by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1, 1907 VI 367).
-[^399]: Amended by No I of the FA of 18 June 2010, in force since 1 Dec. 2010 (AS 2010 4921; BBl 2009 7979 7989). See also the transitional provision at the end of the text.
-[^400]: Inserted by No I of the FA of 18 June 2010, in force since 1 Dec. 2010 (AS 2010 4921; BBl 2009 7979 7989). See also the transitional provision at the end of the text.
-[^401]: Inserted by No I of the FA of 18 June 2010, in force since 1 Dec. 2010 (AS 2010 4921; BBl 2009 7979 7989). See also the transitional provision at the end of the text.
+[^398]: Amended by Art. 58 Final Title CC, in force since 1 Jan. 1912 (AS 24 233 Art. 60 Final Title CC; BBl 1904 IV 1; 1907 VI 367).
+[^399]: Amended by No I of the FA of 18 June 2010, in force since 1 Dec. 2010 (AS 2010 4921; BBl 2009 7979, 7989). See also the transitional provision at the end of the text.
+[^400]: Inserted by No I of the FA of 18 June 2010, in force since 1 Dec. 2010 (AS 2010 4921; BBl 2009 7979, 7989). See also the transitional provision at the end of the text.
+[^401]: Inserted by No I of the FA of 18 June 2010, in force since 1 Dec. 2010 (AS 2010 4921; BBl 2009 7979, 7989). See also the transitional provision at the end of the text.
 [^402]: SR 832.20
 [^403]: Amended by Annex No 16 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^404]: SR 211.231
@@ -4582,7 +4588,7 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^407]: SR 831.20
 [^408]: SR 834.1
 [^409]: SR 837.0
-[^410]: Inserted by Art. 111 no 2 of the Value Added Tax Act of 12 June 2009 (AS 2009 5203; BBl 2008 6885). Repealed by No I of the FA of 21 June 2013, with effect from 1 Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^410]: Inserted by Art. 111 No 2 of the Value Added Tax Act of 12 June 2009 (AS 2009 5203; BBl 2008 6885). Repealed by No I of the FA of 21 June 2013, with effect from 1 Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^411]: Inserted by Annex No 2 of the FA of 18 March 2011 (Safeguarding of Deposits), in force since 1 Sept. 2011 (AS 2011 3919; BBl 2010 3993).
 [^412]: SR 952.0
 [^413]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4626,12 +4632,12 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^451]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^452]: Term pursuant to No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1). This amendment has been made throughout the text.
 [^453]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^454]: Repealed by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^454]: Repealed by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^455]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^456]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^457]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^458]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^459]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^459]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 11).
 [^460]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^461]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^462]: Amended by Art. 16 of the FA of 28 Sept. 1949, in force since 1 Feb. 1950 (AS 1950 I 57; BBl 1948 I 1218).
@@ -4642,22 +4648,22 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^467]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^468]: Repealed by No I of the FA of 16 Dec. 1994, with effect from 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^469]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^470]: Amended by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^471]: Amended by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^470]: Amended by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^471]: Amended by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^472]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^473]: Inserted by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^474]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^475]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^476]: Amended by Art. 3 no 2 of the FedD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^477]: Amended by Art. 3 no 2 of the FedD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^476]: Amended by Art. 3 No 2 of the FedD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^477]: Amended by Art. 3 No 2 of the FedD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
 [^478]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^479]: Inserted by Art. 3 no 2 of the FedD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^479]: Inserted by Art. 3 No 2 of the FedD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
 [^480]: SR 0.275.12
-[^481]: Amended by Art. 3 no 2 of the FedD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^481]: Amended by Art. 3 No 2 of the FedD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
 [^482]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^483]: Amended by Art. 3 no 2 of the FedD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^483]: Amended by Art. 3 No 2 of the FedD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
 [^484]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^485]: Amended by Art. 3 no 2 of the FedD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^485]: Amended by Art. 3 No 2 of the FedD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
 [^486]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^487]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^488]: Sentence in accordance with No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4672,8 +4678,8 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^497]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^498]: Repealed by No II Art. 3 of the FA of 15 Dec. 1989 on the Amendment of the Swiss Code of Obligations (Lease and Usufructuary Lease), with effect from 1 July 1990 (AS 1990 802, Final Provision to Title VIII and VIIIbis; BBl 1985 I 1389).
 [^499]: SR 220
-[^500]: Amended by No II Art. 3 of the FA of 15 Dec. 1989 on the Amendment of the Swiss Code of Obligations (Lease and Usufructuary Lease), in force since 1 July 1990 (AS 1990 802; BBl 1985 I 1389, Final Provision to Title VIII and VIIIbis).
-[^501]: Version of the third sentence pursuant to Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^500]: Revised by No II Art. 3 of the FA of 15 Dec. 1989 on the Amendment of the Swiss Code of Obligations (Lease and Usufructuary Lease), in force since 1 July 1990 (AS 1990 802; BBl 1985 I 1389; Final Provision to Title VIII and VIIIbis).
+[^501]: Version of the third sentence pursuant to Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^502]: Inserted by Art. 3 of the FedD of 20 Dec. 2006 on the Adoption and Implementation of the Hague Convention on the Law applicable to Trusts and on their Recognition, in force since 1 July 2007 (AS 2007 2849; BBl 2006 551).
 [^503]: SR 291
 [^504]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4696,7 +4702,7 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^521]: Inserted by No I of the FA of 16 Dec. 1994 (AS 1995 1227; BBl 1991 III 1). Amended by No I of the FA of 21 June 2013, in force since 1 Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^522]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^523]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^524]: Amended by no III of the FA of 15 June 2018 (Revision of the Statute of Limitations), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^524]: Amended by No III of the FA of 15 June 2018 (Revision of the Statute of Limitations), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
 [^525]: SR 291
 [^526]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^527]: Amended by No I of the FA of 21 June 2013, in force since 1 Jan. 2014 (AS 2013 4111; BBl 2010 6455).
@@ -4750,19 +4756,19 @@ Composition moratoriums granted before the Amendment of 19 June 2020 came into f
 [^575]: Amended by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^576]: SR 272
 [^577]: Amended by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^578]: Amended by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^578]: Amended by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^579]: SR 210
-[^580]: Second sentence amended by Annex 1 no II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^580]: Second sentence amended by Annex 1 No II 17 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^581]: Repealed by No I of the FA of 21 June 2013, with effect from 1 Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^582]: Numbering in accordance with No V of the FA of 3 April 1924, in force since 1 Jan. 1925 (AS 40 391; BBl 1921 I 507).
 [^583]: Amended by No I of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^584]: [BS 1 173; AS 1962 789 Art. 11 para. 3 AS 1978 688 Art. 89 let. b]
 [^585]: AS 1995 1227; BBl 1991 III 1
 [^586]: SR 210
-[^587]: AS 2000 2531; BBl 1999 9126 9547
-[^588]: AS 2004 4031; BBl 2003 6369 6377
+[^587]: AS 2000 2531; BBl 1999 9126, 9547
+[^588]: AS 2004 4031; BBl 2003 6369, 6377
 [^589]: Corrected by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; SR 171.10 ).
 [^590]: AS 2006 1205; BBl 2001 4202
-[^591]: AS 2010 4921; BBl 2009 7979 7989
+[^591]: AS 2010 4921; BBl 2009 7979, 7989
 [^592]: AS 2013 4111; BBl 2010 6455
 [^593]: AS 2020 4005; 2022 109; BBl 2017 399
