@@ -4,8 +4,8 @@ sr: "412.101.220.95"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/823"
 title: "Verordnung des SBFIvom 14. November 2008 über die berufliche Grundbildung Agrarpraktikerin/Agrarpraktiker mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/823/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2008-823-20190101-de-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/823/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2008-823-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<sup>[^1]</sup> <br>über die berufliche Grundbildung <br>Agrarpraktikerin/Agrarpraktiker <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 14. November 2008 (Stand am 1. Januar 2019)
+vom 14. November 2008 (Stand am 1. Januar 2026)
 
 | 15008 | Agrarpraktikerin EBA/Agrarpraktiker EBA Agropraticienne AFP/Agropraticien AFP Addetta alle attività agricole CFP/ Addetto alle attività agricole CFP |
 |---|---|
@@ -179,7 +179,7 @@ Dem Bildungsplan angefügt sind:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^8].
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
@@ -199,7 +199,7 @@ In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
 - a. eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner 100 Prozent beschäftigt wird; oder
 - b. zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
 
-<sup>2</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.[^8]
+<sup>2</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.[^9]
 
 <sup>3</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von 2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
 
@@ -207,15 +207,15 @@ In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentation[^9]
+# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentation[^10]
 
-###### Art. 14[^10] Lerndokumentation
+###### Art. 14[^11] Lerndokumentation
 
 <sup>1</sup> Die lernende Person führt während der Bildung in beruflicher Praxis eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit den zu erwerbenden Handlungskompetenzen festhält.
 
 <sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation mindestens einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
 
-###### Art. 14a[^11] Bildungsbericht
+###### Art. 14a[^12] Bildungsbericht
 
 <sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
@@ -251,9 +251,9 @@ Zum Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung erw
 
 In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
 
-- a.[^12] Praktische Arbeit im Umfang von 3,5 Stunden. Die lernende Person muss im Rahmen einer vorgegebenen Arbeit oder in gestellten Situationen zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
+- a.[^13] Praktische Arbeit im Umfang von 3,5 Stunden. Die lernende Person muss im Rahmen einer vorgegebenen Arbeit oder in gestellten Situationen zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse im Umfang von 2 Stunden. Die lernende Person wird schriftlich und mündlich befragt. Die mündliche Prüfung dauert höchstens 1 Stunde.
-- c. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^13] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 9. April 2025[^14] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^15].
 
 ###### Art. 18 Bestehen, Notenberechnung, Notengewichtung
 
@@ -266,7 +266,7 @@ Die Abschlussprüfung ist bestanden, wenn:
 
 <sup>2</sup> Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote.
 
-<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der vier Semesterzeugnisnoten des berufskundlichen Unterrichts.[^14]
+<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der vier Semesterzeugnisnoten des berufskundlichen Unterrichts.[^16]
 
 <sup>4</sup>
 
@@ -311,7 +311,7 @@ Im Notenausweis werden aufgeführt:
 - b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 21 Absatz 1, die Erfahrungsnote;
 - c. die Fachrichtung.
 
-# 10. Abschnitt: Qualitätsentwicklung und Organisation[^15]
+# 10. Abschnitt: Qualitätsentwicklung und Organisation[^17]
 
 ###### Art. 22
 
@@ -325,7 +325,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für das Beru
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^16]. Sie konstituiert sich selbst.
+<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^18]. Sie konstituiert sich selbst.
 
 <sup>4</sup>
 
@@ -335,7 +335,7 @@ Die Kommission hat folgende Aufgaben:
 - b. Sie ersucht die zuständige Organisation der Arbeitswelt, dem SBFI Änderungen der Verordnung zu beantragen, sofern die beobachteten Entwicklungen eine Änderung der Verordnung erfordern.
 - c. Sie stellt der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans, sofern die beobachteten Entwicklungen eine Anpassung des Bildungsplans erfordern.
 - d. Sie nimmt Stellung zu den Instrumenten für die Validierung von Bildungsleistungen.
-- e. Sie nimmt Stellung zu Instrumenten zur Förderung der Qualität der beruflichen Grundbildung, insbesondere zu den Ausführungsbestimmungen über die Qualifikationsverfahren.[^17]
+- e. Sie nimmt Stellung zu Instrumenten zur Förderung der Qualität der beruflichen Grundbildung, insbesondere zu den Ausführungsbestimmungen über die Qualifikationsverfahren.[^19]
 
 # 11. Abschnitt: Schlussbestimmungen
 
@@ -349,7 +349,7 @@ Die Kommission hat folgende Aufgaben:
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–21) treten am 1. Januar 2011 in Kraft.
 
-###### Art. 24a[^18] Übergangsbestimmung zur Änderung vom 6. Dezember 2016
+###### Art. 24a[^20] Übergangsbestimmung zur Änderung vom 6. Dezember 2016
 
 <sup>1</sup> Lernende, die ihre Bildung vor dem 1. März 2017 begonnen haben und die Lehrabschlussprüfung bis zum 31. Dezember 2020 wiederholen, können verlangen, nach bisherigem Recht beurteilt zu werden.
 
@@ -362,14 +362,16 @@ Die Kommission hat folgende Aufgaben:
 [^5]: Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 9).
 [^6]: Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 9).
 [^7]: SR 412.101.241
-[^8]: Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 9).
+[^8]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
 [^9]: Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 9).
 [^10]: Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 9).
-[^11]: Eingefügt durch Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 9).
-[^12]: Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1.März 2017 (AS 2017 9).
-[^13]: SR 412.101.241
-[^14]: Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 9).
-[^15]: Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 9).
-[^16]: SR 172.31
+[^11]: Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 9).
+[^12]: Eingefügt durch Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 9).
+[^13]: Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1.März 2017 (AS 2017 9).
+[^14]: SR 412.101.241
+[^15]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^16]: Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 9).
 [^17]: Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 9).
-[^18]: Eingefügt durch Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 9 649).
+[^18]: SR 172.31
+[^19]: Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 9).
+[^20]: Eingefügt durch Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 9 649).
