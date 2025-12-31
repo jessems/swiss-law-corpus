@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.111"
 title: "Ordonnance sur le personnel de l'Etat"
 lang: "fr"
-version: "2025-11-01"
-source: "https://www.lexfind.ch/tolv/256206/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258159/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9388"
 format: "pdf"
 ---
@@ -1156,21 +1156,31 @@ le Service des ressources humaines.
 
 173.111
 
-Maladie grave
-d'un membre de
-la famille
+Prise en charge
+d’un proche
 
-Art. 78 1 En cas de maladie grave d'un membre de sa famille (père et mère,
-conjoint, partenaire enregistré, personne vivant maritalement ou enfant),
-l'employé peut bénéficier d'un congé de trois jours au maximum par cas et de
-cinq jours par année. La présentation d'un certificat médical peut être exigée.
-2 Les absences supplémentaires, dépassant les limites fixées à l'alinéa 1, sont
+Art. 7844) 1 L’employé peut bénéficier d’un congé payé pour la prise en
+charge d’un proche atteint dans sa santé. Par proche, on entend les parents
+en ligne ascendante ou descendante, les frères et sœurs, le conjoint, les
+beaux-parents, les enfants d’un autre lit et le partenaire faisant ménage
+commun avec l’employé.
+2
 
-à compenser ou à imputer sur les vacances.
-3 Dans des cas de rigueur, sur requête, le département auquel est rattaché le
+Le congé est limité au temps nécessaire à la prise en charge, mais au
+maximum à 3 jours par cas et à 10 jours par année civile au total.
+3
 
-Service des ressources humaines peut octroyer des congés particuliers,
-après avoir requis le préavis du département dont relève l'intéressé.
+En cas de besoin, le Service des ressources humaines, le Service de
+l'enseignement ou le Service de la formation postobligatoire peut requérir la
+présentation d'un certificat médical ou d’un autre moyen de preuve.
+4
+
+Pendant une période de vacances ou de congés compensés (ponts),
+l’employé n’a pas droit à un congé pour la prise en charge d’un proche.
+5 Les absences dépassant les limites fixées à l’alinéa 2 sont à compenser sur
+
+les soldes d’heures et de vacances ou doivent être prises en tant que congés
+non payés.
 Absences pour
 cause de service
 de défense
@@ -1200,6 +1210,11 @@ en rapport avec le service de défense contre l'incendie et de secours.
 additionné, le cas échéant, au travail accompli durant la journée, ne peut
 excéder la durée de travail quotidienne de l'intéressé, au prorata de son taux
 d'occupation.
+
+21
+
+173.111
+
 5 En cas d'intervention entre 23 heures et 6 heures précédant une journée de
 
 travail, l'employé peut compenser immédiatement les heures effectuées, par
@@ -1207,92 +1222,118 @@ un congé durant la matinée ou la journée suivant l'intervention. Il lui incom
 de présenter au chef de son unité administrative une attestation de son
 responsable du service de défense contre l'incendie et de secours, précisant
 la durée de l'intervention.
-
-21
-
-173.111
-
-Absences pour
-l'exercice d'une
+Exercice d’une
 activité sportive
 ou artistique de
 haut niveau
 
-Art. 80 1 Les athlètes ou artistes participant à des compétitions ou à des
-concours importants de niveau national ou international comportant une
-évidente valeur représentative pour la République et Canton du Jura peuvent
-bénéficier de congés pour leur participation à ces événements, ainsi qu'aux
-entraînements ou répétitions préalables nécessaires.
-2 Le Gouvernement décide, de cas en cas, de la durée des congés et des
+Art. 8044) 1 Les sportifs, qui bénéficient au minimum d’une carte Swiss
+Olympic Talent National et qui sont sélectionnés pour participer à des
+compétitions de niveau international, peuvent bénéficier d’un congé payé
+d’une durée maximale de 5 jours ouvrables par année civile pour leur
+participation à ces événements, ainsi qu’aux entraînements préalables
+nécessaires.
+2
 
-modalités dont ils sont assortis, sur proposition du Service des ressources
-humaines. Pour les enseignants, le préavis du Service de l'enseignement ou
-du Service de la formation postobligatoire, selon le degré où ils enseignent,
-est requis.23)
-3
+Les artistes, qui participent à des représentations ou à des concours
+importants de niveau international comportant une évidente valeur
+représentative pour la République et Canton du Jura, peuvent bénéficier d’un
+congé payé d’une durée maximale de 5 jours ouvrables par année civile pour
+leur participation à ces événements, ainsi qu'aux répétitions préalables
+nécessaires.
+3 Le Service des ressources humaines, le Service de l'enseignement ou le
 
-En règle générale, la moitié du congé est considérée comme temps de
-travail; l'autre moitié est prélevée sur les vacances ou non payée.
-Activités
-Jeunesse et
-Sport (J+S)
-
-Art. 81 1 Les employés qui participent en tant qu'élèves à un cours J+S
-peuvent bénéficier d'un congé payé d'une durée maximale de cinq jours
-ouvrables par année civile.
-2 Les employés qui assument une fonction de chef de cours/de camp J+S, de
-
-chef technique J+S, d'expert J+S, de moniteur J+S ou de coach J+S ne
-peuvent prétendre au congé, au sens de l'alinéa 1, que s'ils sont au bénéfice
-d'une formation J+S reconnue correspondant à l'activité sportive concernée et
-que l'activité considérée est directement consacrée à des institutions de l'Etat
-ou proches de ce dernier (notamment les écoles publiques, l'Institut SaintGermain, la Fondation Pérène).
-3 Les employés qui assument la fonction de cuisinier lors d'un cours ou d'un
-
-camp J+S peuvent bénéficier d'un congé payé d'une durée maximale de cinq
-jours ouvrables par année civile.
+Service de la formation postobligatoire rend les décisions nécessaires après
+avoir obtenu un préavis de l’Office des sports ou de l’Office de la culture selon
+le type d’activité concerné.
 4
 
-Les prestations de la Caisse de compensation auxquelles ces activités
-donnent droit sont acquises à la République et Canton du Jura.
-5 Le département auquel est rattaché l'employé concerné fixe, en accord avec
+Les absences dépassant les limites fixées aux alinéas 1 et 2 sont à
+compenser sur les soldes d’heures et de vacances ou doivent être prises en
+tant que congés non payés.
+Participation
+a) à des activités
+Jeunesse et
+Sport (J+S) et
+Jeunesse et
+Musique (J+M)
 
-le Service des ressources humaines, les modalités auxquelles sont soumis
-ces congés.
-Activités
-sportives et
-culturelles
+Art. 8144) 1 Les employés qui participent en tant qu’élèves à un cours de base
+ou à une formation continue J+S ou J+M peuvent bénéficier d’un congé payé
+d’une durée maximale de 5 jours ouvrables par année civile.
+Les employés en possession d’une reconnaissance J+S ou J+M
+correspondant à l’activité concernée peuvent bénéficier d’un congé payé
+d’une durée maximale de 5 jours ouvrables par année civile pour dispenser
+un cours ou participer à un camp consacré à des écoles publiques
+jurassiennes ou à des institutions au bénéfice d’un contrat de prestations avec
+l’Etat.
+2
 
-Art. 82 1 Les employés, hormis les employés de l'Office des sports, qui
-participent à titre de moniteurs ou de personnes d'encadrement pour des
-activités soutenues par cet office, peuvent bénéficier d'un congé payé d'une
-durée maximale de cinq jours ouvrables par année civile.
+Au cours d’une année civile, un employé ne peut pas bénéficier
+cumulativement de congés au sens des alinéas 1 et 2.
+3
 
 22
 
 173.111
 
-2 Les employés, hormis les employés de l'Office de la culture, qui participent à
+4 Les allocations pour perte de gain ou les indemnités perçues sont acquises
 
-titre de moniteurs ou de personnes d'encadrement pour des activités
-soutenues par cet office, peuvent bénéficier d'un congé payé d'une durée
-maximale de cinq jours ouvrables par année civile.
-Congé pour les
-activités de
-jeunesse
+à l’Etat.
+5 Le Service des ressources humaines, le Service de l’enseignement ou le
 
-Art. 83 1 Pour les activités liées au congé de jeunesse tel que défini à l'article
-329e du Code des obligations, les employés âgés de moins de 30 ans
-peuvent bénéficier d'un congé payé d'une durée maximale de cinq jours
+Service de la formation postobligatoire rend les décisions nécessaires.
+b) à des activités
+sportives et
+culturelles
+
+Art. 8244) 1 Les employés, qui participent à titre de moniteurs pour des
+activités organisées par l'Office des sports (hormis les employés de cet office)
+ou pour des activités scolaires sous forme de camps annoncés à J+S,
+peuvent bénéficier d'un congé payé d'une durée maximale de 5 jours
 ouvrables par année civile.
 2
 
-Les employés qui participent à un cours de formation ou de
-perfectionnement ou qui assument une fonction de direction, d'encadrement
-ou de conseil, peuvent prétendre au congé au sens de l'alinéa 1, s'ils ont
-moins de 30 ans et si le congé jeunesse consiste en une manifestation avec
-enfants ou adolescents, en un camp de jeunesse, ou en un cours de
-formation ou de perfectionnement.
+Les employés, qui participent à titre de moniteurs pour des activités
+soutenues financièrement et reconnues d’importance cantonale par l’Office de
+la culture, peuvent bénéficier d'un congé payé d'une durée maximale de
+5 jours ouvrables par année civile.
+3 Le Service des ressources humaines, le Service de l'enseignement ou
+
+le
+
+Service de la formation postobligatoire rend les décisions nécessaires.
+c) à des activités
+de jeunesse
+
+Art. 8344) 1 Les employés âgés de moins de 30 ans qui se livrent
+bénévolement à des activités de jeunesse extra-scolaires pour le compte
+d’une organisation du domaine culturel ou social, en y exerçant des fonctions
+de direction, d’encadrement ou de conseil ou qui suivent la formation et la
+formation continue nécessaires à l’exercice de ces activités, peuvent
+bénéficier d'un congé payé d'une durée maximale de 5 jours ouvrables par
+année civile.
+Un congé au sens de l’alinéa 1 entre en ligne de compte uniquement
+lorsqu’il concerne des activités destinées à des enfants ou des adolescents,
+ainsi que des cours de formation ou de perfectionnement en vue de participer
+à de telles activités.
+2
+
+3 Le Service des ressources humaines, le Service de l’enseignement ou
+
+le
+
+Service de la formation postobligatoire rend les décisions nécessaires.
+Interdiction du
+cumul
+
+Art. 83a45) Au cours d’une année civile, un employé ne peut pas bénéficier
+cumulativement de congés au sens des articles 81, 82 et 83.
+
+23
+
+173.111
+
 SECTION 9 : Occupations accessoires
 Occupations
 accessoires
@@ -1317,19 +1358,15 @@ Gouvernement pour décision.
 Le Gouvernement invite, sous peine de résiliation du contrat de travail,
 l’employé à cesser une activité accessoire incompatible avec l'exercice de sa
 fonction ou qui porte préjudice à l'image du service public.
-
-23
-
-173.111
-
 Cours et fonction
 d'expert
 
 Art. 85 1 L’employé qui entend dispenser des cours, fonctionner comme
 expert ou faire partie de commissions régionales ou fédérales requiert
-l'autorisation nécessaire auprès du Service des ressources humaines. Ce
-dernier délivre l'autorisation sur la base du préavis du supérieur hiérarchique
-de l'intéressé.
+l'autorisation nécessaire auprès du Service des ressources humaines, du
+Service de l'enseignement ou du Service de la formation postobligatoire. Ces
+derniers délivrent l'autorisation sur la base du préavis du supérieur
+hiérarchique de l'intéressé.44)
 2 Lorsqu'il est désigné par l’autorité pour assurer une telle tâche, l'employé est
 
 dispensé de toute autorisation.
@@ -1341,6 +1378,11 @@ par des heures variables ou valorisées ou par des vacances.
 
 la rémunération perçue à l'Etat. Dans le cas contraire, la rémunération est
 acquise à l'employé.
+
+24
+
+173.111
+
 SECTION 10 : Entretien de développement et d'évaluation
 Entretien de
 développement
@@ -1375,11 +1417,6 @@ enseignants
 
 Art. 87 1 Les personnes désignées par le Département de la Formation, de la
 Culture et des Sports organisent l'entretien de développement et d’évaluation.
-
-24
-
-173.111
-
 2 Les documents établis lors de l'entretien de développement et d'évaluation
 
 par les intéressés sont signés et remis à chacun des participants.
@@ -1399,6 +1436,10 @@ Service de la formation postobligatoire pour leurs enseignants respectifs23) :
 a) de la date des entretiens effectués;
 b) le cas échéant, des mesures de formation ou d’accompagnement
 décidées;
+
+25
+
+173.111
 c) le cas échéant, des divergences d'appréciation;
 d) le cas échéant, des descriptions de poste modifiées.
 c) Pour les
@@ -1430,11 +1471,6 @@ b) le cas échéant, des mesures de formation ou d’accompagnement
 décidées;
 c) le cas échéant, des divergences d'appréciation;
 d) le cas échéant, des descriptions de poste modifiées.
-
-25
-
-173.111
-
 SECTION 11 : Obligation de résidence, logement de service et port de
 l'uniforme
 Résidence,
@@ -1456,10 +1492,14 @@ Art. 90
 Sur proposition du Service des ressources humaines, le
 Gouvernement fixe la participation des employés au financement de
 l’assurance pour perte de gain, pour l'année civile à venir.
+
+26
+
+173.111
+
 SECTION 2 : 35)
 Art. 91 à 9535)
 SECTION 3 : Vacances
-
 Vacances pour le Art. 96 1 Les employés de l'administration cantonale et les magistrats ont
 personnel de
 droit à 20 jours ouvrables de vacances par an.
@@ -1481,9 +1521,6 @@ vacances
 Art. 97 Les vacances sont fixées en principe au début de l'année d'entente
 entre le supérieur hiérarchique et l'intéressé, de telle sorte que le bon
 fonctionnement du service soit assuré.
-26
-
-173.111
 
 c) Modalités,
 fractionnement
@@ -1498,23 +1535,37 @@ d) Réduction du
 droit aux
 vacances
 
-Art. 99 1 Le droit aux vacances est réduit lorsque la durée totale des
-absences imputables à une maladie, à un accident, à un congé non payé et à
-un service militaire non obligatoire dépasse trois mois. Les maladies et
-accidents professionnels, ainsi que les congés de maternité, d'allaitement, de
-paternité et d'adoption ne sont pas pris en compte.
-2 La réduction du droit aux vacances est proportionnelle à la durée totale des
+Art. 9944) 1 Le droit aux vacances est réduit lorsque la durée totale des
+absences imputables à une maladie, à un accident et à un service militaire
+non obligatoire de l’employé dépasse 60 jours par année civile,
+respectivement 90 jours lorsqu’une employée est empêchée de travailler en
+raison d’une grossesse. Les absences pour ces motifs sont cumulées au
+cours de la période.
+2 Les maladies professionnelles et accidents professionnels ne sont pas pris
 
-absences excédant trois mois.
-3 Si la réduction du droit aux vacances ne peut plus être opérée sur l'année en
+en compte.
 
-cours, elle est reportée sur l'année suivante.
-4
+27
+
+173.111
+
+3 La réduction du droit aux vacances est proportionnelle à la durée totale des
+
+absences excédant 60 jours, respectivement 90 jours. Elle est opérée au
+prorata du taux d’incapacité.
+4 Si la réduction du droit aux vacances ne peut plus être opérée sur l’année en
+
+cours, elle est reportée sur l’année suivante.
+5
 
 Le Gouvernement peut, sur proposition du Service des ressources
-humaines, réduire le droit aux vacances dès le premier jour d'absence lorsque
-celle-ci résulte d'une faute intentionnelle ou d'une négligence grave de
-l’employé.
+humaines, du Service de l’enseignement ou du Service de la formation
+postobligatoire, réduire le droit aux vacances dès le premier jour d’absence
+lorsque celle-ci résulte d’une faute intentionnelle ou d’une négligence grave
+de l’employé.
+6 En cas de congé non payé de plus de 30 jours, le droit aux vacances est
+
+réduit au prorata de la durée de l’absence, dès le premier jour d’absence.
 e) Echéance
 
 Art. 100 Les vacances non prises le 31 décembre de l'année suivante sont
@@ -1542,11 +1593,11 @@ conformément à un échéancier annuel.23)
 3 La participation aux séances relatives à l'organisation de la rentrée scolaire
 
 est requise uniquement sur le lieu d'enseignement principal.
-27
+4 Les cas de rigueur demeurent réservés.
+
+28
 
 173.111
-
-4 Les cas de rigueur demeurent réservés.
 
 SECTION 4 : Congés
 Congés
@@ -1558,42 +1609,59 @@ d'absences autorisées sur demande qui ont pour but de lui permettre de
 satisfaire à des obligations non professionnelles.
 2 L'intéressé a droit à un congé à l'occasion des événements suivants :
 
-a) pour son propre mariage ou l'enregistrement de son partenariat, 3 jours;
-b) en cas de naissance d'un enfant, pour le personnel masculin, 2 jours;
-c) en cas de décès du conjoint, du partenaire enregistré, du concubin, d'un
-enfant, de l'enfant de son concubin, 5 jours;
+a)44) pour son mariage, 3 jours;
+b)44) en cas de naissance d'un enfant, pour l’autre parent au sens de
+l’article 105, 2 jours;
+c) en cas de décès du conjoint, du partenaire enregistré, du concubin,
+d'un enfant, de l'enfant de son concubin, 5 jours;
 d) en cas de décès des parents, des frères et sœurs, 3 jours;
 e) en cas de décès des grands-parents, des beaux-parents, des beauxfrères, des belles-sœurs, 1 jour;
-f) pour son déménagement, au maximum 3 jours par année, fixé par le
-Service des ressources humaines.
+f)44) pour son déménagement, 2 jours par année civile.
 3
 
 L'intéressé qui entend bénéficier d'un congé en informe sans délai son
 supérieur hiérarchique.
-4 Pour des motifs justifiés, le Service des ressources humaines peut accorder
+4 Pour des motifs justifiés, le Service des ressources humaines, le Service de
 
-des congés de durée supérieure ou des congés pour d'autres raisons. Il
-requiert le préavis du supérieur hiérarchique et, pour les enseignants, du
-Service de l'enseignement ou du Service de la formation postobligatoire,
-selon le degré d'enseignement concerné.23)
-5 …15)
+l'enseignement ou le Service de la formation postobligatoire peut accorder
+des congés de durée supérieure ou des congés pour d’autres raisons. Le
+préavis du supérieur hiérarchique est requis.23)44)
+5
 
+Pendant une période de vacances ou de congés compensés (ponts),
+l’employé n’a pas droit à un congé pour un événement au sens de
+l’alinéa 2.45)
+6 Le congé ne peut être pris que lors de l’événement qui le justifie et les jours
+
+qui suivent.45)
 Congé de
 maternité
 
-Art. 103 1 En cas de maternité, un congé d'une durée de 16 semaines est
-accordé à l'employée, dont 14 semaines au moins doivent être prises après
-l'accouchement.
+Art. 103 1 En cas de maternité, un congé payé d’une durée de 16 semaines
+est accordé à l’employée, dont 14 semaines au moins doivent être prises
+après l’accouchement.44)
 2 En cas de naissance multiple, le congé de maternité est de 20 semaines.
-3
 
-Le congé est payé, au prorata du taux d'occupation. Les indemnités de
-l'assurance pour perte de gain sont acquises à l'Etat.
-
-28
+29
 
 173.111
 
+L’employée pour laquelle la durée du versement des allocations est
+prolongée en application de l’article 16c, alinéa 3, de la loi fédérale sur les
+allocations pour perte de gain46) voit son congé maternité au sens des
+alinéas 1 et 2 prolongé d’une durée identique.44)
+3
+
+Congé en cas de
+décès de l’autre
+parent
+
+Art. 103a45) 1 En cas de décès de l’autre parent au sens de l’article 105
+durant les 6 mois qui suivent la naissance de l’enfant, la mère a droit à
+2 semaines de congé payé supplémentaires.
+2 Le délai-cadre et l’extinction du droit prévus à l’article 16cbis de la loi fédérale
+
+sur les allocations pour perte de gain46) s’appliquent par analogie.
 Congé
 d'allaitement
 
@@ -1601,51 +1669,132 @@ Art. 104 1 L'employée qui allaite son enfant au terme du congé de maternité
 peut bénéficier d'un congé d'allaitement payé d'une durée de 4 semaines. Elle
 fournit au Service des ressources humaines un certificat médical attestant
 l'allaitement à la fin du congé de maternité.
-2 Dès la fin du congé d'allaitement, l'employée peut bénéficier d'une heure de
+2 Dès la fin du congé d'allaitement, l'employée peut bénéficier, au plus tard
 
-congé payé pour l'allaitement par jour complet de travail, au plus tard jusqu'à
-ce que l'enfant atteigne l'âge d'un an révolu. Un certificat médical attestant
-l'allaitement est fourni mensuellement au Service des ressources humaines.
-3 Le congé est payé au prorata du taux d'occupation.
+jusqu'à ce que l'enfant atteigne l'âge d'un an révolu, du temps nécessaire
+pour l’allaitement sous la forme d’un congé payé, dans les limites suivantes :
+a) pour le personnel administratif, 30 minutes par demi-journée de travail et
+une heure par journée complète de travail;
+b) pour le personnel enseignant, 30 minutes par demi-journée de travail
+comprenant au moins 4 périodes suivies et une heure par journée
+complète de travail.44)
+3
 
-Congé de
-paternité en cas
-de naissance ou
-d'adoption
+Le cumul des heures de travail effectuées et du temps consacré à
+l’allaitement ne peut dépasser l’horaire quotidien.44)
+4 Un certificat attestant l'allaitement est fourni mensuellement au Service des
 
-Art. 105 1 Un congé de paternité d'une durée équivalente à deux semaines
-de temps de travail est accordé aux employés lors de la naissance de leur
-enfant ou d'adoption au sens de l'article 106.
-2 En cas de naissance multiple, le congé est équivalent à trois semaines de
+ressources humaines, au Service de l'enseignement ou au Service de la
+formation postobligatoire.45)
+Congé de l’autre
+parent en cas de
+naissance
 
-temps de travail.
-3 Le congé est payé au prorata du taux d'occupation.
-4
-
-Le congé doit être pris en une seule fois, dans les 4 mois suivant la
-naissance ou l'adoption, d'entente avec le supérieur hiérarchique et en tenant
-compte des impératifs de l'unité administrative ou de l'établissement scolaire.
-En cas d'hospitalisation prolongée de l'enfant, le délai prend effet à compter
-du retour effectif de l'enfant au domicile de ses parents.
-Congé
-d'adoption
-
-Art. 106 1 En cas de placement en vue d'adoption d'un enfant âgé de moins
-de 16 ans révolus, l'employé peut bénéficier d'un congé de 16 semaines.
+Art. 10544) 1 Un congé payé d'une durée équivalente à 2 semaines de temps
+de travail est accordé à l’autre parent lors de la naissance de son enfant. Par
+autre parent, on entend l’autre parent légal au moment de la naissance de
+l’enfant ou celui qui le devient au cours des 6 mois qui suivent.
 2
 
-Si les deux parents sont des employés de l'Etat, un partage des 16
-semaines de congés est possible entre eux.
-3 Le congé est payé au prorata du taux d'occupation.
-4
+En cas de naissance multiple, le congé est équivalent à 3 semaines de
+temps de travail.
 
-L'adoption des enfants du conjoint, de même que l'adoption d'un enfant
-placé, ne donne pas droit à un congé d'adoption.
-
-29
+30
 
 173.111
 
+3 Il peut être pris sous forme de semaines ou de journées, d’entente avec le
+
+supérieur hiérarchique et en tenant compte des impératifs de l’unité
+administrative ou de l’établissement scolaire.
+4 Le délai-cadre, le début et l’extinction du droit prévus à l’article 16j de la loi
+
+fédérale sur les allocations pour perte de gain46) s’appliquent par analogie.
+5 Le délai-cadre est suspendu pendant un congé en cas de décès de la mère
+
+au sens de l’article 105a.
+6 Le
+
+congé accordé à l’autre parent ne peut être cumulé avec un congé
+d’adoption au sens de l’article 106.
+Congé de l'autre
+parent en cas de
+décès de la mère
+
+Art. 105a45) 1 En cas de décès de la mère durant les 14 semaines qui suivent
+la naissance de l’enfant, l’autre parent au sens de l’article 105 a droit à un
+congé payé de 16 semaines à prendre de manière ininterrompue.
+En cas d’hospitalisation du nouveau-né, l’autre parent au sens de
+l’article 105 a droit à un congé payé supplémentaire d’une durée équivalente
+à celle de l’hospitalisation mais de 8 semaines au plus. L’article 16c, alinéa 3,
+de la loi fédérale sur les allocations pour perte de gain 46) s’applique par
+analogie.
+2
+
+3 Le début et l’extinction du droit prévus à l’article 16k bis de la loi fédérale sur
+
+les allocations pour perte de gain46) s’appliquent par analogie.
+Congé
+d'adoption
+
+Art. 10644) 1 En cas de placement en vue d’adoption d’un enfant âgé de
+moins de 12 ans révolus, l’employé peut bénéficier d’un congé payé de
+16 semaines, à compter du jour d’accueil de l’enfant.
+2 Si les deux parents sont des employés de l’Etat, un seul congé d’adoption
+
+est octroyé. Un partage des 16 semaines de congé est possible entre eux.
+3 Le délai-cadre, le début et l’extinction du droit prévus par l’article 16u de la
+
+loi fédérale sur les allocations pour perte de gain46) s’appliquent par analogie.
+4 L’adoption d'un enfant du conjoint ou du partenaire au sens de l’article 264c,
+
+alinéa 1, du Code civil suisse (CC)47), de même que l’adoption d’un enfant
+placé dans une famille nourricière au sens de l’article 310, alinéa 1, CC, ne
+donnent pas droit à un congé d’adoption.
+
+31
+
+173.111
+
+Congé pour la
+prise en charge
+d’un enfant
+gravement atteint
+dans sa santé en
+raison d’une
+maladie ou d’un
+accident
+
+Art. 106a45) 1 L’employé qui a droit à une allocation de prise en charge au
+sens des articles 16n à 16s de la loi fédérale sur les allocations pour perte de
+gain46) parce que son enfant est gravement atteint dans sa santé en raison
+d’une maladie ou d’un accident a droit à un congé de prise en charge de
+14 semaines au plus.
+2 Le délai-cadre, le début et l’extinction du droit prévus à l’article 16p de la loi
+
+fédérale sur les allocations pour perte de gain46) s’appliquent par analogie.
+3 Il peut être pris en une seule fois ou sous forme de journées entières.
+
+L’employé informe sans délai le Service des ressources humaines, le
+Service de l’enseignement ou le Service de la formation postobligatoire des
+modalités selon lesquelles le congé est pris et de tout changement. Si les
+deux parents exercent une activité lucrative, l’employé indique les modalités
+du partage du congé.
+4
+
+Modalités
+relatives aux
+congés
+
+Art. 106b45) 1 Les modalités prévues dans le présent article s’appliquent à
+tous les congés prévus par les articles 102 à 106a.
+2 Le congé est payé au prorata du taux d'occupation.
+3 Les allocations pour perte de gain sont acquises à l'Etat.
+4
+
+Dans les cas où un délai-cadre est prévu par la loi fédérale sur les
+allocations pour perte de gain46), le solde de congé non pris au terme de ce
+délai est réputé perdu.
 SECTION 5 : Jours fériés
 Jours fériés et
 ponts
@@ -1655,6 +1804,11 @@ fériés officiels et le repos dominical5).
 2 Chaque année, le Service des ressources humaines établit l'horaire annuel
 
 en mentionnant les jours fériés et les ponts.
+
+32
+
+173.111
+
 SECTION 6 : Exercice d'une charge publique
 Exercice d'une
 charge publique
@@ -1667,22 +1821,25 @@ législatif, d'un exécutif ou d'une commission d'une collectivité publique.
 Est également considéré comme exercice d'une charge publique
 l'accomplissement d'un mandat à caractère syndical (activité exercée au sein
 d'un syndicat ou par mandat de celui-ci).
-3 Le Service des ressources humaines tient un registre des charges publiques
+Service des ressources humaines, le Service de l’enseignement et le
+Service de la formation postobligatoire tiennent un registre des charges
+publiques de leurs employés respectifs.44)
+3 Le
 
-des employés et le communique une fois par année au Gouvernement.
 b) Procédure
 visant à
 l'exercice d'une
 charge publique
 
-Art. 109 1 L’employé qui entend exercer une charge publique en informe le
-Service des ressources humaines sans délai, au moyen d'une formule établie
-par ce dernier.
+Art. 10944) 1 L’employé qui entend exercer une charge publique en informe
+sans délai le Service des ressources humaines, le Service de l’enseignement
+ou le Service de la formation postobligatoire, au moyen d'une formule établie
+à cet effet.
 2
 
 Dans les cas où la charge publique concernée pourrait se révéler
-incompatible avec la fonction de l'intéressé, le Service des ressources
-humaines transmet au Gouvernement pour décision.
+incompatible avec la fonction de l'intéressé, le service concerné transmet au
+Gouvernement pour décision.
 c) Interdiction ou
 restriction de
 l'exercice d'une
@@ -1699,23 +1856,24 @@ a) l'indépendance de l'employé en serait compromise;
 b) l'employé se verrait confronté à des conflits d'intérêts;
 c) la crédibilité de l'employé ou de l'administration en serait atteinte;
 d) la pleine capacité de travail de l'employé ne serait plus assurée.
-
-30
-
-173.111
-
 3 Sont réservées les dispositions en matière d'incompatibilités.
 
 d) Demande de
 congés
 
-Art. 111 1 L’employé qui entend bénéficier de congés pour l'exercice d'une
-charge publique présente une demande dans ce sens au Service des
-ressources humaines, au moyen d'une formule établie par ce dernier.
-2 Le
+Art. 11144) 1 L’employé qui entend bénéficier de congés pour l'exercice d'une
+charge publique présente une demande dans ce sens auprès du Service des
+ressources humaines, du Service de l’enseignement ou du Service de la
+formation postobligatoire, au moyen d'une formule établie à cet effet.
 
-Service des ressources humaines statue, sous réserve de recours au
-département auquel il est rattaché.
+33
+
+173.111
+
+2
+
+Les services concernés statuent sur les demandes de leurs employés
+respectifs après avoir obtenu le préavis du supérieur hiérarchique.
 e) Utilisation du
 congé
 
@@ -1738,9 +1896,10 @@ Art. 113 1 Les absences au titre de congé pour l'exercice d'une charge
 publique comptent comme temps de travail.
 2 Les absences découlant de l'exercice d'une charge publique et dépassant le
 
-nombre de jours octroyés sont imputées sur les vacances ou considérées
-comme des congés non payés dans la mesure où elles n'ont pas été
-compensées.
+nombre de jours octroyés par le Service des ressources humaines, le Service
+de l’enseignement ou le Service de la formation postobligatoire sont à
+compenser sur les soldes d’heures et de vacances ou doivent être prises en
+tant que congés non payés.44)
 3
 
 Si l'exercice d'une charge publique empiète sur un jour férié ou sur des
@@ -1749,25 +1908,27 @@ vacances, l’employé n'a droit à aucune compensation.
 
 Les congés liés à l'exercice d'une charge publique sont relevés dans le
 cadre du contrôle du temps de présence pour le personnel de l'administration
-cantonale.
+cantonale. Le cumul des heures de travail effectuées et du congé pour charge
+publique ne peut dépasser l’horaire quotidien.45)
 g) Congés non
 payés et frais liés
 aux absences
 
-Art. 114 Lorsque l’exercice d'une charge publique nécessite des absences
-excédant le congé accordé à cette fin, l'intéressé peut bénéficier des
-possibilités suivantes, avec l'accord du Gouvernement :
+Art. 11444) Lorsque l’exercice d'une charge publique nécessite des absences
+excédant le congé prévu à l’article 52 de la loi sur le personnel de l’Etat1),
+l'intéressé peut bénéficier des possibilités suivantes, avec l'accord du
+Gouvernement :
 a) des congés non payés;
 b) une réduction temporaire de son taux d'activité, avec une diminution de
 salaire correspondante;
-
-31
-
-173.111
-
 c) l'autorisation d'exercer sa charge en partie sur son temps de travail,
 moyennant une restitution adéquate à l'Etat de la rémunération perçue
 pour ladite charge.
+
+34
+
+173.111
+
 h) Information
 relative à
 l'absence
@@ -1791,10 +1952,11 @@ compétente
 Art. 117 1 L'employé qui désire suspendre son activité pour accepter une
 mission d’intérêt général ou pour toute autre raison importante peut bénéficier
 d'un congé non payé.
-2
+le Service de l’enseignement ou le
+Service de la formation postobligatoire statue sur les demandes des
+employés, après avoir obtenu le préavis du supérieur hiérarchique. 44)
+2 Le Service des ressources humaines,
 
-Le Service des ressources humaines statue sur les demandes des
-employés, après avoir obtenu le préavis du chef de l'unité administrative.
 Préavis
 
 Art. 11814) Sauf cas de force majeure, la demande de congé non payé doit
@@ -1819,15 +1981,15 @@ Principe
 Art. 120 1 Tout comportement qui va à l'encontre de la volonté d'une
 personne et qui est de nature à porter atteinte à sa dignité, à son intégrité
 physique ou psychique ou qui l’empêche d’exercer sa fonction est interdit.
-
-32
-
-173.111
-
 2
 
 Sont notamment interdits le harcèlement sexuel et le harcèlement
 psychologique.
+
+35
+
+173.111
+
 Harcèlement
 sexuel et
 psychologique
@@ -1882,7 +2044,7 @@ membre.
 médiation en vue de poursuivre la relation de travail dans un esprit de respect
 durable et mutuel.
 
-33
+36
 
 173.111
 
@@ -1938,13 +2100,14 @@ Sanctions
 Art. 129 1 En cas de comportement violant les droits de la personnalité,
 l'autorité d'engagement peut ouvrir une procédure de licenciement à
 l'encontre de l'employé responsable.
-2 Des faits de harcèlement avérés peuvent, selon leur fréquence, leur durée
 
-ou leur gravité, constituer un motif justifié de licenciement.
-34
+37
 
 173.111
 
+2 Des faits de harcèlement avérés peuvent, selon leur fréquence, leur durée
+
+ou leur gravité, constituer un motif justifié de licenciement.
 3 Les résultats de la procédure, de même que les éventuelles mesures prises,
 
 sont portés à la connaissance de la personne plaignante.
@@ -1997,7 +2160,7 @@ parents d'élèves et aux autorités, de prendre de la distance et de trouver de
 solutions face aux difficultés quotidiennes (organisation, tensions,
 découragement, lassitude, etc.).
 
-35
+38
 
 173.111
 
@@ -2049,7 +2212,7 @@ des élèves et des étudiants.
 prescriptions sur l'hygiène, la protection de la santé et la prévention des
 accidents et maladies professionnels.
 
-36
+39
 
 173.111
 
@@ -2104,7 +2267,7 @@ Art. 138 1 L'employé qui entend participer à un cours sollicite l'autorisation
 préalable de son supérieur hiérarchique, au moyen de la formule établie par le
 Service des ressources humaines, et transmet la demande à ce dernier.
 
-37
+40
 
 173.111
 
@@ -2165,7 +2328,7 @@ l'Etat :
 a) les finances de cours;
 b) les taxes d'examen;
 c) les frais de déplacement, de repas et d'hébergement.
-38
+41
 
 173.111
 
@@ -2232,7 +2395,7 @@ l’employeur proportionnellement à la durée de travail non effectuée.
 L'employé qui interrompt son perfectionnement professionnel sans juste
 motif est tenu au remboursement des frais engagés par l’employeur.
 
-39
+42
 
 173.111
 
@@ -2283,7 +2446,7 @@ appelés à consacrer une partie des vacances scolaires à leur formation.
 
 dehors du temps scolaire.
 
-40
+43
 
 173.111
 
@@ -2347,7 +2510,7 @@ ce montant. Les montants sont prélevés sur le budget de la formation
 continue du service concerné.
 3 Les dépenses prises en charge sont celles figurant à l'article 141, alinéa 1.
 
-41
+44
 
 173.111
 
@@ -2397,7 +2560,7 @@ certificats de travail et les attestations des membres des directions des école
 ou des divisions du Service de la formation postobligatoire.23).
 4 La requête est traitée dans un délai de 15 jours dans la mesure du possible
 
-42
+45
 
 173.111
 
@@ -2447,7 +2610,7 @@ leurs enseignants respectifs dans d'autres écoles ou lieux d'enseignement. 23)
 de divisions concernées sont préalablement entendus.42)
 Art. 15718)
 
-43
+46
 
 173.111
 
@@ -2504,7 +2667,7 @@ cercle scolaire ou de la division concernée, pour les enseignants.23)
 
 de l'unité administrative ou de l'école concernée.
 
-44
+47
 
 173.111
 
@@ -2570,7 +2733,7 @@ mêmes modalités que les juges suppléants du Tribunal cantonal,
 conformément au décret concernant les indemnités journalières et de
 déplacement dans l'administration de la justice et des tribunaux7).
 
-45
+48
 
 173.111
 
@@ -2631,7 +2794,7 @@ applicable
 Art. 169 Le Code de procédure administrative8) s'applique à la procédure
 devant l'autorité de conciliation.
 
-46
+49
 
 173.111
 
@@ -2685,7 +2848,7 @@ d) fournir les informations utiles en matière de ressources humaines;
 e) proposer toutes mesures pour prévenir et résoudre les conflits;
 f) informer et soutenir les employés au sein de leurs unités.
 
-47
+50
 
 173.111
 
@@ -2737,7 +2900,7 @@ ressources humaines demeurent applicables jusqu'à la cessation des rapports
 de service.
 2 Les conventions ne peuvent pas être modifiées.
 
-48
+51
 
 173.111
 
@@ -2791,6 +2954,11 @@ précitées à ces dates, l'excédent est perdu pour l'intéressé.
 de compensation des heures variables. A défaut de planification, l'employé
 peut être astreint par son supérieur hiérarchique à compenser les heures
 variables, aux conditions fixées par ce dernier.
+
+52
+
+173.111
+
 Modification de
 l’ordonnance
 scolaire
@@ -2798,10 +2966,6 @@ scolaire
 Art. 178 L'ordonnance du 29 juin 1993 portant exécution de la loi scolaire 9)
 est modifiée comme il suit :
 Articles 179 à 195
-
-49
-
-173.111
 Abrogés
 Article 196
 …11)
@@ -2815,6 +2979,7 @@ Articles 210 à 212
 Abrogés
 CHAPITRE VI du Titre cinquième (art. 213)
 Abrogés
+
 Modification de
 l’ordonnance sur
 les conditions
@@ -2825,7 +2990,7 @@ des maîtres aux
 professionnelles
 
 Art. 179 L'ordonnance du 6 décembre 1983 sur les conditions d'engagement
-et de rémunération des maîtres aux écoles professionnelles10) est modifiée
+et de rémunération des maîtres aux écoles professionnelles 10) est modifiée
 comme il suit :
 TITRE
 Ordonnance sur les conditions d'engagement et de rémunération des
@@ -2836,14 +3001,15 @@ Article premier
 Abrogé
 SECTION 2 (art. 4 à 10)
 Abrogés
+
+53
+
+173.111
+
 SECTION 3 (art. 11 à 12)
 Abrogés
 SECTION 4 (art. 13 à 18)
 Abrogés
-50
-
-173.111
-
 SECTION 5 (art. 19 à 22)
 Abrogés
 Articles 23 à 25
@@ -2868,21 +3034,19 @@ Articles 39 à 41
 Abrogés
 Articles 43 à 45
 Abrogés
+
+54
+
+173.111
+
 Clause
 abrogatoire
 
 Art. 180 Sont abrogés :
-1.
-2.
-
 l’ordonnance du 5 juillet 2011 relative à l’autorité de conciliation en
 matière de personnel de l’Etat;
-l’arrêté du 25 octobre 2011 concernant le congé de paternité en cas de
+2. l’arrêté du 25 octobre 2011 concernant le congé de paternité en cas de
 naissance ou d'adoption d'un enfant;
-
-51
-
-173.111
 3. l'ordonnance du 18 août 1981 concernant les traitements, les vacances et
 les fonctions accessoires autorisées du personnel de l'Etat;
 4. la directive du 9 février 1999 relative aux congés payés octroyés aux
@@ -2913,6 +3077,12 @@ personnalité et en particulier le harcèlement sur le lieu de travail;
 15. l'ordonnance du 4 mars 1980 concernant le versement des allocations
 familiales et pour enfants aux magistrats, fonctionnaires et employés
 occupés à temps partiel.
+1.
+
+55
+
+173.111
+
 Entrée en
 vigueur
 
@@ -2923,10 +3093,6 @@ AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Philippe Receveur
 Le chancelier : Sigismond Jacquod
-
-52
-
-173.111
 
 1)
 
@@ -2962,7 +3128,14 @@ personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
 21) RSJU 173.411
 22) Nouvelle teneur du titre selon le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis
 le 15 juillet 2019
-23) Nouvelle teneur selon le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis le
+2)
+
+56
+
+173.111
+23)
+
+Nouvelle teneur selon le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis le
 15 juillet 2019
 24) Introduit par le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis le 15 juillet 2019
 25) Introduit par le ch. I de l'ordonnance du 2 juillet 2019, en vigueur depuis le 1er août 2019
@@ -2985,18 +3158,11 @@ le 15 juillet 2019
 2024
 36) Nouvelle teneur le ch. I de l'ordonnance du 13 février 2024, en vigueur depuis le 1er avril
 2024
-2)
-
-53
-
-173.111
-37)
-
-Nouvelle teneur le ch. I de l'ordonnance du 26 mars 2024, en vigueur depuis le 1er janvier
+37) Nouvelle teneur le ch. I de l'ordonnance du 26 mars 2024, en vigueur depuis le 1 er janvier
 2024
 38) Introduit par le ch. I de l'ordonnance du 26 mars 2024, en vigueur depuis le 1 er janvier
 2024
-39) Introduit par le ch. I de l'ordonnance du 12 mars 2024, en vigueur depuis le 1er juin 2024
+39) Introduit par le ch. I de l'ordonnance du 12 mars 2024, en vigueur depuis le 1 er juin 2024
 40) Nouvelle teneur selon le ch. I de l'ordonnance du 12 mars 2024, en vigueur depuis le
 1er juin 2024
 41) RSJU 170.41
@@ -3005,5 +3171,15 @@ Nouvelle teneur le ch. I de l'ordonnance du 26 mars 2024, en vigueur depuis le 1
 43) Introduit par le ch. I de l'ordonnance du 1 er octobre 2024, en vigueur depuis le
 1er novembre 2024. Nouvelle teneur selon le ch. I de l'ordonnance du 30 septembre 2025,
 en vigueur depuis le 1er novembre 2025
+44) Nouvelle teneur selon le ch. I de l'ordonnance du 1er juillet 2025, en vigueur depuis le
+1er janvier 2026
+45) Introduit par le ch. I de l'ordonnance du 1er juillet 2025, en vigueur depuis le 1 er janvier
+2026
+46) RS 834.1
+47) RS 210
 
-54
+57
+
+173.111
+
+58
