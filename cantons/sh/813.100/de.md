@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "813.100"
 title: "Spitalgesetz"
 lang: "de"
-version: "2021-03-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/813.100/versions/1784/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/813.100/versions/2063/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14364"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Spitalgesetz
 
-Vom 22.11.2004 (Stand 01.03.2021)
+Vom 22.11.2004 (Stand 01.01.2026)
 
 Der Kantonsrat Schaffhausen
 
@@ -224,6 +224,14 @@ Beschliesst:
 
 <sup>2</sup> Investitionsentscheide haben der langfristigen Sicherung des Dotationskapitals Rechnung zu tragen.
 
+###### Art. 19<sup>bis</sup> \* Finanzielle Unterstützung für die bauliche Erneuerung
+
+<sup>1</sup> Der Kanton leistet zur baulichen Erneuerung des Kantonsspitals und zur nachhaltigen Sicherung der medizinischen Grundversorgung im Kanton zu Baubeginn eine Einlage von CHF 70 Mio. in das Eigenkapital der Spitäler Schaffhausen.
+
+<sup>2</sup> Den Spitälern Schaffhausen können auf einen entsprechenden Antrag des Spitalrats hin vom Kanton für die bauliche Erneuerung nachrangige zinsgünstige Darlehen im Umfang von maximal CHF 60 Mio. gewährt werden. Über deren Umfang, Konditionen, Voraussetzungen und Laufzeit entscheidet der Regierungsrat.
+
+<sup>3</sup> Über die Verwendung der finanziellen Unterstützung durch den Kanton ist im Geschäftsbericht der Spitäler Schaffhausen jährlich Bericht zu erstatten.
+
 ###### Art. 20 \* Immobilien
 
 <sup>1</sup> Der Kanton stellt den Spitälern Schaffhausen die betriebsnotwendigen Liegenschaften im Mietverhältnis oder im Baurecht zur Verfügung.
@@ -342,6 +350,7 @@ Abl. 2005, S. 1763
 | 25.01.2016 | 01.07.2016 | Art. 18 Abs. 1 | geändert | Abl. 2016, S. 169, S. 723 |
 | 25.01.2016 | 01.07.2016 | Art. 18 Abs. 3 | geändert | Abl. 2016, S. 169, S. 723 |
 | 26.10.2020 | 01.03.2021 | Art. 13 Abs. 1 | geändert | Abl. 2020, S. 1892, 2021, S. 323 |
+| 30.06.2025 | 01.01.2026 | Art. 19<sup>bis</sup> | eingefügt | Abl. 4.7.2025, S. 14, Abl. 12.12.2025, S. 12 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -359,6 +368,7 @@ Abl. 2005, S. 1763
 | Art. 18 Abs. 1 | 25.01.2016 | 01.07.2016 | geändert | Abl. 2016, S. 169, S. 723 |
 | Art. 18 Abs. 3 | 25.01.2016 | 01.07.2016 | geändert | Abl. 2016, S. 169, S. 723 |
 | Art. 19 | 14.09.2015 | 01.01.2016 | totalrevidiert | Abl. 2015, S. 1282, 2016, S. 452 |
+| Art. 19<sup>bis</sup> | 30.06.2025 | 01.01.2026 | eingefügt | Abl. 4.7.2025, S. 14, Abl. 12.12.2025, S. 12 |
 | Art. 20 | 14.09.2015 | 01.01.2016 | totalrevidiert | Abl. 2015, S. 1282, 2016, S. 452 |
 | Art. 29 | 21.05.2012 | 01.01.2013 | totalrevidiert | Abl. 2012, S. 1929, S. 1948 |
 
