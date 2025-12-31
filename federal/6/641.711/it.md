@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordinanza del 30 novembre 2012 sulla riduzione delle emissioni di CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>)"
 lang: "it"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2012-856-20250501-it-xml-12.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2012-856-20260101-it-xml-23.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulla riduzione delle emissioni di CO<sub>2</sub>
 
 (Ordinanza sul CO<sub>2</sub>)
 
-del 30 novembre 2012 (Stato 1° maggio 2025)
+del 30 novembre 2012 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -242,7 +242,7 @@ Il periodo di credito per progetti o programmi realizzati in Svizzera, che sono 
 
 <sup>4</sup> L’organismo di controllo registra i risultati della verifica in un rapporto di verifica.
 
-<sup>5</sup> Il rapporto di monitoraggio, i dati delle misurazioni e il relativo rapporto di verifica comprendono un periodo massimo di tre anni. L’organismo di convalida deve presentarli all’UFAM al più tardi un anno dopo la fine del periodo. Le riduzioni delle emissioni o l’aumento delle prestazioni dei pozzi di carbonio devono essere comprovati per ogni anno civile.[^36]
+<sup>5</sup> Il rapporto di monitoraggio, i dati delle misurazioni e il relativo rapporto di verifica comprendono un periodo massimo di quattro anni. L’organismo di convalida deve presentarli all’UFAM al più tardi un anno dopo la fine del periodo. Le riduzioni delle emissioni o l’aumento delle prestazioni dei pozzi di carbonio devono essere comprovati per ogni anno civile.[^36]
 
 <sup>6</sup> Per i progetti o i programmi con accompagnamento scientifico, i rapporti di monitoraggio, i relativi rapporti di verifica e i risultati dell’accompagnamento scientifico devono essere presentati all’UFAM annualmente. La quantificazione delle riduzioni delle emissioni o dell’aumento delle prestazioni dei pozzi di carbonio deve essere rivalutata annualmente.
 
@@ -394,7 +394,7 @@ Sempre che siano tutelati il segreto di fabbricazione e il segreto d’affari, l
 
 ###### Art. 14a
 
-<sup>1</sup> Chi offre viaggi aerei con servizi di linea od occasionali pianificati, pubblicizzati con annunci di vendita su stampati o supporti visivi elettronici, dal 1° gennaio 2026 deve indicare nell’annuncio, in modo ben visibile e leggibile nonché in cifre, le emissioni in CO<sub>2</sub>eq probabilmente generate dal viaggio aereo fino all’aerodromo di arrivo.
+<sup>1</sup> Chi offre viaggi aerei con servizi di linea od occasionali pianificati, pubblicizzati con annunci di vendita su stampati o supporti visivi elettronici, dal 1° gennaio 2027 deve indicare nell’annuncio, in modo ben visibile e leggibile nonché in cifre, le emissioni in CO<sub>2</sub>eq probabilmente generate dal viaggio aereo fino all’aerodromo di arrivo. Gli operatori di aeromobili sono tenuti a mettere a disposizione i relativi dati a chi offre tali viaggi aerei.[^78]
 
 <sup>2</sup>
 
@@ -421,7 +421,7 @@ L’obbligo si applica alle offerte di viaggi aerei:
 
 # Capitolo 2: Provvedimenti tecnici per ridurre le emissioni di CO<sub>2</sub>degli edifici
 
-###### Art. 16 Rapporto[^78]
+###### Art. 16 Rapporto[^79]
 
 <sup>1</sup> I Cantoni riferiscono periodicamente all’UFAM sui provvedimenti tecnici presi per ridurre le emissioni di CO<sub>2</sub>degli edifici.
 
@@ -434,7 +434,7 @@ Il rapporto deve contenere informazioni concernenti:
 
 <sup>3</sup> Su richiesta, i Cantoni forniscono all’UFAM la documentazione necessaria relativa al rapporto.
 
-###### Art. 16a[^79] Dati relativi agli impianti di produzione di calore
+###### Art. 16a[^80] Dati relativi agli impianti di produzione di calore
 
 I dati fondamentali secondo l’articolo 9 capoverso 3 della legge sul CO<sub>2</sub> in merito agli impianti di produzione di calore per il riscaldamento e l’acqua calda in caso di nuove costruzioni e di loro sostituzione nelle vecchie costruzioni sono:
 
@@ -445,40 +445,40 @@ I dati fondamentali secondo l’articolo 9 capoverso 3 della legge sul CO<sub>2<
 - e. data di iscrizione nel Registro federale degli edifici e delle abitazioni;
 - f. in caso di prelevamento di calore mediante teleriscaldamento: Identificatore federale dell’edificio (EGID) dell’edificio nel quale si trova il sistema principale di produzione di calore o il fornitore di calore.
 
-# Capitolo 3:[^80] Provvedimenti volti a ridurre le emissioni di CO<sub>2</sub>dei veicoli[^81]
+# Capitolo 3:[^81] Provvedimenti volti a ridurre le emissioni di CO<sub>2</sub>dei veicoli[^82]
 
 ## Sezione 1: Disposizioni generali
 
-###### Art. 17[^82]
+###### Art. 17[^83]
 
-###### Art. 17a[^83] Automobile
+###### Art. 17a[^84] Automobile
 
-<sup>1</sup> Le disposizioni del presente capitolo si applicano alle automobili di cui all’articolo 11 capoverso 2 lettera a dell’ordinanza del 19 giugno 1995[^84] concernente le esigenze tecniche per i veicoli stradali (OETV).
+<sup>1</sup> Le disposizioni del presente capitolo si applicano alle automobili di cui all’articolo 11 capoverso 2 lettera a dell’ordinanza del 19 giugno 1995[^85] concernente le esigenze tecniche per i veicoli stradali (OETV).
 
 <sup>2</sup>
 
 Esse non si applicano:
 
-- a. ai veicoli per uso speciale di cui all’allegato I parte A punto 5 del regolamento (UE) 2018/858[^85];
-- b. ai veicoli militari di cui all’articolo 4 lettera a dell’ordinanza dell’11 febbraio 2004[^86] sulla circolazione stradale militare (OCSM) impiegati a scopi militari.[^87]
+- a. ai veicoli per uso speciale di cui all’allegato I parte A punto 5 del regolamento (UE) 2018/858[^86];
+- b. ai veicoli militari di cui all’articolo 4 lettera a dell’ordinanza dell’11 febbraio 2004[^87] sulla circolazione stradale militare (OCSM) impiegati a scopi militari.[^88]
 
-###### Art. 17b[^88] Autofurgoni
+###### Art. 17b[^89] Autofurgoni
 
 <sup>1</sup>
 
 Le disposizioni del presente capitolo si applicano ai seguenti autofurgoni:
 
-- a. autofurgoni secondo l’articolo 11 capoverso 2 lettera e OETV[^89] con un peso complessivo massimo di 3,50 t;
+- a. autofurgoni secondo l’articolo 11 capoverso 2 lettera e OETV[^90] con un peso complessivo massimo di 3,50 t;
 - b. veicoli con una propulsione a zero emissioni e un peso complessivo da oltre 3,50 t a 4,25 t che, a prescindere dal peso, corrispondono alla definizione di autofurgone purché il peso che oltrepassa 3,50 t sia causato unicamente dal peso aggiuntivo della propulsione a zero emissioni.
 
 <sup>2</sup>
 
 Esse non si applicano:
 
-- a. ai veicoli per uso speciale secondo l’allegato I parte A punto 5 del regolamento (UE) 2018/858[^90];
-- b. ai veicoli militari secondo l’articolo 4 lettera a OCSM[^91] impiegati a scopi militari.
+- a. ai veicoli per uso speciale secondo l’allegato I parte A punto 5 del regolamento (UE) 2018/858[^91];
+- b. ai veicoli militari secondo l’articolo 4 lettera a OCSM[^92] impiegati a scopi militari.
 
-###### Art. 17c[^92] Trattori a sella leggeri
+###### Art. 17c[^93] Trattori a sella leggeri
 
 <sup>1</sup> Le disposizioni del presente capitolo si applicano ai trattori a sella leggeri di cui all’articolo 11 capoverso 2 lettera i OETV con un peso complessivo fino a 3,50 t.
 
@@ -486,25 +486,25 @@ Esse non si applicano:
 
 Esse non si applicano:
 
-- a. ai veicoli per uso speciale secondo l’allegato I parte A punto 5 del regolamento (UE) 2018/858[^93];
-- b. ai veicoli militari secondo l’articolo 4 lettera a OCSM[^94] impiegati a scopi militari.[^95]
+- a. ai veicoli per uso speciale secondo l’allegato I parte A punto 5 del regolamento (UE) 2018/858[^94];
+- b. ai veicoli militari secondo l’articolo 4 lettera a OCSM[^95] impiegati a scopi militari.[^96]
 
-###### Art. 17c<sup>bis</sup>[^96] Veicolo pesante
+###### Art. 17c<sup>bis</sup>[^97] Veicolo pesante
 
 <sup>1</sup>
 
 Le disposizioni del presente capitolo si applicano ai seguenti veicoli pesanti:
 
 - a.
-  autocarri secondo l’articolo 11 capoverso 2 lettera f OETV[^97]:
-  - 1. con una configurazione degli assi di 4 × 2 e un peso complessivo superiore a 16 t, oppure
+  autocarri secondo l’articolo 11 capoverso 2 lettera f OETV[^98]:
+  - 1.[^99] con una configurazione degli assi di 4 × 2 e un peso garantito superiore a 16 t, oppure
   - 2. con una configurazione degli assi di 6 × 2;
 - b.
   trattori a sella secondo l’articolo 11 capoverso 2 lettera i OETV:
-  - 1. con una configurazione degli assi di 4 × 2 e un peso complessivo superiore a 16 t, oppure
+  - 1.[^100] con una configurazione degli assi di 4 × 2 e un peso garantito superiore a 16 t, oppure
   - 2. con una configurazione degli assi di 6 × 2.
 
-<sup>2</sup> In caso di veicoli con omologazione in più fasi di cui all’articolo 3 numero 8 del regolamento (UE) 2018/858[^98] è determinante lo stato come veicolo di base.
+<sup>2</sup> In caso di veicoli con omologazione in più fasi di cui all’articolo 3 numero 8 del regolamento (UE) 2018/858[^101] è determinante lo stato come veicolo di base.
 
 <sup>3</sup>
 
@@ -512,16 +512,14 @@ Le disposizioni del presente capitolo non si applicano:
 
 - a. ai veicoli per la raccolta dei rifiuti;
 - b. ai veicoli eccezionali secondo ’articolo 25 OETV;
-- c. ai veicoli militari secondo l’articolo 4 lettera a OCSM[^99] impiegati a scopi militari;
+- c. ai veicoli militari secondo l’articolo 4 lettera a OCSM[^102] impiegati a scopi militari;
 - d. ai veicoli sdoganati prima di luglio 2019.
 
-###### Art. 17d[^100] Prima messa in circolazione
+###### Art. 17d[^103] Prima messa in circolazione
 
 <sup>1</sup> Sono considerati messi in circolazione per la prima volta in Svizzera i veicoli ammessi per la prima volta alla circolazione e il cui uso specificato nella prima immatricolazione corrisponde all’uso effettivo da parte dell’utilizzatore finale.
 
-<sup>2</sup> L’immatricolazione in un’enclave doganale svizzera secondo l’articolo 3 capoverso 3 della legge del 18 marzo 2005[^101] sulle dogane (LD) e nel Liechtenstein è considerata come immatricolazione in Svizzera. L’immatricolazione in un’enclave doganale estera secondo l’articolo 3 capoverso 2 LD, fatta eccezione per il Liechtenstein, è considerata come immatricolazione all’estero.
-
-<sup>3</sup> Non sono considerati messi in circolazione per la prima volta i veicoli importati la cui immatricolazione all’estero risale a più di sei mesi prima della dichiarazione doganale.
+<sup>2</sup> L’immatricolazione in un’enclave doganale svizzera secondo l’articolo 3 capoverso 3 della legge del 18 marzo 2005[^104] sulle dogane (LD) e nel Liechtenstein è considerata come immatricolazione in Svizzera. L’immatricolazione in un’enclave doganale estera secondo l’articolo 3 capoverso 2 LD, fatta eccezione per il Liechtenstein, è considerata come immatricolazione all’estero.
 
 <sup>3</sup>
 
@@ -531,27 +529,27 @@ Non sono considerati messi in circolazione per la prima volta i veicoli importat
 - b.
   sono stati immatricolati all’estero più di sei ma al massimo 12 mesi prima della dichiarazione doganale in Svizzera e presentano un chilometraggio pari o superiore a 5000 km:
   - 1. al momento della dichiarazione in dogana,
-  - 2. al momento della prima ammissione alla circolazione, se il chilometraggio non è rilevato al momento della dichiarazione in dogana.[^102]
+  - 2. al momento della prima ammissione alla circolazione, se il chilometraggio non è rilevato al momento della dichiarazione in dogana.[^105]
 
-<sup>4</sup> *…* [^103]
+<sup>4</sup> *…* [^106]
 
-###### Art. 17e[^104] Anno di riferimento
+###### Art. 17e[^107] Anno di riferimento
 
 Per anno di riferimento si intende l’anno civile in cui è esaminato il raggiungimento dell’obiettivo individuale.
 
-###### Art. 17f[^105]
+###### Art. 17f[^108]
 
 ## Sezione 2: Importatori e costruttori
 
-###### Art. 17g[^106] Importatore
+###### Art. 17g[^109] Importatore
 
 <sup>1</sup> È considerato importatore secondo l’articolo 11 capoverso 1 della legge sul CO<sub>2</sub>chi fa rilasciare all’Ufficio federale dell’energia (UFE) la certificazione per un veicolo conformemente all’articolo 23 capoverso 4 o chi comunica all’UFE i dati di cui all’articolo 23*a* capoverso 1 lettera b.
 
-<sup>2</sup> Se per un veicolo non è stata rilasciata alcuna certificazione, è considerato importatore chi è iscritto come tale nel sistema d’informazione sull’ammissione alla circolazione di cui all’articolo 89*a* della legge federale del 19 dicembre 1958[^107] sulla circolazione stradale.
+<sup>2</sup> Se per un veicolo non è stata rilasciata alcuna certificazione, è considerato importatore chi è iscritto come tale nel sistema d’informazione sull’ammissione alla circolazione di cui all’articolo 89*a* della legge federale del 19 dicembre 1958[^110] sulla circolazione stradale.
 
 <sup>3</sup> Se per un veicolo non è stata rilasciata alcuna certificazione e nel sistema d’informazione sull’ammissione alla circolazione non figura chi è l’importatore, è considerato importatore chi è designato come tale nella dichiarazione doganale.
 
-###### Art. 18[^108] Grande importatore
+###### Art. 18[^111] Grande importatore
 
 <sup>1</sup>
 
@@ -559,17 +557,17 @@ Un importatore è considerato in un anno di riferimento grande importatore in re
 
 - a. 50 automobili;
 - b. sei autofurgoni o trattori a sella leggeri; oppure
-- c.[^109] due veicoli pesanti.
+- c.[^112] due veicoli pesanti.
 
 <sup>2</sup> Se il parco veicoli nuovi di un importatore nell’anno precedente era costituito dal numero di veicoli di cui al capoverso 1 oppure oltre, nell’anno di riferimento, per il veicolo in questione l’importatore è trattato provvisoriamente come un grande importatore.
 
-<sup>3</sup> Se nel corso dell’anno precedente il parco veicoli nuovi di un importatore era costituito da un numero di veicoli inferiore a quello previsto al capoverso 1, l’importatore può chiedere all’UFE di essere trattato provvisoriamente, nell’anno di riferimento, come un grande importatore per i veicoli in questione a partire dalla data di approvazione della domanda.[^110]
+<sup>3</sup> Se nel corso dell’anno precedente il parco veicoli nuovi di un importatore era costituito da un numero di veicoli inferiore a quello previsto al capoverso 1, l’importatore può chiedere all’UFE di essere trattato provvisoriamente, nell’anno di riferimento, come un grande importatore per i veicoli in questione a partire dalla data di approvazione della domanda.[^113]
 
 <sup>4</sup> Se il 31 dicembre dell’anno di riferimento risulta che il parco veicoli nuovi di un importatore di cui ai capoversi 2 o 3 è costituito da un numero di veicoli inferiore a quello di cui al capoverso 1, nell’anno di riferimento egli è considerato un piccolo importatore in relazione al veicolo in questione.
 
-###### Art. 19[^111]
+###### Art. 19[^114]
 
-###### Art. 20[^112] Piccolo importatore
+###### Art. 20[^115] Piccolo importatore
 
 Un importatore è considerato, in un anno di riferimento, piccolo importatore in relazione ai propri veicoli se, al 31 dicembre di tale anno, ha un parco veicoli nuovi costituito da un numero di veicoli inferiore a quello di cui all’articolo 18 capoverso 1.
 
@@ -579,36 +577,36 @@ A un costruttore si applicano nell’anno di riferimento per analogia le disposi
 
 ###### Art. 22 Raggruppamento di emissioni
 
-<sup>1</sup> Gli importatori e i costruttori che intendono costituire un raggruppamento di emissioni devono presentare all’UFE, entro il 31 dicembre antecedente l’anno di riferimento, una corrispondente richiesta per un periodo da uno a cinque anni.[^113]
+<sup>1</sup> Gli importatori e i costruttori che intendono costituire un raggruppamento di emissioni devono presentare all’UFE, entro il 31 dicembre antecedente l’anno di riferimento, una corrispondente richiesta per un periodo da uno a cinque anni.[^116]
 
 <sup>2</sup> Il raggruppamento di emissioni deve designare un rappresentante.
 
-###### Art. 22a[^114] Accordo di ripresa di veicoli
+###### Art. 22a[^117] Accordo di ripresa di veicoli
 
 <sup>1</sup> Un importatore può convenire con un grande importatore che questi riprenda i suoi veicoli e risponda quindi, in relazione a detti veicoli, per tutti gli obblighi previsti nel presente capitolo.
 
-<sup>2</sup> L’importatore o il grande importatore deve notificare tale accordo all’UFE antecedentemente alla prima messa in circolazione dei veicoli interessati.[^115]
+<sup>2</sup> L’importatore o il grande importatore deve notificare tale accordo all’UFE antecedentemente alla prima messa in circolazione dei veicoli interessati.[^118]
 
-<sup>3</sup> I veicoli possono essere ceduti una sola volta. La revoca di una cessione non è possibile.[^116]
+<sup>3</sup> I veicoli possono essere ceduti una sola volta. La revoca di una cessione non è possibile.[^119]
 
 ## Sezione 3: Basi di calcolo
 
-###### Art. 23[^117] Obblighi degli importatori di automobili, autofurgoni e trattori a sella leggeri[^118]
+###### Art. 23[^120] Obblighi degli importatori di automobili, autofurgoni e trattori a sella leggeri[^121]
 
-<sup>1</sup> Gli importatori di automobili, autofurgoni e trattori a sella leggeri devono comunicare all’Ufficio federale delle strade (USTRA), antecedentemente alla prima messa in circolazione di un veicolo, i dati necessari per l’assegnazione del veicolo al suo impor-tatore e per il calcolo di un’eventuale sanzione.[^119]
+<sup>1</sup> Gli importatori di automobili, autofurgoni e trattori a sella leggeri devono comunicare all’Ufficio federale delle strade (USTRA), antecedentemente alla prima messa in circolazione di un veicolo, i dati necessari per l’assegnazione del veicolo al suo impor-tatore e per il calcolo di un’eventuale sanzione.[^122]
 
 <sup>2</sup>
 
-Se, per i veicoli seguenti, i grandi importatori comunicano all’UFE, entro il 31 gennaio dell’anno successivo all’anno di riferimento, i dati basati sul certificato di conformità di cui all’articolo 36 o 37 del regolamento (UE) 2018/858[^120] (Certificate of Conformity, COC), per il calcolo di un’eventuale sanzione l’UFE tiene conto di questi dati invece di quelli di cui al capoverso 1:
+Se, per i veicoli seguenti, i grandi importatori comunicano all’UFE, entro il 31 gennaio dell’anno successivo all’anno di riferimento, i dati basati sul certificato di conformità di cui all’articolo 36 o 37 del regolamento (UE) 2018/858[^123] (Certificate of Conformity, COC), per il calcolo di un’eventuale sanzione l’UFE tiene conto di questi dati invece di quelli di cui al capoverso 1:
 
-- a. veicoli che dispongono di un’approvazione del tipo o di una scheda tecnica secondo gli articoli 3 e 3*a* dell’ordinanza del 19 giugno 1995[^121] concernente l’approvazione del tipo di veicoli stradali (OATV);
+- a. veicoli che dispongono di un’approvazione del tipo o di una scheda tecnica secondo gli articoli 3 e 3*a* dell’ordinanza del 19 giugno 1995[^124] concernente l’approvazione del tipo di veicoli stradali (OATV);
 - b. autofurgoni e trattori a sella leggeri con un’omologazione in più fasi secondo l’articolo 3 numero 8 del regolamento (UE) 2018/858.
 
 <sup>3</sup> Ai fini del controllo dei dati comunicati conformemente al capoverso 2, l’UFE può esigere che il grande importatore presenti un duplicato o una copia del COC.
 
 <sup>4</sup> I piccoli importatori devono farsi rilasciare dall’UFE la certificazione antecedentemente alla prima messa in circolazione del veicolo.
 
-###### Art. 23a[^122] Obblighi degli importatori di veicoli pesanti
+###### Art. 23a[^125] Obblighi degli importatori di veicoli pesanti
 
 <sup>1</sup>
 
@@ -619,25 +617,25 @@ Gli importatori di veicoli pesanti devono comunicare all’autorità indicata di
 
 <sup>2</sup> Entro il 31 marzo dell’anno successivo all’anno di riferimento, essi devono comunicare all’UFE i dati necessari per il calcolo di un’eventuale sanzione.
 
-###### Art. 24[^123] Fonti dei dati per il calcolo dell’obiettivo di emissione e delle emissioni medie di CO<sub>2</sub>del parco veicoli nuovi
+###### Art. 24[^126] Fonti dei dati per il calcolo dell’obiettivo di emissione e delle emissioni medie di CO<sub>2</sub>del parco veicoli nuovi
 
-I dati utilizzati per il calcolo dell’obiettivo individuale e per il calcolo delle emissioni medie di CO<sub>2</sub>del parco veicoli nuovi devono provenire da un documento rilasciato dal costruttore, da un’autorità statale o da un organo di controllo elencato nell’allegato 2 OATV[^124] o da un organo di controllo estero ed equivalente al COC.
+I dati utilizzati per il calcolo dell’obiettivo individuale e per il calcolo delle emissioni medie di CO<sub>2</sub>del parco veicoli nuovi devono provenire da un documento rilasciato dal costruttore, da un’autorità statale o da un organo di controllo elencato nell’allegato 2 OATV[^127] o da un organo di controllo estero ed equivalente al COC.
 
-###### Art. 25[^125] Determinazione delle emissioni di CO<sub>2</sub>di automobili, autofurgoni e trattori a sella leggeri[^126]
+###### Art. 25[^128] Determinazione delle emissioni di CO<sub>2</sub>di automobili, autofurgoni e trattori a sella leggeri[^129]
 
-<sup>1</sup> Per determinare le emissioni di CO<sub>2</sub>di un’automobile, un autofurgone o un trattore a sella leggero si utilizzano le emissioni secondo la procedura di prova per i veicoli leggeri armonizzata a livello mondiale secondo l’allegato XXI del regolamento (UE) 2017/1151 (WLTP).[^127]
+<sup>1</sup> Per determinare le emissioni di CO<sub>2</sub>di un’automobile, un autofurgone o un trattore a sella leggero si utilizzano le emissioni secondo la procedura di prova per i veicoli leggeri armonizzata a livello mondiale secondo l’allegato XXI del regolamento (UE) 2017/1151 (WLTP).[^130]
 
 <sup>2</sup> Nel caso di veicoli per i quali non sono disponibili valori determinati secondo il WLTP, le emissioni di CO<sub>2</sub>sono calcolate secondo l’allegato 4.
 
 <sup>3</sup> Se le emissioni di CO<sub>2</sub>non possono essere calcolate secondo l’allegato 4, si presume un valore di 350 g CO<sub>2</sub>/km per le automobili e di 400 g CO<sub>2</sub>/km per gli autofurgoni e i trattori a sella leggeri.
 
-###### Art. 25a[^128] Determinazione delle emissioni di CO<sub>2</sub>di veicoli pesanti
+###### Art. 25a[^131] Determinazione delle emissioni di CO<sub>2</sub>di veicoli pesanti
 
 <sup>1</sup>
 
 Per determinare le emissioni di CO<sub>2</sub>di un veicolo pesante valgono:
 
-- a. l’assegnazione del veicolo a un sottogruppo di veicoli secondo i criteri dell’allegato I punto 1 del regolamento (UE) 2019/1242[^129];
+- a. l’assegnazione del veicolo a un sottogruppo di veicoli secondo i criteri dell’allegato I punto 1 del regolamento (UE) 2019/1242[^132];
 - b. il valore di emissione in grammi per tonnellata-chilometro calcolato secondo i criteri dell’allegato I punto 2.2 del regolamento (UE) 2019/1242.
 
 <sup>2</sup>
@@ -647,22 +645,13 @@ Se le emissioni di CO<sub>2</sub>non possono essere determinate secondo il capov
 - a. per veicoli che non dispongono di una propulsione esclusivamente elettrica: 1,1 volte il valore iniziale del relativo sottogruppo di veicoli secondo l’allegato 4*a* numero 3.3;
 - b. per veicoli a propulsione esclusivamente elettrica: 0 grammi per tonnellata-chilometro.
 
-## Sezione 4:[^130] Presa in considerazione delle riduzioni di emissioni di CO<sub>2</sub>e agevolazioni
+## Sezione 4:[^133] Presa in considerazione delle riduzioni di emissioni di CO<sub>2</sub>e agevolazioni
 
 ###### Art. 26 Riduzione mediante ecoinnovazioni
 
 Se per le automobili o per gli autofurgoni e i trattori a sella leggeri le emissioni medie di CO<sub>2</sub>di un parco veicoli nuovi di un grande importatore o le emissioni di CO<sub>2</sub>di un veicolo di un piccolo importatore sono ridotte mediante l’impiego di ecoinnovazioni, tale riduzione viene considerata fino a un massimo di 7 g CO<sub>2</sub>/km.
 
-###### Art. 26a Riduzione mediante gas naturale e biogas
-
-<sup>1</sup> Per i veicoli che possono essere alimentati con una miscela di gas naturale e biogas, la percentuale della quota biogena riconosciuta secondo l’articolo 12*a* capoverso 2 dell’ordinanza del 1° novembre 2017[^131] sull’efficienza energetica è presa in considerazione come riduzione delle emissioni di CO<sub>2</sub>.
-
-<sup>2</sup>
-
-Il risultato è arrotondato come segue:
-
-- a. a un centesimo di grammo di CO<sub>2</sub>/km in caso di automobili, autofurgoni e trattori a sella leggeri;
-- b. a un centesimo di grammo di CO<sub>2</sub> per tonnellata-chilometro in caso di veicoli pesanti.
+###### Art. 26a[^134]
 
 ###### Art. 26b Riduzione mediante carburanti sintetici rinnovabili
 
@@ -725,20 +714,20 @@ La riduzione corrisponde all’ammontare del superamento, ma fino ad un massimo 
   - 4. nell’anno di riferimento 2030: 5 per cento;
 - c. per veicoli pesanti: 3 per cento.
 
-## Sezione 5:[^132] Calcolo delle emissioni di CO<sub>2</sub> e dell’obiettivo individuale, nonché calcolo e riscossione della sanzione[^133]
+## Sezione 5:[^135] Calcolo delle emissioni di CO<sub>2</sub> e dell’obiettivo individuale, nonché calcolo e riscossione della sanzione[^136]
 
-###### Art. 27[^134] Calcolo delle emissioni medie di CO<sub>2</sub> di un parco veicoli nuovi di un grande importatore
+###### Art. 27[^137] Calcolo delle emissioni medie di CO<sub>2</sub> di un parco veicoli nuovi di un grande importatore
 
 Le emissioni medie di CO<sub>2</sub> di un parco veicoli nuovi di un grande importatore si calcolano:
 
 - a. secondo l’allegato 4*c* numero 1.1 in caso di un parco veicoli nuovi costituito da automobili, autofurgoni e trattori a sella leggeri;
 - b. secondo l’allegato 4*c* numero 1.2 in caso di un parco veicoli nuovi costituito da veicoli pesanti.
 
-###### Art. 27a[^135] Calcolo delle emissioni di CO<sub>2</sub> di un veicolo pesante
+###### Art. 27a[^138] Calcolo delle emissioni di CO<sub>2</sub> di un veicolo pesante
 
 Le emissioni di CO<sub>2</sub> di un veicolo pesante si calcolano secondo l’allegato 4*c* numero 2.
 
-###### Art. 28[^136] Obiettivo individuale
+###### Art. 28[^139] Obiettivo individuale
 
 L’obiettivo individuale per le emissioni di CO<sub>2</sub> del parco veicoli nuovi di un grande importatore o del singolo veicolo di un piccolo importatore si calcola secondo l’allegato 4*a*.
 
@@ -748,25 +737,25 @@ L’obiettivo individuale per le emissioni di CO<sub>2</sub> del parco veicoli n
 
 Il DATEC stabilisce annualmente nell’allegato 5 gli importi di cui all’articolo 13 capoverso 1 della legge sul CO<sub>2</sub> per il successivo anno di riferimento. Al riguardo, si fonda sui seguenti importi applicabili nell’Unione europea:
 
-- a. in caso di automobili, autofurgoni e trattori a sella leggeri, gli importi secondo l’articolo 8 del regolamento (UE) 2019/631 ;
-- b. in caso di veicoli pesanti, gli importi secondo l’articolo 8 del regolamento (UE) 2019/1242 .[^137]
+- a. in caso di automobili, autofurgoni e trattori a sella leggeri, gli importi secondo l’articolo 8 del regolamento (UE) 2019/631;
+- b. in caso di veicoli pesanti, gli importi secondo l’articolo 8 del regolamento (UE) 2019/1242 .[^140]
 
 <sup>2</sup> Per la conversione in franchi svizzeri si applica il valore medio dei tassi di cambio giornalieri nella vendita dei dodici mesi antecedenti il 30 giugno dell’anno precedente l’anno di riferimento.
 
-###### Art. 30 Sanzione per i grandi importatori[^138]
+###### Art. 30 Sanzione per i grandi importatori[^141]
 
-<sup>1</sup> Se le emissioni medie di CO<sub>2</sub> di un parco veicoli nuovi di un grande importatore superano l’obiettivo individuale, l’UFE ordina la sanzione.[^139]
+<sup>1</sup> Se le emissioni medie di CO<sub>2</sub> di un parco veicoli nuovi di un grande importatore superano l’obiettivo individuale, l’UFE ordina la sanzione.[^142]
 
 <sup>2</sup>
 
 Ai fini del calcolo della sanzione, le emissioni che superano l’obiettivo individuale vengono arrotondate per difetto come segue:
 
 - a. a un centesimo di grammo di CO<sub>2</sub>/km in caso di automobili, autofurgoni e trattori a sella leggeri;
-- b. a un centesimo di grammo di CO<sub>2</sub> per tonnellata-chilometro in caso di veicoli pesanti.[^140]
+- b. a un centesimo di grammo di CO<sub>2</sub> per tonnellata-chilometro in caso di veicoli pesanti.[^143]
 
-<sup>3</sup> Se non paga la sanzione entro il termine stabilito, il grande importatore deve un interesse di mora. Il Dipartimento federale delle finanze (DFF) ne stabilisce il tasso.[^141]
+<sup>3</sup> Se non paga la sanzione entro il termine stabilito, il grande importatore deve un interesse di mora. Il Dipartimento federale delle finanze (DFF) ne stabilisce il tasso.[^144]
 
-<sup>4</sup> … [^142]
+<sup>4</sup> … [^145]
 
 ###### Art. 31 Acconti trimestrali
 
@@ -778,13 +767,13 @@ Esso può chiedere ai grandi importatori il versamento di acconti trimestrali a 
 
 - a. le emissioni di CO<sub>2</sub> medie di un parco veicoli nuovi superano l’obiettivo individuale nell’anno di riferimento di oltre 5 g CO<sub>2</sub>/km;
 - b. il grande importatore ha la propria sede all’estero;
-- c. a carico del grande importatore vi sono esecuzioni pendenti o gli è stato rilasciato un attestato di carenza di beni.[^143]
+- c. a carico del grande importatore vi sono esecuzioni pendenti o gli è stato rilasciato un attestato di carenza di beni.[^146]
 
 <sup>3</sup> L’UFE calcola gli importi degli acconti basandosi sui dati di cui al capoverso 1. Gli acconti già versati sono considerati nella fatturazione.
 
-<sup>4</sup> Se gli acconti versati superano la sanzione dovuta per l’intero anno per il parco veicoli nuovi, l’UFE rimborsa la differenza, compreso un interesse sugli importi da rimborsare. [^144]
+<sup>4</sup> Se gli acconti versati superano la sanzione dovuta per l’intero anno per il parco veicoli nuovi, l’UFE rimborsa la differenza, compreso un interesse sugli importi da rimborsare. [^147]
 
-###### Art. 32 e 33[^145]
+###### Art. 32 e 33[^148]
 
 ###### Art. 34 Garanzie
 
@@ -792,92 +781,92 @@ Esso può chiedere ai grandi importatori il versamento di acconti trimestrali a 
 
 <sup>2</sup> Se ritiene che il pagamento della sanzione o degli interessi di mora sia a rischio, l’UFE può esigere una garanzia in forma di deposito in denaro o di garanzia bancaria.
 
-###### Art. 35[^146] Sanzione per i piccoli importatori[^147]
+###### Art. 35[^149] Sanzione per i piccoli importatori[^150]
 
-<sup>1</sup> Se le emissioni di CO<sub>2</sub>di un veicolo di un piccolo importatore superano l’obiettivo individuale, l’UFE ordina la sanzione.[^148]
+<sup>1</sup> Se le emissioni di CO<sub>2</sub>di un veicolo di un piccolo importatore superano l’obiettivo individuale, l’UFE ordina la sanzione.[^151]
 
-<sup>1bis</sup> Nel caso di automobili, autofurgoni e trattori a sella leggeri, la sanzione è dovuta antecedentemente alla prima messa in circolazione del veicolo.[^149]
+<sup>1bis</sup> Nel caso di automobili, autofurgoni e trattori a sella leggeri, la sanzione è dovuta antecedentemente alla prima messa in circolazione del veicolo.[^152]
 
 <sup>2</sup> L’articolo 30 capoversi 2 e 3 si applica per analogia.
 
-<sup>3</sup> ...[^150]
+<sup>3</sup> …[^153]
 
-## Sezione 6 ...
+## Sezione 6 …
 
-###### Art. 36[^151]
+###### Art. 36[^154]
 
-## Sezione 7 ...
+## Sezione 7 …
 
-###### Art. 37[^152]
+###### Art. 37[^155]
 
-###### Art. 38 e 39[^153]
+###### Art. 38 e 39[^156]
 
 # Capitolo 4: Sistema di scambio di quote di emissioni
 
-## Sezione 1: Gestori di impianti[^154]
+## Sezione 1: Gestori di impianti[^157]
 
-###### Art. 40 Gestori di impianti[^155] tenute a partecipare
+###### Art. 40 Gestori di impianti[^158] tenute a partecipare
 
-<sup>1</sup> Un gestore di impianti è tenuto a partecipare al SSQE se esercita un’attività secondo l’allegato 6.[^156]
+<sup>1</sup> Un gestore di impianti è tenuto a partecipare al SSQE se esercita un’attività secondo l’allegato 6.[^159]
 
-<sup>2</sup> Un gestore di impianti che vuole avviare un’attività secondo l’allegato 6 deve notificarlo all’UFAM al più tardi tre mesi prima del previsto avvio dell’attività.[^157]
+<sup>2</sup> Un gestore di impianti che vuole avviare un’attività secondo l’allegato 6 deve notificarlo all’UFAM al più tardi tre mesi prima del previsto avvio dell’attività.[^160]
 
-<sup>3</sup> La notifica deve contenere informazioni sulle attività di cui all’allegato 6 e sulle emissioni di gas serra.[^158]
+<sup>3</sup> La notifica deve contenere informazioni sulle attività di cui all’allegato 6 e sulle emissioni di gas serra.[^161]
 
-<sup>4</sup> L’UFAM può chiedere ulteriori informazioni di cui necessita per la valutazione della notifica.[^159]
+<sup>4</sup> L’UFAM può chiedere ulteriori informazioni di cui necessita per la valutazione della notifica.[^162]
 
-###### Art. 41[^160] Deroga all’obbligo di partecipare
+###### Art. 41[^163] Deroga all’obbligo di partecipare
 
 <sup>1</sup> Un gestore di impianti di cui all’articolo 40 capoverso 1 può, entro il 1º giugno, chiedere di essere esonerato dall’obbligo di partecipare al SSQE a decorrere dall’inizio dell’anno successivo, se nei tre anni precedenti le sue emissioni di gas serra sono state inferiori a 25 000 tonnellate di CO<sub>2</sub>eq all’anno.
 
 <sup>1bis</sup> Un gestore di impianti secondo l’articolo 40 capoverso 2 che dimostri in modo credibile che le emissioni di gas serra degli impianti saranno durevolmente inferiori a 25 000 tonnellate di CO<sub>2</sub>eq all’anno può chiedere la deroga all’obbligo di partecipare al SSQE con effetto immediato.
 
-<sup>1ter</sup> Un gestore di centrali elettriche di riserva a gas o ad altri vettori energetici che in caso di prelievo dalla riserva secondo l’ordinanza del 25 gennaio 2023[^161] sulla riserva invernale produca corrente elettrica e la immetta nella rete non può chiedere deroghe di cui ai capoversi 1 e 1<sup>bis</sup>.[^162]
+<sup>1ter</sup> Un gestore di centrali elettriche di riserva a gas o ad altri vettori energetici che in caso di prelievo dalla riserva secondo l’ordinanza del 25 gennaio 2023[^164] sulla riserva invernale produca corrente elettrica e la immetta nella rete non può chiedere deroghe di cui ai capoversi 1 e 1<sup>bis</sup>.[^165]
 
 <sup>2</sup> Il gestore di impianti di cui ai capoversi 1 e 1<sup>bis</sup> deve continuare a presentare un piano di monitoraggio (art. 51) e un rapporto di monitoraggio (art. 52), salvo che si sia impegnato a ridurre le emissioni di gas serra conformemente all’articolo 31 capoverso 1 della legge sul CO<sub>2</sub>.
 
-<sup>3</sup> Se le emissioni di gas serra degli impianti superano le 25 000 tonnellate di CO<sub>2</sub>eq nell’arco di un anno, il loro gestore entra nuovamente a far parte del SSQE a decorrere dall’inizio dell’anno successivo. Non sono prese in considerazione le emissioni dei gruppi elettrogeni di emergenza e degli impianti di cogenerazione provocate dalla produzione di energia elettrica a seguito di un prelievo dalla riserva secondo l’ordinanza sulla riserva invernale.[^163]
+<sup>3</sup> Se le emissioni di gas serra degli impianti superano le 25 000 tonnellate di CO<sub>2</sub>eq nell’arco di un anno, il loro gestore entra nuovamente a far parte del SSQE a decorrere dall’inizio dell’anno successivo. Non sono prese in considerazione le emissioni dei gruppi elettrogeni di emergenza e degli impianti di cogenerazione provocate dalla produzione di energia elettrica a seguito di un prelievo dalla riserva secondo l’ordinanza sulla riserva invernale.[^166]
 
 ###### Art. 42 Partecipazione su domanda
 
-<sup>1</sup> Un gestore di impianti può, su domanda, partecipare al SSQE se la potenza termica totale degli impianti ammonta ad almeno 10 megawatt (MW).[^164]
+<sup>1</sup> Un gestore di impianti può, su domanda, partecipare al SSQE se la potenza termica totale degli impianti ammonta ad almeno 10 megawatt (MW).[^167]
 
-<sup>2</sup> Un gestore del quale si prevede che adempierà le condizioni di partecipazione di cui al capoverso 1 deve presentare la domanda al più tardi tre mesi prima del momento in cui le soddisferà per la prima volta.[^165]
+<sup>2</sup> Un gestore del quale si prevede che adempierà le condizioni di partecipazione di cui al capoverso 1 deve presentare la domanda al più tardi tre mesi prima del momento in cui le soddisferà per la prima volta.[^168]
 
-<sup>2bis</sup> …[^166]
+<sup>2bis</sup> …[^169]
 
 <sup>3</sup>
 
 La domanda deve contenere informazioni riguardanti:
 
-- a.[^167] ...
-- b.[^168] le potenze termiche installate negli impianti;
-- c.[^169] i gas serra emessi dagli impianti nei precedenti tre anni.
+- a.[^170] …
+- b.[^171] le potenze termiche installate negli impianti;
+- c.[^172] i gas serra emessi dagli impianti nei precedenti tre anni.
 
 <sup>4</sup> L’UFAM può chiedere ulteriori informazioni di cui necessita per la valutazione della domanda.
 
-###### Art. 43 Impianti non considerati[^170]
+###### Art. 43 Impianti non considerati[^173]
 
-<sup>1</sup> Nello stabilire se le condizioni di cui all’articolo 40 capoverso 1 o all’articolo 42 capoverso 1 siano soddisfatte e nel calcolare la quantità di diritti di emissione che un gestore di impianti deve consegnare annualmente alla Confederazione non sono considerati gli impianti negli ospedali.[^171]
+<sup>1</sup> Nello stabilire se le condizioni di cui all’articolo 40 capoverso 1 o all’articolo 42 capoverso 1 siano soddisfatte e nel calcolare la quantità di diritti di emissione che un gestore di impianti deve consegnare annualmente alla Confederazione non sono considerati gli impianti negli ospedali.[^174]
 
 <sup>2</sup>
 
-Il gestore di impianti può chiedere che inoltre non siano considerati i seguenti impianti:[^172]
+Il gestore di impianti può chiedere che inoltre non siano considerati i seguenti impianti:[^175]
 
 - a. gli impianti destinati esclusivamente alla ricerca, allo sviluppo e alla prova di nuovi prodotti e processi;
-- b.[^173] gli impianti destinati principalmente allo smaltimento dei rifiuti speciali secondo l’articolo 3 lettera c dell’ordinanza del 4 dicembre 2015[^174] sui rifiuti (OPSR).
+- b.[^176] gli impianti destinati principalmente allo smaltimento dei rifiuti speciali secondo l’articolo 3 lettera c dell’ordinanza del 4 dicembre 2015[^177] sui rifiuti (OPSR).
 
-<sup>3</sup> Per i combustibili utilizzati negli impianti non considerati la tassa sul CO<sub>2</sub> non è restituita.[^175]
+<sup>3</sup> Per i combustibili utilizzati negli impianti non considerati la tassa sul CO<sub>2</sub> non è restituita.[^178]
 
-###### Art. 43a[^176] Uscita
+###### Art. 43a[^179] Uscita
 
 Un gestore di impianti che non soddisfa più durevolmente le condizioni di cui agli articoli 40 capoverso 1 o 42 capoverso 1, può chiedere entro il 1° giugno di non partecipare più al SSQE a decorrere dall’inizio dell’anno successivo.
 
-###### Art. 44[^177] Decisione
+###### Art. 44[^180] Decisione
 
 L’UFAM decide in merito alla partecipazione dei gestori di impianti al SSQE e alla non considerazione degli impianti di cui all’articolo 43.
 
-###### Art. 45[^178] Quantità massima di diritti di emissione disponibili
+###### Art. 45[^181] Quantità massima di diritti di emissione disponibili
 
 <sup>1</sup> L’UFAM calcola la quantità massima di diritti di emissione a disposizione annualmente per l’insieme dei gestori di impianti nel SSQE. Il calcolo avviene secondo l’allegato 8.
 
@@ -885,7 +874,7 @@ L’UFAM decide in merito alla partecipazione dei gestori di impianti al SSQE e 
 
 L’UFAM trattiene ogni anno una quota dei diritti di emissione calcolati secondo il capoverso 1 per renderla accessibile ai seguenti gestori di impianti:
 
-- a.[^179] gestori di impianti che secondo l’articolo 46*a* capoverso 1 hanno diritto a un’assegnazione a titolo gratuito di diritti di emissione; e
+- a.[^182] gestori di impianti che secondo l’articolo 46*a* capoverso 1 hanno diritto a un’assegnazione a titolo gratuito di diritti di emissione; e
 - b.
   gestori di impianti che già partecipano al SSQE, se:
   - 1. attuano ulteriori elementi di assegnazione secondo l’articolo 46*a* capoverso 2, o
@@ -895,10 +884,11 @@ L’UFAM trattiene ogni anno una quota dei diritti di emissione calcolati second
 
 La quota di cui al capoverso 2 è costituita dalla somma:
 
-- a.[^180] di almeno il 5 per cento dei diritti di emissione secondo il capoverso 1; e
+- a.[^183] di almeno il 5 per cento dei diritti di emissione secondo il capoverso 1; e
 - b.
   dei diritti di emissione che non sono più assegnati a titolo gratuito in virtù:
   - 1. della deroga all’obbligo di partecipare al SSQE secondo l’articolo 41 o in seguito a uscite dal SSQE secondo l’articolo 43*a*,
+  - [tab] 1<sup>bis</sup>.[^184] di una riduzione secondo l’articolo 46 capoverso 1<sup>bis</sup>,
   - 2. di adeguamenti secondo l’articolo 46*b*,
   - 3. di un rapporto di monitoraggio incompleto o errato (art. 52 cpv. 8).
 
@@ -909,47 +899,49 @@ Se la quota di cui al capoverso 2 non è sufficiente per adempiere completamente
 - a. ai gestori di cui all’articolo 46*a* che fanno parte del SSQE da almeno un intero anno civile o i cui nuovi elementi di assegnazione sono in esercizio da almeno un intero anno civile;
 - b. ai gestori di cui all’articolo 46*a* che sono entrati a far parte del SSQE l’anno precedente o i cui nuovi elementi di assegnazione sono stati messi in esercizio l’anno precedente;
 - c. ai gestori di impianti di cui al capoverso 2 lettera b numero 2;
-- d. ai gestori di impianti di cui all’articolo 46*a* che sono entrati a far parte del SSQE nell’anno interessato o i cui nuovi elementi di assegnazione sono stati attivati nell’anno interessato.[^181]
+- d. ai gestori di impianti di cui all’articolo 46*a* che sono entrati a far parte del SSQE nell’anno interessato o i cui nuovi elementi di assegnazione sono stati attivati nell’anno interessato.[^185]
 
-<sup>5</sup> Se all’interno di un gruppo di cui al capoverso 4 lettere a, b o d, i diritti non possono essere pienamente soddisfatti, per l’assegnazione dei diritti di emissione ai singoli gestori è determinante il momento in cui sono entrati a far parte del SSQE o della messa in esercizio di nuovi elementi di assegnazione. Se la notifica è effettuata solo dopo l’inizio dell’attività o solo dopo la messa in esercizio di un nuovo elemento di assegnazione, è determinante la data della notifica.[^182]
+<sup>5</sup> Se all’interno di un gruppo di cui al capoverso 4 lettere a, b o d, i diritti non possono essere pienamente soddisfatti, per l’assegnazione dei diritti di emissione ai singoli gestori è determinante il momento in cui sono entrati a far parte del SSQE o della messa in esercizio di nuovi elementi di assegnazione. Se la notifica è effettuata solo dopo l’inizio dell’attività o solo dopo la messa in esercizio di un nuovo elemento di assegnazione, è determinante la data della notifica.[^186]
 
-<sup>6</sup> Se i diritti non possono essere pienamente soddisfatti all’interno del gruppo secondo il capoverso 4 lettera c, l’UFAM riduce proporzionalmente la quantità di diritti di emissione da assegnare a titolo gratuito ai singoli gestori.[^183]
+<sup>6</sup> Se i diritti non possono essere pienamente soddisfatti all’interno del gruppo secondo il capoverso 4 lettera c, l’UFAM riduce proporzionalmente la quantità di diritti di emissione da assegnare a titolo gratuito ai singoli gestori.[^187]
 
-###### Art. 46[^184] Assegnazione di diritti di emissione a titolo gratuito
+###### Art. 46[^188] Assegnazione di diritti di emissione a titolo gratuito
 
 <sup>1</sup> L’UFAM calcola la quantità di diritti di emissione da assegnare annualmente a titolo gratuito a un gestore di impianti in base ai parametri di riferimento e ai fattori di adeguamento secondo l’allegato 9. L’UFAM tiene conto a tal fine delle prescrizioni dell’Unione europea.
 
-<sup>2</sup> La riduzione proporzionale secondo l’articolo 19 capoverso 7 della legge sul CO<sub>2</sub> è calcolata in anticipo per i periodi di assegnazione di cui all’allegato 9 numero 2.3. La limitazione fino al 5 per cento di tale riduzione proporzionale viene applicata annual-mente.[^185]
+<sup>1bis</sup> La quantità calcolata viene ridotta del 20 per cento in caso di mancato rispetto di una convenzione sugli obiettivi secondo l’articolo 46 LEne[^189]. Ne sono esclusi i gestori di impianti che dispongono di un cronoprogramma secondo l’articolo 5 della legge federale del 30 settembre 2022[^190] sugli obiettivi in materia di protezione del clima, l’innovazione e il rafforzamento della sicurezza energetica (LOCli) e che, negli anni precedenti, hanno attuato le misure previste al suo interno.[^191]
 
-###### Art. 46a[^186] Assegnazione di diritti di emissione a titolo gratuito per i gestori di impianti che partecipano per la prima volta al SSQE e per gestori di impianti con nuovi elementi di assegnazione
+<sup>2</sup> La riduzione proporzionale secondo l’articolo 19 capoverso 7 della legge sul CO<sub>2</sub> è calcolata in anticipo per i periodi di assegnazione di cui all’allegato 9 numero 2.3. La limitazione fino al 5 per cento di tale riduzione proporzionale viene applicata annual-mente.[^192]
 
-<sup>1</sup> Un gestore di impianti che a partire dal 2 gennaio 2021 partecipa per la prima volta al SSQE riceve a partire dal momento in cui partecipa per la prima volta al SSQE diritti di emissione a titolo gratuito dalla quota di cui all’articolo 45 capoverso 2.
+###### Art. 46a[^193] Assegnazione di diritti di emissione a titolo gratuito per i gestori di impianti che partecipano per la prima volta al SSQE e per gestori di impianti con nuovi elementi di assegnazione
+
+<sup>1</sup> Un gestore di impianti che a partire dal 2 gennaio 2026 partecipa per la prima volta al SSQE riceve, a partire dal momento in cui partecipa per la prima volta al SSQE, diritti di emissione a titolo gratuito dalla quota di cui all’articolo 45 capoverso 2.[^194]
 
 <sup>2</sup> Se un gestore che già partecipa al SSQE mette in esercizio un’ulteriore unità determinante per l’assegnazione a titolo gratuito di diritti di emissione (elemento di assegnazione), riceve a partire dal momento della messa in esercizio diritti di emissione a titolo gratuito dalla quota di cui all’articolo 45 capoverso 2.
 
 <sup>3</sup> L’assegnazione a titolo gratuito di diritti di emissione avviene secondo gli articoli 46 e 46*b*.
 
-###### Art. 46b[^187] Adeguamento della quantità dei diritti di emissione da assegnare a titolo gratuito
+###### Art. 46b[^195] Adeguamento della quantità dei diritti di emissione da assegnare a titolo gratuito
 
 <sup>1</sup> La quantità di diritti di emissione assegnata annualmente a titolo gratuito a un gestore di impianti è adeguata quando è modificata la quota di attività di un elemento di assegnazione per un volume secondo l’allegato 9 numero 5.1.1. L’adeguamento avviene secondo le prescrizioni dell’allegato 9 numero 5.1.
 
-<sup>2</sup> Per gli elementi di assegnazione con parametro di riferimento relativo al calore o ai combustibili è aumentata la quantità di diritti di emissioni assegnati gratuitamente solo su domanda. La quantità è aumentata solo se è comprovato che la variazione della quota di attività non è ascrivibile a una minore efficienza energetica. Se la quota di attività di uno degli elementi di assegnazione cambia nella misura di cui al capoverso 1 esclusivamente a causa di forniture di calore a terzi che non partecipano al SSQE, per l’aumento non è necessaria alcuna domanda.
+<sup>2</sup> Se la quantità di diritti di emissione assegnata annualmente a titolo gratuito a un gestore di impianti viene calcolata secondo il parametro di riferimento relativo al calore (all. 9 n. 1.2) o ai combustibili (all. 9 n. 1.3), l’adeguamento di tale quantità avviene soltanto se, in aggiunta alla modifica secondo il capoverso 1, varia la quota di attività attesa di un elemento di assegnazione per un volume secondo l’allegato 9 numero 5.1*a*.1. L’adeguamento avviene secondo le prescrizioni dell’allegato 9 numero 5.1*a.*[^196]
 
-<sup>3</sup> Se il gestore con un elemento di assegnazione di cui al capoverso 2 prova che il cambiamento della quota di attività è ascrivibile esclusivamente a una maggiore efficienza energetica, la quantità dei diritti di emissione attribuiti a titolo gratuito non viene ridotta.
+<sup>3</sup> …[^197]
 
 <sup>4</sup> La quantità di diritti di emissione assegnata annualmente a titolo gratuito a un gestore è adeguata anche se viene modificato un parametro secondo l’allegato 9 numero 5.2.3 per un volume di cui all’allegato 9 numero 5.2.1. L’adeguamento avviene secondo le prescrizioni di cui all’allegato 9 numero 5.2.
 
 <sup>5</sup> Se l’esercizio di un elemento di assegnazione è sospeso, al gestore non sono più attribuiti diritti di emissione a partire dalla messa fuori servizio di tale elemento di assegnazione.
 
-<sup>6</sup> La domanda di cui al capoverso 2 e la prova di cui al capoverso 3 devono essere presentate contestualmente al rapporto di monitoraggio di cui all’articolo 52.[^188]
+<sup>6</sup> …[^198]
 
-###### Art. 46c[^189]
+###### Art. 46c[^199]
 
-## Sezione 1a:[^190] Operatori di aeromobili
+## Sezione 1a:[^200] Operatori di aeromobili
 
 ###### Art. 46d Operatori di aeromobili obbligati a partecipare
 
-<sup>1</sup> Un operatore di aeromobile secondo l’allegato dell’ordinanza del 14 novembre 1973[^191] sulla navigazione aerea è tenuto a partecipare al SSQE se effettua voli secondo l’allegato 13.
+<sup>1</sup> Un operatore di aeromobile secondo l’allegato dell’ordinanza del 14 novembre 1973[^201] sulla navigazione aerea è tenuto a partecipare al SSQE se effettua voli secondo l’allegato 13.
 
 <sup>2</sup> Un operatore di aeromobile tenuto a partecipare al SSQE si annuncia senza indugio all’autorità competente di cui all’allegato 14.
 
@@ -957,35 +949,31 @@ Se la quota di cui al capoverso 2 non è sufficiente per adempiere completamente
 
 <sup>4</sup> L’UFAM può chiedere a un operatore di aeromobile di indicare un recapito in Svizzera.
 
-###### Art. 46e[^192] Quantità massima di diritti di emissione disponibili
+###### Art. 46e[^202] Quantità massima di diritti di emissione disponibili
 
-<sup>1</sup> L’UFAM calcola la quantità massima di diritti di emissione disponibile annualmente per tutti gli operatori di aeromobili. Il calcolo avviene secondo l’allegato 15 numero 1.[^193]
+<sup>1</sup> L’UFAM calcola la quantità massima di diritti di emissione disponibile annualmente per tutti gli operatori di aeromobili. Il calcolo avviene secondo l’allegato 15 numero 1.[^203]
 
 <sup>2</sup> In caso di modifica del campo di applicazione geografico del SSQE, l’UFAM può adeguare la quantità massima disponibile annualmente dei diritti di emissione per aeromobili e la quantità dei diritti di emissione da assegnare a titolo gratuito agli operatori di aeromobili. A tal fine tiene conto delle normative dell’UE in materia.
 
-<sup>3 e <sup>4</sup></sup> ...[^194]
+<sup>3 e <sup>4</sup></sup> …[^204]
 
-###### Art. 46f Assegnazione di diritti di emissione a titolo gratuito
+###### Art. 46f[^205]
 
-<sup>1</sup> L’UFAM calcola la quantità di diritti di emissione da assegnare annualmente a titolo gratuito a un operatore di aeromobili secondo l’allegato 15 numero 3. L’assegnazione avviene soltanto se l’operatore di aeromobili ha presentato un rapporto di monitoraggio sulle tonnellate-chilometro secondo l’ordinanza del 2 giugno 2017[^195] sul rilevamento di dati concernenti le tonnellate-chilometro e sull’elaborazione di piani di monitoraggio per le rotte aeree.[^196]
+###### Art. 46g[^206]
 
-<sup>2</sup> *…*[^197]
+###### Art. 46h[^207] Assegnazione di diritti di emissione a titolo gratuito per il consumo di carburanti per l’aviazione rinnovabili o a basso tenore di emissioni
 
-<sup>3</sup> Un operatore di aeromobile a cui sono stati assegnati diritti di emissione a titolo gratuito e che in un dato anno non opera voli secondo l’allegato 13 deve restituire all’UFAM i diritti di emissione assegnati a titolo gratuito per quell’anno entro il 30 novembre dell’anno successivo. I diritti di emissione restituiti sono cancellati.[^198]
+<sup>1</sup> Per il consumo di carburanti per l’aviazione rinnovabili o a basso tenore di emissioni secondo l’allegato 15 numero 5.1 su voli che rientrano nel SSQE possono essere assegnati a titolo gratuito 550 000 diritti di emissione per il periodo 2026–2030.
 
-<sup>4</sup> …[^199]
+<sup>2</sup> Gli operatori di aeromobili commerciali possono richiedere ogni anno entro il 31 marzo l’assegnazione di diritti di emissione a titolo gratuito per i voli dell’anno precedente.
 
-###### Art. 46g[^200] Ulteriore assegnazione a titolo gratuito nel caso di voli verso regioni ultraperiferiche
+<sup>3</sup> L’UFAM calcola la quantità di diritti di emissione da assegnare a titolo gratuito a un operatore di aeromobili secondo l’allegato 15 numeri 5.2–5.5.
 
-<sup>1</sup> Per i voli verso regioni ultraperiferiche, agli operatori di aeromobili sono assegnati ulteriori diritti di emissione a titolo gratuito oltre a quelli assegnati a titolo gratuito secondo l’articolo 46*f*. Sono considerate regioni ultraperiferiche le regioni di cui all’allegato 13 numero 1*a*.
+<sup>4</sup> Se la quantità complessiva di diritti di emissione richiesta ai fini dell’assegnazione a titolo gratuito supera la quantità disponibile, l’UFAM riduce proporzionalmente la quantità da assegnare ai singoli operatori.
 
-<sup>2</sup> L’assegnazione avviene solo se, entro il 31 agosto 2024, l’operatore di aeromobili dimostra di avere effettuato voli verso regioni ultraperiferiche nel 2018. L’UFAM calcola la quantità di diritti di emissione supplementari da assegnare a titolo gratuito secondo l’allegato 15 numero 4.
+<sup>5</sup> L’UFAM pubblica le quantità dei diritti di emissione assegnati ogni anno a titolo gratuito ai singoli operatori di aeromobili.
 
-<sup>3</sup> La prova di cui al capoverso 2 deve includere i dati concernenti le rotte aeree percorse e i carichi utili trasportati nel 2018. I dati devono essere verificati da un organismo di controllo di cui all’allegato 18 numero 4.
-
-<sup>4</sup> Per la prova deve essere utilizzato il modello fornito dall’UFAM.
-
-## Sezione 2:[^201] Vendita all’asta dei diritti di emissione
+## Sezione 2:[^208] Vendita all’asta dei diritti di emissione
 
 ###### Art. 47 Diritto a partecipare
 
@@ -993,9 +981,9 @@ Hanno diritto a partecipare all’asta dei diritti di emissione i gestori di imp
 
 ###### Art. 48 Svolgimento dell’asta
 
-<sup>1</sup> L’UFAM vende all’asta regolarmente i diritti di emissione a disposizione per gli impianti e per gli aeromobili del relativo anno che non vengono assegnati a titolo gratuito.[^202]
+<sup>1</sup> L’UFAM vende all’asta regolarmente i diritti di emissione a disposizione per gli impianti e per gli aeromobili del relativo anno che non vengono assegnati a titolo gratuito.[^209]
 
-<sup>1bis</sup> La quantità dei diritti di emissione per impianti da vendere all’asta viene ridotta del 50 per cento se la differenza tra l’offerta di diritti di emissione per impianti e la domanda di diritti di emissione per impianti (quantità in circolazione) corrisponde a oltre il 50 per cento della quantità massima di diritti di emissione per impianti disponibili nell’anno precedente conformemente all’articolo 45 capoverso 1. Il calcolo della quantità in circolazione viene effettuato secondo quanto previsto nell’allegato 8 numero 2.[^203]
+<sup>1bis</sup> La quantità dei diritti di emissione per impianti da vendere all’asta viene ridotta del 50 per cento se la differenza tra l’offerta di diritti di emissione per impianti e la domanda di diritti di emissione per impianti (quantità in circolazione) corrisponde a oltre il 50 per cento della quantità massima di diritti di emissione per impianti disponibili nell’anno precedente conformemente all’articolo 45 capoverso 1. Il calcolo della quantità in circolazione viene effettuato secondo quanto previsto nell’allegato 8 numero 2.[^210]
 
 <sup>2</sup>
 
@@ -1049,36 +1037,36 @@ Le imprese autorizzate all’asta nell’Unione europea provenienti dallo SEE de
 
 ## Sezione 3: Rilevamento dei dati e monitoraggio
 
-###### Art. 50[^204] Rilevamento dei dati
+###### Art. 50[^211] Rilevamento dei dati
 
 <sup>1</sup>
 
 L’UFAM, o un servizio da esso incaricato, rileva i dati che sono necessari per:
 
 - a. calcolare la quantità massima di diritti di emissione disponibile annualmente per tutti i gestori di impianti nel SSQE;
-- b. calcolare la prima volta la quantità di diritti di emissione da assegnare a titolo gratuito.[^205]
+- b. calcolare la prima volta la quantità di diritti di emissione da assegnare a titolo gratuito.[^212]
 
-<sup>1bis</sup> Il gestore rileva i dati necessari per l’adeguamento della quantità dei diritti di emissione assegnati a titolo gratuito secondo l’articolo 46*b*.[^206]
+<sup>1bis</sup> Il gestore rileva i dati necessari per l’adeguamento della quantità dei diritti di emissione assegnati a titolo gratuito secondo l’articolo 46*b*.[^213]
 
 <sup>2</sup> I gestori d’impianti sono tenuti a collaborare. In caso di violazione dell’obbligo di collaborazione, non saranno assegnati diritti di emissione a titolo gratuito.
 
 <sup>3</sup> Gli operatori di aeromobili sono responsabili del rilevamento dei dati relativi alle loro attività conformemente alla presente ordinanza.
 
-###### Art. 51[^207] Piano di monitoraggio
+###### Art. 51[^214] Piano di monitoraggio
 
-<sup>1</sup> I gestori di impianti sottopongono per approvazione all’autorità competente di cui all’allegato 14 un piano di monitoraggio al più tardi tre mesi dopo la scadenza del termine di notifica di cui all’articolo 40 capoverso 2 o dopo presentazione della domanda di partecipazione di cui all’articolo 42. A tale scopo, utilizzano il modello messo a disposizione o approvato dall’UFAM.[^208]
+<sup>1</sup> I gestori di impianti sottopongono per approvazione all’autorità competente di cui all’allegato 14 un piano di monitoraggio al più tardi tre mesi dopo la scadenza del termine di notifica di cui all’articolo 40 capoverso 2 o dopo presentazione della domanda di partecipazione di cui all’articolo 42. A tale scopo, utilizzano il modello messo a disposizione o approvato dall’UFAM.[^215]
 
-<sup>2</sup> Gli operatori di aeromobili nel SSQE della Svizzera sottopongono per approvazione all’autorità competente di cui all’allegato 14 un piano di monitoraggio al più tardi tre mesi dopo la scadenza del termine di notifica dell’obbligo di partecipare per la prima volta di cui all’articolo 46*d* capoverso 2. Se il piano di monitoraggio deve essere presentato all’UFAM, utilizzano il modello messo a disposizione a tale scopo o un modello approvato dall’UFAM.[^209]
+<sup>2</sup> Gli operatori di aeromobili nel SSQE della Svizzera sottopongono per approvazione all’autorità competente di cui all’allegato 14 un piano di monitoraggio al più tardi tre mesi dopo la scadenza del termine di notifica dell’obbligo di partecipare per la prima volta di cui all’articolo 46*d* capoverso 2. Se il piano di monitoraggio deve essere presentato all’UFAM, utilizzano il modello messo a disposizione a tale scopo o un modello approvato dall’UFAM.[^216]
 
 <sup>3</sup> Il piano di monitoraggio deve soddisfare i requisiti di cui all’allegato 16.
 
-<sup>4</sup> Il piano di monitoraggio deve essere adeguato se non soddisfa più i requisiti di cui all’allegato 16. Il piano di monitoraggio adeguato deve essere presentato all’autorità competente di cui all’allegato 14 per approvazione.[^210]
+<sup>4</sup> Il piano di monitoraggio deve essere adeguato se non soddisfa più i requisiti di cui all’allegato 16. Il piano di monitoraggio adeguato deve essere presentato all’autorità competente di cui all’allegato 14 per approvazione.[^217]
 
-<sup>5</sup> Il piano di monitoraggio del CO<sub>2</sub> conformemente all’ordinanza del 2 giugno 2017[^211] sul rilevamento di dati concernenti le tonnellate-chilometro e sull’elaborazione di piani di monitoraggio per le rotte aeree è considerato come piano di monitoraggio.
+<sup>5</sup> Il piano di monitoraggio del CO<sub>2</sub> conformemente all’ordinanza del 2 giugno 2017[^218] sul rilevamento di dati concernenti le tonnellate-chilometro e sull’elaborazione di piani di monitoraggio per le rotte aeree è considerato come piano di monitoraggio.
 
-###### Art. 52[^212] Rapporto di monitoraggio
+###### Art. 52[^219] Rapporto di monitoraggio
 
-<sup>1</sup> I gestori di impianti e gli operatori di aeromobili devono presentare annualmente, entro il 31 marzo dell’anno successivo, un rapporto di monitoraggio all’autorità competente di cui all’allegato 14. Se il rapporto di monitoraggio deve essere presentato all’UFAM, è utilizzato a tal fine un modello messo a disposizione o approvato dall’UFAM.[^213]
+<sup>1</sup> I gestori di impianti e gli operatori di aeromobili devono presentare annualmente, entro il 31 marzo dell’anno successivo, un rapporto di monitoraggio all’autorità competente di cui all’allegato 14. Se il rapporto di monitoraggio deve essere presentato all’UFAM, è utilizzato a tal fine un modello messo a disposizione o approvato dall’UFAM.[^220]
 
 <sup>2</sup> Il rapporto di monitoraggio deve riportare le informazioni di cui all’allegato 17. L’UFAM può chiedere ulteriori informazioni, se necessarie per il monitoraggio.
 
@@ -1086,15 +1074,15 @@ L’UFAM, o un servizio da esso incaricato, rileva i dati che sono necessari per
 
 <sup>4</sup> Gli operatori di aeromobili devono far verificare il loro rapporto di monitoraggio da un organismo di controllo di cui all’allegato 18.
 
-<sup>5</sup> Il rapporto di monitoraggio di operatori di aeromobili le cui emissioni di CO<sub>2</sub> sono inferiori ai valori limite di cui all’articolo 28*a* paragrafo 4 della direttiva 2003/87/CE[^214] si considera verificato se le emissioni di CO<sub>2</sub> sono state determinate con lo strumento per emettitori di entità ridotta di cui al regolamento (UE) n. 606/2010[^215] e se, a tal fine, sono stati utilizzati i dati dell’Organizzazione europea per la sicurezza della navigazione aerea (Eurocontrol).[^216]
+<sup>5</sup> Il rapporto di monitoraggio di operatori di aeromobili le cui emissioni di CO<sub>2</sub> sono inferiori ai valori limite di cui all’articolo 28*a* paragrafo 4 della direttiva 2003/87/CE[^221] si considera verificato se le emissioni di CO<sub>2</sub> sono state determinate con lo strumento per emettitori di entità ridotta di cui al regolamento (UE) n. 606/2010[^222] e se, a tal fine, sono stati utilizzati i dati dell’Organizzazione europea per la sicurezza della navigazione aerea (Eurocontrol).[^223]
 
-<sup>6</sup> Se viene presentato un rapporto di monitoraggio inesatto, incompleto o che non rispetta i termini stabiliti, l’autorità competente di cui all’allegato 14 stima le emissioni determinanti a spese del gestore di impianti o dell’operatore di aeromobili.[^217]
+<sup>6</sup> Se viene presentato un rapporto di monitoraggio inesatto, incompleto o che non rispetta i termini stabiliti, l’autorità competente di cui all’allegato 14 stima le emissioni determinanti a spese del gestore di impianti o dell’operatore di aeromobili.[^224]
 
 <sup>7</sup> In caso di dubbi sulla correttezza del rapporto di monitoraggio verificato, l’autorità competente di cui all’allegato 14 può correggere le emissioni entro i limiti del suo potere d’apprezzamento.
 
-<sup>8</sup> Se nel rapporto di monitoraggio i dati necessari per un adeguamento secondo l’articolo 46*b* sono errati o incompleti, l’UFAM stabilisce una scadenza adeguata affinché possano essere riveduti. Se il rapporto di monitoraggio non è corretto o completato entra tale scadenza, per gli elementi di assegnazione in questione i diritti di emissione non sono assegnati a titolo gratuito per l’anno corrispondente.[^218]
+<sup>8</sup> Se nel rapporto di monitoraggio i dati necessari per un adeguamento secondo l’articolo 46*b* sono errati o incompleti, l’UFAM stabilisce una scadenza adeguata affinché possano essere riveduti. Se il rapporto di monitoraggio non è corretto o completato entra tale scadenza, per gli elementi di assegnazione in questione i diritti di emissione non sono assegnati a titolo gratuito per l’anno corrispondente.[^225]
 
-###### Art. 53[^219] Obbligo di notifica in caso di cambiamenti
+###### Art. 53[^226] Obbligo di notifica in caso di cambiamenti
 
 <sup>1</sup>
 
@@ -1110,42 +1098,42 @@ I partecipanti al SSQE notificano senza indugio all’autorità competente secon
 I gestori di impianti che esercitano un’attività di cui all’allegato 6 e sono esentati dall’obbligo di partecipare al SSQE informano senza indugio l’UFAM:
 
 - a. se le emissioni di gas serra annuali degli impianti sono pari o superiori a 25 000 tonnellate di CO<sub>2</sub>eq;
-- b. di qualsiasi modifica delle informazioni di contatto.[^220]
+- b. di qualsiasi modifica delle informazioni di contatto.[^227]
 
 ###### Art. 54 Compiti dei Cantoni
 
-<sup>1</sup> I Cantoni verificano se i gestori di impianti adempiono ai loro obblighi di notifica di cui agli articoli 40 capoverso 2 e 53 capoversi 1 e 3 e se le informazioni trasmesse sono complete e comprensibili.[^221]
+<sup>1</sup> I Cantoni verificano se i gestori di impianti adempiono ai loro obblighi di notifica di cui agli articoli 40 capoverso 2 e 53 capoversi 1 e 3 e se le informazioni trasmesse sono complete e comprensibili.[^228]
 
 <sup>2</sup> L’UFAM mette a disposizione dei Cantoni le informazioni che servono a tale scopo.
 
 <sup>3</sup> Se constata che i requisiti sanciti nella presente ordinanza non sono adempiuti, il Cantone informa senza indugio l’UFAM.
 
-<sup>4</sup> L’UFAM può coinvolgere i Cantoni per chiarire domande a cui è necessario rispondere per l’esecuzione delle disposizioni relative al SSQE.[^222]
+<sup>4</sup> L’UFAM può coinvolgere i Cantoni per chiarire domande a cui è necessario rispondere per l’esecuzione delle disposizioni relative al SSQE.[^229]
 
-## Sezione 4: Obbligo di consegna di diritti di emissione[^223]
+## Sezione 4: Obbligo di consegna di diritti di emissione[^230]
 
-###### Art. 55[^224] Obbligo
+###### Art. 55[^231] Obbligo
 
-<sup>1</sup> I gestori di impianti consegnano annualmente all’UFAM i diritti di emissione. Sono determinanti le emissioni rilevanti di gas serra degli impianti considerati.[^225]
+<sup>1</sup> I gestori di impianti consegnano annualmente all’UFAM i diritti di emissione. Sono determinanti le emissioni rilevanti di gas serra degli impianti considerati.[^232]
 
 <sup>1bis</sup>
 
 Non è considerato emissione rilevante di gas serra il CO<sub>2</sub> che:
 
 - a. è catturato e stoccato geologicamente o sequestrato chimicamente in via permanente in Svizzera all’interno di carbonati minerali impiegati in prodotti da costruzione secondo i requisiti di cui all’allegato 19;
-- b. è catturato e stoccato geologicamente in via permanente in uno Stato contraente dello SEE all’interno di un sito di stoccaggio autorizzato secondo il capitolo 3 della direttiva 2009/31/CE[^226] o sequestrato chimicamente in via permanente all’interno di carbonati minerali impiegati in prodotti da costruzione.[^227]
+- b. è catturato e stoccato geologicamente in via permanente in uno Stato contraente dello SEE all’interno di un sito di stoccaggio autorizzato secondo il capitolo 3 della direttiva 2009/31/CE[^233] o sequestrato chimicamente in via permanente all’interno di carbonati minerali impiegati in prodotti da costruzione.[^234]
 
-<sup>2</sup> Gli operatori di aeromobili consegnano annualmente all’autorità competente di cui all’allegato 14 i diritti di emissione. Sono determinanti le emissioni di CO<sub>2</sub> rilevate nel quadro dell’articolo 52 dall’operatore di aeromobili.[^228]
+<sup>2</sup> Gli operatori di aeromobili consegnano annualmente all’autorità competente di cui all’allegato 14 i diritti di emissione. Sono determinanti le emissioni di CO<sub>2</sub> rilevate nel quadro dell’articolo 52 dall’operatore di aeromobili.[^235]
 
-<sup>2bis</sup> Se un operatore di aeromobili deve adempiere obblighi sia nel SSQE della Svizzera sia nel SSQE dell’UE, l’UFAM, per gli operatori che amministra, computa dapprima i diritti di emissione consegnati ai fini dell’adempimento dell’obbligo previsto dal SSQE europeo.[^229]
+<sup>2bis</sup> Se un operatore di aeromobili deve adempiere obblighi sia nel SSQE della Svizzera sia nel SSQE dell’UE, l’UFAM, per gli operatori che amministra, computa dapprima i diritti di emissione consegnati ai fini dell’adempimento dell’obbligo previsto dal SSQE europeo.[^236]
 
-<sup>3</sup> I partecipanti al SSQE adempiono questo obbligo entro il 30 settembre per le emissioni di gas serra dell’anno precedente.[^230]
+<sup>3</sup> I partecipanti al SSQE adempiono questo obbligo entro il 30 settembre per le emissioni di gas serra dell’anno precedente.[^237]
 
-###### Art. 55a[^231] Caso di rigore
+###### Art. 55a[^238] Caso di rigore
 
 <sup>1</sup>
 
-Nei casi in cui i diritti di emissione europei non sono riconosciuti nel SSQE svizzero secondo l’articolo 4 capoverso 1 dell’accordo SSQE[^232], l’UFAM può computare secondo l’articolo 55 diritti di emissione europei all’obbligo di un partecipante al SSQE svizzero, se quest’ultimo prova che:
+Nei casi in cui i diritti di emissione europei non sono riconosciuti nel SSQE svizzero secondo l’articolo 4 capoverso 1 dell’accordo SSQE[^239], l’UFAM può computare secondo l’articolo 55 diritti di emissione europei all’obbligo di un partecipante al SSQE svizzero, se quest’ultimo prova che:
 
 - a. senza il computo non può adempiere al proprio obbligo di consegna secondo l’articolo 55;
 - b. ha partecipato alla vendita all’asta dei diritti di emissione conformemente all’articolo 48 facendo offerte a prezzi di mercato per la quantità di diritti di emissione necessaria;
@@ -1157,25 +1145,25 @@ Nei casi in cui i diritti di emissione europei non sono riconosciuti nel SSQE sv
 
 <sup>4</sup> Se il collegamento con il registro dello scambio di quote di emissioni europeo non è disponibile né prevedibile, i diritti di emissione europei devono essere trasferiti ogni anno su un conto della Confederazione Svizzera nel registro dello scambio di quote di emissioni dell’Unione europea.
 
-###### Art. 55b a 55d[^233]
+###### Art. 55b–55d[^240]
 
 ###### Art. 56 Inosservanza dell’obbligo
 
-<sup>1</sup> Se un partecipante al SSQE non adempie all’obbligo di consegna dei diritti di emissione entro il termine stabilito, l’UFAM decide la sanzione di cui all’articolo 21 della legge sul CO<sub>2</sub>.[^234]
+<sup>1</sup> Se un partecipante al SSQE non adempie all’obbligo di consegna dei diritti di emissione entro il termine stabilito, l’UFAM decide la sanzione di cui all’articolo 21 della legge sul CO<sub>2</sub>.[^241]
 
-<sup>2</sup> Il termine di pagamento è di 30 giorni dalla data della notifica della decisione. In caso di pagamento tardivo è addebitato un interesse di mora. Il DFF ne stabilisce il tasso.[^235]
+<sup>2</sup> Il termine di pagamento è di 30 giorni dalla data della notifica della decisione. In caso di pagamento tardivo è addebitato un interesse di mora. Il DFF ne stabilisce il tasso.[^242]
 
-<sup>3</sup> I diritti di emissione mancanti non consegnati dal partecipante al SSQE entro il 31 gennaio dell’anno successivo sono detratti dai diritti di emissione da assegnare a titolo gratuito in quell’anno.[^236]
+<sup>3</sup> I diritti di emissione mancanti non consegnati dal partecipante al SSQE entro il 31 gennaio dell’anno successivo sono detratti dai diritti di emissione da assegnare a titolo gratuito in quell’anno.[^243]
 
-## Sezione 5: Registro dello scambio di quote di emissioni[^237]
+## Sezione 5: Registro dello scambio di quote di emissioni[^244]
 
-###### Art. 57[^238] Principio
+###### Art. 57[^245] Principio
 
 <sup>1</sup> I partecipanti al SSQE devono avere un conto per gestori nel registro dello scambio di quote di emissioni; sono esclusi gli operatori di aeromobili amministrati da un’autorità estera conformemente all’allegato 14.
 
 <sup>2</sup> I gestori di impianti e gli operatori di aeromobili nel SSQE dell’Unione europea nonché le imprese autorizzate all’asta nell’Unione europea provenienti dallo SEE che desiderano partecipare all’asta devono avere un conto personale.
 
-<sup>3</sup> Gli importatori e i produttori di combustibili fossili secondo il capitolo 7 che intendono tenere o scambiare diritti di emissione, certificati di riduzione delle emissioni o attestati nel registro dello scambio di quote di emissioni devono avere un conto per gestori o un conto personale.[^239]
+<sup>3</sup> Gli importatori e i produttori di combustibili fossili secondo il capitolo 7 che intendono tenere o scambiare diritti di emissione, certificati di riduzione delle emissioni o attestati nel registro dello scambio di quote di emissioni devono avere un conto per gestori o un conto personale.[^246]
 
 <sup>4</sup> Tutte le altre imprese e persone che intendono tenere o scambiare diritti di emissione, certificati di riduzione delle emissioni o attestati nel registro dello scambio di quote di emissioni devono avere un conto personale.
 
@@ -1183,7 +1171,7 @@ Nei casi in cui i diritti di emissione europei non sono riconosciuti nel SSQE sv
 
 <sup>6</sup> Un titolare di conti personali può depositare sui suoi conti personali al massimo un milione di diritti di emissione.
 
-###### Art. 58[^240] Apertura di un conto
+###### Art. 58[^247] Apertura di un conto
 
 <sup>1</sup> Chi chiede l’apertura di un conto secondo l’articolo 57 deve presentare domanda all’UFAM.
 
@@ -1193,7 +1181,7 @@ La domanda deve contenere:
 
 - a. per i gestori di impianti o gli operatori di aeromobili e altre imprese: un estratto del registro di commercio e la fotocopia di un documento d’identità della persona autorizzata a rappresentarli;
 - b. per le persone fisiche: un documento d’identità;
-- b<sup>bis</sup>.[^241] per le autorità competenti di uno Stato partner: una conferma ufficiale del Governo e una fotocopia di un documento d’identità della persona autorizzata a rappresentarle;
+- b<sup>bis</sup>.[^248] per le autorità competenti di uno Stato partner: una conferma ufficiale del Governo e una fotocopia di un documento d’identità della persona autorizzata a rappresentarle;
 - c. nome, cognome, indirizzo postale, indirizzo di posta elettronica e documento d’identità della persona richiedente;
 - d. nome, cognome, indirizzo postale, indirizzo di posta elettronica personale, numero di cellulare, documento d’identità ed estratto del casellario giudiziale di almeno una, ma al massimo di quattro persone titolari di una procura sul conto;
 - e. nome, cognome, indirizzo postale, indirizzo di posta elettronica personale, numero di cellulare, documento d’identità ed estratto del casellario giudiziale di almeno una, ma al massimo di quattro persone incaricate di convalidare le offerte;
@@ -1211,7 +1199,7 @@ La domanda deve contenere:
 
 <sup>8</sup> Gli operatori di aeromobili per i quali l’UFAM è competente devono depositare, entro 30 giorni lavorativi dall’approvazione del loro piano di monitoraggio o dall’assegnazione alla Svizzera, una richiesta di apertura di un conto nel registro dello scambio di quote di emissioni. La richiesta deve contenere il numero di identificazione univoco di ciascuno degli aeromobili gestiti della persona richiedente che rientrano nel SSQE della Svizzera o nel SSQE dell’Unione europea.
 
-###### Art. 59[^242] Recapito e sede o domicilio
+###### Art. 59[^249] Recapito e sede o domicilio
 
 <sup>1</sup>
 
@@ -1228,7 +1216,7 @@ Chi ha un conto per gestori o personale secondo l’articolo 57 deve designare u
 - a. le persone incaricate di presentare le offerte; e
 - b. le persone incaricate di convalidare le offerte.
 
-<sup>2bis</sup> Chi ha sede o domicilio nel Regno Unito, invece di un domicilio di notifica in Svizzera o nel SEE può designare per persone di cui al capoverso 2 un domicilio di notifica nel Regno Unito.[^243]
+<sup>2bis</sup> Chi ha sede o domicilio nel Regno Unito, invece di un domicilio di notifica in Svizzera o nel SEE può designare per persone di cui al capoverso 2 un domicilio di notifica nel Regno Unito.[^250]
 
 <sup>3</sup> Un’impresa che ha un conto per gestori o personale secondo l’articolo 57 deve designare una sede in Svizzera o nello SEE e disporre di un conto bancario in Svizzera o nello SEE.
 
@@ -1240,9 +1228,9 @@ I capoversi 3 e 4 non si applicano:
 
 - a. ai conti di operatori di aeromobili al di fuori della Svizzera o dello SEE;
 - b. alle imprese e alle persone con sede o domicilio nel Regno Unito, se dispongono di un conto bancario in Svizzera, nello SEE o nel Regno Unito;
-- c.[^244] alle autorità competenti di uno Stato partner.[^245]
+- c.[^251] alle autorità competenti di uno Stato partner.[^252]
 
-###### Art. 59a[^246] Rifiuto dell’apertura di un conto
+###### Art. 59a[^253] Rifiuto dell’apertura di un conto
 
 <sup>1</sup>
 
@@ -1253,9 +1241,9 @@ L’UFAM rifiuta l’apertura di un conto o l’iscrizione di titolari di una pr
 
 <sup>2</sup> Sospende l’apertura del conto o l’iscrizione se contro l’impresa o una persona di cui al capoverso 1 lettera b è pendente un’inchiesta per un reato menzionato nel capoverso 1 lettera b.
 
-<sup>3</sup> Se è rifiutata l’apertura di un conto a un gestore di impianti o a un operatore di aeromobili tenuto a partecipare al SSQE, l’UFAM apre un conto bloccato sul quale sono accreditati tutti i diritti di emissione assegnati secondo l’articolo 46, 46*b* o 46*f*. Il conto è bloccato fino alla decadenza dei motivi del rifiuto di apertura del conto.[^247]
+<sup>3</sup> Se è rifiutata l’apertura di un conto a un gestore di impianti o a un operatore di aeromobili tenuto a partecipare al SSQE, l’UFAM apre un conto bloccato sul quale sono accreditati tutti i diritti di emissione assegnati secondo l’articolo 46, 46*b* o 46*f*. Il conto è bloccato fino alla decadenza dei motivi del rifiuto di apertura del conto.[^254]
 
-###### Art. 60[^248] Iscrizione nel Registro dello scambio di quote di emissioni
+###### Art. 60[^255] Iscrizione nel Registro dello scambio di quote di emissioni
 
 <sup>1</sup> Tutti i diritti di emissione, i certificati di riduzione delle emissioni, gli attestati e le offerte d’asta devono essere iscritti nel Registro dello scambio di quote di emissioni.
 
@@ -1269,9 +1257,9 @@ I certificati di riduzione delle emissioni per le seguenti riduzioni delle emiss
 - b. le riduzioni certificate delle emissioni temporanee (tCER);
 - c. le riduzioni certificate delle emissioni conseguite per progetti di cattura e di sequestro geologico del CO<sub>2</sub> (CCS).
 
-<sup>4</sup> L’UFAM tiene un verbale sotto forma di banca dati elettronica sul rilascio di attestati e di diritti di emissione.[^249]
+<sup>4</sup> L’UFAM tiene un verbale sotto forma di banca dati elettronica sul rilascio di attestati e di diritti di emissione.[^256]
 
-###### Art. 61[^250] Transazioni
+###### Art. 61[^257] Transazioni
 
 <sup>1</sup> I diritti di emissione, i certificati di riduzione delle emissioni e gli attestati possono essere scambiati liberamente.
 
@@ -1288,7 +1276,7 @@ Per ogni ordine di transazione di diritti di emissione, di certificati di riduzi
 
 <sup>5</sup> La transazione è effettuata secondo una procedura standardizzata.
 
-###### Art. 62[^251] Tenuta del Registro
+###### Art. 62[^258] Tenuta del Registro
 
 <sup>1</sup> L’UFAM tiene elettronicamente il Registro dello scambio di quote di emissioni e verbalizza tutte le transazioni e le offerta d’asta.
 
@@ -1296,17 +1284,17 @@ Per ogni ordine di transazione di diritti di emissione, di certificati di riduzi
 
 <sup>3</sup> Oltre alle informazioni presentate al momento dell’apertura del conto, l’UFAM può esigere in ogni momento ulteriori informazioni se ciò è necessario alla gestione sicura del Registro dello scambio di quote di emissioni.
 
-<sup>4</sup> L’UFAM verifica almeno una volta ogni tre anni se le informazioni fornite per l’apertura del conto sono ancora complete, aggiornate ed esatte, e invita il titolare del conto a segnalare, se del caso, eventuali modifiche.[^252]
+<sup>4</sup> L’UFAM verifica almeno una volta ogni tre anni se le informazioni fornite per l’apertura del conto sono ancora complete, aggiornate ed esatte, e invita il titolare del conto a segnalare, se del caso, eventuali modifiche.[^259]
 
 ###### Art. 63 Esclusione della responsabilità
 
 La Confederazione non risponde dei danni causati da:
 
-- a.[^253] una transazione non corretta di diritti di emissione, di certificati di riduzione delle emissioni, di attestati e di offerte d’asta;
+- a.[^260] una transazione non corretta di diritti di emissione, di certificati di riduzione delle emissioni, di attestati e di offerte d’asta;
 - b. un accesso limitato al Registro dello scambio di quote di emissioni;
 - c. un utilizzo abusivo del Registro dello scambio di quote di emissioni da parte di terzi.
 
-###### Art. 64[^254] Blocco e chiusura del conto
+###### Art. 64[^261] Blocco e chiusura del conto
 
 <sup>1</sup> Se le disposizioni relative al Registro dello scambio di quote di emissioni sono violate o se è pendente un’inchiesta per un reato menzionato nell’articolo 59*a* capoverso 1 lettera b, l’UFAM blocca l’accesso agli utenti o ai conti in questione. Il blocco dura finché le prescrizioni sono nuovamente rispettate o l’inchiesta è archiviata.
 
@@ -1316,13 +1304,13 @@ L’UFAM può chiudere i conti:
 
 - a. su cui non sono contabilizzati diritti di emissione, certificati di riduzione delle emissioni o attestati e che non sono stati utilizzati per almeno un anno;
 - b. i cui titolari o utenti registrati violano le disposizioni sul registro dello scambio di quote di emissioni da almeno un anno;
-- c. se gli emolumenti annuali per la gestione del conto non sono stati pagati da più di un anno.[^255]
+- c. se gli emolumenti annuali per la gestione del conto non sono stati pagati da più di un anno.[^262]
 
-<sup>2bis</sup> Dal 1° gennaio 2026 l’UFAM chiude i conti per gestori con impegno di riduzione secondo l’articolo 31 della legge sul CO<sub>2</sub>. I gestori interessati hanno la possibilità di aprire un conto personale secondo l’articolo 57 capoverso 4.[^256]
+<sup>2bis</sup> Dal 1° gennaio 2026 l’UFAM chiude i conti per gestori con impegno di riduzione secondo l’articolo 31 della legge sul CO<sub>2</sub>. I gestori interessati hanno la possibilità di aprire un conto personale secondo l’articolo 57 capoverso 4.[^263]
 
-<sup>3</sup> Se un conto che deve essere chiuso presenta un saldo positivo, l’UFAM invita il titolare del conto a indicare entro 40 giorni lavorativi un altro conto sul quale devono essere trasferite le unità. Se a tale richiesta non segue riscontro, l’UFAM cancella le unità interessate.[^257]
+<sup>3</sup> Se un conto che deve essere chiuso presenta un saldo positivo, l’UFAM invita il titolare del conto a indicare entro 40 giorni lavorativi un altro conto sul quale devono essere trasferite le unità. Se a tale richiesta non segue riscontro, l’UFAM cancella le unità interessate.[^264]
 
-###### Art. 65[^258] Pubblicazione di informazioni e protezione dei dati
+###### Art. 65[^265] Pubblicazione di informazioni e protezione dei dati
 
 L’UFAM può pubblicare elettronicamente i seguenti dati contenuti nel registro dello scambio di quote di emissioni, sempre che il segreto di fabbricazione e il segreto d’affari siano tutelati:
 
@@ -1336,18 +1324,18 @@ L’UFAM può pubblicare elettronicamente i seguenti dati contenuti nel registro
   - 5. persone incaricate di convalidare le transazioni;
 - c. i diritti di emissione, i certificati di riduzione delle emissioni e gli attestati per ogni conto;
 - c<sup>bis</sup>. le transazioni;
-- d.[^259] per i partecipanti SSQE: i dati riguardanti gli impianti, gli aeromobili e le emissioni, la quantità di diritti di emissione assegnati a titolo gratuito e la quantità di diritti di emissione e di certificati di riduzione delle emissioni consegnati per adempiere all’obbligo;
-- d<sup>bis</sup>.[^260] per gli operatori di aeromobili gestiti da un’autorità estera fino all’entrata in vigore dell’accordo SSQE[^261]: i dati riguardanti gli aeromobili e le emissioni, la quantità di diritti di emissione assegnati a titolo gratuito e la quantità di diritti di emissione e di certificati di riduzione delle emissioni consegnati per adempiere all’obbligo, non prima del 2012;
-- d<sup>ter</sup>. [^262] per le aste: le offerte d’asta, la data e la quantità delle aste, la quantità minima e massima delle offerte, il prezzo e la quantità aggiudicati, i partecipanti ammessi all’asta;
-- e.[^263] per i progetti e i programmi di riduzione delle emissioni o di aumento delle prestazioni dei pozzi di carbonio in Svizzera e all’estero: la quantità di attestati rilasciati per ogni periodo di monitoraggio nonché il numero di conto per gestori o di conto personale sul quale sono rilasciati gli attestati per il progetto o il programma;
-- f.[^264] per le persone soggette all’obbligo di compensazione: l’ammontare dell’obbligo di compensazione, la quantità di attestati, di certificati di riduzione delle emissioni e di diritti di emissione consegnati per adempiere l’obbligo;
-- g.[^265] per gestori con impegno di riduzione: la quantità di certificati di riduzione delle emissioni, di diritti di emissione e di attestati consegnati per adempiere all’impegno di riduzione.
+- d.[^266] per i partecipanti SSQE: i dati riguardanti gli impianti, gli aeromobili e le emissioni, la quantità di diritti di emissione assegnati a titolo gratuito e la quantità di diritti di emissione e di certificati di riduzione delle emissioni consegnati per adempiere all’obbligo;
+- d<sup>bis</sup>.[^267] per gli operatori di aeromobili gestiti da un’autorità estera fino all’entrata in vigore dell’accordo SSQE[^268]: i dati riguardanti gli aeromobili e le emissioni, la quantità di diritti di emissione assegnati a titolo gratuito e la quantità di diritti di emissione e di certificati di riduzione delle emissioni consegnati per adempiere all’obbligo, non prima del 2012;
+- d<sup>ter</sup>. [^269] per le aste: le offerte d’asta, la data e la quantità delle aste, la quantità minima e massima delle offerte, il prezzo e la quantità aggiudicati, i partecipanti ammessi all’asta;
+- e.[^270] per i progetti e i programmi di riduzione delle emissioni o di aumento delle prestazioni dei pozzi di carbonio in Svizzera e all’estero: la quantità di attestati rilasciati per ogni periodo di monitoraggio, il numero di conto per gestori o di conto personale sul quale sono rilasciati gli attestati per il progetto o il programma nonché i numeri di serie degli attestati rilasciati;
+- f.[^271] per le persone soggette all’obbligo di compensazione: l’ammontare dell’obbligo di compensazione, la quantità di attestati, di certificati di riduzione delle emissioni e di diritti di emissione consegnati per adempiere l’obbligo;
+- g.[^272] per gestori con impegno di riduzione: la quantità di certificati di riduzione delle emissioni, di diritti di emissione e di attestati consegnati per adempiere all’impegno di riduzione.
 
 # Capitolo 5: Impegno di riduzione delle emissioni di gas serra
 
-## Sezione 1: Condizioni e contenuto[^266]
+## Sezione 1: Condizioni e contenuto[^273]
 
-###### Art. 66[^267] Condizioni
+###### Art. 66[^274] Condizioni
 
 <sup>1</sup> I gestori di impianti possono prendere un impegno di riduzione secondo l’articolo 31 capoverso 1 della legge sul CO<sub>2</sub> se le emissioni di gas serra generate dall’attività economica o di diritto pubblico corrispondono ad almeno il 60 per cento delle emissioni complessive di gas serra dell’ubicazione.
 
@@ -1373,45 +1361,47 @@ Un impegno di riduzione può essere assunto se gli impianti gestiti da enti pubb
 
 <sup>5</sup> I gestori di impianti che ricevono un contributo per la riduzione delle emissioni di CO<sub>2</sub> negli edifici non possono assumere alcun impegno di riduzione per l’anno in questione.
 
-###### Art. 66a[^268] Contenuto dell’impegno di riduzione
+###### Art. 66a[^275] Contenuto dell’impegno di riduzione
 
 <sup>1</sup>
 
 Con l’impegno di riduzione, il gestore si impegna a:
 
-- a. conseguire un aumento della propria efficienza in termini di emissioni di gas serra in linea con il proprio obiettivo di efficienza in termini di emissioni di gas serra desunto dalla convenzione sugli obiettivi secondo l’articolo 41 o 46 capoverso 2 LEne[^269], che tuttavia ammonti annualmente ad almeno il 2,25 per cento rispetto al valore iniziale della convenzione sugli obiettivi (impegno di riduzione con obiettivo di efficienza in termini di emissioni di gas serra); oppure
+- a. conseguire un aumento della propria efficienza in termini di emissioni di gas serra in linea con il proprio obiettivo di efficienza in termini di emissioni di gas serra desunto dalla convenzione sugli obiettivi secondo l’articolo 41 o 46 capoverso 2 LEne[^276], che tuttavia ammonti annualmente ad almeno il 2,25 per cento rispetto al valore iniziale della convenzione sugli obiettivi (impegno di riduzione con obiettivo di efficienza in termini di emissioni di gas serra); oppure
 - b. ottenere un effetto globale dei propri provvedimenti in linea con il proprio obiettivo basato sui provvedimenti desunto dalla convenzione sugli obiettivi secondo l’articolo 41 o 46 capoverso 2 LEne, che tuttavia corrisponda annualmente ad una riduzione delle emissioni di gas serra di almeno il 2,25 per cento rispetto al valore iniziale della convenzione sugli obiettivi (impegno di riduzione con obiettivo basato sui provvedimenti).
 
-<sup>2</sup> Il valore minimo del 2,25 per cento vale solo per le emissioni di gas serra dei combustibili fossili classici.
+<sup>1bis</sup> L’UFAM approva, su richiesta, un valore minimo inferiore al 2,25 per cento se un gestore dimostra, nel piano di decarbonizzazione, che una quota elevata di emissioni di gas serra viene generata dall’utilizzazione di calore di processo ad alta temperatura e che non è disponibile alcuna alternativa ragionevolmente esigibile all’impiego di combustibili fossili classici.[^277]
+
+<sup>2</sup> Il valore minimo del 2,25 per cento ed eventuali valori minimi per cui è stata approvata una riduzione secondo il capoverso 1<sup>bis</sup> valgono solo per le emissioni di gas serra dei combustibili fossili classici.[^278]
 
 <sup>3</sup> L’impegno di riduzione può comprendere anche provvedimenti con i quali il CO<sub>2</sub> è catturato e stoccato geologicamente o sequestrato chimicamente in via permanente all’interno di carbonati minerali impiegati in prodotti da costruzione secondo i requisiti di cui all’allegato 19.
 
 <sup>4</sup> Per la determinazione dell’obiettivo di efficienza in termini di emissioni di gas serra o dell’obiettivo basato sui provvedimenti sono considerati tutti i provvedimenti con una durata d’ammortamento fino a sei anni. Nel caso di provvedimenti infrastrutturali, in particolare provvedimenti relativi a edifici, a impianti durevoli e a impianti trasversali rispetto a prodotti o processi, vale una durata d’ammortamento fino a 12 anni.
 
-###### Art. 67[^270] Impegno di riduzione con obiettivo di efficienza in termini di emissioni di gas serra
+###### Art. 67[^279] Impegno di riduzione con obiettivo di efficienza in termini di emissioni di gas serra
 
 Possono prendere un impegno di riduzione con obiettivo di efficienza in termini di emissioni di gas serra i seguenti gestori di impianti:
 
 - a. i gestori i cui impianti nei due anni precedenti hanno emesso gas serra in quantità pari ad almeno 200 tonnellate di CO<sub>2</sub>eq all’anno; oppure
-- b. i gestori che intendono richiedere il rimborso del supplemento rete secondo l’articolo 39 LEne[^271].
+- b. i gestori che intendono richiedere il rimborso del supplemento rete secondo l’articolo 39 LEne[^280].
 
-###### Art. 68[^272] Impegno di riduzione con obiettivo basato sui provvedimenti
+###### Art. 68[^281] Impegno di riduzione con obiettivo basato sui provvedimenti
 
 Possono prendere un impegno di riduzione con obiettivo basato sui provvedimenti i gestori di impianti che nei due anni precedenti hanno emesso gas serra in quantità pari al massimo a 1500 tonnellate di CO<sub>2</sub>eq all’anno.
 
-###### Art. 68a[^273] Raggruppamento per l’impegno di riduzione
+###### Art. 68a[^282] Raggruppamento per l’impegno di riduzione
 
 <sup>1</sup> I gestori di impianti possono costituire un raggruppamento per l’impegno di riduzione se le condizioni di cui all’articolo 66 sono rispettate singolarmente per ogni ubicazione.
 
-<sup>2</sup> La convenzione sugli obiettivi del raggruppamento di cui all’articolo 41 o all’articolo 46 capoverso 2 LEne[^274] deve comprendere tutte le ubicazioni dei gestori partecipanti. Un raggruppamento può contare al massimo 50 ubicazioni. L’UFAM può concedere deroghe, su richiesta, laddove le ubicazioni siano gestite in modo centralizzato.
+<sup>2</sup> La convenzione sugli obiettivi del raggruppamento di cui all’articolo 41 o all’articolo 46 capoverso 2 LEne[^283] deve comprendere tutte le ubicazioni dei gestori partecipanti. Un raggruppamento può contare al massimo 50 ubicazioni. L’UFAM può concedere deroghe, su richiesta, laddove le ubicazioni siano gestite in modo centralizzato.
 
 <sup>3</sup> Nel piano di decarbonizzazione devono essere indicati i provvedimenti per ogni ubicazione. Un raggruppamento può presentare più di un piano di decarbonizzazione.
 
 <sup>4</sup> Il raggruppamento deve designare un rappresentante.
 
-## Sezione 2: Domanda di determinazione di un impegno di riduzione[^275]
+## Sezione 2: Domanda di determinazione di un impegno di riduzione[^284]
 
-###### Art. 69[^276]
+###### Art. 69[^285]
 
 <sup>1</sup> La domanda di determinazione di un impegno di riduzione deve essere presentata all’UFAM entro il 1° settembre dell’anno precedente tramite il Sistema di informazione e di documentazione secondo l’articolo 40*c* capoverso 1 della legge sul CO<sub>2</sub>.
 
@@ -1429,7 +1419,7 @@ La domanda deve contenere:
 - h. gli IDI;
 - i. informazioni sulla cassa di compensazione AVS competente e i numeri di conteggio AVS;
 - j. se il gestore, oltre agli impianti per i quali richiede la determinazione dell’impegno di riduzione, gestisce anche impianti per i quali non riceve il rimborso della tassa sul CO<sub>2</sub>o con i quali partecipa al SSQE: informazioni sulla delimitazione di tali impianti all’interno dei numeri di conteggio AVS del gestore;
-- k. la convenzione sugli obiettivi secondo l’articolo 41 o 46 capoverso 2 LEne[^277], incluso l’obiettivo di efficienza in termini di emissioni di gas serra o l’obiettivo basato sui provvedimenti perseguito.
+- k. la convenzione sugli obiettivi secondo l’articolo 41 o 46 capoverso 2 LEne[^286], incluso l’obiettivo di efficienza in termini di emissioni di gas serra o l’obiettivo basato sui provvedimenti perseguito.
 
 <sup>3</sup> Se necessario per la determinazione dell’impegno di riduzione, l’UFAM può chiedere ulteriori informazioni.
 
@@ -1437,11 +1427,11 @@ La domanda deve contenere:
 
 <sup>5</sup> Se le informazioni di cui al capoverso 2 lettere f e k non sono ancora disponibili al momento della presentazione della domanda, l’UFAM può, su richiesta, prorogare adeguatamente il termine per la presentazione di tali informazioni.
 
-###### Art. 70 e 71[^278]
+###### Art. 70 e 71[^287]
 
-## Sezione 3: Rapporto di monitoraggio e piano di decarbonizzazione[^279]
+## Sezione 3: Rapporto di monitoraggio e piano di decarbonizzazione[^288]
 
-###### Art. 72[^280] Rapporto di monitoraggio
+###### Art. 72[^289] Rapporto di monitoraggio
 
 <sup>1</sup> I gestori con un impegno di riduzione devono presentare annualmente all’UFE, entro il 31 maggio, un rapporto di monitoraggio nella forma prescritta.
 
@@ -1455,20 +1445,20 @@ Il rapporto di monitoraggio deve contenere le seguenti informazioni relative all
 - d. informazioni sull’evoluzione degli indicatori di produzione;
 - e. una contabilità dei combustibili;
 - f. informazioni su eventuali scostamenti dall’impegno di riduzione, con le relative motivazioni e i correttivi previsti;
-- g. informazioni sul tipo e sugli effetti dei provvedimenti stabiliti nella convenzione sugli obiettivi secondo l’articolo 41 o 46 capoverso 2 LEne[^281] che non possono essere computati all’adempimento dell’impegno di riduzione secondo l’articolo 72*d*; e
+- g. informazioni sul tipo e sugli effetti dei provvedimenti stabiliti nella convenzione sugli obiettivi secondo l’articolo 41 o 46 capoverso 2 LEne[^290] che non possono essere computati all’adempimento dell’impegno di riduzione secondo l’articolo 72*d*; e
 - h. una tabella riassuntiva sotto forma di serie temporale in cui i dati dell’anno di monitoraggio sono confrontati con quelli degli anni precedenti e con i valori obiettivo.
 
-<sup>3</sup> Se un provvedimento comprende l’impiego di combustibili rinnovabili, il gestore deve dimostrare che nel sistema di garanzie di origine gli sono state attribuite per combustibili e carburanti rinnovabili le garanzie di origine corrispondenti secondo la sezione 2*a* dell’ordinanza del 1° novembre 2017[^282] sull’energia (OEn). Se la garanzia può essere dimostrata, il fattore di emissione per questi combustibili è pari a zero. La quantità di combustibili rinnovabili deve essere indicata sulle fatture.
+<sup>3</sup> Se un provvedimento comprende l’impiego di combustibili rinnovabili, il gestore deve dimostrare che nel sistema di garanzie di origine gli sono state attribuite per combustibili e carburanti rinnovabili le garanzie di origine corrispondenti secondo la sezione 2*a* dell’ordinanza del 1° novembre 2017[^291] sull’energia (OEn). Se la garanzia può essere dimostrata, il fattore di emissione per questi combustibili è pari a zero. La quantità di combustibili rinnovabili deve essere indicata sulle fatture.
 
 <sup>4</sup> L’UFAM può chiedere le informazioni supplementari di cui necessita per valutare il monitoraggio.
 
-###### Art. 72a[^283] Contenuto del piano di decarbonizzazione
+###### Art. 72a[^292] Contenuto del piano di decarbonizzazione
 
 <sup>1</sup>
 
 Il piano di decarbonizzazione di cui all’articolo 31*a* lettera b della legge sul CO<sub>2</sub>deve contenere almeno:
 
-- a. una contabilizzazione di tutte le emissioni dirette di gas serra (art. 2 lett. b della legge federale del 30 settembre 2022[^284] sugli obiettivi in materia di protezione del clima, l’innovazione e il rafforzamento della sicurezza energetica [LOCli]) generate da combustibili fossili;
+- a.[^293] una contabilizzazione di tutte le emissioni dirette di gas serra (art. 2 lett. b LOCli[^294]) generate da combustibili fossili;
 - b. una descrizione degli impianti e dei processi esistenti;
 - c. un’analisi delle soluzioni con cui è possibile ridurre le emissioni di gas serra generate da combustibili fossili e della loro portata;
 - d. i provvedimenti da adottare sulla base dell’analisi di cui alla lettera c per ridurre le emissioni di gas serra generate da combustibili fossili; e
@@ -1485,11 +1475,11 @@ In merito ai provvedimenti di cui al capoverso 1 lettera d devono essere fornite
 
 <sup>3</sup> La consegna di attestati nazionali o internazionali non può essere fatta valere come provvedimento nell’ambito del piano di decarbonizzazione.
 
-###### Art. 72b[^285] Controllo del piano di decarbonizzazione
+###### Art. 72b[^295] Controllo del piano di decarbonizzazione
 
-Il piano di decarbonizzazione deve essere controllato da una persona registrata ai sensi dell’articolo 8 dell’ordinanza del 27 novembre 2024[^286] sulla protezione del clima o che lavora presso un’organizzazione privata cui si è fatto capo ai sensi dell’articolo 39 capoverso 2 della legge sul CO<sub>2</sub>.
+Il piano di decarbonizzazione deve essere controllato da una persona registrata ai sensi dell’articolo 8 dell’ordinanza del 27 novembre 2024[^296] sulla protezione del clima o che lavora presso un’organizzazione privata cui si è fatto capo ai sensi dell’articolo 39 capoverso 2 della legge sul CO<sub>2</sub>.
 
-###### Art. 72c[^287] Presentazione e aggiornamento del piano di decarbonizzazione
+###### Art. 72c[^297] Presentazione e aggiornamento del piano di decarbonizzazione
 
 <sup>1</sup> Il piano di decarbonizzazione deve essere presentato all’UFAM la prima volta entro il 31 dicembre del terzo anno dell’impegno di riduzione.
 
@@ -1497,7 +1487,7 @@ Il piano di decarbonizzazione deve essere controllato da una persona registrata 
 
 <sup>3</sup> La presentazione e l’aggiornamento del piano di decarbonizzazione avvengono per il tramite del sistema d’informazione e di documentazione gestito dall’UFAM in virtù dell’articolo 40*c* capoverso 1 della legge sul CO<sub>2</sub>.
 
-## Sezione 4:[^288] Adempimento dell’impegno di riduzione
+## Sezione 4:[^298] Adempimento dell’impegno di riduzione
 
 ###### Art. 72d Mancato computo delle riduzioni delle emissioni
 
@@ -1519,7 +1509,7 @@ Non sono computate all’adempimento dell’impegno di riduzione:
 Se gli impianti di un gestore generano più emissioni di gas serra per uno dei motivi indicati di seguito, le emissioni supplementari di gas serra non sono tenute in considerazione, su domanda, nella valutazione dell’adempimento dell’impegno di riduzione:
 
 - a. cambiamento del vettore energetico in base a una disposizione del Consiglio federale o a una raccomandazione del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) e del DATEC;
-- b. produzione di energia elettrica a seguito di un prelievo dalla riserva secondo l’ordinanza del 25 gennaio 2023[^289] sulla costituzione di una riserva di energia elettrica per l’inverno.
+- b. produzione di energia elettrica a seguito di un prelievo dalla riserva secondo l’ordinanza del 25 gennaio 2023[^299] sulla costituzione di una riserva di energia elettrica per l’inverno.
 
 <sup>2</sup> La domanda di non considerazione delle emissioni supplementari di gas serra deve essere presentata all’UFAM entro il 31 maggio dell’anno successivo nella forma da esso prescritta.
 
@@ -1531,9 +1521,9 @@ Essa deve contenere in particolare:
 - b. quantità delle emissioni supplementari di gas serra generate nell’anno precedente; e
 - c. periodo durante il quale, nell’anno precedente, è stato impiegato il vettore energetico sostituito o quello nuovo oppure è stata prodotta energia elettrica a seguito di un prelievo dalla riserva.
 
-## Sezione 5: Adeguamento e fine anticipata dell’impegno di riduzione[^290]
+## Sezione 5: Adeguamento e fine anticipata dell’impegno di riduzione[^300]
 
-###### Art. 73[^291] Obbligo di notifica in caso di cambiamenti
+###### Art. 73[^301] Obbligo di notifica in caso di cambiamenti
 
 I gestori di impianti notificano senza indugio all’UFAM qualsiasi cambiamento:
 
@@ -1543,7 +1533,7 @@ I gestori di impianti notificano senza indugio all’UFAM qualsiasi cambiamento:
 - d. della cassa di compensazione AVS o dei numeri di conteggio AVS;
 - e. delle informazioni di contatto delle persone competenti.
 
-###### Art. 73a[^292] Esclusione di un gestore da un impegno di riduzione di un raggruppamento
+###### Art. 73a[^302] Esclusione di un gestore da un impegno di riduzione di un raggruppamento
 
 <sup>1</sup>
 
@@ -1557,22 +1547,24 @@ Un gestore di impianti può essere escluso da un impegno di riduzione di un ragg
 
 <sup>2</sup> Per un’ubicazione il cui gestore è stato escluso da un impegno di riduzione non può più essere preso alcun impegno di riduzione.
 
-###### Art. 74[^293] Adeguamento dell’impegno di riduzione
+###### Art. 74[^303] Adeguamento dell’impegno di riduzione
 
 <sup>1</sup>
 
 L’UFAM adegua un impegno di riduzione laddove opportuno, in particolare, per uno dei seguenti motivi:
 
-- a. vengono adeguati i valori obiettivo della convenzione sugli obiettivi secondo l’articolo 41 o 46 capoverso 2 LEne[^294];
+- a. vengono adeguati i valori obiettivo della convenzione sugli obiettivi secondo l’articolo 41 o 46 capoverso 2 LEne[^304];
 - b. una convenzione sugli obiettivi secondo l’articolo 41 o 46 capoverso 2 LEne è sostituita da una nuova convenzione;
 - c. un gestore è escluso dall’impegno di riduzione (art. 73*a* o 74*c*); oppure
 - d. in base a una notifica secondo l’articolo 73, risulta che l’impegno di riduzione deve essere adeguato.
 
 <sup>2</sup> Un impegno di riduzione che è stato adeguato si applica retroattivamente dall’inizio dell’anno in cui le circostanze modificate hanno effetto per la prima volta.
 
-###### Art. 74a e 74b[^295]
+<sup>3</sup> L’UFAM adegua inoltre un impegno di riduzione se sono soddisfatte le condizioni di cui all’articolo 66*a*capoverso 1<sup>bis</sup>. L’impegno di riduzione adeguato si applica retroattivamente a partire da un momento definito dall’UFAM.[^305]
 
-###### Art. 74c[^296] Fine anticipata dell’impegno di riduzione
+###### Art. 74a e 74b[^306]
+
+###### Art. 74c[^307] Fine anticipata dell’impegno di riduzione
 
 <sup>1</sup> Un gestore che intende terminare anticipatamente il proprio impegno di riduzione per il 31 dicembre 2030 deve farne richiesta all’UFAM entro il 31 maggio 2031.
 
@@ -1583,27 +1575,11 @@ Un gestore che intende terminare anticipatamente il proprio impegno di riduzione
 - a. obbligo di partecipazione al SSQE a seguito di un aumento delle emissioni di gas serra degli impianti; oppure
 - b. nessun ulteriore utilizzo di combustibili fossili classici a scopo energetico per le proprie attività nell’esercizio ordinario.
 
-###### Art. 75[^297] Computo dei certificati di riduzione delle emissioni
+###### Art. 75[^308]
 
-<sup>1</sup>
+## Sezione 6: Inadempimento dell’impegno di riduzione e garanzia della sanzione[^309]
 
-Un gestore di impianti che non ha raggiunto il suo obiettivo di emissione o il suo obiettivo basato sui provvedimenti e al quale non sono stati rilasciati attestati di cui all’articolo 12 può farsi computare all’adempimento dell’impegno di riduzione certificati di riduzione delle emissioni nella misura seguente:
-
-- a. per gestori di impianti già soggetti negli anni 2008–2012 a un impegno di riduzione: l’8 per cento del quintuplo dei diritti di emissione ammessi come media annuale in questo periodo, dedotti i certificati di riduzione delle emissioni computati nello stesso periodo che non sono serviti al gestore all’adempimento dell’impegno di riduzione 2008–2012;
-- b. per gli altri gestori di impianti e le emissioni di gas serra: il 4,5 per cento delle emissioni di gas serra nel periodo 2013–2020;
-- c.[^298] per i gestori di impianti che prorogano fino alla fine del 2021 il proprio impegno di riduzione delle emissioni secondo l’articolo 31 capoverso 1<sup>bis</sup> della legge sul CO<sub>2</sub>: il 4,5 per cento delle emissioni di gas serra nel periodo 2013–2021.
-
-<sup>2</sup>
-
-La quantità di certificati di riduzione delle emissioni computabili di cui al capoverso 1:
-
-- a. per un gestore di impianti soggetto soltanto temporaneamente negli anni 2013–2020 a un impegno di riduzione: è ridotta proporzionalmente a questo lasso di tempo;
-- b.[^299] per un gestore di impianti che, fino al 2021 produce rispetto al 2012 anche energia elettrica utilizzata al di fuori degli impianti: è aumentata del 50 per cento della prestazione di riduzione supplementare che si rende necessaria;
-- c. per un gestore di impianti di cui al capoverso 1 lettera a, il cui obiettivo di emissione o il cui obiettivo basato sui provvedimenti è adeguato: è aumentata o diminuita in funzione dell’adeguamento; la quantità di certificati di riduzione delle emissioni computabili viene ridotta al massimo all’8 per cento del quintuplo dei diritti di emissione ammessi come media annuale negli anni 2008–2012, dedotti i certificati di riduzione delle emissioni computati nello stesso periodo.
-
-## Sezione 6: Inadempimento dell’impegno di riduzione e garanzia della sanzione[^300]
-
-###### Art. 76[^301] Inadempimento dell’impegno di riduzione
+###### Art. 76[^310] Inadempimento dell’impegno di riduzione
 
 <sup>1</sup> Se un gestore di impianti non adempie al proprio impegno di riduzione perché non rispetta i valori obiettivo nel 2030 o nel 2040, l’UFAM decide la sanzione di cui all’articolo 32 della legge sul CO<sub>2</sub>.
 
@@ -1611,15 +1587,15 @@ La quantità di certificati di riduzione delle emissioni computabili di cui al c
 
 <sup>3</sup> Il termine per il pagamento della sanzione è di 30 giorni dalla data della notifica della decisione. In caso di pagamento tardivo è addebitato un interesse di mora. Il DFF ne stabilisce il tasso.
 
-###### Art. 77[^302] Garanzia della sanzione
+###### Art. 77[^311] Garanzia della sanzione
 
 Se un gestore di impianti rischia di non rispettare i valori obiettivo, l’UFAM può chiedere all’Ufficio federale della dogana e della sicurezza dei confini (UDSC) la garanzia della sanzione prevista dall’articolo 32 della legge sul CO<sub>2</sub> fino a quando tale rischio cessa di esistere.
 
-###### Art. 78[^303]
+###### Art. 78[^312]
 
-## Sezione 7: Pubblicazione di informazioni[^304]
+## Sezione 7: Pubblicazione di informazioni[^313]
 
-###### Art. 79[^305]
+###### Art. 79[^314]
 
 Sempre che siano tutelati il segreto di fabbricazione e il segreto d’affari, l’UFAM può pubblicare informazioni sui gestori di impianti con un impegno di riduzione. Tali informazioni comprendono in particolare:
 
@@ -1630,11 +1606,11 @@ Sempre che siano tutelati il segreto di fabbricazione e il segreto d’affari, l
 
 # Capitolo 6: …
 
-###### Art. 80 a 85[^306]
+###### Art. 80–85[^315]
 
-# Capitolo 7: Provvedimenti relativi ai carburanti fossili[^307]
+# Capitolo 7: Provvedimenti relativi ai carburanti fossili[^316]
 
-## Sezione 1: Compensazione delle emissioni di CO<sub>2</sub>di carburanti fossili[^308]
+## Sezione 1: Compensazione delle emissioni di CO<sub>2</sub>di carburanti fossili[^317]
 
 ###### Art. 86 Obbligo di compensazione
 
@@ -1645,9 +1621,9 @@ Sempre che siano tutelati il segreto di fabbricazione e il segreto d’affari, l
 - a. immette in consumo carburanti secondo l’allegato 10; oppure
 - b. converte gas fossili usati come combustibile in gas usato come carburante di cui all’allegato 10.
 
-<sup>2</sup> Non devono essere compensate le emissioni di CO<sub>2</sub>di carburanti completamente esentati dall’imposta sugli oli minerali conformemente all’articolo 17 della legge federale del 21 giugno 1996[^309] sull’imposizione degli oli minerali.
+<sup>2</sup> Non devono essere compensate le emissioni di CO<sub>2</sub>di carburanti completamente esentati dall’imposta sugli oli minerali conformemente all’articolo 17 della legge federale del 21 giugno 1996[^318] sull’imposizione degli oli minerali.
 
-###### Art. 87[^310] Deroga all’obbligo di compensazione in caso di piccole quantità
+###### Art. 87[^319] Deroga all’obbligo di compensazione in caso di piccole quantità
 
 <sup>1</sup> L’obbligo di cui all’articolo 86 capoverso 1 non si applica alle persone che nei tre anni precedenti hanno immesso in consumo quantità di carburanti la cui utilizzazione energetica comporta emissioni inferiori a 10 000 tonnellate di CO<sub>2</sub>l’anno.
 
@@ -1661,13 +1637,13 @@ Sempre che siano tutelati il segreto di fabbricazione e il segreto d’affari, l
 
 <sup>3</sup> Deve designare un rappresentante.
 
-<sup>4</sup> La sede del rappresentante è considerata l’unico recapito.[^311]
+<sup>4</sup> La sede del rappresentante è considerata l’unico recapito.[^320]
 
-###### Art. 89[^312] Aliquota di compensazione
+###### Art. 89[^321] Aliquota di compensazione
 
 <sup>1</sup> Devono essere compensate le emissioni di CO<sub>2</sub>prodotte dall’utilizzazione energetica dei carburanti immessi in consumo nell’anno in questione.
 
-<sup>2</sup> La quota di emissioni di CO<sub>2</sub>da compensare (aliquota di compensazione) in Svizzera ammonta almeno al 12 per cento a partire dal 2025.[^313]
+<sup>2</sup> La quota di emissioni di CO<sub>2</sub>da compensare (aliquota di compensazione) in Svizzera ammonta almeno al 12 per cento a partire dal 2025.[^322]
 
 <sup>3</sup>
 
@@ -1678,15 +1654,15 @@ L’aliquota di compensazione ammonta complessivamente:
 - c. per l’anno 2027: al 35 per cento;
 - d. per l’anno 2028: al 40 per cento;
 - e. per l’anno 2029: al 45 per cento;
-- f. per l’anno 2030: al 50 per cento.[^314]
+- f. per l’anno 2030: al 50 per cento.[^323]
 
 <sup>4</sup> Le emissioni di CO<sub>2</sub> di ogni carburante sono calcolate in base ai fattori di emissione secondo l’allegato 10.
 
-<sup>5</sup> Nel 2027 l’UFAM esamina l’ammontare delle aliquote di compensazione; tiene conto delle emissioni attuali correlate ai trasporti e dei prezzi degli attestati internazionali.[^315]
+<sup>5</sup> Nel 2027 l’UFAM esamina l’ammontare delle aliquote di compensazione; tiene conto delle emissioni attuali correlate ai trasporti e dei prezzi degli attestati internazionali.[^324]
 
-###### Art. 90[^316] Misure di compensazione ammesse
+###### Art. 90[^325] Misure di compensazione ammesse
 
-<sup>1</sup> Per l’adempimento dell’obbligo di compensazione è ammessa la consegna di attestati per le riduzioni delle emissioni o l’aumento delle prestazioni dei pozzi di carbonio; non è ammessa la consegna di attestati internazionali per il gas rinnovabile estero trasportato in condotta.[^317]
+<sup>1</sup> Per l’adempimento dell’obbligo di compensazione è ammessa la consegna di attestati per le riduzioni delle emissioni o l’aumento delle prestazioni dei pozzi di carbonio; non è ammessa la consegna di attestati internazionali per il gas rinnovabile estero trasportato in condotta.[^326]
 
 <sup>2</sup> Se non adempiono più il requisito della permanenza di cui all’articolo 5 capoverso 2, gli attestati consegnati non possono più essere computati per l’adempimento dell’obbligo di compensazione.
 
@@ -1694,13 +1670,13 @@ L’aliquota di compensazione ammonta complessivamente:
 
 ###### Art. 91 Adempimento dell’obbligo di compensazione
 
-<sup>1</sup> La persona soggetta all’obbligo di compensazione delle emissioni di CO<sub>2</sub>adempie al proprio obbligo di compensazione entro il 31 dicembre dell’anno successivo.[^318]
+<sup>1</sup> La persona soggetta all’obbligo di compensazione delle emissioni di CO<sub>2</sub>adempie al proprio obbligo di compensazione entro il 31 dicembre dell’anno successivo.[^327]
 
-<sup>2</sup> Per l’adempimento dell’obbligo di compensazione in Svizzera nel 2030 sono computati esclusivamente le riduzioni delle emissioni o l’aumento delle prestazioni dei pozzi di carbonio conseguiti nel 2030.[^319]
+<sup>2</sup> Per l’adempimento dell’obbligo di compensazione in Svizzera nel 2030 sono computati esclusivamente le riduzioni delle emissioni o l’aumento delle prestazioni dei pozzi di carbonio conseguiti nel 2030.[^328]
 
-<sup>3</sup> …[^320]
+<sup>3</sup> …[^329]
 
-<sup>4</sup> Con l’adempimento dell’obbligo di compensazione, la persona soggetta all’obbligo di compensazione riferisce in maniera dettagliata e trasparente sui costi per tonnellata di CO<sub>2</sub>compensata.[^321]
+<sup>4</sup> Con l’adempimento dell’obbligo di compensazione, la persona soggetta all’obbligo di compensazione riferisce in maniera dettagliata e trasparente sui costi per tonnellata di CO<sub>2</sub>compensata.[^330]
 
 <sup>5</sup>
 
@@ -1708,23 +1684,29 @@ In una banca dati tenuta dall’UFAM, per ogni persona soggetta all’obbligo di
 
 - a. la quantità delle emissioni di CO<sub>2</sub>che devono essere compensate;
 - b. la quantità di attestati non ancora utilizzati per l’adempimento dell’obbligo di compensazione;
-- c. l’ammontare dei costi per tonnellata di CO<sub>2</sub>compensata.[^322]
+- c. l’ammontare dei costi per tonnellata di CO<sub>2</sub>compensata.[^331]
 
 ###### Art. 92 Inadempimento dell’obbligo di compensazione
 
 <sup>1</sup> Se la persona soggetta all’obbligo di compensazione non adempie a tale obbligo entro il termine stabilito, l’UFAM fissa un termine supplementare adeguato.
 
-<sup>2</sup> Se la persona soggetta all’obbligo di compensazione non adempie a tale obbligo neanche dopo la scadenza di quest’ultimo termine, l’UFAM decide la sanzione di cui all’articolo 28*e*[^323] della legge sul CO<sub>2</sub>.
+<sup>2</sup> Se la persona soggetta all’obbligo di compensazione non adempie a tale obbligo neanche dopo la scadenza di quest’ultimo termine, l’UFAM decide la sanzione di cui all’articolo 28*e*[^332] della legge sul CO<sub>2</sub>.
 
-<sup>3</sup> Il termine di pagamento è di 30 giorni dalla data della notifica della decisione. In caso di pagamento tardivo è addebitato un interesse di mora. Il DFF ne stabilisce il tasso.[^324]
+<sup>3</sup> Il termine di pagamento è di 30 giorni dalla data della notifica della decisione. In caso di pagamento tardivo è addebitato un interesse di mora. Il DFF ne stabilisce il tasso.[^333]
 
-<sup>4</sup> Il termine per la consegna degli attestati è il 1° giugno dell’anno successivo.[^325]
+<sup>4</sup> Il termine per la consegna degli attestati è il 1° giugno dell’anno successivo.[^334]
 
-## Sezione 2: ...
+## Sezione 2:[^335] Messa a disposizione e miscelazione di carburanti per l’aviazione a basso tenore di emissioni, rinnovabili e sintetici rinnovabili
 
-###### Art. 92a e 92b[^326]
+###### Art. 92a Campo d’applicazione territoriale
 
-# Capitolo 7a: [^327] Computo della prestazione di riduzione dei combustibili e carburanti rinnovabili
+L’obbligo di messa a disposizione e di miscelazione di carburanti per l’aviazione a basso tenore di emissioni, rinnovabili e sintetici rinnovabili secondo l’articolo 28*f* della legge sul CO<sub>2</sub> si applica agli aeroporti nazionali di Zurigo e Ginevra.
+
+###### Art. 92b Prova dell’adempimento dell’obbligo di miscelazione
+
+Come prova dell’adempimento dell’obbligo di miscelazione secondo l’articolo 28*f* della legge sul CO<sub>2</sub> mediante l’utilizzo di carburanti per l’aviazione a basso tenore di emissioni, rinnovabili e sintetici rinnovabili messi in commercio in Svizzera deve essere impiegata una garanzia di origine valida.
+
+# Capitolo 7a: [^336] Computo della prestazione di riduzione dei combustibili e carburanti rinnovabili
 
 ## Sezione 1: Principio
 
@@ -1734,8 +1716,8 @@ In una banca dati tenuta dall’UFAM, per ogni persona soggetta all’obbligo di
 
 La prestazione di riduzione dei combustibili e carburanti rinnovabili e dei carburanti per l’aviazione a basso tenore di emissioni può essere computata nel quadro di un provvedimento secondo la legge sul CO<sub>2</sub> se:
 
-- a. i combustibili e carburanti adempiono i requisiti dell’ordinanza del 2 aprile 2025[^328] sull’immissione in commercio di combustibili e carburanti rinnovabili o a basso tenore di emissioni (OCoCr); e
-- b. è disponibile una garanzia di origine secondo la sezione 2*a* OEn[^329] attribuita al provvedimento in questione secondo la legge sul CO<sub>2</sub>.
+- a. i combustibili e carburanti adempiono i requisiti dell’ordinanza del 2 aprile 2025[^337] sull’immissione in commercio di combustibili e carburanti rinnovabili o a basso tenore di emissioni (OCoCr); e
+- b. è disponibile una garanzia di origine secondo la sezione 2*a* OEn[^338] attribuita al provvedimento in questione secondo la legge sul CO<sub>2</sub>.
 
 <sup>2</sup> L’attribuzione della garanzia di origine al rispettivo provvedimento per i gestori di impianti e gli operatori di aeromobili avviene ad opera dei fornitori dei combustibili o carburanti.
 
@@ -1788,7 +1770,7 @@ I partecipanti al SSQE e i gestori con impegno di riduzione possono farsi comput
 Sono sottoposte alla tassa sul CO<sub>2</sub>la produzione, l’estrazione e l’importazione di:
 
 - a. carbone;
-- b. altri combustibili secondo l’articolo 2 capoverso 1 della legge sul CO<sub>2</sub>, purché siano assoggettati all’imposta sugli oli minerali conformemente alla legge federale del 21 giugno 1996[^330] sull’imposizione degli oli minerali.
+- b. altri combustibili secondo l’articolo 2 capoverso 1 della legge sul CO<sub>2</sub>, purché siano assoggettati all’imposta sugli oli minerali conformemente alla legge federale del 21 giugno 1996[^339] sull’imposizione degli oli minerali.
 
 ###### Art. 94 Aliquota della tassa
 
@@ -1805,11 +1787,11 @@ L’aliquota della tassa è aumentata come segue:
   a partire dal 1° gennaio 2018:
   - 1. a 96 franchi per tonnellata di CO<sub>2</sub>, se nel 2016 le emissioni di CO<sub>2</sub>derivanti dai combustibili sono state superiori al 73 per cento di quelle del 1990,
   - 2. a 120 franchi per tonnellata di CO<sub>2</sub>, se nel 2016 le emissioni di CO<sub>2</sub>derivanti dai combustibili sono state superiori al 76 per cento di quelle del 1990;
-- d.[^331] a partire dal 1° gennaio 2022: a 120 franchi per tonnellata di CO<sub>2</sub>, se nel 2020 le emissioni di CO<sub>2</sub>derivanti dai combustibili sono state superiori al 67 per cento di quelle del 1990.
+- d.[^340] a partire dal 1° gennaio 2022: a 120 franchi per tonnellata di CO<sub>2</sub>, se nel 2020 le emissioni di CO<sub>2</sub>derivanti dai combustibili sono state superiori al 67 per cento di quelle del 1990.
 
 <sup>2</sup> La tassa sul CO<sub>2</sub>è riscossa applicando la tariffa riportata nell’allegato 11.
 
-###### Art. 95[^332] Prova del versamento della tassa
+###### Art. 95[^341] Prova del versamento della tassa
 
 Chi commercia in combustibili di cui all’articolo 93 deve indicare sulle fatture emesse agli acquirenti la quantità di combustibile soggetta alla tassa sul CO<sub>2</sub>e l’aliquota applicata per la tassa.
 
@@ -1819,11 +1801,11 @@ Chi commercia in combustibili di cui all’articolo 93 deve indicare sulle fattu
 
 <sup>1</sup>
 
-Il rimborso della tassa sul CO<sub>2</sub>può essere chiesto da gestori di impianti e persone che:[^333]
+Il rimborso della tassa sul CO<sub>2</sub>può essere chiesto da gestori di impianti e persone che:[^342]
 
 - a. sono esenti dal pagamento della tassa sul CO<sub>2</sub>;
 - b. gestiscono impianti di cogenerazione che non partecipano al SSQE né hanno preso un impegno di riduzione (art. 32*a* cpv. 1 della legge sul CO<sub>2</sub>); oppure
-- c. utilizzano a scopo non energetico i combustibili per i quali è applicata la tassa (art. 32*c* della legge sul CO<sub>2</sub>).[^334]
+- c. utilizzano a scopo non energetico i combustibili per i quali è applicata la tassa (art. 32*c* della legge sul CO<sub>2</sub>).[^343]
 
 <sup>2</sup>
 
@@ -1831,13 +1813,15 @@ Sono esenti dal pagamento della tassa sul CO<sub>2</sub>:
 
 - a. i gestori di impianti che partecipano al SSQE (art. 17 della legge sul CO<sub>2</sub>); e
 - b. *abrogata*
-- c. i gestori di impianti con impegno di riduzione (art. 31 e 31*a* della legge sul CO<sub>2</sub>).[^335]
+- c. i gestori di impianti con impegno di riduzione (art. 31 e 31*a* della legge sul CO<sub>2</sub>).[^344]
 
-###### Art. 96a[^336]
+###### Art. 96a[^345]
 
-###### Art. 96b[^337] Rimborso per i gestori di centrali termoelettriche a combustibili fossili
+###### Art. 96b[^346] Rimborso per i gestori di centrali termoelettriche a combustibili fossili
 
-<sup>1</sup> Un gestore di centrali termoelettriche a combustibili fossili su richiesta riceve il rimborso della differenza tra la tassa sul CO<sub>2</sub>pagata per i combustibili e il prezzo minimo secondo l’articolo 17 della legge sul CO<sub>2</sub>.
+<sup>1</sup> Un gestore di centrali termoelettriche a combustibili fossili su richiesta riceve il rimborso della differenza tra la tassa sul CO<sub>2</sub> pagata per i combustibili utilizzati nel periodo di richiesta e il prezzo minimo secondo l’articolo 17 della legge sul CO<sub>2</sub>.[^347]
+
+<sup>1bis</sup> Per comprovare la quantità di combustibili utilizzati, il gestore deve effettuare rilevamenti sulle entrate, sulle uscite e sui consumi dei combustibili, nonché sulle scorte.[^348]
 
 <sup>2</sup>
 
@@ -1848,42 +1832,42 @@ Sono considerati centrali termoelettriche a combustibili fossili gli impianti ch
 - c. vendono l’elettricità a terzi;
 - d. operano su un sito per almeno due anni o per più di 50 ore all’anno;
 - e. non sono utilizzati esclusivamente per la ricerca, lo sviluppo e la verifica di nuovi prodotti e processi; e
-- f. la cui funzione principale non è lo smaltimento di rifiuti urbani o speciali di cui all’articolo 3 lettere a o c OPSR[^338].
+- f. la cui funzione principale non è lo smaltimento di rifiuti urbani o speciali di cui all’articolo 3 lettere a o c OPSR[^349].
 
-<sup>3</sup> Per la valutazione dei costi esterni di cui all’articolo 17 della legge sul CO<sub>2</sub>l’UFAM tiene conto in modo particolare dello stato attuale delle conoscenze scientifiche.
+<sup>3</sup> Per la valutazione dei costi esterni di cui all’articolo 17 della legge sul CO<sub>2</sub> l’UFAM si basa sui costi sostenuti per riparare i danni causati dall’emissione di gas serra; a tale scopo tiene conto dello stato attuale delle conoscenze scientifiche.[^350]
 
-<sup>4</sup> Il gestore deve ottenere dall’UFAM, entro il 30 giugno, una conferma della quantità di combustibile che dà diritto al rimborso e dell’entità del rimborso parziale. Deve presentare i prezzi per l’acquisto dei diritti di emissione dei 12 mesi precedenti e i relativi giustificativi. L’UFAM può chiedere informazioni supplementari di cui necessita per il rilascio della conferma.[^339]
+<sup>4</sup> Il gestore deve ottenere dall’UFAM, entro il 30 giugno, una conferma della quantità di combustibile che dà diritto al rimborso e dell’entità del rimborso parziale. Deve presentare i prezzi per l’acquisto dei diritti di emissione dei 12 mesi precedenti e i relativi giustificativi. L’UFAM può chiedere informazioni supplementari di cui necessita per il rilascio della conferma.[^351]
 
-<sup>5</sup> Se il gestore non presenta alcun dato verificabile relativo agli importi pagati, si suppone un valore di franchi zero.[^340]
+<sup>5</sup> Se il gestore non presenta alcun dato verificabile relativo agli importi pagati, si suppone un valore di franchi zero.[^352]
 
-<sup>6</sup> Entro sei mesi dal rilascio della conferma dell’UFAM, il gestore può chiedere all’UDSC, nella forma da esso prescritta, il versamento dell’importo da rimborsare.[^341]
+<sup>6</sup> Entro sei mesi dal rilascio della conferma dell’UFAM, il gestore può chiedere all’UDSC, nella forma da esso prescritta, il versamento dell’importo da rimborsare.[^353]
 
-<sup>7</sup> Su richiesta, devono essere presentate all’UDSC la conferma dell’UFAM e le fatture relative alle tasse sul CO<sub>2</sub>versate.[^342]
+<sup>7</sup> Su richiesta, devono essere presentate all’UDSC la conferma dell’UFAM e le fatture relative alle tasse sul CO<sub>2</sub>versate.[^354]
 
 <sup>8</sup>
 
 Il diritto al rimborso decade se:
 
 - a. la conferma dell’UFAM non viene ottenuta entro il termine stabilito; o
-- b. il versamento dell’importo da rimborsare non è richiesto all’UDSC entro il termine stabilito.[^343]
+- b. il versamento dell’importo da rimborsare non è richiesto all’UDSC entro il termine stabilito.[^355]
 
-###### Art. 97 Domanda di restituzione[^344]
+###### Art. 97 Domanda di restituzione[^356]
 
-<sup>1</sup> La domanda di restituzione deve essere presentata all’UDSC nella forma da esso prescritta.[^345]
+<sup>1</sup> La domanda di restituzione deve essere presentata all’UDSC nella forma da esso prescritta.[^357]
 
-<sup>2</sup> Deve contenere il tipo e la quantità di combustibile per ogni acquisto.[^346]
+<sup>2</sup> Deve contenere il tipo e la quantità di combustibile per ogni acquisto.[^358]
 
-<sup>3</sup> L’UDSC[^347] può chiedere ulteriori prove di cui necessita per restituire la tassa. In particolare devono essergli presentate su sua richiesta le fatture relative alle tasse sul CO<sub>2</sub>versate.[^348]
+<sup>3</sup> L’UDSC[^359] può chiedere ulteriori prove di cui necessita per restituire la tassa. In particolare devono essergli presentate su sua richiesta le fatture relative alle tasse sul CO<sub>2</sub>versate.[^360]
 
-###### Art. 98 Periodicità della restituzione[^349]
+###### Art. 98 Periodicità della restituzione[^361]
 
-<sup>1</sup> Una domanda di restituzione può contemplare un periodo di 1–12 mesi.[^350]
+<sup>1</sup> Una domanda di restituzione può contemplare un periodo di 1–12 mesi.[^362]
 
-<sup>2</sup> Deve essere presentata entro sei mesi dalla chiusura dell’anno d’esercizio nel quale il combustibile soggetto alla tassa sul CO<sub>2</sub>è stato acquistato.[^351]
+<sup>2</sup> Deve essere presentata entro sei mesi dalla chiusura dell’anno d’esercizio nel quale il combustibile soggetto alla tassa sul CO<sub>2</sub>è stato acquistato.[^363]
 
 <sup>3</sup> Il diritto alla restituzione si estingue qualora la domanda non sia inoltrata entro il termine stabilito.
 
-###### Art. 98a[^352] Rimborso per i gestori di impianti di cogenerazione che non partecipano al SSQE né hanno preso un impegno di riduzione
+###### Art. 98a[^364] Rimborso per i gestori di impianti di cogenerazione che non partecipano al SSQE né hanno preso un impegno di riduzione
 
 <sup>1</sup> Un gestore di impianti che non partecipa al SSQE né ha preso un impegno di riduzione e gestisce impianti di cogenerazione di cui all’articolo 32*a* capoverso 1 della legge sul CO<sub>2</sub>su richiesta ottiene per ciascun impianto di cogenerazione che presenta una potenza termica di almeno 0,5 MW e al massimo 20 MW il rimborso del 60 per cento della tassa sul CO<sub>2</sub> sui combustibili impiegati per la produzione di energia elettrica.
 
@@ -1899,31 +1883,31 @@ Il gestore di impianti di cogenerazione ha diritto al rimborso del restante 40 p
 
 <sup>3</sup> Su richiesta l’UFAM può prorogare il termine di cui al capoverso 2 lettera e di due anni.
 
-###### Art. 98b[^353] Domanda di rimborso per i gestori di impianti di cogenerazione che non partecipano al SSQE né hanno preso un impegno di riduzione[^354]
+###### Art. 98b[^365] Domanda di rimborso per i gestori di impianti di cogenerazione che non partecipano al SSQE né hanno preso un impegno di riduzione[^366]
 
 <sup>1</sup>
 
-Un gestore di impianti di cogenerazione che non partecipa al SSQE né ha assunto un impegno di riduzione deve ottenere dall’UFAM, entro il 30 giugno, una conferma della quantità di combustibile che dà diritto al rimborso. Deve presentare in particolare le indicazioni seguenti:[^355]
+Un gestore di impianti di cogenerazione che non partecipa al SSQE né ha assunto un impegno di riduzione deve ottenere dall’UFAM, entro il 30 giugno, una conferma della quantità di combustibile che dà diritto al rimborso. Deve presentare in particolare le indicazioni seguenti:[^367]
 
 - a. l’indicazione della quantità dei combustibili gravati dalla tassa impiegati per la produzione di elettricità, calcolata sulla base della quantità di elettricità annuale comprovata nella garanzia di origine e del potere calorifico del vettore energetico utilizzato;
-- b. la garanzia di origine secondo l’articolo 9 capoverso 1 LEne[^356];
+- b. la garanzia di origine secondo l’articolo 9 capoverso 1 LEne[^368];
 - c. indicazioni sulla potenza termica;
 - d. il rapporto di monitoraggio;
 - e. indicazioni sull’evoluzione annuale delle emissioni di CO<sub>2</sub>generate dalla produzione misurata di elettricità;
-- f.[^357] l’attestazione del Cantone di ubicazione circa il rispetto dei valori limite di emissione di cui all’ordinanza del 16 dicembre 1985[^358] contro l’inquinamento atmosferico;
+- f.[^369] l’attestazione del Cantone di ubicazione circa il rispetto dei valori limite di emissione di cui all’ordinanza del 16 dicembre 1985[^370] contro l’inquinamento atmosferico;
 - g. indicazioni sulle misure previste;
-- h. e i.[^359] …
-- j.[^360] la conferma che per l’esercizio di impianti di cogenerazione sono stati utilizzati combustibili assoggettati alla tassa nonché l’aliquota della tassa sul CO<sub>2</sub>applicata.
+- h. e i.[^371] …
+- j.[^372] la conferma che per l’esercizio di impianti di cogenerazione sono stati utilizzati combustibili assoggettati alla tassa nonché l’aliquota della tassa sul CO<sub>2</sub>applicata.
 
-<sup>2</sup> ...[^361]
+<sup>2</sup> …[^373]
 
-<sup>3</sup> Entro sei mesi dal rilascio della conferma dell’UFAM, il gestore può chiedere all’UDSC, nella forma da esso prescritta, il versamento dell’importo da rimborsare.[^362]
+<sup>3</sup> Entro sei mesi dal rilascio della conferma dell’UFAM, il gestore può chiedere all’UDSC, nella forma da esso prescritta, il versamento dell’importo da rimborsare.[^374]
 
-<sup>3bis</sup> Su richiesta, devono essere presentate all’UDSC la conferma dell’UFAM e le fatture relative alle tasse sul CO<sub>2</sub>versate.[^363]
+<sup>3bis</sup> Su richiesta, devono essere presentate all’UDSC la conferma dell’UFAM e le fatture relative alle tasse sul CO<sub>2</sub>versate.[^375]
 
 <sup>4</sup> Il rapporto di monitoraggio secondo il capoverso 1 lettera d deve fornire in particolare indicazioni sull’evoluzione delle emissioni di CO<sub>2</sub>generate dalla produzione di elettricità, nonché una descrizione delle misure e degli investimenti attuati. L’UFAM emana disposizioni concernenti la forma del rapporto.
 
-###### Art. 98c[^364] Periodicità del rimborso per i gestori di impianti di cogenerazione che non partecipano al SSQE né hanno preso un impegno di riduzione[^365]
+###### Art. 98c[^376] Periodicità del rimborso per i gestori di impianti di cogenerazione che non partecipano al SSQE né hanno preso un impegno di riduzione[^377]
 
 <sup>1</sup> La domanda di rimborso secondo l’articolo 98*b* viene presentata per un periodo di 12 mesi e vale per i carburanti consumati nell’anno precedente o nell’anno contabile scaduto l’anno precedente.
 
@@ -1934,9 +1918,9 @@ Un gestore di impianti di cogenerazione che non partecipa al SSQE né ha assunto
 Il diritto al rimborso decade se:
 
 - a. la conferma dell’UFAM non viene ottenuta entro il termine stabilito; o
-- b. il versamento dell’importo da rimborsare non è richiesto all’UDSC entro il termine stabilito.[^366]
+- b. il versamento dell’importo da rimborsare non è richiesto all’UDSC entro il termine stabilito.[^378]
 
-###### Art. 98d[^367] Inadempimento dell’obbligo di investire per i gestori di impianti di cogenerazione che non partecipano al SSQE né hanno preso un impegno di riduzione
+###### Art. 98d[^379] Inadempimento dell’obbligo di investire per i gestori di impianti di cogenerazione che non partecipano al SSQE né hanno preso un impegno di riduzione
 
 <sup>1</sup> Se un gestore di impianti di cogenerazione che non partecipa al SSQE né ha assunto un impegno di riduzione non adempie l’obbligo di investire di cui all’articolo 32*b* capoverso 2 della legge sul CO<sub>2</sub>, l’UFAM decide la restituzione del 40 per cento dell’importo ricevuto a titolo di rimborso.
 
@@ -1946,7 +1930,7 @@ Il diritto al rimborso decade se:
 
 <sup>1</sup> Chi utilizza a scopo non energetico combustibili assoggettati alla tassa e intende chiedere la restituzione della tassa deve comprovare le quantità non utilizzate a scopo energetico. A tal fine, deve effettuare rilevamenti (controlli del consumo) sulle entrate, sulle uscite e sul consumo dei combustibili, nonché sulle scorte.
 
-<sup>1bis</sup> L’UDSC può accordare sulla base della quantità acquistata il rimborso della tassa per combustibili non utilizzati a scopo energetico, purché le condizioni aziendali della persona richiedente non suscitino dubbi sull’utilizzazione a scopo non energetico e la persona richiedente conferma in modo vincolante all’UDSC l’utilizzazione a scopo non energetico dei combustibili.[^368]
+<sup>1bis</sup> L’UDSC può accordare sulla base della quantità acquistata il rimborso della tassa per combustibili non utilizzati a scopo energetico, purché le condizioni aziendali della persona richiedente non suscitino dubbi sull’utilizzazione a scopo non energetico e la persona richiedente conferma in modo vincolante all’UDSC l’utilizzazione a scopo non energetico dei combustibili.[^380]
 
 <sup>2</sup> La domanda di restituzione deve essere presentata all’UDSC nella forma prescritta da quest’ultimo.
 
@@ -1956,23 +1940,23 @@ Deve contenere informazioni riguardanti:
 
 - a. il tipo di utilizzo a scopo non energetico;
 - b. la quantità e il tipo dei combustibili utilizzati a scopo non energetico;
-- c.[^369] ...
+- c.[^381] …
 
-<sup>4</sup> L’UDSC può chiedere ulteriori prove di cui necessita per restituire la tassa. In particolare devono essergli presentate, su sua richiesta, le fatture relative alle tasse sul CO<sub>2</sub>versate.[^370]
+<sup>4</sup> L’UDSC può chiedere ulteriori prove di cui necessita per restituire la tassa. In particolare devono essergli presentate, su sua richiesta, le fatture relative alle tasse sul CO<sub>2</sub>versate.[^382]
 
 ###### Art. 100 Periodicità della restituzione per utilizzo a scopo non energetico
 
 <sup>1</sup> Una domanda di restituzione può contemplare un periodo di 1–12 mesi.
 
-<sup>2</sup> Deve essere presentata entro sei mesi dalla chiusura dell’anno d’esercizio nel quale il combustibile è stato utilizzato o acquistato.[^371]
+<sup>2</sup> Deve essere presentata entro sei mesi dalla chiusura dell’anno d’esercizio nel quale il combustibile è stato utilizzato o acquistato.[^383]
 
-<sup>3</sup> Il diritto alla restituzione decade se la domanda non è presentata entro il termine stabilito.[^372]
+<sup>3</sup> Il diritto alla restituzione decade se la domanda non è presentata entro il termine stabilito.[^384]
 
 ###### Art. 101 Conservazione dei giustificativi
 
 Tutti i giustificativi necessari per la restituzione devono essere conservati per un periodo di cinque anni e devono essere presentati, su richiesta, all’UDSC.
 
-###### Art. 102[^373] Importo minimo per una restituzione
+###### Art. 102[^385] Importo minimo per una restituzione
 
 Gli importi inferiori a 100 franchi per domanda non sono restituiti.
 
@@ -1982,23 +1966,23 @@ Se un gestore di impianti o una persona di cui all’articolo 96 viola i suoi ob
 
 # Capitolo 9: Utilizzazione dei proventi della tassa sul CO<sub>2</sub>
 
-## Sezione 1:[^374] Calcolo dei proventi della tassa sul CO<sub>2</sub>
+## Sezione 1:[^386] Calcolo dei proventi della tassa sul CO<sub>2</sub>
 
 ###### Art. 103a
 
 <sup>1</sup> I proventi della tassa sul CO<sub>2</sub>sono calcolati in base agli introiti correnti della tassa, cui sono dedotti l’indennizzo per i costi d’esecuzione (art. 132) e le perdite su debitori.
 
-<sup>2</sup> Sono considerate introiti correnti le entrate lorde della tassa, dedotte le restituzioni della stessa e la quota del Principato del Liechtenstein secondo l’articolo 6 capoverso 2 dell’Accordo del 29 gennaio 2010[^375] relativo al Trattato tra la Confederazione Svizzera e il Principato del Liechtenstein concernente le tasse ecologiche nel Principato del Liechtenstein.
+<sup>2</sup> Sono considerate introiti correnti le entrate lorde della tassa, dedotte le restituzioni della stessa e la quota del Principato del Liechtenstein secondo l’articolo 6 capoverso 2 dell’Accordo del 29 gennaio 2010[^387] relativo al Trattato tra la Confederazione Svizzera e il Principato del Liechtenstein concernente le tasse ecologiche nel Principato del Liechtenstein.
 
-## Sezione 1a:[^376] Contributi globali per la riduzione a lungo termine delle emissioni di CO<sub>2</sub>degli edifici
+## Sezione 1a:[^388] Contributi globali per la riduzione a lungo termine delle emissioni di CO<sub>2</sub>degli edifici
 
 ###### Art. 104 Diritto ai contributi globali
 
 <sup>1</sup>
 
-I contributi globali secondo l’articolo 34 capoverso 2 della legge sul CO<sub>2</sub> vengono accordati se:[^377]
+I contributi globali secondo l’articolo 34 capoverso 2 della legge sul CO<sub>2</sub> vengono accordati se:[^389]
 
-- a. sono rispettati i requisiti di cui agli articoli 55–60 dell’ordinanza del 1° novembre 2017[^378] sull’energia (OEn);
+- a. sono rispettati i requisiti di cui agli articoli 55–60 dell’ordinanza del 1° novembre 2017[^390] sull’energia (OEn);
 - b. le misure, compresa la riduzione del consumo di energia elettrica nel semestre invernale, sono efficaci ai fini della riduzione delle emissioni di CO<sub>2</sub>; e
 - c. le misure sono attuate dai Cantoni in modo armonizzato.
 
@@ -2006,24 +1990,24 @@ I contributi globali secondo l’articolo 34 capoverso 2 della legge sul CO<sub>
 
 Essa non accorda contributi globali in particolare per misure:
 
-- a.[^379] attuate in impianti per cui il gestore ha preso un impegno di riduzione secondo la legge sul CO<sub>2</sub>o partecipa al SSQE;
+- a.[^391] attuate in impianti per cui il gestore ha preso un impegno di riduzione secondo la legge sul CO<sub>2</sub>o partecipa al SSQE;
 - b. attuate nel quadro di convenzioni stipulate con la Confederazione secondo l’articolo 4 capoverso 3 della legge sul CO<sub>2</sub>al fine di raggiungere l’obiettivo di riduzione stabilito per legge, se in tal modo non si raggiunge un’ulteriore riduzione delle emissioni;
 - c. che beneficiano già, sotto altre forme, del sostegno della Confederazione o di un’organizzazione privata nell’ambito della protezione del clima, se in tal modo non si raggiunge un’ulteriore riduzione delle emissioni.
 
-###### Art. 104a[^380] Contributo complementare
+###### Art. 104a[^392] Contributo complementare
 
 Il contributo complementare secondo l’articolo 34 capoverso 2 lettera b della legge sul CO<sub>2</sub> è calcolato in base all’efficacia del programma cantonale di promozione e all’importo del credito cantonale. Si compone di un contributo minimo e di un contributo aggiuntivo.
 
 ###### Art. 105 Procedura
 
-La procedura si basa sugli articoli 63, 64 e 67 OEn[^381], tenuto conto delle seguenti particolarità:
+La procedura si basa sugli articoli 63, 64 e 67 OEn[^393], tenuto conto delle seguenti particolarità:
 
 - a. nella domanda di contributi globali il Cantone dichiara la propria disponibilità a svolgere un programma comprendente misure di cui all’articolo 104;
 - b. l’UFE trasmette la domanda per conoscenza all’UFAM.
 
 ###### Art. 106 Utilizzo delle risorse
 
-Il Cantone deve utilizzare almeno l’80 per cento delle risorse derivanti dai contributi globali della Confederazione e dai crediti da esso stanziati per il programma interessato per misure per l’impiego dell’energia e il recupero del calore residuo secondo l’articolo 50 LEne[^382].
+Il Cantone deve utilizzare almeno l’80 per cento delle risorse derivanti dai contributi globali della Confederazione e dai crediti da esso stanziati per il programma interessato per misure per l’impiego dell’energia e il recupero del calore residuo secondo l’articolo 50 LEne[^394].
 
 ###### Art. 107 Versamento
 
@@ -2043,7 +2027,7 @@ I contributi globali vengono versati annualmente ai Cantoni.
 
 ###### Art. 110 Rendiconto
 
-<sup>1</sup> Il rendiconto viene redatto in base all’articolo 59 OEn[^383].
+<sup>1</sup> Il rendiconto viene redatto in base all’articolo 59 OEn[^395].
 
 <sup>2</sup> Oltre alle indicazioni di cui all’articolo 59 capoverso 3 OEn, il rendiconto deve fornire, per ogni progetto promosso e suddivise per le singole misure, informazioni adeguate sulle riduzioni delle emissioni previste e conseguite attraverso il programma di promozione.
 
@@ -2051,15 +2035,15 @@ I contributi globali vengono versati annualmente ai Cantoni.
 
 ###### Art. 111 Controllo
 
-Il controllo del corretto impiego dei contributi globali si basa sull’articolo 60 OEn[^384].
+Il controllo del corretto impiego dei contributi globali si basa sull’articolo 60 OEn[^396].
 
 ###### Art. 111a
 
 Abrogato
 
-## Sezione 1b:[^385] Promozione di progetti volti all’utilizzazione diretta della geotermia e di progetti per la valorizzazione di risorse utilizzabili indirettamente[^386]
+## Sezione 1b:[^397] Promozione di progetti volti all’utilizzazione diretta della geotermia e di progetti per la valorizzazione di risorse utilizzabili indirettamente[^398]
 
-###### Art. 112[^387] Diritto alla promozione
+###### Art. 112[^399] Diritto alla promozione
 
 Danno diritto alla promozione:
 
@@ -2069,9 +2053,9 @@ Danno diritto alla promozione:
   - 2. sfruttamento di serbatoi geotermici;
 - b. progetti finalizzati alla valorizzazione di risorse idrotermali utilizzabili indirettamente per la produzione di calore (art. 34*a* cpv. 1 lett. b della legge sul CO<sub>2</sub>) che soddisfano i requisiti di cui all’allegato 12*a*, se le risorse idrotermali sono state selezionate, individuate e caratterizzate nel quadro di una prima perforazione esplorativa e se l’utilizzazione diretta si è rivelata impossibile, in particolare a causa di un livello di temperatura troppo basso.
 
-###### Art. 113[^388] Domanda
+###### Art. 113[^400] Domanda
 
-<sup>1</sup> Le domande di contributo devono essere presentate all’UFE.[^389]
+<sup>1</sup> Le domande di contributo devono essere presentate all’UFE.[^401]
 
 <sup>2</sup>
 
@@ -2081,9 +2065,9 @@ La domanda deve soddisfare i seguenti requisiti:
   per i progetti volti all’utilizzazione diretta della geotermia:
   - 1. riguardo alla prospezione, i requisiti di cui all’allegato 12 numero 3.1,
   - 2. riguardo allo sfruttamento, i requisiti di cui all’allegato 12 numeri 4.1 e 4.2;
-- b. per i progetti volti alla valorizzazione di risorse idrotermali utilizzabili indirettamente, i requisiti di cui all’allegato 12*a* numeri 3.1 e 3.2.[^390]
+- b. per i progetti volti alla valorizzazione di risorse idrotermali utilizzabili indirettamente, i requisiti di cui all’allegato 12*a* numeri 3.1 e 3.2.[^402]
 
-<sup>2bis</sup> La domanda deve contenere la prova che le domande di rilascio delle autorizzazioni e delle concessioni necessarie sono state integralmente presentate alle autorità competenti e che il finanziamento del progetto è garantito.[^391]
+<sup>2bis</sup> La domanda deve contenere la prova che le domande di rilascio delle autorizzazioni e delle concessioni necessarie sono state integralmente presentate alle autorità competenti e che il finanziamento del progetto è garantito.[^403]
 
 <sup>3</sup> Per l’esame delle domande l’UFE incarica un gruppo indipendente, esterno al progetto, composto da un massimo di sei esperti. Parallelamente il Cantone di ubicazione può inviare un proprio rappresentante nel gruppo di esperti.
 
@@ -2091,22 +2075,22 @@ La domanda deve soddisfare i seguenti requisiti:
 
 <sup>5</sup> Se sono soddisfatti i requisiti per la concessione di un contributo, la Confederazione stipula con la persona richiedente un contratto di diritto amministrativo. In esso vengono stabilite in particolare le condizioni per la restituzione secondo l’articolo 113*b*.
 
-###### Art. 113a[^392] Contributi di promozione
+###### Art. 113a[^404] Contributi di promozione
 
 I contributi ammontano:
 
 - a. per i progetti volti all’utilizzazione diretta della geotermia, al massimo al 60 per cento dei costi d’investimento computabili; si considerano computabili i costi secondo l’allegato 12 numero 2;
 - b. per i progetti volti alla valorizzazione di risorse idrotermali utilizzabili indirettamente, al massimo al 40 per cento dei costi d’investimento computabili; si considerano computabili i costi secondo l’allegato 12*a* numero 2.
 
-###### Art. 113b[^393] Ordine di presa in considerazione
+###### Art. 113b[^405] Ordine di presa in considerazione
 
 <sup>1</sup> Se non vi sono risorse disponibili oppure se le risorse non sono sufficienti, l’UFE inserisce il progetto in una lista d’attesa, salvo che risulti evidente che il progetto non soddisfa i requisiti. L’UFE ne dà comunicazione alla persona richiedente.
 
 <sup>2</sup> Se vi sono nuovamente risorse disponibili, l’UFE considera innanzitutto i progetti volti all’utilizzazione diretta della geotermia, e solo successivamente quelli finalizzati alla valorizzazione di risorse idrotermali utilizzabili indirettamente per la produzione di calore. Viene sempre assegnata una priorità ai progetti più avanzati. Se più progetti presentano lo stesso livello d’avanzamento, viene considerato il progetto la cui domanda completa è stata presentata per prima in ordine cronologico.
 
-###### Art. 113c[^394] Restituzione
+###### Art. 113c[^406] Restituzione
 
-<sup>1</sup> Per la restituzione dei contributi si applicano per analogia gli articoli 28–30 della legge del 5 ottobre 1990[^395] sui sussidi (LSu). Può essere altresì richiesta la restituzione dei contributi, se l’esercizio di un impianto ha prodotto utili tali da dimostrare a posteriori che i contributi non sarebbero stati necessari.
+<sup>1</sup> Per la restituzione dei contributi si applicano per analogia gli articoli 28–30 della legge del 5 ottobre 1990[^407] sui sussidi (LSu). Può essere altresì richiesta la restituzione dei contributi, se l’esercizio di un impianto ha prodotto utili tali da dimostrare a posteriori che i contributi non sarebbero stati necessari.
 
 <sup>2</sup> Qualora il progetto sia utilizzato per altri scopi conseguendo in tal modo un utile, l’UFE può richiedere la restituzione parziale o totale dei contributi versati.
 
@@ -2118,7 +2102,7 @@ Prima di un utilizzo per altri scopi o di un’alienazione l’UFE deve essere i
 - b. rapporti di proprietà e responsabili;
 - c. eventuali utili e loro entità.
 
-## Sezione 1c:[^396] Promozione di nuovi impianti destinati alla produzione di gas rinnovabili o di ampliamenti considerevoli di tali impianti
+## Sezione 1c:[^408] Promozione di nuovi impianti destinati alla produzione di gas rinnovabili o di ampliamenti considerevoli di tali impianti
 
 ###### Art. 113d Diritto alla promozione
 
@@ -2133,13 +2117,13 @@ Sono considerati nuovi impianti:
 
 <sup>3</sup> L’ampliamento di un impianto si ritiene considerevole in presenza di misure di costruzione che comportano un aumento almeno del 25 per cento della produzione annua lorda di energia rispetto alla media degli ultimi tre anni d’esercizio completi prima della messa in esercizio dell’ampliamento.
 
-<sup>4</sup> È considerato biometano il biogas preparato che corrisponde alla qualità del gas ad alto potere calorifico secondo la direttiva G18 della Società Svizzera dell’Industria del Gas e delle Acque (SSIGA) di giugno 2022[^397].
+<sup>4</sup> È considerato biometano il biogas preparato che corrisponde alla qualità del gas ad alto potere calorifico secondo la direttiva G18 della Società Svizzera dell’Industria del Gas e delle Acque (SSIGA) di giugno 2022[^409].
 
 <sup>5</sup>
 
 Sono esclusi dalla promozione gli impianti che:
 
-- a. partecipano al sistema di rimunerazione per l’immissione di elettricità di cui all’articolo 19 LEne[^398] oppure ricevono o un premio di mercato fluttuante di cui all’articolo 29*a* LEne o un contributo alle spese d’esercizio per impianti a biomassa di cui all’articolo 33*a* LEne;
+- a. partecipano al sistema di rimunerazione per l’immissione di elettricità di cui all’articolo 19 LEne[^410] oppure ricevono o un premio di mercato fluttuante di cui all’articolo 29*a* LEne o un contributo alle spese d’esercizio per impianti a biomassa di cui all’articolo 33*a* LEne;
 - b. negli ultimi dieci anni sono già stati altrimenti sostenuti dalla Confederazione;
 - c. non coprono il fabbisogno proprio di energia termica con energie rinnovabili.
 
@@ -2178,7 +2162,7 @@ Se per lo stesso impianto vengono presentate due domande, viene concesso un cont
 
 <sup>6</sup> Le domande per contributi inferiori a 80 000 franchi non sono tenute in considerazione.
 
-## Sezione 1d:[^399] Promozione di impianti destinati all’impiego di calore solare per il calore di processo
+## Sezione 1d:[^411] Promozione di impianti destinati all’impiego di calore solare per il calore di processo
 
 ###### Art. 113g Diritto alla promozione
 
@@ -2192,7 +2176,7 @@ Danno diritto alla promozione gli impianti destinati all’impiego di calore sol
   - 2. per la fornitura di servizi;
 - b. hanno una potenza nominale termica del collettore di almeno 20 kW;
 - c. dispongono di un dispositivo di misurazione del rendimento termico solare utilizzabile;
-- d. utilizzano collettori che rispondono ai criteri secondo le spiegazioni relative alla lista collettori 12/2021[^400], versione 01/2025;
+- d. utilizzano collettori che rispondono ai criteri secondo le spiegazioni relative alla lista collettori 12/2021[^412], versione 01/2025;
 - e.
   dispongono di una prova rilasciata da un organismo indipendente della corretta integrazione nei processi da sostenere. Essa concerne in particolare:
   - 1. il collegamento idraulico,
@@ -2240,9 +2224,9 @@ La Confederazione fornisce la garanzia per mutui ai gestori di impianti per gli 
 - a. le opportunità di mercato degli impianti e delle procedure siano accertate;
 - b. il mutuatario possa dimostrare in maniera credibile la propria solvibilità;
 - c. il mutuante tenga conto della fideiussione nel determinare l’interesse del mutuo; e
-- d.[^401] non sia compromesso in misura considerevole alcun criterio di cui all’articolo 35 capoverso 3 lettere a–c.
+- d.[^413] non sia compromesso in misura considerevole alcun criterio di cui all’articolo 35 capoverso 3 lettere a–c.
 
-<sup>2</sup> La Confederazione fornisce la garanzia soltanto per mutui accordati da una banca ai sensi della legge dell’8 novembre 1934[^402] sulle banche (LBCR) o da un altro mutuante idoneo con sede in Svizzera a un mutuatario con sede in Svizzera.[^403]
+<sup>2</sup> La Confederazione fornisce la garanzia soltanto per mutui accordati da una banca ai sensi della legge dell’8 novembre 1934[^414] sulle banche (LBCR) o da un altro mutuante idoneo con sede in Svizzera a un mutuatario con sede in Svizzera.[^415]
 
 <sup>3</sup> La fideiussione può assicurare del tutto o in parte il mutuo garantito. Può ammontare a tre milioni di franchi al massimo.
 
@@ -2261,7 +2245,7 @@ La domanda di garanzia della fideiussione deve contenere:
 
 <sup>3</sup> L’UFAM può chiedere ulteriori informazioni di cui necessita per valutare la domanda.
 
-<sup>4</sup> In casi motivati può esigere garanzie per garantire la fideiussione.[^404]
+<sup>4</sup> In casi motivati può esigere garanzie per garantire la fideiussione.[^416]
 
 ###### Art. 116 Obbligo di notifica e rendicontazione
 
@@ -2274,15 +2258,15 @@ Un mutuante che dispone di un mutuo garantito notifica senza indugio all’UFAM 
 
 <sup>2</sup>
 
-Presenta ogni trimestre all’UFAM un rapporto su:[^405]
+Presenta ogni trimestre all’UFAM un rapporto su:[^417]
 
 - a. lo stato del mutuo garantito;
-- b.[^406] l’andamento degli affari e la loro prevedibile evoluzione; e
-- c.[^407] la sua liquidità e la sua struttura finanziaria.
+- b.[^418] l’andamento degli affari e la loro prevedibile evoluzione; e
+- c.[^419] la sua liquidità e la sua struttura finanziaria.
 
-<sup>3</sup> Fa pervenire ogni anno all’UFAM il rapporto di gestione nonché il bilancio e il conto economico. Questi documenti devono essere presentati al più tardi tre mesi dopo la chiusura dei conti.[^408]
+<sup>3</sup> Fa pervenire ogni anno all’UFAM il rapporto di gestione nonché il bilancio e il conto economico. Questi documenti devono essere presentati al più tardi tre mesi dopo la chiusura dei conti.[^420]
 
-###### Art. 117[^409] Esecuzione
+###### Art. 117[^421] Esecuzione
 
 <sup>1</sup> Per amministrare il fondo per le tecnologie, il DATEC istituisce un comitato direttivo e, mediante contratto di diritto amministrativo, un comitato di fideiussione e una segreteria. Stabilisce i principi che reggono la concessione di fideiussioni e l’organizzazione.
 
@@ -2292,7 +2276,7 @@ Presenta ogni trimestre all’UFAM un rapporto su:[^405]
 
 <sup>4</sup> La segreteria dirige il fondo per le tecnologie dal profilo operativo. Le incombe in particolare l’esame delle richieste di fideiussione, la gestione delle fideiussioni e il disbrigo di casi di fideiussione, nonché il controllo della rendicontazione di cui all’articolo 116.
 
-<sup>5</sup> La segreteria riscuote dai fideiussori gli emolumenti per l’esame della domanda di fideiussione e per il controllo dei fideiussori durante il periodo della fideiussione. Gli emolumenti per l’esame della domanda di fideiussione sono calcolati forfettariamente e determinati secondo il numero 9 dell’allegato dell’ordinanza del 3 giugno 2005[^410] sugli emolumenti dell’UFAM (OE-UFAM). L’emolumento della fideiussione annuale è calcolato in funzione delle spese (art. 4 OE-UFAM); ammonta annualmente al massimo allo 0,9 per cento dell’importo della fideiussione.[^411]
+<sup>5</sup> La segreteria riscuote dai fideiussori gli emolumenti per l’esame della domanda di fideiussione e per il controllo dei fideiussori durante il periodo della fideiussione. Gli emolumenti per l’esame della domanda di fideiussione sono calcolati forfettariamente e determinati secondo il numero 9 dell’allegato dell’ordinanza del 3 giugno 2005[^422] sugli emolumenti dell’UFAM (OE-UFAM). L’emolumento della fideiussione annuale è calcolato in funzione delle spese (art. 4 OE-UFAM); ammonta annualmente al massimo allo 0,9 per cento dell’importo della fideiussione.[^423]
 
 ###### Art. 118 Finanziamento
 
@@ -2300,11 +2284,11 @@ Presenta ogni trimestre all’UFAM un rapporto su:[^405]
 
 <sup>2</sup> L’Assemblea federale decide i crediti d’impegno affinché siano concesse fideiussioni.
 
-<sup>3</sup> La somma delle fideiussioni non può mai superare i 750 milioni di franchi.[^412]
+<sup>3</sup> La somma delle fideiussioni non può mai superare i 750 milioni di franchi.[^424]
 
 ## Sezione 3: Distribuzione alla popolazione
 
-###### Art. 119[^413] Quota di proventi spettante alla popolazione
+###### Art. 119[^425] Quota di proventi spettante alla popolazione
 
 <sup>1</sup>
 
@@ -2319,14 +2303,14 @@ La quota dei proventi della tassa spettante alla popolazione (quota di proventi 
 
 ###### Art. 120 Distribuzione
 
-<sup>1</sup> La quota di proventi spettante alla popolazione viene distribuita dagli assicuratori su incarico e sotto la vigilanza dell’UFAM nell’anno di riscossione.[^414]
+<sup>1</sup> La quota di proventi spettante alla popolazione viene distribuita dagli assicuratori su incarico e sotto la vigilanza dell’UFAM nell’anno di riscossione.[^426]
 
 <sup>2</sup>
 
 Per assicuratori si intendono:
 
-- a. gli assicuratori dell’assicurazione malattie obbligatoria secondo la legge federale del 18 marzo 1994[^415] sull’assicurazione malattie (LAMal);
-- b. l’assicurazione militare secondo la legge federale del 19 giugno 1992[^416] sull’assicurazione militare (LAM).
+- a. gli assicuratori dell’assicurazione malattie obbligatoria secondo la legge federale del 18 marzo 1994[^427] sull’assicurazione malattie (LAMal);
+- b. l’assicurazione militare secondo la legge federale del 19 giugno 1992[^428] sull’assicurazione militare (LAM).
 
 <sup>3</sup>
 
@@ -2356,15 +2340,15 @@ Ogni assicuratore comunica all’Ufficio federale della sanità pubblica, entro 
 - a. il numero di persone da esso assicurate che il 1° gennaio dell’anno di riscossione soddisfano le condizioni di cui all’articolo 120 capoverso 3;
 - b. la somma degli importi effettivi distribuiti l’anno precedente.
 
-<sup>2</sup> Gli assicuratori informano le persone assicurate sull’ammontare dell’importo da distribuire in occasione della comunicazione dei nuovi premi per l’anno di riscossione. Essi devono inoltre far pervenire alle persone assicurate un promemoria redatto dall’UFAM sulle modalità di esecuzione della ridistribuzione.[^417]
+<sup>2</sup> Gli assicuratori informano le persone assicurate sull’ammontare dell’importo da distribuire in occasione della comunicazione dei nuovi premi per l’anno di riscossione. Essi devono inoltre far pervenire alle persone assicurate un promemoria redatto dall’UFAM sulle modalità di esecuzione della ridistribuzione.[^429]
 
 ###### Art. 123 Indennizzo degli assicuratori
 
-Per le spese d’esecuzione secondo la presente ordinanza e l’ordinanza del 12 novembre 1997[^418] relativa alla tassa d’incentivazione sui composti organici volatili, gli assicuratori sono indennizzati, complessivamente, con 30 centesimi per persona assicurata che il 1° gennaio dell’anno di riscossione soddisfa le condizioni di cui all’articolo 120 capoverso 3.
+Per le spese d’esecuzione secondo la presente ordinanza e l’ordinanza del 12 novembre 1997[^430] relativa alla tassa d’incentivazione sui composti organici volatili, gli assicuratori sono indennizzati, complessivamente, con 30 centesimi per persona assicurata che il 1° gennaio dell’anno di riscossione soddisfa le condizioni di cui all’articolo 120 capoverso 3.
 
 ## Sezione 4: Distribuzione all’economia
 
-###### Art. 124[^419] Quota di proventi spettante all’economia
+###### Art. 124[^431] Quota di proventi spettante all’economia
 
 <sup>1</sup>
 
@@ -2377,7 +2361,7 @@ La quota dei proventi della tassa spettante all’economia (quota di proventi sp
 
 <sup>2</sup> I mezzi di cui al capoverso 1 lettera d sono aggiunti ogni cinque anni alla quota di proventi spettante all’economia.
 
-###### Art. 124a[^420] Esclusione dalla distribuzione della quota dei proventi
+###### Art. 124a[^432] Esclusione dalla distribuzione della quota dei proventi
 
 <sup>1</sup> I gestori con impegno di riduzione che utilizzano lo stesso numero di conteggio AVS per impianti in ubicazioni diverse sono esclusi dalla distribuzione della quota di proventi spettante all’economia soltanto per la massa salariale dei lavoratori che operano nelle ubicazioni per le quali i gestori sono esentati dalla tassa sul CO<sub>2</sub> (esclusione parziale).
 
@@ -2395,15 +2379,15 @@ I gestori di cui al capoverso 3 devono comunicare all’UFAM, entro tre mesi dal
 
 ###### Art. 125 Distribuzione
 
-<sup>1</sup> La quota di proventi spettante all’economia viene distribuita ai datori di lavoro, per il tramite delle casse di compensazione AVS (casse di compensazione) e con la collaborazione dell’Ufficio centrale di compensazione, su incarico e sotto la vigilanza dell’UFAM nonché secondo le istruzioni dell’Ufficio federale delle assicurazioni sociali.[^421]
+<sup>1</sup> La quota di proventi spettante all’economia viene distribuita ai datori di lavoro, per il tramite delle casse di compensazione AVS (casse di compensazione) e con la collaborazione dell’Ufficio centrale di compensazione, su incarico e sotto la vigilanza dell’UFAM nonché secondo le istruzioni dell’Ufficio federale delle assicurazioni sociali.[^433]
 
-<sup>2</sup> Le casse di compensazione distribuiscono la quota dei proventi spettante all’economia entro il 30 settembre dell’anno di riscossione. Su richiesta, in casi motivati l’UFAM può prorogare adeguatamente questo termine.[^422]
+<sup>2</sup> Le casse di compensazione distribuiscono la quota dei proventi spettante all’economia entro il 30 settembre dell’anno di riscossione. Su richiesta, in casi motivati l’UFAM può prorogare adeguatamente questo termine.[^434]
 
 <sup>3</sup> Le casse di compensazione distribuiscono la quota spettante all’economia in base alla massa salariale determinante conteggiata due anni prima dell’anno di riscossione. Successive modifiche della massa salariale a seguito di controlli presso i datori di lavoro non sono prese in considerazione.
 
-<sup>4</sup> Le casse di compensazione distribuiscono la quota spettante all’economia, detraendola dai conteggi dei contributi dei datori di lavoro esigibili nell’anno di riscossione o versandola ai datori di lavoro. Gli importi non detraibili sono versati a partire da un importo di 50 franchi. In caso di mutazioni, gli importi sono detratti o versati a partire da 50 franchi.[^423]
+<sup>4</sup> Le casse di compensazione distribuiscono la quota spettante all’economia, detraendola dai conteggi dei contributi dei datori di lavoro esigibili nell’anno di riscossione o versandola ai datori di lavoro. Gli importi non detraibili sono versati a partire da un importo di 50 franchi. In caso di mutazioni, gli importi sono detratti o versati a partire da 50 franchi.[^435]
 
-<sup>5</sup> Gli uffici di revisione delle casse di compensazione verificano, nell’ambito della revisione finale, la ripartizione della quota dei proventi spettante all’economia e riferiscono all’UFAM secondo le istruzioni dell’Ufficio federale delle assicurazioni sociali.[^424]
+<sup>5</sup> Gli uffici di revisione delle casse di compensazione verificano, nell’ambito della revisione finale, la ripartizione della quota dei proventi spettante all’economia e riferiscono all’UFAM secondo le istruzioni dell’Ufficio federale delle assicurazioni sociali.[^436]
 
 ###### Art. 126 Organizzazione
 
@@ -2417,7 +2401,7 @@ I gestori di cui al capoverso 3 devono comunicare all’UFAM, entro tre mesi dal
 
 <sup>2</sup> L’indennizzo è versato in base a una chiave di ripartizione dei costi che tiene conto del numero di datori di lavoro soggetti al rendiconto delle casse di compensazione interessate.
 
-# Capitolo 9a:[^425] Promozione di provvedimenti volti a ridurre le emissioni di gas serra nel trasporto aereo
+# Capitolo 9a:[^437] Promozione di provvedimenti volti a ridurre le emissioni di gas serra nel trasporto aereo
 
 ###### Art. 127a Principio
 
@@ -2427,7 +2411,7 @@ Per ridurre le emissioni di gas serra nel trasporto aereo vengono impiegati i me
 
 - a. i proventi derivanti dalle sanzioni per violazione dell’obbligo di miscelazione di carburanti per aviazione a basso tenore di emissioni, rinnovabili o sintetici rinnovabili (art. 28*g* cpv. 8 della legge sul CO<sub>2</sub>);
 - b. i proventi della vendita all’asta di diritti di emissione per aeromobili (art. 37*a* cpv. 1 lett. b della legge sul CO<sub>2</sub>);
-- c. i mezzi per la promozione secondo l’articolo 103*b* capoverso 2 della legge federale del 21 dicembre 1948[^426] sulla navigazione aerea e l’articolo 37*d* della legge federale del 22 marzo 1985[^427] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo (LUMin), provenienti in particolare dalla quota a destinazione vincolata del prodotto netto dell’imposta di consumo, nonché dei supplementi, riscossi sui carburanti per l’aviazione (art. 1 cpv. 2 LUMin).
+- c. i mezzi per la promozione secondo l’articolo 103*b* capoverso 2 della legge federale del 21 dicembre 1948[^438] sulla navigazione aerea e l’articolo 37*d* della legge federale del 22 marzo 1985[^439] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo (LUMin), provenienti in particolare dalla quota a destinazione vincolata del prodotto netto dell’imposta di consumo, nonché dei supplementi, riscossi sui carburanti per l’aviazione (art. 1 cpv. 2 LUMin).
 
 <sup>2</sup>
 
@@ -2438,7 +2422,7 @@ Vengono impiegati in particolare per:
 - c. lo sviluppo e l’impiego di procedure volte ad aumentare l’efficienza energetica delle operazioni di volo;
 - d. il trasferimento di conoscenze tra scienza, economia e società nel settore della riduzione delle emissioni di gas serra nell’aviazione.
 
-<sup>3</sup> L’Ufficio federale dell’aviazione civile (UFAC) può utilizzare i mezzi di cui al capoverso 1 per la ricerca del settore pubblico ai sensi dell’articolo 16 capoverso 2 lettere a e c della legge federale del 14 dicembre 2012[^428] sulla promozione della ricerca e dell’innovazione.
+<sup>3</sup> L’Ufficio federale dell’aviazione civile (UFAC) può utilizzare i mezzi di cui al capoverso 1 per la ricerca del settore pubblico ai sensi dell’articolo 16 capoverso 2 lettere a e c della legge federale del 14 dicembre 2012[^440] sulla promozione della ricerca e dell’innovazione.
 
 ###### Art. 127b Forma e procedura per la concessione di aiuti finanziari
 
@@ -2450,7 +2434,7 @@ Vengono impiegati in particolare per:
 
 <sup>4</sup> Le domande devono essere presentate all’UFAC.
 
-<sup>5</sup> L’UFAC riscuote un emolumento per l’esame della domanda. L’ammontare dell’emolumento si basa sull’ordinanza del 28 settembre 2007[^429] sugli emolumenti dell’Ufficio federale dell’aviazione civile.
+<sup>5</sup> L’UFAC riscuote un emolumento per l’esame della domanda. L’ammontare dell’emolumento si basa sull’ordinanza del 28 settembre 2007[^441] sugli emolumenti dell’Ufficio federale dell’aviazione civile.
 
 <sup>6</sup> L’UFAC può subordinare la concessione di aiuti finanziari al raggiungimento di obiettivi intermedi.
 
@@ -2488,7 +2472,7 @@ I provvedimenti vengono presi in considerazione in base al grado di adempimento 
 
 <sup>2</sup> La fideiussione può assicurare del tutto o in parte il mutuo garantito. Può ammontare al massimo a 100 milioni di franchi ed essere accordata per una durata massima di dieci anni.
 
-<sup>3</sup> Sono garantiti soltanto mutui accordati da una banca secondo la LBCR[^430] o da un altro mutuante idoneo con sede in Svizzera.
+<sup>3</sup> Sono garantiti soltanto mutui accordati da una banca secondo la LBCR[^442] o da un altro mutuante idoneo con sede in Svizzera.
 
 ###### Art. 127f Obbligo di notifica e presentazione di rapporti
 
@@ -2508,14 +2492,14 @@ Dopo il raggiungimento degli obiettivi intermedi stabiliti e l’attuazione del 
 Il mutuatario di un mutuo garantito deve presentare all’UFAC almeno annualmente un rapporto su:
 
 - a. lo stato di utilizzo dei mezzi del mutuo;
-- b. l’andamento degli affari e la loro prevedibile evoluzione, allegando il rapporto di gestione, il bilancio, il conto economico e la relazione di revisione entro i termini stabiliti dal Codice delle obbligazioni[^431];
+- b. l’andamento degli affari e la loro prevedibile evoluzione, allegando il rapporto di gestione, il bilancio, il conto economico e la relazione di revisione entro i termini stabiliti dal Codice delle obbligazioni[^443];
 - c. ulteriori aspetti richiesti dall’UFAC per l’esecuzione dell’aiuto finanziario.
 
 ###### Art. 127g Esecuzione
 
 L’UFAC può avvalersi di un organo esterno ai fini dell’esecuzione dei provvedimenti di promozione e rivolgersi a un gruppo di esperti indipendente dal provvedimento.
 
-# Capitolo 9b: [^432] Utilizzazione dei proventi derivanti dalla vendita all’asta di diritti di emissione per impianti
+# Capitolo 9b: [^444] Utilizzazione dei proventi derivanti dalla vendita all’asta di diritti di emissione per impianti
 
 ## Sezione 1: Provvedimenti volti a prevenire i danni
 
@@ -2616,7 +2600,7 @@ Sempre che siano tutelati il segreto di fabbricazione e il segreto d’affari, l
 - b. l’ammontare degli aiuti finanziari;
 - c. la tipologia dei provvedimenti.
 
-# Capitolo 10:[^433] Promozione e informazione
+# Capitolo 10:[^445] Promozione e informazione
 
 ## Sezione 1: Promozione della formazione e della formazione continua e del lavoro di pubbliche relazioni
 
@@ -2671,8 +2655,8 @@ L’UFAM informa il pubblico e fornisce consulenza ad autorità, imprese e priva
 
 I contributi di cui all’articolo 41*a* della legge sul CO<sub>2</sub> possono essere erogati:
 
-- a. alle imprese di trasporto con concessione secondo l’articolo 6 della legge del 20 marzo 2009[^434] sul trasporto di viaggiatori;
-- b. alle imprese che forniscono prestazioni su linee concessionarie in virtù di un contratto d’esercizio secondo l’articolo 20 dell’ordinanza del 4 novembre 2009[^435] sul trasporto di viaggiatori.
+- a. alle imprese di trasporto con concessione secondo l’articolo 6 della legge del 20 marzo 2009[^446] sul trasporto di viaggiatori;
+- b. alle imprese che forniscono prestazioni su linee concessionarie in virtù di un contratto d’esercizio secondo l’articolo 20 dell’ordinanza del 4 novembre 2009[^447] sul trasporto di viaggiatori.
 
 <sup>2</sup> Le domande per l’ottenimento di un contributo devono essere presentate all’Ufficio federale dei trasporti (UFT).
 
@@ -2708,9 +2692,9 @@ I contributi sono versati dopo che l’impresa ha comprovato la messa in eserciz
 
 ###### Art. 130 Autorità esecutive
 
-<sup>1</sup> L’UFAM esegue la presente ordinanza. Sono fatti salvi i capoversi 2–9 e l’allegato 14 numero 2.1.[^436]
+<sup>1</sup> L’UFAM esegue la presente ordinanza. Sono fatti salvi i capoversi 2–9 e l’allegato 14 numero 2.1.[^448]
 
-<sup>2</sup> L’UFE esegue le disposizioni relative alla riduzione delle emissioni di CO<sub>2</sub>di automobili, autofurgoni e trattori a sella leggeri. A tal scopo è coadiuvato dall’USTRA.[^437]
+<sup>2</sup> L’UFE esegue le disposizioni relative alla riduzione delle emissioni di CO<sub>2</sub>di automobili, autofurgoni e trattori a sella leggeri. A tal scopo è coadiuvato dall’USTRA.[^449]
 
 <sup>3</sup> L’UDSC esegue le disposizioni relative alla tassa sul CO<sub>2</sub>.
 
@@ -2719,21 +2703,21 @@ I contributi sono versati dopo che l’impresa ha comprovato la messa in eserciz
 L’UFAM esegue:
 
 - a. d’intesa con l’UFE: le disposizioni relative agli attestati per le riduzioni delle emissioni e l’aumento delle prestazioni dei pozzi di carbonio in Svizzera, nonché alla promozione delle tecnologie atte a ridurre le emissioni di gas serra;
-- b. d’intesa con l’UFE, la Segreteria di Stato dell’economia e il Dipartimento federale degli affari esteri: le disposizioni relative agli attestati per le riduzioni delle emissioni e l’aumento delle prestazioni dei pozzi di carbonio all’estero.[^438]
+- b. d’intesa con l’UFE, la Segreteria di Stato dell’economia e il Dipartimento federale degli affari esteri: le disposizioni relative agli attestati per le riduzioni delle emissioni e l’aumento delle prestazioni dei pozzi di carbonio all’estero.[^450]
 
-<sup>4bis</sup> L’UFE esegue le disposizioni relative ai contributi globali per la riduzione a lungo termine delle emissioni di CO<sub>2</sub> degli edifici, ai contributi per l’impiego diretto della geotermia, ai contributi per gli impianti destinati alla produzione di gas rinnovabili e ai contributi per gli impianti destinati all’impiego di calore solare per il calore di processo.[^439]
+<sup>4bis</sup> L’UFE esegue le disposizioni relative ai contributi globali per la riduzione a lungo termine delle emissioni di CO<sub>2</sub> degli edifici, ai contributi per l’impiego diretto della geotermia, ai contributi per gli impianti destinati alla produzione di gas rinnovabili e ai contributi per gli impianti destinati all’impiego di calore solare per il calore di processo.[^451]
 
-<sup>5</sup> Dopo aver sentito l’UFE, l’UFAM esegue le disposizioni relative alla promozione della formazione e della formazione continua.[^440]
+<sup>5</sup> Dopo aver sentito l’UFE, l’UFAM esegue le disposizioni relative alla promozione della formazione e della formazione continua.[^452]
 
 <sup>6</sup> L’UFE e le organizzazioni private incaricate dall’UFE o dall’UFAM sostengono l’UFAM nell’ambito dell’esecuzione delle disposizioni relative all’impegno di riduzione delle emissioni di gas serra.
 
-<sup>7</sup> L’UFAC sostiene l’UFAM nell’esecuzione delle disposizioni relative allo scambio di quote di emissioni per gli operatori di aeromobili.[^441]
+<sup>7</sup> L’UFAC sostiene l’UFAM nell’esecuzione delle disposizioni relative allo scambio di quote di emissioni per gli operatori di aeromobili.[^453]
 
-<sup>8</sup> L’UFAC esegue l’obbligo di messa a disposizione e di miscelazione di carburanti per l’aviazione a basso tenore di emissioni, rinnovabili e sintetici rinnovabili conformemente agli articoli 28*f* e 28*g* della legge sul CO<sub>2</sub> nonché la promozione dei provvedimenti per ridurre le emissioni di gas serra nel trasporto aereo conformemente agli articoli 127*a*–127*g*.[^442]
+<sup>8</sup> L’UFAC esegue l’obbligo di messa a disposizione e di miscelazione di carburanti per l’aviazione a basso tenore di emissioni, rinnovabili e sintetici rinnovabili conformemente agli articoli 28*f* e 28*g* della legge sul CO<sub>2</sub> nonché la promozione dei provvedimenti per ridurre le emissioni di gas serra nel trasporto aereo conformemente agli articoli 127*a*–127*g*.[^454]
 
-<sup>9</sup> L’UFT esegue la promozione di tecnologie a propulsione elettrica conformemente agli articoli 129*b*–129*f*.[^443]
+<sup>9</sup> L’UFT esegue la promozione di tecnologie a propulsione elettrica conformemente agli articoli 129*b*–129*f*.[^455]
 
-###### Art. 130a[^444] Sistemi d’informazione e di documentazione
+###### Art. 130a[^456] Sistemi d’informazione e di documentazione
 
 <sup>1</sup>
 
@@ -2741,7 +2725,8 @@ Le seguenti procedure sono eseguite elettronicamente mediante i sistemi d’info
 
 - a. le procedure di rilascio di attestati per le riduzioni delle emissioni o per l’aumento delle prestazioni dei pozzi di carbonio (art. 5–11);
 - b. le procedure di partecipazione al SSQE (art. 40–4*6f* e art. 50–54);
-- c. le procedure relative all’impegno di riduzione (art. 66–79).
+- c. le procedure relative all’impegno di riduzione (art. 66–79);
+- d.[^457] le procedure di concessione di aiuti finanziari per provvedimenti volti a prevenire i danni nonché per provvedimenti di decarbonizzazione di impianti (art. 127*h*–127*p*).
 
 <sup>2</sup> Se in determinati settori i sistemi d’informazione e di documentazione non sono ancora stati predisposti per l’esecuzione delle procedure elettroniche, le domande devono essere inviate per posta.
 
@@ -2756,15 +2741,15 @@ Le seguenti procedure sono eseguite elettronicamente mediante i sistemi d’info
 Calcola, basandosi sull’inventario dei gas serra, se l’obiettivo di riduzione di cui all’articolo 3 della legge sul CO<sub>2</sub>è stato raggiunto. I diritti di emissione consegnati dai gestori di impianti nel SSQE provenienti dall’Unione europea sono considerati se:
 
 - a. le emissioni di questi impianti registrate nel SSQE svizzero sono maggiori della quantità totale di diritti di emissione svizzeri per gli impianti nel SSQE svizzero; e
-- b. le emissioni totali della Svizzera superano l’obiettivo di riduzione di cui all’articolo 3 capoverso 1 della legge sul CO<sub>2</sub>.[^445]
+- b. le emissioni totali della Svizzera superano l’obiettivo di riduzione di cui all’articolo 3 capoverso 1 della legge sul CO<sub>2</sub>.[^458]
 
-<sup>3</sup> Questi diritti di emissione sono computati ai fini del conseguimento dell’obiettivo svizzero nella quantità delle emissioni supplementari prodotte secondo il capoverso 2 previa deduzione dei certificati di riduzione delle emissioni consegnati. L’UFAM conferma questa operazione nella rendicontazione sul raggiungimento dell’obiettivo.[^446]
+<sup>3</sup> Questi diritti di emissione sono computati ai fini del conseguimento dell’obiettivo svizzero nella quantità delle emissioni supplementari prodotte secondo il capoverso 2 previa deduzione dei certificati di riduzione delle emissioni consegnati. L’UFAM conferma questa operazione nella rendicontazione sul raggiungimento dell’obiettivo.[^459]
 
-<sup>4</sup> La quantità totale di diritti di emissione svizzeri si computa come somma delle quantità disponibili di diritti di emissione per impianti di cui all’articolo 18 capoverso 1 della legge sul CO<sub>2</sub> e di diritti di emissione trasferiti di cui agli articoli 48 capoverso 1, 48*a* capoverso 1, 48*b* capoverso 1 e 48*c* capoverso 1 della legge sul CO<sub>2</sub>, dedotti i diritti di emissione cancellati di cui all’articolo 19 capoverso 5 della legge sul CO<sub>2</sub>.[^447]
+<sup>4</sup> La quantità totale di diritti di emissione svizzeri si computa come somma delle quantità disponibili di diritti di emissione per impianti di cui all’articolo 18 capoverso 1 della legge sul CO<sub>2</sub> e di diritti di emissione trasferiti di cui agli articoli 48 capoverso 1, 48*a* capoverso 1, 48*b* capoverso 1 e 48*c* capoverso 1 della legge sul CO<sub>2</sub>, dedotti i diritti di emissione cancellati di cui all’articolo 19 capoverso 5 della legge sul CO<sub>2</sub>.[^460]
 
-<sup>5</sup> Per valutare il raggiungimento degli obiettivi di cui all’articolo 3 capoverso 1 della legge sul CO<sub>2</sub> è considerato il bilancio assoluto dei gas serra del settore dell’uso del territorio per l’intera superficie della Svizzera.[^448]
+<sup>5</sup> Per valutare il raggiungimento degli obiettivi di cui all’articolo 3 capoverso 1 della legge sul CO<sub>2</sub> è considerato il bilancio assoluto dei gas serra del settore dell’uso del territorio per l’intera superficie della Svizzera.[^461]
 
-###### Art. 132[^449] Indennizzo per i costi d’esecuzione
+###### Art. 132[^462] Indennizzo per i costi d’esecuzione
 
 <sup>1</sup> L’indennizzo per i costi d’esecuzione dell’Amministrazione federale ammonta in totale al massimo a 23,4 milioni di franchi ed è coperto con gli introiti correnti della tassa sul CO<sub>2</sub>.
 
@@ -2772,7 +2757,7 @@ Calcola, basandosi sull’inventario dei gas serra, se l’obiettivo di riduzion
 
 ###### Art. 133 Controlli e obbligo di informare
 
-<sup>1</sup> Le autorità esecutive possono eseguire controlli in ogni momento e senza preavviso, in particolare presso i partecipanti al SSQE, i gestori di impianti con impegno di riduzione, i gestori di impianti di cogenerazione, le imprese e le persone soggette al pagamento della tassa nonché le persone che presentano una domanda di rimborso della tassa sul CO<sub>2</sub>.[^450]
+<sup>1</sup> Le autorità esecutive possono eseguire controlli in ogni momento e senza preavviso, in particolare presso i partecipanti al SSQE, i gestori di impianti con impegno di riduzione, i gestori di impianti di cogenerazione, le imprese e le persone soggette al pagamento della tassa nonché le persone che presentano una domanda di rimborso della tassa sul CO<sub>2</sub>.[^463]
 
 <sup>2</sup>
 
@@ -2785,37 +2770,37 @@ Su richiesta devono essere forniti alle autorità esecutive:
 
 <sup>1</sup>
 
-I dati rilevati nell’ambito dell’esecuzione della presente ordinanza sono a disposizione delle autorità esecutive, nella misura necessaria all’esecuzione. In particolare:[^451]
+I dati rilevati nell’ambito dell’esecuzione della presente ordinanza, inclusi i dati personali, sono a disposizione delle autorità esecutive, nella misura necessaria all’esecuzione. In particolare:[^464]
 
-- a.[^452] l’UDSC trasmette all’USTRA e all’UFE i dati relativi alle importazioni necessari all’esecuzione del capitolo 3 e l’USTRA trasmette all’UFE gli altri dati necessari all’esecuzione del capitolo 3;
-- b.[^453]
+- a.[^465] l’UDSC trasmette all’USTRA e all’UFE i dati relativi alle importazioni necessari all’esecuzione del capitolo 3 e l’USTRA trasmette all’UFE gli altri dati necessari all’esecuzione del capitolo 3;
+- b.[^466]
   l’UFAM trasmette all’UFE, al Dipartimento federale degli affari esteri e alla Segreteria di Stato dell’economia i dati necessari all’esame:
   - 1. delle bozze di progetto (art. 6 cpv. 4) e delle domande di rilascio degli attestati (art. 7),
   - 2. delle domande di determinazione di un impegno di riduzione, e
   - 3. dei rapporti di monitoraggio (art. 9 e 91);
-- c.[^454]
+- c.[^467]
   l’UDSC trasmette all’UFAM i dati necessari all’esame:
   - 1. dell’adempimento dell’obbligo di compensazione per i carburanti,
   - 2. dei rapporti di monitoraggio (art. 9, 52, 72 e 91), e
   - 3. delle domande di rilascio di attestati (art. 7, 12 e 12*a*);
-- d.[^455] l’UFAM trasmette all’UDSC i dati necessari per il rimborso della tassa sul CO<sub>2</sub>;
-- e.[^456]
+- d.[^468] l’UFAM trasmette all’UDSC i dati necessari per il rimborso della tassa sul CO<sub>2</sub>;
+- e.[^469]
   l’UFAC trasmette all’UFAM i dati necessari per l’esame:
   - 1. dell’obbligo di partecipazione (art. 46*d*),
   - 2. dei piani di monitoraggio (art. 51), e
   - 3. dei rapporti di monitoraggio (art. 52);
-- f.[^457]
+- f.[^470]
   l’UFE trasmette all’UFAM i dati necessari all’esame:
   - 1. dei rapporti di monitoraggio (art. 52 e 72), e
-  - 2. delle convenzioni sugli obiettivi (art. 67 e 68).
+  - 2.[^471] delle convenzioni sugli obiettivi (art. 46 cpv. 1<sup>bis</sup>, 67 e 68).
 
-<sup>2</sup> L’UDSC e l’Organizzazione svizzera di scorte obbligatorie per carburanti e combustibili liquidi (Carbura) possono scambiarsi i dati necessari per l’esecuzione delle disposizioni relative alla compensazione delle emissioni di CO<sub>2</sub> dei carburanti.[^458]
+<sup>2</sup> L’UDSC e l’Organizzazione svizzera di scorte obbligatorie per carburanti e combustibili liquidi (Carbura) possono scambiarsi i dati necessari per l’esecuzione delle disposizioni relative alla compensazione delle emissioni di CO<sub>2</sub> dei carburanti.[^472]
 
-<sup>3</sup> L’UFAM offre per conservazione all’Archivio federale i dati personali di cui non ha più bisogno in modo permanente, conformemente alla legge sull’archiviazione del 26 giugno 1998[^459]. I dati che l’Archivio federale ha designato come non aventi valore archivistico sono distrutti.[^460]
+<sup>3</sup> L’UFAM offre per conservazione all’Archivio federale i dati personali di cui non ha più bisogno in modo permanente, conformemente alla legge sull’archiviazione del 26 giugno 1998[^473]. I dati che l’Archivio federale ha designato come non aventi valore archivistico sono distrutti.[^474]
 
-###### Art. 134a[^461] Coordinamento con l’Unione europea
+###### Art. 134a[^475] Coordinamento con l’Unione europea
 
-L’UFAM sostiene la Commissione europea nell’ambito dell’articolo 11 dell’accordo SSQE[^462]. L’UFAM trasmette all’Unione europea in particolare le informazioni necessarie a tale scopo.
+L’UFAM sostiene la Commissione europea nell’ambito dell’articolo 11 dell’accordo SSQE[^476]. L’UFAM trasmette all’Unione europea in particolare le informazioni necessarie a tale scopo.
 
 ###### Art. 135 Adeguamento degli allegati
 
@@ -2823,20 +2808,20 @@ Il DATEC adegua:
 
 - a. l’allegato 2: in base ai criteri di cui all’articolo 6 capoverso 2 della legge sul CO<sub>2</sub>;
 - b. l’allegato 3: al progresso tecnico ed economico;
-- b<sup>bis</sup>.[^463] l’allegato 3*a*: al progresso tecnico ed economico;
-- b<sup>ter</sup>.[^464] l’allegato 3*b*: al progresso tecnico ed economico;
-- c.[^465] l’allegato 4*a* numero 2: per stabilire annualmente il peso a vuoto medio delle automobili, degli autofurgoni e dei trattori a sella leggeri messi in circolazione per la prima volta nell’anno civile precedente;
-- c<sup>bis</sup>.[^466] l’allegato 5: per stabilire annualmente i contributi di cui all’articolo 13 capoverso 1 della legge sul CO<sub>2</sub>;
-- c<sup>ter</sup>.[^467] l’allegato 6: se le categorie di impianti subiscono modifiche a causa di normative internazionali comparabili;
-- d.[^468] ...
-- d<sup>bis</sup>.[^469] l’allegato 9 numeri 1 e 4: se viene modificato o sostituito il regolamento di esecuzione (UE) 2021/447[^470];
-- d<sup>ter</sup>.[^471] l’allegato 9 numero 3: se viene modificata o sostituita la decisione delegata 2019/708/UE[^472];
+- b<sup>bis</sup>.[^477] l’allegato 3*a*: al progresso tecnico ed economico;
+- b<sup>ter</sup>.[^478] l’allegato 3*b*: al progresso tecnico ed economico;
+- c.[^479] l’allegato 4*a* numero 2: per stabilire annualmente il peso a vuoto medio delle automobili, degli autofurgoni e dei trattori a sella leggeri messi in circolazione per la prima volta nell’anno civile precedente;
+- c<sup>bis</sup>.[^480] l’allegato 5: per stabilire annualmente i contributi di cui all’articolo 13 capoverso 1 della legge sul CO<sub>2</sub>;
+- c<sup>ter</sup>.[^481] l’allegato 6: se le categorie di impianti subiscono modifiche a causa di normative internazionali comparabili;
+- [tab] d.[^482] …
+- d<sup>bis</sup>.[^483] l’allegato 9 numero 1: se viene modificato o sostituito il regolamento di esecuzione (UE) 2021/447[^484];
+- d<sup>ter</sup>.[^485] l’allegato 9 numero 3: se vengono modificati o sostituiti la decisione delegata 2019/708/UE[^486] o il regolamento (UE) 2023/956[^487];
 - e. l’allegato 11: proporzionalmente all’aumento dell’aliquota della tassa (art. 94 cpv. 1);
-- f.[^473] l’allegato 14: se il regolamento (CE) n. 748/2009[^474] subisce modifiche.
+- f.[^488] l’allegato 14: se il regolamento (CE) n. 748/2009[^489] subisce modifiche.
 
-###### Art. 135a[^475] Approvazione di decisioni minori
+###### Art. 135a[^490] Approvazione di decisioni minori
 
-Il DATEC può approvare decisioni tecniche e amministrative minori della commissione mista dell’accordo SSQE[^476].
+Il DATEC può approvare decisioni tecniche e amministrative minori della commissione mista dell’accordo SSQE[^491].
 
 # Capitolo 12: Disposizioni finali
 
@@ -2846,19 +2831,19 @@ Il DATEC può approvare decisioni tecniche e amministrative minori della commiss
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. ordinanza del 22 giugno 2005[^477] sul computo delle riduzioni delle emissioni di CO<sub>2</sub>;
-- 2. ordinanza dell’8 giugno 2007[^478] sul CO<sub>2</sub>;
-- 3. ordinanza del DATEC del 27 settembre 2007[^479] relativa al Registro nazionale dello scambio di quote di emissioni;
-- 4. ordinanza del 24 novembre 2010[^480] sulla compensazione del CO<sub>2</sub>;
-- 5. ordinanza del 16 dicembre 2011[^481] sulla riduzione delle emissioni di CO<sub>2</sub> delle automobili.
+- 1. ordinanza del 22 giugno 2005[^492] sul computo delle riduzioni delle emissioni di CO<sub>2</sub>;
+- 2. ordinanza dell’8 giugno 2007[^493] sul CO<sub>2</sub>;
+- 3. ordinanza del DATEC del 27 settembre 2007[^494] relativa al Registro nazionale dello scambio di quote di emissioni;
+- 4. ordinanza del 24 novembre 2010[^495] sulla compensazione del CO<sub>2</sub>;
+- 5. ordinanza del 16 dicembre 2011[^496] sulla riduzione delle emissioni di CO<sub>2</sub> delle automobili.
 
 ###### Art. 137 Modifica del diritto vigente
 
-…[^482]
+…[^497]
 
 ## Sezione 2: Disposizioni transitorie
 
-###### Art. 138[^483] Conversione dei diritti di emissione non utilizzati
+###### Art. 138[^498] Conversione dei diritti di emissione non utilizzati
 
 <sup>1</sup>
 
@@ -2870,19 +2855,19 @@ I diritti di emissione non utilizzati nel periodo 2008–2012 sono convertiti il
 
 <sup>2</sup> I gestori di impianti con impegno di riduzione possono chiedere in ogni momento che i loro crediti di cui al capoverso 1 lettera b siano convertiti in attestati.
 
-###### Art. 139 Trasferimento dei certificati di riduzione delle emissioni non utilizzati del periodo 2008–2012[^484]
+###### Art. 139 Trasferimento dei certificati di riduzione delle emissioni non utilizzati del periodo 2008–2012[^499]
 
-<sup>1</sup> I gestori di impianti nel SSQE o i gestori di impianti con impegno di riduzione possono chiedere all’UFAM che nel periodo 2013–2020 siano riportati al massimo i certificati di riduzione delle emissioni non utilizzati nel periodo 2008–2012 che potranno presumibilmente consegnare in adempimento dei loro obblighi secondo la presente ordinanza.[^485]
+<sup>1</sup> I gestori di impianti nel SSQE o i gestori di impianti con impegno di riduzione possono chiedere all’UFAM che nel periodo 2013–2020 siano riportati al massimo i certificati di riduzione delle emissioni non utilizzati nel periodo 2008–2012 che potranno presumibilmente consegnare in adempimento dei loro obblighi secondo la presente ordinanza.[^500]
 
 <sup>2</sup> Possono essere riportati unicamente certificati di riduzione delle emissioni che soddisfano i requisiti di cui all’articolo 4.
 
 <sup>3</sup> L’UFAM stabilisce la quantità totale trasferibile in base agli obblighi di diritto internazionale della Svizzera.
 
-<sup>4</sup> Il trasferimento è accordato in via prioritaria ai gestori di impianti nel SSQE e ai gestori con impegno di riduzione.[^486]
+<sup>4</sup> Il trasferimento è accordato in via prioritaria ai gestori di impianti nel SSQE e ai gestori con impegno di riduzione.[^501]
 
-<sup>5</sup> I certificati di riduzione delle emissioni non trasferiti possono essere consegnati in adempimento degli obblighi secondo la presente ordinanza fino al 30 aprile 2015, sempre che soddisfino i requisiti di cui all’articolo 4.[^487]
+<sup>5</sup> I certificati di riduzione delle emissioni non trasferiti possono essere consegnati in adempimento degli obblighi secondo la presente ordinanza fino al 30 aprile 2015, sempre che soddisfino i requisiti di cui all’articolo 4.[^502]
 
-<sup>6</sup> I certificati di riduzione delle emissioni non trasferiti verranno annullati dall’UFAM dopo il 30 aprile 2015.[^488]
+<sup>6</sup> I certificati di riduzione delle emissioni non trasferiti verranno annullati dall’UFAM dopo il 30 aprile 2015.[^503]
 
 ###### Art. 140 Attestati per progetti di riduzione delle emissioni in Svizzera
 
@@ -2906,11 +2891,11 @@ Nel calcolo delle emissioni di CO<sub>2</sub> determinanti per i grandi importat
 
 <sup>3</sup> I gestori di impianti SSQE che dal 2013 intendono essere esentate dall’obbligo di partecipazione al SSQE presentano la domanda entro il 1° giugno 2013.
 
-###### Art. 142a[^489] Termine di notifica di una sede o un domicilio per i conti personali
+###### Art. 142a[^504] Termine di notifica di una sede o un domicilio per i conti personali
 
 I titolari di conti personali con sede o domicilio al di fuori della Svizzera o dello SEE devono indicare una sede o un domicilio in Svizzera o nello SEE entro 12 mesi dall’entrata in vigore della modifica del 13 novembre 2019. Alla scadenza del termine l’UFAM può chiudere i conti interessati di cui all’articolo 64.
 
-###### Art. 143[^490]
+###### Art. 143[^505]
 
 ###### Art. 144 Impegno di riduzione delle emissioni di gas serra
 
@@ -2918,7 +2903,7 @@ I titolari di conti personali con sede o domicilio al di fuori della Svizzera o 
 
 <sup>2</sup> Per valutare l’adempimento o l’inadempimento degli impegni e per sanzionare eventuali inadempienze nel periodo 2008–2012 si applica il diritto vigente.
 
-###### Art. 145[^491]
+###### Art. 145[^506]
 
 ###### Art. 146 Restituzione della tassa sul CO<sub>2</sub>
 
@@ -2931,7 +2916,7 @@ L’UDSC può, su domanda, restituire temporaneamente la tassa sul CO<sub>2</sub
 
 <sup>2</sup> Se il gestore di impianti non soddisfa le condizioni di partecipazione al SSQE o se la domanda di determinazione di un impegno di riduzione è respinta, il gestore di impianti deve rendere gli importi restituiti provvisoriamente, compresi gli interessi.
 
-## Sezione 2a:[^492] Disposizioni transitorie dell’8 ottobre 2014
+## Sezione 2a:[^507] Disposizioni transitorie dell’8 ottobre 2014
 
 ###### Art. 146a Attestati per le riduzioni delle emissioni conseguite in Svizzera
 
@@ -2943,14 +2928,14 @@ L’UFAM trasferisce entro il 30 giugno 2015 nel Registro dello scambio delle qu
 
 I certificati di riduzione delle emissioni di cui all’articolo 60 capoverso 3, iscritti nel Registro dello scambio di quote di emissioni prima dell’entrata in vigore della modifica dell’8 ottobre 2014, al più tardi entro il 30 aprile 2015 devono essere:
 
-- a. trasferiti nel registro dello scambio di quote di emissioni di un’altra Parte di cui all’Allegato B del Protocollo di Kyoto[^493]; oppure
+- a. trasferiti nel registro dello scambio di quote di emissioni di un’altra Parte di cui all’Allegato B del Protocollo di Kyoto[^508]; oppure
 - b. annullati volontariamente conformemente alle regole del Protocollo di Kyoto.
 
 <sup>2</sup> I certificati di riduzione delle emissioni di cui all’articolo 60 capoverso 3 che scadono prima del 30 aprile 2015 possono essere sostituiti dal corrispettivo numero di certificati di riduzione delle emissioni secondo l’articolo 4 computabili conformemente alle regole del Protocollo di Kyoto.
 
 <sup>3</sup> I certificati di riduzione delle emissioni scaduti sono annullati.
 
-## Sezione 2b:[^494] Disposizioni transitorie[^495]
+## Sezione 2b:[^509] Disposizioni transitorie[^510]
 
 ###### Art. 146c
 
@@ -2958,15 +2943,15 @@ I certificati di riduzione delle emissioni di cui all’articolo 60 capoverso 3,
 
 <sup>2</sup> Il Cantone restituisce alla Confederazione i mezzi finanziari di accordi programmatici conclusi prima dell’entrata in vigore della modifica del 22 giugno 2016 e rimasti inutilizzati al più tardi entro tre anni dallo scadere dell’accordo programmatico.
 
-###### Art. 146d[^496]
+###### Art. 146d[^511]
 
 Le disposizioni del capitolo 3 della presente ordinanza, se concernenti autofurgoni e trattori a sella leggeri, sono applicabili a partire dall’anno di riferimento 2020
 
-###### Art. 146e[^497]
+###### Art. 146e[^512]
 
 Alla prima applicazione dell’articolo 37 la fattura finale comprende inoltre gli introiti delle sanzioni di cui all’articolo 13 della legge sul CO<sub>2</sub> applicate fino all’entrata in vigore della presente ordinanza.
 
-## Sezione 2c:[^498] Disposizioni transitorie concernenti la modifica del 25 novembre 2020
+## Sezione 2c:[^513] Disposizioni transitorie concernenti la modifica del 25 novembre 2020
 
 ###### Art. 146f Crediti
 
@@ -3020,19 +3005,19 @@ Sono tenuti a restituire gli importi loro rimborsati provvisoriamente, compresi 
 
 <sup>2</sup> L’UFAM adegua l’obiettivo di emissione di cui all’articolo 67 e l’obiettivo basato su provvedimenti di cui all’articolo 68 per l’anno 2020 soltanto se le emissioni di gas sera sono state inferiori al percorso di riduzione a seguito di consumo di calore o di freddo da parte di terzi o della chiusura di un impianto.
 
-## Sezione 2d:[^499] Disposizioni transitorie concernenti la modifica del 24 novembre 2021
+## Sezione 2d:[^514] Disposizioni transitorie concernenti la modifica del 24 novembre 2021
 
 ###### Art. 146k
 
 L’UFAM può prorogare il termine per la consegna dei diritti di emissione dell’anno 2021 di cui all’articolo 55 capoverso 3 a una data dopo il 30 aprile 2022 se il calcolo della quantità dei diritti di emissione assegnati gratuitamente subisce un ritardo.
 
-## Sezione 2e:[^500] Disposizioni transitorie concernenti la modifica del 4 maggio 2022
+## Sezione 2e:[^515] Disposizioni transitorie concernenti la modifica del 4 maggio 2022
 
 ###### Art. 146l Computo delle riduzioni delle emissioni per progetti realizzati all’estero fino al 2021
 
 Le riduzioni delle emissioni conseguite all’estero sono computabili fino all’anno 2021 se:
 
-- a. sono attestate da un certificato di riduzione ai sensi della Convenzione quadro delle Nazioni Unite del 9 maggio 1992[^501] sui cambiamenti climatici; e
+- a. sono attestate da un certificato di riduzione ai sensi della Convenzione quadro delle Nazioni Unite del 9 maggio 1992[^516] sui cambiamenti climatici; e
 - b. l’allegato 2 non esclude il loro computo.
 
 ###### Art. 146m Inizio dell’attuazione per progetti e programmi all’estero o per l’aumento delle prestazioni dei pozzi di carbonio in Svizzera
@@ -3077,17 +3062,17 @@ I gestori di impianti che prorogano il loro impegno di riduzione secondo l’art
 
 <sup>2</sup> L’UFAM adegua l’obiettivo di emissione di cui all’articolo 67 e l’obiettivo basato su provvedimenti di cui all’articolo 68 per l’anno 2021 soltanto se le emissioni di gas serra sono state inferiori al percorso di riduzione a seguito di consumo di calore o di freddo da parte di terzi o della chiusura di un impianto.
 
-###### Art. 146s[^502]
+###### Art. 146s[^517]
 
 ###### Art. 146t Computo di diritti di emissione
 
 Un gestore di impianti che non ha raggiunto il suo obiettivo di emissione o il suo obiettivo basato sui provvedimenti e al quale non sono stati rilasciati attestati di cui all’articolo 12, per il periodo 2022–2024 può farsi computare all’adempimento dell’impegno di riduzione diritti di emissione nella misura del 4,5 per cento delle emissioni di gas serra degli anni 2022–2024.
 
-###### Art. 146u[^503] Adeguamento dell’obiettivo di emissione e dell’obiettivo basato su provvedimenti negli anni 2022-2024
+###### Art. 146u[^518] Adeguamento dell’obiettivo di emissione e dell’obiettivo basato su provvedimenti negli anni 2022-2024
 
 L’UFAM adegua l’obiettivo di emissione di cui all’articolo 67 e l’obiettivo basato su provvedimenti di cui all’articolo 68 per gli anni 2022-2024 soltanto se le emissioni di gas serra sono state inferiori al percorso di riduzione a seguito di consumo di calore o di freddo da parte di terzi o a seguito della chiusura di un impianto.
 
-###### Art. 146v[^504] Non considerazione delle emissioni di CO<sub>2</sub> in caso di cambiamento del vettore energetico
+###### Art. 146v[^519] Non considerazione delle emissioni di CO<sub>2</sub> in caso di cambiamento del vettore energetico
 
 <sup>1</sup> Per gli anni 2022-2024 le emissioni di CO<sub>2</sub> prodotte da un cambiamento del vettore energetico raccomandato dal Dipartimento federale dell’economia, della formazione e della ricerca e dal DATEC o ordinato dal Consiglio federale non sono, su domanda, tenute in considerazione nella valutazione dell’adempimento o del mancato adempimento dell’impegno di riduzione.
 
@@ -3102,21 +3087,21 @@ La domanda di non considerazione delle emissioni di CO<sub>2</sub> secondo il ca
 
 <sup>3</sup> L’UFAM può pubblicare le quantità di emissioni di CO<sub>2</sub> relative al cambiamento del vettore energetico.
 
-## Sezione 2f:[^505] Disposizione transitoria concernente la modifica del 25 gennaio 2023
+## Sezione 2f:[^520] Disposizione transitoria concernente la modifica del 25 gennaio 2023
 
 ###### Art. 146w
 
-Sino al 2024 le emissioni provocate dalla produzione di energia elettrica a seguito di un prelievo dalla riserva secondo l’ordinanza del 25 gennaio 2023[^506] sulla riserva invernale non sono tenute in considerazione nella valutazione dell’adempimento o del mancato adempimento dell’impegno di riduzione.
+Sino al 2024 le emissioni provocate dalla produzione di energia elettrica a seguito di un prelievo dalla riserva secondo l’ordinanza del 25 gennaio 2023[^521] sulla riserva invernale non sono tenute in considerazione nella valutazione dell’adempimento o del mancato adempimento dell’impegno di riduzione.
 
-## Sezione 2g:[^507] Disposizioni transitorie concernenti la modifica del 29 settembre 2023
+## Sezione 2g:[^522] Disposizioni transitorie concernenti la modifica del 29 settembre 2023
 
 ###### Art. 146x Veicoli già sdoganati
 
 Ai veicoli importati la cui dichiarazione doganale in Svizzera è stata presentata prima dell’entrata in vigore della modifica del 29 settembre 2023, fino al 31 dicembre 2024 si applica l’articolo 17*d* capoverso 3 nella versione attuale.
 
-###### Art. 146y[^508]
+###### Art. 146y[^523]
 
-## Sezione 2h:[^509] Disposizioni transitorie concernenti la modifica del 2 aprile 2025
+## Sezione 2h:[^524] Disposizioni transitorie concernenti la modifica del 2 aprile 2025
 
 ###### Art. 146z Partecipazione al SSQE al 1° gennaio 2025
 
@@ -3126,47 +3111,57 @@ Ai veicoli importati la cui dichiarazione doganale in Svizzera è stata presenta
 
 <sup>3</sup> I gestori di impianti che adempiono le condizioni di cui all’articolo 42 e intendono partecipare al SSQE devono presentare la domanda entro il 1° giugno 2025 in deroga all’articolo 42. La partecipazione al SSQE è retroattiva al 1° gennaio 2025. Unitamente alla comunicazione, tali gestori sottopongono per approvazione all’UFAM un piano di monitoraggio di cui all’articolo 51.
 
-###### Art. 146 aaContenuto dell’impegno di riduzione
+###### Art. 146aa Contenuto dell’impegno di riduzione
 
 <sup>1</sup> Per la determinazione dell’obiettivo di efficienza in termini di emissioni di gas serra o dell’obiettivo basato sui provvedimenti in virtù di una convenzione sugli obiettivi stipulata prima del 1° gennaio 2025, sono considerati, in deroga all’articolo 66*a* capoverso 4, tutti i provvedimenti con una durata d’ammortamento fino a quattro anni.
 
 <sup>2</sup> Nel caso di provvedimenti infrastrutturali, in particolare provvedimenti relativi a edifici, a impianti durevoli e a impianti trasversali rispetto a prodotti o processi, vale una durata d’ammortamento fino a otto anni.
 
-###### Art. 146 abDomanda per l’impegno di riduzione 2025
+###### Art. 146ab Domanda per l’impegno di riduzione 2025
 
 I gestori di impianti che intendono prendere un impegno di riduzione dal 1° gennaio 2025 conformemente all’articolo 31 della legge sul CO<sub>2</sub> devono presentare la domanda entro il 1° settembre 2025. In deroga all’articolo 69 capoverso 2 lettera e, devono essere fornite informazioni sulle emissioni di gas serra negli anni 2022 e 2023.
 
-###### Art. 146 acRimborso provvisorio della tassa sul CO<sub>2</sub> 2025
+###### Art. 146ac Rimborso provvisorio della tassa sul CO<sub>2</sub> 2025
 
 <sup>1</sup> L’UDSC può, su richiesta, rimborsare provvisoriamente la tassa sul CO<sub>2</sub> ai gestori di impianti che fino al 31 dicembre 2024 sono stati soggetti a un impegno di riduzione o hanno partecipato al SSQE e che hanno presentato una domanda per un impegno di riduzione a partire dal 1° gennaio 2025 secondo l’articolo 31 della legge sul CO<sub>2</sub>.
 
 <sup>2</sup> I gestori devono restituire gli importi rimborsati provvisoriamente, compresi gli interessi, se non adempiono il proprio impegno di riduzione entro il 31 dicembre 2026.
 
-###### Art. 146 adTermine di presentazione delle domande di rimborso
+###### Art. 146ad Termine di presentazione delle domande di rimborso
 
 Per le domande di rimborso della tassa sul CO<sub>2</sub> presentate entro il 30 giugno 2026 si applicano i termini di cui all’articolo 98 capoverso 2 e all’articolo 100 capoversi 2 e 3 secondo il diritto anteriore.
 
-###### Art. 146 aeDistribuzione alla popolazione e all’economia
+###### Art. 146ae Distribuzione alla popolazione e all’economia
 
 <sup>1</sup> In deroga all’articolo 125 capoverso 2, la quota di proventi spettante all’economia per il 2025 è distribuita nel 2026 insieme alla quota di proventi spettante all’economia per il 2026 e si basa sulla massa salariale determinante dei lavoratori conteggiata per il 2024.
 
-<sup>2</sup> Fino alla fine del 2026 la quota di proventi spettante alla popolazione comprende la quota spettante alla popolazione delle risorse non impiegate nei due anni precedenti ai sensi dell’articolo 34 capoverso 4 della legge sul CO<sub>2</sub> nella versione del 1° gennaio 2020[^510]. Tale quota viene compensata, fino al 2026, nella distribuzione dei proventi di due anni dopo.
+<sup>2</sup> Fino alla fine del 2026 la quota di proventi spettante alla popolazione comprende la quota spettante alla popolazione delle risorse non impiegate nei due anni precedenti ai sensi dell’articolo 34 capoverso 4 della legge sul CO<sub>2</sub> nella versione del 1° gennaio 2020[^525]. Tale quota viene compensata, fino al 2026, nella distribuzione dei proventi di due anni dopo.
 
 <sup>3</sup> Fino alla fine del 2026 la quota spettante alla popolazione delle risorse non impiegate nei due anni precedenti ai sensi dell’articolo 34 capoverso 4 della legge sul CO<sub>2</sub> nella versione del 1° gennaio 2020 viene dedotta dalla quota dei proventi della tassa sul CO<sub>2</sub> spettante all’economia.
 
-###### Art. 146 afCoefficiente angolare della retta del valore limite e veicoli le cui emissioni sono rilevate in base alla procedura di misurazione per veicoli pesanti
+###### Art. 146af Coefficiente angolare della retta del valore limite e veicoli le cui emissioni sono rilevate in base alla procedura di misurazione per veicoli pesanti
 
 <sup>1</sup> Fino al 30 aprile 2025 per i piccoli importatori di automobili nonché di autofurgoni e trattori a sella leggeri si applicano i valori per il coefficiente angolare della retta del valore limite (a) ai sensi dell’allegato 4*a* del diritto anteriore.
 
-<sup>2</sup> Fino al 30 aprile 2025 per gli autofurgoni con peso a vuoto superiore a 2,585 t, le cui emissioni sono rilevate in base alla procedura di misurazione per veicoli pesanti conformemente al regolamento (CE) n. 595/2009[^511] e che non dispongono di una propulsione esclusivamente elettrica con elettricità o idrogeno quale fonte di energia, si applica l’articolo 17*b* capoverso 2 secondo il diritto anteriore.
+<sup>2</sup> Fino al 30 aprile 2025 per gli autofurgoni con peso a vuoto superiore a 2,585 t, le cui emissioni sono rilevate in base alla procedura di misurazione per veicoli pesanti conformemente al regolamento (CE) n. 595/2009[^526] e che non dispongono di una propulsione esclusivamente elettrica con elettricità o idrogeno quale fonte di energia, si applica l’articolo 17*b* capoverso 2 secondo il diritto anteriore.
 
 <sup>3</sup> Fino al 30 aprile 2025 per i trattori a sella con peso a vuoto superiore a 2,585 t, le cui emissioni sono rilevate in base alla procedura di misurazione per veicoli pesanti conformemente al regolamento (CE) n. 595/2009, si applica l’articolo 17*c* capoverso 2 secondo il diritto anteriore.
 
-###### Art. 146 agDomande di aiuti finanziari per provvedimenti di adattamento e per provvedimenti di decarbonizzazione di impianti nel SSQE
+###### Art. 146ag Domande di aiuti finanziari per provvedimenti di adattamento e per provvedimenti di decarbonizzazione di impianti nel SSQE
 
 <sup>1</sup> Nel 2025 le domande di cui all’articolo 127*h* capoverso 4 possono essere presentate entro il 31 agosto 2025.
 
 <sup>2</sup> Nel 2025 le domande di cui all’articolo 127*j* capoverso 4 possono essere presentate entro il 31 luglio 2025.
+
+## Sezione 2i:[^527] Disposizioni transitorie concernenti la modifica del 19 novembre 2025
+
+###### Art. 146ah Assegnazione di diritti di emissione a titolo gratuito per gestori di impianti
+
+Per il 2026, i diritti di emissione per i gestori di impianti sono assegnati a titolo gratuito secondo l’articolo 46 al più tardi fino al 30 giugno 2027.
+
+###### Art. 146ai Restituzione di diritti di emissione ricevuti in eccesso per operatori di aeromobili
+
+Se un operatore di aeromobili a cui sono stati assegnati diritti di emissione a titolo gratuito secondo l’articolo 46*f* del diritto previgente non opera voli secondo l’allegato 13 nel 2025, deve restituire all’UFAM i diritti di emissione assegnati a titolo gratuito per quell’anno entro il 30 novembre 2026.
 
 ## Sezione 3: Entrata in vigore
 
@@ -3252,7 +3247,7 @@ Allegato 2
 
 <sup>3</sup> Il numero 1 lettera a non si applica ai seguenti certificati:
 
-- a. certificati di riduzione delle emissioni nell’ambito di progetti secondo l’articolo 12 del Protocollo di Kyoto dell’11 dicembre 1997[^512] registrati prima del 1° gennaio 2013;
+- a. certificati di riduzione delle emissioni nell’ambito di progetti secondo l’articolo 12 del Protocollo di Kyoto dell’11 dicembre 1997[^528] registrati prima del 1° gennaio 2013;
 - b. certificati di riduzione delle emissioni nell’ambito di progetti secondo l’articolo 6 del Protocollo di Kyoto dell’11 dicembre 1997 relativi a riduzioni delle emissioni conseguite prima del 1° gennaio 2013.
 
 Allegato 2a
@@ -3298,9 +3293,9 @@ Per un progetto o un programma realizzato in Svizzera non sono rilasciati attest
 - g. la rinuncia all’utilizzo o il sottoutilizzo;
 - h.
   l’impiego di carbone vegetale; è eccettuato l’impiego come:
-  - 1. concime, se il carbone vegetale impiegato soddisfa i requisiti di cui all’ordinanza del 1° novembre 2023[^513] sui concimi in vigore al momento della ricezione della domanda e corrisponde allo spandimento massimo annuo ivi stabilito, oppure
+  - 1. concime, se il carbone vegetale impiegato soddisfa i requisiti di cui all’ordinanza del 1° novembre 2023[^529] sui concimi in vigore al momento della ricezione della domanda e corrisponde allo spandimento massimo annuo ivi stabilito, oppure
   - 2. materiale da costruzione, purché sia garantita la produzione sostenibile del carbone vegetale;
-- i. il ricorso a tecniche di adsorbimento e assorbimento per la produzione di freddo o calore; è escluso il ricorso a esse in caso di utilizzo decentralizzato di calore residuo disponibile in misura sufficiente secondo l’articolo 2 lettera e dell’ordinanza del 1° novembre 2017[^514] sulla promozione dell’energia.
+- i. il ricorso a tecniche di adsorbimento e assorbimento per la produzione di freddo o calore; è escluso il ricorso a esse in caso di utilizzo decentralizzato di calore residuo disponibile in misura sufficiente secondo l’articolo 2 lettera e dell’ordinanza del 1° novembre 2017[^530] sulla promozione dell’energia.
 
 Allegato 3a
 
@@ -3389,20 +3384,24 @@ dove:
 - 14 ≤ y – z < 20: 0,081 t CO<sub>2</sub>eq/MWh.
 - z Anno civile in cui ha avuto inizio l’attuazione del progetto secondo l’articolo 5 capoverso 3.
 
-*ERif**<sub>in corso,y</sub>**= ∑**<sub>k</sub>**C**<sub>in corso,k,y</sub>*** FE**<sub>in corso</sub>*** FR**<sub>y</sub>***1/(1–WVN))* (3)
+*ER**<sub>ifin corso,y</sub>**= ∑**<sub>k Cin corso,k,y</sub>*** FE**<sub>in corso</sub>*** FR**<sub>in corso, v,y</sub>***1/(1–WVN)* (3)
 
 dove:
 
-- C<sub>in corso,k,y</sub> Fornitura attesa di calore agli utilizzatori esistenti nell’anno y [MWh]; nel monitoraggio questo parametro è sostituito dal valore misurato secondo il numero 4.2.
-- <sub>k</sub> Tutti gli utilizzatori esistenti, esclusi gli impianti i cui gestori sono esentati dalla tassa sul CO<sub>2</sub> secondo l’articolo 96 capoverso 2.
-- FR<sub>y</sub> Fattore di riferimento dell’anno y; 100 % se y > anno d’installazione della più vecchia fonte di calore fossile centralizzata + 20 anni; in tutti gli altri casi, 70 %.
-- WVN Deduzione forfettaria del 10 % per perdite di calore della rete di distribuzione del calore.
+- k Tutti gli utilizzatori esistenti, esclusi gli impianti, i cui gestori sono esentati dalla tassa sul CO<sub>2</sub> secondo l’articolo 96 capoverso 2.
+- C<sub>in corso, k, y</sub> Fornitura attesa di calore agli utilizzatori esistenti nell’anno y [MWh]; nel monitoraggio questo parametro è sostituito dal valore misurato secondo il numero 4.2.
 - FE<sub>in corso</sub>
-  Fattore di emissione della rete di riscaldamento a distanza esistente, incluso rendimento, correlato al tipo di fonte di calore centralizzata da sostituire o alle fonti di calore centralizzate da sostituire; è calcolato come segue:
-  - <sub>−</sub> per progetti che sostituiscono solo fonti di calore a gas naturale: FE<sub>in corso</sub> = 0,226 t CO<sub>2</sub>/MWh
-  - <sub>−</sub> per progetti che sostituiscono solo fonti di calore a olio da riscaldamento: FE<sub>in corso</sub> = 0,312 t CO<sub>2</sub>/MWh
-  - − per progetti che sostituiscono solo fonti di calore a gas naturale e olio da riscaldamento: FE<sub>in corso</sub> = 0,269 t CO<sub>2</sub>/MWh
-  - − per progetti che sostituiscono fonti di calore fossili e rinnovabili: FEin corso = 0,113 t CO<sub>2</sub>/MWh
+- FR<sub>in corso, y, v</sub>
+  Fattore di riferimento dell’anno y; è calcolato come segue:
+  - 100 % se y – v < 20
+  - 80 % se y – v ≥ 20 e < 24
+  - 60 % se y – v ≥ 24 e < 29
+  - 40 % se y – v ≥ 29
+- [tab]
+  dove:
+  - y Anno per cui sono calcolate le riduzioni delle emissioni.
+  - v Anno di installazione della fonte di calore a combustibili fossili più vecchia da sostituire
+- WVN Deduzione forfettaria del 10 % per perdite di calore della rete di distribuzione del calore.
 
 ### 3.5 Calcolo delle emissioni del progetto o del programma
 
@@ -3454,7 +3453,7 @@ Nella misurazione della quantità di calore fornita agli utilizzatori di calore 
 - b. come fonte di dati deve essere utilizzato un contatore della quantità di calore;
 - c. la misurazione deve essere effettuata in chilowattora (kWh) o megawattora (MWh);
 - d. la misurazione deve essere continua;
-- e. la qualità deve essere garantita conformemente ai requisiti dell’ordinanza del 15 febbraio 2006[^515] sugli strumenti di misurazione (OStrM) e alle relative prescrizioni d’esecuzione del Dipartimento federale di giustizia e polizia (DFGP);
+- e. la qualità deve essere garantita conformemente ai requisiti dell’ordinanza del 15 febbraio 2006[^531] sugli strumenti di misurazione (OStrM) e alle relative prescrizioni d’esecuzione del Dipartimento federale di giustizia e polizia (DFGP);
 - f. come luogo di misurazione deve essere utilizzato il punto di fornitura presso l’utilizzatore di calore.
 
 ### 4.3 Età della fonte di calore fossile centralizzata da sostituire
@@ -3499,7 +3498,7 @@ Nella misurazione della quantità di energia elettrica (Q<sub>el.,y</sub>) devon
 
 Allegato 3b
 
-(art. 6 cpv. 3[^516])
+(art. 6 cpv. 3[^532])
 
 # Requisiti per il calcolo della riduzione delle emissioni e il piano di monitoraggio per progetti e programmi riguardanti il gas di discarica
 
@@ -3761,7 +3760,8 @@ Allegato 4a
   - f. 2020: 1674 kg;
   - g. 2021: 1693 kg;
   - h. 2022: 1727 kg;
-  - i. 2023: 1767 kg.
+  - i. 2023: 1767 kg:
+  - j. 2024: 1777 kg.
 
 ### 2.2 Autofurgoni e trattori a sella leggeri
 
@@ -3772,7 +3772,8 @@ Allegato 4a
   - c. 2020: 2089 kg;
   - d. 2021: 2094 kg;
   - e. 2022: 2117 kg;
-  - f. 2023: 2110 kg.
+  - f. 2023: 2110 kg;
+  - g. 2024: 2130 kg.
 
 ## 3 Calcolo dell’obiettivo di emissione individuale per i veicoli pesanti
 
@@ -3783,7 +3784,7 @@ Allegato 4a
 - 3.3
   Per le formule di cui ai numeri 3.1 e 3.2 si applicano i seguenti parametri:
   - Share<sub>sg</sub> quote dei sottogruppi nel parco veicoli nuovi dell’importatore
-  - MPW<sub>sg</sub> Fattore di ponderazione per chilometraggio e carico utile (all. I p.to 2.6 del regolamento [UE] 2019/1242[^517])
+  - MPW<sub>sg</sub> Fattore di ponderazione per chilometraggio e carico utile (all. I p.to 2.6 del regolamento [UE] 2019/1242[^533])
   - rf Fattore di riduzione delle emissioni medie di CO<sub>2</sub>:
   - negli anni 2025–2029: 15 per cento;
   - dal 2030: 30 per cento.
@@ -3866,7 +3867,7 @@ Allegato 4c
   - MCO<sub>2</sub> Emissioni medie di CO<sub>2</sub> del parco veicoli nuovi in grammi di CO<sub>2</sub> per tonnellata-chilometro.
   - ZLEV Riduzione in base al superamento delle quote prestabilite di veicoli pesanti a basse o a zero emissioni in punti percentuali (art. 26*c*).
   - Share<sub>sg</sub> Quote dei sottogruppi nel parco veicoli nuovi.
-  - MPW<sub>sg</sub> Fattore di ponderazione dei sottogruppi per chilometraggio e carico utile (secondo l’all. I p.to 2.6 del regolamento [UE] 2019/1242)[^518].
+  - MPW<sub>sg</sub> Fattore di ponderazione dei sottogruppi per chilometraggio e carico utile (secondo l’all. I p.to 2.6 del regolamento [UE] 2019/1242)[^534].
   - M CO<sub>2sg</sub> Emissioni medie di CO<sub>2</sub> per ogni sottogruppo nel parco veicoli nuovi, calcolate secondo la formula di cui all’allegato I punto 22 del regolamento (UE) 2019/1242 in base ai valori per veicolo di cui all’articolo 25*a* capoverso 1 lettera b, considerando eventuali riduzioni ottenute mediante l’impiego di gas naturale e biogas (art. 26*a*).
   - RedST Riduzione di CO<sub>2</sub> ottenuta mediante l’impiego di carburanti sintetici rinnovabili in g CO<sub>2</sub>/tkm (art. 26*b*).
 
@@ -3877,7 +3878,7 @@ Allegato 4c
 - 2.2
   Al riguardo si applicano i seguenti parametri:
   - CO<sub>2</sub> Emissioni di CO<sub>2</sub> del veicolo in g CO<sub>2</sub>/tkm.
-  - MPW<sub>sg</sub> Fattore di ponderazione del relativo sottogruppo per chilometraggio e carico utile (all. I p.to 2.6 del regolamento [UE] 2019/1242[^519]).
+  - MPW<sub>sg</sub> Fattore di ponderazione del relativo sottogruppo per chilometraggio e carico utile (all. I p.to 2.6 del regolamento [UE] 2019/1242[^535]).
   - CO<sub>2V</sub> Emissioni di CO<sub>2</sub> del veicolo, calcolate secondo l’allegato I punto 2.2 del regolamento (UE) 2019/1242 in base ai valori di cui all’articolo 25*a* capoverso 1, considerando eventuali riduzioni ottenute mediante l’impiego di gas naturale e biogas (art. 26*a*).
   - RedST Riduzione di CO<sub>2</sub> ottenuta mediante l’impiego di carburanti sintetici rinnovabili in g CO<sub>2</sub>/tkm secondo l’allegato 4*b*.
 
@@ -3892,11 +3893,15 @@ Allegato 5
 -
   Gli importi dovuti in caso di superamento dell’obiettivo individuale, per ogni grammo di CO<sub>2</sub>/km in eccesso (da 0,1 grammi), sono i seguenti:
   - a. per l’anno di riferimento 2024: 95 franchi;
-  - b. per l’anno di riferimento 2025: 95 franchi.
+  - b. per l’anno di riferimento 2025: 95 franchi;
+  - c. per l’anno di riferimento 2026: 95 franchi.
 
 ## 2 Importi delle sanzioni per i veicoli pesanti
 
-- Per l’anno di riferimento 2025, l’importo dovuto in caso di superamento dell’obiettivo individuale ammonta, per ogni grammo di CO<sub>2</sub>/tkm in eccesso (da 0,01 grammi), a 4250 franchi.
+-
+  Gli importi dovuti in caso di superamento dell’obiettivo individuale, per ogni grammo di CO<sub>2</sub>/tkm in eccesso (da 0,1 grammi), sono i seguenti:
+  - a. per l’anno di riferimento 2025: 4250 franchi;
+  - b. per l’anno di riferimento 2026: 4250 franchi.
 
 Allegato 6
 
@@ -3906,7 +3911,7 @@ Allegato 6
 
 Un gestore di impianti che esercita almeno una delle seguenti attività deve partecipare al SSQE:
 
-- 1. combustione di vettori energetici fossili o parzialmente fossili con una potenza termica nominale totale superiore a 20 MW; è eccettuata la combustione di vettori energetici fossili o parzialmente fossili in impianti il cui scopo principale è lo smaltimento dei rifiuti urbani secondo l’articolo 3 lettera a OPSR[^520];
+- 1. combustione di vettori energetici fossili o parzialmente fossili con una potenza termica nominale totale superiore a 20 MW; è eccettuata la combustione di vettori energetici fossili o parzialmente fossili in impianti il cui scopo principale è lo smaltimento dei rifiuti urbani secondo l’articolo 3 lettera a OPSR[^536];
 - 2. raffinazione di oli minerali mediante unità di combustione con una potenza termica totale superiore a 20 MW;
 - 3. produzione di coke;
 - 4. arrostimento o sinterizzazione, compresa la pellettizzazione, di minerali metallici, compresi i minerali solforati;
@@ -3968,7 +3973,7 @@ La quantità massima di diritti di emissione disponibili annualmente per l’ins
 
 Allegato 9
 
-(art. 46 cpv. 1, 46*a* cpv. 2 e 46*b* cpv. 1 e 3)
+(art. 46 cpv. 1 e 46*b* cpv. 1, 2 e 4)
 
 # Calcolo dei diritti di emissione da assegnare a titolo gratuito per i gestori di impianti nel SSQE
 
@@ -3976,94 +3981,104 @@ Allegato 9
 
 - 1.1 La quantità di diritti di emissione da assegnare annualmente a titolo gratuito è calcolata in base ai seguenti parametri di riferimento relativi al prodotto:
 
-| Prodotto | Parametro di riferimento (numero di diritti di <br>emissione per t di prodotto) |
+| Prodotto | Parametro di riferimento <br>(numero di diritti di emis-<br>sione per t di prodotto) |
 |---|---|
-| Coke | 0,217 |
-| Minerale sinterizzato | 0,157 |
-| Ghisa allo stato liquido | 1,288 |
-| Anodo precotto | 0,312 |
-| Alluminio | 1,464 |
-| Clinker di cemento grigio | 0,693 |
-| Clinker di cemento bianco | 0,957 |
-| Calce | 0,725 |
-| Calce dolomitica | 0,815 |
-| Calce dolomitica sinterizzata | 1,406 |
-| Vetro float | 0,399 |
-| Bottiglie e flaconi di vetro non colorato | 0,290 |
-| Bottiglie e flaconi di vetro colorato | 0,237 |
-| Prodotti in fibra di vetro a filamento continuo | 0,309 |
-| Mattoni faccia a vista | 0,106 |
-| Mattoni per pavimentazione | 0,146 |
-| Coperture in laterizio | 0,120 |
-| Polvere atomizzata | 0,058 |
-| Gesso | 0,047 |
-| Gesso secondario essiccato | 0,013 |
-| Pasta kraft a fibre corte | 0,091 |
-| Pasta kraft a fibre lunghe | 0,046 |
-| Pasta al bisolfito, pasta termomeccanica e meccanica | 0,015 |
-| Pasta di carta recuperata | 0,030 |
-| Carta da giornale | 0,226 |
-| Carta fine non patinata | 0,242 |
-| Carta fine patinata | 0,242 |
-| Carta tissue | 0,254 |
-| Testliner e fluting | 0,188 |
-| Cartone non patinato | 0,180 |
-| Cartone patinato | 0,207 |
-| Acido nitrico | 0,230 |
-| Acido adipico | 2,12 |
-| Cloruro di vinile monomero (VCM) | 0,155 |
-| Fenolo/acetone | 0,230 |
-| S-PVC | 0,066 |
-| E-PVC | 0,181 |
-| Soda | 0,753 |
-| Prodotti di raffineria | 0,0228 |
-| Acciaio al carbonio da forni elettrici ad arco | 0,215 |
-| Acciaio alto legato da forni elettrici ad arco | 0,268 |
-| Getto di ghisa | 0,282 |
-| Lana minerale | 0,536 |
-| Pannelli in cartongesso | 0,110 |
-| Nerofumo (carbon black) | 1,485 |
-| Ammoniaca | 1,570 |
-| Cracking con vapore | 0,681 |
-| Idrocarburi aromatici | 0,0228 |
-| Stirene | 0,401 |
-| Idrogeno | 6,84 |
-| Gas di sintesi | 0,187 |
-| Ossido di etilene/glicoli etilenici | 0,389 |
+| Coke | 0,143 |
+| Minerale di ferro agglomerato | 0,086 |
+| Ghisa allo stato fuso | 1,248 |
+| Anodo precotto | 0,290 |
+| Alluminio | 1,423 |
+| Clinker di cemento grigio | 0,656 |
+| Clinker di cemento bianco | 0,890 |
+| Calce | 0,693 |
+| Calce dolomitica | 0,792 |
+| Calce dolomitica sinterizzata | 1,162 |
+| Cristallo flottato | 0,394 |
+| Bottiglie e flaconi di vetro incolore | 0,242 |
+| Bottiglie e flaconi di vetro colorato | 0,233 |
+| Prodotti in fibra di vetro a filamento continuo | 0,232 |
+| Mattoni da rivestimento | 0,083 |
+| Mattoni per pavimentazione | 0,108 |
+| Tegole | 0,121 |
+| Polvere atomizzata | 0,046 |
+| Gesso | 0,045 |
+| Gesso secondario essiccato | 0,009 |
+| Pasta kraft a fibre corte | 0,060 |
+| Pasta kraft a fibre lunghe | 0,040 |
+| Pasta al bisolfito, pasta termomeccanica e meccanica | 0,010 |
+| Pasta di carta recuperata | 0,020 |
+| Carta da giornale | 0,149 |
+| Carta fine non patinata | 0,159 |
+| Carta fine patinata | 0,159 |
+| Carta tissue | 0,167 |
+| Testliner e fluting | 0,124 |
+| Cartone non patinato | 0,119 |
+| Cartone patinato | 0,137 |
+| Acido nitrico | 0,151 |
+| Acido adipico | 1,40 |
+| Cloruro di vinile monomero (VCM) | 0,191 |
+| Fenolo/acetone | 0,219 |
+| S-PVC | 0,080 |
+| E-PVC | 0,161 |
+| Soda | 1,122 |
+| Prodotti di raffineria | 0,0232 |
+| Acciaio al carbonio da forni elettrici ad arco | 0,142 |
+| Acciaio alto legato da forni elettrici ad arco | 0,176 |
+| Getto di ghisa | 0,163 |
+| Lana minerale | 0,341 |
+| Cartongesso | 0,122 |
+| Nerofumo (*carbon black*) | 1,048 |
+| Ammoniaca | 1,522 |
+| Cracking con vapore | 0,638 |
+| Idrocarburi aromatici | 0,0232 |
+| Stirene | 0,264 |
+| Idrogeno | 7,98 |
+| Gas di sintesi | 0,190 |
+| Ossido di etilene/glicoli etilenici | 0,321 |
 
 - 1.2 Se non è applicabile alcun parametro di riferimento relativo al prodotto, la quantità dei diritti di emissione da assegnare annualmente a titolo gratuito è calcolata secondo il parametro di riferimento relativo al calore nel seguente modo:
 -
-  47,3 diritti di emissione per TJ di calore misurabile, ove solo il calore misurabile generato o importato da altri impianti, i cui gestori prendono parte al SSQE, ha diritto all’assegnazione, purché questo calore non sia generato con energia elettrica o dall’impiego di energia nucleare:
+  31,2 diritti di emissione per TJ di calore misurabile, ove solo il calore misurabile generato o importato da altri impianti, i cui gestori prendono parte al SSQE, ha diritto all’assegnazione di diritti di emissione a titolo gratuito, purché questo calore non sia generato dall’impiego di energia nucleare e:
   - a. all’interno dei limiti del sistema del gestore di impianti, che prende parte al SSQE, sia utilizzato per fabbricare prodotti, generare energia meccanica impiegata a scopi diversi dalla generazione di energia elettrica, riscaldare o refrigerare, comunque non per la generazione di energia elettrica; oppure
   - b. sia esportato a terzi al di fuori del SSQE, fatta eccezione per le esportazioni per la generazione di energia elettrica e il trasferimento del calore importato.
 - 1.3 Se non è applicabile alcun parametro di riferimento relativo al prodotto né il parametro di riferimento relativo al calore, la quantità dei diritti di emissione da assegnare annualmente a titolo gratuito è calcolata secondo il parametro di riferimento relativo ai combustibili nel modo seguente:
 -
-  42,6 diritti di emissione per TJ di potere calorifico se all’interno dei limiti del sistema del gestore di impianti che prende parte al SSQE:
-  - a. mediante combustione di vettori energetici si produce calore non misurabile utilizzato per fabbricare prodotti, generare energia meccanica impiegata a scopi diversi dalla generazione di energia elettrica, riscaldare o refrigerare, ma non per generare energia elettrica; oppure
-  - b. mediante combustione in torcia per ragioni di sicurezza si produce calore non misurabile.
-- 1.4 Se non è applicabile nessuno dei parametri di riferimento di cui ai numeri 1.1–1.3, la quantità dei diritti di emissione da assegnare annualmente a titolo gratuito per le emissioni risultanti direttamente e immediatamente da un processo di produzione è calcolata moltiplicando le emissioni di processo per 0,97.
+  28,1 diritti di emissione per TJ di potere calorifico se all’interno dei limiti del sistema del gestore di impianti che prende parte al SSQE si produce calore non misurabile:
+  - a. solamente negli impianti il cui scopo principale è la produzione di calore utilizzato per fabbricare prodotti, generare energia meccanica impiegata a scopi diversi dalla generazione di energia elettrica, riscaldare o refrigerare, ma non per generare energia elettrica; oppure
+  - b. mediante combustione in torcia per ragioni di sicurezza.
+- 1.4
+  Se non è applicabile nessuno dei parametri di riferimento di cui ai numeri 1.1–1.3, la quantità dei diritti di emissione da assegnare annualmente a titolo gratuito per le emissioni risultanti direttamente e immediatamente da un processo di produzione è calcolata moltiplicando le emissioni di processo per il seguente fattore:
+  - – per gli anni 2021–2027: fattore 0,97;
+  - – a partire dall’anno 2028: fattore 0,91.
 - 1.5 Se si utilizzano gas provenienti da processi e contenenti un elevato tenore di carbonio non completamente ossidato (gas residui), è effettuata un’ulteriore assegnazione a titolo gratuito per compensare le maggiori emissioni di CO<sub>2</sub> e la minore efficienza nell’uso dei gas residui rispetto al gas naturale. Questa assegnazione è effettuata solo se il gas residuo si trova al di fuori di un elemento di assegnazione con un parametro di riferimento relativo al prodotto ed è utilizzato all’interno dell’impianto nel SSQE per generare calore misurabile o non misurabile o per la produzione di energia elettrica.
+- 1.5*a* Il calore generato da energia elettrica secondo i numeri 1.2 o 1.3 dà diritto all’assegnazione di diritti di emissione a titolo gratuito.
 - 1.6 Per il calore risultante dalla produzione di acido nitrico non sono assegnati diritti di emissione a titolo gratuito.
-- 1.7 Se il calore utilizzato all’interno di un elemento di assegnazione con un parametro di riferimento relativo al prodotto è importato da terzi che non prendono parte al SSQE, risulta dalla produzione di acido nitrico o è generato con energia elettrica o dall’impiego di energia nucleare, l’assegnazione a titolo gratuito calcolata secondo il parametro di riferimento relativo al prodotto è ridotta di questa quantità di calore, moltiplicata per il parametro di riferimento relativo al calore di 47,3 diritti di emissione per TJ.
-- 1.8 Per gli impianti destinati principalmente allo smaltimento dei rifiuti speciali secondo l’articolo 3 lettera c OPSR[^521], la quantità dei diritti di emissione da assegnare annualmente a titolo gratuito viene calcolata secondo il numero 1.3 per i combustibili di supporto impiegati e secondo il numero 1.4 per le emissioni risultanti dalla combustione dei rifiuti speciali.
+- 1.7 Se il calore utilizzato all’interno di un elemento di assegnazione con un parametro di riferimento relativo al prodotto è importato da terzi che non prendono parte al SSQE, risulta dalla produzione di acido nitrico o è generato dall’impiego di energia nucleare, l’assegnazione a titolo gratuito calcolata secondo il parametro di riferimento relativo al prodotto è ridotta di questa quantità di calore moltiplicata per il parametro di riferimento relativo al calore di 31,2 diritti di emissione per TJ.
+- 1.7*a* Se gas residui vengono combusti in torcia all’interno di un elemento di assegnazione con un parametro di riferimento relativo al prodotto, senza che il calore risultante venga utilizzato, l’assegnazione a titolo gratuito calcolata secondo il parametro di riferimento relativo al prodotto è ridotta delle emissioni di CO<sub>2</sub> così generate. È esclusa la combustione in torcia per ragioni di sicurezza.
+- 1.8 Per gli impianti destinati principalmente allo smaltimento dei rifiuti speciali secondo l’articolo 3 lettera c OPSR[^537], la quantità dei diritti di emissione da assegnare annualmente a titolo gratuito viene calcolata secondo il numero 1.3 per i combustibili di supporto impiegati e secondo il numero 1.4 per le emissioni risultanti dalla combustione dei rifiuti speciali. Non si applica il parametro di riferimento relativo al calore di cui al numero 1.2.
 
 ## 2 Calcolo generale della quantità di diritti di emissione<br>da assegnare a titolo gratuito
 
-- 2.1 Per ogni elemento di assegnazione, la quantità di diritti di emissione da assegnare a titolo gratuito è calcolata per ogni anno di partecipazione al SSQE, fatti salvi i numeri 4 e 5, conformemente alla seguente formula:
-- *Assegnazione**<sub>i</sub>**= PR * QA * FA**<sub>i</sub>*** FCI**<sub>i</sub>*
-- Assegnazionei assegnazione nell’anno i
-- PR parametro di riferimento
-- QA quota di attività (riferita al rispettivo parametro di riferimento)
-- FAi fattore di adeguamento nell’anno i conformemente all’allegato 9 numero 3
-- FCIi fattore di correzione intersettoriale nell’anno i
+- 2.1 Per ogni elemento di assegnazione, la quantità di diritti di emissione da assegnare a titolo gratuito è calcolata per ogni anno di partecipazione al SSQE, fatti salvi i numeri 3 e 5, conformemente alla seguente formula:
+- *Assegnazionei = PR * QA * CL**<sub>i</sub>*** CBAM**i*** FCI**<sub>i</sub>*
+- Assegnazione<sub>i</sub> Assegnazione nell’anno i
+  - PR Parametro di riferimento
+  - QA Quota di attività (riferita al rispettivo parametro di riferimento)
+  - CL<sub>i</sub> 1 oppure fattore di adeguamento nell’anno i secondo il numero 3.1
+  - CBAMi 1 oppure fattore di adeguamento nell’anno i secondo il numero 3.1*a*
+  - FCIi Fattore di correzione intersettoriale nell’anno i
 - 2.2 Il parametro di riferimento viene determinato per ogni elemento di assegnazione sulla base della gerarchia dei parametri di riferimento descritti nei numeri 1.1–1.4.
-- 2.3 La quota di attività si riferisce al rispettivo parametro di riferimento. Essa è stabilita alla prima assegnazione per ogni elemento di assegnazione (quota di attività storica) e corrisponde alla media aritmetica dei valori annuali negli anni 2014–2018 per il periodo di assegnazione 2021–2025 e alla media aritmetica dei valori annuali negli anni 2019–2023 per il periodo di assegnazione 2026–2030.
-- 2.4 In mancanza di valori annuali per almeno due interi anni civili nel periodo di riferimento di cui al numero 2.3, la quota di attività storica corrisponde al valore annuale del primo anno civile intero dopo la messa in esercizio degli impianti rilevanti. Se la messa in esercizio è successiva al 1° gennaio 2021, l’assegnazione a titolo gratuito per il periodo tra il momento della messa in esercizio e il 31 dicembre dello stesso anno è calcolata con la quota di attività effettiva di questo periodo.
+- 2.3
+  La quota di attività si riferisce al rispettivo parametro di riferimento. Essa è stabilita alla prima assegnazione per ogni elemento di assegnazione (quota di attività storica) e corrisponde:
+  - – per il periodo di assegnazione 2021–2025: alla media aritmetica dei valori annuali negli anni 2014–2018;
+  - – per il periodo di assegnazione 2026–2030: alla mediana dei valori annuali negli anni 2019–2023.
+- 2.4 In mancanza di valori annuali per almeno due interi anni civili nel periodo di riferimento di cui al numero 2.3, la quota di attività storica corrisponde al valore annuale del primo anno civile intero dopo la messa in esercizio degli impianti rilevanti. Se la messa in esercizio è successiva al 1° gennaio 2021 per il periodo di assegnazione 2021–2025 o successiva al 1° gennaio 2026 per il periodo di assegnazione 2026–2030, l’assegnazione di diritti di emissione a titolo gratuito per il periodo tra il momento della messa in esercizio e il 31 dicembre dello stesso anno è calcolata con la quota di attività effettiva di questo periodo.
+- 2.5 In caso di modifiche permanenti delle quote di attività durante un periodo di riferimento di cui al numero 2.3, che comporterebbe una modifica annuale dell’assegnazione a titolo gratuito di cui al numero 5 di oltre 100 000 diritti di emissione, le quote di attività dell’intero periodo di riferimento di cui al numero 2.3 sono corrette tenendo conto di queste modifiche permanenti nel calcolo di cui al numero 2.1.
 
 ## 3 Fattori di adeguamento
 
 - 3.1
-  Per i settori e i sottosettori non menzionati nell’allegato della decisione 2019/708/UE[^522], le quantità calcolate secondo i numeri 2 e 4 sono moltiplicate per i seguenti fattori di adeguamento:
+  Per i settori e i sottosettori non menzionati nell’allegato della decisione 2019/708/UE[^538], le quantità calcolate secondo il numero 2 sono moltiplicate per i seguenti fattori di adeguamento:
   - 3.1.1 per il 2021: 0,3
   - 3.1.2 per il 2022: 0,3
   - 3.1.3 per il 2023: 0,3
@@ -4074,38 +4089,18 @@ Allegato 9
   - 3.1.8 per il 2028: 0,15
   - 3.1.9 per il 2029: 0,075
   - 3.1.10 per il 2030: 0
-- 3.2 Se un gestore di un impianto fornisce calore a terzi, è determinante il fattore di adeguamento degli utilizzatori di calore.
-- 3.3 Il fattore di adeguamento per il calore calcolabile ammonta a 0,3 se è distribuito tramite una rete ed è utilizzato per la preparazione di acqua calda, il riscaldamento o la refrigerazione dei locali negli edifici o nelle ubicazioni i cui gestori non prendono parte al SSQE; fa eccezione il calore misurabile utilizzato direttamente o indirettamente per la fabbricazione di prodotti o la generazione di energia elettrica.
-- 3.4 Per la fabbricazione di niacina come pure per gli impianti il cui scopo principale è lo smaltimento di rifiuti speciali di cui all’articolo 3 lettera c OPSR[^523], il fattore di adeguamento è pari a 1.
+- 3.1*a*
+  Per la produzione di merci menzionate nell’allegato I del regolamento (UE) 2023/956[^539], le quantità calcolate secondo il numero 2 sono moltiplicate per i seguenti fattori di adeguamento:
+  - 3.1*a*.1 per il 2026: 0,975
+  - 3.1*a*.2 per il 2027: 0,95
+  - 3.1*a*.3 per il 2028: 0,9
+  - 3.1*a*.4 per il 2029: 0,775
+  - 3.1*a*.5 per il 2030: 0,515
+- 3.2 Se un gestore di un impianto fornisce calore a terzi, sono determinanti i fattori di adeguamento di cui ai numeri 3.1 e 3.1*a* degli utilizzatori di calore.
+- 3.3 Il fattore di adeguamento di cui al numero 3.1 per il calore calcolabile ammonta a 0,3 se tale calore è distribuito tramite una rete ed è utilizzato per la preparazione di acqua calda, il riscaldamento o la refrigerazione dei locali negli edifici o nelle ubicazioni i cui gestori non prendono parte al SSQE; fa eccezione il calore misurabile utilizzato direttamente o indirettamente per la fabbricazione di prodotti o la generazione di energia elettrica.
+- 3.4 Per la fabbricazione di niacina come pure per gli impianti il cui scopo principale è lo smaltimento di rifiuti speciali di cui all’articolo 3 lettera c OPSR, il fattore di adeguamento di cui al numero 3.1 è pari a 1.
 
-## 4 Fattori di adeguamento particolari per processi di produzione <br>alimentati con combustibili e con energia elettrica
-
-- 4.1 Per le emissioni indirette legate al consumo di energia elettrica non sono assegnati diritti di emissione a titolo gratuito. Nel caso di parametri di riferimento di processi di produzione che possono essere alimentati sia con combustibili sia con energia elettrica, per le emissioni indirette legate al consumo di energia elettrica sono dedotte 0,376 t di CO<sub>2</sub> per MWh.
-- In questi casi, la quantità di diritti di emissione da assegnare annualmente a titolo gratuito è calcolata come segue:
-- *Assegnazione**<sub>i</sub>**= (E**<sub>dirette</sub>**/ (E**<sub>dirette</sub>**+ E**<sub>indirette</sub>**)) * PR * QA * FA**<sub>i</sub>*** FCI**<sub>i</sub>*
-- Assegnazione<sub>i</sub> assegnazione nell’anno i
-- E<sub>dirette</sub> emissioni dirette all’interno del rispettivo elemento di assegnazione con parametro di riferimento relativo al prodotto nel periodo di riferimento di cui al numero 2. Si tiene conto anche delle emissioni del calore consumato all’interno dell’elemento di assegnazione prelevato direttamente da altri impianti nel o fuori dal SSQE; queste emissioni sono calcolate in 47,3 t CO<sub>2</sub> per TJ.
-- E<sub>indirette</sub> emissioni indirette dell’energia elettrica consumata nel periodo di riferimento di cui al numero 2 all’interno del rispettivo elemento di assegnazione con parametro di riferimento relativo al prodotto.
-- PR parametro di riferimento
-- QA quota di attività (riferita al rispettivo parametro di riferimento)
-- FA<sub>i</sub> fattore di adeguamento nell’anno i conformemente all’allegato 9 numero 3
-- FCI<sub>i</sub> fattore di correzione intersettoriale nell’anno i
-- 4.2
-  I processi di produzione considerati dai seguenti parametri di riferimento relativi al prodotto possono essere alimentati sia con combustibili sia con energia elettrica:
-  - 4.2.1 Prodotti di raffineria
-  - 4.2.2 Acciaio al carbonio da forni elettrici ad arco
-  - 4.2.3 Acciaio alto legato da forni elettrici ad arco
-  - 4.2.4 Getto di ghisa
-  - 4.2.5 Lana minerale
-  - 4.2.6 Pannelli in cartongesso
-  - 4.2.7 Nerofumo (carbon black)
-  - 4.2.8 Ammoniaca
-  - 4.2.9 Cracking con vapore
-  - 4.2.10 Idrocarburi aromatici
-  - 4.2.11 Stirene
-  - 4.2.12 Idrogeno
-  - 4.2.13 Gas di sintesi
-  - 4.2.14 Ossido di etilene/glicoli etilenici
+## 4 …
 
 ## 5 Adeguamento della quantità di diritti di emissione da assegnare a titolo gratuito
 
@@ -4119,6 +4114,22 @@ Allegato 9
 - 5.1.2
   Per l’adeguamento della quantità di diritti di emissione da assegnare a titolo gratuito si applica la seguente quota di attività determinante:
   - a. la media aritmetica delle quote di attività dei due anni precedenti; o
+- b. la quota di attività già determinante per l’anno precedente, se nell’anno precedente è già stato effettuato un adeguamento e il valore assoluto dello scarto relativo rimane superiore al 15 per cento ma non supera al contempo l’intervallo di almeno 5 punti percentuali immediatamente superiore o immediatamente inferiore (p. es. 20–25 %, 25–30 %).
+
+### 5.1a Adeguamento della quantità di diritti di emissione da assegnare a titolo gratuito secondo l’articolo 46b capoverso 2
+
+- 5.1*a*.1 La quantità di diritti di emissione calcolata secondo il parametro di riferimento relativo al calore o ai combustibili da assegnare a titolo gratuito è adeguata se il valore assoluto dello scarto relativo tra la media aritmetica delle quote di attività attese dei due anni precedenti e la quota di attività storica è superiore al 15 per cento. Il valore assoluto dello scarto relativo è calcolato come segue:
+- *ass(Y**<sub>i</sub>**) = ass(aQA**<sub>i</sub>**– sQA) / sQA*
+  - dove: *aQA**<sub>i</sub>**=* *[(∑ sEff**<sub>z</sub>*** P**<sub>z, i–1</sub>**) + nQA**<sub>i–1</sub>**+ (∑ sEff**<sub>z</sub>*** P**<sub>z, i–2</sub>**) + nQA**<sub>i–2</sub>**] / 2*
+  - [tab] ass(Y<sub>i</sub>) = valore assoluto dello scarto relativo nell’anno i
+  - [tab] aQA<sub>i</sub> = media aritmetica delle quote di attività attese dei due anni precedenti i–1 e i–2
+  - [tab] sEff<sub>z</sub> = efficienza energetica storica media della produzione di ogni prodotto z avvenuta nel periodo di riferimento secondo il numero 2.3 all’interno dei limiti del sistema di un elemento di assegnazione, in TJ/tonnellata
+  - [tab] P<sub>z, i</sub> = quantità della produzione di ogni prodotto z avvenuta nell’anno i all’interno dei limiti del sistema di un elemento di assegnazione, in tonnellate
+  - [tab] nQA<sub>i</sub> = energia utilizzata nell’anno i, non direttamente collegata alla produzione dei prodotti z, in TJ
+  - [tab] sQA = quota di attività storica
+- 5.1*a*.2
+  Per l’adeguamento della quantità di diritti di emissione da assegnare a titolo gratuito si applica la seguente quota di attività determinante:
+  - a. la media aritmetica delle quote di attività attese dei due anni precedenti; o
   - b. la quota di attività già determinante per l’anno precedente, se nell’anno precedente è già stato effettuato un adeguamento e il valore assoluto dello scarto relativo rimane superiore al 15 per cento ma non supera al contempo l’intervallo di almeno 5 punti percentuali immediatamente superiore o immediatamente inferiore (p. es. 20–25 %, 25–30 %).
 
 ### 5.2 Adeguamento della quantità di diritti di emissione da assegnare a titolo gratuito secondo l’articolo 46b capoverso 4
@@ -4128,11 +4139,14 @@ Allegato 9
 - ass(Z<sub>i</sub>) = valore assoluto dello scarto nell’anno i
 - mZPi = media aritmetica dei valori di un parametro secondo il numero 5.2.3 dei due anni precedenti i-1 e i-2;
 - sZP = valore storico del parametro nel periodo di riferimento di cui al numero 2.
-- 5.2.2 Per l’adeguamento della quantità di diritti di emissione da assegnare a titolo gratuito per l’anno i, mZP<sub>i</sub> è il valore determinante del parametro.
+- 5.2.2
+  Per l’adeguamento della quantità di diritti di emissione da assegnare a titolo gratuito è il valore determinante del parametro:
+  - a. la media aritmetica dei valori del parametro dei due anni precedenti; o
+  - b. il valore determinante del parametro per l’anno precedente, se nell’anno precedente è già stato effettuato un adeguamento e se il valore assoluto dello scarto relativo rimane superiore al 15 per cento ma non supera al contempo l’intervallo di almeno 5 punti percentuali immediatamente superiore o immediatamente inferiore (p. es. 20–25 %, 25–30 %).
 - 5.2.3
   I parametri considerati ai fini del calcolo dell’assegnazione sono in particolare:
-  - 1. il calore utilizzato all’interno di un elemento di assegnazione con parametro di riferimento relativo al prodotto secondo il numero 1.7;
-  - 2. il rapporto tra le emissioni dirette e la somma delle emissioni dirette e indirette secondo il numero 4.1.
+  - a. il calore utilizzato all’interno di un elemento di assegnazione con parametro di riferimento relativo al prodotto secondo il numero 1.7;
+  - b. le emissioni generate dalla combustione in torcia di gas residui all’interno di un parametro di riferimento relativo al prodotto secondo il numero 1.7*a*.
 
 Allegato 10
 
@@ -4140,7 +4154,7 @@ Allegato 10
 
 # Carburanti le cui emissioni di CO<sub>2</sub>devono essere compensate
 
-| Voce della tariffa <br>doganale<sup>[^524]</sup> | Designazione della merce | Fattore di emissione <br>t CO<sub>2</sub>per 1000 kg | Fattore di emissione <br>t CO<sub>2</sub>per TJ | Fattore di emissione <br>t CO<sub>2</sub>per m<sup>3</sup> |
+| Voce della tariffa <br>doganale<sup>[^540]</sup> | Designazione della merce | Fattore di emissione <br>t CO<sub>2</sub>per 1000 kg | Fattore di emissione <br>t CO<sub>2</sub>per TJ | Fattore di emissione <br>t CO<sub>2</sub>per m<sup>3</sup> |
 |---|---|---|---|---|
 | 2710.1211 | Benzina e sue frazioni, nonché quota di oli minerali in miscele di questa voce, senza la benzina avio | 3,15 | 73,80 a un potere calorifico (PCI) di 42,6 MJ/kg | 2,32 a una densità* di 737 kg/m<sup>3</sup> |
 | ex 2710.1211 | Benzina avio | 3,17 | 72,50 a un potere calorifico (PCI) di 43,7 MJ/kg | 2,27 a una densità* di 715 kg/m<sup>3</sup> |
@@ -4166,7 +4180,7 @@ Allegato 11
 
 Per i combustibili menzionati qui di seguito si applicano le seguenti aliquote:
 
-| Voce di tariffa<br>doganale<sup>[^525]</sup> | Designazione della merce | Aliquota della tassa<br>in fr. |
+| Voce di tariffa<br>doganale<sup>[^541]</sup> | Designazione della merce | Aliquota della tassa<br>in fr. |
 |---|---|---|
 |  |  | ogni 1000 kg |
 | 2701. | Carboni fossili; mattonelle, ovoidi e combustibili solidi simili ottenuti da carboni fossili: |  |
@@ -4378,7 +4392,7 @@ Allegato 12
 ## 5 Geodati
 
 - 5.1 La persona richiedente fornisce a titolo gratuito a swisstopo e al Cantone di ubicazione, entro al massimo sei mesi dopo il rilevamento effettuato secondo le disposizioni tecniche di swisstopo, i rispettivi geodati.
-- 5.2 Nel quadro degli obiettivi della legge del 5 ottobre 2007[^526] sulla geoinformazione e dell’ordinanza del 21 maggio 2008[^527] sulla geologia nazionale swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni di ubicazione secondo le rispettive regolamentazioni cantonali.
+- 5.2 Nel quadro degli obiettivi della legge del 5 ottobre 2007[^542] sulla geoinformazione e dell’ordinanza del 21 maggio 2008[^543] sulla geologia nazionale swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni di ubicazione secondo le rispettive regolamentazioni cantonali.
 - 5.3 Esso mette a disposizione del pubblico i geodati primari e i geodati primari processati al più tardi entro 24 mesi dalla fine della prospezione ed entro 12 mesi dalla fine dello sfruttamento.
 
 Allegato 12a
@@ -4456,7 +4470,7 @@ Allegato 12a
 ## 4 Geodati
 
 - 4.1 La persona richiedente fornisce a titolo gratuito a swisstopo e al Cantone di ubicazione, entro al massimo sei mesi dopo il rilevamento effettuato secondo le disposizioni tecniche di swisstopo, i rispettivi geodati.
-- 4.2 Nel quadro degli obiettivi della legge del 5 ottobre 2007[^528] sulla geoinformazione e dell’ordinanza del 21 maggio 2008[^529] sulla geologia nazionale, swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni di ubicazione secondo le rispettive regolamentazioni cantonali.
+- 4.2 Nel quadro degli obiettivi della legge del 5 ottobre 2007[^544] sulla geoinformazione e dell’ordinanza del 21 maggio 2008[^545] sulla geologia nazionale, swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni di ubicazione secondo le rispettive regolamentazioni cantonali.
 - 4.3 Swisstopo mette a disposizione del pubblico i geodati primari e i geodati primari processati 12 mesi dopo il loro rilevamento.
 
 Allegato 13
@@ -4486,7 +4500,7 @@ Allegato 13
   - a. i voli effettuati esclusivamente per il trasporto di monarchi in missione ufficiale e dei loro familiari più prossimi, capi di Stato, capi di governo e ministri appartenenti al governo, qualora ciò sia confermato da un relativo indicatore di stato nel piano di volo;
   - b. i voli militari, doganali e di polizia;
   - c. i voli relativi a operazioni di ricerca e salvataggio, i voli per attività antincendio, i voli umanitari e i voli per attività di aeroambulanza in emergenze mediche;
-  - d. i voli effettuati esclusivamente secondo le regole del volo a vista definite nell’allegato 2 della convenzione del 7 dicembre 1944[^530] sull’aviazione civile internazionale;
+  - d. i voli effettuati esclusivamente secondo le regole del volo a vista definite nell’allegato 2 della convenzione del 7 dicembre 1944[^546] sull’aviazione civile internazionale;
   - e. i voli in cui l’aeromobile ritorna al punto di partenza senza scalo intermedio previsto;
   - f. i voli di addestramento effettuati esclusivamente per acquisire o ottenere una licenza di pilota o un’autorizzazione per l’equipaggio della cabina di pilotaggio, a condizione che ciò sia indicato nel piano di volo e che i voli non siano utilizzati per il trasporto di passeggeri o merci o per il posizionamento o il trasferimento dell’aeromobile;
   - g. i voli utilizzati esclusivamente per la ricerca scientifica;
@@ -4510,7 +4524,7 @@ Allegato 14
 
 ## 2 Operatori di aeromobili
 
-- 2.1 Per gli operatori di aeromobili con obbligo di partecipazione al SSQE, lo Stato responsabile della loro amministrazione è definito nel regolamento (CE) n. 748/2009[^531].
+- 2.1 Per gli operatori di aeromobili con obbligo di partecipazione al SSQE, lo Stato responsabile della loro amministrazione è definito nel regolamento (CE) n. 748/2009[^547].
 - 2.2
   È determinante per l’amministrazione degli operatori di aeromobili:
   - a. quale Stato ha rilasciato l’autorizzazione di esercizio; o
@@ -4519,9 +4533,9 @@ Allegato 14
 
 Allegato 15
 
-(art. 46*e,* 46*f*e 46g)
+(art. 46*e*e 46*h*)
 
-# Calcolo della quantità massima di diritti di emissione disponibili e della quantità di diritti di emissione da assegnare a titolo gratuito per gli operatori di aeromobili
+# Calcolo della quantità massima di diritti di emissione disponibili e della quantità di diritti di emissione da assegnare a titolo gratuito per il consumo di carburanti per l’aviazione rinnovabili o a basso tenore di emissioni
 
 - **1.** **Calcolo della quantità massima di diritti di emissione disponibili annualmente per tutti gli operatori di aeromobili**
 - **1.1** **Base per il calcolo**
@@ -4566,34 +4580,29 @@ Allegato 15
 - *Cap**<sub>y</sub>**= Cap**<sub>2027</sub>**– (y – 2027)*****0,044*****(Cap**2020**consolidato + Cap(RUP)**<sub>2020</sub>**consolidato)*
 - Cap*<sub>y</sub>* Limite massimo delle emissioni per l’anno y; con y = 2028, 2029, 2030
 - Cap<sub>2027</sub> Limite massimo delle emissioni per il 2027
-- **2.** **Utilizzazione della quantità massima di diritti di emissione disponibili****annualmente****per tutti gli operatori di aeromobili**
--
-  La quantità massima di diritti di emissione disponibili annualmente per tutti gli operatori di aeromobili è utilizzata come segue negli anni dal 2020 al 2023:
-  - a. l’82 per cento è a disposizione per l’assegnazione a titolo gratuito agli operatori di aeromobili;
-  - b. il 15 per cento è trattenuto per l’asta;
-  - c. il 3 per cento è trattenuto per gli operatori di aeromobili che partecipano per la prima volta o che si trovano in forte crescita.
-- **3.** **Quantità di diritti di emissione da assegnare a titolo gratuito a un operatore di aeromobili secondo l’articolo 46***f*
-- La quantità di diritti di emissione da assegnare a titolo gratuito a un operatore di aeromobili di cui all’articolo 46*f* è calcolata come segue:
-- **3.1** **Quantità da****assegnare****a titolo gratuito per il 2020**
-- *Assegnazione**<sub>2020</sub>**= ∑tkm**<sub>gestore</sub>*** PR**<sub>2020</sub>*
-- dove:
-- ∑tkm<sub>gestore</sub> Somma delle tonnellate-chilometro nel 2018 del gestore nel SSQE svizzero (senza voli nelle regioni ultraperiferiche).
-- PR<sub>2020</sub> Parametro di riferimento per gli anni dal 2020 al 2023.
-- **3.2** **Quantità****da assegnare a titolo gratuito per gli anni dal 2021 al 2023**
-- *Assegnazione**<sub>202x</sub>**= Assegnazione**<sub>2020</sub>**– x * 0,022 * assegnazione**<sub>2020</sub>*
-- dove:
-- Assegnazione<sub>202x</sub> Assegnazione per l’anno 202x; con x = 1, 2, 3.
-- **3.3** **Quantità****da assegnare a titolo gratuito per il 2024**
-- *Assegnazione**<sub>2024; senza RUP</sub>* *= 0,891*∑tkm**<sub>gestore</sub>*** PR**<sub>2024</sub>*
-- **3.4** **Quantità****da assegnare a titolo gratuito per il 2025**
-- *Assegnazione**<sub>2025; senza RUP</sub>* *= 0,848*∑tkm**<sub>gestore</sub>*** PR**<sub>2025</sub>*
-- **4.** **Quantità di diritti di emissione supplementari da assegnare a titolo gratuito a un operatore di aeromobili secondo l’articolo 46***g***per i voli verso regioni ultraperiferiche**
-- La quantità di diritti di emissione supplementari da assegnare a titolo gratuito a un operatore di aeromobili secondo l’articolo 46*g* per i voli verso regioni ultraperiferiche è calcolata come segue:
-- **4.1** **Quantità****supplementare da assegnare a titolo gratuito per il 2024**
-- *Assegnazione**<sub>2024; RUP</sub>* *= 0,891*∑tkm**<sub>gestoreRUP</sub>*** PR**<sub>2024</sub>*
-- ∑tkm<sub>gestoreRUP</sub> Somma delle tonnellate-chilometro del gestore nel 2018 risultante dai voli nelle regioni ultraperiferiche
-- **4.2** **Quantità****supplementare da assegnare a titolo gratuito per il 2025**
-- *Assegnazione2025; RUP = 0,848*∑tkmgestoreRUP * PR2025*
+- **2.**–**4.** …
+
+## 5 Calcolo della quantità di diritti di emissione da assegnare a titolo gratuito per il consumo di carburanti per l’aviazione rinnovabili o a basso tenore di emissioni (art. 46h)
+
+- 5.1
+  I diritti di emissione da assegnare a titolo gratuito secondo l’articolo 46*h* capoverso 1 sono disponibili per il consumo dei seguenti carburanti per l’aviazione rinnovabili o a basso tenore di emissioni:
+  - a. carburanti per l’aviazione sintetici rinnovabili, per i quali il fattore di emissione secondo l’allegato 16 numero 3.3 lettera b è pari a zero;
+  - b. biocarburanti rinnovabili per l’aviazione di cui all’articolo 2 numero 34 della direttiva (UE) 2018/2001[^548], per i quali il fattore di emissione secondo l’allegato 16 numero 3.3 lettera a è pari a zero;
+  - c. altri carburanti per l’aviazione rinnovabili o a basso tenore di emissioni, il cui contenuto di energia non proviene da fonti fossili e che possono essere computati all’obbligo di miscelazione di cui all’articolo 28*f* della legge sul CO<sub>2</sub>.
+- 5.2 La quantità di diritti di emissione da assegnare a titolo gratuito a un operatore di aeromobili per il consumo nell’anno precedente di carburanti per l’aviazione rinnovabili o a basso tenore di emissioni («SAF allowances») è calcolata come segue:
+- *AssegnazioneSAF**<sub>allowances</sub>**= ∑ differenze di costo da compensare / prezzo di un diritto di emissione.*
+- 5.3 Le differenze di costo tra i carburanti per l’aviazione rinnovabili o a basso tenore di emissioni e il carburante fossile sono calcolate come segue per ognuno dei suddetti carburanti:
+- *Differenze di costo = Pa – (P**<sub>f</sub>**+ P**<sub>SSQE</sub>**)***Q*
+  - P<sub>a</sub>: prezzo per tonnellata di carburante per l’aviazione rinnovabile o a basso tenore di emissioni
+  - P<sub>f</sub>: prezzo per tonnellata di carburante fossile per l’aviazione
+  - P<sub>SSQE</sub>: risparmi nel SSQE per tonnellata di carburante per l’aviazione rinnovabile o a basso tenore di emissioni
+  - Q: quantità in tonnellate di carburante per l’aviazione rinnovabile o a basso tenore di emissioni
+- 5.4
+  Le differenze di costo calcolate secondo il numero 5.3 vengono compensate nella seguente misura:
+  - a. per i carburanti per l’aviazione secondo il numero 5.1 lettera a: 95 per cento;
+  - b. per i carburanti per l’aviazione secondo il numero 5.1 lettera b: 70 per cento;
+  - c. per i carburanti per l’aviazione secondo il numero 5.1 lettera c: 50 per cento.
+- 5.5 Per i prezzi dei carburanti per l’aviazione rinnovabili o a basso tenore di emissioni, il prezzo del carburante fossile per l’aviazione e il prezzo di un diritto di emissione sono determinanti i dati pubblicati annualmente dalla Commissione europea, per l’anno precedente, nella Gazzetta ufficiale dell’Unione europea.
 
 Allegato 16
 
@@ -4641,9 +4650,9 @@ Allegato 16
 - carburante per aeromobili (AvGas): 3,10
 - 3.3
   Il fattore di emissione dei seguenti carburanti è pari a zero:
-  - a. carburanti da biomassa, a condizione che la biomassa utilizzata soddisfi i criteri di sostenibilità di cui all’articolo 29 della direttiva (UE) 2018/2001[^532];
+  - a. carburanti rinnovabili da biomassa, a condizione che la biomassa utilizzata soddisfi i criteri di sostenibilità di cui all’articolo 29 della direttiva (UE) 2018/2001[^549];
   - b. carburanti sintetici rinnovabili, il cui contenuto energetico proviene da fonti energetiche rinnovabili diverse dalla biomassa e che soddisfano i criteri di cui all’articolo 29 *bis* della direttiva (UE) 2018/2001.
-- 3.4. Per calcolare e notificare il fattore di emissione di una miscela di carburanti si moltiplica il fattore di emissione di cui al numero 3.2 per la quota fossile del carburante.
+- 3.4 Per calcolare e notificare il fattore di emissione di una miscela di carburanti si moltiplica il fattore di emissione di cui al numero 3.2 per la quota fossile del carburante.
 
 Allegato 17
 
@@ -4678,7 +4687,7 @@ Allegato 17
   - g. la somma di tutte le emissioni di CO<sub>2</sub> dei voli per i quali devono essere raccolti i dati e che sono stati effettuati dal gestore nell’anno civile, suddivise per Stato di partenza e di arrivo e per SSQE svizzero e SSQE europeo;
   - h. in caso di lacune nei dati, una descrizione dei motivi di tali lacune, il metodo utilizzato per stimare i dati sostitutivi e le emissioni da essi calcolate;
   - i. per ogni coppia di aeroporti, l’identificativo ICAO dell’aeroporto e il numero di voli per i quali devono essere raccolti i dati e le relative emissioni annue;
-  - j. l’indicazione dei CO<sub>2</sub>eq calcolati ai sensi dell’articolo 56<sup>bis</sup> del regolamento di esecuzione (UE) 2018/2066[^533] degli ulteriori effetti con impatto climatico dei voli per i quali devono essere rilevati dati e che sono effettuati dall’operatore nell’anno civile, suddivisi per aeroporti di partenza e di arrivo.
+  - j. l’indicazione dei CO<sub>2</sub>eq calcolati ai sensi dell’articolo 56<sup>bis</sup> del regolamento di esecuzione (UE) 2018/2066[^550] degli ulteriori effetti con impatto climatico dei voli per i quali devono essere rilevati dati e che sono effettuati dall’operatore nell’anno civile, suddivisi per aeroporti di partenza e di arrivo.
 - 2.2 Gli emettitori di entità ridotta di cui all’articolo 55 paragrafo 1 del regolamento di esecuzione (UE) 2018/2066 possono stimare il loro consumo di carburanti con uno strumento per emettitori di entità ridotta di cui all’articolo 55 paragrafo 2 del regolamento di esecuzione (UE) 2018/2066.
 - 2.3 Si applicano le seguenti disposizioni particolari per l’impiego di carburanti di cui all’allegato 16 numero 3.3:
 - 2.3.1 Per le miscele di carburanti l’operatore di aeromobili può indicare la quota di carburanti di cui all’allegato 16 numero 3.3 con una quota fossile del 100 per cento oppure determina la quota di carburanti di cui all’allegato 16 numero 3.3 con la massima precisione possibile.
@@ -4722,8 +4731,8 @@ La verifica dei rapporti di monitoraggio prevede le fasi seguenti:
 
 - 4.1
   Per l’attività di verifica affidatagli, l’organismo di controllo deve essere accreditato secondo:
-  - a. l’ordinanza del 17 giugno 1996<sup>[^534]</sup> sull’accreditamento e la designazione; oppure
-  - b. il regolamento (CE) n. 765/2008[^535] e il regolamento di esecuzione (UE) 2018/2067[^536].
+  - a. l’ordinanza del 17 giugno 1996<sup>[^551]</sup> sull’accreditamento e la designazione; oppure
+  - b. il regolamento (CE) n. 765/2008[^552] e il regolamento di esecuzione (UE) 2018/2067[^553].
 - 4.2 Deve essere indipendente dall’operatore di aeromobile e svolgere i propri compiti con professionalità e obiettività.
 - 4.3 Deve disporre di una comprovata competenza tecnica nella verifica dei dati sulle emissioni di CO<sub>2</sub> nel settore dell’aviazione e conoscere le modalità con le quali sono riunite tutte le informazioni necessarie al rapporto di monitoraggio, in particolare per quanto riguarda la raccolta, la misurazione tecnica, il calcolo e la trasmissione dei dati.
 - 4.4 Deve conoscere tutte le norme rilevanti in materia, nonché le disposizioni legali e amministrative in vigore.<br>
@@ -4739,7 +4748,7 @@ Per lo stoccaggio o il sequestro chimico del CO<sub>2</sub>devono essere adempiu
 - a. la permanenza dello stoccaggio o del sequestro di carbonio è garantita ed è dimostrata in modo comprensibile;
 - b. la permanenza dello stoccaggio o del sequestro di carbonio deve essere verificata annualmente. Le perdite sono considerate emissioni di CO<sub>2</sub>e devono essere notificate all’UFAM;
 - c. le perdite durante il trasporto di CO<sub>2</sub>catturato sono considerate emissioni di CO<sub>2</sub>e devono essere notificate all’UFAM;
-- d. lo stoccaggio geologico deve avvenire in un sito di stoccaggio approvato e iscritto nel registro fondiario in Svizzera oppure in un sito di stoccaggio all’estero approvato ai sensi della direttiva 2009/31/CE[^537].
+- d. lo stoccaggio geologico deve avvenire in un sito di stoccaggio approvato e iscritto nel registro fondiario in Svizzera oppure in un sito di stoccaggio all’estero approvato ai sensi della direttiva 2009/31/CE[^554].
 
 [^1]: RS 641.71
 [^2]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
@@ -4776,7 +4785,7 @@ Per lo stoccaggio o il sequestro chimico del CO<sub>2</sub>devono essere adempiu
 [^33]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
 [^34]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
 [^35]: Introdotto dalla cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 581).
-[^36]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^36]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
 [^37]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
 [^38]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
 [^39]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
@@ -4818,463 +4827,480 @@ Per lo stoccaggio o il sequestro chimico del CO<sub>2</sub>devono essere adempiu
 [^75]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° giu. 2022.
 [^76]: Introdotto dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
 [^77]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^78]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^78]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
 [^79]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^80]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
-[^81]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^82]: Abrogato dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248
-[^83]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^84]: RS 741.41
-[^85]: Regolamento (UE) 2018/858 del Parlamento europeo e del Consiglio, del 30 maggio 2018, relativo all’omologazione e alla vigilanza del mercato dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, dei componenti e delle entità tecniche indipendenti destinati a tali veicoli, che modifica i regolamenti (CE) n. 715/2007 e (CE) n. 595/2009 e abroga la direttiva 2007/46/CE, GU L 151 del 14.06.2018, pag. 1; modificato da ultimo dal regolamento (UE) 2019/2144, GU L 325 del 16.12.2019, pag. 1.
-[^86]: RS 510.710
-[^87]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^88]: Introdotto dalla cifra I dell’O del 4 mag. 2022 (RU 2022 311). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^89]: RS 741.41
-[^90]: V. nota a piè di pagina relativa all’art. 17a cpv. 2.
-[^91]: RS 510.710
-[^92]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^93]: V. nota a piè di pagina relativa all’art. 17a cpv. 2.
-[^94]: RS 510.710
-[^95]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^96]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^97]: RS 741.41
-[^98]: V. nota a piè di pagina relativa all’art. 17a cpv. 2.
-[^99]: RS 510.710
-[^100]: Originario art. 17a. Introdotto dalla cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
-[^101]: RS 631.0
-[^102]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
-[^103]: Abrogato dalla cifra I dell’O del 29 set. 2023, con effetto dal 1° gen. 2024 (RU 2023 581).
-[^104]: Originario art. 17a e 17abis. Introdotto dalla cifra I dell’O del 25 nov. 2020 (RU 2020 6081). Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
-[^105]: Originario art. 17b. Introdotto dalla cifra I dell’O del 25 nov. 2020 (RU 2020 6081). Abrogato dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^106]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^107]: RS 741.01
-[^108]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° gen. 2023 (RU 2022 311).
-[^109]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^110]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 581).
-[^111]: Abrogato dalla cifra I dell’O del 4 mag. 2022, con effetto dal 1° gen. 2023 (RU 2022 311).
-[^112]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^113]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^114]: Introdotto dalla cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
-[^115]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
-[^116]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^117]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
-[^118]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^119]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^120]: Cfr. nota relativa all’art. 17a cpv. 2.
-[^121]: RS 741.511
-[^122]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^123]: Nuovo testo giusta la cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
+[^80]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^81]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
+[^82]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^83]: Abrogato dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248
+[^84]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^85]: RS 741.41
+[^86]: Regolamento (UE) 2018/858 del Parlamento europeo e del Consiglio, del 30 maggio 2018, relativo all’omologazione e alla vigilanza del mercato dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, dei componenti e delle entità tecniche indipendenti destinati a tali veicoli, che modifica i regolamenti (CE) n. 715/2007 e (CE) n. 595/2009 e abroga la direttiva 2007/46/CE, GU L 151 del 14.06.2018, pag. 1; modificato da ultimo dal regolamento (UE) 2019/2144, GU L 325 del 16.12.2019, pag. 1.
+[^87]: RS 510.710
+[^88]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^89]: Introdotto dalla cifra I dell’O del 4 mag. 2022 (RU 2022 311). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^90]: RS 741.41
+[^91]: V. nota a piè di pagina relativa all’art. 17a cpv. 2.
+[^92]: RS 510.710
+[^93]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^94]: V. nota a piè di pagina relativa all’art. 17a cpv. 2.
+[^95]: RS 510.710
+[^96]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^97]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^98]: RS 741.41
+[^99]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^100]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^101]: V. nota a piè di pagina relativa all’art. 17a cpv. 2.
+[^102]: RS 510.710
+[^103]: Originario art. 17a. Introdotto dalla cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
+[^104]: RS 631.0
+[^105]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
+[^106]: Abrogato dalla cifra I dell’O del 29 set. 2023, con effetto dal 1° gen. 2024 (RU 2023 581).
+[^107]: Originario art. 17a e 17abis. Introdotto dalla cifra I dell’O del 25 nov. 2020 (RU 2020 6081). Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
+[^108]: Originario art. 17b. Introdotto dalla cifra I dell’O del 25 nov. 2020 (RU 2020 6081). Abrogato dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^109]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^110]: RS 741.01
+[^111]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° gen. 2023 (RU 2022 311).
+[^112]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^113]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 581).
+[^114]: Abrogato dalla cifra I dell’O del 4 mag. 2022, con effetto dal 1° gen. 2023 (RU 2022 311).
+[^115]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^116]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^117]: Introdotto dalla cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
+[^118]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
+[^119]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^120]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
+[^121]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^122]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^123]: Cfr. nota relativa all’art. 17a cpv. 2.
 [^124]: RS 741.511
-[^125]: Nuovo testo giusta la cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
-[^126]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^127]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^128]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^129]: Regolamento (UE) 2019/1242 del Parlamento europeo e del Consiglio, del 20 giugno 2019, che definisce i livelli di prestazione in materia di emissioni di CO2 dei veicoli pesanti nuovi e modifica i regolamenti (CE) n. 595/2009 e (UE) 2018/956 del Parlamento europeo e del Consiglio e la direttiva 96/53/CE del Consiglio, GU L 198 del 25.7.2019, pag. 202.
-[^130]: Originaria prima dell’art. 30. Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^131]: RS 730.02
-[^132]: Originaria prima dell’art. 35.
-[^133]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^134]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^135]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^136]: Nuovo testo giusta la cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
+[^125]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^126]: Nuovo testo giusta la cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
+[^127]: RS 741.511
+[^128]: Nuovo testo giusta la cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
+[^129]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^130]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^131]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^132]: Regolamento (UE) 2019/1242 del Parlamento europeo e del Consiglio, del 20 giugno 2019, che definisce i livelli di prestazione in materia di emissioni di CO2 dei veicoli pesanti nuovi e modifica i regolamenti (CE) n. 595/2009 e (UE) 2018/956 del Parlamento europeo e del Consiglio e la direttiva 96/53/CE del Consiglio, GU L 198 del 25.7.2019, pag. 202.
+[^133]: Originaria prima dell’art. 30. Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^134]: Abrogato dalla cifra III dell’O del 21 mag. 2025 sull’efficienza energetica, con effetto dal 1° gen. 2026 (RU 2025 382).
+[^135]: Originaria prima dell’art. 35.
+[^136]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
 [^137]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^138]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^138]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
 [^139]: Nuovo testo giusta la cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
 [^140]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^141]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^142]: Abrogato dalla cifra I dell’O del 24 nov. 2021con effetto dal 1° gen. 2022 (RU 2021 859).
-[^143]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^144]: Introdotto dalla cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
-[^145]: Abrogati dalla cifra I dell’O del 24 nov. 2021con effetto dal 1° gen. 2022 (RU 2021 859).
-[^146]: Nuovo testo giusta la cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
-[^147]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^148]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
-[^149]: Introdotto dalla cifra I dell’O del 29 set. 2023 (RU 2023 581). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^150]: Introdotto dalla cifra I dell’O del 4 mag. 2022 (RU 2022 311). Abrogato dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
-[^151]: Abrogata dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
-[^152]: Abrogato dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
-[^153]: Abrogati dalla cifra I dell’O del 1° nov. 2017, con effetto al 1° gen. 2018 (RU 2017 6753)
-[^154]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° grn. 2020 (RU 2019 4335).
-[^155]: Nuova espr. giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335). Di detta mod. é tenuto conto in tutto il presente testo. La correzione del 4 mar. 2022 concerne soltanto il testo francese (RU 2022 150).
-[^156]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^157]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^158]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^159]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^160]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^161]: RS 734.722
-[^162]: Introdotto dall’all. cifra II n. 1 dell’O del 25 gen. 2023 sulla riserva invernale, in vigore dal 15 feb. 2023 al 31 dic. 2026 (RU 2023 43).
-[^163]: Nuovo testo giusta l’all. cifra II n. 1 dell’O del 25 gen. 2023 sulla riserva invernale, in vigore dal 15 feb. 2023 al 31 dic. 2026 (RU 2023 43).
-[^164]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^165]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^166]: Introdotto dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Abrogato dalla cifra I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6081).
-[^167]: Abrogata dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
-[^168]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^169]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^170]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^171]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^141]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^142]: Nuovo testo giusta la cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
+[^143]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^144]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^145]: Abrogato dalla cifra I dell’O del 24 nov. 2021con effetto dal 1° gen. 2022 (RU 2021 859).
+[^146]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^147]: Introdotto dalla cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
+[^148]: Abrogati dalla cifra I dell’O del 24 nov. 2021con effetto dal 1° gen. 2022 (RU 2021 859).
+[^149]: Nuovo testo giusta la cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
+[^150]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^151]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
+[^152]: Introdotto dalla cifra I dell’O del 29 set. 2023 (RU 2023 581). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^153]: Introdotto dalla cifra I dell’O del 4 mag. 2022 (RU 2022 311). Abrogato dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
+[^154]: Abrogata dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
+[^155]: Abrogato dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
+[^156]: Abrogati dalla cifra I dell’O del 1° nov. 2017, con effetto al 1° gen. 2018 (RU 2017 6753)
+[^157]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° grn. 2020 (RU 2019 4335).
+[^158]: Nuova espr. giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335). Di detta mod. é tenuto conto in tutto il presente testo. La correzione del 4 mar. 2022 concerne soltanto il testo francese (RU 2022 150).
+[^159]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^160]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^161]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^162]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^163]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^164]: RS 734.722
+[^165]: Introdotto dall’all. cifra II n. 1 dell’O del 25 gen. 2023 sulla riserva invernale, in vigore dal 15 feb. 2023 al 31 dic. 2030 (RU 2023 43; 2025 677).
+[^166]: Nuovo testo giusta l’all. cifra II n. 1 dell’O del 25 gen. 2023 sulla riserva invernale, in vigore dal 15 feb. 2023 al 31 dic. 2030 (RU 2023 43; 2025 677).
+[^167]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^168]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^169]: Introdotto dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Abrogato dalla cifra I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6081).
+[^170]: Abrogata dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
+[^171]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
 [^172]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^173]: Nuovo testo giusta l’all. 6 n. 2 dell’O del 4 dic. 2015 sui rifiuti, in vigore dal 1° gen. 2016 (RU 2015 5699).
-[^174]: RS 814.600
+[^173]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^174]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
 [^175]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^176]: Introdotto dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^177]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^178]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^179]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^180]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^181]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^176]: Nuovo testo giusta l’all. 6 n. 2 dell’O del 4 dic. 2015 sui rifiuti, in vigore dal 1° gen. 2016 (RU 2015 5699).
+[^177]: RS 814.600
+[^178]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^179]: Introdotto dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^180]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^181]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
 [^182]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^183]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^184]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^185]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^186]: Introdotto dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^187]: Introdotto dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^188]: Introdotto dalla cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
-[^189]: Introdotto dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Abrogato dalla cifra I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6081).
-[^190]: Introdotta dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^191]: RS 748.01
-[^192]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^193]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
-[^194]: Abrogati dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
-[^195]: RU 2017 3477; 2019 1477
-[^196]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
-[^197]: Abrogato dalla cifra I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6081).
-[^198]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^199]: Abrogato dalla cifra I dell’O del 29 set. 2023, con effetto dal 1° gen. 2024 (RU 2023 581).
-[^200]: Introdotto dalla cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
-[^201]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^202]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
-[^203]: Introdotto dalla cifra I dell’O del 24 nov. 2021 (RU 2021 859). Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
-[^204]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^205]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^206]: Introdotto dalla cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^207]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^208]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^209]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^210]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^211]: [RU 2017 3477; 2019 1477]
-[^212]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^213]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^214]: Direttiva 2003/87/CE del Parlamento europeo e del Consiglio, del 13 ottobre 2003, che istituisce un sistema di scambio per le quote di emissioni dei gas a effetto serra nella Comunità e che modifica la direttiva 96/61/CE del Consiglio, GU L 275 del 25.10.2003, pag. 32; modificata da ultimo dal regolamento (UE) 2024/795, GU L, 2024/795, 29.2.2024.
-[^215]: Regolamento (UE) n. 606/2010 della Commissione, del 9 luglio 2010, relativo all’approvazione di uno strumento semplificato sviluppato dall’Organizzazione europea per la sicurezza della navigazione aerea (Eurocontrol) per stimare il consumo di combustibile di alcuni operatori aerei a emissioni ridotte, GU L 175 del 10.7.2010, pag. 25.
-[^216]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^183]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^184]: Introdotto dalla cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^185]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^186]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^187]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^188]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^189]: RS 730.0
+[^190]: RS 814.310
+[^191]: Introdotto dalla cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^192]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^193]: Introdotto dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^194]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^195]: Introdotto dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^196]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^197]: Abrogato dalla cifra I dell’O del 19 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 788).
+[^198]: Introdotto dalla cifra I dell’O del 29 set. 2023 (RU 2023 581). Abrogato dalla cifra I dell’O del 19 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 788).
+[^199]: Introdotto dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Abrogato dalla cifra I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6081).
+[^200]: Introdotta dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^201]: RS 748.01
+[^202]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^203]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
+[^204]: Abrogati dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
+[^205]: Abrogato dalla cifra I dell’O del 19 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 788).
+[^206]: Introdotto dalla cifra I dell’O del 29 set. 2023 (RU 2023 581). Abrogato dalla cifra I dell’O del 19 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 788).
+[^207]: Introdotto dalla cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^208]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^209]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
+[^210]: Introdotto dalla cifra I dell’O del 24 nov. 2021 (RU 2021 859). Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
+[^211]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^212]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^213]: Introdotto dalla cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^214]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^215]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^216]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
 [^217]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^218]: Introdotto dalla cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^218]: [RU 2017 3477; 2019 1477]
 [^219]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^220]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^221]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^222]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^223]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^224]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^225]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^226]: Direttiva 2009/31/CE del Parlamento europeo e del Consiglio, del 23 aprile 2009, relativa allo stoccaggio geologico di biossido di carbonio e recante modifica della direttiva 85/337/CEE del Consiglio, delle direttive 2000/60/CE, 2001/80/CE, 2004/35/CE, 2006/12/CE, 2008/1/CE del Parlamento europeo e del Consiglio e del regolamento (CE) n. 1013/2006, GU L 140 del 5.6.2009, pag. 114; modificata da ultimo dal regolamento (UE) 2018/1999, GU L 328 del 21.12.2018, pag. 1.
-[^227]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^228]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^229]: Introdotto dalla cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^230]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
-[^231]: Introdotto dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^232]: RS 0.814.011.268
-[^233]: Introdotti dalla cifra I dell’O del 13 nov. 2019 (RU 2019 4335). Abrogati dalla cifra I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6081).
-[^234]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^235]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^236]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^237]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^238]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^239]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^240]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^241]: Introdotta dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^242]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^243]: Introdotto dalla cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^244]: Introdotta dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^245]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^246]: Introdotto dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^247]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^248]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^249]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^250]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^251]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^252]: Introdotto dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^253]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^254]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^255]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^256]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^257]: Introdotto dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^258]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^259]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^260]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^261]: RS 0.814.011.268
-[^262]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^263]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^264]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^265]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^266]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^267]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^268]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^269]: RS 730.0
-[^270]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^271]: RS 730.0
+[^220]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^221]: Direttiva 2003/87/CE del Parlamento europeo e del Consiglio, del 13 ottobre 2003, che istituisce un sistema di scambio per le quote di emissioni dei gas a effetto serra nella Comunità e che modifica la direttiva 96/61/CE del Consiglio, GU L 275 del 25.10.2003, pag. 32; modificata da ultimo dal regolamento (UE) 2024/795, GU L, 2024/795, 29.2.2024.
+[^222]: Regolamento (UE) n. 606/2010 della Commissione, del 9 luglio 2010, relativo all’approvazione di uno strumento semplificato sviluppato dall’Organizzazione europea per la sicurezza della navigazione aerea (Eurocontrol) per stimare il consumo di combustibile di alcuni operatori aerei a emissioni ridotte, GU L 175 del 10.7.2010, pag. 25.
+[^223]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^224]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^225]: Introdotto dalla cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^226]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^227]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^228]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^229]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^230]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^231]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^232]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^233]: Direttiva 2009/31/CE del Parlamento europeo e del Consiglio, del 23 aprile 2009, relativa allo stoccaggio geologico di biossido di carbonio e recante modifica della direttiva 85/337/CEE del Consiglio, delle direttive 2000/60/CE, 2001/80/CE, 2004/35/CE, 2006/12/CE, 2008/1/CE del Parlamento europeo e del Consiglio e del regolamento (CE) n. 1013/2006, GU L 140 del 5.6.2009, pag. 114; modificata da ultimo dal regolamento (UE) 2018/1999, GU L 328 del 21.12.2018, pag. 1.
+[^234]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^235]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^236]: Introdotto dalla cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^237]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
+[^238]: Introdotto dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^239]: RS 0.814.011.268
+[^240]: Introdotti dalla cifra I dell’O del 13 nov. 2019 (RU 2019 4335). Abrogati dalla cifra I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6081).
+[^241]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^242]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^243]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^244]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^245]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^246]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^247]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^248]: Introdotta dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^249]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^250]: Introdotto dalla cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^251]: Introdotta dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^252]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^253]: Introdotto dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^254]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^255]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^256]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^257]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^258]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^259]: Introdotto dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^260]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^261]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^262]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^263]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^264]: Introdotto dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^265]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^266]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^267]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^268]: RS 0.814.011.268
+[^269]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^270]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^271]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
 [^272]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^273]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^274]: RS 730.0
-[^275]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^276]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^277]: RS 730.0
-[^278]: Abrogati dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
-[^279]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^280]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^281]: RS 730.0
-[^282]: RS 730.01
-[^283]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^284]: RS 814.310
-[^285]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^286]: RS 814.310.1
-[^287]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^273]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^274]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^275]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^276]: RS 730.0
+[^277]: Introdotto dalla cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^278]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^279]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^280]: RS 730.0
+[^281]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^282]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^283]: RS 730.0
+[^284]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^285]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^286]: RS 730.0
+[^287]: Abrogati dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
 [^288]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^289]: RS 734.722
-[^290]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^291]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^289]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^290]: RS 730.0
+[^291]: RS 730.01
 [^292]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^293]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^294]: RS 730.0
-[^295]: Introdotti dalla cifra I dell’O del 1° nov. 2017 (RU 2017 6753). Abrogati dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
-[^296]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^297]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^298]: Introdotta dalla cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^299]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^293]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^294]: RS 814.310
+[^295]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^296]: RS 814.310.1
+[^297]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^298]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^299]: RS 734.722
 [^300]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
 [^301]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^302]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^303]: Abrogato dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
-[^304]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^305]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^306]: Abrogati dalla cifra I dell’O del 13 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 4335).
-[^307]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^308]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^309]: RS 641.61
+[^302]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^303]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^304]: RS 730.0
+[^305]: Introdotto dalla cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^306]: Introdotti dalla cifra I dell’O del 1° nov. 2017 (RU 2017 6753). Abrogati dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
+[^307]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^308]: Abrogato dalla cifra I dell’O del 19 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 788).
+[^309]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
 [^310]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^311]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^312]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° gen. 2022 (RU 2022 311).
-[^313]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^311]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^312]: Abrogato dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
+[^313]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
 [^314]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^315]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^316]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° gen. 2022 (RU 2022 311).
-[^317]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^318]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^319]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^320]: Abrogato dalla cifra I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6081).
-[^321]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^322]: Introdotto dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 581).
-[^323]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2025.
-[^324]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° gen. 2022 (RU 2022 311).
-[^325]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^326]: Entrano in vigore il 1° gen. 2026 (RU 2025 248).
-[^327]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^328]: RS 814.311.1
-[^329]: RS 730.01
-[^330]: RS 641.61
-[^331]: Introdotta dalla cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^332]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^333]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^334]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
-[^335]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° dic. 2020 (RU 2019 4335).
-[^336]: Introdotto dalla cifra I dell’O del 1° nov. 2017 (RU 2017 6753). Abrogato dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
-[^337]: Introdotto dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^338]: RS 814.600
-[^339]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^340]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^341]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^342]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^343]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^315]: Abrogati dalla cifra I dell’O del 13 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 4335).
+[^316]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^317]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^318]: RS 641.61
+[^319]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^320]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^321]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° gen. 2022 (RU 2022 311).
+[^322]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^323]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^324]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^325]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° gen. 2022 (RU 2022 311).
+[^326]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^327]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^328]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^329]: Abrogato dalla cifra I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6081).
+[^330]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^331]: Introdotto dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 581).
+[^332]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2025.
+[^333]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° gen. 2022 (RU 2022 311).
+[^334]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^335]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2026 (RU 2025 248).
+[^336]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^337]: RS 814.311.1
+[^338]: RS 730.01
+[^339]: RS 641.61
+[^340]: Introdotta dalla cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^341]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^342]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^343]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
 [^344]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° dic. 2020 (RU 2019 4335).
-[^345]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^346]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^347]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^348]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^349]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^350]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^345]: Introdotto dalla cifra I dell’O del 1° nov. 2017 (RU 2017 6753). Abrogato dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
+[^346]: Introdotto dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^347]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^348]: Introdotto dalla cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^349]: RS 814.600
+[^350]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
 [^351]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^352]: Introdotto dalla cifra I dell’O del 1° nov. 2017 (RU 2017 6753). Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^353]: Introdotto dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
-[^354]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^355]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^356]: RS 730.0
+[^352]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^353]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^354]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^355]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^356]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° dic. 2020 (RU 2019 4335).
 [^357]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^358]: RS 814.318.142.1
-[^359]: Abrogate dalla cifra I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6081).
-[^360]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6081).
-[^361]: Abrogato dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
+[^358]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^359]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^360]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^361]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
 [^362]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^363]: Introdotto dalla cifra I dell’O del 25 nov. 2020 (RU 2020 6081). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^364]: Introdotto dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
-[^365]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^366]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^367]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^368]: Introdotto dalla cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^369]: Abrogata dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
-[^370]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^371]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^372]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^373]: Nuovo testo giusta la cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
-[^374]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^375]: RS 0.641.751.411
-[^376]: Originaria prima sez. 1. Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
-[^377]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^378]: RS 730.01
-[^379]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^380]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^381]: RS 730.01
-[^382]: RS 730.0
-[^383]: RS 730.01
-[^384]: RS 730.01
-[^385]: Originaria sez. 1a.
-[^386]: Introdotta dalla cifra I dell’O del 1° nov. 2017 (RU 2017 6753). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^387]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^388]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
+[^363]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^364]: Introdotto dalla cifra I dell’O del 1° nov. 2017 (RU 2017 6753). Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^365]: Introdotto dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
+[^366]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^367]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^368]: RS 730.0
+[^369]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^370]: RS 814.318.142.1
+[^371]: Abrogate dalla cifra I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6081).
+[^372]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6081).
+[^373]: Abrogato dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
+[^374]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^375]: Introdotto dalla cifra I dell’O del 25 nov. 2020 (RU 2020 6081). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^376]: Introdotto dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
+[^377]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^378]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^379]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^380]: Introdotto dalla cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^381]: Abrogata dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° gen. 2025 (RU 2025 248).
+[^382]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^383]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^384]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^385]: Nuovo testo giusta la cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
+[^386]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^387]: RS 0.641.751.411
+[^388]: Originaria prima sez. 1. Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
 [^389]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^390]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^391]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^392]: Introdotto dalla cifra I dell’O del 1° nov. 2017 (RU 2017 6753). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^393]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^394]: Originario art. 113b. Introdotto dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
-[^395]: RS 616.1
-[^396]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^397]: La direttiva può essere ottenuta a pagamento presso la SSIGA, su Internet ( www.svgw.ch > Regolamentazione) o via e‑mail (info@svgw.ch).
-[^398]: RS 730.0
-[^399]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^400]: Le spiegazioni relative alla lista collettori 12/2021 possono essere consultate all’indirizzo www.kollektorliste.online .
-[^401]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^402]: RS 952.0
-[^403]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^404]: Introdotto dalla cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^405]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^406]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^407]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^408]: Introdotto dalla cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^409]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^410]: RS 814.014
-[^411]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^412]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^413]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^414]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^415]: RS 832.10
-[^416]: RS 833.1
-[^417]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^418]: RS 814.018
-[^419]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^420]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^421]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^422]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
-[^423]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^424]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^425]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^426]: RS 748.0
-[^427]: RS 725.116.2
-[^428]: RS 420.1
-[^429]: RS 748.112.11
-[^430]: RS 952.0
-[^431]: RS 220
-[^432]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^433]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^434]: RS 745.1
-[^435]: RS 745.11
-[^436]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^437]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
-[^438]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^439]: Introdotto dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^440]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^441]: Introdotto dalla cifra I dell’O del 13 nov. 2019 (RU 2019 4335). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^442]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^443]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^444]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^445]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^446]: Introdotto dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^447]: Introdotto dalla cifra I dell’O del 13 nov. 2019 (RU 2019 4335). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^448]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^449]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^450]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^451]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^452]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
-[^453]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^454]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^455]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^456]: Introdotta dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^457]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^458]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^459]: RS 152.1
-[^460]: Introdotto dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^461]: Introdotto dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^462]: RS 0.814.011.268
-[^463]: Introdotta dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3477).
-[^464]: Introdotta dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3477).
-[^465]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
-[^466]: Introdotto dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
-[^467]: Introdotta dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^468]: Abrogata dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° mag. 2025 (RU 2025 248).
-[^469]: Introdotta dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Nuovo testo giusta la cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
-[^470]: Regolamento di esecuzione (UE) 2021/447 della Commissione del 12 marzo 2021 che determina valori riveduti dei parametri di riferimento per l’assegnazione gratuita delle quote di emissioni per il periodo dal 2021 al 2025 ai sensi dell’articolo 10 bis paragrafo 2 della direttiva 2003/87/CE del Parlamento europeo e del Consiglio, GU L 87 del 15.3.2021, pag. 29.
-[^471]: Introdotta dalla cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
-[^472]: Decisione delegata (UE) 2019/708 della Commissione, del 15 febbraio 2019, che integra la direttiva 2003/87/CE del Parlamento europeo e del Consiglio per quanto concerne la determinazione dei settori e sottosettori considerati a rischio di rilocalizzazione delle emissioni di CO2 per il periodo dal 2021 al 2030, GU L 120 dell’8.5.2019, pag. 20.
-[^473]: Introdotta dalla cifra I dell’O del 13 nov. 2019 (RU 2019 4335). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^474]: Regolamento (CE) n. 748/2009 della Commissione, del 5 agosto 2009, relativo all’elenco degli operatori aerei che hanno svolto una delle attività di trasporto aereo che figurano nell’allegato I della direttiva 2003/87/CE al 1° gennaio 2006 o successivamente a tale data, che specifica lo Stato membro di riferimento di ciascun operatore aereo, GU L 219 del 22.8.2009, pag. 1; modificato da ultimo dal regolamento (UE) 2024/1030, GU L, 2024/1030, 5.4.2024.
+[^390]: RS 730.01
+[^391]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^392]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^393]: RS 730.01
+[^394]: RS 730.0
+[^395]: RS 730.01
+[^396]: RS 730.01
+[^397]: Originaria sez. 1a.
+[^398]: Introdotta dalla cifra I dell’O del 1° nov. 2017 (RU 2017 6753). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^399]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^400]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
+[^401]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^402]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^403]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^404]: Introdotto dalla cifra I dell’O del 1° nov. 2017 (RU 2017 6753). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^405]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^406]: Originario art. 113b. Introdotto dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
+[^407]: RS 616.1
+[^408]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^409]: La direttiva può essere ottenuta a pagamento presso la SSIGA, su Internet ( www.svgw.ch > Regolamentazione) o via e‑mail (info@svgw.ch).
+[^410]: RS 730.0
+[^411]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^412]: Le spiegazioni relative alla lista collettori 12/2021 possono essere consultate all’indirizzo www.kollektorliste.online .
+[^413]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^414]: RS 952.0
+[^415]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^416]: Introdotto dalla cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^417]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^418]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^419]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^420]: Introdotto dalla cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^421]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^422]: RS 814.014
+[^423]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^424]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^425]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^426]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^427]: RS 832.10
+[^428]: RS 833.1
+[^429]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^430]: RS 814.018
+[^431]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^432]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^433]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^434]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
+[^435]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^436]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^437]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^438]: RS 748.0
+[^439]: RS 725.116.2
+[^440]: RS 420.1
+[^441]: RS 748.112.11
+[^442]: RS 952.0
+[^443]: RS 220
+[^444]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^445]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^446]: RS 745.1
+[^447]: RS 745.11
+[^448]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^449]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
+[^450]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^451]: Introdotto dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^452]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^453]: Introdotto dalla cifra I dell’O del 13 nov. 2019 (RU 2019 4335). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^454]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^455]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^456]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^457]: Introdotta dalla cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^458]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^459]: Introdotto dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^460]: Introdotto dalla cifra I dell’O del 13 nov. 2019 (RU 2019 4335). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^461]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^462]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^463]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^464]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^465]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
+[^466]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^467]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^468]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^469]: Introdotta dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^470]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^471]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^472]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^473]: RS 152.1
+[^474]: Introdotto dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
 [^475]: Introdotto dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
 [^476]: RS 0.814.011.268
-[^477]: [RU 2005 3581; 2007 2915 art. 33; 2012 1195]
-[^478]: [RU 2007 2915; 2009 5945; 2010 953, 2167; 2011 17 art. 6, 1945, 3331 all. 3 n. 15; 2012 355 art. 29]
-[^479]: [RU 2007 4531; 2011 6205]
-[^480]: [RU 2011 17]
-[^481]: [RU 2012 355; 1817]
-[^482]: La mod. può essere consultata alla RU 2012 7005.
-[^483]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^484]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^485]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^486]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^487]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^488]: Introdotto dalla cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^489]: Introdotto dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
-[^490]: Abrogato dalla cifra I dell’O dell’8 ott. 2014, con effetto dal 1° dic. 2014 (RU 2014 3293).
-[^491]: Abrogato dalla cifra I dell’O del 13 nov. 2019, con effetto dal 1° dic. 2020 (RU 2019 4335).
-[^492]: Introdotta dalla cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-[^493]: RS 0.814.011
-[^494]: Introdotta dalla cifra I dell’O del 22 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2473).
-[^495]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° dic. 2017 (RU 2017 6753).
-[^496]: Introdotto dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
-[^497]: Introdotto dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° dic. 2017 (RU 2017 6753).
-[^498]: Introdotta dalla cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
-[^499]: Introdotta dalla cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
-[^500]: Introdotta dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° gen. 2022, l’art 146m dal 1° giu. 2022 (RU 2022 311).
-[^501]: RS 0.814.01
-[^502]: Abrogato dalla cifra I dell’O del 16 set. 2022, con effetto dal 1° ott. 2022 (RU 2022 513).
-[^503]: Introdotto dalla cifra I dell’O del 16 set. 2022, in vigore dal 1° ott. 2022 (RU 2022 513).
-[^504]: Introdotto dalla cifra I dell’O del 16 set. 2022, in vigore dal 1° ott. 2022 (RU 2022 513).
-[^505]: Introdotta dall’all. cifra II n. 1 dell’O del 25 gen. 2023 sulla riserva invernale, in vigore dal 15 feb. 2023 al 31 dic. 2026 (RU 2023 43).
-[^506]: RS 734.722
-[^507]: Introdotta dalla cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
-[^508]: Abrogato dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° mag. 2025 (RU 2025 248).
-[^509]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^510]: RU 2012 6989; 2017 6825, 6839; 2019 4327
-[^511]: Regolamento (CE) n. 595/2009 del Parlamento europeo e del Consiglio, del 18 giugno 2009, relativo all’omologazione dei veicoli a motore e dei motori riguardo alle emissioni dei veicoli pesanti (euro VI) e all’accesso alle informazioni relative alla riparazione e alla manutenzione del veicolo e che modifica il regolamento (CE) n. 715/2007 e la direttiva 2007/46/CE e che abroga le direttive 80/1269/CEE, 2005/55/CE e 2005/78/CE, GU L 188 del 18.7.2009, pag. 1; modificato da ultimo dal regolamento (UE) n. 133/2014, GU L 47 del 18.2.2014, pag. 1.
-[^512]: RS 0.814.011
-[^513]: RS 916.171
-[^514]: RS 730.03
-[^515]: RS 941.210
-[^516]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^517]: V. nota a piè di pagina relativa all’art. 25a cpv. 1 lett. a.
-[^518]: V. nota a piè di pagina relativa all’art. 25a cpv. 1 lett. a.
-[^519]: V. nota a piè di pagina relativa all’art. 25a cpv. 1 lett. a.
-[^520]: RS 814.600
-[^521]: RS 814.600
-[^522]: Decisione delegata (UE) 2019/708 della Commissione, del 15 febbraio 2019, che integra la direttiva 2003/87/CE del Parlamento europeo e del Consiglio per quanto concerne la determinazione dei settori e sottosettori considerati a rischio di rilocalizzazione delle emissioni di CO2 per il periodo dal 2021 al 2030, GU L 120 dell’8.5.2019, pag. 20.
-[^523]: RS 814.600
-[^524]: RS 632.10, allegato
-[^525]: RS 632.10, allegato
-[^526]: RS 510.62
-[^527]: RS 510.624
-[^528]: RS 510.62
-[^529]: RS 510.624
-[^530]: RS 0.748.0
-[^531]: Cfr. nota a piè di pagina all’art. 135 lett. f.
-[^532]: Direttiva (UE) 2018/2001 del Parlamento europeo e del Consiglio, dell’11 dicembre 2018, sulla promozione dell’uso dell’energia da fonti rinnovabili (rifusione), GU L 328 del 21.12.2018, pag. 82; modificata da ultimo dalla direttiva (UE) 2024/1711, GU L, 2024/1711, 26.6.2024.
-[^533]: Regolamento di esecuzione (UE) 2018/2066 della Commissione, del 19 dicembre 2018, concernente il monitoraggio e la comunicazione delle emissioni di gas a effetto serra ai sensi della direttiva 2003/87/CE del Parlamento europeo e del Consiglio e che modifica il regolamento (UE) n. 601/2012 della Commissione, GU L 334 del 31.12.2018, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2024/2493, GU L, 2024/2493, 27.9.2024.
-[^534]: RS 946.512
-[^535]: Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93 del Consiglio; GU L 218 del 13.8.2008, pag. 30; modificato da ultimo dal regolamento (UE) 2019/1020, GU L 169 del 25.6.2019, pag. 1.
-[^536]: Regolamento di esecuzione (UE) 2018/2067 della Commissione, del 19 dicembre 2018, relativo alla verifica dei dati e all’accreditamento dei verificatori a norma della direttiva 2003/87/CE del Parlamento europeo e del Consiglio, GU L 334 del 31.12.2018, pag. 94; modificato da ultimo dal regolamento di esecuzione (UE) 2024/1321, GU L, 2024/, 13.5.2024.
-[^537]: V. nota a piè di pagina relativa all’art. 55 cpv. 1bis lett. b.
+[^477]: Introdotta dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3477).
+[^478]: Introdotta dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3477).
+[^479]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
+[^480]: Introdotto dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
+[^481]: Introdotta dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^482]: Abrogata dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° mag. 2025 (RU 2025 248).
+[^483]: Introdotta dalla cifra I dell’O dell’8 ott. 2014 (RU 2014 3293). Nuovo testo giusta la cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^484]: Regolamento di esecuzione (UE) 2021/447 della Commissione, del 12 mar. 2021, che determina valori riveduti dei parametri di riferimento per l’assegnazione gratuita delle quote di emissioni per il periodo dal 2021 al 2025 ai sensi dell’articolo 10 bis paragrafo 2 della direttiva 2003/87/CE del Parlamento europeo e del Consiglio, versione della GU L 87 del 15.3.2021, pag. 29.
+[^485]: Introdotta dalla cifra I dell’O del 24 nov. 2021 (RU 2021 859). Nuovo testo giusta la cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^486]: Decisione delegata (UE) 2019/708 della Commissione, del 15 feb. 2019, che integra la direttiva 2003/87/CE del Parlamento europeo e del Consiglio per quanto concerne la determinazione dei settori e sottosettori considerati a rischio di rilocalizzazione delle emissioni di CO2 per il periodo dal 2021 al 2030, versione della GU L 120 dell’8.5.2019, pag. 20.
+[^487]: Regolamento (UE) 2023/956 del Parlamento europeo e del Consiglio, del 10 mag. 2023, che istituisce un meccanismo di adeguamento del carbonio alle frontiere, versione della GU L 130 del 16.5.2023, pag. 52.
+[^488]: Introdotta dalla cifra I dell’O del 13 nov. 2019 (RU 2019 4335). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^489]: Regolamento (CE) n. 748/2009 della Commissione, del 5 agosto 2009, relativo all’elenco degli operatori aerei che hanno svolto una delle attività di trasporto aereo che figurano nell’allegato I della direttiva 2003/87/CE al 1° gennaio 2006 o successivamente a tale data, che specifica lo Stato membro di riferimento di ciascun operatore aereo, GU L 219 del 22.8.2009, pag. 1; modificato da ultimo dal regolamento (UE) 2024/1030, GU L, 2024/1030, 5.4.2024.
+[^490]: Introdotto dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^491]: RS 0.814.011.268
+[^492]: [RU 2005 3581; 2007 2915 art. 33; 2012 1195]
+[^493]: [RU 2007 2915; 2009 5945; 2010 953, 2167; 2011 17 art. 6, 1945, 3331 all. 3 n. 15; 2012 355 art. 29]
+[^494]: [RU 2007 4531; 2011 6205]
+[^495]: [RU 2011 17]
+[^496]: [RU 2012 355; 1817]
+[^497]: La mod. può essere consultata alla RU 2012 7005.
+[^498]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^499]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^500]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^501]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^502]: Nuovo testo giusta la cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^503]: Introdotto dalla cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^504]: Introdotto dalla cifra I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
+[^505]: Abrogato dalla cifra I dell’O dell’8 ott. 2014, con effetto dal 1° dic. 2014 (RU 2014 3293).
+[^506]: Abrogato dalla cifra I dell’O del 13 nov. 2019, con effetto dal 1° dic. 2020 (RU 2019 4335).
+[^507]: Introdotta dalla cifra I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^508]: RS 0.814.011
+[^509]: Introdotta dalla cifra I dell’O del 22 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2473).
+[^510]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° dic. 2017 (RU 2017 6753).
+[^511]: Introdotto dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
+[^512]: Introdotto dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° dic. 2017 (RU 2017 6753).
+[^513]: Introdotta dalla cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
+[^514]: Introdotta dalla cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 859).
+[^515]: Introdotta dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° gen. 2022, l’art 146m dal 1° giu. 2022 (RU 2022 311).
+[^516]: RS 0.814.01
+[^517]: Abrogato dalla cifra I dell’O del 16 set. 2022, con effetto dal 1° ott. 2022 (RU 2022 513).
+[^518]: Introdotto dalla cifra I dell’O del 16 set. 2022, in vigore dal 1° ott. 2022 (RU 2022 513).
+[^519]: Introdotto dalla cifra I dell’O del 16 set. 2022, in vigore dal 1° ott. 2022 (RU 2022 513).
+[^520]: Introdotta dall’all. cifra II n. 1 dell’O del 25 gen. 2023 sulla riserva invernale, in vigore dal 15 feb. 2023 al 31 dic. 2030 (RU 2023 43; 2025 677).
+[^521]: RS 734.722
+[^522]: Introdotta dalla cifra I dell’O del 29 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 581).
+[^523]: Abrogato dalla cifra I dell’O del 2 apr. 2025, con effetto dal 1° mag. 2025 (RU 2025 248).
+[^524]: Introdotta dalla cifra I dell’O del 2 apr. 2025, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^525]: RU 2012 6989; 2017 6825, 6839; 2019 4327
+[^526]: Regolamento (CE) n. 595/2009 del Parlamento europeo e del Consiglio, del 18 giugno 2009, relativo all’omologazione dei veicoli a motore e dei motori riguardo alle emissioni dei veicoli pesanti (euro VI) e all’accesso alle informazioni relative alla riparazione e alla manutenzione del veicolo e che modifica il regolamento (CE) n. 715/2007 e la direttiva 2007/46/CE e che abroga le direttive 80/1269/CEE, 2005/55/CE e 2005/78/CE, GU L 188 del 18.7.2009, pag. 1; modificato da ultimo dal regolamento (UE) n. 133/2014, GU L 47 del 18.2.2014, pag. 1.
+[^527]: Introdotta dalla cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^528]: RS 0.814.011
+[^529]: RS 916.171
+[^530]: RS 730.03
+[^531]: RS 941.210
+[^532]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^533]: V. nota a piè di pagina relativa all’art. 25a cpv. 1 lett. a.
+[^534]: V. nota a piè di pagina relativa all’art. 25a cpv. 1 lett. a.
+[^535]: V. nota a piè di pagina relativa all’art. 25a cpv. 1 lett. a.
+[^536]: RS 814.600
+[^537]: RS 814.600
+[^538]: V. nota a piè di pagina relativa all’art. 135 lett. dter.
+[^539]: V. nota a piè di pagina relativa all’art. 135 lett. dter.
+[^540]: RS 632.10, allegato
+[^541]: RS 632.10, allegato
+[^542]: RS 510.62
+[^543]: RS 510.624
+[^544]: RS 510.62
+[^545]: RS 510.624
+[^546]: RS 0.748.0
+[^547]: Cfr. nota a piè di pagina all’art. 135 lett. f.
+[^548]: Direttiva (UE) 2018/2001 del Parlamento europeo e del Consiglio, dell’11 dic. 2018, sulla promozione dell’uso dell’energia da fonti rinnovabili (rifusione), versione della GU L 328 del 21.12.2018, pag. 82; modificata da ultimo dalla direttiva (UE) 2024/1711, versione della GU L, 2024/1711, 26.6.2024.
+[^549]: V. nota a piè di pagina relativa all’all. 15 n. 5.1 lett. b.
+[^550]: Regolamento di esecuzione (UE) 2018/2066 della Commissione, del 19 dicembre 2018, concernente il monitoraggio e la comunicazione delle emissioni di gas a effetto serra ai sensi della direttiva 2003/87/CE del Parlamento europeo e del Consiglio e che modifica il regolamento (UE) n. 601/2012 della Commissione, GU L 334 del 31.12.2018, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2024/2493, GU L, 2024/2493, 27.9.2024.
+[^551]: RS 946.512
+[^552]: Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93 del Consiglio; GU L 218 del 13.8.2008, pag. 30; modificato da ultimo dal regolamento (UE) 2019/1020, GU L 169 del 25.6.2019, pag. 1.
+[^553]: Regolamento di esecuzione (UE) 2018/2067 della Commissione, del 19 dicembre 2018, relativo alla verifica dei dati e all’accreditamento dei verificatori a norma della direttiva 2003/87/CE del Parlamento europeo e del Consiglio, GU L 334 del 31.12.2018, pag. 94; modificato da ultimo dal regolamento di esecuzione (UE) 2024/1321, GU L, 2024/, 13.5.2024.
+[^554]: V. nota a piè di pagina relativa all’art. 55 cpv. 1bis lett. b.
