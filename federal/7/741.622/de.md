@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/268"
 title: "Verordnung vom 15. Juni 2001 über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV)"
 short: "GGBV"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20160701/de/xml/fedlex-data-admin-ch-eli-cc-2001-268-20160701-de-xml-9.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2001-268-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über Gefahrgutbeauftragte für die Beförderung gefährlicher G�
 
 (Gefahrgutbeauftragtenverordnung, GGBV)
 
-vom 15. Juni 2001 (Stand am 1. Juli 2016)
+vom 15. Juni 2001 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 30 Absatz 5, 103 Absatz 1 und 106 Absatz 1 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^1] <br>sowie die Artikel 5 Absatz 1 und 24 Absatz 1 des Gütertransportgesetzes vom 25. September 2015[^2],[^3]
+gestützt auf die Artikel 30 Absatz 5, 103 Absatz 1 und 106 Absatz 1 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^1] <br>sowie die Artikel 7 Absatz 1 und 31 Absatz 1 des Gütertransportgesetzes vom 21. März 2025[^2],[^3]
 
 verordnet:
 
@@ -305,7 +305,7 @@ Von der Pflicht, Gefahrgutbeauftragte zu ernennen, befreit sind:
 
 [^1]: SR 741.01
 [^2]: SR 742.41
-[^3]: Fassung gemäss Anhang Ziff. II 3 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
+[^3]: Fassung gemäss Anhang Ziff. II 3 der Gütertransportverordnung vom 19. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 776).
 [^4]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5089).
 [^5]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Juli 2005 (AS 2005 2513).
 [^6]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Juli 2005 (AS 2005 2513).
@@ -317,28 +317,28 @@ Von der Pflicht, Gefahrgutbeauftragte zu ernennen, befreit sind:
 [^12]: Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6539).
 [^13]: Eingefügt durch Ziff. I der V vom 8. Dez. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5365).
 [^14]: SR 0.741.621
-[^15]: Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen werden.
+[^15]: Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch , bezogen werden.
 [^16]: SR 0.741.621
-[^17]: Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen werden.
+[^17]: Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch , bezogen werden.
 [^18]: Fassung gemäss Ziff. I der V vom 8. Dez. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5365).
 [^19]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5089).
 [^20]: SR 941.411
 [^21]: SR 814.501.261
 [^22]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Juli 2005 (AS 2005 2513).
 [^23]: SR 0.741.621
-[^24]: Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch, bezogen werden.
+[^24]: Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch , bezogen werden.
 [^25]: Eingefügt durch Ziff. I der V vom 8. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2006 5365).
 [^26]: SR 0.741.621
-[^27]: Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen werden.
+[^27]: Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch , bezogen werden.
 [^28]: Fassung gemäss Anhang Ziff. II 3 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
 [^29]: Richtlinie Nr. 2008/68/EG des Europäischen Parlaments und des Rates vom 24. September 2008 über die Beförderung gefährlicher Güter im Binnenland, ABl. L 260 vom 30.9.2008, S. 13.
 [^30]: SR 0.741.621
-[^31]: Das RID (Anhang C zum Übereinkommen vom 9. Mai 1980 über den internationalen Eisenbahnverkehr; COTIF; SR 0.742.403.1) in der Fassung des Änderungsprotokolls vom 3. Juni 1999 (SR 0.742.403.12) wird in der AS nicht veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen werden.
+[^31]: Das RID (Anhang C zum Übereinkommen vom 9. Mai 1980 über den internationalen Eisenbahnverkehr; COTIF; SR 0.742.403.1) in der Fassung des Änderungsprotokolls vom 3. Juni 1999 (SR 0.742.403.12) wird in der AS nicht veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch , bezogen werden.
 [^32]: Fassung gemäss Anhang Ziff. II 3 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
 [^33]: Fassung gemäss Ziff. I der V vom 8. Dez. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5365).
 [^34]: Fassung gemäss Ziff. I der V vom 8. Dez. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5365).
 [^35]: Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5089).
 [^36]: SR 0.741.621
-[^37]: Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch bezogen werden.
+[^37]: Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch , bezogen werden.
 [^38]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
 [^39]: SR 741.621

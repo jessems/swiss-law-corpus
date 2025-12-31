@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/268"
 title: "Ordonnance du 15 juin 2001 sur les conseillers à la sécurité pour le transport de marchandises dangereuses par route, par rail ou par voie navigable (Ordonnance sur les conseillers à la sécurité, OCS)"
 short: "OCS"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20160701/fr/xml/fedlex-data-admin-ch-eli-cc-2001-268-20160701-fr-xml-9.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-268-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance <br>sur les conseillers à la sécurité pour le transport de marchan
 
 (Ordonnance sur les conseillers à la sécurité, OCS)
 
-du 15 juin 2001 (État le 1<sup>er</sup> juillet 2016)
+du 15 juin 2001 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
-vu les art. 30, al. 5, 103, al. 1, et 106, al. 1, de la loi fédérale du 19 décembre 1958 sur la circulation routière[^1]<br>vu les art. 5, al. 1, et 24, al. 1, de la loi du 25 septembre 2015 sur le transport de marchandises[^2],[^3]
+vu les art. 30, al. 5, 103, al. 1, et 106, al. 1, de la loi fédérale du 19 décembre 1958 sur la circulation routière[^1],<br>vu les art. 7, al. 1, et 31, al. 1, de la loi du 21 mars 2025 sur le transport de marchandises[^2],[^3]
 
 arrête:
 
@@ -306,7 +306,7 @@ Sont exemptées de l’obligation de désigner des conseillers à la sécurité:
 
 [^1]: RS 741.01
 [^2]: RS 742.41
-[^3]: Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 25 mai 2016 sur le transport des marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
+[^3]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 19 nov. 2025 sur le transport de marchandises, en vigueur depuis le 1er janv. 2026 (RO 2025 776).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5089).
 [^5]: Introduit par le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2513).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2513).
@@ -317,24 +317,24 @@ Sont exemptées de l’obligation de désigner des conseillers à la sécurité:
 [^11]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6539).
 [^12]: Introduite par le ch. I de l’O du 8 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5365).
 [^13]: RS 0.741.621
-[^14]: Le RID (annexe I de la CIM; RS 0.742.403.1) n’est publié ni au RO ni au RS. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne, www.bundespublikationen.ch.
+[^14]: Le RID (annexe I de la CIM; RS 0.742.403.1) n’est publié ni au RO ni au RS. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne, www.bundespublikationen.ch .
 [^15]: RS 0.741.621
-[^16]: Le RID (annexe I de la CIM; RS 0.742.403.1) n’est publié ni au RO ni au RS. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne, www.bundespublikationen.ch.
+[^16]: Le RID (annexe I de la CIM; RS 0.742.403.1) n’est publié ni au RO ni au RS. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne, www.bundespublikationen.ch .
 [^17]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5365).
 [^18]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5089).
 [^19]: RS 941.411
 [^20]: RS 814.501.261
 [^21]: Introduit par le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2513).
 [^22]: RS 0.741.621
-[^23]: Le RID (annexe I de la CIM; RS 0.742.403.1) n’est publié ni au RO ni au RS. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne, www.bundespublikationen.ch.
+[^23]: Le RID (annexe I de la CIM; RS 0.742.403.1) n’est publié ni au RO ni au RS. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne, www.bundespublikationen.ch .
 [^24]: Introduit par le ch. I de l’O du 8 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2006 5365).
 [^25]: RS 0.741.621
-[^26]: Le RID (annexe I de la CIM; RS 0.742.403.1) n’est publié ni au RO ni au RS. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne, www.bundespublikationen.ch.
-[^27]: Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 25 mai 2016 sur le transport des marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
+[^26]: Le RID (annexe I de la CIM; RS 0.742.403.1) n’est publié ni au RO ni au RS. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne, www.bundespublikationen.ch .
+[^27]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 25 mai 2016 sur le transport des marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
 [^28]: Directive 2008/68/CE du Parlement européen et du Conseil du 24 septembre 2008 relative au transport intérieur des marchandises dangereuses, JO L 260 du 30.9.2008, p. 13.
 [^29]: RS 0.741.621
-[^30]: Le RID (App. C à la Conv. du 9 mai 1980 relative aux transports internationaux ferroviaires; COTIF; RS 0.742.403.1) dans la teneur du Prot. de modification du 3 juin 1999 (RS 0.742.403.12) n’est pas publié au RO. Des tirés à part peuvent être commandés auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente de publications fédérales, 3003 Berne (www.publicationsfederales.admin.ch).
-[^31]: Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 25 mai 2016 sur le transport des marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
+[^30]: Le RID (App. C à la Conv. du 9 mai 1980 relative aux transports internationaux ferroviaires; COTIF; RS 0.742.403.1) dans la teneur du Prot. de modification du 3 juin 1999 (RS 0.742.403.12) n’est pas publié au RO. Des tirés à part peuvent être commandés auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente de publications fédérales, 3003 Berne ( www.publicationsfederales.admin.ch ).
+[^31]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 25 mai 2016 sur le transport des marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
 [^32]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5365).
 [^33]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5365).
 [^34]: Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5089).
