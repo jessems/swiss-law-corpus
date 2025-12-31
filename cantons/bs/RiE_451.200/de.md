@@ -3,582 +3,131 @@ jurisdiction: "BS"
 number: "RiE 451.200"
 title: "Reglement für die Museen im Wettsteinhaus der Gemeinde Riehen"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/240927/de"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20451.200/versions/6694/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4881"
-format: "pdf"
+format: "lexwork"
 ---
 
-Museen: Reglement
-
 RiE 451.200
 
-Reglement für die Museen im Wettsteinhaus der Gemeinde Riehen *
-Vom 26. September 1995 (Stand 1. Mai 2018)
+Reglement für die Museen im Wettsteinhaus der Gemeinde Riehen \*
+
+Vom 26. September 1995 (Stand 1. Januar 2026)
+
 Der Gemeinderat Riehen,
-gestützt auf § 24 Abs. 3 lit. e und § 26 der Gemeindeordnung der Einwohnergemeinde Riehen vom
-27. Februar 2002 1), *
+
+gestützt auf § 24 Abs. 3 lit. e und § 26 der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002[^1], \*
+
 beschliesst:
-§ 1
 
-Zweck und Aufgabe
+###### § 1 Zweck und Aufgabe
 
-Die Museen im Wettsteinhaus der Gemeinde Riehen haben die Aufgabe, kulturelle Werte im Bereich
-der Welt des Spiels und der Gemeinde Riehen zu sammeln, zu bewahren, auszustellen und zu vermit teln. *
-2
-Sie richten sich an Kinder und Erwachsene, an die lokale und regionale Bevölkerung, an ein wissenschaftlich interessiertes Publikum sowie an Gäste aus dem Ausland. *
-3
-Die Museen führen Ausstellungen zur Welt des Spiels und zur Geschichte Riehens durch. Dazu stel len sie insbesondere Objekte der eigenen Sammlungsbestände aus, führen verschiedene Aktivitäten
-wie Sonderausstellungen, Führungen und museumspädagogische Aktionen durch und arbeiten mit
-anderen Museen und Institutionen zusammen. *
-1
+<sup>1</sup> Die Museen im Wettsteinhaus der Gemeinde Riehen haben die Aufgabe, kulturelle Werte im Bereich der Welt des Spiels und der Gemeinde Riehen zu sammeln, zu bewahren, auszustellen und zu vermitteln. \*
 
-§ 2
+<sup>2</sup> Sie richten sich an Kinder und Erwachsene, an die lokale und regionale Bevölkerung, an ein wissenschaftlich interessiertes Publikum sowie an Gäste aus dem Ausland. \*
 
-Museumsbetrieb *
+<sup>3</sup> Die Museen führen Ausstellungen zur Welt des Spiels und zur Geschichte Riehens durch. Dazu stellen sie insbesondere Objekte der eigenen Sammlungsbestände aus, führen verschiedene Aktivitäten wie Sonderausstellungen, Führungen und museumspädagogische Aktionen durch und arbeiten mit anderen Museen und Institutionen zusammen. \*
 
-Die Museen im Wettsteinhaus unterstehen der Leitung der zuständigen Verwaltungsabteilung der
-Gemeinde Riehen. *
-2
-Sie werden von der Museumskommission beraten und begleitet. *
-3
-Die Leitung der zuständigen Verwaltungsabteilung erlässt die Tarife für die Eintrittspreise und Füh rungen in den Museen. *
-1
+###### § 2 Museumsbetrieb \*
 
-§ 3
-1
+<sup>1</sup> Die Museen im Wettsteinhaus unterstehen der Leitung der zuständigen Verwaltungsabteilung der Gemeinde Riehen. \*
 
-Museumsleitung
+<sup>2</sup> Sie werden von der Museumskommission beraten und begleitet. \*
 
-…*
+<sup>3</sup> Die Leitung der zuständigen Verwaltungsabteilung erlässt die Tarife für die Eintrittspreise und Führungen in den Museen. \*
 
-§ 4
-1
+###### § 3 Museumsleitung
 
-Museumskommission
+<sup>1</sup> … \*
 
-Der Gemeinderat wählt, auf seine eigene Amtsdauer, eine Museumskommission.
+###### § 4 Museumskommission
 
-§ 5
+<sup>1</sup> Der Gemeinderat wählt, auf seine eigene Amtsdauer, eine Museumskommission.
 
-Zusammensetzung *
+###### § 5 Zusammensetzung \*
 
-Die Kommission besteht aus einem Präsidium, einem Vizepräsidium und sieben weiteren Mitgliedern. *
-2
-Das Präsidium wird ex officio vom zuständigen Mitglied des Gemeinderats ausgeübt. Die Museumsleitung hat das Vizepräsidium ex officio. Sie ist stimmberechtigt. *
-3
-Ein Mitglied wird vom Museum der Kulturen delegiert. *
-1
+<sup>1</sup> Die Kommission besteht aus einem Präsidium, einem Vizepräsidium und mindestens vier weiteren Mitgliedern. \*
 
-§ 6
+<sup>2</sup> Das Präsidium wird ex officio vom zuständigen Mitglied des Gemeinderats ausgeübt. Die Museumsleitung hat das Vizepräsidium ex officio. Sie ist stimmberechtigt. \*
 
-Organisation und Beschlussfähigkeit *
+<sup>3</sup> Ein Mitglied wird vom Museum der Kulturen delegiert. Die weiteren Mitglieder sind Fachpersonen aus den Bereichen Kultur und Kulturvermittlung. \*
 
-Die Kommission tritt auf Einladung des Präsidiums so oft zusammen, als es die Geschäfte erfordern,
-mindestens aber einmal jährlich. *
-2
-Sie ist bei Anwesenheit von fünf Mitgliedern beschlussfähig. *
-1
+###### § 6 Organisation und Beschlussfähigkeit \*
 
-1)
+<sup>1</sup> Die Kommission tritt auf Einladung des Präsidiums so oft zusammen, als es die Geschäfte erfordern, mindestens aber einmal jährlich. \*
 
-RiE 111.100
+<sup>2</sup> Sie ist bei Anwesenheit von fünf Mitgliedern beschlussfähig. \*
 
-1
+###### § 7
 
-Museen: Reglement
+<sup>1</sup> Die Museumskommission hat folgende Aufgaben: \*
 
-RiE 451.200
+- a) \* Sie berät den Gemeinderat in allen Belangen des Museums;
+- b) \* sie berät und begleitet die Museumsleitung;
+- c) \* sie nimmt das Jahresprogramm zur Kenntnis.
 
-§ 7
-1
-
-Die Museumskommission hat folgende Aufgaben: *
-a) *
-Sie berät den Gemeinderat in allen Belangen des Museums;
-b) *
-sie berät und begleitet die Museumsleitung;
-c) *
-sie nimmt das Jahresprogramm zur Kenntnis.
-
-Das Reglement ist zu publizieren; es ersetzt jenes vom 10. August 1993 und wird sofort wirksam. 2)
-
-2)
-
-Wirksam seit 15. 10. 1995.
-
-2
-
-RiE 451.200
-
-Museen: Reglement
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-26.09.1995
-
-15.10.1995
-
-Erlass
-
-Erstfassung
+Das Reglement ist zu publizieren; es ersetzt jenes vom 10. August 1993 und wird sofort wirksam.[^2]
 
 KB 14.10.1995
 
-17.04.2018
-
-01.05.2018
-
-Erlasstitel
-
-geändert
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-Ingress
-
-geändert
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§ 1 Abs. 1
-
-geändert
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§ 1 Abs. 2
-
-eingefügt
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§ 1 Abs. 3
-
-eingefügt
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§2
-
-Titel geändert
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§ 2 Abs. 1
-
-geändert
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§ 2 Abs. 2
-
-eingefügt
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§ 2 Abs. 3
-
-eingefügt
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§ 3 Abs. 1
-
-aufgehoben
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§5
-
-Titel geändert
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§ 5 Abs. 1
-
-geändert
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§ 5 Abs. 2
-
-eingefügt
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§ 5 Abs. 3
-
-eingefügt
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§6
-
-Titel geändert
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§ 6 Abs. 1
-
-geändert
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§ 6 Abs. 2
-
-eingefügt
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§ 7 Abs. 1
-
-geändert
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§ 7 Abs. 1, lit. a)
-
-eingefügt
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§ 7 Abs. 1, lit. b)
-
-eingefügt
-
-KB 25.04.2018
-
-17.04.2018
-
-01.05.2018
-
-§ 7 Abs. 1, lit. c)
-
-eingefügt
-
-KB 25.04.2018
-
-3
-
-RiE 451.200
-
-Museen: Reglement
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-26.09.1995
-
-15.10.1995
-
-Erstfassung
-
-KB 14.10.1995
-
-Erlasstitel
-
-17.04.2018
-
-01.05.2018
-
-geändert
-
-KB 25.04.2018
-
-Ingress
-
-17.04.2018
-
-01.05.2018
-
-geändert
-
-KB 25.04.2018
-
-§ 1 Abs. 1
-
-17.04.2018
-
-01.05.2018
-
-geändert
-
-KB 25.04.2018
-
-§ 1 Abs. 2
-
-17.04.2018
-
-01.05.2018
-
-eingefügt
-
-KB 25.04.2018
-
-§ 1 Abs. 3
-
-17.04.2018
-
-01.05.2018
-
-eingefügt
-
-KB 25.04.2018
-
-§2
-
-17.04.2018
-
-01.05.2018
-
-Titel geändert
-
-KB 25.04.2018
-
-§ 2 Abs. 1
-
-17.04.2018
-
-01.05.2018
-
-geändert
-
-KB 25.04.2018
-
-§ 2 Abs. 2
-
-17.04.2018
-
-01.05.2018
-
-eingefügt
-
-KB 25.04.2018
-
-§ 2 Abs. 3
-
-17.04.2018
-
-01.05.2018
-
-eingefügt
-
-KB 25.04.2018
-
-§ 3 Abs. 1
-
-17.04.2018
-
-01.05.2018
-
-aufgehoben
-
-KB 25.04.2018
-
-§5
-
-17.04.2018
-
-01.05.2018
-
-Titel geändert
-
-KB 25.04.2018
-
-§ 5 Abs. 1
-
-17.04.2018
-
-01.05.2018
-
-geändert
-
-KB 25.04.2018
-
-§ 5 Abs. 2
-
-17.04.2018
-
-01.05.2018
-
-eingefügt
-
-KB 25.04.2018
-
-§ 5 Abs. 3
-
-17.04.2018
-
-01.05.2018
-
-eingefügt
-
-KB 25.04.2018
-
-§6
-
-17.04.2018
-
-01.05.2018
-
-Titel geändert
-
-KB 25.04.2018
-
-§ 6 Abs. 1
-
-17.04.2018
-
-01.05.2018
-
-geändert
-
-KB 25.04.2018
-
-§ 6 Abs. 2
-
-17.04.2018
-
-01.05.2018
-
-eingefügt
-
-KB 25.04.2018
-
-§ 7 Abs. 1
-
-17.04.2018
-
-01.05.2018
-
-geändert
-
-KB 25.04.2018
-
-§ 7 Abs. 1, lit. a)
-
-17.04.2018
-
-01.05.2018
-
-eingefügt
-
-KB 25.04.2018
-
-§ 7 Abs. 1, lit. b)
-
-17.04.2018
-
-01.05.2018
-
-eingefügt
-
-KB 25.04.2018
-
-§ 7 Abs. 1, lit. c)
-
-17.04.2018
-
-01.05.2018
-
-eingefügt
-
-KB 25.04.2018
-
-4
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 26.09.1995 | 15.10.1995 | Erlass | Erstfassung | KB 14.10.1995 |
+| 17.04.2018 | 01.05.2018 | Erlasstitel | geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | Ingress | geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 1 Abs. 1 | geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 1 Abs. 2 | eingefügt | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 1 Abs. 3 | eingefügt | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 2 | Titel geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 2 Abs. 1 | geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 2 Abs. 2 | eingefügt | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 2 Abs. 3 | eingefügt | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 3 Abs. 1 | aufgehoben | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 5 | Titel geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 5 Abs. 1 | geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 5 Abs. 2 | eingefügt | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 5 Abs. 3 | eingefügt | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 6 | Titel geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 6 Abs. 1 | geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 6 Abs. 2 | eingefügt | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 7 Abs. 1 | geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 7 Abs. 1, lit. a) | eingefügt | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 7 Abs. 1, lit. b) | eingefügt | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 7 Abs. 1, lit. c) | eingefügt | KB 25.04.2018 |
+| 11.11.2025 | 01.01.2026 | § 5 Abs. 1 | geändert | KB 15.11.2025 |
+| 11.11.2025 | 01.01.2026 | § 5 Abs. 3 | geändert | KB 15.11.2025 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.09.1995 | 15.10.1995 | Erstfassung | KB 14.10.1995 |
+| Erlasstitel | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| Ingress | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| § 1 Abs. 1 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| § 1 Abs. 2 | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
+| § 1 Abs. 3 | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
+| § 2 | 17.04.2018 | 01.05.2018 | Titel geändert | KB 25.04.2018 |
+| § 2 Abs. 1 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| § 2 Abs. 2 | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
+| § 2 Abs. 3 | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
+| § 3 Abs. 1 | 17.04.2018 | 01.05.2018 | aufgehoben | KB 25.04.2018 |
+| § 5 | 17.04.2018 | 01.05.2018 | Titel geändert | KB 25.04.2018 |
+| § 5 Abs. 1 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| § 5 Abs. 1 | 11.11.2025 | 01.01.2026 | geändert | KB 15.11.2025 |
+| § 5 Abs. 2 | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
+| § 5 Abs. 3 | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
+| § 5 Abs. 3 | 11.11.2025 | 01.01.2026 | geändert | KB 15.11.2025 |
+| § 6 | 17.04.2018 | 01.05.2018 | Titel geändert | KB 25.04.2018 |
+| § 6 Abs. 1 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| § 6 Abs. 2 | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
+| § 7 Abs. 1 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| § 7 Abs. 1, lit. a) | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
+| § 7 Abs. 1, lit. b) | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
+| § 7 Abs. 1, lit. c) | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
+
+[^1]: RiE 111.100
+[^2]: Wirksam seit 15. 10. 1995.
