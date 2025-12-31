@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/751"
 title: "Ordinanza del 3 novembre 2021 concernente Identitas AG e la banca dati sul traffico di animali (OIBDTA)"
 short: "OIBDTA"
 lang: "it"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/751/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2021-751-20250201-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/751/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2021-751-20260101-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>concernente Identitas AG e la banca dati <br>sul traffico di anima
 
 (OIBDTA)
 
-del 3 novembre 2021 (Stato 1° febbraio 2025)
+del 3 novembre 2021 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -80,12 +80,12 @@ Mette a disposizione l’infrastruttura e i servizi informatici per:
 Svolge inoltre i seguenti compiti:
 
 - a. fornisce il supporto tecnico per il sistema d’informazione centrale sui trasferimenti di sostanze nutritive (HODUFLU) giusta l’articolo 14 OSIAgr[^7];
-- b. fornisce il supporto per l’accesso degli utenti al portale Internet Agate;
+- b.[^8] fornisce il supporto per l’accesso degli utenti al portale Internet Agate, assicurando un coordinamento con il supporto tecnico di cui al capoverso 3;
 - c. fornisce le marche auricolari per gli animali a unghia fessa;
 - d. versa i contributi ai costi per l’eliminazione dei sottoprodotti di origine animale;
 - e. riscuote la tassa di macellazione.
 
-###### Art. 4[^8] Rapporto con la Confederazione
+###### Art. 4[^9] Rapporto con la Confederazione
 
 <sup>1</sup> La Confederazione è responsabile delle raccolte di dati generate dallo svolgimento dei compiti di cui all’articolo 3.
 
@@ -135,7 +135,7 @@ La BDTA contiene i seguenti dati:
 - b. i dati concernenti gli animali e il traffico di animali di cui agli articoli 15–21;
 - c. i dati concernenti lo stato di salute degli animali e la qualifica sanitaria delle aziende detentrici di animali nonché i dati concernenti l’uso di antibiotici secondo l’articolo 12;
 - d. i dati concernenti le domande di contributi ai costi per l’eliminazione dei sottoprodotti di origine animale;
-- e. i dati concernenti le domande per l’ottenimento di quote del contingente per l’importazione di carne e prodotti carnei di cui all’articolo 24 dell’ordinanza del 26 novembre 2003[^9] sul bestiame da macello (OBM);
+- e. i dati concernenti le domande per l’ottenimento di quote del contingente per l’importazione di carne e prodotti carnei di cui all’articolo 24 dell’ordinanza del 26 novembre 2003[^10] sul bestiame da macello (OBM);
 - f. i dati concernenti la classificazione neutrale della qualità degli animali macellati di cui all’articolo 3 OBM;
 - g. i dati concernenti i risultati del controllo degli animali da macello e i risultati del controllo delle carni che riguardano la commestibilità.
 
@@ -146,8 +146,9 @@ La BDTA contiene i seguenti dati:
 La storia dell’animale comprende i seguenti dati relativi a un singolo animale:
 
 - a. numero d’identificazione dell’animale;
-- b. numero BDTA delle singole aziende detentrici di animali che tengono o hanno tenuto l’animale;
-- c. ubicazione e appartenenza territoriale delle singole aziende detentrici di animali che tengono o hanno tenuto l’animale;
+- b.[^11] per ogni evento giusta l’allegato 1: data e numero BDTA o numero d’identificazione nel Registro delle imprese e degli stabilimenti (numero RIS) delle singole aziende detentrici di animali che tengono o hanno tenuto l’animale;
+- b<sup>bis</sup>.[^12] per gli eventi entrata e macellazione: oltre ai dati di cui alla lettera b, numero BDTA o numero RIS dell’azienda detentrice di animali di provenienza;
+- c.[^13] ubicazione, coordinate e appartenenza territoriale nonché tipo di azienda detentrice di animali secondo l’articolo 6 lettera o OFE[^14] delle singole aziende detentrici di animali che tengono o hanno tenuto l’animale;d. nome e indirizzo dei singoli detentori di animali che tengono o hanno tenuto l’animale;
 - d. nome e indirizzo dei singoli detentori di animali che tengono o hanno tenuto l’animale;
 - e. per gli animali della specie bovina, i bufali e i bisonti: data ed evento giusta l’allegato 1 numero 1 nelle singole aziende detentrici di animali che tengono o hanno tenuto l’animale;
 - f. per gli animali delle specie ovina e caprina: data ed evento giusta l’allegato 1 numero 2 nelle singole aziende detentrici di animali che tengono o hanno tenuto l’animale;
@@ -168,21 +169,22 @@ Le informazioni dettagliate comprendono i seguenti dati relativi a un singolo an
 - a. specie, razza, sesso e, se disponibile, colore dell’animale;
 - b. numero d’identificazione della madre e, se disponibile, del padre dell’animale;
 - c. se noti, i parti gemellari;
+- c<sup>bis</sup>.[^15] per animali di sesso femminile con discendenti: i numeri d’identificazione dei discendenti;
 - d. per animali della specie bovina, bufali e bisonti nonché per animali delle specie ovina e caprina: il tipo di utilizzazione;
-- e. per gli equidi: numero di microchip, segnalazione rudimentale verbale, nonché scopo d’utilizzo secondo l’articolo 15 dell’ordinanza del 18 agosto 2004[^10] sui medicamenti veterinari (OMVet).
+- e.[^16] per gli equidi: specie, numero di microchip, segnalazione rudimentale verbale, nonché scopo d’utilizzo secondo l’articolo 15 dell’ordinanza del 18 agosto 2004[^17] sui medicamenti veterinari (OMVet).
 
 ###### Art. 12 Dati da altri sistemi d’informazione
 
 La BDTA può acquisire i seguenti dati da altri sistemi d’informazione:
 
-- a. dal sistema d’informazione per i dati su aziende, strutture e contributi di cui agli articoli 2–5 OSIAgr[^11]: i dati concernenti le aziende detentrici di animali e i detentori di animali di cui agli articoli 7 e 18*a* OFE[^12];
+- a. dal sistema d’informazione per i dati su aziende, strutture e contributi di cui agli articoli 2–5 OSIAgr[^18]: i dati concernenti le aziende detentrici di animali e i detentori di animali di cui agli articoli 7 e 18*a* OFE[^19];
 - b.
-  dal sistema d’informazione per i dati del servizio veterinario pubblico raccolti nell’ambito dell’esecuzione (ASAN) ai sensi dell’O-SIFA[^13]:[^14]
+  dal sistema d’informazione per i dati del servizio veterinario pubblico raccolti nell’ambito dell’esecuzione (ASAN) ai sensi dell’O-SIFA[^20]:[^21]
   - 1. per animali della specie bovina, bufali e bisonti nonché per aziende detentrici di tali animali: lo stato riguardo alla diarrea virale bovina (stato BVD) degli animali e delle aziende detentrici di animali,
   - 2. per aziende detentrici di animali della specie ovina: lo stato riguardo alla zoppina di un’azienda detentrice di animali,
-  - 3. l’informazione se i requisiti di cui all’articolo 36 capoverso 2 dell’ordinanza del 25 maggio 2011[^15] concernente i sottoprodotti di origine animale sono soddisfatti;
-- c. dal sistema d’informazione sugli antibiotici nella medicina veterinaria ai sensi dell’ordinanza del 31 ottobre 2018[^16] concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria (O-SIAMV): i dati concernenti l’uso di antibiotici da parte dei detentori di animali secondo l’articolo 2 capoverso 1 lettera b numero 1 O-SIAMV;
-- d.[^17] da Fleko ai sensi dell’O-SIFA: i risultati dei controlli degli animali da macello e del controllo delle carni in riferimento alla loro commestibilità;
+  - 3. l’informazione se i requisiti di cui all’articolo 36 capoverso 2 dell’ordinanza del 25 maggio 2011[^22] concernente i sottoprodotti di origine animale sono soddisfatti;
+- c. dal sistema d’informazione sugli antibiotici nella medicina veterinaria ai sensi dell’ordinanza del 31 ottobre 2018[^23] concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria (O-SIAMV): i dati concernenti l’uso di antibiotici da parte dei detentori di animali secondo l’articolo 2 capoverso 1 lettera b numero 1 O-SIAMV;
+- d.[^24] da Fleko ai sensi dell’O-SIFA: i risultati dei controlli degli animali da macello e del controllo delle carni in riferimento alla loro commestibilità;
 - e. da eTransit: le informazioni sui certificati d’accompagnamento creati elettronicamente;
 - f. dal sistema IAM: i dati concernenti gli utenti della BDTA.
 
@@ -192,10 +194,11 @@ La BDTA può acquisire i seguenti dati da altri sistemi d’informazione:
 
 <sup>1</sup>
 
-I detentori di animali della specie bovina, di bufali e di bisonti, di animali delle specie ovina, caprina e suina, i detentori di pollame da cortile la cui azienda conta oltre 250 posti per gli animali da allevamento, oltre 1000 posti per le galline ovaiole, una superficie di base del pollaio di oltre 333 m<sup>2</sup> per i polli da ingrasso o di oltre 200 m<sup>2</sup> per i tacchini da ingrasso, nonché i macelli devono trasmettere alla BDTA i seguenti dati:[^18]
+I detentori di animali della specie bovina, di bufali e di bisonti, di animali delle specie ovina, caprina e suina, i detentori di pollame da cortile la cui azienda conta oltre 250 posti per gli animali da allevamento, oltre 1000 posti per le galline ovaiole, una superficie di base del pollaio di oltre 333 m<sup>2</sup> per i polli da ingrasso o di oltre 200 m<sup>2</sup> per i tacchini da ingrasso, nonché i macelli devono trasmettere alla BDTA i seguenti dati:[^25]
 
 - a. numero di telefono e lingua per la corrispondenza;
-- b. relazione postale o bancaria.
+- b. relazione postale o bancaria;
+- c.[^26] indirizzo e-mail.
 
 <sup>2</sup> I detentori di animali della specie bovina, di bufali e di bisonti nonché di animali delle specie ovina e caprina devono trasmettere dati relativi al tipo di utilizzazione dell’azienda detentrice di animali alla BDTA. Questo obbligo non si applica ai macelli.
 
@@ -207,7 +210,7 @@ I detentori di animali della specie bovina, di bufali e di bisonti, di animali d
 
 <sup>1</sup>
 
-I proprietari di equidi, le persone che identificano gli equidi ai sensi dell’articolo 15*a* capoverso 2 OFE[^19], i terzi incaricati giusta l’articolo 23 della presente ordinanza nonché le aziende dedite alla trasformazione e al commercio della carne intenzionate a presentare una domanda per l’ottenimento di quote del contingente secondo l’articolo 24*b* OBM[^20], devono registrarsi nel sistema IAM e trasmettere i seguenti dati:
+I proprietari di equidi, le persone che identificano gli equidi ai sensi dell’articolo 15*a* capoverso 2 OFE[^27], i terzi incaricati giusta l’articolo 23 della presente ordinanza nonché le aziende dedite alla trasformazione e al commercio della carne intenzionate a presentare una domanda per l’ottenimento di quote del contingente secondo l’articolo 24*b* OBM[^28], devono registrarsi nel sistema IAM e trasmettere i seguenti dati:
 
 - a. nome e indirizzo;
 - b. numero di telefono e lingua per la corrispondenza;
@@ -219,7 +222,7 @@ I proprietari di equidi, le persone che identificano gli equidi ai sensi dell’
 
 <sup>1</sup> Identitas AG assegna un numero BDTA a ogni azienda detentrice di animali.
 
-<sup>2</sup> Assegna un numero BDTA alle aziende registrate dedite alla trasformazione e al commercio della carne.
+<sup>2</sup> Assegna un numero BDTA o numero RIS alle aziende registrate dedite alla trasformazione e al commercio della carne.
 
 <sup>3</sup> Assegna un numero d’identificazione a tutti gli animali a unghia fessa.
 
@@ -251,7 +254,7 @@ Per gli animali della specie suina, i detentori di animali devono trasmettere al
 
 <sup>3</sup> Se alla nascita o all’importazione è stata indicata una statura finale attesa superiore a 148 cm e l’animale adulto non la raggiunge, il proprietario deve trasmettere alla BDTA l’indicazione corretta.
 
-<sup>4</sup> Le persone che identificano gli equidi ai sensi dell’articolo 15*a* capoverso 2 OFE[^21] devono trasmettere alla BDTA i dati di cui all’allegato 1 numero 4 lettera k della presente ordinanza.
+<sup>4</sup> Le persone che identificano gli equidi ai sensi dell’articolo 15*a* capoverso 2 OFE[^29] devono trasmettere alla BDTA i dati di cui all’allegato 1 numero 4 lettera k della presente ordinanza.
 
 <sup>5</sup>
 
@@ -260,9 +263,11 @@ I macelli devono trasmettere alla BDTA i seguenti dati:
 - a. i dati di cui all’allegato 1 numero 4 lettera j;
 - b. i dati di cui all’allegato 1 numero 4 lettera d, se un animale muore nel macello o nel tragitto verso il macello e lì viene smaltito.
 
+<sup>6</sup> I servizi che rilasciano passaporti per equidi (art. 15*c* OFE) devono trasmettere alla BDTA i dati di cui all’allegato 1 numero 4 lettera l.[^30]
+
 ###### Art. 20 Autorizzazione a modificare i dati concernenti gli equidi
 
-Alla nascita di un equide, il proprietario può autorizzare il servizio preposto al rilascio del passaporto per equidi (art. 15*c* OFE[^22]) a modificare i dati dell’equide nella BDTA prima di ordinare il passaporto di base.
+Alla nascita di un equide, il proprietario può autorizzare il servizio preposto al rilascio del passaporto per equidi (art. 15*c* OFE[^31]) a modificare i dati dell’equide nella BDTA prima di ordinare il passaporto di base.
 
 ###### Art. 21 Dati concernenti il pollame da cortile
 
@@ -282,21 +287,22 @@ I dati di cui agli articoli 13 e 16–21 vanno trasmessi elettronicamente tramit
 
 <sup>4</sup> Gli incarichi vanno assegnati singolarmente per ogni specie animale.
 
-###### Art. 24[^23] Verifica dei dati
+###### Art. 24[^32] Verifica dei dati
 
 Identitas AG verifica la completezza e la plausibilità dei dati di cui agli articoli 13 e 16–21. Informa la persona che ha trasmesso dati incompleti e non plausibili, dandole la possibilità di completarli o di correggerli.
 
-###### Art. 25 Rettifica dei dati
+###### Art. 25[^33] Modifica o cancellazione dei dati
 
-<sup>1</sup> Le persone soggette all’obbligo di notifica e i terzi incaricati possono modificare o cancellare online entro 10 giorni i dati che hanno trasmesso, fatta eccezione per il cambiamento dello scopo d’utilizzo degli equidi di cui all’allegato 1 numero 4 lettera f.[^24]
+<sup>1</sup>
 
-<sup>2</sup> I macelli possono modificare online entro 30 giorni dalla macellazione il numero BDTA del richiedente di cui all’allegato 1 numeri 1 lettera e numero 7, 2 lettera e numero 7 nonché 4 lettera j numero 5.
+Le persone soggette all’obbligo di notifica e i terzi incaricati possono modificare o cancellare online i dati che hanno trasmesso o chiedere telefonicamente o per scritto a Identitas AG una modifica o una cancellazione, fatta eccezione per:
 
-<sup>3</sup> Le persone soggette all’obbligo di notifica e le persone incaricate possono chiedere telefonicamente o per scritto a Identitas AG la rettifica dei dati che hanno trasmesso*.*[^25]
+- a. il cambiamento dello scopo d’utilizzo degli equidi da animale da compagnia ad animale da reddito ai sensi dell’allegato 1 numero 4 lettera f;
+- b. la cancellazione dei dati registrati alla nascita di un equide ai sensi dell’allegato 1 numero 4 lettera a.
 
-<sup>4</sup> Terze persone possono chiedere una rettifica a Identitas AG solo per dati sull’uscita di un animale secondo l’allegato 1 numero 1 lettera d nonché numero 2 lettera d. A tal fine devono presentare i certificati d’accompagnamento di cui all’articolo 12 OFE[^26].[^27]
+<sup>2</sup> Terze persone possono chiedere una modifica o una cancellazione a Identitas AG solo per dati sull’entrata o sull’uscita di un animale secondo l’allegato 1 numero 1 lettere c e d nonché numero 2 lettere c e d. A tal fine devono presentare i certificati d’accompagnamento di cui all’articolo 12 OFE[^34].
 
-<sup>5</sup> I servizi cantonali competenti per l’esecuzione della legislazione in materia di epizoozie possono chiedere telefonicamente o per scritto a Identitas AG una rettifica dei dati di cui all’allegato 1.[^28]
+<sup>3</sup> I servizi cantonali competenti per l’esecuzione della legislazione in materia di epizoozie possono chiedere telefonicamente o per scritto a Identitas AG una modifica o una cancellazione dei dati di cui all’allegato 1.
 
 ###### Art. 26 Aggiornamento dello stato della storia dell’animale per gli animali a unghia fessa
 
@@ -304,7 +310,7 @@ Dopo ogni notifica relativa a un animale della specie bovina, a un bufalo o a un
 
 ###### Art. 27 Assegnazione dell’UELN, attestato di registrazione e trasmissione dei dati nel settore degli equidi
 
-<sup>1</sup> Identitas AG assegna l’UELN a ogni equide in base alla notifica di nascita. Le deroghe per le organizzazioni riconosciute all’estero sono disciplinate nell’articolo 15*f* OFE[^29].
+<sup>1</sup> Identitas AG assegna l’UELN a ogni equide in base alla notifica di nascita. Le deroghe per le organizzazioni riconosciute all’estero sono disciplinate nell’articolo 15*f* OFE[^35].
 
 <sup>2</sup>
 
@@ -313,23 +319,23 @@ Identitas AG trasmette al proprietario e al detentore di animali, in seguito all
 - a. l’UELN assegnato all’animale;
 - b. i dati registrati di cui all’allegato 1 numero 4 lettera a;
 - c. lʼindicazione dellʼulteriore modo di procedere in riferimento allʼidentificazione (art. 15*a* cpv. 1 OFE) e al rilascio del passaporto (art. 15*c* cpv. 1 OFE);
-- d. una sezione con indicazioni per l’adempimento dell’obbligo di comunicazione in caso di cambiamento del detentore secondo l’articolo 23 OMVet[^30] e per la dichiarazione sanitaria di cui all’articolo 24 dell’ordinanza del 16 dicembre 2016[^31] concernente la macellazione e il controllo delle carni.
+- d. una sezione con indicazioni per l’adempimento dell’obbligo di comunicazione in caso di cambiamento del detentore secondo l’articolo 23 OMVet[^36] e per la dichiarazione sanitaria di cui all’articolo 24 dell’ordinanza del 16 dicembre 2016[^37] concernente la macellazione e il controllo delle carni.
 
 <sup>3</sup>
 
 Identitas AG trasmette all’organizzazione del mondo del lavoro «Mestieri legati al cavallo» i seguenti dati delle aziende detentrici di animali che tengono equidi, ai fini della riscossione della tassa destinata al fondo per la formazione professionale:
 
-- a. il numero BDTA dell’azienda detentrice di animali;
+- a. il numero BDTA o numero RIS[^38] dell’azienda detentrice di animali;
 - b. il nome, l’indirizzo, l’indirizzo e-mail e il numero di telefono del detentore di animali;
 - c. il numero di equidi che si trovano nell’azienda detentrice di animali;
-- d.[^32] il numero di equidi di età superiore a 3 anni che si trovano nell’azienda detentrice di animali;
+- d.[^39] il numero di equidi di età superiore a 3 anni che si trovano nell’azienda detentrice di animali;
 - e. il numero di equidi per i quali il proprietario non ha notificato un cambiamento dell’azienda detentrice di animali.
 
 ###### Art. 28 Rilascio dei passaporti per animali nonché dei passaporti di base per equidi, trasmissione dell’autoadesivo per equidi
 
 <sup>1</sup> Identitas AG rilascia i passaporti per gli animali della specie bovina, nonché i bufali e i bisonti, destinati all’esportazione.
 
-<sup>2</sup> Rilascia i passaporti di base per equidi e, su richiesta, li mette a disposizione dei servizi preposti al rilascio di passaporti di cui all’articolo 15*d*<sup>bis</sup> capoverso 2 OFE[^33].
+<sup>2</sup> Rilascia i passaporti di base per equidi e, su richiesta, li mette a disposizione dei servizi preposti al rilascio di passaporti di cui all’articolo 15*d*<sup>bis</sup> capoverso 2 OFE[^40].
 
 <sup>3</sup> In caso di cambiamento dello scopo d’utilizzo di un equide da animale da reddito ad animale da compagnia, trasmette al proprietario il corrispondente autoadesivo da incollare sul passaporto.
 
@@ -337,20 +343,20 @@ Identitas AG trasmette all’organizzazione del mondo del lavoro «Mestieri lega
 
 ###### Art. 29 Garanzia della possibilità di presentare domande
 
-Identitas AG garantisce che le domande per l’ottenimento di quote del contingente secondo l’articolo 24*b* OBM[^34] possano essere presentate tramite la BDTA.
+Identitas AG garantisce che le domande per l’ottenimento di quote del contingente secondo l’articolo 24*b* OBM[^41] possano essere presentate tramite la BDTA.
 
 ###### Art. 30 Accertamento dei dati per l’attribuzione di quote del contingente
 
 Per ciascun periodo di calcolo, per ogni richiedente, Identitas AG accerta i seguenti dati e li trasmette all’UFAG entro il 7 settembre precedente l’inizio del periodo di contingentamento:
 
-- a. il numero degli animali delle specie bovina, ovina, caprina ed equina macellati secondo l’articolo 24*a* OBM[^35];
-- b. i numeri dei permessi generali d’importazione di eventuali aventi diritto a quote di contingente secondo l’articolo 14 capoversi 1 e 2 dell’ordinanza del 26 ottobre 2011[^36] sulle importazioni agricole.
+- a. il numero degli animali delle specie bovina, ovina, caprina ed equina macellati secondo l’articolo 24*a* OBM[^42];
+- b. i numeri dei permessi generali d’importazione di eventuali aventi diritto a quote di contingente secondo l’articolo 14 capoversi 1 e 2 dell’ordinanza del 26 ottobre 2011[^43] sulle importazioni agricole.
 
 ## Sezione 4: Risultati della classificazione neutrale della qualità degli animali macellati
 
 ###### Art. 31
 
-<sup>1</sup> Identitas AG elabora i risultati della classificazione neutrale della qualità secondo l’articolo 3 capoverso 3 OBM[^37].
+<sup>1</sup> Identitas AG elabora i risultati della classificazione neutrale della qualità secondo l’articolo 3 capoverso 3 OBM[^44].
 
 <sup>2</sup> Fornisce all’organizzazione incaricata di svolgere la classificazione neutrale della qualità secondo l’articolo 3 OBM i risultati di questa classificazione della qualità.
 
@@ -362,7 +368,7 @@ Identitas AG pubblica in forma anonima analisi dei dati raccolti. I dati sono pr
 
 ## Sezione 6: Diritti di accesso e interfacce con altri sistemi d’informazione
 
-###### Art. 33[^38] Accesso ai propri dati
+###### Art. 33[^45] Accesso ai propri dati
 
 Chiunque può consultare e utilizzare i seguenti dati che lo concernono:
 
@@ -381,7 +387,7 @@ L’UFAG, l’USAV, l’Ufficio federale di statistica, l’Ufficio federale per
 
 Le organizzazioni di allevamento, di produttori e di produzione con label nonché i servizi di sanità animale possono consultare e utilizzare i seguenti dati concernenti i loro affiliati:
 
-- a. numero BDTA, ubicazione e coordinate geografiche delle aziende detentrici di animali, numero del Comune nonché tipo di azienda detentrice di animali secondo l’articolo 6 lettera o OFE[^39];
+- a.[^46] numero BDTA o numero RIS, ubicazione e coordinate geografiche delle aziende detentrici di animali, numero del Comune nonché tipo di azienda detentrice di animali secondo l’articolo 6 lettera o OFE[^47];
 - b. elenco dei numeri d’identificazione degli animali che sono tenuti o sono stati tenuti in un’azienda detentrice di animali;
 - c. nome, indirizzo e numero cantonale d’identificazione dei detentori di animali;
 - d. numeri d’identificazione sulle marche auricolari fornite da Identitas AG agli affiliati dell’organizzazione interessata;
@@ -398,11 +404,11 @@ Le organizzazioni di allevamento, di produttori e di produzione con label nonch�
 I detentori di animali possono consultare e utilizzare i seguenti dati:
 
 - a. dati concernenti la propria azienda detentrice di animali;
-- b.[^40] elenco dei numeri d’identificazione degli animali che sono tenuti o sono stati tenuti nella propria azienda detentrice di animali.
+- b.[^48] elenco dei numeri d’identificazione degli animali che sono tenuti o sono stati tenuti nella propria azienda detentrice di animali.
 
 <sup>2</sup>
 
-I detentori di animali che hanno tenuto un animale nonché un eventuale beneficiario di cessione ai sensi dell’articolo 24 capoverso 3 OBM[^41] possono consultare e utilizzare i seguenti dati:
+I detentori di animali che hanno tenuto un animale nonché un eventuale beneficiario di cessione ai sensi dell’articolo 24 capoverso 3 OBM[^49] possono consultare e utilizzare i seguenti dati:
 
 - a. risultati della classificazione neutrale della qualità ai sensi dell’articolo 3 capoverso 1 OBM;
 - b. indice del rosso nel colore della carne di vitello (valore L*);
@@ -416,15 +422,15 @@ I proprietari di equidi possono consultare e utilizzare i dati concernenti gli e
 
 I terzi incaricati di cui all’articolo 23 possono consultare e utilizzare gli stessi dati della BDTA come le persone da cui sono state incaricate.
 
-###### Art. 38a[^42]
+###### Art. 38a[^50]
 
-###### Art. 38b[^43] Accesso mediante il numero BDTA, il numero d’identificazione o il numero di microchip
+###### Art. 38b[^51] Accesso mediante il numero BDTA, il numero RIS, il numero d’identificazione o il numero di microchip[^52]
 
 <sup>1</sup>
 
-Chi dispone del numero BDTA di un’azienda detentrice di animali può consultare e utilizzare senza il consenso della persona interessata i seguenti dati concernenti tale azienda detentrice di animali:
+Chi dispone del numero BDTA o numero RIS di un’azienda detentrice di animali può consultare e utilizzare senza il consenso della persona interessata i seguenti dati concernenti tale azienda detentrice di animali:
 
-- a. per le aziende agricole detentrici di animali di cui all’articolo 11 dell’ordinanza del 7 dicembre 1998[^44] sulla terminologia agricola (OTerm): l’appartenenza territoriale;
+- a. per le aziende agricole detentrici di animali di cui all’articolo 11 dell’ordinanza del 7 dicembre 1998[^53] sulla terminologia agricola (OTerm): l’appartenenza territoriale;
 - b. per le aziende detentrici di animali della specie bovina, di bufali o di bisonti: lo stato BVD;
 - c. per le aziende detentrici di animali della specie ovina: lo stato riguardo alla zoppina.
 
@@ -436,11 +442,11 @@ Chi dispone del numero d’identificazione o del numero di microchip di un anima
 - b. informazioni dettagliate relative all’animale;
 - c. per gli animali della specie bovina, i bufali e i bisonti: lo stato BVD, lo stato della storia dell’animale e la data di nascita;
 - d. per gli animali delle specie ovina e caprina: lo stato della storia dell’animale e la data di nascita;
-- e. per gli equidi: lo scopo d’utilizzo giusta l’articolo 15 OMVet[^45].
+- e.[^54] per gli equidi: la data di nascita e lo scopo d’utilizzo giusta l’articolo 15 OMVet[^55].
 
-<sup>3</sup> Le persone che intendono consultare e utilizzare i dati acquisiscono personalmente i numeri BDTA delle aziende detentrici di animali nonché i numeri d’identificazione e i numeri di microchip degli animali.
+<sup>3</sup> Le persone che intendono consultare e utilizzare i dati acquisiscono personalmente i numeri BDTA o i numeri RIS delle aziende detentrici di animali nonché i numeri d’identificazione e i numeri di microchip degli animali.[^56]
 
-###### Art. 39[^46] Accesso su richiesta a fini zootecnici o di ricerca scientifica
+###### Art. 39[^57] Accesso su richiesta a fini zootecnici o di ricerca scientifica
 
 <sup>1</sup> Su richiesta senza consenso degli interessati, Identitas AG può autorizzare terzi a consultare e utilizzare tutti i dati della BDTA a fini zootecnici o di ricerca scientifica. Decide d’intesa con l’UFAG.
 
@@ -457,7 +463,7 @@ Chi dispone del numero d’identificazione o del numero di microchip di un anima
 I seguenti sistemi d’informazione possono acquisire i dati dalla BDTA tramite interfacce:
 
 - a. ASAN;
-- b.[^47] sistema d’informazione per i risultati di controlli e analisi ai sensi <br> dell’O-SIFA[^48];
+- b.[^58] sistema d’informazione per i risultati di controlli e analisi ai sensi <br> dell’O-SIFA[^59];
 - c. sistema d’informazione sugli antibiotici nella medicina veterinaria;
 - d. sistema d’informazione per i dati concernenti i controlli;
 - e. sistema di valutazione e di analisi della sicurezza alimentare e della salute pubblica veterinaria;
@@ -465,7 +471,7 @@ I seguenti sistemi d’informazione possono acquisire i dati dalla BDTA tramite 
 - g. eTransit;
 - h. Fleko;
 - i. RiBeS;
-- j.[^49] sistema d’informazione e documentazione sui grandi predatori (GRIDS).
+- j.[^60] sistema d’informazione e documentazione sui grandi predatori (GRIDS).
 
 # Capitolo 4: Calcolatore di UBG
 
@@ -473,7 +479,7 @@ I seguenti sistemi d’informazione possono acquisire i dati dalla BDTA tramite 
 
 <sup>1</sup> Il calcolatore di UBG consente di calcolare gli effettivi di animali in unità di bestiame grosso (UBG) a partire dai dati della BDTA.
 
-<sup>2</sup> Contiene i dati concernenti le aziende detentrici di animali nonché i dati calcolati di cui agli articoli 42–44.
+<sup>2</sup> Contiene i dati concernenti le aziende detentrici di animali nonché i dati calcolati di cui agli articoli 42–43*a*.[^61]
 
 ###### Art. 42 Dati di altri sistemi d’informazione
 
@@ -482,15 +488,15 @@ Il calcolatore di UBG può acquisire i seguenti dati da altri sistemi d’inform
 - a. dalla BDTA: i dati concernenti le aziende detentrici di animali, i detentori di animali e gli animali;
 - b. dal sistema IAM: i dati concernenti gli utenti del calcolatore di UBG.
 
-###### Art. 43 Calcolo dei valori UBG per animali della specie bovina, bufali, bisonti ed equidi
+###### Art. 43 Calcolo dei valori UBG per animali della specie bovina, bufali, bisonti, animali delle specie ovina e caprina nonché equidi[^62]
 
 <sup>1</sup>
 
-Per gli animali della specie bovina, i bufali, i bisonti e gli equidi Identitas AG calcola annualmente per categoria di animali e azienda detentrice di animali i dati di cui agli articoli 36 e 37 dell’ordinanza del 23 ottobre 2013[^50] sui pagamenti diretti (OPD):
+Per gli animali della specie bovina, i bufali, i bisonti, gli animali delle specie ovina e caprina nonché gli equidi Identitas AG calcola annualmente per categoria di animali e azienda detentrice di animali i dati di cui agli articoli 36 e 37 dell’ordinanza del 23 ottobre 2013[^63] sui pagamenti diretti (OPD):
 
-- a. per le aziende gestite durante tutto l’anno secondo l’articolo 6 OTerm[^51]: l’effettivo di animali determinante e l’effettivo al 1° gennaio, con un elenco di tutti i singoli animali;
+- a. per le aziende gestite durante tutto l’anno secondo l’articolo 6 OTerm[^64]: l’effettivo di animali determinante e l’effettivo al 1° gennaio, con un elenco di tutti i singoli animali;
 - b. per le aziende con pascoli comunitari e le aziende d’estivazione secondo gli articoli 8 e 9 OTerm, senza bisonti: l’effettivo di animali determinante e l’effettivo al 25 luglio, con un elenco di tutti i singoli animali;
-- c. l’evoluzione dell’effettivo durante i periodi di calcolo di cui all’articolo 36 OPD in aziende gestite durante tutto l’anno, aziende con pascoli comunitari e aziende d’estivazione.
+- c. l’evoluzione dell’effettivo durante i periodi di calcolo di cui all’articolo 36 OPD in aziende gestite durante tutto l’anno, aziende con pascoli comunitari e aziende d’estivazione.[^65]
 
 <sup>2</sup> Identitas AG salva i dati di cui al capoverso 1 nel calcolatore di UBG.
 
@@ -498,61 +504,39 @@ Per gli animali della specie bovina, i bufali, i bisonti e gli equidi Identitas 
 
 <sup>4</sup> L’UFAG disciplina il calcolo dei dati e la forma in cui vanno messi a disposizione.
 
-###### Art. 43a[^52] Calcolo del numero di vacche macellate e dei rispettivi parti
+###### Art. 43a[^66] Calcolo del numero di vacche macellate e dei rispettivi parti
 
-<sup>1</sup> Identitas AG calcola annualmente il numero di vacche da latte macellate e dei rispettivi parti nonché il numero delle altre vacche macellate e dei rispettivi parti ai sensi degli articoli 36 capoverso 1<sup>bis</sup> e 37 capoversi 7 e 8 OPD[^53].
+<sup>1</sup> Identitas AG calcola annualmente il numero di vacche da latte macellate e dei rispettivi parti nonché il numero delle altre vacche macellate e dei rispettivi parti ai sensi degli articoli 36 capoverso 1<sup>bis</sup> e 37 capoversi 7 e 8 OPD[^67].
 
 <sup>2</sup> Salva i dati di cui al capoverso 1 nel calcolatore di UBG.
 
 <sup>3</sup> Li mette a disposizione dei servizi cantonali competenti, dell’UFAG e dell’Ufficio federale di statistica.
 
-###### Art. 44[^54] Calcolo dei valori UBG per animali delle specie ovina e caprina
+###### Art. 44[^68]
 
-<sup>1</sup>
+###### Art. 45[^69] Allestimento dell’elenco di UBG per animali della specie bovina, bufali, bisonti, animali delle specie ovina e caprina nonché equidi
 
-Per gli animali delle specie ovina e caprina Identitas AG calcola annualmente per categoria di animali e azienda detentrice di animali i dati di cui agli articoli 36 e 37 OPD[^55]:
-
-- a. per le aziende gestite durante tutto l’anno secondo l’articolo 6 OTerm[^56]: l’effettivo di animali determinante e l’effettivo al 1° gennaio, con un elenco di tutti i singoli animali;
-- b. per le aziende con pascoli comunitari e le aziende d’estivazione secondo gli articoli 8 e 9 OTerm: l’effettivo di animali determinante e l’effettivo al 25 luglio, con un elenco di tutti i singoli animali;
-- c. l’evoluzione dell’effettivo durante i periodi di calcolo di cui all’articolo 36 OPD in aziende gestite durante tutto l’anno, aziende con pascoli comunitari e aziende d’estivazione.
-
-<sup>2</sup> Identitas AG effettua un calcolo unico dei dati per gli anni di riferimento di cui all’articolo 41 capoverso 3<sup>bis</sup> OPD.
-
-<sup>3</sup> Salva i dati di cui al capoverso 1 nel calcolatore di UBG.
-
-<sup>4</sup> Li mette a disposizione dei servizi cantonali competenti, dell’UFAG e dell’Ufficio federale di statistica.
-
-<sup>5</sup> L’UFAG disciplina il calcolo dei dati e la forma in cui vanno messi a disposizione.
-
-###### Art. 45 Allestimento dell’elenco di UBG per animali della specie bovina, bufali, bisonti ed equidi
-
-Entro 15 giorni dalla scadenza dei periodi di calcolo di cui all’articolo 36 OPD[^57], Identitas AG mette a disposizione dei detentori di animali per via elettronica un elenco dei rispettivi animali della specie bovina, dei bufali, dei bisonti e degli equidi. Tale elenco contiene:
+Entro 15 giorni dalla scadenza dei periodi di calcolo di cui all’articolo 36 OPD[^70], Identitas AG mette a disposizione dei detentori di animali per via elettronica un elenco dei rispettivi animali della specie bovina, dei bufali, dei bisonti, degli animali delle specie ovina e caprina nonché degli equidi. Tale elenco contiene:
 
 - a. i dati di cui all’articolo 43 capoverso 1;
 - b. per gli animali della specie bovina, i bufali e i bisonti: i dati concernenti il tipo di utilizzazione di cui all’allegato 1 numero 1 lettera h numero 3;
-- c. per gli equidi: i dati concernenti lo scopo d’utilizzo di cui all’articolo 15 OMVet[^58].
+- c. per gli animali delle specie ovina e caprina: i dati concernenti il tipo di utilizzazione di cui all’allegato 1 numero 2 lettera h numero 3;
+- d. per gli equidi: i dati concernenti lo scopo d’utilizzo di cui all’articolo 15 OMVet[^71].
 
-###### Art. 45a[^59] Allestimento dell’elenco delle vacche macellate e dei rispettivi parti
+###### Art. 45a[^72] Allestimento dell’elenco delle vacche macellate e dei rispettivi parti
 
-Entro 15 giorni dalla scadenza dei periodi di calcolo di cui all’articolo 36 OPD[^60], Identitas AG mette a disposizione dei detentori di animali per via elettronica un elenco con i dati di cui all’articolo 43*a*.
+Entro 15 giorni dalla scadenza dei periodi di calcolo di cui all’articolo 36 OPD[^73], Identitas AG mette a disposizione dei detentori di animali per via elettronica un elenco con i dati di cui all’articolo 43*a*.
 
-###### Art. 46[^61] Allestimento dell’elenco di UBG per animali delle specie ovina e caprina
+###### Art. 46[^74]
 
-Entro 15 giorni dalla scadenza dei periodi di calcolo di cui all’articolo 36 OPD[^62], Identitas AG mette a disposizione dei detentori di animali per via elettronica un elenco dei rispettivi animali delle specie ovina e caprina. Tale elenco contiene i dati di cui all’articolo 44 capoverso 1 e i dati concernenti il tipo di utilizzazione di cui all’allegato 1 numero 2 lettera h numero 3.
-
-###### Art. 47 Messa a disposizione di uno strumento di calcolo per animali della specie bovina, bufali, bisonti ed equidi
-
-Identitas AG mette a disposizione dei detentori di animali, nonché dei servizi ufficiali e di aziende, organizzazioni e organi di controllo coinvolti di cui all’articolo 34 uno strumento con cui, per un periodo a loro scelta di un anno al massimo, possono calcolare:
-
-- a. l’effettivo di animali della specie bovina, di bufali, di bisonti e di equidi per categoria di animali in unità di bestiame grosso;
-- b. per l’alpeggio e l’estivazione: l’effettivo di animali della specie bovina, di bufali e di equidi per categoria di animali in carichi normali.
-
-###### Art. 48[^63] Messa a disposizione di uno strumento di calcolo per animali delle specie ovina e caprina
+###### Art. 47[^75] Messa a disposizione di uno strumento di calcolo per animali della specie bovina, bufali, bisonti, animali delle specie ovina e caprina nonché equidi
 
 Identitas AG mette a disposizione dei detentori di animali, nonché dei servizi ufficiali e di aziende, organizzazioni e organi di controllo coinvolti di cui all’articolo 34 uno strumento con cui, per un periodo a loro scelta di un anno al massimo, possono calcolare:
 
-- a. l’effettivo di animali delle specie ovina e caprina per categoria di animali in unità di bestiame grosso;
-- b. per l’alpeggio e l’estivazione: l’effettivo di animali delle specie ovina e caprina per categoria di animali in carichi normali.
+- a. l’effettivo di animali della specie bovina, di bufali, di bisonti, di animali delle specie ovina e caprina nonché di equidi per categoria di animali in unità di bestiame grosso;
+- b. per l’alpeggio e l’estivazione: l’effettivo di animali della specie bovina, di bufali, di animali delle specie ovina e caprina nonché di equidi per categoria di animali in carichi normali.
+
+###### Art. 48[^76]
 
 ###### Art. 49 Diritti di accesso e interfacce con altri sistemi
 
@@ -566,9 +550,9 @@ Identitas AG mette a disposizione dei detentori di animali, nonché dei servizi 
 
 ###### Art. 50 Scopo e contenuto di eTransit
 
-<sup>1</sup> eTransit è un sistema d’informazione per il rilascio e l’elaborazione di certificati d’accompagnamento elettronici per animali ad unghia fessa di cui all’articolo 12 OFE[^64].
+<sup>1</sup> eTransit è un sistema d’informazione per il rilascio e l’elaborazione di certificati d’accompagnamento elettronici per animali ad unghia fessa di cui all’articolo 12 OFE[^77].
 
-<sup>2</sup> Contiene i dati di cui all’articolo 12 capoverso 2 OFE e l’articolo 152 capoverso 1 lettera e dell’ordinanza del 23 aprile 2008[^65] sulla protezione degli animali.
+<sup>2</sup> Contiene i dati di cui all’articolo 12 capoverso 2 OFE e l’articolo 152 capoverso 1 lettera e dell’ordinanza del 23 aprile 2008[^78] sulla protezione degli animali.
 
 ###### Art. 51 Assegnazione del numero d’identificazione
 
@@ -591,15 +575,15 @@ eTransit può acquisire i seguenti dati dai sistemi d’informazione indicati qu
 
 <sup>1</sup> I detentori di animali possono rilasciare certificati d’accompagnamento elettronici.
 
-<sup>2</sup> I detentori di animali, i trasportatori e le imprese del commercio di animali possono consultare e utilizzare i certificati d’accompagnamento elettronici; durante la loro durata di validità secondo l’articolo 12*a* OFE[^66] possono completarli.
+<sup>2</sup> I detentori di animali, i trasportatori e le imprese del commercio di animali possono consultare e utilizzare i certificati d’accompagnamento elettronici; durante la loro durata di validità secondo l’articolo 12*a* OFE[^79] possono completarli.
 
-<sup>3</sup> ...[^67]
+<sup>3</sup> ...[^80]
 
 <sup>4</sup> Gli organi di polizia, come pure gli organi di controllo che controllano il trasporto di animali su incarico di terzi, possono chiedere all’UFAG l’accesso a eTransit. Dopo l’approvazione della domanda, possono consultare e utilizzare i certificati d’accompagnamento elettronici.
 
 <sup>5</sup> Il numero d’identificazione di cui all’articolo 51 funge da codice per la consultazione del certificato d’accompagnamento elettronico. L’utente deve procurarsi autonomamente tale codice.
 
-<sup>6</sup> Per svolgere i loro compiti, l’UFAG, l’USAV e i servizi cantonali competenti per l’esecuzione della legislazione in materia di epizoozie, di agricoltura, di protezione degli animali, di derrate alimentari e di agenti terapeutici possono consultare e utilizzare i certificati d’accompagnamento elettronici nonché completarli durante la loro durata di validità secondo l’articolo 12*a* OFE.[^68]
+<sup>6</sup> Per svolgere i loro compiti, l’UFAG, l’USAV e i servizi cantonali competenti per l’esecuzione della legislazione in materia di epizoozie, di agricoltura, di protezione degli animali, di derrate alimentari e di agenti terapeutici possono consultare e utilizzare i certificati d’accompagnamento elettronici nonché completarli durante la loro durata di validità secondo l’articolo 12*a* OFE.[^81]
 
 ###### Art. 55 Interfacce con altri sistemi
 
@@ -609,13 +593,7 @@ eTransit può acquisire i seguenti dati dai sistemi d’informazione indicati qu
 
 # Capitolo 6: Ulteriori compiti di Identitas AG
 
-###### Art. 56 Supporto
-
-<sup>1</sup> Identitas AG fornisce il supporto tecnico per HODUFLU.
-
-<sup>2</sup> Fornisce il supporto per l’accesso degli utenti al portale Internet Agate.
-
-<sup>3</sup> Provvede affinché il supporto per il portale Internet Agate sia compatibile con il supporto tecnico secondo l’articolo 3 capoverso 3.
+###### Art. 56[^82]
 
 ###### Art. 57 Fornitura di marche auricolari
 
@@ -627,11 +605,11 @@ eTransit può acquisire i seguenti dati dai sistemi d’informazione indicati qu
 
 ###### Art. 58 Versamento dei contributi di eliminazione
 
-Identitas AG versa i contributi di eliminazione ai sensi dell’ordinanza del 10 novembre 2004[^69] concernente l’assegnazione di contributi ai costi per l’eliminazione dei sottoprodotti di origine animale.
+Identitas AG versa i contributi di eliminazione ai sensi dell’ordinanza del 10 novembre 2004[^83] concernente l’assegnazione di contributi ai costi per l’eliminazione dei sottoprodotti di origine animale.
 
 ###### Art. 59 Tassa di macellazione
 
-Identitas AG riscuote la tassa di macellazione di cui all’articolo 38*a* OFE[^70] e la versa all’USAV.
+Identitas AG riscuote la tassa di macellazione di cui all’articolo 38*a* OFE[^84] e la versa all’USAV.
 
 ###### Art. 60 Conservazione e archiviazione dei dati
 
@@ -639,7 +617,7 @@ Identitas AG riscuote la tassa di macellazione di cui all’articolo 38*a* OFE[^
 
 <sup>2</sup> Conserva i dati di eTransit relativi ai certificati d’accompagnamento elettronici per 3 anni.
 
-<sup>3</sup> L’archiviazione dei dati è retta dalle disposizioni della legge del 26 giugno 1998[^71] sull’archiviazione.
+<sup>3</sup> L’archiviazione dei dati è retta dalle disposizioni della legge del 26 giugno 1998[^85] sull’archiviazione.
 
 <sup>4</sup> Non appena cessa di svolgere un compito per la Confederazione, Identitas AG consegna i dati all’Archivio federale.
 
@@ -680,7 +658,7 @@ Gli emolumenti di cui all’articolo 45*b* capoverso 3 LFE servono esclusivament
 
 <sup>3</sup> Se nell’allegato 2 non è definita alcuna aliquota, gli emolumenti sono calcolati in base al tempo impiegato. La tariffa oraria ammonta a 75–200 franchi a seconda delle conoscenze specialistiche richieste al personale incaricato.
 
-<sup>4</sup> Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^72] sugli emolumenti.
+<sup>4</sup> Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^86] sugli emolumenti.
 
 ###### Art. 63 Fatturazione e decisione sugli emolumenti
 
@@ -733,7 +711,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 Allegato 1
 
-(art. 11 cpv. 1 lett. e ed f, 16–19, 21, 23 cpv. 1, 25 cpv. 1, 2 e 4, 27 cpv. 2 lett. b, 35 cpv. 1 lett. f e g, 45 lett. b, 46 e 68 cpv. 2)
+(art. 11 cpv. 1 lett. e ed f, 16–19, 21, 23 cpv. 1, 25 cpv. 1, 2 e 4, <br>27 cpv. 2 lett. b, 35 cpv. 1 lett. f e g, 45 lett. b e c nonché 68 cpv. 2)
 
 # Dati da trasmettere alla BDTA
 
@@ -743,7 +721,7 @@ Per gli animali della specie bovina, i bufali e i bisonti devono essere trasmess
 
 - a.
   alla nascita di un animale:
-  - 1. numero BDTA dell’azienda detentrice di animali,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
   - 2. numero d’identificazione dell’animale, nonché della madre e, se disponibile, del padre,
   - 3. data di nascita dell’animale,
   - 4. razza, colore e sesso dell’animale,
@@ -752,7 +730,7 @@ Per gli animali della specie bovina, i bufali e i bisonti devono essere trasmess
 - b.
   all’importazione di un animale:
   - 1. Paese di provenienza e numero d’identificazione dell’animale nel Paese di provenienza,
-  - 2. numero BDTA dell’azienda detentrice di animali,
+  - 2. numero BDTA o numero RIS dell’azienda detentrice di animali,
   - 3. numero d’identificazione dell’animale,
   - 4. data di nascita dell’animale,
   - 5. razza, colore e sesso dell’animale,
@@ -764,8 +742,8 @@ Per gli animali della specie bovina, i bufali e i bisonti devono essere trasmess
   - 8. data della notifica;
 - c.
   all’entrata di un animale da un’altra azienda detentrice di animali all’interno del Paese:
-  - 1. numero BDTA dell’azienda detentrice di animali,
-  - 2. numero BDTA dell’azienda detentrice di animali di provenienza,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
+  - 2. numero BDTA o numero RIS dell’azienda detentrice di animali di provenienza,
   - 3. numero d’identificazione dell’animale,
   - 4.
     per una madre, il tipo di utilizzazione:
@@ -775,36 +753,36 @@ Per gli animali della specie bovina, i bufali e i bisonti devono essere trasmess
   - 6. data della notifica;
 - d.
   all’uscita di un animale:
-  - 1. numero BDTA dell’azienda detentrice di animali,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
   - 2. numero d’identificazione dell’animale,
   - 3. data d’uscita,
   - 4. tipo d’uscita,
   - 5. data della notifica;
 - e.
   alla macellazione di un animale:
-  - 1. numero BDTA dell’azienda detentrice di animali,
-  - 2 numero BDTA dell’azienda detentrice di animali di provenienza,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
+  - 2 numero BDTA o numero RIS dell’azienda detentrice di animali di provenienza,
   - 3. numero d’identificazione dell’animale,
   - 4. data di macellazione,
   - 5. data della notifica;
-  - 6. risultato della classificazione neutrale della qualità ai sensi dell’articolo 3 capoverso 1 OBM[^73], se rilevato,
-  - 7. numero BDTA del richiedente, se si intende far valere la macellazione nell’ambito di una domanda per l’ottenimento di quote del contingente di cui all’articolo 24*b* OBM;
+  - 6. risultato della classificazione neutrale della qualità ai sensi dell’articolo 3 capoverso 1 OBM[^87], se rilevato,
+  - 7. numero BDTA o numero RIS del richiedente, se si intende far valere la macellazione nell’ambito di una domanda per l’ottenimento di quote del contingente di cui all’articolo 24*b* OBM;
 - f.
   alla morte di un animale:
-  - 1. numero BDTA dell’azienda detentrice di animali,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
   - 2. numero d’identificazione dell’animale,
   - 3. data di morte,
   - 4. data della notifica;
 - g.
   all’esportazione di un animale:
-  - 1. numero BDTA dell’azienda detentrice di animali,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
   - 2. numero d’identificazione dell’animale,
   - 3. Paese di destinazione,
   - 4. data d’esportazione,
   - 5. data della notifica;
 - h.
   al cambiamento del tipo di utilizzazione di una madre:
-  - 1. numero BDTA dell’azienda detentrice di animali,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
   - 2. numero d’identificazione della madre,
   - 3.
     il tipo di utilizzazione della madre:
@@ -819,7 +797,7 @@ Per gli animali delle specie ovina e caprina devono essere trasmessi i seguenti 
 
 - a.
   alla nascita di un animale:
-  - 1. numero BDTA dell’azienda detentrice di animali,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
   - 2. numero d’identificazione dell’animale, nonché della madre e, se disponibile, del padre,
   - 3. data di nascita dell’animale,
   - 4. razza e sesso dell’animale nonché colore per animali della specie ovina,
@@ -828,7 +806,7 @@ Per gli animali delle specie ovina e caprina devono essere trasmessi i seguenti 
 - b.
   all’importazione di un animale:
   - 1. Paese di provenienza e numero d’identificazione dell’animale nel Paese di provenienza,
-  - 2. numero BDTA dell’azienda detentrice di animali,
+  - 2. numero BDTA o numero RIS dell’azienda detentrice di animali,
   - 3. numero d’identificazione dell’animale,
   - 4. data di nascita dell’animale,
   - 5. razza e sesso dell’animale nonché colore per animali della specie ovina,
@@ -840,8 +818,8 @@ Per gli animali delle specie ovina e caprina devono essere trasmessi i seguenti 
   - 8. data della notifica;
 - c.
   all’entrata di un animale da un’altra azienda detentrice di animali all’interno del Paese:
-  - 1. numero BDTA dell’azienda detentrice di animali,
-  - 2. numero BDTA dell’azienda detentrice di animali di provenienza,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
+  - 2. numero BDTA o numero RIS dell’azienda detentrice di animali di provenienza,
   - 3. numero d’identificazione dell’animale,
   - 4.
     per una madre, il tipo di utilizzazione:
@@ -851,15 +829,15 @@ Per gli animali delle specie ovina e caprina devono essere trasmessi i seguenti 
   - 6. data della notifica;
 - d.
   all’uscita di un animale:
-  - 1. numero BDTA dell’azienda detentrice di animali,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
   - 2. numero d’identificazione dell’animale,
   - 3. data d’uscita,
   - 4. tipo d’uscita,
   - 5. data della notifica;
 - e.
   alla macellazione di un animale:
-  - 1. numero BDTA dell’azienda detentrice di animali,
-  - 2. numero BDTA dell’azienda detentrice di animali di provenienza,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
+  - 2. numero BDTA o numero RIS dell’azienda detentrice di animali di provenienza,
   - 3. numero d’identificazione dell’animale,
   - 4. data di macellazione,
   - 5. data della notifica,
@@ -867,20 +845,20 @@ Per gli animali delle specie ovina e caprina devono essere trasmessi i seguenti 
   - 7. numero BDTA del richiedente, se si intende far valere la macellazione nell’ambito di una domanda per l’ottenimento di quote del contingente di cui all’articolo 24*b* OBM;
 - f.
   alla morte di un animale:
-  - 1. numero BDTA dell’azienda detentrice di animali,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
   - 2. numero d’identificazione dell’animale,
   - 3. data di morte,
   - 4. data della notifica;
 - g.
   all’esportazione di un animale:
-  - 1. numero BDTA dell’azienda detentrice di animali,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
   - 2. numero d’identificazione dell’animale,
   - 3. Paese di destinazione,
   - 4. data d’esportazione,
   - 5. data della notifica;
 - h.
   al cambiamento del tipo di utilizzazione di una madre:
-  - 1. numero BDTA dell’azienda detentrice di animali,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
   - 2. numero d’identificazione della madre,
   - 3.
     il tipo di utilizzazione della madre:
@@ -896,14 +874,14 @@ Per gli animali della specie suina devono essere trasmessi i seguenti dati:
 - a.
   all’importazione di animali:
   - 1. Paese di provenienza e numero d’identificazione dell’azienda detentrice di animali nel Paese di provenienza,
-  - 2. numero BDTA dell’azienda detentrice di animali,
+  - 2. numero BDTA o numero RIS dell’azienda detentrice di animali,
   - 3. numero di animali,
   - 4. data d’importazione,
   - 5. data della notifica;
 - b.
   all’entrata di animali da un’altra azienda detentrice di animali all’interno del Paese:
-  - 1. numero BDTA dell’azienda detentrice di animali,
-  - 2. numero BDTA dell’azienda detentrice di animali di provenienza,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
+  - 2. numero BDTA o numero RIS dell’azienda detentrice di animali di provenienza,
   - 3. numero di animali,
   - 4. data d’entrata,
   - 5.
@@ -917,15 +895,15 @@ Per gli animali della specie suina devono essere trasmessi i seguenti dati:
   - 6. data della notifica;
 - c.
   alla macellazione di animali:
-  - 1. numero BDTA dell’azienda detentrice di animali,
-  - 2. numero BDTA dell’azienda detentrice di animali di provenienza,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
+  - 2. numero BDTA o numero RIS dell’azienda detentrice di animali di provenienza,
   - 3. numero di animali,
   - 4. data di macellazione,
   - 5. data della notifica,
   - 6. risultato della classificazione neutrale della qualità ai sensi dell’articolo 3 capoverso 1 OBM, se rilevato;
 - d.
   all’esportazione di animali:
-  - 1. numero BDTA dell’azienda detentrice di animali,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
   - 2. numero di animali,
   - 3. Paese di destinazione,
   - 4. data d’esportazione,
@@ -937,7 +915,7 @@ Per gli equidi devono essere trasmessi i seguenti dati:
 
 - a.
   alla nascita di un animale:
-  - 1. numero BDTA dell’azienda detentrice di animali,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
   - 2. nome dell’animale,
   - 3. se disponibile, UELN della madre,
   - 4. in caso di trasferimento embrionale: UELN della madre genetica,
@@ -960,14 +938,14 @@ Per gli equidi devono essere trasmessi i seguenti dati:
   all’importazione di un animale:
   - 1. Paese di provenienza dell’animale,
   - 2. UELN dell’animale, se disponibile, conformemente al passaporto per equide,
-  - 3. numero BDTA dell’azienda detentrice di animali,
+  - 3. numero BDTA o numero RIS dell’azienda detentrice di animali,
   - 4. nome dell’animale conformemente al passaporto per equide,
   - 5. data di nascita dell’animale,
   - 6. razza, colore e sesso dell’animale conformemente al passaporto per equide,
   - 7. eventuale castrazione conformemente al passaporto per equide,
   - 8. data d’importazione,
   - 9.
-    scopo d’utilizzo di cui all’articolo 15 OMVet[^74]:
+    scopo d’utilizzo di cui all’articolo 15 OMVet[^88]:
     - – animale da reddito
     - – animale da compagnia conformemente al passaporto per equide,
   - 10.
@@ -983,20 +961,20 @@ Per gli equidi devono essere trasmessi i seguenti dati:
   - 12. data della notifica;
 - c.
   al cambiamento dell’azienda detentrice di animali all’interno del Paese:
-  - 1. numero BDTA della nuova azienda detentrice di animali,
-  - 2. numero BDTA dell’azienda detentrice di animali di provenienza,
+  - 1. numero BDTA o numero RIS della nuova azienda detentrice di animali,
+  - 2. numero BDTA o numero RIS dell’azienda detentrice di animali di provenienza,
   - 3. UELN dell’animale,
   - 4. data del cambiamento dell’azienda detentrice di animali,
   - 5. data della notifica;
 - d.
   alla morte o eutanasia di un animale:
-  - 1. numero BDTA dell’azienda detentrice di animali,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
   - 2. UELN dell’animale,
   - 3. data di morte o dell’eutanasia,
   - 4. data della notifica;
 - e.
   all’esportazione di un animale:
-  - 1. numero BDTA dell’azienda detentrice di animali,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
   - 2. UELN dell’animale,
   - 3. Paese di destinazione,
   - 4. data d’esportazione,
@@ -1027,11 +1005,11 @@ Per gli equidi devono essere trasmessi i seguenti dati:
   - 5. data della notifica;
 - j.
   alla macellazione di un animale:
-  - 1. numero BDTA dell’azienda detentrice di animali,
-  - 2. numero BDTA dell’azienda detentrice di animali di provenienza,
+  - 1. numero BDTA o numero RIS dell’azienda detentrice di animali,
+  - 2. numero BDTA o numero RIS dell’azienda detentrice di animali di provenienza,
   - 3. UELN dell’animale,
   - 4. data di macellazione,
-  - 5. numero BDTA del richiedente, se si intende far valere la macellazione nell’ambito di una domanda per l’ottenimento di quote del contingente di cui all’articolo 24*b* OBM,
+  - 5. numero BDTA o numero RIS del richiedente, se si intende far valere la macellazione nell’ambito di una domanda per l’ottenimento di quote del contingente di cui all’articolo 24*b* OBM,
   - 6. data della notifica;
 - k.
   all’identificazione di un animale:
@@ -1057,7 +1035,7 @@ Per gli equidi devono essere trasmessi i seguenti dati:
 
 Per il pollame da cortile devono essere trasmessi i seguenti dati:
 
-- a. numero BDTA dell’azienda detentrice di animali;
+- a. numero BDTA o numero RIS dell’azienda detentrice di animali;
 - b.
   tipo di utilizzazione:
   - 1. animali da allevamento delle razze ovaiole,
@@ -1084,8 +1062,8 @@ Allegato 2
 | 1.1.2 per animali delle specie ovina e caprina: |  |
 | 1.1.2.1 marca auricolare doppia senza microchip | 1.50 |
 | 1.1.2.2 marca auricolare doppia con microchip | 2. 50 |
-| 1.1.2.3 marca auricolare singola per marchiatura complementare senza microchip | 0.50 |
-| 1.1.2.4 marca auricolare singola per marchiatura complementare con microchip | 1.50 |
+| 1.1.2.3 ... |  |
+| 1.1.2.4 ... |  |
 | 1.1.2.5 marca auricolare doppia per razze di piccola taglia senza microchip | 3.50 |
 | 1.1.2.6 marca auricolare doppia per razze di piccola taglia con microchip | 4.50 |
 | 1.1.3 per animali della specie suina | 0.35 |
@@ -1113,7 +1091,8 @@ Allegato 2
 | 4.4 Equidi:<br>mancata notifica dei dati di cui all’articolo 19 | 15.00 |
 | 5 Consegna di dati |  |
 | Elenco dei numeri d’identificazione degli animali che sono tenuti in un’azienda detentrice di animali: costi forfettari per anno civile, azienda detentrice di animali e specie animale; non vengono fatturati emolumenti se l’importo totale è inferiore a 20 franchi per anno civile: | 3.00 |
-| 6 Registrazione di nuove organizzazioni Registrazione di una nuova organizzazione di allevamento, di produttori o di produzione con label oppure di un servizio di sanità animale | 250.00 |
+| 6 Registrazione di nuove organizzazioni |  |
+| Registrazione di una nuova organizzazione di allevamento, di produttori o di produzione con label oppure di un servizio di sanità animale | 250.00 |
 | 7 Emolumenti per solleciti |  |
 | 7.1 Sollecito per ogni mancato pagamento | 30.00 |
 | 7.2 Sollecito per coordinate postali o bancarie non valide | 20.00 |
@@ -1128,14 +1107,14 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza BDTA del 26 ottobre 2011[^75];
-- 2. l’ordinanza del 28 ottobre 2015[^76] sugli emolumenti per il traffico di animali.
+- 1. l’ordinanza BDTA del 26 ottobre 2011[^89];
+- 2. l’ordinanza del 28 ottobre 2015[^90] sugli emolumenti per il traffico di animali.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^77]
+...[^91]
 
 [^1]: RS 916.40
 [^2]: RS 910.1
@@ -1144,73 +1123,87 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^5]: Nuovo testo giusta l’all. 4 cifra II n. 9 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
 [^6]: RS 916.408
 [^7]: RS 919.117.71
-[^8]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 642).
-[^9]: RS 916.341
-[^10]: RS 812.212.27
-[^11]: RS 919.117.71
-[^12]: RS 916.401
-[^13]: RS 916.408
-[^14]: Nuovo testo giusta l’all. 4 cifra II n. 9 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
-[^15]: RS 916.441.22
-[^16]: RS 812.214.4
-[^17]: Nuovo testo giusta l’all. 4 cifra II n. 9 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
-[^18]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 642).
+[^8]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^9]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 642).
+[^10]: RS 916.341
+[^11]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^12]: Introdotta dalla cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^13]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^14]: RS 916.401
+[^15]: Introdotta dalla cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^16]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^17]: RS 812.212.27
+[^18]: RS 919.117.71
 [^19]: RS 916.401
-[^20]: RS 910.341
-[^21]: RS 916.401
-[^22]: RS 916.401
-[^23]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 642).
-[^24]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 760).
-[^25]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 706).
-[^26]: RS 916.401
-[^27]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 706).
-[^28]: Introdotto dalla cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 760).
+[^20]: RS 916.408
+[^21]: Nuovo testo giusta l’all. 4 cifra II n. 9 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^22]: RS 916.441.22
+[^23]: RS 812.214.4
+[^24]: Nuovo testo giusta l’all. 4 cifra II n. 9 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^25]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 642).
+[^26]: Introdotta dalla cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^27]: RS 916.401
+[^28]: RS 910.341
 [^29]: RS 916.401
-[^30]: RS 812.212.27
-[^31]: RS 817.190
-[^32]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 760).
-[^33]: RS 916.401
-[^34]: RS 916.341
-[^35]: RS 916.341
-[^36]: RS 916.01
-[^37]: RS 916.341
-[^38]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 706).
-[^39]: RS 916.401
-[^40]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 706).
+[^30]: Introdotto dalla cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^31]: RS 916.401
+[^32]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 642).
+[^33]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^34]: RS 916.401
+[^35]: RS 916.401
+[^36]: RS 812.212.27
+[^37]: RS 817.190
+[^38]: Nuova espressione giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167). Di detta mod. è tenuto conto in tutto il presente testo tranne all’art. 15.
+[^39]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 760).
+[^40]: RS 916.401
 [^41]: RS 916.341
-[^42]: Entra in vigore il 1° gen. 2026 (RU 2023 706).
-[^43]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 706).
-[^44]: RS 910.91
-[^45]: RS 812.212.27
-[^46]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 706).
-[^47]: Nuovo testo giusta l’all. 4 cifra II n. 9 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
-[^48]: RS 916.408
-[^49]: Introdotta dall’all. n. 3 dell’O sulla caccia del 13 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 12).
-[^50]: RS 910.13
-[^51]: RS 910.91
-[^52]: Introdotto dall’all. n. 4 dell’O del 13 apr. 2022, in vigore dal 1° gen. 2024 (RU 2022 264).
-[^53]: RS 910.13
-[^54]: In vigore dal 1° gen. 2024 (art. 69 cpv. 2).
-[^55]: RS 910.13
-[^56]: RS 910.91
-[^57]: RS 910.13
-[^58]: RS 812.212.27
-[^59]: Introdotto dall’all. n. 4 dell’O del 13 apr. 2022, in vigore dal 1° gen. 2024 (RU 2022 264).
-[^60]: RS 910.13
-[^61]: In vigore dal 1° gen. 2024 (art. 69 cpv. 2).
-[^62]: RS 910.13
-[^63]: In vigore dal 1° gen. 2024 (art. 69 cpv. 2).
-[^64]: RS 916.401
-[^65]: RS 455.1
-[^66]: RS 916.401
-[^67]: Abrogato dalla cifra I dell’O del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 760).
-[^68]: Introdotto dalla cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 760).
-[^69]: RS 916.407
-[^70]: RS 916.401
-[^71]: RS 152.1
-[^72]: RS 172.041.1
-[^73]: RS 916.341
-[^74]: RS 812.212.27
-[^75]: [RU 2011 5453; 2012 6859 all. n. 1; 2013 1753, 3041 cifra I n. 13, 3999; 2014 1389, 2243 all. n. 2; 2015 4255 all. n. 2, 4573; 2016 3401; 2017 6145; 2018 2085, 4275, 4353 art. 20 n. 2, 4543 all. n. 2; 2019 3673 cifra I; 2020 2441 all. 4 n. 9; 2021 219 all. n. 1]
-[^76]: [RU 2015 4577; 2017 6153; 2018 2091, 4697; 2019 3673 cifra II; 2020 5757]
-[^77]: Le mod. possono essere consultate alla RU 2021 751.
+[^42]: RS 916.341
+[^43]: RS 916.01
+[^44]: RS 916.341
+[^45]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 706).
+[^46]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^47]: RS 916.401
+[^48]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 706).
+[^49]: RS 916.341
+[^50]: Entra in vigore il 1° gen. 2027 (RU 2023 706; 2025 724 cifra III).
+[^51]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 706).
+[^52]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^53]: RS 910.91
+[^54]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^55]: RS 812.212.27
+[^56]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^57]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 706).
+[^58]: Nuovo testo giusta l’all. 4 cifra II n. 9 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^59]: RS 916.408
+[^60]: Introdotta dall’all. n. 3 dell’O sulla caccia del 13 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 12).
+[^61]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^62]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^63]: RS 910.13
+[^64]: RS 910.91
+[^65]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^66]: Introdotto dall’all. n. 4 dell’O del 13 apr. 2022, in vigore dal 1° gen. 2024 (RU 2022 264).
+[^67]: RS 910.13
+[^68]: Abrogato dalla cifra I dell’O del 29 ott. 2025, con effetto dal 1° gen. 2026 (RU 2025 724).
+[^69]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^70]: RS 910.13
+[^71]: RS 812.212.27
+[^72]: Introdotto dall’all. n. 4 dell’O del 13 apr. 2022, in vigore dal 1° gen. 2024 (RU 2022 264).
+[^73]: RS 910.13
+[^74]: Abrogato dalla cifra I dell’O del 29 ott. 2025, con effetto dal 1° gen. 2026 (RU 2025 724).
+[^75]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^76]: Abrogato dalla cifra I dell’O del 29 ott. 2025, con effetto dal 1° gen. 2026 (RU 2025 724).
+[^77]: RS 916.401
+[^78]: RS 455.1
+[^79]: RS 916.401
+[^80]: Abrogato dalla cifra I dell’O del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 760).
+[^81]: Introdotto dalla cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 760).
+[^82]: Abrogato dalla cifra I dell’O del 29 ott. 2025, con effetto dal 1° gen. 2026 (RU 2025 724).
+[^83]: RS 916.407
+[^84]: RS 916.401
+[^85]: RS 152.1
+[^86]: RS 172.041.1
+[^87]: RS 916.341
+[^88]: RS 812.212.27
+[^89]: [RU 2011 5453; 2012 6859 all. n. 1; 2013 1753, 3041 cifra I n. 13, 3999; 2014 1389, 2243 all. n. 2; 2015 4255 all. n. 2, 4573; 2016 3401; 2017 6145; 2018 2085, 4275, 4353 art. 20 n. 2, 4543 all. n. 2; 2019 3673 cifra I; 2020 2441 all. 4 n. 9; 2021 219 all. n. 1]
+[^90]: [RU 2015 4577; 2017 6153; 2018 2091, 4697; 2019 3673 cifra II; 2020 5757]
+[^91]: Le mod. possono essere consultate alla RU 2021 751.
