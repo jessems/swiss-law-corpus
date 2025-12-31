@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/827_857_845"
 title: "Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG)"
 short: "IVG"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20250101-de-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20260101-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Invalidenversicherung
 
 (IVG)[^1]
 
-vom 19. Juni 1959 (Stand am 1. Januar 2025)
+vom 19. Juni 1959 (Stand am 1. Januar 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -512,7 +512,7 @@ Der erstmaligen beruflichen Ausbildung gleichgestellt sind:
 
 <sup>2</sup> Die IV-Stelle veranlasst diese Massnahmen unverzüglich, sobald eine summarische Prüfung ergibt, dass die Voraussetzungen dafür erfüllt sind.
 
-<sup>3</sup> und <sup>4</sup>…[^139]
+<sup>3 und <sup>4</sup></sup> …[^139]
 
 ###### Art. 18a[^140] Arbeitsversuch
 
@@ -985,7 +985,7 @@ Am ersten Tag des Monats, der dem Entscheid der IV-Stelle über den Invalidität
 
 ###### Art. 37 Höhe der Invalidenrenten
 
-<sup>1</sup> Die Invalidenrenten entsprechen den Altersrenten der Alters- und Hinterlassenenversicherung.[^233]
+<sup>1</sup> Die Höhe der Invalidenrenten entspricht der Höhe der Altersrenten der Alters- und Hinterlassenenversicherung.[^233]
 
 <sup>1bis</sup> Sind beide Ehegatten rentenberechtigt, so gilt für die Kürzung der beiden Renten Artikel 35 AHVG[^234] sinngemäss.[^235]
 
@@ -1218,9 +1218,9 @@ Der Bundesrat kann dem BSV Aufgaben der Durchführung übertragen in den Bereich
 - a.[^308] Abgabe von Hilfsmitteln nach Artikel 21<sup>quater</sup>;
 - a<sup>bis</sup>.[^309] …
 - b. wissenschaftliche Auswertungen nach Artikel 68;
-- c. gesamtschweizerische Information über die Versicherungsleistungen nach Artikel 68<sup>ter</sup>;
+- c. gesamtschweizerische Information über die Versicherungsleistungen nach Artikel 68<sup>te</sup><sup>r</sup>;
 - d. Pilotversuche nach Artikel 68<sup>quater</sup>; und
-- e.[^310] Förderung der Invalidenhilfenach den Artikeln 74 und 75.
+- e.[^310] Förderung der Invalidenhilfe nach den Artikeln 74 und 75.
 
 ### A.[^311] Die IV-Stellen
 
@@ -2152,7 +2152,7 @@ Finanzkraft gemäss Verordnung vom 9. November 2005[^506] über die Festsetzung 
 [^230]: SR 831.10
 [^231]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
 [^232]: Aufgehoben durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), mit Wirkung seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^233]: Fassung gemäss Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^233]: Fassung gemäss Ziff. II 1 des BG vom 21. März 2025 (Umsetzung der 13. Altersrente), in Kraft seit 1. Jan. 2026 (AS 2025 704; BBl 2024 2747).
 [^234]: SR 831.10
 [^235]: Eingefügt durch Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
 [^236]: Eingefügt durch Ziff. II des BG vom 30. Juni 1972 (AS 1972 2483; BBl 1971 II 1057). Fassung gemäss Ziff. II 1 des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit 1. Jan. 1980 (AS 1978 391, 1979 1365 Art. 1; BBl 1976 III 1).

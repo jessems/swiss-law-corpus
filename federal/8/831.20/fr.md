@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/827_857_845"
 title: "Loi fédérale du 19 juin 1959 sur l'assurance-invalidité (LAI)"
 short: "LAI"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20250101-fr-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20260101-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’assurance-invalidité
 
 (LAI)[^1]
 
-du 19 juin 1959 (État le 1<sup>er</sup> janvier 2025)
+du 19 juin 1959 (État le 1<sup>er</sup> janvier 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -514,7 +514,7 @@ Sont assimilés à la formation professionnelle initiale:
 
 <sup>2</sup> L’office AI procède à un examen sommaire du cas et met en œuvre ces mesures sans délai si les conditions sont remplies.
 
-<sup>3</sup> et <sup>4</sup> …[^135]
+<sup>3 et <sup>4</sup></sup> …[^135]
 
 ###### Art. 18a[^136] Placement à l’essai
 
@@ -1220,8 +1220,8 @@ Le Conseil fédéral peut déléguer à l’OFAS des tâches d’exécution dans
 - a.[^305] remise des moyens auxiliaires (art. 21<sup>quater</sup>);
 - a<sup>bis</sup>.[^306] …
 - b. études scientifiques (art. 68);
-- c. information à l’échelle nationale sur les prestations de l’assurance (art. 68<sup>ter)</sup>;
-- d. projets pilotes (art. 68<sup>quater)</sup>;
+- c. information à l’échelle nationale sur les prestations de l’assurance (art. 68<sup>ter</sup>);
+- d. projets pilotes (art. 68<sup>quater</sup>);
 - e.[^307] encouragement de l’aide aux invalides (art. 74 et 75).
 
 ### A. Les offices AI[^308]
@@ -1695,7 +1695,7 @@ Pour les personnes qui sont ou qui ont été soumises à la législation sur la 
 
 <sup>1</sup> Les assurés déjà invalides lors de l’entrée en vigueur de la présente loi ont droit, eux aussi, aux prestations. L’invalidité sera réputée survenue au moment de l’entrée en vigueur de la loi.
 
-<sup>2</sup> et <sup>3</sup> …[^476]
+<sup>2 et <sup>3</sup></sup> …[^476]
 
 ###### Art. 86 Entrée en vigueur et exécution
 
@@ -2149,7 +2149,7 @@ Capacité financière au sens de l’ordonnance du 9 novembre 2005 fixant la cap
 [^227]: RS 831.10
 [^228]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 [^229]: Abrogé par le ch. I de la LF du 6 oct. 2006 (5e révision AI), avec effet au 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
-[^230]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
+[^230]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1). La mod. du ch. II 1 de la LF du 21 mars 2025 (Mise en œuvre de la 13e rente de vieillesse), en vigueur depuis le 1er janv. 2026, ne concerne que le texte allemand (RO 2025 704; FF 2024 2747).
 [^231]: RS 831.10
 [^232]: Introduit par l’annexe ch. 3 de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 [^233]: Introduit par le ch. II de la LF du 30 juin 1972 (RO 1972 2537; FF 1971 II 1057). Nouvelle teneur selon le ch. II 1 de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis le 1er janv. 1980 (RO 1978 391, 1979 1365 art. 1er; FF 1976 III 1).
