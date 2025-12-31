@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/456"
 title: "Ordinanza del DFI del 27 maggio 2020 concernente le derrate alimentari geneticamente modificate (ODerrGM)"
 short: "ODerrGM"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2020-456-20250701-it-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2020-456-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente le derrate alimentari geneticamente modificate
 
 (ODerrGM)
 
-del 27 maggio 2020 (Stato 1° luglio 2025)
+del 27 maggio 2020 (Stato 1° gennaio 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -162,17 +162,15 @@ Chiunque utilizza derrate alimentari che sono o contengono OGM deve disporre, pe
 
 L’ordinanza del 23 novembre 2005[^9] concernente le derrate alimentari geneticamente modificate è abrogata.
 
-###### Art. 14 Disposizione transitoria
+###### Art. 14[^10]
 
-Le derrate alimentari non conformi alle disposizioni della presente ordinanza possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 30 giugno 2021 e possono essere consegnate ai consumatori fino a esaurimento delle scorte.
+###### Art. 14a[^11]
 
-###### Art. 14a[^10] Disposizione transitoria della modifica dell’8 dicembre 2023
+###### Art. 14b[^12]
 
-Le derrate alimentari non conformi alla modifica dell’8 dicembre 2023 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 31 gennaio 2025 e possono essere consegnate ai consumatori fino a esaurimento delle scorte.
+###### Art. 14c[^13] Disposizione transitoria della modifica del 20 novembre 2025
 
-###### Art. 14b[^11] Disposizione transitoria della modifica del 2 giugno 2025
-
-Le derrate alimentari non conformi alla modifica del 2 giugno 2025 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 30 giugno 2026 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
+Le derrate alimentari non conformi alla modifica del 20 novembre 2025 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore fino al 1° gennaio 2027 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
 
 ###### Art. 15 Entrata in vigore
 
@@ -292,6 +290,8 @@ Allegato 2
 | Mais Bt11 x MIR162 x MIR604 x 1507 x 5307 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS‑Ø15Ø7‑1 × SYN‑Ø53Ø7‑1 × MON‑ØØØ21‑9 | nessuna |
 | Mais Bt11 x MIR162 x MIR604 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × MON‑ØØØ21-9 | nessuna |
 | Mais DAS-40278-9 | DAS-4Ø278-9 | nessuna |
+| Mais DP202216 | DP-2Ø2216-6 | nessuna |
+| Mais DP915635 | DP-915635-4 | nessuna |
 | Mais GA21 | MON-ØØØ21-9 | nessuna |
 | Mais MIR 162 | SYN-IR162-4 | nessuna |
 | Mais MIR 604 | SYN-IR6Ø4-5 | nessuna |
@@ -341,55 +341,186 @@ Allegato 3
 
 ## Parte A: Enzimi
 
-| Prodotto OGM | Prescrizioni da rispettare |
-|---|---|
-| 1,4-alfa-D-glucano glucanoidrolasi (EC 3.2.1.1) <br>*Enzima alimentare per l’uso nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus subtilis* <br>(ceppo NBA). |
-| 1,4-alfa-D-glucano glucanoidrolasi (EC 3.2.1.1) <br>*Enzima alimentare per l’uso nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di cereali e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis**<br>*(ceppo NZYM-AC). |
-| 1,4-alfa-D-glucano glucanoidrolasi (EC 3.2.1.1) *<br>Enzima alimentare per l’uso nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di cereali e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneti-camente modificato*Bacillus licheniformis**<br>*(ceppo NZYM-BC). |
-| Alfa-acetolattato decarbossilasi (EC 4.1.1.5) <br>*Enzima alimentare per l’uso nella distillazione e nella produzione di bevande alcoliche.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* <br>(ceppo NZYM-JB). |
-| Asparaginasi (EC 3.5.1.1) <br>*Enzima alimentare per l’uso nei processi di cottura al forno e nella fabbricazione**di prodotti**a base di patate.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* <br>(ceppo AGN). |
-| Beta-D-glucosio: ossigeno 1-ossidoreduttasi (EC 1.1.3.4) <br>*Enzima alimentare per l’uso nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* <br>(ceppo NZYM-KP). |
-| Beta-D-glucosio: ossigeno 1-ossidoreduttasi (EC 1.1.3.4) <br>*Enzima alimentare per l’uso nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* <br>(ceppo ZGL). |
-| Beta-galattosidasi (EC 3.2.1.23) <br>*Enzima alimentare per l’uso nella trasformazione del latte e dei prodotti a base di latte.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* <br>(ceppo NZYM-BT). |
-| Beta-galattosidasi (EC 3.2.1.23) <br>*Enzima alimentare per l’uso nelle derrate**alimentari**contenenti lattosio.* | Fabbricato con il microorganismo geneticamente modificato *Kluyveromyces lactis* <br>(ceppo KLA). |
-| Beta-galattosidasi (EC 3.2.1.23) <br>*Enzima alimentare per l’uso nelle derrate**alimentari**contenenti lattosio.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* <br>(ceppo TOL). |
-| Carbossipeptidasi D (EC 3.4.16.6) <br>*Enzima alimentare per l’uso nella trasformazione delle proteine, nella fabbricazione di**bevande* *e nei p**rocessi di cottura al forno*. | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae**<br>*(ceppo NZYM-MK). |
-| Chimosina (EC 3.4.23.4) <br>*Enzima alimentare per l’uso nella trasformazione del latte e dei prodotti a base di latte.* | Fabbricato con il microorganismo geneticamente modificato *Kluyveromyces lactis* <br>(ceppo CIN). |
-| Chimosina (EC 3.4.23.4) <br>*Enzima alimentare per l’uso nella trasformazione del latte e dei prodotti a base di latte.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* <br>(ceppo DSM32805). |
-| Endo-1,4-beta-xinalasi (EC 3.2.1.8) <br>*Enzima alimentare per l’uso nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche a base di cereali, nella**fabbricazione**di bevande a base di cereali**nonché**nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* <br>(ceppo NZYM-FB). |
-| Endo-1,4-beta-xinalasi (EC 3.2.1.8) <br>*Enzima alimentare per l’uso nella trasformazione dell’amido di derrate alimentari a base di cereali nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* <br>(ceppo NZYM-CE). |
-| Endo-1,4-beta-xinalasi (EC 3.2.1.8) <br>*Enzima alimentare per l’uso nella trasformazione dell’amido di derrate alimentari a base di cereali nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* <br>(ceppo NZYM-FA). |
-| Endo-1,4-beta-xinalasi (EC 3.2.1.8) <br>*Enzima alimentare per l’uso nella fabbricazione di bevande e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* <br>(ceppo XEA). |
-| Endo-1,4-beta-xilanasi (EC 3.2.1.8) <br>*Enzima alimentare per l’uso nella trasformazione**dell’amido, nella* *fabbricazione di bevande alcoliche a base di cereali, nella**fabbricazione**di bevande a base di cereali e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* <br>(ceppo XYL). |
-| Fosfolipasi A2 (EC 3.1.1.4) <br>*Enzima alimentare per l’uso nella trasformazione di uova e oli e grassi vegetali crudi**nonché**nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger*<br>(ceppo PLA-54). |
-| Fosfolipasi C (EC 3.1.4.3) <br>*Enzima alimentare per l’uso nella trasformazione di oli e grassi*. | Fabbricato con il microorganismo geneticamente modificato *Komagataella phaffii* <br>(ceppo PRF). |
-| Glucano-1,4-alfa-maltoidrolasi (EC 3.2.1.133) <br>*Enzima alimentare per l’uso nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato*Saccharomyces cerevisiae**<br>*(ceppo LALL-MA). |
-| Glucano-1,4-alfa-maltoidrolasi (EC 3.2.1.133) <br>*Enzima alimentare per l’uso nella trasformazione dell’amido nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus subtilis* <br>(ceppo NZYM-OC). |
-| Glucano-1,4-alfa-maltoidrolasi (EC 3.2.1.133) <br>*Enzima alimentare per l’uso nella trasformazione dell’amido nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus subtilis* <br>(ceppo NZYM-SO). |
-| Glucano-1,4-alfa-maltoidrolasi (EC 3.2.1.133) <br>*Enzima alimentare per l’uso nella trasformazione dell’amido nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus subtilis**<br>*(ceppo ROM). |
-| Glucano-1,4-alfa-glucosidasi (EC 3.2.1.3) <br>*Enzima alimentare per l’uso nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche, nella fabbricazione di bevande a base di cereali e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* <br>(ceppo NZYM-BE). |
-| Glucano-1,4-alfa-maltoidrolasi (EC 3.2.1.133) <br>*Enzima alimentare per l’uso nella trasformazione dell’amido, nella fabbricazione di bevande e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* <br>(ceppo NZYM-FR). |
-| Glucano-1,4-alfa-maltoidrolasi (EC 3.2.1.133) <br>*Enzima alimentare per l’uso nella trasformazione dell’amido, nella fabbricazione di bevande e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* <br>(ceppo NZYM-CY). |
-| Glucano-1,4-alfa-maltoidrolasi (EC 3.2.1.133) <br>*Enzima alimentare per l’uso nella trasformazione dell’amido, nella fabbricazione di bevande e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* <br>(ceppo NZYM-SD). |
-| Glucano-1,4-alfa-maltoidrolasi (EC 3.2.1.133) <br>*Enzima alimentare per l’uso nella trasformazione dell’amido e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus subtilis**<br>*(ceppo MAM). |
-| Glutaminasi (EC 3.5.1.2) <br>*Enzima alimentare per l’uso nella trasformazione delle proteine e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* <br>(ceppo NZYM-JQ). |
-| Leucina amminopeptidasi (EC 3.4.11.1) <br>*Enzima alimentare per l’uso nella trasformazione delle proteine, nella fabbricazione di**bevande* e *nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* <br>(ceppo NZYM-BU). |
-| Pectina liasi (EC 4.2.2.10) <br>*Enzima alimentare per l’uso nella trasformazione delle derrate alimentari contenenti**pectina**, come frutta e verdura, nella fabbricazione di succo, nettare, sciroppo e zucchero di barbabietola.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* <br>(ceppo NZYM-PN). |
-| Perossidasi (EC 1.11.1.7) <br>*Enzima alimentare per l’uso nella trasformazione del siero di latte.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* <br>(ceppo MOX). |
-| Pullulanasi (EC 3.2.1.41) <br>*Enzima alimentare per l’uso nella trasformazione dell’amido e nella fabbricazione di**bevande**.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* <br>(ceppo NZYM-LU). |
-| Serin proteasi (tripsina) (EC 3.4.21.4) <br> *Enzima alimentare per l’uso nella trasformazione di derrate alimentari di origine animale e vegetale contenenti proteine.* | Fabbricato con il microorganismo geneticamente modificato *Fusarium venenatum*<br>(ceppo NZYM-FG). |
-| Subtilisina (EC 3.4.21.62) <br>*Enzima alimentare per l’uso nella trasformazione delle proteine, nella fabbricazione di**bevande* e *nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* <br>(ceppo NZYM-CB). |
-| Triacilglicerolo lipasi (EC 3.1.1.3) <br>*Enzima alimentare per l’uso nell’idrolisi dei grassi per la fabbricazione di bevande a base di cereali, nei processi di cottura al forno**nonché**nella trasformazione di oli e grassi.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae**<br>*(ceppo NZYM-AL). |
-| Triacilglicerolo lipasi (EC 3.1.1.3) <br>*Enzima alimentare per l’uso nell’idrolisi dei grassi di derrate alimentari a base di cereali nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae**<br>*(ceppo NZYM-LH). |
-| Triacilglicerolo lipasi (EC 3.1.1.3) <br>*Enzima alimentare per l’uso nella trasformazione di uova, oli e grassi.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae**<br>*(ceppo NZYM-FL). |
-| Triacilglicerolo lipasi (EC 3.1.1.3) <br>*Enzima alimentare per l’uso nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* <br>(ceppo LFS). |
-| Triacilglicerolo lipasi (EC 3.1.1.3) <br>*Enzima alimentare per l’uso nei processi di cottura al forno, nella trasformazione delle proteine e nella trasformazione di uova,**prodotti**a base di uova e prodotti a base di carne.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae*<br>(ceppo NZYM-PH). |
+| **Numero EC**<br>*Denominazione (nome convenzionale)*<br>Nome sistematico | ***Organismo produttore***<br>Ceppo | **Uso** |
+|---|---|---|
+| EC 1.1.3.4 | Aspergillus niger | Nei processi di cottura al forno |
+| Glucosio ossidasi | ZGL |  |
+| Beta-D-glucosio: ossigeno 1-ossidoreduttasi |  |  |
+|  | Aspergillus oryzae | Nei processi di cottura al forno |
+|  | NZYM-KP |  |
+| EC 1.11.1.7 | Aspergillus niger | Nella trasformazione del siero di latte |
+| Perossidasi | MOX |  |
+| Donatore fenolico: idrogeno-perossido ossidoreduttasi |  |  |
+| EC 3.1.1.3 | Aspergillus niger | Nei processi di cottura al forno |
+| Triacilglicerolo lipasi | LFS |  |
+| Triacilglicerolo-acilidrolasi |  |  |
+|  | Aspergillus oryzae | Nella fabbricazione di bevande a base di cereali, nei processi di cottura al forno e nella trasformazione di oli e grassi |
+|  | NZYM-AL |  |
+|  | Aspergillus oryzae | Nella trasformazione di uova, oli e grassi |
+|  | NZYM-FL |  |
+|  | Aspergillus oryzae | Nei processi di cottura al forno e in altri processi a base di cereali |
+|  | NZYM-LH |  |
+|  | Aspergillus oryzae | Nella fabbricazione di bevande a base di cereali, nei processi di cottura al forno, nella trasformazione delle proteine, nella trasformazione di uova e prodotti a base di uova nonché di prodotti a base di carne |
+|  | NYM-PH |  |
+|  | Komagataella phaffii | Nei processi di cottura al forno |
+|  | LALL-LI2 |  |
+|  | Trichoderma reesei | Nei processi di cottura al forno e in altri processi a base di cereali |
+|  | RF10625 |  |
+| EC 3.1.1.4 | Aspergillus niger | Nella trasformazione di uova e oli e grassi vegetali crudi nonché nei processi di cottura al forno |
+| Fosfolipasi A2 | PLA-54 |  |
+| Fosfatidilcolina-2-acilidrolasi |  |  |
+| EC 3.1.1.5 | Aspergillus niger | Nella trasformazione dell’amido per la fabbricazione di sciroppo di glucosio e altri idrolizzati di amido |
+| Lisofosfolipasi | NZYM-LP |  |
+| 2-lisofosfatidilcolina-acilidrolasi |  |  |
+|  | Trichoderma reesei | Nella trasformazione dell’amido per la fabbricazione di sciroppo di glucosio e altri idrolizzati di amido |
+|  | DP-Nyc81 |  |
+| EC 3.1.1.32 | Aspergillus oryzae | Nei processi di cottura al forno |
+| Fosfolipasi A1 | NZYM-LJ |  |
+| Fosfatidilcolina-1-acilidrolasi |  |  |
+| EC 3.1.4.3 | Komagataella phaffii | Nella trasformazione di oli e grassi |
+| Fosfolipasi C | PRF |  |
+| Fosfatidilcolina-colinfosfoidrolasi |  |  |
+| EC 3.2.1.1 | Aspergillus niger | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di cereali e nella fabbricazione di sciroppo di glucosio e altri idrolizzati di amido |
+| Alfa-amilasi | NZYM-MC |  |
+| 4-alfa-D-glucano-glucanidrolasi |  |  |
+|  | Aspergillus niger | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di cereali e nella fabbricazione di sciroppo di glucosio e altri idrolizzati di amido |
+|  | NZYM-SB |  |
+|  | Bacillus licheniformis | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di cereali e nei processi di cottura al forno |
+|  | DP-Dzb25 |  |
+|  | Bacillus licheniformis | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di cereali e nei processi di cottura al forno |
+|  | DP-Dzb45 |  |
+|  | Bacillus licheniformis | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di cereali e nella fabbricazione di sciroppo di glucosio e altri idrolizzati di amido |
+|  | DP-Dzb105 |  |
+|  | Bacillus licheniformis | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di cereali e nella fabbricazione di sciroppo di glucosio e altri idrolizzati di amido |
+|  | DP-Dzb106 |  |
+|  | Bacillus licheniformis | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di cereali e nei processi di cottura al forno |
+|  | NZYM-AC |  |
+|  | Bacillus licheniformis | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di cereali e nella fabbricazione di sciroppo di glucosio e altri idrolizzati di amido |
+|  | NZYM-AN |  |
+|  | Bacillus licheniformis | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di cereali e nella fabbricazione di sciroppo di glucosio e altri idrolizzati di amido |
+|  | NZYM-AV |  |
+|  | Bacillus licheniformis | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di cereali e nella fabbricazione di sciroppo di glucosio e altri idrolizzati di amido |
+|  | NZYM-AY |  |
+|  | Bacillus licheniformis | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di cereali e nei processi di cottura al forno |
+|  | NZYM-BC |  |
+|  | Bacillus subtilis | Nei processi di cottura al forno |
+|  | NBA |  |
+| EC 3.2.1.2 | Bacillus licheniformis | Nella trasformazione dell’amido, nella fabbricazione di sciroppo di glucosio |
+| Beta-amilasi | NZYM-JA |  |
+| 4-alfa-D-glucano maltoidrolasi |  |  |
+| EC 3.2.1.3 | Aspergillus niger | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche, nella fabbricazione di bevande a base di cereali e nei processi di cottura al forno |
+| Glucano-1,4-alfa-glucosidasi | NZYM-BE |  |
+| 4-alfa-D-glucano glucoidrolasi |  |  |
+|  | Aspergillus niger | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche, nella fabbricazione di bevande a base di cereali e nei processi di cottura al forno |
+|  | NZYM-BF |  |
+|  | Aspergillus niger | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche, nella fabbricazione di bevande a base di cereali e nei processi di cottura al forno |
+|  | NZYM-BW |  |
+|  | Aspergillus niger | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche, nella fabbricazione di bevande a base di cereali e nei processi di cottura al forno |
+|  | NZYM-BX |  |
+|  | Aspergillus niger | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche, nella fabbricazione di bevande a base di cereali e nei processi di cottura al forno |
+|  | NZYM-DM |  |
+|  | Aspergillus niger | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche, nella fabbricazione di bevande a base di cereali e nei processi di cottura al forno |
+|  | NZYM-EE |  |
+| EC 3.2.1.4 | Trichoderma reesei | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche a base di cereali e nella fabbricazione di bevande a base di cereali |
+| Cellulasi | DP-Nzc36 |  |
+| 4-(1,3;1,4)-beta-D-glucano-4-glucano idrolasi |  |  |
+| EC 3.2.1.6 | Bacillus subtilis | Nella fabbricazione di bevande alcoliche e nella fabbricazione della birra o di altre bevande |
+| Endo-1,3(4)-beta-glucanasi | DP-Ezm28 |  |
+| 3-(1→3;1→4)-beta-D-glucano 3(4)-glucano idrolasi |  |  |
+| EC 3.2.1.8 | Aspergillus niger | Nella fabbricazione della birra o di altre bevande e nei processi di cottura al forno |
+| Endo-1,4-beta-xilanasi | XEA |  |
+| 4-beta-D-xilan xilanoidrolasi |  |  |
+|  | Aspergillus niger | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di cereali e nei processi di cottura al forno |
+|  | XYL |  |
+|  | Aspergillus oryzae | Nella trasformazione dell’amido di derrate alimentari a base di cereali e nei processi di cottura al forno |
+|  | NZYM-FA |  |
+|  | Aspergillus oryzae | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di cereali e nei processi di cottura al forno |
+|  | NZYM-FB |  |
+|  | Bacillus licheniformis | Nella trasformazione dell’amido di derrate alimentari a base di cereali e nei processi di cottura al forno |
+|  | NZYM-CE |  |
+|  | Trichoderma reesei | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di cereali e nei processi di cottura al forno |
+|  | DP-Nzd22 |  |
+|  | Trichoderma reesei | Nella trasformazione dell’amido, nella fabbricazione di bevande alcoliche |
+|  | DP-Nzd72 |  |
+| EC 3.2.1.23 | Aspergillus niger | Nelle derrate alimentari contenenti lattosio |
+| Beta-galattosidasi | TOL |  |
+| Beta-D-galattoside galattoidrolasi |  |  |
+|  | Bacillus licheniformis | Nella trasformazione di latte e prodotti a base di latte |
+|  | NZYM-BT |  |
+|  | Kluyveromyces lactis | Nelle derrate alimentari contenenti lattosio |
+|  | KLA |  |
+| EC 3.2.1.41 | Bacillus licheniformis | Nella trasformazione dell’amido, nella fabbricazione della birra o di altre bevande, nella fabbricazione di bevande alcoliche e di sciroppo di glucosio |
+| Pullulanasi | DP-Dzp39 |  |
+| Pullulan-6-alfa-glucano idrolasi |  |  |
+|  | Bacillus licheniformis | Nella fabbricazione della birra o di altre bevande, nella fabbricazione di bevande alcoliche e di sciroppo di glucosio |
+|  | DP-Dzp107 |  |
+|  | Bacillus licheniformis | Nella trasformazione dell’amido e nella fabbricazione della birra o di altre bevande |
+|  | NZYM-LU |  |
+|  | Bacillus subtilis | Nella trasformazione dell’amido, nella fabbricazione della birra o di altre bevande, nella fabbricazione di bevande alcoliche e di sciroppo di glucosio |
+|  | NZYM-AK |  |
+| EC 3.2.1.60 | Bacillus licheniformis | Nella trasformazione dell’amido e nei processi di cottura al forno |
+| Glucano 1,4-alfa-maltotetraoidrolasi | DP-Dzf24 |  |
+| 4-alfa-D-glucano-maltotetraoidrolasi |  |  |
+|  | Bacillus licheniformis | Nella fabbricazione di prodotti da forno e nella trasformazione dell’amido per la fabbricazione di sciroppo di glucosio e altri idrolizzati di amido |
+|  | DP-Dzf95 |  |
+| EC 3.2.1.133 | Bacillus licheniformis | Nella fabbricazione di bevande alcoliche e nella trasformazione dell’amido nei processi di cottura al forno, nella fabbricazione della birra o di altre bevande e nella fabbricazione di sciroppo di glucosio |
+| Glucano-1,4-alfa-maltoidrolasi | DP-Dzr50 |  |
+| 4-alfa-D-glucano alfa-maltoidrolasi |  |  |
+|  | Bacillus licheniformis | Nella trasformazione dell’amido, nella fabbricazione della birra o di altre bevande e nei processi di cottura al forno |
+|  | NZYM-CY |  |
+|  | Bacillus licheniformis | Nella trasformazione dell’amido, nella fabbricazione della birra o di altre bevande e nei processi di cottura al forno |
+|  | NZYM-FR |  |
+|  | Bacillus licheniformis | Nella trasformazione dell’amido, nella fabbricazione della birra o di altre bevande e nei processi di cottura al forno |
+|  | NZYM-SD |  |
+|  | Bacillus subtilis | Nella trasformazione dell’amido e nei processi di cottura al forno |
+|  | MAM |  |
+|  | Bacillus subtilis | Nella trasformazione dell’amido e nei processi di cottura al forno |
+|  | NZYM-OC |  |
+|  | Bacillus subtilis | Nella trasformazione dell’amido e nei processi di cottura al forno |
+|  | NZYM-SO |  |
+|  | Bacillus subtilis | Nella trasformazione dell’amido e nei processi di cottura al forno |
+|  | ROM |  |
+|  | Saccharomyces cerevisiae | Nei processi di cottura al forno |
+|  | LALL-MA |  |
+| EC 3.4.11.1 | Aspergillus oryzae | Nella trasformazione delle proteine, nella fabbricazione della birra o di altre bevande e nei processi di cottura al forno |
+| Leucina amminopeptidasi | NZYM-BU |  |
+| EC 3.4.16.6 | Aspergillus oryzae | Nella trasformazione delle proteine, nella fabbricazione della birra o di altre bevande e nei processi di cottura al forno |
+| Carbossipeptidasi D | NZYM-MK |  |
+| EC 3.4.21.4 | Fusarium venenatum | Nella trasformazione di derrate alimentari contenenti proteine di origine animale e vegetale |
+| Tripsina | NZYM-FG |  |
+| Serin proteasi |  |  |
+| EC 3.4.21.26 | Trichoderma reesei | Nella fabbricazione della birra o di altre bevande |
+| Prolil-oligopeptidasi | DP-Nyq99 |  |
+| EC 3.4.21.62 | Bacillus licheniformis | Nella trasformazione delle proteine, nella fabbricazione della birra o di altre bevande e nei processi di cottura al forno |
+| Subtilisina | NZYM-CB |  |
+| EC 3.4.23.4 | Aspergillus niger | Nella trasformazione di latte e prodotti a base di latte |
+| Chimosina | DSM29544 |  |
+|  | Aspergillus niger | Nella trasformazione di latte e prodotti a base di latte |
+|  | DSM32805 |  |
+|  | Kluyveromyces lactis | Nella trasformazione di latte e prodotti a base di latte |
+|  | CIN |  |
+| EC 3.5.1.1 | Aspergillus niger | Nei processi di cottura al forno e nella fabbricazione di prodotti a base di patate |
+| Asparaginasi | AGN |  |
+| L-asparagina amidoidrolasi |  |  |
+| EC 3.5.1.2 | Bacillus licheniformis | Nella trasformazione delle proteine e nei processi di cottura al forno |
+| Glutaminasi | NZYM-JQ |  |
+| L-glutammina amidoidrolasi |  |  |
+| EC 4.1.1.5 | Bacillus licheniformis | Nella distillazione di bevande alcoliche e nella fabbricazione della birra o di altre bevande |
+| Acetolattato decarbossilasi | NZYM-JB |  |
+| Alfa-acetolattato decarbossilasi |  |  |
+| EC 4.2.2.10 | Aspergillus niger | Nella trasformazione delle derrate alimentari contenenti pectina come frutta e verdura, nella fabbricazione di succo, nettare, sciroppo e zucchero di barbabietola |
+| Pectina liasi | NZYM-PN |  |
+| (1→4)-6-O-metil-alfa-D-galatturonano liasi |  |  |
+| EC 5.3.1.5 | Streptomyces rubiginosus | Nella fabbricazione di sciroppo con un elevato contenuto di fruttosio |
+| Xilosio isomerasi | DP-PZn37 |  |
+| Alfa-D-xilopiranosio-aldoso-chetoso-isomerasi |  |  |
 
 ## Parte B: Altri prodotti OGM
 
-| Prodotto OGM | Prescrizioni da rispettare |
+| Prodotto OGM | Prescrizioni da rispettare / Descrizione |
 |---|---|
-| Prodotti OGM che corrispondono alla definizione di cui all’articolo 31 capoverso 4 ODerr e che possono essere immessi sul mercato secondo il regolamento (CE) 2015/2283[^12]. | Devono essere rispettate le prescrizioni di cui alle singole decisioni di esecuzione e alle notifiche. La persona menzionata nella decisione di esecuzione o nella notifica e alla quale si rivolge la decisione o la notifica è considerata titolare dell’autorizzazione. Il prodotto menzionato può essere immesso sul mercato solo da questa persona oppure, con il suo consenso, da altre persone. |
+| Prodotti OGM che corrispondono alla definizione di cui all’articolo 31 capoverso 4 ODerr e che possono essere immessi sul mercato secondo il regolamento (UE) 2015/2283[^14]. | Devono essere rispettate le prescrizioni di cui alle singole decisioni di esecuzione e alle notifiche. La persona menzionata nella decisione di esecuzione o nella notifica e alla quale si rivolge la decisione o la notifica è considerata titolare dell’autorizzazione. Il prodotto menzionato può essere immesso sul mercato solo da questa persona oppure, con il suo consenso, da altre persone. |
+| Riboflavina<br>Fabbricato con il microorganismo geneticamente modificato *Ashbya gossypii*. | Additivo alimentare per l’uso come colorante e per l’arricchimento |
 
 [^1]: RS 817.02
 [^2]: RS 814.911
@@ -399,7 +530,9 @@ Allegato 3
 [^6]: Regolamento (CE) n. 1829/2003 del Parlamento europeo e del Consiglio, del 22 settembre 2003, relativo agli alimenti e ai mangimi geneticamente modificati, GU L 268 del 18.10.2003, pag. 1; modificato da ultimo dal regolamento (CE) n. 298/2008, GU L 97 del 9.4.2008, pag. 64.
 [^7]: RS 817.022.16
 [^8]: Regolamento (UE) n. 65/2004 della Commissione, del 14 gennaio 2004, che stabilisce un sistema per la determinazione e l'assegnazione di identificatori unici per gli organismi geneticamente modificati, versione della GU L 10 del 16.01.2004, pag. 5.
-[^9]: [RU 2005 6353, 2006 4987, 2007 2935, 2008 1057, 2013 4139 n. I 1, 2016 3685]
-[^10]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 844).
-[^11]: Introdotto dalla cifra I dell’O dell’USAV del 2 giu. 2025, in vigore dal 1° lug. 2025 (RU 2025 394).
-[^12]: Regolamento (UE) 2015/2283 del Parlamento europeo e del Consiglio, del 25 novembre 2015, relativo ai nuovi alimenti e che modifica il regolamento (UE) n. 1169/2011 del Parlamento europeo e del Consiglio e abroga il regolamento (CE) n. 258/97 del Parlamento europeo e del Consiglio e il regolamento (CE) n. 1852/2001 della Commissione GU L 327 del 11.12.2015, pag. 1; modificato da ultimo dal regolamento (UE), GU L 231 del 6.9.2019, pag. 1.
+[^9]: [RU 2005 6353, 2006 4987, 2007 2935, 2008 1057, 2013 4139 cifra I n. 1, 2016 3685]
+[^10]: Abrogato dalla cifra I dell’O del DFI del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 811).
+[^11]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023 (RU 2023 844). Abrogato dalla cifra I dell’O del DFI del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 811).
+[^12]: Introdotto dalla cifra I dell’O dell’USAV del 2 giu. 2025 (RU 2025 394). Abrogato dalla cifra I dell’O del DFI del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 811).
+[^13]: Introdotto dalla cifra I dell’O del DFI del 20 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 823).
+[^14]: Regolamento (UE) 2015/2283 del Parlamento europeo e del Consiglio, del 25 novembre 2015, relativo ai nuovi alimenti e che modifica il regolamento (UE) n. 1169/2011 del Parlamento europeo e del Consiglio e abroga il regolamento (CE) n. 258/97 del Parlamento europeo e del Consiglio e il regolamento (CE) n. 1852/2001 della Commissione GU L 327 dell’1.12.2015, pag. 1; modificato da ultimo dal regolamento (UE) 2019/1381, GU L 231 del 6.9.2019, pag. 1.

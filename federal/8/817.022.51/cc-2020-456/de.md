@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/456"
 title: "Verordnung des EDI vom 27. Mai 2020 über gentechnisch veränderte Lebensmittel (VGVL)"
 short: "VGVL"
 lang: "de"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2020-456-20250701-de-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2020-456-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über gentechnisch veränderte Lebensmittel
 
 (VGVL)
 
-vom 27. Mai 2020 (Stand am 1. Juli 2025)
+vom 27. Mai 2020 (Stand am 1. Januar 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -162,17 +162,17 @@ Wer mit Lebensmitteln umgeht, die GVO sind oder enthalten, muss zur Gewährleist
 
 Die Verordnung vom 23. November 2005[^9] über gentechnisch veränderte Lebensmittel wird aufgehoben.
 
-###### Art. 14 Übergangsbestimmung
+###### Art. 14[^10]
 
-Lebensmittel, die den Bestimmungen dieser Verordnung nicht entsprechen, dürfen noch bis zum 30. Juni 2021 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+###### Art. 14a[^11]
 
-###### Art. 14a[^10] Übergangsbestimmung zur Änderung vom 8. Dezember 2023
-
-Lebensmittel, die der Änderung vom 8. Dezember 2023 nicht entsprechen, dürfen noch bis zum 31. Januar 2025 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
-
-###### Art. 14b[^11] Übergangsbestimmung zur Änderung vom 2. Juni 2025
+###### Art. 14b[^12] Übergangsbestimmung zur Änderung vom 2. Juni 2025
 
 Lebensmittel, die der Änderung vom 2. Juni 2025 nicht entsprechen, dürfen noch bis zum 30. Juni 2026 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
+###### Art. 14c[^13] Übergangsbestimmung zur Änderung vom 20. November 2025
+
+Lebensmittel, die der Änderung vom 20. November 2025 nicht entsprechen, dürfen noch bis zum 1. Januar 2027 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
 ###### Art. 15 Inkrafttreten
 
@@ -286,6 +286,8 @@ Anhang 2
 | Mais Bt11 x MIR162 x MIR604 x 1507 x 5307 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS‑Ø15Ø7‑1 × SYN‑Ø53Ø7‑1 × MON‑ØØØ21‑9 | keine |
 | Mais Bt11 x MIR162 x MIR604 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × MON‑ØØØ21-9 | keine |
 | Mais DAS-40278-9 | DAS-4Ø278-9 | keine |
+| Mais DP202216 | DP-2Ø2216-6 | keine |
+| Mais DP915635 | DP-915635-4 | keine |
 | Mais GA21 | MON-ØØØ21-9 | keine |
 | Mais MIR 162 | SYN-IR162-4 | keine |
 | Mais MIR 604 | SYN-IR6Ø4-5 | keine |
@@ -341,55 +343,186 @@ Anhang 3
 
 ## Teil A: Enzyme
 
-| GVO-Erzeugnis | Einzuhaltende Vorschriften |
-|---|---|
-| 1,4-alpha-D-Glukan Glukanhydrolase (EC 3.2.1.1)<br>*Lebensmittelenzym zur Verwendung bei**Backverarbeitungsprozessen**.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus subtilis**<br>*(Stamm NBA). |
-| 1,4-alpha-D-Glucan Glucanohydrolase (EC 3.2.1.1)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung, bei der Herstellung von**alkoholischen**Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-AC). |
-| 1,4-alpha-D-Glucan Glucanohydrolase (EC 3.2.1.1)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung, bei der Herstellung von**alkoholischen**Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-BC). |
-| Alpha-Acetolactate Decarboxylase (EC 4.1.1.5)<br>*Lebensmittelenzym zur Verwendung bei der Destillation von alkoholischen Getränken und beim Brauen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-JB). |
-| Asparaginase (EC 3.5.1.1)<br>*Lebensmittelenzym zur Verwendung bei**Backverarbeitungsprozessen**und bei der**Herstellung**von Kartoffelprodukten.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger* <br>(Stamm AGN). |
-| Beta-D-Glucose:Sauerstoff 1-Oxidoreductase (EC 1.1.3.4)<br>*Lebensmittelenzym zur Verwendung bei**Backverarbeitungsprozessen**.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae**<br>*(Stamm NZYM-KP). |
-| Beta-D-Glucose:Sauerstoff 1-Oxidoreductase (EC 1.1.3.4)<br>*Lebensmittelenzym zur Verwendung bei**Backverarbeitungsprozessen**.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger**<br>*(Stamm ZGL). |
-| Beta-Galactosidase (EC 3.2.1.23)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Milch und**Milcherzeug**nissen**.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-BT). |
-| Beta-Galactosidase (EC 3.2.1.23)<br>*Lebensmittelenzym zur Verwendung**bei Lebensmitteln**mit Laktose.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Kluyveromyces lactis* <br>(Stamm KLA). |
-| Beta-Galactosidase (EC 3.2.1.23)<br>*Lebensmittelenzym zur Verwendung**bei Lebensmitteln**mit Laktose.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger* <br>(Stamm TOL). |
-| Carboxypeptidase D (EC 3.4.16.6)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Proteinen, beim Brauen von Getränken und bei**Backverarbeitungs**prozessen**.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae**<br>*(Stamm NZYM-MK). |
-| Chymosin (EC 3.4.23.4)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Milch und**Milcher**zeugnissen**.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Kluyveromyces lactis*<br>(Stamm CIN). |
-| Chymosin (EC 3.4.23.4) <br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Milch und**Milcher**zeugnissen* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger*<br>(Stamm DSM32805). |
-| Endo-1,4-beta-Xylanase (EC 3.2.1.8)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung, bei der Herstellung von**alkoholischen**Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae* <br>(Stamm NZYM-FB). |
-| Endo-1,4-beta-Xylanase (EC 3.2.1.8)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung von getreidehaltigen Lebensmitteln bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis* <br>(Stamm NZYM-CE). |
-| Endo-1,4-beta-Xylanase (EC 3.2.1.8)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung von getreidehaltigen**Lebensmitteln**bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae**<br>*(Stamm NZYM-FA). |
-| Endo-1,4-beta-Xylanase (EC 3.2.1.8)<br>*Lebensmittelenzym zur Verwendung beim Brauen und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger**<br>*(Stamm XEA). |
-| Endo-1,4-beta-Xylanase (EC 3.2.1.8)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung, bei der Herstellung von**alkoholischen**Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger* <br>(Stamm XYL). |
-| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei**Backverarbeitungsprozessen**.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Saccharomyces cerevisiae**<br>*(Stamm LALL-MA). |
-| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus subtilis**<br>*(Stamm NZYM-OC). |
-| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus subtilis**<br>*(Stamm NZYM-SO). |
-| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus subtilis**<br>*(Stamm ROM). |
-| Glukan-1,4-alpha-Glucosidase (EC 3.2.1.3) <br>*Lebensmittelenzym**zur Verwendung bei der Stärkeverarbeitung, bei der Herstellung von**alkoholischen**Getränken, beim Brauen von**Getränken**auf Getreidebasis und bei**Backverarbeitungsprozessen**.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger**<br>*(Stamm NZYM-BE). |
-| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung, beim Brauen und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-FR). |
-| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung, beim Brauen und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-CY). |
-| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung, beim Brauen und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-SD). |
-| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung und bei**Backverarbeitungsprozesse**.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus subtilis* <br>(Stamm MAM). |
-| Glutaminase (EC 3.5.1.2)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Proteinen und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-JQ). |
-| Leucyl Aminopeptidase (EC 3.4.11.1)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Proteinen, beim Brauen von Getränken und bei**Backverarbeitungsprozessen**.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae**<br>*(Stamm NZYM-BU). |
-| Pektinlyase (EC 4.2.2.10) <br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von pektinhaltigen**Lebens**mitteln, wie**Obst und Gemüse, bei der**Herstellung**von Saft, Nektar, Sirup und**Rübenzucker.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger**<br>*(Stamm NZYM-PN). |
-| Peroxidase (EC 1.11.1.7)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Molke.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger* <br>(Stamm MOX). |
-| Phospholipase A2 (EC 3.1.1.4)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Eiern und rohen Pflanzenölen und -fetten sowie bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger* <br>(Stamm PLA-54). |
-| Phospholipase C (EC 3.1.4.3)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Ölen und Fetten.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Komagataella phaffii**<br>*(Stamm PRF). |
-| Pullulanase (EC 3.2.1.41)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung und beim Brauen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-LU). |
-| Serinprotease (Trypsin) (EC 3.4.21.4)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von proteinhaltigen**Lebensmitteln**tierischen und pflanzlichen**Ursprungs.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Fusarium venenatum**<br>*(Stamm NZYM-FG). |
-| Subtilisin (EC 3.4.21.62)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Proteinen, beim Brauen von Getränken und bei**Backverarbeitungsprozessen**.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis**<br>*(Stamm NZYM-CB). |
-| Triaglycerol Lipase (EC 3.1.1.3)<br>*Lebensmittelenzym zur Verwendung bei der Fetthydrolyse beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen, sowie bei der Verarbeitung von Ölen und Fetten.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae**<br>*(Stamm NZYM-AL). |
-| Triaglycerol Lipase (EC 3.1.1.3)<br>*Lebensmittelenzym zur Verwendung bei der Fetthydrolyse von getreidehaltigen Lebens**mitteln bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae**<br>*(Stamm NZYM-LH). |
-| Triaglycerol Lipase (EC 3.1.1.3)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Eiern, Ölen und Fetten.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae**<br>*(Stamm NZYM-FL). |
-| Triacylglycerol Lipase (EC 3.1.1.3)<br>*Lebensmittelenzym zur Verwendung bei**Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger**<br>*(Stamm LFS). |
-| Triacylglycerol Lipase (EC 3.1.1.3)<br>*Lebensmittelenzym zur Verwendung bei**Backverarbeitungsprozessen,**bei der**Verarbeitung**von Proteinen und bei der**Verarbeitung**von Eiern und Eierprodukten**sowie**Fleischerzeugnissen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae**<br>*(Stamm NZYM-PH). |
+| **EC-Nummer**<br>*Bezeichnung (Akzeptierter Name)*<br>Systematischer Name | ***Herstellender Organismus***<br>Stamm | **Verwendung** |
+|---|---|---|
+| EC 1.1.3.4 | Aspergillus niger | bei Backverarbeitungsprozessen |
+| Glucose-Oxidase | ZGL |  |
+| Beta-D-Glucose:Sauerstoff 1-Oxidoreductase |  |  |
+|  | Aspergillus oryzae | bei Backverarbeitungsprozessen |
+|  | NZYM-KP |  |
+| EC 1.11.1.7 | Aspergillus niger | bei der Verarbeitung von Molke |
+| Peroxidase | MOX |  |
+| Phenolischer Donor:Wasserstoffperoxid-Oxidoreduktase |  |  |
+| EC 3.1.1.3 | Aspergillus niger | bei Backverarbeitungsprozessen |
+| Triacylglycerol-Lipase | LFS |  |
+| Triacylglycerol-Acylhydrolase |  |  |
+|  | Aspergillus oryzae | beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen sowie bei der Verarbeitung von Ölen und Fetten |
+|  | NZYM-AL |  |
+|  | Aspergillus oryzae | bei der Verarbeitung von Eiern, Ölen und Fetten |
+|  | NZYM-FL |  |
+|  | Aspergillus oryzae | bei Backverarbeitungsprozessen und anderen Prozessen auf Getreidebasis |
+|  | NZYM-LH |  |
+|  | Aspergillus oryzae | beim Brauen von Getränken auf Getreidebasis, bei Backverarbeitungsprozessen, bei der Verarbeitung von Proteinen und bei der Verarbeitung von Eiern und Eierprodukten sowie Fleischerzeugnissen |
+|  | NYM-PH |  |
+|  | Komagataella phaffii | bei Backverarbeitungsprozessen |
+|  | LALL-LI2 |  |
+|  | Trichoderma reesei | bei Backverarbeitungsprozessen und anderen Prozessen auf Getreidebasis |
+|  | RF10625 |  |
+| EC 3.1.1.4 | Aspergillus niger | bei der Verarbeitung von Eiern und rohen Pflanzenölen und -fetten sowie bei Backverarbeitungsprozessen |
+| Phospholipase A2 | PLA-54 |  |
+| Phosphatidylcholin-2-Acylhydrolase |  |  |
+| EC 3.1.1.5 | Aspergillus niger | bei der Stärkeverarbeitung zur Herstellung von Glukosesirup und anderen Stärkehydrolysaten |
+| Lysophospholipase | NZYM-LP |  |
+| 2-Lysophosphatidylcholin-Acylhydrolase |  |  |
+|  | Trichoderma reesei | bei der Stärkeverarbeitung zur Herstellung von Glukosesirup und anderen Stärkehydrolysaten |
+|  | DP-Nyc81 |  |
+| EC 3.1.1.32 | Aspergillus oryzae | bei Backverarbeitungsprozessen |
+| Phospholipase A1 | NZYM-LJ |  |
+| Phosphatidylcholin-1-Acylhydrolase |  |  |
+| EC 3.1.4.3 | Komagataella phaffii | bei der Verarbeitung von Ölen und Fetten |
+| Phospholipase C | PRF |  |
+| Phosphatidylcholin-Cholinphosphohydrolase |  |  |
+| EC 3.2.1.1 | Aspergillus niger | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei der Herstellung von Glukosesirup und anderen Stärkehydrolysaten |
+| Alpha-Amylase | NZYM-MC |  |
+| 4-alpha-D-Glucan-Glucanhydrolase |  |  |
+|  | Aspergillus niger | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei der Herstellung von Glukosesirup und anderen Stärkehydrolysaten |
+|  | NZYM-SB |  |
+|  | Bacillus licheniformis | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen |
+|  | DP-Dzb25 |  |
+|  | Bacillus licheniformis | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen |
+|  | DP-Dzb45 |  |
+|  | Bacillus licheniformis | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei der Herstellung von Glukosesirup und anderen Stärkehydrolysaten |
+|  | DP-Dzb105 |  |
+|  | Bacillus licheniformis | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei der Herstellung von Glukosesirup und anderen Stärkehydrolysaten |
+|  | DP-Dzb106 |  |
+|  | Bacillus licheniformis | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen |
+|  | NZYM-AC |  |
+|  | Bacillus licheniformis | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei der Herstellung von Glukosesirup und anderen Stärkehydrolysaten |
+|  | NZYM-AN |  |
+|  | Bacillus licheniformis | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei der Herstellung von Glukosesirup und anderen Stärkehydrolysaten |
+|  | NZYM-AV |  |
+|  | Bacillus licheniformis | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei der Herstellung von Glukosesirup und anderen Stärkehydrolysaten |
+|  | NZYM-AY |  |
+|  | Bacillus licheniformis | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen |
+|  | NZYM-BC |  |
+|  | Bacillus subtilis | bei Backverarbeitungsprozessen |
+|  | NBA |  |
+| EC 3.2.1.2 | Bacillus licheniformis | bei der Stärkeverarbeitung, bei der Herstellung von Glukosesirup |
+| Beta-Amylase | NZYM-JA |  |
+| 4-alpha-D-Glucan-Maltohydrolase |  |  |
+| EC 3.2.1.3 | Aspergillus niger | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen |
+| Glucan-1,4-alpha-Glucosidase | NZYM-BE |  |
+| 4-alpha-D-Glucan-Glucohydrolase |  |  |
+|  | Aspergillus niger | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen |
+|  | NZYM-BF |  |
+|  | Aspergillus niger | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen |
+|  | NZYM-BW |  |
+|  | Aspergillus niger | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen |
+|  | NZYM-BX |  |
+|  | Aspergillus niger | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen |
+|  | NZYM-DM |  |
+|  | Aspergillus niger | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen |
+|  | NZYM-EE |  |
+| EC 3.2.1.4 | Trichoderma reesei | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken auf Getreidebasis und beim Brauen von Getränken auf Getreidebasis |
+| Cellulase | DP-Nzc36 |  |
+| 4-(1,3;1,4)-beta-D-Glucan-4-Glucanhydrolase |  |  |
+| EC 3.2.1.6 | Bacillus subtilis | bei der Herstellung von alkoholischen Getränken und beim Brauen von Getränken |
+| Endo-1,3(4)-beta-Glucanase | DP-Ezm28 |  |
+| 3-(1→3;1→4)-beta-D-Glucan 3(4)-Glucanohydrolase |  |  |
+| EC 3.2.1.8 | Aspergillus niger | beim Brauen von Getränken und bei Backverarbeitungsprozessen |
+| Endo-1,4-beta-Xylanase | XEA |  |
+| 4-beta-D-Xylan-Xylanhydrolase |  |  |
+|  | Aspergillus niger | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen |
+|  | XYL |  |
+|  | Aspergillus oryzae | bei der Stärkeverarbeitung von getreidehaltigen Lebensmitteln und bei Backverarbeitungsprozessen |
+|  | NZYM-FA |  |
+|  | Aspergillus oryzae | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen |
+|  | NZYM-FB |  |
+|  | Bacillus licheniformis | bei der Stärkeverarbeitung von getreidehaltigen Lebensmitteln und bei Backverarbeitungsprozessen |
+|  | NZYM-CE |  |
+|  | Trichoderma reesei | bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen |
+|  | DP-Nzd22 |  |
+|  | Trichoderma reesei | bei der Stärkeverarbeitung und bei der Herstellung von alkoholischen Getränken |
+|  | DP-Nzd72 |  |
+| EC 3.2.1.23 | Aspergillus niger | bei Lebensmitteln mit Laktose |
+| Beta-Galactosidase | TOL |  |
+| beta-D-Galactosid-Galactohydrolase |  |  |
+|  | Bacillus licheniformis | bei der Verarbeitung von Milch und Milcherzeugnissen |
+|  | NZYM-BT |  |
+|  | Kluyveromyces lactis | bei Lebensmitteln mit Laktose |
+|  | KLA |  |
+| EC 3.2.1.41 | Bacillus licheniformis | bei der Stärkeverarbeitung, beim Brauen von Getränken, bei der Herstellung von alkoholischen Getränken und Glukosesirup |
+| Pullulanase | DP-Dzp39 |  |
+| Pullulan-6-alpha-Glucanhydrolase |  |  |
+|  | Bacillus licheniformis | beim Brauen von Getränken, bei der Herstellung von alkoholischen Getränken und Glukosesirup |
+|  | DP-Dzp107 |  |
+|  | Bacillus licheniformis | bei der Stärkeverarbeitung und beim Brauen von Getränken |
+|  | NZYM-LU |  |
+|  | Bacillus subtilis | bei der Stärkeverarbeitung, beim Brauen von Getränken, bei der Herstellung von alkoholischen Getränken und Glukosesirup |
+|  | NZYM-AK |  |
+| EC 3.2.1.60 | Bacillus licheniformis | bei der Stärkeverarbeitung und bei Backverarbeitungsprozessen |
+| Glucan 1,4-alpha-Maltotetraohydrolase | DP-Dzf24 |  |
+| 4-alpha-D-Glucan-Maltotetraohydrolase |  |  |
+|  | Bacillus licheniformis | bei der Herstellung von Backwaren und bei der Stärkeverarbeitung zur Herstellung von Glukosesirup und anderen Stärkehydrolysaten |
+|  | DP-Dzf95 |  |
+| EC 3.2.1.133 | Bacillus licheniformis | bei der Herstellung von alkoholischen Getränken und bei der Stärkeverarbeitung bei Backverarbeitungsprozessen, beim Brauen von Getränken und bei der Herstellung von Glukosesirup |
+| Glucan-1,4-alpha-Maltohydrolase | DP-Dzr50 |  |
+| 4-alpha-D-Glucan-alpha-Maltohydrolase |  |  |
+|  | Bacillus licheniformis | bei der Stärkeverarbeitung, beim Brauen von Getränken und bei Backverarbeitungsprozessen |
+|  | NZYM-CY |  |
+|  | Bacillus licheniformis | bei der Stärkeverarbeitung, beim Brauen von Getränken und bei Backverarbeitungsprozessen |
+|  | NZYM-FR |  |
+|  | Bacillus licheniformis | bei der Stärkeverarbeitung, beim Brauen von Getränken und bei Backverarbeitungsprozessen |
+|  | NZYM-SD |  |
+|  | Bacillus subtilis | bei der Stärkeverarbeitung und bei Backverarbeitungsprozessen |
+|  | MAM |  |
+|  | Bacillus subtilis | bei der Stärkeverarbeitung und bei Backverarbeitungsprozessen |
+|  | NZYM-OC |  |
+|  | Bacillus subtilis | bei der Stärkeverarbeitung und bei Backverarbeitungsprozessen |
+|  | NZYM-SO |  |
+|  | Bacillus subtilis | bei der Stärkeverarbeitung und bei Backverarbeitungsprozessen |
+|  | ROM |  |
+|  | Saccharomyces cerevisiae | bei Backverarbeitungsprozessen |
+|  | LALL-MA |  |
+| EC 3.4.11.1 | Aspergillus oryzae | bei der Verarbeitung von Proteinen, beim Brauen von Getränken und bei Backverarbeitungsprozessen |
+| Leucyl Aminopeptidase | NZYM-BU |  |
+| EC 3.4.16.6 | Aspergillus oryzae | bei der Verarbeitung von Proteinen, beim Brauen von Getränken und bei Backverarbeitungsprozessen |
+| Carboxypeptidase D | NZYM-MK |  |
+| EC 3.4.21.4 | Fusarium venenatum | bei der Verarbeitung von proteinhaltigen Lebensmitteln tierischen und pflanzlichen Ursprungs |
+| Trypsin | NZYM-FG |  |
+| «Serinprotease» |  |  |
+| EC 3.4.21.26 | Trichoderma reesei | beim Brauen von Getränken |
+| Prolyl-Oligopeptidase | DP-Nyq99 |  |
+| EC 3.4.21.62 | Bacillus licheniformis | bei der Verarbeitung von Proteinen, beim Brauen von Getränken und bei Backverarbeitungsprozessen |
+| Subtilisin | NZYM-CB |  |
+| EC 3.4.23.4 | Aspergillus niger | bei der Verarbeitung von Milch und Milcherzeugnissen |
+| Chymosin | DSM29544 |  |
+|  | Aspergillus niger | bei der Verarbeitung von Milch und Milcherzeugnissen |
+|  | DSM32805 |  |
+|  | Kluyveromyces lactis | bei der Verarbeitung von Milch und Milcherzeugnissen |
+|  | CIN |  |
+| EC 3.5.1.1 | Aspergillus niger | bei Backverarbeitungsprozessen und bei der Herstellung von Kartoffelprodukten |
+| Asparaginase | AGN |  |
+| L-Asparagin Amidohydrolase |  |  |
+| EC 3.5.1.2 | Bacillus licheniformis | bei der Verarbeitung von Proteinen und bei Backverarbeitungsprozessen |
+| Glutaminase | NZYM-JQ |  |
+| L-Glutamin Amidohydrolase |  |  |
+| EC 4.1.1.5 | Bacillus licheniformis | bei der Destillation von alkoholischen Getränken und beim Brauen von Getränken |
+| Acetolactate Decarboxylase | NZYM-JB |  |
+| Alpha-Acetolactate Decarboxylase |  |  |
+| EC 4.2.2.10 | Aspergillus niger | bei der Verarbeitung von pektinhaltigen Lebensmitteln wie Obst und Gemüse, bei der Herstellung von Saft, Nektar, Sirup und Rübenzucker |
+| Pektinlyase | NZYM-PN |  |
+| (1→4)-6-O-Methyl-alpha-D-Galakturonan Lyase |  |  |
+| EC 5.3.1.5 | Streptomyces rubiginosus | zur Herstellung von Sirup mit hohem Fruktosegehalt |
+| Xylose Isomerase | DP-PZn37 |  |
+| alpha-D-Xylopyranose-Aldose-Ketose-Isomerase |  |  |
 
 ## Teil B: übrige GVO-Erzeugnisse
 
-| GVO-Erzeugnis | Einzuhaltende Vorschriften |
+| GVO-Erzeugnis | Einzuhaltende Vorschriften / Beschreibung |
 |---|---|
-| GVO-Erzeugnisse, die der Definition nach Artikel 31 Absatz 4 LGV entsprechen und die nach der Verordnung (EG) 2015/2283[^12] in Verkehr gebracht werden dürfen. | Die Vorschriften gemäss den einzelnen Durchführungsbeschlüssen und Meldungen sind einzuhalten. Die im Durchführungsbeschluss oder in der Meldung genannte Person, an die sich der Beschluss oder die Meldung richtet, gilt als Bewilligungsinhaberin oder -inhaber. Das genannte Produkt darf nur durch diese Person oder mit deren Einverständnis durch andere Personen in Verkehr gebracht werden. |
+| GVO-Erzeugnisse, die der Definition nach Artikel 31 Absatz 4 LGV entsprechen und die nach der Verordnung (EU) 2015/2283[^14] in Verkehr gebracht werden dürfen. | Die Vorschriften gemäss den einzelnen Durchführungsbeschlüssen und Meldungen sind einzuhalten. Die im Durchführungsbeschluss oder in der Meldung genannte Person, an die sich der Beschluss oder die Meldung richtet, gilt als Bewilligungsinhaberin oder -inhaber. Das genannte Produkt darf nur durch diese Person oder mit deren Einverständnis durch andere Personen in Verkehr gebracht werden. |
+| Riboflavin<br>Hergestellt durch den gentechnisch veränderten Mikroorganismus *Ashbya gossypii.* | Lebensmittelzusatzstoff zur Verwendung als Farbstoff und zur Anreicherung. |
 
 [^1]: SR 817.02
 [^2]: SR 814.911
@@ -400,6 +533,8 @@ Anhang 3
 [^7]: SR 817.022.16
 [^8]: Verordnung (EG) Nr. 65/2004 der Kommission vom 14. Januar 2004 über ein System für die Entwicklung und Zuweisung spezifischer Erkennungsmarker für genetisch veränderte Organismen, Fassung gemäss ABl. L 10 vom 16.1.2004, S. 5.
 [^9]: [AS 2005 6353; 2006 4987; 2007 2935; 2008 1057; 2013 4139 Ziff. I 1; 2016 3685]
-[^10]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 844).
-[^11]: Eingefügt durch Ziff. I der V des BLV vom 2. Juni 2025, in Kraft seit 1. Juli 2025 (AS 2025 394).
-[^12]: Verordnung (EU) 2015/2283 des Europäischen Parlaments und des Rates vom 25. November 2015 über neuartige Lebensmittel, zur Änderung der Verordnung (EU) Nr. 1169/2011 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 258/97 des Europäischen Parlaments und des Rates und der Verordnung (EG) Nr. 1852/2001 der Kommission, ABl. L 327 vom 11.12.2015, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1381, ABl. L 231 vom 6.9.2019, S. 1.
+[^10]: Aufgehoben durch Ziff. I der V des BLV vom 26. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 811).
+[^11]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023 (AS 2023 844). Aufgehoben durch Ziff. I der V des BLV vom 26. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 811).
+[^12]: Eingefügt durch Ziff. I der V des BLV vom 2. Juni 2025, in Kraft seit 1. Juli 2025 (AS 2025 394).
+[^13]: Eingefügt durch Ziff. I der V des EDI vom 20. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 823).
+[^14]: Verordnung (EU) 2015/2283 des Europäischen Parlaments und des Rates vom 25. November 2015 über neuartige Lebensmittel, zur Änderung der Verordnung (EU) Nr. 1169/2011 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 258/97 des Europäischen Parlaments und des Rates und der Verordnung (EG) Nr. 1852/2001 der Kommission, ABl. L 327 vom 11.12.2015, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1381, ABl. L 231 vom 6.9.2019, S. 1.

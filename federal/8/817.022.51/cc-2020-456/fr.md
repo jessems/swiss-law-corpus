@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/456"
 title: "Ordonnance du DFI du 27 mai 2020 sur les denrées alimentaires génétiquement modifiées (ODAlGM)"
 short: "ODAlGM"
 lang: "fr"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2020-456-20250701-fr-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-456-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI <br>sur les denrées alimentaires génétiquement modifiées
 
 (ODAlGM)
 
-du 27 mai 2020 (État le 1<sup>er</sup> juillet 2025)
+du 27 mai 2020 (État le 1<sup>er</sup> janvier 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -162,17 +162,17 @@ Toute personne utilisant des denrées alimentaires qui sont ou qui contiennent d
 
 L’ordonnance du 23 novembre 2005 sur les denrées alimentaires génétiquement modifiées[^9] est abrogée.
 
-###### Art. 14 Disposition transitoire
+###### Art. 14[^10]
 
-Les denrées alimentaires non conformes à la présente ordonnance peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 30 juin 2021 et remises au consommateur jusqu’à épuisement des stocks.
+###### Art. 14a[^11]
 
-###### Art. 14a[^10] Disposition transitoire de la modification du 8 décembre 2023
-
-Les denrées alimentaires non conformes à la modification du 8 décembre 2023 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 31 janvier 2025 et remises au consommateur jusqu’à épuisement des stocks.
-
-###### Art. 14b[^11] Disposition transitoire relative à la modification du 2 juin 2025
+###### Art. 14b[^12] Disposition transitoire relative à la modification du 2 juin 2025
 
 Les denrées alimentaires non conformes à la modification du 2 juin 2025 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 30 juin 2026 remises au consommateur jusqu’à épuisement des stocks.
+
+###### Art. 14c[^13] Disposition transitoire relative à la modification du 20 novembre 2025
+
+Les denrées alimentaires non conformes à la modification du 20 novembre 2025 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 1<sup>er</sup> janvier 2027 et remises au consommateur jusqu’à épuisement des stocks.
 
 ###### Art. 15 Entrée en vigueur
 
@@ -291,6 +291,8 @@ Annexe 2
 | Maïs Bt11 x MIR162 x MIR604 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × MON‑ØØØ21-9 | aucune |
 | Maïs Bt11 x MIR162 x MIR604 x 1507 x 5307 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS‑Ø15Ø7‑1 × SYN‑Ø53Ø7‑1 × MON‑ØØØ21‑9 | aucune |
 | Maïs DAS-40278-9 | DAS-4Ø278-9 | aucune |
+| Maïs DP202216 | DP-2Ø2216-6 | aucune |
+| Maïs DP915635 | DP-915635-4 | aucune |
 | Maïs GA21 | MON-ØØØ21-9 | aucune |
 | Maïs MIR 162 | SYN-IR162-4 | aucune |
 | Maïs MIR604 | SYN-IR6Ø4-5 | aucune |
@@ -334,61 +336,190 @@ Annexe 2
 
 Annexe 3
 
-(art. 7)
-
 # Produits OGM qui peuvent être mis sur le marché sans autorisation de l’OSAV
 
-## Partie A Enzymes
+## Partie A Enzyme
 
-| Produit OGM | Prescriptions à respecter |
-|---|---|
-| 1,4 alpha-D-glucane glucanohydrolase (EC 3.2.1.1) <br>*Enzyme alimentaire utilisée dans**des processus de**boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus subtilis* <br>(souche NBA) |
-| 1,4 alpha-D-glucane glucanohydrolase (EC 3.2.1.1) <br>*Enzyme alimentaire utilisée dans la transformation de la fécule, dans la production de boissons alcooliques à base de céréales, dans le brassage de boissons à base de céréales et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis*<br>(souche NZYM-AC) |
-| 1,4 alpha-D-glucane glucanohydrolase (EC 3.2.1.1) <br>*Enzyme alimentaire utilisée dans la transformation de la fécule, dans la production de boissons alcooliques à base de céréales, dans le brassage de boissons à base de céréales et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis*<br>(souche NZYM-BC) |
-| Alpha-acétolactate décarboxylase (EC 4.1.1.5) <br>*Enzyme alimentaire utilisée pour**la distillation de**boissons alcooliques et le brassage* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis* <br>(souche NZYM‑JB) |
-| Asparaginase (EC 3.5.1.1) <br>*Enzyme alimentaire utilisée dans des processus de boulangerie et dans la fabrication de produits à base de pommes de terre* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche AGN) |
-| Bêta-D-glucose: oxygène 1-oxydoréductase (EC 1.1.3.4) <br>*Enzyme alimentaire utilisée dans**des processus de**boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus orzyae* <br>(souche NZYM‑KP) |
-| Bêta-D-glucose: oxygène 1-oxydoréductase (EC 1.1.3.4) <br>*Enzyme alimentaire utilisée dans**des processus de**boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche ZGL) |
-| Bêta-galactosidase (EC 3.2.1.23) <br>*Enzyme alimentaire utilisée dans la trans**formation du lait et des produits laitiers* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis*<br>(souche NZYM-BT) |
-| Bêta-galactosidase (EC 3.2.1.23) <br>*Enzyme alimentaire utilisée dans les denrées alimentaires contenant du lactose* | Produite par le micro-organisme génétiquement modifié *Kluyveromyces lactis* <br>(souche KLA) |
-| Bêta-galactosidase (EC 3.2.1.23) <br>*Enzyme alimentaire utilisée dans les denrées alimentaires contenant du lactose* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche TOL) |
-| Carboxypeptidase D (EC 3.4.16.6) <br>*Enzyme alimentaire utilisée dans la transformation de protéines, dans le brassage et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus oryzae**<br>*(souche NZYM-MK) |
-| Chymosine (EC 3.4.23.4) <br>*Enzyme alimentaire utilisée dans la trans**formation du lait et des produits laitiers* | Produite par le micro-organisme génétiquement modifié *Kluyveromyces lactis* <br>(souche CIN) |
-| Chymosine (EC 3.4.23.4) <br>*Enzyme alimentaire utilisée dans la trans**formation du lait et des produits laitiers* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger*<br>(souche DSM32805) |
-| Endo-1,4-bêta-xynalase (EC 3.2.1.8) <br>*Enzyme alimentaire utilisée dans la transformation de la fécule, dans**<br>la production de boissons alcooliques à base de céréales**, dans le brassage de boissons à base de céréales et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus oryzae* <br>(souche NZYM‑FB) |
-| Endo-1,4-bêta-xynalase (EC 3.2.1.8) <br>*Enzyme alimentaire utilisée dans la transformation de la fécule de denrées alimentaires contenant des céréales, dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis* <br>(souche NZYM‑CE) |
-| Endo-1,4-bêta-xynalase (EC 3.2.1.8) <br>*Enzyme alimentaire utilisée dans la transformation de la fécule de denrées alimentaires contenant des céréales, dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus oryzae**<br>*(souche NZYM‑FA) |
-| Endo-1,4-bêta-xynalase (EC 3.2.1.8) <br>*Enzyme alimentaire utilisée pour le brassage et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche XEA) |
-| Endo-1,4-bêta-xynalase (EC 3.2.1.8) <br>*Enzyme alimentaire utilisée dans la transformation de la fécule, dans la production de boissons alcooliques à base de céréales, dans le brassage de boissons à base de céréales et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche XYL) |
-| Glucane 1,4‐alpha-maltohydrolase (EC 3.2.1.133) <br>*Enzyme alimentaire utilisée dans des**processus de**boulangerie* | Produite par le micro-organisme génétiquement modifié *Saccharomyces cerevisiae**<br>*(souche LALL-MA) |
-| Glucane 1,4‐alpha-maltohydrolase (EC 3.2.1.133) <br>*Enzyme alimentaire utilisée dans**la transformation de**la fécule dans**des processus**de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus subtilis* <br>(souche NZYM-OC) |
-| Glucane 1,4‐alpha‐maltohydrolase (EC 3.2.1.133) <br>*Enzyme alimentaire utilisée dans**la transformation**de la fécule dans**des processus**de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus subtilis* <br>(souche NZYM-SO) |
-| Glucane 1,4‐alpha‐maltohydrolase (EC 3.2.1.133) <br>*Enzyme alimentaire utilisée dans**la transformation**de la fécule dans**des processus**de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus subtilis* <br>(souche ROM) |
-| Glucane 1,4-alpha-glucosidase (EC 3.2.1.3) <br>*Enzyme alimentaire utilisée dans la transformation de la fécule, dans la production de boissons alcooliques à base de céréales, dans le brassage de boissons à base de céréales et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche NZYM-BE) |
-| Glucane -1,4-alpha-maltohydrolase (EC 3.2.1.133) <br>*Enzyme alimentaire utilisée dans la transformation de la fécule, dans le brassage et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis*<br>(souche NZYM-FR) |
-| Glucane -1,4-alpha-maltohydrolase (EC 3.2.1.133) <br>*Enzyme alimentaire utilisée dans la transformation de la fécule, dans le brassage et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis*<br>(souche NZYM-CY) |
-| Glucane -1,4-alpha-maltohydrolase (EC 3.2.1.133) <br>*Enzyme alimentaire utilisée dans la transformation de la fécule, dans le brassage et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis*<br>(souche NZYM-SD) |
-| Glucane -1,4alpha-maltohydrolase (EC 3.2.1.133)<br>*Enzyme alimentaire utilisée dans la transformation de la fécule et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus subtilis* <br>(souche MAM) |
-| Glutaminase (EC 3.5.1.2) <br>*Enzyme alimentaire utilisée dans la transformation de protéines et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis*<br>(souche NZYM-JQ) |
-| Leucyl-aminopeptidase (EC 3.4.11.1) <br>*Enzyme alimentaire utilisée dans la transformation de protéines, dans le brassage et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus oryzae**<br>*(souche NZYM-BU) |
-| Pectine-lyase (EC 4.2.2.10) <br>*Enzyme alimentaire utilisée dans la transformation de denrées alimentaires contenant de la pectine, comme les fruits et légumes, et dans la production de jus, de nectar,**de sirop**et de sucre de betterave* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger**<br>*(souche NZYM-PN) |
-| Peroxidase (EC 1.11.1.7) <br>*Enzyme alimentaire utilisée dans la transformation de lactosérum* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche MOX) |
-| Phospholipase A2 (EC 3.1.1.4) <br>*Enzyme alimentaire utilisée dans la transformation des œufs et des huiles et graisses végétales crues ainsi que dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche PLA-54). |
-| Phospholipase C (EC 3.1.4.3) <br>*Enzyme alimentaire utilisée dans la transformation d’huiles et de graisses* | Produite par le micro-organisme génétiquement modifié *Komagataella phaffii* <br>(souche PRF) |
-| Protéase à sérine (trypsine) (EC 3.4.21.4) <br>*Enzyme alimentaire utilisée dans la transformation d’aliments d’origine animale et végétale contenant des protéines* | Produite par le micro-organisme génétiquement modifié *Fusarium venenatum* <br>(souche NZYM‑FG) |
-| Pullulanase (EC 3.2.1.41) <br>*Enzyme alimentaire utilisée dans la transformation de la fécule et dans le brassage* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis*<br>(souche NZYM-LU) |
-| Subtilisine (EC 3.4.21.62) <br>*Enzyme alimentaire utilisée dans la transformation de protéines, dans le brassage et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis*<br>(souche NZYM-CB) |
-| Triacylglycérol lipase (EC 3.1.1.3) <br>*Enzyme alimentaire utilisée pour l’hydrolyse des graisses dans le brassage de boissons à base de céréales et dans des processus de boulangerie, ainsi que pour la transformation d’huiles et de graisses* | Produite par le micro-organisme génétiquement modifié *Aspergillus orzyae* <br>(souche NZYM‑AL) |
-| Triacylglycérol lipase (EC 3.1.1.3) <br>*Enzyme alimentaire utilisée pour l’hydrolyse des graisses de denrées alimentaires contenant des céréales dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus orzyae* <br>(souche NZYM‑LH) |
-| Triacylglycérol lipase (EC 3.1.1.3) <br>*Enzyme alimentaire utilisée dans la transformation d’œufs, d’huiles et de graisses* | Produite par le micro-organisme génétiquement modifié *Aspergillus orzyae* <br>(souche NZYM‑FL) |
-| Triacylglycérol lipase (EC 3.1.1.3) <br>*Enzyme alimentaire utilisée dans des**processus de**boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche LFS) |
-| Triacylglycérol lipase (EC 3.1.1.3) <br>*Enzyme alimentaire utilisée dans des processus de boulangerie et dans la trans**formation de protéines, d’œufs, d’ovoproduits et de**produits**à base de viande* | Produite par le micro-organisme génétiquement modifié *Aspergillus oryzae**<br>*(souche NZYM-PH) |
+| **Numéro EC**<br>*Nom établi (nom accepté)*<br>Nom systématique | ***Organisme producteur*** <br>Souche | **Utilisation** |
+|---|---|---|
+| EC 1.1.3.4 | Aspergillus niger | Processus de boulangerie |
+| Glucose oxydase | ZGL |  |
+| bêta-D-glucose: oxygène 1-oxydoréductase |  |  |
+|  | Aspergillus oryzae | Processus de boulangerie |
+|  | NZYM-KP |  |
+| EC 1.11.1.7 | Aspergillus niger | Transformation de lactosérum |
+| Peroxydase | MOX |  |
+| Donneur phénolique: peroxyde d’hydrogène oxydoréductase |  |  |
+| EC 3.1.1.3 | Aspergillus niger | Processus de boulangerie |
+| Triacylglycérol lipase | LFS |  |
+| Triacylglycérol acylhydrolase |  |  |
+|  | Aspergillus oryzae | Brassage de boissons à base de céréales, processus de boulangerie et transformation d’huiles et de graisses |
+|  | NZYM-AL |  |
+|  | Aspergillus oryzae | Transformation d’œufs, d’huiles et de graisses |
+|  | NZYM-FL |  |
+|  | Aspergillus oryzae | Processus de boulangerie et autres processus à base de céréales |
+|  | NZYM-LH |  |
+|  | Aspergillus oryzae | Brassage de boissons à base de céréales, processus de boulangerie, transformation de protéines, ainsi que transformation d’œufs, d’ovoproduits et de produits à base de viande |
+|  | NYM-PH |  |
+|  | Komagataella phaffii | Processus de boulangerie |
+|  | LALL-LI2 |  |
+|  | Trichoderma reesei | Processus de boulangerie et autres processus à base de céréales |
+|  | RF10625 |  |
+| EC 3.1.1.4 | Aspergillus niger | Transformation des œufs et des huiles et graisses végétales crues, ainsi que processus de boulangerie |
+| Phospholipase A2 | PLA-54 |  |
+| Phosphatidylcholine 2-acylhydrolase |  |  |
+| EC 3.1.1.5 | Aspergillus niger | Transformation de l’amidon utilisé pour produire le sirop de glucose et d’autres hydrolysats d’amidon |
+| Lysophospholipase | NZYM-LP |  |
+| 2-Lysophosphatidylcholine acylhydrolase |  |  |
+|  | Trichoderma reesei | Transformation de l’amidon utilisé pour produire le sirop de glucose et d’autres hydrolysats d’amidon |
+|  | DP-Nyc81 |  |
+| EC 3.1.1.32 | Aspergillus oryzae | Processus de boulangerie |
+| Phospholipase A1 | NZYM-LJ |  |
+| Phosphatidylcholine 1-acylhydrolase |  |  |
+| EC 3.1.4.3 | Komagataella phaffii | Transformation d’huiles et de graisses |
+| Phospholipase C | PRF |  |
+| Phosphatidylcholine cholinphosphohydrolase |  |  |
+| EC 3.2.1.1 | Aspergillus niger | Transformation de l’amidon, production de boissons alcooliques à base de céréales, brassage de boissons à base de céréales, ainsi que production de sirop de glucose et d’autres hydrolysats d’amidon |
+| alpha-amylase | NZYM-MC |  |
+| 4-alpha-D-glucane glucanohydrolase |  |  |
+|  | Aspergillus niger | Transformation de l’amidon, production de boissons alcooliques à base de céréales, brassage de boissons à base de céréales, ainsi que production de sirop de glucose et d’autres hydrolysats d’amidon |
+|  | NZYM-SB |  |
+|  | Bacillus licheniformis | Transformation de l’amidon, production de boissons alcooliques à base de céréales, brassage de boissons à base de céréales et processus de boulangerie |
+|  | DP-Dzb25 |  |
+|  | Bacillus licheniformis | Transformation de l’amidon, production de boissons alcooliques à base de céréales, brassage de boissons à base de céréales et processus de boulangerie |
+|  | DP-Dzb45 |  |
+|  | Bacillus licheniformis | Transformation de l’amidon, production de boissons alcooliques à base de céréales, brassage de boissons à base de céréales, ainsi que production de sirop de glucose et d’autres hydrolysats d’amidon |
+|  | DP-Dzb105 |  |
+|  | Bacillus licheniformis | Transformation de l’amidon, production de boissons alcooliques à base de céréales, brassage de boissons à base de céréales, ainsi que production de sirop de glucose et d’autres hydrolysats d’amidon |
+|  | DP-Dzb106 |  |
+|  | Bacillus licheniformis | Transformation de l’amidon, production de boissons alcooliques à base de céréales, brassage de boissons à base de céréales et processus de boulangerie |
+|  | NZYM-AC |  |
+|  | Bacillus licheniformis | Transformation de l’amidon, production de boissons alcooliques à base de céréales, brassage de boissons à base de céréales, ainsi que production de sirop de glucose et d’autres hydrolysats d’amidon |
+|  | NZYM-AN |  |
+|  | Bacillus licheniformis | Transformation de l’amidon, production de boissons alcooliques à base de céréales, brassage de boissons à base de céréales, ainsi que production de sirop de glucose et d’autres hydrolysats d’amidon |
+|  | NZYM-AV |  |
+|  | Bacillus licheniformis | Transformation de l’amidon, production de boissons alcooliques à base de céréales, brassage de boissons à base de céréales, ainsi que production de sirop de glucose et d’autres hydrolysats d’amidon |
+|  | NZYM-AY |  |
+|  | Bacillus licheniformis | Transformation de l’amidon, production de boissons alcooliques à base de céréales, brassage de boissons à base de céréales et processus de boulangerie |
+|  | NZYM-BC |  |
+|  | Bacillus subtilis | Processus de boulangerie |
+|  | NBA |  |
+| EC 3.2.1.2 | Bacillus licheniformis | Transformation de l’amidon et production de sirop de glucose |
+| bêta-amylase | NZYM-JA |  |
+| 4-alpha-D-glucane maltohydrolase |  |  |
+| EC 3.2.1.3 | Aspergillus niger | Transformation de l’amidon, production de boissons alcooliques, brassage de boissons à base de céréales et processus de boulangerie |
+| Glucane 1,4-alpha-glucosidase | NZYM-BE |  |
+| 4-alpha-D-glucane glucanohydrolase |  |  |
+|  | Aspergillus niger | Transformation de l’amidon, production de boissons alcooliques, brassage de boissons à base de céréales et processus de boulangerie |
+|  | NZYM-BF |  |
+|  | Aspergillus niger | Transformation de l’amidon, production de boissons alcooliques, brassage de boissons à base de céréales et processus de boulangerie |
+|  | NZYM-BW |  |
+|  | Aspergillus niger | Transformation de l’amidon, production de boissons alcooliques, brassage de boissons à base de céréales et processus de boulangerie |
+|  | NZYM-BX |  |
+|  | Aspergillus niger | Transformation de l’amidon, production de boissons alcooliques, brassage de boissons à base de céréales et processus de boulangerie |
+|  | NZYM-DM |  |
+|  | Aspergillus niger | Transformation de l’amidon, production de boissons alcooliques, brassage de boissons à base de céréales et processus de boulangerie |
+|  | NZYM-EE |  |
+| C 3.2.1.4 | Trichoderma reesei | Transformation de l’amidon, production de boissons alcooliques à base de céréales et brassage de boissons à base de céréales |
+| Cellulase | DP-Nzc36 |  |
+| 4-(1,3;1,4)-bêta-D-glucane glucanohydrolase |  |  |
+| EC 3.2.1.6 | Bacillus subtilis | Production de boissons alcooliques et brassage de boissons |
+| Endo 1,3(4)-bêta-glucanase | DP-Ezm28 |  |
+| 3-(1→3;1→4)-bêta-D-glucane 3(4)-glucanohydrolase |  |  |
+| EC 3.2.1.8 | Aspergillus niger | Brassage de boissons et processus de boulangerie |
+| Endo 1,4-bêta-xylanase | XEA |  |
+| 4-bêta-D-xylane xylanhydrolase |  |  |
+|  | Aspergillus niger | Transformation de l’amidon, production de boissons alcooliques à base de céréales, brassage de boissons à base de céréales et processus de boulangerie |
+|  | XYL |  |
+|  | Aspergillus oryzae | Transformation de l’amidon de denrées alimentaires contenant des céréales et processus de boulangerie |
+|  | NZYM-FA |  |
+|  | Aspergillus oryzae | Transformation de l’amidon, production de boissons alcooliques à base de céréales, brassage de boissons à base de céréales et processus de boulangerie |
+|  | NZYM-FB |  |
+|  | Bacillus licheniformis | Transformation de l’amidon de denrées alimentaires contenant des céréales et processus de boulangerie |
+|  | NZYM-CE |  |
+|  | Trichoderma reesei | Transformation de l’amidon, production de boissons alcooliques à base de céréales, brassage de boissons à base de céréales et processus de boulangerie |
+|  | DP-Nzd22 |  |
+|  | Trichoderma reesei | Transformation de l’amidon et production de boissons alcooliques |
+|  | DP-Nzd72 |  |
+| EC 3.2.1.23 | Aspergillus niger | Denrées alimentaires contenant du lactose |
+| bêta-galactosidase | TOL |  |
+| bêta-D-galactoside galactohydrolase |  |  |
+|  | Bacillus licheniformis | Transformation du lait et des produits laitiers |
+|  | NZYM-BT |  |
+|  | Kluyveromyces lactis | Denrées alimentaires contenant du lactose |
+|  | KLA |  |
+| EC 3.2.1.41 | Bacillus licheniformis | Transformation de l’amidon, brassage de boissons, ainsi que production de boissons alcooliques et de sirop de glucose |
+| Pullulanase | DP-Dzp39 |  |
+| Pullulane 6-alpha-glucanhydrolase |  |  |
+|  | Bacillus licheniformis | Brassage de boissons, ainsi que production de boissons alcooliques et de sirop de glucose |
+|  | DP-Dzp107 |  |
+|  | Bacillus licheniformis | Transformation de l’amidon et brassage de boissons |
+|  | NZYM-LU |  |
+|  | Bacillus subtilis | Transformation de l’amidon, brassage de boissons, ainsi que production de boissons alcooliques et de sirop de glucose |
+|  | NZYM-AK |  |
+| EC 3.2.1.60 | Bacillus licheniformis | Transformation de l’amidon et processus de boulangerie |
+| Glucane 1,4-alpha-maltotetraohydrolase | DP-Dzf24 |  |
+| 4-alpha-D-glucane maltotétraohydrolase |  |  |
+|  | Bacillus licheniformis | Production de produits de boulangerie et transformation de l’amidon utilisé pour la production de sirop de glucose et d’autres hydrolats d’amidon |
+|  | DP-Dzf95 |  |
+| EC 3.2.1.133 | Bacillus licheniformis | Production de boissons alcooliques et transformation de l’amidon utilisé dans des processus de boulangerie, le brassage de boissons et la production de sirop de glucose |
+| Glucane 1,4-alpha-maltohydrolase | DP-Dzr50 |  |
+| 4-alpha-D-glucane alpha-maltohydrolase |  |  |
+|  | Bacillus licheniformis | Transformation de l’amidon, brassage de boissons et processus de boulangerie |
+|  | NZYM-CY |  |
+|  | Bacillus licheniformis | Transformation de l’amidon, brassage de boissons et processus de boulangerie |
+|  | NZYM-FR |  |
+|  | Bacillus licheniformis | Transformation de l’amidon, brassage de boissons et processus de boulangerie |
+|  | NZYM-SD |  |
+|  | Bacillus subtilis | Transformation de l’amidon et processus de boulangerie |
+|  | MAM |  |
+|  | Bacillus subtilis | Transformation de l’amidon et processus de boulangerie |
+|  | NZYM-OC |  |
+|  | Bacillus subtilis | Transformation de l’amidon et processus de boulangerie |
+|  | NZYM-SO |  |
+|  | Bacillus subtilis | Transformation de l’amidon et processus de boulangerie |
+|  | ROM |  |
+|  | Saccharomyces cerevisiae | Processus de boulangerie |
+|  | LALL-MA |  |
+| EC 3.4.11.1 | Aspergillus oryzae | Transformation de protéines, brassage de boissons et processus de boulangerie |
+| Leucyl aminopeptidase | NZYM-BU |  |
+| EC 3.4.16.6 | Aspergillus oryzae | Transformation de protéines, brassage de boissons et processus de boulangerie |
+| Carboxypeptidase D | NZYM-MK |  |
+| EC 3.4.21.4 | Fusarium venenatum | Transformation de protéines, brassage de boissons et processus de boulangerie |
+| Trypsine | NZYM-FG |  |
+| Protéase à sérine |  |  |
+| EC 3.4.21.26 | Trichoderma reesei | Brassage de boissons |
+| Prolyl oligopeptidase | DP-Nyq99 |  |
+| EC 3.4.21.62 | Bacillus licheniformis | Transformation de protéines, brassage de boissons et processus de boulangerie |
+| Subtilisine | NZYM-CB |  |
+| EC 3.4.23.4 | Aspergillus niger | Transformation du lait et des produits laitiers |
+| Chymosine | DSM29544 |  |
+|  | Aspergillus niger | Transformation du lait et des produits laitiers |
+|  | DSM32805 |  |
+|  | Kluyveromyces lactis | Transformation du lait et des produits laitiers |
+|  | CIN |  |
+| EC 3.5.1.1 | Aspergillus niger | Processus de boulangerie et fabrication de produits à base de pommes de terre |
+| Asparaginase | AGN |  |
+| L-asparagine amidohydrolase |  |  |
+| EC 3.5.1.2 | Bacillus licheniformis | Transformation de protéines et processus de boulangerie |
+| Glutaminase | NZYM-JQ |  |
+| L-glutamine amidohydrolase |  |  |
+| EC 4.1.1.5 | Bacillus licheniformis | Distillation de boissons alcooliques et brassage de boissons |
+| Acétolactate décarboxylase | NZYM-JB |  |
+| alpha-acétolactate décarboxylase |  |  |
+| EC 4.2.2.10 | Aspergillus niger | Transformation de denrées alimentaires contenant de la pectine, comme les fruits et légumes, et production de jus, de nectar, de sirop, et de sucre de betterave |
+| Pectine lyase | NZYM-PN |  |
+| (1→4)-6-O-méthyl-alpha-D-galacturonane lyase |  |  |
+| EC 5.3.1.5 | Streptomyces rubiginosus | Production de sirop à haute teneur en fructose |
+| Xylose isomérase | DP-PZn37 |  |
+| alpha-D-xylopyranose aldose cétose isomérase |  |  |
 
 ## Partie B Autres produits OGM
 
-| Produit OGM | Prescriptions à respecter |
+| Produit OGM | Prescriptions à respecter / Description |
 |---|---|
-| Produits OGM qui correspondent à la définition de l’art. 31, al. 4, ODAlOUs et qui peuvent être mis sur le marché en vertu du règlement (CE) 2015/2283[^12] | Les prescriptions découlant des décisions d’exécution et des notifications doivent être respectées. La personne figurant dans la décision d’exécution ou la notification, à qui la décision ou la notification est destinée, est considérée comme le titulaire de l’autorisation. Le produit cité ne peut être mis sur le marché que par cette personne ou, avec son accord, par d’autres personnes. |
+| Produits OGM qui correspondent à la définition de l’art. 31, al. 4, ODAlOUs et qui peuvent être mis sur le marché en vertu du règlement (UE) 2015/2283[^14]. | Les prescriptions découlant des décisions d’exécution et des notifications doivent être respectées. La personne mentionnée dans la décision d’exécution ou la notification, à qui la décision ou la notification est destinée, est réputée titulaire de l’autorisation. Le produit cité ne peut être mis sur le marché que par cette personne ou par des personnes ayant obtenu son accord. |
+| Riboflavine<br>Produit à l’aide du microorganisme génétiquement modifié *Ashbya gossypii*. | Additif alimentaire utilisé comme colorant à des fins d’enrichissement. |
 
 [^1]: RS 817.02
 [^2]: RS 814.911
@@ -398,7 +529,9 @@ Annexe 3
 [^6]: Règlement (CE) no 1829/2003 du Parlement européen et du Conseil du 22 septembre 2003 concernant les denrées alimentaires et les aliments pour animaux génétiquement modifiés; modifié en dernier lieu par le règlement (CE) no 298/2008 JO L 97 du 9.4.2008, p. 64.
 [^7]: RS 817.022.16
 [^8]: Règlement (CE) no 65/2004 de la Commission du 14 janvier 2004 instaurant un système pour l’élaboration et l’attribution d’identificateurs uniques pour les organismes génétiquement modifiés, version du JO L 10 du 16.1.2004, p. 5.
-[^9]: [RO 2005 6353, 2006 4987, 2007 2935, 2008 1057, 2013 4139 ch. I 1, 2016 3685]
-[^10]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 844).
-[^11]: Introduit par le ch. I de l’O de l’OSAV du 2 juin 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 394).
-[^12]: Règlement (UE) 2015/2283 du Parlement européen et du Conseil du 25 novembre 2015 relatif aux nouveaux aliments, modifiant le règlement (UE) no 1169/2011 du Parlement européen et du Conseil et abrogeant le règlement (CE) no 258/97 du Parlement européen et du Conseil et le règlement (CE) no 1852/2001 de la Commission JO L 327 du 11.12.2015, p. 1; modifié en dernier lieu par le règlement (EU) 2019/1381, JO L 231 du 6.9.2019, p. 1
+[^9]: [RO 2005 6353; 2006 4987; 2007 2935; 2008 1057; 2013 4139 ch. I 1; 2016 3685]
+[^10]: Abrogé par le ch. I de l’O de l’OSAV du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 811).
+[^11]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023 (RO 2023 844). Abrogé par le ch. I de l’O de l’OSAV du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 811).
+[^12]: Introduit par le ch. I de l’O de l’OSAV du 2 juin 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 394).
+[^13]: Introduit par le ch. I de l’O du DFI du 20 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 823).
+[^14]: Règlement (UE) no 2015/2283 du Parlement européen et du Conseil du 25 novembre 2015 relatif aux nouveaux aliments, modifiant le règlement (UE) no 1169/2011 du Parlement européen et du Conseil et abrogeant le règlement (CE) no 258/97 du Parlement européen et du Conseil et le règlement (CE) no 1852/2001 de la Commission, JO L 327 du 11.12.2015, p. 1; modifié en dernier lieu par le règlement (EU) 2019/1381, JO L 231 du 6.9.2019, p. 1.
