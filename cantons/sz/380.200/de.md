@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.200"
 title: "Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/219127/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16862"
 format: "pdf-layout"
 ---
@@ -62,29 +62,30 @@ Die im Rahmen dieses Gesetzes tätigen Personen sind unter Vorbehalt von § 3 f.
 - a) zur Deckung der Verfahrenskosten, die die Bevorschussung betreffen;
 - b) zur Tilgung ausgerichteter Vorschüsse;
 - c) zur Deckung der Verfahrenskosten, die die Inkassohilfe betreffen;
-- d) zur Tilgung von Unterhaltsbeiträgen.
+
+zur Tilgung von Unterhaltsbeiträgen.
 
 <sup>2</sup> Hat der unterhaltspflichtige Schuldner an mehrere Berechtigte zu leisten, werden die eingehenden Zahlungen anteilmässig an die einzelnen Verpflichtungen angerechnet.
 
 # II. Inkassohilfe
 
-###### § 8 Zuständigkeit – a) Allgemein
+###### § 8[^2] Zuständigkeit – a) Allgemein
 
-<sup>1</sup> Die Inkassohilfe ist Sache der Gemeinden. Der Vollzug wird der Ausgleichskasse Schwyz übertragen.
+<sup>1</sup> Die Inkassohilfe ist Sache der Gemeinden. Der Vollzug wird der Sozialversicherungsanstalt Schwyz übertragen.
 
-<sup>2</sup> Die Ausgleichskasse Schwyz:
+<sup>2</sup> Die Sozialversicherungsanstalt Schwyz:
 
-- a) leistet für die in einem Unterhaltstitel festgelegten Unterhaltsbeiträge Inkassohilfe gemäss der Verordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen vom 6. Dezember 2019 (Inkassohilfeverordnung, InkHV);[^2]
+- a) leistet für die in einem Unterhaltstitel festgelegten Unterhaltsbeiträge Inkassohilfe gemäss der Verordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen vom 6. Dezember 2019 (Inkassohilfeverordnung, InkHV);[^3]
 - b) ist die nach Art. 217 Abs. 2 des Schweizerischen Strafgesetzbuches (StGB) bezeichnete Stelle;
-- c) ist die kantonale Übermittlungs- und Empfangsstelle nach dem Übereinkommen über die Geltendmachung von Unterhaltsansprüchen im Ausland vom 20. Juni 1956.[^3]
+- c) ist die kantonale Übermittlungs- und Empfangsstelle nach dem Übereinkommen über die Geltendmachung von Unterhaltsansprüchen im Ausland vom 20. Juni 1956.[^4]
 
 <sup>3</sup> Der Regierungsrat erlässt die notwendigen Vollzugsbestimmungen.
 
-###### § 9 b) Finanzierung und Revision
+###### § 9[^5] b) Finanzierung und Revision
 
-<sup>1</sup> Die Kosten der Ausgleichskasse Schwyz für die Inkassohilfe werden von den Gemeinden nach ihrer Einwohnerzahl getragen.
+<sup>1</sup> Die Kosten der Sozialversicherungsanstalt Schwyz für die Inkassohilfe werden von den Gemeinden nach ihrer Einwohnerzahl getragen.
 
-<sup>2</sup> Die Geschäftsführung ist jährlich einmal durch die Revisionsstelle der Ausgleichskasse Schwyz zu überprüfen
+<sup>2</sup> Die Geschäftsführung ist jährlich einmal durch die Revisionsstelle der Sozialversicherungsanstalt Schwyz zu überprüfen.
 
 ###### § 10 Anspruch
 
@@ -95,13 +96,13 @@ Anspruch auf Inkassohilfe haben folgende Personen mit zivilrechtlichem Wohnsitz 
 
 # III. Bevorschussung
 
-###### § 11 Zuständigkeit
+###### § 11[^6] Zuständigkeit
 
 <sup>1</sup> Die Gemeinde am zivilrechtlichen Wohnsitz des unterhaltsberechtigten Kindes im Sinne von Art. 276 ZGB ist für die Bevorschussung zuständig.
 
 <sup>2</sup> Die Höhe und Dauer werden von der Fürsorgebehörde festgelegt.
 
-<sup>3</sup> Die Gemeinden können die Bevorschussung vertraglich an die Ausgleichskasse Schwyz übertragen. Diese trifft die gesetzlich und verfahrensrechtlich vorgesehenen Anordnungen.
+<sup>3</sup> Die Gemeinden können die Bevorschussung vertraglich an die Sozialversicherungsanstalt Schwyz übertragen. Diese trifft die gesetzlich und verfahrensrechtlich vorgesehenen Anordnungen.
 
 ###### § 12 Gegenstand
 
@@ -155,9 +156,9 @@ Die bei Inkrafttreten dieses Gesetzes hängigen Gesuche für die Inkassohilfe un
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a) § 22b des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 14. September 1978;[^4]
-- b) §§ 8 Bst. d und 10 Bst. d des Sozialhilfegesetzes vom 18. Mai 1983;[^5]
-- c) Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für Kinder vom 24. April 1985.[^6]
+- a) § 22b des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 14. September 1978;[^7]
+- b) §§ 8 Bst. d und 10 Bst. d des Sozialhilfegesetzes vom 18. Mai 1983;[^8]
+- c) Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für Kinder vom 24. April 1985.[^9]
 
 ###### § 19 Referendum, Veröffentlichung und Inkrafttreten
 
@@ -165,12 +166,15 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^7]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^10]
 
-[^1]: GS 26-50.
-[^2]: BBl 2019 2390 ff.
-[^3]: SR 0.274.15.
-[^4]: SRSZ 210.100.
-[^5]: SRSZ 380.100.
-[^6]: GS 17-552.
-[^7]: 1. Januar 2022 (Abl 2021 2579).
+[^1]: GS 26-50 mit Änderungen vom 21. Mai 2025 (Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung, GS 27-67g).
+[^2]: Abs. 1 und Abs. 2 Einleitungssatz in der Fassung vom 21. Mai 2025.
+[^3]: BBl 2019 2390 ff.
+[^4]: SR 0.274.15.
+[^5]: Abs. 1 und 2 in der Fassung vom 21. Mai 2025.
+[^6]: Abs. 3 in der Fassung vom 21. Mai 2025.
+[^7]: SRSZ 210.100.
+[^8]: SRSZ 380.100.
+[^9]: GS 17-552.
+[^10]: 1. Januar 2022 (Abl 2021 2579); Änderungen vom 21. Mai 2025 am 1. Januar 2026 (Abl 2025 2274) in Kraft getreten.
