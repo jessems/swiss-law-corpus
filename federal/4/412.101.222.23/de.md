@@ -4,8 +4,8 @@ sr: "412.101.222.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/615"
 title: "Verordnung des SBFI vom 11. Oktober 2016 über die berufliche Grundbildung Hotel-Kommunikationsfachfrau/Hotel-Kommunikationsfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/615/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2016-615-20240401-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/615/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2016-615-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<br>über die berufliche Grundbildung <br>Hotel-Kommunikationsfachfrau/<br>Hotel-Kommunikationsfachmann <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 11. Oktober 2016 (Stand am 1. April 2024)
+vom 11. Oktober 2016 (Stand am 1. Januar 2026)
 
 | 79200 | Hotel-Kommunikationsfachfrau/<br>Hotel-Kommunikationsfachmann EFZ Spécialiste en communication hôtelière CFC Impiegata in comunicazione alberghiera/<br>Impiegato in comunicazione alberghiera AFC |
 |---|---|
@@ -126,7 +126,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>2</sup> Geringfügige Abweichungen von der vorgegebenen Anzahl der Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.[^9]
 
 <sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
@@ -177,30 +177,32 @@ Der Bildungsplan hat folgenden Inhalt:
   - 3. dem Anforderungsniveau des Berufes.
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
 
-<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^9]
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^10]
 
-# 6. Abschnitt: Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
+# 6. Abschnitt: Fachliche Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb[^11]
 
-###### Art. 10 Fachliche Mindestanforderungen an Berufsbildnerinnen und Berufsbildner
+###### Art. 10 Fachliche Anforderungen an die Berufsbildnerinnen und Berufsbildner[^12]
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^13]
 
 - a. Hotel-Kommunikationsfachfrau EFZ oder Hotel-Kommunikationsfachmann EFZ mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
 - b. eidgenössisches Fähigkeitszeugnis eines gastgewerblichen Berufs mit den notwendigen Berufskenntnissen im Bereich der Hotel-Kommunikationsfachfrau EFZ und des Hotel-Kommunikationsfachmanns EFZ und mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
 - c. einschlägiger Abschluss der höheren Berufsbildung;
 - d. einschlägiger Hochschulabschluss mit mindestens fünf Jahren beruflicher Praxis im Lehrgebiet.
 
-###### Art. 11 Höchstzahl der Lernenden
+###### Art. 11[^14] Höchstzahl der Lernenden
 
-<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
+<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 80 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
-<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
+<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 80 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
 
 <sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.
 
 <sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+
+<sup>6</sup> Der Betrieb organisiert die Arbeitszeit der Berufsbildnerinnen oder Berufsbildner und Fachkräfte so, dass die Lernenden während der beruflichen Praxis von einer Berufsbildnerin oder einem Berufsbildner oder von einer Fachkraft beaufsichtigt sind.
 
 # 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentationen
 
@@ -260,15 +262,8 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 2 | Gestalten und Organisieren von Marketingmassnahmen und Kooperationen Organisieren und Umsetzen von administrativen Arbeitsprozessen | 30 % |
 | 3 | handlungskompetenzbereichübergreifendes Fachgespräch | 30 % |
 
-- b. Berufskenntnisse, im Umfang von drei Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Der Qualifikationsbereich Berufskenntnisse wird schriftlich geprüft; er umfasst die folgenden Handlungskompetenzbereiche mit den nachstehenden Gewichtungen:
-
-| Position | Handlungskompetenzbereiche | Dauer | Gewichtung |
-|---|---|---|---|
-| 1 | Beraten und Betreuen von Gästen und Partnern | 70 Min. | 40 % |
-| 2 | Gestalten und Organisieren von Marketingmassnahmen und Kooperationen | 40 Min. | 20 % |
-| 3 | Organisieren und Umsetzen von administrativen Arbeitsprozessen | 70 Min. | 40 % |
-
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b.[^15] …
+- c.[^16] Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^17] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -289,10 +284,9 @@ Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 
 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
 
-- a. praktische Arbeit: 40 %;
-- b. Berufskenntnisse: 20 %;
-- c. Allgemeinbildung: 20 %;
-- d. Erfahrungsnote: 20 %.
+- a. praktische Arbeit: 50 %;
+- b. Allgemeinbildung: 20 %;
+- c. Erfahrungsnote: 30 %.[^18]
 
 ###### Art. 20 Wiederholungen
 
@@ -308,11 +302,10 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 <sup>2</sup>
 
-Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
+Für die Berechnung der Gesamtnote werden in diesem Fall die einzelnen Noten wie folgt gewichtet:
 
-- a. praktische Arbeit: 50 %;
-- b. Berufskenntnisse: 30 %;
-- c. Allgemeinbildung: 20 %.
+- a. praktische Arbeit: 80 %;
+- b. Allgemeinbildung: 20 %.[^19]
 
 # 9. Abschnitt: Ausweise und Titel
 
@@ -365,9 +358,19 @@ Sie hat insbesondere folgende Aufgaben:
 
 <sup>4</sup> Die zuständigen Behörden der Kantone haben jederzeit Zutritt zu den Kursen.
 
-# 11. Abschnitt: Inkrafttreten
+# 11. Abschnitt: Schlussbestimmungen[^20]
 
-###### Art. 25
+###### Art. 24a[^21] Übergangsbestimmungen zur Änderung vom 7. November 2025 und erstmalige Anwendung einzelner Bestimmungen
+
+<sup>1</sup> Die Artikel 18 Absatz 1 Buchstabe b, 19 Absatz 4 und 21 Absatz 2 der Änderung vom 7. November 2025 kommen ab dem 1. Januar 2029 zur Anwendung.
+
+<sup>2</sup> Lernende, die ihre Ausbildung als Hotel-Kommunikationsfachfrau oder Hotel-Kommunikationsfachmann mit EFZ vor dem Inkrafttreten der Änderung vom 7. November 2025 begonnen haben, schliessen sie nach bisherigem Recht ab, sofern der Abschluss vor dem 31. Dezember 2030 erfolgt.
+
+<sup>3</sup> Lernende, die nach dem Inkrafttreten der Änderung vom 7. November 2025 eine verkürzte Ausbildung beginnen, die vor der erstmaligen Anwendung der Artikel 18 Absatz 1 Buchstabe b, 19 Absatz 4 und 21 Absatz 2 endet, absolvieren sie nach bisherigem Recht und schliessen sie nach bisherigem Recht ab, sofern der Abschluss vor dem 31. Dezember 2030 erfolgt.
+
+<sup>4</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Hotel-Kommunikationsfachfrau oder Hotel-Kommunikationsfachmann mit EFZ gemäss bisherigem Recht absolviert haben und dieses bis zum 31. Dezember 2030 wiederholen, werden nach bisherigem Recht beurteilt.
+
+###### Art. 25 Inkrafttreten[^22]
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2017 in Kraft.
 
@@ -381,5 +384,17 @@ Sie hat insbesondere folgende Aufgaben:
 [^6]: Fassung gemäss Ziff. II 166 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: SR 412.101.241
-[^9]: Fassung gemäss Ziff. III 37 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^10]: SR 412.101.241
+[^9]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 734).
+[^10]: Fassung gemäss Ziff. III 37 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^11]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 734).
+[^12]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 734).
+[^13]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 734).
+[^14]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 734).
+[^15]: Aufgehoben durch Ziff. I der V des SBFI vom 7. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 734).
+[^16]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 734).
+[^17]: SR 412.101.241
+[^18]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 734).
+[^19]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 734).
+[^20]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 734).
+[^21]: Eingefügt durch Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 734).
+[^22]: Eingefügt durch Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 734).
