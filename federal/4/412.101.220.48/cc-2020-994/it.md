@@ -4,8 +4,8 @@ sr: "412.101.220.48"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/994"
 title: "Ordinanza della SEFRI del 26 novembre 2020 sulla formazione professionale di base Informatica degli edifici / Informatico degli edifici con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/994/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2020-994-20240401-it-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/994/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2020-994-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Informatica degli edifici / Informatico degli edifici <br>con attestato federale di capacità (AFC)
 
-del 26 novembre 2020 (Stato 1° aprile 2024)
+del 26 novembre 2020 (Stato 1° gennaio 2026)
 
 | 88607 | Informatica degli edifici AFC / <br>Informatico degli edifici AFC Gebäudeinformatikerin EFZ / <br>Gebäudeinformatiker EFZ |
 |---|---|
@@ -196,7 +196,7 @@ L’insegnamento nell’area disciplinare «competenze di base estese» comprend
 
 <sup>4</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>5</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>5</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 <sup>6</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -214,7 +214,7 @@ L’insegnamento nell’area disciplinare «competenze di base estese» comprend
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^9] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^10] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -335,7 +335,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 3 | Colloquio professionale e presentazione | 30 % |
 
 - 5. la presentazione e il colloquio professionale durano complessivamente al massimo un’ora.
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^12].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -445,7 +445,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 27 aprile 2015[^11] sulla formazione professionale di base Telematica/Telematico con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 27 aprile 2015[^13] sulla formazione professionale di base Telematica/Telematico con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 26 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -463,10 +463,12 @@ La presente ordinanza entra in vigore il 1° gennaio 2021.
 [^2]: RS 412.101
 [^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^4]: RS 822.115
-[^5]: www.ict-formationprofessionnelle.ch > Berufsbildung > ICT Competence Framework
+[^5]: www.ict-formationprofessionnelle.c h > Berufsbildung > ICT Competence Framework
 [^6]: RS 734.27
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: Il piano del 26 novembre 2020 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
-[^10]: RS 412.101.241
-[^11]: [RU 2015 1413; 2017 7331 n. I 35, II 35, III 13]
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: Il piano del 26 novembre 2020 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
+[^11]: RS 412.101.241
+[^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^13]: [RU 2015 1413; 2017 7331 cifra I n. 35, cifra II n. 35, cifra III n. 13]
