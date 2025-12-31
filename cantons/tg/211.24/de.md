@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.24"
 title: "Kindes- und Erwachsenenschutzverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.24/versions/2880/show_as_json"
+version: "2026-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.24/versions/2990/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18547"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kindes- und Erwachsenenschutzverordnung \*
 
 (KESV)
 
-vom 22.10.2012 (Stand 01.01.2025)
+vom 22.10.2012 (Stand 01.01.2026)
 
 Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a Abs. 2, § 16d Abs. 2, § 51 und § 83 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB)[^1].
 
@@ -80,6 +80,18 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 ###### § 8 Jahreskonferenz
 
 <sup>1</sup> Das Obergerichtspräsidium führt jedes Jahr mit den Präsidien der Kindes- und Erwachsenenschutzbehörden mindestens ein Treffen zur Behandlung aktueller Fragen durch. Dabei können zur Vereinheitlichung der Rechtsanwendung Richtlinien erlassen werden; diese bedürfen der Genehmigung durch das Obergericht. \*
+
+###### § 8a \* Versammlung der Präsidien der Kindes- und Erwachsenenschutzbehörden
+
+<sup>1</sup> Die Versammlung der Präsidien der Kindes- und Erwachsenenschutzbehörden (Versammlung) kann zur Vereinheitlichung der Rechtsanwendung und der Abläufe Beschlüsse fassen. Diese bedürfen der Genehmigung durch das Obergericht.
+
+<sup>2</sup> Sie wählt periodisch eine Vorsitzende oder einen Vorsitzenden für eine Amtsdauer von vier Jahren, die oder der die Versammlung gegen aussen vertritt, sie organisiert und deren Geschäfte traktandiert.
+
+<sup>3</sup> Über die Versammlung wird ein Protokoll geführt, das den Präsidien sowie dem Obergericht als Aufsichtsinstanz zugestellt wird. Der oder die Vorsitzende kann für das Protokoll und die Administration eine Mitarbeiterin oder einen Mitarbeiter einer Kindes- und Erwachsenenschutzbehörde beiziehen.
+
+<sup>4</sup> Das Obergerichtspräsidium bewilligt auf Antrag der Versammlung für die Arbeit der Vorsitzenden oder des Vorsitzenden und für die allfällige Unterstützung durch eine Mitarbeiterin oder einen Mitarbeiter eine entsprechende Erhöhung des jeweiligen Pensums.
+
+<sup>5</sup> Die Versammlung regelt ihre Zusammenarbeit in einem Reglement. Dieses bedarf der Genehmigung durch das Obergericht.
 
 ###### § 9 Jahresbericht und Statistik
 
@@ -391,6 +403,7 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 - 27. Antrag auf Verschollenerklärung (Art. 550 ZGB)
 - 28. Anordnung der Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1<sup>bis</sup> ZGB)
 - 29. \* …
+- 29a. \* Bescheinigungen betreffend die elterliche Sorge in nationalen Verhältnissen
 - 30. \* Regelung über die Anrechnung der Erziehungsgutschriften (Art. 52f<sup>bis</sup> der Verordnung über die Alters- und Hinterlassenenversicherung[^10])
 - 31. \* Antrag zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 Abs. 2 lit. b ZPO)
 
@@ -556,7 +569,7 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 
 ###### § 57 Gutachten
 
-<sup>1</sup> Unter Vorbehalt von dringlichen Massnahmen holt die Kindes- und Erwachsenenschutzbehörde das medizinisch-psychiatrische Gutachten einer unabhängigen sachverständigen Person ein, wenn über die geistigen Fähigkeiten oder bezüglich der psychischen Stabilität der betroffenen Person Zweifel bestehen und der zu treffende Entscheid dadurch beeinflusst werden kann, oder wenn über eine unfreiwillige Unterbringung oder Behandlung aufgrund einer psychischen Störung oder einer geistigen Behinderung entschieden werden muss. Medizinisch-psychiatrische Fachpersonen, welche die betroffene Person aktuell behandeln oder früher behandelt oder begutachtet haben, gelten nicht als unabhängig.
+<sup>1</sup> Unter Vorbehalt von dringlichen Massnahmen holt die Kindes- und Erwachsenenschutzbehörde ein medizinisch-psychiatrische Gutachten einer unabhängigen sachverständigen Person ein, wenn über die geistigen Fähigkeiten oder bezüglich der psychischen Stabilität der betroffenen Person Zweifel bestehen und der zu treffende Entscheid dadurch beeinflusst werden könnte oder wenn über eine unfreiwillige Unterbringung oder Behandlung aufgrund einer psychischen Störung oder einer geistigen Behinderung entschieden werden muss. Medizinisch-psychiatrische Fachpersonen, die die betroffene Person behandeln oder früher behandelt haben, gelten nicht als unabhängig. \*
 
 <sup>2</sup> Für die Feststellung der Urteilsfähigkeit, insbesondere als Voraussetzung für die Wirksamkeit der eigenen Vorsorge, genügt in der Regel ein aussagekräftiges Arztzeugnis.
 
@@ -657,11 +670,11 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 
 <sup>5</sup> In Kindesschutzverfahren und in Verfahren betreffend den persönlichen Verkehr, die elterliche Sorge oder den Unterhalt sind die Verfahrenskosten in der Regel von den Eltern zu tragen.
 
-###### § 64 Inkasso, Erlass und Stundung
+###### § 64 Inkasso, Erlass, Stundung und Abschreibung von Verfahrenskosten \*
 
 <sup>1</sup> Das Inkasso der Verfahrenskosten ist Sache der Kindes- und Erwachsenenschutzbehörde.
 
-<sup>2</sup> Über Stundung, Reduktion und Erlass der Verfahrenskosten entscheidet die Verfahrensleitung. \*
+<sup>2</sup> Über Stundung, Reduktion, Erlass und Abschreibung der Verfahrenskosten entscheidet die Verfahrensleitung. \*
 
 <sup>3</sup> Bei einem Weiterzug von Entscheiden regelt die Beschwerdeinstanz in ihrem Entscheid, welche Kosten durch welche Instanz bezogen werden.
 
@@ -765,11 +778,11 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 
 ###### § 77a \* Verfahren
 
-<sup>1</sup> Ansprüche aus Art. 454 Abs. 1 bis Abs. 3 ZGB sind im Klageverfahren nach § 64 ff. des Gesetzes über die Verwaltungsrechtspflege (VRG)[^18] beim Verwaltungsgericht geltend zu machen. Es ist durch die Kindes- und Erwachsenenschutzbehörde kein Entscheid zu erlassen und das Beschwerdeverfahren steht nicht zur Verfügung.
+<sup>1</sup> Ansprüche aus Art. 454 Abs. 1 bis Abs. 3 ZGB sind im Klageverfahren nach § 11d EG ZGB geltend zu machen. Die Kindes- und Erwachsenenschutzbehörde erlässt keinen Entscheid und das Beschwerdeverfahren steht nicht zur Verfügung. \*
 
 ###### § 77b \* Regress
 
-<sup>1</sup> Ob Regress auf die fehlbare Beistandsperson nach Art. 454 Abs. 4 ZGB und § 9 des Verantwortlichkeitsgesetzes[^19] genommen wird, entscheidet der Kanton.
+<sup>1</sup> Ob Regress auf die fehlbare Beistandsperson nach Art. 454 Abs. 4 ZGB und § 9 des Verantwortlichkeitsgesetzes[^18] genommen wird, entscheidet der Kanton.
 
 # 3. Beistandschaften
 
@@ -819,7 +832,7 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 
 <sup>3</sup> Hat die Beiständin oder der Beistand das Inventar aufgenommen, gelten bei Mängeln des Inventars oder bei Verzug bei dessen Erstellung die Bestimmungen von § 86 sinngemäss.
 
-<sup>4</sup> Ordnet das zuständige Mitglied der Kindes- und Erwachsenenschutzbehörde ein öffentliches Inventar an, gelten die Vorschriften über das öffentliche Inventar im Erbrecht sinngemäss, insbesondere die Verordnung des Obergerichts über die Errichtung des öffentlichen Inventars (Inventarverordnung)[^20]. Das zuständige Mitglied der Kindes- und Erwachsenenschutzbehörde entscheidet anstelle der Einzelrichterin oder des Einzelrichters des Bezirksgerichts.
+<sup>4</sup> Ordnet das zuständige Mitglied der Kindes- und Erwachsenenschutzbehörde ein öffentliches Inventar an, gelten die Vorschriften über das öffentliche Inventar im Erbrecht sinngemäss, insbesondere die Verordnung des Obergerichts über die Errichtung des öffentlichen Inventars (Inventarverordnung)[^19]. Das zuständige Mitglied der Kindes- und Erwachsenenschutzbehörde entscheidet anstelle der Einzelrichterin oder des Einzelrichters des Bezirksgerichts.
 
 ###### § 83a \* Budget
 
@@ -883,7 +896,7 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 
 <sup>4</sup> Erfordert die Beistandschaft den Einsatz einer privaten Fachperson, kann diese nach den üblichen Ansätzen oder Berufstarifen entschädigt werden.
 
-<sup>5</sup> Spesen und Auslagen, wie insbesondere Fahrspesen für Besuche bei der betroffenen Person im Rahmen der persönlichen Fürsorge, sind zusätzlich zu ersetzen; die entsprechenden Kosten sind soweit möglich zu belegen. Massgebend für die Spesenansätze sind die Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals (RSV)[^21]. Bei geringem Spesenaufwand können pauschale Spesen von Fr. 100 bis Fr. 400 pro Jahr zugesprochen werden.
+<sup>5</sup> Spesen und Auslagen, wie insbesondere Fahrspesen für Besuche bei der betroffenen Person im Rahmen der persönlichen Fürsorge, sind zusätzlich zu ersetzen; die entsprechenden Kosten sind soweit möglich zu belegen. Massgebend für die Spesenansätze sind die Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals (RSV)[^20]. Bei geringem Spesenaufwand können pauschale Spesen von Fr. 100 bis Fr. 400 pro Jahr zugesprochen werden.
 
 <sup>6</sup> Wird die Tätigkeit als Beiständin oder Beistand in Erfüllung einer sittlichen Pflicht geleistet, kann die Entschädigung auf Spesen und Auslagen beschränkt werden.
 
@@ -929,7 +942,9 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 
 ###### § 94a \* Örtliche Zuständigkeit
 
-<sup>1</sup> In den Fällen von Art. 439 Abs. 1 Ziff. 2 bis Ziff. 4 ZGB richtet sich die Zuständigkeit innerkantonal nach dem Wohnsitz der betroffenen Person. Interkantonal ist für die Beurteilung von Beschwerden gegen ärztlich angeordnete fürsorgerische Unterbringungen das Gericht am Ort, wo die Unterbringung angeordnet wurde, zuständig. \*
+<sup>1</sup> In den Fällen von Art. 439 Abs. 1 Ziff. 1 bis Ziff. 5 ZGB richtet sich die Zuständigkeit innerkantonal nach dem Wohnsitz der betroffenen Person. \*
+
+<sup>2</sup> Interkantonal ist für die Beurteilung von Beschwerden gegen ärztlich angeordnete fürsorgerische Unterbringungen nach Art. 439 Abs. 1 Ziff. 1 ZGB das Gericht am Ort, wo die Unterbringung angeordnet wurde, zuständig. In den Fällen von Art. 439 Abs. 1 Ziff. 2 bis Ziff. 5 ZGB ist interkantonal das Gericht am Ort der Einrichtung zuständig. \*
 
 ###### § 95 \* …
 
@@ -963,7 +978,7 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 
 <sup>2</sup> Die betroffene Person kann für die Dauer der ambulanten Massnahmen oder der Nachbetreuung in sinngemässer Anwendung von Art. 432 ZGB eine Person ihres Vertrauens beiziehen. Der beigezogenen Person steht für ihre Tätigkeit keine Entschädigung zu.
 
-<sup>3</sup> Werden Massnahmen nicht befolgt, kann die Behörde gestützt auf Art. 128 ZPO Ordnungsbussen verhängen, nach Art. 292 des Strafgesetzbuchs (StGB)[^22] vorgehen oder nach vorgängiger Androhung die zwangsweise Vollstreckung anordnen.
+<sup>3</sup> Werden Massnahmen nicht befolgt, kann die Behörde gestützt auf Art. 128 ZPO Ordnungsbussen verhängen, nach Art. 292 des Strafgesetzbuchs (StGB)[^21] vorgehen oder nach vorgängiger Androhung die zwangsweise Vollstreckung anordnen.
 
 <sup>4</sup> Die Anordnung von ambulanten Massnahmen oder von Massnahmen zur Nachbetreuung ist in der Regel auf die Dauer von zwei Jahren zu beschränken; sie kann jeweils für höchstens zwei Jahre verlängert werden.
 
@@ -991,7 +1006,7 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 
 ###### § 102a \* Zuständigkeit
 
-<sup>1</sup> Für die Aufgaben gemäss Art. 6 bis Art. 8 des Bundesgesetzes über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz)[^23] ist die Kindes- und Erwachsenenschutzbehörde am Wohnsitz der betroffenen Person zuständig. Art. 442 Abs. 1 ZGB findet sinngemässe Anwendung.
+<sup>1</sup> Für die Aufgaben gemäss Art. 6 bis Art. 8 des Bundesgesetzes über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz)[^22] ist die Kindes- und Erwachsenenschutzbehörde am Wohnsitz der betroffenen Person zuständig. Art. 442 Abs. 1 ZGB findet sinngemässe Anwendung.
 
 ###### § 102b \* Meldungen
 
@@ -1044,6 +1059,7 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 | § 5 Abs. 1 | 21.04.2016 | 01.06.2016 | geändert | 20/2016 |
 | § 6 Abs. 2 | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
 | § 8 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
+| § 8a | 10.11.2025 | 01.01.2026 | eingefügt | 51/2025 |
 | § 9 Abs. 1 | 21.04.2016 | 01.06.2016 | geändert | 20/2016 |
 | § 9 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
 | § 9 Abs. 2 | 21.04.2016 | 01.06.2016 | geändert | 20/2016 |
@@ -1091,6 +1107,7 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 | § 39a Abs. 1, 18. | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
 | § 39a Abs. 1, 18a. | 21.03.2023 | 01.04.2023 | eingefügt | 14/2023 |
 | § 39a Abs. 1, 29. | 12.06.2023 | 17.06.2023 | aufgehoben | 24/2023 |
+| § 39a Abs. 1, 29a. | 10.11.2025 | 01.01.2026 | eingefügt | 51/2025 |
 | § 39a Abs. 1, 30. | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
 | § 39a Abs. 1, 31. | 21.03.2023 | 01.04.2023 | eingefügt | 14/2023 |
 | § 40 Abs. 2 | 11.12.2024 | 01.01.2025 | geändert | 1/2/2025 |
@@ -1111,6 +1128,7 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 | § 54 Abs. 3 | 21.03.2023 | 01.04.2023 | aufgehoben | 14/2023 |
 | § 56 Abs. 1 | 21.04.2016 | 01.06.2016 | geändert | 20/2016 |
 | § 56 Abs. 6 | 21.04.2016 | 01.06.2016 | geändert | 20/2016 |
+| § 57 Abs. 1 | 10.11.2025 | 01.01.2026 | geändert | 51/2025 |
 | § 59 Abs. 4 | 21.04.2016 | 01.06.2016 | geändert | 20/2016 |
 | § 59 Abs. 6 | 21.04.2016 | 01.06.2016 | geändert | 20/2016 |
 | § 59 Abs. 7 | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
@@ -1125,7 +1143,9 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 | § 61 Abs. 2, 12. | 26.11.2013 | 01.01.2014 | aufgehoben | 50/2013 |
 | § 61a | 26.11.2013 | 01.01.2014 | eingefügt | 50/2013 |
 | § 61a Abs. 1, 4. | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
+| § 64 | 10.11.2025 | 01.01.2026 | Titel geändert | 51/2025 |
 | § 64 Abs. 2 | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
+| § 64 Abs. 2 | 10.11.2025 | 01.01.2026 | geändert | 51/2025 |
 | § 65 | 21.03.2023 | 01.04.2023 | Titel geändert | 14/2023 |
 | § 65 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
 | § 67 | 21.03.2023 | 01.04.2023 | aufgehoben | 14/2023 |
@@ -1139,6 +1159,7 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 | § 76 Abs. 5 | 21.03.2023 | 01.04.2023 | eingefügt | 14/2023 |
 | Titel 2.4 | 21.03.2023 | 01.04.2023 | eingefügt | 14/2023 |
 | § 77a | 21.03.2023 | 01.04.2023 | eingefügt | 14/2023 |
+| § 77a Abs. 1 | 10.11.2025 | 01.01.2026 | geändert | 51/2025 |
 | § 77b | 21.03.2023 | 01.04.2023 | eingefügt | 14/2023 |
 | § 78 Abs. 3 | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
 | § 78 Abs. 5 | 21.03.2023 | 01.04.2023 | aufgehoben | 14/2023 |
@@ -1169,6 +1190,8 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 | § 91 Abs. 2 | 21.03.2023 | 01.04.2023 | eingefügt | 14/2023 |
 | § 94a | 21.04.2016 | 01.06.2016 | eingefügt | 20/2016 |
 | § 94a Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
+| § 94a Abs. 1 | 10.11.2025 | 01.01.2026 | geändert | 51/2025 |
+| § 94a Abs. 2 | 10.11.2025 | 01.01.2026 | eingefügt | 51/2025 |
 | § 95 | 21.04.2016 | 01.06.2016 | aufgehoben | 20/2016 |
 | § 96 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
 | § 96 Abs. 2 | 21.03.2023 | 01.04.2023 | aufgehoben | 14/2023 |
@@ -1199,9 +1222,8 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 [^15]: SR 143.1
 [^16]: SR 0.191.02
 [^17]: SR 836.21
-[^18]: RB 170.1
-[^19]: RB 170.3
-[^20]: RB 211.34
-[^21]: RB 177.112
-[^22]: SR 311.0
-[^23]: SR 211.111.1
+[^18]: RB 170.3
+[^19]: RB 211.34
+[^20]: RB 177.112
+[^21]: SR 311.0
+[^22]: SR 211.111.1
