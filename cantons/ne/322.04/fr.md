@@ -3,171 +3,114 @@ jurisdiction: "NE"
 number: "322.04"
 title: "Loi d'introduction de la loi fédérale sur l'aide aux victimes d'infractions"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/224978/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/322.04.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10058"
-format: "pdf"
+format: "portal-html"
 ---
 
-322.04
-23
-juin
-1997
+23 juin 1997
 
-Loi
-d'introduction de la loi fédérale
+Loi<br>d'introduction de la loi fédérale
+
 sur l'aide aux victimes d'infractions (LILAVI)
 
-Etat au
-1er janvier 2011
+[^1]
+
+*Etat au<br>1<sup>er</sup> janvier 2026*
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu la loi fédérale sur l'aide aux victimes d'infractions (LAVI), du 4 octobre 19911);
-vu l'ordonnance fédérale sur l'aide aux victimes d'infractions (OAVI), du 18
-novembre 19922);
-vu le décret du Grand Conseil concernant l'exécution provisoire de ladite loi, du
-18 novembre 19923);
+
+vu la loi fédérale sur l'aide aux victimes d'infractions (LAVI), du 4 octobre 1991[^2];
+
+vu l'ordonnance fédérale sur l'aide aux victimes d'infractions (OAVI), du 18 novembre 1992[^3];
+
+vu le décret du Grand Conseil concernant l'exécution provisoire de ladite loi, du 18 novembre 1992[^4];
+
 sur la proposition du Conseil d'Etat, du 18 décembre 1996,
+
 décrète:
 
-CHAPITRE PREMIER
-Centres de consultation
-Organisation
+# CHAPITRE PREMIER Centres de consultation
 
-Article premier 1Le Conseil d'Etat organise les centres de consultation prévus
-par la loi fédérale sur l'aide aux victimes d'infractions (LAVI), du 4 octobre 19914),
-de manière à répondre aux besoins de l'ensemble de la population du canton.
-2
+###### Article premier Organisation
 
-Il peut instituer un ou plusieurs centres et désigner, à cet effet, des services de
-l'Etat ou faire appel à des organismes médicaux, médico-sociaux ou sociaux
-existants, publics ou privés et, cas échéant, collaborer sur un plan intercantonal.
-3
+<sup>1</sup> Le Conseil d'Etat organise les centres de consultation prévus par la loi fédérale sur l'aide aux victimes d'infractions (LAVI), du 4 octobre 1991[^5], de manière à répondre aux besoins de l'ensemble de la population du canton.
 
-Il assure le financement des centres qu'il institue.
+<sup>2</sup> Il peut instituer un ou plusieurs centres et désigner, à cet effet, des services de l'Etat ou faire appel à des organismes médicaux, médico-sociaux ou sociaux existants, publics ou privés et, cas échéant, collaborer sur un plan intercantonal.
 
-Tâches
+<sup>3</sup> Il assure le financement des centres qu'il institue.
 
-Art. 2
+###### Art. 2 Tâches
 
-1
+<sup>1</sup> Les centres de consultation sont notamment chargées:
 
-Les centres de consultation sont notamment chargées:
+- a) de donner aux victimes d'infractions les informations nécessaires sur les différentes formes d'aide qui peuvent leur être fournies et les moyens de les obtenir;
+- b) de leur fournir l'aide immédiate indispensable;
+- c) de leur assurer ensuite toute l'aide médicale, psychologique, sociale, matérielle et juridique dont elles ont besoin, soit par eux-mêmes, soit en recourant aux organismes publics ou privés désignés ou reconnus.
 
-a) de donner aux victimes d'infractions les informations nécessaires sur les
-différentes formes d'aide qui peuvent leur être fournies et les moyens de les
-obtenir;
-b) de leur fournir l'aide immédiate indispensable;
-c) de leur assurer ensuite toute l'aide médicale, psychologique, sociale,
-matérielle et juridique dont elles ont besoin, soit par eux-mêmes, soit en
-recourant aux organismes publics ou privés désignés ou reconnus.
-2
+<sup>2</sup> Ils reçoivent et enregistrent les informations de la police en matière d'aide aux victimes d'infractions.
 
-Ils reçoivent et enregistrent les informations de la police en matière d'aide aux
-victimes d'infractions.
+###### Art. 3 Collaboration – a) services publics et organismes paraétatiques
 
-FO 1997 No 50
-1) RS 312.5
-2) RS 312.51
-3) RS 322.04
-4) RS 312.5
+Le Conseil d'Etat désigne les services publics et les organismes paraétatiques appelés à collaborer avec les centres de consultation pour assurer aux victimes d'infractions toute l'aide qui leur est nécessaire.
 
-1
+###### Art. 4 b) institutions privées
 
-322.04
-Collaboration
-Art. 3 Le Conseil d'Etat désigne les services publics et les organismes
-a) services publics paraétatiques appelés à collaborer avec les centres de consultation pour assurer
-et organismes
-aux victimes d'infractions toute l'aide qui leur est nécessaire.
-paraétatiques
-b) institutions
-privées
+<sup>1</sup> L'Etat peut soutenir par des contributions financières ou d'une autre manière, les institutions privées qu'il reconnaît et qu'il entend associer à l'aide aux victimes d'infractions.
 
-Art. 4 1L'Etat peut soutenir par des contributions financières ou d'une autre
-manière, les institutions privées qu'il reconnaît et qu'il entend associer à l'aide
-aux victimes d'infractions.
-2
+<sup>2</sup> Le Conseil d'Etat fixe les conditions de la reconnaissance.
 
-Le Conseil d'Etat fixe les conditions de la reconnaissance.
+<sup>3</sup> La collaboration instituée fait en principe l'objet d'une convention.
 
-3
+###### Art. 5[^6] Aide juridique
 
-La collaboration instituée fait en principe l'objet d'une convention.
+<sup>1</sup> Pour les questions urgentes, nécessitant une action immédiate, les frais d'avocat sont pris en charge par les centres de consultation aux conditions de la rémunération de l'avocat chargé d'un mandat d'assistance, selon la législation cantonale en la matière.
 
-Aide juridique
+<sup>2</sup> Pour le surplus, l'aide juridique aux victimes d'infractions relève de la législation cantonale en matière d'assistance pénale, civile et administrative.
 
-Art. 55) 1Pour les questions urgentes, nécessitant une action immédiate, les
-frais d'avocat sont pris en charge par les centres de consultation aux conditions
-de la rémunération de l'avocat chargé d'un mandat d'assistance, selon la
-législation cantonale en la matière.
-2
+# CHAPITRE 2 Indemnisation et réparation morale
 
-Pour le surplus, l'aide juridique aux victimes d'infractions relève de la législation
-cantonale en matière d'assistance pénale, civile et administrative.
+###### Art. 6 Compétence
 
-CHAPITRE 2
-Indemnisation et réparation morale
-Compétence
+<sup>1</sup> Le département désigné par le Conseil d'Etat (ci-après: le département) connaît en première instance, quel que soient les montants réclamés, des demandes d'indemnisation et de réparation morale.
 
-Art. 6 1Le département désigné par le Conseil d'Etat (ci-après: le département)
-connaît en première instance, quel que soient les montants réclamés, des
-demandes d'indemnisation et de réparation morale.
-2
+<sup>2</sup> Il est compétent pour accorder une provision à la victime.
 
-Il est compétent pour accorder une provision à la victime.
+###### Art. 7 Procédure
 
-Procédure
+<sup>1</sup> L'instance est introduite par le dépôt d'une requête motivée, même simplement, avec pièces à l'appui.
 
-Art. 7 1L'instance est introduite par le dépôt d'une requête motivée, même
-simplement, avec pièces à l'appui.
-2
+<sup>2</sup> Le département vérifie les faits et ordonne d'office les preuves nécessaires. Le requérant est tenu de lui fournir tous les renseignements et toutes les pièces justificatives utiles.
 
-Le département vérifie les faits et ordonne d'office les preuves nécessaires. Le
-requérant est tenu de lui fournir tous les renseignements et toutes les pièces
-justificatives utiles.
-3
+<sup>3</sup> Les dispositions de la loi sur la procédure administrative (LPA), du 18 mars 2025[^7], sont applicables pour le surplus.
 
-Les dispositions de la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19796), sont applicables pour le surplus.
-Recours
+###### Art. 8[^8] Recours
 
-Art. 87) Les décisions du département peuvent faire l'objet d'un recours au
-Tribunal cantonal, qui statue avec plein pouvoir d'examen.
+Les décisions du département peuvent faire l'objet d'un recours au Tribunal cantonal, qui statue avec plein pouvoir d'examen.
 
-CHAPITRE 3
-Dispositions finales
-Art. 98)
-Exécution
+# CHAPITRE 3 Dispositions finales
 
-5)
-6)
-7)
-8)
+###### Art. 9[^9]
 
-2
+###### Art. 10 Exécution
 
-Teneur selon L du 27 juin 2006 (FO 2006 N° 50) avec effet au 1er janvier 2007
-RSN 152.130
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+<sup>1</sup> La présente loi est soumise au référendum facultatif.
 
-322.04
-Art. 10
+<sup>2</sup> Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
-1
-
-La présente loi est soumise au référendum facultatif.
-
-2
-
-Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
-
-3
-
-Il fixe la date de son entrée en vigueur.
+<sup>3</sup> Il fixe la date de son entrée en vigueur.
 
 Loi promulguée le 10 septembre 1997.
-L'entrée en vigueur est fixée avec effet au 1er janvier 1998.
 
-3
+L'entrée en vigueur est fixée avec effet au 1<sup>er</sup> janvier 1998.
+
+[^1]: FO 1997 No 50
+[^2]: RS 312.5
+[^3]: RS 312.51
+[^4]: RS 322.04
+[^5]: RS 312.5
+[^6]: Teneur selon L du 27 juin 2006 (FO 2006 N° 50) avec effet au 1<sup>er</sup> janvier 2007
+[^7]: RSN 152.130
+[^8]: Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1<sup>er</sup> janvier 2011
+[^9]: Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1<sup>er</sup> janvier 2011
