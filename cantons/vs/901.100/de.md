@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "901.100"
 title: "Verordnung zum Gesetz über die Regionalpolitik"
 lang: "de"
-version: "2022-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/901.100/versions/3012/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/901.100/versions/3591/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19428"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Regionalpolitik
 
-vom 09.12.2009 (Stand 01.01.2022)
+vom 09.12.2009 (Stand 01.01.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -206,7 +206,7 @@ verordnet:
 - b) \* Östlich Raron: Bister, Bettmeralp;
 - c) Brig: Simplon, Zwischbergen;
 - d) \* Visp: Eisten, Saas Grund, Embd, Staldenried, Randa, Törbel, Saas Almagell, Saas Balen;
-- e) \* Westlich Raron: Blatten, Ferden, Eischoll, Kippel;
+- e) \* Westlich Raron: Blatten, Ferden, Eischoll, Kippel, Wiler;
 - f) \* Leuk: Albinen, Oberems, Ergisch, Guttet-Feschel, Inden;
 - g) \* Herens: Evolène, Saint-Martin, Hérémence, Mont-Noble;
 - h) Martigny: Isérables, Trient;
@@ -237,6 +237,7 @@ CSW BO/Abl. 51/2009
 | 07.11.2018 | 01.01.2019 | Art. 15 Abs. 2 | geändert | RO/AGS 2018-066 |
 | 26.01.2022 | 01.01.2022 | Art. A1-1 Abs. 1, b) | geändert | RO/AGS 2022-009 |
 | 26.01.2022 | 01.01.2022 | Art. A1-1 Abs. 1, d) | geändert | RO/AGS 2022-009 |
+| 18.03.2026 | 01.01.2026 | Art. A1-1 Abs. 1, e) | geändert | RO/AGS 2026-031 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -256,6 +257,7 @@ CSW BO/Abl. 51/2009
 | Art. A1-1 Abs. 1, d) | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 1, d) | 26.01.2022 | 01.01.2022 | geändert | RO/AGS 2022-009 |
 | Art. A1-1 Abs. 1, e) | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
+| Art. A1-1 Abs. 1, e) | 18.03.2026 | 01.01.2026 | geändert | RO/AGS 2026-031 |
 | Art. A1-1 Abs. 1, f) | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 1, g) | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 1, i) | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
