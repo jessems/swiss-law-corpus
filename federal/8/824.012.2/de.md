@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/745"
 title: "Verordnung des WBF vom 15. November 2017 über den zivilen Ersatzdienst (ZDV-WBF)"
 short: "ZDV-WBF"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/745/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2017-745-20250101-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/745/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2017-745-20260101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des WBF<br>über den zivilen Ersatzdienst
 
 (ZDV-WBF)
 
-vom 15. November 2017 (Stand am 1. Januar 2025)
+vom 15. November 2017 (Stand am 1. Januar 2026)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),
 
@@ -46,27 +46,27 @@ Zur Anlage und Pflege von Biodiversitätsförderflächen nach den Artikeln 55 un
 - j. 5 Diensttage pro Hektare Ackerschonstreifen;
 - k. 5 Diensttage pro Hektare Saum auf Ackerfläche;
 - l. 14 Dienstage pro Hektare Rebflächen mit natürlicher Artenvielfalt;
-- m. 7 Diensttage pro Hektare regionsspezifische Biodiversitätsförderflächen;
-- n.[^5] 5 Diensttage pro Hektare Nützlingsstreifen.
+- m.[^5] …
+- n.[^6] 5 Diensttage pro Hektare Nützlingsstreifen.
 
 <sup>2</sup>
 
-Zur Anlage und zur Pflege von Biodiversitätsförderflächen nach Absatz 1, für die Beiträge gewährt werden, stehen den Einsatzbetrieben 0,21 Diensttage zu pro Baum für:[^6]
+Zur Anlage und zur Pflege von Biodiversitätsförderflächen nach Absatz 1, für die Beiträge gewährt werden, stehen den Einsatzbetrieben 0,21 Diensttage zu pro Baum für:[^7]
 
 - a. Hochstamm-Feldobstbäume;
-- b. einheimische standortgerechte Einzelbäume und Bäume in Alleen.
+- b.[^8] …
 
 ###### Art. 2 Flächen in Hang- und Steillagen (Art. 6 Abs. 1 Bst. a Ziff. 2 ZDV)
 
-Zur Bewirtschaftung von Flächen in Hang- und Steillagen nach den Artikeln 43 und 44 DZV[^7] steht den Einsatzbetrieben folgende Anzahl Diensttage zu:
+Zur Bewirtschaftung von Flächen in Hang- und Steillagen nach den Artikeln 43 und 44 DZV[^9] steht den Einsatzbetrieben folgende Anzahl Diensttage zu:
 
 - a. 3,5 Diensttage pro Hektar Hangfläche mit einer Neigung von 18–35 Prozent;
 - b. 7 Diensttage pro Hektar Hangfläche mit einer Neigung von 35–50 Prozent;
 - c. 10,5 Diensttage pro Hektar Hangfläche mit einer Neigung von über 50 Prozent.
 
-###### Art. 3 Projektarbeiten zur Erhaltung, Förderung und Weiterentwicklung vielfältiger Kulturlandschaften (Art. 6 Abs. 1 Bst. a Ziff. 5 ZDV)
+###### Art. 3[^10] Projekte für die regionale Biodiversität und Landschaftsqualität (Art. 6 Abs. 1 Bst. a Ziff. 5 ZDV)
 
-Die den Einsatzbetrieben zustehende Anzahl Diensttage für Projektarbeiten zur Erhaltung, Förderung und Weiterentwicklung vielfältiger Kulturlandschaften nach Artikel 63 DZV[^8] errechnet sich, indem der jährliche Landschaftsqualitätsbeitrag durch 1200 geteilt und das Resultat anschliessend mit 7 multipliziert wird.
+Die den Einsatzbetrieben zustehende Anzahl Diensttage für die Durchführung von Projekten für die regionale Biodiversität und Landschaftsqualität nach Artikel 78 DZV[^11] errechnet sich, indem der Beitrag für die regionale Biodiversität und Landschaftsqualität durch 2000 geteilt und das Resultat anschliessend mit 7 multipliziert wird.
 
 ###### Art. 4 Arbeiten im Tätigkeitsbereich «Umwelt- und Naturschutz, Landschaftspflege und Wald» (Art. 6 Abs. 1 Bst. b ZDV)
 
@@ -76,7 +76,7 @@ Landwirtschaftlichen Betrieben, die Projekte oder Programme nach Artikel 6 Absat
 - b. 7 Diensttage pro Hektare Waldfläche für Kulturen und Pflanzungen;
 - c. 7 Diensttage pro Hektare für die Pflege von ökologisch wertvollen Waldbiotopen wie Waldweiher und Sonderwaldreservate.
 
-###### Art. 5[^9]
+###### Art. 5[^12]
 
 ## 2. Abschnitt: Gemeinschaftsweide- und Sömmerungsbetriebe
 
@@ -84,13 +84,13 @@ Landwirtschaftlichen Betrieben, die Projekte oder Programme nach Artikel 6 Absat
 
 Die den Gemeinschaftsweide- und Sömmerungsbetrieben zustehende Anzahl Diensttage errechnet sich, indem die Anzahl Tage der Sömmerungsperiode mit 28 addiert und das Resultat anschliessend mit der den Einsatzbetrieben zustehenden maximalen Anzahl zivildienstleistender Personen ausserhalb von speziellen Gruppeneinsätzen nach Anhang 1 Ziffer 2 Buchstabe b ZDV multipliziert wird.
 
-###### Art. 7[^10]
+###### Art. 7[^13]
 
 # 2. Kapitel: Geldleistungen zugunsten zivildienstleistender Personen
 
-###### Art. 8[^11] Taschengeld (Art. 29 Abs. 1 Bst. a Zivildienstgesetz vom 6. Okt. 1995[^12] [ZDG])
+###### Art. 8[^14] Taschengeld (Art. 29 Abs. 1 Bst. a Zivildienstgesetz vom 6. Okt. 1995[^15] [ZDG])
 
-Der Einsatzbetrieb bezahlt der zivildienstleistenden Person pro anrechenbaren Tag ein Taschengeld in Höhe des Soldes eines Soldaten nach Artikel 31 Absatz 1 der Verordnung vom 21. Februar 2018[^13] über die Verwaltung der Armee.
+Der Einsatzbetrieb bezahlt der zivildienstleistenden Person pro anrechenbaren Tag ein Taschengeld in Höhe des Soldes eines Soldaten nach Artikel 31 Absatz 1 der Verordnung vom 21. Februar 2018[^16] über die Verwaltung der Armee.
 
 ###### Art. 9 Notwendige besondere Arbeitskleider und Schuhe (Art. 29 Abs. 1 Bst. b ZDG)
 
@@ -124,7 +124,7 @@ Für eine unumgängliche Benützung des privaten Motorfahrzeugs zur Bewältigung
 
 ###### Art. 13 Aufhebung eines anderen Erlasses
 
-Die Verordnung des WBF vom 15. April 2004[^14] über Geldleistungen zugunsten zivildienstleistender Personen wird aufgehoben.
+Die Verordnung des WBF vom 15. April 2004[^17] über Geldleistungen zugunsten zivildienstleistender Personen wird aufgehoben.
 
 ###### Art. 14 Übergangsbestimmungen
 
@@ -135,7 +135,15 @@ Für Einsätze, die vor dem 1. Juli 2016 vereinbart wurden, gelten bezüglich de
 - a. Der Einsatzbetrieb bezahlt der zivildienstleistenden Person pro anrechenbaren Tag 5 Franken für die Benützung der Privatunterkunft.
 - b. Benützt die zivildienstleistende Person ein privates Abonnement für den öffentlichen Verkehr, so vergütet der Einsatzbetrieb dessen Kosten anteilmässig (Kosten des Abonnements pro Tag mal Anzahl anrechenbare Tage des Zivildiensteinsatzes).
 
-<sup>2</sup> Für zivildienstpflichtige Personen, die den Einführungskurs des Bundesamts für Zivildienst (ZIVI)[^15] nach Artikel 83*c* ZDG[^16] besuchen, trägt das ZIVI die Kosten des Mittagessens. Die weitere Verpflegung an diesen Tagen wird der zivildienstleistenden Person nicht bezahlt.
+<sup>2</sup> Für zivildienstpflichtige Personen, die den Einführungskurs des Bundesamts für Zivildienst (ZIVI)[^18] nach Artikel 83*c* ZDG[^19] besuchen, trägt das ZIVI die Kosten des Mittagessens. Die weitere Verpflegung an diesen Tagen wird der zivildienstleistenden Person nicht bezahlt.
+
+###### Art. 14a[^20] Übergangsbestimmungen zur Änderung vom 6. November 2024
+
+<sup>1</sup> Den Einsatzbetrieben stehen in den Jahren 2026 und 2027 noch 7 Diensttage pro Hektare regionsspezifische Biodiversitätsförderflächen nach Artikel 1 Absatz 1 Buchstabe m des bisherigen Rechts zu.
+
+<sup>2</sup> Zur Anlage und zur Pflege von Biodiversitätsförderflächen nach Artikel 55 DZV[^21], für die Beiträge gewährt werden, stehen den Einsatzbetrieben in den Jahren 2026 und 2027 noch 0,21 Diensttage pro Baum für einheimische standortgerechte Einzelbäume und Bäume in Alleen des bisherigen Rechts zu.
+
+<sup>3</sup> Die Diensttage nach Artikel 3 des bisherigen Rechts werden in den Jahren 2026 und 2027 noch nach Artikel 63 DZV des bisherigen Rechts berechnet.
 
 ###### Art. 15 Inkrafttreten
 
@@ -145,15 +153,20 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 [^2]: SR 910.13
 [^3]: Fassung gemäss Ziff. I der V des WBF vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 635).
 [^4]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 741).
-[^5]: Fassung gemäss Ziff. I der V des WBF vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 635).
+[^5]: Aufgehoben durch Ziff. I der V des WBF vom 6. Nov. 2024, mit Wirkung seit 1. Jan. 2026 (AS 2024 635).
 [^6]: Fassung gemäss Ziff. I der V des WBF vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 635).
-[^7]: SR 910.13
-[^8]: SR 910.13
-[^9]: Aufgehoben durch Ziff. I der V des WBF vom 6. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 635).
-[^10]: Aufgehoben durch Ziff. I der V des WBF vom 6. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 635).
-[^11]: Fassung gemäss Ziff. I der V des WBF vom 10. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 234).
-[^12]: SR 824.0
-[^13]: SR 510.301
-[^14]: [AS 2004 2083; 2007 3783; 2009 1127; 2011 159; 2016 1941]
-[^15]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^16]: SR 824.0
+[^7]: Fassung gemäss Ziff. I der V des WBF vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 635).
+[^8]: Aufgehoben durch Ziff. I der V des WBF vom 6. Nov. 2024, mit Wirkung seit 1. Jan. 2026 (AS 2024 635).
+[^9]: SR 910.13
+[^10]: Fassung gemäss Ziff. I der V des WBF vom 6. Nov. 2024, in Kraft seit 1. Jan. 2026 (AS 2024 635).
+[^11]: SR 910.13
+[^12]: Aufgehoben durch Ziff. I der V des WBF vom 6. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 635).
+[^13]: Aufgehoben durch Ziff. I der V des WBF vom 6. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 635).
+[^14]: Fassung gemäss Ziff. I der V des WBF vom 10. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 234).
+[^15]: SR 824.0
+[^16]: SR 510.301
+[^17]: [AS 2004 2083; 2007 3783; 2009 1127; 2011 159; 2016 1941]
+[^18]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^19]: SR 824.0
+[^20]: Eingefügt durch Ziff. I der V des WBF vom 6. Nov. 2024, in Kraft seit 1. Jan. 2026 (AS 2024 635).
+[^21]: SR 910.13
