@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.12"
 title: "Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2025-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/143.12/versions/4318/show_as_json"
+version: "2026-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/143.12/versions/4359/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3164"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Volkswirtschafts- und Gesundheitsdirektion
 
-Vom 26.06.2018 (Stand 01.01.2025)
+Vom 26.06.2018 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -211,13 +211,12 @@ beschliesst:
 
 ###### § 23 Organisation
 
-<sup>1</sup> Das AfG gliedert sich neben einem allfälligen Stabsdienst in folgende Abteilungen:
+<sup>1</sup> Das AfG gliedert sich neben einem Stabsdienst in folgende Abteilungen:
 
-- a. Alter;
-- b. Gesundheitsförderung;
+- a. Gesundheitsförderung;
+- b. Gesundheitsversorgung;
 - c. Heilmittel;
-- d. Medizinische Dienste;
-- e. Spitäler und Therapieeinrichtungen.
+- d. Medizinische Dienste.
 
 ###### § 24 Aufgaben
 
@@ -236,6 +235,7 @@ GS 2018.048
 | 17.12.2024 | 01.01.2025 | § 17 Abs. 1, Bst. a. | geändert | GS 2024.074 |
 | 17.12.2024 | 01.01.2025 | § 17 Abs. 1, Bst. b. | geändert | GS 2024.074 |
 | 17.12.2024 | 01.01.2025 | § 17 Abs. 1, Bst. c. | geändert | GS 2024.074 |
+| 21.10.2025 | 01.01.2026 | § 23 Abs. 1 | totalrevidiert | GS 2025.056 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -248,6 +248,7 @@ GS 2018.048
 | § 17 Abs. 1, Bst. b. | 17.12.2024 | 01.01.2025 | geändert | GS 2024.074 |
 | § 17 Abs. 1, Bst. c. | 17.12.2024 | 01.01.2025 | geändert | GS 2024.074 |
 | § 19 Abs. 1, Bst. b. | 30.05.2023 | 01.07.2023 | geändert | GS 2023.039 |
+| § 23 Abs. 1 | 21.10.2025 | 01.01.2026 | totalrevidiert | GS 2025.056 |
 
 [^1]: SGS 140
 [^2]: SGS 140.11
