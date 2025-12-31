@@ -1,313 +1,231 @@
 ---
 jurisdiction: "UR"
 number: "2.2711"
-title: "Gesetz über das Öffentlichkeitsprinzip der kantonalen Verwaltung"
+title: "Gesetz über das Öffentlichkeitsprinzip"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/256531/de"
+version: "2026-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.2711/versions/1118/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18189"
-format: "pdf"
+format: "lexwork"
 ---
 
 2.2711
 
-Kanton Uri
+Gesetz<br>über das Öffentlichkeitsprinzip \*
 
-Gesetz
-über das Öffentlichkeitsprinzip der
-kantonalen Verwaltung
 (Öffentlichkeitsgesetz, OeG)
-Vom 26. November 2006 (Stand 1. April 2007)
+
+Vom 26.11.2006 (Stand 01.01.2026)
+
 Das Volk des Kantons Uri,
+
 gestützt auf Artikel 24 Buchstabe b und Artikel 90 Absatz 1 der Kantonsverfassung (1.1101),
+
 beschliesst:
 
-1 Gegenstand, Zweck und Geltungsbereich
-Artikel 1
+# 1 Gegenstand, Zweck und Geltungsbereich
 
-Gegenstand und Zweck
+###### Artikel 1 Gegenstand und Zweck
 
-Dieses Gesetz regelt die amtliche Information der Bevölkerung und den
-Zugang zu amtlichen Dokumenten.
-1
+<sup>1</sup> Dieses Gesetz regelt die amtliche Information der Bevölkerung und den Zugang zu amtlichen Dokumenten.
 
-Es bezweckt, die Arbeit der Behörden und der kantonalen Verwaltung offen
-zu gestalten und damit einen Beitrag zur freien Meinungsbildung der Bevölkerung zu leisten sowie deren Vertrauen in die Behörden- und Verwaltungstätigkeit zu fördern.
-2
+<sup>2</sup> Es bezweckt, die Arbeit der Behörden und der Verwaltung von Kanton und Gemeinden offen zu gestalten und damit einen Beitrag zur freien Meinungsbildung der Bevölkerung zu leisten sowie deren Vertrauen in die Behörden- und Verwaltungstätigkeit zu fördern. \*
 
-Artikel 2
+###### Artikel 2 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Dieses Gesetz gilt für die Behörden des Kantons und der Einwohnergemeinden. \*
 
-1
+<sup>2</sup> Als Behörden gelten namentlich:
 
-Dieses Gesetz gilt für die Behörden des Kantons.
+- a) der Regierungsrat und die Kantonsverwaltung sowie die Anstalten und Körperschaften des Kantons
+- b) \* der Gemeinderat und die Gemeindeverwaltung sowie die Anstalten und Körperschaften der Einwohnergemeinden
+- c) \* Dritte, soweit sie öffentliche Aufgaben erfüllen, die ihnen der Kanton oder die Gemeinden übertragen haben
+- d) \* richterliche Behörden des Kantons, soweit sie Verwaltungsaufgaben erfüllen
+- e) \* der Landrat mit seinen Kommissionen
 
-2
+<sup>3</sup> Das Gesetz gilt nicht für die Urner Kantonalbank und für die Bereiche, in denen die Gemeinwesen am wirtschaftlichen Wettbewerb teilnehmen und privatrechtlich und nicht in Erfüllung einer öffentlichen Aufgabe handeln. \*
 
-Als Behörden gelten namentlich:
+<sup>4</sup> Die besondere Gesetzgebung bleibt vorbehalten.
 
-a)
-b)
-c)
-d)
+###### Artikel 2a \* Vorbehaltene Regelungen
 
-der Regierungsrat und die Kantonsverwaltung sowie die Anstalten
-und Körperschaften des Kantons
-Dritte, soweit sie öffentliche Aufgaben erfüllen, die ihnen der Kanton
-übertragen hat
-richterliche Behörden des Kantons, soweit sie Verwaltungsaufgaben
-erfüllen
-der Landrat mit seinen Kommissionen
-1
+<sup>1</sup> Der Zugang zu amtlichen Dokumenten, die Personendaten der Gesuchstellerin oder des Gesuchstellers enthalten, richtet sich nach dem kantonalen Datenschutzgesetz (RB 2.2511).
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Vorbehalten bleiben gesetzliche Regelungen, die bestimmte Informationen als geheim bezeichnen oder von diesem Gesetz abweichende Voraussetzungen für den Zugang zu bestimmten Informationen vorsehen.
 
-2.2711
+# 2 Begriffe
 
-Kanton Uri
+###### Artikel 3 Amtliche Dokumente
 
-3
+<sup>1</sup> Ein amtliches Dokument ist jede Information, die:
 
-Das Gesetz gilt nicht für die Urner Kantonalbank.
+- a) auf einem beliebigen Informationsträger aufgezeichnet ist
+- b) sich im Besitz einer Behörde befindet, von der sie stammt oder der sie mitgeteilt worden ist und
+- c) die Erfüllung einer öffentlichen Aufgabe betrifft
 
-4
+<sup>2</sup> Nicht als amtliche Dokumente gelten Dokumente, die:
 
-Die besondere Gesetzgebung bleibt vorbehalten.
+- a) durch eine Behörde kommerziell genutzt werden
+- b) nicht fertig gestellt sind oder
+- c) zum persönlichen Gebrauch bestimmt sind
 
-2 Begriffe
-Artikel 3
-1
+###### Artikel 4 Überwiegende Interessen
 
-Ein amtliches Dokument ist jede Information, die:
+<sup>1</sup> Überwiegende öffentliche Interessen liegen insbesondere vor, wenn:
 
-a)
-b)
-c)
-2
+- a) durch die vorzeitige Bekanntgabe der amtlichen Dokumente die Entscheidfindung wesentlich beeinträchtigt würde
+- b) der Bevölkerung auf andere Weise Schaden zugefügt würde, namentlich durch die Gefährdung der öffentlichen Sicherheit
+- c) bei der Behörde ein unverhältnismässiger Aufwand entstünde
+- d) Positionen in laufenden und künftigen Verhandlungen und Verfahren beeinträchtigt würden
 
-auf einem beliebigen Informationsträger aufgezeichnet ist
-sich im Besitz einer Behörde befindet, von der sie stammt oder der
-sie mitgeteilt worden ist und
-die Erfüllung einer öffentlichen Aufgabe betrifft
+<sup>2</sup> Als überwiegende private Interessen gelten insbesondere:
 
-Nicht als amtliche Dokumente gelten Dokumente, die:
+- a) der Schutz des persönlichen Geheimbereichs
+- b) das Geschäftsgeheimnis oder das Berufsgeheimnis
+- c) die Tatsache, dass Dritte, die diesem Gesetz nicht unterstehen, Informationen freiwillig und mit dem Vorbehalt der Geheimhaltung mitgeteilt haben
 
-a)
-b)
-c)
+<sup>3</sup> Daraus folgende Einschränkungen der Information von Amtes wegen oder des Zugangs zu amtlichen Dokumenten beziehen sich nur auf den schutzwürdigen Teil eines Dokuments oder einer Auskunft und gelten nur so lange, als das überwiegende Interesse an der Geheimhaltung besteht.
 
-durch eine Behörde kommerziell genutzt werden
-nicht fertig gestellt sind oder
-zum persönlichen Gebrauch bestimmt sind
+# 3 Information von Amtes wegen
 
-Artikel 4
-1
+###### Artikel 5 Behördeninformation \*
 
-b)
-c)
-d)
+<sup>1</sup> Die Behörden informieren die Bevölkerung über ihre Tätigkeit, soweit diese von allgemeinem Interesse ist und nicht überwiegende öffentliche oder private Interessen entgegenstehen.
 
-durch die vorzeitige Bekanntgabe der amtlichen Dokumente die Entscheidfindung wesentlich beeinträchtigt würde
-der Bevölkerung auf andere Weise Schaden zugefügt würde, namentlich durch die Gefährdung der öffentlichen Sicherheit
-bei der Behörde ein unverhältnismässiger Aufwand entstünde
-Positionen in laufenden und künftigen Verhandlungen und Verfahren
-beeinträchtigt würden
+<sup>2</sup> Der Regierungsrat und der Gemeinderat informieren zudem über die Arbeit ihrer Verwaltung. Sie können diese Aufgabe den Direktionen oder Verwaltungsstellen übertragen, soweit deren Tätigkeitsbereich betroffen ist. \*
 
-Als überwiegende private Interessen gelten insbesondere:
+<sup>3</sup> Die Information erfolgt der Sache angepasst, klar und den Umständen entsprechend rasch.
 
-a)
-b)
-c)
+# 4 Information auf Anfrage
 
-2
+###### Artikel 6 Grundsatz
 
-Überwiegende Interessen
+<sup>1</sup> Jede Person hat das Recht, amtliche Dokumente einzusehen und von den Behörden Auskünfte über den Inhalt amtlicher Dokumente zu erhalten, soweit nicht überwiegende öffentliche oder schützenswerte private Interessen entgegenstehen. \*
 
-Überwiegende öffentliche Interessen liegen insbesondere vor, wenn:
+<sup>2</sup> Die Dokumente können vor Ort eingesehen werden. Ausnahmsweise und gegen Gebühr stellt die ersuchte Behörde dem Gesuchsteller oder der Gesuchstellerin Kopien der amtlichen Dokumente zu. Die Gesetzgebung über das Urheberrecht bleibt vorbehalten.
 
-a)
+<sup>3</sup> Ist ein amtliches Dokument in einem Publikationsorgan oder auf einer Internetseite des Kantons oder der Gemeinden veröffentlicht, so gilt der Anspruch nach den Absätzen 1 und 2 als erfüllt. \*
 
-2
+###### Artikel 6a \* Einschränkung und Verweigerung des Zugangs
 
-Amtliche Dokumente
+<sup>1</sup> Der Zugang zu amtlichen Dokumenten wird eingeschränkt, soweit überwiegende öffentliche oder schützenswerte private Interessen entgegenstehen.
 
-der Schutz des persönlichen Geheimbereichs
-das Geschäftsgeheimnis oder das Berufsgeheimnis
-die Tatsache, dass Dritte, die diesem Gesetz nicht unterstehen, Informationen freiwillig und mit dem Vorbehalt der Geheimhaltung mitgeteilt haben
+<sup>2</sup> Ein überwiegendes öffentliches Interesse steht insbesondere entgegen, wenn die Information:
 
-2.2711
+- a) die öffentliche Ordnung und Sicherheit gefährden kann
+- b) die Entscheidfindung durch die vorzeitige Bekanntgabe beeinträchtigen kann
+- c) die Beziehungen zu anderen Gemeinwesen beeinträchtigen kann
+- d) die Wirksamkeit von behördlichen Massnahmen vereiteln oder herabsetzen kann
+- e) einen unverhältnismässig hohen Aufwand verursacht
 
-Kanton Uri
+<sup>3</sup> Ein schützenswertes privates Interesse steht insbesondere entgegen, wenn die Information geeignet ist:
 
-Daraus folgende Einschränkungen der Information von Amtes wegen oder
-des Zugangs zu amtlichen Dokumenten beziehen sich nur auf den schutzwürdigen Teil eines Dokuments oder einer Auskunft und gelten nur so lange,
-als das überwiegende Interesse an der Geheimhaltung besteht.
-3
+- a) den Schutz der Privatsphäre zu beeinträchtigen
+- b) gegen ein Berufs-, Geschäfts- oder Fabrikationsgeheimnis zu verstossen
+- c) ein Geheimhaltungsinteresse Dritter und das Immaterialgüterrecht zu verletzen
 
-3 Information von Amtes wegen
-Artikel 5
-Die Behörden informieren die Bevölkerung über ihre Tätigkeit, soweit diese
-von allgemeinem Interesse ist und nicht überwiegende öffentliche oder private Interessen entgegenstehen.
-1
+<sup>4</sup> Die Einschränkungen beziehen sich nur auf den schutzwürdigen Teil eines amtlichen Dokuments und gelten nur so lange, als das Interesse besteht.
 
-Der Regierungsrat informiert zudem über die Arbeit der kantonalen Verwaltung. Er kann diese Aufgabe den Direktionen oder Verwaltungsstellen übertragen, soweit deren Tätigkeitsbereich betroffen ist.
-2
+<sup>5</sup> Nicht unter den Schutz des Öffentlichkeitsgesetzes fallen Gesuche zum Zwecke der Ausforschung, mit denen ohne thematische Abgrenzung in nicht näher bestimmten Dokumenten nach etwas gesucht wird, das allenfalls ein vertieftes Wissen lohnen könnte.
 
-Die Information erfolgt der Sache angepasst, klar und den Umständen entsprechend rasch.
-3
+###### Artikel 7 Besondere Fälle
 
-4 Information auf Anfrage
-Artikel 6
+<sup>1</sup> Amtliche Dokumente dürfen erst zugänglich gemacht werden, wenn der politische oder administrative Entscheid, für den sie die Grundlage darstellen, getroffen ist.
 
-Grundsatz
+<sup>2</sup> Amtliche Dokumente über Positionen in laufenden und künftigen Verhandlungen sind in keinem Fall zugänglich.
 
-Jede volljährige Person hat das Recht, amtliche Dokumente einzusehen
-und von den Behörden Auskünfte über den Inhalt amtlicher Dokumente zu
-erhalten, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen.
-1
+<sup>3</sup> Für nicht abgeschlossene Verwaltungs- und Justizverfahren gelten die entsprechenden Verfahrensbestimmungen.
 
-Die Dokumente können vor Ort eingesehen werden. Ausnahmsweise und
-gegen Gebühr stellt die ersuchte Behörde dem Gesuchsteller oder der Gesuchstellerin Kopien der amtlichen Dokumente zu. Die Gesetzgebung über
-das Urheberrecht bleibt vorbehalten.
-2
+<sup>4</sup> Der weitergehende Schutz von Personendaten nach dem Gesetz über den Schutz von Personendaten (RB 2.2511) bleibt vorbehalten.
 
-Ist ein amtliches Dokument in einem Publikationsorgan oder auf einer Internetseite des Kantons veröffentlicht, so gilt der Anspruch nach den Absätzen 1 und 2 für jedermann als erfüllt.
-3
+<sup>5</sup> Für Akten, die im Auftrag der Schweizerischen Eidgenossenschaft angelegt oder verwaltet werden, richtet sich das Einsichtsrecht in amtliche Dokumente nach dem Bundesrecht.
 
-3
+###### Artikel 8 Verfahren
 
-2.2711
-Artikel 7
+<sup>1</sup> Das Gesuch um Einsicht in amtliche Dokumente ist schriftlich oder elektronisch einzureichen. Es muss die betroffenen amtlichen Dokumente hinreichend genau bezeichnen. Für die Gesuchstellerin und den Gesuchsteller besteht eine Mitwirkungspflicht. \*
 
-Kanton Uri
-Besondere Fälle
+<sup>2</sup> Das Gesuch ist an die Behörde zu richten, die das Dokument erstellt oder von Dritten, die diesem Gesetz nicht unterstehen, als Hauptadressatin erhalten hat. Gesuche für bereits archivierte Dokumente sind an das betreffende Archiv zu richten. \*
 
-Amtliche Dokumente dürfen erst zugänglich gemacht werden, wenn der
-politische oder administrative Entscheid, für den sie die Grundlage darstellen, getroffen ist.
-1
+<sup>3</sup> Wenn die Behörde das Recht auf Zugang zu einem amtlichen Dokument einschränken, aufschieben oder verweigern will und die Gesuch stellende Person damit nicht einverstanden ist, legt sie die Streitsache der oder dem Datenschutzbeauftragten vor, um eine gütliche Einigung zu versuchen. Scheitert der Einigungsversuch, trifft die ersuchte Behörde eine Verfügung.
 
-Amtliche Dokumente über Positionen in laufenden und künftigen Verhandlungen sind in keinem Fall zugänglich.
-2
+<sup>4</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege, soweit dieses Gesetz nichts anderes bestimmt.
 
-Für nicht abgeschlossene Verwaltungs- und Justizverfahren gelten die entsprechenden Verfahrensbestimmungen.
-3
+###### Artikel 9 Kosten
 
-Der weitergehende Schutz von Personendaten nach dem Gesetz über den
-Schutz von Personendaten (RB 2.2511) bleibt vorbehalten.
-4
+<sup>1</sup> Mündlich erteilte Auskünfte, die Einsichtnahme vor Ort und das Einigungsverfahren vor dem oder der Datenschutzbeauftragten sind in der Regel kostenlos.
 
-Für Akten, die im Auftrag der Schweizerischen Eidgenossenschaft angelegt oder verwaltet werden, richtet sich das Einsichtsrecht in amtliche Dokumente nach dem Bundesrecht.
-5
+<sup>2</sup> Ist die Behandlung des Gesuchs mit einem nicht unerheblichen Aufwand verbunden und bei regelmässig wiederholten Gesuchen, werden kostendeckende Gebühren nach Massgabe der Gebührenverordnung erhoben. \*
 
-Artikel 8
+<sup>3</sup> Beabsichtigt die Behörde, eine Gebühr zu erheben, informiert sie die gesuchstellende Person vorgängig. \*
 
-Verfahren
+# 5 Schlussbestimmungen
 
-Das Gesuch um Einsicht in amtliche Dokumente ist schriftlich und unterschrieben einzureichen. Es muss die betroffenen amtlichen Dokumente hinreichend genau bezeichnen.
-1
+###### Artikel 10 Vollzug
 
-Das Gesuch ist an die Behörde zu richten, die das Dokument erstellt, oder
-von Dritten, die diesem Gesetz nicht unterstehen, als Hauptadressatin erhalten hat.
-2
+<sup>1</sup> Der Regierungsrat vollzieht dieses Gesetz. Er kann dazu ein Reglement erlassen.
 
-Wenn die Behörde das Recht auf Zugang zu einem amtlichen Dokument
-einschränken, aufschieben oder verweigern will und die Gesuch stellende
-Person damit nicht einverstanden ist, legt sie die Streitsache der oder dem
-Datenschutzbeauftragten vor, um eine gütliche Einigung zu versuchen.
-Scheitert der Einigungsversuch, trifft die ersuchte Behörde eine Verfügung.
-3
+###### Artikel 11 Übergangsbestimmungen
 
-Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege, soweit dieses Gesetz nichts anderes bestimmt.
-4
+<sup>1</sup> Dieses Gesetz ist auf amtliche Dokumente anwendbar, die nach seinem Inkrafttreten von einer Behörde erstellt oder empfangen wurden.
 
-Artikel 9
+###### Artikel 11a \* Übergangsbestimmungen zur Änderung vom 30. November 2025
 
-Kosten
+<sup>1</sup> Das Gesetz ist auf amtliche Dokumente der Gemeinden anwendbar, die von der Gemeindebehörde nach dem Inkrafttreten der Änderung vom 30. November 2025 erstellt oder empfangen wurden.
 
-Mündlich erteilte Auskünfte, die Einsichtnahme vor Ort und das Einigungsverfahren vor dem oder der Datenschutzbeauftragten sind in der Regel
-kostenlos.
-1
+###### Artikel 12 Inkrafttreten
 
-2
-
-4
-
-Im Übrigen sind Gebühren nach der Gebührenverordnung zu bezahlen.
-
-Kanton Uri
-
-2.2711
-
-5 Schlussbestimmungen
-Artikel 10 Vollzug
-Der Regierungsrat vollzieht dieses Gesetz. Er kann dazu ein Reglement erlassen.
-1
-
-Artikel 11 Übergangsbestimmungen
-Dieses Gesetz ist auf amtliche Dokumente anwendbar, die nach seinem Inkrafttreten von einer Behörde erstellt oder empfangen wurden.
-1
-
-Artikel 12 Inkrafttreten
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt, wann es in Kraft tritt1).
-1
-
-1)
-
-Vom Regierungsrat in Kraft gesetzt auf den 1. April 2007 (AB vom 26. Januar 2007).
-
-5
-
-2.2711
-
-Kanton Uri
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-CRS Fundstelle
-
-26.11.2006
-
-01.04.2007
-
-Erlass
-
-Erstfassung
+<sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt, wann es in Kraft tritt[^1].
 
 AB 21.04.2006
 
-6
+# Änderungstabelle - Nach Beschluss
 
-2.2711
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 26.11.2006 | 01.04.2007 | Erlass | Erstfassung | AB 21.04.2006 |
+| 30.11.2025 | 01.01.2026 | Erlasstitel | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 1 Abs. 2 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 2 Abs. 1 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 2 Abs. 2, b) | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 2 Abs. 2, c) | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 2 Abs. 2, d) | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 2 Abs. 2, e) | eingefügt | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 2 Abs. 3 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 2a | eingefügt | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 5 | Titel geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 5 Abs. 2 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 6 Abs. 1 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 6 Abs. 3 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 6a | eingefügt | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 8 Abs. 1 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 8 Abs. 2 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 9 Abs. 2 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 9 Abs. 3 | eingefügt | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 11a | eingefügt | AB 19.12.2025 |
 
-Kanton Uri
+# Änderungstabelle - Nach Artikel
 
-Änderungstabelle - Nach Artikel
-Element
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.11.2006 | 01.04.2007 | Erstfassung | AB 21.04.2006 |
+| Erlasstitel | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 1 Abs. 2 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 2 Abs. 1 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 2 Abs. 2, b) | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 2 Abs. 2, c) | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 2 Abs. 2, d) | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 2 Abs. 2, e) | 30.11.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
+| Artikel 2 Abs. 3 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 2a | 30.11.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
+| Artikel 5 | 30.11.2025 | 01.01.2026 | Titel geändert | AB 19.12.2025 |
+| Artikel 5 Abs. 2 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 6 Abs. 1 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 6 Abs. 3 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 6a | 30.11.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
+| Artikel 8 Abs. 1 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 8 Abs. 2 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 9 Abs. 2 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 9 Abs. 3 | 30.11.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
+| Artikel 11a | 30.11.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
 
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-CRS Fundstelle
-
-Erlass
-
-26.11.2006
-
-01.04.2007
-
-Erstfassung
-
-AB 21.04.2006
-
-7
+[^1]: Vom Regierungsrat in Kraft gesetzt auf den 1. April 2007 (AB vom 26. Januar 2007).
