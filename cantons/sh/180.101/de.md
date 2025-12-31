@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.101"
 title: "Verordnung über die Entlöhnung des Staatspersonals"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/246092/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257412/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32119"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Schaffhausen
 Verordnung über die Entlöhnung des
 Staatspersonals
 (Lohnverordnung)
-Vom 27. September 2005 (Stand 1. August 2024)
+Vom 27. September 2005 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf Art. 1 Abs. 4 lit. c, 8 Abs. 3, 19 Abs. 4, 20, 21 und 44 Abs. 1 des
 Personalgesetzes vom 3. Mai 2004,
@@ -313,10 +313,11 @@ erstattet.
 
 Jubiläumsgabe1)
 
-Mitarbeiterinnen und Mitarbeiter erhalten nach 15 beim Kanton geleisteten
-Dienstjahren eine Jubiläumsgabe von Fr. 2'000.00 (Vollpensum), nach 25
-und nach 40 Dienstjahren eine Jubiläumsgabe in der Höhe eines Zwölftels
-des Jahresbruttolohnes. *
+Mitarbeiterinnen und Mitarbeiter erhalten nach 10 beim Kanton geleisteten
+Dienstjahren eine Jubiläumsgabe von Fr. 500.00 (Vollpensum), nach 15
+beim Kanton geleisteten Dienstjahren eine Jubiläumsgabe von Fr. 2'000.00
+(Vollpensum), nach 25 und nach 40 Dienstjahren eine Jubiläumsgabe in der
+Höhe eines Zwölftels des Jahresbruttolohnes. *
 1
 
 1)
@@ -337,8 +338,9 @@ Berechnung der Jubiläumsgabe der in den letzten zwölf Monaten bezogene
 Lohn massgebend.
 3
 
-Bei Wiedereintritt werden frühere Dienstjahre angerechnet, ebenfalls die
-beim Kanton absolvierten Lehrjahre. Nicht berücksichtigt wird die nebenamtliche Tätigkeit.
+Bei Wiedereintritt werden frühere Dienstjahre angerechnet, sofern der Unterbruch nicht mehr als 4 Jahre gedauert hat. Die beim Kanton absolvierten
+Lehrjahre werden als Dienstjahre angerechnet. Nicht berücksichtigt wird die
+nebenamtliche Tätigkeit. *
 4
 
 Die Jubiläumsgabe kann, sofern es der Dienstbetrieb zulässt, in Form von
@@ -493,14 +495,9 @@ Gesetzessammlung aufzunehmen.
 
 § T1 *
 
-Übergangsbestimmung zur Änderung vom 27. November 2018
-(§ 12)
-
-Er gilt für Dienstjubiläen ab dem 1. Januar 2019. Bereits früher in freie Tage umgewandelte oder bis 31. Dezember anfallende Gaben sind nach der
-bisherigen Regelung weiterhin in Zeitform zu beziehen, soweit nichts anderes vorgeschrieben ist.
-1
-
 3)
+
+…
 
 Amtsblatt 2005, S. 1259.
 
@@ -631,6 +628,36 @@ eingefügt
 
 Abl. 14.06.2024, S. 11
 
+16.12.2025
+
+01.01.2026
+
+§ 12 Abs. 1
+
+geändert
+
+2025-37
+
+16.12.2025
+
+01.01.2026
+
+§ 12 Abs. 4
+
+geändert
+
+2025-37
+
+16.12.2025
+
+01.01.2026
+
+§ T1
+
+aufgehoben
+
+2025-37
+
 10
 
 180.101
@@ -708,6 +735,26 @@ geändert
 
 Abl. 2018, S. 2025
 
+§ 12 Abs. 1
+
+16.12.2025
+
+01.01.2026
+
+geändert
+
+2025-37
+
+§ 12 Abs. 4
+
+16.12.2025
+
+01.01.2026
+
+geändert
+
+2025-37
+
 § 12 Abs. 5
 
 27.11.2018
@@ -757,5 +804,15 @@ Abl. 14.06.2024, S. 11
 eingefügt
 
 Abl. 2018, S. 2025
+
+§ T1
+
+16.12.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-37
 
 11
