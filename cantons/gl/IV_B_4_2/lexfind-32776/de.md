@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/4/2"
 title: "Reglement über den Bildungsgang Gymnasium der Kantonsschule Glarus"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/242997/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257190/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32776"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ IV B/4/2
 Reglement über den Bildungsgang Gymnasium der
 Kantonsschule Glarus
 (Reglement Gymnasium, RGym)
-Vom 12. Juni 2020 (Stand 1. März 2022)
+Vom 12. Juni 2020 (Stand 1. Januar 2026)
 
 Der Kantonsschulrat,
 gestützt auf Artikel 8 der Schulorganisationsverordnung (SOV)1),
@@ -78,17 +78,18 @@ SBE 2020 26
 1
 
 IV B/4/2
-Bei Lernenden von ausserkantonalen Schulen zählt die Beurteilung der
-Fachleistung durch die abgebende Schule bei der Aufnahmeprüfung nicht.
-6
-Für ausserkantonale Lernende wird eine Prüfungsgebühr erhoben.
 5
+6
+
+…*
+Für ausserkantonale Lernende wird eine Prüfungsgebühr erhoben.
 
 Art. 5
 
 Ausserordentliche Aufnahme
 
-Lernende aus ausserkantonalen, staatlich anerkannten Mittelschulen werden gemäss ihrem Promotionsstand in die Kantonsschule aufgenommen.
+Lernende aus ausserkantonalen, staatlich anerkannten Mittelschulen können gemäss ihrem Promotionsstand in die Kantonsschule aufgenommen
+werden. *
 2
 Die Schulleitung kann einer Aufnahme auch zustimmen, wenn eine gleichwertige Vorbildung nachgewiesen ist.
 3
@@ -246,7 +247,7 @@ Die Promotionstermine fallen für die ersten bis dritten Klassen auf die
 Zeugnistermine (Semesterende); für die vierten und fünften Klassen auf das
 Ende des Schuljahres.
 2
-Lernende der ersten bis dritten Klassen, welche die Promotionsbedingungen nicht erfüllen, werden ins Provisorium versetzt.
+Lernende der ersten bis dritten Klassen, welche die Promotionsbedingungen nicht erfüllen, werden provisorisch promoviert. *
 3
 Erfüllen provisorisch promovierte Lernende am Ende der nächsten Zeugnisperiode die Promotionsbedingungen nicht, so werden sie nicht promoviert.
 4
@@ -399,6 +400,36 @@ eingefügt
 
 SBE 2022 08
 
+12.06.2025
+
+01.01.2026
+
+Art. 4 Abs. 5
+
+aufgehoben
+
+SBE 2025 31
+
+12.06.2025
+
+01.01.2026
+
+Art. 5 Abs. 1
+
+geändert
+
+SBE 2025 31
+
+12.06.2025
+
+01.01.2026
+
+Art. 13 Abs. 2
+
+geändert
+
+SBE 2025 31
+
 7
 
 IV B/4/2
@@ -413,6 +444,36 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 4 Abs. 5
+
+12.06.2025
+
+01.01.2026
+
+aufgehoben
+
+SBE 2025 31
+
+Art. 5 Abs. 1
+
+12.06.2025
+
+01.01.2026
+
+geändert
+
+SBE 2025 31
+
+Art. 13 Abs. 2
+
+12.06.2025
+
+01.01.2026
+
+geändert
+
+SBE 2025 31
 
 Titel 5.
 
