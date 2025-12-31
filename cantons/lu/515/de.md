@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "515"
 title: "Gesetz über die Lehrerinnen- und Lehrerbildung und die Pädagogische Hochschule Luzern"
 lang: "de"
-version: "2014-11-30"
-source: "https://srl.lu.ch/api/de/texts_of_law/515/versions/2859/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/515/versions/4666/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10005"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Lehrerinnen- und Lehrerbildung und die Pädagogische Hochsch
 
 (PH-Gesetz)
 
-vom 10.12.2012 (Stand 30.11.2014)
+vom 10.12.2012 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -182,7 +182,7 @@ Grafik gemäss Anhang 1
 - i. regelt die Anforderungen für die Erteilung von Professorentiteln, soweit er diese Zuständigkeit nicht auf ein anderes Organ übertragen hat,
 - j. erlässt Studienreglemente, soweit er diese Zuständigkeit nicht auf ein anderes Organ übertragen hat,
 - k. schliesst im Rahmen seiner Entscheidungs- und Finanzkompetenzen Vereinbarungen mit Dritten ab,
-- l. wählt den Rektor oder die Rektorin und genehmigt auf Antrag des Rektors oder der Rektorin die Wahl der Mitglieder der Hochschulleitung.
+- l. \* stellt den Rektor oder die Rektorin an und genehmigt auf Antrag des Rektors oder der Rektorin die Anstellung der Mitglieder der Hochschulleitung.
 
 <sup>2</sup> Das Statut und die Reglemente der pädagogischen Hochschule sind in der Gesetzessammlung des Kantons Luzern zu veröffentlichen.
 
@@ -390,13 +390,14 @@ K 2012 3798 | G 2013 133
 
 # Anhänge
 
-- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/285)
+- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/6311)
 
 # Änderungstabelle - nach Paragraf
 
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 10.12.2012 | 01.08.2013 | Erstfassung | K 2012 3798 \| G 2013 133 |
+| § 14 Abs. 1, l. | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 30a | 31.03.2014 | 30.11.2014 | eingefügt | G 2014 393 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -405,6 +406,7 @@ K 2012 3798 | G 2013 133
 |---|---|---|---|---|
 | 10.12.2012 | 01.08.2013 | Erlass | Erstfassung | K 2012 3798 \| G 2013 133 |
 | 31.03.2014 | 30.11.2014 | § 30a | eingefügt | G 2014 393 |
+| 20.10.2025 | 01.01.2026 | § 14 Abs. 1, l. | geändert | G 2026-004 |
 
 [^1]: KR 2012 1560
 [^2]: BBl 2011 7455
