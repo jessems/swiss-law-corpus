@@ -3,396 +3,1412 @@ jurisdiction: "NW"
 number: "331.13"
 title: "Verordnung über den Schutz bedrohter Tiere und Pflanzen"
 lang: "de"
-version: "2006-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/331.13/versions/572/show_as_json"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/259411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12762"
-format: "lexwork"
+format: "pdf"
 ---
 
 331.13
-
-Verordnung<br>über den Schutz bedrohter Tiere und Pflanzen
-
-vom 29.11.2005 (Stand 01.01.2006)
+Verordnung
+über den Schutz bedrohter Tiere und Pflanzen
+vom 16. Dezember 2025 (Stand 1. Januar 2026)
 
 Der Regierungsrat von Nidwalden,
-
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 21 des Gesetzes vom 4. Februar 2004 über den Natur- und Landschaftsschutz (Naturschutzgesetz)[^1],
-
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
+von Art. 21 des Gesetzes vom 4. Februar 2004 über den Natur- und
+Landschaftsschutz (Naturschutzgesetz, NSchG)1),
 beschliesst:
+§ 1
 
-###### § 1 Gegenstand
+Gegenstand
 
-<sup>1</sup> Diese Verordnung regelt in Ergänzung zu den kantonalen und eidgenössischen Schutzbestimmungen den Schutz der bedrohten Tiere und Pflanzen und bestimmt die geschützten Arten sowie die Pflanzenschutzgebiete.
+Diese Verordnung regelt in Ergänzung zu den kantonalen und eidgenössischen Schutzbestimmungen den Schutz der bedrohten Tiere und
+Pflanzen und bestimmt die geschützten Arten sowie die Pflanzenschutzgebiete.
+1
 
-###### § 2 Geschützte Pflanzen
+§ 2
 
-<sup>1</sup> Das Pflücken, Ausgraben, Ausreissen oder Schädigen der geschützten Pflanzen sowie der Handel mit diesen ist verboten.
+Geschützte Pflanzen
 
-<sup>2</sup> Die folgenden Pflanzen sind geschützt:
+Das Pflücken, Ausgraben, Ausreissen oder Schädigen der geschützten wildlebenden Pflanzen sowie der Handel mit diesen ist verboten.
+1
 
-<sup>2.1</sup>
+2
 
-| Pteridophyta, Angiospermae | Farn- und Blütenpflanzen |
-|---|---|
-| Alisma plantago-aquatica L. | Gemeiner Froschlöffel |
-| Allium victorialis L. | Allermannsharnisch |
-| Amelanchier ovalis Medik. | Felsenmispel |
-| Anemone narcissiflora L. | Narzissenblütige Anemone |
-| Anemone ranunculoides L. | Gelbes Windröschen |
-| Anthericum liliago L. | Astlose Graslilie |
-| Anthericum ramosum L. | Ästige Graslilie |
-| Carlina vulgaris L. | Gemeine Eberwurz, Golddistel |
-| Dianthus sylvestris Wulfen | Stein-Nelke |
-| Leontopodium alpinum Cass. | Edelweiss |
-| Menyanthes trifoliata L. | Fieberklee |
-| Primula acaulis (L.) L. | Schaftlose Schlüsselblume |
-| Pulsatilla alpina subsp. apiifolia (Scop.) Nyman | Schwefel-Anemone |
-| Pulsatilla vernalis (L.) Mill. | Frühlings-Anemone, Pelz-Anemone |
-| Aquilegia vulgaris L. | Gemeine Akelei |
-| Narcissus poëticus L. | Weisse Garten-Narzisse |
-| Narcissus pseudonarcissus L. | Gelbe Narzisse, Osterglocke |
-| Narcissus radiiflorus Salisb. | Weisse Berg-Narzisse |
-| Viola cenisia L. | Mont-Cenis-Stiefmütterchen |
-| Andromeda polifolia L. | Rosmarinheide |
-| Cytisus scoparius (L.) Link | Besenginster |
-| Daphne laureola L. | Lorbeer-Seidelbast |
-| Dianthus armeria L. | Rauhe Nelke |
-| Draba fladnizensis Wulfen | Flattnitzer Hungerblümchen |
-| Galanthus nivalis L. | (Garten) Schneeglöckchen |
-| Muscari racemosum (L.) Mill. | Gemeine Bisamhyazinthe |
-| Ophioglossum vulgatum L. | Natterzunge |
-| Potentilla palustris (L.) Scop. | Blutauge |
-| Salix breviserrata Flod. | Myrten-Weide |
-| Salix pentandra L. | Lorbeer-Weide |
-| Salix repens L. | Moor-Weide |
-| Saxifraga aspera L. | Rauher Steinbrech |
-| Saxifraga biflora subsp. macropetala (Engl.) Rouy & E. G. Camus | Grossblütiger Steinbrech |
-| Saxifraga cotyledon L. | Strauss-Steinbrech |
-| Saxifraga muscoides All. | Flachblättriger Steinbrech |
-| Scilla bifolia L. | Zweiblättrige Meerzwiebel, Blaustern |
-| Thelypteris palustris Schott | Sumpffarn, Sumpfwurmfarn |
-| Typha angustifolia L. | Schmalblättriger Rohrkolben |
-| Asplenium septentrionale (L.) Hoffm. | Nördlicher Streifenfarn |
-| Cyclamen purpurascens Mill. | Zyklamen, Gemeines Alpenveilchen |
-| Minuartia verna (L.) Hiern | Frühlings-Miere |
-| Salix fragilis L. | Bruch-Weide |
-| Saxifraga caesia L. | Blaugrüner Steinbrech |
-| Achillea ptarmica L. | Sumpf-Schafgarbe |
-| Acorus calamus L. | Kalmus |
-| Agrostemma githago L. | Kornrade |
-| Alopecurus geniculatus L. | Geknieter Fuchsschwanz |
-| Althaea hirsuta L. | Rauhhaariger Eibisch |
-| Amaranthus albus L. | Weisser Amarant |
-| Arabis nova Vill. | Felsen-Gänsekresse |
-| Avena fatua L. | Flug-Hafer |
-| Brachypodium rupestre (Host) Roem. & Schult. | Felsen-Zwenke |
-| Bromus arvensis L. | Acker-Trespe |
-| Bromus grossus DC. | Dickährige Trespe |
-| Calamintha nepetoides Jord. | Katzenminzenartige Bergminze |
-| Callitriche hamulata W. D. J. Koch | Hakiger Wasserstern |
-| Callitriche stagnalis Scop. | Gemeiner Wasserstern |
-| Campanula rapunculus L. | Rapunzel-Glockenblume |
-| Capsella rubella Reut. | Rötliches Hirtentäschchen |
-| Carex appropinquata Schumach. | Gedrängtährige Segge |
-| Carex diandra Schrank | Draht-Segge |
-| Carex otrubae Podp. | Otrubas Segge |
-| Carex praecox Schreb. s.str. | Frühzeitige Segge |
-| Carex strigosa Huds. | Dünnährige Segge |
-| Catabrosa aquatica (L.) P. Beauv. | Quellgras |
-| Catapodium rigidum (L.) C. E. Hubb. | Steifgras |
-| Centaurium pulchellum (Sw.) Druce | Kleines Tausendgüldenkraut |
-| Cerastium arvense L. s.str. | Acker-Hornkraut |
-| Cerastium brachypetalum Pers. s.str. | Kleinblütiges Hornkraut |
-| Cerastium pumilum Curtis | Niedriges Hornkraut |
-| Cicuta virosa L. | Wasserschierling |
-| Coronopus didymus (L.) Sm. | Zweiknotiger Krähenfuss |
-| Cynosurus echinatus L. | Stacheliges Kammgras |
-| Cyperus fuscus L. | Schwarzbraunes Cypergras |
-| Cyperus longus L. | Langästiges Cypergras |
-| Datura stramonium L. | Stechapfel |
-| Descurainia sophia (L.) Prantl | Sophienkraut |
-| Dianthus armeria L. | Rauhe Nelke |
-| Diplotaxis muralis (L.) DC. | Mauer-Doppelsame |
-| Diplotaxis tenuifolia (L.) DC. | Schmalblättriger Doppelsame |
-| Dipsacus pilosus L. | Behaarte Karde |
-| Duchesnea indica (Andrews) Focke | Scheinerdbeere |
-| Eleocharis mamillata H. Lindb. | Zitzen-Sumpfried |
-| Epipactis microphylla (Ehrh.) Sw. | Kleinblättrige Sumpfwurz |
-| Epipactis muelleri Godfery | Muellers Sumpfwurz |
-| Eragrostis pilosa (L.) P. Beauv. | Behaartes Liebesgras |
-| Erysimum cheiranthoides L. | Acker-Schotendotter |
-| Euphorbia exigua L. | Kleine Wolfsmilch |
-| Euphrasia drosocalyx Freyn | Drüsiger Augentrost |
-| Filipendula vulgaris Moench | Knollige Spierstaude |
-| Galeopsis bifida Boenn. | Ausgerandeter Hohlzahn |
-| Galeopsis ladanum L. | Acker-Hohlzahn |
-| Galium glaucum L. | Blaugrüner Waldmeister |
-| Galium tricornutum Dandy | Dreihörniges Labkraut |
-| Galium verum subsp. wirtgenii (F. W. Schultz) Oborny | Wirtgens Labkraut |
-| Gnaphalium uliginosum L. | Sumpf-Ruhrkraut |
-| Hypericum pulchrum L. | Schönes Johanniskraut |
-| Impatiens balfourii Hook. f. | Balfours Springkraut |
-| Inula salicina L. | Weiden-Alant |
-| Iris sibirica L. | Sibirische Schwertlilie |
-| Isolepis setacea (L.) R. Br. | Moorried |
-| Laburnum anagyroides Medik. | Gewöhnlicher Goldregen |
-| Lathyrus nissolia L. | Gras-Platterbse |
-| Leersia oryzoides (L.) Sw. | Wilder Reis |
-| Lepidium ruderale L. | Schutt-Kresse |
-| Lolium remotum Schrank | Flachs-Lolch |
-| Lolium rigidum Gaudin | Steifer Lolch |
-| Lonicera periclymenum L. | Wald-Geissblatt |
-| Lycopodiella inundata (L.) Holub | Moorbärlapp |
-| Melilotus indicus (L.) All. | Kleinblütiger Honigklee |
-| Mespilus germanica L. | Mispel |
-| Monotropa hypophegea Wallr. | Kahler Fichtenspargel |
-| Narcissus radiiflorus Salisb. | Weisse Berg-Narzisse |
-| Nuphar lutea (L.) Sm. | Grosse Teichrose |
-| Onopordum acanthium L. | Eselsdistel |
-| Ophioglossum vulgatum L. | Natterzunge |
-| Papaver dubium L. s.str. | Hügel-Mohn |
-| Parietaria judaica L. | Niederliegendes Glaskraut |
-| Pedicularis sylvatica L. | Waldmoor-Läusekraut |
-| Plantago arenaria Waldst. & Kit. | Sand-Wegerich |
-| Potamogeton filiformis Pers. | Fadenförmiges Laichkraut |
-| Potamogeton helveticus (G. Fisch.) W. Koch | Schweizerisches Laichkraut |
-| Potamogeton pusillus L. | Palermer Laichkraut |
-| Potamogeton pusillus L. | Palermer Laichkraut |
-| Potentilla norvegica L. | Norwegisches Fingerkraut |
-| Potentilla supina L. | Niederliegendes Fingerkraut |
-| Prunus padus subsp. petraea (Tausch) Domin | Transsilvanische Traubenkirsche |
-| Pulmonaria mollis aggr. | Weiches Lungenkraut |
-| Ranunculus arvensis L. | Acker-Hahnenfuss |
-| Ranunculus lingua L. | Grosser Sumpf-Hahnenfuss |
-| Ranunculus sceleratus L. | Gift-Hahnenfuss |
-| Rapistrum rugosum (L.) All. | Runzliger Rapsdotter |
-| Reseda luteola L. | Färber-Reseda |
-| Rhinanthus angustifolius C. C. Gmel. | Kahler Klappertopf |
-| Rorippa islandica (Gunnerus) Borbás | Gemeine Sumpfkresse |
-| Rosa micrantha Sm. | Kleinblütige Rose |
-| Rosa obtusifolia Desv. | Stumpfblättrige Rose |
-| Scandix pecten-veneris L. | Venuskamm |
-| Scheuchzeria palustris L. | Blumenbinse |
-| Selinum carvifolia (L.) L. | Silge |
-| Senecio paludosus L. | Sumpf-Kreuzkraut |
-| Silaum silaus (L.) Schinz & Thell. | Rosskümmel |
-| Silene noctiflora L. | Ackernelke |
-| Silybum marianum (L.) Gaertn. | Mariendistel |
-| Sinapis alba L. | Weisser Senf |
-| Sisymbrium altissimum L. | Ungarische Rauke |
-| Sparganium erectum subsp. microcarpum (Neuman) Domin | Kleinfrüchtiger Igelkolben |
-| Sparganium erectum subsp. neglectum (Beeby) K. Richt. | Übersehener Igelkolben |
-| Spergula arvensis L. | Acker-Spark, Spörgel |
-| Teucrium botrys L. | Trauben-Gamander |
-| Thelypteris palustris Schott | Sumpffarn, Sumpfwurmfarn |
-| Tofieldia pusilla (Michx.) Pers. | Kleine Simsenlilie |
-| Torilis nodosa (L.) Gaertn. | Knäuelkerbel |
-| Tragopogon pratensis L. s.str. | Habermark, Wiesen-Bocksbart |
-| Trifolium fragiferum L. | Erdbeer-Klee |
-| Typha angustifolia L. | Schmalblättriger Rohrkolben |
-| Ulmus minor Mill. | Feld-Ulme |
-| Vaccaria hispanica (Mill.) Rauschert | Kuhnelke |
-| Valeriana pratensis Dierb. | Wiesen-Baldrian |
-| Veratrum album L. s.str. | Weisser Germer |
-| Verbascum phlomoides L. | Filziges Wollkraut |
-| Veronica agrestis L. | Acker-Ehrenpreis |
-| Viola alba subsp. scotophylla (Jord.) Nyman | Dunkelblättriges Veilchen |
-| Woodsia alpina (Bolton) Gray | Alpen-Wimperfarn |
+Die folgenden Farn- und Blütenpflanzen sind geschützt:
 
-<sup>2.2</sup>
+Pteridophyta, Angiospermae
 
-| Bryophyta | Moose (Laub-, Leber- und Hornmoose) |
-|---|---|
-| Anastrophyllum hellerianum (Lindenb.) Schust. |  |
-| Bryoerythrophyllum rubrum (Geh.) Chen |  |
-| Buxbaumia viridis (Lam. & DC.) Moug. & Nestl. | Grünes Koboldmoos |
-| Cephalozia leucantha (Lindenb.) Schust. |  |
-| Ctenidium procerrimum (Mol.) Lindb. |  |
-| Dicranodontium asperulum (Mitt.) Broth. |  |
-| Dicranum viride (Sull. & Lesq.) Lindb. | Grünes Besenmoos |
-| Ditrichum pusillum (Hedw.) Hampe |  |
-| Encalypta longicolla Bruch |  |
-| Geocalyx graveolens (Schrad.) Nees |  |
-| Hypnum hamulosum Schimp. |  |
-| Hypnum sauteri Schimp. | ein Schlafmoos |
-| Leptodontium styracum (Jur.) Limpr. |  |
-| Porella cordaeana (Hüb.) Moore |  |
-| Saelania glaucescens (Hedw.) Broth. |  |
-| Scapania curta (Mart.) Dum. |  |
+Farn- und Blütenpflanzen
 
-<sup>2.3</sup>
+Achillea ptarmica L.
 
-| Lichenes | Grossflechten |
-|---|---|
-| Biatora ocelliformis (Nyl.) Arnold 1971 |  |
-| Pachyphiale carneola (Ach.) Arnold 1871 |  |
-| Pannaria conoplea (Ach.) Bory 1828 |  |
-| Physcia clementei (Ach.) Bory 1828 |  |
-| Ramalina thrausta (Ach.) Nyl 1860 |  |
+Sumpf-Schafgarbe
 
-###### § 3 Geschützte Tiere
+Agrimonia procera Wallr.
 
-<sup>1</sup> Das Fangen, Verletzen oder Töten der geschützten Tiere sowie der Handel mit diesen ist verboten.
+Wohlriechender Odermennig
 
-<sup>2</sup> Die folgenden Tiere sind geschützt:
+Allium victorialis
 
-<sup>2.1</sup>
+Allermannsharnisch
 
-| Annelida | Ringelwürmer |
-|---|---|
-| Hirudo officinalis L. | Blutegel |
+Alopecurus aequalis Sobol.
 
-<sup>2.2</sup>
+Rotgelber Fuchsschwanz
 
-| Mollusca | Weichtiere (Schnecken, Muscheln) |
-|---|---|
-| Pisidium amnicum (O. F. Müller) | Grosse Erbsenmuschel |
-| Anodonta anatina L. | Flache Teichmuschel |
-| Physa fontinalis L. | Quell-Blasenschnecke |
-| Bathyomphalus contortus L. | Riemen-Tellerschnecke |
-| Planorbis carinatus (O. F. Müller) | Gekielte Tellerschnecke |
-| Pupilla alpicola (Charpentier) | Alpen-Puppenschnecke |
-| Valvata cristata (O. F. Müller) | Flache Federkiemenschnecke |
-| Vertigo substriata (Jeffreys) | Gestreifte Windelschnecke |
-| Vitrea contracta (Westerlund) | Weitgenabelte Kristallschnecke |
+Alopecurus geniculatus L.
 
-<sup>2.3</sup>
+Geknieter Fuchsschwanz
 
-| Insecta, Odonata | Insekten, Libellen |
-|---|---|
-| Sympetrum pedemontanum (Allioni) | Gebänderte Heidelibelle |
+Anagallis minima (L.) E. H. L.
+Krause
 
-<sup>2.4</sup>
+Kleinling
 
-| Insecta, Orthoptera | Insekten, Geradflügler (Heuschrecken, Grillen) |
-|---|---|
-| Chorthippus montanus (Charpentier) | Sumpfgrashüpfer |
-| Chrysochraon dispar (Germar) | Grosse Goldschrecke |
-| Conocephalus fuscus (Fabricius) | Langflügelige Schwertschrecke |
-| Leptophyes punctatissima (Bosc) | Punktierte Zartschrecke |
-| Mecostethus parapleurus (Hagenbach) | Grüne Lauchschrecke |
-| Metrioptera brachyptera L. | Kurzflüglige Beissschrecke |
-| Phaneroptera falcata (Poda) | Gemeine Sichelschrecke |
-| Pteronemobius heydenii (Fischer) | Sumpfgrille |
+Aquilegia atrata
 
-<sup>2.5</sup>
+Dunkle Akelei
 
-| Insecta, Lepidoptera, Papilionidea | Insekten, Tagfalter |
-|---|---|
-| Apatura iris (L.) | Grosser Schillerfalter |
-| Argynnis adippe (Denis & Schiffmüller) | Märzveilchenfalter |
-| Argynnis niobe L. | Stiefmütterchenperlmutterfalter |
-| Aricia agestis (Denis & Schiffmüller) | Dunkelbrauner Bläuling |
-| Boloria thore (Hübner) | Alpenperlmutterfalter |
-| Boloria titania (Esper) | Natterwurzperlmutterfalter |
-| Brenthis ino (Rottemburg) | Violetter Silberfalter |
-| Callophrys rubi L. | Brombeerzipfelfalter |
-| Erebia aethiops (Esper) | Waldteufel, Hundsgrasfalter |
-| Erebia meolans (De Prunner) | Gelbbindenmohrenfalter |
-| Hamearis lucina (L.) | Frühlingsscheckenfalter |
-| Melitaea athalia (Rottemburg) | Wachtelweizenscheckenfalter |
-| Melitaea diamina (Lang) | Silberscheckenfalter |
-| Nymphalis antiopa (L.) | Trauermantel |
-| Polyommatus coridon (Poda) | Silbergrüner Bläuling |
-| Pyrgus malvae (Elwes & Edwards) | Kleiner nördlicher Würfelfalter, Gewöhnlicher Würfelfalter |
+Aquilegia vulgaris L.
 
-<sup>2.6</sup>
+Gemeine Akelei
 
-| Insecta, Coleoptera | Insekten, Käfer |
-|---|---|
-| Notiophilus rufipes Curtis | Ein Laufkäfer |
+1)
 
-<sup>2.7</sup>
+NG 331.1
 
-| Insecta, Ephemeroptera | Insekten, Eintagsfliegen |
-|---|---|
-| Ephemera vulgata L. | Eine Eintagsfliege |
-| Ecdyonurus dispar (Curtis) | Eine Eintagsfliege |
+* Änderungstabellen am Schluss des Erlasses
 
-<sup>2.8</sup>
+1
 
-| Insecta, Hymenoptera | Insekten, Hautflügler |
-|---|---|
-| Andrena cineraria L | Eine Sandbiene, Erdbiene |
-| Andrena clarkella (Kirby) | Eine Sandbiene, Erdbiene |
-| Nomada hirtipes Perez | Eine Wespenbiene |
-| Nomada leucophthalma (Kirby) | Eine Wespenbiene |
-| Coelioxys inermis (Kirby) | Eine Kegelbiene |
+331.13
+Pteridophyta, Angiospermae
 
-<sup>2.9</sup>
+Farn- und Blütenpflanzen
 
-| Mammalia, Insectivora | Säugetiere, Insektenfresser |
-|---|---|
-| Erinaceus europaeus L. | Igel |
-| Soricidae, sp. | Spitzmäuse, alle Arten |
+Bromus arvensis L.
 
-<sup>2.10</sup>
+Acker-Trespe
 
-| Mammalia, Rodentia | Säugetiere, Nagetiere |
-|---|---|
-| Gliridae, sp. | Schläfer, alle Arten |
+Bromus racemosus L.
 
-###### § 4 Hecken und Feldgehölze
+Gewöhnliche Trauben-Trespe
 
-<sup>1</sup> Hecken und Feldgehölze dürfen weder beseitigt noch zum Absterben gebracht werden. Das sachgemässe Zurückschneiden ist gestattet.
+Butomus umbellatus L.
 
-<sup>2</sup> Die zuständige Direktion kann aus wichtigen Gründen die Beseitigung gestatten. Die Leistung des Ersatzes richtet sich nach Art. 26 des Naturschutzgesetzes.
+Schwanenblume
 
-<sup>3</sup> Hecken und Feldgehölze, die nachweislich nach dem Inkrafttreten dieser Verordnung neu gesetzt wurden und nicht als Ersatz- oder Ausgleichsmassnahme für einen Eingriff in den Naturhaushalt oder das Landschaftsbild erstellt wurden, können mit Bewilligung der zuständigen Direktion ohne Ersatzpflicht beseitigt werden.
+Calamintha nepeta (L.) Savi
 
-###### § 5 Pflanzenschutzgebiete
+Drüsige Bergminze
 
-<sup>1</sup> In den Pflanzenschutzgebieten ist jedes Pflücken, Ausgraben, Ausreissen, Beschädigen und Überdecken von wildwachsenden Pflanzen und Pilzen verboten.
+Callitriche platycarpa Kütz.
 
-<sup>2</sup> Der Unterhalt bestehender Wanderwege und Waldstrassen sowie die herkömmliche land- und forstwirtschaftliche Nutzung bleiben gestattet.
+Flachfrüchtiger Wasserstern
 
-<sup>3</sup> Auf die Pflanzenschutzgebiete wird im Gelände hingewiesen.
+Callitriche stagnalis Scop.
 
-<sup>4</sup> Als Pflanzenschutzgebiete werden folgende Gebiete bestimmt:
+Gemeiner Wasserstern
 
-- 1. Arvi- und Gräfimattgrat mit Gipfel des Schafbergs; Grenzen nach Landeskarte 1:25'000:
-  -  Punkt 1567 (Arvigrat) - Kantonsgrenze Arvigrat Gräfimattgrat bis Punkt 2106 Schluchberg, durch die Chälen in nördlicher Richtung über Gräfimattstaffel (1737), Schellenfluehütte (1693) nach Egg (1633), dem Waldsaum (Fussweg) entlang zurück nach Punkt 1567;
-- 2. Widderfeld und Bockialp und anschliessender Südhang von Oberarni, Grenzen nach Landeskarte 1:25'000:
-  -  Storegg (1742) längs Kantonsgrenze über Widderfeldstock, Nünalphorn, Juchlipass (2171), dem Fussweg entlang über Steinböden, Oberarni (1788), Eggen, Staffel (1612), Haltenhütte (1340), Grabenhütte, Zingeli (1467), Steinweid, nach Zingel (1516), nach Westen zum südlichen Ausläufer des Salistockes, über den Salistock Hüenderegg - Punkt 1523, Punkt 1414 zum Luterseebach auf Höhe 1340, dem Luterseebach entlang zurück zum Storeggpass;
-- 3. Jochpass; Grenzen nach Landeskarte 1:25'000:
-  -  Station Trübsee (1796) dem Fussweg nach zum Trübsee und dessen südöstlichem Ufer entlang zum alten Saumweg und weiter nach Jochpass (2207), der Kantonsgrenze folgend über Punkt 2297 Jochstock (2563) nach Rotstöckli (2901), unter Rotegg (2751), Stand (2456), Lauberngrat (2444) Langwand, bis zum Punkt, wo die Kantonsgrenze mit dem Pfaffenwandweg zusammentrifft, diesem entlang zurück nach Station Trübsee (1796);
-- 4. Gipfelpartien des Kaiserstuhls und der Bietstöcke (Bannalp); Grenzen nach Landeskarte 1:25'000:
-  -  Walegg (Punkt 1943), längs Kantonsgrenze über Walengrat, Walenstöcke, Rigidalstock, Laucherenstock, Ruchstock, Hasenstöck, Bannalperschonegg, Kaiserstuhl, Oberalpgrat zur Sinsgäuerschonegg (Punkt 1924), dem Sinsgäuerbach entlang zur Hüethütte (1518), dem Fussweg entlang durch den Brändliwald über Punkt 1731 nach Bannalp, Chrüzhütte (1713), in gerader Linie zum Staudamm und vom Ende desselben der Luftlinie nach nach Oberfeld (1861), dem Fussweg entlang zur Walegg (Punkt 1943);
-- 5. Bleikigrat, Musenalp, Bärfallen; Grenzen nach Landeskarte 1:25'000:
-  -  Bleikigrat (Punkt 1592), in südwestlicher und später in südlicher Richtung dem Fussweg entlang über Punkt 1487, Bleiki, Bleikigraben (1303) nach Ahorn (1346), dem Fussweg entlang über Marchboden nach Bärenfallen (1580), Stutz (1485) Rieteliwald (Punkt 1509) Winterhalteneggen nach Punkt 1413, dem Fussweg entlang zurück nach Bleikigrat (1592);
-- 6. Chlewenstock; Grenzen nach Landeskarte 1:25'000:
-  -  Die Abgrenzung bildet der rings um den Chlewenstock verlaufende Wanderweg;
-- 7. Bielalp, Mattalp bis auf die Gipfel des Schynberg, Risettenstock, Schwalmis und Heitliberg, ferner Fernital; Grenzen nach Landeskarte 1:25'000:
-  -  Vom südlichen Teil des Pflanzenschutzgebietes Chlewenstock bei Staffel Punkt 1532 über Mälchgädeli, untere Büelhütte, nach Satteli Punkt 1757, über den Grat zum Schynberg (2145) und Risettenstock (2290), der Kantonsgrenze entlang über Hinterjochli, Schwalmis (2246), Vorderjochli (2002), Jochlistock (2069), Gandispitz (1996) zum Zingel (1901), dem Fussweg entlang über Fulplatten (1603), Wandeli, Haseneggli, Stelli um den Nordhang des Heitlibergs herum über Engiloch zurück nach Staffel (1532);
-- 8. Pilatusgebiet; Grenzen nach Landeskarte 1:25'000:
-  -  Unterlauelen (Punkt 1063), dem Rümligbach nach aufwärts (Kantonsgrenze) zum Spielbach, diesem entlang über Schränzenloch, Gemsmätteli, Tomlishorn (2128), Oberhaupt (2067), Steiglihorn (1968), Kellenbach (1382), Krummhorn (1253), Haslihorn (1961) nach Delliegg (435), dem Seeufer entlang um den Lopper herum nach Punkt 436 (Hergiswil), dem Waldsaum entlang über Hinterrengg (790), Brändli (1061), Büchsen (965) nach Gschwend (1216), dem Fussweg entlang über Fräkmünt (1310), Fräkmüntegg (1466), Oberlauelen (1332) zurück nach Unterlauelen (1063);
-- 9. Stanserhorn; Grenzen gemäss Landeskarte 1:25'000:
-  -  Kantonsgrenze (Punkt 1863), Lochfluh, in nordöstlicher Richtung bis zum Fussweg, dem Fussweg entlang an Punkt 1458 vorbei bis Punkt 1452 (Mälchgaden), dem Fussweg entlang bis zum Schnittpunkt mit dem Fussweg nach Stanserhorn neben dem ehemaligen Bahngeleise, von da an in südlicher Richtung bis Punkt 1597, dem Fussweg entlang nach Rinderalp (Punkt 1637), weiter in südlicher Richtung dem Fussweg entlang bis Ober-Chneu (Punkt 1425), dem Fussweg entlang bis Chrinnen (Punkt 1546), dem Fussweg entlang bis 400 m nördlich des Chli-Horn (Kantonsgrenze), der Kantonsgrenze entlang bis Punkt 1863;
-- 10. Grueblital; Grenzen nach Koordinaten:
-  -  682 830 / 201 500, 682 950 / 202 080, 682 840 / 202 250, 682 720 / 202 170, 682 650 / 201 990, 682 760 / 201 780, 682 810 / 201 800. Im südlichen Teil, wo der Poligonzug im Bereich des Waldrandes verläuft, gilt der Waldrand als Grenze.
+Carex diandra Schrank
 
-###### § 6 Aufhebung bisherigen Rechts
+Draht-Segge
 
-<sup>1</sup> Die Verordnung vom 24. September 1973 über den Schutz der Pflanzen[^2] wird aufgehoben.
+Carex dioica L.
 
-###### § 7 Inkrafttreten
+Zweihäusige Segge
 
-<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2006 in Kraft.
+Carex heleonastes L. f.
 
-A 2005, 1867
+Torf-Segge
 
-# Änderungstabelle - Nach Beschluss
+Carex lasiocarpa Ehrh.
 
-| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
-|---|---|---|---|---|
-| 29.11.2005 | 01.01.2006 | Erlass | Erstfassung | A 2005, 1867 |
+Behaartfrüchtige Segge
 
-# Änderungstabelle - Nach Artikel
+Carex otrubae Podp.
 
-| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
-|---|---|---|---|---|
-| Erlass | 29.11.2005 | 01.01.2006 | Erstfassung | A 2005, 1867 |
+Hain-Segge
 
-[^1]: NG 331.1
-[^2]: A 1973, 1237
+Catabrosa aquatica (L.) P. Beauv. Quellgras
+Centaurium pulchellum (Sw.) Dru- Kleines Tausendgüldenkraut
+ce
+Ceratophyllum demersum L.
+
+Raues Hornblatt
+
+Chara aspera Willd.
+
+Rauhe Armleuchteralge
+
+Chara filiformis Hertzsch
+
+Faden-Armleuchteralge
+
+Chara tomentosa L.
+
+Hornblättrige Armleuchteralge,
+Geweih-Armleuchteralge
+
+Chara vulgaris L.
+
+Gewöhnliche Armleuchteralge
+
+Cicuta virosa L.
+
+Wasserschierling
+
+Crepis tectorum L.
+
+Dach-Pippau
+
+Cyclamen purpurascens Mill.
+
+Europäisches Alpenveilchen
+
+Cyperus flavescens L.
+
+Gelbliches Cypergras
+
+Cyperus fuscus L.
+
+Schwarzbraunes Cypergras
+
+Draba incana L.
+
+Graues Felsenblümchen
+
+Dryopteris cristata (L.) A. Gray
+
+Kamm-Wurmfarn
+
+Eleocharis mamillata H. Lindb.
+
+Zitzen-Sumpfried
+
+Eleocharis uniglumis (Link) Schult. Einspelziges Sumpfried
+Filipendula vulgaris Moench
+2
+
+Knollige Spierstaude
+
+331.13
+Pteridophyta, Angiospermae
+
+Farn- und Blütenpflanzen
+
+Fragaria moschata Duchesne
+
+Moschus-Erdbeere
+
+Galanthus nivalis L.
+
+Schneeglöckchen
+
+Gentiana cruciata L.
+
+Kreuzblättriger Enzian
+
+Gentiana germanica Willd.
+
+Deutscher Enzian
+
+Helianthemum nummularium (L.)
+Mill. subsp. nummularium
+
+Gewöhnliches Sonnenröschen
+
+Hyoscyamus niger L.
+
+Bilsenkraut
+
+Hypericum pulchrum L.
+
+Schönes Johanniskraut
+
+Isolepis setacea (L.) R. Br.
+
+Moorried
+
+Juncus bulbosus L.
+
+Knollen-Binse
+
+Kobresia simpliciuscula (Wahlenb.) Schuppenried
+Mack.
+Lappula squarrosa (Retz.) Dumort. Stechender Igelsame
+Leontopodium alpinum Cass.
+
+Edelweiss
+
+Lolium remotum Schrank
+
+Flachs-Lolch
+
+Lolium rigidum Gaudin
+
+Steifer Lolch
+
+Lolium temulentum L.
+
+Taumel-Lolch
+
+Lycopodiella inundata (L.) Holub
+
+Moorbärlapp
+
+Mespilus germanica L.
+
+Mispel
+
+Meum athamanticum Jacq.
+
+Bärenwurz
+
+Narcissus pseudonarcissus L.
+
+Osterglocke
+
+Narcissus radiiflorus Salisb.
+
+Weisse Berg-Narzisse
+
+Nitella opaca (Bruzelius) C.
+Agardh
+
+Dunkle Glanzleuchteralge
+
+Ophioglossum vulgatum L.
+
+Natterzunge
+
+Orobanche lutea Baumg.
+
+Gelbe Sommerwurz
+
+Orobanche salviae F. W. Schultz
+
+Salbei-Sommerwurz
+
+Oxytropis halleri D. W. J. Koch
+
+Hallers Spitzkiel
+
+Pedicularis sylvatica L.
+
+Waldmoor-Läusekraut
+
+Pleurospermum austriacum (L.)
+Hoffm.
+
+Rippensame
+
+3
+
+331.13
+Pteridophyta, Angiospermae
+
+Farn- und Blütenpflanzen
+
+Polygonum lapathifolium subsp.
+brittingeri (Opiz) Jáv.
+
+Brittingers Knöterich
+
+Potamogeton ×decipiens Nolte
+
+Weidenblättriges Laichkraut
+
+Potamogeton ×nitens Weber
+
+Schimmerndes Laichkraut
+
+Potamogeton coloratus Hornem.
+
+Gefärbtes Laichkraut
+
+Potamogeton filiformis Pers.
+
+Fadenförmiges Laichkraut
+
+Potamogeton friesii Rupr.
+
+Fries' Laichkraut
+
+Potamogeton gramineus L.
+
+Grasblättriges Laichkraut
+
+Potamogeton helveticus (G.
+Fisch.) W. Koch
+
+Schweizerisches Laichkraut
+
+Potamogeton nodosus Poir.
+
+Flutendes Laichkraut
+
+Potamogeton pusillus L.
+
+Palermer Laichkraut
+
+Potentilla supina L.
+
+Niederliegendes Fingerkraut
+
+Ranunculus arvensis L.
+
+Acker-Hahnenfuss
+
+Ranunculus circinatus Sibth.
+
+Starrer Wasserhahnenfuss
+
+Ranunculus lingua L.
+
+Grosser Sumpf-Hahnenfuss
+
+Ranunculus reptans L.
+
+Wurzelnder Sumpf-Hahnenfuss
+
+Ranunculus sceleratus L.
+
+Gift-Hahnenfuss
+
+Reseda luteola L.
+
+Färber-Reseda
+
+Rhinanthus angustifolius C. C.
+Gmel.
+
+Kahler Klappertopf
+
+Rhynchospora fusca (L.) W. T. Ai- Rotbraunes Schnabelried
+ton
+Rosa tomentella Léman
+
+Flaum-Rose
+
+Rumex pulcher L.
+
+Schöner Ampfer
+
+Salix repens L.
+
+Moor-Weide
+
+Scheuchzeria palustris L.
+
+Blumenbinse
+
+Schoenus ferrugineus L.
+
+Rostrote Kopfbinse
+
+Schoenus nigricans L.
+
+Schwärzliche Kopfbinse
+
+Scutellaria galericulata L.
+
+Sumpf-Helmkraut
+
+Sedum villosum L.
+
+Moor-Mauerpfeffer
+
+4
+
+331.13
+Pteridophyta, Angiospermae
+
+Farn- und Blütenpflanzen
+
+Selaginella helvetica (L.) Link
+
+Schweizer Moosfarn
+
+Selinum carvifolia (L.) L.
+
+Silge
+
+Senecio paludosus L.
+
+Sumpf-Greiskraut
+
+Senecio erraticus Bertol.
+
+Spreizendes Kreuzkraut
+
+Serratula tinctoria L. subsp. tincto- Färber-Scharte
+ria
+Silaum silaus (L.) Schinz & Tell.
+
+Wiesen-Silge
+
+Sparganium emersum Rehmann
+
+Einfacher Igelkolben
+
+Spirodela polyrhiza (L.) Schleid.
+
+Teichlinse
+
+Staphylea pinnata L.
+
+Pimpernuss
+
+Tephroseris capitata (Wahlenb.)
+Griseb. & Schenk
+
+Kopf-Aschkraut
+
+Teucrium botrys L.
+
+Trauben-Gamander
+
+Thelypteris palustris Schott
+
+Sumpffarn
+
+Tolypella glomerata (Desv.) Leonh. Kleine Baumleuchteralge
+Tragopogon pratensis L. subsp.
+pratensis
+
+Gewöhnlicher Wiesenbocksbart
+
+Turritis glabra L.
+
+Turmkraut
+
+Typha angustifolia L.
+
+Schmalblättriger Rohrkolben
+
+Utricularia australis R. Br.
+
+Südlicher Wasserschlauch
+
+Utricularia vulgaris L.
+
+Gewöhnlicher Wasserschlauch
+
+Veronica agrestis L.
+
+Acker-Ehrenpreis
+
+Viola mirabilis L.
+
+Wunder-Veilchen
+
+3
+
+Die folgenden Moose sind geschützt:
+
+Bryophyta
+
+Moose (Laub-, Leber- und Hornmoose)
+
+Andreaea rothii F.Weber & D.Mohr Roths Klaffmoos
+Brotherella lorentziana (Lorentz)
+M.Fleisch.
+
+Ölglanzmoos
+
+Bryoerythrophyllum rubrum (Geh.) Stachelspitziges Rostmoos
+P.C.Chen
+5
+
+331.13
+Bryophyta
+
+Moose (Laub-, Leber- und Hornmoose)
+
+Buxbaumia viridis (Lam. & DC.)
+Moug. & Nestl.
+
+Grünes Koboldmoos
+
+Cephalozia leucantha Spruce
+
+Weissliches Kopflebermoos
+
+Crossocalyx hellerianus (Lindenb.) Hellers Fieder-Lebermoos
+Meyl.
+Dicranodontium asperulum (Mitt.)
+Broth.
+
+Raues Brutblattmoos
+
+Dicranum viride (Sull. & Lesq.)
+Lindb.
+
+Grünes Besenmoos
+
+Ditrichum pusillum (Hedw.) Hampe Zwerg-Grasmoos
+Geocalyx graveolens (Schrad.)
+Nees
+
+Erdkelch-Lebermoos
+
+Leptodontium styriacum (Jur.) Lim- Steirisches Dachmoos
+pr.
+Microhypnum sauteri (Schimp.)
+Jan Kučera & Ignatov
+
+Zierliches Schlafmoos
+
+Porella cordaeana (Huebener)
+Moore
+
+Bach-Pfefferlebermoos
+
+Pseudostereodon procerrimus (Molendo) M.Fleisch.
+
+Üppiges Schlafmoos
+
+Saelania glaucescens (Hedw.)
+Broth.
+
+Wachsmoos
+
+Scapania curta (Mart.) Dumort.
+
+Erd-Spatenlebermoos
+
+Scapania helvetica Gottsche
+
+Schweizer Spatenlebermoos
+
+Stereodon hamulosus (Schimp.)
+Lindb.
+
+Haken-Schlafmoos
+
+Ulota macrospora Baur & Warnst.
+
+Grosssporiges Krausblattmoos
+
+4
+
+Die folgenden Flechten sind geschützt:
+
+Lichenes
+
+Flechten
+
+Biatora ocelliformis (Nyl.) Arnold
+
+Augen-Stäbchenflechte
+
+Pachyphiale carneola (Ach.) Arnold
+
+Fleischfarbene Fettflechte
+
+Pannaria conoplea (Ach.) Bory
+
+Blaugraue Tuchflechte
+
+6
+
+331.13
+Lichenes
+
+Flechten
+
+Physcia clementei (Turner) Maas Geest.
+
+Clements Schwielenflechte
+
+Ramalina thrausta (Ach.) Nyl
+
+Engelshaar-Astflechte
+
+§ 3
+
+Geschützte Tiere
+
+Das Fangen, Verletzen oder Töten der geschützten Tiere sowie der
+Handel mit diesen ist verboten.
+1
+
+Vom Verbot des Handels ausgenommen sind Blutegel, die für medizinische Zwecke verwendet werden.
+2
+
+3
+
+Der folgende Ringelwurm ist geschützt:
+
+Annelida
+
+Ringelwürmer
+
+Hirudo officinalis L.
+
+Blutegel
+
+4
+
+Die folgenden Weichtiere sind geschützt:
+
+Mollusca
+
+Weichtiere (Schnecken, Muscheln)
+
+Pisidium amnicum (O. F. Müller) Grosse Erbsenmuschel
+Anodonta anatina L.
+
+Flache Teichmuschel
+
+Physa fontinalis L.
+
+Quell-Blasenschnecke
+
+Bathyomphalus contortus L.
+
+Riemen-Tellerschnecke
+
+Planorbis carinatus (O. F. Müller) Gekielte Tellerschnecke
+Pupilla alpicola (Charpentier)
+
+Alpen-Puppenschnecke
+
+Valvata cristata (O. F. Müller)
+
+Flache Federkiemenschnecke
+
+Vertigo substriata (Jeffreys)
+
+Gestreifte Windelschnecke
+
+Vitrea contracta (Westerlund)
+
+Weitgenabelte Kristallschnecke
+
+5
+
+Die folgenden Insekten sind geschützt:
+
+5.1
+
+Insecta: Odonata
+
+Insekten: Libellen
+
+Sympetrum pedemontanum (Allioni)
+
+Gebänderte Heidelibelle
+
+5.2
+
+7
+
+331.13
+Insecta: Orthoptera
+
+Insekten: Geradflügler (Heuschrecken, Grillen)
+
+Chorthippus montanus (Charpentier)
+
+Sumpfgrashüpfer
+
+Chrysochraon dispar (Germar)
+
+Grosse Goldschrecke
+
+Conocephalus fuscus (Fabricius)
+
+Langflügelige Schwertschrecke
+
+Leptophyes punctatissima (Bosc)
+
+Punktierte Zartschrecke
+
+Mecostethus parapleurus (Hagen- Grüne Lauchschrecke
+bach)
+Metrioptera brachyptera L.
+
+Kurzflüglige Beissschrecke
+
+Phaneroptera falcata (Poda)
+
+Gemeine Sichelschrecke
+
+Pteronemobius heydenii (Fischer)
+
+Sumpfgrille
+
+5.3
+
+Insecta: Lepidoptera
+
+Insekten: Schmetterlinge
+
+Apatura iris (L.)
+
+Grosser Schillerfalter
+
+Argynnis adippe (Denis & Schiffmüller)
+
+Märzveilchenfalter
+
+Argynnis niobe L.
+
+Stiefmütterchenperlmutterfalter
+
+Aricia agestis (Denis & Schiffmüller)
+
+Dunkelbrauner Bläuling
+
+Boloria thore (Hübner)
+
+Alpenperlmutterfalter
+
+Boloria titania (Esper)
+
+Natterwurzperlmutterfalter
+
+Brenthis ino (Rottemburg)
+
+Violetter Silberfalter
+
+Callophrys rubi L.
+
+Brombeerzipfelfalter
+
+Carcharodus floccifera (Zeller)
+
+Heilziest-Dickkopffalter
+
+Erebia aethiops (Esper)
+
+Waldteufel, Hundsgrasfalter
+
+Erebia meolans (De Prunner)
+
+Gelbbindenmohrenfalter
+
+Hamearis lucina (L.)
+
+Frühlingsscheckenfalter
+
+Melitaea athalia (Rottemburg)
+
+Wachtelweizenscheckenfalter
+
+Melitaea diamina (Lang)
+
+Silberscheckenfalter
+
+Nymphalis antiopa (L.)
+
+Trauermantel
+
+Polyommatus coridon (Poda)
+
+Silbergrüner Bläuling
+
+8
+
+331.13
+Insecta: Lepidoptera
+
+Insekten: Schmetterlinge
+
+Pyrgus malvae (Elwes & Edwards) Kleiner nördlicher Würfelfalter,
+Gewöhnlicher Würfelfalter
+Zygaena fausta (Linnaeus)
+
+Bergkronwicken-Widderchen
+
+5.4
+
+Insecta: Coleoptera
+
+Insekten: Käfer
+
+Berinelsonius hyperboreus (Gyll.)
+
+ein Schnellkäfer
+
+Leptusa toumayeffi Scheerpeltz
+
+ein Kurzflügler
+
+Notiophilus rufipes Curtis
+
+ein Laufkäfer
+
+Oreonebria bluemlisalpicola Szallies&Schüle
+
+ein Laufkäfer
+
+Stenus alpicola Fauvel
+
+ein Kurzflügler
+
+Trechus pertyi Heer
+
+ein Laufkäfer
+
+Trechus schyberosiae Szallies&Schüle
+
+ein Laufkäfer
+
+Timarcha goettingensis (L.)
+
+ein Blattkäfer
+
+5.5
+
+Insecta: Ephemeroptera
+
+Insekten: Eintagsfliegen
+
+Ephemera vulgata L.
+
+gemeine Eintagsfliege
+
+Ecdyonurus dispar (Curtis)
+
+kein deutscher Name
+
+5.6
+
+Insecta: Hymenoptera
+
+Insekten: Hautflügler
+
+Andrena cineraria L
+
+eine Sandbiene, Erdbiene
+
+Andrena clarkella (Kirby)
+
+eine Sandbiene, Erdbiene
+
+Nomada hirtipes Perez
+
+eine Wespenbiene
+
+Nomada leucophthalma (Kirby)
+
+eine Wespenbiene
+
+Coelioxys inermis (Kirby)
+
+eine Kegelbiene
+
+6
+
+Die folgenden Säugetiere sind geschützt:
+
+6.1
+
+Mammalia: Insectivora
+
+Säugetiere: Insektenfresser
+
+Erinaceus europaeus L.
+
+Igel
+
+9
+
+331.13
+Mammalia: Insectivora
+
+Säugetiere: Insektenfresser
+
+Soricidae, sp.
+
+Spitzmäuse, alle Arten
+
+6.2
+
+Mammali: Rodentia
+
+Säugetiere: Nagetiere
+
+Gliridae, sp.
+
+Schläfer, alle Arten
+
+§ 4
+
+Hecken und Feldgehölze
+
+Hecken und Feldgehölze einheimischer Arten dürfen weder beseitigt
+noch zum Absterben gebracht werden. Das sachgemässe Zurückschneiden ist gestattet.
+1
+
+Einheimische Gehölzarten dürfen nicht durch gebietsfremde Arten ersetzt werden. Natürlich absterbende Heckenteile sind mit einheimischen
+Arten zu ersetzen oder aufwachsen zu lassen.
+2
+
+§ 5
+
+Pflanzenschutzgebiete
+1. Gebiete
+
+In den Pflanzenschutzgebieten ist jedes Pflücken, Ausgraben, Ausreissen, Beschädigen und Überdecken von einheimischen wildwachsenden
+Pflanzen und Pilzen verboten.
+1
+
+Der Unterhalt bestehender Wanderwege und Waldstrassen sowie die
+herkömmliche land- und forstwirtschaftliche Nutzung bleiben gestattet.
+2
+
+3
+
+Für das Mountainbiken gilt ein Weggebot.
+
+4
+
+Auf die Pflanzenschutzgebiete wird im Gelände hingewiesen.
+
+Geschützt sind folgende Gebiete:
+1.
+Arvi- und Gräfimattgrat mit Gipfel des Schafbergs (Anhang 1);
+2.
+Widderfeld und Bockialp und anschliessender Südhang von
+Oberarni (Anhang 2);
+3.
+Jochpass (Anhang 3):
+4.
+Gipfelpartien des Kaiserstuhls und der Walenstöcke (Anhang 4);
+5.
+Bleikigrat, Musenalp, Bärfallen (Anhang 5);
+6.
+Chlewenstock (Anhang 6);
+7.
+Gipfelpartien des Oberbauenstocks, Schwalmis, Schinberg, Elfer,
+Zwelfer, Brisen, Haldigrat, Mäderen, Sinsgäuer Schonegg (Anhang 7);
+8.
+Pilatusgebiet (Anhang 8);
+9.
+Stanserhorn (Anhang 9);
+10. Grueblital (Anhang 10).
+5
+
+10
+
+331.13
+§ 6
+
+2. Grenzen
+
+Die vom Regierungsrat festgelegten Grenzen der Pflanzenschutzgebiete sind verbindlich; sie werden dem Geoinformationssystem Nidwalden (GIS) gemeldet und sind durch dieses zu veröffentlichen.
+1
+
+Die Grenzen der Schutzgebiete sind im Gelände an öffentlich zugänglichen Strassen und Wanderwegen zu signalisieren.
+2
+
+§ 7
+
+Schutzgebiete der Nidwaldner Haarschnecke
+1. Grundsatz
+
+Die Schutzgebiete gemäss § 5 Abs. 5 Ziff. 4 und 7 stellen den Schutz
+der Smaragdgebiete im Sinne der Berner Konvention2) sicher und dienen dem Schutz der Nidwaldner Haarschnecke (Raeticella biconicus).
+Es ist alles zu unterlassen, was den Lebensraum dieser Tiere beeinträchtigt.
+1
+
+Die Fachstelle für Natur- und Landschaftsschutz errichtet ein Monitoring für die Beobachtung von langfristigen Veränderungen in der Population der Tiere.
+2
+
+§ 8
+
+2. Nutzung
+
+Die bisherige extensive landwirtschaftliche Nutzung kann im Umfang
+und in der Intensität beibehalten werden. Viehwege und versehrte oder
+von Blockstürzen betroffene Weideteile können bei Bedarf im bisherigen
+Umfang wiederhergestellt werden.
+1
+
+Wanderwege sind in ihrer Linienführung und in ihrem Ausbaugrad beizubehalten.
+2
+
+Mit Zustimmung der Fachstelle für Natur- und Landschaftsschutz können bei Bedarf neue Wasserstellen gegraben und Fassungen erneuert
+werden.
+3
+
+Bei baulichen Massnahmen oder Nutzungsänderungen kann die Fachstelle für Natur- und Landschaftsschutz ein Fachgutachten zu den Auswirkungen des Projektes auf die Tiere und ihren Lebensraum verlangen.
+4
+
+A Anhänge
+
+2)
+
+SR 0.455
+
+11
+
+331.13
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+16.12.2025
+
+01.01.2026
+
+Erlass
+
+Erstfassung
+
+2025-058
+
+12
+
+331.13
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+16.12.2025
+
+01.01.2026
+
+Erstfassung
+
+2025-058
+
+13
+
+FACHSTELLE NATUR- UND LANDSCHAFTSSCHUTZ
+
+Pflanzenschutzgebiet
+Nr. 1 Arvi- und Gräfimattgrat mit Gipfel des Schafbergs
+Erstellt am: 16.12.2025
+
+Dallenwil
+
+Wolfenschiessen
+
+±
+
+1:20'000
+
+0
+
+100
+
+200
+
+400
+
+600
+
+800
+
+1'000 m
+
+© GIS Daten AG / Technische Kopie: Keine Rechtswirkung, keine Gewähr auf Massstabsangabe, Leitungen sind vor Baubeginn zu sondieren, bei Projektierungen sind Werkeigentümer zu benachrichtigen.
+
+FACHSTELLE NATUR- UND LANDSCHAFTSSCHUTZ
+
+Pflanzenschutzschutzgebiet
+Nr. 2 Widderfeld und Bockialp und anschliessender Südhang von Oberarni
+Erstellt am: 16.12.2025
+
+Wolfenschiessen
+
+±
+
+1:20'000
+
+0
+
+100
+
+200
+
+400
+
+600
+
+800
+
+1'000 m
+
+© GIS Daten AG / Technische Kopie: Keine Rechtswirkung, keine Gewähr auf Massstabsangabe, Leitungen sind vor Baubeginn zu sondieren, bei Projektierungen sind Werkeigentümer zu benachrichtigen.
+
+FACHSTELLE NATUR- UND LANDSCHAFTSSCHUTZ
+
+Pflanzenschutzgebiet
+Nr. 3 Jochpass
+Erstellt am: 16.12.2025
+
+Wolfenschiessen
+
+±
+
+1:20'000
+
+0
+
+100
+
+200
+
+400
+
+600
+
+800
+
+1'000 m
+
+© GIS Daten AG / Technische Kopie: Keine Rechtswirkung, keine Gewähr auf Massstabsangabe, Leitungen sind vor Baubeginn zu sondieren, bei Projektierungen sind Werkeigentümer zu benachrichtigen.
+
+FACHSTELLE NATUR- UND LANDSCHAFTSSCHUTZ
+
+Pflanzenschutzgebiet
+Nr. 4 Gipfelpartien des Kaiserstuhls und der Walenstöcke
+
+Erstellt am: 16.12.2025
+
+Wolfenschiessen
+
+±
+
+1:25'000
+
+0
+
+125
+
+250
+
+500
+
+750
+
+1'000
+
+1'250 m
+
+© GIS Daten AG / Technische Kopie: Keine Rechtswirkung, keine Gewähr auf Massstabsangabe, Leitungen sind vor Baubeginn zu sondieren, bei Projektierungen sind Werkeigentümer zu benachrichtigen.
+
+FACHSTELLE NATUR- UND LANDSCHAFTSSCHUTZ
+
+Pflanzenschutzgebiet
+Nr. 5 Bleikigrat, Musenalp, Bärfallen
+
+Erstellt am: 16.12.2025
+
+Buochs
+
+Beckenried
+
+Oberdorf
+
+Wolfenschiessen
+
+±
+
+1:20'000
+
+0
+
+100
+
+200
+
+400
+
+600
+
+800
+
+1'000 m
+
+© GIS Daten AG / Technische Kopie: Keine Rechtswirkung, keine Gewähr auf Massstabsangabe, Leitungen sind vor Baubeginn zu sondieren, bei Projektierungen sind Werkeigentümer zu benachrichtigen.
+
+FACHSTELLE NATUR- UND LANDSCHAFTSSCHUTZ
+
+Pflanzenschutzgebiet
+Nr. 6 Chlewenstock
+
+Erstellt am: 16.12.2025
+
+Emmetten
+Beckenried
+
+Oberdorf
+
+±
+
+1:20'000
+
+Wolfenschiessen 0
+
+100
+
+200
+
+400
+
+600
+
+800
+
+1'000 m
+
+© GIS Daten AG / Technische Kopie: Keine Rechtswirkung, keine Gewähr auf Massstabsangabe, Leitungen sind vor Baubeginn zu sondieren, bei Projektierungen sind Werkeigentümer zu benachrichtigen.
+
+FACHSTELLE NATUR- UND LANDSCHAFTSSCHUTZ
+
+Pflanzenschutzgebiet
+Nr. 7 Gipfelpartien des Oberbauenstocks, Schwalmis, Schinberg, Elfer, Zwelfer, Brisen, Haldigrat, Mäderen, Sinsgäuer Schonegg
+Erstellt am: 16.12.2025
+
+Oberdorf
+
+Emmetten
+
+Beckenried
+
+Wolfenschiessen
+
+±
+
+1:30'000
+
+0
+
+155
+
+310
+
+620
+
+930
+
+1'240
+
+1'550 m
+
+© GIS Daten AG / Technische Kopie: Keine Rechtswirkung, keine Gewähr auf Massstabsangabe, Leitungen sind vor Baubeginn zu sondieren, bei Projektierungen sind Werkeigentümer zu benachrichtigen.
+
+FACHSTELLE NATUR- UND LANDSCHAFTSSCHUTZ
+
+Pflanzenschutzgebiet
+Nr. 8 Pilatusgebiet
+
+Erstellt am: 16.12.2025
+
+Hergiswil
+
+Stansstad
+
+Ennetmoos
+
+±
+
+1:35'000
+
+0
+
+180
+
+360
+
+720
+
+1'080
+
+1'440
+
+1'800 m
+
+© GIS Daten AG / Technische Kopie: Keine Rechtswirkung, keine Gewähr auf Massstabsangabe, Leitungen sind vor Baubeginn zu sondieren, bei Projektierungen sind Werkeigentümer zu benachrichtigen.
+
+FACHSTELLE NATUR- UND LANDSCHAFTSSCHUTZ
+
+Pflanzenschutzgebiet
+Nr. 9 Stanserhorn
+
+Erstellt am: 16.12.2025
+
+Oberdorf
+Stans
+
+Ennetmoos
+
+Dallenwil
+
+±
+
+1:20'000
+
+0
+
+100
+
+200
+
+400
+
+600
+
+800
+
+1'000 m
+
+© GIS Daten AG / Technische Kopie: Keine Rechtswirkung, keine Gewähr auf Massstabsangabe, Leitungen sind vor Baubeginn zu sondieren, bei Projektierungen sind Werkeigentümer zu benachrichtigen.
+
+FACHSTELLE NATUR- UND LANDSCHAFTSSCHUTZ
+
+Pflanzenschutzgebiet
+Nr. 10 Grueblital
+
+Erstellt am: 16.12.2025
+
+Beckenried
+
+Emmetten
+
+±
+
+1:20'000
+
+0
+
+100
+
+200
+
+400
+
+600
+
+800
+
+1'000 m
+
+© GIS Daten AG / Technische Kopie: Keine Rechtswirkung, keine Gewähr auf Massstabsangabe, Leitungen sind vor Baubeginn zu sondieren, bei Projektierungen sind Werkeigentümer zu benachrichtigen.
