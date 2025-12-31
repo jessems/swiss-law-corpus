@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.101"
 title: "Verordnung über die Entlöhnung des Staatspersonals"
 lang: "de"
-version: "2024-08-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.101/versions/1853/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.101/versions/2049/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32119"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Entlöhnung des Staatspersonals
 
 (Lohnverordnung)
 
-Vom 27.09.2005 (Stand 01.08.2024)
+Vom 27.09.2005 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -157,13 +157,13 @@ beschliesst:
 
 ###### § 12 Jubiläumsgabe[^1]
 
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter erhalten nach 15 beim Kanton geleisteten Dienstjahren eine Jubiläumsgabe von Fr. 2'000.00 (Vollpensum), nach 25 und nach 40 Dienstjahren eine Jubiläumsgabe in der Höhe eines Zwölftels des Jahresbruttolohnes. \*
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter erhalten nach 10 beim Kanton geleisteten Dienstjahren eine Jubiläumsgabe von Fr. 500.00 (Vollpensum), nach 15 beim Kanton geleisteten Dienstjahren eine Jubiläumsgabe von Fr. 2'000.00 (Vollpensum), nach 25 und nach 40 Dienstjahren eine Jubiläumsgabe in der Höhe eines Zwölftels des Jahresbruttolohnes. \*
 
 <sup>2</sup> Für den Jubiläumstag wird ein freier Arbeitstag gewährt. Er soll nach Möglichkeit am Jubiläumstag bezogen werden.
 
 <sup>3</sup> Bei Teilzeitbeschäftigung oder wechselndem Beschäftigungsgrad ist für die Berechnung der Jubiläumsgabe der in den letzten zwölf Monaten bezogene Lohn massgebend.
 
-<sup>4</sup> Bei Wiedereintritt werden frühere Dienstjahre angerechnet, ebenfalls die beim Kanton absolvierten Lehrjahre. Nicht berücksichtigt wird die nebenamtliche Tätigkeit.
+<sup>4</sup> Bei Wiedereintritt werden frühere Dienstjahre angerechnet, sofern der Unterbruch nicht mehr als 4 Jahre gedauert hat. Die beim Kanton absolvierten Lehrjahre werden als Dienstjahre angerechnet. Nicht berücksichtigt wird die nebenamtliche Tätigkeit. \*
 
 <sup>5</sup> Die Jubiläumsgabe kann, sofern es der Dienstbetrieb zulässt, in Form von zusätzlichen freien Tagen, längstens 22 Arbeitstagen, bezogen werden. \*
 
@@ -229,9 +229,7 @@ beschliesst:
 
 <sup>5</sup> Diese Verordnung ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
 
-###### § T1 \* Übergangsbestimmung zur Änderung vom 27. November 2018 (§ 12)
-
-<sup>1</sup> Er gilt für Dienstjubiläen ab dem 1. Januar 2019. Bereits früher in freie Tage umgewandelte oder bis 31. Dezember anfallende Gaben sind nach der bisherigen Regelung weiterhin in Zeitform zu beziehen, soweit nichts anderes vorgeschrieben ist.
+###### § T1 \* …
 
 Abl. 2005, S. 1259
 
@@ -250,6 +248,9 @@ Abl. 2005, S. 1259
 | 27.11.2018 | 01.01.2019 | § T1 | eingefügt | Abl. 2018, S. 2025 |
 | 10.01.2023 | 01.01.2023 | § 5 Abs. 3 | geändert | Abl. 2023, S. 35 |
 | 11.06.2024 | 01.08.2024 | § 17<sup>bis</sup> | eingefügt | Abl. 14.06.2024, S. 11 |
+| 16.12.2025 | 01.01.2026 | § 12 Abs. 1 | geändert | 2025-37 |
+| 16.12.2025 | 01.01.2026 | § 12 Abs. 4 | geändert | 2025-37 |
+| 16.12.2025 | 01.01.2026 | § T1 | aufgehoben | 2025-37 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -261,11 +262,14 @@ Abl. 2005, S. 1259
 | § 7 Abs. 1 | 26.09.2006 | 01.01.2007 | geändert | Abl. 2006, S. 1293 |
 | § 7 Abs. 2 | 19.10.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1897 |
 | § 12 Abs. 1 | 27.11.2018 | 01.01.2019 | geändert | Abl. 2018, S. 2025 |
+| § 12 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | 2025-37 |
+| § 12 Abs. 4 | 16.12.2025 | 01.01.2026 | geändert | 2025-37 |
 | § 12 Abs. 5 | 27.11.2018 | 01.01.2019 | geändert | Abl. 2018, S. 2025 |
 | § 12 Abs. 6 | 27.11.2018 | 01.01.2019 | geändert | Abl. 2018, S. 2025 |
 | § 12 Abs. 7 | 27.11.2018 | 01.01.2019 | aufgehoben | Abl. 2018, S. 2025 |
 | § 17<sup>bis</sup> | 11.06.2024 | 01.08.2024 | eingefügt | Abl. 14.06.2024, S. 11 |
 | § T1 | 27.11.2018 | 01.01.2019 | eingefügt | Abl. 2018, S. 2025 |
+| § T1 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-37 |
 
 [^1]: Siehe Übergangsbestimmung T1
 [^2]: Gegenstandslos.
