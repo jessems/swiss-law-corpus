@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.511"
 title: "Direktionsverordnung über den Finanzhaushalt der Gemeinden"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/253741/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257010/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22101"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur la gestion financière des communes (ODGFCo)
-du 23.02.2005 (état au 01.07.2019)
+du 23.02.2005 (état au 01.01.2026)
 
 La Direction de la justice, des affaires communales et des affaires ecclésiastiques du canton de Berne,
 vu l’article 161 de la loi du 16 mars 1998 sur les communes (LCo) 1) et les articles 60, alinéa 2, 64, alinéa 5, 66, alinéa 5, 67, alinéa 2, 71, alinéa 2, 79b, alinéa 3, 80f, 95, alinéa 4, 114, 116, alinéa 2 et 122, alinéa 4 de l’ordonnance du
@@ -402,13 +402,10 @@ Art. 24 Tableau des «résultats de la planification financière»
 Le tableau des «résultats de la planification financière» présente l'évolution,
 durant la période de base et la période de planification, en tous les cas *
 a * de l’excédent ou du découvert du bilan,
-b * des réserves,
-c * de l’excédent ou du découvert du bilan, y compris les amortissements
-supplémentaires,
+b–c *
+…
 d * du résultat annuel (compte général),
-e * des attributions à la réserve de politique financière et des prélèvements
-sur cette réserve,
-f * du résultat annuel avant les attributions à la réserve de politique financière ou les prélèvements sur cette réserve,
+e–f * …
 g * du revenu de l'impôt des personnes physiques,
 h * du revenu de l'impôt des personnes morales,
 i * des dettes brutes,
@@ -440,11 +437,6 @@ Art. 26 Bases de calcul
 1
 Les bases de calcul font état des données nécessaires à l'élaboration du plan
 financier, qui dépendent du type de la commune et du volume de ses transactions.
-
-9
-
-170.511
-
 Art. 27 Petites collectivités
 1
 Les collectivités dont le total du bilan ou le total du roulement du compte de
@@ -453,7 +445,13 @@ l’obligation d’élaborer un plan financier si le conseil communal atteste *
 a
 que les limites sont respectées;
 b * que le bilan ne comptabilise aucun découvert, et
+
+9
+
+170.511
+
 c
+
 qu'il ne planifie aucun investissement d'un montant supérieur à sa compétence en matière de dépenses pour les cinq ans à venir.
 2
 Lorsqu'une petite collectivité planifie pour les cinq ans à venir des investissements d'un montant supérieur à la compétence du conseil communal en matière de dépenses ou que son bilan comptabilise un découvert, elle établit un
@@ -489,20 +487,20 @@ propres, les changements importants par rapport au budget précédent et
 aux derniers comptes annuels ainsi que les principaux investissements
 prévus pour l'exercice concerné, et énonçant les propositions du conseil
 communal à l'organe compétent,
-
-170.511
-
-10
-
 b
-
 de l'aperçu du budget du compte de résultats et du compte des investissements selon les fonctions,
 c
 du budget du compte de résultats et du compte des investissements détaillés par comptes,
 d
 dans le cas des communes municipales et des communes mixtes, en
 outre, de l'aperçu du budget.
+
+170.511
+
+10
+
 2
+
 Les consignes de l'alinéa 1 ne s'appliquent pas aux communes administrées
 entièrement ou partiellement selon des principes de nouvelle gestion publique.
 Ces communes adoptent tout ou partie de leur budget sous forme de budgets
@@ -535,15 +533,15 @@ des financements spéciaux alimentés par des émoluments qui sont imposés par 
 i * proposition de l’organe exécutif,
 k * rapport succinct de l'organe de vérification des comptes,
 l * approbation des comptes annuels,
+m annexe,
+n * présentation détaillée des comptes, composés du bilan ainsi que du
+compte de résultats et du compte des investissements selon les fonctions
+d’une part et les matières d’autre part.
 
 11
 
 170.511
 
-m annexe,
-n * présentation détaillée des comptes, composés du bilan ainsi que du
-compte de résultats et du compte des investissements selon les fonctions
-d’une part et les matières d’autre part.
 Art. 31 2. Autres collectivités de droit communal
 1
 Les autres collectivités de droit communal peuvent renoncer à faire figurer les
@@ -590,16 +588,16 @@ Les petites collectivités au sens de l’article 64a, alinéa 2 OCo ainsi que l
 paroisses générales et les paroisses qui n’atteignent pas les limites fixées à
 l’article 64a, alinéa 2 OCo peuvent renoncer à établir un tableau des flux de
 trésorerie.
-
-170.511
-
-12
-
 Art. 32b *
 Annexe aux comptes annuels
 1. Contenu
 1
 Le contenu de l’annexe aux comptes annuels est défini à l’article 80 OCo.
+
+170.511
+
+12
+
 Art. 32c *
 2. Règles applicables à la présentation des comptes
 1
@@ -653,18 +651,17 @@ g
 le total des capitaux propres et
 h
 un commentaire des changements essentiels.
-
-13
-
-170.511
-
 3
-
 Les communes administrées entièrement ou partiellement selon des principes
 de nouvelle gestion publique qui ont adopté un règlement autorisant le report
 de crédits sur l’exercice suivant en vertu de l’article 118, alinéa 4 OCo doivent
 en outre faire figurer les réserves provenant de l’enveloppe budgétaire dans
 l’état des capitaux propres.
+
+13
+
+170.511
+
 Art. 32f *
 5. Tableau des provisions
 1
@@ -716,27 +713,27 @@ l’alinéa 1, lettres b à e dans le tableau des participations que s’ils son
 a
 b
 c
+d
+e
+f
+g
 
 Le tableau des participations indique pour chaque organisation
 le nom, le siège et la forme juridique,
 les activités et les tâches publiques à effectuer,
 les capitaux propres déclarés de l’organisation et la part de la commune,
-
-170.511
-d
-e
-f
-g
-h
-i*
-
-14
-
 la valeur d’acquisition et la valeur comptable de la participation,
 le pourcentage de voix dont dispose la commune,
 les principaux autres détenteurs de participations,
 les participations propres de l’organisation revêtant de l’importance et les
 modalités de consolidation des comptes annuels,
+
+170.511
+h
+i*
+
+14
+
 les flux financiers intervenus pendant l’année de référence entre la commune et l’organisation, ainsi que
 les risques spécifiques, y compris les engagements conditionnels et les
 obligations de garantie de l’organisation.
@@ -778,36 +775,33 @@ changements intervenus. Il mentionne les coûts d’acquisition, les amortisseme
 Les indications requises à l’alinéa 1 doivent être fournies pour chacune des
 catégories d’immobilisations suivantes:
 a
-b
-c
-d
-e*
-f
-
 immobilisations corporelles,
+b
 immobilisations incorporelles,
+c
 immobilisations en cours de construction,
+d
 subventions d’investissement,
-…
+e* …
+f
 patrimoine financier.
-
-15
 3
-
+Les changements intervenus doivent être précisés comme suit:
 a
 b
 c
 d
 e
 
-170.511
-
-Les changements intervenus doivent être précisés comme suit:
 augmentations,
 diminutions et aliénations,
 rectifications du patrimoine financier,
 amortissements ordinaires,
 rectifications.
+
+15
+
+170.511
 
 Art. 32k *
 9. Indications supplémentaires
@@ -854,17 +848,12 @@ Art. 35 * Comptes annuels
 La consolidation des comptes annuels concerne
 a
 b
-
-le bilan
-le compte de résultats,
-
-170.511
 c
 d
 e
 
-16
-
+le bilan
+le compte de résultats,
 les investissements,
 le tableau des flux de trésorerie et
 l’annexe.
@@ -873,6 +862,11 @@ Art. 36 * Indicateurs financiers
 1
 Les indicateurs financiers doivent être calculés aussi bien séparément que de
 manière consolidée.
+
+170.511
+
+16
+
 2
 
 Dans les comptes annuels, la présentation séparée et la présentation consolidée sont contraignantes.
@@ -901,11 +895,6 @@ et les autres vérifications des comptes de toutes les collectivités de droit c
 2
 
 Les vérifications obligatoires et les autres vérifications prévues par les formulaires peuvent être étendues, mais pas réduites.
-
-17
-
-170.511
-
 3
 
 Dans le cas de petites collectivités (art. 64a, al. 2 OCo 6)) sans découvert du
@@ -915,6 +904,15 @@ vérifications peuvent se limiter aux éléments mis en évidence dans les formu
 
 Les autres vérifications doivent être planifiées de telle sorte que tous les domaines importants fassent l'objet d'un examen au moins quadriennal dans
 toutes les collectivités de droit communal, exception faite des petites collectivités.
+
+6)
+
+RSB 170.111
+
+17
+
+170.511
+
 Art. 44 Révision intermédiaire sans avis préalable
 1
 L'utilisation du formulaire officiel de révision intermédiaire sans avis préalable
@@ -942,17 +940,6 @@ importants.
 
 Le rapport succinct propose le renvoi des comptes annuels lorsque les défauts sont graves ou qu'ils faussent fondamentalement l'impression d'ensemble
 de l'état des finances communales.
-
-6)
-7)
-
-RSB 170.111
-RSB 170.111
-
-170.511
-
-18
-
 5
 
 S’il a émis des réserves ou proposé le renvoi des comptes annuels, l’organe
@@ -968,10 +955,18 @@ Attestation de la commune relative aux comptes annuels *
 L’«attestation de la commune relative aux comptes annuels» des communes
 municipales et des communes mixtes contient les points suivants: *
 a
+7)
+
+déclaration d’intégralité du conseil communal,
+RSB 170.111
+
+170.511
+
+18
+
 b
 c
 
-déclaration d’intégralité du conseil communal,
 attestation de l’existence d’un système de contrôle interne (SCI),
 attestation de la qualification et de l’indépendance de l’organe de vérification des comptes,
 d
@@ -981,9 +976,7 @@ attestation de l’organisation d’une révision intermédiaire,
 f
 attestation de l’organisation de la révision et de la rédaction du rapport à
 ce sujet,
-g * montant des amortissements supplémentaires, y compris le montant des
-amortissements ordinaires et des investissements nets à la base du calcul
-de celui-ci,
+g* …
 h * état de l’excédent ou du découvert du bilan,
 i
 état des avances aux financements spéciaux,
@@ -998,14 +991,10 @@ L'attestation des paroisses générales et des paroisses contient en outre diff�
 3
 
 L'attestation des autres collectivités de droit communal contient les données
-prévues à l'alinéa 1; des commentaires sur la planification financière remplacent cependant les données mentionnées à la lettre g. *
+prévues à l'alinéa 1 ainsi que des commentaires sur la planification financière. *
 4
 
 L’attestation est établie au moyen du formulaire officiel de l’OACOT. *
-
-19
-
-170.511
 
 8 Principes de nouvelle gestion publique et dérogation aux
 dispositions relatives aux finances
@@ -1019,13 +1008,17 @@ jusqu'au 1er mai de l'année précédant l'exercice comptable concerné.
 L'OACOT examine la demande dans les 60 jours à compter de la réception
 du dossier complet et statue par voie de décision.
 3
+4
 
 L'autorisation peut être limitée dans le temps.
 
-4
-
 Elle peut être révoquée si les conditions de l'application régulière de principes
 de nouvelle gestion publique ne sont plus garanties.
+
+19
+
+170.511
+
 Art. 48 Contenu de la demande
 1
 Dans sa demande, la commune expose
@@ -1060,11 +1053,6 @@ c
 le prix est calculable.
 2
 Les effets à atteindre et les prestations à fournir doivent être décrits de manière quantifiable (définition du produit).
-
-170.511
-
-20
-
 Art. 50 Indicateurs
 1
 Les indicateurs doivent remplir les exigences suivantes:
@@ -1084,10 +1072,14 @@ Les valeurs cibles sont les valeurs à atteindre.
 Art. 52 Coûts et rentrées financières
 1
 Les charges ou coûts et les revenus ou rentrées financières liés à la fourniture de prestations doivent être quantifiables.
+
+170.511
 2
 
 a
 b
+
+20
 
 La commune indique dans sa conception les modalités selon lesquelles
 les charges et les revenus sont calculés dans la comptabilité financière ou
@@ -1120,10 +1112,6 @@ La commune précise quel est l'organe chargé d'examiner les résultats de
 l'évaluation des prestations et des effets.
 Art. 55 * …
 
-21
-
-170.511
-
 9 Disposition transitoire
 Art. 56
 1
@@ -1136,6 +1124,10 @@ qui ont été institués sur la base du classeur NMC de 1992.
 Art. 57
 1
 La présente ordonnance entre en vigueur le 1er mai 2005.
+
+21
+
+170.511
 
 T1 Dispositions transitoires de la modification du 18.10.2012 *
 Art. T1-1 *
@@ -1872,6 +1864,14 @@ Décision
 21.05.2019
 21.05.2019
 21.05.2019
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
 
 170.511
 Entrée en vigueur
@@ -1894,6 +1894,14 @@ Entrée en vigueur
 01.07.2019
 01.07.2019
 01.07.2019
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Elément
 
@@ -1920,6 +1928,14 @@ Annexe 1
 Annexe 2
 Annexe 3
 Annexe 4
+Art. 24 al. 1, b
+Art. 24 al. 1, c
+Art. 24 al. 1, e
+Art. 24 al. 1, f
+Art. 46a al. 1, g
+Art. 46a al. 3
+Annexe 1
+Annexe 3
 
 modifié
 modifié
@@ -1940,6 +1956,14 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+Contenu modifié
+Contenu modifié
 
 18-051
 18-051
@@ -1960,6 +1984,14 @@ Contenu modifié
 19-034
 19-034
 19-034
+24-053
+24-053
+24-053
+24-053
+24-053
+24-053
+24-053
+24-053
 
 170.511
 
@@ -2203,10 +2235,14 @@ Art. 24 al. 1
 Art. 24 al. 1, a
 Art. 24 al. 1, b
 Art. 24 al. 1, b
+Art. 24 al. 1, b
+Art. 24 al. 1, c
 Art. 24 al. 1, c
 Art. 24 al. 1, c
 Art. 24 al. 1, d
 Art. 24 al. 1, e
+Art. 24 al. 1, e
+Art. 24 al. 1, f
 Art. 24 al. 1, f
 Art. 24 al. 1, g
 Art. 24 al. 1, h
@@ -2233,10 +2269,6 @@ Art. 30 al. 1, g
 Art. 30 al. 1, h
 Art. 30 al. 1, h
 Art. 30 al. 1, i
-Art. 30 al. 1, k
-Art. 30 al. 1, l
-Art. 30 al. 1, n
-Art. 31 al. 1
 
 17.03.2016
 18.10.2012
@@ -2248,11 +2280,15 @@ Art. 31 al. 1
 19.06.2018
 18.10.2012
 19.06.2018
+13.11.2024
 18.10.2012
 19.06.2018
+13.11.2024
 19.06.2018
 19.06.2018
+13.11.2024
 19.06.2018
+13.11.2024
 19.06.2018
 19.06.2018
 19.06.2018
@@ -2278,10 +2314,6 @@ Art. 31 al. 1
 17.03.2016
 19.06.2018
 17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-18.10.2012
 
 Entrée en vigueur
 01.05.2016
@@ -2294,11 +2326,15 @@ Entrée en vigueur
 01.01.2019
 01.01.2013
 01.01.2019
+01.01.2026
 01.01.2013
 01.01.2019
+01.01.2026
 01.01.2019
 01.01.2019
+01.01.2026
 01.01.2019
+01.01.2026
 01.01.2019
 01.01.2019
 01.01.2019
@@ -2324,10 +2360,6 @@ Entrée en vigueur
 01.05.2016
 01.01.2019
 01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.01.2013
 
 Modification
 
@@ -2343,11 +2375,15 @@ modifié
 modifié
 modifié
 modifié
+abrogé
 modifié
 modifié
+abrogé
 modifié
 introduit
+abrogé
 introduit
+abrogé
 introduit
 introduit
 introduit
@@ -2373,10 +2409,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
 
 16-028
 12-95
@@ -2388,11 +2420,15 @@ modifié
 18-051
 12-95
 18-051
+24-053
 12-95
 18-051
+24-053
 18-051
 18-051
+24-053
 18-051
+24-053
 18-051
 18-051
 18-051
@@ -2418,10 +2454,6 @@ modifié
 16-028
 18-051
 16-028
-16-028
-16-028
-16-028
-12-95
 
 170.511
 
@@ -2431,6 +2463,10 @@ Elément
 
 Décision
 
+Art. 30 al. 1, k
+Art. 30 al. 1, l
+Art. 30 al. 1, n
+Art. 31 al. 1
 Art. 31 al. 1, a
 Art. 31 al. 1, b
 Art. 31 al. 1, c
@@ -2468,14 +2504,14 @@ Art. 46a
 Art. 46a al. 1
 Art. 46a al. 1
 Art. 46a al. 1, g
+Art. 46a al. 1, g
 Art. 46a al. 1, h
 Art. 46a al. 1, k
-Art. 46a al. 1, l
-Art. 46a al. 1, m
-Art. 46a al. 1, n
-Art. 46a al. 2
-Art. 46a al. 3
 
+17.03.2016
+17.03.2016
+17.03.2016
+18.10.2012
 17.03.2016
 18.10.2012
 18.10.2012
@@ -2513,15 +2549,15 @@ Art. 46a al. 3
 18.10.2012
 17.03.2016
 17.03.2016
+13.11.2024
 18.10.2012
 18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-17.03.2016
-17.03.2016
 
 Entrée en vigueur
+01.05.2016
+01.05.2016
+01.05.2016
+01.01.2013
 01.05.2016
 01.01.2013
 01.01.2013
@@ -2559,19 +2595,19 @@ Entrée en vigueur
 01.01.2013
 01.05.2016
 01.05.2016
+01.01.2026
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2016
-01.05.2016
 
 Modification
 
 Référence ROB
 
 modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 abrogé
 modifié
@@ -2608,14 +2644,14 @@ titre modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-introduit
+abrogé
 modifié
 modifié
 
+16-028
+16-028
+16-028
+12-95
 16-028
 12-95
 12-95
@@ -2653,13 +2689,9 @@ modifié
 12-95
 16-028
 16-028
+24-053
 12-95
 12-95
-12-95
-12-95
-12-95
-16-028
-16-028
 
 29
 
@@ -2669,6 +2701,12 @@ Elément
 
 Décision
 
+Art. 46a al. 1, l
+Art. 46a al. 1, m
+Art. 46a al. 1, n
+Art. 46a al. 2
+Art. 46a al. 3
+Art. 46a al. 3
 Art. 46a al. 4
 Art. 55
 Titre T1
@@ -2677,12 +2715,19 @@ Art. T1-2
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
 Annexe 2
 Annexe 2
 Annexe 2
 Annexe 3
 Annexe 3
 
+18.10.2012
+18.10.2012
+18.10.2012
+17.03.2016
+17.03.2016
+13.11.2024
 17.03.2016
 26.08.2010
 18.10.2012
@@ -2691,6 +2736,7 @@ Annexe 3
 18.10.2012
 17.03.2016
 21.05.2019
+13.11.2024
 18.10.2012
 17.03.2016
 21.05.2019
@@ -2698,6 +2744,12 @@ Annexe 3
 17.03.2016
 
 Entrée en vigueur
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+01.05.2016
+01.01.2026
 01.05.2016
 01.11.2010
 01.01.2013
@@ -2706,6 +2758,7 @@ Entrée en vigueur
 01.01.2013
 01.05.2016
 01.07.2019
+01.01.2026
 01.01.2013
 01.05.2016
 01.07.2019
@@ -2713,14 +2766,17 @@ Entrée en vigueur
 01.05.2016
 
 Annexe 3
+Annexe 3
 Annexe 4
 Annexe 4
 
 21.05.2019
+13.11.2024
 18.10.2012
 17.03.2016
 
 01.07.2019
+01.01.2026
 01.01.2013
 01.05.2016
 
@@ -2735,6 +2791,12 @@ Modification
 Référence ROB
 
 modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
 abrogé
 introduit
 introduit
@@ -2746,14 +2808,22 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 Titre et contenu
 modifiés
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Titre et contenu
 modifiés
 Contenu modifié
 
+12-95
+12-95
+12-95
+16-028
+16-028
+24-053
 16-028
 10-69
 12-95
@@ -2762,12 +2832,14 @@ Contenu modifié
 12-95
 16-028
 19-034
+24-053
 12-95
 16-028
 19-034
 12-95
 16-028
 19-034
+24-053
 12-95
 16-028
 19-034
@@ -2777,7 +2849,7 @@ Contenu modifié
 170.511-A1
 
 Annexe 1
-(état au 01.07.2019)
+(état au 01.01.2026)
 
 Plan comptable: bilan
 Structure des comptes: 5+2 chiffres; modèle: 99999.99
@@ -3308,9 +3380,13 @@ Compte
 14692
 14693
 14694
-148
-1489
-14890
+
+Désignation
+Alimentation en eau
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+
 2
 20
 200
@@ -3357,14 +3433,6 @@ Compte
 20144
 20148
 
-Désignation
-Alimentation en eau
-Traitement des eaux usées
-Gestion des déchets
-Electricité
-Amortissements supplémentaires cumulés
-Amortissements supplémentaires cumulés, non attribués
-Amortissements supplémentaires cumulés, non attribués
 Passif
 Capitaux de tiers
 Engagements courants
@@ -3533,7 +3601,7 @@ Compte
 209
 2091
 20910
-2092
+
 29
 290
 2900
@@ -3551,19 +3619,6 @@ Compte
 29302
 29303
 29304
-294
-2940
-29400
-296
-2960
-29600
-29601
-2961
-298
-2980
-299
-2990
-2999
 
 Désignation
 Provisions à long terme pour des subventions d'investissement
@@ -3592,9 +3647,18 @@ Alimentation en eau, maintien de la valeur
 Traitement des eaux usées, maintien de la valeur
 Gestion des déchets, maintien de la valeur
 Electricité, maintien de la valeur
-Réserves
-Réserve de politique financière
-Amortissements supplémentaires
+
+296
+2960
+29600
+29601
+2961
+298
+2980
+299
+2990
+2999
+
 Réserve liée à la réévaluation du patrimoine financier
 Réserve liée à la réévaluation du patrimoine financier
 Réserve liée à la réévaluation du patrimoine financier
@@ -3605,6 +3669,8 @@ Autres capitaux propres
 Excédent / découvert du bilan
 Résultat annuel
 Résultats cumulés des années précédentes
+
+2092
 
 1
 
@@ -4671,7 +4737,7 @@ Clôture
 170.511-A3
 
 Annexe 3
-(état au 01.07.2019)
+(état au 01.01.2026)
 
 Plan comptable: compte de résultats selon les groupes de matières
 Structure des comptes: 4 + 2 chiffres; modèle: 9999.99
@@ -5202,27 +5268,6 @@ Groupe de matières
 389
 3892
 3893
-3894
-3896
-3898
-3899
-39
-390
-3900
-391
-3910
-392
-3920
-393
-3930
-394
-3940
-395
-3950
-398
-3980
-399
-3990
 
 Désignation
 Amortissements non planifiés, subventions d'investissement aux entreprises privées
@@ -5248,7 +5293,28 @@ Charges extraordinaires
 Attributions aux capitaux propres
 Attributions aux réserves provenant de l'enveloppe budgétaire
 Attributions aux préfinancements des capitaux propres
-Attributions aux réserves de politique financière
+
+3896
+3898
+3899
+39
+390
+3900
+391
+3910
+392
+3920
+393
+3930
+394
+3940
+395
+3950
+398
+3980
+399
+3990
+
 Attributions aux réserves liées à la réévaluation
 Attributions aux autres capitaux propres
 Amortissement du découvert du bilan
@@ -5622,6 +5688,9 @@ Groupe de matières
 4621.6
 4621.9
 4622
+
+170.511-A3
+
 4622.7
 463
 4630
@@ -5654,11 +5723,7 @@ Groupe de matières
 489
 4892
 4893
-4894
-4896
-4898
 
-170.511-A3
 Désignation
 Quotes-parts aux autres revenus cantonaux
 Quotes-parts aux revenus des communes et des syndicats de communes
@@ -5709,7 +5774,10 @@ Prélèvements extraordinaires sur les fonds et financements spéciaux
 Prélèvements sur les capitaux propres
 Prélèvements sur les réserves provenant de l'enveloppe budgétaire
 Prélèvements sur les préfinancements des capitaux propres
-Prélèvements sur les réserves de politique financière
+
+4896
+4898
+
 Prélèvements sur la réserve liée à la réévaluation
 Prélèvements sur les autres capitaux propres
 
