@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/428"
 title: "Ordonnance du SEFRI du 13 août 2024 sur la formation professionnelle initiale de mécanicienne en motocycles CFC / mécanicien en motocycles CFC"
 lang: "fr"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/428/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2024-428-20241001-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/428/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-428-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale de mécanicienne en motocycles CFC / mécanicien en motocycles CFC
 
-du 13 août 2024 (État le 1<sup>er</sup> octobre 2024)
+du 13 août 2024 (État le 1<sup>er</sup> janvier 2026)
 
 | 46205 | Mécanicienne en motocycles CFC / Mécanicien en motocycles CFC Motorradmechanikerin EFZ / Motorradmechaniker EFZ Meccanica di motoveicoli AFC / Meccanico di motoveicoli AFC |
 |---|---|
@@ -124,7 +124,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^5] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale, dans sa forme standard, du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -153,7 +153,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^6] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^7] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -265,7 +265,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Contrôle et entretien des motocycles;<br>Organisation des processus d’entreprise et réalisation des travaux liés au service client | 40 % |
 | 2 | Remplacement et modification des composants de motocycles;<br>Diagnostic et réparation des motocycles | 60 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^8] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
@@ -376,7 +376,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 5 septembre 2011 sur la formation professionnelle initiale de mécanicienne en motocycles / mécanicien en motocycles avec certificat fédéral de capacité (CFC)<sup>[^8]</sup> est abrogée.
+L’ordonnance du SEFRI du 5 septembre 2011 sur la formation professionnelle initiale de mécanicienne en motocycles / mécanicien en motocycles avec certificat fédéral de capacité (CFC)<sup>[^10]</sup> est abrogée.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -396,7 +396,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 2024.
 [^2]: RS 412.101
 [^3]: RS 822.115
 [^4]: RS 741.51
-[^5]: RS 412.101.241
-[^6]: Le plan de formation du 13 août 2024 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^7]: RS 412.101.241
-[^8]: [RO 2011 5007; 2017 7331 ch. I 121 et II 121; 2024 156]
+[^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^6]: RS 412.101.241
+[^7]: Le plan de formation du 13 août 2024 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^9]: RS 412.101.241
+[^10]: [RO 2011 5007; 2017 7331 ch. I 121 et II 121; 2024 156]
