@@ -4,8 +4,8 @@ sr: "412.101.221.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/682"
 title: "Ordinanza della SEFRI del 16 agosto 2011 sulla formazione professionale di base Operatrice/Operatore per la promozione dell'attività fisica e della salute AFC con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/682/20190301/it/xml/fedlex-data-admin-ch-eli-cc-2011-682-20190301-it-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/682/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2011-682-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<sup>[^1]</sup><br>sulla formazione professionale di base <br>Operatrice/Operatore per la promozione <br>dell’attività fisica e della salute <br>con attestato federale di capacità (AFC)
 
-del 16 agosto 2011 (Stato 1° marzo 2019)
+del 16 agosto 2011 (Stato 1° gennaio 2026)
 
 | 85701 | Operatrice/Operatore per la promozione dell’attività fisica e della salute AFC Fachfrau/Fachmann Bewegungs- und Gesundheitsförderung EFZ Assistante/Assistant en promotion de l’activité physique et de la santé CFC |
 |---|---|
@@ -162,20 +162,20 @@ Il piano di formazione:
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata <br>dall’azienda
 
-###### Art. 10 Requisiti professionali richiesti ai formatori[^9]
+###### Art. 10 Requisiti professionali richiesti ai formatori[^10]
 
-Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^10]
+Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^11]
 
 - a. attestato federale di capacità di operatrice per la promozione dell’attività fisica e della salute AFC/operatore per la promozione dell’attività fisica e della saluteAFCcon almeno due anni di esperienza professionale nel campo d’insegnamento;
 - b. diploma di formazione professionale superiore in ambito pertinente;
 - c. diploma di una scuola universitaria professionale in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento;
 - d. titolo accademico in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento.
 
-###### Art. 11[^11] Numero massimo di persone in formazione in azienda
+###### Art. 11[^12] Numero massimo di persone in formazione in azienda
 
 <sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
@@ -187,7 +187,7 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare un numero maggiore di persone in formazione nelle aziende che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
 
-# Sezione 7:[^12] Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^13]
+# Sezione 7:[^13] Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^14]
 
 ###### Art. 12 Documentazione dell’apprendimento
 
@@ -233,8 +233,8 @@ La scuola professionale documenta le prestazioni della persona in formazione nei
 - b. in un istituto di formazione autorizzato dal Cantone; o
 - c. al di fuori di un ciclo di formazione regolamentato, se
   - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr,
-  - 2.[^14] ha svolto almeno tre anni di tale esperienza professionale nel campo dell’operatore per la promozione dell’attività fisica e della salute AFC, e
-  - 3.[^15] rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
+  - 2.[^15] ha svolto almeno tre anni di tale esperienza professionale nel campo dell’operatore per la promozione dell’attività fisica e della salute AFC, e
+  - 3.[^16] rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
 
 ###### Art. 15 Oggetto
 
@@ -248,7 +248,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico individuale della durata da 8 a 16 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di tre ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame si svolge in forma scritta;
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^16] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 9 aprile 2025[^17] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^18].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -276,13 +276,13 @@ Per nota dei luoghi di formazione si intende la media arrotondata a un decimale 
 
 - a. nota relativa alla formazione professionale pratica: 25 %;
 - b. nota relativa all’insegnamento professionale: 50 %;
-- c. nota relativa ai corsi interaziendali: 25 %.[^17]
+- c. nota relativa ai corsi interaziendali: 25 %.[^19]
 
-<sup>4</sup> Per nota relativa alla formazione professionale pratica si intende la media arrotondata al punto o al mezzo punto della somma delle note conseguite nei cinque controlli delle competenze.[^18]
+<sup>4</sup> Per nota relativa alla formazione professionale pratica si intende la media arrotondata al punto o al mezzo punto della somma delle note conseguite nei cinque controlli delle competenze.[^20]
 
-<sup>5</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle sei note delle pagelle semestrali.[^19]
+<sup>5</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle sei note delle pagelle semestrali.[^21]
 
-<sup>6</sup> Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al mezzo punto della somma delle note conseguite nei tre controlli delle competenze.[^20]
+<sup>6</sup> Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al mezzo punto della somma delle note conseguite nei tre controlli delle competenze.[^22]
 
 ###### Art. 18 Ripetizioni
 
@@ -292,7 +292,7 @@ Per nota dei luoghi di formazione si intende la media arrotondata a un decimale 
 
 <sup>3</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente la scuola professionale, resta valida la nota conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
 
-<sup>4</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato soltanto le nuove note.[^21]
+<sup>4</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato soltanto le nuove note.[^23]
 
 ###### Art. 19 Caso particolare
 
@@ -327,7 +327,7 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 
 <sup>1</sup>
 
-La Commissione svizzera per lo sviluppo professionale e la qualità della formazione degli operatori per la promozione dell’attività fisica e della salute AFC è composta da: [^22]
+La Commissione svizzera per lo sviluppo professionale e la qualità della formazione degli operatori per la promozione dell’attività fisica e della salute AFC è composta da: [^24]
 
 - a. da cinque a otto rappresentanti dell’associazione Bewegung und Gesundheit – Dachverband der Verband der Bewegungsberufe;
 - b. da uno a due rappresentanti dei docenti di materie professionali;
@@ -338,7 +338,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità della formaz
 Per la composizione della Commissione vale inoltre quanto segue:
 
 - a. si cerca di raggiungere una rappresentanza paritetica di entrambi i sessi;
-- b. le regioni linguistiche sono adeguatamente rappresentate.[^23]
+- b. le regioni linguistiche sono adeguatamente rappresentate.[^25]
 
 <sup>3</sup> La Commissione si autocostituisce.
 
@@ -349,7 +349,7 @@ Essa svolge in particolare i compiti seguenti:
 - a. verifica almeno ogni cinque anni la presente ordinanza e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici; nella verifica tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base;
 - b. se osserva sviluppi che richiedono una modifica della presente ordinanza, chiede all’organizzazione del mondo del lavoro competente di proporre alla SEFRI la corrispondente modifica;
 - c. se osserva sviluppi che richiedono una modifica del piano di formazione, presenta all’organizzazione del mondo del lavoro competente una proposta di adeguamento del piano di formazione;
-- d. esprime un parere riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^24]
+- d. esprime un parere riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^26]
 
 # Sezione 11: Disposizioni finali
 
@@ -357,7 +357,7 @@ Essa svolge in particolare i compiti seguenti:
 
 I titolari di un certificato «QUALITOP» per le specialità fitness, ginnastica per la schiena e ginnastica per il pavimento pelvico e i titolari del «QUALITOP status ok» per il settore fitness sono autorizzati a svolgere attività di formazione per un massimo di sei anni dall’entrata in vigore della presente ordinanza se vantano almeno due anni di esperienza professionale nel campo d’insegnamento dell’operatore per la promozione dell’attività fisica e della salute AFC.
 
-###### Art. 22a[^25] Disposizioni transitorie relative alla modifica del 18 ottobre 2018 e prima applicazione di singole disposizioni
+###### Art. 22a[^27] Disposizioni transitorie relative alla modifica del 18 ottobre 2018 e prima applicazione di singole disposizioni
 
 <sup>1</sup> Le persone che hanno iniziato la formazione di operatore per la promozione dell’attività fisica e della salute prima dell’entrata in vigore della modifica del 18 ottobre 2018 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2023.
 
@@ -379,20 +379,22 @@ I titolari di un certificato «QUALITOP» per le specialità fitness, ginnastica
 [^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
 [^7]: Il piano del 16 agosto 2011 (Stato 1° mar. 2019) è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
 [^8]: RS 412.101.241
-[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
 [^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
 [^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
 [^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
 [^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
 [^14]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
 [^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
-[^16]: RS 412.101.241
-[^17]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
-[^18]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^16]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^17]: RS 412.101.241
+[^18]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
 [^19]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
-[^20]: Introdotto dal n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
-[^21]: Introdotto dal n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
-[^22]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
-[^23]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^20]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^21]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^22]: Introdotto dal n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^23]: Introdotto dal n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
 [^24]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
-[^25]: Introdotto dal n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^25]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^26]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^27]: Introdotto dal n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
