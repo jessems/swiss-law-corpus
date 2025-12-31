@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/460"
 title: "Verordnung vom 27. Mai 2020 über den Vollzug der Lebensmittelgesetzgebung (LMVV)"
 short: "LMVV"
 lang: "de"
-version: "2025-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20250915/de/xml/fedlex-data-admin-ch-eli-cc-2020-460-20250915-de-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2020-460-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Vollzug der Lebensmittelgesetzgebung
 
 (LMVV)
 
-vom 27. Mai 2020 (Stand am 15. September 2025)
+vom 27. Mai 2020 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -1542,57 +1542,25 @@ In Ausnahmefällen darf die Tätigkeit als Lebensmittelinspektorin oder Lebensmi
 - a. Die Person erreicht das ordentliche Pensionsalter spätestens am 30. Juni 2030.
 - b. Die Person ist mindestens seit dem 1. Juli 2010 beruflich im Vollzug der Lebensmittelgesetzgebung tätig.
 
-###### Art. 118a[^75] Übergangsbestimmung zur Änderung vom 10. Januar 2022
+###### Art. 118a[^75]
 
-Sendungen mit den nachfolgenden Lebensmitteln, die zum Zeitpunkt des Inkrafttretens der Änderung vom 10. Januar 2022 bereits versendet wurden, dürfen bis zum 26. Januar 2022 ohne amtliche Bescheinigung sowie ohne Ergebnisse von Probenahmen und Analysen eingeführt werden:
+###### Art. 118b[^76]
 
-- a. schwarzer Pfeffer (*Piper nigrum*) aus Brasilien;
-- b. Auberginen (*Solanum melongena*), Gemüsepaprika (*Capsicum annuum*), Paprika der Gattung *Capsicum* (ausgenommen Gemüsepaprika) und Spargelbohnen (*Vigna unguiculata ssp. sesquipedalis*, V*igna unguiculata ssp. unguiculata*) aus der Dominikanischen Republik; und
-- c. Orangen, Mandarinen (einschließlich Tangerinen und Satsumas), Clementinen, Wilkings und ähnlichen Kreuzungen von Zitrusfrüchten aus der Türkei.
+###### Art. 118c[^77]
 
-###### Art. 118b[^76] Übergangsbestimmung zur Änderung vom 26. September 2022
+###### Art. 118d[^78]
 
-Sendungen mit den nachfolgenden Lebensmitteln, die zum Zeitpunkt des Inkrafttretens der Änderung vom 26. September 2022 bereits versendet wurden, dürfen bis zum 1. November 2022 ohne amtliche Bescheinigung sowie ohne Ergebnisse von Probenahmen und Analysen eingeführt werden:
+###### Art. 118e[^79]
 
-- a. Palmöl aus Ghana;
-- b. Johannisbrotkernmehl oder Guarkernmehl enthaltende Mischungen von Lebensmittelzusatzstoffen aus Indien; und
-- c. Johannisbrotkernmehl enthaltende Mischungen von Lebensmittelzusatzstoffen aus Malaysia und der Türkei.
+###### Art. 118f[^80]
 
-###### Art. 118c[^77] Übergangsbestimmung zur Änderung vom 8. Februar 2023
+###### Art. 118g[^81]
 
-Sendungen mit den nachfolgenden Lebensmitteln, die zum Zeitpunkt des Inkrafttretens der Änderung vom 8. Februar 2023 bereits versendet wurden, dürfen bis zum 16. April 2023 ohne amtliche Bescheinigung sowie ohne Ergebnisse von Probenahmen und Analysen eingeführt werden:
+###### Art. 118h[^82] Übergangsbestimmung zur Änderung vom 26. November 2025
 
-- a. Erdnüsse aus Bolivien;
-- b. Curryblätter (*Bergera/Murraya koenigii*) aus Indien;
-- c. Speiserüben (*Brassica rapa ssp. rapa*) aus dem Libanon;
-- d. Sesamsamen aus Nigeria;
-- e. Okra aus Vietnam;
-- f. Vanilleextrakt aus den Vereinigten Staaten.
+<sup>1</sup> Für Analysemethoden für Mykotoxine, die vor dem 1. Januar 2026 validiert wurden, gelten bis zum 1. Januar 2030 weiterhin die spezifischen Anforderungen gemäss Anhang II Nummer 4.3 der Verordnung (EG) Nr. 401/2006[^83].
 
-###### Art. 118d[^78] Übergangsbestimmung zur Änderung vom 7. Juli 2023
-
-Sendungen mit den nachfolgenden Lebensmitteln, die zum Zeitpunkt des Inkrafttretens der Änderung vom 7. Juli 2023 bereits versendet wurden, dürfen bis zum 10. September 2023 ohne amtliche Bescheinigung sowie ohne Ergebnisse von Probenahmen und Analysen eingeführt werden:
-
-- a. unverarbeiteten Aprikosenkernen mit Ursprung in der Türkei;
-- b. Pistazien und daraus hergestellten Erzeugnissen mit Ursprung in den Vereinigten Staaten, die aus der Türkei versandt wurden.
-
-###### Art. 118e[^79] Übergangsbestimmung zur Änderung vom 9. Juli 2024
-
-Sendungen mit den nachfolgenden Lebensmitteln, die zum Zeitpunkt des Inkrafttretens der Änderung vom 9. Juli 2024 bereits versendet wurden, dürfen bis zum 1. Oktober 2024 ohne amtliche Bescheinigung sowie ohne Ergebnisse von Probenahmen und Analysen eingeführt werden:
-
-- a. Gotu Kola (*Centella asiatica*) aus Sri Lanka;
-- b. Paprika der Gattung *Capsicum* aus Vietnam.
-
-###### Art. 118f[^80] Übergangsbestimmung zur Änderung vom 6. Februar 2025
-
-Sendungen mit Kreuzkümmelfrüchten aus der Türkei, die zum Zeitpunkt des Inkrafttretens der Änderung vom 6. Februar 2025 bereits versendet wurden, dürfen bis zum 30. April 2025 ohne amtliche Bescheinigung sowie ohne Ergebnisse von Probenahmen und Analysen eingeführt werden.
-
-###### Art. 118g[^81] Übergangsbestimmung zur Änderung vom 26. August 2025
-
-Sendungen mit den nachfolgenden Lebensmitteln, die zum Zeitpunkt des Inkrafttretens der Änderung vom 26. August 2025 bereits versendet wurden, dürfen bis zum 15. November 2025 ohne amtliche Bescheinigung sowie ohne Ergebnisse von Probenahmen und Analysen eingeführt werden:
-
-- a. Schoten des Meerrettichbaums (*Moringa oleifera*) aus Indien;
-- b. Spargelbohnen (*Vigna unguiculata*ssp.*sesquipedalis, Vigna unguiculata*ssp.*unguiculata*) aus Indien.
+<sup>2</sup> Analysemethoden für Pflanzentoxine, die vor dem 1. Januar 2026 validiert wurden, dürfen bis zum 1. Juli 2029 weiter angewendet werden, auch wenn sie nicht alle spezifischen Anforderungen gemäss Anhang II Nummer 4.2 der Durchführungsverordnung (EU) 2023/2783 erfüllen.
 
 ###### Art. 119 Inkrafttreten
 
@@ -1613,7 +1581,7 @@ Anhang 2
 
 # Lebensmittel nicht tierischer Herkunft aus bestimmten Ländern, die vorübergehend verstärkten amtlichen Kontrollen nach den Artikeln 37−43 unterliegen
 
-- 1. Sämtliche Lebensmittel, die in Anhang I der Durchführungsverordnung (EU) 2019/1793[^82] aufgeführt sind.
+- 1. Sämtliche Lebensmittel, die in Anhang I der Durchführungsverordnung (EU) 2019/1793[^84] aufgeführt sind.
 - 2. Probenahme und Analytik richtet sich nach Anhang III der Durchführungsverordnung, falls in Anhang I der Durchführungsverordnung darauf verwiesen wird.
 
 Anhang 3
@@ -1622,7 +1590,7 @@ Anhang 3
 
 # Lebensmittel nicht tierischer Herkunft aus bestimmten Ländern, deren Einfuhr wegen des Risikos einer Kontamination durch Mykotoxine, Pestizidrückstände oder einer mikrobiellen Kontamination den verstärkten Kontrollen mit zusätzlichen Bedingungen nach den Artikeln 37−43 unterliegt
 
-- 1. Sämtliche Lebensmittel, die in Anhang II, Tabelle 1 der Durchführungsverordnung (EU) 2019/1793[^83] aufgeführt sind mit Ausnahme von Guarkernmehl aus Indien.
+- 1. Sämtliche Lebensmittel, die in Anhang II, Tabelle 1 der Durchführungsverordnung (EU) 2019/1793[^85] aufgeführt sind mit Ausnahme von Guarkernmehl aus Indien.
 - 2. Lebensmittel nach Anhang II, Tabelle 2 der Durchführungsverordnung, die wegen des Risikos einer Kontamination durch Mykotoxine in Anhang II, Tabelle 1 gelistet sind und mehr als 20 Prozent des betroffenen Lebensmittels in Tabelle 1 enthalten.
 - 3. Sämtliche Lebensmittel, die in Anhang II, Tabelle 3 der Durchführungsverordnung aufgeführt sind.
 - 4. Probenahme und Analytik richten sich nach Anhang III der Durchführungsverordnung, falls in Anhang II der Durchführungsverordnung darauf verwiesen wird.
@@ -1647,7 +1615,7 @@ Anhang 4
 
 |  | Franken |  |  |
 |---|---|---|---|
-| 2.1 | Bewilligungen nach den Artikeln 17, 29, 31, 35, 38 und 50 LGV[^84] |  | 200–50 000 |
+| 2.1 | Bewilligungen nach den Artikeln 17, 29, 31, 35, 38 und 50 LGV[^86] |  | 200–50 000 |
 | 2.2 | Bewilligungen nach den Bestimmungen des EDI über neuartige Lebensmittel |  | 200–50 000 |
 
 ## 3. Prüfungen
@@ -1683,20 +1651,19 @@ Anhang 5
 
 | Analyt (e) | Produkt | Methode |
 |---|---|---|
-| Nitrat | Alle Lebensmittel | Gemäss Anhang der Verordnung (EG) Nr. 1882/2006[^85] |
-| Perchlorat | Alle Lebensmittel | Gemäss Anhang der Verordnung (EG) Nr. 333/2007[^86] |
-| Mykotoxine | Alle Lebensmittel | Gemäss Anhänge I und II der Verordnung (EG) 401/2006[^87] |
-| Ochratoxin A | Feigen, getrocknet | Gemäss Anhänge I und II der Verordnung (EG) 401/2006 |
+| Nitrat | Alle Lebensmittel | Gemäss Anhang der Verordnung (EG) Nr. 1882/2006[^87] |
+| Perchlorat | Alle Lebensmittel | Gemäss Anhang der Verordnung (EG) Nr. 333/2007[^88] |
+| Mykotoxine | Alle Lebensmittel | Gemäss Anhänge I und II der Durchführungsverordnung (EU) 2023/2782[^89] |
 | Arsen (anorganisch), Blei, Cadmium, Quecksilber und Zinn (anorganisch) | Alle Lebensmittel | Gemäss Anhang der Verordnung (EG) Nr. 333/2007 |
 | 3-Monochlorpropan-1,2-diol (3-MCPD), 3-MCPD-Fettsäureestern und GlycidylFettsäureester | Alle Lebensmittel | Gemäss Anhang der Verordnung (EG) Nr. 333/2007 |
 | Polyzyklische aromatische Kohlenwasserstoffe | Alle Lebensmittel | Gemäss Anhang der Verordnung (EG) Nr. 333/2007 |
-| Erucasäure | Alle Lebensmittel | Gemäss Anhang der Verordnung (EU) 2015/705[^88] |
-| Atropin und Scopolamin | Alle Lebensmittel | Gemäss Anhang I Teil J der Verordnung (EG) Nr. 401/2006 |
-| Mikrobielle Toxine gemäss Anhang 9 der VHK | Alle Lebensmittel | Gemäss Anhang 5 der Durchführungsverordnung (EU) 2019/627[^89] |
-| Verschiedene Kontaminanten | Gelatine und Kollagen | Gemäss dem Europäischen Arzneibuch *Pharmacopoea**Europaea*, 10. Ausgabe (Ph. Eur. 10), vom November 2018[^90] |
-| Pestizide | Alle Lebensmittel | Gemäss Anhang Richtlinie 2002/63/EG[^91] |
-| Dioxine und PCB | Alle Lebensmittel | Gemäss Anhänge I−IV der Verordnung (EU) 2017/644[^92] |
-| Perfluoralkylsubstanzen | Alle Lebensmittel | Gemäss Anhang der Durchführungsverordnung (EU) 2022/1428[^93] |
+| Pflanzentoxine | Kartoffeln und Kartoffelerzeugnisse (Glykoalkaloide) und Honig (Pyrrolizidinalkaloide) | Gemäss Teil B des Anhangs der Verordnung (EG) Nr. 333/2007. |
+|  | Übrige Lebensmittel | Gemäss Anhänge I und II der Durchführungsverordnung (EU) 2023/2783[^90]. |
+| Mikrobielle Toxine gemäss Anhang 9 der Kontaminantenverordnung vom 16. Dezember 2016[^91] über die Höchstgehalte für Kontaminanten | Alle Lebensmittel | Gemäss Anhang 5 der Durchführungsverordnung (EU) 2019/627[^92] |
+| Verschiedene Kontaminanten | Gelatine und Kollagen | Gemäss dem Europäischen Arzneibuch *Pharmacopoea* *Europaea*, 10. Ausgabe, vom November 2018[^93] |
+| Pestizide | Alle Lebensmittel | Gemäss Anhang Richtlinie 2002/63/EG[^94] |
+| Dioxine und PCB | Alle Lebensmittel | Gemäss Anhänge I−IV der Verordnung (EU) 2017/644[^95] |
+| Perfluoralkylsubstanzen | Alle Lebensmittel | Gemäss Anhang der Durchführungsverordnung (EU) 2022/1428[^96] |
 
 Anhang 6
 
@@ -1719,7 +1686,7 @@ Anhang 6
   - k. Linearität;
   - l. Messunsicherheit;
   - m. sonstige nach Bedarf ausgewählte Kriterien.
-- 2. Die Präzisionswerte nach Ziffer 1 Buchstabe e werden entweder aus einem Ringversuch bestimmt, der nach einem international anerkannten Protokoll für Ringversuche durchgeführt wurde (z. B. «ISO 5725, Anwendung der Statistik, Genauigkeit (Richtigkeit und Präzision) der Messverfahren und Ergebnisse»)[^94] oder − soweit Leistungskriterien für Analyseverfahren festgelegt wurden − durch Tests zur Feststellung der Einhaltung dieser Kriterien.
+- 2. Die Präzisionswerte nach Ziffer 1 Buchstabe e werden entweder aus einem Ringversuch bestimmt, der nach einem international anerkannten Protokoll für Ringversuche durchgeführt wurde (z. B. «ISO 5725, Anwendung der Statistik, Genauigkeit (Richtigkeit und Präzision) der Messverfahren und Ergebnisse»)[^97] oder − soweit Leistungskriterien für Analyseverfahren festgelegt wurden − durch Tests zur Feststellung der Einhaltung dieser Kriterien.
 - 3. Die Wiederholbarkeits- und Reproduzierbarkeitswerte nach Ziffer 1 Buchstaben f und g sind in international anerkannter Form anzugeben (z. B. 95 % Konfidenzbereiche nach der Norm «ISO 5725, Anwendung der Statistik, Genauigkeit (Richtigkeit und Präzision) der Messverfahren und Ergebnisse»).
 - 4. Die Ergebnisse aus dem Ringversuch werden veröffentlicht oder frei zur Verfügung gestellt.
 - 5. Analysemethoden, die sich einheitlich auf verschiedene Produktgruppen anwenden lassen, sind gegenüber Methoden zu bevorzugen, die nur bei einzelnen Produkten anwendbar sind.
@@ -1764,7 +1731,7 @@ Anhang 8
 - 2. Koordination der Tätigkeiten der amtlichen Laboratorien mit dem Ziel, die Methoden für Laboranalysen, -tests oder -diagnosen und ihre Verwendung zu harmonisieren und zu verbessern;
 - 3. gegebenenfalls Organisation von Laborvergleichstests oder Eignungsprüfungen zwischen amtlichen Laboratorien, Ergreifen angemessener Folgemassnahmen nach solchen Tests sowie Information des BLV über die Ergebnisse solcher Tests und Folgemassnahmen;
 - 4. Gewährleistung der Weiterleitung der vom Referenzlaboratorium der Europäischen Union bereitgestellten Information an das BLV und die amtlichen Laboratorien;
-- 5. wissenschaftliche und technische Unterstützung des BLV innerhalb des Aufgabenbereichs bei der Umsetzung des nationalen Kontrollplans und der nach Artikel 18 MNKPV[^95] angenommenen koordinierten Kontrollprogramme;
+- 5. wissenschaftliche und technische Unterstützung des BLV innerhalb des Aufgabenbereichs bei der Umsetzung des nationalen Kontrollplans und der nach Artikel 18 MNKPV[^98] angenommenen koordinierten Kontrollprogramme;
 - 6. gegebenenfalls Validierung der Reagenzien und der Reagenzienchargen sowie Führung und Aktualisierung der Listen der verfügbaren Referenzsubstanzen und Reagenzien sowie der Herstellerinnen und Lieferantinnen solcher Substanzen und Reagenzien;
 - 7. Durchführung von Erfahrungsaustauschsitzungen sowie erforderlichenfalls Schulungen für das Personal der amtlichen Laboratorien;
 - 8. gegebenenfalls Unterstützung des BLV bei der Diagnostizierung der Ausbrüche von durch Lebensmittel übertragenen Krankheiten und Zoonosen sowie im Falle nicht vorschriftsmässiger Sendungen durch Untersuchung von Erregerisolaten zur Diagnosebestätigung, zur Charakterisierung und taxonomischen Einordnung.
@@ -1895,24 +1862,27 @@ Anhang 10
 [^72]: SR 817.02
 [^73]: [AS 2017 359; 2018 1251]
 [^74]: Die Änderungen können unter AS 2020 2465 konsultiert werden.
-[^75]: Eingefügt durch Ziff. I der V des BLV vom 10. Jan. 2022, in Kraft seit 12. Jan. 2022 (AS 2022 4).
-[^76]: Eingefügt durch Ziff. I der V des BLV vom 26. Sept. 2022, in Kraft seit 15. Okt. 2022 (AS 2022 565).
-[^77]: Eingefügt durch Ziff. I der V des BLV vom 8. Febr. 2023, in Kraft seit 1. März 2023 (AS 2023 63).
-[^78]: Eingefügt durch Ziff. I der V des BLV vom 7. Juli. 2023, in Kraft seit 1. Aug. 2023 (AS 2023 380).
-[^79]: Eingefügt durch Ziff. I der V des BLV vom 9. Juli 2024, in Kraft seit 1. Aug. 2024 (AS 2024 351).
-[^80]: Eingefügt durch Ziff. I der V des BLV vom 6. Febr. 2025, in Kraft seit 1. März 2025 (AS 2025 100).
-[^81]: Eingefügt durch Ziff. I der V des BLV vom 26. Aug. 2025, in Kraft seit 15. Sept. 2025 (AS 2025 539).
-[^82]: Durchführungsverordnung (EU) 2019/1793 vom 22. Oktober 2019 über die vorübergehende Verstärkung der amtlichen Kontrollen und über Sofortmassnahmen beim Eingang bestimmter Waren aus bestimmten Drittländern in die Union zur Durchführung der Verordnungen (EU) 2017/625 und (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 669/2009, (EU) Nr. 884/2014, (EU) 2015/175, (EU) 2017/186 und (EU) 2018/1660 der Kommission, ABl. L 277 vom 29.10.2019, S. 89; zuletzt geändert durch die Durchführungsverordnung (EU) 2025/1441, ABl. L, 2025/1441, 23.07.2025.
-[^83]: Siehe Fussnote zu Anhang 2.
-[^84]: SR 817.02
-[^85]: Verordnung (EG) Nr. 1882/2006 der Kommission vom 19. Dezember 2006 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Nitratgehalts von bestimmten Lebensmitteln, Fassung gemäss ABl. L 364 vom 20.12.2006, S. 25.
-[^86]: Verordnung (EG) Nr. 333/2007 der Kommission vom 28. März 2007 zur Festlegung der Probenahme- und Analysemethoden für die Kontrolle des Gehalts an Spurenelementen und Prozesskontaminanten in Lebensmitteln, ABl. L 88 vom 29.3.2007, S. 29; zuletzt geändert durch die Durchführungsverordnung (EU) 2022/2418, ABl. L 318 vom 12.12.2022, S. 4.
-[^87]: Verordnung (EG) Nr. 401/2006 der Kommission vom 23. Februar 2006 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Mykotoxingehalts von Lebensmitteln, ABl. L 70 vom 9.3.2006, S. 12; zuletzt geändert durch Verordnung (EU) Nr. 519/2014 ABl. L 147 vom 17.5.2014, S. 29.
-[^88]: Verordnung (EU) 2015/705 der Kommission vom 30. April 2015 zur Festlegung von Probenahmeverfahren und Leistungskriterien für die Analysemethoden, die für die amtliche Kontrolle des Erucasäuregehalts in Lebensmitteln verwendet werden, und zur Aufhebung der Richtlinie 80/891/EWG der Kommission, Fassung gemäss ABl. L 113 vom 1.5.2015, S. 29.
-[^89]: Durchführungsverordnung (EU) 2019/627 der Kommission vom 15. März 2019 zur Festlegung einheitlicher praktischer Modalitäten für die Durchführung der amtlichen Kontrollen in Bezug auf für den menschlichen Verzehr bestimmte Erzeugnisse tierischen Ursprungs gemäss der Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates und zur Änderung der Verordnung (EG) Nr. 2074/2005 der Kommission in Bezug auf amtliche Kontrollen; Fassung gemäss ABl. L 131 vom 17.5.2019, S. 51.
-[^90]: Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben. Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch , zu den in der Gebührenverordnung Publikationen vom 19. Nov. 2014 (GebV‑Publ; SR 172.041.11) vorgesehenen Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in deutscher Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts (Swissmedic) bezogen werden.
-[^91]: Richtlinie 2002/63/EG der Kommission vom 11. Juli 2002 zur Festlegung gemeinschaftlicher Probenahmemethoden zur amtlichen Kontrolle von Pestizidrückständen in und auf Erzeugnissen pflanzlichen und tierischen Ursprungs und zur Aufhebung der Richtlinie 79/700/EWG; Fassung gemäss ABl. L 187 vom 16.7.2002, S. 30.
-[^92]: Verordnung (EU) 2017/644 der Kommission vom 5. April 2017 zur Festlegung der Probenahmeverfahren und Analysemethoden für die Kontrolle der Gehalte an Dioxinen, dioxinähnlichen PCB und nicht dioxinähnlichen PCB in bestimmten Lebensmitteln sowie zur Aufhebung der Verordnung (EU) Nr. 589/2014; Fassung gemäss ABl. L 92 vom 6.4.2017, S. 9.
-[^93]: Durchführungsverordnung (EU) 2022/1428 der Kommission vom 24. August 2022 zur Festlegung der Probenahmeverfahren und Analysemethoden für die Kontrolle auf Perfluoralkylsubstanzen in bestimmten Lebensmitteln; Fassung gemäss ABl. L 221 vom 26.8.2022, S. 66.
-[^94]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
-[^95]: SR 817.032
+[^75]: Eingefügt durch Ziff. I der V des BLV vom 10. Jan. 2022 (AS 2022 4). Aufgehoben durch Ziff. I der V des BLV vom 26. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 813).
+[^76]: Eingefügt durch Ziff. I der V des BLV vom 26. Sept. 2022 (AS 2022 565). Aufgehoben durch Ziff. I der V des BLV vom 26. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 813).
+[^77]: Eingefügt durch Ziff. I der V des BLV vom 8. Febr. 2023 (AS 2023 63). Aufgehoben durch Ziff. I der V des BLV vom 26. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 813).
+[^78]: Eingefügt durch Ziff. I der V des BLV vom 7. Juli. 2023 (AS 2023 380). Aufgehoben durch Ziff. I der V des BLV vom 26. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 813).
+[^79]: Eingefügt durch Ziff. I der V des BLV vom 9. Juli 2024 (AS 2024 351). Aufgehoben durch Ziff. I der V des BLV vom 26. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 813).
+[^80]: Eingefügt durch Ziff. I der V des BLV vom 6. Febr. 2025 (AS 2025 100). Aufgehoben durch Ziff. I der V des BLV vom 26. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 813).
+[^81]: Eingefügt durch Ziff. I der V des BLV vom 26. Aug. 2025 (AS 2025 539). Aufgehoben durch Ziff. I der V des BLV vom 26. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 813).
+[^82]: Eingefügt durch Ziff. I der V des BLV vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 813).
+[^83]: Verordnung (EG) Nr. 401/2006 der Kommission vom 23. Februar 2006 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Mykotoxingehalts von Lebensmitteln, ABl. L 70 vom 9.3.2006, S. 12; zuletzt geändert durch Verordnung (EU) Nr. 519/2014, ABl. L 147 vom 17.5.2014, S. 29.
+[^84]: Durchführungsverordnung (EU) 2019/1793 vom 22. Oktober 2019 über die vorübergehende Verstärkung der amtlichen Kontrollen und über Sofortmassnahmen beim Eingang bestimmter Waren aus bestimmten Drittländern in die Union zur Durchführung der Verordnungen (EU) 2017/625 und (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 669/2009, (EU) Nr. 884/2014, (EU) 2015/175, (EU) 2017/186 und (EU) 2018/1660 der Kommission, ABl. L 277 vom 29.10.2019, S. 89; zuletzt geändert durch die Durchführungsverordnung (EU) 2025/1441, ABl. L, 2025/1441, 23.07.2025.
+[^85]: Siehe Fussnote zu Anhang 2.
+[^86]: SR 817.02
+[^87]: Verordnung (EG) Nr. 1882/2006 der Kommission vom 19. Dezember 2006 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Nitratgehalts von bestimmten Lebensmitteln, Fassung gemäss ABl. L 364 vom 20.12.2006, S. 25.
+[^88]: Verordnung (EG) Nr. 333/2007 der Kommission vom 28. März 2007 zur Festlegung der Probenahme- und Analysemethoden für die Kontrolle des Gehalts an Spurenelementen und Prozesskontaminanten in Lebensmitteln, ABl. L 88 vom 29.3.2007, S. 29; zuletzt geändert durch die Durchführungsverordnung (EU) 2024/1045, ABl. L, 2024/1045, 10.4.2024.
+[^89]: Durchführungsverordnung (EU) 2023/2782 der Kommission vom 14. Dezember 2023 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Mykotoxingehalts von Lebensmitteln, ABl. L, 2023/2782, 15.12.2023; zuletzt geändert durch die Durchführungsverordnung (EU) 2024/885, ABl. L, 2024/885, 21.3.2024.
+[^90]: Durchführungsverordnung (EU) 2023/2783 der Kommission vom 14. Dezember 2023 zur Festlegung der Probenahmeverfahren und Analysemethoden für die Kontrolle des Pflanzentoxingehalts in Lebensmitteln und zur Aufhebung der Verordnung (EU) 2015/705, Fassung gemäss ABl. L, 2023/2783, 15.12.2023.
+[^91]: SR 817.022.15
+[^92]: Durchführungsverordnung (EU) 2019/627 der Kommission vom 15. März 2019 zur Festlegung einheitlicher praktischer Modalitäten für die Durchführung der amtlichen Kontrollen in Bezug auf für den menschlichen Verzehr bestimmte Erzeugnisse tierischen Ursprungs gemäss der Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates und zur Änderung der Verordnung (EG) Nr. 2074/2005 der Kommission in Bezug auf amtliche Kontrollen; zuletzt geändert durch die Durchführungsverordnung (EU) 2025/1447, ABl. L, 2025/1447, 21.7.2025.
+[^93]: Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben. Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch , zu den in der Gebührenverordnung Publikationen vom 19. November 2014 (GebV-Publ; SR 172.041.11) vorgesehenen Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in deutscher Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts (Swissmedic) bezogen werden.
+[^94]: Richtlinie 2002/63/EG der Kommission vom 11. Juli 2002 zur Festlegung gemeinschaftlicher Probenahmemethoden zur amtlichen Kontrolle von Pestizidrückständen in und auf Erzeugnissen pflanzlichen und tierischen Ursprungs und zur Aufhebung der Richtlinie 79/700/EWG; Fassung gemäss ABl. L 187 vom 16.7.2002, S. 30.
+[^95]: Verordnung (EU) 2017/644 der Kommission vom 5. April 2017 zur Festlegung der Probenahmeverfahren und Analysemethoden für die Kontrolle der Gehalte an Dioxinen, dioxinähnlichen PCB und nicht dioxinähnlichen PCB in bestimmten Lebensmitteln sowie zur Aufhebung der Verordnung (EU) Nr. 589/2014; Fassung gemäss ABl. L 92 vom 6.4.2017, S. 9.
+[^96]: Durchführungsverordnung (EU) 2022/1428 der Kommission vom 24. August 2022 zur Festlegung der Probenahmeverfahren und Analysemethoden für die Kontrolle auf Perfluoralkylsubstanzen in bestimmten Lebensmitteln; Fassung gemäss ABl. L 221 vom 26.8.2022, S. 66.
+[^97]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^98]: SR 817.032
