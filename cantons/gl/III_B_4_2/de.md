@@ -1,392 +1,336 @@
 ---
 jurisdiction: "GL"
 number: "III B/4/2"
-title: "Interkantonale Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht"
+title: "Interkantonale Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, Thurgau und Tessin"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/242911/de"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/4/2/versions/2619/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6821"
-format: "pdf"
+format: "lexwork"
 ---
 
 III B/4/2
-Interkantonale Vereinbarung über die Ostschweizer
-BVG- und Stiftungsaufsicht
-Vom 26. September 2005 (Stand 1. Januar 2008)
 
-(Beitritt vom Landrat beschlossen am 23. November 2005)
-Die Kantone Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.
-Gallen, Graubünden und Thurgau vereinbaren:
+Interkantonale Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, Thurgau und Tessin
 
-1. Allgemeine Bestimmungen
-Art. 1
+(IVBSA)
 
-Träger
+Vom 22.05.2024 (Stand 01.01.2026)
 
-Die Kantone Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.
-Gallen, Graubünden und Thurgau errichten und führen gemeinsam die Ostschweizer BVG- und Stiftungsaufsicht.
-2
-Der Kanton Schaffhausen kann sich der Ostschweizer BVG- und Stiftungsaufsicht jederzeit anschliessen.
-1
+(Beitritt vom Landrat beschlossen am 22. Januar 2025)
 
-Art. 2
+Die Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, Thurgau und Tessin vereinbaren:
 
-Rechtsnatur und Sitz
+# 1. Allgemeine Bestimmungen
 
-Die Ostschweizer BVG- und Stiftungsaufsicht ist eine öffentlich-rechtliche
-Anstalt mit eigener Rechtspersönlichkeit. Sitz ist St. Gallen.
-1
+###### Art. 1 Gemeinsame Aufsichtsregion
 
-Art. 3
+<sup>1</sup> Die Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, Thurgau und Tessin («Vereinbarungskantone») bilden eine gemeinsame Aufsichtsregion für die Beaufsichtigung von:
 
-Aufgaben
+- a. Einrichtungen der beruflichen Vorsorge gemäss Artikel 61 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^1];
+- b. klassischen Stiftungen gemäss Artikel 84 des Schweizerischen Zivilgesetzbuches (ZGB)[^2], soweit die Vereinbarungskantone diese Aufgabe der Anstalt übertragen haben.
 
-Die Ostschweizer BVG- und Stiftungsaufsicht erfüllt die den Kantonen nach
-der Bundesgesetzgebung über die berufliche Alters-, Hinterlassenen und Invalidenvorsorge übertragenen Aufgaben.
-2
-Die Vereinbarungskantone können der Ostschweizer BVG- und Stiftungsaufsicht die nach den Bestimmungen des Schweizerischen Zivilgesetzbuches den Kantonen zugewiesenen Aufgaben der Oberaufsicht und der Aufsicht über die klassischen Stiftungen sowie die Funktionen als Umwandlungs- und Änderungsbehörde übertragen.
-1
+###### Art. 2 Anstalt, a. Grundsatz
 
-1.1. Anwendbares Recht
-Art. 4
+<sup>1</sup> Unter dem Namen «BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, Thurgau und Tessin» besteht eine interkantonale öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und Sitz in Zürich.
 
-Grundsatz
+###### Art. 3 b. Sprachen
 
-Soweit diese Vereinbarung nichts anderes bestimmt, gilt das Recht des
-Kantons St. Gallen.
-1
+<sup>1</sup> Amtssprache der Anstalt ist Deutsch.
 
-Art. 5
+<sup>2</sup> Die Anstalt stellt ihre Leistungen im Zusammenhang mit einer Einrichtung der beruflichen Vorsorge oder einer klassischen Stiftung in einer Amtssprache des Vereinbarungskantons zur Verfügung, in welchem die Einrichtung oder Stiftung ihren Sitz hat.
 
-Dienst- und Besoldungsrecht
+###### Art. 4 c. Aufgaben
 
-Für die Mitarbeitenden der Ostschweizer BVG- und Stiftungsaufsicht wird
-das Dienst- und Besoldungsrecht des Kantons St. Gallen angewendet.
-1
+<sup>1</sup> Die Anstalt:
 
-SBE X/6 341
+- a. erfüllt die den Kantonen nach der Bundesgesetzgebung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge übertragenen Aufgaben;
+- b. übernimmt die Aufgaben im Bereich der klassischen Stiftungen, soweit ihr die Vereinbarungskantone diese Aufgaben gemäss Artikel 35 übertragen haben.
 
-1
+<sup>2</sup> Die Vereinbarungskantone können der Anstalt weitere Aufgaben im Bereich der klassischen Stiftungen übertragen, insbesondere die Funktionen als Kantonsbehörde gemäss Artikel 85, 86, 86a und 88 ZGB und die Behandlung von Rechtsmitteln.
 
-III B/4/2
-Mitarbeitende, die nach der Bundesgesetzgebung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge obligatorisch versichert sind,
-werden der Pensionskasse Thurgau angeschlossen.
-2
+###### Art. 5 Anwendbares Recht
 
-Art. 6
+<sup>1</sup> Soweit nichts anderes bestimmt ist, ist das Recht des Kantons Zürich anwendbar.
 
-Rechtsschutz
+###### Art. 6 Personalwesen
 
-Verfügungen der Ostschweizer BVG- und Stiftungsaufsicht, welche die
-berufliche Vorsorge betreffen, können nach Artikel 74 des Bundesgesetzes
-vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge angefochten werden.
-2
-Verfügungen der Ostschweizer BVG- und Stiftungsaufsicht im Bereich der
-klassischen Stiftungen können nach Massgabe der Rechtspflegebestimmungen des Vereinbarungskantons, in dem sich der Sitz der Stiftung befindet, angefochten werden.
-1
+<sup>1</sup> Für die Angestellten der Anstalt gilt das öffentliche Personalrecht des Kantons Zürich.
 
-Art. 7
+<sup>2</sup> Der Verwaltungsrat kann im Personalreglement abweichende Bestimmungen erlassen, soweit dies aus betrieblichen Gründen erforderlich ist.
 
-Amtliche Bekanntmachungen
+<sup>3</sup> Angestellte der Anstalt, die nach der Bundesgesetzgebung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge obligatorisch versichert sind, sind bei einer Personalvorsorgeeinrichtung zu versichern, die nicht der Aufsicht der Anstalt untersteht.
 
-Amtliche Bekanntmachungen der Ostschweizer BVG- und Stiftungsaufsicht
-werden in den amtlichen Publikationsorganen der Vereinbarungskantone
-veröffentlicht.
-1
+###### Art. 7 Rechtsschutz
 
-2. Organisation
-Art. 8
+<sup>1</sup> Verfügungen der Anstalt im Bereich der beruflichen Vorsorge können gemäss Artikel 74 BVG angefochten werden.
 
-Organe
+<sup>2</sup> Verfügungen und Rechtsmittelentscheide der Anstalt im Bereich der klassischen Stiftungen können gemäss den Rechtspflegebestimmungen des Vereinbarungskantons angefochten werden, dem die Stiftung nach ihrer Bestimmung angehört.
 
-Organe der Ostschweizer BVG- und Stiftungsaufsicht sind:
-a.
-die Verwaltungskommission;
-b.
-die Geschäftsleitung;
-c.
-die Revisionsstelle.
-1
+<sup>3</sup> Die übrigen Verfügungen und Erlasse der Anstalt können gemäss den Rechtspflegebestimmungen des Kantons Zürich angefochten werden.
 
-2.1. Verwaltungskommmission
-Art. 9
+<sup>4</sup> Rechtsmittel gegen Erlasse der Anstalt haben keine aufschiebende Wirkung.
 
-Zusammensetzung
-
-Die Regierungen der Vereinbarungskantone wählen je ein Regierungsmitglied in die Verwaltungskommission. Die Amtsdauer beträgt vier Jahre.
-2
-Die Verwaltungskommission konstituiert sich selbst.
-1
-
-Art. 10
-
-Beschlussfassung
-
-Die Verwaltungskommission ist beschlussfähig, wenn die Mehrheit ihrer
-Mitglieder anwesend ist.
-2
-Die Beschlüsse werden durch einfaches Mehr der Stimmenden gefasst.
-Bei Stimmengleichheit gibt die Vorsitzende oder der Vorsitzende den Stichentscheid.
-1
-
-2
-
-III B/4/2
-Die Direktorin oder der Direktor ist antragsberechtigt und nimmt mit beratender Stimme an den Sitzungen teil.
-3
-
-Art. 11
-
-Zuständigkeit
-
-Die Verwaltungskommission
-a.
-wählt die Geschäftsleitung sowie nach Massgabe des Organisationsreglements der Ostschweizer BVG- und Stiftungsaufsichtleitende Mitarbeitende;
-b.
-erlässt ein Organisationsreglement der Ostschweizer BVG- und
-Stiftungsaufsicht;
-c.
-legt den Leistungsauftrag über die Führung der Ostschweizer
-BVG- und Stiftungsaufsicht fest;
-d.
-sorgt für Qualitätssicherung und Controlling;
-e.
-beschliesst über den Voranschlag;
-f.
-wählt eine Revisionsstelle und nimmt von deren jährlichem Bericht
-Kenntnis;
-g.
-genehmigt Jahresrechnung und Jahresbericht;
-h.
-erlässt die für die Aufsichtstätigkeit erforderlichen verfahrensrechtlichen Bestimmungen und den Gebührentarif.
-1
-
-Art. 12
+###### Art. 8 Amtliche Publikationen
 
-Entschädigung
-
-Die Vereinbarungskantone regeln die Entschädigung ihrer Mitglieder der
-Verwaltungskommission.
-1
-
-2.2. Geschäftsleitung
-Art. 13
-
-Zusammensetzung
-
-Die Geschäftsleitung setzt sich nach Massgabe des Organisationsreglements zusammen.
-2
-Die Direktorin oder der Direktor führt den Vorsitz.
-1
-
-Art. 14
-
-Aufgaben
-
-Die Geschäftsleitung
-a.
-beaufsichtigt die Vorsorgeeinrichtungen und klassische Stiftungen
-gemäss Artikel 3 dieser Vereinbarung;
-b.
-stellt den Geschäftsgang der Ostschweizer BVG- und Stiftungsaufsicht sicher;
-c.
-wählt die Mitarbeitenden der Ostschweizer BVG- und Stiftungsaufsicht, soweit nicht die Verwaltungskommission zuständig ist;
-d.
-bereitet die Geschäfte der Verwaltungskommission vor und stellt
-Antrag;
-1
-
-3
-
-III B/4/2
-erfüllt alle weiteren Aufgaben, die nicht der Verwaltungskommission zugewiesen sind.
-2
-Die Geschäftsleitung kann unter Vorbehalt der Zustimmung der Verwaltungskommission mit anderen Kantonen Zusammenarbeitsverträge über die
-Bereitstellung von Dienstleistungen der Ostschweizer BVG- und Stiftungsaufsicht gegen kostendeckende Entschädigungen abschliessen.
-e.
-
-2.3. Revisionsstelle
-Art. 15
-Die Revisionsstelle der Ostschweizer BVG- und Stiftungsaufsicht prüft jährlich die Jahresrechnung und erstattet der Verwaltungskommission Bericht
-über das Ergebnis.
-1
-
-3. Finanzhaushalt
-Art. 16
-
-Gebühren
-
-Der Finanzbedarf der Ostschweizer BVG- und Stiftungsaufsicht wird gedeckt durch:
-a.
-kostendeckende Gebühren für ihre Amtshandlungen;
-b.
-kostendeckende Entschädigungen nach Artikel 14 Absatz 2 dieser
-Vereinbarung.
-2
-Die Aufsichtsgebühren für Vorsorgeeinrichtungen und klassische Stiftungen werden jeweils auf der Basis der Bilanzsumme inklusive vorhandener
-Rückkaufswerte erhoben. Details sind im Gebührentarif gemäss Artikel 11 Buchstabe h dieser Vereinbarung geregelt.
-1
-
-Art. 17
-
-Haushaltführung und Rechnungswesen
-
-Für die Haushaltführung und das Rechnungswesen wird das Finanzhaushaltsrecht des Kantons St. Gallen sachgemäss angewendet.
-1
-
-Art. 18
-
-Haftung
-
-Die Ostschweizer BVG- und Stiftungsaufsicht haftet für ihre Verbindlichkeiten und für Schäden, welche ihre Organe und ihre Mitarbeitenden in Ausübung der amtlichen Tätigkeit Dritten widerrechtlich zufügen.
-2
-Die Vereinbarungskantone haften subsidiär. Der Anteil des einzelnen Vereinbarungskantons bemisst sich nach dem Verhältnis des Vermögens der
-der Ostschweizer BVG- und Stiftungsaufsicht unterstehenden Vorsorgeeinrichtungen und klassischen Stiftungen mit Sitz im Vereinbarungskanton zum
-Vermögen aller ihrer Aufsicht unterstehenden Vorsorgeeinrichtungen und
-klassischen Stiftungen.
-1
-
-4
-
-III B/4/2
-Art. 19
-
-Steuerbefreiung
-
-Die Ostschweizer BVG- und Stiftungsaufsicht ist von allen Staats-, Bezirksund Gemeindesteuern der Vereinbarungskantone befreit.
-1
-
-4. Streiterledigung
-4.1. Schiedsgericht
-Art. 20
-
-Zusammensetzung
+<sup>1</sup> Amtliche Publikationen der Anstalt werden in den amtlichen Publikationsorganen der betroffenen Vereinbarungskantone veröffentlicht.
 
-Streitigkeiten zwischen den Vereinbarungskantonen oder zwischen Vereinbarungskantonen und der Ostschweizer BVG- und Stiftungsaufsicht werden
-einem Schiedsgericht unterbreitet. Jede Streitpartei bezeichnet ein Schiedsgerichtsmitglied.
-2
-Die Streitparteien bezeichnen gemeinsam
-a.
-eine Vorsitzende oder einen Vorsitzenden des Schiedsgerichts;
-b.
-nötigenfalls weitere Schiedsgerichtsmitglieder, damit das Schiedsgericht insgesamt eine ungerade Mitgliederzahl aufweist.
-3
-Die Präsidentin oder der Präsident des Verwaltungsgerichts des Kantons
-St. Gallen bezeichnet die Vorsitzende oder den Vorsitzenden oder die weiteren Schiedsgerichtsmitglieder, wenn sich die Streitparteien nicht einigen.
-1
+# 2. Organisation
 
-Art. 21
+###### Art. 9 Organe
 
-Ergänzendes Recht
+<sup>1</sup> Die Organe der Anstalt sind:
 
-Das Schiedsgerichtsverfahren richtet sich im Übrigen nach dem Konkordat
-vom 27. März 1969 über die Schiedsgerichtsbarkeit.
-1
+- a. der Konkordatsrat;
+- b. der Verwaltungsrat;
+- c. die Geschäftsleitung;
+- d. die Revisionsstelle.
 
-5. Kündigung und Auflösung der Vereinbarung
-Art. 22
-
-Kündigung
-
-Die Vereinbarungskantone können ihre Beteiligung an der Ostschweizer
-BVG- und Stiftungsaufsicht unter Einhaltung einer Frist von zwei Jahren auf
-das Ende eines Kalenderjahres kündigen.
-2
-Der Vereinbarungskanton haftet anteilmässig für die während seiner Beteiligung verursachten Haftungsfälle nach Artikel 18 Absatz 2 dieser Vereinbarung.
-3
-Der austretende Vereinbarungskanton hat keinen Anspruch auf das Vermögen der Ostschweizer BVG- und Stiftungsaufsicht.
-1
+###### Art. 10 Konkordatsrat, a. Zusammensetzung
 
-Art. 23
+<sup>1</sup> Der Konkordatsrat besteht aus je einem Mitglied der Regierungen der Vereinbarungskantone.
 
-Auflösung
+<sup>2</sup> Er konstituiert sich selbst und wählt aus seiner Mitte die Vorsitzende oder den Vorsitzenden.
 
-Die Vereinbarungskantone können die Vereinbarung durch übereinstimmenden Beschluss ihrer zuständigen Organe unter Einhaltung einer Frist
-von zwei Jahren auf das Ende eines Kalenderjahres auflösen.
-1
+<sup>3</sup> Das Sekretariat des Konkordatsrates wird durch die Geschäftsleitung wahrgenommen.
 
-5
+###### Art. 11 b. Beschlussfassung
 
-III B/4/2
-Das vorhandene Vermögen wird anteilmässig den Vereinbarungskantonen
-übertragen.
-3
-Der Anteil des einzelnen Vereinbarungskantons bemisst sich nach dem
-Verhältnis des Vermögens der der Ostschweizer BVG- und Stiftungsaufsicht
-unterstehenden Vorsorgeeinrichtungen und klassischen Stiftungen mit Sitz
-im Vereinbarungskanton zum Vermögen aller ihrer Aufsicht unterstehenden
-Vorsorgeeinrichtungen und klassischen Stiftungen.
-2
+<sup>1</sup> Der Konkordatsrat ist beschlussfähig, wenn die Mehrheit seiner Mitglieder persönlich anwesend ist oder mit elektronischen Mitteln an der Sitzung teilnimmt.
 
-6. Schlussbestimmungen
-6.1. Beiträge
-Art. 24
+<sup>2</sup> Die Beschlüsse werden durch einfaches Mehr der Stimmenden gefasst. Die oder der Vorsitzende stimmt mit. Bei Stimmengleichheit gibt ihre oder seine Stimme den Ausschlag.
 
-Liquiditätsbeitrag
+<sup>3</sup> Beschlüsse können auf dem Zirkularweg gefasst werden. Jedes Mitglied kann eine Sitzung verlangen.
 
-Die Vereinbarungskantone leisten der Ostschweizer BVG- und Stiftungsaufsicht anteilmässig einen Liquiditätsbeitrag von insgesamt 1000 000 Franken.
-2
-Der Anteil des einzelnen Vereinbarungskantons bemisst sich nach dem
-Verhältnis des Vermögens der der Ostschweizer BVG- und Stiftungsaufsicht
-unterstehenden Vorsorgeeinrichtungen und klassischen Stiftungen mit Sitz
-im Vereinbarungskanton zum Vermögen aller ihrer Aufsicht unterstehenden
-Vorsorgeeinrichtungen und klassischen Stiftungen.
-1
+<sup>4</sup> Die Präsidentin oder der Präsident des Verwaltungsrates und die Direktorin oder der Direktor nehmen an den Sitzungen mit beratender Stimme und Antragsrecht teil.
 
-Art. 25
+###### Art. 12 c. Aufgaben
 
-Ausstattungsbeitrag
+<sup>1</sup> Der Konkordatsrat:
 
-Der Kanton St. Gallen leistet der Ostschweizer BVG- und Stiftungsaufsicht
-für ihre Erstausstattung an ihrem Sitz einen Ausstattungsbeitrag von
-200 000 Franken.
-1
+- a. wählt die Präsidentin oder den Präsidenten und die übrigen Mitglieder des Verwaltungsrates;
+- b. legt die Entschädigung der Mitglieder des Verwaltungsrates fest;
+- c. genehmigt die Wahl oder Abberufung der Direktorin oder des Direktors;
+- d. wählt die Revisionsstelle;
+- e. genehmigt die Jahresrechnung und den Geschäftsbericht;
+- f. sorgt für eine angemessene Berichterstattung in den jeweiligen Vereinbarungskantonen;
+- g. genehmigt die Reglemente der Anstalt über die Organisation, das Personal, das Finanzwesen und die Gebühren;
+- h. regelt mit einem Vereinbarungskanton die Einzelheiten dessen Austritts aus der Vereinbarung;
+- i. legt bei Austritt des Kantons Zürich aus der Vereinbarung den Sitz der Anstalt, das anwendbare Recht und die Zuständigkeit der Gerichte neu fest;
+- j. entscheidet bei einvernehmlicher Auflösung der Vereinbarung über die Verwendung des Vermögens.
 
-Art. 26
-1
+<sup>2</sup> Er stellt bei der Wahl des Verwaltungsrates sicher, dass dessen Mitglieder unabhängig sind und über die erforderlichen Fähigkeiten verfügen.
 
-Fälligkeit
+###### Art. 13 d. Entschädigung
 
-Die Beiträge werden mit Vollzugsbeginn dieser Vereinbarung fällig.
+<sup>1</sup> Die Entschädigung der Mitglieder des Konkordatsrates ist Sache der Vereinbarungskantone.
 
-Art. 27
+###### Art. 14 Verwaltungsrat, a. Zusammensetzung und Amtsdauer
 
-Rückzahlung
+<sup>1</sup> Der Verwaltungsrat besteht aus der Präsidentin oder dem Präsidenten und vier weiteren Mitgliedern.
 
-Die Ostschweizer BVG- und Stiftungsaufsicht zahlt den Liquiditätsbeitrag
-zuzüglich Zins spätestens innert vier Jahren nach Vollzugsbeginn dieser
-Vereinbarung zurück. Der Zinssatz entspricht dem vom Bundesrat festgelegten Mindestzinssatz gemäss Artikel 15 Absätze 2 und 3 des Bundesgesetzes
-vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
-1
+<sup>2</sup> Die Amtsdauer beträgt vier Jahre. Zweimalige Wiederwahl ist möglich.
 
-Art. 28
+<sup>3</sup> Im Übrigen konstituiert sich der Verwaltungsrat selbst.
 
-Rechtsgültigkeit
+###### Art. 15 b. Beschlussfassung
 
-Diese Vereinbarung bedarf zu ihrer Rechtsgültigkeit der Zustimmung der
-verfassungsmässig zuständigen Organe der Vereinbarungskantone.
-1
+<sup>1</sup> Der Verwaltungsrat ist beschlussfähig, wenn die Mehrheit seiner Mitglieder persönlich anwesend ist oder mit elektronischen Mitteln an der Sitzung teilnimmt.
 
-6
+<sup>2</sup> Die Beschlüsse werden durch einfaches Mehr der Stimmenden gefasst. Die Präsidentin oder der Präsident stimmt mit. Bei Stimmengleichheit gibt ihre oder seine Stimme den Ausschlag.
 
-III B/4/2
-Art. 29
+<sup>3</sup> Beschlüsse können auf dem Zirkularweg gefasst werden. Jedes Mitglied kann eine Sitzung verlangen.
 
-Vollzugsbeginn
+<sup>4</sup> Die Direktorin oder der Direktor nimmt an den Sitzungen mit beratender Stimme und Antragsrecht teil.
 
-Die Regierungen der Vereinbarungskantone legen gemeinsam fest:
-a.
-den Vollzugsbeginn dieser Vereinbarung;
-b.
-den Termin der Tätigkeitsaufnahme der Ostschweizer BVG- und
-Stiftungsaufsicht.
-2
-Die Vereinbarungskantone stellen sicher, dass die Akten der Vorsorgeeinrichtungen und, soweit die Vereinbarungskantone die Oberaufsicht und die
-Aufsicht sowie die Funktionen als Umwandlungs- und Änderungsbehörde
-übertragen haben, die Akten der klassischen Stiftungen am Termin der Tätigkeitsaufnahme im Besitz der Ostschweizer BVG- und Stiftungsaufsicht
-sind.
-1
+###### Art. 16 c. Aufgaben
 
-Die Vereinbarung tritt in Kraft: 1. Januar 2008.
+<sup>1</sup> Der Verwaltungsrat:
 
-7
+- a. führt die Anstalt in strategischer und finanzieller Hinsicht;
+- b. übt die unmittelbare Aufsicht über die Geschäftstätigkeit der Anstalt aus;
+- c. wählt die Direktorin oder den Direktor und beruft sie oder ihn ab;
+- d. genehmigt die Wahl der Mitglieder der Geschäftsleitung;
+- e. setzt das Budget und die Finanzplanung fest;
+- f. beschliesst über die Gewinnverwendung;
+- g. nimmt den Bericht der Revisionsstelle zur Kenntnis;
+- h. verabschiedet die Jahresrechnung und den Geschäftsbericht;
+- i. erlässt die Reglemente der Anstalt über die Organisation, das Personal, das Finanzwesen und die Gebühren;
+- j. genehmigt die Geschäftsordnung der Anstalt;
+- k. erlässt die Leitlinien über die Informationstätigkeit der Anstalt.
+
+###### Art. 17 Geschäftsleitung, a. Zusammensetzung
+
+<sup>1</sup> Die Geschäftsleitung besteht aus der Direktorin oder dem Direktor und weiteren von ihr bzw. ihm bestimmten Mitgliedern.
+
+<sup>2</sup> Im Übrigen konstituiert sich die Geschäftsleitung selbst.
+
+###### Art. 18 b. Aufgaben
+
+<sup>1</sup> Die Geschäftsleitung:
+
+- a. führt die Anstalt in fachlicher, operativer und personeller Hinsicht;
+- b. erlässt die Geschäftsordnung der Anstalt;
+- c. erarbeitet die Entscheidungsgrundlagen des Verwaltungsrates und berichtet ihm regelmässig, bei besonderen Ereignissen unverzüglich;
+- d. erstellt die Jahresrechnung und verfasst den Geschäftsbericht;
+- e. erfüllt alle Aufgaben, die keinem anderen Organ zugewiesen sind.
+
+###### Art. 19 Revisionsstelle
+
+<sup>1</sup> Die Revisionsstelle prüft die Jahresrechnung und erstattet dem Verwaltungsrat Bericht über das Ergebnis.
+
+# 3. Finanzen
+
+###### Art. 20 Rechnungslegung und Finanzplanung
+
+<sup>1</sup> Die Rechnungslegung erfolgt nach den Grundsätzen der kaufmännischen Buchführung.
+
+<sup>2</sup> Die Anstalt erstellt eine Finanzplanung, ein Budget und einen Geschäftsbericht.
+
+###### Art. 21 Finanzierung
+
+<sup>1</sup> Die Anstalt finanziert sich durch kostendeckende Gebühren.
+
+###### Art. 22 Gebühren
+
+<sup>1</sup> Die Anstalt erhebt:
+
+- a. jährliche Aufsichtsgebühren;
+- b. Gebühren für einzelne Prüfungen, Verfügungen und weitere Dienstleistungen.
+
+<sup>2</sup> Die jährliche Aufsichtsgebühr bemisst sich nach der Bilanzsumme der beaufsichtigten Einrichtung einschliesslich Rückkaufswerte. Dabei werden folgende Tarife für folgende Einrichtungen unterschieden:
+
+- a. Sammel- und Gemeinschaftseinrichtungen;
+- b. übrige Vorsorgeeinrichtungen, einschliesslich Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen;
+- c. klassische Stiftungen.
+
+<sup>3</sup> Die übrigen Gebühren bemessen sich innerhalb des von der Gebührenordnung vorgegebenen Rahmens nach Aufwand.
+
+###### Art. 23 Eigenkapital
+
+<sup>1</sup> Das Eigenkapital beträgt 80 bis 120 Prozent des Jahresaufwands der Anstalt.
+
+<sup>2</sup> Wird diese Bandbreite unter- oder überschritten, erhöht bzw. senkt der Verwaltungsrat die Gebühren entsprechend.
+
+###### Art. 24 Darlehen
+
+<sup>1</sup> Um die Zahlungsfähigkeit sicherzustellen, können die Vereinbarungskantone der Anstalt Darlehen gewähren.
+
+<sup>2</sup> Darlehen werden zu den Selbstkosten gewährt.
+
+<sup>3</sup> Die Anstalt kann Darlehen jederzeit ganz oder teilweise zurückzahlen.
+
+###### Art. 25 Steuerbefreiung
+
+<sup>1</sup> Die Anstalt ist von den Staats-, Bezirks- und Gemeindesteuern der Vereinbarungskantone befreit.
+
+###### Art. 26 Haftung
+
+<sup>1</sup> Die Anstalt haftet für ihre Verbindlichkeiten und für Schäden, die ihre Organe und ihre Angestellten in Ausübung ihrer amtlichen Tätigkeit Dritten widerrechtlich zufügen.
+
+<sup>2</sup> Sie schliesst Haftpflichtversicherungen ab.
+
+# 4. Streiterledigung
+
+###### Art. 27
+
+<sup>1</sup> Über Streitigkeiten zwischen den Vereinbarungskantonen oder zwischen Vereinbarungskantonen und der Anstalt entscheidet ein Schiedsgericht.
+
+<sup>2</sup> Jede Streitpartei bezeichnet ein Schiedsgerichtsmitglied.
+
+<sup>3</sup> Die Streitparteien bezeichnen gemeinsam:
+
+- a. eine Vorsitzende oder einen Vorsitzenden des Schiedsgerichts;
+- b. ein weiteres Schiedsgerichtsmitglied, falls das Schiedsgericht ansonsten eine gerade Mitgliederzahl aufweist.
+
+<sup>4</sup> Können sich die Streitparteien nicht auf eine gemeinsame Bezeichnung einigen, bezeichnet die Präsidentin oder der Präsident des Verwaltungsgerichts des Kantons Zürich die Vorsitzende oder den Vorsitzenden und ein allfälliges weiteres Schiedsgerichtsmitglied.
+
+# 5. Austritt aus und Auflösung der Vereinbarung
+
+###### Art. 28 Austritt, a. im Allgemeinen
+
+<sup>1</sup> Jeder Vereinbarungskanton kann unter Einhaltung einer Frist von zwei Jahren auf das Ende eines Kalenderjahres aus der Vereinbarung austreten. Ein Austritt kann erstmals fünf Jahre nach Inkrafttreten dieser Vereinbarung erfolgen.
+
+<sup>2</sup> Der austretende Vereinbarungskanton hat keinen Anspruch auf Anteile am Vermögen der Anstalt.
+
+<sup>3</sup> Der Konkordatsrat passt den Wortlaut des Titels sowie von Artikel 1 und 2 der Vereinbarung an.
+
+<sup>4</sup> Im Übrigen wird der Austritt eines Vereinbarungskantons zwischen diesem und dem Konkordatsrat geregelt.
+
+###### Art. 29 b. des Kantons Zürich
+
+<sup>1</sup> Tritt der Kanton Zürich aus der Vereinbarung aus, legt der Konkordatsrat den Sitz der Anstalt, das anwendbare Recht gemäss Artikel 5 und 6 Absatz 1 und die Zuständigkeit der Gerichte gemäss Artikel 7 Absatz 3 und 27 Absatz 4 neu fest.
+
+<sup>2</sup> Absatz 1 gilt für einen neuen Sitzkanton sinngemäss.
+
+###### Art. 30 Auflösung
+
+<sup>1</sup> Die Vereinbarungskantone können die Vereinbarung durch übereinstimmenden Beschluss ihrer zuständigen Organe unter Einhaltung einer Frist von zwei Jahren auf das Ende eines Kalenderjahres einvernehmlich auflösen.
+
+<sup>2</sup> Der Konkordatsrat entscheidet über die Verwendung des Vermögens.
+
+# 6. Übergangs- und Schlussbestimmungen
+
+###### Art. 31 Rechtsnachfolge
+
+<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieser Vereinbarung gehen alle Aktiven und Passiven sowie sämtliche Verträge der BVG- und Stiftungsaufsicht des Kantons Zürich und der Ostschweizer BVG- und Stiftungsaufsicht auf die Anstalt über.
+
+###### Art. 32 Auflösung der bisherigen Anstalten
+
+<sup>1</sup> Die BVG- und Stiftungsaufsicht des Kantons Zürich und die Ostschweizer BVG- und Stiftungsaufsicht werden mit Inkrafttreten dieser Vereinbarung aufgelöst.
+
+###### Art. 33 Haftung für Ansprüche aus der Zeit vor Inkrafttreten
+
+<sup>1</sup> Für nicht gedeckte Haftungsansprüche aus der früheren Tätigkeit der BVG- und Stiftungsaufsicht des Kantons Zürich und der Ostschweizer BVG- und Stiftungsaufsicht haftet die Anstalt während zehn Jahren ab Inkrafttreten dieser Vereinbarung bis zum Betrag des von der jeweiligen Anstalt eingebrachten Eigenkapitals.
+
+<sup>2</sup> Darüber hinaus haften für Ansprüche aus der früheren Tätigkeit der Ostschweizer BVG- und Stiftungsaufsicht subsidiär die Kantone Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, Thurgau und Tessin gemäss den Haftungsregeln der Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht vom 26. September 2005.
+
+<sup>3</sup> Die Haftung des Kantons Tessin beschränkt sich auf Ansprüche, die ab seinem Beitritt zur Ostschweizer BVG- und Stiftungsaufsicht entstanden sind.
+
+###### Art. 34 Eigenkapital
+
+<sup>1</sup> Das Anfangskapital der Anstalt besteht aus dem Eigenkapital, das von der BVG- und Stiftungsaufsicht des Kantons Zürich und der Ostschweizer BVG- und Stiftungsaufsicht eingebracht wurde.
+
+<sup>2</sup> Das Mindesteigenkapital gemäss Artikel 23 Absatz 1 ist innert zehn Jahren vollständig zu äufnen.
+
+###### Art. 35 Aufgaben im Bereich der klassischen Stiftungen
+
+<sup>1</sup> Die Anstalt übernimmt mit Inkrafttreten dieser Vereinbarung für die nachstehenden Vereinbarungskantone folgende Aufgaben im Bereich der klassischen Stiftungen:
+
+- a. Kanton Zürich:
+  -  Aufsicht, soweit dafür nach dem kantonalen Recht nicht die Bezirke oder Gemeinden zuständig sind;
+  -  Entscheid über Rekurse gegen Anordnungen der Bezirke und Gemeinden;
+  -  Funktion als Kantonsbehörde gemäss Artikel 85, 86 und 86a ZGB;
+  -  Funktion als Kantonsbehörde gemäss Artikel 88 ZGB, soweit dafür nach dem kantonalen Recht nicht die Bezirke oder Gemeinden zuständig sind;
+- b. Kanton St. Gallen:
+  -  Aufsicht;
+  -  Funktion als Kantonsbehörde gemäss Artikel 85, 86, 86a und 88 ZGB;
+- c. Kanton Thurgau: alle Aufgaben des Kantons;
+- d. Kanton Tessin:
+  -  Aufsicht;
+  -  Funktion als Kantonsbehörde gemäss Artikel 85, 86, 86a und 88 ZGB.
+
+###### Art. 36 Inkrafttreten
+
+<sup>1</sup> Die Vereinbarung tritt auf den 1. Januar des Jahres in Kraft, das auf das Jahr folgt, in dem sämtliche Vereinbarungskantone der Vereinbarung beigetreten sind.
+
+<sup>2</sup> Der Konkordatsrat nimmt seine Tätigkeit auf den ersten Tag des Monats auf, der auf den Monat folgt, in dem sämtliche Vereinbarungskantone der Vereinbarung beigetreten sind.
+
+<sup>3</sup> Der Verwaltungsrat nimmt seine Tätigkeit unmittelbar nach seiner Wahl durch den Konkordatsrat auf.
+
+SBE 2025 52
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 22.05.2024 | 01.01.2026 | Erlass | Erstfassung | SBE 2025 52 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.05.2024 | 01.01.2026 | Erstfassung | SBE 2025 52 |
+
+[^1]: SR 831.40
+[^2]: SR 210
