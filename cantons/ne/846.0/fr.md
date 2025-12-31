@@ -3,151 +3,95 @@ jurisdiction: "NE"
 number: "846.0"
 title: "Loi limitant la mise en vente d'appartements loués"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/225851/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/846.0.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10451"
-format: "pdf"
+format: "portal-html"
 ---
 
-846.0
-22
-mars
-1989
+22 mars 1989
 
-Loi
-limitant la mise en vente d'appartements loués (LVAL)
+Loi<br>limitant la mise en vente d'appartements loués (LVAL)[^1]
 
-Etat au
-1er janvier 2011
+Etat au<br>1<sup>er</sup> janvier 2026
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu l'initiative populaire intitulée "pour la défense des locataires menacés par un
-congé-vente";
+
+vu l'initiative populaire intitulée "pour la défense des locataires menacés par un congé-vente";
+
 sur la proposition de la commission législative, du 10 février 1989,
+
 décrète:
 
-But
+###### Article premier But
 
-Article premier La présente loi a pour but de lutter contre la pénurie de
-logements en conservant sur le marché locatif certains types d'appartement
-qui répondent à un besoin, soit en raison de leur prix, soit en raison de leurs
-dimensions ou de leur genre.
+La présente loi a pour but de lutter contre la pénurie de logements en conservant sur le marché locatif certains types d'appartement qui répondent à un besoin, soit en raison de leur prix, soit en raison de leurs dimensions ou de leur genre.
 
-Principe
+###### Art. 2 Principe
 
-Art. 2 1Dans les communes et pour les catégories de logements qui
-connaissent la pénurie, la vente d'appartements à usage d'habitation
-précédemment offert en location est soumise à autorisation.
-2
+<sup>1</sup> Dans les communes et pour les catégories de logements qui connaissent la pénurie, la vente d'appartements à usage d'habitation précédemment offert en location est soumise à autorisation.
 
-Est considérée comme vente, au sens de la présente loi, toute opération,
-quelle qu'en soit la forme (acte de vente, cession de droits de copropriété,
-d'actions, de parts sociales, constitution et cession à titre onéreux de droits
-d'habitation ou d'usufruit, etc.), en tant qu'elle donne droit à la jouissance ou à
-la propriété individualisée d'un appartement.
-3
-La vente de maisons individuelles n'est pas soumise à autorisation. Par
-maison individuelle, il faut entendre tout immeuble d'habitation, indépendant,
-contigu ou en terrasse, qui ne comporte qu'un seul logement principal.
-Champ
-d'application
+<sup>2</sup> Est considérée comme vente, au sens de la présente loi, toute opération, quelle qu'en soit la forme (acte de vente, cession de droits de copropriété, d'actions, de parts sociales, constitution et cession à titre onéreux de droits d'habitation ou d'usufruit, etc.), en tant qu'elle donne droit à la jouissance ou à la propriété individualisée d'un appartement.
 
-Art. 3 1Le Conseil d'Etat désigne les communes et les catégories de
-logements qui connaissent la pénurie.
-2
+<sup>3</sup> La vente de maisons individuelles n'est pas soumise à autorisation. Par maison individuelle, il faut entendre tout immeuble d'habitation, indépendant, contigu ou en terrasse, qui ne comporte qu'un seul logement principal.
 
-Il se prononce au moins une fois l'an après consultation des communes et des
-milieux intéressés. En tant que besoin, il peut imposer aux propriétaires et aux
-gérants d'immeubles locatifs l'obligation de lui communiquer périodiquement la
-liste des appartements vacants.
-3
-La pénurie doit en principe être admise lorsque, considérée par commune et
-par catégorie de logement, l'offre ne suffit pas à satisfaire la demande.
-Autorité
-compétente
+###### Art. 3 Champ d'application
 
-Art. 4 1Une commission cantonale de cinq membres comprenant un juge de
-carrière, qui la préside, deux représentants des milieux immobiliers et deux
-représentants des locataires, statue sur les demandes d'autorisation.
-2
+<sup>1</sup> Le Conseil d'Etat désigne les communes et les catégories de logements qui connaissent la pénurie.
 
-Au début de chaque période administrative, les membres de la commission et
-leurs suppléants sont nommés par le Conseil d'Etat.
-Procédure
+<sup>2</sup> Il se prononce au moins une fois l'an après consultation des communes et des milieux intéressés. En tant que besoin, il peut imposer aux propriétaires et aux gérants d'immeubles locatifs l'obligation de lui communiquer périodiquement la liste des appartements vacants.
 
-Art. 5 1La demande d'autorisation avec pièces à l'appui est adressée par écrit
-à la commission.
-RLN XIV 235
+<sup>3</sup> La pénurie doit en principe être admise lorsque, considérée par commune et par catégorie de logement, l'offre ne suffit pas à satisfaire la demande.
 
-1
+###### Art. 4 Autorité compétente
 
-846.0
-2
+<sup>1</sup> Une commission cantonale de cinq membres comprenant un juge de carrière, qui la préside, deux représentants des milieux immobiliers et deux représentants des locataires, statue sur les demandes d'autorisation.
 
-La commission procède, d'office ou sur demande, à tout acte d'instruction qui
-lui paraît nécessaire. Elle doit requérir l'avis de la commune intéressée.
-Décision
+<sup>2</sup> Au début de chaque période administrative, les membres de la commission et leurs suppléants sont nommés par le Conseil d'Etat.
 
-Art. 6 1Lorsque la lutte contre la pénurie de logements l'exige, la commission
-refuse l'autorisation. A défaut, elle l'accorde.
-2
+###### Art. 5 Procédure
 
-L'autorisation doit être accordée:
+<sup>1</sup> La demande d'autorisation avec pièces à l'appui est adressée par écrit à la commission.
 
-a) si l'appartement n'a jamais été loué;
-b) si l'appartement est occupé par son propriétaire ou ses proches;
-c) si l'appartement est soumis au régime de la propriété par étage dès la
-construction de l'immeuble;
-d) s'il existe une offre suffisante d'appartements à louer dans la catégorie et la
-région concernées.
-Dans ce dernier cas, l'autorisation peut être assortie de conditions relatives
-au relogement du locataire.
-Recours et
-procédure
+<sup>2</sup> La commission procède, d'office ou sur demande, à tout acte d'instruction qui lui paraît nécessaire. Elle doit requérir l'avis de la commune intéressée.
 
-Art. 71) 1Les décisions de la commission peuvent faire l'objet d'un recours au
-Tribunal cantonal, conformément à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19792).
-2
+###### Art. 6 Décision
 
-La procédure est régie par la LPJA.
+<sup>1</sup> Lorsque la lutte contre la pénurie de logements l'exige, la commission refuse l'autorisation. A défaut, elle l'accorde.
 
-Inefficacité
+<sup>2</sup> L'autorisation doit être accordée:
 
-Art. 8 1Les actes juridiques concernant une vente d'appartement, au sens de
-l'article 2 de la présente loi, demeurent sans effet en l'absence d'une
-autorisation passée en force.
-2
+- a) si l'appartement n'a jamais été loué;
+- b) si l'appartement est occupé par son propriétaire ou ses proches;
+- c) si l'appartement est soumis au régime de la propriété par étage dès la construction de l'immeuble;
+- d) s'il existe une offre suffisante d'appartements à louer dans la catégorie et la région concernées.
 
-Le conservateur du registre foncier écarte toute réquisition d'inscription de
-transfert immobilier, tant que l'autorisation n'a pas été accordée.
-Modalités
-d'application
+  Dans ce dernier cas, l'autorisation peut être assortie de conditions relatives au relogement du locataire.
 
-Art. 9 Le Conseil d'Etat fixe les modalités d'application de la présente loi,
-notamment en ce qui concerne l'organisation de la commission et
-l'indemnisation de ses membres, son secrétariat, la procédure à suivre et les
-émoluments à percevoir.
+###### Art. 7[^2] Recours et procédure
 
-Promulgation
+<sup>1</sup> Les décisions de la commission peuvent faire l'objet d'un recours au Tribunal cantonal, conformément à la loi sur la procédure administrative (LPA), du 18 mars 2025[^3].
 
-Art. 10
+<sup>2</sup> La procédure est régie par la LPA.
 
-1
+###### Art. 8 Inefficacité
 
-La présente loi est soumise au référendum facultatif.
+<sup>1</sup> Les actes juridiques concernant une vente d'appartement, au sens de l'article 2 de la présente loi, demeurent sans effet en l'absence d'une autorisation passée en force.
 
-2
+<sup>2</sup> Le conservateur du registre foncier écarte toute réquisition d'inscription de transfert immobilier, tant que l'autorisation n'a pas été accordée.
 
-Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il
-fixe la date de son entrée en vigueur.
-Loi promulguée par le Conseil d'Etat le 17 mai 1989. L'entrée en vigueur est
-fixée avec effet au 1er juillet 1989.
+###### Art. 9 Modalités d'application
 
-1)
-2)
+Le Conseil d'Etat fixe les modalités d'application de la présente loi, notamment en ce qui concerne l'organisation de la commission et l'indemnisation de ses membres, son secrétariat, la procédure à suivre et les émoluments à percevoir.
 
-2
+###### Art. 10 Promulgation
 
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
-RSN 152.130
+<sup>1</sup> La présente loi est soumise au référendum facultatif.
+
+<sup>2</sup> Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il fixe la date de son entrée en vigueur.
+
+Loi promulguée par le Conseil d'Etat le 17 mai 1989. L'entrée en vigueur est fixée avec effet au 1<sup>er</sup> juillet 1989.
+
+[^1]: RLN XIV 235
+[^2]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1<sup>er</sup> janvier 2011
+[^3]: RSN 152.130
