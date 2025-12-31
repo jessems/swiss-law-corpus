@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/823"
 title: "Bundesgesetz vom 3. Oktober 2008 über militärische und andere Informationssysteme im VBS (MIG)"
 short: "MIG"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2009-823-20250101-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2009-823-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über militärische und andere <br>Informationssysteme im VBS
 
 (MIG)[^1]
 
-vom 3. Oktober 2008 (Stand am 1. Januar 2025)
+vom 3. Oktober 2008 (Stand am 1. Januar 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -878,11 +878,11 @@ Die Daten des PERAUS werden nach dem letzten Einsatz oder, wenn kein Einsatz erf
 
 ###### Art. 72[^132] Verantwortliches Organ
 
-Die Gruppe Verteidigung betreibt ein Informations- und Einsatz-System Koordinierter Sanitätsdienst (IES-KSD).
+Das Bundesamt für Bevölkerungsschutz (BABS) betreibt das Informations- und Einsatz-System Koordinierter Sanitätsdienst (IES-KSD).
 
 ###### Art. 73 Zweck
 
-Das IES-KSD dient der oder dem Beauftragten des Bundesrates für den Koordinierten Sanitätsdienst (KSD) sowie den zivilen und militärischen Stellen, die mit der Planung, Vorbereitung und Durchführung von sanitätsdienstlichen Massnahmen beauftragt sind (KSD-Partnern), bei der Bewältigung von sanitätsdienstlich relevanten Ereignissen für folgende Aufgaben:[^133]
+Das IES-KSD dient dem BABS sowie den zivilen und militärischen Stellen, die mit der Planung, Vorbereitung und Durchführung von sanitätsdienstlichen Massnahmen beauftragt sind (KSD-Partner), bei der Bewältigung von sanitätsdienstlich relevanten Ereignissen für folgende Aufgaben:[^133]
 
 - a. bestmögliche Versorgung der Patientinnen und Patienten in allen Lagen;
 - b. Unterstützung der zivilen und militärischen Einsatzkräfte und Führungsgremien;
@@ -927,7 +927,7 @@ Das IES-KSD enthält folgende Daten der Patientinnen und Patienten:
 
 ###### Art. 75 Datenbeschaffung
 
-Die oder der Beauftragte des Bundesrates für den KSD sowie die KSD-Partner beschaffen die Daten für das IES-KSD bei:[^135]
+Das BABS und die KSD-Partner beschaffen die Daten für das IES-KSD bei:[^135]
 
 - a. den betreffenden Patientinnen und Patienten und deren Begleitpersonen;
 - b. den behandelnden Organisationen und deren Personal;
@@ -2294,10 +2294,10 @@ Anhang
 [^129]: Fassung gemäss Ziff. I des BG vom 17. Juni 2022, in Kraft seit 1. April 2023 (AS 2023 117; BBl 2021 3046).
 [^130]: Ausdruck gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4307; BBl 2014 6955). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^131]: SR 172.220.1
-[^132]: Fassung gemäss Ziff. I des BG vom 17. Juni 2022, in Kraft seit 1. April 2023 (AS 2023 117; BBl 2021 3046).
-[^133]: Fassung gemäss Ziff. I des BG vom 17. Juni 2022, in Kraft seit 1. April 2023 (AS 2023 117; BBl 2021 3046).
+[^132]: Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^133]: Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
 [^134]: SR 811.11
-[^135]: Fassung gemäss Ziff. I des BG vom 17. Juni 2022, in Kraft seit 1. April 2023 (AS 2023 117; BBl 2021 3046).
+[^135]: Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
 [^136]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4307; BBl 2014 6955).
 [^137]: Ausdruck gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4307; BBl 2014 6955). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^138]: Ausdruck gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4307; BBl 2014 6955). Diese Änd. wurde im ganzen Erlass berücksichtigt.
