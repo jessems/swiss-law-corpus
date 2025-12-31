@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "de"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/3143/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/3402/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>betreffend das Gesetz über den Anwaltsberuf
 
 (RAnwG)
 
-vom 20.02.2002 (Stand 01.01.2023)
+vom 20.02.2002 (Stand 01.01.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -99,7 +99,7 @@ beschliesst:
 
 <sup>1</sup> Es finden jährlich zwei Prüfungssessionen statt, die eine im Frühling, die andere im Herbst.
 
-<sup>2</sup> Die schriftliche Prüfung ist computergestützt und findet in der ersten Hälfte des Monats Mai beziehungsweise November statt. \*
+<sup>2</sup> Die schriftliche Prüfung ist computergestützt und findet in der ersten Hälfte des Monats April beziehungsweise Oktober statt. \*
 
 <sup>3</sup> Das Datum der mündlichen Prüfungen wird durch die Prüfungskommission festgelegt; die Kandidaten werden mindestens eine Woche im Voraus darüber unterrichtet.
 
@@ -109,7 +109,7 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Zur Prüfung sind nur Praktikanten zugelassen, die über ein mit dem Lizentiat oder Master abgeschlossenes juristisches Studium an einer schweizerischen Hochschule oder über ein gleichwertiges Hochschuldiplom im Sinne von Artikel 7 des Bundesgesetztes über die Freizügigkeit der Anwältinnen und Anwälte verfügen. \*
 
-<sup>2</sup> Zulassungsgesuche sind schriftlich an das Departement zu richten, für die Frühjahrsession bis spätestens 15. März, für die Herbstsession bis spätestens 15. September. \*
+<sup>2</sup> Zulassungsgesuche sind schriftlich an das Departement zu richten, für die Frühjahrsession bis spätestens 1. März für die Herbstsession bis spätestens 1. September. \*
 
 <sup>3</sup> Sie werden nur zugelassen, wenn mittels Überprüfung festgestellt wurde, dass die Bedingungen nach Einsicht in die Praktikumsbestätigungen im Sinne von Artikel 6 erfüllt sind und die folgende Gebühr gezahlt wurde: \*
 
@@ -356,6 +356,8 @@ CSW BO/Abl. 19/2002
 | 01.12.2021 | 01.01.2022 | Art. T3-1 | eingefügt | RO/AGS 2021-163 |
 | 21.12.2022 | 01.01.2023 | Art. 12 Abs. 1, a) | geändert | RO/AGS 2022-107 |
 | 21.12.2022 | 01.01.2023 | Art. 12 Abs. 1, b) | geändert | RO/AGS 2022-107 |
+| 20.11.2024 | 01.01.2026 | Art. 9 Abs. 2 | geändert | RO/AGS 2024-130 |
+| 20.11.2024 | 01.01.2026 | Art. 10 Abs. 2 | geändert | RO/AGS 2024-130 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -372,8 +374,10 @@ CSW BO/Abl. 19/2002
 | Art. 4 Abs. 1 | 04.12.2013 | 01.03.2014 | geändert | BO/Abl. 9/2014 |
 | Art. 4 Abs. 2 | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-163 |
 | Art. 9 Abs. 2 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-089 |
+| Art. 9 Abs. 2 | 20.11.2024 | 01.01.2026 | geändert | RO/AGS 2024-130 |
 | Art. 10 Abs. 1<sup>bis</sup> | 15.11.2006 | 01.01.2007 | eingefügt | BO/Abl. 47/2006 |
 | Art. 10 Abs. 2 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-089 |
+| Art. 10 Abs. 2 | 20.11.2024 | 01.01.2026 | geändert | RO/AGS 2024-130 |
 | Art. 10 Abs. 3 | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
 | Art. 10 Abs. 3 | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
 | Art. 10 Abs. 3 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-089 |

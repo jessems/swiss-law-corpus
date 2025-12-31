@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "fr"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/3143/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/3402/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>concernant la loi sur la profession d'avocat
 
 (RLPAv)
 
-du 20.02.2002 (état 01.01.2023)
+du 20.02.2002 (état 01.01.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -99,7 +99,7 @@ arrête:
 
 <sup>1</sup> Il y a deux sessions d'examen par année, l'une au printemps et l'autre en automne.
 
-<sup>2</sup> L'examen écrit est informatisé et a lieu dans les premières quinzaines de mai et de novembre. \*
+<sup>2</sup> L'examen écrit est informatisé et a lieu dans les premières quinzaines d'avril et d'octobre \*
 
 <sup>3</sup> La date des épreuves orales est fixée par la commission des examens; les candidats en sont avisés au moins une semaine à l'avance.
 
@@ -109,7 +109,7 @@ arrête:
 
 <sup>1<sup>bis</sup></sup> Est seul admis à l'examen le stagiaire titulaire d'une licence ou d'un master en droit délivrés par une université suisse, ou d'un diplôme équivalent au sens de l'article 7 alinéa 1 lettre a de la loi fédérale sur la libre circulation des avocats. \*
 
-<sup>2</sup> Les demandes d'inscription à l'examen sont adressées par écrit au département au plus tard le 15 mars pour la session de printemps et le 15 septembre pour la session d'automne. \*
+<sup>2</sup> Les demandes d'inscription à l'examen sont adressées par écrit au département au plus tard le 1<sup>er</sup> mars pour la session de printemps et le 1<sup>er</sup> septembre pour la session d'automne. \*
 
 <sup>3</sup> Elles ne sont admises que moyennant vérification que les conditions sont remplies sur le vu des attestations de stages de l'article 6 et versement de l'émolument suivant: \*
 
@@ -356,6 +356,8 @@ RCV BO/Abl. 19/2002
 | 01.12.2021 | 01.01.2022 | Art. T3-1 | introduit | RO/AGS 2021-163 |
 | 21.12.2022 | 01.01.2023 | Art. 12 al. 1, a) | modifié | RO/AGS 2022-107 |
 | 21.12.2022 | 01.01.2023 | Art. 12 al. 1, b) | modifié | RO/AGS 2022-107 |
+| 20.11.2024 | 01.01.2026 | Art. 9 al. 2 | modifié | RO/AGS 2024-130 |
+| 20.11.2024 | 01.01.2026 | Art. 10 al. 2 | modifié | RO/AGS 2024-130 |
 
 # Tableau des modifications par disposition
 
@@ -372,8 +374,10 @@ RCV BO/Abl. 19/2002
 | Art. 4 al. 1 | 04.12.2013 | 01.03.2014 | modifié | BO/Abl. 9/2014 |
 | Art. 4 al. 2 | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-163 |
 | Art. 9 al. 2 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-089 |
+| Art. 9 al. 2 | 20.11.2024 | 01.01.2026 | modifié | RO/AGS 2024-130 |
 | Art. 10 al. 1<sup>bis</sup> | 15.11.2006 | 01.01.2007 | introduit | BO/Abl. 47/2006 |
 | Art. 10 al. 2 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-089 |
+| Art. 10 al. 2 | 20.11.2024 | 01.01.2026 | modifié | RO/AGS 2024-130 |
 | Art. 10 al. 3 | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
 | Art. 10 al. 3 | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
 | Art. 10 al. 3 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-089 |
