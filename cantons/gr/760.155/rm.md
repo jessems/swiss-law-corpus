@@ -3,3825 +3,1504 @@ jurisdiction: "GR"
 number: "760.155"
 title: "Verordnung über den Fischereibetrieb"
 lang: "rm"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/245175/rm"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263482/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9930"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-760.155
+Ordinaziun davart il manaschi da pestga (prescripziuns da pestga, PP)
 
-Ordinaziun davart il manaschi da pestga (prescripziuns da
-pestga, PP)
-dals 10-12-2019 (versiun dals 01-01-2023)
+dals 10-12-2019 (versiun dals 01-01-2026)
 
-Sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) sco er sin l'art. 5, l'art. 12,
-l'art. 14, l'art. 15a, l'art. 29, l'art. 30 al. 1 ed ils art. 36 ss. da la lescha chantunala da
-pestga2)
+Sa basond sin l'art. 45 al. 1 da la constituziun chantunala[^1] sco er sin l'art. 5, l'art. 12, l'art. 14, l'art. 15a, l'art. 29, l'art. 30 al. 1 ed ils art. 36 ss. da la lescha chantunala da pestga[^2]
+
 relaschada da la regenza ils 10 da december 2019
 
-1. Disposiziuns generalas
-Art. 1
-Object
-1
-Questa ordinaziun regla l'ir a pestga en las auas da peschs publicas e privatas sin il
-territori dal chantun Grischun.
-2
-Las possessuras ed ils possessurs da dretgs da pestga privats èn autorisads da
-relaschar disposiziuns da la polizia da pestga pli severas en divergenza da questa
-ordinaziun.
-Art. 2
-Auas da peschs
-1
-Auas da peschs èn las auas publicas e privatas che figureschan e ch'èn numeradas
-en l'agiunta 1.
-2
-Ellas èn sutdivididas en auas currentas (numeraziun da trais cifras) ed en auas
-stagnantas (numeraziun da quatter cifras).
-Art. 3
-Spezias da peschs e da giombers protegidas
-1
-Las spezias da peschs nas, rambot, striola, anguilla, striola taliana e barbet sco er il
-giomber a pattas alvas ed il giomber nobel èn protegids en l'entir chantun.
-2
-La litschala è protegida en l'intschess da la Moesa (Moesa, Calancasca ed auas
-lateralas), en l'En sut S-chanf (408 fin 413) sco er en il Lai da Livign (4031).
-1)
-2)
+# 1. Disposiziuns generalas
 
-DG 110.100
-DG 760.100
+###### Art. 1 Object
 
-* tabellas da las modificaziuns a la fin dal relasch
+<sup>1</sup> Questa ordinaziun regla l'ir a pestga en las auas da peschs publicas e privatas sin il territori dal chantun Grischun.
 
-1
+<sup>2</sup> Las possessuras ed ils possessurs da dretgs da pestga privats èn autorisads da relaschar disposiziuns da la polizia da pestga pli severas en divergenza da questa ordinaziun.
 
-760.155
-Art. 4
+###### Art. 2 Auas da pestga \*
 
-Scumond da pestgar
-1. batschidas da tratga e da conservar
-1
-En batschidas da tratga e da conservar èsi scumandà d'ir a pestga.
-Art. 5
-2. agids da migraziun per peschs
-1
-En l'intschess d'agids da migraziun per peschs èsi scumandà d'ir a pestga. Ils
-secturs pertutgads ston vegnir designads.
-Art. 6
+<sup>1</sup> Auas da pestga èn las auas publicas e privatas che figureschan e ch'èn numeradas en l'agiunta 1. \*
 
-Autorisaziun d'ir a pestga
-1. documents
-1
-Autorisà d'ir a pestga è mo tgi che ha acquistà la patenta da pestga.
-2
-Cun ir a pestga è la pestgadra u il pestgader obligà d'avair cun sai la patenta da
-pestga, la statistica da pestga, in document persunal valaivel e, sche avant maun,
-l'attest davart las enconuschientschas da la materia e da preschentar quests
-documents, sin dumonda, als organs da surveglianza da pestga.
-Art. 7
-2. auas cun dretgs da pestga privats
-1
-En las suandantas auas cun dretgs da pestga privats na dastgi betg vegnir pestgà
-cun la patenta da pestga chantunala:
-a)
-Lag da Laus, vischnanca da Sumvitg (1010);
-b)
-Selvasee, vischnanca da Val S. Pieder (1017);
-c)
-Lag Grond, vischnanca da Laax (1018);
-d)
-Lag la Cresta, vischnancas da Flem e da Trin (1020);
-e)
-Turrasee (2006) e Surettaseen (2007 e 2008), vischnanca da Valragn;
-f)
-Igl Lai (Heidsee), vischnanca da Vaz (2056 e 2057);
-g)
-Leg da Canova, vischnanca da Tumleastga (2060);
-h)
-auas dal bain Crap Alv, vischnanca da Bravuogn Filisur (241 e 2063 fin
-2065);
-i)
-Sägebach da las funtaunas fin e cun il Sägeweiher tar il chastè dad Ortenstein,
-vischnanca da Tumleastga (296);
-j)
-Ober- ed Untersee inclusiv Mittelbach (3002 e 3003) e Rothornweiher tar la
-chasa "Rothornblick", vischnanca dad Arosa;
-k)
-Renggliweiher (implant da glera Vaz sut), vischnanca da Vaz sut (3012);
-l)
-lajets "Im Bad" e "Cholplatz", vischnanca da Claustra (393);
-m) Lej Nair e Lej Pitschen, vischnanca da Puntraschigna (4020 e 4021);
-n)
-Lai Nair e Lai da Tarasp, vischnanca da Scuol (4036 e 4037);
-o)
-Lai da Rims, vischnanca da Val Müstair (5001).
-2
-En tut las ulteriuras auas cun dretgs da pestga privats han las possessuras ed ils
-possessurs d'ina patenta da pestga chantunala la permissiun d'ir a pestga a la riva.
+<sup>2</sup> Ellas èn sutdivididas en auas currentas (numeraziun da trais cifras) ed en auas stagnantas (numeraziun da quatter cifras).
 
-2
+###### Art. 3 Spezias da peschs e da giombers protegidas
 
-760.155
-Art. 8
-Entrar guatond en las auas per ir a pestga
-1
-Da princip èsi permess d'entrar guatond en las auas per ir a pestga a partir dal 1. da
-zercladur fin la fin da la stagiun da pestga.
-2
-En l'En sur S-chanf sin ils trajects 401 fin 407 (incl. Lej da Gravatscha) sco er en il
-Rain alpin sin il traject 305 vala in scumond general d'entrar guatond en las auas.
-3
-Las persunas autorisadas d'ir a pestga dastgan adina entrar guatond en il letg dal
-flum per al traversar u per distatgar crutschs restads pendids. Ma en quest connex na
-dastgan ins betg pestgar.
-Art. 9
-Pestga d'exercizi
-1
-L'ir a pestga d'exercizi (er senza crutsch) è scumandà en tut las auas senza patenta
-da pestga ed ordaifer la stagiun da pestga.
-2
-L'uffizi da chatscha e pestga po conceder permissiuns excepziunalas per intents da
-scolaziun e per la lavur da publicitad.
-Art. 10
-Dretg da pestgar sut surveglianza
-1
-Il dretg da pestgar sut surveglianza autorisescha maximalmain dus giuvenils fin 13
-onns d'ir a pestga sut la surveglianza d'ina possessura maiorenna u d'in possessur
-maioren da la patenta, che dispona da l'attest davart las enconuschientschas da la
-materia. Decisiv per definir la vegliadetgna da la persuna che pestga sut surveglianza
-è l'onn chalendar.
-2
-Cun ir a pestgar sut surveglianza dastgan vegnir duvrads maximalmain dus utensils
-da pestga a medem temp.
-3
-Ils peschs pigliads da la persuna che pestga sut surveglianza ston vegnir inscrits en
-la statistica da pestga da la persuna da surveglianza e vegnan mess a quint ad in
-eventual contingent dal di u da la stagiun.
+<sup>1</sup> Las spezias da peschs nas, rambot, striola, anguilla, striola taliana e barbet sco er il giomber a pattas alvas ed il giomber nobel èn protegids en l'entir chantun.
 
-2. Durada da la stagiun da pestga
-Art. 11
+<sup>2</sup> La litschala è protegida en l'intschess da la Moesa (Moesa, Calancasca ed auas lateralas) sco er en l'En sut S-chanf (408 fin 413). \*
 
-Temps da pestga annuals
-1. princip
-1
-La stagiun da pestga cumenza il 1. da matg e dura en auas currentas fin e cun ils
-15 da settember, en auas stagnantas fin e cun ils 31 d'october.
-Art. 12
-2. excepziuns
-1
-En singulas auas valan – areguard il cumenzament e la fin da la stagiun da pestga –
-temps da pestga annuals che divergeschan da l'artitgel 11 tenor l'agiunta 2.
+###### Art. 4 Scumond da pestgar 1. batschidas da tratga e da conservar
 
-3
+<sup>1</sup> En batschidas da tratga e da conservar èsi scumandà d'ir a pestga.
 
-760.155
-3. Ir a pestga
-3.1. TERRITORIS DA SCHANETG E TEMPS DA SCHANETG
-Art. 13
-Territoris da schanetg
-1
-En ils territoris da schanetg tenor l'agiunta 3 n'èsi betg permess d'ir a pestga ed igl è
-permess mo en cas excepziunals da pigliar peschs d'estga e macrofauna d'aua.
-Art. 14
+###### Art. 5 2. agids da migraziun per peschs
 
-Temps da schanetg
-1. temp da schanetg da la litschala
-1
-Il temp da schanetg da la litschala dura en il Rain alpin (301 fin 305) fin e cun ils
-30 d'avrigl ed en il rest dal chantun fin e cun ils 31 da matg.
-Art. 15
-2. temp da schanetg da la litgiva da lai e d'aual
-1
-Per litgivas da lai e d'aual pli grondas che 50 centimeters vala en il Rain alpin (301
-fin 305), en il Rain anteriur (104 fin 108), en il Rain posteriur (207 fin 209) ed en la
-Landquart sut la Chlus (336) in temp da schanetg a partir dals 15 da fanadur, en la
-Moesa ed en la Traversagna (843) vala il temp da schanetg a partir dal 1. da
-settember.
-Art. 16
-3. scumond da pestgar durant la notg
-1
-Da las 23.00 fin las 05.00 èsi scumandà d'ir a pestga sco er da pigliar peschs d'estga
-e macrofauna d'aua.
-Art. 17
-4. auas sin stabiliments da golf
-1
-Da las 08.00 fin las 20.00 èsi scumandà d'ir a pestga en auas sin stabiliments da
-golf. Exceptà da quai è il pigliar peschs d'estga e macrofauna d'aua.
+<sup>1</sup> En l'intschess d'agids da migraziun per peschs èsi scumandà d'ir a pestga. Ils secturs pertutgads ston vegnir designads.
 
-3.2. MESIRAS DALS PESCHS
-Art. 18
-Princip, definir las mesiras dals peschs
-1
-Ils peschs ordaifer las mesiras dals peschs tenor l'artitgel 19 e tenor l'artitgel 20
-ston vegnir schanegiads.
-2
-Per definir las mesiras dals peschs ston ils peschs vegnir mesirads da sisum il gnif
-fin als pizs da la nudaglia davos stendida en moda natirala.
-Art. 19
-Litgivas d'aual e da lai
-1
-Las mesiras per litgivas d'aual e da lai en auas currentas ed en lais vegnan fixadas
-en moda specifica per l'aua respectiva. Ellas figureschan en l'agiunta 1 cifra II.
-4
+###### Art. 6 Autorisaziun d'ir a pestga 1. documents
 
-760.155
-2
+<sup>1</sup> Autorisà d'ir a pestga è mo tgi che ha acquistà la patenta da pestga.
 
-Igl è generalmain permess da pigliar litgivas d'aual e da lai cun ina grondezza
-minimala da 50 centimeters cun resalva da la regulaziun pertutgant il temp da
-schanetg tenor l'artitgel 15.
-Art. 20
-Ulteriuras spezias da peschs
-1
-Pe las ulteriuras spezias da peschs che dastgan vegnir pigliadas valan las mesiras
-dals peschs tenor l'agiunta 1 cifra III.
+<sup>2</sup> Cun ir a pestga è la pestgadra u il pestgader obligà d'avair cun sai la patenta da pestga, la statistica da pestga, in document persunal valaivel e, sche avant maun, l'attest davart las enconuschientschas da la materia e da preschentar quests documents, sin dumonda, als organs da surveglianza da pestga.
 
-3.3. DUMBER DA PESCHS CHE DASTGAN VEGNIR PIGLIADS
-Art. 21
+###### Art. 7 2. auas cun dretgs da pestga privats
 
-Salmonids
-1. noziun
-1
-Sco salmonids en il senn da questa ordinaziun valan litgivas d'aual e da lai (tut las
-expressiuns geneticas), salmelins da lai, salmelins d'aual, salmelins canadais
-(namaycush), litgivas giaglias e litschalas.
-Art. 22
+<sup>1</sup> En las suandantas auas cun dretgs da pestga privats na dastgi betg vegnir pestgà cun la patenta da pestga chantunala:
 
-2. auas cun restricziun dal dumber da peschs che dastgan vegnir
-pigliads
-1
-Il dumber da peschs che dastgan vegnir pigliads per di è limità a 4 salmonids per
-auas currentas ed a 6 salmonids per auas stagnantas. *
-2
-Tut en tut na dastgan betg vegnir pigliads pli che 6 salmonids durant il medem di. *
-3
-…*
-4
-Dal dumber da peschs che dastgan vegnir pigliads per di dastgan maximalmain 2
-peschs en auas currentas esser litschalas.
-5
-Per salmonids vala en auas currentas, independentamain dal dumber da patentas da
-pestga retratgas, ina limita da 60 peschs che mintga pestgadra u pestgader dastga
-pigliar per stagiun.
-Art. 23
+- a) Lag da Laus, vischnanca da Sumvitg (1010);
+- b) Selvasee, vischnanca da Val S. Pieder (1017);
+- c) Lag Grond, vischnanca da Laax (1018);
+- d) Lag la Cresta, vischnancas da Flem e da Trin (1020);
+- e) Turrasee (2006) e Surettaseen (2007 e 2008), vischnanca da Valragn;
+- f) Igl Lai (Heidsee), vischnanca da Vaz (2056 e 2057);
+- g) Leg da Canova, vischnanca da Tumleastga (2060);
+- h) auas dal bain Crap Alv, vischnanca da Bravuogn Filisur (241 e 2063 fin 2065);
+- i) Sägebach da las funtaunas fin e cun il Sägeweiher tar il chastè dad Ortenstein, vischnanca da Tumleastga (296);
+- j) Ober- ed Untersee inclusiv Mittelbach (3002 e 3003) e Rothornweiher tar la chasa "Rothornblick", vischnanca dad Arosa;
+- k) Renggliweiher (implant da glera Vaz sut), vischnanca da Vaz sut (3012);
+- l) lajets "Im Bad" e "Cholplatz", vischnanca da Claustra (393);
+- m) Lej Nair e Lej Pitschen, vischnanca da Puntraschigna (4020 e 4021);
+- n) Lai Nair e Lai da Tarasp, vischnanca da Scuol (4036 e 4037);
+- o) Lai da Rims, vischnanca da Val Müstair (5001).
 
-3. auas senza restricziun dal dumber da peschs che dastgan vegnir
-pigliads
-1
-Per ils salmonids che figureschan qua sutvart na valan en las suandantas auas
-naginas restricziuns dal dumber da peschs che dastgan vegnir pigliads:
-a)
-litgiva d'aual e da lai: Lag da Runcahez (1023), Darbola (8005), Roggiasca
-(8009);
-b)
-salmelin da lai: Lai da Tuma (1001), Lai Blau (1008), Blausee (1012), Flüesee
-sura (2012), Foppasee (2013), Lai da Ravais-ch suot (2033);
-c)
-salmelin canadais (namaycush): Lai dil Hirli (2024), Lai Negr sura e sut (2031
-e 2032), Lej da Segl (4001), Lej da Silvaplauna (4002), Lej da Champfér
-(4003), Lej da San Murezzan (4004);
-d)
-salmelin d'aual: tut ils lais.
+<sup>2</sup> En tut las ulteriuras auas cun dretgs da pestga privats han las possessuras ed ils possessurs d'ina patenta da pestga chantunala la permissiun d'ir a pestga a la riva.
 
-5
+###### Art. 8 Entrar guatond en las auas per ir a pestga
 
-760.155
-2
+<sup>1</sup> Da princip èsi permess d'entrar guatond en las auas per ir a pestga a partir dal 1. da zercladur fin la fin da la stagiun da pestga.
 
-Salmonids che vegnan pigliads en auas senza restricziun dal dumber da peschs che
-dastgan vegnir pigliads, na quintan betg tar il contingent dal di e da la stagiun.
-Art. 24
-Autras spezias da peschs
-1
-Per tut las spezias da peschs ch'èn dadas libras per pigliar, ma che na figureschan
-betg en l'artitgel 21, na vala nagina restricziun dal dumber da peschs che dastgan
-vegnir pigliads.
+<sup>2</sup> En l'En sin ils trajects 401 fin 412 (incl. Lej da Gravatscha ed excl. traject 412F) vala in scumond general d'entrar guatond en las auas. \*
 
-3.4. UTENSILS DA PESTGA E METODAS DA PESTGAR
-Art. 25
-Utensils da pestga permess
-1
-Ils peschs dastgan vegnir pigliads mo cun utensils da pestga.
-Art. 26
-Duvrar utensils da pestga
-1
-La pestgadra u il pestgader dastga duvrar a medem temp mo in utensil da pestga.
-2
-Utensils da pestga cun cordas che pendan en l'aua u utensils da pestga montads
-ston vegnir survegliads permanentamain.
-3
-Per proteger la populaziun da litschalas èsi scumandà d'engrevgiar la corda da
-pestgar sco er da plazzar flottaders sut l'estga en l'En tranter San Murezzan e S-chanf
-(405 fin 407) sco er en las auas lateralas correspundentas (incl. Lej da Gravatscha e
-Lej da Sax).
-Art. 27
-Duvrar pertgas
-1
-En auas èsi scumandà d'avair cun sai pertgas cun cuntracrutschs u da duvrar talas
-per ir a pestga.
-2
-Vi d'ina corda u vi d'ina estga na dastgan betg vegnir plazzads crutschs cun pli che
-trais pizs.
-Art. 28
-Pestga cun bartga
-1
-Igl è scumandà d'ir a pestga cun bartga (incl. belly-boats).
-2
-Da quest scumond èn exceptads ils suandants lais cun dretg chantunal da pestga:
-a)
-lai da fermada Sufers (2009);
-b)
-Laghetto Moesola, San Bernardin (8001);
-c)
-Lago Isola, San Bernardin (8002);
-d)
-Lagh Doss, San Bernardin (8003);
-e)
-Lagh de Cama (8007).
-3
-Da quest scumond èn medemamain exceptads ils suandants lais cun dretgs privats
-da pestga cun bartga:
-a)
-Davosersee (3020);
-b)
-Lej da Segl (4001);
-6
+<sup>3</sup> Las persunas autorisadas d'ir a pestga dastgan adina entrar guatond en il letg dal flum per al traversar u per distatgar crutschs restads pendids. Ma en quest connex na dastgan ins betg pestgar.
 
-760.155
-c)
-Lej da Silvaplauna (4002);
-d)
-Lej da Champfèr (4003);
-e)
-Lej da San Murezzan (4004);
-f)
-Lago di Poschiavo (6011).
-4
-Ils reglaments davart il diever da bartgas sin ils lais che figureschan en l'alinea 2 ed
-en l'alinea 3 ston vegnir observads.
-Art. 29
-Pestga cun mustgas
-1
-Sin il traject da l'En sur la sbuccada da la Brancla fin a Punt da la Resgia (traject
-parzial da 412F) èsi mo permess d'ir a pestga cun mustgas (agiunta 3 lit. D cifra 10).
-Las tavlas da marcaziun ston vegnir observadas. *
-2
-La pestga cun mustgas è permessa mo cun ina pertga a mustga, cun ina rolla
-correspundenta e cun ina corda a mustga. Duvradas dastgan vegnir mo mustgas
-artifizialas. I n'è betg permess d'engrevgiar la corda da pestgar. *
-Art. 30
-Metodas da pestgar betg permessas
-1
-Per pigliar peschs èsi scumandà:
-a)
-da duvrar materias narcoticas, explosivas u sumegliantamain nuschaivlas sco
-er current electric;
-b)
-d'inducir en las auas substanzas chemicas carmalantas, cun excepziun d'estgas
-ch'èn vegnidas tractadas cun substanzas odurusas;
-c)
-d'engrevgiar u d'impussibilitar il passadi dals peschs cun montar giatters u en
-autra moda;
-d)
-da rumper si la cuverta da glatsch cun pitgar, chavar foras u autramain.
-2
-Igl è scumandà da pigliar peschs cun l'intenziun da puspè als laschar liber.
+###### Art. 9 Pestga d'exercizi
 
-3.5. TRACTAR PESCHS PIGLIADS
-Art. 31
-Princips
-1
-Ils peschs na dastgan betg vegnir blessads u stressads inutilmain, cura ch'els
-vegnan pigliads.
-2
-Ils peschs che dastgan vegnir pigliads ston vegnir prendids a la riva cun mauns
-bletschs, sturnids cun in pitg sin il chau, silsuenter mazzads cun in tagl da las
-brantschas u sbuttatschads e pir lura fatgs libers da la pertga.
-3
-Ils peschs pigliads betg permess ston vegnir prendids a la riva cun mauns bletschs
-e, sch'els èn abels da viver, vegnir mess immediatamain enavos en l'aua. Ils peschs
-che han traguttì il crutsch memia fitg, ston vegnir mess enavos en l'aua cun tagliar
-giu la cavaletta. *
-4
-Ils peschs tenor l'alinea 3 che vegnan giuditgads da la pestgadra u dal pestgader sco
-betg pli abels da viver, ston vegnir mazzads immediatamain e mess enavos en
-l'aua. *
-7
+<sup>1</sup> L'ir a pestga d'exercizi (er senza crutsch) è scumandà en tut las auas senza patenta da pestga ed ordaifer la stagiun da pestga.
 
-760.155
-Art. 32
-Conservaziun
-1
-Mo a possessuras e possessurs d'in attest davart las enconuschientschas da la
-materia èsi permess da conservar durant in curt temp peschs vivs pigliads (incl.
-peschs d'estga) en trintgettas, en raits da tegnair en salv peschs vivs ed en recipients
-da conservaziun sumegliants. Cun midar ora regularmain l'aua èsi da procurar che la
-qualitad da l'aua correspundia a quella da l'aua da provegnientscha. *
-2
-Cun midar ora l'aua na dastgan ils peschs ch'èn gia conservads, betg puspè vegnir
-mess enavos en l'aua.
-3
-Cura che la pestgadra u il pestgader banduna l'aua, ston ils peschs conservads – cun
-excepziun da la frilla – vegnir narcotisads e mazzads confurm a la protecziun dals
-animals. *
+<sup>2</sup> L'uffizi da chatscha e pestga po conceder permissiuns excepziunalas per intents da scolaziun e per la lavur da publicitad.
 
-3.6. DUVRAR E PIGLIAR ESTGAS NATIRALAS
-Art. 33
-Peschs d'estga
-1
-Sco peschs d'estga dastgan vegnir duvradas mo frillas mortas.
-Art. 34
-Pigliar peschs d'estga e macrofauna d'aua
-1
-Las possessuras ed ils possessurs d'ina patenta da pestga sco er d'in attest davart las
-enconuschientschas da la materia dastgan pigliar peschs d'estga e macrofauna d'aua
-dals 24 da schaner fin ils 31 d'october mo per l'agen diever. *
-2
-Per pigliar peschs d'estga ston vegnir duvradas nassas u buttiglias da peschs
-d'estga, sco ch'ellas pon vegnir cumpradas sin la fiera. Questas nassas u questas
-buttiglias da peschs d'estga ston esser munidas cun il num da la proprietaria u dal
-proprietari.
-3
-La pestgadra u il pestgader dastga duvrar a medem temp mo in utensil da pestga
-(nassa u buttiglia da peschs d'estga).
-4
-Ils peschs d'estga pigliads dastgan vegnir mess enavos mo en l'aua da
-provegnientscha. *
-Art. 35
-Auzar nassas e buttiglias da peschs d'estga
-1
-Nassas e buttiglias da peschs d'estga dastgan vegnir auzadas mo da las proprietarias
-u dals proprietaris e dals organs da surveglianza da pestga. Igl è scumandà d'auzar
-nunautorisadamain u da donnegiar tals urdains.
-Art. 36
-Lajets d'amfibis
-1
-Igl è scumandà da repopular e da pigliar peschs d'estga en tut ils lajets d'amfibis
-designads correspundentamain.
+###### Art. 10 Dretg da pestgar sut surveglianza
 
-8
+<sup>1</sup> Il dretg da pestgar sut surveglianza autorisescha maximalmain dus giuvenils fin 13 onns d'ir a pestga sut la surveglianza d'ina possessura maiorenna u d'in possessur maioren da la patenta, che dispona da l'attest davart las enconuschientschas da la materia. Decisiv per definir la vegliadetgna da la persuna che pestga sut surveglianza è l'onn chalendar.
 
-760.155
-Art. 37
-Scumond d'estgas natiralas
-1
-En las suandantas auas èsi scumandà da duvrar estgas natiralas: lai artifizial Oldis
-(3008), Caluoriweiher (3010), Doggilochsee (3019), Plävigginsee (3025).
-2
-En il Doggilochsee (3019) ed en il Plävigginsee (3025) dastgan plinavant vegnir
-duvrads sco estgas mo mustgas artifizialas, sco mustgas sitgas e mustgas bletschas,
-nimfas, streamers e chaussas sumegliantas. *
+<sup>2</sup> Cun ir a pestgar sut surveglianza dastgan vegnir duvrads maximalmain dus utensils da pestga a medem temp.
 
-4. Statistica da pestga
-Art. 38
-Obligaziun da far la statistica, moda d'endataziun
-1
-Cun ir a pestga èn las possessuras ed ils possessurs d'ina patenta da pestga obligads
-da far ina statistica da pestga.
-2
-La statistica da pestga sto vegnir fatga da princip sin via electronica cun la "app da
-pestga" dal Grischun. Cur ch'i vegn cumprada la patenta, po vegnir dumandà in
-cudeschet da statistica u ina carta da statistica per far la statistica da pestga a maun.
-La moda d'endataziun tschernida vala durant l'entira stagiun da pestga.
-Art. 39
-Far la statistica da pestga
-1
-Avant il cumenzament da la pestga ston vegnir inscrittas en la statistica da pestga
-la data, l'aua cun il numer respectiv ed eventualmain indicaziuns davart la pestga cun
-bartga.
-2
-Mintga pesch piglià sto vegnir endatà en la statistica da pestga. Peschs permess
-ston vegnir endatads en la statistica da pestga immediatamain suenter la pestga,
-peschs betg permess il pli tard avant avair bandunà l'aua. Las endataziuns ston esser
-cumplettas e senza sbagls. *
-3
-Sche la statistica da pestga vegn fatga sin via electronica, ston vegnir observads ils
-pass d'endataziun prescrits. Cun arcunar las indicaziuns fatgas conferma la pestgadra
-u il pestgader lur correctadad.
-4
-Sche la statistica da pestga vegn fatga a maun, ston las endataziuns vegnir inscrittas
-cun culli sin la carta da statistica uffiziala (patentas d'in di) respectivamain en il
-cudeschet da statistica uffizial (tut las autras spezias da patenta).
-5
-Avant che restituir la carta da statistica respectivamain il cudeschet da statistica sto
-la pestgadra u il pestgader confermar cun sia suttascripziun che sias indicaziuns èn
-correctas.
-6
-Las instrucziuns per far la statistica da pestga sin via electronica respectivamain a
-maun èn publitgadas sin la pagina d'internet da l'uffizi da chatscha e pestga3).
+<sup>3</sup> Ils peschs pigliads da la persuna che pestga sut surveglianza ston vegnir inscrits en la statistica da pestga da la persuna da surveglianza e vegnan mess a quint ad in eventual contingent dal di u da la stagiun.
 
-3)
+# 2. Durada da la stagiun da pestga
 
-http://www.ajf.gr.ch
+###### Art. 11 Temps da pestga annuals 1. princip
 
-9
+<sup>1</sup> La stagiun da pestga cumenza il 1. da matg e dura en auas currentas fin e cun ils 15 da settember, en auas stagnantas fin e cun ils 31 d'october.
 
-760.155
-Art. 40
-Restituziun da la statistica da pestga
-1
-Entaifer 7 dis suenter la cumplenida da l'ultim di da pestga sto la carta da statistica
-retratga vegnir tramessa per posta A Plus a quel post d'emissiun da patentas, nua che
-la patenta da pestga è vegnida retratga.
-2
-Fin il pli tard ils 15 da november (data dal bul postal) sto il cudeschet da statistica
-retratg vegnir tramess per posta A Plus a quel post d'emissiun da patentas, nua che la
-patenta da pestga è vegnida retratga.
-3
-La carta da statistica respectivamain il cudeschet da statistica sto vegnir consegnà
-er lura, sch'i n'èn vegnids pigliads nagins peschs u sch'i n'è insumma betg vegnì
-pestgà.
+###### Art. 12 2. excepziuns
 
-5. Permissiuns excepziunalas e disposiziuns spezialas
-Art. 41
-Excepziuns en il cas singul
-1
-En cas da derschentadas e svidadas planisadas d'implants d'accumulaziun, en cas
-d'autras intervenziuns tecnicas pli grondas en las auas u en cas da regulaziuns da la
-populaziun cun cleras intenziuns e da durada limitada en l'interess da la pestga e dal
-mantegniment da la diversitad da las spezias po il Departament d'infrastructura,
-energia e mobilitad concluder excepziuns per las auas respectivas areguard ils
-utensils da pestga, las metodas da pestgar, ils temps da pestga, las mesiras dals
-peschs ed ils dumbers da peschs che dastgan vegnir pigliads.
-2
-Las regulaziuns correspundentas ston vegnir publitgadas en il fegl uffizial
-chantunal.
-Art. 42
-Dretgs da pestga privats
-1
-Sche las possessuras ed ils possessurs da dretgs da pestga privats han relaschà
-disposiziuns da la polizia da pestga pli severas tenor l'artitgel 1 alinea 2, ston quellas
-vegnir tramessas a l'uffizi da chatscha e pestga per laschar prender
-enconuschientscha. En quests cas sa restrenscha la controlla da la surveglianza
-chantunala da pestga a l'observanza da las disposiziuns da questa ordinaziun.
+<sup>1</sup> En singulas auas valan – areguard il cumenzament e la fin da la stagiun da pestga – temps da pestga annuals che divergeschan da l'artitgel 11 tenor l'agiunta 2.
 
-6. Disposiziuns finalas
-Art. 43
-Disposiziuns penalas
-1
-Cuntravenziuns cunter disposiziuns da questa ordinaziun vegnan chastiadas tenor
-ils artitgels 36 ss. da la lescha chantunala da pestga4).
+# 3. Ir a pestga
 
-4)
+## 3.1. TERRITORIS DA SCHANETG E TEMPS DA SCHANETG
 
-10
+###### Art. 13 Territoris da schanetg
 
-DG 760.100
+<sup>1</sup> En ils territoris da schanetg tenor l'agiunta 3 n'èsi betg permess d'ir a pestga ed igl è permess mo en cas excepziunals da pigliar peschs d'estga e macrofauna d'aua.
 
-760.155
-2
+###### Art. 14 Temps da schanetg 1. temp da schanetg da la litschala
 
-Surpassaments vegnan chastiads cun multas disciplinaras tenor l'agiunta 4. La
-procedura sa drizza tenor las disposiziuns decisivas da l'ordinaziun per incassar
-multas disciplinaras tar surpassaments dal dretg da pestga5).
+<sup>1</sup> Il temp da schanetg da la litschala dura en il Rain Alpin (301 fin 305) fin e cun ils 30 d'avrigl ed en las ulteriuras auas currentas dal chantun fin e cun ils 14 da zercladur. \*
 
-5)
+###### Art. 15 2. temp da schanetg da la litgiva da lai e d'aual
 
-DG 760.160
+<sup>1</sup> Per litgivas da lai e d'aual da 50 centimeters e dapli vala en il Rain Alpin (301 fin 305), en il Rain Anteriur (104 fin 108), en il Rain Posteriur (207 fin 209), en la Landquart sut la Chlus (336), en la Moesa (804 fin 806) ed en la Traversagna (843) in temp da schanetg a partir dals 15 da fanadur. \*
 
-11
+###### Art. 16 3. scumond da pestgar durant la notg
 
-760.155
+<sup>1</sup> Da las 23.00 fin las 05.00 èsi scumandà d'ir a pestga sco er da pigliar peschs d'estga e macrofauna d'aua.
+
+###### Art. 17 4. auas sin stabiliments da golf
+
+<sup>1</sup> Da las 08.00 fin las 20.00 èsi scumandà d'ir a pestga en auas sin stabiliments da golf. Exceptà da quai è il pigliar peschs d'estga e macrofauna d'aua.
+
+## 3.2. MESIRAS DALS PESCHS
+
+###### Art. 18 Princip, definir las mesiras dals peschs
+
+<sup>1</sup> Ils peschs ordaifer las mesiras dals peschs tenor l'artitgel 19 e tenor l'artitgel 20 ston vegnir schanegiads.
+
+<sup>2</sup> Per definir las mesiras dals peschs ston ils peschs vegnir mesirads da sisum il gnif fin als pizs da la nudaglia davos stendida en moda natirala.
+
+###### Art. 19 Litgivas d'aual e da lai
+
+<sup>1</sup> Las mesiras per litgivas d'aual e da lai en auas currentas ed en lais vegnan fixadas en moda specifica per l'aua respectiva. Ellas figureschan en l'agiunta 1 cifra II.
+
+<sup>2</sup> Igl è generalmain permess da pigliar litgivas d'aual e da lai cun ina grondezza minimala da 50 centimeters cun resalva da la regulaziun pertutgant il temp da schanetg tenor l'artitgel 15.
+
+###### Art. 20 Ulteriuras spezias da peschs
+
+<sup>1</sup> Pe las ulteriuras spezias da peschs che dastgan vegnir pigliadas valan las mesiras dals peschs tenor l'agiunta 1 cifra III.
+
+## 3.3. DUMBER DA PESCHS CHE DASTGAN VEGNIR PIGLIADS
+
+###### Art. 21 Salmonids 1. noziun
+
+<sup>1</sup> Sco salmonids en il senn da questa ordinaziun valan litgivas d'aual e da lai (tut las expressiuns geneticas), salmelins da lai, salmelins d'aual, salmelins canadais (namaycush), litgivas giaglias e litschalas.
+
+###### Art. 22 2. auas cun restricziun dal dumber da peschs che dastgan vegnir pigliads
+
+<sup>1</sup> Il dumber da peschs che dastgan vegnir pigliads per di è limità a 4 salmonids per auas currentas ed a 6 salmonids per auas stagnantas. \*
+
+<sup>2</sup> Tut en tut na dastgan betg vegnir pigliads pli che 6 salmonids durant il medem di. \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> Per il Lai da Livigno (4031) vala ina limita da 10 salmonids che dastgan vegnir pigliads per di. Dal dumber da peschs che dastgan vegnir pigliads per di dastgan maximalmain 2 peschs esser litschalas. \*
+
+<sup>5</sup> Per la Moesa (804) sin il traject tranter Pont del Sass e Pont Poént vala ina limita da 2 salmonids che dastgan vegnir pigliads per di. \*
+
+<sup>6</sup> Dal dumber da peschs che dastgan vegnir pigliads per di dastgan maximalmain 2 peschs en auas currentas esser litschalas. \*
+
+<sup>7</sup> Per auas currentas vala ina limita da 60 salmonids che dastgan vegnir pigliads per stagiun; da quest dumber dastgan maximalmain 10 peschs esser litschalas. \*
+
+<sup>8</sup> Las limitas dal dumber da peschs che dastgan vegnir pigliads valan adina per pestgadra u pestgader e betg per patenta. \*
+
+###### Art. 23 3. auas senza restricziun dal dumber da peschs che dastgan vegnir pigliads
+
+<sup>1</sup> Per ils salmonids che figureschan qua sutvart na valan en las suandantas auas naginas restricziuns dal dumber da peschs che dastgan vegnir pigliads:
+
+- a) litgiva d'aual e da lai: Lag da Runcahez (1023), Darbola (8005), Roggiasca (8009);
+- b) salmelin da lai: Lai da Tuma (1001), Lai Blau (1008), Blausee (1012), Flüesee sura (2012), Foppasee (2013), Lai da Ravais-ch suot (2033);
+- c) salmelin canadais (namaycush): Lai dil Hirli (2024), Lai Negr sura e sut (2031 e 2032), Lej da Segl (4001), Lej da Silvaplauna (4002), Lej da Champfér (4003), Lej da San Murezzan (4004);
+- d) \* salmelin d'aual: tut ils lais;
+- e) \* litgiva giaglia: Moesa sin ils trajects 805 ed 806.
+
+<sup>2</sup> Salmonids che vegnan pigliads en auas senza restricziun dal dumber da peschs che dastgan vegnir pigliads, na quintan betg tar il contingent dal di e da la stagiun.
+
+###### Art. 24 Autras spezias da peschs
+
+<sup>1</sup> Per tut las spezias da peschs ch'èn dadas libras per pigliar, ma che na figureschan betg en l'artitgel 21, na vala nagina restricziun dal dumber da peschs che dastgan vegnir pigliads.
+
+## 3.4. UTENSILS DA PESTGA E METODAS DA PESTGAR
+
+###### Art. 25 Utensils da pestga permess
+
+<sup>1</sup> Ils peschs dastgan vegnir pigliads mo cun utensils da pestga.
+
+###### Art. 26 Duvrar utensils da pestga
+
+<sup>1</sup> La pestgadra u il pestgader dastga duvrar a medem temp mo in utensil da pestga.
+
+<sup>2</sup> Utensils da pestga cun cordas che pendan en l'aua u utensils da pestga montads ston vegnir survegliads permanentamain.
+
+<sup>3</sup> Per proteger la populaziun da litschalas èsi scumandà d'engrevgiar la corda da pestgar sco er da plazzar flottaders sut l'estga en l'En tranter San Murezzan e S-chanf (405 fin 407) sco er en las auas lateralas correspundentas (incl. Lej da Gravatscha e Lej da Sax).
+
+###### Art. 27 Duvrar pertgas
+
+<sup>1</sup> En auas èsi scumandà d'avair cun sai pertgas cun cuntracrutschs u da duvrar talas per ir a pestga.
+
+<sup>2</sup> Vi d'ina corda u vi d'ina estga na dastgan betg vegnir plazzads crutschs cun pli che trais pizs.
+
+<sup>3</sup> Sin il traject da la Moesa (804) tranter Pont del Sass e Pont Poént dastgan vegnir duvrads mo crutschs simpels. \*
+
+###### Art. 28 Pestga cun bartga
+
+<sup>1</sup> Igl è scumandà d'ir a pestga cun bartga (incl. belly-boats).
+
+<sup>2</sup> Da quest scumond èn exceptads ils suandants lais cun dretg chantunal da pestga:
+
+- a) lai da fermada Sufers (2009);
+- b) Laghetto Moesola, San Bernardin (8001);
+- c) Lago Isola, San Bernardin (8002);
+- d) Lagh Doss, San Bernardin (8003);
+- e) Lagh de Cama (8007).
+
+<sup>3</sup> Da quest scumond èn medemamain exceptads ils suandants lais cun dretgs privats da pestga cun bartga:
+
+- a) Davosersee (3020);
+- b) Lej da Segl (4001);
+- c) Lej da Silvaplauna (4002);
+- d) Lej da Champfèr (4003);
+- e) Lej da San Murezzan (4004);
+- f) Lago di Poschiavo (6011).
+
+<sup>4</sup> Ils reglaments davart il diever da bartgas sin ils lais che figureschan en l'alinea 2 ed en l'alinea 3 ston vegnir observads.
+
+###### Art. 29 Pestga cun mustgas
+
+<sup>1</sup> Sin il traject da l'En sur la sbuccada da la Brancla fin a Punt da la Resgia (traject parzial da 412F) èsi mo permess d'ir a pestga cun mustgas (agiunta 3 lit. D cifra 10). Las tavlas da marcaziun ston vegnir observadas. \*
+
+<sup>2</sup> La pestga cun mustgas è permessa mo cun ina pertga a mustga, cun ina rolla correspundenta e cun ina corda a mustga. Duvradas dastgan vegnir mo mustgas artifizialas. I n'è betg permess d'engrevgiar la corda da pestgar. \*
+
+###### Art. 30 Metodas da pestgar betg permessas
+
+<sup>1</sup> Per pigliar peschs èsi scumandà:
+
+- a) da duvrar materias narcoticas, explosivas u sumegliantamain nuschaivlas sco er current electric;
+- b) d'inducir en las auas substanzas chemicas carmalantas, cun excepziun d'estgas ch'èn vegnidas tractadas cun substanzas odurusas;
+- c) d'engrevgiar u d'impussibilitar il passadi dals peschs cun montar giatters u en autra moda;
+- d) da rumper si la cuverta da glatsch cun pitgar, chavar foras u autramain.
+
+<sup>2</sup> Igl è scumandà da pigliar peschs cun l'intenziun da puspè als laschar liber.
+
+## 3.5. TRACTAR PESCHS PIGLIADS
+
+###### Art. 31 Princips
+
+<sup>1</sup> Ils peschs na dastgan betg vegnir blessads u stressads inutilmain cun ir a pestga. \*
+
+<sup>2</sup> Ils peschs che dastgan vegnir pigliads ston vegnir prendids a la riva cun mauns bletschs, sturnids cun in pitg sin il chau, silsuenter mazzads cun in tagl da las brantschas u sbuttatschads e pir lura fatgs libers da la pertga.
+
+<sup>3</sup> Ils peschs pigliads betg permess ston vegnir prendids a la riva cun mauns bletschs e, sch'els èn abels da viver, vegnir mess immediatamain enavos en l'aua. Ils peschs che han traguttì il crutsch memia fitg, ston vegnir mess enavos en l'aua cun tagliar giu la cavaletta. \*
+
+<sup>4</sup> Ils peschs tenor l'alinea 3 che vegnan giuditgads da la pestgadra u dal pestgader sco betg pli abels da viver, ston vegnir mazzads immediatamain e mess enavos en l'aua. \*
+
+###### Art. 32 Conservaziun
+
+<sup>1</sup> Mo a possessuras e possessurs d'in attest davart las enconuschientschas da la materia èsi permess da conservar durant in curt temp peschs vivs pigliads (incl. peschs d'estga) en trintgettas, en raits da tegnair en salv peschs vivs ed en recipients da conservaziun sumegliants. Cun midar ora regularmain l'aua èsi da procurar che la qualitad da l'aua correspundia a quella da l'aua da provegnientscha. \*
+
+<sup>2</sup> Cun midar ora l'aua na dastgan ils peschs ch'èn gia conservads, betg puspè vegnir mess enavos en l'aua.
+
+<sup>3</sup> Cura che la pestgadra u il pestgader banduna l'aua, ston ils peschs conservads – cun excepziun da la frilla – vegnir narcotisads e mazzads confurm a la protecziun dals animals. \*
+
+## 3.6. DUVRAR E PIGLIAR ESTGAS NATIRALAS
+
+###### Art. 33 Peschs d'estga e macrofauna d'aua \*
+
+<sup>1</sup> Sco peschs d'estga dastgan vegnir duvradas mo frillas mortas.
+
+<sup>2</sup> Igl è scumandà da pigliar e da duvrar macrofauna d'aua sco estga. \*
+
+###### Art. 34 Pigliar peschs d'estga \*
+
+<sup>1</sup> Las possessuras ed ils possessurs d'ina patenta da pestga sco er d'in attest davart las enconuschientschas da la materia dastgan pigliar peschs d'estga dals 24 da schaner fin ils 31 d'october mo per l'agen diever. \*
+
+<sup>2</sup> Per pigliar peschs d'estga ston vegnir duvradas nassas u buttiglias da peschs d'estga, sco ch'ellas pon vegnir cumpradas sin la fiera. Questas nassas u questas buttiglias da peschs d'estga ston esser munidas cun il num da la proprietaria u dal proprietari.
+
+<sup>3</sup> La pestgadra u il pestgader dastga duvrar a medem temp mo in utensil da pestga (nassa u buttiglia da peschs d'estga).
+
+<sup>4</sup> Ils peschs d'estga pigliads dastgan vegnir mess enavos mo en l'aua da provegnientscha. \*
+
+###### Art. 35 Auzar nassas e buttiglias da peschs d'estga
+
+<sup>1</sup> Nassas e buttiglias da peschs d'estga dastgan vegnir auzadas mo da las proprietarias u dals proprietaris e dals organs da surveglianza da pestga. Igl è scumandà d'auzar nunautorisadamain u da donnegiar tals urdains.
+
+###### Art. 36 Lajets d'amfibis
+
+<sup>1</sup> Igl è scumandà da repopular e da pigliar peschs d'estga en tut ils lajets d'amfibis designads correspundentamain.
+
+###### Art. 37 Scumond d'estgas natiralas
+
+<sup>1</sup> En las auas che figureschan qua sutvart èsi scumandà da duvrar estgas natiralas, quai cun excepziun da frillas mortas: \*
+
+- a) \* entir Rain Anteriur (101 fin 108);
+- b) \* Rain Posteriur: funtauna fin a la sbuccada da l'Areuabach (201 e 202);
+- c) \* Gelgia: funtauna fin al Lai da Marmorera (265 fin 267);
+- d) \* Fondeierbach (276);
+- e) \* Dischmabach (261);
+- f) \* Landquart: sbuccada dal Schlappinbach fin a la restituziun da l'aua Küblis (334);
+- g) \* En: autezza da l'hotel Maloja Palace fin a la sbuccada en il Lej da Segl (401), tranter ils lais da la val da l'Engiadin'Ota (402 e 403, senza Lej Giazöl), tar la punt Surlej (tranter las tavlas da marcaziun) e da la deflussiun dal Lej da San Murezzan fin a la sbuccada da l'Ova Chamuera (405 e 406), inclusiv Lej da Spuondas e Lej da Gravatscha;
+- h) \* Ova da Brattas (426);
+- i) \* Ova Schlattain (427);
+- j) \* Ova Cristansains/Ovel illas Islas (442);
+- k) \* En: sbuccada dal Spöl fin a la sbuccada da la Clozza, Val Toi (409);
+- l) \* Clemgia (471);
+- m) \* Poschiavino: punt La Scera fin a la restituziun da l'aua tar la centrala Robbia (604);
+- n) \* Val d'Ursé (617);
+- o) \* Moesa: punt Purlingheni fin a la centrala OIM, Soazza (804);
+- p) \* lai artifizial Oldis (3008);
+- q) \* Caluoriweiher (3010);
+- r) \* Doggilochsee (3019);
+- s) \* Plävigginersee (3025).
+
+<sup>2</sup> En il Doggilochsee (3019), en il Plävigginersee (3025) ed en la Moesa (804) sin il traject tranter Pont del Sass e Pont Poént dastgan vegnir duvradas mo mustgas artifizialas liadas. \*
+
+# 4. Statistica da pestga
+
+###### Art. 38 Obligaziun da far la statistica, moda d'endataziun
+
+<sup>1</sup> Cun ir a pestga èn las possessuras ed ils possessurs d'ina patenta da pestga obligads da far ina statistica da pestga.
+
+<sup>2</sup> La statistica da pestga sto vegnir fatga da princip sin via electronica cun la "app da pestga" dal Grischun. Cur ch'i vegn cumprada la patenta, po vegnir dumandà in cudeschet da statistica u ina carta da statistica per far la statistica da pestga a maun. La moda d'endataziun tschernida vala durant l'entira stagiun da pestga.
+
+###### Art. 39 Far la statistica da pestga
+
+<sup>1</sup> Avant il cumenzament da la pestga ston vegnir inscrittas en la statistica da pestga la data, l'aua cun il numer respectiv ed eventualmain indicaziuns davart la pestga cun bartga.
+
+<sup>2</sup> Mintga pesch piglià sto vegnir endatà en la statistica da pestga. Peschs permess ston vegnir endatads immediatamain suenter la pestga. Peschs betg permess ston vegnir endatads en la statistica da pestga il pli tard avant che bandunar l'aua. Las endataziuns ston esser cumplettas e senza sbagls. \*
+
+<sup>3</sup> Sche la statistica da pestga vegn fatga sin via electronica, ston vegnir observads ils pass d'endataziun prescrits. Cun arcunar las indicaziuns fatgas conferma la pestgadra u il pestgader lur correctadad.
+
+<sup>4</sup> Sche la statistica da pestga vegn fatga a maun, ston las endataziuns vegnir inscrittas cun culli sin la carta da statistica uffiziala (patentas d'in di) respectivamain en il cudeschet da statistica uffizial (tut las autras spezias da patenta).
+
+<sup>5</sup> Avant che restituir la carta da statistica respectivamain il cudeschet da statistica sto la pestgadra u il pestgader confermar cun sia suttascripziun che sias indicaziuns èn correctas.
+
+<sup>6</sup> Las instrucziuns per far la statistica da pestga sin via electronica respectivamain a maun èn publitgadas sin la pagina d'internet da l'uffizi da chatscha e pestga[^3].
+
+###### Art. 40 Restituziun da la statistica da pestga
+
+<sup>1</sup> Entaifer 7 dis suenter la cumplenida da l'ultim di da pestga sto la carta da statistica retratga vegnir tramessa per posta A Plus a quel post d'emissiun da patentas, nua che la patenta da pestga è vegnida retratga.
+
+<sup>2</sup> Fin il pli tard ils 15 da november (data dal bul postal) sto il cudeschet da statistica retratg vegnir tramess per posta A Plus a quel post d'emissiun da patentas, nua che la patenta da pestga è vegnida retratga.
+
+<sup>3</sup> La carta da statistica respectivamain il cudeschet da statistica sto vegnir consegnà er lura, sch'i n'èn vegnids pigliads nagins peschs u sch'i n'è insumma betg vegnì pestgà.
+
+# 5. Permissiuns excepziunalas e disposiziuns spezialas
+
+###### Art. 41 Excepziuns en il cas singul
+
+<sup>1</sup> En cas da derschentadas e svidadas planisadas d'implants d'accumulaziun, en cas d'autras intervenziuns tecnicas pli grondas en las auas u en cas da regulaziuns da la populaziun cun cleras intenziuns e da durada limitada en l'interess da la pestga e dal mantegniment da la diversitad da las spezias po il Departament d'infrastructura, energia e mobilitad concluder excepziuns per las auas respectivas areguard ils utensils da pestga, las metodas da pestgar, ils temps da pestga, las mesiras dals peschs ed ils dumbers da peschs che dastgan vegnir pigliads.
+
+<sup>2</sup> Las regulaziuns correspundentas ston vegnir publitgadas en il fegl uffizial chantunal.
+
+###### Art. 42 Dretgs da pestga privats
+
+<sup>1</sup> Sche las possessuras ed ils possessurs da dretgs da pestga privats han relaschà disposiziuns da la polizia da pestga pli severas tenor l'artitgel 1 alinea 2, ston quellas vegnir tramessas a l'uffizi da chatscha e pestga per laschar prender enconuschientscha. En quests cas sa restrenscha la controlla da la surveglianza chantunala da pestga a l'observanza da las disposiziuns da questa ordinaziun.
+
+# 6. Disposiziuns finalas
+
+###### Art. 43 Disposiziuns penalas
+
+<sup>1</sup> Cuntravenziuns cunter disposiziuns da questa ordinaziun vegnan chastiadas tenor ils artitgels 36 ss. da la lescha chantunala da pestga[^4].
+
+<sup>2</sup> Surpassaments vegnan chastiads cun multas disciplinaras tenor l'agiunta 4. La procedura sa drizza tenor las disposiziuns decisivas da l'ordinaziun per incassar multas disciplinaras tar surpassaments dal dretg da pestga[^5].
+
+# A1 Agiunta 1: Numeraziun da las auas e mesiras dals peschs (art. 2, art. 19 ed art. 20)
+
+## A1.1. REMARTGAS INTRODUCTIVAS
+
+###### Art. A1-1 Numers da las auas
+
+<sup>1</sup> Ils numers da las auas èn ordinads tenor intschess idrografics. Per part èn ils intschess idrografics anc sutdividids en regiuns. Bunamain tut las auas da peschs han in agen numer. Tut las ulteriuras auas d'ina regiun respectivamain d'in intschess idrografic èn mintgamai resumadas en in numer spezial. Quests numers collectivs figureschan sco cifras da 90 (p.ex. 191, 292) a la fin d'ina regiun respectivamain d'in intschess idrografic.
+
+<sup>2</sup> Auas currentas han in numer da trais cifras, auas stagnantas in numer da quatter cifras. Singulas auas stagnantas vegnan attribuidas a l'aua currenta appartegnenta (p.ex. Lej Sax u Lej da Gravatscha). Per mintga intschess idrografic èn las auas numeradas da surengiu. L'emprima cifra dal numer da l'aua mussa l'appartegnientscha da questa aua ad in tschert intschess idrografic: 1 = Rain Anteriur, 2 = Rain Posteriur, 3 = Rain Alpin, 4 = En, 5 = Rom, 6 = Poschiavino, 7 = Maira, 8 = Moesa.
+
+###### Art. A1-2 Mesiras per litgivas d'aual e da lai
+
+<sup>1</sup> Mesiras per litgivas d'aual e da lai:
+
+- a) valur singula (p.ex.28 cm) = mesira minimala dals peschs
+- b) indicaziun d'in spectrum (p.ex. 26 cm–34 cm) = permess èn peschs entaifer questas mesiras
+- c) privat = qua valan las prescripziuns tenor il dretg da pestga privat
+- d) nagina indicaziun = aua senza populaziun da litgivas d'aual u da lai
+
+## A1.2. NUMERS DA LAS AUAS E MESIRAS PER LITGIVAS D'AUAL E DA LAI (ART. 2 ED ART. 19)
+
+###### Art. A1-3 Regiun A: Intschess idrografic dal Rain Anteriur
+
+<sup>1</sup> Regiun A1: Rain Anteriur sur Glion:
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 101 | Rain Anteriur: funtauna – sbuccada ual Val Val, incl. affluents | 24 cm |
+| 102 | Rain Anteriur: sbuccada ual Val Val – tschiffada d'aua Ovra electrica Sedrun | 24 cm |
+| 103 | Rain Anteriur: tschiffada d'aua Ovra electrica Sedrun – sbuccada Rein da Medel | 26 cm–34 cm |
+| 104 | Rain Anteriur: sbuccada Rein da Medel – sbuccada ual Val Russein | 26 cm–34 cm |
+| 105 | Rain Anteriur: sbuccada ual Val Russein – tschiffada d'aua Tavanasa | 26 cm–34 cm |
+| 106 | Rain Anteriur: tschiffada d'aua Tavanasa – restituziun da l'aua Ovra electrica Glion | 26 cm–34 cm |
+| 111 | Ual Val Val | 24 cm |
+| 112 | Rein da Curnera, incl. affluents | 24 cm |
+| 113 | Aua da Val Giuv | 24 cm |
+| 114 | Ual da Milà | 24 cm |
+| 115 | Ual Strem | 24 cm |
+| 116 | Rein da Nalps | 24 cm |
+| 117 | Ual Gierm | 24 cm |
+| 118 | Ual da Segnas, incl. affluents | 24 cm |
+| 121 | Rein da Medel: Lai da Sontga Maria – sbuccada Rein da Cristallina | 22 cm |
+| 122 | Rein da Medel: sbuccada Rein da Cristallina – tschiffada d'aua Baselgia | 26 cm |
+| 123 | Rein da Medel: tschiffada d'aua Baselgia – Rain Anteriur | 26 cm–34 cm |
+| 124 | Rein da Cristallina | 24 cm |
+| 125 | Rein da Plattas | 24 cm |
+| 131 | Ual Acletta, incl. affluents | 24 cm |
+| 132 | Ual Val Russein: funtauna – Lag da Barcuns, incl. affluents | 24 cm |
+| 133 | Ual Val Russein: Lag da Barcuns – Rain Anteriur | 24 cm |
+| 136 | Rein da Sumvitg: funtauna – Lag da Runcahez, incl. affluents | 24 cm |
+| 137 | Rein da Sumvitg: Lag da Runcahez – sbuccada Rain Anteriur | 24 cm |
+| 138 | Ual Val Vallesa / ual Acla Mulin | 24 cm |
+| 141 | Ual Val Mulinaun / ual Val Luven | 24 cm |
+| 142 | Ual Ferrera, incl. affluents | 24 cm |
+| 143 | Ual Zavragia | 24 cm |
+| 144 | Ual da Schlans / ual Greppa Tuna | 24 cm |
+| 145 | Ual da Lumneins / ual Runtget | 24 cm |
+| 146 | Tscharbach, incl. affluents | 24 cm |
+| 147 | St. Petersbach | 24 cm |
+| 148 | Valaterbach | 24 cm |
+| 151 | Flem: funtauna – Lag da Breil | 28 cm |
+| 152 | Flem: Lag da Breil – sbuccada Schmuèr, incl. affluents (ual da Foppas, ual da Ladral) | 24 cm |
+| 153 | Schmuèr | 24 cm |
+| 154 | Ual Val da Siat | 24 cm |
+| 155 | Ual da Ruschein / ual da Ladir | 24 cm |
+| 156 | Ual Val Rabius | 24 cm |
+| 191 | ulteriuras auas currentas en la regiun A1 | 24 cm |
+
+<sup>2</sup> Regiun A2: Val Lumnezia / Val S. Pieder:
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 161 | Glogn: funtauna – sbuccada Aua Diesrut | 26 cm |
+| 162 | Glogn: sbuccada Aua Diesrut – sbuccada Rein da Val S. Pieder | 26 cm |
+| 163 | Glogn: sbuccada Rein da Val S. Pieder – sbuccada Rain Anteriur | 26 cm |
+| 164 | Aua Diesrut | 26 cm |
+| 165 | Aua da Cavel | 24 cm |
+| 166 | Rein da Val S. Pieder: funtauna – lai da fermada Zervreila | 24 cm |
+| 167 | Rein da Val S. Pieder: lai da fermada Zervreila (sut il batschigl da calmar) – sbuccada Ganibach | 24 cm |
+| 168 | Rein da Val S. Pieder: sbuccada Ganibach – sbuccada Tomülbach | 26 cm |
+| 169 | Rein da Val S. Pieder: sbuccada Tomülbach – sbuccada Glogn | 26 cm |
+| 170 | Canalbach | 24 cm |
+| 171 | Guraletschbach | 24 cm |
+| 172 | Peilerbach | 24 cm |
+| 173 | Tomülbach | 24 cm |
+| 192 | ulteriuras auas currentas en la regiun A2 | 24 cm |
+
+<sup>3</sup> Regiun A3: Rain Anteriur sut Glion, incl. Val Stussavgia:
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 107 | Rain Anteriur: restituziun da l'aua Ovra electrica Glion – sbuccada Rabiusa (Val Stussavgia) | 26 cm–34 cm |
+| 108 | Rain Anteriur: sbuccada Rabiusa (Val Stussavgia) – punt d'atschal tar il chastè da Rehanau | 26 cm–34 cm |
+| 175 | Ual Val da Schluein / Ual da Falera | 24 cm |
+| 176 | Ual da Mulin, incl. affluents (Ual da Draus / Ual Val Buglina) | 24 cm |
+| 177 | Rabiusa: Turrahus – tschiffada d'aua Stussavgia Plaz | 24 cm |
+| 178 | Rabiusa: tschiffada d'aua Stussavgia Plaz – lai da fermada Egschi | 24 cm |
+| 179 | Rabiusa: lai da fermada Egschi – sbuccada Rain Anteriur | 26 cm |
+| 180 | Carnusabach | 24 cm |
+| 181 | Flem: funtauna – restituziun da l'aua Ovra electrica Flem | 24 cm |
+| 182 | Flem: restituziun da l'aua Ovra electrica Flem – tschiffada d'aua Pintrun | 26 cm–34 cm |
+| 183 | Flem: tschiffada d'aua Pintrun – sbuccada Rain Anteriur | 26 cm–34 cm |
+| 184 | Turnigla | 24 cm |
+| 193 | ulteriuras auas currentas en la regiun A3 | 24 cm |
+
+<sup>4</sup> Regiun A: Lais en l'intschess idrografic dal Rain Anteriur:
+
+| Nr. | Num | Autezza sur mar | Mesira dals peschs |
+|---|---|---|---|
+| 1001 | Lai da Tuma | 2'345 m | 24 cm |
+| 1002 | Lai da Maighels | 2'244 m | 24 cm |
+| 1003 | Lai Urlaun | 2'248 m | 24 cm |
+| 1004 | Lai Carin | 2'255 m | 24 cm |
+| 1005 | Lai da Curnera | 1'956 m | 24 cm |
+| 1006 | Lai da Nalps | 1'908 m | 24 cm |
+| 1007 | Lai da Sontga Maria | 1'908 m | 24 cm |
+| 1008 | Lai Blau, Lucmagn | 2'564 m | 24 cm |
+| 1009 | Lajets pass Cristallina | 2'307 m | 24 cm |
+| 1010 | Lag da Laus (privat) | 1'614 m | privat |
+| 1012 | Blausee, Sursaissa | 2'374 m | 24 cm |
+| 1013 | Lag da Breil | 1'255 m | 28 cm |
+| 1014 | Lag da Pigniu | 1'452 m | 24 cm |
+| 1015 | Lai da fermada Zervreila, incl. batschigl da calmar | 1'862 m | 24 cm |
+| 1016 | Guraletschsee | 2'409 m | 24 cm |
+| 1017 | Selvasee (privat) | 2'297 m | privat |
+| 1018 | Lag Grond, Laax (privat) | 1'016 m | privat |
+| 1019 | Lag la Cauma | 997 m | 24 cm |
+| 1020 | Lag la Cresta (privat) | 844 m | privat |
+| 1021 | Lai da fermada Egschi | 1'151 m | 24 cm |
+| 1022 | Lag da Barcuns | 1'362 m | nagina mesira |
+| 1023 | Lag da Runcahez | 1'277 m | nagina mesira |
+| 1090 | ulteriuras auas stagnantas |  | 24 cm |
+
+###### Art. A1-4 Regiun B: Intschess idrografic dal Rain Posteriur:
+
+<sup>1</sup> Regiun B1: Valragn:
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 201 | Rain Posteriur: funtauna – Alte Landbrugg, Hinterrhein | 28 cm |
+| 202 | Rain Posteriur: Alte Landbrugg, Hinterrhein – sbuccada Areuabach | 28 cm |
+| 203 | Rain Posteriur: sbuccada Areuabach – lai da fermada Sufers | 28 cm |
+| 204 | Rain Posteriur: lai da fermada Sufers – lai da fermada Balamburtg | 26 cm |
+| 211 | Areuabach | 26 cm |
+| 212 | Prascherbach | 24 cm |
+| 213 | Tambobach | 24 cm |
+| 214 | Hüscherenbach | 24 cm |
+| 215 | Stutzbach | 24 cm |
+| 216 | Steilerbach | 24 cm |
+| 217 | Surettabach | 24 cm |
+| 291 | ulteriuras auas en la regiun B1 | 24 cm |
+
+<sup>2</sup> Regiun B2: Avras:
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 221 | Ragn d'Avras (Ragn da Juf): funtauna – tschiffada d'aua Juppa | 24 cm |
+| 222 | Ragn d'Avras: tschiffada d'aua Juppa – sbuccada Madrischer Rhein, Cröt | 24 cm |
+| 223 | Ragn d'Avras: sbuccada Madrischer Rhein, Cröt – lai da fermada Calantgil | 26 cm–34 cm |
+| 224 | Ragn d'Avras (Ragn da Ferrera): lai da fermada Calantgil – lai da fermada Balamburtg | 26 cm–34 cm |
+| 225 | Bergalgabach | 24 cm |
+| 226 | Madrischer Rhein: funtauna – lai da fermada Preda, incl. affluents | 26 cm–34 cm |
+| 227 | Madrischer Rhein: lai da fermada Preda – sbuccada Ragn d'Avras | 26 cm–34 cm |
+| 228 | Starlerabach | 24 cm |
+| 229 | Ual da Niemet, incl. affluents | 26 cm–34 cm |
+| 230 | Ava da Mulegn | 24 cm |
+| 231 | Ual da Ferrera | 24 cm |
+| 232 | Ual da Lambegn / Aua Granda | 24 cm |
+| 292 | ulteriuras auas currentas en la regiun B2 | 24 cm |
+
+<sup>3</sup> Regiun B3: Schons:
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 205 | Rain Posteriur: lai da fermada Balamburtg – serenera Rania | 26 cm |
+| 206 | Rain Posteriur: serenera Rania – tschiffada d'aua Rongellen | 26 cm |
+| 235 | Ual da Pignia | 24 cm² |
+| 236 | Ual Fundogn | 24 cm² |
+| 237 | Ual Valtschiel | 24 cm² |
+| 238 | Ual Plattera, incl. affluents | 24 cm² |
+| 239 | Ual da Reischen | 24 cm² |
+| 293 | ulteriuras auas currentas en la regiun B3 | 24 cm² |
+
+<sup>4</sup> Regiun B4: Val d'Alvra / Landwassertal:
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 241 | Alvra: bain Crap Alv – Lai da Palpuogna | 26 cm |
+| 242 | Alvra: Lai da Palpuogna – batschigl da gulivaziun Ovras electricas Alvra-Landwasser Islas, Bravuogn | 26 cm |
+| 243 | Alvra: batschigl da gulivaziun Ovras electricas Alvra-Landwasser Islas, Bravuogn – sbuccada Ava da Tuors | 26 cm |
+| 244 | Alvra: sbuccada Ava da Tuors – tschiffada d'aua Ovras electricas Alvra-Landwasser Filisur | 26 cm |
+| 245 | Alvra: tschiffada d'aua Ovras electricas Alvra-Landwasser Filisur – sbuccada Landwasser | 26 cm |
+| 246 | Alvra: sbuccada Landwasser – restituziun da l'aua Ovras electricas Alvra-Landwasser Casti | 26 cm |
+| 251 | Rabgiugsa, incl. affluents | 24 cm |
+| 252 | Ava da Tisch | 24 cm |
+| 253 | Ava da Tuors, incl. affluents | 24 cm |
+| 254 | Ava da Stugl | 24 cm |
+| 255 | Selabach | 24 cm |
+| 256 | Landwasser: confluenza Dorfbach / Flüelabach – tschiffada d'aua Ovra electrica Glaris | 26 cm |
+| 257 | Landwasser: tschiffada d'aua Ovra electrica Glaris – sbuccada Monsteinerbach | 26 cm |
+| 258 | Landwasser: sbuccada Monsteinerbach – sbuccada Tieftobelbach | 26 cm |
+| 259 | Landwasser: sbuccada Tieftobelbach – sbuccada Alvra | 26 cm |
+| 260 | Flüelabach | 24 cm |
+| 261 | Dischmabach | 26 cm |
+| 262 | Sertigbach | 24 cm |
+| 263 | Monsteinerbach, incl. affluents | 24 cm |
+| 294 | ulteriuras auas currentas en la regiun B4 | 24 cm |
+
+<sup>5</sup> Regiun B5: Surses:
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 265 | Gelgia: funtauna – Alp Surgonda 2'150 m s.m. | 24 cm |
+| 266 | Gelgia: Alp Surgonda – sbuccada Eva dal Sett | 26 cm |
+| 267 | Gelgia: sbuccada Eva dal Sett – Lai da Marmorera | 26 cm |
+| 268 | Gelgia: Lai da Marmorera – edifizi da l'uffizi da construcziun Mulegns | 26 cm |
+| 269 | Gelgia: edifizi da l'uffizi da construcziun Mulegns – sbuccada Ragn d'Err | 26 cm |
+| 270 | Gelgia: sbuccada Ragn d'Err – Lai Burvagn | 26 cm |
+| 271 | Gelgia: Lai Burvagn – sbuccada Alvra | 26 cm |
+| 272 | Eva dal Sett | 24 cm |
+| 273 | Valetta da Beiva | 24 cm |
+| 274 | Ava da Natons | 24 cm |
+| 275 | Auals da Flex | 24 cm |
+| 276 | Ava da Faller, incl. affluents | 26 cm |
+| 277 | Ragn d'Err, incl. affluents | 26 cm |
+| 278 | Ava da Nandro, incl. affluents | 24 cm |
+| 279 | Adont, incl. affluents | 24 cm |
+| 295 | ulteriuras auas currentas en la regiun B5 | 24 cm |
+
+<sup>6</sup> Regiun B6: Planeiras / Meir / Mantogna / Tumleastga:
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 207 | Rain Posteriur: tschiffada d'aua Rongellen – sbuccada Alvra | 26 cm |
+| 208 | Rain Posteriur: sbuccada Alvra – restituziun da l'aua ewz Giuvaulta | 26 cm |
+| 209 | Rain Posteriur: restituziun da l'aua ewz Giuvaulta – punt d'atschal tar il chastè da Rehanau | 26 cm |
+| 247 | Alvra: restituziun da l'aua Ovras electricas Alvra-Landwasser Casti – lai da fermada Solas | 26 cm |
+| 248 | Alvra: lai da fermada Solas – restituziun da l'aua Ovras electricas dal Rain Posteriur / ewz Seglias | 26 cm |
+| 249 | Alvra: restituziun da l'aua Ovras electricas dal Rain Posteriur / ewz Seglias – sbuccada Rain Posteriur | 26 cm |
+| 281 | Valmala | 24 cm |
+| 282 | Rein digl Lai, incl. affluents | 24 cm |
+| 283 | Nolla, incl. affluents | 24 cm |
+| 284 | Caznerbach, incl. affluents (Maseinerbach, Schauensteinertobelb ach, Porteinerbach) | 24 cm |
+| 285 | Cruttisertobelbach | 24 cm |
+| 286 | Tomilserbach | 24 cm |
+| 296 | ulteriuras auas currentas en la regiun B6 | 24 cm |
+
+<sup>7</sup> Regiun B: Lais en l'intschess idrografic dal Rain Posteriur:
+
+| Nr. | Num | Autezza sur mar | Mesira dals peschs |
+|---|---|---|---|
+| 2001 | Marscholsee | 2'053 m | 24 cm |
+| 2006 | Turrasee (privat) | 2'266 m | privat |
+| 2007 | Ober Surettasee (privat) | 2'266 m | privat |
+| 2008 | Unter Surettasee (privat) | 2'195 m | privat |
+| 2009 | Sufnersee | 1'401 m | 24 cm |
+| 2010 | Lai da Vons | 1'991 m | 24 cm |
+| 2012 | Flüesee | 2'682 m | 24 cm |
+| 2013 | Foppasee | 2'790 m |  |
+| 2014 | Bandsee sura | 2'643 m | 24 cm |
+| 2016 | Lai da fermada Preda, Val Madris | 1'948 m | 26 cm–34 cm |
+| 2017 | Schwarzsee sura | 2'554 m | 24 cm |
+| 2018 | Schwarzsee sut | 2'522 m | 24 cm |
+| 2019 | Lago di Lei | 1'931 m | 24 cm |
+| 2020 | Lai da fermada Calantgil | 1'443 m | 26 cm–34 cm |
+| 2021 | Lai Ghiacciato | 2'508 m | 24 cm |
+| 2022 | Lai da Muttala | 2'465 m | 24 cm |
+| 2023 | Lai da Marenda | 2'602 m | 24 cm |
+| 2024 | Lai dil Hirli | 2'520 m | 24 cm |
+| 2025 | Lai da fermada Balamburtg | 1'080 m | 26 cm–34 cm |
+| 2026 | Lai da Calandari | 2'436 m | 24 cm |
+| 2027 | Lai Grand, Casti-Vargistagn | 2'386 m | 24 cm |
+| 2028 | Murtel digl Crap Alv sura | 2'304 m | 24 cm |
+| 2029 | Murtel digl Crap Alv sut | 2'292 m | 24 cm |
+| 2030 | Lai da Palpuogna | 1'918 m | 24 cm |
+| 2031 | Lai Negr sura, Bravuogn | 2'660 m |  |
+| 2032 | Lai Negr sut, Bravuogn | 2'622 m |  |
+| 2033 | Lai da Ravais-ch Suot | 2'505 m | 24 cm |
+| 2034 | Murtel da Lai | 2'518 m | 24 cm |
+| 2035 | Schwarzsee | 2'382 m | 24 cm |
+| 2036 | Schottensee | 2'375 m | 24 cm |
+| 2037 | Furggasee | 2'510 m |  |
+| 2039 | Leg Grevasalvas | 2'390 m | 24 cm |
+| 2040 | Leg Curegia | 2'594 m | 24 cm |
+| 2041 | Leg Columban | 2'430 m | 24 cm |
+| 2043 | Leg Neir, Marmorera | 2'463 m | 24 cm |
+| 2044 | Leg Radond | 2'456 m | 24 cm |
+| 2045 | Lai da Marmorera | 1'680 m | 24 cm |
+| 2046 | Lai Nair (Val Bercla) | 2'474 m | 24 cm |
+| 2047 | Lais Blos | 1'960 m | 24 cm |
+| 2048 | Lai Neir, Sour | 1'938 m | 24 cm |
+| 2049 | Laiets sut grond (Ela) | 2'594 m | 24 cm |
+| 2050 | Laiets sura mesaun (Ela) | 2'647 m | 24 cm |
+| 2051 | Lai Tigiel | 2'460 m | 24 cm |
+| 2052 | Lai Saletscha | 2'564 m | 24 cm |
+| 2053 | Lai Burvagn | 1'117 m | 26 cm |
+| 2054 | Lai da fermada Solas | 824 m | 26 cm |
+| 2055 | Lai Grond (Sanaspans) | 2'592 m | 24 cm |
+| 2056 | Igl Lai / Heidsee sura (privat) | 1'484 m | privat |
+| 2057 | Igl Lai / Heidsee sut (privat) | 1'482 m | privat |
+| 2058 | Bignielsee | 1'418 m | 24 cm |
+| 2060 | Leg da Canova (privat) | 777 m | privat |
+| 2061 | Lais da la plazza da golf, Alvagni | 957 m | 24 cm |
+| 2063 | Crap Alv sura (privat) | 2'040 m | privat |
+| 2064 | Crap Alv amez (privat) | 2'040 m | privat |
+| 2065 | Crap Alv sut (privat) | 2'040 m | privat |
+| 2090 | ulteriuras auas stagnantas |  | 24 cm |
+
+###### Art. A1-5 Regiun C: Intschess idrografic dal Rain Alpin
+
+<sup>1</sup> Regiun C1: Val dal Rain da Cuira:
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 301 | Rain Alpin: punt d'atschal tar il chastè da Rehanau – restituziun da l'aua Ovra electrica Rehanau, Domat | 26 cm |
+| 302 | Rain Alpin: restituziun da l'aua Ovra electrica Rehanau, Domat – sbuccada Plessur | 26 cm |
+| 303 | Rain Alpin: sbuccada Plessur – punt da l'Oleodotto Vaz sut | 26 cm |
+| 304 | Rain Alpin: punt da l'Oleodotto Vaz sut – Tardisbrugg | 26 cm |
+| 305 | Rain Alpin: Tardisbrugg – cunfin chantunal | 26 cm |
+| 306 | Aual dal vitg da Tumein | 24 cm |
+| 307 | Görbsbach Cunclas | 24 cm |
+| 308 | Aual dal vitg / Cosenzbach, Vaz sut | 24 cm |
+| 309 | Igiser Mülbach | 24 cm |
+| 310 | Malanser Mülbach | 24 cm |
+| 336 | Landquart: Chlusfall – sbuccada Rain Alpin | 26 cm |
+| 391 | ulteriuras auas currentas en la regiun C1 | 24 cm |
+
+<sup>2</sup> Regiun C2: Scanvetg:
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 311 | Plessur: Schwellisee – lai da fermada Isel, Arosa, incl. affluents | 26 cm |
+| 312 | Plessur: lai da fermada Isel, Arosa – restituziun da l'aua Litzirüti | 26 cm |
+| 313 | Plessur: restituziun da l'aua Litzirüti – sbuccada Fondeierbach | 26 cm |
+| 314 | Plessur: sbuccada Fondeierbach – tschiffada d'aua Molinis | 26 cm |
+| 315 | Plessur: tschiffada d'aua Molinis – tschiffada d'aua Lüen | 26 cm |
+| 316 | Plessur: tschiffada d'aua Lüen – restituziun da l'aua Sand, Cuira | 26 cm |
+| 317 | Plessur: restituziun da l'aua Sand, Cuira – sbuccada Rain Alpin | 26 cm |
+| 318 | Hauptertäli / Sapünerbach | 24 cm |
+| 319 | Fondeierbach | 26 cm |
+| 320 | Urdenbach / Sagenbach | 24 cm |
+| 321 | Stätzerbach / Camiezerbach, incl. affluents | 24 cm |
+| 322 | Rabiusa: confluenza Stätzerbach / Camiezerbach – sbuccada Plessur | 24 cm |
+| 392 | ulteriuras auas currentas en la regiun C2 | 24 cm |
+
+<sup>3</sup> Regiun C3: Partenz:
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 331 | Vereinabach: Jöriseen – sbuccada Verstanclabach | 24 cm |
+| 332 | Landquart: sbuccada Verstanclabach – serra Claustra (Gotschna) | 26 cm |
+| 333 | Landquart: serra Claustra (Gotschna) – sbuccada Schlappinbach | 26 cm |
+| 334 | Landquart: Schlappinbach – restituziun da l'aua Küblis | 26 cm |
+| 335 | Landquart: restituziun da l'aua Küblis – Chlusfall | 26 cm |
+| 341 | Süserbach | 24 cm |
+| 342 | Vernelabach | 24 cm |
+| 343 | Verstanclabach | 24 cm |
+| 344 | Mönchalpbach | 24 cm |
+| 345 | Stützbach | 24 cm |
+| 346 | Schlappinbach: Hüenersee – tschiffada d'aua Schlappin | 24 cm |
+| 347 | Schlappinbach: tschiffada d'aua Schlappin – sbuccada Landquart | 24 cm |
+| 348 | Schanielabach: Partnunsee – tschiffada d'aua Frösch, incl. affluents | 24 cm |
+| 349 | Schanielabach: tschiffada d'aua Frösch – sbuccada Landquart | 24 cm |
+| 350 | Furnerbach | 24 cm |
+| 351 | Valser Bach (incl. affluents) | 24 cm |
+| 352 | Ijesbach / Canibach – sbuccada Valser Bach | 24 cm |
+| 353 | Taschinasbach: confluenza Canibach / Valser Bach – Ovra electrica Lietha | 24 cm |
+| 354 | Taschinasbach: Ovra electrica Lietha – sbuccada Landquart | 24 cm |
+| 355 | Schranggabach | 24 cm |
+| 393 | ulteriuras auas currentas en la regiun C3 | 24 cm |
+
+<sup>4</sup> Regiun C: Lais en l'intschess idrografic dal Rain Alpin:
+
+| Nr. | Num | Autezza sur mar | Mesira dals peschs |
+|---|---|---|---|
+| 3001 | Schwellisee | 1'933 m | 24 cm |
+| 3002 | Obersee, Arosa (privat) | 1'734 m | privat |
+| 3003 | Untersee, Arosa (privat) | 1'691 m | privat |
+| 3004 | Lai da fermada Isel, Arosa | 1'606 m | 26 cm |
+| 3005 | Grüenseeli | 1'811 m | 24 cm |
+| 3006 | Unterer Prätschsee | 1'910 m | 24 cm |
+| 3007 | Urdensee | 2'249 m | 24 cm |
+| 3008 | Oldis | 546 m | 24 cm |
+| 3009 | Saysersee | 2'055 m | 24 cm |
+| 3011 | Zizerser Weiher | 536 m |  |
+| 3012 | Renggliweiher, implant da glera Vaz sut (privat) | 534 m | privat |
+| 3014 | Jörisee sura | 2'557 m | 24 cm |
+| 3015 | Jörisee amez | 2'519 m | 24 cm |
+| 3016 | Jörisee sut | 2'489 m | 24 cm |
+| 3017 | Chessisee | 2'453 m |  |
+| 3018 | Seetalsee | 2'063 m | 24 cm |
+| 3019 | Doggiloch, Claustra | 1'188 m | 24 cm |
+| 3020 | Davosersee | 1'559 m | 24 cm |
+| 3021 | Schwarzsee, Tavau Laret | 1'504 m | 24 cm |
+| 3022 | Hüenersee | 2'453 m |  |
+| 3023 | Schlappinsee | 1'639 m | 24 cm |
+| 3024 | Grüensee | 2'110 m | 24 cm |
+| 3025 | Plävigginersee, Küblis | 1'189 m | 24 cm |
+| 3026 | Partnunersee | 1'870 m | 24 cm |
+| 3027 | Glunersee sura | 2'102 m | 24 cm |
+| 3028 | Glunersee sut | 2'062 m | 24 cm |
+| 3029 | Oberst See (Fläschersee) | 2'028 m | 24 cm |
+| 3031 | Stutzsee Claustra | 1'837 m | 24 cm |
+| 3032 | Jörisee vest | 2'639 m |  |
+| 3090 | ulteriuras auas stagnantas |  | 24 cm |
+
+###### Art. A1-6 Regiun D: Intschess idrografic da l'En
+
+<sup>1</sup> Regiun D1: Engiadin'Ota:
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 401 | En: funtauna – Lej da Segl | 26 cm |
+| 402 | En: Lej da Segl – Lej da Silvaplauna | 26 cm |
+| 403 | En: Lej da Champfèr – Lej da San Murezzan | 26 cm |
+| 405 | En: restituziun da l'aua Ovra electrica Islas – sbuccada Flaz vegl, incl. Lej da Spuondas | 26 cm–34 cm |
+| 406 | En: sbuccada Flaz vegl – sbuccada Ova da Chamuera, incl. Lej da Gravatscha | 26 cm–34 cm |
+| 407 | En: sbuccada Ova da Chamuera – tschiffada d'aua S-chanf | 26 cm–34 cm |
+| 408 | En: tschiffada d'aua S-chanf – sbuccada Spöl | 26 cm–34 cm |
+| 421 | Ova da Mulin / Ova Lavaterra | 24 cm |
+| 422 | Ova da Fedoz | 24 cm |
+| 423 | Ova da Fedacla | 24 cm |
+| 424 | Ova dal Vallun | 24 cm |
+| 425 | Ova da Suvretta | 24 cm |
+| 426 | Ova da Brattas | 24 cm |
+| 427 | Ova Schlattain | 24 cm |
+| 431 | Ova da Bernina: Arlas – tschiffada d'aua Pro Nouv | 26 cm |
+| 432 | Ova da Bernina: tschiffada d'aua Pro Nouv – sbuccada Ova da Roseg, incl. Lej Aratsch | 26 cm |
+| 433 | Flaz vegl | 26 cm |
+| 434 | Ova da Minor | 24 cm |
+| 435 | Ova da la Val da Fain | 24 cm |
+| 436 | Ova da Roseg | 24 cm |
+| 437 | Flaz: sbuccada Ova da Roseg – punt da la via chantunala a Punt Muragl | 26 cm |
+| 438 | Flaz: punt da la via chantunala a Punt Muragl – sbuccada En | 26 cm |
+| 442 | Ova Cristansains / Ovel illas Islas (Samedan) | 26 cm–34 cm |
+| 443 | Ova Sax, incl. Lej Sax | 26 cm–34 cm |
+| 444 | Beverin | 26 cm |
+| 445 | Funtauna Merla, incl. Lej Arvins | 26 cm–34 cm |
+| 446 | Auas pitschnas Isellas / Palüds, incl. Lej da Saletschas (Bever, La Punt) | 26 cm–34 cm |
+| 447 | Ova Chamuera | 26 cm |
+| 448 | Ova d'Alvra | 24 cm |
+| 449 | Ova da Chaschauna, incl. affluents | 24 cm |
+| 450 | Vallember, incl. affluents | 26 cm |
+| 451 | Ova da Punt'Ota | 24 cm |
+| 452 | Ova da Varusch | 24 cm |
+| 498 | ulteriuras auas currentas en la regiun D1 | 24 cm |
+
+<sup>2</sup> Regiun D2: Engiadina Bassa:
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 409 | En: sbuccada Spöl – sbuccada Clozza, Val Tuoi | 26 cm–34 cm |
+| 410 | En: sbuccada Clozza, Val Tuoi – sbuccada Tasnan | 26 cm–34 cm |
+| 411 | En: sbuccada Tasnan – tschiffada d'aua Pradella | 26 cm–34 cm |
+| 412 | En: tschiffada d'aua Pradella – punct da cunfin Martina | 26 cm–34 cm |
+| 412F | En: sur sbuccada Brancla – Punt da la Resgia (guardar extract da la charta 2 agiunta 3) | 26 cm–34 cm |
+| 413 | En: punct da cunfin Martina – cunfin naziunal | 26 cm–34 cm |
+| 453 | Spöl: lai da fermada Ova Spin – sbuccada Cluozza | 26 cm |
+| 455 | Aua da Val Mora | 24 cm |
+| 456 | Ova da Jufplaun: funtauna – cunfin dal Parc naziunal | 24 cm |
+| 461 | Susasca | 24 cm |
+| 462 | Ova da Grialetsch | 24 cm |
+| 463 | Ova da Fless | 24 cm |
+| 464 | Lavinuoz | 24 cm |
+| 465 | Aua da Zeznina | 24 cm |
+| 466 | Clozza Val Tuoi | 24 cm |
+| 467 | Aua da Nuna | 24 cm |
+| 468 | Tasnan | 24 cm |
+| 469 | Aua da Plavna | 24 cm |
+| 471 | Clemgia: funtauna – sbuccada Aua da Sesvenna | 24 cm |
+| 472 | Clemgia: Aua da Sesvenna – tschiffada d'aua Ovras electricas d'Engiadina S-charl | 24 cm |
+| 473 | Clemgia: tschiffada d'aua Ovras electricas d'Engiadina S-charl – sbuccada En | 24 cm |
+| 474 | Aua da Plazèr | 24 cm |
+| 475 | Aua da Sesvenna | 24 cm |
+| 476 | Aua Val da Muglins | 24 cm |
+| 481 | Aua da Val d'Uina: Alp Sursass – sbuccada Val da Gliasen, incl. Val da Gliasen | 24 cm |
+| 482 | Aua da Val d'Uina: sbuccada Val da Gliasen – sbuccada En | 24 cm |
+| 483 | Brancla | 24 cm |
+| 484 | Aua da Guschnai | 24 cm |
+| 485 | Schergenbach: funtauna – tschiffada d'aua Ovra electrica Samignun | 24 cm |
+| 486 | Schergenbach: tschiffada d'aua Ovra electrica Samignun – sbuccada Zandersbach | 24 cm |
+| 487 | Schergenbach: sbuccada Zandersbach – En | 24 cm |
+| 488 | Mühlbach | 24 cm |
+| 489 | Zandersbach | 24 cm |
+| 499 | ulteriuras auas currentas en la regiun D2 | 24 cm |
+
+<sup>3</sup> Regiun D: Lais en l'intschess idrografic da l'En:
+
+| Nr. | Num | Autezza sur mar | Mesira dals peschs |
+|---|---|---|---|
+| 4001 | Lej da Segl, incl. Lej Giazöl | 1'797 m | 26 cm |
+| 4002 | Lej da Silvaplauna | 1'791 m | 26 cm |
+| 4003 | Lej da Champfèr | 1'791 m | 26 cm |
+| 4004 | Lej da San Murezzan | 1'768 m | 26 cm |
+| 4005 | Lägh dal Lunghin | 2'484 m | 24 cm |
+| 4006 | Lej Nair, Segl | 2'456 m | 24 cm |
+| 4007 | Lej Sgrischus | 2'618 m | 24 cm |
+| 4008 | Ils Lejins | 2'526 m | 24 cm |
+| 4009 | Lej da la Tscheppa | 2'616 m | 24 cm |
+| 4010 | Lej dal Güglia | 2'270 m | 24 cm |
+| 4011 | Lej da la Fuorcla | 2'489 m | 24 cm |
+| 4012 | Lej Ovis-chel | 1'793 m | 24 cm |
+| 4013 | Lej Nair, Silvaplauna | 1'864 m | 24 cm |
+| 4014 | Lej Marsch | 1'813 m | 24 cm |
+| 4015 | Lej dals Chöds | 2'153 m | 24 cm |
+| 4016 | Lej Suvretta | 2'602 m | 24 cm |
+| 4017 | Lej dal Rosatsch | 2'823 m | 24 cm |
+| 4018 | Lej da Staz | 1'809 m | 24 cm |
+| 4019 | Lej Alv | 2'525 m | 24 cm |
+| 4020 | Lej Nair, Puntraschigna (privat) | 2'223 m | privat |
+| 4021 | Lej Pitschen, Puntraschigna (privat) | 2'219 m | privat |
+| 4022 | Lej da Diavolezza | 2'573 m |  |
+| 4023 | Lej Minor | 2'361 m | 24 cm |
+| 4024 | Lej da la Pischa, Lej da la Pischa pitschen | 2'770 m | 24 cm |
+| 4025 | Lej Languard | 2'594 m | 24 cm |
+| 4026 | Lej Muragl | 2'713 m | 24 cm |
+| 4027 | Lej da Prüna, Lej da Prüna pitschen | 2'815 m |  |
+| 4029 | Lai da Ravais-ch Sur | 2'562 m | 24 cm |
+| 4030 | Lej da Fops | 2'663 m | 24 cm |
+| 4031 | Lago di Livigno | 1'805 m | 24 cm |
+| 4033 | Lai Blau, Guarda | 2'613 m | 24 cm |
+| 4034 | Lai Raduond | 2'338 m | 24 cm |
+| 4035 | Muot da Lais | 2'473 m | 24 cm |
+| 4036 | Lai Nair, Tarasp (privat) | 1'544 m | privat |
+| 4037 | Lai da Tarasp (privat) | 1'404 m | privat |
+| 4038 | Lai d'Immez, Sent | 2'834 m |  |
+| 4039 | Davo Lais | 2'591 m | 24 cm |
+| 4043 | Lej Grand, Val da Fain | 2'655 m | 24 cm |
+| 4090 | ulteriuras auas stagnantas |  | 24 cm |
+
+###### Art. A1-7 Regiun E: Intschess idrografic dal Rom (Val Müstair)
+
+<sup>1</sup> Regiun E: Intschess idrografic dal Rom (Val Müstair):
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 501 | Rom: funtauna – punt davos Chaunt, Valchava | 28 cm |
+| 502 | Rom: punt davos Chaunt, Valchava – cunfin naziunal | 28 cm |
+| 599 | ulteriuras auas currentas en la regiun E | 24 cm |
+
+<sup>2</sup> Regiun E: Lais en l'intschess idrografic dal Rom:
+
+| Nr. | Num | Autezza sur mar | Mesira dals peschs |
+|---|---|---|---|
+| 5001 | Lai da Rims (privat) | 2'396 m | privat |
+| 5090 | ulteriuras auas stagnantas |  | 24 cm |
+
+###### Art. A1-8 Regiun F: Intschess idrografic dal Poschiavino (Puschlav)
+
+<sup>1</sup> Regiun F: Intschess idrografic dal Poschiavino (Puschlav):
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 601 | Poschiavino: funtauna – Lago Braita | 24 cm |
+| 602 | Poschiavino: Lago Braita – sbuccada Val da Camp | 24 cm |
+| 603 | Poschiavino: sbuccada Val da Camp – punt La Scera, Permunt, sbuccada Valin de la Scera | 24 cm |
+| 604 | Poschiavino: punt La Scera, Permunt – restituziun da l'aua tar la centrala Robbia | 30 cm |
+| 605 | Poschiavino: restituziun da l'aua tar la centrala Robbia – Lago di Poschiavo | 30 cm |
+| 606 | Poschiavino: Lago di Poschiavo – punt Pergola | 30 cm |
+| 607 | Poschiavino: punt Pergola – cunfin naziunal | 30 cm |
+| 611 | Val da Camp: funtauna – tschiffada d'aua Salva, incl. affluents | 24 cm |
+| 612 | Val da Camp: tschiffada d'aua Salva – sbuccada Poschiavino | 24 cm |
+| 613 | Acqua da Pila | 24 cm |
+| 614 | Cavaliasch: funtauna – tschiffada d'aua Puntalta | 24 cm |
+| 615 | Cavaliasch: tschiffada d'aua Puntalta – sbuccada Poschiavino | 24 cm |
+| 616 | Varunasch | 24 cm |
+| 617 | Val d'Ursé | 24 cm |
+| 618 | Val Pedenale / Val da Selva, incl. affluents | 24 cm |
+| 619 | Val di Terman | 24 cm |
+| 620 | Saent | 24 cm |
+| 699 | ulteriuras auas currentas en la regiun F | 24 cm |
+
+<sup>2</sup> Regiun F: Lais en l'intschess idrografic dal Poschiavino:
+
+| Nr. | Num | Autezza sur mar | Mesira dals peschs |
+|---|---|---|---|
+| 6001 | Lago Campascio | 1'935 m | 24 cm |
+| 6002 | Lago Braita | 1'700 m | 24 cm |
+| 6003 | Lago Dügüral | 2'490 m | 24 cm |
+| 6004 | Lago Viola | 2'159 m | 24 cm |
+| 6005 | Lago Saoseo | 2'028 m | 24 cm |
+| 6006 | Lago Roan | 2'533 m | 24 cm |
+| 6007 | Lago Bianco | 2'181 m | 24 cm |
+| 6008 | Lago Crocetta | 2'307 m | 24 cm |
+| 6009 | Lago Ombra | 1'994 m | 24 cm |
+| 6010 | Laghi del Teo | 2'353 m | 24 cm |
+| 6011 | Lago di Poschiavo | 962 m | 30 cm |
+| 6012 | Lago Matt | 2'523 m | 24 cm |
+| 6013 | Lago Palü | 1'923 m | 24 cm |
+| 6090 | ulteriuras auas stagnantas |  | 24 cm |
+
+###### Art. A1-9 Regiun G: Intschess idrografic da la Maira (Bregaglia)
+
+<sup>1</sup> Regiun G: Intschess idrografic da la Maira (Bregaglia):
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 701 | Maira: funtauna – tschiffada d'aua ewz Maroz Dora | 26 cm |
+| 702 | Maira: tschiffada d'aua ewz Maroz Dora – sbuccada Orlegna | 26 cm |
+| 703 | Maira: sbuccada Orlegna – tschiffada d'aua Löbbia | 26 cm |
+| 704 | Maira: tschiffada d'aua Löbbia – punt Vicosoprano | 26 cm |
+| 705 | Maira: punt Vicosoprano – punt Castelmur, Coltura (Stampa) | 26 cm |
+| 706 | Maira: punt Castelmur, Coltura – cunfin naziunal | 26 cm |
+| 711 | Orlegna, incl. affluents | 26 cm |
+| 712 | Bondasca | 26 cm |
+| 799 | ulteriuras auas currentas en la regiun G | 24 cm |
+
+<sup>2</sup> Regiun G: Lais en l'intschess idrografic da la Maira:
+
+| Nr. | Num | Autezza sur mar | Mesira dals peschs |
+|---|---|---|---|
+| 7001 | Lägh pit da la Duana | 2'576 m |  |
+| 7002 | Lägh da la Duana | 2'466 m |  |
+| 7003 | Lägh da Cavloc | 1'907 m | 24 cm |
+| 7090 | ulteriuras auas stagnantas |  | 24 cm |
+
+###### Art. A1-10 Regiun H: Intschess idrografic da la Moesa
+
+<sup>1</sup> Regiun H1: Val Mesauc:
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 801 | Moesa: funtauna – Lago Isola, San Bernardin | 24 cm |
+| 802 | Moesa: Lago Isola, San Bernardin – tschiffada d'aua Corina, Pian San Giacomo | 24 cm |
+| 803 | Moesa: tschiffada d'aua Corina, Pian San Giacomo – punt Purlingheni, Mesauc | 26 cm |
+| 804 | Moesa: punt Purlingheni, Mesauc – restituziun da l'aua centrala Ovras electricas Mesauc, Soazza | 26 cm |
+| 805 | Moesa: restituziun da l'aua centrala Ovras electricas Mesauc, Soazza – tschiffada d'aua Tecnicama, Pian di Verdabbio | 26 cm |
+| 806 | Moesa: tschiffada d'aua Tecnicama, Pian di Verdabbio – cunfin chantunal | 26 cm |
+| 811 | Val de la Forcola | 24 cm |
+| 812 | Val d'Arbola / La Montogna | 24 cm |
+| 821 | Rià de Val Cama | 24 cm |
+| 831 | Val Grono | 24 cm |
+| 841 | Val di Roggiasca: funtauna – sbuccada Traversagna | 24 cm |
+| 842 | Traversagna: sbuccada Val di Roggiasca – punt Sant'Anna, Roveredo, incl. Val d'Albionasca e Val di March | 24 cm |
+| 843 | Traversagna: punt Sant'Anna – sbuccada Moesa | 26 cm |
+| 891 | ulteriuras auas currentas en la regiun H1 | 24 cm |
+
+<sup>2</sup> Regiun H2: Val Calanca:
+
+| Nr. | Num dal traject | Mesira dals peschs |
+|---|---|---|
+| 851 | Calancasca: funtauna – tschiffada d'aua Valbella | 22 cm |
+| 852 | Calancasca: tschiffada d'aua Valbella – punt Augio | 22 cm |
+| 853 | Calancasca: punt Augio – batschigl da fermada Molina, Buseno | 24 cm |
+| 854 | Calancasca: batschigl da fermada Molina, Buseno – sbuccada Moesa | 24 cm |
+| 861 | Campalesc | 22 cm |
+| 871 | Rià di Arvigo | 24 cm |
+| 881 | Boleder | 24 cm |
+| 892 | ulteriuras auas currentas en la regiun H2 | 22 cm |
+
+<sup>3</sup> Regiun H: Lais en l'intschess idrografic da la Moesa:
+
+| Nr. | Num | Autezza sur mar | Mesira dals peschs |
+|---|---|---|---|
+| 8001 | Laghetto Moesola | 2'062 m | 24 cm |
+| 8002 | Lago Isola, San Bernardin | 1'604 m | 24 cm |
+| 8003 | Lagh Doss | 1'652 m | 24 cm |
+| 8004 | Laghet de Lughezzasca | 2'116 m | 24 cm |
+| 8005 | Darbola, Lostallo | 1'152 m | nagina mesira |
+| 8006 | Laghet de Sambrog | 2'076 m | 24 cm |
+| 8007 | Lagh de Cama | 1'265 m | 24 cm |
+| 8008 | Laghit de la Boga | 1'957 m | 24 cm |
+| 8009 | Roggiasca, Roveredo | 955 m | nagina mesira |
+| 8010 | Lagh de Stabi | 2'292 m | 24 cm |
+| 8011 | Laghit di Pàssit (sut / sura) | 2'074 m / 2'078 m | 24 cm |
+| 8012 | Lagh de Trescolmen | 2'025 m | 24 cm |
+| 8013 | Lagh de Calvaresc | 2'214 m | 24 cm |
+| 8014 | Molina, Buseno | 687 m | 24 cm |
+| 8090 | ulteriuras auas stagnantas |  | 24 cm |
+
+## A1.3. MESIRAS MINIMALAS PER ULTERIURAS SPEZIAS DA PESCHS (ART. 20)
+
+###### Art. A1-11
+
+<sup>1</sup> Mesiras minimalas per ulteriuras spezias da peschs:
+
+- a) Salmelin da lai (SS):
+  - 1. nagina mesira: Lai da Tuma (1001), Lai Blau (1008), Blausee (1012), Flüesee (2012), Foppasee (2013), Lai da Ravais-ch Suot (2033)
+  - 2. Mesira 24 cm: tut las ulteriuras auas
+- b) Salmelin canadais / namaycush (NC):
+  - 1. Mesira 24 cm: Lai da Sontga Maria (1007), Lai Blau (1008), Zervreilasee (1015), Schwarzsee sura (2017), Schwarzsee sut (2018), Lai da Palpuogna (2030), Lago di Poschiavo (6011), Laghetto Moesola (8001), Lago Isola (8002), Lagh de Stabi (8010), Lagh de Trescolmen (8012)
+  - 2. nagina mesira: Lai dil Hirli (2024), Lai Negr sura (2031) e Lai Negr sut (2032), Lej da Segl (4001), Lej da Silvaplauna (4002), Lej da Champfèr (4003), Lej da San Murezzan (4004)
+  - 3. Mesira 30 cm: tut las ulteriuras auas
+- c) Litgiva giaglia (RB):
+  - 1. Mesira 24 cm: tut las auas stagnantas
+  - 2. Mesira 26 cm: Rain Alpin (301–305)
+  - 3. nagina mesira: tut las ulteriuras auas
+- d) Litschala (AE):
+  - 1. Mesira 35 cm: Rain Alpin (301 – 305), Lago di Livigno (4031)
+  - 2. Mesira 32 cm: tut las ulteriuras auas
+- e) Ulteriuras spezias da peschs che dastgan vegnir pigliadas:
+  - 1. nagina mesira: tut las auas
+
+# A2 Agiunta 2: Auas cun auters temps da pestga annuals (art. 12)
+
+###### Art. A2-1
+
+<sup>1</sup> En las suandantas auas cumenza la pestga il 1. da favrer:
+
+- a) Rain Alpin: restituziun da l'aua Ovra electrica Rehanau, Domat fin la punt da l'Oleodotto Vaz Sut (302 e 303) cun ina interrupziun dal 1. fin ils 30 d'avrigl sin ils suandants trajects:
+  - 1. extensiun dal Rain a Favugn
+  - 2. implant da glera Oldis – punt da Vaz sut
+- b) Landquart: sut la sbuccada da l'Arieschbach – ur dal Chlusfall (335 davent da la sbuccada da l'Arieschbach – 336)
+- c) Lais: Oldis (3008), Caluoriweiher (3010), Zizerser Weiher (3011)
+
+<sup>2</sup> En las suandantas auas cumenza la pestga il 1. da mars:
+
+- a) Rain Alpin: punt da l'Oleodotto Vaz Sut fin al cunfin chantunal (304 e 305) cun ina interrupziun dal 1. fin ils 30 d'avrigl sin il suandant traject:
+  - 1. punt da l'Oleodotto Vaz Sut – punt da Tardis (304)
+
+<sup>3</sup> En las suandantas auas cumenza la pestga il 15 da zercladur:
+
+- a) En: autezza da l'hotel Maloja Palace fin a la sbuccada en il Lej da Segl (401), tranter ils lais da la val da l'Engiadin'Ota (402 e 403, senza Lej Giazöl), tar la punt Surlej (tranter las tavlas da marcaziun) e da la deflussiun dal Lej da San Murezzan fin a la sbuccada da l'Ova Chamuera (405 e 406), incl. Lej da Spuondas e Lej da Gravatscha
+- b) Auas lateralas da l'En: Ova da Brattas (426), Ova Schlattain (427), Ova Cristansains / Ovel illas Islas (442)
+
+###### Art. A2-2
+
+<sup>1</sup> En las suandantas auas finescha la pestga ils 15 da settember:
+
+- a) Lai da Palpuogna (2030), lai da fermada Solis (2054), lai da fermada Isel, Arosa (3004), Lago di Poschiavo (6011)
+
+<sup>2</sup> En las suandantas auas finescha la pestga ils 30 da settember:
+
+- a) Rain Alpin: restituziun da l'aua Ovra electrica Rehanau a Domat fin al cunfin chantunal (302–305)
+- b) En: autezza da l'hotel Maloja Palace fin a la sbuccada en il Lej da Segl (401), tranter ils lais da la val da l'Engiadin'Ota (402 e 403, senza Lej Giazöl), tar la punt Surlej (tranter las tavlas da marcaziun) e da la deflussiun dal Lej da San Murezzan fin a la sbuccada da l'Ova Chamuera (405 e 406), incl. Lej da Spuondas e Lej da Gravatscha
+- c) Lej da Segl (4001), Lej da Silvaplauna (4002), Lej da Champfèr (4003), Lej da San Murezzan (4004)
+
+# A3 Agiunta 3: Territoris da schanetg (art. 13)
+
+###### Art. A3-1
+
+<sup>1</sup> La preschentaziun cartografica dal perimeter dals territoris da schanetg è publitgada en furma electronica sin la pagina d'internet da l'Uffizi da chatscha e pestga (UCP) (www.ajf.gr.ch).
+
+###### Art. A3-2
+
+<sup>1</sup> Intschess idrografic dal Rain Anteriur:
+
+- a) Rain Anteriur davent da la tschiffada d'aua Sedrun, Tujetsch, fin a la sbuccada Drun da Sedrun
+- b) Rain Anteriur davent da Disla, Mustér, fin a la sbuccada da l'Ual Val Russein
+- c) Rain Anteriur davent da la tschiffada dal Rain a Tavanasa, Breil, fin a la punt a Mutteins
+- d) Rein da Cristallina davent da la confluenza da la Val Casatscha e da la Val Uffiern fin a la sbuccada da la Val la Puoza
+- e) Ual Val Mulinaun, Sumvitg, davent da la via per Surrein fin al Rain Anteriur
+- f) Ferrera, Trun, davent da la scrinaria Maissen fin al Rain Anteriur
+- g) Ual da Dardin, Breil
+- h) Flem: Lag da Breil fin a la sbuccada en il Schmuèr
+- i) Schmuèr: afflussiun dal Flem fin a la sbuccada en il Rain Anteriur
+- j) Valaterbach, Rueun, davent da la lingia da la Viafier retica fin al Rain Anteriur
+- k) Ual Val Tiarm, Degen, Vignogn
+- l) Rein da Val S. Pieder, Val S. Pieder, davent da la sbuccada dal Hansjolatobel sid fin a la sbuccada dal Träitobel
+- m) Rein da Medel davent da punt per Mutschnengia fin a la punt da la via chantunala
+- n) Las suandantas auas pitschnas:
+  - 1. aual «Las Rueras», Tujetsch
+  - 2. ils lajets ed auals da Fontanivas, Mustér
+  - 3. Ual da Disla, Mustér
+  - 4. biotop Salischinas, Sumvitg
+  - 5. ils auals da Gravas e da Lumneins, Trun
+  - 6. batschigl da calmar dal lai da fermada da Breil
+  - 7. Ual da Mulin, Castrisch, da la cascada da Sevgein engiu
+  - 8. Bodenbach, Val S. Pieder
+  - 9. Ual da Laghet, Trin Mulin
+  - 10. Davos Munts, Vella
+  - 11. lajet a Divrein, Vignogn
+  - 12. lai d'accumulaziun Nagens, Laax
+
+<sup>2</sup> Intschess idrografic dal Rain Posteriur:
+
+- a) Gelgia a l'entrada dal vitg da Beiva, Motta la Cresta, fin a la punt tar il runal Tua
+- b) Gelgia davent dals Lajets da Rona fin a la sbuccada da l'aual Livizung, Rona, pestga d'estga permessa
+- c) Gelgia da la punt da la staziun da val da las Telefericas Savognin fin Saletscha
+- d) Alvra davent da la punt Bellaluna fin a la punt Frevgias, Filisur
+- e) Dischmabach da Gadenstättli da l'aual giu fin a la nova punt Chaiseren
+- f) Landwasser (Schmelzboden) davent da la barriera da la veglia Zügenstrasse dal flum giu fin a la punt da la veglia via chantunala
+- g) Landwasser davent dal viaduct da la Viafier retica a Filisur fin a la sbuccada en l'Alvra
+- h) Madrischer Rhein: Hohenhaus fin Ramsa
+- i) Rain Posteriur tranter la punt pendenta sur la Chavorgia da la Viamala fin a la punt da crap Rania
+- j) Las suandantas auas pitschnas:
+  - 1. Marschinbach / Häfelibach, Hiterrhein
+  - 2. Trösbach / Grossmattbächli, Hinterrhein
+  - 3. Rütibach, Nufenen
+  - 4. Aebibach, Medel (Valragn)
+  - 5. Erlenbächli e lajets, Spleia
+  - 6. aual da Mulegn, Andeer
+  - 7. aual da Clugen e lajets, Clugen
+  - 8. aualet da Pignia e lajets, Pignia
+  - 9. chanal da la Nolla: Tusaun-Giuvaulta
+  - 10. Maseinerbach
+  - 11. Ual da Suden
+  - 12. Kettbach, Cazas
+  - 13. lajet da S. Martin, Cazas
+  - 14. chanal da Realta (Sagabach), Realta
+  - 15. chanal da Realta Sut, Realta Sut
+  - 16. aual da Pardisla / aual da Dusch, Rodels
+  - 17. aual da Giuvaulta, Giuvaulta
+  - 18. aual da Panaduz cun Lag, Panaduz
+  - 19. laiets da Rona, Rona (pestga d'estga permessa)
+  - 20. aual La Sané cun lajet Islas, Alvagni
+  - 21. aual Tgesa Lunga, Alvagni
+  - 22. lajets da Surava ed aualet, Surava
+  - 23. aualet dal stan da tir, Surava
+  - 24. aualet Weisskreuz, Surava
+  - 25. Islabächli, Tavau Isla
+  - 26. lajets Furrenweiher (incl. aualet), Tavau Frauenkirch
+  - 27. tut ils affluents dal Lai / Heidsee
+
+<sup>3</sup> Intschess idrografic dal Rain Alpin:
+
+- a) Rain Alpin davent da la punt da l'Oleodotto a Domat fin a las tavlas da scumond sut la centrala da l'Ovra electrica Rehanau, Domat, sco er chanal d'aua gronda da la Axpo Hydro Surselva SA
+- b) Aual da funtauna Friewies, Vaz sut
+- c) Rain alpin da tuttas duas varts dal sectur Friewies (guardar extract da la charta 1)
+- d) Lai artifizial Herti, Vaz sut
+- e) Schwarzsee ad Arosa
+- f) Plessur davent da la punt Prätschwald fin a la Walkabrücke (Palätsch), Langwies
+- g) Landquart davent da la punt Gulfia fin a la punt da Serneus, Serneus
+- h) Landquart, riva dretga, davent da la sbuccada da l'Arieschbach fin a Fideris Station (mo dal 1. da favrer fin ils 30 d'avrigl)
+- i) Las suandantas auas pitschnas:
+  - 1. Ratennabach, Tumein
+  - 2. Maranerbach, Arosa
+  - 3. Seewässerli davent dal Schwarzsee a Laret fin al Stützalpbach
+  - 4. Garfiunerbächli, Claustra
+  - 5. Rohrbächli, Claustra
+  - 6. Seewässerli, Claustra
+  - 7. Parzelvabächli, Serneus
+  - 8. Schanännbächli, Fideris
+  - 9. Stelsersee, Schiers
+  - 10. Krebsengraben, Grüsch
+  - 11. Schwellibächli, Grüsch
+  - 12. Islabach e Ried, Seewis-Valzeina
+  - 13. Gätziloch, Seewis-Valzeina
+  - 14. Sagabach, Seewis-Valzeina
+  - 15. Hellbächli, Davosersee
+  - 16. Schwelldämmer (Neugüeter Maiavilla)
+  - 17. Siechastuda, Jenins
+  - 18. auas pitschnas Rheinaue, Trimmis (senza lai da far bogn) tar il Caluoriweiher
+  - 19. lais da la plazza da golf da Domat (pestga d'estga permessa)
+
+<sup>4</sup> Intschess idrografic da l'En:
+
+- a) En davent da la deflussiun dal Lej da Segl fin al Lej Giazöl
+- b) Vart dretga dal sectur da sbuccada da la Fedacla en il Lej da Silvaplauna
+- c) En tar la serra en la Buocha d'Sela (observar la signalisaziun al lieu)
+- d) En tar la sbuccada en il Lej da San Murezzan
+- e) En davent da la chavorgia da Charnadüra fin sper la centrala Islas
+- f) Ova da Chasellas davent da la Via Somplaz, entir territori dals Pros da God, fin a la confluenza cun l'Ova da Suvretta
+- g) Lajet tar la Piscicultura chantunala San Murezzan
+- h) Ova Cristansains / Ovel illas Islas: lajets da l'Uniun da pestga Engiadin'Ota fin a la sbuccada en l'En
+- i) Aual da prada Palüds sid fin al Lej da Saletschas
+- j) En a Zernez davent da la Punt Nouva fin a la sbuccada dal Spöl
+- k) schanugl da l'En sur la sbuccada da la Brancla fin a Punt da la Resgia (aua nr. 412F, guardar extract da la charta 2) (pestga cun mustgas permessa)
+- l) Spöl sur il lai da fermada Ova Spin
+- m) En davent da la serra a Pradella, inclusiv agid d'ascensiun per ils peschs, fin a la sbuccada da l'Aua da Val d'Uina
+- n) Deflussiun da la centrala da l'Ovra electrica Susch fin a la sbuccada en l'En
+- o) Las auas en il Parc naziunal
+
+<sup>5</sup> Intschess idrografic dal Rom:
+
+- a) Rom a Fuldera davent da la punt dal sviament fin a la proxima punt da lain (Resia) sut Fuldera
+- b) Aua da Chasuras, Tschierv
+- c) Aual da prada Ramuschins a Palüds, Fuldera
+- d) ils auals da funtauna en la zona umida da Sta. Maria, a dretga dal Rom davent da la punt tar la resgia fin a la punt per peduns a Sielva
+- e) Aual da prada Podestà a Surrom, Müstair
+- f) Aua da Clenga, Müstair
+
+<sup>6</sup> Intschess idrografic dal Poschiavino:
+
+- a) Poschiavino a Poschiavo, davent da la punt Cimavilla fin a la punt San Bartolomeo
+- b) Las suandantas auas pitschnas:
+  - 1. Botul, Canton
+  - 2. Parabogl, Le Prese
+  - 3. Acquasella, Le Prese
+  - 4. Val da Prada, Prada
+  - 5. Val da Camp, entir sectur da la tschiffada d'aua da la Repower a Salva, incl. aual lateral cun aua da dotaziun
+
+<sup>7</sup> Intschess idrografic da la Maira:
+
+- a) Maira da la tschiffada d'aua Löbbia fin al cunfin naziunal
+- b) Las suandantas auas pitschnas:
+  - 1. aual da prada Agnè, Stampa
+  - 2. aual da prada Tuff, Bondo
+  - 3. aua da funtauna Ägua da Lera, incl. lajets (Bondasca)
+
+<sup>8</sup> Intschess idrografic da la Moesa:
+
+- a) Moesa en il territori Pascoletto a Grono, davent da la sbuccada da l'aual da la Val Leggia fin a la punt d'Oltra, inclusiv biotops
+- b) Moesa davent da Giumella a San Vittore (tavla da scumond) fin al cunfin chantunal
+- c) Calancasca davent da la sbuccada da l'aual Rodè fin a la punt da Cauco
+- d) Zona umida Pascol Grand, San Vittore
+- e) Zona umida Sgravér Fornas, San Vittore
+- f) Las suandantas auas pitschnas:
+  - 1. chanal artifizial da Seda e lajet, Pian San Giacomo
+  - 2. Cappella, Lostallo
+  - 3. Rià di Mondan, Cabbiolo
+  - 4. Fiumegia, inclusiv lajets, Cama
+  - 5. Acquina, Augio
+  - 6. biotop Rodè, Cauco
+  - 7. Pian d'Alne, Cauco
+
+###### Art. A3-3
+
+<sup>1</sup> Extract da la charta 1: Territori da schanetg C3 (observar la signalisaziun al lieu):
+
+[Bild]
+
+<sup>2</sup> Extract da la charta 2: Traject da pestga cun mustgas a l'En D10, aua nr. 412F (observar la signalisaziun al lieu):
+
+[Bild]
+
+# A4 Agiunta 4: Multas disciplinaras (art. 43 al. 2)
+
+###### Art. A4-1
+
+<sup>1</sup> Ir a pestga:
+
+- a) Pestgar senza patenta valaivla (art. 5 al. 1 LCP; art. 6 al. 1 PP): fr. 500.00
+- b) Pigliar spezias da peschs e da giombers ch'èn protegidas tenor il dretg chantunal u tenor il dretg federal (art. 3 PP, art. 2a OLFP), per pesch: fr. 150.00
+- c) Cuntravenziuns cun pratitgar il dretg da pestgar sut surveglianza (art. 6 LCP; art. 10 PP): fr. 200.00
+- d) Betg avair cun sai resp. betg preschentar la patenta da pestga, il document persunal u l'attest davart las enconuschientschas da la materia (art. 6 al. 2 PP): fr. 50.00
+- e) Betg avair cun sai resp. betg preschentar la statistica da pestga (art. 6 al. 2 PP): fr. 100.00
+- f) Inobservanza da las disposiziuns davart il dretg d'entrar guatond en las auas per ir a pestga (art. 8 PP): fr. 100.00
+- g) Pratitgar la pestga d'exercizi senza permissiun (art. 9 PP): fr. 100.00
+
+<sup>2</sup> Scumonds da pestga:
+
+- a) Inobservanza dals temps da pestga annuals (art. 11 ed art. 12 PP): fr. 100.00
+- b) Pigliar peschs durant il temp da schanetg (art. 14 ed art. 15 PP), per pesch: fr. 100.00
+- c) Inobservanza dal scumond da pestgar durant la notg (art. 16 PP): fr. 100.00
+- d) Inobservanza da la restricziun temporala da la pestga en auas sin stabiliments da golf (art. 17 PP): fr. 100.00
+- e) Cuntravenziun cunter il scumond da pestgar en auas privatas (art. 7 PP): fr. 200.00
+- f) Pestgar en batschigls da tratga e da conservar (art. 4 PP): fr. 500.00
+- g) Pestgar entaifer l'intschess d'agids da migraziun per peschs (art. 5 PP): fr. 200.00
+- h) Ir a pestga e pigliar peschs d'estga en territoris da schanetg (art. 13 PP): fr. 200.00
+
+<sup>3</sup> Mesira dals peschs, cuntravenziuns cunter las prescripziuns davart las mesiras dals peschs per:
+
+- a) la litgiva d'aual e da lai (art. 18 al. 1 ed art. 19 PP), per pesch: fr. 100.00
+- b) il salmelin da lai, il salmelin canadais, la litgiva giaglia e la litschala (art. 18 al. 1 ed art. 20 PP), per pesch: fr. 100.00
+
+<sup>4</sup> Dumber da peschs ch'ins dastga pigliar:
+
+- a) Inobservanza da la limita da peschs ch'ins dastga pigliar per di (art. 22 al. 1 fin 6 PP), per pesch: fr. 100.00
+- b) Inobservanza da la limita da peschs ch'ins dastga pigliar per stagiun (art. 22 al. 7 PP): fr. 250.00
+
+<sup>5</sup> Utensils da pestga e metodas da pestgar:
+
+- a) Pestgar senza utensil da pestga (art. 25 PP): fr. 100.00
+- b) Pestgar a medem temp cun plirs utensils da pestga (art. 26 al. 1 PP): fr. 150.00
+- c) Betg survegliar utensils da pestga cun ir a pestga (art. 26 al. 2 PP): fr. 150.00
+- d) Engrevgiar la corda da pestgar en l'En (art. 26 al. 3 PP): fr. 300.00
+- e) Avair cun sai cuntracrutschs (art. 27 al. 1 PP): fr. 50.00
+- f) Duvrar cuntracrutschs (art. 27 al. 1 PP): fr. 250.00
+- g) Pestgar cun crutschs cun pli che trais pizs (art. 27 al. 2 PP): fr. 150.00
+- h) Duvrar crutschs cun plirs pizs en trajects d'auas inditgads (art. 27 al. 3 PP): fr. 150.00
+- i) Cuntravenziun cunter la pestga cun bartga (art. 28 PP): fr. 250.00
+- j) Diever d'utensils betg permess en trajects da pestga cun mustgas (art. 29 PP): fr. 100.00
+- k) Applicaziun da metodas betg permessas per pigliar peschs (art. 30 al. 1 lit. a–d PP): fr. 150.00
+- l) Pigliar peschs cun l'intenziun da puspè als laschar liber (art. 30 al. 2 PP): fr. 150.00
+
+<sup>6</sup> Tractar peschs pigliads:
+
+- a) Betg tractar peschs pigliads tenor ils basegns dals animals (art. 31 ed art. 32 PP): fr. 100.00
+- b) Designaziun mancanta da clasiras (art. 32 al. 3 PP): fr. 50.00
+- c) Betg svidar a temp clasiras (art. 32 al. 3 PP): fr. 100.00
+
+<sup>7</sup> Peschs d'estga:
+
+- a) Duvrar frillas vivas sco estga (art. 33 al. 1 PP): fr. 250.00
+- b) Duvrar spezias da peschs betg permessas sco estga (art. 33 al. 1 PP): fr. 150.00
+- c) Duvrar macrofauna d'aua sco estga (art. 33 al. 2 PP): fr. 100.00
+- d) Pigliar peschs d'estga ordaifer il temp permess (art. 34 al. 1 PP): fr. 150.00
+- e) Betg duvrar nassas u buttiglias da peschs d'estga, sco ch'ellas pon vegnir cumpradas sin la fiera (art. 34 al. 2 PP): fr. 100.00
+- f) Denominaziun mancanta vi da nassas u vi da buttiglias da peschs d'estga (art. 34 al. 2 PP): fr. 50.00
+- g) Duvrar plirs utensils da pestga (art. 34 al. 3 PP): fr. 150.00
+- h) Metter enavos peschs d'estga en in'aua (art. 34 al. 4 PP): fr. 100.00
+- i) Auzar nunautorisadamain nassas u buttiglias da peschs d'estga (art. 35 PP): fr. 100.00
+- j) Repopular u pigliar peschs d'estga en lajets d'amfibis designads correspundentamain (art. 36 PP): fr. 200.00
+- k) Inobservanza dal scumond d'estgas natiralas (art. 37 PP): fr. 100.00
+
+<sup>8</sup> Statistica da pestga:
+
+- a) Betg emplenir correctamain la statistica da pestga avant il cumenzament da la pestga (art. 39 al. 1 PP): fr. 50.00
+- b) Betg endatar immediatamain ils peschs pigliads permess en la statistica da pestga u en la «app da pestga» (art. 39 al. 2 PP), per pesch: fr. 50.00
+- c) Tralaschar da consegnar la carta da statistica u il cudeschet da statistica (art. 36b LCP; art. 40 PP): fr. 100.00
+- d) Consegnar memia tard la carta da statistica u il cudeschet da statistica (art. 36b LCP; art. 40 PP): fr. 50.00
+- e) Autras cuntravenziuns cunter far correctamain la statistica da pestga (art. 39 al. 6 PP): fr. 50.00
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-10-12-2019
-24-11-2020
-24-11-2020
-24-11-2020
-24-11-2020
-24-11-2020
-24-11-2020
-24-11-2020
-05-12-2022
-05-12-2022
-05-12-2022
-05-12-2022
-05-12-2022
-05-12-2022
-05-12-2022
-05-12-2022
-05-12-2022
-05-12-2022
-05-12-2022
-05-12-2022
-05-12-2022
-05-12-2022
 
-12
-
-Entrada en vigur
-01-01-2020
-01-01-2021
-01-01-2021
-01-01-2021
-01-01-2021
-01-01-2021
-01-01-2021
-01-01-2021
-01-01-2023
-01-01-2023
-01-01-2023
-01-01-2023
-01-01-2023
-01-01-2023
-01-01-2023
-01-01-2023
-01-01-2023
-01-01-2023
-01-01-2023
-01-01-2023
-01-01-2023
-01-01-2023
-
-Element
-relasch
-Art. 29 al. 1
-Art. 29 al. 2
-Art. 39 al. 2
-Agiunta 1
-Agiunta 2
-Agiunta 3
-Agiunta 4
-Art. 22 al. 1
-Art. 22 al. 2
-Art. 22 al. 3
-Art. 31 al. 3
-Art. 31 al. 4
-Art. 32 al. 1
-Art. 32 al. 3
-Art. 34 al. 1
-Art. 34 al. 4
-Art. 37 al. 2
-Agiunta 1
-Agiunta 2
-Agiunta 3
-Agiunta 4
-
-Modificaziun
-emprima versiun
-midada
-integraziun
-midada
-midada dal cuntegn
-midada dal cuntegn
-midada dal cuntegn
-midada dal cuntegn
-midada
-midada
-aboliziun
-midada
-integraziun
-midada
-midada
-midada
-midada
-integraziun
-midada dal cuntegn
-midada dal cuntegn
-midada dal cuntegn
-midada dal cuntegn
-
-Publicaziun en la CUL
-2019-031
-2020-056
-2020-056
-2020-056
-2020-056
-2020-056
-2020-056
-2020-056
-2022-041
-2022-041
-2022-041
-2022-041
-2022-041
-2022-041
-2022-041
-2022-041
-2022-041
-2022-041
-2022-041
-2022-041
-2022-041
-2022-041
-
-760.155
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 10-12-2019 | 01-01-2020 | relasch | emprima versiun | 2019-031 |
+| 24-11-2020 | 01-01-2021 | Art. 29 al. 1 | midada | 2020-056 |
+| 24-11-2020 | 01-01-2021 | Art. 29 al. 2 | integraziun | 2020-056 |
+| 24-11-2020 | 01-01-2021 | Art. 39 al. 2 | midada | 2020-056 |
+| 24-11-2020 | 01-01-2021 | Agiunta 1 | midada dal cuntegn | 2020-056 |
+| 24-11-2020 | 01-01-2021 | Agiunta 2 | midada dal cuntegn | 2020-056 |
+| 24-11-2020 | 01-01-2021 | Agiunta 3 | midada dal cuntegn | 2020-056 |
+| 24-11-2020 | 01-01-2021 | Agiunta 4 | midada dal cuntegn | 2020-056 |
+| 05-12-2022 | 01-01-2023 | Art. 22 al. 1 | midada | 2022-041 |
+| 05-12-2022 | 01-01-2023 | Art. 22 al. 2 | midada | 2022-041 |
+| 05-12-2022 | 01-01-2023 | Art. 22 al. 3 | aboliziun | 2022-041 |
+| 05-12-2022 | 01-01-2023 | Art. 31 al. 3 | midada | 2022-041 |
+| 05-12-2022 | 01-01-2023 | Art. 31 al. 4 | integraziun | 2022-041 |
+| 05-12-2022 | 01-01-2023 | Art. 32 al. 1 | midada | 2022-041 |
+| 05-12-2022 | 01-01-2023 | Art. 32 al. 3 | midada | 2022-041 |
+| 05-12-2022 | 01-01-2023 | Art. 34 al. 1 | midada | 2022-041 |
+| 05-12-2022 | 01-01-2023 | Art. 34 al. 4 | midada | 2022-041 |
+| 05-12-2022 | 01-01-2023 | Art. 37 al. 2 | integraziun | 2022-041 |
+| 05-12-2022 | 01-01-2023 | Agiunta 1 | midada dal cuntegn | 2022-041 |
+| 05-12-2022 | 01-01-2023 | Agiunta 2 | midada dal cuntegn | 2022-041 |
+| 05-12-2022 | 01-01-2023 | Agiunta 3 | midada dal cuntegn | 2022-041 |
+| 05-12-2022 | 01-01-2023 | Agiunta 4 | midada dal cuntegn | 2022-041 |
+| 08-12-2025 | 01-01-2026 | Art. 2 | midada dal titel | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 2 al. 1 | midada | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 3 al. 2 | midada | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 8 al. 2 | midada | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 14 al. 1 | midada | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 15 al. 1 | midada | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 22 al. 4 | midada | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 22 al. 5 | midada | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 22 al. 6 | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 22 al. 7 | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 22 al. 8 | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 23 al. 1, d) | midada | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 23 al. 1, e) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 27 al. 3 | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 31 al. 1 | midada | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 33 | midada dal titel | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 33 al. 2 | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 34 | midada dal titel | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 34 al. 1 | midada | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1 | midada | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, a) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, b) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, c) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, d) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, e) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, f) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, g) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, h) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, i) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, j) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, k) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, l) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, m) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, n) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, o) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, p) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, q) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, r) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 1, s) | integraziun | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 37 al. 2 | midada | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Art. 39 al. 2 | midada | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Agiunta 1 | midada dal cuntegn | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Agiunta 2 | midada dal cuntegn | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Agiunta 3 | midada dal cuntegn | 2025-063 |
+| 08-12-2025 | 01-01-2026 | Agiunta 4 | midada dal cuntegn | 2025-063 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Art. 22 al. 1
-Art. 22 al. 2
-Art. 22 al. 3
-Art. 29 al. 1
-Art. 29 al. 2
-Art. 31 al. 3
-Art. 31 al. 4
-Art. 32 al. 1
-Art. 32 al. 3
-Art. 34 al. 1
-Art. 34 al. 4
-Art. 37 al. 2
-Art. 39 al. 2
-Agiunta 1
-Agiunta 1
-Agiunta 2
-Agiunta 2
-Agiunta 3
-Agiunta 3
-Agiunta 4
-Agiunta 4
 
-Conclus
-10-12-2019
-05-12-2022
-05-12-2022
-05-12-2022
-24-11-2020
-24-11-2020
-05-12-2022
-05-12-2022
-05-12-2022
-05-12-2022
-05-12-2022
-05-12-2022
-05-12-2022
-24-11-2020
-24-11-2020
-05-12-2022
-24-11-2020
-05-12-2022
-24-11-2020
-05-12-2022
-24-11-2020
-05-12-2022
-
-Entrada en vigur
-01-01-2020
-01-01-2023
-01-01-2023
-01-01-2023
-01-01-2021
-01-01-2021
-01-01-2023
-01-01-2023
-01-01-2023
-01-01-2023
-01-01-2023
-01-01-2023
-01-01-2023
-01-01-2021
-01-01-2021
-01-01-2023
-01-01-2021
-01-01-2023
-01-01-2021
-01-01-2023
-01-01-2021
-01-01-2023
-
-Modificaziun
-emprima versiun
-midada
-midada
-aboliziun
-midada
-integraziun
-midada
-integraziun
-midada
-midada
-midada
-midada
-integraziun
-midada
-midada dal cuntegn
-midada dal cuntegn
-midada dal cuntegn
-midada dal cuntegn
-midada dal cuntegn
-midada dal cuntegn
-midada dal cuntegn
-midada dal cuntegn
-
-Publicaziun en la CUL
-2019-031
-2022-041
-2022-041
-2022-041
-2020-056
-2020-056
-2022-041
-2022-041
-2022-041
-2022-041
-2022-041
-2022-041
-2022-041
-2020-056
-2020-056
-2022-041
-2020-056
-2022-041
-2020-056
-2022-041
-2020-056
-2022-041
-
-13
-
-760.155-A1
-
-Agiunta 1: Numeraziun da las auas e mesiras dals peschs
-(art. 2, art. 19 ed art. 20)
-(Versiun dal 1. da schaner 2023)
-
-I. Remartgas introductivas
-
-A. NUMERS DA LAS AUAS
-Ils numers da las auas èn ordinads tenor intschess idrografics. Per part èn ils intschess
-idrografics anc sutdividids en regiuns. Bunamain tut las auas da peschs han in agen
-numer. Tut las ulteriuras auas d'ina regiun respectivamain d'in intschess idrografic èn
-mintgamai resumadas en in numer spezial. Quests numers collectivs figureschan sco
-cifras da 90 (p.ex. 191, 292) a la fin d'ina regiun respectivamain d'in intschess
-idrografic.
-Auas currentas han in numer da trais cifras, auas stagnantas in numer da quatter cifras.
-Singulas auas stagnantas vegnan attribuidas a l'aua currenta appartegnenta (p.ex. Lej
-da Sax u Lej da Gravatscha). Per mintga intschess idrografic èn las auas numeradas
-da surengiu. L'emprima cifra dal numer da l'aua mussa l'appartegnientscha da questa
-aua ad in tschert intschess idrografic: 1 = Rain anteriur, 2 = Rain posteriur, 3 = Rain
-alpin, 4 = En, 5 = Rom, 6 = Poschiavino, 7 = Maira, 8 = Moesa.
-
-B.
-
-MESIRAS PER LITGIVAS D'AUAL E DA LAI
-
-valur singula (p.ex. 28 cm) = mesira minimala dals peschs
-indicaziun d'in spectrum (p.ex. 26 – 34 cm) = permess èn peschs entaifer questas
-mesiras
-privat = qua valan las prescripziuns tenor il dretg da pestga privat
-nagina indicaziun = aua senza populaziun da litgivas d'aual u da lai
-Mesiras per litgivas d'aual e da lai che divergeschan da 24 cm èn scrittas grass!
-
-1
-
-760.155-A1
-II. Numers da las auas e mesiras per litgivas d'aual e da lai
-(art. 2 ed art. 19)
-
-A. INTSCHESS IDROGRAFIC DAL RAIN ANTERIUR
-A1. Rain anteriur sur Glion
-Nr.
-
-Num dal traject
-
-101
-
-Rain anteriur: funtauna – sbuccada ual Val Val,
-incl. affluents
-Rain anteriur: sbuccada ual Val Val – tschiffada d'aua Ovra
-electrica Sedrun
-Rain anteriur: tschiffada d'aua Ovra electrica Sedrun –
-sbuccada Rein da Medel
-Rain anteriur: sbuccada Rein da Medel – sbuccada ual Val
-Russein
-Rain anteriur: sbuccada ual Val Russein – tschiffada d'aua
-Tavanasa
-Rain anteriur: tschiffada d'aua Tavanasa – restituziun da
-l'aua Ovra electrica Glion
-Ual Val Val
-Rein da Curnera incl. affluents
-Aua da Val Giuv
-Ual da Milà
-Ual Strem
-Rein da Nalps
-Ual Gierm
-Ual da Segnas incl. affluents
-Rein da Medel: Lai da Sontga Maria – sbuccada Rein da
-Cristallina
-Rein da Medel: sbuccada Rein da Cristallina – tschiffada
-d'aua Baselgia
-Rein da Medel: tschiffada d'aua Baselgia – Rain anteriur
-Rein da Cristallina
-Rein da Plattas
-Ual Acletta incl. affluents
-Ual Val Russein: funtauna – Lag da Barcuns, incl. affluents
-
-102
-103
-104
-105
-106
-111
-112
-113
-114
-115
-116
-117
-118
-121
-122
-123
-124
-125
-131
-132
-2
-
-Mesira dals
-peschs (cm)
-24
-24
-26 – 34
-26 – 34
-26 – 34
-26 – 34
-24
-24
-24
-24
-24
-24
-24
-24
-22
-26
-26 – 34
-24
-24
-24
-24
-
-760.155-A1
-133
-136
-137
-138
-141
-142
-143
-144
-145
-146
-147
-148
-151
-152
-153
-154
-155
-156
-191
-
-Ual Val Russein: Lag da Barcuns – Rain anteriur
-Rein da Sumvitg: funtauna – Lag da Runcahez,
-incl. affluents
-Rein da Sumvitg: Lag da Runcahez – sbuccada Rain
-anteriur
-Ual Val Vallesa / ual Acla Mulin
-Ual Val Mulinaun / ual Val Luven
-Ual Ferrera incl. affluents
-Ual Zavragia
-Ual da Schlans / ual Greppa Tuna
-Ual da Lumneins / ual Runtget
-Tscharbach incl. affluents
-St. Petersbach
-Valaterbach
-Flem: funtauna – Lag da Breil
-Flem: Lag da Breil – sbuccada Schmuèr, incl. affluents (ual
-da Foppas, ual da Ladral)
-Schmuèr
-Ual Val da Siat
-Ual da Ruschein / ual da Ladir
-Ual Val Rabius
-ulteriuras auas en la regiun A1
-
-24
-24
-
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-28
-24
-24
-24
-24
-24
-24
-
-A2. Val Lumnezia / Val S. Pieder
-Nr.
-
-Num dal traject
-
-161
-162
-
-Glogn: funtauna – sbuccada Aua Diesrut
-Glogn: sbuccada Aua Diesrut – sbuccada Rein da Val
-S. Pieder
-Glogn: sbuccada Rein da Val S. Pieder – sbuccada Rain
-anteriur
-Aua Diesrut
-Aua da Cavel
-Rein da Val S. Pieder: funtauna – lai da fermada Zervreila
-Rein da Val S. Pieder: lai da fermada Zervreila (sut il
-batschigl da calmar) – sbuccada Ganibach
-Rein da Val S. Pieder: sbuccada Ganibach – sbuccada
-Tomülbach
-
-163
-164
-165
-166
-167
-168
-
-Mesira dals
-peschs (cm)
-26
-26
-26
-26
-24
-24
-24
-26
-
-3
-
-760.155-A1
-169
-170
-171
-172
-173
-192
-
-Rein da Val S. Pieder: sbuccada Tomülbach – sbuccada
-Glogn
-Canalbach
-Guraletschbach
-Peilerbach
-Tomülbach
-ulteriuras auas en la regiun A2
-
-26
-24
-24
-24
-24
-24
-
-A3. Rain anteriur sut Glion incl. Val Stussavgia
-Mesira dals
-peschs (cm)
-
-Nr.
-
-Num dal traject
-
-107
-
-Rain anteriur: restituziun da l'aua Ovra electrica Glion –
-sbuccada Rabiusa (Val Stussavgia)
-Rain anteriur: sbuccada Rabiusa (Val Stussavgia) – punt
-d'atschal tar il chastè da Rehanau
-Ual Val da Schluein / ual da Falera
-Ual da Mulin incl. affluents (ual da Draus / ual Val
-Buglina)
-Rabiusa: Turrahus – tschiffada d'aua Stussavgia Plaz
-Rabiusa: tschiffada d'aua Stussavgia Plaz – lai da fermada
-Egschi
-Rabiusa: lai da fermada Egschi – sbuccada Rain anteriur
-Carnusabach
-Flem: funtauna – restituziun da l'aua Ovra electrica Flem
-Flem: restituziun da l'aua Ovra electrica Flem – tschiffada
-d'aua Pintrun
-Flem: tschiffada d'aua Pintrun – sbuccada Rain anteriur
-Turnigla
-ulteriuras auas en la regiun A3
-
-108
-175
-176
-177
-178
-179
-180
-181
-182
-183
-184
-193
-
-26 – 34
-26 – 34
-24
-24
-24
-24
-26
-24
-24
-26 – 34
-26 – 34
-24
-24
-
-Lais en l'intschess idrografic dal Rain anteriur
-Nr.
-
-Num
-
-1001
-1002
-1003
-1004
-
-Lai da Tuma
-Lai da Maighels
-Lai Urlaun
-Lai Carin
-
-4
-
-Autezza sur mar (m)
-2345
-2244
-2248
-2255
-
-Mesira dals
-peschs (cm)
-24
-24
-24
-24
-
-760.155-A1
-1005
-1006
-1007
-1008
-1009
-1010
-1012
-1013
-1014
-1015
-1016
-1017
-1018
-1019
-1020
-1021
-1022
-1023
-
-B.
-
-Lai da Curnera
-Lai da Nalps
-Lai da Sontga Maria
-Lai Blau, Lucmagn
-Lajets pass Cristallina
-Lag da Laus (privat)
-Blausee, Sursaissa
-Lag da Breil
-Lag da Pigniu
-Lai da fermada Zervreila
-incl. batschigl da calmar
-Guraletschsee
-Selvasee (privat)
-Lag Grond, Laax (privat)
-Lag la Cauma
-Lag la Cresta (privat)
-Lai da fermada Egschi
-Lag da Barcuns
-Lag da Runcahez
-
-1956
-1908
-1908
-2564
-2307
-1614
-2374
-1255
-1452
-1862
-
-24
-24
-24
-24
-24
-privat
-24
-28
-24
-24
-
-2409
-2297
-1016
-997
-844
-1151
-1362
-1277
-
-24
-privat
-privat
-24
-privat
-24
-nagina mesira
-nagina mesira
-
-INTSCHESS IDROGRAFIC DAL RAIN POSTERIUR
-
-B1. Valragn
-Nr.
-
-Num dal traject
-
-201
-202
-
-Rain posteriur: funtauna – Alte Landbrugg, Hinterrhein
-Rain posteriur: Alte Landbrugg, Hinterrhein – sbuccada
-Areuabach
-Rain posteriur: sbuccada Areuabach – lai da fermada Sufers
-Rain posteriur: lai da fermada Sufers – lai da fermada
-Balamburtg
-Areuabach
-Prascherbach
-Tambobach
-Hüscherenbach
-Stutzbach
-Steilerbach
-
-203
-204
-211
-212
-213
-214
-215
-216
-
-Mesira dals
-peschs (cm)
-28
-28
-28
-26
-26
-24
-24
-24
-24
-24
-5
-
-760.155-A1
-217
-291
-
-Surettabach
-ulteriuras auas en la regiun B1
-
-24
-24
-
-B2. Avras
-Nr.
-
-Num dal traject
-
-221
-
-Ragn d'Avras (Ragn da Juf): funtauna – tschiffada d'aua
-Juppa
-Ragn d'Avras: tschiffada d'aua Juppa – sbuccada
-Madrischer Rhein, Cröt
-Ragn d'Avras: sbuccada Madrischer Rhein, Cröt – lai da
-fermada Calantgil
-Ragn d'Avras: lai da fermada Calantgil – lai da fermada
-Balamburtg
-Bergalgabach
-Madrischer Rhein: funtauna – lai da fermada Preda,
-incl. affluents
-Madrischer Rhein: lai da fermada Preda – sbuccada Ragn
-d'Avras
-Starlerabach
-Ual da Niemet incl. affluents
-Ava da Mulegn
-Ual da Farera
-Ual da Lambegn / Aua Granda
-ulteriuras auas en la regiun B2
-
-222
-223
-224
-225
-226
-227
-228
-229
-230
-231
-232
-292
-
-Mesira dals
-peschs (cm)
-24
-
-24
-26 – 34
-26 – 34
-24
-26 – 34
-
-26 – 34
-24
-26 – 34
-24
-24
-24
-24
-
-B3. Schons
-Nr.
-
-Num dal traject
-
-205
-206
-235
-236
-237
-238
-239
-293
-
-Rain posteriur: lai da fermada Balamburtg – serenera Rania
-Rain posteriur: serenera Rania – tschiffada d'aua Runtgaglia
-Ual da Pignia
-Ual Fundogn
-Ual Valtschiel
-Ual Plattera incl. affluents
-Ual da Reischen
-ulteriuras auas en la regiun B3
-
-6
-
-Mesira dals
-peschs (cm)
-26
-26
-24
-24
-24
-24
-24
-24
-
-760.155-A1
-B4. Val d'Alvra / Landwassertal
-Nr.
-
-Num dal traject
-
-241
-242
-
-259
-
-Alvra: bain Crap Alv – Lai da Palpuogna
-Alvra: Lai da Palpuogna – batschigl da gulivaziun Ovras
-electricas Alvra-Landwasser Islas, Bravuogn
-Alvra: batschigl da gulivaziun Ovras electricas AlvraLandwasser Islas, Bravuogn – sbuccada Ava da Tuors
-Alvra: sbuccada Ava da Tuors – tschiffada d'aua Ovras
-electricas Alvra-Landwasser Filisur
-Alvra: tschiffada d'aua Ovras electricas Alvra-Landwasser
-Filisur – sbuccada Landwasser
-Alvra: sbuccada Landwasser – restituziun da l'aua Ovras
-electricas Alvra-Landwasser Casti
-Rabgiugsa incl. affluents
-Ava da Tisch
-Ava da Tuors incl. affluents
-Ava da Stugl
-Selabach
-Landwasser: confluenza Dorfbach / Flüelabach – tschiffada
-d'aua Ovra electrica Glaris
-Landwasser: tschiffada d'aua Ovra electrica Glaris –
-sbuccada Monsteinerbach
-Landwasser: sbuccada Monsteinerbach – sbuccada
-Tieftobelbach
-Landwasser: sbuccada Tieftobelbach – sbuccada Alvra
-
-260
-261
-262
-263
-294
-
-Flüelabach
-Dischmabach
-Sertigbach
-Monsteinerbach incl. affluents
-ulteriuras auas en la regiun B4
-
-243
-244
-245
-246
-251
-252
-253
-254
-255
-256
-257
-258
-
-Mesira dals
-peschs (cm)
-26
-26
-26
-26
-26
-26
-24
-24
-24
-24
-24
-26
-26
-26
-26
-24
-26
-24
-24
-24
-
-B5. Surses
-Nr.
-
-Num dal traject
-
-265
-266
-267
-
-Gelgia: funtauna – alp Sur Gonda 2150 m s.m.
-Gelgia: alp Sur Gonda – sbuccada Eva dal Sett
-Gelgia: sbuccada Eva dal Sett – Lai da Murmarera
-
-Mesira dals
-peschs (cm)
-24
-26
-26
-7
-
-760.155-A1
-268
-269
-270
-271
-272
-273
-274
-275
-276
-277
-278
-279
-295
-
-Gelgia: Lai da Murmarera – edifizi da l'uffizi da
-construcziun Mulegns
-Gelgia: edifizi da l'uffizi da construcziun Mulegns –
-sbuccada Ragn d'Err
-Gelgia: sbuccada Ragn d'Err – Lai Burvagn
-Gelgia: Lai Burvagn – sbuccada Alvra
-Eva dal Sett
-Valetta da Beiva
-Ava da Natons
-Auals da Flex
-Ava da Faller incl. affluents
-Ragn d'Err incl. affluents
-Ava da Nandro incl. affluents
-Adont incl. affluents
-ulteriuras auas en la regiun B5
-
-26
-26
-26
-26
-24
-24
-24
-24
-26
-26
-24
-24
-24
-
-B6. Planeiras / Meir / Mantogna / Tumleastga
-Nr.
-
-Num dal traject
-
-207
-
-Rain posteriur: tschiffada d'aua Runtgaglia – sbuccada
-Alvra
-Rain posteriur: sbuccada Alvra – restituziun da l'aua ewz
-Giuvaulta
-Rain posteriur: restituziun da l'aua ewz Giuvaulta – punt
-d'atschal tar il chastè da Rehanau
-Alvra: restituziun da l'aua Ovras electricas AlvraLandwasser Casti – lai da fermada Solas
-Alvra: lai da fermada Solas – restituziun da l'aua Ovras
-electricas dal Rain posteriur / ewz Seglias
-Alvra: restituziun da l'aua Ovras electricas dal Rain
-posteriur / ewz Seglias – sbuccada Rain posteriur
-Valmala
-Rein digl Lai incl. affluents
-Nolla incl. affluents
-Caznerbach incl. affluents (Maseinerbach,
-Schauensteinertobelbach, Porteinerbach)
-Cruttisertobelbach
-Tomilserbach
-ulteriuras auas en la regiun B6
-
-208
-209
-247
-248
-249
-281
-282
-283
-284
-285
-286
-296
-8
-
-Mesira dals
-peschs (cm)
-26
-26
-26
-26
-
-26
-26
-24
-24
-24
-24
-24
-24
-24
-
-760.155-A1
-
-Lais en l'intschess idrografic dal Rain posteriur
-Nr.
-
-Num
-
-2001
-2006
-2007
-2008
-2009
-2010
-2012
-2013
-2014
-2016
-2017
-2018
-2019
-2020
-2021
-2022
-2023
-2024
-2025
-2026
-2027
-2028
-2029
-2030
-2031
-2032
-
-Marscholsee
-Turrasee (privat)
-Ober Surettasee (privat)
-Unter Surettasee (privat)
-Sufnersee
-Lai da Vons
-Flüesee
-Foppasee
-Bandsee sura
-Lai da fermada Preda, Val Madris
-Schwarzsee sura
-Schwarzsee sut
-Lago di Lei
-Lai da fermada Calantgil
-Lai Ghiacciato
-Lai da Muttala
-Lai da Marenda
-Lai dil Hirli
-Lai da fermada Balamburtg
-Lai da Calandari
-Lai Grand, Casti-Vargistagn
-Murtel digl Crap Alv sura
-Murtel digl Crap Alv sut
-Lai da Palpuogna
-Lai Negr sura, Bravuogn
-Lai Negr sut, Bravuogn
-
-2033
-2034
-2035
-2036
-2037
-2039
-
-Lai da Ravais-ch Suot
-Murtel da Lai
-Schwarzsee
-Schottensee
-Furggasee
-Leg Grevasalvas
-
-Autezza sur mar (m)
-2053
-2266
-2266
-2195
-1401
-1991
-2682
-2790
-2643
-1948
-2554
-2522
-1931
-1443
-2508
-2465
-2602
-2520
-1080
-2436
-2386
-2304
-2292
-1918
-2660
-2622
-2505
-2518
-2382
-2375
-2510
-2390
-
-Mesira dals
-peschs (cm)
-24
-privat
-privat
-privat
-24
-24
-24
-24
-26 – 34
-24
-24
-24
-26 – 34
-24
-24
-24
-24
-26 – 34
-24
-24
-24
-24
-24
-
-24
-24
-24
-24
-24
-
-9
-
-760.155-A1
-2040
-2041
-2043
-2044
-2045
-2046
-2047
-2048
-2049
-2050
-2051
-2052
-2053
-2054
-2055
-2056
-2057
-2058
-2060
-2061
-2063
-2064
-2065
-
-C.
-
-Leg Curegia
-Leg Columban
-Leg Neir, Murmarera
-Leg Radond
-Lai da Murmarera
-Lai Nair (Val Bercla)
-Lais Blos
-Lai Neir, Sour
-Laiets sut grond (Ela)
-Laiets sura mesaun (Ela)
-Lai Tigiel
-Lai Saletscha
-Lai Burvagn
-Lai da fermada Solas
-Lai Grond (Sanaspans)
-Igl Lai / Heidsee sura (privat)
-Igl Lai / Heidsee sut (privat)
-Bignielsee
-Leg da Canova (privat)
-Lais da la plazza da golf, Alvagni
-Crap Alv sura (privat)
-Crap Alv amez (privat)
-Crap Alv sut (privat)
-
-2594
-2430
-2463
-2456
-1680
-2474
-1960
-1938
-2594
-2647
-2460
-2564
-1117
-824
-2592
-1484
-1482
-1418
-777
-957
-2040
-2040
-2040
-
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-26
-26
-24
-privat
-privat
-24
-privat
-24
-privat
-privat
-privat
-
-INTSCHESS IDROGRAFIC DAL RAIN ALPIN
-
-C1. Val dal Rain da Cuira
-Nr.
-
-Num dal traject
-
-301
-
-303
-
-Rain alpin: punt d'atschal tar il chastè da Rehanau –
-restituziun da l'aua Ovra electrica Rehanau, Domat
-Rain alpin: restituziun da l'aua Ovra electrica Rehanau,
-Domat – sbuccada Plessur
-Rain alpin: sbuccada Plessur – punt da l'Oleodotto Vaz sut
-
-304
-305
-
-Rain alpin: punt da l'Oleodotto Vaz sut – Tardisbrugg
-Rain alpin: Tardisbrugg – cunfin chantunal
-
-302
-
-10
-
-Mesira dals
-peschs (cm)
-26
-26
-26
-26
-26
-
-760.155-A1
-306
-307
-308
-309
-310
-336
-391
-
-Aual dal vitg da Tumein
-Görbsbach Cunclas
-Aual dal vitg / Cosenzbach, Vaz sut
-Igiser Mülbach
-Malanser Mülbach
-Landquart: Chlusfall – sbuccada Rain alpin
-ulteriuras auas en la regiun C1
-
-24
-24
-24
-24
-24
-26
-24
-
-C2. Scanvetg
-Nr.
-
-Num dal traject
-
-311
-
-Plessur: Schwellisee – lai da fermada Isel, Arosa,
-incl. affluents
-Plessur: lai da fermada Isel, Arosa – restituziun da l'aua
-Litzirüti
-Plessur: restituziun da l'aua Litzirüti – sbuccada
-Fondeierbach
-Plessur: sbuccada Fondeierbach – tschiffada d'aua Molinis
-
-312
-313
-314
-315
-316
-317
-318
-319
-320
-321
-322
-392
-
-Plessur: tschiffada d'aua Molinis – tschiffada d'aua Lüen
-Plessur: tschiffada d'aua Lüen – restituziun da l'aua Sand,
-Cuira
-Plessur: restituziun da l'aua Sand, Cuira – sbuccada Rain
-alpin
-Hauptertäli / Sapünerbach
-Fondeierbach
-Urdenbach / Sagenbach
-Stätzerbach / Camiezerbach incl. affluents
-Rabiusa: confluenza Stätzerbach / Camiezerbach –
-sbuccada Plessur
-ulteriuras auas en la regiun C2
-
-Mesira dals
-peschs (cm)
-26
-26
-
-26
-26
-26
-26
-
-26
-24
-26
-24
-24
-24
-24
-
-C3. Partenz
-Nr.
-
-Num dal traject
-
-331
-332
-
-Vereinabach: Jöriseen – sbuccada Verstanclabach
-Landquart: sbuccada Verstanclabach – serra Claustra
-(Gotschna)
-
-Mesira dals
-peschs (cm)
-24
-26
-11
-
-760.155-A1
-333
-334
-335
-341
-342
-343
-344
-345
-346
-347
-348
-349
-350
-351
-352
-353
-354
-355
-393
-
-Landquart: serra Claustra (Gotschna) – sbuccada
-Schlappinbach
-Landquart: Schlappinbach – restituziun da l'aua Küblis
-Landquart: restituziun da l'aua Küblis – Chlusfall
-Süserbach
-Vernelabach
-Verstanclabach
-Mönchalpbach
-Stützbach
-Schlappinbach: Hüenersee – tschiffada d'aua Schlappin
-Schlappinbach: tschiffada d'aua Schlappin – sbuccada
-Landquart
-Schanielabach: Partnunsee – tschiffada d'aua Frösch,
-incl. affluents
-Schanielabach: tschiffada d'aua Frösch – sbuccada
-Landquart
-Furnerbach
-Valser Bach (incl. affluents)
-Ijesbach / Canibach – sbuccada Valser Bach
-Taschinasbach: confluenza Canibach / Valser Bach – Ovra
-electrica Lietha
-Taschinasbach: Ovra electrica Lietha – sbuccada Landquart
-Schranggabach
-ulteriuras auas en la regiun C3
-
-26
-26
-26
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-
-Lais en l'intschess idrografic dal Rain alpin
-Nr.
-
-Num
-
-3001
-3002
-3003
-3004
-3005
-3006
-3007
-3008
-3009
-
-Schwellisee
-Obersee, Arosa (privat)
-Untersee, Arosa (privat)
-Lai da fermada Isel, Arosa
-Grüenseeli
-Unterer Prätschsee
-Urdensee
-Oldis
-Saysersee
-
-12
-
-Autezza sur mar (m)
-1933
-1734
-1691
-1606
-1811
-1910
-2249
-546
-2055
-
-Mesira dals
-peschs (cm)
-24
-privat
-privat
-26
-24
-24
-24
-24
-24
-
-760.155-A1
-3010 Caluoriweiher, staziun da
-Trimmis
-3011 Zizerser Weiher
-3012 Renggliweiher, implant da glera
-Vaz sut (privat)
-3014 Jörisee sura
-3015 Jörisee amez
-3016 Jörisee sut
-3017 Chessisee
-3018 Seetalsee
-3019 Doggiloch, Claustra
-3020 Davosersee
-3021 Schwarzsee, Tavau Laret
-3022 Hüenersee
-3023 Schlappinsee
-3024 Grüensee
-3025 Plävigginsee, Küblis
-3026 Partnunersee
-3027 Glunersee sura
-3028 Glunersee sut
-3029 Oberst See (Fläschersee)
-3031 Stutzsee Claustra
-3032 Jörisee vest
-
-540
-
-24
-
-536
-534
-2557
-2519
-2489
-2453
-2063
-1188
-1559
-1504
-2453
-1639
-2110
-1189
-1870
-2102
-2062
-2028
-1837
-2639
-
-privat
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-
-D. INTSCHESS IDROGRAFIC DA L'EN
-D1. Engiadin'Ota
-Nr.
-
-Num dal traject
-
-401
-402
-
-En: funtauna – Lej da Segl
-En: Lej da Segl – Lej da Silvaplauna
-
-403
-
-En: Lej da Champfèr – Lej da San Murezzan
-
-405
-
-En: restituziun da l'aua Ovra electrica Islas – sbuccada Flaz
-vegl, incl. Lej da Spuondas
-
-Mesira dals
-peschs (cm)
-26
-26
-26
-26 – 34
-
-13
-
-760.155-A1
-406
-407
-408
-421
-422
-423
-424
-425
-426
-427
-431
-432
-433
-434
-435
-436
-437
-438
-442
-443
-444
-445
-446
-447
-448
-449
-450
-451
-452
-498
-
-14
-
-En: sbuccada Flaz vegl – sbuccada Ova da Chamuera,
-incl. Lej da Gravatscha
-En: sbuccada Ova da Chamuera – tschiffada d'aua S-chanf
-En: tschiffada d'aua S-chanf – sbuccada Spöl
-Ova da Mulin / Ova Lavaterra
-Ova da Fedoz
-Ova da Fedacla
-Ova dal Vallun
-Ova da Suvretta
-Ova Brattas
-Ova Schlattein
-Ova da Bernina: Arlas – tschiffada d'aua Pro Nouv
-Ova da Bernina: tschiffada d'aua Pro Nouv – sbuccada Ova
-da Roseg, incl. Lej Aratsch
-Flaz vegl
-Ova da Minor
-Ova da la Val da Fain
-Ova da Roseg
-Flaz: sbuccada Ova da Roseg – punt da la via chantunala a
-Punt Muragl
-Flaz: punt da la via chantunala a Punt Muragl – sbuccada
-En
-Ova Cristansains/Ovel illas Islas (Samedan)
-Ova da Sax incl. Lej da Sax
-Beverin
-Funtauna Merla incl. Lej Arvins
-Auas pitschnas Isellas / Palüds incl. Lej da Saletschas
-(Bever, La Punt)
-Ova Chamuera
-Ova d'Alvra
-Ova da Chaschauna incl. affluents
-Vallember incl. affluents
-Ova da Punt'Ota
-Ova da Varusch
-ulteriuras auas en la regiun D1
-
-26 – 34
-26 – 34
-26 – 34
-24
-24
-24
-24
-24
-24
-24
-26
-26
-26
-24
-24
-24
-26
-26
-26 – 34
-26 – 34
-26
-26 – 34
-26 – 34
-26
-24
-24
-26
-24
-24
-24
-
-760.155-A1
-D2. Engiadina Bassa
-Nr.
-
-Num
-
-409
-410
-
-En: sbuccada Spöl – sbuccada Clozza, Val Tuoi
-En: sbuccada Clozza, Val Tuoi – sbuccada Tasnan
-
-411 En: sbuccada Tasnan – tschiffada d'aua Pradella
-412 En: tschiffada d'aua Pradella – punct da cunfin Martina
-412F En: sur sbuccada Brancla fin Punt da la Resgia (guardar
-extract da la charta 2 agiunta 3)
-413 En: punct da cunfin Martina – cunfin naziunal
-453 Spöl: lai da fermada Ova Spin – sbuccada Cluozza
-455 Aua da Val Mora
-456 Ova da Jufplaun: funtauna – cunfin dal Parc naziunal
-461 Susasca
-462 Ova da Grialetsch
-463 Ova da Fless
-464 Lavinuoz
-465 Aua da Zeznina
-466 Clozza Val Tuoi
-467 Aua da Nuna
-468 Tasnan
-469 Aua da Plavna
-471 Clemgia: funtauna – sbuccada Aua da Sesvenna
-472 Clemgia: Aua da Sesvenna – tschiffada d'aua Ovras
-electricas d'Engiadina S-charl
-473 Clemgia: tschiffada d'aua Ovras electricas d'Engiadina
-S-charl – sbuccada En
-474 Aua da Plazèr
-475 Aua da Sesvenna
-476 Aua Val da Muglins
-481 Aua da Val d'Uina: alp Sursass – sbuccada Val da Gliasen,
-incl. Val da Gliasen
-482 Aua da Val d'Uina: sbuccada Val da Gliasen – sbuccada En
-483
-484
-485
-
-Brancla
-Aual da Guschnai
-Schergenbach: funtauna – tschiffada d'aua Ovra electrica
-Samignun
-
-Mesira dals
-peschs (cm)
-26 – 34
-26 – 34
-26 – 34
-26 – 34
-26 – 34
-26 – 34
-26
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-
-24
-24
-24
-24
-24
-24
-24
-24
-24
-
-15
-
-760.155-A1
-486
-487
-488
-489
-499
-
-Schergenbach: tschiffada d'aua Ovra electrica Samignun –
-sbuccada Zandersbach
-Schergenbach: sbuccada Zandersbach – En
-Mühlbach
-Zandersbach
-ulteriuras auas en la regiun D2
-
-24
-24
-24
-24
-24
-
-Lais en l'intschess idrografic da l'En
-Nr.
-
-Num
-
-Autezza sur mar (m)
-
-Mesira dals
-peschs (cm)
-
-1797
-1791
-1791
-
-26
-26
-26
-
-1768
-2484
-2456
-2618
-2526
-2616
-2270
-2489
-1793
-1864
-1813
-2153
-2602
-2823
-1809
-2525
-2223
-2219
-
-26
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-privat
-privat
-
-2573
-2361
-
-24
-
-2770
-
-24
-
-4001 Lej da Segl incl. Lej Giazöl
-4002 Lej da Silvaplauna
-4003 Lej da Champfèr
-4004 Lej da San Murezzan
-4005
-4006
-4007
-4008
-4009
-4010
-4011
-4012
-4013
-4014
-4015
-4016
-4017
-4018
-4019
-4020
-4021
-
-Lägh dal Lunghin
-Lej Nair, Segl
-Lej Sgrischus
-Ils Lejins
-Lej da la Tscheppa
-Lej dal Güglia
-Lej da la Fuorcla
-Lej Ovis-chel
-Lej Nair, Silvaplauna
-Lej Marsch
-Lej dals Chöds
-Lej Suvretta
-Lej dal Rosatsch
-Lej da Staz
-Lej Alv
-Lej Nair, Puntraschigna (privat)
-Lej Pitschen, Puntraschigna
-(privat)
-4022 Lej da Diavolezza
-4023 Lej Minor
-4024 Lej da la Pischa, Lej da la Pischa
-pitschen
-
-16
-
-760.155-A1
-4025 Lej Languard
-4026 Lej Muragl
-4027 Lej da Prüna, Lej da Prüna
-pitschen
-4029 Lai da Ravais-ch Sur
-4030 Lej da Fops
-4031 Lago di Livigno
-4033 Lai Blau, Guarda
-4034 Lai Raduond
-4035 Muot da Lais
-4036 Lai Nair, Tarasp (privat)
-4037 Lai da Tarasp (privat)
-4038 Lai d'Immez, Sent
-4039 Davo Lais
-4043 Lej Grand, Val da Fain
-
-24
-24
-
-2594
-2713
-2815
-2562
-2663
-1805
-2613
-2338
-2473
-1544
-1404
-2834
-2591
-2655
-
-24
-24
-24
-24
-24
-24
-privat
-privat
-24
-24
-
-E.
-
-INTSCHESS IDROGRAFIC DAL ROM (VAL MÜSTAIR)
-
-Nr.
-
-Num dal traject
-
-501
-502
-599
-
-Rom: funtauna – punt davos Chaunt, Valchava
-Rom: punt davos Chaunt, Valchava – cunfin naziunal
-ulteriuras auas en la regiun E
-
-Mesira dals
-peschs (cm)
-28
-28
-24
-
-Lais en l'intschess idrografic dal Rom
-Nr.
-
-Num
-
-5001
-
-Lai da Rims (privat)
-
-Autezza sur mar (m)
-2396
-
-Mesira
-dals
-peschs (cm)
-privat
-
-F. INTSCHESS IDROGRAFIC DAL POSCHIAVINO
-(PUSCHLAV)
-Nr.
-
-Num dal traject
-
-601
-602
-
-Poschiavino: funtauna – Lago Braita
-Poschiavino: Lago Braita – sbuccada Val da Camp
-
-Mesira dals
-peschs (cm)
-24
-24
-17
-
-760.155-A1
-603
-604
-605
-606
-607
-611
-612
-613
-614
-615
-616
-617
-618
-619
-620
-699
-
-18
-
-Poschiavino: sbuccada Val da Camp – punt La Scera,
-Permunt, sbuccada Valin de la Scera
-Poschiavino: punt La Scera, Permunt – restituziun da l'aua
-tar la centrala Robbia
-Poschiavino: restituziun da l'aua tar la centrala Robbia –
-Lago di Poschiavo
-Poschiavino: Lago di Poschiavo – punt Pergola
-Poschiavino: punt Pergola – cunfin naziunal
-Val da Camp: funtauna – tschiffada d'aua Salva,
-incl. affluents
-Val da Camp: tschiffada d'aua Salva – sbuccada
-Poschiavino
-Acqua da Pila
-Cavaliasch: funtauna – tschiffada d'aua Puntalta
-Cavaliasch: tschiffada d'aua Puntalta – sbuccada
-Poschiavino
-Varunasch
-Val d'Ursé
-Val Pedenale / Val da Selva incl. affluents
-Val di Terman
-Saent
-ulteriuras auas en la regiun F
-
-24
-30
-30
-30
-30
-24
-
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-
-760.155-A1
-Lais en l'intschess idrografic dal Poschiavino (Puschlav)
-Nr.
-
-Num
-
-6001
-6002
-6003
-6004
-6005
-6006
-6007
-6008
-6009
-6010
-6011
-6012
-6013
-
-Lago Campascio
-Lago Braita
-Lago Dügüral
-Lago Viola
-Lago Saoseo
-Lago Roan
-Lago Bianco
-Lago Crocetta
-Lago Ombra
-Laghi del Teo
-Lago di Poschiavo
-Lago Matt
-Lago Palü
-
-Autezza sur mar (m)
-1935
-1700
-2490
-2159
-2028
-2533
-2181
-2307
-1994
-2353
-962
-2523
-1923
-
-Mesira dals
-peschs (cm)
-24
-24
-24
-24
-24
-24
-24
-24
-24
-24
-30
-24
-24
-
-G. INTSCHESS IDROGRAFIC DA LA MAIRA (BREGAGLIA)
-Nr.
-
-Num dal traject
-
-701
-702
-
-Maira: funtauna – tschiffada d'aua ewz Maroz Dora
-Maira: tschiffada d'aua ewz Maroz Dora – sbuccada
-Orlegna
-Maira: sbuccada Orlegna – tschiffada d'aua Löbbia
-Maira: tschiffada d'aua Löbbia – punt Vicosoprano
-Maira: punt Vicosoprano – punt Castelmur, Coltura
-(Stampa)
-Maira: punt Castelmur, Coltura – cunfin naziunal
-Orlegna incl. affluents
-Bondasca
-ulteriuras auas en la regiun G
-
-703
-704
-705
-706
-711
-712
-799
-
-Mesira dals
-peschs (cm)
-26
-26
-26
-26
-26
-26
-26
-26
-24
-
-19
-
-760.155-A1
-Lais en l'intschess idrografic da la Maira
-Nr.
-
-Num
-
-7001
-7002
-7003
-
-Lägh pit da la Duana
-Lägh da la Duana
-Lägh da Cavloc
-
-Autezza sur mar (m)
-2576
-2466
-1907
-
-Mesira dals
-peschs (cm)
-
-24
-
-H. INTSCHESS IDROGRAFIC DA LA MOESA
-H1. Val Mesauc
-Nr.
-
-Num dal traject
-
-801
-802
-
-Moesa: funtauna – Lago Isola, San Bernardin
-Moesa: Lago Isola, San Bernardin – tschiffada d'aua
-Corina, Pian San Giacomo
-Moesa: tschiffada d'aua Corina, Pian San Giacomo – punt
-Purlingheni, Mesauc
-Moesa: punt Purlingheni, Mesauc – restituziun da l'aua
-centrala Ovras electricas Mesauc, Soazza
-Moesa: restituziun da l'aua centrala Ovras electricas
-Mesauc, Soazza – tschiffada d'aua Tecnicama, Pian di
-Verdabbio
-Moesa: tschiffada d'aua Tecnicama, Pian di Verdabbio –
-cunfin chantunal
-Val de la Forcola
-Val d'Arbola / La Montogna
-Rià de Val Cama
-Val Grono
-Val di Roggiasca: funtauna – sbuccada Traversagna
-Traversagna: sbuccada Val di Roggiasca – punt Sant'Anna,
-Roveredo, incl. Val d'Albionasca e Val di March
-Traversagna: punt Sant'Anna – sbuccada Moesa
-ulteriuras auas en la regiun H1
-
-803
-804
-805
-
-806
-811
-812
-821
-831
-841
-842
-843
-891
-
-20
-
-Mesira dals
-peschs (cm)
-24
-24
-26
-26
-26
-
-26
-24
-24
-24
-24
-24
-24
-26
-24
-
-760.155-A1
-H2. Val Calanca
-Nr.
-
-Num dal traject
-
-851
-852
-853
-
-Calancasca: funtauna – tschiffada d'aua Valbella
-Calancasca: tschiffada d'aua Valbella – punt Augio
-Calancasca: punt Augio – batschigl da fermada Molina,
-Buseno
-Calancasca: batschigl da fermada Molina, Buseno –
-sbuccada Moesa
-Campalesc
-Rià di Arvigo
-Boleder
-ulteriuras auas en la regiun H2
-
-854
-861
-871
-881
-892
-
-Mesira dals
-peschs (cm)
-22
-22
-24
-
-24
-22
-24
-24
-22
-
-Lais en l'intschess idrografic da la Moesa
-Nr.
-
-Num
-
-8001
-8002
-8003
-8004
-8005
-8006
-8007
-8008
-8009
-8010
-8011
-8012
-8013
-8014
-
-Laghetto Moesola
-Lago Isola, San Bernardin
-Lagh Doss
-Laghet de Lughezzasca
-Darbola, Lostallo
-Laghet de Sambrog
-Lagh de Cama
-Laghit de la Boga
-Roggiasca, Roveredo
-Lagh de Stabi
-Laghit di Pàssit (sut / sura)
-Lagh de Trescolmen
-Lagh de Calvaresc
-Molina, Buseno
-
-Autezza sur mar (m)
-2062
-1604
-1652
-2116
-1152
-2076
-1265
-1957
-955
-2292
-2074 / 2078
-2025
-2214
-687
-
-Mesira dals
-peschs (cm)
-24
-24
-24
-24
-nagina mesira
-24
-24
-24
-nagina mesira
-24
-24
-24
-24
-24
-
-21
-
-760.155-A1
-III. Mesiras minimalas per ulteriuras spezias da peschs (art. 20)
-Spezia da pesch
-Salmelin da lai (SS)
-
-Salmelin canadais /
-namaycush (NC)
-
-Mesira dals
-peschs
-24 cm
-
-Auas
-
-nagina mesira
-
-Lai da Tuma (1001), Lai Blau (1008),
-Blausee (1012), Flüesee (2012), Foppasee
-(2013), Lai da Ravais-ch Suot (2033)
-
-24 cm
-
-Lai da Sontga Maria (1007), Lai Blau
-(1008), Zervreilasee (1015), Schwarzsee sura
-(2017), Schwarzsee sut (2018), Lai da
-Palpuogna (2030), Lago di Poschiavo
-(6011), Laghetto Moesola (8001), Lago Isola
-(8002), Lagh de Stabi (8010), Lagh de
-Trescolmen (8012)
-Lai dil Hirli (2024), Lai Negr sura (2031) e
-Lai Negr sut (2032), Lej da Segl (4001), Lej
-da Silvaplauna (4002), Lej da Champfèr
-(4003), Lej da San Murezzan (4004)
-
-nagina mesira
-
-Litgiva giaglia (RB)
-
-Litschala (AE)
-Ulteriuras spezias da
-peschs che dastgan
-vegnir pigliadas
-
-22
-
-30 cm
-
-tut las ulteriuras auas
-
-24 cm
-
-tut las auas stagnantas
-
-26 cm
-
-Rain alpin (301 – 305)
-
-nagina mesira
-
-tut las ulteriuras auas
-
-35 cm
-
-Rain alpin (301 – 305)
-
-32 cm
-
-tut las ulteriuras auas
-
-nagina mesira
-
-tut las auas
-
-760.155-A2
-
-Agiunta 2: Auas cun auters temps da pestga annuals
-(art. 12)
-(Versiun dal 1. da schaner 2023)
-
-En las suandantas auas cumenza la pestga il 1. da favrer:
--
-
-Rain alpin: restituziun da l'aua Ovra electrica Rehanau, Domat – cunfin chantunal
-(302 – 305) cun ina interrupziun dal 1. fin ils 30 d'avrigl sin ils suandants trajects:
- extensiun dal Rain a Favugn
- implant da glera Oldis – punt da Vaz sut
- punt da l'Oleodotto Vaz sut – Tardisbrugg
-
--
-
-Rain anteriur: restituziun da l'aua Ovra electrica Glion – punt d'atschal tar il chastè
-da Rehanau (107 e 108) cun ina interrupziun dal 1. fin ils 30 d'avrigl sin il suandant
-traject:
- sbuccada ual Val da Schluein – sbuccada Rabiusa
-
--
-
-Rain posteriur: sbuccada Alvra – punt d'atschal tar il chastè da Rehanau (208 –
-209) cun ina interrupziun dal 1. fin ils 30 d'avrigl sin il suandant traject:
- aualet Val da Pedra (autezza dal portal sid dal tunnel Isla Bella) – punt da la
-A13 tranter il tunnel Isla Bella e Plazzas (guardar extract da la charta)
-
--
-
-Landquart: sut la sbuccada da l'Arieschbach – ur dal Chlusfall (335 davent da la
-sbuccada da l'Arieschbach – 336)
-
--
-
-Lais: Oldis (3008), Caluoriweiher (3010), Zizerser Weiher (3011)
-
-En las suandantas auas cumenza la pestga il 1. da zercladur:
--
-
-En: autezza Hotel Palace, Malögia – sbuccada en il Lej da Segl (401), tranter ils
-lais da l'Engiadin'Ota (402 e 403, senza Lej Giazöl), tar la punt da Surlej (tranter
-las tavlas da marcaziun) e davent da la deflussiun dal Lej da San Murezzan –
-sbuccada da l'Ova Chamuera (405 e 406) incl. Lej da Spuondas e Lej da
-Gravatscha.
-
--
-
-Auas lateralas da l'En: Ova Brattas (426), Ova Schlattain (427), Ova Cristansains
-/ Ovel illas Islas (442)
-
-1
-
-760.155-A2
-En las suandantas auas finescha la pestga ils 15 da settember:
-Lai da Palpuogna (2030), lai da fermada Solas (2054), lai da fermada Isel, Arosa
-(3004), Lej da Segl (4001), Lej da Silvaplauna (4002), Lej da Champfèr (4003), Lej
-da San Murezzan (4004), Lago di Poschiavo (6011)
-En las suandantas auas finescha la pestga ils 30 da settember:
-Rain alpin: restituziun da l'aua Ovra electrica Rehanau, Domat – cunfin chantunal
-(302 – 305)
-
-2
-
-760.155-A2
-Extract da la charta: Ognas da Razén (resguardar la signalisaziun al lieu):
-
-3
-
-760.155-A3
-
-Agiunta 3: Territoris da schanetg (art. 13)
-(Versiun dal 1. da schaner 2023)
-
-La preschentaziun cartografica dal perimeter dals territoris da schanetg è publitgada
-en furma electronica sin la pagina d'internet da l'Uffizi da chatscha e pestga (UCP)
-(ww.ajf.gr.ch).
-
-A. INTSCHESS IDROGRAFIC DAL RAIN ANTERIUR
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-
-Rain anteriur davent da Disla, Mustér, fin a la sbuccada da l'ual Val Russein;
-Rain anteriur davent da la tschiffada dal Rain a Tavanasa, Breil, fin a la punt a
-Mutteins;
-Ual Val Mulinaun, Sumvitg, davent da la via per Surrein fin al Rain anteriur;
-Ferrera, Trun, davent da la scrinaria Maissen fin al Rain anteriur;
-Ual da Dardin, Breil;
-Flem: Lag da Breil fin a la sbuccada en il Schmuèr;
-Schmuèr: afflussiun dal Flem fin a la sbuccada en il Rain anteriur;
-Valaterbach, Rueun, davent da la lingia da la Viafier retica fin al Rain anteriur;
-Ual Val Tiarm, Degen, Vignogn;
-Rein da Val S. Pieder, Val S. Pieder, davent da la sbuccada dal Hansjolatobel
-sid fin a la sbuccada dal Träitobel;
-Rein da Medel davent da punt per Mutschnengia fin a la punt da la via
-chantunala;
-Las suandantas auas pitschnas:
- aual «Las Rueras», Tujetsch;
- ils lajets ed auals da Fontanivas, Mustér;
- aual da Disla, Mustér;
- biotop Salischinas, Sumvitg, pestga d'estga permessa;
- ils auals da Gravas e da Lumneins, Trun;
- batschigl da calmar dal lai da fermada da Breil;
- aual da Mulin, Castrisch, da la cascada da Sevgein engiu;
- Bodenbach, Val S. Pieder;
- Ual da Laghet, Trin Mulin;
- Davos Munts, Vella;
- lajet a Divrein, Vignogn;
- lai da fermada Nagens, Laax.
-
-1
-
-760.155-A3
-B.
-
-INTSCHESS IDROGRAFIC DAL RAIN POSTERIUR
-
-1.
-
-Gelgia davent dals Lajets da Rona fin a la sbuccada da l'aual Livizung, Rona,
-pestga d'estga permessa;
-Alvra davent da la punt Bellaluna fin a la punt Frevgias, Filisur;
-Landwasser (Schmelzboden) davent da la barriera da la veglia Zügenstrasse
-dal flum engiu fin a la punt da la veglia via chantunala;
-Landwasser davent dal viaduct da la Viafier retica a Filisur fin a la sbuccada
-en l'Alvra;
-Madrischer Rhein: Hohenhaus fin Ramsa;
-Las suandantas auas pitschnas:
- Marschinbach / Häfelibach, Hinterrhein;
- Trösbach / Grossmattbächli, Hinterrhein;
- Rütibach, Nufenen;
- Aebibach, Medel (Valragn);
- Erlenbächli e lajets, Spleia;
- aual da Mulegn, Andeer;
- aual da Clugen e lajets, Clugen;
- aualet da Pignia e lajets, Pignia;
- chanal da la Nolla: Tusaun-Giuvaulta;
- Kettbach, Cazas;
- lajet da S. Martin, Cazas;
- chanal da Realta (Sagabach), Realta;
- chanal da Realta Sut, Realta Sut;
- aual da Pardisla / aual da Dusch, Roten;
- aual da Giuvaulta, Giuvaulta;
- aual da Panaduz cun Lag, Panaduz;
- lajets da Rona, Rona;
- aual La Sané cun lajet Islas, Alvagni;
- aual Tgesa Lunga, Alvagni;
- lajets da Surava ed aualet, Surava;
- aualet dal stan da tir, Surava;
- aualet Weisskreuz, Surava;
- Islabächli, Tavau Isla;
- lajets Furrenweiher (incl. aualet), Tavau Frauenkirch;
- tut ils affluents dal Lai / Heidsee.
-
-2.
-3.
-4.
-5.
-6.
-
-C.
-
-INTSCHESS IDROGRAFIC DAL RAIN ALPIN
-
-1.
-
-Rain alpin davent da la punt da l'Oleodotto a Domat fin a las tavlas da
-scumond sut la centrala da la Ovra electrica Rehanau, Domat, sco er chanal
-d'aua gronda da la Axpo Hydro Surselva SA;
-
-2
-
-760.155-A3
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-
-aual da funtauna Friewies, Vaz sut;
-Rain alpin da tuttas duas varts dal sectur Friewies (guardar extract da la
-charta 1);
-Lai artifizial Herti, Vaz sut;
-Schwarzsee ad Arosa;
-Plessur davent da la punt Prätschwald fin a la Walkabrücke (Palätsch),
-Langwies;
-Landquart davent da las punts Gulfia fin a la punt da Serneus, Serneus;
-Landquart, riva dretga, davent da la sbuccada da l'Arieschbach fin a Fideris
-Station (mo dal 1. da favrer fin ils 30 d'avrigl);
-Las suandantas auas pitschnas:
- Ratennabach, Tumein;
- Maranerbach, Arosa;
- Seewässerli davent dal Schwarzsee a Laret fin al Stützalpbach;
- Garfiunerbächli, Claustra;
- Rohrbächli, Claustra;
- Seewässerli, Claustra;
- Parzelvabächli, Serneus;
- Schanännbächli, Fideris;
- Stelsersee, Schiers;
- Krebsengraben, Grüsch;
- Schwellibächli, Grüsch;
- Islabach e Ried, Seewis-Valzeina;
- Gätziloch, Seewis-Valzeina;
- Sagabach, Seewis-Valzeina;
- Hellbächli, Davosersee;
- Schwelldämmer (Neugüeter Maiavilla);
- Siechastuda, Jenins;
- lais da la plazza da golf da Domat, pestga d'estga permessa.
-
-D. INTSCHESS IDROGRAFIC DA L'EN
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-
-En davent da la deflussiun dal Lej da Segl fin al Lej Giazöl;
-Vart dretga dal sectur da sbuccada da la Fedacla en il Lej da Silvaplauna;
-En tar la serra en la Buocha d'Sela (observar la signalisaziun al lieu);
-En tar la sbuccada en il Lej da San Murezzan;
-En davent da la chavorgia da Charnadüra fin sper la centrala Islas;
-Ova da Chasellas davent da la Via Somplaz, entir territori dals Pros da God,
-fin a la confluenza cun l'Ova da Suvretta;
-lajet tar la Piscicultura chantunala San Murezzan;
-Ova Cristansains / Ovel illas Islas: lajets da l'Uniun da pestga Engiadin'Ota fin
-a la sbuccada en l'En;
-3
-
-760.155-A3
-9.
-10.
-
-17.
-18.
-
-Aual da prada Palüds sid fin al Lej da Saletschas;
-En da la tschiffada d'aua S-chanf fin a la sbuccada dal Vallember (part dal
-traject nr. «408» da la Statistica da pestga);
-En a Zernez davent da la Punt Nouva fin a la sbuccada dal Spöl;
-schanugl da l'En sur la sbuccada da la Brancla fin a Punt da la Resgia (aua nr.
-412F, guardar extract da la charta 2), pestga cun mustgas permessa;
-Spöl davent da la sbuccada da l'Ova da Cluozza engiu;
-Spöl sur il lai da fermada Ova Spin;
-Lai da fermada Ova Spin;
-En davent da la serra a Pradella, inclusiv agid d'ascensiun per ils peschs, fin a
-la sbuccada da l'Aua da Val d'Uina;
-Deflussiun da la centrala da l'Ovra electrica Susch fin a la sbuccada en l'En;
-Las auas en il Parc naziunal.
-
-E.
-
-INTSCHESS IDROGRAFIC DAL ROM
-
-1.
-
-4.
-5.
-
-Rom a Fuldera davent da la punt dal sviament fin a la proxima punt da lain
-(Resia) sut Fuldera;
-Aual da prada Ramuschins a Palüds, Fuldera;
-Ils auals da funtauna en la zona umida da Sta. Maria, a dretga dal Rom davent
-da la punt tar la resgia fin a la punt per peduns a Sielva;
-Aual da prada Podestà a Surrom, Müstair;
-Aua da Clenga, Müstair.
-
-F.
-
-INTSCHESS IDROGRAFIC DAL POSCHIAVINO
-
-1.
-
-Poschiavino a Poschiavo, davent da la punt Cimavilla fin a la punt San
-Bartolomeo;
-Las suandantas auas pitschnas:
- Botul, Canton;
- Parabogl, Le Prese;
- Acquasella, Le Prese;
- Val da Prada, Prada.
-
-11.
-12.
-13.
-14.
-15.
-16.
-
-2.
-3.
-
-2.
-
-G. INTSCHESS IDROGRAFIC DA LA MAIRA
-1.
-
-4
-
-Las suandantas auas pitschnas:
- aual da prada Agnè, Stampa;
- aual da prada Tuff, Bondo;
- aua da funtauna Ägua da Lera inclusiv lajets (Bondasca).
-
-760.155-A3
-
-H. INTSCHESS IDROGRAFIC DA LA MOESA
-1.
-2.
-3.
-4.
-5.
-
-Moesa en il territori Pascoletto a Grono, davent da la sbuccada da l'aual da la
-Val Leggia fin a la punt d'Oltra, inclusiv biotops;
-Moesa davent da Giumella a San Vittore (tavla da scumond) fin al cunfin
-chantunal;
-Calancasca davent da la sbuccada da l'aual Rodè fin a la punt da Cauco;
-Zona umida Pascol Grand, San Vittore
-Las suandantas auas pitschnas:
- chanal artifizial da Seda e lajet, Pian San Giacomo;
- Cappella, Lostallo;
- Rià di Mondan, Cabbiolo;
- Fiumegia, inclusiv lajets, Cama;
- Acquina, Augio;
- biotop Rodè, Cauco;
- Pian d'Alne, Cauco.
-
-5
-
-760.155-A3
-Extract da la charta 1: Territori da schanetg C3 (observar la signalisaziun al lieu):
-
-6
-
-760.155-A3
-Extract da la charta 2: Traject da pestga cun mustgas a l'En D10, aua nr. 412F
-(observar la signalisaziun al lieu):
-
-7
-
-760.155-A4
-
-Agiunta 4: Multas disciplinaras (art. 43 al. 2)
-(Versiun dal 1. da schaner 2023)
-
-I.
-
-Ir a pestga
-
-1.
-
-Pestgar senza patenta valaivla (art. 5 al. 1 LCP; art. 6
-al. 1 PP)
-Pigliar spezias da peschs e da giombers ch'èn
-protegidas tenor il dretg chantunal u tenor il dretg
-federal (art. 3 PP, art. 2a OLFP), per pesch
-Cuntravenziuns cun pratitgar il dretg da pestgar sut
-surveglianza (art. 6 LCP; art. 10 PP)
-Betg avair cun sai resp. betg preschentar la patenta da
-pestga, il document persunal u l'attest davart las
-enconuschientschas da la materia (art. 6 al. 2 PP)
-Betg avair cun sai resp. betg preschentar la statistica
-da pestga (art. 6 al. 2 PP)
-Inobservanza da las disposiziuns davart il dretg
-d'entrar guatond en las auas per ir a pestga (art. 8 PP)
-
-2.
-
-3.
-4.
-
-5.
-6.
-7.
-
-Pratitgar la pestga d'exercizi senza permissiun
-(art. 9 PP)
-
-II.
-
-Scumonds da pestga
-
-1.
-
-Inobservanza dals temps da pestga annuals (art. 11 ed
-art. 12 PP)
-Pigliar peschs durant il temp da schanetg (art. 14 ed
-art. 15 PP), per pesch
-
-2.
-3.
-4.
-5.
-6.
-
-Inobservanza dal scumond da pestgar durant la notg
-(art. 16 PP)
-Inobservanza da la restricziun temporara da la pestga
-en auas sin stabiliments da golf (art. 17 PP)
-Cuntravenziun cunter il scumond da pestga en auas
-privatas (art. 7 PP)
-Pestgar en batschidas da tratga e da conservar
-(art. 4 PP)
-
-fr.
-
-500.–
-
-fr.
-
-150.–
-
-fr.
-
-200.–
-
-fr.
-
-50.–
-
-fr.
-
-100.–
-
-fr.
-
-100.–
-
-fr.
-
-100.–
-
-fr.
-
-100.–
-
-fr.
-
-100.–
-
-fr.
-
-100.–
-
-fr.
-
-100.–
-
-fr.
-
-200.–
-
-fr.
-
-500.–
-1
-
-760.155-A4
-7.
-8.
-
-III.
-
-Pestgar entaifer l'intschess d'agids da migraziun per
-peschs (art. 5 PP)
-Ir a pestga e pigliar peschs d'estga en territoris da
-schanetg (art. 13 PP)
-
-fr.
-
-200.–
-
-fr.
-
-200.–
-
-fr.
-
-100.–
-
-fr.
-
-100.–
-
-fr.
-
-100.–
-
-fr.
-
-250.–
-
-fr.
-
-100.–
-
-fr.
-
-150.–
-
-fr.
-
-150.–
-
-fr.
-fr.
-fr.
-
-300.–
-50.–
-250.–
-
-fr.
-
-150.–
-
-fr.
-
-250.–
-
-fr.
-
-100.–
-
-fr.
-
-150.–
-
-Mesiras minimalas
-Cuntravenziuns cunter las prescripziuns davart las
-mesiras dals peschs per:
-
-1.
-2.
-
-IV.
-
-Dumber da peschs ch'ins dastga pigliar
-
-1.
-
-Inobservanza da la limita da peschs ch'ins dastga
-pigliar per di (art. 22 al. 1 fin 4 PP), per pesch
-Inobservanza da la limita da peschs ch'ins dastga
-pigliar per stagiun (art. 22 al. 5 PP)
-
-2.
-
-V.
-
-Utensils da pestga e metodas da pestgar
-
-1.
-2.
-
-Pestgar senza utensil da pestga (art. 25 PP)
-Pestgar a medem temp cun plirs utensils da pestga
-(art. 26 al. 1 PP)
-Betg survegliar utensils da pestga cun ir a pestga
-(art. 26 al. 2 PP)
-Engrevgiar la corda da pestgar en l'En (art. 26 al. 3 PP)
-
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-
-2
-
-la litgiva d'aual e da lai (art. 18 al. 1 ed art. 19 PP),
-per pesch
-il salmelin da lai, il salmelin canadais, la litgiva giaglia
-e la litschala (art. 18 al. 1 ed art. 20 PP), per pesch
-
-Avair cun sai cuntracrutschs (art. 27 al. 1 PP)
-Duvrar cuntracrutschs (art. 27 al. 1 PP)
-Pestgar cun crutschs cun pli che trais pizs (art. 27
-al. 2 PP)
-Cuntravenziun cunter la pestga cun bartga (art. 28 PP)
-Diever d'utensils betg permess en trajects da pestga cun
-mustgas (art. 29 PP)
-Applicaziun da metodas betg permessas per pigliar
-peschs (art. 30 al. 1 lit. a–d PP)
-
-760.155-A4
-11.
-
-Pigliar peschs cun l'intenziun da puspè als laschar liber
-(art. 30 al. 2 PP)
-
-VI.
-
-Tractar peschs pigliads
-
-1.
-2.
-
-Betg tractar peschs pigliads tenor ils basegns dals
-animals (art. 31 ed art. 32 PP)
-Designaziun mancanta da clasiras (art. 32 al. 3 PP)
-
-3.
-
-Betg svidar a temp clasiras (art. 32 al. 3 PP)
-
-VII.
-
-Peschs d'estga e macrofauna d'aua
-
-1.
-
-Duvrar frillas vivas sco estga (art. 33 PP)
-
-2.
-
-Duvrar spezias da peschs betg permessas sco estga
-(art. 33 PP)
-Pigliar peschs d'estga ordaifer il temp permess (art. 34
-al. 1 PP)
-Betg duvrar nassas u buttiglias da peschs d'estga, sco
-ch'ellas pon vegnir cumpradas sin la fiera (art. 34
-al. 2 PP)
-Denominaziun mancanta vi da nassas u vi da
-buttiglias da peschs d'estga (art. 34 al. 2 PP)
-Duvrar plirs utensils da pestga (art. 34 al. 3 PP)
-
-3.
-4.
-
-5.
-6.
-7.
-8.
-9.
-10.
-
-Metter enavos peschs d'estga en in'aua (art. 34
-al. 4 PP)
-Auzar nunautorisadamain nassas u buttiglias da
-peschs d'estga (art. 35 PP)
-Repopular u pigliar peschs d'estga da lajets d'amfibis
-designads correspundentamain (art. 36 PP)
-Inobservanza dal scumond d'estgas natiralas
-(art. 37 PP)
-
-fr.
-
-150.–
-
-fr.
-
-100.–
-
-fr.
-
-50.–
-
-fr.
-
-100.–
-
-fr.
-
-250.–
-
-fr.
-
-150.–
-
-fr.
-
-150.–
-
-fr.
-
-100.–
-
-fr.
-
-50.–
-
-fr.
-
-150.–
-
-fr.
-
-100.–
-
-fr.
-
-100.–
-
-fr.
-fr.
-
-200.–
-100.–
-
-3
-
-760.155-A4
-VIII.
-
-Statistica da pestga
-
-1.
-
-Betg emplenir correctamain la statistica da pestga
-avant il cumenzament da la pestga (art. 39 al. 1 PP)
-Betg endatar immediatamain ils peschs pigliads
-permess en la statistica da pestga u en la «app da
-pestga» (art. 39 al. 2 PP), per pesch
-Tralaschar da consegnar la carta da statistica u il
-cudeschet da statistica (art. 36b LCP; art. 40 PP)
-Consegnar memia tard la carta da statistica u il
-cudeschet da statistica (art. 36b LCP; art. 40 PP)
-Autras cuntravenziuns cunter far correctamain la
-statistica da pestga (art. 39 al. 6 PP)
-
-2.
-
-3.
-4.
-5.
-
-4
-
-fr.
-
-50.–
-
-fr.
-
-50.–
-
-fr.
-
-100.–
-
-fr.
-
-50.–
-
-fr.
-
-50.–
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 10-12-2019 | 01-01-2020 | emprima versiun | 2019-031 |
+| Art. 2 | 08-12-2025 | 01-01-2026 | midada dal titel | 2025-063 |
+| Art. 2 al. 1 | 08-12-2025 | 01-01-2026 | midada | 2025-063 |
+| Art. 3 al. 2 | 08-12-2025 | 01-01-2026 | midada | 2025-063 |
+| Art. 8 al. 2 | 08-12-2025 | 01-01-2026 | midada | 2025-063 |
+| Art. 14 al. 1 | 08-12-2025 | 01-01-2026 | midada | 2025-063 |
+| Art. 15 al. 1 | 08-12-2025 | 01-01-2026 | midada | 2025-063 |
+| Art. 22 al. 1 | 05-12-2022 | 01-01-2023 | midada | 2022-041 |
+| Art. 22 al. 2 | 05-12-2022 | 01-01-2023 | midada | 2022-041 |
+| Art. 22 al. 3 | 05-12-2022 | 01-01-2023 | aboliziun | 2022-041 |
+| Art. 22 al. 4 | 08-12-2025 | 01-01-2026 | midada | 2025-063 |
+| Art. 22 al. 5 | 08-12-2025 | 01-01-2026 | midada | 2025-063 |
+| Art. 22 al. 6 | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 22 al. 7 | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 22 al. 8 | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 23 al. 1, d) | 08-12-2025 | 01-01-2026 | midada | 2025-063 |
+| Art. 23 al. 1, e) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 27 al. 3 | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 29 al. 1 | 24-11-2020 | 01-01-2021 | midada | 2020-056 |
+| Art. 29 al. 2 | 24-11-2020 | 01-01-2021 | integraziun | 2020-056 |
+| Art. 31 al. 1 | 08-12-2025 | 01-01-2026 | midada | 2025-063 |
+| Art. 31 al. 3 | 05-12-2022 | 01-01-2023 | midada | 2022-041 |
+| Art. 31 al. 4 | 05-12-2022 | 01-01-2023 | integraziun | 2022-041 |
+| Art. 32 al. 1 | 05-12-2022 | 01-01-2023 | midada | 2022-041 |
+| Art. 32 al. 3 | 05-12-2022 | 01-01-2023 | midada | 2022-041 |
+| Art. 33 | 08-12-2025 | 01-01-2026 | midada dal titel | 2025-063 |
+| Art. 33 al. 2 | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 34 | 08-12-2025 | 01-01-2026 | midada dal titel | 2025-063 |
+| Art. 34 al. 1 | 05-12-2022 | 01-01-2023 | midada | 2022-041 |
+| Art. 34 al. 1 | 08-12-2025 | 01-01-2026 | midada | 2025-063 |
+| Art. 34 al. 4 | 05-12-2022 | 01-01-2023 | midada | 2022-041 |
+| Art. 37 al. 1 | 08-12-2025 | 01-01-2026 | midada | 2025-063 |
+| Art. 37 al. 1, a) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 1, b) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 1, c) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 1, d) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 1, e) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 1, f) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 1, g) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 1, h) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 1, i) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 1, j) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 1, k) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 1, l) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 1, m) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 1, n) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 1, o) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 1, p) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 1, q) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 1, r) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 1, s) | 08-12-2025 | 01-01-2026 | integraziun | 2025-063 |
+| Art. 37 al. 2 | 05-12-2022 | 01-01-2023 | integraziun | 2022-041 |
+| Art. 37 al. 2 | 08-12-2025 | 01-01-2026 | midada | 2025-063 |
+| Art. 39 al. 2 | 24-11-2020 | 01-01-2021 | midada | 2020-056 |
+| Art. 39 al. 2 | 08-12-2025 | 01-01-2026 | midada | 2025-063 |
+| Agiunta 1 | 24-11-2020 | 01-01-2021 | midada dal cuntegn | 2020-056 |
+| Agiunta 1 | 05-12-2022 | 01-01-2023 | midada dal cuntegn | 2022-041 |
+| Agiunta 1 | 08-12-2025 | 01-01-2026 | midada dal cuntegn | 2025-063 |
+| Agiunta 2 | 24-11-2020 | 01-01-2021 | midada dal cuntegn | 2020-056 |
+| Agiunta 2 | 05-12-2022 | 01-01-2023 | midada dal cuntegn | 2022-041 |
+| Agiunta 2 | 08-12-2025 | 01-01-2026 | midada dal cuntegn | 2025-063 |
+| Agiunta 3 | 24-11-2020 | 01-01-2021 | midada dal cuntegn | 2020-056 |
+| Agiunta 3 | 05-12-2022 | 01-01-2023 | midada dal cuntegn | 2022-041 |
+| Agiunta 3 | 08-12-2025 | 01-01-2026 | midada dal cuntegn | 2025-063 |
+| Agiunta 4 | 24-11-2020 | 01-01-2021 | midada dal cuntegn | 2020-056 |
+| Agiunta 4 | 05-12-2022 | 01-01-2023 | midada dal cuntegn | 2022-041 |
+| Agiunta 4 | 08-12-2025 | 01-01-2026 | midada dal cuntegn | 2025-063 |
+
+[^1]: DG 110.100
+[^2]: DG 760.100
+[^3]: http://www.ajf.gr.ch
+[^4]: DG 760.100
+[^5]: DG 760.160
