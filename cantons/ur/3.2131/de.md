@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "3.2131"
 title: "Gesetz über den Finanz- und Lastenausgleich zwischen dem Kanton und den Gemeinden"
 lang: "de"
-version: "2021-01-01"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/3.2131/versions/782/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/3.2131/versions/1115/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18085"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Finanz- und Lastenausgleich zwischen dem Kanton und den Geme
 
 (FiLaG)
 
-Vom 25.11.2007 (Stand 01.01.2021)
+Vom 25.11.2007 (Stand 01.01.2026)
 
 Das Volk des Kantons Uri,
 
@@ -66,7 +66,7 @@ beschliesst:
 - c) der Steuerausfallentschädigung
 - d) der Grundstückgewinnsteuern
 - e) der Erbschafts- und Schenkungssteuern
-- f) der Gewinnsteuern juristischer Personen
+- f) \* der Gewinnsteuern juristischer Personen, bereinigt anhand des gewogenen Steuersatzes aller Gemeinden
 
 <sup>2</sup> Als Berechnungsgrundlage dienen die beiden dem Rechnungsjahr vorangehenden Jahre. Bei den Grundstückgewinnsteuern und den Erbschafts- und Schenkungssteuern sind es die dem Rechnungsjahr vorangehenden vier Jahre.
 
@@ -145,7 +145,7 @@ beschliesst:
 - a) den Betrag für den Lastenausgleich insgesamt und
 - b) die Aufteilung dieses Betrags auf den Bevölkerungs- und den Landschaftslastenausgleich. Dabei darf er höchstens 5 Prozentpunkte von einer hälftigen Verteilung abweichen
 
-<sup>3</sup> Für die Zwischenjahre kann der Regierungsrat den Betrag des Lastenausgleichs dem Landesindex der Konsumentenpreise anpassen.
+<sup>3</sup> In den Zwischenjahren wird der Betrag des Lastenausgleichs dem Landesindex der Konsumentenpreise angepasst, wenn die errechnete Differenz des Lastenausgleichs zwischen dem zuletzt verwendeten Landesindex der Konsumentenpreise und dem aktuellen Landesindex der Konsumentenpreise die Fehlertoleranzgrenze überschreitet. \*
 
 ###### Artikel 14 Bevölkerungslastenausgleich: Grundsatz
 
@@ -316,16 +316,7 @@ beschliesst:
 
 <sup>3</sup> Der Globalbilanzausgleich pro Kopf, multipliziert mit der Bevölkerung der jeweiligen Gemeinde, ergibt den Globalbilanzausgleich pro Gemeinde.
 
-###### Artikel 29 \* Solidarbeitrag der Gemeinden
-
-<sup>1</sup> Die Gemeinden leisten einen Solidarbeitrag an den Kanton:
-
-- a) wenn der Regierungsrat beauftragt wird, dem Landrat zum Budget Massnahmen zur Verbesserung gemäss Gesetz des Haushaltsgleichgewichts des Kantons vorzulegen und
-- b) gleichzeitig im letzten verfügbaren Rechnungsjahr die Nettoschuld II des Kantons grösser ist als die Nettoschuld II der Gemeinden
-
-<sup>2</sup> Der Solidarbeitrag der Gemeinden entspricht jeweils dem paritätischen Kostenanteil der durch den Regierungsrat eingereichten Verbesserungsmassnahmen an den Landrat. Ist der Solidarbeitrag grösser als der aktuelle Globalbilanzausgleichswert, so gilt der aktuelle Globalbilanzausgleichswert als Solidarbeitrag der Gemeinden.
-
-<sup>3</sup> Der Solidarbeitrag der Gemeinden wird solange erhoben, bis die eingereichten Verbesserungsmassnahmen gemäss Absatz 2 ganz oder teilweise aufgehoben werden oder die Bedingungen für einen Solidarbeitrag gemäss Absatz 1 nicht mehr erfüllt sind. Bei einer teilweisen Aufhebung der eingereichten Verbesserungsmassnahmen verringert sich der Solidarbeitrag im Umfang der aufgehobenen Massnahmen.
+###### Artikel 29 \* …
 
 # 5a Fehlertoleranzgrenze und Gemeindefusionen \*
 
@@ -457,7 +448,13 @@ beschliesst:
 - a) Die Ausstattung beträgt 100 Indexpunkte
 - b) Die prozentuale horizontale Finanzierung durch die ressourcenstarken Gemeinden liegt bei 35 Prozent
 - c) Der Demografielastenausgleichstarif beträgt 9'800 Franken
-- d) Der Globalbilanzausgleichswert liegt bei 4'700'000 Franken
+- d) \* …
+
+###### Artikel 39c \* Übergangsbestimmungen zur Änderung vom 30. November 2025
+
+<sup>1</sup> Die Aufhebung von Artikel 29 gilt ab 1. Januar 2027 und bis zum 31. Dezember 2030. Danach ist die Aufhebung hinfällig.
+
+<sup>2</sup> Der Globalbilanzausgleich gemäss Artikel 28 beträgt vom 1. Januar 2027 bis zum 31. Dezember 2030 pro Jahr 2'350'000 Franken. Danach beträgt die Ausgangsgrösse für den Globalbilanzausgleichswert 4'700'000 Franken.
 
 ###### Artikel 40 Inkrafttreten
 
@@ -497,6 +494,11 @@ AB 19.10.2007
 | 27.09.2020 | 01.01.2021 | Artikel 30 | totalrevidiert | AB 05.06.2020 |
 | 27.09.2020 | 01.01.2021 | Artikel 30a | eingefügt | AB 05.06.2020 |
 | 27.09.2020 | 01.01.2021 | Artikel 39b | eingefügt | AB 05.06.2020 |
+| 30.11.2025 | 01.01.2026 | Artikel 4 Abs. 1, f) | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 13 Abs. 3 | geändert | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 29 | aufgehoben | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 39b Abs. 1, d) | aufgehoben | AB 19.12.2025 |
+| 30.11.2025 | 01.01.2026 | Artikel 39c | eingefügt | AB 19.12.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -504,6 +506,7 @@ AB 19.10.2007
 |---|---|---|---|---|
 | Erlass | 25.11.2007 | 01.01.2008 | Erstfassung | AB 19.10.2007 |
 | Artikel 2 Abs. 1, d) | 27.09.2020 | 01.01.2021 | geändert | AB 05.06.2020 |
+| Artikel 4 Abs. 1, f) | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
 | Artikel 7 | 27.09.2020 | 01.01.2021 | totalrevidiert | AB 05.06.2020 |
 | Artikel 9 Abs. 1 | 27.09.2020 | 01.01.2021 | geändert | AB 05.06.2020 |
 | Artikel 10 Abs. 1 | 27.09.2020 | 01.01.2021 | geändert | AB 05.06.2020 |
@@ -512,6 +515,7 @@ AB 19.10.2007
 | Artikel 11 Abs. 1 | 27.09.2020 | 01.01.2021 | geändert | AB 05.06.2020 |
 | Artikel 11 Abs. 2 | 27.09.2020 | 01.01.2021 | aufgehoben | AB 05.06.2020 |
 | Artikel 11 Abs. 3 | 27.09.2020 | 01.01.2021 | aufgehoben | AB 05.06.2020 |
+| Artikel 13 Abs. 3 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
 | Artikel 14 Abs. 1, d) | 27.09.2020 | 01.01.2021 | eingefügt | AB 05.06.2020 |
 | Artikel 14 Abs. 2 | 28.09.2014 | 01.01.2015 | aufgehoben | AB 30.05.2014 |
 | Artikel 15 Abs. 1, d) | 27.09.2020 | 01.01.2021 | eingefügt | AB 05.06.2020 |
@@ -524,12 +528,15 @@ AB 19.10.2007
 | Artikel 27 | 27.09.2020 | 01.01.2021 | totalrevidiert | AB 05.06.2020 |
 | Artikel 28 | 27.09.2020 | 01.01.2021 | totalrevidiert | AB 05.06.2020 |
 | Artikel 29 | 27.09.2020 | 01.01.2021 | totalrevidiert | AB 05.06.2020 |
+| Artikel 29 | 30.11.2025 | 01.01.2026 | aufgehoben | AB 19.12.2025 |
 | Titel 5a | 27.09.2020 | 01.01.2021 | eingefügt | AB 05.06.2020 |
 | Artikel 30 | 27.09.2020 | 01.01.2021 | totalrevidiert | AB 05.06.2020 |
 | Artikel 30a | 27.09.2020 | 01.01.2021 | eingefügt | AB 05.06.2020 |
 | Artikel 34 Abs. 4a | 28.09.2014 | 01.01.2015 | eingefügt | AB 30.05.2014 |
 | Artikel 39a | 28.09.2014 | 01.01.2015 | eingefügt | AB 30.05.2014 |
 | Artikel 39b | 27.09.2020 | 01.01.2021 | eingefügt | AB 05.06.2020 |
+| Artikel 39b Abs. 1, d) | 30.11.2025 | 01.01.2026 | aufgehoben | AB 19.12.2025 |
+| Artikel 39c | 30.11.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
 
 [^1]: Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 [^2]: Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
