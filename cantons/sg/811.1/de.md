@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.1/versions/3711/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.1/versions/3822/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16389"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz
 
 (StG)
 
-vom 09.04.1998 (Stand 01.01.2025)
+vom 09.04.1998 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -442,7 +442,7 @@ als Gesetz:[^4]
 - l)\* der Sold der Milizfeuerwehrleute bis zum Betrag von Fr. 5300.– für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr, wie Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeine Schadenwehr, Elementarschadenbewältigung. Ausgenommen sind Pauschalzulagen für Kader sowie Funktionszulagen und Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt;
 - m)\* …
 - n)\* die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem eidgenössischen Geldspielgesetz vom 29. September 2017[^18] zugelassen sind, sofern diese Gewinne nicht aus selbständiger Erwerbstätigkeit stammen;
-- o)\* die einzelnen Gewinne bis zum Betrag von Fr. 1 069 800.– aus der Teilnahme an Grossspielen, die nach dem eidgenössischen Geldspielgesetz vom 29. September 2017[^19] zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem eidgenössischen Geldspielgesetz vom 29. September 2017[^20] zugelassen sind;
+- o)\* die einzelnen Gewinne bis zum Betrag von Fr. 1 070 900.– aus der Teilnahme an Grossspielen, die nach dem eidgenössischen Geldspielgesetz vom 29. September 2017[^19] zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem eidgenössischen Geldspielgesetz vom 29. September 2017[^20] zugelassen sind;
 - p)\* die Gewinne aus Kleinspielen, die nach dem eidgenössischen Geldspielgesetz vom 29. September 2017[^21] zugelassen sind;
 - q)\* die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Art. 1 Abs. 2 Bst. d und e des eidgenössischen Geldspielgesetzes vom 29. September 2017[^22] diesem nicht unterstehen, sofern die Grenze von Fr. 1100.– nicht überschritten wird;
 - r)\* Einkünfte aufgrund des Bundesgesetzes über Überbrückungsleistungen für ältere Arbeitslose vom 19. Juni 2020[^23].
@@ -544,7 +544,7 @@ als Gesetz:[^4]
 - e) Einlagen, Prämien und Beiträge zum Erwerb von Ansprüchen auf Leistungen aus anerkannten Formen der gebundenen Selbstvorsorge nach Art. 82 BVG;
 - f) die Prämien und Beiträge für die Erwerbsersatzordnung, die Arbeitslosenversicherung und die obligatorische Unfallversicherung;
 - g)\* die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die nicht unter Bst. f dieser Bestimmung fallende Unfallversicherung sowie die Zinsen von Sparkapitalien des Steuerpflichtigen und der von ihm unterhaltenen Personen, bis zum Gesamtbetrag von Fr. 6800.– für gemeinsam steuerpflichtige Ehegatten und von Fr. 3400.– für die übrigen Steuerpflichtigen. Diese Abzüge erhöhen sich um Fr. 1100.– für gemeinsam steuerpflichtige Ehegatten und um Fr. 500.– für die übrigen Steuerpflichtigen, wenn keine Beiträge nach Bst. d und e dieser Bestimmung abgezogen werden. Sie erhöhen sich um Fr. 1100.– für jedes Kind, für das der Steuerpflichtige einen Kinderabzug geltend machen kann;
-- h)\* die Kosten der Betreuung von Kindern unter 14 Jahren durch Drittpersonen, höchstens Fr. 26 700.– für jedes Kind, das mit dem Steuerpflichtigen, der für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, der Ausbildung oder der Erwerbsunfähigkeit des Steuerpflichtigen stehen;
+- h)\* die Kosten der Betreuung von Kindern unter 14 Jahren durch Drittpersonen, höchstens Fr. 26 800.– für jedes Kind, das mit dem Steuerpflichtigen, der für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, der Ausbildung oder der Erwerbsunfähigkeit des Steuerpflichtigen stehen;
 - i)\* Mitgliederbeiträge und Zuwendungen an politische Parteien bis zum Gesamtbetrag von Fr. 21 400.– für gemeinsam steuerpflichtige Ehegatten und von Fr. 10 700.– für die übrigen Steuerpflichtigen, wenn die politischen Parteien:
   -  im Parteienregister nach Art. 76 a des Bundesgesetzes vom 17. Dezember 1976 über die politischen Rechte[^24] eingetragen sind oder
   -  in einem kantonalen Parlament vertreten sind oder
@@ -555,7 +555,7 @@ als Gesetz:[^4]
 
 <sup>2</sup> Bei gemeinsam steuerpflichtigen Ehegatten werden vom Erwerbseinkommen, das ein Ehegatte unabhängig vom Beruf, Geschäft oder Gewerbe des andern Ehegatten erzielt, Fr. 500.– abgezogen; ein gleicher Abzug wird bei erheblicher Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des andern Ehegatten gewährt.
 
-<sup>3</sup> Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, die nicht nach Art. 37 Bst. n bis q dieses Erlasses steuerfrei sind, werden 5 Prozent, jedoch höchstens Fr. 5400.–, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach Art. 37 Bst. o dieses Erlasses werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens Fr. 26 700.–, abgezogen.\*
+<sup>3</sup> Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, die nicht nach Art. 37 Bst. n bis q dieses Erlasses steuerfrei sind, werden 5 Prozent, jedoch höchstens Fr. 5400.–, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach Art. 37 Bst. o dieses Erlasses werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens Fr. 26 800.–, abgezogen.\*
 
 ###### Art. 46\* 2. Von der Höhe des Einkommens abhängige Abzüge
 
@@ -582,7 +582,7 @@ als Gesetz:[^4]
 - a) als Kinderabzug, wenn der Steuerpflichtige für den Unterhalt zur Hauptsache aufkommt und keinen Abzug nach Art. 45 Abs. 1 Bst. c dieses Erlasses beansprucht:
 - 1.\* Fr. 7600.– für jedes unter der elterlichen Sorge oder Obhut des Steuerpflichtigen stehende Kind, das noch nicht schulpflichtig ist;
 - 2.\* Fr. 10 800.– für jedes unter der elterlichen Sorge oder Obhut des Steuerpflichtigen stehende oder volljährige Kind, das in der schulischen oder beruflichen Ausbildung steht;
-- 3.\* höchstens weitere Fr. 13 700.– für Ausbildungskosten für jedes unter der elterlichen Sorge oder Obhut des Steuerpflichtigen stehende oder volljährige Kind, das in der schulischen oder beruflichen Ausbildung steht, soweit sie der Steuerpflichtige selbst trägt und sie Fr. 3200.– übersteigen.
+- 3.\* höchstens weitere Fr. 13 800.– für Ausbildungskosten für jedes unter der elterlichen Sorge oder Obhut des Steuerpflichtigen stehende oder volljährige Kind, das in der schulischen oder beruflichen Ausbildung steht, soweit sie der Steuerpflichtige selbst trägt und sie Fr. 3200.– übersteigen.
 
 Stehen Kinder unter gemeinsamer elterlicher Sorge nicht gemeinsam besteuerter Eltern, kommt der Kinderabzug jenem Elternteil zu, der für das Kind Unterhaltsbeiträge nach Art. 45 Abs. 1 Bst. c dieses Erlasses erhält. Werden keine Unterhaltsbeiträge geleistet, kommt der Kinderabzug jenem Elternteil zu, der für den Unterhalt des Kindes zur Hauptsache aufkommt. Der Kinderabzug nach Abs. 1 Bst. a Ziff. 3 dieser Bestimmung vermindert sich, soweit der Staat Stipendien gewährt, um den entsprechenden Betrag, jedoch höchstens auf den Abzug nach Abs. 1 Bst. a Ziff. 2 dieser Bestimmung.
 
@@ -607,7 +607,7 @@ c) ...
 - e)\* 9,2 Prozent für die weiteren
 - f)\* 9,4 Prozent für die weiteren
 
-<sup>2</sup> Für steuerbare Einkommen über Fr. 264 200.– beträgt die einfache Steuer für das ganze Einkommen 8,5 Prozent.\*
+<sup>2</sup> Für steuerbare Einkommen über Fr. 264 500.– beträgt die einfache Steuer für das ganze Einkommen 8,5 Prozent.\*
 
 <sup>3</sup> Für gemeinsam steuerpflichtige Ehegatten wird der Steuersatz des halben steuerbaren Einkommens angewendet.
 
@@ -2927,6 +2927,7 @@ nGS 33–116
 | Art. 37, Abs. 1, o) | eingefügt | 2019-065 | 19.11.2019 | 01.01.2020 |
 | Art. 37, Abs. 1, o) | geändert | 2023-061 | 31.10.2023 | 01.01.2024 |
 | Art. 37, Abs. 1, o) | geändert | 2024-038 | 15.10.2024 | 01.01.2025 |
+| Art. 37, Abs. 1, o) | geändert | 2025-044 | 07.10.2025 | 01.01.2026 |
 | Art. 37, Abs. 1, p) | eingefügt | 2019-065 | 19.11.2019 | 01.01.2020 |
 | Art. 37, Abs. 1, q) | eingefügt | 2019-065 | 19.11.2019 | 01.01.2020 |
 | Art. 37, Abs. 1, q) | geändert | 2023-054 | 08.08.2023 | 01.01.2024 |
@@ -2963,6 +2964,7 @@ nGS 33–116
 | Art. 45, Abs. 1, h) | geändert | 2018-073 | 14.08.2018 | 01.01.2019 |
 | Art. 45, Abs. 1, h) | geändert | 2023-061 | 31.10.2023 | 01.01.2024 |
 | Art. 45, Abs. 1, h) | geändert | 2024-038 | 15.10.2024 | 01.01.2025 |
+| Art. 45, Abs. 1, h) | geändert | 2025-044 | 07.10.2025 | 01.01.2026 |
 | Art. 45, Abs. 1, i) | geändert | 2023-061 | 31.10.2023 | 01.01.2024 |
 | Art. 45, Abs. 1, i) | geändert | 2024-038 | 15.10.2024 | 01.01.2025 |
 | Art. 45, Abs. 1, i), 3. | geändert | 2015-089 | 04.08.2015 | 01.01.2016 |
@@ -2974,6 +2976,7 @@ nGS 33–116
 | Art. 45, Abs. 3 | geändert | 2019-065 | 19.11.2019 | 01.01.2020 |
 | Art. 45, Abs. 3 | geändert | 2023-061 | 31.10.2023 | 01.01.2024 |
 | Art. 45, Abs. 3 | geändert | 2024-038 | 15.10.2024 | 01.01.2025 |
+| Art. 45, Abs. 3 | geändert | 2025-044 | 07.10.2025 | 01.01.2026 |
 | Art. 46 | geändert | 41–85 | 24.09.2006 | *keine Angabe* |
 | Art. 46, Abs. 1, c) | geändert | 2015-089 | 04.08.2015 | 01.01.2016 |
 | Art. 48 | geändert | 44–120 | 16.06.2009 | *keine Angabe* |
@@ -2983,6 +2986,7 @@ nGS 33–116
 | Art. 48, Abs. 1, 2. | geändert | 2024-038 | 15.10.2024 | 01.01.2025 |
 | Art. 48, Abs. 1, 3. | geändert | 2023-061 | 31.10.2023 | 01.01.2024 |
 | Art. 48, Abs. 1, 3. | geändert | 2024-038 | 15.10.2024 | 01.01.2025 |
+| Art. 48, Abs. 1, 3. | geändert | 2025-044 | 07.10.2025 | 01.01.2026 |
 | Art. 49 | geändert | 35–63 | 26.05.2000 | *keine Angabe* |
 | Art. 49 | aufgehoben | 41–85 | 24.09.2006 | *keine Angabe* |
 | Art. 50 | geändert | 47–147 | 26.06.2012 | 01.01.2013 |
@@ -2993,12 +2997,15 @@ nGS 33–116
 | Art. 50, Abs. 1, c) | geändert | 2024-038 | 15.10.2024 | 01.01.2025 |
 | Art. 50, Abs. 1, d) | geändert | 2023-061 | 31.10.2023 | 01.01.2024 |
 | Art. 50, Abs. 1, d) | geändert | 2024-038 | 15.10.2024 | 01.01.2025 |
+| Art. 50, Abs. 1, d) | geändert | 2025-044 | 07.10.2025 | 01.01.2026 |
 | Art. 50, Abs. 1, e) | geändert | 2023-061 | 31.10.2023 | 01.01.2024 |
 | Art. 50, Abs. 1, e) | geändert | 2024-038 | 15.10.2024 | 01.01.2025 |
 | Art. 50, Abs. 1, f) | geändert | 2023-061 | 31.10.2023 | 01.01.2024 |
 | Art. 50, Abs. 1, f) | geändert | 2024-038 | 15.10.2024 | 01.01.2025 |
+| Art. 50, Abs. 1, f) | geändert | 2025-044 | 07.10.2025 | 01.01.2026 |
 | Art. 50, Abs. 2 | geändert | 2023-061 | 31.10.2023 | 01.01.2024 |
 | Art. 50, Abs. 2 | geändert | 2024-038 | 15.10.2024 | 01.01.2025 |
+| Art. 50, Abs. 2 | geändert | 2025-044 | 07.10.2025 | 01.01.2026 |
 | Art. 50, Abs. 5 | aufgehoben | 2019-042 | 24.04.2019 | 01.01.2020 |
 | Art. 52 | geändert | 41–85 | 24.09.2006 | *keine Angabe* |
 | Art. 52, Abs. 2 | geändert | 2015-089 | 04.08.2015 | 01.01.2016 |
@@ -3782,6 +3789,13 @@ nGS 33–116
 | 15.10.2024 | 01.01.2025 | Art. 50, Abs. 1, f) | geändert | 2024-038 |
 | 15.10.2024 | 01.01.2025 | Art. 50, Abs. 2 | geändert | 2024-038 |
 | 24.11.2024 | 01.01.2025 | Art. 39, Abs. 1, a) | geändert | 2024-052 |
+| 07.10.2025 | 01.01.2026 | Art. 37, Abs. 1, o) | geändert | 2025-044 |
+| 07.10.2025 | 01.01.2026 | Art. 45, Abs. 1, h) | geändert | 2025-044 |
+| 07.10.2025 | 01.01.2026 | Art. 45, Abs. 3 | geändert | 2025-044 |
+| 07.10.2025 | 01.01.2026 | Art. 48, Abs. 1, 3. | geändert | 2025-044 |
+| 07.10.2025 | 01.01.2026 | Art. 50, Abs. 1, d) | geändert | 2025-044 |
+| 07.10.2025 | 01.01.2026 | Art. 50, Abs. 1, f) | geändert | 2025-044 |
+| 07.10.2025 | 01.01.2026 | Art. 50, Abs. 2 | geändert | 2025-044 |
 
 [^1]: ABl 1997, 937.
 [^2]: ABl 1997, 1405.
