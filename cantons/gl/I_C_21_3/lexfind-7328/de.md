@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I C/21/3"
 title: "Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz"
 lang: "de"
-version: "2025-05-01"
-source: "https://www.lexfind.ch/tolv/251916/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257184/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7328"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ I C/21/3
 Verordnung zum Betrieb einer kantonalen
 Datenplattform gemäss dem Einführungsgesetz zum
 Registerharmonisierungsgesetz
-Vom 12. August 2014 (Stand 1. Mai 2025)
+Vom 12. August 2014 (Stand 1. Januar 2026)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) und Artikel 14
@@ -235,6 +235,26 @@ Inhalt geändert
 
 SBE 2025 5
 
+30.09.2025
+
+01.01.2026
+
+Anhang Anhang 1
+
+Inhalt geändert
+
+SBE 2025 34
+
+10.12.2025
+
+01.01.2026
+
+Anhang Anhang 1
+
+Inhalt geändert
+
+SBE 2025 49
+
 3
 
 I C/21/3
@@ -350,6 +370,26 @@ Inhalt geändert
 
 SBE 2025 5
 
+Anhang Anhang 1
+
+30.09.2025
+
+01.01.2026
+
+Inhalt geändert
+
+SBE 2025 34
+
+Anhang Anhang 1
+
+10.12.2025
+
+01.01.2026
+
+Inhalt geändert
+
+SBE 2025 49
+
 4
 
 Anhang
@@ -372,7 +412,6 @@ Personendaten 8
 AuslandschweizerStimmregister
 
 1
-
 2
 
 Merkmale und Identifikatoren
@@ -424,8 +463,7 @@ Stimmrecht gültig ab/bis
 Sprache
 Geschlecht
 
-Bundesgesetz über Schweizer Personen und Institutionen im Ausland (Auslandschweizergesetz,
-ASG; SR 195.1)
+Auslandschweizergesetz (SR 195.1)
 Gesetz über die politischen Rechte (GS I D/22/2)
 
 3
@@ -448,6 +486,9 @@ x
 
 x
 
+x
+
+x
 x
 
 x
@@ -523,8 +564,7 @@ Finanzen und Gesundheit
 Hauptabteilung Steuern
 Finanzen und Gesundheit
 Staatskasse
-Kantonsspital Graubünden
-Krebsregister
+Krebsregister Ostschweiz
 Bildung und Kultur
 Abteilung Landesbibliothek
 Bildung und Kultur
@@ -557,6 +597,8 @@ Amtsstelle Arbeit
 Volkswirtschaft und Inneres
 Abteilung Arbeitsvermittlung
 (RAV)
+Volkswirtschaft und Inneres
+Arbeitslosenkasse
 
 Personendaten 1
 
@@ -627,8 +669,6 @@ x
 x
 
 x
-
-x
 x
 
 x
@@ -685,6 +725,12 @@ x
 x
 
 x
+
+x
+
+x
+
+x
 x
 
 x
@@ -701,13 +747,24 @@ x
 
 x
 
-Exportberechtigung gilt nur für die Daten des Auslandschweizer-Stimmregisters
+x
 
 x
+
+x
+
+x
+
+x
+
+x
+
+Exportberechtigung gilt nur für die Daten des Auslandschweizer-Stimmregisters.
 
 x
 
 4
+5
 
 x
 
@@ -745,9 +802,7 @@ x
 
 x
 
-Export
-
-Automatisiert
+x
 
 x
 
@@ -760,6 +815,13 @@ x
 x
 
 x
+
+x
+
+x
+
+x
+
 x
 
 x
@@ -768,13 +830,23 @@ x
 x
 
 x
-x
-
-Einfach-Abfrage
 
 x
 
 x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
 x
 
 x
@@ -879,41 +951,39 @@ x
 
 x
 
-Historie
-
-AuslandschweizerStimmregister
-
-Personendaten 8
-
-Personendaten 4
+Automatisiert
 
 x
 
-x
-
-Personendaten 7
-
-Personendaten 3
-
-x
-
-x
+Export
 
 Personendaten 6
 
-Personendaten 2
-
 x
 
-x
+Historie
 
 Personendaten 5
+
+x
+
+Einfach-Abfrage
+
+Personendaten 4
+
+AuslandschweizerStimmregister
+
+Personendaten 3
+
+Personendaten 8
+
+Personendaten 2
+
+Personendaten 7
 
 Personendaten 1
 
 Verwaltungsstellen
-Volkswirtschaft und Inneres
-Arbeitslosenkasse
 Volkswirtschaft und Inneres
 Behindertenfragen
 Volkswirtschaft und Inneres
@@ -922,9 +992,13 @@ Volkswirtschaft und Inneres
 Abteilung Kindes- und
 Erwachsenenschutz
 Volkswirtschaft und Inneres
+Fachstelle Erbschaft
+Volkswirtschaft und Inneres
 Abteilung Soziale Dienste
 Volkswirtschaft und Inneres
 Abteilung Landwirtschaft
+Volkswirtschaft und Inneres
+Grundbuchamt
 Sozialversicherungen Glarus
 Sicherheit und Justiz
 Justizvollzug
@@ -955,8 +1029,6 @@ Gemeinde Glarus
 Einwohnerkontrolle
 Gemeinde Glarus Nord
 Einwohnerkontrolle
-Gemeinde Glarus Süd
-Einwohnerkontrolle
 
 x
 
@@ -966,6 +1038,12 @@ x
 x
 
 x
+
+x5
+
+x
+x
+
 x
 
 x
@@ -989,3 +1067,54 @@ x
 x
 
 Für die Personendaten 5 ist lediglich das Betreibungsamt zugriffsberechtigt.
+Die automatisierte Zugriffsberechtigung gilt lediglich für das Betreibungsamt in Bezug auf die
+Personendaten 1–4.
+
+x
+
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+
+Automatisiert
+
+Export
+
+Historie
+
+Einfach-Abfrage
+
+AuslandschweizerStimmregister
+
+Personendaten 8
+
+Personendaten 7
+
+Personendaten 6
+
+Personendaten 5
+
+Personendaten 4
+
+Personendaten 3
+
+Personendaten 2
+
+Personendaten 1
+
+Verwaltungsstellen
+Gemeinde Glarus Süd
+Einwohnerkontrolle
+Evangelisch-Reformierte
+Landeskirche
+x
+x
