@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539a"
 title: "Personalverordnung der Universität Luzern"
 lang: "de"
-version: "2025-10-01"
-source: "https://www.lexfind.ch/tolv/255760/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257277/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9914"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 539a
 Personalverordnung
 der Universität Luzern
-vom 25. Oktober 2005 (Stand 1. Oktober 2025)
+vom 25. Oktober 2005 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 24 Absatz 2 des Universitätsgesetzes vom 17. Januar 20001 und § 2 Absatz 2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 20052, *
@@ -51,8 +51,8 @@ Nr. 539a
 2 Zuständigkeiten
 § 3
 
-Wahl sowie Beendigung und Umgestaltung des Arbeitsverhältnisses
-Zuständig für die Wahl sowie für die Beendigung und die Umgestaltung des Arbeitsverhältnisses ist
+Begründung, Änderung und Beendigung des Arbeitsverhältnisses *
+Zuständig für die Begründung, die Änderung und die Beendigung des Arbeitsverhältnisses ist *
 a. * der Universitätsrat für die durch den Senat berufenen Professorinnen und Professoren sowie für die Universitätsmanagerin oder den Universitätsmanager auf Antrag der Rektorin oder des Rektors,
 b. * die Rektorin oder der Rektor für das übrige Personal, soweit im Statut der Universität Luzern vom 12. Dezember 20013 keine andere Zuständigkeit vorgesehen ist.
 1
@@ -411,6 +411,8 @@ Nr. 539a
 Element
 Erlass
 Ingress
+§3
+§ 3 Abs. 1
 § 3 Abs. 1, a.
 § 3 Abs. 1, b.
 § 4 Abs. 1
@@ -450,6 +452,8 @@ Anhang 1
 Beschlussdatum
 25.10.2005
 22.11.2011
+18.11.2025
+18.11.2025
 12.12.2023
 12.12.2023
 12.12.2023
@@ -489,6 +493,8 @@ Beschlussdatum
 Inkrafttreten
 01.01.2006
 01.08.2012
+01.01.2026
+01.01.2026
 01.01.2024
 01.01.2024
 01.01.2024
@@ -527,6 +533,8 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -567,6 +575,8 @@ Inhalt geändert
 Fundstelle G
 G 2005 368
 G 2011 334
+G 2025-084
+G 2025-084
 G 2023-102
 G 2023-102
 G 2023-102
@@ -646,6 +656,8 @@ Beschlussdatum
 16.09.2025
 16.09.2025
 16.09.2025
+18.11.2025
+18.11.2025
 
 Inkrafttreten
 01.01.2006
@@ -685,6 +697,8 @@ Inkrafttreten
 01.10.2025
 01.10.2025
 01.10.2025
+01.01.2026
+01.01.2026
 
 Element
 Erlass
@@ -724,6 +738,8 @@ Anhang 1
 § 11 Abs. 2
 § 11d Abs. 1
 § 18a
+§3
+§ 3 Abs. 1
 
 Änderung
 Erstfassung
@@ -763,6 +779,8 @@ geändert
 geändert
 geändert
 eingefügt
+Titel geändert
+geändert
 
 Fundstelle G
 G 2005 368
@@ -802,6 +820,8 @@ G 2023-102
 G 2025-069
 G 2025-069
 G 2025-069
+G 2025-084
+G 2025-084
 
 Nr. 539a-A1
 
