@@ -4,8 +4,8 @@ sr: "412.101.222.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/462"
 title: "Ordonnance du SEFRI du 22 juillet 2014 sur la formation professionnelle initiale de peintre avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/462/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2014-462-20240401-fr-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/462/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-462-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de peintre avec certificat fédéral de capacité (CFC)[^1]*
 
-du 22 juillet 2014 (État le 1<sup>er</sup> avril 2024)
+du 22 juillet 2014 (État le 1<sup>er</sup> janvier 2026)
 
 | 53002 | Peintre CFC Malerin EFZ/Maler EFZ Pittrice AFC/Pittore AFC |
 |---|---|
@@ -55,22 +55,22 @@ Les peintres de niveau CFC maîtrisent notamment les activités suivantes et se 
 
 La formation comprend les compétences opérationnelles ci-après dans les domaines de compétences opérationnelles suivants:
 
-- a.
+-
   Planification, préparation des travaux et comptes-rendus:
   - 1. comprendre la branche et l’entreprise,
   - 2. faire et utiliser des calculs, des croquis, des plans et des dessins spécifiques à la profession,
   - 3. planifier les processus de travail et installer le poste de travail,
   - 4. préparer le travail et élaborer des comptes rendus;
-- b.
+-
   Préparation et recouvrement des fonds:
   - 1. comprendre les processus chimiques et physiques,
   - 2. préparer et mener les travaux de prétraitement,
   - 3. appliquer les revêtements;
-- c.
+-
   Décoration et façonnage:
   - 1. mettre en place des techniques et des éléments décoratifs et créatifs,
   - 2. appliquer des revêtements muraux prêts à l’emploi;
-- d.
+-
   Sécurité au travail, protection de la santé et protection de l’environnement:
   - 1. assurer la sécurité au travail et la protection de la santé,
   - 2. assurer la protection de l’environnement.
@@ -112,7 +112,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -257,7 +257,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3. | Décoration et façonnage | écrit | 10 % |
 | 4. | Entretien professionnel (sur tous les domaines de compétences opérationnelles) | oral/60 min | 40 % |
 
-- c. Culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+- c. Culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^11] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -378,8 +378,8 @@ Les organes responsables des cours interentreprises sont:
 
 Sont abrogés:
 
-- a. le règlement du 11 novembre 1981 concernant l’apprentissage et l’examen de fin d’apprentissage de peintre en bâtiments[^11];
-- b. le programme d’enseignement professionnel du 11 novembre 1981 pour les apprentis peintres en bâtiments[^12].
+- a. le règlement du 11 novembre 1981 concernant l’apprentissage et l’examen de fin d’apprentissage de peintre en bâtiments[^13];
+- b. le programme d’enseignement professionnel du 11 novembre 1981 pour les apprentis peintres en bâtiments[^14].
 
 <sup>2</sup> L’approbation du règlement du 26 février 1996 sur l’organisation de cours d’introduction destinés aux apprenti(e)s peintres en bâtiment est révoquée.
 
@@ -403,7 +403,9 @@ Sont abrogés:
 [^6]: Nouvelle teneur selon le ch. I 154 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Nouvelle teneur selon le ch. II 154 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^9]: RS 412.101.241
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
 [^10]: RS 412.101.241
-[^11]: FF 1982 I 494
-[^12]: FF 1982 I 494
+[^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^12]: RS 412.101.241
+[^13]: FF 1982 I 494
+[^14]: FF 1982 I 494
