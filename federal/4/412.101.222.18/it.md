@@ -4,8 +4,8 @@ sr: "412.101.222.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/84"
 title: "Ordinanza della SEFRI del 19 dicembre 2014 sulla formazione professionale di base Orologiaia/Orologiaio con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/84/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2015-84-20240401-it-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/84/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2015-84-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Orologiaia/Orologiaio <br>con attestato federale di capacità (AFC)
 
-del 19 dicembre 2014 (Stato 1° aprile 2024)
+del 19 dicembre 2014 (Stato 1° gennaio 2026)
 
 | 49005 | Orologiaia AFC/Orologiaio AFC |
 |---|---|
@@ -117,8 +117,8 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 
 In base all’orientamento scelto, devono essere acquisite anche le seguenti competenze operative:
 
-- a. riparazione: competenza operativa di cui al capoverso 1, lettera e, numero 4;
-- b. metodi industriali: competenza operativa di cui al capoverso 1, lettera f, numero 2.
+- riparazione: competenza operativa di cui al capoverso 1, lettera e, numero 4;
+- metodi industriali: competenza operativa di cui al capoverso 1, lettera f, numero 2.
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
@@ -146,7 +146,7 @@ La formazione professionale pratica in azienda comprende in media da 3 a 4 giorn
 
 | Insegnamento | 1° anno | 2° anno | 3° anno | 4° anno | Totale |
 |---|---|---|---|---|---|
-| a. Conoscenze professionali | [tab] | [tab] | [tab] | [tab] | [tab] |
+| a. Conoscenze professionali |  |  |  |  |  |
 | – Realizzazione di strumenti e attrezzi per lavori di orologeria<br>*(compresa l’applicazione delle norme relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente)* | 100 | 100 | 80 | – | 280 <br>*(20)* |
 | – Assemblaggio di componenti | 200 | 160 | 40 | 40 | 440 |
 | – Esecuzione di operazioni di rifinitura e regolazione | – | 40 | 40 | – | 80 |
@@ -159,7 +159,7 @@ La formazione professionale pratica in azienda comprende in media da 3 a 4 giorn
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di formazione in un campo di competenze operative.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^12].
 
 <sup>4</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
 
@@ -199,18 +199,18 @@ Il piano di formazione:
   - 3. il livello richiesto per la formazione;
 - b. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione.
 
-<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^12]
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^13]
 
 # Sezione 6: Requisiti minimi per i formatori e numero massimo di persone in formazione in azienda
 
-###### Art. 10 Requisiti professionali richiesti ai formatori[^13]
+###### Art. 10 Requisiti professionali richiesti ai formatori[^14]
 
-Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^14]
+Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^15]
 
 - a. attestato federale di capacità di orologiaio AFC e almeno 3 anni di esperienza professionale nel campo d’insegnamento;
 - b. attestato federale di capacità di orologiaio qualificato indirizzo professionale riparazione e orologiaio qualificato indirizzo professionale industriale con almeno 3 anni di esperienza professionale nel campo d’insegnamento;
-- c.[^15] titolo equivalente con le necessarie conoscenze professionali nel campo di attività dell’orologiaio AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
-- d.[^16] titolo della formazione professionale superiore in ambito pertinente.
+- c.[^16] titolo equivalente con le necessarie conoscenze professionali nel campo di attività dell’orologiaio AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
+- d.[^17] titolo della formazione professionale superiore in ambito pertinente.
 
 ###### Art. 11 Numero massimo di persone in formazione in azienda
 
@@ -275,7 +275,7 @@ Nelle procedure di qualificazione occorre dimostrare di aver acquisito le compet
 
 Nella procedura di qualificazione con esame finale vengono esaminate, nel modo indicato, le competenze operative dei seguenti campi di qualificazione:
 
-- a.[^17]
+- a.[^18]
   «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 16 ore; vale quanto segue:
   - 1. l’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base;
   - 2. la persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione;
@@ -289,8 +289,8 @@ Nella procedura di qualificazione con esame finale vengono esaminate, nel modo i
 | 3. | Esecuzione di operazioni post-vendita | 40 % |
 | 4. | Competenze specifiche in base all’orientamento (art. 4 cpv. 3 lett. a o b) | 20 % |
 
-- b.[^18] «conoscenze professionali», della durata di quattro ore; il campo di qualificazione è valutato con un esame scritto verso la fine della formazione professionale di base e comprende tutti i campi di competenze operative;
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^19] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b.[^19] «conoscenze professionali», della durata di quattro ore; il campo di qualificazione è valutato con un esame scritto verso la fine della formazione professionale di base e comprende tutti i campi di competenze operative;
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^20] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -408,8 +408,8 @@ Essa svolge in particolare i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 23 febbraio 2001[^20] concernente il tirocinio e l’esame finale di tirocinio – orologiaio/orologiaia indirizzo professionale riparazione e orologiaio/orologiaia indirizzo professionale industriale;
-- b. il programma d’insegnamento professionale del 23 febbraio 2001[^21] – orologiaio/orologiaia indirizzo professionale riparazione e orologiaio/orologiaia indirizzo professionale industriale.
+- a. il regolamento del 23 febbraio 2001[^21] concernente il tirocinio e l’esame finale di tirocinio – orologiaio/orologiaia indirizzo professionale riparazione e orologiaio/orologiaia indirizzo professionale industriale;
+- b. il programma d’insegnamento professionale del 23 febbraio 2001[^22] – orologiaio/orologiaia indirizzo professionale riparazione e orologiaio/orologiaia indirizzo professionale industriale.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 6 aprile 2001 concernente i corsi d’introduzione per orologiai indirizzo professionale riparazione e orologiai indirizzo professionale industriale.
 
@@ -421,7 +421,7 @@ Sono abrogati:
 
 <sup>3</sup> Chi ripete la procedura di qualificazione con esame finale per orologiaio indirizzo professionale riparazione oppure orologiaio indirizzo professionale industriale entro il 31 dicembre 2020 viene valutato, su richiesta, in base al diritto anteriore.
 
-###### Art. 26a[^22] Disposizioni transitorie della modifica del 22 dicembre 2020
+###### Art. 26a[^23] Disposizioni transitorie della modifica del 22 dicembre 2020
 
 <sup>1</sup> Le persone che hanno iniziato la formazione di orologiaio AFC prima della modifica del 22 dicembre 2020 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2027.
 
@@ -437,21 +437,22 @@ Sono abrogati:
 [^2]: RS 412.101
 [^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^4]: RS 822.115
-[^5]: Nuovo testo giusta il n. I 162 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
-[^7]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
-[^8]: Nuovo testo giusta il n. II 162 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta la cifra I n. 162 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta la cifra I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
+[^7]: Nuovo testo giusta la cifra I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
+[^8]: Nuovo testo giusta la cifra II n. 162 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
 [^11]: RS 412.101.241
-[^12]: Nuovo testo giusta il n. III 33 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
-[^14]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
-[^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
-[^16]: Introdotta dal n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
-[^17]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
-[^18]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
-[^19]: RS 412.101.241
-[^20]: FF 2001 1321
+[^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^13]: Nuovo testo giusta la cifra III n. 33 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^14]: Nuovo testo giusta la cifra I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
+[^15]: Nuovo testo giusta la cifra I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
+[^16]: Nuovo testo giusta la cifra I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
+[^17]: Introdotta dalla cifra I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
+[^18]: Nuovo testo giusta la cifra I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
+[^19]: Nuovo testo giusta la cifra I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
+[^20]: RS 412.101.241
 [^21]: FF 2001 1321
-[^22]: Introdotto dal n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
+[^22]: FF 2001 1321
+[^23]: Introdotto dalla cifra I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).

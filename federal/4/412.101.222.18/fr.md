@@ -4,8 +4,8 @@ sr: "412.101.222.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/84"
 title: "Ordonnance du SEFRI du 19 décembre 2014 sur la formation professionnelle initiale d'horlogère/horloger avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/84/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2015-84-20240401-fr-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/84/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-84-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’horlogère/horloger <br>avec certificat fédéral de capacité (CFC)[^1]*
 
-du 19 décembre 2014 (État le 1<sup>er</sup> avril 2024)
+du 19 décembre 2014 (État le 1<sup>er</sup> janvier 2026)
 
 | 49005 | Horlogère CFC/Horloger CFC Uhrmacherin EFZ/Uhrmacher EFZ Orologiaia AFC/Orologiaio AFC |
 |---|---|
@@ -156,7 +156,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^15].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^15] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^16].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -196,18 +196,18 @@ Le plan de formation:
   - 3. le niveau d’exigences de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
 
-<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^16]
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^17]
 
 # Section 6 Exigences minimales posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
-###### Art. 10 Exigences posées aux formateurs[^17]
+###### Art. 10 Exigences posées aux formateurs[^18]
 
-Les personnes ci-après remplissent les exigences posées aux formateurs:[^18]
+Les personnes ci-après remplissent les exigences posées aux formateurs:[^19]
 
 - a. les horlogers CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - b. les horlogers qualifiés dans le domaine professionnel du rhabillage et les horlogers qualifiés dans le domaine professionnel de l’industrie justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
-- c.[^19] les titulaires d’un titre jugé équivalent à un CFC d’horloger justifiant des connaissances professionnelles requises propres aux horlogers CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
-- d.[^20] les titulaires d’un titre correspondant de la formation professionnelle supérieure.
+- c.[^20] les titulaires d’un titre jugé équivalent à un CFC d’horloger justifiant des connaissances professionnelles requises propres aux horlogers CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- d.[^21] les titulaires d’un titre correspondant de la formation professionnelle supérieure.
 
 ###### Art. 11 Nombre maximal de personnes en formation
 
@@ -273,7 +273,7 @@ Les procédures de qualification visent à démontrer que les compétences opér
 
 La procédure de qualification avec examen final porte sur les compétences opérationnelles dans les domaines de qualification ci-après selon les modalités suivantes:
 
-- a.[^21]
+- a.[^22]
   travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 16 heures; les règles suivantes s’appliquent:
   - 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
   - 2. la personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation,
@@ -287,8 +287,8 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3. | Réalisation d’opérations au sein d’un SAV | 40 % |
 | 4. | Compétences propres au domaine spécifique (conformément à l’art. 4, al. 3, let. a ou b) | 20 % |
 
-- b.[^22] connaissances professionnelles d’une durée de 4 heures; ce domaine de qualification est évalué par écrit vers la fin de la formation professionnelle initiale et porte sur l’ensemble des domaines de compétences opérationnelles;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^23].
+- b.[^23] connaissances professionnelles d’une durée de 4 heures; ce domaine de qualification est évalué par écrit vers la fin de la formation professionnelle initiale et porte sur l’ensemble des domaines de compétences opérationnelles;
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^24] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^25].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -406,8 +406,8 @@ Elle est notamment chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 23 février 2001 concernant l’apprentissage et l’examen de fin d’apprentissage d’horloger dans le domaine professionnel du rhabillage et d’horloger dans le domaine professionnel de l’industrie[^24];
-- b. le programme d’enseignement professionnel du 23 février 2001 pour les horlogers dans le domaine professionnel du rhabillage et les horlogers dans le domaine professionnel de l’industrie[^25].
+- a. le règlement du 23 février 2001 concernant l’apprentissage et l’examen de fin d’apprentissage d’horloger dans le domaine professionnel du rhabillage et d’horloger dans le domaine professionnel de l’industrie[^26];
+- b. le programme d’enseignement professionnel du 23 février 2001 pour les horlogers dans le domaine professionnel du rhabillage et les horlogers dans le domaine professionnel de l’industrie[^27].
 
 <sup>2</sup> L’approbation du règlement du 6 avril 2001 concernant les cours d’introduction pour les horlogers dans le domaine professionnel du rhabillage et les horlogers dans le domaine professionnel de l’industrie est révoquée.
 
@@ -419,7 +419,7 @@ Sont abrogés:
 
 <sup>3</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2020 la procédure de qualification avec examen final d’horloger dans le domaine professionnel du rhabillage ou d’horloger dans le domaine professionnel de l’industrie verront leurs prestations appréciées selon l’ancien droit.
 
-###### Art. 26a[^26] Dispositions transitoires relatives à la modification du 22 décembre 2020
+###### Art. 26a[^28] Dispositions transitoires relatives à la modification du 22 décembre 2020
 
 <sup>1</sup> Les personnes qui ont commencé leur formation d’horloger CFC avant l’entrée en vigueur de la modification du 22 décembre 2020 l’achèvent selon l’ancien droit, mais au plus tard le 31 décembre 2027.
 
@@ -445,15 +445,17 @@ Sont abrogés:
 [^12]: Nouvelle teneur selon le ch. II 162 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^13]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
-[^15]: RS 412.101.241
-[^16]: Nouvelle teneur selon le ch. III 33 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
+[^15]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^16]: RS 412.101.241
+[^17]: Nouvelle teneur selon le ch. III 33 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
 [^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
-[^20]: Introduite par le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
-[^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
+[^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
+[^21]: Introduite par le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
 [^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
-[^23]: RS 412.101.241
-[^24]: FF 2001 1428
-[^25]: FF 2001 1428
-[^26]: Introduit par le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
+[^23]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
+[^24]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^25]: RS 412.101.241
+[^26]: FF 2001 1428
+[^27]: FF 2001 1428
+[^28]: Introduit par le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
