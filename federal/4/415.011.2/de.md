@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/463"
 title: "Verordnung des BASPO vom 12. Juli 2012 über «Jugend und Sport» (J+S-V-BASPO)"
 short: "J+S-V-BASPO"
 lang: "de"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/463/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2012-463-20221201-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/463/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2012-463-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung des BASPO<br>über «Jugend und Sport»
 
 (J+S-V-BASPO)
 
-vom 12. Juli 2012 (Stand am 1. Dezember 2022)
+vom 12. Juli 2012 (Stand am 1. Januar 2026)
 
 Das Bundesamt für Sport (BASPO),
 
-gestützt auf die Artikel 6 Absatz 3, 8 Absatz 1, 9 Absätze 3 und 4, 14 Absätze 2 <br>und 3, 16 Absatz 2, 20 Absatz 2 der Sportförderungsverordnung vom 23. Mai 2012[^1] (SpoFöV), <br>auf die Artikel 10 Absatz 2, 15 Absatz 2, 27 Absatz 3, 29 Absatz 2, 40 Absatz 4,<br>46 Absatz 4 der Verordnung des VBS vom 25. Mai 2012[^2] <br>über Sportförderungsprogramme und -projekte (VSpoFöP)<br>sowie auf Artikel 3 der Verordnung vom 24. November 2004[^3] zum Erwerbsersatzgesetz,[^4]
+gestützt auf die Artikel 6 Absatz 3, 8 Absatz 1, 9 Absätze 3 und 4, 14 Absätze 2 <br>und 3, 16 Absatz 2, 20 Absatz 2 der Sportförderungsverordnung vom 23. Mai 2012[^1] (SpoFöV), <br>auf die Artikel 10 Absatz 2, 15 Absatz 2, 27 Absatz 3, 29 Absatz 2, 40 Absatz 4, <br>46 Absatz 4 der Verordnung des VBS vom 25. Mai 2012[^2] <br>über Sportförderungsprogramme und -projekte (VSpoFöP) <br>sowie auf Artikel 3 der Erwerbsersatzverordnung vom 24. November 2004[^3] (EOV),[^4]
 
 verordnet:
 
@@ -30,7 +30,7 @@ verordnet:
 
 ###### Art. 2 Zuteilung der Sportarten zu den Nutzergruppen
 
-<sup>1</sup> Sportarten der Nutzergruppe 1 sind Aikido, Akrobatikturnen, Allround, American Football, Armbrust, Artistic Swimming, Badminton, Bahnradsport, Baseball/Softball, Basketball, BMX, Bogenschiessen, Curling, Einrad, Eishockey, Eiskunstlauf, Eisschnelllauf, Faustball, Fechten, Fussball, Geräteturnen, Gewehr, Golf, Gymnastik und Tanz, Handball, Hornussen, Inline Hockey, Judo, Ju-Jitsu, Karate, Kickboxing Light, Korbball, Kunstradfahren, Kunstturnen, Landhockey, Leichtathletik, Light-Contact Boxing, Mountainbike, Nationalturnen, Orientierungslauf, Parkour, Pistole, Radball, Radquer, Reiten, Rettungsschwimmen, Rhönrad, Rhythmische Gymnastik, Ringen, Rock’n’Roll, Rollhockey, Rollkunstlauf, Rugby, Schwimmen, Schwingen, Speedskating, Squash, Strassenradsport, Streethockey, Synchronized Skating, Tanzen Standard/Latein, Tchoukball, Tennis, Tischtennis, Trialradsport, Trampolin, Triathlon, Turnen, Unihockey, Volleyball, Voltige, Wasserball, Wasserspringen und Wushu/Kung Fu.[^6]
+<sup>1</sup> Sportarten der Nutzergruppe 1 sind Aikido, Akrobatikturnen, Allround, American Football, Armbrust, Artistic Swimming, Badminton, Bahnradsport, Baseball/Softball, Basketball, BMX, Bogenschiessen, Curling, Einrad, Eishockey, Eiskunstlauf, Eisschnelllauf, Faustball, Fechten, Fussball, Geräteturnen, Gewehr, Golf, Gymnastik und Tanz, Handball, Hornussen, Inline Hockey, Judo, Ju-Jitsu, Karate, Kickboxing Light, Korbball, Kunstradfahren, Kunstturnen, Landhockey, Leichtathletik, Light-Contact Boxing, Mountainbike, Nationalturnen, Orientierungslauf, Parkour, Pistole, Radball, Radquer, Reiten, Rettungsschwimmen, Rhönrad, Rhythmische Gymnastik, Ringen, Rock’n’Roll, Rollhockey, Rollkunstlauf, Rugby, Schwimmen, Schwingen, Speedskating, Squash, Strassenradsport, Streethockey, Synchronized Skating, Tanzen Standard/Latein, Tchoukball, Tennis, Tischtennis, Trialradsport, Trampolin, Triathlon, Turnen, Unihockey, Volleyball, Voltige, Wasserball, Wasserspringen und Wushu/Kung-Fu.[^6]
 
 <sup>2</sup> Sportarten der Nutzergruppe 2 sind Bergsteigen, Biathlon, Kanusport, Rudern, Segeln, Skifahren, Skilanglauf, Skispringen, Skitouren, Snowboard, Sportklettern, Wasserfahren und Windsurfen.[^7]
 
@@ -129,11 +129,11 @@ Die Struktur für die Aus- und Weiterbildung der J+S-Leiterinnen und -Leiter, de
 
 <sup>2</sup> Die verkürzten Ausbildungen in der Form von Einführungskursen dauern 1–4 Tage.
 
-<sup>3</sup> Es darf pro Kalenderjahr in der Regel nur eine weiterführende Ausbildungsstufe absolviert werden. Über Ausnahmen entscheidet die Leitung J+S des BASPO.
+<sup>3</sup> …[^20]
 
 <sup>4</sup> Die Unterrichtszeit pro Ausbildungstag beträgt mindestens 6 Stunden, pro Halbtag mindestens 3 Stunden.
 
-###### Art. 11 Angebote unterschiedlicher Sportarten[^20]
+###### Art. 11 Angebote unterschiedlicher Sportarten[^21]
 
 Die Organisatoren verschiedener Angebote der Kaderbildung können einzelne Teile davon gemeinsam durchführen.
 
@@ -154,60 +154,35 @@ Ein J+S-Kurs oder -Modul gilt als bestanden, wenn:
 
 <sup>2</sup> Der Organisator der Kaderbildung entscheidet auf Gesuch hin über Ausnahmen von der Teilnahmepflicht oder vom Erbringen eines erforderlichen Kompetenznachweises.
 
-<sup>3</sup>
+<sup>3</sup> Die Leistungen in geprüften Kurs- oder Modulinhalten werden mit dem Prädikat «erfüllt» oder «nicht erfüllt» bewertet.[^22]
 
-Die Leistungen in geprüften Kurs- oder Modulinhalten werden bewertet:
-
-- a.
-  mit einer der folgenden Noten:
-  - 1. Note 1: ungenügend,
-  - 2. Note 2: genügend,
-  - 3. Note 3: gut,
-  - 4. Note 4: sehr gut; oder
-- b. mit dem Prädikat «erfüllt» oder «nicht erfüllt».
-
-###### Art. 14 Empfehlung
-
-<sup>1</sup> Ist eine Empfehlung aus einem Weiterbildungsmodul Zulassungsvoraussetzung für die Teilnahme an weiterführenden Angeboten der J+S-Kaderbildung, so gibt die Kursleitung eine diesbezügliche Einschätzung ab.
-
-<sup>2</sup>
-
-Es werden folgende Einschätzungen abgegeben:
-
-- a. sehr empfohlen;
-- b. empfohlen;
-- c. bedingt empfohlen;
-- d. nicht empfohlen.
-
-<sup>3</sup> Sind die übrigen Zulassungsvoraussetzungen erfüllt, so berechtigen die Einschätzungen nach Absatz 2 Buchstaben a und b zur Teilnahme an den weiterführenden Angeboten der Kaderbildung.
-
-<sup>4</sup> Liegt eine Einschätzung nach Absatz 2 Buchstabe c vor, so entscheidet die Leitung J+S des BASPO, ob eine Teilnahme an den weiterführenden Angeboten der Kaderbildung von weiteren Bedingungen und Auflagen abhängig gemacht wird.[^21]
+###### Art. 14[^23]
 
 # 4. Abschnitt: J+S-Leiterinnen und -Leiter
 
-###### Art. 15[^22] Anerkennung als J+S-Leiterin oder -Leiter
+###### Art. 15[^24] Anerkennung als J+S-Leiterin oder -Leiter
 
 Die Anerkennungen als J+S-Leiterin oder -Leitern wird für eine bestimmte J+S-Sportart oder im Schulsport und in den Zielgruppen Kinder oder Jugendliche erteilt.
 
-###### Art. 16[^23] Anerkennung als J+S-Leiterin oder -Leiter Schulsport
+###### Art. 16[^25] Anerkennung als J+S-Leiterin oder -Leiter Schulsport
 
-<sup>1</sup> Die Anerkennung als J+S-Leiterin oder -Leiter Schulsport berechtigt zur Durchführung von Aktivitäten in folgenden J+S-Sportarten: Aikido, Akrobatikturnen, Allround, American Football, Artistic Swimming, Badminton, Bahnradsport, Baseball/Softball, Basketball, BMX, Curling, Einrad, Eishockey, Eiskunstlauf, Eisschnelllauf, Faustball, Fechten, Fussball, Geräteturnen, Golf, Gymnastik und Tanz, Handball, Hornussen, Inline Hockey, Judo, Ju-Jitsu, Karate, Kickboxing Light, Korbball, Kunstradfahren, Kunstturnen, Landhockey, Leichtathletik, Light-Contact Boxing, Mountainbike, Nationalturnen, Orientierungslauf, Parkour, Radball, Radquer, Rettungsschwimmen, Rhönrad, Rhythmische Gymnastik, Ringen, Rock’n’Roll, Rollhockey, Rollkunstlauf, Rugby, Schwimmen, Schwingen, Skilanglauf, Speedskating, Squash, Strassenradsport, Streethockey, Synchronized Skating, Tanzen Standard/Latein, Tchoukball, Tennis, Tischtennis, Trampolin, Trialradsport, Triathlon, Turnen, Unihockey, Volleyball, Wasserball, Wasserspringen und Wushu/Kung Fu.
+<sup>1</sup> Die Anerkennung als J+S-Leiterin oder -Leiter Schulsport berechtigt zur Durchführung von Aktivitäten in folgenden J+S-Sportarten: Aikido, Akrobatikturnen, Allround, American Football, Artistic Swimming, Badminton, Bahnradsport, Baseball/Softball, Basketball, BMX, Curling, Einrad, Eishockey, Eiskunstlauf, Eisschnelllauf, Faustball, Fechten, Fussball, Geräteturnen, Golf, Gymnastik und Tanz, Handball, Hornussen, Inline Hockey, Judo, Ju-Jitsu, Karate, Kickboxing Light, Korbball, Kunstradfahren, Kunstturnen, Landhockey, Leichtathletik, Light-Contact Boxing, Mountainbike, Nationalturnen, Orientierungslauf, Parkour, Radball, Radquer, Rettungsschwimmen, Rhönrad, Rhythmische Gymnastik, Ringen, Rock’n’Roll, Rollhockey, Rollkunstlauf, Rugby, Schwimmen, Schwingen, Skilanglauf, Speedskating, Squash, Strassenradsport, Streethockey, Synchronized Skating, Tanzen Standard/Latein, Tchoukball, Tennis, Tischtennis, Trampolin, Trialradsport, Triathlon, Turnen, Unihockey, Volleyball, Wasserball, Wasserspringen und Wushu/Kung-Fu.[^26]
 
 <sup>2</sup> J+S-Leiterinnen und -Leiter Schulsport, die über eine gültige Anerkennung verfügen und eine J+S-Leitertätigkeit ausserhalb der Nutzergruppen 4 und 5 von J+S-Sportarten gemäss Absatz 1 ausüben wollen, können die J+S-Leiteranerkennung in der entsprechenden Sportart in ihrer Zielgruppe beantragen. Das BASPO erteilt die Anerkennung, wenn die gesuchstellende Person die Voraussetzungen für die Zulassung zur Grundausbildung als J+S-Leiterin oder J+S-Leiter in der entsprechenden Sportart erfüllt.
 
-###### Art. 17[^24]
+###### Art. 17[^27]
 
-###### Art. 18[^25] J+S- Leiteranerkennung für Militärsportleiterinnen und -leiter
+###### Art. 18[^28] J+S- Leiteranerkennung für Militärsportleiterinnen und -leiter
 
 <sup>1</sup> Militärsportleiterinnen und -leiter nach Anhang 2, die eine J+S-Leitertätigkeit ausüben wollen, können die Anerkennung als J+S-Leiterin und-leiter für die Zielgruppe Jugendliche in den folgenden Sportarten beantragen: Aikido, Akrobatikturnen, American Football, Artistic Swimming, Badminton, Bahnradsport, Baseball/Softball, Basketball, Biathlon, BMX, Curling, Einrad, Eishockey, Eiskunstlauf, Eisschnelllauf, Faustball, Fechten, Fussball, Geräteturnen, Golf, Gymnastik und Tanz, Handball, Hornussen, Inline Hockey, Judo, Ju-Jitsu, Karate, Kickboxing Light, Korbball, Kunstradfahren, Kunstturnen, Landhockey, Leichtathletik, Light-Contact Boxing, Mountainbike, Nationalturnen, Orientierungslauf, Parkour, Radball, Radquer, Rettungsschwimmen, Rhönrad, Rhythmische Gymnastik, Ringen, Rock’n’Roll, Rollhockey, Rollkunstlauf, Rugby, Schwimmen, Schwingen, Skilanglauf, Speedskating, Squash, Strassenradsport, Streethockey, Synchronized Skating, Tanzen Standard/Latein, Tchoukball, Tennis, Tischtennis, Trampolin, Trialradsport, Triathlon, Turnen, Unihockey, Volleyball, Wasserball, Wasserspringen und Wushu/Kung Fu.
 
 <sup>2</sup> Das BASPO erteilt die Anerkennung nach Absatz 1, wenn die gesuchstellende Person die Voraussetzungen für die Zulassung zur Grundausbildung als J+S-Leiterin oder J+S-Leiter in der entsprechenden Sportart erfüllt.
 
-###### Art. 19[^26] Anerkennung von J+S-Expertinnen und -Experten als J+S‑Leiterinnen und -Leiter
+###### Art. 19[^29] Anerkennung von J+S-Expertinnen und -Experten als J+S‑Leiterinnen und -Leiter
 
 Anerkannte J+S-Expertinnen und -Experten sind in ihrer jeweiligen Sportart und in ihrer jeweiligen Zielgruppe als J+S-Leiterinnen und -Leiter anerkannt.
 
-###### Art. 20[^27] Anforderungen für die Leitung von J+S-Aktivitäten
+###### Art. 20[^30] Anforderungen für die Leitung von J+S-Aktivitäten
 
 <sup>1</sup> Zur Leitung von Aktivitäten in J+S-Kursen und J+S-Lagern müssen die eingesetzten J+S-Leiterinnen und J+S-Leiter über eine Ausbildung nach Anhang 3 für die jeweilige Zielgruppe verfügen.
 
@@ -215,21 +190,21 @@ Anerkannte J+S-Expertinnen und -Experten sind in ihrer jeweiligen Sportart und i
 
 <sup>3</sup> Die nach Absatz 2 erforderlichen weiteren J+S-Leiterinnen und J+S-Leiter werden nicht als zusätzliche Leiterinnen und Leiter nach Anhang 2 VSpoFöP gerechnet und es wird für sie kein Grundbetrag nach Anhang 3 Buchstabe A VSpoFöP ausgerichtet.
 
-###### Art. 21[^28]
+###### Art. 21[^31]
 
-###### Art. 22[^29] Ergänzende Konditions- und Mentaltrainings
+###### Art. 22[^32] Ergänzende Konditions- und Mentaltrainings
 
 Ergänzende Konditions- und Mentaltrainings können in J+S-Kursen erteilt werden von:
 
 - a. J+S-Leiterinnen und -Leitern mit einer spezifischen Weiterbildung;
 - <sup>b.</sup> J+S-Leiterinnen und -Leitern ohne spezifische Weiterbildung in den J+S-Sportarten, in denen sie über eine Leiteranerkennung verfügen;
-- c.[^30] …
+- c.[^33] …
 
-###### Art. 23 und 24[^31]
+###### Art. 23 und 24[^34]
 
 # 5. Abschnitt: …
 
-###### Art. 25 und 26[^32]
+###### Art. 25 und 26[^35]
 
 # 6. Abschnitt: J+S-Expertinnen und -Experten
 
@@ -239,7 +214,7 @@ Ergänzende Konditions- und Mentaltrainings können in J+S-Kursen erteilt werden
 
 <sup>2</sup> J+S-Expertinnen und -Experten erfüllen mit ihrem Einsatz in einer J+S-Expertenaus- und -weiterbildung auch ihre Weiterbildungspflicht in Bezug auf die J+S-Expertenanerkennung.
 
-<sup>3</sup> …[^33]
+<sup>3</sup> …[^36]
 
 ###### Art. 28 Experteneinsatz in der Aus- und Weiterbildung von J+S-Leiterinnen und -Leitern
 
@@ -248,7 +223,7 @@ Ergänzende Konditions- und Mentaltrainings können in J+S-Kursen erteilt werden
 Für folgende Angebote der Aus- und Weiterbildung von J+S-Leiterinnen und <br>-Leitern gelten Ausnahmen von der maximalen Teilnehmerzahl je J+S-Expertin oder -Experte:
 
 - a. in den Sportarten Lagersport/Trekking, Kanusport, Rudern, Segeln, Skifahren, Snowboard und Windsurfen maximal 12 Teilnehmerinnen und Teilnehmer je J+S-Expertin oder -Experte;
-- b. in den Sportarten Bergsteigen, Skitouren und Sportklettern: maximal 6 Teilnehmerinnen und Teilnehmer je J+S-Expertin oder -Experte.[^34]
+- b. in den Sportarten Bergsteigen, Skitouren und Sportklettern: maximal 6 Teilnehmerinnen und Teilnehmer je J+S-Expertin oder -Experte.[^37]
 
 <sup>2</sup> J+S-Expertinnen und -Experten, die in einem Angebot der Kaderbildung eingesetzt werden, dürfen ergänzend in einem anderen, zeitgleich stattfindenden oder sich zeitlich überschneidenden Angebot für die Durchführung einzelner Lektionen eingesetzt werden. Ihre Tätigkeit wird gesamthaft nur einmal durch Beiträge unterstützt.
 
@@ -258,19 +233,19 @@ Für folgende Angebote der Aus- und Weiterbildung von J+S-Leiterinnen und <br>-L
 
 <sup>1</sup>
 
-Eine Entschädigung nach Artikel 1*a* Absatz 4 des Erwerbsersatzgesetzes vom 25. September 1952[^35] wird für die Teilnahme an folgenden Kursen und Modulen der J+S-Kaderbildung ausgerichtet, sofern sie entweder vor Ort oder als zeitlich synchrone Online-Veranstaltung durchgeführt werden:[^36]
+Eine Entschädigung nach Artikel 1*a* Absatz 4 des Erwerbsersatzgesetzes vom 25. September 1952[^38] wird für die Teilnahme an folgenden Kursen und Modulen der J+S-Kaderbildung ausgerichtet, sofern sie entweder vor Ort oder als zeitlich synchrone Online-Veranstaltung durchgeführt werden:[^39]
 
 - a. J+S-Leiterkurse, die vom BASPO oder von den Kantonen durchgeführt werden;
 - b. J+S-Coachkurse, die vom BASPO oder von den Kantonen durchgeführt werden;
-- c.[^37] …
+- c.[^40] …
 - d. J+S-Expertenkurse, die vom BASPO durchgeführt werden;
 - e. Kaderkurse nach Artikel 43 Absatz 4 VSpoFöP während maximal 5 Tagen je Kalenderjahr.
 - f. Weiterbildungsmodule für J+S-Kader, die vom BASPO oder von den Kantonen durchgeführt werden, während maximal 30 Tagen je Kalenderjahr;
-- g.[^38] Ausbildungsgänge der Trainerbildung der Eidgenössischen Hochschule für Sport Magglingen, die auf die eidgenössischen Berufsprüfungen bzw. höheren Fachprüfungen zur Erlangung der Titel «Trainerin/Trainer Leistungssport mit eidgenössischem Fachausweis» und «Trainerin/Trainer Spitzensport mit eidgenössischem Diplom» vorbereiten, während maximal 6 Tagen je Ausbildungsgang.
+- g.[^41] Ausbildungsgänge der Trainerbildung der Eidgenössischen Hochschule für Sport Magglingen, die auf die eidgenössischen Berufsprüfungen bzw. höheren Fachprüfungen zur Erlangung der Titel «Trainerin/Trainer Leistungssport mit eidgenössischem Fachausweis» und «Trainerin/Trainer Spitzensport mit eidgenössischem Diplom» vorbereiten, während maximal 6 Tagen je Ausbildungsgang.
 
 <sup>2</sup> Wird ein Angebot der J+S-Kaderbildung durch eine Bildungsinstitution eines Kantons als integrierter Teil eines Ausbildungslehrgangs durchgeführt, so wird in Abweichung von Absatz 1 für die Teilnahme keine Entschädigung ausgerichtet.
 
-<sup>3</sup> Keine Entschädigung wird für Personen ausgerichtet, die zwar gestützt auf Artikel 21 Absatz 2 VSpoFöP zu einer J+S-Kadertätigkeit zugelassen worden sind, aber in der Schweiz keine Erwerbstätigkeit ausüben.[^39]
+<sup>3</sup> Keine Entschädigung wird für Personen ausgerichtet, die zwar gestützt auf Artikel 21 Absatz 2 VSpoFöP zu einer J+S-Kadertätigkeit zugelassen worden sind, aber in der Schweiz keine Erwerbstätigkeit ausüben.[^42]
 
 # 8. Abschnitt: Schlussbestimmung
 
@@ -412,42 +387,36 @@ Anhang 3
 | Windsurfen | Windsurfen |
 | Wushu/Kung Fu | Wushu/Kung Fu |
 
-1.2 Zur Durchführung einer J+S-Aktivität in den Sportarten Bergsteigen, Lagersport/Trekking und Skitouren muss bis zum 31. Dezember 2025 zumindest eine eingesetzte J+S-Leiterin oder ein eingesetzter J+S-Leiter in Ergänzung zu Ziffer 1.1 verfügen über:
+1.2 Zur Durchführung eines J+S-Lagers in der Sportart Lagersport/Trekking muss zumindest eine eingesetzte J+S-Leiterin oder ein eingesetzter J+S-Leiter in Ergänzung zu Ziffer 1.1 verfügen über:
 
-- a) eine Grundausbildung von mehr als 8 Tagen; oder
-- b) eine Zusatzausbildung Kurs- oder Lagerleiter/in.
+- a. eine Grundausbildung von mehr als 8 Tagen; oder
+- b. eine Zusatzausbildung Lagerleiter/-in.
 
 ## 2. Erforderliche Zusatzanerkennung Sicherheit
 
-Zur Durchführung von J+S-Aktivitäten mit erhöhten Sicherheitsanforderungen in den folgenden Sportarten muss zumindest eine eingesetzte J+S-Leiterin oder ein eingesetzter J+S-Leiter in Ergänzung zu Ziffer 1 über die aufgeführte Zusatzanerkennung Sicherheit verfügen:
+Zur Durchführung von J+S-Aktivitäten mit erhöhten Sicherheitsanforderungen in den folgenden Sportarten muss zumindest eine eingesetzte J+S-Leiterin oder ein eingesetzter J+S-Leiter in Ergänzung zu Ziffer 1 über die nachstehend aufgeführte Zusatzanerkennung Sicherheit verfügen:
 
 | Sportart | Spezifische Aktivität | Erforderliche Zusatzanerkennung Sicherheit |
 |---|---|---|
+| Bergsteigen | – Hochtouren mit Schwierigkeitsgrad ab WS– bis WS+– Abgesicherte Mehrseillängenrouten | Bergsteigen mit Zusatz «Touren WS» |
+| Bergsteigen | – Hochtouren mit Schwierigkeitsgrad ab ZS–– Mehrseillängenrouten | Bergsteigen mit Zusatz «Hochtouren» |
 | Kanusport | Fahren auf Fliessgewässern mit Schwierigkeitsgrad bis Wildwasser II (Touring) | Kanusport mit Zusatz Touring oder Kanusport mit Zusatz Wildwasser |
 | Kanusport | Fahren auf Fliessgewässern mit Schwierigkeitsgrad grösser als Wildwasser II (Wildwasser) | Kanusport mit Zusatz Wildwasser |
-| Skifahren/Snowboard | Selbständige Variantenabfahrten im freien Gelände mit Schwierigkeitsgrad bis WS | Skifahren mit Zusatz Freeride |
-
-## 3. Erforderliche Weiterbildung Sicherheit
-
-Zur Durchführung von J+S-Aktivitäten mit erhöhten Sicherheitsanforderungen in den folgenden Sportarten muss zumindest eine eingesetzte J+S-Leiterin oder ein eingesetzter J+S-Leiter in Ergänzung zu Ziffer 1 über die aufgeführte Weiterbildung Sicherheit verfügen:
-
-| Sportart | Spezifische Aktivität | Erforderliche Weiterbildung Sicherheit |
-|---|---|---|
-| Bergsteigen | – Hochtouren bis Schwierigkeitsgrad WS+– Ausgerüstete Mehrseillängen Sportkletterrouten– Klettergärten | Kursleiter 1 |
-| Bergsteigen | Hochtouren ohne Schwierigkeitsbegrenzung | Kursleiter 2 |
-| Lagersport/Trekking | Wanderungen mit Übernachtung im Biwak oberhalb der Waldgrenze, die im Bereich bis und mit T3 stattfinden | Lagersport/Trekking mit Zusatz Sicherheitsbereich «Berg» |
-| Lagersport/Trekking | – Aktivitäten auf Fliessgewässern mit Schwierigkeitsgrad bis Wildwasser II mit offenen Booten oder einem Floss– Anspruchsvolle Bach- und Flusstrekkings– Anspruchsvolles Flussschwimmen– Flusssurfen | Lagersport/Trekking mit Zusatz Sicherheitsbereich «Wasser» |
-| Lagersport/Trekking | – Winterlager, in einer abgelegenen Gegend ohne wintersichere Zufahrt– Winterübernachtungen, die im Zelt, Iglu usw. stattfinden, ohne dass ein Lagerhaus mit wintersicherer Zufahrt schnell erreicht werden kann– Anspruchsvolle oder lange Schneeschuhwanderungen | Lagersport/Trekking mit Zusatz Sicherheitsbereich «Winter» |
-| Skitouren | Skitouren ohne Gletscher und Grate, die Seileinsatz erfordern | Kursleiter 1 |
-| Skitouren | Skitouren ohne Schwierigkeitsbegrenzung | Kursleiter 2 |
-| Sportklettern | Sportklettern Fels | Kursleiter |
+| Lagersport/<br>Trekking | Wanderungen mit Übernachtung im Biwak oberhalb der Waldgrenze, die im Bereich bis und mit T3 stattfinden | Lagersport/Trekking mit Zusatz Sicherheitsbereich «Berg» |
+| Lagersport/<br>Trekking | – Aktivitäten auf Fliessgewässern mit Schwierigkeitsgrad bis Wildwasser II mit offenen Booten oder einem Floss– Anspruchsvolle Bach und Flusstrekkings– Anspruchsvolles Flussschwimmen– Flusssurfen | Lagersport/Trekking mit Zusatz Sicherheitsbereich «Wasser» |
+| Lagersport/<br>Trekking | – Winterlager, in einer abgelegenen Gegend ohne wintersichere Zufahrt– Winterübernachtungen, die im Zelt, Iglu usw. stattfinden, ohne dass ein Lagerhaus mit wintersicherer Zufahrt schnell erreicht werden kann– Anspruchsvolle oder lange Schneeschuhwanderungen | Lagersport/Trekking mit Zusatz Sicherheitsbereich «Winter» |
+| Skifahren | Selbständige Variantenabfahrten im freien Gelände mit Schwierigkeitsgrad bis WS | Skifahren mit Zusatz Freeride |
+| Snowboard | Selbständige Variantenabfahrten im freien Gelände mit Schwierigkeitsgrad bis WS | Snowboard mit Zusatz Freeride |
+| Skitouren | Skitouren mit Schwierigkeitsgrad ab WS bis ZS+, ohne Gletscher und Grate, die Seileinsatz erfordern | Skitouren mit Zusatz «Touren ZS» |
+| Skitouren | Skihochtouren mit Schwierigkeitsgrad ab S– | Skitouren mit Zusatz «Skihochtouren» |
+| Sportklettern | Sportklettern Fels | Sportklettern mit Zusatz «Fels» |
 
 [^1]: SR 415.01
 [^2]: SR 415.011
 [^3]: SR 834.11
-[^4]: Fassung gemäss Ziff. I der V des BASPO vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6595).
+[^4]: Fassung gemäss Ziff. I der V des BASPO vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 675).
 [^5]: Aufgehoben durch Ziff. I der V des BASPO vom 26. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4129).
-[^6]: Fassung gemäss Ziff. I der V des BASPO vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 219).
+[^6]: Fassung gemäss Ziff. I der V des BASPO vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 675).
 [^7]: Fassung gemäss Ziff. I der V des BASPO vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 219).
 [^8]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
 [^9]: Fassung gemäss Ziff. I der V des BASPO vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1537).
@@ -461,23 +430,26 @@ Zur Durchführung von J+S-Aktivitäten mit erhöhten Sicherheitsanforderungen in
 [^17]: Fassung gemäss Ziff. I der V des BASPO vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6595).
 [^18]: Fassung gemäss Ziff. I der V des BASPO vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6595).
 [^19]: Fassung gemäss Ziff. I der V des BASPO vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 219).
-[^20]: Fassung gemäss Ziff. I der V des BASPO vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1537).
-[^21]: Fassung gemäss Ziff. I der V des BASPO vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6595).
-[^22]: Fassung gemäss Ziff. I der V des BASPO vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 219).
-[^23]: Fassung gemäss Ziff. I der V des BASPO vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 219).
-[^24]: Aufgehoben durch Ziff. I der V des BASPO vom 30. März 2022, mit Wirkung seit 1. Dez. 2022 (AS 2022 219).
+[^20]: Aufgehoben durch Ziff. I der V des BASPO vom 29. Okt. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 675).
+[^21]: Fassung gemäss Ziff. I der V des BASPO vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1537).
+[^22]: Fassung gemäss Ziff. I der V des BASPO vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 675).
+[^23]: Aufgehoben durch Ziff. I der V des BASPO vom 29. Okt. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 675).
+[^24]: Fassung gemäss Ziff. I der V des BASPO vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 219).
 [^25]: Fassung gemäss Ziff. I der V des BASPO vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 219).
-[^26]: Fassung gemäss Ziff. I der V des BASPO vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1537).
-[^27]: Fassung gemäss Ziff. I der V des BASPO vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 219).
-[^28]: Aufgehoben durch Ziff. I der V des BASPO vom 30. März 2022, mit Wirkung seit 1. Dez. 2022 (AS 2022 219).
-[^29]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
-[^30]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
-[^31]: Aufgehoben durch Ziff. I der V des BASPO vom 26. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4129).
-[^32]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
+[^26]: Fassung gemäss Ziff. I der V des BASPO vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 675).
+[^27]: Aufgehoben durch Ziff. I der V des BASPO vom 30. März 2022, mit Wirkung seit 1. Dez. 2022 (AS 2022 219).
+[^28]: Fassung gemäss Ziff. I der V des BASPO vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 219).
+[^29]: Fassung gemäss Ziff. I der V des BASPO vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1537).
+[^30]: Fassung gemäss Ziff. I der V des BASPO vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 219).
+[^31]: Aufgehoben durch Ziff. I der V des BASPO vom 30. März 2022, mit Wirkung seit 1. Dez. 2022 (AS 2022 219).
+[^32]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
 [^33]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
-[^34]: Fassung gemäss Ziff. I der V des BASPO vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 219).
-[^35]: SR 834.1
-[^36]: Fassung gemäss Ziff. I der V des BASPO vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 219).
-[^37]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
-[^38]: Fassung gemäss Ziff. I der V des BASPO vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 219).
+[^34]: Aufgehoben durch Ziff. I der V des BASPO vom 26. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4129).
+[^35]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
+[^36]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
+[^37]: Fassung gemäss Ziff. I der V des BASPO vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 219).
+[^38]: SR 834.1
 [^39]: Fassung gemäss Ziff. I der V des BASPO vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 219).
+[^40]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
+[^41]: Fassung gemäss Ziff. I der V des BASPO vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 219).
+[^42]: Fassung gemäss Ziff. I der V des BASPO vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 219).
