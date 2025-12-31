@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/167"
 title: "Ordonnance du SEFRI du 2 avril 2024 sur la formation professionnelle initiale d’assistante en médias imprimés AFP / assistant en médias imprimés AFP"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/167/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-167-20250101-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/167/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-167-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale<br>d’assistante en médias imprimés AFP / <br>assistant en médias imprimés AFP
 
-du 2 avril 2024 (État le 1<sup>er</sup> janvier 2025)
+du 2 avril 2024 (État le 1<sup>er</sup> janvier 2026)
 
 | 35319 | Assistante en médias imprimés AFP / <br>Assistant en médias imprimés AFP Printmedienpraktikerin EBA / <br>Printmedienpraktiker EBA Assistente alla stampa e all’allestimento CFP |
 |---|---|
@@ -148,7 +148,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^4] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale, dans sa forme standard, du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -187,7 +187,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^5] édicté par les organisations du monde du travail compétentes est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^6] édicté par les organisations du monde du travail compétentes est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -303,7 +303,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 2 | Production de produits imprimés<br>Façonnage de produits imprimés et production de matériel d’emballage<br>Production de produits publicitaires | 45 min | 40 % |
 | 3 | Nettoyage et entretien des infrastructures de l’entreprise | 30 min | 20 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^7] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
@@ -406,7 +406,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 23 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 3 mai 2011 sur la formation professionnelle initiale d’assistante en médias imprimés / assistant en médias imprimés avec attestation fédérale de formation professionnelle (AFP)[^7] est abrogée.
+L’ordonnance du SEFRI du 3 mai 2011 sur la formation professionnelle initiale d’assistante en médias imprimés / assistant en médias imprimés avec attestation fédérale de formation professionnelle (AFP)[^9] est abrogée.
 
 ###### Art. 24 Dispositions transitoires et première application de dispositions particulières
 
@@ -425,7 +425,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2025.
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: Le plan de formation du 2 avril 2024 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^6]: RS 412.101.241
-[^7]: [RO 2011 3649; 2017 7331 ch. I 114 et II 114; 2024 156]
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^5]: RS 412.101.241
+[^6]: Le plan de formation du 2 avril 2024 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^7]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^8]: RS 412.101.241
+[^9]: [RO 2011 3649; 2017 7331 ch. I 114 et II 114; 2024 156]
