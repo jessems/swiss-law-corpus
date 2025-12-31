@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.22"
 title: "Verordnung über die Leistungsangebote der Familien-, Kinder- und Jugendförderung"
 lang: "de"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254044/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258466/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33703"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Leistungsangebote der Familien-, Kinder- und Jugendförderung
 (FKJV)
-vom 24.11.2021 (Stand 01.07.2025)
+vom 24.11.2021 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 316 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)1), Artikel 2 Absatz 2 und Artikel 3 der Verordnung des Bundesrates vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO)2), Artikel 8 Absatz 4 des Gesetzes vom 7. März 2022
@@ -2081,7 +2081,7 @@ ausmachen.
 Art. 91 Höchstbetrag der anrechenbaren Aufwendungen
 1
 Der Höchstbetrag der anrechenbaren Aufwendungen besteht aus
-a * einem Grundbetrag von 85.50 Franken multipliziert mit der Anzahl Kinder
+a * einem Grundbetrag von 86.25 Franken multipliziert mit der Anzahl Kinder
 und Jugendliche bis zum vollendeten 20. Lebensjahr im entsprechenden
 Einzugsgebiet und
 b
@@ -2991,6 +2991,7 @@ Beschluss
 10.01.2025
 14.05.2025
 14.05.2025
+07.01.2026
 
 860.22
 Inkrafttreten
@@ -3033,6 +3034,7 @@ Inkrafttreten
 01.01.2025
 01.07.2025
 01.07.2025
+01.01.2026
 
 Element
 Art. 27c
@@ -3074,6 +3076,7 @@ Art. 91 Abs. 1, a
 Art. 91 Abs. 1, a
 Art. 4 Abs. 2, b
 Art. 27a Abs. 3, b
+Art. 91 Abs. 1, a
 
 Änderung
 eingefügt
@@ -3111,6 +3114,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -3156,6 +3160,7 @@ BAG-Fundstelle
 25-009
 25-036
 25-036
+26-004
 
 860.22
 
@@ -3418,6 +3423,7 @@ Art. 91 Abs. 1, a
 Art. 91 Abs. 1, a
 Art. 91 Abs. 1, a
 Art. 91 Abs. 1, a
+Art. 91 Abs. 1, a
 Titel T1
 Art. T1-1
 Art. T1-2
@@ -3460,6 +3466,7 @@ Beschluss
 31.01.2023
 16.01.2024
 10.01.2025
+07.01.2026
 15.11.2023
 15.11.2023
 15.11.2023
@@ -3501,6 +3508,7 @@ Inkrafttreten
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
 01.01.2024
 01.01.2024
 01.01.2024
@@ -3538,6 +3546,7 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -3583,6 +3592,7 @@ BAG-Fundstelle
 23-009
 24-004
 25-009
+26-004
 23-077
 23-077
 23-077
