@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "865a"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/865a/versions/3367/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/865a/versions/4615/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11033"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
-vom 22.05.2012 (Stand 01.01.2019)
+vom 22.05.2012 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 3 Absatz 2m und 5a Absatz 7 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^1],
+gestützt auf die §§ 3 Absätze 2c und 2m sowie 5a Absatz 7 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^1],
 
-auf Antrag des Gesundheits- und Sozialdepartementes,
+auf Antrag des Gesundheits- und Sozialdepartementes, \*
 
 beschliesst:
 
@@ -29,51 +29,39 @@ beschliesst:
 
 <sup>1</sup> Revisionsstelle im Sinn von Artikel 64a Absatz 3 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^2] ist die externe Revisionsstelle des Versicherers gemäss Artikel 86 der Verordnung über die Krankenversicherung vom 27. Juni 1995[^3].
 
-# 2 Liste säumiger Prämienzahlerinnen und -zahler
+# 2 Meldestelle \*
 
-###### § 2 Zugriffsberechtigung
+###### § 2 \*
 
-<sup>1</sup> Zum Zugriff auf die Liste säumiger Prämienzahlerinnen und -zahler (im Folgenden Liste genannt) sind berechtigt \*
+<sup>1</sup> Meldestelle im Sinne von Artikel 44 Absatz 2 KVG und § 3 Absatz 2 Buchstabe c des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (EGKVG) vom 23. März 1998[^4] ist die Dienststelle Gesundheit und Sport. \*
 
-- a. die Luzerner Gemeinden,
-- b. die Leistungserbringer gemäss Artikel 35 Absatz 2 KVG,
-- c. die Dienststelle Gesundheit und Sport[^4],
-- d. das Amt für Migration,
-- e. \* das Sozialversicherungszentrum.
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
+- e. \* …
 
-<sup>2</sup> Die Zugriffsberechtigung wird nur jenen natürlichen Personen erteilt, die bei den gemäss Absatz 1 berechtigten Benutzerinnen und Benutzern Aufgaben erfüllen, die eine Einsicht in die Liste notwendig machen können. Der Stelle für ausstehende Prämien und Kostenbeteiligungen sind Name, Vorname, Funktion und Adresse dieser Personen am Arbeitsplatz anzugeben. Die Leistungserbringer gemäss Absatz 1b haben zudem ihre Zahlstellennummer mitzuteilen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Wer Daten aus der Liste bezieht, ist verantwortlich für die Einhaltung des Berufs- beziehungsweise Amtsgeheimnisses und der Vorschriften des Gesetzes über den Schutz von Personendaten vom 2. Juli 1990[^5].
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Stelle für ausstehende Prämien und Kostenbeteiligungen löscht Zugriffsberechtigungen, wenn davon mehr als ein Jahr lang kein Gebrauch gemacht wird.
+<sup>4</sup> … \*
 
-###### § 3 Einsichtnahme
+###### § 3 \* …
 
-<sup>1</sup> Die Einsichtnahme in die Liste erfolgt elektronisch im Abrufverfahren mit einem Benutzernamen und einem Passwort.
+###### § 4 \* …
 
-<sup>2</sup> Bei der Einsichtnahme sind Name, Vorname und Geburtsdatum der versicherten Person oder deren Versichertennummer anzugeben.
+###### § 5 \* …
 
-###### § 4 Protokollierung
+###### § 6 \* …
 
-<sup>1</sup> Sämtliche Einsichtnahmen werden durch die Stelle für ausstehende Prämien und Kostenbeteiligungen elektronisch protokolliert und periodisch kontrolliert.
-
-###### § 5 Kostenloser Zugriff
-
-<sup>1</sup> Der Zugriff auf die Liste säumiger Prämienzahlerinnen und -zahler ist kostenlos.
-
-###### § 6 Missbrauch
-
-<sup>1</sup> Die Stelle für ausstehende Prämien und Kostenbeteiligungen kann Zugriffsberechtigungen bei Missbrauch entziehen.
-
-###### § 7 Notfallbehandlung
-
-<sup>1</sup> Ein Notfall im Sinn von § 5a Absatz 6 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^6] liegt vor, wenn ohne sofortige Behandlung erhebliche gesundheitliche Schäden oder der Tod der versicherten Person zu befürchten sind.
+###### § 7 \* …
 
 # 3 Schlussbestimmungen
 
 ###### § 8 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom 19. Dezember 2006[^7] wird aufgehoben.
+<sup>1</sup> Die Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom 19. Dezember 2006[^5] wird aufgehoben.
 
 ###### § 9 Inkrafttreten
 
@@ -86,8 +74,25 @@ K 2012 1606 | G 2012 125
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 22.05.2012 | 01.10.2012 | Erstfassung | K 2012 1606 \| G 2012 125 |
+| Ingress | 09.12.2025 | 01.01.2026 | geändert | G 2025-099 |
+| Titel 2 | 09.12.2025 | 01.01.2026 | geändert | G 2025-099 |
+| § 2 | 09.12.2025 | 01.01.2026 | Titel geändert | G 2025-099 |
 | § 2 Abs. 1 | 11.06.2013 | 01.07.2013 | eingefügt | G 2013 275 |
+| § 2 Abs. 1 | 09.12.2025 | 01.01.2026 | geändert | G 2025-099 |
+| § 2 Abs. 1, a. | 09.12.2025 | 01.01.2026 | aufgehoben | G 2025-099 |
+| § 2 Abs. 1, b. | 09.12.2025 | 01.01.2026 | aufgehoben | G 2025-099 |
+| § 2 Abs. 1, c. | 09.12.2025 | 01.01.2026 | aufgehoben | G 2025-099 |
+| § 2 Abs. 1, d. | 09.12.2025 | 01.01.2026 | aufgehoben | G 2025-099 |
 | § 2 Abs. 1, e. | 20.11.2018 | 01.01.2019 | geändert | G 2018-087 |
+| § 2 Abs. 1, e. | 09.12.2025 | 01.01.2026 | aufgehoben | G 2025-099 |
+| § 2 Abs. 2 | 09.12.2025 | 01.01.2026 | aufgehoben | G 2025-099 |
+| § 2 Abs. 3 | 09.12.2025 | 01.01.2026 | aufgehoben | G 2025-099 |
+| § 2 Abs. 4 | 09.12.2025 | 01.01.2026 | aufgehoben | G 2025-099 |
+| § 3 | 09.12.2025 | 01.01.2026 | aufgehoben | G 2025-099 |
+| § 4 | 09.12.2025 | 01.01.2026 | aufgehoben | G 2025-099 |
+| § 5 | 09.12.2025 | 01.01.2026 | aufgehoben | G 2025-099 |
+| § 6 | 09.12.2025 | 01.01.2026 | aufgehoben | G 2025-099 |
+| § 7 | 09.12.2025 | 01.01.2026 | aufgehoben | G 2025-099 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -96,11 +101,26 @@ K 2012 1606 | G 2012 125
 | 22.05.2012 | 01.10.2012 | Erlass | Erstfassung | K 2012 1606 \| G 2012 125 |
 | 11.06.2013 | 01.07.2013 | § 2 Abs. 1 | eingefügt | G 2013 275 |
 | 20.11.2018 | 01.01.2019 | § 2 Abs. 1, e. | geändert | G 2018-087 |
+| 09.12.2025 | 01.01.2026 | Ingress | geändert | G 2025-099 |
+| 09.12.2025 | 01.01.2026 | Titel 2 | geändert | G 2025-099 |
+| 09.12.2025 | 01.01.2026 | § 2 | Titel geändert | G 2025-099 |
+| 09.12.2025 | 01.01.2026 | § 2 Abs. 1 | geändert | G 2025-099 |
+| 09.12.2025 | 01.01.2026 | § 2 Abs. 1, a. | aufgehoben | G 2025-099 |
+| 09.12.2025 | 01.01.2026 | § 2 Abs. 1, b. | aufgehoben | G 2025-099 |
+| 09.12.2025 | 01.01.2026 | § 2 Abs. 1, c. | aufgehoben | G 2025-099 |
+| 09.12.2025 | 01.01.2026 | § 2 Abs. 1, d. | aufgehoben | G 2025-099 |
+| 09.12.2025 | 01.01.2026 | § 2 Abs. 1, e. | aufgehoben | G 2025-099 |
+| 09.12.2025 | 01.01.2026 | § 2 Abs. 2 | aufgehoben | G 2025-099 |
+| 09.12.2025 | 01.01.2026 | § 2 Abs. 3 | aufgehoben | G 2025-099 |
+| 09.12.2025 | 01.01.2026 | § 2 Abs. 4 | aufgehoben | G 2025-099 |
+| 09.12.2025 | 01.01.2026 | § 3 | aufgehoben | G 2025-099 |
+| 09.12.2025 | 01.01.2026 | § 4 | aufgehoben | G 2025-099 |
+| 09.12.2025 | 01.01.2026 | § 5 | aufgehoben | G 2025-099 |
+| 09.12.2025 | 01.01.2026 | § 6 | aufgehoben | G 2025-099 |
+| 09.12.2025 | 01.01.2026 | § 7 | aufgehoben | G 2025-099 |
 
 [^1]: SRL Nr. 865
 [^2]: SR 832.10
 [^3]: SR 832.102
-[^4]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
-[^5]: SRL Nr. 38
-[^6]: SRL Nr. 865
-[^7]: G 2006 473 (SRL Nr. 865c)
+[^4]: SRL Nr. 865
+[^5]: G 2006 473 (SRL Nr. 865c)
