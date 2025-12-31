@@ -4,8 +4,8 @@ sr: "412.101.221.29"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/391"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> juin 2010 sur la formation professionnelle initiale de céramiste avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/391/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2010-391-20240401-fr-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/391/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-391-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<sup>[^1]</sup> <br>sur la formation professionnelle initiale <br>de céramiste <br>avec certificat fédéral de capacité (CFC)[^2]*
 
-du 1<sup>er</sup> juin 2010 (État le 1<sup>er</sup> avril 2024)
+du 1<sup>er</sup> juin 2010 (État le 1<sup>er</sup> janvier 2026)
 
 | 39506 | Céramiste CFC Keramikerin EFZ/Keramiker EFZ Ceramista AFC |
 |---|---|
@@ -130,13 +130,13 @@ Le plan de formation:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^13] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^14].
 
-# Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise[^14]
+# Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise[^15]
 
-###### Art. 12 Exigences posées aux formateurs[^15]
+###### Art. 12 Exigences posées aux formateurs[^16]
 
-Les personnes ci-après remplissent les exigences posées aux formateurs:[^16]
+Les personnes ci-après remplissent les exigences posées aux formateurs:[^17]
 
 - a. les céramistes CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - b. les céramistes qualifiés justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
@@ -145,7 +145,7 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:[^16]
 - e. les personnes de professions apparentées titulaires d’un CFC et justifiant des connaissances professionnelles requises propres aux céramistes CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
 - f. les personnes titulaires d’un titre correspondant de la formation professionnelle supérieure et justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation.
 
-###### Art. 13[^17] Nombre maximal de personnes en formation
+###### Art. 13[^18] Nombre maximal de personnes en formation
 
 <sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
@@ -157,15 +157,15 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:[^16]
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 <br>Dossier de formation, rapport de formation et dossier des prestations[^18]
+# Section 7 <br>Dossier de formation, rapport de formation et dossier des prestations[^19]
 
-###### Art. 14[^19] Dossier de formation
+###### Art. 14[^20] Dossier de formation
 
 <sup>1</sup> Pendant la formation à la pratique professionnelle, la personne en formation tient un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants concernant les compétences opérationnelles à acquérir.
 
 <sup>2</sup> Au moins une fois par semestre, le formateur contrôle et signe le dossier de formation et en discute avec la personne en formation.
 
-###### Art. 14a[^20] Rapport de formation
+###### Art. 14a[^21] Rapport de formation
 
 <sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
@@ -175,7 +175,7 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:[^16]
 
 <sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
-###### Art. 15 Dossier des prestations fournies durant la formation scolaire et durant la formation initiale en école[^21]
+###### Art. 15 Dossier des prestations fournies durant la formation scolaire et durant la formation initiale en école[^22]
 
 Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
@@ -190,8 +190,8 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 - c.
   dans un autre cadre que celui d’une filière de formation réglementée et qui:
   - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
-  - 2.[^22] a effectué 4 ans au minimum de cette expérience dans le domaine d’activité des céramistes CFC, et
-  - 3.[^23] démontre qu’elle satisfait aux exigences des procédures de qualification.
+  - 2.[^23] a effectué 4 ans au minimum de cette expérience dans le domaine d’activité des céramistes CFC, et
+  - 3.[^24] démontre qu’elle satisfait aux exigences des procédures de qualification.
 
 ###### Art. 17 Objet des procédures de qualification
 
@@ -213,7 +213,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
   - 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
   - 2. la personne en formation subit des examens écrit et oral,
   - 3. l’examen oral dure 30 minutes;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^24].[^25]
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^25] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^26].[^27]
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -235,7 +235,7 @@ La note globale correspond à la moyenne, arrondie à la première décimale, de
 - c. culture générale: 20 %;
 - d. note d’expérience: 10 %.
 
-<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 8 notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels.[^26]
+<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 8 notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels.[^28]
 
 ###### Art. 20 Répétitions
 
@@ -272,7 +272,7 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 
 # Section 10 Commission suisse pour le développement professionnel et la qualité
 
-###### Art. 23[^27]
+###### Art. 23[^29]
 
 <sup>1</sup>
 
@@ -306,11 +306,11 @@ Elle est notamment chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 20 décembre 2001 concernant l’apprentissage et l’examen de fin d’apprentissage de céramiste[^28];
-- b. le règlement du 2 avril 1984 concernant l’apprentissage et l’examen de fin d’apprentissage de peintre sur céramique[^29];
-- c. le règlement du 2 avril 1984 concernant l’apprentissage et l’examen de fin d’apprentissage de potier[^30];
-- d. le programme d’enseignement professionnel du 20 décembre 2001 pour les céramistes[^31];
-- e. le programme d’enseignement professionnel du 2 avril 1984 pour les peintres sur céramique et les potiers [^32];
+- a. le règlement du 20 décembre 2001 concernant l’apprentissage et l’examen de fin d’apprentissage de céramiste[^30];
+- b. le règlement du 2 avril 1984 concernant l’apprentissage et l’examen de fin d’apprentissage de peintre sur céramique[^31];
+- c. le règlement du 2 avril 1984 concernant l’apprentissage et l’examen de fin d’apprentissage de potier[^32];
+- d. le programme d’enseignement professionnel du 20 décembre 2001 pour les céramistes[^33];
+- e. le programme d’enseignement professionnel du 2 avril 1984 pour les peintres sur céramique et les potiers [^34];
 
 ###### Art. 25 Dispositions transitoires
 
@@ -326,7 +326,7 @@ Sont abrogés:
 
 <sup>6</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2015 l’examen de fin d’apprentissage de peintre sur céramique verront leurs prestations appréciées selon l’ancien droit.
 
-###### Art. 25a[^33] Dispositions transitoires de la modification du 20 novembre 2019 et première application de dispositions particulières modifiées
+###### Art. 25a[^35] Dispositions transitoires de la modification du 20 novembre 2019 et première application de dispositions particulières modifiées
 
 <sup>1</sup> Les personnes qui ont commencé leur formation de céramiste CFC avant l’entrée en vigueur de la modification du 20 novembre 2019 l’achèvent selon l’ancien droit, mais au plus tard le 31 décembre 2025.
 
@@ -352,24 +352,26 @@ Sont abrogés:
 [^10]: Erratum du 3 mars 2020 (RO 2020 625).
 [^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
 [^12]: Le plan de formation du 1er juin 2010 (état le 20 novembre 2019) est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^13]: RS 412.101.241
-[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
+[^13]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^14]: RS 412.101.241
 [^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
 [^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
 [^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
 [^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
 [^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
-[^20]: Introduit par le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
-[^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
+[^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
+[^21]: Introduit par le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
 [^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
 [^23]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
-[^24]: RS 412.101.241
-[^25]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
-[^26]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
+[^24]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
+[^25]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^26]: RS 412.101.241
 [^27]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
-[^28]: FF 2002 4357
-[^29]: FF 1984 III 1013
-[^30]: FF 1984 III 1014
-[^31]: FF 2002 4357
-[^32]: FF 1984 III 1013
-[^33]: Introduit par le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
+[^28]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
+[^29]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
+[^30]: FF 2002 4357
+[^31]: FF 1984 III 1013
+[^32]: FF 1984 III 1014
+[^33]: FF 2002 4357
+[^34]: FF 1984 III 1013
+[^35]: Introduit par le ch. I de l’O du SEFRI du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4301).
