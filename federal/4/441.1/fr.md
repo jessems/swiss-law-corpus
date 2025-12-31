@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/821"
 title: "Loi fédérale du 5 octobre 2007 sur les langues nationales et la compréhension entre les communautés linguistiques (Loi sur les langues, LLC)"
 short: "LLC"
 lang: "fr"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2009-821-20210201-fr-xml-11.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-821-20260101-fr-xml-6.xml"
 format: "akn"
 ---
 
 441.1
 
-Loi fédérale<br>sur les langues nationales et la compréhension<br>entre les communautés linguistiques<sup>[^1]</sup>
+Loi fédérale<br>sur les langues nationales et la compréhension<br>entre les communautés linguistiques[^1]*
 
 (Loi sur les langues, LLC)
 
-du 5 octobre 2007 (État le 1<sup>er</sup> février 2021)
+du 5 octobre 2007 (État le 1<sup>er</sup> janvier 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -215,7 +215,7 @@ Par tâches particulières, on entend notamment:
 
 # Section 5 Sauvegarde et promotion des langues et des cultures romanche et italienne
 
-###### Art. 22
+###### Art. 22 Aides financières aux cantons des Grisons et du Tessin[^10]
 
 <sup>1</sup>
 
@@ -226,6 +226,19 @@ La Confédération accorde, dans le cadre des crédits alloués, des aides finan
 - c. l’édition dans les régions de langue romanche ou italienne.
 
 <sup>2</sup> Pour sauvegarder et pour promouvoir la langue romanche, la Confédération peut prendre des mesures en faveur de la presse en langue romanche.
+
+<sup>3</sup> L’aide financière de la Confédération n’excède pas 75 % du coût total.
+
+###### Art. 22a[^11] Sauvegarde et promotion en dehors des régions linguistiques d’origine
+
+<sup>1</sup> La Confédération encourage les mesures visant à sauvegarder et à promouvoir le romanche et l’italien en dehors de leurs régions linguistiques d’origine.
+
+<sup>2</sup>
+
+Elle peut notamment accorder des aides financières à des organisations et à des institutions pour:
+
+- a. des mesures et des offres favorisant l’apprentissage du romanche et de l’italien et la consolidation des compétences dans ces langues;
+- b. des mesures et des offres permettant et facilitant l’usage du romanche.
 
 <sup>3</sup> L’aide financière de la Confédération n’excède pas 75 % du coût total.
 
@@ -241,13 +254,13 @@ La Confédération accorde, dans le cadre des crédits alloués, des aides finan
 
 Une mesure ne peut faire l’objet de plusieurs aides financières prévues par la présente loi.
 
-###### Art. 25 Rapport, évaluation et statistique[^10]
+###### Art. 25 Rapport, évaluation et statistique[^12]
 
 <sup>1</sup> Les cantons, les organisations et les institutions informent périodiquement la Confédération de l’affectation des aides financières.
 
 <sup>2</sup> La Confédération vérifie à intervalles réguliers l’opportunité et l’efficacité des aides financières et en évalue l’impact.
 
-<sup>3</sup> Elle établit, avec la participation des cantons, une statistique sur les échanges scolaires visés à l’art. 14. Les cantons mettent à la disposition de la Confédération les données standardisées nécessaires.[^11]
+<sup>3</sup> Elle établit, avec la participation des cantons, une statistique sur les échanges scolaires visés à l’art. 14. Les cantons mettent à la disposition de la Confédération les données standardisées nécessaires.[^13]
 
 # Section 7 Dispositions finales
 
@@ -261,9 +274,9 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur[^12]: 1<sup>er</sup> janvier 2010
+Date de l’entrée en vigueur[^14]: 1<sup>er</sup> janvier 2010
 
-Ch. I de l’annexe: en même temps que l'ordonnance sur les langues
+Ch. I de l’annexe: en même temps que l’ordonnance sur les langues
 
 Annexe
 
@@ -273,15 +286,15 @@ Annexe
 
 I
 
-La loi fédérale du 6 octobre 1995 sur les aides financières pour la sauvegarde et la promotion des langues et des cultures romanche et italienne[^13] est abrogée.
+La loi fédérale du 6 octobre 1995 sur les aides financières pour la sauvegarde et la promotion des langues et des cultures romanche et italienne[^15] est abrogée.
 
 II
 
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 
-...[^14]
+…[^16]
 
-[^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2006 8505
 [^4]: FF 2006 8575
@@ -290,8 +303,10 @@ Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 [^7]: RS 170.512
 [^8]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^9]: RS 170.512
-[^10]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 48; FF 2020 3037).
-[^11]: Introduit par le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 48; FF 2020 3037).
-[^12]: ACF du 4 déc. 2009
-[^13]: [RO 1996 2280 2514]
-[^14]: Les mod. peuvent être consultées au RO 2009 6605.
+[^10]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er janv. 2026 (RO 2025 663; FF 2024 753).
+[^11]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er janv. 2026 (RO 2025 663; FF 2024 753).
+[^12]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 48; FF 2020 3037).
+[^13]: Introduit par le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 48; FF 2020 3037).
+[^14]: ACF du 4 déc. 2009
+[^15]: [RO 1996 2280 2514]
+[^16]: Les mod. peuvent être consultées au RO 2009 6605.
