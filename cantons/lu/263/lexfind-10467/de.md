@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "263"
 title: "Geschäftsordnung für das Kantonsgericht des Kantons Luzern"
 lang: "de"
-version: "2024-09-24"
-source: "https://www.lexfind.ch/tolv/247291/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257265/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10467"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 263
 Geschäftsordnung
 für das Kantonsgericht des Kantons Luzern
 (GOKG)
-vom 26. März 2013 (Stand 24. September 2024)
+vom 26. März 2013 (Stand 1. Januar 2026)
 
 Das Kantonsgericht des Kantons Luzern,
 gestützt auf § 20 des Justizgesetzes vom 10. Mai 20101,
@@ -115,8 +115,7 @@ e.
 den Leistungsauftrag und die Überwachung seiner Erfüllung,
 f.
 den Ausgleich der Geschäftslast zwischen den Abteilungen (§ 13 Abs. 4),
-g.
-die Wahl des oder der Informationsbeauftragten (§ 11),
+g. * die Wahl des oder der Kommunikations- und Medienverantwortlichen Gerichtswesen (§ 11),
 
 Nr. 263
 h.
@@ -390,8 +389,8 @@ h.
 das Archiv,
 i.
 der Bereich Gebäude, Mobiliar und Material,
-j.
-die Sicherheit.
+j. * die Sicherheit,
+k. * die Kommunikation.
 2
 Die ORIG gewährleistet für das Kantonsgericht und die ihm unterstellten Gerichte und
 Dienststellen eine funktionierende Informatikinfrastruktur und die Unterstützung der
@@ -408,8 +407,8 @@ Weisungen erlassen.
 
 § 11
 
-Informationsbeauftragter oder -beauftragte
-Der oder die Informationsbeauftragte (InfoB)
+Der oder die Kommunikations- und Medienverantwortliche Gerichtswesen *
+Der oder die Kommunikations- und Medienverantwortliche Gerichtswesen (KOM) *
 a.
 berät das Kantonsgericht und die ihm unterstellten Gerichte und Dienststellen in
 allen Informations- und Medienfragen,
@@ -420,12 +419,13 @@ besorgt die Information nach aussen und innerhalb des Gerichtswesens,
 d.
 berät den Generalsekretär oder die Generalsekretärin bezüglich des Internetauftritts des Kantonsgerichtes und der unterstellten Gerichte und Dienststellen.
 2
-Er oder sie untersteht dem Präsidium des Kantonsgerichtes.
+…*
 1
 
 3
 
-In den öffentlichkeitswirksamen Angelegenheiten versorgen die Beteiligten den Informationsbeauftragten oder die Informationsbeauftragte mit den erforderlichen Angaben.
+In den öffentlichkeitswirksamen Angelegenheiten versorgen die Beteiligten den oder
+die KOM mit den erforderlichen Angaben. *
 
 2 Rechtspflege
 § 12
@@ -849,8 +849,7 @@ die Stellvertretung des Generalsekretärs oder der Generalsekretärin: der Assis
 oder die Assistentin des Generalsekretariats und danach der dienstälteste Gerichtsschreiber oder die dienstälteste Gerichtsschreiberin,
 c.
 die Leitung FRG: der Generalsekretär oder die Generalsekretärin und danach deren Stellvertretung,
-d.
-den oder die InfoB: der Generalsekretär oder die Generalsekretärin und danach
+d. * den oder die KOM: der Generalsekretär oder die Generalsekretärin und danach
 deren Stellvertretung.
 2
 Es vertreten sich gegenseitig, soweit das Geschäft nicht an eine andere Person delegiert
@@ -877,8 +876,7 @@ c.
 der oder die OIB,
 d.
 die Leitung ORIG,
-e.
-der oder die InfoB,
+e. * der oder die KOM,
 f.
 die Leitung FRG.
 2
@@ -951,48 +949,93 @@ Nr. 263
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 4 Abs. 2, g.
 § 5 Abs. 1
 § 5 Abs. 4
+§ 10 Abs. 1, j.
+§ 10 Abs. 1, k.
+§ 11
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 11 Abs. 3
 § 14 Abs. 1, m.
 § 14 Abs. 1, n.
 § 15 Abs. 1, e.
 § 15 Abs. 1, g.
+§ 31 Abs. 1, d.
+§ 32 Abs. 1, e.
 
 Beschlussdatum
 26.03.2013
+11.11.2025
 24.09.2024
 24.09.2024
+11.11.2025
+11.11.2025
+11.11.2025
+11.11.2025
+11.11.2025
+11.11.2025
 12.03.2018
 12.03.2018
 12.03.2018
 12.03.2018
+11.11.2025
+11.11.2025
 
 Inkrafttreten
 01.06.2013
+01.01.2026
 24.09.2024
 24.09.2024
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.04.2018
 01.04.2018
 01.04.2018
 01.04.2018
+01.01.2026
+01.01.2026
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
+geändert
 eingefügt
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 
 Fundstelle G
 G 2013 101
+G 2025-091
 G 2024-060
 G 2024-060
+G 2025-091
+G 2025-091
+G 2025-091
+G 2025-091
+G 2025-091
+G 2025-091
 G 2018-019
 G 2018-019
 G 2018-019
 G 2018-019
+G 2025-091
+G 2025-091
 
 Nr. 263
 
@@ -1007,6 +1050,15 @@ Beschlussdatum
 12.03.2018
 24.09.2024
 24.09.2024
+11.11.2025
+11.11.2025
+11.11.2025
+11.11.2025
+11.11.2025
+11.11.2025
+11.11.2025
+11.11.2025
+11.11.2025
 
 Inkrafttreten
 01.06.2013
@@ -1016,6 +1068,15 @@ Inkrafttreten
 01.04.2018
 24.09.2024
 24.09.2024
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Erlass
@@ -1025,12 +1086,30 @@ Erlass
 § 15 Abs. 1, g.
 § 5 Abs. 1
 § 5 Abs. 4
+§ 4 Abs. 2, g.
+§ 10 Abs. 1, j.
+§ 10 Abs. 1, k.
+§ 11
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 11 Abs. 3
+§ 31 Abs. 1, d.
+§ 32 Abs. 1, e.
 
 Änderung
 Erstfassung
 geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1043,3 +1122,12 @@ G 2018-019
 G 2018-019
 G 2024-060
 G 2024-060
+G 2025-091
+G 2025-091
+G 2025-091
+G 2025-091
+G 2025-091
+G 2025-091
+G 2025-091
+G 2025-091
+G 2025-091
