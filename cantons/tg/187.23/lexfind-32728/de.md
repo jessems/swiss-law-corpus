@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.23"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau zur Rechtsstellung der ordinierten Amtspersonen"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.23/versions/2045/show_as_json"
+version: "2026-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.23/versions/2986/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32728"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung der Evangelischen Synode des Kantons Thurgau zur Rechtsstellung der ordinierten Amtspersonen
 
-vom 26.11.2007 (Stand 01.06.2021)
+vom 26.11.2007 (Stand 01.01.2026)
 
 # I. Geltungsbereich
 
@@ -86,11 +86,7 @@ vom 26.11.2007 (Stand 01.06.2021)
 
 <sup>1</sup> Das Amt der von der Kirchgemeinde gewählten Pfarrer und Pfarrerinnen umfasst die in § 27 der Verfassung der Evangelischen Landeskirche des Kantons Thurgau vorgesehenen Tätigkeiten.
 
-###### § 9 Stellenumfang
-
-<sup>1</sup> Pfarrstellen von mindestens 60 Prozent eines Vollamtes sind vorbehältlich § 23 Abs. 2 dieser Verordnung durch eine Wahl durch die Kirchgemeinde zu besetzen.
-
-<sup>2</sup> Pfarrstellen von weniger als 60 Stellenprozenten können durch Wahl oder Anstellung besetzt werden.
+###### § 9 \* …
 
 ###### § 10 Stellung, Aufsicht
 
@@ -100,7 +96,7 @@ vom 26.11.2007 (Stand 01.06.2021)
 
 ###### § 11 Besoldung
 
-<sup>1</sup> Die Besoldung richtet sich nach den Bestimmungen der Verordnung über die Besoldung der ordinierten Amtsträger und Amtsträgerinnen in den Kirchgemeinden und des Personals der Landeskirche[^4].
+<sup>1</sup> Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung der Evangelischen Synode des Kantons Thurgau[^4]. \*
 
 ###### § 12 Wohnsitzpflicht
 
@@ -136,7 +132,7 @@ vom 26.11.2007 (Stand 01.06.2021)
 
 ###### § 17 Besoldung
 
-<sup>1</sup> Die Besoldung richtet sich nach den Bestimmungen der Verordnung über die Besoldung der ordinierten Amtsträger und Amtsträgerinnen in den Kirchgemeinden und des Personals der Landeskirche.
+<sup>1</sup> Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung. \*
 
 ###### § 18 Wohnsitzpflicht
 
@@ -166,11 +162,11 @@ vom 26.11.2007 (Stand 01.06.2021)
 
 <sup>2</sup> Sie verfügen über die Wählbarkeit gemäss § 28 der Verfassung der Evangelischen Landeskirche des Kantons Thurgau.
 
-###### § 22 Stellenumfang
+###### § 22 Besetzung einer Pfarrstelle im Anstellungsverhältnis \*
 
-<sup>1</sup> Die Möglichkeit zur Anstellung von Pfarrern und Pfarrerinnen für ein Pfarramt beschränkt sich auf ein Teilzeitamt unter 60 Stellenprozenten.
+<sup>1</sup> Die Aufsichtskommission und die Kandidatin oder der Kandidat klären im Bewerbungsverfahren, ob eine Stelle statt durch eine Wahl im Anstellungsverhältnis besetzt werden soll. \*
 
-<sup>2</sup> In einem Stellenumfang von 60 und mehr Stellenprozenten ist eine Anstellung von Pfarrern und Pfarrerinnen in begründeten Fällen befristet auf höchstens drei Jahre mit Zustimmung des Kirchenrates möglich.
+<sup>2</sup> Besteht Einvernehmen darin, dass die Stelle im Anstellungsverhältnis besetzt werden soll, stellt die Aufsichtskommission einen Antrag an die Kirchgemeinde auf Kompetenzübertragung. \*
 
 ###### § 23 Kompetenzübertragung
 
@@ -188,9 +184,9 @@ vom 26.11.2007 (Stand 01.06.2021)
 
 ###### § 25 Besoldung
 
-<sup>1</sup> Die Besoldung wird vertraglich festgelegt. Angestellte Pfarrer und Pfarrerinnen sind in den Lohnklassen 10 bis 12 gemäss Anhang der Verordnung über die Besoldung der ordinierten Amtspersonen in den Kirchgemeinden und des Personals der Landeskirche zu besolden.
+<sup>1</sup> Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung. \*
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen der Verordnung über die Besoldung der ordinierten Amtsträger und Amtsträgerinnen in den Kirchgemeinden und des Personals der Landeskirche.
+<sup>2</sup> … \*
 
 ###### § 26 Wohnsitzpflicht
 
@@ -198,15 +194,15 @@ vom 26.11.2007 (Stand 01.06.2021)
 
 ###### § 27 Ferien, Freisonntage
 
-<sup>1</sup> Die Ferien- und Freisonntagsregelung entspricht jener für Gemeindepfarrer und Gemeindepfarrerinnen gemäss Verordnung über die Besoldung der ordinierten Amtsträger und Amtsträgerinnen in den Kirchgemeinden und des Personals der Evangelischen Landeskirche.
+<sup>1</sup> Die Ferien- und Freisonntagsregelung entspricht jener für Gemeindepfarrer und Gemeindepfarrerinnen gemäss Besoldungsverordnung. \*
 
 ###### § 28 Weiterbildung und Studienurlaub
 
-<sup>1</sup> Der Anspruch auf Fort- und Weiterbildung sowie Studienurlaub richtet sich nach der Verordnung über die Besoldung der ordinierten Amtsträger und Amtsträgerinnen in den Kirchgemeinden und des Personals der Evangelischen Landeskirche und der Verordnung betreffend die Fortbildung und Studienurlaube[^5].
+<sup>1</sup> Der Anspruch auf Fort- und Weiterbildung sowie Studienurlaub richtet sich nach der Besoldungsverordnung und der Verordnung betreffend die Fortbildung und Studienurlaube[^5]. \*
 
 ###### § 29 Kündigung
 
-<sup>1</sup> Eine Kündigung ist gegenseitig jederzeit auf das Ende eines Monats unter Beachtung einer Frist von mindestens drei Monaten möglich, sofern keine längere Kündigungsfrist vereinbart wurde.
+<sup>1</sup> Eine Kündigung ist gegenseitig jederzeit auf das Ende eines Monats unter Beachtung einer Frist von sechs Monaten möglich. \*
 
 <sup>2</sup> Die Kündigung ist bei der Aufsichtskommission mit Kopie an den Kirchenrat einzureichen.
 
@@ -248,9 +244,9 @@ vom 26.11.2007 (Stand 01.06.2021)
 
 ###### § 34 Besoldung
 
-<sup>1</sup> Die Besoldung wird vertraglich festgelegt. Angestellte Diakone und Diakoninnen sind in den Lohnklassen 5 bis 7 gemäss Anhang der Verordnung über die Besoldung der ordinierten Amtsträger und Amtsträgerinnen in den Kirchgemeinden und des Personals der Landeskirche zu besolden.
+<sup>1</sup> Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung. \*
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen der Verordnung über die Besoldung der ordinierten Amtsträger und Amtsträgerinnen in den Kirchgemeinden und des Personals der Landeskirche.
+<sup>2</sup> … \*
 
 ###### § 35 Wohnsitzpflicht
 
@@ -316,9 +312,9 @@ vom 26.11.2007 (Stand 01.06.2021)
 
 ###### § 45 Besoldung
 
-<sup>1</sup> Die Besoldung wird vertraglich festgelegt. Verweser und Verweserinnen sind in den Lohnklassen 9 bis 11 gemäss Anhang der Verordnung über die Besoldung der ordinierten Amtsträger und Amtsträgerinnen in den Kirchgemeinden und des Personals der Landeskirche zu besolden.
+<sup>1</sup> Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung. \*
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen der Verordnung über die Besoldung der ordinierten Amtsträger und Amtsträgerinnen in den Kirchgemeinden und des Personals der Landeskirche.
+<sup>2</sup> … \*
 
 ###### § 46 Wohnsitzpflicht
 
@@ -326,7 +322,7 @@ vom 26.11.2007 (Stand 01.06.2021)
 
 ###### § 47 Ferien, Freisonntage
 
-<sup>1</sup> Die Ferien- und Freisonntagsregelung entspricht jener für Gemeindepfarrer und Gemeindepfarrerinnen gemäss Verordnung über die Besoldung der ordinierten Amtsträger und Amtsträgerinnen in den Kirchgemeinden und des Personals der Evangelischen Landeskirche.
+<sup>1</sup> Die Ferien- und Freisonntagsregelung entspricht jener für Gemeindepfarrer und Gemeindepfarrerinnen gemäss Besoldungsverordnung. \*
 
 ###### § 48 Fort- und Weiterbildung
 
@@ -370,6 +366,8 @@ vom 26.11.2007 (Stand 01.06.2021)
 
 <sup>1</sup> Das Anstellungsverhältnis inkl. Besoldung ist vertraglich zu regeln.
 
+<sup>2</sup> Im Übrigen gelten die Bestimmungen der Besoldungsverordnung. \*
+
 ###### § 55 Genehmigung
 
 <sup>1</sup> Langfristige Stellvertretungen, die über die Dauer von zwei Monaten hinausgehen, sind vom Kirchenrat zu genehmigen.
@@ -388,13 +386,7 @@ vom 26.11.2007 (Stand 01.06.2021)
 
 <sup>3</sup> Die Kirchenvorsteherschaft beschliesst über den an die Kirchgemeinde zu stellenden Antrag im Zusammenhang mit der Veränderung des Gesamtstellenpensums der Pfarr- oder Diakonatsstellen. Über die an die Kirchgemeinde zu stellenden Anträge im Zusammenhang mit der Neuverteilung der Pensen innerhalb des Gesamtpensums entscheidet die Aufsichtskommission nach erfolgter Diskussion in der Kirchenvorsteherschaft.
 
-###### § 58 Erhöhung des Umfangs einer Pfarrstelle mit Statuswechsel
-
-<sup>1</sup> Soll eine durch Anstellung besetzte Teilzeitstelle von vormals unter 60% auf 60% oder mehr erhöht werden, so ist die neue Stelle durch eine von der Kirchgemeinde zu wählende Person zu besetzen.
-
-<sup>2</sup> Der bisherige Stelleninhaber oder die bisherige Stelleninhaberin ist unter Beachtung der Kündigungsfrist zu entlassen. Die Kündigungsfrist beginnt mit dem Entscheid des Kirchenrates über die Erhöhung der Pfarrstelle auf Ende eines Monats.
-
-<sup>3</sup> Der bisherige Stelleninhaber oder die bisherige Stelleninhaberin kann sich wie andere Kandidaten oder Kandidatinnen der Wahl durch die Kirchgemeinde stellen.
+###### § 58 \* …
 
 ###### § 59 Reduktion des Pfarrstellenumfangs: Grundsätzliches
 
@@ -423,9 +415,7 @@ vom 26.11.2007 (Stand 01.06.2021)
 - 3. Für die Wahl werden Wahlzettel mit der notwendigen Anzahl Linien verwendet.
 - 4. Die Amtsperson, die in der Wiederwahl am wenigsten Stimmen erzielt, erhält die reduzierte Pfarrstelle oder scheidet im Falle der Streichung der Pfarrstelle aus dem Pfarramt aus. Der oder die Ausscheidende übt das Amt bis zum Ablauf der Amtsdauer im Rahmen des bisherigen Pensums weiter aus. Anschliessend kann er oder sie die reduzierte Pfarrstelle übernehmen oder darauf verzichten. Verzichtet er oder sie auf die Weiterführung des Amtes mit reduziertem Pensum, hat er oder sie dies der Kirchenvorsteherschaft innert einem Monat nach der Wiederwahl mitzuteilen.
 
-###### § 61 Stellenreduktion bei mehreren Pfarrstellen mit gewählten Pfarrpersonen kombiniert mit Statuswechsel auf Ende der Amtsperiode
-
-<sup>1</sup> Beschliesst die Kirchgemeindeversammlung eine Stellenreduktion und verbindet sie diese mit einem Statuswechsel, so ist zunächst gleich vorzugehen wie bei einer Reduktion ohne Statuswechsel. Die Amtsperson, die am wenigsten Stimmen auf sich vereinigen konnte, scheidet auf Ablauf der Amtsperiode aus dem Amt aus. Sie kann sich für das neue Teilzeitamt neu bewerben.
+###### § 61 \* …
 
 ###### § 62 Stellenreduktion bei mehreren Pfarrstellen mit einer oder mehreren Pfarrpersonen im Angestelltenstatus
 
@@ -441,7 +431,7 @@ vom 26.11.2007 (Stand 01.06.2021)
 
 <sup>3</sup> Der betroffene Stelleninhaber oder die betroffene Stelleninhaberin erklärt nach dem Entscheid des Kirchenrates innert Monatsfrist, ob er oder sie die reduzierte Pfarrstelle nach Ablauf der ordentlichen Amtsdauer übernehmen will. Ansonsten scheidet er oder sie auf diesen Zeitpunkt aus dem Amt aus.
 
-<sup>4</sup> Verbindet die Kirchgemeinde die Stellenreduktion mit einem Statuswechsel, so scheidet die Pfarrperson in jedem Fall auf Ende der ordentlichen Amtsdauer aus. Sie kann sich auf das neue Teilzeitamt mit Anstellung bewerben.
+<sup>4</sup> … \*
 
 ###### § 64 Stellenreduktion in einem Einzelpfarramt mit angestellter Pfarrperson
 
@@ -459,7 +449,7 @@ vom 26.11.2007 (Stand 01.06.2021)
 
 <sup>4</sup> Verzichtet die in der Wiederwahl am wenigsten Stimmen erzielende Amtsperson auf die Weiterführung des Amtes mit reduziertem Pensum, hat sie dies der Kirchenvorsteherschaft innert einem Monat nach der Wiederwahl mitzuteilen.
 
-<sup>5</sup> Ist die Stellenreduktion mit einem Statuswechsel verbunden, scheidet die Amtsperson in jedem Fall aus dem Amt aus. Sie kann sich für das neue Teilzeitamt neu bewerben.
+<sup>5</sup> … \*
 
 ###### § 66 Umwandlung von Pfarr- in Diakonatsstellen
 
@@ -509,7 +499,7 @@ vom 26.11.2007 (Stand 01.06.2021)
 
 <sup>1</sup> Gekoppelte Stellenbesetzungen betreffen zwei Personen, die als Jobsharingpartner ein bestimmtes Gesamtpensum erfüllen, sowie gemeinsam und gleichzeitig gewählt oder angestellt werden.
 
-<sup>2</sup> Bei Gesamtstellen, die mindestens 60 Prozent umfassen und nicht auf höchstens drei Jahre befristet sind, sind beide Jobsharingpartner zu wählen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Jobsharingpartner haben denselben Status.
 
@@ -573,9 +563,7 @@ vom 26.11.2007 (Stand 01.06.2021)
 
 <sup>1</sup> Für Dienstverhältnisse, die beim Inkrafttreten der vorliegenden Verordnung bereits gekündigt, aber noch nicht aufgelöst sind, gilt bisheriges Recht. Für alle bisherigen Dienstverhältnisse gilt nach Inkrafttreten dieser Verordnung neues Recht.
 
-###### § 84 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt per 1. Juni 2008 in Kraft.
+###### § 84 \* …
 
 19/2008
 
@@ -585,14 +573,37 @@ vom 26.11.2007 (Stand 01.06.2021)
 |---|---|---|---|---|
 | Erlass | 26.11.2007 | 01.06.2008 | Erstfassung | 19/2008 |
 | § 5a | 01.12.2020 | 01.06.2021 | eingefügt | 18/2021 |
+| § 9 | 17.11.2025 | 01.01.2026 | aufgehoben | 49/2025 |
+| § 11 Abs. 1 | 17.11.2025 | 01.01.2026 | geändert | 49/2025 |
 | § 14 Abs. 1 | 24.06.2019 | 01.01.2020 | geändert | 32/2019 |
 | § 14 Abs. 2 | 24.06.2019 | 01.01.2020 | geändert | 32/2019 |
+| § 17 Abs. 1 | 17.11.2025 | 01.01.2026 | geändert | 49/2025 |
 | § 20 Abs. 1 | 24.06.2019 | 01.01.2020 | geändert | 32/2019 |
 | § 20 Abs. 2 | 24.06.2019 | 01.01.2020 | geändert | 32/2019 |
+| § 22 | 17.11.2025 | 01.01.2026 | Titel geändert | 49/2025 |
+| § 22 Abs. 1 | 17.11.2025 | 01.01.2026 | geändert | 49/2025 |
+| § 22 Abs. 2 | 17.11.2025 | 01.01.2026 | geändert | 49/2025 |
+| § 25 Abs. 1 | 17.11.2025 | 01.01.2026 | geändert | 49/2025 |
+| § 25 Abs. 2 | 17.11.2025 | 01.01.2026 | aufgehoben | 49/2025 |
+| § 27 Abs. 1 | 17.11.2025 | 01.01.2026 | geändert | 49/2025 |
+| § 28 Abs. 1 | 17.11.2025 | 01.01.2026 | geändert | 49/2025 |
+| § 29 Abs. 1 | 17.11.2025 | 01.01.2026 | geändert | 49/2025 |
 | § 30 Abs. 1 | 24.06.2019 | 01.01.2020 | geändert | 32/2019 |
 | § 30 Abs. 2 | 24.06.2020 | 01.01.2020 | geändert | 32/2019 |
+| § 34 Abs. 1 | 17.11.2025 | 01.01.2026 | geändert | 49/2025 |
+| § 34 Abs. 2 | 17.11.2025 | 01.01.2026 | aufgehoben | 49/2025 |
 | § 38 Abs. 1 | 24.06.2020 | 01.01.2020 | geändert | 32/2019 |
 | § 38 Abs. 2 | 24.06.2019 | 01.01.2020 | geändert | 32/2019 |
+| § 45 Abs. 1 | 17.11.2025 | 01.01.2026 | geändert | 49/2025 |
+| § 45 Abs. 2 | 17.11.2025 | 01.01.2026 | aufgehoben | 49/2025 |
+| § 47 Abs. 1 | 17.11.2025 | 01.01.2026 | geändert | 49/2025 |
+| § 54 Abs. 2 | 17.11.2025 | 01.01.2026 | eingefügt | 49/2025 |
+| § 58 | 17.11.2025 | 01.01.2026 | aufgehoben | 49/2025 |
+| § 61 | 17.11.2025 | 01.01.2026 | aufgehoben | 49/2025 |
+| § 63 Abs. 4 | 17.11.2025 | 01.01.2026 | aufgehoben | 49/2025 |
+| § 65 Abs. 5 | 17.11.2025 | 01.01.2026 | aufgehoben | 49/2025 |
+| § 74 Abs. 2 | 17.11.2025 | 01.01.2026 | aufgehoben | 49/2025 |
+| § 84 | 17.11.2025 | 01.01.2026 | aufgehoben | 49/2025 |
 
 [^1]: RB 187.11
 [^2]: RB 187.16
