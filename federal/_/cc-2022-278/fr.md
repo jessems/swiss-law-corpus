@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/278"
 title: "Ordonnance du 4 mai 2022 sur l’organisation du secteur gazier pour garantir l’approvisionnement économique du pays (OOSG)"
 short: "OOSG"
 lang: "fr"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/278/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2022-278-20230601-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/278/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-278-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur l’organisation du secteur gazier pour garantir l’approvis
 
 (OOSG)
 
-du 4 mai 2022 (État le 1<sup>er</sup> juin 2023)
+du 4 mai 2022 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -81,6 +81,8 @@ Le domaine Énergie exécute la présente ordonnance.
 
 <sup>3</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2025.[^7]
 
+<sup>4</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2030.[^8]
+
 [^1]: RS 531
 [^2]: Abrogé par le ch. I de l’O du 10 mai 2023, avec effet au 1er juin 2023 (RO 2023 233).
 [^3]: Introduit par le ch. I de l’O du 10 mai 2023, en vigueur depuis le 1er juin 2023 (RO 2023 233).
@@ -88,3 +90,4 @@ Le domaine Énergie exécute la présente ordonnance.
 [^5]: Nouvelle teneur selon le ch. I de l’O du 10 mai 2023, en vigueur depuis le 1er juin 2023 (RO 2023 233).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 10 mai 2023, en vigueur depuis le 1er juin 2023 (RO 2023 233).
 [^7]: Introduit par le ch. I de l’O du 10 mai 2023, en vigueur depuis le 1er juin 2023 (RO 2023 233).
+[^8]: Introduit par le ch. I de l’O du 19 sept. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 585).
