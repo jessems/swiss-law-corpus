@@ -4,8 +4,8 @@ sr: "412.101.222.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/464"
 title: "Ordonnance du SEFRI du 22 juillet 2014 sur la formation professionnelle initiale de plâtrière contructrice à sec/plâtrier constructeur à sec avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/464/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2014-464-20240401-fr-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/464/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-464-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de plâtrière constructrice à sec/plâtrier constructeur à sec avec certificat fédéral de capacité (CFC)[^1]*
 
-du 22 juillet 2014 (État le 1<sup>er</sup> avril 2024)
+du 22 juillet 2014 (État le 1<sup>er</sup> janvier 2026)
 
 | 52002 | Plâtrière constructrice à sec CFC/ Plâtrier constructeur à sec CFC Gipserin-Trockenbauerin EFZ/ Gipser-Trockenbauer EFZ Gessatrice-costruttrice a secco AFC/ Gessatore-costruttore a secco AFC |
 |---|---|
@@ -115,7 +115,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -262,7 +262,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 4. | Sécurité au travail, protection de la santé et protection de l’environnement | écrit | 10 % |
 | 5. | Entretien professionnel (sur tous les domaines de compétences opérationnelles) | oral/30 min | 20 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^11] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -383,8 +383,8 @@ Les organes responsables des cours interentreprises sont:
 
 Sont abrogés:
 
-- a. le règlement du 10 janvier 1984 concernant l’apprentissage et l’examen de fin d’apprentissage de plâtrier[^11];
-- b. le programme d’enseignement professionnel du 10 janvier 1984 pour les apprentis plâtriers[^12].
+- a. le règlement du 10 janvier 1984 concernant l’apprentissage et l’examen de fin d’apprentissage de plâtrier[^13];
+- b. le programme d’enseignement professionnel du 10 janvier 1984 pour les apprentis plâtriers[^14].
 
 <sup>2</sup> L’approbation du règlement du 26 février 1996 sur l’organisation de cours d’introduction destinés aux apprentis plâtriers en bâtiment est révoquée.
 
@@ -408,7 +408,9 @@ Sont abrogés:
 [^6]: Nouvelle teneur selon le ch. I 156 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Nouvelle teneur selon le ch. II 156 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^9]: RS 412.101.241
-[^10]: SR 412.101.241
-[^11]: FF 1984 II 504
-[^12]: FF 1984 II 504
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^12]: SR 412.101.241
+[^13]: FF 1984 II 504
+[^14]: FF 1984 II 504
