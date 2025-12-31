@@ -4,8 +4,8 @@ sr: "412.101.222.29"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/710"
 title: "Verordnung des SBFI vom 27. Juli 2016 über die berufliche Grundbildung Architekturmodellbauerin/Architekturmodellbauer mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/710/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2016-710-20240401-de-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/710/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2016-710-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Architekturmodellbauerin/Architekturmodellbauer <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 27. Juli 2016 (Stand am 1. April 2024)
+vom 27. Juli 2016 (Stand am 1. Januar 2026)
 
 | 54603 | Architekturmodellbauerin EFZ / Architekturmodellbauer EFZ Maquettiste d’architecture CFC Costruttrice di plastici architettonici AFC / <br>Costruttore di plastici architettonici AFC |
 |---|---|
@@ -103,7 +103,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Geringfügige Abweichungen von der vorgegebenen Anzahl Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 <sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
@@ -167,7 +167,7 @@ Der Bildungsplan hat folgenden Inhalt:
   - 3. dem Anforderungsniveau des Berufes.
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
 
-<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^9]
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^10]
 
 # 6. Abschnitt: Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
@@ -263,7 +263,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 1 | Planen der Aufträge und Organisieren der Arbeiten | 90 Min. | 35 % |
 | 2 | Entwerfen und Gestalten von Architekturmodellen | 150 Min. | 65 % |
 
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^11] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^12].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -373,8 +373,8 @@ Träger für die überbetrieblichen Kurse sind:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 17. Januar 1995[^11] über die Ausbildung und die Lehrabschlussprüfung der Architekturmodellbauerin oder des Architekturmodellbauers;
-- b. der Lehrplan vom 17. Januar 1995[^12] für den beruflichen Unterricht der Architekturmodellbauerin oder des Architekturmodellbauers.
+- a. das Reglement vom 17. Januar 1995[^13] über die Ausbildung und die Lehrabschlussprüfung der Architekturmodellbauerin oder des Architekturmodellbauers;
+- b. der Lehrplan vom 17. Januar 1995[^14] für den beruflichen Unterricht der Architekturmodellbauerin oder des Architekturmodellbauers.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 9. Oktober 2001 über die Einführungskurse für Architekturmodellbauer-Lehrlinge wird widerrufen.
 
@@ -398,7 +398,9 @@ Es werden aufgehoben:
 [^6]: Fassung gemäss Ziff. II 170 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: SR 412.101.241
-[^9]: Fassung gemäss Ziff. III 40 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^10]: SR 412.101.241
-[^11]: BBl 1995 III 441
-[^12]: BBl 1995 III 441
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: Fassung gemäss Ziff. III 40 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^11]: SR 412.101.241
+[^12]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^13]: BBl 1995 III 441
+[^14]: BBl 1995 III 441
