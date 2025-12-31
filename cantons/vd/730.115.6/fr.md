@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "730.115.6"
 title: "RÈGLEMENT sur l'émolument cantonal lié à la distribution d'électricité"
 lang: "fr"
-version: "2009-10-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5198507f-8bbd-4436-8a6c-2e7922881a75/html"
+version: "2026-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/730.115.6?id=22f2ccda-fe37-47fb-b6fd-e20f73592a52"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23977"
 format: "portal-html"
 ---
@@ -27,7 +27,7 @@ arrête
 
 ###### Art. 1 Objet[^2]
 
-<sup>1</sup> Le Département de la sécurité et de l'environnement (ci-après : le département) perçoit auprès des gestionnaires de réseaux de distribution (GRD) concessionnaires un émolument, afin de permettre le fonctionnement de la Commission cantonale de surveillance du secteur électrique et de contribuer aux tâches de l'Etat en matière d'approvisionnement en électricité.
+<sup>1</sup> Le département en charge de l'énergie (ci-après : le département) perçoit auprès des gestionnaires de réseaux de distribution (GRD) concessionnaires un émolument, afin de permettre le fonctionnement de la Commission cantonale de surveillance du secteur électrique et de contribuer aux tâches de l'Etat en matière d'approvisionnement et de sécurité d'approvisionnement en électricité.
 
 <sup>2</sup> Les GRD indiquent dans les factures adressées à leurs clients la part d'émolument correspondant à leur consommation.
 
@@ -37,7 +37,7 @@ arrête
 
 ###### Art. 3 Calcul[^3]
 
-<sup>1</sup> La quotité des émoluments cantonaux est de 0,02 centimes par kWh acheminé au consommateur final.
+<sup>1</sup> La quotité des émoluments cantonaux est de 0,024 centimes par kWh acheminé au consommateur final.
 
 <sup>2</sup> Par kWh acheminé au consommateur final, on entend les kWh acheminés à toute personne physique ou morale qui achète de l'électricité pour sa propre consommation.
 
