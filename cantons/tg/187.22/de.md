@@ -1,21 +1,19 @@
 ---
 jurisdiction: "TG"
 number: "187.22"
-title: "Verordnung der Evangelischen Synode des Kantons Thurgau über die Besoldung der ordinierten Amtsträger und Amtsträgerinnen in den Kirchgemeinden und des Personals der Evangelischen Landeskirche"
+title: "Besoldungsverordnung der Evangelischen Synode des Kantons Thurgau"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249428/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/261294/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17559"
 format: "pdf"
 ---
 
 187.22
 
-Verordnung der Evangelischen Synode des Kantons
-Thurgau über die Besoldung der ordinierten Amtsträger
-und Amtsträgerinnen in den Kirchgemeinden und des
-Personals der Evangelischen Landeskirche
-vom 6. Dezember 2021 (Stand 1. Januar 2025)
+Besoldungsverordnung der Evangelischen Synode des
+Kantons Thurgau *
+vom 6. Dezember 2021 (Stand 1. Januar 2026)
 
 I. Allgemeine Bestimmungen
 § 1
@@ -50,6 +48,7 @@ Grundbesoldung inklusive gewährtem Teuerungsausgleich
 2.
 Sozialzulagen (Familien-, Kinder- und Ausbildungszulage)
 2 Als Grundbesoldung gilt der Ansatz nach der Besoldungsklasse.
+
 * Änderungstabelle am Schluss des Erlasses
 
 1
@@ -116,14 +115,16 @@ mit der Aufsichtsinstanz festgelegt.
 3 Bei einer vorzeitigen Pensionierung ab dem 60. Altersjahr wird das Dienstaltersgeschenk anteilmässig ausbezahlt.
 
 II. Besondere Besoldungsbestimmungen
-1. Besoldung von Gemeindepfarrern und Gemeindepfarrerinnen
+1. Besoldung von gewählten und angestellten Pfarrern und
+Pfarrerinnen im Pfarramt *
 § 12
 Zuständigkeit
 1 Die Aufsichtskommission legt die Zuordnung der Stelle in die Besoldungsklasse
 fest, bei Verwesern oder Verweserinnen im Einvernehmen mit dem Kirchenrat.
 § 13
 Besoldungsklassen, Einreihung
-1 Die Zuordnung der Pfarrstellen im Bereich der Besoldungsklassen 11 und 12 richtet sich nach einer vom Kirchenrat erarbeiteten Wegleitung und ist personenunabhängig.
+1 Die Zuordnung der Pfarrstellen erfolgt im Bereich der Besoldungsklassen 11 und
+12 und ist personenunabhängig. *
 2 Bei Teilzeitstellen ist die Aufgabenzuteilung im Verhältnis zum Beschäftigungsgrad zu berücksichtigen.
 
 3
@@ -140,6 +141,9 @@ Teilamt geführt werden.
 Teilzeitpfarrämtern entscheidet der Kirchenrat nach Rücksprache mit den Beteiligten.
 3 Pfarrer und Pfarrerinnen, die in einem Teilzeitamt tätig sind, haben pro 20% Stellenreduktion Anspruch auf einen zusätzlichen freien Tag im Vergleich zu einem
 100%-Amt.
+§ 14a * Verweser und Verweserinnen
+1 Die Besoldung der Verweser und Verweserinnen wird vertraglich festgelegt. Sie
+sind in den Lohnklassen 9 bis 11 zu besolden.
 § 15
 Pfarramtsstellvertretungen
 1 Bei längeren Stellvertretungen im Pfarramt und bei Studienurlauben legt die Aufsichtskommission die Höhe der Grundbesoldung im Einvernehmen mit dem Kirchenrat fest.
@@ -156,15 +160,17 @@ Wochenlektionen Religionsunterricht inbegriffen. *
 2 Der Konfirmationsunterricht entspricht mit einem Lager/Wochenende 10-15 Stellenprozenten. Eine Wochenlektion Religionsunterricht entspricht 3.75 Stellenprozenten. *
 3 Die Aufsichtskommission kann ohne Besoldungsfolgen durch die Festlegung anderer Arbeitsschwerpunkte von der Richtzahl abweichen. *
 4 Die Aufsichtskommission kann bei einem tieferen Pensum eine Lohnkürzung vornehmen. *
-5 Bei gewählten Pfarrpersonen ist eine Lohnkürzung nur auf den Beginn einer neuen
-Amtszeit mit einer Frist von sechs Monaten vor Ablauf der Amtszeit möglich. Bei
-angestellten Pfarrpersonen ist eine Lohnkürzung jederzeit mit einer Frist von 6 Monaten möglich. *
 
 4
 
 Besoldungsverordnung Evangelische Synode
 
 187.22
+
+Bei gewählten Pfarrpersonen ist eine Lohnkürzung nur auf den Beginn einer neuen
+Amtszeit mit einer Frist von sechs Monaten vor Ablauf der Amtszeit möglich. Bei
+angestellten Pfarrpersonen ist eine Lohnkürzung jederzeit mit einer Frist von 6 Monaten möglich. *
+5
 
 § 18
 Studienurlaub
@@ -196,21 +202,18 @@ Jahr beziehungsweise bei einem Pensum von unter 80% auf deren zwei.
 Freisonntage
 1 Gemeindepfarrer und Gemeindepfarrerinnen haben Anspruch auf zwölf Freisonntage im Jahr. Darin sind die Feriensonntage eingeschlossen.
 
+5
+
+187.22
+
+Besoldungsverordnung Evangelische Synode
+
 2. Besoldung von ordinierten Diakonen und Diakoninnen gemäss § 1
 Ziff. 2 und Ziff. 4
 § 21
 Besoldungsklassen, Einreihung
 1 Für die Zuordnung der Stellen für Diakone oder Diakoninnen im Bereich der Besoldungsklassen 6 bis 8 sind die Aufgaben gemäss Pflichtenheft massgebend.
-
-5
-
-187.22
-2
-
-Besoldungsverordnung Evangelische Synode
-
-Die Aufsichtskommission trifft die Zuordnung der Stellen.
-
+2 Die Aufsichtskommission trifft die Zuordnung der Stellen.
 § 22
 Stellen und Stellenumfang
 1 Über die Schaffung, Änderung des Umfangs oder Aufhebung von Diakonaten entscheidet der Kirchenrat nach Rücksprache mit den Beteiligten.
@@ -311,43 +314,68 @@ Besoldungsverordnung Evangelische Synode
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
+Titel 1.
+§ 13 Abs. 1
+§ 14a
 § 17 Abs. 1
 § 17 Abs. 2
 § 17 Abs. 3
 § 17 Abs. 4
 § 17 Abs. 5
+Anhang 2
 
 Beschluss
 06.12.2021
+17.11.2025
+17.11.2025
+17.11.2025
+17.11.2025
 24.06.2024
 24.06.2024
 24.06.2024
 24.06.2024
 24.06.2024
+17.11.2025
 
 Inkrafttreten
 01.01.2022
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.01.2025
 01.01.2025
 01.01.2025
 01.01.2025
 01.01.2025
+01.01.2026
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
+Inhalt geändert
 
 Amtsblatt
 51/2021
+49/2025
+49/2025
+49/2025
+49/2025
 41/2024
 41/2024
 41/2024
 41/2024
 41/2024
+49/2025
 
 9
 
@@ -401,6 +429,8 @@ Fr. 70'720
 
 1
 
+Besoldungsverordnung Evangelische Synode
+
 187.22
 
 Anhang 2
@@ -441,20 +471,23 @@ Sekretäre und Sekretärinnen
 
 Pfarramt
 
-Gemeindepfarrer und Gemeindepfarrerinnen
+Gewählte und angestellte Pfarrer und
+Pfarrerinnen
 
 11–12
 
-Diakonat gemäss Besoldungsverordnung (§ 1
-Ziff. 2 und Ziff. 4)
+Diakonat gemäss
+Besoldungsverordnung
+(§ 1 Ziff. 2 und Ziff. 4)
 
 Ordinierte Diakone und Diakoninnen
 
 6–8
 
 Sozialdiakonischer
-Dienst gemäss Anstellungsrichtlinien (§ 1
-Abs. 2)
+Dienst gemäss
+Anstellungsrichtlinien
+(§ 1 Abs. 2)
 
 Mitarbeitende im sozial-diakonischen
 Dienst, der einen spezifischen Berufsabschluss auf der Ebene Höhere Fachschule
@@ -465,7 +498,8 @@ voraussetzt und/oder mit Personalführungsaufgaben verbunden ist.
 Weitere Mitarbeitende
 im soz.-diak. Dienst
 
-Sozial-diakonisch Mitarbeitende, Jugendarbeiter und -arbeiterinnen
+Sozial-diakonisch Mitarbeitende,
+Jugendarbeiter und -arbeiterinnen
 
 4–6
 
