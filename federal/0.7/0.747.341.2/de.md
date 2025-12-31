@@ -4,12 +4,14 @@ sr: "0.747.341.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639"
 title: "Internationales Übereinkommen von 1978 über Normen für die Ausbildung, die Erteilung von Fähigkeitsausweisen und den Wachdienst von Seeleuten, vom 7. Juli 1978 (mit Anlage)"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20250101-de-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20260101-de-xml.xml"
 format: "akn"
 ---
 
 0.747.341.2
+
+<sup></sup>AS **1988** 1639; BBl **1986** II 717
 
 Übersetzung
 
@@ -23,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 15. Dezember 1987
 
 In Kraft getreten für die Schweiz am 15. März 1988
 
-(Stand am 1. Januar 2025)
+(Stand am 1. Januar 2026)
 
 Die Vertragsparteien dieses Übereinkommens,
 
