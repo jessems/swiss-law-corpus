@@ -4,8 +4,8 @@ sr: "412.101.220.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/394"
 title: "Ordinanza della SEFRI del 15 maggio 2017 sulla formazione professionale di base Carrozziera verniciatrice/Carrozziere verniciatore con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/394/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2017-394-20240401-it-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/394/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2017-394-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Carrozziera verniciatrice/Carrozziere verniciatore <br>con attestato federale di capacità (AFC)
 
-del 15 maggio 2017 (Stato 1° aprile 2024)
+del 15 maggio 2017 (Stato 1° gennaio 2026)
 
 | 45307 | Carrozziera verniciatrice AFC/Carrozziere verniciatore AFC Carrosserielackiererin EFZ/Carrosserielackierer EFZ Carrossière-peintre CFC/Carrossier-peintre CFC |
 |---|---|
@@ -118,7 +118,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di formazione in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 <sup>4</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre alla lingua nazionale del luogo in cui si trova la scuola, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -170,7 +170,7 @@ Il piano di formazione:
   - 2. la tabella delle competenze operative e dei relativi campi,
   - 3. il livello richiesto per la professione;
 - b. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione.
-- c.[^9] …
+- c.[^10] …
 
 <sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.
 
@@ -276,7 +276,7 @@ Nella procedura di qualificazione con esame finale vengono esaminate, nel modo i
 | 4 | Esecuzione di lavori di finizione | 30 min. |  | 10 % |
 | 5 | Campi di competenze operative 1–4 (colloquio professionale) |  | 30 min. | 20 % |
 
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 9 aprile 2025[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^12].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -395,7 +395,7 @@ Sono responsabili dei corsi interaziendali:
 
 ###### Art. 25 Abrogazione di altri atti normativi e revoca di approvazioni
 
-<sup>1</sup> È abrogata l’ordinanza della SEFRI del 31 marzo 2005[^11] sulla formazione professionale di base Carrozziera verniciatrice/Carrozziere verniciatore con attestato federale di capacità (AFC).
+<sup>1</sup> È abrogata l’ordinanza della SEFRI del 31 marzo 2005[^13] sulla formazione professionale di base Carrozziera verniciatrice/Carrozziere verniciatore con attestato federale di capacità (AFC).
 
 <sup>2</sup> È revocata l’approvazione del piano di formazione del 31 marzo 2005 Carrozziera verniciatrice/Carrozziere verniciatore con attestato federale di capacità (AFC).
 
@@ -415,10 +415,12 @@ La presente ordinanza entra in vigore il 1° gennaio 2018.
 [^2]: RS 412.101
 [^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^4]: RS 822.115
-[^5]: Nuovo testo giusta il n. I 10 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: Nuovo testo giusta il n. II 10 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta la cifra I n. 10 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta la cifra II n. 10 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: Abrogata dal n. V 2 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, con effetto dal 1° gen. 2018 (RU 2017 7331).
-[^10]: RS 412.101.241
-[^11]: [RU 2005 3353]
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: Abrogata dal n. V 2 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, con effetto dal 1° gen. 2018 (RU 2017 7331).
+[^11]: RS 412.101.241
+[^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^13]: [RU 2005 3353]
