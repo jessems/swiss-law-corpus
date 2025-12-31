@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "815.211"
 title: "Verordnung zum EG Familienzulagengesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/815.211/versions/799/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/815.211/versions/3868/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1438"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum EG Familienzulagengesetz
 
 (V EG FamZG)
 
-Vom 11.11.2009 (Stand 01.01.2010)
+Vom 11.11.2009 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -109,7 +109,22 @@ beschliesst:
 
 ###### § 15 Rechnung und Berichterstattung
 
-<sup>1</sup> Die Familienausgleichskassen haben innert fünf Monaten nach Ablauf des Geschäftsjahrs dem Departement den Tätigkeitsbericht sowie die Rechnung zusammen mit dem Revisionsbericht mit einem Verzeichnis der verantwortlichen Kassenorgane einzureichen.
+<sup>1</sup> Die Familienausgleichskassen haben innert fünf Monaten nach Ablauf des Geschäftsjahrs dem Departement den Tätigkeitsbericht sowie die Rechnung und die Kennzahlen gemäss Absatz 2 zusammen mit dem Revisionsbericht mit einem Verzeichnis der verantwortlichen Kassenorgane einzureichen \*
+
+<sup>2</sup> Das Departement Gesundheit und Soziales veröffentlicht im Amtsblatt und auf der Internetseite des Kantons Aargau für jede Familienausgleichskasse die folgenden Kennzahlen: \*
+
+- a) Name der Familienausgleichskasse,
+- b) Registernummer,
+- c) Summe der im Kanton Aargau ausbezahlten Kinderzulagen,
+- d) Summe der im Kanton Aargau ausbezahlten Ausbildungszulagen,
+- e) Summe der im Kanton Aargau ausbezahlten Geburtszulagen,
+- f) Summe der im Kanton Aargau ausbezahlten Adoptionszulagen,
+- g) Gesamtbetrag aller im Kanton Aargau ausbezahlten Zulagen,
+- h) Beitragssatz,
+- i) Beitrag für die Finanzierung der Leistungen,
+- j) Beitrag für die Finanzierung der Verwaltungskosten,
+- k) Höhe der Schwankungsreserve (gesamtschweizerisch),
+- l) Schwankungsreservenquote (gesamtschweizerisch).
 
 ###### § 16 Revisionsbericht
 
@@ -146,12 +161,16 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 11.11.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 479 |
+| 13.08.2025 | 01.01.2026 | § 15 Abs. 1 | geändert | 2025/06-11 |
+| 13.08.2025 | 01.01.2026 | § 15 Abs. 2 | eingefügt | 2025/06-11 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.11.2009 | 01.01.2010 | Erstfassung | 2009 S. 479 |
+| § 15 Abs. 1 | 13.08.2025 | 01.01.2026 | geändert | 2025/06-11 |
+| § 15 Abs. 2 | 13.08.2025 | 01.01.2026 | eingefügt | 2025/06-11 |
 
 [^1]: SAR 815.200
 [^2]: SR 836.2
