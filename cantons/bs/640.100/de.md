@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "640.100"
 title: "Gesetz über die direkten Steuern"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250585/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260598/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3099"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Steuergesetz
 
 Gesetz über die direkten Steuern *
 (Steuergesetz, StG)
-Vom 12. April 2000 (Stand 1. Januar 2025)
+Vom 12. April 2000 (Stand 1. Januar 2026)
 Der Grosse Rat des Kantons Basel-Stadt
 beschliesst:
 
@@ -1722,12 +1722,15 @@ Ermässigung von 90 Prozent in die Berechnung des steuerbaren Reingewinns einbez
 Der Reingewinn aus Patenten und vergleichbaren Rechten, die in Produkten enthalten sind, ermittelt
 sich, indem der Reingewinn aus diesen Produkten jeweils um 6 Prozent der diesen Produkten zugewiesenen Kosten sowie um das Markenentgelt vermindert wird.
 3
-Wird der Reingewinn aus Patenten und vergleichbaren Rechten erstmals ermässigt besteuert (Boxeneintritt), so wird der in vergangenen Steuerperioden bereits berücksichtigte Forschungs- und Entwicklungsaufwand im Umfang von 40 Prozent gesondert zu einem Steuersatz von 0,5 Prozent besteuert.
+Wird der Reingewinn aus Patenten und vergleichbaren Rechten erstmals ermässigt besteuert (Boxeneintritt), so wird der in vergangenen Steuerperioden bereits berücksichtigte Forschungs- und Entwicklungsaufwand im Umfang von 5 Prozent gesondert zu einem Steuersatz von 0,5 Prozent besteuert. *
 4
-Wird der Reingewinn aus Patenten und vergleichbaren Rechten erstmals nicht mehr ermässigt besteuert (Boxenaustritt), so wird auf Antrag der in vergangenen Steuerperioden angefallene Forschungs- und Entwicklungsaufwand im Umfang von 40 Prozent zu 0,5 Prozent an die Gewinnsteuern
+Wird der Reingewinn aus Patenten und vergleichbaren Rechten erstmals nicht mehr ermässigt besteuert (Boxenaustritt), so wird auf Antrag der in vergangenen Steuerperioden angefallene Forschungs- und Entwicklungsaufwand im Umfang von 5 Prozent zu 0,5 Prozent an die Gewinnsteuern
 angerechnet. Die Anrechnung ist auf den Betrag beschränkt, der beim Eintritt nach Abs. 3 erhoben
 wurde. Der Antrag ist spätestens bis zur Rechtskraft der Veranlagung der Steuerperiode zu stellen, in
-welcher der Reingewinn aus Patenten und vergleichbaren Rechten erstmals nicht mehr ermässigt be steuert wird, ansonsten der Anspruch nach diesem Absatz erlischt.
+welcher der Reingewinn aus Patenten und vergleichbaren Rechten erstmals nicht mehr ermässigt be steuert wird, ansonsten der Anspruch nach diesem Absatz erlischt. *
+4bis
+Wurde der Umfang des massgebenden Forschungs- und Entwicklungsaufwandes beim Boxeneintritt zu einem anderen Prozentsatz als dem für den Boxenaustritt nach Abs. 4 massgebenden Prozentsatz bestimmt, so gilt für den Boxenaustritt der durchschnittlich anwendbare Prozentsatz während der
+Anwendungsdauer der Patentbox, längstens aber der letzten 10 Jahre vor dem Boxenaustritt. *
 5
 Für die Fälligkeiten gelten § 194 Abs. 1 lit. a und Abs. 2 sinngemäss.
 6
@@ -1756,16 +1759,14 @@ a) *
 die eidgenössischen, kantonalen und kommunalen Steuern;
 b)
 die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
-c) *
-die freiwilligen Leistungen von Geld und übrigen Vermögenswerten bis zu 20 Prozent
-des Reingewinns an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre
-öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (§ 66 lit. f),
-sowie an Bund, Kantone, Gemeinden und deren Anstalten (§ 66 lit. a und b); der Regierungsrat kann im Einzelfall Zuwendungen, welche 20 Prozent des Reingewinns übersteigen, als abziehbar erklären;
+
 27
 
 640.100
 
 Steuergesetz
+
+c) *
 
 d)
 
@@ -1778,6 +1779,10 @@ h) *
 i) *
 2
 
+die freiwilligen Leistungen von Geld und übrigen Vermögenswerten bis zu 20 Prozent
+des Reingewinns an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre
+öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (§ 66 lit. f),
+sowie an Bund, Kantone, Gemeinden und deren Anstalten (§ 66 lit. a und b); der Regierungsrat kann im Einzelfall Zuwendungen, welche 20 Prozent des Reingewinns übersteigen, als abziehbar erklären;
 die Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf dem Entgelt für
 Lieferungen und Leistungen sowie zur Verteilung an die Versicherten bestimmte Überschüsse von Versicherungsgesellschaften;
 die geschäftsmässig begründeten buchmässig oder in besonderen Abschreibungstabellen
@@ -1813,8 +1818,8 @@ um sich rechtskonform zu verhalten.
 
 Entlastungsbegrenzung
 
-Die gesamte steuerliche Ermässigung nach § 69b Abs. 1 (Patentbox) darf nicht höher sein als 40 Prozent des steuerbaren Gewinns vor Verlustverrechnung, wobei der Nettobeteiligungsertrag nach § 77
-ausgeklammert wird, und vor Abzug der vorgenannten Ermässigung.
+Die gesamte steuerliche Ermässigung nach § 69b Abs. 1 (Patentbox) darf nicht höher sein als 5 Prozent des steuerbaren Gewinns vor Verlustverrechnung, wobei der Nettobeteiligungsertrag nach § 77
+ausgeklammert wird, und vor Abzug der vorgenannten Ermässigung. *
 2
 Es dürfen aus der steuerlichen Ermässigung nach § 69b Abs. 1 (Patentbox) keine Verlustvorträge re sultieren.
 1
@@ -1833,17 +1838,16 @@ innerhalb der Schweiz, soweit keine Veräusserungen oder buchmässigen Aufwertun
 vorgenommen werden;
 c)
 Gewinne aus der Veräusserung unbeweglichen Vermögens, soweit sie der Grundstückgewinnsteuer unterliegen;
-d)
-Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung.
-
 28
 
 640.100
 
 Steuergesetz
 
+d)
 § 72 *
 
+Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung.
 Unternehmensumstrukturierungen *
 
 Stille Reserven einer juristischen Person werden bei Umstrukturierungen, insbesondere im Fall der
@@ -1989,13 +1993,17 @@ entstanden sind und noch nicht mit Gewinnen verrechnet werden konnten.
 (1. Teil/3. Abschn./B./II.) 1. Juristische Personen *
 § 76
 Die Gewinnsteuer der juristischen Personen beträgt 6,5 Prozent des steuerbaren Reingewinns. *
+Ab Zeitpunkt des Inkrafttretens von § 242c geht für die Gewinnsteuer dieser Steuerperiode und der
+9 darauffolgenden Steuerperioden § 242c dem § 76 Abs. 1 vor. *
+2
 …*
 3
 …*
 4
 Für die Berechnung der Steuer wird der steuerbare Reingewinn auf die nächsten 100 Franken abgerundet. *
 1
-2
+
+1bis
 
 (1. Teil/3. Abschn./B./II.) 2. Gesellschaften mit Beteiligungen *
 § 77
@@ -3172,7 +3180,7 @@ Leistungen des Gemeinwesens.
 1
 
 Im Übrigen sind, soweit dieses Gesetz keine abweichenden Vorschriften enthält, die Bestimmungen
-des kantonalen Informations- und Datenschutzgesetzes sinngemäss anwendbar. *
+des kantonalen Gesetzes über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG) 7) vom 9. Juni 20210 sinngemäss anwendbar. *
 4
 
 (2. Teil/2. Abschn./A.) II. Verfahrensrechtliche Stellung der steuerpflichtigen Person
@@ -3188,11 +3196,9 @@ Rechtsmittel und andere Eingaben gelten als rechtzeitig eingereicht, wenn ein Eh
 handelt.
 1
 
-(2. Teil/2. Abschn./A./II.) 2. Akteneinsicht
-§ 143
-Steuerpflichtige sind berechtigt, in die von ihnen eingereichten oder von ihnen unterzeichneten Akten
-Einsicht zu nehmen. Gemeinsam zu veranlagenden Ehegatten steht ein gegenseitiges Akteneinsichtsrecht zu.
-1
+7)
+
+SG 910.200
 
 49
 
@@ -3200,12 +3206,17 @@ Steuergesetz
 
 640.100
 
+(2. Teil/2. Abschn./A./II.) 2. Akteneinsicht
+§ 143
+Steuerpflichtige sind berechtigt, in die von ihnen eingereichten oder von ihnen unterzeichneten Akten
+Einsicht zu nehmen. Gemeinsam zu veranlagenden Ehegatten steht ein gegenseitiges Akteneinsichtsrecht zu.
+2
 Die übrigen Akten stehen den Steuerpflichtigen zur Einsicht offen, sofern die Ermittlung des Sachverhaltes abgeschlossen ist und soweit nicht öffentliche oder private Interessen entgegenstehen.
 3
 Wird einer steuerpflichtigen Person die Einsichtnahme in ein Aktenstück verweigert, darf darauf zu
 ihrem Nachteil nur abgestellt werden, wenn ihr die Behörde von dem für die Sache wesentlichen In halt mündlich oder schriftlich Kenntnis und ausserdem Gelegenheit gegeben hat, sich zu äussern und
 Gegenbeweismittel zu bezeichnen.
-2
+1
 
 (2. Teil/2. Abschn./A./II.) 3. Beweisabnahme
 § 144
@@ -3241,11 +3252,6 @@ verlangen, dass sie einen Vertreter oder eine Vertreterin in der Schweiz bezeich
 § 147
 Die gesetzlichen Fristen können nicht erstreckt werden.
 Eine behördliche Frist wird erstreckt, wenn zureichende Gründe vorliegen und das Erstreckungsgesuch innert der Frist gestellt worden ist.
-3
-Die Frist beginnt mit dem auf die Eröffnung folgenden Tage. Sie gilt als eingehalten, wenn die Ein gabe am letzten Tag der Frist bei der zuständigen Behörde eingelangt ist, der schweizerischen Post
-oder einer schweizerischen diplomatischen oder konsularischen Vertretung im Ausland übergeben
-worden ist. Fällt der letzte Tag auf einen Samstag, Sonntag oder staatlich anerkannten Feiertag, läuft
-die Frist am nächstfolgenden Werktag ab.
 1
 2
 
@@ -3255,6 +3261,11 @@ Steuergesetz
 
 640.100
 
+Die Frist beginnt mit dem auf die Eröffnung folgenden Tage. Sie gilt als eingehalten, wenn die Ein gabe am letzten Tag der Frist bei der zuständigen Behörde eingelangt ist, der schweizerischen Post
+oder einer schweizerischen diplomatischen oder konsularischen Vertretung im Ausland übergeben
+worden ist. Fällt der letzte Tag auf einen Samstag, Sonntag oder staatlich anerkannten Feiertag, läuft
+die Frist am nächstfolgenden Werktag ab.
+4
 Eine unzuständige Amtsstelle überweist bei ihr eingereichte Eingaben ohne Verzug an die zuständige
 Behörde. Die Frist zur Einreichung eines Rechtsmittels gilt als eingehalten, wenn dieses am letzten
 Tag der Frist bei der unzuständigen Amtsstelle eingelangt ist oder der schweizerischen Post übergeben
@@ -3263,7 +3274,7 @@ wurde.
 Bei Fristversäumnis kann die Wiederherstellung der Frist verlangt werden, wenn die säumige Person
 von ihrer Einhaltung durch ein unverschuldetes Hindernis abgehalten war. Das Begehren muss binnen
 30 Tagen, vom Wegfall des Hindernisses an gerechnet, schriftlich unter Beifügung der nötigen Beweismittel gestellt werden.
-4
+3
 
 (2. Teil/2. Abschn./A.) IV. Veranlagungsverjährung
 § 148
@@ -3643,7 +3654,7 @@ Die Präsidentin oder der Präsident kann die Erledigung der Aufgaben gemäss Ab
 
 § 169
 
-f) Entscheid und Eröffnung 7)
+f) Entscheid und Eröffnung 8)
 
 Die Steuerrekurskommission entscheidet gestützt auf das Ergebnis ihrer Untersuchungen. Sie ist
 nicht an die Anträge der Parteien gebunden. Sie kann nach Anhören der steuerpflichtigen Person die
@@ -3663,7 +3674,7 @@ Entscheids zu laufen. *
 
 § 170
 
-g) Kosten 8)
+g) Kosten 9)
 
 Die Kosten des Verfahrens werden der unterliegenden Partei auferlegt. Wird der Rekurs teilweise
 gutgeheissen, werden sie anteilmässig aufgeteilt.
@@ -3690,8 +3701,8 @@ Der Rekurs an das Verwaltungsgericht steht auch der Steuerverwaltung offen.
 Im Übrigen richtet sich das Verfahren nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege. *
 1
 
-7)
 8)
+9)
 
 § 169 Titel: Gliederungsbuchstabe (f) redaktionell berichtigt.
 § 170 Titel: Gliederungsbuchstabe (g) redaktionell berichtigt.
@@ -4121,13 +4132,13 @@ Zuviel bezahlte Beträge werden der steuerpflichtigen Person gutgeschrieben oder
 1
 2
 
-(2. Teil/3. Abschn.) 4a. Provisorische Veranlagung 9)
+(2. Teil/3. Abschn.) 4a. Provisorische Veranlagung 10)
 § 197a *
 Die Steuerverwaltung kann der steuer- oder zahlungspflichtigen Person eine provisorische Steuerrechnung zustellen, wenn eine solche verlangt wird, wenn die Höhe des mutmasslich geschuldeten
 Steuerbetrags es rechtfertigt oder wenn die Veranlagung nicht beizeiten abgeschlossen werden kann.
 1
 
-9)
+10)
 
 Titel 4a (Nummerierung redaktionell berichtigt).
 
@@ -4754,16 +4765,16 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die direkten Steuern
 § 232
 1
 
-§ 52 des kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 10) wird aufgehoben.
+§ 52 des kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 11) wird aufgehoben.
 
 (5. Teil/II.) 3. Änderung des Handänderungssteuergesetzes
 § 233
 1
 
-Das Gesetz über die Handänderungssteuer vom 26. Juni 1996 11) wird wie folgt geändert:
+Das Gesetz über die Handänderungssteuer vom 26. Juni 1996 12) wird wie folgt geändert:
 
-10)
 11)
+12)
 
 SG 253.100.
 SG 650.100.
@@ -4872,20 +4883,20 @@ Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom 21. September 20
 Die Änderungen gemäss Grossratsbeschluss vom 19. September 2012 finden erstmals Anwendung
 auf die Steuern der Steuerperiode 2014. *
 24
-Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom 24. Oktober 2012 12) sind erstmals für die Steuern der Steuerperiode 2013 anwendbar, vorbehältlich der Änderungen und Ergänzungen zu den §§ 164 Abs. 2 und 171 Abs. 2 und 4, welche mit Eintritt der Rechtskraft des Grossratsbeschlusses wirksam werden. *
+Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom 24. Oktober 2012 13) sind erstmals für die Steuern der Steuerperiode 2013 anwendbar, vorbehältlich der Änderungen und Ergänzungen zu den §§ 164 Abs. 2 und 171 Abs. 2 und 4, welche mit Eintritt der Rechtskraft des Grossratsbeschlusses wirksam werden. *
 25
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom 23. Oktober 2013 werden erstmals für die Steuern der Steuerperiode 2014 anwendbar. Vorbehalten bleiben die Änderungen gemäss
 §§ 201 bis 201b, welche für alle nach Inkrafttreten des Grossratsbeschlusses gestellten Erlassgesuche
 anwendbar sind. *
 26
-Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom 16. September 2015 13) sind erstmals für die Steuern der Steuerperiode 2016 anwendbar. *
-27
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom 16. September 2015 14) sind erstmals für die Steuern der Steuerperiode 2016 anwendbar. *
+27
+Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom 16. September 2015 15) sind erstmals für die Steuern der Steuerperiode 2016 anwendbar. *
 17
 
-12)
 13)
 14)
+15)
 
 Datum redaktionell berichtigt.
 GRB I.
@@ -5006,10 +5017,10 @@ gemäss § 36.
 (5.Teil/III.) 6b. Ausgleich der kalten Progression *
 § 239c *
 Für die Steuerperiode 2014 erfolgt der Ausgleich der kalten Progression nach Massgabe der vom 30.
-Juni 2008 bis 30. Juni 2013 eingetretenen Teuerung. 15)
+Juni 2008 bis 30. Juni 2013 eingetretenen Teuerung. 16)
 1
 
-15)
+16)
 
 § 239c: Für die Steuerperiode 2014 ist hinsichtlich der Einkommenssteuer der natürlichen Personen kein Ausgleich der kalten Progression vorgenommen worden (RRB vom 17. 12. 2013, KtBl 2013 2157).
 
@@ -5170,13 +5181,42 @@ und 85 Abs. 5 (Reduktion der Bemessungsgrundlage bei der Kapitalsteuer) nicht an
 
 …
 
+(5. Teil/IV.) 11. Zeitlich befristeter Gewinnsteuersatz *
+§ 242c *
+Ab Zeitpunkt des Inkrafttretens der vorliegenden Bestimmung gelten für die Gewinnsteuer dieser
+Steuerperiode und der 9 darauffolgenden Steuerperioden nachfolgende Bestimmungen:
+a)
+Die Gewinnsteuer der juristischen Personen beträgt in Abweichung von § 76 Abs. 1:
+6,5 Prozent auf den ersten 50 Millionen Franken des steuerbaren Reingewinnes. Für den
+Anteil des steuerbaren Reingewinnes über 50 Millionen Franken beträgt der Steuersatz
+8,5 Prozent.
+b)
+Juristische Personen, die nur für einen Teil ihres Gewinns im Kanton steuerpflichtig sind,
+entrichten die Steuern für die im Kanton steuerbaren Werte nach dem Steuersatz, der ih rem gesamten Gewinn vor internationaler und interkantonaler Steuerausscheidung entspricht.
+1
+
+82
+
+640.100
+
+Steuergesetz
+
+c)
+
+d)
+
+Juristische Personen, deren steuerbarer Reingewinn gemäss § 69b ermässigt wird, entrichten die Steuern nach dem Steuersatz, der ihrem gesamten Gewinn vor Anwendung
+von § 69b entspricht.
+Bei einem unter- oder überjährigen Geschäftsabschluss werden für die Bestimmung des
+Gewinnsteuersatzes nur die ordentlichen Gewinne auf zwölf Monate umgerechnet.
+
 (5. Teil) IV. Inkraftsetzung
 § 243
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird auf den 1. Januar 2001
 wirksam.
 1
 
-82
+83
 
 640.100
 
@@ -5663,7 +5703,7 @@ eingefügt
 
 -
 
-83
+84
 
 640.100
 
@@ -6178,7 +6218,7 @@ eingefügt
 
 -
 
-84
+85
 
 640.100
 
@@ -6695,7 +6735,7 @@ eingefügt
 
 bis
 
-85
+86
 
 640.100
 
@@ -7214,7 +7254,7 @@ bis
 
 bis
 
-86
+87
 
 640.100
 
@@ -7729,7 +7769,7 @@ geändert
 
 KB 22.09.2018
 
-87
+88
 
 640.100
 
@@ -8250,7 +8290,7 @@ ter
 
 ter
 
-88
+89
 
 640.100
 
@@ -8767,7 +8807,7 @@ KB 12.09.2020
 
 bis
 
-89
+90
 
 640.100
 
@@ -9284,7 +9324,7 @@ KB 11.09.2021
 
 bis
 
-90
+91
 
 640.100
 
@@ -9799,7 +9839,7 @@ Titel geändert
 
 KB 25.03.2023
 
-91
+92
 
 640.100
 
@@ -9904,7 +9944,77 @@ Inhalt geändert
 
 21.09.2024
 
-92
+05.02.2025
+
+01.01.2026
+
+§ 69b Abs. 3
+
+geändert
+
+KB 08.02.2025
+
+05.02.2025
+
+01.01.2026
+
+§ 69b Abs. 4
+
+geändert
+
+KB 08.02.2025
+
+05.02.2025
+
+01.01.2026
+
+§ 69b Abs. 4bis
+
+eingefügt
+
+KB 08.02.2025
+
+05.02.2025
+
+01.01.2026
+
+§ 70a Abs. 1
+
+geändert
+
+KB 08.02.2025
+
+05.02.2025
+
+01.01.2026
+
+§ 76 Abs. 1bis
+
+eingefügt
+
+KB 08.02.2025
+
+05.02.2025
+
+01.01.2026
+
+Titel (5. Teil/IV.)
+
+eingefügt
+
+KB 08.02.2025
+
+05.02.2025
+
+01.01.2026
+
+§ 242c
+
+eingefügt
+
+KB 08.02.2025
+
+93
 
 640.100
 
@@ -10391,7 +10501,7 @@ eingefügt
 
 KB 23.10.2019
 
-93
+94
 
 640.100
 
@@ -10910,7 +11020,7 @@ bis
 
 ter
 
-94
+95
 
 640.100
 
@@ -11425,7 +11535,7 @@ geändert
 
 KB 17.11.2018
 
-95
+96
 
 640.100
 
@@ -11590,6 +11700,36 @@ eingefügt
 
 KB 22.09.2018
 
+§ 69b Abs. 3
+
+05.02.2025
+
+01.01.2026
+
+geändert
+
+KB 08.02.2025
+
+§ 69b Abs. 4
+
+05.02.2025
+
+01.01.2026
+
+geändert
+
+KB 08.02.2025
+
+§ 69b Abs. 4bis
+
+05.02.2025
+
+01.01.2026
+
+eingefügt
+
+KB 08.02.2025
+
 § 70
 
 22.03.2023
@@ -11719,6 +11859,16 @@ KB 11.09.2021
 eingefügt
 
 KB 22.09.2018
+
+§ 70a Abs. 1
+
+05.02.2025
+
+01.01.2026
+
+geändert
+
+KB 08.02.2025
 
 § 71
 
@@ -11900,6 +12050,21 @@ Titel geändert
 
 KB 11.11.2017
 
+97
+
+640.100
+
+Steuergesetz
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 75
 
 22.03.2023
@@ -11930,6 +12095,16 @@ geändert
 
 KB 22.09.2018
 
+§ 76 Abs. 1bis
+
+05.02.2025
+
+01.01.2026
+
+eingefügt
+
+KB 08.02.2025
+
 § 76 Abs. 2
 
 19.09.2018
@@ -11939,21 +12114,6 @@ KB 22.09.2018
 aufgehoben
 
 KB 22.09.2018
-
-96
-
-640.100
-
-Steuergesetz
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 76 Abs. 3
 
@@ -12105,7 +12265,7 @@ aufgehoben
 
 KB 22.09.2018
 
-§ 83 Abs. 1bis
+§ 83 Abs. 1
 
 08.09.2021
 
@@ -12405,6 +12565,23 @@ geändert
 
 KB 12.09.2020
 
+bis
+
+98
+
+640.100
+
+Steuergesetz
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 94 Abs. 1
 
 09.09.2020
@@ -12454,21 +12631,6 @@ KB 12.09.2020
 eingefügt
 
 KB 12.09.2020
-
-97
-
-640.100
-
-Steuergesetz
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 94 Abs. 4
 
@@ -12920,6 +13082,23 @@ eingefügt
 
 KB 11.11.2017
 
+bis
+
+99
+
+640.100
+
+Steuergesetz
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 134a
 
 08.11.2017
@@ -12970,23 +13149,6 @@ eingefügt
 
 -
 
-bis
-
-98
-
-640.100
-
-Steuergesetz
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 § 141
 
 11.11.2009
@@ -13017,7 +13179,7 @@ geändert
 
 KB 26.10.2022
 
-§ 141a Abs. 1bis
+§ 141a Abs. 1
 
 21.09.2011
 
@@ -13437,6 +13599,23 @@ eingefügt
 
 KB 12.09.2020
 
+bis
+
+100
+
+640.100
+
+Steuergesetz
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 194 Abs. 2, lit. a)
 
 16.09.2015
@@ -13486,21 +13665,6 @@ eingefügt
 geändert
 
 -
-
-99
-
-640.100
-
-Steuergesetz
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 197a Abs. 6
 
@@ -13952,6 +14116,21 @@ aufgehoben
 
 -
 
+101
+
+640.100
+
+Steuergesetz
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Titel (4. Teil)
 
 14.11.2018
@@ -14001,21 +14180,6 @@ eingefügt
 eingefügt
 
 -
-
-100
-
-640.100
-
-Steuergesetz
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 234 Abs. 5
 
@@ -14467,6 +14631,21 @@ eingefügt
 
 -
 
+102
+
+640.100
+
+Steuergesetz
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 241
 
 bis
@@ -14519,21 +14698,6 @@ eingefügt
 
 -
 
-101
-
-640.100
-
-Steuergesetz
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 § 242 Abs. 4
 
 19.09.2018
@@ -14544,7 +14708,9 @@ aufgehoben
 
 KB 22.09.2018
 
-§ 242bis
+§ 242
+
+bis
 
 19.09.2018
 
@@ -14554,7 +14720,7 @@ eingefügt
 
 KB 22.09.2018
 
-§ 242
+§ 242ter
 
 19.09.2018
 
@@ -14594,6 +14760,26 @@ aufgehoben
 
 -
 
+Titel (5. Teil/IV.)
+
+05.02.2025
+
+01.01.2026
+
+eingefügt
+
+KB 08.02.2025
+
+§ 242c
+
+05.02.2025
+
+01.01.2026
+
+eingefügt
+
+KB 08.02.2025
+
 Anhang 640.100.1
 
 28.03.2023
@@ -14624,9 +14810,7 @@ Inhalt geändert
 
 21.09.2024
 
-ter
-
-102
+103
 
 Anhang 1 640.100
 
@@ -15259,10 +15443,14 @@ Ausgleich der kalten Progression vorzunehmen (RRB vom 16. 8. 2016, KtBl 2016 II 
 Ausgleich der kalten Progression vorzunehmen (RRB vom 22. 8. 2017, KtBl 2017 II 1577).
 - Für die Steuerperiode 2019 ist hinsichtlich der Einkommenssteuer der natürlichen Personen kein
 Ausgleich der kalten Progression vorzunehmen (RRB vom 28. 8. 2018, KtBl 2018 II 1525).
+- Für die Steuerperiode 2020 siehe Anhang 1.
 - Für die Steuerperiode 2021 ist hinsichtlich der Einkommenssteuer der natürlichen Personen kein
 Ausgleich der kalten Progression vorzunehmen (RRB vom 1. 9. 2020, KB 5. 9. 2020).
 - Für die Steuerperiode 2022 ist hinsichtlich der Einkommenssteuer der natürlichen Personen kein
 Ausgleich der kalten Progression vorzunehmen (RRB vom 17. 8. 2021, KB 4. 9. 2021).
+- Für die Steuerperiode 2023-2025 siehe Anhang 1.
+- Für die Steuerperiode 2026 ist hinsichtlich der Einkommensteuer der natürlichen Personen kein
+Ausgleich der kalten Progression vorzunehmen (RRB vom 28.10.2025, KB 1.11.2025).
 
 1
 
