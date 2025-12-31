@@ -4,8 +4,8 @@ sr: "412.101.222.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/93"
 title: "Verordnung des SBFI vom 4. Februar 2014 über die berufliche Grundbildung Physiklaborantin/Physiklaborant mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/93/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2014-93-20240401-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/93/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2014-93-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Physiklaborantin/Physiklaborant <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 4. Februar 2014 (Stand am 1. April 2024)
+vom 4. Februar 2014 (Stand am 1. Januar 2026)
 
 | 65328 | Physiklaborantin EFZ/Physiklaborant EFZ Laborantine/Laborantin en physique CFC Laboratorista in fisica AFC |
 |---|---|
@@ -182,7 +182,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 9 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
@@ -254,7 +254,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 - a. Teilprüfung als vorgegebene praktische Arbeit (VPA) im Umfang von 8 Stunden. Dieser Qualifikationsbereich wird gegen Ende des zweiten Bildungsjahres geprüft. Geprüft werden grundlegende Berufsarbeiten. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Praktische Arbeit als individuelle praktische Arbeit (IPA) im Umfang von 36–120 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - c. Berufskenntnisse, im Umfang von 5 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich befragt.
-- d. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- d. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -345,8 +345,8 @@ Sie hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 18. Februar 2003[^10] über die Ausbildung und die Lehrabschlussprüfung der Physiklaborantinnen und Physiklaboranten;
-- b. der Lehrplan vom 18. Februar 2003[^11] für den beruflichen Unterricht der Physiklaborantinnen und Physiklaboranten.
+- a. das Reglement vom 18. Februar 2003[^12] über die Ausbildung und die Lehrabschlussprüfung der Physiklaborantinnen und Physiklaboranten;
+- b. der Lehrplan vom 18. Februar 2003[^13] für den beruflichen Unterricht der Physiklaborantinnen und Physiklaboranten.
 
 ###### Art. 23 Übergangsbestimmungen
 
@@ -370,6 +370,8 @@ Es werden aufgehoben:
 [^6]: Fassung gemäss Ziff. II 151 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: SR 412.101.241
-[^9]: SR 412.101.241
-[^10]: BBl 2003 4338
-[^11]: BBl 2003 4338
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^12]: BBl 2003 4338
+[^13]: BBl 2003 4338
