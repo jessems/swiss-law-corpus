@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/780"
 title: "Ordinanza del 14 novembre 2018 sulla protezione d'emergenza in prossimità degli impianti nucleari (Ordinanza sulla protezione d'emergenza, OPE)"
 short: "OPE"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/780/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2018-780-20250101-it-xml-10.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/780/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2018-780-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione d’emergenza in prossimità<br>degli impianti nuc
 
 (Ordinanza sulla protezione d’emergenza, OPE)
 
-del 14 novembre 2018 (Stato 1° gennaio 2025)
+del 14 novembre 2018 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -363,7 +363,7 @@ Denominazione delle centrali nucleari:
 | Bremgarten bei Bern | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
 | Brittnau | Zofingen | AG | G |  |  | X | X | X |  |  |
 | Brugg[^12] | Brugg | AG | B/L |  |  | X | X | X |  |  |
-| Brugg (soltanto ex comune di Schinznach-Bad) | Brugg | AG | G |  | X |  |  |  |  | X |
+| Brugg (solo ex comuni di Schinznach-Bad e Villnachern)[^13] | Brugg | AG | G |  | X |  |  |  |  | X |
 | Brügg | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
 | Brunegg | Lenzburg | AG | B/L |  |  | X | X | X |  |  |
 | Brunegg | Lenzburg | AG | G |  | X | X |  |  |  |  |
@@ -439,7 +439,7 @@ Denominazione delle centrali nucleari:
 | Grossaffoltern | Seeland | BE | M |  | X |  |  |  | X | X |
 | Gunzgen | Olten | SO | G |  |  |  |  | X | X |  |
 | Gurbrü | Bern-Mittelland | BE | M |  |  |  | X | X | X |  |
-| Gurmels | See/du Lac | FR | M |  |  | X | X | X | X |  |
+| Gurmels[^14] [^15] | See/du Lac | FR | M |  |  | X | X | X | X |  |
 | Habsburg | Brugg | AG | B/L |  |  | X | X | X |  |  |
 | Habsburg | Brugg | AG | G |  | X |  |  |  |  | X |
 | Häfelfingen | Sissach | BL | G |  |  |  |  | X | X | X |
@@ -496,7 +496,7 @@ Denominazione delle centrali nucleari:
 | Küttigen | Aarau | AG | G |  | X | X |  |  |  | X |
 | La Neuveville | Jura bernois | BE | M |  |  |  |  | X | X |  |
 | La Sonnaz | La Sarine | FR | M |  |  |  | X | X |  |  |
-| Laténa[^13] (soltanto ex comune di La Tène) | Littoral | NE | M |  |  |  |  | X | X |  |
+| Laténa (soltanto ex comune di La Tène) | Littoral | NE | M |  |  |  |  | X | X |  |
 | Lampenberg | Waldenburg | BL | G |  |  |  |  | X | X |  |
 | Langenbruck | Waldenburg | BL | G |  |  |  |  | X | X |  |
 | Langenthal (soltanto ex comune di Untersteckholz) | Oberaargau | BE | G |  |  |  | X | X |  |  |
@@ -676,7 +676,6 @@ Denominazione delle centrali nucleari:
 | Twann-Tüscherz | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
 | Ueberstorf | Sense | FR | M |  |  | X | X |  |  |  |
 | Uerkheim | Zofingen | AG | G |  |  | X | X |  |  |  |
-| Ulmiz | See/du Lac | FR | M |  |  |  | X | X |  |  |
 | Unterentfelden | Aarau | AG | G |  | X | X | X |  |  | X |
 | Unterkulm | Kulm | AG | G |  | X | X | X |  |  |  |
 | Untersiggenthal | Baden | AG | B/L |  |  | X | X |  |  |  |
@@ -684,8 +683,6 @@ Denominazione delle centrali nucleari:
 | Veltheim (AG) | Brugg | AG | B/L |  |  |  | X | X |  |  |
 | Veltheim (AG) | Brugg | AG | G |  | X | X |  |  |  |  |
 | Villigen | Brugg | AG | B/L | X |  |  |  |  |  |  |
-| Villnachern | Brugg | AG | B/L |  |  |  | X | X |  |  |
-| Villnachern | Brugg | AG | G |  | X |  |  |  |  | X |
 | Vinelz | Seeland | BE | M |  |  |  |  | X | X |  |
 | Vordemwald | Zofingen | AG | G |  |  |  | X | X |  |  |
 | Vully-les-Lacs | La Broye-Vully | VD | M |  |  |  | X | X |  |  |
@@ -710,8 +707,8 @@ Denominazione delle centrali nucleari:
 | Wittinsburg | Sissach | BL | G |  |  |  |  |  | X | X |
 | Wittnau | Laufenburg | AG | B/L |  |  |  |  | X | X |  |
 | Wittnau | Laufenburg | AG | G |  | X |  |  |  | X | X |
-| Wohlen bei Bern (in parte)[^14] | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
-| Wohlen bei Bern (in parte)[^15] | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
+| Wohlen bei Bern (in parte)[^16] | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
+| Wohlen bei Bern (in parte)[^17] | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
 | Wohlenschwil | Baden | AG | B/L |  |  | X | X |  |  |  |
 | Wölflinswil | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
 | Wölflinswil | Laufenburg | AG | G |  | X |  |  |  |  | X |
@@ -728,14 +725,14 @@ Denominazione delle centrali nucleari:
 | Zofingen | Zofingen | AG | G |  |  | X | X | X |  |  |
 | Zollikofen | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 | Zunzgen | Sissach | BL | G |  |  |  |  |  | X | X |
-| Zurzach[^16] | Zurzach | AG | B/L |  | X | X | X |  |  |  |
+| Zurzach[^18] | Zurzach | AG | B/L |  | X | X | X |  |  |  |
 | Zuzgen | Rheinfelden | AG | G |  |  |  |  |  | X | X |
 | Zuzwil (BE) | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 
-## 2. Zona di pericolo speciale PSI/ZWILAG (zona 1)[^17]
+## 2. Zona di pericolo speciale PSI/ZWILAG (zona 1)[^19]
 
 - 2.1 La zona di pericolo speciale PSI/ZWILAG comprende i comuni di Döttingen a sud della Surb, di Böttstein esclusi Kleindöttingen e Burlen, l’area di Siggenthal-Station di Untersiggenthal, di Villigen e di Würelingen.
-- 2.2 Le regioni sono rilevate, aggiornate e gestite dall’IFSN conformemente all’ordinanza del 21 maggio 2008[^18] sulla geoinformazione.
+- 2.2 Le regioni sono rilevate, aggiornate e gestite dall’IFSN conformemente all’ordinanza del 21 maggio 2008[^20] sulla geoinformazione.
 
 Allegato 4
 
@@ -743,8 +740,8 @@ Allegato 4
 
 # Comprensori di pianificazione
 
-- 1. Il comprensorio di pianificazione per la distribuzione di compresse allo iodio comprende l’intera Svizzera. La distribuzione, il magazzinaggio, la consegna e il controllo sono retti dagli articoli 3–9 dell’ordinanza del 22 gennaio 2014[^19] sulle compresse allo iodio.
-- 2. L’ordine di assumere compresse allo iodio è retto dalla Strategia dei provvedimenti in funzione delle dosi di cui all’allegato 2 dell’ordinanza dell’11 novembre 2020[^20] sulla protezione della popolazione.
+- 1. Il comprensorio di pianificazione per la distribuzione di compresse allo iodio comprende l’intera Svizzera. La distribuzione, il magazzinaggio, la consegna e il controllo sono retti dagli articoli 3–9 dell’ordinanza del 22 gennaio 2014[^21] sulle compresse allo iodio.
+- 2. L’ordine di assumere compresse allo iodio è retto dalla Strategia dei provvedimenti in funzione delle dosi di cui all’allegato 2 dell’ordinanza dell’11 novembre 2020[^22] sulla protezione della popolazione.
 
 Allegato 5
 
@@ -754,16 +751,16 @@ Allegato 5
 
 I
 
-L’ordinanza del 20 ottobre 2010[^21] sulla protezione d’emergenza è abrogata.
+L’ordinanza del 20 ottobre 2010[^23] sulla protezione d’emergenza è abrogata.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^22]
+...[^24]
 
 [^1]: RS 732.1
-[^2]: [RU 2003 4187 4327, 2005 2881 cifra I cpv. 1 let. c, 2006 2197 all. n. 47, 2009 6617 all. n. 3, 2010 6015 all. n. 4, 2011 5891, 2012 335, 2014 3545 art. 23, 2015 187, 2016 4277 all. n. 7, 2018 5343 all. n. 7. RU 2020 4995 all. cifra I]. Vedi ora la LF del 20 dic. 2019 (RS 520.1).
+[^2]: [RU 2003 4187, 4327; 2005 2881 cifra I cpv. 1 let. c; 2006 2197 all. n. 47; 2009 6617 all. n. 3;, 2010 6015 all. n. 4; 2011 5891; 2012 335; 2014 3545 art. 23; 2015 187; 2016 4277 all. n. 7; 2018 5343 all. n. 7. RU 2020 4995 all. cifra I]. Vedi ora la LF del 20 dic. 2019 (RS 520.1).
 [^3]: RS 510.620
 [^4]: Nuovo testo giusta l’all. 3 cifra II n. 6 dell’O dell’11 nov. 2020 sulla protezione della popolazione, in vigore dal 1° gen. 2021 (RU 2020 5087).
 [^5]: RS 520.12
@@ -772,15 +769,17 @@ Le ordinanze qui appresso sono modificate come segue:
 [^8]: RS 520.17
 [^9]: RS 520.12
 [^10]: Nuovo testo giusta l’all. 3 cifra II n. 6 dell’O dell’11 nov. 2020 sulla protezione della popolazione, in vigore dal 1° gen. 2021 (RU 2020 5087).
-[^11]: L’assegnazione dei Comuni alle zone può essere consultata all’indirizzo www.ensi.ch/it/ > Protezione d’emergenza > Protezione d’emergenza e piani delle zone.
-[^12]: L’ex comune di Schinznach-Bad è assegnato soltanto ai settori 3 e 4.
-[^13]: Fusione dei comuni di Enges, Hauterive, La Tène e Saint-Blaise.
-[^14]: Soltanto Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
-[^15]: Esclusi Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
-[^16]: Gli ex comuni di Kaiserstuhl, Rekingen, Rümikon e Wislikofen sono assegnati soltanto ai settori 1 e 2.
-[^17]: La zona di pericolo speciale PSI/ZWILAG può essere consultata all’indirizzo: www.ensi.ch/it > Protezione d’emergenza > Prevenzione > Zone di protezione in caso d’emergenza.
-[^18]: RS 510.620
-[^19]: RS 814.52
-[^20]: RS 520.12
-[^21]: [RU 2010 5191, 2018 4335]
-[^22]: Le mod. possono essere consultate alla RU 2018 4953.
+[^11]: L’assegnazione dei Comuni alle zone può essere consultata all’indirizzo www.ensi.ch/it > Protezione d’emergenza > Prevenzione > Zone di protezione in caso d`emergenza.
+[^12]: Gli ex comuni di Schinznach-Bad e Villnachern sono assegnati solo ai settori 3 e 4.
+[^13]: Fusione dei comuni di Brugg e Villnachern.
+[^14]: Fusione dei comuni di Gurmels e Ulmiz.
+[^15]: L’ex comune di Ulmiz è assegnato solo ai settori 3 e 4.
+[^16]: Soltanto Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
+[^17]: Esclusi Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
+[^18]: Gli ex comuni di Kaiserstuhl, Rekingen, Rümikon e Wislikofen sono assegnati soltanto ai settori 1 e 2.
+[^19]: La zona di pericolo speciale PSI/ZWILAG può essere consultata all’indirizzo www.ensi.ch/it > Protezione d’emergenza > Prevenzione > Zone di protezione in caso d’emergenza.
+[^20]: RS 510.620
+[^21]: RS 814.52
+[^22]: RS 520.12
+[^23]: [RU 2010 5191, 2018 4335]
+[^24]: Le mod. possono essere consultate alla RU 2018 4953.
