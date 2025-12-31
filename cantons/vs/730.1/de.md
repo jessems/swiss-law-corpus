@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/730.1/versions/3369/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/730.1/versions/3556/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19082"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz
 
 (kEnG)
 
-vom 08.09.2023 (Stand 01.01.2025)
+vom 08.09.2023 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -576,10 +576,10 @@ verordnet:
 
 ###### Art. 52 Förderung von Qualitätsstandards im Gebäudebereich
 
-<sup>1</sup> Um den Bau von Gebäuden zu fördern, die bestimmte Qualitätskriterien erfüllen, insbesondere gemäss den Standards Minergie-P, Minergie-A und GEAK A/A, werden folgende Anreize gewährt:
+<sup>1</sup> Für die Förderung bestimmter Qualitätskriterien im Gebäudebereich, insbesondere solche mit dem Minergie-P- oder Minergie-A-Label oder einem Gebäudeenergieausweis GEAK der Klasse A/A, werden folgende Anreize gewährt: \*
 
-- a) ein Bonus von 10 Prozent auf die im BZR der Gemeinde vorgesehene Ausnützungsziffer, wobei letztere um maximal 0,1 erhöht werden darf. In Zonen ohne Ausnützungsziffer gewähren die Gemeinden andere Fördermassnahmen sinngemäss und im Rahmen des Möglichen;
-- b) die unentgeltliche Nutzung des Grund- und Oberflächenwassers zu thermischen Zwecken.
+- a) \* ein Bonus von 10 Prozent auf die im BZR festgelegte Geschossflächenziffer, wobei die Nutzungsziffer um maximal 0,1 erhöht werden darf. In Zonen ohne Ausnützungsziffer gewähren die Gemeinden andere Fördermassnahmen sinngemäss und im Rahmen des Möglichen;
+- b) \* die unentgeltliche Nutzung des öffentlichen Grund- und Oberflächenwassers zu thermischen Zwecken.
 
 # 7 Vollzug, Strafbestimmungen, Rechtsmittel und Übergangsbestimmungen
 
@@ -644,9 +644,15 @@ CSW RO/AGS 2024-088
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 08.09.2023 | 01.01.2025 | Erlass | Erstfassung | RO/AGS 2024-088 |
+| 13.02.2025 | 01.01.2026 | Art. 52 Abs. 1 | geändert | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 52 Abs. 1, a) | geändert | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 52 Abs. 1, b) | geändert | RO/AGS 2025-118 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 08.09.2023 | 01.01.2025 | Erstfassung | RO/AGS 2024-088 |
+| Art. 52 Abs. 1 | 13.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-118 |
+| Art. 52 Abs. 1, a) | 13.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-118 |
+| Art. 52 Abs. 1, b) | 13.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-118 |
