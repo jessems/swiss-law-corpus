@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "850.11"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/850.11/versions/2798/show_as_json"
+version: "2026-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/850.11/versions/3020/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18387"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfeverordnung \*
 
 (SHV)
 
-vom 15.10.1985 (Stand 01.07.2022)
+vom 15.10.1985 (Stand 01.01.2026)
 
 # 1. Massnahmen
 
@@ -58,11 +58,11 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 ###### § 2b \* Materielle Grundsicherung
 
-<sup>1</sup> Die Höhe der materiellen Grundsicherung (Grundbedarf für den Lebensunterhalt, Wohnungskosten und Kosten für medizinische Grundversorgung) bemisst sich in der Regel nach den SKOS-Richtlinien. Ergänzend und insoweit abweichend davon gilt für Wohnungskosten Abs. 4 und für junge Erwachsene § 2k. \*
+<sup>1</sup> Die Höhe der materiellen Grundsicherung (Grundbedarf für den Lebensunterhalt, Wohnungskosten und Kosten für medizinische Grundversorgung) bemisst sich in der Regel nach den SKOS-Richtlinien in der jeweils geltenden Fassung, wobei Änderungen ab dem 1. Januar des Folgejahres gelten. Für Wohnungskosten gilt ergänzend Abs. 4 und für junge Erwachsene § 2k. \*
 
 <sup>2</sup> Abweichungen sind zu begründen.
 
-<sup>3</sup> Der Anspruch auf Unterstützung entfällt, wenn die eigenen Mittel zur Deckung der materiellen Grundsicherung ausreichen (Austrittsschwelle). Eigenes Vermögen wird voll angerechnet. Bei Personen, die sich durch Erwerbseinkommen von der Sozialhilfe ablösen können, hat die Unterstützungseinheit Anspruch auf Übernahme der Krankenkassenprämie für den Folgemonat. \*
+<sup>3</sup> Der Anspruch auf Unterstützung entfällt, wenn die eigenen Mittel zur Deckung der materiellen Grundsicherung ausreichen (Austrittsschwelle). Bei Unterstützungsbeginn gelten die Vermögensfreibeträge gemäss den SKOS-Richtlinien. Bei Personen, die sich durch Erwerbseinkommen von der Sozialhilfe ablösen können, hat die Unterstützungseinheit Anspruch auf Übernahme der Krankenkassenprämie für den Folgemonat. \*
 
 <sup>4</sup> Sozialhilfebeziehende sind verpflichtet, die Wohnungskosten so tief wie möglich zu halten. Die Gemeinden legen auf ihrem Gemeindegebiet nach Haushaltsgrösse abgestufte maximale ortsübliche Wohnungskosten fest. Ist günstigerer Wohnraum vorhanden, besteht kein Rechtsanspruch auf Geltendmachung der maximalen Wohnungskosten. \*
 
@@ -74,7 +74,7 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 ###### § 2d \* Integrationszulagen für Nichterwerbstätige
 
-<sup>1</sup> Personen, die sich nachweislich besonders um ihre soziale oder berufliche Integration bemühen, kann eine finanzielle Anerkennung von Fr. 30 bis Fr. 300 pro Monat ausgerichtet werden. Jugendliche und junge Erwachsene bis zum vollendeten 30. Altersjahr erhalten die Hälfte der Integrationszulagen gemäss § 2e Abs. 1. \*
+<sup>1</sup> Personen, die sich nachweislich besonders um ihre soziale oder berufliche Integration bemühen, kann eine finanzielle Anerkennung von Fr. 30 bis Fr. 300 pro Monat ausgerichtet werden. Jugendliche und junge Erwachsene bis zum vollendeten 25. Altersjahr erhalten die Hälfte der Integrationszulagen gemäss § 2e Abs. 1. \*
 
 <sup>2</sup> Die Gemeinden regeln die Voraussetzungen und Bedingungen für die Ausrichtung von Integrationszulagen. \*
 
@@ -121,7 +121,7 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 <sup>3</sup> Bei wiederholter Verletzung der Mitwirkungspflicht, des Subsidiaritätsprinzips (zum Beispiel Arbeitsverweigerung) oder bei einer absichtlich herbeigeführter Notlage, um wirtschaftliche Sozialhilfe zu beanspruchen, kann nach schriftlicher Verwarnung die Unterstützung eingestellt und nur noch Nothilfe ausgerichtet werden. \*
 
-<sup>4</sup> Kürzung oder Einstellung der Sozialhilfe werden sofort wirksam. Einem allfälligen Rekurs wird in der Regel die aufschiebende Wirkung entzogen. Der Entzug ist gemäss § 48 Abs. 1 des Gesetzes über die Verwaltungsrechtspflege (VRG)[^1] zu begründen. \*
+<sup>4</sup> … \*
 
 ###### § 2i \* Asylsuchende, Schutzbedürftige und Personen mit einem Entscheid gemäss Asylgesetzgebung
 
@@ -129,9 +129,9 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 ###### § 2k \* Junge Erwachsene
 
-<sup>1</sup> Jungen alleinstehenden Erwachsenen zwischen 18 und 30 Jahren ist zuzumuten, in einer günstigen Unterkunft (Wohngemeinschaft, Zimmer) zu wohnen. \*
+<sup>1</sup> Jungen alleinstehenden Erwachsenen zwischen 18 und 25 Jahren ist zuzumuten, in einer günstigen Unterkunft (Wohngemeinschaft, Zimmer) zu wohnen. \*
 
-<sup>2</sup> Junge Erwachsene erhalten zur Deckung ihres Lebensunterhaltes den auf sie anteilmässig anfallenden Grundbedarf, höchstens jedoch den Pro-Kopfbetrag eines Dreipersonenhaushaltes. In begründeten Einzelfällen kann diese Regelung auch für Personen über 30 Jahren angeordnet werden. \*
+<sup>2</sup> Junge Erwachsene erhalten zur Deckung ihres Lebensunterhaltes den auf sie anteilmässig anfallenden Grundbedarf, höchstens jedoch den Pro-Kopf-Betrag eines Dreipersonenhaushaltes. In begründeten Einzelfällen kann diese Regelung auch für Personen über 25 Jahren angeordnet werden. \*
 
 <sup>3</sup> Diese Regelung gilt nicht für junge Erwachsene, welche infolge unverschuldeten Verlusts ihrer Arbeitsstelle ihre wirtschaftliche Selbständigkeit verloren haben.
 
@@ -141,9 +141,9 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 - 1. Touristen mit Wohnsitz oder Aufenthalt im Ausland
 - 2. Personen mit Kurzaufenthaltsbewilligung
-- 3. Arbeitssuchende nach Art. 2 Abs. 1 Anhang I zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedsstaaten andererseits über die Freizügigkeit (FZA)[^2] und Art. 2 Abs. 1 Anhang K Anlage 1 zum Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen)[^3]
+- 3. Arbeitssuchende nach Art. 2 Abs. 1 Anhang I zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedsstaaten andererseits über die Freizügigkeit (FZA)[^1] und Art. 2 Abs. 1 Anhang K Anlage 1 zum Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen)[^2]
 
-<sup>2</sup> Die Fürsorgebehörde leistet Nothilfe im Sinne von Art. 12 der Bundesverfassung (BV)[^4]. Sofern die Rückreise aus medizinischer Sicht möglich ist, beschränkt sich die Nothilfe auf die Unterstützung bei der Rückkehr in den Wohnsitz- beziehungsweise Aufenthaltsstaat oder den Heimatstaat.
+<sup>2</sup> Die Sozialhilfebehörde leistet Nothilfe im Sinne von Art. 12 der Bundesverfassung (BV)[^3]. Sofern die Rückreise aus medizinischer Sicht möglich ist, beschränkt sich die Nothilfe auf die Unterstützung bei der Rückkehr in den Wohnsitz-, den Aufenthalts- oder den Heimatstaat. \*
 
 <sup>3</sup> Sie meldet Unterstützungsfälle nach Abs. 1 Ziff. 2 und Ziff. 3 der zuständigen Ausländerbehörde.
 
@@ -159,11 +159,11 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 ###### § 5 Subsidiäre Kostengutsprache
 
-<sup>1</sup> Für Personen in unsicheren oder schlechten finanziellen Verhältnissen kann die Fürsorgebehörde eine subsidiäre Kostengutsprache erteilen.
+<sup>1</sup> Für Personen in unsicheren oder schlechten finanziellen Verhältnissen kann die Sozialhilfebehörde eine subsidiäre Kostengutsprache erteilen. \*
 
-<sup>2</sup> Bezahlt der Schuldner die Rechnung nicht innert 30 Tagen, so hat dies der Gläubiger der Fürsorgebehörde umgehend zu melden.
+<sup>2</sup> Bezahlt der Schuldner die Rechnung nicht innert 30 Tagen, so hat dies der Gläubiger der Sozialhilfebehörde umgehend zu melden. \*
 
-<sup>3</sup> Die Fürsorgebehörde ist zur Übernahme der ausstehenden Kosten verpflichtet, sobald der Gläubiger die Zahlungsunfähigkeit des Schuldners glaubhaft gemacht hat. Ist die Meldung über die Säumigkeit des Schuldners verspätet eingegangen, so bezahlt die Fürsorgebehörde lediglich die seither entstandenen Kosten.
+<sup>3</sup> Die Sozialhilfebehörde ist zur Übernahme der ausstehenden Kosten verpflichtet, sobald der Gläubiger die Zahlungsunfähigkeit des Schuldners glaubhaft gemacht hat. Ist die Meldung über die Säumigkeit des Schuldners verspätet eingegangen, so bezahlt die Sozialhilfebehörde lediglich die seither entstandenen Kosten. \*
 
 ###### § 6 Auflagen, Weisungen
 
@@ -171,7 +171,7 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 ###### § 6a \* Kürzung von Leistungen
 
-<sup>1</sup> Die Leistungen sind zu kürzen, wenn jemand durch eigenes Verschulden in der Anspruchsberechtigung für Taggelder gemäss Arbeitslosenversicherungsgesetz[^5] eingestellt worden ist. Der Entscheid einer Arbeitslosenkasse oder der kantonalen Amtsstelle über die Einstellung gilt als Verwarnung gemäss § 25 Abs. 3 des Sozialhilfegesetzes (SHG)[^6]. \*
+<sup>1</sup> Die Leistungen sind zu kürzen, wenn jemand durch eigenes Verschulden in der Anspruchsberechtigung für Taggelder gemäss Arbeitslosenversicherungsgesetz[^4] eingestellt worden ist. Der Entscheid einer Arbeitslosenkasse oder der kantonalen Amtsstelle über die Einstellung gilt als Verwarnung gemäss § 25 Abs. 3 des Sozialhilfegesetzes (SHG)[^5]. \*
 
 ###### § 6b \* Beschäftigungsprogramme
 
@@ -181,7 +181,7 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 ###### § 6c \* Personen, die der Asylgesetzgebung unterstehen
 
-<sup>1</sup> Personen, die der Asylgesetzgebung[^7] unterstehen, haben Anspruch auf die Sicherung ihrer Existenz. Dazu gehören Geld- oder Naturalleistungen, die für ein menschenwürdiges Leben unabdingbar sind.
+<sup>1</sup> Personen, die der Asylgesetzgebung[^6] unterstehen, haben Anspruch auf die Sicherung ihrer Existenz. Dazu gehören Geld- oder Naturalleistungen, die für ein menschenwürdiges Leben unabdingbar sind.
 
 <sup>2</sup> Das Departement bezeichnet Art und Höhe dieser Leistungen.
 
@@ -217,7 +217,7 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 ###### § 19b \* Aktenführung und Einsichtsrecht bei Observationen
 
-<sup>1</sup> Die Fürsorgebehörde führt ein vollständiges, chronologisch geordnetes Aktendossier.
+<sup>1</sup> Die Sozialhilfebehörde führt ein vollständiges, chronologisch geordnetes Aktendossier. \*
 
 <sup>2</sup> Die Akten müssen sicher und durch angemessene bauliche, technische und organisatorische Massnahmen vor unberechtigten Zugriffen, vor unprotokollierten Veränderungen und vor Verlust geschützt werden.
 
@@ -254,13 +254,13 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 ###### § 20 Unterstützungsanzeige nach Bundesrecht
 
-<sup>1</sup> Wird Rückerstattung vom Bund, einem andern Kanton oder Staat verlangt, so ist die Anzeige innert 30 Tagen dem kantonalen Fürsorgeamt einzureichen.
+<sup>1</sup> Wird Rückerstattung vom Bund, einem andern Kanton oder Staat verlangt, so ist die Anzeige innert 30 Tagen dem Sozialamt des Kantons Thurgau einzureichen. \*
 
 ###### § 21 \* Rechtspflege nach Bundesrecht
 
-<sup>1</sup> Gesuche betreffend Einsprache, Abweisung, Beschwerde oder Richtigstellung gemäss dem Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger (ZUG)[^8] sind dem Kantonalen Fürsorgeamt innert 10 Tagen seit Empfang der Anzeige oder der Rechnung einzureichen.
+<sup>1</sup> Gesuche betreffend Einsprache, Abweisung, Beschwerde oder Richtigstellung gemäss dem Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger (ZUG)[^7] sind dem Sozialamt des Kantons Thurgau innert 10 Tagen seit Empfang der Anzeige oder der Rechnung einzureichen. \*
 
-<sup>2</sup> Das Kantonale Fürsorgeamt kann dem Gesetz nicht entsprechende Gesuche unter Fristansetzung zur Verbesserung zurückweisen.
+<sup>2</sup> Das Sozialamt des Kantons Thurgau kann dem Gesetz nicht entsprechende Gesuche unter Fristansetzung zur Verbesserung zurückweisen. \*
 
 ## 2.2. Rückerstattungen von Gemeinden
 
@@ -268,7 +268,7 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 ###### § 24a \* Lastenausgleich \*
 
-<sup>1</sup> Zur Berechnung des Lastenausgleichs gemäss § 20a SHG bestimmt das kantonale Fürsorgeamt den Zeitpunkt für die Meldung der jährlichen, anrechenbaren Ausgaben für anerkannte Flüchtlinge mit Asylgewährung während fünf Jahren nach dem Ende der Kostenerstattung des Bundes mittels Globalpauschalen. \*
+<sup>1</sup> Zur Berechnung des Lastenausgleichs gemäss § 20a SHG bestimmt das Sozialamt des Kantons Thurgau den Zeitpunkt für die Meldung der jährlichen, anrechenbaren Ausgaben für anerkannte Flüchtlinge mit Asylgewährung während fünf Jahren nach dem Ende der Kostenerstattung des Bundes mittels Globalpauschalen. \*
 
 <sup>2</sup> Die Auszahlung erfolgt nach Meldung der notwendigen Angaben durch die jeweilige Gemeinde und nachdem diese auf ihre Richtigkeit überprüft worden sind. Für Aufwendungen, die nicht fristgerecht gemeldet werden, entfällt der Anspruch auf Ausgleich.
 
@@ -276,7 +276,7 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 ###### § 25a \* Richtigstellung
 
-<sup>1</sup> Die Fürsorgebehörde einer beteiligten Gemeinde kann gegenüber einer anderen Gemeinde eine Richtigstellung verlangen, wenn eine Unterstützung offensichtlich unrichtig geregelt oder beurteilt worden ist.
+<sup>1</sup> Die Sozialhilfebehörde einer beteiligten Gemeinde kann gegenüber einer anderen Gemeinde eine Richtigstellung verlangen, wenn eine Unterstützung offensichtlich unrichtig geregelt oder beurteilt worden ist. \*
 
 <sup>2</sup> Der Anspruch auf Richtigstellung besteht nur für Unterstützungen, die in den letzten fünf Jahren vor dem Begehren ausgerichtet worden sind.
 
@@ -284,9 +284,9 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 ###### § 26a \* Rechtspflege
 
-<sup>1</sup> Anerkennt eine Fürsorgebehörde den Anspruch auf Rückerstattung oder die Abrechnung nicht, muss sie innert 20 Tagen bei der fordernden Behörde Einsprache erheben.
+<sup>1</sup> Anerkennt eine Sozialhilfebehörde den Anspruch auf Rückerstattung oder die Abrechnung nicht, muss sie innert 20 Tagen bei der fordernden Behörde Einsprache erheben. \*
 
-<sup>2</sup> Anerkennt die fordernde Fürsorgebehörde die Einsprache nicht, so muss sie diese unter Angaben von Gründen abweisen.
+<sup>2</sup> Anerkennt die fordernde Sozialhilfebehörde die Einsprache nicht, so muss sie diese unter Angaben von Gründen abweisen. \*
 
 ## 2.3. Verwandtenunterstützung, Rückerstattungen Einzelner
 
@@ -296,7 +296,7 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 <sup>2</sup> Für Alimentenvorschüsse darf nur von Alimentenverpflichteten Rückerstattung verlangt werden. Ausgenommen ist der Tatbestand gemäss § 19 Abs. 3 SHG.
 
-<sup>3</sup> Für Fürsorgeleistungen, die vorschussweise für Versicherungsleistungen ausgerichtet worden sind, ist die Zumutbarkeit zur Rückerstattung im Sinne von § 19 Abs. 2 SHG in jedem Fall gegeben. Bevorschusst die Fürsorge Versicherungsleistungen oder vermögensrechtliche Forderungen gegenüber Dritten, so gehen die betreffenden Ansprüche der Sozialhilfebedürftigen im Umfang der geleisteten Zahlungen mit allen Rechten auf die Fürsorge über. Diese kann verlangen, dass ihr diese Leistungen direkt ausbezahlt werden. \*
+<sup>3</sup> Für Sozialhilfeleistungen, die vorschussweise für Versicherungsleistungen ausgerichtet worden sind, ist die Zumutbarkeit zur Rückerstattung im Sinne von § 19 Abs. 2 SHG in jedem Fall gegeben. Bevorschusst die Sozialhilfe Versicherungsleistungen oder vermögensrechtliche Forderungen gegenüber Dritten, so gehen die betreffenden Ansprüche der Sozialhilfebedürftigen im Umfang der geleisteten Zahlungen mit allen Rechten auf die Sozialhilfe über. Diese kann verlangen, dass ihr diese Leistungen direkt ausbezahlt werden. \*
 
 ###### § 28 Verjährung
 
@@ -320,7 +320,7 @@ vom 15.10.1985 (Stand 01.07.2022)
 <sup>1</sup> Als Aufenthaltskosten werden anerkannt:
 
 - 1. die Taxe pro Tag
-- 2. die Aufenthaltskosten gemäss Interkantonaler Vereinbarung für soziale Einrichtungen (IVSE)[^9] beziehungsweise Anhang zu den IVSE-Richtlinien zur Leistungsabgeltung und zur Kostenrechnung
+- 2. die Aufenthaltskosten gemäss Interkantonaler Vereinbarung für soziale Einrichtungen (IVSE)[^8] beziehungsweise Anhang zu den IVSE-Richtlinien zur Leistungsabgeltung und zur Kostenrechnung
 - 3. im Einzelfall angeordnete Therapien
 - 4. vom Heim durchgeführte Lager- und Ferienaktivitäten
 
@@ -335,7 +335,7 @@ vom 15.10.1985 (Stand 01.07.2022)
 <sup>1</sup> Als eigene Mittel und Leistungen Dritter werden insbesondere angerechnet:
 
 - 1. eigenes Einkommen
-- 2. eigenes Vermögen
+- 2. \* eigenes Vermögen über dem Vermögensfreibetrag
 - 3. Unterhaltsbeiträge
 - 4. Unterstützungsbeiträge
 - 5. Versicherungsleistungen
@@ -348,25 +348,25 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 ###### § 28e \* Zuständigkeit
 
-<sup>1</sup> Über die Finanzierung eines Heimaufenthaltes und die Leistung einer Kostengutsprache entscheidet die Fürsorgebehörde.
+<sup>1</sup> Über die Finanzierung eines Heimaufenthaltes und die Leistung einer Kostengutsprache entscheidet die Sozialhilfebehörde. \*
 
 <sup>2</sup> Kostengutsprachen für ausserkantonale Hospitalisationen erteilt der Kantonsarzt. Verfahren und Voraussetzungen richten sich nach den kantonalen Ausführungsbestimmungen zum Bundesgesetz über die Krankenversicherung. \*
 
 ###### § 28f \* Kantonsbeiträge
 
-<sup>1</sup> Macht die Fürsorgebehörde für die Heimplatzierung Kantonsbeiträge geltend, hat sie vor dem Beschluss über die Heimplatzierung oder die Zusprechung einer Kostengutsprache beim kantonalen Fürsorgeamt ein Gesuch zur Genehmigung einzureichen.
+<sup>1</sup> Macht die Sozialhilfebehörde für die Heimplatzierung Kantonsbeiträge geltend, hat sie vor dem Beschluss über die Heimplatzierung oder die Zusprechung einer Kostengutsprache beim Sozialamt des Kantons Thurgau ein Gesuch zur Genehmigung einzureichen. \*
 
-<sup>2</sup> Dem Gesuch sind die erforderlichen Unterlagen wie Fachbericht, Beschreibung der Institution, Tageskosten, voraussichtliche Aufenthaltsdauer und der Beschluss der Fürsorgebehörde über die anrechenbaren Unterhalts- und Unterstützungsbeiträge sowie die eigenen Mittel und Leistungen Dritter beizulegen.
+<sup>2</sup> Dem Gesuch sind die erforderlichen Unterlagen wie Fachbericht, Beschreibung der Institution, Tageskosten, voraussichtliche Aufenthaltsdauer und der Beschluss der Sozialhilfebehörde über die anrechenbaren Unterhalts- und Unterstützungsbeiträge sowie die eigenen Mittel und Leistungen Dritter beizulegen. \*
 
-<sup>3</sup> Können die erforderlichen Unterlagen nicht rechtzeitig beigebracht werden, kann das Kantonale Fürsorgeamt die Kantonsbeiträge provisorisch zusichern.
+<sup>3</sup> Können die erforderlichen Unterlagen nicht rechtzeitig beigebracht werden, kann das Sozialamt des Kantons Thurgau die Kantonsbeiträge provisorisch zusichern. \*
 
 ###### § 28g \* Abrechnung
 
-<sup>1</sup> Die Fürsorgebehörde hat dem Kantonalen Fürsorgeamt für die Kantonsbeiträge quartalsweise Rechnung zu stellen. Die Rechnung muss innert 60 Tagen nach Quartalsende eingereicht werden.
+<sup>1</sup> Die Sozialhilfebehörde hat dem Sozialamt des Kantons Thurgau für die Kantonsbeiträge quartalsweise Rechnung zu stellen. Die Rechnung muss innert 60 Tagen nach Quartalsende eingereicht werden. \*
 
-<sup>2</sup> Die Fürsorgebehörde hat dem Kantonalen Fürsorgeamt wesentliche Änderungen der Beitragsvoraussetzungen unaufgefordert laufend mitzuteilen.
+<sup>2</sup> Die Sozialhilfebehörde hat dem Sozialamt des Kantons Thurgau wesentliche Änderungen der Beitragsvoraussetzungen unaufgefordert laufend mitzuteilen. \*
 
-<sup>3</sup> Das Kantonale Fürsorgeamt hat die Beitragszusicherungen jährlich mindestens einmal zu überprüfen.
+<sup>3</sup> Das Sozialamt des Kantons Thurgau hat die Beitragszusicherungen jährlich mindestens einmal zu überprüfen. \*
 
 ###### § 28h \* Nicht versicherte Ausländer
 
@@ -374,9 +374,9 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 <sup>2</sup> Die Taxen werden im Rahmen des ZUG anerkannt.
 
-<sup>3</sup> Die Fürsorgebehörde hat das Gesuch um Kantonsbeiträge so rasch wie möglich, spätestens aber innert 10 Tagen nach Kenntnis der Kostenpflicht, dem Kantonalen Fürsorgeamt zur Genehmigung einzureichen.
+<sup>3</sup> Die Sozialhilfebehörde hat das Gesuch um Kantonsbeiträge so rasch wie möglich, spätestens aber innert 10 Tagen nach Kenntnis der Kostenpflicht, dem Sozialamt des Kantons Thurgau zur Genehmigung einzureichen. \*
 
-<sup>4</sup> Ist die Kostenpflicht ungewiss, hat die Fürsorgebehörde vorsorglich ein Gesuch zu stellen.
+<sup>4</sup> Ist die Kostenpflicht ungewiss, hat die Sozialhilfebehörde vorsorglich ein Gesuch zu stellen. \*
 
 ###### § 29 Einrichtungen für Hilfsbedürftige, Voraussetzungen
 
@@ -399,7 +399,7 @@ vom 15.10.1985 (Stand 01.07.2022)
 - 1. Die Einrichtung verfügt über eine Betriebsbewilligung des Kantons
 - 2. Angebot und Konzept der Einrichtung entsprechen einem ausgewiesenen qualitativen und quantitativen Bedarf des Kantons und stimmen mit seiner Angebotsplanung überein
 - 3. die Einrichtung erfüllt die Voraussetzungen der Gemeinnützigkeit und bietet Gewähr für die zweckentsprechende und effiziente Verwendung der finanziellen Beiträge
-- 4. die Einrichtung führt eine Kostenrechnung gemäss den Vorgaben des kantonalen Fürsorgeamtes
+- 4. \* die Einrichtung führt eine Kostenrechnung gemäss den Vorgaben des Sozialamtes des Kantons Thurgau
 
 ###### § 29b \* Angebotsplanung
 
@@ -413,7 +413,7 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 <sup>2</sup> Das Departement legt jährlich die Höhe der Leistungsabgeltung gegenüber den einzelnen Einrichtungen fest.
 
-<sup>3</sup> Das Fürsorgeamt überprüft die vereinbarten Leistungen anhand der jährlichen Berichterstattung der Einrichtungen und über periodische Audits vor Ort.
+<sup>3</sup> Das Sozialamt des Kantons Thurgau überprüft die vereinbarten Leistungen anhand der jährlichen Berichterstattung der Einrichtungen und über periodische Audits vor Ort. \*
 
 ###### § 29d \* Leistungsangebote: Wohnen und Tagesstruktur \*
 
@@ -496,7 +496,7 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 <sup>2</sup> Die betreffende Person hat sich im Rahmen ihrer finanziellen Möglichkeiten an den Kosten zu beteiligen.
 
-<sup>3</sup> Das Fürsorgeamt entscheidet im Einzelfall.
+<sup>3</sup> Das Sozialamt des Kantons Thurgau entscheidet im Einzelfall. \*
 
 ###### § 29l \* Mitwirkung, Sanktionen
 
@@ -535,9 +535,9 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 ###### § 33 \* Ausserkantonale Platzierungen
 
-<sup>1</sup> Das Fürsorgeamt kann Aufenthalte in ausserkantonalen Einrichtungen für erwachsene Menschen mit Behinderung bewilligen.
+<sup>1</sup> Das Sozialamt des Kantons Thurgau kann Aufenthalte in ausserkantonalen Einrichtungen für erwachsene Menschen mit Behinderung bewilligen. \*
 
-<sup>2</sup> Beiträge an den Aufenthalt in einer ausserkantonalen Einrichtung richten sich nach den Bestimmungen der IVSE[^10]. Der Kanton leistet Kostenübernahmegarantie, sofern
+<sup>2</sup> Beiträge an den Aufenthalt in einer ausserkantonalen Einrichtung richten sich nach den Bestimmungen der IVSE[^9]. Der Kanton leistet Kostenübernahmegarantie, sofern
 
 - 1. im Kanton kein bedarfsgerechter Platz zur Verfügung steht und
 - 2. individuelle Leistungsansprüche, namentlich von Versicherungen, vollumfänglich ausgeschöpft sind.
@@ -558,17 +558,17 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 ###### § 35b \* Datenschutz
 
-<sup>1</sup> Das Fürsorgeamt kann zur Erfüllung seiner gesetzlichen Aufgaben die notwendigen Personendaten einfordern, bearbeiten und dafür geeignete Informatiksysteme betreiben.
+<sup>1</sup> Das Sozialamt des Kantons Thurgau kann zur Erfüllung seiner gesetzlichen Aufgaben die notwendigen Personendaten einfordern, bearbeiten und dafür geeignete Informatiksysteme betreiben. \*
 
 # 3. Verfahrensbestimmungen
 
 ###### § 36 Aktenführung, Rechnungsführung
 
-<sup>1</sup> Das kantonale Fürsorgeamt erlässt für die Akten- und Rechnungsführung der Gemeinden die erforderlichen Weisungen.
+<sup>1</sup> Das Sozialamt des Kantons Thurgau erlässt für die Akten- und Rechnungsführung der Gemeinden die erforderlichen Weisungen. \*
 
 ###### § 37 Meldepflicht
 
-<sup>1</sup> Bezieht der Hilfsbedürftige Unterstützungen, so hat er der Fürsorgebehörde Veränderungen seiner finanziellen Verhältnisse unverzüglich zu melden.
+<sup>1</sup> Bezieht der Hilfsbedürftige Unterstützungen, so hat er der Sozialhilfebehörde Veränderungen seiner finanziellen Verhältnisse unverzüglich zu melden. \*
 
 ###### § 37a \* Verwarnung
 
@@ -576,7 +576,7 @@ vom 15.10.1985 (Stand 01.07.2022)
 
 ###### § 37b \* Amtshilfe
 
-<sup>1</sup> Fürsorgebehörden sind untereinander und gegenüber den Amtsstellen des Kantons zur Zusammenarbeit und Auskunftserteilung verpflichtet, soweit dies für die Aufgabenerfüllung notwendig ist.
+<sup>1</sup> Sozialhilfebehörden sind untereinander und gegenüber den Amtsstellen des Kantons zur Zusammenarbeit und Auskunftserteilung verpflichtet, soweit dies für die Aufgabenerfüllung notwendig ist. \*
 
 # 4. Übergangs- und Schlussbestimmungen
 
@@ -603,13 +603,16 @@ keine Angabe
 | § 2b | 06.09.2005 | 01.01.2006 | eingefügt | ABl. 36/2005 |
 | § 2b Abs. 1 | 26.01.2016 | 01.04.2016 | geändert | ABl. 4/2016 |
 | § 2b Abs. 1 | 01.11.2016 | 01.01.2017 | geändert | ABl. 44/2016 |
+| § 2b Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 2b Abs. 3 | 26.01.2016 | 01.04.2016 | geändert | ABl. 4/2016 |
+| § 2b Abs. 3 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 2b Abs. 4 | 01.11.2016 | 01.01.2017 | eingefügt | ABl. 44/2016 |
 | § 2c | 06.09.2005 | 01.01.2006 | eingefügt | ABl. 36/2005 |
 | § 2c Abs. 1 | 01.11.2016 | 01.01.2017 | geändert | ABl. 44/2016 |
 | § 2c Abs. 2 | 01.11.2016 | 01.01.2017 | geändert | ABl. 44/2016 |
 | § 2d | 06.09.2005 | 01.01.2006 | eingefügt | ABl. 36/2005 |
 | § 2d Abs. 1 | 26.01.2016 | 01.04.2016 | geändert | ABl. 4/2016 |
+| § 2d Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 2d Abs. 2 | 26.01.2016 | 01.04.2016 | geändert | ABl. 4/2016 |
 | § 2e | 06.09.2005 | 01.01.2006 | eingefügt | ABl. 36/2005 |
 | § 2e Abs. 1 | 26.01.2016 | 01.04.2016 | geändert | ABl. 4/2016 |
@@ -636,15 +639,22 @@ keine Angabe
 | § 2h Abs. 2 | 26.01.2016 | 01.04.2016 | geändert | ABl. 4/2016 |
 | § 2h Abs. 3 | 26.01.2016 | 01.04.2016 | eingefügt | ABl. 4/2016 |
 | § 2h Abs. 4 | 26.01.2016 | 01.04.2016 | eingefügt | ABl. 4/2016 |
+| § 2h Abs. 4 | 25.11.2025 | 01.01.2026 | aufgehoben | ABl. 48/2025 |
 | § 2i | 06.09.2005 | 01.01.2006 | eingefügt | ABl. 36/2005 |
 | § 2i Abs. 1 | 10.12.2013 | 01.01.2014 | geändert | ABl. 50/2013 |
 | § 2k | 02.10.2012 | 01.11.2012 | eingefügt | ABl. 40/2012 |
 | § 2k Abs. 1 | 26.01.2016 | 01.04.2016 | geändert | ABl. 4/2016 |
+| § 2k Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 2k Abs. 2 | 26.01.2016 | 01.04.2016 | geändert | ABl. 4/2016 |
+| § 2k Abs. 2 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 2l | 10.12.2013 | 01.01.2014 | eingefügt | ABl. 50/2013 |
+| § 2l Abs. 2 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 3 Abs. 1 | 28.06.2022 | 01.07.2022 | geändert | ABl. 26/2022 |
 | § 3 Abs. 3 | 02.11.1999 | 01.01.2000 | eingefügt | ABl. 44/1999 |
 | § 4 | 28.06.2022 | 01.07.2022 | aufgehoben | ABl. 26/2022 |
+| § 5 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
+| § 5 Abs. 2 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
+| § 5 Abs. 3 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 6a | 17.12.1996 | 01.01.1997 | eingefügt | ABl. 1/1997 |
 | § 6a Abs. 1 | 01.11.2016 | 01.01.2017 | geändert | ABl. 44/2016 |
 | § 6b | 21.12.2010 | 01.01.2011 | geändert | ABl. 52/2010 |
@@ -670,38 +680,59 @@ keine Angabe
 | Titel 1.2.3. | 28.06.2022 | 01.07.2022 | eingefügt | ABl. 26/2022 |
 | § 19a | 28.06.2022 | 01.07.2022 | eingefügt | ABl. 26/2022 |
 | § 19b | 28.06.2022 | 01.07.2022 | eingefügt | ABl. 26/2022 |
+| § 19b Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 19c | 28.06.2022 | 01.07.2022 | eingefügt | ABl. 26/2022 |
+| § 20 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 21 | 29.08.1995 | 01.10.1995 | geändert | ABl. 35/1995 |
+| § 21 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
+| § 21 Abs. 2 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 22 | 06.09.2011 | 01.01.2012 | aufgehoben | ABl. 36/2011 |
 | § 23 | 06.09.2011 | 01.01.2012 | aufgehoben | ABl. 36/2011 |
 | § 24 | 06.09.2011 | 01.01.2012 | aufgehoben | ABl. 36/2011 |
 | § 24a | 13.11.2007 | 01.01.2008 | geändert | ABl. 46/2007 |
 | § 24a | 28.06.2022 | 01.07.2022 | Titel geändert | ABl. 26/2022 |
 | § 24a Abs. 1 | 28.06.2022 | 01.07.2022 | geändert | ABl. 26/2022 |
+| § 24a Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 25 | 06.09.2011 | 01.01.2012 | aufgehoben | ABl. 36/2011 |
 | § 25a | 10.12.2013 | 01.01.2014 | eingefügt | ABl. 50/2013 |
+| § 25a Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 26 | 06.09.2011 | 01.01.2012 | aufgehoben | ABl. 36/2011 |
 | § 26a | 10.12.2013 | 01.01.2014 | eingefügt | ABl. 50/2013 |
+| § 26a Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
+| § 26a Abs. 2 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 27 Abs. 3 | 12.03.2002 | 01.04.2002 | geändert | ABl. 11/2002 |
+| § 27 Abs. 3 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 28 Abs. 1, 2. | 28.06.2022 | 01.07.2022 | geändert | ABl. 26/2022 |
 | § 28a | 29.08.1995 | 01.10.1995 | eingefügt | ABl. 35/1995 |
 | § 28b | 29.08.1995 | 01.10.1995 | eingefügt | ABl. 35/1995 |
 | § 28b | 06.09.2011 | 01.01.2012 | geändert | ABl. 36/2011 |
 | § 28c | 29.08.1995 | 01.10.1995 | eingefügt | ABl. 35/1995 |
+| § 28c Abs. 1, 2. | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 28d | 29.08.1995 | 01.10.1995 | eingefügt | ABl. 35/1995 |
 | § 28d | 04.12.2012 | 01.01.2013 | geändert | ABl. 49/2012 |
 | § 28e | 29.08.1995 | 01.10.1995 | eingefügt | ABl. 35/1995 |
+| § 28e Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 28e Abs. 2 | 02.11.1999 | 01.01.2000 | eingefügt | ABl. 44/1999 |
 | § 28f | 29.08.1995 | 01.10.1995 | eingefügt | ABl. 35/1995 |
+| § 28f Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
+| § 28f Abs. 2 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
+| § 28f Abs. 3 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 28g | 29.08.1995 | 01.10.1995 | eingefügt | ABl. 35/1995 |
+| § 28g Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
+| § 28g Abs. 2 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
+| § 28g Abs. 3 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 28h | 29.08.1995 | 01.10.1995 | eingefügt | ABl. 35/1995 |
+| § 28h Abs. 3 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
+| § 28h Abs. 4 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 29a | 30.11.2010 | 01.01.2011 | geändert | ABl. 48/2010 |
 | § 29a | 06.09.2011 | 01.01.2012 | geändert | ABl. 36/2011 |
+| § 29a Abs. 2, 4. | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 29b | 13.11.2007 | 01.01.2008 | eingefügt | ABl. 46/2007 |
 | § 29b | 06.09.2011 | 01.01.2012 | geändert | ABl. 36/2011 |
 | § 29b Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
 | § 29c | 13.11.2007 | 01.01.2008 | eingefügt | ABl. 46/2007 |
 | § 29c | 06.09.2011 | 01.01.2012 | geändert | ABl. 36/2011 |
+| § 29c Abs. 3 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 29d | 06.09.2011 | 01.01.2012 | eingefügt | ABl. 36/2011 |
 | § 29d | 10.12.2013 | 01.01.2014 | Titel geändert | ABl. 50/2013 |
 | § 29d | 12.12.2017 | 01.01.2018 | Titel geändert | ABl. 50/2017 |
@@ -741,6 +772,7 @@ keine Angabe
 | § 29i | 06.09.2011 | 01.01.2012 | eingefügt | ABl. 36/2011 |
 | § 29i Abs. 3 | 10.12.2013 | 01.01.2014 | geändert | ABl. 50/2013 |
 | § 29k | 06.09.2011 | 01.01.2012 | eingefügt | ABl. 36/2011 |
+| § 29k Abs. 3 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 29l | 06.09.2011 | 01.01.2012 | eingefügt | ABl. 36/2011 |
 | § 29l Abs. 3 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
 | § 29l Abs. 3, 1. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
@@ -756,13 +788,18 @@ keine Angabe
 | § 29n | 10.12.2013 | 01.01.2014 | eingefügt | ABl. 50/2013 |
 | § 31 | 29.08.1995 | 01.10.1995 | aufgehoben | ABl. 35/1995 |
 | § 33 | 06.09.2011 | 01.01.2012 | geändert | ABl. 36/2011 |
+| § 33 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 34 | 06.09.2011 | 01.01.2012 | geändert | ABl. 36/2011 |
 | § 34 Abs. 2 | 10.12.2013 | 01.01.2014 | geändert | ABl. 50/2013 |
 | § 35a | 06.09.2011 | 01.01.2012 | eingefügt | ABl. 36/2011 |
 | § 35a | 28.06.2022 | 01.07.2022 | aufgehoben | ABl. 26/2022 |
 | § 35b | 06.09.2011 | 01.01.2012 | eingefügt | ABl. 36/2011 |
+| § 35b Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
+| § 36 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
+| § 37 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 37a | 02.11.1999 | 01.01.2000 | eingefügt | ABl. 44/1999 |
 | § 37b | 02.11.1999 | 01.01.2000 | eingefügt | ABl. 44/1999 |
+| § 37b Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | ABl. 48/2025 |
 | § 38 | 28.06.2022 | 01.07.2022 | aufgehoben | ABl. 26/2022 |
 | § 39 | 28.06.2022 | 01.07.2022 | aufgehoben | ABl. 26/2022 |
 | § 40 | 28.06.2022 | 01.07.2022 | aufgehoben | ABl. 26/2022 |
@@ -782,13 +819,12 @@ keine Angabe
 | § 43d | 28.06.2022 | 01.07.2022 | aufgehoben | ABl. 26/2022 |
 | § 43d Abs. 1 | 10.12.2013 | 01.01.2014 | geändert | ABl. 50/2013 |
 
-[^1]: RB 170.1
-[^2]: SR 0.142.112.681
-[^3]: SR 0.632.31
-[^4]: SR 101
-[^5]: SR 837.0
-[^6]: RB 850.1
-[^7]: SR 142.31 ff.
-[^8]: SR 851.1
+[^1]: SR 0.142.112.681
+[^2]: SR 0.632.31
+[^3]: SR 101
+[^4]: SR 837.0
+[^5]: RB 850.1
+[^6]: SR 142.31 ff.
+[^7]: SR 851.1
+[^8]: RB 850.6
 [^9]: RB 850.6
-[^10]: RB 850.6
