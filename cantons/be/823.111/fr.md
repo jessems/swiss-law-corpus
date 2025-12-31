@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "823.111"
 title: "Verordnung zur Reinhaltung der Luft"
 lang: "fr"
-version: "2025-04-01"
-source: "https://www.lexfind.ch/tolv/253490/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257038/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20040"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur la protection de l'air (OCPAir)
-du 22.11.2023 (état au 01.04.2025)
+du 22.11.2023 (état au 01.01.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 7, alinéa 1, lettre d de la loi du 16 novembre 1989 sur la protection
@@ -365,79 +365,135 @@ A1 Annexe 1 à l'article 18, alinéa 1
 Art. A1-1
 Modules de formation
 1
-Les modules de formation correspondent aux dispositions du règlement du 12
-septembre 20129) concernant l’examen professionnel de contrôleuse et contrôleur de combustion.
+Les modules de formation correspondent aux dispositions *
+a * du règlement du 12 septembre 20129) (règlement d'examen 2012) concernant l’examen professionnel de contrôleuse et contrôleur de combustion
+ou
+b * du règlement du 9 décembre 202410) (règlement d'examen 2026) concernant l’examen professionnel de contrôleuse de combustion/contrôleur de
+combustion (orientation bois et orientation huile et gaz).
 2
 
 Personne
 
 Catégorie
 
-Modules de formation
+Modules de formation conformément
+au règlement d’examen 2012 *
 
-Personne responsable des me- Installations de combustion à
-AT1, MT1, MT2, BV1, AB1,
-sures
-l’huile «extra-légère» ou au gaz AB2, LZ1, LZ2 et examen final
-d'une puissance calorifique
-englobant plusieurs modules
-maximale d'un mégawatt
-Personne responsable des me- Installations de combustion alisures
-mentées au bois d’une puissance calorifique maximale de
-70 kilowatt
+Modules de formation conformément
+au règlement d’examen 2026 *
 
-AT1, MT1, MT2, BV1, AB1,
-AB2, LZ1, LZ2, AT3, MT3, AB3
-et examen final englobant plusieurs modules
+Personne responsable Installations de comdes mesures
+bustion à l’huile «extralégère» ou au gaz
+d'une puissance calorifique maximale d'un
+mégawatt
 
-Autre personne effectuant des
-mesures
+AT1, MT1, MT2, BV1, BP1, BP2, BP3, OG1
+AB1, AB2, LZ1, LZ2 et et examen final engloexamen final englobant plusieurs modules
+bant plusieurs modules
 
-Installations de combustion à
-AT1, MT1 et MT2
-l’huile «extra-légère» ou au gaz
-d'une puissance calorifique
-maximale d'un mégawatt
+Personne responsable Installations de comdes mesures
+bustion alimentées au
+bois d’une puissance
+calorifique maximale
+de 70 kilowatt
 
-Autre personne effectuant des
-mesures
+AT1, MT1, MT2, BV1, BP1, BP2, BP3, H1 et
+AB1, AB2, LZ1, LZ2,
+examen final engloAT3, MT3, AB3 et exa- bant plusieurs modules
+men final englobant
+plusieurs modules
 
-Installations de combustion ali- AT3, MT3 et VK1
-mentées au bois d’une puissance calorifique maximale de
-70 kilowatt
+Autre personne effectuant des mesures
 
-Ramoneuses et ramoneurs
-concessionnaires selon l'article
-10, alinéa 2 de la loi du 20 janvier 1994 sur la protection
-contre le feu et sur les sapeurs-pompiers (LPFSP)10)
+Installations de comAT1, MT1 et MT2
+bustion à l’huile «extralégère» ou au gaz
+d'une puissance calorifique maximale d'un
+mégawatt
 
-Installations de combustion ali- VK1
-mentées en combustibles solides qui ne sont pas soumises
-à l'obligation de mesure
+BP1 et OG1
 
-Berne, le 22 novembre 2023
+Autre personne effectuant des mesures
+
+Installations de combustion alimentées au
+bois d’une puissance
+calorifique maximale
+de 70 kilowatt
+
+BP1, H1 et H2
 
 9)
-
-Au nom du Conseil-exécutif,
-le président: Müller
-le chancelier: Auer
-
-https://www.kaminfeger.ch/files/dokumente/downloads/
-po_controlleur_de_combustion_2012_f.pdf
 10)
-RSB 871.11
+
+AT3, MT3 et VK1
+
+https://www.becc.admin.ch/becc/public/bvz/beruf/download/2799
+https://www.becc.admin.ch/becc/public/bvz/beruf/download/15466
 
 9
 
 823.111
 
+Personne
+
+Catégorie
+
+Modules de formation conformément
+au règlement d’examen 2012 *
+
+Modules de formation conformément
+au règlement d’examen 2026 *
+
+Ramoneuses et ramoneurs concessionnaires selon l'article
+10, alinéa 2 de la loi du
+20 janvier 1994 sur la
+protection contre le feu
+et sur les sapeurspompiers (LPFSP)11) *
+
+Installations de combustion alimentées en
+combustibles solides
+qui ne sont pas soumises à l'obligation de
+mesure
+
+VK1
+
+H2
+
+Berne, le 22 novembre 2023
+
+11)
+
+RSB 871.11
+
+Au nom du Conseil-exécutif,
+le président: Müller
+le chancelier: Auer
+
+823.111
+
+10
+
 Tableau des modifications par date de décision
 Décision
 22.11.2023
+05.11.2025
+05.11.2025
+05.11.2025
+05.11.2025
 
 Entrée en vigueur
 01.04.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+05.11.2025
+
+01.01.2026
+
+05.11.2025
+
+01.01.2026
 
 Elément
 
@@ -446,31 +502,113 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. A1-1 al. 1
+Art. A1-1 al. 1, a
+Art. A1-1 al. 1, b
+Art. A1-1 al. 2,
+Tableau, "Modules de formation conformément au règlement d’examen
+2012"
+Art. A1-1 al. 2,
+Tableau, "Modules de formation conformément au règlement d’examen
+2026"
+Art. A1-1 al. 2,
+Tableau, "Ramoneuses et ramoneurs concessionnaires selon
+l'article 10, alinéa
+2 de la loi du 20
+janvier 1994 sur
+la protection
+contre le feu et
+sur les sapeurspompiers (LPFSP)"
 
 première version
+modifié
+introduit
+introduit
+renommé
 
 23-081
+25-094
+25-094
+25-094
+25-094
+
+introduit
+
+25-094
+
+renommé
+
+25-094
+
+11
 
 823.111
-
-10
 
 Tableau des modifications par disposition
 Elément
 
 Décision
 
-Texte législatif
-
-22.11.2023
-
-Entrée en vigueur
-01.04.2025
-
 Modification
 
 Référence ROB
 
+22.11.2023
+05.11.2025
+05.11.2025
+05.11.2025
+05.11.2025
+
+Entrée en vigueur
+01.04.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+Texte législatif
+Art. A1-1 al. 1
+Art. A1-1 al. 1, a
+Art. A1-1 al. 1, b
+Art. A1-1 al. 2,
+Tableau, "Modules de formation conformément au règlement d’examen
+2012"
+Art. A1-1 al. 2,
+Tableau, "Modules de formation conformément au règlement d’examen
+2026"
+Art. A1-1 al. 2,
+Tableau, "Ramoneuses et ramoneurs concessionnaires selon
+l'article 10, alinéa
+2 de la loi du 20
+janvier 1994 sur
+la protection
+contre le feu et
+sur les sapeurspompiers (LPFSP)"
+
 première version
+modifié
+introduit
+introduit
+renommé
 
 23-081
+25-094
+25-094
+25-094
+25-094
+
+05.11.2025
+
+01.01.2026
+
+introduit
+
+25-094
+
+05.11.2025
+
+01.01.2026
+
+renommé
+
+25-094
