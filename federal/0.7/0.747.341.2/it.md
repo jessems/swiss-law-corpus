@@ -4,8 +4,8 @@ sr: "0.747.341.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639"
 title: "Convenzione internazionale del 1978 sugli standard di addestramento, abilitazione e tenuta della guardia per i marittimi, del 7 luglio 1978 (con allegato)"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20250101-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione internazionale del 1978 *<br>*sugli standard di addestramento, abili
 
 Conclusa a Londra il 7 luglio 1978<br>Approvata dall’Assemblea federale il 9 marzo 1987[^1]<br>Ratificata dalla Svizzera con strumento depositato il 15 dicembre 1987<br>Entrata in vigore per la Svizzera il 15 marzo 1988
 
-(Stato 1° gennaio 2025)
+(Stato 1° gennaio 2026)
 
 I Contraenti di questa Convenzione,
 
@@ -418,8 +418,6 @@ Campo d’applicazione il 24 gennaio 2024
 | <sup>a</sup> Dal 3 nov. 1984 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale della Cina. In virtù della dichiarazione cinese del <br>5 giu. 1997 la Conv. è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong. |  |  |  |  |
 | <sup>b</sup> La Conv. non vale per Groenlandia. |  |  |  |  |
 | <sup>c</sup> La Conv. non vale per Tokelau. |  |  |  |  |
-
-- [tab]
 
 [^1]: Art. 1 cpv. 1 lett. b del DF del 9 mar. 1987 (RU 1988 1240).
 [^2]: Dopo il 22 mag. 1982, l’Organizzazione porta il nome d’«Organizzazione Marittima Internazionale».
