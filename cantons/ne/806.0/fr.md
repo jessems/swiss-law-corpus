@@ -3,170 +3,112 @@ jurisdiction: "NE"
 number: "806.0"
 title: "Loi d'application de loi fédérale sur les denrées alimentaires et les objets usuels"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182399/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/806.0.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10131"
-format: "pdf"
+format: "portal-html"
 ---
 
-806.0
-5
-décembre
-2018
+5 décembre 2018
 
-Loi
-d'application de loi fédérale sur les denrées alimentaires
-et les objets usuels (LA-LDAl)
+Loi<br>d'application de loi fédérale sur les denrées alimentaires et les objets usuels (LA-LDAl)
 
-État au
-1er janvier 2020
+[^1]
+
+état au<br>1<sup>er</sup> janvier 2026
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin
-20141), et ses dispositions d’exécution ;
+
+vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014[^2], et ses dispositions d’exécution ;
+
 sur la proposition du Conseil d'État, du 4 juillet 2018,
+
 décrète :
 
-Objet
+###### Article premier Objet
 
-Article premier La présente loi a pour but d'assurer l'application dans le
-canton de la loi fédérale sur les denrées alimentaires et les objets usuels, du
-20 juin 2014, et de ses dispositions d'exécution.
+La présente loi a pour but d'assurer l'application dans le canton de la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014, et de ses dispositions d'exécution.
 
-Organisation
-1. en général
+###### Art. 2 Organisation – 1. en général
 
-Art. 2 1Le département désigné par le Conseil d'État (ci-après : le
-département) veille à l'exécution de la législation en matière de denrées
-alimentaires et d’objets usuels.
-2
+<sup>1</sup> Le département désigné par le Conseil d'État (ci-après : le département) veille à l'exécution de la législation en matière de denrées alimentaires et d’objets usuels.
 
-Le service de la consommation et des affaires vétérinaires (ci-après : le
-service) est chargé des tâches découlant de cette législation.
-3
+<sup>2</sup> Le service de la consommation et des affaires vétérinaires (ci-après : le service) est chargé des tâches découlant de cette législation.
 
-Le Conseil d'État arrête les dispositions d'exécution.
+<sup>3</sup> Le Conseil d'État arrête les dispositions d'exécution.
 
-4
+<sup>4</sup> Il peut conclure des conventions avec d'autres cantons.
 
-Il peut conclure des conventions avec d'autres cantons.
+<sup>5</sup> Le service peut édicter des directives techniques, d’ordre administratif ou d’organisation.
 
-Le service peut édicter des directives techniques, d’ordre administratif ou
-d’organisation.
-5
+###### Art. 3 2. régionalisation
 
-2. régionalisation
+<sup>1</sup> Le Conseil d'État peut confier certaines tâches liées à l'exécution de la législation sur les denrées alimentaires et les objets usuels à d'autres cantons.
 
-Art. 3 1Le Conseil d'État peut confier certaines tâches liées à l'exécution de la
-législation sur les denrées alimentaires et les objets usuels à d'autres cantons.
-2
+<sup>2</sup> Il peut également accepter d'exécuter de telles tâches pour d'autres cantons.
 
-Il peut également accepter d'exécuter de telles tâches pour d'autres cantons.
+###### Art. 4 3. autres organes
 
-3. autres organes
+Des tâches spéciales de contrôle peuvent être confiées à des organismes indépendants de l'administration.
 
-Art. 4 Des tâches spéciales de contrôle peuvent être confiées à des
-organismes indépendants de l'administration.
+###### Art. 5 Personnel chargé de l’exécution – 1. formation
 
-Personnel chargé
-de l’exécution
-1. formation
+<sup>1</sup> Sous réserve du droit fédéral, le service veille à la formation initiale et à la formation continue du personnel responsable de l’exécution de la législation sur les denrées alimentaires et les objets usuels.
 
-Art. 5 1Sous réserve du droit fédéral, le service veille à la formation initiale et
-à la formation continue du personnel responsable de l’exécution de la
-législation sur les denrées alimentaires et les objets usuels.
-2
+<sup>2</sup> Il définit la nature et la durée des cours de formation continue et peut en rendre la fréquentation obligatoire.
 
-Il définit la nature et la durée des cours de formation continue et peut en
-rendre la fréquentation obligatoire.
-2. assermentation
+###### Art. 6 2. assermentation
 
-Art. 6 1Dans l'exercice de leurs fonctions, les personnes chargées de
-l'exécution du contrôle des denrées alimentaires et des objets usuels ont la
-qualité d'agents ou d'agentes de la police judiciaire.
-FO 2018 No 50
-1) RS 817.0
+<sup>1</sup> Dans l'exercice de leurs fonctions, les personnes chargées de l'exécution du contrôle des denrées alimentaires et des objets usuels ont la qualité d'agents ou d'agentes de la police judiciaire.
 
-1
+<sup>2</sup> Elles sont assermentées par le chef ou la cheffe du département.
 
-806.0
-2
+###### Art. 7 3. secret de fonction
 
-Elles sont assermentées par le chef ou la cheffe du département.
+Les personnes exerçant une activité relevant de l’exécution de la législation sur les denrées alimentaires et les objets usuels sont tenues au secret de fonction.
 
-3. secret de
-fonction
+###### Art. 8 Analyses pour des tiers
 
-Art. 7 Les personnes exerçant une activité relevant de l’exécution de la
-législation sur les denrées alimentaires et les objets usuels sont tenues au
-secret de fonction.
+Le service peut effectuer des analyses à la demande de tiers ou de collectivités publiques.
 
-Analyses pour des
-tiers
+###### Art. 9 Émoluments
 
-Art. 8 Le service peut effectuer des analyses à la demande de tiers ou
-de collectivités publiques.
+Le Conseil d'État fixe le montant des émoluments.
 
-Émoluments
+###### Art. 10[^3] Ordonnances pénales
 
-Art. 9 Le Conseil d'État fixe le montant des émoluments.
+<sup>1</sup> Le service poursuit et sanctionne les contraventions aux législations cantonale et fédérale par voie d'ordonnance pénale, conformément au code de procédure pénale.
 
-Ordonnances
-pénales
+<sup>2</sup> L'opposition à l'ordonnance pénale doit être adressée au service, qui la traite conformément au code de procédure pénale.
 
-Art. 102) 1Le service poursuit et sanctionne les contraventions aux législations
-cantonale et fédérale par voie d'ordonnance pénale, conformément au code de
-procédure pénale.
-2
+<sup>3</sup> Dans les cas de peu de gravité, le service peut renoncer à la poursuite pénale.
 
-L'opposition à l'ordonnance pénale doit être adressée au service, qui la traite
-conformément au code de procédure pénale.
-3
+###### Art. 11 Procédure administrative
 
-Dans les cas de peu de gravité, le service peut renoncer à la poursuite
-pénale.
-Procédure
-administrative
+<sup>1</sup> En cas d'opposition, l'opposant supporte les frais de la procédure de réexamen si son résultat lui est défavorable.
 
-Art. 11 1En cas d'opposition, l'opposant supporte les frais de la procédure de
-réexamen si son résultat lui est défavorable.
-2
+<sup>2</sup> Les décisions du service rendues sur opposition ainsi que les décisions du service qui ne peuvent pas faire l'objet d'une opposition peuvent faire l'objet d'un recours au département puis au Tribunal cantonal conformément à la loi sur la procédure administrative (LPA), du 18 mars 2025[^4].
 
-Les décisions du service rendues sur opposition ainsi que les décisions du
-service qui ne peuvent pas faire l'objet d'une opposition peuvent faire l'objet
-d'un recours au département puis au Tribunal cantonal conformément à la loi
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 19793).
-Abrogation
+###### Art. 12 Abrogation
 
-Art. 12 La loi d'application de la loi fédérale sur les denrées alimentaires et les
-objets usuels (LA-LDAI), du 28 juin 19954), est abrogée.
+La loi d'application de la loi fédérale sur les denrées alimentaires et les objets usuels (LA-LDAI), du 28 juin 1995[^5], est abrogée.
 
-Référendum
+###### Art. 13 Référendum
 
-Art. 13 La présente loi est soumise au référendum facultatif.
+La présente loi est soumise au référendum facultatif.
 
-Promulgation et
-entrée en vigueur
+###### Art. 14 Promulgation et entrée en vigueur
 
-Art. 14
+<sup>1</sup> Le Conseil d'État fixe la date d'entrée en vigueur de la présente loi.
 
-1
-
-Le Conseil d'État fixe la date d'entrée en vigueur de la présente loi.
-
-2
-
-Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+<sup>2</sup> Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d'État le 8 janvier 2019.
-L’entrée en vigueur est fixée avec effet au 1er mars 2019.
 
-2)
-3)
-4)
+L’entrée en vigueur est fixée avec effet au 1<sup>er</sup> mars 2019.
 
-2
-
-Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
-RSN 152.130
-FO 1995 N° 51
+[^1]: FO 2018 No 50
+[^2]: RS 817.0
+[^3]: Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1<sup>er</sup> janvier 2020
+[^4]: RSN 152.130
+[^5]: FO 1995 N° 51
