@@ -4,8 +4,8 @@ sr: "412.101.221.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/763"
 title: "Ordonnance du SEFRI du 28 septembre 2010 sur la formation professionnelle initiale de carreleuse/carreleur avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/763/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2010-763-20240401-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/763/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-763-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de carreleuse/carreleur avec certificat fédéral de capacité (CFC)[^1]*
 
-du 28 septembre 2010 (État le 1<sup>er</sup> avril 2024)
+du 28 septembre 2010 (État le 1<sup>er</sup> janvier 2026)
 
 | 51103 | Carreleuse CFC/Carreleur CFC Plattenlegerin EFZ/Plattenleger EFZ Piastrellista AFC |
 |---|---|
@@ -144,7 +144,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -222,7 +222,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 21 à 24 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 1 heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^11] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -322,8 +322,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 26 février 1999 concernant l’apprentissage et l’examen de fin d’apprentissage de carreleur[^11];
-- b. le programme d’enseignement professionnel du 26 février 1999 pour les carreleurs[^12].
+- a. le règlement du 26 février 1999 concernant l’apprentissage et l’examen de fin d’apprentissage de carreleur[^13];
+- b. le programme d’enseignement professionnel du 26 février 1999 pour les carreleurs[^14].
 
 <sup>2</sup> L’approbation du règlement du 5 juillet 1990 sur l’organisation de cours d’introduction destinés aux apprentis carreleurs est révoquée.
 
@@ -347,7 +347,9 @@ Sont abrogés:
 [^6]: Nouvelle teneur selon le ch. I 104 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Nouvelle teneur selon le ch. II 104 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^9]: RS 412.101.241
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
 [^10]: RS 412.101.241
-[^11]: FF 1999 2774
-[^12]: FF 1999 2774
+[^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^12]: RS 412.101.241
+[^13]: FF 1999 2774
+[^14]: FF 1999 2774
