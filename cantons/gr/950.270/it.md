@@ -1,525 +1,551 @@
 ---
 jurisdiction: "GR"
 number: "950.270"
-title: "Ausführungsbestimmungen zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
+title: "Verordnung über die Förderung von Wohnraum"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214547/it"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263473/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7706"
 format: "pdf"
 ---
 
 950.270
 
-Disposizioni di attuazione della legge sulla costruzione di
-abitazioni a scopo sociale e sul miglioramento delle
-condizioni d'abitazione nella regione di montagna
-del 2 dicembre 1985 (stato 1 gennaio 2022)
+Ordinanza concernente la promozione degli alloggi
+(OPrA)
+del 16 dicembre 2025 (stato 1 gennaio 2026)
 
-emanate dal Governo il 2 dicembre 1985
-in base all'art. 35 dell'ordinanza d'esecuzione del Gran Consiglio del 5 ottobre 1984 1)
-della legge sulla costruzione di abitazioni a scopo sociale e sul miglioramento delle
-condizioni d'abitazione nella regione di montagna
+emanata dal Governo il 16 dicembre 2025
+visto l'art. 45 cpv. 1 della Costituzione cantonale1)
 
-1. Generalità
-Art. 1 *
-Ufficio cantonale competente
-1
-L'ufficio cantonale competente è l'Ufficio per l'agricoltura e la geoinformazione
+1. Disposizioni generali
+Art. 1
+
+Competenze
+
+Il Dipartimento competente è il Dipartimento dell'economia pubblica
+e socialità (Dipartimento).
+2
+Il servizio competente è l'Ufficio per l'agricoltura e la geoinformazione
 (Ufficio).
+3
+L'Ufficio è competente per la concessione di mutui e contributi nei limiti della propria competenza finanziaria, per la sospensione
+dell'ammortamento e per la proroga della durata dei mutui nonché per
+il rigetto di domande.
+1
+
 Art. 2
-Comprova dell'esigenza
-1
-Il comune deve comprovare l'esigenza di abitazioni economiche.
-Art. 3
-Polizia edilizia
-1
-Le norme della polizia edilizia devono essere rispettate.
+
+Delega di compiti
+
+L'esecuzione della promozione della costruzione di abitazioni di utilità
+pubblica viene in parte delegata alle due organizzazioni mantello per la
+costruzione di abitazioni di utilità pubblica2).
 2
-Restano riservate le presenti disposizioni di attuazione, ove esse contengano richieste più severe.
-Art. 4
-Modifiche
+La competenza delle due organizzazioni mantello viene determinata in
+base all'affiliazione del committente di abitazioni che presenta la domanda.
 1
-Le modifiche di progetti nonché le trasformazioni e gli ampliamenti successivi presuppongono il consenso dell'Ufficio. *
-2
-Il consenso viene dato, se gli oneri e le condizioni vengono rispettati.
 
-1)
-
-CSC 950.260
-
+CSC 110.100
+Si tratta da un lato dell'associazione «cooperative d'abitazione svizzera – federazione dei committenti di immobili d'utilità pubblica» e d'altro lato della
+cooperativa «WOHNEN SCHWEIZ – Verband der Baugenossenschaften»
 * Tabelle con le modifiche in fondo all'atto normativo
+1)
+2)
 
 1
 
 950.270
-Art. 5
-Sottrazione alla destinazione
-1
-Sussiste una sottrazione alla destinazione, se:
+L'entità dei compiti delegati e il finanziamento vengono stabiliti in un
+mandato di prestazioni tra il Dipartimento e la corrispondente organizzazione mantello.
+4
+Le competenze decisionali non vengono delegate. Le organizzazioni
+mantello formulano raccomandazioni a destinazione delle autorità
+competenti.
+3
+
+Art. 3
+
+Concetti e definizioni
+
+Si applicano i seguenti concetti:
 a)
-i locali vengono usati del tutto o in parte per scopi diversi da quelli di abitazione;
+regione di montagna e collinare: le zone di montagna I–IV e la zona collinare conformemente al diritto federale3);
 b)
-un'abitazione viene usata quale residenza secondaria o di vacanza;
+costi d'investimento: costi del terreno e di costruzione oppure
+costi d'acquisto;
 c)
-vengono superati i limiti determinanti di reddito o di sostanza;
+costi del terreno: i costi e le spese accessorie per l'acquisto del
+terreno, le spese per liquidazioni, per lavori di pianificazione e per
+il finanziamento prima dell'inizio dei lavori, nonché i costi dell'urbanizzazione generale, inclusi i contributi di urbanizzazione versati a
+comuni e corporazioni;
 d)
-gli affitti stabiliti vengono superati.
-Art. 6
-Sospensione
-1
-In casi di rigore di cui il debitore non ha colpa, su domanda motivata l'ammortamento di mutui può essere sospeso dal Dipartimento dell'economia pubblica e socialità. *
+costi di costruzione: i costi per lavori preparatori, edifici, lavori di
+sistemazione esterna e di urbanizzazione nonché le spese per i
+costi accessori di costruzione;
+e)
+costi d'acquisto: il prezzo d'acquisto più le spese notarili, le spese
+del registro fondiario e le imposte sul trapasso di proprietà.
 2
-Il periodo di ammortamento può essere prorogato al massimo di 20 anni.
-Art. 6a *
-Limite di reddito e di sostanza
-1
-I limiti di reddito e di sostanza conformemente all'articolo 12 dell'ordinanza d'esecuzione della legge sulla costruzione di abitazioni a scopo sociale e sul miglioramento delle condizioni d'abitazione nella regione di montagna valgono anche per i
-progetti volti al miglioramento delle condizioni d'abitazione nella regione di montagna.
-Art. 7 *
-Adeguamento del limite di reddito e di sostanza
-1
-L'adeguamento del limite di reddito e di sostanza conformemente agli articoli 8 e
-12 dell'ordinanza d'esecuzione della legge sulla costruzione di abitazioni a scopo sociale e sul miglioramento delle condizioni d'abitazione nella regione di montagna
-avviene di volta in volta sulla scorta dell'adeguamento di queste quote a livello federale in caso di variazione del 10 per cento dell'indice nazionale dei prezzi al consumo.
-Art. 8
-Contributi di terzi
-1
-Eccezionalmente terzi possono assumersi i contributi del comune fissati nell'articolo 22 dell'ordinanza d'esecuzione della legge sulla costruzione di abitazioni a scopo
-sociale e sul miglioramento delle condizioni d'abitazione nella regione di montagna.
-
-2. Requisiti edilizi minimi e costi di costruzione consentiti
-Art. 9
-Requisiti edilizi, superficie abitabile netta, superfici dei locali
-1
-I requisiti edilizi, le superfici abitabili nette minime nonché le superfici minime dei
-locali si conformano alle norme del diritto federale.
-
-2
-
-950.270
-2
-
-L'«Appendice tecnica» pubblicata periodicamente dall'Ufficio federale per l'abitazione è vincolante.
+I costi di rinnovo corrispondono per analogia ai costi di costruzione.
 3
-I requisiti, la superficie abitabile netta e le superfici dei locali per progetti volti al
-miglioramento delle condizioni d'abitazione nella regione montana sono fissati
-nell'appendice. *
-Art. 10
-Limite dei costi
-1
-I limiti dei costi di costruzione consentiti qui di seguito elencati non possono essere
-superati: *
-Numero dei locali
-
-Superficie abitabile netta Costi di costruzione
-
-4 locali
-
-89 m²
-
-fr. 360 000.–
-
-5 locali
-
-100 m²
-
-fr. 435 000.–
-
-6 locali
-
-107 m²
-
-fr. 480 000.–
-
-2
-
-I costi di costruzione massimi di cui al capoverso 1 aumentano del 10 per cento per
-le abitazioni in condominio e del 35 per cento per le case unifamiliari.
-3
-Per ogni mezza unità di locale i limiti dei costi di cui al capoverso 1 aumentano di
-10 000 franchi.
-4
-I limiti dei costi per progetti volti al miglioramento delle condizioni d'abitazione
-nella regione montana sono fissati nell'appendice. *
-5
-In situazioni particolari il Governo può nel caso singolo aumentare fino al 10 per
-cento questi limiti dei costi. *
-Art. 11
-Mezzi locali *
-1
-Sono considerati mezzi locali:
+Per il miglioramento delle condizioni d'abitazione nella regione di
+montagna vale inoltre quanto segue:
 a)
-le cucine-tinello con una superficie netta di almeno 11 m²;
+in caso di acquisto combinato a un rinnovo vengono considerati
+quali costi d'investimento sia i costi d'acquisto sia quelli di rinnovo;
 b)
-i soggiorni vestibolo o le zone pranzo con finestre che danno verso l'esterno e
-una superficie di disimpegno di almeno 6 m²;
+in caso di acquisto combinato a una demolizione con ricostruzione vengono considerati quali costi d'investimento soltanto i costi
+della ricostruzione;
 c)
-i locali situati fuori dall'accesso all'abitazione con più di 6 e meno di 10 m² di
-superficie netta.
-Art. 12
-Deroghe
+i costi vengono determinati sulla base delle corrispondenti voci
+previste dal codice dei costi di costruzione del Centro svizzero di
+studio per la razionalizzazione della costruzione (CRB).
 1
-Per i rinnovi di abitazioni possono essere consentite deroghe ai requisiti edilizi minimi ai sensi dell'articolo 9.
-Art. 13 *
-Eccedenza dei costi
+
+3)
+
+2
+
+Ordinanza concernente il catasto della produzione agricola e la delimitazione
+di zone (ordinanza sulle zone agricole; RS 912.1)
+
+950.270
+2. Promozione della costruzione di abitazioni di utilità
+pubblica
+Art. 4
+
+Ammortamento dei mutui
+
+Il termine per l'inizio dell'ammortamento viene stabilito caso per caso.
+In casi di rigore di cui il debitore non ha colpa, su domanda motivata
+l'ammortamento dei mutui può essere sospeso.
+3
+In caso di sospensione, la durata dei mutui può essere prolungata di
+dieci anni al massimo.
 1
-L'Ufficio può consentire eccezionalmente il superamento dei limiti dei costi per:
-a)
-condizioni edilizie difficili;
-b)
-abitazioni per anziani e invalidi.
+2
+
+Art. 5
+
+Domande
+
+La domanda di promozione da parte del Cantone deve essere inoltrata all'organizzazione mantello competente. Essa è considerata presentata se per edifici abitativi situati nel Cantone viene presentata una domanda per la promozione da parte della Confederazione.
+1
+
+3. Miglioramento delle condizioni d'abitazione nella
+regione di montagna
+Art. 6
+
+Presupposti
+
+Il reddito e la sostanza imponibili devono essere per tre anni consecutivi inferiori ai limiti di reddito e di sostanza stabiliti.
+1
+
+Art. 7
+
+Capacità economica
+
+La capacità economica è esaurita se viene esercitata un'attività lucrativa in misura adeguata ed esigibile e se vengono sfruttate le possibilità
+di reddito esistenti.
+1
+
+Art. 8
+
+Finanziamento e sostenibilità
+
+Gli oneri finanziari, esclusi gli interessi del capitale proprio, devono essere adeguatamente proporzionati al reddito e alla sostanza delle persone e delle famiglie che ricevono contributi per il loro edificio abitativo.
+2
+Il finanziamento e la sostenibilità dell'investimento vengono valutati in
+base ai costi d'investimento e devono essere dimostrati mediante un
+preventivo pluriennale.
+1
+
 3
 
 950.270
-Art. 14 *
+Art. 9
 
-…
+Adeguamento dei limiti di reddito e di sostanza
 
-3. Genere dei costi
-Art. 15
-Costi dell'impianto
-1
-I costi sussidiabili si compongono dei costi del fondo e di quelli di costruzione.
-Art. 16
-Costi del fondo, interessi del diritto di superficie
-1
-I costi del fondo corrispondono alla posizione 0 del Codice dei costi di costruzione
-del Centro svizzero di studio per la razionalizzazione dell'edilizia (CCC).
+I limiti di reddito e di sostanza vengono adeguati in caso di variazione
+dell'indice nazionale dei prezzi al consumo (IPC) del 10 per cento. Il primo momento determinante è giugno 2025.
 2
-I costi del fondo oppure l'interesse del diritto di superficie capitalizzato al tasso
-d'interesse della la ipoteca di regola non può superare il 25 per cento dei costi
-dell'impianto.
-Art. 17
-Costi di costruzione
+I limiti conformemente all'articolo 7 capoverso 1 della legge4) ammontano a 60 000 rispettivamente a 170 000 franchi, quelli conformemente
+all'articolo 7 capoverso 2 della legge a 3000 rispettivamente a 20 000
+franchi5).
 1
-I costi di costruzione si compongono dei lavori preliminari (CCC posizione 1),
-dell'edificio (CCC posizione 2), dei lavori esterni (CCC posizione 4) e dei costi se condari (CCC posizione 5).
 
-4. Procedura
-Art. 18 *
-Domande
-1
-Le domande devono essere presentate all'Ufficio.
+Art. 10
+
+Requisiti di base
+
+I contributi vengono versati solo per edifici abitativi adeguati e realizzati secondo principi economici e secondo lo stato della tecnica edilizia.
 2
-Se non trova applicazione il diritto cantonale, la procedura si conforma alle norme
-del diritto federale.
+I contributi vengono versati solo per investimenti importanti. I lavori di
+manutenzione e riparazione di rilevanza secondaria non danno diritto a
+contributi. Non vengono concessi contributi inferiori a 15 000 franchi.
 3
-L'Ufficio può emanare delle istruzioni e pubblicare dei promemoria. Questi sono
-subordinati all'approvazione del Dipartimento dell'economia pubblica e socialità.
-
-5. Entrata in vigore
-Art. 19
-Entrata in vigore
+Le modifiche di progetto nonché le trasformazioni e gli ampliamenti
+successivi richiedono il previo consenso dell'Ufficio.
 1
-Le presenti disposizioni di attuazione entrano in vigore il 1° gennaio 1986.
+
+Art. 11
+
+Requisiti edilizi
+
+I requisiti posti alle dimensioni dell'edificio abitativo e al programma
+minimo degli spazi sono stabiliti nell'allegato. In caso di rinnovi e acquisti di edifici abitativi esistenti, sono eccezionalmente possibili deroghe.
+2
+Devono essere soddisfatti i requisiti posti all'edificazione adatta ai disabili. In caso di rinnovi e acquisti di edifici abitativi esistenti nonché in
+caso di costi supplementari sproporzionati dovuti a questi requisiti, sono eccezionalmente possibili deroghe.
+1
+
+Art. 12
+
+Limiti dei costi
+
+I limiti per i costi d'investimento senza costi del terreno sono stabiliti
+nell'allegato. Essi aumentano o diminuiscono in base all'ultimo stato
+dell'indice svizzero dei prezzi delle costruzioni nell'edilizia nella regione
+Svizzera orientale nell'anno precedente.
+2
+Per ogni unità abitativa viene preso in considerazione al massimo un
+posteggio.
+1
+
+4)
+5)
 
 4
+
+CSC 950.250
+In base allo stato dell'IPC a giugno 2025: 107,8 punti (base dicembre 2020 =
+100 punti)
+
+950.270
+In singoli casi, in presenza di condizioni particolari i limiti dei costi possono essere aumentati fino al 10 per cento, specialmente in caso di
+condizioni edilizie difficili, di oneri pianificatori particolari, di edifici abitativi per persone anziane o di edificazione adatta ai disabili.
+3
+
+Art. 13
+
+Trapasso di proprietà e locazione
+
+I trapassi di proprietà sono ammessi solo con l'approvazione dell'Ufficio. Tale approvazione viene rilasciata se la persona che rileva l'oggetto
+soddisfa i presupposti e rispetta gli oneri e le condizioni stabiliti. Se
+vengono realizzati utili immobiliari, i contributi vanno rimborsati nel limite di questi utili, dopo deduzione delle imposte sugli utili.
+2
+Una locazione integrale o parziale è ammissibile solamente con
+l'approvazione dell'Ufficio. Tale approvazione viene rilasciata se i conduttori soddisfano i presupposti e la pigione è adeguata.
+1
+
+Art. 14
+
+Superamento sostanziale e permanente
+
+Un superamento sostanziale e presumibilmente permanente dei limiti
+di reddito o di sostanza sussiste se tale superamento ammonta almeno
+al 30 per cento e si verifica per tre anni consecutivi.
+1
+
+Art. 15
+
+Rimborso dei contributi
+
+In caso di destinazione ad altro scopo, mancata approvazione in caso
+di trapasso di proprietà e locazione o in presenza di altri motivi di rimborso, i contributi devono essere rimborsati pro rata.
+1
+
+Art. 16
+
+Domande
+
+Le domande di contributi promozionali vanno presentate all'Ufficio
+secondo le direttive di quest'ultimo.
+1
+
+Art. 17
+
+Dichiarazione di accettazione
+
+Entro 30 giorni dalla comunicazione della decisione in merito alla
+garanzia di contributo, occorre dichiarare dinanzi all'Ufficio che gli oneri
+e le condizioni associati alla garanzia di contributo vengono accettati.
+In caso di mancata accettazione entro il termine fissato, la decisione
+relativa alla garanzia di contributo viene meno.
+1
+
+Art. 18
+1
+
+Istruzioni
+
+Con l'approvazione del Dipartimento, l'Ufficio può emanare istruzioni.
+5
+
+950.270
+4. Ulteriori disposizioni
+Art. 19
+
+Disposizione transitoria
+
+Se la decisione di promozione di prima istanza è giunta prima
+dell'entrata in vigore della legge6) e della presente ordinanza, rimane
+applicabile il diritto previgente.
+1
+
+A1 Allegato 1: Dimensioni dell'edificio abitativo,
+programma minimo degli spazi e limiti dei costi (art. 11 e
+art. 12
+Art. A1-1
+
+Dimensioni dell'edificio abitativo e programma minimo
+degli spazi conformemente all'art. 11
+
+Tenendo anche conto dell'ordinanza concernente l'area abitabile netta e la relativa ripar-tizione in vani come pure la dotazione della cucina e
+dei servizi igienici (RS 843.142.3), vengono stabilite le seguenti superfici
+minime (numero di locali senza cucina, bagno e WC):
+1
+
+Locali
+
+Super- Spazi
+Came- Cucina Bagno, WC
+ficie
+comuni re da
+WC
+seabitaletto e
+parato
+bile
+locali
+netta
+di laminima
+voro
+
+Superfici rimanenti
+
+2
+
+50 m²
+
+18 m²
+
+14 m²
+
+5 m²
+
+4 m²
+
+-
+
+9 m²
+
+3
+
+65 m²
+
+20 m²
+
+26 m²
+
+5.5 m²
+
+4.5 m²
+
+-
+
+9 m²
+
+4
+
+85 m²
+
+22 m²
+
+38 m²
+
+6 m²
+
+5.5 m²
+
+1.5 m²
+
+12 m²
+
+5
+
+105 m² 24 m²
+
+50 m²
+
+6.5 m²
+
+6 m²
+
+1.5 m²
+
+17 m²
+
+6
+
+125 m² 26 m²
+
+62 m²
+
+7 m²
+
+6.5 m²
+
+1.5 m²
+
+22 m²
+
+6)
+
+6
+
+CSC 950.250
+
+950.270
+Art. A1-2
+
+Limiti dei costi conformemente all'art. 12
+
+I limiti per i costi d'investimento senza costi del terreno secondo l'indice svizzero dei prezzi delle costruzioni nell'edilizia, regione Svizzera
+orientale, stato ottobre 2024 = 115.7 punti (base ottobre 2020 =
+100 punti), ammontano a (numero di locali senza cucina, bagno e WC):
+1
+
+Locali
+
+Abitazione
+
+Casa unifamiliare
+
+2
+
+fr. 337'600.00
+
+-
+
+2.5
+
+fr. 375'300.00
+
+-
+
+3
+
+fr. 414'000.00
+
+fr. 548'000.00
+
+3.5
+
+fr. 458'300.00
+
+fr. 588'900.00
+
+4
+
+fr. 503'700.00
+
+fr. 631'000.00
+
+4.5
+
+fr. 544'600.00
+
+fr. 688'600.00
+
+5
+
+fr. 585'600.00
+
+fr. 745'000.00
+
+5.5
+
+fr. 627'700.00
+
+fr. 783'800.00
+
+6
+
+fr. 668'600.00
+
+fr. 822'500.00
+
+6.5
+
+fr. 710'700.00
+
+fr. 853'500.00
+
+7
+
+-
+
+fr. 885'600.00
+
+7.5
+
+-
+
+fr. 917'700.00
+
+Posteggios:
+a)
+Garage o posteggio in autorimessa:
+b)
+Posteggio coperto:
+c)
+Posteggio scoperto:
+2
+
+fr. 34'300.00
+fr. 21'000.00
+fr. 8'800.00
+
+7
 
 950.270
 
 Tabella modifiche - Secondo decisione
 Decisione
-02.12.1985
-24.10.2006
-24.10.2006
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-01.03.2022
+16.12.2025
+
+8
 
 Entrata in vigore
-01.01.1986
-01.01.2007
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2022
+01.01.2026
 
 Elemento
 atto normativo
-Art. 4 cpv. 1
-Art. 6 cpv. 1
-Art. 1
-Art. 6a
-Art. 7
-Art. 9 cpv. 3
-Art. 10 cpv. 1
-Art. 10 cpv. 4
-Art. 10 cpv. 5
-Art. 11
-Art. 13
-Art. 14
-Art. 18
-Allegato 1
 
 Cambiamento
 prima versione
-modifica
-modifica
-revisione totale
-introduzione
-revisione totale
-modifica
-modifica
-modifica
-modifica
-modifica titolo
-revisione totale
-abrogazione
-revisione totale
-contenuto modificato
 
 Rimando AGS
-2007, 4307
-2007, 4307
-2022-013
-
-5
+2025-076
 
 950.270
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
-Art. 1
-Art. 4 cpv. 1
-Art. 6 cpv. 1
-Art. 6a
-Art. 7
-Art. 9 cpv. 3
-Art. 10 cpv. 1
-Art. 10 cpv. 4
-Art. 10 cpv. 5
-Art. 11
-Art. 13
-Art. 14
-Art. 18
-Allegato 1
-
-6
 
 Decisione
-02.12.1985
-27.11.2007
-24.10.2006
-24.10.2006
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-01.03.2022
+16.12.2025
 
 Entrata in vigore
-01.01.1986
-01.01.2008
-01.01.2007
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2022
+01.01.2026
 
 Cambiamento
 prima versione
-revisione totale
-modifica
-modifica
-introduzione
-revisione totale
-modifica
-modifica
-modifica
-modifica
-modifica titolo
-revisione totale
-abrogazione
-revisione totale
-contenuto modificato
 
 Rimando AGS
-2007, 4307
-2007, 4307
-2022-013
-
-950.270-A1
-
-Appendice 1: art. 9 cpv. 3 e art. 10 cpv. 4
-(Stato 1° gennaio 2022)
-
-Sulla base dell'appendice tecnica del febbraio 1998 per gli appartamenti in proprietà
-e le case unifamiliari dell'Ufficio federale delle abitazioni (UFAB), vengono emanati
-i seguenti requisiti edilizi per progetti volti al miglioramento delle condizioni d'abitazione nella regione montana:
-
-1. Dimensioni dei locali e programma minimo degli spazi
-Spazi
-Numero di
-Superficie
-locali senza
-abitabile netta comuni
-2
-cucina, bagno minima in m m2
-e WC
-
-2
-3
-4
-5
-6
-
-50
-65
-85
-105
-125
-
-18
-20
-22
-24
-26
-
-Camere da Cucina in Bagno, WC
-in letto
-e m2
-WC in separato
-locali
-di
-in m2
-m2
-lavoro
-in
-m2
-
-14
-26
-38
-50
-62
-
-5
-5,5
-6
-6,5
-7
-
-4
-4,5
-5,5
-6
-6,5
-
-1,5
-1,5
-1,5
-
-Superfici
-rimanenti in
-m2
+2025-076
 
 9
-9
-12
-17
-22
-
-2. Garage
-Per ogni appartamento in proprietà o casa unifamiliare viene considerato solo un
-garage o un posteggio in un'autorimessa.
-
-3. Edificazione adatta ai disabili
-Devono essere soddisfatti i requisiti dell'edificazione adatta ai disabili. La larghezza
-della porta deve essere di almeno 80 cm, quella del corridoio di almeno 1,2 m e le
-scale devono avere una larghezza di almeno 1,0 m.
-Per appartamenti e case unifamiliari già esistenti, in caso di rinnovamenti o nel caso
-in cui le misure da adottare provocano costi aggiuntivi sproporzionati, in casi eccezionali sono possibili delle divergenze.
-
-1
-
-950.270-A1
-4. Limiti dei costi
-I seguenti costi di costruzione consentiti per progetti volti al miglioramento delle
-condizioni d'abitazione nella regione montana non possono essere superati (art. 10
-cpv. 4). Essi corrispondono a un indice dei prezzi delle costruzioni pari a 130,1 punti
-(stato ottobre 2021, regione Svizzera orientale, base ottobre 1998 = 100 punti).
-Casa a schiera e casa uniNumero di locali senza cuProprietà per piani
-cina,
-familiare fr.
-fr.
-bagno e WC
-2
-305 000.–
-2,5
-339 000.–
-3
-374 000.–
-495 000.–
-3,5
-414 000.–
-532 000.–
-4
-455 000.–
-570 000.–
-4,5
-492 000.–
-622 000.–
-5
-529 000.–
-673 000.–
-5,5
-567 000.–
-708 000.–
-6
-604 000.–
-743 000.–
-6,5
-642 000.–
-771 000.–
-7
-800 000.–
-7,5
-829 000.–
-Per garage, posteggi in un'autorimessa o posteggi, di regola vengono concessi i seguenti supplementi:
-per garage o posteggio in un'autorimessa
-fr. 31 000.–
-per posteggio coperto
-fr. 19 000.–
-per posteggio scoperto
-fr. 8000.–
-I costi di costruzione consentiti aumentano o diminuiscono in base all'indice dei
-prezzi delle costruzioni, regione Svizzera orientale, sempre in conformità allo stato a
-ottobre dell'anno precedente.
-La finanziabilità e la sopportabilità vengono valutate sulla base dei costi d'impianto.
-I limiti dei costi possono essere superiori o inferiori a seconda delle differenze regionali (ubicazione, tipo di costruzione).
-
-2
