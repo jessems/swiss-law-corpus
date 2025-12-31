@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/741"
 title: "Verordnung vom 23. November 2016 zum Hochschulförderungs- und -koordinationsgesetz (V-HFKG)"
 short: "V-HFKG"
 lang: "de"
-version: "2025-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20250901/de/xml/fedlex-data-admin-ch-eli-cc-2016-741-20250901-de-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2016-741-20260101-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>zum Hochschulförderungs- und -koordinationsgesetz
 
 (V-HFKG)
 
-vom 23. November 2016 (Stand am 1. September 2025)
+vom 23. November 2016 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
