@@ -4,8 +4,8 @@ sr: "0.916.051.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/874"
 title: "Accordo del 28 settembre 2020 tra la Svizzera e il Liechtenstein relativo al disciplinamento della partecipazione del Liechtenstein alle misure di sostegno del mercato e dei prezzi della politica agricola svizzera (con all.)"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/874/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2020-874-20250101-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/874/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2020-874-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>tra la Svizzera e il Liechtenstein relativo al disciplinamento della 
 
 Concluso il 28 settembre 2020<br>Entrato retroattivamente in vigore il 1° gennaio 2020
 
-(Stato 1° gennaio 2025)
+(Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero <br>e <br>il Governo del Principato del Liechtenstein,
 
@@ -72,7 +72,7 @@ Per lo svolgimento delle misure dal profilo amministrativo (procedura), in parti
 
 <sup>1</sup> Riguardo alla partecipazione del Liechtenstein alle misure di cui all’allegato 1, la legge federale sull’agricoltura[^2] è applicabile nei limiti fissati nell’appendice.
 
-<sup>2</sup> L’articolo 166 capoverso 2 della legge federale sull’agricoltura non è applicabile, sempre che le autorità liechtensteinensi adottino proprie misure equivalenti. L’Ufficio dell’ambiente liechtensteinense adotta misure amministrative in virtù dell’articolo 169 della suddetta legge, sempre che il Liechtenstein non abbia proprie prescrizioni equivalenti.
+<sup>2</sup> L’articolo 166 capoverso 2 della legge federale sull’agricoltura non è applicabile, sempre che le autorità liechtensteinensi adottino proprie misure equivalenti. L’Ufficio dell’ambiente[^3] liechtensteinense adotta misure amministrative in virtù dell’articolo 169 della suddetta legge, sempre che il Liechtenstein non abbia proprie prescrizioni equivalenti.
 
 ###### Art. 7 Proprie misure del Liechtenstein
 
@@ -172,7 +172,7 @@ Il presente Accordo può essere denunciato in qualsiasi momento da ciascuna dell
 
 <sup>1</sup> Il presente Accordo entra retroattivamente in vigore il 1° gennaio 2020, con riserva della conclusione dei procedimenti di diritto interno del Liechtenstein necessari alla sua entrata in vigore. Il Principato del Liechtenstein notifica per via diplomatica alla Confederazione svizzera la conclusione dei procedimenti.
 
-<sup>2</sup> Con la sua entrata in vigore, il presente Accordo sostituisce l’Accordo sotto forma di uno scambio di note del 31 gennaio 2003[^3] tra la Confederazione Svizzera, da una parte, e il Principato del Liechtenstein, dall’altra, relativo al disciplinamento della partecipazione del Liechtenstein alle misure di sostegno del mercato e dei prezzi della politica agricola svizzera.
+<sup>2</sup> Con la sua entrata in vigore, il presente Accordo sostituisce l’Accordo sotto forma di uno scambio di note del 31 gennaio 2003[^4] tra la Confederazione Svizzera, da una parte, e il Principato del Liechtenstein, dall’altra, relativo al disciplinamento della partecipazione del Liechtenstein alle misure di sostegno del mercato e dei prezzi della politica agricola svizzera.
 
 Fatto a Berna, il 28 settembre 2020, in due esemplari originali in lingua tedesca.
 
@@ -181,7 +181,7 @@ Fatto a Berna, il 28 settembre 2020, in due esemplari originali in lingua tedesc
 
 Appendice
 
-# Atti normativi federali che costituiscono la base giuridica per includere i produttori, i trasformatori e i commercianti liechtensteinensi nelle misure della politica agricola svizzera. [^4]
+# Atti normativi federali che costituiscono la base giuridica per includere i produttori, i trasformatori e i commercianti liechtensteinensi nelle misure della politica agricola svizzera[^5]
 
 Allegato 1
 
@@ -263,7 +263,7 @@ Le misure elencate nella tabella seguente sono attuate e finanziate integralment
 
 | Voce di bilancio liechtensteinense | Misura |
 |---|---|
-| Supplementi vincolati a un prodotto[^5] |  |
+| Supplementi vincolati a un prodotto[^6] |  |
 | Supplemento per il latte commerciale |  |
 | 805.366.00.01 | Supplemento per il latte commerciale |
 | Supplemento per i cereali |  |
@@ -281,7 +281,7 @@ L’Ufficio dell’ambiente liechtensteinense acquisisce i documenti e i dati ne
 
 # 2. Presentazione di domande dei richiedenti liechtensteinensi
 
-Le domande dei richiedenti liechtensteinensi per il versamento dei supplementi per il latte trasformato in formaggio e per il latte senza insilati devono essere presentate al servizio d’amministrazione conformemente agli articoli 3 e 4*a* OSL[^6].
+Le domande dei richiedenti liechtensteinensi per il versamento dei supplementi per il latte trasformato in formaggio e per il latte senza insilati devono essere presentate al servizio d’amministrazione conformemente agli articoli 3 e 4*a* OSL[^7].
 
 Le domande dei richiedenti liechtensteinensi per il versamento del supplemento per il latte commerciale devono essere presentate all’Ufficio dell’ambiente liechtensteinense.
 
@@ -293,12 +293,13 @@ Il pagamento di eventuali contributi ai richiedenti liechtensteinensi può esser
 
 - – l’Ufficio federale dell’agricoltura effettua il pagamento dei supplementi per il latte trasformato in formaggio e per il latte senza insilati (art. 5 OSL);
 - – l’Ufficio dell’ambiente liechtensteinense effettua il pagamento del supplemento per il latte commerciale (analogamente all’art. 5 OSL);
-- – l’Ufficio dell’ambiente liechtensteinense effettua il pagamento del supplemento per i cereali (analogamente all’art. 11 OCSC[^7] ) entro i termini di cui all’articolo 26 dell’ordinanza liechtensteinense sull’integrazione al reddito agricolo.
+- – l’Ufficio dell’ambiente liechtensteinense effettua il pagamento del supplemento per i cereali (analogamente all’art. 11 OCSC[^8] ) entro i termini di cui all’articolo 26 dell’ordinanza liechtensteinense sull’integrazione al reddito agricolo.
 
 [^1]: RS 0.631.112.514
 [^2]: LF del 29 apr. 1998 sull’agricoltura (Legge sull’agricoltura, LAgr – RS 910.1).
-[^3]: [RU 2004 905 903, 2011 6541, 2019 1041]
-[^4]: L’appendice non è pubblicata nella RU. Può essere consultata sul sito Internet www.gesetze.li: LR‑Nr 0631.112.3.
-[^5]: Dal 2021; nel 2020 i supplementi per il latte commerciale e per i cereali sono contabilizzati sul conto 805.367.00 «Indennità mercato agricolo comune con la Svizzera».
-[^6]: O del 25 giu. 2008 sul sostegno del prezzo del latte (RS 916.350.2).
-[^7]: O del 23 ottobre 2013 sui contributi per singole colture (RS 910.17).
+[^3]: Dal 1° agosto 2026: Ufficio per le foreste, la natura e l’agricoltura.
+[^4]: [RU 2004 905 903, 2011 6541, 2019 1041]
+[^5]: L’appendice non è pubblicata nella RU. Può essere consultata sul sito Internet www.gesetze.li : LGBl-Nr 2025.575 .
+[^6]: Dal 2021; nel 2020 i supplementi per il latte commerciale e per i cereali sono contabilizzati sul conto 805.367.00 «Indennità mercato agricolo comune con la Svizzera».
+[^7]: O del 25 giu. 2008 sul sostegno del prezzo del latte (RS 916.350.2).
+[^8]: O del 23 ottobre 2013 sui contributi per singole colture (RS 910.17).
