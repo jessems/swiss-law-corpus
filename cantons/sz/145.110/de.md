@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.110"
 title: "Personal- und Besoldungsgesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/255142/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263552/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17115"
 format: "pdf"
 ---
@@ -20,10 +20,9 @@ I. Allgemeine Bestimmungen
 
 Geltungsbereich
 
-1 Dieses Gesetz regelt das Arbeitsverhältnis der Mitarbeiter des Kantons in Ver-
-
-waltung, Anstalten und Gerichten. Vorbehalten bleiben abweichende Bestimmungen der Spezialgesetzgebung für einzelne Gruppen von Mitarbeitern.
+1 Dieses Gesetz regelt das Arbeitsverhältnis der Mitarbeiter des Kantons in Verwaltung, Anstalten und Gerichten. Vorbehalten bleiben abweichende Bestimmungen der Spezialgesetzgebung für einzelne Gruppen von Mitarbeitern.
 2 Die Schwyzer Kantonalbank ist mit ihren Mitarbeitern diesem Gesetz nicht unterstellt.
+
 § 23
 
 Mitarbeiter
@@ -50,7 +49,7 @@ Besetzung offener Stellen
 
 Anstellungsbehörde kann in begründeten Fällen auf die öffentliche Ausschreibung verzichten.
 
-SRSZ 1.2.2025
+SRSZ 1.2026
 
 1
 
@@ -171,7 +170,7 @@ Eignung für die Stelle voraus.
 2 Die Gesetzgebung und die Anstellungsbehörde können weitere Voraussetzungen
 
 für die Anstellung verlangen, die in die Ausschreibung aufzunehmen sind.
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 3
 
@@ -288,7 +287,7 @@ im Fall unverschuldeter ganzer oder teilweiser Arbeitsunfähigkeit wegen
 Krankheit oder Unfall, ausser bei einem laufenden Kündigungsverfahren aufgrund von § 21a Abs. 2 Bst. b bis d;
 d) während der Schwangerschaft einer Mitarbeiterin und in den 16 Wochen nach
 der Niederkunft;
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 5
 
@@ -315,7 +314,9 @@ Vorzeitige Pensionierung
 1 Die Mitarbeiter können sich nach Vollendung des 59. Altersjahres unter Ein-
 
 haltung der Kündigungsfrist vorzeitig pensionieren lassen.
-2 Die Anstellungsbehörde kann einen Mitarbeiter nach Vollendung des 63. Altersjahres und im gegenseitigen Einvernehmen in den vorzeitigen Ruhestand versetzen.
+2 Die Anstellungsbehörde kann einen Mitarbeiter nach Vollendung des 63. Alters-
+
+jahres und im gegenseitigen Einvernehmen in den vorzeitigen Ruhestand versetzen.
 § 21e 32
 
 AHV-Ersatzrente
@@ -336,13 +337,13 @@ kann keine AHV-Ersatzrente gewährt werden.
 Folgen einer unzulässigen Kündigung oder Auflösung
 
 1 Eine Kündigung, die während einer Sperrfrist nach § 21b ausgesprochen wird,
-
 ist nichtig und entfaltet keine Rechtswirkung.
 2 Ist eine Kündigung missbräuchlich nach den Bestimmungen des Obligationenrechts, ist eine Kündigung ohne sachlich zureichenden Grund nach § 21a Abs. 2
 oder in Missachtung der Verfahrensvorschriften nach § 21 ausgesprochen worden
 oder ist eine fristlose Entlassung nach § 21c ohne wichtigen Grund erfolgt, entstehen finanzielle Ansprüche nach § 21g, sofern der betroffene Mitarbeiter nicht
 wiedereingestellt wird. Hingegen kann in diesen Fällen kein Anspruch auf die
 Fortführung des Arbeitsverhältnisses abgeleitet werden.
+
 6
 
 145.110
@@ -387,7 +388,7 @@ des Obligationenrechts und setzt einen sachlich zureichenden Grund gemäss
 g) Ist eine Nichtwiederwahl in Missachtung der Anhörungsfrist gemäss Bst. e
 erfolgt, hat die auf Amtsdauer gewählte Person Anspruch auf eine anteilsmässige Abfindung in der Höhe der geltenden Kündigungsfrist gemäss § 20.
 
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 7
 
@@ -405,6 +406,7 @@ c) Auszubildende
 
 gen getroffen werden.
 2 Für Lernende wird ein Lehrvertrag nach Obligationenrecht abgeschlossen.
+
 III. Rechte und Pflichten der Beamten und Angestellten 40
 § 22
 
@@ -430,7 +432,9 @@ Urlaub
 1 Besoldeter oder unbesoldeter Urlaub kann gewährt werden, sofern der ordentli-
 
 che Dienstbetrieb sichergestellt ist.
-2 In den Vollzugserlassen wird insbesondere der besoldete Kurzurlaub für persönliche Anlässe, der Mutterschaftsurlaub, der Urlaub bei Geburt oder Adoption eines
+2 In den Vollzugserlassen wird insbesondere der besoldete Kurzurlaub für persön-
+
+liche Anlässe, der Mutterschaftsurlaub, der Urlaub bei Geburt oder Adoption eines
 Kindes, der Betreuungsurlaub sowie der besoldete Urlaub im öffentlichen Interesse geregelt.
 3 Die Anstellungsbehörde ist zuständig, unbesoldeten Urlaub zu gewähren.
 § 25 43
@@ -441,6 +445,7 @@ Verbandsfreiheit und Streikrecht
 
 sonalorganisationen gründen und ihnen angehören.
 2 Zur Gewährleistung der öffentlichen Ruhe und Sicherheit sowie des Eigentums,
+
 des Schutzes der Gesundheit, der Versorgung mit lebensnotwendigen Gütern oder
 der Erbringung wichtiger öffentlicher Dienstleistungen kann der Regierungsrat das
 Streikrecht für bestimmte Gruppen von Mitarbeitern beschränken oder aufheben.
@@ -466,6 +471,7 @@ Rechtsschutz
 
 richtliches Verfahren angehoben wird, können um Rechtsschutz ersuchen.
 2 Der Regierungsrat entscheidet über Gewährung, Art und Umfang des Schutzes.
+
 § 28
 
 Personaldaten
@@ -504,7 +510,7 @@ ressen des Kantons zu wahren und seine Aufgaben rechtmässig, loyal, wirtschaftl
 3 Der Mitarbeiter untersteht im Rahmen der Gesetzgebung dem dienstlichen und
 fachlichen Weisungsrecht seiner Vorgesetzten.
 
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 9
 
@@ -517,8 +523,10 @@ Verweis
 
 sprechen.
 2 Sie klärt den Sachverhalt ab und gewährt dem Mitarbeitenden das rechtliche
+
 Gehör.
 3 Erfolgt die Anhörung des Mitarbeiters oder der Verweis mündlich, ist dies zu
+
 protokollieren.
 § 31
 
@@ -634,7 +642,7 @@ Lohnsystem
 1 Das Lohnsystem umfasst 20 Lohnbänder.
 2 Die Lohnminima und -maxima richten sich nach der Lohntabelle im Anhang.
 
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 11
 
@@ -642,7 +650,7 @@ SRSZ 1.2.2025
 3 Die
 
 Lohnansätze entsprechen dem Landesindex der Konsumentenpreise von
-167.7 Punkten (Basisindex Dezember 1982 = 100).
+167.9 Punkten (Basisindex Dezember 1982 = 100).
 § 43 57
 
 § 44 58
@@ -654,6 +662,7 @@ a) Einreihung
 
 bändern fest. Der Einreihungsplan ist in die Vollzugserlasse aufzunehmen.
 2 Er regelt die Grundlagen der Funktionsbewertung sowie die Zuständigkeiten für
+
 die Einreihung der einzelnen Stellen in die Lohnbänder.
 § 45 59
 
@@ -663,6 +672,7 @@ b) Festlegung des Jahreslohns
 
 halb des der Funktion zugeordneten Lohnbandes.
 2 Er berücksichtigt dabei:
+
 a) die beruflichen und ausserberuflichen Kenntnisse und Erfahrungen;
 b) die Vorbildung;
 c) das Lebensalter;
@@ -739,7 +749,7 @@ geschenk von 3% der Jahresbesoldung ausgerichtet. Nach je fünf weiteren Dienstj
 einer Fünfjahresperiode nach Abs. 1 zufolge Erreichens der Altersgrenze, Arbeitsunfähigkeit oder Aufhebung der Stelle, so wird ihm das nächstfällige Dienstaltersgeschenk anteilmässig ausgerichtet.
 3 Wenn es der Dienstbetrieb zulässt, kann der Mitarbeiter das Dienstaltersgeschenk ganz oder teilweise in Form eines bezahlten Urlaubes beziehen.
 
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 13
 
@@ -751,7 +761,7 @@ Arbeitsmarktzulage
 1 Zur Gewinnung oder Erhaltung eines besonders qualifizierten Mitarbeiters kön-
 
 nen der Regierungsrat und die Gerichte ausnahmsweise eine Arbeitsmarktzulage
-bis zu 20% des Jahreslohnes zusprechen.
+bis zu 20 % des Jahreslohnes zusprechen.
 2 Sie überprüfen periodisch, ob die Arbeitsmarktzulage weiterhin ausgerichtet,
 gekürzt oder gestrichen wird.
 § 52a 69
@@ -762,7 +772,7 @@ Funktionszulage
 
 zusätzliche Funktion oder erheblich erweiterte Aufgaben, können ihm der
 Regierungsrat und die Gerichte für die Dauer der Mehrbelastung eine Funktionszulage gewähren.
-2 Die Funktionszulage beträgt höchstens 20% des Jahreslohnes. Sie bemisst sich
+2 Die Funktionszulage beträgt höchstens 20 % des Jahreslohnes. Sie bemisst sich
 nach der Art, dem Umfang und den Anforderungen der übernommenen Funktion
 oder Aufgaben.
 3 Dauert die Übernahme der zusätzlichen Funktion oder erheblich erweiterten
@@ -858,7 +868,7 @@ Naturalleistungen
 Der Regierungsrat regelt die Anrechnung von Naturalleistungen an den Lohn.
 § 61a 78
 
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 15
 
@@ -894,10 +904,9 @@ Anpassung der Arbeitsverhältnisse
 öffentlich-rechtlichen Arbeitsverhältnisse der Mitarbeiter werden auf den
 1. Januar 1992 dem neuen Recht angepasst.
 2 Privatrechtliche Arbeitsverträge werden auf den 1. Januar 1992 nach den Vorschriften des neuen Rechts in öffentlich-rechtliche Verträge umgestaltet.
-3 Die bis Ende der Amtsperiode 1996–2000 gewählten Beamten gelten ab 1. Juli
-2000 als unbefristet angestellt, ohne dass ein schriftlicher Vertrag abgeschlossen
-werden muss. Vorbehalten bleibt die Auflösung des Dienstverhältnisses vor oder
-auf diesen Zeitpunkt nach bisherigem Recht.
+3 Die bis Ende der Amtsperiode 1996-2000 gewählten Beamten gelten ab
+1. Juli 2000 als unbefristet angestellt, ohne dass ein schriftlicher Vertrag abgeschlossen werden muss. Vorbehalten bleibt die Auflösung des Dienstverhältnisses
+vor oder auf diesen Zeitpunkt nach bisherigem Recht.
 § 65 82
 
 Übergangsbestimmungen zur Änderung vom 25. Mai 2022
@@ -945,6 +954,7 @@ Die Verordnung über die wirkungsorientierte Verwaltungsführung (WOV) vom
 § 3 Abs. 2
 diesem Zweck enthält die Verordnung besondere Instrumente, Zuständigkeiten und Verfahren, die von den allgemeinen Vorschriften über die Organisation
 und den Finanzhaushalt abweichen.
+
 2 Zu
 
 §§ 19 bis 22
@@ -956,18 +966,21 @@ Referendum, Publikation, Inkrafttreten
 1 Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantons-
 
 verfassung.
-2 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+2 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsamm-
+
+lung aufgenommen.
 3 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+
 des Inkrafttretens. 89
 § 68 90
 
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 17
 
 145.110
 Anhang: Lohntabelle 91
-Lohntabelle (Index 167.7)
+Lohntabelle (Index 167.9)
 Lohnband
 
 Minimum
@@ -976,123 +989,123 @@ Maximum
 
 01
 
-52 081
+52 143
 
-75 517
+75 607
 
 02
 
-54 721
+54 786
 
-82 082
+82 180
 
 03
 
-57 534
+57 602
 
-89 177
+89 284
 
 04
 
-60 531
+60 604
 
-95 640
+95 754
 
 05
 
-63 727
+63 803
 
-100 689
+100 810
 
 06
 
-67 137
+67 217
 
-106 076
+106 202
 
 07
 
-70 776
+70 861
 
-111 826
+111 959
 
 08
 
-74 661
+74 750
 
-117 965
+118 106
 
 09
 
-78 813
+78 907
 
-124 524
+124 672
 
 10
 
-83 249
+83 349
 
-131 534
+131 691
 
 11
 
-87 994
+88 099
 
-139 032
+139 197
 
 12
 
-93 072
+93 183
 
-147 054
+147 229
 
 13
 
-98 508
+98 625
 
-155 642
+155 828
 
 14
 
-104 329
+104 454
 
-164 840
+165 037
 
 15
 
-110 569
+110 700
 
-174 698
+174 906
 
 16
 
-117 257
+117 397
 
-185 267
+185 488
 
 17
 
-124 434
+124 582
 
-196 605
+196 840
 
 18
 
-132 136
+132 293
 
-208 775
+209 024
 
 19
 
-140 725
+140 893
 
-222 345
+222 611
 
 20
 
-150 576
+150 755
 
-237 910
+238 194
 
 ﻿1 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 
@@ -1103,12 +1116,13 @@ vom 9. Dezember 1997 (GS 19-267), vom 13. Mai 1998 (GS 19-306), vom 14. Dezember
 2003 (GS 20-470), vom 19. Mai 2004 (Pensionskassenverordnung, GS 20-567), vom 14. Dezember 2004 (GS 20-623), vom 6. Dezember 2005 (GS 21-47), vom 12. Dezember 2006 (GS 21102), vom 25. April 2007 (GS 21-125), vom 11. Dezember 2007 (GS 21-157), vom 10. Dezember
 2008 (GS 22-48), vom 14. Dezember 2010 (GS 22-132), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (Pensionskassengesetz, GS 247a), vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10a), vom 25. Mai 2022
 (GS 26-79), vom 25. Mai 2022 (MaG, GS 26-80c), vom 6. Dezember 2022 (GS 26-93), vom
-5. Dezember 2023 (GS 27-25) und vom 3. Dezember 2024 (GS 27-51).
-﻿2 Abs. 1 in der Fassung vom 22. März 2000; Abs. 2 in der Fassung vom 25. Mai 2022.
-﻿3 Abs. 1 in der Fassung vom 22. März 2000; Überschrift in der Fassung vom 25. Mai 2022.
+5. Dezember 2023 (GS 27-25), vom 3. Dezember 2024 (GS 27-51) und vom 2. Dezember 2025
+(GS 27-84).
 18
 
 145.110
+﻿2 Abs. 1 in der Fassung vom 22. März 2000; Abs. 2 in der Fassung vom 25. Mai 2022.
+﻿3 Abs. 1 in der Fassung vom 22. März 2000; Überschrift in der Fassung vom 25. Mai 2022.
 ﻿4 Aufgehoben am 25. Mai 2022.
 ﻿5 Abs. 2 aufgehoben am 25. Mai 2022.
 ﻿6 Abs. 1 und 2 in der Fassung vom, Abs. 3 aufgehoben am 25. Mai 2022.
@@ -1165,13 +1179,12 @@ aufgehoben am 25. Mai 2022.
 ﻿4 8 Fassung vom 22. März 2000 (Begriff «Wahlbehörde» durch «Anstellungsbehörde» ersetzt).
 ﻿49 Fassung vom 22. März 2000.
 ﻿50 Überschrift in der Fassung vom und Abs. 2 neu eingefügt am 25. Mai 2022, Abs. 2 in der Fassung des gleichentags erlassenen MaG (GS 26-80c).
-﻿51 Aufgehoben am 22. März 2000.
-
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 19
 
 145.110
+﻿51 Aufgehoben am 22. März 2000.
 ﻿52 Abs. 1 in der Fassung vom 22. März 2000 (Begriff «Wahlbehörde» durch «Anstellungsbehörde»
 
 ersetzt).
@@ -1181,7 +1194,7 @@ ersetzt).
 ﻿5 4 Überschrift und Abs. 1 in der Fassung vom 25. April 2007.
 ﻿55 Fassung vom 25. Mai 2022.
 ﻿56 Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 4 und 5 aufgehoben am 25. Mai 2022;
-Abs. 3 in der Fassung vom 3. Dezember 2024.
+Abs. 3 in der Fassung vom 2. Dezember 2025.
 ﻿57 Aufgehoben am 25. Mai 2022.
 ﻿58 Überschrift, Abs. 1 und 2 in der Fassung vom 25. Mai 2022.
 ﻿59 Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. Mai 2022.
@@ -1227,9 +1240,8 @@ vom 25. April 2007 und 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2298 und 23
 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906, 2178), vom 25. Mai 2022 am 1. Januar 2023
 (Abl 2022 3081), vom 25. Mai 2022 (GS 26-80c) am 1. Januar 2023 (Abl 2022 3159), vom
 6. Dezember 2022 am 1. Januar 2023 (Abl 2022 3082), vom 5. Dezember 2023 am 1. Januar
-2024 (Abl 2023 2885) und vom 3. Dezember 2024 am 1. Januar 2025 (Abl 2024 2948) in Kraft
-getreten.
+2024 (Abl 2023 2885), vom 3. Dezember 2024 am 1. Januar 2025 (Abl 2024 2948) und vom
+2. Dezember 2025 am 1. Januar 2026 (Abl 2025 3092) in Kraft getreten.
 ﻿90 Aufgehoben am 17. Dezember 2013.
-﻿91 Fassung vom 3. Dezember 2024.
-
+﻿91 Fassung vom 2. Dezember 2025.
 20
