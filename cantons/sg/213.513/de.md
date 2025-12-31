@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "213.513"
-title: "Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2025"
+title: "Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2026"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249338/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257377/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14923"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr
-2025
-vom 10. Dezember 2024 (Stand 1. Januar 2025)
+2026
+vom 9. Dezember 2025 (Stand 1. Januar 2026)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -26,16 +26,16 @@ Art. 1
 
 Lohnansätze
 
-Für den Lohn der Volksschul-Lehrpersonen im Jahr 2025 gelten die Ansätze gemäss Anhang zu diesem Beschluss.
+Für den Lohn der Volksschul-Lehrpersonen im Jahr 2026 gelten die Ansätze gemäss Anhang zu diesem Beschluss.
 1
 
 1
 2
 
 sGS 213.51.
-In Vollzug ab 1. Januar 2025.
+In Vollzug ab 1. Januar 2026.
 
-nGS 2024-062
+nGS 2025-065
 
 213.513
 
@@ -47,16 +47,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2024-062
+2025-065
 
 Erlassdatum Vollzugsbeginn
-10.12.2024
-01.01.2025
+09.12.2025
+01.01.2026
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
-10.12.2024
-01.01.2025
+09.12.2025
+01.01.2026
 Erlass
 
 2
@@ -65,12 +65,12 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2024-062
+2025-065
 
 213.513
 Anhang
 
-Lohnansätze der Volksschul-Lehrpersonen im Jahr 2025
+Lohnansätze der Volksschul-Lehrpersonen im Jahr 2026
 1. Jahreslohn (inkl. 13. Monatslohn)
 Oberstufe
 Integrierte
@@ -238,8 +238,15 @@ Fr.
 
 Jährliche Kinder- und Ausbildungszulagen
 für in der Schweiz wohnhafte Kinder:
-– Kinderzulage2'940.00
-– Ausbildungszulage3'576.00
-Geburtszulage1'360.00
+– Kinderzulage
+2'940.00
+– Ausbildungszulage
+3'576.00
+Geburtszulage*1'360.00
+* Gemäss dem am 3. Dezember 2025 erlassenen IV. Nachtrag zum Personalgesetz
+wird die Geburtszulage voraussichtlich ab dem 1. März 2026 gestrichen (Streichung
+von Art. 39 Abs. 1 Bst. a des Personalgesetzes, sGS 143.1). Stichtag für den Erhalt der
+Geburtszulage ist der Zeitpunkt der Geburt. Bei einer Geburt, nachdem die Streichung der Geburtszulage in Vollzug gesetzt wurde, besteht kein Anspruch auf eine
+Geburtszulage mehr.
 4. Ausserordentliche Leistungsprämien
-Für ausserordentliche Leistungsprämien stehen 0,2 Prozent der Lohnsumme zur Verfügung. Massgebend ist die Rechnung 2024.
+Für ausserordentliche Leistungsprämien stehen 0,2 Prozent der Lohnsumme zur Verfügung. Massgebend ist die Rechnung 2025.
