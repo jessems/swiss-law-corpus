@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "572.211"
 title: "Vollzugsverordnung zur Verordnung über die Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/245266/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263565/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16624"
 format: "pdf-layout"
 ---
@@ -19,11 +19,11 @@ gestützt auf Art. 36 und 55a des Bundesgesetzes über die Krankenversicherung v
 
 beschliesst:
 
-###### § 1 Gegenstand
+###### § 1[^5] Gegenstand
 
 Diese Verordnung regelt:
 
-- a) das Verfahren der Zulassung oder Berechtigung von ambulant tätigen Ärzten zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (OKP);
+- a) das Verfahren der Zulassung oder Berechtigung von ambulant tätigen Ärzten zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (OKP), soweit nicht in der Gesundheitsverordnung vom 19. August 2025[^6] geregelt;
 - b) die Festlegung von Höchstzahlen für Ärzte im ambulanten Bereich.
 
 ###### § 2 Zulassung und Berechtigung
@@ -105,17 +105,7 @@ Ist aufgrund der Versorgungssituation davon auszugehen, dass in einem Fachgebiet
 
 <sup>2</sup> Die Leistungserbringer im ambulanten Bereich melden dem Amt zeitnah jede Änderung von Zahlstellenregister- oder Kontrollnummern, von Anstellungsperiode, Fachgebiet oder Pensum der tätigen Ärzte.
 
-###### § 12 Verfall der Zulassung und Berechtigung
-
-<sup>1</sup> Wird die Zulassung oder Berechtigung innert einer Frist von zwölf Monaten ab dem Zeitpunkt der Erteilung nicht genutzt, verfällt sie.
-
-<sup>2</sup> Zulassungen und Berechtigungen zur Tätigkeit zulasten der OKP verfallen bei Inaktivität nach sechs Monaten. Das zuständige Amt kann in begründeten Einzelfällen über Ausnahmen bis höchstens zwölf Monate entscheiden.
-
-<sup>3</sup> Die Zulassung oder Berechtigung erlischt:
-
-- a) im Todesfall;
-- b) mit Entzug der Bewilligung, der Zulassung oder der Berechtigung;
-- c) mit dem schriftlichen Verzicht.
+###### § 12[^7]
 
 ###### § 13 Besitzstand
 
@@ -123,11 +113,11 @@ Werden die Zulassungen und Berechtigungen von ambulanten Leistungserbringern zul
 
 ###### § 14 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zur Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung vom 10. September 2013[^5] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zur Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung vom 10. September 2013[^8] aufgehoben.
 
 ###### § 15 Inkrafttreten
 
-<sup>1</sup> Diese Vollzugsverordnung tritt am 1. Juli 2023 in Kraft.[^6]
+<sup>1</sup> Diese Vollzugsverordnung tritt am 1. Juli 2023 in Kraft.[^9]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
@@ -145,9 +135,12 @@ Versorgungsregion Innerschwyz
 |---|---|
 | Orthopädische Chirurgie und Traumatologie des Bewegungsapparates | 6.0 |
 
-[^1]: GS 27-8.
+[^1]: GS 27-8 mit Änderungen vom 19. August 2025 (GesV, GS 27-73d).
 [^2]: SR 832.10.
 [^3]: SR 832.107.
 [^4]: SRSZ 571.110.
-[^5]: GS 23-78.
-[^6]: Abl 2023 1352.
+[^5]: Abs. 1 Bst. a in der Fassung vom 19. August 2025.
+[^6]: SRSZ 571.111.
+[^7]: Aufgehoben am 19. August 2025.
+[^8]: GS 23-78.
+[^9]: Abl 2023 1352; Änderungen vom 19. August 2025 am 1. Januar 2026 (Abl 2025 2144) in Kraft getreten.
