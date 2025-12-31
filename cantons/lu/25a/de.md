@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "25a"
 title: "Verordnung zum Registergesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249245/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257251/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11757"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 25a
 Verordnung
 zum Registergesetz
 (Registerverordnung)
-vom 27. November 2009 (Stand 1. Januar 2025)
+vom 27. November 2009 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes
@@ -215,6 +215,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2
@@ -246,6 +247,7 @@ Beschlussdatum
 28.11.2023
 28.11.2023
 19.11.2024
+09.12.2025
 11.11.2014
 11.12.2018
 10.12.2019
@@ -277,6 +279,7 @@ Inkrafttreten
 01.01.2024
 01.04.2024
 01.01.2025
+01.01.2026
 01.01.2015
 01.01.2019
 01.01.2020
@@ -295,6 +298,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -339,6 +343,7 @@ G 2023-021
 G 2023-092
 G 2023-092
 G 2024-084
+G 2025-098
 G 2014 374
 G 2018-101
 G 2019-074
@@ -385,6 +390,7 @@ Beschlussdatum
 28.11.2023
 19.11.2024
 19.11.2024
+09.12.2025
 
 Inkrafttreten
 01.01.2010
@@ -416,6 +422,7 @@ Inkrafttreten
 01.01.2024
 01.01.2025
 01.01.2025
+01.01.2026
 
 Element
 Erlass
@@ -447,6 +454,7 @@ Anhang 1
 Anhang 2
 Anhang 1
 Anhang 2
+Anhang 1
 
 Änderung
 Erstfassung
@@ -469,6 +477,7 @@ Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -509,9 +518,10 @@ G 2023-092
 G 2023-092
 G 2024-084
 G 2024-084
+G 2025-098
 
 Anhang 1
-(Stand 01.01.2025)
+(Stand 01.01.2026)
 
 Zugriffsberechtigungen kantonale Einwohnerplattform
 (§ 9 Registergesetz; § 4 Registerverordnung)
@@ -836,7 +846,6 @@ X
 –
 
 –
-–
 
 Bei Zuzug: Datum und Herkunftsgemeinde/-staat
 
@@ -851,6 +860,8 @@ X
 X
 
 X
+
+–
 
 Bei Wegzug: Datum und Zielgemeinde/-staat
 
@@ -1239,7 +1250,6 @@ X
 –
 
 Lustat Statistik Luzern
-
 Zentrale Statistikstelle und registerführende Stelle
 
 Gemeinden
@@ -1286,6 +1296,8 @@ X
 
 –
 
+Departementssekretariat: Fachstelle Hochschulbildung
+
 M5
 
 X
@@ -1302,13 +1314,15 @@ X
 
 –
 
+DS Volksschulbildung
+
 M2
 
 X
 
-–
+X
 
-–
+X
 
 KT
 
@@ -1441,6 +1455,7 @@ X
 
 X
 
+Gesundheits- und Sozialdepartement
 DS Gesundheit und Sport
 
 M5
@@ -1522,28 +1537,8 @@ X
 X
 
 DS Soziales und Gesellschaft
-DS Soziales und Gesellschaft: Alter und
-Existenzsicherung
 DS Soziales und Gesellschaft: Behinderung und
-Diversität
-
-M4
-
-–
-
-–
-
-–
-
-B
-
-KT
-
-–
-
-–
-
-–
+Betreuung
 
 M4
 
@@ -1581,29 +1576,25 @@ X
 
 –
 
-DS Soziales und Gesellschaft: Finanzen und Services
+DS Soziales und Gesellschaft: Finanzen
 
 M4
 
-–
-
-–
-
-DS Soziales und Gesellschaft: Rechtsdienst
-
-Bildungs- und Kulturdepartement
-Departementssekretariat: Fachstelle Hochschulbildung
-DS Volksschulbildung
-
-Finanzdepartement
-
-Gesundheits- und Sozialdepartement
+X
 
 X
 
-–
+X
 
-–
+KT
+
+X
+
+X
+
+X
+
+DS Soziales und Gesellschaft: Rechtsdienst
 
 M2
 
@@ -1843,6 +1834,24 @@ X
 
 –
 
+M1
+
+X
+
+X
+
+X
+
+A, D
+
+KT
+
+X
+
+–
+
+–
+
 M2
 
 X
@@ -1861,14 +1870,16 @@ X
 
 X
 
+Bildungs- und Kulturdepartement
+
+Finanzdepartement
+
 Justiz- und Sicherheitsdepartement
 Departementssekretariat: Anlaufstelle
 Bedrohungsmanagement
+Departementssekretariat, Abteilung Gemeinden,
+Fachbereich Zivilstandswesen
 Luzerner Polizei
-
-KT
-
-X
 
 Luzerner Polizei: Kantonales Passbüro
 
@@ -1991,6 +2002,7 @@ X
 –
 
 DS Handelsregister und Staatsarchiv: Handelsregister
+Staatsanwaltschaft
 
 M5
 M2
@@ -2018,6 +2030,8 @@ X
 
 –
 X
+
+Gebäudeversicherung Luzern
 
 M7
 
@@ -2047,7 +2061,7 @@ X
 
 X
 
-B, E
+B, C, E
 
 KT
 
@@ -2137,8 +2151,6 @@ KT
 
 –
 
-Staatsanwaltschaft
-Gebäudeversicherung Luzern
 Gerichte
 
 – = keine Berechtigung
