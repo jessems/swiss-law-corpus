@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "831.110"
 title: "Regolamento generale della legge cantonale di applicazione della legge federale sulla protezione dell’ambiente"
 lang: "it"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233585/it"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257506/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19840"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Regolamento
 generale della legge cantonale di applicazione della legge federale sulla
 protezione dell’ambiente
 (RLaLPAmb)
-del 17 maggio 2005 (stato 1° gennaio 2024)
+del 17 maggio 2005 (stato 1° gennaio 2026)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge cantonale di applicazione della legge federale sulla protezione dell’ambiente del 24
@@ -100,49 +100,61 @@ tecnica. Per la modifica sono applicabili le norme valide per l’adozione, fatt
 di importanza marginale e per i casi di particolare e comprovata urgenza. In quest’ultimo caso la
 procedura di cui ai cpv. 2 e 3 deve comunque essere avviata sollecitamente dopo la modifica.
 Sistema informatico cantonale degli impianti fissi
-Art. 6a3 1Il sistema informatico cantonale degli impianti fissi ai sensi della LPAmb (di seguito
-SICIF) raggruppa le banche dati che permettono di gestire e archiviare i dati e gli interventi relativi
-ai seguenti impianti:
+Art. 6a3 1Il sistema informatico cantonale ai sensi della LPAmb (SICIA) raggruppa le banche dati
+che permettono di gestire e archiviare i dati e gli interventi relativi agli impianti fissi, e meglio:
 impianti termotecnici;
+–
 serbatoi;
+–
 stabili commerciali e industriali;
-sonde geotermiche;
+–
 infrastrutture acque sotterranee;
+–
 edifici;
+–
 ferrovie;
+–
 strade;
+–
 siti inquinati;
+–
 pannelli solari;
+–
 veicoli.
-2La SPAAS è l’organo responsabile del SICIF e lo gestisce con il supporto tecnico del Centro sistemi
+2La SPAAS è l’organo responsabile del SICIA e lo gestisce con il supporto tecnico del Centro sistemi
 informativi. Esso assolve in particolare i seguenti compiti:
-a) è responsabile dell’utilizzo e del trattamento dei dati contenuti nel SICIF in maniera conforme
-allo scopo stabilito della legge;
+a) è responsabile dell’utilizzo e del trattamento dei dati contenuti nel sistema informatico cantonale
+in maniera conforme allo scopo stabilito della legge;
 b) gestisce e coordina gli accessi al sistema informatico;
 c) si assicura che il sistema informatico sia regolarmente aggiornato.
-3Nel SICIF sono visibili i dati relativi a:
+3Nel SICIA sono visibili i dati relativi a:
+–
 impianto e fondo;
+–
 titolare dell’impianto;
+–
 rapporto giuridico con l’impianto o il fondo;
+–
 autorizzazioni o concessioni;
+–
 progettista, persona di contatto e altre indicazioni per la gestione delle pratiche.
-4Accedono al SICIF in qualità di organi partecipanti:
+4Accedono al SICIA in qualità di organi partecipanti:
 a) le autorità cantonali e comunali incaricate dell’applicazione della legislazione sulla protezione
 ambientale;
 b) i controllori incaricati.
+5Accedono al SICIA in qualità di utenti:
+Art. modificato dal R 12.11.2025; in vigore dal 1.1.2026 - BU 2025, 267; precedente modifica: BU 2023,
+363.
+
 3
 
 2
 
-Art. introdotto dal R 6.12.2023; in vigore dal 1.1.2024 - BU 2023, 363.
-
 831.110
-5Accedono al SICIF in qualità di utenti:
-
 a) la SPAAS;
 b) la Sezione forestale;
 c) l’Ufficio di statistica.
-6I dati archiviati nel SICIF possono essere elaborati a scopo di ricerca e statistica, nel rispetto delle
+6I dati archiviati nel SICIA possono essere elaborati a scopo di ricerca e statistica, nel rispetto delle
 disposizioni concernenti la protezione dei dati personali.
 7Le misure di sicurezza adottate dalla SPAAS per tutelare i dati elaborati sono stabilite nelle direttive
 emanate dal Consiglio di Stato.
