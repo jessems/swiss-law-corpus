@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.106"
 title: "Beschluss über den ratenweisen Bezug der Kantons- und Gemeindesteuern"
 lang: "fr"
-version: "2009-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/642.106/versions/1918/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/642.106/versions/3545/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18870"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>relatif à la perception des impôts cantonaux et communaux par acomptes
 
-du 26.08.1992 (état 01.01.2009)
+du 26.08.1992 (état 01.01.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -78,9 +78,9 @@ arrête:
 
 ###### Art. 9 \*
 
-<sup>1</sup> Sur les acomptes d'impôts cantonaux des personnes physiques, il est imputé un impôt anticipé présumé. L'imputation est effectuée sur la première tranche d'impôt et l'excédent éventuel sur les tranches suivantes.
+<sup>1</sup> … \*
 
-<sup>2</sup> L'impôt anticipé supputé est fixé à 80 pour cent du dernier impôt anticipé bonifié, à l'exclusion de l'impôt grevant les revenus casuels.
+<sup>2</sup> … \*
 
 <sup>3</sup> La mise en compte définitive de l'impôt anticipé s'opère dans le décompte final.
 
@@ -112,6 +112,8 @@ RCV RO/AGS 1992 f 357 | d 375
 | 20.02.2008 | 01.01.2008 | Art. 9 | révisé totalement | BO/Abl. 22/2008 |
 | 14.01.2009 | 01.01.2009 | Art. 2 al. 1 | modifié | BO/Abl. 18/2009 |
 | 14.01.2009 | 01.01.2009 | Art. 2 al. 2 | modifié | BO/Abl. 18/2009 |
+| 26.11.2025 | 01.01.2026 | Art. 9 al. 1 | abrogé | RO/AGS 2025-120 |
+| 26.11.2025 | 01.01.2026 | Art. 9 al. 2 | abrogé | RO/AGS 2025-120 |
 
 # Tableau des modifications par disposition
 
@@ -129,3 +131,5 @@ RCV RO/AGS 1992 f 357 | d 375
 | Art. 5 | 18.12.2002 | 01.01.2003 | révisé totalement | RO/AGS 2003 f 231 \| d 239 |
 | Art. 9 | 18.12.2002 | 01.01.2003 | révisé totalement | RO/AGS 2003 f 231 \| d 239 |
 | Art. 9 | 20.02.2008 | 01.01.2008 | révisé totalement | BO/Abl. 22/2008 |
+| Art. 9 al. 1 | 26.11.2025 | 01.01.2026 | abrogé | RO/AGS 2025-120 |
+| Art. 9 al. 2 | 26.11.2025 | 01.01.2026 | abrogé | RO/AGS 2025-120 |
