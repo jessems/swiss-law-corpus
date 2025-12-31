@@ -3,396 +3,196 @@ jurisdiction: "NW"
 number: "132.11"
 title: "Vollzugsverordnung zum Gesetz über die Verhältniswahl des Landrates"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/229209/de"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/132.11/versions/1449/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13316"
-format: "pdf"
+format: "lexwork"
 ---
 
 132.11
-Vollzugsverordnung
-zum Gesetz über die Verhältniswahl des Landrates
+
+Vollzugsverordnung<br>zum Gesetz über die Verhältniswahl des Landrates
+
 (Proporzverordnung, PropV)
-vom 15. Oktober 2013 (Stand 1. August 2017)
+
+vom 15.10.2013 (Stand 01.01.2026)
 
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
-von Art. 33 des Gesetzes vom 26. April 1981 über die Verhältniswahl
-des Landrates1),
+
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 33 des Gesetzes vom 26. April 1981 über die Verhältniswahl des Landrates[^1],
+
 beschliesst:
-1 Wahlvorschläge
-§ 1*
 
-Prüfung der Wahlvorschläge
+# 1 Wahlvorschläge
 
-Die Gemeindekanzlei prüft jeden Wahlvorschlag unverzüglich und gibt
-nötigenfalls der Vertretung der Unterzeichnenden des Wahlvorschlages
-die Möglichkeit:
-1.
-Mängel des Wahlvorschlages zu beheben;
-2.
-Listenbezeichnungen, die zu Verwechslungen Anlass geben können, zu ändern;
-3.
-für amtlich gestrichene Vorgeschlagene Ersatzvorschläge einzureichen.
-1
+###### § 1 \* Prüfung der Wahlvorschläge
 
-Die Gemeinden melden dem kantonalen Abstimmungsbüro unverzüglich die eingegangenen Wahlvorschläge.
-2
+<sup>1</sup> Die Gemeindekanzlei prüft jeden Wahlvorschlag unverzüglich und gibt nötigenfalls der Vertretung der Unterzeichnenden des Wahlvorschlages die Möglichkeit:
 
-Die Gemeinden melden dem kantonalen Abstimmungsbüro die bereinigten Listen.
-3
+- 1. Mängel des Wahlvorschlages zu beheben;
+- 2. Listenbezeichnungen, die zu Verwechslungen Anlass geben können, zu ändern;
+- 3. für amtlich gestrichene Vorgeschlagene Ersatzvorschläge einzureichen.
 
-§ 2
+<sup>2</sup> Die Gemeinden melden dem kantonalen Abstimmungsbüro unverzüglich die eingegangenen Wahlvorschläge.
 
-Listengruppen
+<sup>3</sup> Die Gemeinden melden dem kantonalen Abstimmungsbüro die bereinigten Listen.
 
-Das kantonale Abstimmungsbüro teilt den Gemeinden unverzüglich
-die bereinigten Bezeichnungen der Listengruppen mit.
-1
+###### § 2 Listengruppen
 
-1)
+<sup>1</sup> Das kantonale Abstimmungsbüro teilt den Gemeinden unverzüglich die bereinigten Bezeichnungen der Listengruppen mit.
 
-NG 132.1
+###### § 3 Wahlzettel 1. allgemein
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Die Wahlzettel sind in allen Gemeinden nach einem einheitlichen Muster und in einheitlicher Farbe zu gestalten; das kantonale Abstimmungsbüro legt die Einzelheiten in einem entsprechenden Muster fest.
 
-1
+<sup>2</sup> Es dürfen keine privaten Wahlzettel hergestellt oder verteilt werden.
 
-132.11
-§ 3
+###### § 4 2. Kandidierende
 
-Wahlzettel
-1. allgemein
+<sup>1</sup> Auf den vom Gemeinderat erstellten amtlichen Wahlzetteln werden die Kandidierenden in der gleichen Reihenfolge aufgeführt, in welcher sie auf den Wahlvorschlägen aufgeführt sind.
 
-Die Wahlzettel sind in allen Gemeinden nach einem einheitlichen Muster und in einheitlicher Farbe zu gestalten; das kantonale Abstimmungsbüro legt die Einzelheiten in einem entsprechenden Muster fest.
-1
+<sup>2</sup> Die Unterzeichnenden sind bei der Einreichung der Wahlvorschläge in der Gestaltung der Reihenfolge der Kandidierenden frei.
 
-2
+<sup>3</sup> Zur Wiederwahl Vorgeschlagene sind mit dem Zusatz «(bisher)» zu bezeichnen.
 
-Es dürfen keine privaten Wahlzettel hergestellt oder verteilt werden.
+###### § 5 3. Nummerierung und Bezeichnung
 
-§ 4
+<sup>1</sup> Zum Zwecke der Auszählung sind die Wahlzettel mit einer Listennummer und einer Listenbezeichnung zu versehen.
 
-2. Kandidierende
+<sup>2</sup> Das kantonale Abstimmungsbüro lost jeder Listengruppe eine Listennummer zu.
 
-Auf den vom Gemeinderat erstellten amtlichen Wahlzetteln werden die
-Kandidierenden in der gleichen Reihenfolge aufgeführt, in welcher sie
-auf den Wahlvorschlägen aufgeführt sind.
-1
+<sup>3</sup> Die Wahlzettel werden so mit Bezeichnungen und Nummern versehen, dass jede an der Wahl teilnehmende Liste derselben Listengruppe in jedem Wahlkreis die gleiche Listennummer und die gleiche Listenbezeichnung erhält.
 
-Die Unterzeichnenden sind bei der Einreichung der Wahlvorschläge in
-der Gestaltung der Reihenfolge der Kandidierenden frei.
-2
+###### § 6 Zustellung der Wahlunterlagen
 
-Zur Wiederwahl Vorgeschlagene sind mit dem Zusatz «(bisher)» zu
-bezeichnen.
-3
+<sup>1</sup> Die Gemeinde stellt die Wahlunterlagen den Stimmberechtigten zu. \*
 
-§ 5
+<sup>2</sup> Die Wahlunterlagen umfassen:
 
-3. Nummerierung und Bezeichnung
+- 1. einen vollständigen Satz der Wahlzettel, eingeschlossen einen Blankowahlzettel;
+- 2. die vom Regierungsrat erlassene Wahlanleitung;
+- 3. das Stimmcouvert;
+- 4. den Stimmrechtsausweis; und
+- 5. die Wahlprospekte.
 
-Zum Zwecke der Auszählung sind die Wahlzettel mit einer Listennummer und einer Listenbezeichnung zu versehen.
-1
+<sup>3</sup> Die Wahlunterlagen dürfen keine weiteren Beilagen enthalten.
 
-Das kantonale Abstimmungsbüro lost jeder Listengruppe eine Listennummer zu.
-2
+<sup>4</sup> Alle in einer Gemeinde gültigen amtlichen Wahlzettel sind im Wahllokal aufzulegen.
 
-Die Wahlzettel werden so mit Bezeichnungen und Nummern versehen,
-dass jede an der Wahl teilnehmende Liste derselben Listengruppe in jedem Wahlkreis die gleiche Listennummer und die gleiche Listenbezeichnung erhält.
-3
+# 2 Wahlakt
 
-§ 6
+###### § 7 Ausübung des Stimmrechts
 
-Zustellung der Wahlunterlagen
+<sup>1</sup> Der Wahlzettel ist im Stimmkuvert in die Urne zu legen.
 
-Die Wahlunterlagen sind den Stimmberechtigten durch den Gemeinderat zuzustellen.
-1
+<sup>2</sup> Wahlzettel, die sich ausserhalb eines Kuverts in der Urne befinden, sind nichtig.
 
-Die Wahlunterlagen umfassen:
-1.
-einen vollständigen Satz der Wahlzettel, eingeschlossen einen
-Blankowahlzettel;
-2.
-die vom Regierungsrat erlassene Wahlanleitung;
-3.
-das Stimmcouvert;
-4.
-den Stimmrechtsausweis; und
-5.
-die Wahlprospekte.
-2
+<sup>3</sup> Enthält ein Kuvert mehr als einen Wahlzettel, ist die Stimme ungültig.
 
-3
+###### § 8 Veränderte Wahlzettel 1. Änderung der Listenbezeichnung
 
-2
+<sup>1</sup> Die Listenbezeichnung kann handschriftlich ersatzlos gestrichen werden.
 
-Die Wahlunterlagen dürfen keine weiteren Beilagen enthalten.
+<sup>2</sup> Eine handschriftlich gestrichene Listenbezeichnung kann durch die Listenbezeichnung eines anderen amtlichen Wahlzettels ersetzt werden.
 
-132.11
-Alle in einer Gemeinde gültigen amtlichen Wahlzettel sind im Wahllokal aufzulegen.
-4
+<sup>3</sup> Es können auch Wahlzettel ohne Listenbezeichnung in die Urne gelegt werden.
 
-2 Wahlakt
-§ 7
-1
+<sup>4</sup> Für die Zuteilung der Listenstimmen ist die Kontrollnummer in keinem Fall massgebend.
 
-Ausübung des Stimmrechts
+###### § 9 2. durch kumulieren oder panaschieren
 
-Der Wahlzettel ist im Stimmkuvert in die Urne zu legen.
+<sup>1</sup> Eine Kandidierendenbezeichnung darf nicht leichthin als ungenügend bezeichnet werden; eine Kumulierung oder Panaschierung ist grundsätzlich als gültig anzuerkennen, auch wenn nur der Name des Kandidierenden ohne eine nähere Bezeichnung angegeben ist.
 
-Wahlzettel, die sich ausserhalb eines Kuverts in der Urne befinden,
-sind nichtig.
-2
+<sup>2</sup> Sind auf verschiedenen Wahlzetteln des gleichen Wahlkreises mehrere Kandidierende mit gleichem Namen enthalten, ist eine Kumulierung ohne nähere Bezeichnung jenem Kandidierenden zuzurechnen, dessen Name auf dem betreffenden Wahlzettel vorgedruckt ist.
 
-3
+<sup>3</sup> Haben zwei Kandierende auf einem Wahlzettel den gleichen Namen, ist eine nicht näher bezeichnete Kumulierung ungenügend und daher zu streichen.
 
-Enthält ein Kuvert mehr als einen Wahlzettel, ist die Stimme ungültig.
+<sup>4</sup> Steht jedoch eine Kumulierung unmittelbar neben dem betreffenden Namen, ist sie gültig, weil von der Annahme auszugehen ist, dass die stimmende Person diesen Namen kumulieren wollte.
 
-§ 8
+###### § 10 3. vom Abstimmungsbüro vorzunehmende Streichungen a) allgemein
 
-Veränderte Wahlzettel
-1. Änderung der Listenbezeichnung
+<sup>1</sup> Wählbar sind nur Kandidierende, deren Name auf einem der amtlichen Wahlzettel des betreffenden Wahlkreises steht; andere Namen sind vom Abstimmungsbüro zu streichen.
 
-Die Listenbezeichnung kann handschriftlich ersatzlos gestrichen werden.
-1
+<sup>2</sup> Ein Name darf auf einem Wahlzettel höchstens zweimal aufgeführt sein; eine weitere Kumulierung ist ungültig und vom Abstimmungsbüro zu streichen.
 
-Eine handschriftlich gestrichene Listenbezeichnung kann durch die
-Listenbezeichnung eines anderen amtlichen Wahlzettels ersetzt werden.
-2
+<sup>3</sup> Unleserliche oder ungenügende Kandidierendenbezeichnungen sind vom Abstimmungsbüro zu streichen.
 
-Es können auch Wahlzettel ohne Listenbezeichnung in die Urne gelegt
-werden.
-3
+###### § 11 b) Reihenfolge der Streichungen
 
-Für die Zuteilung der Listenstimmen ist die Kontrollnummer in keinem
-Fall massgebend.
-4
+<sup>1</sup> Enthält ein Wahlzettel nach Vornahme der Streichungen gemäss den Paragraphen 9 und 10 immer noch mehr Kandidierende, als dem betreffenden Wahlkreis Mandate zustehen, sind die überzähligen Kandidierenden in folgender Reihenfolge zu streichen:
 
-§ 9
+- 1. Kandidatennamen auf der Rückseite des Stimmzettels;
+- 2. Kandidatennamen, die parallel zum rechten Listenrand notiert sind;
+- 3. Kandidatennamen, die parallel zum linken Listenrand notiert sind;
+- 4. Kandidatennamen (gedruckte oder von Hand geschriebene) von unten nach oben und, falls sich auf gleicher Höhe mehr als ein Name befindet, von rechts nach links;
+- 5. sind sämtliche Kandierenden nummeriert, erfolgt die Streichung in der Reihenfolge der Nummern, beginnend mit der höchsten Zahl.
 
-2. durch kumulieren oder panaschieren
+# 3 Ermittlung des Ergebnisses
 
-Eine Kandidierendenbezeichnung darf nicht leichthin als ungenügend
-bezeichnet werden; eine Kumulierung oder Panaschierung ist grundsätzlich als gültig anzuerkennen, auch wenn nur der Name des Kandidierenden ohne eine nähere Bezeichnung angegeben ist.
-1
+###### § 12 Elektronische Erfassung
 
-Sind auf verschiedenen Wahlzetteln des gleichen Wahlkreises mehrere Kandidierende mit gleichem Namen enthalten, ist eine Kumulierung
-ohne nähere Bezeichnung jenem Kandidierenden zuzurechnen, dessen
-Name auf dem betreffenden Wahlzettel vorgedruckt ist.
-2
+<sup>1</sup> In allen Wahlkreisen sind die Wahlergebnisse elektronisch zu erfassen.
 
-Haben zwei Kandierende auf einem Wahlzettel den gleichen Namen,
-ist eine nicht näher bezeichnete Kumulierung ungenügend und daher zu
-streichen.
-3
+###### § 13 Zusammenstellung der Ergebnisse
 
-3
+<sup>1</sup> Die kommunalen Abstimmungsbüros stellen die Ergebnisse der Wahl nach Massgabe der Gesetzgebung zusammen und übermitteln sie unverzüglich dem kantonalen Abstimmungsbüro.
 
-132.11
-Steht jedoch eine Kumulierung unmittelbar neben dem betreffenden
-Namen, ist sie gültig, weil von der Annahme auszugehen ist, dass die
-stimmende Person diesen Namen kumulieren wollte.
-4
+<sup>2</sup> Das kantonale Abstimmungsbüro erlässt Weisungen für eine einheitliche Zusammenstellung der Wahlergebnisse durch die kommunalen Abstimmungsbüros.
 
-§ 10
+<sup>3</sup> Das kommunale Abstimmungsbüro hat ein Exemplar des Protokolls über die Landratswahlen unverzüglich dem kantonalen Abstimmungsbüro einzureichen. Ein Exemplar ist im Gemeindearchiv aufzubewahren. \*
 
-3. vom Abstimmungsbüro vorzunehmende Streichungen
-a) allgemein
+<sup>4</sup> Die Wahlunterlagen sind durch die Gemeinden aufzubewahren, bis die Erwahrung aller Wahlen durch den Landrat erfolgt ist.
 
-Wählbar sind nur Kandidierende, deren Name auf einem der amtlichen
-Wahlzettel des betreffenden Wahlkreises steht; andere Namen sind
-vom Abstimmungsbüro zu streichen.
-1
+###### § 14 Auswertung der Ergebnisse
 
-Ein Name darf auf einem Wahlzettel höchstens zweimal aufgeführt
-sein; eine weitere Kumulierung ist ungültig und vom Abstimmungsbüro
-zu streichen.
-2
+<sup>1</sup> Das kantonale Abstimmungsbüro wertet die Ergebnisse nach Massgabe der Gesetzgebung aus.
 
-Unleserliche oder ungenügende Kandidierendenbezeichnungen sind
-vom Abstimmungsbüro zu streichen.
-3
+###### § 15 Meldung der Wahlergebnisse
 
-§ 11
+<sup>1</sup> Das kantonale Abstimmungsbüro meldet die Wahlergebnisse den kommunalen Abstimmungsbüros, sobald die Wahlen vollständig ausgewertet sind, und veröffentlicht die Wahlergebnisse.
 
-b) Reihenfolge der Streichungen
+###### § 16 Nachprüfung von Amtes wegen
 
-Enthält ein Wahlzettel nach Vornahme der Streichungen gemäss den
-Paragraphen 9 und 10 immer noch mehr Kandidierende, als dem betreffenden Wahlkreis Mandate zustehen, sind die überzähligen Kandidierenden in folgender Reihenfolge zu streichen:
-1.
-Kandidatennamen auf der Rückseite des Stimmzettels;
-2.
-Kandidatennamen, die parallel zum rechten Listenrand notiert
-sind;
-3.
-Kandidatennamen, die parallel zum linken Listenrand notiert sind;
-4.
-Kandidatennamen (gedruckte oder von Hand geschriebene) von
-unten nach oben und, falls sich auf gleicher Höhe mehr als ein
-Name befindet, von rechts nach links;
-5.
-sind sämtliche Kandierenden nummeriert, erfolgt die Streichung
-in der Reihenfolge der Nummern, beginnend mit der höchsten
-Zahl.
-1
+<sup>1</sup> Wenn ein Abstimmungsergebnis zu Zweifel Anlass gibt, kann der Regierungsrat von Amtes wegen eine Nachprüfung des Wahlmaterials durch eine kantonale oder kommunale Instanz anordnen.
 
-3 Ermittlung des Ergebnisses
-§ 12
+<sup>2</sup> Wenn bei der Nachprüfung Fehler festgestellt werden, verfügt der Regierungsrat die Berichtigung des Wahlergebnisses oder die Aufhebung des Wahlganges.
 
-Elektronische Erfassung
+###### § 17 Abstimmungsbeschwerde, Berichtigung, Aufhebung
 
-In allen Wahlkreisen sind die Wahlergebnisse elektronisch zu erfassen.
-1
+<sup>1</sup> Als unrichtig festgestellte Wahlergebnisse sind im Beschwerdeentscheid richtigzustellen.
 
-4
+<sup>2</sup> Der Wahlgang ist durch den Beschwerdeentscheid ganz oder teilweise aufzuheben, wenn:
 
-132.11
-§ 13
+- 1. Verfahrensmängel festgestellt sind;
+- 2. sich die Möglichkeit, dass diese Verfahrensmängel das Abstimmungsergebnis entscheidend verändert haben, nicht ausschliessen lässt; und
+- 3. sich die Auswirkungen nicht durch den Beschwerdeentscheid beseitigen lassen.
 
-Zusammenstellung der Ergebnisse
+<sup>3</sup> Bei Aufhebung eines Wahlganges trifft der Regierungsrat die erforderlichen Anordnungen für die Wiederholung der Wahl.
 
-Die kommunalen Abstimmungsbüros stellen die Ergebnisse der Wahl
-nach Massgabe der Gesetzgebung zusammen und übermitteln sie unverzüglich dem kantonalen Abstimmungsbüro.
-1
+# 4 Schlussbestimmung
 
-Das kantonale Abstimmungsbüro erlässt Weisungen für eine einheitliche Zusammenstellung der Wahlergebnisse durch die kommunalen Abstimmungsbüros.
-2
+###### § 18 Inkrafttreten
 
-Der Gemeinderat hat ein Exemplar des Protokolls über die Landratswahlen unverzüglich dem kantonalen Abstimmungsbüro einzusenden;
-ein Exemplar ist im Gemeindearchiv aufzubewahren.
-3
-
-Die Wahlunterlagen sind durch die Gemeinden aufzubewahren, bis die
-Erwahrung aller Wahlen durch den Landrat erfolgt ist.
-4
-
-§ 14
-
-Auswertung der Ergebnisse
-
-Das kantonale Abstimmungsbüro wertet die Ergebnisse nach Massgabe der Gesetzgebung aus.
-1
-
-§ 15
-
-Meldung der Wahlergebnisse
-
-Das kantonale Abstimmungsbüro meldet die Wahlergebnisse den
-kommunalen Abstimmungsbüros, sobald die Wahlen vollständig ausgewertet sind, und veröffentlicht die Wahlergebnisse.
-1
-
-§ 16
-
-Nachprüfung von Amtes wegen
-
-Wenn ein Abstimmungsergebnis zu Zweifel Anlass gibt, kann der Regierungsrat von Amtes wegen eine Nachprüfung des Wahlmaterials
-durch eine kantonale oder kommunale Instanz anordnen.
-1
-
-Wenn bei der Nachprüfung Fehler festgestellt werden, verfügt der Regierungsrat die Berichtigung des Wahlergebnisses oder die Aufhebung
-des Wahlganges.
-2
-
-§ 17
-
-Abstimmungsbeschwerde, Berichtigung, Aufhebung
-
-Als unrichtig festgestellte Wahlergebnisse sind im Beschwerdeentscheid richtigzustellen.
-1
-
-Der Wahlgang ist durch den Beschwerdeentscheid ganz oder teilweise
-aufzuheben, wenn:
-1.
-Verfahrensmängel festgestellt sind;
-2
-
-5
-
-132.11
-2.
-3.
-
-sich die Möglichkeit, dass diese Verfahrensmängel das Abstimmungsergebnis entscheidend verändert haben, nicht ausschliessen lässt; und
-sich die Auswirkungen nicht durch den Beschwerdeentscheid beseitigen lassen.
-
-Bei Aufhebung eines Wahlganges trifft der Regierungsrat die erforderlichen Anordnungen für die Wiederholung der Wahl.
-3
-
-4 Schlussbestimmung
-§ 18
-1
-
-6
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. November 2013 in Kraft.
-
-132.11
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-15.10.2013
-
-01.11.2013
-
-Erlass
-
-Erstfassung
+<sup>1</sup> Diese Verordnung tritt am 1. November 2013 in Kraft.
 
 A 2013, 1712
 
-04.07.2017
+# Änderungstabelle - Nach Beschluss
 
-01.08.2017
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 15.10.2013 | 01.11.2013 | Erlass | Erstfassung | A 2013, 1712 |
+| 04.07.2017 | 01.08.2017 | § 1 | totalrevidiert | A 2017, 1264 |
+| 02.12.2025 | 01.01.2026 | § 6 Abs. 1 | geändert | 2025-054 |
+| 02.12.2025 | 01.01.2026 | § 13 Abs. 3 | geändert | 2025-054 |
 
-§1
+# Änderungstabelle - Nach Artikel
 
-totalrevidiert
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.10.2013 | 01.11.2013 | Erstfassung | A 2013, 1712 |
+| § 1 | 04.07.2017 | 01.08.2017 | totalrevidiert | A 2017, 1264 |
+| § 6 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | 2025-054 |
+| § 13 Abs. 3 | 02.12.2025 | 01.01.2026 | geändert | 2025-054 |
 
-A 2017, 1264
-
-7
-
-132.11
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-15.10.2013
-
-01.11.2013
-
-Erstfassung
-
-A 2013, 1712
-
-§1
-
-04.07.2017
-
-01.08.2017
-
-totalrevidiert
-
-A 2017, 1264
-
-8
+[^1]: NG 132.1
