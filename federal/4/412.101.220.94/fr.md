@@ -4,8 +4,8 @@ sr: "412.101.220.94"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/870"
 title: "Ordonnance du SEFRI du 14 novembre 2008 sur la formation professionnelle initiale de libraire avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/870/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-870-20130101-fr-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/870/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-870-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,12 +13,12 @@ format: "akn"
 
 Ordonnance du SEFRI<sup>[^1]</sup> <br>sur la formation professionnelle initiale <br>de libraire avec certificat fédéral de capacité (CFC)[^2]*
 
-du 14 novembre 2008 (État le 1<sup>er</sup> janvier 2013)
+du 14 novembre 2008 (État le 1<sup>er</sup> janvier 2026)
 
 | 70512 | Libraire CFC Buchhändlerin EFZ/Buchhändler EFZ Libraia AFC/Libraio AFC |
 |---|---|
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
 vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^3], <br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^4],
 
@@ -143,7 +143,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 11 Culture générale
 
-<sup>1</sup> L’enseignement de la culture générale est régi par les contenus et les objectifs de la culture générale définis dans l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+<sup>1</sup> L’enseignement de la culture générale est régi par les contenus et les objectifs de la culture générale définis dans l’ordonnance du SEFRI du 9 avril 2025[^5] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
 
 <sup>2</sup> L’enseignement de la culture générale tient compte du profil spécifique à la profession de libraire CFC et de ses besoins et expériences professionnels; les contenus sont précisés dans le plan de formation.
 
@@ -210,7 +210,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification servent à démontrer que les compétences décrites aux art. 4 à 6 ont été acquises.
 
-###### Art. 18 Etendue et organisation de la procédure de qualification <br>avec examen final
+###### Art. 18 Étendue et organisation de la procédure de qualification <br>avec examen final
 
 <sup>1</sup>
 
@@ -296,7 +296,7 @@ La Commission suisse pour le développement professionnel et la qualité (commis
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne tombe pas dans le champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^6]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne tombe pas dans le champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^7]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -313,8 +313,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 15 juin 2000 concernant l’apprentissage et l’examen de fin d’apprentissage de libraire[^7];
-- b. le programme d’enseignement professionnel du 15 juin 2000 pour les libraires[^8];
+- a. le règlement du 15 juin 2000 concernant l’apprentissage et l’examen de fin d’apprentissage de libraire[^8];
+- b. le programme d’enseignement professionnel du 15 juin 2000 pour les libraires[^9];
 
 <sup>2</sup> L’approbation du règlement du 15 juin 2000 concernant les cours d’introduction pour les libraires est révoquée.
 
@@ -334,7 +334,8 @@ Sont abrogés:
 [^2]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^3]: RS 412.10
 [^4]: RS 412.101
-[^5]: RS 412.101.241
-[^6]: RS 172.31
-[^7]: FF 2000 4239
+[^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^6]: RS 412.101.241
+[^7]: RS 172.31
 [^8]: FF 2000 4239
+[^9]: FF 2000 4239
