@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/500"
 title: "Organisationsreglement vom 12. August 2021 der Eidgenössischen Hochschule für Sport Magglingen"
 lang: "de"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/500/20211001/de/xml/fedlex-data-admin-ch-eli-cc-2021-500-20211001-de-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/500/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2021-500-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Organisationsreglement<br>der Eidgenössischen Hochschule für Sport <br>Magglingen
 
-vom 12. August 2021 (Stand am 1. Oktober 2021)
+vom 12. August 2021 (Stand am 1. Januar 2026)
 
 Das Bundesamt für Sport (BASPO),
 
@@ -20,9 +20,14 @@ gestützt auf Artikel 43 Absatz 5 <br>des Regierungs- und Verwaltungsorganisatio
 
 verordnet:
 
-###### Art. 1 Gegenstand
+###### Art. 1[^3] Gegenstand
 
-Dieses Reglement regelt die Aufbauorganisation der Eidgenössischen Hochschule für Sport Magglingen (EHSM), die Stellung und die Aufgaben der Direktorin oder des Direktors des BASPO innerhalb der EHSM, der Rektorin oder des Rektors und des EHSM-Beirats und konkretisiert die Mitwirkung der Hochschulangehörigen.
+Dieses Reglement regelt:
+
+- a. die Aufbauorganisation der Eidgenössischen Hochschule für Sport Magglingen (EHSM);
+- b. die Stellung und die Aufgaben der Direktorin oder des Direktors des BASPO innerhalb der EHSM, der Rektorin oder des Rektors und des EHSM-Beirats;
+- c. die Ernennung von Hochschulangehörigen zur «Professorin EHSM» oder zum «Professor EHSM»;
+- d. die Mitwirkung der Hochschulangehörigen.
 
 ###### Art. 2 Organe
 
@@ -68,7 +73,8 @@ Die Rektorin oder der Rektor hat insbesondere folgende Aufgaben:
 
 - a. Umsetzung der strategischen Ausrichtung für die Positionierung der EHSM in der Hochschullandschaft;
 - b. Vertretung der EHSM gegen Innen und Aussen;
-- c. Sicherstellung der Qualität von Lehre, Forschung und Entwicklung sowie von Dienstleistungen.
+- c. Sicherstellung der Qualität von Lehre, Forschung und Entwicklung sowie von Dienstleistungen;
+- d.[^4] Ernennung von Hochschulangehörigen zur «Professorin EHSM» oder zum «Professor EHSM».
 
 ###### Art. 8 Einsetzung der Rektorin oder des Rektors
 
@@ -110,6 +116,25 @@ Der EHSM-Beirat setzt sich aus maximal fünf Mitgliedern zusammen, die über aus
 
 <sup>3</sup> Keine Entschädigung erhalten Mitglieder, die in der Bundesverwaltung angestellt sind.
 
+###### Art. 13a[^5] Professorinnen und Professoren der EHSM
+
+<sup>1</sup> Die Rektorin oder der Rektor ernennt Hochschulangehörige auf deren Antrag zur Professorin oder zum Professor der EHSM.
+
+<sup>2</sup>
+
+Die Bewerberin oder der Bewerber muss folgende Voraussetzungen erfüllen:
+
+- a. Sie oder er verfügt über ein abgeschlossenes Doktorat; in Ausnahmenfällen kann auch ein abgeschlossenes Masterstudium genügen.
+- b. Sie oder er verfügt über eine Qualifikation in Hochschuldidaktik.
+- c. Sie oder er war während mehrerer Jahre in einer Sportorganisation tätig.
+- d. Sie oder er ist unbefristet und mit einem Pensum von mindestens 60 Stellenprozent beim BASPO angestellt.
+- e. Sie oder er unterrichtet an der EHSM zu mindestens 20 Prozent eines Vollzeitäquivalents in einem oder mehreren Aus- oder Weiterbildungsstudiengängen.
+- f. Sie oder er wendet einen wesentlichen Anteil des Arbeitspensums an der EHSM für anwendungsorientierte Forschung und Entwicklung auf und betreut den wissenschaftlichen Nachwuchs.
+- g. Sie oder er trägt zur akademischen Reputation der EHSM bei.
+- h. Sie oder er hat Drittmittel für die EHSM eingeworben und verpflichtet sich, sich weiterhin um die Einwerbung von Drittmitteln zu bemühen.
+
+<sup>3</sup> Die Funktionsbezeichnungen «Professorin EHSM» und «Professor EHSM» dürfen nur verwendet werden, solange die Voraussetzungen nach Absatz 2 erfüllt sind.
+
 ###### Art. 14 Mitwirkungsrechte der Hochschulangehörigen
 
 <sup>1</sup> Die Hochschulangehörigen oder ihre Vereinigungen werden in den sie betreffenden Angelegenheiten rechtzeitig informiert und angehört.
@@ -140,3 +165,6 @@ Dieses Reglement tritt am 1. Oktober 2021 in Kraft.
 
 [^1]: SR 172.010
 [^2]: SR 415.01
+[^3]: Fassung gemäss Ziff. I der V des BASPO vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 676).
+[^4]: Eingefügt durch Ziff. I der V des BASPO vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 676).
+[^5]: Eingefügt durch Ziff. I der V des BASPO vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 676).
