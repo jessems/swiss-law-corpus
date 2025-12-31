@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "611"
 title: "Verordnung über den Finanzausgleich"
 lang: "de"
-version: "2025-06-01"
-source: "https://www.lexfind.ch/tolv/253977/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260420/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9809"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 611
 Verordnung
 über den Finanzausgleich
 (FAV)
-vom 3. Dezember 2002 (Stand 1. Juni 2025)
+vom 3. Dezember 2002 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 2, 4, 5 Absätze 3 und 4, 9 Absatz 3, 10 Absatz 4, 11 Absatz
@@ -132,7 +132,7 @@ a. * zu 55 Prozent für die landwirtschaftlich genutzte Fläche (ohne Sömmerung
 b. * zu 45 Prozent für die Güter- und Gemeindestrassen.
 c. * …
 3
-Die landwirtschaftlich genutzte Fläche nach Absatz 2a wird nach den Erschwerniszonen gemäss landwirtschaftlichem Produktionskataster des Bundesamtes für Landwirtschaft wie folgt gewichtet:
+Die landwirtschaftlich genutzte Fläche nach Absatz 2a wird nach den Erschwerniszonen gemäss landwirtschaftlichem Produktionskataster des Bundesamtes für Landwirtschaft wie folgt gewichtet: *
 a.
 die Talzone mit 0,
 b.
@@ -146,13 +146,13 @@ die Bergzone 3 mit 1,75,
 f.
 die Bergzone 4 mit 1,775.
 Die Beiträge werden an Gemeinden ausgerichtet, deren gewichtete landwirtschaftliche
-Nutzfläche pro Einwohner das kantonale Mittel übersteigt. Die Anteile der einzelnen
-Gemeinden am Gesamtbeitrag nach Absatz 2a bemessen sich nach der positiven Differenz zwischen der gewichteten landwirtschaftlichen Nutzfläche pro Einwohner und dem
-kantonalen Mittel, multipliziert mit der Bevölkerungszahl der Gemeinde.
+Nutzfläche pro Einwohner und Einwohnerin das kantonale Mittel übersteigt. Die Anteile
+der einzelnen Gemeinden am Gesamtbeitrag nach Absatz 2a bemessen sich nach der positiven Differenz zwischen der gewichteten landwirtschaftlichen Nutzfläche pro
+Einwohner und Einwohnerin und dem kantonalen Mittel, multipliziert mit der Bevölkerungszahl der Gemeinde.
 4
 
 Die Länge der Güter- und Gemeindestrassen nach Absatz 2b wird nach Strassenklassen
-wie folgt gewichtet:
+wie folgt gewichtet: *
 a.
 die Güterstrassen Landwirtschaft 1. Klasse mit 1,
 b.
@@ -163,7 +163,6 @@ d.
 die Güterstrassen Waldwirtschaft 2. Klasse mit 0,1,
 e.
 die Gemeindestrassen 1. Klasse mit 1,
-
 3
 
 SRL Nr. 28d. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
@@ -175,10 +174,10 @@ Nr. 611
 f.
 die übrigen Güter- und Gemeindestrassen mit 0.
 Die Summe der gemäss Absatz 4a–f nach Strassenklassen gewichteten Längen der Güter- und Gemeindestrassen wird mit dem Verhältnis zwischen gewichteter und ungewichteter landwirtschaftlicher Nutzfläche gemäss Absatz 3 gewichtet. Die Beiträge werden an Gemeinden ausgerichtet, deren zweifach gewichtete Länge der Güter- und
-Gemeindestrassen pro Einwohner das kantonale Mittel übersteigt. Die Anteile der einzelnen Gemeinden am Gesamtbeitrag nach Absatz 2b bemessen sich nach der positiven
-Differenz zwischen der zweifach gewichteten Länge der Güter- und Gemeindestrassen
-pro Einwohner und dem kantonalen Mittel, multipliziert mit der Bevölkerungszahl der
-Gemeinde.
+Gemeindestrassen pro Einwohner und Einwohnerin das kantonale Mittel übersteigt. Die
+Anteile der einzelnen Gemeinden am Gesamtbeitrag nach Absatz 2b bemessen sich nach
+der positiven Differenz zwischen der zweifach gewichteten Länge der Güter- und
+Gemeindestrassen pro Einwohner und Einwohnerin und dem kantonalen Mittel, multipliziert mit der Bevölkerungszahl der Gemeinde.
 5
 
 …*
@@ -288,7 +287,8 @@ a. * beim Finanzdepartement für Sonderbeiträge an eine einzelne Gemeinde,
 b. * beim Justiz- und Sicherheitsdepartement für Beiträge an Gemeindefusionen und
 für Beiträge für die Zusammenarbeit von Gemeinden.
 2
-Das zuständige Departement prüft die Gesuche unter Mitwirkung des andern Departementes gemäss Absatz 1 und unterbreitet sie dem Regierungsrat zum Entscheid. *
+Das zuständige Departement prüft die Gesuche unter Mitwirkung des andern Departementes gemäss Absatz 1 und unterbreitet sie dem Regierungsrat zum Entscheid, soweit
+es nicht selber zum Entscheid befugt ist. *
 1
 
 § 12 *
@@ -329,7 +329,7 @@ Umsetzung des beitragsberechtigten Projekts entstehen. Nicht anrechenbar sind in
 sowie Projektkosten, die das unbedingt notwendige Mass überschreiten.
 4
 
-Bei der Prüfung von Gesuchen ist der Verband Luzerner Gemeinden anzuhören.
+…*
 
 5 Mitwirkung der Gemeinden
 § 14
@@ -475,6 +475,8 @@ Ingress
 § 5 Abs. 2, a.
 § 5 Abs. 2, b.
 § 5 Abs. 2, c.
+§ 5 Abs. 3
+§ 5 Abs. 4
 § 5 Abs. 5
 § 6 Abs. 1
 § 6 Abs. 2
@@ -496,9 +498,11 @@ Titel 4.2
 § 11 Abs. 1, a.
 § 11 Abs. 1, b.
 § 11 Abs. 2
+§ 11 Abs. 2
 § 12
 § 13
 § 13a
+§ 13a Abs. 4
 § 14 Abs. 1, h.
 Titel 5a
 Titel 5a.1
@@ -507,10 +511,6 @@ Titel 5a.2
 § 17
 Titel 5b
 § 17a
-Titel 6
-§ 18
-§ 18 Abs. 1
-§ 18 Abs. 2
 
 Beschlussdatum
 03.12.2002
@@ -537,6 +537,8 @@ Beschlussdatum
 28.05.2019
 28.05.2019
 28.05.2019
+20.05.2025
+20.05.2025
 28.05.2019
 07.02.2012
 10.06.2003
@@ -558,9 +560,11 @@ Beschlussdatum
 24.11.2015
 24.11.2015
 24.11.2015
+20.05.2025
 23.05.2014
 23.05.2014
 23.05.2014
+20.05.2025
 07.02.2012
 07.02.2012
 07.02.2012
@@ -569,10 +573,6 @@ Beschlussdatum
 07.02.2012
 28.05.2019
 28.05.2019
-07.02.2012
-07.02.2012
-06.11.2018
-06.11.2018
 
 Inkrafttreten
 01.01.2003
@@ -599,6 +599,8 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2026
+01.01.2026
 01.01.2020
 01.01.2013
 01.01.2003
@@ -620,9 +622,11 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2026
 01.06.2014
 01.06.2014
 01.06.2014
+01.01.2026
 01.01.2013
 01.01.2013
 01.01.2013
@@ -631,10 +635,6 @@ Inkrafttreten
 01.01.2013
 01.01.2020
 01.01.2020
-01.01.2013
-01.01.2013
-01.12.2018
-01.12.2018
 
 Änderung
 Erstfassung
@@ -661,6 +661,8 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -684,6 +686,7 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 aufgehoben
@@ -691,12 +694,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
-geändert
 
 Fundstelle G
 G 2002 558
@@ -723,6 +723,8 @@ G 2019-019
 G 2019-019
 G 2019-019
 G 2019-019
+G 2025-047
+G 2025-047
 G 2019-019
 G 2012 17
 G 2003 215
@@ -744,9 +746,11 @@ G 2015 341
 G 2015 341
 G 2015 341
 G 2015 341
+G 2025-047
 G 2014 265
 G 2014 265
 G 2014 265
+G 2025-047
 G 2012 17
 G 2012 17
 G 2012 17
@@ -755,13 +759,13 @@ G 2012.17
 G 2012 17
 G 2019-019
 G 2019-019
-G 2012 17
-G 2012 17
-G 2018-068
-G 2018-068
 
 Nr. 611
 Element
+Titel 6
+§ 18
+§ 18 Abs. 1
+§ 18 Abs. 2
 § 18 Abs. 3
 § 18 Abs. 4
 § 18 Abs. 5
@@ -785,6 +789,10 @@ Anhang 6
 
 11
 Beschlussdatum
+07.02.2012
+07.02.2012
+06.11.2018
+06.11.2018
 06.11.2018
 06.11.2018
 06.11.2018
@@ -807,6 +815,10 @@ Beschlussdatum
 28.05.2019
 
 Inkrafttreten
+01.01.2013
+01.01.2013
+01.12.2018
+01.12.2018
 01.12.2018
 01.12.2018
 01.12.2018
@@ -829,6 +841,10 @@ Inkrafttreten
 01.01.2020
 
 Änderung
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -851,6 +867,10 @@ Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
+G 2012 17
+G 2012 17
+G 2018-068
+G 2018-068
 G 2018-068
 G 2018-068
 G 2018-068
@@ -1209,6 +1229,10 @@ Beschlussdatum
 20.05.2025
 20.05.2025
 20.05.2025
+20.05.2025
+20.05.2025
+20.05.2025
+20.05.2025
 
 13
 Inkrafttreten
@@ -1231,6 +1255,10 @@ Inkrafttreten
 01.01.2020
 01.06.2025
 01.06.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.06.2025
 
 Element
@@ -1253,6 +1281,10 @@ Anhang 5
 Anhang 6
 § 4 Abs. 1bis
 § 4 Abs. 1ter
+§ 5 Abs. 3
+§ 5 Abs. 4
+§ 11 Abs. 2
+§ 13a Abs. 4
 Anhang 1
 
 Änderung
@@ -1275,6 +1307,10 @@ Inhalt geändert
 Inhalt geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+aufgehoben
 Inhalt geändert
 
 Fundstelle G
@@ -1295,6 +1331,10 @@ G 2019-019
 G 2019-019
 G 2019-019
 G 2019-019
+G 2025-047
+G 2025-047
+G 2025-047
+G 2025-047
 G 2025-047
 G 2025-047
 G 2025-047
