@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.10"
 title: "Verordnung über die Verteilung der Direktionen"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/252782/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257074/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4074"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Verteilung der Direktionen
-Vom 14. Februar 2023 (Stand 1. Juli 2023)
+Vom 14. Februar 2023 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und das Gesetz über die Organisation des Regierungsrats und
@@ -47,12 +47,10 @@ d.
 Sicherheitsdirektion
 1.
 Vorsteherin: Kathrin Schweizer
-2.
-Stellvertreterin: Monica Gschwind
+2. * Stellvertreter: Markus Eigenmann
 e.
 Bildungs-, Kultur- und Sportdirektion
-1.
-Vorsteherin: Monica Gschwind
+1. * Vorsteher: Markus Eigenmann
 2.
 Stellvertreter: Isaac Reber
 
@@ -88,6 +86,26 @@ Erstfassung
 
 GS 2023.013
 
+09.12.2025
+
+01.01.2026
+
+§ 1 Abs. 1, Bst. d., 2.
+
+geändert
+
+GS 2025.071
+
+09.12.2025
+
+01.01.2026
+
+§ 1 Abs. 1, Bst. e., 1.
+
+geändert
+
+GS 2025.071
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2023.013
@@ -116,6 +134,26 @@ Erlass
 Erstfassung
 
 GS 2023.013
+
+§ 1 Abs. 1, Bst. d., 2.
+
+09.12.2025
+
+01.01.2026
+
+geändert
+
+GS 2025.071
+
+§ 1 Abs. 1, Bst. e., 1.
+
+09.12.2025
+
+01.01.2026
+
+geändert
+
+GS 2025.071
 
 * Änderungstabellen am Schluss des Erlasses
 
