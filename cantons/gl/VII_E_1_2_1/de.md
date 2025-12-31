@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII E/1/2/1"
 title: "Verordnung über den Vollzug der Energiegesetzgebung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/243449/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257207/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7581"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VII E/1/2/1
 Verordnung über den Vollzug der
 Energiegesetzgebung *
-Vom 4. September 2001 (Stand 1. Januar 2023)
+Vom 4. September 2001 (Stand 1. Januar 2026)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung, das Energiegesetz vom 7. Mai 2000 und die Verordnung vom 27. Juni 2001 zum Energiegesetz1), *
@@ -284,7 +284,7 @@ Art. 5b *
 Berechnungsregeln
 
 Zur Berechnung des gewichteten Energiebedarfs für Heizung, Warmwasser, Lüftung und Klimatisierung wird der Nutzwärmebedarf für Heizung Q h,eff
-und Warmwasser QW mit den Nutzungsgraden η der gewählten Wärmeer zeugungen dividiert und mit dem Gewichtungsfaktor g der eingesetzten
+und Warmwasser QW mit den Nutzungsgraden η der gewählten Wärmeerzeugungen dividiert und mit dem Gewichtungsfaktor g der eingesetzten
 Energieträger multipliziert sowie der ebenfalls mit dem entsprechenden
 Gewichtungsfaktor g gewichtete Elektrizitätsaufwand für Lüftung und Klimatisierung ELK addiert.
 2
@@ -699,6 +699,41 @@ für Grossverbraucher zumutbar, wenn sie dem Stand der Technik entsprechen sowie
 mit wesentlichen betrieblichen Nachteilen verbunden sind.
 1
 
+Art. 11d * Befreiung von den Bewilligungsgebühren bei förderungswürdigen Anlagen
+Gemäss Artikel 26 Absatz 5 der Verordnung zum Energiegesetz von den
+Bewilligungsgebühren befreit sind Anlagen zur Wärmegewinnung, die:
+a.
+massgeblich zur Versorgung von in der kommunalen Energieplanung ausgewiesenen Prioritätsgebieten für Fernwärme beitragen;
+und
+b.
+im Jahresmittel zu mehr als 75 Prozent mit Wärme aus erneuerbaren Energien betrieben werden.
+2
+Für weitere Anlagen zur Wärme- oder Kältegewinnung kann im Einzelfall eine ganze oder teilweise Befreiung von den Bewilligungsgebühren erfolgen,
+wenn an ihnen ein öffentliches Interesse besteht.
+1
+
+Art. 11e * Befreiung von der jährlichen Abgabe
+Gemäss Artikel 6 Absatz 1a des Energiegesetzes von der jährlichen Abgabe befreit sind:
+a.
+nicht-freistehende Fotovoltaikanlagen an oder auf Gebäuden und
+Infrastrukturanlagen (bspw. Parkplätzen, Lärmschutzwänden,
+Staumauern, Lawinenverbauungen);
+b.
+freistehende Fotovoltaikanlagen, die für die Winterstromproduktion optimiert sind.
+1
+
+3)
+
+Beitrittsbeschluss RR 30. Mai 2006 per 1. Juli 2006; GS VII E/2
+
+13
+
+VII E/1/2/1
+Für weitere Anlagen der Alternativenergie und Betriebe mit grosser volkswirtschaftlicher oder kommunaler Bedeutung kann im Einzelfall eine ganze
+oder teilweise Befreiung von der jährlichen Abgabe erfolgen, wenn an ihnen
+ein öffentliches Interesse besteht.
+2
+
 6 Schlussbestimmungen *
 Art. 12
 
@@ -725,15 +760,11 @@ Rechtsmittelverfahren richten sich nach dem Recht, welches für den erstinstanzl
 Art. 13 *
 1
 
-3)
-
 Inkrafttreten
 
 Diese Verordnung tritt auf den 1. Oktober 2001 in Kraft.
 
-Beitrittsbeschluss RR 30. Mai 2006 per 1. Juli 2006; GS VII E/2
-
-13
+14
 
 VII E/1/2/1
 
@@ -1118,7 +1149,7 @@ geändert
 
 SBE XI/4 278
 
-14
+15
 
 VII E/1/2/1
 Beschluss
@@ -1541,7 +1572,7 @@ eingefügt
 
 SBE 2022 60
 
-15
+16
 
 VII E/1/2/1
 Beschluss
@@ -1904,7 +1935,27 @@ aufgehoben
 
 SBE 2022 60
 
-16
+11.11.2025
+
+01.01.2026
+
+Art. 11d
+
+eingefügt
+
+SBE 2025 40
+
+11.11.2025
+
+01.01.2026
+
+Art. 11e
+
+eingefügt
+
+SBE 2025 40
+
+17
 
 VII E/1/2/1
 
@@ -2289,7 +2340,7 @@ geändert
 
 SBE 2022 60
 
-17
+18
 
 VII E/1/2/1
 Element
@@ -2712,7 +2763,7 @@ eingefügt
 
 SBE 2022 60
 
-18
+19
 
 VII E/1/2/1
 Element
@@ -2945,6 +2996,26 @@ eingefügt
 
 SBE XI/4 278
 
+Art. 11d
+
+11.11.2025
+
+01.01.2026
+
+eingefügt
+
+SBE 2025 40
+
+Art. 11e
+
+11.11.2025
+
+01.01.2026
+
+eingefügt
+
+SBE 2025 40
+
 Titel 6
 
 21.03.2006
@@ -3075,7 +3146,7 @@ aufgehoben
 
 SBE 2022 60
 
-19
+20
 
 Anhang 2
 
