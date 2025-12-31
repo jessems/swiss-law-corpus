@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.610"
 title: "Archivgesetz"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/86267/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17547"
 format: "pdf-layout"
 ---
@@ -38,7 +38,7 @@ beschliesst:
 
 <sup>3</sup> Vorbehalten bleiben besondere Bestimmungen eidgenössischer und kantonaler Erlasse.
 
-###### § 2 Begriffe
+###### § 2[^2] Begriffe
 
 <sup>1</sup> Im Sinne dieses Gesetzes sind:
 
@@ -49,7 +49,7 @@ beschliesst:
 - e) Archivgut: Unterlagen, die das Archiv als archivwürdig bewertet und zur Aufbewahrung übernommen hat;
 - f) Archivierung: Dauerhafte Aufbewahrung, Erschliessung und Vermittlung von Archivgut öffentlicher Organe für rechtliche, administrative, kulturelle und wissenschaftliche Zwecke.
 
-<sup>2</sup> Die Schwyzer Kantonalbank, die Ausgleichskasse Schwyz, die IV-Stelle Schwyz und die Familienausgleichskasse Schwyz fallen nicht unter öffentliche Organe im Sinne dieses Gesetzes.
+<sup>2</sup> Die Schwyzer Kantonalbank und die Sozialversicherungsanstalt Schwyz fallen nicht unter öffentliche Organe im Sinne dieses Gesetzes.
 
 # II. Zuständigkeiten
 
@@ -67,7 +67,7 @@ beschliesst:
 
 <sup>1</sup> Bezirke, Gemeinden und die weiteren öffentlichen Organe haben eigene oder gemeinsame Archive zu führen. Sie regeln die Organisation ihrer Archive selber.
 
-<sup>2</sup> Die Archive können unter Beachtung von § 20 des Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz vom 23. Mai 2007 (ÖDSG)[^2] Unterlagen durch Dritte archivieren oder auswerten lassen. Das Staatsarchiv ist vorgängig beizuziehen.
+<sup>2</sup> Die Archive können unter Beachtung von § 20 des Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz vom 23. Mai 2007 (ÖDSG)[^3] Unterlagen durch Dritte archivieren oder auswerten lassen. Das Staatsarchiv ist vorgängig beizuziehen.
 
 ###### § 5 3. Aufgaben der Archive
 
@@ -202,13 +202,13 @@ Die Bundesbriefe von 1291 bis 1513, die Freiheitsbriefe der Schwyzer ab 1240, be
 
 ###### § 22 Verfahrensrecht
 
-Verfahren und Rechtsschutz richten sich nach dem Verwaltungsrechtspflegegesetz[^3] und dem Justizgesetz[^4].
+Verfahren und Rechtsschutz richten sich nach dem Verwaltungsrechtspflegegesetz[^4] und dem Justizgesetz[^5].
 
 ###### § 23 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz vom 23. Mai 2007[^5]
+- a) Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz vom 23. Mai 2007[^6]
 
 § 22 Abs. 1 und 2
 
@@ -216,7 +216,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 Abs. 2 wird aufgehoben.
 
-- b) Gesetz über die Organisation der Gemeinden und Bezirke vom 29. Oktober 1969[^6]
+- b) Gesetz über die Organisation der Gemeinden und Bezirke vom 29. Oktober 1969[^7]
 
 § 41 Abs. 2
 
@@ -228,12 +228,13 @@ Abs. 2 wird aufgehoben.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt und bestimmt den Zeitpunkt des Inkrafttretens.[^7]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt und bestimmt den Zeitpunkt des Inkrafttretens.[^8]
 
-[^1]: GS 24-57.
-[^2]: SRSZ 140.410.
-[^3]: SRSZ 234.110.
-[^4]: SRSZ 231.110.
-[^5]: SRSZ 140.410.
-[^6]: SRSZ 152.100.
-[^7]: 1. April 2016 (Abl 2016 563).
+[^1]: GS 24-57 mit Änderungen vom 21. Mai 2025 (Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung, GS 27-67c).
+[^2]: Abs. 2 in der Fassung vom 21. Mai 2025.
+[^3]: SRSZ 140.410.
+[^4]: SRSZ 234.110.
+[^5]: SRSZ 231.110.
+[^6]: SRSZ 140.410.
+[^7]: SRSZ 152.100.
+[^8]: 1. April 2016 (Abl 2016 563); Änderungen vom 21. Mai 2025 am 1. Januar 2026 (Abl 2025 2274) in Kraft getreten.
