@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.200"
 title: "Gesetz über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254716/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256941/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1323"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Berufs- und Weiterbildung (GBW)
-Vom 6. März 2007 (Stand 1. August 2025)
+Vom 6. März 2007 (Stand 1. Januar 2026)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 66 des Bundesgesetzes über die Berufsbildung (Berufsbildungsgesetz, BBG) vom 13. Dezember 2002 1) sowie die §§ 30 Abs. 2–4 und 32 der
@@ -625,21 +625,20 @@ Grundbildung
 § 47
 Pauschalbeitrag
 1
-Der Pauschalbeitrag des Kantons für die gemäss § 15 bezeichneten Berufsfachschulen ergibt sich aus der Multiplikation der Anzahl Lernenden in aargauischen
-Lehrverhältnissen mit der Pflichtlektionenpauschale und einer durchschnittlichen
-Jahrespflichtlektionenzahl für jede Lernende beziehungsweise jeden Lernenden.
-Dasselbe gilt in Bezug auf Lernende mit Wohnsitz im Kanton Aargau, die ein
-Angebot der Vorbereitung auf die berufliche Grundbildung, einen Lehrgang zur
-Vorbereitung auf die eidgenössische Berufsmaturität für gelernte Berufsleute (BM
-II) oder einen Lehrgang der beruflichen Grundbildung für Erwachsene (Nachholbildung) an einer gemäss § 15 bezeichneten Berufsfachschule nutzen. *
+Der Pauschalbeitrag des Kantons für die gemäss § 15 bezeichneten Berufsfachschulen ergibt sich aus der Multiplikation der Anzahl Ler-nenden mit der Pflichtlektionenpauschale und einer durchschnittlichen Jahrespflichtlektionenzahl für jede
+Lernende beziehungsweise jeden Lernenden. *
 2
-Der Regierungsrat regelt Auszahlungsmodalitäten und Berechnung der durchschnittlichen Jahrespflichtlektionenzahl in den verschiedenen Bildungsgängen der
-beruflichen Grundbildung und Vorbereitung auf die berufliche Grundbildung.
+Der Regierungsrat regelt durch Verordnung die Einzelheiten zur Ermittlung des
+Pauschalbeitrags sowie für folgende Angebote: *
+a) * Vorbereitung auf die berufliche Grundbildung,
+b) * berufliche Grundbildung,
+c) * Lehrgang zur eidgenössischen Berufsmaturität für gelernte Berufsleute (BM
+II),
+d) * berufliche Grundbildung für Erwachsene (Nachholbildung)
+e) * Repetierende in den vorgenannten Angeboten.
 3
-Der Regierungsrat kann für bestimmte kantonale Angebote Ausnahmen von der
-Berechnung des Pauschalbeitrags vorsehen, namentlich für die Berufsfachschulen an
-stationären Einrichtungen und Anstalten, für die Handelsmittelschulen und für die
-Vorbereitung auf die berufliche Grundbildung. *
+…*
+
 14
 
 422.200
@@ -661,11 +660,13 @@ c) * die Entwicklung des Indexes der Konsumentenpreise.
 Gemeindebeiträge bei innerkantonalem Schulbesuch
 1
 Die Wohnsitzgemeinden der Lernenden in aargauischen Lehrverhältnissen bezahlen für deren innerkantonalen Schulbesuch einen Gemeindebeitrag. Dieser deckt die
-aufgrund der Kosten- und Leistungsrechnung ermittelten Betriebskosten des dem
-Rechnungsjahr vorausgehenden Jahres, abzüglich des Kantonsbeitrags, weiterer Einnahmen und zuviel erwirtschafteten Betriebsüberschüssen gemäss § 50a. *
+voraussichtlichen Betriebskosten gemäss dem vom Schulvorstand genehmigten Budget, abzüglich des Kantonsbeitrags, weiterer Einnahmen und zu viel erwirtschafteten
+Betriebsüberschüssen gemäss § 50a. *
 1bis
-Für die Verzinsung der Amortisationskosten für grosszyklische Sanierungen sowie für Neu- und Umbauten ist der am 30. Juni des Rechnungsjahres geltende Zinsfuss der AKB für Darlehen an öffentlich-rechtliche Körperschaften abzüglich
-0,25 Prozentpunkte massgebend. *
+Für die Verzinsung der Amortisationskosten für grosszyklische Sanierungen sowie für Neu- und Umbauten ist der am 30. Juni des Rechnungsjahres geltende Hypothekarische Referenzzinssatz des Bundesamtes für Wohnungswesen (BWO) abzüglich 0,25 Prozentpunkte massgebend. *
+1ter
+Der Regierungsrat regelt durch Verordnung die Verzinsung mit einem vergleichbaren Instrument, sollte der Hypothekarische Referenzzinssatz nicht mehr geführt
+werden. *
 2
 Bei ausserkantonalem Wohnsitz der Lernenden in aargauischen Lehrverhältnissen
 treten die Lehrortsgemeinden an die Stelle der Wohnsitzgemeinden.
@@ -683,16 +684,13 @@ stationären Einrichtungen und Anstalten, die andere Berufsfachschulen besuchen.
 Für kantonale Angebote in der beruflichen Grundbildung kann der Regierungsrat
 Gemeindebeiträge bestimmen, die sich aus dem Durchschnitt der Gemeindebeiträge
 der nichtkantonalen Berufsfachschulen per 30. Juni 2007 ergeben. *
-7
-Der Regierungsrat passt den gemäss Absatz 6 errechneten Beitrag der Lohnentwicklung nach § 12 Abs. 1 des Dekrets über die Löhne der Lehrpersonen (Lohndekret Lehrpersonen, LDLP) vom 24. August 2004 4) an. *
-
-4)
-
-SAR 411.210
 
 15
 
 422.200
+7
+
+Der Regierungsrat passt den gemäss Absatz 6 errechneten Beitrag der Lohnentwicklung nach § 12 Abs. 1 des Dekrets über die Löhne der Lehrpersonen (Lohndekret Lehrpersonen, LDLP) vom 24. August 2004 4) an. *
 § 50
 Gemeindebeiträge bei ausserkantonalem Schulbesuch
 1
@@ -713,11 +711,11 @@ Grundbildung dienenden Rücklagenfonds zu bilden. Dieser ist in der Bilanz als
 zweckgebundenes Kapital auszuweisen.
 2
 Der Rücklagenfonds wird mit Betriebsüberschüssen geäufnet. Er darf höchstens
-10 % der sich aus der Kosten- und Leistungsrechnung ergebenden Schulbetriebskosten der beruflichen Grundbildung betragen. Darüber hinausgehende Überschüsse
-sind im Folgejahr vom Gemeindebeitrag abzuziehen.
+30 % der sich aus der Kosten- und Leistungsrechnung ergebenden, jährlichen Schulbetriebskosten der beruflichen Grundbildung betragen. Darüber hinausgehende
+Überschüsse sind im Folgejahr vom Gemeindebeitrag abzuziehen. *
 3
 Fehlbeträge sind mit den Mitteln des Rücklagenfonds zu decken. Bei wiederholten
-Betriebsdefiziten sind in der Leistungsvereinbarung geeignete Massnahmen festzuhalten.
+Betriebsdefiziten sind im Leistungsvertrag geeignete Massnahmen festzuhalten. *
 § 51
 Qualifikationsverfahren
 1
@@ -729,6 +727,14 @@ Der Regierungsrat regelt in Berücksichtigung des Aufwands gemäss Bildungsveror
 Kosten, die Übernahme der Organisations- und Expertenkosten, deren Anpassungskriterien sowie den Abrechnungsmodus.
 3
 Materialkosten und Raummieten, die im Rahmen der Qualifikationsverfahren anfallen, sind von den Anbietern der Bildung in beruflicher Praxis zu bezahlen.
+
+4)
+
+16
+
+SAR 411.210
+
+422.200
 § 52
 Kantonsbeitrag an aargauische Schulen für ausserkantonale Lernende
 1
@@ -736,10 +742,6 @@ Der Kanton kann Beiträge an öffentliche aargauische Schulen leisten, sofern di
 durch Vereinbarung mit anderen Kantonen festgelegten Schulgelder die verbleibenden Kosten nicht decken.
 2
 Der Regierungsrat regelt Leistungsvoraussetzungen und Höhe der Beiträge.
-
-16
-
-422.200
 § 53
 
 Überschuss aus Auflösung einer
@@ -780,15 +782,16 @@ Die Wohn- beziehungsweise Lehrortsgemeinden übernehmen 40 % der anrechenbaren I
 …*
 3
 Der Gemeindebeitrag richtet sich nach der Anzahl Lernenden mit Wohnsitz beziehungsweise Lehrort auf ihrem Gebiet.
+
+17
+
+422.200
 § 55a * Nicht anrechenbare Infrastrukturkosten
 1
 Die nicht anrechenbaren Kosten für grosszyklische Sanierungen sowie für Neuund Umbauten von öffentlichen Berufsfachschulen werden von der Eigentümerschaft übernommen.
 2
 Die nicht anrechenbaren Mieten von öffentlichen Berufsfachschulen werden von
 der Standortgemeinde übernommen.
-17
-
-422.200
 § 56
 Zweckbestimmung
 1
@@ -1440,6 +1443,19 @@ Beschluss
 05.11.2024
 05.11.2024
 05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
 
 26
 
@@ -1476,6 +1492,19 @@ Inkrafttreten
 01.08.2025
 01.08.2025
 01.08.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.08.2025
 01.08.2025
 01.08.2025
@@ -1526,6 +1555,19 @@ Titel 2.2.2.
 § 28 Abs. 2
 § 44 Abs. 1
 § 46b
+§ 47 Abs. 1
+§ 47 Abs. 2
+§ 47 Abs. 2, lit. a)
+§ 47 Abs. 2, lit. b)
+§ 47 Abs. 2, lit. c)
+§ 47 Abs. 2, lit. d)
+§ 47 Abs. 2, lit. e)
+§ 47 Abs. 3
+§ 49 Abs. 1
+§ 49 Abs. 1bis
+§ 49 Abs. 1ter
+§ 50a Abs. 2
+§ 50a Abs. 3
 § 54 Abs. 1
 § 54 Abs. 6
 § 58 Abs. 1
@@ -1578,6 +1620,19 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1594,6 +1649,19 @@ aufgehoben
 aufgehoben
 
 AGS Fundstelle
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
 2025/04-04
 2025/04-04
 2025/04-04
@@ -1704,10 +1772,10 @@ Titel 2.2.2.
 § 46b
 § 46a
 § 47 Abs. 1
-§ 47 Abs. 3
-§ 48 Abs. 3
-§ 48 Abs. 3, lit. a)
-§ 48 Abs. 3, lit. b)
+§ 47 Abs. 1
+§ 47 Abs. 2
+§ 47 Abs. 2, lit. a)
+§ 47 Abs. 2, lit. b)
 
 Beschluss
 06.03.2007
@@ -1767,10 +1835,10 @@ Beschluss
 05.11.2024
 19.09.2023
 26.06.2007
-20.10.2015
-20.10.2015
-20.10.2015
-20.10.2015
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
 
 Inkrafttreten
 01.01.2008
@@ -1830,10 +1898,10 @@ Inkrafttreten
 01.08.2025
 01.07.2024
 01.01.2008
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Änderung
 Erstfassung
@@ -1956,24 +2024,37 @@ AGS Fundstelle
 2025/04-04
 2024/04-01
 2007 S. 332
-2016/3-02
-2016/3-02
-2016/3-02
-2016/3-02
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
 
 27
 
 422.200
 Element
+§ 47 Abs. 2, lit. c)
+§ 47 Abs. 2, lit. d)
+§ 47 Abs. 2, lit. e)
+§ 47 Abs. 3
+§ 47 Abs. 3
+§ 48 Abs. 3
+§ 48 Abs. 3, lit. a)
+§ 48 Abs. 3, lit. b)
 § 48 Abs. 3, lit. c)
 § 49 Abs. 1
+§ 49 Abs. 1
 § 49 Abs. 1bis
+§ 49 Abs. 1bis
+§ 49 Abs. 1ter
 § 49 Abs. 5
 § 49 Abs. 6
 § 49 Abs. 7
 § 50 Abs. 2
 § 50 Abs. 3
 § 50a
+§ 50a Abs. 2
+§ 50a Abs. 3
 § 54 Abs. 1
 § 54 Abs. 1
 § 54 Abs. 2
@@ -2017,15 +2098,28 @@ Titel 8bis.
 28
 
 Beschluss
+05.11.2024
+05.11.2024
+05.11.2024
+20.10.2015
+05.11.2024
 20.10.2015
 20.10.2015
 20.10.2015
+20.10.2015
+20.10.2015
+05.11.2024
+20.10.2015
+05.11.2024
+05.11.2024
 20.10.2015
 26.06.2007
 26.06.2007
 26.06.2007
 20.10.2015
 20.10.2015
+05.11.2024
+05.11.2024
 20.10.2015
 05.11.2024
 20.10.2015
@@ -2067,15 +2161,28 @@ Beschluss
 20.10.2015
 
 Inkrafttreten
+01.01.2026
+01.01.2026
+01.01.2026
+01.08.2016
+01.01.2026
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2016
+01.08.2016
+01.01.2026
+01.08.2016
+01.01.2026
+01.01.2026
 01.08.2016
 01.01.2008
 01.01.2008
 01.01.2008
 01.08.2016
 01.08.2016
+01.01.2026
+01.01.2026
 01.08.2016
 01.08.2025
 01.08.2016
@@ -2118,6 +2225,17 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -2126,6 +2244,8 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2167,15 +2287,28 @@ eingefügt
 aufgehoben
 
 AGS Fundstelle
+2025/04-04
+2025/04-04
+2025/04-04
+2016/3-02
+2025/04-04
 2016/3-02
 2016/3-02
 2016/3-02
+2016/3-02
+2016/3-02
+2025/04-04
+2016/3-02
+2025/04-04
+2025/04-04
 2016/3-02
 2007 S. 332
 2007 S. 332
 2007 S. 333
 2016/3-02
 2016/3-02
+2025/04-04
+2025/04-04
 2016/3-02
 2025/04-04
 2016/3-02
