@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/565"
 title: "Ordonnance du SEFRI du 15 septembre 2023 sur la formation professionnelle initiale des professions avec CFC dans le champ professionnel «logistique»"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/565/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2023-565-20240401-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/565/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2023-565-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>des professions avec CFC <br>dans le champ professionnel «logistique»
 
-du 15 septembre 2023 (État le 1<sup>er</sup> avril 2024)
+du 15 septembre 2023 (État le 1<sup>er</sup> janvier 2026)
 
 | 95512 | Logisticienne CFC / Logisticien CFC Logistikerin EFZ / Logistiker EFZ Impiegata in logistica AFC / Impiegato in logistica AFC |
 |---|---|
@@ -229,7 +229,7 @@ L’enseignement obligatoire dispensé à l’école professionnelle comprend 10
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -274,7 +274,7 @@ Les jours et les contenus sont répartis sur 3 à 6 cours comme suit:
 
 ###### Art. 10
 
-<sup>1</sup> Un plan de formation[^10] édicté par l’organisation du monde du travail compétente est disponible pour chacune des deux professions à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^11] édicté par l’organisation du monde du travail compétente est disponible pour chacune des deux professions à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -410,7 +410,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 2 | Organisation des mandats Conception et optimisation des tâches Préparation et conduite dans le cadre des mouvements de manœuvre | 40 % |
 | 3 | Entretien professionnel | 20 % |
 
-- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
+- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^12] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
@@ -537,7 +537,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 26 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 9 novembre 2015 sur la formation professionnelle initiale de logisticienne / logisticien avec certificat fédéral de capacité (CFC)[^12] est abrogée.
+L’ordonnance du SEFRI du 9 novembre 2015 sur la formation professionnelle initiale de logisticienne / logisticien avec certificat fédéral de capacité (CFC)[^14] est abrogée.
 
 ###### Art. 27 Dispositions transitoires et première application de dispositions particulières
 
@@ -559,7 +559,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2024.
 [^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^7]: RS 741.51
 [^8]: RS 742.141.21
-[^9]: RS 412.101.241
-[^10]: Les plans de formation du 15 septembre 2023 sont disponibles dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^11]: RS 412.101.241
-[^12]: [RO 2015 5569; 2017 7331 ch. I 21, II 21 et III 7; 2018 2757]
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: Les plans de formation du 15 septembre 2023 sont disponibles dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^12]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^13]: RS 412.101.241
+[^14]: [RO 2015 5569; 2017 7331 ch. I 21, II 21 et III 7; 2018 2757]
