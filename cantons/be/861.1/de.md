@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "861.1"
 title: "Gesetz über die Sozialhilfe im Asyl- und Flüchtlingsbereich"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/253859/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257042/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32691"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Sozialhilfe im Asyl- und Flüchtlingsbereich (SAFG)
-vom 03.12.2019 (Stand 01.07.2020)
+vom 03.12.2019 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 29 und 38 der Kantonsverfassung (KV) 1), gestützt auf
@@ -596,7 +596,7 @@ Wirkung. Im Übrigen richtet sich das Verfahren nach dem VRPG.
 4.2.3 Notlage
 Art. 31
 1
-In Notlagen kommen die Bestimmungen des Kantonalen Bevölkerungsschutz- und Zivilschutzgesetzes vom 19. März 2014 (KBZG)8) zur Anwendung.
+In Notlagen kommen die Bestimmungen des Kantonalen Bevölkerungsschutzgesetzes vom 11. September 2024 (KBSG)8) zur Anwendung. *
 
 4.2.4 Entschädigung
 Art. 32
@@ -1058,18 +1058,23 @@ Inkraftsetzung auf den 1. Juli 2020
 Änderungstabelle - nach Beschluss
 Beschluss
 03.12.2019
+11.09.2024
 
 Inkrafttreten
 01.07.2020
+01.01.2026
 
 Element
 Erlass
+Art. 31 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 20-053
+25-102
 
 861.1
 
@@ -1078,15 +1083,20 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 31 Abs. 1
 
 Beschluss
 03.12.2019
+11.09.2024
 
 Inkrafttreten
 01.07.2020
+01.01.2026
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 20-053
+25-102
