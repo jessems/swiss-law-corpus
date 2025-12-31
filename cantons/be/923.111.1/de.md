@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "923.111.1"
 title: "Direktionsverordnung über die Fischerei"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/253688/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257044/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19550"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Direktionsverordnung
 über die Fischerei (FiDV)
-vom 22.09.1995 (Stand 01.01.2024)
+vom 22.09.1995 (Stand 01.01.2026)
 
 Die Volkswirtschaftsdirektion des Kantons Bern,
 gestützt auf Artikel 68 Absatz 3 des Fischereigesetzes vom 21. Juni 1995
@@ -258,8 +258,8 @@ Es dürfen behändigt werden
 a
 
 pro Tag höchstens
-1
-6 Edelfische (Äschen, Forellen, Saiblinge), wovon höchstens 2 Äschen sowie aus Brienzer-, Thuner- und Bielersee höchstens 3 Forellen,
+1 * insgesamt 6 Forellen und Saiblinge, wovon höchstens 3 Forellen aus
+Brienzer-, Thuner- und Bielersee,
 2
 5 Hechte,
 3
@@ -274,17 +274,76 @@ höchstens 15 Felchen aus dem Thunersee,
 
 6
 
-b
-
-pro Kalenderjahr jedoch höchstens 150 Edelfische (Äschen, Forellen,
-Saiblinge), wovon höchstens 20 Äschen und 50 Bachforellen sowie aus
-Brienzer-, Thuner- und Bielersee höchstens 30 Forellen.
+b * pro Kalenderjahr insgesamt höchstens 150 Forellen und Saiblinge, wovon
+höchstens 50 Bachforellen sowie höchstens 30 Forellen aus Brienzer-,
+Thuner- und Bielersee.
 2
-Absatz 6 von Artikel 20 bleibt vorbehalten.
+…*
 3
 
 ...
 
+4
+
+Mit Sonderbewilligung gemäss Artikel 14a dürfen zudem behändigt werden *
+
+a
+b
+
+pro Tag höchstens 1 Äsche,
+pro Jahr höchstens 5 Äschen.
+
+Art. 14a *
+Sonderbewilligung für Äschenfischerei
+1
+Die Befischung und die Entnahme von Äschen in Patentgewässern sind nur
+mit einer Sonderbewilligung erlaubt. Abweichende Bestimmungen von interkantonalen Vereinbarungen in Grenzgewässerstrecken bleiben vorbehalten.
+2
+
+Die Sonderbewilligung ist Inhaberinnen und Inhabern von Jahrespatenten
+vorbehalten; sie kann in der elektronischen Fischerei-App gelöst oder in Papierform beim Fischereiinspektorat bezogen werden.
+3
+
+Die Sonderbewilligung gilt vom 1. Oktober bis zum 31. Dezember. Die Äschenfischerei und die Entnahme von Äschen sind nur in folgenden Gewässerabschnitten erlaubt:
+a
+
+Aare vom Ausfluss aus dem Brienzersee bis 60 m oberhalb des Nadelwehrs des Elektrizitätswerks Interlaken (Beginn Schongebiet beim Nadelwehr bei Interlaken Unterseen),
+b
+Schifffahrtskanal Interlaken,
+c
+Aare vom Stauwehr des Kraftwerks Thun bis zur Schützenfahrbrücke bei
+Münsingen,
+d
+Aare von der Auguetbrücke bei Muri bis zum Stauwehr Engehalde,
+e
+Aare von der Tiefenaubrücke bis zur Strassenbrücke in Hagneck einschliesslich der dazwischenliegenden Aarestauseen,
+f
+Saane von der Kantonsgrenze Bern/Freiburg bei Bösingen bis zur Mündung in die Aare,
+g
+Alte Aare.
+4
+In allen übrigen Patentgewässern sind die Äschenfischerei und die Entnahme
+von Äschen verboten.
+5
+
+Die Fischerei ist mit einem einzigen Köder mit einfachem Haken gestattet. In
+der Aare von der Tiefenaubrücke bis zur Fähre Zehendermätteli ist nur die Fliegenfischerei mit der Fliegenrute und künstlichen Fliegen und Nymphen gestattet.
+
+7
+
+923.111.1
+
+6
+
+Die Äschenfischerei ist nach dem Behändigen einer Äsche am betreffenden
+Tag einzustellen; die Sonderbewilligung erlischt nach dem Behändigen von
+fünf Äschen. Im Rahmen der Sonderfischerei mitgefangene andere Fischarten
+dürfen behändigt werden, sofern sie den Schonbestimmungen entsprechen.
+7
+
+Die Sonderbewilligung kann weitere verschärfende Vorschriften enthalten.
+Insbesondere kann sie weitere räumliche Einschränkungen sowie Fangquoten
+pro Gewässerabschnitt umfassen.
 Art. 15 Köderfische und Fischnährtiere
 1 Grundsatz
 1
@@ -298,17 +357,7 @@ Jahrespatents, das den Köderfischfang einschliesst.
 
 Der Verkauf von in Regalgewässern gefangenen Köderfischen und
 Fischnährtieren ist verboten.
-Art. 16 2 Anforderungen
-1
-Wer lebende Köderfische hältert oder damit angelt, benötigt einen Sachkundenachweis.
-2
-
-...
-
-3
-
-...
-
+Art. 16 * …
 Art. 17 3 Fanggeräte
 1
 Personen, die im Besitz eines Sachkundenachweises und eines Jahrespatents sind, das den Köderfischfang einschliesst, dürfen diesen betreiben mit
@@ -324,12 +373,8 @@ einem Unterfangnetz mit höchstens 60 cm Lichtöffnung.
 d
 ...
 2
-Lebende Köderfische dürfen nur in dem Patentgewässer verwendet und zurückversetzt werden, in dem sie gefangen worden sind.
-
-7
-
-923.111.1
-
+Nicht konservierte Köderfische dürfen nur in dem Patentgewässer verwendet
+und zurückversetzt werden, in dem sie gefangen worden sind. *
 Art. 18 4 Einschränkungen
 1
 Pro Tag dürfen höchstens 30 Groppen, 50 Elritzen und 100 andere Köderfische behändigt werden.
@@ -337,59 +382,18 @@ Pro Tag dürfen höchstens 30 Groppen, 50 Elritzen und 100 andere Köderfische b
 
 Groppen dürfen nur vom 10. März bis zum 31. Oktober gefangen werden.
 
+923.111.1
 3
 
-Es ist verboten
+…*
 
-a
-b
-
-aus dem Tal lebende Köderfische an Bergseen mitzubringen,
-in Bergseen gefangene Köderfische ins Tal mitzunehmen.
 4
-Die Verwendung lebender Köderfische ist verboten
-a
-b
-c
-d
 
-bei der Schleppangelei,
-in sämtlichen Fliessgewässern,
-in allen stehenden Gewässern oberhalb 800 m ü.M.,
-in allen stehenden Gewässern mit einer Oberfläche von mehr als 30 Hektaren.
+Das Fischen mit lebenden Köderfischen ist verboten. *
+
 5
-Die Verwendung lebender Köderfische ist in Abweichung von Absatz 4 erlaubt
-a
-b
 
-c
-
-d
-
-e
-f
-g
-h
-i
-
-im Bielersee im Uhrzeigersinn entlang des Ufers von der Schiffländte Tüscherz bis zur Schiffländte Neuenstadt jeweils bis in eine Wassertiefe von
-10 Metern,
-im Thunersee im Uhrzeigersinn entlang des Ufers von der Schiffländte
-Sundlauenen bis zur Schiffländte Därligen und von der Schiffländte Einigen bis zur Schiffländte Hünibach jeweils bis in eine Wassertiefe von 10
-Metern,
-im Brienzersee am linken Ufer zwischen der Einmündung der Aare bis zur
-Einmündung der Lütschine an Stellen, wo Wasserpflanzen, Totholz (umgestürzte und versunkene Bäume) oder andere Unterwasserhindernisse
-dominieren,
-in den in Artikel 1 Absätzen 2 und 3 FiV genannten Berg- und Stauseen
-an Stellen, wo Wasserpflanzen, Totholz (umgestürzte und versunkene
-Bäume) oder andere Unterwasserhindernisse (z.B. Bojenfelder) dominieren,
-im Zihlkanal,
-im Rewag-Altarm beim Zusammenfluss von Aare und Saane,
-in der Alten Aare im sogenannten Häftli,
-im Moossee bei Moosseedorf,
-im Amsoldingersee, wo Wasserpflanzen, Totholz oder andere Unterwasserhindernisse dominieren.
-
-923.111.1
+…*
 
 8
 
@@ -432,6 +436,18 @@ angeln wie die Jahrespatentinhaberin oder der Jahrespatentinhaber.
 Der Fangertrag der Jahrespatentinhaberin oder des Jahrespatentinhabers
 und des Gastes müssen in die gleiche Fischfangstatistik eingetragen werden
 und dürfen zusammen die festgelegten Höchstmengen nicht überschreiten.
+Art. 19b *
+Mitfischen von Kindern
+1
+Maximal zwei Kinder dürfen bis zu ihrem vollendeten 12. Altersjahr unter Aufsicht und Verantwortung einer Inhaberin oder eines Inhabers eines Jahrespatents mit je einer Rute ohne besonderes Gastpatent mitfischen.
+2
+
+Im Übrigen gelten dieselben Bedingungen wie für Gäste gemäss Artikel 19a.
+
+9
+
+923.111.1
+
 Art. 20 Besondere Vorschriften für einzelne Gewässer
 1 Brienzer-, Thuner- und Bielersee
 1
@@ -452,11 +468,6 @@ d
 Die Verwendung von Widerhaken ist für Berufsfischerinnen und Berufsfischer
 sowie Inhaberinnen und Inhaber eines Sachkundenachweises nach Artikel 10a
 gestattet.
-
-9
-
-923.111.1
-
 3
 
 Das Schäubli darf nur einen Angelhaken mit höchstens drei Schenkeln aufweisen.
@@ -471,7 +482,7 @@ Wohnort der Inhaberin oder des Inhabers versehen sein.
 
 6
 
-Im Thunersee ist das Fangen von Äschen ganzjährig untersagt.
+…*
 
 Art. 21 2 Bergseen
 1
@@ -493,7 +504,11 @@ je einem Schwimmer und einem Köder mit einfachem Angelhaken bis in eine
 Tiefe von höchstens drei Metern oder mit der Trockenfliege eingesetzt werden.
 4
 
-Das Weiterfischen nach dem Behändigen von sechs Edelfischen ist verboten.
+Das Weiterfischen nach dem Behändigen von sechs Edelfischen ist verboten. *
+
+923.111.1
+
+10
 
 Art. 22 3 Stauseen und Zihlkanal
 1
@@ -515,11 +530,6 @@ In den Aarestauseen zwischen Bielersee und der Kantonsgrenze bei Murgenthal ist 
 
 Vorbehalten bleiben abweichende Bestimmungen im Grenzgewässer des
 Zihlkanals gemäss Anhang 4.4.
-
-923.111.1
-
-10
-
 Art. 23 4 Fliessgewässer mit gemischtem Fischbestand
 1
 Das Patent berechtigt in Fliessgewässern mit gemischtem Fischbestand zur
@@ -549,33 +559,30 @@ Das Patent berechtigt in Fliessgewässern mit vorwiegendem Edelfischbestand zur 
 
 An Köderfischsystemen, Spinnern, Wobblern und dergleichen von weniger als
 10 cm Länge ist es verboten, mehr als zwei Angelhaken anzubringen.
+
+11
 3
+
+923.111.1
 
 Die Verwendung von Widerhaken ist verboten.
 
 4
 
-Das Weiterfischen nach dem Behändigen von sechs Edelfischen ist verboten.
-
+Das Weiterfischen nach dem Behändigen von sechs Edelfischen ist verboten. *
 5
 
 Das Fischen von fahrenden oder festgebundenen Wasserfahrzeugen und
 Flossen aus ist verboten.
 6
 
-Der Fischfang ist in der Emme und der Ilfis vom 16. März bis 15. September
-und in den übrigen Gewässern vom 16. März bis 30. September gestattet.
+…*
+
 7
 
-In der Aare (oberhalb des Osteingangs der Aareschlucht), im Fildrich, in der
-Kiene mit Gorneren- und Spiggenbach, in der Kirel, im Lombach, im Narrenbach, im Reichenbach, im Schwarzwasser, in der Kleinen Simme, in der Sorne,
-in der Suld, im Urbach und in der Zulg ist die Fischerei lediglich am Montag,
-Mittwoch und Samstag sowie am 16. März gestattet.
-
-11
-
-923.111.1
-
+In der Aare (oberhalb des Osteingangs der Aareschlucht), in der Emme (oberhalb der Ilfismündung), im Fildrich, in der Kiene mit Gorneren- und Spiggenbach, in der Kirel, im Lombach, im Narrenbach, im Reichenbach, im Schwarzwasser, in der Kleinen Simme, in der Sorne, in der Suld, im Urbach und in der
+Zulg ist die Fischerei lediglich am Montag, Mittwoch und Samstag sowie am
+16. März gestattet. *
 Art. 24a 6 Pachtgewässer und Gewässer mit privatem Fischereirecht
 1
 Die in den Artikeln 20 bis 22 aufgeführten Ausnahmen vom Verbot der Verwendung von Angelhaken mit Widerhaken gelten auch für entsprechende
@@ -605,6 +612,11 @@ Fanggeräte persönlich beteiligen.
 
 Gehilfinnen oder Gehilfen und Personen in Ausbildung sind der zuständigen
 Fischereiaufseherin oder dem zuständigen Fischereiaufseher zu melden.
+
+923.111.1
+
+12
+
 3
 
 Die Fischereiaufseherin oder der Fischereiaufseher kann in besonderen Fällen, wie Krankheit, Militärdienst und Ferien, einem Gehilfen oder einer Person
@@ -623,11 +635,6 @@ im Patent geregelt.
 Art. 29 Bestimmungen der Maschenweiten
 1
 Die Maschenweiten von Netzen und Reusen bestimmen sich nach Anhang 5.
-
-923.111.1
-
-12
-
 Art. 30 Länge und Höhe der Netze
 1
 Niedere Netze dürfen eine Höhe von höchstens 2.50 m, hohe Netze eine solche von höchstens 7 m aufweisen.
@@ -655,6 +662,16 @@ Angelandete Fische dürfen nicht zurückversetzt werden und sind unter Vorbehalt
 Auf das sofortige Betäuben und Töten kann verzichtet werden, wenn Gründe
 nach Artikel 5b Absatz 1 Buchstaben a und b der eidgenössischen Verordnung
 vom 24. November 1993 zum Bundesgesetz über die Fischerei (VBGF)4) vorliegen.
+3)
+4)
+
+SR 455.1
+SR 923.01
+
+13
+
+923.111.1
+
 Art. 33 Besondere Fälle
 1
 Das Fischereiinspektorat kann vorübergehend Abweichungen von den ordentlichen Fangvorschriften anordnen, falls es die Bewirtschaftung erfordert.
@@ -671,16 +688,6 @@ Eine Pachtperiode dauert höchstens sechs Jahre.
 Das Fischereiinspektorat schreibt die zur Verpachtung geeigneten Gewässer
 öffentlich aus, sofern es sich nicht um Gewässer handelt, die ausschliesslich
 zum Zwecke des Laichfischfangs und der Aufzucht verpachtet werden.
-3)
-4)
-
-SR 455.1
-SR 923.01
-
-13
-
-923.111.1
-
 Art. 35 Gesuche
 1
 Gesuche um Abschluss eines Pachtvertrages sind an die zuständige Fischereiaufseherin oder den zuständigen Fischereiaufseher zu richten und müssen
@@ -705,6 +712,11 @@ Pflichteinsatz sowie
 Zahl der abzugebenden Fischereipässe und Gastkarten.
 2
 Das Fischereiinspektorat kann in begründeten Einzelfällen in der Pachturkunde oder mittels Verfügung das Fischen mit Netzen bewilligen.
+
+923.111.1
+
+14
+
 Art. 38 Kündigung
 1
 Das Fischereiinspektorat kann die Pacht beim Vorliegen wichtiger Gründe,
@@ -721,11 +733,6 @@ Der Kanton verpachtet Fischgewässer ohne Gewähr für den Fischbestand.
 Insbesondere haftet er nicht für Schäden infolge Anerkennung nachgewiesener Drittmannsrechte, höherer Gewalt, Hochwasser, Eisgang, Trockenheit,
 Gewässerverbauungen, Meliorationen, Rutschungen, Fischvergiftungen,
 Gewässerverunreinigungen und Schliessung von Industriekanälen.
-
-923.111.1
-
-14
-
 3
 
 Der Pächterin oder dem Pächter steht jedoch diesfalls das Recht zu, das
@@ -761,6 +768,11 @@ eines Sachkundenachweises ist.
 
 Personen, denen eine Gastkarte abgegeben wird, muss zusätzlich auch eine
 Sachkundeinformation abgegeben werden (Anhang 6 Ziff. 1).
+
+15
+
+923.111.1
+
 Art. 42 Zulässiger Preis
 1
 Unter Vorbehalt eines Zuschlages in Höhe von 25 Prozent darf der Preis für
@@ -773,11 +785,6 @@ Der Preis für eine Gastkarte darf 30 Franken nicht übersteigen.
 Art. 43 Bewilligung
 1
 Der Laichfischfang ist bewilligungspflichtig.
-
-15
-
-923.111.1
-
 2
 
 Das Gesuch um Erteilung der Bewilligung ist spätestens zwei Monate vor Beginn der Schonzeit bei der zuständigen Fischereiaufseherin oder beim zuständigen Fischereiaufseher einzureichen.
@@ -803,6 +810,10 @@ Art. 46 Laichfischfangstatistik
 des Besatzmaterials ist nach den Weisungen des Fischereiinspektorates eine
 Statistik zu führen.
 
+923.111.1
+
+16
+
 6 Schlussbestimmungen
 Art. 47 Aufhebung eines Erlasses
 1
@@ -812,10 +823,8 @@ Art. 48 Inkrafttreten
 Diese Direktionsverordnung tritt zusammen mit dem Fischereigesetz vom 21.
 Juni 1995 in Kraft.
 
-923.111.1
 Bern, 22. September 1995
 
-16
 Die Volkswirtschaftsdirektorin:
 Elisabeth Zölch Balmer
 Regierungsrätin
@@ -833,18 +842,148 @@ BAG 25-031 veröffentlicht.
 Änderungstabelle - nach Beschluss
 Beschluss
 22.09.1995
+20.10.2025
 
 Inkrafttreten
 01.01.2024
+01.01.2026
+
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Erlass
+Art. 14 Abs. 1, a,
+1
+Art. 14 Abs. 1, b
+Art. 14 Abs. 2
+Art. 14 Abs. 4
+Art. 14a
+Art. 16
+Art. 17 Abs. 2
+Art. 18 Abs. 3
+Art. 18 Abs. 4
+Art. 18 Abs. 4, a
+Art. 18 Abs. 4, b
+Art. 18 Abs. 4, c
+Art. 18 Abs. 4, d
+Art. 18 Abs. 5
+Art. 19b
+Art. 20 Abs. 6
+Art. 21 Abs. 4
+Art. 24 Abs. 4
+Art. 24 Abs. 6
+Art. 24 Abs. 7
+Anhang 1
+Anhang 3
+Anhang 4.1
+Anhang 4.2
+Anhang 4.4
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 25-031
+25-115
+
+geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+aufgehoben
+aufgehoben
+
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
 
 923.111.1
 
@@ -853,141 +992,289 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 14 Abs. 1, a,
+1
+Art. 14 Abs. 1, b
+Art. 14 Abs. 2
+Art. 14 Abs. 4
+Art. 14a
+Art. 16
+Art. 17 Abs. 2
+Art. 18 Abs. 3
+Art. 18 Abs. 4
+Art. 18 Abs. 4, a
+Art. 18 Abs. 4, b
+Art. 18 Abs. 4, c
+Art. 18 Abs. 4, d
+Art. 18 Abs. 5
+Art. 19b
+Art. 20 Abs. 6
+Art. 21 Abs. 4
+Art. 24 Abs. 4
+Art. 24 Abs. 6
+Art. 24 Abs. 7
+Anhang 1
+Anhang 3
+Anhang 4.1
+Anhang 4.2
+Anhang 4.4
 
 Beschluss
 22.09.1995
+20.10.2025
 
 Inkrafttreten
 01.01.2024
+01.01.2026
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 25-031
+25-115
+
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+20.10.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+aufgehoben
+aufgehoben
+
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
+25-115
 
 1
 
 923.111.1-A1
 
 Anhang 1 zu Artikel 3 Absatz 1 und 2
-(Stand 01.01.2024)
+(Stand 01.01.2026)
 
 Fangmindestmasse und Schonzeiten
 Fangmindestmasse und Schonzeiten betragen:
 Fischart
 
-a Äsche, gefangen in:
-1. Aare (von der Ausmündung aus dem Thunersee bis zur
-Kantonsgrenze in Murgenthal, Alte Aare, Bielersee und Aarestauseen) und Saane (von der Kantonsgrenze Freiburg/Bern bis zur Einmündung in die Aare)
-2. Aare Interlaken, einschliesslich Schifffahrtskanal Interlaken
-3. allen übrigen Gewässern
-
-Fangmindestmass bzw.
-Fangfenster *
+Fangmindestmass Schonzeit bzw.
+bzw. Fangfenster * Fangzeitraum †
 in cm
 
-Schonzeit bzw. Fangzeitraum †
-
-36
+a Äsche, gefangen in
+1. Aare (von der Ausmündung aus dem Thunersee bis zur
+Einmündung in den Bielersee einschliesslich dazwischenliegende Aarestauseen), Alte Aare und Saane
+(von der Kantonsgrenze Freiburg/Bern bis zur Einmün- 36
+dung in die Aare)
+2. Aare Interlaken einschliesslich Schifffahrtskanal Interlaken
 40
-30
+3. allen übrigen Patentgewässern
 
-01.01.-31.08.
-01.01.-31.08.
-01.01.-31.08.
+—
 
-Vorbehalten bleiben abweichende Fangmindestmasse und Schonzeiten in den Grenzgewässern zu den Kantonen Freiburg (Sense
-und Saane) sowie Solothurn (Aare) gemäss den Anhängen 4.1
-und 4.2.
-b Felchen, gefangen in:
+4. staatlichen Pachtgewässern und privaten Fischgewäs- 30
+sern
+
+b Felchen, gefangen in
 1. Brienzersee (mit der Angelrute)
-18
 2. Brienzersee (mit Netzen)
-18
-24
-3. Thunersee
-4. Bielersee
-5. alle übrigen Gewässer
 
-1
 2
 
-Diese Änderung gilt längstens bis zum 31. Dezember 2028.
-Diese Änderung gilt längstens bis zum 31. Dezember 2028.
+01.01.-30.09.
+ganzjährig
+01.01.-30.09.
 
-25
-23
-25
+18
 
 01.11.-31.12.
+
+18
+
+3. Thunersee
+
+25
+
 10.08.-20.09.
 („Brienzlig“)
 01.11.-31.12.
 („Felchen“)
-01.10.-31.12. 1
-01.11.-31.12. 2
+01.10.-31.12.1
+
+4. Bielersee
+
+23
+
+01.11.-31.12.2
+
+5. allen übrigen Gewässern
+
+25
+
 01.11.-31.12.
+
+24
+
+1
+
+01.01.-30.09.
+
+Diese Änderung gilt längstens bis zum 31. Dezember 2028.
+Diese Änderung gilt längstens bis zum 31. Dezember 2028.
 
 2
 
 923.111.1-A1
 
-c Bach- bzw. Seeforelle, gefangen in:
-1. Engstligen, Fildrich, Grischbach, Kiene mit Gorneren- und
-Spiggenbach, Kirel, Narrenbach, Reichenbach, Saane
-(Grenze VS/BE–Grenze BE/VD), Kleine Simme, Sorne, Suld,
-Urbach und allen staatlichen Pachtge-wässern und privaten
-Fischge-wässern des Oberlandes und des Berner Juras
-22
+c Bach- bzw. Seeforelle, gefangen in
+1. Engstligen, Fildrich, Grischbach, Kiene mit Gornerenund Spiggenbach, Kirel, Narrenbach, Reichenbach,
+Saane (Grenze VS/BE–Grenze BE/VD), Kleine Simme,
+Sorne, Suld, Urbach und allen staatlichen Pachtgewässern und privaten Fischgewässern des Oberlandes und 22
+des Berner Juras
+2. Emme (oberhalb der Heidbühlbrücke bei Eggiwil) und Il- 26
+fis
 
 01.10.-15.03.
 
-2. Emme (oberhalb der Heidbühl-brücke bei Eggiwil)
+01.10.-15.03.
 
-22
-
-16.09.-15.03.
-
-3. Ilfis
-
-24
-
-16.09.-15.03.
-
-4. Aare (vom Stauwehr Räterichs-bodensee bis zur Einmündung in den Brienzersee), Arnensee, Engstlensee, Gelmersee, Kander, Lombach, Lütschinen, Mattenalp-see, Oeschinenee, Räterichs-bodensee, Saane (von Grenze FR/BE bis
-Einmündung in die Aare), Schwarzwasser, Sense, Simme,
-Zulg und allen übrigen Gewässern und Gewässerab-schnitten mit staatlichem oder privatem Fischereirecht
+3. aufgehoben
+4. Aare (vom Stauwehr Räterichsbodensee bis zur Einmündung in den Brienzersee), Arnensee, Engstlensee,
+Gelmersee, Kander, Lombach, Lütschinen, Mattenalpsee, Oeschinenee, Räterichsbodensee, Saane (von
+Grenze FR/BE bis Einmündung in die Aare), Schwarzwasser, Sense, Simme, Zulg und allen übrigen Gewässern und Gewässerabschnitten mit staatlichem oder privatem Fischereirecht
 24
 
 01.10.-15.03.
 
 5. Emme (unterhalb der Heidbühlbrücke bei Eggiwil)
 
-26
-
-16.09.-15.03.
-
-6. Alte Aare, Birs und Schüss
-
-26
-
-01.10.-15.03.
-
-7. Aare (von der Ausmündung aus dem Bielersee bis zur Kantonsgrenze in Murgenthal, einschliesslich Aarestauseen),
-Zihl (bei Nidau) und Gürbe
-28
-
-01.10.-15.03.
-
-8. Aare (von der Ausmündung aus dem Brienzersee bis zur Einmün-dung in den Thunersee, ein-schliesslich Schifffahrtskanal Interlaken und unterhalb Stauwehr des Wohlensees bis
-zur Einmündung in den Bielersee)
 30
 
 01.10.-15.03.
 
-9. Aare (von der Ausmündung aus dem Thunersee bis zum
-Stauwehr des Wohlensees)
+6. Alte Aare und Schüss
+
+26
+
+01.10.-15.03.
+
+6a. Birs
+
+25
+
+01.10.-15.03
+
+7. Aare (von der Ausmündung aus dem Bielersee bis zur
+Kantonsgrenze in Murgenthal einschliesslich Aarestauseen) und Zihl (bei Nidau)
+38
+
+01.10.-15.03.
+
+7a. Gürbe
+
+28
+
+01.10.-15.03.
+
+8. Aare (von der Ausmündung aus dem Brienzersee bis
+zur Einmündung in den Thunersee einschliesslich
+Schifffahrtskanal Interlaken und unterhalb Stauwehr des
+Wohlensees bis zur Einmündung in den Bielersee)
+30
+
+01.10.-15.03.
+
+9. Aare (von der Ausmündung aus dem Thunersee bis
+zum Stauwehr des Wohlensees)
 34
 
 01.10.-15.03.
@@ -998,48 +1285,47 @@ Stauwehr des Wohlensees)
 
 45
 
-Ausserdem gelten zusätzlich folgende Fangfenster und Fangzeiträume (Entnahme erlaubt im angegebenen Längenbereich und im
-angegebenen Zeitraum) für Bach- und Seeforellen, gefangen in:
-11. Aare (vom Stauwehr Räterichsboden bis zur Einmündung in
-den Brienzersee), Kander, Lombach, Lütschinen
-24-45*
+Ausserdem gelten zusätzlich folgende Fangfenster* und Fangzeiträume† (Entnahme erlaubt im angegebenen Längenbereich und im angegebenen Zeitraum) für Bach- und Seeforellen, gefangen in:
+11. Aare (vom Stauwehr Räterichsboden bis zur Einmündung in den Brienzersee), Kander, Lombach, Lütschi- 24-45*
+nen
 
 01.09.-30.09. †
 
-12. Schüss (von der Wasserrückgabe des Kraftwerks der Bielersee Kraftwerke AG in Bözingen bis zur Einmündung in den
-Bielersee)
-26-45*
+3
+
+923.111.1-A1
+12. Schüss (von der Wasserrückgabe des Kraftwerks der 26-45*
+Bielersee Kraftwerke AG in Bözingen bis zur Einmündung in den Bielersee)
 
 01.09.-30.09. †
 
-13. Aare Interlaken und Schiff-fahrtskanal Interlaken
+13. Aare Interlaken und Schifffahrtskanal Interlaken
 
-30-37* und ab
-45*
+30-37* und ab 45*
 30-45*
 
 16.03.-31.08. †
+01.09.-30.09. †
+
+14. Urbach und Reichenbach
 
 22-45*
 
 01.09.-30.09. †
 
-14. Urbach und Reichenbach
-
-15. Aare (von der Ausmündung aus dem Thunersee bis zum Engehaldestauwehr)
-34-40* und ab
-
-01.09.-30.09. †
+15. Aare (von der Ausmündung aus dem Thunersee bis 34-40* und ab 50*
+zum Engehaldestauwehr)
 
 16.03.-30.09. †
 
-3
+16. Birs
 
-923.111.1-A1
+25-32* und ab 40*
+
+16.03.-30.09. †
 
 d Kanadische Seeforelle
 
-50*
 22
 
 01.11.-31.12.
@@ -1048,7 +1334,7 @@ e Seesaibling, gefangen in
 1.
 Thunersee
 2.
-alle übrigen Gewässer
+allen übrigen Gewässern
 
 22
 22
@@ -1063,14 +1349,16 @@ alle übrigen Gewässer
 f aufgehoben
 g Flussbarsch (Egli)
 
-h Hecht, gefangen in:
-1. der Aare (von der Ausmündung aus dem Brienzersee bis zur -Neubrücke bei Bern-Bremgarten), Saane, Gürbe und Schüss 45
-2. alle übrigen Gewässer
+h Hecht, gefangen in
+1. der Aare (von der Ausmündung aus dem Brienzersee -bis zur Neubrücke bei Bern-Bremgarten), Saane, Gürbe 45
+und Schüss
+2. allen übrigen Gewässern
+i
 
 01.03.-30.04.
 01.03.-30.04.
 
-i Zander
+Zander
 
 --
 
@@ -1082,8 +1370,7 @@ k Edelkrebs
 
 20.09.-30.06.
 
-Das Fangen von Dohlenkrebsen, Steinkrebsen, Bachneunaugen, Strömern, Bitterlingen, Nasen und Moorgrundeln (Schlammpeitzger) und Aalen ist während
-des ganzen Jahres untersagt.
+Das Fangen von Dohlenkrebsen, Steinkrebsen, Bachneunaugen, Strömern, Bitterlingen, Nasen und Moorgrundeln (Schlammpeitzgern) sowie Aalen ist während des ganzen Jahres untersagt.
 
 1
 
@@ -1191,7 +1478,7 @@ vom 1. bis zum 30. September.
 923.111.1-A3
 
 Anhang 3 zu Artikel 10 Absatz 2
-(Stand 01.01.2024)
+(Stand 01.01.2026)
 
 Vorschriften über die Fangstatistik
 1. a
@@ -1212,7 +1499,7 @@ aufgehoben
 
 2. a
 
-In der Fangstatistik müssen das Datum, das Gewässer, die Fischart, und
+In der Fangstatistik müssen das Datum, das Gewässer, die Fischart und
 die Anzahl der Fische eingetragen werden.
 
 b
@@ -1232,6 +1519,18 @@ c
 d
 e
 
+2a.
+
+Bei der Äschenfischerei ist die Dauer des Fischens zu erfassen. Beim
+Beginn des Fischens ist in der elektronischen Fischerei-App die Fangstrecke auszuwählen und durch Betätigen des Buttons „Start Fischen“
+die Erfassung der Dauer zu starten. Beim Ende des Fischens ist der Button „Stopp Fischen“ zu betätigen. In der gedruckten Bewilligung sind analog Gewässercode, Datum sowie Tageszeit bei Beginn und Ende des
+
+2
+
+923.111.1-A3
+Fischens einzutragen. Wird der Gewässerabschnitt während des Fischens gewechselt, so ist eine neue Dauer zu erfassen (mit anderem
+Streckencode).
+
 3. a
 
 Die behändigten Fische müssen sofort nach dem Fang in die Fangstatistik eingetragen werden, das heisst bevor weitergefischt wird und bevor
@@ -1240,10 +1539,6 @@ der Fangort verlassen wird.
 b
 
 Beim Führen der Fangstatistik durch Formular ist spätestens beim Verlassen des Gewässers die Rubrik «Anzahl Total» auszufüllen.
-
-2
-
-923.111.1-A3
 
 4. a
 
@@ -1257,261 +1552,41 @@ aufgehoben
 Bei Fängen von Flussbarschen (Egli), Rotaugen (Winger), Brachsmen
 und Trüschen ist der Eintrag nach dem Behändigen von zehn Stück mit
 der römischen Zahl "X" erlaubt. Die Restzahl muss spätestens beim Verlassen des Gewässers eingetragen werden.
-Behändigte Äschen sind separat einzutragen, wobei auch die zusätzlich
-verlangten Angaben, insbesondere deren Körperlänge, zu machen sind.
+Behändigte Seeforellen und Äschen (letztere nur mit Sonderbewilligung)
+sind separat mit Körperlänge (Zentimeter) einzutragen.
 
 d
 
 5. Die Fangstatistik durch Formular muss mit einem wasserfesten Stift oder einem Kugelschreiber ausgefüllt werden (kein Bleistift). Sie muss sorgfältig
 aufbewahrt werden.
+
 6. Die Fangstatistik ist wahrheitsgetreu, vollständig und leserlich auszufüllen.
 7. Der Rückgabetermin für die Fangstatistik durch Formular ist der 31. Januar
 des Folgejahres.
+
 8. Alle Inhaberinnen und Inhaber, welche die Fangstatistik durch Formular führen, müssen alle Seiten der selbst ausgedruckten Fangstatistik an die darauf
 angegebene Adresse zurücksenden. Die Rückgabe hat auch zu erfolgen,
 wenn keine Fänge getätigt wurden.
-9. Die Fangstatistik der elektronischen Fischerei-App ist gemäss App-Anleitung
-bis zum 15. Januar des Folgejahres zu synchronisieren.
+
+3
+
+923.111.1-A3
+
+9. .aufgehoben
+
 10. Inhaberinnen und Inhaber von Patenten können in den folgenden Jahren
 vom Bezug weiterer Patente ausgeschlossen werden, wenn sie
 a
 b
 c
+d
 
 ihre Fangstatistik nicht fristgerecht zurückgeben,
 mehr als eine Fangstatistik besitzen,
 mehr als ein Patent besitzen oder
-
-3
-
-923.111.1-A3
-d
-
 unwahre, irreführende oder trotz vorgängiger Mahnung wiederholt unleserliche Angaben machen.
 
 11. aufgehoben
-
-1
-
-923.111.1-A4.1
-
-Anhang 4.1 zu Artikel 11
-(Stand 01.01.2024)
-
-Vorschriften über Grenzgewässer
-Vereinbarung vom 2. Juni 2009 und vom 18. Juni 2009 zwischen den Kantonen Bern und Freiburg betreffend die Fischerei in den Grenzgewässern
-der Sense und Saane
-Der Kanton Bern, handelnd durch die Volkswirtschaftsdirektion, und der Kanton
-Freiburg, handelnd durch den Direktor der Institutionen, der Land- und Forstwirtschaft,
-gestützt auf das Bundesgesetz vom 21. Juni 1991 über die Fischerei;
-gestützt auf die Verordnung vom 24. November 1993 zum Bundesgesetz über
-die Fischerei;
-gestützt auf die Tierschutzverordnung vom 23. April 2008;
-gestützt auf das freiburgische Gesetz vom 15. Mai 1979 über die Fischerei;
-gestützt auf das bernische Fischereigesetz vom 21. Juni 1995;
-gestützt auf die bernische Fischereiverordnung vom 20. September 1995;
-beschliessen:
-
-1. KAPITEL
-Gegenstand und Geltungsbereich
-Art. 1 Diese Vereinbarung gilt für die Sense, vom Zusammenfluss der Muscherensense mit der Kalten Sense bei Sangernboden abwärts bis zur Einmündung
-in die Saane bei Laupen, einschliesslich des Teilstücks, wo die Sense über das
-bernische Gebiet bei Albligen fliesst, sowie für die Saane, von der Kantonsgrenze
-bei Niederbösingen bis zur Einmündung der Sense.
-Art. 2 Nicht unter die Bestimmung dieser Vereinbarung fällt die Muscherensense. Die Muscherensense, soweit sie die Grenze zwischen den Kantonen Bern
-und Freiburg bildet, wird vom Kanton Bern nach den geltenden Vorschriften verpachtet.
-
-2
-
-923.111.1-A4.1
-
-2. KAPITEL
-Ausübung der Fischerei
-Art. 3 Die von den Kantonen Bern und Freiburg erteilten Angelfischerpatente
-berechtigen zum Fischen auf beiden Seiten der Sense und der Saane innerhalb
-der in Artikel 1 festgelegten Grenzen.
-Art. 4 Es darf in der Sense und in der Saane höchstens eine Angelrute verwendet werden. Diese muss beaufsichtigt werden.
-Art. 5 Es gelten folgende Fangmindestmasse:
-Forellen
-24 cm;
-Äsche
-36 cm.
-Art. 6 Die Fischerei ist gestattet vom 16. März bis 30. September in der Sense
-und während des ganzen Jahres in der Saane.
-Art. 7 Es gelten folgende Schonzeiten:
-Forellen
-1. Oktober - 15. März;
-Äsche
-1. Januar - 15. Mai;
-Barbe
-keine;
-Alet
-keine.
-Art. 8 Für die Tages- und Jahresfangzahlbeschränkungen gelten die Vorschriften desjenigen Kantons, der das Patent ausgestellt hat.
-
-3. KAPITEL
-Bewirtschaftungsmassnahmen und Schongebiete
-Art. 9 1Zu wissenschaftlichen oder fischereiwirtschaftlichen Zwecken, namentlich zur Gewinnung von Laich für die Fischzucht, können die Fischereibehörden
-beider Kantone im gegenseitigen Einvernehmen Massnahmen treffen, die von
-den Bestimmungen dieser Vereinbarung abweichen.
-2
-
-Unter den gleichen Voraussetzungen können sie bestimmte Gewässerabschnitte als Schonstrecken bezeichnen.
-
-3
-
-923.111.1-A4.1
-
-Art. 10 Die Fischereiverwaltungen beider Kantone können gemeinsame Bewirtschaftungsmassnahmen festlegen und beteiligen sich gemeinsam an ökologisch
-zweckmässigen Besatzmassnahmen.
-Art. 11 Sofern in dieser Vereinbarung nichts Besonderes festgelegt ist, gelten
-für die Inhaberinnen und Inhaber eines bernischen Angelfischer-patentes subsidiär die bernischen Fischereivorschriften und für die Inhaberinnen und Inhaber
-eines freiburgischen Angelfischerpatentes die freiburgischen Fischereivorschriften, unabhängig davon, ob die Fischerei auf dem bernischen oder freiburgischen
-Ufer ausgeübt wird.
-
-4. KAPITEL
-Fischereiaufsicht
-Art. 12 Die Aufsichtsorgane beider Kantone üben die Aufsicht über die Gesamtheit der unter die Bestimmungen dieser Vereinbarung fallenden Gewässer aus.
-Art. 13 Übertretungen der Bestimmungen dieser Vereinbarung und der übrigen
-fischereigesetzlichen Bestimmungen werden durch die zuständigen Gerichtsbehörden beurteilt.
-
-5. KAPITEL
-Schlussbestimmungen
-Art. 14 Diese Vereinbarung ersetzt die Übereinkunft zwischen den Kantonen
-Bern und Freiburg betreffend die Fischerei in den Grenzgewässern der Sense
-und der Saane vom 7. August / 11. Dezember 1985.
-Art. 15 Diese Vereinbarung kann von jedem Vertragspartner mindestens 6 Monate zum Voraus auf das Ende eines Kalenderjahres durch schriftliche Erklärung
-gekündigt werden.
-Art. 16 Diese Vereinbarung tritt am 1. Januar 2010 in Kraft.
-
-4
-
-923.111.1-A4.1
-
-Freiburg, 2. Juni 2009
-
-Der Staatsrat
-Direktor der Institutionen und der
-Land- und Forstwirtschaft: P. Corminboeuf
-
-Bern, 18. Juni 2009
-
-Der Volkswirtschaftsdirektor:
-Regierungsrat A. Rickenbacher
-
-1
-
-923.111.1-A4.2
-
-Anhang 4.2 zu Artikel 11
-(Stand 01.01.2024)
-
-Vorschriften über Grenzgewässer
-Vereinbarung zwischen den Kantonen Bern und Solothurn betreffend die
-Fischerei in den Grenzgewässern der Aare
-Der Kanton Solothurn, handelnd durch den Regierungsrat, und der Kanton Bern,
-handelnd durch die Volkswirtschaftsdirektion,
-gestützt auf Artikel 48 der Bundesverfassung vom 18. April 1999, Artikel 24 des
-Bundesgesetzes über die Fischerei vom 21. Juni 1991, § 21 Absatz 2 des solothurnischen Fischereigesetzes vom 12. März 2008, Artikel 67 Absatz 3 des bernischen Fischereigesetzes vom 21. Juni 1995 und auf Artikel 3 Absatz 2 der bernischen Fischereiverordnung vom 20. September 1995
-schliessen folgende Vereinbarung:
-
-1. Gegenstand und Geltungsbereich
-Art. 1
-Diese Vereinbarung regelt die Ausübung der Fischerei und Bewirtschaftungsmassnahmen in der Aare, soweit sie die Grenze zwischen den Kantonen Bern
-und Solothurn bildet (von Niederholz unterhalb Büren a/A. bis zur Hagmatten bei
-Leuzigen und von unterhalb des Elektrizitäts-werks bei Ober-Wynau bis zur Einmündung der Murg in die Aare).
-2. Ausübung der Fischerei
-Art. 2
-Die Ausübung der Fischerei im Gewässer der Aare steht den Berechtigten beider
-Kantone gleichermassen offen.
-
-2
-
-923.111.1-A4.2
-
-Art. 3
-Die Fangmindestmasse und Schonzeiten betragen:
-Fischart
-Bachforelle
-Äsche
-Hecht
-Flussbarsch (Egli)
-Felchen
-
-Fangmindestmass
-28 cm
-36 cm
-45 cm
-kein
-25 cm
-
-Schonzeit
-01.10.-15.03.
-01.01.-15.05.
-01.03.-30.04.
-keine
-01.11.-31.12.
-
-Art. 4
-Die Fangzahlbeschränkungen betragen:
-Fischart
-Forellen
-Äsche
-Hecht
-Flussbarsch (Egli)
-Felchen
-
-Pro Tag
-6 Stk.
-2 Stk.
-5 Stk.
-50 Stk.
-25 Stk.
-
-Art. 5
-Für Fischereiberechtigte beider Kantone bestehen für die Fischereiausübung
-keine tageszeitlichen Beschränkungen.
-Art. 6
-Sofern in dieser Vereinbarung nichts Besonderes festgelegt ist, gelten für Inhaber und Inhaberinnen einer bernischen Fischereiberechtigung die bernischen
-Vorschriften und für Besitzer und Besitzerinnen einer solothurnischen Fischereiberechtigung die solothurnischen Vorschriften, unbekümmert darum, ob die Fischerei auf dem Gebiet des einen oder andern Kantons ausgeübt wird.
-3. Bewirtschaftungsmassnahmen und Schongebiete
-Art. 7
-Die Fischereiverwaltungen beider Kantone können gemeinsam Bewirtschaftungsmassnahmen und Schongebiete festlegen.
-
-3
-
-923.111.1-A4.2
-
-4. Fischereiaufsicht
-Art. 8
-Die Aufsichtsorgane beider Kantone üben die Aufsicht über die Gesamtheit der
-unter die Bestimmungen dieser Vereinbarung fallenden Gewässer aus.
-
-5. Schlussbestimmungen
-Art. 9
-Diese Vereinbarung ersetzt diejenige zwischen den Kantonen Bern und Solothurn betreffend die Fischerei in den Grenzgewässern der Aare vom 19. / 22.
-September 1995.
-Art. 10
-Diese Vereinbarung tritt am 1. Januar 2009 in Kraft.
-Art. 11
-Diese Vereinbarung kann von jedem Vertragspartner mindestens 6 Monate zum
-Voraus auf das Ende eines Kalenderjahres durch schriftliche Erklärung gekündigt
-werden.
-
-Solothurn, 27. Oktober 2008
-
-Frau Landammann
-E. Gassler
-
-Der Staatsschreiber
-A. Eng
-
-Bern, 4. November 2008
-
-Der Volkswirtschaftsdirektor
-A. Rickenbacher
-
-Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 16. Dezember 2008
 
 1
 
@@ -1529,182 +1604,6 @@ Bern und Waadt bildet.
 2
 
 Sie sind auf dieser Strecke den Bestimmungen über die Ausübung der Fischerei des Kantons unterworfen, der das Patent ausgestellt hat.
-
-1
-
-923.111.1-A4.4
-
-Anhang 4.4 zu Artikel 11 und Artikel 22 Absatz 4
-(Stand 01.01.2024)
-
-Vorschriften über Grenzgewässer
-Vereinbarung zwischen den Kantonen Bern und Neuenburg
-betreffend die Fischerei im Grenzgewässer des Zihlkanals
-Der Staatsrat von Republik und Kanton Neuenburg und die Volkswirtschaftsdirektion des Kantons Bern,
-gestützt auf Artikel 24 des Bundesgesetzes über die Fischerei vom 21. Juni 1991,
-gestützt auf die Vereinbarung zwischen den Kantonen Bern und Neuenburg über
-die Festlegung der Kantonsgrenzen entlang des Zihlkanals vom 18. Oktober
-1895,
-gestützt auf Artikel 67, Absatz 3 des bernischen Fischereigesetzes vom 21. Juni
-1995 und auf Artikel 3, Absatz 2 der bernischen Fischereiverordnung vom 20.
-September 1995 sowie
-gestützt auf Art. 1 und 2 des neuenburgischen Fischereigesetzes vom 14. März
-1978 und auf Art. 1 des neuenburgischen Fischereireglements vom 25. Juli 1978
-schliessen folgende Vereinbarung:
-
-1. Allgemeine Bestimmungen
-Art. 1
-nals.
-2
-
-1
-
-Diese Vereinbarung regelt die Fischerei im Grenzgewässer des Zihlka-
-
-Die Grenzen, innerhalb derer die Vereinbarung anwendbar ist, sind an beiden
-Enden des Zihlkanals wie folgt festgelegt:
-a
-auf der Seite des Neuenburgersees durch den Grenzstein I A, der am Fuss
-des rechtsufrigen Damms, ungefähr 750 m westlich des Rothauses steht;
-
-2
-
-923.111.1-A4.4
-
-b
-
-auf der Seite des Bielersees durch den Grenzstein I B, der sich am Fuss
-des linksufrigen Damms befindet.
-
-3
-
-Die Grenzsteine I A und I B sind durch Tafeln markiert.
-
-Art. 2 Das Fischereirecht wird durch Abgabe von Patenten ausgeübt.
-
-2. Ausübung der Fischerei
-Art. 3 Zur Ausübung der Fischerei im Grenzgewässer des Zihlkanals ist beidseits der Grenze berechtigt, wer im Besitz eines der durch die Kantone Bern oder
-Neuenburg vorgeschriebenen Patents ist.
-Art. 4 1 Zur Ausübung der Fischerei sind gestattet:
-a
-die Schleppangelei mit oder ohne Motor mit höchstens zwei Schleppschnüren, welche mit je einem Köder mit höchstens drei Dreiangeln versehen sein
-dürfen;
-b
-höchstens drei Angelruten, welche mit je drei Dreiangeln versehen sein dürfen und
-c
-eine Köderfischflasche und ein einfaches Köderfischblatt von höchstens 1
-m Seitenlänge mit einer Maschenweite von 6 mm.
-2
-
-Die Köderfischflasche und das Köderfischblatt dürfen nur zum Fang von Köderfischen für den Eigengebrauch des Patentinhabers oder der Patentinhaberin verwendet werden.
-3
-
-Pro Tag dürfen höchstens 50 Köderfische gefangen werden.
-
-Art. 5 Der Fischfang ist von einer Brücke aus und, während der Ankunft oder
-der Abfahrt eines Kursschiffs, von einem Landungssteg aus, verboten.
-
-3
-Art. 6
-
-923.111.1-A4.4
-1
-
-Die Fangmindestmasse und Schonzeiten betragen:
-
-Fischart
-
-Fangmindestmass
-
-Schonzeit
-
-Bach- und Seeforelle
-
-45 cm
-
-01.09. - 31.01.
-
-Hecht
-
-45 cm
-
-01.03. - 30.04.
-
-Flussbarsch (Egli)
-
-15 cm
-
-keine
-
-2
-
-Das Behändigen von Dohlenkrebsen, Steinkrebsen, Bachneunaugen, Strömern, Bitterlingen und Moorgrundeln (Schlammpeitzger) ist das ganze Jahr
-durch untersagt.
-Art. 7 Die Ausübung der Fischerei ist während der Dauer der Sommerzeit von
-24.00 Uhr bis 05.00 Uhr und während der Dauer der Winterzeit von 20.00 Uhr
-bis 06.00 Uhr untersagt.
-Art. 8 Für die in dieser Vereinbarung nicht vorgesehenen Fälle gelten für Inhaberinnen und Inhaber einer bernischen Fischereiberechtigung die bernischen
-Vorschriften und für Besitzerinnen und Besitzer einer neuenburgischen Fischereiberechtigung die neuenburgischen Vorschriften, unbekümmert darum, ob die
-Fischerei auf dem Gebiet des einen oder andern Kantons ausgeübt wird.
-3. Bewirtschaftungsmassnahmen und Forschung
-Art. 9 1 Zu wissenschaftlichen oder fischereiwirtschaftlichen Zwecken, namentlich zur Gewinnung von Laich für die Fischzucht, können die Fischereibehörden
-der Kantone Bern und Neuenburg im gegenseitigen Einvernehmen Massnahmen
-treffen, die von den Bestimmungen dieser Vereinbarung abweichen.
-2
-
-Sie können unter den gleichen Voraussetzungen bestimmte Gewässer-abschnitte als Schonstrecken bezeichnen.
-
-4
-
-923.111.1-A4.4
-
-4. Strafbestimmungen und Fischereiaufsicht
-Art. 10 1 Die mit der Fischereiaufsicht betrauten Organe der Kantone Bern und
-Neuenburg können ihre Tätigkeit auf dem Zihlkanal und längs seiner beiden Ufer
-ausüben.
-2
-
-Die Rechte und Pflichten der Fischereiaufsichtsorgane werden durch denjenigen Kanton festgelegt, dem sie unterstehen.
-Art. 11 1 Ein von einer Verwaltungs- oder Gerichtsbehörde des einen der beiden
-Kantone aufgrund der für die Fischerei im Grenzgewässer des Zihlkanals geltenden Gesetzesbestimmung getroffener Entscheid ist im anderen Kanton vollziehbar.
-2
-
-Der Kanton, dessen Behörde den Entscheid getroffen hat, trägt die Kosten des
-Vollstreckungsverfahrens und wird Eigentümer
-a
-des Bussenertrages;
-b
-der auf ungesetzliche Weise erbeuteten Fische oder des Verwertungserlöses und
-c
-der verwendeten verbotenen Fanggeräte.
-5. Aufhebung von Erlassen
-Art. 12 Die Übereinkunft zwischen den Kantonen Bern und Neuenburg betreffend die Fischerei im Grenzgewässer der Zihl vom 2. September 1982 wird aufgehoben.
-
-6. Schlussbestimmungen
-Art. 13
-2
-
-1
-
-Diese Vereinbarung tritt am 1. Januar 1996 in Kraft.
-
-Sie kann von jedem Vertragspartner mindestens 6 Monate zum Voraus auf das
-Ende eines Kalenderjahres gekündigt werden.
-
-5
-Neuenburg, 25. September 1995
-
-923.111.1-A4.4
-Im Namen des Staatsrats
-Der Präsident: P. Dubois
-Der Staatsschreiber: J.M. Reber
-
-Bern, 4. Oktober 1995
-
-Die Volkswirtschaftsdirektorin
-E. Zölch-Balmer
-
-Vom Eidgenössischen Departement des Innern genehmigt am 30. Oktober 1995
 
 1
 
