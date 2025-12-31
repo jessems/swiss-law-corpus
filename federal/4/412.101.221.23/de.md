@@ -4,8 +4,8 @@ sr: "412.101.221.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/819"
 title: "Verordnung des SBFI vom 30. Oktober 2009 über die berufliche Grundbildung Formenbauerin/Formenbauer mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/819/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2009-819-20240401-de-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/819/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2009-819-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Formenbauerin/Formenbauer <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 30. Oktober 2009 (Stand am 1. April 2024)
+vom 30. Oktober 2009 (Stand am 1. Januar 2026)
 
 | 30905 | Formenbauerin EFZ/Formenbauer EFZ Mouleuse CFC/Mouleur CFC Costruttrice di modelli e stampi AFC/ Costruttore di modelli e stampi AFC |
 |---|---|
@@ -129,13 +129,13 @@ Der Bildungsplan hat folgenden Inhalt:
 
 ###### Art. 8 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^17] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^17] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^18].
 
-# 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb[^18]
+# 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb[^19]
 
-###### Art. 9 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^19]
+###### Art. 9 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^20]
 
-Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^20]
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^21]
 
 - a. Formenbauerin EFZ/Formenbauer EFZ mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
 - b. gelernte technische Modellbauerin/gelernter technischer Modellbauer mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
@@ -145,27 +145,27 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 ###### Art. 10 Höchstzahl der Lernenden
 
-<sup>1</sup> Betriebe, welche eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.[^21]
+<sup>1</sup> Betriebe, welche eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.[^22]
 
-<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.[^22]
+<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.[^23]
 
-<sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis, ein eidgenössisches Berufsattest oder über eine gleichwertige Qualifikation verfügt.[^23]
+<sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis, ein eidgenössisches Berufsattest oder über eine gleichwertige Qualifikation verfügt.[^24]
 
-<sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.[^24]
+<sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.[^25]
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentation[^25]
+# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentation[^26]
 
-###### Art. 11 Lerndokumentation[^26]
+###### Art. 11 Lerndokumentation[^27]
 
 <sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
 
-<sup>2</sup> Mindestens einmal pro Semester kontrolliert und unterzeichnet die Berufsbildnerin oder der Berufsbildner die Lerndokumentation und bespricht sie mit der lernenden Person.[^27]
+<sup>2</sup> Mindestens einmal pro Semester kontrolliert und unterzeichnet die Berufsbildnerin oder der Berufsbildner die Lerndokumentation und bespricht sie mit der lernenden Person.[^28]
 
-<sup>3</sup> …[^28]
+<sup>3</sup> …[^29]
 
-###### Art. 11a[^29] Bildungsbericht
+###### Art. 11a[^30] Bildungsbericht
 
 <sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
@@ -175,7 +175,7 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 <sup>4</sup> Werden die Ziele der vereinbarten Massnahmen nicht erreicht oder ist der Ausbildungserfolg gefährdet, teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
 
-###### Art. 12 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^30]
+###### Art. 12 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^31]
 
 Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
@@ -193,26 +193,26 @@ Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung 
   - 2. von dieser beruflichen Erfahrung mindestens 3 Jahre im Bereich der Formenbauerin/des Formenbauers EFZ erworben hat, und
   - 3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Art. 15) gewachsen zu sein.
 
-###### Art. 14[^31] Gegenstand
+###### Art. 14[^32] Gegenstand
 
 In den Qualifikationsverfahren ist nachzuweisen, dass die Kompetenzen nach Artikel 3 erworben worden sind.
 
 ###### Art. 15 Umfang und Durchführung des Qualifikationsverfahrens <br>mit Abschlussprüfung
 
-<sup>1</sup> …[^32]
+<sup>1</sup> …[^33]
 
 <sup>2</sup>
 
 In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
 
-- a.[^33]
+- a.[^34]
   Praktische Arbeit als individuelle praktische Arbeit (IPA) im Umfang von 36–120 Stunden; dafür gilt Folgendes:
   - 1. dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft,
   - 2. die Prüfung umfasst die Basiskompetenz B4, die beiden Kompetenzen S1 und S2 sowie eine weitere für die Schwerpunktausbildung erworbene Kompetenz,
   - 3. die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen,
   - 4. die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden;
 - b. Berufskenntnisse im Umfang von 4–5 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich geprüft.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^34] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^35] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^36].
 
 <sup>3</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -222,8 +222,8 @@ In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie fol
 
 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 
-- a.[^35] der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird; und
-- b.[^36] …
+- a.[^37] der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird; und
+- b.[^38] …
 - c. die Gesamtnote 4 oder höher erreicht wird.
 
 <sup>2</sup>
@@ -231,7 +231,7 @@ Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der folgenden Noten:
 
 - a. dem auf eine ganze oder halbe Note gerundeten Mittel der acht Semesterzeugnisnoten des Unterrichtsbereichs Mechanik;
-- b.[^37] dem auf eine ganze oder halbe Note gerundeten Mittel der acht Semesterzeugnisnoten des Unterrichtsbereichs Formenbau.[^38]
+- b.[^39] dem auf eine ganze oder halbe Note gerundeten Mittel der acht Semesterzeugnisnoten des Unterrichtsbereichs Formenbau.[^40]
 
 <sup>3</sup>
 
@@ -256,8 +256,8 @@ Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der
 
 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
 
-- a.[^39] …
-- b.[^40] praktische Arbeit: 50 Prozent;
+- a.[^41] …
+- b.[^42] praktische Arbeit: 50 Prozent;
 - c. Berufskenntnisse: 30 Prozent;
 - d. Allgemeinbildung: 20 Prozent.
 
@@ -267,16 +267,16 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 <sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
 
-<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Formenbauerin EFZ» oder «Formenbauer EFZ» zu führen.[^41]
+<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Formenbauerin EFZ» oder «Formenbauer EFZ» zu führen.[^43]
 
 <sup>3</sup>
 
-Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so werden im Notenausweis aufgeführt:[^42]
+Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so werden im Notenausweis aufgeführt:[^44]
 
 - a. die Gesamtnote;
-- b.[^43] die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter Vorbehalt von Artikel 18 Absatz 1, die Erfahrungsnote.
+- b.[^45] die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter Vorbehalt von Artikel 18 Absatz 1, die Erfahrungsnote.
 
-# 10. Abschnitt:[^44] Qualitätsentwicklung und Organisation
+# 10. Abschnitt:[^46] Qualitätsentwicklung und Organisation
 
 ###### Art. 20
 
@@ -314,8 +314,8 @@ Sie hat insbesondere folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 20. Februar 1998[^45] über die Ausbildung und die Lehrabschlussprüfung der gelernten technischen Modellbauerin/des gelernten technischen Modellbauers;
-- b. der Lehrplan vom 20. Februar 1998[^46] für den beruflichen Unterricht der gelernten technischen Modellbauerin/des gelernten technischen Modellbauers.
+- a. das Reglement vom 20. Februar 1998[^47] über die Ausbildung und die Lehrabschlussprüfung der gelernten technischen Modellbauerin/des gelernten technischen Modellbauers;
+- b. der Lehrplan vom 20. Februar 1998[^48] für den beruflichen Unterricht der gelernten technischen Modellbauerin/des gelernten technischen Modellbauers.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 16. April 1997 über die Einführungskurse für gelernte technische Modellbauerinnen/gelernte technische Modellbauer wird widerrufen.
 
@@ -325,13 +325,13 @@ Es werden aufgehoben:
 
 <sup>2</sup> Wer die Lehrabschlussprüfung für gelernte technische Modellbauerin/gelernter technischer Modellbauer bis zum 31. Dezember 2015 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
-###### Art. 22a[^47] Übergangsbestimmungen zur Änderung vom 22. Februar 2016
+###### Art. 22a[^49] Übergangsbestimmungen zur Änderung vom 22. Februar 2016
 
 <sup>1</sup> Lernende, die ihre Bildung vor dem Inkrafttreten der Änderung vom 22. Februar 2016 begonnen haben, schliessen sie nach bisherigem Recht ab.
 
 <sup>2</sup> Wer die Lehrabschlussprüfung für Formenbauerin EFZ/Formenbauer EFZ bis zum 31. Dezember 2021 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
-###### Art. 22b[^48] Übergangsbestimmungen zur Änderung vom 1. Juni 2021
+###### Art. 22b[^50] Übergangsbestimmungen zur Änderung vom 1. Juni 2021
 
 <sup>1</sup> Lernende, die ihre Bildung als Formenbauerin oder Formenbauer EFZ vor dem Inkrafttreten der Änderung vom 1. Juni 2021 begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2026.
 
@@ -360,38 +360,40 @@ Es werden aufgehoben:
 [^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^12]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
 [^13]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
-[^14]: Der Bildungsplan vom 1. Juni 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z
+[^14]: Der Bildungsplan vom 1. Juni 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
 [^15]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
 [^16]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
 [^17]: SR 412.101.241
-[^18]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
+[^18]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
 [^19]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
 [^20]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
-[^21]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
+[^21]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
 [^22]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
 [^23]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
 [^24]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
-[^25]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
+[^25]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
 [^26]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
 [^27]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
-[^28]: Aufgehoben durch Ziff. I der V des SBFI vom 22. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 997).
-[^29]: Eingefügt durch Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
-[^30]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
-[^31]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
-[^32]: Aufgehoben durch Ziff. I der V des SBFI vom 22. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 997).
-[^33]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
-[^34]: SR 412.101.241
-[^35]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
-[^36]: Aufgehoben durch Ziff. I der V des SBFI vom 22. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 997).
-[^37]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
-[^38]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
-[^39]: Aufgehoben durch Ziff. I der V des SBFI vom 22. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 997).
+[^28]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
+[^29]: Aufgehoben durch Ziff. I der V des SBFI vom 22. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 997).
+[^30]: Eingefügt durch Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
+[^31]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
+[^32]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
+[^33]: Aufgehoben durch Ziff. I der V des SBFI vom 22. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 997).
+[^34]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
+[^35]: SR 412.101.241
+[^36]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^37]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
+[^38]: Aufgehoben durch Ziff. I der V des SBFI vom 22. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 997).
+[^39]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
 [^40]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
-[^41]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
-[^42]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
-[^43]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
+[^41]: Aufgehoben durch Ziff. I der V des SBFI vom 22. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 997).
+[^42]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
+[^43]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
 [^44]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
-[^45]: BBl 1998 2883
-[^46]: BBl 1998 2883
-[^47]: Eingefügt durch Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
-[^48]: Eingefügt durch Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
+[^45]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
+[^46]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
+[^47]: BBl 1998 2883
+[^48]: BBl 1998 2883
+[^49]: Eingefügt durch Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
+[^50]: Eingefügt durch Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
