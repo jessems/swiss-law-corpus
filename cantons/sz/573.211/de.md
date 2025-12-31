@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "573.211"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/86084/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17510"
 format: "pdf-layout"
 ---
@@ -57,9 +57,9 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 <sup>3</sup> Ein Rezept ist drei Monate gültig, sofern die ausstellende Person nicht ausdrücklich etwas anderes festlegt.
 
-###### § 6 Anwendung verschreibungspflichtiger Arzneimittel
+###### § 6[^5] Anwendung verschreibungspflichtiger Arzneimittel
 
-<sup>1</sup> Diplomierte Hebammen, Dentalhygieniker, Rettungssanitäter oder Fachpersonen der Komplementärmedizin mit einer kantonalen Berufsausübungsbewilligung dürfen verschreibungspflichtige Arzneimittel anwenden.
+<sup>1</sup> Diplomierte Hebammen, Dentalhygieniker, Rettungssanitäter, Fachpersonen der Komplementärmedizin oder Optometristen mit einer kantonalen Berufsausübungsbewilligung dürfen verschreibungspflichtige Arzneimittel anwenden.
 
 <sup>2</sup> Der Kantonsapotheker bestimmt die Arzneimittel, welche im Rahmen der Berufsausübung angewendet werden dürfen.
 
@@ -97,7 +97,7 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 <sup>3</sup> Der Kantonsapotheker ist zuständig zur Erteilung von Ausnahmebewilligungen für den Versandhandel (Art. 27 Abs. 4 HMG).
 
-###### § 9a[^5] Datenbekanntgabe
+###### § 9a[^6] Datenbekanntgabe
 
 <sup>1</sup> Zur Bekämpfung des Missbrauchs mit gefälschten oder mehrfach beschafften Rezepten dürfen der Kantonsapotheker und der Kantonsarzt den Apothekern und Ärzten folgende Informationen bekanntgeben:
 
@@ -118,11 +118,13 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 ## B. Öffentliche Apotheken
 
-###### § 10 Betriebsbewilligung
+###### § 10[^7] Betriebsbewilligung
 
 <sup>1</sup> Der Betrieb einer Apotheke bedarf einer Bewilligung des Amtes für Gesundheit und Soziales.
 
 <sup>2</sup> Die Apotheke muss von einem Apotheker, der über eine Berufsausübungsbewilligung verfügt, als fachtechnisch verantwortliche Person geführt werden.
+
+<sup>3</sup> Die Apotheke kann ohne zusätzliche Bewilligung als Apotheke oder Drogerie geführt werden. Die beiden Bereiche müssen für das Publikum erkennbar voneinander getrennt sein.
 
 ###### § 11 Aufgaben und Befugnisse
 
@@ -142,7 +144,7 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 ## C. Patientenapotheken
 
-###### § 13[^6]
+###### § 13[^8]
 
 <sup>1</sup> Die Führung einer Patientenapotheke durch Medizinalpersonen und Naturheilpraktiker bedarf einer kantonalen Bewilligung.
 
@@ -186,7 +188,7 @@ Dem Kantonsapotheker und den weiteren Kontrollorganen ist bei Inspektionen Ausku
 
 ###### § 19 Verwaltungsmassnahmen
 
-<sup>1</sup> Bei Beanstandungen treffen das Amt für Gesundheit und Soziales oder der Kantonsapotheker in ihren Zuständigkeitsbereichen die im Heilmittelgesetz vorgesehenen Verwaltungsmassnahmen.
+<sup>1</sup> Bei Beanstandungen treffen das Amt für Gesundheit und Soziales oder der Kantonsapothekerin ihren Zuständigkeitsbereichen die im Heilmittelgesetz vorgesehenen Verwaltungsmassnahmen.
 
 <sup>2</sup> Über beschlagnahmte Heilmittel sowie entnommene Proben wird eine Quittung ausgestellt.
 
@@ -194,7 +196,7 @@ Dem Kantonsapotheker und den weiteren Kontrollorganen ist bei Inspektionen Ausku
 
 ###### § 20 Verfahren und Rechtsschutz
 
-<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen richtet sich nach dem Verwaltungsrechtspflegegesetz[^7].
+<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen richtet sich nach dem Verwaltungsrechtspflegegesetz[^9].
 
 <sup>2</sup> Gegen Verfügungen des Amtes für Gesundheit und Soziales sowie des Kantonsapothekers kann innert 20 Tagen seit Eröffnung beim Regierungsrat Beschwerde erhoben werden.
 
@@ -214,7 +216,7 @@ Der Regierungsrat legt die Gebühren für die Erteilung von Bewilligungen sowie 
 
 ###### § 23 Änderung eines Erlasses
 
-Die Vollzugsverordnung zur Gesundheitsverordnung[^8] wird wie folgt geändert:
+Die Vollzugsverordnung zur Gesundheitsverordnung[^10] wird wie folgt geändert:
 
 § 7 Bst. s (neu) [Eine Berufsausübungsbewilligung benötigen folgende medizinische Fachpersonen, sofern sie ihre Tätigkeit in eigener fachlicher Verantwortung ausüben (§ 18 Abs. 2 GesV):]
 
@@ -240,16 +242,18 @@ Die Vollzugsverordnung zur Gesundheitsverordnung[^8] wird wie folgt geändert:
 
 ###### § 24 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.[^9]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.[^11]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-133 mit Änderungen vom 11. Februar 2014 (GS 24-1b) und vom 9. Dezember 2015 (GesV, GS 24-59a).
+[^1]: GS 22-133 mit Änderungen vom 11. Februar 2014 (GS 24-1b), vom 9. Dezember 2015 (GesV, GS 24-59a) und vom 19. August 2025 (GesV, GS 27-73e).
 [^2]: Bundesgesetz über die Arzneimittel und Medizinprodukte vom 15. Dezember 2000, HMG, SR 812.21, und gestützt darauf erlassenes Verordnungsrecht.
 [^3]: SRSZ 571.110.
 [^4]: Verordnung über die Bewilligungen im Arzneimittelbereich vom 17. Oktober 2001 (Arzneimittel-Bewilligungsverordnung), AMBV, SR 812.212.1.
-[^5]: Neu eingefügt am 11. Februar 2014.
-[^6]: Abs. 1 in der Fassung vom 9. Dezember 2015.
-[^7]: SRSZ 234.110.
-[^8]: SRSZ 571.111; GS 20-492.
-[^9]: Abl 2010 2777; Änderungen vom 11. Februar 2014 am 1. April 2014 und vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2836) in Kraft getreten (Abl 2014 534).
+[^5]: Abs. 1 in der Fassung vom 19. August 2025.
+[^6]: Neu eingefügt am 11. Februar 2014.
+[^7]: Abs. 3 neu eingefügt am 19. August 2025.
+[^8]: Abs. 1 in der Fassung vom 9. Dezember 2015.
+[^9]: SRSZ 234.110.
+[^10]: SRSZ 571.111; GS 20-492.
+[^11]: Abl 2010 2777; Änderungen vom 11. Februar 2014 am 1. April 2014 (Abl 2014 534), vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2836) und vom 19. August 2025 am 1. Januar 2026 (Abl 2025 2144) in Kraft getreten.
