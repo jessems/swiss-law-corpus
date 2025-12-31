@@ -4,8 +4,8 @@ sr: "412.101.220.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/375"
 title: "Ordonnance du SEFRI du 25 juin 2019 sur la formation professionnelle initiale d'employée / employé de remontées mécaniques avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/375/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2019-375-20240401-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/375/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-375-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’employée/employé de remontées mécaniques avec attestation fédérale de formation professionnelle (AFP)
 
-du 25 juin 2019 (État le 1<sup>er</sup> avril 2024)
+du 25 juin 2019 (État le 1<sup>er</sup> janvier 2026)
 
 | 56505 | Employée de remontées mécaniques AFP /<br>Employé de remontées mécaniques AFP Seilbahnerin EBA / Seilbahner EBA Addetta agli impianti di trasporto a fune CFP /<br>Addetto agli impianti di trasporto a fune CFP |
 |---|---|
@@ -121,7 +121,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -149,7 +149,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^7] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -171,7 +171,7 @@ Le plan de formation:
 
 Les personnes ci-après remplissent les exigences posées aux formateurs:
 
-- a. les chefs techniques ou leurs suppléants au sens des art. 46*a* et 46*b* de l’ordonnance du 21 décembre 2006 sur les installations à câbles[^8];
+- a. les chefs techniques ou leurs suppléants au sens des art. 46*a* et 46*b* de l’ordonnance du 21 décembre 2006 sur les installations à câbles[^9];
 - b. les mécatroniciens de remontées mécaniques CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - c. les titulaires d’un CFC dans une profession apparentée justifiant des connaissances professionnelles requises propres aux mécatroniciens de remontées mécaniques CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - d. les titulaires d’un titre correspondant de la formation professionnelle supérieure;
@@ -276,7 +276,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3 | Action lors de dérangements | 20 min. |  | 20 % |
 | 4 | Maintenance de l’installation | 40 min. |  | 30 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^10] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -396,7 +396,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 26 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 18 décembre 2009 sur la formation professionnelle initiale d’employée/employé de remontées mécaniques avec attestation fédérale de formation professionnelle (AFP)[^10] est abrogée.
+L’ordonnance du SEFRI du 18 décembre 2009 sur la formation professionnelle initiale d’employée/employé de remontées mécaniques avec attestation fédérale de formation professionnelle (AFP)[^12] est abrogée.
 
 ###### Art. 27 Dispositions transitoires et première application de dispositions particulières
 
@@ -415,8 +415,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2020.
 [^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^4]: RS 822.115
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^6]: RS 412.101.241
-[^7]: Le plan de formation du 25 juin 2019 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^8]: RS 743.011
-[^9]: RS 412.101.241
-[^10]: [RO 2010 439 3383, 2017 7331 ch. I 16 et II 16]
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: Le plan de formation du 25 juin 2019 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^9]: RS 743.011
+[^10]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^11]: RS 412.101.241
+[^12]: [RO 2010 439 3383, 2017 7331 ch. I 16 et II 16]
