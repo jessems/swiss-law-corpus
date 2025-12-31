@@ -1,81 +1,60 @@
 ---
 jurisdiction: "NE"
 number: "846.02"
-title: "Arrêté déterminant le champ d’application de la loi limitant la mise en vente d’appartements loués en 2025"
+title: "Arrêté déterminant le champ d’application de la loi limitant la mise en vente d’appartements loués en 2026"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250223/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/846.02.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11655"
-format: "pdf"
+format: "portal-html"
 ---
 
-846.02
-18
-décembre
-2024
+10 décembre 2025
 
-Arrêté
-déterminant le champ d’application de la loi limitant la
-mise en vente d’appartements loués en 2025 (LVAL)
+Arrêté déterminant le champ d’application de la loi limitant la mise en vente d’appartements loués en 2026 (LVAL)
 
-État au
-1er janvier 2025
+[^1]
+
+État au 1<sup>er</sup> janvier 2026
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
-vu l'article 3 de la loi limitant la mise en vente d'appartements loués (LVAL), du
-22 mars 19891) ;
+
+vu l'article 3 de la loi limitant la mise en vente d'appartements loués (LVAL), du 22 mars 1989[^2] ;
+
 vu la consultation des milieux concernés ;
-sur la proposition du conseiller d'État, chef du Département du développement
-territorial et de l'environnement,
+
+sur la proposition du conseiller d'État, chef du Département du développement territorial et de l'environnement,
+
 arrête :
 
-Article premier Les communes et les catégories de logements suivantes sont
-soumises à l'application de la LVAL :
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+###### Article premier
 
-Neuchâtel ;
-Laténa, pour les 4, 5 pièces ;
-Cornaux ;
-Cressier ;
-Boudry ;
-Cortaillod ;
-Milvignes ;
-Rochefort ;
-La Grande Béroche, pour les 3, 4, 5 pièces ;
-Val-de-Ruz ;
+Les communes et les catégories de logements suivantes sont soumises à l'application de la LVAL :
 
-Art. 2 Sont réputés faire partie des logements qui connaissent la pénurie tous
-ceux qui ont de 2 à 5 pièces habitables. Le nombre de pièces habitables se
-détermine selon les plans de répartition déposés au registre foncier à l'appui de
-la constitution de la propriété par étages (art. 43a du règlement sur le registre
-foncier, du 25 septembre 1911). Les fractions de pièces (demi-pièces) ne sont
-pas prises en compte.
-Art. 3
+- Neuchâtel ;
+- Laténa, pour les 4, 5 pièces ;
+- Cornaux ;
+- Cressier ;
+- Le Landeron ;
+- Boudry ;
+- Cortaillod ;
+- Milvignes ;
+- Rochefort ;
+- La Grande Béroche, pour les 3, 4, 5 pièces ;
+- Val-de-Ruz ;
 
-1
+###### Art. 2
 
-Le présent arrêté entrera en vigueur le 1er janvier 2025.
+Sont réputés faire partie des logements qui connaissent la pénurie tous ceux qui ont de 2 à 5 pièces habitables. Le nombre de pièces habitables se détermine selon les plans de répartition déposés au registre foncier à l'appui de la constitution de la propriété par étages (art. 43a du règlement sur le registre foncier, du 25 septembre 1911). Les fractions de pièces (demi-pièces) ne sont pas prises en compte.
 
-2
+###### Art. 3
 
-Il abroge l'arrêté du Conseil d'État déterminant le champ d'application de la loi
-limitant la mise en vente d'appartements loués, du 13 décembre 20232).
-3
+<sup>1</sup> Le présent arrêté entrera en vigueur le 1<sup>er</sup> janvier 2026.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+<sup>2</sup> Il abroge l'arrêté du Conseil d'État déterminant le champ d'application de la loi limitant la mise en vente d'appartements loués, du 18 décembre 2024[^3].
 
-FO 2024 No 51
-1) RSN 846.0
-2) FO 2023 N° 50
+  <sup>3</sup>Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-1
+[^1]: FO 2025 No 50
+[^2]: RSN 846.0
+[^3]: FO 2024 N°51
