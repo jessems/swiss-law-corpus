@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/318"
 title: "Ordinanza del 13 aprile 2005 sul trasferimento internazionale dei beni culturali (Ordinanza sul trasferimento dei beni culturali, OTBC)"
 short: "OTBC"
 lang: "it"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20170701/it/xml/fedlex-data-admin-ch-eli-cc-2005-318-20170701-it-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2005-318-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul trasferimento internazionale dei beni culturali
 
 (Ordinanza sul trasferimento dei beni culturali, OTBC)
 
-del 13 aprile 2005 (Stato 1° luglio 2017)
+del 13 aprile 2005 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -32,19 +32,20 @@ S’intendono per:
 
 - a.
   *descrizione di un bene culturale*:
-  - 1. tipo di oggetto, materiale, dimensione o peso, soggetto, iscrizione, contrassegno e caratteristiche particolari (segnatamente danni e restauri) di un bene culturale,
+  - 1.[^2] indicazioni del tipo di oggetto, del materiale, delle dimensioni o del peso, del soggetto, dell’iscrizione, del contrassegno e delle caratteristiche particolari (segnatamente danni e restauri) di un bene culturale, sulla base delle quali è possibile identificare l’oggetto,
   - 2. epoca o data di creazione, autore e titolo, per quanto questi dati siano noti o possano essere accertati con un dispendio di mezzi ragionevole;
-- b. *origine o* *provenienza di un bene culturale*: provenienza di un bene culturale e luogo di produzione o, nel caso di risultati di scavi o scoperte archeologici o paleontologici, luogo di ritrovamento;
-- c.[^2]
+- b.[^3] *origine:*provenienza di un bene culturale e luogo di produzione o, nel caso di risultati di scavi o scoperte archeologici o paleontologici, luogo di ritrovamento;
+- c.[^4]
   *istituzioni della Confederazione:*
   - 1. il Museo nazionale svizzero costituito dal Museo nazionale di Zurigo, dal Castello di Prangins, dal Forum della storia svizzera di Svitto e dal Centro delle collezioni di Affoltern am Albis,
-  - 2. la Biblioteca nazionale svizzera con l’Archivio svizzero di letteratura, il Gabinetto delle stampe e il Centro Dürrenmatt di Neuchâtel,
-  - 3. il museo della collezione Oskar Reinhart «Am Römerholz» di Winterthur,
-  - 4. il Museo Vela di Ligornetto,
-  - 5. il Museo degli automi musicali di Seewen,
-  - 6. il Politecnico federale di Zurigo con le sue collezioni,
+  - 2.[^5] la Biblioteca nazionale svizzera con l’Archivio svizzero di letteratura, il Gabinetto delle stampe, il Centro Dürrenmatt di Neuchâtel e la Fonoteca nazionale svizzera di Lugano,
+  - 3.[^6] la collezione Oskar Reinhart «Am Römerholz» di Winterthur,
+  - 4.[^7] il Museo Vincenzo Vela di Ligornetto,
+  - 5.[^8] il Museo degli automi musicali di Seewen (SO),
+  - 6.[^9] il Politecnico federale di Zurigo con le sue collezioni e archivi,
   - 7. la collezione d’arte e di beni culturali della Fondazione federale Gottfried Keller,
-  - 8. la Collezione d’arte della Confederazione;
+  - 8. la Collezione d’arte della Confederazione,
+  - 9.[^10] il Politecnico federale di Losanna con le sue collezioni e archivi;
 - d. *istituzione che dà in prestito un bene culturale*: istituzione pubblica o privata e persone private che prestano beni culturali;
 - e.
   *persone operanti nel commercio d’arte e nelle aste pubbliche:*
@@ -55,7 +56,7 @@ S’intendono per:
 - h. *fornitore*: persona che incarica un’altra persona operante nel commercio d’arte e nelle aste pubbliche di trasferire un bene culturale;
 - i.
   *eventi straordinari*:
-  - 1.[^3] conflitti armati,
+  - 1.[^11] conflitti armati,
   - 2. catastrofi naturali,
   - 3. altri eventi straordinari che minacciano il patrimonio culturale di uno Stato.
 
@@ -67,7 +68,9 @@ S’intendono per:
 
 <sup>1</sup> Il contenuto degli elenchi cantonali non è integrato nell’Elenco federale. L’allacciamento all’Elenco federale è assicurato mediante collegamento ipertestuale. L’Ufficio federale della cultura (UFC) disciplina le modalità dell’allacciamento d’intesa con i Cantoni.
 
-<sup>2</sup> La Confederazione garantisce alle autorità e al pubblico l’accesso illimitato e gratuito agli elenchi cantonali mediante procedure elettroniche di richiamo (Internet).
+1<sup>bis</sup> Per i beni culturali di proprietà della Confederazione concessi in prestito permanente a un’istituzione cantonale o comunale in Svizzera, l’UFC può dare il proprio consenso all’iscrizione nell’elenco del relativo Cantone, a condizione che l’iscrizione non limiti il diritto di disporre del bene culturale da parte della Confederazione.[^12]
+
+<sup>2</sup> La Confederazione garantisce alle autorità e al pubblico l’accesso illimitato e gratuito agli elenchi cantonali mediante procedure elettroniche di richiamo, purché gli elenchi cantonali esistano in formato elettronico.[^13]
 
 <sup>3</sup> I Cantoni sono responsabili del contenuto degli elenchi.
 
@@ -118,7 +121,7 @@ La richiesta deve indicare:
 
 - a. il nome e l’indirizzo dell’istituzione che dà in prestito il bene culturale;
 - b. la descrizione del bene culturale;
-- c. la provenienza del bene culturale, nel modo più esatto possibile;
+- c.[^14] l’origine del bene culturale, nel modo più esatto possibile;
 - d. la data prevista per l’importazione temporanea del bene culturale in Svizzera;
 - e. la data prevista per l’esportazione del bene culturale dalla Svizzera;
 - f. la durata dell’esposizione;
@@ -126,9 +129,11 @@ La richiesta deve indicare:
 
 <sup>3</sup> La richiesta deve essere presentata in una lingua ufficiale. Le informazioni di cui al capoverso 2 lettere b e c devono essere trasmesse in forma elettronica. Le stesse possono essere fornite anche in inglese.
 
-<sup>4</sup> Alla richiesta deve essere allegato un estratto del contratto di prestito con l’istituzione che dà in prestito il bene culturale. Nell’estratto deve essere specificato che, al termine dell’esposizione in Svizzera o di una mostra itinerante attraverso più Paesi, il bene culturale è restituito allo Stato contraente che l’ha dato in prestito.
+<sup>4</sup> Alla richiesta deve essere allegato il contratto di prestito con le firme di tutte le parti. Nel contratto di prestito deve essere specificato che, al termine dell’esposizione in Svizzera o di una mostra itinerante attraverso più Paesi, il bene culturale è restituito allo Stato contraente che l’ha dato in prestito.[^15]
 
-<sup>5</sup> Se le indicazioni contenute nella richiesta sono lacunose o se manca l’estratto del contratto di prestito, il Servizio specializzato accorda all’istituzione che riceve in prestito beni culturali un termine di 10 giorni per conformarsi. Il termine è accompagnato dall’avvertenza che in caso di mancata completazione delle indicazioni richieste entro il termine stabilito o di mancata presentazione dell’estratto del contratto di prestito la domanda sarà respinta senza essere pubblicata (art. 11 cpv. 2 LTBC).
+<sup>5</sup> Se le indicazioni contenute nella richiesta sono lacunose o se manca il contratto di prestito, il Servizio specializzato accorda all’istituzione che riceve in prestito beni culturali un termine di dieci giorni per conformarsi. Il termine è accompagnato dall’avvertenza che in caso di mancato completamento delle indicazioni richieste entro il termine stabilito o di mancata presentazione del contratto di prestito la domanda sarà respinta senza essere pubblicata (art. 11 cpv. 2 LTBC).[^16]
+
+<sup>6</sup> In caso di prolungamento della durata di un’esposizione, una garanzia di restituzione legalmente valida può, dietro richiesta scritta, essere prolungata una volta di al massimo quattro mesi, a condizione che l’esposizione prosegua senza interruzioni. Per il prolungamento della garanzia di restituzione, l’istituzione che riceve in prestito il bene culturale deve presentare al Servizio specializzato una conferma del prolungamento della durata del prestito rilasciata dall’istituzione che dà in prestito il bene culturale.[^17]
 
 # Sezione 5: Aiuti finanziari a favore del mantenimento del patrimonio culturale
 
@@ -140,7 +145,7 @@ Le domande di aiuti finanziari a favore del mantenimento del patrimonio cultural
 
 <sup>1</sup> In merito alle domande di aiuti finanziari per la custodia di beni culturali a titolo fiduciario e per la cura conservativa ai sensi dell’articolo 14 capoverso 1 lettera a LTBC decide l’UFC.
 
-<sup>2</sup> In merito a domande di aiuti finanziari per progetti ai sensi dell’articolo 14 capoverso 1 lettera b LTBC e per facilitare il rimpatrio del patrimonio culturale ai sensi dell’articolo 14 capoverso 1 lettera c LTBC, l’UFC decide d’intesa con la Direzione dello sviluppo e della cooperazione e della Direzione politica del Dipartimento federale degli affari esteri.
+<sup>2</sup> In merito a domande di aiuti finanziari per progetti ai sensi dell’articolo 14 capoverso 1 lettera b LTBC e per facilitare il rimpatrio del patrimonio culturale ai sensi dell’articolo 14 capoverso 1 lettera c LTBC, l’UFC decide d’intesa con la Direzione dello sviluppo e della cooperazione e con la Segreteria di Stato del Dipartimento federale degli affari esteri.[^18]
 
 ###### Art. 10 Limite massimo degli aiuti finanziari (art. 14 LTBC)
 
@@ -157,7 +162,7 @@ Le domande di aiuti finanziari a favore del mantenimento del patrimonio cultural
 Gli aiuti finanziari sono accordati solo a musei o a istituzioni analoghe che:
 
 - a. svolgono un’attività importante e riconosciuta nel settore corrispondente; e
-- b. seguono le regole deontologiche degli ambienti museali, come il codice di deontologia dell’ICOM[^4] per musei del 4 novembre 1986 (completato il 6 lug. 2001 e riveduto nell’ott. 2004)[^5], in particolare riguardo alla politica di acquisizione ed esposizione.
+- b. seguono le regole deontologiche degli ambienti museali, come il codice di deontologia dell’ICOM[^19] per musei del 4 novembre 1986 (completato il 6 lug. 2001 e riveduto nell’ott. 2004)[^20], in particolare riguardo alla politica di acquisizione ed esposizione.
 
 ###### Art. 12 Aiuti finanziari per progetti destinati al mantenimento del patrimonio culturale (art. 14 cpv. 1 lett. b LTBC)
 
@@ -185,13 +190,13 @@ Essi servono a coprire:
 La concessione di aiuti finanziari è vincolata alle condizioni seguenti:
 
 - a. il patrimonio culturale deve essere protetto secondo le regole dell’arte;
-- b. il beneficiario del contributo deve rendere conto al Servizio specializzato di come utilizza l’aiuto finanziario;
+- b.[^21] il beneficiario del contributo deve rendere conto al Servizio specializzato in merito all’impiego conforme allo scopo dell’aiuto finanziario;
 - c. il beneficiario del contributo deve rendere pubblico il sostegno ricevuto dalla Confederazione, in modo adeguato e appropriato;
 - d. i beni culturali mantenuti, restaurati o rimpatriati grazie ad aiuti finanziari secondo gli articoli 12 e 13 non possono essere venduti.
 
-###### Art. 15 Ordine di priorità
+###### Art. 15[^22] Ordine di priorità
 
-Se gli aiuti finanziari richiesti superano i mezzi a disposizione, il Dipartimento federale dell’interno, in collaborazione con il Dipartimento federale degli affari esteri, stabilisce un ordine di priorità per la valutazione delle domande.
+Se gli aiuti finanziari richiesti superano i mezzi a disposizione, il Dipartimento federale dell’interno, in collaborazione con il Dipartimento federale degli affari esteri, stabilisce per la valutazione delle domande un ordine di priorità che tenga conto in particolare dell’attuale situazione di rischio per i beni culturali.
 
 # Sezione 6: Trasferimento di beni culturali
 
@@ -211,8 +216,8 @@ Gli articoli 15–17 LTBC si applicano:
 L’eccezione di cui al capoverso 2 non si applica al commercio di beni culturali delle categorie seguenti:
 
 - a. prodotti di scavi o scoperte archeologici o paleontologici;
-- b. elementi provenienti dallo smembramento di monumenti artistici o storici e da luoghi archeologici;
-- c. oggetti di natura etnologica, in particolare connessi con riti sacri o profani.
+- b.[^23] frammenti di monumenti storici e reperti archeologici;
+- c.[^24] beni culturali di natura etnologica, in particolare connessi con riti sacri o profani.
 
 ###### Art. 17 Identificazione (art. 15 cpv. 1 e 16 cpv. 2 lett. c LTBC)
 
@@ -223,13 +228,17 @@ Al fine di accertare l’identità del venditore o del fornitore, le istituzioni
 - a. per le persone fisiche e i titolari di imprese individuali: cognome, nome, data di nascita, indirizzo del domicilio e cittadinanza;
 - b. per le persone giuridiche e le società di persone: ditta e indirizzo della sede.
 
-<sup>2</sup> Qualora vi siano indizi che facciano sorgere dubbi sulla correttezza delle indicazioni fornite o che mettano in discussione il rapporto di fiducia instauratosi nel corso di precedenti transazioni, i dati devono essere verificati sulla base di un documento comprovante l’identità.
+<sup>2</sup> I dati devono essere verificati sulla base di documenti comprovanti l’identità.[^25]
 
-<sup>3</sup> Non è necessario procedere all’accertamento dell’identità se essa è già stata verificata in precedenza.
+<sup>3</sup> Non è necessario procedere nuovamente all’accertamento dell’identità se i documenti utilizzati per comprovarla sono ancora attuali.[^26]
 
-###### Art. 18 Diritto di disporre del bene culturale (art. 15 cpv. 1 e 16 cpv. 2 lett. a LTBC)
+###### Art. 18[^27] Dichiarazione concernente il diritto di disporre del bene culturale (art. 15 cpv. 1 e 16 cpv. 2 lett. a LTBC)
 
-Il venditore ed eventualmente il fornitore firmano una dichiarazione che confermi il diritto di disporre del bene culturale.
+Il venditore ed eventualmente il fornitore devono firmare una dichiarazione che confermi il loro diritto di disporre del bene culturale e ne indichi il proprietario.
+
+###### Art. 18a[^28] Informazione della clientela in merito alle norme d’importazione e d’esportazione vigenti negli Stati contraenti (art. 16 cpv. 2 lett. b LTBC)
+
+La clientela deve essere informata per scritto in merito alle norme d’importazione e d’esportazione vigenti negli Stati contraenti e tale informativa deve essere confermata dalla clientela mediante firma.
 
 ###### Art. 19 Tenuta di un registro (art. 15 cpv. 1 e 16 cpv. 2 lett. c LTBC)
 
@@ -238,9 +247,11 @@ Il venditore ed eventualmente il fornitore firmano una dichiarazione che conferm
 Le istituzioni della Confederazione e le persone operanti nel commercio d’arte e nelle aste pubbliche registrano le indicazioni seguenti, conservando i relativi documenti:
 
 - a. la descrizione del bene culturale;
+- a<sup>bis</sup>.[^29] fotografie rappresentative del bene culturale;
 - b. l’origine del bene culturale, se è nota;
 - c. indicazioni sull’identità secondo l’articolo 17;
 - d. la dichiarazione che conferma il diritto di disporre del bene culturale secondo l’articolo 18;
+- d<sup>bis</sup>.[^30] il documento firmato dalla clientela secondo l’articolo 18*a*;
 - e. la data del trasferimento attuale del bene culturale;
 - f. il prezzo d’acquisto o, in caso di transazioni per conto di terzi, il prezzo di stima del bene culturale.
 
@@ -252,7 +263,7 @@ Le istituzioni della Confederazione e le persone operanti nel commercio d’arte
 
 <sup>2</sup> Durante i controlli in loco, il Servizio specializzato può consultare i documenti di cui all’articolo 19 capoverso 1.
 
-<sup>3</sup> Per il rimanente, ai controlli in loco si applica la legge federale del 20 dicembre 1968[^6] sulla procedura amministrativa.
+<sup>3</sup> Per il rimanente, ai controlli in loco si applica la legge federale del 20 dicembre 1968[^31] sulla procedura amministrativa.
 
 ###### Art. 21 Protezione dei dati (art. 30 cpv. 2 LTBC)
 
@@ -266,11 +277,11 @@ Le istituzioni della Confederazione e le persone operanti nel commercio d’arte
 
 <sup>1</sup> L’UFC gestisce il Servizio specializzato.
 
-<sup>2</sup> ...[^7]
+<sup>2</sup> ...[^32]
 
-# Sezione 8: Procedura d’imposizione doganale[^8]
+# Sezione 8: Procedura d’imposizione doganale[^33]
 
-###### Art. 23[^9] Imposizione doganale
+###### Art. 23[^34] Imposizione doganale
 
 L’imposizione doganale si svolge secondo le disposizioni della legislazione doganale.
 
@@ -286,18 +297,22 @@ L’imposizione doganale si svolge secondo le disposizioni della legislazione do
 
 <sup>1</sup>
 
-Chi intende importare, fare transitare o esportare beni culturali deve fornire nella dichiarazione doganale:
+Chi intende importare, fare transitare o esportare un bene culturale deve fornire nella dichiarazione doganale:[^35]
 
 - a. indicazioni sul tipo di bene culturale;
-- b. dati il più possibile precisi sul luogo di produzione o, nel caso di risultati di scavi o scoperte archeologici o paleontologici, sul luogo di ritrovamento del bene culturale.
+- b. dati il più possibile precisi sul luogo di produzione o, nel caso di risultati di scavi o scoperte archeologici o paleontologici, sul luogo di ritrovamento del bene culturale;
+- c.[^36] la datazione del bene culturale;
+- d.[^37] l’indicazione delle dimensioni del bene culturale.
 
-<sup>2</sup> Chi intende importare o fare transitare un bene culturale deve indicare nella dichiarazione doganale se l’esportazione del bene culturale da uno Stato contraente è soggetta ad autorizzazione secondo la legislazione di tale Stato.[^10]
+<sup>2</sup> Chi intende importare, fare transitare o esportare un bene culturale deve indicare nella dichiarazione doganale che si tratta di un bene culturale e se questo è soggetto ad autorizzazione ai sensi dell’articolo 24.[^38]
 
-<sup>3</sup> Alle autorità doganali deve essere presentata l’autorizzazione eventualmente necessaria ai sensi dell’articolo 24 per l’importazione, il transito o l’esportazione di un bene culturale.
+<sup>3</sup> Se la spedizione comprende più beni culturali, le indicazioni di cui al capoverso 1 devono essere fornite per ciascun bene.[^39]
 
-###### Art. 26 Depositi doganali e depositi franchi doganali[^11]
+<sup>4</sup> Le dichiarazioni doganali incomplete vengono rifiutate dalle autorità doganali.[^40]
 
-<sup>1</sup> La persona soggetta all’obbligo di dichiarazione notifica per scritto all’ufficio doganale l’immagazzinamento di beni culturali in un deposito doganale aperto, in un deposito di merci di gran consumo o in un deposito franco doganale.[^12]
+###### Art. 26 Depositi doganali e depositi franchi doganali[^41]
+
+<sup>1</sup> La persona soggetta all’obbligo di dichiarazione notifica per scritto all’ufficio doganale l’immagazzinamento di beni culturali in un deposito doganale aperto, in un deposito di merci di gran consumo o in un deposito franco doganale.[^42]
 
 <sup>2</sup> La notifica deve comprendere i documenti e le indicazioni di cui all’articolo 25.
 
@@ -305,13 +320,13 @@ Chi intende importare, fare transitare o esportare beni culturali deve fornire n
 
 (art. 28 LTBC)
 
-###### Art. 27
+###### Art. 27 Rimpatrio di beni culturali confiscati (art. 28 LTBC)[^43]
 
 <sup>1</sup> I beni culturali confiscati devono essere riportati nello Stato d’origine.
 
 <sup>2</sup> L’UFC decide sul rimpatrio. Può differire l’esecuzione del rimpatrio fino a quando quest’ultimo non rappresenti più un pericolo per il bene culturale.
 
-<sup>3</sup> Fino al momento del rimpatrio i beni culturali confiscati sono conservati al Museo nazionale svizzero o in un’altra istituzione adeguata. L’UFC decide in quale luogo debbano essere conservati.
+<sup>3</sup> Fino al momento del rimpatrio i beni culturali confiscati sono conservati in un luogo adeguato stabilito dall’UFC.[^44]
 
 <sup>4</sup>
 
@@ -320,26 +335,70 @@ I valori patrimoniali confiscati sono impiegati dall’UFC per:
 - a. la concessione di aiuti finanziari secondo l’articolo 14 LTBC;
 - b. la copertura delle spese legate alla custodia a titolo fiduciario e al rimpatrio dei beni culturali.
 
+###### Art. 27a[^45] Deroghe al rimpatrio
+
+<sup>1</sup>
+
+Se non è possibile rimpatriare i beni culturali nello Stato d’origine, poiché quest’ultimo non li desidera o perché non si è in grado di assegnarli a uno Stato, i beni confiscati possono essere:
+
+- a. consegnati a istituzioni idonee a scopo di ricerca o di formazione continua; oppure
+- b. distrutti in modo controllato, se ciò è giustificato dalla loro scarsa importanza o dall’avanzato stato di deterioramento.
+
+<sup>2</sup> A tale proposito, l’UFC elabora un piano che deve essere approvato dal Dipartimento federale dell’interno.
+
 # Sezione 10: Disposizioni finali
 
 ###### Art. 28 Modifica del diritto vigente
 
-...[^13]
+...[^46]
 
 ###### Art. 29 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 2005.
 
 [^1]: RS 444.1
-[^2]: Nuovo testo giusta l’art. 10 dell’O del 21 mag. 2014 sull’Elenco federale dei beni culturali, in vigore dal 1° lug. 2014 (RU 2014 1451).
-[^3]: Nuovo testo giusta il n. II 1 dell’all. all’O del 29 ott. 2014 sulla protezione dei beni culturali in caso di conflitti armati, catastrofi e situazioni d’emergenza, in vigore dal 1° gen. 2015 (RU 2014 3555).
-[^4]: Consiglio internazionale dei musei.
-[^5]: Disponibile presso l’UFC, Servizio trasferimento dei beni culturali, Hallwylstrasse 15, 3003 Berna.
-[^6]: RS 172.021
-[^7]: Abrogato dal n. I dell’O del 2 giu. 2017, con effetto dal 1° lug. 2017 (RU 2017 3475).
-[^8]: Nuovo testo giusta il n. 7 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^9]: Nuovo testo giusta il n. 7 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^10]: Nuovo testo giusta il n. 7 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^11]: Nuovo testo giusta il n. 7 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^12]: Nuovo testo giusta il n. 7 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^13]: La mod. può essere consultata alla RU 2005 1883.
+[^2]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^3]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^4]: Nuovo testo giusta l’art. 10 dell’O del 21 mag. 2014 sull’Elenco federale dei beni culturali, in vigore dal 1° lug. 2014 (RU 2014 1451).
+[^5]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^6]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^7]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^8]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^9]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^10]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^11]: Nuovo testo giusta la cifra II n. 1 dell’all. all’O del 29 ott. 2014 sulla protezione dei beni culturali in caso di conflitti armati, catastrofi e situazioni d’emergenza, in vigore dal 1° gen. 2015 (RU 2014 3555).
+[^12]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^13]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^14]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^15]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^16]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^17]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^18]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^19]: Consiglio internazionale dei musei.
+[^20]: Disponibile presso l’UFC, Servizio trasferimento dei beni culturali, Hallwylstrasse 15, 3003 Berna.
+[^21]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^22]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^23]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^24]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^25]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^26]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^27]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^28]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^29]: Introdotta dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^30]: Introdotta dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^31]: RS 172.021
+[^32]: Abrogato dalla cifra I dell’O del 2 giu. 2017, con effetto dal 1° lug. 2017 (RU 2017 3475).
+[^33]: Nuovo testo giusta il n. 7 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^34]: Nuovo testo giusta il n. 7 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^35]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^36]: Introdotta dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^37]: Introdotta dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^38]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^39]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^40]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^41]: Nuovo testo giusta il n. 7 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^42]: Nuovo testo giusta il n. 7 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^43]: Introdotta dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^44]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^45]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 634).
+[^46]: La mod. può essere consultata alla RU 2005 1883.
