@@ -4,8 +4,8 @@ sr: "642.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363"
 title: "Ordinanza del DFF del 10 febbraio 1993 sulla deduzione delle spese professionali delle persone esercitanti un'attività lucrativa dipendente ai fini dell'imposta federale diretta (Ordinanza sulle spese professionali)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20230101-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFF<br>sulla deduzione delle spese professionali delle persone <br
 
 (Ordinanza sulle spese professionali)[^1]
 
-del 10 febbraio 1993 (Stato 1° gennaio 2023)
+del 10 febbraio 1993 (Stato 1° gennaio 2026)
 
 Il Dipartimento federale delle finanze,
 
@@ -33,7 +33,7 @@ ordina:
 
 Le deduzioni per spese professionali sono accordate a ciascun coniuge che eserciti un’attività lucrativa dipendente. Se un coniuge aiuta l’altro nella professione, nel commercio o nell’impresa, le deduzioni sono ammesse se esiste un rapporto di servizio che preveda conteggi con le assicurazioni sociali.
 
-###### Art. 3[^4] Fissazione delle deduzioni forfettarie e della deduzione<br>per l’uso di un veicolo privato
+###### Art. 3[^4] Fissazione delle deduzioni forfettarie e della deduzione per l’uso di un veicolo privato
 
 Il Dipartimento federale delle finanze fissa in appendice le deduzioni forfettarie (art. 6 cpv. 1 e 2, art. 7 cpv. 1, art. 9 cpv. 2 e art. 10) e la deduzione per l’uso di un veicolo privato (art. 5 cpv. 2 lett. b).
 
@@ -118,12 +118,12 @@ Appendice
 |  |  |  | Fr. |  |
 |---|---|---|---|---|
 | Spese supplementari per pasti |  |  |  |  |
-| a. *Per i pasti presi fuori casa, rispettivamente**<br>**in caso di lavoro a turni o notturno*<br>(art. 6 cpv. 1 e 2) | [tab] |  |  |  |
+| a. *Per i pasti presi fuori casa, rispettivamente**<br>**in caso di lavoro a turni o notturno*<br>(art. 6 cpv. 1 e 2) |  |  |  |  |
 | – deduzione <br>intera | per ogni pasto principale<br>rispettivamente al giorno |  | 15.— |  |
 |  | all’anno |  | 3200.— |  |
 | – mezza deduzione | per ogni pasto principale<br>rispettivamente al giorno |  | 7.50 |  |
 |  | all’anno |  | 1600.— |  |
-| b. *Per soggiorno fuori domicilio*<br>(art. 9 cpv. 2) | [tab] |  |  |  |
+| b. *Per soggiorno fuori domicilio*<br>(art. 9 cpv. 2) |  |  |  |  |
 | – deduzione <br>intera | al giorno<br>all’anno |  | 30.—<br>6400.— |  |
 | – deduzione parziale[^18] | al giorno<br>all’anno |  | 22.50<br>4800.— |  |
 | **Altre spese professionali** <br>(art. 7 cpv. 1) |  |  |  |  |
@@ -137,26 +137,26 @@ Appendice
 
 |  |  |  | Fr. |  |
 |---|---|---|---|---|
-| **Deduzione per l’uso****di****un veicolo privato**<br>(art. 5 cpv. 2 lett. b) |  |  |  |  |
-| – bicicletta, <br>ciclomotore e motocicletta con targa di controllo su fondo giallo | all’anno |  | 700.– |  |
+| **Deduzione per l’uso di un veicolo privato**<br>(art. 5 cpv. 2 lett. b) |  |  |  |  |
+| – bicicletta, ciclomotore e motocicletta con targa di controllo su fondo giallo | all’anno |  | 700.– |  |
 | – motocicletta con targa di controllo su fondo bianco | il km |  | –.40 |  |
-| – automobile | il km |  | –.70 |  |
+| – automobile | il km |  | –.75 |  |
 
-[^1]: RU 1993 1363 Nuovo testo giusta il n. I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4887).
+[^1]: Nuovo testo giusta la cifra I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4887).
 [^2]: RS 642.11
 [^3]: RS 642.118
-[^4]: Nuovo testo giusta il n. I dell’O del DFF del 6 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 861).
-[^5]: Nuovo testo giusta il n. I dell’O del DFF del 6 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 861).
-[^6]: Nuovo testo giusta il n. I dell’O del DFF del 6 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 861).
-[^7]: Nuovo testo giusta il n. I dell’O del DFF del 16 set. 2022, in vigore dal 1° gen. 2023 (RU 2022 573).
-[^8]: Introdotto dal n. I dell’O del DFF del 15 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 165).
-[^9]: Nuovo testo giusta il n. I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4887).
-[^10]: Nuovo testo giusta il n. I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4887).
-[^11]: Nuovo testo giusta il n. I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4887).
-[^12]: Nuovo testo giusta il n. I dell’O del DFF del 16 apr. 2014, in vigore dal 1° gen. 2016 (RU 2014 1109).
-[^13]: Abrogato dal n. I dell’O del DFF del 16 apr. 2014, con effetto dal 1° gen. 2016 (RU 2014 1109).
-[^14]: Nuovo testo giusta il n. I dell’O del DFF del 6 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 861).
-[^15]: Nuovo testo giusta il n. I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4887).
+[^4]: Nuovo testo giusta la cifra I dell’O del DFF del 6 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 861).
+[^5]: Nuovo testo giusta la cifra I dell’O del DFF del 6 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 861).
+[^6]: Nuovo testo giusta la cifra I dell’O del DFF del 6 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 861).
+[^7]: Nuovo testo giusta la cifra I dell’O del DFF del 16 set. 2022, in vigore dal 1° gen. 2023 (RU 2022 573).
+[^8]: Introdotto dalla cifra I dell’O del DFF del 15 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 165).
+[^9]: Nuovo testo giusta la cifra I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4887).
+[^10]: Nuovo testo giusta la cifra I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4887).
+[^11]: Nuovo testo giusta la cifra I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4887).
+[^12]: Nuovo testo giusta la cifra I dell’O del DFF del 16 apr. 2014, in vigore dal 1° gen. 2016 (RU 2014 1109).
+[^13]: Abrogato dalla cifra I dell’O del DFF del 16 apr. 2014, con effetto dal 1° gen. 2016 (RU 2014 1109).
+[^14]: Nuovo testo giusta la cifra I dell’O del DFF del 6 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 861).
+[^15]: Nuovo testo giusta la cifra I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4887).
 [^16]: [RU 1992 1166]
 [^17]: RU 2006 4887
 [^18]: La deduzione parziale dev’essere applicata se, conformemente all’art. 6 cpv. 2, per uno dei pasti principali è concessa soltanto la mezza deduzione.

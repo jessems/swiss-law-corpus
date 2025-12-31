@@ -4,8 +4,8 @@ sr: "642.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363"
 title: "Verordnung des EFD vom 10. Februar 1993 über den Abzug der Berufskosten unselbstständig Erwerbstätiger bei der direkten Bundessteuer (Berufskostenverordnung)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20230101-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EFD<br>über den Abzug der Berufskosten unselbstständig <br>Erwe
 
 (Berufskostenverordnung)
 
-vom 10. Februar 1993 (Stand am 1. Januar 2023)
+vom 10. Februar 1993 (Stand am 1. Januar 2026)
 
 Das Eidgenössische Finanzdepartement,
 
@@ -116,12 +116,12 @@ Anhang
 |  |  |  | Fr. |  |
 |---|---|---|---|---|
 | Mehrkosten für Verpflegung |  |  |  |  |
-| a. *Bei auswärtiger Verpflegung**<br>**bzw. Schicht- oder Nachtarbeit* <br>(Art. 6 Abs. 1 und 2) | [tab] |  |  |  |
+| a. *Bei auswärtiger Verpflegung**<br>**bzw. Schicht- oder Nachtarbeit* <br>(Art. 6 Abs. 1 und 2) |  |  |  |  |
 | – Voller Abzug | pro Hauptmahlzeit<br>bzw. Tag | <br> | <br> 15.— |  |
 |  | im Jahr |  | 3200.— |  |
 | – Halber Abzug | pro Hauptmahlzeit<br>bzw. Tag | <br> | <br> 7.50 | <br> |
 |  | im Jahr |  | 1600.— |  |
-| b. *Bei auswärtigem Wochenaufenthalt*<br>(Art. 9 Abs. 2) | [tab] |  |  |  |
+| b. *Bei auswärtigem Wochenaufenthalt*<br>(Art. 9 Abs. 2) |  |  |  |  |
 | – Voller Abzug | im Tag<br>im Jahr | <br> | 30.—<br>6400.— | <br> |
 | – Gekürzter Abzug[^18] | im Tag<br>im Jahr | <br> | 22.50<br>4800.— | <br> |
 | **Übrige Berufskosten** <br>(Art. 7 Abs. 1) |  |  |  |  |
@@ -136,9 +136,9 @@ Anhang
 |  |  |  | Fr. |  |
 |---|---|---|---|---|
 | **Abzug für die Benützung eines privaten Fahrzeugs**<br>(Art. 5 Abs. 2 Bst. b) |  |  |  |  |
-| – Fahrräder, Motorfahrräder und Motorräder mit gelbem Kontrollschild | im Jahr |  | 700.— |  |
+| – Fahrräder, Motorfahrräder und Motorräder mit gelbem Kontrollschild | im Jahr |  | 700.– |  |
 | – Motorräder mit weissem Kontrollschild | pro Fahrkilometer |  | –.40 |  |
-| – Autos | pro Fahrkilometer |  | –.70 |  |
+| – Autos | pro Fahrkilometer |  | –.75 |  |
 
 [^1]: Fassung gemäss Ziff. I der V des EFD vom 6. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 861).
 [^2]: SR 642.11

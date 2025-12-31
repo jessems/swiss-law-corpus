@@ -4,8 +4,8 @@ sr: "642.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363"
 title: "Ordonnance du DFF du 10 février 1993 sur la déduction des frais professionnels des personnes exerçant une activité lucrative dépendante en matière d'impôt fédéral direct (Ordonnance sur les frais professionnels)"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20230101-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFF<br>sur la déduction des frais professionnels <br>des personne
 
 (Ordonnance sur les frais professionnels)[^1]
 
-du 10 février 1993 (État le 1<sup>er</sup> janvier 2023)
+du 10 février 1993 (État le 1<sup>er</sup> janvier 2026)
 
 Le Département fédéral des finances,
 
@@ -135,12 +135,12 @@ Appendice
 
 # 2. Déduction pour l’utilisation d’un véhicule privé
 
-|  |  |  | Fr. |  |
+|  |  |  | fr. |  |
 |---|---|---|---|---|
 | **Déduction pour l’utilisation d’un véhicule privé****<br>**(art. 5, al. 2, let. b) |  |  |  |  |
-| – vélos, <br>cyclomoteurs et motocycles avec plaque d’immatriculation sur fond jaune, | par an |  | 700.— |  |
-| – motocycles avec plaque d’immatriculation sur fond blanc | par kilomètre parcouru |  | –.40 |  |
-| – autos | par kilomètre parcouru |  | –.70 |  |
+| – vélos, <br>cyclomoteurs et <br>motocycles avec plaque <br>d’immatriculation sur <br>fond jaune, | par an |  | 700.– |  |
+| – motocycles avec plaque <br>d’immatriculation sur <br>fond blanc | par kilomètre parcouru |  | –.40 |  |
+| – autos | par kilomètre parcouru |  | –.75 |  |
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du DFF du 3 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4887).
 [^2]: RS 642.11
