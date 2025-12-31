@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Ordinanza del 26 novembre 2003 concernente il mercato del bestiame da macello e della carne (Ordinanza sul bestiame da macello, OBM)"
 short: "OBM"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2003-791-20240101-it-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2003-791-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente il mercato del bestiame da macello <br>e della carne
 
 (Ordinanza sul bestiame da macello, OBM)
 
-del 26 novembre 2003 (Stato 1° gennaio 2024)
+del 26 novembre 2003 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -427,15 +427,15 @@ Sono computabili:
 
 <sup>3</sup> Il macello può cedere il suo diritto a detentori di animali secondo l’articolo 11*a* dell’ordinanza del 7 dicembre 1998[^62] sulla terminologia agricola, ad aziende che commerciano bestiame nonché ad aziende dedite alla trasformazione e al commercio della carne.
 
-<sup>4</sup> Per l’assegnazione delle quote del contingente gli animali macellati sono computati soltanto se al momento della notifica della macellazione alla banca dati sul traffico di animali il macello ha indicato il suo numero BDTA o il numero BDTA del beneficiario della cessione.
+<sup>4</sup> Per l’assegnazione delle quote del contingente gli animali macellati sono computati soltanto se al momento della notifica della macellazione alla banca dati sul traffico di animali il macello ha indicato il numero BDTA o il numero d’identificazione del Registro delle imprese e degli stabilimenti (numero RIS) suo o del beneficiario della cessione.[^63]
 
 <sup>5</sup> L’UFAG assegna le quote del contingente secondo la quota sul numero totale di animali macellati fatti valere in modo legittimo. Le quote sono assegnate in percentuale. Per l’assegnazione è necessario un PGI.
 
 <sup>6</sup> Per periodo di calcolo s’intende il periodo dal 18° (1° luglio) al 7° mese (30 giugno) precedenti il corrispondente periodo di contingentamento.
 
-<sup>7</sup> Per il calcolo delle quote del contingente sono determinanti le informazioni contenute nella banca dati sul traffico di animali il 31 agosto precedente l’inizio del periodo di contingentamento e i numeri BDTA registrati a tale data.
+<sup>7</sup> Per il calcolo delle quote del contingente sono determinanti le informazioni contenute nella banca dati sul traffico di animali il 31 agosto precedente l’inizio del periodo di contingentamento e i numeri BDTA o i numeri RIS registrati a tale data.[^64]
 
-###### Art. 24a[^63] Assegnazione del contingente doganale parziale n. 5.7
+###### Art. 24a[^65] Assegnazione del contingente doganale parziale n. 5.7
 
 Per l’assegnazione delle quote del contingente doganale parziale n. 5.7 sono determinanti i seguenti numeri:
 
@@ -444,9 +444,9 @@ Per l’assegnazione delle quote del contingente doganale parziale n. 5.7 sono d
 - c. per la categoria di carne e prodotti carnei 5.74: numero di animali macellati della specie ovina;
 - d. per la categoria di carne e di prodotti carnei 5.75: numero di animali macellati della specie caprina.
 
-###### Art. 24b[^64] Domande per l’ottenimento di quote del contingente in base al numero di animali macellati
+###### Art. 24b[^66] Domande per l’ottenimento di quote del contingente in base al numero di animali macellati
 
-<sup>1</sup> Nella domanda per l’ottenimento di quote del contingente in base al numero di animali macellati vanno indicati il numero di PGI e il numero BDTA del richiedente di cui all’articolo 15 capoverso 1 dell’ordinanza del 3 novembre 2021[^65] concernente Identitas AG e la banca dati sul traffico di animali.[^66]
+<sup>1</sup> Nella domanda per l’ottenimento di quote del contingente in base al numero di animali macellati vanno indicati il numero di PGI nonché il numero BDTA o il numero RIS del richiedente.[^67]
 
 <sup>2</sup> Le domande devono essere presentate mediante il portale Internet Agate entro il 31 agosto precedente l’inizio del periodo di contingentamento.
 
@@ -461,26 +461,26 @@ Per l’assegnazione delle quote del contingente doganale parziale n. 5.7 sono d
 La ripartizione delle quote del contingente per i seguenti prodotti dei contingenti doganali n. 05 e 06 non è disciplinata:
 
 - a. pâté e terrine delle voci di tariffa 1602.2071, 1602.4910, 1602.5091, 1602.9011;
-- b. granulato di carne, farina, polvere e simili delle voci di tariffa 0210.1991, 0210.2010, 0210.9911, 0210.9912, 0210.9961, 0210.9971, 0210.9981, 1602.2071, 1602.3110, 1602.3210, 1602.3910, 1602.4191, 1602.4210, 1602.4910, 1602.5091, 1602.9011.[^67]
+- b. granulato di carne, farina, polvere e simili delle voci di tariffa 0210.1991, 0210.2010, 0210.9911, 0210.9912, 0210.9961, 0210.9971, 0210.9981, 1602.2071, 1602.3110, 1602.3210, 1602.3910, 1602.4191, 1602.4210, 1602.4910, 1602.5091, 1602.9011.[^68]
 
-<sup>2</sup> La ripartizione delle frattaglie alimentari per l’industria di conserve di alimenti per animali e per la fabbricazione di gelatine (ex 0206.3091, ex 0206.4191 e ex 0206.4991) del CP n. 5.7 non è disciplinata. Le importazioni sottostanno alle disposizioni dell’articolo 14 della legge del 18 marzo 2005[^68] sulle dogane.[^69]
+<sup>2</sup> La ripartizione delle frattaglie alimentari per l’industria di conserve di alimenti per animali e per la fabbricazione di gelatine (ex 0206.3091, ex 0206.4191 e ex 0206.4991) del CP n. 5.7 non è disciplinata. Le importazioni sottostanno alle disposizioni dell’articolo 14 della legge del 18 marzo 2005[^69] sulle dogane.[^70]
 
-## Sezione 5:[^70] Carne bovina di alta qualità
+## Sezione 5:[^71] Carne bovina di alta qualità
 
 ###### Art. 25a
 
-<sup>1</sup> La carne bovina di alta qualità (High Quality Beef) può essere importata nell’ambito dei contingenti doganali parziali n. 5.711 e 5.712 se, durante la procedura d’imposizione doganale, la persona soggetta all’obbligo di dichiarazione secondo l’articolo 26 della legge del 18 marzo 2005[^71] sulle dogane esibisce un certificato all’ufficio doganale.[^72]
+<sup>1</sup> La carne bovina di alta qualità (High Quality Beef) può essere importata nell’ambito dei contingenti doganali parziali n. 5.711 e 5.712 se, durante la procedura d’imposizione doganale, la persona soggetta all’obbligo di dichiarazione secondo l’articolo 26 della legge del 18 marzo 2005[^72] sulle dogane esibisce un certificato all’ufficio doganale.[^73]
 
 <sup>2</sup>
 
 Il certificato deve:
 
-- a. attestare che si tratta di High Quality Beef secondo i criteri definiti nel numero 5 degli obblighi assunti dalla Svizzera il 12 aprile 1979[^73] in materia d’importazione di carne bovina;
-- b.[^74] essere rilasciato sul modulo messo a disposizione dall’UFAG sulla sua pagina Internet;
+- a. attestare che si tratta di High Quality Beef secondo i criteri definiti nel numero 5 degli obblighi assunti dalla Svizzera il 12 aprile 1979[^74] in materia d’importazione di carne bovina;
+- b.[^75] essere rilasciato sul modulo messo a disposizione dall’UFAG sulla sua pagina Internet;
 - c. essere redatto in tedesco, francese, italiano o inglese; e
 - d. essere firmato dalla competente autorità del Paese fornitore e munito di un timbro ufficiale.
 
-<sup>2bis</sup> L’UFAG può autorizzare certificati in formato diverso da quello di cui al capoverso 2 lettera b, in particolare per consentire la trasmissione elettronica dei dati necessari per il certificato.[^75]
+<sup>2bis</sup> L’UFAG può autorizzare certificati in formato diverso da quello di cui al capoverso 2 lettera b, in particolare per consentire la trasmissione elettronica dei dati necessari per il certificato.[^76]
 
 <sup>3</sup> L’ufficio doganale controlla il certificato.
 
@@ -492,18 +492,18 @@ Il certificato deve:
 
 L’UFAG delega i seguenti compiti a una o più organizzazioni private:
 
-- a.[^76] la classificazione della qualità degli animali macellati delle specie bovina, suina, equina, ovina e caprina nonché degli animali vivi delle specie bovina e ovina sui mercati pubblici sorvegliati;
-- a<sup>bis</sup>.[^77] il controllo della determinazione del peso di macellazione;
+- a.[^77] la classificazione della qualità degli animali macellati delle specie bovina, suina, equina, ovina e caprina nonché degli animali vivi delle specie bovina e ovina sui mercati pubblici sorvegliati;
+- a<sup>bis</sup>.[^78] il controllo della determinazione del peso di macellazione;
 - b. la designazione e la sorveglianza dei mercati pubblici per gli animali vivi delle specie bovina e ovina nonché l’esecuzione dello sgombero dei mercati pubblici sorvegliati; e
 - c. l’organizzazione di azioni d’immagazzinamento e di vendita a prezzo ridotto.
 
-<sup>2</sup> La delega dei compiti avviene conformemente alla legge federale del 16 dicembre 1994[^78] sugli acquisti pubblici.[^79]
+<sup>2</sup> La delega dei compiti avviene conformemente alla legge federale del 16 dicembre 1994[^79] sugli acquisti pubblici.[^80]
 
 ###### Art. 27 Accordi di prestazioni
 
 <sup>1</sup> L’UFAG delega i compiti mediante uno o più accordi di prestazioni. Nel contratto sono disciplinati la portata, la procedura, le condizioni e la rimunerazione delle prestazioni pretese.
 
-<sup>2</sup> ...[^80]
+<sup>2</sup> ...[^81]
 
 <sup>3</sup> I fornitori di prestazioni devono essere indipendenti, sotto il profilo giuridico, organizzativo e finanziario, dalle singole organizzazioni e imprese del settore della carne. Essi tengono una contabilità aziendale che prevede una contabilità per centri di costo e per unità finali d’imputazione che permetta di attribuire univocamente i ricavi e i costi d’esercizio ai singoli accordi di prestazioni.
 
@@ -517,19 +517,19 @@ L’UFAG esegue la presente ordinanza, sempreché non ne siano incaricate altre 
 
 ###### Art. 29 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 1998[^81] concernente il mercato del bestiame da macello e della carne è abrogata.
+L’ordinanza del 7 dicembre 1998[^82] concernente il mercato del bestiame da macello e della carne è abrogata.
 
-###### Art. 30[^82] Disposizioni transitorie concernenti la modifica del 6 novembre 2013
+###### Art. 30[^83] Disposizioni transitorie concernenti la modifica del 6 novembre 2013
 
 <sup>1</sup> Per il periodo di contingentamento 2015, al fine dell’assegnazione secondo l’articolo 22 capoverso 1 lettera a sono computabili tutti gli animali della specie bovina acquistati all’asta su mercati pubblici sorvegliati.
 
 <sup>2</sup> Per il periodo di contingentamento 2015, al fine dell’assegnazione secondo l’articolo 24 vale, quale periodo di calcolo, il periodo dal 1° gennaio al 30 giugno 2014. Per l’assegnazione gli animali macellati sono computati, se al momento della notifica della macellazione alla banca dati sul traffico di animali il macello ha indicato il suo numero BDTA o il numero BDTA del beneficiario della cessione secondo l’articolo 24 capoverso 3.
 
-###### Art. 31 a 35[^83]
+###### Art. 31 a 35[^84]
 
-###### Art. 35a[^84]
+###### Art. 35a[^85]
 
-###### Art. 35b[^85]
+###### Art. 35b[^86]
 
 ###### Art. 36 Entrata in vigore
 
@@ -542,87 +542,88 @@ L’ordinanza del 7 dicembre 1998[^81] concernente il mercato del bestiame da ma
 Allegato
 
 [^1]: RS 910.1
-[^2]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
+[^2]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
 [^3]: RS 916.01
-[^4]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 5447).
-[^5]: Introdotta dal n. I dell’O del 26 ott. 2011 (RU 2011 5447). Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° lug. 2014 (RU 2013 3977).
-[^6]: Introdotta dal n. I dell’O del 26 ott. 2011 (RU 2011 5447). Abrogata dal n. I dell’O del 6 nov. 2013, con effetto dal 1° lug. 2014 (RU 2013 3977).
-[^7]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6427).
-[^8]: Nuovo testo giusta l’all. 3 n. II 8 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
-[^9]: Introdotto dal n. I dell’O del 14 nov. 2007 (RU 2007 6427). Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 759).
-[^10]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 759).
-[^11]: Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6427).
-[^12]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
-[^13]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 689).
+[^4]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 5447).
+[^5]: Introdotta dalla cifra I dell’O del 26 ott. 2011 (RU 2011 5447). Nuovo testo giusta la cifra I dell’O del 6 nov. 2013, in vigore dal 1° lug. 2014 (RU 2013 3977).
+[^6]: Introdotta dalla cifra I dell’O del 26 ott. 2011 (RU 2011 5447). Abrogata dalla cifra I dell’O del 6 nov. 2013, con effetto dal 1° lug. 2014 (RU 2013 3977).
+[^7]: Nuovo testo giusta la cifra I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6427).
+[^8]: Nuovo testo giusta l’all. 3 cifra II n. 8 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^9]: Introdotto dalla cifra I dell’O del 14 nov. 2007 (RU 2007 6427). Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 759).
+[^10]: Introdotto dalla cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 759).
+[^11]: Introdotto dalla cifra I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6427).
+[^12]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
+[^13]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 689).
 [^14]: Introdotto dall’art. 62 cpv. 2 dell’O del 16 dic. 2016 concernente la macellazione e il controllo delle carni, in vigore dal 1° mag. 2017 (RU 2017 411).
-[^15]: Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2539).
-[^16]: Nuova espr. giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977). Di detta mod. é tenuto conto in tutto il presente testo.
-[^17]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° lug. 2014 (RU 2013 3977).
-[^18]: Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2539).
+[^15]: Nuovo testo giusta la cifra I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2539).
+[^16]: Nuova espr. giusta la cifra I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977). Di detta mod. é tenuto conto in tutto il presente testo.
+[^17]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2013, in vigore dal 1° lug. 2014 (RU 2013 3977).
+[^18]: Nuovo testo giusta la cifra I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2539).
 [^19]: RS 912.1
-[^20]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6427).
+[^20]: Nuovo testo giusta la cifra I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6427).
 [^21]: RS 451
-[^22]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
-[^23]: Nuova espr. giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977). Di detta mod. é tenuto conto in tutto il presente testo.
-[^24]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
+[^22]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
+[^23]: Nuova espr. giusta la cifra I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977). Di detta mod. é tenuto conto in tutto il presente testo.
+[^24]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
 [^25]: Nuovo testo giusta l’all. 2 n. 1 dell’O del 26 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3749).
 [^26]: Introdotto dall’all. 2 n. 1 dell’O del 26 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3749).
 [^27]: Nuovo testo giusta l’all. 2 n. 1 dell’O del 26 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3749).
-[^28]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2015 (RU 2013 3977).
-[^29]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4569).
-[^30]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4569).
+[^28]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2015 (RU 2013 3977).
+[^29]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4569).
+[^30]: Introdotto dalla cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4569).
 [^31]: Nuovo testo giusta l’all. 2 n. 1 dell’O del 26 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3749).
-[^32]: Abrogato dal n. I dell’O del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 759).
-[^33]: Introdotto dal n. I dell’O del 9 giu. 2006 (RU 2006 2539). Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 759).
-[^34]: Abrogati dal n. I dell’O del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 759).
-[^35]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 759).
-[^36]: Originario art. 16a. Introdotto dal n. I dell’O del 26 ott. 2011 (RU 2011 5447). Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
-[^37]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2015 (RU 2013 3977).
-[^38]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2015 (RU 2013 3977).
-[^39]: Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2539).
-[^40]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
-[^41]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
-[^42]: Introdotto dal n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
-[^43]: Nuova espr. giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977). Di detta mod. é tenuto conto in tutto il presente testo.
-[^44]: Introdotto dal n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
-[^45]: Introdotto dal n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
-[^46]: Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2539).
-[^47]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
-[^48]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
-[^49]: Introdotto dal n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
-[^50]: Introdotto dal n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
-[^51]: Introdotto dal n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
-[^52]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4569).
+[^32]: Abrogato dalla cifra I dell’O del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 759).
+[^33]: Introdotto dalla cifra I dell’O del 9 giu. 2006 (RU 2006 2539). Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 759).
+[^34]: Abrogati dalla cifra I dell’O del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 759).
+[^35]: Introdotto dalla cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 759).
+[^36]: Originario art. 16a. Introdotto dalla cifra I dell’O del 26 ott. 2011 (RU 2011 5447). Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
+[^37]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2015 (RU 2013 3977).
+[^38]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2015 (RU 2013 3977).
+[^39]: Nuovo testo giusta la cifra I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2539).
+[^40]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
+[^41]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
+[^42]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
+[^43]: Nuova espr. giusta la cifra I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977). Di detta mod. é tenuto conto in tutto il presente testo.
+[^44]: Introdotto dalla cifra III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
+[^45]: Introdotto dalla cifra III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
+[^46]: Introdotto dalla cifra I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2539).
+[^47]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
+[^48]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
+[^49]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
+[^50]: Introdotto dalla cifra III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
+[^51]: Introdotto dalla cifra III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
+[^52]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4569).
 [^53]: RS 632.421.0
-[^54]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
-[^55]: Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4569).
-[^56]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2015 (RU 2013 3977).
+[^54]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
+[^55]: Abrogato dalla cifra I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4569).
+[^56]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2015 (RU 2013 3977).
 [^57]: RS 916.01
-[^58]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
-[^59]: Introdotta dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
-[^60]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2015 (RU 2013 3977).
+[^58]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
+[^59]: Introdotta dalla cifra I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
+[^60]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2015 (RU 2013 3977).
 [^61]: RS 916.401
 [^62]: RS 910.91
-[^63]: Introdotto dal n. I dell’O del 6 nov. 2013 (RU 2013 3977). Nuovo testo giusta l’all. 3 n. II 8 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
-[^64]: Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
-[^65]: RS 916.404.1
-[^66]: Nuovo testo giusta l’all. 3 n. II 8 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
-[^67]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
-[^68]: RS 631.0
-[^69]: Nuovo testo del per. giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6427).
-[^70]: Introdotta dall’all. 3 n. 3 dell’O del 18 apr. 2007 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali (RU 2007 1847). Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6369).
-[^71]: RS 631.0
-[^72]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
-[^73]: RS 0.632.231.53
-[^74]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
-[^75]: Introdotto dal n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
-[^76]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
-[^77]: Introdotta dall’art. 62 cpv. 2 dell’O del 16 dic. 2016 concernente la macellazione e il controllo delle carni, in vigore dal 1° mag. 2017 (RU 2017 411).
-[^78]: [RU 1996 508; 1997 2465 all. n. 3; 2006 2197 all. n. 11; 2007 5635 art. 25 n. 1; 2011 5659 all. n. 1, 6515 art. 26 n. 1; 2012 3655 n. I 2; 2015 773; 2017 7563 all. n. II 1; 2019 4101 art. 1. RU 2020 641 all. 7 n. I]. Vedi ora la LF del 21 giu. 2019 sugli appalti pubblici (RS 172.056.1).
-[^79]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 5447).
-[^80]: Abrogato dal n. I dell’O del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 759).
-[^81]: [RU 1999 111; 2000 401; 2001 314, 2091 all. n. 18, 2880; 2002 3495]
-[^82]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
-[^83]: Abrogati dal n. IV 72 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^84]: Introdotto dal n. I dell’O del 9 giu. 2006 (RU 2006 2539). Abrogato dal n. I dell’O del 26 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 5447).
-[^85]: Introdotto dal n. I 2 dell’O COVID-19 agricoltura del 1° apr. 2020, in vigore dal 2 apr. 2020 al 1° ott. 2020 (RU 2020 1141).
+[^63]: Nuovo testo giusta l’all. n. 5 dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^64]: Nuovo testo giusta l’all. n. 5 dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^65]: Introdotto dalla cifra I dell’O del 6 nov. 2013 (RU 2013 3977). Nuovo testo giusta l’all. 3 cifra II n. 8 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^66]: Introdotto dalla cifra I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
+[^67]: Nuovo testo giusta l’all. n. 5 dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
+[^68]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
+[^69]: RS 631.0
+[^70]: Nuovo testo del per. giusta la cifra I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6427).
+[^71]: Introdotta dall’all. 3 n. 3 dell’O del 18 apr. 2007 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali (RU 2007 1847). Nuovo testo giusta la cifra I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6369).
+[^72]: RS 631.0
+[^73]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
+[^74]: RS 0.632.231.53
+[^75]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
+[^76]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 703).
+[^77]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
+[^78]: Introdotta dall’art. 62 cpv. 2 dell’O del 16 dic. 2016 concernente la macellazione e il controllo delle carni, in vigore dal 1° mag. 2017 (RU 2017 411).
+[^79]: [RU 1996 508; 1997 2465 all. n. 3; 2006 2197 all. n. 11; 2007 5635 art. 25 n. 1; 2011 5659 all. n. 1, 6515 art. 26 n. 1; 2012 3655 cifra I n. 2; 2015 773; 2017 7563 all. cifra II n. 1; 2019 4101 art. 1. RU 2020 641 all. 7 n. I]. Vedi ora la LF del 21 giu. 2019 sugli appalti pubblici (RS 172.056.1).
+[^80]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 5447).
+[^81]: Abrogato dalla cifra I dell’O del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 759).
+[^82]: [RU 1999 111; 2000 401; 2001 314, 2091 all. n. 18, 2880; 2002 3495]
+[^83]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
+[^84]: Abrogati dalla cifra IV n. 72 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^85]: Introdotto dalla cifra I dell’O del 9 giu. 2006 (RU 2006 2539). Abrogato dalla cifra I dell’O del 26 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 5447).
+[^86]: Introdotto dalla cifra I n. 2 dell’O COVID-19 agricoltura del 1° apr. 2020, in vigore dal 2 apr. 2020 al 1° ott. 2020 (RU 2020 1141).
