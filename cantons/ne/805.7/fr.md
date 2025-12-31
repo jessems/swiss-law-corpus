@@ -1,165 +1,132 @@
 ---
 jurisdiction: "NE"
 number: "805.7"
-title: "Loi sur l'action publique en vue d'un développement durable (Agenda 21)"
+title: "Loi sur l’action publique en vue d’un développement durable"
 lang: "fr"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/224913/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/805.7.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12015"
-format: "pdf"
+format: "portal-html"
 ---
 
-805.7
-31
-octobre
-2006
+2 septembre
 
-Loi
-sur l'action publique en vue d'un développement durable
-(Agenda 21)
+2025
+
+Loi sur l’action publique en vue d’un développement durable (LDD)
+
+[^1]
+
+État au 1<sup>er</sup> janvier 2026
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu le programme d'action pour le XXIe siècle (Agenda 21) adopté par la
-Conférence des Nations Unies sur l'environnement et le développement durable
-à Rio, en juin 1992;
-vu l'article 73 de la Constitution fédérale de la Confédération suisse, du 18 avril
-19991);
-vu l'article 5, alinéa 2, de la Constitution de la République et Canton de
-Neuchâtel (Cst. NE), du 24 septembre 20002);
-sur la proposition de la commission législative, du 22 juin 2006,
-décrète:
 
-But
+vu le programme de développement durable à l’horizon 2030 adopté par l’Assemblée générale des Nations unies le 25 septembre 2015 ;
 
-Article premier 1L'ensemble des activités de l'Etat s'inscrit dans la perspective
-d'un développement de la société neuchâteloise qui préserve la possibilité pour
-l'ensemble des habitants de la planète et des générations futures de répondre à
-leurs propres besoins.
-2
+vu l’article 73 de la Constitution fédérale de la Confédération suisse (Cst.), du 18 avril 1999[^2] ;
 
-Les principes de convergence et d'équilibre durable entre efficacité
-économique, solidarité sociale et responsabilité écologique guident l'Etat dans
-l'accomplissement de ses tâches.
-Convergence des
-politiques
-publiques
+vu l’article 5, alinéa 2, de la Constitution de la République et Canton de Neuchâtel (Cst. NE), du 24 septembre 2000[^3] ;
 
-Art. 2 Dans tous les domaines de l'action publique, le Grand Conseil et le
-Conseil d'Etat veillent à la cohérence des objectifs poursuivis et des modalités
-adoptées avec la perspective d'un développement durable.
+vu le rapport du Conseil d’État, du 18 septembre 2024,
 
-Agenda 21 de
-l'Etat
-1. Elaboration
+décrète :
 
-Art. 3 Après consultation des milieux intéressés, le Conseil d'Etat établit un
-Agenda 21 qui fixe les objectifs à atteindre et définit les actions pour y parvenir.
+###### Article premier But
 
-2. Intégration dans Art. 4 1L'Agenda 21 accompagne le programme de législature établi par le
-le programme
-Conseil d'Etat.
-de législature
-2
+<sup>1</sup> L’ensemble des activités de l’État s’inscrit dans la perspective d’un développement de la société neuchâteloise qui préserve la possibilité pour l’ensemble des habitant-e-s de la planète et des générations futures de répondre à leurs propres besoins dans les limites planétaires.
 
-Ses conséquences financières sont prises en compte dans le plan financier qui
-accompagne le programme de législature.
-3. Coordination
+<sup>2</sup> Les principes de convergence et d’équilibre durable entre efficacité économique, solidarité sociale et responsabilité écologique guident l’État dans l’accomplissement de ses tâches.
 
-Art. 5 Le Conseil d'Etat coordonne les projets et les actions menés par l'Etat
-dans le cadre d'Agenda 21.
+###### Art. 2 Convergence des politiques publiques
 
-Agendas 21
-locaux
+Dans tous les domaines de l’action publique, le Grand Conseil et le Conseil d’État veillent à la cohérence des objectifs poursuivis et des modalités adoptées avec les principes du développement durable.
 
-FO 2006 No 85
-1) RS 101
-2) RSN 101
+###### Art. 3 Politique de durabilité de l’État – 1. Notion
 
-1
+La politique de durabilité de l’État désigne la stratégie cantonale pour le développement durable et les mesures intégrées au programme de législature du Conseil d’État.
 
-805.7
-Art. 6 L'Etat encourage la mise sur pied par les communes de programmes
-spécifiques en vue d'un développement durable dans leur domaine de
-compétence.
-Encouragement
-aux initiatives
-privées
+###### Art. 4 2. Stratégie cantonale pour le développement durable
 
-Art. 7 1L'Etat encourage la réalisation de projets spécifiques en vue d'un
-développement durable par des personnes physiques ou morales.
-2
+<sup>1</sup> Le Conseil d’État élabore une stratégie cantonale pour le développement durable (ci-après : stratégie cantonale) qui fixe les objectifs de durabilité permettant d’atteindre, respectivement de mettre en œuvre, les buts et les principes énoncés aux articles premier et 2.
 
-A cette fin, il institue notamment un prix annuel distinguant un projet dont la
-réalisation a été particulièrement significative.
-3
+<sup>2</sup> La stratégie cantonale est soumise à consultation des milieux intéressés avant son adoption par le Conseil d’État. Elle fait l’objet d’un rapport d’information du Conseil d’État au Grand Conseil et d’une large information du public.
 
-Le financement de ce prix doit être assuré par des fonds privés à hauteur de
-50% au moins.
-Indicateurs du
-développement
-durable
+<sup>3</sup> Sa révision générale a lieu tous les dix ans.
 
-Art. 8 L'Etat utilise un système d'indicateurs de développement durable pour
-évaluer ses activités.
+###### Art. 5 3. Plan de mesures intégrées au programme de législature
 
-Formation et
-information
+<sup>1</sup> Les mesures prévues doivent contribuer à l’atteinte des objectifs de durabilité définis dans les stratégies cantonale et fédérale pour le développement durable.
 
-Art. 9 L'Etat favorise progressivement l'intégration d'une perspective d'un
-développement durable dans la formation et contribue à l'information de la
-population.
+<sup>2</sup> Le Conseil d’État effectue une évaluation de la mise en œuvre des mesures en fin de législature.
 
-Catégorie des
-subventions
+###### Art. 6 4. Coordination et exécution
 
-Art. 10 Les éventuelles prestations pécuniaires et les autres avantages
-économiques qui sont accordés par l'Etat en application de la présente loi sont
-des aides financières, au sens de l'article 3, alinéa 1, lettre b, de la loi sur les
-subventions, du 1er février 19993).
+<sup>1</sup> Le Conseil d’État coordonne les projets et actions menés par l’État dans le cadre de la stratégie cantonale et du programme de législature.
 
-Autorités
-d'application
+<sup>2</sup> Il arrête les dispositions d’application de la présente loi.
 
-Art. 11
-loi.
+<sup>3</sup> Il désigne le département chargé d’assurer la coordination transversale et le suivi global de la mise en œuvre de la politique de durabilité (ci-après : le département). À ces fins, il nomme un ou une délégué-e au développement durable et institue une plateforme interdépartementale.
 
-1
+<sup>4</sup> La réalisation et la coordination opérationnelle des tâches sont assurées par les départements, respectivement les services cantonaux concernés.
 
-Le Conseil d'Etat arrête les dispositions d'application de la présente
+###### Art. 7 Conseil consultatif pour le climat et le développement durable
 
-2
+<sup>1</sup> Au début de chaque législature, le Conseil d’État nomme un conseil consultatif pour le climat et le développement durable.
 
-Il désigne le département chargé de coordonner et de suivre les tâches
-dévolues à l'Etat en matière d'Agenda 21.
-Information et
-rapport
-d'évaluation
+<sup>2</sup> Ce conseil est administré par le département. Il est composé notamment de représentant-e-s de la société civile, des milieux de la protection de l’environnement, de l’économie, de la formation et des sciences, ainsi que de représentant-e-s des établissements autonomes de droit public et des communes.
 
-Art. 12 1Le département désigné intègre dans son rapport annuel de gestion
-une information sur les actions menées en vue d'un développement durable.
-2
+<sup>3</sup> Il constitue un organe consultatif. Il donne son avis, formule des propositions sur les questions relatives à la politique de durabilité qui lui sont soumises par le Conseil d’État et se prononce sur toute modification de la présente loi.
 
-Il établit, selon les besoins, un rapport d'évaluation.
+###### Art. 8 Politiques de durabilité communales
 
-Référendum
-facultatif
+L’État encourage la mise sur pied par les communes de programmes spécifiques en vue d’un développement durable dans leur domaine de compétence.
 
-Art. 13 La présente loi est soumise au référendum facultatif.
+###### Art. 9 Encouragement aux initiatives privées
 
-Promulgation et
-exécution
+<sup>1</sup> L’État encourage la réalisation de projets spécifiques en vue d’un développement durable.
 
-Art. 14 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution
-de la présente loi.
-2
+<sup>2</sup> À cette fin, il institue un prix bisannuel distinguant un projet dont la réalisation a été particulièrement significative.
 
-Il fixe la date de son entrée en vigueur.
+<sup>3</sup> Le financement de ce prix doit être assuré par des fonds privés à hauteur de 50% au moins.
 
-Loi promulguée par le Conseil d'Etat le 10 janvier 2007.
-L'entrée en vigueur est fixée avec effet au 1er février 2007.
+###### Art. 10 Indicateurs du développement durable
 
-3)
+L’État utilise un système d’indicateurs pour mesurer l’évolution du développement durable sur son territoire et pour la population, ainsi que pour ses propres activités.
 
-2
+###### Art. 11 Formation
 
-RSN 601.8
+L’État favorise l’intégration de l’éducation en vue d’un développement durable dans la formation. Il promeut les professions liées au développement durable par des formations post obligatoires et continues spécifiques.
+
+###### Art. 12 Catégorie des subventions
+
+Les éventuelles prestations pécuniaires et les autres avantages économiques qui sont accordés par l’État en application de la présente loi sont des aides financières, au sens de la loi sur les subventions (LSub), du 1<sup>er</sup> février 1999[^4].
+
+###### Art. 13 Communication
+
+<sup>1</sup> L’État communique sur sa politique de durabilité et ses actions en la matière. Il mobilise ses parties prenantes afin qu’elles contribuent, dans leurs domaines de compétences, à la mise en œuvre du développement durable et qu’elles communiquent à ce sujet.
+
+<sup>2</sup> Il organise une Journée cantonale bisannuelle pour le développement durable.
+
+###### Art. 14 Abrogation du droit antérieur
+
+La loi sur l’action publique en vue d’un développement durable (Agenda 21), du 31 octobre 2006[^5], est abrogée.
+
+###### Art. 15 Référendum facultatif
+
+La présente loi est soumise au référendum facultatif.
+
+###### Art. 16 Promulgation et exécution
+
+<sup>1</sup> Le Conseil d’État pourvoit, s’il y a lieu, à la promulgation et à l’exécution de la présente loi.
+
+<sup>2</sup> Il fixe la date de son entrée en vigueur.
+
+Loi promulguée par le Conseil d’État le 22 octobre 2025.
+
+L’entrée en vigueur est fixée avec effet au 1<sup>er</sup> janvier 2026.
+
+[^1]: FO 2025 No 37
+[^2]: RS 101
+[^3]: RSN 101
+[^4]: RSN 601.8
+[^5]: FO 2006 N° 85
