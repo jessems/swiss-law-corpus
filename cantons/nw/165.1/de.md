@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.1"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2023-10-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/165.1/versions/1178/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/165.1/versions/1434/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13231"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das öffentlich-rechtliche Arbeitsverhältnis \*
 
 (Personalgesetz, PersG)
 
-vom 03.06.1998 (Stand 01.10.2023)
+vom 03.06.1998 (Stand 01.01.2026)
 
 Der Landrat von Nidwalden,
 
@@ -38,7 +38,7 @@ beschliesst:
 <sup>2</sup> Die Stimmberechtigten der Gemeinde können in einem Reglement: \*
 
 - 1. \* Regelungen erlassen, die von den personalrechtlichen Verordnungen des Kantons abweichen; oder
-- 2. \* den administrativen Rat ermächtigen, in einem dem fakultativen Referendum unterstehenden Erlass Regelungen zu erlassen, die von den personalrechtlichen Verordnungen des Kantons abweichen.
+- 2. \* den administrativen Rat ermächtigen, in einer Verordnung Regelungen zu erlassen, die von den personalrechtlichen Verordnungen des Kantons abweichen.
 
 <sup>3</sup> Beim Vollzug nimmt: \*
 
@@ -810,6 +810,7 @@ A 1998, 981, 1530
 | 31.05.2023 | 01.10.2023 | Art. 60 Abs. 1 | geändert | 2023-031 |
 | 31.05.2023 | 01.10.2023 | Art. 74a | eingefügt | 2023-031 |
 | 31.05.2023 | 01.10.2023 | Art. 84 Abs. 2, 1a. | eingefügt | 2023-031 |
+| 23.10.2024 | 01.01.2026 | Art. 2 Abs. 2, 2. | geändert | 2025-052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -826,6 +827,7 @@ A 1998, 981, 1530
 | Art. 2 Abs. 2 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
 | Art. 2 Abs. 2, 1. | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
 | Art. 2 Abs. 2, 2. | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
+| Art. 2 Abs. 2, 2. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 2 Abs. 3 | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
 | Art. 2 Abs. 4 | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
 | Art. 2 Abs. 5 | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
