@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.1.26"
 title: "Beschluss über die Kostenbeteiligung der in Sonderheimen untergebrachten Personen"
 lang: "fr"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.1.26/versions/5560/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.1.26/versions/8354/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6159"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté fixant la contribution aux frais des personnes prises en charge dans les institutions spécialisées
 
-du 19.12.2000 (version entrée en vigueur le 01.01.2016)
+du 19.12.2000 (version entrée en vigueur le 01.01.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -37,9 +37,9 @@ Arrête:
 
 <sup>2</sup> Pour les mineurs placés dans les écoles spéciales reconnues par le canton, la contribution est de:
 
-- a) 17 fr. 50 par nuit pour les pensionnaires internes;
+- a) 22 fr. 50 par nuitée pour les pensionnaires internes;
 - b) 9 fr. 50 par repas pour les élèves externes;
-- c) 18 francs par jour et 17 fr. 50 par nuit pour les mineurs invalides confiés à des unités assurant l'accueil temporaire en fin de semaine ou durant les vacances et pour les mineurs qui, en cas de force majeure, sont admis d'urgence pour un séjour d'une durée limitée. Dès la cinquième nuit consécutive, le prix est de 15 francs par nuit et de 12 francs par jour.
+- c) 18 francs par jour sans nuitée et 22 fr. 50 par jour en cas de nuitée pour les mineurs invalides confiés à des unités assurant l'accueil temporaire en fin de semaine ou durant les vacances et pour les mineurs qui, en cas de force majeure, sont admis d'urgence pour un séjour d'une durée limitée.
 
 <sup>3</sup> Pour les mineurs placés par mesure judiciaire civile ou pénale et les mineurs dont le placement a lieu à titre préventif, la contribution par jour de présence est de:
 
@@ -121,6 +121,8 @@ BL/AGS 2000 f 870 / d 853
 | 27.08.2013 | Art. 1 | modifié | 01.01.2014 | 2013_067 |
 | 22.06.2015 | Art. 1 | modifié | 01.07.2015 | 2015_057 |
 | 30.06.2015 | Art. 1 | modifié | 01.01.2016 | 2015_067 |
+| 15.12.2025 | Art. 1 al. 2, a) | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 al. 2, c) | modifié | 01.01.2026 | 2025_109 |
 
 # Tableau des modifications – Par article
 
@@ -132,5 +134,7 @@ BL/AGS 2000 f 870 / d 853
 | Art. 1 | modifié | 27.08.2013 | 01.01.2014 | 2013_067 |
 | Art. 1 | modifié | 22.06.2015 | 01.07.2015 | 2015_057 |
 | Art. 1 | modifié | 30.06.2015 | 01.01.2016 | 2015_067 |
+| Art. 1 al. 2, a) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 al. 2, c) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
 | Art. 2 | modifié | 17.12.2002 | 01.01.2003 | 2003_006 |
 | Art. 3 | modifié | 22.11.2011 | 01.01.2012 | 2011_125 |
