@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.114"
 title: "Register der Unterschriftsberechtigungen"
 lang: "de"
-version: "2025-05-01"
-source: "https://www.lexfind.ch/tolv/253043/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/261291/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35051"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Appenzell Innerrhoden
 172.114
 
 Register der Unterschriftsberechtigungen
-vom 1. April 2025 (Stand 1. Mai 2025)
+vom 1. April 2025 (Stand 1. Januar 2026)
 Die Ratskanzlei des Kantons Appenzell I.Rh.
 gestützt auf Art. 10a Abs. 3 der Verordnung über die Departemente vom 26.
 März 2001
@@ -69,6 +69,16 @@ Erstfassung
 
 2025 - 15
 
+01.01.2026
+
+01.01.2026
+
+Anhang 7
+
+Inhalt geändert
+
+2026-22
+
 2
 
 172.114
@@ -95,6 +105,16 @@ Erlass
 Erstfassung
 
 2025 - 15
+
+Anhang 7
+
+01.01.2026
+
+01.01.2026
+
+Inhalt geändert
+
+2026-22
 
 3
 
@@ -430,97 +450,77 @@ Justiz-, Polizei- und Militärdepartement
 
 zuständige Dienststelle
 Kantonspolizei
+Strassenverkehrsamt
 
 Aufgabengebiet
-Wegweisung bei häuslicher Gewalt
-
-Strassenverkehrsamt
-
-Administrativmassnahmen nach dem
-Strassenverkehrsgesetz, Erteilung und Entzug von
-Lernfahr- und Führerausweisen
-
-Strassenverkehrsamt
-
-Justiz-, Polizei- und Militärdepartement
-
 Gesetzesgrundlage
-Art. 10a Abs. 1 PolG
-(GS 550.000)
+Wegweisung bei häuslicher Gewalt
+Art. 10a Abs. 1 PolG (GS 550.000)
+Administrativmassnahmen nach dem
 Art. 2 VEG SVG (GS 741.010)
-
-ermächtigte Unterzeichnende
-Kommando-Pikett
-Sachbearbeiter/-in Administrativmassnahmen
-
+Strassenverkehrsgesetz, Erteilung und Entzug
+von Lernfahr- und Führerausweisen
 Alle Massnahmen im Zusammenhang mit der
+Art. 2 VEG SVG (GS 741.010)
 Zulassung von Fahrzeugen zum Strassenverkehr
 
-Art. 2 VEG SVG (GS 741.010)
-
-Sachbearbeiter/-in Verkehrszulassung
-
+Strassenverkehrsamt
+Justiz-, Polizei- und
+Militärdepartement
+Amt für Militär und
+Bevölkerungsschutz
+Amt für Militär und
+Bevölkerungsschutz
+Justiz-, Polizei- und
+Militärdepartement
+Justiz-, Polizei- und
+Militärdepartement
+Justiz-, Polizei- und
+Militärdepartement
 Justiz-, Polizei- und
 Militärdepartement
 
 Verwarnung wegen Nichteinrücken zu einer
 Dienstleistung
-
-Art. 88 Abs. 5 BZG (SR 520.1),
-Art. 1 EG BZG (SR 520.000)
-
-Kommandant/-in Zivilschutz
-
-Amt für Militär und
-Bevölkerungsschutz
-
-Gebührenerhebung für Verfügungen und Bewilligungen Art. 2 SpeV (GS 520.010)
-für die Erstellung von Schutzräumen, die Festlegung
-oder die Dispensation von Ersatzbeiträgen
-
-Leiter/in Baulicher Zivilschutz
-
-Amt für Militär und
-Bevölkerungsschutz
-
+Gebührenerhebung für Verfügungen und
+Bewilligungen für die Erstellung von
+Schutzräumen, die Festlegung oder die
+Dispensation von Ersatzbeiträgen
 Projektgenehmigung für Schutzraumbauten
 
+Justiz-, Polizei- und Militärdepartement
+
+ermächtigte Unterzeichnende
+Kommando-Pikett
+Sachbearbeiter/-in
+Administrativmassnahmen
+Sachbearbeiter/-in
+Verkehrszulassung
+
+Art. 88 Abs. 5 BZG (SR 520.1), Art. 1 EG BZG (SR Kommandant/-in Zivilschutz
+520.000)
 Leiter/in Baulicher Zivilschutz
+Art. 2 SpeV (GS 520.010)
 
-Justiz-, Polizei- und
-Militärdepartement
-
-Dispensation von Schutzraumbauten
-
-Justiz-, Polizei- und
-Militärdepartement
-
-Entscheid über Dienstverschiebungsgesuche
-
-Art. 61 und 63 BZG (SR 520.1),
-Art. 2 lit. a SpeV
+Art. 61 und 63 BZG (SR 520.1), Art. 2 lit. a SpeV
+Leiter/in Baulicher Zivilschutz
 (GS 520.010)
-Art. 61 und 63 BZG (SR 520.1),
-Art. 1 EG BZG
+Dispensation von Schutzraumbauten
+Art. 61 und 63 BZG (SR 520.1), Art. 1 EG BZG (SR Leiter/in Baulicher Zivilschutz
+520.000)
+Entscheid über Dienstverschiebungsgesuche
+Art. 36 ZSV (SR 520.11), Art. 1 EG BZG (SR
+Kommandant/in Zivilschutz
+520.000)
+Aufgebote für Zivilschutzangehörige für die Aus- Art. 45, 49-52, 53 BZG (SR 520.1), Art. 1 EG BZG Kommandant/in Zivilschutz
+und Weiterbildungsdienste
 (SR 520.000)
-Art. 36 ZSV (SR 520.11), Art. 1
-EG BZG (SR 520.000)
-
-Justiz-, Polizei- und
-Militärdepartement
-
-Aufgebote für Zivilschutzangehörige für die Aus- und
-Weiterbildungsdienste
-
-Art. 45, 49-52, 53 BZG (SR
-520.1), Art. 1 EG BZG
-(SR 520.000)
-
-Kommandant/-in Zivilschutz
-
-Leiter/in Baulicher Zivilschutz
-
-Kommandant/-in Zivilschutz
+Durchführung der periodischen
+Art. 81 ZSV (SR 520.11), Art. 1 EG BZG (SR
+Kommandant/in Zivilschutz
+Schutzraumkontrollen sowie der Nachkontrollen 520.000), Weisungen des Bundesamtes für
+Bevölkerungsschutz über die periodische
+Schutzbautenkontrolle (PSBK)
 
 1/1
 
