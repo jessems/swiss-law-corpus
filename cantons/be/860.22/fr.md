@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.22"
 title: "Verordnung über die Leistungsangebote der Familien-, Kinder- und Jugendförderung"
 lang: "fr"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254044/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258466/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33703"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les programmes de soutien à l’enfance, à la jeunesse et à la famille
 (OEJF)
-du 24.11.2021 (état au 01.07.2025)
+du 24.11.2021 (état au 01.01.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 316 du Code civil suisse du 10 décembre 1907 (CC)1), l’article 2, alinéa 2 et l’article 3 de l’ordonnance fédérale du 19 octobre 1977 sur le placement d’enfants (OPE)2), l’article 8, alinéa 4 de la loi du 7 mars 2022 sur l’administration numérique (LAN)3), l’article 46, alinéa 2, l’article 47, alinéa 2, l’article 49, alinéa 3, l’article 58, alinéa 2, l’article 107, alinéa 3, l’article 116, l’article 119, alinéa 2, l’article 120, alinéa 2, l’article 131 et l’article 138, alinéa 4 de
@@ -2176,7 +2176,7 @@ montant imputable est réduit de manière que les frais de personnel équivalent
 Art. 91 Montant maximal des dépenses imputables
 1
 Les dépenses imputables maximales se composent
-a * d’un montant de base de 85,50 francs multiplié par le nombre d’enfants et
+a * d’un montant de base de 86,25 francs multiplié par le nombre d’enfants et
 d’adolescents jusqu’à l’âge de 20 ans appartenant au bassin de population considéré et
 b
 d’un montant supplémentaire calculé en fonction de l’indice de charges
@@ -3087,6 +3087,7 @@ Décision
 10.01.2025
 14.05.2025
 14.05.2025
+07.01.2026
 
 56
 Entrée en vigueur
@@ -3130,6 +3131,7 @@ Entrée en vigueur
 01.01.2025
 01.07.2025
 01.07.2025
+01.01.2026
 
 Elément
 
@@ -3177,6 +3179,7 @@ Art. 91 al. 1, a
 Art. 91 al. 1, a
 Art. 4 al. 2, b
 Art. 27a al. 3, b
+Art. 91 al. 1, a
 
 introduit
 introduit
@@ -3214,6 +3217,7 @@ introduit
 introduit
 introduit
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -3259,6 +3263,7 @@ modifié
 25-009
 25-036
 25-036
+26-004
 
 57
 
@@ -3527,6 +3532,7 @@ Art. 91 al. 1, a
 Art. 91 al. 1, a
 Art. 91 al. 1, a
 Art. 91 al. 1, a
+Art. 91 al. 1, a
 Titre T1
 Art. T1-1
 Art. T1-2
@@ -3568,6 +3574,7 @@ Art. T1-4
 31.01.2023
 16.01.2024
 10.01.2025
+07.01.2026
 15.11.2023
 15.11.2023
 15.11.2023
@@ -3610,6 +3617,7 @@ Entrée en vigueur
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
 01.01.2024
 01.01.2024
 01.01.2024
@@ -3655,6 +3663,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 introduit
@@ -3696,6 +3705,7 @@ introduit
 23-009
 24-004
 25-009
+26-004
 23-077
 23-077
 23-077
