@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/745"
 title: "Ordinanza del DEFR del 15 novembre 2017 sul servizio civile (OSCi-DEFR)"
 short: "OSCi-DEFR"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/745/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2017-745-20250101-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/745/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2017-745-20260101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DEFR<br>sul servizio civile
 
 (OSCi-DEFR)
 
-del 15 novembre 2017 (Stato 1° gennaio 2025)
+del 15 novembre 201 (Stato 1° gennaio 2026)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR),
 
@@ -46,27 +46,27 @@ Per lavori di sistemazione e manutenzione di superfici per la promozione della b
 - j. 5 giorni di servizio per ettaro di fasce di colture estensive in campicoltura;
 - k. 5 giorni di servizio per ettaro di strisce su superficie coltiva;
 - l. 14 giorni di servizio per ettaro di vigneti con biodiversità naturale;
-- m. 7 giorni di servizio per ettaro di superfici per la promozione della biodiversità specifiche di una regione;
-- n.[^5] 5 giorni di servizio per ettaro di strisce per organismi utili.
+- m.[^5] ...
+- n.[^6] 5 giorni di servizio per ettaro di strisce per organismi utili.
 
 <sup>2</sup>
 
-Per lavori di sistemazione e manutenzione di superfici per la promozione della biodiversità di cui al capoverso 1, per i quali vengono concessi contributi, gli istituti d’impiego hanno diritto a 0,21 giorni di servizio per albero per:[^6]
+Per lavori di sistemazione e manutenzione di superfici per la promozione della biodiversità di cui al capoverso 1, per i quali vengono concessi contributi, gli istituti d’impiego hanno diritto a 0,21 giorni di servizio per albero per:[^7]
 
 - a. alberi da frutto ad alto fusto nei campi;
-- b. alberi indigeni isolati adatti al luogo e alberi in viali alberati.
+- b.[^8] ...
 
 ###### Art. 2 Superfici in zone declive e in forte pendenza (art. 6 cpv. 1 lett. a n. 2 OSCi)
 
-Per lavori di gestione di superfici in zone declive e in forte pendenza di cui agli articoli 43 e 44 OPD[^7], gli istituti d’impiego hanno diritto ai seguenti giorni di servizio:
+Per lavori di gestione di superfici in zone declive e in forte pendenza di cui agli articoli 43 e 44 OPD[^9], gli istituti d’impiego hanno diritto ai seguenti giorni di servizio:
 
 - a. 3,5 giorni di servizio per ettaro di superficie con una declività del 18–35 per cento;
 - b. 7 giorni di servizio per ettaro di superficie con una declività del 35–50 per cento;
 - c. 10,5 giorni di servizio per ettaro di superficie con una declività di oltre il 50 per cento.
 
-###### Art. 3 Lavori legati a progetti per il mantenimento, la promozione e lo sviluppo di paesaggi rurali variati (art. 6 cpv. 1 lett. a n. 5 OSCi)
+###### Art. 3[^10] Progetti per la biodiversità regionale e la qualità del paesaggio (art. 6 cpv. 1 lett. a n. 5 OSCi)
 
-Il numero di giorni di servizio a cui gli istituti d’impiego hanno diritto per lavori legati a progetti per il mantenimento, la promozione e lo sviluppo di paesaggi rurali variati di cui all’articolo 63 OPD[^8] si calcola dividendo per 1200 il contributo annuale per la qualità del paesaggio e moltiplicando il risultato per 7.
+Il numero di giorni di servizio a cui gli istituti d’impiego hanno diritto per l’esecuzione di progetti per la biodiversità regionale e la qualità del paesaggio secondo l’articolo 78 OPD[^11] si calcola dividendo per 2000 il contributo per la biodiversità regionale e la qualità del paesaggio e moltiplicando il risultato per 7.
 
 ###### Art. 4 Lavori nell’ambito d’attività «protezione dell’ambiente e della natura, salvaguardia del paesaggio e foreste» (art. 6 cpv. 1 lett. b OSCi)
 
@@ -76,7 +76,7 @@ Per lavori nell’ambito d’attività «protezione dell’ambiente e della natu
 - b. 7 giorni di servizio per ettaro di superficie forestale per colture e interventi di piantagione;
 - c. 7 giorni di servizio per ettaro per la cura di biotopi forestali ad alto valore ecologico come stagni di bosco e riserve forestali speciali.
 
-###### Art. 5[^9]
+###### Art. 5[^12]
 
 ## Sezione 2: Aziende con pascoli comunitari e aziende d’estivazione
 
@@ -84,13 +84,13 @@ Per lavori nell’ambito d’attività «protezione dell’ambiente e della natu
 
 Il numero di giorni di servizio a cui le aziende con pascoli comunitari e le aziende d’estivazione hanno diritto si calcola aggiungendo 28 al numero di giorni del periodo d’estivazione e moltiplicando il risultato per l’effettivo massimo di persone in servizio, eccetto gli impieghi di gruppo speciali di cui all’Appendice 1 numero 2 lettera b OSCi.
 
-###### Art. 7[^10]
+###### Art. 7[^13]
 
 # Capitolo 2: Prestazioni in denaro a favore delle persone che prestano servizio civile
 
-###### Art. 8[^11] Importo per le piccole spese personali (art. 29 cpv. 1 lett. a della legge del 6 ottobre 1995[^12] sul servizio civile, LSC)
+###### Art. 8[^14] Importo per le piccole spese personali (art. 29 cpv. 1 lett. a della legge del 6 ottobre 1995[^15] sul servizio civile, LSC)
 
-Per ogni giorno di servizio computabile, l’istituto d’impiego versa alla persona che presta servizio civile un importo per le piccole spese personali corrispondente al soldo di un soldato di cui all’articolo 31 capoverso 1 dell’ordinanza del 21 febbraio 2018[^13] concernente l’amministrazione dell’esercito.
+Per ogni giorno di servizio computabile, l’istituto d’impiego versa alla persona che presta servizio civile un importo per le piccole spese personali corrispondente al soldo di un soldato di cui all’articolo 31 capoverso 1 dell’ordinanza del 21 febbraio 2018[^16] concernente l’amministrazione dell’esercito.
 
 ###### Art. 9 Abiti e scarpe da lavoro speciali necessari (art. 29 cpv. 1 lett. b LSC)
 
@@ -124,7 +124,7 @@ Se la persona che presta servizio civile deve assolutamente utilizzare il propri
 
 ###### Art. 13 Abrogazione di un altro atto normativo
 
-L’ordinanza del DEFR del 15 aprile 2004[^14] sulle prestazioni in denaro a favore delle persone che prestano servizio civile è abrogata.
+L’ordinanza del DEFR del 15 aprile 2004[^17] sulle prestazioni in denaro a favore delle persone che prestano servizio civile è abrogata.
 
 ###### Art. 14 Disposizioni transitorie
 
@@ -135,7 +135,15 @@ Per gli impieghi concordati prima del 1° luglio 2016, per le prestazioni in den
 - a. l’istituto d’impiego versa per ogni giorno di servizio computabile un importo di 5 franchi per l’utilizzazione dell’alloggio privato alla persona che presta servizio civile;
 - b. se la persona che presta servizio civile utilizza un abbonamento privato per i mezzi pubblici, l’istituto d’impiego le rifonde i relativi costi pro rata (costo giornaliero dell’abbonamento moltiplicato per il numero di giorni di servizio computabili).
 
-<sup>2</sup> L’Ufficio federale del servizio civile[^15] si assume i costi del pranzo della persona soggetta al servizio civile che segue il suo corso d’introduzione secondo l’articolo 83*c* LSC[^16]. Non le versa altre indennità di vitto per queste giornate.
+<sup>2</sup> L’Ufficio federale del servizio civile[^18] si assume i costi del pranzo della persona soggetta al servizio civile che segue il suo corso d’introduzione secondo l’articolo 83*c* LSC[^19]. Non le versa altre indennità di vitto per queste giornate.
+
+###### Art. 14a[^20] Disposizioni transitorie della modifica del 6 novembre 2024
+
+<sup>1</sup> Negli anni 2026 e 2027 gli istituti d’impiego hanno ancora diritto a 7 giorni di servizio per ettaro di superfici per la promozione della biodiversità specifiche di una regione secondo l’articolo 1 capoverso 1 lettera m del diritto anteriore.
+
+<sup>2</sup> Per lavori di sistemazione e manutenzione di superfici per la promozione della biodiversità di cui all’articolo 55 OPD[^21], per i quali vengono concessi contributi, negli anni 2026 e 2027 gli istituti d’impiego hanno ancora diritto a 0,21 giorni di servizio per albero per alberi indigeni isolati adatti al luogo e viali alberati, secondo il diritto anteriore.
+
+<sup>3</sup> Negli anni 2026 e 2027 il numero di giorni di servizio secondo l’articolo 3 del diritto anteriore si calcola ancora secondo l’articolo 63 OPD del diritto anteriore.
 
 ###### Art. 15 Entrata in vigore
 
@@ -145,15 +153,20 @@ La presente ordinanza entra in vigore il 1° gennaio 2018.
 [^2]: RS 910.13
 [^3]: Nuovo testo giusta la cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 635).
 [^4]: Nuovo testo giusta la cifra I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 741).
-[^5]: Nuovo testo giusta la cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 635).
+[^5]: Abrogata dalla cifra I dell’O del DEFR del 6 nov. 2024, con effetto dal 1° gen. 2026 (RU 2024 635).
 [^6]: Nuovo testo giusta la cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 635).
-[^7]: RS 910.13
-[^8]: RS 910.13
-[^9]: Abrogato dalla cifra I dell’O del DEFR del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 635).
-[^10]: Abrogato dalla cifra I dell’O del DEFR del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 635).
-[^11]: Nuovo testo giusta la cifra I dell’O del DEFR del 10 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 234).
-[^12]: RS 824.0
-[^13]: RS 510.301
-[^14]: [RU 2004 2083; 2007 3783; 2009 1127; 2011 159; 2016 1941]
-[^15]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2019.
-[^16]: RS 824.0
+[^7]: Nuovo testo giusta la cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 635).
+[^8]: Abrogata dalla cifra I dell’O del DEFR del 6 nov. 2024, con effetto dal 1° gen. 2026 (RU 2024 635).
+[^9]: RS 910.13
+[^10]: Nuovo testo giusta la cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2026 (RU 2024 635).
+[^11]: RS 910.13
+[^12]: Abrogato dalla cifra I dell’O del DEFR del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 635).
+[^13]: Abrogato dalla cifra I dell’O del DEFR del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 635).
+[^14]: Nuovo testo giusta la cifra I dell’O del DEFR del 10 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 234).
+[^15]: RS 824.0
+[^16]: RS 510.301
+[^17]: [RU 2004 2083; 2007 3783; 2009 1127; 2011 159; 2016 1941]
+[^18]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2019.
+[^19]: RS 824.0
+[^20]: Introdotto dalla cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2026 (RU 2024 635).
+[^21]: RS 910.13
