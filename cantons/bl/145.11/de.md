@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2025-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/4112/show_as_json"
+version: "2026-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/4386/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dienstordnung<br>der Sicherheitsdirektion
 
 (Do SID)
 
-Vom 17.12.2024 (Stand 01.01.2025)
+Vom 17.12.2024 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -280,9 +280,9 @@ beschliesst:
 
 - a. Leitung:
   -  Adoptionen und Namensänderungen;
-- b. Abteilung Support:
+- b. \* Abteilung Zentrale Dienste:
   -  Finanzen;
-  -  Supportdienste;
+  -  Dienste;
   -  IT/Digitalisierung;
 - c. Grundbuchamt;
 - d. Handelsregisteramt;
@@ -365,12 +365,16 @@ GS 2024.076
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 17.12.2024 | 01.01.2025 | Erlass | Erstfassung | GS 2024.076 |
+| 16.12.2025 | 01.01.2026 | § 26 Abs. 1, Bst. b. | geändert | GS 2025.079 |
+| 16.12.2025 | 01.01.2026 | § 26 Abs. 1, Bst. b., 2. | geändert | GS 2025.079 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 17.12.2024 | 01.01.2025 | Erstfassung | GS 2024.076 |
+| § 26 Abs. 1, Bst. b. | 16.12.2025 | 01.01.2026 | geändert | GS 2025.079 |
+| § 26 Abs. 1, Bst. b., 2. | 16.12.2025 | 01.01.2026 | geändert | GS 2025.079 |
 
 [^1]: SGS 100
 [^2]: SGS 140
