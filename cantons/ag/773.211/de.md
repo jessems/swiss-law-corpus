@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "773.211"
 title: "Energieverordnung"
 lang: "de"
-version: "2025-04-01"
-source: "https://www.lexfind.ch/tolv/251596/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256955/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1580"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 773.211
 
 Energieverordnung (EnergieV)
-Vom 4. Juli 2012 (Stand 1. April 2025)
+Vom 4. Juli 2012 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 9 Abs. 3 des Energiegesetzes (EnG) vom 26. Juni 1998 1), Art. 52
@@ -313,10 +313,10 @@ bis 4'000 m³/h
 5 m/s,
 d)
 bis 10'000 m³/h
-6 m/s.
+6 m/s,
 e)
 über 10'000 m³/h
-7 m/s,
+7 m/s.
 4 Grössere Luftgeschwindigkeiten als gemäss Absatz 2 sind zulässig, wenn mit einer
 fachgerechten Energieverbrauchsrechnung nachgewiesen wird, dass nicht mehr Energie benötigt wird, ebenso bei weniger als 1'000 Jahresbetriebsstunden und wenn sie
 wegen einzelner räumlicher Hindernisse nicht vermeidbar sind.
@@ -517,8 +517,8 @@ im Aussenbereich eines Restaurants, bedarfsabhängig während des Kurzaufenthalt
 § 26
 Beheizte Freiluftbäder
 1 Als Freiluftbäder gelten Wasserbecken mit einem Inhalt von mehr als 8 m³.
-§ 26a * Pflicht zur Nutzung der Sonnenenergie bei Gebäuden 11)
-1 Beim Bau neuer Gebäude, ausgenommen Traglufthallen, Gewächshäuser mit verglastem Dach und Folientunnel, ist auf den Dächern oder an den Fassaden eine Photovoltaik- oder eine Solarthermieanlage zu erstellen, wenn die anrechenbare Gebäudefläche 12) gesamthaft mehr als 300 m² beträgt.
+§ 26a * Pflicht zur Nutzung der Sonnenenergie bei Gebäuden *
+1 Beim Bau neuer Gebäude, ausgenommen Traglufthallen, Gewächshäuser mit verglastem Dach und Folientunnel, ist auf den Dächern oder an den Fassaden eine Photovoltaik- oder eine Solarthermieanlage zu erstellen, wenn die anrechenbare Gebäudefläche 11) gesamthaft mehr als 300 m² beträgt.
 2 Die Anlage muss wenigstens so gross sein, dass die Photovoltaikmodule und die
 verglasten, selektiv beschichteten Absorber der thermischen Solarkollektoren eine
 Fläche von gesamthaft 20 % der anrechenbaren Gebäudefläche ergeben.
@@ -539,8 +539,6 @@ mit Solarthermie von wenigstens 200 kWh/m² nicht erreicht werden kann.
 
 11)
 
-Gemäss dem Energiegesetz des Bundes (EnG), Änderung vom 30. September 2022 (Dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter), ist die Vorschrift bis 31. Dezember 2025 befristet.
-12)
 Die Begriffe «Gebäude» und «anrechenbare Gebäudefläche» sind in Anhang 1 und 2 der
 Bauverordnung vom 25. Mai 2011 (BauV) definiert.
 
@@ -652,7 +650,7 @@ BVU auf Antrag einer Partei einen Gebührenentscheid.
 4. Stromversorgung
 § 36
 Netzgebiete (§ 23 EnergieG)
-1 Das BVU orientiert die Öffentlichkeit elektronisch, welche Netzgebiete den Energieversorgungsunternehmen zugewiesen sind. 13) *
+1 Das BVU orientiert die Öffentlichkeit elektronisch, welche Netzgebiete den Energieversorgungsunternehmen zugewiesen sind. 12) *
 
 5. Zuständige Behörde und Rechtsschutz
 § 37
@@ -677,7 +675,7 @@ dem Energiegesetz des Bundes betraut sind (Art. 13 Abs. 1 und 2 EnV) und informi
 das Bundesamt regelmässig über die Vollzugsmassnahmen und Auswirkungen
 (Art. 19 Abs. 2 EnG und Art. 26 Abs. 3 EnV).
 
-13)
+12)
 
 16
 
@@ -1164,10 +1162,13 @@ Anhang 07
 Anhang 08
 
 25.09.2024
+15.10.2025
 
 01.04.2025
+01.01.2026
 
 Anhang 09
+§ 26a
 
 Änderung
 geändert
@@ -1202,6 +1203,7 @@ Name und Inhalt geändert
 Name und Inhalt geändert
 Name und Inhalt geändert
 aufgehoben
+Titel geändert
 
 AGS Fundstelle
 2024/10-09
@@ -1236,6 +1238,7 @@ AGS Fundstelle
 2024/10-09
 2024/10-09
 2024/10-09
+2025/08-12
 
 19
 
@@ -1588,6 +1591,7 @@ Element
 § 24 Abs. 1, lit. c)
 § 24 Abs. 1bis
 § 26a
+§ 26a
 § 29 Abs. 2
 § 29 Abs. 2, lit. a)
 § 29 Abs. 2, lit. b)
@@ -1615,6 +1619,7 @@ Beschluss
 14.05.2014
 25.09.2024
 21.12.2022
+15.10.2025
 14.05.2014
 14.05.2014
 14.05.2014
@@ -1642,6 +1647,7 @@ Inkrafttreten
 30.06.2014
 01.04.2025
 01.01.2023
+01.01.2026
 30.06.2014
 30.06.2014
 30.06.2014
@@ -1711,6 +1717,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+Titel geändert
 geändert
 geändert
 geändert
@@ -1745,6 +1752,7 @@ AGS Fundstelle
 2014/3-20
 2024/10-09
 2022/18-22
+2025/08-12
 2014/3-20
 2014/3-20
 2014/3-20
