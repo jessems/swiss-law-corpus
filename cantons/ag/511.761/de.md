@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "511.761"
 title: "Kantonale Verordnung über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2015-11-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/511.761/versions/2144/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/511.761/versions/3892/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1047"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Verordnung über die Wehrpflichtersatzabgabe
 
 (WPEV-AG)
 
-Vom 05.05.2004 (Stand 01.11.2015)
+Vom 05.05.2004 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -48,13 +48,13 @@ beschliesst:
 
 <sup>1</sup> Kantonale Rekurskommission im Sinne von Art. 31 Abs. 1 WPEG ist das Spezialverwaltungsgericht. \*
 
-<sup>2</sup> Es entscheidet auf Antrag der Wehrpflichtersatzverwaltung über Pass- und Schriftensperren gemäss Art. 49 Abs. 2 WPEV. \*
+<sup>2</sup> … \*
 
 ###### § 6 \* …
 
 ###### § 7 \* Erlass
 
-<sup>1</sup> Zuständig für den Erlass von Ersatzabgaben und Kosten ist die Wehrpflichtersatzverwaltung. Deren Entscheid kann mit Beschwerde an das Spezialverwaltungsgericht weitergezogen werden. \*
+<sup>1</sup> Zuständig für den Erlass von Ersatzabgaben und Kosten ist die Wehrpflichtersatzverwaltung. Deren Entscheid kann mit Beschwerde an das Verwaltungsgericht als einzige kantonale Instanz weitergezogen werden. \*
 
 ###### § 8 Strafverfolgung
 
@@ -98,6 +98,8 @@ i.V. Meier
 | 27.06.2012 | 01.01.2013 | § 7 Abs. 1 | geändert | 2012/5-09 |
 | 19.08.2015 | 01.11.2015 | Ingress | geändert | 2015/5-04 |
 | 19.08.2015 | 01.11.2015 | § 5 Abs. 2 | eingefügt | 2015/5-04 |
+| 24.09.2025 | 01.01.2026 | § 5 Abs. 2 | aufgehoben | 2025/08-09 |
+| 24.09.2025 | 01.01.2026 | § 7 Abs. 1 | geändert | 2025/08-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -111,9 +113,11 @@ i.V. Meier
 | § 5 | 27.06.2012 | 01.01.2013 | Titel geändert | 2012/5-09 |
 | § 5 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 5 Abs. 2 | 19.08.2015 | 01.11.2015 | eingefügt | 2015/5-04 |
+| § 5 Abs. 2 | 24.09.2025 | 01.01.2026 | aufgehoben | 2025/08-09 |
 | § 6 | 21.10.2009 | 01.01.2010 | aufgehoben | 2009 S. 347 |
 | § 7 | 21.10.2009 | 01.01.2010 | totalrevidiert | 2009 S. 347 |
 | § 7 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 7 Abs. 1 | 24.09.2025 | 01.01.2026 | geändert | 2025/08-09 |
 | § 8 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 
 [^1]: SR 661
