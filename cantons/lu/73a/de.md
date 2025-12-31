@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 lang: "de"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254059/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257259/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11355"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 73a
 Besoldungsverordnung
 für das Staatspersonal
 (BVO)
-vom 24. September 2002 (Stand 1. Juli 2025)
+vom 24. September 2002 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 25 Absätze 4 und 6, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und
@@ -336,7 +336,7 @@ Den Angestellten kann bei ausserordentlichem Engagement oder Erfolg eine Anerken
 Die Anerkennung ist ereignisgebunden und kann zu einem beliebigen Zeitpunkt
 gewährt werden.
 
-3 Sozialzulagen
+3 Sozialzulagen und Soziallohn *
 § 15 *
 
 Besondere Sozialzulage
@@ -374,6 +374,19 @@ Ansprüche erfolgt im Verhältnis der Beschäftigungsgrade der beiden Angestellt
 Die Angestellten haben der zuständigen Behörde alle Tatsachen zu melden, die ihren
 Anspruch auf die besondere Sozialzulage beeinflussen.
 
+§ 15a *
+
+Soziallohn
+Praktikantinnen und Praktikanten, Polizeiaspirantinnen und -aspiranten sowie Lernende, die Anspruch auf die besondere Sozialzulage nach § 15 haben und das soziale Existenzminimum gemäss den Richtlinien der Schweizerischen Konferenz für Sozialhilfe
+(SKOS) nicht erreichen, können einen monatlichen Soziallohn beantragen.
+1
+
+2
+
+Die Höhe des Soziallohns berechnet sich im Einzelfall nach der tatsächlichen Unterschreitung des sozialen Existenzminimums gemäss den SKOS-Richtlinien und hängt
+vom Beschäftigungsgrad ab. Bei einem Vollpensum beträgt der Soziallohn maximal 650
+Franken pro Monat.
+
 4 Vergütungen
 § 16
 
@@ -396,6 +409,10 @@ Die Vergütung für eine Überstunde gemäss § 17 der Personalverordnung errech
 aus der auf eine Stunde umgerechneten Besoldung und einem Zuschlag von 25 Prozent.
 1
 
+8
+
+Nr. 73a
+
 2
 
 Vergütungen für Überstunden sind nicht kumulierbar mit den Zeitgutschriften für
@@ -417,10 +434,8 @@ Zeitgutschrift von 10 Minuten pro Nachtstunde gewährt. *
 
 Die Vergütung für eine Stunde Sonntagsarbeit beträgt 10 Franken. *
 
-8
 4
 
-Nr. 73a
 Vergütungen für Nacht- und Sonntagsstunden sind kumulierbar.
 
 5
@@ -461,6 +476,10 @@ Die zuständige Behörde kann einzelnen oder einer Gruppe von Angestellten eine 
 kann das zuständige Departement, die Staatskanzlei oder das zuständige oberste Gericht
 den Angestellten eine Vergütung von maximal 2000 Franken zusprechen.
 
+Nr. 73a
+
+9
+
 § 20a *
 
 Vergütung für die Empfehlung von neuem Personal
@@ -477,15 +496,8 @@ Recruiting Center der Dienststelle Personal tätig sind, haben keinen Anspruch a
 Vergütung.
 3
 
-6
-
-SRL Nr. 73
-
-Nr. 73a
-
 § 21 *
 
-9
 …
 
 5 Spesenersatz
@@ -512,6 +524,14 @@ Die zuständige Behörde kann einer oder einem Angestellten durch Entscheid Spes
 Weitere Auslagen, die nicht in dieser Verordnung geregelt sind, werden nur in besonderen Fällen ersetzt. Die oberste Verwaltungsbehörde des Gemeinwesens regelt die Zuständigkeiten für den Erlass von diesbezüglichen Weisungen. Vor Erlass einer Weisung
 ist die Stellungnahme der Dienststelle Personal einzuholen. *
 
+6
+
+SRL Nr. 73
+
+10
+
+Nr. 73a
+
 § 23
 
 Ersatz der Kosten für die öffentlichen Verkehrsmittel
@@ -536,10 +556,6 @@ Ist die Benützung der öffentlichen Verkehrsmittel oder eines Fahrzeugs einer C
 die Kosten für die Benützung eines Privatfahrzeuges ersetzt.
 1
 
-10
-
-Nr. 73a
-
 2
 
 Die Kosten für die Benützung eines Autos sowie anderer Privatfahrzeuge werden wie
@@ -561,13 +577,16 @@ Fr. 5.– pro Einsatz
 3
 Kosten für den Arbeitsweg und Parkgebühren am Arbeitsort werden nicht vergütet. Bei
 einer Dienstreise ist nur die kürzestmögliche Wegstrecke anrechenbar. Parkkosten, die
-auf einer Dienstreise anfallen, werden vergütet. Für die Privatfahrzeuge auf Dienstreisen
-besteht eine vom Kanton abgeschlossene Vollkaskoversicherung.
+auf einer Dienstreise anfallen, werden vergütet. *
 4
 
 Muss das Privatfahrzeug regelmässig für Dienstreisen mitgebracht werden, kann die
 zuständige Behörde in begründeten Fällen für die Kosten des Arbeitsweges und die
 Parkkosten eine pauschale Entschädigung zusprechen.
+5
+
+Schäden, die während einer Dienstreise mit einem Privatfahrzeug eintreten, sind über
+die Versicherungen der Fahrzeughalterin oder des Fahrzeughalters abzuwickeln. Allfällige nicht versicherte Kosten hat die zuständige Behörde zu vergüten. *
 
 § 25
 
@@ -581,6 +600,10 @@ Wohnortes werden mit je maximal 27 Franken ersetzt. *
 Die zuständige Behörde verfügt den Ersatz der belegten höheren Auslagen, wenn die
 Angestellten glaubhaft machen, dass sie sich am Ort, wo sie sich aufhalten mussten, zum
 Ansatz gemäss Absatz 1 nicht verpflegen konnten.
+
+Nr. 73a
+
+11
 
 § 26
 
@@ -611,10 +634,6 @@ zur Ausübung ihrer beruflichen Tätigkeit spezielle Zivilkleider tragen müssen
 
 …
 
-Nr. 73a
-
-11
-
 § 30
 
 Kanzleientschädigung
@@ -644,6 +663,10 @@ Tätigkeiten kein Arbeitsraum zur Verfügung steht.
 Die den Angestellten auszurichtende Kanzleientschädigung darf nicht höher sein als
 deren tatsächliche, anteilmässige Geschäftsunkosten. Die zuständige Behörde kann Einsicht in die Unterlagen über die Geschäftsunkosten verlangen und die in Absatz 3 vorgesehenen Pauschalspesen im Einzelfall kürzen.
 
+12
+
+Nr. 73a
+
 6 Bewertung und Verrechnung von
 Naturalleistungen
 § 31
@@ -652,16 +675,6 @@ Mietwert der Dienstwohnung
 Die Dienststelle Personal legt nach Rücksprache mit der kantonalen Dienststelle Immobilien7 den Mietwert der Dienstwohnungen periodisch fest. Sie berücksichtigt den
 Marktwert und allfällige Nachteile, die mit der Benützung der Dienstwohnung verbunden sind.
 1
-
-7
-
-Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und
-der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli
-2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
-
-12
-
-Nr. 73a
 
 7 Verschiedenes
 § 32
@@ -692,6 +705,16 @@ Wird während der Abfindungsdauer ein neues Erwerbseinkommen beim Kanton oder
 bei den öffentlichen Schulen des Kantons und der Gemeinden erzielt, wird die Abfindung um dieses gekürzt. Davon ausgenommen sind Anstellungen, die maximal vier Wochen dauern.
 1
 
+7
+
+Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und
+der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli
+2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
+
+Nr. 73a
+
+13
+
 2
 
 Die Angestellten sind verpflichtet, das neue Erwerbseinkommen umgehend der Dienststelle Personal oder gegebenenfalls der zuständigen Stelle gemäss § 61 der Personalverordnung zu melden. Diese fordern bereits ausbezahlte Abfindungen gemäss Absatz 1 zurück.
@@ -712,10 +735,6 @@ Urlaubs zu einem späteren Zeitpunkt gewährt oder können die Urlaubstage im ge
 Dienstjahre
 Die Dienstjahre werden längstens bis zum Zeitpunkt der Beendigung des Arbeitsverhältnisses aus Altersgründen gemäss § 22 Absatz 1 des Personalgesetzes berücksichtigt. Wurde das Arbeitsverhältnis unterbrochen, werden die Dienstjahre vor dem Unterbruch mitgezählt. *
 1
-
-Nr. 73a
-
-13
 
 2
 
@@ -744,6 +763,10 @@ sie zufolge Leistungen Dritter bei Arbeitsverhinderung den Sozialversicherungen 
 geschuldet sind, werden sie teilweise für Massnahmen zugunsten des Personals verwendet und teilweise dem Personalhilfsfonds zugewiesen. Der Regierungsrat bestimmt jährlich den Anteil.
 1
 
+14
+
+Nr. 73a
+
 § 37
 
 Prämien für die Nichtberufsunfallversicherung
@@ -764,14 +787,6 @@ Schuldbetreibung und Konkurs vom 11. April 18898 unpfändbaren Betrag fest.
 
 Die Abtretung und die Verpfändung künftiger Besoldungsforderungen zur Sicherung
 anderer Verbindlichkeiten sind nichtig.
-
-8
-
-SR 281.1
-
-14
-
-Nr. 73a
 
 8 Übergangs- und Schlussbestimmungen *
 § 39
@@ -807,25 +822,32 @@ d.
 85,4 Prozent des Maximalwertes der Lohnklasse bei Lohnklasse 17
 e.
 84,9 Prozent des Maximalwertes der Lohnklasse bei Lohnklasse 18
+1
+
+8
+9
+
+SR 281.1
+K 1989 1398 und G 1990 97 und 220 (SRL Nr. 73a)
+
+Nr. 73a
 2
+
+15
+
 Die Werte in Absatz 1a–e werden jährlich per 1. März in jeweils fünf gleichmässigen
 Schritten angehoben, bis sie 90 Prozent des Maximalwerts der jeweiligen Lohnklasse
 entsprechen. Die erste Anhebung erfolgt per 1. März 2024, die letzte per 1. März 2028.
-1
 
 § 41
 1
 
-9
-
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2003 in Kraft. Sie ist zu veröffentlichen.
 
-K 1989 1398 und G 1990 97 und 220 (SRL Nr. 73a)
+16
 
 Nr. 73a
-
-15
 
 Änderungstabelle - nach Paragraf
 Element
@@ -860,7 +882,9 @@ Ingress
 § 13a
 § 14
 § 14a
+Titel 3
 § 15
+§ 15a
 § 18 Abs. 2
 § 18 Abs. 3
 § 20a
@@ -868,6 +892,8 @@ Ingress
 § 22 Abs. 2
 § 22 Abs. 4
 § 24 Abs. 2, a)
+§ 24 Abs. 3
+§ 24 Abs. 5
 § 25 Abs. 1
 § 28
 § 29
@@ -885,10 +911,6 @@ Ingress
 Titel 8
 § 40a
 Anhang 1
-Anhang 2
-Anhang 2
-Anhang 2a
-Anhang 3
 
 Beschlussdatum
 24.09.2002
@@ -922,7 +944,9 @@ Beschlussdatum
 31.03.2015
 31.03.2015
 31.03.2015
+18.11.2025
 14.10.2008
+18.11.2025
 10.12.2024
 10.12.2024
 18.02.2025
@@ -930,6 +954,8 @@ Beschlussdatum
 10.12.2024
 04.12.2012
 10.12.2024
+16.12.2025
+16.12.2025
 10.12.2024
 04.12.2012
 04.12.2012
@@ -947,10 +973,6 @@ Beschlussdatum
 12.12.2023
 12.12.2023
 18.02.2014
-22.11.2011
-03.05.2022
-18.02.2014
-22.11.2011
 
 Inkrafttreten
 01.01.2003
@@ -984,7 +1006,9 @@ Inkrafttreten
 01.07.2015
 01.07.2015
 01.07.2015
+01.01.2026
 01.01.2009
+01.01.2026
 01.01.2025
 01.01.2025
 01.07.2025
@@ -992,6 +1016,8 @@ Inkrafttreten
 01.01.2025
 01.01.2013
 01.01.2025
+01.01.2026
+01.01.2026
 01.01.2025
 01.01.2013
 01.01.2013
@@ -1009,10 +1035,6 @@ Inkrafttreten
 01.03.2024
 01.03.2024
 01.07.2014
-01.01.2012
-01.01.2023
-01.07.2014
-01.01.2012
 
 Änderung
 Erstfassung
@@ -1048,6 +1070,8 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -1055,6 +1079,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1069,10 +1095,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 eingefügt
 Inhalt geändert
 
@@ -1108,7 +1130,9 @@ G 2015 116
 G 2015 116
 G 2015 116
 G 2015 116
+G 2025-084
 G 2008 375
+G 2025-084
 G 2024-099
 G 2024-099
 G 2025-025
@@ -1116,6 +1140,8 @@ G 2011 319
 G 2024-099
 G 2012 380
 G 2024-099
+G 2025-103
+G 2025-103
 G 2024-099
 G 2012 380
 G 2012 380
@@ -1133,13 +1159,13 @@ G 2006 377
 G 2023-099
 G 2023-099
 G 2014 81
-G 2011 319
-G 2022-025
-G 2014 81
-G 2011 319
 
-16
+Nr. 73a
 Element
+Anhang 2
+Anhang 2
+Anhang 2a
+Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
@@ -1156,8 +1182,12 @@ Anhang 5
 Anhang 5
 Anhang 6
 
-Nr. 73a
+17
 Beschlussdatum
+22.11.2011
+03.05.2022
+18.02.2014
+22.11.2011
 22.11.2011
 27.11.2012
 16.04.2013
@@ -1175,6 +1205,10 @@ Beschlussdatum
 22.11.2011
 
 Inkrafttreten
+01.01.2012
+01.01.2023
+01.07.2014
+01.01.2012
 01.01.2012
 01.01.2012
 01.04.2013
@@ -1194,6 +1228,10 @@ Inkrafttreten
 Änderung
 Inhalt geändert
 Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1209,6 +1247,10 @@ Inhalt geändert
 aufgehoben
 
 Fundstelle G
+G 2011 319
+G 2022-025
+G 2014 81
+G 2011 319
 G 2011 340
 G 2012 318
 G 2013 164
@@ -1225,9 +1267,9 @@ G 2014 181
 G 2015 367
 G 2011 319
 
-Nr. 73a
+18
 
-17
+Nr. 73a
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1498,8 +1540,8 @@ G 2011 319
 G 2011 319
 G 2011 319
 G 2011 319
-G 2011 340
 G 2011 319
+G 2011 340
 G 2011 319
 G 2011 319
 G 2011 319
@@ -1540,7 +1582,7 @@ G 2023-099
 G 2023-099
 G 2023-099
 
-18
+Nr. 73a
 Beschlussdatum
 12.12.2023
 12.12.2023
@@ -1557,8 +1599,12 @@ Beschlussdatum
 10.12.2024
 10.12.2024
 18.02.2025
+18.11.2025
+18.11.2025
+16.12.2025
+16.12.2025
 
-Nr. 73a
+19
 Inkrafttreten
 01.03.2024
 01.03.2024
@@ -1575,6 +1621,10 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.07.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 § 7 Abs. 2
@@ -1592,6 +1642,10 @@ Anhang 3
 § 24 Abs. 2, a)
 § 25 Abs. 1
 § 20a
+Titel 3
+§ 15a
+§ 24 Abs. 3
+§ 24 Abs. 5
 
 Änderung
 eingefügt
@@ -1607,6 +1661,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
 geändert
 eingefügt
 
@@ -1626,6 +1684,10 @@ G 2024-099
 G 2024-099
 G 2024-099
 G 2025-025
+G 2025-084
+G 2025-084
+G 2025-103
+G 2025-103
 
 Nr. 73a-A1
 
