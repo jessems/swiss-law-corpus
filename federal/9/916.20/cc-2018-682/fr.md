@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/682"
 title: "Ordonnance du 31 octobre 2018 sur la protection des végétaux contre les organismes nuisibles particulièrement dangereux (Ordonnance sur la santé des végétaux, OSaVé)"
 short: "OSaVé"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/682/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-682-20240101-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/682/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-682-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection des végétaux contre les organismes nuisibles p
 
 (Ordonnance sur la santé des végétaux, OSaVé)
 
-du 31 octobre 2018 (État le 1<sup>er</sup> janvier 2024)
+du 31 octobre 2018 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -63,13 +63,13 @@ Au sens de la présente ordonnance, on entend par:
   - 4. il sert, ou est destiné à servir, de matériau d’emballage, qu’il soit ou non réellement utilisé pour transporter des marchandises;
 - f. *plantation:*toute opération de placement de végétaux en vue d’assurer leur croissance, leur reproduction ou leur multiplication;
 - g. *végétaux destinés à la plantation:* les végétaux destinés à rester plantés, à être plantés ou à être replantés;
-- g<sup>bis</sup>.[^8] *zone infestée*: une zone dans laquelle la dissémination d’un organisme de quarantaine est si avancée que son éradication n’y est plus possible;
-- h. *foyer d’infestation:* des plantes individuelles infestées par des organismes nuisibles particulièrement dangereux et leurs environs immédiats hors de la zone infestée, y compris les plantes présumées infestées;
-- i.[^9] *zone tampon*: une zone indemne qui entoure un foyer d’infestation ou une zone infestée;
+- g<sup>bis</sup>.[^8] *zone infestée:* une zone dans laquelle la dissémination d’un organisme de quarantaine est si avancée que son éradication n’y est plus possible et où, par conséquent, seules des mesures d’enrayement sont encore appliquées;
+- h.[^9] *foyer d’infestation:* des végétaux isolés situés hors de la zone infestée, qui sont infestés ou présumés infestés par des organismes nuisibles particulièrement dangereux et sont soumis à des mesures d’éradication; les environs immédiats des végétaux font également partie du foyer d’infestation;
+- i.[^10] *zone tampon*: une zone indemne qui entoure un foyer d’infestation ou une zone infestée;
 - j. *mise en circulation:* le transfert ou la remise de marchandises, à titre onéreux ou non;
 - k. *pays tiers:* tous les pays hormis la Suisse, la Principauté de Liechtenstein et les États membres de l’Union européenne (UE); les Îles Canaries, Ceuta, Melilla et les départements et territoires français d’Outre-Mer sont considérés comme des pays tiers;
 - l. *manipulation:* toute activité en rapport avec des organismes nuisibles particulièrement dangereux et des marchandises, en particulier l’importation, la mise en circulation, la possession/le stockage, la multiplication et la dissémination;
-- m. *importation:* le transfert de marchandises sur le territoire suisse, y compris les enclaves douanières suisses (art. 3, al. 3, de la loi du 18 mars 2005 sur les douanes[^10]) et la Principauté de Liechtenstein;
+- m. *importation:* le transfert de marchandises sur le territoire suisse, y compris les enclaves douanières suisses (art. 3, al. 3, de la loi du 18 mars 2005 sur les douanes[^11]) et la Principauté de Liechtenstein;
 - n. *transit:* le transport de marchandises non dédouanées à travers la Suisse;
 - o. *unité commerciale:* la plus petite unité commerciale ou autre unité de marchandise applicable au stade de commercialisation concerné, qui est identifiable par son homogénéité de composition, d’origine et d’autres éléments pertinents;
 - p. *lot:* un ensemble d’unités commerciales;
@@ -85,7 +85,7 @@ Lorsque la présente ordonnance délègue l’édiction de dispositions à l’o
 - a. pour les mesures fondées sur la loi du 4 octobre 1991 sur les forêts: l’Office fédéral de l’environnement (OFEV);
 - b. pour les mesures fondées sur la loi du 29 avril 1998 sur l’agriculture: l’Office fédéral de l’agriculture (OFAG).
 
-# Chapitre 2 Détermination des organismes de quarantaine, des organismes de quarantaine potentiels et des organismes réglementés non de quarantaine[^11]
+# Chapitre 2 Détermination des organismes de quarantaine, des organismes de quarantaine potentiels et des organismes réglementés non de quarantaine[^12]
 
 ###### Art. 4 Organismes de quarantaine
 
@@ -93,7 +93,7 @@ Lorsque la présente ordonnance délègue l’édiction de dispositions à l’o
 
 Un organisme de quarantaine est un organisme nuisible particulièrement dangereux:
 
-- a.[^12] qui n’est pas présent ou pas largement disséminé en Suisse;
+- a.[^13] qui n’est pas présent ou pas largement disséminé en Suisse;
 - b. qui remplit les critères visés à l’annexe 1, ch. 1, et
 - c. contre lequel il existe des mesures réalisables et efficaces qui permettent d’en empêcher l’introduction et la dissémination et de réduire les dommages qu’il cause.
 
@@ -112,7 +112,7 @@ Sont traités à titre prioritaire les organismes de quarantaine:
 
 <sup>2</sup> L’office compétent définit les organismes de quarantaine potentiels.
 
-###### Art. 5a[^13] Organismes réglementés non de quarantaine
+###### Art. 5a[^14] Organismes réglementés non de quarantaine
 
 Un organisme réglementé non de quarantaine est un organisme nuisible particulièrement dangereux:
 
@@ -122,13 +122,13 @@ Un organisme réglementé non de quarantaine est un organisme nuisible particuli
 - d. pour lequel il existe des mesures réalisables et efficaces permettant de prévenir qu’il soit présent sur les végétaux spécifiques destinés à la plantation, et
 - e. qui remplit les critères visés à l’annexe 1, ch. 3.
 
-# Chapitre 3 <br>Interdiction de manipuler des organismes de quarantaine <br>et des organismes de quarantaine potentiels[^14]
+# Chapitre 3 <br>Interdiction de manipuler des organismes de quarantaine <br>et des organismes de quarantaine potentiels[^15]
 
 ###### Art. 6 Principe
 
 <sup>1</sup> Il est interdit de manipuler des organismes de quarantaine en dehors d’un milieu confiné, quels que soient leurs formes ou leurs stades de développement.
 
-<sup>2</sup> L’ordonnance du 9 mai 2012 sur l’utilisation confinée[^15] s’applique à la manipulation d’organismes de quarantaine et d’organismes de quarantaine potentiels en milieu confiné.
+<sup>2</sup> L’ordonnance du 9 mai 2012 sur l’utilisation confinée[^16] s’applique à la manipulation d’organismes de quarantaine et d’organismes de quarantaine potentiels en milieu confiné.
 
 ###### Art. 7 Autorisations pour la manipulation d’organismes de quarantaine en dehors d’un milieu confiné
 
@@ -150,9 +150,9 @@ L’autorisation règle en particulier:
 - c. le lieu et les conditions dans lesquelles les organismes doivent être conservés;
 - d. les compétences scientifiques et techniques que le personnel exécutant les activités doit posséder;
 - e. la charge selon laquelle l’envoi doit être accompagné de l’autorisation lors de l’importation et du déplacement;
-- f.[^16] les charges visant à réduire au maximum le risque d’établissement et de dissémination de l’organisme.
+- f.[^17] les charges visant à réduire au maximum le risque d’établissement et de dissémination de l’organisme.
 
-###### Art. 7a[^17] Autorisations pour la manipulation d’organismes de quarantaine potentiels en dehors d’un milieu confiné
+###### Art. 7a[^18] Autorisations pour la manipulation d’organismes de quarantaine potentiels en dehors d’un milieu confiné
 
 <sup>1</sup> Si l’office compétent a, en vertu de l’art. 23, let. a, fixé une interdiction de manipuler des organismes de quarantaine potentiels, il peut, pour autant que toute dissémination puisse être exclue, autoriser sur demande la manipulation d’organismes de quarantaine potentiels en dehors d’un milieu confiné aux fins visées à l’art. 7, al. 1.
 
@@ -167,7 +167,7 @@ L’autorisation règle en particulier:
 - e. la charge selon laquelle l’envoi doit être accompagné de l’autorisation lors de l’importation et du déplacement;
 - f. les charges visant à réduire au maximum le risque d’établissement et de dissémination de l’organisme.
 
-# Chapitre 4 Mesures contre l’introduction et la dissémination d’organismes <br>de quarantaine et d’organismes de quarantaine potentiels[^18]
+# Chapitre 4 Mesures contre l’introduction et la dissémination d’organismes <br>de quarantaine et d’organismes de quarantaine potentiels[^19]
 
 ## Section 1 Obligation d’annoncer
 
@@ -193,9 +193,14 @@ Lorsqu’une entreprise qui fait le commerce de marchandises soupçonne ou const
 
 <sup>2</sup> La vérification est basée sur le diagnostic d’un laboratoire désigné par le SPF.
 
-<sup>3</sup> Dans l’attente du diagnostic, le service cantonal compétent prend des mesures appropriées au sens de l’art. 13, al. 1, let. a à d et i.[^19]
+<sup>3</sup> Dans l’attente du diagnostic, le service cantonal compétent prend des mesures appropriées au sens de l’art. 13, al. 1, let. a à e et i.[^20]
 
-<sup>4</sup> Lorsque le soupçon concerne une entreprise agréée, le SPF est compétent pour les mesures visées aux al. 1 et 3.
+<sup>4</sup>
+
+Lorsque le soupçon concerne une entreprise agréée, le SPF est compétent pour les mesures visées aux al. 1 et 3; la compétence relève toutefois du service cantonal lorsque les conditions suivantes sont remplies:
+
+- a. le soupçon concerne une marchandise qui ne relève pas de l’art. 60, al. 1 et 2, ou 89;
+- b. aucune des marchandises visées à l’art. 60, al. 1 et 2, ou 89 utilisées par l’entreprise n’est connue en tant qu’hôte ou porteuse de l’organisme de quarantaine, et qu’il peut être exclu que l’organisme de quarantaine puisse contaminer ces marchandises.[^21]
 
 ## Section 3 Information des entreprises concernées et du public
 
@@ -207,9 +212,11 @@ Lorsqu’une entreprise qui fait le commerce de marchandises soupçonne ou const
 
 <sup>3</sup> Lorsque l’infestation concerne une entreprise agréée, le SPF est compétent pour l’information visée à l’al. 1.
 
-###### Art. 12 Information du public
+###### Art. 12[^22] Information du public et des personnes concernées
 
-En cas de confirmation de la présence d’un organisme de quarantaine prioritaire par un laboratoire désigné par le SPF, l’office compétent informe, en accord avec le service cantonal compétent, le public des mesures qui ont été prises et des mesures qui seront encore prises.
+<sup>1</sup> En cas de confirmation de la présence d’un organisme de quarantaine prioritaire par un laboratoire désigné par le SPF, l’office compétent informe le public, dans les plus brefs délais et en accord avec le service cantonal compétent, de la présence de cet organisme et du danger qu’il représente.
+
+<sup>2</sup> Le service cantonal compétent informe dans les plus brefs délais le public et les personnes concernées des mesures qui ont été prises et des mesures prévues.
 
 ## Section 4 Mesures d’éradication
 
@@ -223,7 +230,7 @@ Si la présence d’un organisme de quarantaine est constatée, l’office comp�
 - b. la mise en quarantaine des cultures et marchandises dont il y a lieu de présumer qu’elles sont infestées; si la vérification révèle qu’elles ne sont pas infestées, la quarantaine est levée;
 - c. le séquestre des marchandises infestées ou dont il y a lieu de présumer qu’elles sont infestées ainsi que du matériel avec lequel elles sont entrées en contact;
 - d. l’utilisation appropriée des marchandises infestées ou dont il y a lieu de présumer qu’elles sont infestées afin d’exclure la dissémination d’organismes de quarantaine;
-- e. l’interdiction de la culture ou de la plantation de végétaux hôtes dans une parcelle infestée par un organisme de quarantaine ou par son vecteur tant qu’il existe un risque d’infestation;
+- e.[^23] l’interdiction de la culture ou de la plantation de végétaux hôtes dans une parcelle infestée ou présumée infestée par un organisme de quarantaine ou par son vecteur tant que l’infestation ou le risque d’infestation existe;
 - f. l’interdiction de la culture ou de la plantation de végétaux très sensibles à des organismes de quarantaine;
 - g. l’élimination des végétaux visés à la let. f dans les alentours de cultures sensibles;
 - h. la prescription de mesures contre les vecteurs qui empêchent la dissémination de l’organisme de quarantaine concerné;
@@ -238,15 +245,20 @@ Il enquête sans tarder, le cas échéant conjointement avec le SPF, sur l’ori
 - a. si cette présence est susceptible d’être liée à la mise en circulation ou au déplacement de marchandises, et
 - b. s’il est possible que l’organisme de quarantaine se soit disséminé à d’autres marchandises.
 
-<sup>4</sup> Lorsque l’infestation concerne une entreprise agréée, le SPF est compétent pour les mesures visées à l’al. 1 et pour les vérifications visées à l’al. 3.
+<sup>4</sup>
 
-<sup>5</sup> Pour assurer une application uniforme et appropriée des mesures de lutte contre des organismes de quarantaine, l’office compétent peut édicter des directives après avoir entendu les services cantonaux concernés.
+Lorsque le soupçon concerne une entreprise agréée, le SPF est compétent pour les mesures visées à l’al. 1 et pour les vérifications visées à l’al. 3; la compétence relève toutefois du service cantonal lorsque les conditions suivantes sont remplies:
 
-###### Art. 14 Définition d’un plan d’action en cas de présence d’organismes de quarantaine prioritaires
+- a. le soupçon concerne une marchandise qui ne relève pas de l’art. 60, al. 1 et 2, ou 89;
+- b. aucune des marchandises visées à l’art. 60, al. 1 et 2, ou 89 utilisées par l’entreprise n’est connue en tant qu’hôte ou porteuse de l’organisme de quarantaine, et qu’il peut être exclu que l’organisme de quarantaine puisse contaminer ces marchandises.[^24]
 
-Si la présence d’un organisme de quarantaine à traiter à titre prioritaire est constatée, le service cantonal compétent établit un calendrier d’exécution des mesures d’éradication ou d’enrayement définies.
+<sup>5</sup> Pour assurer une application uniforme et appropriée des mesures de lutte contre des organismes de quarantaine, l’office compétent peut édicter des directives, des plans d’urgence ou des aides à l’exécution. Préalablement à l’édiction, il consulte les services cantonaux concernés.[^25]
 
-###### Art. 15 Délimitation des foyers d’infestation et des zones tampon correspondantes[^20]
+###### Art. 14[^26] Définition d’un plan d’action en cas de présence d’organismes de quarantaine prioritaires
+
+Si la présence d’un organisme de quarantaine à traiter à titre prioritaire est constatée, le service cantonal compétent établit un plan d’action en accord avec l’office compétent. Le plan prévoit un calendrier d’exécution des mesures d’éradication ou d’enrayement définies par l’office compétent et détermine les compétences pour la mise en œuvre de ces mesures.
+
+###### Art. 15 Délimitation des foyers d’infestation et des zones tampon correspondantes[^27]
 
 <sup>1</sup> Après avoir consulté l’office compétent, le service cantonal compétent délimite sans tarder la zone dans laquelle les mesures d’éradication visées à l’art. 13 seront exécutées. Ladite zone comprend le foyer d’infestation et une zone tampon.
 
@@ -263,9 +275,9 @@ Après avoir consulté l’office compétent, le service cantonal compétent ren
 
 ## Section 5 Mesures d’enrayement
 
-###### Art. 16[^21] Délimitation des zones infestées et des zones tampon correspondantes
+###### Art. 16[^28] Délimitation des zones infestées et des zones tampon correspondantes
 
-<sup>1</sup> L’office compétent délimite les zones infestées et les zones tampon correspondantes en accord avec les services compétents des cantons concernés.
+<sup>1</sup> En accord avec les services compétents des cantons concernés et après les avoir consultés, l’office compétent délimite la zone dans laquelle il peut ordonner le déploiement de mesures d’enrayement. Cette zone comprend la zone infestée et une zone tampon.[^29]
 
 <sup>2</sup> La taille de la zone tampon est proportionnée au risque de dissémination de l’organisme par voie naturelle ou du fait d’activités humaines.
 
@@ -354,7 +366,7 @@ Si la présence d’un organisme de quarantaine potentiel est constatée, l’of
 - e. mesures de précaution selon les art. 9 et 10;
 - f. mesures d’information selon l’art. 11;
 - g. mesures d’éradication selon l’art. 13;
-- h.[^22] délimitation de foyers d’infestation et de zones infestées, ainsi que des zones tampon correspondantes, selon les art. 15 et 16;
+- h.[^30] délimitation de foyers d’infestation et de zones infestées, ainsi que des zones tampon correspondantes, selon les art. 15 et 16;
 - i. surveillance, enquêtes et plans d’urgence selon les art. 18 à 20.
 
 ## Section 9 Zones protégées
@@ -400,7 +412,7 @@ Ils suppriment le statut de zone protégée après avoir entendu le canton conce
 
 Dans les zones protégées, les obligations définies aux art 8 à 11 s’appliquent aussi par rapport aux organismes concernés.
 
-# Chapitre 5[^23] <br>Mesures contre des organismes réglementés non de quarantaine
+# Chapitre 5[^31] <br>Mesures contre des organismes réglementés non de quarantaine
 
 ###### Art. 29 Manipulation commerciale de végétaux spécifiques destinés à la plantation
 
@@ -427,7 +439,7 @@ Les végétaux spécifiques destinés à la plantation qui sont infestés par un
 
 S’il existe un risque considérable que la forêt ne puisse plus remplir ses fonctions au sens de l’art. 1, al. 1, let. c, de la loi du 4 octobre 1991 sur les forêts en raison d’un organisme réglementé non de quarantaine que le DEFR et le DETEC ont désigné conformément à l’art. 29, al. 2, en rapport avec le matériel forestier de multiplication, le service cantonal compétent peut prendre ou ordonner en particulier les mesures suivantes pour lutter contre ledit organisme réglementé non de quarantaine:
 
-- a.[^24] l’élimination et la destruction appropriée de marchandises infestées;
+- a.[^32] l’élimination et la destruction appropriée de marchandises infestées;
 - b. des interventions qui contribuent à la préservation ou au rétablissement de la stabilité et de la qualité du peuplement;
 - c. des mesures de sensibilisation.
 - [tab] <sup>2</sup>Les mesures ne doivent pas nuire à l’importation et à la mise en circulation de marchandises.
@@ -476,7 +488,7 @@ Si les marchandises ont été réparties en lots, entreposées ou réemballées 
 
 Aucun certificat phytosanitaire n’est requis pour:
 
-- a.[^25] l’importation de marchandises pour lesquelles est prescrite une marque selon l’art. 35 ou une attestation selon l’art. 75*a*;
+- a.[^33] l’importation de marchandises pour lesquelles est prescrite une marque selon l’art. 35 ou une attestation selon l’art. 75*a*;
 - b. le transit de marchandises.
 
 <sup>5</sup>
@@ -486,7 +498,7 @@ Le DEFR et le DETEC peuvent déterminer qu’aucun certificat phytosanitaire n�
 - a. qui sont importées dans les bagages personnels de voyageurs, et
 - b. qui ne sont pas destinées à un usage professionnel ou commercial;
 
-###### Art. 34[^26] Mesures équivalentes
+###### Art. 34[^34] Mesures équivalentes
 
 Lorsque les mesures d’un pays tiers assurent le même niveau de protection phytosanitaire que l’observation des conditions fixées sur la base de l’art. 33, al. 2, et que le pays tiers garantit dans le cadre de son activité de contrôle que des mesures équivalentes sont prises, l’office compétent peut reconnaître l’équivalence des mesures dans une ordonnance.
 
@@ -496,7 +508,7 @@ Lorsque les mesures d’un pays tiers assurent le même niveau de protection phy
 
 Les matériaux d’emballage en bois provenant de pays tiers, qu’ils soient ou non réellement utilisés pour transporter des objets, ne peuvent être importés que:
 
-- a. s’ils ont fait l’objet de l’un au moins des traitements selon l’annexe 1 de la norme internationale du 29 juin 2018 pour les mesures phytosanitaires n<sup>o</sup> 15 (NIMP 15)[^27] de l’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO) et sont conformes aux exigences applicables qui y sont énoncées, et
+- a. s’ils ont fait l’objet de l’un au moins des traitements selon l’annexe 1 de la norme internationale du 29 juin 2018 pour les mesures phytosanitaires n<sup>o</sup> 15 (NIMP 15)[^35] de l’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO) et sont conformes aux exigences applicables qui y sont énoncées, et
 - b. s’ils portent la marque visée à l’annexe 2 de la NIMP 15.
 
 <sup>2</sup> L’al. 1 ne s’applique pas aux matériaux d’emballage en bois faisant l’objet des exemptions prévues dans la NIMP 15.
@@ -527,12 +539,12 @@ Les mesures de précaution visées à l’al. 1 peuvent comprendre en particulie
 
 <sup>1</sup>
 
-Le SPF peut, pour autant que la dissémination d’organismes de quarantaine puisse être exclue, autoriser sur demande l’importation de marchandises selon les art. 30 et 31 ainsi que de marchandises qui ne remplissent pas les conditions selon l’art. 33, à des fins:[^28]
+Le SPF peut, pour autant que la dissémination d’organismes de quarantaine puisse être exclue, autoriser sur demande l’importation de marchandises selon les art. 30 et 31 ainsi que de marchandises qui ne remplissent pas les conditions selon l’art. 33, à des fins:[^36]
 
 - a. de recherche;
 - b. de diagnostic;
 - c. de sélection variétale ou d’amélioration génétique;
-- d.[^29] de préservation de ressources phytogénétiques qui sont directement menacées;
+- d.[^37] de préservation de ressources phytogénétiques qui sont directement menacées;
 - e. de formation.
 
 <sup>2</sup>
@@ -545,7 +557,7 @@ L’autorisation règle en particulier:
 - d. la station de quarantaine ou la structure de confinement (art. 53) dans laquelle les marchandises doivent être conservées;
 - e. les compétences scientifiques et techniques que le personnel exécutant les activités doit posséder;
 - f. la charge selon laquelle l’envoi doit être accompagné de l’autorisation lors de l’importation et du déplacement;
-- g.[^30] les charges visant à réduire au maximum le risque d’établissement et de dissémination d’organismes de quarantaine.
+- g.[^38] les charges visant à réduire au maximum le risque d’établissement et de dissémination d’organismes de quarantaine.
 
 ###### Art. 38 Informations à fournir aux voyageurs et aux clients des services postaux et du commerce en ligne
 
@@ -564,11 +576,11 @@ Le SPF fournit aux aéroports et transporteurs internationaux, aux services post
 
 ## Section 2 Importation de marchandises en provenance de l’UE
 
-###### Art. 38a[^31] Marchandises dont l’importation est soumise à des conditions spécifiques aux marchandises
+###### Art. 38a[^39] Marchandises dont l’importation est soumise à des conditions spécifiques aux marchandises
 
 Le DEFR et le DETEC fixent quelles marchandises ne peuvent être importées de l’UE que si elles remplissent des conditions spécifiques aux marchandises, et quelles sont ces conditions.
 
-###### Art. 39 Marchandises pour l’importation desquelles un passeport phytosanitaire est requis[^32]
+###### Art. 39 Marchandises pour l’importation desquelles un passeport phytosanitaire est requis[^40]
 
 <sup>1</sup> Les végétaux destinés à la plantation provenant de l’UE, à l’exception des semences, ne peuvent être importés qu’avec un passeport phytosanitaire.
 
@@ -586,11 +598,11 @@ Aucun passeport phytosanitaire n’est nécessaire pour l’importation de march
 Le DEFR et le DETEC peuvent prévoir, pour l’importation de certaines marchandises, des dérogations au régime du passeport phytosanitaire si l’expérience montre que le risque phytosanitaire que ces marchandises présentent est faible, lorsque celles-ci:
 
 - a. sont envoyées par des particuliers depuis l’UE, par la poste ou par un service de courrier, et
-- b. ne sont pas utilisées en Suisse à des fins professionnelles ou commerciales.[^33]
+- b. ne sont pas utilisées en Suisse à des fins professionnelles ou commerciales.[^41]
 
-###### Art. 39a[^34] Autorisation exceptionnelle
+###### Art. 39a[^42] Autorisation exceptionnelle
 
-<sup>1</sup> Le SPF peut, pour autant que la dissémination d’organismes de quarantaine puisse être exclue, autoriser sur demande l’importation de marchandises qui ne remplissent pas les conditions visées à l’art. 38*a* aux fins selon l’art. 37, al. 1.
+<sup>1</sup> Le SPF peut autoriser sur demande l’importation de marchandises qui ne remplissent pas les conditions visées à l’art. 38*a* aux fins visées à l’art. 37, al. 1, pour autant que la dissémination d’organismes de quarantaine puisse être exclue. Il peut aussi autoriser l’importation à d’autres fins en cas de grave pénurie de cette marchandise.[^43]
 
 <sup>2</sup>
 
@@ -611,20 +623,20 @@ L’autorisation règle en particulier:
 Le DEFR et le DETEC fixent pour chaque zone protégée:
 
 - a. les marchandises qui ne peuvent pas être transférées dans la zone protégée et qui ne peuvent pas y être mises en circulation;
-- a<sup>bis</sup>.[^35] les marchandises qui ne peuvent être transférées ou mises en circulation dans la zone protégée que si elles remplissent des conditions spécifiques aux marchandises, et les conditions en question;
+- a<sup>bis</sup>.[^44] les marchandises qui ne peuvent être transférées ou mises en circulation dans la zone protégée que si elles remplissent des conditions spécifiques aux marchandises, et les conditions en question;
 - b. les marchandises qui ne peuvent être transférées ou mises en circulation dans la zone protégée qu’à condition d’être accompagnées d’un passeport phytosanitaire pour les zones protégées, et les conditions qu’elles doivent remplir pour bénéficier d’un tel passeport phytosanitaire.
 
 <sup>2</sup> Ils peuvent prévoir qu’une marchandise ne doit pas être accompagnée d’un passeport phytosanitaire si ladite marchandise est remise à des consommateurs finaux non commerciaux dans la zone protégée.
 
 ###### Art. 41 Interdiction de transférer des marchandises hors d’une zone délimitée au sein d’une zone protégée
 
-<sup>1</sup> Les marchandises visées à l’art. 40, al. 1, qui proviennent d’une zone délimitée selon l’art. 25 située dans une zone protégée ne peuvent pas être transférées hors de ladite zone délimitée.[^36]
+<sup>1</sup> Les marchandises visées à l’art. 40, al. 1, qui proviennent d’une zone délimitée selon l’art. 25 située dans une zone protégée ne peuvent pas être transférées hors de ladite zone délimitée.[^45]
 
 <sup>2</sup> Est excepté de l’interdiction selon l’al. 1 le transfert d’une marchandise hors de la zone protégée si ladite marchandise est accompagnée d’un passeport phytosanitaire selon l’art. 75, al. 2, let. a, et si elle est emballée et transportée de telle sorte qu’il n’existe aucun risque de dissémination de l’organisme concerné pendant le transport à travers la zone protégée.
 
 ###### Art. 42 Autorisation exceptionnelle
 
-<sup>1</sup> Le SPF peut, pour autant que la dissémination d’organismes de quarantaine puisse être exclue, autoriser sur demande le transfert d’une marchandise selon l’art. 40, al. 1, let. a, dans une zone protégée aux fins selon l’art. 37, al. 1.[^37]
+<sup>1</sup> Le SPF peut autoriser sur demande le transfert de marchandises visées à l’art. 40, al. 1, let. a, dans une zone protégée aux fins visées à l’art. 37, al. 1, pour autant que la dissémination d’organismes de quarantaine puisse être exclue. Il peut aussi autoriser le transfert à d’autres fins autres en cas de grave pénurie de cette marchandise.[^46]
 
 <sup>2</sup>
 
@@ -636,9 +648,9 @@ L’autorisation règle en particulier:
 - d. la station de quarantaine ou la structure de confinement (art. 53) dans laquelle les marchandises doivent être conservées;
 - e. les compétences scientifiques et techniques que le personnel exécutant les activités doit posséder;
 - f. la charge selon laquelle l’envoi doit être accompagné de l’autorisation lors de l’importation et du déplacement;
-- g.[^38] les charges visant à réduire au maximum le risque d’établissement et de dissémination d’organismes de quarantaine.
+- g.[^47] les charges visant à réduire au maximum le risque d’établissement et de dissémination d’organismes de quarantaine.
 
-###### Art. 42a[^39] Informations à fournir aux voyageurs et aux clients des services postaux et du commerce en ligne
+###### Art. 42a[^48] Informations à fournir aux voyageurs et aux clients des services postaux et du commerce en ligne
 
 <sup>1</sup> Le SPF fournit aux aéroports et transporteurs internationaux, aux services postaux ainsi qu’aux entreprises qui proposent leurs marchandises par le biais de moyens de communication à distance du matériel d’information contenant des renseignements à propos des marchandises qui ne peuvent pas être transférées dans une zone protégée ou qui ne peuvent l’être qu’à des conditions déterminées ou qui peuvent être mises en circulation à l’intérieur d’une zone protégée.
 
@@ -650,7 +662,7 @@ L’autorisation règle en particulier:
 
 <sup>1</sup> Les marchandises qui doivent être accompagnées d’un certificat phytosanitaire ont à passer un contrôle phytosanitaire du SPF avant l’importation.
 
-<sup>2</sup> À cette fin, les personnes assujetties à l’obligation de déclarer visée à l’art. 26 de la loi du 18 mars 2005 sur les douanes[^40] doivent, avant de déclarer les marchandises en vue de leur taxation douanière, les annoncer auprès du SPF.
+<sup>2</sup> À cette fin, les personnes assujetties à l’obligation de déclarer visée à l’art. 26 de la loi du 18 mars 2005 sur les douanes[^49] doivent, avant de déclarer les marchandises en vue de leur taxation douanière, les annoncer auprès du SPF.
 
 <sup>3</sup> Les marchandises ne peuvent être déclarées en vue de leur taxation douanière qu’une fois que le SPF en a autorisé l’importation.
 
@@ -658,7 +670,7 @@ L’autorisation règle en particulier:
 
 ###### Art. 44 Annonce des marchandises au SPF
 
-L’annonce au SPF doit intervenir sous forme électronique par le remplissage de la partie I du document sanitaire commun d’entrée (DSCE) visé à l’art. 56 du règlement (UE) 2017/625[^41].
+L’annonce au SPF doit intervenir sous forme électronique par le remplissage de la partie I du document sanitaire commun d’entrée (DSCE) visé à l’art. 56 du règlement (UE) 2017/625[^50].
 
 ###### Art. 45 Déclaration des marchandises en vue de leur taxation douanière
 
@@ -673,13 +685,13 @@ Il faut indiquer dans la déclaration en douane le numéro du DSCE établi et le
 On entend par attestation de contrôle:
 
 - a. un document phytosanitaire de transport de l’organisation de protection des végétaux du pays par lequel la marchandise arrive dans l’UE, dûment rempli;
-- b. un DSCE tel que prévu à l’annexe II, partie 2, section C, du règlement d’exécution (UE) 2019/1715[^42] (DSCE‑PP).[^43]
+- b. un DSCE tel que prévu à l’annexe II, partie 2, section C, du règlement d’exécution (UE) 2019/1715[^51] (DSCE‑PP).[^52]
 
 ###### Art. 47 Déclaration de marchandises qui arrivent en Suisse par la voie aérienne en provenance de pays tiers
 
 <sup>1</sup> Les marchandises qui arrivent en Suisse par la voie aérienne en provenance de pays tiers doivent être déclarées auprès du SPF aux points d’entrée de l’aéroport de Zurich ou de l’aéroport de Genève. L’OFAG fixe les heures auxquelles les marchandises sont contrôlées.
 
-<sup>2</sup> Le SPF peut effectuer le contrôle phytosanitaire à un autre endroit approprié en accord avec l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^44].
+<sup>2</sup> Le SPF peut effectuer le contrôle phytosanitaire à un autre endroit approprié en accord avec l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^53].
 
 ###### Art. 48 Contrôle phytosanitaire et libération de marchandises en provenance de l’UE
 
@@ -710,7 +722,7 @@ Si les conditions d’importation sont remplies, le SPF le certifie:
 
 <sup>6</sup> Le DEFR et le DETEC fixent les modalités de déclaration et de contrôle.
 
-<sup>7</sup> L’office compétent peut prévoir que certains envois soient exemptés en tout ou partie des contrôles si, en raison de l’expérience acquise lors d’importations antérieures de marchandises de même origine, on peut présumer qu’ils ne sont pas infestés par des organismes nuisibles particulièrement dangereux. Ce faisant, il peut aussi prendre en compte les expériences faites par l’UE en relation avec les importations de marchandises en provenance de pays tiers.[^45]
+<sup>7</sup> L’office compétent peut prévoir que certains envois soient exemptés en tout ou partie des contrôles si, en raison de l’expérience acquise lors d’importations antérieures de marchandises de même origine, on peut présumer qu’ils ne sont pas infestés par des organismes nuisibles particulièrement dangereux. Ce faisant, il peut aussi prendre en compte les expériences faites par l’UE en relation avec les importations de marchandises en provenance de pays tiers.[^54]
 
 ###### Art. 50 Prélèvement et analyse d’échantillons
 
@@ -838,7 +850,7 @@ Il peut ainsi attester en particulier:
 
 ## Section 7 Mise en circulation de marchandises
 
-###### Art. 59a[^46] Marchandises dont la mise en circulation est soumise à des conditions spécifiques aux marchandises
+###### Art. 59a[^55] Marchandises dont la mise en circulation est soumise à des conditions spécifiques aux marchandises
 
 Le DEFR et le DETEC fixent quelles marchandises ne peuvent être mises en circulation que si elles remplissent des conditions spécifiques aux marchandises, et quelles sont ces conditions.
 
@@ -853,15 +865,27 @@ Le DEFR et le DETEC fixent quelles marchandises ne peuvent être mises en circul
 Aucun passeport phytosanitaire n’est requis:
 
 - a. pour la mise en circulation de matériaux d’emballage en bois qui sont munis d’une marque selon l’art. 35, al. 1, let. b;
-- b.[^47] pour la mise en circulation de marchandises directement auprès de consommateurs finaux qui ne font pas d’usage professionnel ou commercial des marchandises; un passeport phytosanitaire est en revanche nécessaire quand les marchandises ont été commandées par un moyen de communication à distance auprès d’une entreprise qui en fait le commerce et qu’elles sont envoyées par la poste ou par un service de courrier mandaté à cet effet.[^48]
+- b.[^56] pour la mise en circulation de marchandises directement auprès de consommateurs finaux qui ne font pas d’usage professionnel ou commercial des marchandises; un passeport phytosanitaire est en revanche nécessaire quand les marchandises ont été commandées par un moyen de communication à distance auprès d’une entreprise qui en fait le commerce et qu’elles sont envoyées par la poste ou par un service de courrier mandaté à cet effet.[^57]
 
-###### Art. 61[^49] Passeport phytosanitaire pour les marchandises importées <br>de pays tiers
+###### Art. 61[^58] Passeport phytosanitaire pour les marchandises importées de pays tiers
 
-Le SPF délivre un passeport phytosanitaire pour la mise en circulation de marchandises soumises au passeport phytosanitaire qui sont importées de pays tiers ou à contrôler lors du transit en vertu de l’art. 55 s’il a constaté que les conditions applicables au passeport phytosanitaire sont remplies.
+<sup>1</sup>
 
-###### Art. 62[^50] Autorisation exceptionnelle
+Dès lors que le SPF a constaté que les conditions applicables au passeport phytosanitaire sont remplies, il établit les passeports phytosanitaires suivants sur la base du certificat délivré par le pays tiers:
 
-<sup>1</sup> Le SPF peut, pour autant que la dissémination d’organismes de quarantaine puisse être exclue, autoriser sur demande la mise en circulation de marchandises qui ne remplissent pas les conditions visées à l’art. 59*a* aux fins selon l’art. 37, al. 1.
+- a. passeport permettant la mise en circulation de marchandises importées de pays tiers;
+- b. passeport permettant le transit de marchandises en vertu de l’art. 55.
+
+<sup>2</sup>
+
+Si l’importateur est une entreprise agréée au sens de l’art. 76, il peut établir le passeport phytosanitaire . Jusqu’à l’établissement de ce dernier, la marchandise concernée doit être accompagnée des documents suivants:
+
+- a. une copie certifiée conforme par le SPF du certificat phytosanitaire délivré par le pays tiers; ou
+- b. un document émis par le SPF contenant les informations requises issues du système de notification électronique visé à l’art. 103 du règlement (UE) 2016/2031[^59], pour autant que le certificat phytosanitaire ou une copie du certificat phytosanitaire établi par le pays tiers soit accessible dans ce système.
+
+###### Art. 62[^60] Autorisation exceptionnelle
+
+<sup>1</sup> Le SPF peut autoriser sur demande la mise en circulation de marchandises qui ne remplissent pas les conditions visées à l’art. 59*a* aux fins visées à l’art. 37, al. 1, pour autant que la dissémination d’organismes de quarantaine puisse être exclue. Il peut aussi autoriser la mise en circulation à d’autres fins autres en cas de grave pénurie de cette marchandise.[^61]
 
 <sup>2</sup>
 
@@ -881,7 +905,7 @@ Les personnes qui acquièrent des marchandises soumises au passeport phytosanita
 
 ###### Art. 64
 
-<sup>1</sup> Les entreprises qui importent, mettent en circulation ou exportent des marchandises requérant un certificat phytosanitaire ou un passeport phytosanitaire sont tenues de s’annoncer auprès du SPF.[^51]
+<sup>1</sup> Les entreprises qui importent, mettent en circulation ou exportent des marchandises requérant un certificat phytosanitaire ou un passeport phytosanitaire sont tenues de s’annoncer auprès du SPF.[^62]
 
 <sup>2</sup> Doivent également s’annoncer les transporteurs internationaux, les services postaux ainsi que les entreprises qui proposent leurs marchandises par le biais de moyens de communication à distance.
 
@@ -890,7 +914,7 @@ Les personnes qui acquièrent des marchandises soumises au passeport phytosanita
 Ne sont pas tenues de s’annoncer les entreprises:
 
 - a. qui vendent exclusivement de petites quantités de marchandises, autres que les marchandises visées à l’art. 33, directement et sans moyen de communication à distance, à des consommateurs finaux qui ne font pas un usage professionnel ou commercial des marchandises, ou
-- b. qui doivent être agréées.[^52]
+- b. qui doivent être agréées.[^63]
 
 <sup>4</sup>
 
@@ -993,12 +1017,12 @@ Il doit contenir:
 
 <sup>3</sup>
 
-S’agissant des végétaux destinés à la plantation mis en circulation en tant que matériel certifié selon l’art. 10 de l’ordonnance du 7 décembre 1998 sur le matériel de multiplication[^53], le passeport phytosanitaire doit contenir:
+S’agissant des végétaux destinés à la plantation mis en circulation en tant que matériel certifié selon l’art. 10 de l’ordonnance du 7 décembre 1998 sur le matériel de multiplication[^64], le passeport phytosanitaire doit contenir:
 
 - a. les éléments selon l’annexe 7, ch. 3, lorsqu’il s’agit d’un passeport phytosanitaire pour l’importation de marchandises en provenance de l’UE ou pour la mise en circulation de marchandises, ou
 - b. les éléments selon l’annexe 7, ch. 4, lorsqu’il s’agit d’un passeport phytosanitaire pour le transfert de marchandises dans des zones protégées ou pour la mise en circulation de marchandises dans des zones protégées.
 
-<sup>3bis</sup> L’office compétent peut préciser que le passeport phytosanitaire doit contenir des éléments supplémentaires pour les marchandises qui ne doivent pas quitter un foyer d’infestation ou une zone tampon selon l’art. 15 ou une zone infestée ou une zone tampon selon l’art. 16.[^54]
+<sup>3bis</sup> L’office compétent peut préciser que le passeport phytosanitaire doit contenir des éléments supplémentaires pour les marchandises qui ne doivent pas quitter un foyer d’infestation ou une zone tampon selon l’art. 15 ou une zone infestée ou une zone tampon selon l’art. 16.[^65]
 
 <sup>4</sup>
 
@@ -1013,12 +1037,12 @@ Le passeport phytosanitaire doit être conçu de telle sorte:
 
 Le code de traçabilité selon l’annexe 7, ch. 1.1.5, n’est pas nécessaire pour les végétaux destinés à la plantation lorsque ceux-ci:
 
-- a.[^55] sont préparés et prêts pour la vente à des consommateurs finaux qui ne font pas d’usage professionnel ou commercial des marchandises, et
+- a.[^66] sont préparés et prêts pour la vente à des consommateurs finaux qui ne font pas d’usage professionnel ou commercial des marchandises, et
 - b. ne présentent aucun danger de dissémination d’organismes de quarantaine ou d’organismes de quarantaine potentiels.
 
 <sup>7</sup> Le DEFR et le DETEC fixent les types et espèces de végétaux auxquels l’exception visée à l’al. 6 ne s’applique pas.
 
-## Section 6[^56] Autres attestations pour la mise en œuvre de mesures
+## Section 6[^67] Autres attestations pour la mise en œuvre de mesures
 
 ###### Art. 75a
 
@@ -1034,7 +1058,7 @@ Le code de traçabilité selon l’annexe 7, ch. 1.1.5, n’est pas nécessaire 
 
 ## Section 1 Agrément des entreprises
 
-###### Art. 76[^57] Entreprises soumises à l’obligation d’agrément
+###### Art. 76[^68] Entreprises soumises à l’obligation d’agrément
 
 Les entreprises qui mettent en circulation des marchandises qui ne peuvent être mises en circulation qu’avec un passeport phytosanitaire en vertu de l’art. 60 et qui délivrent des passeports phytosanitaires pour ces marchandises ont besoin de l’agrément du SPF.
 
@@ -1046,16 +1070,16 @@ Les entreprises qui mettent en circulation des marchandises qui ne peuvent être
 
 <sup>3</sup>
 
-Il délivre l’agrément pour l’établissement de passeports phytosanitaires pour les familles, genres ou espèces de végétaux et pour les types d’objets désignés dans la demande lorsqu’il est démontré que l’entreprise:[^58]
+Il délivre l’agrément pour l’établissement de passeports phytosanitaires pour les familles, genres ou espèces de végétaux et pour les types d’objets désignés dans la demande lorsqu’il est démontré que l’entreprise:[^69]
 
 - a. est en mesure d’effectuer les examens visés à l’art. 84 concernant les organismes nuisibles particulièrement dangereux susceptibles d’infester ses marchandises;
 - b. possède les connaissances nécessaires pour détecter les signes de la présence d’organismes nuisibles particulièrement dangereux et les symptômes qu’ils causent;
 - c. connaît les mesures à prendre pour prévenir la présence et la dissémination d’organismes nuisibles particulièrement dangereux, et
 - d. dispose de systèmes et de procédures qui lui permettent de garantir la traçabilité des marchandises.
 
-<sup>4</sup> Le SPF met à la disposition des entreprises soumises à l’obligation d’agrémentdu matériel d’information leur permettant d’acquérir les connaissances requises pour l’agrément visées à l’al. 3, let. b et c.[^59]
+<sup>4</sup> Le SPF met à la disposition des entreprises soumises à l’obligation d’agrémentdu matériel d’information leur permettant d’acquérir les connaissances requises pour l’agrément visées à l’al. 3, let. b et c.[^70]
 
-<sup>5</sup> Le DEFR et le DETEC déterminent la manière dont les connaissances visées à l’al. 3, let. b et c, doivent être démontrées. Ils peuvent notamment prévoir que la preuve doit être apportée par la participation à un cours ou par la réussite d’un examen.[^60]
+<sup>5</sup> Le DEFR et le DETEC déterminent la manière dont les connaissances visées à l’al. 3, let. b et c, doivent être démontrées. Ils peuvent notamment prévoir que la preuve doit être apportée par la participation à un cours ou par la réussite d’un examen.[^71]
 
 ###### Art. 78 Contrôle de l’agrément
 
@@ -1104,7 +1128,7 @@ Le SPF reconnaît un plan de gestion du risque phytosanitaire lorsque celui-ci p
 
 <sup>2</sup> Elles doivent tenir des relevés sur la détermination et la surveillance des points selon l’al. 1 et conserver ces relevés pendant trois ans au moins.
 
-<sup>2bis</sup> Elles disposent d’un plan d’urgence. Celui-ci précise les mesures d’urgence qui doivent être prises en cas de soupçon ou de constat de la présence d’organismes nuisibles particulièrement dangereux, afin d’empêcher l’établissement ou la dissémination de ceux-ci. Le plan doit être établi conformément aux prescriptions du SPF.[^61]
+<sup>2bis</sup> Elles disposent d’un plan d’urgence. Celui-ci précise les mesures d’urgence qui doivent être prises en cas de soupçon ou de constat de la présence d’organismes nuisibles particulièrement dangereux, afin d’empêcher l’établissement ou la dissémination de ceux-ci. Le plan doit être établi conformément aux prescriptions du SPF.[^72]
 
 <sup>3</sup>
 
@@ -1114,11 +1138,11 @@ Elles ont en outre les obligations suivantes:
 - b. annoncer au SPF dans les 30 jours tout changement par rapport aux informations communiquées lors de l’agrément, en particulier si elles comptent introduire, produire ou mettre en circulation de nouvelles catégories de marchandises;
 - c. contrôler régulièrement l’état sanitaire de leurs marchandises;
 - d. vérifier si les marchandises qu’elles ont acquises sont accompagnées d’un passeport phytosanitaire conforme aux prescriptions;
-- e.[^62] démontrer régulièrement au SPF qu’elles disposent des connaissances en matière de santé des végétaux visées à l’art. 77, al. 3, let. b et c.
+- e.[^73] démontrer régulièrement au SPF qu’elles disposent des connaissances en matière de santé des végétaux visées à l’art. 77, al. 3, let. b et c.
 
-<sup>4</sup> Elles doivent annoncer chaque année au SPF les parcelles et unités de production ainsi que les marchandises qui y sont produites visées à l’art. 60 dans le délai imparti par le SPF. Une annonce est également nécessaire si, au cours de l’année en question, l’entreprise ne produit pas de telles marchandises ou n’en met pas en circulation ou qu’elle ne délivre de passeport phytosanitaire pour aucune marchandise.[^63]
+<sup>4</sup> Elles doivent annoncer chaque année au SPF les parcelles et unités de production ainsi que les marchandises qui y sont produites visées à l’art. 60 dans le délai imparti par le SPF. Une annonce est également nécessaire si, au cours de l’année en question, l’entreprise ne produit pas de telles marchandises ou n’en met pas en circulation ou qu’elle ne délivre de passeport phytosanitaire pour aucune marchandise.[^74]
 
-<sup>5</sup> Le DEFR et le DETEC déterminent à quelle fréquence et sous quelle forme la preuve visée à l’al. 3, let. e, doit être apportée. Ils peuvent notamment prévoir que la preuve doit être apportée par la participation à un cours ou par la réussite d’un examen.[^64]
+<sup>5</sup> Le DEFR et le DETEC déterminent à quelle fréquence et sous quelle forme la preuve visée à l’al. 3, let. e, doit être apportée. Ils peuvent notamment prévoir que la preuve doit être apportée par la participation à un cours ou par la réussite d’un examen.[^75]
 
 ###### Art. 81 Obligation de tenir un registre
 
@@ -1126,11 +1150,11 @@ Elles ont en outre les obligations suivantes:
 
 <sup>2</sup>
 
-Elles doivent, aux fins de garantir la traçabilité des marchandises, consigner les informations suivantes concernant les unités commerciales reçues ou mises en circulation:[^65]
+Elles doivent, aux fins de garantir la traçabilité des marchandises, consigner les informations suivantes concernant les unités commerciales reçues ou mises en circulation:[^76]
 
 - a. les informations relatives à l’entreprise qui a fourni l’unité commerciale concernée, pour autant qu’elle n’ait pas produit elle-même toutes les marchandises de l’unité commerciale concernée;
 - b. les informations relatives à l’entreprise à laquelle l’unité commerciale concernée a été fournie;
-- c.[^66] les éléments selon l’annexe 7 figurant dans les passeports phytosanitaires qu’elles ont remplacés ou délivrés.
+- c.[^77] les éléments selon l’annexe 7 figurant dans les passeports phytosanitaires qu’elles ont remplacés ou délivrés.
 
 <sup>3</sup> Les registres doivent être conservés pendant trois ans au moins et être mis à la disposition du SPF si celui-ci en fait la demande.
 
@@ -1148,15 +1172,15 @@ Elles doivent, aux fins de garantir la traçabilité des marchandises, consigner
 
 <sup>1</sup>
 
-Les passeports phytosanitaires ne peuvent être délivrés que pour des marchandises:[^67]
+Les passeports phytosanitaires ne peuvent être délivrés que pour des marchandises:[^78]
 
 - a. qui sont exemptes d’organismes de quarantaine et d’organismes de quarantaine potentiels;
 - b. qui sont conformes aux dispositions de l’art. 29;
-- c.[^68] qui remplissent des conditions déterminées spécifiques aux marchandises, visées à l’art. 59*a*, s’il s’agit de marchandises qui ont été produites en Suisse ou dans l’UE;
+- c.[^79] qui remplissent des conditions déterminées spécifiques aux marchandises, visées à l’art. 59*a*, s’il s’agit de marchandises qui ont été produites en Suisse ou dans l’UE;
 - d. qui remplissent les conditions fixées en vertu de l’art. 33, al. 2, si elles ont été importées d’un pays tiers, et
-- e.[^69] qui ont, si nécessaire, été soumises aux mesures définies en vertu des art. 13, al. 1 et 5, 16, al. 3, 22, 23 et 36, al. 1.
+- e.[^80] qui ont, si nécessaire, été soumises aux mesures définies en vertu des art. 13, al. 1 et 5, 16, al. 3, 22, 23 et 36, al. 1.
 
-<sup>2</sup> …[^70]
+<sup>2</sup> …[^81]
 
 <sup>3</sup>
 
@@ -1186,7 +1210,7 @@ Les entreprises agréées doivent apposer les passeports phytosanitaires qu’el
 
 ###### Art. 86 Apposition du passeport phytosanitaire avec l’étiquette officielle pour la certification
 
-Les entreprises agréées doivent, pour les végétaux destinés à la plantation qui sont mis en circulation en tant que matériel certifié selon l’art. 10 de l’ordonnance du 7 décembre 1998 sur le matériel de multiplication[^71], joindre le passeport phytosanitaire, de manière à ce qu’il y figure distinctement, à l’étiquette officielle pour la certification selon l’art. 17 de l’ordonnance sur le matériel de multiplication.
+Les entreprises agréées doivent, pour les végétaux destinés à la plantation qui sont mis en circulation en tant que matériel certifié selon l’art. 10 de l’ordonnance du 7 décembre 1998 sur le matériel de multiplication[^82], joindre le passeport phytosanitaire, de manière à ce qu’il y figure distinctement, à l’étiquette officielle pour la certification selon l’art. 17 de l’ordonnance sur le matériel de multiplication.
 
 ###### Art. 87 Délivrance de passeports phytosanitaires en cas de division d’unités commerciales
 
@@ -1299,15 +1323,15 @@ Les entreprises agréées pour le traitement doivent en plus:
 
 ###### Art. 96 Indemnisation des dommages résultant de mesures prises par la Confédération
 
-<sup>1</sup> Sur demande, la Confédération indemnise de manière équitable les dommages qui sont causés à l’agriculture ou à l’horticulture productrice du fait des mesures que le SPF a prises en vertu des art. 10, 13, 16, 22, 23, 25 et 29, al. 5. Le DEFR fixe les critères pour le calcul de l’indemnisation.[^72]
+<sup>1</sup> Sur demande, la Confédération indemnise de manière équitable les dommages qui sont causés à l’agriculture ou à l’horticulture productrice du fait des mesures que le SPF a prises en vertu des art. 10, 13, 16, 22, 23, 25 et 29, al. 5. Le DEFR fixe les critères pour le calcul de l’indemnisation.[^83]
 
-<sup>2</sup> Aucune indemnisation n’est accordée si le requérant n’a pas respecté les dispositions de la présente ordonnance; les prescriptions de la loi du 14 mars 1958 sur la responsabilité[^73] sont réservées.
+<sup>2</sup> Aucune indemnisation n’est accordée si le requérant n’a pas respecté les dispositions de la présente ordonnance; les prescriptions de la loi du 14 mars 1958 sur la responsabilité[^84] sont réservées.
 
 <sup>3</sup> Les demandes d’indemnisation doivent être adressées à l’OFAG dès que le dommage a été constaté, mais au plus tard un an après que la mesure en cause a été exécutée; elles doivent être motivées.
 
 ###### Art. 97 Indemnités pour les cantons
 
-<sup>1</sup> La Confédération rembourse aux cantons, sur demande, 50 % des frais reconnus que ceux-ci ont engagé pour les mesures selon les art. 10, 11, 13 à 19, 22, let. c, 23, 25 et 29*b*.[^74]
+<sup>1</sup> La Confédération rembourse aux cantons, sur demande, 50 % des frais reconnus que ceux-ci ont engagé pour les mesures selon les art. 10, 11, 13 à 19, 22, let. c, 23, 25 et 29*b*.[^85]
 
 <sup>2</sup>
 
@@ -1325,7 +1349,7 @@ Elle rembourse 75 % des frais reconnus:
 
 ###### Art. 98
 
-Les aides financières pour les mesures de protection de la forêt sont régies par les art. 40 à 40*b* de l’ordonnance du 30 novembre 1992 sur les forêts[^75].
+Les aides financières pour les mesures de protection de la forêt sont régies par les art. 40 à 40*b* de l’ordonnance du 30 novembre 1992 sur les forêts[^86].
 
 # Chapitre 11 Compétences et exécution
 
@@ -1413,7 +1437,12 @@ Les offices compétents peuvent déléguer les tâches ci-après à l’OFDF, au
 
 - a. à l’OFDF, après accord préalable: les contrôles à l’importation visés aux art. 49 et 50;
 - b. aux services cantonaux compétents: l’établissement des certificats phytosanitaires visés aux art. 57 à 59;
-- c. aux organisations de contrôle indépendantes visées à l’art. 180 de la loi du 29 avril 1998 sur l’agriculture et aux art. 32 et 50*a* de la loi du 4 octobre 1991 sur les forêts: les contrôles des entreprises visés aux art. 78 et 91 et les contrôles spécifiques à l’importation.
+- c.[^87]
+  aux organisations de contrôle indépendantes visées à l’art. 180 de la loi du 29 avril 1998 sur l’agriculture et aux art. 32 et 50*a* de la loi du 4 octobre 1991 sur les forêts:
+  - 1. les contrôles relatifs au passeport phytosanitaire, notamment les contrôles concernant les autorisations exceptionnelles visées aux art. 42 et 62,
+  - 2. les contrôles à l’importation prévus à la section 4 du chapitre 6 (art. 43 à 54),
+  - 3. les contrôles dans le cadre de la procédure d’agrément visée à l’art. 77,
+  - 4. les contrôles des entreprises visés aux art. 78 et 91.
 
 <sup>2</sup> Les organisations de contrôle peuvent percevoir des émoluments couvrant leurs frais.
 
@@ -1421,7 +1450,7 @@ Les offices compétents peuvent déléguer les tâches ci-après à l’OFDF, au
 
 # Chapitre 12 Procédure d’opposition
 
-###### Art. 107[^76]
+###### Art. 107[^88]
 
 Les décisions prises en vertu de l’art. 10, al. 4, 13, al. 4, 51, 55, al. 4 et 5, ou 56, al. 2, peuvent faire l’objet d’une opposition auprès de l’office compétent dans un délai de dix jours. Cela vaut aussi pour les décisions prises en vertu de dispositions édictées par l’office compétent conformément à l’art. 23, let. e ou g.
 
@@ -1429,7 +1458,7 @@ Les décisions prises en vertu de l’art. 10, al. 4, 13, al. 4, 51, 55, al. 4 e
 
 ###### Art. 108 Abrogation d’un autre acte
 
-L’ordonnance du 27 octobre 2010 sur la protection des végétaux[^77] est abrogée.
+L’ordonnance du 27 octobre 2010 sur la protection des végétaux[^89] est abrogée.
 
 ###### Art. 109 Modification d’autres actes
 
@@ -1443,7 +1472,7 @@ La modification d’autres actes est réglée dans l’annexe 8.
 
 <sup>3</sup> Les marchandises qui ont été mises en circulation avec un passeport phytosanitaire avant le 1<sup>er</sup> janvier 2020 peuvent encore être mises en circulation avec celui-ci jusqu’au 31 décembre 2022.
 
-<sup>4</sup> Pour *Ambrosia artemisiifolia* L., les dispositions concernant les mauvaises herbes particulièrement dangereuses selon l’ancien droit restent valables jusqu’au 31 décembre 2027.[^78]
+<sup>4</sup> Pour *Ambrosia artemisiifolia* L., les dispositions concernant les mauvaises herbes particulièrement dangereuses selon l’ancien droit restent valables jusqu’au 31 décembre 2027.[^90]
 
 ###### Art. 111 Entrée en vigueur
 
@@ -1837,7 +1866,7 @@ Annexe 7
 - 1.1.1 la mention «Passeport phytosanitaire» dans le coin supérieur droit, dans une des langues officielles de la Suisse ou de l’UE et en langue anglaise, si ces langues sont différentes, séparées par une barre oblique;
 - 1.1.2 l’écusson de la Suisse ou le drapeau de l’UE dans le coin supérieur gauche, en couleurs ou en noir et blanc;
 - 1.1.3 la lettre «A», suivie du nom botanique de l’espèce ou du taxon concernés, dans le cas des végétaux et des produits végétaux, ou du nom de l’objet concerné, le cas échéant, et, éventuellement, du nom de la variété;
-- 1.1.4 la lettre «B», suivie de «CH» ou du code à deux lettres[^79] d’un État membre de l’UE, d’un tiret et du numéro d’agrément de l’entreprise concernée qui délivre le passeport phytosanitaire ou pour laquelle le passeport phytosanitaire est délivré par l’autorité compétente;
+- 1.1.4 la lettre «B», suivie de «CH» ou du code à deux lettres[^91] d’un État membre de l’UE, d’un tiret et du numéro d’agrément de l’entreprise concernée qui délivre le passeport phytosanitaire ou pour laquelle le passeport phytosanitaire est délivré par l’autorité compétente;
 - 1.1.5 la lettre «C», suivie du code de traçabilité des marchandises concernées;
 - 1.1.6 la lettre «D», le cas échéant suivie:
 - 1.1.6.1 du nom ou du code à deux lettres du pays tiers d’origine, ou
@@ -1860,7 +1889,7 @@ Annexe 7
 
 ## 3. Passeport phytosanitaire associé à une étiquette de certification
 
-- 3.1 Le passeport phytosanitaire pour l’importation depuis l’UE et pour la mise en circulation, formant une étiquette commune avec l’étiquette officielle de certification selon l’art. 17 de l’ordonnance du 7 décembre 1998 sur le matériel de multiplication[^80], doit être placé dans l’étiquette commune immédiatement au-dessus de l’étiquette officielle de certification, avoir la même largeur que celle-ci et contenir les éléments suivants:
+- 3.1 Le passeport phytosanitaire pour l’importation depuis l’UE et pour la mise en circulation, formant une étiquette commune avec l’étiquette officielle de certification selon l’art. 17 de l’ordonnance du 7 décembre 1998 sur le matériel de multiplication[^92], doit être placé dans l’étiquette commune immédiatement au-dessus de l’étiquette officielle de certification, avoir la même largeur que celle-ci et contenir les éléments suivants:
 - 3.1.1 la mention «Passeport phytosanitaire» dans le coin supérieur droit de l’étiquette commune, dans une des langues officielles de la Suisse ou de l’UE et en langue anglaise, si ces langues sont différentes, séparées par une barre oblique;
 - 3.1.2 l’écusson de la Suisse ou le drapeau de l’UE dans le coin supérieur gauche de l’étiquette commune, en couleurs ou en noir et blanc.
 - 3.2 Le ch. 1.2 s’applique par analogie.
@@ -1881,7 +1910,7 @@ Annexe 8
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^81]
+…[^93]
 
 [^1]: RS 910.1
 [^2]: RS 921.0
@@ -1890,77 +1919,89 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^5]: RS 946.51
 [^6]: RS 0.916.20
 [^7]: RS 0.916.026.81
-[^8]: Introduite par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^10]: RS 631.0
-[^11]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^8]: Introduite par le ch. I de l’O du 3 nov. 2021 (RO 2021 687). Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 721).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 721).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
+[^11]: RS 631.0
 [^12]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^13]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 756).
-[^15]: RS 814.912
-[^16]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^17]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 756).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 756).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 701).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^27]: La NIMP 15, intitulée «Réglementation des matériaux d’emballage en bois utilisés dans le commerce international», peut être consultée gratuitement sous: www.ippc.int > Core Activities > Standards & Implementation > Standard Setting > Adopted Standards (ISPMs).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^31]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^32]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^33]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^34]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^35]: Introduite par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^14]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 756).
+[^16]: RS 814.912
+[^17]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^18]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 756).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 756).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 721).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 721).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 721).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 721).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 721).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 721).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 721).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 721).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
+[^35]: La NIMP 15, intitulée «Réglementation des matériaux d’emballage en bois utilisés dans le commerce international», peut être consultée gratuitement sous: www.ippc.int > Core Activities > Standards & Implementation > Standard Setting > Adopted Standards (ISPMs).
 [^36]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
 [^38]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
 [^39]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^40]: RS 631.0
-[^41]: Règlement (UE) 2017/625 du Parlement européen et du Conseil du 15 mars 2017 concernant les contrôles officiels et les autres activités officielles servant à assurer le respect de la législation alimentaire et de la législation relative aux aliments pour animaux ainsi que des règles relatives à la santé et au bien-être des animaux, à la santé des végétaux et aux produits phytopharmaceutiques, version du JO L 95 du 7.4.2017, p. 1.
-[^42]: Règlement d’exécution (UE) 2019/1715 de la Commission du 30 septembre 2019 établissant les règles de fonctionnement du système de gestion de l’information sur les contrôles officiels et de ses composantes («règlement IMSOC»), JO L 261 du 14.10.2019, p. 37; modifié en dernier lieu par le règlement d’exécution (UE) 2021/547, JO L 109 du 30.3.2021, p. 60.
-[^43]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 701).
-[^44]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^40]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^41]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
+[^42]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 721).
+[^44]: Introduite par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
 [^45]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^46]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 756).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^50]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^53]: RS 916.151
-[^54]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 756).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^56]: Introduite par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 721).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^48]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^49]: RS 631.0
+[^50]: Règlement (UE) 2017/625 du Parlement européen et du Conseil du 15 mars 2017 concernant les contrôles officiels et les autres activités officielles servant à assurer le respect de la législation alimentaire et de la législation relative aux aliments pour animaux ainsi que des règles relatives à la santé et au bien-être des animaux, à la santé des végétaux et aux produits phytopharmaceutiques, version du JO L 95 du 7.4.2017, p. 1.
+[^51]: Règlement d’exécution (UE) 2019/1715 de la Commission du 30 septembre 2019 établissant les règles de fonctionnement du système de gestion de l’information sur les contrôles officiels et de ses composantes («règlement IMSOC»), JO L 261 du 14.10.2019, p. 37; modifié en dernier lieu par le règlement d’exécution (UE) 2021/547, JO L 109 du 30.3.2021, p. 60.
+[^52]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 701).
+[^53]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^54]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^55]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 756).
 [^57]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^59]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^60]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^61]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^62]: Introduite par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^63]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 756).
-[^64]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 721).
+[^59]: Règlement (UE) 2016/2031 du Parlement européen et du Conseil du 26 octobre 2016 relatif aux mesures de protection contre les organismes nuisibles aux végétaux, modifiant les règlements du Parlement européen et du Conseil (UE) no 228/2013, (UE) no 652/2014 et (UE) no 1143/2014 et abrogeant les directives du Conseil 69/464/CEE, 74/647/CEE, 93/85/CEE, 98/57/CE, 2000/29/CE, 2006/91/CE et 2007/33/CE, JO L 317 du 23.11.2016, p. 4; modifié en dernier lieu par le règlement (UE) no 2024/3115, JO L, 2024/3115, 16.12.2024.
+[^60]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 721).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
+[^64]: RS 916.151
+[^65]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 756).
 [^66]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
-[^68]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
+[^67]: Introduite par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
 [^69]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^70]: Abrogé par le ch. I de l’O du 19 juin 2020, avec effet au 1er août 2020 (RO 2020 3063).
-[^71]: RS 916.151
-[^72]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^73]: RS 170.32
-[^74]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
-[^75]: RS 921.01
-[^76]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 756).
-[^77]: [RO 2010 6167, 2011 3331 annexe 3 ch. 17, 2012 6385, 2014 4009, 2015 4567, 2016 2445 annexe 3 ch. 13 3215 annexe ch. II 4, 2017 6141, 2018 2041]
-[^78]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 701).
-[^79]: ISO 3166-1:2006. Codes pour la représentation des noms de pays et de leurs subdivisions – Partie 1: Codes de pays. Organisation internationale de normalisation, Genève.
-[^80]: RS 916.151
-[^81]: Les mod. peuvent être consultées au RO 2018 4209.
+[^70]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
+[^71]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
+[^72]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
+[^73]: Introduite par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
+[^74]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 756).
+[^75]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
+[^76]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^77]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 3063).
+[^79]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
+[^80]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
+[^81]: Abrogé par le ch. I de l’O du 19 juin 2020, avec effet au 1er août 2020 (RO 2020 3063).
+[^82]: RS 916.151
+[^83]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
+[^84]: RS 170.32
+[^85]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 687).
+[^86]: RS 921.01
+[^87]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 721).
+[^88]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 756).
+[^89]: [RO 2010 6167, 2011 3331 annexe 3 ch. 17, 2012 6385, 2014 4009, 2015 4567, 2016 2445 annexe 3 ch. 13 3215 annexe ch. II 4, 2017 6141, 2018 2041]
+[^90]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 701).
+[^91]: ISO 3166-1:2006. Codes pour la représentation des noms de pays et de leurs subdivisions – Partie 1: Codes de pays. Organisation internationale de normalisation, Genève.
+[^92]: RS 916.151
+[^93]: Les mod. peuvent être consultées au RO 2018 4209.
