@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/785"
 title: "Verordnung vom 31. Oktober 2012 über die Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen (RSD)"
 short: "RSD"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2012-785-20250101-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2012-785-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über die Beförderung gefährlicher Güter <br>mit Eisenbahnen u
 
 (RSD)
 
-vom 31. Oktober 2012 (Stand am 1. Januar 2025)
+vom 31. Oktober 2012 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 5 Absatz 1, 20 Absatz 3 und 24 Absatz 1 des Gütertransportgesetzes vom 25. September 2015[^1] <br>sowie auf Artikel 48*a* Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2],[^3]
+gestützt auf die Artikel 7 Absatz 1, 26 Absatz 3 und 31 Absatz 1 des Gütertransportgesetzes vom 21. März 2025[^1] <br>sowie auf Artikel 48*a* Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2],[^3]
 
 verordnet:
 
@@ -185,7 +185,7 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 
 [^1]: SR 742.41
 [^2]: SR 172.010
-[^3]: Fassung gemäss Anhang Ziff. II 6 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
+[^3]: Fassung gemäss Anhang Ziff. II 5 der Gütertransportverordnung vom 19. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 776).
 [^4]: SR 741.622
 [^5]: SR 0.742.403.1
 [^6]: SR 0.742.403.12
