@@ -3,180 +3,115 @@ jurisdiction: "NE"
 number: "727.0"
 title: "Loi sur l'utilisation du domaine public"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/226167/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/727.0.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10718"
-format: "pdf"
+format: "portal-html"
 ---
 
-727.0
-25
-mars
-1996
+25 mars 1996
 
-Loi
-sur l'utilisation du domaine public (LUDP)1)
+Loi<br>sur l'utilisation du domaine public (LUDP)[^1][^2]
 
-Etat au
-1er janvier 2023
+Etat au<br>1<sup>er</sup> janvier 2026
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-sur la proposition du Conseil d'Etat, du 24 août 1994, et d'une commission
-spéciale,
+
+sur la proposition du Conseil d'Etat, du 24 août 1994, et d'une commission spéciale,
+
 décrète:
 
-But
+###### Article premier[^3] But
 
-Article premier2) 1La présente loi a pour but de réglementer l'utilisation du
-domaine public cantonal et communal, en vue d'y créer des constructions, des
-ouvrages ou des installations temporaires ou permanents.
-2
+<sup>1</sup> La présente loi a pour but de réglementer l'utilisation du domaine public cantonal et communal, en vue d'y créer des constructions, des ouvrages ou des installations temporaires ou permanents.
 
-Est réservée la législation concernant l'utilisation du sous-sol, les concessions
-sur l’usage de l’eau, les concessions sur les grèves des lacs et cours d'eau
-faisant partie du domaine de l'Etat, celle concernant le camping et le caravaning
-sur le domaine public de l'Etat, ainsi que celle relative au stationnement des
-communautés nomades.
-Principe
+<sup>2</sup> Est réservée la législation concernant l'utilisation du sous-sol, les concessions sur l’usage de l’eau, les concessions sur les grèves des lacs et cours d'eau faisant partie du domaine de l'Etat, celle concernant le camping et le caravaning sur le domaine public de l'Etat, ainsi que celle relative au stationnement des communautés nomades.
 
-Art. 23) 1L'utilisation privative (usage particulier) du domaine public est soumise
-à une concession.
-2
+###### Art. 2[^4] Principe
 
-Son utilisation temporaire (usage accru) est soumise à une autorisation.
+<sup>1</sup> L'utilisation privative (usage particulier) du domaine public est soumise à une concession.
 
-L’Etat n’octroie ni concession ni autorisation pour des manifestations, marchés,
-installations saisonnières ou terrasses d’établissements publics autorisant ou
-tolérant l’utilisation de vaisselle plastique à usage unique.
-3
+<sup>2</sup> Son utilisation temporaire (usage accru) est soumise à une autorisation.
 
-Art. 2a4) L’interdiction de la vaisselle plastique à usage unique au sens de
-l’article 2, alinéa 3 de la loi sur l’utilisation du domaine public est régie par le
-règlement sur les plastiques à usage unique, du 17 août 20225).
-Cadastration et
-immatriculation
+<sup>3</sup> L’Etat n’octroie ni concession ni autorisation pour des manifestations, marchés, installations saisonnières ou terrasses d’établissements publics autorisant ou tolérant l’utilisation de vaisselle plastique à usage unique.
 
-Art. 3
+###### Art. 2a[^5]
 
-1
+L’interdiction de la vaisselle plastique à usage unique au sens de l’article 2, alinéa 3 de la loi sur l’utilisation du domaine public est régie par le règlement sur les plastiques à usage unique, du 17 août 2022[^6].
 
-En principe, le domaine public n'est pas cadastré.
+###### Art. 3 Cadastration et immatriculation
 
-2
+<sup>1</sup> En principe, le domaine public n'est pas cadastré.
 
-Toutefois, s'il est opportun ou nécessaire d'inscrire un droit réel restreint au
-registre foncier, en particulier dans le cas d'une construction dûment autorisée,
-le domaine public doit être cadastré et immatriculé comme tel (art. 944 CCS).
-3
+<sup>2</sup> Toutefois, s'il est opportun ou nécessaire d'inscrire un droit réel restreint au registre foncier, en particulier dans le cas d'une construction dûment autorisée, le domaine public doit être cadastré et immatriculé comme tel (art. 944 CCS).
 
-La compétence appartient au Conseil d'Etat pour le domaine public cantonal,
-au Conseil communal pour le domaine public communal.
-Concession
-a) principe
-1)
+<sup>3</sup> La compétence appartient au Conseil d'Etat pour le domaine public cantonal, au Conseil communal pour le domaine public communal.
 
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-FO 1996 No 26
-2) Teneur selon L du 20 février 2018 (RSN 727.2; FO 2018 N° 10) avec effet au 1er avril 2018, L
-du 26 janvier 2021 (RSN 931.1; FO 2021 N° 7) et L du 29 juin 2021 (FO 2021 N° 27) avec
-effet au 1er janvier 2023
-3) Teneur selon L du 29 juin 2021 (FO 2021 N° 27) avec effet au 1 er janvier 2023
-4) Introduit par R du 17 août 2022 (RSN 727.02;FO 2022 N° 33) avec effet au 1 er janvier 2023
-5) RSN 727.02
+###### Art. 4 Concession – a) principe
 
-1
+L'utilisation privative du domaine public, en particulier par la réalisation de constructions ou d'installations, doit faire l'objet d'une concession.
 
-727.0
-Art. 4 L'utilisation privative du domaine public, en particulier par la réalisation
-de constructions ou d'installations, doit faire l'objet d'une concession.
-b) compétence
+###### Art. 5 b) compétence
 
-Art. 5 La concession sur le domaine public cantonal est délivrée par le
-département désigné par le Conseil d'Etat, sur le domaine public communal, par
-le Conseil communal.
+La concession sur le domaine public cantonal est délivrée par le département désigné par le Conseil d'Etat, sur le domaine public communal, par le Conseil communal.
 
-c) convention
+###### Art. 6 c) convention
 
-Art. 6 La concession fait l'objet d'une convention qui en fixe le prix, la durée,
-ainsi que les droits et les obligations respectifs des parties.
+La concession fait l'objet d'une convention qui en fixe le prix, la durée, ainsi que les droits et les obligations respectifs des parties.
 
-d) contentieux
+###### Art. 7[^7] d) contentieux
 
-Art. 76) Les litiges entre concessionnaire et concédant relatifs aux droits et
-obligations découlant de la concession sont soumis, par voie d'action, au
-Tribunal cantonal, conformément à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19797).
+Les litiges entre concessionnaire et concédant relatifs aux droits et obligations découlant de la concession sont soumis, par voie d'action, au Tribunal cantonal, conformément à la loi sur la procédure administrative (LPA), du 18 mars 2025[^8].
 
-Autorisation
-a) principe
+###### Art. 8 Autorisation – a) principe
 
-Art. 8 L'utilisation temporaire du domaine public, notamment par le dépôt de
-matériaux, la pose d'échafaudages, l'aménagement de bancs de marché ou de
-vitrines d'exposition, doit faire l'objet d'une autorisation.
+L'utilisation temporaire du domaine public, notamment par le dépôt de matériaux, la pose d'échafaudages, l'aménagement de bancs de marché ou de vitrines d'exposition, doit faire l'objet d'une autorisation.
 
-b) compétence
+###### Art. 9[^9] b) compétence
 
-Art. 98) 1L'autorisation est délivrée par le département désigné par le Conseil
-d'Etat, pour le domaine public cantonal, par le Conseil communal, pour le
-domaine public communal.
-2
+<sup>1</sup> L'autorisation est délivrée par le département désigné par le Conseil d'Etat, pour le domaine public cantonal, par le Conseil communal, pour le domaine public communal.
 
-Les décisions du Conseil communal sont susceptibles d'un recours auprès du
-département, celles du département au Tribunal cantonal, conformément à la
-LPJA.
-c) émoluments
+<sup>2</sup> Les décisions du Conseil communal sont susceptibles d'un recours auprès du département, celles du département au Tribunal cantonal, conformément à la LPA.
 
-Art. 10 L'autorité peut percevoir un émolument d'utilisation du domaine public.
+###### Art. 10 c) émoluments
 
-Exclusion de la
-prescription
-acquisitive
+L'autorité peut percevoir un émolument d'utilisation du domaine public.
 
-Art. 11 Aucun droit ne peut être acquis par prescription sur le domaine public.
+###### Art. 11 Exclusion de la prescription acquisitive
 
-Contravention
+Aucun droit ne peut être acquis par prescription sur le domaine public.
 
-Art. 11a9) 1Toute personne au bénéfice d’une concession ou autorisation
-d’usage du domaine public qui y utilise de la vaisselle plastique à usage unique
-sera punie de l'amende d'un montant maximum de 40.000 francs.
-2
+###### Art. 11a[^10] Contravention
 
-La tentative et la complicité sont punissables.
+<sup>1</sup> Toute personne au bénéfice d’une concession ou autorisation d’usage du domaine public qui y utilise de la vaisselle plastique à usage unique sera punie de l'amende d'un montant maximum de 40.000 francs.
 
-Disposition
-transitoire
+<sup>2</sup> La tentative et la complicité sont punissables.
 
-Art. 12 Les demandes d'autorisation ou de concession d'utilisation du domaine
-public pendantes au moment de l'entrée en vigueur de la présente loi seront
-traitées selon le nouveau droit.
+###### Art. 12 Disposition transitoire
 
-Référendum
+Les demandes d'autorisation ou de concession d'utilisation du domaine public pendantes au moment de l'entrée en vigueur de la présente loi seront traitées selon le nouveau droit.
 
-Art. 13 La présente loi est soumise au référendum facultatif.
+###### Art. 13 Référendum
 
-Promulgation
+La présente loi est soumise au référendum facultatif.
 
-Art. 14 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution
-de la présente loi.
+###### Art. 14 Promulgation
 
-6)
-7)
-8)
-9)
+<sup>1</sup> Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la présente loi.
 
-2
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-RSN 152.130
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
-Introduit par L du 29 juin 2021 (FO 2021 N° 27) avec effet au 1 er janvier 2023
-
-152.510
-2
-
-Il fixe la date de son entrée en vigueur.
+<sup>2</sup> Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 16 octobre 1996.
-L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
 
-3
+L'entrée en vigueur est fixée avec effet au 1<sup>er</sup> janvier 1997.
+
+[^1]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1<sup>er</sup> janvier 2011
+[^2]: FO 1996 No 26
+[^3]: Teneur selon L du 20 février 2018 (RSN 727.2; FO 2018 N° 10) avec effet au 1<sup>er</sup> avril 2018, L du 26 janvier 2021 (RSN 931.1; FO 2021 N° 7) et L du 29 juin 2021 (FO 2021 N° 27) avec effet au 1<sup>er</sup> janvier 2023
+[^4]: Teneur selon L du 29 juin 2021 (FO 2021 N° 27) avec effet au 1<sup>er</sup> janvier 2023
+[^5]: Introduit par R du 17 août 2022 (RSN 727.02;FO 2022 N° 33) avec effet au 1<sup>er</sup> janvier 2023
+[^6]: RSN 727.02
+[^7]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1<sup>er</sup> janvier 2011
+[^8]: RSN 152.130
+[^9]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1<sup>er</sup> janvier 2011
+[^10]: Introduit par L du 29 juin 2021 (FO 2021 N° 27) avec effet au 1<sup>er</sup> janvier 2023
