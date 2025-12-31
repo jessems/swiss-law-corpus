@@ -4,8 +4,8 @@ sr: "412.101.222.08"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/463"
 title: "Verordnung des SBFI vom 22. Juli 2014 über die berufliche Grundbildung Malerpraktikerin/Malerpraktiker mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/463/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2014-463-20240401-de-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/463/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2014-463-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Malerpraktikerin/Malerpraktiker <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 22. Juli 2014 (Stand am 1. April 2024)
+vom 22. Juli 2014 (Stand am 1. Januar 2026)
 
 | 53003 | Malerpraktikerin EBA/Malerpraktiker EBA Aide-peintre AFP Aiuto pittrice CFP/Aiuto pittore CFP |
 |---|---|
@@ -106,7 +106,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Geringfügige Abweichungen der vorgegebenen Anzahl der Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 <sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
@@ -242,7 +242,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 2. | Vorbehandeln und Beschichten von Untergründen/ Sicherstellen der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes | schriftlich | 40 % |
 | 3. | Fachgespräch (handlungskompetenzbereichsüber-greifend) | mündlich/30 Min. | 40 % |
 
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -371,4 +371,6 @@ Trägerin für die überbetrieblichen Kurse sind:
 [^6]: Fassung gemäss Ziff. II 155 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: SR 412.101.241
-[^9]: SR 412.101.241
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
