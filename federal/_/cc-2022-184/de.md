@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/184"
 title: "Verordnung des EDI vom 15. März 2022 über die Prämienregionen"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/184/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2022-184-20250101-de-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/184/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2022-184-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des EDI <br>über die Prämienregionen
 
-vom 15. März 2022 (Stand am 1. Januar 2025)
+vom 15. März 2022 (Stand am 1. Januar 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -151,7 +151,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Gemeindenummer (BFS-Nr.)<sup>1</sup> | Gemeinde | Prämienregion |
 |---|---|---|
 | 2321 | Attalens | 2 |
-| 2061 | Auboranges | 2 |
 | 2173 | Autigny | 1 |
 | 2174 | Avry | 1 |
 | 2162 | Bas-Intyamon | 2 |
@@ -165,7 +164,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 2124 | Broc | 2 |
 | 2292 | Brünisried | 2 |
 | 2125 | Bulle | 2 |
-| 2066 | Chapelle (Glâne) | 2 |
 | 2325 | Châtel-Saint-Denis | 2 |
 | 2128 | Châtel-<br>sur-Montsalvens | 2 |
 | 2008 | Châtillon (FR) | 2 |
@@ -183,7 +181,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 2051 | Delley-Portalban | 2 |
 | 2293 | Düdingen | 2 |
 | 2131 | Écharlens | 2 |
-| 2072 | Écublens (FR) | 2 |
 | 2054 | Estavayer | 2 |
 | 2194 | Ferpicloz | 1 |
 | 2016 | Fétigny | 2 |
@@ -198,7 +195,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 2198 | Granges-Paccot | 1 |
 | 2079 | Grangettes | 2 |
 | 2261 | Greng | 2 |
-| 2200 | Grolley | 1 |
+| 2239 | Grolley-Ponthaux | 1 |
 | 2135 | Gruyères | 2 |
 | 2262 | Gurmels | 2 |
 | 2233 | Hauterive (FR) | 1 |
@@ -227,7 +224,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 2087 | Mézières (FR) | 2 |
 | 2272 | Misery-Courtion | 2 |
 | 2029 | Montagny (FR) | 2 |
-| 2089 | Montet (Glâne) | 2 |
 | 2284 | Mont-Vully | 2 |
 | 2143 | Morlon | 2 |
 | 2274 | Muntelier | 2 |
@@ -238,7 +234,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 2299 | Plaffeien | 2 |
 | 2300 | Plasselb | 2 |
 | 2122 | Pont-en-Ogoz | 2 |
-| 2217 | Ponthaux | 1 |
 | 2147 | Pont-la-Ville | 2 |
 | 2038 | Prévondavaux | 2 |
 | 2237 | Prez | 1 |
@@ -326,18 +321,15 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 5001 | Arbedo-Castione | 1 |
 | 5144 | Arogno | 1 |
 | 5091 | Ascona | 1 |
-| 5146 | Astano | 1 |
 | 5324 | Avegno Gordevio | 2 |
 | 5242 | Balerna | 1 |
 | 5148 | Bedano | 1 |
-| 5149 | Bedigliora | 1 |
 | 5063 | Bedretto | 2 |
 | 5002 | Bellinzona | 1 |
 | 5281 | Biasca | 2 |
 | 5151 | Bioggio | 1 |
 | 5154 | Bissone | 1 |
 | 5049 | Blenio | 2 |
-| 5064 | Bodio | 2 |
 | 5304 | Bosco/Gurin | 2 |
 | 5269 | Breggia | 1 |
 | 5096 | Brione sopra Minusio | 2 |
@@ -360,7 +352,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 5176 | Comano | 1 |
 | 5138 | Cugnasco-Gerra | 2 |
 | 5180 | Cureglia | 1 |
-| 5181 | Curio | 1 |
 | 5071 | Dalpe | 2 |
 | 5072 | Faido | 2 |
 | 5398 | Gambarogno | 1 |
@@ -372,6 +363,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 5189 | Lamone | 1 |
 | 5112 | Lavertezzo | 2 |
 | 5323 | Lavizzara | 2 |
+| 5395 | Lema | 1 |
 | 5315 | Linescio | 2 |
 | 5113 | Locarno | 1 |
 | 5115 | Losone | 1 |
@@ -385,7 +377,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 5254 | Mendrisio | 1 |
 | 5117 | Mergoscia | 2 |
 | 5199 | Mezzovico-Vira | 1 |
-| 5200 | Miglieglia | 1 |
 | 5118 | Minusio | 1 |
 | 5238 | Monteceneri | 1 |
 | 5257 | Morbio Inferiore | 1 |
@@ -393,7 +384,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 5120 | Muralto | 1 |
 | 5205 | Muzzano | 1 |
 | 5206 | Neggio | 1 |
-| 5207 | Novaggio | 1 |
 | 5260 | Novazzano | 1 |
 | 5136 | Onsernone | 2 |
 | 5208 | Origlio | 1 |
@@ -403,7 +393,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 5077 | Pollegio | 2 |
 | 5212 | Ponte Capriasca | 1 |
 | 5214 | Porza | 1 |
-| 5078 | Prato (Leventina) | 2 |
 | 5216 | Pura | 1 |
 | 5079 | Quinto | 2 |
 | 5263 | Riva San Vitale | 1 |
@@ -905,7 +894,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 791 | Boltigen | 3 |
 | 572 | Bönigen | 3 |
 | 605 | Bowil | 2 |
-| 353 | Bremgarten <br>bei Bern | 1 |
+| 353 | Bremgarten bei Bern | 1 |
 | 606 | Brenzikofen | 2 |
 | 573 | Brienz (BE) | 3 |
 | 574 | Brienzwiler | 3 |
@@ -928,7 +917,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 691 | Crémines | 2 |
 | 575 | Därligen | 3 |
 | 761 | Därstetten | 3 |
-| 535 | Deisswil bei <br>Münchenbuchsee | 2 |
+| 535 | Deisswil bei Münchenbuchsee | 2 |
 | 762 | Diemtigen | 3 |
 | 385 | Diessbach <br>bei Büren | 2 |
 | 386 | Dotzigen | 2 |
@@ -938,7 +927,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 953 | Eriswil | 3 |
 | 924 | Eriz | 2 |
 | 492 | Erlach | 2 |
-| 763 | Erlenbach <br>im Simmental | 3 |
+| 763 | Erlenbach im Simmental | 3 |
 | 405 | Ersigen | 2 |
 | 692 | Eschert | 2 |
 | 372 | Évilard | 1 |
@@ -983,7 +972,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 929 | Hilterfingen | 2 |
 | 409 | Hindelbank | 2 |
 | 410 | Höchstetten | 2 |
-| 580 | Hofstetten <br>bei Brienz | 3 |
+| 580 | Hofstetten bei Brienz | 3 |
 | 931 | Homberg | 2 |
 | 932 | Horrenbach-Buchen | 2 |
 | 954 | Huttwil | 3 |
@@ -1019,7 +1008,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 723 | La Neuveville | 2 |
 | 613 | Landiswil | 2 |
 | 329 | Langenthal | 3 |
-| 902 | Langnau <br>im Emmental | 3 |
+| 902 | Langnau im Emmental | 3 |
 | 842 | Lauenen | 3 |
 | 667 | Laupen | 2 |
 | 903 | Lauperswil | 3 |
@@ -1050,7 +1039,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 437 | Mont-Tramelan | 2 |
 | 544 | Moosseedorf | 2 |
 | 742 | Mörigen | 2 |
-| 700 | Moutier | 2 |
 | 668 | Mühleberg | 2 |
 | 546 | Münchenbuchsee | 2 |
 | 669 | Münchenwiler | 2 |
@@ -1304,7 +1292,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 3734 | Trin | 2 |
 | 3987 | Trun | 3 |
 | 3669 | Tschappina | 3 |
-| 3932 | Tschiertschen-<br>Praden | 1 |
 | 3986 | Tujetsch | 3 |
 | 3946 | Untervaz | 2 |
 | 3670 | Urmein | 3 |
@@ -1359,7 +1346,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | 1030 | Hitzkirch | 3 |
 | 1031 | Hochdorf | 3 |
 | 1032 | Hohenrain | 3 |
-| 1057 | Honau | 3 |
 | 1058 | Horw | 1 |
 | 1033 | Inwil | 3 |
 | 1089 | Knutwil | 3 |
