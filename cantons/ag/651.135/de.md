@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.135"
 title: "Verordnung über die Anpassung des Steuergesetzes an die Teuerung"
 lang: "de"
-version: "2025-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.135/versions/3699/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.135/versions/3895/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34848"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Anpassung des Steuergesetzes an die Teuerung
 
 (Progressionsverordnung 2025)
 
-Vom 06.11.2024 (Stand 01.01.2025)
+Vom 06.11.2024 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -43,28 +43,15 @@ beschliesst:
 - n) 10,5 % für die weiteren Fr. 176'300.–
 - o) 11 % für Einkommensteile über Fr. 352'700.–
 
-###### § 2
-
-<sup>1</sup> Die in Franken festgesetzten Beträge gemäss § 55 Abs. 1 StG werden wie folgt an die Teuerung angepasst:
-
-- a) 1,1 ‰ für die ersten Fr. 107'000.–
-- b) 1,3 ‰ für die weiteren Fr. 107'000.–
-- c) 1,4 ‰ für die weiteren Fr. 107'000.–
-- d) 1,5 ‰ für die weiteren Fr. 107'000.–
-- e) 1,6 ‰ für die weiteren Fr. 106'000.–
-- f) 1,7 ‰ für die weiteren Fr. 107'000.–
-- g) 1,8 ‰ für die weiteren Fr. 214'000.–
-- h) 1,9 ‰ für die weiteren Fr. 214'000.–
-- i) 2,0 ‰ für die weiteren Fr. 214'000.–
-- j) 2,1 ‰ für Vermögensteile über Fr. 1'283'000.–
+###### § 2 \* …
 
 ###### § 3
 
-<sup>1</sup> Die in Franken festgesetzten Beträge gemäss § 42 Abs. 1 lit. a–d StG werden wie folgt an die Teuerung angepasst:
+<sup>1</sup> Die in Franken festgesetzten Beträge gemäss § 42 Abs. 1 lit. b–d StG werden wie folgt an die Teuerung angepasst: \*
 
-- a) Kinderabzug bis zum vollendeten 14. Altersjahr
-- b) Kinderabzug bis zum vollendeten 18. Altersjahr
-- c) Kinderabzug für jedes volljährige Kind in Ausbildung, für dessen Unterhalt die Steuerpflichtigen zur Hauptsache aufkommen
+- a) \* …
+- b) \* …
+- c) \* …
 - d) Unterstützungsabzug
 - e) Invalidenabzug maximal
 - f) Betreuungsabzug
@@ -92,11 +79,21 @@ Filippi
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 06.11.2024 | 01.01.2025 | Erlass | Erstfassung | 2024/10-16 |
+| 15.10.2025 | 01.01.2026 | § 2 | aufgehoben | 2025/08-11 |
+| 15.10.2025 | 01.01.2026 | § 3 Abs. 1 | geändert | 2025/08-11 |
+| 15.10.2025 | 01.01.2026 | § 3 Abs. 1, lit. a) | aufgehoben | 2025/08-11 |
+| 15.10.2025 | 01.01.2026 | § 3 Abs. 1, lit. b) | aufgehoben | 2025/08-11 |
+| 15.10.2025 | 01.01.2026 | § 3 Abs. 1, lit. c) | aufgehoben | 2025/08-11 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.11.2024 | 01.01.2025 | Erstfassung | 2024/10-16 |
+| § 2 | 15.10.2025 | 01.01.2026 | aufgehoben | 2025/08-11 |
+| § 3 Abs. 1 | 15.10.2025 | 01.01.2026 | geändert | 2025/08-11 |
+| § 3 Abs. 1, lit. a) | 15.10.2025 | 01.01.2026 | aufgehoben | 2025/08-11 |
+| § 3 Abs. 1, lit. b) | 15.10.2025 | 01.01.2026 | aufgehoben | 2025/08-11 |
+| § 3 Abs. 1, lit. c) | 15.10.2025 | 01.01.2026 | aufgehoben | 2025/08-11 |
 
 [^1]: SAR 651.100
