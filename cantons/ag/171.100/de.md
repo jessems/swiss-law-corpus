@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "171.100"
 title: "Gesetz über die Einwohnergemeinden"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/245457/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256932/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/816"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Einwohnergemeinden * (Gemeindegesetz, GG)
-Vom 19. Dezember 1978 (Stand 1. Juli 2024)
+Vom 19. Dezember 1978 (Stand 1. Januar 2026)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 78 Abs. 1 der Kantonsverfassung, *
@@ -248,17 +248,16 @@ e)
 die Zuständigkeit bei Erwerb, Veräusserung und Tausch von Grundstücken;
 f)
 weitere Zuständigkeiten der Gemeindeorgane.
+2
+Die Gemeindeordnung kann weiter namentlich bestimmen:
+a)
+die Einsetzung einer Geschäftsprüfungskommission und die Zahl ihrer Mitglieder;
+b) * …
+c) * …
 
 6
 
 171.100
-2 Die Gemeindeordnung kann weiter namentlich bestimmen:
-
-a)
-
-die Einsetzung einer Geschäftsprüfungskommission und die Zahl ihrer Mitglieder;
-b) * …
-c) * …
 d)
 Wahlkreise für von der Gemeinde zu treffende Wahlen;
 e) * die Erhöhung oder Herabsetzung der Zahl der Unterschriften bei Referendumsund Initiativbegehren;
@@ -300,6 +299,7 @@ der Erlass und die Änderung des Dienst- und Besoldungsreglementes für das
 Gemeindepersonal;
 m) die Beschlussfassung über die Verteilung des Vermögens und von Schulden bei
 Neuzuteilung von Gemeindegebieten und bei Bildung neuer Gemeinden;
+
 7
 
 171.100
@@ -307,7 +307,8 @@ n)
 
 die Beschlussfassung über den Beitritt zu einem Gemeindeverband, einen allfälligen Austritt sowie über die Auflösung eines Verbandes;
 o)
-die Beschlussfassung über Änderung oder Neubildung von Gemeindenamen, wappen und -siegeln;
+die Beschlussfassung über Änderung oder Neubildung von Gemeindenamen,
+-wappen und -siegeln;
 p)
 die Beschlussfassung über die dem obligatorischen Referendum unterliegenden
 Gegenstände;
@@ -532,8 +533,10 @@ a) Grundsätze
 1 Für die Verhandlungsfähigkeit des Gemeinderates bedarf es der absoluten Mehrheit
 des Rates.
 2 Für die Gültigkeit eines Beschlusses ist die Mehrheit der Stimmen der anwesenden
-Mitglieder erforderlich.
+Mitglieder erforderlich. Als anwesend gilt, wer an den Sitzungen vor Ort oder virtuell
+gemäss Absatz 4 teilnimmt. *
 3 Die Sitzungen des Gemeinderates sind nicht öffentlich.
+4 Der Gemeinderat kann in einem Reglement vorsehen, dass seine Sitzungen ausnahmsweise virtuell oder hybrid durchgeführt werden können. *
 § 43
 b) Vorsitz
 1 Der Gemeindeammann leitet die Sitzungen und gibt bei Wahlen und Abstimmungen
@@ -548,12 +551,6 @@ den Stichentscheid.
 IV. Der Gemeindeammann
 1. Aufgaben
 1 Der Gemeindeammann steht der Gemeinde vor. *
-2 Der Gemeindeammann *
-a) * sorgt für den Vollzug der von den Gemeindeorganen gefassten Beschlüsse,
-b) * erledigt die von den Aufsichtsbehörden erteilten Aufträge,
-c) * …
-d) * erlässt in dringlichen Fällen die erforderlichen Anordnungen und erstattet darüber dem Gemeinderat an der nächsten Sitzung Bericht.
-3…*
 
 6)
 
@@ -562,6 +559,19 @@ SAR 271.200
 13
 
 171.100
+2 Der Gemeindeammann *
+
+a) *
+b) *
+c) *
+d) *
+
+sorgt für den Vollzug der von den Gemeindeorganen gefassten Beschlüsse,
+erledigt die von den Aufsichtsbehörden erteilten Aufträge,
+…
+erlässt in dringlichen Fällen die erforderlichen Anordnungen und erstattet darüber dem Gemeinderat an der nächsten Sitzung Bericht.
+
+3…*
 4…*
 5…*
 
@@ -588,16 +598,16 @@ d) * Behandlung weiterer, von der Gemeindeordnung bezeichneter Geschäfte, sofer
 2. Geschäftsprüfungskommission
 1 Der Geschäftsprüfungskommission obliegen die Prüfung des Rechenschaftsberichtes und die Behandlung allfälliger weiterer, von der Gemeindeordnung zu bezeichnender Geschäfte. Die Bestimmungen über die Finanzkommission finden sinngemäss
 Anwendung.
+
+14
+
+171.100
 § 49 *
 
 VI. Das Gemeindepersonal
 1. Dienstverhältnisse
 1 Soweit das Gesetz nicht die Wahl auf Amtsdauer vorsieht, kann das Gemeindepersonal durch öffentlich-rechtlichen Vertrag oder Verfügung auf unbefristete oder befristete Dauer angestellt werden.
 2 Die Anstellung auf Grund eines privatrechtlichen Arbeitsvertrages bleibt den Gemeinden vorbehalten.
-
-14
-
-171.100
 § 50 * 2. Dienst- und Besoldungsreglement
 1 Die Gemeinden können ein Dienst- und Besoldungsreglement erlassen. Fehlt ein
 solches oder enthält es Lücken, gelten sinngemäss die entsprechenden Bestimmungen
@@ -624,23 +634,21 @@ sind.
 
 I. Allgemeines
 1. Einführung
-1
-Die Einführung der Organisation mit Einwohnerrat ist durch einen Grundsatzbeschluss an der Urne zu fassen.
+1 Die Einführung der Organisation mit Einwohnerrat ist durch einen Grundsatzbeschluss an der Urne zu fassen.
 2 Die Durchführung der Urnenabstimmung können der Gemeinderat, die Gemeindeversammlung oder 20 % der Stimmberechtigten durch schriftliches Begehren verlangen. *
 § 53
 2. Gemeindeordnung
 1 Bei einem zustimmenden Grundsatzentscheid hat der Gemeinderat der Gemeindeversammlung eine entsprechende Gemeindeordnung zur Beschlussfassung zuhanden
 der Urnenabstimmung vorzulegen. Darin wird der Zeitpunkt des Inkrafttretens der
 Organisation mit Einwohnerrat festgelegt.
+15
+
+171.100
 § 54
 3. Abschaffung
 1 Die Organisation mit Einwohnerrat kann durch Urnenabstimmung auf das Ende einer Amtsdauer der Gemeindebehörden abgeschafft werden.
 2 Für die Einleitung des Verfahrens auf Abschaffung kommen die Bestimmungen über
 die Einführung sinngemäss zur Anwendung.
-
-15
-
-171.100
 § 55
 4. Geltende Vorschriften
 1 Soweit die nachstehenden Bestimmungen keine Abweichungen enthalten, gelten die
@@ -679,21 +687,22 @@ von der Gemeindeordnung ausdrücklich bezeichnete weitere Geschäfte.
 das Referendum ergreifen, soweit der Einwohnerrat nicht eine endgültige Entscheidungsbefugnis besitzt. *
 2 Der Einwohnerrat kann ein Sachgeschäft auch von sich aus der Urnenabstimmung
 unterstellen.
+
+16
+
+171.100
 § 59
 4. Motion
 1 Jeder Stimmberechtigte kann dem Präsidenten des Einwohnerrates über Gegenstände, die in die Zuständigkeit der Gesamtheit der Stimmberechtigten oder des Einwohnerrates fallen, in der Form einer allgemeinen Anregung oder eines ausgearbeiteten Entwurfes eine Motion einreichen. Diese muss innert 6 Monaten seit Einreichung
 vom Einwohnerrat behandelt werden.
 2 Ein Motionär, der nicht Mitglied des Einwohnerrates ist, ist berechtigt, die Motion
 vor dieser Behörde zu begründen und an der Beratung teilzunehmen.
-
-16
-
-171.100
 § 60
 
 5. Initiative
 a) Voraussetzung
-1 5 % der Stimmberechtigten können in Form einer allgemeinen Anregung oder eines
+1
+5 % der Stimmberechtigten können in Form einer allgemeinen Anregung oder eines
 ausgearbeiteten Entwurfes die Behandlung von Gegenständen, die in die Zuständigkeit der Gesamtheit der Stimmberechtigten oder des Einwohnerrats fallen, beim Präsidenten des Einwohnerrats verlangen. *
 § 61
 
@@ -711,13 +720,20 @@ bb) Fakultatives Referendum
 1 Unterliegt der Gegenstand der Initiative dem fakultativen Referendum, so kann der
 Einwohnerrat dem Initiativbegehren zustimmen. Gegen diesen Beschluss kann das
 Referendum ergriffen werden.
-2
-Lehnt der Einwohnerrat das Initiativbegehren ab, so hat er dasselbe innert 6 Monaten
+2 Lehnt der Einwohnerrat das Initiativbegehren ab, so hat er dasselbe innert 6 Monaten
 seit der Einreichung mit dem Antrag auf Verwerfung zur Abstimmung zu bringen.
 § 63
 c) Gegenvorschlag
 1 Wird ein Initiativbegehren in der Form eines ausgearbeiteten Entwurfes eingereicht,
 so kann der Einwohnerrat einen Gegenvorschlag ausarbeiten. Er hat diesen gleichzeitig mit dem Initiativbegehren zur Abstimmung zu unterbreiten.
+
+7)
+
+Heute: Departement Volkswirtschaft und Inneres
+
+17
+
+171.100
 § 64
 d) Regelung des Verfahrens in der Gemeindeordnung
 1 Im Übrigen regelt die Gemeindeordnung das Verfahren für die Initiative und das
@@ -728,16 +744,7 @@ III. Der Einwohnerrat
 1. Zusammensetzung, Wahl und Vertretung *
 1 Der Einwohnerrat besteht aus mindestens 30 und höchstens 80 Mitgliedern. Die Gemeindeordnung bestimmt die Mitgliederzahl. Diese darf während der Amtsdauer
 nicht verändert werden.
-7)
-
-Heute: Departement Volkswirtschaft und Inneres
-
-17
-
-171.100
-2 Wählbar sind alle Stimmberechtigten mit Ausnahme der Mitglieder des Gemeinde-
-
-rates und der Gemeindeschreiberin oder des Gemeindeschreibers. *
+2 Wählbar sind alle Stimmberechtigten mit Ausnahme der Mitglieder des Gemeinderates und der Gemeindeschreiberin oder des Gemeindeschreibers. *
 3 Die Gemeindeordnung kann für das Gemeindepersonal die Unvereinbarkeit mit der
 Mitgliedschaft im Einwohnerrat vorsehen. *
 4 Die Wahl erfolgt nach den Grundsätzen für die Wahl des Grossen Rates. Die Festlegung eines Quorums ist nicht zulässig. Organisation und Vorverfahren der Wahl
@@ -760,10 +767,6 @@ Natur nach nicht dem Referendum unterstellbar sind.
 1 Der Einwohnerrat wählt auf die Dauer von 2 Jahren aus seiner Mitte den Präsidenten,
 den Vizepräsidenten und 2 Stimmenzähler, die zusammen mit dem Protokollführer
 das Büro bilden.
-§ 68
-4. Kommissionen
-1 Der Einwohnerrat wählt die mehrheitlich aus seinen Mitgliedern bestehende Finanzkommission und allenfalls eine Geschäftsprüfungskommission sowie deren Präsidenten.
-2 Er kann aus seiner Mitte beratende Kommissionen wählen.
 
 8)
 
@@ -772,9 +775,13 @@ das Büro bilden.
 SAR 152.200
 
 171.100
+§ 68
+4. Kommissionen
+1 Der Einwohnerrat wählt die mehrheitlich aus seinen Mitgliedern bestehende Finanzkommission und allenfalls eine Geschäftsprüfungskommission sowie deren Präsidenten.
+2 Er kann aus seiner Mitte beratende Kommissionen wählen.
 § 69
 5. Einberufung
-1 Der Einwohnerrat tritt auf Einladung seines Präsidenten zusammen:
+1 Der Einwohnerrat tagt auf Einladung seines Präsidenten: *
 a) * zur Behandlung des Budgets, der Jahresrechnung mit Rechenschaftsbericht und
 der Kreditabrechnungen,
 b)
@@ -783,6 +790,12 @@ c) * auf Begehren von 20 % der Ratsmitglieder oder 5 % der Stimmberechtigten
 unter Angabe der Gründe,
 d)
 auf Begehren des Gemeinderates.
+2 Der Einwohnerrat kann in seinem Geschäftsreglement vorsehen, dass seine Sitzungen und diejenigen seiner Organe virtuell oder hybrid durchgeführt werden können. *
+3 Für die virtuelle oder hybride Durchführung von Sitzungen des Einwohnerrats gelten die Voraussetzungen einer Krisensituation gemäss § 26a Abs. 1 und 2 GVG
+gleichermassen. *
+4 Die virtuellen oder hybriden Sitzungen sind in einem Verfahren und unter Einsatz
+eines Informatiksystems durchzuführen, welche die Authentifizierung der Teilnehmenden, den Schutz der verarbeiteten Daten, die Sicherheit der Abstimmungen und,
+sofern erforderlich, die Vertraulichkeit des Sitzungsinhalts gewährleisten. *
 § 70
 6. Geschäftsreglement
 1 Der Einwohnerrat erlässt ein Geschäftsreglement.
@@ -797,7 +810,16 @@ beratender Stimme teil. Sie sind befugt, Anträge zu stellen. *
 § 71a * I. Reorganisation der Verwaltung; Versuche
 1 Gemeindeversammlung oder Einwohnerrat können befristete Versuche zur Reorganisation der Verwaltungsführung und -organisation (Pilotprojekte) beschliessen. Der
 Gemeinderat informiert das Departement des Innern 9) über die Versuche.
-2 Der Regierungsrat kann Ausnahmen von den Bestimmungen dieses Gesetzes zulassen, soweit solche für die Versuche erforderlich sind.
+9)
+
+Heute: Departement Volkswirtschaft und Inneres
+
+19
+
+171.100
+2 Der Regierungsrat kann Ausnahmen von den Bestimmungen dieses Gesetzes zulas-
+
+sen, soweit solche für die Versuche erforderlich sind.
 3 Der Gemeinderat erstattet der Gemeindeversammlung oder dem Einwohnerrat mindestens einmal jährlich Bericht über Verlauf und Auswirkungen der Versuche.
 § 71b * II. Wirkungsorientierte Verwaltungsführung;
 1. Grundlagen
@@ -808,16 +830,7 @@ in der Gemeindeordnung festzulegen.
 § 71c * 2. Globalbudgetierung
 1 Die Gemeinden sind bei der Beschlussfassung über Globalbudgets nicht an die
 Budgetprinzipien der Bruttodarstellung und der Spezifikation gebunden.
-9)
-
-Heute: Departement Volkswirtschaft und Inneres
-
-19
-
-171.100
-2 Sie können den nicht beanspruchten Teil des Globalbudgets auf die nächste Budget-
-
-periode übertragen.
+2 Sie können den nicht beanspruchten Teil des Globalbudgets auf die nächste Budgetperiode übertragen.
 3 Die Globalbudgets müssen folgende Anforderungen erfüllen:
 a)
 Budgetierung nach Produktegruppen und Saldovorgaben;
@@ -849,7 +862,12 @@ die Zuweisung der Saldovorgaben und der zu erbringenden Leistungen an die
 Produktverantwortlichen;
 c)
 das Controlling.
+
+20
+
+171.100
 3 Die Zuweisung der weiteren Kompetenzen an Legislative oder Exekutive sowie
+
 mögliche zusätzliche Instrumente der WOV sind in einem Reglement festzulegen,
 insbesondere:
 a)
@@ -865,13 +883,7 @@ e)
 die Mitwirkung der Legislative bei der politischen Planung.
 § 71e * III. Freiwillige Leistungs- und Kostenvergleiche zwischen Gemeinden
 1 Der Regierungsrat unterstützt freiwillige Massnahmen der Gemeinden zum Vergleich ihrer Leistungen und deren Kosten.
-
-20
-
-171.100
-2 Er arbeitet unter Wahrung der unterschiedlichen Führungsmodelle mit den beteilig-
-
-ten Gemeinden zusammen.
+2 Er arbeitet unter Wahrung der unterschiedlichen Führungsmodelle mit den beteiligten Gemeinden zusammen.
 
 3. Zusammenarbeit der Gemeinden
 3.1. Der Gemeindevertrag
@@ -886,6 +898,9 @@ II. Abschluss, Kündigung und Auflösung
 erforderlichen Angaben zu enthalten.
 3 Im Vertrag sind die Kündigung und Auflösung sowie deren Folgen zu regeln.
 
+21
+
+171.100
 3.2. Der Gemeindeverband
 § 74
 I. Begriff und Zweck
@@ -898,13 +913,7 @@ durch die Verbandsgemeinden mit deren Genehmigung durch den Regierungsrat.
 III. Beitritt
 1 Der Beitritt zum Gemeindeverband erfolgt mit der Annahme seiner Satzungen durch
 die Gemeindeversammlung oder den Einwohnerrat.
-
-21
-
-171.100
-2 Durch Beschluss des Grossen Rates kann eine Gemeinde, nachdem sie vorher ange-
-
-hört worden ist, zum Beitritt verhalten werden,
+2 Durch Beschluss des Grossen Rates kann eine Gemeinde, nachdem sie vorher angehört worden ist, zum Beitritt verhalten werden,
 a)
 wenn diese in ihrem Interesse als dringend erforderlich erscheint, oder
 b)
@@ -942,7 +951,12 @@ d)
 ein qualifiziert oder doppeltes Mehr (Stimmen- und Gemeindemehr);
 e)
 weitere, der Erfüllung des Verbandszweckes dienende Gegenstände.
-3 Erlass und Änderung der Satzungen unterliegen der Rechtskontrolle des Regierungsrates.
+22
+
+171.100
+3 Erlass und Änderung der Satzungen unterliegen der Rechtskontrolle des Regierungs-
+
+rates.
 § 77a * Referendum
 1 Beschlüsse der Abgeordnetenversammlung oder, sofern die Satzungen keine solche
 vorsehen, des Vorstands, werden der Volksabstimmung unterbreitet, wenn *
@@ -953,13 +967,7 @@ b) * die Gemeinderäte von 25 % der Verbandsgemeinden dies innert 60 Tagen, von
 der Veröffentlichung an gerechnet, verlangen,
 c)
 die Abgeordnetenversammlung oder, sofern die Satzungen keine solche vorsehen, der Vorstand dies beschliesst.
-
-22
-
-171.100
-2 Die Satzungen können die Zahl der gemäss Absatz 1 lit. a erforderlichen Unterschrif-
-
-ten bis auf 10 % der Stimmberechtigten der Verbandsgemeinden, höchstens aber auf
+2 Die Satzungen können die Zahl der gemäss Absatz 1 lit. a erforderlichen Unterschriften bis auf 10 % der Stimmberechtigten der Verbandsgemeinden, höchstens aber auf
 3'000 Stimmberechtigte, erhöhen. *
 3 Die Satzungen können das fakultative Referendum ausschliessen, mit Ausnahme
 von Beschlüssen zu folgenden Geschäften:
@@ -971,8 +979,7 @@ Satzungsänderungen,
 d)
 Erlass und Änderung von Reglementen.
 § 77b * Initiative
-1
-5 % der Stimmberechtigten der Verbandsgemeinden beziehungsweise 1'500 Stimmberechtigte oder die Gemeinderäte von 25 % der Verbandsgemeinden können in Form
+1 5 % der Stimmberechtigten der Verbandsgemeinden beziehungsweise 1'500 Stimmberechtigte oder die Gemeinderäte von 25 % der Verbandsgemeinden können in Form
 einer allgemeinen Anregung oder eines ausgearbeiteten Entwurfs die Behandlung von
 Gegenständen verlangen, die in die Zuständigkeit der Abgeordnetenversammlung
 oder, sofern die Satzungen keine solche vorsehen, des Vorstands fallen. *
@@ -983,14 +990,17 @@ bis auf 10 % der Stimmberechtigten der Verbandsgemeinden, höchstens aber auf
 3'000 Stimmberechtigte, erhöhen. *
 § 78
 V. Organisation
-1
-Organe des Gemeindeverbandes sind:
+1 Organe des Gemeindeverbandes sind:
 a)
 die Abgeordnetenversammlung, sofern die Satzungen eine solche vorsehen;
 b)
 der Vorstand;
 c)
 die Kontrollstelle.
+
+23
+
+171.100
 § 79
 1. Abgeordnetenversammlung
 1 Die Wahl der Abgeordneten erfolgt in den Verbandsgemeinden durch das nach der
@@ -998,20 +1008,14 @@ Gemeindeordnung zuständige Organ. Jede Gemeinde hat Anspruch auf mindestens
 einen Sitz. Die Amtsdauer entspricht jener der Gemeinderäte.
 2 Die Verhandlungen der Abgeordnetenversammlung sind öffentlich. Die Sitzungen
 sind in den ortsüblichen Publikationsorganen unter Angabe der Verhandlungsgegenstände rechtzeitig anzukündigen und die gefassten Beschlüsse zu publizieren.
-3
-Budgets, Rechnungen und Rechenschaftsberichte sind beim Verband oder in den
+3 Budgets, Rechnungen und Rechenschaftsberichte sind beim Verband oder in den
 Verbandsgemeinden öffentlich zugänglich zu machen. *
 § 80
 2. Vorstand
 1 Der Vorstand ist die Verwaltungs- und Vollzugsbehörde des Gemeindeverbandes
 mit gleicher Amtsdauer wie die Gemeinderäte. In der Regel soll ihm nicht mehr als
 ein Vertreter pro Gemeinde angehören.
-23
-
-171.100
-2 Die Mitglieder des Vorstandes werden von der Abgeordnetenversammlung, bei Ge-
-
-meindeverbänden ohne Abgeordnetenversammlung von den Gemeinderäten der Verbandsgemeinden gewählt.
+2 Die Mitglieder des Vorstandes werden von der Abgeordnetenversammlung, bei Gemeindeverbänden ohne Abgeordnetenversammlung von den Gemeinderäten der Verbandsgemeinden gewählt.
 3 Die Zuständigkeit des Vorstandes erstreckt sich auf alle Gegenstände, die in den
 Kompetenzbereich des Gemeindeverbandes fallen und nicht in Gesetz oder Satzungen
 ausdrücklich einem anderen Verbandsorgan vorbehalten sind.
@@ -1028,21 +1032,22 @@ Regelung.
 2 Ein Gemeindeverband kann sich auflösen, wenn sein Zweck unerfüllbar oder hinfällig geworden ist oder ein besser geeigneter Rechtsträger an dessen Stelle tritt. Die
 Auflösung bedarf der Zustimmung der Mehrheit der Verbandsgemeinden sowie des
 Regierungsrates.
-3 Das Nähere, insbesondere die vermögensrechtlichen Folgen von Austritt und Auflösung und die dabei einzuhaltenden Fristen, regeln die Satzungen. Streitsachen hierüber entscheidet das Verwaltungsgericht.
-
-3.2bis Die interkommunale selbstständige öffentlich-rechtliche
-Gemeindeanstalt *
-§ 82a * Interkommunale selbstständige öffentlich-rechtliche Gemeindeanstalt
-1 Die Gemeinden können zur gemeinsamen Erfüllung ihrer Aufgaben interkommunale selbstständige öffentlich-rechtliche Gemeindeanstalten errichten.
-2 Sie regeln in der Anstaltsordnung zusätzlich die internen Haftungsquoten der Gemeinden.
-3 Eine nachträgliche Beteiligung weiterer Gemeinden ist möglich. Sie ist dem Regierungsrat zur Kenntnis zu bringen.
 
 24
 
 171.100
-4 Im Übrigen gelten die Bestimmungen der §§ 3a–3c auch für interkommunale selbst-
+3 Das Nähere, insbesondere die vermögensrechtlichen Folgen von Austritt und Auf-
 
-ständige öffentlich-rechtliche Gemeindeanstalten.
+lösung und die dabei einzuhaltenden Fristen, regeln die Satzungen. Streitsachen hierüber entscheidet das Verwaltungsgericht.
+
+3.2bis. Die interkommunale selbstständige öffentlich-rechtliche
+Gemeindeanstalt *
+§ 82a * Interkommunale selbstständige öffentlich-rechtliche Gemeindeanstalt
+1 Die Gemeinden können zur gemeinsamen Erfüllung ihrer Aufgaben interkommunale selbstständige öffentlich-rechtliche Gemeindeanstalten errichten.
+2
+Sie regeln in der Anstaltsordnung zusätzlich die internen Haftungsquoten der Gemeinden.
+3 Eine nachträgliche Beteiligung weiterer Gemeinden ist möglich. Sie ist dem Regierungsrat zur Kenntnis zu bringen.
+4 Im Übrigen gelten die Bestimmungen der §§ 3a–3c auch für interkommunale selbstständige öffentlich-rechtliche Gemeindeanstalten.
 
 3.3. Interkantonale Zusammenarbeit *
 § 83
@@ -1055,6 +1060,9 @@ Zustimmung des Regierungsrates. *
 3 Soweit dies im interkantonalen Verhältnis erforderlich ist, regelt der Regierungsrat
 mit den andern beteiligten Kantonen die Stellung des interkantonalen Gemeindeverbandes beziehungsweise der selbstständigen öffentlich-rechtlichen Gemeindeanstalt. *
 
+25
+
+171.100
 3.4. Förderung der Zusammenarbeit der Gemeinden *
 § 83a * Unterstützung der Zusammenarbeit durch den Kanton
 1 Der Kanton kann Vorhaben der Gemeindezusammenarbeit von kantonaler Bedeutung unterstützen durch:
@@ -1078,9 +1086,6 @@ der Grosse Rat.
 
 …
 
-25
-
-171.100
 § 84a * Begriffe
 1. Finanz- und Verwaltungsvermögen
 1 Das Finanzvermögen umfasst jene Vermögenswerte, die ohne Beeinträchtigung der
@@ -1091,11 +1096,18 @@ der Grosse Rat.
 Tausch von Aktiven bezwecken.
 2 Als Ausgabe gilt die Verwendung von Finanzvermögen zur Erfüllung öffentlicher
 Zwecke.
-3 Eine Anlage ist ein Finanzvorfall, dem ein frei realisierbarer Wert gegenübersteht
+3
+Eine Anlage ist ein Finanzvorfall, dem ein frei realisierbarer Wert gegenübersteht
 und der bloss zur Umschichtung innerhalb des Finanzvermögens führt.
 § 84c * 3. Neue und gebundene Ausgaben
 1 Eine Ausgabe gilt als neu, wenn hinsichtlich ihrer Höhe, des Zeitpunkts ihrer Vornahme oder anderer wesentlicher Umstände Handlungsfreiheit besteht.
-2 Eine Ausgabe gilt als gebunden, wenn sie nicht den Kriterien gemäss Absatz 1 entspricht.
+
+26
+
+171.100
+2 Eine Ausgabe gilt als gebunden, wenn sie nicht den Kriterien gemäss Absatz 1 ent-
+
+spricht.
 § 84d * 4. Erfolgsrechnung
 1 Die Erfolgsrechnung weist für die Rechnungsperiode die Erträge und Aufwände aus.
 2 Als Ertrag gilt der Wertzuwachs innerhalb einer bestimmten Periode.
@@ -1109,9 +1121,6 @@ Nutzungsdauer, die als Verwaltungsvermögen aktiviert werden, sowie die damit zu
 
 § 85a * …
 
-26
-
-171.100
 4.2. Gesamtsteuerung des Finanzhaushalts *
 § 85b * I. Grundsätze der Haushaltsführung
 1 Die Haushaltsführung richtet sich nach den Grundsätzen der Gesetzmässigkeit, des
@@ -1131,7 +1140,12 @@ der Regel die zumutbaren Kosten zu tragen.
 § 86a * II. Aufgaben- und Finanzplanung
 1 Der Gemeinderat erstellt eine Aufgaben- und Finanzplanung für mindestens vier
 Jahre und aktualisiert diese jährlich.
+
+27
+
+171.100
 2 Die Aufgaben- und Finanzplanung ist öffentlich zugänglich. Der Gemeinderat hat
+
 im Rahmen der Berichterstattung zum Budget die wesentlichen Punkte der Aufgabenund Finanzplanung darzulegen. *
 § 87 *
 
@@ -1144,12 +1158,7 @@ Grundsätzen der Jährlichkeit, Vollständigkeit, Bruttodarstellung und Spezifik
 derart auf, dass grundsätzlich der Aufwand inklusive Passivzinsen und Abschreibungen durch den Ertrag gedeckt ist.
 § 87b * 2. Gliederung
 1 Das Budget ist gemäss dem durch das zuständige Departement festgelegten Kontenrahmen mit der funktionalen und der volkswirtschaftlichen Gliederung aufzustellen.
-
-27
-
-171.100
 2 Das Budget enthält zum Vergleich die Zahlen des vorangehenden Budgets und der
-
 letzten abgeschlossenen Rechnung einschliesslich Erfolgsausweis. Ihm sind die Kreditkontrolle sowie die Artengliederung beizufügen. Wesentliche Abweichungen sind
 zu begründen. *
 § 87c * 3. Zuständigkeit
@@ -1172,6 +1181,9 @@ Jahrestranchen der bewilligten Verpflichtungskredite.
 § 88a * IV. Jahresrechnung
 1. Grundsätze
 1 Für die Jahresrechnung gelten sinngemäss die Grundsätze des Budgets.
+28
+
+171.100
 § 88b * 2. Zuständigkeit
 1 Der Gemeinderat unterbreitet dem zuständigen Organ jährlich die Jahresrechnung
 zur Genehmigung.
@@ -1188,13 +1200,7 @@ Geldflussrechnung,
 e)
 Anhang.
 2 Die Bilanz ist gemäss dem vom zuständigen Departement festgelegten Kontenrahmen zu gliedern.
-
-28
-
-171.100
-3 Dem zuständigen Organ sind zum Vergleich auch die Zahlen der Bilanz, der Er-
-
-folgsrechnung und der Investitionsrechnung des Vorjahres sowie das Budget des
+3 Dem zuständigen Organ sind zum Vergleich auch die Zahlen der Bilanz, der Erfolgsrechnung und der Investitionsrechnung des Vorjahres sowie das Budget des
 Rechnungsjahres aufzuzeigen. Wesentliche Abweichungen sind zu begründen.
 § 88d * 4. Rechnungsabnahme
 1 Mit der Genehmigung der Rechnung dürfen keine Ausgabenbeschlüsse verbunden
@@ -1219,23 +1225,22 @@ Debitoren- und Kreditorenbuchhaltung,
 g)
 Lohnbuchhaltung.
 § 88f * 6. Rückweisung
-1
-Die zurückgewiesene Jahresrechnung oder Kreditabrechnung ist innert 60 Tagen
+1 Die zurückgewiesene Jahresrechnung oder Kreditabrechnung ist innert 60 Tagen
 durch den Gemeinderat und die Finanzkommission neu zu überprüfen und mit den
 Anträgen dem zur Beschlussfassung zuständigen Organ zu unterbreiten. Das zuständige Departement kann die Frist auf begründetes Gesuch hin verlängern.
 2 Bei einer erneuten Rückweisung der Jahresrechnung oder Kreditabrechnung ist
 diese dem Regierungsrat zum Entscheid vorzulegen.
+29
+
+171.100
 3 Die Bestimmungen gemäss den Absätzen 1 und 2 gelten sinngemäss auch für das
+
 Budget und den Steuerfuss.
 § 88g * V. Haushaltsgleichgewicht
 1 Das kumulierte Ergebnis der Erfolgsrechnung soll mittelfristig ausgeglichen sein.
 2 Weist die Bilanz einen Bilanzfehlbetrag aus, ist dieser jährlich um mindestens 30 %
 des Restbuchwerts abzutragen; die entsprechenden Beträge sind im Budget zu berücksichtigen.
 § 88h * …
-
-29
-
-171.100
 § 88i * VII. Finanzkennzahlen
 1 Die Gemeinden weisen im Budget sowie in der Jahresrechnung Kennzahlen zur Verschuldung, zum Kapitaldienst, zur Selbstfinanzierung und zu den Investitionen aus.
 2 Das zuständige Departement legt die Details zur Berechnung fest.
@@ -1263,6 +1268,10 @@ für jene Zwecke zu verwenden, für die sie bewilligt wurden.
 1 Mit einem Budgetkredit erhält der Gemeinderat die Berechtigung, Verpflichtungen
 einzugehen und die Bewilligung, die Erfolgs- und Investitionsrechnung im Budgetjahr für den spezifizierten Zweck bis zum festgelegten Betrag zu belasten.
 2 Mit dem Budget können auch Kredite für Investitionen und Investitionsbeiträge bewilligt werden, wenn sie im gleichen Rechnungsjahr abgerechnet werden können.
+
+30
+
+171.100
 § 90c * 2. Nachtragskredit
 1 Zeigt sich, dass ein Budgetkredit nicht ausreicht, ist ein Nachtragskredit zu verlangen. Kleinere Kreditüberschreitungen sind davon ausgenommen.
 2 Kein Nachtragskredit ist erforderlich für gebundene Ausgaben, für Jahrestranchen
@@ -1270,9 +1279,6 @@ von Verpflichtungskrediten sowie für jenen Aufwand, dem im gleichen Rechnungsja
 § 90d * 3. Dringende Ausgaben
 1 Erträgt eine Ausgabe, für die im Budget kein oder kein ausreichender Kredit bewilligt ist, keinen Aufschub, kann der Gemeinderat sie tätigen.
 2 Die Finanzkommission ist über die dringenden Ausgaben zu informieren.
-30
-
-171.100
 § 90e * 4. Verfall
 1 Nicht beanspruchte Budget- und Nachtragskredite verfallen am Ende des Rechnungsjahres.
 § 90f * III. Verpflichtungs- und Zusatzkredite
@@ -1294,6 +1300,10 @@ sind in den Erwägungen zum Beschluss zu umschreiben.
 keine Kreditabrechnung zu erstellen.
 2 Ein Verpflichtungskredit verfällt, wenn der Zweck erreicht ist, aufgegeben wird oder
 wenn das Vorhaben innerhalb von fünf Jahren noch nicht begonnen wurde.
+
+31
+
+171.100
 § 90i * 4. Zusatzkredit
 1 Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der gesprochene
 Verpflichtungskredit nicht ausreicht, ist ein Zusatzkredit vor dem Eingehen neuer
@@ -1309,16 +1319,12 @@ Finanzkommission darüber.
 § 91a * I. Grundsätze
 1 Die Rechnungslegung vermittelt eine klare, vollständige und wahrheitsgetreue
 Übersicht über die Haushaltsführung, das Vermögen und die Verpflichtungen.
-31
-
-171.100
-2 Sie richtet sich nach den Grundsätzen der Bruttodarstellung, der Periodenabgren-
-
-zung, der Wesentlichkeit und der Vergleichbarkeit.
+2 Sie richtet sich nach den Grundsätzen der Bruttodarstellung, der Periodenabgrenzung, der Wesentlichkeit und der Vergleichbarkeit.
 § 91b * II. Bilanzierung
 1 Vermögenswerte im Finanzvermögen werden bilanziert, wenn sie einen künftigen
 wirtschaftlichen Nutzen erbringen.
-2 Vermögenswerte im Verwaltungsvermögen werden bilanziert, wenn sie einen mehrjährigen öffentlichen Nutzen aufweisen.
+2
+Vermögenswerte im Verwaltungsvermögen werden bilanziert, wenn sie einen mehrjährigen öffentlichen Nutzen aufweisen.
 3 Verpflichtungen werden bilanziert, wenn ihre Erfüllung voraussichtlich zu einem
 Mittelabfluss führen wird.
 4 Rückstellungen werden gebildet für bestehende Verpflichtungen, bei denen der Zeitpunkt der Erfüllung oder die Höhe des künftigen Mittelabflusses mit Unsicherheiten
@@ -1332,6 +1338,9 @@ eine systematische Neubewertung der Finanzanlagen jährlich, der Liegenschaften 
 Finanzvermögens alle vier Jahre zu Beginn der Amtsperiode stattfindet. Allfällige Bewertungskorrekturen sind erfolgswirksam zu verbuchen.
 4 Tritt bei einer Position des Finanzvermögens eine dauerhafte Wertverminderung ein,
 wird deren bilanzierter Wert erfolgswirksam berichtigt.
+32
+
+171.100
 § 91d * IV. Bewertung und Abschreibung des Verwaltungsvermögens
 1 Immobilien und Mobilien des Verwaltungsvermögens sowie Darlehen und Beteiligungen werden bei Erstzugang zum Anschaffungswert bilanziert. *
 2 Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden ordentlich je Anlagekategorie nach der angenommenen Nutzungsdauer linear abgeschrieben.
@@ -1340,10 +1349,6 @@ wird deren bilanzierter Wert erfolgswirksam berichtigt.
 § 91e * V. Rechnungskreise
 1 Jede selbständige öffentlich-rechtliche Körperschaft des kommunalen Rechts führt
 eine eigene Rechnung. Die Buchführung erfolgt gemäss den vorstehenden Bestimmungen.
-
-32
-
-171.100
 § 91f * VI. Konsolidierung
 1 Gemeindeverbände, selbstständige öffentlich-rechtliche Gemeindeanstalten und privatrechtliche Organisationen, an denen die Gemeinde ganz oder teilweise beteiligt ist,
 sind grundsätzlich nicht zu konsolidieren. Es ist ein Beteiligungs- und Gewährleistungsspiegel zu führen. *
@@ -1361,6 +1366,9 @@ Aufgaben zweckgebunden sind. Die Errichtung einer Spezialfinanzierung bedarf ein
 
 …
 
+33
+
+171.100
 4.3quater. Finanzielle Führung *
 § 92a * I. Buchführung
 Grundsätze
@@ -1379,9 +1387,7 @@ zugrunde liegenden Geschäftsvorfall oder Sachverhalt nachvollziehen zu können.
 § 92b * II. Vermögensschutz
 1 Die Gemeinde trifft die notwendigen Massnahmen, um das Vermögen zu schützen,
 die zweckmässige Verwendung der Mittel sicherzustellen, Fehler und Unregelmässigkeiten bei der Buchführung zu verhindern oder aufzudecken sowie die Ordnungsmässigkeit der Rechnungslegung und die verlässliche Berichterstattung zu gewährleisten.
-33
 
-171.100
 4.4. Statistik und Meldepflichten *
 § 93 *
 
@@ -1400,8 +1406,11 @@ c) * die Berichte der Prüfungsorgane.
 der Gemeinde verlangt werden können. *
 § 94 *
 
+34
+
 …
 
+171.100
 4.4bis. Organisation und Zuständigkeiten *
 § 94a * Gemeinderat
 1 Der Gemeinderat trägt die Verantwortung für die finanzielle Führung der Gemeinde.
@@ -1418,12 +1427,7 @@ e) * die Aufbewahrung und Archivierung des Budgets, der Rechnungen, Belege,
 Bücher und anderer Unterlagen des Haushalts,
 f) * die periodische Durchführung unangemeldeter Revisionen bei jenen Personen,
 die Geld verwalten.
-
-34
-
-171.100
 3 Der Gemeinderat und die Leiterin oder der Leiter Finanzen bestätigen gemeinsam
-
 mit dem Abschluss der Jahresrechnung gegenüber der Finanzkommission, dass
 a)
 alle buchungspflichtigen Geschäftsfälle in der vorliegenden Jahresrechnung erfasst sind,
@@ -1452,6 +1456,10 @@ c)
 die sichere Verwahrung der Gelder sowie die rechtzeitige Ablage der Rechnungen,
 d)
 Kontrollen und Statistiken.
+
+35
+
+171.100
 § 94c * Finanzkommission
 1 Die Finanzkommission prüft die Rechnungen, wobei sie vom Gemeinderat über die
 Erledigung einzelner Verwaltungsgeschäfte und Abwicklung einzelner Kredite Auskunft sowie in die entsprechenden, nicht vertraulichen Akten Einsicht verlangen kann.
@@ -1459,10 +1467,6 @@ Sie berücksichtigt dabei die Ergebnisse der Bilanzprüfung gemäss Absatz 2.
 2 Der Gemeinderat lässt die Bilanz jährlich durch eine externe Revisionsstelle prüfen.
 Diese unterbreitet ihren schriftlichen Bericht gleichzeitig der Finanzkommission und
 dem Gemeinderat.
-
-35
-
-171.100
 § 94d * Departement
 1 Das zuständige Departement
 a)
@@ -1494,7 +1498,17 @@ d)
 die Definition des Investitionsbegriffs und der Kennzahlen,
 e)
 die Verbuchung der Nettoinvestitionen und Beiträge Dritter,
+
+10)
+
+36
+
+Konferenz der Kantonalen Finanzdirektoren; Handbuch Harmonisiertes Rechnungsmodell
+für die Kantone und Gemeinden HRM2
+
+171.100
 f)
+
 abgestuft nach Gemeindegrösse die Wesentlichkeitsgrenzen der Aktivierung
 für die Verbuchung von Investitionen und der Bildung von Rückstellungen,
 g) * Bewertungsmethoden und Abschreibungssätze,
@@ -1508,14 +1522,6 @@ l)
 die Kriterien zur Zertifizierung der von den Gemeinden eingesetzten Finanzbuchhaltungssoftware,
 m) die Einzelheiten der Bilanzprüfung und die Anforderungen an die externen Revisionsstellen.
 
-10)
-
-36
-
-Konferenz der Kantonalen Finanzdirektoren; Handbuch Harmonisiertes Rechnungsmodell
-für die Kantone und Gemeinden HRM2
-
-171.100
 4.5. … *
 § 95 *
 
@@ -1525,8 +1531,7 @@ für die Kantone und Gemeinden HRM2
 § 95a * I. Grundsatz
 1 Soweit die nachstehenden Bestimmungen keine Abweichungen enthalten, gelten die
 Vorschriften über den Finanzhaushalt sinngemäss auch für Ortsbürgergemeinden, Gemeindeverbände und selbstständige öffentlich-rechtliche Gemeindeanstalten. *
-2
-Auf Gesuch hin kann das zuständige Departement Ortsbürgergemeinden, Gemeindeverbänden oder selbstständigen öffentlich-rechtlichen Gemeindeanstalten gestatten, von diesen Vorschriften abzuweichen, wenn *
+2 Auf Gesuch hin kann das zuständige Departement Ortsbürgergemeinden, Gemeindeverbänden oder selbstständigen öffentlich-rechtlichen Gemeindeanstalten gestatten, von diesen Vorschriften abzuweichen, wenn *
 a)
 ihre Rechnungsführung durch bundesrechtliche oder interkantonale Normen
 oder durch zwingende Bestimmungen einer Branchenorganisation geregelt
@@ -1541,17 +1546,20 @@ oder die Nachfinanzierung.
 § 95c * 2. Nachträgliche Investitionen
 1 Besitzt der Verband gemäss seinen Satzungen keine entsprechenden Finanzkompetenzen, sind die Verbandsgemeinden rechtzeitig einzuladen, Verpflichtungskredite zu
 bewilligen.
-2 Enthalten die Satzungen keine anders lautenden Bestimmungen, gilt der gleiche Verteilschlüssel wie für die Erstinvestition.
-3 Verweigert eine Verbandsgemeinde den angeforderten Verpflichtungskredit, unterzieht der Vorstand das Vorhaben einer nochmaligen Prüfung und unterbreitet den
-neuen Vorschlag der ablehnenden Gemeinde, gegebenenfalls allen Verbandsgemeinden.
-4 Wird auch beim zweiten Mal der Verpflichtungskredit nicht von allen Verbandsgemeinden bewilligt, entscheidet auf Begehren des Vorstandes der Regierungsrat, wenn
-die Voraussetzungen für den zwangsweisen Beitritt gegeben sind.
 
 37
 
 171.100
+2 Enthalten die Satzungen keine anders lautenden Bestimmungen, gilt der gleiche Ver-
+
+teilschlüssel wie für die Erstinvestition.
+3 Verweigert eine Verbandsgemeinde den angeforderten Verpflichtungskredit, unterzieht der Vorstand das Vorhaben einer nochmaligen Prüfung und unterbreitet den
+neuen Vorschlag der ablehnenden Gemeinde, gegebenenfalls allen Verbandsgemeinden.
+4 Wird auch beim zweiten Mal der Verpflichtungskredit nicht von allen Verbandsgemeinden bewilligt, entscheidet auf Begehren des Vorstandes der Regierungsrat, wenn
+die Voraussetzungen für den zwangsweisen Beitritt gegeben sind.
 § 95d * 3. Erfolgsrechnung
-1 Die Ausgaben für die Verwaltung und den Betrieb können insbesondere gedeckt
+1
+Die Ausgaben für die Verwaltung und den Betrieb können insbesondere gedeckt
 werden durch
 a)
 Beiträge der Verbandsgemeinden,
@@ -1586,6 +1594,10 @@ den Satzungen die massgebenden Kriterien festzulegen.
 1 Die Gemeinden, die Gemeindeverbände und andere Körperschaften des öffentlichen
 Rechts ordnen und verwalten ihre Angelegenheiten selbstständig, wobei sie im Rahmen der Verfassung und der Gesetze unter der Aufsicht des Staates stehen.
 2 Aufsichtsbehörden sind der Regierungsrat und die Departemente. *
+
+38
+
+171.100
 § 101 II. Umfang
 1 Die Aufsichtsbehörden wachen darüber, dass die gesamte Verwaltung der unter
 Staatsaufsicht stehenden Körperschaften vorschriftsgemäss geführt wird.
@@ -1596,13 +1608,7 @@ III. Massnahmen
 1. Behebung von Mängeln
 1 Werden in der Verwaltung oder im Finanzhaushalt einer der Staatsaufsicht unterstehenden Körperschaft vorschriftswidrige Zustände festgestellt, so hat das zuständige
 Departement dem Regierungsrat ohne Verzug Kenntnis zu geben.
-
-38
-
-171.100
-2 Der Regierungsrat lässt den Sachverhalt unter Anhören der verantwortlichen Behör-
-
-den untersuchen und fordert unter angemessener Fristsetzung zur Behebung erwiesener Mängel auf. Im Unterlassungsfall ordnet der Regierungsrat die Ersatzvornahme
+2 Der Regierungsrat lässt den Sachverhalt unter Anhören der verantwortlichen Behörden untersuchen und fordert unter angemessener Fristsetzung zur Behebung erwiesener Mängel auf. Im Unterlassungsfall ordnet der Regierungsrat die Ersatzvornahme
 und in dringenden Fällen vorläufige Massnahmen an.
 3 Über die Tragung der Kosten entscheidet der Regierungsrat.
 § 103 2. Disziplinarmassnahmen
@@ -1617,20 +1623,15 @@ Körperschaft erfordern.
 2 Der Regierungsrat bestellt für eine solche Körperschaft einen oder mehrere Sachwalter.
 3 Auf die Sachwalter finden die Vorschriften über das Personal des Kantons und dessen Verantwortung Anwendung. Sie werden von der durch sie verwalteten Körperschaft entschädigt. Der Regierungsrat legt die Entschädigung fest. *
 
+39
+
+171.100
 6. Rechtsmittel
 § 105 I. Verwaltungsbeschwerde
 1 Entscheide der Organe von Gemeinden, Gemeindeverbänden sowie selbstständigen
 öffentlich-rechtlichen Gemeindeanstalten und interkommunalen Gemeindeanstalten
 können innert 30 Tagen seit Eröffnung mit Verwaltungsbeschwerde angefochten werden. *
 2 Es gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 11), insbesondere betreffend Legitimation, Beschwerdeschrift und Beschwerdegründe.
-
-11)
-
-SAR 271.200
-
-39
-
-171.100
 § 106
 
 II. Gemeindebeschwerde,
@@ -1649,6 +1650,16 @@ gegenüber Erlassen und Verwaltungsakten anderer Körperschaften deren Mitgliede
 4 Für Beschwerden gegen nach den Bestimmungen des Gesetzes über Wahlen und
 Abstimmungen 12) durchzuführende Wahlen und Abstimmungen gelten die besonderen Vorschriften des genannten Gesetzes.
 § 108 * …
+
+11)
+12)
+
+40
+
+SAR 271.200
+Heute: Gesetz über die politischen Rechte (GPR) vom 10. März 1992 (SAR 131.100)
+
+171.100
 § 109 * 2. Übrige Verwaltungsbeschwerden und Gemeindebeschwerden
 1 Zur Beurteilung von Verwaltungsbeschwerden und Gemeindebeschwerden ist der
 Regierungsrat zuständig, sofern nicht nach Gesetz die Zuständigkeit einer anderen
@@ -1660,13 +1671,6 @@ Instanz gegeben ist.
 1 Vorschriften verwaltungsrechtlicher Natur in Erlassen von Gemeinden, Gemeindeverbänden und andern öffentlich-rechtlichen Körperschaften können nach Massgabe
 des Gesetzes über die Verwaltungsrechtspflege jederzeit dem Verwaltungsgericht zur
 Prüfung auf ihre Verfassungs- und Gesetzmässigkeit unterbreitet werden.
-12)
-
-40
-
-Heute: Gesetz über die politischen Rechte (GPR) vom 10. März 1992 (SAR 131.100)
-
-171.100
 § 112 VI. Rechtsmittel in Strafsachen; Ersatzfreiheitsstrafen *
 1 Gegen einen Strafbefehl kann der Gebüsste beim Gemeinderat unter Ausschluss der
 Verwaltungsbeschwerde innert 20 Tagen schriftliche Einsprache erheben. Dadurch
@@ -1686,6 +1690,10 @@ gesetzt.
 solcher Verbände verfolgende Körperschaften haben ihre Organisation innert 4 Jahren
 den Vorschriften dieses Gesetzes anzupassen.
 3 Die Anpassung der bestehenden Gemeindeordnungen von Gemeinden mit Einwohnerrat hat innert 2 Jahren zu erfolgen.
+
+41
+
+171.100
 § 114
 
 II. Aufhebung bisherigen Rechts
@@ -1705,6 +1713,24 @@ das Gesetz über die Verwendung der Gemeindegüter vom 30. November
 d)
 § 25 des Gesetzes über die Einrichtung der Bezirksämter vom 16. März
 1854 16);
+e)
+§ 10 Abs. 1 lit. b Ziff. 1–4 und Abs. 2, § 18 Abs. 2, § 35 (Fassung gemäss
+Abänderungsgesetz vom 25. Oktober 1966), § 36 Abs. 1 des Gesetzes über
+Wahlen und Abstimmungen vom 6. September 1937 17);
+f)
+§ 2 des Gesetzes über die Anpassung der Gesetzgebung über Wahlen und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971 18);
+g)
+§ 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom 28.
+November 1919 19) sowie § 16 der Vollziehungsverordnung vom 26. Februar
+1946 zu genanntem Gesetz 20);
+h)
+§ 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über die
+Armenfürsorge vom 12. März 1936 21);
+i)
+die Vollziehungsverordnung vom 10. September 1964 zum Gesetz über die ausserordentliche Gemeindeorganisation 22);
+k)
+die Vollziehungsverordnung vom 22. Dezember 1966 zu § 35 des Gesetzes über
+Wahlen und Abstimmungen 23).
 
 13)
 
@@ -1714,30 +1740,27 @@ AGS Bd. 5 S. 359
 AGS Bd. 1 S. 232
 16)
 AGS Bd. 1 S. 126; aufgehoben (AGS Bd. 11 S. 575)
+17)
+AGS Bd. 2 S. 613; Bd. 6 S. 473; aufgehoben (AGS Bd. 14 S. 189)
+18)
+AGS Bd. 7 S. 683; aufgehoben (AGS Bd. 14 S. 189)
+19)
+AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
+20)
+AGS Bd. 3 S. 437; aufgehoben (AGS Bd. 12 S. 576)
+21)
+AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
+22)
+AGS Bd. 6 S. 139
+23)
+AGS Bd. 6 S. 475
 14)
 
-41
+42
 
 171.100
-e)
-
-§ 10 Abs. 1 lit. b Ziff. 1–4 und Abs. 2, § 18 Abs. 2, § 35 (Fassung gemäss
-Abänderungsgesetz vom 25. Oktober 1966), § 36 Abs. 1 des Gesetzes über
-Wahlen und Abstimmungen vom 6. September 1937 17);
-f)
-§ 2 des Gesetzes über die Anpassung der Gesetzgebung über Wahlen und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971 18);
-g)
-§ 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom
-28. November 1919 19) sowie § 16 der Vollziehungsverordnung vom 26. Februar 1946 zu genanntem Gesetz 20);
-h)
-§ 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über die
-Armenfürsorge vom 12. März 1936 21);
-i)
-die Vollziehungsverordnung vom 10. September 1964 zum Gesetz über die ausserordentliche Gemeindeorganisation 22);
-k)
-die Vollziehungsverordnung vom 22. Dezember 1966 zu § 35 des Gesetzes über
-Wahlen und Abstimmungen 23).
 2 Wird ein mit diesem Gesetz der Volksabstimmung unterbreitetes Gesetz über die
+
 Ortsbürgergemeinden nicht angenommen, so gelten die §§ 22 und 26–36 des Gesetzes
 über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841 für
 die Ortsbürgergemeinden weiter, sinngemäss auch die Vorschriften des vorliegenden
@@ -1752,47 +1775,36 @@ Text im betreffenden Erlass eingefügt.
 § 116 2. Bürgerrechtsgesetz
 1 Das Gesetz über das Bürgerrecht vom 29. Oktober 1940 26) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-
-17)
-
-AGS Bd. 2 S. 613; Bd. 6 S. 473; aufgehoben (AGS Bd. 14 S. 189)
-AGS Bd. 7 S. 683; aufgehoben (AGS Bd. 14 S. 189)
-19)
-AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
-20)
-AGS Bd. 3 S. 437; aufgehoben (AGS Bd. 12 S. 576)
-21)
-AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
-22)
-AGS Bd. 6 S. 139
-23)
-AGS Bd. 6 S. 475
-24)
-Dahingefallen; siehe § 17 Abs. 1 des Gesetzes über die Ortsbürgergemeinden vom 19. Dezember 1978 (SAR 171.200).
-25)
-SAR 210.100
-26)
-AGS Bd. 3 S. 40; aufgehoben (AGS Bd. 14 S. 508 und 515).
-18)
-
-42
-
-171.100
 § 117 3. Bestimmungen über gemeinderätliche Strafverfahren
 1 Die Bestimmungen dieses Gesetzes über das gemeinderätliche Strafverfahren gelten
 für alle dem Gemeinderat zur Erledigung zugewiesenen Straftatbestände. Anders lautende Bestimmungen anderer Gesetze sind aufgehoben.
 § 117a *4. Finanzausgleichsgesetz
 1 Das Finanzausgleichsgesetz vom 29. Juni 1983 27) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-§ 117b *
-Übergangsrecht zu HRM2
+§ 117b * Übergangsrecht zu HRM2
 1 Das Verwaltungs- und Finanzvermögen ist auf das Inkrafttreten der Teilrevision
 vom 8. Mai 2012 nach den Regeln der revidierten Bestimmungen zu bewerten.
 2 Das Verwaltungsvermögen wird zu jenem Wert bilanziert, den es hätte, wenn es seit
 der Erstellung gemäss Vorschriften dieses Gesetzes planmässig abgeschrieben worden wäre.
 3 Bewertungsdifferenzen des Finanzvermögens und des Verwaltungsvermögens werden als Neubewertungsreserve beziehungsweise als Aufwertungsreserve im Eigenkapital bilanziert. Die Neubewertungsreserve ist per Ende des ersten Rechnungsjahres
 aufzulösen.
-4 Beim Übergang zum neuen Rechnungsmodell werden die Vergleichszahlen zu
+
+24)
+
+Dahingefallen; siehe § 17 Abs. 1 des Gesetzes über die Ortsbürgergemeinden vom 19. Dezember 1978 (SAR 171.200).
+25)
+SAR 210.100
+26)
+AGS Bd. 3 S. 40; aufgehoben (AGS Bd. 14 S. 508 und 515).
+27)
+AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
+
+43
+
+171.100
+4 Beim
+
+Übergang zum neuen Rechnungsmodell werden die Vergleichszahlen zu
 Budget und Rechnung nach den Vorgaben des zuständigen Departements erstellt.
 5 Gemeinden, die auf den Zeitpunkt des Inkrafttretens die Anforderungen der Mindestkapitalisierung gemäss § 88h nicht erfüllen, kann der Regierungsrat auf Gesuch
 hin für die Dauer von maximal fünf Jahren die in der Verordnung festgesetzte Limite reduzieren.
@@ -1805,14 +1817,6 @@ Vorschriften.
 2012 oder später in Kraft treten.
 2 § 8b findet auf Gemeindezusammenschlüsse Anwendung, die am 1. Januar 2012
 oder später in Kraft treten. *
-
-27)
-
-AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
-
-43
-
-171.100
 § 121 * VIII. Übergangsbestimmung zur Änderung vom 12. September 2023
 1 Betroffene Gemeindebürgerinnen und -bürger können innert zwei Jahren nach Inkrafttreten der Änderung beim zuständigen Regionalen Zivilstandsamt gegen Gebühr
 die Anführung ihres bisherigen, durch Gemeindezusammenschluss, Umgemeindung
@@ -2265,8 +2269,8 @@ Inkrafttreten
 01.07.2011
 01.01.2013
 01.01.2013
-01.01.2013
 01.07.2011
+01.01.2013
 01.05.2012
 01.01.2012
 01.01.2012
@@ -2403,8 +2407,8 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 eingefügt
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -3221,6 +3225,12 @@ Beschluss
 12.09.2023
 12.09.2023
 12.09.2023
+17.06.2025
+17.06.2025
+17.06.2025
+17.06.2025
+17.06.2025
+17.06.2025
 
 Inkrafttreten
 01.01.2023
@@ -3229,6 +3239,12 @@ Inkrafttreten
 01.07.2024
 01.07.2024
 01.07.2024
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 § 77b Abs. 1
@@ -3237,12 +3253,24 @@ Element
 § 11 Abs. 2
 § 11 Abs. 3
 § 121
+§ 42 Abs. 2
+§ 42 Abs. 4
+§ 69 Abs. 1
+§ 69 Abs. 2
+§ 69 Abs. 3
+§ 69 Abs. 4
 
 Änderung
 geändert
 geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -3253,6 +3281,12 @@ AGS Fundstelle
 2024/03-03
 2024/03-03
 2024/03-03
+2025/08-04
+2025/08-04
+2025/08-04
+2025/08-04
+2025/08-04
+2025/08-04
 
 49
 
@@ -3602,6 +3636,8 @@ Element
 § 40 Abs. 2
 § 40 Abs. 3
 § 41
+§ 42 Abs. 2
+§ 42 Abs. 4
 § 44
 § 45 Abs. 1
 § 45 Abs. 2
@@ -3635,8 +3671,12 @@ Element
 § 65 Abs. 4
 § 65 Abs. 5
 § 66 Abs. 4
+§ 69 Abs. 1
 § 69 Abs. 1, lit. a)
 § 69 Abs. 1, lit. c)
+§ 69 Abs. 2
+§ 69 Abs. 3
+§ 69 Abs. 4
 § 71 Abs. 2
 Titel 2.4.
 § 71a
@@ -3653,12 +3693,6 @@ Titel 2.4.
 § 77b
 § 77b Abs. 1
 § 77b Abs. 3
-§ 79 Abs. 3
-§ 81 Abs. 1
-§ 81 Abs. 2
-Titel 3.2bis
-§ 82a
-Titel 3.3.
 
 Beschluss
 20.05.2003
@@ -3671,6 +3705,8 @@ Beschluss
 16.05.2000
 21.09.2010
 29.11.1983
+17.06.2025
+17.06.2025
 02.07.2002
 21.09.2010
 21.09.2010
@@ -3704,8 +3740,12 @@ Beschluss
 07.06.2011
 18.01.2022
 10.03.1992
+17.06.2025
 08.05.2012
 22.03.2022
+17.06.2025
+17.06.2025
+17.06.2025
 10.12.2019
 18.01.2005
 18.01.2005
@@ -3722,12 +3762,6 @@ Beschluss
 21.09.2010
 22.03.2022
 22.03.2022
-06.03.2018
-06.03.2018
-06.03.2018
-06.03.2018
-06.03.2018
-06.03.2018
 
 Inkrafttreten
 01.01.2004
@@ -3740,6 +3774,8 @@ Inkrafttreten
 01.04.2001
 01.07.2011
 01.07.1984
+01.01.2026
+01.01.2026
 01.01.2003
 01.07.2011
 01.07.2011
@@ -3773,8 +3809,12 @@ Inkrafttreten
 01.05.2012
 01.01.2023
 01.01.1993
+01.01.2026
 01.01.2014
 01.01.2023
+01.01.2026
+01.01.2026
+01.01.2026
 01.01.2022
 01.01.2006
 01.01.2006
@@ -3791,12 +3831,6 @@ Inkrafttreten
 01.07.2011
 01.01.2023
 01.01.2023
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
 
 Änderung
 Titel geändert
@@ -3809,6 +3843,8 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -3845,6 +3881,10 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -3859,12 +3899,6 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 
 AGS Fundstelle
@@ -3878,6 +3912,8 @@ AGS Fundstelle
 2000 S. 245
 2011/3-08
 Bd. 11 S. 216
+2025/08-04
+2025/08-04
 2002 S. 384
 2011/3-08
 2011/3-08
@@ -3911,8 +3947,12 @@ Bd. 11 S. 216
 2012/2-02
 2022/18-03
 Bd. 14 S. 189
+2025/08-04
 2013/7-01
 2022/15-04
+2025/08-04
+2025/08-04
+2025/08-04
 2021/12-03
 2005 S. 690
 2005 S. 690
@@ -3929,17 +3969,17 @@ Bd. 14 S. 189
 2011/3-06
 2022/15-04
 2022/15-04
-2018/7-03
-2018/7-03
-2018/7-03
-2018/7-03
-2018/7-03
-2018/7-03
 
 51
 
 171.100
 Element
+§ 79 Abs. 3
+§ 81 Abs. 1
+§ 81 Abs. 2
+Titel 3.2bis
+§ 82a
+Titel 3.3.
 § 83 Abs. 1
 § 83 Abs. 2
 § 83 Abs. 3
@@ -4001,16 +4041,16 @@ Titel 4.3ter.
 § 91d
 § 91d Abs. 1
 § 91e
-§ 91f
-§ 91f Abs. 1
-§ 91f Abs. 1bis
-§ 91f Abs. 2
-§ 91g
-§ 92
 
 52
 
 Beschluss
+06.03.2018
+06.03.2018
+06.03.2018
+06.03.2018
+06.03.2018
+06.03.2018
 06.03.2018
 06.03.2018
 06.03.2018
@@ -4072,14 +4112,14 @@ Beschluss
 08.05.2012
 06.03.2018
 08.05.2012
-08.05.2012
-06.03.2018
-06.03.2018
-06.03.2018
-08.05.2012
-08.05.2012
 
 Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4141,14 +4181,14 @@ Inkrafttreten
 01.01.2014
 01.01.2019
 01.01.2014
-01.01.2014
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2014
-01.01.2014
 
 Änderung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -4210,14 +4250,14 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
 
 AGS Fundstelle
+2018/7-03
+2018/7-03
+2018/7-03
+2018/7-03
+2018/7-03
+2018/7-03
 2018/7-03
 2018/7-03
 2018/7-03
@@ -4279,15 +4319,15 @@ AGS Fundstelle
 2013/7-01
 2018/7-03
 2013/7-01
-2013/7-01
-2018/7-03
-2018/7-03
-2018/7-03
-2013/7-01
-2013/7-01
 
 171.100
 Element
+§ 91f
+§ 91f Abs. 1
+§ 91f Abs. 1bis
+§ 91f Abs. 2
+§ 91g
+§ 92
 Titel 4.3quater.
 § 92a
 § 92b
@@ -4349,14 +4389,14 @@ Titel 4.5bis.
 § 109
 § 109 Abs. 3
 § 110
-§ 112
-§ 112 Abs. 3
-§ 112 Abs. 3
-§ 112 Abs. 4
-§ 112 Abs. 4
-§ 117a
 
 Beschluss
+08.05.2012
+06.03.2018
+06.03.2018
+06.03.2018
+08.05.2012
+08.05.2012
 08.05.2012
 08.05.2012
 08.05.2012
@@ -4418,14 +4458,14 @@ Beschluss
 04.12.2007
 04.12.2007
 04.12.2007
-18.03.2008
-02.07.2002
-16.03.2010
-18.03.2008
-16.03.2010
-20.05.2003
 
 Inkrafttreten
+01.01.2014
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2014
+01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -4487,14 +4527,14 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
-01.01.2009
-01.01.2003
-01.01.2011
-01.01.2009
-01.01.2011
-01.01.2004
 
 Änderung
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -4556,14 +4596,14 @@ aufgehoben
 totalrevidiert
 aufgehoben
 aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 
 AGS Fundstelle
+2013/7-01
+2018/7-03
+2018/7-03
+2018/7-03
+2013/7-01
+2013/7-01
 2013/7-01
 2013/7-01
 2013/7-01
@@ -4625,17 +4665,17 @@ AGS Fundstelle
 2008 S. 359
 2008 S. 359
 2008 S. 359
-2008 S. 415
-2002 S. 379
-2010/5-03
-2008 S. 415
-2010/5-03
-2003 S. 300
 
 53
 
 171.100
 Element
+§ 112
+§ 112 Abs. 3
+§ 112 Abs. 3
+§ 112 Abs. 4
+§ 112 Abs. 4
+§ 117a
 § 117b
 § 119
 § 119
@@ -4646,6 +4686,12 @@ Element
 54
 
 Beschluss
+18.03.2008
+02.07.2002
+16.03.2010
+18.03.2008
+16.03.2010
+20.05.2003
 08.05.2012
 21.09.2010
 21.09.2010
@@ -4654,6 +4700,12 @@ Beschluss
 12.09.2023
 
 Inkrafttreten
+01.01.2009
+01.01.2003
+01.01.2011
+01.01.2009
+01.01.2011
+01.01.2004
 01.01.2014
 01.07.2011
 01.01.2013
@@ -4662,6 +4714,12 @@ Inkrafttreten
 01.07.2024
 
 Änderung
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 aufgehoben
@@ -4670,6 +4728,12 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2008 S. 415
+2002 S. 379
+2010/5-03
+2008 S. 415
+2010/5-03
+2003 S. 300
 2013/7-01
 2011/3-05
 2011/3-05
