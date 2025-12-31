@@ -4,8 +4,8 @@ sr: "412.101.220.70"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/602"
 title: "Ordonnance du SEFRI du 17 octobre 2017 sur la formation professionnelle initiale de technicienne-dentiste/technicien-dentiste avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/602/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-602-20240401-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/602/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-602-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale de technicienne‑dentiste/technicien-dentiste avec certificat fédéral de capacité (CFC)[^1]*
 
-du 17 octobre 2017 (État le 1<sup>er</sup> avril 2024)
+du 17 octobre 2017 (État le 1<sup>er</sup> janvier 2026)
 
 | 54104 | Technicienne-dentiste CFC / Technicien-dentiste CFC Zahntechnikerin EFZ / Zahntechniker EFZ Odontotecnica AFC / Odontotecnico AFC |
 |---|---|
@@ -125,7 +125,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^7] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent admettre des langues d’enseignement supplémentaires.
 
@@ -155,7 +155,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^8] édicté par les organisations du monde du travail compétentes est disponible à l’entrée en vigueur de la présente ordonnance.[^9]
+<sup>1</sup> Un plan de formation[^9] édicté par les organisations du monde du travail compétentes est disponible à l’entrée en vigueur de la présente ordonnance.[^10]
 
 <sup>2</sup>
 
@@ -251,7 +251,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
   - 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
   - 2. la personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation,
   - 3. le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aide,
-  - 4.[^10] le domaine de qualification porte sur les domaines de compétences opérationnelles ci-après et l’entretien professionnel d’une durée de 40 minutes assortis des pondérations suivantes:
+  - 4.[^11] le domaine de qualification porte sur les domaines de compétences opérationnelles ci-après et l’entretien professionnel d’une durée de 40 minutes assortis des pondérations suivantes:
 
 | Point d’appré-ciation | Domaine de compétences opérationnelles | Pondération |
 |---|---|---|
@@ -260,9 +260,10 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3 | Organisation du processus de travail Réalisation de travaux de suivi, de prestations de services, de réparations et de modifications | 10 % |
 | 4 | Entretien professionnel | 10 % |
 
-- b. «connaissances professionnelles» d’une durée de 3 heures et 20 minutes. Les règles suivantes s’appliquent:
-- 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
-- 2. le domaine de qualification fait l’objet d’un examen écrit et porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations et des durées suivantes:
+- b.
+  «connaissances professionnelles» d’une durée de 3 heures et 20 minutes. Les règles suivantes s’appliquent:
+  - 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
+  - 2. le domaine de qualification fait l’objet d’un examen écrit et porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations et des durées suivantes:
 
 | Point d’appré-ciation | Domaine de compétences opérationnelles | Durée d’examen | Pondération |
 |---|---|---|---|
@@ -271,7 +272,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3 | Organisation du processus de travail Fabrication de prothèses fixes | 80 min. | 40 % |
 | 4 | Organisation du processus de travail Fabrication d’appareils orthodontiques et de gouttières | 20 min. | 10 % |
 
-- c. «culture générale»; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
+- c. «culture générale»; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^12] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -389,7 +390,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 30 novembre 2007 sur la formation professionnelle initiale de technicienne-dentiste/technicien-dentiste avec certificat fédéral de capacité (CFC)[^12] est abrogée.
+L’ordonnance du SEFRI du 30 novembre 2007 sur la formation professionnelle initiale de technicienne-dentiste/technicien-dentiste avec certificat fédéral de capacité (CFC)[^14] est abrogée.
 
 ###### Art. 26 Dispositions transitoires et première application de dispositions particulières
 
@@ -409,9 +410,11 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 [^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^5]: RS 822.115
 [^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^7]: RS 412.101.241
-[^8]: Le plan de formation du 17 octobre 2017 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 165).
+[^7]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^8]: RS 412.101.241
+[^9]: Le plan de formation du 17 octobre 2017 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
 [^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 165).
-[^11]: RS 412.101.241
-[^12]: [RO 2008 105]
+[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 165).
+[^12]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^13]: RS 412.101.241
+[^14]: [RO 2008 105]

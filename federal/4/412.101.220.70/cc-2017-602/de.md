@@ -4,8 +4,8 @@ sr: "412.101.220.70"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/602"
 title: "Verordnung des SBFI vom 17. Oktober 2017 über die berufliche Grundbildung Zahntechnikerin/Zahntechniker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/602/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2017-602-20240401-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/602/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2017-602-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<br>über die berufliche Grundbildung <br>Zahntechnikerin/Zahntechniker <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 17. Oktober 2017 (Stand am 1. April 2024)
+vom 17. Oktober 2017 (Stand am 1. Januar 2026)
 
 | 54104 | Zahntechnikerin EFZ / Zahntechniker EFZ Technicienne-dentiste CFC / <br>Technicien-dentiste CFC Odontotecnica AFC / Odontotecnico AFC |
 |---|---|
@@ -125,7 +125,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -155,7 +155,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisationen der Arbeitswelt vor.[^8]
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisationen der Arbeitswelt vor.[^9]
 
 <sup>2</sup>
 
@@ -251,7 +251,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
   - 1. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
   - 2. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen.
   - 3. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
-  - 4.[^9] Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche sowie das Fachgespräch im Umfang von 40 Minuten mit den nachstehenden Gewichtungen:
+  - 4.[^10] Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche sowie das Fachgespräch im Umfang von 40 Minuten mit den nachstehenden Gewichtungen:
 
 | Position | Handlungskompetenzbereiche | Gewichtung |
 |---|---|---|
@@ -272,7 +272,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3 | Organisieren des Arbeitsprozesses Herstellen von festsitzendem Zahnersatz | 80 Min. | 40 % |
 | 4 | Organisieren des Arbeitsprozesses Herstellen kieferorthopädischer Apparaturen und Schienen | 20 Min. | 10 % |
 
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^11] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^12].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -390,7 +390,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 30. November 2007[^11] über die berufliche Grundbildung Zahntechnikerin/Zahntechniker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 30. November 2007[^13] über die berufliche Grundbildung Zahntechnikerin/Zahntechniker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -410,8 +410,10 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 [^4]: SR 822.115
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
-[^7]: Der Bildungsplan vom 17. Okt. 2017 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^8]: Fassung gemäss Ziff. I der V des SBFI vom 12. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 165).
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^8]: Der Bildungsplan vom 17. Okt. 2017 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
 [^9]: Fassung gemäss Ziff. I der V des SBFI vom 12. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 165).
-[^10]: SR 412.101.241
-[^11]: [AS 2008 105]
+[^10]: Fassung gemäss Ziff. I der V des SBFI vom 12. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 165).
+[^11]: SR 412.101.241
+[^12]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^13]: [AS 2008 105]
