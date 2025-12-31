@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/783"
 title: "Ordonnance du 30 novembre 2018 sur le système d'information relatif à l'admission à la circulation (OSIAC)"
 short: "OSIAC"
 lang: "fr"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/783/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2018-783-20250601-fr-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/783/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-783-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance <br>sur le système d’information relatif à l’admission <br>à l
 
 (OSIAC)
 
-du 30 novembre 2018 (État le 1<sup>er</sup> juin 2025)
+du 30 novembre 2018 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
-vu les art. 89*g*, al. 2, 89*h* et 106, al. 1, de la loi fédérale du 19 décembre 1958 sur la circulation routière (LCR)[^1], <br>vu les art. 8, al. 3, et 33, de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^2],[^3]
+vu les art. 89*g*, al. 2, 89*h* et 106, al. 1, de la loi fédérale du 19 décembre 1958 sur la circulation routière (LCR)[^1],<br>vu les art. 8, al. 3, et 33 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^2],<br>vu les art. 57*r* et 57*s* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^3],[^4]
 
 arrête:
 
@@ -55,25 +55,27 @@ Le SIAC se compose de quatre sous-systèmes qui aident les autorités fédérale
 
 ###### Art. 4 Contenu
 
-Le sous-système SIAC-Véhicules contient les données ci-après relatives aux véhicules immatriculés par les autorités suisses:
+Le sous-système SIAC-Véhicules contient les données ci-après relatives aux véhicules immatriculés par les autorités suisses ou à ceux qu’il est prévu d’immatriculer:[^5]
 
 - a. les données relatives au véhicule visées à l’annexe 1, ch. 1;
 - b. les données concernant le détenteur visées à l’annexe 1, ch. 2;
 - c. les données relatives à la plaque de contrôle visées à l’annexe 1, ch. 3.
 
-###### Art. 5 Compétence en matière de transmission des données
+###### Art. 5 Compétence en matière de saisie et de transmission des données[^6]
 
 <sup>1</sup> Les autorités de la Confédération et des cantons chargées de délivrer et de retirer les permis de circulation transmettent au SIAC les données relevant de leur domaine de compétence visées à l’art. 4 et toute modification de ces données.
 
+<sup>1bis</sup> L’OFROU saisit dans le SIAC les données relevant de son domaine de compétence et visées à l’art. 4 et toute modification de ces données. Il peut déclencher la transmission de ces données au SIAC.[^7]
+
 <sup>2</sup> Les constructeurs automobiles et les importateurs de véhicules transmettent au SIAC les données relatives aux véhicules visées à l’annexe 1, ch. 11 à 14.
 
-<sup>3</sup> Les organes de police et les organes douaniers chargés des tâches de police routière transmettent au SIAC les données du système de recherches informatisées de police (RIPOL) relatives à l’interdiction et à la levée d’interdiction des véhicules et des plaques de contrôle dont l’avis de recherche est publié, conformément à l’ordonnance RIPOL du 26 octobre 2016[^4].
+<sup>3</sup> Les organes de police et les organes douaniers chargés des tâches de police routière transmettent au SIAC les données du système de recherches informatisées de police (RIPOL) relatives à l’interdiction et à la levée d’interdiction des véhicules et des plaques de contrôle dont l’avis de recherche est publié, conformément à l’ordonnance RIPOL du 26 octobre 2016[^8].
 
-<sup>4</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^5] transmet au SIAC les données nécessaires au contrôle du dédouanement et à l’imposition selon la loi fédérale du 21 juin 1996 sur l’imposition des véhicules automobiles (Limpauto)[^6]. Il peut également confier cette tâche aux autorités chargées de délivrer et de retirer les permis de circulation.
+<sup>4</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^9] transmet au SIAC les données nécessaires au contrôle du dédouanement et à l’imposition selon la loi fédérale du 21 juin 1996 sur l’imposition des véhicules automobiles (Limpauto)[^10]. Il peut également confier cette tâche aux autorités chargées de délivrer et de retirer les permis de circulation.
 
 <sup>5</sup> L’autorité compétente au sein du Département fédéral de la défense, de la protection de la population et des sports transmet au SIAC les données nécessaires au rationnement des carburants, à la réquisition et à la location de véhicules pour l’armée, la protection civile et l’approvisionnement économique du pays.
 
-<sup>6</sup> Les assureurs transmettent au SIAC les données visées à l’annexe 1, let. A, ch. 2, de l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules[^7] et les données sur la suspension ou la cessation de l’assurance.
+<sup>6</sup> Les assureurs transmettent au SIAC les données visées à l’annexe 1, let. A, ch. 2, de l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules[^11] et les données sur la suspension ou la cessation de l’assurance.
 
 # Section 3 Sous-système SIAC-Personnes
 
@@ -103,7 +105,7 @@ Le sous-système SIAC-Personnes contient les données:
 
 <sup>1</sup> L’OFROU saisit dans le SIAC les données relatives aux cartes de conducteur et aux cartes d’entreprise visées à l’annexe 2, ch. 21 et 23, et toute modification de ces données.
 
-<sup>2</sup> Les autorités cantonales compétentes (art. 23, al. 1, de l’ordonnance du 19 juin 1995 sur les chauffeurs [OTR 1][^8]) transmettent au SIAC les données relatives aux cartes de contrôle visées à l’annexe 2, ch. 24 et toute modification de ces données.
+<sup>2</sup> Les autorités cantonales compétentes (art. 23, al. 1, de l’ordonnance du 19 juin 1995 sur les chauffeurs [OTR 1][^12]) transmettent au SIAC les données relatives aux cartes de contrôle visées à l’annexe 2, ch. 24 et toute modification de ces données.
 
 <sup>3</sup> L’OFDF transmet au SIAC les données relatives aux cartes d’atelier visées à l’annexe 2, ch. 22 et toute modification de ces données.
 
@@ -146,7 +148,7 @@ Aux fins prévues à l’art. 89*b*, let. h et i, LCR, l’OFROU peut:
 - b. apparier les données contenues dans le sous-système SIAC-Analyse avec des données issues du système d’analyse du système d’information relatif aux accidents de la route et les analyser;
 - c. apparier les données contenues dans le sous-système SIAC-Analyse avec d’autres données techniques et les analyser.
 
-<sup>2</sup> L’art. 14*a* de la loi du 9 octobre 1992 sur la statistique fédérale (LSF)[^9] régit les appariements avec les données de l’Office fédéral de la statistique (OFS) ou les données qui ont été recueillies dans le cadre de la LSF.
+<sup>2</sup> L’art. 14*a* de la loi du 9 octobre 1992 sur la statistique fédérale (LSF)[^13] régit les appariements avec les données de l’Office fédéral de la statistique (OFS) ou les données qui ont été recueillies dans le cadre de la LSF.
 
 # Section 6 Dispositions communes
 
@@ -162,7 +164,7 @@ Les données doivent être transmises au SIAC via les interfaces et selon les pr
 
 ###### Art. 16 Traitement des données et accès en ligne
 
-<sup>1</sup> ...[^10]
+<sup>1</sup> …[^14]
 
 <sup>2</sup> Les services pouvant accéder en ligne aux données du SIAC conformément à l’art. 89*e* LCR désignent les personnes habilitées à consulter les données.
 
@@ -175,9 +177,11 @@ L’OFROU publie chaque année:
 - a. une statistique concernant les autorisations de conduire;
 - b. une statistique sur les mesures administratives.
 
-<sup>2</sup> Il établit chaque année une liste des ateliers agréés et des cartes d’atelier correspondantes. Sont mentionnés dans la liste les ateliers agréés pour l’installation, le contrôle subséquent et la réparation de tachygraphes conformément à l’art. 101 de l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers[^11].
+<sup>2</sup> Il établit chaque année une liste des ateliers agréés et des cartes d’atelier correspondantes. Sont mentionnés dans la liste les ateliers agréés pour l’installation, l’inspection et la réparation de tachygraphes conformément à l’art. 101 de l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers[^15].[^16]
 
-<sup>3</sup> L’OFS publie la statistique des véhicules conformément à l’art. 127 de l’ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière[^12].
+<sup>3</sup> L’OFS publie la statistique des véhicules conformément à l’art. 127 de l’ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière[^17].
+
+<sup>4</sup> L’OFROU tient une liste publique des données techniques contenues dans le SIAC-Véhicules. Les coordonnées des importateurs et des titulaires de réceptions par type peuvent également être publiées dans la liste, pour autant que ceux-ci y consentent.[^18]
 
 ###### Art. 18 Communication des données
 
@@ -189,13 +193,15 @@ L’OFROU publie chaque année:
 
 <sup>4</sup> L’OFROU peut également mettre à la disposition du public des données anonymisées ou des données techniques.
 
-<sup>5</sup> La communication de données à des fins de statistique ou de recherche est régie par la LPD, l’ordonnance du 31 août 2022 relative à la loi fédérale sur la protection des données[^13], la LSF[^14] et l’ordonnance du 30 avril 2025 sur la statistique fédérale[^15].[^16]
+<sup>5</sup> La communication de données à des fins de statistique ou de recherche est régie par la LPD, l’ordonnance du 31 août 2022 relative à la loi fédérale sur la protection des données[^19], la LSF[^20] et l’ordonnance du 30 avril 2025 sur la statistique fédérale[^21].[^22]
 
 ###### Art. 19 Échange de données avec des autorités étrangères
 
 <sup>1</sup> Des données du SIAC peuvent être communiquées à des autorités étrangères pour autant qu’un traité international le prévoie.
 
-<sup>2</sup> L’échange de données avec les autorités étrangères compétentes est autorisé pour vérifier le caractère unique de la carte de conducteur selon l’art. 13*b*, al. 4, OTR 1[^17].
+<sup>2</sup> L’échange de données avec les autorités étrangères compétentes est autorisé pour vérifier le caractère unique de la carte de conducteur selon l’art. 13*b*, al. 4, OTR 1[^23].
+
+<sup>3</sup> L’OFROU peut se procurer les données nécessaires à l’immatriculation de véhicules auprès d’autorités étrangères, y compris par voie électronique.[^24]
 
 ###### Art. 20 Sécurité des données
 
@@ -278,7 +284,7 @@ Annexe 1
 ### 16 Autres données destinées à un usage précis (art. 89b LCR)
 
 - – Données relatives au blocage
-- – Données relatives au contrôle du dédouanement et de l’imposition selon la Limpauto[^18]
+- – Données relatives au contrôle du dédouanement et de l’imposition selon la Limpauto[^25]
 - – Données relatives à la perception de la redevance sur le trafic des poids lourds liée aux prestations
 - – Données relatives au rationnement des carburants, à la réquisition et à la location de véhicules pour l’armée, la protection civile et l’approvisionnement économique du pays
 
@@ -534,37 +540,44 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 23 août 2000 sur le registre des autorisations de conduire[^19];
-- 2. l’ordonnance du 18 octobre 2000 sur le registre ADMAS[^20];
-- 3. l’ordonnance du 3 septembre 2003 sur le registre MOFIS[^21];
-- 4. l’ordonnance du 29 mars 2006 sur le registre des cartes de tachygraphe[^22].
+- 1. l’ordonnance du 23 août 2000 sur le registre des autorisations de conduire[^26];
+- 2. l’ordonnance du 18 octobre 2000 sur le registre ADMAS[^27];
+- 3. l’ordonnance du 3 septembre 2003 sur le registre MOFIS[^28];
+- 4. l’ordonnance du 29 mars 2006 sur le registre des cartes de tachygraphe[^29].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^23]
+…[^30]
 
 [^1]: RS 741.01
 [^2]: RS 235.1
-[^3]: Nouvelle teneur selon l’annexe 2 ch. II 79 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^4]: RS 361.0
-[^5]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^6]: RS 641.51
-[^7]: RS 741.31
-[^8]: RS 822.221
-[^9]: RS 431.01
-[^10]: Abrogé par le ch. I de l’O du 16 août 2023, avec effet au 1er oct. 2023 (RO 2023 474).
-[^11]: RS 741.41
-[^12]: RS 741.51
-[^13]: RS 235.11
-[^14]: RS 431.01
-[^15]: RS 431.011
-[^16]: Nouvelle teneur selon l’annexe 3 ch. 11 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
-[^17]: RS 822.221
-[^18]: RS 641.51
-[^19]: [RO 2000 2300; 2002 3316; 2003 3375; 2004 5071; 2006 1685; 2007 105; 2010 1653; 2011 3903]
-[^20]: [RO 2000 2800; 2002 3320; 2004 2871, 5073, 2007 107, 5043; 2010 1655]
-[^21]: [RO 2003 3376; 2007 109; 2008 4943 ch. I 18; 2010 1657]
-[^22]: [RO 2006 1703; 2011 3911]
-[^23]: Les mod. peuvent être consultées au RO 2018 4997.
+[^3]: RS 172.010
+[^4]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 652).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 652).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 652).
+[^7]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 652).
+[^8]: RS 361.0
+[^9]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^10]: RS 641.51
+[^11]: RS 741.31
+[^12]: RS 822.221
+[^13]: RS 431.01
+[^14]: Abrogé par le ch. I de l’O du 16 août 2023, avec effet au 1er oct. 2023 (RO 2023 474).
+[^15]: RS 741.41
+[^16]: Nouvelle teneur de la phrase selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 652).
+[^17]: RS 741.51
+[^18]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 652).
+[^19]: RS 235.11
+[^20]: RS 431.01
+[^21]: RS 431.011
+[^22]: Nouvelle teneur selon l’annexe 3 ch. 11 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^23]: RS 822.221
+[^24]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 652).
+[^25]: RS 641.51
+[^26]: [RO 2000 2300; 2002 3316; 2003 3375; 2004 5071; 2006 1685; 2007 105; 2010 1653; 2011 3903]
+[^27]: [RO 2000 2800; 2002 3320; 2004 2871, 5073, 2007 107, 5043; 2010 1655]
+[^28]: [RO 2003 3376; 2007 109; 2008 4943 ch. I 18; 2010 1657]
+[^29]: [RO 2006 1703; 2011 3911]
+[^30]: Les mod. peuvent être consultées au RO 2018 4997.
