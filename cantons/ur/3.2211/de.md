@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "3.2211"
 title: "Gesetz über die direkten Steuern im Kanton Uri"
 lang: "de"
-version: "2025-01-01"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/3.2211/versions/1087/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/3.2211/versions/1107/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18010"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die direkten Steuern im Kanton Uri
 
 (Steuergesetz, StG)
 
-Vom 26.09.2010 (Stand 01.01.2025)
+Vom 26.09.2010 (Stand 01.01.2026)
 
 Das Volk des Kantons Uri,
 
@@ -420,10 +420,10 @@ beschliesst:
 - g) \* die Zahlung von Genugtuungssummen und Integritätsentschädigungen
 - h) die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 - i) \* die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Geldspielgesetz (SR 935.51) zugelassen sind, sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit stammen
-- ia) \* die einzelnen Gewinne bis zu einem Betrag von 1'070'400 Franken aus der Teilnahme an Grossspielen, die nach dem Geldspielgesetz (SR 935.51) zugelassen sind
+- ia) \* die einzelnen Gewinne bis zu einem Betrag von 1'071'000 Franken aus der Teilnahme an Grossspielen, die nach dem Geldspielgesetz (SR 935.51) zugelassen sind
 - ib) \* die Gewinne aus Kleinspielen, die nach dem Geldspielgesetz (SR 935.51) zugelassen sind
 - k) die Kapitalgewinne auf beweglichem Privatvermögen
-- l) \* der Sold der Milizfeuerwehrleute bis zum Betrag von jährlich 5'300 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt
+- l) \* der Sold der Milizfeuerwehrleute bis zum Betrag von jährlich 5'400 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt
 - m) \* die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Artikel 1 Absatz 2 Buchstabe d und e des Geldspielgesetzes (SR 935.51) diesem nicht unterstehen, sofern die Grenze von 1'100 Franken nicht überschritten wird
 - n) \* Einkünfte aufgrund des Bundesgesetzes über Überbrückungsleistungen für ältere Arbeitslose (SR 837.2)
 
@@ -572,7 +572,7 @@ beschliesst:
 <sup>1</sup> Vom Reineinkommen werden abgezogen:
 
 - a) \* 8'500 Franken für jedes minderjährige oder in der beruflichen oder schulischen Ausbildung stehende Kind, für dessen Unterhalt die steuerpflichtige Person sorgt; werden die Eltern getrennt besteuert, so werden die Abzüge nach Buchstaben a bis c hälftig aufgeteilt, wenn das Kind unter gemeinsamer elterlicher Sorge steht und keine Unterhaltsbeiträge nach Artikel 38 Absatz 1 Buchstabe c für das Kind geltend gemacht werden
-- b) \* zusätzlich zu Buchstabe a 4'500 Franken für jedes nach der Volksschule in beruflicher oder schulischer Ausbildung stehende Kind mit auswärtiger Verpflegung, für dessen Unterhalt die steuerpflichtige Person sorgt. Der Abzug ist um die 15'000 Franken übersteigenden Einkünfte des Kindes sowie die ausbezahlten Stipendien zu kürzen. Der Abzug wird pro rata gewährt
+- b) \* zusätzlich zu Buchstabe a 4'600 Franken für jedes nach der Volksschule in beruflicher oder schulischer Ausbildung stehende Kind mit auswärtiger Verpflegung, für dessen Unterhalt die steuerpflichtige Person sorgt. Der Abzug ist um die 15'000 Franken übersteigenden Einkünfte des Kindes sowie die ausbezahlten Stipendien zu kürzen. Der Abzug wird pro rata gewährt
 - c) \* zusätzlich zu Buchstabe a 13'500 Franken für jedes nach der Volksschule in beruflicher oder schulischer Ausbildung stehende Kind mit auswärtiger Verpflegung und Unterkunft, für dessen Unterhalt die steuerpflichtige Person sorgt. Der Abzug ist um die 15'000 Franken übersteigenden Einkünfte des Kindes sowie die ausbezahlten Stipendien zu kürzen. Der Abzug wird pro rata gewährt
 - d) \* 3'200 Franken für jede erwerbsunfähige oder beschränkt erwerbsfähige Person, an deren Unterhalt die steuerpflichtige Person mindestens in der Höhe des Abzuges beiträgt. Der Abzug kann nicht beansprucht werden für den Ehegatten und für Kinder, für die ein Abzug nach Buchstabe a oder Artikel 38 Absatz 1 Buchstabe c gewährt wird
 - e) \* 26'900 Franken für Ehepaare, die in rechtlich und tatsächlich ungetrennter Ehe leben
@@ -711,9 +711,9 @@ beschliesst:
 
 <sup>1</sup> Vom Reinvermögen werden abgezogen:
 
-- a) \* 211'500 Franken für Ehepaare, die in rechtlich und tatsächlich ungetrennter Ehe leben
+- a) \* 211'700 Franken für Ehepaare, die in rechtlich und tatsächlich ungetrennter Ehe leben
 - b) 105'800 Franken für alle übrigen steuerpflichtigen Personen
-- c) 31'700 Franken für jedes nicht selbstständig besteuerte Kind
+- c) \* 31'800 Franken für jedes nicht selbstständig besteuerte Kind
 
 <sup>2</sup> Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgelegt.
 
@@ -3059,6 +3059,11 @@ AB 16.07.2010
 | 23.09.2024 | 01.01.2025 | Artikel 56 Abs. 1, a) | geändert | AB 25.10.2024 |
 | 23.09.2024 | 01.01.2025 | Artikel 56 Abs. 1, a) | geändert | AB 25.10.2024 |
 | 23.09.2024 | 01.01.2025 | Artikel 56 Abs. 1, a) | geändert | AB 25.10.2024 |
+| 23.09.2025 | 01.01.2026 | Artikel 29 Abs. 1, ia) | geändert | AB 07.11.2025 |
+| 23.09.2025 | 01.01.2026 | Artikel 29 Abs. 1, l) | geändert | AB 07.11.2025 |
+| 23.09.2025 | 01.01.2026 | Artikel 41 Abs. 1, b) | geändert | AB 07.11.2025 |
+| 23.09.2025 | 01.01.2026 | Artikel 56 Abs. 1, a) | geändert | AB 07.11.2025 |
+| 23.09.2025 | 01.01.2026 | Artikel 56 Abs. 1, c) | geändert | AB 07.11.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -3103,9 +3108,11 @@ AB 16.07.2010
 | Artikel 29 Abs. 1, i) | 20.10.2019 | 01.01.2020 | geändert | AB 28.06.2019 |
 | Artikel 29 Abs. 1, ia) | 20.10.2019 | 01.01.2020 | eingefügt | AB 28.06.2019 |
 | Artikel 29 Abs. 1, ia) | 23.09.2024 | 01.01.2025 | geändert | AB 25.10.2024 |
+| Artikel 29 Abs. 1, ia) | 23.09.2025 | 01.01.2026 | geändert | AB 07.11.2025 |
 | Artikel 29 Abs. 1, ib) | 20.10.2019 | 01.01.2020 | eingefügt | AB 28.06.2019 |
 | Artikel 29 Abs. 1, l) | 18.10.2015 | 01.01.2016 | eingefügt | AB 05.06.2015 |
 | Artikel 29 Abs. 1, l) | 02.11.2023 | 01.01.2024 | geändert | AB 01.12.2023 |
+| Artikel 29 Abs. 1, l) | 23.09.2025 | 01.01.2026 | geändert | AB 07.11.2025 |
 | Artikel 29 Abs. 1, m) | 18.10.2015 | 01.01.2016 | eingefügt | AB 05.06.2015 |
 | Artikel 29 Abs. 1, m) | 20.10.2019 | 01.01.2020 | geändert | AB 28.06.2019 |
 | Artikel 29 Abs. 1, m) | 02.11.2023 | 01.01.2024 | geändert | AB 01.12.2023 |
@@ -3140,6 +3147,7 @@ AB 16.07.2010
 | Artikel 39 Abs. 1, b) | 18.10.2015 | 01.01.2016 | aufgehoben | AB 05.06.2015 |
 | Artikel 41 Abs. 1, a) | 23.09.2024 | 01.01.2025 | geändert | AB 25.10.2024 |
 | Artikel 41 Abs. 1, b) | 02.11.2023 | 01.01.2024 | geändert | AB 01.12.2023 |
+| Artikel 41 Abs. 1, b) | 23.09.2025 | 01.01.2026 | geändert | AB 07.11.2025 |
 | Artikel 41 Abs. 1, c) | 23.09.2024 | 01.01.2025 | geändert | AB 25.10.2024 |
 | Artikel 41 Abs. 1, d) | 23.09.2024 | 01.01.2025 | geändert | AB 25.10.2024 |
 | Artikel 41 Abs. 1, e) | 23.09.2024 | 01.01.2025 | geändert | AB 25.10.2024 |
@@ -3153,6 +3161,8 @@ AB 16.07.2010
 | Artikel 56 Abs. 1, a) | 23.09.2024 | 01.01.2025 | geändert | AB 25.10.2024 |
 | Artikel 56 Abs. 1, a) | 23.09.2024 | 01.01.2025 | geändert | AB 25.10.2024 |
 | Artikel 56 Abs. 1, a) | 23.09.2024 | 01.01.2025 | geändert | AB 25.10.2024 |
+| Artikel 56 Abs. 1, a) | 23.09.2025 | 01.01.2026 | geändert | AB 07.11.2025 |
+| Artikel 56 Abs. 1, c) | 23.09.2025 | 01.01.2026 | geändert | AB 07.11.2025 |
 | Artikel 58 Abs. 4, b) | 25.11.2018 | 01.01.2019 | geändert | AB 01.06.2018 |
 | Artikel 58 Abs. 4, c) | 18.10.2015 | 01.01.2016 | geändert | AB 05.06.2015 |
 | Titel 2.5 | 20.10.2019 | 01.01.2020 | geändert | AB 28.06.2019 |
