@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1950/471_491_479"
 title: "Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA)"
 short: "LNA"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20250101-it-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla navigazione aerea
 
 (LNA[^1])
 
-del 21 dicembre 1948 (Stato 1° gennaio 2025)
+del 21 dicembre 1948 (Stato 1° gennaio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1000,11 +1000,11 @@ Per stabilire le tasse l’esercente dell’aeroporto tiene segnatamente conto d
 
 <sup>2</sup> Provvede all’istituzione e all’esercizio di un’interfaccia nazionale di registrazione dei dati contenente tutti i dati aeronautici secondo il capoverso 1. Può delegare questo compito a una persona giuridica di diritto privato. Quest’ultima sottostà alla vigilanza dell’UFAC.
 
-<sup>3</sup> e <sup>4</sup> …[^170]
+<sup>3 e <sup>4</sup></sup> …[^170]
 
 ##### 2. Delega di servizi della sicurezza aerea a una società
 
-###### Art. 40a<sup>bis</sup>[^171]
+###### Art. 40a<sup>bis</sup> [^171]
 
 <sup>1</sup> Il Consiglio federale può affidare integralmente o parzialmente il servizio civile e il servizio militare della sicurezza aerea a una società anonima.
 
@@ -1043,7 +1043,7 @@ Previa autorizzazione dell’UFAC, la società può:
 
 ##### 3a. Delega della fornitura di servizi della sicurezza aerea locali
 
-###### Art. 40b<sup>bis</sup>[^174]
+###### Art. 40b<sup>bis</sup> [^174]
 
 <sup>1</sup> Il Consiglio federale può delegare la fornitura di servizi della sicurezza aerea locali all’esercente di un aerodromo.
 
@@ -1678,7 +1678,7 @@ L’atto è parimenti punibile se è stato commesso all’estero a bordo:
 
 #### IIa. Altre disposizioni penali
 
-###### Art. 91<sup>bis</sup>[^253]
+###### Art. 91<sup>bis</sup> [^253]
 
 Le disposizioni speciali della legge federale del 22 marzo 1974[^254] sul diritto penale amministrativo (art. 14 a 18) sono applicabili.
 
@@ -1773,7 +1773,7 @@ Sempre che non sia d’intralcio al procedimento penale, essi informano l’UFAC
 
 #### V. Provve dimenti per prevenire attentati
 
-###### Art. 100<sup>bis</sup>[^285]
+###### Art. 100<sup>bis</sup> [^285]
 
 <sup>1</sup> Ove esistano sospetti che possa essere commesso un attentato su un aeromobile in partenza dalla Svizzera, il comandante di polizia competente per l’aerodromo ha diritto di ordinare un controllo e, all’occorrenza, la perquisizione dell’aeromobile. Su richiesta della polizia cantonale, l’equipaggio e il personale dell’infrastruttura sono tenuti a coadiuvare gli organi di polizia nell’esecuzione di tali provvedimenti.
 
@@ -1787,7 +1787,7 @@ Sempre che non sia d’intralcio al procedimento penale, essi informano l’UFAC
 
 #### VI. Accertamento dell’ebrietà e di altri stati analoghi
 
-###### Art. 100<sup>ter</sup>[^289]
+###### Art. 100<sup>ter</sup> [^289]
 
 <sup>1</sup> I membri dell’equipaggio che presentano indizi di ebrietà o di influsso di narcotici o di sostanze psicotrope sono sottoposti a un esame adeguato.[^290]
 
@@ -1829,21 +1829,9 @@ Sempre che non sia d’intralcio al procedimento penale, essi informano l’UFAC
 
 La Confederazione può partecipare a imprese esercitanti aerodromi e a imprese di trasporto aereo se siffatta partecipazione è giustificata dall’interesse generale.
 
-## IIa. Aiuti finanziari della Confederazione a seguito della pandemia di COVID-19
+## IIa. ...
 
 ###### Art. 102a[^302]
-
-<sup>1</sup>
-
-Se, a seguito della pandemia di COVID-19, l’esercizio continuo e ordinato degli aeroporti nazionali non può essere garantito altrimenti, la Confederazione può:
-
-- a. partecipare temporaneamente, insieme a imprese esercitanti aerodromi, a società per garantire la fornitura di prestazioni nei settori delle operazioni di assistenza a terra e della manutenzione di aeromobili, oppure concedere mutui, fideiussioni o garanzie a tali società;
-- b. concedere mutui, fideiussioni o garanzie alle imprese che forniscono prestazioni nei settori delle operazioni di assistenza a terra e della manutenzione di aeromobili;
-- c. concedere mutui, fideiussioni o garanzie agli aeroporti nazionali.
-
-<sup>2</sup> Il Consiglio federale, assicurandosi che siano fornite garanzie adeguate, disciplina le condizioni per la partecipazione della Confederazione e per l’erogazione di ulteriori aiuti finanziari, nonché le condizioni e gli oneri relativi ai mutui, alle fideiussioni e alle garanzie. Provvede affinché gli aiuti finanziari siano impiegati esclusivamente per garantire le prestazioni in Svizzera.
-
-<sup>3</sup> La concessione di aiuti finanziari a imprese estere o sotto controllo estero è subordinata alla condizione che siano garantiti pari diritti di partecipazione o misure di protezione equivalenti. Il Consiglio federale disciplina i dettagli.
 
 ## III. Esame degli aiuti pubblici
 
@@ -1859,7 +1847,7 @@ La Commissione della concorrenza esamina la compatibilità con l’articolo 13 d
 
 <sup>2</sup> Nel suo esame la Commissione della concorrenza è indipendente dal Consiglio federale e dall’Amministrazione.
 
-<sup>3</sup> Le autorità competenti per la decisione tengono conto del risultato di tale esame.
+<sup>3</sup> Le autorità competenti per la decisione tengono conto del risultato di tale esame. <br>
 
 ## IV. Istruzione e formazione continua in aeronautica[^306]
 
@@ -1910,7 +1898,7 @@ Sono fatte salve le disposizioni della legislazione sulle telecomunicazioni.
 
 <sup>1</sup> Sono riservate le disposizioni della legislazione doganale.
 
-<sup>2</sup> Chi esercita un aerodromo o un idroscalo è tenuto a mettere a disposizione i locali necessari per le operazioni doganali.<br>
+<sup>2</sup> Chi esercita un aerodromo o un idroscalo è tenuto a mettere a disposizione i locali necessari per le operazioni doganali.
 
 ## III. Aviazione militare
 
@@ -2112,343 +2100,343 @@ IV–V[^337]
 
 <sup>3</sup> Il Consiglio federale stabilisce quali importi possono essere trasferiti e tra quali categorie.
 
-[^1]: Abbreviazione introdotta dal n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978 (RU 1977 2110; FF 1976 III 1235).
+[^1]: Abbreviazione introdotta dalla cifra I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978 (RU 1977 2110; FF 1976 III 1235).
 [^2]: [CS 1 3]. A queste disp. corrispondono ora gli art. 87 e 92 della Cost. del 18 apr. 1999 (RS 101).
-[^3]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^3]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
 [^4]: FF 1945 481
-[^5]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^6]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^7]: Nuova espr. giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263). Di detta mod. è tenuto conto in tutto il presente testo.
-[^8]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^5]: Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^6]: Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^7]: Nuova espr. giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263). Di detta mod. è tenuto conto in tutto il presente testo.
+[^8]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^9]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° ago. 2023 (RU 2022 725; FF 2021 2198).
 [^10]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° ago. 2023 (RU 2022 725; FF 2021 2198).
 [^11]: Introdotto dall’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° ago. 2023 (RU 2022 725; FF 2021 2198).
-[^12]: Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^13]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^14]: Introdotta dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^12]: Introdotto dalla cifra I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^13]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^14]: Introdotta dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^15]: Introdotta dall’all. n. 3 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 (RU 2024 376; FF 2022 2651).
-[^16]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^16]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^17]: RS 170.32
-[^18]: Introdotta dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
-[^19]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^18]: Introdotta dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
+[^19]: Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
 [^20]: Originario art. 3bis.
-[^21]: Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
-[^22]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^23]: Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° giu. 2006 (RU 2006 1989; FF 2005 3479).
-[^24]: Introdotta dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^25]: Introdotta dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^26]: Introdotta dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^27]: Introdotta dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^28]: Introdotta dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^29]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^30]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^31]: Abrogato dal n. I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^32]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^21]: Introdotto dalla cifra I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
+[^22]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^23]: Nuovo testo giusta la cifra I della LF del 16 dic. 2005, in vigore dal 1° giu. 2006 (RU 2006 1989; FF 2005 3479).
+[^24]: Introdotta dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^25]: Introdotta dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^26]: Introdotta dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^27]: Introdotta dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^28]: Introdotta dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^29]: Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^30]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^31]: Abrogato dalla cifra I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^32]: Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
 [^33]: Nuovo testo giusta l’all. n. 82 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^34]: Abrogato dal n. I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^35]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^34]: Abrogato dalla cifra I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^35]: Introdotto dalla cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
 [^36]: RS 0.748.0
-[^37]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^38]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^39]: Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
-[^40]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° set. 2014 (RU 2011 1119, 2014 1337; FF 2009 4263).
-[^41]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° set. 2014 (RU 2011 1119, 2014 1337; FF 2009 4263).
+[^37]: Introdotto dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^38]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^39]: Nuovo testo giusta la cifra I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
+[^40]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° set. 2014 (RU 2011 1119, 2014 1337; FF 2009 4263).
+[^41]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° set. 2014 (RU 2011 1119, 2014 1337; FF 2009 4263).
 [^42]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° ago. 2023 (RU 2022 725; FF 2021 2198).
-[^43]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^43]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
 [^44]: Nuovo testo giusta l’all. n. 27 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^45]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^46]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^47]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
-[^48]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626).
-[^49]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626).
-[^50]: Nuovo testo giusta il n. I della LF del 14 giu. 1963, in vigore dal 1° mag. 1964 (RU 1964 317; BBl 1962 II 717 ediz. ted., FF 1962 II 713 ediz. franc.).
-[^51]: Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978 (RU 1977 2110; FF 1976 III 1235).
-[^52]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^45]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^46]: Introdotto dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^47]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
+[^48]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626).
+[^49]: Introdotto dalla cifra I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626).
+[^50]: Nuovo testo giusta la cifra I della LF del 14 giu. 1963, in vigore dal 1° mag. 1964 (RU 1964 317; BBl 1962 II 717 ediz. ted., FF 1962 II 713 ediz. franc.).
+[^51]: Nuovo testo giusta la cifra I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978 (RU 1977 2110; FF 1976 III 1235).
+[^52]: Introdotto dalla cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
 [^53]: RS 0.748.0
-[^54]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^55]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^56]: Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
-[^57]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^58]: Nuovo testo giusta il n. I della LF del 14 giu. 1963, in vigore dal 1° mag. 1964 (RU 1964 317; BBl 1962 II 717 ediz. ted., FF 1962 II 713 ediz. franc.).
-[^59]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^60]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^61]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^62]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^63]: Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° apr. 2007 (RU 2006 1989, 2007 915; FF 2005 3479).
-[^64]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^65]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^66]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^67]: Introdotto dall’all. n. 6 della L del 20 mar. 2008 sulla coercizione (RU 2008 5463; FF 2006 2327). Abrogato dal n. I della LF del 16 giu. 2017, con effetto dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^68]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^54]: Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^55]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^56]: Nuovo testo giusta la cifra I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
+[^57]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^58]: Nuovo testo giusta la cifra I della LF del 14 giu. 1963, in vigore dal 1° mag. 1964 (RU 1964 317; BBl 1962 II 717 ediz. ted., FF 1962 II 713 ediz. franc.).
+[^59]: Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^60]: Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^61]: Introdotto dalla cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^62]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^63]: Nuovo testo giusta la cifra I della LF del 16 dic. 2005, in vigore dal 1° apr. 2007 (RU 2006 1989, 2007 915; FF 2005 3479).
+[^64]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^65]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^66]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^67]: Introdotto dall’all. n. 6 della L del 20 mar. 2008 sulla coercizione (RU 2008 5463; FF 2006 2327). Abrogato dalla cifra I della LF del 16 giu. 2017, con effetto dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^68]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^69]: RS 364
-[^70]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^71]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^72]: Nuovo testo giusta l’all. 1 n. II 65 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^70]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^71]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^72]: Nuovo testo giusta l’all. 1 cifra II n. 65 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^73]: RS 235.1
-[^74]: Introdotto dall’all. 1 n. II 65 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^75]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^76]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^74]: Introdotto dall’all. 1 cifra II n. 65 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^75]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^76]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^77]: RS 152.1
-[^78]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^79]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^80]: Nuovo testo giusta il n. I della LF del 2 ott. 1959, in vigore dal 1° mag. 1960 (RU 1960 371; FF 1959 I 959).
+[^78]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^79]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^80]: Nuovo testo giusta la cifra I della LF del 2 ott. 1959, in vigore dal 1° mag. 1960 (RU 1960 371; FF 1959 I 959).
 [^81]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° ago. 2023 (RU 2022 725; FF 2021 2198).
-[^82]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° nov. 2011 (RU 2011 1119 4573; FF 2009 4263).
+[^82]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° nov. 2011 (RU 2011 1119 4573; FF 2009 4263).
 [^83]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° ago. 2023 (RU 2022 725; FF 2021 2198).
-[^84]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^84]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^85]: RS 172.010
 [^86]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° ago. 2023 (RU 2022 725; FF 2021 2198).
 [^87]: RS 742.101
-[^88]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^88]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^89]: RS 172.021
-[^90]: Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° nov. 2011 (RU 2011 1119 4573; FF 2009 4263).
-[^91]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^92]: Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° ago. 2023 (RU 2022 725; FF 2021 2198).
-[^93]: Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Abrogato dal n. I della LF del 1° ott. 2010, con effetto dal 1° nov. 2011 (RU 2011 1119 4573; FF 2009 4263).
-[^94]: Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998 (RU 1998 2566; FF 1997 III 982).
-[^95]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^96]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^97]: Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998 (RU 1998 2566; FF 1997 III 982).
-[^98]: Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° apr. 2007 (RU 2006 1989, 2007 915; FF 2005 3479).
-[^99]: Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998 (RU 1998 2566; FF 1997 III 982).
-[^100]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^101]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^102]: Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998 (RU 1998 2566; FF 1997 III 982).
-[^103]: Nuova espressione giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263). Di detta mod. è tenuto conto in tutto il testo.
-[^104]: Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998 (RU 1998 2566; FF 1997 III 982).
-[^105]: Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998 (RU 1998 2566; FF 1997 III 982).
-[^106]: Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998 (RU 1998 2566; FF 1997 III 982).
-[^107]: Abrogato dal n. I della LF del 18 giu. 1993, con effetto dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^108]: Abrogato giusta il n. I della LF del 26 giu. 1998, con effetto dal 15 nov. 1998 (RU 1998 2566; FF 1997 III 982).
-[^109]: Nuovo testo giusta il n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^110]: Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2001 (RU 2001 1678; FF 1998 4434).
-[^111]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^112]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^113]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^114]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^115]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^90]: Introdotto dalla cifra I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° nov. 2011 (RU 2011 1119 4573; FF 2009 4263).
+[^91]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^92]: Introdotto dalla cifra I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° ago. 2023 (RU 2022 725; FF 2021 2198).
+[^93]: Introdotto dalla cifra I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Abrogato dalla cifra I della LF del 1° ott. 2010, con effetto dal 1° nov. 2011 (RU 2011 1119 4573; FF 2009 4263).
+[^94]: Nuovo testo giusta la cifra I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998 (RU 1998 2566; FF 1997 III 982).
+[^95]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^96]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^97]: Nuovo testo giusta la cifra I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998 (RU 1998 2566; FF 1997 III 982).
+[^98]: Nuovo testo giusta la cifra I della LF del 16 dic. 2005, in vigore dal 1° apr. 2007 (RU 2006 1989, 2007 915; FF 2005 3479).
+[^99]: Nuovo testo giusta la cifra I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998 (RU 1998 2566; FF 1997 III 982).
+[^100]: Introdotto dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^101]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^102]: Nuovo testo giusta la cifra I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998 (RU 1998 2566; FF 1997 III 982).
+[^103]: Nuova espressione giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263). Di detta mod. è tenuto conto in tutto il testo.
+[^104]: Nuovo testo giusta la cifra I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998 (RU 1998 2566; FF 1997 III 982).
+[^105]: Nuovo testo giusta la cifra I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998 (RU 1998 2566; FF 1997 III 982).
+[^106]: Nuovo testo giusta la cifra I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998 (RU 1998 2566; FF 1997 III 982).
+[^107]: Abrogato dalla cifra I della LF del 18 giu. 1993, con effetto dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^108]: Abrogato giusta la cifra I della LF del 26 giu. 1998, con effetto dal 15 nov. 1998 (RU 1998 2566; FF 1997 III 982).
+[^109]: Nuovo testo giusta la cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^110]: Nuovo testo giusta la cifra I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2001 (RU 2001 1678; FF 1998 4434).
+[^111]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^112]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^113]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 ( RU 1999 3071; FF 1998 2029).
+[^114]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^115]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
 [^116]: RS 172.010
 [^117]: RS 172.021
-[^118]: Introdotto dal n. I della LF del 16 giu. 2017 (RU 2017 5607; FF 2016 6401). Nuovo testo giusta l’all. n. 16 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^118]: Introdotto dalla cifra I della LF del 16 giu. 2017 (RU 2017 5607; FF 2016 6401). Nuovo testo giusta l’all. n. 16 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085;FF 2018 4031).
 [^119]: RS 711
-[^120]: Nuovo testo giusta il n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^121]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^120]: Nuovo testo giusta la cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^121]: Introdotto dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
 [^122]: RS 700
-[^123]: Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo giusta l’all. n. 16 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^123]: Introdotto dalla cifra I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo giusta l’all. n. 16 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085;FF 2018 4031).
 [^124]: RS 172.021
 [^125]: RS 711
-[^126]: Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo giusta il n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^127]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^128]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^129]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^130]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^131]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^126]: Introdotto dalla cifra I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo giusta la cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^127]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^128]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^129]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^130]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^131]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
 [^132]: Abrogato dall’all. n. 16 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^133]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Abrogato dall’all. n. 16 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^134]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^133]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Abrogato dall’all. n. 16 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085;FF 2018 4031).
+[^134]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 [^135]: RS 172.021
 [^136]: Nuovo testo giusta l’all. n. 16 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
 [^137]: RS 711
 [^138]: Nuovo testo giusta l’all. n. 16 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^139]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^139]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 [^140]: RS 172.010
-[^141]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^142]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^141]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^142]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 [^143]: Nuovo testo giusta l’all. n. 16 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^144]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^144]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 [^145]: RS 711
 [^146]: Nuovo testo giusta l’all. n. 16 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
 [^147]: Abrogato dall’all. n. 16 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^148]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^149]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^150]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^151]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^152]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^153]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^154]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^155]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^148]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^149]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^150]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^151]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^152]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^153]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^154]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^155]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 [^156]: Per. abrogato dall’all. n. 82 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^157]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^157]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 [^158]: RS 711
 [^159]: Nuovo testo giusta l’all. n. 16 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^160]: Originario art. 36e. Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401). Nuovo testo giusta l’all. n. 16 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^160]: Originario art. 36e. Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401). Nuovo testo giusta l’all. n. 16 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
 [^161]: Originario n. 3.
-[^162]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
-[^163]: Nuovo testo giusta il n. I 29 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^162]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
+[^163]: Nuovo testo giusta la cifra I n. 29 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
 [^164]: Originario n. 4.
-[^165]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10). Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° giu. 2012 (RU 2011 1119, 2012 2751; FF 2009 4263).
-[^166]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^167]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^165]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10). Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° giu. 2012 (RU 2011 1119, 2012 2751; FF 2009 4263).
+[^166]: Introdotto dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^167]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
 [^168]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° ago. 2023 (RU 2022 725; FF 2021 2198).
-[^169]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
+[^169]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
 [^170]: Non ancora in vigore.
-[^171]: Originario art. 40a. Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^171]: Originario art. 40a. Introdotto dalla cifra I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
 [^172]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° ago. 2023 (RU 2022 725; FF 2021 2198).
-[^173]: Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
-[^174]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
-[^175]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^176]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^177]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^178]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^179]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^180]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
-[^181]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
-[^182]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
-[^183]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^184]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
-[^185]: Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
-[^186]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^187]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^188]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^189]: Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197). Vedi anche il n. III delle disp. fin. mod. del 17 dic. 1971, alla fine del presente testo.
-[^190]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^191]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^192]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^173]: Introdotto dalla cifra I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
+[^174]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
+[^175]: Introdotto dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^176]: Introdotto dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^177]: Introdotto dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^178]: Introdotto dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^179]: Introdotto dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^180]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
+[^181]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
+[^182]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
+[^183]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^184]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
+[^185]: Nuovo testo giusta la cifra I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
+[^186]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^187]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^188]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^189]: Nuovo testo giusta la cifra I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197). Vedi anche la cifra III delle disp. fin. mod. del 17 dic. 1971, alla fine del presente testo.
+[^190]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^191]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^192]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
 [^193]: RS 711
 [^194]: Nuovo testo giusta l’all. n. 16 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
 [^195]: Originario art. 44bis.
 [^196]: Originario art. 44ter.
-[^197]: Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
-[^198]: Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
-[^199]: Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978 (RU 1977 2110; FF 1976 III 1235).
-[^200]: Abrogato dal n. I 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio 1984, con effetto dal 1° gen. 1986 (RU 1985 660; FF 1984 I 1013).
-[^201]: Abrogato dal n. I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^202]: Nuovo testo giusta il n. I 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio 1984, in vigore dal 1° gen. 1986 (RU 1985 660; FF 1984 I 1013).
-[^203]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^204]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263), i cpv. 3 - 5 entrano in vigore il 1° ago. 2011 (RU 2011 1119 n. V cpv. 2 3467).
-[^205]: Abrogato dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^206]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^207]: Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
-[^208]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 (RU 1994 733; FF 1993 I 609).
-[^209]: Abrogati dal n. I della LF del 18 giu. 1993, con effetto dal 1° apr. 1994 (RU 1994 733; FF 1993 I 609).
+[^197]: Introdotto dalla cifra I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
+[^198]: Nuovo testo giusta la cifra I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
+[^199]: Nuovo testo giusta la cifra I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978 (RU 1977 2110; FF 1976 III 1235).
+[^200]: Abrogato dalla cifra I n. 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio 1984, con effetto dal 1° gen. 1986 (RU 1985 660; FF 1984 I 1013).
+[^201]: Abrogato dalla cifra I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^202]: Nuovo testo giusta la cifra I 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio 1984, in vigore dal 1° gen. 1986 (RU 1985 660; FF 1984 I 1013).
+[^203]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^204]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263), i cpv. 3 – 5 entrano in vigore il 1° ago. 2011 (RU 2011 1119 cifra V cpv. 2 3467).
+[^205]: Abrogato dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^206]: Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^207]: Nuovo testo giusta la cifra I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
+[^208]: Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 (RU 1994 733; FF 1993 I 609).
+[^209]: Abrogati dalla cifra I della LF del 18 giu. 1993, con effetto dal 1° apr. 1994 (RU 1994 733; FF 1993 I 609).
 [^210]: RU 1960 1331
 [^211]: Introdotto dall’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° ago. 2023 (RU 2022 725; FF 2021 2198).
-[^212]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^213]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^214]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^215]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^216]: Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
-[^217]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^218]: Nuovo testo giusta l’all. n. II 8 della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003 (RU 2003 187; FF 2001 3431).
+[^212]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^213]: Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^214]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^215]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^216]: Nuovo testo giusta la cifra I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
+[^217]: Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^218]: Nuovo testo giusta l’all. cifra II n. 8 della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003 (RU 2003 187; FF 2001 3431).
 [^219]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° ago. 2023 (RU 2022 725; FF 2021 2198).
-[^220]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^221]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^222]: Abrogato dal n. I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^223]: Abrogato dall’all. 1 n. II 25 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^220]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^221]: Introdotto dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^222]: Abrogato dalla cifra I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^223]: Abrogato dall’all. 1 cifra II n. 25 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 [^224]: Nuovo testo giusta l’all. n. 16 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 [^225]: RS 220
-[^226]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^227]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^228]: Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978 (RU 1977 2110; FF 1976 III 1235).
-[^229]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^230]: Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Abrogato dal n. I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^231]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^226]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^227]: Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^228]: Nuovo testo giusta la cifra I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978 (RU 1977 2110; FF 1976 III 1235).
+[^229]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^230]: Introdotto dalla cifra I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Abrogato dalla cifra I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^231]: Introdotto dalla cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
 [^232]: RS 832.20
 [^233]: RS 830.1
 [^234]: Nuovo testo giusta l’all. n. 5 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766 1994 V 897 1999 3896).
 [^235]: RS 220
-[^236]: Abrogati dall’all. 1 n. II 25 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^236]: Abrogati dall’all. 1 cifra II n. 25 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 [^237]: RU 1960 1331
-[^238]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^239]: Nuova espr. giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626). Di detta mod. é tenuto conto in tutto il presente testo.
-[^240]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^238]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^239]: Nuova espr. giusta la cifra I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626). Di detta mod. é tenuto conto in tutto il presente testo.
+[^240]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^241]: RS 311.0
-[^242]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^243]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^242]: Introdotto dalla cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^243]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^244]: RS 311.0
-[^245]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^246]: Nuovo testo giusta il n. I 25 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^247]: Introdotto dal n. I della LF del 17 dic. 1971 (RU 1973 1738; FF 1971 I 197). Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^248]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626).
-[^249]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^250]: Introdotta dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^251]: Introdotta dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^245]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^246]: Nuovo testo giusta la cifra I n. 25 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^247]: Introdotto dalla cifra I della LF del 17 dic. 1971 (RU 1973 1738; FF 1971 I 197). Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^248]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626).
+[^249]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^250]: Introdotta dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^251]: Introdotta dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^252]: RS 514.54
 [^253]: Introdotto dall’all. n. 15 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
 [^254]: RS 313.0
-[^255]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^256]: Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998 (RU 1998 2566; FF 1997 III 982).
+[^255]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^256]: Nuovo testo giusta la cifra I della LF del 26 giu. 1998, in vigore dal 15 nov. 1998 (RU 1998 2566; FF 1997 III 982).
 [^257]: Abrogato dall’all. n. 15 del DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^258]: Abrogato dal n. I della LF del 16 giu. 2017, con effetto dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^259]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^258]: Abrogato dalla cifra I della LF del 16 giu. 2017, con effetto dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^259]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^260]: RS 311.0
 [^261]: Nuovo testo giusta l’all. del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero il Prot. emendativo della Conv. di Tokyo, in vigore dal 1° ago 2021 (RU 2021 468; FF 2020 4579).
-[^262]: Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978 (RU 1977 2110; FF 1976 III 1235).
+[^262]: Nuovo testo giusta la cifra I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978 (RU 1977 2110; FF 1976 III 1235).
 [^263]: Introdotto dall’all. del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero il Prot. emendativo della Conv. di Tokyo, in vigore dal 1° ago 2021 (RU 2021 468; FF 2020 4579).
 [^264]: RS 311.0
-[^265]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^266]: Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
+[^265]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^266]: Nuovo testo giusta la cifra I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
 [^267]: RS 313.0
 [^268]: Nuovo testo giusta l’all. n. 15 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
 [^269]: Nuovo testo giusta l’all. n. 15 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^270]: Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
+[^270]: Nuovo testo giusta la cifra I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
 [^271]: Nuovo testo giusta l’all. n. 15 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
 [^272]: Nuovo testo giusta l’all. n. 15 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
 [^273]: Nuovo testo giusta l’all. n. 15 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
 [^274]: RS 313.0
 [^275]: Introdotto dall’all. n. 15 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^276]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626).
-[^277]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^276]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626).
+[^277]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^278]: Attualmente: l’art. 19 cpv. 2 lett. a della LF sulle attività informative (RS 121).
 [^279]: RS 120
 [^280]: RS 311.0
 [^281]: RS 812.121
 [^282]: RS 941.41
 [^283]: RS 514.54
-[^284]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626).
-[^285]: Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197). Originario art. 44ter.
-[^286]: Nuovo testo del secondo per. giusta l’all. n. II 4 della LF del 17 dic. 2010 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 4993; FF 2009 4493).
+[^284]: Introdotto dalla cifra I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626).
+[^285]: Introdotto dalla cifra I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197). Originario art. 44ter.
+[^286]: Nuovo testo del secondo per. giusta l’all. cifra II n. 4 della LF del 17 dic. 2010 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 4993; FF 2009 4493).
 [^287]: Nuovo testo giusta l’all. n. 18 della LF del 30 apr. 1997 sull’organizzazione delle poste, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
 [^288]: RS 170.32
-[^289]: Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197). Originario art. 44ter.
-[^290]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626).
-[^291]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626).
-[^292]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626).
+[^289]: Introdotto dalla cifra I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197). Originario art. 44ter.
+[^290]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626).
+[^291]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626).
+[^292]: Introdotto dalla cifra I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626).
 [^293]: RS 0.748.127.192.68
-[^294]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626).
-[^295]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^296]: Nuovo testo giusta il n. I 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio 1984, in vigore dal 1° gen. 1986 (RU 1985 660; FF 1984 I 1013).
-[^297]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^298]: Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Abrogato dal n. II 21 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^299]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^300]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
-[^301]: Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
-[^302]: Introdotto dal n. I della LF del 6 mag. 2020, in vigore dal 7 mag. 2020 al 31 dic. 2025 (RU 2020 1493; FF 2020 3281).
-[^303]: Nuovo testo giusta il n. I della LF del 19 mar. 2004, in vigore dal 1° set. 2004 (RU 2004 3867; FF 2003 5424).
+[^294]: Introdotto dalla cifra I della LF del 17 dic. 2021, in vigore dal 1° mag. 2022 (RU 2022 229; FF 2021 626).
+[^295]: Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^296]: Nuovo testo giusta la cifra I n. 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio 1984, in vigore dal 1° gen. 1986 (RU 1985 660; FF 1984 I 1013).
+[^297]: Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^298]: Introdotto dalla cifra I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Abrogato dalla cifra II n. 21 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^299]: Introdotto dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^300]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
+[^301]: Nuovo testo giusta la cifra I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
+[^302]: Introdotto dalla cifra I della LF del 6 mag. 2020, in vigore dal 7 mag. 2020 al 31 dic. 2025 (RU 2020 1493; FF 2020 3281).
+[^303]: Nuovo testo giusta la cifra I della LF del 19 mar. 2004, in vigore dal 1° set. 2004 (RU 2004 3867; FF 2003 5424).
 [^304]: RS 0.748.127.192.68
-[^305]: Nuovo testo giusta il n. I della LF del 6 mag. 2020, in vigore dal 7 mag. 2020 al 31 dic. 2025 (RU 2020 1493; FF 2020 3281).
+[^305]: Nuovo testo giusta la cifra II n. 21 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2028 (RU 2007 5779; FF 2005 5349).
 [^306]: Nuovo testo giusta l’all. n. 27 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^307]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^307]: Introdotto dalla cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
 [^308]: Correzione del 24 set. 2013 (RU 2013 3323).
 [^309]: Nuovo testo giusta l’all. n. 27 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^310]: Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo giusta l’all. n. 3 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 (RU 2024 376; FF 2022 2651).
-[^311]: Introdotti dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Abrogati dal n. I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^310]: Introdotto dalla cifra I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo giusta l’all. n. 3 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 (RU 2024 376; FF 2022 2651).
+[^311]: Introdotti dalla cifra I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Abrogati dalla cifra I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
 [^312]: Nuovo testo giusta l’all. n. 18 della LF del 30 apr. 1997 sull’organizzazione delle poste, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
 [^313]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° ago. 2023 (RU 2022 725; FF 2021 2198).
-[^314]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
+[^314]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
 [^315]: Introdotto dall’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° ago. 2023 (RU 2022 725; FF 2021 2198).
 [^316]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° ago. 2023 (RU 2022 725; FF 2021 2198).
-[^317]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^318]: Nuovo testo giusta l’all. 1 n. II 65 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^319]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
+[^317]: Introdotto dalla cifra I n. 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^318]: Nuovo testo giusta l’all. 1 cifra II n. 65 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^319]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
 [^320]: RS 235.1
-[^321]: Nuovo testo giusta l’all. 1 n. II 65 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^322]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^323]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^324]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^325]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^326]: Introdotto dal n. I 11 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° gen. 2022 (RU 2021 565, 672; FF 2019 3935).
-[^327]: Introdotto dal n. I 11 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° gen. 2022 (RU 2021 565, 672; FF 2019 3935).
+[^321]: Nuovo testo giusta l’all. 1 cifra II n. 65 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^322]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^323]: Introdotto dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^324]: Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^325]: Introdotto dalla cifra I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^326]: Introdotto dalla cifra I n. 11 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° gen. 2022 (RU 2021 565, 672; FF 2019 3935).
+[^327]: Introdotto dalla cifra I n. 11 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° gen. 2022 (RU 2021 565, 672; FF 2019 3935).
 [^328]: Nuovo testo giusta l’all. n. 2.2 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° gen. 2022 (RU 2021 565, 672; FF 2019 3935).
 [^329]: Nuovo testo giusta l’all. n. 2.2 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° gen. 2022 (RU 2021 565, 672; FF 2019 3935).
-[^330]: Introdotto dal n. I 11 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° gen. 2022 (RU 2021 565, 672; FF 2019 3935).
-[^331]: Introdotto dal n. I 11 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° gen. 2022 (RU 2021 565, 672; FF 2019 3935).
+[^330]: Introdotto dalla cifra I n. 11 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° gen. 2022 (RU 2021 565, 672; FF 2019 3935).
+[^331]: Introdotto dalla cifra I n. 11 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° gen. 2022 (RU 2021 565, 672; FF 2019 3935).
 [^332]: [RU 36 183]
 [^333]: [RU 37 84]
 [^334]: DCF del 5 giu. 1950.
 [^335]: RU 1973 1738; FF 1971 I 197
 [^336]: Questa L è entrata in vigore il 1° gen. 1974, salvo l’art. 34 che è entrato in vigore il 23 nov. 1973 (RU 1973 1750).
-[^337]: Abrogati dal n. II della LF del 18 giu. 1993, con effetto dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^337]: Abrogati dalla cifra II della LF del 18 giu. 1993, con effetto dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
 [^338]: RU 1998 2566; FF 1997 III 982
 [^339]: RU 1999 3071; FF 1998 2029
 [^340]: RU 2011 1119; FF 2009 4263

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1950/471_491_479"
 title: "Loi fédérale du 21 décembre 1948 sur l'aviation (LA)"
 short: "LA"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20250101-fr-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’aviation
 
 (LA)[^1] [^2]
 
-du 21 décembre 1948 (État le 1<sup>er</sup> janvier 2025)
+du 21 décembre 1948 (État le 1<sup>er</sup> janvier 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1000,11 +1000,11 @@ L’exploitant de l’aéroport fixe le montant des redevances en sefondant nota
 
 <sup>2</sup> Il veille à la mise en place et à l’exploitation d’une interface nationale d’enregistrement de toutes les données aéronautiques visées à l’al. 1. Il peut déléguer cette tâche à une personne morale de droit privé. Celle-ci est soumise à la surveillance de l’OFAC.
 
-<sup>3</sup> et <sup>4</sup>…[^170]
+<sup>3 et <sup>4</sup></sup> …[^170]
 
 ##### 2. Délégation des services de navigation aérienne à une société
 
-###### Art. 40a<sup>bis</sup>[^171]
+###### Art. 40a<sup>bis</sup> [^171]
 
 <sup>1</sup> Le Conseil fédéral peut confier le service civil et le service militaire de la navigation aérienne, en tout ou en partie, à une société anonyme (société).
 
@@ -1043,7 +1043,7 @@ La société peut, avec l’autorisation de l’OFAC:
 
 ##### 3a. Délégation de la fourniture de services locaux de navigation aérienne
 
-###### Art. 40b<sup>bis</sup>[^174]
+###### Art. 40b<sup>bis</sup> [^174]
 
 <sup>1</sup> Le Conseil fédéral peut déléguer la fourniture de services locaux de navigation aérienne à l’exploitant d’un aérodrome.
 
@@ -1829,21 +1829,9 @@ Pour autant que la procédure pénale n’en soit pas entravée, ils communiquen
 
 La Confédération peut participer à des entreprises exploitant des aérodromes et à des entreprises de transport aériens lorsque l’intérêt général le justifie.
 
-## IIa. Aides financières de la Confédération pour cause de pandémie de COVID-19
+## IIa. …
 
 ###### Art. 102a [^300]
-
-<sup>1</sup>
-
-Si, pour cause de pandémie de COVID-19, l’exploitation continue et ordonnée des aéroports nationaux ne peut pas être assurée d’une autre manière, la Confédération peut:
-
-- a. participer, conjointement aux entreprises exploitant des aérodromes, temporairement à des sociétés pour assurer la fourniture de prestations dans le domaine des services d’assistance en escale et de l’entretien des aéronefs ou accorder des prêts, des cautionnements ou des garanties à ces sociétés;
-- b. accorder des prêts, des cautionnements ou des garanties aux entreprises qui fournissent des services dans les domaines de l’assistance en escale et de l’entretien des aéronefs;
-- c. accorder des prêts, des cautionnements ou des garanties aux aéroports nationaux.
-
-<sup>2</sup> Le Conseil fédéral règle, tout en s’assurant que des sûretés suffisantes sont fournies, les conditions de la participation de la Confédération et de l’allocation d’autres aides financières ainsi que les conditions et charges dont les prêts, cautionnements et garanties sont assortis. Il veille à cet effet à ce que les aides financières soient exclusivement utilisées pour assurer les prestations en Suisse.
-
-<sup>3</sup> Des aides financières sont octroyées à des entreprises étrangères ou dominées par des groupes étrangers à la condition que soient garantis des droits de participation identiques ou des mesures de protection équivalentes. Le Conseil fédéral règle les modalités.
 
 ## III. Examen de la compatibilité des aides d’État
 
@@ -1853,7 +1841,7 @@ Si, pour cause de pandémie de COVID-19, l’exploitation continue et ordonnée 
 
 La Commission de la concurrence examine la compatibilité avec l’art. 13 de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien[^302]:
 
-- a.[^303] des projets de décisions du Conseil fédéral favorisant certaines entreprises ou la production de certains produits entrant dans le champ d’application de l’accord, notamment des prestations, des participations et des aides financières prévues aux art. 101, 102 et 102*a* de la présente loi;
+- a.[^303] des projets de décisions du Conseil fédéral favorisant certaines entreprises ou la production de certains produits entrant dans le champ d’application de l’accord, notamment des prestations et des participations prévues aux art. 101 et 102 de la présente loi;
 - b. des mesures similaires de soutien des cantons et des communes, ainsi que d’autres corporations ou établissements suisses d’économie mixte ou de droit public;
 - c. des mesures similaires de soutien de la Communauté européenne ou de ses États membres.
 
@@ -2414,7 +2402,7 @@ IV et V[^334]
 [^300]: Introduit par le ch. I de la LF du 6 mai 2020, en vigueur du 7 mai 2020 au 31 déc. 2025 (RO 2020 1493; FF 2020 3563).
 [^301]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2004, en vigueur depuis le 1er sept. 2004 (RO 2004 3867; FF 2003 5688).
 [^302]: RS 0.748.127.192.68
-[^303]: Nouvelle teneur selon le ch. I de la LF du 6 mai 2020, en vigueur du 7 mai 2020 au 31 déc. 2025 (RO 2020 1493; FF 2020 3563).
+[^303]: Nouvelle teneur selon le ch. II 21 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 [^304]: Nouvelle teneur selon l’annexe ch. 27 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
 [^305]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
 [^306]: Nouvelle teneur selon l’annexe ch. 27 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
