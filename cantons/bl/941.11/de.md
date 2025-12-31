@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "941.11"
 title: "Altersbetreuungs- und Pflegeverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/252224/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257100/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4176"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 941.11
 
 Altersbetreuungs- und Pflegeverordnung (APV)
-Vom 20. März 2018 (Stand 1. Januar 2025)
+Vom 20. März 2018 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
 19841) und das Altersbetreuungs- und Pflegegesetz vom 16. November 20172), *
@@ -171,11 +171,52 @@ und intermediäre Leistungsgerbringer;
 b.
 Qualitätsmanual des Spitex-Verbandes für ambulante und intermediäre
 Leistungserbringer.
+§ 6a *
+
+Qualitätssicherung für Inhouse-Spitex und pflegende Angehörige
+1
+Inhouse-Spitex-Organisationen und Organisationen, die pflegende Angehörige beschäftigen, müssen der Direktion folgende Nachweise der Qualitätssicherung einreichen:
+a.
+Ergebnis des qualivistaambulant Audits;
+b.
+Inhouse-Spitex, die an ein Alters- und Pflegeheim angeschlossen sind:
+Ergebnis des qualivistastationär Audits;
+c.
+Betriebe mit einer zusätzlichen Bewilligung des Amts für Kind, Jugend
+und Behindertenangebote Basel-Landschaft: Ergebnis der vom Kanton
+vorgegebenen Qualitätsverfahren.
+2
+Spitex-Organisationen ohne Betriebsstandort im Kanton Basel-Landschaft
+müssen abweichend zu Abs. 1 einen der folgenden Nachweise der Qualitätssicherung einreichen:
+a.
+Ergebnis des qualivistaambulant Audits;
+b.
+Ergebnis des Audits gemäss Qualitätsmanual des Spitex-Verbands;
+c.
+gültiges Zertifikat gemäss ISO 9001;
+d.
+gültiges Swiss Care Excellence Zertifikat;
+e.
+gültiges EFQM-Zertifikat.
+3
+Die Nachweise der Qualitätssicherung sind spätestens 4 Wochen nach dem
+Erhalt des endgültigen Berichts einzureichen.
 § 7
 Pharmazeutische Versorgung
 1
 Die pharmazeutische Versorgung muss dem Leistungsangebot der Institution
 und den Bestimmungen des Heilmittelrechts entsprechen.
+
+5) SGS 941
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.020
+
+5
+
+941.11
+
 § 8
 Meldepflicht
 1
@@ -194,27 +235,12 @@ Leistungserbringer gemäss dem zwischen dem Verband Basellandschaftlicher
 Gemeinden und CURAVIVA Baselland vereinbarten Reglement Fonds Ausbildungsverpflichtung vom 15. November 2022. Dieses Reglement wird für alle
 stationären Leistungserbringer mit Betriebsbewilligung verbindlich erklärt. Diese sind verpflichtet, die darin vorgesehenen Kompensationszahlungen zu bezahlen, resp. sind berechtigt, solche zu erhalten.
 
-5) SGS 941
-6) SGS 941
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.020
-
-5
-
-941.11
-
 2 Datenlieferung und Statistiken
 § 9
-Datenlieferung
+Kosten- und Leistungsdaten, ambulante Leistungserbringer *
 1
-Die Leistungserbringer mit Betriebsbewilligung sind verpflichtet, der Direktion
-jährlich unmittelbar nach Beschlussfassung durch das zuständige Organ, spätestens aber bis Ende Juni, den Geschäftsbericht in elektronischer Form einzureichen. Dieser umfasst insbesondere: *
-a.
-die Jahresrechnung, bestehend aus Bilanz, Erfolgsrechnung und Anhang;
-b.
-den Jahresbericht.
+*
+…
 2
 Die ambulanten Leistungserbringer (Spitex-Organisationen und Pflegefachpersonen mit Berufsausübungsbewilligung) sind verpflichtet, jährlich bis Ende
 Mai die Kosten- und Leistungsdaten in vorgegebener Form an die Direktion
@@ -223,19 +249,8 @@ einzureichen.
 Statistiken
 1
 Die Leistungserbringer mit Betriebsbewilligung sind verpflichtet, der zuständigen Behörde jährlich bis zum vorgegebenen Termin die Daten der für sie zutreffenden Statistiken des Bundes in der geforderten Form einzureichen.
-§ 10a * Kostenrechnung und Leistungsstatistik
-1
-Die stationären Pflegeeinrichtungen erstellen die Kostenrechnung, die Anlagebuchhaltung und die Leistungsstatistik gemäss der Erfassungsmethodik der
-Fachgruppe Monitoring APH vom Dezember 2024 (Anhang 1). *
-2
-Sie lassen sich die Einhaltung der Erfassungsmethodik durch eine akkreditierte Revisionsstelle bestätigen und reichen die Bestätigung der Direktion sowie den Gemeinden und Versorgungsregionen, mit welchen sie eine Leistungsvereinbarung abgeschlossen haben, bis Ende Mai des Folgejahres ein. *
-§ 11
-Verspätete oder unvollständige Einreichung
-1
-Die Direktion kann für ihren Aufwand aufgrund verspätet oder unvollständig
-eingereichter Dokumente und Daten eine Gebühr nach dem Ansatz für Kontrollen und Inspektionen gemäss Verordnung über die Gebühren der Volkswirtschafts- und Gesundheitsdirektion im Gesundheitsbereich vom 15. Dezember 20157) erheben.
 
-7) SGS 143.51
+6) SGS 941
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -244,6 +259,30 @@ GS 2018.020
 6
 
 941.11
+
+§ 10a *
+
+Kostenrechnung und Leistungsstatistik, stationäre Leistungserbringer *
+1
+Die stationären Pflegeeinrichtungen erstellen die Kostenrechnung, die Anlagebuchhaltung und die Leistungsstatistik gemäss der Erfassungsmethodik der
+Fachgruppe Monitoring APH vom Dezember 2024 (Anhang 1) und reichen die
+Vollversion der abgeschlossenen und durch eine unabhängige, akkreditierte
+Revisionsstelle geprüfte Kostenrechnung jährlich bis Ende Mai des Folgejahres
+gemäss deren Vorgaben an die Direktion ein. *
+2
+Sie lassen sich die Einhaltung der Erfassungsmethodik durch die Revisionsstelle bestätigen und reichen die Bestätigung der Direktion sowie den Gemeinden und Versorgungsregionen, mit welchen sie eine Leistungsvereinbarung
+abgeschlossen haben, bis Ende Mai des Folgejahres ein. *
+3
+Die Direktion erstellt zuhanden der Versorgungsregionen ein Datenset mit
+den tarifrelevanten Informationen der Einrichtungen, bei welchen sie zur Festlegung der Tarife zuständig sind. *
+§ 11
+Verspätete oder unvollständige Einreichung
+1
+Die Direktion kann für ihren Aufwand aufgrund verspätet oder unvollständig
+eingereichter Dokumente und Daten eine Gebühr nach dem Ansatz für Kontrollen und Inspektionen gemäss Verordnung über die Gebühren der Volkswirtschafts- und Gesundheitsdirektion im Gesundheitsbereich vom 15. Dezember 20157) erheben.
+2
+Die Direktion informiert die zuständige Versorgungsregion gemäss
+§ 10a Abs. 3 über verspätet oder unvollständig eingereichte Daten und Dokumente der stationären Pflegeeinrichtungen. Die Versorgungsregion ist berechtigt, die Tarife angemessen zu kürzen oder Tarifanpassungsbegehren nur teilweise oder gar nicht zu berücksichtigen. *
 
 3 Beiträge an Projekte für betreutes Wohnen und integrierte Versorgung
 § 12
@@ -259,8 +298,19 @@ b.
 zur befristeten Mitfinanzierung eines Pilotprojekts.
 3
 Die Höhe der Beiträge bemisst sich an den Projektkosten, dem Eigenfinanzierungsgrad und der Beteiligung Dritter (Sponsoren, Gemeinwesen etc.).
+7) SGS 143.51
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.020
+
+941.11
+
+7
 4
+
 Es besteht kein Rechtsanspruch auf Beiträge.
+
 § 13
 Gesuch
 1
@@ -289,14 +339,6 @@ Die Direktion kann Gesuche, die vollständig sind und den Anforderungen entsprec
 2
 Der Entscheid erfolgt durch die Direktion unter Berücksichtigung der zur Verfügung stehenden finanziellen Mittel.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.020
-
-7
-
-941.11
-
 4 Stationäre Angebote
 § 16
 Sicherstellung
@@ -317,6 +359,14 @@ ein Konkursverfahren mangels Aktiven eingestellt wurde oder
 d.
 die fehlenden finanziellen Mittel anderweitig nachgewiesen sind.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.020
+
+8
+
+941.11
+
 5 Schlussbestimmungen
 § 18
 Übergangsbestimmung betreffend Betriebsbewilligungen
@@ -332,25 +382,15 @@ Betriebsbewilligung einzuholen.
 Für Gesuche um Investitionsbeiträge sowie für die Verzinsung der Investitionsbeiträge nach §§ 47 und 49 des Altersbetreuungs- und Pflegegesetzes10)
 gelten die §§ 3–9 der Verordnung zum Gesetz über die Betreuung und Pflege
 im Alter vom 5. Dezember 200611) in der Fassung vom 1. Januar 2017.
+2
+Bauliche Veränderungen an Objekten, die mit Investitionsbeiträgen nach
+§§ 17–21 des Gesetzes über die Betreuung und Pflege im Alter vom 20. Oktober 200512) oder § 47 des Altersbetreuungs- und Pflegegesetzes13) mitfinanziert
+worden sind, müssen der Direktion vor Baubeginn gemeldet werden.
 
 8) SGS 941
 9) SGS 941
 10) SGS 941
 11) GS 35.1064
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.020
-
-8
-
-941.11
-
-Bauliche Veränderungen an Objekten, die mit Investitionsbeiträgen nach
-§§ 17–21 des Gesetzes über die Betreuung und Pflege im Alter vom 20. Oktober 200512) oder § 47 des Altersbetreuungs- und Pflegegesetzes13) mitfinanziert
-worden sind, müssen der Direktion vor Baubeginn gemeldet werden.
-2
-
 12) GS 35.0828
 13) SGS 941
 
@@ -513,6 +553,86 @@ Name und Inhalt geändert
 
 GS 2024.070
 
+16.12.2025
+
+01.01.2026
+
+§ 6a
+
+eingefügt
+
+GS 2025.073
+
+16.12.2025
+
+01.01.2026
+
+§9
+
+Titel geändert
+
+GS 2025.075
+
+16.12.2025
+
+01.01.2026
+
+§ 9 Abs. 1
+
+aufgehoben
+
+GS 2025.075
+
+16.12.2025
+
+01.01.2026
+
+§ 10a
+
+Titel geändert
+
+GS 2025.075
+
+16.12.2025
+
+01.01.2026
+
+§ 10a Abs. 1
+
+geändert
+
+GS 2025.075
+
+16.12.2025
+
+01.01.2026
+
+§ 10a Abs. 2
+
+geändert
+
+GS 2025.075
+
+16.12.2025
+
+01.01.2026
+
+§ 10a Abs. 3
+
+eingefügt
+
+GS 2025.075
+
+16.12.2025
+
+01.01.2026
+
+§ 11 Abs. 2
+
+eingefügt
+
+GS 2025.075
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.020
@@ -552,6 +672,16 @@ geändert
 
 GS 2022.108
 
+§ 6a
+
+16.12.2025
+
+01.01.2026
+
+eingefügt
+
+GS 2025.073
+
 § 8a
 
 20.12.2022
@@ -561,6 +691,16 @@ GS 2022.108
 eingefügt
 
 GS 2022.108
+
+§9
+
+16.12.2025
+
+01.01.2026
+
+Titel geändert
+
+GS 2025.075
 
 § 9 Abs. 1
 
@@ -572,6 +712,16 @@ geändert
 
 GS 2019.007
 
+§ 9 Abs. 1
+
+16.12.2025
+
+01.01.2026
+
+aufgehoben
+
+GS 2025.075
+
 § 10a
 
 06.02.2019
@@ -581,6 +731,16 @@ GS 2019.007
 eingefügt
 
 GS 2019.007
+
+§ 10a
+
+16.12.2025
+
+01.01.2026
+
+Titel geändert
+
+GS 2025.075
 
 § 10a Abs. 1
 
@@ -632,6 +792,16 @@ geändert
 
 GS 2024.070
 
+§ 10a Abs. 1
+
+16.12.2025
+
+01.01.2026
+
+geändert
+
+GS 2025.075
+
 § 10a Abs. 2
 
 03.12.2019
@@ -641,6 +811,36 @@ GS 2024.070
 geändert
 
 GS 2019.072
+
+§ 10a Abs. 2
+
+16.12.2025
+
+01.01.2026
+
+geändert
+
+GS 2025.075
+
+§ 10a Abs. 3
+
+16.12.2025
+
+01.01.2026
+
+eingefügt
+
+GS 2025.075
+
+§ 11 Abs. 2
+
+16.12.2025
+
+01.01.2026
+
+eingefügt
+
+GS 2025.075
 
 Anhang 1
 
