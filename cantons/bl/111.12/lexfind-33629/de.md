@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "111.12"
 title: "Verordnung über das kantonale Gebäude- und Wohnungsregister"
 lang: "de"
-version: "2024-06-01"
-source: "https://www.lexfind.ch/tolv/252951/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/259780/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33629"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das kantonale Gebäude- und Wohnungsregister
 (VkGWR)
-Vom 26. Oktober 2021 (Stand 1. Juni 2024)
+Vom 26. Oktober 2021 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf die §§ 17b Abs. 2, 17c Abs. 2 und 17e Abs. 4 des Anmeldungsund Registergesetzes (ARG) vom 19. Juni 20081),
 beschliesst:
@@ -98,8 +98,7 @@ c.
 die Baubewilligungsbehörde;
 d.
 das Amt für Umweltschutz und Energie;
-e.
-das Lufthygieneamt beider Basel;
+e. * …
 f.
 die Basellandschaftliche Gebäudeversicherung;
 g.
@@ -332,6 +331,16 @@ Inhalt geändert
 
 GS 2024.019
 
+27.01.2026
+
+01.01.2026
+
+§ 4 Abs. 2, Bst. e.
+
+aufgehoben
+
+2026.009
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.089
@@ -360,6 +369,16 @@ Erlass
 Erstfassung
 
 GS 2021.089
+
+§ 4 Abs. 2, Bst. e.
+
+27.01.2026
+
+01.01.2026
+
+aufgehoben
+
+2026.009
 
 Anhang 1
 
