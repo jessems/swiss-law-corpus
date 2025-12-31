@@ -3,1472 +3,656 @@ jurisdiction: "VS"
 number: "730.1"
 title: "Energiegesetz"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249508/fr"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/730.1/versions/3556/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19082"
-format: "pdf"
+format: "lexwork"
 ---
 
 730.1
 
-Loi
-sur l'énergie
+Loi<br>sur l'énergie
+
 (LcEne)
-du 08.09.2023 (état 01.01.2025)
+
+du 08.09.2023 (état 01.01.2026)
 
 Le Grand Conseil du canton du Valais
-vu l'article 60 alinéa 2 de la loi fédérale sur l'énergie du 30 septembre 2016
-(LEne);
-vu l'article 9 de la loi fédérale sur la réduction des émissions de CO2 du 23
-décembre 2011 (Loi sur le CO2);
-vu l'article 50 alinéa 1 de l'ordonnance fédérale sur l'énergie du 1er novembre 2017 (OEne);
+
+vu l'article 60 alinéa 2 de la loi fédérale sur l'énergie du 30 septembre 2016 (LEne);
+
+vu l'article 9 de la loi fédérale sur la réduction des émissions de CO<sub>2</sub> du 23 décembre 2011 (Loi sur le CO<sub>2</sub>);
+
+vu l'article 50 alinéa 1 de l'ordonnance fédérale sur l'énergie du 1<sup>er</sup> novembre 2017 (OEne);
+
 vu les articles 31 alinéa 1, 42 alinéa 1, 54 et 58 de la Constitution cantonale;
+
 vu la loi sur les constructions du 15 décembre 2016 (LC);
+
 sur la proposition du Conseil d'Etat,
+
 ordonne:
 
-1 Généralités
-Art. 1
+# 1 Généralités
 
-Buts
+###### Art. 1 Buts
 
-Dans la perspective du développement durable, la présente loi vise à
-contribuer à un approvisionnement énergétique suffisant, diversifié, sûr, économique, indigène et respectueux de l'environnement.
-1
+<sup>1</sup> Dans la perspective du développement durable, la présente loi vise à contribuer à un approvisionnement énergétique suffisant, diversifié, sûr, économique, indigène et respectueux de l'environnement.
 
-2
+<sup>2</sup> Elle vise à:
 
-Elle vise à:
+- a) favoriser la production et la distribution d’énergie par l’optimisation des conditions-cadres;
+- b) garantir une utilisation économe et efficace de l’énergie;
+- c) renforcer le recours aux ressources énergétiques renouvelables, en particulier indigènes, ainsi qu’aux rejets de chaleur pour la production d’électricité, de chaleur ou d’autres agents énergétiques secondaires;
+- d) réduire la dépendance vis-à-vis des énergies fossiles et les émissions de CO<sub>2</sub> qui y sont liées;
+- e) promouvoir la construction, l’exploitation, la rénovation et l’entretien des bâtiments et des installations avec une consommation et des pertes d'énergie aussi faibles que possible;
+- f) promouvoir les innovations technologiques permettant d'atteindre les objectifs mentionnés à l'article 2.
 
-a)
-b)
-c)
+###### Art. 2 Objectifs
 
-favoriser la production et la distribution d’énergie par l’optimisation des
-conditions-cadres;
-garantir une utilisation économe et efficace de l’énergie;
-renforcer le recours aux ressources énergétiques renouvelables, en
-particulier indigènes, ainsi qu’aux rejets de chaleur pour la production
-d’électricité, de chaleur ou d’autres agents énergétiques secondaires;
+<sup>1</sup> Le canton a pour objectifs une diminution de la consommation d’énergie ainsi qu’une augmentation de la production d’énergie à partir de ressources énergétiques renouvelables et indigènes afin de permettre un approvisionnement basé sur les ressources énergétiques renouvelables.
 
-* Tableaux des modifications à la fin du document
+<sup>2</sup> Le Conseil d'Etat fixe les objectifs dans l'ordonnance.
 
-1
+###### Art. 3 Champ d'application
 
-730.1
-d)
-e)
+<sup>1</sup> La présente loi s’applique:
 
-f)
+- a) à la planification énergétique;
+- b) à l’approvisionnement énergétique;
+- c) à l’efficacité énergétique;
+- d) à toutes les utilisations des différentes ressources énergétiques, qu'elles soient renouvelables ou non;
+- e) aux aides financières et aux mesures d'encouragement.
 
-réduire la dépendance vis-à-vis des énergies fossiles et les émissions
-de CO2 qui y sont liées;
-promouvoir la construction, l’exploitation, la rénovation et l’entretien
-des bâtiments et des installations avec une consommation et des
-pertes d'énergie aussi faibles que possible;
-promouvoir les innovations technologiques permettant d'atteindre les
-objectifs mentionnés à l'article 2.
+<sup>2</sup> Demeurent réservées les dispositions des législations spéciales, notamment celles qui concernent l'utilisation des forces hydrauliques, le transport et la distribution de l'électricité, les installations de transport par conduites ainsi que les constructions, la protection de l'environnement et l'aménagement du territoire.
 
-Art. 2
+###### Art. 4 Principes
 
-Objectifs
+<sup>1</sup> Les autorités, les producteurs et les distributeurs d’énergie, les concepteurs ainsi que les consommateurs observent les principes suivants:
 
-Le canton a pour objectifs une diminution de la consommation d’énergie
-ainsi qu’une augmentation de la production d’énergie à partir de ressources
-énergétiques renouvelables et indigènes afin de permettre un approvisionnement basé sur les ressources énergétiques renouvelables.
-1
+- a) toute énergie est utilisée de manière aussi économe et efficace que possible;
+- b) la consommation énergétique globale est couverte dans une proportion importante par des énergies renouvelables et indigènes présentant un bon rapport coût-efficacité.
 
-2
+<sup>2</sup> Des mesures ne peuvent être ordonnées que si elles sont économiquement supportables et réalisables du point de vue de la technique et de l’exploitation. Les intérêts publics prépondérants doivent être préservés.
 
-Le Conseil d'Etat fixe les objectifs dans l'ordonnance.
+<sup>3</sup> Les aspects économiques seront traités sur la base de calculs de rentabilité tenant compte des coûts externes de l'énergie.
 
-Art. 3
-1
+<sup>4</sup> Les démarches administratives seront limitées au strict nécessaire et exécutées le plus rapidement possible.
 
-Champ d'application
+###### Art. 5 Dérogations
 
-La présente loi s’applique:
+<sup>1</sup> Outre les dérogations spécifiques prévues par la présente loi et ses dispositions d’exécution, des dérogations générales peuvent être octroyées par l’autorité compétente si les conditions cumulatives suivantes sont remplies:
 
-a)
-b)
-c)
-d)
-e)
+- a) la dérogation est justifiée par des circonstances particulières qui rendent excessif le respect des dispositions de la présente loi et de ses dispositions d’exécution ou qui nécessitent la mise en œuvre de moyens disproportionnés;
+- b) la dérogation ne porte atteinte à aucun autre intérêt public ou privé prépondérant.
 
-à la planification énergétique;
-à l’approvisionnement énergétique;
-à l’efficacité énergétique;
-à toutes les utilisations des différentes ressources énergétiques,
-qu'elles soient renouvelables ou non;
-aux aides financières et aux mesures d'encouragement.
+<sup>2</sup> Sont notamment considérées comme circonstances particulières:
 
-Demeurent réservées les dispositions des législations spéciales, notamment celles qui concernent l'utilisation des forces hydrauliques, le transport
-et la distribution de l'électricité, les installations de transport par conduites
-ainsi que les constructions, la protection de l'environnement et l'aménagement du territoire.
-2
+- a) des obstacles techniques ou opérationnels;
+- b) la non-proportionnalité économique;
+- c) la situation personnelle de la personne physique, notamment l’âge ou la situation financière;
+- d) la situation de la personne morale, notamment financière;
+- e) la situation du bâtiment, notamment la nature, l'affectation ou la durée d'utilisation résiduelle d'une construction ou d'une installation ainsi que des projets à court terme tels que la rénovation d’envergure, l’extension ou la démolition du bâtiment;
+- f) des motifs de conservation du patrimoine ou de protection du paysage.
 
-Art. 4
+<sup>3</sup> Les efforts entrepris par le requérant sont pris en considération, notamment lors de l’évaluation de la proportionnalité.
 
-Principes
+<sup>4</sup> Une dérogation aux prescriptions de la présente loi peut également être octroyée dès lors qu'il est démontré que le concept énergétique proposé permet d’atteindre une qualité énergétique équivalente à celle des prescriptions ponctuelles applicables.
 
-Les autorités, les producteurs et les distributeurs d’énergie, les concepteurs ainsi que les consommateurs observent les principes suivants:
-1
+<sup>5</sup> La dérogation peut être assortie de charges et de conditions ainsi que limitée dans le temps.
 
-a)
+# 2 Organisation
 
-2
+###### Art. 6 Conseil d'Etat
 
-toute énergie est utilisée de manière aussi économe et efficace que
-possible;
+<sup>1</sup> Le Conseil d'Etat établit la planification énergétique cantonale.
 
-730.1
-b)
+<sup>2</sup> Il est l’autorité compétente pour requérir auprès du Conseil fédéral la reconnaissance d’un intérêt national pour les installations qui ne présentent pas la taille ou l’importance requises selon la loi fédérale sur l’énergie (LEne).
 
-la consommation énergétique globale est couverte dans une proportion importante par des énergies renouvelables et indigènes présentant un bon rapport coût-efficacité.
+<sup>3</sup> Il édicte les dispositions d’exécution nécessaires à l’application de la présente loi, lesquelles doivent faire l'objet d'une approbation par le Grand Conseil.
 
-Des mesures ne peuvent être ordonnées que si elles sont économiquement supportables et réalisables du point de vue de la technique et de l’exploitation. Les intérêts publics prépondérants doivent être préservés.
-2
+###### Art. 7 Département
 
-Les aspects économiques seront traités sur la base de calculs de rentabilité tenant compte des coûts externes de l'énergie.
-3
+<sup>1</sup> Le département en charge de l’énergie (ci-après: le département) exerce, outre les compétences qui lui sont assignées par la législation cantonale, toutes celles qui ne sont pas attribuées expressément à une autre autorité.
 
-Les démarches administratives seront limitées au strict nécessaire et exécutées le plus rapidement possible.
-4
+<sup>2</sup> Le département est compétent pour:
 
-Art. 5
+- a) surveiller l’application des dispositions et des normes régissant l'utilisation économe et efficace de l'énergie;
+- b) conseiller les communes pour leur planification énergétique et toutes les questions concernant l'énergie;
+- c) fixer les conditions et octroyer les aides financières ainsi que mettre en œuvre les mesures d’encouragement.
 
-Dérogations
+<sup>3</sup> Le département peut déléguer les tâches y relatives au service en charge de l'énergie (ci-après: le service).
 
-Outre les dérogations spécifiques prévues par la présente loi et ses dispositions d’exécution, des dérogations générales peuvent être octroyées par
-l’autorité compétente si les conditions cumulatives suivantes sont remplies:
-1
+###### Art. 8 Communes
 
-a)
+<sup>1</sup> Les communes exécutent les tâches qui leur sont confiées par la présente loi et ses dispositions d’exécution.
 
-b)
-2
+<sup>2</sup> Elles veillent au respect des dispositions de la présente loi et de ses dispositions d’exécution dans le cadre de leurs compétences.
 
-la dérogation est justifiée par des circonstances particulières qui
-rendent excessif le respect des dispositions de la présente loi et de
-ses dispositions d’exécution ou qui nécessitent la mise en œuvre de
-moyens disproportionnés;
-la dérogation ne porte atteinte à aucun autre intérêt public ou privé
-prépondérant.
+<sup>3</sup> Elles contribuent à adapter les stratégies d’entreprises actives dans le domaine de l’énergie dans lesquelles elles ont des participations en vue d’atteindre les objectifs de politique énergétique cantonale.
 
-Sont notamment considérées comme circonstances particulières:
+<sup>4</sup> Les communes sont encouragées à s’associer pour l’accomplissement de leurs tâches.
 
-a)
-b)
-c)
-d)
-e)
+###### Art. 9 Commission cantonale des constructions
 
-f)
+<sup>1</sup> La Commission cantonale des constructions (ci-après: la CCC) exécute les tâches qui lui sont confiées par la présente loi et ses dispositions d’exécution.
 
-des obstacles techniques ou opérationnels;
-la non-proportionnalité économique;
-la situation personnelle de la personne physique, notamment l’âge ou
-la situation financière;
-la situation de la personne morale, notamment financière;
-la situation du bâtiment, notamment la nature, l'affectation ou la durée
-d'utilisation résiduelle d'une construction ou d'une installation ainsi que
-des projets à court terme tels que la rénovation d’envergure, l’extension ou la démolition du bâtiment;
-des motifs de conservation du patrimoine ou de protection du paysage.
+<sup>2</sup> Elle veille au respect des dispositions de la présente loi et de ses dispositions d’exécution dans le cadre de ses compétences.
 
-Les efforts entrepris par le requérant sont pris en considération, notamment lors de l’évaluation de la proportionnalité.
-3
+# 3 Planification énergétique
 
-3
+###### Art. 10 Planification énergétique cantonale
 
-730.1
-Une dérogation aux prescriptions de la présente loi peut également être
-octroyée dès lors qu'il est démontré que le concept énergétique proposé
-permet d’atteindre une qualité énergétique équivalente à celle des prescriptions ponctuelles applicables.
-4
+<sup>1</sup> La planification énergétique cantonale définit l’évolution souhaitée des besoins énergétiques globaux et de l’approvisionnement en énergie, les objectifs et les priorités ainsi que les mesures juridiques, organisationnelles et financières d’application nécessaires.
 
-La dérogation peut être assortie de charges et de conditions ainsi que limitée dans le temps.
-5
+<sup>2</sup> Elle constitue, dans les domaines de l'approvisionnement et de la consommation énergétiques, une référence pour prendre des décisions concernant les mesures nécessaires en matière d'aménagement du territoire, de planification d'installations et de mesures d'encouragement.
 
-2 Organisation
-Art. 6
-1
+<sup>3</sup> Pour appuyer sa planification énergétique, le canton recueille les données disponibles sur les bâtiments et leur consommation énergétique de manière périodique.
 
-Conseil d'Etat
+<sup>4</sup> La planification énergétique cantonale est publiée. Elle est revue périodiquement et, si nécessaire, adaptée aux nouvelles conditions.
 
-Le Conseil d'Etat établit la planification énergétique cantonale.
+###### Art. 11 Cadastre énergétique
 
-Il est l’autorité compétente pour requérir auprès du Conseil fédéral la reconnaissance d’un intérêt national pour les installations qui ne présentent
-pas la taille ou l’importance requises selon la loi fédérale sur l’énergie
-(LEne).
-2
+<sup>1</sup> Le service, en collaboration avec la Confédération, les autres services de l'administration cantonale, les communes et les milieux concernés, met à disposition un cadastre public sur la thématique de l'énergie.
 
-Il édicte les dispositions d’exécution nécessaires à l’application de la présente loi, lesquelles doivent faire l'objet d'une approbation par le Grand
-Conseil.
-3
+<sup>2</sup> Le cadastre énergétique comprend notamment:
 
-Art. 7
+- a) des densités de consommation d’énergie par hectare;
+- b) les installations de production d’énergie (électricité, chaleur et froid);
+- c) les réseaux de transport et de distribution d’énergie;
+- d) les ressources énergétiques potentielles, pour autant qu'elles soient déjà disponibles.
 
-Département
+<sup>3</sup> Les données publiées sont limitées à celles relevant de l'intérêt public.
 
-Le département en charge de l’énergie (ci-après: le département) exerce,
-outre les compétences qui lui sont assignées par la législation cantonale,
-toutes celles qui ne sont pas attribuées expressément à une autre autorité.
-1
+<sup>4</sup> Les propriétaires des données correspondantes doivent fournir gratuitement les informations demandées par le service, pour autant qu'elles soient déjà disponibles, notamment par l’entremise des distributeurs d’énergie.
 
-2
+###### Art. 12 Planification énergétique communale
 
-Le département est compétent pour:
+<sup>1</sup> Le conseil communal établit une planification énergétique communale. L'ordonnance définit le contenu type minimal de la planification.
 
-a)
-b)
-c)
+<sup>2</sup> Celle-ci se base sur une analyse du potentiel d’utilisation efficace de l’énergie ainsi que de valorisation des ressources énergétiques renouvelables et des rejets de chaleur.
 
-surveiller l’application des dispositions et des normes régissant l'utilisation économe et efficace de l'énergie;
-conseiller les communes pour leur planification énergétique et toutes
-les questions concernant l'énergie;
-fixer les conditions et octroyer les aides financières ainsi que mettre en
-œuvre les mesures d’encouragement.
+<sup>3</sup> Elle précise les objectifs énergétiques de la commune et définit un plan d’action permettant de les atteindre. Ces objectifs doivent être compatibles avec ceux qui sont définis par la planification énergétique cantonale.
 
-Le département peut déléguer les tâches y relatives au service en
-charge de l'énergie (ci-après: le service).
-3
+<sup>4</sup> Elle intègre des aspects territoriaux relatifs à la mise en œuvre des objectifs de la commune en matière d’énergie. Les communes en tiennent notamment compte lors de l’élaboration de leur programme d’équipement.
 
-4
+<sup>5</sup> Les communes peuvent introduire dans leurs règlements des exigences énergétiquement plus élevées que celles fixées par la présente loi ou ses dispositions d’exécution.
 
-730.1
-Art. 8
+<sup>6</sup> La planification énergétique communale doit être réalisée ou adaptée dans les 10 ans dès l’entrée en vigueur de la présente loi.
 
-Communes
+<sup>7</sup> Les communes, par leur conseil communal, peuvent établir une planification énergétique intercommunale.
 
-Les communes exécutent les tâches qui leur sont confiées par la présente
-loi et ses dispositions d’exécution.
-1
+<sup>8</sup> La planification énergétique est transmise au département pour information.
 
-Elles veillent au respect des dispositions de la présente loi et de ses dispositions d’exécution dans le cadre de leurs compétences.
-2
+###### Art. 13 Principe et buts des données énergétiques
 
-Elles contribuent à adapter les stratégies d’entreprises actives dans le domaine de l’énergie dans lesquelles elles ont des participations en vue d’atteindre les objectifs de politique énergétique cantonale.
-3
+<sup>1</sup> Sous réserve des dispositions spéciales fédérales et cantonales, notamment des dispositions en matière de protection des données et de transparence, le service peut collecter, traiter, fournir et publier des données énergétiques.
 
-Les communes sont encouragées à s’associer pour l’accomplissement de
-leurs tâches.
-4
+<sup>2</sup> Les buts sont:
 
-Art. 9
+- a) d'exécuter les tâches fixées dans la présente loi;
+- b) de générer des indicateurs et des informations adéquates servant au monitoring des politiques énergétiques cantonale et communales et à l’élaboration de mesures pertinentes à mettre en place.
 
-Commission cantonale des constructions
+###### Art. 14 Collecte des données et obligation de renseigner
 
-La Commission cantonale des constructions (ci-après: la CCC) exécute les
-tâches qui lui sont confiées par la présente loi et ses dispositions d’exécution.
-1
+<sup>1</sup> Le service ou son prestataire est habilité à recueillir les données utiles et pertinentes relatives à la consommation, la production et la distribution d’énergie dans le canton auprès des personnes ou entreprises susceptibles de les détenir.
 
-Elle veille au respect des dispositions de la présente loi et de ses disposi tions d’exécution dans le cadre de ses compétences.
-2
+<sup>2</sup> Des données précises relatives notamment à la consommation d’énergie, à l’agent énergétique utilisé et à la puissance installée peuvent être requises en particulier à l’échelle du bâtiment, de l’entreprise, du moyen de transport ou des infrastructures.
 
-3 Planification énergétique
-Art. 10
+<sup>3</sup> Le service ou son prestataire est autorisé à accéder aux registres cantonaux et communaux ainsi qu’à toute base de données détenue par les autorités cantonales ou communales, pour y extraire et consulter les données nécessaires, en particulier les données du registre foncier, des entreprises et des véhicules.
 
-Planification énergétique cantonale
+<sup>4</sup> Les personnes ou entreprises sollicitées par le service ou son prestataire fournissent gratuitement les informations et renseignements nécessaires, pour autant qu'ils soient déjà disponibles.
 
-La planification énergétique cantonale définit l’évolution souhaitée des besoins énergétiques globaux et de l’approvisionnement en énergie, les objectifs et les priorités ainsi que les mesures juridiques, organisationnelles et financières d’application nécessaires.
-1
+###### Art. 15 Traitement des données
 
-Elle constitue, dans les domaines de l'approvisionnement et de la consommation énergétiques, une référence pour prendre des décisions concernant
-les mesures nécessaires en matière d'aménagement du territoire, de planification d'installations et de mesures d'encouragement.
-2
+<sup>1</sup> Les collaborateurs du service ou de son prestataire sont tenus d’observer les règles découlant du secret de fonction et des normes en matière de protection des données. Le secret de fabrication et le secret d’affaires sont garantis.
 
-Pour appuyer sa planification énergétique, le canton recueille les données
-disponibles sur les bâtiments et leur consommation énergétique de manière
-périodique.
-3
+<sup>2</sup> Dans les limites des objectifs visés par la présente loi, le service ou son prestataire peuvent traiter des données personnelles.
 
-La planification énergétique cantonale est publiée. Elle est revue périodiquement et, si nécessaire, adaptée aux nouvelles conditions.
-4
+<sup>3</sup> Sur préavis du préposé cantonal à la protection des données et à la transparence, le Conseil d’Etat définit les données personnelles dont le traitement est autorisé et en fixe la durée et les modalités de conservation.
 
-5
+###### Art. 16 Communication des données
 
-730.1
-Art. 11
+<sup>1</sup> Le service peut publier des informations statistiques agrégées et anonymisées permettant de suivre l’évolution de la consommation, de la production et de la distribution d’énergie à l’échelle cantonale ou régionale, par agent énergétique.
 
-Cadastre énergétique
+<sup>2</sup> Aux fins de transparence et d'information des consommateurs finaux, le service peut publier des données personnelles anonymisées sous une forme adéquate si les conditions cumulatives suivantes sont réunies:
 
-Le service, en collaboration avec la Confédération, les autres services de
-l'administration cantonale, les communes et les milieux concernés, met à
-disposition un cadastre public sur la thématique de l'énergie.
-1
+- a) la publication répond à un intérêt public;
+- b) les données ne contiennent ni secrets de fabrication ni secrets d’affaires.
 
-2
+<sup>3</sup> Le service peut fournir des données personnelles à la Confédération, aux autres services de l’administration cantonale ainsi qu’aux communes exclusivement pour la réalisation des objectifs de la présente loi dans le respect des normes en matière de protection des données. Le Conseil d’Etat règle les détails.
 
-Le cadastre énergétique comprend notamment:
+<sup>4</sup> Le service peut mettre à disposition des instituts de recherche, moyennant un contrat de confidentialité, des données personnelles anonymisées pour l’accomplissement de travaux de recherche liés à la réalisation de ses tâches. La publication des résultats est soumise à l’approbation du service qui doit vérifier le respect des prescriptions mentionnées aux alinéas 1 et 2.
 
-a)
-b)
-c)
-d)
-3
+# 4 Approvisionnement énergétique
 
-des densités de consommation d’énergie par hectare;
-les installations de production d’énergie (électricité, chaleur et froid);
-les réseaux de transport et de distribution d’énergie;
-les ressources énergétiques potentielles, pour autant qu'elles soient
-déjà disponibles.
+###### Art. 17 Définition et compétences
 
-Les données publiées sont limitées à celles relevant de l'intérêt public.
+<sup>1</sup> L’approvisionnement énergétique comprend la production, la transformation, le stockage, la fourniture, le transport, le transfert et la distribution d’énergie et d’agents énergétiques jusqu’à leur livraison au consommateur final.
 
-Les propriétaires des données correspondantes doivent fournir gratuitement les informations demandées par le service, pour autant qu'elles soient
-déjà disponibles, notamment par l’entremise des distributeurs d’énergie.
-4
+<sup>2</sup> Il relève de la branche énergétique.
 
-Art. 12
+<sup>3</sup> En collaboration avec la Confédération, le canton crée les conditions-cadres nécessaires pour que la branche énergétique puisse assurer sa tâche de manière optimale dans l’intérêt général.
 
-Planification énergétique communale
+###### Art. 18 Intérêt à l'utilisation des ressources énergétiques renouvelables et indigènes
 
-Le conseil communal établit une planification énergétique communale.
-L'ordonnance définit le contenu type minimal de la planification.
-1
+<sup>1</sup> L'utilisation des ressources énergétiques renouvelables et indigènes ainsi que leur développement revêtent un intérêt cantonal.
 
-Celle-ci se base sur une analyse du potentiel d’utilisation efficace de l’énergie ainsi que de valorisation des ressources énergétiques renouvelables et
-des rejets de chaleur.
-2
+<sup>2</sup> Lorsqu'une autorité doit statuer sur l'autorisation d'un projet de construction, d'agrandissement, de rénovation ou de remplacement, ou sur l'octroi d'une concession portant sur une installation valorisant les ressources énergétiques renouvelables et indigènes, l'intérêt cantonal attaché à la réalisation de ces projets doit être considéré comme équivalent aux autres intérêts cantonaux lors de la pesée des intérêts.
 
-Elle précise les objectifs énergétiques de la commune et définit un plan
-d’action permettant de les atteindre. Ces objectifs doivent être compatibles
-avec ceux qui sont définis par la planification énergétique cantonale.
-3
+<sup>3</sup> Le Conseil d'Etat fixe la taille et l'importance requises pour les installations de production d'énergie au bénéfice de l'intérêt cantonal. Pour ce faire, il tient compte de critères tels que la ressource valorisée, la puissance, la production ainsi que la capacité de produire de manière flexible et en fonction des besoins du marché.
 
-Elle intègre des aspects territoriaux relatifs à la mise en œuvre des objectifs de la commune en matière d’énergie. Les communes en tiennent notamment compte lors de l’élaboration de leur programme d’équipement.
-4
+<sup>4</sup> Les communes peuvent prévoir dans leur règlement des constructions et des zones (ci-après: RCCZ) que l'utilisation des ressources énergétiques renouvelables et indigènes ainsi que leur développement revêtent un intérêt communal.
 
-Les communes peuvent introduire dans leurs règlements des exigences
-énergétiquement plus élevées que celles fixées par la présente loi ou ses
-dispositions d’exécution.
-5
+###### Art. 19 Participations
 
-La planification énergétique communale doit être réalisée ou adaptée dans
-les 10 ans dès l’entrée en vigueur de la présente loi.
-6
+<sup>1</sup> Le canton et les communes peuvent créer ou prendre des participations dans des sociétés de droit public ou de droit privé dont le but est de produire, distribuer, stocker ou commercialiser de l’énergie.
 
-Les communes, par leur conseil communal, peuvent établir une planification énergétique intercommunale.
-7
+<sup>2</sup> Le canton et les communes veillent à ce que les infrastructures énergétiques liées à la production, à la distribution ou au stockage soient autant que possible contrôlées par des collectivités publiques valaisannes.
 
-6
+<sup>3</sup> Demeurent réservées les dispositions spéciales de la loi sur l'utilisation des forces hydrauliques, en particulier ses articles 59 et suivants, ainsi que les obligations statutaires et contractuelles.
 
-730.1
-La planification énergétique est transmise au département pour information.
-8
+###### Art. 20 Cession de participations financières et d’infrastructures
 
-Art. 13
+<sup>1</sup> Les participations financières directes ou indirectes des collectivités publiques valaisannes dans des entreprises d'approvisionnement en énergie devraient, en cas de cession, être prioritairement offertes aux collectivités publiques valaisannes et aux personnes morales dont le capital est détenu majoritairement par une ou plusieurs collectivités publiques valaisannes. Demeurent réservées les dispositions spéciales de la loi sur l'utilisation des forces hydrauliques, en particulier ses articles 59 et suivants, ainsi que les obligations statutaires et contractuelles.
 
-Principe et buts des données énergétiques
+<sup>2</sup> Il en va de même si une collectivité publique, propriétaire d’une infrastructure d’approvisionnement en énergie, entend céder tout ou partie de celle-ci.
 
-Sous réserve des dispositions spéciales fédérales et cantonales, notamment des dispositions en matière de protection des données et de transparence, le service peut collecter, traiter, fournir et publier des données énergétiques.
-1
+###### Art. 21 Commercialisation d'énergie renouvelable et indigène
 
-2
+<sup>1</sup> Le canton encourage les communes et les acteurs de la branche à prendre les mesures adéquates pour optimiser la commercialisation d'énergie renouvelable et indigène.
 
-Les buts sont:
+###### Art. 22 Rejets de chaleur des installations productrices d'électricité
 
-a)
-b)
+<sup>1</sup> La construction d’installations de production d'électricité alimentées avec des combustibles fossiles n'est autorisée que si la chaleur ainsi engendrée est utilisée complètement et conformément à l'état de la technique. Font exception les installations non reliées au réseau public de distribution d'électricité.
 
-d'exécuter les tâches fixées dans la présente loi;
-de générer des indicateurs et des informations adéquates servant au
-monitoring des politiques énergétiques cantonale et communales et à
-l’élaboration de mesures pertinentes à mettre en place.
+<sup>2</sup> La construction et l’exploitation d'installations productrices d'électricité alimentées avec des combustibles gazeux renouvelables n'est autorisée que si une grande partie de la chaleur ainsi engendrée est utilisée conformément à l'état de la technique. Cette exigence ne s’applique pas si principalement de la biomasse agricole est valorisée, qu’il n’y a pas de raccordement au réseau de distribution de gaz et qu’un tel raccordement ne peut pas être réalisé moyennant un investissement raisonnable.
 
-Art. 14
+<sup>3</sup> La construction et l’exploitation d'installations productrices d'électricité alimentées avec des combustibles renouvelables solides ou liquides n'est autorisée que si une grande partie de la chaleur ainsi engendrée est utilisée conformément à l'état de la technique.
 
-Collecte des données et obligation de renseigner
+<sup>4</sup> La construction d’installations de secours pour la production d'électricité ainsi que leur exploitation pour des essais d’une durée maximale de 50 heures par an sont autorisées sans utiliser les rejets de chaleur ainsi produits.
 
-Le service ou son prestataire est habilité à recueillir les données utiles et
-pertinentes relatives à la consommation, la production et la distribution
-d’énergie dans le canton auprès des personnes ou entreprises susceptibles
-de les détenir.
-1
+###### Art. 23 Obligation de reprise et de rétribution de la chaleur et des gaz de synthèse d’origine renouvelable
 
-Des données précises relatives notamment à la consommation d’énergie, à
-l’agent énergétique utilisé et à la puissance installée peuvent être requises
-en particulier à l’échelle du bâtiment, de l’entreprise, du moyen de transport
-ou des infrastructures.
-2
+<sup>1</sup> Les gestionnaires de réseau de chaleur ou de gaz sont tenus de reprendre la chaleur renouvelable, les rejets de chaleur ou un gaz de synthèse d’origine renouvelable qui leur sont offerts et qui sont compatibles avec les conditions d’exploitation du réseau.
 
-Le service ou son prestataire est autorisé à accéder aux registres cantonaux et communaux ainsi qu’à toute base de données détenue par les autorités cantonales ou communales, pour y extraire et consulter les données
-nécessaires, en particulier les données du registre foncier, des entreprises
-et des véhicules.
-3
+<sup>2</sup> Si le gestionnaire de réseau et le producteur ne peuvent pas convenir d’une rétribution, l’énergie reprise est rétribuée au prix de vente de l’énergie distribuée moins une participation pour l’amortissement du réseau.
 
-Les personnes ou entreprises sollicitées par le service ou son prestataire
-fournissent gratuitement les informations et renseignements nécessaires,
-pour autant qu'ils soient déjà disponibles.
-4
+<sup>3</sup> Le gestionnaire de réseau de chaleur ou de gaz fixe le point et le type de raccordement.
 
-Art. 15
+<sup>4</sup> En cas de litige, le Conseil d’Etat fixe les contributions de raccordement au réseau.
 
-Traitement des données
+# 5 Utilisation économe et efficace de l'énergie
 
-Les collaborateurs du service ou de son prestataire sont tenus d’observer
-les règles découlant du secret de fonction et des normes en matière de protection des données. Le secret de fabrication et le secret d’affaires sont garantis.
-1
+## 5.1 Dispositions générales
 
-7
+###### Art. 24 Principes de l’utilisation économe et efficace de l’énergie
 
-730.1
-Dans les limites des objectifs visés par la présente loi, le service ou son
-prestataire peuvent traiter des données personnelles.
-2
+<sup>1</sup> L’énergie doit être utilisée de manière économe et efficace, ce qui signifie avant tout:
 
-Sur préavis du préposé cantonal à la protection des données et à la transparence, le Conseil d’Etat définit les données personnelles dont le traitement
-est autorisé et en fixe la durée et les modalités de conservation.
-3
+- a) consommer le moins possible d'énergie;
+- b) utiliser la forme d'énergie la plus appropriée;
+- c) investir le moins possible d'énergie pour obtenir un résultat donné (rendement énergétique élevé);
+- d) récupérer les rejets de chaleur utilisables.
 
-Art. 16
+<sup>2</sup> Le Conseil d'Etat précise les aspects techniques et peut déclarer obligatoires des normes généralement reconnues d'associations professionnelles. Il fixe en particulier les exigences pour:
 
-Communication des données
+- a) la protection thermique contre le chaud ou le froid;
+- b) les installations de production de chaleur et d'eau chaude sanitaire;
+- c) la récupération de chaleur;
+- d) les installations d’aération et de rafraîchissement;
+- e) les piscines chauffées;
+- f) le chauffage électrique fixe à résistance;
+- g) le décompte individuel des frais de chauffage et d'eau chaude sanitaire;
+- h) l'énergie électrique dans les grands bâtiments (éclairage, moteurs pour la ventilation et le rafraîchissement, etc.);
+- i) les bornes de recharge de véhicules électriques.
 
-Le service peut publier des informations statistiques agrégées et anonymisées permettant de suivre l’évolution de la consommation, de la production
-et de la distribution d’énergie à l’échelle cantonale ou régionale, par agent
-énergétique.
-1
+<sup>3</sup> Le Conseil d’Etat peut prévoir des dérogations aux prescriptions techniques, notamment s’il est démontré que les objectifs de la présente loi sont atteints grâce à un concept énergétique approprié, attesté par le service.
 
-Aux fins de transparence et d'information des consommateurs finaux, le
-service peut publier des données personnelles anonymisées sous une forme
-adéquate si les conditions cumulatives suivantes sont réunies:
-2
+###### Art. 25 Intérêt à l’efficacité énergétique
 
-a)
-b)
+<sup>1</sup> L’efficacité énergétique revêt un intérêt cantonal.
 
-la publication répond à un intérêt public;
-les données ne contiennent ni secrets de fabrication ni secrets d’affaires.
+<sup>2</sup> Lorsqu'une autorité doit statuer sur l'autorisation d'un projet de construction, d'agrandissement, de rénovation ou de remplacement, l'intérêt cantonal attaché à la réalisation de projets efficients énergétiquement doit être considéré comme équivalent aux autres intérêts cantonaux lors de la pesée des intérêts.
 
-Le service peut fournir des données personnelles à la Confédération, aux
-autres services de l’administration cantonale ainsi qu’aux communes exclusivement pour la réalisation des objectifs de la présente loi dans le respect
-des normes en matière de protection des données. Le Conseil d’Etat règle
-les détails.
-3
+<sup>3</sup> Le Conseil d’Etat tient compte de l’impact énergétique en valeur absolue et du pourcentage de réduction de consommation ou de gain d’efficacité pour déterminer l’intérêt cantonal.
 
-Le service peut mettre à disposition des instituts de recherche, moyennant
-un contrat de confidentialité, des données personnelles anonymisées pour
-l’accomplissement de travaux de recherche liés à la réalisation de ses
-tâches. La publication des résultats est soumise à l’approbation du service
-qui doit vérifier le respect des prescriptions mentionnées aux alinéas 1 et 2.
-4
+<sup>4</sup> Les communes peuvent prévoir dans leur RCCZ que l’efficacité énergétique revêt un intérêt communal.
 
-4 Approvisionnement énergétique
-Art. 17
+###### Art. 26 Exigences minimales pour les constructions et les installations
 
-Définition et compétences
+<sup>1</sup> Les nouvelles constructions et installations ainsi que leurs équipements doivent être conçus, réalisés, exploités et entretenus de manière à garantir une utilisation économe et efficace de l'énergie. Dans la mesure du possible, les rejets de chaleur et les ressources énergétiques renouvelables doivent être exploités.
 
-L’approvisionnement énergétique comprend la production, la transformation, le stockage, la fourniture, le transport, le transfert et la distribution
-d’énergie et d’agents énergétiques jusqu’à leur livraison au consommateur
-final.
-1
+<sup>2</sup> L’alinéa 1 s’applique également:
 
-2
+- a) aux parties de constructions et installations existantes concernées par un changement d'affectation soumis à autorisation ou par une transformation ayant une incidence énergétique;
+- b) au remplacement ou à une modification d’une installation technique même si une autorisation de construire n'est pas nécessaire.
 
-8
+###### Art. 27 Exemplarité des collectivités publiques
 
-Il relève de la branche énergétique.
+<sup>1</sup> Dans l'ensemble de leurs activités, le canton et les communes tiennent compte d’une manière exemplaire des buts et objectifs de la présente loi.
 
-730.1
-En collaboration avec la Confédération, le canton crée les conditionscadres nécessaires pour que la branche énergétique puisse assurer sa
-tâche de manière optimale dans l’intérêt général.
-3
+<sup>2</sup> Le Conseil d'Etat définit des exigences de construction, de rénovation ou de remplacement énergétiquement plus élevées à l'égard de bâtiments dont le canton ou les communes sont propriétaires ou pour lesquels ils participent financièrement à la construction, à la rénovation ou à l'exploitation. Sauf dérogation, les bâtiments qui ne satisfont pas ces exigences ne peuvent prétendre à une subvention.
 
-Art. 18
+<sup>3</sup> L’alinéa 2 ne s’applique pas aux bâtiments bénéficiant d’une aide au logement ainsi qu’à ceux bénéficiant d’une subvention pour l’amélioration énergétique.
 
-Intérêt à l'utilisation des ressources énergétiques renouvelables
-et indigènes
+<sup>4</sup> Le Conseil d'Etat édicte des prescriptions plus exigeantes en matière d'énergie pour les infrastructures, le parc automobile et les appareils électriques du canton.
 
-L'utilisation des ressources énergétiques renouvelables et indigènes ainsi
-que leur développement revêtent un intérêt cantonal.
-1
+<sup>5</sup> Il élabore un plan d’exemplarité énergétique qui couvre ses domaines d’activités et recommande aux entreprises et entités dans lesquelles le canton est partie prenante par le versement de subventions de fonctionnement ou par une participation au capital social d’y participer.
 
-Lorsqu'une autorité doit statuer sur l'autorisation d'un projet de construction, d'agrandissement, de rénovation ou de remplacement, ou sur l'octroi
-d'une concession portant sur une installation valorisant les ressources énergétiques renouvelables et indigènes, l'intérêt cantonal attaché à la réalisation de ces projets doit être considéré comme équivalent aux autres intérêts
-cantonaux lors de la pesée des intérêts.
-2
+<sup>6</sup> Le canton assure une gestion énergétique exemplaire de son parc immobilier, notamment en collectant les données de consommation, en les publiant et en les utilisant pour élaborer un plan d’action.
 
-Le Conseil d'Etat fixe la taille et l'importance requises pour les installations
-de production d'énergie au bénéfice de l'intérêt cantonal. Pour ce faire, il
-tient compte de critères tels que la ressource valorisée, la puissance, la production ainsi que la capacité de produire de manière flexible et en fonction
-des besoins du marché.
-3
+<sup>7</sup> Les nouveaux éclairages publics doivent être conçus, réalisés, exploités et entretenus de manière à être efficaces énergétiquement et respectueux de l’environnement. La puissance et la durée de l’éclairage doivent être réduites au niveau nécessaire pour la sécurité et au niveau exigé pour son usage spécifique.
 
-Les communes peuvent prévoir dans leur règlement des constructions et
-des zones (ci-après: RCCZ) que l'utilisation des ressources énergétiques renouvelables et indigènes ainsi que leur développement revêtent un intérêt
-communal.
-4
+<sup>8</sup> L’objectif pour les bâtiments et les installations du canton est d’assurer l'approvisionnement en chaleur sans combustible fossile d'ici 2035, d’utiliser l’électricité de manière efficace et économe ainsi que d'exploiter tout potentiel d'énergies renouvelables sur site.
 
-Art. 19
+###### Art. 28 Enseignes lumineuses extérieures
 
-Participations
+<sup>1</sup> L'utilisation d'enseignes lumineuses extérieures est limitée à partir de minuit dans le but de diminuer la consommation électrique globale du canton.
 
-Le canton et les communes peuvent créer ou prendre des participations
-dans des sociétés de droit public ou de droit privé dont le but est de produire, distribuer, stocker ou commercialiser de l’énergie.
-1
+<sup>2</sup> Le Conseil d’Etat définit les prescriptions et règle les dérogations.
 
-Le canton et les communes veillent à ce que les infrastructures énergétiques liées à la production, à la distribution ou au stockage soient autant
-que possible contrôlées par des collectivités publiques valaisannes.
-2
+###### Art. 29 Eclairage nocturne des bâtiments non résidentiels
 
-Demeurent réservées les dispositions spéciales de la loi sur l'utilisation des
-forces hydrauliques, en particulier ses articles 59 et suivants, ainsi que les
-obligations statutaires et contractuelles.
-3
+<sup>1</sup> L'éclairage nocturne des bâtiments non résidentiels est limité à partir de minuit dans le but de diminuer la consommation électrique globale du canton.
 
-9
+<sup>2</sup> Le Conseil d’Etat définit les prescriptions et règle les dérogations.
 
-730.1
-Art. 20
+###### Art. 30 Certificat énergétique des bâtiments
 
-Cession de participations financières et d’infrastructures
+<sup>1</sup> L’étiquette énergétique officiellement reconnue par le canton est le Certificat énergétique cantonal des bâtiments (CECB).
 
-Les participations financières directes ou indirectes des collectivités publiques valaisannes dans des entreprises d'approvisionnement en énergie
-devraient, en cas de cession, être prioritairement offertes aux collectivités
-publiques valaisannes et aux personnes morales dont le capital est détenu
-majoritairement par une ou plusieurs collectivités publiques valaisannes. Demeurent réservées les dispositions spéciales de la loi sur l'utilisation des
-forces hydrauliques, en particulier ses articles 59 et suivants, ainsi que les
-obligations statutaires et contractuelles.
-1
+<sup>2</sup> Hormis les cas prévus par la présente loi ou ses dispositions d’exécution, l'établissement d'un CECB est facultatif.
 
-Il en va de même si une collectivité publique, propriétaire d’une infrastructure d’approvisionnement en énergie, entend céder tout ou partie de celle-ci.
-2
+<sup>3</sup> Le service, en collaboration avec l’Association CECB, prend les mesures nécessaires pour assurer la qualité des CECB.
 
-Art. 21
+###### Art. 31 Bâtiments ayant une grande incidence énergétique
 
-Commercialisation d'énergie renouvelable et indigène
+<sup>1</sup> Le concept énergétique d’un nouveau bâtiment ou d’une rénovation globale d’un bâtiment ayant une grande incidence énergétique doit être discuté avec la commune et le service avant le dépôt d’une demande d’autorisation de construire. Ce concept doit préciser dans quelle mesure il est possible de limiter les besoins d’énergie et d’optimiser l’approvisionnement énergétique du quartier dans lequel le projet s’insère.
 
-Le canton encourage les communes et les acteurs de la branche à prendre
-les mesures adéquates pour optimiser la commercialisation d'énergie renouvelable et indigène.
-1
+<sup>2</sup> Dans un délai de 2 mois, le service rend un préavis qui tiendra compte de la planification énergétique communale. Ce préavis constitue l'une des bases de la pesée d'intérêts.
 
-Art. 22
+<sup>3</sup> Sont considérés comme des bâtiments ayant une grande incidence énergétique les bâtiments non liés à l’habitat uniquement consommant plus de 0,5 GWh par an d’électricité ou de 1,0 GWh par an de chaleur.
 
-Rejets de chaleur des installations productrices d'électricité
+## 5.2 Nouveaux bâtiments, agrandissements et installations techniques nouvelles
 
-La construction d’installations de production d'électricité alimentées avec
-des combustibles fossiles n'est autorisée que si la chaleur ainsi engendrée
-est utilisée complètement et conformément à l'état de la technique. Font exception les installations non reliées au réseau public de distribution d'électricité.
-1
+###### Art. 32 Exigences concernant la couverture des besoins de chaleur dans les nouveaux bâtiments
 
-La construction et l’exploitation d'installations productrices d'électricité alimentées avec des combustibles gazeux renouvelables n'est autorisée que si
-une grande partie de la chaleur ainsi engendrée est utilisée conformément à
-l'état de la technique. Cette exigence ne s’applique pas si principalement de
-la biomasse agricole est valorisée, qu’il n’y a pas de raccordement au réseau de distribution de gaz et qu’un tel raccordement ne peut pas être réalisé moyennant un investissement raisonnable.
-2
+<sup>1</sup> Les nouveaux bâtiments et les agrandissements de bâtiments existants (surélévations, annexes, etc.) doivent être réalisés et équipés conformément à l’état de la technique, de sorte que leur consommation d'énergie pour le chauffage, la préparation de l'eau chaude sanitaire, l'aération et le rafraîchissement soit la plus faible possible.
 
-La construction et l’exploitation d'installations productrices d'électricité alimentées avec des combustibles renouvelables solides ou liquides n'est autorisée que si une grande partie de la chaleur ainsi engendrée est utilisée
-conformément à l'état de la technique.
-3
+<sup>2</sup> Sont exemptés de l'exigence de l'alinéa 1 les agrandissements de bâtiments existants dont la surface de référence énergétique est inférieure à 50 m² ou qui représentent moins de 20 pour cent de la surface de référence énergétique du bâtiment existant sans pour autant dépasser 1'000 m².
 
-La construction d’installations de secours pour la production d'électricité
-ainsi que leur exploitation pour des essais d’une durée maximale de 50
-heures par an sont autorisées sans utiliser les rejets de chaleur ainsi produits.
-4
+<sup>3</sup> Dans les nouveaux bâtiments, les producteurs de chaleur alimentés par des énergies fossiles ne sont pas autorisés. Le recours à des combustibles gazeux ou liquides renouvelables ainsi que le recours à des combustibles synthétiques produits à partir de ressources énergétiques renouvelables répondent aux exigences de l'alinéa 1.
 
-10
+<sup>4</sup> Le Conseil d’Etat règle les exigences relatives à la protection thermique et à la couverture des besoins de chaleur, en tenant compte notamment des conditions particulières comme le climat, l'ensoleillement et la situation du quartier ainsi que de la rentabilité des mesures.
 
-730.1
-Art. 23
+<sup>5</sup> L’installation de production de chaleur d’un bâtiment bénéficiant d’un certificat Minergie peut rester en place lors d’un agrandissement, même si l’exigence de couverture des besoins de chaleur découlant de l’alinéa 1 n’est pas immédiatement satisfaite.
 
-Obligation de reprise et de rétribution de la chaleur et des gaz
-de synthèse d’origine renouvelable
+###### Art. 33 Production propre d’électricité
 
-Les gestionnaires de réseau de chaleur ou de gaz sont tenus de reprendre
-la chaleur renouvelable, les rejets de chaleur ou un gaz de synthèse d’origine renouvelable qui leur sont offerts et qui sont compatibles avec les
-conditions d’exploitation du réseau.
-1
+<sup>1</sup> Les nouveaux bâtiments et les agrandissements de bâtiments existants doivent produire une part d'électricité qui sera consommée. Une installation de production d'électricité doit être installée dans, sur ou à proximité du bâtiment et générer au moins 20 W par m² de surface de référence énergétique, sans qu'une puissance supérieure à 30 kW soit imposée.
 
-Si le gestionnaire de réseau et le producteur ne peuvent pas convenir
-d’une rétribution, l’énergie reprise est rétribuée au prix de vente de l’énergie
-distribuée moins une participation pour l’amortissement du réseau.
-2
+<sup>2</sup> Une production d'électricité équivalente par la participation financière à une installation utilisant une ressource énergétique renouvelable implantée en dehors du site sise sur le territoire cantonal ou des cantons limitrophes est possible. Une participation financière à un regroupement dans le cadre de la consommation propre au sens de la législation fédérale en la matière est également possible.
 
-Le gestionnaire de réseau de chaleur ou de gaz fixe le point et le type de
-raccordement.
-3
+<sup>3</sup> Sont exemptés de l'exigence de l'alinéa 1 les agrandissements de bâtiments existants dont la surface de référence énergétique est inférieure à 50 m² ou qui représentent moins de 20 pour cent de la surface de référence énergétique du bâtiment existant sans pour autant dépasser 1'000 m².
 
-En cas de litige, le Conseil d’Etat fixe les contributions de raccordement au
-réseau.
-4
+<sup>4</sup> Un bâtiment bénéficiant d’un certificat Minergie et disposant d’une installation photovoltaïque n’est pas soumis à l’obligation d’une production propre d’électricité supplémentaire en cas d’agrandissement.
 
-5 Utilisation économe et efficace de l'énergie
-5.1 Dispositions générales
-Art. 24
+###### Art. 34 Couverture des besoins d’électricité pour le rafraîchissement, l’humidification et la déshumidification des bâtiments
 
-Principes de l’utilisation économe et efficace de l’énergie
+<sup>1</sup> La consommation totale d’électricité d’une nouvelle installation de rafraîchissement, d’humidification ou de déshumidification doit être couverte exclusivement par une production d’électricité sur site au moyen d’énergies renouvelables. Sont exemptés les bâtiments d'habitation ainsi que les installations pour des locaux qui exigent un climat ambiant spécial ou pour des processus industriels.
 
-L’énergie doit être utilisée de manière économe et efficace, ce qui signifie
-avant tout:
-1
+<sup>2</sup> Une production d'électricité équivalente par la participation financière à une installation utilisant une ressource énergétique renouvelable implantée en dehors du site sise sur le territoire cantonal ou des cantons limitrophes est possible. Une participation financière à un regroupement dans le cadre de la consommation propre au sens de la législation fédérale en la matière est également possible.
 
-a)
-b)
-c)
-d)
+###### Art. 35 Exigences concernant la couverture de l’ensemble des besoins énergétiques
 
-consommer le moins possible d'énergie;
-utiliser la forme d'énergie la plus appropriée;
-investir le moins possible d'énergie pour obtenir un résultat donné
-(rendement énergétique élevé);
-récupérer les rejets de chaleur utilisables.
+<sup>1</sup> Les nouveaux bâtiments et les agrandissements de bâtiments existants peuvent déroger aux articles 32, 33 et 34 dans la mesure où leur indice énergétique global pondéré, prenant en compte la consommation et la production d’énergie, respecte une limite basée sur les exigences individuelles des articles précités.
 
-Le Conseil d'Etat précise les aspects techniques et peut déclarer obligatoires des normes généralement reconnues d'associations professionnelles.
-Il fixe en particulier les exigences pour:
-2
+<sup>2</sup> Les grands ensembles de bâtiments peuvent faire l’objet d’un indice pondéré global commun.
 
-a)
-b)
-c)
-d)
-e)
+## 5.3 Bâtiments et installations techniques existants
 
-la protection thermique contre le chaud ou le froid;
-les installations de production de chaleur et d'eau chaude sanitaire;
-la récupération de chaleur;
-les installations d’aération et de rafraîchissement;
-les piscines chauffées;
-11
+###### Art. 36 Rénovation énergétique du parc immobilier existant
 
-730.1
-f)
-g)
-h)
-i)
+<sup>1</sup> Afin d'atteindre les objectifs énergétiques et climatiques, l'efficacité énergétique des bâtiments chauffés ou climatisés existants devrait être améliorée et l'utilisation des ressources énergétiques renouvelables et indigènes ainsi que des rejets de chaleur être augmentée.
 
-le chauffage électrique fixe à résistance;
-le décompte individuel des frais de chauffage et d'eau chaude sanitaire;
-l'énergie électrique dans les grands bâtiments (éclairage, moteurs pour
-la ventilation et le rafraîchissement, etc.);
-les bornes de recharge de véhicules électriques.
+<sup>2</sup> Des aides financières sont garanties au moins jusqu’au 31 décembre 2030.
 
-Le Conseil d’Etat peut prévoir des dérogations aux prescriptions techniques, notamment s’il est démontré que les objectifs de la présente loi sont
-atteints grâce à un concept énergétique approprié, attesté par le service.
-3
+###### Art. 37 Conseil pour les grands bâtiments à faible efficacité énergétique
 
-Art. 25
-1
+<sup>1</sup> Pour les bâtiments dont l’autorisation de construire a été délivrée avant 1990 et dont la surface de référence énergétique est supérieure à 800 m², le canton propose un programme de conseil qui consiste à accompagner les propriétaires dans leurs réflexions et leurs démarches en vue d’une rénovation.
 
-Intérêt à l’efficacité énergétique
+<sup>2</sup> Les frais relatifs au conseil énergétique sont pris en charge par le canton.
 
-L’efficacité énergétique revêt un intérêt cantonal.
+<sup>3</sup> Sous réserve des disponibilités budgétaires, le Conseil d'Etat peut étendre le programme de conseil aux bâtiments plus récents ou plus petits.
 
-Lorsqu'une autorité doit statuer sur l'autorisation d'un projet de construction, d'agrandissement, de rénovation ou de remplacement, l'intérêt cantonal
-attaché à la réalisation de projets efficients énergétiquement doit être considéré comme équivalent aux autres intérêts cantonaux lors de la pesée des
-intérêts.
-2
+###### Art. 38 Remplacement des installations de production de chaleur
 
-Le Conseil d’Etat tient compte de l’impact énergétique en valeur absolue et
-du pourcentage de réduction de consommation ou de gain d’efficacité pour
-déterminer l’intérêt cantonal.
-3
+<sup>1</sup> Lors du remplacement d'une chaudière à mazout ou à gaz, ou d’un chauffe-eau à gaz centralisé dans un bâtiment d'habitation existant, une installation de production de chaleur utilisant une ressource énergétique renouvelable devrait être privilégiée.
 
-Les communes peuvent prévoir dans leur RCCZ que l’efficacité énergétique revêt un intérêt communal.
-4
+<sup>2</sup> Le maintien d'une chaudière à mazout ou à gaz découplée hydrauliquement est autorisé pour la production de chaleur comme système de secours.
 
-Art. 26
+<sup>3</sup> A défaut, ce bâtiment doit être équipé de manière à ce que la part d'énergies non renouvelables pour couvrir les besoins globaux (chaleur et eau chaude) soit réduite d’au moins 20 pour cent par une production de chaleur renouvelable ou par la réduction des besoins de chaleur. Sont exemptés les bâtiments dont la classe de performance énergétique globale du CECB est D ou meilleure.
 
-Exigences minimales pour les constructions et les installations
+<sup>4</sup> Les chaudières à mazout ou à gaz des bâtiments occupés de manière intermittente (résidences secondaires, églises, etc.) doivent être équipées d'une commande à distance permettant un abaissement de la température, dans un délai de 10 ans dès l'entrée en vigueur de la présente loi. Un tel réglage doit être également prévu par unité d'occupation.
 
-Les nouvelles constructions et installations ainsi que leurs équipements
-doivent être conçus, réalisés, exploités et entretenus de manière à garantir
-une utilisation économe et efficace de l'énergie. Dans la mesure du possible,
-les rejets de chaleur et les ressources énergétiques renouvelables doivent
-être exploités.
-1
+<sup>5</sup> Sous certaines conditions, le recours à des combustibles gazeux ou liquides renouvelables ou à des combustibles synthétiques produits à partir de ressources énergétiques renouvelables est autorisé pour satisfaire les exigences de l’alinéa 2.
 
-2
+<sup>6</sup> Le remplacement d’une installation de production de chaleur utilisant une ressource énergétique renouvelable par une chaudière à mazout ou à gaz ou un chauffe-eau à gaz centralisé est interdit.
 
-L’alinéa 1 s’applique également:
+<sup>7</sup> Le Conseil d’Etat propose des solutions standards et règle les dérogations.
 
-a)
+###### Art. 39 Remplacement des chauffages électriques centralisés
 
-b)
+<sup>1</sup> Il est interdit de remplacer un chauffage électrique fixe à résistance alimentant un système de distribution de chaleur hydraulique par un chauffage électrique fixe à résistance.
 
-12
+<sup>2</sup> Les chauffages électriques fixes à résistance existants équipés d’un système de distribution de chaleur hydraulique, doivent être remplacés par des installations de production de chaleur d'origine renouvelable répondant aux exigences légales, et ce dans un délai de 15 ans à compter de l'entrée en vigueur de la présente loi.
 
-aux parties de constructions et installations existantes concernées par
-un changement d'affectation soumis à autorisation ou par une transformation ayant une incidence énergétique;
-au remplacement ou à une modification d’une installation technique
-même si une autorisation de construire n'est pas nécessaire.
+###### Art. 40 Remplacement des chauffages électriques décentralisés
 
-730.1
-Art. 27
+<sup>1</sup> Les chauffages électriques fixes à résistance existants n’étant pas équipés d’un système de distribution de chaleur hydraulique (radiateurs électriques à accumulation, chauffages électriques directs, radiateurs infrarouges, etc.) doivent être remplacés par des installations techniques répondant aux exigences de la présente loi lors du remplacement du système entier ou de parties importantes du système, ou lors de la rénovation d’envergure de l’intérieur du bâtiment.
 
-Exemplarité des collectivités publiques
+<sup>2</sup> Sont notamment exemptés les chauffages électriques décentralisés suivants:
 
-Dans l'ensemble de leurs activités, le canton et les communes tiennent
-compte d’une manière exemplaire des buts et objectifs de la présente loi.
-1
+- a) les chauffages électriques des bâtiments dont la classe de performance énergétique globale du CECB est D ou meilleure;
+- b) les chauffages électriques conçus comme chauffages d’appoint pour pompes à chaleur ou chauffage au bois, ou comme chauffages de secours;
+- c) les chauffages électriques de salles d'eau et de WC;
+- d) les chauffages électriques de bâtiments ayant une puissance installée n’excédant pas 3 kW ou dont la surface chauffée électriquement est inférieure à 50 m² de surface de référence énergétique;
+- e) les chauffages électriques de bâtiments disposant d'une production hivernale d'électricité sur site à partir d'énergies renouvelables qui permet de couvrir l'énergie nécessaire au chauffage électrique;
+- f) d’autres chauffages électriques autorisés par l’ordonnance.
 
-Le Conseil d'Etat définit des exigences de construction, de rénovation ou
-de remplacement énergétiquement plus élevées à l'égard de bâtiments dont
-le canton ou les communes sont propriétaires ou pour lesquels ils participent
-financièrement à la construction, à la rénovation ou à l'exploitation. Sauf dérogation, les bâtiments qui ne satisfont pas ces exigences ne peuvent prétendre à une subvention.
-2
+<sup>3</sup> Les chauffages électriques dans les bâtiments occupés de manière intermittente (résidences secondaires, églises, etc.) doivent être équipés d’une commande à distance permettant un abaissement de la température, dans un délai de 10 ans dès l’entrée en vigueur de la présente loi.
 
-L’alinéa 2 ne s’applique pas aux bâtiments bénéficiant d’une aide au logement ainsi qu’à ceux bénéficiant d’une subvention pour l’amélioration énergétique.
-3
+###### Art. 41 Remplacement des chauffe-eau électriques centralisés
 
-Le Conseil d'Etat édicte des prescriptions plus exigeantes en matière
-d'énergie pour les infrastructures, le parc automobile et les appareils électriques du canton.
-4
+<sup>1</sup> Dans les bâtiments d’habitation, les chauffe-eau centralisés existants chauffés exclusivement électriquement doivent être remplacés par des installations répondant aux exigences légales, ou complétées par d'autres installations, et ce dans un délai de 15 ans à compter de l'entrée en vigueur de la présente loi.
 
-Il élabore un plan d’exemplarité énergétique qui couvre ses domaines d’activités et recommande aux entreprises et entités dans lesquelles le canton
-est partie prenante par le versement de subventions de fonctionnement ou
-par une participation au capital social d’y participer.
-5
+<sup>2</sup> Sont exemptés les chauffe-eau électriques centralisés:
 
-Le canton assure une gestion énergétique exemplaire de son parc immobilier, notamment en collectant les données de consommation, en les publiant
-et en les utilisant pour élaborer un plan d’action.
-6
+- a) dans des résidences secondaires, pour autant qu’elles soient équipées d’une commande à distance;
+- b) dans les habitations, si pendant la période de chauffe, l’eau chaude sanitaire est chauffée ou préchauffée avec le générateur de chaleur pour le chauffage;
+- c) dans les habitations, si l’eau chaude sanitaire est chauffée au moins à 50 pour cent avec des énergies renouvelables ou des rejets de chaleur.
 
-Les nouveaux éclairages publics doivent être conçus, réalisés, exploités et
-entretenus de manière à être efficaces énergétiquement et respectueux de
-l’environnement. La puissance et la durée de l’éclairage doivent être réduites au niveau nécessaire pour la sécurité et au niveau exigé pour son
-usage spécifique.
-7
+<sup>3</sup> Le Conseil d’Etat peut prévoir d’autres dérogations et règle les détails.
 
-L’objectif pour les bâtiments et les installations du canton est d’assurer
-l'approvisionnement en chaleur sans combustible fossile d'ici 2035, d’utiliser
-l’électricité de manière efficace et économe ainsi que d'exploiter tout potentiel d'énergies renouvelables sur site.
-8
+###### Art. 42 Remplacement des chauffe-eau électriques décentralisés
 
-Art. 28
+<sup>1</sup> Dans les bâtiments d’habitation, les chauffe-eau électriques décentralisés existants doivent être remplacés par des installations répondant aux exigences de la présente loi dès lors que le réseau de distribution d’eau sanitaire fait l’objet d’une rénovation d’envergure.
 
-Enseignes lumineuses extérieures
+###### Art. 43 Production propre d’électricité ou de chaleur des bâtiments existants
 
-L'utilisation d'enseignes lumineuses extérieures est limitée à partir de minuit dans le but de diminuer la consommation électrique globale du canton.
-1
+<sup>1</sup> En cas de dépose de la couverture de toiture, les bâtiments doivent être équipés pour produire une part de l’électricité ou de la chaleur qui y est consommée. Sont exemptés:
 
-2
+- a) les bâtiments atteignant la classe C sur l'échelle de la performance énergétique globale du CECB après rénovation;
+- b) les bâtiments qui bénéficient d'une rénovation énergétique des façades simultanément à la rénovation de la toiture;
+- c) les bâtiments dont seule la couverture du pan de toiture orienté au nord est déposée;
+- d) les bâtiments qui ne sont utilisés que pendant la saison estivale comme des bâtiments d'alpage.
 
-Le Conseil d’Etat définit les prescriptions et règle les dérogations.
+<sup>2</sup> Les bâtiments dont la surface de toiture est supérieure à 500 m² doivent être équipés pour produire de l'électricité dans un délai de 25 ans à compter de l’entrée en vigueur de la présente loi. Seules les surfaces présentant un ensoleillement annuel moyen supérieur à 1'200 kWh par m² doivent être obligatoirement équipées. Une puissance de l’installation solaire supérieure à celle de la puissance de raccordement existante ne peut pas être exigée.
 
-13
+<sup>3</sup> Une production d'électricité équivalente par la participation financière à une installation utilisant une ressource énergétique renouvelable implantée en dehors du site sise sur le territoire cantonal ou des cantons limitrophes est possible. Une participation financière à un regroupement dans le cadre de la consommation propre au sens de la législation fédérale en la matière est également possible.
 
-730.1
-Art. 29
+## 5.4 Autres dispositions
 
-Eclairage nocturne des bâtiments non résidentiels
+###### Art. 44 Optimisation de l'exploitation
 
-L'éclairage nocturne des bâtiments non résidentiels est limité à partir de
-minuit dans le but de diminuer la consommation électrique globale du canton.
-1
+<sup>1</sup> Dans les bâtiments non liés à l’habitat, consommant entre 0,2 et 0,5 GWh par an d’électricité ou de 1,0 à 5,0 GWh par an de chaleur ou à partir d'une surface importante, l'exploitation des installations de chauffage, ventilation, climatisation, rafraîchissement ainsi que des installations sanitaires, des systèmes électriques et des dispositifs d'automation doit être optimisée dans un délai de 5 ans à compter de l'entrée en vigueur de la présente loi ou au cours des 3 années qui suivent leur mise en service, puis de manière périodique.
 
-2
+<sup>2</sup> Ne sont pas concernés les bâtiments et installations des gros consommateurs d'énergie qui ont signé une convention d’objectifs avec une organisation mandatée par la Confédération.
 
-Le Conseil d’Etat définit les prescriptions et règle les dérogations.
+###### Art. 45 Gros consommateurs
 
-Art. 30
+<sup>1</sup> Les gros consommateurs dont la consommation annuelle de chaleur est supérieure à 5,0 GWh ou dont la consommation annuelle d’électricité est supérieure à 0,5 GWh doivent analyser leur consommation d’énergie et prendre des mesures raisonnables visant à l’optimiser.
 
-Certificat énergétique des bâtiments
+<sup>2</sup> Les mesures sont raisonnables si elles correspondent à l'état de la technique, si le temps de retour sur investissement est inférieur à la durée d’amortissement admise par la branche et si elles n’entraînent pas d’inconvénients majeurs sur le plan de l’exploitation.
 
-L’étiquette énergétique officiellement reconnue par le canton est le Certificat énergétique cantonal des bâtiments (CECB).
-1
+<sup>3</sup> L’alinéa 1 ne s’applique pas aux gros consommateurs qui concluent, de façon individuelle ou en groupe, une convention d’objectifs universelle avec une organisation mandatée par la Confédération. Ils seront exemptés du respect d’exigences techniques particulières en matière d’énergie.
 
-Hormis les cas prévus par la présente loi ou ses dispositions d’exécution,
-l'établissement d'un CECB est facultatif.
-2
+<sup>4</sup> A la demande du service, les entreprises d'approvisionnement en énergie de réseau opérant sur le territoire cantonal sont tenues de fournir la liste de leurs clients qui sont de gros consommateurs. Le service en charge de l'environnement fournit d'office au service les données concernant les installations de production de chaleur pouvant produire 5,0 GWh et plus par an (coordonnées du propriétaire, agent énergétique, type et puissance de l'installation).
 
-Le service, en collaboration avec l’Association CECB, prend les mesures
-nécessaires pour assurer la qualité des CECB.
-3
+###### Art. 46 Chauffage de plein air
 
-Art. 31
+<sup>1</sup> Les chauffages de plein air fournissant de la chaleur à l’extérieur de locaux fermés tels que les terrasses, rampes, chenaux, estrades, etc. doivent être exclusivement alimentés par des ressources énergétiques renouvelables ou des rejets de chaleur inutilisables d'une autre manière.
 
-Bâtiments ayant une grande incidence énergétique
+<sup>2</sup> L'énergie thermique issue d'une ressource énergétique renouvelable ne peut être prise en compte que si celle-ci est disponible et utilisée sur place ou si elle est fournie par un réseau de chauffage à distance alimenté au moins à 75 pour cent par des énergies renouvelables.
 
-Le concept énergétique d’un nouveau bâtiment ou d’une rénovation globale d’un bâtiment ayant une grande incidence énergétique doit être discuté
-avec la commune et le service avant le dépôt d’une demande d’autorisation
-de construire. Ce concept doit préciser dans quelle mesure il est possible de
-limiter les besoins d’énergie et d’optimiser l’approvisionnement énergétique
-du quartier dans lequel le projet s’insère.
-1
+<sup>3</sup> Une dérogation à l’alinéa 1 peut être accordée pour le montage, le renouvellement ou la modification d’un chauffage de plein air s’il est démontré cumulativement que:
 
-Dans un délai de 2 mois, le service rend un préavis qui tiendra compte de
-la planification énergétique communale. Ce préavis constitue l'une des
-bases de la pesée d'intérêts.
-2
+- a) la sécurité des personnes, des animaux et des biens ou la protection d'équipements techniques l’exige, et
+- b) des travaux de construction (p. ex. mise sous toit) ou des mesures d'exploitation (p. ex. déneigement) sont impossibles ou demandent des moyens disproportionnés, et
+- c) le chauffage de plein air est équipé d'un réglage thermique et hygrométrique.
 
-Sont considérés comme des bâtiments ayant une grande incidence énergétique les bâtiments non liés à l’habitat uniquement consommant plus de
-0,5 GWh par an d’électricité ou de 1,0 GWh par an de chaleur.
-3
+# 6 Aides financières et mesures d’encouragement
 
-14
+###### Art. 47 Aides financières
 
-730.1
-5.2 Nouveaux bâtiments, agrandissements et installations techniques
-nouvelles
-Art. 32
+<sup>1</sup> Le canton peut allouer des aides financières sous forme de contributions à fonds perdu, de prêts sans intérêts ou à d'autres conditions favorables, et de cautionnements pour des mesures allant dans le sens des buts de la présente loi, notamment pour:
 
-Exigences concernant la couverture des besoins de chaleur
-dans les nouveaux bâtiments
+- a) l'utilisation efficace de l'énergie dans les bâtiments;
+- b) l'amélioration de l'efficacité énergétique des installations;
+- c) la production d'énergies d'origine renouvelable, en particulier indigènes;
+- d) l'utilisation des rejets de chaleur;
+- e) la formation initiale et continue, les reconversions professionnelles, l'information, le conseil, les études, la recherche et le développement ainsi que la communication dans le domaine de l'énergie;
+- f) le stockage d’énergie d’origine renouvelable.
 
-Les nouveaux bâtiments et les agrandissements de bâtiments existants
-(surélévations, annexes, etc.) doivent être réalisés et équipés conformément
-à l’état de la technique, de sorte que leur consommation d'énergie pour le
-chauffage, la préparation de l'eau chaude sanitaire, l'aération et le rafraîchissement soit la plus faible possible.
-1
+<sup>2</sup> L’aide financière peut être assortie de charges et de conditions ainsi que limitée dans le temps.
 
-Sont exemptés de l'exigence de l'alinéa 1 les agrandissements de bâtiments existants dont la surface de référence énergétique est inférieure à 50
-m² ou qui représentent moins de 20 pour cent de la surface de référence
-énergétique du bâtiment existant sans pour autant dépasser 1'000 m².
-2
+<sup>3</sup> En dérogation à l’article 22 alinéa 2 de la loi cantonale sur les subventions, le département peut, pour certaines aides financières, fixer le montant de la subvention après le début des travaux si les conditions cumulatives suivantes sont respectées:
 
-Dans les nouveaux bâtiments, les producteurs de chaleur alimentés par
-des énergies fossiles ne sont pas autorisés. Le recours à des combustibles
-gazeux ou liquides renouvelables ainsi que le recours à des combustibles
-synthétiques produits à partir de ressources énergétiques renouvelables répondent aux exigences de l'alinéa 1.
-3
+- a) la demande de subvention a été déposée avant le début des travaux;
+- b) le début anticipé des travaux a été accepté par le service.
 
-Le Conseil d’Etat règle les exigences relatives à la protection thermique et
-à la couverture des besoins de chaleur, en tenant compte notamment des
-conditions particulières comme le climat, l'ensoleillement et la situation du
-quartier ainsi que de la rentabilité des mesures.
-4
+<sup>4</sup> Il n'existe pas un droit à l'obtention d'aides financières.
 
-L’installation de production de chaleur d’un bâtiment bénéficiant d’un certificat Minergie peut rester en place lors d’un agrandissement, même si l’exigence de couverture des besoins de chaleur découlant de l’alinéa 1 n’est
-pas immédiatement satisfaite.
-5
+<sup>5</sup> Le département règle les détails et les procédures.
 
-Art. 33
+###### Art. 48 Information et conseil
 
-Production propre d’électricité
+<sup>1</sup> Le département, en collaboration avec les communes, les régions, les organisations professionnelles et les milieux économiques, promeut l'information appropriée des spécialistes et du public en matière énergétique.
 
-Les nouveaux bâtiments et les agrandissements de bâtiments existants
-doivent produire une part d'électricité qui sera consommée. Une installation
-de production d'électricité doit être installée dans, sur ou à proximité du bâtiment et générer au moins 20 W par m² de surface de référence énergétique,
-sans qu'une puissance supérieure à 30 kW soit imposée.
-1
+<sup>2</sup> Il peut soutenir des activités de conseil et d'information sur les questions énergétiques.
 
-15
+###### Art. 49 Formation, formation continue et reconversion professionnelle
 
-730.1
-Une production d'électricité équivalente par la participation financière à une
-installation utilisant une ressource énergétique renouvelable implantée en
-dehors du site sise sur le territoire cantonal ou des cantons limitrophes est
-possible. Une participation financière à un regroupement dans le cadre de la
-consommation propre au sens de la législation fédérale en la matière est
-également possible.
-2
+<sup>1</sup> Le Canton en collaboration avec les partenaires de la branche met en avant activement les formations de reconversion professionnelle et les replacements dans le domaine de l'énergie.
 
-Sont exemptés de l'exigence de l'alinéa 1 les agrandissements de bâtiments existants dont la surface de référence énergétique est inférieure à 50
-m² ou qui représentent moins de 20 pour cent de la surface de référence
-énergétique du bâtiment existant sans pour autant dépasser 1'000 m².
-3
+<sup>2</sup> Le département peut soutenir la formation, la formation continue et la reconversion professionnelle dans le domaine de l'énergie.
 
-Un bâtiment bénéficiant d’un certificat Minergie et disposant d’une installation photovoltaïque n’est pas soumis à l’obligation d’une production propre
-d’électricité supplémentaire en cas d’agrandissement.
-4
+<sup>3</sup> Pour ce faire, le département peut s'assurer en particulier la collaboration des instituts de recherche et des hautes écoles, des écoles professionnelles, des milieux économiques ainsi que des associations professionnelles.
 
-Art. 34
+###### Art. 50 Recherche et développement
 
-Couverture des besoins d’électricité pour le rafraîchissement,
-l’humidification et la déshumidification des bâtiments
+<sup>1</sup> Le département peut encourager la recherche et le développement en matière d'utilisation efficace de l'énergie, de recours à des ressources énergétiques renouvelables et aux rejets de chaleur ainsi que d’optimisation de l’approvisionnement énergétique.
 
-La consommation totale d’électricité d’une nouvelle installation de rafraîchissement, d’humidification ou de déshumidification doit être couverte exclusivement par une production d’électricité sur site au moyen d’énergies renouvelables. Sont exemptés les bâtiments d'habitation ainsi que les installations pour des locaux qui exigent un climat ambiant spécial ou pour des processus industriels.
-1
+<sup>2</sup> Il peut soutenir des projets pilotes et de démonstration, des expérimentations, des analyses et des essais dans le terrain.
 
-Une production d'électricité équivalente par la participation financière à une
-installation utilisant une ressource énergétique renouvelable implantée en
-dehors du site sise sur le territoire cantonal ou des cantons limitrophes est
-possible. Une participation financière à un regroupement dans le cadre de la
-consommation propre au sens de la législation fédérale en la matière est
-également possible.
-2
+###### Art. 51 Projets pilotes et de démonstration
 
-Art. 35
+<sup>1</sup> Le département peut s’écarter des prescriptions de la présente loi afin de préaviser favorablement des projets pilotes et de démonstration visant le développement de technologies, de modèles d’affaires ou de produits innovants dans le secteur de l’énergie.
 
-Exigences concernant la couverture de l’ensemble des besoins
-énergétiques
+<sup>2</sup> Ces projets sont limités d’un point de vue matériel, temporel et géographique.
 
-Les nouveaux bâtiments et les agrandissements de bâtiments existants
-peuvent déroger aux articles 32, 33 et 34 dans la mesure où leur indice
-énergétique global pondéré, prenant en compte la consommation et la production d’énergie, respecte une limite basée sur les exigences individuelles
-des articles précités.
-1
+<sup>3</sup> Le département règle les conditions-cadres pour chaque projet ainsi que les droits et devoirs des participants.
 
-Les grands ensembles de bâtiments peuvent faire l’objet d’un indice pondéré global commun.
-2
+###### Art. 52 Promotion des standards de qualité dans le domaine du bâtiment
 
-16
+<sup>1</sup> Pour encourager la construction de bâtiments répondant à des critères de qualité déterminée, en particulier aux standards Minergie-P, Minergie-A ou CECB A/A, il est octroyé les incitations suivantes: \*
 
-730.1
-5.3 Bâtiments et installations techniques existants
-Art. 36
+- a) \* un bonus de 10 pour cent sur l'indice brut d'utilisation du sol fixé par le RCCZ, sous réserve de ne pas dépasser une augmentation maximale de 0,1. Par analogie et dans la mesure du possible, les communes accordent d'autres mesures incitatives dans les zones sans indice d'utilisation du sol;
+- b) \* l'utilisation gratuite des eaux souterraines et de surface publiques à des fins thermoénergétiques.
 
-Rénovation énergétique du parc immobilier existant
+# 7 Exécution, dispositions pénales, voies de droit et dispositions transitoires
 
-Afin d'atteindre les objectifs énergétiques et climatiques, l'efficacité énergétique des bâtiments chauffés ou climatisés existants devrait être améliorée
-et l'utilisation des ressources énergétiques renouvelables et indigènes ainsi
-que des rejets de chaleur être augmentée.
-1
+###### Art. 53 Exécution, contrôle et surveillance
 
-2
+<sup>1</sup> Le service peut contrôler l'exécution de la législation sur l’énergie et, à cet effet, inspecter les bâtiments ou installations pendant les heures de travail ordinaires; il peut au besoin requérir l'intervention de la commune.
 
-Des aides financières sont garanties au moins jusqu’au 31 décembre 2030.
+<sup>2</sup> Le service dénonce les violations à la législation sur l’énergie à l’autorité compétente en matière de construction en vue de faire rétablir l'état conforme au droit.
 
-Art. 37
+<sup>3</sup> Le service peut mettre en place un système de contrôle privé par le biais de contrats de prestations autorisant des tiers à attester, par leur signature sur des justificatifs ou par des rapports, que les dispositions pertinentes sont respectées dans les projets ou lors de leur exécution.
 
-Conseil pour les grands bâtiments à faible efficacité énergétique
+<sup>4</sup> Le canton et les communes peuvent appeler des tiers ou des organisations privées à collaborer à des tâches d'exécution et leur déléguer notamment des tâches de vérification, de contrôle et de surveillance.
 
-Pour les bâtiments dont l’autorisation de construire a été délivrée avant
-1990 et dont la surface de référence énergétique est supérieure à 800 m², le
-canton propose un programme de conseil qui consiste à accompagner les
-propriétaires dans leurs réflexions et leurs démarches en vue d’une rénovation.
-1
+###### Art. 54 Procédure ordinaire d'autorisation de construire
 
-2
+<sup>1</sup> Les demandes d’autorisation de construire relatives à des bâtiments ou installations régis par la présente loi sont traitées dans le cadre de la procédure ordinaire d'autorisation de construire.
 
-Les frais relatifs au conseil énergétique sont pris en charge par le canton.
+<sup>2</sup> L'autorité compétente requiert un préavis du service pour toute mise en place d'une installation de production de chaleur recourant à des agents énergétiques fossiles.
 
-Sous réserve des disponibilités budgétaires, le Conseil d'Etat peut étendre
-le programme de conseil aux bâtiments plus récents ou plus petits.
-3
+<sup>3</sup> L'autorité compétente requiert un préavis du service pour toute demande de dérogation à la législation sur l’énergie et lui communique une copie de sa décision.
 
-Art. 38
+<sup>4</sup> Elle procède à des contrôles sur les chantiers afin de s’assurer que les conditions et les mesures liées à la législation sur l’énergie ont été réalisées. Le cas échéant, elle dénonce les contrevenants au service et fait rétablir l'état conforme au droit.
 
-Remplacement des installations de production de chaleur
+<sup>5</sup> Les communes et la CCC transmettent annuellement au service les données relatives aux contrôles des dossiers d’autorisation de construire, au suivi des chantiers effectué et au remplacement des installations de production de chaleur.
 
-Lors du remplacement d'une chaudière à mazout ou à gaz, ou d’un
-chauffe-eau à gaz centralisé dans un bâtiment d'habitation existant, une installation de production de chaleur utilisant une ressource énergétique renouvelable devrait être privilégiée.
-1
+###### Art. 55 Frais
 
-Le maintien d'une chaudière à mazout ou à gaz découplée hydrauliquement est autorisé pour la production de chaleur comme système de secours.
-2
+<sup>1</sup> Le service, la CCC et les communes peuvent percevoir des frais pour leurs activités liées à l’exécution de la présente loi, en particulier pour les contrôles et les prestations particulières qu’ils fournissent. Ces frais comportent les émoluments et des débours.
 
-A défaut, ce bâtiment doit être équipé de manière à ce que la part d'énergies non renouvelables pour couvrir les besoins globaux (chaleur et eau
-chaude) soit réduite d’au moins 20 pour cent par une production de chaleur
-renouvelable ou par la réduction des besoins de chaleur. Sont exemptés les
-bâtiments dont la classe de performance énergétique globale du CECB est
-D ou meilleure.
-3
+<sup>2</sup> Les contrôles sont financés par la perception d'émoluments pour autant qu'un défaut ait été constaté.
 
-Les chaudières à mazout ou à gaz des bâtiments occupés de manière intermittente (résidences secondaires, églises, etc.) doivent être équipées
-d'une commande à distance permettant un abaissement de la température,
-dans un délai de 10 ans dès l'entrée en vigueur de la présente loi. Un tel ré glage doit être également prévu par unité d'occupation.
-4
+<sup>3</sup> Le Conseil d’Etat règle les détails.
 
-17
+<sup>4</sup> Pour le surplus, les frais et dépens sont régis par la loi sur la procédure et la juridiction administratives (LPJA).
 
-730.1
-Sous certaines conditions, le recours à des combustibles gazeux ou liquides renouvelables ou à des combustibles synthétiques produits à partir
-de ressources énergétiques renouvelables est autorisé pour satisfaire les
-exigences de l’alinéa 2.
-5
+###### Art. 56 Actes punissables et sanctions pénales
 
-Le remplacement d’une installation de production de chaleur utilisant une
-ressource énergétique renouvelable par une chaudière à mazout ou à gaz
-ou un chauffe-eau à gaz centralisé est interdit.
-6
+<sup>1</sup> Les infractions à la présente loi ainsi qu'à ses dispositions d'exécution sont punies d'une amende de 100'000 francs au plus prononcée par le département.
 
-7
+<sup>2</sup> Dans les cas graves, notamment en cas de récidive ou de concours d’infractions, l'amende peut être portée à 200'000 francs. En outre, les gains illicites sont confisqués conformément aux dispositions du Code pénal suisse.
 
-Le Conseil d’Etat propose des solutions standards et règle les dérogations.
+<sup>3</sup> La tentative et la complicité sont punissables.
 
-Art. 39
+<sup>4</sup> Si l’auteur agit par négligence, il est puni d’une amende de 20’000 francs au plus.
 
-Remplacement des chauffages électriques centralisés
+<sup>5</sup> Lorsqu'une infraction est commise dans la gestion d'une personne morale, d'une société en nom collectif ou en commandite, d'une entreprise individuelle ou d'une collectivité sans personnalité juridique ou de quelque autre manière dans l'exercice d'une activité pour un tiers, l'autorité peut la condamner au paiement de l'amende et lui confisquer le gain illicite.
 
-Il est interdit de remplacer un chauffage électrique fixe à résistance alimentant un système de distribution de chaleur hydraulique par un chauffage
-électrique fixe à résistance.
-1
+<sup>6</sup> L’action pénale et la peine se prescrivent par 5 ans.
 
-Les chauffages électriques fixes à résistance existants équipés d’un système de distribution de chaleur hydraulique, doivent être remplacés par des
-installations de production de chaleur d'origine renouvelable répondant aux
-exigences légales, et ce dans un délai de 15 ans à compter de l'entrée en vigueur de la présente loi.
-2
+###### Art. 57 Voies de droit
 
-Art. 40
+<sup>1</sup> Les décisions prises dans le cadre de la présente loi et de ses dispositions d’exécution peuvent faire l’objet d’un recours conformément aux dispositions de la LPJA.
 
-Remplacement des chauffages électriques décentralisés
+###### Art. 58 Dispositions transitoires
 
-Les chauffages électriques fixes à résistance existants n’étant pas équipés
-d’un système de distribution de chaleur hydraulique (radiateurs électriques à
-accumulation, chauffages électriques directs, radiateurs infrarouges, etc.)
-doivent être remplacés par des installations techniques répondant aux exigences de la présente loi lors du remplacement du système entier ou de
-parties importantes du système, ou lors de la rénovation d’envergure de l’intérieur du bâtiment.
-1
+<sup>1</sup> Les projets déposés auprès d’une autorité avant l’entrée en vigueur de la présente loi demeurent soumis à l’ancien régime, même si l’autorité statue ultérieurement.
 
-Sont notamment exemptés les chauffages électriques décentralisés suivants:
-2
+RCV RO/AGS 2024-088
 
-a)
-b)
+# Tableau des modifications par date de décision
 
-c)
-d)
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 08.09.2023 | 01.01.2025 | Acte législatif | première version | RO/AGS 2024-088 |
+| 13.02.2025 | 01.01.2026 | Art. 52 al. 1 | modifié | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 52 al. 1, a) | modifié | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 52 al. 1, b) | modifié | RO/AGS 2025-118 |
 
-18
+# Tableau des modifications par disposition
 
-les chauffages électriques des bâtiments dont la classe de performance énergétique globale du CECB est D ou meilleure;
-les chauffages électriques conçus comme chauffages d’appoint pour
-pompes à chaleur ou chauffage au bois, ou comme chauffages de secours;
-les chauffages électriques de salles d'eau et de WC;
-les chauffages électriques de bâtiments ayant une puissance installée
-n’excédant pas 3 kW ou dont la surface chauffée électriquement est
-inférieure à 50 m² de surface de référence énergétique;
-
-730.1
-e)
-
-f)
-
-les chauffages électriques de bâtiments disposant d'une production hivernale d'électricité sur site à partir d'énergies renouvelables qui permet de couvrir l'énergie nécessaire au chauffage électrique;
-d’autres chauffages électriques autorisés par l’ordonnance.
-
-Les chauffages électriques dans les bâtiments occupés de manière intermittente (résidences secondaires, églises, etc.) doivent être équipés d’une
-commande à distance permettant un abaissement de la température, dans
-un délai de 10 ans dès l’entrée en vigueur de la présente loi.
-3
-
-Art. 41
-
-Remplacement des chauffe-eau électriques centralisés
-
-Dans les bâtiments d’habitation, les chauffe-eau centralisés existants
-chauffés exclusivement électriquement doivent être remplacés par des installations répondant aux exigences légales, ou complétées par d'autres installations, et ce dans un délai de 15 ans à compter de l'entrée en vigueur de
-la présente loi.
-1
-
-2
-
-Sont exemptés les chauffe-eau électriques centralisés:
-
-a)
-b)
-
-c)
-
-3
-
-dans des résidences secondaires, pour autant qu’elles soient équipées
-d’une commande à distance;
-dans les habitations, si pendant la période de chauffe, l’eau chaude
-sanitaire est chauffée ou préchauffée avec le générateur de chaleur
-pour le chauffage;
-dans les habitations, si l’eau chaude sanitaire est chauffée au moins à
-50 pour cent avec des énergies renouvelables ou des rejets de chaleur.
-
-Le Conseil d’Etat peut prévoir d’autres dérogations et règle les détails.
-
-Art. 42
-
-Remplacement des chauffe-eau électriques décentralisés
-
-Dans les bâtiments d’habitation, les chauffe-eau électriques décentralisés
-existants doivent être remplacés par des installations répondant aux exigences de la présente loi dès lors que le réseau de distribution d’eau sanitaire fait l’objet d’une rénovation d’envergure.
-1
-
-19
-
-730.1
-Art. 43
-
-Production propre d’électricité ou de chaleur des bâtiments existants
-
-En cas de dépose de la couverture de toiture, les bâtiments doivent être
-équipés pour produire une part de l’électricité ou de la chaleur qui y est
-consommée. Sont exemptés:
-1
-
-a)
-b)
-c)
-d)
-
-les bâtiments atteignant la classe C sur l'échelle de la performance
-énergétique globale du CECB après rénovation;
-les bâtiments qui bénéficient d'une rénovation énergétique des façades simultanément à la rénovation de la toiture;
-les bâtiments dont seule la couverture du pan de toiture orienté au
-nord est déposée;
-les bâtiments qui ne sont utilisés que pendant la saison estivale
-comme des bâtiments d'alpage.
-
-Les bâtiments dont la surface de toiture est supérieure à 500 m² doivent
-être équipés pour produire de l'électricité dans un délai de 25 ans à compter
-de l’entrée en vigueur de la présente loi. Seules les surfaces présentant un
-ensoleillement annuel moyen supérieur à 1'200 kWh par m² doivent être
-obligatoirement équipées. Une puissance de l’installation solaire supérieure
-à celle de la puissance de raccordement existante ne peut pas être exigée.
-2
-
-Une production d'électricité équivalente par la participation financière à une
-installation utilisant une ressource énergétique renouvelable implantée en
-dehors du site sise sur le territoire cantonal ou des cantons limitrophes est
-possible. Une participation financière à un regroupement dans le cadre de la
-consommation propre au sens de la législation fédérale en la matière est
-également possible.
-3
-
-5.4 Autres dispositions
-Art. 44
-
-Optimisation de l'exploitation
-
-Dans les bâtiments non liés à l’habitat, consommant entre 0,2 et 0,5 GWh
-par an d’électricité ou de 1,0 à 5,0 GWh par an de chaleur ou à partir d'une
-surface importante, l'exploitation des installations de chauffage, ventilation,
-climatisation, rafraîchissement ainsi que des installations sanitaires, des systèmes électriques et des dispositifs d'automation doit être optimisée dans un
-délai de 5 ans à compter de l'entrée en vigueur de la présente loi ou au
-cours des 3 années qui suivent leur mise en service, puis de manière périodique.
-1
-
-20
-
-730.1
-Ne sont pas concernés les bâtiments et installations des gros consommateurs d'énergie qui ont signé une convention d’objectifs avec une organisation mandatée par la Confédération.
-2
-
-Art. 45
-
-Gros consommateurs
-
-Les gros consommateurs dont la consommation annuelle de chaleur est
-supérieure à 5,0 GWh ou dont la consommation annuelle d’électricité est supérieure à 0,5 GWh doivent analyser leur consommation d’énergie et
-prendre des mesures raisonnables visant à l’optimiser.
-1
-
-Les mesures sont raisonnables si elles correspondent à l'état de la technique, si le temps de retour sur investissement est inférieur à la durée
-d’amortissement admise par la branche et si elles n’entraînent pas d’inconvénients majeurs sur le plan de l’exploitation.
-2
-
-L’alinéa 1 ne s’applique pas aux gros consommateurs qui concluent, de façon individuelle ou en groupe, une convention d’objectifs universelle avec
-une organisation mandatée par la Confédération. Ils seront exemptés du
-respect d’exigences techniques particulières en matière d’énergie.
-3
-
-A la demande du service, les entreprises d'approvisionnement en énergie
-de réseau opérant sur le territoire cantonal sont tenues de fournir la liste de
-leurs clients qui sont de gros consommateurs. Le service en charge de l'environnement fournit d'office au service les données concernant les installations de production de chaleur pouvant produire 5,0 GWh et plus par an (coordonnées du propriétaire, agent énergétique, type et puissance de l'installation).
-4
-
-Art. 46
-
-Chauffage de plein air
-
-Les chauffages de plein air fournissant de la chaleur à l’extérieur de locaux
-fermés tels que les terrasses, rampes, chenaux, estrades, etc. doivent être
-exclusivement alimentés par des ressources énergétiques renouvelables ou
-des rejets de chaleur inutilisables d'une autre manière.
-1
-
-L'énergie thermique issue d'une ressource énergétique renouvelable ne
-peut être prise en compte que si celle-ci est disponible et utilisée sur place
-ou si elle est fournie par un réseau de chauffage à distance alimenté au
-moins à 75 pour cent par des énergies renouvelables.
-2
-
-21
-
-730.1
-Une dérogation à l’alinéa 1 peut être accordée pour le montage, le renouvellement ou la modification d’un chauffage de plein air s’il est démontré cumulativement que:
-3
-
-a)
-b)
-
-c)
-
-la sécurité des personnes, des animaux et des biens ou la protection
-d'équipements techniques l’exige, et
-des travaux de construction (p. ex. mise sous toit) ou des mesures
-d'exploitation (p. ex. déneigement) sont impossibles ou demandent
-des moyens disproportionnés, et
-le chauffage de plein air est équipé d'un réglage thermique et hygrométrique.
-
-6 Aides financières et mesures d’encouragement
-Art. 47
-
-Aides financières
-
-Le canton peut allouer des aides financières sous forme de contributions à
-fonds perdu, de prêts sans intérêts ou à d'autres conditions favorables, et de
-cautionnements pour des mesures allant dans le sens des buts de la présente loi, notamment pour:
-1
-
-a)
-b)
-c)
-d)
-e)
-
-f)
-
-l'utilisation efficace de l'énergie dans les bâtiments;
-l'amélioration de l'efficacité énergétique des installations;
-la production d'énergies d'origine renouvelable, en particulier indigènes;
-l'utilisation des rejets de chaleur;
-la formation initiale et continue, les reconversions professionnelles, l'information, le conseil, les études, la recherche et le développement ainsi que la communication dans le domaine de l'énergie;
-le stockage d’énergie d’origine renouvelable.
-
-L’aide financière peut être assortie de charges et de conditions ainsi que limitée dans le temps.
-2
-
-En dérogation à l’article 22 alinéa 2 de la loi cantonale sur les subventions,
-le département peut, pour certaines aides financières, fixer le montant de la
-subvention après le début des travaux si les conditions cumulatives suivantes sont respectées:
-3
-
-a)
-b)
-4
-
-22
-
-la demande de subvention a été déposée avant le début des travaux;
-le début anticipé des travaux a été accepté par le service.
-
-Il n'existe pas un droit à l'obtention d'aides financières.
-
-730.1
-5
-
-Le département règle les détails et les procédures.
-
-Art. 48
-
-Information et conseil
-
-Le département, en collaboration avec les communes, les régions, les organisations professionnelles et les milieux économiques, promeut l'information appropriée des spécialistes et du public en matière énergétique.
-1
-
-Il peut soutenir des activités de conseil et d'information sur les questions
-énergétiques.
-2
-
-Art. 49
-
-Formation, formation continue et reconversion professionnelle
-
-Le Canton en collaboration avec les partenaires de la branche met en
-avant activement les formations de reconversion professionnelle et les replacements dans le domaine de l'énergie.
-1
-
-Le département peut soutenir la formation, la formation continue et la reconversion professionnelle dans le domaine de l'énergie.
-2
-
-Pour ce faire, le département peut s'assurer en particulier la collaboration
-des instituts de recherche et des hautes écoles, des écoles professionnelles,
-des milieux économiques ainsi que des associations professionnelles.
-3
-
-Art. 50
-
-Recherche et développement
-
-Le département peut encourager la recherche et le développement en matière d'utilisation efficace de l'énergie, de recours à des ressources énergétiques renouvelables et aux rejets de chaleur ainsi que d’optimisation de
-l’approvisionnement énergétique.
-1
-
-Il peut soutenir des projets pilotes et de démonstration, des expérimentations, des analyses et des essais dans le terrain.
-2
-
-Art. 51
-
-Projets pilotes et de démonstration
-
-Le département peut s’écarter des prescriptions de la présente loi afin de
-préaviser favorablement des projets pilotes et de démonstration visant le développement de technologies, de modèles d’affaires ou de produits innovants dans le secteur de l’énergie.
-1
-
-Ces projets sont limités d’un point de vue matériel, temporel et géographique.
-2
-
-23
-
-730.1
-Le département règle les conditions-cadres pour chaque projet ainsi que
-les droits et devoirs des participants.
-3
-
-Art. 52
-
-Promotion des standards de qualité dans le domaine du bâtiment
-
-Pour encourager la construction de bâtiments répondant à des critères de
-qualité déterminée, en particulier aux standards Minergie-P, Minergie-A ou
-CECB A/A, il est octroyé les incitations suivantes:
-1
-
-a)
-
-b)
-
-un bonus de 10 pour cent sur l'indice brut d'utilisation du sol fixé par le
-RCCZ, sous réserve de ne pas dépasser une augmentation maximale
-de 0,1. Par analogie et dans la mesure du possible, les communes accordent d'autres mesures incitatives dans les zones sans indice d'utilisation du sol;
-l'utilisation gratuite des eaux souterraines et de surface à des fins thermoénergétiques.
-
-7 Exécution, dispositions pénales, voies de droit et dispositions
-transitoires
-Art. 53
-
-Exécution, contrôle et surveillance
-
-Le service peut contrôler l'exécution de la législation sur l’énergie et, à cet
-effet, inspecter les bâtiments ou installations pendant les heures de travail
-ordinaires; il peut au besoin requérir l'intervention de la commune.
-1
-
-Le service dénonce les violations à la législation sur l’énergie à l’autorité
-compétente en matière de construction en vue de faire rétablir l'état
-conforme au droit.
-2
-
-Le service peut mettre en place un système de contrôle privé par le biais
-de contrats de prestations autorisant des tiers à attester, par leur signature
-sur des justificatifs ou par des rapports, que les dispositions pertinentes sont
-respectées dans les projets ou lors de leur exécution.
-3
-
-Le canton et les communes peuvent appeler des tiers ou des organisations
-privées à collaborer à des tâches d'exécution et leur déléguer notamment
-des tâches de vérification, de contrôle et de surveillance.
-4
-
-24
-
-730.1
-Art. 54
-
-Procédure ordinaire d'autorisation de construire
-
-Les demandes d’autorisation de construire relatives à des bâtiments ou
-installations régis par la présente loi sont traitées dans le cadre de la procédure ordinaire d'autorisation de construire.
-1
-
-L'autorité compétente requiert un préavis du service pour toute mise en
-place d'une installation de production de chaleur recourant à des agents
-énergétiques fossiles.
-2
-
-L'autorité compétente requiert un préavis du service pour toute demande
-de dérogation à la législation sur l’énergie et lui communique une copie de
-sa décision.
-3
-
-Elle procède à des contrôles sur les chantiers afin de s’assurer que les
-conditions et les mesures liées à la législation sur l’énergie ont été réalisées.
-Le cas échéant, elle dénonce les contrevenants au service et fait rétablir
-l'état conforme au droit.
-4
-
-Les communes et la CCC transmettent annuellement au service les données relatives aux contrôles des dossiers d’autorisation de construire, au
-suivi des chantiers effectué et au remplacement des installations de production de chaleur.
-5
-
-Art. 55
-
-Frais
-
-Le service, la CCC et les communes peuvent percevoir des frais pour leurs
-activités liées à l’exécution de la présente loi, en particulier pour les
-contrôles et les prestations particulières qu’ils fournissent. Ces frais comportent les émoluments et des débours.
-1
-
-Les contrôles sont financés par la perception d'émoluments pour autant
-qu'un défaut ait été constaté.
-2
-
-3
-
-Le Conseil d’Etat règle les détails.
-
-Pour le surplus, les frais et dépens sont régis par la loi sur la procédure et
-la juridiction administratives (LPJA).
-4
-
-Art. 56
-
-Actes punissables et sanctions pénales
-
-Les infractions à la présente loi ainsi qu'à ses dispositions d'exécution sont
-punies d'une amende de 100'000 francs au plus prononcée par le département.
-1
-
-25
-
-730.1
-Dans les cas graves, notamment en cas de récidive ou de concours d’infractions, l'amende peut être portée à 200'000 francs. En outre, les gains illicites sont confisqués conformément aux dispositions du Code pénal suisse.
-2
-
-3
-
-La tentative et la complicité sont punissables.
-
-Si l’auteur agit par négligence, il est puni d’une amende de 20’000 francs
-au plus.
-4
-
-Lorsqu'une infraction est commise dans la gestion d'une personne morale,
-d'une société en nom collectif ou en commandite, d'une entreprise individuelle ou d'une collectivité sans personnalité juridique ou de quelque autre
-manière dans l'exercice d'une activité pour un tiers, l'autorité peut la
-condamner au paiement de l'amende et lui confisquer le gain illicite.
-5
-
-6
-
-L’action pénale et la peine se prescrivent par 5 ans.
-
-Art. 57
-
-Voies de droit
-
-Les décisions prises dans le cadre de la présente loi et de ses dispositions
-d’exécution peuvent faire l’objet d’un recours conformément aux dispositions
-de la LPJA.
-1
-
-Art. 58
-
-Dispositions transitoires
-
-Les projets déposés auprès d’une autorité avant l’entrée en vigueur de la
-présente loi demeurent soumis à l’ancien régime, même si l’autorité statue
-ultérieurement.
-1
-
-26
-
-730.1
-
-Tableau des modifications par date de décision
-Adoption
-08.09.2023
-
-Entrée en vigueur
-01.01.2025
-
-Elément
-Acte législatif
-
-Modification
-première version
-
-Source publication
-RO/AGS 2024-088
-
-27
-
-730.1
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-
-28
-
-Adoption
-08.09.2023
-
-Entrée en vigueur
-01.01.2025
-
-Modification
-première version
-
-Source publication
-RO/AGS 2024-088
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 08.09.2023 | 01.01.2025 | première version | RO/AGS 2024-088 |
+| Art. 52 al. 1 | 13.02.2025 | 01.01.2026 | modifié | RO/AGS 2025-118 |
+| Art. 52 al. 1, a) | 13.02.2025 | 01.01.2026 | modifié | RO/AGS 2025-118 |
+| Art. 52 al. 1, b) | 13.02.2025 | 01.01.2026 | modifié | RO/AGS 2025-118 |
