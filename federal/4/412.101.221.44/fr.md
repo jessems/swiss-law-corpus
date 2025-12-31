@@ -4,8 +4,8 @@ sr: "412.101.221.44"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/781"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> octobre 2010 sur la formation professionnelle initiale de bottière-orthopédiste/bottier-orthopédiste avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/781/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2010-781-20240401-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/781/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-781-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<sup>[^1]</sup> <br>sur la formation professionnelle initiale <br>de bottière-orthopédiste/bottier-orthopédiste <br>avec certificat fédéral de capacité (CFC)[^2]*
 
-du 1<sup>er</sup> octobre 2010 (État le 1<sup>er</sup> avril 2024)
+du 1<sup>er</sup> octobre 2010 (État le 1<sup>er</sup> janvier 2026)
 
 | 36105 | Bottière-orthopédiste CFC/Bottier-orthopédiste CFC Orthopädieschuhmacherin EFZ/Orthopädieschuhmacher EFZ Calzolaia ortopedica AFC/Calzolaio ortopedico AFC |
 |---|---|
@@ -137,20 +137,20 @@ Le plan de formation:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^16].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^16] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^17].
 
-# Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise[^17]
+# Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise[^18]
 
-###### Art. 12 Exigences posées aux formateurs[^18]
+###### Art. 12 Exigences posées aux formateurs[^19]
 
-Les exigences posées aux formateurs sont remplies par:[^19]
+Les exigences posées aux formateurs sont remplies par:[^20]
 
 - a. les bottiers-orthopédistes CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - b. les bottiers-orthopédistes qualifiés justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - c. les personnes de professions apparentées titulaires d’un CFC et justifiant des connaissances professionnelles requises propres aux bottiers-orthopédistes CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
 - d. les personnes titulaires d’un titre correspondant de la formation professionnelle supérieure.
 
-###### Art. 13[^20] Nombre maximal de personnes en formation
+###### Art. 13[^21] Nombre maximal de personnes en formation
 
 <sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
@@ -162,17 +162,17 @@ Les exigences posées aux formateurs sont remplies par:[^19]
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation, rapport de formation et dossiers des prestations[^21]
+# Section 7 Dossier de formation, rapport de formation et dossiers des prestations[^22]
 
-###### Art. 14 Dossier de formation[^22]
+###### Art. 14 Dossier de formation[^23]
 
 <sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
 
 <sup>2</sup> Une fois par semestre, le formateur contrôle et signe le dossier de formation. Il en discute avec la personne en formation au moins une fois par semestre.
 
-<sup>3</sup> …[^23]
+<sup>3</sup> …[^24]
 
-###### Art. 14a[^24] Rapport de formation
+###### Art. 14a[^25] Rapport de formation
 
 <sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
@@ -182,11 +182,11 @@ Les exigences posées aux formateurs sont remplies par:[^19]
 
 <sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
-###### Art. 15 Dossier des prestations fournies à l’école professionnelle[^25]
+###### Art. 15 Dossier des prestations fournies à l’école professionnelle[^26]
 
 Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
-###### Art. 16 Dossier des prestations fournies durant les cours interentreprises[^26]
+###### Art. 16 Dossier des prestations fournies durant les cours interentreprises[^27]
 
 <sup>1</sup> Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme de contrôles de compétence effectués conformément au plan de formation.
 
@@ -218,7 +218,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 20 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art, en fonction des besoins et de la situation et de manière écologique. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 60 minutes au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^27].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^28] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^29].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -286,15 +286,15 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 - a. la note globale;
 - b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 22, al. 1, la note d’expérience.
 
-# Section 10 Développement de la qualité et organisation[^28]
+# Section 10 Développement de la qualité et organisation[^30]
 
 ###### Art. 24
 
 <sup>1</sup>
 
-La Commission suisse pour le développement de la profession et la qualité de la formation dans les professions de la chaussure comprend:[^29]
+La Commission suisse pour le développement de la profession et la qualité de la formation dans les professions de la chaussure comprend:[^31]
 
-- a.[^30] quatre à cinq représentants de l’Association Pied & Chaussure;
+- a.[^32] quatre à cinq représentants de l’Association Pied & Chaussure;
 - b. deux représentants du corps des enseignants spécialisés;
 - c. au moins un représentant de la Confédération et au moins un représentant des cantons.
 
@@ -303,7 +303,7 @@ La Commission suisse pour le développement de la profession et la qualité de l
 La composition de la commission doit également:
 
 - a. tendre à une représentation paritaire des sexes;
-- b. garantir une représentation équitable des régions linguistiques.[^31]
+- b. garantir une représentation équitable des régions linguistiques.[^33]
 
 <sup>3</sup> La commission s’auto-constitue.
 
@@ -314,7 +314,7 @@ Elle est notamment chargée des tâches suivantes:
 - a. examiner la présente ordonnance et le plan de formation au moins tous les 5 ans en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
 - b. identifier les développements qui requièrent une modification de l’ordonnance et demander à l’organisation du monde du travail compétente de proposer au SEFRI les modifications voulues;
 - c. identifier les développements qui requièrent une adaptation du plan de formation et proposer à l’organisation du monde du travail compétente d’effectuer les adaptations voulues;
-- d. prendre position sur les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives à la procédure de qualification avec examen final.[^32]
+- d. prendre position sur les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives à la procédure de qualification avec examen final.[^34]
 
 # Section 11 Dispositions finales
 
@@ -324,8 +324,8 @@ Elle est notamment chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 23 février 2001 concernant l’apprentissage et l’examen de fin d’apprentissage de bottier-orthopédiste[^33];
-- b. le programme d’enseignement professionnel du 23 février 2001 pour les bottiers-orthopédistes[^34].
+- a. le règlement du 23 février 2001 concernant l’apprentissage et l’examen de fin d’apprentissage de bottier-orthopédiste[^35];
+- b. le programme d’enseignement professionnel du 23 février 2001 pour les bottiers-orthopédistes[^36].
 
 <sup>2</sup> L’approbation du règlement du 23 février 2001 concernant les cours d’introduction pour les bottiers-orthopédistes est révoquée.
 
@@ -356,22 +356,24 @@ Sont abrogés:
 [^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4833).
 [^14]: Abrogé par le ch. I de l’O du SEFRI du 14 août 2017, avec effet au 1er janv. 2018 (RO 2017 4833).
 [^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 sept. 2018, en vigueur depuis le 15 oct. 2018 (RO 2018 3319).
-[^16]: RS 412.101.241
-[^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 sept. 2018, en vigueur depuis le 15 oct. 2018 (RO 2018 3319).
-[^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4833).
+[^16]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^17]: RS 412.101.241
+[^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 sept. 2018, en vigueur depuis le 15 oct. 2018 (RO 2018 3319).
 [^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4833).
 [^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4833).
 [^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4833).
 [^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4833).
-[^23]: Abrogé par le ch. I de l’O du SEFRI du 14 août 2017, avec effet au 1er janv. 2018 (RO 2017 4833).
-[^24]: Inroduit par le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4833).
-[^25]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4833).
+[^23]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4833).
+[^24]: Abrogé par le ch. I de l’O du SEFRI du 14 août 2017, avec effet au 1er janv. 2018 (RO 2017 4833).
+[^25]: Inroduit par le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4833).
 [^26]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4833).
-[^27]: RS 412.101.241
-[^28]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4833).
-[^29]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4833).
+[^27]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4833).
+[^28]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^29]: RS 412.101.241
 [^30]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4833).
-[^31]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 sept. 2018, en vigueur depuis le 15 oct. 2018 (RO 2018 3319).
-[^32]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 sept. 2018, en vigueur depuis le 15 oct. 2018 (RO 2018 3319).
-[^33]: FF 2001 1531
-[^34]: FF 2001 1531
+[^31]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4833).
+[^32]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4833).
+[^33]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 sept. 2018, en vigueur depuis le 15 oct. 2018 (RO 2018 3319).
+[^34]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 sept. 2018, en vigueur depuis le 15 oct. 2018 (RO 2018 3319).
+[^35]: FF 2001 1531
+[^36]: FF 2001 1531
