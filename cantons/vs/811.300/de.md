@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.300"
 title: "Verordnung über die Bereitstellung von Praktikums- und Ausbildungsplätzen für nichtuniversitäre Gesundheitsberufe"
 lang: "de"
-version: "2022-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/811.300/versions/2927/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.300/versions/3520/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33562"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Bereitstellung von Praktikums- und Ausbildungsplätzen für nichtuniversitäre Gesundheitsberufe
 
-vom 16.06.2021 (Stand 01.08.2022)
+vom 16.06.2021 (Stand 01.01.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -42,7 +42,11 @@ verordnet:
 - e) Physiotherapie - Fachhochschule (FH);
 - f) Transportsanitäter/in – Eidgenössischer Fachausweis;
 - g) Rettungsssanitäter/in – Höhere Fachschule (HF);
-- h) Medizinische Praxisassistent/in – Eidgenössisches Fähigkeitszeugnis (EFZ).
+- h) \* medizinische Praxisassistent/in – Eidgenössisches Fähigkeitszeugnis (EFZ);
+- i) \* ErgotherapeutIn - Bachelor of Science HES-SO;
+- j) \* ErnährungsberaterIn - Bachelor of Science HES-SO⁠;
+- k) \* Hebamme - Bachelor of Science HES-SO⁠;
+- l) \* Fachfrau/mann in medizin-technischer Radiologie - Bachelor of Science HES-SO⁠.
 
 <sup>2</sup> Ebenfalls als Gesundheitsberuf gilt der/die Fachmann/Fachfrau Betreuung (FaBe) – Eidgenössisches Fähigkeitszeugnis (EFZ) – für den Bedarf im Gesundheitswesen.
 
@@ -142,10 +146,20 @@ CSW RO/AGS 2021-080
 |---|---|---|---|---|
 | 16.06.2021 | 01.08.2021 | Erlass | Erstfassung | RO/AGS 2021-080 |
 | 16.06.2021 | 01.08.2022 | Art. 9 | eingefügt | RO/AGS 2021-080 |
+| 08.10.2025 | 01.01.2026 | Art. 2 Abs. 1, h) | geändert | RO/AGS 2025-096 |
+| 08.10.2025 | 01.01.2026 | Art. 2 Abs. 1, i) | eingefügt | RO/AGS 2025-096 |
+| 08.10.2025 | 01.01.2026 | Art. 2 Abs. 1, j) | eingefügt | RO/AGS 2025-096 |
+| 08.10.2025 | 01.01.2026 | Art. 2 Abs. 1, k) | eingefügt | RO/AGS 2025-096 |
+| 08.10.2025 | 01.01.2026 | Art. 2 Abs. 1, l) | eingefügt | RO/AGS 2025-096 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 16.06.2021 | 01.08.2021 | Erstfassung | RO/AGS 2021-080 |
+| Art. 2 Abs. 1, h) | 08.10.2025 | 01.01.2026 | geändert | RO/AGS 2025-096 |
+| Art. 2 Abs. 1, i) | 08.10.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-096 |
+| Art. 2 Abs. 1, j) | 08.10.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-096 |
+| Art. 2 Abs. 1, k) | 08.10.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-096 |
+| Art. 2 Abs. 1, l) | 08.10.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-096 |
 | Art. 9 | 16.06.2021 | 01.08.2022 | eingefügt | RO/AGS 2021-080 |

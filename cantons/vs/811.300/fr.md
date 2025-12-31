@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.300"
 title: "Verordnung über die Bereitstellung von Praktikums- und Ausbildungsplätzen für nichtuniversitäre Gesundheitsberufe"
 lang: "fr"
-version: "2022-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/811.300/versions/2927/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.300/versions/3520/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33562"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur la mise à disposition des places de stage et d’apprentissage pour les professions non universitaires de la santé
 
-du 16.06.2021 (état 01.08.2022)
+du 16.06.2021 (état 01.01.2026)
 
 Le Conseil d’Etat du canton du Valais
 
@@ -42,7 +42,11 @@ ordonne:
 - e) physiothérapie – haute école spécialisée (Bachelor HES);
 - f) technicien ambulancier – brevet fédéral;
 - g) ambulancier – école supérieure (ES);
-- h) assistante médicale – certificat fédéral de capacité (CFC).
+- h) \* assistant médical – certificat fédéral de capacité (CFC);
+- i) \* ergothérapie - Bachelor of Science HES-SO;
+- j) \* nutrition et diététique - Bachelor of Science HES-SO⁠;
+- k) \* sage-femme - Bachelor of Science HES-SO⁠;
+- l) \* technique en radiologie médicale - Bachelor of Science HES-SO⁠.
 
 <sup>2</sup> Est également prise en considération la profession d’assistant socio-éducatif (ASE) – certificat fédéral de capacité (CFC) – pour les besoins relevant du domaine de la santé.
 
@@ -142,10 +146,20 @@ RCV RO/AGS 2021-080
 |---|---|---|---|---|
 | 16.06.2021 | 01.08.2021 | Acte législatif | première version | RO/AGS 2021-080 |
 | 16.06.2021 | 01.08.2022 | Art. 9 | introduit | RO/AGS 2021-080 |
+| 08.10.2025 | 01.01.2026 | Art. 2 al. 1, h) | modifié | RO/AGS 2025-096 |
+| 08.10.2025 | 01.01.2026 | Art. 2 al. 1, i) | introduit | RO/AGS 2025-096 |
+| 08.10.2025 | 01.01.2026 | Art. 2 al. 1, j) | introduit | RO/AGS 2025-096 |
+| 08.10.2025 | 01.01.2026 | Art. 2 al. 1, k) | introduit | RO/AGS 2025-096 |
+| 08.10.2025 | 01.01.2026 | Art. 2 al. 1, l) | introduit | RO/AGS 2025-096 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 16.06.2021 | 01.08.2021 | première version | RO/AGS 2021-080 |
+| Art. 2 al. 1, h) | 08.10.2025 | 01.01.2026 | modifié | RO/AGS 2025-096 |
+| Art. 2 al. 1, i) | 08.10.2025 | 01.01.2026 | introduit | RO/AGS 2025-096 |
+| Art. 2 al. 1, j) | 08.10.2025 | 01.01.2026 | introduit | RO/AGS 2025-096 |
+| Art. 2 al. 1, k) | 08.10.2025 | 01.01.2026 | introduit | RO/AGS 2025-096 |
+| Art. 2 al. 1, l) | 08.10.2025 | 01.01.2026 | introduit | RO/AGS 2025-096 |
 | Art. 9 | 16.06.2021 | 01.08.2022 | introduit | RO/AGS 2021-080 |
