@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.421"
 title: "Verordnung der Finanzdirektion über die Tarife für quellensteuerpflichtige Arbeitnehmerinnen und Arbeitnehmer"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/631.421-120.html"
+version: "2026-01-01"
+source: "https://zh.odat.ch/cc/631.421-132.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21981"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -64,7 +64,7 @@ Die Quellensteuertarife A, B, C, G und H werden im Anhang dieser Verordnung durc
 
 ###### § 5[^6] Spezialtarife – a. Tarif G
 
-Der Tarif G wird auf der Basis des Grundtarifs nach § 35 Abs. 1 StG[^3] berechnet. Er ist ein Pauschaltarif, bei dem pauschalisierte Abzüge in der Höhe von Fr. 6000 einberechnet werden, aber keine Kirchensteuern enthalten sind. Für die Staatssteuern wird der massgebende Steuerfuss und für die Gemeindesteuern das gewogene Mittel der Gemeindesteuerfüsse im Kanton eingerechnet.
+Der Tarif G wird auf der Basis des Grundtarifs nach § 35 Abs. 1 StG berechnet. Er ist ein Pauschaltarif, bei dem pauschalisierte Abzüge in der Höhe von Fr. 6300 einberechnet werden, aber keine Kirchensteuern enthalten sind. Für die Staatssteuern wird der massgebende Steuerfuss und für die Gemeindesteuern das gewogene Mittel der Gemeindesteuerfüsse im Kanton eingerechnet.
 
 ###### § 6 b. Grenzgängertarif Deutschland
 
@@ -95,5 +95,6 @@ bezogen oder unter www.steueramt.zh.ch eingesehen werden.
 [^3]: LS 631.1.
 [^4]: LS 631.41.
 [^5]: SR 0.672.913.62.
-[^6]: Fassung gemäss Vfg. vom 14. Dezember 2022 (OS 78, 79; ABl 2023-01-27). In Kraft seit 1. Januar 2023.
+[^6]: Fassung gemäss Vfg. vom 17. Dezember 2025 (OS 81, 34; ABl 2026-01-09). In Kraft seit 1. Januar 2026.
 [^7]: SR 822.41.
+[^8]: Fassung gemäss Vfg. vom 14. Dezember 2022 (OS 78, 79; ABl 2023-01-27). In Kraft seit 1. Januar 2023.
