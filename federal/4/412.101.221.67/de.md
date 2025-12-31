@@ -4,8 +4,8 @@ sr: "412.101.221.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/682"
 title: "Verordnung des SBFI vom 16. August 2011 über die berufliche Grundbildung Fachfrau Bewegungs- und Gesundheitsförderung/Fachmann Bewegungs- und Gesundheitsförderung mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/682/20190301/de/xml/fedlex-data-admin-ch-eli-cc-2011-682-20190301-de-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/682/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2011-682-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<sup>[^1]</sup><br>über die berufliche Grundbildung <br>Fachfrau Bewegungs- und Gesundheitsförderung/<br>Fachmann Bewegungs- und Gesundheitsförderung <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 16. August 2011 (Stand am 1. März 2019)
+vom 16. August 2011 (Stand am 1. Januar 2026)
 
 | 85701 | Fachfrau/Fachmann Bewegungs- und Gesundheitsförderung EFZ Assistante/Assistant en promotion de l’activité physique et de la santé CFC Operatrice/Operatore per la promozione dell’attività fisica e della salute AFC |
 |---|---|
@@ -162,20 +162,20 @@ Der Bildungsplan hat folgenden Inhalt:
 
 ###### Art. 9 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^8].
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
-###### Art. 10 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^8]
+###### Art. 10 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^9]
 
-Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^9]
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^10]
 
 - a. Fachfrau Bewegungs- und Gesundheitsförderung EFZ/Fachmann Bewegungs- und Gesundheitsförderung EFZ mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
 - b. einschlägiger Abschluss der höheren Berufsbildung;
 - c. einschlägiger Abschluss einer Fachhochschule mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
 - d. einschlägiger Abschluss einer universitären Hochschule mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet.
 
-###### Art. 11[^10] Höchstzahl der Lernenden
+###### Art. 11[^11] Höchstzahl der Lernenden
 
 <sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
@@ -187,7 +187,7 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-# 7. Abschnitt:[^11] Lerndokumentation, Bildungsbericht und Leistungsdokumentationen
+# 7. Abschnitt:[^12] Lerndokumentation, Bildungsbericht und Leistungsdokumentationen
 
 ###### Art. 12 Lerndokumentation
 
@@ -234,8 +234,8 @@ Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung 
 - c.
   ausserhalb eines geregelten Bildungsganges und:
   - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-  - 2.[^12] von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der Fachfrau Bewegungs- und Gesundheitsförderung EFZ und des Fachmannes Bewegungs- und Gesundheitsförderung EFZ erworben hat, und
-  - 3.[^13] glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
+  - 2.[^13] von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der Fachfrau Bewegungs- und Gesundheitsförderung EFZ und des Fachmannes Bewegungs- und Gesundheitsförderung EFZ erworben hat, und
+  - 3.[^14] glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
 
 ###### Art. 15 Gegenstand der Qualifikationsverfahren
 
@@ -249,7 +249,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit als individuelle praktische Arbeit (IPA) im Umfang von 8–16 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 3 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich befragt.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^14] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^15] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^16].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -277,13 +277,13 @@ Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
 
 - a. Note für die Bildung in beruflicher Praxis: 25 %;
 - b. Note für den berufskundlichen Unterricht: 50 %;
-- c. Note für die überbetrieblichen Kurse: 25 %.[^15]
+- c. Note für die überbetrieblichen Kurse: 25 %.[^17]
 
-<sup>4</sup> Die Note für die Bildung in beruflicher Praxis ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der fünf benoteten Kompetenznachweise.[^16]
+<sup>4</sup> Die Note für die Bildung in beruflicher Praxis ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der fünf benoteten Kompetenznachweise.[^18]
 
-<sup>5</sup> Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der sechs Semesterzeugnisnoten.[^17]
+<sup>5</sup> Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der sechs Semesterzeugnisnoten.[^19]
 
-<sup>6</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der drei benoteten Kompetenznachweise.[^18]
+<sup>6</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der drei benoteten Kompetenznachweise.[^20]
 
 ###### Art. 18 Wiederholungen
 
@@ -293,7 +293,7 @@ Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
 
 <sup>3</sup> Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wiederholt, so wird die bisherige Note beibehalten. Wird der berufskundliche Unterricht während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
-<sup>4</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.[^19]
+<sup>4</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.[^21]
 
 ###### Art. 19 Spezialfall
 
@@ -328,7 +328,7 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 
 <sup>1</sup>
 
-Die Schweizerische Kommission für Berufsentwicklung und Qualität fürFachfrau Bewegungs- und Gesundheitsförderung EFZ und Fachmann Bewegungs- und Gesundheitsförderung EFZ setzt sich zusammen aus:[^20]
+Die Schweizerische Kommission für Berufsentwicklung und Qualität fürFachfrau Bewegungs- und Gesundheitsförderung EFZ und Fachmann Bewegungs- und Gesundheitsförderung EFZ setzt sich zusammen aus:[^22]
 
 - a. 5–8 Vertreterinnen oder Vertretern der «OdA Bewegung und Gesundheit – Dachverband der Bewegungsberufe Schweiz;
 - b. 1–2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
@@ -339,7 +339,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität fürFachfrau 
 Für die Zusammensetzung gilt überdies:
 
 - a. Eine paritätische Vertretung beider Geschlechter ist anzustreben.
-- b. Die Sprachregionen müssen gebührend vertreten sein.[^21]
+- b. Die Sprachregionen müssen gebührend vertreten sein.[^23]
 
 <sup>3</sup> Die Kommission konstituiert sich selbst.
 
@@ -350,7 +350,7 @@ Sie hat insbesondere folgende Aufgaben:
 - a. Sie überprüft diese Verordnung und den Bildungsplan mindestens alle fünf Jahre auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
 - b. Beobachtet sie Entwicklungen, die eine Änderung dieser Verordnung erfordern, so ersucht sie die zuständige Organisation der Arbeitswelt, dem SBFI die entsprechende Änderung zu beantragen.
 - c. Beobachtet sie Entwicklungen, die eine Anpassung des Bildungsplans erfordern, so stellt sie der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans.
-- d. Sie nimmt Stellung zu den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.[^22]
+- d. Sie nimmt Stellung zu den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.[^24]
 
 # 11. Abschnitt: Schlussbestimmungen
 
@@ -358,7 +358,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 Personen mit einer anerkannten QUALITOP-Zertifizierung in den Bereichen Fitness, Rückengymnastik und Beckenbodengymnastik und mit mindestens 2 Jahren beruflicher Erfahrung im Lehrgebiet der Fachleute Bewegungs- und Gesundheitsförderung EFZ sowie Personen mit dem anerkannten «QUALITOP-Status ok» für den Fitnesscenterbereich und mit mindestens 2 Jahren beruflicher Erfahrung im Lehrgebiet der Fachleute Bewegungs- und Gesundheitsförderung EFZ sind berechtigt, bis 6 Jahre nach Inkrafttreten dieser Verordnung Lernende auszubilden.
 
-###### Art. 22a[^23] Übergangsbestimmungen zur Änderung vom 18. Oktober 2018 und erstmalige Anwendung einzelner Bestimmungen
+###### Art. 22a[^25] Übergangsbestimmungen zur Änderung vom 18. Oktober 2018 und erstmalige Anwendung einzelner Bestimmungen
 
 <sup>1</sup> Lernende, die ihre Bildung als Fachfrau Bewegungs- und Gesundheitsförderung oder Fachmann Bewegungs- und Gesundheitsförderung vor dem Inkrafttreten der Änderung vom 18. Oktober 2018 begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2023.
 
@@ -379,19 +379,21 @@ Personen mit einer anerkannten QUALITOP-Zertifizierung in den Bereichen Fitness,
 [^5]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
 [^6]: Der Bildungsplan vom 16. August 2011 (Stand am 1. März 2019) ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
 [^7]: SR 412.101.241
-[^8]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^8]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
 [^9]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
 [^10]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
 [^11]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
 [^12]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
 [^13]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
-[^14]: SR 412.101.241
-[^15]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
-[^16]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^14]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^15]: SR 412.101.241
+[^16]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
 [^17]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
-[^18]: Eingefügt durch Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
-[^19]: Eingefügt durch Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
-[^20]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
-[^21]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^18]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^19]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^20]: Eingefügt durch Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^21]: Eingefügt durch Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
 [^22]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
-[^23]: Eingefügt durch Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^23]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^24]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^25]: Eingefügt durch Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
