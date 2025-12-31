@@ -1,723 +1,362 @@
 ---
 jurisdiction: "BL"
 number: "381.2"
-title: "Vertrag zwischen dem Kanton Basel-Landschaft und den Vereinigten Schweizerischen Rheinsalinen über die Rechte an den Salzlagern und Solen im Kanton Basel-Landschaft"
+title: "Vertrag zwischen dem Kanton Basel-Landschaft und der Schweizer Salinen AG über die Rechte an den Salzlagern und Solen im Kanton Basel-Landschaft"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/252885/de"
+version: "2026-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/381.2/versions/4349/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2579"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 381.2
 
-Vertrag zwischen dem Kanton Basel-Landschaft und den
-Vereinigten Schweizerischen Rheinsalinen über die
-Rechte an den Salzlagern und Solen im Kanton BaselLandschaft (Konzessionsvertrag)
-Vom 29. März 1963 (Stand 1. September 2008)
-1)
+Vertrag zwischen dem Kanton Basel-Landschaft und der Schweizer Salinen AG über die Rechte an den Salzlagern und Solen im Kanton Basel-Landschaft \*
 
-§ 1
-Verleihung der Konzession
-1
-Der Kanton Basel-Landschaft, nachstehend «Kanton» genannt, erteilt der Aktiengesellschaft Vereinigte Schweizerische Rheinsalinen, nachstehend «Saline» genannt, mit Sitz in Schweizerhalle, das Recht, die Salzlager der auf beiliegendem Kartenausschnitt blau und rot umrandeten Gebiete der Gemeinden
-Arisdorf, Frenkendorf, Füllinsdorf, Giebenach, Hersberg, Liestal, Münchenstein, Muttenz und Pratteln auszubeuten und die Produkte unter Währung des
-basellandschaftlichen Salzregals und Salzmonopols zu verwerten.
-2
-Das Ausbeutungsrecht ist ein alleiniges und ausschliessliches. Es ist demnach während der ganzen Dauer dieser Konzession jedermann und auch dem
-Kanton untersagt, im Kanton Basel-Landschaft Steinsalzlager oder Sole (NaCl)
-zu erforschen oder zu erschliessen.
-3
-Vorbehalten bleibt das Recht des Kantons, während der letzten 5 Jahre der
-Vertragsdauer die Frage des Vorhandenseins von Salzlagern oder von Sole
-ausserhalb des in § 2 umschriebenen Gebietes zu prüfen.
-§ 2
-Konzessionsgebiet
-1
-Der beiliegende von den Vertragspartnern unterzeichnete Kartenausschnitt
-vom 29. März 1962, dessen Ergänzungen sowie die Zusatzprotokolle werden
-als Bestandteile dieses Vertrages erklärt. *
-2
-In der Ausdehnung der blau und rot umrandeten Grubenfelder steht der Saline das volle und unbedingte Eigentumsrecht an den Vorkommen von Steinsalz
-und Sole zu.
-3
-Ihrerseits verpflichtet sich die Saline, keine Bohrarbeiten ausserhalb dieses
-Gebietes vorzunehmen.
-
-1) Vom Landrat am 11. März 1963 genehmigt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 22.160
-
-2
-
-381.2
-
-§ 3
-Expropriationsrecht
-1
-Der Erwerb des nötigen Grundeigentums und anderer damit zusammenhängender Rechte ist Sache der Saline. Es steht ihr das Recht der Expropriation
-zu.
-§ 4
-Bergregal
-1
-Werden bei Bohrungen andere Rohstoffe als Steinsalz oder Sole gefunden,
-so behält sich der Kanton, sofern es sich um Stoffe handelt, die dem Bergregal
-unterstehen, die freie Verfügung über deren Ausbeutung vor.
-2
-Beabsichtigt der Kanton zu einer Ausbeutung anderer Rohstoffe oder Bodenschätze zu schreiten, so hat er sich mit der Saline über Ort und Durchführung
-dieser Ausbeutung zu verständigen, um die Gewinnung des Salzes nicht zu
-erschweren oder sogar zu verunmöglichen.
-3
-Für den Fall, dass der Kanton diese Bodenschätze entweder selbst ausbeutet
-oder durch Dritte ausbeuten lässt, hat der Kanton der Saline einen angemessenen Teil der ihr durch die betreffende Bohrung nachweisbar entstandenen
-Kosten zu vergüten.
-4
-Der Kanton hat Anspruch auf vertrauliche Einsicht in die Bohrprofile.
-§ 5
-Haftung
-1
-Für alle Schäden und Ansprüche, welche dem Kanton oder Dritten durch die
-Ausübung der Konzessionsrechte, insbesondere durch Bohrungen, Auslaugungen und Senkungen entstehen können, haftet ausschliesslich die Saline.
-2
-Sie lehnt jedoch grundsätzlich jede Haftung ab für Senkungsschäden, die an
-Bauten und Installationen aller Art entstehen könnten, welche trotz Kenntnis
-der Senkungsrisiken auf ihr gehörendem oder ihr enteignetem Land errichtet
-wurden.
-§ 6
-Unterhaltungs- und Produktionspflichten, Nivellements *
-1
-Die Saline ist verpflichtet, die Anlagen während der ganzen Konzessionsdauer zu betreiben und in gutem betriebsfähigen Zustande zu erhalten.
-2
-Sie hat ihre Gesamtproduktion an Salz und Sole auf die Salinen der Kantone
-Basel-Landschaft und Aargau annähernd zu gleichen Teilen zu verteilen, solange die Produktionsbedingungen und Lieferungsmöglichkeiten in beiden
-Kantonen im wesentlichen dieselben sind.
-3
-Falls sich während der Dauer dieser Konzession wesentliche Rahmenbedingungen verändern, können die Vertragspartner den Vertrag den neuen Gegebenheiten anpassen. Insbesondere soll in diesem Fall eine einvernehmliche
-Lösung mit dem Kanton Aargau gesucht werden. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 22.160
-
-381.2
-
-3
-
-Die Rheinsalinen überwachen die Erdoberfläche ihrer Ausbeutungsareale. Zu
-diesem Zweck führen sie jedes Jahr Präzisionsnivellements durch oder lassen
-sie durchführen. Die Ergebnisse dieser Vermessungen stehen der Baudirektion
-des Kantons zur vertraulichen Einsichtnahme zur Verfügung. *
-4
-
-§ 7*
-Konzessionsleistung an den Kanton
-1
-Für das Recht, aus den Salzlagern des Kantons Basel-Landschaft Salz auszubeuten, hat die Saline dem Kanton Basel-Landschaft per 1. Januar 1999 eine einmalige Kapitalzahlung von CHF 4,6 Millionen zu leisten.
-2
-Zusätzlich hat die Saline dem Kanton für jede Tonne von ihr im Laufe des
-Jahres verkauftes, aus den basellandschaftlichen Salzlagern erzeugtes Salz
-eine Entschädigung von CHF 1 zu leisten.
-§ 7a *
-Wegfall oder Bedeutungslosigkeit des Salzhandelsmonopols
-1
-Die Entschädigungspflicht gemäss § 7 Absatz 2 entfällt, wenn das auf die
-kantonalen Salzregale abgestützte Recht der Saline auf Einfuhr und Verkauf
-von Salz sowie Salzgemischen mit einem Gehalt von 30% oder mehr an Natriumchlorid und Sole aus rechtlichen Gründen weggefallen ist.
-2
-Die Entschädigung wird gemäss § 7b reduziert, wenn das Salzhandelsmonopol durch den Austritt von Kantonen aus der interkantonalen Vereinbarung
-über den Salzverkauf in der Schweiz inhaltlich bedeutungslos wird.
-3
-Die massgebende Feststellung dieser Bedeutungslosigkeit erfolgt durch Beschluss einer 2/3-Mehrheit der Konkordatskantone. Vom Stimmrecht ausgeschlossen sind diejenigen Kantone, welche im Zeitpunkt des Beschlusses den
-Austritt aus der interkantonalen Vereinbarung erklärt haben.
-§ 7b *
-Reduktion der Konzessionsgebühr
-1
-Im Fall von § 7a Absatz 2 wird die Entschädigung von CHF 1 auf CHF –.10
-pro Tonne gefördertes Salz reduziert. Sie entfällt im Zeitpunkt, da das kantonale Salzhandelsmonopol förmlich aufgehoben wird.
-§ 8
-Badesole-Lieferungen
-1
-Die Badesole ist nicht abgabepflichtig im Sinne des § 7 Absatz 1.
-§ 9*
-
-…
-
-§ 10 *
-
-…
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 22.160
-
-4
-
-381.2
-
-§ 11
-Übertragbarkeit, Dauer, Entzug
-1
-Die vorliegende Konzession kann nur mit Einwilligung des Kantons übertragen werden.
-2
-Sie verlängert die bestehende Konzession vom 30. Oktober 1962 / 29. März
-1963 bis zum 31. Dezember 2025. Sie kann vom Kanton vor diesem Datum in
-folgenden Fällen zurückgezogen werden: *
-1.
-wenn entgegen der bei der Gründung der Saline bestandenen Absicht
-nicht mehr mindestens 3/4 der Aktien der Saline sich im Besitze von
-Schweizer Kantonen befinden;
-2.
-wenn die Saline den Bestimmungen der Konzession, namentlich auch
-§ 6, zuwiderhandelt;
-3.
-wenn die Saline sich auflöst oder ihren Sitz ausserhalb des Kantons verlegt.
-3
-In diesen Fällen ist der Kanton berechtigt, die gesamten unter diese Konzession fallenden Salzwerke mit allem Grundbesitz, Gebäuden, Geleiseanlagen
-und allen zur Salzausbeutung vorhandenen Utensilien zum wirklichen Verkaufswert zu erwerben.
-§ 12
-Verfahren bei Ablauf des Vertrages
-1
-Mit dem Ablauf der Konzession fällt das der Saline eingeräumte Recht des Alleinbetriebes dahin. Dem Kanton steht das Recht zu, die Saline in dem in
-§ 11 Absatz 4 bestimmten Umfange gegen Vergütung des wirklichen Verkaufswertes zu erwerben, wie es anderseits der Saline zusteht, den Betrieb aufzugeben.
-2
-Der Kanton wird 5 Jahre vor dem ordentlichen Ablauf der Konzession an die
-Saline die Anfrage richten, ob sie sich die Konzession verlängern lassen wolle,
-und wird, wenn sie diese Anfrage innert 6 Monaten bejaht, mit ihr in Verhandlungen über die Bedingungen der Verlängerung eintreten. *
-3
-Grundsätzlich wird der Kanton für eine weitere Vertragsperiode in 1. Linie mit
-der Saline verhandeln und ihr bei gleichen Bedingungen den Vorzug einräumen.
-§ 13
-Mitgliedschaft im Verwaltungsrat
-1
-Der Regierungsrat des Kantons Basel-Landschaft hat das Recht, eines seiner
-Mitglieder als Vertreter des Kantons mit Sitz und Stimme in den Verwaltungsrat
-der Saline abzuordnen.
-§ 14
-Übergangs- und Schlussbestimmungen
-1
-Rechtsstreitigkeiten zwischen dem Kanton und der Saline über die Auslegung
-vorliegender Konzession werden vom Schweizerischen Bundesgericht entschieden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 22.160
-
-5
-
-381.2
-
-§ 15
-Konzessionsgebühr
-1
-Mit Rücksicht auf die vorgenommene Änderung des Konzessionsgebietes hat
-die Saline dem Kanton Basel-Landschaft bei Vertragsabschluss den Betrag
-von CHF 50'000 als einmalige Leistung zu bezahlen.
-§ 16
-1
-Die Saline Schweizerhalle unterliegt den Staats- und Gemeindesteuern.
-§ 17
-Inkrafttretung
-1
-Diese Konzession tritt auf 1. Januar 1963 in Kraft.
-2
-Der Vertrag vom 24. April 1909 2) und der Zusatzvertrag vom 3./17. Juli 1928
-3)
-zwischen dem Kanton und der Saline betreffend Salinenbetrieb, Zehntbezug
-und Salzlieferung treten mit dem Eintritt der Rechtsgültigkeit dieser neuen Konzession ausser Kraft.
-3
-Zur vorliegenden Konzession können jederzeit Vollzugsvereinbarungen getroffen werden.
-
-2) A 1909 II 115
-3) GS 17.254
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 22.160
-
-381.2
-
-6
-
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-29.03.1963
-
-01.01.1963
-
-Erlass
-
-Erstfassung
-
-GS 22.160
-
-12.11.1998
-
-01.01.1999
-
-§7
-
-totalrevidiert
-
-GS 33.409
-
-12.11.1998
-
-01.01.1999
-
-§ 7a
-
-eingefügt
-
-GS 33.409
-
-12.11.1998
-
-01.01.1999
-
-§ 7b
-
-eingefügt
-
-GS 33.409
-
-22.05.2008
-
-01.09.2008
-
-§ 2 Abs. 1
-
-geändert
-
-GS 36.659
-
-22.05.2008
-
-01.09.2008
-
-§6
-
-Titel geändert
-
-GS 36.659
-
-22.05.2008
-
-01.09.2008
-
-§ 6 Abs. 3
-
-eingefügt
-
-GS 36.659
-
-22.05.2008
-
-01.09.2008
-
-§ 6 Abs. 4
-
-eingefügt
-
-GS 36.659
-
-22.05.2008
-
-01.09.2008
-
-§9
-
-aufgehoben
-
-GS 36.659
-
-22.05.2008
-
-01.09.2008
-
-§ 10
-
-aufgehoben
-
-GS 36.659
-
-22.05.2008
-
-01.09.2008
-
-§ 11 Abs. 2
-
-geändert
-
-GS 36.659
-
-22.05.2008
-
-01.09.2008
-
-§ 12 Abs. 2
-
-geändert
-
-GS 36.659
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 22.160
-
-381.2
-
-7
-
-Änderungstabelle - Nach Paragraf
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-29.03.1963
-
-01.01.1963
-
-Erstfassung
-
-GS 22.160
-
-§ 2 Abs. 1
-
-22.05.2008
-
-01.09.2008
-
-geändert
-
-GS 36.659
-
-§6
-
-22.05.2008
-
-01.09.2008
-
-Titel geändert
-
-GS 36.659
-
-§ 6 Abs. 3
-
-22.05.2008
-
-01.09.2008
-
-eingefügt
-
-GS 36.659
-
-§ 6 Abs. 4
-
-22.05.2008
-
-01.09.2008
-
-eingefügt
-
-GS 36.659
-
-§7
-
-12.11.1998
-
-01.01.1999
-
-totalrevidiert
-
-GS 33.409
-
-§ 7a
-
-12.11.1998
-
-01.01.1999
-
-eingefügt
-
-GS 33.409
-
-§ 7b
-
-12.11.1998
-
-01.01.1999
-
-eingefügt
-
-GS 33.409
-
-§9
-
-22.05.2008
-
-01.09.2008
-
-aufgehoben
-
-GS 36.659
-
-§ 10
-
-22.05.2008
-
-01.09.2008
-
-aufgehoben
-
-GS 36.659
-
-§ 11 Abs. 2
-
-22.05.2008
-
-01.09.2008
-
-geändert
-
-GS 36.659
-
-§ 12 Abs. 2
-
-22.05.2008
-
-01.09.2008
-
-geändert
-
-GS 36.659
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 22.160
-
-Erlasstitel
-
-Vertrag zwischen dem Kanton Basel-Landschaft und den
-Vereinigten Schweizerischen Rheinsalinen über die Rechte
-an den Salzlagern und Solen im Kanton Basel-Landschaft
 (Konzessionsvertrag)
 
-SGS-Nr.
+Vom 29.03.1963 (Stand 01.01.2026)
 
-381.2
+Der Kanton Basel-Landschaft,
 
-GS-Nr.
+gestützt auf § 126 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und das Gesetz betreffend das Bergbau-Regal vom 7. Februar 1876[^2],
 
-22.160
+vertreten durch den Regierungsrat gemäss § 77 Abs. 1 Bst. b der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^3],
 
-Erlassdatum 30. Oktober 1962 / 29. März 1963
-(Vom Landrat genehmigt am 11. März 1963)
-In Kraft seit
+handelnd durch die Finanz- und Kirchendirektion gemäss gemäss § 2 des Gesetzes über das Salzregal vom 7. Juni 1971[^4] [^5],
 
-1. Januar 1963
+und
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
+die Schweizer Salinen AG[^6] \*
 
-GS-Nr.
+beschliessen:[^7]
 
-In Kraft seit
+###### § 1 Verleihung der Konzession
 
-Bemerkungen
+<sup>1</sup> Der Kanton Basel-Landschaft, nachstehend «Kanton» genannt, erteilt der Schweizer Salinen AG, nachstehend «Saline» genannt, mit Sitz in Pratteln, das Recht, die Salzlager der auf beiliegendem Kartenausschnitt eingefärbten Gebiete der Gemeinden Arisdorf, Frenkendorf, Füllinsdorf, Giebenach, Hersberg, Liestal, Münchenstein, Muttenz und Pratteln auszubeuten. \*
 
-22.05.2008
+<sup>2</sup> Das Ausbeutungsrecht ist ein alleiniges und ausschliessliches. Es ist demnach während der ganzen Dauer dieser Konzession jedermann und auch dem Kanton untersagt, im Kanton Basel-Landschaft Steinsalzlager oder Sole (NaCl) zu erforschen oder zu erschliessen.
 
-36.659
+<sup>3</sup> Vorbehalten bleibt das Recht des Kantons, im Konzessionsgebiet Erkundungen zu Rohstoffen und (hydro)geologische Abklärungen durchzuführen. Er spricht sich bei Bohrungen ins Salzlager mit der Saline ab. \*
 
-01.09.2008
+<sup>4</sup> Falls sich während der Dauer dieser Konzession wesentliche Rahmenbedingungen ändern, können die Vertragspartner die Konzession durch Zusatzverträge den neuen Gegebenheiten anpassen. Zusatzverträge werden befristet oder unbefristet abgeschlossen und durch das Erlöschen der vorliegenden Konzession ausser Kraft gesetzt. \*
 
-LRV 2008-047
+###### § 2 Konzessionsgebiet
 
-12.11.1998
+<sup>1</sup> Der beiliegende, von den Vertragspartnern unterzeichnete Kartenausschnitt vom 29. März 1962, dessen Ergänzungen sowie das Zusatzprotokoll (konsolidiert im Hinblick auf die Konzessionsverlängerung per 1. Januar 2026) werden als Bestandteile dieses Vertrages erklärt. \*
 
-33.409
+<sup>2</sup> In der Ausdehnung der eingefärbten Gebiete steht der Saline das volle und unbedingte Eigentumsrecht an den Vorkommen von Steinsalz und Sole zu. \*
 
-01.01.1999
+<sup>3</sup> Ihrerseits verpflichtet sich die Saline, im Kanton Basel-Landschaft keinen Salzabbau ausserhalb dieser Gebiete vorzunehmen. \*
 
-LRV 1998-186
+###### § 3 Expropriationsrecht
 
-\
+<sup>1</sup> Der Erwerb des nötigen Grundeigentums und anderer damit zusammenhängender Rechte ist Sache der Saline. Es steht ihr das Recht der Expropriation zu.
 
-"'r
+###### § 4 Bergregal
 
-r-Ì
-(
+<sup>1</sup> Werden bei Bohrungen andere Rohstoffe als Steinsalz oder Sole gefunden, so behält sich der Kanton, sofern es sich um Stoffe handelt, die dem Bergregal unterstehen, die freie Verfügung über deren Ausbeutung vor.
 
-A
+<sup>2</sup> Beabsichtigt der Kanton zu einer Ausbeutung anderer Rohstoffe oder Bodenschätze zu schreiten, so hat er sich mit der Saline über Ort und Durchführung dieser Ausbeutung zu verständigen, um die Gewinnung des Salzes nicht zu erschweren oder sogar zu verunmöglichen.
 
-a
+<sup>3</sup> Für den Fall, dass der Kanton diese Bodenschätze entweder selbst ausbeutet oder durch Dritte ausbeuten lässt, hat der Kanton der Saline einen angemessenen Teil der ihr durch die betreffende Bohrung nachweisbar entstandenen Kosten zu vergüten.
 
-I
+<sup>4</sup> Der Kanton kann vertraulich Einsicht in die Bohrprofile und in geologische Erkundungsberichte nehmen und diese nach vorgängiger Information der Saline für geologische Fragestellungen und für die Erstellung von geologischen Modellen weiterverwenden. \*
 
-.tt,
-i:
+###### § 4a \* Verfahren und Bewilligungen
 
-\ì 'ù:.
+<sup>1</sup> Der Salzabbau und die Schlammverpressung durch die Saline stehen unter dem Vorbehalt der erforderlichen Bewilligungen sowie einer Umweltverträglichkeitsprüfung (UVP) nach jeweils geltendem Recht.
 
-.),ì
+<sup>2</sup> Im Rahmen dieser Bewilligungsverfahren erstellt die Saline:
 
-J/
+- 1. eine umfassende Analyse der Risiken und ermittelt die kritischen Punkte für den Betrieb und die Überwachung der Prozesse, insbesondere mittels geologischer und hydrogeologischer Abklärungen;
+- 2. eine Abbauplanung je Kaverne;
+- 3. lokationsspezifische Überwachungs- und Nachsorgemassnahmen.
 
-ì
+<sup>2<sup>bis</sup></sup> Die Abbauplanung je Kaverne sowie die lokationsspezifischen Überwachungs- und Nachsorgemassnahmen nach Abs. 2 unterstehen bei ihrer Einreichung im Rahmen des Bewilligungsverfahrens der Genehmigung durch die Bau- und Umweltschutzdirektion des Kantons Basel-Landschaft.
 
-!
+<sup>3</sup> Die Methodik und Berechnungen, die im Rahmen der Bewilligungsverfahren gemäss Abs. 1 zur Anwendung kommen, richten sich nach dem etablierten Stand von Wissenschaft und Technik.
 
-I
+<sup>4</sup> Können innerhalb des Konzessionsgebiets für den Salzabbau oder die Schlammverpressung keine Bewilligungen gemäss Abs. 1 erteilt werden, trifft den Kanton keine Entschädigungspflicht.
 
-t
+###### § 5 Haftung und Finanzierung \*
 
-t.
+<sup>1</sup> Für alle Schäden und Ansprüche, welche dem Kanton oder Dritten durch die Ausübung der Konzessionsrechte, insbesondere durch Bohrungen, Auslaugungen und Senkungen entstehen können, haftet ausschliesslich die Saline.
 
-:l
+<sup>2</sup> Sie lehnt jedoch grundsätzlich jede Haftung ab für Senkungsschäden, die an Bauten und Installationen aller Art entstehen könnten, welche trotz Kenntnis der Senkungsrisiken auf ihr gehörendem oder ihr enteignetem Land errichtet wurden.
 
-.'aIt
-J¿
+<sup>3</sup> Die Saline stellt sicher, dass der Betrieb, die Nachsorge und der Rückbau der für die konzessionierte Nutzung notwendigen Anlagen zur Förderung und zum Transport von Sole finanziert und Haftungsrisiken hinreichend abgesichert sind. Der Kanton kann entsprechende Sicherstellung verlangen. \*
 
-i
+<sup>4</sup> Die Saline unterbreitet dem Kanton alle 5 Jahre das aktualisierte Konzept zu den finanziellen Sicherheiten. \*
 
-3
+<sup>5</sup> Stellt der Kanton fest, dass die Saline ihren Pflichten nach den §§ 5, 7, 11 und 12b dieses Vertrags nicht in gehöriger Weise nachkommt, kann er verbindliche Weisungen erteilen, um die künftige Erfüllung der Pflichten zu gewährleisten. \*
 
-\
+###### § 6 Unterhaltspflichten \*
 
-I
+<sup>1</sup> Die Saline ist verpflichtet, die für die konzessionierte Nutzung notwendigen Anlagen gemäss § 5 Abs. 3 während der ganzen Betriebsdauer in gutem betriebsfähigen Zustande zu erhalten. \*
 
-ft
+<sup>2</sup> … \*
 
-s
+<sup>3</sup> … \*
 
-r:.
+<sup>4</sup> … \*
 
-\
+###### § 6a \* Überwachungs- und Nachsorgepflichten
 
-i1,¡'s
+<sup>1</sup> Die Saline überwacht und dokumentiert während der Betriebsphase und in der Nachsorge der Salzlaugung die in der Analyse der Risiken ermittelten kritischen Punkte.
 
-\
+<sup>2</sup> Die Saline erstattet dem Kanton 1-mal pro Jahr Bericht über die Abbaumengen je Kaverne sowie alle durchgeführten Monitorings insbesondere zur Grundwasserüberwachung, zur Geländevermessung und zur Kavernenvermessung und -stabilität sowie über besondere Gegebenheiten bei der Salzlaugung und der Schlammverpressung.
 
-t
+<sup>2<sup>bis</sup></sup> Die Saline unterbreitet dem Kanton:
 
-'/.
+- 1. jährlich die aktualisierte Abbauplanung je Kaverne;
+- 2. jährlich die aktualisierten lokationsspezifischen Überwachungs- und Nachsorgemassnahmen;
+- 3. alle 5 Jahre das aktualisierte Überwachungs- und Nachsorgekonzept.
 
-I
+<sup>3</sup> Die Saline übermittelt dem Kanton alle Monitoringdaten nach dem etablierten Stand von Wissenschaft und Technik. Der Kanton ist berechtigt, die Daten für Arbeiten im öffentlichen Interesse zu verwenden und zu publizieren.
 
-i
+<sup>4</sup> Die Überwachungs- und Nachsorgepflicht der Saline dauert so lange, bis stabile Verhältnisse eintreten und keine Veränderungen der Umwelt durch die ehemaligen Laugungs- oder Verpressungstätigkeiten mehr zu erwarten sind.
 
-I.
+<sup>5</sup> Die Saline hat Bohrlöcher zur Gewährleistung der Nachsorge zu unterhalten und darf diese nur mit Zustimmung des Kantons verschliessen.
 
-A
+<sup>6</sup> Stellt der Kanton fest, dass die Saline ihren Pflichten nach den §§ 2, 4, 4a, 6 und 6a dieses Vertrags nicht in gehöriger Weise nachkommt, kann er verbindliche Weisungen erteilen, um die künftige Erfüllung der Pflichten zu gewährleisten.
 
-ê J
+###### § 7 \* Konzessionsleistung an den Kanton
 
-rl
+<sup>1</sup> Für das Recht, aus den Salzlagern des Konzessionsgebiets Salz auszubeuten, hat die Saline dem Kanton Basel-Landschaft eine Kapitalzahlung in 3 Teilzahlungen in der Gesamthöhe von CHF 17 Mio. zu leisten. \*
 
-,:-'
+<sup>1<sup>bis</sup></sup> Die 1. Teilzahlung von CHF 3 Mio. wird mit Abschluss der Konzession per 1. Januar 2026 fällig, die 2. Teilzahlung von CHF 7 Mio. per 31. Dezember 2035 und die 3. Teilzahlung von CHF 7 Mio. per 31. Dezember 2040. \*
 
-\
+<sup>2</sup> Zusätzlich leistet die Saline dem Kanton für jede Tonne von ihr im Laufe des Jahres aus den basellandschaftlichen Salzlagern gefördertes Salz eine Entschädigung von CHF 1.–. \*
 
-"i
+<sup>3</sup> Der Kanton ist berechtigt, in die Bücher der Saline Einsicht zu nehmen, soweit dies für die Bemessung der Konzessionsleistungen nach Abs. 2 erforderlich ist. \*
 
-\¡
-'J
+<sup>4</sup> Die Konzessionsleistungen basieren auf dem Landesindex der Konsumentenpreise (Basis Dezember 2025). Die Anpassung an die Teuerung erfolgt unabhängig davon, ob diese positiv oder negativ ist. Die Konzessionsleistung gemäss Abs. 1 wird jeweils auf das Fälligkeitsdatum der einzelnen Teilzahlungen dem Indexstand per Ende des Vormonats angepasst. Die Konzessionsleistungen gemäss Abs. 2 werden jeweils auf Beginn eines Jahres auf den Indexstand per Ende Dezember des Vorjahres angepasst, sofern die Teuerung seit der letzten Anpassung 5 % oder mehr beträgt. \*
 
-¡1,
+###### § 7a \* …
 
-)
+###### § 7b \* …
 
-t
+###### § 8 Badesole-Lieferungen
 
-.j
+<sup>1</sup> Die Badesole ist nicht abgabepflichtig im Sinne des § 7 Abs. 2. \*
 
-?
+###### § 9 \* …
 
-I
+###### § 10 \* …
 
-f
+###### § 11 Übertragbarkeit, Dauer, Erlöschen \*
 
-:t.
+<sup>1</sup> Die vorliegende Konzession kann nur mit Einwilligung des Kantons übertragen werden.
 
-!)
+<sup>2</sup> Der Kanton verlängert die bestehende Konzession vom 30. Oktober 1962 / 29. März 1963 bis zum 31. Dezember 2075. \*
 
-1,.
+- 1. \* …
+- 2. \* …
+- 3. \* …
 
-.?D
+<sup>3</sup> Die Konzession erlischt durch Ablauf, Widerruf oder Verzicht. \*
 
-ì:t
+###### § 12 Verfahren bei Ablauf des Vertrages
 
-:
+<sup>1</sup> … \*
 
-i¡
+<sup>2</sup> Der Kanton wird 10 Jahre vor dem ordentlichen Ablauf der Konzession an die Saline die Anfrage richten, ob sie sich die Konzession verlängern lassen wolle, und wird, wenn sie diese Anfrage innert 1 Jahr bejaht, mit ihr in Verhandlungen über die Bedingungen der Verlängerung eintreten. \*
 
-i i-
+<sup>3</sup> … \*
 
-ì:_:.
+###### § 12a \* Widerruf
 
-lì\
+<sup>1</sup> Der Kanton kann die Konzession vor Ablauf der Geltungsdauer nach vorheriger Androhung widerrufen, wenn:
 
--:i
+- 1. sich nicht mehr 2/3 der Aktien der Saline im Besitz von Schweizer Kantonen befinden;
+- 2. die Saline den Bestimmungen der Konzession, namentlich den §§ 5, 6 und 6a, zuwiderhandelt; oder
+- 3. die Saline sich auflöst oder im Kanton nicht mehr zumindest über eine Zweigniederlassung verfügt.
 
-i ::ììi
-':i
+###### § 12b \* Verzicht
 
-;..ì:
+<sup>1</sup> Die Saline kann vor Ablauf der Konzession jederzeit auf diese verzichten.
 
-ì
+<sup>2</sup> Sie kündigt dies dem Kanton mindestens 5 Jahre vor dem beabsichtigten Beendigungszeitpunkt schriftlich an.
 
--ì ì
+<sup>3</sup> Erfolgt diese Mitteilung nicht rechtzeitig, hat die Saline für jedes Jahr, welches die Konzession vor Ablauf dieser 5-Jahres-Frist endet, eine Entschädigung von pauschal CHF 200'000.–, im Maximum eine Entschädigung von CHF 1 Mio. zu leisten; das heisst:
 
-:\
-ìì
+- 1. Verzicht mindestens 5 Jahre vor Beendigung: keine Entschädigung;
+- 2. Verzicht mindestens 4 Jahre vor Beendigung: CHF 200'000.– Entschädigung;
+- 3. Verzicht mindestens 3 Jahre vor Beendigung: CHF 400'000.– Entschädigung;
+- 4. Verzicht mindestens 2 Jahre vor Beendigung: CHF 600'000.– Entschädigung;
+- 5. Verzicht mindestens 1 Jahr vor Beendigung: CHF 800'000.– Entschädigung;
+- 6. Verzicht unter 1 Jahr vor Beendigung: CHF 1 Mio. Entschädigung.
 
-'"2,,¿).
+###### § 12c \* Folgen des Erlöschens
 
-!'ttitlit)//
+<sup>1</sup> Mit dem Erlöschen der Konzession fällt das der Saline eingeräumte Recht des Alleinbetriebs dahin.
 
-".s
+<sup>2</sup> Die Bestimmungen zur Haftung und Finanzierung bleiben nach Erlöschen der Konzession bestehen. Dasselbe gilt für die Überwachungs- und Nachsorgepflichten, soweit nach Rückbau resp. Wiederherstellung entsprechender Bedarf besteht.
 
-I t.t/;
+###### § 13 \* …
 
-r-
+###### § 14 Übergangs- und Schlussbestimmungen
 
-O
+<sup>1</sup> Rechtsstreitigkeiten zwischen dem Kanton und der Saline über die Auslegung vorliegender Konzession werden vom Kantonsgericht des Kantons Basel-Landschaft beurteilt. \*
 
-o
-o
-O
-?
-o
--th
+<sup>2</sup> Der Kanton und die Saline stimmen in der grundsätzlichen Absicht überein, das per 1. Januar 2026 reduzierte Konzessionsgebiet zu einem späteren Zeitpunkt in angemessenem Umfang auszugleichen. \*
 
-_o
+###### § 15 \* …
 
-ú)
+###### § 16 \* …
 
-to
+###### § 17 Inkrafttretung
 
-I\
+<sup>1</sup> Diese Konzession tritt auf 1. Januar 1963 in Kraft.
+
+<sup>2</sup> Der Vertrag vom 24. April 1909[^8] und der Zusatzvertrag vom 3./17. Juli 1928[^9] zwischen dem Kanton und der Saline betreffend Salinenbetrieb, Zehntbezug und Salzlieferung treten mit dem Eintritt der Rechtsgültigkeit dieser neuen Konzession ausser Kraft. \*
+
+<sup>3</sup> Zur vorliegenden Konzession können jederzeit Vollzugsvereinbarungen getroffen werden.
+
+GS 22.160
+
+# Anhänge
+
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/23287)
+- [Anhang 2: Konzessionsgebiet](https://bl.clex.ch/api/annex_document_dictionaries/23288)
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 29.03.1963 | 01.01.1963 | Erlass | Erstfassung | GS 22.160 |
+| 12.11.1998 | 01.01.1999 | § 7 | totalrevidiert | GS 33.409 |
+| 12.11.1998 | 01.01.1999 | § 7a | eingefügt | GS 33.409 |
+| 12.11.1998 | 01.01.1999 | § 7b | eingefügt | GS 33.409 |
+| 22.05.2008 | 01.09.2008 | § 2 Abs. 1 | geändert | GS 36.659 |
+| 22.05.2008 | 01.09.2008 | § 6 | Titel geändert | GS 36.659 |
+| 22.05.2008 | 01.09.2008 | § 6 Abs. 3 | eingefügt | GS 36.659 |
+| 22.05.2008 | 01.09.2008 | § 6 Abs. 4 | eingefügt | GS 36.659 |
+| 22.05.2008 | 01.09.2008 | § 9 | aufgehoben | GS 36.659 |
+| 22.05.2008 | 01.09.2008 | § 10 | aufgehoben | GS 36.659 |
+| 22.05.2008 | 01.09.2008 | § 11 Abs. 2 | geändert | GS 36.659 |
+| 22.05.2008 | 01.09.2008 | § 12 Abs. 2 | geändert | GS 36.659 |
+| 23.01.2025 | 01.01.2026 | Erlasstitel | geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | Ingress | geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 1 Abs. 1 | geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 1 Abs. 3 | geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 1 Abs. 4 | eingefügt | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 2 Abs. 1 | geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 2 Abs. 2 | geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 2 Abs. 3 | geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 4 Abs. 4 | geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 4a | eingefügt | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 5 | Titel geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 5 Abs. 3 | eingefügt | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 5 Abs. 4 | eingefügt | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 5 Abs. 5 | eingefügt | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 6 | Titel geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 6 Abs. 1 | geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 6 Abs. 2 | aufgehoben | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 6 Abs. 3 | aufgehoben | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 6 Abs. 4 | aufgehoben | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 6a | eingefügt | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 7 Abs. 1 | geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 7 Abs. 1<sup>bis</sup> | eingefügt | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 7 Abs. 2 | geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 7 Abs. 3 | eingefügt | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 7 Abs. 4 | eingefügt | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 7a | aufgehoben | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 7b | aufgehoben | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 8 Abs. 1 | geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 11 | Titel geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 11 Abs. 2 | geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 11 Abs. 2, Bst. 1. | aufgehoben | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 11 Abs. 2, Bst. 2. | aufgehoben | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 11 Abs. 2, Bst. 3. | aufgehoben | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 11 Abs. 3 | geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 12 Abs. 1 | aufgehoben | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 12 Abs. 2 | geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 12 Abs. 3 | aufgehoben | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 12a | eingefügt | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 12b | eingefügt | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 12c | eingefügt | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 13 | aufgehoben | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 14 Abs. 1 | geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 14 Abs. 2 | eingefügt | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 15 | aufgehoben | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 16 | aufgehoben | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | § 17 Abs. 2 | geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | Anhang 1 | Inhalt geändert | GS 2025.046 |
+| 23.01.2025 | 01.01.2026 | Anhang 2 | Inhalt geändert | GS 2025.046 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 29.03.1963 | 01.01.1963 | Erstfassung | GS 22.160 |
+| Erlasstitel | 23.01.2025 | 01.01.2026 | geändert | GS 2025.046 |
+| Ingress | 23.01.2025 | 01.01.2026 | geändert | GS 2025.046 |
+| § 1 Abs. 1 | 23.01.2025 | 01.01.2026 | geändert | GS 2025.046 |
+| § 1 Abs. 3 | 23.01.2025 | 01.01.2026 | geändert | GS 2025.046 |
+| § 1 Abs. 4 | 23.01.2025 | 01.01.2026 | eingefügt | GS 2025.046 |
+| § 2 Abs. 1 | 22.05.2008 | 01.09.2008 | geändert | GS 36.659 |
+| § 2 Abs. 1 | 23.01.2025 | 01.01.2026 | geändert | GS 2025.046 |
+| § 2 Abs. 2 | 23.01.2025 | 01.01.2026 | geändert | GS 2025.046 |
+| § 2 Abs. 3 | 23.01.2025 | 01.01.2026 | geändert | GS 2025.046 |
+| § 4 Abs. 4 | 23.01.2025 | 01.01.2026 | geändert | GS 2025.046 |
+| § 4a | 23.01.2025 | 01.01.2026 | eingefügt | GS 2025.046 |
+| § 5 | 23.01.2025 | 01.01.2026 | Titel geändert | GS 2025.046 |
+| § 5 Abs. 3 | 23.01.2025 | 01.01.2026 | eingefügt | GS 2025.046 |
+| § 5 Abs. 4 | 23.01.2025 | 01.01.2026 | eingefügt | GS 2025.046 |
+| § 5 Abs. 5 | 23.01.2025 | 01.01.2026 | eingefügt | GS 2025.046 |
+| § 6 | 22.05.2008 | 01.09.2008 | Titel geändert | GS 36.659 |
+| § 6 | 23.01.2025 | 01.01.2026 | Titel geändert | GS 2025.046 |
+| § 6 Abs. 1 | 23.01.2025 | 01.01.2026 | geändert | GS 2025.046 |
+| § 6 Abs. 2 | 23.01.2025 | 01.01.2026 | aufgehoben | GS 2025.046 |
+| § 6 Abs. 3 | 22.05.2008 | 01.09.2008 | eingefügt | GS 36.659 |
+| § 6 Abs. 3 | 23.01.2025 | 01.01.2026 | aufgehoben | GS 2025.046 |
+| § 6 Abs. 4 | 22.05.2008 | 01.09.2008 | eingefügt | GS 36.659 |
+| § 6 Abs. 4 | 23.01.2025 | 01.01.2026 | aufgehoben | GS 2025.046 |
+| § 6a | 23.01.2025 | 01.01.2026 | eingefügt | GS 2025.046 |
+| § 7 | 12.11.1998 | 01.01.1999 | totalrevidiert | GS 33.409 |
+| § 7 Abs. 1 | 23.01.2025 | 01.01.2026 | geändert | GS 2025.046 |
+| § 7 Abs. 1<sup>bis</sup> | 23.01.2025 | 01.01.2026 | eingefügt | GS 2025.046 |
+| § 7 Abs. 2 | 23.01.2025 | 01.01.2026 | geändert | GS 2025.046 |
+| § 7 Abs. 3 | 23.01.2025 | 01.01.2026 | eingefügt | GS 2025.046 |
+| § 7 Abs. 4 | 23.01.2025 | 01.01.2026 | eingefügt | GS 2025.046 |
+| § 7a | 12.11.1998 | 01.01.1999 | eingefügt | GS 33.409 |
+| § 7a | 23.01.2025 | 01.01.2026 | aufgehoben | GS 2025.046 |
+| § 7b | 12.11.1998 | 01.01.1999 | eingefügt | GS 33.409 |
+| § 7b | 23.01.2025 | 01.01.2026 | aufgehoben | GS 2025.046 |
+| § 8 Abs. 1 | 23.01.2025 | 01.01.2026 | geändert | GS 2025.046 |
+| § 9 | 22.05.2008 | 01.09.2008 | aufgehoben | GS 36.659 |
+| § 10 | 22.05.2008 | 01.09.2008 | aufgehoben | GS 36.659 |
+| § 11 | 23.01.2025 | 01.01.2026 | Titel geändert | GS 2025.046 |
+| § 11 Abs. 2 | 22.05.2008 | 01.09.2008 | geändert | GS 36.659 |
+| § 11 Abs. 2 | 23.01.2025 | 01.01.2026 | geändert | GS 2025.046 |
+| § 11 Abs. 2, Bst. 1. | 23.01.2025 | 01.01.2026 | aufgehoben | GS 2025.046 |
+| § 11 Abs. 2, Bst. 2. | 23.01.2025 | 01.01.2026 | aufgehoben | GS 2025.046 |
+| § 11 Abs. 2, Bst. 3. | 23.01.2025 | 01.01.2026 | aufgehoben | GS 2025.046 |
+| § 11 Abs. 3 | 23.01.2025 | 01.01.2026 | geändert | GS 2025.046 |
+| § 12 Abs. 1 | 23.01.2025 | 01.01.2026 | aufgehoben | GS 2025.046 |
+| § 12 Abs. 2 | 22.05.2008 | 01.09.2008 | geändert | GS 36.659 |
+| § 12 Abs. 2 | 23.01.2025 | 01.01.2026 | geändert | GS 2025.046 |
+| § 12 Abs. 3 | 23.01.2025 | 01.01.2026 | aufgehoben | GS 2025.046 |
+| § 12a | 23.01.2025 | 01.01.2026 | eingefügt | GS 2025.046 |
+| § 12b | 23.01.2025 | 01.01.2026 | eingefügt | GS 2025.046 |
+| § 12c | 23.01.2025 | 01.01.2026 | eingefügt | GS 2025.046 |
+| § 13 | 23.01.2025 | 01.01.2026 | aufgehoben | GS 2025.046 |
+| § 14 Abs. 1 | 23.01.2025 | 01.01.2026 | geändert | GS 2025.046 |
+| § 14 Abs. 2 | 23.01.2025 | 01.01.2026 | eingefügt | GS 2025.046 |
+| § 15 | 23.01.2025 | 01.01.2026 | aufgehoben | GS 2025.046 |
+| § 16 | 23.01.2025 | 01.01.2026 | aufgehoben | GS 2025.046 |
+| § 17 Abs. 2 | 23.01.2025 | 01.01.2026 | geändert | GS 2025.046 |
+| Anhang 1 | 23.01.2025 | 01.01.2026 | Inhalt geändert | GS 2025.046 |
+| Anhang 2 | 23.01.2025 | 01.01.2026 | Inhalt geändert | GS 2025.046 |
+
+[^1]: SGS 100
+[^2]: SGS 381
+[^3]: SGS 100
+[^4]: SGS 382
+[^5]: Durch RRB 2024-541 vom 23. April 2024 ermächtigt zur Unterzeichnung der Vereinbarung zwischen dem Kanton Basel-Landschaft und der Schweizer Salinen AG betreffend die Verlängerung des Konzessionsvertrags.
+[^6]: Rechtsnachfolgerin der Vereinigten Schweizerischen Rheinsalinen AG.
+[^7]: Vom Landrat am 11. März 1963 genehmigt.
+[^8]: A 1909 II 115, GS 16.13
+[^9]: GS 17.254
