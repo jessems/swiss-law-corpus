@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordonnance du 4 décembre 2015 sur la limitation et l'élimination des déchets (Ordonnance sur les déchets, OLED)"
 short: "OLED"
 lang: "fr"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-2015-891-20251201-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-891-20260101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la limitation et l’élimination des déchets
 
 (Ordonnance sur les déchets, OLED)
 
-du 4 décembre 2015 (État le 1<sup>er</sup> décembre 2025)
+du 4 décembre 2015 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -646,7 +646,7 @@ Les matériaux bitumineux de démolition dont la teneur en HAP dépasse 250 mg p
 
 ###### Art. 52a[^57] Cendres de bois
 
-Les cendres volantes et les poussières de filtres issues du traitement thermique de bois qui n’est pas réputé bois de chauffage en vertu de l’annexe 5, ch. 31, al. 2, de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)[^58] peuvent être stockées définitivement dans des décharges de type D ou E (annexe 5, ch. 4.1 et 5.1) jusqu’au 31 décembre 2025.
+Les cendres volantes et les poussières de filtres issues du traitement thermique de bois qui n’est pas réputé bois de chauffage en vertu de l’annexe 5, ch. 31, al. 2, de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)[^58] peuvent être stockées définitivement dans des décharges de type D ou E (annexe 5, ch. 4.1 et 5.1) jusqu’au 31 décembre 2033.
 
 ###### Art. 52b[^59] Dioxines et furanes
 
@@ -670,11 +670,11 @@ Les résidus du traitement thermique des déchets doivent contenir aussi peu de 
 
 <sup>2</sup> L’obligation énoncée à l’art. 32, al. 2, let. a, d’exploiter au moins 55 % du potentiel énergétique des déchets urbains et des déchets de composition analogue dans des installations de traitement thermique des déchets s’applique à partir du 1<sup>er</sup> janvier 2026. Pour les installations qui seront mises à l’arrêt d’ici au 31 décembre 2035, l’OFEV peut accorder, sur demande, une dérogation au canton et à l’exploitant.[^61]
 
-<sup>3</sup> L’obligation énoncée à l’art. 32, al. 2, let. g, de récupérer les métaux contenus dans les cendres volantes résultant du traitement des déchets urbains et des déchets de composition analogue s’applique à partir du 1<sup>er</sup> janvier 2026. Jusqu’à cette date, les cendres volantes peuvent être stockées définitivement, sous une forme conglomérée par des liants hydrauliques, dans des décharges ou des compartiments du type C sans récupération des métaux, à condition que les capacités de traitement disponibles pour la récupération soient toutes épuisées.[^62]
+<sup>3</sup> L’obligation énoncée à l’art. 32, al. 2, let. g, de récupérer les métaux contenus dans les cendres volantes résultant du traitement des déchets urbains et des déchets de composition analogue s’applique à partir du 1<sup>er</sup> janvier 2028.[^62] Jusqu’à cette date, les cendres volantes peuvent être stockées définitivement, sous une forme conglomérée par des liants hydrauliques, dans des décharges ou des compartiments du type C sans récupération des métaux, à condition que les capacités de traitement disponibles pour la récupération soient toutes épuisées.[^63]
 
-###### Art. 54a[^63] Modification d’un autre acte
+###### Art. 54a[^64] Modification d’un autre acte
 
-…[^64]
+…[^65]
 
 ## Section 4 Entrée en vigueur
 
@@ -734,11 +734,11 @@ Annexe 1
 | 4105 | Déchets contenant de l’amiante |
 | 4106 | Autres déchets spéciaux minéraux |
 | 4107 | Matériaux réfractaires |
-| 4201 | Matériaux d’excavation pollués qui ne contiennent pas de substances dangereuses[^65] |
+| 4201 | Matériaux d’excavation pollués qui ne contiennent pas de substances dangereuses[^66] |
 | 4202 | Matériaux bitumineux de démolition dont la teneur en HAP se situe entre 250 et 1000 mg/kg |
 | 4203 | Déchets de chantier non triés et pollués ne contenant pas de substances dangereuses |
-| 4301 | Matériaux d’excavation non pollués[^66] |
-| 4302 | Matériaux d’excavation faiblement pollués[^67] |
+| 4301 | Matériaux d’excavation non pollués[^67] |
+| 4302 | Matériaux d’excavation faiblement pollués[^68] |
 | 4303 | Béton de démolition |
 | 4304 | Matériaux de démolition non triés |
 | 4305 | Tessons de tuiles |
@@ -806,9 +806,9 @@ Annexe 2
 - 1.1.1 Il est interdit d’aménager une décharge dans une zone ou un périmètre de protection des eaux souterraines.
 - 1.1.2 Il est interdit d’aménager une décharge dans une zone exposée à des risques d’inondation, de chutes de pierres, de glissements de terrain ou à des risques d’érosion particulièrement importants.
 - 1.1.3
-  Il est interdit d’aménager des décharges et des compartiments des types B, C, D et E au-dessus d’eaux souterraines exploitables et dans les zones attenantes nécessaires à leur protection. Est réservée la possibilité d’aménager une décharge ou un compartiment du type B dans la zone attenante des eaux souterraines exploitables. L’autorité peut, pour l’agrandissement vertical ou horizontal de décharges des types C, D et E en service et aménagées avant le 1<sup>er</sup> juillet 2007, accorder des dérogations au sens de l’annexe 4, ch. 211, al. 1, de l’ordonnance du 28 octobre 1998 sur la protection des eaux (OEaux)[^68] s’il est prouvé que:
+  Il est interdit d’aménager des décharges et des compartiments des types B, C, D et E au-dessus d’eaux souterraines exploitables et dans les zones attenantes nécessaires à leur protection. Est réservée la possibilité d’aménager une décharge ou un compartiment du type B dans la zone attenante des eaux souterraines exploitables. L’autorité peut, pour l’agrandissement vertical ou horizontal de décharges des types C, D et E en service et aménagées avant le 1<sup>er</sup> juillet 2007, accorder des dérogations au sens de l’annexe 4, ch. 211, al. 1, de l’ordonnance du 28 octobre 1998 sur la protection des eaux (OEaux)[^69] s’il est prouvé que:
   - a. malgré une évaluation exhaustive des sites dans la région de planification supracantonale (art. 4, al. 2, OLED), aucun volume supplémentaire de stockage définitif ne peut être créé dans un délai raisonnable en dehors du secteur d’eaux souterraines exploitables et des zones attenantes nécessaires à leur protection;
-  - b. le site ne se trouve pas dans le bassin d’alimentation d’un captage ou d’une installation d’alimentation artificielle des eaux souterraines d’intérêt public visés à l’art. 20 de la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux)[^69] ou dans le périmètre de protection des eaux souterraines au sens de l’art. 21 LEaux, et
+  - b. le site ne se trouve pas dans le bassin d’alimentation d’un captage ou d’une installation d’alimentation artificielle des eaux souterraines d’intérêt public visés à l’art. 20 de la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux)[^70] ou dans le périmètre de protection des eaux souterraines au sens de l’art. 21 LEaux, et
   - c. les exigences de protection des eaux sont respectées, documents nécessaires à l’appui (art. 32, al. 3, OEaux).
 - 1.1.4 Les décharges et les compartiments des types A et B ainsi que les agrandissements de décharges des types C, D et E au sens de la dérogation visée au ch. 1.1.3 qui se situent au-dessus d’eaux souterraines exploitables ou dans les zones attenantes nécessaires à leur protection doivent se trouver au moins 2 m au-dessus du niveau naturel maximal décennal de la nappe souterraine. Dans le cas d’une installation d’alimentation artificielle, le niveau effectif de la nappe est déterminant s’il est situé plus haut que le niveau maximal décennal.
 - 1.1.5 Si une dérogation a été accordée en vertu du ch. 1.1.3, le volume supplémentaire de stockage définitif doit être créé dans un premier temps par un agrandissement vertical du corps de décharge existant. Dans un deuxième temps, l’autorité peut autoriser un agrandissement horizontal s’il est prouvé qu’un agrandissement vertical ne suffit pas à combler le besoin en volume supplémentaire.
@@ -998,7 +998,7 @@ Annexe 4
 | **** ∑6BTEX: benzène, toluène, éthylbenzène, o-xylène, m-xylène, p-xylène |  |
 | ***** ∑16 HAP selon EPA: naphtalène, acénaphthylène, 1,2-dihydroacénaphtylène, fluorène, phénanthrène, anthracène, fluoranthène, pyrène, benzo[a]anthracène, chrysène, benzo[a]pyrène, benzo[b]fluoranthène, benzo[k]fluoranthène, dibenzo[a,h]anthracène, benzo[g,h,i]pérylène, indéno[1,2,3-c,d]pyrène |  |
 
-- 1.2 L’autorité peut, au cas par cas, autoriser des teneurs supérieures en composés organiques, s’il est prouvé que des mesures appropriées sont prises pour respecter les exigences de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)[^70] en matière de limitation des émissions des substances concernées.
+- 1.2 L’autorité peut, au cas par cas, autoriser des teneurs supérieures en composés organiques, s’il est prouvé que des mesures appropriées sont prises pour respecter les exigences de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)[^71] en matière de limitation des émissions des substances concernées.
 - 1.3
   Il est permis d’utiliser comme agents de correction du cru les déchets constitués essentiellement de calcium, d’aluminium, de fer ou de silicium:
   - a. si leur teneur en cadmium est de 10 mg par kg au plus;
@@ -1117,7 +1117,7 @@ Annexe 5
   Dans les décharges et les compartiments de type A, il est permis de stocker définitivement les déchets suivants, à condition qu’ils ne soient pas pollués par d’autres déchets:
   - a. les matériaux d’excavation et de percement qui satisfont aux exigences de l’annexe 3, ch. 1, pour autant que les fractions valorisables aient été retirées au préalable;
   - b. les boues provenant du lavage du gravier issu du traitement des matériaux d’excavation et de percement selon la let. a;
-  - c. les matériaux terreux issus du décapage de la couche supérieure et de la couche sous-jacente du sol lorsqu’ils ne dépassent pas les valeurs indicatives selon les annexes 1 et 2 de l’OSol[^71];
+  - c. les matériaux terreux issus du décapage de la couche supérieure et de la couche sous-jacente du sol lorsqu’ils ne dépassent pas les valeurs indicatives selon les annexes 1 et 2 de l’OSol[^72];
   - d. le gravier retenu par les bassins de rétention de matériaux charriés.
 
 ## 2 Déchets admis dans les décharges de type B
@@ -1270,7 +1270,7 @@ Test 2
   - c. les résidus vitrifiés au sens du ch. 2.2;
   - d. les mâchefers dont la teneur en COT ne dépasse pas 20 000 mg par kg et provenant d’installations servant au traitement thermique de déchets spéciaux;
   - e. les cendres volantes traitées par lavage acide;
-  - f. les cendres de grille et de foyer ainsi que les cendres volantes et les poussières de filtres issues de l’utilisation thermique de bois de chauffage au sens de l’annexe 5, ch. 31, al. 1, de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)[^72];
+  - f. les cendres de grille et de foyer ainsi que les cendres volantes et les poussières de filtres issues de l’utilisation thermique de bois de chauffage au sens de l’annexe 5, ch. 31, al. 1, de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)[^73];
   - g. les cendres de grille et de foyer issues du traitement thermique de bois qui n’est pas réputé bois de chauffage au sens de l’annexe 5, ch. 31, al. 2, OPair et dont la teneur en COT ne dépasse pas 20 000 mg par kg;
   - h. les matériaux minéraux non combustibles provenant des buttes pare-balles.
 - 4.2 Les résidus du traitement thermique des déchets doivent contenir aussi peu de dioxines (PCDD) et de furanes (PCDF) que l’état de la technique le permet, mais au maximum 1 µg TEQ par kg. La teneur est calculée à partir de facteurs d’équivalence toxique (FET), conformément à l’état de la technique.
@@ -1364,7 +1364,7 @@ Annexe 6
 
 Les actes mentionnés ci-après sont modifiés comme suit.
 
-…[^73]
+…[^74]
 
 Annexe 7
 
@@ -1469,20 +1469,21 @@ Les déchets de bois peuvent faire l’objet d’une valorisation thermique dans
 [^54]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 745).
 [^55]: Nouvelle teneur selon le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 161).
 [^56]: Introduit par le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 161).
-[^57]: Introduit par le ch. I de l’O du 21 sept. 2018 (RO 2018 3515). Nouvelle teneur selon le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 161).
+[^57]: Introduit par le ch. I de l’O du 21 sept. 2018 (RO 2018 3515). Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 799).
 [^58]: RS 814.318.142.1
 [^59]: Introduit par le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 161).
 [^60]: RS 814.680
 [^61]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 453).
-[^62]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6283).
-[^63]: Introduit par le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 745).
-[^64]: La mod. peut être consultée au RO 2025 745.
-[^65]: Matériaux d’excavation et de percement qui ne satisfont pas aux exigences de l’annexe 3, ch. 2
-[^66]: Matériaux d’excavation et de percement qui satisfont aux exigences de l’annexe 3, ch. 1
-[^67]: Matériaux d’excavation et de percement qui satisfont aux exigences de l’annexe 3, ch. 2
-[^68]: RS 814.201
-[^69]: RS 814.20
-[^70]: RS 814.318.142.1
-[^71]: RS 814.12
-[^72]: RS 814.318.142.1
-[^73]: Les mod. peuvent être consultées au RO 2015 5699.
+[^62]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 799).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6283).
+[^64]: Introduit par le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 745).
+[^65]: La mod. peut être consultée au RO 2025 745.
+[^66]: Matériaux d’excavation et de percement qui ne satisfont pas aux exigences de l’annexe 3, ch. 2
+[^67]: Matériaux d’excavation et de percement qui satisfont aux exigences de l’annexe 3, ch. 1
+[^68]: Matériaux d’excavation et de percement qui satisfont aux exigences de l’annexe 3, ch. 2
+[^69]: RS 814.201
+[^70]: RS 814.20
+[^71]: RS 814.318.142.1
+[^72]: RS 814.12
+[^73]: RS 814.318.142.1
+[^74]: Les mod. peuvent être consultées au RO 2015 5699.

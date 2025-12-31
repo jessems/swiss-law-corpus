@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordinanza del 4 dicembre 2015 sulla prevenzione e lo smaltimento dei rifiuti (Ordinanza sui rifiuti, OPSR)"
 short: "OPSR"
 lang: "it"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2015-891-20251201-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2015-891-20260101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla prevenzione e lo smaltimento dei rifiuti
 
 (Ordinanza sui rifiuti, OPSR)
 
-del 4 dicembre 2015 (Stato 1° dicembre 2025)
+del 4 dicembre 2015 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -646,7 +646,7 @@ L’asfalto di demolizione con un tenore di PAH superiore a 250 mg al kg può es
 
 ###### Art. 52a[^59] Cenere di legno
 
-Ceneri e polveri dei filtri derivanti dal trattamento termico di legna che secondo l’allegato 5 numero 31 capoverso 2 dell’ordinanza del 16 dicembre 1985[^60] contro l’inquinamento atmosferico (OIAt) non è considerata legna da ardere possono essere depositate presso discariche di tipo D ed E (all. 5 n. 4.1 e 5.1) fino al 31 dicembre 2025.
+Ceneri e polveri dei filtri derivanti dal trattamento termico di legna che secondo l’allegato 5 numero 31 capoverso 2 dell’ordinanza del 16 dicembre 1985[^60] contro l’inquinamento atmosferico (OIAt) non è considerata legna da ardere possono essere depositate presso discariche di tipo D ed E (all. 5 n. 4.1 e 5.1) fino al 31 dicembre 2033.
 
 ###### Art. 52b[^61] Diossine e furani
 
@@ -670,11 +670,11 @@ Il tenore di diossine (PCDD) e furani (PCDF) nei residui prodotti dal trattament
 
 <sup>2</sup> L’obbligo di cui all’articolo 32 capoverso 2 lettera a di impiegare almeno il 55 per cento del contenuto energetico di rifiuti urbani e di rifiuti di composizione analoga in impianti per il trattamento termico vige dal 1° gennaio 2026. Su richiesta, l’UFAM può concedere deroghe al Cantone e ai gestori per gli impianti che saranno disattivati entro il 31 dicembre 2035.[^63]
 
-<sup>3</sup> L’obbligo di cui all’articolo 32 capoverso 2 lettera g di recuperare i metalli dalle ceneri dei filtri di impianti in cui vengono inceneriti rifiuti urbani o altri rifiuti di composizione analoga vige dal 1° gennaio 2026. Fino a tal momento le ceneri dei filtri possono essere depositate, senza recupero dei metalli, in discariche o compartimenti di tipo C se legate con leganti idraulici, a condizione che siano state utilizzate tutte le capacità di trattamento disponibili per il recupero.[^64]
+<sup>3</sup> L’obbligo di cui all’articolo 32 capoverso 2 lettera g di recuperare i metalli dalle ceneri dei filtri di impianti in cui vengono inceneriti rifiuti urbani o altri rifiuti di composizione analoga vige dal 1° gennaio 2028.[^64] Fino a tal momento le ceneri dei filtri possono essere depositate, senza recupero dei metalli, in discariche o compartimenti di tipo C se legate con leganti idraulici, a condizione che siano state utilizzate tutte le capacità di trattamento disponibili per il recupero.[^65]
 
-###### Art. 54a[^65] Modifica di un altro atto normativo
+###### Art. 54a[^66] Modifica di un altro atto normativo
 
-...[^66]
+...[^67]
 
 ## Sezione 4: Entrata in vigore
 
@@ -734,11 +734,11 @@ Allegato 1
 | 4105 | Rifiuti contenenti amianto |
 | 4106 | Altri rifiuti minerali speciali |
 | 4107 | Materiali refrattari |
-| 4201 | Materiale di scavo inquinato non contenente sostanze pericolose[^67] |
+| 4201 | Materiale di scavo inquinato non contenente sostanze pericolose[^68] |
 | 4202 | Asfalto di demolizione con un tenore di PAH al kg compreso tra 250 e 1000 mg |
 | 4203 | Rifiuti edili misti e inquinati non contenenti sostanze pericolose |
-| 4301 | Materiale di scavo non inquinato[^68] |
-| 4302 | Materiale di scavo lievemente inquinato[^69] |
+| 4301 | Materiale di scavo non inquinato[^69] |
+| 4302 | Materiale di scavo lievemente inquinato[^70] |
 | 4303 | Calcestruzzo di demolizione |
 | 4304 | Materiale di demolizione non separato |
 | 4305 | Scarti di mattoni |
@@ -806,9 +806,9 @@ Allegato 2
 - 1.1.1 Le discariche non possono essere sistemate né nelle zone di protezione delle acque sotterranee né nelle aree di protezione delle acque sotterranee.
 - 1.1.2 Le discariche non possono trovarsi in una regione esposta a rischi di inondazione, di caduta di pietre, di smottamenti o d’erosione particolarmente gravi.
 - 1.1.3
-  Le discariche e i compartimenti di tipo B, C, D ed E non possono trovarsi sopra acque sotterranee utilizzabili né nelle zone limitrofe finalizzate alla loro protezione. È fatta salva la realizzazione di una discarica o di un compartimento di tipo B nella zona limitrofa di acque sotterranee utilizzabili. Per l’ampliamento verticale od orizzontale delle discariche di tipo C, D ed E in esercizio e costruite prima del 1° luglio 2007, l’autorità può concedere deroghe secondo l’allegato 4 numero 211 capoverso 1 dell’ordinanza del 28 ottobre 1998[^70] sulla protezione delle acque (OPAc), se è fornita la prova che:
+  Le discariche e i compartimenti di tipo B, C, D ed E non possono trovarsi sopra acque sotterranee utilizzabili né nelle zone limitrofe finalizzate alla loro protezione. È fatta salva la realizzazione di una discarica o di un compartimento di tipo B nella zona limitrofa di acque sotterranee utilizzabili. Per l’ampliamento verticale od orizzontale delle discariche di tipo C, D ed E in esercizio e costruite prima del 1° luglio 2007, l’autorità può concedere deroghe secondo l’allegato 4 numero 211 capoverso 1 dell’ordinanza del 28 ottobre 1998[^71] sulla protezione delle acque (OPAc), se è fornita la prova che:
   - a. nonostante una valutazione integrale delle ubicazioni nella regione di pianificazione che si estende al di là dei confini territoriali dei Cantoni (art. 4 cpv. 2 OPSR), non è possibile, entro un congruo termine, adibire a discarica ulteriore volume al di fuori dell’area delle acque sotterranee utilizzabili e delle zone limitrofe finalizzate alla loro protezione;
-  - b. l’ubicazione non si trova nel bacino imbrifero di una captazione di interesse pubblico d’acqua sotterranea o di un impianto d’interesse pubblico e d’alimentazione delle falde secondo l’articolo 20 della legge del 24 gennaio 1991[^71] sulla protezione delle acque (LPAc) oppure in un’area di protezione delle acque sotterranee secondo l’articolo 21 LPAc; e
+  - b. l’ubicazione non si trova nel bacino imbrifero di una captazione di interesse pubblico d’acqua sotterranea o di un impianto d’interesse pubblico e d’alimentazione delle falde secondo l’articolo 20 della legge del 24 gennaio 1991[^72] sulla protezione delle acque (LPAc) oppure in un’area di protezione delle acque sotterranee secondo l’articolo 21 LPAc; e
   - c. i requisiti relativi alla protezione delle acque sono soddisfatti e possono essere comprovati con la necessaria documentazione (art. 32 cpv. 3 OPAc).
 - 1.1.4 Le discariche e i compartimenti di tipo A e B nonché un ampliamento di discariche esistenti di tipo C, D ed E secondo la deroga di cui al numero 1.1.3 che si trovano al di sopra di acque sotterranee utilizzabili o nelle zone limitrofe finalizzate alla loro protezione devono trovarsi ad almeno 2 m sopra il livello naturale massimo delle acque sotterranee calcolato su un periodo di dieci anni. Se nel caso di un impianto di ravvenamento il livello delle acque sotterranee è più alto, è determinante quest’ultimo livello.
 - 1.1.5 In caso di deroghe secondo il numero 1.1.3, l’ulteriore volume da adibire a discarica deve essere realizzato in primo luogo tramite un ampliamento verticale del corpo della discarica esistente. L’autorità può in secondo luogo autorizzare un ampliamento orizzontale se è fornita la prova che un innalzamento non è in grado di soddisfare l’ulteriore fabbisogno in termini di volume da adibire a discarica.
@@ -999,7 +999,7 @@ Allegato 4
 | **** ∑6BTEX: benzene, toluolo, etilbenzene, *o*-xilolo, *m*-xilolo, *p*-xilolo |  |
 | ***** ∑16 PAH EPA: naftalina, acenaftilene, 1,2-diidroacenaftene, fluorene, fenantrene, antracene, fluorantene, pirene, benzo[*a*]antracene, crisene, benzo[*a*]pirene, benzo[*b*]fluorantene, benzo[*k*]fluorantene, dibenz[*a*,*h*]antracene, ben-zo[*g*,*h*,*i*]perilene, indeno[1,2,3-*c*,*d*]pirene |  |
 
-- 1.2 Nei singoli casi, l’autorità può autorizzare tenori più elevati di sostanze organiche se è provato che, adottando misure idonee, sono rispettati i requisiti concernenti la limitazione delle emissioni della sostanza interessata stabiliti nell’ordinanza del 16 dicembre 1985[^72] contro l’inquinamento atmosferico (OIAt).
+- 1.2 Nei singoli casi, l’autorità può autorizzare tenori più elevati di sostanze organiche se è provato che, adottando misure idonee, sono rispettati i requisiti concernenti la limitazione delle emissioni della sostanza interessata stabiliti nell’ordinanza del 16 dicembre 1985[^73] contro l’inquinamento atmosferico (OIAt).
 - 1.3
   I rifiuti composti prevalentemente da calcio, alluminio, ferro o silicio possono essere utilizzati come sostanza di correzione della farina cruda se:
   - a. contengono al massimo 10 mg di cadmio per kg;
@@ -1118,7 +1118,7 @@ Allegato 5
   Nelle discariche e nei compartimenti di tipo A è ammesso depositare i rifiuti seguenti, a condizione che non siano inquinati da altri rifiuti:
   - a. il materiale di scavo e di sgombero che soddisfa i requisiti di cui all’allegato 3 numero 1, se sono state precedentemente rimosse le frazioni riciclabili;
   - b. i fanghi di lavaggio della ghiaia provenienti dal trattamento di materiale di scavo e di sgombero secondo la lettera a;
-  - c. il materiale asportato dallo strato superiore e da quello inferiore del suolo, se non supera i valori indicativi di cui agli allegati 1 e 2 O suolo[^73];
+  - c. il materiale asportato dallo strato superiore e da quello inferiore del suolo, se non supera i valori indicativi di cui agli allegati 1 e 2 O suolo[^74];
   - d. i materiali detritici provenienti da bacini di ritenuta.
 
 ## 2 Rifiuti depositabili in discariche e compartimenti di tipo B
@@ -1271,7 +1271,7 @@ Test 2
   - c. i residui vetrificati secondo il numero 2.2;
   - d. le scorie con un tenore massimo di 20 000 mg COT al kg provenienti da impianti nei quali sono sottoposti a trattamento termico i rifiuti speciali;
   - e. le ceneri dei filtri lavate con acidi;
-  - f. le ceneri di griglia e le ceneri residue come pure le ceneri e le polveri dei filtri derivanti dal trattamento termico di legna da ardere secondo l’allegato 5 cifra 31 capoverso 1 dell’ordinanza del 16 dicembre 1985[^74] contro l’inquinamento atmosferico (OIAt);
+  - f. le ceneri di griglia e le ceneri residue come pure le ceneri e le polveri dei filtri derivanti dal trattamento termico di legna da ardere secondo l’allegato 5 cifra 31 capoverso 1 dell’ordinanza del 16 dicembre 1985[^75] contro l’inquinamento atmosferico (OIAt);
   - g. le ceneri di griglia e le ceneri residue derivanti dal trattamento termico di legna che secondo l’allegato 5 cifra 31 capoverso 2 OIAt non è considerata legna da ardere, con un tenore massimo di 20 000 mg COT al kg;
   - h. il materiale minerale non combustibile proveniente da parapalle.
 - 4.2 Il tenore di diossine (PCDD) e furani (PCDF) nei residui prodotti dal trattamento *termico* dei rifiuti deve essere il minimo possibile secondo lo stato della tecnica e in ogni caso non può superare 1 μg di equivalenti di tossicità (TEQ) al kg. Il tenore è calcolato, secondo metodi conformi allo stato della tecnica, sulla base di fattori di tossicità equivalente (FTE).
@@ -1365,7 +1365,7 @@ Allegato 6
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^75]
+...[^76]
 
 Allegato 7
 
@@ -1472,20 +1472,21 @@ I rifiuti di legno possono essere valorizzati termicamente negli impianti a comb
 [^56]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 745).
 [^57]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
 [^58]: Introdotto dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
-[^59]: Introdotto dalla cifra I dell’O del 21 set. 2018 (RU 2018 3515). Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^59]: Introdotto dalla cifra I dell’O del 21 set. 2018 (RU 2018 3515). Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 799).
 [^60]: RS 814.318.142.1
 [^61]: Introdotto dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
 [^62]: RS 814.680
 [^63]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 453).
-[^64]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 2020, in vigore dal 1° gen. 2021 (RU 2020 6283).
-[^65]: Introdotto dalla cifra I dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 745).
-[^66]: La mod. può essere consultata alla RU 2025 745.
-[^67]: Materiale di scavo e di sgombero che non soddisfa i requisiti di cui all’all. 3 n. 2.
-[^68]: Materiale di scavo e di sgombero che soddisfa i requisiti di cui all’all. 3 n. 1.
-[^69]: Materiale di scavo e di sgombero che soddisfa i requisiti di cui all’all. 3 n. 2.
-[^70]: RS 814.201
-[^71]: RS 814.20
-[^72]: RS 814.318.142.1
-[^73]: RS 814.12
-[^74]: RS 814.318.142.1
-[^75]: Le mod. possono essere consultate alla RU 2015 5699.
+[^64]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 799).
+[^65]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 2020, in vigore dal 1° gen. 2021 (RU 2020 6283).
+[^66]: Introdotto dalla cifra I dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 745).
+[^67]: La mod. può essere consultata alla RU 2025 745.
+[^68]: Materiale di scavo e di sgombero che non soddisfa i requisiti di cui all’all. 3 n. 2.
+[^69]: Materiale di scavo e di sgombero che soddisfa i requisiti di cui all’all. 3 n. 1.
+[^70]: Materiale di scavo e di sgombero che soddisfa i requisiti di cui all’all. 3 n. 2.
+[^71]: RS 814.201
+[^72]: RS 814.20
+[^73]: RS 814.318.142.1
+[^74]: RS 814.12
+[^75]: RS 814.318.142.1
+[^76]: Le mod. possono essere consultate alla RU 2015 5699.

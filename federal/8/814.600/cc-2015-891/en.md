@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordinance of 4 December 2015 on the Avoidance and the Disposal of Waste (Waste Ordinance, ADWO)"
 short: "ADWO"
 lang: "en"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20251201/en/xml/fedlex-data-admin-ch-eli-cc-2015-891-20251201-en-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20260101/en/xml/fedlex-data-admin-ch-eli-cc-2015-891-20260101-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Ordinance <br>on the Avoidance and the Disposal of Waste
 
 (Waste Ordinance, ADWO)
 
-of 4 December 2015 (Last amended on 1 December 2025)
+of 4 December 2015 (Last amended on 1 January 2026)
 
 The Swiss Federal Council,
 
-on the basis of Articles 29, 30*a* letter c, 30*b*paragraph 1, 30*c*paragraph 3, 30*d*paragraphs 4 and 7, 30*h* paragraph 1, 39 paragraph 1, 45 and 46 paragraph 2 of the Environmental Protection Act of 7 October 1983[^1] (EPA), <br>and Articles 9 paragraph 2 letter c, 16 letter c and 47 paragraph 1 <br>of the Waters Protection Act from 24 January 1991[^2],[^3]
+based on Articles 29, 30*a* letter c, 30*b* paragraph 1, 30*c* paragraph 3, 30*d* paragraphs 4 and 7, 30*h* paragraph 1, 39 paragraph 1, 45 and 46 paragraph 2 of the Environmental Protection Act of 7 October 1983[^1] (EPA), and Articles 9 paragraph 2 letter c, 16 letter c and 47 paragraph 1 of the Waters Protection Act of 24 January 1991[^2],[^3]
 
 ordains:
 
@@ -224,11 +224,11 @@ Biogenic waste must be recovered solely by recycling or by fermentation, provide
 
 The cantonal authority shall submit an annual report to the FOEN on:
 
-- a. the quantities of sewage sludge dry matter and animal and bone meal that were used for phosphorus recovery;
+- a. the quantities of sewage sludge dry matter and animal and bone meal that were recycled for phosphorus recovery;
 - b. the quantity of phosphorus recovered; and
 - c. the quantities of sewage sludge dry matter and animal and bone meal that were recycled for material and energy recovery or energy recovery alone.
 
-<sup>2</sup> Every 8–10 years, the FOEN, in consultation with the cantons and industries, shall review the adequacy of the quantity of phosphorus to be recovered in accordance with Article 15*a* paragraphs 2 and 3; it shall propose appropriate measures to DETEC.
+<sup>2</sup> Every 8–10 years, the FOEN, in consultation with the cantons and industry, shall review the adequacy of the quantity of phosphorus to be recovered in accordance with Article 15*a* paragraphs 2 and 3; it shall propose appropriate measures to DETEC.
 
 ###### Art. 16 Information on the disposal of construction waste
 
@@ -625,7 +625,7 @@ The amendment of other legislation is regulated in Annex 6.
 
 ## Section 3 Transitional Provisions
 
-###### Art. 49 und 50[^56]
+###### Art. 49 and 50[^56]
 
 ###### Art. 51[^57] Phosphorus-rich waste
 
@@ -648,7 +648,7 @@ Excavated asphalt containing more than 250 mg PAH per kg may be recovered in the
 
 ###### Art. 52a[^60] Wood ash
 
-Filter ash and dust from the incineration of wood that is not wood fuel as defined in Annex 5 number 31 paragraph 2 of the Air Pollution Control Ordinance of 16 December 1985[^61] (OAPC) may be deposited until 31 December 2025in landfills of types D and E (Annex 5 Nos 4.1 and 5.1).
+Filter ash and dust from the incineration of wood that is not wood fuel as defined in Annex 5 number 31 paragraph 2 of the Air Pollution Control Ordinance of 16 December 1985[^61] (OAPC) may be deposited until 31 December 2033in landfills of types D and E (Annex 5 Nos 4.1 and 5.1).
 
 ###### Art. 52b[^62] Dioxins and furans
 
@@ -672,11 +672,11 @@ Residues from the incineration of waste shall have as low a content of dioxins (
 
 <sup>2</sup> The duty under Article 32 paragraph 2 letter a to use at least 55 per cent of the energy content of municipal waste and waste of similar composition in facilities for the incineration of waste applies from 1 January 2026. For facilities that will be decommissioned by 31 December 2035, the FOEN may grant exemptions to the canton and the operator on request.[^64]
 
-<sup>3</sup> The duty under Article 32 paragraph 2 letter g to recover metals from filter ash produced in the treatment of municipal waste and waste of similar composition applies from 1 January 2026. Until that date, filter ash may be deposited in hydraulically bound form without the recovery of metals in Type C landfills or compartments provided there are no available treatment capacities for recovery.[^65]
+<sup>3</sup> The duty under Article 32 paragraph 2 letter g to recover metals from filter ash produced in the treatment of municipal waste and waste of similar composition applies from 1 January 2028.[^65] Until that date, filter ash may be deposited in hydraulically bound form without the recovery of metals in Type C landfills or compartments provided there are no available treatment capacities for recovery.[^66]
 
-###### Art. 54a[^66] Amendment of another enactment
+###### Art. 54a[^67] Amendment of another enactment
 
-…[^67]
+…[^68]
 
 ## Section 4 Commencement
 
@@ -736,11 +736,11 @@ Annex 1
 | 4105 | Waste containing asbestos |
 | 4106 | Other special mineral waste |
 | 4107 | Refractory materials |
-| 4201 | Contaminated excavation waste not containing hazardous substances[^68] |
+| 4201 | Contaminated excavation waste not containing hazardous substances[^69] |
 | 4202 | Excavated asphalt containing from 250 to 1000 mg PAH per kg |
 | 4203 | Mixed and contaminated construction waste not containing hazardous substances |
-| 4301 | Uncontaminated excavation waste[^69] |
-| 4302 | Lightly contaminated excavation waste[^70] |
+| 4301 | Uncontaminated excavation waste[^70] |
+| 4302 | Lightly contaminated excavation waste[^71] |
 | 4303 | Concrete rubble |
 | 4304 | Mixed rubble |
 | 4305 | Brick rubble |
@@ -808,9 +808,9 @@ Annex 2
 - 1.1.1 Landfills may not be constructed in groundwater protection zones and groundwater protection areas.
 - 1.1.2 Landfills may not be located in an area at high risk of flooding, rockfalls, landslides or erosion.
 - 1.1.3
-  Landfills and compartments of Types B, C, D and E may not be located above exploitable underground waters or in adjoining zones required for the protection of such waters. The foregoing does not apply to the construction of a Type B landfill or compartment in the zone adjoining exploitable underground waters. The authority may grant exemptions in accordance with Annex 4 Number 211 paragraph 1 of the Waters Protection Ordinance of 28 October 1998[^71] (WPO) for the vertical or horizontal expansion of existing landfills of Types C, D and E that were constructed before 1 July 2007 if proof is provided that:
+  Landfills and compartments of Types B, C, D and E may not be located above exploitable underground waters or in adjoining zones required for the protection of such waters. The foregoing does not apply to the construction of a Type B landfill or compartment in the zone adjoining exploitable underground waters. The authority may grant exemptions in accordance with Annex 4 Number 211 paragraph 1 of the Waters Protection Ordinance of 28 October 1998[^72] (WPO) for the vertical or horizontal expansion of existing landfills of Types C, D and E that were constructed before 1 July 2007 if proof is provided that:
   - a. despite a comprehensive site evaluation in the intercantonal planning region (Art. 4 para. 2 ADWO), no additional landfill volume can be created outside the exploitable underground waters zone or in adjoining zones required for the protection of such waters within a reasonable period of time;
-  - b. the site is not located within the catchment area of a groundwater well or recharge installation serving the public interest in accordance with Article 20 of the Waters Protection Act of 24 January 1991[^72] (WPA) or a groundwater protection area in accordance with Article 21 WPA; and
+  - b. the site is not located within the catchment area of a groundwater well or recharge installation serving the public interest in accordance with Article 20 of the Waters Protection Act of 24 January 1991[^73] (WPA) or a groundwater protection area in accordance with Article 21 WPA; and
   - c. the requirements for the protection of waters have been met and can be confirmed by providing the necessary documentation (Art. 32 para. 3 WPO).
 - 1.1.4 Landfills and compartments of Types A and B and an expansion of existing landfills of Types C, D and E in accordance with the exemption described in Number 1.1.3 that are located above exploitable underground waters or in adjoining zones required for the protection of such waters must lie at least 2 m above the highest maximum natural ten-year groundwater level. In the case of a recharge installation, the actual level of the water table applies if it is higher than the maximum ten-year high.
 - 1.1.5 In the case of exemptions under Number 1.1.3, the additional landfill volume must in the first instance be created by the vertical expansion of the existing landfill body. In the second instance, the authority may approve a horizontal expansion if proof is provided that the additional need for landfill volume cannot be met by vertical enlargement.
@@ -1000,7 +1000,7 @@ Annex 4
 | **** ∑6BTEX: benzene, toluene, ethyl benzene, *o*-xylene, *m*-xylene, *p*-xylene |  |
 | ***** ∑16 EPA-PAH: naphthalene, acenaphthylene, 1,2-dihydroacenaphthylene, fluorene, phenanthrene, anthracene, fluoranthene, pyrene, benz[*a*]anthracene, chrysene, benzo[*a*]pyrene, benzo[*b*]fluoranthene, benzo[*k]*fluoranthene, dibenz[*a,h*]anthracene, benzo[*g,h,i*]perylene, and indeno[1,2,3-*c,d*]pyrene |  |
 
-- 1.2 The authority may permit higher levels of organic substances in specific cases if proof is provided that appropriate measures are being taken to satisfy the requirements of the Air Pollution Control Ordinance of 16 December 1985[^73] (APCO) relating to limiting emissions of the substances concerned.
+- 1.2 The authority may permit higher levels of organic substances in specific cases if proof is provided that appropriate measures are being taken to satisfy the requirements of the Air Pollution Control Ordinance of 16 December 1985[^74] (APCO) relating to limiting emissions of the substances concerned.
 - 1.3
   Waste that consists primarily of calcium, aluminium, iron or silicon may be used as raw meal corrective substances if it:
   - a. contains no more than 10 mg cadmium per kg;
@@ -1119,7 +1119,7 @@ Annex 5
   The following waste may be deposited in Type A landfills and compartments, provided it is not contaminated with other waste:
   - a. excavated material that satisfies the requirements of Annex 3 number 1, provided recoverable material is removed beforehand;
   - b. gravel-wash sludge from the treatment of excavated material in accordance with letter a;
-  - c. removed topsoil and subsoil if they meet the benchmark values in Annexes 1 and 2 SoilPO[^74];
+  - c. removed topsoil and subsoil if they meet the benchmark values in Annexes 1 and 2 SoilPO[^75];
   - d. bedload from sediment retention basins.
 
 ## 2 Type B acceptable waste
@@ -1273,7 +1273,7 @@ Test 2
   - c. vitrified residues in accordance with number 2.2;
   - d. slag containing no more than 20 000 mg TOC per kg from facilities in which special waste is incinerated;
   - e. filter ash that has undergone acid scrubbing;
-  - f. bed and grate ash as well as filter ash and dust from the thermal use of wood fuel in accordance with Annex 5 number 31 paragraph 1 of the Air Pollution Control Ordinance of 16 December 1985[^75] (OAPC);
+  - f. bed and grate ash as well as filter ash and dust from the thermal use of wood fuel in accordance with Annex 5 number 31 paragraph 1 of the Air Pollution Control Ordinance of 16 December 1985[^76] (OAPC);
   - g. bed and grate ash from the incineration of wood that is not wood fuel as defined in Annex 5 number 31 paragraph 2 OAPC containing no more than 20 000 mg TOC per kg;
   - h. non-combustible mineral shot butt material.
 - 4.2 Residues from the incineration of waste shall have as low a content of dioxins (PCDD) and furans (PCDF) as the state of the art permits, and no more than 1 μg toxic equivalents (TEQ) per kg. The calculation of the content is carried out on the basis of the toxic equivalence factors (TEF) according to the state of the art.
@@ -1367,7 +1367,7 @@ Annex 6
 
 The following enactments are amended as follows:
 
-...[^76]<br>
+...[^77]
 
 Annex 7
 
@@ -1472,23 +1472,24 @@ Wood waste may be thermally recycled in waste wood furnaces provided the followi
 [^54]: SR 510.620
 [^55]: [AS 1991 169, 628; 1993 3022 No IV 4; 1996 905; 1998 2261 Art. 26; 2000 703 No II 15; 2004 3079 Art. 43 para. 2 No 2; 2005 2695 No II 11, 4199 Annex 3 No II 6; 2007 2929, 4477 No IV 32; 2008 2809 Annex 2 No 10, 4771 Annex No II 1; 2009 6259 No II III; 2011 2699 Annex 8 No II 1]
 [^56]: Repealed by No I of the O of 29 Oct. 2025, with effect from 1 Dec. 2025 (AS 2025 745).
-[^57]: Amended by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 745).
+[^57]: Amended by No I of the O of 29 October 2025, in force since 1 Dec. 2025 (AS 2025 745).
 [^58]: Amended by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
 [^59]: Inserted by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
-[^60]: Inserted by No I of the O of 21 Sept. 2018 (AS 2018 3515). Amended by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
+[^60]: Inserted by No I of the O of 21 Sept. 2018 (AS 2018 3515). Amended by No I of the O of 26 Nov. 2025, in force since 1 Jan. 2026 (AS 2025 799).
 [^61]: SR 814.318.142.1
 [^62]: Inserted by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
 [^63]: SR 814.680
 [^64]: Amended by No I of the O of 25 June 2025, in force since 1 Aug. 2025 (AS 2025 453).
-[^65]: Amended by No I of the O of 11 Dec. 2020, in force since 1 Jan. 2021 (AS 2020 6283).
-[^66]: Inserted by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 745).
-[^67]: The amendment may be consulted under AS 2025 745.
-[^68]: Excavation material that does not meet the requirements of Annex 3 number 2.
-[^69]: Excavation material that meets the requirements of Annex 3 number 1.
-[^70]: Excavation material that meets the requirements of Annex 3 number 2.
-[^71]: SR 814.201
-[^72]: SR 814.20
-[^73]: SR 814.318.142.1
-[^74]: SR 814.12
-[^75]: SR 814.318.142.1
-[^76]: The amendments may be consulted under AS 2015 5699.
+[^65]: Amended by No I of the O of 26 Nov. 2025, in force since 1 Jan. 2026 (AS 2025 799).
+[^66]: Amended by No I of the O of 11 Dec. 2020, in force since 1 Jan. 2021 (AS 2020 6283).
+[^67]: Inserted by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 745).
+[^68]: The amendment may be consulted under AS 2025 745.
+[^69]: Excavation material that does not meet the requirements of Annex 3 number 2.
+[^70]: Excavated material that meets the requirements of Annex 3 number 1.
+[^71]: Excavated material that meets the requirements of Annex 3 number 2.
+[^72]: SR 814.201
+[^73]: SR 814.20
+[^74]: SR 814.318.142.1
+[^75]: SR 814.12
+[^76]: SR 814.318.142.1
+[^77]: The amendments may be consulted under AS 2015 5699.

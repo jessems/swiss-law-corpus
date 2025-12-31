@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA)"
 short: "VVEA"
 lang: "de"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2015-891-20251201-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2015-891-20260101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung über die Vermeidung und die Entsorgung von Abfällen
 
 (Abfallverordnung, VVEA)
 
-vom 4. Dezember 2015 (Stand am 1. Dezember 2025)
+vom 4. Dezember 2015 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -646,7 +646,7 @@ Ausbauasphalt mit einem Gehalt von mehr als 250 mg PAK pro kg darf im Rahmen von
 
 ###### Art. 52a[^60] Holzasche
 
-Filteraschen und -stäube aus der thermischen Behandlung von Holz, welches gemäss Anhang 5 Ziffer 31 Absatz 2 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^61] (LRV) nicht als Holzbrennstoff gilt, dürfen bis 31. Dezember 2025auf Deponien der Typen D und E (Anhang 5 Ziffer 4.1 und 5.1) abgelagert werden.
+Filteraschen und -stäube aus der thermischen Behandlung von Holz, welches gemäss Anhang 5 Ziffer 31 Absatz 2 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^61] (LRV) nicht als Holzbrennstoff gilt, dürfen bis 31. Dezember 2033 auf Deponien der Typen D und E (Anhang 5 Ziffer 4.1 und 5.1) abgelagert werden.
 
 ###### Art. 52b[^62] Dioxine und Furane
 
@@ -670,11 +670,11 @@ Rückstände aus der thermischen Behandlung von Abfällen sollen so wenig an Dio
 
 <sup>2</sup> Die Pflicht nach Artikel 32 Absatz 2 Buchstabe a zur Nutzung von mindestens 55 Prozent des Energiegehalts von Siedlungsabfällen und Abfällen vergleichbarer Zusammensetzung in Anlagen zur thermischen Behandlung von Abfällen gilt ab dem 1. Januar 2026. Für Anlagen, die bis zum 31. Dezember 2035 stillgelegt werden, kann das BAFU dem Kanton und dem Betreiber oder der Betreiberin auf Gesuch Ausnahmen gewähren.[^64]
 
-<sup>3</sup> Die Pflicht nach Artikel 32 Absatz 2 Buchstabe g zur Rückgewinnung von Metallen aus Filterasche, die bei der Behandlung von Siedlungsabfällen und Abfällen vergleichbarer Zusammensetzung anfällt, gilt ab dem 1. Januar 2026. Filterasche darf bis zu diesem Zeitpunkt ohne Rückgewinnung von Metallen in hydraulisch gebundener Form auf Deponien oder Kompartimenten des Typs C abgelagert werden, sofern die vorhandenen Behandlungskapazitäten für die Rückgewinnung ausgelastet sind.[^65]
+<sup>3</sup> Die Pflicht nach Artikel 32 Absatz 2 Buchstabe g zur Rückgewinnung von Metallen aus Filterasche, die bei der Behandlung von Siedlungsabfällen und Abfällen vergleichbarer Zusammensetzung anfällt, gilt ab dem 1. Januar 2028.[^65] Filterasche darf bis zu diesem Zeitpunkt ohne Rückgewinnung von Metallen in hydraulisch gebundener Form auf Deponien oder Kompartimenten des Typs C abgelagert werden, sofern die vorhandenen Behandlungskapazitäten für die Rückgewinnung ausgelastet sind.[^66]
 
-###### Art. 54a[^66] Änderung eines anderen Erlasses
+###### Art. 54a[^67] Änderung eines anderen Erlasses
 
-…[^67]
+…[^68]
 
 ## 4. Abschnitt: Inkrafttreten
 
@@ -734,11 +734,11 @@ Anhang 1
 | 4105 | Asbesthaltige Abfälle |
 | 4106 | Andere mineralische Sonderabfälle |
 | 4107 | Feuerfeste Materialien |
-| 4201 | Verschmutztes Aushubmaterial, das keine gefährlichen Stoffe enthält[^68] |
+| 4201 | Verschmutztes Aushubmaterial, das keine gefährlichen Stoffe enthält[^69] |
 | 4202 | Ausbauasphalt mit einem Gehalt von 250 bis 1000 mg PAK pro kg |
 | 4203 | Gemischte und verschmutzte Bauabfälle, die keine gefährlichen Stoffe enthalten |
-| 4301 | Unverschmutztes Aushubmaterial[^69] |
-| 4302 | Schwach verschmutztes Aushubmaterial[^70] |
+| 4301 | Unverschmutztes Aushubmaterial[^70] |
+| 4302 | Schwach verschmutztes Aushubmaterial[^71] |
 | 4303 | Betonabbruch |
 | 4304 | Mischabbruch |
 | 4305 | Ziegelbruch |
@@ -806,9 +806,9 @@ Anhang 2
 - 1.1.1 Deponien dürfen nicht in Grundwasserschutzzonen und Grundwasserschutzarealen errichtet werden.
 - 1.1.2 Der Deponiestandort darf nicht in einem überschwemmungs-, steinschlag-, rutschungs- oder besonders erosionsgefährdeten Gebiet liegen.
 - 1.1.3
-  Deponien und Kompartimente der Typen B, C, D und E dürfen nicht über nutzbaren unterirdischen Gewässern und in den zu ihrem Schutz notwendigen Randgebieten liegen. Vorbehalten bleibt die Errichtung einer Deponie oder eines Kompartiments des Typs B im Randgebiet von nutzbaren unterirdischen Gewässern. Die Behörde kann für die vertikale oder horizontale Erweiterung in Betrieb stehender Deponien der Typen C, D und E, die vor dem 1. Juli 2007 errichtet worden sind, Ausnahmen nach Anhang 4 Ziffer 211 Absatz 1 der Gewässerschutzverordnung vom 28. Oktober 1998[^71] (GSchV) gewähren, wenn der Nachweis erbracht wird, dass:
+  Deponien und Kompartimente der Typen B, C, D und E dürfen nicht über nutzbaren unterirdischen Gewässern und in den zu ihrem Schutz notwendigen Randgebieten liegen. Vorbehalten bleibt die Errichtung einer Deponie oder eines Kompartiments des Typs B im Randgebiet von nutzbaren unterirdischen Gewässern. Die Behörde kann für die vertikale oder horizontale Erweiterung in Betrieb stehender Deponien der Typen C, D und E, die vor dem 1. Juli 2007 errichtet worden sind, Ausnahmen nach Anhang 4 Ziffer 211 Absatz 1 der Gewässerschutzverordnung vom 28. Oktober 1998[^72] (GSchV) gewähren, wenn der Nachweis erbracht wird, dass:
   - a. trotz umfassender Standortevaluation in der kantonsübergreifenden Planungsregion (Art. 4 Abs. 2 VVEA) kein zusätzliches Deponievolumen ausserhalb des Bereichs von nutzbaren unterirdischen Gewässern sowie der zu ihrem Schutz notwendigen Randgebiete innerhalb angemessener Frist realisiert werden kann;
-  - b. der Standort nicht im Einzugsgebiet einer im öffentlichen Interesse liegenden Grundwasserfassung oder -anreicherungsanlage nach Artikel 20 des Gewässerschutzgesetzes vom 24. Januar 1991[^72] (GSchG) oder eines Grundwasserschutzareals nach Artikel 21 GSchG liegt; und
+  - b. der Standort nicht im Einzugsgebiet einer im öffentlichen Interesse liegenden Grundwasserfassung oder -anreicherungsanlage nach Artikel 20 des Gewässerschutzgesetzes vom 24. Januar 1991[^73] (GSchG) oder eines Grundwasserschutzareals nach Artikel 21 GSchG liegt; und
   - c. die Anforderungen zum Schutze der Gewässer erfüllt sind und mit den dafür notwendigen Unterlagen bestätigt werden können (Art. 32 Abs. 3 GSchV).
 - 1.1.4 Deponien und Kompartimente der Typen A und B sowie eine Erweiterung bestehender Deponien der Typen C, D und E gemäss der Ausnahme nach Ziffer 1.1.3, die über nutzbaren unterirdischen Gewässern oder in den zu ihrem Schutz notwendigen Randgebieten liegen, müssen mindestens 2 m über dem natürlichen, zehnjährigen Grundwasserhöchstspiegel liegen. Liegt bei einer Grundwasseranreicherung der Grundwasserspiegel höher, so ist dieser massgebend.
 - 1.1.5 Bei Ausnahmen nach Ziffer 1.1.3 ist das zusätzliche Deponievolumen in erster Linie mit einer vertikalen Erweiterung des bestehenden Deponiekörpers zu realisieren. Die Behörde kann in zweiter Linie eine horizontale Erweiterung genehmigen, wenn der Nachweis erbracht wird, dass der zusätzliche Bedarf an Deponievolumen nicht mit einer Erhöhung gedeckt werden kann.
@@ -998,7 +998,7 @@ Anhang 4
 | **** Σ6BTEX: Benzol, Toluol, Ethylbenzol, *o*-Xylol, *m*-Xylol, *p*-Xylol |  |
 | ***** Σ16 EPA-PAK: Naphthalin, Acenaphthylen, 1,2-Dihydroacenaphthylen, Fluoren, Phenanthren, Anthracen, Fluoranthen, Pyren, Benz[*a*]anthracen, Chrysen, <br>Benzo[*a*]pyren, Benzo[*b*]fluoranthen, Benzo[*k*]fluoranthen, Dibenz[*a,h*]anthracen, Benzo[*g,h,i*]perylen, Indeno[1,2,3-*c,d*]pyren |  |
 
-- 1.2 Die Behörde kann im Einzelfall höhere Gehalte an organischen Stoffen zulassen, wenn nachgewiesen ist, dass mit geeigneten Massnahmen die Anforderungen der Luftreinhalte-Verordnung vom 16. Dezember 1985[^73] (LRV) an die Emissionsbegrenzung der betroffenen Stoffe eingehalten werden.
+- 1.2 Die Behörde kann im Einzelfall höhere Gehalte an organischen Stoffen zulassen, wenn nachgewiesen ist, dass mit geeigneten Massnahmen die Anforderungen der Luftreinhalte-Verordnung vom 16. Dezember 1985[^74] (LRV) an die Emissionsbegrenzung der betroffenen Stoffe eingehalten werden.
 - 1.3
   Abfälle, die überwiegend aus Calcium, Aluminium, Eisen oder Silizium bestehen, dürfen als Rohmehlkorrekturstoffe verwendet werden, wenn sie:
   - a. höchstens 10 mg Cadmium pro kg enthalten;
@@ -1092,7 +1092,7 @@ Anhang 4
   - f. andere Abfälle, wenn sie die Grenzwerte nach Anhang 3 Ziffer 2 Buchstabe c einhalten;
   - g. Elektroofenschlacke, die aus der Herstellung von un- oder niedriglegierten Stählen nach 1989 stammt;
   - h. Beton- und Mischabbruch sowie deren verwertbare Fraktionen.
-- 3.2 Bei der Herstellung von Zement dürfen ausserdem Stäube aus der Abluftfilterung von Anlagen zur Herstellung von Zementklinker als Zumahl- oder Zuschlagstoffe verwendet werden, wenn der Schwermetallgehalt des hergestellten Zements die folgenden Grenzwerde nicht überschreitet:
+- 3.2 Bei der Herstellung von Zement dürfen ausserdem Stäube aus der Abluftfilterung von Anlagen zur Herstellung von Zementklinker als Zumahl- oder Zuschlagstoffe verwendet werden, wenn der Schwermetallgehalt des hergestellten Zements die folgenden Grenzwerte nicht überschreitet:
 
 | Stoff | mg/kg |
 |---|---|
@@ -1117,7 +1117,7 @@ Anhang 5
   Auf Deponien und Kompartimenten des Typs A dürfen folgende Abfälle abgelagert werden, soweit sie nicht durch andere Abfälle verschmutzt sind:
   - a. Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 1 erfüllt, sofern verwertbare Anteile vorgängig entfernt wurden;
   - b. Kieswaschschlamm aus der Behandlung von Aushub- und Ausbruchmaterial nach Buchstabe a;
-  - c. abgetragener Ober- und Unterboden, wenn er die Richtwerte nach den Anhängen 1 und 2 VBBo[^74] einhält;
+  - c. abgetragener Ober- und Unterboden, wenn er die Richtwerte nach den Anhängen 1 und 2 VBBo[^75] einhält;
   - d. Geschiebe aus Geschiebesammlern.
 
 ## 2 Auf Typ B zugelassene Abfälle
@@ -1270,7 +1270,7 @@ Test 2
   - c. verglaste Rückstände nach Ziffer 2.2;
   - d. Schlacke mit einem Gehalt von höchstens 20 000 mg TOC pro kg aus Anlagen, in denen Sonderabfälle thermisch behandelt werden;
   - e. sauer gewaschene Filterasche;
-  - f. Bett- und Rostaschen sowie Filteraschen und -stäube aus der thermischen Nutzung von Holzbrennstoff gemäss Anhang 5 Ziffer 31 Absatz 1 Luftreinhalte-Verordnung vom 16. Dezember 1985[^75] (LRV);
+  - f. Bett- und Rostaschen sowie Filteraschen und -stäube aus der thermischen Nutzung von Holzbrennstoff gemäss Anhang 5 Ziffer 31 Absatz 1 Luftreinhalte-Verordnung vom 16. Dezember 1985[^76] (LRV);
   - g. Bett- und Rostaschen aus der thermischen Behandlung von Holz, welches gemäss Anhang 5 Ziffer 31 Absatz 2 LRV nicht als Holzbrennstoff gilt, mit einem Gehalt von höchstens 20 000 mg TOC pro kg;
   - h. nicht brennbares, mineralisches Kugelfangmaterial.
 - 4.2 Rückstände aus der thermischen Behandlung von Abfällen sollen so wenig an Dioxinen (PCDD) und Furanen (PCDF) enthalten, als nach dem Stand der Technik möglich ist, höchstens aber 1µg Toxizitätsäquivalente (TEQ) pro kg. Die Berechnung des Gehalts erfolgt aufgrund von Toxizitätsäquivalenzfaktoren (TEF) nach dem Stand der Technik.
@@ -1364,7 +1364,7 @@ Anhang 6
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^76]
+…[^77]
 
 Anhang 7
 
@@ -1472,20 +1472,21 @@ Holzabfälle dürfen in Altholzfeuerungen thermisch verwertet werden, wenn sie d
 [^57]: Fassung gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 745).
 [^58]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
 [^59]: Eingefügt durch Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
-[^60]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018 (AS 2018 3515). Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
+[^60]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018 (AS 2018 3515). Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 799).
 [^61]: SR 814.318.142.1
 [^62]: Eingefügt durch Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
 [^63]: SR 814.680
 [^64]: Fassung gemäss Ziff. I der V vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 453).
-[^65]: Fassung gemäss Ziff. I der V vom 11. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6283).
-[^66]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 745).
-[^67]: Die Änd. kann unter AS 2025 745 konsultiert werden.
-[^68]: Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 2 nicht einhält.
-[^69]: Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 1 einhält.
-[^70]: Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 2 einhält.
-[^71]: SR 814.201
-[^72]: SR 814.20
-[^73]: SR 814.318.142.1
-[^74]: SR 814.12
-[^75]: SR 814.318.142.1
-[^76]: Die Änderungen können unter AS 2015 5699 konsultiert werden.
+[^65]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 799).
+[^66]: Fassung gemäss Ziff. I der V vom 11. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6283).
+[^67]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 745).
+[^68]: Die Änd. kann unter AS 2025 745 konsultiert werden.
+[^69]: Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 2 nicht einhält.
+[^70]: Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 1 einhält.
+[^71]: Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 2 einhält.
+[^72]: SR 814.201
+[^73]: SR 814.20
+[^74]: SR 814.318.142.1
+[^75]: SR 814.12
+[^76]: SR 814.318.142.1
+[^77]: Die Änderungen können unter AS 2015 5699 konsultiert werden.
