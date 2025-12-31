@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/821"
 title: "Ordinanza del 16 novembre 2016 concernente le esigenze tecniche per i trattori e i loro rimorchi (OETV 2)"
 short: "OETV 2"
 lang: "it"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/821/20190201/it/xml/fedlex-data-admin-ch-eli-cc-2016-821-20190201-it-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/821/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2016-821-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente le esigenze tecniche per i trattori e i loro rimorchi
 
 (OETV 2)
 
-del 16 novembre 2016 (Stato 1° febbraio 2019)
+del 16 novembre 2016 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -32,17 +32,17 @@ ordina:
 
 ###### Art. 2 Esami del veicolo e manutenzione del sistema antinquinamento
 
-L’esame d’immatricolazione, l’esame successivo e la manutenzione del sistema antinquinamento dei veicoli di cui all’articolo 1 capoverso 2 sono disciplinati dall’OETV[^3].
+L’esame d’immatricolazione, l’esame successivo e la manutenzione del sistema antinquinamento dei veicoli di cui all’articolo 1 capoverso 2 sono disciplinati dall’OETV[^3].[^4]
 
 ###### Art. 3 Definizioni
 
-Si applicano le definizioni dell’ordinanza del 19 giugno 1995[^4] concernente l’approvazione del tipo di veicoli stradali.
+Si applicano le definizioni dell’ordinanza del 19 giugno 1995[^5] concernente l’approvazione del tipo di veicoli stradali.
 
 ###### Art. 4 Normative internazionali
 
-<sup>1</sup> Gli atti normativi dell’Unione europea (UE) citati nella presente ordinanza si applicano nella versione stabilita nell’allegato 2 OETV[^5].
+<sup>1</sup> Gli atti normativi dell’Unione europea (UE) citati nella presente ordinanza si applicano nella versione stabilita nell’allegato 2 OETV[^6].
 
-<sup>2</sup> Se questi atti normativi rimandano a loro volta a disposizioni di altri atti normativi UE o di regolamenti UNECE[^6], si applicano anche tali disposizioni; è determinante la versione definita nell’allegato 2 OETV.
+<sup>2</sup> Se questi atti normativi rimandano a loro volta a disposizioni di altri atti normativi UE o di regolamenti UNECE[^7], si applicano anche tali disposizioni; è determinante la versione definita nell’allegato 2 OETV.
 
 <sup>3</sup> Per l’applicazione delle normative internazionali elencate nell’allegato 2 OETV vigono le disposizioni transitorie di dette normative, fermo restando che per la data d’immatricolazione è determinante la data dell’importazione o della costruzione in Svizzera.
 
@@ -52,7 +52,7 @@ L’allegato 1 stabilisce a quali categorie di veicoli svizzere corrispondono le
 
 ###### Art. 6 Riconoscimento di omologazioni e certificati UE
 
-Il riconoscimento di omologazioni generali UE, omologazioni parziali UE e certificati di conformità UE è disciplinato nell’articolo 1 capoverso 2 e nell’allegato 1 capitolo 13 dell’accordo del 21 giugno 1999[^7] tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di valutazione della conformità. È fatto salvo l’articolo 4 capoverso 3.
+Il riconoscimento di omologazioni generali UE, omologazioni parziali UE e certificati di conformità UE è disciplinato nell’articolo 1 capoverso 2 e nell’allegato 1 capitolo 13 dell’accordo del 21 giugno 1999[^8] tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di valutazione della conformità. È fatto salvo l’articolo 4 capoverso 3.
 
 ###### Art. 7 Esigenze tecniche
 
@@ -68,7 +68,7 @@ Il capoverso 1 non si applica a:
 
 ###### Art. 8 Relazione con le esigenze tecniche secondo l’OETV
 
-Ai veicoli per i quali non è disponibile un’omologazione UE ai sensi dell’articolo 6 o una dichiarazione di conformità del costruttore si applicano le esigenze tecniche dell’OETV[^8].
+Ai veicoli per i quali non è disponibile un’omologazione UE ai sensi dell’articolo 6 o una dichiarazione di conformità del costruttore si applicano le esigenze tecniche dell’OETV[^9].
 
 ###### Art. 9 Abrogazione e modifica di altri atti normativi
 
@@ -86,7 +86,7 @@ Allegato 1
 
 | UE | Svizzera |
 |---|---|
-| trattore a ruote (T) | trattore (art. 11 cpv. 2 lett. h OETV[^9]) |
+| trattore a ruote (T) | trattore (art. 11 cpv. 2 lett. h OETV[^10]) |
 | trattore a cingoli (C) | trattore, veicolo cingolato (art. 26 cpv. 1 OETV) |
 | rimorchio (R) | rimorchio per il trasporto di cose (art. 20 cpv. 2 lett. a OETV) |
 | attrezzatura intercambiabile trainata (S) | rimorchio di lavoro (art. 22 OETV) |
@@ -112,23 +112,24 @@ Allegato 3
 
 I
 
-L’ordinanza del 19 giugno 1995[^10] concernente le esigenze tecniche per i trattori agricoli e i loro rimorchi è abrogata.
+L’ordinanza del 19 giugno 1995[^11] concernente le esigenze tecniche per i trattori agricoli e i loro rimorchi è abrogata.
 
 II
 
-L’ordinanza del 2 aprile 2008[^11] sulle macchine è modificata come segue:
+L’ordinanza del 2 aprile 2008[^12] sulle macchine è modificata come segue:
 
-…[^12]
+…[^13]
 
 [^1]: RS 741.01
 [^2]: RS 741.41
 [^3]: RS 741.41
-[^4]: RS 741.511
-[^5]: RS 741.41
-[^6]: I regolamenti UNECE contenuti negli atti normativi UE citati sono disponibili gratuitamente in lingua inglese sul sito web dell’UNECE www.unece.org/trans/welcome.html > Vehicle Regulations > UN Regulations (1958 Agreement) > Regulations (Addenda to the 1958 Agreement) o possono essere richiesti, a pagamento, all’Ufficio federale delle strade, divisione Circolazione stradale, 3003 Berna.
-[^7]: RS 0.946.526.81
-[^8]: RS 741.41
+[^4]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 648, 688).
+[^5]: RS 741.511
+[^6]: RS 741.41
+[^7]: I regolamenti UNECE contenuti negli atti normativi UE citati sono disponibili gratuitamente in lingua inglese sul sito web dell’UNECE www.unece.org/trans/welcome.html > Vehicle Regulations > UN Regulations (1958 Agreement) > Regulations (Addenda to the 1958 Agreement) o possono essere richiesti, a pagamento, all’Ufficio federale delle strade, divisione Circolazione stradale, 3003 Berna.
+[^8]: RS 0.946.526.81
 [^9]: RS 741.41
-[^10]: [RU 1995 4171, 1998 1796 art. 1 n. 9 2475, 2000 2398, 2002 3182, 2005 4181, 2007 2181, 2009 5797, 2012 1915]
-[^11]: RS 819.14
-[^12]: Le mod. possono essere consultate alla RU 2016 5197.
+[^10]: RS 741.41
+[^11]: [RU 1995 4171, 1998 1796 art. 1 n. 9 2475, 2000 2398, 2002 3182, 2005 4181, 2007 2181, 2009 5797, 2012 1915]
+[^12]: RS 819.14
+[^13]: Le mod. possono essere consultate alla RU 2016 5197.
