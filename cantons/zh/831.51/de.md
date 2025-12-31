@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "831.51"
 title: "Verordnung über den selbstbestimmten Leistungsbezug durch Menschen mit Behinderung"
 lang: "de"
-version: "2024-01-01"
-source: "https://zh.odat.ch/cc/831.51-123.html"
+version: "2026-01-01"
+source: "https://zh.odat.ch/cc/831.51-131.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34508"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,13 +26,13 @@ beschliesst:
 
 <sup>1</sup> Das Kantonale Sozialamt (Amt) vollzieht das Selbstbestimmungsgesetz und diese Verordnung, soweit diese Erlasse nichts anderes vorsehen.
 
-<sup>2</sup> Gesuche können in Papierform oder elektronisch eingereicht werden.
+<sup>2</sup> ...[^4]
 
 ###### § 2 Karenzfrist
 
 <sup>1</sup> Menschen mit Behinderung können Leistungen nach dem Selbstbestimmungsgesetz beziehen, wenn sie seit mindestens zwei Jahren Wohnsitz im Kanton haben.
 
-<sup>2</sup> War vor dem Austritt aus einer Institution nach dem Bundesgesetz vom 6. Oktober 2006 über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG)[^4] ein anderer Kanton gemäss Interkantonaler Vereinbarung für soziale Einrichtungen vom 13. Dezember 2002 (IVSE)[^5] für die Leistungsabgeltung zuständig, gilt die Karenzfrist ab dem Austritt.
+<sup>2</sup> War vor dem Austritt aus einer Institution nach dem Bundesgesetz vom 6. Oktober 2006 über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG)[^5] ein anderer Kanton gemäss Interkantonaler Vereinbarung für soziale Einrichtungen vom 13. Dezember 2002 (IVSE)[^6] für die Leistungsabgeltung zuständig, gilt die Karenzfrist ab dem Austritt.
 
 <sup>3</sup> Die Karenzfrist gemäss Abs. 1 und 2 kann entfallen, wenn dies in einer interkantonalen Vereinbarung oder in einem Staatsvertrag vorgesehen ist.
 
@@ -120,7 +120,7 @@ Die Abklärungsstelle stellt die Weiterentwicklung der fachlich anerkannten Meth
 
 ###### § 13 Betrag zur Selbstverwaltung
 
-<sup>1</sup> Die Abklärungsstelle richtet Menschen mit Behinderung, die Assistenzbeiträge gemäss Art. 43<sup>ter</sup> des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung[^6] oder Art. 42<sup>quater</sup> ff. des Bundesgesetzes vom 19. Juni 1959 über die Invalidenversicherung[^7] erhalten, in der Regel anstelle eines Vouchers einen Betrag zur Selbstverwaltung aus.
+<sup>1</sup> Die Abklärungsstelle richtet Menschen mit Behinderung, die Assistenzbeiträge gemäss Art. 43<sup>ter</sup> des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung[^7] oder Art. 42<sup>quater</sup> ff. des Bundesgesetzes vom 19. Juni 1959 über die Invalidenversicherung[^8] erhalten, in der Regel anstelle eines Vouchers einen Betrag zur Selbstverwaltung aus.
 
 <sup>2</sup> Sie bemisst die Höhe des Betrags nach dem Leistungsumfang und dem Ansatz für Assistenzbeiträge.
 
@@ -180,7 +180,7 @@ Die Abklärungsstelle stellt die Weiterentwicklung der fachlich anerkannten Meth
 
 <sup>2</sup> Als Werkstätten im Sinne von Art. 3 Abs. 1 Bst. a IFEG gelten weiter Angebote, die Integrationsarbeitsplätze im ersten Arbeitsmarkt für mehr als drei Menschen mit Behinderung bereitstellen und in deren Rahmen Betreuung oder Begleitung stattfindet.
 
-<sup>3</sup> Werkstätten schliessen mit den Beschäftigten Einzelarbeitsverträge nach dem Obligationenrecht[^8] ab. Die Beschäftigten arbeiten nach geregelten Arbeitszeiten und erhalten eine angemessene Entlöhnung.
+<sup>3</sup> Werkstätten schliessen mit den Beschäftigten Einzelarbeitsverträge nach dem Obligationenrecht[^9] ab. Die Beschäftigten arbeiten nach geregelten Arbeitszeiten und erhalten eine angemessene Entlöhnung.
 
 ###### § 20 Trägerschaft – a. im Allgemeinen
 
@@ -361,7 +361,7 @@ Das Amt veröffentlicht mindestens alle drei Jahre Auswertungen zu Angebotsentwi
 
 ###### § 42 Bürgschaften
 
-<sup>1</sup> Eine Bürgschaft kann nur für Darlehen einer Bank gemäss dem Bundesgesetz vom 8. November 1934 über die Banken und Sparkassen[^9] gewährt werden.
+<sup>1</sup> Eine Bürgschaft kann nur für Darlehen einer Bank gemäss dem Bundesgesetz vom 8. November 1934 über die Banken und Sparkassen[^10] gewährt werden.
 
 <sup>2</sup> Sie beträgt höchstens 50% des zu sichernden Darlehens. Ausnahmsweise kann sie höher ausfallen.
 
@@ -409,7 +409,7 @@ Das Amt veröffentlicht mindestens alle drei Jahre Auswertungen zu Angebotsentwi
 Die Kommission
 
 - a. begleitet die Umsetzung des Selbstbestimmungsgesetzes und berät dabei das Amt,
-- b. beobachtet und beurteilt Entwicklungen im Zusammenhang mit dem Übereinkommen vom 13. Dezember 2006 über die Rechte von Menschen mit Behinderungen[^10].
+- b. beobachtet und beurteilt Entwicklungen im Zusammenhang mit dem Übereinkommen vom 13. Dezember 2006 über die Rechte von Menschen mit Behinderungen[^11].
 
 # H. Übergangsbestimmung
 
@@ -420,10 +420,11 @@ Die Abklärungsstelle kann die individuelle Bedarfsermittlung in Institutionen g
 [^1]: OS 78, 287; Begründung siehe ABl 2023-05-05
 [^2]: Inkrafttreten: 1. Januar 2024.
 [^3]: LS 831.5.
-[^4]: SR 831.26.
-[^5]: LS 851.5.
-[^6]: SR 831.10.
-[^7]: SR 831.20.
-[^8]: SR 220.
-[^9]: SR 952.0.
-[^10]: SR 0.109.
+[^4]: Aufgehoben durch RRB vom 26. Juni 2024 (OS 79, 376; ABl 2024-07-12). In Kraft seit 1. Januar 2026.
+[^5]: SR 831.26.
+[^6]: LS 851.5.
+[^7]: SR 831.10.
+[^8]: SR 831.20.
+[^9]: SR 220.
+[^10]: SR 952.0.
+[^11]: SR 0.109.
