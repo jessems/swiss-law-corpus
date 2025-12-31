@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "865c"
 title: "Verordnung über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/237177/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257291/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11610"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 Tätigkeit zulasten der obligatorischen
 Krankenpflegeversicherung
 (Kantonale Zulassungsverordnung, VZL)
-vom 30. November 2021 (Stand 1. Juli 2023)
+vom 30. November 2021 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die Artikel 36, 38 Absätze 1 und 2 und 55a des Bundesgesetzes über die
@@ -83,11 +83,15 @@ Einrichtung oder Organisation der übrigen Leistungserbringer tätig sind, eine 
 Bei Ärztinnen und Ärzten bezieht sich die Bestätigung immer auf eine Tätigkeit für eine bestimmte ambulante ärztliche Einrichtung.
 1
 
+3
+
+Die §§ 3–6 dieser Verordnung gelten für die Bestätigung sinngemäss. *
+
 § 3
 
 Zulassungsvoraussetzungen
-Eine Zulassung oder Bestätigung erhält, wer die geltenden Zulassungsvoraussetzungen
-gemäss dem Krankenversicherungsrecht des Bundes erfüllt. *
+Eine Zulassung erhält, wer die geltenden Zulassungsvoraussetzungen gemäss dem
+Krankenversicherungsrecht des Bundes erfüllt. *
 1
 
 2
@@ -109,7 +113,7 @@ Nr. 865c
 § 4
 
 Gesuch *
-Das Gesuch um eine Zulassung oder um eine Bestätigung ist der Dienststelle Gesundheit und Sport einzureichen. *
+Das Gesuch um eine Zulassung ist der Dienststelle Gesundheit und Sport einzureichen. *
 1
 
 2
@@ -134,8 +138,8 @@ b. * dem Entzug,
 c. * der schriftlichen Verzichtserklärung des Inhabers oder der Inhaberin oder
 d. * dem Erlöschen der Berufsausübungs- oder Betriebsbewilligung.
 2
-Sie verfällt, wenn der Inhaber oder die Inhaberin nicht innert sechs Monaten nach der
-Erteilung von ihr Gebrauch macht. *
+Bei Ärztinnen und Ärzten verfällt die Zulassung, wenn der Inhaber oder die Inhaberin
+nicht innert zwölf Monaten nach der Erteilung von ihr Gebrauch macht. *
 1
 
 3 Beschränkung der Anzahl Ärztinnen und Ärzte,
@@ -236,14 +240,18 @@ Erlass
 Ingress
 § 1 Abs. 2
 § 2a
+§ 2a Abs. 3
+§ 3 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 2
 §4
+§ 4 Abs. 1
 § 4 Abs. 1
 §6
 § 6 Abs. 1, b.
 § 6 Abs. 1, c.
 § 6 Abs. 1, d.
+§ 6 Abs. 2
 § 6 Abs. 2
 Titel 3
 §7
@@ -256,15 +264,19 @@ Beschlussdatum
 06.06.2023
 15.03.2022
 06.06.2023
+09.12.2025
+06.06.2023
+09.12.2025
+06.06.2023
+06.06.2023
+06.06.2023
+09.12.2025
 06.06.2023
 06.06.2023
 06.06.2023
 06.06.2023
 06.06.2023
-06.06.2023
-06.06.2023
-06.06.2023
-06.06.2023
+09.12.2025
 06.06.2023
 06.06.2023
 06.06.2023
@@ -276,15 +288,19 @@ Inkrafttreten
 01.07.2023
 01.07.2022
 01.07.2023
+01.01.2026
+01.07.2023
+01.01.2026
+01.07.2023
+01.07.2023
+01.07.2023
+01.01.2026
 01.07.2023
 01.07.2023
 01.07.2023
 01.07.2023
 01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
+01.01.2026
 01.07.2023
 01.07.2023
 01.07.2023
@@ -296,15 +312,19 @@ Erstfassung
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
 geändert
 eingefügt
 Titel geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -316,15 +336,19 @@ G 2021-084
 G 2023-056
 G 2022-016
 G 2023-056
+G 2025-100
+G 2023-056
+G 2025-100
+G 2023-056
+G 2023-056
+G 2023-056
+G 2025-100
 G 2023-056
 G 2023-056
 G 2023-056
 G 2023-056
 G 2023-056
-G 2023-056
-G 2023-056
-G 2023-056
-G 2023-056
+G 2025-100
 G 2023-056
 G 2023-056
 G 2023-056
@@ -355,6 +379,10 @@ Beschlussdatum
 06.06.2023
 06.06.2023
 06.06.2023
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
 
 Inkrafttreten
 01.01.2022
@@ -375,6 +403,10 @@ Inkrafttreten
 01.07.2023
 01.07.2023
 01.07.2023
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Erlass
@@ -395,6 +427,10 @@ Titel 3
 §8
 §9
 Anhang 1
+§ 2a Abs. 3
+§ 3 Abs. 1
+§ 4 Abs. 1
+§ 6 Abs. 2
 
 Änderung
 Erstfassung
@@ -415,6 +451,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2021-084
@@ -435,6 +475,10 @@ G 2023-056
 G 2023-056
 G 2023-056
 G 2023-056
+G 2025-100
+G 2025-100
+G 2025-100
+G 2025-100
 
 Nr. 865c-A1
 
