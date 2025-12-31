@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "641.1"
 title: "Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/641.1/versions/648/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/641.1/versions/1448/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12574"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die sparsame Energienutzung und die Förderung erneuerbarer Ener
 
 (Kantonales Energiegesetz, kEnG)
 
-vom 16.12.2009 (Stand 01.01.2022)
+vom 16.12.2009 (Stand 01.01.2026)
 
 Der Landrat von Nidwalden,
 
@@ -348,7 +348,7 @@ beschliesst:
 
 ###### Art. 32 Anzeigepflicht
 
-<sup>1</sup> Der Gemeinderat und die Energiefachstelle sind verpflichtet Strafanzeige einzureichen, wenn die Widerhandlung nicht geringfügig ist.
+<sup>1</sup> Der Gemeinderat, die Baubewilligungsbehörde und die Energiefachstelle sind verpflichtet Strafanzeige einzureichen, wenn die Widerhandlung nicht geringfügig ist. \*
 
 # 6 Übergangs- und Schlussbestimmungen
 
@@ -439,6 +439,7 @@ A 2009, 2237, A 2010, 739
 | 31.03.2021 | 01.11.2021 | Art. 29 | totalrevidiert | A 2021, 601, 1239 |
 | 31.03.2021 | 01.11.2021 | Art. 35a | eingefügt | A 2021, 601, 1239 |
 | 31.03.2021 | 01.11.2021 | Art. 35b | eingefügt | A 2021, 601, 1239 |
+| 23.10.2024 | 01.01.2026 | Art. 32 Abs. 1 | geändert | 2025-052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -480,6 +481,7 @@ A 2009, 2237, A 2010, 739
 | Art. 28 Abs. 1 | 31.03.2021 | 01.11.2021 | geändert | A 2021, 601, 1239 |
 | Art. 29 | 31.03.2021 | 01.11.2021 | totalrevidiert | A 2021, 601, 1239 |
 | Art. 30 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
+| Art. 32 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 35a | 31.03.2021 | 01.11.2021 | eingefügt | A 2021, 601, 1239 |
 | Art. 35b | 31.03.2021 | 01.11.2021 | eingefügt | A 2021, 601, 1239 |
 
