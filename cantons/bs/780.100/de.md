@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "780.100"
 title: "Umweltschutzgesetz Basel-Stadt"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/780.100/versions/6311/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/780.100/versions/6674/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4538"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Umweltschutzgesetz Basel-Stadt
 
 (USG BS)
 
-Vom 13. März 1991 (Stand 1. Juli 2024)
+Vom 13. März 1991 (Stand 1. Januar 2026)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -176,7 +176,7 @@ beschliesst:
 - b) \* die Gesamtverkehrsleistung des privaten Motorfahrzeugverkehrs auf Kantonsgebiet ausserhalb von Hochleistungsstrassen auch bei einem Wachstum der Wohnbevölkerung und einem Anstieg der Beschäftigungszahl nicht zunimmt;
 - c) \* umweltfreundliche Verkehrsmittel und Fortbewegungsarten bevorzugt behandelt werden;
 - d) \* die Gesamtverkehrsleistung auf Kantonsgebiet ausserhalb der Hochleistungsstrassen bis 2050 ausschliesslich mit Verkehrsmitteln und Fortbewegungsarten abgewickelt wird, die emissionsarm, klima- und ressourcenschonend sind;
-- e) \* alle Verkehrsteilnehmerinnen und Verkehrsteilnehmer vor Gefährdungen und vermeidbaren Behinderungen geschützt werden.
+- e) \* alle Verkehrsteilnehmerinnen und Verkehrsteilnehmer vor Gefährdungen und vermeidbaren Behinderungen geschützt werden. Der erhöhten Schutzbedürftigkeit der besonders gefährdeten Verkehrsteilnehmerinnen und Verkehrsteilnehmer ist dabei Rechnung zu tragen.
 
 <sup>3</sup> Der Regierungsrat legt für das Ziel gemäss Abs. 2 lit. d im Einklang mit der Energiegesetzgebung geeignete Ziele fest. \*
 
@@ -187,7 +187,11 @@ beschliesst:
 - a) bauliche Anpassungen der Verkehrsinfrastruktur sowie betriebliche Massnahmen, die die Nutzung des Strassenraumes optimieren;
 - b) verkehrslenkende Massnahmen, insbesondere die Kanalisierung des privaten Motorfahrzeugverkehrs auf verkehrsorientierte Strassen;
 - c) verkehrsbeschränkende Massnahmen wie die Verminderung und Beruhigung des privaten Motorfahrzeugverkehrs auf den siedlungsorientierten Strassen;
-- d) Fördermassnahmen zugunsten von umweltfreundlichen Verkehrsmitteln.
+- d) \* Fördermassnahmen zugunsten von umweltfreundlichen Verkehrsmitteln;
+- e) \* ein durchgehendes, sicheres, attraktives und angemessen dichtes Velowegnetz, wovon bis spätestens 10 Jahre nach Inkrafttreten dieser Bestimmung mindestens 40 km Velovorzugsrouten umgesetzt sind; parallel werden Haupt- und Nebenverbindungen bis spätestens 2042 ausgebildet; der Kanton veröffentlicht bis zur Fertigstellung des Netzes alle drei Jahre einen Bericht;
+- f) \* verkehrstechnische Sofortmassnahmen zur zeitnahen Behebung von Gefahrenstellen im Fuss- und Veloverkehr.
+
+<sup>5 <sup>bis</sup></sup> Das zuständige Departement legt Standards für die Planung, Projektierung und Umsetzung von kantonalen Fuss- und Veloverkehrsprojekten fest. Diese sind für die Behörden verbindlich. \*
 
 <sup>6</sup> Der Kanton erhebt periodisch die auf dem gesamten Kantonsgebiet erbrachten Strassenverkehrsleistungen und unterscheidet dabei nach Strassenkategorien und Fortbewegungsarten. \*
 
@@ -840,6 +844,11 @@ KB 23.03.1991
 | 17.01.2024 | 01.07.2024 | § 16i | eingefügt | KB 20.01.2024 |
 | 17.01.2024 | 01.07.2024 | § 17 Abs. 2, lit. b) | geändert | KB 20.01.2024 |
 | 17.01.2024 | 01.07.2024 | § 17 Abs. 2, lit. c) | eingefügt | KB 20.01.2024 |
+| 15.01.2025 | 01.01.2026 | § 13 Abs. 2, lit. e) | geändert | KB 18.01.2025 |
+| 15.01.2025 | 01.01.2026 | § 13 Abs. 5, lit. d) | geändert | KB 18.01.2025 |
+| 15.01.2025 | 01.01.2026 | § 13 Abs. 5, lit. e) | eingefügt | KB 18.01.2025 |
+| 15.01.2025 | 01.01.2026 | § 13 Abs. 5, lit. f) | eingefügt | KB 18.01.2025 |
+| 15.01.2025 | 01.01.2026 | § 13 Abs. 5 <sup>bis</sup> | eingefügt | KB 18.01.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -857,9 +866,14 @@ KB 23.03.1991
 | § 13 Abs. 2, lit. c) | 18.09.2019 | 01.01.2021 | eingefügt | KB 21.09.2019 |
 | § 13 Abs. 2, lit. d) | 18.09.2019 | 01.01.2021 | eingefügt | KB 21.09.2019 |
 | § 13 Abs. 2, lit. e) | 18.09.2019 | 01.01.2021 | eingefügt | KB 21.09.2019 |
+| § 13 Abs. 2, lit. e) | 15.01.2025 | 01.01.2026 | geändert | KB 18.01.2025 |
 | § 13 Abs. 3 | 18.09.2019 | 01.01.2021 | geändert | KB 21.09.2019 |
 | § 13 Abs. 4 | 18.09.2019 | 01.01.2021 | eingefügt | KB 21.09.2019 |
 | § 13 Abs. 5 | 18.09.2019 | 01.01.2021 | eingefügt | KB 21.09.2019 |
+| § 13 Abs. 5, lit. d) | 15.01.2025 | 01.01.2026 | geändert | KB 18.01.2025 |
+| § 13 Abs. 5, lit. e) | 15.01.2025 | 01.01.2026 | eingefügt | KB 18.01.2025 |
+| § 13 Abs. 5, lit. f) | 15.01.2025 | 01.01.2026 | eingefügt | KB 18.01.2025 |
+| § 13 Abs. 5 <sup>bis</sup> | 15.01.2025 | 01.01.2026 | eingefügt | KB 18.01.2025 |
 | § 13 Abs. 6 | 18.09.2019 | 01.01.2021 | eingefügt | KB 21.09.2019 |
 | § 13 Abs. 7 | 18.09.2019 | 01.01.2021 | eingefügt | KB 21.09.2019 |
 | § 13 Abs. 8 | 18.09.2019 | 01.01.2021 | eingefügt | KB 21.09.2019 |
