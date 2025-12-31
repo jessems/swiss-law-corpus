@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "740a"
 title: "Verordnung zum Gesetz über den Feuerschutz"
 lang: "de"
-version: "2019-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/740a/versions/3414/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/740a/versions/4566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11348"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über den Feuerschutz
 
-vom 16.06.1995 (Stand 01.07.2019)
+vom 16.06.1995 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2 Absatz 4, 26 Absatz 2, 58a Absatz 2, 70 Absatz 3, 73 Absatz 2, 76 Absatz 3 und 130 des Gesetzes über den Feuerschutz vom 5. November 1957[^1],
+gestützt auf die §§ 2 Absatz 4, 26 Absatz 2, 58a Absatz 2, 70 Absatz 3, 73 Absatz 2, 76 Absatz 3, 90 Absatz 2, 94 Absatz 3 und 130 des Gesetzes über den Feuerschutz vom 5. November 1957[^1] sowie § 43 Absatz 1 des Gebäudeversicherungsgesetzes vom 29. Juni 1976[^2],
 
 auf Antrag des Finanzdepartementes, \*
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### § 2 Geltungsbereich
 
-<sup>1</sup> Die Brandschutzvorschriften richten sich an Eigentümer, Besitzer und Benützer von Gebäuden, Anlagen und Einrichtungen sowie an alle Personen, welche diese planen, bauen, betreiben oder instand halten.
+<sup>1</sup> Die Brandschutzvorschriften richten sich an Personen, die Gebäude, Anlagen und Einrichtungen im Eigentum halten, besitzen oder benützen sowie an alle Personen, welche diese planen, bauen, betreiben oder instand halten. \*
 
 ###### § 3 \* Normen und Richtlinien
 
@@ -60,7 +60,7 @@ beschliesst:
 
 <sup>2</sup> Die Gebäudeversicherung erlässt die zur Durchführung und Überwachung erforderlichen Weisungen oder erklärt weitere Richtlinien von Fachorganisationen als anwendbar. Titel mit Inhaltsangabe sowie Bezugsort der Weisungen und Richtlinien sind im Kantonsblatt zu veröffentlichen.
 
-<sup>3</sup> Die Schweizerischen Brandschutzvorschriften VKF sowie die gestützt auf Absatz 2 erlassenen Weisungen und als anwendbar erklärten weiteren Richtlinien der Fachorganisationen liegen bei der Gebäudeversicherung zur Einsicht auf. Die Schweizerischen Brandschutzvorschriften VKF werden im Internet publiziert[^2] und können auch bei der Vereinigung Kantonaler Feuerversicherungen, Bern, bezogen werden.
+<sup>3</sup> Die Schweizerischen Brandschutzvorschriften VKF sowie die gestützt auf Absatz 2 erlassenen Weisungen und als anwendbar erklärten weiteren Richtlinien der Fachorganisationen liegen bei der Gebäudeversicherung zur Einsicht auf. Die Schweizerischen Brandschutzvorschriften VKF werden im Internet publiziert[^3] und können auch bei der Vereinigung Kantonaler Feuerversicherungen, Bern, bezogen werden.
 
 # 2 Kaminfegerdienst und Feuerschau
 
@@ -68,9 +68,9 @@ beschliesst:
 
 ###### § 4 Bewilligung \*
 
-<sup>1</sup> Zuständig für die Erteilung und den Entzug der Bewilligung zur Ausführung von Kaminfegerarbeiten gemäss den §§ 70 und 72 des Gesetzes über den Feuerschutz vom 5. November 1957[^3] ist die Gebäudeversicherung. \*
+<sup>1</sup> Zuständig für die Erteilung und den Entzug der Bewilligung zur Ausführung von Kaminfegerarbeiten gemäss den §§ 70 und 72 des Gesetzes über den Feuerschutz vom 5. November 1957[^4] ist die Gebäudeversicherung. \*
 
-<sup>2</sup> Die Anerkennung der Gleichwertigkeit von ausländischen Diplomen in Bezug auf das eidgenössische Diplom als Kaminfegermeister erfolgt durch das Staatssekretariat für Bildung, Forschung und Innovation (SBFI). \*
+<sup>2</sup> Die Anerkennung der Gleichwertigkeit von ausländischen Diplomen in Bezug auf das eidgenössische Diplom als Kaminfegermeister oder als Kaminfegermeisterin erfolgt durch das Staatssekretariat für Bildung, Forschung und Innovation (SBFI). \*
 
 <sup>3</sup> Gewähr für die einwandfreie Ausführung der Feuerschau bietet, wer gegenüber der Gebäudeversicherung ausreichende Kenntnisse der Brandschutzvorschriften nachweisen kann und den Betrieb zweckmässig organisiert hat. \*
 
@@ -78,13 +78,13 @@ beschliesst:
 
 ###### § 4a \* Versicherungsdeckung
 
-<sup>1</sup> Die Deckungssumme der Berufshaftpflichtversicherung des zugelassenen Kaminfegermeisters beträgt mindestens fünf Millionen Franken.
+<sup>1</sup> Die Deckungssumme der Berufshaftpflichtversicherung des zugelassenen Kaminfegermeisters oder der zugelassenen Kaminfegermeisterin beträgt mindestens fünf Millionen Franken. \*
 
 ###### § 5 \* Reinigung \*
 
-<sup>1</sup> Der Gebäudeeigentümer ist für die Einhaltung der Reinigungsfristen verantwortlich. \*
+<sup>1</sup> Der Gebäudeeigentümer oder die Gebäudeeigentümerin ist für die Einhaltung der Reinigungsfristen verantwortlich. \*
 
-<sup>2</sup> Seiner Pflicht, die Kontrollen und Reinigungen belegen zu können, kommt er namentlich mittels Rechnungen oder visierter Eintragungen im Service-Heft der Feuerungs- und Abgasanlage nach. \*
+<sup>2</sup> Er oder sie muss die Kontrollen und Reinigungen, namentlich mittels Rechnungen oder visierter Eintragungen im Service-Heft der Feuerungs- und Abgasanlage, belegen können. \*
 
 ###### § 6 Reinigungsfristen \*
 
@@ -108,7 +108,7 @@ beschliesst:
 
 <sup>3</sup> Bei zweimaliger Reinigung pro Jahr ist mindestens eine Reinigung in der Heizperiode vorzunehmen. \*
 
-<sup>4</sup> Die Reinigungsfristen gemäss Absatz 1 gehen von einem störungsfreien Funktionieren der Feuerungsanlage bei normaler Betriebszeit und von der dabei zu erwartenden Verschmutzung aus. Bei übermässiger oder geringer Verschmutzung ist nach Rücksprache mit dem beauftragten zugelassenen Kaminfegermeister von den festgelegten Fristen abzuweichen. \*
+<sup>4</sup> Bei den Reinigungsfristen gemäss Absatz 1 werden ein störungsfreies Funktionieren der Feuerungsanlage bei normaler Betriebszeit und eine dabei zu erwartende Verschmutzung vorausgesetzt. Bei übermässiger oder geringer Verschmutzung ist nach Rücksprache mit dem beauftragten zugelassenen Kaminfegermeister oder der beauftragten zugelassenen Kaminfegermeisterin von den festgelegten Fristen abzuweichen. \*
 
 ###### § 7 \* …
 
@@ -122,11 +122,58 @@ beschliesst:
 
 <sup>1</sup> Die periodischen Kontrollen von Gebäuden und Räumen, die der Aufnahme einer grösseren Anzahl von Personen dienen, sind durch die Gebäudeversicherung in der Regel alle zehn Jahre durchzuführen.
 
-# 3 Feuerwehrdienst
+# 3 Feuerwehrwesen \*
+
+###### § 9b \* Aufgaben der regionalen Stützpunkte
+
+<sup>1</sup> Regionale Stützpunkte leisten Einsätze und Unterstützung:
+
+- a. bei Schadenereignissen in Tunnels, Bahnanlagen und auf Strassen, einschliesslich des Strassenrettungsdienstes,
+- b. bei Ereignissen, in denen spezielle Rettungsgeräte, wie namentlich Autodrehleitern oder Hubrettungsfahrzeuge, benötigt werden,
+- c. bei einfachen Rettungen aus der Höhe und Tiefe.
+
+<sup>2</sup> Das kantonale Feuerwehrinspektorat teilt den regionalen Stützpunkten die Aufgaben- und Einsatzgebiete zu.
+
+###### § 9c \* Kosten der regionalen Stützpunkte für den Strassenrettungsdienst
+
+<sup>1</sup> Die Kosten des Unterhalts, der Ausbildung und der Ausrüstung, mit Ausnahme der Investitionskosten für die Fahrzeuge für den Strassenrettungsdienst der regionalen Stützpunkte Emmen, Hochdorf, Stadt Luzern, Schüpfheim, Region Sursee, Willisau und Wolhusen werden wie folgt getragen:
+
+- a. zu 50 Prozent durch die Gemeinden nach Massgabe ihrer Einwohnerzahl,
+- b. zu 35 Prozent durch den Kanton,
+- c. zu 15 Prozent aus den Aufwandentschädigungen für Feuerwehreinsätze gemäss § 94a des Gesetzes.
+
+<sup>2</sup> Das Feuerwehrinspektorat beschafft die Fahrzeuge für den Strassenrettungsdienst für die in Absatz 1 erwähnten Stützpunkte und finanziert sie aus den Einnahmen der Präventionsbeiträge zur Förderung des Feuer- und Elementarschadenschutzes. Die Amortisation dieser Investitionskosten wird in den Folgejahren wie folgt getragen:
+
+- a. zu 50 Prozent durch die Gemeinden nach Massgabe ihrer Einwohnerzahl,
+- b. zu 30 Prozent durch den Kanton,
+- c. zu 20 Prozent durch die Gebäudeversicherung Luzern zulasten der Präventionsbeiträge zur Förderung des Feuer- und Elementarschadenschutzes.
+
+<sup>3</sup> Das Feuerwehrinspektorat führt die Rechnung für den Strassenrettungsdienst der regionalen Stützpunkte. Es stellt den Gemeinden jeweils im ersten Quartal eines Jahres gestützt auf die im laufenden Jahr zu erwartenden Kosten sowie für die Amortisation von Investitionskosten für Fahrzeuge Rechnung. Beiträge der Gemeinden an ausserkantonale Stützpunkte sind zu berücksichtigen. Soweit die Einnahmen aus den Aufwandentschädigungen für Feuerwehreinsätze für den Kostenanteil gemäss Absatz 1c nicht ausreichen, wird der Fehlbetrag je hälftig den Gemeinden nach Massgabe ihrer Einwohnerzahl und der Luzerner Polizei in Rechnung gestellt.
+
+###### § 9d \* Kostenpflicht Dritter
+
+<sup>1</sup> Als Verkehrsdienst im Sinn von § 100 Absatz 3a des Gesetzes gelten:
+
+- a. Verkehrsregelung bei Festanlässen oder anderen öffentlichen Veranstaltungen,
+- b. Verkehrsregelung bei Unfällen im Strassenverkehr,
+- c. Verkehrsregelung zur Unterstützung der Luzerner Polizei.
+
+<sup>2</sup> Als technische Einsätze im Sinn von § 100 Absatz 3c des Gesetzes gelten:
+
+- a. Einsätze bei Fahrzeugbränden,
+- b. Einsätze bei Schiffsbränden,
+- c. Einsätze bei Wasserschäden in Gebäuden, die kein Elementarereignis darstellen,
+- d. Befreiung von Personen aus Liftanlagen,
+- e. Einsätze mit Sprungrettern oder Sprungpolstern,
+- f. Unterstützung bei Einsätzen der Luzerner Polizei oder des Rettungsdienstes,
+- g. Kontrollen von Brandmeldeanlagen bei Fehlalarmen,
+- h. Heuwehreinsätze.
+
+<sup>3</sup> Das Feuerwehrinspektorat erlässt Weisungen für die Rechnungsstellung für den Kostenersatz Dritter durch die Gemeinden der Ortsfeuerwehren und durch die Stützpunktgemeinden.
 
 ###### § 10 \* Feuerwehrersatzabgabe
 
-<sup>1</sup> Für die Zuständigkeit zur Erhebung der Feuerwehrersatzabgabe gelten § 15 Absatz 3 und § 237 des Steuergesetzes vom 22. November 1999[^4] sinngemäss.
+<sup>1</sup> Für die Zuständigkeit zur Erhebung der Feuerwehrersatzabgabe gelten § 15 Absatz 3 und § 237 des Steuergesetzes vom 22. November 1999[^5] sinngemäss.
 
 <sup>2</sup> Hat die abgabepflichtige Person steuerbares Einkommen in mehreren Gemeinden des Kantons Luzern, so ist der Veranlagung für die Ersatzabgabe ihr gesamtes Einkommen nach Massgabe der Staatssteuerveranlagung zugrunde zu legen.
 
@@ -136,11 +183,11 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Vollziehungsverordnung zum Gesetz über den Feuerschutz vom 21. Dezember 1959[^5],
-- b. Verordnung über die Gebäude-Blitzschutzanlagen vom 24. Juni 1983[^6],
-- c. Verordnung über Feuerschutzmassnahmen bei Hochhäusern vom 28. August 1967[^7],
-- d. Verordnung über Feuerschutzmassnahmen beim Bau von lufttechnischen Anlagen vom 25. April 1983[^8],
-- e. Verordnung über Brandschutzmassnahmen beim Bau und Betrieb von Verkaufsgeschäften und Einkaufszentren vom 5. November 1971[^9].
+- a. Vollziehungsverordnung zum Gesetz über den Feuerschutz vom 21. Dezember 1959[^6],
+- b. Verordnung über die Gebäude-Blitzschutzanlagen vom 24. Juni 1983[^7],
+- c. Verordnung über Feuerschutzmassnahmen bei Hochhäusern vom 28. August 1967[^8],
+- d. Verordnung über Feuerschutzmassnahmen beim Bau von lufttechnischen Anlagen vom 25. April 1983[^9],
+- e. Verordnung über Brandschutzmassnahmen beim Bau und Betrieb von Verkaufsgeschäften und Einkaufszentren vom 5. November 1971[^10].
 
 ###### § 12 Inkrafttreten
 
@@ -154,18 +201,24 @@ G 1995 253
 |---|---|---|---|---|
 | Erlass | 16.06.1995 | 01.07.1995 | Erstfassung | G 1995 253 |
 | Ingress | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
+| Ingress | 18.02.2025 | 01.01.2026 | geändert | G 2025-024 |
+| § 2 Abs. 1 | 18.02.2025 | 01.01.2026 | geändert | G 2025-024 |
 | § 3 | 11.01.2005 | 01.01.2005 | geändert | G 2005 4 |
 | § 3 Abs. 1 | 11.11.2014 | 01.01.2015 | geändert | G 2014 384 |
 | § 4 | 19.02.2019 | 01.07.2019 | Titel geändert | G 2019-009 |
 | § 4 Abs. 1 | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
 | § 4 Abs. 2 | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
+| § 4 Abs. 2 | 18.02.2025 | 01.01.2026 | geändert | G 2025-024 |
 | § 4 Abs. 3 | 19.02.2019 | 01.07.2019 | eingefügt | G 2019-009 |
 | § 4 Abs. 4 | 19.02.2019 | 01.07.2019 | eingefügt | G 2019-009 |
 | § 4a | 19.02.2019 | 01.07.2019 | eingefügt | G 2019-009 |
+| § 4a Abs. 1 | 18.02.2025 | 01.01.2026 | geändert | G 2025-024 |
 | § 5 | 14.06.2005 | 01.07.2005 | geändert | G 2005 143 |
 | § 5 | 19.02.2019 | 01.07.2019 | Titel geändert | G 2019-009 |
 | § 5 Abs. 1 | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
+| § 5 Abs. 1 | 18.02.2025 | 01.01.2026 | geändert | G 2025-024 |
 | § 5 Abs. 2 | 19.02.2019 | 01.07.2019 | eingefügt | G 2019-009 |
+| § 5 Abs. 2 | 18.02.2025 | 01.01.2026 | geändert | G 2025-024 |
 | § 6 | 19.02.2019 | 01.07.2019 | Titel geändert | G 2019-009 |
 | § 6 Abs. 1 | 11.11.2014 | 01.01.2015 | geändert | G 2014 384 |
 | § 6 Abs. 1 | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
@@ -186,10 +239,15 @@ G 1995 253
 | § 6 Abs. 2 | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
 | § 6 Abs. 3 | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
 | § 6 Abs. 4 | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
+| § 6 Abs. 4 | 18.02.2025 | 01.01.2026 | geändert | G 2025-024 |
 | § 7 | 19.02.2019 | 01.07.2019 | aufgehoben | G 2019-009 |
 | § 8 | 19.02.2019 | 01.07.2019 | aufgehoben | G 2019-009 |
 | § 9 | 19.02.2019 | 01.07.2019 | aufgehoben | G 2019-009 |
 | § 9a | 19.02.2019 | 01.07.2019 | eingefügt | G 2019-009 |
+| Titel 3 | 18.02.2025 | 01.01.2026 | geändert | G 2025-024 |
+| § 9b | 18.02.2025 | 01.01.2026 | eingefügt | G 2025-024 |
+| § 9c | 18.02.2025 | 01.01.2026 | eingefügt | G 2025-024 |
+| § 9d | 18.02.2025 | 01.01.2026 | eingefügt | G 2025-024 |
 | § 10 | 13.06.2006 | 01.07.2006 | geändert | G 2006 160 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -235,13 +293,25 @@ G 1995 253
 | 19.02.2019 | 01.07.2019 | § 8 | aufgehoben | G 2019-009 |
 | 19.02.2019 | 01.07.2019 | § 9 | aufgehoben | G 2019-009 |
 | 19.02.2019 | 01.07.2019 | § 9a | eingefügt | G 2019-009 |
+| 18.02.2025 | 01.01.2026 | Ingress | geändert | G 2025-024 |
+| 18.02.2025 | 01.01.2026 | § 2 Abs. 1 | geändert | G 2025-024 |
+| 18.02.2025 | 01.01.2026 | § 4 Abs. 2 | geändert | G 2025-024 |
+| 18.02.2025 | 01.01.2026 | § 4a Abs. 1 | geändert | G 2025-024 |
+| 18.02.2025 | 01.01.2026 | § 5 Abs. 1 | geändert | G 2025-024 |
+| 18.02.2025 | 01.01.2026 | § 5 Abs. 2 | geändert | G 2025-024 |
+| 18.02.2025 | 01.01.2026 | § 6 Abs. 4 | geändert | G 2025-024 |
+| 18.02.2025 | 01.01.2026 | Titel 3 | geändert | G 2025-024 |
+| 18.02.2025 | 01.01.2026 | § 9b | eingefügt | G 2025-024 |
+| 18.02.2025 | 01.01.2026 | § 9c | eingefügt | G 2025-024 |
+| 18.02.2025 | 01.01.2026 | § 9d | eingefügt | G 2025-024 |
 
 [^1]: SRL Nr. 740
-[^2]: http://bsvonline.ch
-[^3]: SRL Nr. 740
-[^4]: SRL Nr. 620
-[^5]: V XV 938 (SRL Nr. 740a)
-[^6]: G 1983 124 (SRL Nr. 743)
-[^7]: V XVII 399 (SRL Nr. 743a)
-[^8]: G 1983 73 (SRL Nr. 743b)
-[^9]: V XVIII 186 (SRL Nr. 743c)
+[^2]: SRL Nr. 750
+[^3]: http://bsvonline.ch
+[^4]: SRL Nr. 740
+[^5]: SRL Nr. 620
+[^6]: V XV 938 (SRL Nr. 740a)
+[^7]: G 1983 124 (SRL Nr. 743)
+[^8]: V XVII 399 (SRL Nr. 743a)
+[^9]: G 1983 73 (SRL Nr. 743b)
+[^10]: V XVIII 186 (SRL Nr. 743c)
