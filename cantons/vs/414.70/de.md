@@ -3,876 +3,428 @@ jurisdiction: "VS"
 number: "414.70"
 title: "Gesetz über die Fachhochschule Westschweiz Valais/Wallis"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/244636/de"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/414.70/versions/3375/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19611"
-format: "pdf"
+format: "lexwork"
 ---
 
 414.70
 
-Gesetz
-über die Fachhochschule Westschweiz
-Valais/Wallis
-vom 16.11.2012 (Stand 01.01.2015)
+Gesetz<br>über die Fachhochschule Westschweiz Valais/Wallis
+
+vom 16.11.2012 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Wallis
-eingesehen die Artikel 13 Absatz 1, 15 Absatz 1 Buchstabe b, 31 Absatz 1
-Buchstabe a, 38 Absatz 1 und 42 Absatz 1 der Kantonsverfassung;
-eingesehen das Bundesgesetz über die Fachhochschulen vom 6. Oktober
-1995 (FHSG);
+
+eingesehen die Artikel 13 Absatz 1, 15 Absatz 1 Buchstabe b, 31 Absatz 1 Buchstabe a, 38 Absatz 1 und 42 Absatz 1 der Kantonsverfassung;
+
+eingesehen das Bundesgesetz über die Fachhochschulen vom 6. Oktober 1995 (FHSG);
+
 eingesehen die Interkantonale Vereinbarung der Fachhochschule Westschweiz vom 26. Mai 2011;
-eingesehen das Gesetz über den Beitritt des Kantons Wallis zur Interkantonalen Vereinbarung der Fachhochschule Westschweiz vom 16. November
-2011;
-eingesehen das Gesetz zur Standortbestimmung und Beteiligung der
-Standortgemeinden für die kantonalen Schulen der tertiären Stufe vom 11.
-November 1999;
+
+eingesehen das Gesetz über den Beitritt des Kantons Wallis zur Interkantonalen Vereinbarung der Fachhochschule Westschweiz vom 16. November 2011;
+
+eingesehen das Gesetz zur Standortbestimmung und Beteiligung der Standortgemeinden für die kantonalen Schulen der tertiären Stufe vom 11. November 1999;
+
 auf Antrag des Staatsrates,
-verordnet:1)
 
-1 Allgemeine Bestimmungen
-Art. 1
+verordnet:[^1]
 
-Rechtsform und Autonomie
+# 1 Allgemeine Bestimmungen
 
-Die Fachhochschule Westschweiz Valais/Wallis (nachfolgend: HES-SO
-Valais/Wallis) ist Mitglied der Fachhochschule Westschweiz (nachfolgend:
-HES-SO). Sie bildet eine ihrer Hochschulen im Sinne von Artikel 39 der Interkantonalen Vereinbarung der Fachhochschule Westschweiz vom 26. Mai
-2011 (nachfolgend: Interkantonale Vereinbarung).
-1
+###### Art. 1 Rechtsform und Autonomie
 
-Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder der
-Funktion in gleicher Weise für Mann oder Frau.
-* Änderungstabellen am Schluss des Erlasses
-1)
+<sup>1</sup> Die Fachhochschule Westschweiz Valais/Wallis (nachfolgend: HES-SO Valais/Wallis) ist Mitglied der Fachhochschule Westschweiz (nachfolgend: HES-SO). Sie bildet eine ihrer Hochschulen im Sinne von Artikel 39 der Interkantonalen Vereinbarung der Fachhochschule Westschweiz vom 26. Mai 2011 (nachfolgend: Interkantonale Vereinbarung).
 
-1
+<sup>2</sup> Die HES-SO Valais/Wallis ist eine selbstständige, öffentlich-rechtliche, nicht gewinnorientierte Institution mit eigener Rechtspersönlichkeit.
 
-414.70
-Die HES-SO Valais/Wallis ist eine selbstständige, öffentlich-rechtliche,
-nicht gewinnorientierte Institution mit eigener Rechtspersönlichkeit.
-2
+<sup>3</sup> Die HES-SO Valais/Wallis stützt sich auf die vierjährige Zielvereinbarung zwischen dem Regierungsausschuss der HES-SO und der HES-SO (nachstehend: Zielvereinbarung) und erfüllt die Fachhochschulaufgaben, die ihr über einen Leistungsauftrag erteilt werden.
 
-Die HES-SO Valais/Wallis stützt sich auf die vierjährige Zielvereinbarung
-zwischen dem Regierungsausschuss der HES-SO und der HES-SO (nachstehend: Zielvereinbarung) und erfüllt die Fachhochschulaufgaben, die ihr
-über einen Leistungsauftrag erteilt werden.
-3
+<sup>4</sup> Die HES-SO Valais/Wallis verfügt über ein Globalbudget zur Finanzierung der Verwirklichung der Fachhochschulaufgaben.
 
-Die HES-SO Valais/Wallis verfügt über ein Globalbudget zur Finanzierung
-der Verwirklichung der Fachhochschulaufgaben.
-4
+<sup>5</sup> Der Staatsrat kann der HES-SO Valais/Wallis zusätzliche Aufgaben übertragen, die in einer Leistungsvereinbarung beschlossen und die zusätzlich finanziert werden, insbesondere den Betrieb der Lehrgänge der höheren Fachschulen (HF).
 
-Der Staatsrat kann der HES-SO Valais/Wallis zusätzliche Aufgaben übertragen, die in einer Leistungsvereinbarung beschlossen und die zusätzlich finanziert werden, insbesondere den Betrieb der Lehrgänge der höheren
-Fachschulen (HF).
-5
+<sup>6</sup> Der Staatsrat kann Hochschulen oder andere Institutionen, die über ein besonderes Statut verfügen, durch spezielle Vereinbarungen an der HES-SO Valais/Wallis beteiligen oder sie in diese integrieren.
 
-Der Staatsrat kann Hochschulen oder andere Institutionen, die über ein besonderes Statut verfügen, durch spezielle Vereinbarungen an der HES-SO
-Valais/Wallis beteiligen oder sie in diese integrieren.
-6
+###### Art. 2 Aufgaben
 
-Art. 2
+<sup>1</sup> Die HES-SO Valais/Wallis vermittelt eine praxisorientierte Hochschulbildung auf Tertiärstufe, die in erster Linie die Weiterführung einer beruflichen Grundausbildung ist.
 
-Aufgaben
+<sup>2</sup> Die Ausbildungen werden mit einem Bachelor- und/oder Masterdiplom HES-SO abgeschlossen. Das Angebot umfasst auch Nachdiplomstudien und berufliche Weiterbildungskurse.
 
-Die HES-SO Valais/Wallis vermittelt eine praxisorientierte Hochschulbildung auf Tertiärstufe, die in erster Linie die Weiterführung einer beruflichen
-Grundausbildung ist.
-1
+<sup>3</sup> Die HES-SO Valais/Wallis führt allein oder in Partnerschaft anwendungsorientierte Forschungs- und Entwicklungsprojekte durch, deren Resultate sie in den Unterricht einfliessen lässt. Sie erbringt Dienstleistungen zuhanden Dritter und stellt den Austausch mit der Praxis sicher.
 
-Die Ausbildungen werden mit einem Bachelor- und/oder Masterdiplom
-HES-SO abgeschlossen. Das Angebot umfasst auch Nachdiplomstudien
-und berufliche Weiterbildungskurse.
-2
+<sup>4</sup> Die HES-SO Valais/Wallis fördert den Kompetenz- und Technologietransfer. Sie beteiligt sich an der Erweiterung und Valorisierung der Kenntnisse zugunsten der Studierenden und der Gesellschaft. Dazu kann sie die Gründung von Unternehmen unterstützen.
 
-Die HES-SO Valais/Wallis führt allein oder in Partnerschaft anwendungsorientierte Forschungs- und Entwicklungsprojekte durch, deren Resultate sie
-in den Unterricht einfliessen lässt. Sie erbringt Dienstleistungen zuhanden
-Dritter und stellt den Austausch mit der Praxis sicher.
-3
+<sup>5</sup> Die multidisziplinäre HES-SO Valais/Wallis ist auf Innovation und Kreativität ausgerichtet.
 
-Die HES-SO Valais/Wallis fördert den Kompetenz- und Technologietransfer. Sie beteiligt sich an der Erweiterung und Valorisierung der Kenntnisse
-zugunsten der Studierenden und der Gesellschaft. Dazu kann sie die Gründung von Unternehmen unterstützen.
-4
+<sup>6</sup> Im Rahmen ihrer Aufgaben gewährleistet die HES-SO Valais/Wallis eine nachhaltige wirtschaftliche, soziale, ökologische und kulturelle Entwicklung für den ganzen Kanton.
 
-Die multidisziplinäre HES-SO Valais/Wallis ist auf Innovation und Kreativität ausgerichtet.
-5
+<sup>7</sup> Die HES-SO Valais/Wallis fördert die Zweisprachigkeit, die sie als Mehrwert für die Studierenden und Mitarbeitenden betrachtet.
 
-Im Rahmen ihrer Aufgaben gewährleistet die HES-SO Valais/Wallis eine
-nachhaltige wirtschaftliche, soziale, ökologische und kulturelle Entwicklung
-für den ganzen Kanton.
-6
+###### Art. 3 Sprachen
 
-2
+<sup>1</sup> Der Unterricht in den Studiengängen der HES-SO Valais/Wallis wird auf Französisch und/oder auf Deutsch erteilt. Der Staatsrat legt in einer Verordnung die Modalitäten fest.
 
-414.70
-Die HES-SO Valais/Wallis fördert die Zweisprachigkeit, die sie als Mehrwert für die Studierenden und Mitarbeitenden betrachtet.
-7
+<sup>2</sup> Die HES-SO Valais/Wallis fördert insbesondere die zweisprachigen Studien in Französisch und Deutsch.
 
-Art. 3
+<sup>3</sup> Gewisse Kurse können mit der Genehmigung der Generaldirektion in einer anderen Sprache, insbesondere in Englisch, gegeben werden.
 
-Sprachen
+<sup>4</sup> Die HES-SO Valais/Wallis bietet grundsätzlich in allen von ihr geführten Studiengängen die Möglichkeit an, ein Bachelor- und/oder Masterdiplom mit dem Vermerk "zweisprachig" (Deutsch/Französisch) zu erwerben.
 
-Der Unterricht in den Studiengängen der HES-SO Valais/Wallis wird auf
-Französisch und/oder auf Deutsch erteilt. Der Staatsrat legt in einer Verordnung die Modalitäten fest.
-1
+###### Art. 4 Oberaufsicht des Staates
 
-Die HES-SO Valais/Wallis fördert insbesondere die zweisprachigen Studien in Französisch und Deutsch.
-2
+<sup>1</sup> Die HES-SO Valais/Wallis steht unter der Oberaufsicht des Staatsrates, der diese über das für Erziehung zuständige Departement (nachfolgend: Departement) ausübt.
 
-Gewisse Kurse können mit der Genehmigung der Generaldirektion in einer
-anderen Sprache, insbesondere in Englisch, gegeben werden.
-3
+<sup>2</sup> Das Departement stellt die Aufsicht über die Tätigkeiten sicher, die von der HES-SO Valais/Wallis im Rahmen der Zielvereinbarung und der Leistungsvereinbarungen zwischen dem Staat Wallis und der HES-SO Valais/Wallis ausgeübt werden.
 
-Die HES-SO Valais/Wallis bietet grundsätzlich in allen von ihr geführten
-Studiengängen die Möglichkeit an, ein Bachelor- und/oder Masterdiplom mit
-dem Vermerk "zweisprachig" (Deutsch/Französisch) zu erwerben.
-4
+<sup>3</sup> Die Bestimmungen des Gesetzes über die Förderung von Hochschulen und Forschung (FHFG) betreffend die Aufsicht, den Schutz der Titel und den Schutz vor Diskriminierung und Betrug bleiben vorbehalten. \*
 
-Art. 4
+# 2 Betriebsgrundsätze
 
-Oberaufsicht des Staates
+###### Art. 5 Autonomie
 
-Die HES-SO Valais/Wallis steht unter der Oberaufsicht des Staatsrates,
-der diese über das für Erziehung zuständige Departement (nachfolgend: Departement) ausübt.
-1
+<sup>1</sup> Im Rahmen der Bestimmungen des vorliegenden Gesetzes, der Interkantonalen Vereinbarung, der Zielvereinbarung und des mit dem Rektorat der HES-SO abgeschlossenen Leistungsauftrags gilt für die HES-SO Valais/Wallis Folgendes:
 
-Das Departement stellt die Aufsicht über die Tätigkeiten sicher, die von der
-HES-SO Valais/Wallis im Rahmen der Zielvereinbarung und der Leistungsvereinbarungen zwischen dem Staat Wallis und der HES-SO Valais/Wallis
-ausgeübt werden.
-2
+- a) sie organisiert sich selbst;
+- b) sie legt ihre Prioritäten und ihre Aktionspläne fest;
+- c) sie ist für ihre Verwaltung verantwortlich.
 
-2 Betriebsgrundsätze
-Art. 5
+###### Art. 6 Akademische Freiheit
 
-Autonomie
+<sup>1</sup> Die Unterrichts- und Forschungsfreiheit ist im Rahmen der funktionsspezifischen Pflichten des Personals der HES-SO Valais/Wallis gewährleistet.
 
-Im Rahmen der Bestimmungen des vorliegenden Gesetzes, der Interkantonalen Vereinbarung, der Zielvereinbarung und des mit dem Rektorat der
-HES-SO abgeschlossenen Leistungsauftrags gilt für die HES-SO Valais/
-Wallis Folgendes:
-1
+###### Art. 7 Gerechtigkeit und Chancengleichheit
 
-a)
-b)
-c)
+<sup>1</sup> Die HES-SO Valais/Wallis wendet das Gerechtigkeitsprinzip an.
 
-sie organisiert sich selbst;
-sie legt ihre Prioritäten und ihre Aktionspläne fest;
-sie ist für ihre Verwaltung verantwortlich.
+<sup>2</sup> Sie setzt sich für die Chancengleichheit ein.
 
-3
+###### Art. 8 Zusammenarbeit
 
-414.70
-Art. 6
+<sup>1</sup> Die HES-SO Valais/Wallis arbeitet mit den Hochschulen der HES-SO zusammen.
 
-Akademische Freiheit
+<sup>2</sup> Die HES-SO Valais/Wallis arbeitet mit den Wissenschaftskreisen in der Schweiz und im Ausland zusammen, insbesondere mit den Institutionen derselben Stufe, den Hochschulen und den Universitätsinstituten.
 
-Die Unterrichts- und Forschungsfreiheit ist im Rahmen der funktionsspezifischen Pflichten des Personals der HES-SO Valais/Wallis gewährleistet.
-1
+<sup>3</sup> In ihren Tätigkeitsgebieten arbeitet sie mit den verschiedenen betroffenen Akteuren, zu denen die Berufskreise, die Gemeinwesen und ihre Verwaltung gehören, zusammen, namentlich in Form von Dienstleistungen und anwendungsorientierter Forschung und Entwicklung.
 
-Art. 7
+<sup>4</sup> Die HES-SO Valais/Wallis arbeitet ausserdem mit Institutionen anderer Stufen sowie mit den Unternehmen und den Einrichtungen in den Bereichen Soziales, Gesundheit und Kunst zusammen, die Kandidaten auf eine Bachelorausbildung vorbereiten.
 
-Gerechtigkeit und Chancengleichheit
+###### Art. 9 Unterstützung der Wirtschaft, der Gemeinwesen und Institutionen in den Bereichen Soziales, Gesundheit, Kultur und Wissenschaft
 
-1
+<sup>1</sup> Die HES-SO Valais/Wallis trägt mit ihren Tätigkeiten in den Bereichen anwendungsorientierte Forschung und Entwicklung, Weiterbildung und Dienstleistungen, die sie allenfalls in Zusammenarbeit mit weiteren Partnern erbringt, zur Stärkung des wirtschaftlichen und zur Entwicklung des sozialen, gesundheitlichen, kulturellen und wissenschaftlichen Netzes des Kantons bei.
 
-Die HES-SO Valais/Wallis wendet das Gerechtigkeitsprinzip an.
+<sup>2</sup> Sie sorgt dafür, dass die Unternehmen und Institutionen sowie die Verwaltungen und weitere interessierte Kreise von den Kenntnissen, den Erfahrungen und vom Know-how der Fachhochschulen profitieren und so an der neuesten Entwicklung der Techniken und Methoden in den betroffenen Bereichen teilhaben können.
 
-2
+<sup>3</sup> Die HES-SO Valais/Wallis ermuntert ihr Personal, sich im regionalen Netz, namentlich in der Gesellschaft und in der Wirtschaft zu engagieren, sofern ihr das nicht zum Nachteil gereicht. Die Einzelheiten werden in der Verordnung über das Dienstverhältnis des Personals der HES-SO Valais/Wallis festgehalten.
 
-Sie setzt sich für die Chancengleichheit ein.
+###### Art. 10 Mitwirkung der Studierenden und des Personals
 
-Art. 8
+<sup>1</sup> Die Mitwirkung der Studierenden und des Personals in der HES-SO Valais/Wallis ist gewährleistet.
 
-Zusammenarbeit
+<sup>2</sup> Sie erfolgt konkret über die Mitwirkung von Vertretern in den partizipativen Instanzen der HES-SO und der HES-SO Valais/Wallis gemäss Artikel 14 der Interkantonalen Vereinbarung.
 
-Die HES-SO Valais/Wallis arbeitet mit den Hochschulen der HES-SO zusammen.
-1
+###### Art. 11 Geistiges Eigentum
 
-Die HES-SO Valais/Wallis arbeitet mit den Wissenschaftskreisen in der
-Schweiz und im Ausland zusammen, insbesondere mit den Institutionen derselben Stufe, den Hochschulen und den Universitätsinstituten.
-2
+<sup>1</sup> Die Bestimmungen über das geistige Eigentum gehen aus der Interkantonalen Vereinbarung hervor. Der Staatsrat führt sie auf dem Reglementsweg näher aus.
 
-In ihren Tätigkeitsgebieten arbeitet sie mit den verschiedenen betroffenen
-Akteuren, zu denen die Berufskreise, die Gemeinwesen und ihre Verwaltung
-gehören, zusammen, namentlich in Form von Dienstleistungen und anwendungsorientierter Forschung und Entwicklung.
-3
+###### Art. 12 Qualitätssicherung und Kontrolle
 
-Die HES-SO Valais/Wallis arbeitet ausserdem mit Institutionen anderer
-Stufen sowie mit den Unternehmen und den Einrichtungen in den Bereichen
-Soziales, Gesundheit und Kunst zusammen, die Kandidaten auf eine Bachelorausbildung vorbereiten.
-4
+<sup>1</sup> Die HES-SO Valais/Wallis wendet das Qualitätssicherungssystem der HES-SO an und hält die Qualitätsstandards ein, die von der HES-SO vorgegeben werden.
 
-Art. 9
+<sup>2</sup> Sie setzt die Bestimmungen über die interne Kontrolle um, die von der HES-SO erlassen werden.
 
-Unterstützung der Wirtschaft, der Gemeinwesen und Institutionen in den Bereichen Soziales, Gesundheit, Kultur und Wissenschaft
+# 3 Organisation
 
-Die HES-SO Valais/Wallis trägt mit ihren Tätigkeiten in den Bereichen anwendungsorientierte Forschung und Entwicklung, Weiterbildung und Dienstleistungen, die sie allenfalls in Zusammenarbeit mit weiteren Partnern erbringt, zur Stärkung des wirtschaftlichen und zur Entwicklung des sozialen,
-gesundheitlichen, kulturellen und wissenschaftlichen Netzes des Kantons
-bei.
-1
+###### Art. 13 Grundsätze
 
-Sie sorgt dafür, dass die Unternehmen und Institutionen sowie die Verwaltungen und weitere interessierte Kreise von den Kenntnissen, den Erfahrungen und vom Know-how der Fachhochschulen profitieren und so an der
-neuesten Entwicklung der Techniken und Methoden in den betroffenen Bereichen teilhaben können.
-2
+<sup>1</sup> Die HES-SO Valais/Wallis ist nach Bereichen strukturiert, in denen die Studiengänge desselben Typs zusammengefasst sind.
 
-4
+<sup>2</sup> Ein Bereich entspricht einer Organisationseinheit, deren Bezeichnung und Organisation von der Generaldirektion festgelegt wird.
 
-414.70
-Die HES-SO Valais/Wallis ermuntert ihr Personal, sich im regionalen Netz,
-namentlich in der Gesellschaft und in der Wirtschaft zu engagieren, sofern
-ihr das nicht zum Nachteil gereicht. Die Einzelheiten werden in der Verordnung über das Dienstverhältnis des Personals der HES-SO Valais/Wallis
-festgehalten.
-3
+###### Art. 14 Organe
 
-Art. 10
+<sup>1</sup> Die Organe der HES-SO Valais/Wallis sind:
 
-Mitwirkung der Studierenden und des Personals
+- a) die Generaldirektion;
+- b) der Kooperationsrat.
 
-Die Mitwirkung der Studierenden und des Personals in der HES-SO
-Valais/Wallis ist gewährleistet.
-1
+###### Art. 15 Generaldirektion
 
-Sie erfolgt konkret über die Mitwirkung von Vertretern in den partizipativen
-Instanzen der HES-SO und der HES-SO Valais/Wallis gemäss Artikel 14 der
-Interkantonalen Vereinbarung.
-2
+<sup>1</sup> Der Generaldirektion der HES-SO Valais/Wallis gehören der Direktor der HES-SO Valais/Wallis (nachfolgend: Direktor) und die Bereichsdirektoren an.
 
-Art. 11
+<sup>2</sup> Der Direktor wird nach Vormeinung des Rektorats der HES-SO vom Staatsrat angestellt; dieser legt seine Zuständigkeiten und sein Pflichtenheft fest.
 
-Geistiges Eigentum
+<sup>3</sup> Die Bereichsdirektoren werden nach Vormeinung des Direktors vom Staatsrat angestellt; dieser legt ihre Zuständigkeiten und ihr Pflichtenheft fest.
 
-Die Bestimmungen über das geistige Eigentum gehen aus der Interkantonalen Vereinbarung hervor. Der Staatsrat führt sie auf dem Reglementsweg
-näher aus.
-1
+<sup>4</sup> Die Generaldirektion sorgt für die Koordination zwischen den Bereichen und fördert die Interdisziplinarität und die Zusammenarbeit zwischen ihnen.
 
-Art. 12
+<sup>5</sup> Sie organisiert sich selbst und verfügt für die Erfüllung der Aufgaben, die ihr übertragen werden, über zentrale Dienste.
 
-Qualitätssicherung und Kontrolle
+###### Art. 16 Pflichten und Zuständigkeiten der Generaldirektion
 
-Die HES-SO Valais/Wallis wendet das Qualitätssicherungssystem der
-HES-SO an und hält die Qualitätsstandards ein, die von der HES-SO vorgegeben werden.
-1
+<sup>1</sup> Die Generaldirektion übt gemäss Artikel 40 der Interkantonalen Vereinbarung die Pflichten und die Zuständigkeiten aus, die ihr von der HES-SO übertragen werden.
 
-Sie setzt die Bestimmungen über die interne Kontrolle um, die von der
-HES-SO erlassen werden.
-2
+<sup>2</sup> Die Generaldirektion hat namentlich die Pflicht, für die HES-SO Valais/Wallis Folgendes zu gewährleisten:
 
-3 Organisation
-Art. 13
+- a) Erreichung der Zielsetzungen und Erfüllung des Leistungsauftrags, der sie an die HES-SO bindet;
+- b) Erfüllung der Aufgaben und Aufträge, die ihr direkt vom Staat Wallis übertragen werden.
 
-Grundsätze
+<sup>3</sup> Die Generaldirektion wirkt an der Ausarbeitung der vierjährigen Zielvereinbarung zwischen den Kantonen und der HES-SO und des darin vorgesehenen Finanz- und Entwicklungsplans mit.
 
-Die HES-SO Valais/Wallis ist nach Bereichen strukturiert, in denen die Studiengänge desselben Typs zusammengefasst sind.
-1
+<sup>4</sup> Der Direktor vertritt die HES-SO Valais/Wallis, insbesondere im Leitungsausschuss der HES SO und gegenüber dem Staat Wallis.
 
-Ein Bereich entspricht einer Organisationseinheit, deren Bezeichnung und
-Organisation von der Generaldirektion festgelegt wird.
-2
+<sup>5</sup> Jeder Bereichsdirektor der HES-SO Valais/Wallis vertritt die Organisationseinheit im entsprechenden Bereichsrat der HES-SO.
 
-5
+<sup>6</sup> Die Generaldirektion ist mit der Anstellung des Personals im Rahmen der Budgets, die von den zuständigen Behörden genehmigt werden, beauftragt. Die Fälle nach Artikel 15 Absätze 2 und 3 des vorliegenden Gesetzes bleiben vorbehalten.
 
-414.70
-Art. 14
-1
+<sup>7</sup> Die Generaldirektion kann für jeden Bereich einen Direktionsrat einsetzen. Dieser setzt sich aus dem Direktor, dem betreffenden Bereichsdirektor und den Verantwortlichen der Einheit zusammen.
 
-Organe
+<sup>8</sup> Die Generaldirektion entscheidet über alle Beschwerden, unter Vorbehalt von besonderen Bestimmungen.
 
-Die Organe der HES-SO Valais/Wallis sind:
+###### Art. 17 Kooperationsrat
 
-a)
-b)
+<sup>1</sup> Der Kooperationsrat der HES-SO Valais/Wallis setzt sich aus Mitgliedern zusammen, die alle Personalkategorien, alle Bereiche und die Studierenden vertreten und von diesen gewählt werden. Der Staatsrat legt ihre Anzahl und Aufteilung fest.
 
-die Generaldirektion;
-der Kooperationsrat.
+<sup>2</sup> Der Direktor und die Bereichsdirektoren nehmen mit beratender Stimme an den Sitzungen teil.
 
-Art. 15
+<sup>3</sup> Der Kooperationsrat organisiert sich selbst durch ein Reglement, das von der Generaldirektion genehmigt wird.
 
-Generaldirektion
+<sup>4</sup> Er tritt mindestens zweimal im Jahr zusammen und äussert sich konsultativ zu den Gegenständen, die ihm von der Generaldirektion unterbreitet werden, insbesondere die strategischen Ausrichtungen.
 
-Der Generaldirektion der HES-SO Valais/Wallis gehören der Direktor der
-HES-SO Valais/Wallis (nachfolgend: Direktor) und die Bereichsdirektoren
-an.
-1
+<sup>5</sup> Der Kooperationsrat kann Vorschläge zuhanden der Generaldirektion unterbreiten.
 
-Der Direktor wird nach Vormeinung des Rektorats der HES-SO vom
-Staatsrat angestellt; dieser legt seine Zuständigkeiten und sein Pflichtenheft
-fest.
-2
+# 4 Studierende
 
-Die Bereichsdirektoren werden nach Vormeinung des Direktors vom
-Staatsrat angestellt; dieser legt ihre Zuständigkeiten und ihr Pflichtenheft
-fest.
-3
+###### Art. 18 Studienorganisation
 
-Die Generaldirektion sorgt für die Koordination zwischen den Bereichen
-und fördert die Interdisziplinarität und die Zusammenarbeit zwischen ihnen.
-4
+<sup>1</sup> Die HES-SO Valais/Wallis wendet die Reglemente und Weisungen der HES-SO über die Bachelor- und Masterausbildungen an, die sie selbst oder in Zusammenarbeit mit anderen Hochschulen anbietet.
 
-Sie organisiert sich selbst und verfügt für die Erfüllung der Aufgaben, die
-ihr übertragen werden, über zentrale Dienste.
-5
+<sup>2</sup> Sofern Platz vorhanden ist, können Hörer an der HES-SO Valais/Wallis gewisse Vorlesungen besuchen, ohne immatrikuliert zu sein.
 
-Art. 16
+###### Art. 19 Studiengebühren - Kostenbeteiligungen
 
-Pflichten und Zuständigkeiten der Generaldirektion
+<sup>1</sup> Die Generaldirektion wendet für die Gebühren, die bei den Kandidaten für die Aufnahme in die Bachelor- und Masterstudiengänge und bei den immatrikulierten Studierenden erhoben werden, die diesbezüglichen reglementarischen Bestimmungen der HES-SO an.
 
-Die Generaldirektion übt gemäss Artikel 40 der Interkantonalen Vereinbarung die Pflichten und die Zuständigkeiten aus, die ihr von der HES-SO
-übertragen werden.
-1
+<sup>2</sup> Die HES-SO Valais/Wallis erhebt ebenfalls Beteiligungen an den Studienkosten für gewisse Leistungen. Die Generaldirektion legt die Beträge fest und veröffentlicht sie.
 
-Die Generaldirektion hat namentlich die Pflicht, für die HES-SO Valais/Wallis Folgendes zu gewährleisten:
-2
+###### Art. 20 Zweisprachigkeit und Mobilität
 
-a)
-b)
+<sup>1</sup> Die HES-SO Valais/Wallis unterstützt die Zweisprachigkeit und stellt Vorlesungen in beiden Amtssprachen sicher, sofern die Zahl der Studierenden die kritische Masse erreicht.
 
-Erreichung der Zielsetzungen und Erfüllung des Leistungsauftrags, der
-sie an die HES-SO bindet;
-Erfüllung der Aufgaben und Aufträge, die ihr direkt vom Staat Wallis
-übertragen werden.
+<sup>2</sup> Sie fördert die Mobilität der Studierenden innerhalb der HES-SO, in der Schweiz und im Ausland.
 
-Die Generaldirektion wirkt an der Ausarbeitung der vierjährigen Zielvereinbarung zwischen den Kantonen und der HES-SO und des darin vorgesehenen Finanz- und Entwicklungsplans mit.
-3
+###### Art. 21 Diplome
 
-Der Direktor vertritt die HES-SO Valais/Wallis, insbesondere im Leitungsausschuss der HES SO und gegenüber dem Staat Wallis.
-4
+<sup>1</sup> Die Bachelor- und Masterdiplome, die von der HES-SO Valais/Wallis ausgestellt werden, werden vom Rektor der HES-SO und von einem Mitglied der Generaldirektion der HES-SO Valais/Wallis unterzeichnet.
 
-6
+# 5 Personal
 
-414.70
-Jeder Bereichsdirektor der HES-SO Valais/Wallis vertritt die Organisationseinheit im entsprechenden Bereichsrat der HES-SO.
-5
+###### Art. 22 Grundsätze
 
-Die Generaldirektion ist mit der Anstellung des Personals im Rahmen der
-Budgets, die von den zuständigen Behörden genehmigt werden, beauftragt.
-Die Fälle nach Artikel 15 Absätze 2 und 3 des vorliegenden Gesetzes bleiben vorbehalten.
-6
+<sup>1</sup> Die HES-SO Valais/Wallis ist Arbeitgeber des Personals der Schule. Diesem gehören an:
 
-Die Generaldirektion kann für jeden Bereich einen Direktionsrat einsetzen.
-Dieser setzt sich aus dem Direktor, dem betreffenden Bereichsdirektor und
-den Verantwortlichen der Einheit zusammen.
-7
+- a) das Lehr- und Forschungspersonal;
+- b) das administrative und technische Personal.
 
-Die Generaldirektion entscheidet über alle Beschwerden, unter Vorbehalt
-von besonderen Bestimmungen.
-8
+<sup>2</sup> Sie schliesst ihr Personal der Pensionskasse des Staates Wallis (PKWAL) an.
 
-Art. 17
+###### Art. 23 Lehr- und Forschungspersonal
 
-Kooperationsrat
+<sup>1</sup> Das Lehr- und Forschungspersonal der HES-SO Valais/Wallis setzt sich zusammen aus:
 
-Der Kooperationsrat der HES-SO Valais/Wallis setzt sich aus Mitgliedern
-zusammen, die alle Personalkategorien, alle Bereiche und die Studierenden
-vertreten und von diesen gewählt werden. Der Staatsrat legt ihre Anzahl und
-Aufteilung fest.
-1
+- a) dem Lehrkörper;
+- b) dem Mittelbau.
 
-Der Direktor und die Bereichsdirektoren nehmen mit beratender Stimme an
-den Sitzungen teil.
-2
+<sup>2</sup> Das Dienstverhältnis und das Gehalt dieses Personals werden nach Kategorien in einer Verordnung des Staatsrates festgelegt. Dabei stützt er sich namentlich auf die Grundsätze des Gesetzes über das Personal des Staates Wallis. Die Bestimmungen der HES-SO über die Qualifikation für die Anstellung, über die Funktionen und über die Aufgaben des Lehr- und Forschungspersonals bleiben vorbehalten.
 
-Der Kooperationsrat organisiert sich selbst durch ein Reglement, das von
-der Generaldirektion genehmigt wird.
-3
+<sup>3</sup> Die Generaldirektion stellt die Mitglieder des Lehrkörpers und des Mittelbaus an. Die Zuständigkeiten des Staatsrates bleiben vorbehalten.
 
-Er tritt mindestens zweimal im Jahr zusammen und äussert sich konsultativ
-zu den Gegenständen, die ihm von der Generaldirektion unterbreitet werden, insbesondere die strategischen Ausrichtungen.
-4
+<sup>4</sup> Sie kann deren Anstellung mit dem Einverständnis des Staatsrates über das Pensionsalter hinaus verlängern.
 
-Der Kooperationsrat kann Vorschläge zuhanden der Generaldirektion unterbreiten.
-5
+###### Art. 24 Administratives und technisches Personal
 
-4 Studierende
-Art. 18
+<sup>1</sup> Das Dienstverhältnis und das Gehalt des administrativen und technischen Personals werden nach Kategorien in einer Verordnung des Staatsrates festgelegt. Dabei stützt er sich auf die Grundsätze des Gesetzes über das Personal des Staates Wallis und die dazugehörigen Ausführungsbestimmungen.
 
-Studienorganisation
+<sup>2</sup> Die Generaldirektion stellt das administrative und technische Personal, die Praktikanten und die Lernenden an.
 
-Die HES-SO Valais/Wallis wendet die Reglemente und Weisungen der
-HES-SO über die Bachelor- und Masterausbildungen an, die sie selbst oder
-in Zusammenarbeit mit anderen Hochschulen anbietet.
-1
+###### Art. 25 Sozialpartnerschaft
 
-Sofern Platz vorhanden ist, können Hörer an der HES-SO Valais/Wallis
-gewisse Vorlesungen besuchen, ohne immatrikuliert zu sein.
-2
+<sup>1</sup> Der Staatsrat beziehungsweise die Direktion der HES-SO Valais/Wallis hört die anerkannten Vertreter der Sozialpartner bei Entscheiden und Gesetzesbestimmungen, die bedeutende Auswirkungen für das Personal haben, an und informiert sie darüber.
 
-7
+<sup>2</sup> Die HES-SO Valais/Wallis kann analog zu Artikel 7 des Gesetzes über das Personal des Staates Wallis Partnerschaftsvereinbarungen mit den Personalverbänden abschliessen.
 
-414.70
-Art. 19
+# 6 Finanzierungsbestimmungen
 
-Studiengebühren - Kostenbeteiligungen
+###### Art. 26 Grundsätze
 
-Die Generaldirektion wendet für die Gebühren, die bei den Kandidaten für
-die Aufnahme in die Bachelor- und Masterstudiengänge und bei den immatrikulierten Studierenden erhoben werden, die diesbezüglichen reglementarischen Bestimmungen der HES-SO an.
-1
+<sup>1</sup> Die HES-SO Valais/Wallis wird nach dem Finanzmodell, das in der Interkantonalen Vereinbarung festgelegt ist, finanziert.
 
-Die HES-SO Valais/Wallis erhebt ebenfalls Beteiligungen an den Studienkosten für gewisse Leistungen. Die Generaldirektion legt die Beträge fest
-und veröffentlicht sie.
-2
+<sup>2</sup> Die HES-SO Valais/Wallis wird einerseits mit einem Leistungsauftrag, der ihr vom Rektorat der HES-SO erteilt wird, und andererseits mit einer Leistungsvereinbarung, die ihr vom Staat Wallis erteilt wird, geführt. Gegenstand des Leistungsauftrags ist die Erfüllung der Fachhochschulaufgaben, während sich die kantonale Leistungsvereinbarung auf die zusätzlichen Aufgaben im Sinne von Artikel 1 Absatz 5 des vorliegenden Gesetzes sowie auf die Durchführung von Projekten, die zur kantonalen Strategie gehören, bezieht.
 
-Art. 20
+<sup>3</sup> Die HES-SO Valais/Wallis verwaltet ihre Mittel und beachtet in ihrem Budget und ihrer Rechnung die Aufteilung auf die verschiedenen Bereiche und die zentralen Dienste.
 
-Zweisprachigkeit und Mobilität
+<sup>4</sup> Der Staatsrat veröffentlicht auf dem Verordnungsweg die Bestimmungen über die Modalitäten zur Anwendung des Leistungsauftrags. Er bestimmt namentlich das Verfahren bezüglich Controllingberichte und Kreditübertragung/Reservefonds und legt die entsprechenden finanziellen Zuständigkeiten fest.
 
-Die HES-SO Valais/Wallis unterstützt die Zweisprachigkeit und stellt Vorlesungen in beiden Amtssprachen sicher, sofern die Zahl der Studierenden die
-kritische Masse erreicht.
-1
+<sup>5</sup> Die HES-SO Valais/Wallis erstellt namentlich die folgenden Unterlagen, die dem Staatsrat durch das Departement zur Information übermittelt werden:
 
-Sie fördert die Mobilität der Studierenden innerhalb der HES-SO, in der
-Schweiz und im Ausland.
-2
+- a) einen langfristigen strategischen Plan, der periodisch aktualisiert wird;
+- b) ein Budget innerhalb eines mehrjährigen Finanzplans;
+- c) einen jährlichen Tätigkeitsbericht, der die Rechnung des vergangenen Jahres und die Bilanz sowie Informationen über die Umsetzung der zwischen dem Staat Wallis und der HES-SO Valais/Wallis abgeschlossenen Leistungsvereinbarung enthält.
 
-Art. 21
+###### Art. 27 Finanzielle Zuständigkeiten der Organe der HES-SO Valais/Wallis
 
-Diplome
+<sup>1</sup> Der Staatsrat legt im Rahmen der Autonomie, über welche die Schule aufgrund ihrer Rechtsstellung verfügt, und auf Antrag der Generaldirektion die finanziellen Zuständigkeiten der Organe der HES-SO Valais/Wallis fest.
 
-Die Bachelor- und Masterdiplome, die von der HES-SO Valais/Wallis ausgestellt werden, werden vom Rektor der HES-SO und von einem Mitglied
-der Generaldirektion der HES-SO Valais/Wallis unterzeichnet.
-1
+###### Art. 28 Rechnungsführung und Buchhaltung
 
-5 Personal
-Art. 22
+<sup>1</sup> Die HES-SO Valais/Wallis wendet für die Rechnungsführung die Verfahren und den Rechnungslegungsstandard an, die von der HES-SO beschlossen werden. Ihr Buchhaltungssystem ist gemäss Artikel 51 Absatz 3 der Interkantonalen Vereinbarung von der kantonalen Buchhaltung unabhängig.
 
-Grundsätze
+<sup>2</sup> Sie stattet sich mit den nötigen Instrumenten für die Geschäftsführung aus und informiert das Departement über ihre Ausrichtung, ihre Geschäftsführung und ihre Ergebnisse.
 
-Die HES-SO Valais/Wallis ist Arbeitgeber des Personals der Schule. Diesem gehören an:
-1
+<sup>3</sup> Sie ist für ihre Kassenführung verantwortlich. Sie kann Bankdarlehen aufnehmen. Für Darlehen von insgesamt über einer Million Franken braucht sie allerdings eine Bewilligung des Staatsrates. Der Staatsrat bürgt für Darlehen der HES-SO Valais/Wallis bis insgesamt vier Millionen Franken. Für die Garantie von Darlehen, die diesen Gesamtbetrag übersteigen, braucht es die Bewilligung des Grossen Rates.
 
-a)
-b)
+<sup>4</sup> Die HES-SO Valais/Wallis kann namentlich für strategische Projekte und zum Ausgleich von Schwankungen im Zusammenhang mit den Tätigkeiten über eine Reserve verfügen. Diese Reserve wird aus früheren Ertrags- oder Aufwandüberschüssen gespeist, die ihr verrechnet, auf das folgende Rechnungsjahr übertragen und in der Bilanz auf einem besonderen Konto mit dem Namen "Reservefonds" unter den Eigenmitteln verbucht werden.
 
-das Lehr- und Forschungspersonal;
-das administrative und technische Personal.
+<sup>5</sup> Sie verbucht auf ihren Konten den gesamten Aufwand und Ertrag sowie alle Ausgaben und Einnahmen für den Betrieb und die Investitionen, welche zugunsten des Staates getätigt werden.
 
-Sie schliesst ihr Personal der Pensionskasse des Staates Wallis (PKWAL)
-an.
-2
+<sup>6</sup> Sie führt eine einheitliche analytische Buchhaltung, deren Modalitäten in einem von der HES-SO herausgegebenen Kostenrechnungshandbuch festgehalten werden.
 
-8
+###### Art. 29 Revision
 
-414.70
-Art. 23
+<sup>1</sup> Die Buchhaltung der HES-SO Valais/Wallis wird zusätzlich zur Buchhaltungsrevision, die von einer von der HES-SO beauftragten Revisionsstelle ausgeführt wird, jährlich vom Kantonalen Finanzinspektorat revidiert.
 
-Lehr- und Forschungspersonal
+<sup>2</sup> Der Staatsrat kann eine externe Revisionsstelle in Anspruch nehmen.
 
-Das Lehr- und Forschungspersonal der HES-SO Valais/Wallis setzt sich
-zusammen aus:
-1
+###### Art. 30 Mittel
 
-a)
-b)
+<sup>1</sup> Die HES-SO Valais/Wallis verfügt über folgende Mittel:
 
-dem Lehrkörper;
-dem Mittelbau.
+- a) Beträge von der HES-SO:
+  -  Beträge für die Grundausbildung,
+  -  Beträge für weitere Fachhochschulaufgaben,
+  -  Beträge für die Bereitstellung der Gebäude;
+- b) \* Beträge, die vom Kanton überwiesen und gemäss Leistungsverträgen geregelt werden für:
+  -  die Finanzierung der Kosten im Zusammenhang mit den örtlichen Besonderheiten, namentlich die Zweisprachigkeit, und den besonderen kantonalen Aufgaben,
+  -  die Finanzierung der Forschungstätigkeiten und weiteren Aufgaben, die zur kantonalen Strategie gehören;
+- c) Beträge, die direkt bei der HES-SO Valais/Wallis erhoben werden:
+  -  Studiengebühren und Kostenbeteiligungen, die von den Studierenden entrichtet werden,
+  -  Einkommen aus den Tätigkeiten ausserhalb des Bereichs der Grundausbildung,
+  -  Schenkungen und Vermächtnisse,
+  -  weitere Erträge aus Mäzenat und Sponsoring.
 
-Das Dienstverhältnis und das Gehalt dieses Personals werden nach Kategorien in einer Verordnung des Staatsrates festgelegt. Dabei stützt er sich
-namentlich auf die Grundsätze des Gesetzes über das Personal des Staates
-Wallis. Die Bestimmungen der HES-SO über die Qualifikation für die Anstellung, über die Funktionen und über die Aufgaben des Lehr- und Forschungspersonals bleiben vorbehalten.
-2
+<sup>2</sup> Die Finanzierungen nach Absatz 1 Buchstabe b werden im Budget der HES-SO ausgewiesen.
 
-Die Generaldirektion stellt die Mitglieder des Lehrkörpers und des Mittelbaus an. Die Zuständigkeiten des Staatsrates bleiben vorbehalten.
-3
+<sup>3</sup> Die HES-SO Valais/Wallis sucht aktiv zusätzliche öffentliche, institutionelle und private Geldquellen.
 
-Sie kann deren Anstellung mit dem Einverständnis des Staatsrates über
-das Pensionsalter hinaus verlängern.
-4
+###### Art. 31 Beteiligung der Standortgemeinden \*
 
-Art. 24
+<sup>1</sup> Die Beteiligungen der Standortgemeinden werden im Gesetz zur Standortbestimmung der kantonalen Bildungs- und Forschungsinstitutionen der Tertiärstufe und über den Beitrag der Standortgemeinden festgehalten. \*
 
-Administratives und technisches Personal
+###### Art. 32 Investitionen
 
-Das Dienstverhältnis und das Gehalt des administrativen und technischen
-Personals werden nach Kategorien in einer Verordnung des Staatsrates
-festgelegt. Dabei stützt er sich auf die Grundsätze des Gesetzes über das
-Personal des Staates Wallis und die dazugehörigen Ausführungsbestimmungen.
-1
+<sup>1</sup> Die Investitionen, darunter die Ausrüstungen, abzüglich der Beteiligungen der Standortgemeinden, der HES-SO und des Bundes, gehen zulasten des Staates Wallis. Der Begriff der Investition wird in einer Verordnung des Staatsrates festgelegt.
 
-Die Generaldirektion stellt das administrative und technische Personal, die
-Praktikanten und die Lernenden an.
-2
+<sup>2</sup> Die Ausgaben für diesen Posten werden dem Grossen Rat im Rahmen des Budgets unterbreitet.
 
-Art. 25
+###### Art. 33 Finanzierung der Bachelor- und Masterstudiengänge, die in beiden Amtssprachen angeboten werden
 
-Sozialpartnerschaft
+<sup>1</sup> Der Staat Wallis stellt die Übernahme allfälliger Mehrkosten, die aus dem Angebot der FH-Grundausbildung in beiden Amtssprachen entstehen, sicher.
 
-Der Staatsrat beziehungsweise die Direktion der HES-SO Valais/Wallis
-hört die anerkannten Vertreter der Sozialpartner bei Entscheiden und Gesetzesbestimmungen, die bedeutende Auswirkungen für das Personal haben,
-an und informiert sie darüber.
-1
+# 7 Dem Kanton vorbehaltene Zuständigkeiten
 
-Die HES-SO Valais/Wallis kann analog zu Artikel 7 des Gesetzes über das
-Personal des Staates Wallis Partnerschaftsvereinbarungen mit den Personalverbänden abschliessen.
-2
+###### Art. 34 Kompetenzen des Staatsrates
 
-9
+<sup>1</sup> Soweit das kantonale Recht nicht eine andere Behörde bezeichnet, übt der Staatsrat alle Kompetenzen aus, die den Kantonen durch die Interkantonale Vereinbarung vorbehalten sind.
 
-414.70
-6 Finanzierungsbestimmungen
-Art. 26
+<sup>2</sup> Der Staatsrat ist insbesondere für Folgendes zuständig:
 
-Grundsätze
+- a) er genehmigt die Vorschläge des Departements im Rahmen der vierjährigen Zielvereinbarung;
+- b) er überträgt der HES-SO Valais/Wallis allenfalls die Ausführung zusätzlicher Aufgaben;
+- c) er stellt nach Vormeinung des Rektorats der HES-SO den Direktor der HES-SO Valais/Wallis an;
+- d) er stellt nach Vormeinung des Direktors der HES-SO Valais/Wallis die übrigen Mitglieder der Generaldirektion an;
+- e) er genehmigt den Betrag der finanziellen Beteiligungen des Kantons Wallis am Budget der HES-SO;
+- f) er genehmigt den Betrag der finanziellen Beteiligungen des Kantons Wallis an der HES-SO Valais/Wallis.
 
-Die HES-SO Valais/Wallis wird nach dem Finanzmodell, das in der Interkantonalen Vereinbarung festgelegt ist, finanziert.
-1
+<sup>3</sup> Der Staatsrat setzt für bestimmte Aufgaben einen strategischen Rat ein und bezeichnet dessen Mitglieder.
 
-Die HES-SO Valais/Wallis wird einerseits mit einem Leistungsauftrag, der
-ihr vom Rektorat der HES-SO erteilt wird, und andererseits mit einer Leistungsvereinbarung, die ihr vom Staat Wallis erteilt wird, geführt. Gegenstand
-des Leistungsauftrags ist die Erfüllung der Fachhochschulaufgaben, während sich die kantonale Leistungsvereinbarung auf die zusätzlichen Aufgaben im Sinne von Artikel 1 Absatz 5 des vorliegenden Gesetzes sowie auf
-die Durchführung von Projekten, die zur kantonalen Strategie gehören, bezieht.
-2
+<sup>4</sup> Der Staatsrat kann dem Departement aufgrund einer Verordnung gewisse Kompetenzen delegieren, die nicht in Absatz 2 Buchstaben a bis f erwähnt sind.
 
-Die HES-SO Valais/Wallis verwaltet ihre Mittel und beachtet in ihrem Budget und ihrer Rechnung die Aufteilung auf die verschiedenen Bereiche und
-die zentralen Dienste.
-3
+<sup>5</sup> Der Staatsrat legt die Modalitäten der örtlichen besonderen Voraussetzungen auf dem Verordnungsweg fest.
 
-Der Staatsrat veröffentlicht auf dem Verordnungsweg die Bestimmungen
-über die Modalitäten zur Anwendung des Leistungsauftrags. Er bestimmt namentlich
-das
-Verfahren
-bezüglich
-Controllingberichte
-und
-Kreditübertragung/Reservefonds und legt die entsprechenden finanziellen
-Zuständigkeiten fest.
-4
+###### Art. 35 Budget
 
-Die HES-SO Valais/Wallis erstellt namentlich die folgenden Unterlagen, die
-dem Staatsrat durch das Departement zur Information übermittelt werden:
-5
+<sup>1</sup> Die kantonalen finanziellen Beteiligungen an der HES-SO und an der HES-SO Valais/Wallis werden im Rahmen des Budgets dem Grossen Rat zur Genehmigung unterbreitet.
 
-a)
-b)
-c)
+###### Art. 36 Berichte des Staatsrates
 
-einen langfristigen strategischen Plan, der periodisch aktualisiert wird;
-ein Budget innerhalb eines mehrjährigen Finanzplans;
-einen jährlichen Tätigkeitsbericht, der die Rechnung des vergangenen
-Jahres und die Bilanz sowie Informationen über die Umsetzung der
-zwischen dem Staat Wallis und der HES-SO Valais/Wallis abgeschlossenen Leistungsvereinbarung enthält.
+<sup>1</sup> Der Staatsrat richtet jedes Jahr einen Tätigkeitsbericht über die strategischen Ziele der HES-SO und ihre Erreichung, die Bewertung der Ergebnisse der Zielvereinbarung, das jährliche Budget, die Rechnung und die Ergebnisse der HES-SO an den Grossen Rat.
 
-Art. 27
+# 8 Rechtsmittel
 
-Finanzielle Zuständigkeiten der Organe der HES-SO Valais/
-Wallis
+###### Art. 37 Instanz und Verfahren
 
-Der Staatsrat legt im Rahmen der Autonomie, über welche die Schule aufgrund ihrer Rechtsstellung verfügt, und auf Antrag der Generaldirektion die
-finanziellen Zuständigkeiten der Organe der HES-SO Valais/Wallis fest.
-1
+<sup>1</sup> Die Kandidaten und Studierenden können eine Einsprache an die Entscheidungsbehörde richten.
 
-10
+<sup>2</sup> Die Beschwerden im Zusammenhang mit den Aufträgen der HES-SO werden in erster Instanz durch die Generaldirektion der HES-SO Valais/Wallis und in der Folge durch die Rekurskommission der HES-SO behandelt.
 
-414.70
-Art. 28
+<sup>3</sup> Die übrigen Beschwerden, die mit der Anwendung des vorliegenden Gesetzes im Zusammenhang stehen, werden in erster Instanz dem Staatsrat unterbreitet. Das Verfahren wird im Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
 
-Rechnungsführung und Buchhaltung
+# 9 Übergangs- und Schlussbestimmungen
 
-Die HES-SO Valais/Wallis wendet für die Rechnungsführung die Verfahren
-und den Rechnungslegungsstandard an, die von der HES-SO beschlossen
-werden. Ihr Buchhaltungssystem ist gemäss Artikel 51 Absatz 3 der Interkantonalen Vereinbarung von der kantonalen Buchhaltung unabhängig.
-1
+###### Art. 38 Übergangsbestimmungen
 
-Sie stattet sich mit den nötigen Instrumenten für die Geschäftsführung aus
-und informiert das Departement über ihre Ausrichtung, ihre Geschäftsführung und ihre Ergebnisse.
-2
+<sup>1</sup> Die Verfahren, die beim Inkrafttreten des vorliegenden Gesetzes hängig sind, werden weiterhin nach altem Recht geregelt.
 
-Sie ist für ihre Kassenführung verantwortlich. Sie kann Bankdarlehen aufnehmen. Für Darlehen von insgesamt über einer Million Franken braucht sie
-allerdings eine Bewilligung des Staatsrates. Der Staatsrat bürgt für Darlehen
-der HES-SO Valais/Wallis bis insgesamt vier Millionen Franken. Für die Garantie von Darlehen, die diesen Gesamtbetrag übersteigen, braucht es die
-Bewilligung des Grossen Rates.
-3
+<sup>2</sup> Der Betrag, der sich beim Inkrafttreten des vorliegenden Gesetzes im Fonds "Aufträge" befindet, wird in den Reservefonds gemäss Artikel 28 Absatz 4 des vorliegenden Gesetzes überführt.
 
-Die HES-SO Valais/Wallis kann namentlich für strategische Projekte und
-zum Ausgleich von Schwankungen im Zusammenhang mit den Tätigkeiten
-über eine Reserve verfügen. Diese Reserve wird aus früheren Ertrags- oder
-Aufwandüberschüssen gespeist, die ihr verrechnet, auf das folgende Rechnungsjahr übertragen und in der Bilanz auf einem besonderen Konto mit
-dem Namen "Reservefonds" unter den Eigenmitteln verbucht werden.
-4
+###### Art. 39 Ausführungsbestimmungen
 
-Sie verbucht auf ihren Konten den gesamten Aufwand und Ertrag sowie alle Ausgaben und Einnahmen für den Betrieb und die Investitionen, welche
-zugunsten des Staates getätigt werden.
-5
+<sup>1</sup> Der Staatsrat erlässt auf dem Verordnungs- und Reglementsweg alle nötigen Ausführungsbestimmungen zum vorliegenden Gesetz.
 
-Sie führt eine einheitliche analytische Buchhaltung, deren Modalitäten in einem von der HES-SO herausgegebenen Kostenrechnungshandbuch festgehalten werden.
-6
+###### Art. 40 Änderungen
 
-Art. 29
+<sup>1</sup> Das Gesetz zur Standortbestimmung und Beteiligung der Standortgemeinden für die kantonalen Schulen der tertiären Stufe vom 11. November 1999 wird geändert.
 
-Revision
+<sup>2</sup> Das Gesetz über die Besoldung des Lehrpersonals der Lehranstalten für eine höhere berufliche Ausbildung vom 17. November 1988 wird geändert.
 
-Die Buchhaltung der HES-SO Valais/Wallis wird zusätzlich zur Buchhaltungsrevision, die von einer von der HES-SO beauftragten Revisionsstelle
-ausgeführt wird, jährlich vom Kantonalen Finanzinspektorat revidiert.
-1
+<sup>3</sup> Der Staatsrat wird beauftragt, die kantonalen Bestimmungen von niedrigerer Stufe entsprechend abzuändern.
 
-2
+###### Art. 41 Aufhebung bisherigen Rechts
 
-Der Staatsrat kann eine externe Revisionsstelle in Anspruch nehmen.
+<sup>1</sup> Alle Bestimmungen, die dem vorliegenden Gesetz zuwiderlaufen, werden aufgehoben, insbesondere:
 
-Art. 30
-1
+- a) das Ausführungsgesetz über die Fachhochschule Wallis (FH Wallis) vom 22. September 1999;
+- b) das Gesetz zur Schaffung der Fachhochschule Wallis für Gesundheit und Soziale Arbeit (FHW-GS) vom 22. März 2002;
+- c) das Gesetz über das Dienstverhältnis des Personals der Fachhochschule Wallis (FH Wallis) vom 26. Juni 2000.
 
-Mittel
+###### Art. 42 Referendum und Inkrafttreten
 
-Die HES-SO Valais/Wallis verfügt über folgende Mittel:
+<sup>1</sup> Das vorliegende Gesetz untersteht dem fakultativen Referendum.
 
-a)
+<sup>2</sup> Der Staatsrat bestimmt das Inkrafttreten des vorliegenden Gesetzes. Er kann für die verschiedenen Bestandteile des vorliegenden Gesetzes ein differenziertes Inkrafttreten vorsehen.
 
-Beträge von der HES-SO:
-1.
-Beträge für die Grundausbildung,
-11
+CSW BO/Abl. 50/2012, 52/2014
 
-414.70
+# Änderungstabelle - Nach Beschluss
 
-b)
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 16.11.2012 | 01.01.2015 | Erlass | Erstfassung | BO/Abl. 50/2012, 52/2014 |
+| 15.05.2024 | 01.01.2026 | Art. 4 Abs. 3 | eingefügt | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 30 Abs. 1, b) | geändert | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 31 | Titel geändert | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 31 Abs. 1 | geändert | RO/AGS 2024-107 |
 
-c)
+# Änderungstabelle - Nach Artikel
 
-2.
-Beträge für weitere Fachhochschulaufgaben,
-3.
-Beträge für die Bereitstellung der Gebäude;
-Beträge, die vom Kanton gemäss der Leistungsvereinbarung und von
-den Standortgemeinden überwiesen werden für:
-1.
-die Finanzierung der Kosten im Zusammenhang mit den örtlichen Besonderheiten, namentlich die Zweisprachigkeit, und den
-besonderen kantonalen Aufgaben,
-2.
-die Finanzierung der Forschungstätigkeiten und weiteren Aufgaben, die zur kantonalen Strategie gehören;
-Beträge, die direkt bei der HES-SO Valais/Wallis erhoben werden:
-1.
-Studiengebühren und Kostenbeteiligungen, die von den Studierenden entrichtet werden,
-2.
-Einkommen aus den Tätigkeiten ausserhalb des Bereichs der
-Grundausbildung,
-3.
-Schenkungen und Vermächtnisse,
-4.
-weitere Erträge aus Mäzenat und Sponsoring.
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 16.11.2012 | 01.01.2015 | Erstfassung | BO/Abl. 50/2012, 52/2014 |
+| Art. 4 Abs. 3 | 15.05.2024 | 01.01.2026 | eingefügt | RO/AGS 2024-107 |
+| Art. 30 Abs. 1, b) | 15.05.2024 | 01.01.2026 | geändert | RO/AGS 2024-107 |
+| Art. 31 | 15.05.2024 | 01.01.2026 | Titel geändert | RO/AGS 2024-107 |
+| Art. 31 Abs. 1 | 15.05.2024 | 01.01.2026 | geändert | RO/AGS 2024-107 |
 
-Die Finanzierungen nach Absatz 1 Buchstabe b werden im Budget der
-HES-SO ausgewiesen.
-2
-
-Die HES-SO Valais/Wallis sucht aktiv zusätzliche öffentliche, institutionelle
-und private Geldquellen.
-3
-
-Art. 31
-
-Beteiligung der Standortgemeinden
-
-Die Beteiligungen der Standortgemeinden werden im Gesetz zur Standortbestimmung und Beteiligung der Standortgemeinden für die kantonalen
-Schulen der tertiären Stufe festgehalten.
-1
-
-Art. 32
-
-Investitionen
-
-Die Investitionen, darunter die Ausrüstungen, abzüglich der Beteiligungen
-der Standortgemeinden, der HES-SO und des Bundes, gehen zulasten des
-Staates Wallis. Der Begriff der Investition wird in einer Verordnung des
-Staatsrates festgelegt.
-1
-
-Die Ausgaben für diesen Posten werden dem Grossen Rat im Rahmen des
-Budgets unterbreitet.
-2
-
-12
-
-414.70
-Art. 33
-
-Finanzierung der Bachelor- und Masterstudiengänge, die in beiden Amtssprachen angeboten werden
-
-Der Staat Wallis stellt die Übernahme allfälliger Mehrkosten, die aus dem
-Angebot der FH-Grundausbildung in beiden Amtssprachen entstehen, sicher.
-1
-
-7 Dem Kanton vorbehaltene Zuständigkeiten
-Art. 34
-
-Kompetenzen des Staatsrates
-
-Soweit das kantonale Recht nicht eine andere Behörde bezeichnet, übt der
-Staatsrat alle Kompetenzen aus, die den Kantonen durch die Interkantonale
-Vereinbarung vorbehalten sind.
-1
-
-2
-
-Der Staatsrat ist insbesondere für Folgendes zuständig:
-
-a)
-b)
-c)
-d)
-e)
-f)
-
-er genehmigt die Vorschläge des Departements im Rahmen der vierjährigen Zielvereinbarung;
-er überträgt der HES-SO Valais/Wallis allenfalls die Ausführung zusätzlicher Aufgaben;
-er stellt nach Vormeinung des Rektorats der HES-SO den Direktor der
-HES-SO Valais/Wallis an;
-er stellt nach Vormeinung des Direktors der HES-SO Valais/Wallis die
-übrigen Mitglieder der Generaldirektion an;
-er genehmigt den Betrag der finanziellen Beteiligungen des Kantons
-Wallis am Budget der HES-SO;
-er genehmigt den Betrag der finanziellen Beteiligungen des Kantons
-Wallis an der HES-SO Valais/Wallis.
-
-Der Staatsrat setzt für bestimmte Aufgaben einen strategischen Rat ein
-und bezeichnet dessen Mitglieder.
-3
-
-Der Staatsrat kann dem Departement aufgrund einer Verordnung gewisse
-Kompetenzen delegieren, die nicht in Absatz 2 Buchstaben a bis f erwähnt
-sind.
-4
-
-Der Staatsrat legt die Modalitäten der örtlichen besonderen Voraussetzungen auf dem Verordnungsweg fest.
-5
-
-13
-
-414.70
-Art. 35
-
-Budget
-
-Die kantonalen finanziellen Beteiligungen an der HES-SO und an der HESSO Valais/Wallis werden im Rahmen des Budgets dem Grossen Rat zur Genehmigung unterbreitet.
-1
-
-Art. 36
-
-Berichte des Staatsrates
-
-Der Staatsrat richtet jedes Jahr einen Tätigkeitsbericht über die strategischen Ziele der HES-SO und ihre Erreichung, die Bewertung der Ergebnisse
-der Zielvereinbarung, das jährliche Budget, die Rechnung und die Ergebnisse der HES-SO an den Grossen Rat.
-1
-
-8 Rechtsmittel
-Art. 37
-
-Instanz und Verfahren
-
-Die Kandidaten und Studierenden können eine Einsprache an die Entscheidungsbehörde richten.
-1
-
-Die Beschwerden im Zusammenhang mit den Aufträgen der HES-SO werden in erster Instanz durch die Generaldirektion der HES-SO Valais/Wallis
-und in der Folge durch die Rekurskommission der HES-SO behandelt.
-2
-
-Die übrigen Beschwerden, die mit der Anwendung des vorliegenden Gesetzes im Zusammenhang stehen, werden in erster Instanz dem Staatsrat
-unterbreitet. Das Verfahren wird im Gesetz über das Verwaltungsverfahren
-und die Verwaltungsrechtspflege geregelt.
-3
-
-9 Übergangs- und Schlussbestimmungen
-Art. 38
-
-Übergangsbestimmungen
-
-Die Verfahren, die beim Inkrafttreten des vorliegenden Gesetzes hängig
-sind, werden weiterhin nach altem Recht geregelt.
-1
-
-Der Betrag, der sich beim Inkrafttreten des vorliegenden Gesetzes im
-Fonds "Aufträge" befindet, wird in den Reservefonds gemäss Artikel 28 Absatz 4 des vorliegenden Gesetzes überführt.
-2
-
-14
-
-414.70
-Art. 39
-
-Ausführungsbestimmungen
-
-Der Staatsrat erlässt auf dem Verordnungs- und Reglementsweg alle nötigen Ausführungsbestimmungen zum vorliegenden Gesetz.
-1
-
-Art. 40
-
-Änderungen
-
-Das Gesetz zur Standortbestimmung und Beteiligung der Standortgemeinden für die kantonalen Schulen der tertiären Stufe vom 11. November 1999
-wird geändert.
-1
-
-Das Gesetz über die Besoldung des Lehrpersonals der Lehranstalten für
-eine höhere berufliche Ausbildung vom 17. November 1988 wird geändert.
-2
-
-Der Staatsrat wird beauftragt, die kantonalen Bestimmungen von niedrigerer Stufe entsprechend abzuändern.
-3
-
-Art. 41
-
-Aufhebung bisherigen Rechts
-
-Alle Bestimmungen, die dem vorliegenden Gesetz zuwiderlaufen, werden
-aufgehoben, insbesondere:
-1
-
-a)
-b)
-c)
-
-das Ausführungsgesetz über die Fachhochschule Wallis (FH Wallis)
-vom 22. September 1999;
-das Gesetz zur Schaffung der Fachhochschule Wallis für Gesundheit
-und Soziale Arbeit (FHW-GS) vom 22. März 2002;
-das Gesetz über das Dienstverhältnis des Personals der Fachhochschule Wallis (FH Wallis) vom 26. Juni 2000.
-
-Art. 42
-1
-
-Referendum und Inkrafttreten
-
-Das vorliegende Gesetz untersteht dem fakultativen Referendum.
-
-Der Staatsrat bestimmt das Inkrafttreten des vorliegenden Gesetzes. Er
-kann für die verschiedenen Bestandteile des vorliegenden Gesetzes ein differenziertes Inkrafttreten vorsehen.
-2
-
-15
-
-414.70
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-16.11.2012
-
-16
-
-Inkrafttreten
-01.01.2015
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 50/2012, 52/2014
-
-414.70
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-16.11.2012
-
-Inkrafttreten
-01.01.2015
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 50/2012, 52/2014
-
-17
+[^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.
