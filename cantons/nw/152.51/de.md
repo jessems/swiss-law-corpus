@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.51"
 title: "Verordnung zum Gesetz für den Fall von Katastrophen und kriegerischen Ereignissen"
 lang: "de"
-version: "2018-07-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/152.51/versions/654/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/152.51/versions/1432/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13256"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz für den Fall von Katastrophen und kriegerischen Ereign
 
 (Notstandsverordnung)
 
-vom 11.03.1998 (Stand 01.07.2018)
+vom 11.03.1998 (Stand 01.01.2026)
 
 Der Landrat,
 
@@ -97,6 +97,8 @@ beschliesst:
 ###### § 12 Aufgebot der Führungsorgane und Einsatzdienste
 
 <sup>1</sup> Der Gemeinderat oder das Feuerwehrkommando sind zuständig, die Behördenmitglieder, den Führungsstab und die Einsatzdienste aufzubieten.
+
+<sup>1a</sup> Die Gemeinden können diese Zuständigkeit in ihrer Gesetzgebung dem Gemeinderatspräsidium, dem zuständigen Mitglied des Gemeinderates oder der Leitung des Gemeindeführungsstabs übertragen. \*
 
 <sup>2</sup> Die Gemeinden sind verpflichtet, die erforderliche Infrastruktur für das Aufgebot der Einsatzdienste bereitzustellen.
 
@@ -195,6 +197,7 @@ A 1998, 463, 1048
 | 13.12.2017 | 01.07.2018 | § 4 Abs. 3, 2. | geändert | A 2017, 2188; 2018, 584 |
 | 13.12.2017 | 01.07.2018 | § 4 Abs. 3, 3. | geändert | A 2017, 2188; 2018, 584 |
 | 13.12.2017 | 01.07.2018 | § 4 Abs. 3, 4. | geändert | A 2017, 2188; 2018, 584 |
+| 23.10.2024 | 01.01.2026 | § 12 Abs. 1a | eingefügt | 2025-052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -204,6 +207,7 @@ A 1998, 463, 1048
 | § 4 Abs. 3, 2. | 13.12.2017 | 01.07.2018 | geändert | A 2017, 2188; 2018, 584 |
 | § 4 Abs. 3, 3. | 13.12.2017 | 01.07.2018 | geändert | A 2017, 2188; 2018, 584 |
 | § 4 Abs. 3, 4. | 13.12.2017 | 01.07.2018 | geändert | A 2017, 2188; 2018, 584 |
+| § 12 Abs. 1a | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
 | § 20a | 22.10.2003 | 01.01.2004 | eingefügt | A 2003, 1377; A 2004, 56 |
 
 [^1]: NG 152.5
