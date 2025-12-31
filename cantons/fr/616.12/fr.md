@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.12"
 title: "Verordnung über bestimmte geringfügige Subventionen"
 lang: "fr"
-version: "2011-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/616.12/versions/5286/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/616.12/versions/8344/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6234"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative à diverses subventions de moindre importance
 
-du 10.10.2006 (version entrée en vigueur le 01.07.2011)
+du 10.10.2006 (version entrée en vigueur le 01.01.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -39,18 +39,20 @@ Arrête:
 
 | Bénéficiaires | N° de la position | Rubrique budgétaire |
 |---|---|---|
-| 1. Sociétés de sauvetage lacustre | 3300-3636.000 | Subventions cantonales (SC) |
-| 2. Club alpin suisse | 3300-3636.000 | SC |
-| 3. Sociétés militaires | 3375-3636.000 | SC |
-| 4. Parrainage suisse pour les communes de montagne | 3415-3636.124 | SC pour le parrainage des communes nécessiteuses |
-| 5. Union des paysans fribourgeois | 3425-3636.001 | SC pour les organisations professionnelles |
-| 6. Société fribourgeoise d'économie alpestre | 3425-3636.110 | SC pour l'économie alpestre |
-| 7. Fédération suisse des sourds | 3645-3636.127 | SC à la Fédération suisse des sourds |
-| 8. Fédération des associations du personnel | 3775-3636.000 | SC |
-| 9. La Landwehr | 3775-3636.118 | SC pour le développement de la culture |
-| 10. La Concordia | 3775-3636.118 | SC pour le développement de la culture |
-| 11. L'Union instrumentale | 3775-3636.118 | SC pour le développement de la culture |
-| 12. La Lyre musique ouvrière | 3775-3636.118 | SC pour le développement de la culture |
+| 1. Sociétés de sauvetage lacustre | … | … |
+| 2. Club alpin suisse | … | … |
+| 1. Organisations patrimoniales | 3105-3636.000 | Subventions cantonales (SC) |
+| 3. Sociétés militaires | … | … |
+| 2. Sociétés militaires | 3390-3636.000 | SC |
+| 3. Parrainage suisse pour les communes de montagne | 3415-3636.124 | SC pour le parrainage des communes nécessiteuses |
+| 4. AGRI Fribourg | 3440-3636.001 | SC pour les organisations professionnelles |
+| 5. Société fribourgeoise d'économie alpestre | 3440-3636.110 | SC pour l'économie alpestre |
+| 7. Fédération suisse des sourds | … | … |
+| 6. Fédération des associations du personnel | 3775-3636.000 | SC |
+| 7. La Landwehr | 3775-3636.118 | SC pour le développement de la culture |
+| 8. La Concordia | 3775-3636.118 | SC pour le développement de la culture |
+| 9. L'Union instrumentale | 3775-3636.118 | SC pour le développement de la culture |
+| 10. La Lyre musique ouvrière | 3775-3636.118 | SC pour le développement de la culture |
 
 ###### Art. 2
 
@@ -74,6 +76,23 @@ Arrête:
 |---|---|---|---|---|
 | 10.10.2006 | Acte | acte de base | 01.11.2006 | 2006_107 |
 | 21.06.2011 | Art. 1 | modifié | 01.07.2011 | 2011_057 |
+| 09.12.2025 | Art. 1 al. 1, Tableau, "1. Sociétés de sauvetage lacustre" | abrogé | 01.01.2026 | 2025_108 |
+| 09.12.2025 | Art. 1 al. 1, Tableau, "Rubrique budgétaire" | renommé | 01.01.2026 | 2025_108 |
+| 09.12.2025 | Art. 1 al. 1, Tableau, "2. Club alpin suisse" | abrogé | 01.01.2026 | 2025_108 |
+| 09.12.2025 | Art. 1 al. 1, Tableau, "1. Organisations patrimoniales" | introduit | 01.01.2026 | 2025_108 |
+| 09.12.2025 | Art. 1 al. 1, Tableau, "3. Sociétés militaires" | abrogé | 01.01.2026 | 2025_108 |
+| 09.12.2025 | Art. 1 al. 1, Tableau, "2. Sociétés militaires" | introduit | 01.01.2026 | 2025_108 |
+| 09.12.2025 | Art. 1 al. 1, Tableau, "3. Parrainage suisse pour les communes de montagne" | renommé | 01.01.2026 | 2025_108 |
+| 09.12.2025 | Art. 1 al. 1, Tableau, "4. AGRI Fribourg" | renommé | 01.01.2026 | 2025_108 |
+| 09.12.2025 | Art. 1 al. 1, Tableau, "4. AGRI Fribourg" / "N° de la position" | modifié | 01.01.2026 | 2025_108 |
+| 09.12.2025 | Art. 1 al. 1, Tableau, "5. Société fribourgeoise d'économie alpestre" | renommé | 01.01.2026 | 2025_108 |
+| 09.12.2025 | Art. 1 al. 1, Tableau, "5. Société fribourgeoise d'économie alpestre" / "N° de la position" | modifié | 01.01.2026 | 2025_108 |
+| 09.12.2025 | Art. 1 al. 1, Tableau, "7. Fédération suisse des sourds" | abrogé | 01.01.2026 | 2025_108 |
+| 09.12.2025 | Art. 1 al. 1, Tableau, "6. Fédération des associations du personnel" | renommé | 01.01.2026 | 2025_108 |
+| 09.12.2025 | Art. 1 al. 1, Tableau, "7. La Landwehr" | renommé | 01.01.2026 | 2025_108 |
+| 09.12.2025 | Art. 1 al. 1, Tableau, "8. La Concordia" | renommé | 01.01.2026 | 2025_108 |
+| 09.12.2025 | Art. 1 al. 1, Tableau, "9. L'Union instrumentale" | renommé | 01.01.2026 | 2025_108 |
+| 09.12.2025 | Art. 1 al. 1, Tableau, "10. La Lyre musique ouvrière" | renommé | 01.01.2026 | 2025_108 |
 
 # Tableau des modifications – Par article
 
@@ -81,3 +100,20 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 10.10.2006 | 01.11.2006 | 2006_107 |
 | Art. 1 | modifié | 21.06.2011 | 01.07.2011 | 2011_057 |
+| Art. 1 al. 1, Tableau, "1. Sociétés de sauvetage lacustre" | abrogé | 09.12.2025 | 01.01.2026 | 2025_108 |
+| Art. 1 al. 1, Tableau, "Rubrique budgétaire" | renommé | 09.12.2025 | 01.01.2026 | 2025_108 |
+| Art. 1 al. 1, Tableau, "2. Club alpin suisse" | abrogé | 09.12.2025 | 01.01.2026 | 2025_108 |
+| Art. 1 al. 1, Tableau, "1. Organisations patrimoniales" | introduit | 09.12.2025 | 01.01.2026 | 2025_108 |
+| Art. 1 al. 1, Tableau, "3. Sociétés militaires" | abrogé | 09.12.2025 | 01.01.2026 | 2025_108 |
+| Art. 1 al. 1, Tableau, "2. Sociétés militaires" | introduit | 09.12.2025 | 01.01.2026 | 2025_108 |
+| Art. 1 al. 1, Tableau, "3. Parrainage suisse pour les communes de montagne" | renommé | 09.12.2025 | 01.01.2026 | 2025_108 |
+| Art. 1 al. 1, Tableau, "4. AGRI Fribourg" | renommé | 09.12.2025 | 01.01.2026 | 2025_108 |
+| Art. 1 al. 1, Tableau, "4. AGRI Fribourg" / "N° de la position" | modifié | 09.12.2025 | 01.01.2026 | 2025_108 |
+| Art. 1 al. 1, Tableau, "5. Société fribourgeoise d'économie alpestre" | renommé | 09.12.2025 | 01.01.2026 | 2025_108 |
+| Art. 1 al. 1, Tableau, "5. Société fribourgeoise d'économie alpestre" / "N° de la position" | modifié | 09.12.2025 | 01.01.2026 | 2025_108 |
+| Art. 1 al. 1, Tableau, "7. Fédération suisse des sourds" | abrogé | 09.12.2025 | 01.01.2026 | 2025_108 |
+| Art. 1 al. 1, Tableau, "6. Fédération des associations du personnel" | renommé | 09.12.2025 | 01.01.2026 | 2025_108 |
+| Art. 1 al. 1, Tableau, "7. La Landwehr" | renommé | 09.12.2025 | 01.01.2026 | 2025_108 |
+| Art. 1 al. 1, Tableau, "8. La Concordia" | renommé | 09.12.2025 | 01.01.2026 | 2025_108 |
+| Art. 1 al. 1, Tableau, "9. L'Union instrumentale" | renommé | 09.12.2025 | 01.01.2026 | 2025_108 |
+| Art. 1 al. 1, Tableau, "10. La Lyre musique ouvrière" | renommé | 09.12.2025 | 01.01.2026 | 2025_108 |
