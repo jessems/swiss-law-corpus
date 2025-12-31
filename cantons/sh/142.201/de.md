@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "142.201"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 2005 und dem Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit vom 21. Juni 1999"
 lang: "de"
-version: "2019-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/142.201/versions/649/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/142.201/versions/1983/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14025"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer
 
 (Vollziehungsverordnung-AIG)
 
-Vom 16.12.2008 (Stand 01.01.2019)
+Vom 16.12.2008 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -53,31 +53,25 @@ beschliesst:
 
 ###### Art. 4 \* Gemeinden
 
-<sup>1</sup> Die Einwohnerkontrollen der Gemeinden wirken bei den Verfahren für die Bewilligungserteilung, bei den Kontrollen über die erteilten Bewilligungen und den Bestand der Ausländerinnen und Ausländer sowie bei der Erstinformation von neu aus dem Ausland zugezogenen Ausländerinnen und Ausländern mit.
+<sup>1</sup> Die Einwohnerkontrollen der Gemeinden wirken bei den Kontrollen über die erteilten Bewilligungen und den Bestand der Ausländerinnen und Ausländer sowie bei der Erstinformation von neu aus dem Ausland zugezogenen Ausländerinnen und Ausländern mit. \*
 
-###### Art. 4a \* Ausstellung des Ausländerausweises
-
-<sup>1</sup> Das Gesuch um Ausstellung eines Ausländerausweises ist zusammen mit dem Gesuch um eine Ersterteilung sowie Verlängerung bei der Wohngemeinde einzureichen. Die gesuchstellende Person muss bei der Gemeinde persönlich vorsprechen. Vorbehalten bleibt Art. 71f Abs. 2 VZAE[^8].
-
-<sup>2</sup> Die gesuchstellende Person kann eine digitale Fotografie mitbringen. Die ausstellende Behörde prüft die Qualität der Fotografie und entscheidet endgültig, ob diese den Anforderungen genügt.
-
-<sup>3</sup> Das weitere Verfahren richtet sich nach den Bestimmungen des Bundesrechts.
+###### Art. 4a \* …
 
 # 3 Gebühren
 
 ###### Art. 5 \*
 
-<sup>1</sup> Im Rahmen des Bundesrechts[^9] richten sich die Gebührenpflicht, die Gebührenbemessung und das Inkasso nach der Verwaltungsgebührenverordnung[^10].
+<sup>1</sup> Im Rahmen des Bundesrechts[^8] richten sich die Gebührenpflicht, die Gebührenbemessung und das Inkasso nach der Verwaltungsgebührenverordnung[^9].
 
 ###### Art. 6 \* Einzug und Abrechnung
 
-<sup>1</sup> Der Einzug der Gebühren und Auslagen für den Kanton und die Abrechnung hierüber mit dem Migrationsamt und Passbüro werden den Gemeinden übertragen.
+<sup>1</sup> … \*
 
 <sup>2</sup> Der Einzug der arbeitsmarktlichen Gebühren im Rahmen ausländerrechtlicher Bewilligungsverfahren und die Abrechnung hierüber mit dem Arbeitsamt werden dem Migrationsamt und Passbüro übertragen. \*
 
 ###### Art. 7 Aufteilung der Gebühren
 
-<sup>1</sup> Die Einwohnergemeinde, in der die Ausländerin oder der Ausländer gemeldet ist, erhält einen Viertel der Gebühren im Zusammenhang mit ausländerrechtlichen Bewilligungen (Bewilligungsgebühren). Die Gebühren im Zusammenhang mit der Ausstellung und Herstellung von Ausländerausweisen (Ausstellungsgebühr) sowie im Zusammenhang mit der Abnahme und der Erfassung biometrischer Daten (Biometrieerfassungsgebühr) gehen an das Migrationsamt und Passbüro. \*
+<sup>1</sup> … \*
 
 <sup>2</sup> Die arbeitsmarktlichen Gebühren im Rahmen ausländerrechtlicher Bewilligungsverfahren fallen zu 85% an das Arbeitsamt und zu 15% an das Migrationsamt und Passbüro. \*
 
@@ -85,7 +79,7 @@ beschliesst:
 
 ###### Art. 8 Rechtsschutz
 
-<sup>1</sup> Das Rechtsmittelverfahren gegen Verfügungen der zuständigen Behörde richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen[^11], soweit durch Gesetz oder Verordnung kein anderes Verfahren bestimmt wird.
+<sup>1</sup> Das Rechtsmittelverfahren gegen Verfügungen der zuständigen Behörde richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen[^10], soweit durch Gesetz oder Verordnung kein anderes Verfahren bestimmt wird.
 
 ###### Art. 9 Aufhebung bisherigen Rechts
 
@@ -93,7 +87,7 @@ beschliesst:
 
 ###### Art. 10
 
-<sup>1</sup> Sie ist im Amtsblatt zu veröffentlichen [^12] und in die kantonale Gesetzessammlung aufzunehmen.
+<sup>1</sup> Sie ist im Amtsblatt zu veröffentlichen [^11] und in die kantonale Gesetzessammlung aufzunehmen.
 
 Abl. 2008, S. 1937
 
@@ -116,6 +110,10 @@ Abl. 2008, S. 1937
 | 18.12.2018 | 01.01.2019 | Art. 4 | totalrevidiert | Abl. 2018, S. 2199 |
 | 18.12.2018 | 01.01.2019 | Art. 6 Abs. 2 | eingefügt | Abl. 2018, S. 2199 |
 | 18.12.2018 | 01.01.2019 | Art. 7 Abs. 2 | geändert | Abl. 2018, S. 2199 |
+| 29.04.2025 | 01.01.2026 | Art. 4 Abs. 1 | geändert | 2025-05 |
+| 29.04.2025 | 01.01.2026 | Art. 4a | aufgehoben | 2025-05 |
+| 29.04.2025 | 01.01.2026 | Art. 6 Abs. 1 | aufgehoben | 2025-05 |
+| 29.04.2025 | 01.01.2026 | Art. 7 Abs. 1 | aufgehoben | 2025-05 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -130,11 +128,15 @@ Abl. 2008, S. 1937
 | Art. 3a | 18.12.2018 | 01.01.2019 | eingefügt | Abl. 2018, S. 2199 |
 | Art. 3b | 18.12.2018 | 01.01.2019 | eingefügt | Abl. 2018, S. 2199 |
 | Art. 4 | 18.12.2018 | 01.01.2019 | totalrevidiert | Abl. 2018, S. 2199 |
+| Art. 4 Abs. 1 | 29.04.2025 | 01.01.2026 | geändert | 2025-05 |
 | Art. 4a | 18.01.2011 | 24.01.2011 | eingefügt | Abl. 2011, S. 87 |
+| Art. 4a | 29.04.2025 | 01.01.2026 | aufgehoben | 2025-05 |
 | Art. 5 | 18.01.2011 | 24.01.2011 | totalrevidiert | Abl. 2011, S. 87 |
 | Art. 6 | 02.09.2009 | 01.03.2010 | totalrevidiert | Abl. 2009, S. 1807 |
+| Art. 6 Abs. 1 | 29.04.2025 | 01.01.2026 | aufgehoben | 2025-05 |
 | Art. 6 Abs. 2 | 18.12.2018 | 01.01.2019 | eingefügt | Abl. 2018, S. 2199 |
 | Art. 7 Abs. 1 | 18.01.2011 | 24.01.2011 | geändert | Abl. 2011, S. 87 |
+| Art. 7 Abs. 1 | 29.04.2025 | 01.01.2026 | aufgehoben | 2025-05 |
 | Art. 7 Abs. 2 | 18.12.2018 | 01.01.2019 | geändert | Abl. 2018, S. 2199 |
 
 [^1]: SR 142.20.
@@ -144,8 +146,7 @@ Abl. 2008, S. 1937
 [^5]: SR 142.209.
 [^6]: SR 142.513.
 [^7]: SHR 142.200.
-[^8]: SR 142.201.
-[^9]: SR 142.209.
-[^10]: SHR 172.201.
-[^11]: SHR 172.200.
-[^12]: Amtsblatt 2008, S. 1937.
+[^8]: SR 142.209.
+[^9]: SHR 172.201.
+[^10]: SHR 172.200.
+[^11]: Amtsblatt 2008, S. 1937.
