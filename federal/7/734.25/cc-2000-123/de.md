@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/123"
 title: "Verordnung vom 2. Februar 2000 über das Plangenehmigungsverfahren für elektrische Anlagen (VPeA)"
 short: "VPeA"
 lang: "de"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20250801/de/xml/fedlex-data-admin-ch-eli-cc-2000-123-20250801-de-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2000-123-20260101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Plangenehmigungsverfahren<br>für elektrische Anlagen
 
 (VPeA)
 
-vom 2. Februar 2000 (Stand am 1. August 2025)
+vom 2. Februar 2000 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -103,52 +103,58 @@ Bevor die Gesuchstellerin dem BFE die Durchführung des Sachplanverfahrens für 
 
 Dem Antrag sind die folgenden Unterlagen beizulegen:
 
-- a. eine Begründung für das Vorhaben sowie Angaben zu dessen Bedarf;
+- a. eine Begründung für das Vorhaben sowie Angaben zum Bedarf;
 - b. die Koordinationsvereinbarung und die Unterlagen nach Artikel 1*d*.
 
-<sup>3</sup> Das BFE übermittelt die Unterlagen den in der Raumordnungskonferenz des Bundes vertretenen Ämtern zu einer ersten Stellungnahme. Die Frist für die Stellungnahme beträgt zwei Monate.
+<sup>3</sup> Das BFE erstellt eine verbindliche Terminplanung für die Mitglieder der Begleitgruppe (Art. 15*g* Abs. 2 EleG) und die weiteren betroffenen Fachstellen von Bund und Kantonen. Die Terminplanung erfolgt auf der Grundlage der Unterlagen der Gesuchstellerin und unter Berücksichtigung der gesetzlichen Frist von zwei Jahren (Art. 15*f* Abs. 3 EleG).
 
-<sup>4</sup>
+<sup>4</sup> Das BFE übermittelt die Unterlagen zum Sachplanverfahren den in der Raumordnungskonferenz des Bundes vertretenen Stellen.
 
-Nach Eingang der Stellungnahmen setzt das BFE innert zwei Monaten eine projektspezifische Begleitgruppe ein, in der folgende Stellen und Organisationen mit je einer Stimme vertreten sind:
+<sup>5</sup>
+
+In der Begleitgruppe nehmen folgende Stellen und Organisationen Einsitz:
 
 - a. das Bundesamt für Raumentwicklung;
 - b. das Bundesamt für Umwelt;
 - c. weitere betroffene Bundesämter;
 - d. die Eidgenössische Elektrizitätskommission;
 - e. das Inspektorat;
-- f. jeder betroffene Kanton;
-- g. die gesamtschweizerisch tätigen Umweltschutzorganisationen;
+- f. die betroffenen Kantone;
+- g. eine Vertretung der gesamtschweizerisch tätigen Umweltschutzorganisationen;
 - h. die Gesuchstellerin.
+
+<sup>6</sup> Das BFE führt den Begleitgruppenprozess. Den einzelnen Mitgliedern der Begleitgruppe kommt eine beratende Funktion im Rahmen ihres Fachbereichs zu.
 
 ###### Art. 1f[^19] Festsetzung des Planungsgebiets
 
-<sup>1</sup> Das BFE stellt der Begleitgruppe die Unterlagen zum Planungsgebiet zur Stellungnahme zu. Es kann für die Besichtigung von möglichen Planungsgebieten Begehungen mit der Begleitgruppe organisieren.
+<sup>1</sup> Das BFE übermittelt den Mitgliedern der Begleitgruppe die vollständigen Unterlagen zur Festsetzung des Planungsgebiets zur Stellungnahme. Es kann für die Besichtigung von möglichen Planungsgebieten Begehungen mit der Begleitgruppe organisieren.
 
-<sup>2</sup> Die Begleitgruppe empfiehlt dem BFE aufgrund einer gesamtheitlichen Betrachtung innerhalb von zwei Monaten nach Erhalt aller benötigten Unterlagen ein Planungsgebiet. Das Planungsgebiet muss so gross sein, dass darin mehre Planungskorridore ausgearbeitet werden können.
+<sup>2</sup> Es erarbeitet gestützt auf die Stellungnahmen und Empfehlungen der Mitglieder der Begleitgruppe den Entwurf des Objektblatts mit Bericht für das Planungsgebiet.
 
-<sup>3</sup> Das BFE erarbeitet gestützt auf die Empfehlung der Begleitgruppe den Entwurf des Objektblatts mit Bericht für das Planungsgebiet und eröffnet das Anhörungs- und Mitwirkungsverfahren nach Artikel 19 der Raumplanungsverordnung vom 28. Juni 2000[^20] (RPV).
+<sup>3</sup> Es führt eine Ämterkonsultation durch und eröffnet das Anhörungs- und das Mitwirkungsverfahren nach Artikel 19 der Raumplanungsverordnung vom 28. Juni 2000[^20] (RPV).
 
-<sup>4</sup> Nach der Bereinigung des Entwurfs führt das BFE eine Ämterkonsultation durch. Es veranlasst innerhalb von zwei Monaten nach Abschluss der Ämterkonsultation die Festsetzung des Planungsgebiets durch den Bundesrat.
+<sup>4</sup> Ergeben sich aufgrund des Anhörungs- und des Mitwirkungsverfahrens wesentliche Änderungen am Entwurf des Objektblatts mit Bericht für das Planungsgebiet, so führt es erneut eine Ämterkonsultation durch.
 
-<sup>5</sup> Es kann in Fällen nach Artikel 1*d* Absatz 3 und bei einstimmiger Rückmeldung durch die Mitglieder der Begleitgruppe auf eine formelle Festsetzung des Planungsgebiets verzichten und der Gesuchstellerin das Planungsgebiet direkt mitteilen.
+<sup>5</sup> Es beantragt nach Abschluss von Ämterkonsultation, Anhörungs- und Mitwirkungsverfahren die Festsetzung des Planungsgebiets durch den Bundesrat.
+
+<sup>6</sup> Es kann in Fällen nach Artikel 1*d* Absatz 3 und bei einstimmiger Rückmeldung der Mitglieder der Begleitgruppe auf eine formelle Festsetzung des Planungsgebiets verzichten und der Gesuchstellerin das Planungsgebiet direkt mitteilen.
 
 ###### Art. 1g[^21] Festsetzung des Planungskorridors
 
-<sup>1</sup> Die Gesuchstellerin erarbeitet unter Einbezug der betroffenen Kantone in der Regel mindestens zwei Planungskorridore und reicht dem BFE die erforderlichen Unterlagen ein.
+<sup>1</sup> Das BFE übermittelt den Mitgliedern der Begleitgruppe die vollständigen Unterlagen zur Festsetzung des Planungskorridors zur Stellungnahme. Es kann für die Besichtigung von möglichen Planungskorridoren eine Begehung mit der Begleitgruppe organisieren.
 
-<sup>2</sup> Das BFE übermittelt der Begleitgruppe die vollständigen Unterlagen innert 30 Tagen nach Eingang. Es kann für die Besichtigung von möglichen Planungskorridoren eine Begehung mit der Begleitgruppe organisieren.
+<sup>2</sup> Es erarbeitet gestützt auf die Stellungnahmen und Empfehlungen der Mitglieder der Begleitgruppe den Entwurf des Objektblatts mit Bericht für den Planungskorridor und die anzuwendende Übertragungstechnologie.
 
-<sup>3</sup> Die Begleitgruppe empfiehlt dem BFE aufgrund einer gesamtheitlichen Betrachtung innerhalb von zwei Monaten nach Erhalt aller benötigten Unterlagen einen Planungskorridor und die anzuwendende Übertragungstechnologie, namentlich ob die Leitung als Freileitung oder als Erdkabel erstellt werden soll.
+<sup>3</sup> Es führt eine Ämterkonsultation durch und eröffnet das Anhörungs- und das Mitwirkungsverfahren nach Artikel 19 RPV[^22].
 
-<sup>4</sup> Es erarbeitet gestützt auf die Empfehlung der Begleitgruppe den Entwurf des Objektblatts mit Bericht für den Planungskorridor und die anzuwendende Übertragungstechnologie und eröffnet das Anhörungs- und Mitwirkungsverfahren nach Artikel 19 RPV[^22].
+<sup>4</sup> Ergeben sich aufgrund des Anhörungs- und des Mitwirkungsverfahrens wesentliche Änderungen am Entwurf des Objektblatts mit Bericht für den Planungskorridor und für die anzuwendende Übertragungstechnologie, so führt es eine weitere Ämterkonsultation durch.
 
 <sup>5</sup>
 
-Nach der Bereinigung des Entwurfs führt es eine Ämterkonsultation durch. Es veranlasst innerhalb von zwei Monaten nach Abschluss der Ämterkonsultation die Festsetzung des Planungskorridors sowie der anzuwendenden Übertragungstechnologie durch:
+Es beantragt nach Abschluss von Ämterkonsultation, Anhörungs- und Mitwirkungsverfahren die Festsetzung des Planungskorridors und der anzuwendenden Übertragungstechnologie durch:
 
 - a. den Bundesrat in Fällen nach Artikel 21 Absatz 1 RPV;
-- b.[^23] das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) in Fällen nach Artikel 21 Absatz 4 RPV.
+- b. das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) in Fällen nach Artikel 21 Absatz 4 RPV.
 
 # 2. Abschnitt: Plangenehmigungsverfahren
 
@@ -158,17 +164,17 @@ Nach der Bereinigung des Entwurfs führt es eine Ämterkonsultation durch. Es ve
 
 Die Unterlagen, die dem Inspektorat zur Genehmigung einzureichen sind, müssen alle Angaben enthalten, die für die Beurteilung des Projektes notwendig sind, insbesondere Angaben über:
 
-- a.[^24] Betriebsinhaberin, Standort, Art und Ausgestaltung der geplanten Anlage und deren Zusammenhang mit bestehenden Anlagen;
+- a.[^23] Betriebsinhaberin, Standort, Art und Ausgestaltung der geplanten Anlage und deren Zusammenhang mit bestehenden Anlagen;
 - b. die Begründung des Projektes;
 - c. alle sicherheitsrelevanten Aspekte;
 - d. mögliche Einflüsse auf oder durch andere Anlagen oder Objekte;
 - e. die Auswirkungen auf die Umwelt und die Landschaft;
 - f. die Abstimmung mit der Raumplanung, insbesondere mit den Richt- und Nutzungsplänen der Kantone;
-- g.[^25] das Ergebnis der Abklärungen, ob ein Sachplanverfahren durchgeführt werden muss oder nicht, und gegebenenfalls, das Ergebnis des Sachplanverfahrens.
+- g.[^24] das Ergebnis der Abklärungen, ob ein Sachplanverfahren durchgeführt werden muss oder nicht, und gegebenenfalls, das Ergebnis des Sachplanverfahrens.
 
-<sup>1bis</sup> Bei Vorhaben, die den erstmaligen oder einen leistungsfähigeren Anschluss von Liegenschaften oder Siedlungen ausserhalb der Bauzone an das Elektrizitätsnetz zum Gegenstand haben, ist den Unterlagen ein rechtskräftiger Entscheid des Kantons beizulegen, wonach der Anschluss zulässig ist.[^26]
+<sup>1bis</sup> Bei Vorhaben, die den erstmaligen oder einen leistungsfähigeren Anschluss von Liegenschaften oder Siedlungen ausserhalb der Bauzone an das Elektrizitätsnetz zum Gegenstand haben, ist den Unterlagen ein rechtskräftiger Entscheid des Kantons beizulegen, wonach der Anschluss zulässig ist.[^25]
 
-<sup>1<sup>ter</sup></sup> Sind Enteignungen notwendig, ist das Gesuch mit den Angaben nach Artikel 28 des Bundesgesetzes über die Enteignung vom 20. Juni 1930[^27] zu ergänzen.[^28]
+<sup>1<sup>ter</sup></sup> Sind Enteignungen notwendig, ist das Gesuch mit den Angaben nach Artikel 28 des Bundesgesetzes über die Enteignung vom 20. Juni 1930[^26] zu ergänzen.[^27]
 
 <sup>2</sup> Das Inspektorat erlässt Richtlinien über Art, Darstellung, Inhalt und Anzahl der einzureichenden Unterlagen.
 
@@ -182,7 +188,7 @@ Die Unterlagen, die dem Inspektorat zur Genehmigung einzureichen sind, müssen a
 
 <sup>1</sup> Schwachstromanlagen, die im Einflussbereich einer geplanten Starkstromanlage liegen, sind in den Planunterlagen für diese Starkstromanlage einzutragen.
 
-<sup>2</sup> Bedarf eine bestehende Schwachstromanlage als Folge der Erstellung einer Starkstromanlage der Genehmigung nach Artikel 8*a* Absatz 1 der Schwachstromverordnung vom 30. März 1994[^29], so ist in den Planunterlagen für die geplante Starkstromanlage zusätzlich anzugeben, welche Massnahmen zum Schutz der Schwachstromanlage vorgesehen sind.
+<sup>2</sup> Bedarf eine bestehende Schwachstromanlage als Folge der Erstellung einer Starkstromanlage der Genehmigung nach Artikel 8*a* Absatz 1 der Schwachstromverordnung vom 30. März 1994[^28], so ist in den Planunterlagen für die geplante Starkstromanlage zusätzlich anzugeben, welche Massnahmen zum Schutz der Schwachstromanlage vorgesehen sind.
 
 <sup>3</sup> Die Betreiberinnen von Schwachstromanlagen sind verpflichtet, die Informationen unentgeltlich zur Verfügung zu stellen, die für die Erstellung der Planunterlagen erforderlich sind.
 
@@ -190,11 +196,11 @@ Die Unterlagen, die dem Inspektorat zur Genehmigung einzureichen sind, müssen a
 
 Das Inspektorat erlässt Richtlinien für die Aussteckung.
 
-###### Art. 5 und 6[^30]
+###### Art. 5 und 6[^29]
 
-###### Art. 6a[^31]
+###### Art. 6a[^30]
 
-###### Art. 6b[^32] Überweisung an das BFE
+###### Art. 6b[^31] Überweisung an das BFE
 
 <sup>1</sup> Ergibt sich während des Verfahrens, dass aufgrund von Einsprachen oder Differenzen unter den beteiligten Bundesbehörden keine Einigung herbeigeführt werden kann, so überweist das Inspektorat das Plangenehmigungsverfahren einschliesslich seiner Stellungnahme zum Gesuch zügig, insbesondere ohne weitere Abklärungen, dem BFE zur Weiterführung und zum Entscheid.
 
@@ -212,11 +218,11 @@ In den folgenden Fällen überweist das Inspektorat das Plangenehmigungsverfahre
 
 Ergeben sich während des Plangenehmigungsverfahrens wesentliche Änderungen gegenüber dem ursprünglichen Projekt, so ist das geänderte Projekt den Betroffenen erneut zur Stellungnahme zu unterbreiten und gegebenenfalls öffentlich aufzulegen.
 
-###### Art. 8 Behandlungsfristen für das Inspektorat[^33]
+###### Art. 8 Behandlungsfristen für das Inspektorat[^32]
 
 <sup>1</sup>
 
-Für die Behandlung eines Plangenehmigungsgesuches gelten für das Inspektorat in der Regel die folgenden Fristen:
+Für die Behandlung eines Plangenehmigungsgesuchs gelten für das Inspektorat die folgenden Fristen:[^33]
 
 - a. zehn Arbeitstage vom Eingang des vollständigen Gesuches bis zur Übermittlung an die Kantone und betroffenen Bundesbehörden;
 - b. 30 Arbeitstage für die Ausfertigung des Entscheides nach Abschluss der Einspracheverhandlungen und dem Vorliegen der Stellungnahmen der Behörden.
@@ -234,11 +240,11 @@ Die Behandlungsfristen stehen still während der Zeit, die benötigt wird für:
 
 <sup>1</sup>
 
-Für die Behandlung eines Plangenehmigungsgesuchs gelten für das BFE in der Regel die folgenden Fristen:
+Für die Behandlung eines Plangenehmigungsgesuchs gelten für das BFE die folgenden Fristen:[^36]
 
-- a.[^36] …
-- b.[^37] drei Monate ab der Überweisung des Verfahrens durch das Inspektorat bis zur Durchführung einer Einspracheverhandlung;
-- c. acht Monate für die Ausfertigung des Entscheides nach Abschluss der Einspracheverhandlung und Eingang der Stellungnahmen der Behörden.
+- a.[^37] …
+- b.[^38] drei Monate ab der Überweisung des Verfahrens durch das Inspektorat bis zur Durchführung einer Einspracheverhandlung;
+- c.[^39] sechs Monate für die Ausfertigung des Entscheides nach Abschluss des Schriftenwechsels.
 
 <sup>2</sup>
 
@@ -247,58 +253,66 @@ Die Behandlungsfristen stehen still während der Zeit, die benötigt wird für:
 - a. die Ergänzung oder die Überarbeitung der Unterlagen durch die Gesuchstellerin;
 - b. die Erstellung von Gutachten oder zusätzlichen Berichten.
 
-###### Art. 8b[^38] Sistierung
+###### Art. 8b[^40] Sistierung
 
 Benötigt die Gesuchstellerin für die Ergänzung der Gesuchsunterlagen, die Erarbeitung von Projektvarianten oder Verhandlungen mit Behörden und Einsprechern mehr als drei Monate, so wird das Verfahren sistiert, bis die Wiederaufnahme verlangt wird.
 
-###### Art. 9 Teilgenehmigung[^39]
+###### Art. 9 Teilgenehmigung[^41]
 
-<sup>1</sup> …[^40]
+<sup>1</sup> …[^42]
 
 <sup>2</sup> Für unbestrittene Teile einer Anlage kann eine Teilgenehmigung erteilt werden, wenn dadurch die Anlage im bestrittenen Bereich nicht präjudiziert wird.
 
-###### Art. 9a[^41] Ausnahmen von der Plangenehmigungspflicht
+###### Art. 9a[^43] Genehmigungsfreie Instandhaltungsarbeiten
 
-<sup>1</sup> Keiner Plangenehmigung bedürfen Instandhaltungsarbeiten und geringfügige technische Änderungen an Anlagen, wenn dabei keine besonderen Auswirkungen auf die Umwelt zu erwarten sind.
+<sup>1</sup> Keiner Plangenehmigung bedürfen Instandhaltungsarbeiten an Anlagen, wenn dabei keine besonderen Auswirkungen auf die Umwelt zu erwarten sind.
 
 <sup>2</sup>
 
 Als Instandhaltungsarbeiten gelten sämtliche Arbeiten, die dazu dienen, den Bestand einer Anlage im genehmigten Umfang sicherzustellen, insbesondere:
 
 - a. der gleichwertige Ersatz von Anlageteilen;
-- b. Reparaturen, Korrosions- und Fäulnisschutz- sowie Sanierungsmassnahmen; und
+- b. Reparaturen, Korrosions- und Fäulnisschutz- sowie Sanierungsmassnahmen;
 - c. die Erneuerung der Aussenanstriche von Anlageteilen im gleichen Farbton.
 
-<sup>3</sup>
+<sup>3</sup> Das Inspektorat entscheidet im Zweifelsfall über die Plangenehmigungspflicht.
 
-Als geringfügige technische Änderungen gelten, sofern dadurch das Erscheinungsbild der Anlage nicht wesentlich verändert wird:
+<sup>4</sup> Die Betriebsinhaberin dokumentiert die ausgeführten Instandhaltungsarbeiten zuhanden des Inspektorats.
 
-- a. der Ersatz von Erdseilen durch Erdseile mit integrierten Lichtwellenleitern sowie deren Verwendung zur Durchleitung von Daten der Betriebsinhaberin oder Dritter;
-- b. Massnahmen zur Phasen-, Verlust- und Lärmoptimierung von Leitungen, sofern der massgebende Strom nach Anhang 1 Ziffer 13 Absatz 2 NISV[^42] nicht dauerhaft erhöht wird;
+###### Art. 9a<sup>bis</sup>[^44] Genehmigungsfreie Änderungen
+
+<sup>1</sup>
+
+Keiner Plangenehmigung bedürfen folgende Änderungen, wenn dabei keine besonderen Auswirkungen auf die Umwelt zu erwarten sind und das Erscheinungsbild der Anlage nicht wesentlich verändert wird:
+
+- a. der Ersatz von Erdseilen durch Erdseile mit integrierten Lichtwellenleitern sowie die Verwendung von Erdseilen zur Durchleitung von Daten der Betriebsinhaberin oder Dritter;
+- b. Massnahmen zur Phasen-, Verlust- und Lärmoptimierung von Leitungen;
 - c. der Ersatz von Isolatoren durch Isolatoren anderer Bauart;
-- d. der Ersatz von Kabeln in bestehenden Rohranlagen durch Kabel anderer Bauart, sofern weder die Rohrbelegung verändert noch der massgebende Strom nach Anhang 1 Ziffer 13 Absatz 2 NISV dauerhaft erhöht wird;
-- e. der Ersatz von Transformatoren in bestehenden Stationen durch Transformatoren des gleichen Typs mit höherer Leistung; und
-- f.[^43] die Umsetzung von Vorkehren zum Vogelschutz nach Artikel 30 Leitungsverordnung vom 30. März 1994[^44].
+- d. der Ersatz von Kabeln in bestehenden Rohranlagen durch Kabel anderer Bauart;
+- e. der Ersatz von Transformatoren in bestehenden Stationen durch Transformatoren des gleichen Typs;
+- f. die Umsetzung von Vorkehren zum Vogelschutz nach Artikel 30 der Leitungsverordnung vom 30. März 1994[^45];
+- g. die Erhöhung der Betriebsspannung auf maximal 220 kV sowie das Versetzen oder das Anpassen der Ausleger an bestehenden Masten;
+- h. der Ersatz einzelner Masten ausserhalb von Objekten nach Artikel 5 des Bundesgesetzes vom 1. Juli 1966[^46] über den Natur- und Heimatschutz durch Masten mit ähnlichen Dimensionen;
+- i. der Ersatz von bestehenden Transformatorenstationen bis zu einer Nennspannung von 36 kV durch Anlagen mit ähnlichen Dimensionen am gleichen Standort innerhalb der Bauzone;
+- j. die Erstellung von genügend angepassten Solaranlagen auf Transformatorenstationen bis zu einer Nennspannung von 36 kV.
 
-<sup>4</sup> Bei Instandhaltungsarbeiten entscheidet das Inspektorat im Zweifelsfall über die Plangenehmigungspflicht.
+<sup>2</sup> Die Betriebsinhaberin muss dem Inspektorat Änderungen nach Absatz 1 vor der beabsichtigten Ausführung schriftlich melden. Das Inspektorat teilt ihr innert 20 Tagen nach Eingang der Meldung mit, ob ein Plangenehmigungsverfahren durchgeführt werden muss.
 
-<sup>5</sup> Geringfügige technische Änderungen zeigt die Betriebsinhaberin dem Inspektorat vor der beabsichtigten Ausführung schriftlich an. Das Inspektorat teilt innert 20 Tagen nach Eingang der Anzeige mit, ob ein Plangenehmigungsverfahren durchgeführt werden muss.
+<sup>3</sup> Die Betriebsinhaberin dokumentiert die ausgeführten Änderungen zuhanden des Inspektorats.
 
-<sup>6</sup> Die Betriebsinhaberin dokumentiert gegenüber dem Inspektorat die ausgeführten Instandhaltungsarbeiten und Änderungen.
-
-###### Art. 9b[^45] Projektierungszonen und Baulinien
+###### Art. 9b[^47] Projektierungszonen und Baulinien
 
 <sup>1</sup> Dieser Abschnitt gilt sinngemäss für die Festlegung von Projektierungszonen und Baulinien.
 
 <sup>2</sup> Für die Festlegung der Projektierungszonen ist das BFE zuständig.
 
-###### Art. 9c[^46] Verfahrenserleichterungen
+###### Art. 9c[^48] Verfahrenserleichterungen
 
 Betrifft ein Vorhaben eine Anlage mit einer Nennspannung von 36 kV oder weniger, die sich nicht in einem Schutzgebiet nach Bundesrecht oder nach einem internationalen Übereinkommen befindet noch eine umweltrechtliche Ausnahmebewilligung bedingt, so verzichtet die Genehmigungsbehörde grundsätzlich auf die Anhörung der Fachbehörden des Bundes, sofern sie das Vorhaben anhand der kantonalen Stellungnahme beurteilen kann.
 
-###### Art. 9d[^47] Erwerb und Erneuerung von Dienstbarkeiten und anderen Rechten
+###### Art. 9d[^49] Erwerb und Erneuerung von Dienstbarkeiten und anderen Rechten
 
-Müssen für eine bestehende, rechtskräftig bewilligte Anlage Rechte erneuert oder zusätzlich erworben werden, ohne dass die Anlage baulich geändert wird, so bestimmt sich das Verfahren ausschliesslich nach dem Bundesgesetz vom 20. Juni 1930[^48] über die Enteignung und es bedarf keiner Plangenehmigung.
+Müssen für eine bestehende, rechtskräftig bewilligte Anlage Rechte erneuert oder zusätzlich erworben werden, ohne dass die Anlage baulich geändert wird, so bestimmt sich das Verfahren ausschliesslich nach dem Bundesgesetz vom 20. Juni 1930[^50] über die Enteignung und es bedarf keiner Plangenehmigung.
 
 # 3. Abschnitt: Bau und Inbetriebnahme
 
@@ -312,7 +326,7 @@ Die Genehmigungsbehörde kann mit der Plangenehmigung den sofortigen Baubeginn f
 
 - a. keine unerledigten Einsprachen vorliegen;
 - b. keine Einwände betroffener Kantone und Fachstellen des Bundes vorliegen; und
-- c. mit dem Baubeginn keine irreversiblen Veränderungen verbunden sind.[^49]
+- c. mit dem Baubeginn keine irreversiblen Veränderungen verbunden sind.[^51]
 
 <sup>2</sup> Ergeben sich während der Bauausführung zwingende Gründe für eine Abweichung von den genehmigten Plänen, so ist das Inspektorat umgehend zu orientieren. Das Inspektorat entscheidet bei Abweichungen, die im vereinfachten Plangenehmigungsverfahren genehmigt werden könnten, ohne ein neues Genehmigungsverfahren durchzuführen.
 
@@ -326,7 +340,7 @@ Wird die Ausführung eines rechtzeitig begonnenen Bauvorhabens für länger als 
 
 <sup>1</sup> Die Unternehmung muss die Fertigstellung der Anlage dem Inspektorat schriftlich mitteilen und eine Bestätigung des Erstellers beilegen, aus welcher hervorgeht, dass die Anlage den Anforderungen der Gesetzgebung und den anerkannten Regeln der Technik entspricht.
 
-<sup>2</sup> Sie muss die kantonale Vermessungsaufsicht über Änderungen von Anlagen informieren, die eine Nachführung der amtlichen Vermessung notwendig machen. Sie bestätigt den Vollzug dieser Meldung mit der Mitteilung nach Absatz 1.[^50]
+<sup>2</sup> Sie muss die kantonale Vermessungsaufsicht über Änderungen von Anlagen informieren, die eine Nachführung der amtlichen Vermessung notwendig machen. Sie bestätigt den Vollzug dieser Meldung mit der Mitteilung nach Absatz 1.[^52]
 
 ###### Art. 13 Kontrolle
 
@@ -348,17 +362,17 @@ Das Inspektorat kontrolliert in der Regel innerhalb eines Jahres nach der Fertig
 
 <sup>3</sup> Die Massnahmen, die auf Grund von geänderten Verhältnissen getroffen oder geplant werden, sind mit den entsprechenden Unterlagen dem Inspektorat zur Genehmigung vorzulegen.
 
-# 5. Abschnitt: Finanzierung der Publikationen[^51]
+# 5. Abschnitt: Finanzierung der Publikationen[^53]
 
-###### Art. 16[^52]
+###### Art. 16[^54]
 
-###### Art. 17 …[^53]
+###### Art. 17 …[^55]
 
 Die Gesuchstellerin trägt die Kosten für die Publikation des Gesuches. Sie sind von der herausgebenden Stelle bei der Gesuchstellerin direkt einzuziehen.
 
 # 6. Abschnitt: Schlussbestimmungen
 
-###### Art. 17a[^54] Übergangsbestimmungen zur Änderung vom 9. Oktober 2013
+###### Art. 17a[^56] Übergangsbestimmungen zur Änderung vom 9. Oktober 2013
 
 <sup>1</sup> Die Artikel 1*b*–1*d* gelten nur für Sachplanverfahren, für welche die Unterlagen nach Artikel 1*b* Absatz 3 dieser Verordnung nach dem Inkrafttreten dieser Änderung eingereicht werden. Alle anderen Sachplanverfahren werden nach bisherigem Recht weitergeführt.
 
@@ -366,11 +380,11 @@ Die Gesuchstellerin trägt die Kosten für die Publikation des Gesuches. Sie sin
 
 ###### Art. 18 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Juni 1991[^55] über das Plangenehmigungsverfahren für Starkstromanlagen wird aufgehoben.
+Die Verordnung vom 26. Juni 1991[^57] über das Plangenehmigungsverfahren für Starkstromanlagen wird aufgehoben.
 
 ###### Art. 19 Änderung bisherigen Rechts
 
-…[^56]
+…[^58]
 
 ###### Art. 20 Inkrafttreten
 
@@ -393,42 +407,44 @@ Diese Verordnung tritt am 1. März 2000 in Kraft.
 [^15]: Eingefügt durch Ziff. I der V vom 9. Okt. 2013 (AS 2013 3509). Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
 [^16]: SR 734.7
 [^17]: Eingefügt durch Ziff. I der V vom 9. Okt. 2013 (AS 2013 3509). Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
-[^18]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
-[^19]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
+[^18]: Eingefügt durch Ziff. I der V vom 3. April 2019 (AS 2019 1367). Fassung gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 682).
+[^19]: Eingefügt durch Ziff. I der V vom 3. April 2019 (AS 2019 1367). Fassung gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 682).
 [^20]: SR 700.1
-[^21]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
+[^21]: Eingefügt durch Ziff. I der V vom 3. April 2019 (AS 2019 1367). Fassung gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 682).
 [^22]: SR 700.1
-[^23]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 807).
-[^24]: Fassung gemäss Ziff. I der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3509).
-[^25]: Eingefügt durch Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009 (AS 2009 3507).
-[^26]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
-[^27]: SR 711
-[^28]: Eingefügt durch Ziff. I 5 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
-[^29]: SR 734.1
-[^30]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 807).
-[^31]: Eingefügt durch Ziff. I der V vom 24. Juni 2009 (AS 2009 3507). Aufgehoben durch Ziff. I der V vom 9. Okt. 2013, mit Wirkung seit 1. Dez. 2013 (AS 2013 3509).
-[^32]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 807).
-[^33]: Fassung gemäss Ziff. I der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3509).
+[^23]: Fassung gemäss Ziff. I der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3509).
+[^24]: Eingefügt durch Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009 (AS 2009 3507).
+[^25]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
+[^26]: SR 711
+[^27]: Eingefügt durch Ziff. I 5 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^28]: SR 734.1
+[^29]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 807).
+[^30]: Eingefügt durch Ziff. I der V vom 24. Juni 2009 (AS 2009 3507). Aufgehoben durch Ziff. I der V vom 9. Okt. 2013, mit Wirkung seit 1. Dez. 2013 (AS 2013 3509).
+[^31]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 807).
+[^32]: Fassung gemäss Ziff. I der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3509).
+[^33]: Fassung gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 682).
 [^34]: Fassung gemäss Ziff. I der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3509).
 [^35]: Eingefügt durch Ziff. I der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3509).
-[^36]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 807).
-[^37]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 807).
-[^38]: Eingefügt durch Ziff. I der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3509).
-[^39]: Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
-[^40]: Aufgehoben durch Ziff. I der V vom 3. April 2019, mit Wirkung seit 1. Juni 2019 (AS 2019 1367).
-[^41]: Eingefügt durch Ziff. I der V vom 9. Okt. 2013 (AS 2013 3509). Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
-[^42]: SR 814.710
-[^43]: Eingefügt durch Ziff. II der V vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 451).
-[^44]: SR 734.31
-[^45]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
-[^46]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
+[^36]: Fassung gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 682).
+[^37]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 807).
+[^38]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 807).
+[^39]: Fassung gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 682).
+[^40]: Eingefügt durch Ziff. I der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3509).
+[^41]: Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
+[^42]: Aufgehoben durch Ziff. I der V vom 3. April 2019, mit Wirkung seit 1. Juni 2019 (AS 2019 1367).
+[^43]: Eingefügt durch Ziff. I der V vom 9. Okt. 2013 (AS 2013 3509). Fassung gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 682).
+[^44]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 682).
+[^45]: SR 734.31
+[^46]: SR 451
 [^47]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
-[^48]: SR 711
-[^49]: Eingefügt durch Ziff. I der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3509).
-[^50]: Eingefügt durch Anhang Ziff. 11 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
-[^51]: Fassung gemäss Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4889).
-[^52]: Aufgehoben durch Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4889).
-[^53]: Aufgehoben durch Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4889).
-[^54]: Eingefügt durch Ziff. I der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3509).
-[^55]: [AS 1991 1476; 1992 2499 Art. 15 Ziff. 2; 1997 1016 Anhang Ziff. 4; 1998 54 Anhang Ziff. 3; 1999 Ziff. II 19 754 Anhang Ziff. 2]
-[^56]: Die Änderungen können unter AS 2000 734 konsultiert werden.
+[^48]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
+[^49]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
+[^50]: SR 711
+[^51]: Eingefügt durch Ziff. I der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3509).
+[^52]: Eingefügt durch Anhang Ziff. 11 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^53]: Fassung gemäss Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4889).
+[^54]: Aufgehoben durch Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4889).
+[^55]: Aufgehoben durch Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4889).
+[^56]: Eingefügt durch Ziff. I der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3509).
+[^57]: [AS 1991 1476; 1992 2499 Art. 15 Ziff. 2; 1997 1016 Anhang Ziff. 4; 1998 54 Anhang Ziff. 3; 1999 Ziff. II 19 754 Anhang Ziff. 2]
+[^58]: Die Änderungen können unter AS 2000 734 konsultiert werden.
