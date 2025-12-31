@@ -4,25 +4,25 @@ sr: "412.101.222.29"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/710"
 title: "Ordonnance du SEFRI du 27 juillet 2016 sur la formation professionnelle initiale de maquettiste d'architecture avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/710/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2016-710-20240401-fr-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/710/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-710-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
 412.101.222.29
 
-Ordonnance du SEFRI<br>sur la formation professionnelle initiale Maquettiste d’architecture avec certificat fédéral <br>de capacité (CFC)*
+Ordonnance du SEFRI<br>sur la formation professionnelle initiale Maquettiste d’architecture avec certificat fédéral <br>de capacité (CFC)[^1]*
 
-du 27 juillet 2016 (État le 1<sup>er</sup> avril 2024)
+du 27 juillet 2016 (État le 1<sup>er</sup> janvier 2026)
 
 | 54603 | Maquettiste d’architecture CFC Architekturmodellbauerin EFZ / Architekturmodellbauer EFZ Costruttrice di plastici architettonici AFC / Costruttore di plastici architettonici AFC |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2], <br>vu l’art. 4*a*, al. 1[^3], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:[^5]
+arrête:[^6]
 
 # Section 1 Objet et durée
 
@@ -69,7 +69,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5[^6]
+###### Art. 5[^7]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -77,7 +77,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^7], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^8], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -103,7 +103,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -242,7 +242,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
   travail pratique. Les autorités cantonales compétentes décident laquelle des deux formes doit prendre l’examen:
   - 1. travail pratique prescrit (TPP) d’une durée de 32 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides. Ce domaine de qualification porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes:
 
-| Point d’appré-ciation | Domaine de compétences opérationnelles | Pondération |
+| Point <br>d’appréciation | Domaine de compétences opérationnelles | Pondération |
 |---|---|---|
 | 1 | Planification des mandats et organisation du travail | 30 % |
 | 2 | Création et réalisation de maquettes d’architecture | 70 % |
@@ -263,7 +263,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Planification des mandats et organisation du travail | 90 min. | 35 % |
 | 2 | Création et réalisation de maquettes d’architecture | 150 min. | 65 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^11] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -373,8 +373,8 @@ Les organisations du monde du travail responsables des cours interentreprises so
 
 Sont abrogés:
 
-- a. le règlement du 17 janvier 1995 concernant l’apprentissage et l’examen de fin d’apprentissage de maquettiste d’architecture[^10];
-- b. le programme d’enseignement professionnel du 17 janvier 1995 pour les maquettistes d’architecture[^11];
+- a. le règlement du 17 janvier 1995 concernant l’apprentissage et l’examen de fin d’apprentissage de maquettiste d’architecture[^13];
+- b. le programme d’enseignement professionnel du 17 janvier 1995 pour les maquettistes d’architecture[^14];
 
 <sup>2</sup> L’approbation du règlement du 9 octobre 2001 concernant les cours d’introduction pour les apprentis maquettistes d’architecture est révoquée.
 
@@ -390,14 +390,17 @@ Sont abrogés:
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 15 à 21) entrent en vigueur le 1<sup>er</sup> janvier 2021.
 
-[^1]: RS 412.10
-[^2]: RS 412.101
-[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 170 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. II 170 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^8]: RS 412.101.241
-[^9]: RS 412.101.241
-[^10]: FF 1995 III 433
-[^11]: FF 1995 III 433
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 170 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. II 170 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^12]: RS 412.101.241
+[^13]: FF 1995 III 433
+[^14]: FF 1995 III 433
