@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/38_38_38"
 title: "Ordonnance du 20 décembre 1982 sur l'assurance-accidents (OLAA)"
 short: "OLAA"
 lang: "fr"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20250601-fr-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’assurance-accidents
 
 (OLAA)
 
-du 20 décembre 1982 (État le 1<sup>er</sup> juin 2025)
+du 20 décembre 1982 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -895,7 +895,7 @@ La Caisse supplétive détermine dans un règlement l’obligation faite aux dif
 
 ###### Art. 95a[^166] Tâches de la caisse supplétive en cas de grands sinistres
 
-<sup>1</sup> La caisse supplétive fixe chaque année, en pour-mille du gain assuré par branche d’assurance, les suppléments de prime unitaires selon l’art. 90, al. 4, LAA pour tous les assureurs désignés à l’art. 68 LAA, de telle sorte que les frais courants selon les annonces des différents assureurs, prévues à l’art. 78 LAA, sur le coût total estimé du grand sinistre et les paiements effectués puissent selon toute vraisemblance être couverts. Le coût total du sinistre est estimé selon des principes actuariels reconnus. Les allocations de renchérissement et l’adaptation des allocations pour impotent à la suite d’une augmentation du gain maximum assuré ne sont pas prises en compte.
+<sup>1</sup> La caisse supplétive fixe chaque année, en pour-mille du gain assuré par la branche d’assurance, les suppléments de prime unitaires prévus à l’art. 90, al. 4, LAA pour tous les assureurs désignés à l’art. 68 LAA, de telle sorte qu’après déduction des prétentions récursoires attendues les frais courants selon les annonces des différents assureurs, prévues à l’art. 78 LAA, sur le coût total estimé du grand sinistre et les paiements effectués puissent selon toute vraisemblance être couverts. Le coût total du sinistre est estimé selon des principes actuariels reconnus. Les allocations de renchérissement et l’adaptation des allocations pour impotent à la suite d’une augmentation du gain maximum assuré ne sont pas prises en compte.[^167]
 
 <sup>2</sup> Le fonds de compensation (fonds) rembourse aux assureurs les coûts des sinistres et du traitement de ceux-ci qui dépassent la limite du grand sinistre au sens de l’art. 78, al. 1, LAA. La limite est calculée séparément pour les accidents professionnels et pour les accidents non professionnels.
 
@@ -903,11 +903,13 @@ La Caisse supplétive détermine dans un règlement l’obligation faite aux dif
 
 <sup>4</sup> La caisse supplétive peut indemniser définitivement les prétentions des assureurs avant que tous les dommages n’aient été liquidés. En cas de liquidation du fonds, les moyens restants sont restitués aux entreprises assurées pour ce qui concerne les accidents professionnels et à leurs employés, par le biais d’une réduction de la prime nette, pour ce qui concerne les accidents non professionnels.
 
+<sup>4bis</sup> En plus des suppléments de prime visés à l’al. 1, la caisse supplétive peut fixer des suppléments de prime finaux pour l’indemnisation définitive des prétentions. Elle les fixe de telle sorte que les frais restants à prévoir occasionnés par les sinistres, après déduction des prétentions récursoires attendues, puissent selon toute vraisemblance être couverts. Cette estimation se fonde sur les annonces des assureurs et sur les statistiques de tous les sinistres de la branche d’assurance concernée.[^168]
+
 <sup>5</sup> La caisse supplétive gère la comptabilité consolidée du fonds. Elle édicte un règlement qui contient les dispositions d’organisation et les autres détails concernant la gestion du financement.
 
 ###### Art. 96 Autres tâches et rapport
 
-<sup>1</sup> La caisse supplétive est chargée de répartir entre les assureurs désignés à l’art. 68 de la loi les frais occasionnés par l’entraide en matière de prestations conformément à l’art. 103*a*, al. 2.[^167]
+<sup>1</sup> La caisse supplétive est chargée de répartir entre les assureurs désignés à l’art. 68 de la loi les frais occasionnés par l’entraide en matière de prestations conformément à l’art. 103*a*, al. 2.[^169]
 
 <sup>2</sup> L’art. 91 est applicable par analogie.
 
@@ -917,7 +919,7 @@ La Caisse supplétive détermine dans un règlement l’obligation faite aux dif
 
 Lorsqu’une entreprise change de propriétaire, celui-ci doit en informer l’ancien assureur dans les 14 jours.
 
-###### Art. 98[^168] Droit des administrations publiques de choisir leur assureur
+###### Art. 98[^170] Droit des administrations publiques de choisir leur assureur
 
 <sup>1</sup> Les services de l’administration publique et les entreprises publiques forment chacun une unité en soi lorsqu’ils sont indépendants du point de vue de l’organisation et qu’ils tiennent leur propre comptabilité. De telles unités doivent être assurées auprès du même assureur.
 
@@ -925,7 +927,7 @@ Lorsqu’une entreprise change de propriétaire, celui-ci doit en informer l’a
 
 <sup>3</sup> Les administrations publiques exercent leur droit d’option en présentant à l’assureur choisi une proposition écrite d’assurance indiquant les unités à affilier.
 
-###### Art. 99[^169] Allocation des prestations en cas de pluralité d’employeurs
+###### Art. 99[^171] Allocation des prestations en cas de pluralité d’employeurs
 
 <sup>1</sup> Lorsqu’un assuré occupé par plusieurs employeurs est victime d’un accident professionnel, les prestations sont allouées par l’assureur de l’employeur pour lequel il travaillait au moment de l’accident.
 
@@ -933,7 +935,7 @@ Lorsqu’une entreprise change de propriétaire, celui-ci doit en informer l’a
 
 <sup>3</sup> Si l’assureur ne peut pas être déterminé comme prévu aux al. 1 et 2, l’assureur compétent sera celui auprès de qui le gain assuré est le plus élevé.
 
-###### Art. 100[^170] Allocation des prestations en cas de pluralité d’accidents
+###### Art. 100[^172] Allocation des prestations en cas de pluralité d’accidents
 
 <sup>1</sup> Si un assuré est victime d’un accident alors qu’il a droit à des indemnités journalières pour un accident assuré précédent, l’assureur tenu de lui verser les prestations jusqu’alors prend également en charge les soins médicaux et le remboursement des frais selon les art. 10 à 13 LAA, ainsi que les indemnités journalières pour le nouvel accident. Les assureurs intéressés peuvent déroger par convention à cette règle, notamment si le nouvel accident a des conséquences considérablement plus graves que le précédent. L’allocation de prestations par l’assureur de l’accident précédent prend fin lorsque l’accident précédent n’est plus la cause de l’atteinte à la santé qui subsiste.
 
@@ -957,15 +959,15 @@ Si le père et la mère décèdent des suites d’accidents couverts par l’ass
 
 <sup>2</sup> Si les prestations sont allouées pour une pneumoconiose ou pour une lésion de l’ouïe due au bruit, les autres assureurs intéressés doivent restituer à l’assureur tenu de verser les prestations une partie de celles-ci. Leur part est calculée d’après le rapport qui existe entre la durée d’exposition au danger chez les différents employeurs et la durée totale d’exposition.
 
-###### Art. 102a[^171] Prestations provisoires
+###### Art. 102a[^173] Prestations provisoires
 
 Si plusieurs assureurs contestent être tenus à prestations pour les suites d’un accident, c’est l’assureur chronologiquement le plus proche de la survenance des suites de l’accident qui est tenu de verser les prestations à titre provisoire.
 
-###### Art. 103[^172] Collaboration des assureurs
+###### Art. 103[^174] Collaboration des assureurs
 
 Dans la mesure où la pratique de l’assurance-accidents l’exige, les assureurs doivent s’informer mutuellement, sur demande et gratuitement, sur les accidents, les maladies professionnelles, les prestations et la répartition dans la classification des risques.
 
-###### Art. 103a[^173] Exécution d’engagements internationaux
+###### Art. 103a[^175] Exécution d’engagements internationaux
 
 <sup>1</sup> La CNA est chargée de l’exécution de l’entraide en matière de prestations dans l’assurance-accidents, conformément aux engagements internationaux de la Suisse.
 
@@ -981,7 +983,7 @@ Dans la mesure où la pratique de l’assurance-accidents l’exige, les assureu
 
 <sup>1</sup> L’OFSP veille à ce que les assureurs appliquent la loi de manière uniforme.
 
-<sup>2</sup> En outre, l’OFSP exerce sur la caisse supplétive la surveillance des fondations. …[^174]
+<sup>2</sup> En outre, l’OFSP exerce sur la caisse supplétive la surveillance des fondations. …[^176]
 
 <sup>3</sup> L’ Autorité fédérale de surveillance des marchés financiers exerce la surveillance sur les institutions d’assurance soumises à la loi du 23 juin 1978 sur la surveillance des assurances dans les limites de cette législation.
 
@@ -989,7 +991,7 @@ Dans la mesure où la pratique de l’assurance-accidents l’exige, les assureu
 
 ###### Art. 105 Statistiques uniformes
 
-<sup>1</sup> Le DFI édicte, d’entente avec les assureurs, des règles concernant l’établissement de statistiques uniformes, conformément à l’art. 79, al. 1, de la loi.[^175]
+<sup>1</sup> Le DFI édicte, d’entente avec les assureurs, des règles concernant l’établissement de statistiques uniformes, conformément à l’art. 79, al. 1, de la loi.[^177]
 
 <sup>2</sup>
 
@@ -1000,11 +1002,11 @@ Les statistiques permettant d’établir les bases actuarielles doivent porter e
 - c. le remariage des veuves et des veufs;
 - d. l’âge des orphelins à l’expiration du droit à la rente et l’éventualité d’une rente pour orphelin de père et de mère.
 
-<sup>3</sup> Aux fins d’obtenir des données concernant le calcul des primes, les assureurs tiennent une statistique annuelle des risques par entreprises ou genres d’entreprises, par classes du tarif des primes et par branches d’assurance, conformément à l’art. 89, al. 2, de la loi.[^176]
+<sup>3</sup> Aux fins d’obtenir des données concernant le calcul des primes, les assureurs tiennent une statistique annuelle des risques par entreprises ou genres d’entreprises, par classes du tarif des primes et par branches d’assurance, conformément à l’art. 89, al. 2, de la loi.[^178]
 
 <sup>4</sup> Aux fins de réunir les données nécessaires à la prévention des accidents et des maladies professionnelles, les assureurs doivent établir des statistiques sur les causes des accidents et maladies professionnels et sur celles des accidents non professionnels.
 
-<sup>5</sup> Les assureurs mettent à la disposition de l’Office fédéral de la statistique toutes les données qui sont disponibles auprès du Service de centralisation des statistiques de l’assurance-accidents, conformément à l’ordonnance du DFI du 15 août 1994 sur les statistiques de l’assurance-accidents[^177], et qui concernent les salaires et leurs modalités, la durée du travail et d’autres données importantes relatives aux victimes d’accidents. Les modalités sont réglées dans l’annexe 1 de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^178].[^179]
+<sup>5</sup> Les assureurs mettent à la disposition de l’Office fédéral de la statistique toutes les données qui sont disponibles auprès du Service de centralisation des statistiques de l’assurance-accidents, conformément à l’ordonnance du DFI du 15 août 1994 sur les statistiques de l’assurance-accidents[^179], et qui concernent les salaires et leurs modalités, la durée du travail et d’autres données importantes relatives aux victimes d’accidents. Les modalités sont réglées dans l’annexe 1 de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^180].[^181]
 
 ### Section 2 Tâches des cantons
 
@@ -1024,7 +1026,7 @@ Les cantons informent périodiquement et de manière appropriée les employeurs 
 
 ###### Art. 108 Normes comptables
 
-<sup>1</sup> Les assureurs élaborent en commun des normes comptables uniformes pour la pratique de l’assurance-accidents et les soumettent à l’approbation du DFI. Une fois approuvées, ces normes sont obligatoires pour tous les assureurs. Si les assureurs ne peuvent pas se mettre d’accord sur l’établissement de telles normes, le DFI édicte des instructions d’entente avec l’Autorité fédérale de surveillance des marchés financiers (FINMA).[^180]
+<sup>1</sup> Les assureurs élaborent en commun des normes comptables uniformes pour la pratique de l’assurance-accidents et les soumettent à l’approbation du DFI. Une fois approuvées, ces normes sont obligatoires pour tous les assureurs. Si les assureurs ne peuvent pas se mettre d’accord sur l’établissement de telles normes, le DFI édicte des instructions d’entente avec l’Autorité fédérale de surveillance des marchés financiers (FINMA).[^182]
 
 <sup>2</sup> Les normes comptables doivent être réexaminées périodiquement.
 
@@ -1040,27 +1042,27 @@ Pour chaque exercice comptable, les assureurs doivent établir:
 
 <sup>2</sup> Seront portés sur le compte d’exploitation de chaque branche d’assurance le produit de l’encaissement des primes et les prestations d’assurance, y compris les modifications des réserves mathématiques.
 
-<sup>3</sup> Les autres recettes doivent être réparties entre les comptes d’exploitation selon leur provenance, et les autres dépenses selon leurs causes.[^181]
+<sup>3</sup> Les autres recettes doivent être réparties entre les comptes d’exploitation selon leur provenance, et les autres dépenses selon leurs causes.[^183]
 
-###### Art. 110[^182]
+###### Art. 110[^184]
 
-###### Art. 111[^183] Réserves
+###### Art. 111[^185] Réserves
 
-<sup>1</sup> Les assureurs désignés à l’art. 68, al. 1, let. a, LAA remplissent les exigences relatives aux réserves de l’art. 90, al. 3 de la loi lorsqu’ils disposent, sous la surveillance de la FINMA, des fonds propres exigés par la loi fédérale du 17 décembre 2004 sur la surveillance des entreprises d’assurance[^184].
+<sup>1</sup> Les assureurs désignés à l’art. 68, al. 1, let. a, LAA remplissent les exigences relatives aux réserves de l’art. 90, al. 3 de la loi lorsqu’ils disposent, sous la surveillance de la FINMA, des fonds propres exigés par la loi fédérale du 17 décembre 2004 sur la surveillance des entreprises d’assurance[^186].
 
 <sup>2</sup> Pour les assureurs désignés à l’art. 68, al. 1, let. b, LAA les dispositions en matière de réserves des collectivités publiques concernées s’appliquent.
 
-<sup>3</sup> Les assureurs désignés à l’art. 68, al. 1, let. c, LAA doivent quantifier les risques et les scénarios qui les concernent dans le domaine de l’assurance-accidents selon les art. 10 à 13 de l’ordonnance du 18 novembre 2015 sur la surveillance de l’assurance-maladie (OSAMal)[^185] et établir tous les ans un rapport à l’intention de l’OFSP. Le DFI tient compte des spécificités de l’assurance-accidents dans l’exercice des compétences législatives que ces dispositions de l’OSAMal lui attribuent.
+<sup>3</sup> Les assureurs désignés à l’art. 68, al. 1, let. c, LAA doivent quantifier les risques et les scénarios qui les concernent dans le domaine de l’assurance-accidents selon les art. 10 à 13 de l’ordonnance du 18 novembre 2015 sur la surveillance de l’assurance-maladie (OSAMal)[^187] et établir tous les ans un rapport à l’intention de l’OFSP. Le DFI tient compte des spécificités de l’assurance-accidents dans l’exercice des compétences législatives que ces dispositions de l’OSAMal lui attribuent.
 
 <sup>4</sup> La CNA expose sa sécurité financière au Conseil fédéral dans un rapport annuel. Le rapport mentionne en particulier les fonds propres disponibles de la CNA pouvant être pris en compte ainsi que les fonds propres nécessaires. Ces derniers sont déterminés à l’aide d’un modèle permettant de quantifier les risques et les scénarios de l’évolution future, de manière à pouvoir couvrir les créances résultant d’une possible perte centennale. Les fonds propres disponibles pouvant être pris en compte doivent être plus élevés que les fonds propres nécessaires.
 
-###### Art. 112[^186] Changement d’assureur
+###### Art. 112[^188] Changement d’assureur
 
 <sup>1</sup> Pour les accidents antérieurs au changement d’assureur, l’assureur compétent jusque-là le reste.
 
 <sup>2</sup> Pour les rentes se rapportant à des accidents antérieurs au changement d’assureur, l’assureur compétent jusque-là possède une créance contre la Caisse supplétive ou la CNA pour la part des allocations de renchérissement qui ne peut être financée par les excédents d’intérêt sur les capitaux de couverture.
 
-###### Art. 112a[^187] Financement des allocations de renchérissement par les assureurs désignés à l’art. 68, al. 1, let. a, LAA et par la caisse supplétive
+###### Art. 112a[^189] Financement des allocations de renchérissement par les assureurs désignés à l’art. 68, al. 1, let. a, LAA et par la caisse supplétive
 
 L’association au sens de l’art. 90*a*, al. 1, LAA, établit un compte global pour les provisions distinctes au sens de l’art. 90*a*, al. 2, LAA.
 
@@ -1068,41 +1070,41 @@ L’association au sens de l’art. 90*a*, al. 1, LAA, établit un compte global
 
 ###### Art. 113 Classes et degrés
 
-<sup>1</sup> Les entreprises ou parties d’entreprises doivent être classées dans les classes du tarif des primes et calculer leurs primes de telle manière que les primes nettes suffisent selon toute probabilité à couvrir les frais d’accidents et de maladies professionnels ainsi que d’accidents non professionnels d’une communauté de risque.[^188]
+<sup>1</sup> Les entreprises ou parties d’entreprises doivent être classées dans les classes du tarif des primes et calculer leurs primes de telle manière que les primes nettes suffisent selon toute probabilité à couvrir les frais d’accidents et de maladies professionnels ainsi que d’accidents non professionnels d’une communauté de risque.[^190]
 
-<sup>2</sup> En cas d’infraction aux prescriptions relatives à la prévention des accidents et des maladies professionnels, le classement de l’entreprise dans un degré supérieur s’opère conformément à l’ordonnance sur la prévention des accidents. En règle générale, l’entreprise sera classée dans un degré dont le taux de prime est supérieur d’au moins 20 % à celui du degré précédent. Si le tarif ne le permet pas, le taux de prime du degré le plus élevé de la classe correspondante sera également augmenté dans une mesure identique.[^189]
+<sup>2</sup> En cas d’infraction aux prescriptions relatives à la prévention des accidents et des maladies professionnels, le classement de l’entreprise dans un degré supérieur s’opère conformément à l’ordonnance sur la prévention des accidents. En règle générale, l’entreprise sera classée dans un degré dont le taux de prime est supérieur d’au moins 20 % à celui du degré précédent. Si le tarif ne le permet pas, le taux de prime du degré le plus élevé de la classe correspondante sera également augmenté dans une mesure identique.[^191]
 
-<sup>3</sup> Les changements apportés au tarif des primes ainsi que les modifications opérées en vertu de l’art. 92, al. 5, de la loi et portant sur l’attribution des entreprises aux classes et degrés de celui-ci, doivent être communiquées aux entreprises intéressées au moins deux mois avant la fin de l’exercice comptable en cours. Les demandes des exploitants qui requièrent la modification de l’attribution pour le prochain exercice comptable doivent être déposées dans les mêmes délais.[^190]
+<sup>3</sup> Les changements apportés au tarif des primes ainsi que les modifications opérées en vertu de l’art. 92, al. 5, de la loi et portant sur l’attribution des entreprises aux classes et degrés de celui-ci, doivent être communiquées aux entreprises intéressées au moins deux mois avant la fin de l’exercice comptable en cours. Les demandes des exploitants qui requièrent la modification de l’attribution pour le prochain exercice comptable doivent être déposées dans les mêmes délais.[^192]
 
 <sup>4</sup>
 
 Les assureurs enregistrés soumettent à l’OFSP:
 
 - a. au plus tard jusqu’à la fin du mois de mai de l’année en cours: les tarifs de l’année suivante;
-- b. dans le courant de l’année: les statistiques de risque de l’année précédente.[^191]
+- b. dans le courant de l’année: les statistiques de risque de l’année précédente.[^193]
 
-###### Art. 114[^192] Suppléments de primes pour frais administratifs
+###### Art. 114[^194] Suppléments de primes pour frais administratifs
 
 <sup>1</sup> Les suppléments de primes pour frais administratifs sont destinés à couvrir les dépenses ordinaires occasionnées aux assureurs par la pratique de l’assurance-accidents, y compris les dépenses pour des prestations de tiers qui ne servent pas au traitement médical telles que les frais de justice, de conseils et d’expertise.
 
 <sup>2</sup> L’OFSP peut demander aux assureurs des renseignements sur le prélèvement des suppléments de primes pour frais administratifs.
 
-###### Art. 115 Gain soumis à une prime[^193]
+###### Art. 115 Gain soumis à une prime[^195]
 
 <sup>1</sup>
 
 Les primes sont perçues sur le gain assuré au sens de l’art. 22, al. 1 et 2. Les exceptions suivantes sont réservées:
 
 - a. aucune prime n’est prélevée sur les allocations familiales qui, au titre d’allocation pour enfants, d’allocation de formation ou d’allocation de ménage, sont versées conformément aux usages locaux ou professionnels;
-- b.[^194] pour les stagiaires, les volontaires et les personnes se préparant au choix d’une profession ou occupées dans des écoles de métiers, les primes sont calculées sur un montant s’élevant à au moins 20 % du maximum du gain journalier assuré, si ces personnes ont 20 ans révolus, et à au moins 10 % de ce maximum, si elles n’ont pas 20 ans révolus;
-- c.[^195] pour les personnes occupées dans des centres de réadaptation professionnelle ou dans des ateliers d’occupation permanente pour personnes handicapées, les primes sont calculées sur un montant s’élevant au moins à douze fois le montant maximum du gain journalier assuré;
-- d.[^196] aucune prime n’est prélevée sur les indemnités journalières de l’AI, les indemnités journalières de l’assurance militaire et les allocations au titre de la loi du 25 septembre 1952 sur les allocations pour perte de gain[^197].
+- b.[^196] pour les stagiaires, les volontaires et les personnes se préparant au choix d’une profession ou occupées dans des écoles de métiers, les primes sont calculées sur un montant s’élevant à au moins 20 % du maximum du gain journalier assuré, si ces personnes ont 20 ans révolus, et à au moins 10 % de ce maximum, si elles n’ont pas 20 ans révolus;
+- c.[^197] pour les personnes occupées dans des centres de réadaptation professionnelle ou dans des ateliers d’occupation permanente pour personnes handicapées, les primes sont calculées sur un montant s’élevant au moins à douze fois le montant maximum du gain journalier assuré;
+- d.[^198] aucune prime n’est prélevée sur les indemnités journalières de l’AI, les indemnités journalières de l’assurance militaire et les allocations au titre de la loi du 25 septembre 1952 sur les allocations pour perte de gain[^199].
 
-<sup>2</sup> Pour les assurés au service de plusieurs employeurs, le salaire est pris en compte dans chaque rapport de travail, au total jusqu’à concurrence du montant maximum du gain assuré. Si la somme des salaires dépasse ce montant maximum, il doit être réparti, au prorata des revenus, sur les divers rapports de travail. Cela vaut également pour les personnes qui, à côté de leur activité salariée, exercent également une activité indépendante pour laquelle elles ont conclu une assurance facultative selon la LAA.[^198]
+<sup>2</sup> Pour les assurés au service de plusieurs employeurs, le salaire est pris en compte dans chaque rapport de travail, au total jusqu’à concurrence du montant maximum du gain assuré. Si la somme des salaires dépasse ce montant maximum, il doit être réparti, au prorata des revenus, sur les divers rapports de travail. Cela vaut également pour les personnes qui, à côté de leur activité salariée, exercent également une activité indépendante pour laquelle elles ont conclu une assurance facultative selon la LAA.[^200]
 
-<sup>3</sup> Si la durée de l’occupation est inférieure à une année, le montant maximum du gain assuré est calculé en proportion des mois d’occupation.[^199]
+<sup>3</sup> Si la durée de l’occupation est inférieure à une année, le montant maximum du gain assuré est calculé en proportion des mois d’occupation.[^201]
 
-<sup>4</sup> Si des indemnités en cas de réduction de l’horaire de travail, en cas d’intempéries, des indemnités d’initiation au travail ou de formation sont allouées par l’assurance-chômage, l’employeur doit l’entier de la prime de l’assurance-accidents correspondant à la durée normale du travail.[^200]
+<sup>4</sup> Si des indemnités en cas de réduction de l’horaire de travail, en cas d’intempéries, des indemnités d’initiation au travail ou de formation sont allouées par l’assurance-chômage, l’employeur doit l’entier de la prime de l’assurance-accidents correspondant à la durée normale du travail.[^202]
 
 ###### Art. 116 Relevés de salaires et comptes
 
@@ -1110,19 +1112,19 @@ Les primes sont perçues sur le gain assuré au sens de l’art. 22, al. 1 et 2.
 
 <sup>2</sup> Les employeurs dont le personnel est assuré contre les accidents par une caisse-maladie ne règlent de comptes qu’avec celle-ci.
 
-<sup>3</sup> Les employeurs doivent conserver pendant au moins cinq ans les relevés de salaires ainsi que les pièces comptables et autres documents permettant de reviser les relevés. Ce délai commence à courir à la fin de l’année civile pour laquelle les dernières données ont été consignées.[^201]
+<sup>3</sup> Les employeurs doivent conserver pendant au moins cinq ans les relevés de salaires ainsi que les pièces comptables et autres documents permettant de reviser les relevés. Ce délai commence à courir à la fin de l’année civile pour laquelle les dernières données ont été consignées.[^203]
 
 ###### Art. 117 Majoration pour paiement échelonné des primes et intérêts moratoires
 
-<sup>1</sup> La majoration pour paiement échelonné des primes s’élève à 0,25 % de la prime annuelle pour le paiement par semestre et à 0,375 % pour le paiement par trimestre. L’assureur peut appliquer une majoration minimale de 10 francs par tranche.[^202]
+<sup>1</sup> La majoration pour paiement échelonné des primes s’élève à 0,25 % de la prime annuelle pour le paiement par semestre et à 0,375 % pour le paiement par trimestre. L’assureur peut appliquer une majoration minimale de 10 francs par tranche.[^204]
 
-<sup>1bis</sup> Si l’employeur ou la personne assurée à titre facultatif a plus d’un paiement en retard, l’assureur est en droit de supprimer la possibilité de paiement échelonné. L’assureur informe l’employeur ou la personne assurée à titre facultatif de la suppression de cette possibilité. La suppression du paiement échelonné entraîne l’exigibilité immédiate du montant restant des primes.[^203]
+<sup>1bis</sup> Si l’employeur ou la personne assurée à titre facultatif a plus d’un paiement en retard, l’assureur est en droit de supprimer la possibilité de paiement échelonné. L’assureur informe l’employeur ou la personne assurée à titre facultatif de la suppression de cette possibilité. La suppression du paiement échelonné entraîne l’exigibilité immédiate du montant restant des primes.[^205]
 
-<sup>2</sup> Le délai de paiement des primes est d’un mois à compter de l’échéance. À l’expiration de ce délai, l’assureur prélève un intérêt moratoire de 0,5 % par mois.[^204]
+<sup>2</sup> Le délai de paiement des primes est d’un mois à compter de l’échéance. À l’expiration de ce délai, l’assureur prélève un intérêt moratoire de 0,5 % par mois.[^206]
 
 <sup>3</sup> Les majorations et les intérêts moratoires ne doivent pas être imputés sur le salaire des travailleurs.
 
-###### Art. 117a[^205] Intérêts rémunératoires
+###### Art. 117a[^207] Intérêts rémunératoires
 
 <sup>1</sup> Les intérêts rémunératoires selon l’art. 26, al. 1, LPGA sont accordés lorsque l’assurance restitue ou compense des primes versées en trop.
 
@@ -1138,13 +1140,13 @@ Les primes sont perçues sur le gain assuré au sens de l’art. 22, al. 1 et 2.
 
 <sup>7</sup> Les intérêts sont calculés par jour. Les mois entiers sont comptés comme 30 jours.
 
-###### Art. 118 Procédures de décomptes spéciales[^206]
+###### Art. 118 Procédures de décomptes spéciales[^208]
 
-<sup>1</sup> Les employeurs qui effectuent le décompte des salaires selon la procédure simplifiée prévue aux art. 2 et 3 de la loi du 17 juin 2005 sur le travail au noir[^207] peuvent effectuer leur décompte aux mêmes intervalles, selon les mêmes règles et au moyen des mêmes pièces que pour l’AVS. Il n’est pas appliqué de majoration pour paiement échelonné des primes.[^208]
+<sup>1</sup> Les employeurs qui effectuent le décompte des salaires selon la procédure simplifiée prévue aux art. 2 et 3 de la loi du 17 juin 2005 sur le travail au noir[^209] peuvent effectuer leur décompte aux mêmes intervalles, selon les mêmes règles et au moyen des mêmes pièces que pour l’AVS. Il n’est pas appliqué de majoration pour paiement échelonné des primes.[^210]
 
-<sup>2</sup> Les caisses cantonales de compensation peuvent convenir avec les employeurs qui leur sont affiliés et les assureurs de prélever les primes, contre indemnisation équitable, en même temps que les cotisations de l’AVS. Les art. 131 et 132 du RAVS[^209] sont applicables pour les caisses de compensation professionnelles.
+<sup>2</sup> Les caisses cantonales de compensation peuvent convenir avec les employeurs qui leur sont affiliés et les assureurs de prélever les primes, contre indemnisation équitable, en même temps que les cotisations de l’AVS. Les art. 131 et 132 du RAVS[^211] sont applicables pour les caisses de compensation professionnelles.
 
-###### Art. 119[^210] Prime minimale
+###### Art. 119[^212] Prime minimale
 
 Les assureurs peuvent prévoir pour chacune des branches de l’assurance obligatoire une prime minimale dont le montant ne dépasse pas 100 francs par année. Dans ce montant sont inclus les suppléments de primes mentionnés à l’art. 92, al. 1, de la loi.
 
@@ -1156,7 +1158,7 @@ Les assureurs peuvent prévoir pour chacune des branches de l’assurance obliga
 
 <sup>3</sup> Si l’employeur n’a pas fourni les données requises pour la détermination des primes, l’assureur fixe par décision les montants dus.
 
-###### Art. 121[^211] Intérêts moratoires pour les primes spéciales
+###### Art. 121[^213] Intérêts moratoires pour les primes spéciales
 
 Lorsque le montant des primes spéciales s’élève au montant simple des primes dues, un intérêt moratoire selon l’art. 117, al. 2, sera perçu.
 
@@ -1164,15 +1166,15 @@ Lorsque le montant des primes spéciales s’élève au montant simple des prime
 
 ## Chapitre 1 Procédure
 
-###### Art. 122[^212]
+###### Art. 122[^214]
 
-###### Art. 123[^213]
+###### Art. 123[^215]
 
-###### Art. 123a[^214]
+###### Art. 123a[^216]
 
 ###### Art. 124 Décisions
 
-Les assureurs doivent communiquer par écrit les décisions concernant notamment:[^215]
+Les assureurs doivent communiquer par écrit les décisions concernant notamment:[^217]
 
 - a. l’octroi d’une rente d’invalidité, d’une indemnité en capital, d’une indemnité pour atteinte à l’intégrité, d’une allocation pour impotent, d’une rente de survivant ou d’une indemnité en capital allouée à la veuve, ainsi que la révision d’une rente ou d’une allocation pour impotent;
 - b. la réduction ou le refus de prestations d’assurance;
@@ -1181,11 +1183,11 @@ Les assureurs doivent communiquer par écrit les décisions concernant notamment
 - e. le prélèvement de primes spéciales et l’attribution d’un employeur à un assureur par la caisse supplétive;
 - f. la fixation des primes lorsque l’employeur n’a pas fourni les données requises.
 
-###### Art. 125[^216] Frais de communication et de publication de données
+###### Art. 125[^218] Frais de communication et de publication de données
 
-<sup>1</sup> Un émolument est perçu dans les cas visés à l’art. 97, al. 6, de la loi, lorsque la communication de données nécessite de nombreuses copies ou autres reproductions ou des recherches particulières.[^217] Le montant de cet émolument équivaut à ceux des art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^218].
+<sup>1</sup> Un émolument est perçu dans les cas visés à l’art. 97, al. 6, de la loi, lorsque la communication de données nécessite de nombreuses copies ou autres reproductions ou des recherches particulières.[^219] Le montant de cet émolument équivaut à ceux des art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^220].
 
-<sup>2</sup> Un émolument couvrant les frais est perçu pour les publications au sens de l’art. 97, al. 4, de la loi.[^219]
+<sup>2</sup> Un émolument couvrant les frais est perçu pour les publications au sens de l’art. 97, al. 4, de la loi.[^221]
 
 <sup>3</sup> L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou pour d’autres justes motifs.
 
@@ -1193,39 +1195,39 @@ Les assureurs doivent communiquer par écrit les décisions concernant notamment
 
 ###### Art. 126 Relations avec l’assurance militaire
 
-<sup>1</sup> Est réputé directement tenu de verser les prestations, en vertu de l’art. 103, al. 1, de la loi, l’assureur qui doit allouer des prestations en raison de l’aggravation actuelle de l’atteinte à la santé.[^220]
+<sup>1</sup> Est réputé directement tenu de verser les prestations, en vertu de l’art. 103, al. 1, de la loi, l’assureur qui doit allouer des prestations en raison de l’aggravation actuelle de l’atteinte à la santé.[^222]
 
-<sup>2</sup> Tant qu’il est tenu de verser les prestations pour l’aggravation actuelle de l’atteinte à la santé, l’assureur doit également allouer des prestations pour les séquelles et les rechutes résultant d’un accident antérieur.[^221] Les prestations seront ensuite allouées par l’assureur qui était tenu de verser les prestations pour l’accident antérieur.
+<sup>2</sup> Tant qu’il est tenu de verser les prestations pour l’aggravation actuelle de l’atteinte à la santé, l’assureur doit également allouer des prestations pour les séquelles et les rechutes résultant d’un accident antérieur.[^223] Les prestations seront ensuite allouées par l’assureur qui était tenu de verser les prestations pour l’accident antérieur.
 
-<sup>3</sup> Lorsque le bénéficiaire d’une rente allouée par suite d’un premier accident est victime d’un nouvel accident qui modifie le degré d’invalidité, l’assureur tenu de lui verser les prestations pour le premier accident doit poursuivre le versement de la rente allouée jusque-là. Le deuxième assureur doit allouer une rente correspondant à la différence entre l’invalidité effective et celle qui existait avant le deuxième accident. Lorsque l’assurance militaire verse, en vertu de l’art. 4, al. 3, LAM[^222] une rente entière pour l’atteinte au second organe pair, l’assureur-accidents qui devrait allouer une rente pour cette seconde atteinte lui verse la valeur capitalisée de cette rente, sans allocation de renchérissement, calculée selon les dispositions légales applicables pour lui.[^223]
+<sup>3</sup> Lorsque le bénéficiaire d’une rente allouée par suite d’un premier accident est victime d’un nouvel accident qui modifie le degré d’invalidité, l’assureur tenu de lui verser les prestations pour le premier accident doit poursuivre le versement de la rente allouée jusque-là. Le deuxième assureur doit allouer une rente correspondant à la différence entre l’invalidité effective et celle qui existait avant le deuxième accident. Lorsque l’assurance militaire verse, en vertu de l’art. 4, al. 3, LAM[^224] une rente entière pour l’atteinte au second organe pair, l’assureur-accidents qui devrait allouer une rente pour cette seconde atteinte lui verse la valeur capitalisée de cette rente, sans allocation de renchérissement, calculée selon les dispositions légales applicables pour lui.[^225]
 
 <sup>4</sup> Lorsque l’accident est en rapport avec une atteinte préexistante à la santé, l’assureur compétent au moment de cet accident n’est tenu de verser les prestations que pour les suites de celui-ci.
 
 <sup>5</sup> Lorsqu’une rente est due tant par l’assureur-accidents que par l’assurance militaire, l’assureur-accidents communique le montant de la rente ou de la rente complémentaire à l’assurance militaire. Les deux assureurs fixent leur rente en fonction des dispositions légales qui leur sont applicables.
 
-<sup>6</sup> …[^224]
+<sup>6</sup> …[^226]
 
-###### Art. 127[^225]
+###### Art. 127[^227]
 
-###### Art. 128[^226] Prestations en cas d’accident et de maladie
+###### Art. 128[^228] Prestations en cas d’accident et de maladie
 
 <sup>1</sup> Si un assuré victime d’un accident tombe malade dans un hôpital, l’assureur-accidents alloue, tant que dure le traitement hospitalier pour les suites de l’accident, les soins médicaux, le remboursement des frais et les indemnités journalières pour l’ensemble de l’atteinte à la santé. L’assureur-maladie verse, à titre subsidiaire, les indemnités journalières à condition qu’il n’y ait pas surassurance.
 
 <sup>2</sup> Si un assuré malade est victime d’un accident dans un hôpital, l’assureur-maladie alloue, tant que dure le traitement hospitalier pour la maladie, les prestations assurées pour l’ensemble de l’atteinte à la santé. L’assureur-accidents est libéré de son obligation d’allouer des prestations jusqu’à concurrence des prestations de l’assureur-maladie.
 
-# Titre 8 Assurance-accidents des personnes au chômage[^227]
+# Titre 8 Assurance-accidents des personnes au chômage[^229]
 
-###### Art. 129[^228] Montant de l’indemnité journalière
+###### Art. 129[^230] Montant de l’indemnité journalière
 
-<sup>1</sup> Pendant les jours d’attente ou de suspension, l’indemnité journalière de l’assurance-accidents correspond à l’indemnité nette de l’assurance-chômage, visée aux art. 22 et 22*a* de la loi du 25 juin 1982 sur l’assurance-chômage (LACI)[^229], qui serait normalement allouée sans les jours d’attente ou de suspension.
+<sup>1</sup> Pendant les jours d’attente ou de suspension, l’indemnité journalière de l’assurance-accidents correspond à l’indemnité nette de l’assurance-chômage, visée aux art. 22 et 22*a* de la loi du 25 juin 1982 sur l’assurance-chômage (LACI)[^231], qui serait normalement allouée sans les jours d’attente ou de suspension.
 
 <sup>2</sup> En plus des indemnités journalières, l’assurance-accidents verse les suppléments à hauteur des allocations légales pour enfant et de formation professionnelle conformément à l’art. 22, al. 1, LACI.
 
 <sup>3</sup> Si un accident survient dans le cadre d’un programme d’emploi temporaire ou d’un stage professionnel, l’indemnité journalière correspond à celle qui serait allouée à l’assuré s’il ne participait pas à un programme d’emploi temporaire ou à un stage professionnel.
 
-###### Art. 130[^230] Gain intermédiaire au sens de l’art. 24 LACI
+###### Art. 130[^232] Gain intermédiaire au sens de l’art. 24 LACI
 
-<sup>1</sup> Si l’assuré retire un gain intermédiaire au sens de l’art. 24 LACI[^231] d’une activité salariée, il incombe à l’assureur de l’entreprise concernée d’allouer les prestations en cas d’accident professionnel.
+<sup>1</sup> Si l’assuré retire un gain intermédiaire au sens de l’art. 24 LACI[^233] d’une activité salariée, il incombe à l’assureur de l’entreprise concernée d’allouer les prestations en cas d’accident professionnel.
 
 <sup>2</sup> Si le gain intermédiaire fonde l’assurance contre les accidents non professionnels, il incombe à l’assureur de l’entreprise concernée d’allouer les prestations en cas d’accident non professionnel lorsqu’un tel accident se produit les jours où la personne au chômage réalise ou aurait dû réaliser un gain intermédiaire. L’art. 99, al. 2, n’est pas applicable.
 
@@ -1235,7 +1237,7 @@ Les assureurs doivent communiquer par écrit les décisions concernant notamment
 
 <sup>5</sup> En cas de chômage partiel, les al. 1 à 4 s’appliquent par analogie.
 
-###### Art. 131[^232] Primes
+###### Art. 131[^234] Primes
 
 <sup>1</sup> Les primes sont fixées en pour-mille de l’indemnité de l’assurance-chômage.
 
@@ -1249,17 +1251,17 @@ Les assureurs doivent communiquer par écrit les décisions concernant notamment
 
 <sup>6</sup> La CNA tient une statistique des risques pour les accidents des personnes au chômage.
 
-# Titre 8a Assurance-accidents des personnes visées à l’art. 1a, al. 1, let. c, de la loi[^233]
+# Titre 8a Assurance-accidents des personnes visées à l’art. 1a, al. 1, let. c, de la loi[^235]
 
-###### Art. 132[^234] Début et fin de l’assurance
+###### Art. 132[^236] Début et fin de l’assurance
 
 <sup>1</sup> Pour les personnes visées à l’art. 1*a*, al. 1, let. c, de la loi, l’assurance commence à courir le jour où débute la mesure, mais en tout cas au moment où la personne concernée se rend à l’endroit où la mesure a lieu.
 
 <sup>2</sup> Elle prend fin le 31<sup>e</sup> jour qui suit le jour où la mesure se termine.
 
-###### Art. 132a[^235] Montant de l’indemnité journalière
+###### Art. 132a[^237] Montant de l’indemnité journalière
 
-<sup>1</sup> Le montant net de l’indemnité journalière au sens de l’art. 17, al. 4, de la loi comprend l’indemnité de base au sens des art. 23 ou 24<sup>ter</sup> LAI[^236], après déduction des cotisations aux assurances sociales visées à l’art. 25 LAI.
+<sup>1</sup> Le montant net de l’indemnité journalière au sens de l’art. 17, al. 4, de la loi comprend l’indemnité de base au sens des art. 23 ou 24<sup>ter</sup> LAI[^238], après déduction des cotisations aux assurances sociales visées à l’art. 25 LAI.
 
 <sup>2</sup> Outre les indemnités journalières des personnes visées à l’art. 1*a*, al. 1, let. c, de la loi, l’assurance-accidents verse la prestation pour enfant au sens de l’art. 23<sup>bis</sup> LAI.
 
@@ -1267,15 +1269,15 @@ Les assureurs doivent communiquer par écrit les décisions concernant notamment
 
 <sup>4</sup> Pour les personnes visées à l’art. 1*a*, al. 1, let. c, de la loi, l’assurance-accidents verse l’intégralité de la prestation, indépendamment du taux d’incapacité de travail, jusqu’à ce que la mesure de l’assurance-invalidité reprenne ou puisse reprendre du point de vue médical. L’assurance-accidents définit, d’entente avec l’organe d’exécution de l’assurance-invalidité, le moment où cette mesure pourrait reprendre.
 
-###### Art. 132b[^237] Calcul des rentes
+###### Art. 132b[^239] Calcul des rentes
 
 <sup>1</sup> Pour les personnes visées à l’art. 1*a*, al. 1, let. c, de la loi qui touchent une indemnité journalière de l’assurance-invalidité, le revenu issu d’une activité lucrative sur lequel l’office AI s’est fondé pour calculer le montant des indemnités journalières est considéré comme gain assuré et sert de base au calcul des rentes.
 
 <sup>2</sup> Pour les personnes visées à l’art. 1*a*, al. 1, let. c, de la loi qui n’ont droit ni à une indemnité journalière de l’assurance-invalidité, ni à une rente de cette même assurance, les rentes sont calculées, dès 20 ans révolus, sur la base d’un revenu annuel de 20 % au moins, et, avant 20 ans révolus, sur la base d’un revenu annuel de 10 % au moins du montant maximal du gain annuel assuré. À 20 ans, le revenu annuel est augmenté à 20 % au moins du montant maximal du gain annuel assuré.
 
-<sup>3</sup> Pour les personnes visées à l’art. 1*a*, al. 1, let. c, de la loi qui perçoivent une rente de l’assurance-invalidité, le gain assuré au sens de l’al. 2 est réduit proportionnellement à la part en pour cent du degré d’invalidité au sens de l’art. 28*a* LAI[^238]. Si un revenu plus élevé a été réalisé au sens de l’art. 15, al. 2, de la loi, la rente est calculée sur la base de ce gain assuré.
+<sup>3</sup> Pour les personnes visées à l’art. 1*a*, al. 1, let. c, de la loi qui perçoivent une rente de l’assurance-invalidité, le gain assuré au sens de l’al. 2 est réduit proportionnellement à la part en pour cent du degré d’invalidité au sens de l’art. 28*a* LAI[^240]. Si un revenu plus élevé a été réalisé au sens de l’art. 15, al. 2, de la loi, la rente est calculée sur la base de ce gain assuré.
 
-###### Art. 132c[^239] Primes
+###### Art. 132c[^241] Primes
 
 <sup>1</sup>
 
@@ -1293,7 +1295,7 @@ Les primes sont fixées en pour-mille:
 
 <sup>5</sup> La CNA tient une statistique des risques pour les accidents des personnes visées à l’art. 1*a*, al. 1, let. c, de la loi.
 
-###### Art. 133[^240]
+###### Art. 133[^242]
 
 # Titre 9 Assurance facultative
 
@@ -1301,9 +1303,9 @@ Les primes sont fixées en pour-mille:
 
 <sup>1</sup> Peut également conclure une assurance facultative celui qui est partiellement occupé comme travailleur.
 
-<sup>2</sup> Les personnes qui atteignent l’âge de référence fixé à l’art. 21, al. 1, LAVS[^241] ne peuvent contracter une assurance facultative que si elles ont été assurées à titre obligatoire pendant toute l’année précédente.[^242]
+<sup>2</sup> Les personnes qui atteignent l’âge de référence fixé à l’art. 21, al. 1, LAVS[^243] ne peuvent contracter une assurance facultative que si elles ont été assurées à titre obligatoire pendant toute l’année précédente.[^244]
 
-<sup>3</sup> L’assureur peut, pour des raisons fondées, notamment en cas d’atteintes à la santé préexistantes importantes et durables ainsi qu’en présence d’une menace sérieuse au sens de l’art. 78, al. 2, de l’ordonnance du 19 décembre 1983[^243] sur la prévention des accidents et des maladies professionnelles, refuser de conclure une assurance facultative.[^244]
+<sup>3</sup> L’assureur peut, pour des raisons fondées, notamment en cas d’atteintes à la santé préexistantes importantes et durables ainsi qu’en présence d’une menace sérieuse au sens de l’art. 78, al. 2, de l’ordonnance du 19 décembre 1983[^245] sur la prévention des accidents et des maladies professionnelles, refuser de conclure une assurance facultative.[^246]
 
 ###### Art. 135 Assureurs
 
@@ -1328,11 +1330,11 @@ Le rapport d’assurance prend fin:
 
 <sup>2</sup> Le contrat peut prévoir que l’assurance continuera à produire ses effets pendant trois mois au plus après la cessation de l’activité lucrative.
 
-<sup>3</sup> L’assuré peut, une fois la durée minimale du contrat écoulée, résilier celui-ci pour la fin d’une année d’assurance, à condition d’observer un délai de préavis qui sera fixé dans le contrat, mais ne dépassera pas trois mois. L’assureur dispose du même droit. La résiliation doit en pareil cas être motivée et communiquée par écrit.[^245]
+<sup>3</sup> L’assuré peut, une fois la durée minimale du contrat écoulée, résilier celui-ci pour la fin d’une année d’assurance, à condition d’observer un délai de préavis qui sera fixé dans le contrat, mais ne dépassera pas trois mois. L’assureur dispose du même droit. La résiliation doit en pareil cas être motivée et communiquée par écrit.[^247]
 
 <sup>4</sup> L’assureur peut exclure l’assuré qui, malgré sommation écrite, ne paie pas ses primes ou qui a fait de fausses déclarations lors de la conclusion du contrat ou lors d’un accident.
 
-###### Art. 138[^246] Base de calcul des primes et des prestations en espèces
+###### Art. 138[^248] Base de calcul des primes et des prestations en espèces
 
 Les primes et les prestations en espèces sont calculées dans les limites de l’art. 22, al. 1, d’après le gain assuré; le montant de celui-ci sera convenu entre l’assureur et l’assuré à la conclusion du contrat et pourra être modifié au début de chaque année civile. Pour les personnes exerçant une activité lucrative indépendante, ce montant ne peut être inférieur à 45 % du montant maximum du gain assuré; pour les membres de la famille collaborant à cette activité, il ne peut être inférieur à 30 % de ce même montant.
 
@@ -1346,15 +1348,15 @@ Les primes et les prestations en espèces sont calculées dans les limites de l�
 
 Dans l’assurance facultative, des allocations de renchérissement ne sont versées que si elles sont couvertes par des excédents d’intérêts.
 
-# Titre 10[^247] Voies de droit
+# Titre 10[^249] Voies de droit
 
 ###### Art. 140a
 
-<sup>1</sup> Les tribunaux arbitraux cantonaux prévus à l’art 57 LAA, les tribunaux cantonaux des assurances prévus à l’art. 57 LPGA[^248] et le Tribunal administratif fédéral lorsqu’il statue sur la base de l’art. 109 LAA doivent communiquer leurs décisions à l’OFSP.
+<sup>1</sup> Les tribunaux arbitraux cantonaux prévus à l’art 57 LAA, les tribunaux cantonaux des assurances prévus à l’art. 57 LPGA[^250] et le Tribunal administratif fédéral lorsqu’il statue sur la base de l’art. 109 LAA doivent communiquer leurs décisions à l’OFSP.
 
 <sup>2</sup> L’OFSP a qualité pour former recours devant le Tribunal fédéral contre les décisions des tribunaux arbitraux cantonaux, des tribunaux cantonaux des assurances et du Tribunal administratif fédéral.
 
-# Titre 11 Dispositions finales[^249]
+# Titre 11 Dispositions finales[^251]
 
 ## Chapitre 1 Abrogation d’ordonnances
 
@@ -1362,29 +1364,29 @@ Dans l’assurance facultative, des allocations de renchérissement ne sont vers
 
 Sont abrogées:
 
-- a. l’ordonnance I du 25 mars 1916[^250] sur l’assurance-accidents;
-- b. l’ordonnance II du 3 décembre 1917[^251] sur l’assurance-accidents;
-- c. l’ordonnance du 17 décembre 1973[^252] sur les maladies professionnelles;
-- d. l’ordonnance du 9 mars 1954[^253] concernant l’assurance contre les accidents professionnels et la prévention des accidents dans l’agriculture;
-- e. l’ordonnance du 23 décembre 1966[^254] supprimant des restrictions relatives à la liberté des conventions en matière d’assurances cantonales obligatoires contre les accidents.
+- a. l’ordonnance I du 25 mars 1916[^252] sur l’assurance-accidents;
+- b. l’ordonnance II du 3 décembre 1917[^253] sur l’assurance-accidents;
+- c. l’ordonnance du 17 décembre 1973[^254] sur les maladies professionnelles;
+- d. l’ordonnance du 9 mars 1954[^255] concernant l’assurance contre les accidents professionnels et la prévention des accidents dans l’agriculture;
+- e. l’ordonnance du 23 décembre 1966[^256] supprimant des restrictions relatives à la liberté des conventions en matière d’assurances cantonales obligatoires contre les accidents.
 
 ## Chapitre 2 Modifications d’ordonnances
 
-###### Art. 142[^255]
+###### Art. 142[^257]
 
 ###### Art. 143 Règlement sur l’assurance-vieillesse et survivants
 
-…[^256]
+…[^258]
 
 ###### Art. 144 Règlement sur l’assurance-invalidité
 
-…[^257]
+…[^259]
 
 ## Chapitre 3 Dispositions transitoires
 
 ###### Art. 145 Prestations pour maladies professionnelles
 
-Des prestations d’assurance pour les maladies mentionnées à l’annexe 1, qui ne donnaient droit à aucune prestation selon l’ordonnance du 17 décembre 1973[^258] sur les maladies professionnelles, seront allouées à partir de l’entrée en vigueur de la présente ordonnance.
+Des prestations d’assurance pour les maladies mentionnées à l’annexe 1, qui ne donnaient droit à aucune prestation selon l’ordonnance du 17 décembre 1973[^260] sur les maladies professionnelles, seront allouées à partir de l’entrée en vigueur de la présente ordonnance.
 
 ###### Art. 146 Allocations de renchérissement
 
@@ -1398,15 +1400,15 @@ Aucune allocation de renchérissement n’est accordée sur les rentes de surviv
 
 <sup>3</sup> S’agissant des contrats d’assurance multirisques couvrant entre autres le risque d’accidents, il est possible d’en dénoncer, suivant le deuxième alinéa, la clause concernant les accidents, sauf s’il s’agit d’assurances sur la vie.
 
-###### Art. 147a[^259] Disposition transitoire relative à la modification du 15 décembre 1997
+###### Art. 147a[^261] Disposition transitoire relative à la modification du 15 décembre 1997
 
 Les prestations d’assurance allouées pour les accidents qui sont survenus avant l’entrée en vigueur de la présente modification et pour les maladies professionnelles qui se sont déclarées avant cette date sont régies par l’ancien droit.
 
-###### Art. 147b[^260] Dispositions transitoires de la modification du 9 novembre 2016
+###### Art. 147b[^262] Dispositions transitoires de la modification du 9 novembre 2016
 
 <sup>1</sup>
 
-Le taux de réduction échelonné prévu au ch. II, al. 2, de la modification du 25 septembre 2015[^261] LAA est le suivant:
+Le taux de réduction échelonné prévu au ch. II, al. 2, de la modification du 25 septembre 2015[^263] LAA est le suivant:
 
 - a. un cinquième, si le bénéficiaire de la rente atteint l’âge ordinaire de la retraite en 2025;
 - b. deux cinquièmes, si le bénéficiaire de la rente atteint l’âge ordinaire de la retraite en 2026;
@@ -1417,9 +1419,9 @@ Le taux de réduction échelonné prévu au ch. II, al. 2, de la modification du
 
 <sup>3</sup> Les réserves selon l’art. 111, al. 1 et 3, de l’ordonnance en vigueur dont les assureurs visés à l’art. 68, al. 1, let c, LAA disposent au moment de l’entrée en force de la modification du 9 novembre 2016 sont transférées dans les réserves selon l’art. 90, al. 3, LAA.
 
-###### Art. 147c[^262] Disposition transitoire relative à la modification du 30 août 2023
+###### Art. 147c[^264] Disposition transitoire relative à la modification du 30 août 2023
 
-L’âge de référence fixé à la let. a, let. a à d, des dispositions transitoires de la modification du 17 décembre 2021[^263] de la LAVS[^264] vaut comme âge de référence des femmes dans la LAA.
+L’âge de référence fixé à la let. a, let. a à d, des dispositions transitoires de la modification du 17 décembre 2021[^265] de la LAVS[^266] vaut comme âge de référence des femmes dans la LAA.
 
 ## Chapitre 4 Entrée en vigueur
 
@@ -1427,11 +1429,11 @@ L’âge de référence fixé à la let. a, let. a à d, des dispositions transi
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1984.
 
-# Dispositions transitoires de la modification du 9 décembre 1996[^265]
+# Dispositions transitoires de la modification du 9 décembre 1996[^267]
 
 <sup>1</sup> Les rentes complémentaires visées aux art. 20, al. 2, et 31, al. 4, de la loi qui ont été fixées avant l’entrée en vigueur de la présente modification sont régies par l’ancien droit.
 
-<sup>2</sup> Si les rentes en cours de l’AVS et de l’AI sont remplacées, conformément aux dispositions transitoires de la 10<sup>e</sup> révision de l’AVS[^266], par des rentes de vieillesse ou d’invalidité du nouveau droit, il n’est pas procédé à un nouveau calcul des rentes complémentaires.
+<sup>2</sup> Si les rentes en cours de l’AVS et de l’AI sont remplacées, conformément aux dispositions transitoires de la 10<sup>e</sup> révision de l’AVS[^268], par des rentes de vieillesse ou d’invalidité du nouveau droit, il n’est pas procédé à un nouveau calcul des rentes complémentaires.
 
 Annexe 1
 
@@ -1960,103 +1962,105 @@ Barèmes des indemnités pour atteinte à l’intégrité
 [^164]: Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3914).
 [^165]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
 [^166]: Introduit par le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^167]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^168]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^169]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
+[^167]: Nouvelle teneur selon le ch. I de l’O du 12 sept. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 599).
+[^168]: Introduit par le ch. I de l’O du 12 sept. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 599).
+[^169]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
 [^170]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^171]: Introduit par le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
+[^171]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
 [^172]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^173]: Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^174]: Phrase abrogée par l’annexe ch. 4 de l’O du 27 juin 1995 sur l’assurance-maladie, avec effet au 1er janv. 1996 (RO 1995 3867).
-[^175]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^176]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^177]: RS 431.835
-[^178]: RS 431.011
-[^179]: Nouvelle teneur selon l’annexe 3 ch. 21 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
-[^180]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^181]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^182]: Abrogé par le ch. I de l’O du 9 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4393).
-[^183]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^184]: RS 961.01
-[^185]: RS 832.121
-[^186]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^187]: Introduit par le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^188]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^189]: Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^190]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^191]: Introduit par le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^192]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5261).
-[^193]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 1987, en vigueur depuis le 1er janv. 1988 (RO 1987 1498).
-[^194]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^195]: Introduite par le ch. I de l’O du 21 oct. 1987 (RO 1987 1498). Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^196]: Introduite par le ch. I de l’O du 15 déc. 1997 (RO 1998 151). Nouvelle teneur selon l’art. 45 ch. 2 de l’O du 24 nov. 2004 sur les allocations pour perte de gain, en vigueur depuis le 1er juil. 2005 (RO 2005 1251).
-[^197]: RS 834.1
-[^198]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^199]: Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^200]: Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^201]: Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^202]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 380).
-[^203]: Introduit par le ch. I de l’O du 22 juin 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 380).
-[^204]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^205]: Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3914).
-[^206]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
-[^207]: RS 822.41
+[^173]: Introduit par le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
+[^174]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
+[^175]: Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
+[^176]: Phrase abrogée par l’annexe ch. 4 de l’O du 27 juin 1995 sur l’assurance-maladie, avec effet au 1er janv. 1996 (RO 1995 3867).
+[^177]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
+[^178]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
+[^179]: RS 431.835
+[^180]: RS 431.011
+[^181]: Nouvelle teneur selon l’annexe 3 ch. 21 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^182]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
+[^183]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
+[^184]: Abrogé par le ch. I de l’O du 9 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4393).
+[^185]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
+[^186]: RS 961.01
+[^187]: RS 832.121
+[^188]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
+[^189]: Introduit par le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
+[^190]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
+[^191]: Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
+[^192]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
+[^193]: Introduit par le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
+[^194]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5261).
+[^195]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 1987, en vigueur depuis le 1er janv. 1988 (RO 1987 1498).
+[^196]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
+[^197]: Introduite par le ch. I de l’O du 21 oct. 1987 (RO 1987 1498). Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
+[^198]: Introduite par le ch. I de l’O du 15 déc. 1997 (RO 1998 151). Nouvelle teneur selon l’art. 45 ch. 2 de l’O du 24 nov. 2004 sur les allocations pour perte de gain, en vigueur depuis le 1er juil. 2005 (RO 2005 1251).
+[^199]: RS 834.1
+[^200]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
+[^201]: Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
+[^202]: Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
+[^203]: Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
+[^204]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 380).
+[^205]: Introduit par le ch. I de l’O du 22 juin 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 380).
+[^206]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
+[^207]: Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3914).
 [^208]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
-[^209]: RS 831.101
-[^210]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5261).
-[^211]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3914).
-[^212]: Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2913).
-[^213]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3914).
-[^214]: Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151). Abrogé par le ch. I de l’O du 9 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4393).
-[^215]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^216]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2913).
-[^217]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3914).
-[^218]: RS 172.041.0
+[^209]: RS 822.41
+[^210]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
+[^211]: RS 831.101
+[^212]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5261).
+[^213]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3914).
+[^214]: Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2913).
+[^215]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3914).
+[^216]: Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151). Abrogé par le ch. I de l’O du 9 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4393).
+[^217]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
+[^218]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2913).
 [^219]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3914).
-[^220]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^221]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^222]: RS 833.1
+[^220]: RS 172.041.0
+[^221]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3914).
+[^222]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
 [^223]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^224]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3914).
-[^225]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3914).
-[^226]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^227]: Anciennement avant l’art. 130. Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
+[^224]: RS 833.1
+[^225]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
+[^226]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3914).
+[^227]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3914).
 [^228]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^229]: RS 837.0
+[^229]: Anciennement avant l’art. 130. Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
 [^230]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
 [^231]: RS 837.0
 [^232]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^233]: Introduit par l’annexe ch. 5 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^234]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^233]: RS 837.0
+[^234]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
 [^235]: Introduit par l’annexe ch. 5 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^236]: RS 831.20
+[^236]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^237]: Introduit par l’annexe ch. 5 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^238]: RS 831.20
 [^239]: Introduit par l’annexe ch. 5 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^240]: Abrogé par l’annexe 3 ch. 17 de l’O du 3 fév. 1993 concernant l’organisation et la procédure des commissions fédérales de recours et d’arbitrage, avec effet au 1er mars 1993 (RO 1993 879).
-[^241]: RS 831.10
-[^242]: Nouvelle teneur selon l’annexe ch. 9 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
-[^243]: RS 832.30
-[^244]: Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^245]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^246]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 3815).
-[^247]: Introduit par le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^248]: RS 830.1
-[^249]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^250]: [RS 8 352; RO 1952 920 art. 3, 1953 1343, 1957 1013, 1960 1720 art. 29 al. 1]
-[^251]: [RS 8 368; RO 1972 623 art. 36 al. 2, 1974 273, 1975 1456]
-[^252]: [RO 1974 47]
-[^253]: [RO 1954 480, 1970 342]
-[^254]: [RO 1966 1742]
-[^255]: Abrogé par l’annexe ch. 4 de l’O du 27 juin 1995 sur l’assurance-maladie, avec effet au 1er janv. 1996 (RO 1995 3867).
-[^256]: La mod. peut être consultée au RO 1983 38.
-[^257]: La mod. peut être consultée au RO 1983 38.
-[^258]: [RO 1974 47]
-[^259]: Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
-[^260]: Introduit par le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^261]: RO 2016 4375
-[^262]: Introduit par l’annexe ch. 9 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
-[^263]: RO 2023 92
-[^264]: RS 831.10
-[^265]: RO 1996 3456
+[^240]: RS 831.20
+[^241]: Introduit par l’annexe ch. 5 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^242]: Abrogé par l’annexe 3 ch. 17 de l’O du 3 fév. 1993 concernant l’organisation et la procédure des commissions fédérales de recours et d’arbitrage, avec effet au 1er mars 1993 (RO 1993 879).
+[^243]: RS 831.10
+[^244]: Nouvelle teneur selon l’annexe ch. 9 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^245]: RS 832.30
+[^246]: Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
+[^247]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
+[^248]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 3815).
+[^249]: Introduit par le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
+[^250]: RS 830.1
+[^251]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
+[^252]: [RS 8 352; RO 1952 920 art. 3, 1953 1343, 1957 1013, 1960 1720 art. 29 al. 1]
+[^253]: [RS 8 368; RO 1972 623 art. 36 al. 2, 1974 273, 1975 1456]
+[^254]: [RO 1974 47]
+[^255]: [RO 1954 480, 1970 342]
+[^256]: [RO 1966 1742]
+[^257]: Abrogé par l’annexe ch. 4 de l’O du 27 juin 1995 sur l’assurance-maladie, avec effet au 1er janv. 1996 (RO 1995 3867).
+[^258]: La mod. peut être consultée au RO 1983 38.
+[^259]: La mod. peut être consultée au RO 1983 38.
+[^260]: [RO 1974 47]
+[^261]: Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
+[^262]: Introduit par le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
+[^263]: RO 2016 4375
+[^264]: Introduit par l’annexe ch. 9 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^265]: RO 2023 92
 [^266]: RS 831.10
+[^267]: RO 1996 3456
+[^268]: RS 831.10
