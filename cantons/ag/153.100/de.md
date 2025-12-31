@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/3571/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/3885/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Regierungsrates und der kantonalen Verwaltu
 
 (Organisationsgesetz)
 
-Vom 26.03.1985 (Stand 01.07.2024)
+Vom 26.03.1985 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -155,7 +155,9 @@ beschliesst:
 
 ###### § 15 Sitzungen
 
-<sup>1</sup> Der Regierungsrat tritt periodisch zusammen. Der Landammann kann ihn zu ausserordentlichen Sitzungen einberufen.
+<sup>1</sup> Der Regierungsrat tagt periodisch. Die Frau Landammann beziehungsweise der Landammann kann ihn zu ausserordentlichen Sitzungen einladen. \*
+
+<sup>2</sup> Die Frau Landammann beziehungsweise der Landammann kann nach Rücksprache mit der Staatsschreiberin beziehungsweise dem Staatsschreiber beschliessen, dass Sitzungen ausnahmsweise virtuell oder hybrid durchgeführt werden. \*
 
 ###### § 16 Landammann
 
@@ -169,7 +171,7 @@ beschliesst:
 
 ###### § 18 Abstimmungen
 
-<sup>1</sup> Um gültig verhandeln zu können, müssen wenigstens drei Mitglieder des Regierungsrates anwesend sein.
+<sup>1</sup> Um gültig verhandeln zu können, müssen wenigstens drei Mitglieder des Regierungsrats anwesend sein. Als anwesend gilt, wer an den Sitzungen vor Ort oder virtuell gemäss § 15 Abs. 2 teilnimmt. \*
 
 <sup>2</sup> Jedes anwesende Mitglied ist zur Stimmabgabe verpflichtet.
 
@@ -438,6 +440,9 @@ Bd. 11 S. 565
 | 29.08.2023 | 01.01.2024 | § 5b Abs. 4 | eingefügt | 2023/10-24 |
 | 29.08.2023 | 01.01.2024 | § 5c | aufgehoben | 2023/10-24 |
 | 12.09.2023 | 01.07.2024 | § 36 Abs. 2, Tabelle, "Zurzach" / "Gemeinde" | geändert | 2024/03-02 |
+| 17.06.2025 | 01.01.2026 | § 15 Abs. 1 | geändert | 2025/08-04 |
+| 17.06.2025 | 01.01.2026 | § 15 Abs. 2 | eingefügt | 2025/08-04 |
+| 17.06.2025 | 01.01.2026 | § 18 Abs. 1 | geändert | 2025/08-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -465,6 +470,9 @@ Bd. 11 S. 565
 | § 12 | 24.10.2006 | 01.07.2008 | totalrevidiert | 2008 S. 66 |
 | § 13 Abs. 3 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 226 |
 | § 13 Abs. 4 | 24.10.2006 | 01.07.2008 | geändert | 2008 S. 66 |
+| § 15 Abs. 1 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-04 |
+| § 15 Abs. 2 | 17.06.2025 | 01.01.2026 | eingefügt | 2025/08-04 |
+| § 18 Abs. 1 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-04 |
 | § 22 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 227 |
 | § 22 Abs. 3 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 227 |
 | § 23 Abs. 3 | 04.12.2007 | 01.01.2009 | eingefügt | 2008 S. 355 |
