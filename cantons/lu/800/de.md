@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2021-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/800/versions/3802/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/800/versions/4669/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11186"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-vom 13.09.2005 (Stand 01.09.2021)
+vom 13.09.2005 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -113,7 +113,7 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 ###### § 15 Lebensmittelkontrolle
 
-<sup>1</sup> Der Regierungsrat kann den Gemeinden durch Verordnung einzelne Aufgaben und Befugnisse der Lebensmittelkontrolle, insbesondere die Wahl und die Entschädigung der Lebensmittelkontrolleurinnen und -kontrolleure sowie der Fleischkontrolleurinnen und -kontrolleure, übertragen.
+<sup>1</sup> Der Regierungsrat kann den Gemeinden durch Verordnung einzelne Aufgaben und Befugnisse der Lebensmittelkontrolle, insbesondere die Anstellung und die Entschädigung der Lebensmittelkontrolleurinnen und -kontrolleure sowie der Fleischkontrolleurinnen und -kontrolleure, übertragen. \*
 
 # 3 Berufe im Gesundheitswesen
 
@@ -656,6 +656,7 @@ K 2005 2263 | G 2005 445
 | § 12 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
 | § 12 Abs. 2 | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
 | § 14 Abs. 2 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 15 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 16 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
 | § 16 Abs. 1, d. | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
 | § 16 Abs. 1, e. | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
@@ -872,6 +873,7 @@ K 2005 2263 | G 2005 445
 | 26.10.2020 | 01.01.2021 | § 61a | eingefügt | G 2021-004 |
 | 26.10.2020 | 01.01.2021 | § 64a | eingefügt | G 2021-004 |
 | 10.05.2021 | 01.09.2021 | § 53h Abs. 4 | geändert | G 2021-054 |
+| 20.10.2025 | 01.01.2026 | § 15 Abs. 1 | geändert | G 2026-004 |
 
 [^1]: GR 2005 1069
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
