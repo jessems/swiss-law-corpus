@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.131"
 title: "Verordnung über die Ausrichtung einer Übergangsrente bei vorzeitigem Rücktritt aus dem Staatsdienst"
 lang: "de"
-version: "2025-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.131/versions/1975/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.131/versions/2039/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14844"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Ausrichtung einer Übergangsrente bei vorzeitigem Rücktrit
 
 (Übergangsrentenverordnung, ÜRV)
 
-Vom 17.02.2015 (Stand 01.01.2025)
+Vom 17.02.2015 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -37,11 +37,11 @@ beschliesst:
 
 ###### § 3 Höhe der Rente
 
-<sup>1</sup> Die Übergangsrente entspricht bei voller Beschäftigung grundsätzlich 75% der minimalen einfachen AHV-Altersrente.
+<sup>1</sup> Die Übergangsrente entspricht bei voller Beschäftigung grundsätzlich 75% der minimalen einfachen jährlichen AHV-Altersrente. \*
 
-<sup>2</sup> Bei Personen mit einer Bruttojahresbesoldung ab Fr. 172'193.00 (aufgerechnet auf einen Beschäftigungsgrad von 100%) entspricht die Übergangsrente 50% der minimalen einfachen AHV-Altersrente. \*
+<sup>2</sup> Bei Personen mit einer Bruttojahresbesoldung ab Fr. 172'710.00 (aufgerechnet auf einen Beschäftigungsgrad von 100%) entspricht die Übergangsrente 50% der minimalen einfachen AHV-Altersrente. \*
 
-<sup>3</sup> Personen mit einer Bruttojahresbesoldung unter Fr. 71'671.00 (aufgerechnet auf einen Beschäftigungsgrad von 100%) erhalten folgende jährliche Zulage: \*
+<sup>3</sup> Personen mit einer Bruttojahresbesoldung unter Fr. 71'886.00 (aufgerechnet auf einen Beschäftigungsgrad von 100%) erhalten folgende jährliche Zulage: \*
 
 | Aufgerechnete Bruttojahresbesoldung | jährliche Zulage |
 |---|---|
@@ -107,6 +107,9 @@ Abl. 2015, S. 425
 | 25.02.2025 | 01.01.2025 | § 3 Abs. 3, Tabelle, "Fr. 61'952.00–Fr. 66'809.00" / "jährliche Zulage" | geändert | 2025-02 |
 | 25.02.2025 | 01.01.2025 | § 3 Abs. 3, Tabelle, "Fr. 66'810.00–Fr. 71'669.00" | umbenannt | 2025-02 |
 | 25.02.2025 | 01.01.2025 | § 3 Abs. 3, Tabelle, "Fr. 66'810.00–Fr. 71'669.00" / "jährliche Zulage" | geändert | 2025-02 |
+| 02.12.2025 | 01.01.2026 | § 3 Abs. 1 | geändert | 2025-28 |
+| 02.12.2025 | 01.01.2026 | § 3 Abs. 2 | geändert | 2025-28 |
+| 02.12.2025 | 01.01.2026 | § 3 Abs. 3 | geändert | 2025-28 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -115,10 +118,13 @@ Abl. 2015, S. 425
 | Erlass | 17.02.2015 | 01.04.2015 | Erstfassung | Abl. 2015, S. 425 |
 | § 1 | 12.12.2023 | 01.01.2024 | totalrevidiert | Abl. 2023, S. 2194 |
 | § 2 Abs. 2 | 12.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2194 |
+| § 3 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | 2025-28 |
 | § 3 Abs. 2 | 12.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2194 |
 | § 3 Abs. 2 | 25.02.2025 | 01.01.2025 | geändert | 2025-02 |
+| § 3 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | 2025-28 |
 | § 3 Abs. 3 | 12.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2194 |
 | § 3 Abs. 3 | 25.02.2025 | 01.01.2025 | geändert | 2025-02 |
+| § 3 Abs. 3 | 02.12.2025 | 01.01.2026 | geändert | 2025-28 |
 | § 3 Abs. 3, Tabelle, "Fr. 52'234.00" | 25.02.2025 | 01.01.2025 | umbenannt | 2025-02 |
 | § 3 Abs. 3, Tabelle, "Fr. 52'234.00" / "jährliche Zulage" | 25.02.2025 | 01.01.2025 | geändert | 2025-02 |
 | § 3 Abs. 3, Tabelle, "Fr. 52'235.00–Fr. 57'092.00" | 25.02.2025 | 01.01.2025 | umbenannt | 2025-02 |
