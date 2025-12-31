@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/151"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de pesticides présents dans ou sur les produits d'origine végétale ou animale (OPOVA)"
 short: "OPOVA"
 lang: "fr"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-151-20250701-fr-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-151-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les limites maximales applicables aux résidus de pesti
 
 (OPOVA)
 
-du 16 décembre 2016 (État le 1<sup>er</sup> juillet 2025)
+du 16 décembre 2016 (État le 1<sup>er</sup> janvier 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -165,41 +165,27 @@ L’ordonnance du DFI du 26 juin 1995 sur les substances étrangères et les com
 
 Les substances actives qui ont été autorisées par l’Office fédéral de l’agriculture conformément à l’OPPh[^19] et pour lesquelles des limites maximales de résidus ont été fixées peuvent encore être décelées jusqu’au 30 avril 2019 dans ou sur des denrées alimentaires dans le respect des limites maximales définies selon l’ancien droit.
 
-###### Art. 13a[^20] Disposition transitoire de la modification du 12 mars 2018
+###### Art. 13a[^20]
 
-Les denrées alimentaires non conformes à la modification du 12 mars 2018 de la présente ordonnance peuvent être importées et fabriquées selon l’ancien droit jusqu’au 30 avril 2019. Elles peuvent être remises au consommateur jusqu’à épuisement des stocks.
+###### Art. 13b[^21]
 
-###### Art. 13b[^21] Disposition transitoire de la modification du 27 mai 2020
+###### Art. 13c[^22]
 
-<sup>1</sup> Les denrées alimentaires non conformes à la modification du 27 mai 2020 peuvent encore être importées et fabriquées selon l’ancien droit jusqu’au 30 juin 2021 et remises au consommateur jusqu’à épuisement des stocks.
+###### Art. 13d[^23]
 
-<sup>2</sup> Par dérogation à l’al. 1, les limites maximales de résidus définies dans l’ancien droit pour les substances actives buprofézine, diflubenzuron et linuron utilisées dans ou sur les denrées alimentaires restent encore applicables jusqu’au 31 décembre 2020.
+###### Art. 13e[^24]
 
-###### Art. 13c[^22] Disposition transitoire de la modification du 26 septembre 2022
+###### Art. 13f[^25]
 
-Les denrées alimentaires non conformes à la modification du 26 septembre 2022 peuvent encore être importées et fabriquées selon l’ancien droit jusqu’au 14 avril 2023 et remises au consommateur jusqu’à épuisement des stocks.
-
-###### Art. 13d[^23] Disposition transitoire de la modification du 31 mai 2023
-
-Les denrées alimentaires non conformes à la modification du 31 mai 2023 peuvent encore être importées et fabriquées selon l’ancien droit jusqu’au 1<sup>er</sup> janvier 2024 et remises au consommateur jusqu’à épuisement des stocks.
-
-###### Art. 13e[^24] Disposition transitoire de la modification du 24 novembre 2023
-
-<sup>1</sup> Les denrées alimentaires contenant des substances actives pour lesquelles une limite maximale plus faible est fixée par la modification du 24 novembre 2023 peuvent encore être importées et fabriquées dans le respect des limites maximales définies selon l’ancien droit jusqu’au 1<sup>er</sup> juillet 2024 et remises au consommateur jusqu’à épuisement des stocks.
-
-<sup>2</sup> Par dérogation à l’al. 1, les denrées alimentaires contenant les substances actives clothianidine et thiaméthoxame peuvent encore être remises aux consommateurs jusqu’au 7 mars 2026, dans le respect des limites maximales définies dans l’ancien droit.
-
-###### Art. 13f[^25] Disposition transitoire de la modification du 29 mai 2024
-
-Les denrées alimentaires contenant des substances actives pour lesquelles une limite maximale plus faible est fixée par la modification du 29 mai 2024 peuvent encore être importées et fabriquées dans le respect des limites maximales définies selon l’ancien droit jusqu’au 1<sup>er</sup> janvier 2025 et remises au consommateur jusqu’à épuisement des stocks.
-
-###### Art. 13g[^26] Disposition transitoire de la modification du 13 novembre 2024
-
-Les denrées alimentaires contenant des substances actives pour lesquelles une limite maximale plus faible est fixée par la modification du 13 novembre 2024 peuvent encore être importées et fabriquées dans le respect des limites maximales définies selon l’ancien droit jusqu’au 1<sup>er</sup> juillet 2025 et remises au consommateur jusqu’à épuisement des stocks.
+###### Art. 13g[^26]
 
 ###### Art. 13h[^27] Disposition transitoire relative à la modification du 2 juin 2025
 
 Les denrées alimentaires contenant des substances actives pour lesquelles une limite maximale plus faible est fixée par la modification du 2 juin 2025 peuvent encore être importées et fabriquées dans le respect des limites maximales définies selon l’ancien droit jusqu’au 1<sup>er</sup> janvier 2026 et remises au consommateur jusqu’à épuisement des stocks.
+
+###### Art. 13i[^28] Disposition transitoire de la modification du 26 novembre 2025
+
+Les denrées alimentaires contenant des substances actives pour lesquelles une limite maximale plus faible est fixée par la modification du 26 novembre 2025 peuvent encore être importées et fabriquées dans le respect des limites maximales définies selon l’ancien droit jusqu’au 30 juin 2026 et remises au consommateur jusqu’à épuisement des stocks.
 
 ###### Art. 14 Entrée en vigueur
 
@@ -213,7 +199,7 @@ Annexe 1
 
 ## 1 Remarque explicative
 
-La liste des produits d’origine végétale ou animale selon l’annexe I, parties A et B, du règlement (CE) n<sup>o</sup> 396/2005<sup>[^28]</sup> s’applique. Les produits non répertoriés dans cette liste sont mentionnés dans le tableau de la présente annexe.
+La liste des produits d’origine végétale ou animale selon l’annexe I, parties A et B, du règlement (CE) n<sup>o</sup> 396/2005<sup>[^29]</sup> s’applique. Les produits non répertoriés dans cette liste sont mentionnés dans le tableau de la présente annexe.
 
 ## 2 Remarque explicative concernant l’annexe I du règlement (CE) n<sup>o</sup> 396/2005
 
@@ -235,7 +221,7 @@ Annexe 2
 
 (art. 3, al. 3 et 5, 8, al. 1, let. a, et 3, let. c)
 
-# Limites maximales autorisées pour les résidus de pesticides[^29]
+# Limites maximales autorisées pour les résidus de pesticides[^30]
 
 Annexe 3
 
@@ -433,13 +419,14 @@ Ce tableau présente les combinaisons substance active – produit pour lesquell
 [^17]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2239).
 [^18]: [RO 1995 2893, 2002 955, 2005 5749, 2008 793 4475 6027, 2009 4741, 2011 1985, 2012 2147, 2013 4715, 2014 3289, 2015 3219]
 [^19]: RS 916.161
-[^20]: Introduit par le ch. I de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1281).
-[^21]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2239).
-[^22]: Introduit par le ch. I de l’O de l’OSAV du 26 sept. 2022, en vigueur depuis le 15 oct. 2022 (RO 2022 563).
-[^23]: Introduit par le ch. I de l’O de l’OSAV du 31 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 289).
-[^24]: Introduit par le ch. I de l’O de l’OSAV du 24 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 789).
-[^25]: Introduit par le ch. I de l’O de l’OSAV du 29 mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 247).
-[^26]: Introduit par le ch. I de l’O de l’OSAV du 13 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 754).
+[^20]: Introduit par le ch. I de l’O de l’OSAV du 12 mars 2018 (RO 2018 1281). Abrogé par le ch. I de l’O de l’OSAV du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 806).
+[^21]: Introduit par le ch. I de l’O du DFI du 27 mai 2020 (RO 2020 2239). Abrogé par le ch. I de l’O de l’OSAV du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 806).
+[^22]: Introduit par le ch. I de l’O de l’OSAV du 26 sept. 2022 (RO 2022 563). Abrogé par le ch. I de l’O de l’OSAV du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 806).
+[^23]: Introduit par le ch. I de l’O de l’OSAV du 31 mai 2023 (RO 2023 289). Abrogé par le ch. I de l’O de l’OSAV du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 806).
+[^24]: Introduit par le ch. I de l’O de l’OSAV du 24 nov. 2023 (RO 2023 789). Abrogé par le ch. I de l’O de l’OSAV du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 806).
+[^25]: Introduit par le ch. I de l’O de l’OSAV du 29 mai 2024 (RO 2024 247). Abrogé par le ch. I de l’O de l’OSAV du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 806).
+[^26]: Introduit par le ch. I de l’O de l’OSAV du 13 nov. 2024 (RO 2024 754). Abrogé par le ch. I de l’O de l’OSAV du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 806).
 [^27]: Introduit par le ch. I de l’O de l’OSAV du 2 juin 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 388).
-[^28]: Règlement (CE) no 396/2005 du Parlement européen et du Conseil du 23 février 2005 concernant les limites maximales applicables aux résidus de pesticides présents dans ou sur les denrées alimentaires et les aliments pour animaux d’origine végétale et animale et modifiant la directive 91/414/CEE du Conseil, JO L 70 du 16.3.2005, p. 1; modifié en dernier lieu par le règlement (UE) 2018/1049, JO L 189 du 26.7.2018, p. 9.
-[^29]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/388 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^28]: Introduit par le ch. I de l’O de l’OSAV du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 806).
+[^29]: Règlement (CE) no 396/2005 du Parlement européen et du Conseil du 23 février 2005 concernant les limites maximales applicables aux résidus de pesticides présents dans ou sur les denrées alimentaires et les aliments pour animaux d’origine végétale et animale et modifiant la directive 91/414/CEE du Conseil, JO L 70 du 16.3.2005, p. 1; modifié en dernier lieu par le règlement (UE) 2018/1049, JO L 189 du 26.7.2018, p. 9.
+[^30]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/806 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
