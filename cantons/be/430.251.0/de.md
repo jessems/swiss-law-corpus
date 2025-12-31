@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254748/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung der Lehrkräfte (LAV)
-vom 28.03.2007 (Stand 01.08.2025)
+vom 28.03.2007 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 27 des Gesetzes vom 20. Januar 1993 über die Anstellung
@@ -759,15 +759,16 @@ Die Bildungs- und Kulturdirektion regelt das Nähere durch Verordnung. *
 Art. 49 Kurzurlaube und andere bezahlte Urlaube
 1
 Die Schulleitung bewilligt bezahlte Kurzurlaube im Einzelfall wie folgt: *
-a * bis zu drei Arbeitstage pro Ereignis wegen plötzlicher Erkrankung einer
-oder eines nahen Familienangehörigen, höchstens aber zehn Arbeitstage
-pro Schuljahr,
+a * bis zu drei Arbeitstage pro Ereignis wegen plötzlicher Erkrankung oder
+Unfalls einer oder eines nahen Familienangehörigen, höchstens aber
+zehn Arbeitstage pro Schuljahr,
 a1 * bis zu vier Arbeitstage pro Ereignis wegen des Todes einer oder eines nahen Familienangehörigen,
-b * ein Arbeitstag pro Schuljahr wegen eigener Heirat oder eigenen Wohnungswechsels,
+b * je ein Arbeitstag pro Schuljahr wegen eigener Heirat oder eigenen Wohnungswechsels,
 c * im Rahmen der benötigten Zeit wegen anderer dringender privater oder
 familiärer Verpflichtungen, die sich nicht ausserhalb der Unterrichtszeit erledigen lassen,
-d * ein Arbeitstag pro Schuljahr wegen obligatorischer oder freiwilliger Teilnahme an der militärischen Orientierungsveranstaltung oder Abgabe des
-persönlichen Materials bei Entlassung aus der Militärdienstpflicht.
+d * je ein Arbeitstag pro Schuljahr wegen obligatorischer oder freiwilliger Teilnahme an der militärischen Orientierungsveranstaltung oder Abgabe des
+persönlichen Materials bei Entlassung aus der Militärdienstpflicht,
+e * im Rahmen der benötigten Zeit bei Vorladungen einer Behörde zur Erfüllung gesetzlicher Pflichten.
 2
 …*
 3
@@ -784,14 +785,16 @@ c
 bis zu drei Arbeitstagen für Mitglieder der Geschäftsleitung bzw. des Sektionsvorstands von Berufsorganisationen oder von Verbänden des Personals der Kantonsverwaltung,
 d * bis zu drei Arbeitstagen zur Teilnahme an Delegiertenversammlungen sowie an Versammlungen von Unter- bzw. Teilverbänden oder Sektionen
 von Berufsorganisationen oder Verbänden des Personals der Kantonsverwaltung und dessen Vorsorgeeinrichtungen,
-4
-Sie gewähren stillenden Müttern während des ersten Lebensjahrs des Kindes
-bezahlten Urlaub bis zu drei Arbeitstagen pro Monat nach Massgabe des Beschäftigungsgrads für das Stillen oder für das Abpumpen von Milch. *
 
 430.251.0
-5
 
 18
+
+4
+
+Sie gewähren stillenden Müttern während des ersten Lebensjahrs des Kindes
+bezahlten Urlaub bis zu drei Arbeitstagen pro Monat nach Massgabe des Beschäftigungsgrads für das Stillen oder für das Abpumpen von Milch. *
+5
 
 Die Stellvertretung ist nach Möglichkeit schulintern zu regeln. *
 
@@ -825,6 +828,10 @@ Dabei sind die Bedürfnisse der Schule zu berücksichtigen.
 
 Die Bildungs- und Kulturdirektion regelt das Nähere durch Verordnung. *
 
+19
+
+430.251.0
+
 6 Berufsauftrag
 6.1 Unterrichten, Erziehen, Beraten, Begleiten
 Art. 52 Allgemeines
@@ -832,11 +839,6 @@ Art. 52 Allgemeines
 Die Lehrkräfte tragen während des Unterrichts und während besonderer
 Schulveranstaltungen die Verantwortung für die ihnen anvertrauten Schülerinnen und Schüler sowie Lernenden. Sie achten deren Persönlichkeit und leiten
 sie zu verantwortungsbewusstem und selbstständigem Handeln an.
-
-19
-
-430.251.0
-
 2
 
 Die Lehrkräfte geniessen bei der Ausübung ihrer Tätigkeit Lehrfreiheit im
@@ -871,6 +873,11 @@ schulischen Fragen und stehen den für deren Erziehung und Förderung verantwort
 
 Das Beraten umfasst insbesondere die Steuerung und Unterstützung von
 Lernprozessen, die Prävention von Lernproblemen, das Aktivieren von zusätzlichen Ressourcen und die Unterstützung bei Schul- und Berufslaufbahnentscheiden.
+
+430.251.0
+
+20
+
 Art. 56 Begleiten
 1
 Die Lehrkräfte begleiten die Schülerinnen und Schüler sowie die Lernenden
@@ -881,11 +888,7 @@ Art. 57 Mitarbeit
 1
 Die Lehrkräfte wirken an der Zielerreichung, an der Organisation und an der
 Administration der Schule nach Anweisung der Schulleitung mit.
-
-430.251.0
 2
-
-20
 
 Sie evaluieren und entwickeln den eigenen Unterricht weiter.
 
@@ -915,6 +918,11 @@ Art. 60 Anteil an der Jahresarbeitszeit
 Für das Unterrichten, das Erziehen, das Beraten und das Begleiten sind rund
 85 Prozent und für die Mitarbeit und die Zusammenarbeit rund 12 Prozent der
 Jahresarbeitszeit einzusetzen.
+
+21
+
+430.251.0
+
 2
 
 Für die Weiterbildung sind rund drei Prozent der Jahresarbeitszeit einzusetzen. Die Schulleitung kann die Lehrkräfte zur Weiterbildung in diesem Rahmen
@@ -922,11 +930,6 @@ verpflichten.
 3
 
 Die Schulleitungen der Schulen der Sekundarstufe II und der höheren Fachschulen können im Interesse der gesamten Schule oder der einzelnen Lehrkraft Differenzierungen in der Gewichtung der verschiedenen Teile des Berufsauftrags anordnen. *
-
-21
-
-430.251.0
-
 Art. 61 Anwesenheitspflicht
 1
 Die Schulleitungen der Volksschulen sowie der Sekundarstufe II können die
@@ -956,28 +959,27 @@ Die von der Anstellungsbehörde bestimmte Stelle führt mit Schulleitungen perio
 Art. 64 Gesprächsinhalt
 1
 Das Mitarbeitergespräch ist ein Führungs-, Qualitäts- und Personalentwicklungsinstrument. *
+
+430.251.0
 2
+
+22
+
+Kernpunkte des Mitarbeitergesprächs sind insbesondere
 
 a
 b
 c
 d
-e
 
-Kernpunkte des Mitarbeitergesprächs sind insbesondere
 die Reflexion und Würdigung des Berufsauftrags,
 die Arbeitszufriedenheit und der Umgang mit den eigenen Ressourcen,
 Zielvereinbarungen und Weiterbildungsmassnahmen,
 der zukünftige Beschäftigungsgrad, die allfällige Planung von Urlaub oder
 des Ruhestands,
+e
 die Arbeitsbedingungen und das Arbeitsklima an der Schule.
-
-430.251.0
-
-22
-
 3
-
 Kernpunkte des Mitarbeitergesprächs mit Schulleitungen sind die Erfüllung
 der Aufgaben gemäss Artikel 89 und die in Absatz 2 genannten Inhalte.
 Art. 65 Dokumentation und Ablage der Ergebnisse
@@ -1002,6 +1004,10 @@ Fachschulen durch die vom Mittelschul- und Berufsbildungsamt bestimmten Stellen.
 Ist die Lehrkraft oder die Schulleitung mit dem Ergebnis der Überprüfung nicht
 einverstanden, kann sie zuhanden des Personaldossiers eine schriftliche Erklärung abgeben.
 
+23
+
+430.251.0
+
 7.2 Weiterbildung
 7.2.1 Allgemeines
 Art. 67 Durchführung
@@ -1014,11 +1020,6 @@ Sie kann auch schulintern von den Schulleitungen und von den Kollegien geplant u
 Art. 68 Obligatorische Weiterbildungsveranstaltungen
 1
 Die Bildungs- und Kulturdirektion kann Weiterbildungsveranstaltungen als obligatorisch erklären. *
-
-23
-
-430.251.0
-
 Art. 69 Nachweis der Weiterbildung
 1
 Die Lehrkräfte sind verpflichtet, ihre Weiterbildung gegenüber der Schulleitung nachzuweisen.
@@ -1047,6 +1048,11 @@ Der Kanton trägt die gesamten Kosten für die von der Bildungs- und Kulturdirek
 
 Er übernimmt allfällige Stellvertretungskosten für Lehrkräfte, die an einer als
 obligatorisch erklärten Veranstaltung teilnehmen.
+
+430.251.0
+
+24
+
 3
 
 Für Lehrkräfte, die als Leiterinnen und Leiter einer als obligatorisch erklärten
@@ -1062,11 +1068,6 @@ Massgabe des dienstlichen Interesses die Kosten für die Veranstaltungen sowie a
 
 Die Bildungs- und Kulturdirektion kann für übrige Weiterbildungsveranstaltungen die Kostenübernahme direkt mit einer Institution vereinbaren, welche die
 entsprechenden Weiterbildungsveranstaltungen anbietet. *
-
-430.251.0
-
-24
-
 3
 
 Besteht keine Vereinbarung gemäss Absatz 2, können Lehrkräfte an Schulen
@@ -1088,6 +1089,10 @@ gemäss Absatz 2 besteht, entscheiden die Schulleitungen je nach Massgabe
 des dienstlichen Interesses über die ganze oder teilweise Übernahme der
 Kosten. *
 
+25
+
+430.251.0
+
 7.2.2a Rückzahlungspflicht an Schulen der Sekundarstufe II und
 höheren Fachschulen *
 Art. 72a *
@@ -1105,10 +1110,6 @@ gemäss den Artikeln 181 und 182 PV ist das Amt für zentrale Dienste der Bildun
 Die Rückzahlungspflicht entsteht, wenn die betroffene Lehrkraft die Ausbildung aus privaten Gründen abbricht oder während der Ausbildung oder nach
 deren Abschluss innerhalb einer bestimmten Frist die Lehrtätigkeit an einer der
 Lehreranstellungsgesetzgebung unterstellten Schule beendet.
-
-25
-
-430.251.0
 
 7.2.3 Bildungsurlaub
 Art. 73 Grundsatz
@@ -1131,6 +1132,11 @@ Art. 74 Gesuchseinreichung
 1
 Lehrkräfte stellen der zuständigen Kommission für Bildungsurlaube Gesuche
 um Bildungsurlaube in der Regel mindestens ein Jahr zum Voraus zu.
+
+430.251.0
+
+26
+
 2
 
 Lehrkräfte der Sekundarstufe II und der höheren Fachschulen, die im
@@ -1148,11 +1154,6 @@ Kantonsteil unterrichtenden Lehrkräften der Volksschule. *
 
 Die zuständige Abteilung des Mittelschul- und Berufsbildungsamtes verfügt
 die Bewilligung oder Ablehnung der Gesuche um Bildungsurlaube von Lehrkräften der Sekundarstufe II und der höheren Fachschulen, die im deutschsprachigen Kantonsteil unterrichten. *
-
-430.251.0
-
-26
-
 3
 
 Die Kommission für Bildungsurlaube für den französischsprachigen Kantonsteil beantragt der französischsprachigen Abteilung des Amtes für Kindergarten,
@@ -1166,6 +1167,11 @@ des Urlaubs vor oder erfüllen die gemäss Kurskonzept vereinbarten Bedingungen.
 Art. 77 Einkommensverrechnung
 1
 Ein allfällig während des Bildungsurlaubs zusätzlich erzieltes Erwerbseinkommen ist meldepflichtig und wird mit dem Gehalt verrechnet. Bei der Verrechnung können während der Beurlaubung entstandene unvermeidbare Mehrauslagen berücksichtigt werden.
+
+27
+
+430.251.0
+
 Art. 78 Stellvertretung
 1
 Eine qualifizierte Stellvertretung muss sichergestellt sein.
@@ -1183,11 +1189,6 @@ bleiben der Austritt infolge Krankheit, Unfall oder Kündigung durch die Anstell
 
 Die Abteilung Personaldienstleistungen des Amtes für zentrale Dienste der
 Bildungs- und Kulturdirektion kann den Rückerstattungsanspruch mit der Lohnforderung verrechnen, soweit dadurch nicht ins betreibungsrechtliche Existenzminimum eingegriffen wird. *
-
-27
-
-430.251.0
-
 Art. 80 Kommissionen für Bildungsurlaube
 1 Zusammensetzung *
 1
@@ -1215,6 +1216,11 @@ a
 
 eine Vertreterin oder ein Vertreter der Konferenz der Schulinspektorinnen
 und Schulinspektoren,
+
+430.251.0
+
+28
+
 b * eine Vertreterin oder ein Vertreter der Schulleiterinnen und Schulleiter der
 Kindergärten und der Volksschule,
 c * eine Vertreterin oder ein Vertreter der Lehrkräfte des Kindergartens oder
@@ -1233,11 +1239,6 @@ Art. 81 2 Amtsdauer und Wiederwählbarkeit
 Die Amtsdauer der Kommissionsmitglieder beträgt vier Jahre. Die Mitglieder
 der deutsch- und der französischsprachigen Kommission können für zwei volle
 Amtsdauern gewählt werden.
-
-430.251.0
-
-28
-
 Art. 82 3 Sitzungen und Beschlüsse
 1
 Die Kommissionen sind beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
@@ -1251,6 +1252,14 @@ Art. 83 4 Entschädigungen
 Die Mitglieder der Kommissionen werden nach Massgabe der Verordnung
 vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder
 staatlicher Kommissionen 7) entschädigt.
+
+7)
+
+BSG 152.256
+
+29
+
+430.251.0
 
 8 Ausserschulische Tätigkeiten
 8.1 Ausübung öffentlicher Ämter
@@ -1274,15 +1283,6 @@ Art. 85 Grundsatz
 1
 Die Lehrkräfte dürfen keine ehrenamtlichen oder entschädigten Nebenbeschäftigungen ausüben, die eine geregelte und sorgfältige Erfüllung des
 Berufsauftrags beeinträchtigen.
-
-7)
-
-BSG 152.256
-
-29
-
-430.251.0
-
 2
 
 Eine Beeinträchtigung liegt insbesondere vor, wenn ein Interessenkonflikt besteht oder die Lehrkraft dauernd oder erheblich beansprucht wird. Untersagt
@@ -1296,6 +1296,11 @@ Art. 86 Bewilligungspflicht
 1
 Meldepflichtige Nebenbeschäftigungen müssen durch die Anstellungsbehörde
 bewilligt werden. Vorbehalten bleiben Absatz 2 und Artikel 87.
+
+430.251.0
+
+30
+
 2
 
 Für meldepflichtige Nebenbeschäftigungen von Lehrkräften mit kleinen Pensen ist keine Bewilligung erforderlich, wenn sich die Nebenbeschäftigung und
@@ -1319,10 +1324,6 @@ Art. 88 Ergänzendes Recht
 1
 Im Übrigen gelten für Nebenbeschäftigungen Artikel 53 Absatz 2 Satz 2 PG
 sowie Artikel 206 PV.
-
-430.251.0
-
-30
 
 9 Schulleitung und Spezialaufgaben *
 9.1 Aufgaben und Kompetenzen
@@ -1349,7 +1350,11 @@ Art. 90 Spezialaufgaben *
 1
 Spezialaufgaben im Interesse der gesamten Schule, die nicht Bestandteil des
 Berufsauftrags nach Artikel 17 LAG sind, sind insbesondere Fachaufgaben. *
+
+31
 2
+
+430.251.0
 
 Die Schulleitung umschreibt die Spezialaufgaben in Stellenbeschreibungen. *
 
@@ -1368,11 +1373,6 @@ Die zuständige Stelle der Bildungs- und Kulturdirektion legt den Schulleitungsp
 Art. 92 Pool für Spezialaufgaben *
 1
 Für die Erfüllung von im Interesse der gesamten Schule liegenden Spezialaufgaben besteht ein Pool für Spezialaufgaben in Beschäftigungsgradprozenten. *
-
-31
-
-430.251.0
-
 1a
 
 Der Pool für Spezialaufgaben berechnet sich in Abhängigkeit des Schulleitungspools. *
@@ -1398,6 +1398,10 @@ werden in Anhang 4 festgelegt. *
 Die zuständige Stelle der Bildungs- und Kulturdirektion legt den Pool für
 Spezialaufgaben fest. *
 
+430.251.0
+
+32
+
 9.2b Pools für die Schulen der Sekundarstufe II *
 Art. 92a *
 1
@@ -1420,10 +1424,6 @@ werden können, kann zeitlich befristet ein Sonderpool in Beschäftigungsgradpro
 a * für die Volksschule durch das Amt für Kindergarten, Volksschule und Beratung,
 b * für die Sekundarstufe II und die höheren Fachschulen durch das Mittelschul- und Berufsbildungsamt.
 
-430.251.0
-
-32
-
 9.3 Gehalt
 Art. 95
 1
@@ -1434,6 +1434,11 @@ zu. *
 2
 
 Bei komplexen Strukturen in den Schulen der Sekundarstufe II und in den höheren Fachschulen kann das Mittelschul- und Berufsbildungsamt die Schulleitungsfunktionen eine Gehaltsklasse höher einstufen. *
+
+33
+
+430.251.0
+
 3
 
 Für Lehrkräfte, die für die Erfüllung von Spezialaufgaben entschädigt werden,
@@ -1457,10 +1462,6 @@ Art. 96
 Für in den Anhängen sowie in der besonderen Gesetzgebung nicht erwähnte
 Schulen und Schultypen legt die zuständige Stelle der Bildungs- und Kulturdirektion die Ressourcen im Rahmen der verfügbaren Mittel und die Gehaltsklasse in Anlehnung an die Bestimmungen dieser Verordnung oder der besonderen Gesetzgebung im Einzelfall fest. *
 
-33
-
-430.251.0
-
 10 Vollzug
 Art. 97
 1
@@ -1473,6 +1474,14 @@ Handelsmittelschulen
 1
 Für Handelsmittelschulen, die einer Maturitätsschule angeschlossen sind, gelten bis zum Inkrafttreten des Mittelschulgesetzes vom 27. März 2007 (MisG 8))
 die bisherigen Anstellungskompetenzen.
+8)
+
+BSG 433.12
+
+430.251.0
+
+34
+
 Art. 99 Bisherige Bewilligungen
 1
 Gemäss bisherigem Recht erteilte Bewilligungen bleiben in Kraft. Sind sie befristet erteilt worden, erfolgt die weitere Beurteilung nach Ablauf der Frist nach
@@ -1493,18 +1502,6 @@ eine andere Gehaltsklasse einzustufen sind, werden neu eingestuft.
 
 Lehrkräfte, die nach Artikel 18 der Verordnung vom 21. Dezember 1994 über
 die Anstellung der Lehrkräfte (LAV) keinen Erfahrungsstufenanstieg mehr erhalten haben, werden in die ihrer gesamten beruflichen Erfahrung entsprechende Gehaltsstufe überführt.
-
-8)
-9)
-
-BSG 433.12
-Aufgehoben durch Änderung vom 25.9.2005 des Gesetzes über die Anstellung der Lehrkräfte,
-BSG 430.250, BAG 07–53
-
-430.251.0
-
-34
-
 3
 
 Die übrigen Lehrkräfte werden in der bisherigen Gehaltsklasse vom bisherigen in das neue Gehaltssystem überführt. Die zutreffende Vor- bzw. Gehaltsstufe ist die im Vergleich zur bisherigen Bruttobesoldung gleich hohe oder
@@ -1525,6 +1522,15 @@ Art. 102 Vorstufenabzug bei Schulleitungsfunktionen
 Der Abzug von zehn Prozent vom Grundgehalt bei Stelleninhaberinnen und
 Stelleninhabern von Schulleitungsfunktionen gemäss Anhang 2 Buchstabe a,
 die keine anerkannte Ausbildung für Schulleitungen abgeschlossen haben, erfolgt ab dem 1. August 2010.
+9)
+
+Aufgehoben durch Änderung vom 25.9.2005 des Gesetzes über die Anstellung der Lehrkräfte,
+BSG 430.250, BAG 07–53
+
+35
+
+430.251.0
+
 Art. 103 Gemeindeerlasse
 1
 Die Gemeinden passen ihre Erlasse spätestens auf Beginn des Schuljahrs
@@ -1538,7 +1544,6 @@ Folgende Erlasse werden geändert:
 4.
 5.
 6.
-10)
 
 Verordnung vom 27. November 2002 über die Organisation und die Aufgaben der Erziehungsdirektion (Organisationsverordnung ERZ, OrV
 ERZ10)):
@@ -1548,22 +1553,6 @@ Maturitätsschulverordnung vom 27. November 1996 (MaSV13)):
 Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerV14)):
 Verordnung vom 5. April 2005 über die kantonalen Fachmittelschulen mit
 Fachmaturität (FMSV15)):
-
-BSG 152.221.181
-Aufgehoben durch Volksschulverordnung vom 10.1.2013, BSG 432.211.1
-Aufgehoben, jetzt Volksschulverordnung vom 10.1.2013; BSG 432.211.1
-13)
-Aufgehoben durch Mittelschulverordnung vom 7.11.2007, BSG 433.121
-14)
-BSG 435.111
-15)
-BSG 433.515
-11)
-12)
-
-35
-
-430.251.0
 
 Art. 105 Aufhebung eines Erlasses
 1
@@ -1582,6 +1571,24 @@ Lehrkräfte, die mit Inkrafttreten dieser Änderung nach Anhang 1 oder 2 in eine
 Die Einreihung von Lehrkräften in Gehalts- und Vorstufen wird nicht korrigiert,
 wenn der Abzug vom Grundgehalt gemäss Anhang 1 mit Inkrafttreten dieser
 Änderung erhöht wird.
+10)
+
+BSG 152.221.181
+Aufgehoben durch Volksschulverordnung vom 10.1.2013, BSG 432.211.1
+Aufgehoben, jetzt Volksschulverordnung vom 10.1.2013; BSG 432.211.1
+13)
+Aufgehoben durch Mittelschulverordnung vom 7.11.2007, BSG 433.121
+14)
+BSG 435.111
+15)
+BSG 433.515
+11)
+12)
+
+430.251.0
+
+36
+
 3
 
 Die Einreihung von Lehrkräften in Gehalts- oder Vorstufen wird auf Gesuch
@@ -1607,11 +1614,6 @@ Lehrkräften, deren bisheriger Abzug vom Grundgehalt mit Inkrafttreten der
 Änderung von Artikel 29 zu tief ist, wird in der betreffenden Anstellung während
 höchstens acht Jahren nach Inkrafttreten dieser Änderung der nominelle
 Besitzstand gewährt. Der individuelle und der generelle Gehaltsaufstieg werden bis zum Erreichen der Einstufung gemäss Artikel 29 nicht gewährt *
-
-430.251.0
-
-36
-
 4
 
 Die Einreihung in Gehalts- und Vorstufen wird auf Gesuch der Lehrkräfte hin
@@ -1627,6 +1629,10 @@ Bestehende Anstellungsverhältnisse von Lehrkräften ohne Diplom in schulischer 
 
 Lehrkräfte, deren Anstellungsverhältnis aufgrund einer Reorganisation vor
 dem Inkrafttreten dieser Änderung aufgelöst wird, werden bezüglich der Kriterien für eine Abgangsentschädigung nach bisherigem Recht behandelt. *
+
+37
+
+430.251.0
 
 T3 Übergangsbestimmungen der Änderung vom 06.04.2022 *
 Art. T3-1 *
@@ -1651,9 +1657,9 @@ Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
 
-37
-
 430.251.0
+
+38
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1876,7 +1882,7 @@ BAG-Fundstelle
 10-27
 10-27
 
-430.251.0
+39
 Beschluss
 03.03.2010
 03.03.2010
@@ -1924,7 +1930,7 @@ Beschluss
 10.01.2013
 10.01.2013
 
-38
+430.251.0
 Inkrafttreten
 01.08.2010
 01.08.2010
@@ -2113,7 +2119,7 @@ BAG-Fundstelle
 13-9
 13-9
 
-39
+430.251.0
 Beschluss
 10.01.2013
 10.01.2013
@@ -2161,7 +2167,7 @@ Beschluss
 26.02.2014
 26.02.2014
 
-430.251.0
+40
 Inkrafttreten
 01.08.2013
 01.08.2013
@@ -2350,7 +2356,7 @@ BAG-Fundstelle
 14-31
 14-31
 
-430.251.0
+41
 Beschluss
 26.02.2014
 26.02.2014
@@ -2398,7 +2404,7 @@ Beschluss
 26.02.2014
 26.02.2014
 
-40
+430.251.0
 Inkrafttreten
 01.08.2014
 01.08.2014
@@ -2587,7 +2593,7 @@ BAG-Fundstelle
 14-31
 14-31
 
-41
+430.251.0
 Beschluss
 26.02.2014
 26.02.2014
@@ -2635,7 +2641,7 @@ Beschluss
 26.10.2016
 26.10.2016
 
-430.251.0
+42
 Inkrafttreten
 01.08.2015
 01.08.2015
@@ -2824,7 +2830,7 @@ BAG-Fundstelle
 16-071
 16-071
 
-430.251.0
+43
 Beschluss
 26.10.2016
 26.10.2016
@@ -2872,7 +2878,7 @@ Beschluss
 01.09.2021
 01.09.2021
 
-42
+430.251.0
 Inkrafttreten
 01.08.2017
 01.08.2017
@@ -3061,7 +3067,7 @@ BAG-Fundstelle
 21-067
 21-067
 
-43
+430.251.0
 Beschluss
 01.09.2021
 01.09.2021
@@ -3109,7 +3115,7 @@ Beschluss
 01.09.2021
 01.09.2021
 
-430.251.0
+44
 Inkrafttreten
 01.11.2021
 01.11.2021
@@ -3298,7 +3304,7 @@ BAG-Fundstelle
 21-067
 21-067
 
-430.251.0
+45
 Beschluss
 01.09.2021
 01.09.2021
@@ -3342,8 +3348,11 @@ Beschluss
 11.12.2024
 11.12.2024
 11.12.2024
+19.11.2025
+19.11.2025
+19.11.2025
 
-44
+430.251.0
 Inkrafttreten
 01.11.2021
 01.11.2021
@@ -3387,6 +3396,9 @@ Inkrafttreten
 01.08.2025
 01.08.2025
 01.08.2025
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Art. 95 Abs. 1
@@ -3431,6 +3443,9 @@ Art. 95 Abs. 3
 Art. 95 Abs. 3, a
 Art. 95 Abs. 3, b
 Anhang 4
+Art. 49 Abs. 1, a
+Art. 49 Abs. 1, b
+Art. 49 Abs. 1, d
 
 Änderung
 geändert
@@ -3475,6 +3490,9 @@ geändert
 eingefügt
 eingefügt
 Inhalt geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 21-067
@@ -3519,8 +3537,28 @@ BAG-Fundstelle
 24-072
 24-072
 24-072
+25-100
+25-100
+25-100
 
-45
+430.251.0
+Beschluss
+19.11.2025
+
+46
+Inkrafttreten
+01.01.2026
+
+Element
+Art. 49 Abs. 1, e
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+25-100
+
+47
 
 430.251.0
 
@@ -3793,7 +3831,7 @@ Art. 27
 Art. 28 Abs. 1
 Art. 28 Abs. 1
 
-46
+48
 Beschluss
 26.02.2014
 26.02.2014
@@ -3982,7 +4020,7 @@ BAG-Fundstelle
 13-9
 14-31
 
-47
+49
 Element
 Art. 28 Abs. 1
 Art. 28 Abs. 2
@@ -4265,9 +4303,9 @@ Art. 49 Abs. 1
 Art. 49 Abs. 1, a
 Art. 49 Abs. 1, a
 Art. 49 Abs. 1, a
-Art. 49 Abs. 1, a1
+Art. 49 Abs. 1, a
 
-48
+50
 Beschluss
 29.11.2023
 26.02.2014
@@ -4313,7 +4351,7 @@ Beschluss
 17.10.2012
 26.02.2014
 23.11.2022
-23.11.2022
+19.11.2025
 
 Inkrafttreten
 01.01.2024
@@ -4360,7 +4398,7 @@ Inkrafttreten
 01.01.2013
 01.08.2014
 01.01.2023
-01.01.2023
+01.01.2026
 
 Änderung
 eingefügt
@@ -4407,7 +4445,7 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
+geändert
 
 BAG-Fundstelle
 23-089
@@ -4454,10 +4492,12 @@ BAG-Fundstelle
 12-93
 14-31
 22-110
-22-110
+25-100
 
-49
+51
 Element
+Art. 49 Abs. 1, a1
+Art. 49 Abs. 1, b
 Art. 49 Abs. 1, b
 Art. 49 Abs. 1, b
 Art. 49 Abs. 1, b
@@ -4465,6 +4505,8 @@ Art. 49 Abs. 1, c
 Art. 49 Abs. 1, c
 Art. 49 Abs. 1, d
 Art. 49 Abs. 1, d
+Art. 49 Abs. 1, d
+Art. 49 Abs. 1, e
 Art. 49 Abs. 2
 Art. 49 Abs. 3
 Art. 49 Abs. 3
@@ -4499,20 +4541,20 @@ Art. 70 Abs. 2
 Art. 70 Abs. 3
 Art. 71 Abs. 1
 Art. 72 Abs. 2
-Art. 72 Abs. 2
-Art. 72 Abs. 3
-Art. 72 Abs. 3
-Art. 72 Abs. 3, a
 
 430.251.0
 Beschluss
+23.11.2022
 22.10.2014
 11.11.2020
 23.11.2022
+19.11.2025
 11.11.2020
 23.11.2022
 17.10.2012
 23.11.2022
+19.11.2025
+19.11.2025
 23.11.2022
 17.10.2012
 23.11.2022
@@ -4545,21 +4587,21 @@ Beschluss
 03.03.2010
 10.01.2013
 01.09.2021
-01.09.2021
-03.03.2010
-01.09.2021
-03.03.2010
 01.09.2021
 03.03.2010
 
 Inkrafttreten
+01.01.2023
 01.01.2015
 01.01.2021
 01.01.2023
+01.01.2026
 01.01.2021
 01.01.2023
 01.01.2013
 01.01.2023
+01.01.2026
+01.01.2026
 01.01.2023
 01.01.2013
 01.01.2023
@@ -4592,14 +4634,12 @@ Inkrafttreten
 01.08.2010
 01.08.2013
 01.11.2021
-01.11.2021
-01.08.2010
-01.11.2021
-01.08.2010
 01.11.2021
 01.08.2010
 
 Änderung
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -4607,6 +4647,8 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -4641,19 +4683,19 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+22-110
 14-96
 20-117
 22-110
+25-100
 20-117
 22-110
 12-93
 22-110
+25-100
+25-100
 22-110
 12-93
 22-110
@@ -4686,15 +4728,15 @@ BAG-Fundstelle
 10-27
 13-9
 21-067
-21-067
-10-27
-21-067
-10-27
 21-067
 10-27
 
 430.251.0
 Element
+Art. 72 Abs. 2
+Art. 72 Abs. 3
+Art. 72 Abs. 3
+Art. 72 Abs. 3, a
 Art. 72 Abs. 3, a
 Art. 72 Abs. 3, b
 Art. 72 Abs. 4
@@ -4736,13 +4778,13 @@ Art. 90
 Art. 90 Abs. 1
 Art. 90 Abs. 2
 Titel 9.2a
-Art. 91
-Art. 91 Abs. 1
-Art. 91 Abs. 1
-Art. 91 Abs. 1
 
-50
+52
 Beschluss
+01.09.2021
+03.03.2010
+01.09.2021
+03.03.2010
 01.09.2021
 03.03.2010
 03.03.2010
@@ -4784,12 +4826,12 @@ Beschluss
 26.02.2014
 26.02.2014
 26.02.2014
-26.02.2014
-03.03.2010
-10.01.2013
-26.02.2014
 
 Inkrafttreten
+01.11.2021
+01.08.2010
+01.11.2021
+01.08.2010
 01.11.2021
 01.08.2010
 01.08.2010
@@ -4831,12 +4873,12 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
-01.08.2015
-01.08.2010
-01.08.2013
-01.08.2015
 
 Änderung
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -4878,12 +4920,12 @@ Titel geändert
 geändert
 geändert
 eingefügt
-Titel geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+21-067
+10-27
+21-067
+10-27
 21-067
 10-27
 10-27
@@ -4925,13 +4967,13 @@ BAG-Fundstelle
 14-31
 14-31
 14-31
-14-31
-10-27
-13-9
-14-31
 
-51
+53
 Element
+Art. 91
+Art. 91 Abs. 1
+Art. 91 Abs. 1
+Art. 91 Abs. 1
 Art. 91 Abs. 2
 Art. 91 Abs. 2
 Art. 91 Abs. 3
@@ -4973,13 +5015,13 @@ Art. 95 Abs. 3, b
 Art. 95 Abs. 4
 Art. 95 Abs. 4
 Art. 95 Abs. 4
-Art. 95 Abs. 5
-Art. 96 Abs. 1
-Art. 97 Abs. 1
-Titel T1
 
 430.251.0
 Beschluss
+26.02.2014
+03.03.2010
+10.01.2013
+26.02.2014
 10.01.2013
 26.02.2014
 01.09.2021
@@ -5021,12 +5063,12 @@ Beschluss
 10.01.2013
 26.02.2014
 01.09.2021
-26.02.2014
-01.09.2021
-01.09.2021
-03.03.2010
 
 Inkrafttreten
+01.08.2015
+01.08.2010
+01.08.2013
+01.08.2015
 01.08.2013
 01.08.2015
 01.11.2021
@@ -5068,12 +5110,12 @@ Inkrafttreten
 01.08.2013
 01.08.2015
 01.11.2021
-01.08.2015
-01.11.2021
-01.11.2021
-01.08.2010
 
 Änderung
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -5115,12 +5157,12 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
 
 BAG-Fundstelle
+14-31
+10-27
+13-9
+14-31
 13-9
 14-31
 21-067
@@ -5162,13 +5204,13 @@ BAG-Fundstelle
 13-9
 14-31
 21-067
-14-31
-21-067
-21-067
-10-27
 
 430.251.0
 Element
+Art. 95 Abs. 5
+Art. 96 Abs. 1
+Art. 97 Abs. 1
+Titel T1
 Art. T1-1
 Titel T2
 Art. T2-1 Abs. 1
@@ -5210,10 +5252,13 @@ Anhang 4
 Anhang 4
 Anhang 4
 Anhang 4
-Anhang 4
 
-52
+54
 Beschluss
+26.02.2014
+01.09.2021
+01.09.2021
+03.03.2010
 03.03.2010
 26.02.2014
 26.02.2014
@@ -5255,9 +5300,12 @@ Beschluss
 26.10.2016
 19.09.2018
 22.11.2023
-11.12.2024
 
 Inkrafttreten
+01.08.2015
+01.11.2021
+01.11.2021
+01.08.2010
 01.08.2010
 01.08.2014
 01.08.2015
@@ -5299,9 +5347,11 @@ Inkrafttreten
 01.08.2017
 01.08.2019
 01.08.2024
-01.08.2025
 
 Änderung
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -5314,15 +5364,15 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 eingefügt
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -5346,6 +5396,10 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+14-31
+21-067
+21-067
+10-27
 10-27
 14-31
 14-31
@@ -5387,6 +5441,22 @@ BAG-Fundstelle
 16-071
 18-067
 23-088
+
+55
+Element
+Anhang 4
+
+430.251.0
+Beschluss
+11.12.2024
+
+Inkrafttreten
+01.08.2025
+
+Änderung
+Inhalt geändert
+
+BAG-Fundstelle
 24-072
 
 1
