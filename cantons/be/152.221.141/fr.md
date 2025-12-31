@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141"
 title: "Verordnung über die Organisation und die Aufgaben der Sicherheitsdirektion"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/253529/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257002/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22700"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de la sécurité *
 (Ordonnance d'organisation DSE, OO DSE)
-du 18.10.1995 (état au 01.01.2020)
+du 18.10.1995 (état au 01.01.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2 et 50, alinéa 1, lettre b
@@ -230,15 +230,18 @@ les affaires de son ressort;
 m * s'acquitte des obligations attribuées au canton par la législation fédérale
 en matière de sécurité de l'État;
 n * est l'autorité délivrant les autorisations et assurant la surveillance dans le
-domaine des prestations de sécurité privées.
-2
-Elle s'occupe des finances, de la comptabilité, du personnel, de l'informatique, du contrôle de gestion ainsi que d'autres tâches inter-offices dans son
-domaine de compétences. *
+domaine des prestations de sécurité privées,
+o * assure le transport de personnes détenues qui se trouvent en exécution
+judiciaire.
 
 152.221.141
 
 6
 
+2
+
+Elle s'occupe des finances, de la comptabilité, du personnel, de l'informatique, du contrôle de gestion ainsi que d'autres tâches inter-offices dans son
+domaine de compétences. *
 Art. 9 Office de la circulation routière et de la navigation (OCRN)
 1
 L'Office de la circulation routière et de la navigation *
@@ -258,7 +261,7 @@ domaine de compétences. *
 Art. 10 Office de l'exécution judiciaire (OEJ) *
 1
 L'Office de l'exécution judiciaire *
-a * accomplit toutes les tâches ayant trait à l'exécution judiciaire, sous réserve de l'article 11, alinéa 1, lettre i;
+a * accomplit toutes les tâches ayant trait à l'exécution judiciaire, sous réserve de l'article 8, alinéa 1, lettre o et de l'article 11, alinéa 1, lettre i;
 b * accomplit les tâches prévues par le Code pénal suisse du 21 décembre
 1937 (CP)4) dans le cadre de l'assistance de probation et de l'assistance
 sociale;
@@ -266,11 +269,6 @@ c * est responsable de la planification, de la conception, de la direction et de
 l'exploitation des établissements d'exécution qui lui sont rattachés;
 d * s'occupe de l'administration de l'application des peines et des mesures et
 tient un registre de l'application des peines et des mesures.
-2
-Il s'occupe des finances, de la comptabilité, du personnel, de l'informatique,
-du contrôle de gestion ainsi que d'autres tâches inter-offices dans son domaine
-de compétences. *
-
 4)
 
 RS 311.0
@@ -279,6 +277,11 @@ RS 311.0
 
 152.221.141
 
+2
+
+Il s'occupe des finances, de la comptabilité, du personnel, de l'informatique,
+du contrôle de gestion ainsi que d'autres tâches inter-offices dans son domaine
+de compétences. *
 Art. 11 Office de la population (OPOP) *
 1
 L'Office de la population *
@@ -310,8 +313,6 @@ c * exécute les tâches de la Direction de la sécurité liées à des catastro
 ou des situations d'urgence, dans la mesure où elles ne sont pas expressément confiées à une autre unité administrative;
 d * dirige à l'échelon cantonal la formation des états-majors civils de conduite
 et assure la préparation des interventions coordonnées;
-e * assiste les organes de conduite civils face à des catastrophes et en situations d'urgence;
-f* …
 5)
 
 RS 211.112.2
@@ -320,6 +321,8 @@ RS 211.112.2
 
 8
 
+e * assiste les organes de conduite civils face à des catastrophes et en situations d'urgence;
+f* …
 g * enregistre et impose les militaires astreints à payer la taxe militaire attribués au canton de Berne et procède à l'encaissement de la taxe;
 h * administre et exploite les installations militaires bernoises;
 i * se charge des tâches d'approvisionnement économique, sous réserve de
@@ -352,24 +355,21 @@ e * quatre chefs ou cheffes d'office.
 2
 Le règlement de la Direction énumère les autres postes de cadre.
 
+9
+
+152.221.141
+
 6 Dispositions finales
 Art. 15 Modification de textes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
-
-6)
+2.
+3.
+4.
+5.
 
 loi du 11 septembre 1985 sur les secours en cas de catastrophe et la défense générale dans le canton de Berne (LCD)6),
-
-Abrogée; actuellement L du 19. 3. 2014 sur la protection de la population et sur la protection civile (LCPPCi); RSB 521.1
-
-9
-
-152.221.141
-
-2.
-
 ordonnance du 17 décembre 1986 sur les secours en cas de catastrophe
 et la défense générale dans le canton de Berne (OCD)7),
 ordonnance du 15 mai 1970 concernant la commission cantonale pour la
@@ -379,30 +379,28 @@ de Berne (OPCB)9),
 ordonnance du 11 mai 1994 sur la protection contre le feu et les services
 de défense (OPFSD)10).
 
-3.
-4.
-5.
-
 Art. 16 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
 Berne, 18 octobre 1995
 
-7)
+6)
 
 Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
 
+Abrogée; actuellement L du 19. 3. 2014 sur la protection de la population et sur la protection civile (LCPPCi); RSB 521.1
+7)
 Abrogée, actuellement O cantonale du 22. 10. 2014 sur la protection de la population (OCPP);
 RSB 521.10
+8)
 Abrogée, actuellement O cantonale du 3. 12. 2014 sur la protection civile (OCPCi); RSB 521.11
 9)
 Abrogée, actuellement O cantonale du 3. 12. 2014 sur la protection civile (OCPCi); RSB 521.11
 10)
 RSB 871.111, nouveau titre du 18. 9. 2002: O sur la protection contre le feu et sur les sapeurspompiers (OPFSP); ROB 02–64
-8)
 
 152.221.141
 
@@ -1100,6 +1098,14 @@ modifié
 
 13
 Décision
+
+152.221.141
+Elément
+
+Modification
+
+Référence ROB
+
 23.10.2019
 23.10.2019
 23.10.2019
@@ -1119,7 +1125,6 @@ Décision
 23.10.2019
 23.10.2019
 
-152.221.141
 Entrée en vigueur
 01.01.2020
 01.01.2020
@@ -1140,12 +1145,6 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 
-Elément
-
-Modification
-
-Référence ROB
-
 Art. 11 al. 1, c
 Art. 11 al. 1, d
 Art. 11 al. 1, g
@@ -1164,6 +1163,37 @@ Art. 12 al. 2
 Art. 14 al. 1, d
 Art. 14 al. 1, e
 Annexe 1
+
+19-061
+19-061
+19-061
+19-061
+19-061
+19-061
+19-061
+19-061
+19-061
+19-061
+19-061
+19-061
+19-061
+19-061
+19-061
+19-061
+19-061
+19-061
+
+05.11.2025
+05.11.2025
+05.11.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+
+Art. 8 al. 1, n
+Art. 8 al. 1, o
+Art. 10 al. 1, a
 
 modifié
 modifié
@@ -1184,25 +1214,13 @@ modifié
 introduit
 Titre et contenu
 modifiés
+modifié
+introduit
+modifié
 
-19-061
-19-061
-19-061
-19-061
-19-061
-19-061
-19-061
-19-061
-19-061
-19-061
-19-061
-19-061
-19-061
-19-061
-19-061
-19-061
-19-061
-19-061
+25-092
+25-092
+25-092
 
 152.221.141
 
@@ -1470,6 +1488,8 @@ Art. 8 al. 1, l
 Art. 8 al. 1, l
 Art. 8 al. 1, m
 Art. 8 al. 1, n
+Art. 8 al. 1, n
+Art. 8 al. 1, o
 Art. 8 al. 2
 Art. 9 al. 1
 Art. 9 al. 1, a
@@ -1477,8 +1497,6 @@ Art. 9 al. 1, b
 Art. 9 al. 1, c
 Art. 9 al. 1, c
 Art. 9 al. 1, d
-Art. 9 al. 1, e
-Art. 9 al. 2
 
 23.10.2019
 23.10.2019
@@ -1515,6 +1533,8 @@ Art. 9 al. 2
 23.10.2019
 23.10.2019
 23.10.2019
+05.11.2025
+05.11.2025
 23.10.2019
 23.10.2019
 23.10.2019
@@ -1522,8 +1542,6 @@ Art. 9 al. 2
 09.02.2011
 23.10.2019
 14.05.2008
-20.10.2004
-24.01.2018
 
 Entrée en vigueur
 01.01.2020
@@ -1561,6 +1579,8 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2026
+01.01.2026
 01.01.2020
 01.01.2020
 01.01.2020
@@ -1568,8 +1588,6 @@ Entrée en vigueur
 01.05.2011
 01.01.2020
 01.08.2008
-01.01.2005
-01.03.2018
 
 Modification
 
@@ -1611,14 +1629,14 @@ modifié
 introduit
 introduit
 modifié
+introduit
+modifié
 modifié
 modifié
 modifié
 modifié
 modifié
 abrogé
-abrogé
-modifié
 
 19-061
 19-061
@@ -1655,6 +1673,8 @@ modifié
 19-061
 19-061
 19-061
+25-092
+25-092
 19-061
 19-061
 19-061
@@ -1662,8 +1682,6 @@ modifié
 11-20
 19-061
 08-60
-04-86
-18-012
 
 152.221.141
 
@@ -1673,9 +1691,12 @@ Elément
 
 Décision
 
+Art. 9 al. 1, e
+Art. 9 al. 2
 Art. 9 al. 2
 Art. 10
 Art. 10 al. 1
+Art. 10 al. 1, a
 Art. 10 al. 1, a
 Art. 10 al. 1, a
 Art. 10 al. 1, b
@@ -1714,15 +1735,15 @@ Art. 12 al. 1, d
 Art. 12 al. 1, d
 Art. 12 al. 1, e
 Art. 12 al. 1, e
-Art. 12 al. 1, f
-Art. 12 al. 1, g
-Art. 12 al. 1, g
 
+20.10.2004
+24.01.2018
 23.10.2019
 08.06.2016
 08.06.2016
 14.09.2016
 22.08.2018
+05.11.2025
 14.09.2016
 22.08.2018
 22.08.2018
@@ -1759,16 +1780,16 @@ Art. 12 al. 1, g
 23.10.2019
 17.09.2003
 23.10.2019
-14.05.2008
-19.01.2000
-23.10.2019
 
 Entrée en vigueur
+01.01.2005
+01.03.2018
 01.01.2020
 01.08.2016
 01.08.2016
 01.11.2016
 01.12.2018
+01.01.2026
 01.11.2016
 01.12.2018
 01.12.2018
@@ -1805,16 +1826,16 @@ Entrée en vigueur
 01.01.2020
 01.01.2004
 01.01.2020
-01.08.2008
-01.01.2001
-01.01.2020
 
 Modification
 
 Référence ROB
 
+abrogé
+modifié
 modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -1854,15 +1875,15 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-modifié
-modifié
 
+04-86
+18-012
 19-061
 16-042
 16-042
 16-060
 18-060
+25-092
 16-060
 18-060
 18-060
@@ -1899,9 +1920,6 @@ modifié
 19-061
 03-88
 19-061
-08-60
-00-15
-19-061
 
 17
 
@@ -1911,6 +1929,9 @@ Elément
 
 Décision
 
+Art. 12 al. 1, f
+Art. 12 al. 1, g
+Art. 12 al. 1, g
 Art. 12 al. 1, h
 Art. 12 al. 1, h
 Art. 12 al. 1, i
@@ -1930,6 +1951,9 @@ Annexe 1
 Annexe 1
 Annexe 1
 
+14.05.2008
+19.01.2000
+23.10.2019
 19.01.2000
 23.10.2019
 27.10.2004
@@ -1950,6 +1974,9 @@ Annexe 1
 23.10.2019
 
 Entrée en vigueur
+01.08.2008
+01.01.2001
+01.01.2020
 01.01.2001
 01.01.2020
 01.01.2005
@@ -1973,6 +2000,9 @@ Modification
 
 Référence ROB
 
+abrogé
+modifié
+modifié
 introduit
 modifié
 introduit
@@ -1993,6 +2023,9 @@ Contenu modifié
 Titre et contenu
 modifiés
 
+08-60
+00-15
+19-061
 00-15
 19-061
 04-91
