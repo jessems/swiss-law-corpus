@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/821"
 title: "Ordonnance du 16 novembre 2016 concernant les exigences techniques requises pour les tracteurs et leurs remorques (OETV 2)"
 short: "OETV 2"
 lang: "fr"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/821/20190201/fr/xml/fedlex-data-admin-ch-eli-cc-2016-821-20190201-fr-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/821/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-821-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>concernant les exigences techniques requises pour les tracteurs e
 
 (OETV 2)
 
-du 16 novembre 2016 (État le 1<sup>er</sup> février 2019)
+du 16 novembre 2016 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -32,17 +32,17 @@ arrête:
 
 ###### Art. 2 Contrôle des véhicules et service antipollution
 
-Le contrôle en vue de l’immatriculation, le contrôle subséquent et le service antipollution des véhicules visés à l’art. 1, al. 2 sont régis par l’OETV[^3].
+Le contrôle en vue de l’immatriculation, le contrôle subséquent et le service antipollution des véhicules visés à l’art. 1, al. 2 sont régis par l’OETV[^3].[^4]
 
 ###### Art. 3 Définitions
 
-Les définitions de l’ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers[^4] s’appliquent.
+Les définitions de l’ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers[^5] s’appliquent.
 
 ###### Art. 4 Réglementations internationales
 
-<sup>1</sup> S’agissant des actes de l’Union européenne (UE) mentionnés dans la présente ordonnance, c’est la version indiquée à l’annexe 2 OETV[^5] qui s’applique.
+<sup>1</sup> S’agissant des actes de l’Union européenne (UE) mentionnés dans la présente ordonnance, c’est la version indiquée à l’annexe 2 OETV[^6] qui s’applique.
 
-<sup>2</sup> Si lesdits actes de l’UE renvoient à des dispositions figurant dans d’autres actes de l’UE ou dans des règlements CEE-ONU[^6], les dispositions en question s’appliquent également; à cet égard, la version indiquée à l’annexe 2 OETV est déterminante.
+<sup>2</sup> Si lesdits actes de l’UE renvoient à des dispositions figurant dans d’autres actes de l’UE ou dans des règlements CEE-ONU[^7], les dispositions en question s’appliquent également; à cet égard, la version indiquée à l’annexe 2 OETV est déterminante.
 
 <sup>3</sup> S’agissant de l’application des réglementations internationales mentionnées à l’annexe 2 OETV, les dispositions transitoires desdites réglementations s’appliquent; toutefois, la date de l’importation ou de la construction en Suisse est déterminante pour l’immatriculation.
 
@@ -52,7 +52,7 @@ L’annexe 1 précise à quelles catégories suisses de véhicules correspondent
 
 ###### Art. 6 Reconnaissance des réceptions et des certificats délivrés par l’UE
 
-La reconnaissance des réceptions générales UE, des réceptions partielles UE et des certificats de conformité UE est réglée à l’art. 1, al. 2, et à l’annexe 1, chap. 13, de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité[^7]. L’art. 4, al. 3, demeure réservé.
+La reconnaissance des réceptions générales UE, des réceptions partielles UE et des certificats de conformité UE est réglée à l’art. 1, al. 2, et à l’annexe 1, chap. 13, de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité[^8]. L’art. 4, al. 3, demeure réservé.
 
 ###### Art. 7 Exigences techniques
 
@@ -68,7 +68,7 @@ L’al. 1 ne s’applique pas:
 
 ###### Art. 8 Relation avec les exigences techniques visées dans l’OETV
 
-Pour les véhicules ne bénéficiant pas de réceptions UE au sens de l’art. 6 ni de déclarations de conformité idoines du constructeur, les exigences techniques de l’OETV[^8] s’appliquent.
+Pour les véhicules ne bénéficiant pas de réceptions UE au sens de l’art. 6 ni de déclarations de conformité idoines du constructeur, les exigences techniques de l’OETV[^9] s’appliquent.
 
 ###### Art. 9 Abrogation et modification d’autres actes
 
@@ -86,7 +86,7 @@ Annexe 1
 
 | UE | Suisse |
 |---|---|
-| tracteur à roues (T) | tracteur (art. 11, al. 2, let. h, OETV[^9]) |
+| tracteur à roues (T) | tracteur (art. 11, al. 2, let. h, OETV[^10]) |
 | tracteur à chenilles (C) | véhicule à chenilles (art. 26, al. 1, OETV) |
 | remorque (R) | remorque affectée au transport de choses (art. 20, al. 2, let. a, OETV) |
 | engin interchangeable tracté (S) | remorque de travail (art. 22, OETV) |
@@ -112,23 +112,24 @@ Annexe 3
 
 I
 
-L’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les tracteurs agricoles et leurs remorques[^10] est abrogée.
+L’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les tracteurs agricoles et leurs remorques[^11] est abrogée.
 
 II
 
-L’ordonnance du 2 avril 2008 sur les machines[^11] est modifiée comme suit:
+L’ordonnance du 2 avril 2008 sur les machines[^12] est modifiée comme suit:
 
-…[^12]
+…[^13]
 
 [^1]: RS 741.01
 [^2]: RS 741.41
 [^3]: RS 741.41
-[^4]: RS 741.511
-[^5]: RS 741.41
-[^6]: Les textes des règlements CEE-ONU peuvent être consultés gratuitement sur le site www.unece.org > Our Work > Transport > Vehicle Regulations > UN Regulations (1958 Agreement) > Regulations (Addenda to the 1958 Agreement), ou obtenus contre paiement auprès de l’Office fédéral des routes, division Circulation routière, 3003 Berne.
-[^7]: RS 0.946.526.81
-[^8]: RS 741.41
+[^4]: La mod. du ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026, ne concerne que le texte italien (RO 2025 648).
+[^5]: RS 741.511
+[^6]: RS 741.41
+[^7]: Les textes des règlements CEE-ONU peuvent être consultés gratuitement sur le site www.un e ce.org > Our Work > Transport > Vehicle Regulations > UN Regulations (1958 Agreement) > Regulations (Addenda to the 1958 Agreement), ou obtenus contre paiement auprès de l’Office fédéral des routes, division Circulation routière, 3003 Berne.
+[^8]: RS 0.946.526.81
 [^9]: RS 741.41
-[^10]: [RO 1995 4171, 1998 1796 art. 1 ch. 9 2475, 2000 2398, 2002 3182, 2005 4181, 2007 2181, 2009 5797, 2012 1915]
-[^11]: RS 819.14
-[^12]: Les mod. peuvent être consultées au RO 2016 5197.
+[^10]: RS 741.41
+[^11]: [RO 1995 4171, 1998 1796 art. 1 ch. 9 2475, 2000 2398, 2002 3182, 2005 4181, 2007 2181, 2009 5797, 2012 1915]
+[^12]: RS 819.14
+[^13]: Les mod. peuvent être consultées au RO 2016 5197.
