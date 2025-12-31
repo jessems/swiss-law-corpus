@@ -3,212 +3,169 @@ jurisdiction: "JU"
 number: "943.11"
 title: "Ordonnance d'exécution de la loi concernant l'exercice de la prostitution et le commerce de la pornographie"
 lang: "fr"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/51006/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258234/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9651"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-943.11
+Ordonnance d'exécution de la loi concernant l'exercice de la prostitution et le commerce de la pornographie (Ordonnance sur la prostitution, OProst)
 
-Ordonnance
-d'exécution de la loi concernant l'exercice de la prostitution et
-le commerce de la pornographie
-(Ordonnance sur la prostitution, OProst)
-du 6 mars 2012
+du 18 novembre 2025
+
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 26, alinéa 2, de la loi du 20 octobre 2010 concernant l'exercice de
-la prostitution et le commerce de la pornographie (Loi sur la prostitution,
-LProst)1),
+
+vu l’article 37, alinéa 2, de la loi du 21 mai 2025 concernant l’exercice de la prostitution et le commerce de la pornographie (Loi sur la prostitution, LProst)[^1],
+
 arrête :
 
-SECTION 1 : Disposition générale
-Terminologie
+# SECTION 1 : Dispositions générales
 
-Article premier Les termes utilisés dans la présente ordonnance pour
-désigner des personnes s'appliquent indifféremment aux femmes et aux
-hommes.
-SECTION 2 : Contenu de l'annonce
+###### Article premier Objet
 
-Personnes
-exerçant la
-prostitution
-(art. 5 LProst)
+La présente ordonnance règle les dispositions d’exécution de la loi sur la prostitution[^1].
 
-1 Toute personne exerçant la prostitution doit s'annoncer
-Art. 2
-immédiatement auprès de la Police cantonale au moyen du formulaire mis à
-sa disposition.
-2 Elle doit fournir les renseignements ou documents suivants :
+###### Art. 2 Terminologie
 
-a) nom, prénom, nom de jeune fille, pseudonyme;
-b) lieu et date de naissance;
-c) autre(s) activité(s) professionnelle(s);
-d) lieu d'origine ou, pour les personnes étrangères, nationalité, titre de séjour
-et autorisation de travail;
-e) état civil;
-f) domicile (adresse complète);
-g) numéro de téléphone privé;
-h) personne de contact en Suisse;
-i) copie des papiers d'identité;
-j) photographie;
-k) lieu(x) de l'exercice de la prostitution.
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-1
+# SECTION 2 : Exercice de la prostitution
 
-943.11
+###### Art. 3 Personnes exerçant la prostitution
 
-Responsable de
-salon
-(art. 9 LProst)
+<sup>1</sup> Toute personne exerçant la prostitution doit s'annoncer immédiatement auprès du Service de l'économie et de l'emploi au moyen du formulaire mis à sa disposition.
 
-Art. 3 1 La personne responsable doit annoncer préalablement l'exploitation
-de son salon auprès du Service des arts et métiers et du travail au moyen du
-formulaire mis à sa disposition.
-2 Elle doit fournir des renseignements
+<sup>2</sup> Elle doit fournir les renseignements ou documents suivants :
 
-sur son identité et ses coordonnées
+- a) nom, prénom, nom de jeune fille, pseudonyme;
+- b) lieu et date de naissance;
+- c) lieu d'origine ou, pour les personnes étrangères, nationalité, titre de séjour et autorisation de travail;
+- d) état civil;
+- e) domicile (adresse complète);
+- f) numéro de téléphone privé;
+- g) copie des papiers d'identité.
 
-précises ainsi que celles du salon.
-3 Elle doit également fournir tous les documents et informations permettant de
+###### Art. 4 Demande relative aux activités soumises à autorisation (art. 9 à 13 LProst)
 
-vérifier l'identité des personnes exerçant la prostitution dans le salon et que
-les exigences légales sont remplies.
-Echange de
-données
+<sup>1</sup> La demande d’autorisation relative à l’exploitation d’un salon ou d’une agence est adressée aux autorités communales compétentes conformément à l’article 11 de la loi sur la prostitution[^1], accompagnée des documents et renseignements suivants :
 
-Art. 4 La Police cantonale et le Service des arts et métiers et du travail
-enregistrent les informations recueillies en application de la législation sur la
-prostitution dans une base de données commune, à laquelle ils ont accès
-pour accomplir leur mission.
-SECTION 3 : Commission consultative
+- a) nom du salon ou de l’agence, notamment l’adresse exacte, le numéro de téléphone ainsi que l’adresse électronique;
+- b) identité et coordonnées de la personne responsable;
+- c) extrait du casier judiciaire de la personne responsable datant de moins de 6 mois;
+- d) pour les personnes étrangères, copie du titre de séjour et, le cas échéant, document attestant du droit d’exercer une activité indépendante;
+- e) pour les personnes morales, extrait du registre du commerce et, le cas échéant, document justifiant les pouvoirs de représentation et de gestion conférés à la personne physique assumant la fonction de personne responsable.
 
-Composition
+<sup>2</sup> La demande d'autorisation relative à l’exploitation d’un salon doit également contenir un descriptif des lieux, détaillant en particulier le nombre de chambres, de salles de bain, de cuisines et de locaux communs disponibles.
 
-Art. 5 La commission consultative est composée de cinq membres nommés
-par le Gouvernement, dont :
-
-
-
-
+###### Art. 5 Contenu du registre (art. 16 LProst)
 
-la personne responsable du Bureau de l'égalité;
-un représentant de la Police cantonale;
-un représentant du Service des arts et métiers et du travail;
-un représentant d'associations concernées par la problématique de la
-prostitution;
- un membre choisi parmi les associations ou services de l'Etat concernés par
-la problématique de la prostitution.
-Tâches
+<sup>1</sup> Le registre prévu à l'article 16 de la loi sur la prostitution[^1] est tenu sur papier ou selon un autre système admis par le Service de l’économie et de l’emploi. Il contient les rubriques suivantes :
 
-Art. 6 La commission a notamment les tâches suivantes :
-a) elle veille à assurer la coordination entre les services de l'Etat chargés
-d'appliquer la loi sur la prostitution et la présente ordonnance;
-b) elle appuie et conseille les services dans l'exécution des tâches qui leur
-sont dévolues par la loi sur la prostitution;
-c) elle collabore avec les associations qui viennent en aide aux personnes
-s'adonnant à la prostitution;
-d) elle préavise les questions concernant la problématique de la prostitution
-qui lui sont soumises par le Gouvernement ou les départements;
-e) elle peut formuler toute proposition utile à l'intention du Gouvernement.
+- a) identité de toutes les personnes exerçant la prostitution dans le salon ou dans l’agence (nom, prénom, éventuel pseudonyme, date et lieu de naissance, domicile, lieu d'origine ou, pour les personnes étrangères, nationalité, dates de début et de fin d'activité dans le salon ou l’agence);
+- b) détail des prestations fournies aux personnes exerçant la prostitution (mise à disposition et utilisation de locaux, d'installations sanitaires et d’équipements, prestations ménagères, services de publicité, etc.);
+- c) contre-prestations versées par les personnes exerçant la prostitution afin de bénéficier des prestations visées par la lettre b.
 
-2
+<sup>2</sup> Les données mentionnées à l’alinéa 1 doivent être conservées durant une année, dès leur inscription dans le registre, au sein du salon ou de l’agence. A l’issue de cette durée de conservation, elles sont détruites ou effacées.
 
-943.11
+<sup>3</sup> En cas de fermeture définitive du salon ou de l’agence, les données mentionnées à l’alinéa 1 doivent être transmises au Service de l’économie et de l’emploi, qui se charge de les détruire ou de les effacer à l’issue de l’année suivant la fermeture.
 
-Présidence
+<sup>4</sup> Pour le surplus, les règles de la convention intercantonale des 8 et 9 mai 2012 relative à la protection des données et à la transparence dans les cantons du Jura et de Neuchâtel[^2] sont applicables.
 
-Art. 7 La commission est présidée par la personne responsable du Bureau
-de l'égalité.
+# SECTION 3 : Collaboration et protection des données
 
-Fonctionnement
+###### Art. 6
 
-Art. 8 1 La commission se réunit aussi souvent que nécessaire, mais au
-moins une fois par année.
-2 Le secrétariat est assuré par le Bureau de l'égalité.
-3
+<sup>1</sup> La police cantonale et le Service de l'économie et de l'emploi enregistrent les informations recueillies en application de la législation sur la prostitution dans une base de données commune, à laquelle ils ont accès pour accomplir leur mission.
 
-La commission peut délibérer si trois de ses membres au moins sont
-présents.
-Secret de
-fonction
+<sup>2</sup> Le Service de l’économie et de l’emploi est l’entité responsable de la base de données commune visée à l’alinéa 1.
 
-Art. 9 Les membres de la commission sont soumis au secret de fonction tel
-que défini par l'article 25 de la loi sur le personnel de l'Etat 2).
+<sup>3</sup> La base de données répertorie les données collectées en vertu des articles 3, alinéa 2, 4, alinéa 1, lettres a et b, et 5, alinéa 1, lettre a, de la présente ordonnance.
 
-Renvoi
+<sup>4</sup> La base de données ne contient aucune donnée personnelle sensible.
 
-Art. 10 Pour le surplus, l'ordonnance du 11 novembre 1980 concernant la
-durée des mandats et les indemnités journalières et de déplacement des
-membres des commissions cantonales3) est applicable.
-SECTION 4 : Contrôles des salons, mesures sanitaires et d'hygiène
+<sup>5</sup> Les données répertoriées sont conservées tant qu’elles sont nécessaires. Dans tous les cas, elles sont effacées après 5 ans.
 
-Intervention
-a) du Service de
-la santé publique
+<sup>6</sup> Les dispositions de la convention intercantonale relative à la protection des données et à la transparence dans les cantons du Jura et de Neuchâtel[^2] s’appliquent pour le surplus.
 
-Art. 11 1 Lorsque les conditions sanitaires et d'hygiène dans un salon sont
-telles que la santé de personnes est menacée, le Service de la santé publique
-est compétent pour prendre toutes mesures utiles, y compris proposer au
-Département de la Santé de procéder à la fermeture immédiate d'un salon,
-conformément à l'article 23 de la loi sanitaire4).
+# SECTION 4 : Contrôles des salons, mesures sanitaires et d'hygiène
 
-b) du Service de 2 Sur demande de la Police cantonale ou du Service des arts et métiers et du
-la consommation
-travail, le Service de la consommation et des affaires vétérinaires effectue des
-et des affaires
-analyses d'eau en cas de présence de spas, saunas, etc., dans un salon.
-vétérinaires
+###### Art. 7 Intervention du Service de la santé publique et du Service de la consommation et des affaires vétérinaires
 
-Mesures
-minimales
-d'hygiène
-(art. 12, lettre c,
-LProst)
+<sup>1</sup> Lorsque les conditions sanitaires et d'hygiène dans un salon sont telles que la santé de personnes est menacée, le Service de la santé publique est compétent pour prendre toutes mesures utiles, y compris proposer au département auquel il est rattaché de procéder à la fermeture immédiate d'un salon, conformément à l'article 23 de la loi sanitaire du 14 décembre 1990[^3].
 
-Art. 12 A l'intérieur des salons, les mesures d'hygiène suivantes doivent
-notamment être respectées :
-a) les locaux, le mobilier et la literie doivent être régulièrement entretenus
-avec un produit désinfectant;
-b) les personnes exerçant la prostitution doivent avoir la possibilité de
-prendre une douche ou un bain à l'intérieur du salon;
-c) des préservatifs doivent être mis, gratuitement ou à prix ne dépassant pas
-le prix coûtant, à disposition des personnes exerçant la prostitution et des
-clients;
+<sup>2</sup> Sur demande de la police cantonale ou du Service de l'économie et de l'emploi, le Service de la consommation et des affaires vétérinaires effectue des analyses d'eau en cas de présence de spas, de saunas ou d’autres installations de ce type dans un salon.
 
-3
+###### Art. 8 Mesures minimales d'hygiène (art. 17, al. 1, lettre b, LProst)
 
-943.11
-d) chaque personne active dans le salon doit disposer d'un espace lui
-permettant d'éviter la promiscuité.
-Loyers excessifs
+A l'intérieur des salons, les mesures minimales d'hygiène suivantes doivent être respectées :
 
-Art. 13 1 Est notamment considéré comme moyen de pression au sens de
-l'article 12, lettre d, de la loi sur la prostitution1), le fait d'imposer aux
-personnes qui se prostituent un loyer excessif.
-2 Les autorités chargées du contrôle des salons peuvent exiger la production
+- a) les locaux et le mobilier doivent être quotidiennement entretenus avec un produit désinfectant adapté aux différentes surfaces traitées et de façon conforme aux normes sanitaires en vigueur; les personnes exerçant la prostitution doivent avoir à disposition de la literie propre; tous les locaux doivent prévoir un système d’aération, naturel ou mécanique; un registre de nettoyage doit être tenu à jour, précisant les dates et heures d’intervention;
+- b) des installations sanitaires adéquates doivent être mises à disposition à l’intérieur du salon, comprenant au minimum une douche, un lavabo et un WC par tranche de quatre personnes exerçant simultanément dans l’établissement;
+- c) l'établissement doit mettre à disposition gratuitement ou à prix coûtant des préservatifs masculins et féminins de qualité certifiés conformes aux exigences en vigueur fixées dans la législation européenne, ainsi que du gel lubrifiant à base d'eau; ce matériel doit être accessible en quantité suffisante dans chaque espace de travail;
+- d) chaque personne exerçant dans l'établissement doit disposer d'un espace de travail privatif de dimension suffisante pour limiter la promiscuité; cet espace doit être équipé d'un éclairage suffisant et d’un accès aux installations sanitaires.
 
-de tout document établissant le montant du loyer.
-SECTION 5 : Disposition finale
-Entrée en
-vigueur
+###### Art. 9 Loyers excessifs
 
-Art. 14 La présente ordonnance entre en vigueur le 1er avril 2012.
-Delémont, le 6 mars 2012
+<sup>1</sup> Est notamment considéré comme un moyen de pression au sens de l'article 17, alinéa 1, lettre c, de la loi sur la prostitution[^1] le fait d'imposer aux personnes qui se prostituent un loyer excessif.
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-La présidente : Elisabeth Baume-Schneider
-Le chancelier : Sigismond Jacquod
+<sup>2</sup> Les autorités chargées du contrôle des salons peuvent exiger la production de tout document établissant le montant du loyer.
 
-1)
-2)
-3)
-4)
+# SECTION 5 : Commission consultative
 
-RSJU 943.1
-RSJU 173.11
-RSJU 172.356
-RSJU 810.01
+###### Art. 10 Composition
 
-4
+La commission consultative est composée de huit membres au maximum, dont font partie la personne déléguée à l'égalité entre femmes et hommes, la personne déléguée aux affaires communales, un représentant de la police cantonale, un représentant du Service de l'économie et de l'emploi ainsi qu’un représentant choisi au sein d'associations concernées par les questions en lien avec l’exercice de la prostitution.
+
+###### Art. 11 Tâches
+
+La commission a notamment les tâches suivantes :
+
+- a) veiller à assurer la coordination entre les unités administratives de l'Etat chargées d'appliquer la loi sur la prostitution[^1] et la présente ordonnance;
+- b) appuyer et conseiller les unités administratives dans l'exécution des tâches qui leur sont dévolues par la loi sur la prostitution[^1];
+- c) collaborer avec les associations qui viennent en aide aux personnes exerçant la prostitution;
+- d) préaviser les questions concernant l’exercice de la prostitution qui lui sont soumises par le Gouvernement ou les départements;
+- e) formuler toute proposition utile à l'intention du Gouvernement.
+
+###### Art. 12 Nomination
+
+Les membres de la commission sont nommés par le Gouvernement pour la durée de la législature.
+
+###### Art. 13 Présidence
+
+La commission est présidée par la personne déléguée à l'égalité entre femmes et hommes.
+
+###### Art. 14 Fonctionnement
+
+<sup>1</sup> La commission se réunit aussi souvent que nécessaire, mais au moins une fois par année.
+
+<sup>2</sup> Le secrétariat est assuré par le personnel affecté à la personne déléguée à l’égalité entre femmes et hommes.
+
+<sup>3</sup> La commission peut délibérer si quatre de ses membres au moins sont présents.
+
+###### Art. 15 Secret de fonction
+
+Les membres de la commission sont soumis au secret de fonction tel que défini par l'article 25 de la loi du 22 septembre 2010 sur le personnel de l'Etat[^4].
+
+###### Art. 16 Indemnisation
+
+Les membres qui n’appartiennent pas à l’administration cantonale sont indemnisés conformément à l’ordonnance du 11 novembre 1980 concernant la durée des mandats et les indemnités journalières et de déplacement des membres de commissions cantonales[^5].
+
+# SECTION 6 : Dispositions finales
+
+###### Art. 17 Abrogation
+
+L’ordonnance d’exécution de la loi concernant l’exercice de la prostitution et le commerce de la pornographie du 6 mars 2012 est abrogée.
+
+###### Art. 18 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2026.
+
+Delémont, le 18 novembre 2025
+
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Martial Courtet Le chancelier : Jean-Baptiste Maître
+
+[^1]: RSJU 943.1
+[^2]: RSJU 170.41
+[^3]: RSJU 810.01
+[^4]: RSJU 173.11
+[^5]: RSJU 172.356
