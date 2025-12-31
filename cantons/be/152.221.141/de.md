@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141"
 title: "Verordnung über die Organisation und die Aufgaben der Sicherheitsdirektion"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/253529/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257002/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22700"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Sicherheitsdirektion *
 (Organisationsverordnung SID; OrV SID)
-vom 18.10.1995 (Stand 01.01.2020)
+vom 18.10.1995 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1b, 25 Absatz 2a, 25a Absatz 2 und 50 Absatz 1
@@ -213,7 +213,8 @@ Mobilitätsdienstleistungen,
 l * vertritt den Regierungsrat und die Direktion in ihrem Geschäftsbereich vor
 kantonalen und eidgenössischen Verwaltungsjustizbehörden und Gerichten,
 m * erfüllt die dem Kanton gemäss Bundesrecht obliegenden Aufgaben im Bereich des Staatsschutzes,
-n * ist Bewilligungs- und Aufsichtsbehörde im Bereich der privaten Sicherheitsleistungen.
+n * ist Bewilligungs- und Aufsichtsbehörde im Bereich der privaten Sicherheitsdienstleistungen,
+o * stellt die Transporte von eingewiesenen Personen sicher, die sich im Justizvollzug befinden.
 2
 Sie besorgt das Finanz-, Rechnungs- und Personalwesen, die Informatik, das
 Controlling sowie weitere Querschnittsaufgaben in ihrem Zuständigkeitsbereich. *
@@ -244,7 +245,8 @@ Art. 10 Amt für Justizvollzug (AJV) *
 1
 Das Amt für Justizvollzug *
 a * erfüllt alle mit dem Justizvollzug zusammenhängenden Aufgaben unter
-Vorbehalt von Artikel 11 Absatz 1 Buchstabe i,
+Vorbehalt von Artikel 8 Absatz 1 Buchstabe o und Artikel 11 Absatz 1
+Buchstabe i,
 b * übt im Rahmen der Bewährungshilfe und der sozialen Betreuung die im
 Schweizerischen Strafgesetzbuch vom 21. Dezember 1937 (StGB)4) vorgesehenen Aufgaben aus,
 c * ist für Planung, Konzipierung, Führung und Betrieb der ihr angegliederten
@@ -1080,6 +1082,9 @@ BAG-Fundstelle
 19-061
 
 13
+
+152.221.141
+
 Beschluss
 23.10.2019
 23.10.2019
@@ -1096,7 +1101,6 @@ Beschluss
 23.10.2019
 23.10.2019
 
-152.221.141
 Inkrafttreten
 01.01.2020
 01.01.2020
@@ -1129,6 +1133,18 @@ Art. 14 Abs. 1, d
 Art. 14 Abs. 1, e
 Anhang 1
 
+05.11.2025
+05.11.2025
+05.11.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+
+Art. 8 Abs. 1, n
+Art. 8 Abs. 1, o
+Art. 10 Abs. 1, a
+
 Änderung
 geändert
 geändert
@@ -1144,6 +1160,9 @@ geändert
 geändert
 eingefügt
 Name und Inhalt
+geändert
+geändert
+eingefügt
 geändert
 
 BAG-Fundstelle
@@ -1161,6 +1180,9 @@ BAG-Fundstelle
 19-061
 19-061
 19-061
+25-092
+25-092
+25-092
 
 152.221.141
 
@@ -1422,6 +1444,8 @@ Art. 8 Abs. 1, l
 Art. 8 Abs. 1, l
 Art. 8 Abs. 1, m
 Art. 8 Abs. 1, n
+Art. 8 Abs. 1, n
+Art. 8 Abs. 1, o
 Art. 8 Abs. 2
 Art. 9 Abs. 1
 Art. 9 Abs. 1, a
@@ -1432,8 +1456,6 @@ Art. 9 Abs. 1, d
 Art. 9 Abs. 1, e
 Art. 9 Abs. 2
 Art. 9 Abs. 2
-Art. 10
-Art. 10 Abs. 1
 
 152.221.141
 Beschluss
@@ -1470,6 +1492,8 @@ Beschluss
 23.10.2019
 23.10.2019
 23.10.2019
+05.11.2025
+05.11.2025
 23.10.2019
 23.10.2019
 23.10.2019
@@ -1480,8 +1504,6 @@ Beschluss
 20.10.2004
 24.01.2018
 23.10.2019
-08.06.2016
-08.06.2016
 
 Inkrafttreten
 01.01.2020
@@ -1517,6 +1539,8 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2026
+01.01.2026
 01.01.2020
 01.01.2020
 01.01.2020
@@ -1527,8 +1551,6 @@ Inkrafttreten
 01.01.2005
 01.03.2018
 01.01.2020
-01.08.2016
-01.08.2016
 
 Änderung
 geändert
@@ -1565,6 +1587,8 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1573,8 +1597,6 @@ geändert
 aufgehoben
 aufgehoben
 geändert
-geändert
-Titel geändert
 geändert
 
 BAG-Fundstelle
@@ -1611,6 +1633,8 @@ BAG-Fundstelle
 19-061
 19-061
 19-061
+25-092
+25-092
 19-061
 19-061
 19-061
@@ -1621,11 +1645,12 @@ BAG-Fundstelle
 04-86
 18-012
 19-061
-16-042
-16-042
 
 152.221.141
 Element
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 1, a
 Art. 10 Abs. 1, a
 Art. 10 Abs. 1, a
 Art. 10 Abs. 1, b
@@ -1668,14 +1693,14 @@ Art. 12 Abs. 1, f
 Art. 12 Abs. 1, g
 Art. 12 Abs. 1, g
 Art. 12 Abs. 1, h
-Art. 12 Abs. 1, h
-Art. 12 Abs. 1, i
-Art. 12 Abs. 1, i
 
 16
 Beschluss
+08.06.2016
+08.06.2016
 14.09.2016
 22.08.2018
+05.11.2025
 14.09.2016
 22.08.2018
 22.08.2018
@@ -1716,13 +1741,13 @@ Beschluss
 19.01.2000
 23.10.2019
 19.01.2000
-23.10.2019
-27.10.2004
-23.10.2019
 
 Inkrafttreten
+01.08.2016
+01.08.2016
 01.11.2016
 01.12.2018
+01.01.2026
 01.11.2016
 01.12.2018
 01.12.2018
@@ -1763,11 +1788,11 @@ Inkrafttreten
 01.01.2001
 01.01.2020
 01.01.2001
-01.01.2020
-01.01.2005
-01.01.2020
 
 Änderung
+Titel geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1810,13 +1835,13 @@ aufgehoben
 geändert
 geändert
 eingefügt
-geändert
-eingefügt
-geändert
 
 BAG-Fundstelle
+16-042
+16-042
 16-060
 18-060
+25-092
 16-060
 18-060
 18-060
@@ -1857,12 +1882,12 @@ BAG-Fundstelle
 00-15
 19-061
 00-15
-19-061
-04-91
-19-061
 
 17
 Element
+Art. 12 Abs. 1, h
+Art. 12 Abs. 1, i
+Art. 12 Abs. 1, i
 Art. 12 Abs. 1, k
 Art. 12 Abs. 1, k
 Art. 12 Abs. 1, l
@@ -1880,6 +1905,9 @@ Anhang 1
 
 152.221.141
 Beschluss
+23.10.2019
+27.10.2004
+23.10.2019
 14.05.2008
 23.10.2019
 22.10.2014
@@ -1896,6 +1924,9 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.01.2020
+01.01.2005
+01.01.2020
 01.08.2008
 01.01.2020
 01.01.2015
@@ -1912,6 +1943,9 @@ Inkrafttreten
 01.01.2020
 
 Änderung
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -1929,6 +1963,9 @@ Name und Inhalt
 geändert
 
 BAG-Fundstelle
+19-061
+04-91
+19-061
 08-60
 19-061
 14-97
