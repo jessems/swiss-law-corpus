@@ -3,124 +3,84 @@ jurisdiction: "ZG"
 number: "842.13"
 title: "Verordnung über die Zulassung von Ärztinnen und Ärzten im ambulanten Bereich"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/236679/de"
+version: "2026-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/842.13/versions/2951/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21626"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 842.13
 
-Verordnung
-über die Zulassung von Ärztinnen und Ärzten im
-ambulanten Bereich
+Verordnung<br>über die Zulassung von Ärztinnen und Ärzten im ambulanten Bereich
+
 (Zulassungsverordnung)
-Vom 27. Juni 2023 (Stand 1. Juli 2023)
+
+Vom 2. Dezember 2025 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf Art. 36 und Art. 55a des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 19941), Art. 5 der Verordnung über die
-Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich vom 23. Juni 20212), § 3 Abs. 1 Bst. d und Abs. 2 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (EG KVG) vom
-29. Februar 19963) sowie § 24 des Gesetzes über das Gesundheitswesen im
-Kanton Zug (Gesundheitsgesetz, GesG) vom 30. Oktober 20084),
+
+gestützt auf Art. 36 und Art. 55a des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^1], Art. 5 der Verordnung über die Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich vom 23. Juni 2021[^2], § 3 Abs. 1 Bst. d und Abs. 2 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (EG KVG) vom 29. Februar 1996[^3] sowie § 24 des Gesetzes über das Gesundheitswesen im Kanton Zug (Gesundheitsgesetz, GesG) vom 30. Oktober 2008[^4],
+
 beschliesst:
-§ 1
-Höchstzahlen
-1
-Die Anzahl der Ärztinnen und Ärzte, die im ambulanten Bereich zulasten
-der obligatorischen Krankenpflegeversicherung (OKP) Leistungen erbringen, ist auf die im Anhang genannte Höchstzahl in Vollzeitäquivalenten
-(VZÄ) pro Fachgebiet beschränkt. Ärztinnen und Ärzte können nur eine
-Zulassung oder eine Berechtigung erhalten, solange die entsprechende
-Höchstzahl nicht erreicht ist.
-2
-Die Höchstzahlen gelten kantonsweit für alle im ambulanten Bereich tätigen Ärztinnen und Ärzte, ungeachtet dessen, ob sie ihre Tätigkeit als Leistungserbringer nach Art. 35 Abs. 2 Bst. a KVG, im ambulanten Bereich eines Spitals oder in einer Einrichtung nach Art. 35 Abs. 2 Bst. n KVG aus üben.
-1)
-2)
-3)
-4)
 
-SR 832.10
-SR 832.107
-BGS 842.1
-BGS 821.1
+###### § 1 Höchstzahlen
 
-GS 2023/034
+<sup>1</sup> Die Anzahl der Ärztinnen und Ärzte, die im ambulanten Bereich zulasten der obligatorischen Krankenpflegeversicherung Leistungen erbringen, ist auf die im Anhang genannte Höchstzahl in Vollzeitäquivalenten pro Fachgebiet beschränkt.
 
-1
+<sup>2</sup> Die Höchstzahlen gelten kantonsweit für alle im ambulanten Bereich tätigen Ärztinnen und Ärzte.
 
-842.13
-3
+###### § 2 Zulassungen und Berechtigungen
 
-Ärztinnen und Ärzte, die in einem beschränkten Fachgebiet in eigener
-fachlicher Verantwortung zulasten der OKP Leistungen erbringen, benötigen:
-a) zur Tätigkeit als Leistungserbringer: eine Zulassung zur Tätigkeit zulasten der OKP (Zulassung);
-b) zur Tätigkeit im ambulanten Bereich eines Spitals oder in einer Einrichtung nach Art. 35 Abs. 2 Bst. n KVG: eine Berechtigung zur Tätigkeit zulasten der OKP (Berechtigung).
-4
-Ist die Erfüllung eines Leistungsauftrags oder die ärztliche Weiterbildung
-im ambulanten Bereich eines Spitals durch einen personellen Abgang nachweislich gefährdet, kann die Gesundheitsdirektion ungeachtet der Höchstzahlen eine Berechtigung erteilen.
-§ 2
-Verfahren
-1
-Gesuche um eine Zulassung oder eine Berechtigung in einem Fachgebiet
-mit unterschrittener Höchstzahl können per 1. März oder 1. September gestellt werden (Stichdaten).
-2
-Gehen für ein Fachgebiet mehrere Gesuche ein, erhält die Zulassung oder
-die Berechtigung, wer gemäss den folgenden Kriterien die höchste Punktzahl erreicht:
-a) Aufnahme der Haupttätigkeit im Kanton Zug: 2 Punkte;
-b) Facharzttitel mit Schwerpunkt: 1 Punkt;
-c) Deutschkenntnisse gemäss Niveau C2 des Gemeinsamen europäischen
-Referenzrahmens: 1 Punkt;
-d) Übernahme einer am Stichdatum seit mindestens zwei Jahren bestehenden Praxis als Inhaberin oder Inhaber, sofern die Vorgängerin oder
-der Vorgänger über denselben Weiterbildungstitel verfügt und spätestens 9 Monate nach der Erteilung der Zulassung auf die eigene Zulassung im Kanton Zug verzichtet: 2 Punkte;
-e) Aufnahme der Tätigkeit im ambulanten Bereich eines Spitals im Anstellungsverhältnis, sofern diese Tätigkeit überwiegend Untersuchungen und Eingriffe umfasst, die gemäss Vorschrift des Bundes oder des
-Kantons grundsätzlich ambulant durchzuführen sind: 2 Punkte.
-3
-Bei gleicher Punktzahl erhält die Zulassung oder die Berechtigung jene
-Person, bei welcher die Zeitspanne seit Erhalt des Weiterbildungstitels dem
-Zeitraum von 12 Jahren am nächsten kommt.
-4
-Die Gesundheitsdirektion erhebt die notwendigen Daten und regelt das
-weitere Verfahren.
+<sup>1</sup> Ärztinnen und Ärzte benötigen zur Tätigkeit als Leistungserbringer eine Zulassung.
 
-2
+<sup>2</sup> Ärztinnen und Ärzte mit einem Weiterbildungstitel in einem beschränkten Fachgebiet benötigen zur Tätigkeit im ambulanten Bereich eines Spitals oder in einer Einrichtung nach Art. 35 Abs. 2 Bst. n KVG eine Berechtigung.
 
-842.13
+<sup>3</sup> Ärztinnen und Ärzte können nur eine Zulassung oder eine Berechtigung erhalten, solange die Höchstzahl in ihrem Fachgebiet nicht erreicht ist.
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-27.06.2023
+<sup>4</sup> Eine Berechtigung zur Tätigkeit im ambulanten Bereich eines Spitals gilt nur für die Tätigkeit im betreffenden Spital.
 
-Inkrafttreten
-01.07.2023
+<sup>5</sup> Eine Zulassung oder Berechtigung verfällt, wenn nicht innert sechs Monaten nach der Erteilung von ihr Gebrauch gemacht wird.
 
-Element
-Erlass
+###### § 3 Verfahren
 
-Änderung
-Erstfassung
+<sup>1</sup> Gesuche um eine Zulassung oder eine Berechtigung in einem beschränkten Fachgebiet können per 1. März oder 1. September gestellt werden.
 
-GS Fundstelle
-GS 2023/034
+<sup>2</sup> Gehen für ein Fachgebiet mehrere Gesuche ein, erhält die Zulassung oder die Berechtigung, wer gemäss den folgenden Kriterien die höchste Punktzahl erreicht:
 
-3
+- a) Aufnahme der Haupttätigkeit im Kanton Zug: 3 Punkte;
+- b) Facharzttitel mit Schwerpunkt: 1 Punkt;
+- c) Deutschkenntnisse gemäss Niveau C2 des Gemeinsamen europäischen Referenzrahmens: 1 Punkt;
+- d) abgelehntes Gesuch oder Rückzug eines vollständigen Gesuchs in den letzten zwei Jahren, sofern die Überschreitung der Höchstzahl der einzige Grund für die Ablehnung oder den Rückzug war: 1 Punkt.
 
-842.13
+<sup>3</sup> Bei gleicher Punktzahl erhält die Zulassung oder die Berechtigung jene Person, bei welcher die Zeitspanne seit Erhalt des Weiterbildungstitels dem Zeitraum von 12 Jahren am nächsten kommt.
 
-Änderungstabelle - Nach Artikel
-Element
-Erlass
+<sup>4</sup> Die Gesundheitsdirektion erhebt die notwendigen Daten und regelt das weitere Verfahren.
 
-4
+###### § 4 Ausserordentliche Zulassungen und Berechtigungen
 
-Beschluss
-27.06.2023
+<sup>1</sup> Die Gesundheitsdirektion kann ungeachtet der Höchstzahlen eine Zulassung oder Berechtigung erteilen, wenn:
 
-Inkrafttreten
-01.07.2023
+- a) die Erfüllung eines Leistungsauftrags oder die ärztliche Weiterbildung im ambulanten Bereich eines Spitals durch einen personellen Abgang nachweislich gefährdet ist;
+- b) das ambulante Angebot eines Spitals im Bereich jener Untersuchungen und Behandlungen, die gemäss Vorschrift des Bundes oder des Kantons grundsätzlich ambulant durchzuführen sind, nachweislich gefährdet ist;
+- c) der Fortbestand einer seit mindestens fünf Jahren bestehenden Praxis durch einen personellen Abgang nachweislich gefährdet ist, sofern die Vorgängerin oder der Vorgänger über denselben Weiterbildungstitel verfügt und den Verzicht auf die eigene Zulassung oder Berechtigung innert eines Jahres ab der Erteilung erklärt.
 
-Änderung
-Erstfassung
+<sup>2</sup> Die Gesundheitsdirektion kann Zulassungen oder Berechtigungen nach Abs. 1 mit Bedingungen oder Auflagen verbinden.
 
-GS Fundstelle
-GS 2023/034
+GS 2025/057
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 02.12.2025 | 01.01.2026 | Erlass | Erstfassung | GS 2025/057 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 02.12.2025 | 01.01.2026 | Erstfassung | GS 2025/057 |
+
+[^1]: SR 832.10
+[^2]: SR 832.107
+[^3]: BGS 842.1
+[^4]: BGS 821.1
