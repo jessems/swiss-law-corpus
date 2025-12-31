@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "142.3"
 title: "Gesetz über E-Government"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/142.3/versions/2809/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/142.3/versions/3839/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17318"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über E-Government
 
 (E-GovG)
 
-vom 20.11.2018 (Stand 01.01.2019)
+vom 20.11.2018 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -70,13 +70,25 @@ als Gesetz:[^2]
 
 <sup>3</sup> Das Datenschutzgesetz vom 20. Januar 2009[^3] sowie spezialgesetzliche Regelungen bleiben vorbehalten.
 
-###### Art. 6 Zusammenarbeit zwischen öffentlichen Organen und Dritten
+###### Art. 6 Zusammenarbeit zwischen öffentlichen Organen und Dritten a) Grundsatz\*
 
-<sup>1</sup> Ein öffentliches Organ kann Dritten über ein E-Government-Portal insbesondere folgende Dienste anbieten:
+<sup>1</sup> Ein öffentliches Organ kann Dritten über ein E-Government-Portal E-Government-Services anbieten. Diese umfassen insbesondere:\*
 
 - a) elektronische und rechtsverbindliche Übermittlung von Daten und Eingaben an ein öffentliches Organ;
 - b) elektronischer Bezug von Daten und Leistungen von einem öffentlichen Organ;
-- c) Zugang zu einem E-Government-Konto, das insbesondere die elektronische Verwaltung und Führung von Daten ermöglicht.
+- c)\* elektronische Verwaltung und Führung von Daten.
+
+###### Art. 6a\* b) elektronische Authentifizierung
+
+<sup>1</sup> Wer einen E-Government-Service nutzt, authentifiziert sich vorgängig über einen zentralen elektronischen Zugang und erfasst die hierfür erforderlichen Personendaten.
+
+<sup>2</sup> Der Kanton stellt hierfür eine technische Lösung bereit.
+
+<sup>3</sup> Je nach Schutzbedarf des angeforderten E-Government-Services gelten unterschiedliche Vertrauensstufen.
+
+<sup>4</sup> Die bei der elektronischen Authentifizierung erfassten Personendaten können an ein E-Government-Portal bekanntgegeben werden, wenn dies für die Nutzung eines E-Government-Services erforderlich ist.
+
+<sup>5</sup> Das Kooperationsgremium regelt die Einzelheiten der elektronischen Authentifizierung, insbesondere das Verfahren, die Vertrauensstufen sowie die Vertretung für Personen und Organisationen, durch Verordnung.
 
 ###### Art. 7 Informationssicherheit
 
@@ -402,12 +414,20 @@ nGS 2019-003
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2019-003 | 20.11.2018 | 01.01.2019 |
+| Art. 6 | Artikeltitel geändert | 2025-057 | 11.11.2025 | 01.01.2026 |
+| Art. 6, Abs. 1 | geändert | 2025-057 | 11.11.2025 | 01.01.2026 |
+| Art. 6, Abs. 1, c) | geändert | 2025-057 | 11.11.2025 | 01.01.2026 |
+| Art. 6a | eingefügt | 2025-057 | 11.11.2025 | 01.01.2026 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 20.11.2018 | 01.01.2019 | Erlass | Grunderlass | 2019-003 |
+| 11.11.2025 | 01.01.2026 | Art. 6 | Artikeltitel geändert | 2025-057 |
+| 11.11.2025 | 01.01.2026 | Art. 6, Abs. 1 | geändert | 2025-057 |
+| 11.11.2025 | 01.01.2026 | Art. 6, Abs. 1, c) | geändert | 2025-057 |
+| 11.11.2025 | 01.01.2026 | Art. 6a | eingefügt | 2025-057 |
 
 [^1]: ABl 2018, 1891 ff.
 [^2]: Abgekürzt E-GovG. Vom Kantonsrat erlassen am 19. September 2018; nach unbenützter Referendumsfrist rechtsgültig geworden am 20. November 2018; in Vollzug ab 1. Januar 2019.
