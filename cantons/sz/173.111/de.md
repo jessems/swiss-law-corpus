@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "173.111"
 title: "Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/245259/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17075"
 format: "pdf-layout"
 ---
@@ -100,8 +100,7 @@ Unrichtige oder unangemessene Kostenbemessungen, welche die Aufsichtsbehörde be
 | c) für Vorladungen, Anzeigen und Schreiben | Fr. 10.-- bis 40.-- |
 | d) Zustellgebühr exklusive Porti, Zustellung von Beschlüssen, Urteilen, Verfügungen | Fr. 20.-- bis 50.-- |
 | e) Zustellgebühr für die kostenpflichtige Zustellung von Beglaubigungen, Nachdrucken von Gesetzeserlassen | Fr. 8.-- bis 20.-- |
-
-<sup>2</sup> Für Bescheinigungen beträgt die Gebühr Fr. 15.-- bis Fr. 200.--.
+| [^2] Für Bescheinigungen beträgt die Gebühr | Fr. 15.-- bis 200.-- |
 
 <sup>3</sup> Ausfertigungen, die von Amtes wegen einer Behörde oder einer Amtsstelle zuzustellen sind, sind gebührenfrei.
 
@@ -141,7 +140,7 @@ Für Einzelbehörden, Zeugen, Auskunftspersonen, Sachverständige und Übersetze
 
 # III. Gebühren für die Verwaltungsrechtspflege und die allgemeine Staats- und Gemeindeverwaltung
 
-Nr. Fr.
+# Nr. Fr.
 
 ###### § 16[^16] Gemeindekanzlei
 
@@ -153,7 +152,7 @@ Nr. Fr.
 | 1a Anmeldegebühr für erwachsene Person (Schweizer und Ausländer) | 20.-- |
 |---|---|
 | 1b Anmeldegebühr für Familie und Ehepaar (Schweizer und Ausländer) | 30.-- |
-| 1c Anmeldegebühr für Wochenaufenthalter (Schweizer und Ausländer) | 50.--/Jahr |
+| 1c Anmeldegebühr für Wochenaufenthalte (Schweizer und Ausländer) | 50.--/Jahr |
 | 1d Heimatausweis 1 Jahr | 20.-- |
 | 2 Jahre | 30.-- |
 | 1e Erteilung von Auskünften an Private | 10.-- |
@@ -163,15 +162,15 @@ Nr. Fr.
 | 1g Lebensbescheinigung | 10.-- |
 | 1h Bestätigung für Verkehrsamt | 10.-- |
 | 1i Bearbeitung Verpflichtungserklärung | 20.-- |
-| 1j Hinterlegung und Änderung der Registrierung einer letztwilligen Verfügung sowie Nachsendung derselben | 40.-- |
+| 1j Hinterlegung und Änderung der Registrierung einer | 40.-- |
 
-In diesen Gebühren sind allfällige Spesen (Portoauslagen, Telefonspesen, Kosten von Publikationen usw.) nicht inbegriffen.
+letztwilligen Verfügung sowie Nachsendung derselben In diesen Gebühren sind allfällige Spesen (Portoauslagen, Telefonspesen, Kosten von Publikationen usw.) nicht inbegriffen.
 
 ###### § 17[^18] Gemeindepräsidium
 
-| 2 Amtliche Verfügungen | 30.-- bis | 500.-- |
-|---|---|---|
-| 3 Amtliche Leitung von öffentlichen Versteigerungen, von Gründungsversammlungen und ähnlichen Veranstaltungen | 110.-- bis | 600.-- |
+| 2 Amtliche Verfügungen | 30.-- bis 500.-- |
+|---|---|
+| 3 Amtliche Leitung von öffentlichen Versteigerungen, von Gründungsversammlungen und ähnlichen Veranstaltungen | 110.-- bis 600.-- |
 
 ###### § 18[^19] Gemeinderat und andere kommunale Behörden
 
@@ -189,18 +188,18 @@ Die einmalige und jährliche Gebühr richtet sich nach der Bedeutung der Anlage.
 
 ###### § 20[^21] Erbschaftsamt
 
-| 8 Erbenermittlung und Erlass von Verfügungen | 60.-- bis | 1 000.-- |
-|---|---|---|
-| 9 Sicherungsmassregeln nach Art. 551 ZGB: je angebrochene halbe Stunde | 40.-- |  |
-| 10 Mitwirkung bei Erbteilung, Losbildung oder Versteigerung: je angebrochene halbe Stunde | 40.-- |  |
+| 8 Erbenermittlung und Erlass von Verfügungen | 60.-- bis 1 000.-- |
+|---|---|
+| 9 Sicherungsmassregeln nach Art. 551 ZGB: je angebrochene halbe Stunde | 40.-- |
+| 10 Mitwirkung bei Erbteilung, Losbildung oder Versteigerung: je angebrochene halbe Stunde | 40.-- |
 
 ###### § 21[^22] Bezirksbehörden
 
-11 Die Gebührenansätze der Gemeinden sind sinn gemäss für die Amtshandlungen der Bezirksbehörden anzuwenden.
+11 Die Gebührenansätze der Gemeinden sind sinngemäss für die Amtshandlungen der Bezirksbehörden anzuwenden.
 
 ###### § 22[^23] Steuerkommission
 
-12 Behandlung und Entscheid im Einspracheverfahren 50.-- bis 3 000.--
+12 Behandlung und Entscheid im Einspracheverfahren 50.-- bis 3000.--
 
 ###### § 23[^24] Departemente des Regierungsrates und kantonale Amtsstellen
 
@@ -225,8 +224,8 @@ Die gleiche Gebühr wird erhoben beim endgültigen Rückzug des Vermögens.
 | 17a Einschreiten bei Patientenverfügung und Vorsorgeauftrag nach Aufwand bei einem Stundenansatz von Fr. 160.-- (Art. 368 und 373 ZGB) | 160.-- bis 3 000.-- |
 | 18 Einvernahmen: je angebrochene halbe Stunde | 90.-- |
 | 19 Abnahme und Prüfung der Verwaltungsrechnung und des Berichtes des Beistandes | 50.-- bis 5 000.-- |
-| 19a Entschädigung des Mandatsträgers für ordentliche Berichtsperiode | bis 30 000.-- |
-| 20 Behandlung anderer Geschäfte | 50.-- bis 5 000.-- |
+| 19a Entschädigung des Mandatsträgers für ordentliche | bis 30 000.-- |
+| Berichtsperiode 20 Behandlung anderer Geschäfte | 50.-- bis 5 000.-- |
 
 ###### § 24[^26] Regierungsrat
 
@@ -244,7 +243,7 @@ Die einmalige und jährliche Gebühr ist nach der Bedeutung der Anlage festzuleg
 
 | 27 Behandlung und Entscheid einer Vor- oder Zwischenfrage, wenn sie nicht mit der Hauptsache entschieden wird | 60.-- bis 700.-- |
 |---|---|
-| 28 Einzelrichterentscheide | 60.-- bis 2000.-- |
+| 28 Einzelrichterentscheide | 60.-- bis 2 000.-- |
 | 29 Behandlung und Entscheid einer Beschwerde oder einer Revision | 100.-- bis 20 000.-- |
 | 30 Behandlung und Entscheid einer Klage | 100.-- bis 20 000.-- |
 | 31 Erläuterung eines Entscheides | 40.-- bis 500.-- |
@@ -253,12 +252,14 @@ Die einmalige und jährliche Gebühr ist nach der Bedeutung der Anlage festzuleg
 
 ###### § 25a[^28] Zwangsmassnahmengericht
 
-| 33 Behandlung und Entscheid einer Beschwerde gegen Polizeigewahrsam aufgrund von Gewalt anlässlich von Sportveranstaltungen. | 60.-- bis | 2 000.-- |
-|---|---|---|
+| 33 Behandlung und Entscheid einer Beschwerde | 60.-- bis 2 000.-- |
+|---|---|
+
+gegen Polizeigewahrsam aufgrund von Gewalt anlässlich von Sportveranstaltungen.
 
 # IV. Gebühren für die Strafrechtspflege
 
-Nr. Fr.
+# Nr. Fr.
 
 ###### § 26[^29] Strafverfolgungsbehörden
 
@@ -283,16 +284,16 @@ Nr. Fr.
 | 13 Verhandlung vor Einzelrichter und Entscheid inklusive Vorbereitung und Beweisaufnahmen | 100.-- bis 5 000.-- |
 |---|---|
 | 14 Richterliche Verfügungen | 30.-- bis 600.-- |
-| 15 Behandlung und Entscheid einer selbständigen Vor- oder Zwischenfrage | 30.-- bis 800.-- |
-| 16 Verhandlung vor Gericht und Entscheid inklusive Vorbereitung und Beweisaufnahmen | 100.-- bis 50 000.-- |
+| 15 Behandlung und Entscheid einer selbständigen | 30.-- bis 800.-- |
+| Vor- oder Zwischenfrage 16 Verhandlung vor Gericht und Entscheid inklusive Vorbereitung und Beweisaufnahmen | 100.-- bis 50 000.-- |
 | 17 Behandlung und Entscheid einer Revision | 90.-- bis 4 000.-- |
 | 18 Redaktion eines Entscheides | 100.-- bis 6 000.-- |
 | 19 Erläuterung eines Entscheides | 100.-- bis 900.-- |
 
 20 Entscheid über Anordnung, Verlängerung und Aufhebung der Untersuchungs- oder Sicherheitshaft;
 
-| Anordnung oder Genehmigung von Zwangsmassnahmen; Behandlung von Beschwerden gegen Zwangsmassnahmen | 60.-- bis | 900.-- |
-|---|---|---|
+| Anordnung oder Genehmigung von Zwangsmassnahmen; Behandlung von Beschwerden gegen Zwangsmassnahmen | 60.-- bis 900.-- |
+|---|---|
 
 ###### § 28[^31] Verfahren gegen Jugendliche
 
@@ -300,8 +301,8 @@ Nr. Fr.
 
 ###### § 29[^32] Begnadigung
 
-| 21 Behandlung und Beurteilung eines Begnadigungsgesuches | 100.-- bis | 1 000.-- |
-|---|---|---|
+| 21 Behandlung und Beurteilung eines Begnadigungsgesuches | 100.-- bis 1 000.-- |
+|---|---|
 
 ###### § 30[^33] Gerichtspolizeiliche Tätigkeiten
 
@@ -309,12 +310,12 @@ Die Kantonspolizei weist die kostenpflichtigen gerichtspolizeilichen Amtshandlun
 
 # V. Gebühren für die Zivilrechtspflege
 
-Nr. Fr.
+# Nr. Fr.
 
 ###### § 31[^34] Schlichtungsbehörden
 
-| 1 Schlichtungsverhandlung | 100.-- bis | 500.-- |
-|---|---|---|
+| 1 Schlichtungsverhandlung | 100.-- bis 1 000.-- |
+|---|---|
 
 Damit sind Gebühren und Auslagen des Schlichtungsverfahrens pauschal abgegolten. Vorbehalten bleiben Art. 117 bis 123 der Schweizerischen Zivilprozessordnung.[^35] Für die Tätigkeit als erste Entscheidinstanz gelten die Ansätze von § 33.
 
@@ -344,9 +345,9 @@ Ist das Kantonsgericht erste Instanz, so gelten die Ansätze des Bezirksgerichte
 
 ###### § 35[^39] Gemeinsame Bestimmungen für Einzelrichter, Bezirksgericht und Kantonsgericht
 
-| 9 Erläuterung eines Entscheides | 100.-- bis | 900.-- |
-|---|---|---|
-| 10 Beweismassnahmen ausserhalb eines Verfahrens des betreffenden Gerichtes | 60.-- bis | 1 500.-- |
+| 9 Erläuterung eines Entscheides | 100.-- bis 900.— |
+|---|---|
+| 10 Beweismassnahmen ausserhalb eines Verfahrens des betreffenden Gerichtes | 60.-- bis 1 500.-- |
 
 11 Wird ein Verfahren abgeschrieben, so kann die Gebühr unter den Mindestansatz herabgesetzt werden.
 
@@ -362,7 +363,7 @@ Ist das Kantonsgericht erste Instanz, so gelten die Ansätze des Bezirksgerichte
 
 <sup>2</sup> Sie tritt mit der Veröffentlichung in Kraft.[^42]
 
-[^1]: GS 16-638 mit Änderungen vom 20. August 1979 (GS 17-157), vom 11. Dezember 1984 (GS 17-518), vom 18. Dezember 1990 (GS 18-75), vom 1. Dezember 1992 (GS 18-288), vom 29. November 1994 (GS 18-517), vom 17. Dezember 1996 (GS 19-172), vom 14. Dezember 1999 (GS 19-478), vom 10. Dezember 2002 (GS 20-347), vom 2. Dezember 2003 (GS 20-468), vom 7. Dezember 2004 (GS 20-621), vom 19. Dezember 2006 (GS 21-107), vom 28. Oktober 2008 (V zum Öffentlichkeits- und Datenschutzgesetz, GS 22-36a), vom 7. Dezember 2010 (Umsetzung JV, GS 22-129a), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63e), vom 29. Oktober 2013 (GS 23-89), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 12. Dezember 2017 (GS 25-15), vom 10. November 2020 (VOSta, GS 26-25c) und vom 7. März 2023 (GS 27-1).
+[^1]: GS 16-638 mit Änderungen vom 20. August 1979 (GS 17-157), vom 11. Dezember 1984 (GS 17-518), vom 18. Dezember 1990 (GS 18-75), vom 1. Dezember 1992 (GS 18-288), vom 29. November 1994 (GS 18-517), vom 17. Dezember 1996 (GS 19-172), vom 14. Dezember 1999 (GS 19-478), vom 10. Dezember 2002 (GS 20-347), vom 2. Dezember 2003 (GS 20-468), vom 7. Dezember 2004 (GS 20-621), vom 19. Dezember 2006 (GS 21-107), vom 28. Oktober 2008 (V zum Öffentlichkeits- und Datenschutzgesetz, GS 22-36a), vom 7. Dezember 2010 (Umsetzung JV, GS 22-129a), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63e), vom 29. Oktober 2013 (GS 23-89), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 12. Dezember 2017 (GS 25-15), vom 10. November 2020 (VOSta, GS 26-25c), vom 7. März 2023 (GS 27-1) und vom 2. September 2025 (GS 27-75).
 [^2]: SRSZ 231.110.
 [^3]: Abs. 2 neu eingefügt am 18. Dezember 1990.
 [^4]: Abs. 1 in der Fassung vom 18. Dezember 1990 und Abs. 2 in der Fassung vom 1. Dezember 1992.
@@ -395,7 +396,7 @@ Ist das Kantonsgericht erste Instanz, so gelten die Ansätze des Bezirksgerichte
 [^31]: Überschrift in der Fassung vom 7. Dezember 2010, Nr. 20a in der Fassung vom 29. Oktober 2013 (die bisherige Nr. 20 wird zu Nr. 20a).
 [^32]: In der Fassung vom 18. Dezember 1990.
 [^33]: Abs. 1 in der Fassung vom und Abs. 2 bis 5 aufgehoben am 10. November 2020.
-[^34]: Fassung vom 7. Dezember 2010.
+[^34]: Fassung vom 2. September 2025.
 [^35]: BBl 2009 21.
 [^36]: Nr. 2 in der Fassung vom 1. Dezember 1992 und Nr. 3 in der Fassung vom 19. Dezember 2006.
 [^37]: Nr. 5 in der Fassung vom 18. Dezember 1990; Nrn. 4 und 6 in der Fassung vom 7. Dezember 2004; Nr. 4a neu eingefügt am 18. Dezember 2012.
@@ -403,4 +404,4 @@ Ist das Kantonsgericht erste Instanz, so gelten die Ansätze des Bezirksgerichte
 [^39]: Nrn. 11 und 12 in der Fassung vom 18. Dezember 1990, Nr. 10 in der Fassung vom 1. Dezember 1992 und Nr. 9 in der Fassung vom 17. Dezember 1996.
 [^40]: Aufgehoben am 10. November 2020.
 [^41]: In der Fassung vom 11. Dezember 1994.
-[^42]: Änderungen vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2134), vom 2. Dezember 2003 am 1. Januar 2004 (Abl 2003 1984), vom 7. Dezember 2004 am 1. Januar 2005 (Abl 2004 2100), vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2312), vom 28. Oktober 2008 am 1. November 2008 (Abl 2008 2248), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2719), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958), vom 29. Oktober 2013 am 1. Januar 2014 (Abl 2013 2550), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2583), vom 10. November 2020 am 1. Januar 2021 (Abl 2020 2850) und vom 7. März 2023 am 1. Juli 2023 (Abl 2023 613) in Kraft getreten.
+[^42]: Änderungen vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2134), vom 2. Dezember 2003 am 1. Januar 2004 (Abl 2003 1984), vom 7. Dezember 2004 am 1. Januar 2005 (Abl 2004 2100), vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2312), vom 28. Oktober 2008 am 1. November 2008 (Abl 2008 2248), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2719), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958), vom 29. Oktober 2013 am 1. Januar 2014 (Abl 2013 2550), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2583), vom 10. November 2020 am 1. Januar 2021 (Abl 2020 2850), vom 7. März 2023 am 1. Juli 2023 (Abl 2023 613) und vom 2. September 2025 am 1. Januar 2026 (Abl 2025 2212) in Kraft getreten.
