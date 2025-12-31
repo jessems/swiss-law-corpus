@@ -4,8 +4,8 @@ sr: "412.101.221.29"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/391"
 title: "Ordinanza della SEFRI del 1° giugno 2010 sulla formazione professionale di base Ceramista con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/391/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2010-391-20240401-it-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/391/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2010-391-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<sup>[^1]</sup> <br>sulla formazione professionale di base <br>Ceramista <br>con attestato federale di capacità (AFC)
 
-del 1° giugno 2010 (Stato 1° aprile 2024)
+del 1° giugno 2010 (Stato 1° gennaio 2026)
 
 | 39506 | Ceramista AFC Keramikerin EFZ/Keramiker EFZ Céramiste CFC |
 |---|---|
@@ -130,13 +130,13 @@ Il piano di formazione:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^12] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^12] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^13].
 
-# Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda[^13]
+# Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda[^14]
 
-###### Art. 12 Requisiti professionali richiesti ai formatori[^14]
+###### Art. 12 Requisiti professionali richiesti ai formatori[^15]
 
-Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^15]
+Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^16]
 
 - a. attestato federale di capacità di ceramista con almeno due anni di esperienza professionale nel campo d’insegnamento;
 - b. attestato federale di capacità di ceramista qualificato con almeno due anni di esperienza professionale nel campo d’insegnamento;
@@ -145,7 +145,7 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 - e. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività del ceramista AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - f. diploma di formazione professionale superiore in ambito pertinente e almeno tre anni di esperienza professionale nel campo d’insegnamento.
 
-###### Art. 13[^16] Numero massimo di persone in formazione in azienda
+###### Art. 13[^17] Numero massimo di persone in formazione in azienda
 
 <sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
@@ -157,15 +157,15 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare un numero maggiore di persone in formazione nelle aziende che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
 
-# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^17]
+# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^18]
 
-###### Art. 14[^18] Documentazione dell’apprendimento
+###### Art. 14[^19] Documentazione dell’apprendimento
 
 <sup>1</sup> Nel corso della formazione professionale pratica la persona in formazione tiene una documentazione dell’apprendimento in cui annota regolarmente i principali lavori eseguiti in relazione alle competenze operative da acquisire.
 
 <sup>2</sup> Almeno una volta al semestre il formatore controlla e firma la documentazione dell’apprendimento e la discute con la persona in formazione.
 
-###### Art. 14a[^19] Rapporto di formazione
+###### Art. 14a[^20] Rapporto di formazione
 
 <sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. A tal fine si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
@@ -175,7 +175,7 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 <sup>4</sup> Se nonostante le misure concordate gli obiettivi non sono raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
 
-###### Art. 15 Documentazione delle prestazioni nella formazione scolastica e nella formazione di base organizzata dalla scuola[^20]
+###### Art. 15 Documentazione delle prestazioni nella formazione scolastica e nella formazione di base organizzata dalla scuola[^21]
 
 Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
 
@@ -190,8 +190,8 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 - c.
   al di fuori di un ciclo di formazione regolamentato, se:
   - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
-  - 2.[^21] ha svolto almeno quattro anni di tale esperienza nel campo del ceramista AFC; e
-  - 3.[^22] rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
+  - 2.[^22] ha svolto almeno quattro anni di tale esperienza nel campo del ceramista AFC; e
+  - 3.[^23] rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
 
 ###### Art. 17 Oggetto
 
@@ -213,7 +213,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
   - 1. l’esame ha luogo verso la fine della formazione professionale di base,
   - 2. l’esame è sia scritto sia orale,
   - 3. l’esame orale dura 30 minuti;
-- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^23] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.[^24]
+- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^24] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^25].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -235,7 +235,7 @@ La nota complessiva è data dalla media, arrotondata a un decimale, delle note p
 - c. cultura generale: 20 per cento;
 - d. nota relativa all’insegnamento professionale: 10 per cento.
 
-<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle otto note delle pagelle semestrali relative all’insegnamento professionale.[^25]
+<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle otto note delle pagelle semestrali relative all’insegnamento professionale.[^26]
 
 ###### Art. 20 Ripetizioni
 
@@ -272,7 +272,7 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 
 # Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità
 
-###### Art. 23[^26]
+###### Art. 23[^27]
 
 <sup>1</sup>
 
@@ -306,13 +306,13 @@ Essa svolge in particolare i compiti seguenti:
 
 Sono abrogati:
 
-- a. il regolamento del 20 dicembre 2001[^27] concernente il tirocinio e l’esame finale di tirocinio – Ceramista;
-- b. il regolamento del 2 aprile 1984[^28] concernente il tirocinio e l’esame finale di tirocinio nella professione di pittore su ceramica;
-- c. il regolamento del 2 aprile 1984[^29] concernente il tirocinio e l’esame finale di tirocinio nella professione di vasaio;
-- d. il programma del 20 dicembre 2001[^30] d’insegnamento professionale – Ceramista;
-- e. il programma del 2 aprile 1984[^31] d’insegnamento professionale per i vasai e i pittori su ceramica;
+- a. il regolamento del 20 dicembre 2001[^28] concernente il tirocinio e l’esame finale di tirocinio – Ceramista;
+- b. il regolamento del 2 aprile 1984[^29] concernente il tirocinio e l’esame finale di tirocinio nella professione di pittore su ceramica;
+- c. il regolamento del 2 aprile 1984[^30] concernente il tirocinio e l’esame finale di tirocinio nella professione di vasaio;
+- d. il programma del 20 dicembre 2001[^31] d’insegnamento professionale – Ceramista;
+- e. il programma del 2 aprile 1984[^32] d’insegnamento professionale per i vasai e i pittori su ceramica;
 
-###### Art. 25[^32] Disposizioni transitorie
+###### Art. 25[^33] Disposizioni transitorie
 
 <sup>1</sup> Le persone che hanno iniziato la formazione di ceramista prima del 1<sup>o</sup> gennaio 2011 la portano a termine in base al diritto anteriore.
 
@@ -326,7 +326,7 @@ Sono abrogati:
 
 <sup>6</sup> Chi ripete l’esame finale di tirocinio per pittore su ceramica entro il 31 dicembre 2015 viene valutato, su richiesta, in base al diritto anteriore.
 
-###### Art. 25a[^33] Disposizioni transitorie della modifica del 20 novembre 2019 e prima applicazione di singole disposizioni modificate
+###### Art. 25a[^34] Disposizioni transitorie della modifica del 20 novembre 2019 e prima applicazione di singole disposizioni modificate
 
 <sup>1</sup> Le persone che hanno iniziato la formazione di ceramista AFC prima dell’entrata in vigore della modifica del 20 novembre 2019 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2025.
 
@@ -352,24 +352,25 @@ Sono abrogati:
 [^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
 [^11]: Il piano del 1° giugno 2010 (stato al 20 novembre 2019) è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
 [^12]: RS 412.101.241
-[^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
+[^13]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
 [^14]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
 [^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
 [^16]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
 [^17]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
 [^18]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
-[^19]: Introdotto dal n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
-[^20]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
+[^19]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
+[^20]: Introdotto dal n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
 [^21]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
 [^22]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
-[^23]: RS 412.101.241
-[^24]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
-[^25]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
+[^23]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
+[^24]: RS 412.101.241
+[^25]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
 [^26]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
-[^27]: FF 2002 4172
-[^28]: FF 1984 III 972
-[^29]: FF 1984 III 973
-[^30]: FF 2002 4172
-[^31]: FF 1984 III 972
-[^32]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
-[^33]: Introdotto dal n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
+[^27]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
+[^28]: FF 2002 4172
+[^29]: FF 1984 III 972
+[^30]: FF 1984 III 973
+[^31]: FF 2002 4172
+[^32]: FF 1984 III 972
+[^33]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).
+[^34]: Introdotto dal n. I dell’O della SEFRI del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4301).

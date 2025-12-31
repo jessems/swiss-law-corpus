@@ -4,8 +4,8 @@ sr: "412.101.221.29"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/391"
 title: "Verordnung des SBFI vom 1. Juni 2010 über die berufliche Grundbildung Keramikerin/Keramiker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/391/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2010-391-20240401-de-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/391/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2010-391-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<sup>[^1]</sup> <br>über die berufliche Grundbildung <br>Keramikerin/Keramiker <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 1. Juni 2010 (Stand am 1. April 2024)
+vom 1. Juni 2010 (Stand am 1. Januar 2026)
 
 | 39506 | Keramikerin EFZ/Keramiker EFZ Céramiste CFC Ceramista AFC |
 |---|---|
@@ -130,13 +130,13 @@ Der Bildungsplan hat folgenden Inhalt:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^12] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^12] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^13].
 
-# 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb[^13]
+# 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb[^14]
 
-###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^14]
+###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^15]
 
-Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^15]
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^16]
 
 - a. Keramikerin EFZ/Keramiker EFZ mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
 - b. gelernte Keramikerin/gelernter Keramiker mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
@@ -145,7 +145,7 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 - e. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Keramikerin EFZ/des Keramikers EFZ und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 - f. einschlägiger Abschluss der höheren Berufsbildung und mindestens 3 Jahre berufliche Praxis im Lehrgebiet.
 
-###### Art. 13[^16] Höchstzahl der Lernenden
+###### Art. 13[^17] Höchstzahl der Lernenden
 
 <sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
@@ -157,15 +157,15 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentation[^17]
+# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentation[^18]
 
-###### Art. 14[^18] Lerndokumentation
+###### Art. 14[^19] Lerndokumentation
 
 <sup>1</sup> Die lernende Person führt während der Bildung in beruflicher Praxis eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit den zu erwerbenden Handlungskompetenzen festhält.
 
 <sup>2</sup> Mindestens einmal pro Semester kontrolliert und unterzeichnet die Berufsbildnerin oder der Berufsbildner die Lerndokumentation und bespricht sie mit der lernenden Person.
 
-###### Art. 14a[^19] Bildungsbericht
+###### Art. 14a[^20] Bildungsbericht
 
 <sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
@@ -175,7 +175,7 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 <sup>4</sup> Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
 
-###### Art. 15 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^20]
+###### Art. 15 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^21]
 
 Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
@@ -190,8 +190,8 @@ Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung 
 - c.
   ausserhalb eines geregelten Bildungsganges und:
   - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-  - 2.[^21] von dieser beruflichen Erfahrung mindestens vier Jahre im Bereich der Keramikerin EFZ und des Keramikers EFZ erworben hat, und
-  - 3.[^22] glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
+  - 2.[^22] von dieser beruflichen Erfahrung mindestens vier Jahre im Bereich der Keramikerin EFZ und des Keramikers EFZ erworben hat, und
+  - 3.[^23] glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
 
 ###### Art. 17 Gegenstand der Qualifikationsverfahren
 
@@ -213,7 +213,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
   - 1. dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft,
   - 2. die lernende Person wird sowohl schriftlich wie mündlich befragt,
   - 3. die mündliche Prüfung dauert 30 Minuten.
-- c. Allgemeinbildung; dieser Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^23] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.[^24]
+- c. Allgemeinbildung; dieser Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^24] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^25].[^26]
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -235,7 +235,7 @@ Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten N
 - c. Allgemeinbildung: 20 %;
 - d. Erfahrungsnote: 10 %.
 
-<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der acht Semesterzeugnisnoten des berufskundlichen Unterrichts.[^25]
+<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der acht Semesterzeugnisnoten des berufskundlichen Unterrichts.[^27]
 
 ###### Art. 20 Wiederholungen
 
@@ -272,7 +272,7 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 
 # 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität
 
-###### Art. 23[^26]
+###### Art. 23[^28]
 
 <sup>1</sup>
 
@@ -306,11 +306,11 @@ Sie hat insbesondere folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 20. Dezember 2001[^27] über die Ausbildung und die Lehrabschlussprüfung der Keramikerinnen/Keramiker;
-- b. das Reglement vom 2. April 1984[^28] über die Ausbildung und die Lehrabschlussprüfung der Keramikmaler;
-- c. das Reglement vom 2. April 1984[^29] über die Ausbildung und die Lehrabschlussprüfung der Töpfer;
-- d. der Lehrplan vom 20. Dezember 2001[^30] für den beruflichen Unterricht der Keramikerinnen/Keramiker;
-- e. der Lehrplan vom 2. April 1984[^31] für den beruflichen Unterricht der Keramikmaler und Töpfer;
+- a. das Reglement vom 20. Dezember 2001[^29] über die Ausbildung und die Lehrabschlussprüfung der Keramikerinnen/Keramiker;
+- b. das Reglement vom 2. April 1984[^30] über die Ausbildung und die Lehrabschlussprüfung der Keramikmaler;
+- c. das Reglement vom 2. April 1984[^31] über die Ausbildung und die Lehrabschlussprüfung der Töpfer;
+- d. der Lehrplan vom 20. Dezember 2001[^32] für den beruflichen Unterricht der Keramikerinnen/Keramiker;
+- e. der Lehrplan vom 2. April 1984[^33] für den beruflichen Unterricht der Keramikmaler und Töpfer;
 
 ###### Art. 25 Übergangsbestimmungen
 
@@ -326,7 +326,7 @@ Es werden aufgehoben:
 
 <sup>6</sup> Wer die Lehrabschlussprüfung für Keramikmalerin/Keramikmaler bis zum 31. Dezember 2015 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
-###### Art. 25a[^32] Übergangsbestimmungen zur Änderung vom 20. November 2019 und erstmalige Anwendung einzelner geänderter Bestimmungen
+###### Art. 25a[^34] Übergangsbestimmungen zur Änderung vom 20. November 2019 und erstmalige Anwendung einzelner geänderter Bestimmungen
 
 <sup>1</sup> Lernende, die ihre Bildung als Keramikerin EFZ oder Keramiker EFZ vor dem Inkrafttreten der Änderung vom 20. November 2019 begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2025.
 
@@ -350,25 +350,27 @@ Es werden aufgehoben:
 [^8]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^9]: Berichtigung vom 3. März 2020 (AS 2020 625).
 [^10]: Fassung gemäss Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
-[^11]: Der Bildungsplan vom 1. Juni 2010 (Stand am 20. November 2019) ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z
+[^11]: Der Bildungsplan vom 1. Juni 2010 (Stand am 20. November 2019) ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
 [^12]: SR 412.101.241
-[^13]: Fassung gemäss Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
+[^13]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
 [^14]: Fassung gemäss Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
 [^15]: Fassung gemäss Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
 [^16]: Fassung gemäss Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
 [^17]: Fassung gemäss Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
 [^18]: Fassung gemäss Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
-[^19]: Eingefügt durch Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
-[^20]: Fassung gemäss Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
+[^19]: Fassung gemäss Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
+[^20]: Eingefügt durch Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
 [^21]: Fassung gemäss Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
 [^22]: Fassung gemäss Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
-[^23]: SR 412.101.241
-[^24]: Fassung gemäss Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
-[^25]: Fassung gemäss Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
+[^23]: Fassung gemäss Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
+[^24]: SR 412.101.241
+[^25]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
 [^26]: Fassung gemäss Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
-[^27]: BBl 2002 4682
-[^28]: BBl 1984 III 1001
-[^29]: BBl 1984 III 1002
-[^30]: BBl 2002 4682
-[^31]: BBl 1984 III 1001
-[^32]: Eingefügt durch Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
+[^27]: Fassung gemäss Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
+[^28]: Fassung gemäss Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
+[^29]: BBl 2002 4682
+[^30]: BBl 1984 III 1001
+[^31]: BBl 1984 III 1002
+[^32]: BBl 2002 4682
+[^33]: BBl 1984 III 1001
+[^34]: Eingefügt durch Ziff. I der V des SBFI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4301).
