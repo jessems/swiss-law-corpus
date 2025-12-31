@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "732.22"
 title: "Reglement über die Abfallbewirtschaftung des Zeba"
 lang: "de"
-version: "2025-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/732.22/versions/2634/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/732.22/versions/2972/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20713"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Abfallbewirtschaftung des Zeba \*
 
-Vom 19. Mai 2005 (Stand 1. Januar 2025)
+Vom 19. Mai 2005 (Stand 1. Januar 2026)
 
 Die Delegiertenversammlung des Zweckverbandes für die Bewirtschaftung der Abfälle,
 
@@ -163,7 +163,7 @@ beschliesst:
 
 <sup>2</sup> Die Eigentümer derjenigen Liegenschaften, denen die Sammelanlage dient, erbringen die bauseitigen Vorleistungen für die Erstellung der Unterfluranlage und tragen sämtliche damit zusammenhängenden Kosten (namentlich Baubewilligung, Aushub, Anschlüsse, Leitungsverlegung, Verankerung, Kanalisation, Denkmal- und Ortsbildauflagen, Umgebungsgestaltung). Die Verbandsgemeinde kann zu diesem Zweck ein Perimeterverfahren durchführen. \*
 
-<sup>2a</sup> An die Baukosten der Unterflur-Sammelanlagen für Hauskehricht entrichtet der Zeba einen Beitrag in der Höhe von maximal 10'000 Franken pro Säule. Die Baukosten beinhalten Aushub, Hinterfüllung, Umgebungsarbeiten, Oberflächenbelege, Anschlüsse, Leitungsverlegungen, Kanalisation sowie weitere Nebenkosten inklusive Anteil Bauleitungskosten. \*
+<sup>2a</sup> An die Baukosten der Unterflur-Sammelanlagen für Hauskehricht entrichtet der Zeba einen Beitrag in der Höhe von maximal 11'500 Franken pro Säule. Dieser Betrag wird alle fünf Jahre an den Baukostenindex des Bundesamts für Statistik (BFS) angepasst. Die Baukosten beinhalten Aushub, Hinterfüllung, Umgebungsarbeiten, Oberflächenbeläge, Anschlüsse, Leitungsverlegungen, Kanalisation sowie weitere Nebenkosten inklusive Anteil Bauleitungskosten. \*
 
 <sup>2b</sup> … \*
 
@@ -291,6 +291,7 @@ GS 28, 603
 | 22.08.2024 | 01.01.2025 | § 16c Abs. 2b | aufgehoben | GS 2024/061 |
 | 22.08.2024 | 01.01.2025 | § 16c Abs. 3 | geändert | GS 2024/061 |
 | 22.08.2024 | 01.01.2025 | § 16c Abs. 3a | eingefügt | GS 2024/061 |
+| 27.08.2025 | 01.01.2026 | § 16c Abs. 2a | geändert | GS 2026/003 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -344,6 +345,7 @@ GS 28, 603
 | § 16c Abs. 2a | 05.11.2018 | 01.01.2019 | eingefügt | GS 2018/036 |
 | § 16c Abs. 2a | 18.05.2022 | 01.01.2023 | geändert | GS 2022/065 |
 | § 16c Abs. 2a | 22.08.2024 | 01.01.2025 | geändert | GS 2024/061 |
+| § 16c Abs. 2a | 27.08.2025 | 01.01.2026 | geändert | GS 2026/003 |
 | § 16c Abs. 2b | 05.11.2018 | 01.01.2019 | eingefügt | GS 2018/036 |
 | § 16c Abs. 2b | 22.08.2024 | 01.01.2025 | aufgehoben | GS 2024/061 |
 | § 16c Abs. 3 | 05.11.2018 | 01.01.2019 | geändert | GS 2018/036 |
