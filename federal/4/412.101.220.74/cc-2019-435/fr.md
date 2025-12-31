@@ -4,8 +4,8 @@ sr: "412.101.220.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/435"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> juillet 2019 sur la formation professionnelle initiale d'installatrice en chauffage/installateur en chauffage avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/435/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2019-435-20241001-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/435/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-435-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>d’installatrice en chauffage / installateur en chauffage <br>avec certificat fédéral de capacité (CFC)
 
-du 1<sup>er</sup> juillet 2019 (État le 1<sup>er</sup> octobre 2024)
+du 1<sup>er</sup> juillet 2019 (État le 1<sup>er</sup> janvier 2026)
 
 | 47605 | Installatrice en chauffage CFC /<br>Installateur en chauffage CFC Heizungsinstallateurin EFZ / Heizungsinstallateur EFZ Installatrice di riscaldamenti AFC /<br>Installatore di riscaldamenti AFC |
 |---|---|
@@ -125,7 +125,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 | Enseignement | 1<sup>re</sup> année | 2<sup>e</sup> année | 3<sup>e</sup> année | 4<sup>e</sup> année | Total |
 |---|---|---|---|---|---|
-| a. Connaissances professionnelles | [tab] | [tab] | [tab] | [tab] | [tab] |
+| a. Connaissances professionnelles |  |  |  |  |  |
 | – Planification des travauxMontage d’installations et d’appareils thermiques | 200 | 80 | 80 | 80 | 440 |
 | – Installation de conduites et de robinetteriesMontage d’émetteurs de chaleurMise en service d’installations thermiques | – | 120 | 120 | 120 | 360 |
 | Total Connaissances professionnelles | 200 | 200 | 200 | 200 | **800** |
@@ -135,7 +135,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -164,7 +164,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^7] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -182,7 +182,7 @@ Le plan de formation:
 
 # Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
-###### Art. 10[^8] Exigences posées aux formateurs
+###### Art. 10[^9] Exigences posées aux formateurs
 
 Les personnes ci-après remplissent les exigences posées aux formateurs:
 
@@ -270,7 +270,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3 | Mise en service d’installations thermiques | 10 % |
 | 4 | Entretien professionnel | 15 % |
 
-- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^10] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -377,7 +377,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 12 décembre 2007 sur la formation professionnelle initiale d’installatrice en chauffage / installateur en chauffage avec certificat fédéral de capacité (CFC)[^10] est abrogée.
+L’ordonnance du SEFRI du 12 décembre 2007 sur la formation professionnelle initiale d’installatrice en chauffage / installateur en chauffage avec certificat fédéral de capacité (CFC)[^12] est abrogée.
 
 ###### Art. 26 Dispositions transitoires et première application de dispositions particulières
 
@@ -396,8 +396,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2020.
 [^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^4]: RS 822.115
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^6]: RS 412.101.241
-[^7]: Le plan de formation du 1er juillet 2019 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^8]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 15 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 476).
-[^9]: RS 412.101.241
-[^10]: [RO 2008 111, 2017 7331 ch. I 50 et II 50]
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: Le plan de formation du 1er juillet 2019 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 15 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 476).
+[^10]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^11]: RS 412.101.241
+[^12]: [RO 2008 111, 2017 7331 ch. I 50 et II 50]
