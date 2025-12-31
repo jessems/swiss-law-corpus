@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.11"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/252767/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257080/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3049"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Personalgesetz * (Personalverordnung)
-Vom 19. Dezember 2000 (Stand 1. Januar 2025)
+Vom 19. Dezember 2000 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 5, § 6 Bst. b, c und e, § 13 Abs. 2, § 16 Abs. 2, § 19 Abs. 4,
 § 41 Abs. 4 und § 42 Abs. 3 des Gesetzes vom 25. September 19971) über die
@@ -4094,6 +4094,16 @@ geändert
 
 GS 2024.060
 
+09.12.2025
+
+01.01.2026
+
+Anhang I
+
+Inhalt geändert
+
+GS 2025.070
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -6825,6 +6835,16 @@ Inhalt geändert
 
 GS 2023.051
 
+Anhang I
+
+09.12.2025
+
+01.01.2026
+
+Inhalt geändert
+
+GS 2025.070
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -6891,10 +6911,12 @@ Versand/Botengänge
 
 Ausführende Funktion
 Die Aufgaben sind genau umschrieben
+
 Besondere Anforderungen
 − Fingerfertigkeit
 − Hand- und Sichtkoordination
 − Belastung durch monotone Arbeitsabläufe
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -6935,10 +6957,12 @@ Post abholen und verteilen
 
 Ausführende Funktion
 Die Aufgaben sind genau umschrieben
+
 Besondere Anforderungen
 − Fingerfertigkeit
 − Hand- und Sichtkoordination
 − Belastung durch monotone Arbeitsabläufe
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -6975,10 +6999,12 @@ Einfache Buchungsarbeiten
 
 Ausführende Funktion
 Die Aufgaben sind grösstenteils genau umschrieben
+
 Besondere Anforderungen
 − Fingerfertigkeit
 − Hand- und Sichtkoordination
 − Teilweise Belastung durch monotone Arbeitsabläufe
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7017,10 +7043,12 @@ Mitarbeit im Finanz- und Rechnungswesen
 
 Ausführende Funktion
 Die Aufgaben sind grösstenteils genau umschrieben
+
 Besondere Anforderungen
 − Fingerfertigkeit
 − Hand- und Sichtkoordination
 − Teilweise Belastung durch monotone Arbeitsabläufe
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7091,7 +7119,9 @@ Erlassen von Verfügungen und Treffen von Entscheiden in einem begrenzten Aufgab
 Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind umschrieben und müssen im Rahmen der Vorschriften selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7139,7 +7169,9 @@ Benutzerunterstützung
 Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind umschrieben und müssen im Rahmen der Vorschriften selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7208,7 +7240,9 @@ Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind teilweise nur allgemein umschrieben und müssen im Rahmen der Vorschriften
 selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7243,7 +7277,9 @@ Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind teilweise nur allgemein umschrieben und müssen im Rahmen der Vorschriften
 selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7264,6 +7300,17 @@ Sachbearbeitung 2 (mbA)
 
 Aufgaben - Selbständigkeit - Verantwortung
 Selbständiges Bearbeiten von anspruchsvollen administrativen Aufgaben
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+
 Beschaffen und Aufarbeiten von komplexen Unterlagen
 Vorbereiten von Entscheiden
 Ausfertigen von Verträgen
@@ -7278,22 +7325,13 @@ oder
 − Beurteilen von wirtschaftlichen Sachverhalten
 − Erlassen von Verfügungen und Treffen von Entscheiden in einem komplexen begrenzten
 Aufgabenbereich
-−
-−
-−
-−
-−
-−
-−
-−
-−
-−
-
 Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind teilweise nur allgemein umschrieben und müssen im Rahmen der Vorschriften
 selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7328,7 +7366,9 @@ Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind teilweise nur allgemein umschrieben und müssen im Rahmen der Vorschriften
 selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7371,7 +7411,9 @@ Fachliche und personelle Unterstellung einzelner Mitarbeiter/innen möglich, sow
 eigenen Sachbearbeitung erforderlich
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7410,7 +7452,9 @@ Fachliche und personelle Unterstellung einzelner Mitarbeiter/innen möglich, sow
 eigenen Sachbearbeitung erforderlich
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7432,6 +7476,14 @@ Sachbearbeitung 1 (wiss.)
 Aufgaben - Selbständigkeit - Verantwortung
 Selbständiges Bearbeiten von anspruchsvollen Aufgaben mit analytischen und konzeptionellen
 Problemstellungen
+−
+−
+−
+−
+−
+−
+−
+
 Verfassen von anspruchsvollen Konzepten, Berichten, Beschlüssen, Verfügungen und Normen
 Beschaffen und Aufarbeiten von komplexen Unterlagen
 Bestandesaufbau und -pflege von Dokumentationen
@@ -7441,20 +7493,14 @@ Auskunftserteilung
 Beratungstätigkeit
 oder
 − Errichten öffentlicher Urkunden
-−
-−
-−
-−
-−
-−
-−
-
 Ausführende Funktion oder Stabsfunktion
 Fachliche und personelle Unterstellung einzelner Mitarbeiter/innen möglich, soweit für die Erfüllung der
 eigenen Sachbearbeitung erforderlich
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7493,7 +7539,9 @@ Fachliche und personelle Unterstellung einzelner Mitarbeiter/innen möglich, sow
 eigenen Sachbearbeitung erforderlich
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7536,6 +7584,7 @@ Fachliche und personelle Unterstellung einzelner Mitarbeiter/innen möglich, sow
 eigenen Sachbearbeitung erforderlich
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden
+
 Besondere Anforderungen
 
 Hinweise
@@ -7561,6 +7610,15 @@ Sachbearbeitung 1 (wiss.)
 Aufgaben - Selbständigkeit - Verantwortung
 Selbständiges Bearbeiten von anspruchsvollen Aufgaben mit analytischen und konzeptionellen
 Problemstellungen
+−
+−
+−
+−
+−
+−
+−
+−
+
 Verfassen von anspruchsvollen Konzepten, Berichten, Beschlüssen, Verfügungen und Normen
 Beschaffen und Aufarbeiten von komplexen Unterlagen
 Führen von Verhandlungen
@@ -7571,22 +7629,14 @@ Forschungsarbeiten
 Fachwissenschaftliche Publikationen
 oder
 − Errichten komplexer öffentlicher Urkunden
-
-−
-−
-−
-−
-−
-−
-−
-−
-
 Ausführende Funktion oder Stabsfunktion
 Fachliche und personelle Unterstellung einzelner Mitarbeiter/innen möglich, soweit für die Erfüllung der
 eigenen Sachbearbeitung erforderlich
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7624,7 +7674,9 @@ Fachliche und personelle Unterstellung einzelner Mitarbeiter/innen möglich, sow
 eigenen Sachbearbeitung erforderlich
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7713,7 +7765,9 @@ Fachliche und personelle Unterstellung einzelner Mitarbeiter/innen möglich, sow
 eigenen Sachbearbeitung erforderlich
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7743,6 +7797,7 @@ darüber hinaus
 − Führen von eskalierten Verhandlungen
 − Interkantonale und interinstitutionelle Zusammenarbeit zur Weiterentwicklung von Fachinstrumenten
 und Fachstandards
+
 Leitende und ausführende Funktion
 Personelle und fachliche Unterstellung von Fachspezialist/innen
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
@@ -7755,6 +7810,7 @@ Hinweise
 - Bereichsleitung Finanzkontrolle
 
 Ausbildung - Erfahrung
+
 Bachelor und
 eidg. dipl. Wirtschaftsprüfer/in
 5 Jahre Berufserfahrung
@@ -7787,7 +7843,9 @@ Eigene Mitarbeit im Sachbereich
 
 Leitende und ausführende Funktion
 Die Aufgaben sind umschrieben und müssen im Rahmen der Vorschriften selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7826,7 +7884,9 @@ Mitwirken beim Abfassen von Entscheidgrundlagen
 
 Leitende und ausführende Funktion
 Die Aufgaben sind umschrieben und müssen im Rahmen der Vorschriften selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7869,7 +7929,9 @@ Anspruchsvolle Korrespondenz
 Leitende und ausführende Funktion
 Die Aufgaben sind teilweise nur allgemein umschrieben und müssen im Rahmen der Vorschriften
 selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7911,7 +7973,9 @@ Abfassen von Entscheiden
 
 Vorwiegend leitende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen teilweise selbständig erkannt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -7950,7 +8014,9 @@ Abfassen von Entscheiden
 
 Vorwiegend leitende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen teilweise selbständig erkannt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8004,11 +8070,13 @@ Aufgaben - Selbständigkeit - Verantwortung
 Ausführen manueller Hilfsarbeiten oder Mitarbeit im hauswirtschaftlichen Bereich
 Ausführende Funktion
 Die Aufgaben sind genau umschrieben
+
 Besondere Anforderungen
 − Sehr hohe körperliche Anforderungen oder hohe körperliche Anforderungen und erhöhte
 Geschicklichkeit
 − Stark erschwerte Umweltbedingungen (mehrere Einflüsse)
 − Hohe Beharrlichkeit (monotone Arbeiten)
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8035,10 +8103,12 @@ Ausführen manueller Arbeiten
 Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind genau umschrieben
+
 Besondere Anforderungen
 − Sehr hohe körperliche Anforderungen oder hohe körperliche Anforderungen und erhöhte
 Geschicklichkeit
 − Stark erschwerte Umweltbedingungen (mehrere Einflüsse)
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8072,11 +8142,13 @@ Mitarbeit im hauswirtschaftlichen Bereich
 Ausführende Funktion mit erhöhter Selbständigkeit und Verantwortung
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind grösstenteils genau umschrieben
+
 Besondere Anforderungen
 − Sehr hohe körperliche Anforderungen oder hohe körperliche Anforderungen und erhöhte
 Geschicklichkeit
 − Oft stark erschwerte Umweltbedingungen (mehrere Einflüsse)
 − Umgang mit Giften, Lösungsmitteln, Strahlen etc.
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8113,11 +8185,13 @@ Einfache administrative Arbeiten (z.B. Arbeitsrapporte, Materialbestellungen)
 Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind grösstenteils genau umschrieben
+
 Besondere Anforderungen
 − Sehr hohe körperliche Anforderungen oder hohe körperliche Anforderungen und erhöhte
 Geschicklichkeit
 − Erheblich erschwerte Umweltbedingungen (mehrere Einflüsse)
 − Umgang mit Giften, Lösungsmitteln, Strahlen etc.
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8153,6 +8227,7 @@ daraus
 Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind grösstenteils genau umschrieben
+
 Besondere Anforderungen
 −
 −
@@ -8194,8 +8269,10 @@ Informatikmitteln
 Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind grösstenteils genau umschrieben
+
 Besondere Anforderungen
 − Erhebliche Geschicklichkeit
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8246,6 +8323,7 @@ Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind umschrieben und müssen im Rahmen der Vorschriften/Richtlinien selbständig erledigt
 werden
+
 Besondere Anforderungen
 −
 −
@@ -8296,7 +8374,9 @@ Mitarbeit beim Verschieben und Ausbauen von Systemen und Veranlassen von Reparat
 Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich.
 Die Aufgaben sind umschrieben und müssen im Rahmen der Vorschriften selbständig erledigt werden.
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8335,8 +8415,10 @@ Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind umschrieben und müssen im Rahmen der Vorschriften/Richtlinien selbständig erledigt
 werden
+
 Besondere Anforderungen
 − Erhebliche Geschicklichkeit
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8386,6 +8468,7 @@ Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind teilweise nur allgemein umschrieben und müssen im Rahmen der
 Vorschriften/Richtlinien selbständig erledigt werden
+
 Besondere Anforderungen
 −
 −
@@ -8435,7 +8518,9 @@ Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind teilweise nur allgemein umschrieben und müssen im Rahmen der
 Vorschriften/Richtlinien selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8483,8 +8568,10 @@ Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind teilweise nur allgemein umschrieben und müssen im Rahmen der
 Vorschriften/Richtlinien selbständig erledigt werden
+
 Besondere Anforderungen
 − Erhöhte Geschicklichkeit
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8528,8 +8615,10 @@ Fachliche Führung auf der Baustelle
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind teilweise nur allgemein umschrieben und müssen im Rahmen der
 Vorschriften/Richtlinien selbständig erledigt werden
+
 Besondere Anforderungen
 − Baustellenbesuche
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8564,10 +8653,12 @@ Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind teilweise nur allgemein umschrieben und müssen im Rahmen der
 Vorschriften/Richtlinien selbständig erledigt werden
+
 Besondere Anforderungen
 − Hohe Geschicklichkeit
 − Erhöhte Anforderungen an die Sinnesorgane
 − Erschwerte Umweltbedingungen (mehrere Einflüsse)
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8604,7 +8695,9 @@ Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind teilweise nur allgemein umschrieben und müssen im Rahmen der
 Vorschriften/Richtlinien selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8654,8 +8747,10 @@ Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind teilweise nur allgemein umschrieben und müssen im Rahmen der
 Vorschriften/Richtlinien selbständig erledigt werden
+
 Besondere Anforderungen
 − Erhöhte Geschicklichkeit
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8692,7 +8787,9 @@ Ausführende Funktion
 Fachliche Unterstellung von Mitarbeiterinnen und Mitarbeitern möglich
 Die Aufgaben sind teilweise nur allgemein umschrieben und müssen im Rahmen der
 Vorschriften/Richtlinien selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8744,7 +8841,9 @@ Fachliche und personelle Unterstellung einzelner Mitarbeiterinnen und Mitarbeite
 Erfüllung der eigenen Sachbearbeitung erforderlich
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften/Richtlinien
 selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8780,7 +8879,9 @@ Fachliche und personelle Unterstellung einzelner Mitarbeiterinnen und Mitarbeite
 Erfüllung der eigenen Sachbearbeitung erforderlich
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften/Richtlinien
 selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8821,7 +8922,9 @@ Fachliche und personelle Unterstellung einzelner Mitarbeiterinnen und Mitarbeite
 Erfüllung der eigenen Sachbearbeitung erforderlich
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften/Richtlinien
 selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8875,7 +8978,9 @@ Fachliche und personelle Unterstellung einzelner Mitarbeiterinnen und Mitarbeite
 Erfüllung der eigenen Sachbearbeitung erforderlich
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften/Richtlinien
 selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8924,7 +9029,9 @@ Fachliche und personelle Unterstellung einzelner Mitarbeiterinnen und Mitarbeite
 Erfüllung der eigenen Sachbearbeitung erforderlich
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften/Richtlinien
 selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8958,9 +9065,11 @@ Administrative Arbeiten
 Leitende und ausführende Funktion
 Die Aufgaben sind umschrieben und müssen im Rahmen der Vorschriften/Richtlinien selbständig erledigt
 werden
+
 Besondere Anforderungen
 − Körperliche Belastbarkeit
 − Erheblich erschwerte Umweltbedingungen (mehrere Einflüsse)
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -8996,9 +9105,11 @@ Vermehrt administrative Arbeiten
 Leitende und ausführende Funktion
 Die Aufgaben sind umschrieben und müssen im Rahmen der Vorschriften/Richtlinien selbständig erledigt
 werden
+
 Besondere Anforderungen
 − Körperliche Belastbarkeit
 − Erheblich erschwerte Umweltbedingungen (mehrere Einflüsse)
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -9038,7 +9149,9 @@ Anspruchsvolle administrative Arbeiten
 Leitende und ausführende Funktion
 Die Aufgaben sind teilweise nur allgemein umschrieben und müssen im Rahmen der
 Vorschriften/Richtlinien selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -9081,7 +9194,9 @@ Budget- resp. Kostenverantwortung im eigenen Bereich
 Vorwiegend leitende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften/Richtlinien
 selbständig erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -9125,7 +9240,9 @@ Abfassen von Entscheiden
 
 Vorwiegend leitende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen teilweise selbständig erkannt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -9214,9 +9331,11 @@ Unterstützen des Fachpersonals bei der Pflege und Betreuung
 − Begleiten und Betreuen von Patientinnen und Patienten
 Ausführende Funktion
 Die Aufgaben sind genau umschrieben
+
 Besondere Anforderungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
 − Oft erschwerte Arbeitsbedingungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -9251,9 +9370,11 @@ Mitgestalten der Tagesinhalte
 
 Ausführende Funktion
 Die Aufgaben sind grösstenteils genau umschrieben
+
 Besondere Anforderungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
 − Oft erschwerte Umweltbedingungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -9288,9 +9409,11 @@ Mitgestalten der Tagesinhalte
 
 Ausführende Funktion
 Die Aufgaben sind grösstenteils genau umschrieben
+
 Besondere Anforderungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
 − Oft erschwerte Arbeitsbedingungen
+
 Hinweise
 − Pflegeassistenz/-hilfe mit speziellen Aufgaben
 
@@ -9328,9 +9451,11 @@ Mitgestalten der Tagesinhalte
 
 Ausführende Funktion
 Die Aufgaben sind grösstenteils genau umschrieben
+
 Besondere Anforderungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
 − Oft erschwerte Arbeitsbedingungen
+
 Hinweise
 − Pflegeassistenz/-hilfe mit speziellen Aufgaben
 
@@ -9359,9 +9484,11 @@ voraussehbarer Entwicklung und kontinuierlichem Verlauf
 Ausführende Funktion
 Die Aufgaben sind grösstenteils umschrieben
 Fachliche Unterstellung von Mitarbeiter/innen und Lernenden möglich
+
 Besondere Anforderungen
 − Erhebliche Abweichung von der normalen Arbeitszeiteinteilung
 − Oft erschwerte Arbeitsbedingungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -9389,9 +9516,11 @@ Fachliches Leiten einer Pflegegruppe im Langzeitpflege-Bereich
 − Interdisziplinäre Zusammenarbeit
 Vorwiegend ausführende Funktion
 Die Aufgaben sind grösstenteils genau umschrieben
+
 Besondere Anforderungen
 − Erhebliche Abweichung von der normalen Arbeitszeiteinteilung
 − Oft erschwerte Arbeitsbedingungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -9423,9 +9552,11 @@ in Krisensituationen
 Ausführende Funktion
 Die Aufgaben sind grösstenteils umschrieben
 Fachliche Unterstellung von Mitarbeiter/innen und Lernenden möglich
+
 Besondere Anforderungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
 − Oft erschwerte Arbeitsbedingungen
+
 Hinweise
 − Krankenschwester/-pfleger DI
 
@@ -9459,10 +9590,12 @@ oder
 Ausführende Funktion
 Die Aufgaben sind grösstenteils umschrieben
 Fachliche Unterstellung von Mitarbeiter/innen und Lernenden möglich
+
 Besondere Anforderungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
 − Oft erschwerte Arbeitsbedingungen
 − Erhebliche Verantwortung
+
 Hinweise
 − Krankenschwester/-pfleger DI in komplexen Pflegesituationen oder Spezialgebieten (z.B. Reha)
 
@@ -9498,10 +9631,12 @@ oder
 Ausführende Funktion
 Die Aufgaben sind grösstenteils umschrieben
 Fachliche Unterstellung von Mitarbeiter/innen und Lernenden möglich
+
 Besondere Anforderungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
 − Oft erschwerte Arbeitsbedingungen
 − Erhebliche Verantwortung
+
 Hinweise
 − Krankenschwester/-pfleger DII
 
@@ -9531,9 +9666,11 @@ Selbständiges Instrumentieren bei allen anfallenden Operationen
 Ausführende Funktion
 Die Aufgaben sind grösstenteils umschrieben
 Fachliche Unterstellung von Mitarbeiter/innen und Lernenden möglich
+
 Besondere Anforderungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
 − Oft erschwerte Arbeitsbedingungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -9566,10 +9703,12 @@ Medikamente, Beatmung, Herz-/Kreislaufunterstützung usw.)
 Ausführende Funktion
 Die Aufgaben sind grösstenteils umschrieben
 Fachliche Unterstellung von Mitarbeiter/innen und Lernenden möglich
+
 Besondere Anforderungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
 − Erhöhte körperliche und psychische Belastung
 − Oft erschwerte Arbeitsbedingungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -9604,10 +9743,12 @@ in Krisensituationen
 − Praktische Ausbildung von Lernenden
 Leitende und ausführende Funktion
 Die Aufgaben sind grösstenteils umschrieben
+
 Besondere Anforderungen
 − Erhebliche Verantwortung
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
 − Oft erschwerte Arbeitsbedingungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -9646,6 +9787,7 @@ oder
 Ausführende Funktion
 Die Aufgaben sind grösstenteils umschrieben
 Fachliche Unterstellung von Mitarbeiter/innen und Lernenden möglich
+
 Besondere Anforderungen
 −
 −
@@ -9683,10 +9825,12 @@ Leiten einer kleinen Gruppe eines Spezialdienstes in fachlicher, organisatorisch
 Leitende und ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden
+
 Besondere Anforderungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
 − Oft erschwerte Arbeitsbedingungen
 − Erhebliche Verantwortung
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -9724,7 +9868,9 @@ Projektleitung und Konzeptentwicklung
 Ausführende Funktion oder Stabsfunktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -9767,9 +9913,11 @@ Eigene Mitarbeit im Fachbereich
 Leitende und ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden
+
 Besondere Anforderungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
 − Erschwerte Arbeitsbedingungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -9818,9 +9966,11 @@ Sicherstellen der praktischen Ausbildung
 Leitende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden
+
 Besondere Anforderungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
 − Erschwerte Arbeitsbedingungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -9869,9 +10019,11 @@ Sicherstellen der praktischen Ausbildung
 Leitende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden
+
 Besondere Anforderungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
 − Erschwerte Arbeitsbedingungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -9920,10 +10072,12 @@ Verfassen von Berichten und Konzepten
 Leitende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden
+
 Besondere Anforderungen
 − Abweichung von der normalen Arbeitszeiteinteilung
 − Flexibilität und Belastbarkeit
 − Kommunikationsfähigkeit
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -9970,10 +10124,12 @@ Verfassen von Berichten und Konzepten
 Leitende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden
+
 Besondere Anforderungen
 − Abweichung von der normalen Arbeitszeiteinteilung
 − Flexibilität und Belastbarkeit
 − Kommunikationsfähigkeit
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10004,8 +10160,10 @@ Ausführen einfacher Arbeiten in einem medizinisch-technischen Bereich
 − Bestellen und Auffüllen von Material
 Ausführende Funktion
 Die Aufgaben sind genau umschrieben
+
 Besondere Anforderungen
 − Oft erschwerte Arbeitsbedingungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10033,8 +10191,10 @@ Spezialdiagnostik oder Labor)
 Ausführende Funktion
 Die Aufgaben sind grösstenteils genau umschrieben
 Fachliche Unterstellung von Mitarbeiter/innen möglich
+
 Besondere Anforderungen
 − Oft erschwerte Arbeitsbedingungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10067,9 +10227,11 @@ Einfache administrative Arbeiten
 
 Ausführende Funktion
 Die Aufgaben sind grösstenteils umschrieben
+
 Besondere Anforderungen
 − Erschwerte Arbeitsbedingungen
 − Einfühlungsvermögen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10099,9 +10261,11 @@ Karteiführung, Kassenabrechnung)
 − Inventarkontrolle
 Ausführende Funktion
 Die Aufgaben sind grösstenteils umschrieben
+
 Besondere Anforderungen
 − Erschwerte Arbeitsbedingungen
 − Abweichung von der normalen Arbeitszeiteinteilung
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10135,8 +10299,10 @@ Karteiführung, Kassenabrechnung)
 Ausführende Funktion
 Die Aufgaben sind grösstenteils umschrieben
 Fachliche Unterstellung von Mitarbeiter/innen
+
 Besondere Anforderungen
 − Erschwerte Arbeitsbedingungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10169,9 +10335,11 @@ Praktische und klinische Ausbildung von Lernenden
 
 Ausführende Funktion
 Die Aufgaben sind grösstenteils umschrieben
+
 Besondere Anforderungen
 − Oft erschwerte Arbeitsbedingungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10204,9 +10372,11 @@ Untersuchungen und Behandlungen
 Ausführende Funktion
 Die Aufgaben sind grösstenteils umschrieben
 Verantwortung für ein strahlenschutzgerechtes Arbeiten gemäss Strahlenschutzvorschriften
+
 Besondere Anforderungen
 − Oft erschwerte Arbeitsbedingungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10241,10 +10411,12 @@ Führen eines Fachgebietes
 
 Leitende und ausführende Funktion
 Die Aufgaben sind grösstenteils umschrieben
+
 Besondere Anforderungen
 − Oft erschwerte Arbeitsbedingungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
 − Erhebliche Verantwortung
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10280,9 +10452,11 @@ Rekrutierung
 Leitende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden
+
 Besondere Anforderungen
 − Erschwerte Arbeitsbedingungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10315,8 +10489,10 @@ Bestellen und Bereitstellen von Utensilien
 
 Ausführende Funktion
 Die Aufgaben sind genau umschrieben
+
 Besondere Anforderungen
 − Oft erschwerte Arbeitsbedingungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10352,8 +10528,10 @@ Patienten)
 
 Ausführende Funktion
 Die Aufgaben sind grösstenteils genau umschrieben
+
 Besondere Anforderungen
 − Oft erschwerte Arbeitsbedingungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10384,8 +10562,10 @@ oder
 Therapie nach ärztlicher Verordnung
 Ausführende Funktion
 Die Aufgaben sind grösstenteils umschrieben
+
 Besondere Anforderungen
 − Erschwerte Arbeitsbedingungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10413,8 +10593,10 @@ passiven Therapie
 Leitende und ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
 selbständig erledigt werden
+
 Besondere Anforderungen
 − Erschwerte Arbeitsbedingungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10453,9 +10635,11 @@ Erteilen von Unterricht an der Schule für Spitalberufe
 Ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
 selbständig erledigt werden
+
 Besondere Anforderungen
 − Oft erschwerte Arbeitsbedingungen
 − Abweichung von der normalen Arbeitszeiteinteilung
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10501,8 +10685,10 @@ Praktische Ausbildung von Ergotherapie-Schülerinnen und -Schülern
 Ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
 selbständig erledigt werden
+
 Besondere Anforderungen
 − Erschwerte Arbeitsbedingungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10549,9 +10735,11 @@ Anleiten und Beraten von Bezugspersonen
 Ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
 selbständig erledigt werden
+
 Besondere Anforderungen
 − Erschwerte Arbeitsbedingungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10600,9 +10788,11 @@ Leiten einer Gruppe
 Ausführende und leitende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
 selbständig erledigt werden
+
 Besondere Anforderungen
 − Erschwerte Arbeitsbedingungen
 − Erhebliche Verantwortung
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10642,9 +10832,11 @@ Anleitung und Beratung von Bezugspersonen
 Leitende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
 selbständig erledigt werden
+
 Besondere Anforderungen
 − Erschwerte Arbeitsbedingungen
 − Erhöhte Abweichung von der normalen Arbeitszeiteinteilung
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10686,10 +10878,12 @@ Interdisziplinäre Zusammenarbeit
 Ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
 selbständig erledigt werden
+
 Besondere Anforderungen
 − Belastbarkeit
 − Umgang mit Kindern, Jugendlichen und Erwachsenen in schwierigen Situationen
 − Erhebliche Verantwortung
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10731,9 +10925,11 @@ Durchführen von Supervision
 Leitende und ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
 selbständig erledigt werden
+
 Besondere Anforderungen
 − Belastbarkeit
 − Umgang mit schwierigen Kindern, Jugendlichen und Erwachsenen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10771,6 +10967,7 @@ Leiten von Projekten
 Ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
 selbständig erledigt werden
+
 Besondere Anforderungen
 −
 −
@@ -10822,6 +11019,7 @@ Ausbildungstätigkeit
 Vorwiegend ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
 selbständig erledigt werden
+
 Besondere Anforderungen
 −
 −
@@ -10880,6 +11078,7 @@ Qualitätssicherung
 Leitende und ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
 selbständig erledigt werden
+
 Besondere Anforderungen
 −
 −
@@ -10924,8 +11123,11 @@ Anleiten von Praktikantinnen und Praktikanten
 Ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
 selbständig erledigt werden
+
 Organisatorische Eingliederung
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -10961,8 +11163,11 @@ Anleiten von Praktikantinnen und Praktikanten
 Leitende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
 selbständig erledigt werden
+
 Organisatorische Eingliederung
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -11001,9 +11206,11 @@ Ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
 selbständig erledigt werden
 Fachliche Unterstellung von Mitarbeiter/innen möglich
+
 Besondere Anforderungen
 − Erhebliche Verantwortung und psychische Beanspruchung
 − Abweichung von der normalen Arbeitszeiteinteilung
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -11039,8 +11246,10 @@ Kontrollaufgaben zur Gewährleistung der Sicherheit
 Ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
 selbständig erledigt werden
+
 Besondere Anforderungen
 − Erhebliche Verantwortung und psychische Beanspruchung
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -11079,9 +11288,11 @@ Fachpersonen und Institutionen
 Die Aufgaben sind nur allgemein umschrieben und müssen nach den Vorgaben der jeweiligen Schulstufe
 und -organisation, des Stufenlehrplans, des Schulprogramms und des Berufsauftrags selbständig gelöst
 werden.
+
 Besondere Anforderungen
 − Ausgeprägte Team- und Kommunikationsfähigkeit
 − Hohe psychische und emotionale Kompetenzen sowie Belastbarkeit
+
 Hinweise
 − Integrative Spezielle Förderung (ISF) und Separative Spezielle Förderung (EK, KK) an Regelschulen
 
@@ -11131,10 +11342,12 @@ Ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
 selbständig erledigt werden
 Fachliche Unterstellung von Mitarbeiter/innen möglich
+
 Besondere Anforderungen
 − Erhebliche Verantwortung
 − Umgang mit bedrohlichen Situationen
 − Grosse psychische Beanspruchung
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -11182,10 +11395,12 @@ Vorwiegend ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
 selbständig erledigt werden
 Fachliche Unterstellung von Mitarbeiter/innen möglich
+
 Besondere Anforderungen
 − Erhebliche Verantwortung und psychische Beanspruchung
 − Umgang mit bedrohlichen Situationen
 − Allenfalls Spezialkenntnisse in einem Fachgebiet
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -11209,6 +11424,7 @@ Struktur und Arbeitswert ähnlichen Funktionen. Sie konkretisieren die einzelnen
 im Einreihungsplan. Als Funktionskette wird eine Zeile im Einreihungsplan bezeichnet.
 Im Bildungswesen werden die Modellumschreibungen durch die Verordnung über die
 Lehrerinnen- und Lehrerfunktionen weiter konkretisiert.
+
 401
 402
 405
@@ -11322,12 +11538,15 @@ Förderdiagnostik
 − Beurteilung, Begleitung und Beratung der Schüler/innen mit Förderbedarf
 − Organisation und Durchführung von Klassenaktivitäten, Mitwirkung an Fachbereichsaufgaben
 − Beratung der Erziehungsberechtigten von Schüler/innen mit Förderbedarf
+
 Die Aufgaben sind nur allgemein umschrieben und müssen nach den Vorgaben der jeweiligen Schulstufe
 und -organisation, des Stufenlehrplans, des Schulprogramms und des Berufsauftrags selbständig gelöst
 werden.
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Verantwortung für Schüler/innen mit speziellem Förderbedarf
+
 Hinweise
 − Integrative Spezielle Förderung (ISF) und Separative Spezielle Förderung (EK, KK) an Regelschulen
 
@@ -11372,12 +11591,15 @@ Förderdiagnostik
 − Beurteilung, Begleitung und Beratung der Schüler/innen mit Förderbedarf
 − Organisation und Durchführung von Klassenaktivitäten, Mitwirkung an Fachbereichsaufgaben
 − Beratung der Erziehungsberechtigten von Schüler/innen mit Förderbedarf
+
 Die Aufgaben sind nur allgemein umschrieben und müssen nach den Vorgaben der jeweiligen Schulstufe
 und -organisation, des Stufenlehrplans, des Schulprogramms und des Berufsauftrags selbständig gelöst
 werden.
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Verantwortung für Schüler/innen mit speziellem Förderbedarf
+
 Hinweise
 − Integrative Spezielle Förderung (ISF) und Separative Spezielle Förderung (EK, KK) an Regelschulen
 
@@ -11440,6 +11662,7 @@ Ausbildung - Erfahrung
 − Master of Arts in Secondary Education integrierte Ausbildung mit Abschluss in 3 Fächern
 oder konsekutive Ausbildung mit mind. 2 Fächern und
 4 Jahre Berufserfahrung
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2019
@@ -11466,10 +11689,13 @@ Vorwiegend ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
 selbständig erledigt werden.
 Fachliche Unterstellung von Mitarbeiter/innen möglich.
+
 Organisatorische Eingliederung
 − Dem Amt für Kind, Jugend und Behindertenangebote (AKJB) unterstellt
+
 Besondere Anforderungen
 − Erhebliche Verantwortung und psychische Beanspruchung
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -11512,13 +11738,16 @@ Schüler
 Ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen nach den Vorgaben des Stufenlehrplanes, des
 Schulprogramms und des Berufsauftrages selbständig gelöst werden.
+
 Organisatorische Eingliederung
 − Der Schulleitung unterstellt
+
 Besondere Anforderungen
 − Stufenspezifische Verantwortung für die Schüler/innen im Rahmen der Obhutspflicht
 − Ausgeprägte Kommunikationsfähigkeit gegenüber Eltern
 Hinweise
 − Klassen-/Fachlehrperson Gymnasium/FMS
+
 Ausbildung - Erfahrung
 − Master im Unterrichtsfach bzw. in den Unterrichtsfächern und
 Lehrdiplom für Maturitätsschulen (1 Jahr) und
@@ -11556,6 +11785,7 @@ Unterricht
 Ausführende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen nach den Vorgaben des Stufenlehrplanes, des
 Schulprogramms und des Berufsauftrages selbständig gelöst werden.
+
 Organisatorische Eingliederung
 − Der Schulleitung unterstellt
 Besondere Anforderungen
@@ -11564,6 +11794,7 @@ Besondere Anforderungen
 Hinweise
 − Lehrperson im Instrumentalunterricht
 − Lehrperson für Integrative Förderung
+
 Ausbildung – Erfahrung
 − Master im Unterrichtsfach bzw. in den Unterrichtsfächern und
 Lehrdiplom für Maturitätsschulen (1 Jahr) und
@@ -11589,9 +11820,11 @@ Fachkonferenzen
 − Hinführen zum Diplom oder Maturitätsabschluss
 Die Anforderungen sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig
 gelöst werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -11626,9 +11859,11 @@ Fachkonferenzen
 − Hinführen zum Berufsabschluss
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
 werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -11665,9 +11900,11 @@ Fachkonferenzen
 − Hinführen zum Berufsabschluss
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
 werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -11704,9 +11941,11 @@ Fachkonferenzen
 − Hinführen zum Berufsabschluss
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
 werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 − Unterrichtserteilung in Sport und mind. in einem wissenschaftlichen Fach (mind. 25 % wissenschaftlich)
 − Pensenspezifische Bezahlung
@@ -11747,9 +11986,11 @@ Fachkonferenzen
 − Hinführen zum Berufsabschluss
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
 werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 − Fachspezifische Pflichtstunden
 Sport vgl. Personaldekret § 5
@@ -11788,9 +12029,11 @@ Fachkonferenzen
 − Hinführen zum Berufsabschluss
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
 werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -11826,9 +12069,11 @@ Fachkonferenzen
 − Hinführen zum Berufsabschluss
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
 werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -11863,9 +12108,11 @@ Fachkonferenzen
 − Hinführen zum Berufsabschluss
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
 werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -11900,9 +12147,11 @@ Fachkonferenzen
 − Hinführen zum Berufsabschluss
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
 werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 − Unterrichtserteilung in Sport und in mind. einem wissenschaftlichen Fach (mind. 25 % wissenschaftlich)
 − Pensenspezifische Bezahlung
@@ -11941,9 +12190,11 @@ Fachkonferenzen
 − Tätigkeit im Umfeld der Schule: Elternabende, Sprechstunden, etc.
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
 werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -11967,6 +12218,51 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 124
 
+Lehrperson Brückenangebote und IAV SEK II
+
+409 J.10
+
+Aufgaben - Selbständigkeit – Verantwortung
+Planen und Durchführen von Unterricht im Zentrum Brückenangebote und IAV Sek II
+- Förderung der Jugendlichen auf den vier Förderebenen (Berufswahlprozess, schulische Bildung,
+Persönlichkeitsentwicklung, Praxislernen)
+- Führen einer Schulklasse sowie Planung, Durchführung, Nachbereitung des Unterrichts
+- Mitwirken bei der Erarbeitung von Lehrplänen, sowie der Durchführung von Lehrerinnen/Lehrer- und
+Fachkonferenzen
+- Mitgestalten der Zusammenarbeit mit internen und externen Beratungsstellen sowie Fachgruppen
+- Mitwirkung an Gesamtaufgaben und Aktivitäten der Schule
+- Fallführung und Falldokumentation; Erstellen der Zwischen- und Abschlussberichte
+- Information und Koordination aller Anspruchsgruppen wie Eltern, Beistände, Betreuende, Sozialdienste,
+Institutionen
+
+Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
+werden
+
+Besondere Anforderungen
+-
+
+Teamfähigkeit, Kommunikationsstärke
+Hohe Sensibilität, Belastbarkeit und Resilienz im Umgang mit Jugendlichen mit Herausforderungen im
+Übergang in die Arbeitswelt
+
+Hinweise
+- Klassen- und Fachlehrperson Brückenangebote und IAV SEK II
+
+Ausbildung-Erfahrung
+- Lehrdiplom Sekundarstufe I (Master of Arts in Secondary Education) oder Lehrdiplom Sek II
+4 Jahre Berufserfahrung
+
+Pflichtstunden pro Woche
+−
+
+vgl. Personaldekret § 5
+
+Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
+
+01/2026
+
+S. 125
+
 Handelsschule/KV M-Strang
 
 410 A.09
@@ -11981,9 +12277,11 @@ Fachkonferenzen
 − Hinführen zum Berufsabschluss
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
 werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 M-Strang:
 − Berufsmittelschule
@@ -12008,7 +12306,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 125
+S. 126
 
 Handelsschule/KV M-Strang Sport und wiss. Fach
 
@@ -12025,9 +12323,11 @@ Fachkonferenzen
 − Hinführen zum Berufsabschluss
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
 werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 M-Strang:
 − Berufsmittelschule
@@ -12056,7 +12356,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 126
+S. 127
 
 Handelsschule/KV E-Strang
 
@@ -12072,9 +12372,11 @@ Fachkonferenzen
 − Hinführen zum Berufsabschluss
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
 werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 E-Strang:
 − Kaufmännische Berufslehre
@@ -12100,7 +12402,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 127
+S. 128
 
 Handelsschule/KV E-Strang Sport und wiss. Fach
 
@@ -12117,9 +12419,11 @@ Fachkonferenzen
 − Hinführen zum Berufsabschluss
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
 werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 Unterrichtserteilung an
 − Kaufmännische Berufslehre
@@ -12149,7 +12453,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 128
+S. 129
 
 Handelsschule/KV G-Strang
 
@@ -12165,9 +12469,11 @@ Fachkonferenzen
 − Hinführen zum Berufsabschluss
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
 werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 G-Strang:
 − Verkaufslehre
@@ -12195,7 +12501,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 129
+S. 130
 
 Handelsschule/KV G-Strang
 
@@ -12211,9 +12517,11 @@ Fachkonferenzen
 − Hinführen zum Berufsabschluss
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
 werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 G-Strang:
 − Verkaufsanlehre
@@ -12235,7 +12543,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 130
+S. 131
 
 Handelsschule/KV G-Strang
 
@@ -12251,9 +12559,11 @@ Fachkonferenzen
 − Hinführen zum Berufsabschluss
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
 werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 G-Strang:
 − Bürokommunikation
@@ -12276,7 +12586,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 131
+S. 132
 
 Handelsschule/KV G-Strang Sport und wiss. Fach
 
@@ -12293,9 +12603,11 @@ Fachkonferenzen
 − Hinführen zum Berufsabschluss
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig gelöst
 werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 − Fachspezifische Pflichtstunden
 Sport Pflichtstunden vgl. Personaldekret § 5
@@ -12317,7 +12629,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 132
+S. 133
 
 Handelsschule/KV Kunst
 
@@ -12333,9 +12645,11 @@ Fachkonferenzen
 − Hinführen zum Berufsabschluss
 Die Anforderungen sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig
 gelöst werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -12355,7 +12669,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 133
+S. 134
 
 Handelsschule/KV Warenkunde
 
@@ -12371,46 +12685,11 @@ Fachkonferenzen
 − Hinführen zum Berufsabschluss
 Die Anforderungen sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig
 gelöst werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
-Hinweise
 
-Ausbildung - Erfahrung
-−
-
-Kfm. Lehre oder gleichwertig
-Fachlich-pädagogische Ausbildung 3 Sem. berufsbegleitend 1,5 Tg/Wo und
-5 Jahre Berufserfahrung
-
-Pflichtstunden pro Woche
-−
-
-vgl. Personaldekret § 5
-
-Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
-
-12/2020
-
-S. 134
-
-Handelsschule/KV Verkaufskunde
-
-410 K.13
-
-Aufgaben - Selbständigkeit - Verantwortung
-Planen und Durchführen von Unterricht in einem begrenzten Fachgebiet
-− Führen einer Schulklasse als Klassenlehrerin oder Klassenlehrer
-− Mitwirken bei der Erarbeitung von Lehrplänen, sowie der Durchführung von Lehrerinnen/Lehrer- und
-Fachkonferenzen
-− Mitwirken an Aktivitäten der Schule
-− Tätigkeit im Umfeld der Schule: Elternabende, Sprechstunden, etc.
-− Hinführen zum Berufsabschluss
-Die Anforderungen sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig
-gelöst werden
-Besondere Anforderungen
-− Teamfähigkeit
-− Korrekter Umgang mit Jugendlichen
 Hinweise
 
 Ausbildung - Erfahrung
@@ -12431,6 +12710,45 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 135
 
+Handelsschule/KV Verkaufskunde
+
+410 K.13
+
+Aufgaben - Selbständigkeit - Verantwortung
+Planen und Durchführen von Unterricht in einem begrenzten Fachgebiet
+− Führen einer Schulklasse als Klassenlehrerin oder Klassenlehrer
+− Mitwirken bei der Erarbeitung von Lehrplänen, sowie der Durchführung von Lehrerinnen/Lehrer- und
+Fachkonferenzen
+− Mitwirken an Aktivitäten der Schule
+− Tätigkeit im Umfeld der Schule: Elternabende, Sprechstunden, etc.
+− Hinführen zum Berufsabschluss
+Die Anforderungen sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig
+gelöst werden
+
+Besondere Anforderungen
+− Teamfähigkeit
+− Korrekter Umgang mit Jugendlichen
+
+Hinweise
+
+Ausbildung - Erfahrung
+−
+
+Kfm. Lehre oder gleichwertig
+Fachlich-pädagogische Ausbildung 3 Sem. berufsbegleitend 1,5 Tg/Wo und
+5 Jahre Berufserfahrung
+
+Pflichtstunden pro Woche
+−
+
+vgl. Personaldekret § 5
+
+Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
+
+12/2020
+
+S. 136
+
 Jugendmusikschule
 
 411 A.12
@@ -12442,9 +12760,11 @@ Planen und Durchführen von Unterricht in einem begrenzten Fachgebiet
 − Tätigkeit im Umfeld der Schule: Elternabende, Sprechstunden, etc.
 Die Anforderungen sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig
 gelöst werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -12463,7 +12783,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 136
+S. 137
 
 Kantonale Technikerschule
 
@@ -12485,9 +12805,11 @@ Tätigkeit im Umfeld der Schule: Elternabende, Sprechstunden, etc.
 
 Die Anforderungen sind nur allgemein umschrieben und müssen im Rahmen des Lehrplanes selbständig
 gelöst werden
+
 Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
+
 Hinweise
 Für die ersten 4 Unterrichtsstunden wird ein Zuschlag von 25 % bezahlt
 
@@ -12506,7 +12828,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 137
+S. 138
 
 Logopädie für den Vorschul- und Schulbereich
 
@@ -12523,6 +12845,7 @@ Einzel- oder Gruppensettings
 − Beraten der Erziehungsberechtigten, des schulischen Umfelds, der Klassen- und Regellehrpersonen
 sowie der Schulleitungen
 − Interdisziplinäre Zusammenarbeit mit Klassen- und Regellehrpersonen
+
 Besondere Anforderungen
 
 Hinweise
@@ -12544,7 +12867,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2023
 
-S. 138
+S. 139
 
 Psychomotorik
 
@@ -12565,6 +12888,7 @@ Einbezug des individuellen Umfeldes in die Abklärungs- und Therapiemassnahmen
 
 Besondere Anforderungen
 − Einfühlungsvermögen
+
 Hinweise
 − Die Arbeitsbedingungen, insbesondere Arbeitszeit und Ferienregelung, richten sich nach dem
 jeweiligen Arbeitgeber/Betrieb
@@ -12586,7 +12910,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 139
+S. 140
 
 Auszug Einreihungsplan
 Funktionsbereich 5: Justiz
@@ -12599,27 +12923,26 @@ Modellumschreibung beschrieben. Die unbeschriebenen Richtpositionen werden angew
 wenn eine Funktion das Niveau einer tiefer eingereihten Funktion klar überschreitet, aber das
 Niveau der nächsten höheren Funktion in derselben Funktionskette nicht erreicht. Als
 Funktionskette wird eine Zeile im Einreihungsplan bezeichnet.
+
 501 (a) Untersuchungsfunktion
 501 (b) Untersuchungsfunktion (WK)1
 504 (a) Staatsanwalt/-anwältin
 504 (b) Staatsanwalt/-anwältin (WK)
-504 (c) Staatsanwalt/-anwältin (GK/RV/StB) 2
+504 (c) Staatsanwalt/-anwältin (GK/RV/StB)2
 505
 Gerichtsschreiber/in
 506
 Gerichtspräsident/in 1. Instanz
 
 1 Wirtschaftskriminalität
-
 2 Geschwindigkeitskontrollen/Richterliche Verbote/Strafbefehle
 
 Version 12/2020 ersetzt Version 03/2014
-
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 140
+S. 141
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion I
@@ -12639,11 +12962,14 @@ Rechtshilfeersuchen
 Verfügungen
 Ausführende Funktion
 Die Aufgaben sind allgemein umschrieben und müssen grösstenteils selbständig erkannt werden
+
 Organisatorische Eingliederung
 − Dem vorgesetzten Staatsanwalt/der vorgesetzten Staatsanwältin unterstellt
+
 Besondere Anforderungen
 − Abweichung von der normalen Arbeitszeiteinteilung
 − Belastbarkeit
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -12656,7 +12982,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 141
+S. 142
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion II
@@ -12666,7 +12992,7 @@ Untersuchungsfunktion II
 Aufgaben - Selbständigkeit - Verantwortung
 Führen von Strafuntersuchungen von vorwiegend einfachen und mittleren Verfahren in Zusammenarbeit
 mit dem zuständigen Staatsanwalt, der zuständigen Staatsanwältin, bei mittleren und grösseren,
-komplexen Verfahren mit erhöhter Unterstützung durch zuständige/n Staatsanwältin/ -anwalt
+komplexen Verfahren mit erhöhter Unterstützung durch zuständige/n Staatsanwältin/-anwalt
 − Verfahrensplanung in Zusammenarbeit mit zuständiger/m Staatsanwältin/-anwalt
 − Einvernahme von Verfahrensbeteiligten
 − Ermittlungsaufträge an die Polizei, Verfügung von Beweiserhebungen, Expertiseaufträgen, Stellen von
@@ -12680,12 +13006,15 @@ Kostendeposita. Insbesondere auch Haftanträge beim Zwangsmassnahmengericht und 
 Vertretung dieser vor Gericht.
 Vorwiegend ausführende Funktion
 Die Aufgaben sind allgemein umschrieben und müssen grösstenteils selbständig erkannt werden
+
 Organisatorische Eingliederung
 − Dem vorgesetzten Staatsanwalt/der vorgesetzten Staatsanwältin unterstellt
+
 Besondere Anforderungen
 − Abweichung von der normalen Arbeitszeiteinteilung
 − Belastbarkeit
 − Leisten von Pikettdienst
+
 Hinweise
 
 Ausbildung – Erfahrung
@@ -12699,7 +13028,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 142
+S. 143
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion WK I
@@ -12720,11 +13049,14 @@ Rechtshilfeersuchen
 − Vorbereitung von Strafbefehlen, Einstellungs- und sonstigen Verfügungen
 Vorwiegend ausführende Funktion
 Die Aufgaben sind allgemein umschrieben und müssen grösstenteils selbstständig erkannt werden
+
 Organisatorische Eingliederung
 − Dem vorgesetzten Staatsanwalt/der vorgesetzten Staatsanwältin unterstellt
+
 Besondere Anforderungen
 − Abweichung von der normalen Arbeitszeiteinteilung
 − Belastbarkeit
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -12737,7 +13069,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 143
+S. 144
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion III
@@ -12760,12 +13092,15 @@ Kostendeposita. Insbesondere auch Haftanträge beim Zwangsmassnahmengericht und 
 Vertretung dieser vor Gericht.
 Vorwiegend ausführende Funktion
 Die Aufgaben sind allgemein umschrieben und müssen grösstenteils selbstständig erkannt werden
+
 Organisatorische Eingliederung
 − Dem vorgesetzten Staatsanwalt/der vorgesetzten Staatsanwältin unterstellt
+
 Besondere Anforderungen
 − Abweichung von der normalen Arbeitszeiteinteilung
 − Belastbarkeit
 − Leisten von Pikettdienst
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -12779,7 +13114,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 144
+S. 145
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion WK II
@@ -12801,14 +13136,19 @@ Rechtshilfeersuchen
 − Wirtschaftliche Finanz- und Controllinganalysen
 Vorwiegend ausführende Funktion
 Die Aufgaben sind allgemein umschrieben und müssen grösstenteils selbstständig erkannt werden
+
 Organisatorische Eingliederung
 − Dem vorgesetzten Staatsanwalt/der vorgesetzten Staatsanwältin unterstellt
+
 Besondere Anforderungen
 − Abweichung von der normalen Arbeitszeiteinteilung
 − Belastbarkeit
+
 Hinweise
 
 Ausbildung - Erfahrung
+−
+
 Master (Rechtswissenschaften),
 Zusatzausbildung (Stufe MAS im Bereich Rechnungswesen/Revision/Controlling) und
 3 Jahre Berufserfahrung
@@ -12817,13 +13157,11 @@ oder
 juristische Zusatzausbildung (Stufe MAS in Recht) und
 3 Jahre Berufserfahrung
 
-−
-
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 145
+S. 146
 
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin I
@@ -12880,7 +13218,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 146
+S. 147
 
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin II
@@ -12937,7 +13275,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 147
+S. 148
 
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin GK/RV/StB
@@ -12995,7 +13333,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 148
+S. 149
 
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin III
@@ -13044,6 +13382,7 @@ Besondere Anforderungen
 − Belastbarkeit
 − Leisten von Pikettdienst
 Hinweise
+
 Ausbildung – Erfahrung
 − Master (Rechtswissenschaften, in Ausnahmefällen gleichwertige, fachbezogene Ausbildung),
 Zusatzausbildung oder gleichwertige Erfahrung im Führungsbereich und
@@ -13052,7 +13391,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 149
+S. 150
 
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin WK
@@ -13099,6 +13438,8 @@ Besondere Anforderungen
 − Exponierte Stellung (Öffentlichkeit)
 Hinweise
 Ausbildung – Erfahrung
+−
+
 Master (Rechtswissenschaften),
 Zusatzausbildung Stufe MAS (Bereich Rechnungswesen/Revision/Controlling) und
 2 Jahre Berufserfahrung
@@ -13107,13 +13448,11 @@ oder
 Zusatzausbildung Stufe MAS (Bereich Rechtswissenschaften) und
 2 Jahre Berufserfahrung
 
-−
-
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 150
+S. 151
 
 Funktionskette: Gerichtsschreiber/in
 Gerichtsschreiber/in 1
@@ -13146,8 +13485,11 @@ Vorwiegend ausführende Funktion
 Fachliche Unterstellung einzelner Mitarbeiter/innen möglich
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden.
+
 Organisatorische Eingliederung
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -13160,7 +13502,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 151
+S. 152
 
 Funktionskette: Gerichtsschreiber/in
 Gerichtsschreiber/in 2
@@ -13201,8 +13543,11 @@ Vorwiegend ausführende Funktion
 Fachliche Unterstellung einzelner Mitarbeiter/innen möglich
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden.
+
 Organisatorische Eingliederung
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -13215,7 +13560,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 152
+S. 153
 
 Funktionskette: Gerichtsschreiber/in
 Gerichtsschreiber/in 2. Instanz
@@ -13242,8 +13587,11 @@ stellvertretungsweise
 Ausführende und leitende Funktion
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden.
+
 Organisatorische Eingliederung
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -13255,7 +13603,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 153
+S. 154
 
 Funktionskette: Gerichtspräsident/in 1. Instanz
 Gerichtspräsident/in 1. Instanz
@@ -13289,11 +13637,14 @@ Vertretung in Projekten und Fachgremien / Leitung von Projekten
 Leitende und ausführende Funktion
 Im Rahmen der gesetzlichen Grundlagen müssen die Aufgaben selbständig erkannt, formuliert und gelöst
 werden
+
 Organisatorische Eingliederung
+
 Besondere Anforderungen
 − Exponierte Stellung (Öffentlichkeit)
 − Belastbarkeit
 − Umfassendes Fachwissen, auch interdisziplinär
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -13307,7 +13658,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 154
+S. 155
 
 Auszug Einreihungsplan
 Funktionsbereich 6: Polizei
@@ -13350,7 +13701,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 155
+S. 156
 
 Funktionskette: Polizeiaspirant/-in
 Polizeiaspirant/-in
@@ -13361,10 +13712,13 @@ Aufgaben - Selbständigkeit - Verantwortung
 − Teilnahme am Unterricht der Polizeischule
 − Bestehen sämtlicher Zwischenprüfungen und der Schlussprüfung im theoretischen und praktischen Teil
 gemäss Ausbildungskonzept
+
 Organisatorische Eingliederung
 − Der Leitung Ausbildungsabteilung unterstellt
+
 Besondere Anforderungen
 Abweichung von der normalen Arbeitszeiteinteilung
+
 Hinweise
 − Aspirant/in
 − Polizeiliche Sicherheitsassistenz während der Ausbildung
@@ -13380,7 +13734,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
 
-S. 156
+S. 157
 
 Funktionskette: Polizeiliche Sachbearbeitung
 Inspektor-/in III
@@ -13410,11 +13764,14 @@ Hilfeleisten und Beraten
 Einsätze bei friedlichem und unfriedlichem Ordnungsdienst
 
 Die Aufgaben und Verantwortungen sind in der Stellenbeschreibung konkretisiert
+
 Organisatorische Eingliederung
 − Der Gruppen-, Dienst- oder Postenleitung unterstellt
+
 Besondere Anforderungen
 − Abweichung von der normalen Arbeitszeiteinteilung
 − Leisten von Pikettdienst
+
 Hinweise
 − Inspektor/in III
 
@@ -13429,7 +13786,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
 
-S. 157
+S. 158
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Polizeiliche Sicherheitsassistenz II
@@ -13454,6 +13811,8 @@ Mitwirkung
 
 im
 
+-
+
 Polizeiliche Vorführungen
 Gefangenentransporte und Gerichtsvorführungen
 Gemeindepolizeiliche Aufgaben
@@ -13462,12 +13821,12 @@ Einzug von Kontrollschildern usw.)
 - Unterstützung bei verkehrspolizeilichen Einsätzen, Begleitung von Ausnahmetransporten
 - Einsätze im Ordnungsdienst
 - Allgemeine Unterstützung der Polizei
--
-
 Die Aufgaben und Verantwortungen sind in der Stellenbeschreibung konkretisiert
+
 Organisatorische Eingliederung
 − Die Funktion ist in der Hauptabteilung Sicherheit & Ordnung einer vorgesetzten Linienstelle
 angegliedert
+
 Besondere Anforderungen
 −
 −
@@ -13492,7 +13851,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
 
-S. 158
+S. 159
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Inspektor-/in III
@@ -13526,11 +13885,14 @@ Hilfeleisten und Beraten
 Einsätze bei friedlichem und unfriedlichem Ordnungsdienst
 
 Die Aufgaben und Verantwortungen sind in der Stellenbeschreibung konkretisiert
+
 Organisatorische Eingliederung
 − Der Gruppen-, Dienst- oder Postenleitung unterstellt
+
 Besondere Anforderungen
 − Abweichung von der normalen Arbeitszeiteinteilung
 − Leisten von Pikettdienst
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -13544,7 +13906,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
 
-S. 159
+S. 160
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Polizeiliche Sicherheitsassistenz I
@@ -13567,9 +13929,11 @@ Einsätze im unfriedlichen Ordnungsdienst
 Erweiterte allgemeine Unterstützung der Polizei
 
 Die Aufgaben und Verantwortungen sind in der Stellenbeschreibung konkretisiert
+
 Organisatorische Eingliederung
 − Die Funktion ist in der Hauptabteilung Sicherheit & Ordnung einer vorgesetzten Linienstelle
 angegliedert
+
 Besondere Anforderungen
 −
 −
@@ -13594,7 +13958,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
 
-S. 160
+S. 161
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Inspektor-/in II
@@ -13606,39 +13970,14 @@ Wie LB 17, zusätzlich
 − Selbständiges Bearbeiten von Spezialaufgaben
 − Führen einer Fahrzeugbesatzung
 Die Aufgaben und Verantwortungen sind in der Stellenbeschreibung konkretisiert
+
 Organisatorische Eingliederung
 − Der Gruppen-, Dienst- oder Postenleitung unterstellt
+
 Besondere Anforderungen
 − Abweichung von der normalen Arbeitszeiteinteilung
 − Leisten von Pikettdienst
-Hinweise
 
-Ausbildung - Erfahrung
-−
-
-Gemäss Beförderungsrichtlinien der Polizei Basel-Landschaft
-
-Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
-
-12/2020
-
-S. 161
-
-Funktionskette: Polizeiliche Sachbearbeitungsfunktion
-Inspektor-/in I
-
-602.15
-
-Aufgaben - Selbständigkeit - Verantwortung
-Wie LB 16, zusätzlich
-− Selbständiges Bearbeiten schwieriger und umfangreicher Aufträge
-− Anleiten und Instruieren von Mitarbeiterinnen und Mitarbeitern
-Die Aufgaben und Verantwortungen sind in der Stellenbeschreibung konkretisiert
-Organisatorische Eingliederung
-− Der Gruppen-, Dienst- oder Postenleitung unterstellt
-Besondere Anforderungen
-− Abweichung von der normalen Arbeitszeiteinteilung
-− Leisten von Pikettdienst
 Hinweise
 
 Ausbildung - Erfahrung
@@ -13653,6 +13992,37 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 S. 162
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
+Inspektor-/in I
+
+602.15
+
+Aufgaben - Selbständigkeit - Verantwortung
+Wie LB 16, zusätzlich
+− Selbständiges Bearbeiten schwieriger und umfangreicher Aufträge
+− Anleiten und Instruieren von Mitarbeiterinnen und Mitarbeitern
+Die Aufgaben und Verantwortungen sind in der Stellenbeschreibung konkretisiert
+
+Organisatorische Eingliederung
+− Der Gruppen-, Dienst- oder Postenleitung unterstellt
+
+Besondere Anforderungen
+− Abweichung von der normalen Arbeitszeiteinteilung
+− Leisten von Pikettdienst
+
+Hinweise
+
+Ausbildung - Erfahrung
+−
+
+Gemäss Beförderungsrichtlinien der Polizei Basel-Landschaft
+
+Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
+
+12/2020
+
+S. 163
+
+Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Hauptinspektor-/in II
 
 602.14
@@ -13662,11 +14032,14 @@ Wie LB 15, zusätzlich
 − Spezialaufgaben mit erhöhter Verantwortung und Selbständigkeit
 − Stellvertretung einer Gruppen- oder Dienstleitung
 Die Aufgaben und Verantwortungen sind in der Stellenbeschreibung konkretisiert
+
 Organisatorische Eingliederung
 − Der Gruppen-, Dienst- oder Postenleitung unterstellt
+
 Besondere Anforderungen
 − Abweichung von der normalen Arbeitszeiteinteilung
 − Leisten von Pikettdienst
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -13677,7 +14050,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 163
+S. 164
 
 Funktionskette: Polizeiliche Führungsfunktion – Fachspezialist/in
 Hauptinspektor/in I
@@ -13698,45 +14071,16 @@ abgegrenzten Gebietes
 − Präventionstätigkeit
 − Mitarbeit in Arbeitsgruppen
 Die Aufgaben und Verantwortungen sind in der Stellenbeschreibung konkretisiert
+
 Organisatorische Eingliederung
 − Der Abteilungsleitung unterstellt
+
 Besondere Anforderungen
 − Abweichung von der normalen Arbeitszeiteinteilung
 − Leisten von Pikettdienst
+
 Hinweise
 − Hauptinspektor/in I
-− Fachspezialist/in
-
-Ausbildung - Erfahrung
-−
-
-Gemäss Beförderungsrichtlinien der Polizei Basel-Landschaft
-
-Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
-
-12/2020
-
-S. 164
-
-Funktionskette: Polizeiliche Führungsfunktion – Fachspezialist/in
-Kommissar/in II
-
-603.12
-
-Aufgaben - Selbständigkeit - Verantwortung
-Wie LB 13, zusätzlich
-− Stellvertretung einer Abteilungsleitung
-− Leiten eines Polizeistützpunktes oder eines Dienstes
-− Planen, Organisieren und Koordinieren von Polizeiaktionen und Kontrollen innerhalb eines erweiterten,
-geographisch abgegrenzten, Gebietes
-Die Aufgaben und Verantwortungen sind in der Stellenbeschreibung konkretisiert
-Organisatorische Eingliederung
-− Der Abteilungsleitung unterstellt
-Besondere Anforderungen
-− Abweichung von der normalen Arbeitszeiteinteilung
-− Leisten von Pikettdienst
-Hinweise
-− Kommissar/in II
 − Fachspezialist/in
 
 Ausbildung - Erfahrung
@@ -13751,6 +14095,41 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 S. 165
 
 Funktionskette: Polizeiliche Führungsfunktion – Fachspezialist/in
+Kommissar/in II
+
+603.12
+
+Aufgaben - Selbständigkeit - Verantwortung
+Wie LB 13, zusätzlich
+− Stellvertretung einer Abteilungsleitung
+− Leiten eines Polizeistützpunktes oder eines Dienstes
+− Planen, Organisieren und Koordinieren von Polizeiaktionen und Kontrollen innerhalb eines erweiterten,
+geographisch abgegrenzten, Gebietes
+Die Aufgaben und Verantwortungen sind in der Stellenbeschreibung konkretisiert
+
+Organisatorische Eingliederung
+− Der Abteilungsleitung unterstellt
+
+Besondere Anforderungen
+− Abweichung von der normalen Arbeitszeiteinteilung
+− Leisten von Pikettdienst
+
+Hinweise
+− Kommissar/in II
+− Fachspezialist/in
+
+Ausbildung - Erfahrung
+−
+
+Gemäss Beförderungsrichtlinien der Polizei Basel-Landschaft
+
+Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
+
+12/2020
+
+S. 166
+
+Funktionskette: Polizeiliche Führungsfunktion – Fachspezialist/in
 Kommissar/in I
 
 603.11
@@ -13759,11 +14138,14 @@ Aufgaben - Selbständigkeit - Verantwortung
 Wie LB 12, jedoch erhöhte Anforderungen an Aufgaben, Selbständigkeit und Verantwortung wie z.B.
 Fachausbildung, Stabsaufgaben, Leiten von Projekten bzw. Arbeitsgruppen
 Die Aufgaben und Verantwortungen sind in der Stellenbeschreibung konkretisiert
+
 Organisatorische Eingliederung
 − Der Abteilungsleitung unterstellt
+
 Besondere Anforderungen
 − Oft erschwerte Arbeitsbedingungen
 − Leisten von Pikettdienst
+
 Hinweise
 − Kommissar/in I
 − Fachspezialist/in
@@ -13778,7 +14160,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 166
+S. 167
 
 Auszug Einreihungsplan
 Funktionsbereich 7: Allgemeine Führungsfunktionen
@@ -13798,7 +14180,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 167
+S. 168
 
 Allgemeine Führungsfunktion 2
 
@@ -13822,7 +14204,9 @@ Führen von Verhandlungen
 
 Leitende Funktion
 Die Aufgaben sind mehrheitlich nicht umschrieben
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -13837,7 +14221,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 168
+S. 169
 
 Allgemeine Führungsfunktion 2
 
@@ -13867,7 +14251,9 @@ Führen von Verhandlungen
 
 Leitende Funktion
 Die Aufgaben sind mehrheitlich nicht umschrieben
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -13880,7 +14266,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 169
+S. 170
 
 Schulleitung Primarstufe
 
@@ -13900,11 +14286,14 @@ Schule
 
 Leitende Funktion
 Die Aufgaben sind mehrheitlich nicht umschrieben.
+
 Organisatorische Eingliederung
 − Der vorgesetzten Behörde unterstellt
+
 Besondere Anforderungen
 − Durchsetzungsvermögen
 − Flexibilität
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -13915,7 +14304,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2022
 
-S. 170
+S. 171
 
 Konrektorat Primarstufe
 
@@ -13936,11 +14325,14 @@ Behörde
 
 Leitende Funktion
 Die Aufgaben sind mehrheitlich nicht umschrieben.
+
 Organisatorische Eingliederung
 − Der Rektorin oder dem Rektor unterstellt
+
 Besondere Anforderungen
 − Durchsetzungsvermögen
 − Flexibilität
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -13951,7 +14343,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2022
 
-S. 171
+S. 172
 
 Schulleitung Sekundarstufe I
 
@@ -13972,6 +14364,7 @@ Qualitätder Schule
 
 Leitende Funktion
 Die Aufgaben sind mehrheitlich nicht umschrieben.
+
 Organisatorische Eingliederung
 − Der vorgesetzten Behörde unterstellt
 Besondere Anforderungen
@@ -13990,7 +14383,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2022
 
-S. 172
+S. 173
 
 Konrektorat Sekundarstufe I
 
@@ -14000,6 +14393,8 @@ Aufgaben - Selbständigkeit - Verantwortung
 Führen des zugewiesenen Bereichs der Schule im Rahmen der gesetzlichen Grundlagen in
 pädagogischer, personeller, finanzieller und administrativer Hinsicht. Operative Verantwortung für
 die Erreichung der Bildungsziele.
+-
+
 Operative und administrative Führung im zugewiesenen Bereich der Schule
 Verantwortung für Gestaltung, Entwicklung und Qualität im zugewiesenen Bereich der Schule
 Führen von Fachspezialisten/innen und Führungspersonen
@@ -14009,15 +14404,15 @@ Kommunikationsteilverantwortung im zugewiesenen Bereich und in Absprache mit der
 vorgesetztenBehörde
 - Beratung und Konfliktmanagement mit allen Schulbeteiligten
 
--
-
 Leitende Funktion
 Die Aufgaben sind mehrheitlich nicht umschrieben.
+
 Organisatorische Eingliederung
 - Der Rektorin oder dem Rektor unterstellt
 Besondere Anforderungen
 - Durchsetzungsvermögen
 - Flexibilität
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -14029,7 +14424,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2022
 
-S. 173
+S. 174
 
 Allgemeine Führungsfunktion 2
 
@@ -14059,7 +14454,9 @@ Einbinden von Entwicklungen in mittel- und langfristige Planung
 
 Leitende Funktion
 Die Aufgaben sind mehrheitlich nicht umschrieben
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -14072,7 +14469,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 174
+S. 175
 
 Rektorat Volksschule (Primarstufe + Sekundarstufe I)
 
@@ -14092,11 +14489,14 @@ administrativer Hinsicht. Operative Gesamtverantwortung für die Erreichung der 
 
 Leitende Funktion
 Die Aufgaben sind mehrheitlich nicht umschrieben.
+
 Organisatorische Eingliederung
 − Der vorgesetzten Behörde unterstellt
+
 Besondere Anforderungen
 − Durchsetzungsvermögen
 − Flexibilität
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -14108,7 +14508,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2022
 
-S. 175
+S. 176
 
 Allgemeine Führungsfunktion 1
 
@@ -14122,7 +14522,9 @@ gesetzten Ziele
 − Verfassen und Verantworten von Berichten, Expertisen, Gutachten und Entscheidungsgrundlagen
 Leitende Funktion
 Die Aufgaben sind mehrheitlich nicht umschrieben
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -14135,7 +14537,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 176
+S. 177
 
 Allgemeine Führungsfunktion 1
 
@@ -14149,7 +14551,9 @@ gesetzten Ziele
 − Verfassen und Verantworten von Berichten, Expertisen, Gutachten und Entscheidungsgrundlagen
 Leitende Funktion
 Die Aufgaben sind mehrheitlich nicht umschrieben
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -14162,7 +14566,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 177
+S. 178
 
 Allgemeine Führungsfunktion 1
 
@@ -14176,7 +14580,9 @@ gesetzten Ziele
 − Verfassen und Verantworten von Berichten, Expertisen, Gutachten und Entscheidungsgrundlagen
 Leitende Funktion
 Die Aufgaben sind mehrheitlich nicht umschrieben
+
 Besondere Anforderungen
+
 Hinweise
 
 Ausbildung - Erfahrung
@@ -14189,4 +14595,4 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 178
+S. 179
