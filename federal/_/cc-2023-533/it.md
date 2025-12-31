@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/533"
 title: "Ordinanza del 6 settembre 2023 sulla quota per i film europei e sugli investimenti nel cinema svizzero (OQIC)"
 short: "OQIC"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/533/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2023-533-20240101-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/533/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2023-533-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulla quota per i film europei e sugli investimenti nel cinema svi
 
 (OQIC)
 
-del 6 settembre 2023 (Stato 1° gennaio 2024)
+del 6 settembre 2023 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -158,9 +158,20 @@ Le imprese di produzione sono considerate terzi indipendenti se, inoltre:
 
 ## Sezione 2: Spese computabili
 
-###### Art. 10 Spese computabili per i film
+###### Art. 10[^7] Spese computabili per i film
 
-Sono computabili esclusivamente le spese di cui all’articolo 24*c* capoversi 1 e 2 lettere a–c LCin per film computabili.
+<sup>1</sup> Sono computabili esclusivamente le spese di cui all’articolo 24*c* capoversi 1 e 2 lettere a–c LCin per film computabili.
+
+<sup>2</sup> Qualora un’impresa soggetta all’obbligo d’investimento effettui pagamenti prima che possa essere confermata l’origine svizzera del film secondo l’articolo 8, su richiesta l’UFC verifica se tali pagamenti sono computabili come spese.
+
+<sup>3</sup>
+
+L’UFC conferma la computabilità se i pagamenti:
+
+- a. riguardano un film potenzialmente computabile;
+- b. sono destinati alla stesura di una sceneggiatura o di una scaletta da parte di autori indipendenti domiciliati in Svizzera oppure allo sviluppo di progetti cinematografici da parte di registi indipendenti domiciliati in Svizzera;
+- c. sono destinati ad autori, registi o imprese di produzione con domicilio o sede in Svizzera; e
+- d. sono coerenti con gli importi normalmente pagati nel settore.
 
 ###### Art. 11 Spese computabili per l’acquisto (art. 24c cpv. 1 e 2 lett. a LCin)
 
@@ -419,7 +430,7 @@ Trascorso il periodo di investimento di quattro anni l’UFC decide un’eventua
 
 <sup>1</sup> L’UFC può esigere informazioni o documenti aggiuntivi e chiedere informazioni alle autorità cantonali e federali.
 
-<sup>2</sup> Qualora il conto annuale, le rendicontazioni di cui all’articolo 20, i conteggi intermedi di cui all’articolo 30 o le rendicontazioni sulle spese per i film di origine svizzera non siano oggetto di verifica da parte di una persona o società fiduciaria indipendente e abilitata quale revisore secondo la legge del 16 dicembre 2005[^7] sui revisori, l’UFC può far verificare sul posto i dati dell’impresa da una società di revisione indipendente.
+<sup>2</sup> Qualora il conto annuale, le rendicontazioni di cui all’articolo 20, i conteggi intermedi di cui all’articolo 30 o le rendicontazioni sulle spese per i film di origine svizzera non siano oggetto di verifica da parte di un revisore indipendente e abilitato secondo la legge del 16 dicembre 2005[^8] sui revisori, l’UFC può far verificare sul posto i dati dell’impresa da una società di revisione indipendente.[^9]
 
 <sup>3</sup> Le verifiche di bilancio da parte di revisori esteri sono considerate parimenti valide se i requisiti posti a questi ultimi nel rispettivo Paese sono comparabili a quelli posti ai revisori svizzeri, segnatamente per quanto riguarda l’indipendenza e l’imparzialità. L’UFC può richiedere al revisore una conferma in tal senso.
 
@@ -431,7 +442,7 @@ Trascorso il periodo di investimento di quattro anni l’UFC decide un’eventua
 
 <sup>1</sup> Le cifre sui risultati aziendali notificate all’UFC o chieste da quest’ultimo, segnatamente i dati sui proventi lordi, sulle spese d’esercizio, sulle spese sostenute e sul numero di richieste a pagamento sono confidenziali.
 
-<sup>2</sup> Fatte salve le disposizioni sull’esame degli atti nella procedura amministrativa di cui alla legge del 20 dicembre 1968[^8] sulla procedura amministrativa, possono essere esaminate solo previo consenso dell’impresa da cui provengono.
+<sup>2</sup> Fatte salve le disposizioni sull’esame degli atti nella procedura amministrativa di cui alla legge del 20 dicembre 1968[^10] sulla procedura amministrativa, possono essere esaminate solo previo consenso dell’impresa da cui provengono.
 
 <sup>3</sup> Sono fatti salvi gli articoli 35 e 37.
 
@@ -458,11 +469,11 @@ Ogni anno l’UFC comunica tramite pubblicazione:
 
 ###### Art. 38 Modifica di un altro atto normativo
 
-...[^9]
+...[^11]
 
 ###### Art. 39 Disposizioni transitorie
 
-<sup>1</sup> Fino al 31 dicembre 2023 l’obbligo per le emittenti di programmi televisivi nazionali o destinati alle regioni linguistiche di promuovere il cinema svizzero è retto dall’articolo 7 LRTV[^10] nella versione del 26 settembre 2014[^11]. Il controllo spetta all’Ufficio federale delle comunicazioni (UFCOM).
+<sup>1</sup> Fino al 31 dicembre 2023 l’obbligo per le emittenti di programmi televisivi nazionali o destinati alle regioni linguistiche di promuovere il cinema svizzero è retto dall’articolo 7 LRTV[^12] nella versione del 26 settembre 2014[^13]. Il controllo spetta all’Ufficio federale delle comunicazioni (UFCOM).
 
 <sup>2</sup> Le spese computate dall’UFCOM di cui all’articolo 7 capoverso 2 LRTV nella versione del 26 settembre 2014 non sono computabili come spese ai sensi della LCin.
 
@@ -482,8 +493,10 @@ La presente ordinanza entra in vigore il 1° gennaio 2024.
 [^4]: RS 0.784.405
 [^5]: RS 0.443.2
 [^6]: RS 0.443.3
-[^7]: RS 221.302
-[^8]: RS 172.021
-[^9]: La mod. può essere consultata alla RU 2023 533.
-[^10]: RS 784.40
-[^11]: RU 2016 2131
+[^7]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 819).
+[^8]: RS 221.302
+[^9]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 819).
+[^10]: RS 172.021
+[^11]: La mod. può essere consultata alla RU 2023 533.
+[^12]: RS 784.40
+[^13]: RU 2016 2131
