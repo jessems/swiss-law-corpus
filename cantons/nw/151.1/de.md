@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "151.1"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrates"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249285/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257304/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13284"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz
 über die Organisation und die Geschäftsführung des
 Landrates *
 (Landratsgesetz, LRG)
-vom 4. Februar 1998 (Stand 1. Januar 2025)
+vom 4. Februar 1998 (Stand 1. Januar 2026)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung,
@@ -503,8 +503,7 @@ Die Justizkommission ist zuständig für die Behandlung von Aufsichtsbeschwerden
 Die Justizkommission ist ferner zuständig für die Vorberatung von:
 1.
 Beschwerden;
-2.
-Einbürgerungsgesuchen;
+2. * …
 3.
 Begnadigungsgesuchen;
 4.
@@ -693,7 +692,7 @@ als geboten erscheint oder wenn schützenswerte private Interessen es
 rechtfertigen.
 1
 
-Die Behandlung von Begnadigungsgesuchen und Einbürgerungsgesuchen erfolgt in allen Fällen unter Ausschluss der Öffentlichkeit.
+Die Behandlung von Begnadigungsgesuchen erfolgt in allen Fällen unter Ausschluss der Öffentlichkeit. *
 2
 
 Art. 33
@@ -736,15 +735,8 @@ Bei den übrigen Geschäften kann der Landrat nach Abschluss der ersten Beratung
 2
 
 Art. 35a *
-1
 
-Verfahren bei Einbürgerungsgesuchen
-
-Jedes Einbürgerungsgesuch ist einzeln zur Diskussion zu stellen.
-
-Wird kein begründeter Antrag auf Ablehnung gestellt, ist das Gesuch
-nach erfolgtem Abschluss der Diskussion angenommen.
-2
+…
 
 Art. 36
 
@@ -762,6 +754,10 @@ Das Obergerichtspräsidium nimmt an den Landratssitzungen teil, wenn
 der Rechenschaftsbericht der Gerichte oder diese betreffende Finanzhaushaltgeschäfte zur Behandlung gelangen.
 3
 
+4
+
+Sie haben beratende Stimme und das Recht, Anträge zu stellen.
+
 14)
 
 NG 161.1
@@ -769,10 +765,6 @@ NG 161.1
 13
 
 151.1
-4
-
-Sie haben beratende Stimme und das Recht, Anträge zu stellen.
-
 Art. 37
 
 Rechte der Ratsmitglieder
@@ -1574,6 +1566,36 @@ geändert
 
 2024-049
 
+27.08.2025
+
+01.01.2026
+
+Art. 23 Abs. 3, 2.
+
+aufgehoben
+
+2025-049
+
+27.08.2025
+
+01.01.2026
+
+Art. 32 Abs. 2
+
+geändert
+
+2025-049
+
+27.08.2025
+
+01.01.2026
+
+Art. 35a
+
+aufgehoben
+
+2025-049
+
 22
 
 151.1
@@ -1809,6 +1831,16 @@ totalrevidiert
 
 A 2016 1180, 1604
 
+Art. 23 Abs. 3, 2.
+
+27.08.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-049
+
 Art. 23a
 
 22.10.2003
@@ -1859,6 +1891,16 @@ geändert
 
 A 2003, 1461, A 2004, 56
 
+Art. 32 Abs. 2
+
+27.08.2025
+
+01.01.2026
+
+geändert
+
+2025-049
+
 Art. 35a
 
 15.02.2006
@@ -1868,6 +1910,16 @@ Art. 35a
 eingefügt
 
 A 2006, 238, 666
+
+Art. 35a
+
+27.08.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-049
 
 Titel 3.2.2
 
@@ -1909,6 +1961,19 @@ totalrevidiert
 
 A 2003, 1461, A 2004, 56
 
+23
+
+151.1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Art. 43 Abs. 2
 
 27.05.2015
@@ -1938,19 +2003,6 @@ Art. 48
 totalrevidiert
 
 A 2008, 179, 694
-
-23
-
-151.1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 Art. 50
 
