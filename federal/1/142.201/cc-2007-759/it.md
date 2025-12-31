@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordinanza del 24 ottobre 2007 sull'ammissione, il soggiorno e l'attività lucrativa (OASA)"
 short: "OASA"
 lang: "it"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2007-759-20251201-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2007-759-20260101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’ammissione, il soggiorno e l’attività lucrativa
 
 (OASA)
 
-del 24 ottobre 2007 (Stato 1° dicembre 2025)
+del 24 ottobre 2007 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -1422,23 +1422,23 @@ I dati di cui al capoverso 1 lettere a e b possono essere rilevati sistematicame
 
 # Capitolo 10a:[^246] Eurodac
 
-###### Art. 87a Esperto in dattiloscopia (art. 111i LStrI)
+###### Art. 87a Esperto in dattiloscopia (art. 111i LStrI[^247])
 
-<sup>1</sup> Nel quadro delle consultazioni Eurodac secondo l’articolo 111*i* capoverso 6 LStrI, la verifica delle impronte digitali è affidata a un esperto dei Servizi AFIS DNA dell’Ufficio federale di polizia conformemente all’articolo 102*a*<sup>ter</sup> LAsi.
+<sup>1</sup> Nel quadro delle consultazioni Eurodac secondo l’articolo 111*i* capoverso 6 LStrI[^248], la verifica delle impronte digitali è affidata a un esperto dei Servizi AFIS DNA dell’Ufficio federale di polizia conformemente all’articolo 102*a*<sup>ter</sup> LAsi.
 
-<sup>2</sup> La procedura è retta dall’articolo 11 dell’ordinanza 3 dell’11 agosto 1999[^247] sull’asilo (OAsi 3). L’esperto trasmette il risultato della propria verifica alla SEM, nonché ai servizi (Corpo guardie di confine, polizie cantonali e comunali) che hanno proceduto al confronto Eurodac.
+<sup>2</sup> La procedura è retta dall’articolo 11 dell’ordinanza 3 dell’11 agosto 1999[^249] sull’asilo (OAsi 3). L’esperto trasmette il risultato della propria verifica alla SEM, nonché ai servizi (Corpo guardie di confine, polizie cantonali e comunali) che hanno proceduto al confronto Eurodac.
 
 ###### Art. 87b Diritto d’accesso e diritto di rettifica o di cancellazione dei dati Eurodac
 
-La procedura relativa all’esercizio del diritto d’accesso e del diritto di rettifica o di cancellazione dei dati Eurodac è retta dall’articolo 11*a* OAsi 3[^248].
+La procedura relativa all’esercizio del diritto d’accesso e del diritto di rettifica o di cancellazione dei dati Eurodac è retta dall’articolo 11*a* OAsi 3[^250].
 
 ###### Art. 87c Responsabilità in relazione con la gestione di Eurodac
 
-La responsabilità in caso di danni in relazione con la gestione di Eurodac è retta dalla legge del 14 marzo 1958[^249] sulla responsabilità, in particolare dagli articoli 19*a*–19*c*, che si applicano per analogia.
+La responsabilità in caso di danni in relazione con la gestione di Eurodac è retta dalla legge del 14 marzo 1958[^251] sulla responsabilità, in particolare dagli articoli 19*a*–19*c*, che si applicano per analogia.
 
 ###### Art. 87d Vigilanza sul trattamento dei dati Eurodac e sicurezza dei dati
 
-Gli articoli 11*c* e 12 OAsi 3[^250] si applicano per analogia alla vigilanza sul trattamento dei dati Eurodac e alla sicurezza dei dati.
+Gli articoli 11*c* e 12 OAsi 3[^252] si applicano per analogia alla vigilanza sul trattamento dei dati Eurodac e alla sicurezza dei dati.
 
 # Capitolo 11: Competenze, comunicazioni e termini
 
@@ -1448,7 +1448,7 @@ Gli articoli 11*c* e 12 OAsi 3[^250] si applicano per analogia alla vigilanza su
 
 <sup>2</sup> La SEM è competente per tutti i compiti d’esecuzione della LStrI e delle relative ordinanze d’esecuzione che non sono stati assegnati né a un’autorità cantonale né a un’altra autorità federale.
 
-###### Art. 88a[^251] Situazione particolare dei minorenni non accompagnati (art. 64 cpv. 4 e 5 e 64a cpv. 3<sup>bis</sup> LStrI)
+###### Art. 88a[^253] Situazione particolare dei minorenni non accompagnati (art. 64 cpv. 4 e 5 e 64a cpv. 3<sup>bis</sup> LStrI)
 
 <sup>1</sup> Nel quadro della procedura di allontanamento può essere chiarito, facendo capo a metodi scientifici, se l’età indicata dalla persona interessata corrisponde all’età effettiva.
 
@@ -1472,17 +1472,17 @@ Essa adempie segnatamente i compiti seguenti:
 
 La SEM emana le istruzioni necessarie per l’esecuzione della presente ordinanza.
 
-###### Art. 89a[^252] Comunicazione di dati personali a uno Stato non vincolato da alcun accordo di associazione alla normativa di Schengen
+###### Art. 89a[^254] Comunicazione di dati personali a uno Stato non vincolato da alcun accordo di associazione alla normativa di Schengen
 
-È data una protezione adeguata dei dati dell’interessato ai sensi dell’articolo 111*d* capoverso 3 LStrI se le garanzie adeguate adempiono i requisiti degli articoli 9–12 dell’ordinanza del 31 agosto 2022<sup>[^253]</sup> sulla protezione dei dati.
+È data una protezione adeguata dei dati dell’interessato ai sensi dell’articolo 111*d* capoverso 3 LStrI se le garanzie adeguate adempiono i requisiti degli articoli 9–12 dell’ordinanza del 31 agosto 2022<sup>[^255]</sup> sulla protezione dei dati.
 
 ###### Art. 90 Calcolo dei termini
 
 Nel calcolo dei termini di notificazione è computato il giorno dell’arrivo in Svizzera.
 
-# Capitolo 11a:[^254] Disposizioni penali (art. 120 cpv. 2 LStrI)
+# Capitolo 11a:[^256] Disposizioni penali (art. 120 cpv. 2 LStrI)
 
-###### Art. 90a[^255]
+###### Art. 90a[^257]
 
 È punito con la multa fino a 1000 franchi chiunque, intenzionalmente o per negligenza, viola:
 
@@ -1495,17 +1495,17 @@ Nel calcolo dei termini di notificazione è computato il giorno dell’arrivo in
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. l’ordinanza d’esecuzione del 1° marzo 1949[^256] della legge federale concernente la dimora e il domicilio degli stranieri;
-- 2. l’ordinanza del 20 aprile 1983[^257] concernente la procedura di approvazione nel diritto in materia di stranieri;
-- 3. l’ordinanza del 20 gennaio 1971[^258] concernente la notificazione degli stranieri partenti;
-- 4. l’ordinanza del 19 gennaio 1965[^259] concernente l’assicurazione d’un permesso di dimora per l’assunzione d’impiego;
-- 5. l’ordinanza del 6 ottobre 1986[^260] che limita l’effettivo degli stranieri.
+- 1. l’ordinanza d’esecuzione del 1° marzo 1949[^258] della legge federale concernente la dimora e il domicilio degli stranieri;
+- 2. l’ordinanza del 20 aprile 1983[^259] concernente la procedura di approvazione nel diritto in materia di stranieri;
+- 3. l’ordinanza del 20 gennaio 1971[^260] concernente la notificazione degli stranieri partenti;
+- 4. l’ordinanza del 19 gennaio 1965[^261] concernente l’assicurazione d’un permesso di dimora per l’assunzione d’impiego;
+- 5. l’ordinanza del 6 ottobre 1986[^262] che limita l’effettivo degli stranieri.
 
-###### Art. 91a[^261]
+###### Art. 91a[^263]
 
-###### Art. 91b[^262]
+###### Art. 91b[^264]
 
-###### Art. 91c[^263] Disposizione transitoria della modifica del 15 agosto 2018
+###### Art. 91c[^265] Disposizione transitoria della modifica del 15 agosto 2018
 
 <sup>1</sup> Fino al 1° gennaio 2020 le competenze linguistiche secondo l’articolo 77*d* capoverso 1 lettera d si considerano dimostrate anche se lo straniero dispone di un certificato linguistico basato su una procedura di certificazione linguistica non conforme agli standard qualitativi generalmente riconosciuti per i test linguistici. Questo periodo transitorio non si applica a consulenti e insegnanti secondo l’articolo 22*a*.
 
@@ -1513,11 +1513,11 @@ Le seguenti ordinanze sono abrogate:
 
 <sup>3</sup> Se le prestazioni complementari concesse prima del 1° gennaio 2019 che fino a tale data non sottostavano all’obbligo di comunicare continuano a essere erogate, esse sono parimenti soggette all’obbligo di comunicare secondo l’articolo 82*b*. La comunicazione deve avvenire entro il 1° luglio 2019.
 
-<sup>4</sup> Se le prestazioni complementari concesse conformemente all’articolo 3 capoverso 1 lettera a LPC[^264] prima del 1° gennaio 2019 continuano a essere erogate, esse sono parimenti soggette all’obbligo di comunicare secondo l’articolo 82*d*. La comunicazione deve avvenire entro il 1° luglio 2019.
+<sup>4</sup> Se le prestazioni complementari concesse conformemente all’articolo 3 capoverso 1 lettera a LPC[^266] prima del 1° gennaio 2019 continuano a essere erogate, esse sono parimenti soggette all’obbligo di comunicare secondo l’articolo 82*d*. La comunicazione deve avvenire entro il 1° luglio 2019.
 
-###### Art. 91d[^265] Disposizione transitoria della modifica del 22 marzo 2019
+###### Art. 91d[^267] Disposizione transitoria della modifica del 22 marzo 2019
 
-I cittadini del Regno Unito rientranti nel campo d’applicazione dell’accordo sui diritti acquisiti[^266] che all’entrata in vigore della presente modifica dispongono di una carta di soggiorno non biometrica conformemente all’articolo 71*b* possono conservare la loro carta di soggiorno fino alla scadenza della sua durata di validità se non si rende necessario il rilascio di una nuova carta di soggiorno, segnatamente a causa di modifiche della stessa.
+I cittadini del Regno Unito rientranti nel campo d’applicazione dell’accordo sui diritti acquisiti[^268] che all’entrata in vigore della presente modifica dispongono di una carta di soggiorno non biometrica conformemente all’articolo 71*b* possono conservare la loro carta di soggiorno fino alla scadenza della sua durata di validità se non si rende necessario il rilascio di una nuova carta di soggiorno, segnatamente a causa di modifiche della stessa.
 
 ###### Art. 92 Entrata in vigore
 
@@ -1533,26 +1533,26 @@ Allegato 1
 
 - a. Contingente a disposizione dei Cantoni: 2000
 
-| Zurigo | 399 | Sciaffusa | 17 |
+| Appenzello Esterno | 10 | Nidvaldo | 9 |
 |---|---|---|---|
-| Berna | 232 | Appenzello Esterno | 10 |
-| Lucerna | 92 | Appenzello Interno | 3 |
-| Uri | 7 | San Gallo | 114 |
-| Svitto | 31 | Grigioni | 49 |
-| Obvaldo | 8 | Argovia | 128 |
-| Nidvaldo | 9 | Turgovia | 53 |
-| Glarona | 8 | Ticino | 95 |
-| Zugo | 46 | Vaud | 182 |
-| Friburgo | 58 | Vallese | 70 |
-| Soletta | 54 | Neuchâtel | 41 |
-| Basilea Città | 72 | Ginevra | 148 |
-| Basilea Campagna | 57 | Giura | 17 |
+| Appenzello Interno | 3 | Obvaldo | 8 |
+| Argovia | 127 | San Gallo | 112 |
+| Basilea Campagna | 57 | Sciaffusa | 17 |
+| Basilea Città | 72 | Svitto | 32 |
+| Berna | 231 | Soletta | 53 |
+| Friburgo | 58 | Ticino | 94 |
+| Ginevra | 149 | Turgovia | 52 |
+| Giura | 18 | Uri | 7 |
+| Glarona | 8 | Vallese | 71 |
+| Grigioni | 49 | Vaud | 181 |
+| Lucerna | 93 | Zugo | 48 |
+| Neuchâtel | 42 | Zurigo | 399 |
 
 - b. Contingente a disposizione della Confederazione: 2000
 
-2. I contingenti sono validi dal 1° gennaio 2025 al 31 dicembre 2025.
+2. I contingenti sono validi dal 1° gennaio 2026 al 31 dicembre 2026.
 
-3. I contingenti liberati in virtù della modifica del 29 novembre 2023[^267] della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono computati sul contingente della Confederazione (n. 1 lett. b).
+3. I contingenti liberati in virtù della modifica del 27 novembre 2024[^269] della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono computati sul contingente della Confederazione (n. 1 lett. b).
 
 4. I contingenti dei permessi di soggiorno di breve durata per le persone di cui all’articolo 19*a* sono stabiliti complessivamente a 3000:
 
@@ -1560,9 +1560,9 @@ Allegato 1
 |---|---|---|---|
 | 750 | 750 | 750 | 750 |
 
-5. I contingenti sono validi dal 1° gennaio 2025 al 31 dicembre 2025 e sono liberati trimestralmente.
+5. I contingenti sono validi dal 1° gennaio 2026 al 31 dicembre 2026 e sono liberati trimestralmente.
 
-6. I contingenti liberati in virtù della modifica del 29 novembre 2023 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati sul primo trimestre dell’anno successivo.
+6. I contingenti liberati in virtù della modifica del 27 novembre 2024 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati sul primo trimestre dell’anno successivo.
 
 7. I contingenti dei permessi di soggiorno di breve durata per le persone di cui all’articolo 19*b* sono stabiliti complessivamente a 1400:
 
@@ -1570,9 +1570,9 @@ Allegato 1
 |---|---|---|---|
 | 350 | 350 | 350 | 350 |
 
-8. I contingenti sono validi dal 1° gennaio 2025 al 31 dicembre 2025 e sono liberati trimestralmente.
+8. I contingenti sono validi dal 1° gennaio 2026 al 31 dicembre 2026 e sono liberati trimestralmente.
 
-9. I contingenti dei permessi di soggiorno di breve durata per le persone di cui all’articolo 42 capoverso 2<sup>bis</sup> che rientrano nel campo d’applicazione dell’Accordo dell’11 ottobre 2024[^268] tra il Consiglio federale svizzero e il Governo degli Stati Uniti d’America sullo scambio di stagisti e di giovani professionisti sono stabiliti a 300 per anno civile. Il saldo inutilizzato non è riportato sull’anno successivo.
+9. I contingenti dei permessi di soggiorno di breve durata per le persone di cui all’articolo 42 capoverso 2<sup>bis</sup> che rientrano nel campo d’applicazione dell’Accordo dell’11 ottobre 2024[^270] tra il Consiglio federale svizzero e il Governo degli Stati Uniti d’America sullo scambio di stagisti e di giovani professionisti sono stabiliti a 300 per anno civile. Il saldo inutilizzato non è riportato sull’anno successivo.
 
 Allegato 2
 
@@ -1584,26 +1584,26 @@ Allegato 2
 
 - a. Contingente a disposizione dei Cantoni: 1250
 
-| Zurigo | 249 | Sciaffusa | 11 |
+| Appenzello Esterno | 6 | Nidvaldo | 6 |
 |---|---|---|---|
-| Berna | 145 | Appenzello Esterno | 6 |
-| Lucerna | 58 | Appenzello Interno | 2 |
-| Uri | 4 | San Gallo | 71 |
-| Svitto | 20 | Grigioni | 31 |
-| Obvaldo | 5 | Argovia | 80 |
-| Nidvaldo | 5 | Turgovia | 33 |
-| Glarona | 5 | Ticino | 59 |
-| Zugo | 29 | Vaud | 114 |
-| Friburgo | 36 | Vallese | 44 |
-| Soletta | 33 | Neuchâtel | 26 |
-| Basilea Città | 45 | Ginevra | 92 |
-| Basilea Campagna | 36 | Giura | 11 |
+| Appenzello Interno | 2 | Obvaldo | 5 |
+| Argovia | 80 | San Gallo | 70 |
+| Basilea Campagna | 36 | Sciaffusa | 11 |
+| Basilea Città | 45 | Soletta | 33 |
+| Berna | 144 | Svitto | 20 |
+| Friburgo | 36 | Ticino | 59 |
+| Ginevra | 93 | Turgovia | 33 |
+| Giura | 11 | Uri | 4 |
+| Glarona | 5 | Vallese | 44 |
+| Grigioni | 31 | Vaud | 113 |
+| Lucerna | 58 | Zugo | 30 |
+| Neuchâtel | 26 | Zurigo | 249 |
 
 - b. Contingente a disposizione della Confederazione: 3250
 
-2. I contingenti sono validi dal 1° gennaio 2025 al 31 dicembre 2025.
+2. I contingenti sono validi dal 1° gennaio 2026 al 31 dicembre 2026.
 
-3. I contingenti liberati in virtù della modifica del 29 novembre 2023[^269] della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono computati sul contingente della Confederazione (n. 1 lett. b).
+3. I contingenti liberati in virtù della modifica del 27 novembre 2024[^271] della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono computati sul contingente della Confederazione (n. 1 lett. b).
 
 4. I contingenti dei permessi di dimora per le persone di cui all’articolo 20*a* sono stabiliti complessivamente a 500:
 
@@ -1611,9 +1611,9 @@ Allegato 2
 |---|---|---|---|
 | 125 | 125 | 125 | 125 |
 
-5. I contingenti sono validi dal 1° gennaio 2025 al 31 dicembre 2025 e sono liberati trimestralmente.
+5. I contingenti sono validi dal 1° gennaio 2026 al 31 dicembre 2026 e sono liberati trimestralmente.
 
-6. I contingenti liberati in virtù della modifica del 29 novembre 2023 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati sul primo trimestre dell’anno successivo.
+6. I contingenti liberati in virtù della modifica del 27 novembre 2024 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati sul primo trimestre dell’anno successivo.
 
 7. I contingenti dei permessi di dimora per le persone di cui all’articolo 20*b* sono stabiliti complessivamente a 2100:
 
@@ -1621,7 +1621,7 @@ Allegato 2
 |---|---|---|---|
 | 525 | 525 | 525 | 525 |
 
-8. I contingenti sono validi dal 1° gennaio 2025 al 31 dicembre 2025 e sono liberati trimestralmente.
+8. I contingenti sono validi dal 1° gennaio 2026 al 31 dicembre 2026 e sono liberati trimestralmente.
 
 Allegato 3
 
@@ -1631,12 +1631,12 @@ Allegato 3
 
 Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 
-- a. Accordo del 26 ottobre 2004<sup>[^270]</sup> tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
-- b. Accordo del 26 ottobre 2004<sup>[^271]</sup> sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. Convenzione del 22 settembre 2011<sup>[^272]</sup> tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
-- d. Accordo del 17 dicembre 2004<sup>[^273]</sup> tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- e. Accordo del 28 aprile 2005<sup>[^274]</sup> tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- f. Protocollo del 28 febbraio 2008<sup>[^275]</sup> tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+- a. Accordo del 26 ottobre 2004<sup>[^272]</sup> tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
+- b. Accordo del 26 ottobre 2004<sup>[^273]</sup> sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. Convenzione del 22 settembre 2011<sup>[^274]</sup> tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
+- d. Accordo del 17 dicembre 2004<sup>[^275]</sup> tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- e. Accordo del 28 aprile 2005<sup>[^276]</sup> tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- f. Protocollo del 28 febbraio 2008<sup>[^277]</sup> tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 Allegato 4
 
@@ -1646,10 +1646,10 @@ Allegato 4
 
 Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi seguenti:
 
-- a. Accordo del 26 ottobre 2004[^276] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera (AAD);
-- b. Accordo del 17 dicembre 2004[^277] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- c. Protocollo del 28 febbraio 2008[^278] tra la Confederazione Svizzera, Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera;
-- d. Protocollo del 28 febbraio 2008[^279] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera.
+- a. Accordo del 26 ottobre 2004[^278] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera (AAD);
+- b. Accordo del 17 dicembre 2004[^279] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- c. Protocollo del 28 febbraio 2008[^280] tra la Confederazione Svizzera, Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera;
+- d. Protocollo del 28 febbraio 2008[^281] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera.
 
 [^1]: RS 142.20
 [^2]: RS 142.31
@@ -1897,36 +1897,38 @@ Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi se
 [^244]: RS 142.204
 [^245]: Introdotto dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
 [^246]: Introdotta dalla cifra I n. 1 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849).
-[^247]: RS 142.314
-[^248]: RS 142.314
-[^249]: RS 170.32
+[^247]: Ora: l’art. 109k LStrI.
+[^248]: Ora: l’art. 109k cpv. 6 LStrI.
+[^249]: RS 142.314
 [^250]: RS 142.314
-[^251]: Introdotto dalla cifra I n. 1 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849).
-[^252]: Introdotto dalla cifra I n. 3 dell’O del 22 ott. 2008 (RU 2008 5421). Nuovo testo giusta l’all. 2 cifra II n. 4 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^253]: RS 235.11
-[^254]: Introdotto dalla cifra I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6273).
-[^255]: Nuovo testo giusta la cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^256]: [RU 1949 233; 1980 1730 art. 16; 1983 534; 1986 1791 art. 57 cpv. 2; 1987 1669 art. 13 n. 2; 1989 2234 art. 57 cpv. 2; 1996 2243 cifra I n. 31; 2006 965 all. n. 2, 4705 cifra II n. 2]
-[^257]: [RU 1983 535; 1986 1482; 1996 2243 cifra I n. 32; 1998 846; 2002 1769 cifra III n. 2; 2006 1945 all. 3 n.1]
-[^258]: [RU 1971 69; 1996 2243 cifra I n. 33]
-[^259]: [RU 1965 62; 1996 2243 cifra I n. 34; 2002 1741 art. 35 n. 1]
-[^260]: [RU 1986 1791; 1987 518, 1334; 1989 2234; 1990 1720; 1991 2236; 1992 2040; 1993 1460, 2944; 1994 2310; 1995 4869, 5243; 1997 2410; 1998 860, 2726; 2002 1769, 3571, 4167 cifra II; 2004 4389, 5397; 2005 4841; 2006 1945 all. 3 n. 12, 4705 cifra II n. 87, 4739 cifra I n. 4, 4869 cifra I n. 6; 2007 4967]
-[^261]: Introdotto dalla cifra I dell’O del 18 giu. 2008 (RU 2008 2737). Abrogato dall’all. n. 1 dell’O del 21 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 5113).
-[^262]: Introdotto dalla cifra I dell’O dell’8 dic. 2017 (RU 2018 741). Abrogato dalla cifra I dell’O del 15 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 3173).
-[^263]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^264]: RS 831.30
-[^265]: Introdotto dalla cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
-[^266]: RS 0.142.113.672
-[^267]: RU 2023 793
-[^268]: RS 0.142.113.367
-[^269]: RU 2023 793
-[^270]: RS 0.362.31
-[^271]: RS 0.362.1
-[^272]: RS 0.362.11
-[^273]: RS 0.362.32
-[^274]: RS 0.362.33
-[^275]: RS 0.362.311
-[^276]: RS 0.142.392.68
-[^277]: RS 0.362.32
-[^278]: RS 0.142.393.141
-[^279]: RS 0.142.395.141
+[^251]: RS 170.32
+[^252]: RS 142.314
+[^253]: Introdotto dalla cifra I n. 1 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849).
+[^254]: Introdotto dalla cifra I n. 3 dell’O del 22 ott. 2008 (RU 2008 5421). Nuovo testo giusta l’all. 2 cifra II n. 4 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^255]: RS 235.11
+[^256]: Introdotto dalla cifra I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6273).
+[^257]: Nuovo testo giusta la cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^258]: [RU 1949 233; 1980 1730 art. 16; 1983 534; 1986 1791 art. 57 cpv. 2; 1987 1669 art. 13 n. 2; 1989 2234 art. 57 cpv. 2; 1996 2243 cifra I n. 31; 2006 965 all. n. 2, 4705 cifra II n. 2]
+[^259]: [RU 1983 535; 1986 1482; 1996 2243 cifra I n. 32; 1998 846; 2002 1769 cifra III n. 2; 2006 1945 all. 3 n.1]
+[^260]: [RU 1971 69; 1996 2243 cifra I n. 33]
+[^261]: [RU 1965 62; 1996 2243 cifra I n. 34; 2002 1741 art. 35 n. 1]
+[^262]: [RU 1986 1791; 1987 518, 1334; 1989 2234; 1990 1720; 1991 2236; 1992 2040; 1993 1460, 2944; 1994 2310; 1995 4869, 5243; 1997 2410; 1998 860, 2726; 2002 1769, 3571, 4167 cifra II; 2004 4389, 5397; 2005 4841; 2006 1945 all. 3 n. 12, 4705 cifra II n. 87, 4739 cifra I n. 4, 4869 cifra I n. 6; 2007 4967]
+[^263]: Introdotto dalla cifra I dell’O del 18 giu. 2008 (RU 2008 2737). Abrogato dall’all. n. 1 dell’O del 21 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 5113).
+[^264]: Introdotto dalla cifra I dell’O dell’8 dic. 2017 (RU 2018 741). Abrogato dalla cifra I dell’O del 15 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 3173).
+[^265]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^266]: RS 831.30
+[^267]: Introdotto dalla cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
+[^268]: RS 0.142.113.672
+[^269]: RU 2024 747
+[^270]: RS 0.142.113.367
+[^271]: RU 2024 747
+[^272]: RS 0.362.31
+[^273]: RS 0.362.1
+[^274]: RS 0.362.11
+[^275]: RS 0.362.32
+[^276]: RS 0.362.33
+[^277]: RS 0.362.311
+[^278]: RS 0.142.392.68
+[^279]: RS 0.362.32
+[^280]: RS 0.142.393.141
+[^281]: RS 0.142.395.141

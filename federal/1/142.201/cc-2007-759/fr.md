@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordonnance du 24 octobre 2007 relative à l'admission, au séjour et à l'exercice d'une activité lucrative (OASA)"
 short: "OASA"
 lang: "fr"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-2007-759-20251201-fr-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-759-20260101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à l’admission, au séjour et à l’exercice d’une a
 
 (OASA)
 
-du 24 octobre 2007 (État le 1<sup>er</sup> décembre 2025)
+du 24 octobre 2007 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -1422,23 +1422,23 @@ Les données visées à l’al. 1, let. a et b, peuvent être saisies de manièr
 
 # Chapitre 10a[^248] Eurodac
 
-###### Art. 87a Expert en empreintes digitales (art. 111i LEI)
+###### Art. 87a Expert en empreintes digitales (art. 111i LEI[^249])
 
-<sup>1</sup> Un expert en empreintes digitales des Services AFIS ADN de l’Office fédéral de la police est chargé d’effectuer un contrôle des empreintes digitales en vertu de l’art. 102*a*<sup>ter</sup> LAsi en cas de consultation de la banque de données Eurodac selon l’art. 111*i*, al. 6, LEI.
+<sup>1</sup> Un expert en empreintes digitales des Services AFIS ADN de l’Office fédéral de la police est chargé d’effectuer un contrôle des empreintes digitales en vertu de l’art. 102*a*<sup>ter</sup> LAsi en cas de consultation de la banque de données Eurodac selon l’art. 111*i*, al. 6, LEI[^250].
 
-<sup>2</sup> La procédure est régie par l’art. 11 de l’ordonnance 3 du 11 août 1999 sur l’asile (OA 3)[^249]. L’expert transmet le résultat de sa vérification au SEM ainsi qu’aux services (Corps des gardes-frontière, polices cantonales et communales) qui ont procédé à la comparaison Eurodac.
+<sup>2</sup> La procédure est régie par l’art. 11 de l’ordonnance 3 du 11 août 1999 sur l’asile (OA 3)[^251]. L’expert transmet le résultat de sa vérification au SEM ainsi qu’aux services (Corps des gardes-frontière, polices cantonales et communales) qui ont procédé à la comparaison Eurodac.
 
 ###### Art. 87b Droit d’accès et droit à la rectification ou à l’effacement des données Eurodac
 
-La procédure relative à l’exercice du droit d’accès et du droit à la rectification ou à l’effacement des données Eurodac est régie par l’art. 11*a* OA 3[^250].
+La procédure relative à l’exercice du droit d’accès et du droit à la rectification ou à l’effacement des données Eurodac est régie par l’art. 11*a* OA 3[^252].
 
 ###### Art. 87c Responsabilité en lien avec l’exploitation d’Eurodac
 
-La responsabilité en cas de dommages liés à l’exploitation d’Eurodac est régie par la loi du 14 mars 1958 sur la responsabilité[^251], notamment par ses art. 19*a* à 19*c*, qui s’appliquent par analogie.
+La responsabilité en cas de dommages liés à l’exploitation d’Eurodac est régie par la loi du 14 mars 1958 sur la responsabilité[^253], notamment par ses art. 19*a* à 19*c*, qui s’appliquent par analogie.
 
 ###### Art. 87d Surveillance du traitement des données Eurodac et sécurité des données
 
-Les art. 11*c* et 12 OA 3[^252] s’appliquent par analogie à la surveillance du traitement des données Eurodac et à la sécurité des données.
+Les art. 11*c* et 12 OA 3[^254] s’appliquent par analogie à la surveillance du traitement des données Eurodac et à la sécurité des données.
 
 # Chapitre 11 Compétences, communications et délais
 
@@ -1448,7 +1448,7 @@ Les art. 11*c* et 12 OA 3[^252] s’appliquent par analogie à la surveillance d
 
 <sup>2</sup> Le SEM se charge de toutes les tâches d’exécution de la LEI et des ordonnances d’application qui n’ont été attribuées ni à une autorité cantonale ni à une autre autorité fédérale.
 
-###### Art. 88a[^253] Situation particulière des mineurs non accompagnés (art. 64, al. 4 et 5, et 64a, al. 3<sup>bis</sup>, LEI)
+###### Art. 88a[^255] Situation particulière des mineurs non accompagnés (art. 64, al. 4 et 5, et 64a, al. 3<sup>bis</sup>, LEI)
 
 <sup>1</sup> Au cours de la procédure de renvoi, il est loisible aux autorités de déterminer, en recourant à des méthodes scientifiques, si l’âge indiqué par la personne concernée correspond bien à son âge réel.
 
@@ -1472,17 +1472,17 @@ Elle s’acquitte notamment des tâches suivantes:
 
 Le SEM édicte les directives nécessaires à l’exécution de la présente ordonnance.
 
-###### Art. 89a[^254] Communication de données personnelles à un État qui n’est lié à aucun des accords d’association à Schengen
+###### Art. 89a[^256] Communication de données personnelles à un État qui n’est lié à aucun des accords d’association à Schengen
 
-Il y a protection appropriée de la personne concernée au sens de l’art. 111*d*, al. 3, LEI lorsque des garanties appropriées respectent les exigences des art. 9 à 12 de l’ordonnance du 31 août 2022 sur la protection des données[^255].
+Il y a protection appropriée de la personne concernée au sens de l’art. 111*d*, al. 3, LEI lorsque des garanties appropriées respectent les exigences des art. 9 à 12 de l’ordonnance du 31 août 2022 sur la protection des données[^257].
 
 ###### Art. 90 Calcul des délais
 
 Lors du calcul des délais pour la déclaration d’arrivée, le jour de l’arrivée en Suisse est compté.
 
-# Chapitre 11a[^256] Dispositions pénales (art. 120, al. 2, LEI)
+# Chapitre 11a[^258] Dispositions pénales (art. 120, al. 2, LEI)
 
-###### Art. 90a[^257]
+###### Art. 90a[^259]
 
 Est puni d’une amende de 1000 francs au plus quiconque contrevient, intentionnellement ou par négligence:
 
@@ -1495,17 +1495,17 @@ Est puni d’une amende de 1000 francs au plus quiconque contrevient, intentionn
 
 Sont abrogés:
 
-- 1. le règlement d’exécution du 1<sup>er</sup> mars 1949 de la loi fédérale sur le séjour et l’établissement des étrangers[^258];
-- 2. l’ordonnance du 20 avril 1983 sur la procédure d’approbation en droit des étrangers[^259];
-- 3. l’ordonnance du 20 janvier 1971 concernant la déclaration du départ des étrangers[^260];
-- 4. l’ordonnance du 19 janvier 1965 concernant l’assurance de l’autorisation de séjour pour prise d’emploi[^261];
-- 5. l’ordonnance du 6 octobre 1986 limitant le nombre des étrangers[^262].
+- 1. le règlement d’exécution du 1<sup>er</sup> mars 1949 de la loi fédérale sur le séjour et l’établissement des étrangers[^260];
+- 2. l’ordonnance du 20 avril 1983 sur la procédure d’approbation en droit des étrangers[^261];
+- 3. l’ordonnance du 20 janvier 1971 concernant la déclaration du départ des étrangers[^262];
+- 4. l’ordonnance du 19 janvier 1965 concernant l’assurance de l’autorisation de séjour pour prise d’emploi[^263];
+- 5. l’ordonnance du 6 octobre 1986 limitant le nombre des étrangers[^264].
 
-###### Art. 91a[^263]
+###### Art. 91a[^265]
 
-###### Art. 91b[^264]
+###### Art. 91b[^266]
 
-###### Art. 91c[^265] Disposition transitoire relative à la modification du 15 août 2018
+###### Art. 91c[^267] Disposition transitoire relative à la modification du 15 août 2018
 
 <sup>1</sup> Jusqu’au 1<sup>er</sup> janvier 2020, les connaissances linguistiques sont réputées attestées au sens de l’art. 77*d*, al. 1, let. d, lorsque l’étranger dispose d’une attestation des compétences linguistiques qui repose sur une procédure d’attestation non conforme aux normes de qualité généralement reconnues en matière de tests linguistiques. Ce délai transitoire ne s’applique pas aux personnes assurant un encadrement ou un enseignement visées à l’art. 22*a.*
 
@@ -1513,11 +1513,11 @@ Sont abrogés:
 
 <sup>3</sup> Les prestations d’aide sociale accordées avant le 1<sup>er</sup> janvier 2019 qui n’étaient jusqu’alors pas soumises à l’obligation de communiquer et qui continuent d’être versées sont soumises à l’obligation de communiquer visée à l’art. 82*b*. Cette communication doit avoir lieu d’ici au 1<sup>er</sup> juillet 2019 au plus tard.
 
-<sup>4</sup> Les prestations complémentaires définies à l’art. 3, al. 1, let. a, LPC[^266] qui ont été accordées avant le 1<sup>er</sup> janvier 2019 et qui continuent d’être versées sont également soumises à l’obligation de communiquer visée à l’art. 82*d*. Cette communication doit avoir lieu d’ici au 1<sup>er</sup> juillet 2019 au plus tard.
+<sup>4</sup> Les prestations complémentaires définies à l’art. 3, al. 1, let. a, LPC[^268] qui ont été accordées avant le 1<sup>er</sup> janvier 2019 et qui continuent d’être versées sont également soumises à l’obligation de communiquer visée à l’art. 82*d*. Cette communication doit avoir lieu d’ici au 1<sup>er</sup> juillet 2019 au plus tard.
 
-###### Art. 91d[^267] Disposition transitoire relative à la modification du 22 mars 2019
+###### Art. 91d[^269] Disposition transitoire relative à la modification du 22 mars 2019
 
-Les ressortissants du Royaume-Uni qui sont couverts par le champ d’application de l’accord sur les droits acquis[^268] et qui, à l’entrée en vigueur de la modification du 22 mars 2019, disposent d’un titre de séjour non biométrique au sens de l’art. 71*b*, peuvent le conserver jusqu’à l’échéance de sa durée de validité, sauf si l’établissement d’un nouveau titre de séjour s’impose, notamment en raison de changements du titre de séjour.
+Les ressortissants du Royaume-Uni qui sont couverts par le champ d’application de l’accord sur les droits acquis[^270] et qui, à l’entrée en vigueur de la modification du 22 mars 2019, disposent d’un titre de séjour non biométrique au sens de l’art. 71*b*, peuvent le conserver jusqu’à l’échéance de sa durée de validité, sauf si l’établissement d’un nouveau titre de séjour s’impose, notamment en raison de changements du titre de séjour.
 
 ###### Art. 92 Entrée en vigueur
 
@@ -1533,26 +1533,26 @@ Annexe 1
 
 - a. nombre maximum pour les cantons: 2000
 
-| Zurich | 399 | Schaffhouse | 17 |
+| Appenzell Rh.-E. | 10 | Nidwald | 9 |
 |---|---|---|---|
-| Berne | 232 | Appenzell Rh.-E. | 10 |
-| Lucerne | 92 | Appenzell Rh.-I. | 3 |
-| Uri | 7 | Saint-Gall | 114 |
-| Schwyz | 31 | Grisons | 49 |
-| Obwald | 8 | Argovie | 128 |
-| Nidwald | 9 | Thurgovie | 53 |
-| Glaris | 8 | Tessin | 95 |
-| Zoug | 46 | Vaud | 182 |
-| Fribourg | 58 | Valais | 70 |
-| Soleure | 54 | Neuchâtel | 41 |
-| Bâle-Ville | 72 | Genève | 148 |
-| Bâle-Campagne | 57 | Jura | 17 |
+| Appenzell Rh.-I. | 3 | Obwald | 8 |
+| Argovie | 127 | Saint-Gall | 112 |
+| Bâle-Campagne | 57 | Schaffhouse | 17 |
+| Bâle-Ville | 72 | Schwyz | 32 |
+| Berne | 231 | Soleure | 53 |
+| Fribourg | 58 | Tessin | 94 |
+| Genève | 149 | Thurgovie | 52 |
+| Glaris | 8 | Uri | 7 |
+| Grisons | 49 | Valais | 71 |
+| Jura | 18 | Vaud | 181 |
+| Lucerne | 93 | Zoug | 48 |
+| Neuchâtel | 42 | Zürich | 399 |
 
 - b. nombre maximum pour la Confédération: 2000
 
-2. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2025 au 31 décembre 2025.
+2. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2026 au 31 décembre 2026.
 
-3. Si le nombre maximum d’autorisations fixé par la modification du 29 novembre 2023[^269] de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont imputées sur le nombre maximum de la Confédération (ch. 1, let. b).
+3. Si le nombre maximum d’autorisations fixé par la modification du 27 novembre 2024[^271] de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont imputées sur le nombre maximum de la Confédération (ch. 1, let. b).
 
 4. Le nombre maximum d’autorisations de séjour de courte durée délivrées aux personnes visées à l’art. 19*a* est fixé à 3000 au total:
 
@@ -1560,9 +1560,9 @@ Annexe 1
 |---|---|---|---|
 | 750 | 750 | 750 | 750 |
 
-5. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2025 au 31 décembre 2025; les autorisations sont accordées trimestriellement.
+5. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2026 au 31 décembre 2026; les autorisations sont accordées trimestriellement.
 
-6. Si le nombre maximum d’autorisations fixé par la modification du 29 novembre 2023 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont reportées sur le premier trimestre de l’année suivante.
+6. Si le nombre maximum d’autorisations fixé par la modification du 27 novembre 2024 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont reportées sur le premier trimestre de l’année suivante.
 
 7. Le nombre maximum d’autorisations de séjour de courte durée délivrées aux personnes visées à l’art. 19*b* est fixé à 1400 au total:
 
@@ -1570,9 +1570,9 @@ Annexe 1
 |---|---|---|---|
 | 350 | 350 | 350 | 350 |
 
-8. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2025 au 31 décembre 2025; les autorisations sont accordées trimestriellement.
+8. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2026 au 31 décembre 2026; les autorisations sont accordées trimestriellement.
 
-9. Le nombre maximum d’autorisations de séjour de courte durée délivrées aux personnes qui sont couvertes par le champ d’application de l’Accord du 11 octobre 2024 entre le Conseil fédéral suisse et le Gouvernement des États-Unis d’Amerique relatif à l’échange de stagiaires et de jeunes professionnels[^270] visées à l’art. art. 42, al. 2<sup>bis</sup> est fixé à 300 par année civile. Le solde non utilisé n’est pas reporté à l’année suivante.
+9. Le nombre maximum d’autorisations de séjour de courte durée délivrées aux personnes couvertes par le champ d’application de l’Accord du 11 octobre 2024 entre le Conseil fédéral suisse et le Gouvernement des États-Unis d’Amérique relatif à l’échange de stagiaires et de jeunes professionnels[^272] et visées à l’art. 42, al. 2<sup>bis</sup>, est fixé à 300 par année civile. Le solde non utilisé n’est pas reporté sur l’année suivante.
 
 Annexe 2
 
@@ -1582,38 +1582,38 @@ Annexe 2
 
 1. Le nombre maximum d’autorisations de séjour délivrées aux personnes visées à l’art. 20 est fixé à 4500 au total:
 
-- a. Nombre maximum pour les cantons: 1250
+- a. nombre maximum pour les cantons: 1250
 
-| Zurich | 249 | Schaffhouse | 11 |
+| Appenzell Rh.-E. | 6 | Nidwald | 6 |
 |---|---|---|---|
-| Berne | 145 | Appenzell Rh.-E. | 6 |
-| Lucerne | 58 | Appenzell Rh.-I. | 2 |
-| Uri | 4 | Saint-Gall | 71 |
-| Schwyz | 20 | Grisons | 31 |
-| Obwald | 5 | Argovie | 80 |
-| Nidwald | 5 | Thurgovie | 33 |
-| Glaris | 5 | Tessin | 59 |
-| Zoug | 29 | Vaud | 114 |
-| Fribourg | 36 | Valais | 44 |
-| Soleure | 33 | Neuchâtel | 26 |
-| Bâle-Ville | 45 | Genève | 92 |
-| Bâle-Campagne | 36 | Jura | 11 |
+| Appenzell Rh.-I. | 2 | Obwald | 5 |
+| Argovie | 80 | Saint-Gall | 70 |
+| Bâle-Campagne | 36 | Schaffhouse | 11 |
+| Bâle-Ville | 45 | Schwyz | 20 |
+| Berne | 144 | Soleure | 33 |
+| Fribourg | 36 | Tessin | 59 |
+| Genève | 93 | Thurgovie | 33 |
+| Glaris | 5 | Uri | 4 |
+| Grisons | 31 | Valais | 44 |
+| Jura | 11 | Vaud | 113 |
+| Lucerne | 58 | Zoug | 30 |
+| Neuchâtel | 26 | Zürich | 249 |
 
-- b. Nombre maximum pour la Confédération: 3250
+- b. nombre maximum pour la Confédération: 3250
 
-2. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2025 au 31 décembre 2025.
+2. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2026 au 31 décembre 2026.
 
-3. Si le nombre maximum d’autorisations fixé par la modification du 29 novembre 2023[^271] de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont imputées sur le nombre maximum de la Confédération (ch. 1, let. b).
+3. Si le nombre maximum d’autorisations fixé par la modification du 27 novembre 2024[^273] de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont imputées sur le nombre maximum de la Confédération (ch. 1, let. b).
 
 4. Le nombre maximum d’autorisations de séjour délivrées aux personnes visées à l’art. 20*a* est fixé à 500 au total:
 
-| 1<sup>er</sup> janvier–31 mars | 1<sup>er</sup> avril–30 juin | 1<sup>er</sup> juillet–30 septembre | 1<sup>er</sup> octobre–31 décembre |
+| 1<sup>er</sup> janvier–31 mars | 1<sup>er</sup> avril–30 juin | 1<sup>er</sup> juillet–30 septembre | 1<sup>er</sup><sup></sup>octobre–31 décembre |
 |---|---|---|---|
 | 125 | 125 | 125 | 125 |
 
-5. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2025 au 31 décembre 2025; les autorisations sont accordées trimestriellement.
+5. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2026 au 31 décembre 2026; les autorisations sont accordées trimestriellement.
 
-6. Si le nombre maximum d’autorisations fixé par la modification du 29 novembre 2023 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont reportées sur le premier trimestre de l’année suivante.
+6. Si le nombre maximum d’autorisations fixé par la modification du 27 novembre 2024 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont reportées sur le premier trimestre de l’année suivante.
 
 7. Le nombre maximum d’autorisations de séjour délivrées aux personnes visées à l’art. 20*b* est fixé à 2100 au total:
 
@@ -1621,7 +1621,7 @@ Annexe 2
 |---|---|---|---|
 | 525 | 525 | 525 | 525 |
 
-8. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2025 au 31 décembre 2025; les autorisations sont accordées trimestriellement.
+8. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2026 au 31 décembre 2026; les autorisations sont accordées trimestriellement.
 
 Annexe 3
 
@@ -1631,12 +1631,12 @@ Annexe 3
 
 Les accords d’association à Schengen comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen<sup>[^272]</sup>;
-- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs<sup>[^273]</sup>;
-- c. Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen<sup>[^274]</sup>;
-- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège<sup>[^275]</sup>;
-- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne<sup>[^276]</sup>;
-- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen<sup>[^277]</sup>.
+- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen<sup>[^274]</sup>;
+- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs<sup>[^275]</sup>;
+- c. Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen<sup>[^276]</sup>;
+- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège<sup>[^277]</sup>;
+- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne<sup>[^278]</sup>;
+- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen<sup>[^279]</sup>.
 
 Annexe 4
 
@@ -1646,10 +1646,10 @@ Annexe 4
 
 Les accords d’association à Dublin comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse (AAD)[^278];
-- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^279];
-- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^280];
-- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentées dans un État Membre ou en Suisse[^281].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse (AAD)[^280];
+- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^281];
+- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^282];
+- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentées dans un État Membre ou en Suisse[^283].
 
 [^1]: RS 142.20
 [^2]: RS 142.31
@@ -1899,36 +1899,38 @@ Les accords d’association à Dublin comprennent les accords suivants:
 [^246]: RS 142.204
 [^247]: Introduit par le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 883).
 [^248]: Introduit par le ch. I 1 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849).
-[^249]: RS 142.314
-[^250]: RS 142.314
-[^251]: RS 170.32
+[^249]: Actuellement «l’art. 109k LEI».
+[^250]: Actuellement «l’art. 109k, al. 6, LEI».
+[^251]: RS 142.314
 [^252]: RS 142.314
-[^253]: Introduit par le ch. I 1 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849).
-[^254]: Introduit par le ch. I 3 de l’O du 22 oct. 2008 (Schengen et Dublin) (RO 2008 5421). Nouvelle teneur selon l’annexe 2 ch. II 4 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^255]: RS 235.11
-[^256]: Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6273).
-[^257]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
-[^258]: [RO 1949 232, 1980 1730 art. 16, 1983 534, 1986 1791 art. 57 al. 2, 1987 1669 art. 13 ch. 2, 1989 2234 art. 57 al. 2, 1996 2243 ch. I 31, 2006 965 annexe ch. 2 4705 ch. II 2]
-[^259]: [RO 1983 535, 1986 1482, 1996 2243 ch. I 32, 1998 846, 2002 1769 ch. III 2, 2006 1945 annexe 3 ch. 1]
-[^260]: [RO 1971 69, 1996 2243 ch. I 33]
-[^261]: [RO 1965 62, 1996 2243 ch. I 34, 2002 1741 art. 35 ch. 1]
-[^262]: [RO 1986 1791, 1987 1334, 1989 2234, 1990 1720, 1991 2236, 1992 2040, 1993 1460 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726, 2002 1769 1778 3571 4167 ch. II, 2004 4389 5397, 2005 4841, 2006 1945 annexe 3 ch. 12 4705 ch.II 87 4739 ch. I 4 4869 ch.I 6, 2007 4967]
-[^263]: Introduit par le ch. I de l’O du 18 juin 2008 (RO 2008 2737). Abrogé par l’annexe ch. 1 de l’O du 21 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 5113).
-[^264]: Introduit par le ch. I de l’O du 8 déc. 2017 (RO 2018 741). Abrogé par le ch. I de l’O du 15 août 2018, avec effet au 1er janv. 2019 (RO 2018 3173).
-[^265]: Introduit par le ch. I de l’O du 15 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3173).
-[^266]: RS 831.30
-[^267]: Introduit par le ch. I de l’O du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5853).
-[^268]: RS 0.142.113.672
-[^269]: RO 2023 793
-[^270]: RS 0.142.113.367
-[^271]: RO 2023 793
-[^272]: RS 0.362.31
-[^273]: RS 0.362.1
-[^274]: RS 0.362.11
-[^275]: RS 0.362.32
-[^276]: RS 0.362.33
-[^277]: RS 0.362.311
-[^278]: RS 0.142.392.68
-[^279]: RS 0.362.32
-[^280]: RS 0.142.393.141
-[^281]: RS 0.142.395.141
+[^253]: RS 170.32
+[^254]: RS 142.314
+[^255]: Introduit par le ch. I 1 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849).
+[^256]: Introduit par le ch. I 3 de l’O du 22 oct. 2008 (Schengen et Dublin) (RO 2008 5421). Nouvelle teneur selon l’annexe 2 ch. II 4 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^257]: RS 235.11
+[^258]: Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6273).
+[^259]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
+[^260]: [RO 1949 232, 1980 1730 art. 16, 1983 534, 1986 1791 art. 57 al. 2, 1987 1669 art. 13 ch. 2, 1989 2234 art. 57 al. 2, 1996 2243 ch. I 31, 2006 965 annexe ch. 2 4705 ch. II 2]
+[^261]: [RO 1983 535, 1986 1482, 1996 2243 ch. I 32, 1998 846, 2002 1769 ch. III 2, 2006 1945 annexe 3 ch. 1]
+[^262]: [RO 1971 69, 1996 2243 ch. I 33]
+[^263]: [RO 1965 62, 1996 2243 ch. I 34, 2002 1741 art. 35 ch. 1]
+[^264]: [RO 1986 1791, 1987 1334, 1989 2234, 1990 1720, 1991 2236, 1992 2040, 1993 1460 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726, 2002 1769 1778 3571 4167 ch. II, 2004 4389 5397, 2005 4841, 2006 1945 annexe 3 ch. 12 4705 ch.II 87 4739 ch. I 4 4869 ch.I 6, 2007 4967]
+[^265]: Introduit par le ch. I de l’O du 18 juin 2008 (RO 2008 2737). Abrogé par l’annexe ch. 1 de l’O du 21 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 5113).
+[^266]: Introduit par le ch. I de l’O du 8 déc. 2017 (RO 2018 741). Abrogé par le ch. I de l’O du 15 août 2018, avec effet au 1er janv. 2019 (RO 2018 3173).
+[^267]: Introduit par le ch. I de l’O du 15 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3173).
+[^268]: RS 831.30
+[^269]: Introduit par le ch. I de l’O du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5853).
+[^270]: RS 0.142.113.672
+[^271]: RO 2024 747
+[^272]: RS 0.142.113.367
+[^273]: RO 2024 747
+[^274]: RS 0.362.31
+[^275]: RS 0.362.1
+[^276]: RS 0.362.11
+[^277]: RS 0.362.32
+[^278]: RS 0.362.33
+[^279]: RS 0.362.311
+[^280]: RS 0.142.392.68
+[^281]: RS 0.362.32
+[^282]: RS 0.142.393.141
+[^283]: RS 0.142.395.141
