@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.700"
 title: "Transparenzgesetz"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/230363/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260341/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33970"
 format: "pdf-layout"
 ---
@@ -84,18 +84,18 @@ Dieses Gesetz regelt:
 
 # III. Offenlegung von Interessenbindungen
 
-###### § 7 Geltungsbereich – a) Kanton
+###### § 7[^4] Geltungsbereich – a) Kanton
 
 <sup>1</sup> Im Kanton gilt die Pflicht zur Offenlegung der Interessenbindungen für folgende öffentlichen Ämter:
 
 - a) Kantons- und Regierungsrat;
 - b) Kantons-, Verwaltungs-, Straf-, Jugend- und Zwangsmassnahmenrichter;
-- c) Erziehungs- und Bankrat;
+- c) Erziehungsrat, Bankrat und Verwaltungskommission der Sozialversicherungsanstalt Schwyz;
 - d) Beauftragte Person für Öffentlichkeit und Datenschutz und deren Stellvertretung;
 - e) Staatsschreiber;
 - f) Oberstaatsanwalt und dessen Stellvertretung.
 
-<sup>2</sup> Bei Wahlen in den Ständerat gilt die Pflicht zur Offenlegung der Interessenbindungen ausschliesslich für das Anmeldeverfahren; im Übrigen bleibt das Bundesgesetz über die Bundesversammlung vom 13. Dezember 2002[^4] vorbehalten.
+<sup>2</sup> Bei Wahlen in den Ständerat gilt die Pflicht zur Offenlegung der Interessenbindungen ausschliesslich für das Anmeldeverfahren; im Übrigen bleibt das Bundesgesetz über die Bundesversammlung vom 13. Dezember 2002[^5] vorbehalten.
 
 ###### § 8 b) Bezirke und Gemeinden
 
@@ -149,7 +149,7 @@ Der Präsident der Behörde oder des Gerichts sorgt für die Offenlegung der Int
 
 ###### § 14 Datenschutz
 
-<sup>1</sup> Die Bearbeitung der Personendaten im öffentlichen Register richtet sich nach dem Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz vom 23. Mai 2007[^5].
+<sup>1</sup> Die Bearbeitung der Personendaten im öffentlichen Register richtet sich nach dem Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz vom 23. Mai 2007[^6].
 
 <sup>2</sup> Der Präsident der Behörde oder des Gerichts sorgt für die Einhaltung der Datenschutzbestimmungen.
 
@@ -172,7 +172,7 @@ Der Präsident der Behörde oder des Gerichts sorgt für die Offenlegung der Int
 
 Die nachfolgenden Erlasse werden wie folgt geändert:
 
-# 1. Wahl- und Abstimmungsgesetz (WAG) vom 15. Oktober 1970[^6]
+# 1. Wahl- und Abstimmungsgesetz (WAG) vom 15. Oktober 1970[^7]
 
 § 7 Abs. 1
 
@@ -182,11 +182,11 @@ Die nachfolgenden Erlasse werden wie folgt geändert:
 
 <sup>2</sup> (Die Veröffentlichung für Wahlen muss enthalten:)
 
-- d) den Hinweis auf die Pflicht zur Offenlegung der Finanzierung und der Interessenbindungen gemäss Transparenzgesetz vom 6. Februar 2019[^7].
+- d) den Hinweis auf die Pflicht zur Offenlegung der Finanzierung und der Interessenbindungen gemäss Transparenzgesetz vom 6. Februar 2019[^8].
 
 <sup>3</sup> (Die Veröffentlichung für Abstimmungen muss enthalten:)
 
-- c) den Hinweis auf die Pflicht zur Offenlegung der Finanzierung gemäss Transparenzgesetz vom 6. Februar 2019[^8].
+- c) den Hinweis auf die Pflicht zur Offenlegung der Finanzierung gemäss Transparenzgesetz vom 6. Februar 2019[^9].
 
 § 36 Abs. 1
 
@@ -204,25 +204,25 @@ Bisherige Abs. 3 und 4 werden zu Abs. 2 und 3.
 
 § 40 Abs. 3 (neu)[^3] Die Stimme kann nur für Personen abgegeben werden, die im Anmeldeverfahren gültig zur Wahl vorgeschlagen worden sind.
 
-# 2. Kantonsratswahlgesetz (KRWG) vom 17. Dezember 2014[^9]
+# 2. Kantonsratswahlgesetz (KRWG) vom 17. Dezember 2014[^10]
 
-§ 4 Abs. 3[^3] Die Vorgeschlagenen sind im Wahlvorschlag mit Namen und Vornamen, Geburtsdatum, Berufsbezeichnung sowie Wohnadresse einschliesslich Postleitzahl anzugeben. Zudem haben die Vorgeschlagenen gleichzeitig ihre Interessenbindungen gemäss Transparenzgesetz vom 6. Februar 2019[^10] offenzulegen.
+§ 4 Abs. 3[^3] Die Vorgeschlagenen sind im Wahlvorschlag mit Namen und Vornamen, Geburtsdatum, Berufsbezeichnung sowie Wohnadresse einschliesslich Postleitzahl anzugeben. Zudem haben die Vorgeschlagenen gleichzeitig ihre Interessenbindungen gemäss Transparenzgesetz vom 6. Februar 2019[^11] offenzulegen.
 
-# 3. Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April 1977[^11]
+# 3. Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April 1977[^12]
 
 | § 2b | Offenlegung von Interessenbindungen |
 |---|---|
 
-Mitglieder des Kantonsrates und Personen, die für den Kantonsrat kandidieren, legen ihre Interessenbindungen gemäss Transparenzgesetz vom 6. Februar 2019[^12] offen.
+Mitglieder des Kantonsrates und Personen, die für den Kantonsrat kandidieren, legen ihre Interessenbindungen gemäss Transparenzgesetz vom 6. Februar 2019[^13] offen.
 
 | § 79 | Offenlegung von Interessenbindungen |
 |---|---|
 
-Personen, auf die das Transparenzgesetz vom 6. Februar 2019[^13] anwendbar ist, legen ihre Interessenbindungen nach dessen Vorschriften offen.
+Personen, auf die das Transparenzgesetz vom 6. Februar 2019[^14] anwendbar ist, legen ihre Interessenbindungen nach dessen Vorschriften offen.
 
-# 4. Justizgesetz vom 18. November 2009[^14]
+# 4. Justizgesetz vom 18. November 2009[^15]
 
-§ 34 Abs. 5[^5] Die neu zu besetzenden Richterstellen sind zusätzlich zur Ankündigung der Wahl öffentlich auszuschreiben. In der Ausschreibung ist auf die Pflicht zur Offenlegung von Interessenbindungen gemäss Transparenzgesetz vom 6. Juli 2019[^15] hinzuweisen.
+§ 34 Abs. 5[^5] Die neu zu besetzenden Richterstellen sind zusätzlich zur Ankündigung der Wahl öffentlich auszuschreiben. In der Ausschreibung ist auf die Pflicht zur Offenlegung von Interessenbindungen gemäss Transparenzgesetz vom 6. Juli 2019[^16] hinzuweisen.
 
 ###### § 17 Referendum, Veröffentlichung, Inkrafttreten
 
@@ -230,21 +230,22 @@ Personen, auf die das Transparenzgesetz vom 6. Februar 2019[^13] anwendbar ist, 
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^16]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^17]
 
-[^1]: GS 25-45 mit Änderungen vom 17. November 2021 (GS 26-57).
+[^1]: GS 25-45 mit Änderungen vom 17. November 2021 (GS 26-57) und vom 21. Mai 2025 (Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung, GS 27-67h).
 [^2]: Angenommen in der Volksabstimmung vom 19. Mai 2019 mit 24 713 Ja gegen 20 687 Nein (Abl 2019 1204).
 [^3]: Abs. 3 in der Fassung vom 17. November 2021.
-[^4]: SR 171.10.
-[^5]: SRSZ 140.410.
-[^6]: SRSZ 120.100.
-[^7]: SRSZ 140.700.
+[^4]: § 7 Abs. 1 Bst. c in der Fassung vom 21. Mai 2025.
+[^5]: SR 171.10.
+[^6]: SRSZ 140.410.
+[^7]: SRSZ 120.100.
 [^8]: SRSZ 140.700.
-[^9]: SRSZ 120.200.
-[^10]: SRSZ 140.700.
-[^11]: SRSZ 142.110.
-[^12]: SRSZ 140.700.
+[^9]: SRSZ 140.700.
+[^10]: SRSZ 120.200.
+[^11]: SRSZ 140.700.
+[^12]: SRSZ 142.110.
 [^13]: SRSZ 140.700.
-[^14]: SRSZ 231.110.
-[^15]: SRSZ 140.700.
-[^16]: 1. Juli 2022 (Abl 2022 1366); Änderungen vom 17. November 2021 am 1. Juli 2022 (Abl 2022 1366) in Kraft getreten.
+[^14]: SRSZ 140.700.
+[^15]: SRSZ 231.110.
+[^16]: SRSZ 140.700.
+[^17]: 1. Juli 2022 (Abl 2022 1366); Änderungen vom 17. November 2021 am 1. Juli 2022 (Abl 2022 1366) und vom 21. Mai 2025 am 1. Januar 2026 (Abl 2025 2274) in Kraft getreten.
