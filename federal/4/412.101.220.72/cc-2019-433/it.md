@@ -4,8 +4,8 @@ sr: "412.101.220.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/433"
 title: "Ordinanza della SEFRI del 1° luglio 2019 sulla formazione professionale di base Lattoniera/Lattoniere con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/433/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2019-433-20241001-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/433/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2019-433-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Lattoniera/Lattoniere<br>con attestato federale di capacità (AFC)
 
-del 1° luglio 2019 (Stato 1° ottobre 2024)
+del 1° luglio 2019 (Stato 1° gennaio 2026)
 
 | 45405 | Lattoniera AFC / Lattoniere AFC Spenglerin EFZ / Spengler EFZ Ferblantière CFC / Ferblantier CFC |
 |---|---|
@@ -121,7 +121,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 | Insegnamento | 1° anno | 2° anno | 3° anno | 4° anno | Totale |
 |---|---|---|---|---|---|
-| a. Conoscenze professionali | [tab] | [tab] | [tab] | [tab] | [tab] |
+| a. Conoscenze professionali |  |  |  |  |  |
 | – Pianificazione dei lavoriEsecuzione dei lavori di rifinitura | 105 | 70 | 50 | 85 | 310 |
 | – Fabbricazione degli elementi di lattoneriaPosa degli strati strutturali su tetti piani e facciateMontaggio degli elementi di lattoneria su tetti piani, tetti a falde e facciate | 95 | 130 | 150 | 115 | 490 |
 | Totale conoscenze professionali | 200 | 200 | 200 | 200 | 800 |
@@ -131,7 +131,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -155,7 +155,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 | 3 | 8 | Montare i profilati in lamiera Montare gli impianti solari Consegnare l’opera al cliente | 4 giorni |
 | 4 | 9 | Trasportare gli elementi di lattoneria e il materiale sul luogo del montaggio | 4 giorni |
 | 4 | 10 | Consegnare l’opera al cliente Effettuare i rilievi finali Redigere rapporti | 2 giorni |
-| Totale |  |  | 51 giorni .[^7] |
+| Totale |  |  | 51 giorni .[^8] |
 
 <sup>3</sup> Nell’ultimo semestre della formazione professionale di base non si possono svolgere corsi interaziendali.
 
@@ -163,7 +163,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^9] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -181,7 +181,7 @@ Il piano di formazione:
 
 # Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda
 
-###### Art. 10[^9] Requisiti professionali richiesti ai formatori
+###### Art. 10[^10] Requisiti professionali richiesti ai formatori
 
 Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:
 
@@ -268,7 +268,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 3 | Esecuzione dei lavori di rifinitura | 10 % |
 | 4 | Colloquio professionale | 15 % |
 
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^12].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -375,7 +375,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 12 dicembre 2007[^11] sulla formazione professionale di base Lattoniera/Lattoniere con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 12 dicembre 2007[^13] sulla formazione professionale di base Lattoniera/Lattoniere con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 26 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -395,8 +395,10 @@ La presente ordinanza entra in vigore il 1° gennaio 2020
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Aggiornato dalla cifra I dell’O della SEFRI del 22 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 573).
-[^8]: Il piano del 1° luglio 2019 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^9]: Nuovo testo giusta la cifra I dell’O della SEFRI del 15 ago. 2024, in vigore dal 1° ott. 2024 (RU 2024 474).
-[^10]: RS 412.101.241
-[^11]: [RU 2008 107; 2014 3625; 2017 7331 cifra I n. 48, cifra II n. 48, cifra IV]
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: Aggiornato dalla cifra I dell’O della SEFRI del 22 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 573).
+[^9]: Il piano del 1° luglio 2019 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^10]: Nuovo testo giusta la cifra I dell’O della SEFRI del 15 ago. 2024, in vigore dal 1° ott. 2024 (RU 2024 474).
+[^11]: RS 412.101.241
+[^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^13]: [RU 2008 107; 2014 3625; 2017 7331 cifra I n. 48, cifra II n. 48, cifra IV]
