@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/204"
 title: "Ordonnance du SEFRI du 15 mars 2022 sur la formation professionnelle initiale d’employée d’exploitation / employé d’exploitation avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/204/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2022-204-20240401-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/204/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-204-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>d’employée d’exploitation / employé d’exploitation <br>avec attestation fédérale de formation professionnelle (AFP)
 
-du 15 mars 2022 (État le 1<sup>er</sup> avril 2024)
+du 15 mars 2022 (État le 1<sup>er</sup> janvier 2026)
 
 | 80203 | Employée d’exploitation AFP / Employé d’exploitation AFP Unterhaltspraktikerin EBA / Unterhaltspraktiker EBA<br>Addetta operatrice di edifici e infrastrutture CFP /<br>Addetto operatore di edifici e infrastrutture CFP |
 |---|---|
@@ -103,7 +103,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 | Enseignement | 1<sup>re</sup> année | 2<sup>e</sup> année | Total |
 |---|---|---|---|
-| a. Connaissances professionnelles | [tab] | [tab] | [tab] |
+| a. Connaissances professionnelles |  |  |  |
 | – Préparation des travaux d’exploitation<br>Finalisation des travaux d’exploitation | 80 | 40 | 120 |
 | – Nettoyage de l’installation et des infrastructures exploitées | 40 | 60 | 100 |
 | – Entretien et réparation des installations extérieures <br>et intérieures et entretien des espaces verts | 80 | 100 | 180 |
@@ -114,7 +114,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -140,7 +140,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^7] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -238,7 +238,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 2 | Entretien et réparation des installations extérieures et intérieures et entretien des espaces verts | 50 % |
 | 3 | Entretien professionnel | 20 % |
 
-- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -339,7 +339,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 8 septembre 2014 sur la formation professionnelle initiale d’employée d’exploitation / employé d’exploitation avec attestation fédérale de formation professionnelle (AFP)[^9] est abrogée.
+L’ordonnance du SEFRI du 8 septembre 2014 sur la formation professionnelle initiale d’employée d’exploitation / employé d’exploitation avec attestation fédérale de formation professionnelle (AFP)[^11] est abrogée.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -358,7 +358,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2023.
 [^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^4]: RS 822.115
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^6]: RS 412.101.241
-[^7]: Le plan de formation du 15 mars 2022 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^8]: RS 412.101.241
-[^9]: [RO 2014 3259; 2017 7331 ch. I 158, II 158 et III 29]
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: Le plan de formation du 15 mars 2022 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: [RO 2014 3259; 2017 7331 ch. I 158, II 158 et III 29]

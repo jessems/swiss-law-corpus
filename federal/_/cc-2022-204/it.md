@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/204"
 title: "Ordinanza della SEFRI del 15 marzo 2022 sulla formazione professionale di base Addetta operatrice di edifici e infrastrutture / Addetto operatore di edifici e infrastrutture con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/204/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2022-204-20240401-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/204/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2022-204-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base<br>Addetta operatrice di edifici e infrastrutture /<br>Addetto operatore di edifici e infrastrutture <br>con certificato federale di formazione pratica (CFP)
 
-del 15 marzo 2022 (Stato 1° aprile 2024)
+del 15 marzo 2022 (Stato 1° gennaio 2026)
 
 | 80203 | Addetta operatrice / <br>Addetto operatore di edifici e infrastrutture CFP<br>Unterhaltspraktikerin EBA / Unterhaltspraktiker EBA<br>Employée d’exploitation AFP / Employé d’exploitation AFP |
 |---|---|
@@ -116,7 +116,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -142,7 +142,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -163,7 +163,7 @@ Il piano di formazione:
 
 Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:
 
-- a. attestato federale di capacità di operatore di edifici e infrastrutture AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
+- attestato federale di capacità di operatore di edifici e infrastrutture AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - b. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività dell’addetto operatore di edifici e infrastrutture CFP e almeno cinque anni di esperienza professionale nel campo d’insegnamento;
 - c. titolo della formazione professionale superiore in ambito pertinente;
 - d. diploma di scuola universitaria in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento.
@@ -239,7 +239,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 2 | Conservazione del valore e riparazione degli impianti interni ed esterni e cura delle zone verdi | 50 % |
 | 3 | Colloquio professionale | 20 % |
 
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -340,7 +340,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI dell’8 settembre 2014<sup>[^9]</sup> sulla formazione professionale di base per Addetto operatore di edifici e infrastrutture con certificato federale di formazione pratica (CFP) è abrogata.
+L’ordinanza della SEFRI dell’8 settembre 2014<sup>[^11]</sup> sulla formazione professionale di base per Addetto operatore di edifici e infrastrutture con certificato federale di formazione pratica (CFP) è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -360,6 +360,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2023.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Il piano del 15 mar. 2022 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^8]: RS 412.101.241
-[^9]: [RU 2014 3259; 2017 7331 I 158, II 158, III 29]
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: Il piano del 15 mar. 2022 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^9]: RS 412.101.241
+[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^11]: [RU 2014 3259; 2017 7331 cifra I n. 158, cifra II n. 158, cifra III n. 29]
