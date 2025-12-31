@@ -4,8 +4,8 @@ sr: "412.101.220.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/524"
 title: "Ordonnance du SEFRI du 19 août 2014 sur la formation professionnelle initiale de technologue en production chimique et pharmaceutique avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/524/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2014-524-20240401-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/524/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-524-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale de technologue en production chimique et pharmaceutique avec certificat fédéral de capacité (CFC)[^1]*
 
-du 19 août 2014 (État le 1<sup>er</sup> avril 2024)
+du 19 août 2014 (État le 1<sup>er</sup> janvier 2026)
 
 | 37005 | Technologue en production chimique et pharmaceutique CFC Chemie- und Pharmatechnologin EFZ/ Chemie- und Pharmatechnologe EFZ Tecnologa/Tecnologo di chimica e chimica farmaceutica AFC |
 |---|---|
@@ -131,14 +131,14 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 | – Manipulation des sources d’énergie et des matières premières | 20 | 0 | 0 | <br>20 |
 | – Préparation et réparation des installations et des appareils | 140 | 120 | 0 | <br>260 |
 | – Exécution des procédés chimiques, biotechnologiques et pharmaceutiques | 200 | 120 | 160 | <br><br>480 |
-| Total des périodes d’enseigne-ment pour les connaissances professionnelles | 500 | 340 | 160 | **<br>1000** |
+| Total des périodes d’enseignement pour les connaissances professionnelles | <br>500 | <br>340 | <br>160 | **<br>1000** |
 | b. Culture générale | 120 | 120 | 120 | 360 |
 | c. Sport | 80 | 60 | 40 | 180 |
-| Total des périodes d’enseigne-ment | 700 | 520 | 320 | **1540** |
+| Total des périodes d’enseignement | 700 | 520 | 320 | **1540** |
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -192,7 +192,7 @@ Le plan de formation:
   - 3. le niveau d’exigences de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
 
-<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^10]
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^11]
 
 # Section 6 Exigences minimales posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
@@ -274,7 +274,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 
 | Point d’appréciation | Description | Pondération |
 |---|---|---|
-| 1 | Exécution et résultat du travail[^11] | 70 % |
+| 1 | Exécution et résultat du travail[^12] | 70 % |
 | 2 | Documentation | 10 % |
 | 3 | Présentation | 10 % |
 | 4 | Entretien professionnel | 10 % |
@@ -289,7 +289,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3. | Préparation et réparation des installations et des appareils | 60 min. |  | 25 % |
 | 4. | Exécution des procédés chimiques, biotechnologiques et pharmaceutiques | 90 min. |  | 40 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^13] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^14].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -410,7 +410,7 @@ Les organes responsables des cours interentreprises sont:
 
 ###### Art. 25 Abrogation d’autres actes
 
-<sup>1</sup> L’ordonnance du SEFRI du 15 décembre 2005 sur la formation professionnelle initiale de technologue en production chimique et pharmaceutique avec certificat fédéral de capacité (CFC)[^13] est abrogée.
+<sup>1</sup> L’ordonnance du SEFRI du 15 décembre 2005 sur la formation professionnelle initiale de technologue en production chimique et pharmaceutique avec certificat fédéral de capacité (CFC)[^15] est abrogée.
 
 <sup>2</sup> L’approbation du plan de formation de technologue en production chimique et pharmaceutique CFC du 15 décembre 2005 est révoquée.
 
@@ -434,8 +434,10 @@ Les organes responsables des cours interentreprises sont:
 [^6]: Nouvelle teneur selon le ch. I 14 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Nouvelle teneur selon le ch. II 14 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^9]: RS 412.101.241
-[^10]: Nouvelle teneur selon le ch. III 3 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^11]: Version du 30 juin 2015
-[^12]: RS 412.101.241
-[^13]: RO 2006 205
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: Nouvelle teneur selon le ch. III 3 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^12]: Version du 30 juin 2015
+[^13]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^14]: RS 412.101.241
+[^15]: RO 2006 205
