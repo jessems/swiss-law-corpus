@@ -1,152 +1,70 @@
 ---
 jurisdiction: "TG"
 number: "822.9"
-title: "Gesetz über die öffentlichen Ruhetage"
+title: "Ruhetagsgesetz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/237383/de"
+version: "2026-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/822.9/versions/2949/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17816"
-format: "pdf"
+format: "lexwork"
 ---
 
 822.9
 
-Gesetz über die öffentlichen Ruhetage (Ruhetagsgesetz,
-RTG)
-vom 11. Mai 1989 (Stand 1. Januar 2003)
+Ruhetagsgesetz
 
-§ 1
-Öffentliche Ruhetage
-1 Öffentliche Ruhetage sind:
-1.
-die Sonntage;
-2.
-Neujahr, 2. Januar, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Weihnachtstag und 26. Dezember;
-3.
-1. Mai und 1. August.
-§ 2*
-Feiertage nach Bundesrecht
-1 Die Ruhetage gemäss § 1 Ziff. 2 sind Feiertage im Sinn von Art. 18 Abs. 2 des
-Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel vom
-13. März 1964 (Arbeitsgesetz)1) sowie Art. 19 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz) vom 25. Juni 19822).
-§ 3
-Arbeitsgesetzgebung als kantonales Recht
-1 Zur Gewährleistung der öffentlichen Ruhe an den Ruhetagen gemäss § 1 Ziff. 3
-werden die Bestimmungen der Arbeitsgesetzgebung betreffend das Verbot der Sonntagsarbeit als kantonales Recht angewendet.
-2 Ausgenommen sind die Bestimmungen über Ersatzruhe, Lohnzuschläge und
-Arbeitsschluss am Vorabend.
-3 Einer Bewilligung zur Beschäftigung von Arbeitnehmern bedarf es nur, sofern
-nicht eine Bewilligung zur Sonntagsarbeit im Sinne des Arbeitsgesetzes vorliegt.
-Die Bewilligung wird vom kantonalen Industrie- und Gewerbeinspektorat erteilt.
-§ 4
-Öffentliche Verwaltungen, Schulen
-1 Öffentliche Verwaltungen und Schulen bleiben an Ruhetagen geschlossen.
+(RTG)
 
-1)
-2)
+vom 05.02.2025 (Stand 01.01.2026)
 
-SR 822.11
-Jetzt Art. 113 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die
-Insolvenzentschädigung (AVIG; SR 837.0)
+###### § 1 Öffentliche Ruhetage
 
-* Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Öffentliche Ruhetage sind:
 
-1
+- 1. die Sonntage
+- 2. Neujahr, 2. Januar, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Weihnachtstag und 26. Dezember
+- 3. 1. Mai und 1. August
 
-822.9
+###### § 2 Hohe Feiertage
 
-RTG
+<sup>1</sup> Die öffentlichen Ruhetage Karfreitag, Ostersonntag, Pfingstsonntag, Eidgenössischer Dank-, Buss- und Bettag und Weihnachtstag gelten als hohe Feiertage.
 
-§ 5
-Unzulässige Tätigkeiten
-1 Arbeiten, Betätigungen oder Veranstaltungen, die durch Lärm oder auf andere
-Weise die dem jeweiligen Ruhetag angemessene Ruhe ernstlich stören, sind mit
-Ausnahme der bewilligten Sonntagsverkäufe verboten. *
-2 Am Karfreitag, Ostersonntag, Pfingstsonntag, am Eidgenössischen Dank-, Bussund Bettag sowie am Weihnachtstag sind insbesondere verboten: *
-1.
-Öffentliche Filmvorführungen, Schaustellungen und Theateraufführungen;
-2.
-öffentliche Versammlungen, Umzüge und Konzerte nicht-religiöser Art;
-3.
-Schiessübungen und Sportveranstaltungen jeder Art.
-§ 6
-Ausnahmen
-1 Alle lebensnotwendigen Verrichtungen sowie solche, deren Unterlassung unvermeidlich zu unzumutbaren Schäden führen würde, sind gestattet, auch wenn sie die
-angemessene Ruhe stören.
-2 Veranstaltungen, die dem Charakter der Ruhetage gemäss § 5 Abs. 2 Rechnung tragen, können durch die Gemeinde bewilligt werden. Für den Verkauf von Waren ist
-das Gesetz über die Ladenöffnungszeiten1) massgebend. *
-§ 7
-Verwarnung, Strafen
-1 Wer Vorschriften dieses Gesetzes verletzt, wird verwarnt oder mit Haft oder Busse
-bestraft.
-§ 8
+###### § 3 Öffentliche Verwaltungen, Schulen
 
-...2)
+<sup>1</sup> Öffentliche Verwaltungen und Schulen bleiben an öffentlichen Ruhetagen geschlossen.
 
-§ 9
+###### § 4 Einschränkungen an öffentlichen Ruhetagen
 
-...3)
+<sup>1</sup> An öffentlichen Ruhetagen sind Arbeiten, Tätigkeiten oder Veranstaltungen verboten, welche die angemessene Ruhe des jeweiligen Ruhetags ernstlich stören.
 
-§ 10
-Inkrafttreten
-1 Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat
-festzusetzenden Zeitpunkt in Kraft4).
+<sup>2</sup> Für die Öffnungszeiten der Verkaufsgeschäfte des Detailhandels ist das Gesetz über die Ladenöffnungszeiten (LöG)[^1] massgebend.
 
-1)
-2)
-3)
-4)
+<sup>3</sup> Vorbehalten bleiben abweichende spezialgesetzliche Regelungen.
 
-2
+###### § 5 Veranstaltungen an hohen Feiertagen
 
-RB 554.11
-Änderung und Aufhebung bisherigen Rechtes, ABl. 1989, Seiten 828 und 829.
-Änderung und Aufhebung bisherigen Rechtes, ABl. 1989, Seiten 828 und 829.
-In Kraft gesetzt auf den 1. Januar 1990.
+<sup>1</sup> An hohen Feiertagen sind Veranstaltungen nicht-religiöser Art verboten. Ausgenommen sind Veranstaltungen in geschlossenen Innenräumen, an denen nicht mehr als 500 Personen gleichzeitig teilnehmen.
 
-822.9
+<sup>2</sup> Die Politische Gemeinde kann eine Veranstaltung, die gemäss Abs. 1 verboten ist, bewilligen, wenn die Veranstaltung dem Sinn des hohen Feiertags nicht widerspricht.
 
-RTG
+<sup>3</sup> Sie kann jede Veranstaltung verbieten, wenn die begründete Befürchtung besteht, dass die Veranstaltung den hohen Feiertag stört.
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
+<sup>4</sup> Abs. 1 bis Abs. 3 gelten auch für Veranstaltungen, die in Betrieben mit gesetzlich geregelten Öffnungszeiten stattfinden.
 
-Beschluss
-11.05.1989
+###### § 6 Strafbestimmung
 
-Inkrafttreten
-01.01.1990
+<sup>1</sup> Mit einer Busse bis Fr. 10'000 wird bestraft, wer vorsätzlich an einem hohen Feiertag
 
-Änderung
-Erstfassung
+- 1. eine Veranstaltung nicht-religiöser Art ausserhalb geschlossener Innenräume und ohne Bewilligung der Politischen Gemeinde durchführt,
+- 2. ohne Bewilligung der Politischen Gemeinde eine Veranstaltung nicht-religiöser Art in geschlossenen Innenräumen durchführt, an der mehr als 500 Personen gleichzeitig teilnehmen, oder
+- 3. eine Veranstaltung durchführt, die die Politische Gemeinde verboten hat.
 
-§2
-§ 5 Abs. 1
-§ 5 Abs. 2
-§ 6 Abs. 2
+7/2025
 
-30.09.1996
-27.02.2002
-18.03.1998
-27.02.2002
+# Änderungstabelle - Nach Paragraph
 
-01.01.1997
-01.01.2003
-01.01.1999
-01.01.2003
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 05.02.2025 | 01.01.2026 | Erstfassung | 7/2025 |
 
-geändert
-geändert
-geändert
-geändert
-
-Amtsblatt
-ABl. 21/1989
-ABl. 44/1989
-40/1996 10/1997
-10/2002 45/2002
-10/2002 45/2002
-10/2002 45/2002
-
-3
+[^1]: RB 554.11
