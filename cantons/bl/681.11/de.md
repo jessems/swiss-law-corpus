@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.11"
 title: "Verordnung für die Berufsbildung"
 lang: "de"
-version: "2025-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/4168/show_as_json"
+version: "2026-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/4476/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1885"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Berufsbildung
 
-Vom 17.03.2009 (Stand 01.08.2025)
+Vom 17.03.2009 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -130,7 +130,7 @@ beschliesst:
 
 <sup>2</sup> Die Genehmigung kann bei Wegfall der Genehmigungsvoraussetzungen widerrufen werden.
 
-<sup>3</sup> Das Amt für Berufsbildung und Berufsberatung führt ein Verzeichnis der Lehrvertragsdaten. \*
+<sup>3</sup> Die Hauptabteilung Berufsbildung der Dienststelle BMH führt ein Verzeichnis der Lehrvertragsdaten. \*
 
 <sup>4</sup> Die inner- und ausserkantonalen staatlichen oder staatlich anerkannten Berufsfachschulen, die Berufsbildungsämter anderer Kantone sowie die Anbieterinnen und Anbieter überbetrieblicher Kurse erhalten Zugang zu den für sie erforderlichen Lehrvertragsdaten. Dazu gehören: \*
 
@@ -224,7 +224,7 @@ beschliesst:
 <sup>2</sup> Eine Standortbestimmung findet ausserdem statt, wenn:
 
 - a. ein Betrieb erstmals oder unter veränderten Bedingungen eine berufliche Grundbildung anbietet;
-- b. eine Lehrvertragspartei, die Schulleitung der Berufsfachschule oder die Kommission für Qualifikationsverfahren der beruflichen Grundbildung (Prüfungskommission) beim Amt für Berufsbildung und Berufsberatung eine solche beantragt.
+- b. \* eine Lehrvertragspartei, die Schulleitung der Berufsfachschule oder die Kommission für Qualifikationsverfahren der beruflichen Grundbildung (Prüfungskommission) bei der Hauptabteilung Berufsbildung der Dienststelle BMH eine solche beantragt.
 
 <sup>3</sup> Die Standortbestimmungen sind für die Lehrvertragsparteien kostenlos.
 
@@ -264,7 +264,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann die Führung des beruflichen Unterrichts sowie die Bildungsbewilligung zur Vermittlung der praktischen Bildung und zu deren Durchführung mittels Praktikumsverträgen mit den Anbietenden von Betriebspraktika der Wirtschaftsmittelschule durch Vertrag privatrechtlichen Organisationen übertragen. \*
 
-<sup>3</sup> Die Hauptabteilung Berufsbildung der Dienststelle BMH ist zuständig für den Vollzug der Bundesvorschriften, für die Koordination der Berufsfachschulen und ist Ansprechstelle für die Schulräte und Schulleitungen der Berufsfachschulen und Höheren Fachschulen, die dem Bundesgesetz über die Berufsbildung unterstellt sind. \*
+<sup>3</sup> Die Hauptabteilung Berufs- und Mittelschulen der Dienststelle BMH ist zuständig für den Vollzug der Bundesvorschriften, für die Koordination der Berufsfachschulen und ist Ansprechstelle für die Schulräte und Schulleitungen der Berufsfachschulen und Höheren Fachschulen, die dem Bundesgesetz über die Berufsbildung unterstellt sind. \*
 
 ###### § 19 Schultermine
 
@@ -333,7 +333,7 @@ beschliesst:
   -  regulärer Kurs: 16;
   -  Kurs für Jugendliche mit Analphabetismus: 10.
 
-<sup>3</sup> Über Ausnahmen entscheidet die Hauptabteilung Berufsbildung der Dienststelle BMH auf Antrag der Schulleitung. \*
+<sup>3</sup> Über Ausnahmen entscheidet die Dienststelle BMH auf Antrag der Schulleitung. \*
 
 <sup>4</sup> Die Schulleitungen können zur Förderung von neuen Unterrichtsformen und für Projekte pro Lehrzeit 40 Wochenstunden für Abteilungsunterricht bewilligen.
 
@@ -436,7 +436,9 @@ beschliesst:
 
 ###### § 29a \* Auftrag und Umsetzung
 
-<sup>1</sup> Die Aufsicht richtet sich nach den §§ 61a und 61b des Bildungsgesetzes vom 6. Juni 2002[^12].
+<sup>1</sup> Die Dienststelle BMH beaufsichtigt die Berufsfachschulen und zieht bei Bedarf Fachexpertinnen und -experten bei. \*
+
+<sup>1<sup>bis</sup></sup> Die Aufsicht richtet sich nach § 61a und § 61b des Bildungsgesetzes vom 6. Juni 2002[^12]. \*
 
 <sup>2</sup> Die Dienststelle BMH hat im Rahmen der Aufsicht insbesondere folgende Aufgaben:
 
@@ -700,7 +702,7 @@ beschliesst:
 
 <sup>2</sup> Sie hat zudem insbesondere folgende Aufgaben: \*
 
-- a. Sie unterstützt und beaufsichtigt die Berufsfachschulen und zieht dafür bei Bedarf Fachexpertinnen und -experten bei.
+- a. \* Sie unterstützt die Berufsfachschulen in operativen Belangen.
 - b. Sie genehmigt die Klassenbildung.
 
 <sup>3</sup> Die Hauptabteilung Berufsbildung der Dienststelle BMH hat in der Führung der Berufsbildung insbesondere folgende Aufgaben: \*
@@ -708,6 +710,7 @@ beschliesst:
 - a. Sie entwickelt Strategien und Konzepte zur nachhaltigen Sicherung des Lehrstellenangebots in Zusammenarbeit mit Organisationen der Wirtschaft.
 - b. Sie unterstützt und beaufsichtigt die Lehrwerkstätten, überbetriebliche Kurse sowie Lehrbetriebe und zieht dafür bei Bedarf Fachexpertinnen und -experten bei.
 - c. Sie ist verantwortlich für die Koordination zwischen den an der beruflichen Grundbildung Beteiligten und für die lernortübergreifende Qualitätssicherung und -entwicklung.
+- c<sup>bis</sup>. \* Sie entwickelt und koordiniert Angebote, die die Vernetzung und Zusammenarbeit aller Beteiligten im Rahmen der beruflichen Orientierung und Berufsbildung fördern.
 - d. Sie ist verantwortlich für die Ausbildung der Berufsbildnerinnen und Berufsbildner und kann Weiterbildungskurse für sie anbieten oder Private mit diesen beauftragen.
 - e. Sie arbeitet mit den Arbeitgeber- und Arbeitnehmerorganisationen und den Organisationen der Arbeitswelt zusammen.
 - f. Sie organisiert und führt die Standortbestimmungen und Qualifikationsverfahren der beruflichen Grundbildung durch, soweit diese nicht kantonalen Berufsfachschulen oder privatrechtlichen Organisationen übertragen sind.
@@ -765,7 +768,7 @@ beschliesst:
 
 ###### § 66 Rechtliches Gehör
 
-<sup>1</sup> Jede und jeder Lernende, gegen die oder den eine Massnahme gemäss § 61 Abs. 1 Bst. d–h und § 63 vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich. \*
+<sup>1</sup> Jede und jeder Lernende, gegen die oder den eine Massnahme gemäss § 62 Abs. 1 Bst. d–h und § 63 vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich. \*
 
 <sup>2</sup> Vor der Verfügung von Disziplinarmassnahmen durch die Schulleitung und die Hauptabteilung Berufsbildung der Dienststelle BMH, sind der Lehrbetrieb und bei minderjährigen Lernenden die Erziehungsberechtigten anzuhören. Bei volljährigen Lernenden werden die Eltern oder Inhaberinnen oder Inhaber einer Beistandschaft, die die persönliche Fürsorge umfasst, informiert. \*
 
@@ -800,7 +803,9 @@ beschliesst:
 
 <sup>1</sup> Der Kanton richtet Beiträge an Firmen und private Organisationen für Veranstaltungen der berufsorientierten Weiterbildung aus.
 
-<sup>2</sup> Private Anbieter dürfen gegenüber staatlichen nicht benachteiligt werden. 3 Beitragsgesuche sind der Hauptabteilung Berufsbildung der Dienststelle BMH einschliesslich Kursprogramm einzureichen. \*
+<sup>2</sup> Private Anbieter dürfen gegenüber staatlichen nicht benachteiligt werden. \*
+
+<sup>3</sup> Beitragsgesuche sind der Hauptabteilung Berufsbildung der Dienststelle BMH einschliesslich Kursprogramm einzureichen. \*
 
 ###### § 73 Kostenberechnung für Angebote des Kantons
 
@@ -1027,6 +1032,16 @@ GS 36.1022
 | 21.01.2025 | 01.08.2025 | § 25 Abs. 2, Bst. d., 3. | geändert | GS 2025.003 |
 | 21.01.2025 | 01.08.2025 | § 25 Abs. 2, Bst. e., 1. | geändert | GS 2025.003 |
 | 21.01.2025 | 01.08.2025 | § 25 Abs. 2, Bst. e., 2. | geändert | GS 2025.003 |
+| 18.12.2025 | 01.01.2026 | § 5 Abs. 3 | geändert | 2026.002 |
+| 18.12.2025 | 01.01.2026 | § 14 Abs. 2, Bst. b. | geändert | 2026.002 |
+| 18.12.2025 | 01.01.2026 | § 18 Abs. 3 | geändert | 2026.002 |
+| 18.12.2025 | 01.01.2026 | § 25 Abs. 3 | geändert | 2026.002 |
+| 18.12.2025 | 01.01.2026 | § 29a Abs. 1 | geändert | 2026.002 |
+| 18.12.2025 | 01.01.2026 | § 29a Abs. 1<sup>bis</sup> | eingefügt | 2026.002 |
+| 18.12.2025 | 01.01.2026 | § 58 Abs. 2, Bst. a. | geändert | 2026.002 |
+| 18.12.2025 | 01.01.2026 | § 58 Abs. 3, Bst. c<sup>bis</sup>. | eingefügt | 2026.002 |
+| 18.12.2025 | 01.01.2026 | § 72 Abs. 2 | geändert | 2026.002 |
+| 18.12.2025 | 01.01.2026 | § 72 Abs. 3 | eingefügt | 2026.002 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1053,6 +1068,7 @@ GS 36.1022
 | § 4 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 5 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 5 Abs. 3 | 29.06.2021 | 01.07.2021 | eingefügt | GS 2021.065 |
+| § 5 Abs. 3 | 18.12.2025 | 01.01.2026 | geändert | 2026.002 |
 | § 5 Abs. 4 | 29.06.2021 | 01.07.2021 | eingefügt | GS 2021.065 |
 | § 7 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 8 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
@@ -1072,6 +1088,7 @@ GS 36.1022
 | § 12 Abs. 3 | 23.10.2018 | 01.01.2019 | geändert | GS 2018.068 |
 | § 12 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 14 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 14 Abs. 2, Bst. b. | 18.12.2025 | 01.01.2026 | geändert | 2026.002 |
 | § 14 Abs. 4 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 15 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 15 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
@@ -1082,6 +1099,7 @@ GS 36.1022
 | § 18 Abs. 1 <sup>bis</sup> | 07.06.2011 | 01.08.2011 | eingefügt | GS 37.557 |
 | § 18 Abs. 2 | 07.06.2011 | 01.08.2011 | geändert | GS 37.557 |
 | § 18 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 18 Abs. 3 | 18.12.2025 | 01.01.2026 | geändert | 2026.002 |
 | § 19 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 21 Abs. 1, Bst. a. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 21 Abs. 2 | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
@@ -1105,6 +1123,7 @@ GS 36.1022
 | § 25 Abs. 2, Bst. e., 1. | 21.01.2025 | 01.08.2025 | geändert | GS 2025.003 |
 | § 25 Abs. 2, Bst. e., 2. | 21.01.2025 | 01.08.2025 | geändert | GS 2025.003 |
 | § 25 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 25 Abs. 3 | 18.12.2025 | 01.01.2026 | geändert | 2026.002 |
 | § 26 Abs. 2 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 26 Abs. 2, Bst. a. | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
 | § 26 Abs. 2, Bst. b. | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
@@ -1139,6 +1158,8 @@ GS 36.1022
 | § 29 Abs. 5 | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | Titel 3.4.2. | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | § 29a | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| § 29a Abs. 1 | 18.12.2025 | 01.01.2026 | geändert | 2026.002 |
+| § 29a Abs. 1<sup>bis</sup> | 18.12.2025 | 01.01.2026 | eingefügt | 2026.002 |
 | § 29b | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | § 29c | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | Titel 3.5 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
@@ -1201,7 +1222,9 @@ GS 36.1022
 | § 58 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 58 Abs. 1 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 58 Abs. 2 | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| § 58 Abs. 2, Bst. a. | 18.12.2025 | 01.01.2026 | geändert | 2026.002 |
 | § 58 Abs. 3 | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| § 58 Abs. 3, Bst. c<sup>bis</sup>. | 18.12.2025 | 01.01.2026 | eingefügt | 2026.002 |
 | § 59 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
 | § 59 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 59 Abs. 1, Bst. a. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
@@ -1237,6 +1260,8 @@ GS 36.1022
 | § 69 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 69 Abs. 1 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 72 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 72 Abs. 2 | 18.12.2025 | 01.01.2026 | geändert | 2026.002 |
+| § 72 Abs. 3 | 18.12.2025 | 01.01.2026 | eingefügt | 2026.002 |
 
 [^1]: SGS 100
 [^2]: SGS 640
