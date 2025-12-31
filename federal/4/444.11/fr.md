@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/318"
 title: "Ordonnance du 13 avril 2005 sur le transfert international des biens culturels (Ordonnance sur le transfert des biens culturels, OTBC)"
 short: "OTBC"
 lang: "fr"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20170701/fr/xml/fedlex-data-admin-ch-eli-cc-2005-318-20170701-fr-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-318-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le transfert international des biens culturels
 
 (Ordonnance sur le transfert des biens culturels, OTBC)
 
-du 13 avril 2005 (État le 1<sup>er</sup> juillet 2017)
+du 13 avril 2005 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -32,19 +32,20 @@ Les termes ci-après sont définis comme suit:
 
 - a.
   *description d’un bien culturel:*
-  - 1. type d’objet, matériau, dimensions ou poids, sujet, et présence d’inscriptions, de marques ou de signes particuliers (tels que des dommages apparents ou des réparations),
+  - 1.[^2] indications relatives au type d’objet, au matériau, aux dimensions ou au poids, au sujet, et à la présence d’inscriptions, de marques ou de signes particuliers tels que des dommages apparents ou des réparations, qui permettent d’identifier le bien,
   - 2. époque ou date de création, créateur et titre, pour autant que ces données soient connues ou, à défaut, que leur établissement ne nécessite pas une dépense de moyens disproportionnée;
-- b. *origine ou provenance d’un bien culturel*: provenance du bien culturel et lieu de sa fabrication ou, s’il s’agit du produit de fouilles ou de découvertes archéologiques ou paléontologiques, de sa découverte;
-- c.[^2]
+- b.[^3] *origine:*provenance du bien culturel et lieu de sa fabrication ou, s’il s’agit du produit de fouilles ou de découvertes archéologiques ou paléontologiques, de sa découverte;
+- c.[^4]
   *institutions de la Confédération*:
   - 1. le Musée national suisse, composé du Musée national de Zurich, du Château de Prangins, du Forum de l’histoire suisse à Schwyz et du Centre des collections d’Affoltern am Albis,
-  - 2. la Bibliothèque nationale suisse, à laquelle sont rattachés les Archives littéraires suisses, le Cabinet des estampes et le Centre Dürrenmatt Neuchâtel,
-  - 3. le Musée de la collection Oskar Reinhart «Am Römerholz» à Winterthour,
-  - 4. le Museo Vela à Ligornetto,
-  - 5. le Musée des automates à musique à Seewen,
-  - 6. l’Ecole polytechnique fédérale de Zurich et ses collections,
+  - 2.[^5] la Bibliothèque nationale suisse, à laquelle sont rattachés les Archives littéraires suisses, le Cabinet des estampes, le Centre Dürrenmatt à Neuchâtel et la Phonothèque nationale suisse à Lugano,
+  - 3.[^6] la collection Oskar Reinhart «Am Römerholz» à Winterthour,
+  - 4.[^7] le Museo Vincenzo Vela à Ligornetto,
+  - 5.[^8] le Musée des automates à musique à Seewen (SO),
+  - 6.[^9] l’École polytechnique fédérale de Zurich et ses collections et archives,
   - 7. la collection d’art et de biens culturels de la Fondation Gottfried Keller,
-  - 8. la collection d’art de la Confédération;
+  - 8. la collection d’art de la Confédération,
+  - 9.[^10] l’École Polytechnique fédérale de Lausanne et ses collections et archives;
 - d. *institution prêteuse:*institution publique ou privée prêtant des biens culturels ou tout prêteur particulier;
 - e.
   *commerçants d’art et personnes pratiquant la vente aux enchères:*
@@ -55,9 +56,9 @@ Les termes ci-après sont définis comme suit:
 - h. *fournisseur*: personne qui charge un tiers pratiquant le commerce d’art ou la vente aux enchères de transférer un bien culturel;
 - i.
   *événements extraordinaires*:
-  - 1.[^3] conflits armés,
+  - 1.[^11] conflits armés,
   - 2. catastrophes naturelles,
-  - 3. autres événements extraordinaires mettant en péril le patrimoine culturel d’un Etat.
+  - 3. autres événements extraordinaires mettant en péril le patrimoine culturel d’un État.
 
 # Section 2 Inventaires des biens culturels des cantons (art. 4 LTBC)
 
@@ -65,7 +66,9 @@ Les termes ci-après sont définis comme suit:
 
 <sup>1</sup> Le contenu des inventaires cantonaux n’est pas intégré dans l’inventaire fédéral. Toutefois, les inventaires cantonaux peuvent être reliés à l’inventaire fédéral par un lien électronique. L’Office fédéral de la culture (OFC) règle les modalités en accord avec les cantons.
 
-<sup>2</sup> La Confédération s’assure que les inventaires cantonaux sont librement et gratuitement accessibles aux autorités et au public au moyen d’une procédure d’appel électronique (Internet).
+<sup>1bis</sup> L’OFC peut donner son accord à l’inscription dans l’inventaire cantonal de biens culturels appartenant à la Confédération et déposés à titre de prêt permanent dans une institution cantonale ou communale en Suisse, pour autant que l’inscription ne restreigne pas le droit de la Confédération à disposer du bien culturel.[^12]
+
+<sup>2</sup> La Confédération s’assure que les inventaires cantonaux sont librement et gratuitement accessibles aux autorités et au public au moyen d’une procédure d’appel électronique, pour autant que les inventaires cantonaux existent sous forme électronique.[^13]
 
 <sup>3</sup> Le contenu des inventaires est de la compétence des cantons.
 
@@ -116,7 +119,7 @@ La demande contient les informations suivantes:
 
 - a. le nom et l’adresse de l’institution prêteuse;
 - b. la description du bien culturel;
-- c. l’indication la plus précise possible de la provenance du bien culturel;
+- c.[^14] l’indication la plus précise possible de l’origine du bien culturel;
 - d. la date prévue de l’importation temporaire du bien culturel en Suisse;
 - e. la date prévue de l’exportation du bien culturel hors de Suisse;
 - f. la durée de l’exposition;
@@ -124,21 +127,23 @@ La demande contient les informations suivantes:
 
 <sup>3</sup> La demande est rédigée dans une langue officielle. Les informations visées à l’al. 2, let. b et c, doivent être fournies en forme électronique. Ces informations peuvent aussi être fournies en anglais.
 
-<sup>4</sup> Un extrait du contrat de prêt passé avec l’institution prêteuse est joint à la demande. Il fait ressortir sans équivoque que le bien culturel retournera dans l’Etat partie d’où il vient au terme de l’exposition pour laquelle il a été prêté, qu’il s’agisse d’une exposition en Suisse ou d’une exposition itinérante dans plusieurs pays.
+<sup>4</sup> Un contrat de prêt signé par toutes les parties est joint à la demande. Il fait ressortir sans équivoque que le bien culturel retournera dans l’État partie d’où il vient au terme de l’exposition pour laquelle il a été prêté, qu’il s’agisse d’une exposition en Suisse ou d’une exposition itinérante dans plusieurs pays.[^15]
 
-<sup>5</sup> Si les informations fournies sont lacunaires ou si l’extrait du contrat de prêt manque, le service spécialisé accorde un délai de 10 jours à l’institution bénéficiaire pour compléter le dossier. Il assortit ce délai de la menace de rejeter la demande sans la publier (art. 11, al. 2, LTBC) si les informations manquantes ou l’extrait du contrat de prêt ne sont pas fournis dans le délai imparti.
+<sup>5</sup> Si les informations fournies sont lacunaires ou si le contrat de prêt manque, le service spécialisé accorde un délai de dix jours à l’institution bénéficiaire pour compléter le dossier. Il assortit ce délai de la menace de rejeter la demande sans la publier (art. 11, al. 2, LTBC) si les informations manquantes ou le contrat de prêt ne sont pas fournis dans le délai imparti.[^16]
+
+<sup>6</sup> En cas de prolongation de l’exposition, une garantie de restitution qui a fait l’objet d’une décision entrée en force peut être prolongée une fois pour une durée maximale de quatre mois, sur demande écrite et à condition que l’exposition soit prolongée sans interruption. Pour que la garantie de restitution puisse être prolongée, l’institution bénéficiaire du prêt doit fournir au service spécialisé une confirmation de l’institution prêteuse concernant la prolongation de la durée du prêt.[^17]
 
 # Section 5 Aides financières pour la préservation du patrimoine culturel
 
 ###### Art. 8 Demandes d’aides financières (art. 14 LTBC)
 
-Les demandes d’aides financières pour préserver le patrimoine culturel d’autres Etats sont présentées au service spécialisé avant l’exécution des projets envisagés.
+Les demandes d’aides financières pour préserver le patrimoine culturel d’autres États sont présentées au service spécialisé avant l’exécution des projets envisagés.
 
 ###### Art. 9 Compétence pour l’allocation d’aides financières (art. 14 LTBC)
 
 <sup>1</sup> L’OFC se prononce sur les demandes d’aides financières pour la garde en dépôt à titre fiduciaire et la conservation de biens culturels selon l’art. 14, al. 1, let. a, LTBC.
 
-<sup>2</sup> Les demandes d’aides financières pour des projets au sens de l’art. 14, al. 1, let. b, LTBC ou pour faciliter le retour du patrimoine culturel selon l’art. 14, al. 1, let. c, LTBC sont traitées par l’OFC, qui tranche en accord avec la Direction du développement et de la coopération et la Direction politique du Département fédéral des affaires étrangères.
+<sup>2</sup> Les demandes d’aides financières pour des projets au sens de l’art. 14, al. 1, let. b, LTBC ou pour faciliter le retour du patrimoine culturel selon l’art. 14, al. 1, let. c, LTBC sont traitées par l’OFC, qui tranche en accord avec la Direction du développement et de la coopération et le Secrétariat d’État du Département fédéral des affaires étrangères.[^18]
 
 ###### Art. 10 Plafond des aides financières (art. 14 LTBC)
 
@@ -155,21 +160,21 @@ Les demandes d’aides financières pour préserver le patrimoine culturel d’a
 Les aides financières ne sont allouées qu’à des musées ou à des institutions similaires qui:
 
 - a. exercent une activité importante et reconnue dans la spécialité concernée, et
-- b. respectent les règles déontologiques de la branche, telles que celles du code de déontologie de l’ICOM[^4] pour les musées du 4 novembre 1986 (modifié le 6 juillet 2001 et révisé en oct. 2004)[^5], en particulier en ce qui concerne leur politique d’acquisition et d’exposition.
+- b. respectent les règles déontologiques de la branche, telles que celles du code de déontologie de l’ICOM[^19] pour les musées du 4 novembre 1986 (modifié le 6 juillet 2001 et révisé en oct. 2004)[^20], en particulier en ce qui concerne leur politique d’acquisition et d’exposition.
 
 ###### Art. 12 Aides financières à des projets visant à conserver<br>le patrimoine culturel (art. 14, al. 1, let. b, LTBC)
 
-<sup>1</sup> Les aides à des projets visant à conserver le patrimoine culturel dans d’autres Etats parties sont allouées sous la forme d’un montant forfaitaire unique s’élevant au maximum à 100 000 francs par projet. Ce montant peut être versé par tranches.
+<sup>1</sup> Les aides à des projets visant à conserver le patrimoine culturel dans d’autres États parties sont allouées sous la forme d’un montant forfaitaire unique s’élevant au maximum à 100 000 francs par projet. Ce montant peut être versé par tranches.
 
 <sup>2</sup> Dans des cas exceptionnels, le Conseil fédéral peut, sur demande du Département fédéral de l’intérieur, allouer un montant pouvant aller jusqu’à un million de francs.
 
 ###### Art. 13 Aides financières destinées à faciliter le retour du patrimoine culturel (art. 14, al. 1, let. c, LTBC)
 
-<sup>1</sup> Les aides financières destinées à faciliter le retour du patrimoine culturel d’un Etat partie sont exclusivement allouées à des autorités étatiques et à des organisations internationales.
+<sup>1</sup> Les aides financières destinées à faciliter le retour du patrimoine culturel d’un État partie sont exclusivement allouées à des autorités étatiques et à des organisations internationales.
 
 <sup>2</sup> Elles s’élèvent au maximum à 50 000 francs.
 
-<sup>3</sup> Elles ne sont allouées que si l’Etat partie fournit également une prestation, adaptée à sa capacité financière.
+<sup>3</sup> Elles ne sont allouées que si l’État partie fournit également une prestation, adaptée à sa capacité financière.
 
 <sup>4</sup>
 
@@ -183,13 +188,13 @@ Elles servent à couvrir:
 L’allocation d’aides financières est assortie des charges suivantes:
 
 - a. le patrimoine culturel est protégé selon les règles de l’art;
-- b. l’allocataire rend compte de l’utilisation de l’aide financière au service spécialisé;
+- b.[^21] l’allocataire rend compte de l’utilisation conforme de l’aide financière au service spécialisé;
 - c. l’allocataire rend public, de manière appropriée et proportionnée, le soutien accordé par la Confédération;
 - d. les biens culturels ayant été conservés, restaurés ou recouvrés grâce aux aides financières visées aux art. 12 et 13 ne peuvent être aliénés.
 
-###### Art. 15 Ordre de priorité
+###### Art. 15[^22] Ordre de priorité
 
-Si les aides financières demandées excèdent les ressources disponibles, le Département fédéral de l’intérieur établit, en collaboration avec le Département fédéral des affaires étrangères, un ordre de priorité pour l’appréciation des requêtes.
+Si les aides financières demandées excèdent les ressources disponibles, le Département fédéral de l’intérieur établit, en collaboration avec le Département fédéral des affaires étrangères, un ordre de priorité pour l’appréciation des requêtes, en tenant compte en particulier des risques qui pèsent à ce moment-là sur les biens culturels.
 
 # Section 6 Transfert des biens culturels
 
@@ -209,10 +214,10 @@ Les art. 15 à 17 LTBC sont applicables:
 La dérogation prévue à l’al. 2 ne s’applique pas aux catégories suivantes de biens culturels:
 
 - a. produit de fouilles ou de découvertes archéologiques ou paléontologiques;
-- b. éléments provenant du démembrement de monuments artistiques ou historiques et de sites archéologiques;
-- c. objets ethnologiques, notamment ceux qui sont utilisés dans le cadre de rites sacrés ou profanes.
+- b.[^23] fragments de monuments historiques et objets provenant de sites archéologiques;
+- c.[^24] biens culturels ethnologiques, notamment ceux qui sont utilisés dans le cadre de rites sacrés ou profanes.
 
-###### Art. 17 Etablissement de l’identité (art. 15, al. 1, et 16, al. 2, let. c, LTBC)
+###### Art. 17 Établissement de l’identité (art. 15, al. 1, et 16, al. 2, let. c, LTBC)
 
 <sup>1</sup>
 
@@ -221,13 +226,17 @@ Les institutions de la Confédération, les commerçants d’art et les personne
 - a. s’il s’agit de personnes physiques et de propriétaires d’entreprises individuelles, leurs nom, prénom, date de naissance, adresse domiciliaire et nationalité;
 - b. s’il s’agit de personnes morales et de sociétés de personnes, leur raison sociale et leur adresse domiciliaire.
 
-<sup>2</sup> Les informations sont vérifiées sur la base d’une pièce justificative, s’il existe des indices qui permettent de s’interroger sur l’exactitude des données fournies ou qui remettent en cause la relation de confiance établie lors de précédentes transactions.
+<sup>2</sup> Les informations sont vérifiées sur la base de pièces justificatives.[^25]
 
-<sup>3</sup> Il n’est pas nécessaire d’établir l’identité du vendeur ou du fournisseur si elle a déjà été établie à une autre occasion.
+<sup>3</sup> Il n’est pas nécessaire d’établir une nouvelle fois l’identité du vendeur ou du fournisseur si les documents ayant servi à l’établir sont toujours valables.[^26]
 
-###### Art. 18 Droit de disposer du bien culturel (art. 15, al. 1, et 16, al. 2, let. a, LTBC)
+###### Art. 18[^27] Déclaration sur le droit de disposer du bien culturel (art. 15, al. 1, et 16, al. 2, let. a, LTBC)
 
-Le vendeur et, le cas échéant, le fournisseur signent une déclaration par laquelle ils confirment qu’ils ont le droit de disposer du bien culturel.
+Le vendeur et, le cas échéant, le fournisseur signent une déclaration par laquelle ils confirment qu’ils ont le droit de disposer du bien culturel et qui indique qui est le propriétaire du bien culturel.
+
+###### Art. 18a[^28] Information des clients sur les règles d’importation et d’exportation en vigueur dans les États parties (art. 16, al. 2, let. b, LTBC)
+
+Les informations doivent être transmises au client par écrit, et celui-ci doit confirmer, par sa signature, avoir pris connaissance du document.
 
 ###### Art. 19 Obligation de tenir un registre (art. 15, al. 1, et 16, al. 2, let. c, LTBC)
 
@@ -236,9 +245,11 @@ Le vendeur et, le cas échéant, le fournisseur signent une déclaration par laq
 Les institutions de la Confédération, les commerçants d’art et les personnes pratiquant la vente aux enchères consignent les informations suivantes et conservent les documents concernés:
 
 - a. la description du bien culturel;
+- a<sup>bis</sup>.[^29] les photographies probantes du bien culturel;
 - b. l’origine du bien culturel, si elle est connue;
 - c. les données attestant l’identité selon l’art. 17;
 - d. la déclaration confirmant le droit de disposer du bien culturel selon l’art. 18;
+- d<sup>bis</sup>.[^30] le document signé par le client mentionné à l’art. 18*a*;
 - e. la date du transfert concerné;
 - f. le prix d’achat du bien culturel ou, dans le cas de transactions pour le compte de tiers, le prix d’estimation.
 
@@ -250,7 +261,7 @@ Les institutions de la Confédération, les commerçants d’art et les personne
 
 <sup>2</sup> Lorsqu’il effectue un contrôle sur place, le service spécialisé peut consulter les documents visés à l’art. 19.
 
-<sup>3</sup> Pour le reste, les contrôles sur place sont régis par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^6].
+<sup>3</sup> Pour le reste, les contrôles sur place sont régis par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^31].
 
 ###### Art. 21 Protection des données (art. 30, al. 2, LTBC)
 
@@ -264,11 +275,11 @@ Les institutions de la Confédération, les commerçants d’art et les personne
 
 <sup>1</sup> Le service spécialisé est géré par l’OFC.
 
-<sup>2</sup> …[^7]
+<sup>2</sup> …[^32]
 
 # Section 8 Procédure douanière
 
-###### Art. 23[^8] Placement sous régime douanier
+###### Art. 23[^33] Placement sous régime douanier
 
 Le placement sous régime douanier est régi par la législation douanière.
 
@@ -278,36 +289,40 @@ Le placement sous régime douanier est régi par la législation douanière.
 
 <sup>2</sup> Quiconque entend exporter hors de Suisse un bien culturel inscrit dans un inventaire cantonal au sens de l’art. 4, al. 1, LTBC doit obtenir une autorisation des autorités cantonales compétentes, pour autant qu’une telle autorisation soit exigée par la législation du canton concerné.
 
-<sup>3</sup> Quiconque importe en Suisse ou fait transiter par la Suisse des biens culturels faisant l’objet d’un accord conformément à l’art. 7 LTBC est tenu de prouver aux autorités douanières que les dispositions sur l’exportation en vigueur dans l’Etat partie étranger sont respectées. Si la réglementation de l’Etat partie étranger soumet l’exportation de tels biens culturels à autorisation, celle-ci doit être présentée aux autorités douanières.
+<sup>3</sup> Quiconque importe en Suisse ou fait transiter par la Suisse des biens culturels faisant l’objet d’un accord conformément à l’art. 7 LTBC est tenu de prouver aux autorités douanières que les dispositions sur l’exportation en vigueur dans l’État partie étranger sont respectées. Si la réglementation de l’État partie étranger soumet l’exportation de tels biens culturels à autorisation, celle-ci doit être présentée aux autorités douanières.
 
-###### Art. 25 Déclaration en douane[^9] (art. 19 LTBC)
+###### Art. 25 Déclaration en douane[^34] (art. 19 LTBC)
 
 <sup>1</sup>
 
-Quiconque importe, fait transiter ou exporte un bien culturel est tenu, dans la déclaration en douane:[^10]
+Quiconque importe, fait transiter ou exporte un bien culturel est tenu, dans la déclaration en douane:[^35]
 
 - a. d’indiquer le type d’objet;
-- b. de fournir des informations aussi précises que possible sur le lieu de sa fabrication ou, s’il s’agit du produit de fouilles ou de découvertes archéologiques ou paléontologiques, sur le lieu de sa découverte.
+- b. de fournir des informations aussi précises que possible sur le lieu de sa fabrication ou, s’il s’agit du produit de fouilles ou de découvertes archéologiques ou paléontologiques, sur le lieu de sa découverte;
+- c.[^36] d’indiquer la datation du bien culturel;
+- d.[^37] d’indiquer les dimensions du bien culturel.
 
-<sup>2</sup> Quiconque importe ou fait transiter un bien culturel est tenu d’indiquer dans la déclaration en douane si l’exportation du bien culturel hors d’un Etat partie est soumise à autorisation selon la législation de cet Etat.[^11]
+<sup>2</sup> Quiconque importe, fait transiter ou exporte un bien culturel est tenu d’indiquer dans la déclaration en douane qu’il s’agit d’un bien culturel et de préciser si l’obtention d’une autorisation au sens de l’art. 24 est nécessaire.[^38]
 
-<sup>3</sup> Si l’importation, le transit ou l’exportation d’un bien culturel sont soumis à autorisation conformément à l’art. 24, celle-ci doit être présentée aux autorités douanières.
+<sup>3</sup> Lors d’envois groupés, les indications visées à l’al. 1 doivent être fournies pour chaque bien culturel faisant partie de l’envoi groupé.[^39]
 
-###### Art. 26 Entrepôts douaniers et dépôts francs sous douane[^12]
+<sup>4</sup> Les autorités douanières rejettent les déclarations incomplètes.[^40]
 
-<sup>1</sup> La personne assujettie à l’obligation de déclarer annonce par écrit au bureau de douane l’entreposage de biens culturels dans un entrepôt douanier ouvert, dans un entrepôt de marchandises de grande consommation ou dans un dépôt franc sous douane.[^13]
+###### Art. 26 Entrepôts douaniers et dépôts francs sous douane[^41]
+
+<sup>1</sup> La personne assujettie à l’obligation de déclarer annonce par écrit au bureau de douane l’entreposage de biens culturels dans un entrepôt douanier ouvert, dans un entrepôt de marchandises de grande consommation ou dans un dépôt franc sous douane.[^42]
 
 <sup>2</sup> L’annonce contient les documents et les informations requis à l’art. 25.
 
-# Section 9 Confiscation de biens culturels et de valeurs (art. 28 LTBC)
+# Section 9 Confiscation de biens culturels et de valeurs
 
-###### Art. 27
+###### Art. 27 Remise de biens culturels confisqués (art. 28 LTBC)[^43]
 
-<sup>1</sup> Les biens culturels confisqués sont remis à leur Etat d’origine.
+<sup>1</sup> Les biens culturels confisqués sont remis à leur État d’origine.
 
 <sup>2</sup> L’OFC statue sur la remise des biens culturels. Il peut différer l’exécution de la remise jusqu’à ce que le bien culturel ne soit plus mis en danger par cette remise.
 
-<sup>3</sup> Les biens culturels confisqués sont déposés au Musée national suisse ou dans une autre institution appropriée jusqu’au moment de leur remise. L’OFC décide du lieu de dépôt.
+<sup>3</sup> Les biens culturels confisqués sont déposés dans un lieu d’entreposage approprié désigné par l’OFC jusqu’au moment de leur remise.[^44]
 
 <sup>4</sup>
 
@@ -316,27 +331,70 @@ L’OFC affecte les valeurs confisquées:
 - a. à l’octroi des aides financières visées à l’art. 14 LTBC;
 - b. aux frais de garde en dépôt à titre fiduciaire et de remise des biens culturels.
 
+###### Art. 27a[^45] Exceptions à la remise
+
+<sup>1</sup>
+
+Si la remise d’un bien culturel confisqué à son État d’origine est impossible, soit parce que celui-ci ne la souhaite pas, soit parce que le bien culturel ne peut pas être attribué à un État, le bien peut être:
+
+- a. remis à une institution compétente à des fins de recherche ou de formation continue, ou
+- b. détruit de manière contrôlée, si cette mesure se justifie en raison de la faible importance ou de l’état de détérioration avancé du bien concerné.
+
+<sup>2</sup> L’OFC établit à cet effet une stratégie, qu’il soumet à l’approbation du Département fédéral de l’intérieur.
+
 # Section 10 Dispositions finales
 
 ###### Art. 28 Modification du droit en vigueur
 
-…[^14]
+…[^46]
 
 ###### Art. 29 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> juin 2005.
 
 [^1]: RS 444.1
-[^2]: Nouvelle teneur selon l’art. 10 de l’O du 21 mai 2014 sur l’inventaire fédéral des biens culturels, en vigueur depuis le 1er juil. 2014 (RO 2014 1451).
-[^3]: Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 29 oct. 2014 sur la protection des biens culturels en cas de conflit armé, de catastrophe ou de situation d’urgence, en vigueur depuis le 1er janv. 2015 (RO 2014 3555).
-[^4]: Conseil international des musées
-[^5]: Disponible auprès de l’OFC, Service «Transfert des biens culturels», Hallwylstrasse 15, 3003 Berne.
-[^6]: RS 172.021
-[^7]: Abrogé par le ch. I de l’O du 2 juin 2017, avec effet au 1er juil. 2017 (RO 2017 3475).
-[^8]: Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^9]: Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^10]: Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^11]: Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^12]: Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^13]: Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^14]: La mod. peut être consultée au RO 2005 1883.
+[^2]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^4]: Nouvelle teneur selon l’art. 10 de l’O du 21 mai 2014 sur l’inventaire fédéral des biens culturels, en vigueur depuis le 1er juil. 2014 (RO 2014 1451).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^10]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^11]: Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 29 oct. 2014 sur la protection des biens culturels en cas de conflit armé, de catastrophe ou de situation d’urgence, en vigueur depuis le 1er janv. 2015 (RO 2014 3555).
+[^12]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^17]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^19]: Conseil international des musées
+[^20]: Disponible auprès de l’OFC, Service «Transfert des biens culturels», Hallwylstrasse 15, 3003 Berne.
+[^21]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^28]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^29]: Introduite par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^30]: Introduite par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^31]: RS 172.021
+[^32]: Abrogé par le ch. I de l’O du 2 juin 2017, avec effet au 1er juil. 2017 (RO 2017 3475).
+[^33]: Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^34]: Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^35]: Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^36]: Introduite par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^37]: Introduite par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^40]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^41]: Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^42]: Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^43]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^45]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 634).
+[^46]: La mod. peut être consultée au RO 2005 1883.
