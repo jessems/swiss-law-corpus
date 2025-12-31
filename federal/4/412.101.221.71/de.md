@@ -4,8 +4,8 @@ sr: "412.101.221.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/731"
 title: "Verordnung des SBFI vom 5. September 2011 über die berufliche Grundbildung Kleinmotorrad- und Fahrradmechanikerin/Kleinmotorrad- und Fahrradmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/731/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2011-731-20241001-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/731/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2011-731-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Kleinmotorrad- und Fahrradmechanikerin/<br>Kleinmotorrad- und Fahrradmechaniker <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)[^1]
 
-vom 5. September 2011 (Stand am 1. Oktober 2024)
+vom 5. September 2011 (Stand am 1. Januar 2026)
 
 | 46106 | Kleinmotorrad- und Fahrradmechanikerin EFZ/ Kleinmotorrad- und Fahrradmechaniker EFZ Mécanicienne en motocycles de petite cylindrée et cycles CFC/ Mécanicien en motocycles de petite cylindrée et cycles CFC Meccanica di motoleggere e biciclette AFC/ Meccanico di motoleggere e biciclette AFC |
 |---|---|
@@ -170,7 +170,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 10 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^10].
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
 
@@ -247,7 +247,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 12 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^11] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^12].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -348,8 +348,8 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 31. Januar 2002[^11] über die Ausbildung und die Lehrabschlussprüfung der Zweiradmechanikerin/des Zweiradmechanikers (Kleinmotorräder);
-- b. der Lehrplan vom 31. Januar 2002[^12] für den beruflichen Unterricht der Zweiradmechanikerin/des Zweiradmechanikers (Kleinmotorräder).
+- a. das Reglement vom 31. Januar 2002[^13] über die Ausbildung und die Lehrabschlussprüfung der Zweiradmechanikerin/des Zweiradmechanikers (Kleinmotorräder);
+- b. der Lehrplan vom 31. Januar 2002[^14] für den beruflichen Unterricht der Zweiradmechanikerin/des Zweiradmechanikers (Kleinmotorräder).
 
 <sup>2</sup> Die Genehmigung des Reglements vom 9. Oktober 2002 über die Einführungskurse für Motorradmechanikerin/Motorradmechaniker, Zweiradmechanikerin/Zweiradmechaniker (Fahrräder) und Zweiradmechanikerin/Zweiradmechaniker (Kleinmotorräder) wird widerrufen.
 
@@ -365,7 +365,7 @@ Es werden aufgehoben:
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–22) treten am 1. Januar 2015 in Kraft.
 
-# Übergangsbestimmungen zur Aufhebung vom 13. August 2024[^13]
+# Übergangsbestimmungen zur Aufhebung vom 13. August 2024[^15]
 
 <sup>1</sup> Lernende, die ihre Ausbildung als Kleinmotorrad- und Fahrradmechanikerin/Kleinmotorrad- und Fahrradmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ) vor dem 1. Oktober 2024 begonnen haben, schliessen sie nach bisherigem Recht ab, sofern der Abschluss bis zum 31. Dezember 2029 erfolgt.
 
@@ -380,7 +380,9 @@ Es werden aufgehoben:
 [^7]: Fassung gemäss Ziff. II 123 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^8]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^9]: SR 412.101.241
-[^10]: SR 412.101.241
-[^11]: BBl 2002 4683
-[^12]: BBl 2002 4683
-[^13]: Eingefügt durch Ziff. II der V des SBFI vom 13. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 430).
+[^10]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^11]: SR 412.101.241
+[^12]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^13]: BBl 2002 4683
+[^14]: BBl 2002 4683
+[^15]: Eingefügt durch Ziff. II der V des SBFI vom 13. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 430).
