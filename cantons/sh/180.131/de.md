@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.131"
 title: "Verordnung über die Ausrichtung einer Übergangsrente bei vorzeitigem Rücktritt aus dem Staatsdienst"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/251196/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257416/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14844"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung über die Ausrichtung einer
 Übergangsrente bei vorzeitigem Rücktritt aus
 dem Staatsdienst
 (Übergangsrentenverordnung, ÜRV)
-Vom 17. Februar 2015 (Stand 1. Januar 2025)
+Vom 17. Februar 2015 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf Art. 39 Abs. 2 und 4 des Personalgesetzes vom 3. Mai 2004,
 beschliesst:
@@ -60,13 +60,13 @@ Kanton Schaffhausen
 Höhe der Rente
 
 Die Übergangsrente entspricht bei voller Beschäftigung grundsätzlich 75%
-der minimalen einfachen AHV-Altersrente.
+der minimalen einfachen jährlichen AHV-Altersrente. *
 1
 
-Bei Personen mit einer Bruttojahresbesoldung ab Fr. 172'193.00 (aufgerechnet auf einen Beschäftigungsgrad von 100%) entspricht die Übergangsrente 50% der minimalen einfachen AHV-Altersrente. *
+Bei Personen mit einer Bruttojahresbesoldung ab Fr. 172'710.00 (aufgerechnet auf einen Beschäftigungsgrad von 100%) entspricht die Übergangsrente 50% der minimalen einfachen AHV-Altersrente. *
 2
 
-Personen mit einer Bruttojahresbesoldung unter Fr. 71'671.00 (aufgerechnet auf einen Beschäftigungsgrad von 100%) erhalten folgende jährliche Zulage: *
+Personen mit einer Bruttojahresbesoldung unter Fr. 71'886.00 (aufgerechnet auf einen Beschäftigungsgrad von 100%) erhalten folgende jährliche Zulage: *
 3
 
 Aufgerechnete Bruttojahresbesoldung
@@ -304,6 +304,30 @@ Fr. 71'669.00" / "jährliche Zulage"
 
 2025-02
 
+02.12.2025 01.01.2026
+
+§ 3 Abs. 1
+
+geändert
+
+2025-28
+
+02.12.2025 01.01.2026
+
+§ 3 Abs. 2
+
+geändert
+
+2025-28
+
+02.12.2025 01.01.2026
+
+§ 3 Abs. 3
+
+geändert
+
+2025-28
+
 4
 
 geändert
@@ -318,8 +342,6 @@ Kanton Schaffhausen
 Element
 
 Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 Erlass
 
@@ -343,6 +365,14 @@ geändert
 Abl. 2023, S.
 2194
 
+§ 3 Abs. 1
+
+02.12.2025 01.01.2026
+
+geändert
+
+2025-28
+
 § 3 Abs. 2
 
 12.12.2023 01.01.2024
@@ -360,6 +390,14 @@ geändert
 
 2025-02
 
+§ 3 Abs. 2
+
+02.12.2025 01.01.2026
+
+geändert
+
+2025-28
+
 § 3 Abs. 3
 
 12.12.2023 01.01.2024
@@ -376,6 +414,14 @@ Abl. 2023, S.
 geändert
 
 2025-02
+
+§ 3 Abs. 3
+
+02.12.2025 01.01.2026
+
+geändert
+
+2025-28
 
 § 3 Abs. 3, Tabelle, "Fr. 52'234.00" 25.02.2025 01.01.2025
 
@@ -447,5 +493,7 @@ geändert
 2025-02
 
 25.02.2025 01.01.2025
+
+Fundstelle
 
 5
