@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "786.211"
 title: "Verordnung über die Feuerungskontrolle der Gemeinden"
 lang: "de"
-version: "2023-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/786.211/versions/3481/show_as_json"
+version: "2026-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/786.211/versions/4438/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3552"
 format: "lexwork"
 ---
@@ -15,17 +15,17 @@ Verordnung<br>über die Feuerungskontrolle der Gemeinden \*
 
 (VFkG)
 
-Vom 08.09.1992 (Stand 01.01.2023)
+Vom 08.09.1992 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und Art. 12 ff. der Luftreinhalte-Verordnung (LRV) vom 16. Dezember 1985[^2], \*
 
 beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Kontrolle der Öl- und Gasfeuerungsanlagen nach Anhang 3 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^2] mit einer Feuerungswärmeleistung (FWL) bis 1000 kW sowie die Kontrolle von Holzfeuerungsanlagen mit einer FWL bis 70 kW gemäss Art. 13 Abs. 3 Bst. a und solche gemäss Anhang 3 Ziff. 22 Bst. f der Luftreinhalte-Verordnung. \*
+<sup>1</sup> Diese Verordnung regelt die Kontrolle der Öl- und Gasfeuerungsanlagen nach Anhang 3 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^3] mit einer Feuerungswärmeleistung (FWL) bis 1000 kW sowie die Kontrolle von Holzfeuerungsanlagen mit einer FWL bis 70 kW gemäss Art. 13 Abs. 3 Bst. a und solche gemäss Anhang 3 Ziff. 22 Bst. f der Luftreinhalte-Verordnung. \*
 
 ###### § 2 \* Durchführung der Kontrollen
 
@@ -34,30 +34,30 @@ beschliesst:
 <sup>1<sup>bis</sup></sup> Zur Durchführung der administrativen Arbeiten bei der Umsetzung der Holzfeuerungskontrolle können die Gemeinden: \*
 
 - a. einen Zweckverband oder eine Anstalt gründen, der bzw. die allen Gemeinden offen steht;
-- b. eine fachlich kompetente Geschäftsstelle[^3] beauftragen.
+- b. eine fachlich kompetente Geschäftsstelle[^4] beauftragen.
 
 <sup>1<sup>ter</sup></sup> Bei Bedarf können die Gemeinden auch zur Durchführung der Öl- und Gasfeuerungskontrollen Strukturen im Sinne von Abs. 1<sup>bis</sup> vorsehen. \*
 
-<sup>2</sup> Die Messungen und Kontrollen müssen nach den Empfehlungen des BAFU[^4] und allfälligen ergänzenden Weisungen des Lufthygieneamts beider Basel durchgeführt werden. \*
+<sup>2</sup> Die Messungen und Kontrollen müssen nach den Empfehlungen des BAFU[^5] und allfälligen ergänzenden Weisungen des Amts für Umweltschutz und Energie durchgeführt werden. \*
 
-<sup>2<sup>bis</sup></sup> Das Lufthygieneamt beider Basel: \*
+<sup>2<sup>bis</sup></sup> Das Amt für Umweltschutz und Energie: \*
 
-- a. legt den Umfang der Kontrollen bei Holzfeuerungsanlagen gemäss Anhang 3 Ziff. 22 Bst. f der Luftreinhalte-Verordnung[^5] fest;
+- a. legt den Umfang der Kontrollen bei Holzfeuerungsanlagen gemäss Anhang 3 Ziff. 22 Bst. f der Luftreinhalte-Verordnung[^6] fest;
 - b. kann die Gemeinden beim Aufbau einer Geschäftsstelle zur Kontrolle der Feuerungsanlagen fachlich unterstützen.
 
-<sup>3</sup> Wer Kontrollen oder Messungen gemäss Abs. 1 durchführt, ist verpflichtet, die Personen-, Adress-, Anlagen- sowie Kontroll- und Messdaten in der zentralen Feuerungsdatenbank gemäss § 10 Abs. 3 nach den Weisungen des Lufthygieneamts beider Basel zu erfassen und laufend zu aktualisieren. Die Bewirtschaftung dieser Daten liegt unter Beachtung der Informations- und Datenschutzgesetzgebung[^6] in der Verantwortung der Gemeinden oder der durch sie Beauftragten. \*
+<sup>3</sup> Wer Kontrollen oder Messungen gemäss Abs. 1 durchführt, ist verpflichtet, die Personen-, Adress-, Anlagen- sowie Kontroll- und Messdaten in der zentralen Feuerungsdatenbank gemäss § 10 Abs. 3 nach den Weisungen des Amts für Umweltschutz und Energie zu erfassen und laufend zu aktualisieren. Die Bewirtschaftung dieser Daten liegt unter Beachtung der Informations- und Datenschutzgesetzgebung[^7] in der Verantwortung der Gemeinden oder der durch sie Beauftragten. \*
 
 <sup>4</sup> Zugriffsberechtigungen auf die zentrale Datenbank haben die Gemeinden und die von der Gemeinden für die Feuerungskontrolle Beauftragten. \*
 
-<sup>5</sup> In Gemeinden mit liberalisierter Feuerungskontrolle können auch vom Lufthygieneamt beider Basel qualifizierte Unternehmen und Personen zur Dateneingabe berechtigt werden. \*
+<sup>5</sup> In Gemeinden mit liberalisierter Feuerungskontrolle können auch vom Amt für Umweltschutz und Energie qualifizierte Unternehmen und Personen zur Dateneingabe berechtigt werden. \*
 
 ###### § 3 Grenzwerte
 
-<sup>1</sup> Die Grenzwerte richten sich nach der Luftreinhalte-Verordnung[^7]. \*
+<sup>1</sup> Die Grenzwerte richten sich nach der Luftreinhalte-Verordnung[^8]. \*
 
 <sup>2</sup> ... \*
 
-<sup>3</sup> Bei Heizkesseln mit einer Absicherungstemperatur wärmeträgerseitig von über 110 °C, bei denen die Anforderungen an die Abgasverluste nach Anhang 3 Ziff. 414 Abs. 1 oder 63 Abs. 1 der Luftreinhalte-Verordnung[^8] technisch oder betrieblich nicht möglich oder wirtschaftlich nicht tragbar sind, kann die Bau- und Umweltschutzdirektion mildere Grenzwerte festlegen. \*
+<sup>3</sup> Bei Heizkesseln mit einer Absicherungstemperatur wärmeträgerseitig von über 110 °C, bei denen die Anforderungen an die Abgasverluste nach Anhang 3 Ziff. 414 Abs. 1 oder 63 Abs. 1 der Luftreinhalte-Verordnung[^9] technisch oder betrieblich nicht möglich oder wirtschaftlich nicht tragbar sind, kann die Bau- und Umweltschutzdirektion mildere Grenzwerte festlegen. \*
 
 ###### § 4 \* Massnahmen und Fristen bei Überschreitung der Grenzwerte
 
@@ -98,7 +98,7 @@ beschliesst:
 
 ###### § 8 \* Qualifikation der zu Kontrollen und Messungen berechtigten Personen \*
 
-<sup>1</sup> Personen, welche amtliche Feuerungskontrollen durchführen, müssen für die spezifischen Messungen oder Kontrollen dafür anerkannte Ausbildungen absolviert haben und diese mit Fachausweisen oder Zertifikatsabschlüssen belegen. Die für die amtlichen Feuerungskontrollen qualifizierten Personen werden auf ihren Antrag vom Lufthygieneamt beider Basel in der zentralen Datenbank erfasst. \*
+<sup>1</sup> Personen, welche amtliche Feuerungskontrollen durchführen, müssen für die spezifischen Messungen oder Kontrollen dafür anerkannte Ausbildungen absolviert haben und diese mit Fachausweisen oder Zertifikatsabschlüssen belegen. Die für die amtlichen Feuerungskontrollen qualifizierten Personen werden auf ihren Antrag vom Amt für Umweltschutz und Energie in der zentralen Datenbank erfasst. \*
 
 <sup>2</sup> Personen, bei welchen wiederholt Mängel bei der Feuerungskontrolle festgestellt werden, können aus der zentralen Datenbank gestrichen werden. \*
 
@@ -112,11 +112,11 @@ beschliesst:
 
 <sup>1</sup> Die Bau- und Umweltschutzdirektion hat die Aufsicht über die Feuerungskontrolle.
 
-<sup>2</sup> Das Lufthygieneamt beider Basel und die Gemeinden können zur Qualitätssicherung stichprobenweise Nachkontrollen durchführen oder durchführen lassen.
+<sup>2</sup> Das Amt für Umweltschutz und Energie und die Gemeinden können zur Qualitätssicherung stichprobenweise Nachkontrollen durchführen oder durchführen lassen. \*
 
-<sup>3</sup> Das Lufthygieneamt beider Basel führt unter Beachtung der Informations- und Datenschutzgesetzgebung[^9] eine zentrale Feuerungsdatenbank, in welcher die zur Durchführung von Feuerungskontrollen notwendigen Personen-, Adress-, Anlagen- und Messdaten erfasst sind. Es regelt die Zugriffsberechtigung auf die Feuerungsdatenbank so, dass die Gemeinden sowie die von ihr Beauftragten oder von ihr gemäss § 2 Abs. 5 Berechtigten jeweils nur Zugriff auf die Daten der von ihnen kontrollierten Anlagen haben. \*
+<sup>3</sup> Das Amt für Umweltschutz und Energie führt unter Beachtung der Informations- und Datenschutzgesetzgebung[^10] eine zentrale Feuerungsdatenbank, in welcher die zur Durchführung von Feuerungskontrollen notwendigen Personen-, Adress-, Anlagen- und Messdaten erfasst sind. Es regelt die Zugriffsberechtigung auf die Feuerungsdatenbank so, dass die Gemeinden sowie die von ihr Beauftragten oder von ihr gemäss § 2 Abs. 5 Berechtigten jeweils nur Zugriff auf die Daten der von ihnen kontrollierten Anlagen haben. \*
 
-<sup>3<sup>bis</sup></sup> Holzfeuerungen sind dem Lufthygieneamt beider Basel durch die Erstbetreiberinnen und Erstbetreiber oder diejenigen Personen zu melden, welche die Holzfeuerungen installieren, in Betrieb nehmen, warten, sanieren, reinigen oder kontrollieren. \*
+<sup>3<sup>bis</sup></sup> Holzfeuerungen sind dem Amt für Umweltschutz und Energie durch die Erstbetreiberinnen und Erstbetreiber oder diejenigen Personen zu melden, welche die Holzfeuerungen installieren, in Betrieb nehmen, warten, sanieren, reinigen oder kontrollieren. \*
 
 <sup>4</sup> Die zur Durchführung von Feuerungskontrollen notwendigen Personendaten können aus anderen kantonalen Datenbanken bezogen werden.
 
@@ -133,7 +133,7 @@ beschliesst:
 
 ###### § 11 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Reglement vom 7. Mai 1986[^10] der Volkswirtschafts- und Sanitätsdirektion und der Bau- und Landwirtschaftsdirektion über die Kontrolle der Öl- und Gasfeuerungen in den Gemeinden wird aufgehoben.
+<sup>1</sup> Das Reglement vom 7. Mai 1986[^11] der Volkswirtschafts- und Sanitätsdirektion und der Bau- und Landwirtschaftsdirektion über die Kontrolle der Öl- und Gasfeuerungen in den Gemeinden wird aufgehoben.
 
 ###### § 12 Inkrafttreten
 
@@ -188,6 +188,15 @@ GS 31.118
 | 13.12.2022 | 01.01.2023 | § 10 Abs. 3<sup>bis</sup> | eingefügt | GS 2022.105 |
 | 13.12.2022 | 01.01.2023 | § 10 Abs. 5 | geändert | GS 2022.105 |
 | 13.12.2022 | 01.01.2023 | § 10<sup>bis</sup> | eingefügt | GS 2022.105 |
+| 27.01.2026 | 01.01.2026 | Ingress | geändert | 2026.009 |
+| 27.01.2026 | 01.01.2026 | § 2 Abs. 2 | geändert | 2026.009 |
+| 27.01.2026 | 01.01.2026 | § 2 Abs. 2<sup>bis</sup> | geändert | 2026.009 |
+| 27.01.2026 | 01.01.2026 | § 2 Abs. 3 | geändert | 2026.009 |
+| 27.01.2026 | 01.01.2026 | § 2 Abs. 5 | geändert | 2026.009 |
+| 27.01.2026 | 01.01.2026 | § 8 Abs. 1 | geändert | 2026.009 |
+| 27.01.2026 | 01.01.2026 | § 10 Abs. 2 | geändert | 2026.009 |
+| 27.01.2026 | 01.01.2026 | § 10 Abs. 3 | geändert | 2026.009 |
+| 27.01.2026 | 01.01.2026 | § 10 Abs. 3<sup>bis</sup> | geändert | 2026.009 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -195,6 +204,7 @@ GS 31.118
 |---|---|---|---|---|
 | Erlass | 08.09.1992 | 01.10.1992 | Erstfassung | GS 31.118 |
 | Erlasstitel | 13.12.2022 | 01.01.2023 | geändert | GS 2022.105 |
+| Ingress | 27.01.2026 | 01.01.2026 | geändert | 2026.009 |
 | § 1 Abs. 1 | 13.12.2022 | 01.01.2023 | geändert | GS 2022.105 |
 | § 2 | 21.06.2011 | 01.09.2011 | totalrevidiert | GS 37.576 |
 | § 2 Abs. 1 | 28.05.2019 | 01.09.2019 | geändert | GS 2019.024 |
@@ -202,10 +212,14 @@ GS 31.118
 | § 2 Abs. 1<sup>bis</sup> | 13.12.2022 | 01.01.2023 | eingefügt | GS 2022.105 |
 | § 2 Abs. 1<sup>ter</sup> | 13.12.2022 | 01.01.2023 | eingefügt | GS 2022.105 |
 | § 2 Abs. 2 | 13.12.2022 | 01.01.2023 | geändert | GS 2022.105 |
+| § 2 Abs. 2 | 27.01.2026 | 01.01.2026 | geändert | 2026.009 |
 | § 2 Abs. 2<sup>bis</sup> | 13.12.2022 | 01.01.2023 | eingefügt | GS 2022.105 |
+| § 2 Abs. 2<sup>bis</sup> | 27.01.2026 | 01.01.2026 | geändert | 2026.009 |
 | § 2 Abs. 3 | 13.12.2022 | 01.01.2023 | geändert | GS 2022.105 |
+| § 2 Abs. 3 | 27.01.2026 | 01.01.2026 | geändert | 2026.009 |
 | § 2 Abs. 4 | 13.12.2022 | 01.01.2023 | geändert | GS 2022.105 |
 | § 2 Abs. 5 | 13.12.2022 | 01.01.2023 | geändert | GS 2022.105 |
+| § 2 Abs. 5 | 27.01.2026 | 01.01.2026 | geändert | 2026.009 |
 | § 3 Abs. 1 | 13.12.2022 | 01.01.2023 | geändert | GS 2022.105 |
 | § 3 Abs. 2 | 21.06.2011 | 01.09.2011 | aufgehoben | GS 37.576 |
 | § 3 Abs. 3 | 21.06.2011 | 01.09.2011 | geändert | GS 37.576 |
@@ -228,22 +242,27 @@ GS 31.118
 | § 8 | 21.06.2011 | 01.09.2011 | totalrevidiert | GS 37.576 |
 | § 8 | 13.12.2022 | 01.01.2023 | Titel geändert | GS 2022.105 |
 | § 8 Abs. 1 | 13.12.2022 | 01.01.2023 | geändert | GS 2022.105 |
+| § 8 Abs. 1 | 27.01.2026 | 01.01.2026 | geändert | 2026.009 |
 | § 8 Abs. 2 | 13.12.2022 | 01.01.2023 | eingefügt | GS 2022.105 |
 | § 9 | 21.06.2011 | 01.09.2011 | totalrevidiert | GS 37.576 |
 | § 9 Abs. 1 | 13.12.2022 | 01.01.2023 | geändert | GS 2022.105 |
 | § 10 | 21.06.2011 | 01.09.2011 | totalrevidiert | GS 37.576 |
+| § 10 Abs. 2 | 27.01.2026 | 01.01.2026 | geändert | 2026.009 |
 | § 10 Abs. 3 | 13.12.2022 | 01.01.2023 | geändert | GS 2022.105 |
+| § 10 Abs. 3 | 27.01.2026 | 01.01.2026 | geändert | 2026.009 |
 | § 10 Abs. 3<sup>bis</sup> | 13.12.2022 | 01.01.2023 | eingefügt | GS 2022.105 |
+| § 10 Abs. 3<sup>bis</sup> | 27.01.2026 | 01.01.2026 | geändert | 2026.009 |
 | § 10 Abs. 5 | 13.12.2022 | 01.01.2023 | geändert | GS 2022.105 |
 | § 10<sup>bis</sup> | 13.12.2022 | 01.01.2023 | eingefügt | GS 2022.105 |
 
-[^1]: GS 29.276, SGS 100
+[^1]: SGS 100
 [^2]: SR 814.318.142.1
-[^3]: Geschäftsstelle Feuerungskontrolle.
-[^4]: Bundesamt für Umwelt.
-[^5]: SR 814.318.142.1
-[^6]: SGS 162
-[^7]: SR 814.318.142.1
+[^3]: SR 814.318.142.1
+[^4]: Geschäftsstelle Feuerungskontrolle.
+[^5]: Bundesamt für Umwelt.
+[^6]: SR 814.318.142.1
+[^7]: SGS 162
 [^8]: SR 814.318.142.1
-[^9]: SGS 162
-[^10]: GS 29.244, SGS 786.211
+[^9]: SR 814.318.142.1
+[^10]: SGS 162
+[^11]: GS 29.244, SGS 786.211
