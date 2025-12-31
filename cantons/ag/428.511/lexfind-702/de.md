@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/248997/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256943/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einrichtungen für Menschen mit besonderen
 Betreuungsbedürfnissen * (Betreuungsverordnung, BeV)
-Vom 8. November 2006 (Stand 1. Januar 2025)
+Vom 8. November 2006 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 17 Abs. 2,
@@ -65,6 +65,7 @@ und unterstützen Kinder und Jugendliche sowie deren Familien in ihrem Umfeld be
 der Bewältigung von Krisen, Konflikten und gravierenden Alltagsproblemen mit dem
 Ziel, einen Aufenthalt in einer stationären Einrichtung oder einer Pflegefamilie zu
 vermeiden.
+1bis Die Angebote haben auch zum Ziel, eine problematische Situation in einer Regelklasse zu entschärfen oder einen Aufenthalt in einer Tagessonderschule zu vermeiden. *
 2 Die Angebote umfassen auch die Nachbetreuung von Kindern und Jugendlichen in
 ihrem familiären Umfeld nach einem Aufenthalt in einer stationären Einrichtung oder
 einer Pflegefamilie.
@@ -82,8 +83,6 @@ und im Tagesdurchschnitt einen invaliditätsbedingten Betreuungsaufwand von mind
 § 2
 Sonderschulen
 1 Stationäre Sonderschulen und Tagessonderschulen einschliesslich Sonderkindergärten sind Einrichtungen, die vier und mehr Kindern und Jugendlichen mit Behinderungen Bildung und Förderung im Sinne von § 28 des Schulgesetzes anbieten.
-2 Die behinderungsspezifischen Voraussetzungen für die Zuweisung in eine Sonderschule sind in der VSBF geregelt. *
-
 5)
 6)
 
@@ -93,6 +92,9 @@ SAR 428.513
 SR 831.20
 
 428.511
+2 Die behinderungsspezifischen Voraussetzungen für die Zuweisung in eine Sonder-
+
+schule sind in der VSBF geregelt. *
 § 3
 Stationäre Kinder- und Jugendeinrichtungen
 1 Als stationäre Einrichtungen, die Kinder, Jugendliche und junge Erwachsene beherbergen, gelten alle Wohnangebote, die vier oder mehr Personen Unterkunft, Verpflegung und Betreuung anbieten, wenn diese aufgrund gravierender familiärer oder sozialer Problemsituationen oder aufgrund einer Behinderung einer stationären sozialpädagogischen Betreuung bedürfen. Zusätzlich können Pflege und berufliche Grundbildung angeboten werden. *
@@ -625,7 +627,6 @@ BKS weder übernommen noch durch Zahlung ausgeglichen. *
 § 39a * Instandhaltungsfonds
 1 Die anerkannten Einrichtungen sind verpflichtet, Überschüsse und Fehlbeträge der
 Instandhaltungsfinanzierung der immobilen Sachanlagen einem Instandhaltungsfonds zuzuweisen. Dieser ist in der Bilanz als zweckgebundenes Kapital auszuweisen. *
-
 15
 
 428.511
@@ -695,7 +696,6 @@ werden die maximal anrechenbaren Mietkosten festgelegt. *
 4.3. … *
 § 47 *
 § 48 *
-
 17
 
 428.511
@@ -945,10 +945,16 @@ gemäss § 39 Abs. 1 gilt bis zur vollständigen Abschreibung gemäss § 63b das
 § 63d * Swiss GAAP FER 21
 1 Die Rechnungslegung nach dem Rechnungslegungsstandard Swiss GAAP FER 21
 ist für die Einrichtungen gemäss § 20 Abs. 2bis ab Jahresabschluss 2027 obligatorisch.
+§ 63e * Aufsuchende Familienarbeit
+1 Der Gemeindebeitrag gemäss § 53 Abs. 1 lit. c und der Elternbeitrag gemäss § 54
+Abs. 1 lit. d betragen für den Zeitraum vom 1. Januar 2026 bis 31. Dezember 2027
+Fr. 620.– anstatt Fr. 930.– beziehungsweise Fr. 120.– anstatt Fr. 180.– pro Familie
+und Kalendermonat.
 § 64
 Publikation und Inkrafttreten
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar
 2007 in Kraft.
+2 § 1a Abs. 1bis ist befristet bis 31. Dezember 2027. *
 
 Aarau, 8. November 2006
 
@@ -2735,6 +2741,9 @@ Beschluss
 30.10.2024
 30.10.2024
 30.10.2024
+13.08.2025
+13.08.2025
+13.08.2025
 
 Inkrafttreten
 01.01.2022
@@ -2784,6 +2793,9 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.01.2025
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 § 54 Abs. 4
@@ -2833,6 +2845,9 @@ Ingress
 § 49 Abs. 1, lit. a)
 § 53 Abs. 5
 § 63d
+§ 1a Abs. 1bis
+§ 63e
+§ 64 Abs. 2
 
 Änderung
 eingefügt
@@ -2881,6 +2896,9 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -2931,6 +2949,9 @@ AGS Fundstelle
 2024/10-14
 2024/10-14
 2024/10-14
+2025/06-10
+2025/06-10
+2025/06-10
 
 31
 
@@ -2956,6 +2977,7 @@ Titel 1.1.
 § 1 Abs. 2
 § 1 Abs. 2
 § 1a
+§ 1a Abs. 1bis
 § 1b
 § 1b Abs. 2
 § 2 Abs. 2
@@ -3000,7 +3022,6 @@ Titel 1.1.
 § 11 Abs. 1
 § 11 Abs. 2
 § 12 Abs. 2
-§ 12 Abs. 3
 
 32
 
@@ -3024,6 +3045,7 @@ Beschluss
 07.11.2018
 31.03.2021
 31.03.2021
+13.08.2025
 31.03.2021
 26.10.2022
 07.11.2018
@@ -3068,7 +3090,6 @@ Beschluss
 31.03.2021
 31.03.2021
 31.03.2021
-31.03.2021
 
 Inkrafttreten
 01.01.2007
@@ -3090,6 +3111,7 @@ Inkrafttreten
 01.01.2019
 01.01.2022
 01.01.2022
+01.01.2026
 01.01.2022
 01.01.2023
 01.01.2019
@@ -3134,7 +3156,6 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2022
 
 Änderung
 Erstfassung
@@ -3157,6 +3178,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -3193,7 +3215,6 @@ geändert
 eingefügt
 eingefügt
 Titel geändert
-geändert
 geändert
 geändert
 geändert
@@ -3222,6 +3243,7 @@ AGS Fundstelle
 2018/7-19
 2021/12-16
 2021/12-16
+2025/06-10
 2021/12-16
 2022/18-11
 2018/7-19
@@ -3266,10 +3288,10 @@ AGS Fundstelle
 2021/12-16
 2021/12-16
 2021/12-16
-2021/12-16
 
 428.511
 Element
+§ 12 Abs. 3
 § 13 Abs. 1
 § 13 Abs. 4
 § 13 Abs. 4
@@ -3336,9 +3358,9 @@ Element
 § 25 Abs. 3
 § 26
 § 26 Abs. 1
-Titel 3.
 
 Beschluss
+31.03.2021
 31.03.2021
 07.11.2007
 31.03.2021
@@ -3405,9 +3427,9 @@ Beschluss
 31.03.2021
 13.03.2024
 31.03.2021
-14.09.2016
 
 Inkrafttreten
+01.01.2022
 01.01.2022
 01.01.2008
 01.01.2022
@@ -3474,10 +3496,10 @@ Inkrafttreten
 01.01.2022
 01.07.2024
 01.01.2022
-01.08.2017
 
 Änderung
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -3543,9 +3565,9 @@ eingefügt
 geändert
 aufgehoben
 geändert
-aufgehoben
 
 AGS Fundstelle
+2021/12-16
 2021/12-16
 2007 S. 519
 2021/12-16
@@ -3612,12 +3634,12 @@ AGS Fundstelle
 2021/12-16
 2024/04-03
 2021/12-16
-2017/5-10
 
 33
 
 428.511
 Element
+Titel 3.
 § 27
 § 28
 § 29
@@ -3684,11 +3706,11 @@ Titel 4.1.
 § 36a Abs. 3
 § 37 Abs. 1
 § 37 Abs. 1
-§ 37 Abs. 2
 
 34
 
 Beschluss
+14.09.2016
 14.09.2016
 30.10.2013
 30.10.2013
@@ -3755,9 +3777,9 @@ Beschluss
 31.03.2021
 07.11.2012
 31.03.2021
-07.11.2007
 
 Inkrafttreten
+01.08.2017
 01.08.2017
 01.01.2014
 01.01.2014
@@ -3824,9 +3846,9 @@ Inkrafttreten
 01.01.2022
 01.01.2013
 01.01.2022
-01.01.2008
 
 Änderung
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3893,9 +3915,9 @@ eingefügt
 eingefügt
 geändert
 geändert
-geändert
 
 AGS Fundstelle
+2017/5-10
 2017/5-10
 2013/7-19
 2013/7-19
@@ -3962,10 +3984,10 @@ AGS Fundstelle
 2021/12-16
 2012/7-30
 2021/12-16
-2007 S. 519
 
 428.511
 Element
+§ 37 Abs. 2
 § 37 Abs. 2
 § 37 Abs. 2, lit. a)
 § 37 Abs. 2, lit. b)
@@ -4032,9 +4054,9 @@ Element
 § 42 Abs. 1
 § 42 Abs. 1
 § 42 Abs. 2
-§ 42 Abs. 2
 
 Beschluss
+07.11.2007
 31.03.2021
 31.03.2021
 31.03.2021
@@ -4101,9 +4123,9 @@ Beschluss
 07.11.2012
 31.03.2021
 07.11.2012
-31.03.2021
 
 Inkrafttreten
+01.01.2008
 01.01.2022
 01.01.2022
 01.01.2022
@@ -4170,9 +4192,9 @@ Inkrafttreten
 01.01.2013
 01.01.2022
 01.01.2013
-01.01.2022
 
 Änderung
+geändert
 geändert
 eingefügt
 eingefügt
@@ -4239,9 +4261,9 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 AGS Fundstelle
+2007 S. 519
 2021/12-16
 2021/12-16
 2021/12-16
@@ -4308,12 +4330,12 @@ AGS Fundstelle
 2012/7-30
 2021/12-16
 2012/7-30
-2021/12-16
 
 35
 
 428.511
 Element
+§ 42 Abs. 2
 § 42 Abs. 3
 § 42 Abs. 3
 § 43
@@ -4380,11 +4402,11 @@ Titel 5.2.
 § 54 Abs. 1, lit. c)
 § 54 Abs. 1, lit. d)
 § 54 Abs. 1bis
-§ 54 Abs. 1ter
 
 36
 
 Beschluss
+31.03.2021
 07.11.2007
 07.11.2012
 07.11.2007
@@ -4451,9 +4473,9 @@ Beschluss
 31.03.2021
 31.03.2021
 31.03.2021
-31.03.2021
 
 Inkrafttreten
+01.01.2022
 01.01.2008
 01.01.2013
 01.01.2008
@@ -4520,9 +4542,9 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2022
 
 Änderung
+geändert
 eingefügt
 geändert
 totalrevidiert
@@ -4589,9 +4611,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
 
 AGS Fundstelle
+2021/12-16
 2007 S. 519
 2012/7-30
 2007 S. 519
@@ -4658,10 +4680,10 @@ AGS Fundstelle
 2021/12-16
 2021/12-16
 2021/12-16
-2021/12-16
 
 428.511
 Element
+§ 54 Abs. 1ter
 § 54 Abs. 2
 § 54 Abs. 2
 § 54 Abs. 3
@@ -4709,8 +4731,11 @@ Titel 5.3
 § 63c
 § 63c Abs. 1
 § 63d
+§ 63e
+§ 64 Abs. 2
 
 Beschluss
+31.03.2021
 15.09.2010
 07.11.2012
 31.03.2021
@@ -4758,8 +4783,11 @@ Beschluss
 26.06.2019
 31.03.2021
 30.10.2024
+13.08.2025
+13.08.2025
 
 Inkrafttreten
+01.01.2022
 01.01.2011
 01.01.2013
 01.01.2022
@@ -4807,8 +4835,11 @@ Inkrafttreten
 01.01.2020
 01.01.2022
 01.01.2025
+01.01.2026
+01.01.2026
 
 Änderung
+eingefügt
 geändert
 aufgehoben
 eingefügt
@@ -4856,8 +4887,11 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
+2021/12-16
 2010/5-18
 2012/7-30
 2021/12-16
@@ -4905,5 +4939,7 @@ AGS Fundstelle
 2019/6-03
 2021/12-16
 2024/10-14
+2025/06-10
+2025/06-10
 
 37
