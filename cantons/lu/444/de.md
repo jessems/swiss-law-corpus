@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "444"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/242000/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257274/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10089"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 444
 Reglement
 über die Berufsmaturität
-vom 2. Juli 2013 (Stand 1. August 2024)
+vom 2. Juli 2013 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20051,
@@ -143,8 +143,7 @@ dem Notenblatt. Bei Uneinigkeit entscheidet die Expertin oder der Experte. *
 § 9
 
 Expertinnen und Experten
-Die Expertinnen und Experten sind von der Dienststelle Berufs- und Weiterbildung
-gewählte externe Fachleute.
+Die Expertinnen und Experten sind von der Dienststelle Berufs- und Weiterbildung bestimmte externe Fachleute. *
 1
 
 2
@@ -643,6 +642,7 @@ Erlass
 § 7 Abs. 2
 § 8 Abs. 1
 § 8 Abs. 2
+§ 9 Abs. 1
 § 9 Abs. 2
 § 11 Abs. 1
 § 11 Abs. 1, Tabelle, "I"
@@ -689,7 +689,6 @@ Erlass
 § 15 Abs. 3
 § 15 Abs. 3
 § 15 Abs. 3
-§ 15 Abs. 3bis
 
 Beschlussdatum
 02.07.2013
@@ -705,6 +704,7 @@ Beschlussdatum
 14.02.2017
 12.11.2019
 12.11.2019
+18.11.2025
 12.11.2019
 13.06.2023
 13.06.2023
@@ -751,7 +751,6 @@ Beschlussdatum
 10.11.2015
 14.02.2017
 19.09.2023
-10.11.2015
 
 Inkrafttreten
 01.08.2013
@@ -767,6 +766,7 @@ Inkrafttreten
 01.08.2017
 01.01.2020
 01.01.2020
+01.01.2026
 01.01.2020
 01.08.2023
 01.08.2023
@@ -813,7 +813,6 @@ Inkrafttreten
 01.01.2016
 01.08.2017
 01.08.2024
-01.01.2016
 
 Änderung
 Erstfassung
@@ -831,6 +830,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -875,7 +875,6 @@ aufgehoben
 geändert
 geändert
 geändert
-eingefügt
 
 Fundstelle G
 G 2013 296
@@ -891,6 +890,7 @@ G 2017-041
 G 2017-041
 G 2019-050
 G 2019-050
+G 2025-084
 G 2019-050
 G 2023-058
 G 2023-058
@@ -937,10 +937,10 @@ G 2015 315
 G 2015 315
 G 2017-041
 G 2023-081
-G 2015 315
 
 Nr. 444
 Element
+§ 15 Abs. 3bis
 § 16 Abs. 1
 § 16 Abs. 1, a.
 § 16 Abs. 1, b.
@@ -959,6 +959,7 @@ Element
 
 13
 Beschlussdatum
+10.11.2015
 14.02.2017
 14.02.2017
 14.02.2017
@@ -976,6 +977,7 @@ Beschlussdatum
 12.11.2019
 
 Inkrafttreten
+01.01.2016
 01.08.2017
 01.08.2017
 01.08.2017
@@ -993,6 +995,7 @@ Inkrafttreten
 01.01.2020
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -1010,6 +1013,7 @@ aufgehoben
 eingefügt
 
 Fundstelle G
+G 2015 315
 G 2017-041
 G 2017-041
 G 2017-041
@@ -1358,6 +1362,7 @@ Beschlussdatum
 19.09.2023
 19.09.2023
 19.09.2023
+18.11.2025
 
 15
 Inkrafttreten
@@ -1376,6 +1381,7 @@ Inkrafttreten
 01.08.2024
 01.08.2024
 01.08.2024
+01.01.2026
 
 Element
 § 12 Abs. 1bis, a.
@@ -1393,6 +1399,7 @@ Element
 § 12b
 § 15 Abs. 3
 § 16 Abs. 2
+§ 9 Abs. 1
 
 Änderung
 geändert
@@ -1410,6 +1417,7 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+geändert
 
 Fundstelle G
 G 2023-081
@@ -1427,3 +1435,4 @@ G 2023-081
 G 2023-081
 G 2023-081
 G 2023-081
+G 2025-084
