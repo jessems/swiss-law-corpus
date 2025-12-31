@@ -3,180 +3,97 @@ jurisdiction: "TG"
 number: "836.11"
 title: "Familienzulagenverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/237401/de"
+version: "2026-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.11/versions/2900/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17954"
-format: "pdf"
+format: "lexwork"
 ---
 
 836.11
 
-Familienzulagenverordnung * (TG FamZV)
-vom 11. November 2008 (Stand 1. Januar 2024)
+Familienzulagenverordnung \*
 
-§ 1
-Pflichten des Arbeitgebers
-1 Der Arbeitgeber hat seinen Arbeitnehmerinnen und Arbeitnehmern über die zuständige Familienausgleichskasse und das Bezugsverfahren Auskunft zu erteilen und
-der Familienausgleichskasse die notwendigen Bescheinigungen über das Arbeitsverhältnis der anspruchsberechtigten Arbeitnehmerinnen und Arbeitnehmer auszustellen.
-§ 2
-Geltendmachung von Familienzulagen
-1 Arbeitnehmerinnen und Arbeitnehmer beitragspflichtiger Arbeitgeber, die einen
-Anspruch auf Ausrichtung von Familienzulagen geltend machen, haben sich beim
-Arbeitgeber zuhanden der Familienausgleichskasse mit dem dafür vorgesehenen
-Formular anzumelden.
-2 Die übrigen Personen haben die Anmeldung direkt der zuständigen Familienausgleichskasse einzureichen.
-3 Macht eine berechtigte Person ihren Anspruch auf Familienzulagen nicht geltend,
-kann die Anmeldung durch diejenige Person oder Institution erfolgen, die für das
-Kind sorgt.
-§ 3
-Anerkennung von Familienausgleichskassen
-1 Gesuche um Anerkennung sind beim Departement für Finanzen und Soziales einzureichen. *
-2 Mit der Anerkennung einer Familienausgleichskasse übernimmt der Kanton keine
-Garantie für die Erfüllung ihrer Verpflichtungen.
-§ 4
-Verwendung von Liquidationsüberschüssen
-1 Bei Auflösungen und Zusammenschlüssen von Familienausgleichskassen sind Liquidationsüberschüsse zur Deckung von nachträglich geltend gemachten Familienzulagen zu verwenden.
-2 Nach Ablauf der Verjährungsfrist befinden die Trägerverbände im bundesrechtlichen Rahmen über die Verwendung der verbliebenen Überschüsse.
-3 Die Verjährungsfrist muss nicht abgewartet werden, wenn eine ausreichende Sicherheit besteht, insbesondere wenn eine andere Familienausgleichskasse die Deckung von nachträglich geltend gemachten Familienzulagen garantiert.
+(TG FamZV)
 
-* Änderungstabelle am Schluss des Erlasses
+vom 11.11.2008 (Stand 01.01.2026)
 
-1
+###### § 1 Pflichten des Arbeitgebers
 
-836.11
+<sup>1</sup> Der Arbeitgeber hat seinen Arbeitnehmerinnen und Arbeitnehmern über die zuständige Familienausgleichskasse und das Bezugsverfahren Auskunft zu erteilen und der Familienausgleichskasse die notwendigen Bescheinigungen über das Arbeitsverhältnis der anspruchsberechtigten Arbeitnehmerinnen und Arbeitnehmer auszustellen.
 
-TG FamZV
+###### § 2 Geltendmachung von Familienzulagen
 
-§ 5
-Revisionsbericht
-1 Die zugelassenen Familienausgleichskassen haben der vom Departement bezeichneten Stelle spätestens sechs Monate nach Abschluss des Geschäftsjahres den Revisionsbericht zusammen mit dem Geschäftsbericht, der Jahresrechnung und allfälligen Änderungen des Kassenreglements einzureichen.
-§ 6
-Statistik
-1 Die kantonale Familienausgleichskasse ist für die Erhebung der statistischen Daten
-bei den zugelassenen Familienausgleichskassen sowie deren Prüfung und Weiterleitung an das Bundesamt für Sozialversicherungen zuständig.
-§ 7
-Beiträge an die kantonale Familienausgleichskasse
-1 Die Beiträge der Selbständigerwerbenden, der Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber an die kantonale Familienausgleichskasse betragen 1.5 % des AHV-pflichtigen Einkommens. *
-1bis Die Beiträge der Selbständigerwerbenden einerseits und die Beiträge der Arbeitgeber und der Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger
-Arbeitgeber andererseits sind separat auszuweisen. *
-2 Die Verwaltungskosten sind im Beitragssatz enthalten und separat auszuweisen.
-§ 7a *
-Finanzierung der Familienzulagen für Nichterwerbstätige
-1 Nichterwerbstätige leisten einen prozentualen Anteil ihrer AHV-Beiträge, sofern
-diese den Mindestbeitrag nach Art. 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung1) übersteigen. *
-2 Die Höhe des prozentualen Anteils wird jährlich für das Folgejahr berechnet und
-auf eine Dezimalstelle gerundet. *
-3 Er entspricht dem auf der Grundlage der vorangehenden acht Jahre ermittelten Verhältnis der durchschnittlich von der kantonalen Familienausgleichskasse geleisteten
-Aufwendungen für die Familienzulagen an Nichterwerbstätige und der durchschnittlichen Gesamtsumme der eingenommenen Beiträge der Nichterwerbstätigen aus der
-AHV. *
-§ 8
-Vergütung
-1 Der Kanton vergütet der kantonalen Familienausgleichskasse monatlich die an
-Nichterwerbstätige ausgerichteten Familienzulagen, soweit sie nicht durch deren
-Beiträge abgedeckt sind.
+<sup>1</sup> Arbeitnehmerinnen und Arbeitnehmer beitragspflichtiger Arbeitgeber, die einen Anspruch auf Ausrichtung von Familienzulagen geltend machen, haben sich beim Arbeitgeber zuhanden der Familienausgleichskasse mit dem dafür vorgesehenen Formular anzumelden.
 
-1)
+<sup>2</sup> Die übrigen Personen haben die Anmeldung direkt der zuständigen Familienausgleichskasse einzureichen.
 
-2
+<sup>3</sup> Macht eine berechtigte Person ihren Anspruch auf Familienzulagen nicht geltend, kann die Anmeldung durch diejenige Person oder Institution erfolgen, die für das Kind sorgt.
 
-SR 831.10
+###### § 3 Anerkennung von Familienausgleichskassen
 
-TG FamZV
+<sup>1</sup> Gesuche um Anerkennung sind beim Departement für Finanzen und Soziales einzureichen. \*
 
-836.11
+<sup>2</sup> Mit der Anerkennung einer Familienausgleichskasse übernimmt der Kanton keine Garantie für die Erfüllung ihrer Verpflichtungen.
 
-§ 9–10 * …
+###### § 4 Verwendung von Liquidationsüberschüssen
 
-3
+<sup>1</sup> Bei Auflösungen und Zusammenschlüssen von Familienausgleichskassen sind Liquidationsüberschüsse zur Deckung von nachträglich geltend gemachten Familienzulagen zu verwenden.
 
-836.11
+<sup>2</sup> Nach Ablauf der Verjährungsfrist befinden die Trägerverbände im bundesrechtlichen Rahmen über die Verwendung der verbliebenen Überschüsse.
 
-TG FamZV
+<sup>3</sup> Die Verjährungsfrist muss nicht abgewartet werden, wenn eine ausreichende Sicherheit besteht, insbesondere wenn eine andere Familienausgleichskasse die Deckung von nachträglich geltend gemachten Familienzulagen garantiert.
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-Erlasstitel
-Erlasstitel
-§ 3 Abs. 1
-§ 7 Abs. 1
-§ 7 Abs. 1
-§ 7 Abs. 1
-§ 7 Abs. 1bis
-§ 7a
-§ 7a Abs. 1
-§ 7a Abs. 1
-§ 7a Abs. 2
-§ 7a Abs. 3
-§9
-§ 10
+###### § 5 Revisionsbericht
 
-4
+<sup>1</sup> Die zugelassenen Familienausgleichskassen haben der vom Departement bezeichneten Stelle spätestens sechs Monate nach Abschluss des Geschäftsjahres den Revisionsbericht zusammen mit dem Geschäftsbericht, der Jahresrechnung und allfälligen Änderungen des Kassenreglements einzureichen.
 
-Beschluss
-11.11.2008
-19.05.2020
-04.07.2023
-26.10.2021
-03.05.2011
-18.12.2012
-19.05.2020
-18.12.2012
-10.04.2018
-19.05.2020
-04.07.2023
-04.07.2023
-04.07.2023
-19.05.2020
-19.05.2020
+###### § 6 Statistik
 
-Inkrafttreten
-01.01.2009
-01.01.2021
-01.01.2024
-01.01.2022
-01.01.2012
-01.01.2013
-01.01.2021
-01.01.2013
-01.01.2019
-01.01.2021
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2021
-01.01.2021
+<sup>1</sup> Die kantonale Familienausgleichskasse ist für die Erhebung der statistischen Daten bei den zugelassenen Familienausgleichskassen sowie deren Prüfung und Weiterleitung an das Bundesamt für Sozialversicherungen zuständig.
 
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
+###### § 7 Beiträge an die kantonale Familienausgleichskasse
 
-Amtsblatt
+<sup>1</sup> Die Beiträge der Selbständigerwerbenden, der Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber an die kantonale Familienausgleichskasse betragen 1.4 % des AHV-pflichtigen Einkommens. \*
+
+<sup>1<sup>bis</sup></sup> Die Beiträge der Selbständigerwerbenden einerseits und die Beiträge der Arbeitgeber und der Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber andererseits sind separat auszuweisen. \*
+
+<sup>2</sup> Die Verwaltungskosten sind im Beitragssatz enthalten und separat auszuweisen.
+
+###### § 7a \* Finanzierung der Familienzulagen für Nichterwerbstätige
+
+<sup>1</sup> Nichterwerbstätige leisten einen prozentualen Anteil ihrer AHV-Beiträge, sofern diese den Mindestbeitrag nach Art. 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^1] übersteigen. \*
+
+<sup>2</sup> Die Höhe des prozentualen Anteils wird jährlich für das Folgejahr berechnet und auf eine Dezimalstelle gerundet. \*
+
+<sup>3</sup> Er entspricht dem auf der Grundlage der vorangehenden acht Jahre ermittelten Verhältnis der durchschnittlich von der kantonalen Familienausgleichskasse geleisteten Aufwendungen für die Familienzulagen an Nichterwerbstätige und der durchschnittlichen Gesamtsumme der eingenommenen Beiträge der Nichterwerbstätigen aus der AHV. \*
+
+###### § 8 Vergütung
+
+<sup>1</sup> Der Kanton vergütet der kantonalen Familienausgleichskasse monatlich die an Nichterwerbstätige ausgerichteten Familienzulagen, soweit sie nicht durch deren Beiträge abgedeckt sind.
+
+###### § 9–10 \* …
+
 ABl. 47/2008
-22/2020
-27/2023
-43/2021
-18/2011
-51/2012
-22/2020
-51/2012
-15/2018
-22/2020
-27/2023
-27/2023
-27/2023
-22/2020
-22/2020
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 11.11.2008 | 01.01.2009 | Erstfassung | ABl. 47/2008 |
+| Erlasstitel | 19.05.2020 | 01.01.2021 | geändert | 22/2020 |
+| Erlasstitel | 04.07.2023 | 01.01.2024 | geändert | 27/2023 |
+| § 3 Abs. 1 | 26.10.2021 | 01.01.2022 | geändert | 43/2021 |
+| § 7 Abs. 1 | 03.05.2011 | 01.01.2012 | geändert | 18/2011 |
+| § 7 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | 51/2012 |
+| § 7 Abs. 1 | 19.05.2020 | 01.01.2021 | geändert | 22/2020 |
+| § 7 Abs. 1 | 06.05.2025 | 01.01.2026 | geändert | 19/2025​ |
+| § 7 Abs. 1<sup>bis</sup> | 18.12.2012 | 01.01.2013 | eingefügt | 51/2012 |
+| § 7a | 10.04.2018 | 01.01.2019 | eingefügt | 15/2018 |
+| § 7a Abs. 1 | 19.05.2020 | 01.01.2021 | geändert | 22/2020 |
+| § 7a Abs. 1 | 04.07.2023 | 01.01.2024 | geändert | 27/2023 |
+| § 7a Abs. 2 | 04.07.2023 | 01.01.2024 | eingefügt | 27/2023 |
+| § 7a Abs. 3 | 04.07.2023 | 01.01.2024 | eingefügt | 27/2023 |
+| § 9 | 19.05.2020 | 01.01.2021 | aufgehoben | 22/2020 |
+| § 10 | 19.05.2020 | 01.01.2021 | aufgehoben | 22/2020 |
+
+[^1]: SR 831.10
