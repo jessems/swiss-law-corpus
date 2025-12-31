@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "120.100"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2025-11-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/120.100/versions/2028/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/120.100/versions/2055/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14012"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gemeindegesetz
 
-Vom 17.08.1998 (Stand 01.11.2025)
+Vom 17.08.1998 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Schaffhausen,
 
@@ -639,6 +639,8 @@ beschliesst:
 
 <sup>2</sup> Die Betriebsrechnung wird beim Jahresabschluss in die allgemeine Gemeinderechnung einbezogen. Betriebsgewinne und ‑verluste können auf Spezialfinanzierungskonten vorgetragen werden. Sie dürfen eine für die Bedürfnisse des Betriebes angemessene Höhe nicht übersteigen. Dasselbe gilt auch für Aufgaben, die aufgrund des übergeordneten Rechts oder eines allgemein verbindlichen Gemeindereglements vollständig durch Abgaben finanziert werden und für die keine separate Betriebsrechnung geführt wird. \*
 
+<sup>2<sup>bis</sup></sup> Das für die Gemeindeangelegenheiten zuständige Departement kann auf Gesuch hin vom Einbezug der Betriebsrechnung einer selbständigen oder unselbständigen Anstalt in die Gemeinderechnung befreien. Eine Offenlegung hat mindestens im Anhang zur Gemeinderechnung im Beteiligungs- und Gewährleistungsspiegel zu erfolgen. \*
+
 <sup>3</sup> … \*
 
 ###### Art. 76 Spezialfinanzierungen
@@ -1202,6 +1204,7 @@ Abl. 1999, S. 1123
 | 19.05.2025 | 01.11.2025 | Art. 44 Abs. 2 | geändert | Abl. 23.05.2025, S. 11, Abl. 24.10.2025, S. 12 |
 | 19.05.2025 | 01.11.2025 | Art. 44 Abs. 3 | eingefügt | Abl. 23.05.2025, S. 11, Abl. 24.10.2025, S. 12 |
 | 19.05.2025 | 01.11.2025 | Art. 44 Abs. 4 | eingefügt | Abl. 23.05.2025, S. 11, Abl. 24.10.2025, S. 12 |
+| 08.09.2025 | 01.01.2026 | Art. 75 Abs. 2<sup>bis</sup> | eingefügt | Abl. 12.09.2025, S. 12, Abl. 19.12.2025, S. 13 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1239,6 +1242,7 @@ Abl. 1999, S. 1123
 | Art. 73 Abs. 2 | 20.02.2017 | 01.01.2018 | aufgehoben | Abl. 2017, S. 335, S. 866 |
 | Art. 74 | 20.02.2017 | 01.01.2018 | aufgehoben | Abl. 2017, S. 335, S. 866 |
 | Art. 75 Abs. 2 | 22.01.2007 | 01.07.2007 | geändert | Abl. 2007, S. 115, S. 900 |
+| Art. 75 Abs. 2<sup>bis</sup> | 08.09.2025 | 01.01.2026 | eingefügt | Abl. 12.09.2025, S. 12, Abl. 19.12.2025, S. 13 |
 | Art. 75 Abs. 3 | 20.02.2017 | 01.01.2018 | aufgehoben | Abl. 2017, S. 335, S. 866 |
 | Art. 76 Abs. 1, b) | 15.05.2023 | 01.01.2024 | aufgehoben | Abl. 2023, S. 902, S. 2119 |
 | Art. 76 Abs. 1, c) | 22.01.2007 | 01.07.2007 | eingefügt | Abl. 2007, S. 115, S. 900 |
