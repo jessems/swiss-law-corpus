@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/253358/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256999/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation des Regierungsrates und der Verwaltung
 (Organisationsgesetz, OrG)
-vom 20.06.1995 (Stand 01.01.2024)
+vom 20.06.1995 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -478,26 +478,10 @@ ebenfalls berücksichtigt.
 
 10
 
-2.3 Amtsbezirke *
-Art. 38
-1
-…*
-2
+2.3 … *
+Art. 38–39 *
 
-Das Kantonsgebiet wird in folgende 26 Amtsbezirke eingeteilt: Aarberg, Aarwangen, Bern, Biel, Büren, Burgdorf, Courtelary, Erlach, Fraubrunnen, Frutigen, Interlaken, Konolfingen, Laupen, Moutier, La Neuveville, Nidau, Niedersimmental, Oberhasli, Obersimmental, Saanen, Schwarzenburg, Seftigen, Signau, Thun, Trachselwald, Wangen.
-3
-
-Die Zugehörigkeit der Gemeinden zu einem Amtsbezirk und die offizielle
-Schreibweise ihrer Namen werden im Anhang 1 umschrieben. *
-4
-
-Der Regierungsrat nimmt die infolge der Bildung, der Aufhebung oder des Zusammenschlusses von Gemeinden nötigen Anpassungen im Anhang vor. Er
-passt den Anhang an, wenn er die Änderung eines Gemeindenamens genehmigt. *
-5
-
-…*
-
-Art. 39 * …
+…
 
 2.4 Dezentrale kantonale Verwaltung *
 Art. 39a *
@@ -506,31 +490,26 @@ Verwaltungsregionen und Verwaltungskreise
 Die Verwaltungsregionen und die Verwaltungskreise sind die ordentlichen dezentralen Verwaltungseinheiten des Kantons.
 2
 
-Eine Verwaltungsregion umfasst einen oder mehrere Verwaltungskreise und
+Eine Verwaltungsregion umfasst einen oder mehrere Verwaltungskreise. Sie
 legt die Zuständigkeitsgebiete für die Grundbuchführung und die Durchführung
-von Schuldbetreibungen und Konkursen fest. *
+von Schuldbetreibungen und Konkursen fest, ausser für die Durchführung von
+Schuldbetreibungen und Konkursen im Berner Jura und im Seeland. *
 3
 
 Das Kantonsgebiet wird wie folgt in fünf Verwaltungsregionen und in die entsprechenden Verwaltungskreise eingeteilt:
 a
 b
 c
-d
-e
 
 Verwaltungsregion Berner Jura: Verwaltungskreis Berner Jura,
 Verwaltungsregion Seeland: Verwaltungskreise Biel/Bienne und Seeland,
 Verwaltungsregion Emmental-Oberaargau: Verwaltungskreise Emmental
 und Oberaargau,
+d
 Verwaltungsregion Bern-Mittelland: Verwaltungskreis Bern-Mittelland,
+e
 Verwaltungsregion Oberland: Verwaltungskreise Thun, ObersimmentalSaanen, Frutigen-Niedersimmental und Interlaken-Oberhasli.
-
-11
-
-152.01
-
 4
-
 Die Zugehörigkeit der Gemeinden zu einem Verwaltungskreis wird in Anhang
 2 umschrieben.
 5
@@ -551,6 +530,11 @@ Art. 40 * Amtssprache in der Verwaltungsregion Seeland
 In der zweisprachigen Verwaltungsregion Seeland und im zweisprachigen
 Verwaltungskreis Biel/Bienne richtet sich die Sprache nach der am Verfahren
 beteiligten Person. *
+
+11
+
+152.01
+
 2
 
 Sind mehrere Personen an einem Verfahren beteiligt, so richtet sich die Sprache nach der Mehrheit der Parteien.
@@ -574,10 +558,6 @@ Art. 40a *
 1
 Die Finanzkontrolle ist eine selbstständige Organisationseinheit gemäss der
 Gesetzgebung über die Finanzkontrolle. *
-
-152.01
-
-12
 
 3 Verschiedene Bestimmungen
 3.1 Vernehmlassungsverfahren und Rechtsetzung
@@ -603,6 +583,11 @@ Art. 42 Wahrung der Gemeindeautonomie
 Der Regierungsrat prüft bei allen Rechtsetzungsgeschäften, die er dem
 Grossen Rat unterbreitet, und bei allen Verordnungen, die er erlässt, ob den
 Gemeinden ein möglichst weiter Handlungsspielraum gewährt wird.
+
+152.01
+
+12
+
 Art. 43 Verordnungen der Direktionen
 1
 Die Direktionen können ausnahmsweise durch Gesetz zum Erlass von Verordnungen ermächtigt werden, sofern die Regelung
@@ -619,23 +604,17 @@ Art. 44 * Versuchsverordnungen
 1
 Der Regierungsrat kann Versuchsverordnungen erlassen, wenn
 a
-b
-c
-d
 
 die Regelungen zur Erprobung neuer oder veränderter Aufgaben oder
 neuer Formen, Abläufe und Organisationsformen des Verwaltungshandelns dienen;
+b
 die Verordnung im Rahmen eines begleiteten Pilotprojekts oder Reformvorhabens erlassen wird,
+c
 der Versuch einem Controlling und einer Evaluation unterliegt,
+d
 die Verordnung für eine Dauer von höchstens fünf Jahren erlassen wird.
-
-13
 2
-
-152.01
-
 Die Versuchsverordnungen enthalten Bestimmungen über
-
 a
 b
 c
@@ -658,6 +637,10 @@ Der Regierungsrat informiert und dokumentiert den Grossen Rat umgehend
 5
 
 Der Grosse Rat kann auf Antrag des Regierungsrates eine Versuchsverordnung einmal um höchstens drei Jahre verlängern.
+
+13
+
+152.01
 
 3.2 Unvereinbarkeiten, Verwandtschaft und Schwägerschaft
 Art. 45 Unvereinbarkeiten
@@ -685,14 +668,6 @@ eingetragener Partnerschaft.
 Ebensowenig dürfen die in Absatz 1 genannten Personen gleichzeitig Stellen
 in der kantonalen Verwaltung bekleiden, die zueinander im Verhältnis der unmittelbaren Über- und Unterordnung stehen.
 
-5)
-
-BSG 101.1
-
-152.01
-
-14
-
 3.3 Vertretungen
 Art. 47 Vertretung vor Gerichten
 1
@@ -704,6 +679,15 @@ vertreten, in deren Aufgabenbereich der Streitgegenstand fällt.
 Die Annahme eines Vergleichs oder die Erklärung des Abstandes bedürfen
 der Zustimmung der zuständigen Direktion oder der Staatskanzlei im Rahmen
 ihrer Ausgabenbefugnisse. Bei höheren Beträgen entscheidet der Regierungsrat endgültig.
+
+5)
+
+BSG 101.1
+
+152.01
+
+14
+
 Art. 48 Kantonsvertreterinnen und Kantonsvertreter
 1
 Die Interessen des Kantons in Organen von juristischen Personen und Aufsichtskommissionen werden von besonderen Vertreterinnen oder Vertretern
@@ -733,10 +717,6 @@ zertifizieren lassen.
 
 Der Regierungsrat kann das Nähere durch Verordnung regeln.
 
-15
-
-152.01
-
 Art. 48b *
 Befragungen
 1
@@ -749,6 +729,11 @@ Die Direktionen und Ämter können zur Beurteilung der Leistungen bzw. der
 Dienstleistungsqualität der Verwaltung Leistungsvergleiche innerhalb der
 Kantonsverwaltung und mit Amtsstellen anderer Verwaltungen durchführen
 oder sich an Leistungsvergleichen, die durch Dritte durchgeführt werden, beteiligen.
+
+15
+
+152.01
+
 Art. 48d *
 Bearbeitung von Personendaten bei der Nutzung der elektronischen Infrastruktur
 1
@@ -777,11 +762,6 @@ f * die Einzelheiten der Sprachregelung im Verwaltungskreis Biel/Bienne und
 für die regionalen Behörden im Verwaltungskreis Seeland,
 g * die Grundsätze der Tätigkeit kantonaler Dienststellen am Markt zur Randnutzung des Verwaltungsvermögens,
 h * die Sicherung der Qualität der Verwaltungstätigkeit.
-
-152.01
-
-16
-
 Art. 51 Verhältnis zum bisherigen Recht
 1
 Aufgabenzuteilungen an die Direktionen, die Staatskanzlei, die Ämter und ihnen gleichgestellte Organisationseinheiten sowie Bezeichnungen dieser Organisationseinheiten nach diesem Gesetz und seinen Ausführungsbestimmungen
@@ -790,6 +770,11 @@ im Zeitpunkt des Inkrafttretens dieses Gesetzes geltenden Erlassen vor.
 2
 
 Der Regierungsrat bringt innert zweier Jahre seit dem Inkrafttreten des Gesetzes durch Verordnung die Aufgabenzuteilungen und Bezeichnungen von Organisationseinheiten in Gesetzen, Dekreten, Verordnungen und anderen Erlassen mit diesem Gesetz und seinen Ausführungsbestimmungen in Übereinstimmung.
+
+152.01
+
+16
+
 Art. 52 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
@@ -809,24 +794,29 @@ Art. 53 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1.
 2.
-3.
-4.
-5.
+
+Gesetz vom 5. Dezember 1977 über die Mitwirkungsrechte des Laufentals
+Gesetz vom 19. November 1975 über die Einleitung und Durchführung
+des Anschlussverfahrens des Amtsbezirks Laufen an einen benachbarten
+Kanton
+3. Gesetz vom 13. Mai 1992 über die Anpassung der Gesetzgebung an die
+neuen Bezeichnungen der Direktionen des Regierungsrates (Anpassungsgesetzgebung)
+4. Dekret vom 16. November 1939 über die Einteilung des Kantons Bern in
+27 Amtsbezirke
+5. Dekret vom 1. Februar 1971 über die Organisation des Regierungsrates
+6. Dekret vom 14. März 1853 über Aufhebung der Öffentlichkeit der Sitzungen des Regierungsrates
+7. Dekret vom 7. November 1989 über die Organisation der Staatskanzlei
+8. Dekret vom 23. März 1992 über die Organisation der Volkswirtschaftsdirektion
+9. Dekret vom 8. September 1992 über die Organisation der Gesundheitsund Fürsorgedirektion
+10. Dekret vom 17. September 1992 über die Organisation der Justiz-,
+Gemeinde- und Kirchendirektion
+11. Dekret vom 17. März 1992 über die Organisation der Polizei- und Militärdirektion
 6)
 7)
 8)
 
 9)
 
-Gesetz vom 5. Dezember 1977 über die Mitwirkungsrechte des Laufentals
-Gesetz vom 19. November 1975 über die Einleitung und Durchführung
-des Anschlussverfahrens des Amtsbezirks Laufen an einen benachbarten
-Kanton
-Gesetz vom 13. Mai 1992 über die Anpassung der Gesetzgebung an die
-neuen Bezeichnungen der Direktionen des Regierungsrates (Anpassungsgesetzgebung)
-Dekret vom 16. November 1939 über die Einteilung des Kantons Bern in
-27 Amtsbezirke
-Dekret vom 1. Februar 1971 über die Organisation des Regierungsrates
 Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01
 BSG 153.02
 Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
@@ -837,31 +827,11 @@ BSG 152.04
 
 152.01
 
-6.
-
-Dekret vom 14. März 1853 über Aufhebung der Öffentlichkeit der Sitzungen des Regierungsrates
-Dekret vom 7. November 1989 über die Organisation der Staatskanzlei
-Dekret vom 23. März 1992 über die Organisation der Volkswirtschaftsdirektion
-Dekret vom 8. September 1992 über die Organisation der Gesundheitsund Fürsorgedirektion
-Dekret vom 17. September 1992 über die Organisation der Justiz-,
-Gemeinde- und Kirchendirektion
-Dekret vom 17. März 1992 über die Organisation der Polizei- und Militärdirektion
-Dekret vom 17. September 1992 über die Organisation der Finanzdirektion
-Dekret vom 30. Juni 1992 über die Organisation der Erziehungsdirektion
-Dekret vom 17. September 1992 über die Organisation der Bau-, Verkehrs- und Energiedirektion
-Dekret vom 26. Februar 1952 betreffend die Amtssprache im Amtsbezirk
+12. Dekret vom 17. September 1992 über die Organisation der Finanzdirektion
+13. Dekret vom 30. Juni 1992 über die Organisation der Erziehungsdirektion
+14. Dekret vom 17. September 1992 über die Organisation der Bau-, Verkehrs- und Energiedirektion
+15. Dekret vom 26. Februar 1952 betreffend die Amtssprache im Amtsbezirk
 Biel
-
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-
 Art. 54 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
@@ -884,280 +854,14 @@ Der Regierungsrat wird ermächtigt, innert zwei Jahren seit Inkrafttreten dieser
 Änderung durch Verordnung die formalen und redaktionellen Anpassungen in
 Gesetzen, Dekreten und Grossratsbeschlüssen vorzunehmen.
 
+A1 … *
+Art. A1-1 *
+
+…
+
 152.01
 
 18
-
-A1 zu Artikel 38 *
-Art. A1-1 *
-1
-Die in Artikel 38 umschriebenen Amtsbezirke umfassen folgende Gemeinden: *
-1.
-
-2.
-
-3.
-
-4.
-
-Deutschsprachiger Amtsbezirk Aarberg mit Hauptort Aarberg:
-a) * Einwohnergemeinde Aarberg, Einwohnergemeinde Bargen (BE),
-Einwohnergemeinde Grossaffoltern, Einwohnergemeinde Kallnach,
-Einwohnergemeinde
-Kappelen,
-Einwohnergemeinde
-Lyss,
-Einwohnergemeinde Meikirch, Einwohnergemeinde Radelfingen,
-Einwohnergemeinde Rapperswil (BE), Einwohnergemeinde Schüpfen, Einwohnergemeinde Seedorf (BE).
-Deutschsprachiger Amtsbezirk Aarwangen mit Hauptort Aarwangen:
-a) * Einwohnergemeinde Aarwangen, Einwohnergemeinde Auswil,
-Einwohnergemeinde Bannwil, Einwohnergemeinde Bleienbach,
-Einwohnergemeinde Busswil bei Melchnau, Einwohnergemeinde
-Gondiswil, Einwohnergemeinde Langenthal, Einwohnergemeinde
-Lotzwil,
-Einwohnergemeinde
-Madiswil,
-Einwohnergemeinde
-Melchnau, Einwohnergemeinde Oeschenbach, Einwohnergemeinde
-Reisiswil, Einwohnergemeinde Roggwil (BE), Einwohnergemeinde
-Rohrbach, Einwohnergemeinde Rohrbachgraben, Einwohnergemeinde
-Rütschelen,
-Einwohnergemeinde
-Schwarzhäusern,
-Einwohnergemeinde Thunstetten, Einwohnergemeinde Ursenbach,
-Einwohnergemeinde Wynau.
-Deutschsprachiger Amtsbezirk Bern mit Hauptort Bern:
-a) Einwohnergemeinde
-Bern,
-Einwohnergemeinde
-Bolligen,
-Einwohnergemeinde Bremgarten bei Bern, Einwohnergemeinde Ittigen, Einwohnergemeinde Kirchlindach, Einwohnergemeinde Köniz,
-Einwohnergemeinde Muri bei Bern, Einwohnergemeinde Oberbalm,
-Einwohnergemeinde Ostermundigen, Einwohnergemeinde Stettlen,
-Einwohnergemeinde Vechigen, Einwohnergemeinde Wohlen bei
-Bern, Einwohnergemeinde Zollikofen.
-Zweisprachiger Amtsbezirk Biel mit Hauptort Biel/Bienne:
-a) * Einwohnergemeinde Biel/Bienne, Einwohnergemeinde Leubringen.
-
-19
-
-152.01
-
-5.
-
-Deutschsprachiger Amtsbezirk Büren mit Hauptort Büren:
-a) * Einwohnergemeinde
-Arch,
-Einwohnergemeinde
-Büetigen,
-Einwohnergemeinde Büren an der Aare, Einwohnergemeinde Diessbach bei Büren, Einwohnergemeinde Dotzigen, Einwohnergemeinde
-Lengnau (BE), Einwohnergemeinde Leuzigen, Einwohnergemeinde
-Meienried, Einwohnergemeinde Meinisberg, Einwohnergemeinde
-Oberwil bei Büren, Einwohnergemeinde Pieterlen, Einwohnergemeinde Rüti bei Büren, Einwohnergemeinde Wengi.
-Deutschsprachiger Amtsbezirk Burgdorf mit Hauptort Burgdorf:
-a) * Einwohnergemeinde Aefligen, Einwohnergemeinde Alchenstorf,
-Einwohnergemeinde
-Bäriswil,
-Einwohnergemeinde
-Burgdorf,
-Einwohnergemeinde Ersigen, Einwohnergemeinde Hasle bei Burgdorf, Einwohnergemeinde Heimiswil, Einwohnergemeinde Hellsau,
-Einwohnergemeinde Hindelbank, Einwohnergemeinde Höchstetten,
-Einwohnergemeinde Kernenried, Einwohnergemeinde Kirchberg
-(BE), Einwohnergemeinde Koppigen, Einwohnergemeinde Krauchthal, Einwohnergemeinde Lyssach, Einwohnergemeinde Oberburg,
-Einwohnergemeinde Rüdtligen-Alchenflüh, Einwohnergemeinde Rumendingen, Einwohnergemeinde Rüti bei Lyssach, Einwohnergemeinde Willadingen, Einwohnergemeinde Wynigen.
-Französischsprachiger Amtsbezirk Courtelary mit Hauptort Courtelary:
-a) * Einwohnergemeinde Corgémont, Einwohnergemeinde Cormoret,
-Einwohnergemeinde Cortébert, Einwohnergemeinde Courtelary,
-Einwohnergemeinde La Ferrière, Einwohnergemeinde Mont-Tramelan, Einwohnergemeinde Orvin, Einwohnergemeinde Péry-La Heutte,
-Einwohnergemeinde Renan (BE), Einwohnergemeinde Romont (BE),
-Einwohnergemeinde Saint-Imier, Einwohnergemeinde Sauge
-Einwohnergemeinde Sonceboz-Sombeval, Einwohnergemeinde
-Sonvilier, Einwohnergemeinde Tramelan, Einwohnergemeinde Villeret.
-Deutschsprachiger Amtsbezirk Erlach mit Hauptort Erlach:
-a) Einwohnergemeinde
-Brüttelen,
-Einwohnergemeinde
-Erlach,
-Einwohnergemeinde Finsterhennen, Einwohnergemeinde Gals,
-Einwohnergemeinde
-Gampelen,
-Einwohnergemeinde
-Ins,
-Einwohnergemeinde Lüscherz, Einwohnergemeinde Müntschemier,
-Einwohnergemeinde Siselen, Gemischte Gemeinde Treiten,
-Einwohnergemeinde Tschugg, Gemischte Gemeinde Vinelz.
-
-6.
-
-7.
-
-8.
-
-152.01
-9.
-
-20
-
-Deutschsprachiger Amtsbezirk Fraubrunnen mit Hauptort Fraubrunnen:
-a) * Einwohnergemeinde Bätterkinden, Einwohnergemeinde Deisswil bei
-Münchenbuchsee, Einwohnergemeinde Fraubrunnen, Einwohnergemeinde Jegenstorf, Einwohnergemeinde Iffwil, Einwohnergemeinde
-Mattstetten, Einwohnergemeinde Moosseedorf, Einwohnergemeinde
-Münchenbuchsee,
-Einwohnergemeinde
-Urtenen-Schönbühl,
-Einwohnergemeinde Utzenstorf, Einwohnergemeinde Wiggiswil,
-Einwohnergemeinde Wiler bei Utzenstorf, Einwohnergemeinde Zielebach, Einwohnergemeinde Zuzwil (BE).
-10. Deutschsprachiger Amtsbezirk Frutigen mit Hauptort Frutigen:
-a) * Einwohnergemeinde Adelboden, Gemischte Gemeinde Aeschi bei
-Spiez, Einwohnergemeinde Frutigen, Einwohnergemeinde Kandergrund, Einwohnergemeinde Kandersteg, Einwohnergemeinde Krattigen, Einwohnergemeinde Reichenbach im Kandertal.
-11. Deutschsprachiger Amtsbezirk Interlaken mit Hauptort Interlaken:
-a) * Einwohnergemeinde Beatenberg, Einwohnergemeinde Bönigen,
-Einwohnergemeinde Brienz (BE), Gemischte Gemeinde Brienzwiler,
-Einwohnergemeinde Därligen, Einwohnergemeinde Grindelwald,
-Einwohnergemeinde Gsteigwiler, Einwohnergemeinde Gündlischwand, Einwohnergemeinde Habkern, Einwohnergemeinde Hofstetten bei Brienz, Einwohnergemeinde Interlaken, Gemischte
-Gemeinde
-Iseltwald,
-Einwohnergemeinde
-Lauterbrunnen,
-Einwohnergemeinde Leissigen, Gemischte Gemeinde Lütschental,
-Einwohnergemeinde Matten bei Interlaken, Einwohnergemeinde Niederried bei Interlaken, Gemischte Gemeinde Oberried am Brienzersee, Einwohnergemeinde Ringgenberg (BE), Einwohnergemeinde
-Saxeten, Einwohnergemeinde Schwanden bei Brienz, Einwohnergemeinde Unterseen, Einwohnergemeinde Wilderswil.
-b) Dazu kommt das Gebiet des Brienzersees zwischen den Grenzen
-der anliegenden Gemeinden.
-
-21
-
-152.01
-
-12. * Deutschsprachiger Amtsbezirk Konolfingen mit Hauptort Schlosswil (per
-1.1.2018 aufgehoben infolge Fusion mit Grosshöchstetten):
-a) * Einwohnergemeinde Allmendingen, Einwohnergemeinde Arni (BE),
-Einwohnergemeinde Biglen, Einwohnergemeinde Bowil, Einwohnergemeinde
-Brenzikofen,
-Einwohnergemeinde
-Freimettigen,
-Einwohnergemeinde Grosshöchstetten, Einwohnergemeinde Häutligen, Einwohnergemeinde Herbligen, Einwohnergemeinde Kiesen,
-Einwohnergemeinde Konolfingen, Einwohnergemeinde Landiswil,
-Einwohnergemeinde
-Linden,
-Einwohnergemeinde
-Mirchel,
-Einwohnergemeinde Münsingen, Einwohnergemeinde Niederhünigen, Einwohnergemeinde Oberdiessbach, Einwohnergemeinde
-Oberhünigen, Einwohnergemeinde Oberthal, Einwohnergemeinde
-Oppligen, Einwohnergemeinde Rubigen, Einwohnergemeinde Walkringen, Einwohnergemeinde Wichtrach, Einwohnergemeinde Worb,
-Einwohnergemeinde Zäziwil.
-13. Deutschsprachiger Amtsbezirk Laupen mit Hauptort Laupen:
-a) * Einwohnergemeinde Ferenbalm, Einwohnergemeinde Frauenkappelen, Einwohnergemeinde Gurbrü, Einwohnergemeinde Kriechenwil,
-Einwohnergemeinde Laupen, Einwohnergemeinde Mühleberg,
-Einwohnergemeinde Münchenwiler, Einwohnergemeinde Neuenegg,
-Einwohnergemeinde Wileroltigen.
-14. Französischsprachiger Amtsbezirk Moutier mit Hauptort Moutier:
-a) * Gemischte Gemeinde Belprahon, Gemischte Gemeinde Champoz,
-Gemischte Gemeinde Corcelles (BE), Einwohnergemeinde Court,
-Gemischte Gemeinde Crémines, Gemischte Gemeinde Eschert,
-Einwohnergemeinde Grandval, Gemischte Gemeinde Loveresse,
-Einwohnergemeinde Moutier, Einwohnergemeinde Perrefitte,
-Einwohnergemeinde Petit-Val, Einwohnergemeinde Rebévelier,
-Einwohnergemeinde Reconvilier, Gemischte Gemeinde Roches
-(BE), Einwohnergemeinde Saicourt, Gemischte Gemeinde Saules
-(BE), Einwohnergemeinde Schelten, Einwohnergemeinde Seehof,
-Einwohnergemeinde Sorvilier, Einwohnergemeinde Tavannes, Gemischte Gemeinde Valbirse.
-15. Französischsprachiger Amtsbezirk La Neuveville mit Hauptort La Neuveville:
-a) * Einwohnergemeinde La Neuveville, Gemischte Gemeinde Nods, Gemischte Gemeinde Plateau de Diesse.
-
-152.01
-
-22
-
-16. Deutschsprachiger Amtsbezirk Nidau mit Hauptort Nidau:
-a) * Einwohnergemeinde Aegerten, Einwohnergemeinde Bellmund,
-Einwohnergemeinde Brügg, Einwohnergemeinde Bühl, Einwohnergemeinde Epsach, Einwohnergemeinde Hagneck, Einwohnergemeinde Hermrigen, Einwohnergemeinde Jens, Einwohnergemeinde
-Ipsach, Einwohnergemeinde Ligerz, Einwohnergemeinde Merzligen,
-Einwohnergemeinde
-Mörigen,
-Einwohnergemeinde
-Nidau,
-Einwohnergemeinde Orpund, Einwohnergemeinde Port, Einwohnergemeinde Safnern, Einwohnergemeinde Scheuren, Einwohnergemeinde Schwadernau, Einwohnergemeinde Studen, Einwohnergemeinde Sutz-Lattrigen, Einwohnergemeinde Täuffelen, Einwohnergemeinde
-Twann-Tüscherz,
-Einwohnergemeinde
-Walperswil,
-Einwohnergemeinde Worben.
-b) Dazu kommt das Gebiet des Bielersees zwischen der Kantonsgrenze Bern–Neuenburg und der Amtsgrenze Biel-Nidau.
-17. Deutschsprachiger Amtsbezirk Niedersimmental mit Hauptort Wimmis:
-a) * Einwohnergemeinde Därstetten, Gemischte Gemeinde Diemtigen,
-Einwohnergemeinde Erlenbach im Simmental, Einwohnergemeinde
-Oberwil im Simmental, Einwohnergemeinde Reutigen, Einwohnergemeinde Spiez, Einwohnergemeinde Wimmis.
-18. Deutschsprachiger Amtsbezirk Oberhasli mit Hauptort Meiringen:
-a) * Einwohnergemeinde Guttannen, Einwohnergemeinde Hasliberg,
-Einwohnergemeinde Innertkirchen, Einwohnergemeinde Meiringen,
-Gemischte Gemeinde Schattenhalb.
-19. Deutschsprachiger Amtsbezirk Obersimmental mit Hauptort Blankenburg:
-a) * Einwohnergemeinde
-Boltigen,
-Einwohnergemeinde
-Lenk,
-Einwohnergemeinde St. Stephan, Einwohnergemeinde Zweisimmen.
-20. Deutschsprachiger Amtsbezirk Saanen mit Hauptort Saanen:
-a) Einwohnergemeinde
-Gsteig,
-Einwohnergemeinde
-Lauenen,
-Einwohnergemeinde Saanen.
-21. Deutschsprachiger Amtsbezirk Schwarzenburg mit Hauptort Schwarzenburg:
-a) * Einwohnergemeinde Guggisberg, Gemischte Gemeinde Rüschegg,
-Einwohnergemeinde Schwarzenburg.
-
-23
-
-152.01
-
-22. Deutschsprachiger Amtsbezirk Seftigen mit Hauptort Belp:
-a) * Einwohnergemeinde
-Belp,
-Einwohnergemeinde
-Burgistein,
-Einwohnergemeinde Gerzensee, Einwohnergemeinde Gurzelen,
-Einwohnergemeinde
-Jaberg,
-Einwohnergemeinde
-Kaufdorf,
-Einwohnergemeinde Kehrsatz, Einwohnergemeinde Kirchdorf (BE),
-Einwohnergemeinde Niedermuhlern, Einwohnergemeinde Riggisberg, Einwohnergemeinde Rüeggisberg, Einwohnergemeinde Seftigen, Einwohnergemeinde Thurnen, Einwohnergemeinde Toffen,
-Einwohnergemeinde Uttigen, Einwohnergemeinde Wald (BE),
-Einwohnergemeinde Wattenwil,
-23. Deutschsprachiger Amtsbezirk Signau mit Hauptort Langnau:
-a) Einwohnergemeinde Eggiwil, Einwohnergemeinde Langnau im Emmental, Einwohnergemeinde Lauperswil, Einwohnergemeinde Röthenbach im Emmental, Einwohnergemeinde Rüderswil, Einwohnergemeinde Schangnau, Einwohnergemeinde Signau, Einwohnergemeinde Trub, Einwohnergemeinde Trubschachen.
-24. Deutschsprachiger Amtsbezirk Thun mit Hauptort Thun:
-a) * Einwohnergemeinde Amsoldingen, Einwohnergemeinde Blumenstein, Einwohnergemeinde Buchholterberg, Einwohnergemeinde
-Eriz, Einwohnergemeinde Fahrni, Einwohnergemeinde Forst-Längenbühl, Einwohnergemeinde Heiligenschwendi, Einwohnergemeinde Heimberg, Einwohnergemeinde Hilterfingen, Einwohnergemeinde
-Homberg, Einwohnergemeinde Horrenbach-Buchen, Einwohnergemeinde Oberhofen am Thunersee, Einwohnergemeinde Oberlangenegg, Einwohnergemeinde Pohlern, Einwohnergemeinde Sigriswil,
-Einwohnergemeinde Steffisburg, Einwohnergemeinde StockenHöfen Einwohnergemeinde Teuffenthal (BE), Einwohnergemeinde
-Thierachern, Einwohnergemeinde Thun, Einwohnergemeinde Uebeschi, Einwohnergemeinde Uetendorf, Einwohnergemeinde Unterlangenegg, Einwohnergemeinde Wachseldorn.
-b) Dazu kommt das Gebiet des Thunersees zwischen den Grenzen der
-anliegenden Gemeinden.
-25. Deutschsprachiger Amtsbezirk Trachselwald mit Hauptort Trachselwald:
-a) Einwohnergemeinde Affoltern im Emmental, Einwohnergemeinde
-Dürrenroth, Einwohnergemeinde Eriswil, Einwohnergemeinde Huttwil, Einwohnergemeinde Lützelflüh, Einwohnergemeinde Rüegsau,
-Einwohnergemeinde Sumiswald, Einwohnergemeinde Trachselwald,
-Einwohnergemeinde Walterswil (BE), Einwohnergemeinde Wyssachen.
-
-152.01
-
-24
-
-26. Deutschsprachiger Amtsbezirk Wangen mit Hauptort Wangen:
-a) * Einwohnergemeinde
-Attiswil,
-Einwohnergemeinde
-Berken,
-Einwohnergemeinde Bettenhausen, Einwohnergemeinde Farnern,
-Einwohnergemeinde Graben, Einwohnergemeinde Heimenhausen,
-Einwohnergemeinde Herzogenbuchsee, Einwohnergemeinde Inkwil,
-Einwohnergemeinde Niederbipp, Einwohnergemeinde Niederönz,
-Einwohnergemeinde Oberbipp, Einwohnergemeinde Ochlenberg,
-Einwohnergemeinde Rumisberg, Einwohnergemeinde Seeberg,
-Einwohnergemeinde Thörigen, Einwohnergemeinde Walliswil bei
-Niederbipp, Einwohnergemeinde Walliswil bei Wangen, Einwohnergemeinde Wangen an der Aare, Einwohnergemeinde Wiedlisbach.
 
 A2 zu Artikel 39a *
 Art. A2-1 *
@@ -1170,16 +874,16 @@ a) * Gemischte Gemeinde Belprahon, Gemischte Gemeinde Champoz,
 Gemischte Gemeinde Corcelles (BE), Einwohnergemeinde Corgémont, Einwohnergemeinde Cormoret, Einwohnergemeinde Cortébert, Einwohnergemeinde Court, Einwohnergemeinde Courtelary,
 Gemischte Gemeinde Crémines, Gemischte Gemeinde Eschert,
 Einwohnergemeinde Grandval, Einwohnergemeinde La Ferrière,
-Einwohnergemeinde La Neuveville, Gemischte Gemeinde Loveresse, Einwohnergemeinde Mont-Tramelan, Einwohnergemeinde Moutier, Einwohnergemeinde Orvin, Gemischte Gemeinde Nods,
-Einwohnergemeinde Perrefitte, Einwohnergemeinde Péry-La Heutte,
-Einwohnergemeinde Petit-Val, Gemischte Gemeinde Plateau de
-Diesse, Einwohnergemeinde Rebévelier, Einwohnergemeinde Reconvilier, Einwohnergemeinde Renan (BE), Gemischte Gemeinde
-Roches (BE), Einwohnergemeinde Romont (BE), Einwohnergemeinde Saicourt, Einwohnergemeinde Saint-Imier, Einwohnergemeinde
-Sauge, Gemischte Gemeinde Saules (BE), Einwohnergemeinde
-Schelten, Einwohnergemeinde Seehof, Einwohnergemeinde Sonceboz-Sombeval, Einwohnergemeinde Sonvilier, Einwohnergemeinde
-Sorvilier, Einwohnergemeinde Tavannes, Einwohnergemeinde Tramelan, Gemischte Gemeinde Valbirse, Einwohnergemeinde Villeret.
+Einwohnergemeinde La Neuveville, Gemischte Gemeinde Loveresse, Einwohnergemeinde Mont-Tramelan, Einwohnergemeinde Orvin,
+Gemischte Gemeinde Nods, Einwohnergemeinde Perrefitte,
+Einwohnergemeinde Péry-La Heutte, Einwohnergemeinde Petit-Val,
+Gemischte Gemeinde Plateau de Diesse, Einwohnergemeinde Rebévelier, Einwohnergemeinde Reconvilier, Einwohnergemeinde Renan (BE), Gemischte Gemeinde Roches (BE), Einwohnergemeinde
+Romont (BE), Einwohnergemeinde Saicourt, Einwohnergemeinde
+Saint-Imier, Einwohnergemeinde Sauge, Gemischte Gemeinde Saules (BE), Einwohnergemeinde Schelten, Einwohnergemeinde Seehof, Einwohnergemeinde Sonceboz-Sombeval, Einwohnergemeinde
+Sonvilier, Einwohnergemeinde Sorvilier, Einwohnergemeinde Tavannes, Einwohnergemeinde Tramelan, Gemischte Gemeinde Valbirse,
+Einwohnergemeinde Villeret.
 
-25
+19
 
 152.01
 
@@ -1221,7 +925,7 @@ Tschugg, Gemischte Gemeinde Vinelz, Einwohnergemeinde Walperswil, Einwohnergemei
 152.01
 3.
 
-26
+20
 
 Deutschsprachige Verwaltungsregion Emmental-Oberaargau:
 a) * Verwaltungskreis Oberaargau: Einwohnergemeinde Aarwangen,
@@ -1249,7 +953,7 @@ Einwohnergemeinde Wangen an der Aare, Einwohnergemeinde
 Wiedlisbach, Einwohnergemeinde Wynau, Einwohnergemeinde
 Wyssachen.
 
-27
+21
 
 152.01
 b) * Verwaltungskreis
@@ -1271,9 +975,9 @@ Wiler bei Utzenstorf, Einwohnergemeinde Willadingen, Einwohnergemeinde Wynigen, 
 
 Deutschsprachige Verwaltungsregion Bern-Mittelland:
 
-28
+22
 
-29
+23
 
 152.01
 a) * Verwaltungskreis Bern-Mittelland: Einwohnergemeinde Allmendingen, Einwohnergemeinde Arni, Einwohnergemeinde Bäriswil,
@@ -1312,7 +1016,7 @@ Einwohnergemeinde Toffen, Einwohnergemeinde Urtenen-Schönbühl, Einwohnergemein
 152.01
 5.
 
-30
+24
 
 Deutschsprachige Verwaltungsregion Oberland:
 a) * Verwaltungskreis
@@ -1339,7 +1043,7 @@ Adelboden, Gemischte Gemeinde Aeschi bei Spiez, Einwohnergemeinde Därstetten, G
 Einwohnergemeinde Kandergrund, Einwohnergemeinde Kandersteg,
 Einwohnergemeinde Krattigen, Einwohnergemeinde Oberwil im Simmental, Einwohnergemeinde Reichenbach im Kandertal, Einwohnergemeinde Spiez, Einwohnergemeinde Wimmis.
 
-31
+25
 
 152.01
 d) * Verwaltungskreis Interlaken-Oberhasli: Einwohnergemeinde Beatenberg, Einwohnergemeinde Bönigen, Einwohnergemeinde Brienz
@@ -1369,7 +1073,7 @@ Inkraftsetzung auf den 1. Januar 1996. Artikel 53 Ziffer 15 OrG tritt erst auf d
 
 152.01
 
-32
+26
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1587,7 +1291,7 @@ geändert
 04-72
 04-100
 
-33
+27
 
 152.01
 
@@ -1829,7 +1533,7 @@ geändert
 
 152.01
 
-34
+28
 
 Beschluss
 05.08.2008
@@ -2067,7 +1771,7 @@ geändert
 
 10-110
 
-35
+29
 
 152.01
 
@@ -2304,7 +2008,7 @@ geändert
 
 152.01
 
-36
+30
 
 Beschluss
 06.11.2013
@@ -2537,7 +2241,7 @@ geändert
 16-048
 16-081
 
-37
+31
 
 152.01
 
@@ -2774,7 +2478,7 @@ geändert
 
 152.01
 
-38
+32
 
 Beschluss
 06.11.2019
@@ -3007,7 +2711,7 @@ geändert
 
 23-070
 
-39
+33
 
 152.01
 
@@ -3025,6 +2729,20 @@ Inkrafttreten
 
 01.01.2024
 
+03.09.2024
+03.09.2024
+03.09.2024
+03.09.2024
+03.09.2024
+03.09.2024
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
 Element
 Art. A1-1 Abs. 1,
 26., a)
@@ -3032,6 +2750,13 @@ Art. A2-1 Abs. 1,
 3., a)
 Art. A2-1 Abs. 1,
 5., a)
+Titel 2.3
+Art. 38
+Art. 39a Abs. 2
+Titel A1
+Art. A1-1
+Art. A2-1 Abs. 1,
+1., a)
 
 Änderung
 geändert
@@ -3047,9 +2772,23 @@ geändert
 
 23-070
 
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+
+25-014
+25-014
+25-014
+25-014
+25-014
+25-014
+
 152.01
 
-40
+34
 
 Änderungstabelle - nach Artikel
 Element
@@ -3272,7 +3011,7 @@ BAG-Fundstelle
 05-106
 10-43
 
-41
+35
 Element
 Art. 28
 Art. 28
@@ -3294,6 +3033,8 @@ Art. 34
 Art. 34 Abs. 1
 Art. 36 Abs. 2
 Titel 2.3
+Titel 2.3
+Art. 38
 Art. 38 Abs. 1
 Art. 38 Abs. 3
 Art. 38 Abs. 3
@@ -3302,6 +3043,7 @@ Art. 38 Abs. 5
 Art. 39
 Titel 2.4
 Art. 39a
+Art. 39a Abs. 2
 Art. 39a Abs. 2
 Art. 39a Abs. 5
 Art. 39a Abs. 6
@@ -3316,9 +3058,6 @@ Art. 41 Abs. 4
 Art. 44
 Art. 46 Abs. 1, c
 Titel 3.4
-Art. 48a
-Art. 48b
-Art. 48c
 
 152.01
 Beschluss
@@ -3342,6 +3081,8 @@ Beschluss
 18.11.2013
 05.06.2019
 28.03.2006
+03.09.2024
+03.09.2024
 28.03.2006
 28.03.2006
 08.06.2015
@@ -3351,6 +3092,7 @@ Beschluss
 28.03.2006
 28.03.2006
 11.06.2009
+03.09.2024
 23.09.2012
 23.09.2012
 28.03.2006
@@ -3363,9 +3105,6 @@ Beschluss
 05.09.2022
 26.03.2002
 08.09.2005
-26.03.2002
-26.03.2002
-26.03.2002
 26.03.2002
 
 Inkrafttreten
@@ -3389,6 +3128,8 @@ Inkrafttreten
 01.07.2014
 01.01.2020
 01.01.2010
+01.01.2026
+01.01.2026
 01.01.2010
 01.01.2010
 01.01.2016
@@ -3398,6 +3139,7 @@ Inkrafttreten
 01.01.2010
 01.01.2009
 01.01.2011
+01.01.2026
 01.01.2013
 01.01.2013
 01.01.2010
@@ -3410,9 +3152,6 @@ Inkrafttreten
 01.01.2024
 01.01.2005
 01.01.2007
-01.01.2005
-01.01.2005
-01.01.2005
 01.01.2005
 
 Änderung
@@ -3437,6 +3176,8 @@ geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -3446,20 +3187,18 @@ eingefügt
 eingefügt
 geändert
 geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
 geändert
 aufgehoben
+eingefügt
 geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 eingefügt
 
 BAG-Fundstelle
@@ -3483,6 +3222,8 @@ BAG-Fundstelle
 14-44
 19-071
 08-134
+25-014
+25-014
 08-134
 08-134
 15-86
@@ -3492,6 +3233,7 @@ BAG-Fundstelle
 08-134
 08-134
 09-147 | 10-44
+25-014
 12-83
 12-83
 08-134
@@ -3505,12 +3247,12 @@ BAG-Fundstelle
 03-115
 06-39
 03-115
-03-115
-03-115
-03-115
 
 152.01
 Element
+Art. 48a
+Art. 48b
+Art. 48c
 Art. 48d
 Art. 49
 Art. 50 Abs. 1, f
@@ -3520,6 +3262,8 @@ Titel T1
 Art. T1-1
 Art. T1-2
 Titel A1
+Titel A1
+Art. A1-1
 Art. A1-1
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1,
@@ -3552,13 +3296,12 @@ Art. A1-1 Abs. 1,
 9., a)
 Art. A1-1 Abs. 1,
 9., a)
-Art. A1-1 Abs. 1,
-9., a)
-Art. A1-1 Abs. 1,
-9., a)
 
-42
+36
 Beschluss
+26.03.2002
+26.03.2002
+26.03.2002
 07.03.2019
 07.09.2021
 11.06.2009
@@ -3568,11 +3311,16 @@ Beschluss
 05.06.2019
 05.06.2019
 12.11.2014
+03.09.2024
 12.11.2014
+03.09.2024
 28.10.2015
 07.11.2012
 
 Inkrafttreten
+01.01.2005
+01.01.2005
+01.01.2005
 01.01.2020
 01.06.2022
 01.01.2011
@@ -3582,11 +3330,16 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2015
+01.01.2026
 01.01.2015
+01.01.2026
 01.01.2016
 01.01.2013
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 aufgehoben
 geändert
@@ -3596,11 +3349,16 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+aufgehoben
 geändert
+aufgehoben
 geändert
 geändert
 
 BAG-Fundstelle
+03-115
+03-115
+03-115
 19-049
 22-019
 09-147 | 10-44
@@ -3610,7 +3368,9 @@ BAG-Fundstelle
 19-071
 19-071
 14-110
+25-014
 14-110
+25-014
 15-88
 12-103
 
@@ -3726,24 +3486,12 @@ geändert
 
 13-100
 
-28.10.2015
-
-01.01.2016
-
-geändert
-
-15-88
-
-23.11.2022
-
-01.01.2023
-
-geändert
-
-22-107
-
-43
+37
 Element
+Art. A1-1 Abs. 1,
+9., a)
+Art. A1-1 Abs. 1,
+9., a)
 Art. A1-1 Abs. 1,
 10., a)
 Art. A1-1 Abs. 1,
@@ -3786,22 +3534,34 @@ Art. A1-1 Abs. 1,
 19., a)
 Art. A1-1 Abs. 1,
 21., a)
-Art. A1-1 Abs. 1,
-21., a)
-Art. A1-1 Abs. 1,
-21., a)
 
 152.01
 Beschluss
-17.02.2003
+28.10.2015
 
 Inkrafttreten
-01.05.2003
+01.01.2016
 
 Änderung
 geändert
 
 BAG-Fundstelle
+15-88
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+22-107
+
+17.02.2003
+
+01.05.2003
+
+geändert
+
 03-32
 
 30.01.2001
@@ -3964,24 +3724,12 @@ geändert
 
 03-116
 
-25.11.2004
-
-01.01.2005
-
-geändert
-
-04-101
-
-19.10.2010
-
-01.01.2011
-
-geändert
-
-10-111
-
 152.01
 Element
+Art. A1-1 Abs. 1,
+21., a)
+Art. A1-1 Abs. 1,
+21., a)
 Art. A1-1 Abs. 1,
 22., a)
 Art. A1-1 Abs. 1,
@@ -4025,22 +3773,34 @@ Titel A2
 Art. A2-1
 Art. A2-1 Abs. 1,
 1., a)
-Art. A2-1 Abs. 1,
-1., a)
-Art. A2-1 Abs. 1,
-1., a)
 
-44
+38
 Beschluss
-30.01.2001
+25.11.2004
 
 Inkrafttreten
-01.10.2001
+01.01.2005
 
 Änderung
 geändert
 
 BAG-Fundstelle
+04-101
+
+19.10.2010
+
+01.01.2011
+
+geändert
+
+10-111
+
+30.01.2001
+
+01.10.2001
+
+geändert
+
 01-54
 
 26.11.2003
@@ -4207,24 +3967,14 @@ geändert
 14-110
 13-97
 
-28.10.2015
-
-01.01.2016
-
-geändert
-
-15-88
-
-23.11.2022
-
-01.01.2023
-
-geändert
-
-22-107
-
-45
+39
 Element
+Art. A2-1 Abs. 1,
+1., a)
+Art. A2-1 Abs. 1,
+1., a)
+Art. A2-1 Abs. 1,
+1., a)
 Art. A2-1 Abs. 1,
 2., a)
 Art. A2-1 Abs. 1,
@@ -4265,24 +4015,42 @@ Art. A2-1 Abs. 1,
 3., b)
 Art. A2-1 Abs. 1,
 3., b)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-3., b)
 
 152.01
 Beschluss
-11.08.2009
+28.10.2015
 
 Inkrafttreten
-01.01.2010
+01.01.2016
 
 Änderung
 geändert
 
 BAG-Fundstelle
+15-88
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+22-107
+
+03.09.2024
+
+01.01.2026
+
+geändert
+
+25-014
+
+11.08.2009
+
+01.01.2010
+
+geändert
+
 09-79
 
 11.08.2009
@@ -4437,32 +4205,14 @@ geändert
 
 10-42
 
-10.08.2010
-
-01.01.2011
-
-geändert
-
-10-110
-
-28.10.2015
-
-01.01.2016
-
-geändert
-
-15-88
-
-14.10.2020
-
-01.01.2021
-
-geändert
-
-20-103
-
 152.01
 Element
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
 Art. A2-1 Abs. 1,
 3., b)
 Art. A2-1 Abs. 1,
@@ -4503,24 +4253,42 @@ Art. A2-1 Abs. 1,
 5., a)
 Art. A2-1 Abs. 1,
 5., a)
-Art. A2-1 Abs. 1,
-5., b)
-Art. A2-1 Abs. 1,
-5., c)
-Art. A2-1 Abs. 1,
-5., d)
 
-46
+40
 Beschluss
-23.11.2022
+10.08.2010
 
 Inkrafttreten
-01.01.2023
+01.01.2011
 
 Änderung
 geändert
 
 BAG-Fundstelle
+10-110
+
+28.10.2015
+
+01.01.2016
+
+geändert
+
+15-88
+
+14.10.2020
+
+01.01.2021
+
+geändert
+
+20-103
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
 22-107
 
 05.08.2008
@@ -4675,44 +4443,50 @@ geändert
 
 23-070
 
-05.08.2008
-
-01.01.2009
-
-geändert
-
-08-105
-
-05.08.2008
-
-01.01.2009
-
-geändert
-
-08-105
-
-05.08.2008
-
-01.01.2009
-
-geändert
-
-08-105
-
-47
+41
 Element
+Art. A2-1 Abs. 1,
+5., b)
+Art. A2-1 Abs. 1,
+5., c)
+Art. A2-1 Abs. 1,
+5., d)
 Art. A2-1 Abs. 1,
 5., d)
 
 152.01
 Beschluss
-06.11.2013
+05.08.2008
 
 Inkrafttreten
-01.01.2014
+01.01.2009
 
 Änderung
 geändert
 
 BAG-Fundstelle
+08-105
+
+05.08.2008
+
+01.01.2009
+
+geändert
+
+08-105
+
+05.08.2008
+
+01.01.2009
+
+geändert
+
+08-105
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
 13-97
