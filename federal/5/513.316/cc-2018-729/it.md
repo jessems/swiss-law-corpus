@@ -4,8 +4,8 @@ sr: "513.316"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/729"
 title: "Ordinanza del 21 novembre 2018 concernente la posta da campo"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/729/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2018-729-20190101-it-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/729/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2018-729-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>concernente la posta da campo
 
-del 21 novembre 2018 (Stato 1° gennaio 2019)
+del 21 novembre 2018 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -55,7 +55,13 @@ La posta da campo comprende:
 
 <sup>2</sup> Durante l’impiego la posta da campo può essere diretta secondo le direttive del capo della BLEs.
 
-<sup>3</sup> L’obbligo di prestare servizio militare dei collaboratori della posta da campo può essere prorogato su richiesta.
+<sup>3</sup> ...[^5]
+
+###### Art. 5a[^6] Membri della posta da campo
+
+<sup>1</sup> L’obbligo di prestare servizio militare dei collaboratori della posta da campo può essere prorogato su richiesta congiunta della persona interessata e della Direzione della posta da campo.
+
+<sup>2</sup> Ai collaboratori della posta da campo che in base alla loro funzione civile sono attribuiti a una determinata funzione militare può essere conferito per la durata dell’attribuzione il grado necessario per la funzione.
 
 ###### Art. 6 Direzione della posta da campo
 
@@ -93,7 +99,7 @@ Il DDPS disciplina l’esecuzione della presente ordinanza.
 
 ###### Art. 11 Abrogazione di un altro atto normativo
 
-L’ordinanza del 24 novembre 1999[^5] concernente il Servizio della posta da campo è abrogata.
+L’ordinanza del 24 novembre 1999[^7] concernente il Servizio della posta da campo è abrogata.
 
 ###### Art. 12 Entrata in vigore
 
@@ -103,4 +109,6 @@ La presente ordinanza entra in vigore il 1° gennaio 2019.
 [^2]: RS 513.1
 [^3]: RS 611.01
 [^4]: RS 783.0
-[^5]: [RU 1999 3538]
+[^5]: Abrogato dalla cifra III dell’O del 29 ott. 2025, con effetto dal 1° gen. 2026 (RU 2025 696).
+[^6]: Introdotto dalla cifra III dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 696).
+[^7]: [RU 1999 3538]

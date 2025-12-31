@@ -4,8 +4,8 @@ sr: "513.316"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/729"
 title: "Ordonnance du 21 novembre 2018 concernant la poste de campagne"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/729/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-729-20190101-fr-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/729/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-729-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>concernant la poste de campagne
 
-du 21 novembre 2018 (État le 1<sup>er</sup> janvier 2019)
+du 21 novembre 2018 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -55,7 +55,13 @@ La poste de campagne comprend:
 
 <sup>2</sup> Durant un engagement, le chef de la BLA peut établir des directives à l’intention de la direction de la poste de campagne.
 
-<sup>3</sup> La durée des obligations militaires du personnel de la poste de campagne peut être prolongée.
+<sup>3</sup> …[^5]
+
+###### Art. 5a[^6] Membres de la poste de campagne
+
+<sup>1</sup> La durée des obligations militaires des collaborateurs de la poste de campagne peut être prolongée à la demande conjointe de la personne concernée et de la direction de la poste de campagne.
+
+<sup>2</sup> Le grade requis en vue de l’exercice d’une fonction militaire déterminée peut être conféré, pour la durée de l’attribution, aux collaborateurs de la poste de campagne attribués à ladite fonction en raison de leurs activités civiles.
 
 ###### Art. 6 Direction de la poste de campagne
 
@@ -93,7 +99,7 @@ Le DDPS règle l’exécution de la présente ordonnance.
 
 ###### Art. 11 Abrogation du droit en vigueur
 
-L’ordonnance du 24 novembre 1999 concernant le service de la poste de campagne[^5] est abrogée.
+L’ordonnance du 24 novembre 1999 concernant le service de la poste de campagne[^7] est abrogée.
 
 ###### Art. 12 Entrée en vigueur
 
@@ -103,4 +109,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019.
 [^2]: RS 513.1
 [^3]: RS 611.01
 [^4]: RS 783.0
-[^5]: [RO 1999 3538 ]
+[^5]: Abrogé par le ch. III de l’O du 29 oct. 2025, avec effet au 1er janv. 2026 (RO 2025 696).
+[^6]: Introduit par le ch. III de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 696).
+[^7]: [RO 1999 3538 ]
