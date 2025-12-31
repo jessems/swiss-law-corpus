@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20251201-de-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EFD <br>über Zollerleichterungen für Waren <br>je nach Verwendu
 
 (Zollerleichterungsverordnung, ZEV)
 
-vom 4. April 2007 (Stand am 1. Dezember 2025)
+vom 4. April 2007 (Stand am 1. Januar 2026)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -374,15 +374,15 @@ Anhang 1
 | 1003. 90 49 | Gerste | zur Herstellung von Malzextrakten für Nahrungsmittel | 1.85 |
 | 1004. 10 00 | *Avena Strigosa* Schreb. | zur Gründüngung | —.10 |
 | 1005. 90 29 | Maiskörner | zur Herstellung von Pop-Corn zur menschlichen Ernährung | —.50 |
-| 1007. 90 29 | Körnersorghum | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 5.00 |
+| 1007. 90 29 | Körnersorghum | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 3.00 |
 | 1008. 10 29 | Buchweizen | zur Herstellung von Nahrungsmitteln ohne Futtermittelanfall | —.60 |
 | 1008. 10 29 | Buchweizen | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
 | 1008. 29 29 | Hirse | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
 | 1008. 30 20 | Kanariensaat | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
-| 1008. 40 29 | Fonio *(Digitaria spp.)* | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 7.50 |
-| 1008. 50 29 | Quinoa *(Chenopodium quinoa)* | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 7.50 |
-| 1008. 60 39 | Triticale | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 7.50 |
-| 1008. 90 27 | Anderes Getreide | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 7.50 |
+| 1008. 40 29 | Fonio (*Digitaria* spp.) | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 5.00 |
+| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 5.00 |
+| 1008. 60 39 | Triticale | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 5.00 |
+| 1008. 90 27 | Anderes Getreide | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 5.00 |
 | 1101. 00 43 | Dinkelmehl | zur industriellen Herstellung von Stärke, Kleber und Glukose | —.75 |
 | 1101. 00 48 | Weizenmehl | zur industriellen Herstellung von Stärke, Kleber und Glukose | —.75 |
 | 1102. 20 10 | Mehl von Mais | zur menschlichen Ernährung ohne Futtermittelanfall | 20.— |
@@ -403,16 +403,16 @@ Anhang 1
 | 1104. 19 29 | Körner von Gerste, gequetscht oder in Flocken | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 19 99 | Körner von anderem Getreide, gequetscht oder in Flocken | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 22 20 | Anders bearbeitete Körner von Hafer | zur Herstellung von Nahrungsmitteln ohne Futtermittelanfall | 10.— |
-| 1104. 22 20 | Anders bearbeitete Körner von Hafer | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 15.60 |
+| 1104. 22 20 | Anders bearbeitete Körner von Hafer | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 13.20 |
 | 1104. 22 20 | Mahlhafer, geschält, noch circa 10 % ungeschälte Körner enthaltend | zur Herstellung von fertigen Haferprodukten für die menschliche Ernährung | —.60 |
 | 1104. 23 90 | Anders bearbeitete Körner von Mais | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 23 90 | Maisgrütze, d.h. grob gebrochene <br>(geschrotete) Maiskörner, entkeimt und geschält | zur Herstellung von Cornflakes | —.20 |
 | 1104. 23 90 | Maiskörner geschrotet | zu technischen Zwecken | 1.— |
 | 1104. 29 13 | Anders bearbeitete Körner von Dinkel, geschält oder gerollt | zu technischen Zwecken | 40.— |
 | 1104. 29 18 | Anders bearbeitete Körner von Weizen, Roggen, Mengkorn oder Triticale, geschält oder gerollt | zu technischen Zwecken | 40.— |
-| 1104. 29 22 | Anders bearbeitete Körner von Hirse | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | —.50 |
+| 1104. 29 22 | Anders bearbeitete Körner von Hirse | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 0.00 |
 | 1104. 29 22 | Anders bearbeitete Körner von Hirse | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
-| 1104. 29 32 | Anders bearbeitete Körner von Gerste | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 13.20 |
+| 1104. 29 32 | Anders bearbeitete Körner von Gerste | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 10.20 |
 | 1104. 29 32 | Anders bearbeitete Körner von Gerste | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 29 99 | Anders bearbeitete Körner von anderem Getreide | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 30 89 | Weizenkeime | zur Teilentfettung für die menschliche Ernährung | 28.80 |
