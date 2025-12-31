@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.12"
 title: "Dienstordnung der Bau- und Umweltschutzdirektion"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/252472/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/259774/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3136"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Bau- und Umweltschutzdirektion
-Vom 23. Oktober 2018 (Stand 1. Januar 2024)
+Vom 23. Oktober 2018 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf das Gesetz über die Organisation des Regierungsrats und der
 Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL) vom 28. September 20171),
@@ -185,9 +185,9 @@ Leitung und Organisation
 1
 Der Generalsekretärin oder dem Generalsekretär obliegt: *
 a. * die Gesamtverantwortung für die Führung des Generalsekretariats;
-b. * die Leitung der funktionalen Einheit Strategie.
+b. * die Leitung der funktionalen Einheiten Strategie und Prozesse.
 1bis
-Der stellvertretenden Generalsekretärin oder dem stellvertretenden Generalsekretär obliegt die Leitung der funktionalen Einheit Prozesse. *
+…*
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -317,20 +317,16 @@ Stellenausschreibungen sowie die Anstellungen von Mitarbeiterinnen und
 Mitarbeitern, die Funktionsänderungen, die Personalentscheide, die Personalentwicklung, die Berufsbildung und die Personalplanung über die
 Abteilung Personal der Direktion zu koordinieren und abzuwickeln sind.
 Bei Arbeitsverträgen, die nicht von der Direktionsvorsteherin oder vom Direktionsvorsteher mitunterzeichnet werden, erfolgt die Zweitunterschrift
-durch die Abteilung Personal; die Dienststellen unterbreiten über ihre Bereichsleitung Anträge auf Leistungsprämien und Stufenanstiege der stellvertretenden Generalsekretärin oder dem stellvertretenden Generalsekretär zum Entscheid;
+durch die Abteilung Personal; die Dienststellen unterbreiten über ihre Bereichsleitung Anträge auf Leistungsprämien und Stufenanstiege der Generalsekretärin oder dem Generalsekretär zum Entscheid;
 e.
 der Einkauf, die Lagerung und Wartung sowie die Installation von EDVMaterial sowohl im Hardware- wie im Softwarebereich der vorgängigen
 Zustimmung der Informatikabteilung bedarf, die auch rechtzeitig in alle
 Projekte mit EDV-relevanten Aspekten miteinzubeziehen ist und bei Bedarf die Evaluation von Informatikmitteln koordiniert. Ausnahmen werden
 von der Direktion gewährt;
-*
-f.
-die zentrale Beschaffung der notwendigen Infrastruktur und die Festlegung der Schnittstellen und Verantwortlichkeiten in der Zusammenarbeit
+f. * die zentrale Beschaffung der notwendigen Infrastruktur und die Festlegung der Schnittstellen und Verantwortlichkeiten in der Zusammenarbeit
 und Umsetzung von Beschaffungsverfahren mit den ausschreibenden
 Stellen und den Beauftragten durch die Zentrale Beschaffungsstelle erfolgt;
-*
-g.
-Projekte der Digitalen Transformation ausschliesslich mit vorgängiger Zustimmung der Abteilung Digitale Transformation geplant und umgesetzt
+g. * Projekte der Digitalen Transformation ausschliesslich mit vorgängiger Zustimmung der Abteilung Digitale Transformation geplant und umgesetzt
 werden dürfen.
 2
 
@@ -522,29 +518,23 @@ d.
 Ressort Altlasten und Nachhaltige Entwicklung;
 e.
 Ressort Ressourcenwirtschaft und Anlagen;
-f.
-Ressort Störfallvorsorge und Chemikalien.
+f. * Ressort Störfallvorsorge und Chemikalien;
+g. * Ressort Luft und Klima.
 § 18
 Aufgaben
 1
-Dem Amt für Umweltschutz und Energie obliegen die kantonalen Aufgaben,
-die der Direktion auf den Fachgebieten Gewässerschutz, Bodenschutz, Ressourcenwirtschaft, Chemikalien, Altlasten, Energie, Klimaschutz, Wasserversorgung und Nachhaltige Entwicklung zugewiesen sind.
-2
-Das Amt für Umweltschutz und Energie vollzieht die Gesetzgebung über den
-Schutz vor Störfällen, den Umgang mit Organismen in geschlossenen Systemen und in der Umwelt sowie über die Beförderung gefährlicher Güter auf
-Strasse, Schiene und Gewässer.
-3
-Das Amt für Umweltschutz und Energie erfüllt namentlich folgende Aufgaben:
-a.
-Vollzug der eidgenössischen und kantonalen Gesetzgebung;
-b.
-Konzepterarbeitungen, Planungen und Projekte;
-c.
-Umweltdatenerfassung (Monitoring), Statistiken, Trends, Auswertungen;
-d.
-Koordination, Information und Beratung bei Projekten und Fachfragen;
-e.
-Leitung der Sitzungen der Kommission zur Beurteilung von Risikoermittlungen.
+Dem Amt für Umweltschutz und Energie erfüllt die Aufgaben, die der Direktion auf den nachfolgenden Fachgebieten zugewiesen sind: *
+a. * Altlasten;
+b. * Bodenschutz;
+c. * Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässer;
+d. * Betrieblicher Umweltschutz;
+e. * Energie;
+f. * Gewässerschutz;
+g. * Luftreinhaltung und Klima;
+h. * Nichtionisierende Strahlung;
+i. * Neobiota;
+j. * Nachhaltige Entwicklung;
+k. * Ressourcenwirtschaft;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.067
@@ -553,6 +543,23 @@ GS 2018.067
 
 144.12
 
+l. * Schutz vor chemischen und biologischen Gefahren;
+m. * Störfallvorsorge;
+n. * Umgang mit Organismen in geschlossenen Systemen und in der Umwelt;
+o. * Wasserversorgung.
+2
+…*
+3
+Die Erfüllung der Aufgaben zu den in Abs. 1 aufgeführten Fachbereichen umfasst namentlich folgende Tätigkeiten: *
+a.
+Vollzug der eidgenössischen und kantonalen Gesetzgebung;
+b.
+Konzepterarbeitungen, Planungen und Projekte;
+*
+c.
+Umweltüberwachung, Statistiken, Trends, Auswertungen;
+d. * Koordination, Information und Beratung;
+e. * Leitung der Kommission zur Beurteilung von Risikoermittlungen.
 2.5 Bauinspektorat
 § 19
 Leitung und Organisation
@@ -587,7 +594,16 @@ und Zweckänderungen über und unter der Erde unter Berücksichtigung
 der einschlägigen Rechtsgrundlagen von Bund, Kanton und Gemeinden;
 b.
 Behandlung von Einsprachen im Rahmen des Baubewilligungsverfahrens;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.067
+
+13
+
+144.12
+
 c.
+
 im Falle erforderlicher Umweltverträglichkeitsprüfungen: Koordination des
 entsprechenden Prüfungsablaufes mit dem Baubewilligungsverfahren;
 d.
@@ -600,16 +616,7 @@ f.
 Antragstellung an die Untersuchungsbehörden bei Übertretung von Vorschriften im Kompetenzbereich des Amts;
 g.
 Kontrolle über die Einhaltung von Sicherheitsvorschriften und Unfallverhütungsmassnahmen im Bauwesen;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.067
-
-13
-
-144.12
-
 h.
-
 Fachprüfung im eigenen Kompetenzbereich im Falle von Stockwerkeigentumsbegründungen, Behandlung bau- und zonenrechtlicher Probleme
 und Grundstückmutationen im Rahmen der entsprechenden Prüfungsverfahren;
 i.
@@ -636,15 +643,6 @@ die Frage der Zonenkonformität beziehende Einsprachen.
 4
 Wird die Zonenkonformität eines Vorhabens ausserhalb Baugebiet nicht bejaht, entscheidet die Bau- und Umweltschutzdirektion unter gleichzeitiger Beurteilung der Einsprachen, ob eine Ausnahmebewilligung im Sinne von Art. 24 ff.
 RPG11) erteilt werden kann.
-5
-Das Bauinspektorat ist für die Instruktion der Bau- und Umweltschutzdirektion
-betreffend Entfernung oder Änderung vorschriftswidriger Gebäude, Gebäudeteile, Anlagen und Zweckänderungen sowie betreffend Schliessung von Betrieben bei Bauten und Anlagen ausserhalb Baugebiet zuständig.
-2.6 Hochbauamt
-§ 21
-Leitung und Organisation
-1
-Die Dienststellenleiterin oder der Dienststellenleiter führt das Hochbauamt als
-Kantonsarchitektin oder Kantonsarchitekt. Sie oder er bildet zusammen mit seiner Stellvertreterin oder seinem Stellvertreter die Amtsleitung.
 
 10) SR 700
 11) SR 700
@@ -657,6 +655,17 @@ GS 2018.067
 
 144.12
 
+Das Bauinspektorat ist für die Instruktion der Bau- und Umweltschutzdirektion
+betreffend Entfernung oder Änderung vorschriftswidriger Gebäude, Gebäudeteile, Anlagen und Zweckänderungen sowie betreffend Schliessung von Betrieben bei Bauten und Anlagen ausserhalb Baugebiet zuständig.
+5
+
+2.6 Hochbauamt
+§ 21
+Leitung und Organisation
+1
+Die Dienststellenleiterin oder der Dienststellenleiter führt das Hochbauamt als
+Kantonsarchitektin oder Kantonsarchitekt. Sie oder er bildet zusammen mit seiner Stellvertreterin oder seinem Stellvertreter die Amtsleitung.
+2
 Die Dienststellenleiterin oder der Dienststellenleiter, die Stellvertreterin oder
 der Stellvertreter sowie die Leiterinnen und Leiter der Geschäftsbereiche bilden
 die Geschäftsleitung des Hochbauamts. Ihr Vorsitzender ist die Dienststellenleiterin oder der Dienststellenleiter.
@@ -699,7 +708,14 @@ Fachbereich Administration;
 Fachbereich Zeichnungsbetrieb;
 3.
 Stabstelle Qualitätssicherung.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.067
+
+144.12
+
+15
 
 § 22
 Aufgaben
@@ -709,15 +725,7 @@ Es ist zuständig für die Planung, Durchführung und Überwachung des baulichen
 Pacht- und Baurechtswesen. Überdies begleitet das Hochbauamt ausgewählte
 Altlastensanierungsprojekte im Sinne einer Bauherrenvertretung, bei denen der
 Kanton Basel-Landschaft hohe Ausfallkosten zu tragen hat.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.067
-
-15
-
-144.12
-
+2
 Das Portfoliomanagement (PFM) ist verantwortlich für die Immobilienportfoliostrategie, die mittel- und langfristige Finanzplanung und -steuerung der Investitions- und Erfolgsrechnung zur Gewährleistung des Werterhalts des kantonalen Immobilienportfolios. Das Portfoliomanagement ist verantwortlich für Strategie und Umsetzung von Kauf und Verkauf von Grundstücken, für die Projektentwicklung und für das Bedarfsmanagement.
 3
 Das Projekt- und Baumanagement (PBM) ist verantwortlich für die Umsetzung von nachhaltigen Bauprojekten, die koordinierte Projektabwicklung und
@@ -728,28 +736,10 @@ Kantons und ist für die Planung, Durchführung und Überwachung der baulichen, 
 5
 Der Support (SUP) erbringt Dienstleistungen zur optimalen Erledigung der
 Kernaufgaben des Hochbauamts, erbringt administrative Dienstleistungen, bearbeitet und erstellt Planmaterial und bewirtschaftet solches und schafft Rahmenbedingungen für ein geeignetes, angemessenes und wirksames Qualitätsmanagementsystem.
-2
+2.7 … *
+§ 23 *
 
-2.7 Lufthygieneamt beider Basel
-§ 23
-Leitung und Organisation
-1
-Das Lufthygieneamt beider Basel ist administrativ der Bau- und Umweltschutzdirektion unterstellt, fachlich gemeinsam der Bau- und Umweltschutzdirektion des Kantons Basel-Landschaft und dem Departement für Wirtschaft,
-Soziales und Umwelt des Kantons Basel-Stadt.
-2
-Die Gründung und der Betrieb des Lufthygieneamts beider Basel basieren auf
-der Vereinbarung über das Lufthygieneamt beider Basel vom 21. Mai 198512),
-welche auch vorsieht, dass die Aufgaben und die Organisation in einer
-gemeinsam zu erlassenden Dienstordnung festgelegt werden. Es wird auf diese Dienstordnung verwiesen.13)
-2.8 Tiefbauamt
-§ 24
-Leitung und Organisation
-1
-Die Dienststellenleiterin oder der Dienststellenleiter als Kantonsingenieurin
-oder Kantonsingenieur ist Vorsitzende oder Vorsitzender der Geschäftsleitung
-des Tiefbauamts. Die Stellvertreterin oder der Stellvertreter sowie die Leiterinnen und Leiter der Geschäftsbereiche sind die Mitglieder der Geschäftsleitung.
-12) SGS 144.6
-13) SGS 144.61
+…
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -759,6 +749,14 @@ GS 2018.067
 
 144.12
 
+2.8 Tiefbauamt
+§ 24
+Leitung und Organisation
+1
+Die Dienststellenleiterin oder der Dienststellenleiter als Kantonsingenieurin
+oder Kantonsingenieur ist Vorsitzende oder Vorsitzender der Geschäftsleitung
+des Tiefbauamts. Die Stellvertreterin oder der Stellvertreter sowie die Leiterinnen und Leiter der Geschäftsbereiche sind die Mitglieder der Geschäftsleitung.
+2
 Der Geschäftsleitung steht die Assistentin oder der Assistent der Kantonsingenieurin oder des Kantonsingenieurs zur administrativen Unterstützung zur
 Seite.
 3
@@ -771,8 +769,6 @@ c.
 Wasserbau;
 d.
 Fahrzeugwesen.
-2
-
 § 25
 Aufgaben
 1
@@ -791,23 +787,17 @@ Durchführen von hydrologischen Erhebungen, Ausarbeiten von Grundlagen für den 
 d.
 Planen, Realisieren, Unterhalten und Erhalten der Kantonsstrassen (inkl.
 kantonale Hochleistungsstrassen);
-e. * Planen und Realisieren der kantonalen Radrouten als Velowegnetze für
+*
+e.
+Planen und Realisieren der kantonalen Radrouten als Velowegnetze für
 den Alltag gemäss dem Bundesgesetz über Velowege (Veloweggesetz)
-vom 18. März 202214);
+vom 18. März 202212);
 f.
 Planen, Realisieren und Erhalten (Erneuern und Verändern) der Verkehrsinfrastruktur für den öffentlichen Verkehr auf Strasse und Schiene
 (Vorortsbahnen);
 g.
 Planen, Realisieren und Unterhalten der öffentlichen Gewässer;
-h.
-fachspezifische Berichte zu Baugesuchen, Nutzungsplanungen und
-Grundstücksmutationen in Bezug auf die bestehenden und geplanten
-Verkehrsinfrastrukturen und Gewässer;
-i.
-Erteilen von Bewilligungen im Zusammenhang mit der Sondernutzung
-von Kantonsstrassen und Gewässern;
-
-14) SR 705
+12) SR 705
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -817,13 +807,20 @@ GS 2018.067
 
 144.12
 
-j.
+h.
 
+fachspezifische Berichte zu Baugesuchen, Nutzungsplanungen und
+Grundstücksmutationen in Bezug auf die bestehenden und geplanten
+Verkehrsinfrastrukturen und Gewässer;
+Erteilen von Bewilligungen im Zusammenhang mit der Sondernutzung
+von Kantonsstrassen und Gewässern;
 Fachberatung und Einsätze als technischer Betrieb im Ereignisfall für die
 Anlagen der Kantonsstrassen (inkl. kantonale Hochleistungsstrassen)
 und Gewässer im Rahmen des kantonalen Bevölkerungsschutzes;
 Evaluieren, Beschaffen und Bewirtschaften der Fahrzeugflotte der kantonalen Verwaltung.
 
+i.
+j.
 k.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1292,6 +1289,286 @@ geändert
 
 GS 2023.084
 
+27.01.2026
+
+01.01.2026
+
+§ 10 Abs. 1, Bst. b.
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 10 Abs. 1bis
+
+aufgehoben
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 12 Abs. 3, Bst. d.
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 17 Abs. 3, Bst. f.
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 17 Abs. 3, Bst. g.
+
+eingefügt
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 1
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 1, Bst. a.
+
+eingefügt
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 1, Bst. b.
+
+eingefügt
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 1, Bst. c.
+
+eingefügt
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 1, Bst. d.
+
+eingefügt
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 1, Bst. e.
+
+eingefügt
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 1, Bst. f.
+
+eingefügt
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 1, Bst. g.
+
+eingefügt
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 1, Bst. h.
+
+eingefügt
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 1, Bst. i.
+
+eingefügt
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 1, Bst. j.
+
+eingefügt
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 1, Bst. k.
+
+eingefügt
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 1, Bst. l.
+
+eingefügt
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 1, Bst. m.
+
+eingefügt
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 1, Bst. n.
+
+eingefügt
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 1, Bst. o.
+
+eingefügt
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 2
+
+aufgehoben
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 3
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 3, Bst. c.
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 3, Bst. d.
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 18 Abs. 3, Bst. e.
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+Titel 2.7
+
+aufgehoben
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 23
+
+aufgehoben
+
+2026.009
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.067
@@ -1361,6 +1638,16 @@ eingefügt
 
 GS 2021.005
 
+§ 10 Abs. 1, Bst. b.
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
 § 10 Abs. 1bis
 
 19.01.2021
@@ -1370,6 +1657,16 @@ GS 2021.005
 eingefügt
 
 GS 2021.005
+
+§ 10 Abs. 1bis
+
+27.01.2026
+
+01.01.2026
+
+aufgehoben
+
+2026.009
 
 § 10 Abs. 2, Bst. a.
 
@@ -1641,6 +1938,16 @@ geändert
 
 GS 2021.005
 
+§ 12 Abs. 3, Bst. d.
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
 § 12 Abs. 3, Bst. f.
 
 27.06.2023
@@ -1660,6 +1967,23 @@ GS 2023.049
 eingefügt
 
 GS 2023.049
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.067
+
+144.12
+
+21
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 15 Abs. 2, Bst. f.
 
@@ -1691,23 +2015,6 @@ geändert
 
 GS 2023.084
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.067
-
-144.12
-
-21
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 16 Abs. 1
 
 18.02.2020
@@ -1737,6 +2044,256 @@ GS 2020.017
 eingefügt
 
 GS 2020.017
+
+§ 17 Abs. 3, Bst. f.
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 17 Abs. 3, Bst. g.
+
+27.01.2026
+
+01.01.2026
+
+eingefügt
+
+2026.009
+
+§ 18 Abs. 1
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 18 Abs. 1, Bst. a.
+
+27.01.2026
+
+01.01.2026
+
+eingefügt
+
+2026.009
+
+§ 18 Abs. 1, Bst. b.
+
+27.01.2026
+
+01.01.2026
+
+eingefügt
+
+2026.009
+
+§ 18 Abs. 1, Bst. c.
+
+27.01.2026
+
+01.01.2026
+
+eingefügt
+
+2026.009
+
+§ 18 Abs. 1, Bst. d.
+
+27.01.2026
+
+01.01.2026
+
+eingefügt
+
+2026.009
+
+§ 18 Abs. 1, Bst. e.
+
+27.01.2026
+
+01.01.2026
+
+eingefügt
+
+2026.009
+
+§ 18 Abs. 1, Bst. f.
+
+27.01.2026
+
+01.01.2026
+
+eingefügt
+
+2026.009
+
+§ 18 Abs. 1, Bst. g.
+
+27.01.2026
+
+01.01.2026
+
+eingefügt
+
+2026.009
+
+§ 18 Abs. 1, Bst. h.
+
+27.01.2026
+
+01.01.2026
+
+eingefügt
+
+2026.009
+
+§ 18 Abs. 1, Bst. i.
+
+27.01.2026
+
+01.01.2026
+
+eingefügt
+
+2026.009
+
+§ 18 Abs. 1, Bst. j.
+
+27.01.2026
+
+01.01.2026
+
+eingefügt
+
+2026.009
+
+§ 18 Abs. 1, Bst. k.
+
+27.01.2026
+
+01.01.2026
+
+eingefügt
+
+2026.009
+
+§ 18 Abs. 1, Bst. l.
+
+27.01.2026
+
+01.01.2026
+
+eingefügt
+
+2026.009
+
+§ 18 Abs. 1, Bst. m.
+
+27.01.2026
+
+01.01.2026
+
+eingefügt
+
+2026.009
+
+§ 18 Abs. 1, Bst. n.
+
+27.01.2026
+
+01.01.2026
+
+eingefügt
+
+2026.009
+
+§ 18 Abs. 1, Bst. o.
+
+27.01.2026
+
+01.01.2026
+
+eingefügt
+
+2026.009
+
+§ 18 Abs. 2
+
+27.01.2026
+
+01.01.2026
+
+aufgehoben
+
+2026.009
+
+§ 18 Abs. 3
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 18 Abs. 3, Bst. c.
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 18 Abs. 3, Bst. d.
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 18 Abs. 3, Bst. e.
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+Titel 2.7
+
+27.01.2026
+
+01.01.2026
+
+aufgehoben
+
+2026.009
+
+§ 23
+
+27.01.2026
+
+01.01.2026
+
+aufgehoben
+
+2026.009
 
 § 25 Abs. 2, Bst. e.
 
