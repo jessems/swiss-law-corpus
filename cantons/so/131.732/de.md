@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SO"
 number: "131.732"
-title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2025"
+title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2026"
 lang: "de"
-version: "2025-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/5500/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/5596/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16485"
 format: "lexwork"
 ---
 
 131.732
 
-Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2025\*
+Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2026\*
 
-Vom 01.09.2015 (Stand 01.01.2025)
+Vom 01.09.2015 (Stand 01.01.2026)
 
 Der Kantonsrat von Solothurn
 
@@ -59,9 +59,9 @@ beschliesst:
 
 <sup>1</sup> Die Prozentanteile der einzelnen Städte betragen:
 
-- a)\* für Solothurn: 49.01 Prozent;
-- b)\* für Grenchen: 8.97 Prozent;
-- c)\* für Olten: 42.02 Prozent.
+- a)\* für Solothurn: 52.25 Prozent;
+- b)\* für Grenchen: 9.89 Prozent;
+- c)\* für Olten: 37.86 Prozent.
 
 ###### § 5<sup>bis</sup>\* Arbeitsmarktlicher Lastenausgleich
 
@@ -176,6 +176,10 @@ GS 2015, 44
 | 03.09.2024 | 01.01.2025 | § 5 Abs. 1, a) | geändert | GS 2024, 25 |
 | 03.09.2024 | 01.01.2025 | § 5 Abs. 1, b) | geändert | GS 2024, 25 |
 | 03.09.2024 | 01.01.2025 | § 5 Abs. 1, c) | geändert | GS 2024, 25 |
+| 10.09.2025 | 01.01.2026 | Erlasstitel | geändert | GS 2025, 39 |
+| 10.09.2025 | 01.01.2026 | § 5 Abs. 1, a) | geändert | GS 2025, 39 |
+| 10.09.2025 | 01.01.2026 | § 5 Abs. 1, b) | geändert | GS 2025, 39 |
+| 10.09.2025 | 01.01.2026 | § 5 Abs. 1, c) | geändert | GS 2025, 39 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -191,6 +195,7 @@ GS 2015, 44
 | Erlasstitel | 07.09.2022 | 01.01.2023 | geändert | GS 2022, 37 |
 | Erlasstitel | 13.09.2023 | 01.01.2024 | geändert | GS 2023, 40 |
 | Erlasstitel | 03.09.2024 | 01.01.2025 | geändert | GS 2024, 25 |
+| Erlasstitel | 10.09.2025 | 01.01.2026 | geändert | GS 2025, 39 |
 | § 1 Abs. 1 | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
 | § 1 Abs. 1 | 03.09.2024 | 01.01.2025 | geändert | GS 2024, 25 |
 | § 2 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
@@ -208,6 +213,7 @@ GS 2015, 44
 | § 5 Abs. 1, a) | 07.09.2022 | 01.01.2023 | geändert | GS 2022, 37 |
 | § 5 Abs. 1, a) | 13.09.2023 | 01.01.2024 | geändert | GS 2023, 40 |
 | § 5 Abs. 1, a) | 03.09.2024 | 01.01.2025 | geändert | GS 2024, 25 |
+| § 5 Abs. 1, a) | 10.09.2025 | 01.01.2026 | geändert | GS 2025, 39 |
 | § 5 Abs. 1, b) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 42 |
 | § 5 Abs. 1, b) | 04.09.2018 | 01.01.2019 | geändert | GS 2018, 19 |
 | § 5 Abs. 1, b) | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
@@ -216,6 +222,7 @@ GS 2015, 44
 | § 5 Abs. 1, b) | 07.09.2022 | 01.01.2023 | geändert | GS 2022, 37 |
 | § 5 Abs. 1, b) | 13.09.2023 | 01.01.2024 | geändert | GS 2023, 40 |
 | § 5 Abs. 1, b) | 03.09.2024 | 01.01.2025 | geändert | GS 2024, 25 |
+| § 5 Abs. 1, b) | 10.09.2025 | 01.01.2026 | geändert | GS 2025, 39 |
 | § 5 Abs. 1, c) | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
 | § 5 Abs. 1, c) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 42 |
 | § 5 Abs. 1, c) | 04.09.2018 | 01.01.2019 | geändert | GS 2018, 19 |
@@ -225,6 +232,7 @@ GS 2015, 44
 | § 5 Abs. 1, c) | 07.09.2022 | 01.01.2023 | geändert | GS 2022, 37 |
 | § 5 Abs. 1, c) | 13.09.2023 | 01.01.2024 | geändert | GS 2023, 40 |
 | § 5 Abs. 1, c) | 03.09.2024 | 01.01.2025 | geändert | GS 2024, 25 |
+| § 5 Abs. 1, c) | 10.09.2025 | 01.01.2026 | geändert | GS 2025, 39 |
 | § 5<sup>bis</sup> | 08.09.2020 | 01.01.2021 | eingefügt | GS 2020, 51 |
 | § 6 Abs. 1, a) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 40 |
 | § 6 Abs. 1, b) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 40 |
