@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2025-04-01"
-source: "https://www.lexfind.ch/tolv/253729/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257005/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.04.2025)
+vom 22.02.1995 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -1183,9 +1183,9 @@ Inkrafttreten
 01.02.2001
 01.01.2002
 01.01.2002
+01.01.2001
 01.08.2001
 01.01.2002
-01.01.2001
 01.01.2002
 01.01.2002
 01.01.2002
@@ -2430,8 +2430,8 @@ Inkrafttreten
 01.02.2015
 01.02.2015
 01.01.2016
-01.03.2016
 01.01.2016
+01.03.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2908,19 +2908,34 @@ Anhang 05A
 Anhang 05B
 
 19.06.2024
+13.11.2024
+
+01.08.2024
+01.01.2026
+
+Anhang 07
+Anhang 04A
+
 12.02.2025
 19.02.2025
 19.02.2025
+12.11.2025
+19.11.2025
+19.11.2025
 
-01.08.2024
 01.04.2025
 01.04.2025
 01.04.2025
+01.01.2026
+01.01.2026
+01.01.2026
 
-Anhang 07
 Anhang 02H
 Anhang 05A
 Anhang 05B
+Anhang 03A
+Anhang 02B
+Anhang 02C
 
 Änderung
 Inhalt geändert
@@ -2945,6 +2960,11 @@ Name und Inhalt
 geändert
 Name und Inhalt
 geändert
+Inhalt geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2971,9 +2991,13 @@ BAG-Fundstelle
 24-019
 24-019
 24-034
+24-052
 25-017
 25-018
 25-018
+25-096
+25-101
+25-101
 
 154.21
 
@@ -3626,8 +3650,8 @@ Anhang 02B
 01.01.2000
 01.08.2000
 01.01.2001
-01.08.2001
 01.01.2001
+01.08.2001
 01.01.2002
 01.09.2002
 01.01.2003
@@ -3645,8 +3669,8 @@ Anhang 02B
 01.01.2013
 01.01.2013
 01.01.2014
-01.03.2016
 01.01.2016
+01.03.2016
 01.01.2016
 
 Änderung
@@ -3751,6 +3775,7 @@ Anhang 02B
 Anhang 02B
 Anhang 02B
 Anhang 02B
+Anhang 02B
 Anhang 02C
 Anhang 02C
 Anhang 02C
@@ -3771,6 +3796,7 @@ Beschluss
 14.11.2018
 20.03.2019
 24.08.2022
+19.11.2025
 20.09.1995
 23.10.1996
 26.11.1997
@@ -3791,6 +3817,7 @@ Inkrafttreten
 01.01.2019
 01.05.2019
 01.10.2022
+01.01.2026
 01.01.1996
 01.01.1997
 01.02.1998
@@ -3806,6 +3833,7 @@ Inkrafttreten
 01.01.2016
 01.01.2020
 
+Anhang 02C
 Anhang 02D
 Anhang 02D
 Anhang 02D
@@ -3826,6 +3854,7 @@ Anhang 02E
 Anhang 02E
 Anhang 02E
 
+19.11.2025
 26.11.1997
 21.10.1998
 22.10.2003
@@ -3846,6 +3875,7 @@ Anhang 02E
 26.10.2016
 20.03.2019
 
+01.01.2026
 01.02.1998
 01.01.1999
 01.01.2004
@@ -3870,22 +3900,16 @@ Anhang 02E
 Anhang 02E
 Anhang 02F
 Anhang 02F
-Anhang 02F
-Anhang 02F
 
 23.10.2019
 24.08.2022
 26.11.1997
 21.10.1998
-25.10.2000
-24.10.2001
 
 01.01.2020
 01.10.2022
 01.02.1998
 01.01.1999
-01.01.2001
-01.01.2002
 
 Änderung
 Inhalt geändert
@@ -3905,8 +3929,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt
 geändert
+Inhalt geändert
 eingefügt
 Inhalt geändert
 aufgehoben
@@ -3931,14 +3957,13 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
 15-91
 18-079
 19-017
 22-074
+25-101
 95-63
 96-97
 98-2
@@ -3953,6 +3978,7 @@ BAG-Fundstelle
 15-81
 15-82
 19-062
+25-101
 98-2
 98-75
 03-96
@@ -3976,8 +4002,6 @@ BAG-Fundstelle
 22-074
 98-2
 98-75
-00-114
-01-75
 
 33
 
@@ -3987,11 +4011,15 @@ Element
 Anhang 02F
 Anhang 02F
 Anhang 02F
+Anhang 02F
+Anhang 02F
 Anhang 02G
 Anhang 02H
 Anhang 02H
 
 Beschluss
+25.10.2000
+24.10.2001
 26.02.2003
 22.10.2003
 09.11.2011
@@ -4000,6 +4028,8 @@ Beschluss
 24.08.2022
 
 Inkrafttreten
+01.01.2001
+01.01.2002
 01.05.2003
 01.01.2004
 01.01.2012
@@ -4088,9 +4118,7 @@ Anhang 03A
 Anhang 03A
 Anhang 03A
 Anhang 03A
-Anhang 04A
-Anhang 04A
-Anhang 04A
+Anhang 03A
 Anhang 04A
 Anhang 04A
 Anhang 04A
@@ -4102,13 +4130,11 @@ Anhang 04A
 23.11.2022
 15.11.2023
 22.11.2023
+12.11.2025
 25.10.1995
 20.10.1999
 25.10.2000
 18.09.2002
-25.06.2003
-17.09.2008
-24.06.2009
 
 01.08.2021
 01.08.2021
@@ -4116,15 +4142,15 @@ Anhang 04A
 01.01.2023
 01.01.2024
 01.01.2024
+01.01.2026
 01.01.1996
 01.01.2000
 01.01.2001
 22.08.2002
-01.09.2003
-01.01.2009
-01.09.2009
 
 Änderung
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4168,10 +4194,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+00-114
+01-75
 03-31
 03-96
 11-134
@@ -4208,13 +4234,11 @@ BAG-Fundstelle
 22-105
 23-077
 23-087
+25-096
 95-102
 99-90
 00-110
 02-58
-03-70
-08-107
-09-71
 
 154.21
 
@@ -4228,8 +4252,14 @@ Anhang 04A
 Anhang 04A
 Anhang 04A
 Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
 
 Beschluss
+25.06.2003
+17.09.2008
+24.06.2009
 21.10.2009
 25.08.2010
 26.10.2011
@@ -4239,6 +4269,9 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.09.2003
+01.01.2009
+01.09.2009
 01.01.2010
 01.11.2010
 01.01.2012
@@ -4248,6 +4281,14 @@ Inkrafttreten
 01.01.2020
 
 Anhang 04A
+Anhang 04A
+
+23.06.2021
+13.11.2024
+
+01.01.2022
+01.01.2026
+
 Anhang 04B
 Anhang 04B
 Anhang 04B
@@ -4274,7 +4315,6 @@ Anhang 05A
 Anhang 05A
 Anhang 05A
 
-23.06.2021
 29.08.2007
 14.10.2009
 09.11.2011
@@ -4301,7 +4341,6 @@ Anhang 05A
 20.09.2017
 23.10.2019
 
-01.01.2022
 01.11.2007
 01.01.2010
 01.01.2012
@@ -4343,27 +4382,6 @@ Anhang 05A
 01.01.2020
 01.01.2021
 
-Anhang 05A
-
-01.12.2021
-
-01.01.2022
-
-Anhang 05A
-Anhang 05A
-
-23.11.2022
-24.04.2024
-
-01.01.2023
-01.06.2024
-
-Anhang 05A
-
-19.02.2025
-
-01.04.2025
-
 Änderung
 Inhalt geändert
 Inhalt geändert
@@ -4371,6 +4389,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt
+geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
@@ -4397,7 +4421,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 Name und Inhalt
 geändert
 Name und Inhalt
@@ -4405,14 +4428,11 @@ geändert
 Inhalt geändert
 Name und Inhalt
 geändert
-Name und Inhalt
-geändert
-Inhalt geändert
-Name und Inhalt
-geändert
-Inhalt geändert
 
 BAG-Fundstelle
+03-70
+08-107
+09-71
 09-127
 10-68
 11-129
@@ -4421,6 +4441,7 @@ BAG-Fundstelle
 18-081
 19-062
 21-060
+24-052
 07-93
 09-119
 11-134
@@ -4449,16 +4470,30 @@ BAG-Fundstelle
 19-076
 19-084
 20-133
-21-127
-22-109
-24-019
-25-018
 
 35
 
 154.21
 
 Element
+Anhang 05A
+
+Beschluss
+01.12.2021
+
+Inkrafttreten
+01.01.2022
+
+Anhang 05A
+Anhang 05A
+
+23.11.2022
+24.04.2024
+
+01.01.2023
+01.06.2024
+
+Anhang 05A
 Anhang 05B
 Anhang 05B
 Anhang 05B
@@ -4480,7 +4515,7 @@ Anhang 05B
 Anhang 05B
 Anhang 05B
 
-Beschluss
+19.02.2025
 20.12.1995
 24.04.1996
 20.11.1996
@@ -4502,7 +4537,7 @@ Beschluss
 01.12.2021
 24.04.2024
 
-Inkrafttreten
+01.04.2025
 01.03.1996
 01.07.1996
 01.01.1997
@@ -4542,12 +4577,6 @@ Anhang 06
 Anhang 06
 Anhang 06
 Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
 
 19.02.2025
 26.02.1997
@@ -4567,12 +4596,6 @@ Anhang 06
 27.11.2002
 20.10.2004
 27.04.2005
-30.06.2010
-09.11.2011
-21.05.2014
-05.11.2014
-16.09.2015
-20.01.2021
 
 01.04.2025
 01.05.1997
@@ -4592,14 +4615,14 @@ Anhang 06
 01.01.2003
 01.01.2005
 01.07.2005
-01.09.2010
-01.01.2012
-01.08.2014
-01.01.2015
-01.01.2016
-01.03.2021
 
 Änderung
+Name und Inhalt
+geändert
+Inhalt geändert
+Name und Inhalt
+geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4639,14 +4662,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+21-127
+22-109
+24-019
+25-018
 96-10
 96-35
 97-1
@@ -4685,18 +4706,18 @@ BAG-Fundstelle
 03-4
 04-86
 05-35
-10-60
-11-134
-14-52
-14-109
-15-64
-21-006
 
 154.21
 
 36
 
 Element
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
 Anhang 06
 Anhang 06
 Anhang 06
@@ -4721,6 +4742,12 @@ Anhang 07
 Anhang 07
 
 Beschluss
+30.06.2010
+09.11.2011
+21.05.2014
+05.11.2014
+16.09.2015
+20.01.2021
 17.11.2021
 01.12.2021
 02.03.2022
@@ -4745,6 +4772,12 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.09.2010
+01.01.2012
+01.08.2014
+01.01.2015
+01.01.2016
+01.03.2021
 01.02.2022
 01.01.2022
 01.02.2022
@@ -4784,12 +4817,6 @@ Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
 
 24.11.2021
 20.03.2024
@@ -4807,12 +4834,6 @@ Anhang 08
 20.06.2007
 29.10.2008
 29.10.2008
-14.10.2009
-22.09.2010
-24.11.2010
-04.05.2011
-26.10.2011
-09.11.2011
 
 01.01.2022
 01.04.2024
@@ -4830,14 +4851,14 @@ Anhang 08
 01.09.2007
 01.01.2009
 01.01.2009
-01.01.2010
-01.01.2011
-01.02.2011
-01.08.2011
-01.01.2012
-01.01.2012
 
 Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4877,14 +4898,14 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+10-60
+11-134
+14-52
+14-109
+15-64
+21-006
 21-111
 21-127
 22-022
@@ -4923,15 +4944,15 @@ BAG-Fundstelle
 07-75
 08-124
 08-125
-09-118
-10-76
-10-104
-11-44
-11-125
-11-134
 
 37
 Element
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4961,6 +4982,12 @@ Anhang 10
 
 154.21
 Beschluss
+14.10.2009
+22.09.2010
+24.11.2010
+04.05.2011
+26.10.2011
+09.11.2011
 25.01.2012
 17.10.2012
 04.09.2013
@@ -4989,6 +5016,12 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+01.01.2010
+01.01.2011
+01.02.2011
+01.08.2011
+01.01.2012
+01.01.2012
 01.04.2012
 01.01.2013
 01.01.2014
@@ -5026,6 +5059,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Name geändert
 Inhalt geändert
 aufgehoben
@@ -5045,6 +5084,12 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+09-118
+10-76
+10-104
+11-44
+11-125
+11-134
 12-22
 12-86
 13-72
@@ -5337,60 +5382,60 @@ nach Zeitaufwand
 
 Anhang 2B: Gebührentarif des Amtes für Landwirtschaft und Natur
 (LANAT)
-(Stand 01.03.2023)
+(Stand 01.01.2026)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
 1.
-1.1 –
-1.4
+1.1 – 1.4
 1.5
 2.
-2.1
-2.2
-
-2.2.1
-2.2.2
-2.2.3
-2.2.4
-2.3
-2.3.1
-2.3.2
-2.3.3
-2.3.4
-2.3.5
-2.3.6
-2.4 –
-2.7
-2.8
-2.9
-2.9.1
-2.9.2
-2.9.3
 
 Bildungswesen
 ...
 Duplikate von Zeugnissen und Diplomen
 Direktzahlungen
-Ordentlicher Vollzug der agrarpolitischen Massnahmen inkl. ordentliche Ausrichtung der landwirtschaftlichen Beiträge und Direktzahlungen
+Ordentlicher Vollzug der agrarpolitischen Massnahmen inkl. ordentliche Ausrich2.1
+tung der landwirtschaftlichen Beiträge und Direktzahlungen
+2.2
 Ausserordentlicher Vollzug der agrarpolitischen Massnahmen
 a…
 b…
 c…
-Bearbeitungsgebühr für die Erhebung zusätzlicher Daten bei unvollständiger oder fehlerhafter Deklaration im Rahmen der Agrardatenerhebung
+2.2.1
+Bearbeitungsgebühr für die Erhebung zusätzlicher Daten bei unvollständiger oder
+fehlerhafter Deklaration im Rahmen der Agrardatenerhebung
+2.2.2
 Gebühr für den Zusatzaufwand bei nicht eingehaltenen Nachfristen zur Deklaration von Agrardaten
+2.2.3
 Kanzleigebühren (Dokumente, schriftliche Auskünfte, Drucksachen etc.)
+2.2.4
 Sonderbewilligungen
+2.2.5
+Gesuche für Eingriffe in Biodiversitätsförderflächen gemäss Artikel 57 und Anhang 4 der eidgenössischen Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV) 1
+2.3
 Anerkennung von Betriebsformen
+2.3.1
 Betriebsanerkennung ohne Abklärungen vor Ort
+2.3.2
 Betriebsanerkennung mit Abklärungen vor Ort
+2.3.3
 Anerkennung von Betriebsgemeinschaften oder Betriebszweiggemeinschaften
 pro beteiligter Betrieb
+2.3.4
 Auflösung von Betriebsgemeinschaften oder Betriebszweiggemeinschaften pro
 beteiligter Betrieb
-Anerkennung der überbetrieblichen Erfüllung des ÖLN (Verträge) pro beteiligter
-Betrieb
+2.3.5
+Anerkennung der überbetrieblichen Erfüllung des ökologischen Leistungsnachweises (Verträge) pro beteiligter Betrieb
+2.3.6
 Anpassung des Normalbesatzes
+2.4 – 2.7 ...
+2.8
+...
+
+1
+
+SR 910.13
 
 50 bis 100
 
@@ -5400,6 +5445,8 @@ gebührenfrei
 200 bis 500
 30 bis 100
 50 bis 200
+20 bis 50
+
 200
 200 bis 500
 200
@@ -5407,79 +5454,94 @@ gebührenfrei
 100
 50 bis 200
 
-...
-...
-Weitergabe von Daten des kantonalen Agrarinformationssystems
-Einrichten der temporären oder permanenten Weitergabe von Daten
-Weitergabe von Daten nach definiertem Muster
-Spezial-Auswertung von Daten nach Vorgabe
-
-nach Zeitaufwand
-und betrieblichen
-Mehrkosten
-
 2
 
 154.21-A2B
 Taxpunkte
+
+2.9
+2.9.1
+2.9.2
+2.9.3
 3.
 3.1-3.17
 4.
 4.1
 4.2
 4.3
-4.4
-4.5 –
-4.8
-4.9
-4.10
-5.
-6.
-6.1
-6.2
-6.3
-7.
-7.1 –
-7.5.1
-7.5.2
-7.6 –
-7.6.6
-8.
-8.1
-8.2
-8.3
 
-8.4
-9.
-
-9.1
-
-9.1.1
-
-1
-
+Weitergabe von Daten des kantonalen Agrarinformationssystems
+Einrichten der temporären oder permanenten Weitergabe von Daten
+Weitergabe von Daten nach definiertem Muster
+Spezial-Auswertung von Daten nach Vorgabe
 Veterinärdienst
 …
 Pacht, Raumplanung und Bodenschutz
 Verfügungen betreffend Pachtzinse
 Verfügungen betreffend die parzellenweise Verpachtung
 Verfügungen betreffend kürzere Pachtdauer
-Ertragswert- und Pachtzinsschätzungen sowie andere Gutachten in Pachtangelegenheiten (gemäss Aufwandrapport der Schätzer/Berater)
+Ertragswert- und Pachtzinsschätzungen sowie andere Gutachten in Pachtangele4.4
+genheiten (gemäss Aufwandrapport der Schätzer/Berater)
+4.5 – 4.8 ...
+Fachberichte zu Bauvorhaben ausserhalb der Bauzonen und zur Beanspruchung
+4.9
+von Kulturland/Fruchtfolgeflächen
+4.10
+Fachberichte baulicher Bodenschutz
+5.
+Abteilung Tierproduktion...
+6.
+Strukturverbesserungen
+6.1
+Genehmigung von Rechtsgeschäften
+6.2
+Bewilligungen von Zweckentfremdungen und Zerstückelungen
+6.3
+Verfügungen betreffend Rückbehalt oder Rückerstattung von Subventionen
+7.
+Kantonaler MIBD (Analytik und Beratung)
+7.1 –
+...
+7.5.1
+7.5.2
+...
+7.6 –
+…
+7.6.6
+8.
+Pflanzenschutz
+8.1
+...
+8.2
+...
+Erteilung der Fachbewilligung an Landwirtinnen und Landwirte, Gärtnerinnen und
+8.3
+Gärtner und in speziellen Bereichen gemäss der Bundesgesetzgebung über die
+Verwendung von Pflanzenschutzmitteln in der Landwirtschaft und im Gartenbau
+8.4
+Sonderbewilligungen für Pflanzenschutzmassnahmen gemäss Anhang 1 DZV)
+9.
+Landwirtschaftliches Beratungswesen
+Die nachfolgende Gebührenregelung gilt für die Beratungsleistungen aller Verwaltungseinheiten des LANAT, soweit in den vorstehenden Ziffern keine Sonderregelung getroffen wurde.
+9.1
+Gruppenberatung
+Weiterbildungskurse, Seminarien, Erfahrungsgruppen, Interessengruppen, Workshops usw.; je nach Aufwand und öffentlichem Interesse am Bildungsangebot pro
+9.1.1
+Lektion/Stunde
+Die Kursgebühren können bis auf 50 Taxpunkte je Lektion/Stunde erhöht werden,
+wenn
+a auswärtige Referentinnen und Referenten beigezogen werden,
+b eine aufwendige Infrastruktur erforderlich ist,
+c sonstige Mehraufwendungen erfolgen.
+
+nach Zeitaufwand
+und betrieblichen
+Mehrkosten
 
 100 bis 500
 50 bis 200
 50 bis 200
 nach Zeitaufwand
-
-...
-Fachberichte zu Bauvorhaben ausserhalb der Bauzonen und zur Beanspruchung von Kulturland/Fruchtfolgeflächen
-Fachberichte baulicher Bodenschutz
-Abteilung Tierproduktion...
-Strukturverbesserungen
-Genehmigung von Rechtsgeschäften
-Bewilligungen von Zweckentfremdungen und Zerstückelungen
-Verfügungen betreffend Rückbehalt oder Rückerstattung von Subventionen
-Kantonaler MIBD (Analytik und Beratung)
 
 50 bis 800
 50 bis 1000
@@ -5488,29 +5550,7 @@ Kantonaler MIBD (Analytik und Beratung)
 200 bis 800
 50 bis 1000
 
-...
-...
-…
-Pflanzenschutz
-...
-...
-Erteilung der Fachbewilligung an Landwirtinnen und Landwirte, Gärtnerinnen
-und Gärtner und in speziellen Bereichen gemäss der Bundesgesetzgebung über
-die Verwendung von Pflanzenschutzmitteln in der Landwirtschaft und im Gartenbau
-Sonderbewilligungen für Pflanzenschutzmassnahmen gemäss Anhang 1 der
-Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)1
-Landwirtschaftliches Beratungswesen
-Die nachfolgende Gebührenregelung gilt für die Beratungsleistungen aller Verwaltungseinheiten des LANAT, soweit in den vorstehenden Ziffern keine Sonderregelung getroffen wurde.
-Gruppenberatung
-Weiterbildungskurse, Seminarien, Erfahrungsgruppen, Interessengruppen,
-Workshops usw.; je nach Aufwand und öffentlichem Interesse am Bildungsangebot pro Lektion/Stunde
-Die Kursgebühren können bis auf 50 Taxpunkte je Lektion/Stunde erhöht werden, wenn
-a auswärtige Referentinnen und Referenten beigezogen werden,
-
-SR 910.13
-
 50
-
 20 bis 200
 
 5 bis 20
@@ -5524,10 +5564,9 @@ Taxpunkte
 
 9.2
 
-b eine aufwendige Infrastruktur erforderlich ist,
-c sonstige Mehraufwendungen erfolgen.
 Die Kosten für Kursmaterialien gehen zulasten der Teilnehmenden.
-Informationsveranstaltungen für die Gesamtheit der Landwirtinnen und Landwirte über agrarpolitische Entwicklungen
+Informationsveranstaltungen für die Gesamtheit der Landwirtinnen und Landwirte
+über agrarpolitische Entwicklungen
 Einzelberatung:
 Die nachfolgende Gebührenregelung gilt für die Beratungsleistungen aller Verwaltungseinheiten des LANAT, soweit in den vorstehenden Ziffern keine Sonderregelung getroffen wurde.
 
@@ -5538,9 +5577,10 @@ Der Stundenansatz für Beratungsleistungen aller Verwaltungseinheiten des LANAT 
 9.2.2
 
 a Wenn die Beratungsleistung für die Landwirtinnen und Landwirte von hohem
-öffentlichem Interesse ist und der Umsetzung der agrarpolitischen Ziele dient,
-so beträgt der Stundenansatz
-b Ist die Beratungsleistung für die Landwirtinnen und Landwirte von überwiegend privatem Interesse, so kann der Stundenansatz erhöht werden bis auf
+öffentlichem Interesse ist und der Umsetzung der agrarpolitischen Ziele dient, so
+beträgt der Stundenansatz
+b Ist die Beratungsleistung für die Landwirtinnen und Landwirte von überwiegend
+privatem Interesse, so kann der Stundenansatz erhöht werden bis auf
 
 10.
 10.1
@@ -5549,6 +5589,9 @@ b Ist die Beratungsleistung für die Landwirtinnen und Landwirte von überwiegen
 10.1.3
 10.1.4
 10.1.5
+10.1.6.
+10.1.6.1
+10.1.6.2
 10.2
 10.2.1
 10.2.2
@@ -5564,11 +5607,9 @@ b Ist die Beratungsleistung für die Landwirtinnen und Landwirte von überwiegen
 10.5.3
 10.5.4
 10.5.5
+10.5.6
+10.5.7
 10.6
-10.6.1
-10.6.2
-10.7
-10.7.1
 
 Fischerei
 Gebühren für den Fang von Wassertieren
@@ -5577,27 +5618,28 @@ Bewilligung für den Fang von Krebsen in kantonalen Fischgewässern
 ...
 Laichfischfangbewilligungen
 …
+Fangbeschränkungen
+Sonderbewilligung aufgrund von Fangbeschränkungen zum Schutz der gefährdeten Arten und Rassen (elektronische Fischerei-App)
+Sonderbewilligung aufgrund von Fangbeschränkungen zum Schutz der gefährdeten Arten und Rassen (Papierform)
 Gebühren für die Berufsfischerei
 Bewilligung zur Verwendung von Fanggeräten, die nicht im Patent aufgeführt
 sind.
 Bewilligung zum Fischen ausserhalb der ordentlichen Fangzeiten
 Gebühren für kantonale Pachtgewässer
-Ausstellen oder Ändern des Pachtvertrages für Angelfischereigewässer
+Ausstellen oder Ändern des Pachtvertrags für Angelfischereigewässer
 Ausstellen der Fischereipässe und Gastkarten pro Stück
 Gebühren für die Elektrofischerei
 Ausstellen eines neuen Ausweises
 Kursgebühr für Elektrofischereikurse
-Stellungnahmen zu technischen Eingriffen in Gewässer
+Bewilligung für technische Eingriffe in Gewässer
 Kleine Eingriffe
 Mittlere Eingriffe
 Grosse Eingriffe
 Sehr grosse Eingriffe
-Bewilligungen für Spülreglemente und Stauabsenkungen
+Spülreglemente und Stauabsenkungen
+Goldwaschen (1-5 Gewässer)
+Goldwaschen (ab 6 Gewässern)
 Auslagen für fischereitechnische Massnahmen
-Für Arbeiten, die durch Dritte verursacht oder in Auftrag gegeben werden.
-Bewirtschaftung kantonaler Fischgewässer durch die kantonale Fischereiaufsicht im Auftrag Dritter
-…
-…
 
 gebührenfrei
 
@@ -5612,6 +5654,9 @@ gebührenfrei
 
 50 bis 200
 
+20
+30
+
 50 bis 200
 50 bis 200
 50 bis 150
@@ -5623,13 +5668,14 @@ gebührenfrei
 1000 bis 2500
 nach Zeitaufwand
 nach Zeitaufwand
-nach Zeitaufwand
-nach Zeitaufwand
+100
+150
 
 4
-
-154.21-A2B
-Taxpunkte
+10.6.1
+10.6.2
+10.7
+10.7.1
 10.8
 10.8.1
 10.9
@@ -5663,8 +5709,13 @@ Taxpunkte
 12.1.5
 
 12.1.6
-12.1.7
 
+154.21-A2B
+Für Arbeiten, die durch Dritte verursacht oder in Auftrag gegeben werden.
+Bewirtschaftung kantonaler Fischgewässer durch die kantonale Fischereiaufsicht
+im Auftrag Dritter
+…
+…
 Standort- und landesfremde Arten, Rassen und Varietäten
 Bearbeiten von Gesuchen
 …
@@ -5681,15 +5732,12 @@ Bewilligung für Prüfungen und andere Veranstaltungen mit Hunden
 Jagdbedingte Nachsuchehilfe durch die Wildhut
 Bewilligung für sportliche Veranstaltungen und sonstige gesellschaftliche Veranstaltungen in Wildschutzgebieten
 ...
-Einfache Mitberichte im Bereich Wildschutz und Lebensraumerhaltung (Aufwand
-bis 2 Std.)
-Mitberichte im Bereich Wildschutz und Lebensraumerhaltung (Aufwand bis 6
-Std./ Feldbegehung)
-Mitberichte im Bereich Wildschutz und Lebensraumerhaltung (Aufwändige Stellungnahmen, wiederholte Mitberichte und Besprechungen)
+Einfacher Mitbericht (< 1 Stunde Bearbeitungsaufwand)
+Mitbericht mit mittlerem Aufwand (Voraktenstudium, Feldbegehung)
+Aufwendige Mitberichte/Umweltverträglichkeitsprüfungen (> ½ Arbeitstag/mehrmalige Beschäftigung)
 Nachträgliche Änderung von Jagdpatentkategorien
 Bestätigung für erlittene Fahrzeugschäden bei Fahrzeugkollisionen mit Tieren
-Vorträge, Exkursionen und Führungen im Auftrag von Schulen, Vereinen und
-Gesellschaften
+Vorträge, Exkursionen und Führungen im Auftrag von Schulen, Vereinen und Gesellschaften
 Auskünfte über Wildtierbestände und deren Lebensraumsituation an verwaltungsexterne Stellen bei Projekten aller Art (Planungen, Bau- oder Forschungsvorhaben usw.)
 Ausnahmebewilligung für Baujagd
 Naturschutz
@@ -5703,7 +5751,10 @@ a Pilze
 b Moose, Früchte, Heilkräuter usw.
 c Enzianwurzeln
 Fangen und Halten von Tieren
-Naturschutzbewilligungen für zielverwandte Privatorganisationen oder zu wissenschaftlichen Zwecken
+
+Taxpunkte
+nach Zeitaufwand
+nach Zeitaufwand
 
 100 bis 1000
 
@@ -5716,9 +5767,9 @@ Naturschutzbewilligungen für zielverwandte Privatorganisationen oder zu wissens
 50
 100 bis 300
 
-150 bis 250
-150 bis 850
+100 bis 200
 150 bis 2000
+nach Zeitaufwand
 100
 70
 50 bis 200
@@ -5733,14 +5784,13 @@ nach Zeitaufwand
 200 bis 300
 200 bis 300
 200 bis 1500
-0 bis 300
 
 5
 
 154.21-A2B
 Taxpunkte
-12.1.8
-12.1.9
+
+12.1.7
 12.2
 12.2.1
 12.3
@@ -5754,25 +5804,23 @@ Taxpunkte
 13.
 13.1
 
-Gesuche für Eingriffe in Biodiversitätsförderflächen gemäss Artikel 57 und Anhang 4 DZV
-Gesuche für Investitionsbeiträge im Rahmen der Landschaftsqualitätsbeiträge
-gemäss Artikel 63 DZV
+Naturschutzbewilligungen für zielverwandte Privatorganisationen oder zu wissenschaftlichen Zwecken
 Kontrollmassnahmen im Bereich Umweltschutz
-Überprüfung/Kontrolle gemäss der Bundesgesetzgebung über die Reduktion
-von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen
+Überprüfung/Kontrolle gemäss der Bundesgesetzgebung über die Reduktion von
+Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen
 Mitberichte im Bereich des Umweltschutzes und des Naturschutzes
 Einfacher Mitbericht (< 1 Stunde Bearbeitungsaufwand)
 Mitbericht mit mittlerem Aufwand (Voraktenstudium, Feldbegehung)
-Aufwändige Mitberichte/UVP (>½ Arbeitstag/mehrmalige Beschäftigung)
+Aufwendige Mitberichte/Umweltverträglichkeitsprüfungen (>½ Arbeitstag/mehrmalige Beschäftigung)
 Mitberichte zu Naturschutzvorhaben zielverwandter Privatorganisationen
 Weitere Verrichtungen
 Aufwendige Zusammenstellungen u. Ä.
-Aufbereiten Gesuchdossiers aus elektronischen Daten
+Aufbereiten von Ordonnance sur le personnel (OPers) Modification du 19.11.2025
+oder des Gesuchdossiers aus elektronischen Daten
 Bienenzucht
 Behandlung von Gesuchen zur Errichtung von Schutzzonen um Belegstationen
 
-20 bis 50
-20 bis 50
+0 bis 300
 
 200 bis 2000
 
@@ -5782,6 +5830,7 @@ nach Zeitaufwand
 gebührenfrei
 nach Zeitaufwand
 nach Zeitaufwand
+
 gebührenfrei
 
 1
@@ -5789,7 +5838,7 @@ gebührenfrei
 154.21-A2C
 
 Anhang 2C: Gebührentarif des Amtes für Wald und Naturgefahren (AWN)
-(Stand 01.01.2020)
+(Stand 01.01.2026)
 
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
@@ -5821,19 +5870,20 @@ Taxpunkte
 3.1
 3.2
 3.3
+3.4
 
 1
 
 Forstpolizei
-Amtsbericht für nichtforstliche Kleinbauten und -anlagen im Wald
-Amtsbericht für Bauten und Anlagen in Waldnähe
+Amts- und Fachbericht für nichtforstliche Kleinbauten und -anlagen im Wald
+Amts- und Fachbericht für Bauten und Anlagen in Waldnähe
 Amtsbericht zu Rodung und Ersatzaufforstung
 Etappenfreigaben und Fristverlängerungen zu Rodungen und Ersatzaufforstungen
 Bewilligung von Veranstaltungen im Wald
 Bewilligung von Rad- und Reitpisten
 Einschränkung der Zugänglichkeit
 Bewilligung zur Veräusserung und Teilung von Wald (Art. 25 des Bundesgesetzes
-über den Wald vom 4. 10. 1991 [WaG]1)
+vom 4. Oktober 1991 über den Wald [Waldgesetz, WaG]1)
 Bewilligung von Niederhaltezonen
 ...
 Bewilligung von nachteiligen Nutzungen
@@ -5842,45 +5892,49 @@ Waldfeststellungen im Zusammenhang mit Ortsplanungen
 Formeller Waldfeststellungsentscheid
 Wiederherstellungsverfügungen im Zusammenhang mit forstpolizeilichen Geschäften
 (Bauten, Deponien, widerrechtliche Rodungen, Nichterfüllung der Ersatzaufforstungspflicht usw.)
-Amtsbericht für forstliche Bauten / Verfügung Zonenkonformität
+Amtsbericht für forstliche Bauten/Verfügung Zonenkonformität
 Fahrbewilligungen
-Stoffverordnung/Forstschutz
-Pauschalbewilligung für die Anwendung von Pflanzenbehandlungsmitteln
-Fachbewilligung
-Anwendungsbewilligung (vereinfachtes und volles Bewilligungsverfahren), Bewilligung für geschlagenes Holz, Bewilligung für forstliche Pflanzgärten
+Chemikalien-Risikoreduktionsverordnung/Forstschutz
+Pauschalbewilligung für die Anwendung von Pflanzenschutzmitteln
+Fachbewilligung für den Einsatz von Pflanzenschutzmitteln
+Anwendungsbewilligung für den Einsatz von Pflanzenschutzmitteln
 Erteilen eines Pflanzenschutzzeugnisses
 Prüfung von Exportsendungen
 Forstliche Planung/Bewirtschaftung
 Holzschlagbewilligungen
-Genehmigung der verbindlichen Bestimmungen des Betriebsplanes
+…
 ...
+Forstliches Vermehrungsgut: Ausstellen von Herkunftszeugnissen
 
 SR 921.0
 
-50 bis 1000
-50 bis 1000
-100 bis 5000
-0 bis 1000
-50 bis 1000
+100 bis 1000
+100 bis 1000
+300 bis 5000
+100 bis 1000
+100 bis 1000
 0 bis 200
-50 bis 1000
-30 bis 1000
-30 bis 1000
-200 bis 2000
-30 bis 2000
-30 bis 2000
-50 bis 2000
+200 bis 1000
+300 bis 900
+300 bis 1000
+300 bis 2000
+300 bis 2000
+100 bis 1600
+100 bis 1200
+100 bis 200
+gebührenfrei
 0 bis 200
-gebührenfrei
-gebührenfrei
-gebührenfrei
+0 bis 200
 40 bis 60
 nach Aufwand
 gebührenfrei
+
 gebührenfrei
 
 2
-3.4
+
+154.21-A2C
+Taxpunkte
 3.5
 
 3.6
@@ -5889,6 +5943,7 @@ gebührenfrei
 
 3.8
 
+3.9
 4.
 4.1
 4.2
@@ -5916,9 +5971,8 @@ gebührenfrei
 7.6
 8.
 8.1
+8.2
 
-154.21-A2C
-Forstliches Vermehrungsgut: Ausstellung von Herkunftszeugnissen
 Abgabe von forstlichen Spezialplänen/-karten und Zusammenstellungen (inkl. GISLeistungen)
 a Bearbeitungskosten
 b spezielle Auswertungen (inkl. Repro)
@@ -5928,13 +5982,14 @@ b Bearbeitungskosten
 Verschiedenes
 a Porto und Verpackung
 b Vermietung von technischen Instrumenten pro Monat
-Ausnahmebewilligungen in Wytweiden mit Biodiversitätsförderbeiträgen:
-a chemische Einzelbekämpfung von Disteln
-b Ausbringen von Dünger (Mist)
+…
+…
+…
+Ausnahmebewilligung für das Verbrennen von Schlagabraum
 Raumplanung/Planung allgemein
 Stellungnahme zu Bauvorhaben in lawinen- sowie durch andere Naturereignisse (z.
 B. Steinschlag, Rutschungen usw.) gefährdeten Gebieten im Baubewilligungsverfahren
-Mitbericht im UVP-Verfahren
+Mitbericht im Umweltverträglichkeitsprüfungsverfahren
 Mitbericht zu Konzessionsgesuchen (Verkehr, Tourismus usw.)
 Schutz vor Naturereignissen
 Beratung, Unterstützung und Aufsicht
@@ -5945,24 +6000,21 @@ Förderungsmassnahmen/Beitragswesen
 Zusicherung der amtlichen Mitwirkung (Genehmigung der Vorstudie)
 ...
 Verfügung über Rückerstattung von Staatsbeiträgen
-Erfolgskontrolle, Anordnung der Instandstellung des Werkes
-Verfügung zur Wiederherstellung des gesetzmässigen Zustandes
+Erfolgskontrolle, Anordnung der Instandstellung des Werks
+Verfügung zur Wiederherstellung des gesetzmässigen Zustands
 Rückforderung bei Zweckentfremdung
 …
 …
 Forstorganisation
-Bildung eines Waldreviers und Festlegung des Revierbeitrages
-Genehmigung von technischen Forstverwaltungen
-Übertragung von Aufgaben an Waldreviere und technische Forstverwaltungen mittels
-Vertrag
+Bildung eines Forstreviers und Berechnung des Revierbeitrags
+Genehmigung von Revierträgerschaften
+Übertragung von kantonalen Aufgaben an Revierträgerschaften durch Vertrag
 Übertragung von ausserordentlichen Dienstleistungen an Dritte und Abgeltung besonderer Aufwendungen
 Entzug des Leistungsauftrags bei Nichterfüllung der vertraglichen Vereinbarungen
-Übertragung der Bewirtschaftung des Staatswaldes an Dritte
+Übertragung der Bewirtschaftung des Staatswalds an Dritte
 Forstliche Bildung
 ...
-
-Taxpunkte
-30 bis 50
+...
 
 30 bis 200
 nach Aufwand
@@ -5970,8 +6022,8 @@ nach Aufwand
 30 bis 200
 10 bis 50
 30 bis 100
-30 bis 50
-30 bis 50
+
+0 bis 100
 
 50 bis 2000
 nach Zeitaufwand
@@ -5997,21 +6049,16 @@ gebührenfrei
 
 154.21-A2C
 Taxpunkte
-
-8.2
 8.3
 8.4
 
 ...
-...
 Anerkennung der obligatorischen Grundausbildung
 a Anerkennung der gleichwertigen praktischen Erfahrung
-b Kosten für den Eignungstest
-c Anerkennung nach absolviertem Kurs
+…
+…
 
-50
-nach Aufwand
-gebührenfrei
+100 bis 150
 
 1
 
@@ -6809,7 +6856,7 @@ gebührenfrei
 
 Anhang 3A: Gebührentarif der Gesundheits-, Sozial- und
 Integrationsdirektion
-(Stand 01.01.2024)
+(Stand 01.01.2026)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -6841,10 +6888,10 @@ mitteln zur Behandlung Betäubungsmittelabhängiger
 1.4.4 Ordentliche Inspektionen von Privatapotheken
 1.4.5 Ordentliche Inspektionen von Drogerien
 1.4.6 Ausserordentliche Inspektionen
+Inspektionen im Bereich Wiederaufbereitung und Instandhaltung von Medizin1.4.7
+produkten
 1.5. Diverses
 1.5.1 Befreiung vom Berufsgeheimnis
-1.5.2 Ausstellung von Leichenpässen
-1.5.3 Betäubungsmittel-Rezeptblöcke, pro Stück (ehemals KAPA)
 
 1
 
@@ -6868,50 +6915,52 @@ nach Zeitaufwand
 300 bis 500
 200 bis 500
 nach Zeitaufwand
+nach Zeitaufwand
+
 gebührenfrei
-30
-5
 
 2
 
 154.21-A3A
-1.5.4 Betäubungsmittel-Rezeptblöcke, pro Versand (ehemals KAPA)
-1.5.5 Überprüfung der gemeldeten Arzneimittel nach eigener Formel, pro Arzneimittel
+1.5.2
+1.5.3
+1.5.4
+1.5.5
+
+3.
+
+Ausstellung von Leichenpässen
+Betäubungsmittel-Rezeptblöcke, pro Stück (ehemals KAPA)
+Betäubungsmittel-Rezeptblöcke, pro Versand (ehemals KAPA)
+Überprüfung der gemeldeten Arzneimittel nach eigener Formel, pro Arzneimittel
+Eingaben ohne Mangel bis maximal 1 Mangel
+Eingaben ab 2 Mängel
 Analyse beanstandeter Untersuchungsmuster (Art. 65 Abs. 4 der Verordnung
-1.5.6 vom 24. Oktober 2001 über die beruflichen Tätigkeiten im Gesundheitswesen
+vom 24. Oktober 2001 über die beruflichen Tätigkeiten im Gesundheitswesen
 [Gesundheitsverordnung, GesV]1)
-1.5.7 …
-Genehmigungen, Kontrollmassnahmen und weitere Anordnungen der Ethik1.5.8
-kommission
-2.
+…
+Genehmigungen, Kontrollmassnahmen und weitere Anordnungen der Ethikkommission
+Prüfung der Selbstdeklaration sowie der Wiederaufbereitung und der Instandhaltung von Medizinprodukten
+Eingaben ohne weitere Prüfschritte
+Eingaben, die zusätzliche manuelle Prüfschritte erfordern
 Amt für Integration und Soziales
-Auskünfte im Bereich der Sozialgesetzgebung gegenüber Sozialbehörden, öf2.1
-fentlichen und privaten Einrichtungen des Sozialwesens sowie Privatpersonen
+Auskünfte im Bereich der Sozialgesetzgebung gegenüber Sozialbehörden, öffentlichen und privaten Einrichtungen des Sozialwesens sowie Privatpersonen
 Verfahren über die Gewährung von längerfristiger Hilfe, Entschädigung sowie
-2.2
 Genugtuung im Sinne von Artikel 30 Absatz 1 des Bundesgesetzes vom 23.
 März 2007 über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) 2
-2.3
 Abrechnung der Sozialhilfeaufwendungen im Lastenausgleich
-2.4
 Zulassung von Besoldungskosten im Lastenausgleich
-2.5
 Betriebsbewilligungen für Heime
-Bewilligungen für die Betreuung und Pflege von Personen in privaten Haushal2.6
-ten im Suchtbereich
-2.7
+Bewilligungen für die Betreuung und Pflege von Personen in privaten Haushalten im Suchtbereich
 Bewilligungen für Kindertagesstätten
-Bewilligung und Aufsicht im Bereich Tagesfamilien und Tagesfamilien2.8
-organisationen
+Bewilligung und Aufsicht im Bereich Tagesfamilien und Tagesfamilienorganisationen
 Zulassung zum Bedarfsermittlungsverfahren nach Artikel10 des Gesetzes vom
-2.9
 13. Juni 2023 über die Leistungen für Menschen mit Behinderungen (BLG)3
-2.10 Leistungsgutsprache für Menschen mit Behinderungen
+Leistungsgutsprache für Menschen mit Behinderungen
 Anerkennung nach Artikel 4 des Bundesgesetzes vom 6. Oktober 2006 über die
-2.11
 Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG)4
-3.
 Gemeinsame Bestimmungen
+
 3.1
 
 Erneuerung und Änderung von Bewilligungen
@@ -6919,35 +6968,47 @@ Erneuerung und Änderung von Bewilligungen
 3.2
 
 Widerruf und Entzug von Bewilligungen
-Ermächtigung für die Bereitstellung eines sozialen Leistungsangebots nach Artikel 15 Absatz 2 Buchstabe d des Gesetzes vom 9. März 2021 über die sozialen
-Leistungsangebote (SLG)5
-Durch die besondere Gesetzgebung vorgeschriebene Betriebsinspektionen
-(diese sind von der inspizierten Person oder dem Betrieb zu tragen und bemessen sich grundsätzlich nach Zeit- und Arbeitsaufwand, können aber für die einzelnen Bereiche pauschaliert werden)
-Generalsekretariat
 
-3.3
+1.5.6
+1.5.7
+1.5.8
+1.5.9
 
-3.4
-4.
+2.
+2.1
+2.2
+2.3
+2.4
+2.5
+2.6
+2.7
+2.8
+2.9
+2.10
+2.11
 
 1
 2
 3
 4
-5
 
 BSG 811.111
 SR 312.5
 BSG 860.3
 SR 831.26
-BSG 860.2
 
 Taxpunkte
-20
-20
+30
+10
+10
+30
+60
 200
 
 200 bis 10’000
+
+30
+60
 
 gebührenfrei
 gebührenfrei
@@ -6963,17 +7024,31 @@ gebührenfrei
 
 es gilt der für die Bewilligungserteilung festgesetzte Gebührenrahmen
 nach Zeitaufwand
-gebührenfrei
-
-nach Zeit- und Arbeitsaufwand
 
 3
 
 154.21-A3A
 Taxpunkte
+3.3
+
+3.4
+4.
 4.1
 
+1
+
+Ermächtigung für die Bereitstellung eines sozialen Leistungsangebots nach Artikel 15 Absatz 2 Buchstabe d des Gesetzes vom 9. März 2021 über die sozialen
+Leistungsangebote (SLG)1
+Durch die besondere Gesetzgebung vorgeschriebene Betriebsinspektionen
+(diese sind von der inspizierten Person oder dem Betrieb zu tragen und bemessen sich grundsätzlich nach Zeit- und Arbeitsaufwand, können aber für die einzelnen Bereiche pauschaliert werden)
+Generalsekretariat
 Rechtskraftbescheinigungen gegenüber Privaten, die in Erfüllung ihnen übertragener kantonaler Aufgaben verfügt haben
+
+BSG 860.2
+
+gebührenfrei
+
+nach Zeit- und Arbeitsaufwand
 
 gebührenfrei
 
@@ -6983,7 +7058,7 @@ gebührenfrei
 
 Anhang 4A: Gebührentarif der Direktion für Inneres und Justiz
 (mit Ausnahme der Grundbuchämter)
-(Stand 01.01.2022)
+(Stand 01.01.2026)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -7017,8 +7092,8 @@ Die Vorprüfung von genehmigungspflichtigen, kommunalen und regionalen Reglement
 Gebühren des Amts für Gemeinden und Raumordnung
 Bewilligung zur Abweichung von den Bestimmungen über den Finanzhaushalt
 Bewilligung der Zweckänderung einer Zuwendung Dritter (unselbstständige Stiftung)
-Ausnahmebewilligungen vom Mindestabschreibungssatz
-Vorbereitung des Regierungsratsbeschlusses zur Festlegung eines kommunalen Voranschlags (Art. 76 GG1)
+…
+Vorbereitung des Regierungsratsbeschlusses zur Festlegung eines kommunalen Budgets (Art. 76 GG1)
 Vorprüfung eines Gemeindeerlasses auf Ersuchen der Gemeinde (Art. 55 Abs. 2 GG)
 Dienstleistungen auf Ersuchen der Gemeinde, wie Mitwirkung bei Amtsübergabe und
 Arbeitsplatzbewertung
@@ -7044,7 +7119,7 @@ SR 700
 
 400
 100 bis 2000
-200 bis 2000
+…
 nach Zeitaufwand
 nach Zeitaufwand
 nach Zeitaufwand
@@ -7069,10 +7144,10 @@ nach Zeitaufwand
 2.21
 2.22
 
-Ausnahmebewilligung von einzelnen Vorschriften nach Art. 6 Abs. 3 SFG1
+Ausnahmebewilligung von einzelnen Vorschriften nach Art. 6 Abs. 3 SFG 1
 Verfügung betreffend Zustimmung zum Bauen in einer Uferschutzzone nach Art. 5
 Abs. 3 SFG und im Bauverbotsstreifen nach Art. 8 Abs. 2 SFG 2
-Verfügung nach Art. 31 Abs. 2 eidg. Lärmschutz-Verordnung (LSV3)
+Verfügung nach Art. 31 Abs. 2 eidg. Lärmschutz-Verordnung (LSV 3)
 Zuordnung der Empfindlichkeitsstufen im Einzelfall bei ortsfesten Anlagen
 Sanierungsverfügung im Sinne des Umweltschutzgesetzes4
 Behandlung von Voranfragen sowie Geschäften durch die kantonale Kommission zur
