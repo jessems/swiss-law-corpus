@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "700.101"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/700.101/versions/1639/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/700.101/versions/2042/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14622"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Baugesetz
 
 (BauV)
 
-Vom 15.12.1998 (Stand 01.01.2024)
+Vom 15.12.1998 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -204,6 +204,8 @@ beschliesst:
 
 <sup>4</sup> Für die Meldungen von baubewilligungsfreien Solaranlagen werden keine Gebühren erhoben.
 
+<sup>5</sup> … \*
+
 ###### § 20<sup>quinquies</sup> \* Baubewilligungsfreie Vorhaben
 
 <sup>1</sup> In reinen, nicht überlagerten Wohnzonen und in Arbeitszonen (Gewerbe- und Industriezonen) sind bewilligungsfrei:
@@ -217,7 +219,25 @@ beschliesst:
 
 <sup>1</sup> Meldungen von baubewilligungsfreien Wärmepumpen haben mit dem im Internet aufgeschalteten Meldeformular zu erfolgen.
 
-<sup>2</sup> Das Formular mit den Nachweisen zur Einhaltung der umweltrechtlichen und anderen Vorgaben ist im Doppel 30 Tage vor Baubeginn der kommunalen Baubehörde einzureichen.
+<sup>2</sup> Das Formular mit den Nachweisen zur Einhaltung der umweltrechtlichen und anderen rechtlichen Vorgaben ist im Doppel 30 Tage vor Baubeginn der kommunalen Baubehörde einzureichen. Diese prüft die einzureichenden Unterlagen, insbesondere bei aussen aufgestellten Luft/Wasser-Wärmepumpen die Einhaltung des Vorsorgeprinzips im Rahmen des Lärmschutznachweises. \*
+
+<sup>3</sup> Mit der Meldung für eine Luft/Wasser-Wärmepumpe sind folgende Unterlagen einzureichen: \*
+
+- a Meldeformular wärmetechnische Anlage;
+- b Situationsplan mit eingetragener Wärmepumpe;
+- c Lärmschutznachweis einschliesslich Situationsplan mit vermassten Abständen der Lärmquelle zum massgebenden Empfangspunkt;
+- d Grundrisse des Gebäudes mit Angaben zur Raumnutzung (Beurteilung der Eigenbeschallung);
+- e technisches Datenblatt der gewählten Wärmepumpe;
+- f bei aussen aufgestellten Luft/Wärmepumpen einfache Skizzen, Fotos oder Pläne der projektierten Anlage; und
+- g Energienachweis Haustechnik (EN-Formulare).
+
+<sup>4</sup> Mit der Meldung für eine Sole/Wasser-Wärmepumpe sind folgende Unterlagen einzureichen: \*
+
+- a Meldeformular wärmetechnische Anlage;
+- b Situationsplan mit eingetragener Wärmepumpe und den Standorten der Erdwärmesonden;
+- c Gesuch um Erteilung der gewässerschutzrechtlichen Bewilligung;
+- d technisches Datenblatt der gewählten Wärmepumpe; und
+- e Energienachweis Haustechnik (EN-Formulare).
 
 # 5 Zuständigkeiten \*
 
@@ -455,6 +475,11 @@ Abl. 1998, S. 1811
 | 11.12.2018 | 01.01.2019 | Titel 7 | geändert | Abl. 2018, S. 2123 |
 | 06.12.2022 | 01.01.2023 | § 22<sup>ter</sup> | eingefügt | Abl. 2022, S. 2226 |
 | 28.11.2023 | 01.01.2024 | § 20<sup>sexies</sup> | eingefügt | Abl. 2023, S. 2068 |
+| 09.09.2025 | 01.01.2026 | § 20<sup>quater</sup> Abs. 5 | eingefügt | 2025-20 |
+| 09.09.2025 | 01.01.2026 | § 20<sup>sexies</sup> Abs. 2 | geändert | 2025-20 |
+| 09.09.2025 | 01.01.2026 | § 20<sup>sexies</sup> Abs. 3 | eingefügt | 2025-20 |
+| 09.09.2025 | 01.01.2026 | § 20<sup>sexies</sup> Abs. 4 | eingefügt | 2025-20 |
+| 02.12.2025 | 01.01.2026 | § 20<sup>quater</sup> Abs. 5 | aufgehoben | 2025-31 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -472,8 +497,13 @@ Abl. 1998, S. 1811
 | § 20<sup>ter</sup> | 14.12.2010 | 01.01.2011 | eingefügt | Abl. 2010, S. 1817 |
 | § 20<sup>quater</sup> | 14.12.2010 | 01.01.2011 | eingefügt | Abl. 2010, S. 1817 |
 | § 20<sup>quater</sup> | 11.12.2018 | 01.01.2019 | totalrevidiert | Abl. 2018, S. 2123 |
+| § 20<sup>quater</sup> Abs. 5 | 09.09.2025 | 01.01.2026 | eingefügt | 2025-20 |
+| § 20<sup>quater</sup> Abs. 5 | 02.12.2025 | 01.01.2026 | aufgehoben | 2025-31 |
 | § 20<sup>quinquies</sup> | 11.12.2018 | 01.01.2019 | eingefügt | Abl. 2018, S. 2123 |
 | § 20<sup>sexies</sup> | 28.11.2023 | 01.01.2024 | eingefügt | Abl. 2023, S. 2068 |
+| § 20<sup>sexies</sup> Abs. 2 | 09.09.2025 | 01.01.2026 | geändert | 2025-20 |
+| § 20<sup>sexies</sup> Abs. 3 | 09.09.2025 | 01.01.2026 | eingefügt | 2025-20 |
+| § 20<sup>sexies</sup> Abs. 4 | 09.09.2025 | 01.01.2026 | eingefügt | 2025-20 |
 | Titel 5 | 11.12.2018 | 01.01.2019 | eingefügt | Abl. 2018, S. 2123 |
 | § 21 | 14.12.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1817 |
 | § 21 | 11.12.2018 | 01.01.2019 | Titel geändert | Abl. 2018, S. 2123 |
