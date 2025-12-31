@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "265.1"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "de"
-version: "2023-08-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/265.1/versions/1289/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/265.1/versions/1438/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13016"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Verwaltungsverfahren und die Verwaltungsrechtspflege \*
 
 (Verwaltungsrechtspflegegesetz, VRG)
 
-vom 08.02.1985 (Stand 01.08.2023)
+vom 08.02.1985 (Stand 01.01.2026)
 
 Der Landrat von Nidwalden,
 
@@ -492,6 +492,15 @@ beschliesst:
 
 <sup>2</sup> Durch den Entscheid erledigt die Behörde alle Anträge der Parteien.
 
+###### Art. 55a \* Präsidialentscheid
+
+<sup>1</sup> Präsidialentscheide sind durch die Vorsitzende oder den Vorsitzenden beziehungsweise die Stellvertretung zu erlassen.
+
+<sup>2</sup> Präsidialentscheide sind zulässig für:
+
+- 1. Verfahrensleitende Entscheide;
+- 2. Entscheide, die in der kantonalen Gesetzgebung der oder dem Vorsitzenden zugewiesen sind.
+
 ###### Art. 56 Inhalt
 
 <sup>1</sup> Der schriftliche Entscheid muss enthalten:
@@ -526,7 +535,7 @@ beschliesst:
 - 4. für Amtsstellen: der Amtsvorsteher oder sein Stellvertreter;
 - 5. für Verwaltungen von kantonalen oder kommunalen Anstalten: der Vorsitzende und der Schreiber.
 
-<sup>2</sup> Verfahrensleitende Entscheide und nicht selbständig anfechtbare Zwischenentscheide können durch den Vorsitzenden sowie in seinem Auftrag durch den Schreiber, den Sekretär oder den Sachbearbeiter unterzeichnet werden. \*
+<sup>2</sup> … \*
 
 ###### Art. 58 Eröffnung 1. ordentliche
 
@@ -1332,6 +1341,8 @@ A 1985, 183, 489
 | 12.02.2020 | 01.11.2020 | Art. 123 Abs. 1 | geändert | A 2020, 327, 2029 |
 | 29.03.2023 | 01.08.2023 | Art. 16 Abs. 1 | geändert | 2023-025 |
 | 29.03.2023 | 01.08.2023 | Art. 116 Abs. 2 | geändert | 2023-025 |
+| 23.10.2024 | 01.01.2026 | Art. 55a | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 57 Abs. 2 | aufgehoben | 2025-052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1363,7 +1374,9 @@ A 1985, 183, 489
 | Art. 52 Abs. 3 | 09.06.2010 | 01.01.2011 | aufgehoben | A 2010, 1031, 1575 |
 | Art. 53 | 09.06.2010 | 01.01.2011 | totalrevidiert | A 2010, 1031, 1575 |
 | Art. 54 Abs. 2, 4. | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
+| Art. 55a | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
 | Art. 57 Abs. 2 | 17.04.1990 | *keine Angabe* | geändert | A 1990, 678, 1211 |
+| Art. 57 Abs. 2 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
 | Art. 60a | 21.05.2014 | 01.01.2015 | eingefügt | A 2014, 874, 2227, 2228 |
 | Art. 60b | 21.05.2014 | 01.01.2015 | eingefügt | A 2014, 874, 2227, 2228 |
 | Art. 60b Abs. 2 | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
