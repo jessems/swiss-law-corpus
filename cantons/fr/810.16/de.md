@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.16"
 title: "Verordnung über die Gebühren des Amtes für Umwelt"
 lang: "de"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.16/versions/7433/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.16/versions/8372/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4581"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Gebühren des Amtes für Umwelt
 
-vom 20.12.2011 (Fassung in Kraft getreten am 01.01.2012)
+vom 20.12.2011 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -36,6 +36,8 @@ beschliesst:
 - c) Analysekosten;
 - d) Sekretariatskosten.
 
+<sup>2</sup> Für die vom Amt für Umwelt im Rahmen von Raumplanungsverfahren (Nutzungspläne und Baubewilligungen) erbrachten Leistungen findet die Verordnung über den Tarif der Gebühren und Verfahrenskosten im Bereich der Raumplanung und des Bauwesens Anwendung.
+
 ###### Art. 2
 
 <sup>1</sup> Für das Personal werden berechnet (pro Stunde):
@@ -49,7 +51,7 @@ beschliesst:
 
 <sup>2</sup> Der Stundentarif der Personalkosten wird jedes Jahr an den Landesindex der Konsumentenpreise angepasst, sofern sich dieser Index um mindestens 5 % (Referenzindex: November 2011 = 109,0 Pkt.) verändert hat.
 
-<sup>3</sup> Die Reisekosten betragen pauschal 50 Franken pro Fahrt.
+<sup>3</sup> Die Reisekosten betragen Fr. 0.74 pro Kilometer.
 
 ###### Art. 3
 
@@ -69,9 +71,9 @@ beschliesst:
 - b) die Amortisierungskosten für die Ausrüstung;
 - c) die Betriebskosten (Verbrauchsmaterial).
 
-<sup>2</sup> Sie betragen jedoch höchstens 600 Franken pro Parameter.
+<sup>2</sup> Sie betragen jedoch höchstens 750 Franken pro Parameter.
 
-<sup>3</sup> Multiparameteranalysen werden mit einer Maximalpauschale von 400 Franken pro Serie fakturiert.
+<sup>3</sup> Multiparameteranalysen werden mit einer Maximalpauschale von 500 Franken pro Serie fakturiert.
 
 <sup>4</sup> Zur Berechnung der Analysekosten werden die Kosten je nach der für jeden gemessenen Parameter angewandten Technik addiert.
 
@@ -84,7 +86,7 @@ beschliesst:
 
 ###### Art. 6
 
-<sup>1</sup> Bei Bewilligungsgesuchen beträgt die Gebühr mindestens 100 Franken.
+<sup>1</sup> Bei Bewilligungsgesuchen beträgt die Gebühr mindestens 150 Franken.
 
 ###### Art. 7
 
@@ -93,6 +95,10 @@ beschliesst:
 ###### Art. 8
 
 <sup>1</sup> Die Gebühren können in den vom Gesetz über die Verwaltungsrechtspflege vorgesehenen Fällen gekürzt oder erlassen werden.
+
+###### Art. 8a
+
+<sup>1</sup> Die Beträge werden jeweils am 1. Januar an den Landesindex der Konsumentenpreise angepasst, sofern im September der Anstieg des Index seit dem Inkrafttreten der Änderung vom 15. Dezember 2025 dieser Verordnung oder der letzten Anpassung 5 Punkte oder mehr beträgt (Referenzindex: Oktober 2025 = 107,2 Pkt.; Grundlage Dezember 2020 = 100 Pkt.).
 
 ###### Art. 9
 
@@ -123,9 +129,43 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 20.12.2011 | Erlass | Grunderlass | 01.01.2012 | 2011_155 |
+| 15.12.2025 | Art. 1 Abs. 2 | eingefügt | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 Abs. 1, a) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 Abs. 1, b) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 Abs. 1, c) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 Abs. 1, d) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 Abs. 1, e) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 Abs. 1, f) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 Abs. 3 | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 3 Abs. 1, a) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 3 Abs. 1, b) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 3 Abs. 1, c) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 3 Abs. 1, d) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 3 Abs. 1, e) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 4 Abs. 2 | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 4 Abs. 3 | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 6 Abs. 1 | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 8a | eingefügt | 01.01.2026 | 2025_109 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 20.12.2011 | 01.01.2012 | 2011_155 |
+| Art. 1 Abs. 2 | eingefügt | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 2 Abs. 1, a) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 2 Abs. 1, b) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 2 Abs. 1, c) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 2 Abs. 1, d) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 2 Abs. 1, e) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 2 Abs. 1, f) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 2 Abs. 3 | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 3 Abs. 1, a) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 3 Abs. 1, b) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 3 Abs. 1, c) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 3 Abs. 1, d) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 3 Abs. 1, e) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 4 Abs. 2 | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 4 Abs. 3 | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 6 Abs. 1 | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 8a | eingefügt | 15.12.2025 | 01.01.2026 | 2025_109 |
