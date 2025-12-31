@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.1/versions/8041/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.1/versions/8279/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-vom 16.11.1999 (Fassung in Kraft getreten am 01.01.2025)
+vom 16.11.1999 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -768,6 +768,8 @@ beschliesst:
 - a) die Strafverfolgungsbehörden über alles zu informieren, was auf ein Verbrechen oder Vergehen gegen Leib und Leben, die sexuelle Integrität oder die öffentliche Gesundheit schliessen lässt;
 - a1) die Polizei über jede konkrete Bedrohung im Sinne von Artikel 30f des Gesetzes vom 15. November 1990 über die Kantonspolizei, welche die physische, psychische oder sexuelle Integrität Dritter schwer beeinträchtigen könnte, zu informieren;
 - b) die Polizei über die Anwesenheit einer vermissten oder flüchtigen Person in ihren Räumlichkeiten zu informieren oder Angaben zu machen, mit denen die Person gefunden werden kann.
+- c) ihren Haftpflichtversicherer über das Eintreten eines Haftpflichtfalls zu informieren und ihm die für die Bearbeitung des Falls notwendigen Informationen zu übermitteln;
+- d) ihrer Rechtsanwältin oder ihrem Rechtsanwalt alle für die Bearbeitung eines Falles in Zusammenhang mit ihrer Tätigkeit als Gesundheitsfachperson notwendigen Informationen zu übermitteln.
 
 <sup>3</sup> Vorbehalten sind ausserdem weitere bundes- und kantonsrechtliche Bestimmungen über die Pflicht oder das Recht, eine Behörde zu informieren oder als Zeuge vor Gericht auszusagen.
 
@@ -818,9 +820,9 @@ beschliesst:
 
 ###### Art. 98 Schulen und Ausbildungsprogramme
 
-<sup>1</sup> Der Staat kann im Gesundheitssektor Schulen führen oder subventionieren, die den vorrangigen Zielen der kantonalen Gesundheitsplanung dienen. Desgleichen kann er Ausbildungs- oder Fortbildungsprogramme auf diesem Gebiet organisieren oder subventionieren.
+<sup>1</sup> Der Staat kann im Gesundheitssektor Schulen führen oder subventionieren, um dem Pflegebedarf der Bevölkerung beider Sprachregionen gerecht zu werden. Desgleichen kann er Ausbildungs- oder Weiterbildungsprogramme auf diesem Gebiet organisieren oder subventionieren.
 
-<sup>2</sup> Der Staatsrat wacht darüber, dass die Zahl der Ausbildungs- und Praktikumsplätze für die Berufe des Gesundheitswesens dem Bedarf des Kantons entspricht, wie er aus der kantonalen Gesundheitsplanung hervorgeht.
+<sup>2</sup> Der Staatsrat achtet darauf, dass die Zahl der Ausbildungs- und Praktikumsplätze für die Berufe des Gesundheitswesens den Pflegebedarf der Bevölkerung deckt.
 
 <sup>3</sup> Der Staatsrat legt die Kriterien und Modalitäten fest, nach denen die Schulen und Ausbildungs- und Fortbildungsprogramme subventioniert werden.
 
@@ -1224,7 +1226,7 @@ beschliesst:
 <sup>2</sup> Sie können diese Daten namentlich folgenden Stellen bekanntgeben:
 
 - a) anderen kantonalen, interkantonalen, eidgenössischen, ausländischen oder internationalen Behörden und Organen, wenn die Daten zur Erfüllung ihrer Aufgaben nötig sind;
-- b) privaten Organen oder Personen, wenn die Daten zur Erfüllung einer gesetzlich übertragenen Aufgabe oder einer gesetzlichen Pflicht nötig sind.
+- b) privaten Organen oder Personen, wenn die Daten zur Erfüllung einer gesetzlich übertragenen Aufgabe oder einer gesetzlichen Pflicht nötig sind, sowie einer Versicherung oder einer Rechtsanwältin oder einem Rechtsanwalt, wenn eine solche Bekanntgabe im Rahmen eines Haftpflichtverfahrens notwendig ist.
 
 <sup>3</sup> Die Direktion kann den Behörden und Organen nach Absatz 2 die Daten des Registers der Gesundheitsfachpersonen über ein Abrufverfahren, namentlich einen On-line-Zugriff, zugänglich machen.
 
@@ -1473,6 +1475,11 @@ BL/AGS 1999 f 430 / d 439
 | 07.02.2024 | Art. 16a | eingefügt | 01.01.2025 | 2024_055 |
 | 07.02.2024 | Art. 107 Abs. 2 | geändert | 01.01.2025 | 2024_055 |
 | 07.02.2024 | Art. 107 Abs. 4 | eingefügt | 01.01.2025 | 2024_055 |
+| 02.09.2025 | Art. 90a Abs. 2, c) | eingefügt | 01.01.2026 | 2025_068 |
+| 02.09.2025 | Art. 90a Abs. 2, d) | eingefügt | 01.01.2026 | 2025_068 |
+| 02.09.2025 | Art. 129 Abs. 2, b) | geändert | 01.01.2026 | 2025_068 |
+| 05.09.2025 | Art. 98 Abs. 1 | geändert | 01.01.2026 | 2025_070 |
+| 05.09.2025 | Art. 98 Abs. 2 | geändert | 01.01.2026 | 2025_070 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1587,6 +1594,8 @@ BL/AGS 1999 f 430 / d 439
 | Art. 90a | geändert | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 90a | Titel geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 90a Abs. 2, a1) | eingefügt | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 90a Abs. 2, c) | eingefügt | 02.09.2025 | 01.01.2026 | 2025_068 |
+| Art. 90a Abs. 2, d) | eingefügt | 02.09.2025 | 01.01.2026 | 2025_068 |
 | Art. 91 | geändert | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 92 | geändert | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 94 | geändert | 08.05.2009 | 01.04.2010 | 2009_051 |
@@ -1595,6 +1604,8 @@ BL/AGS 1999 f 430 / d 439
 | Art. 95 | geändert | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 96 | aufgehoben | 13.12.2007 | 01.01.2008 | 2007_135 |
 | Art. 98 | geändert | 30.03.2018 | 01.01.2018 | 2017_098a |
+| Art. 98 Abs. 1 | geändert | 05.09.2025 | 01.01.2026 | 2025_070 |
+| Art. 98 Abs. 2 | geändert | 05.09.2025 | 01.01.2026 | 2025_070 |
 | Art. 99 | geändert | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 99 | geändert | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 100 | geändert | 08.05.2009 | 01.04.2010 | 2009_051 |
@@ -1655,6 +1666,7 @@ BL/AGS 1999 f 430 / d 439
 | Abschnitt 9a | eingefügt | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 129 | geändert | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 129 | geändert | 16.11.2017 | 01.01.2018 | 2017_098 |
+| Art. 129 Abs. 2, b) | geändert | 02.09.2025 | 01.01.2026 | 2025_068 |
 | Art. 129a | eingefügt | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 129a | geändert | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 130 | aufgehoben | 16.11.2017 | 01.01.2018 | 2017_098 |
