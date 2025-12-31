@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/153"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen (TBDV)"
 short: "TBDV"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2017-153-20240201-de-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2017-153-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über Trinkwasser sowie Wasser in öffentlich <br>zugängl
 
 (TBDV)
 
-vom 16. Dezember 2016 (Stand am 1. Februar 2024)
+vom 16. Dezember 2016 (Stand am 1. Januar 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -134,9 +134,9 @@ Wasseraufbereitungs- und Duschanlagen müssen nach den anerkannten Regeln der Te
 
 ###### Art. 14 Anforderungen an das Personal in öffentlich zugänglichen Bädern
 
-<sup>1</sup> In jedem öffentlich zugänglichen Bad muss mindestens eine Person verfügbar sein, die über eine Fachbewilligung nach der Verordnung des EDI vom 28. Juni 2005[^15] über die Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern verfügt; ausgenommen sind Badeanlagen mit biologischer Wasseraufbereitung.
+<sup>1</sup> In jedem öffentlich zugänglichen Bad muss mindestens eine Person verfügbar sein, die über eine Fachbewilligung nach der Verordnung des EDI vom 28. November 2025[^15] über die Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern verfügt; ausgenommen sind Badeanlagen mit biologischer Wasseraufbereitung.[^16]
 
-<sup>2</sup> und <sup>3</sup> …[^16]
+<sup>2 und <sup>3</sup></sup> …[^17]
 
 # 4. Abschnitt: Nachführen der Anhänge
 
@@ -167,7 +167,7 @@ Anhang 1
 | Ziffer | Produkt | Parameter | Höchstwerte<br>KBE* | Analytische <br>Referenzmethode** | Bemerkungen |
 |---|---|---|---|---|---|
 | 1 | Trinkwasser |  |  |  |  |
-| 1.1 | an der Fassung, nicht aufbereitet | Aerobe, mesophile Keime Escherichia coli Enterokokken | 100/ml nn[^17]/100 ml nn/100 ml | EN ISO 6222 EN ISO 9308-1 EN ISO 7899-2 | Bebrütungstemperatur: 30 °C Bebrütungszeit: 72 Stunden |
+| 1.1 | an der Fassung, nicht aufbereitet | Aerobe, mesophile Keime Escherichia coli Enterokokken | 100/ml nn[^18]/100 ml nn/100 ml | EN ISO 6222 EN ISO 9308-1 EN ISO 7899-2 | Bebrütungstemperatur: 30 °C Bebrütungszeit: 72 Stunden |
 | 1.2 | nach der Aufbereitung | Escherichia coli Enterokokken | nn/100 ml nn/100 ml | EN ISO 9308-1 EN ISO 7899-2 |  |
 | 1.3 | im Verteilnetz, aufbereitet oder nicht aufbereitet | Aerobe, mesophile Keime Escherichia coli Enterokokken | 300/ml nn/100 ml nn/100 ml | EN ISO 6222 EN ISO 9308-1 EN ISO 7899-2 | Bebrütungstemperatur: 30 °C Bebrütungszeit: 72 Stunden |
 | 1.4 | in der Hausinstallation | Escherichia coli Enterokokken | nn/100 ml nn/100 ml | EN ISO 9308-1 EN ISO 7899-2 |  |
@@ -240,12 +240,12 @@ Anhang 2
 | Perfluoroctansulfonat (PFOS) | 0,3 | µg/l |  |
 | Perfluorhexansulfonat (PFHxS) | 0,3 | µg/l |  |
 | Perfluoroctansäure (PFOA) | 0,5 | µg/l |  |
-| Pestizide | 0,1 | µg/l | Als «Pestizide» gelten die in Artikel 2 Absatz 1 Buchstabe a der Verordnung des EDI vom 16. Dezember 2016[^18] über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH) definierten Wirkstoffe sowie die für das Trinkwasser relevanten Metaboliten. Der Höchstwert gilt für jedes einzelne Pestizid. Für Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid gilt ein Höchstwert von 0,030 µg/l. |
+| Pestizide | 0,1 | µg/l | Als «Pestizide» gelten die in Artikel 2 Absatz 1 Buchstabe a der Verordnung des EDI vom 16. Dezember 2016[^19] über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH) definierten Wirkstoffe sowie die für das Trinkwasser relevanten Metaboliten. Der Höchstwert gilt für jedes einzelne Pestizid. Für Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid gilt ein Höchstwert von 0,030 µg/l. |
 | Pestizide (Total) | 0,5 | µg/l | Als «Pestizide» gelten die in Artikel 2 Absatz 1 Buchstabe a VPRH definierten Wirkstoffe sowie die für das Trinkwasser relevanten Metaboliten. Der Begriff «Pestizide (Total)» bezeichnet die Gesamtheit aller im Rahmen des Kontrollverfahrens ermittelten und quantifizierten Pestizide. |
 | Phosphat | 1 | mg/l | Nur in warmem Trinkwasser; berechnet als Phosphor. |
 | Selen | 10 | µg/l |  |
 | Silber | 0,1 | mg/l |  |
-| Stoffe gemäss den Anhängen 2, 9 und 13 der Bedarfsgegenständeverordnung vom 16. Dezember 2016[^19] | SML/20 | mg/l | Die Konzentrationen von Stoffen für die Herstellung von Bedarfsgegenständen aus Kunststoff und Silikon sowie von Stoffen aus Lacken und Beschichtungen dürfen die spezifischen Migrationsgrenzwerte (SML) in den Anhängen 2, 9 und 13 der Bedarfsgegenständeverordnung geteilt durch 20 (SML<sub>Wasser</sub>=SML/20) nicht übersteigen, jedoch keinesfalls den Wert von 0,5 mg/l ausgedrückt als gesamter organischer Kohlenstoff (s. Anhang 3, gesamter organischer Kohlenstoff). Dieser Wert (0,5 mg/l) kommt auch bei Stoffen zur Anwendung, für die in den Anhängen 2, 9 und 13 der Bedarfsgegenständeverordnung keine spezifischen Migrationsgrenzwerte vorgesehen sind. |
+| Stoffe gemäss den Anhängen 2, 9 und 13 der Bedarfsgegenständeverordnung vom 16. Dezember 2016[^20] | SML/20 | mg/l | Die Konzentrationen von Stoffen für die Herstellung von Bedarfsgegenständen aus Kunststoff und Silikon sowie von Stoffen aus Lacken und Beschichtungen dürfen die spezifischen Migrationsgrenzwerte (SML) in den Anhängen 2, 9 und 13 der Bedarfsgegenständeverordnung geteilt durch 20 (SML<sub>Wasser</sub>=SML/20) nicht übersteigen, jedoch keinesfalls den Wert von 0,5 mg/l ausgedrückt als gesamter organischer Kohlenstoff (s. Anhang 3, gesamter organischer Kohlenstoff). Dieser Wert (0,5 mg/l) kommt auch bei Stoffen zur Anwendung, für die in den Anhängen 2, 9 und 13 der Bedarfsgegenständeverordnung keine spezifischen Migrationsgrenzwerte vorgesehen sind. |
 | Tetra- und Trichlorethylen | 10 | µg/l | Total Konzentrationen der spezifizierten Parameter. |
 | Tetrachlormethan | 2 | µg/l |  |
 | Trihalomethane (Total) THM | 50 | µg/l | Total von Chloroform, Bromoform, Dibromchlormethan und Bromdichlormethan. Eine Untersuchung des Trinkwassers im Verteilnetz ist nicht erforderlich, wenn die THM-Konzentration nach abgeschlossener Aufbereitung maximal 10 µg/l beträgt. |
@@ -266,7 +266,7 @@ Anhang 3
 | 2 Radioaktivität |  |  | Die Überwachung von Radon, Tritium oder der Gesamtdosis (RD) ist nicht notwendig, wenn mittels eines anderen repräsentativen Überwachungsprogramms oder anderer verlässlicher Untersuchungen gezeigt werden kann, dass die Werte von Radon, Tritium oder die RD nicht überschritten werden. |
 | Radon | ≤ 100 | Bq/l |  |
 | Tritium | ≤ 100 | Bq/l | Erhöhte Tritiumwerte können auf das Vorhandensein anderer künstlicher Radionuklide hindeuten. Liegt die Tritiumkonzentration über dem für sie festgelegten Parameterwert, so ist eine Analyse im Hinblick auf das Vorhandensein anderer künstlicher Radionuklide erforderlich. |
-| Richtwert Gesamtdosis (RD) nach Art. 1*a* der Kontaminantenverordnung vom 16. Dez. 2016[^20] | ≤ 0,1 | mSv/Jahr | Effektive Folgedosis (für die Aufnahme während eines Jahres) durch alle im Trinkwasser nachgewiesenen künstlichen und natürlichen Radionuklide unter Ausschluss von Tritium, Kalium-40, Radon und kurzlebigen Zerfallsprodukten von Radon. |
+| Richtwert Gesamtdosis (RD) nach Art. 1*a* der Kontaminantenverordnung vom 16. Dez. 2016[^21] | ≤ 0,1 | mSv/Jahr | Effektive Folgedosis (für die Aufnahme während eines Jahres) durch alle im Trinkwasser nachgewiesenen künstlichen und natürlichen Radionuklide unter Ausschluss von Tritium, Kalium-40, Radon und kurzlebigen Zerfallsprodukten von Radon. |
 
 Anhang 4
 
@@ -475,7 +475,7 @@ Anhang 5
 | Ziffer | Kategorie | Untersuchungskriterien | Höchstwerte<br>KBE* | Analytische Referenzmethode** |
 |---|---|---|---|---|
 | 1 | Wasser in Bädern | Aerobe, mesophile Keime | 1000/ml | EN ISO 6222 Bebrütungstemperatur: 30 °C Bebrütungszeit: 72 Stunden |
-|  |  | *Escherichia coli* | nn[^21]/100 ml | EN ISO 9308-1 |
+|  |  | *Escherichia coli* | nn[^22]/100 ml | EN ISO 9308-1 |
 |  |  | *Pseudomonas aeruginosa* | nn/100 ml | EN ISO 16266 |
 | 2 | Wasser in Badeanlagen mit biologischer Wasseraufbereitung | Enterokokken | 50/100 ml | EN ISO 7899-2 |
 |  |  | *Escherichia coli* | 100/100 ml | EN ISO 9308-1 |
@@ -543,7 +543,7 @@ Anhang 7
 | Ziffer | Kategorie | Untersuchungskriterien | Höchstwerte |
 |---|---|---|---|
 | 1 | Wasser in öffentlich zugänglichen Bädern |  |  |
-|  | Alle Bäder | Bromat | 0,2 mg/l [^22] |
+|  | Alle Bäder | Bromat | 0,2 mg/l [^23] |
 |  | Alle Bäder | Chlorat | 10 mg/l |
 |  | Alle Bäder | Ozon | 0,02 mg/l |
 |  | Freibäder | Harnstoff | 3 mg/l |
@@ -573,10 +573,11 @@ Anhang 7
 [^13]: SR 813.12
 [^14]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 843).
 [^15]: SR 814.812.31
-[^16]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2287).
-[^17]: nn: nicht nachweisbar
-[^18]: SR 817.021.23
-[^19]: SR 817.023.21
-[^20]: SR 817.022.15
-[^21]: nn: nicht nachweisbar
-[^22]: Aus Badewasseraufbereitung stammend, ohne Beeinträchtigung der Desinfektion.
+[^16]: Fassung gemäss Anhang 5 Ziff. II der V des EDI vom 28. Nov. 2025 über die Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern, in Kraft seit 1. Jan. 2026 (AS 2025 793).
+[^17]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2287).
+[^18]: nn: nicht nachweisbar
+[^19]: SR 817.021.23
+[^20]: SR 817.023.21
+[^21]: SR 817.022.15
+[^22]: nn: nicht nachweisbar
+[^23]: Aus Badewasseraufbereitung stammend, ohne Beeinträchtigung der Desinfektion.
