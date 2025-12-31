@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.1"
 title: "Gesetz über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/253385/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257006/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22285"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'organisation des autorités judiciaires et du Ministère public (LOJM)
-du 11.06.2009 (état au 01.01.2024)
+du 11.06.2009 (état au 01.01.2026)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -1750,6 +1750,21 @@ Dans les litiges relevant de la loi sur l'égalité, l'autorité de conciliation
 dans une composition de cinq membres. L'autorité appelée à statuer se compose d'un président ou d'une présidente et d'une représentation paritaire d'employeurs et d'employés des secteurs privé et public, l'ensemble des représentants et représentantes étant constitué d'un nombre égal d'hommes et de
 femmes.
 
+10.5 Installation provisoire des agences des autorités judiciaires
+régionales du Jura bernois dans l'arrondissement administratif de
+Biel/Bienne *
+Art. 88a *
+1
+Lors du transfert de la commune de Moutier au canton du Jura, l'agence du
+Tribunal régional du Jura bernois-Seeland (art. 81, al. 1) et celle de l'Autorité
+de conciliation du Jura bernois-Seeland (art. 84, al. 4) peuvent être installées
+pour une durée limitée dans l'arrondissement administratif de Biel/Bienne jusqu'à ce que les locaux nécessaires à leur implantation définitive dans le Jura
+bernois soient disponibles.
+
+161.1
+
+36
+
 11 Ministère public
 Art. 89 Composition
 1
@@ -1768,11 +1783,6 @@ f
 de procureurs ou procureures des mineurs.
 2
 Les deux langues officielles doivent être représentées de manière appropriée.
-
-161.1
-
-36
-
 Art. 90 Parquet général
 1
 Le Parquet général se compose du procureur général ou de la procureure générale ainsi que des procureurs généraux suppléants ou procureures générales suppléantes.
@@ -1796,15 +1806,28 @@ Art. 91 Ministères publics cantonaux
 Il existe pour l’ensemble du territoire cantonal trois ministères publics chargés
 chacun de l’un des domaines suivants:
 a
-b
 
 poursuite des infractions économiques,
+
+37
+
+161.1
+
+b
+
 tâches spéciales, en particulier la poursuite de la criminalité suprarégionale et de la polycriminalité,
 c
 affaires pénales des mineurs (Ministère public des mineurs).
 2
 Le Ministère public des mineurs dispose d’une agence dotée d’un service social dans chacune des régions judiciaires. L’agence du Jura bernois-Seeland a
 une antenne dans le Jura bernois.
+3
+
+Lors du transfert de la commune de Moutier au canton du Jura, l'antenne de
+l'agence du Jura bernois-Seeland du Ministère public des mineurs (al. 2) peut
+être installée pour une durée limitée dans l'arrondissement administratif de
+Biel/Bienne jusqu'à ce que les locaux nécessaires à son implantation définitive
+dans le Jura bernois soient disponibles. *
 Art. 92 Ministères publics régionaux
 1
 Il existe quatre ministères publics régionaux:
@@ -1817,19 +1840,19 @@ Jura bernois-Seeland,
 Emmental-Haute-Argovie,
 Berne-Mittelland,
 Oberland.
-
-37
-
-161.1
-
 2
-
 Le Ministère public du Jura bernois-Seeland est compétent sur le territoire
 des régions administratives du Jura bernois et du Seeland; les autres ministères publics régionaux sont compétents sur le territoire des régions administratives éponymes.
 3
 
 Le Ministère public du Jura bernois-Seeland est doté d’une agence dans le
 Jura bernois.
+4
+
+Lors du transfert de la commune de Moutier au canton du Jura, l'agence du
+Ministère public du Jura bernois-Seeland (al. 3) peut être installée pour une durée limitée dans l'arrondissement administratif de Biel/Bienne jusqu'à ce que
+les locaux nécessaires à son implantation définitive dans le Jura bernois soient
+disponibles. *
 Art. 93 Procureurs et procureures en chef
 1
 Chaque ministère public cantonal ou régional est dirigé par un procureur ou
@@ -1841,6 +1864,11 @@ Les procureurs et procureures en chef sont responsables du professionnalisme et 
 
 Ils peuvent donner des instructions aux procureurs et procureures qui leur
 sont subordonnés.
+
+161.1
+
+38
+
 4
 
 Ils peuvent se saisir des cas traités par les procureurs et procureures qui leur
@@ -1858,10 +1886,6 @@ Art. 94 Responsables des agences régionales du Ministère public des mineurs
 Le procureur ou la procureure des mineurs en chef désigne les responsables
 des agences régionales ainsi que leurs suppléants ou suppléantes parmi les
 procureurs et procureures des mineurs.
-
-161.1
-
-38
 
 12 Voies de droit
 Art. 95
@@ -1882,9 +1906,18 @@ de membres d’autorité à titre principal s’agissant de la fonction, du doma
 d’activité ou du statut, les dispositions de la législation sur le personnel relatives aux conséquences d’une non-réélection non fautive ne sont pas applicables si la personne concernée
 a
 
+8)
+
 est élue par le Grand Conseil à la fonction de juge ou nommée par le Parquet général à la fonction de procureur ou de procureure, ou de procureur
 ou de procureure des mineurs, et
+RSB 155.21
+
+39
+
+161.1
+
 b
+
 qu’elle occupe une nouvelle fonction comparable à la précédente s’agissant de la nature des activités et du traitement.
 3
 Lorsque les conditions énoncées à l’alinéa 2 ne sont pas remplies, la législation sur le personnel s’applique en principe en cas de non-réélection. Dans des
@@ -1892,15 +1925,6 @@ cas particuliers, le Conseil-exécutif peut s’écarter de cette réglementatio
 Art. 97 Greffiers et greffières des tribunaux des mineurs
 1
 Les greffiers et greffières en fonction dans un tribunal des mineurs au moment de l’entrée en vigueur de la présente loi sont éligibles à la charge de procureur ou de procureure des mineurs.
-
-8)
-
-RSB 155.21
-
-39
-
-161.1
-
 Art. 98 Budget du premier exercice
 1
 Le budget des autorités judiciaires et du Ministère public pour le premier exercice à compter de l’entrée en vigueur de la présente loi est préparé et adopté
@@ -1918,11 +1942,7 @@ Les actes législatifs suivants sont modifiés:
 6.
 7.
 8.
-9.
-10.
-11.
-12.
-13.
+
 9)
 
 Loi du 5 mai 1980 sur les droits politiques (LDP)9)
@@ -1934,12 +1954,6 @@ Loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)14)
 Loi du 16 mars 1998 sur les communes (LCo)15)
 Loi du 22 novembre 1989 sur la privation de liberté à des fins d'assistance
 et sur d'autres mesures de l'assistance personnelle (LPLA)16)
-Loi du 25 juin 2003 sur l'exécution des peines et mesures (LEPM)17)
-Loi du 26 mars 2002 sur le pilotage des finances et des prestations
-(LFP)18)
-Loi du 23 novembre 1999 sur la Commission des recours en matière fiscale (LCRF)19)
-Loi du 3 octobre 1965 sur l'expropriation20)
-Loi cantonale du 27 mars 2006 sur la circulation routière21)
 
 Abrogée par L du 5. 6. 2012 sur les droits politiques (LDP); RSB 141.1
 RSB 152.01
@@ -1955,22 +1969,18 @@ RSB 155.21
 RSB 170.11
 16)
 Abrogée par L du 1. 2. 2012 sur la protection de l'enfant et de l'adulte (LPEA), RSB 213.316
-17)
-RSB 341.1
-18)
-RSB 620.0
-19)
-RSB 661.611
-20)
-RSB 711.0
-21)
-RSB 761.11
 10)
 
 161.1
 
 40
 
+9. Loi du 25 juin 2003 sur l'exécution des peines et mesures (LEPM)17)
+10. Loi du 26 mars 2002 sur le pilotage des finances et des prestations
+(LFP)18)
+11. Loi du 23 novembre 1999 sur la Commission des recours en matière fiscale (LCRF)19)
+12. Loi du 3 octobre 1965 sur l'expropriation20)
+13. Loi cantonale du 27 mars 2006 sur la circulation routière21)
 14. Loi du 16 novembre 1989 sur la protection de l'air (LPAir)22)
 15. Loi du 6 juin 2000 portant introduction des lois fédérales sur l'assurancemaladie, sur l'assurance-accidents et sur l'assurance militaire
 (LiLAMAM) )23)
@@ -1994,15 +2004,25 @@ Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
 
 Berne, le 11 juin 2009
 
-22)
+17)
 
+RSB 341.1
+RSB 620.0
+19)
+RSB 661.611
+20)
+RSB 711.0
+21)
+RSB 761.11
+22)
 RSB 823.1
+23)
 RSB 842.11
 24)
 RSB 913.1
 25)
 RSB 122.20
-23)
+18)
 
 Au nom du Grand Conseil,
 la présidente: Bornoz Flück
@@ -2424,8 +2444,8 @@ Art. 17 al. 2
 Art. 17 al. 2a
 Art. 17 al. 4
 
-modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -2775,6 +2795,10 @@ Décision
 15.06.2022
 15.06.2022
 15.06.2022
+03.09.2024
+03.09.2024
+03.09.2024
+03.09.2024
 
 161.1
 Entrée en vigueur
@@ -2802,6 +2826,10 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Elément
 
@@ -2833,6 +2861,10 @@ Art. 18 al. 1, g
 Art. 18 al. 1, h
 Art. 18 al. 1, h, 1.
 Art. 18 al. 1, h, 2.
+Titre 10.5
+Art. 88a
+Art. 91 al. 3
+Art. 92 al. 4
 
 abrogé
 modifié
@@ -2858,6 +2890,10 @@ modifié
 modifié
 introduit
 introduit
+introduit
+introduit
+introduit
+introduit
 
 23-061
 23-061
@@ -2883,6 +2919,10 @@ introduit
 22-098
 22-098
 22-098
+25-014
+25-014
+25-014
+25-014
 
 161.1
 
@@ -3501,8 +3541,8 @@ modifié
 modifié
 modifié
 abrogé
-titre modifié
 modifié
+titre modifié
 introduit
 modifié
 modifié
@@ -3614,8 +3654,12 @@ Art. 85 al. 1
 Art. 86 al. 2
 Art. 87
 Art. 88 al. 3
+Titre 10.5
+Art. 88a
 Art. 89 al. 1, e
 Art. 90 al. 5
+Art. 91 al. 3
+Art. 92 al. 4
 
 14.06.2022
 20.11.2012
@@ -3639,8 +3683,12 @@ Art. 90 al. 5
 20.11.2012
 14.06.2022
 20.11.2012
+03.09.2024
+03.09.2024
 14.06.2022
 14.06.2022
+03.09.2024
+03.09.2024
 
 Entrée en vigueur
 01.01.2024
@@ -3665,8 +3713,12 @@ Entrée en vigueur
 01.06.2013
 01.01.2024
 01.06.2013
+01.01.2026
+01.01.2026
 01.01.2024
 01.01.2024
+01.01.2026
+01.01.2026
 
 Modification
 
@@ -3694,8 +3746,12 @@ modifié
 modifié
 abrogé
 modifié
+introduit
+introduit
 modifié
 modifié
+introduit
+introduit
 
 23-061
 13-23
@@ -3719,5 +3775,9 @@ modifié
 13-23
 23-061
 13-23
+25-014
+25-014
 23-061
 23-061
+25-014
+25-014
