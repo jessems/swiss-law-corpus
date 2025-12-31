@@ -3,203 +3,111 @@ jurisdiction: "NE"
 number: "933.103"
 title: "Arrêté d’exécution de l’ordonnance fédérale relative à la loi fédérale sur la protection contre les dangers liés au rayonnement non ionisant et au son"
 lang: "fr"
-version: "2023-05-03"
-source: "https://www.lexfind.ch/tolv/231076/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/933.103.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11140"
-format: "pdf"
+format: "portal-html"
 ---
 
-933.103
-3
-mai
-2023
-
-Arrêté
-d’exécution de l’ordonnance fédérale relative à la loi
-fédérale sur la protection contre les dangers liés au
-rayonnement non ionisant et au son (AO-LRNIS)
-
-État au
 3 mai 2023
 
+Arrêté d’exécution de l’ordonnance fédérale relative à la loi fédérale sur la protection contre les dangers liés au rayonnement non ionisant et au son (AO-LRNIS)
+
+[^1]
+
+État au 1<sup>er</sup> janvier 2026
+
 Le Conseil d’État de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la protection contre les dangers liés au rayonnement non
-ionisant et au son (LRNIS), du 16 juin 20171) ;
-vu l’ordonnance relative à la loi fédérale sur la protection contre les dangers liés
-au rayonnement non ionisant et au son (O-LRNIS), du 27 février 20192) ;
-sur la proposition du conseiller d'État, chef du Département du développement
-territorial et de l’environnement,
+
+vu la loi fédérale sur la protection contre les dangers liés au rayonnement non ionisant et au son (LRNIS), du 16 juin 2017[^2] ;
+
+vu l’ordonnance relative à la loi fédérale sur la protection contre les dangers liés au rayonnement non ionisant et au son (O-LRNIS), du 27 février 2019[^3] ;
+
+sur la proposition du conseiller d'État, chef du Département du développement territorial et de l’environnement,
+
 arrête :
 
-Département
+###### Article premier Département
 
-Article premier 1Le Département du développement territorial et de
-l'environnement (ci-après : le département) est chargé de l'exécution de la loi
-fédérale sur la protection contre les dangers liés au rayonnement non ionisant
-et au son (LRNIS), du 16 juin 2017, ainsi que de l’ordonnance du 27 février 2019
-y relative (O-LRNIS).
-Le service de l’énergie et de l’environnement (ci-après : le SENE) est l’organe
-cantonal d’exécution en matière de manifestations avec émissions sonores.
-2
+<sup>1</sup> Le Département du développement territorial et de l'environnement (ci-après : le département) est chargé de l'exécution de la loi fédérale sur la protection contre les dangers liés au rayonnement non ionisant et au son (LRNIS), du 16 juin 2017, ainsi que de l’ordonnance du 27 février 2019 y relative (O-LRNIS).
 
-3
+<sup>2</sup> Le service de l’énergie et de l’environnement (ci-après : le SENE) est l’organe cantonal d’exécution en matière de manifestations avec émissions sonores.
 
-Le service de la consommation et des affaires vétérinaires (ci-après : le SCAV)
-est l’organe cantonal d’exécution s’agissant de l’utilisation de produits et des
-mesures à prendre en cas d’exposition dangereuse pour la santé résultant des
-rayonnements non ionisants.
-4
+<sup>3</sup> Le service de la consommation et des affaires vétérinaires (ci-après : le SCAV) est l’organe cantonal d’exécution s’agissant de l’utilisation de produits et des mesures à prendre en cas d’exposition dangereuse pour la santé résultant des rayonnements non ionisants.
 
-Les services peuvent émettre des directives.
+<sup>4</sup> Les services peuvent émettre des directives.
 
-Service de
-l’énergie et de
-l’environnement
+###### Art. 2 Service de l’énergie et de l’environnement
 
-Art. 2 1Le SENE est compétent pour prendre toute décision en application de
-la LRNIS et de l’O-LRNIS en matière de manifestations avec émissions sonores.
-2
+<sup>1</sup> Le SENE est compétent pour prendre toute décision en application de la LRNIS et de l’O-LRNIS en matière de manifestations avec émissions sonores.
 
-Il est compétent notamment :
+<sup>2</sup> Il est compétent notamment :
 
-a) pour effectuer, conformément à l’O-LRNIS, toutes les mesures techniques de
-contrôle permettant de déterminer le niveau sonore ;
-b) pour ordonner à la personne responsable d'une manifestation de prendre
-immédiatement les mesures nécessaires pour limiter les immissions sonores
-ou les obligations en matière de protection du public (art. 19 et 20 O-LRNIS) ;
-3
+- a) pour effectuer, conformément à l’O-LRNIS, toutes les mesures techniques de contrôle permettant de déterminer le niveau sonore ;
+- b) pour ordonner à la personne responsable d'une manifestation de prendre immédiatement les mesures nécessaires pour limiter les immissions sonores ou les obligations en matière de protection du public (art. 19 et 20 O-LRNIS) ;
 
-En cas de contestation, les décisions communiquées oralement par le SENE
-en application de la lettre b ci-dessus sont confirmées par écrit dans les cinq
-jours. Le SENE transmet ses décisions au SCAV, lorsque celles-ci concernent
+<sup>3</sup> En cas de contestation, les décisions communiquées oralement par le SENE en application de la lettre *b* ci-dessus sont confirmées par écrit dans les cinq jours. Le SENE transmet ses décisions au SCAV, lorsque celles-ci concernent un établissement public ou une manifestation publique autorisés en vertu de la loi sur la police du commerce (LPCom), du 18 février 2014[^4].
 
-FO 2023 No 18
-1) RS 814.71
-2) RS 814.711
+<sup>4</sup> Si les conditions particulières d'une manifestation l'exigent, le SENE peut donner des directives à l'organisatrice ou l’organisateur, concernant, notamment, la position des sources sonores et la mise en place de barrières de sécurité pour éviter la présence du public dans des zones trop exposées aux immissions sonores.
 
-1
+###### Art. 3 Service de la consommation et des affaires vétérinaires
 
-933.103
-un établissement public ou une manifestation publique autorisés en vertu de la
-loi sur la police du commerce (LPCom), du 18 février 20143).
-4
+En application de l’article 27 de l’O-LRNIS, le SCAV est compétent pour réaliser les contrôles prévus en application des sections 1 et 2 O-LRNIS en matière de produits dangereux pour la santé et prendre toute décision y relative.
 
-Si les conditions particulières d'une manifestation l'exigent, le SENE peut
-donner des directives à l'organisatrice ou l’organisateur, concernant,
-notamment, la position des sources sonores et la mise en place de barrières de
-sécurité pour éviter la présence du public dans des zones trop exposées aux
-immissions sonores.
-Service de la
-consommation et
-des affaires
-vétérinaires
+###### Art. 4 Délégation aux communes
 
-Art. 3 En application de l’article 27 de l’O-LRNIS, le SCAV est compétent pour
-réaliser les contrôles prévus en application des sections 1 et 2 O-LRNIS en
-matière de produits dangereux pour la santé et prendre toute décision y relative.
+<sup>1</sup> à leur demande, le Conseil d'État peut déléguer aux communes qui disposent du personnel et du matériel spécialisé à cet effet tout ou partie des tâches de contrôle du niveau sonore des manifestations, sur leur territoire qui incombent normalement au SENE.
 
-Délégation aux
-communes
+<sup>2</sup> La surveillance du SENE demeure réservée.
 
-Art. 4 1À leur demande, le Conseil d'État peut déléguer aux communes qui
-disposent du personnel et du matériel spécialisé à cet effet tout ou partie des
-tâches de contrôle du niveau sonore des manifestations, sur leur territoire qui
-incombent normalement au SENE.
-2
+###### Art. 5 Contrôles
 
-La surveillance du SENE demeure réservée.
+En cas de violations constatées du niveau sonore moyen L<sub>Aeq1h</sub> par intervalle de 60 minutes octroyé, les résultats des contrôles effectués par les communes délégataires et, le cas échéant, par la police neuchâteloise ou le SCAV lorsqu’il exerce la surveillance des établissements publics et des manifestations, sont transmis au SENE pour décision.
 
-Contrôles
+###### Art. 6 Annonce
 
-Art. 5 En cas de violations constatées du niveau sonore moyen LAeq1h par
-intervalle de 60 minutes octroyé, les résultats des contrôles effectués par les
-communes délégataires et, le cas échéant, par la police neuchâteloise ou le
-SCAV lorsqu’il exerce la surveillance des établissements publics et des
-manifestations, sont transmis au SENE pour décision.
+Sous réserve des dispositions s’appliquant aux établissements publics et aux manifestations publiques, l’annonce au sens de l’article 20 O-LRNIS doit être formulée au moyen du formulaire établi par le SENE.
 
-Annonce
+###### Art. 7 Émoluments
 
-Art. 6 Sous réserve des dispositions s’appliquant aux établissements publics
-et aux manifestations publiques, l’annonce au sens de l’article 20 O-LRNIS doit
-être formulée au moyen du formulaire établi par le SENE.
+Les contrôles ou les prestations effectués par le SENE, le SCAV ou les communes délégataires, relevant une ou plusieurs non-conformités, sont soumis à la perception d'émoluments, conformément aux tarifs applicables en la matière.
 
-Émoluments
+###### Art. 8 Recours
 
-Art. 7 Les contrôles ou les prestations effectués par le SENE, le SCAV ou les
-communes délégataires, relevant une ou plusieurs non-conformités, sont
-soumis à la perception d'émoluments, conformément aux tarifs applicables en
-la matière.
+Les décisions des services peuvent faire l'objet d'un recours dans les 30 jours auprès du département, conformément aux dispositions de la loi sur l'organisation du Conseil d'État et de l'administration cantonale (LCE), du 22 mars 1983[^5] et de la loi sur la procédure administrative (LPA), du 18 mars 2025
 
-Recours
+[^6].
 
-Art. 8 Les décisions des services peuvent faire l'objet d'un recours dans les 30
-jours auprès du département, conformément aux dispositions de la loi sur
-l'organisation du Conseil d'État et de l'administration cantonale (LCE), du
-22 mars 19834) et de la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19795).
+###### Art. 9 Appareils de sonorisation et d’amplification du son : – a) installations
 
-Appareils de
-sonorisation et
-d’amplification du
-son :
-a) installations
+<sup>1</sup> L'installation d'un limiteur de son est examinée de cas en cas par le SENE ou la commune délégataire pour les établissements publics et les manifestations publiques.
 
-Art. 9 1L'installation d'un limiteur de son est examinée de cas en cas par le
-SENE ou la commune délégataire pour les établissements publics et les
-manifestations publiques.
-Sur réquisition du SENE ou de la commune délégataire, l’organisatrice ou
-l’organisateur leur transmet les données de l’enregistrement du niveau sonore
-visées à l’annexe 4, chiffre 3.2.3 de l’O-LRNIS.
-2
+  <sup>2</sup>Sur réquisition du SENE ou de la commune délégataire, l’organisatrice ou l’organisateur leur transmet les données de l’enregistrement du niveau sonore visées à l’annexe 4, chiffre 3.2.3 de l’O-LRNIS.
 
-3)
-4)
-5)
+###### Art. 10 b) contrôles
 
-2
+Sur la base des données transmises en application de l’article 9 ou lors de contrôles effectués sur place, le SENE ou la commune délégataire vérifie que les valeurs limites de l’O-LRNIS sont respectées.
 
-RSN 941.01
-RSN 152.100
-RSN 152.130
+###### Art. 11 Communication des décisions
 
-933.103
-b) contrôles
+<sup>1</sup> Toute décision prise par une autorité pénale du canton en vertu de la LRNIS doit être communiquée au SENE, au SCAV ainsi qu'au préposé de la commune délégataire concernée.
 
-Art. 10 Sur la base des données transmises en application de l’article 9 ou lors
-de contrôles effectués sur place, le SENE ou la commune délégataire vérifie que
-les valeurs limites de l’O-LRNIS sont respectées.
+<sup>2</sup> Si le SENE ou le SCAV en fait la demande, le dossier doit lui être soumis.
 
-Communication
-des décisions
+###### Art. 12 Abrogation
 
-Art. 11 1Toute décision prise par une autorité pénale du canton en vertu de la
-LRNIS doit être communiquée au SENE, au SCAV ainsi qu'au préposé de la
-commune délégataire concernée.
-2
+L'arrêté d'exécution de l'ordonnance fédérale sur la protection contre les nuisances sonores et les rayons laser lors de manifestations (AOSLa), du 9 décembre 2009[^7], est abrogé.
 
-Si le SENE ou le SCAV en fait la demande, le dossier doit lui être soumis.
+###### Art. 13 Entrée en vigueur et publication
 
-Abrogation
+<sup>1</sup> Le présent arrêté entre immédiatement en vigueur.
 
-Art. 12 L'arrêté d'exécution de l'ordonnance fédérale sur la protection contre
-les nuisances sonores et les rayons laser lors de manifestations (AOSLa), du 9
-décembre 20096), est abrogé.
+<sup>2</sup> Il fera l’objet d’une publication dans la Feuille officielle et sera inséré au Recueil de la législation neuchâteloise.
 
-Entrée en vigueur
-et publication
-
-Art. 13
-
-1
-
-Le présent arrêté entre immédiatement en vigueur.
-
-Il fera l’objet d’une publication dans la Feuille officielle et sera inséré au Recueil
-de la législation neuchâteloise.
-2
-
-6)
-
-FO 2009 N° 49
-
-3
+[^1]: FO 2023 No 18
+[^2]: RS 814.71
+[^3]: RS 814.711
+[^4]: RSN 941.01
+[^5]: RSN 152.100
+[^6]: RSN 152.130
+[^7]: FO 2009 N° 49
