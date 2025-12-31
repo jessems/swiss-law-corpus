@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "810.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/810.1/versions/2792/show_as_json"
+version: "2026-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/810.1/versions/3072/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17866"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz \*
 
 (GG)
 
-vom 03.12.2014 (Stand 01.07.2024)
+vom 03.12.2014 (Stand 01.01.2026)
 
 # 1. Allgemeines
 
@@ -84,7 +84,7 @@ vom 03.12.2014 (Stand 01.07.2024)
 - 1. die Überwachung der Orts- und Wohnhygiene sowie die Anordnung und den Vollzug gesundheitspolizeilicher Massnahmen auf ihrem Gebiet
 - 2. die Mütter- und Väterberatung, Kleinkinderberatung, Familien- und Erziehungsberatung, Jugendberatung, Paar- und Erwachsenenberatung, Suchtberatung sowie das Angebot weiterer vom Gesetz oder durch Leistungsvereinbarungen mit dem Kanton vorgesehener Beratungsstellen
 - 3. die zielgruppenorientierte Umsetzung von Gesundheitsförderungs- und Präventionsmassnahmen
-- 4. die ambulante Kranken- und Gesundheitspflege sowie die Hilfe und Betreuung zu Hause im Sinne von § 22 des Gesetzes über die Krankenversicherung (TG KVG)[^3]
+- 4. \* die ambulante Kranken- und Gesundheitspflege sowie die Hauswirtschaft und Betreuung zu Hause im Sinne von § 22 des Krankenversicherungsgesetzes (TG KVG)[^3]
 - 5. die stationäre Pflegeversorgung im Pflegeheim im Sinne von § 15 TG KVG ohne die stationäre Akut- und Übergangspflege
 - 6. das Bestattungswesen
 
@@ -557,6 +557,7 @@ vom 03.12.2014 (Stand 01.07.2024)
 | § 3 Abs. 5 | 10.01.2024 | 01.07.2024 | geändert | 3/2024 |
 | § 3a | 10.01.2024 | 01.07.2024 | eingefügt | 3/2024 |
 | § 5 Abs. 3 | 10.01.2024 | 01.07.2024 | geändert | 3/2024 |
+| § 7 Abs. 1, 4. | 07.05.2025 | 01.01.2026 | geändert | 20/2025 |
 | Titel 3.1. | 10.01.2024 | 01.07.2024 | geändert | 3/2024 |
 | § 8 | 10.01.2024 | 01.07.2024 | Titel geändert | 3/2024 |
 | § 8 Abs. 1 | 10.01.2024 | 01.07.2024 | geändert | 3/2024 |
