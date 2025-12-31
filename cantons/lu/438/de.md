@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 lang: "de"
-version: "2024-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/438/versions/4217/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/438/versions/4581/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10092"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern
 
-vom 14.12.2004 (Stand 01.08.2024)
+vom 14.12.2004 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -120,7 +120,7 @@ beschliesst:
 <sup>3</sup> Sie hat namentlich folgende Aufgaben: Sie
 
 - a. \* ist verantwortlich für die Vorbereitung, Durchführung und Überwachung der Aufnahme- und Abschlussprüfungen an Fachmittelschulen,
-- b. wählt auf Antrag der Schulleitung die Prüfungsexpertinnen und -experten und
+- b. \* bestimmt auf Antrag der Schulleitung die Prüfungsexpertinnen und -experten und
 - c. erlässt Weisungen über das Verfassen der selbständigen Abschlussarbeit und der Fachmaturitätsarbeit.
 
 <sup>4</sup> In personellen und betrieblichen Belangen ist für die Schulstandorte Baldegg und Sursee die Dienststelle Gymnasialbildung und für den Schulstandort Luzern die Dienststelle Berufs- und Weiterbildung zuständig. \*
@@ -464,6 +464,7 @@ G 2004 612
 | § 10 Abs. 1 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
 | § 10 Abs. 2 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
 | § 10 Abs. 3, a. | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
+| § 10 Abs. 3, b. | 18.11.2025 | 01.01.2026 | geändert | G 2025-084 |
 | § 10 Abs. 4 | 05.06.2018 | 01.08.2018 | eingefügt | G 2018-037 |
 | § 10a | 01.07.2008 | 01.08.2008 | eingefügt | G 2008 324 |
 | § 10a Abs. 1 | 05.06.2018 | 01.08.2018 | aufgehoben | G 2018-037 |
@@ -695,6 +696,7 @@ G 2004 612
 | 19.09.2023 | 01.08.2024 | § 16 Abs. 1<sup>ter</sup> | eingefügt | G 2023-081 |
 | 19.09.2023 | 01.08.2024 | § 16 Abs. 1<sup>quater</sup> | eingefügt | G 2023-081 |
 | 19.09.2023 | 01.08.2024 | Titel 4a | eingefügt | G 2023-081 |
+| 18.11.2025 | 01.01.2026 | § 10 Abs. 3, b. | geändert | G 2025-084 |
 
 [^1]: SRL Nr. 430
 [^2]: vgl. www.edk.ch, Rechtssammlung der EDK, Nr. 4.2.1.2
