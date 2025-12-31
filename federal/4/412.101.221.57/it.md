@@ -4,8 +4,8 @@ sr: "412.101.221.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/80"
 title: "Ordinanza della SEFRI del 20 dicembre 2010 sulla formazione professionale di base Addetta alle cure sociosanitarie/Addetto alle cure sociosanitarie con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/80/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2011-80-20240401-it-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/80/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2011-80-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Addetta alle cure sociosanitarie/<br>Addetto alle cure sociosanitarie con <br>certificato federale di formazione pratica (CFP)
 
-del 20 dicembre 2010 (Stato 1° aprile 2024)
+del 20 dicembre 2010 (Stato 1° gennaio 2026)
 
 | 86913 | Addetta alle cure sociosanitarie CFP/ Addetto alle cure sociosanitarie CFP Assistentin Gesundheit und Soziales EBA/ Assistent Gesundheit und Soziales EBA Aide en soins et accompagnement AFP |
 |---|---|
@@ -154,7 +154,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^14] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^14] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^15].
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -187,7 +187,7 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 
 <sup>3</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione.
 
-<sup>4</sup> I formatori documentano le prestazioni della persona in formazione nella formazione professionale pratica mediante controlli delle competenze durante il primo, il secondo e il terzo semestre[^15].
+<sup>4</sup> I formatori documentano le prestazioni della persona in formazione nella formazione professionale pratica mediante controlli delle competenze durante il primo, il secondo e il terzo semestre[^16].
 
 <sup>5</sup> I controlli delle competenze vengono espressi in note; esse confluiscono nel calcolo della nota dei luoghi di formazione di cui all’articolo 17 capoverso 4.
 
@@ -207,7 +207,7 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 - b. in un istituto di formazione autorizzato dal Cantone; o
 - c. al di fuori di un ciclo di formazione regolamentato, se
   - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
-  - 2. di tale esperienza professionale ha svolto almeno due anni impiegato all’80 per cento nel campo dell’addetto alle cure sociosanitarie CFP[^16];
+  - 2. di tale esperienza professionale ha svolto almeno due anni impiegato all’80 per cento nel campo dell’addetto alle cure sociosanitarie CFP[^17];
   - 3. rende verosimile il possesso dei requisiti per l’esame finale (art. 16).
 
 ###### Art. 15 Oggetto
@@ -218,9 +218,9 @@ Nelle procedure di qualificazione si deve dimostrare di aver acquisito le compet
 
 Nella procedura di qualificazione con esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
 
-- a. «lavoro pratico», sotto forma di lavoro pratico individuale con colloquio professionale della durata da tre a quattro ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali[^17];
-- b. «conoscenze professionali», della durata di due ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame si svolge in forma scritta[^18];
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^19].
+- a. «lavoro pratico», sotto forma di lavoro pratico individuale con colloquio professionale della durata da tre a quattro ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali[^18];
+- b. «conoscenze professionali», della durata di due ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame si svolge in forma scritta[^19];
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 9 aprile 2025[^20] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^21].
 
 ###### Art. 17 Superamento dell’esame finale, calcolo e ponderazione delle note
 
@@ -316,7 +316,7 @@ La Commissione ha i seguenti compiti:
 - a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 8 agli sviluppi economici, tecnologici, ecologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Gli adeguamenti devono essere approvati dai rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI;
 - b. richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa, segnatamente le competenze operative di cui all’articolo 4.
 
-# Sezione 11: Disposizioni finali[^20]
+# Sezione 11: Disposizioni finali[^22]
 
 ###### Art. 22 Disposizioni transitorie
 
@@ -334,19 +334,21 @@ La Commissione ha i seguenti compiti:
 [^2]: RS 412.101
 [^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^4]: RS 822.115
-[^5]: Nuovo testo giusta il n. I 111 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta la cifra I n. 111 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^6]: Versione del 15 set. 2011, in vigore dal 1° gen. 2012.
 [^7]: Versione del 15 set. 2011, in vigore dal 1° gen. 2012.
 [^8]: Versione del 15 set. 2011, in vigore dal 1° gen. 2012.
 [^9]: Versione del 15 set. 2011, in vigore dal 1° gen. 2012.
 [^10]: Versione del 15 set. 2011, in vigore dal 1° gen. 2012.
-[^11]: Nuovo testo giusta il n. II 111 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^11]: Nuovo testo giusta la cifra II n. 111 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
-[^13]: Introdotto con la mod. del 15 set. 2011, in vigore dal 1° gen. 2012 (RU 2011 5865).
-[^14]: RS 412.101.241.
-[^15]: Introdotto con la mod. del 15 set. 2011, in vigore dal 1° gen. 2012 (RU 2011 5865).
-[^16]: Introdotto con la mod. del 15 set. 2011, in vigore dal 1° gen. 2012 (RU 2011 5865).
-[^17]: Introdotto con la mod. del 15 set. 2011, in vigore dal 1° gen. 2012 (RU 2011 5865).
-[^18]: Introdotto con la mod. del 15 set. 2011, in vigore dal 1° gen. 2012 (RU 2011 5865).
-[^19]: RS 412.101.241
-[^20]: Introdotto con la mod. del 15 set. 2011, in vigore dal 1° gen. 2012 (RU 2011 5865).
+[^13]: Introdotto dalla mod. del 15 set. 2011, in vigore dal 1° gen. 2012 (RU 2011 5865).
+[^14]: RS 412.101.241
+[^15]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^16]: Introdotto dalla mod. del 15 set. 2011, in vigore dal 1° gen. 2012 (RU 2011 5865).
+[^17]: Introdotto dalla mod. del 15 set. 2011, in vigore dal 1° gen. 2012 (RU 2011 5865).
+[^18]: Introdotto dalla mod. del 15 set. 2011, in vigore dal 1° gen. 2012 (RU 2011 5865).
+[^19]: Introdotto dalla mod. del 15 set. 2011, in vigore dal 1° gen. 2012 (RU 2011 5865).
+[^20]: RS 412.101.241
+[^21]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^22]: Introdotto dalla mod. del 15 set. 2011, in vigore dal 1° gen. 2012 (RU 2011 5865).
