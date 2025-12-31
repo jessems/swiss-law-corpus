@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "700.11"
 title: "Verordnung zum Polizeigesetz"
 lang: "de"
-version: "2025-12-01"
-source: "https://www.lexfind.ch/tolv/256901/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257094/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3630"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Polizeigesetz * (Polizeiverordnung, PolV)
-Vom 9. Februar 1999 (Stand 1. Dezember 2025)
+Vom 9. Februar 1999 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und auf das Polizeigesetz vom 28.11.19962), *
@@ -2499,6 +2499,16 @@ Inhalt geändert
 
 GS 2025.063
 
+16.12.2025
+
+01.01.2026
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2025.078
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
@@ -4354,25 +4364,38 @@ Inhalt geändert
 
 GS 2025.063
 
+Anhang 1
+
+16.12.2025
+
+01.01.2026
+
+Inhalt geändert
+
+GS 2025.078
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
 
 SGS 700.11
 
-Stand: 01.12.2025
+Stand: 01.01.2026
+
 Anhang 1: Zuständigkeiten der Gemeinden gemäss § 6c
 § 7 Abs. 1 Bst. a Polizeigesetz
+
+Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren
+
 § 7 Abs. 1 Bst. b Polizeigesetz
+
+Kontrolle des fahrenden Verkehrs mit technischen Geräten ohne Anhaltung der Fahrzeuge
+im Ordnungsbussenverfahren
 
 § 7f ff. Polizeigesetz
 
-Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren
-Kontrolle des fahrenden Verkehrs mit technischen Geräten ohne
-Anhaltung der Fahrzeuge im Ordnungsbussenverfahren
-Führung einer Gemeindepolizei inklusive Kontrolle des ruhenden
-und fahrenden Verkehrs (Gemeindepolizeien können Fahrzeuge
-auch anhalten) sowie Ausstellen von Cannabis-Ordnungsbussen
+Führung einer Gemeindepolizei inklusive Kontrolle des ruhenden und fahrenden Verkehrs
+(Gemeindepolizeien können Fahrzeuge auch anhalten) sowie Ausstellen von CannabisOrdnungsbussen
 
 Liestal
 
@@ -4562,19 +4585,22 @@ NEIN
 
 SGS 700.11
 
-Stand: 01.12.2025
+Stand: 01.01.2026
+
 Anhang 1: Zuständigkeiten der Gemeinden gemäss § 6c
 § 7 Abs. 1 Bst. a Polizeigesetz
+
+Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren
+
 § 7 Abs. 1 Bst. b Polizeigesetz
+
+Kontrolle des fahrenden Verkehrs mit technischen Geräten ohne Anhaltung der Fahrzeuge
+im Ordnungsbussenverfahren
 
 § 7f ff. Polizeigesetz
 
-Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren
-Kontrolle des fahrenden Verkehrs mit technischen Geräten ohne
-Anhaltung der Fahrzeuge im Ordnungsbussenverfahren
-Führung einer Gemeindepolizei inklusive Kontrolle des ruhenden
-und fahrenden Verkehrs (Gemeindepolizeien können Fahrzeuge
-auch anhalten) sowie Ausstellen von Cannabis-Ordnungsbussen
+Führung einer Gemeindepolizei inklusive Kontrolle des ruhenden und fahrenden Verkehrs
+(Gemeindepolizeien können Fahrzeuge auch anhalten) sowie Ausstellen von CannabisOrdnungsbussen
 
 Waldenburg
 
@@ -4656,7 +4682,7 @@ NEIN
 NEIN
 NEIN
 NEIN
-NEIN
+JA
 NEIN
 JA
 NEIN
