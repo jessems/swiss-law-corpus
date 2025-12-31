@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "265.5"
 title: "Gesetz über die amtlichen Kosten"
 lang: "de"
-version: "2020-11-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/265.5/versions/855/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/265.5/versions/1439/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13014"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die amtlichen Kosten \*
 
 (Gebührengesetz, GebG)
 
-vom 27.06.2001 (Stand 01.11.2020)
+vom 27.06.2001 (Stand 01.01.2026)
 
 Der Landrat von Nidwalden,
 
@@ -33,7 +33,9 @@ beschliesst:
 
 ###### Art. 2 2. für Gemeinden, Gemeindeverbände sowie kantonale und kommunale selbstständige Anstalten
 
-<sup>1</sup> Die Art. 10–26 gelten auch für die Erhebung von amtlichen Kosten durch Gemeinden, Gemeindeverbände sowie kantonale und kommunale selbstständige Anstalten, soweit diese keine abweichenden Bestimmungen erlassen.
+<sup>1</sup> Die Art. 3-8 und Art. 10-26 gelten auch für die Erhebung von amtlichen Kosten durch Gemeinden, Gemeindeverbände sowie kantonale und kommunale öffentlich-rechtliche Anstalten, soweit diese keine abweichenden Bestimmungen erlassen. \*
+
+<sup>1a</sup> Der Gebührentarif gemäss Art. 9 gilt für Gemeinden, Gemeindeverbände sowie kantonale und kommunale öffentlich-rechtliche Anstalten, soweit der Kanton für die Regelung der Gebühren zuständig ist. \*
 
 <sup>2</sup> Der administrative Rat beziehungsweise die Verwaltungsbehörde der Gemeindeverbände und Anstalten nimmt die Aufgaben und Befugnisse wahr, welche die Gebührengesetzgebung dem Regierungsrat zuweist.
 
@@ -378,6 +380,8 @@ A 2001, 935, 1252
 | 27.05.2015 | 01.01.2016 | Erlasstitel | geändert | A 2015, 881, 1338 |
 | 27.05.2015 | 01.01.2016 | Art. 27 | aufgehoben | A 2015, 881, 1338 |
 | 12.02.2020 | 01.11.2020 | Art. 8 Abs. 4 | geändert | A 2020, 327, 2029 |
+| 23.10.2024 | 01.01.2026 | Art. 2 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 2 Abs. 1a | eingefügt | 2025-052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -385,6 +389,8 @@ A 2001, 935, 1252
 |---|---|---|---|---|
 | Erlass | 27.06.2001 | 01.01.2002 | Erstfassung | A 2001, 935, 1252 |
 | Erlasstitel | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
+| Art. 2 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 2 Abs. 1a | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
 | Art. 8 Abs. 4 | 12.02.2020 | 01.11.2020 | geändert | A 2020, 327, 2029 |
 | Art. 27 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
 
