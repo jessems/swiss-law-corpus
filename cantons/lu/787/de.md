@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "787"
 title: "Verordnung über die Schifffahrt"
 lang: "de"
-version: "2024-05-01"
-source: "https://www.lexfind.ch/tolv/239270/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257286/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11210"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 787
 Verordnung
 über die Schifffahrt
-vom 18. Februar 2011 (Stand 1. Mai 2024)
+vom 18. Februar 2011 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 58 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober
@@ -535,9 +535,7 @@ Die Zahl der Schiffe mit Verbrennungsmotoren ist auf 400 begrenzt.
 Zulassungsbewilligung
 Die Zulassungsbewilligung lautet auf die im Schiffsausweis eingetragene Person und
 ist nicht übertragbar. Davon ausgenommen ist die Übertragung auf den Ehegatten oder
-die Ehegattin, den eingetragenen Partner oder die eingetragene Partnerin oder auf eine
-einzelne Person innerhalb der Verwandtschaft in gerader Linie sowie im Bootsgewerbe
-mit Geschäftsübergabe.
+die Ehegattin, den eingetragenen Partner oder die eingetragene Partnerin, den Lebenspartner oder die Lebenspartnerin, der oder die mit der eingetragenen Person seit mindestens fünf Jahren ununterbrochen einen gemeinsamen Haushalt führt, oder auf eine einzelne Person innerhalb der Verwandtschaft in gerader Linie sowie im Boots- und Fischereigewerbe mit Geschäftsübergabe. *
 1
 
 2
@@ -552,12 +550,6 @@ anderes ersetzt, verfällt die Zulassungsbewilligung.
 
 Wird ein Halterwechsel nicht gemeldet und dadurch die Zulassungsbewilligung missbräuchlich verwendet, ist diese zu entziehen.
 
-§ 30
-
-Befristete Zulassung
-Motorlose, immatrikulationspflichtige Schiffe ohne Standplatz auf oder am Sempachersee können nach § 6 Absatz 2 befristet zugelassen werden.
-1
-
 11
 
 SR 747.201.3
@@ -565,6 +557,12 @@ SR 747.201.3
 10
 
 Nr. 787
+
+§ 30
+
+Befristete Zulassung
+Motorlose, immatrikulationspflichtige Schiffe ohne Standplatz auf oder am Sempachersee können nach § 6 Absatz 2 befristet zugelassen werden.
+1
 
 2
 
@@ -614,17 +612,14 @@ Die Verwendung von Drachensegelbrettern ist nordwestlich der Begrenzungslinie zw
 beim nördlichen Ortseingang Eich (Koordinaten 654 780/222 700) untersagt.
 1
 
+Nr. 787
+
+11
+
 2
 
 Auf dem übrigen Seegebiet ist ein Abstand von mindestens 300 m zum Ufer einzuhalten. Diese Uferzone darf nur auf dem kürzesten Weg zum Starten und Landen an geeigneten Orten befahren werden. Vorbehalten bleiben die Einschränkungen gemäss der
 Verordnung zum Schutz des Sempachersees und seiner Ufer vom 14. Februar 200312.
-12
-
-SRL Nr. 711c
-
-Nr. 787
-
-11
 
 § 33
 
@@ -669,6 +664,14 @@ Das Strassenverkehrsamt kann bei Vorliegen triftiger Gründe für die Schiffe de
 Berufsfischer Ausnahmen von den Höchstmassen und für Schiffe zum gewerbsmässigen
 Fahrschulunterricht Ausnahmen vom Höchstmass für feste Aufbauten bewilligen. *
 
+12
+
+SRL Nr. 711c
+
+12
+
+Nr. 787
+
 § 36
 
 Beschränkung der Schiffszahl
@@ -678,14 +681,7 @@ a.
 Schiffe mit bewilligtem Standplatz auf oder am See: 120 Schiffe mit Verbrennungsmotoren, 180 Segelschiffe,
 b.
 Schiffe ohne Standplatz auf oder am See: 20 in der Schweiz immatrikulierte Segelschiffe ohne Motor.
-1
-
-12
-
-Nr. 787
-
 2
-
 Die Beschränkung gilt nicht für
 a.
 motorlose Segelschiffe ohne Standplatz auf oder am See, die an einer Regatta teilnehmen,
@@ -696,15 +692,14 @@ Schiffe der Berufsfischer sowie Schiffe für Forschungszwecke und für öffentli
 Dienste,
 d.
 Ruderboote.
+1
 
 § 37
 
 Zulassungsbewilligung
 Die Zulassungsbewilligung lautet auf die im Schiffsausweis eingetragene Person und
 ist nicht übertragbar. Davon ausgenommen ist die Übertragung auf den Ehegatten oder
-die Ehegattin, den eingetragenen Partner oder die eingetragene Partnerin oder auf eine
-einzelne Person innerhalb der Verwandtschaft in gerader Linie sowie im Bootsgewerbe
-mit Geschäftsübergabe.
+die Ehegattin, den eingetragenen Partner oder die eingetragene Partnerin, den Lebenspartner oder die Lebenspartnerin, der oder die mit der eingetragenen Person seit mindestens fünf Jahren ununterbrochen einen gemeinsamen Haushalt führt, oder auf eine einzelne Person innerhalb der Verwandtschaft in gerader Linie sowie im Boots- und Fischereigewerbe mit Geschäftsübergabe. *
 1
 
 2
@@ -730,6 +725,10 @@ zusätzlichen Saisonbewilligung verkehren. *
 
 Das Fahren mit Flossen mit einer Seitenlänge von mehr als 2,5 m sowie deren vorübergehendes Stationieren und Verankern bedarf einer Bewilligung des Strassenverkehrsamtes. Die Flosse sind vor dem Einsatz durch dieses zu prüfen. *
 
+Nr. 787
+
+13
+
 § 39
 
 Warteliste
@@ -743,10 +742,6 @@ werdender Plätze Vorrang.
 3
 
 Die Bewilligungszusicherung verfällt, wenn innert sechs Monaten kein Schiff immatrikuliert wird.
-
-Nr. 787
-
-13
 
 § 40
 
@@ -782,9 +777,19 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 a.
 Verordnung über die Schiffahrt vom 11. Januar 198213,
-b.
-Interkantonale Verordnung über die Schiffahrt auf dem Zugersee vom 28. Dezember 195014.
 1
+
+13
+
+G 1982 32 (SRL Nr. 787)
+
+14
+
+Nr. 787
+
+b.
+
+Interkantonale Verordnung über die Schiffahrt auf dem Zugersee vom 28. Dezember 195014.
 
 § 42
 
@@ -795,19 +800,6 @@ Interkantonale Verordnung über die Schiffahrt auf dem Zugersee vom 28. Dezember
 Übergangsbestimmungen
 Für ausserkantonale Bewerberinnen und Bewerber, die vor Inkrafttreten dieser Verordnung auf einer Warteliste aufgeführt waren, bleibt der Besitzstand beim Rang gewahrt.
 1
-
-13
-14
-15
-
-G 1982 32 (SRL Nr. 787)
-V XIV 530 (SRL Nr. 795)
-Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
-betreffend Fremdänderungen aus dem Erlass entfernt.
-
-14
-
-Nr. 787
 
 2
 
@@ -825,11 +817,17 @@ Beschränkungen einzuhalten.
 § 44
 1
 
+14
+15
+
 16
 
 Inkrafttreten
 Die Verordnung tritt am 1. März 2011 in Kraft. Sie ist zu veröffentlichen.
 
+V XIV 530 (SRL Nr. 795)
+Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
+betreffend Fremdänderungen aus dem Erlass entfernt.
 SR 747.201.3
 
 Nr. 787
@@ -862,12 +860,14 @@ Titel 1.5
 § 23 Abs. 3
 § 25 Abs. 2
 § 27 Abs. 1, f.
+§ 29 Abs. 1
 § 32a
 § 35 Abs. 1, b.
 § 35 Abs. 1, c.
 § 35 Abs. 1, d.
 § 35 Abs. 2
 § 35 Abs. 3
+§ 37 Abs. 1
 § 38
 § 38 Abs. 1
 § 38 Abs. 2
@@ -903,12 +903,14 @@ Beschlussdatum
 19.01.2016
 19.01.2016
 12.03.2024
+09.12.2025
 19.01.2016
 12.03.2024
 26.11.2019
 26.11.2019
 26.11.2019
 26.11.2019
+09.12.2025
 26.11.2019
 26.11.2019
 26.11.2019
@@ -944,12 +946,14 @@ Inkrafttreten
 15.02.2016
 15.02.2016
 01.05.2024
+01.01.2026
 15.02.2016
 01.05.2024
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2026
 01.01.2020
 01.01.2020
 01.01.2020
@@ -985,10 +989,12 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 Titel geändert
@@ -1026,12 +1032,14 @@ G 2024-013
 G 2016 1
 G 2016 1
 G 2024-013
+G 2025-101
 G 2016 1
 G 2024-013
 G 2019-067
 G 2019-067
 G 2019-067
 G 2019-067
+G 2025-101
 G 2019-067
 G 2019-067
 G 2019-067
@@ -1087,6 +1095,8 @@ Beschlussdatum
 12.03.2024
 12.03.2024
 12.03.2024
+09.12.2025
+09.12.2025
 
 Inkrafttreten
 01.03.2011
@@ -1128,6 +1138,8 @@ Inkrafttreten
 01.05.2024
 01.05.2024
 01.05.2024
+01.01.2026
+01.01.2026
 
 Element
 Erlass
@@ -1169,6 +1181,8 @@ Titel 1.5
 § 27 Abs. 1, f.
 § 35 Abs. 1, b.
 § 40 Abs. 2bis
+§ 29 Abs. 1
+§ 37 Abs. 1
 
 Änderung
 Erstfassung
@@ -1210,6 +1224,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2011 87
@@ -1251,3 +1267,5 @@ G 2024-013
 G 2024-013
 G 2024-013
 G 2024-013
+G 2025-101
+G 2025-101
