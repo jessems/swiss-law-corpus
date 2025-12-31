@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "854.351.3"
 title: "Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee"
 lang: "de"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/238141/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15385"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Ausführungsbestimmungen über die Fischerei im Zürichsee und
 Obersee
-vom 13. Juli 2007 (Stand 1. Februar 2019)
+vom 13. Juli 2007 (Stand 1. Januar 2026)
 
 Die Fischereikommission für den Zürichsee, Linthkanal und Walensee,
 gestützt auf die Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und
@@ -79,8 +79,8 @@ Schonzeiten
 Es gelten folgende Schonzeiten:2
 a) Forellen: 01.10.–25.12.
 b) Seesaibling: 01.10.–25.12.
-c) Äsche: 01.01.–30.04.
-d) Felchen (alle Rassen): 20.11.–31.12.
+c)* ganzjährig geschützt
+d)* Felchenartige: 20.11.–31.12.
 e)* …
 1
 
@@ -92,7 +92,7 @@ Die gefangenen Fische müssen von der Kopfspitze bis zum Ende der Schwanzflosse 
 a) Forellen: 40 cm
 b) Seesaibling: 25 cm
 c) Äsche: 32 cm
-d) Felchen (alle Rassen): 25 cm
+d)* Felchenartige: 25 cm
 e)* …
 1
 
@@ -141,7 +141,7 @@ sind und die aus dem Zürichsee und Obersee stammen.
 
 Köderfischfang
 
-Die Verwendung von Köderfischreuse oder Köderfischflasche sowie einem Senknetz mit einer maximalen Netzfläche von 1 m² ist nur Patentinhabern erlaubt.
+Die Verwendung von Köderfischreuse oder Köderfischflasche ist nur Patentinhaberinnen und Patentinhabern erlaubt. Die Verwendung des Senknetzes ist verboten.*
 1
 
 2
@@ -156,7 +156,8 @@ C. Angelfischerei
 Freiangelfischerei
 
 Vom Ufer aus darf ohne Patent mit einer Angelrute oder einer Schnur mit einem
-einzigen Köder mit einfachem Haken gefischt werden. Erlaubt sind natürliche Köder, Lebensmittel sowie künstliche Fliegen. Ausgenommen sind Köderfische. Fliegen dürfen maximal Hakengrösse 8 aufweisen.
+einzigen Köder mit einfachem Haken gefischt werden. Erlaubt sind natürliche Köder, Lebensmittel sowie künstliche Fliegen mit der Fliegenrute. Ausgenommen
+sind Köderfische. Fliegen dürfen maximal Hakengrösse 8 aufweisen.*
 1
 
 § 11
@@ -168,13 +169,11 @@ a) Ufer- und Bootspatente für ihr Kantonsgebiet.
 b) Jahres-Zusatzpatent «Zürichsee+». Dieses Patent berechtigt zur Fischerei im
 Zürichsee und Obersee (ohne private Fischereirechte). Die Kantone legen die
 Ausgabemodalitäten und den Preis in gegenseitiger Absprache fest.
-c) Gast-Jahrespatent. Dieses Zusatzpatent berechtigt den Bootsfischer dazu,
-einen Gast unter seiner Aufsicht ohne zusätzliches Gerät bei gleich bleibenden
-Tagesfanglimiten mitfischen zu lassen.
+c)* Gastpatent. Dieses Zusatzpatent berechtigt die Bootsfischerin oder den Bootsfischer mit Jahrespatent dazu, einen Gast unter Aufsicht ohne zusätzliches Gerät bei gleich bleibenden Tagesfanglimiten mitfischen zu lassen.
 1
 
-Personen vom vollendeten 10. bis zum vollendeten 16. Altersjahr erhalten Patente aller Kategorien zu einem reduzierten Preis. Bis zum vollendeten 14. Altersjahr dürfen sie vom Boot aus nur in Begleitung eines erwachsenen Patentinhabers
-fischen.
+Für Jugendliche werden Patente zum reduzierten Preis angeboten. Bis zum
+vollendeten 14. Altersjahr dürfen sie vom Boot aus nur in Begleitung einer erwachsenen Patentinhaberin oder eines erwachsenen Patentinhabers fischen.*
 2
 
 § 12
@@ -182,23 +181,25 @@ fischen.
 Fanggeräte und Hilfsmittel
 
 Für die patentpflichtige Fischerei sind folgende Fanggeräte und Hilfsmittel erlaubt:
-a) ein Köder pro Schnur/Zügel (Ausnahme: Hegene);
+a)* bis zu fünf Köder pro Schnur/Zügel;
 b) höchstens drei Einzel- oder Mehrfachhaken pro Köder;
-c) Mehrfachhaken (Zwillinge und Drillinge) ohne Widerhaken;
-d) die Hegene mit höchstens fünf Ködern mit Einfachhaken;
-e) Feumer (Kescher);
-f) Fischortungsgeräte;
+c)* Mehrfachhaken (Zwillinge und Drillinge) ohne Widerhaken, Einfachhaken
+mit Widerhaken dürfen nur durch Personen mit Sachkundenachweis verwendet werden;
 1
 
 3
 
 854.351.3
+d)* Montagen mit mehr als einem Köder pro Schnur/Zügel dürfen nur mit Einfachhaken bestückt sein;
+e) Feumer (Kescher);
+f) Fischortungsgeräte;
 g) Fanggeräte für den Köderfischfang gemäss § 9.
 § 13
 
 Beschränkung der Fanggeräte
 
-Für die patentpflichtige Fischerei dürfen verwendet werden (pro Fischereiberechtigten):
+Für die patentpflichtige Fischerei dürfen verwendet werden (pro Patentinhaberin
+oder Patentinhaber):*
 a) Für die Uferfischerei: Zwei Ruten oder Schnüre (keine zusätzliche Freiangel).
 b) Vom stehenden Boot: Drei Ruten oder Schnüre.
 c)* Bei der Schleppangelfischerei: Zehn Köder. Der Abstand von seitlichen Auslegern (Seehunde u. ä.) zum Boot darf höchstens 40 m betragen; seitliche Ausleger dürfen vom kalendarischen Sonnenaufgang bis Sonnenuntergang eingesetzt werden. Die Verwendung von seitlichen Auslegern ist im Seegebiet unterhalb der Linie vom Schiffsteg Zürichhorn bis zur Schiffswerft Wollishofen
@@ -211,10 +212,11 @@ Schleppangel fischen, in der inneren Uferzone parallel zum Ufer fahren.
 
 Fangzahlbeschränkung
 
-Angelfischer dürfen pro Tag höchstens folgende Anzahl Fische fangen:5
+Angelfischerinnen und Angelfischer dürfen pro Tag höchstens folgende Anzahl
+Fische fangen:5*
 a) Forellen: 4 Stück
-b) Felchen (alle Arten): 10 Stück
-c) Seesaibling: 10 Stück
+b)* Felchenartige: 10 Stück
+c)* Seesaibling: 5 Stück
 d) Hecht: 5 Stück
 e) Egli: 50 Stück
 1
@@ -224,8 +226,23 @@ e) Egli: 50 Stück
 Behandlung gefangener Fische
 
 Untermassige Fische oder solche, die während ihrer Schonzeit gefangen werden,
-sind sofort sorgfältig und mit nassen Händen ins Gewässer zurückzusetzen.
+sind sofort sorgfältig und mit nassen Händen ins Gewässer zurückzusetzen. Fische, die nicht zurückgesetzt werden, sind unmittelbar nach dem Fang fachgerecht
+zu töten.*
 1
+
+4
+5
+
+4
+
+SR 747.201.1.
+Im ursprünglichen Erlasstext war die tabellarische Auflistung nicht mit Aufzählungszeichen
+versehen. Die Buchstaben wurden im September 2013 aus technischen Gründen hinzugefügt.
+
+854.351.3
+2
+
+Die Hälterung lebender Fische ist nicht gestattet.*
 
 § 16
 
@@ -236,20 +253,6 @@ a) während der Sommerzeit von 4.00 bis 23.00 Uhr;
 b) während der Winterzeit von 5.00 bis 22.00 Uhr.
 1
 
-4
-5
-6
-
-4
-
-SR 747.201.1.
-Im ursprünglichen Erlasstext war die tabellarische Auflistung nicht mit Aufzählungszeichen
-versehen. Die Buchstaben wurden im September 2013 aus technischen Gründen hinzugefügt.
-Im ursprünglichen Erlasstext war die tabellarische Auflistung nur mit Gedankenstrichen als
-Aufzählungszeichen versehen. Die Buchstaben wurden im September 2013 aus technischen
-Gründen hinzugefügt.
-
-854.351.3
 § 17
 
 Ausweispflicht
@@ -269,8 +272,7 @@ Die Fischer führen gemäss Weisung der Kantone eine Fangstatistik.
 
 Rücksichtnahme
 
-Angelfischer haben von ausgelegten Berufsfischer-Netzen einen Abstand von 50
-Metern einzuhalten. Der Berufsfischer hat das Platzvorrecht vor dem Angelfischer.
+Angelfischerinnen und Angelfischer haben von ausgelegten Berufsfischerei-Netzen einen Abstand von 50 Metern einzuhalten. Berufsfischerinnen und Berufsfischer haben das Platzvorrecht vor Angelfischerinnen und Angelfischern.*
 1
 
 D. Berufsfischerei
@@ -278,10 +280,38 @@ D. Berufsfischerei
 
 (4.)
 
-Sachkundenachweis
+Sachkundenachweis und Zuschlagskriterien*
 
-Bewerber für eine Bewilligung zur Netzfischerei müssen einen Sachkundenachweis erbringen. Die Fischereikommission legt die Anforderungen fest.
+Neue Bewerberinnen und Bewerber für eine Bewilligung zur Netzfischerei müssen folgende Ausbildungsnachweise erbringen: Sachkundenachweis Fischerei und
+eine fachspezifische berufsunabhängige Ausbildung sowie mindestens zwei Jahre
+praktische Erfahrung in einem verarbeitenden Berufsfischereibetrieb.*
 1
+
+Bewerben sich mehrere Personen, welche die Vergabekriterien für Berufsfischereiberechtigungen vollständig erfüllen, um eine Berechtigung, werden Bewerberinnen und Bewerber mit den meisten erfüllten Zuschlagskriterien berücksichtigt.
+Der Zuschlag erfolgt absteigend gewichtet anhand folgender Kriterien:*
+a) Bisherige Inhaberinnen und Inhaber eines Berufsfischereipatents aus einem
+der Konkordatskantone;
+b) Bewerberinnen und Bewerber mit Wohnsitz in kurzer Distanz zum Zürichoder Obersee;
+2
+
+6
+
+Im ursprünglichen Erlasstext war die tabellarische Auflistung nur mit Gedankenstrichen als
+Aufzählungszeichen versehen. Die Buchstaben wurden im September 2013 aus technischen
+Gründen hinzugefügt.
+
+5
+
+854.351.3
+c)
+
+Bewerberinnen und Bewerber, welche die Fischerei hauptberuflich ausüben
+wollen;
+d) Bewerberinnen und Bewerber, die nicht älter als 65-jährig sind;
+e) Bewerberinnen und Bewerber, die nicht bereits eine Berufsfischereiberechtigung in einem anderen der Konkordatskantone besitzen.
+Bei knappen Entscheiden erfolgt die Vergabe an diejenige Person, die insgesamt
+nach Ansicht der Fischereikommission für den Zürichsee, Linthkanal und Walensee zur Gewährleistung einer nachhaltigen Fischerei und Bewirtschaftung am besten Gewähr leistet.*
+3
 
 § 21
 
@@ -301,7 +331,8 @@ Die erteilten Bewilligungen werden der Fischereikommission mitgeteilt.
 
 Fangstatistik
 
-Die Berufsfischer führen gemäss Weisung der Kantone eine tägliche Fangstatistik. Die Formulare sind jeden Monat an den zuständigen Fischereiaufseher abzuliefern.
+Die Berufsfischerinnen und Berufsfischer führen gemäss Weisung der Kantone
+oder des Sekretariats eine tägliche Fangstatistik.*
 1
 
 § 23
@@ -314,21 +345,21 @@ Berufsfischers ausüben. Für Auszubildende können die Kantone Ausnahmen von
 dieser Regelung gewähren.
 1
 
-7
-
-Im ursprünglichen Erlasstext war die tabellarische Auflistung nur mit Gedankenstrichen als
-Aufzählungszeichen versehen. Die Buchstaben wurden im September 2013 aus technischen
-Gründen hinzugefügt.
-
-5
-
-854.351.3
 Der zuständige Fischereiaufseher kann auf Gesuch hin nach Rücksprache mit
 dem Sekretariat der Fischereikommission in begründeten Fällen eine zeitlich befristete Stellvertretung bewilligen oder bei unhervorgesehener Abwesenheit des
 Berufsfischers, dessen Gehilfen oder einem anderen Berufsfischer das Einholen der
 Geräte gestatten.
 2
 
+7
+
+6
+
+Im ursprünglichen Erlasstext war die tabellarische Auflistung nur mit Gedankenstrichen als
+Aufzählungszeichen versehen. Die Buchstaben wurden im September 2013 aus technischen
+Gründen hinzugefügt.
+
+854.351.3
 § 24
 
 Fischereizeiten
@@ -373,19 +404,10 @@ Berufsfischergeräte dürfen nur durch Berechtigte ausgelegt und gehoben werden.
 § 26
 1
 
-8
-
-6
-
 Netz- und Reusenmarkierungen
 
 Die Gerätschaften sind gemäss Vorgaben in Anhang IV deutlich zu markieren.
 
-Im ursprünglichen Erlasstext war die tabellarische Auflistung nur mit Gedankenstrichen als
-Aufzählungszeichen versehen. Die Buchstaben wurden im September 2013 aus technischen
-Gründen hinzugefügt.
-
-854.351.3
 § 27
 
 Behandlung geschonter Fische
@@ -394,11 +416,21 @@ Mit Netzen gefangene Fische, die nicht mehr lebensfähig sind, sind anzulanden
 und zu töten.
 1
 
+8
+
+Im ursprünglichen Erlasstext war die tabellarische Auflistung nur mit Gedankenstrichen als
+Aufzählungszeichen versehen. Die Buchstaben wurden im September 2013 aus technischen
+Gründen hinzugefügt.
+
+7
+
+854.351.3
 § 28
 
-Beizug der Berufsfischer
+Beizug der Berufsfischerinnen und Berufsfischer*
 
-Die Berufsfischer können zur Mithilfe bei Bewirtschaftungsmassnahmen verpflichtet werden.
+Die Berufsfischerinnen und Berufsfischer können bei Bedarf unentgeltlich zu Bestandesregulierungen, zu Laichfischfängen und zu Monitoringarbeiten für wissenschaftliche Erhebungen verpflichtet werden, sofern der Betrieb dadurch nicht in
+unzumutbarer Weise beeinträchtigt wird.*
 1
 
 5. Schlussbestimmungen
@@ -430,61 +462,178 @@ Kantone Zürich, Schwyz und St.Gallen veröffentlicht.
 
 9
 
-nGS 29–96 (sGS 854.351.3).
+8
 
-7
+nGS 29–96 (sGS 854.351.3).
 
 854.351.3
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+§ 4, Abs. 1, c)
+§ 4, Abs. 1, d)
 § 4, Abs. 1, e)
+§ 5, Abs. 1, d)
 § 5, Abs. 1, e)
+§ 9, Abs. 1
+§ 10, Abs. 1
+§ 11, Abs. 1, c)
+§ 11, Abs. 2
+§ 12, Abs. 1, a)
+§ 12, Abs. 1, c)
+§ 12, Abs. 1, d)
+§ 13, Abs. 1
 § 13, Abs. 1, c)
+§ 14, Abs. 1
+§ 14, Abs. 1, b)
+§ 14, Abs. 1, c)
+§ 15, Abs. 1
+§ 15, Abs. 2
+§ 19, Abs. 1
+§ 20
+§ 20, Abs. 1
+§ 20, Abs. 2
+§ 20, Abs. 3
+§ 22, Abs. 1
+§ 28
+§ 28, Abs. 1
 Anhang lll
+Anhang V
 
 Änderungstyp
 Grunderlass
-aufgehoben
+geändert
+geändert
 aufgehoben
 geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
 Inhalt geändert
+eingefügt
 
 nGS-Fundstelle
 43–43
+2025-052
+2025-052
 2017-069
+2025-052
 2017-069
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
 2017-069
-2019-017
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
 
 Erlassdatum
 13.07.2007
+16.06.2025
+16.06.2025
 16.06.2017
+16.06.2025
 16.06.2017
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
 16.06.2017
-14.06.2018
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
 
 Vollzugsbeginn
 01.01.2008
+01.01.2026
+01.01.2026
 01.01.2018
+01.01.2026
 01.01.2018
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.01.2018
-01.02.2019
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
-Änderungstyp
-Grunderlass
-aufgehoben
-aufgehoben
-geändert
-Inhalt geändert
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
 
-nGS-Fundstelle
-43–43
-2017-069
-2017-069
-2017-069
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+2025-052
 2019-017
+2025-052
+
+16.06.2025
+14.06.2018
+16.06.2025
+
+01.01.2026
+01.02.2019
+01.01.2026
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -492,23 +641,181 @@ Erlassdatum
 16.06.2017
 16.06.2017
 16.06.2017
-14.06.2018
-
-8
 
 Vollzugsbeginn
 01.01.2008
 01.01.2018
 01.01.2018
 01.01.2018
-01.02.2019
 
 Bestimmung
 Erlass
 § 4, Abs. 1, e)
 § 5, Abs. 1, e)
 § 13, Abs. 1, c)
+
+Änderungstyp
+Grunderlass
+aufgehoben
+aufgehoben
+geändert
+
+nGS-Fundstelle
+43–43
+2017-069
+2017-069
+2017-069
+
+9
+
+854.351.3
+Erlassdatum
+14.06.2018
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+
+Vollzugsbeginn
+01.02.2019
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+Bestimmung
 Anhang lll
+§ 4, Abs. 1, c)
+§ 4, Abs. 1, d)
+§ 5, Abs. 1, d)
+§ 9, Abs. 1
+§ 10, Abs. 1
+§ 11, Abs. 1, c)
+§ 11, Abs. 2
+§ 12, Abs. 1, a)
+§ 12, Abs. 1, c)
+§ 12, Abs. 1, d)
+§ 13, Abs. 1
+§ 14, Abs. 1
+§ 14, Abs. 1, b)
+§ 14, Abs. 1, c)
+§ 15, Abs. 1
+§ 15, Abs. 2
+§ 19, Abs. 1
+§ 20
+
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+16.06.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+§ 20, Abs. 1
+§ 20, Abs. 2
+§ 20, Abs. 3
+§ 22, Abs. 1
+§ 28
+
+16.06.2025
+16.06.2025
+
+01.01.2026
+01.01.2026
+
+§ 28, Abs. 1
+Anhang V
+
+10
+
+Änderungstyp
+Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+
+nGS-Fundstelle
+2019-017
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
+2025-052
 
 854.351.3
 Anhang I
@@ -591,3 +898,24 @@ Schwebnetz-Sätze sind an den Enden mit einem leichten, rot-weissen KunststoffSc
 5 zusammengehängten Netzen ist der Satz in der Mitte mit einem rot-weissen mindestens 5 l grossen Schwimmkörper zu markieren. Die rot-weisse Aufteilung ist
 ­diagonal über den Schwimmkörper anzubringen. Die Schwimmkörper sind mit den
 Initialen des Berufsfischers zu versehen.
+
+854.351.3
+Anhang V
+I.	Jegliche Ausübung der Angel- und Berufsfischerei in einem Radius von 100 Metern um den Mündungsbereich der in Ziff. II bezeichneten Zuflüsse ist jeweils
+vom 16. November bis 31. Januar verboten. Das Verbot gilt see- und uferseitig.
+II.	Das Verbot bezieht sich auf folgende Zuflüsse:1
+a) Hornbach/Wehrenbach;
+b) Dorfbach Küsnacht;
+c) Dorfbach Erlenbach;
+d) Dorfbach Meilen;
+e) Aabach Horgen;
+f) Meilibach Horgen;
+g) Feldbach Hombrechtikon;
+h) Linthkanal;
+i) Jona;
+j) Wagnerbach;
+k) Aabach Schmerikon;
+l) Spreitenbach;
+m) Sarenbach.
+
+1	Im ursprünglichen Erlasstext war die Auflistung nur mit Gedankenstrichen als Aufzählungszeichen versehen. Die Buchstaben wurden im Dezember 2025 aus technischen Gründen hinzugefügt.
