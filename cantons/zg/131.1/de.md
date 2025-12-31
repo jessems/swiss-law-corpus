@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "131.1"
 title: "Gesetz über die Wahlen und Abstimmungen"
 lang: "de"
-version: "2025-10-17"
-source: "https://bgs.zg.ch/api/de/texts_of_law/131.1/versions/2738/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/131.1/versions/2967/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20756"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Wahlen und Abstimmungen
 
 (Wahl- und Abstimmungsgesetz, WAG)
 
-Vom 28. September 2006 (Stand 17. Oktober 2025)
+Vom 28. September 2006 (Stand 1. Januar 2026)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -55,7 +55,7 @@ beschliesst:
 
 <sup>1</sup> Jede Einwohnergemeinde führt unter der Aufsicht des Gemeinderats ein Stimmregister. Stimmberechtigt ist nur, wer im Stimmregister eingetragen ist. \*
 
-<sup>2</sup> Im Stimmregister wird eingetragen, wer die Voraussetzungen von § 3 erfüllt und nicht vom Stimmrecht ausgeschlossen ist (§ 27 Abs. 3 KV[^2]). \*
+<sup>2</sup> Im Stimmregister wird eingetragen, wer die Voraussetzungen von § 3 erfüllt. \*
 
 <sup>3</sup> Eintragungen und Streichungen werden laufend, spätestens jedoch beim Abschluss des Stimmregisters vor einer Abstimmung oder Wahl von Amtes wegen vorgenommen. \*
 
@@ -336,7 +336,7 @@ beschliesst:
 
 ###### § 30a \* Ablauf von Fristen an Feiertagen
 
-<sup>1</sup> Fallen die in den §§ 31 Abs. 1, 33 Abs. 3, 35 Abs. 1 und 3, 36 Abs. 1, 52 Abs. 4, 56 Abs. 3 und 60 Abs. 2 Satz 2 genannten Wochentage auf einen Feiertag gemäss § 10 Abs. 1 des Gesetzes über die Organisation der Zivil- und Strafrechtspflege vom 26. August 2010 (Gerichtsorganisationsgesetz, GOG)[^3], so verschieben sich die jeweiligen Fristen und Termine auf den nächst folgenden Werktag, 12.00 Uhr.
+<sup>1</sup> Fallen die in den §§ 31 Abs. 1, 33 Abs. 3, 35 Abs. 1 und 3, 36 Abs. 1, 52 Abs. 4, 56 Abs. 3 und 60 Abs. 2 Satz 2 genannten Wochentage auf einen Feiertag gemäss § 10 Abs. 1 des Gesetzes über die Organisation der Zivil- und Strafrechtspflege vom 26. August 2010 (Gerichtsorganisationsgesetz, GOG)[^2], so verschieben sich die jeweiligen Fristen und Termine auf den nächst folgenden Werktag, 12.00 Uhr.
 
 #### 3.1.1.1. Wahlvorschläge
 
@@ -617,7 +617,7 @@ beschliesst:
 
 ###### § 52g \* Sitzzuteilung im Spezialfall
 
-<sup>1</sup> Kommt es bei der Anwendung des doppelt-proportionalen Sitzzuteilungsverfahrens zu einer Konstellation, bei der keine Sitzzuteilung gemäss § 52d–52f möglich ist, werden die Sitze in jedem Wahlkreis separat in analoger Anwendung von Art. 40 ff. des Bundesgesetzes über die politischen Rechte[^4] verteilt.
+<sup>1</sup> Kommt es bei der Anwendung des doppelt-proportionalen Sitzzuteilungsverfahrens zu einer Konstellation, bei der keine Sitzzuteilung gemäss § 52d–52f möglich ist, werden die Sitze in jedem Wahlkreis separat in analoger Anwendung von Art. 40 ff. des Bundesgesetzes über die politischen Rechte[^3] verteilt.
 
 ### 3.1.3. Majorzwahlen
 
@@ -737,7 +737,7 @@ beschliesst:
 
 <sup>3</sup> Bei der Staatskanzlei
 
-- a) sind die Wahlvorschläge einzureichen (Art. 21 Abs.1 des Bundesgesetzes über die politischen Rechte[^5]; BPR);
+- a) sind die Wahlvorschläge einzureichen (Art. 21 Abs.1 des Bundesgesetzes über die politischen Rechte[^4]; BPR);
 - b) können die Wahlvorschläge und die Namen der Unterzeichnerinnen und Unterzeichner eingesehen werden (Art. 26 BPR).
 
 <sup>4</sup> Die Staatskanzlei prüft die Wahlvorschläge und setzt der Vertreterin oder dem Vertreter der Unterzeichnerinnen und Unterzeichner eine Frist an, innert welcher Mängel des Wahlvorschlags behoben, Bezeichnungen, die zu Verwechslungen Anlass geben, geändert und für Vorgeschlagene, deren Namen amtlich gestrichen wurden, Ersatzvorschläge eingereicht werden können (Art. 29 Abs. 1 BPR). \*
@@ -782,7 +782,7 @@ beschliesst:
 
 ###### § 67a \* Verwaltungsgerichtsbeschwerde
 
-<sup>1</sup> In folgenden Fällen ist die Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht gemäss Gesetz über den Rechtsschutz in Verwaltungssachen vom 1. April 1976 (Verwaltungsrechtspflegegesetz, VRG)[^6] zulässig:
+<sup>1</sup> In folgenden Fällen ist die Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht gemäss Gesetz über den Rechtsschutz in Verwaltungssachen vom 1. April 1976 (Verwaltungsrechtspflegegesetz, VRG)[^5] zulässig:
 
 - a) Gewählterklärungen des Regierungsrats im Falle von stillen Wahlen bei kantonalen Wahlen (§ 40 Abs. 2).
 
@@ -794,7 +794,7 @@ beschliesst:
 
 ###### § 69 Beschwerdeentscheid und Nachzählung \*
 
-<sup>1</sup> Stellt der Regierungsrat auf Beschwerde hin oder von Amtes wegen Unregelmässigkeiten fest, so trifft er, wenn möglich vor Schluss des Abstimmungs- und Wahlverfahrens, die notwendigen Verfügungen zur Behebung der Mängel.[^7] \*
+<sup>1</sup> Stellt der Regierungsrat auf Beschwerde hin oder von Amtes wegen Unregelmässigkeiten fest, so trifft er, wenn möglich vor Schluss des Abstimmungs- und Wahlverfahrens, die notwendigen Verfügungen zur Behebung der Mängel.[^6] \*
 
 <sup>2</sup> Bei einem knappen Ausgang einer kantonalen Abstimmung oder einer kantonalen Majorzwahl ordnet die Staatskanzlei eine Nachzählung an. \*
 
@@ -935,6 +935,7 @@ GS 28, 883
 | 05.06.2025 | 17.10.2025 | § 3 Abs. 2 | geändert | GS 2025/046 |
 | 05.06.2025 | 17.10.2025 | § 4 Abs. 1 | geändert | GS 2025/046 |
 | 05.06.2025 | 17.10.2025 | § 4 Abs. 2 | geändert | GS 2025/046 |
+| 05.06.2025 | 01.01.2026 | § 4 Abs. 2 | geändert | GS 2025/066 |
 | 05.06.2025 | 17.10.2025 | § 5 Abs. 2 | geändert | GS 2025/046 |
 | 05.06.2025 | 17.10.2025 | § 5 Abs. 4 | geändert | GS 2025/046 |
 | 05.06.2025 | 17.10.2025 | § 5 Abs. 4, a) | eingefügt | GS 2025/046 |
@@ -1017,6 +1018,7 @@ GS 28, 883
 | § 3 Abs. 2 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 4 Abs. 1 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 4 Abs. 2 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 4 Abs. 2 | 05.06.2025 | 01.01.2026 | geändert | GS 2025/066 |
 | § 4 Abs. 3 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
 | § 5 Abs. 2 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 5 Abs. 4 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
@@ -1201,9 +1203,8 @@ GS 28, 883
 | § 73 | 05.06.2025 | 17.10.2025 | aufgehoben | GS 2025/046 |
 
 [^1]: BGS 111.1
-[^2]: BGS 111.1
-[^3]: BGS 161.1
+[^2]: BGS 161.1
+[^3]: SR 161.1
 [^4]: SR 161.1
-[^5]: SR 161.1
-[^6]: BGS 162.1
-[^7]: Delegation an die zuständige Direktion für genau umschriebene Entscheide bei Stimmrechtsbeschwerden (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^5]: BGS 162.1
+[^6]: Delegation an die zuständige Direktion für genau umschriebene Entscheide bei Stimmrechtsbeschwerden (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
