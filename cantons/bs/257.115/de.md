@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.115"
 title: "Verordnung über das kantonale Ordnungsbussenverfahren"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/240361/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257111/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4577"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordnungsbussenverordnung
 
 Verordnung über das kantonale Ordnungsbussenverfahren
 (Kantonale Ordnungsbussenverordnung, KOBV)
-Vom 5. Mai 2020 (Stand 1. September 2021)
+Vom 5. Mai 2020 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf §§ 23 Abs. 2 und 32 des Übertretungsstrafgesetzes (ÜStG) vom 13. Februar 2019 1),
 unter Verweis auf seine Erläuterungen Nr. P200656,
@@ -33,8 +33,9 @@ Zuständige Polizeiorgane
 
 Ordnungsbussen nach den Ziffern 02.1., 02.2., 02.4., 05.1. - 05.04. und 09.1. der Ordnungsbussenliste können auch von Angehörigen der Kantonspolizei in zivil erhoben werden. *
 2
-Ordnungsbussen nach den Ziffern 06.2., 06.3., 12.1., 12.2., 12.3., 12.4., 12.5., 14.1., 14.2., 14.3. und
-14.4. der Ordnungsbussenliste können auch von Angehörigen des Amts für Umwelt und Energie erhoben werden, die durch ihre Kleidung als solche gekennzeichnet sind.
+Ordnungsbussen nach den Ziffern 06.2., 06.3., 12.1., 12.2., 12.3., 12.4., 12.5., 14.1., 14.2., 14.3.,
+14.4., 14.5., 14.6., 14.7. und 14.8. der Ordnungsbussenliste können auch von Angehörigen des Amts
+für Umwelt und Energie erhoben werden, die durch ihre Kleidung als solche gekennzeichnet sind. *
 3
 Ordnungsbussen nach den Ziffern 13.1. und 13.2. können auch von den Revierförsterinnen und Revierförstern, der Kreisforstingenieurin oder dem Kreisforstingenieur und der Kantonsforstingenieurin
 oder dem Kantonsforstingenieur erhoben werden, die durch ihre Kleidung als solche gekennzeichnet
@@ -180,6 +181,26 @@ Inhalt geändert
 
 KB 28.08.2021
 
+14.10.2025
+
+01.01.2026
+
+§ 2 Abs. 2
+
+geändert
+
+KB 20.12.2025
+
+14.10.2025
+
+01.01.2026
+
+Anhang 01
+
+Inhalt geändert
+
+KB 20.12.2025
+
 3
 
 257.115
@@ -217,6 +238,16 @@ geändert
 
 KB 28.08.2021
 
+§ 2 Abs. 2
+
+14.10.2025
+
+01.01.2026
+
+geändert
+
+KB 20.12.2025
+
 Anhang 01
 
 24.08.2021
@@ -226,6 +257,16 @@ Anhang 01
 Inhalt geändert
 
 KB 28.08.2021
+
+Anhang 01
+
+14.10.2025
+
+01.01.2026
+
+Inhalt geändert
+
+KB 20.12.2025
 
 4
 
@@ -316,7 +357,7 @@ von allgemein zugänglichen Orten (§ 7 Abs. 1 lit. a ÜStG)
 
 100
 
-Fassung vom 24. August 2021, in Kraft seit 1. September 2021 (KB 28.08.2021)
+Fassung vom 14. Oktober 2025, in Kraft seit 1. Januar 2026 (KB 20.12.2025)
 
 1
 
@@ -344,16 +385,16 @@ Fr.
 
 50
 
-2. Betteln (§ 9 Abs. 2 ÜStG) 2)
+2. Betteln (§ 9 Abs. 2 ÜStG)
 
 50
 
-3. Betteln in aufdringlicher oder aggressiver Art und Weise (§ 9 Abs. 2 lit. a) 3)
+3. Betteln in aufdringlicher oder aggressiver Art und Weise (§ 9 Abs. 2 lit. a)
 
 100
 
 4. Betteln an neuralgischen und besonders sensiblen Örtlichkeiten (§ 9 Abs. 2
-lit. b-g) 4)
+lit. b-g)
 
 50
 
@@ -416,13 +457,6 @@ Juli 2007)
 § 6 Abs. 5 Hundeverordnung vom 10. Juli 2007)
 
 50
-
-2) Fassung vom 24. August 2021, in Kraft seit 1. September 2021 (KB 28.08.2021)
-3)
-4)
-
-Fassung vom 24. August 2021, in Kraft seit 1. September 2021 (KB 28.08.2021)
-Fassung vom 24. August 2021, in Kraft seit 1. September 2021 (KB 28.08.2021)
 
 2
 
@@ -626,42 +660,72 @@ Fr.
 100
 50
 
-Gesetz über die Fischerei im Kanton Basel-Stadt vom 13. Dezember 1978:
+Gesetz über die Fischerei im Kanton Basel-Stadt vom 13. Dezember 1978 2):
 Ziffer
+
+2
 
 Tatbestand
 
 Fr.
 
-14. 1. Nichtmitführen der Fischereikarte, des Fangbüchleins sowie eines amtlichen
-Ausweises beim Fischen (§ 4 Abs. 1 Gesetz über die Fischerei im Kanton
-Basel-Stadt und § 12 Abs. 1 Fischereiverordnung vom 8. Februar 2011)
+14. 1. Nichtmitführen der Fischereikarte, des Fangbüchleins, eines amtlichen Ausweises sowie des Sachkundenachweises beim Fischen
+(§ 4 Abs. 1 Gesetz über die Fischerei im Kanton Basel-Stadt und § 12 Abs. 1
+Fischereiverordnung vom 8. Februar 2011)
 
 50
 
-2. Nichteinhalten der zeitlichen und örtlichen Einschränkungen der Fischerei (§
-4 Abs. 1 Gesetz über die Fischerei im Kanton Basel-Stadt sowie §§ 8, 14 und
-21 Fischereiverordnung vom 8. Februar 2011)
+2. Nichteinhalten von Fischerei- und Nutzungsverboten
+(§ 4 Abs. 1 Gesetz über die Fischerei im Kanton Basel-Stadt und § 14 Abs. 1
+und 2 sowie § 21 Fischereiverordnung vom 8. Februar 2011)
 
 100
 
-3. Nichteintragen von behändigten Fischen im Fangbüchlein (§ 4 Abs. 1 Gesetz
-über die Fischerei im Kanton Basel-Stadt und § 19 Abs. 1 Fischereiverordnung vom 8. Februar 2011)
+3. Unterlassen der Eintragung oder digitalen Erfassung von behändigten Fischen (§ 4 Abs. 1 Gesetz über die Fischerei im Kanton Basel-Stadt und § 19
+Abs. 2 Fischereiverordnung vom 8. Februar 2011)
 
 100
 
-4. Nichteintragen des Fischgangs (Datum) im Fangbüchlein (§ 4 Abs. 1 Gesetz
-über die Fischerei im Kanton Basel-Stadt und § 19 Abs. 2 Fischereiverordnung vom 8. Februar 2011)
+4. Unterlassen der Eintragung oder digitalen Erfassung des Fischgangs (Datum
+und Gewässercode)
+(§ 4 Abs. 1 Gesetz über die Fischerei im Kanton Basel-Stadt und § 19 Abs. 1
+Fischereiverordnung vom 8. Februar 2011)
 
-50
+100
+
+Fassung vom 14. Oktober 2025, in Kraft seit 1. Januar 2026 (KB 20.12.2025)
 
 5
-
-Kantonale Ordnungsbussenverordnung
 
 Anhang
 
 257.115
+
+5. Verwendung von Bleigewichten und von Unterfangnetzen aus Metall
+(§ 4 Abs. 1 Gesetz über die Fischerei im Kanton Basel-Stadt und § 13 Abs. 4
+Fischereiverordnung vom 8. Februar 2011)
+
+100
+
+6. Nichtmitführen eines Unterfangnetzes
+(§ 4 Abs. 1 Gesetz über die Fischerei im Kanton Basel-Stadt und § 13 Abs. 6
+Fischereiverordnung vom 8. Februar 2011)
+
+50
+
+7. Nichteinhalten des Fang- und Entnahmeverbots für Flusskrebsarten
+(§ 4 Abs. 1 Gesetz über die Fischerei im Kanton Basel-Stadt sowie § 13b
+Abs. 1 Fischereiverordnung vom 8. Februar 2011)
+
+150
+
+8. Nichteinhalten der Fangmindestmasse oder der Schonzeiten
+(§ 4 Abs. 1 Gesetz über die Fischerei im Kanton Basel-Stadt und § 13b Abs.
+2 Fischereiverordnung vom 8. Februar 2011)
+
+250
+
+Kantonale Ordnungsbussenverordnung
 
 Verordnung über den Strassenverkehr (Strassenverkehrsverordnung, StVO)
 vom 17. Mai 2011:
