@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/495"
 title: "Verordnung des SBFI vom 16. August 2021 über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2021-495-20240101-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2021-495-20260101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Kauffrau/Kaufmann <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 16. August 2021 (Stand am 1. Januar 2024)
+vom 16. August 2021 (Stand am 1. Januar 2026)
 
 | 68800 | Kauffrau EFZ / Kaufmann EFZ Employée de commerce CFC / Employé de commerce CFC Impiegata di commercio AFC / Impiegato di commercio AFC |
 |---|---|
@@ -208,7 +208,7 @@ Der Aufbau aller Handlungskompetenzen ist für alle Lernenden verbindlich; ausge
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und der zuständigen Organisation der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^3] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^3] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^4].
 
 <sup>4</sup> Die Inhalte der Allgemeinbildung werden in der Berufsfachschule in sämtlichen Handlungskompetenzbereichen integriert vermittelt; dabei werden das spezifische Berufsbild der Kauffrau und des Kaufmanns auf Stufe EFZ und ihre beruflichen Bedürfnisse und Erfahrungen berücksichtigt. Die Inhalte stützen sich auf den Rahmenlehrplan für den allgemeinbildenden Unterricht ab und sind im Bildungsplan entsprechend konkretisiert.
 
@@ -232,7 +232,7 @@ Der Aufbau aller Handlungskompetenzen ist für alle Lernenden verbindlich; ausge
 
 ###### Art. 13
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^4] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^5] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -300,7 +300,7 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 ###### Art. 19 Leistungsdokumentation in der Berufsfachschule
 
-<sup>1</sup> Die Berufsfachschule dokumentiert die Leistungen der lernenden Person in den unterrichteten Handlungskompetenzbereichen, im Wahlpflichtbereich sowie in der Option und stellt ihr am Ende jedes Semesters ein Zeugnis aus.[^5]
+<sup>1</sup> Die Berufsfachschule dokumentiert die Leistungen der lernenden Person in den unterrichteten Handlungskompetenzbereichen, im Wahlpflichtbereich sowie in der Option und stellt ihr am Ende jedes Semesters ein Zeugnis aus.[^6]
 
 <sup>2</sup> Für jedes Semester wird eine gesamthafte Semesterzeugnisnote erstellt. Diese Noten fliessen ein in die Berechnung der Erfahrungsnote.
 
@@ -357,7 +357,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 4 | Gestalten von Kunden- oder Lieferantenbeziehungen |  | 30 Min. | 20 % |
 | 5 | Einsetzen von Technologien der digitalen Arbeitswelt | 75 Min. |  | 20 % |
 
-- 3. Für die Allgemeinbildung gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung; sie wird integriert im Qualifikationsbereich Berufskenntnisse und Allgemeinbildung geprüft; die Vertiefungsarbeit gemäss Artikel 10 der Verordnung über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung wird in der Position 1 präsentiert und bewertet.
+- 3. Für die Allgemeinbildung gilt die Verordnung des SBFI vom 27. April 2006[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung; sie wird integriert im Qualifikationsbereich Berufskenntnisse und Allgemeinbildung geprüft; die Vertiefungsarbeit gemäss Artikel 10 der Verordnung über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung wird in der Position 1 präsentiert und bewertet.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -490,7 +490,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 30 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 26. September 2011<sup>[^7]</sup> über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 26. September 2011<sup>[^8]</sup> über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 31 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -500,9 +500,9 @@ Die Verordnung des SBFI vom 26. September 2011<sup>[^7]</sup> über die beruflic
 
 <sup>3</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Kauffrau oder Kaufmann EFZ bis zum 31. Dezember 2027 beziehungsweise in einem vierjährigen Bildungsgang in einer Handelsmittelschule oder in einer Wirtschaftsmittelschule bis zum 31. Dezember 2028 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
 
-<sup>4</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 21−27) kommen ab dem 1. Januar 2026 zur Anwendung.[^8]
+<sup>4</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 21−27) kommen ab dem 1. Januar 2026 zur Anwendung.[^9]
 
-###### Art. 32[^9] Inkrafttreten
+###### Art. 32[^10] Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2023 in Kraft.
 
@@ -580,9 +580,10 @@ Anhang 3
 [^1]: SR 412.10
 [^2]: SR 412.101
 [^3]: SR 412.101.241
-[^4]: Der Bildungsplan vom 24. Juni 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
-[^5]: Fassung gemäss Ziff. I der V des SBFI vom 28. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 281).
-[^6]: SR 412.101.241
-[^7]: [AS 2011 5869; 2014 4573; 2017 2553]
-[^8]: Eingefügt durch Ziff. I der V des SBFI vom 5. Okt. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 579).
-[^9]: Fassung gemäss Ziff. I der V des SBFI vom 5. Okt. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 579).
+[^4]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^5]: Der Bildungsplan vom 24. Juni 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^6]: Fassung gemäss Ziff. I der V des SBFI vom 28. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 281).
+[^7]: [AS 2006 3301; 2014 255, 557]
+[^8]: [AS 2011 5869; 2014 4573; 2017 2553]
+[^9]: Eingefügt durch Ziff. I der V des SBFI vom 5. Okt. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 579).
+[^10]: Fassung gemäss Ziff. I der V des SBFI vom 5. Okt. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 579).

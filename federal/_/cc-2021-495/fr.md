@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/495"
 title: "Ordonnance du SEFRI du 16 août 2021 sur la formation professionnelle initiale d’employée de commerce / employé de commerce avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-495-20240101-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-495-20260101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale<br>d’employée de commerce / employé de commerce<br>avec certificat fédéral de capacité (CFC)
 
-du 16 août 2021 (État le 1<sup>er</sup> janvier 2024)
+du 16 août 2021 (État le 1<sup>er</sup> janvier 2026)
 
 | 68800 | Employée de commerce CFC / Employé de commerce CFC Kauffrau EFZ / Kaufmann EFZ Impiegata di commercio AFC / Impiegato di commercio AFC |
 |---|---|
@@ -208,7 +208,7 @@ Les personnes en formation doivent obligatoirement acquérir toutes les compéte
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et l’organisation du monde du travail compétente. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^3].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^3] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
 
 <sup>4</sup> Les contenus de la culture générale sont intégrés dans tous les domaines de compétences opérationnelles de l’école professionnelle; le profil spécifique à la profession d’employé de commerce de niveau CFC ainsi que les besoins et les expériences professionnels requis pour cette profession sont pris en compte. Les contenus reposent sur le plan d’études cadre pour l’enseignement de la culture générale dans la formation professionnelle initiale et sont précisés dans le plan de formation.
 
@@ -232,7 +232,7 @@ Les personnes en formation doivent obligatoirement acquérir toutes les compéte
 
 ###### Art. 13
 
-<sup>1</sup> Un plan de formation[^4] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^5] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -300,7 +300,7 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:
 
 ###### Art. 19 Dossier des prestations fournies à l’école professionnelle
 
-<sup>1</sup> L’école professionnelle documente les prestations de la personne en formation relatives aux domaines de compétences opérationnelles enseignés, au domaine à choix et à l’option; elle établit un bulletin à son intention au terme de chaque semestre.[^5]
+<sup>1</sup> L’école professionnelle documente les prestations de la personne en formation relatives aux domaines de compétences opérationnelles enseignés, au domaine à choix et à l’option; elle établit un bulletin à son intention au terme de chaque semestre.[^6]
 
 <sup>2</sup> Une note semestrielle globale est établie chaque semestre. Ces notes sont prises en compte pour le calcul de la note d’expérience.
 
@@ -357,7 +357,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 4 | Gestion des relations avec les clients <br>et les fournisseurs |  | 30 min | 20 % |
 | 5 | Utilisation des technologies numériques du monde du travail | 75 min |  | 20 % |
 
-- 3. la culture générale est régie par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6]; elle fait l’objet d’un examen intégré au sein du domaine de qualification connaissances professionnelles et culture générale; le travail personnel d’approfondissement au sens de l’art. 10 de l’ordonnance précitée est présenté et évalué dans le cadre du point d’appréciation 1.
+- 3. la culture générale est régie par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7]; elle fait l’objet d’un examen intégré au sein du domaine de qualification connaissances professionnelles et culture générale; le travail personnel d’approfondissement au sens de l’art. 10 de l’ordonnance précitée est présenté et évalué dans le cadre du point d’appréciation 1.
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -490,7 +490,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 30 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 26 septembre 2011 sur la formation professionnelle initiale d’employée de commerce / employé de commerce avec certificat fédéral de capacité (CFC)[^7] est abrogée.
+L’ordonnance du SEFRI du 26 septembre 2011 sur la formation professionnelle initiale d’employée de commerce / employé de commerce avec certificat fédéral de capacité (CFC)[^8] est abrogée.
 
 ###### Art. 31 Dispositions transitoires et première application <br>de dispositions particulières
 
@@ -500,9 +500,9 @@ L’ordonnance du SEFRI du 26 septembre 2011 sur la formation professionnelle in
 
 <sup>3</sup> Les candidats qui répètent la procédure de qualification avec examen final d’employé de commerce CFC jusqu’au 31 décembre 2027 et les candidats qui répètent la procédure de qualification avec examen final d’employé de commerce CFC dans le cadre d’une filière de formation en 4 ans dans une école de commerce jusqu’au 31 décembre 2028 voient leurs prestations appréciées selon l’ancien droit. Sur demande écrite, ils sont évalués selon le nouveau droit.
 
-<sup>4</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 21 à 27) sont applicables au 1<sup>er</sup> janvier 2026.[^8]
+<sup>4</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 21 à 27) sont applicables au 1<sup>er</sup> janvier 2026.[^9]
 
-###### Art. 32[^9] Entrée en vigueur
+###### Art. 32[^10] Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2023.
 
@@ -583,10 +583,11 @@ Annexe
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 412.101.241
-[^4]: Le plan de formation du 24 juin 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^5]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 avr. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 281).
-[^6]: RS 412.101.241
-[^7]: [RO 2011 5869; 2014 4573; 2017 2553]
-[^8]: Introduit par le ch. I de l’O du SEFRI du 5 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 579).
-[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 5 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 579).
+[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^4]: RS 412.101.241
+[^5]: Le plan de formation du 24 juin 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^6]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 avr. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 281).
+[^7]: [RO 2006 3301; 2014 255, 557]
+[^8]: [RO 2011 5869; 2014 4573; 2017 2553]
+[^9]: Introduit par le ch. I de l’O du SEFRI du 5 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 579).
+[^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 5 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 579).

@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/495"
 title: "Ordinanza della SEFRI del 16 agosto 2021 sulla formazione professionale di base Impiegata di commercio / Impiegato di commercio con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2021-495-20240101-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2021-495-20260101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Impiegata di commercio / Impiegato di commercio<br>con attestato federale di capacità (AFC)
 
-del 16 agosto 2021 (Stato 1° gennaio 2024)
+del 16 agosto 2021 (Stato 1° gennaio 2026)
 
 | 68800 | Impiegata di commercio AFC / Impiegato di commercio AFC Kauffrau EFZ/Kaufmann EFZ Employée de commerce CFC / Employé de commerce CFC |
 |---|---|
@@ -209,7 +209,7 @@ Lo sviluppo delle competenze operative è obbligatorio per tutte le persone in f
 
 <sup>2</sup> D’intesa con le autorità cantonali e l’organizzazione del mondo del lavoro competente sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^3] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^3] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^4].
 
 <sup>4</sup> Nella scuola professionale i contenuti di cultura generale sono integrati in tutti i campi di competenze operative; a tal fine si tiene conto del profilo professionale specifico degli impiegati di commercio di livello AFC e delle relative esigenze ed esperienze professionali. I contenuti si basano sul programma quadro di insegnamento per la cultura generale e sono specificati nel piano di formazione.
 
@@ -233,7 +233,7 @@ Lo sviluppo delle competenze operative è obbligatorio per tutte le persone in f
 
 ###### Art. 13
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^4] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^5] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -301,7 +301,7 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 ###### Art. 19 Documentazione delle prestazioni nella scuola professionale
 
-<sup>1</sup> La scuola professionale documenta le prestazioni della persona in formazione nei campi di competenze operative in cui è svolto l’insegnamento, nell’ambito a scelta nonché nell’opzione e le consegna una pagella alla fine di ogni semestre.[^5]
+<sup>1</sup> La scuola professionale documenta le prestazioni della persona in formazione nei campi di competenze operative in cui è svolto l’insegnamento, nell’ambito a scelta nonché nell’opzione e le consegna una pagella alla fine di ogni semestre.[^6]
 
 <sup>2</sup> Per ogni semestre è fornita una nota complessiva della pagella semestrale. Queste note confluiscono nel calcolo della nota dei luoghi di formazione.
 
@@ -358,7 +358,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 4 | Creazione di relazioni con i clienti o i fornitori |  | 30 min. | 20 % |
 | 5 | Utilizzo delle tecnologie del mondo del lavoro digitale | 75 min. |  | 20 % |
 
-- 3. alla cultura generale si applica l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base; la cultura generale è valutata in modo integrato nel campo di qualificazione «conoscenze professionali e cultura generale»; il lavoro d’approfondimento di cui all’articolo 10 dell’ordinanza summenzionata è presentato e valutato nella voce 1.
+- 3. alla cultura generale si applica l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base; la cultura generale è valutata in modo integrato nel campo di qualificazione «conoscenze professionali e cultura generale»; il lavoro d’approfondimento di cui all’articolo 10 dell’ordinanza summenzionata è presentato e valutato nella voce 1.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -491,7 +491,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 30 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 26 settembre 2011<sup>[^7]</sup> sulla formazione professionale di base Impiegata di commercio / Impiegato di commercio con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 26 settembre 2011<sup>[^8]</sup> sulla formazione professionale di base Impiegata di commercio / Impiegato di commercio con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 31 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -501,9 +501,9 @@ L’ordinanza della SEFRI del 26 settembre 2011<sup>[^7]</sup> sulla formazione 
 
 <sup>3</sup> I candidati che ripetono la procedura di qualificazione con esame finale per impiegati di commercio AFC entro il 31 dicembre 2027 oppure in un ciclo di formazione quadriennale presso una scuola media di commercio o di economia entro il 31 dicembre 2028 sono valutati in base al diritto anteriore. I candidati che presentano un’apposita richiesta scritta sono valutati in base al nuovo diritto.
 
-<sup>4</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 21–27) si applicano dal 1° gennaio 2026.[^8]
+<sup>4</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 21–27) si applicano dal 1° gennaio 2026.[^9]
 
-###### Art. 32[^9] Entrata in vigore
+###### Art. 32[^10] Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2023.
 
@@ -581,9 +581,10 @@ Allegato 3
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 412.101.241
-[^4]: Il piano del 24 giugno 2021 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
-[^5]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 281).
-[^6]: RS 412.101.241
-[^7]: [RU 2011 5869; 2014 4573; 2017 2553]
-[^8]: Introdotto dal n. I dell’O della SEFRI del 5 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 579).
-[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 5 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 579).
+[^4]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^5]: Il piano del 24 giugno 2021 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A-Z.
+[^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 281).
+[^7]: [RU 2006 3301; 2014 255, 557]
+[^8]: [RU 2011 5869; 2014 4573; 2017 2553]
+[^9]: Introdotto dalla cifra I dell’O della SEFRI del 5 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 579).
+[^10]: Nuovo testo giusta la cifra I dell’O della SEFRI del 5 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 579).
