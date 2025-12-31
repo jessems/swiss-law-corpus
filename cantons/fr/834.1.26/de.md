@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.1.26"
 title: "Beschluss über die Kostenbeteiligung der in Sonderheimen untergebrachten Personen"
 lang: "de"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.1.26/versions/5560/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.1.26/versions/8354/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6159"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Kostenbeteiligung der in Sonderheimen untergebrachten Personen
 
-vom 19.12.2000 (Fassung in Kraft getreten am 01.01.2016)
+vom 19.12.2000 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -37,9 +37,9 @@ beschliesst:
 
 <sup>2</sup> Für Minderjährige, die in vom Kanton anerkannten Sonderschulen untergebracht sind, beträgt die Beteiligung:
 
-- a) 17.50 Franken pro Nacht für interne Pensionärinnen und Pensionäre;
+- a) 22.50 Franken pro Nacht für interne Pensionärinnen und Pensionäre;
 - b) 9.50 Franken pro Mahlzeit für externe Schülerinnen und Schüler;
-- c) 18 Franken pro Tag und 17.50 Franken pro Nacht für invalide Minderjährige, die dem Heim für Kurzaufenthalte am Wochenende oder während der Ferien anvertraut werden, und für Minderjährige, die in Fällen höherer Gewalt notfallmässig für eine befristete Zeit aufgenommen werden. Ab der 5. aufeinanderfolgenden Nacht beträgt der Preis 15 Franken pro Nacht und 12 Franken pro Tag.
+- c) 18 Franken pro Tag ohne Übernachtung und 22.50 Franken pro Tag mit Übernachtung für Minderjährige mit Behinderungen, die dem Sonderheim für Kurzaufenthalte am Wochenende oder während der Ferien anvertraut werden, sowie für Minderjährige, die in Fällen höherer Gewalt notfallmässig für eine befristete Zeit aufgenommen werden.
 
 <sup>3</sup> Für Minderjährige, die durch eine zivilrechtliche oder strafrechtliche Massnahme untergebracht werden, und Minderjährige, deren Unterbringung vorsorglich erfolgt, beläuft sich der Beitrag je Präsenztag auf:
 
@@ -121,6 +121,8 @@ BL/AGS 2000 f 870 / d 853
 | 27.08.2013 | Art. 1 | geändert | 01.01.2014 | 2013_067 |
 | 22.06.2015 | Art. 1 | geändert | 01.07.2015 | 2015_057 |
 | 30.06.2015 | Art. 1 | geändert | 01.01.2016 | 2015_067 |
+| 15.12.2025 | Art. 1 Abs. 2, a) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 2, c) | geändert | 01.01.2026 | 2025_109 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -132,5 +134,7 @@ BL/AGS 2000 f 870 / d 853
 | Art. 1 | geändert | 27.08.2013 | 01.01.2014 | 2013_067 |
 | Art. 1 | geändert | 22.06.2015 | 01.07.2015 | 2015_057 |
 | Art. 1 | geändert | 30.06.2015 | 01.01.2016 | 2015_067 |
+| Art. 1 Abs. 2, a) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 2, c) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
 | Art. 2 | geändert | 17.12.2002 | 01.01.2003 | 2003_006 |
 | Art. 3 | geändert | 22.11.2011 | 01.01.2012 | 2011_125 |
