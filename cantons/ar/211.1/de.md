@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/244412/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256985/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2298"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 über die Einführung des Schweizerischen
 Zivilgesetzbuches
 (EG zum ZGB)
-vom 27. April 1969 (Stand 1. Januar 2019)
+vom 27. April 1969 (Stand 1. Januar 2026)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
 gestützt auf Art. 52 des Schlusstitels zum Schweizerischen Zivilgesetzbuch
@@ -3175,6 +3175,15 @@ der öffentlichen Wohlfahrt ohne eigenes Verschulden Schaden erlitten hat,
 so stehen ihm gegenüber dem Staate insoweit Ersatzansprüche zu, als sich
 solche aus einer entsprechenden Anwendung der Grundsätze des Gesetzes
 über die Zwangsabtretung62) ergeben.
+D. Normalarbeitsvertrag *
+
+(2.6.4)
+
+Art. 268a * Normalarbeitsvertrag für Arbeitnehmende im Hausdienst
+1
+
+Der Regierungsrat erlässt einen Normalarbeitsvertrag für Arbeitnehmende
+im Hausdienst63).
 
 III. Titel: Übergangsbestimmungen
 A. Eheliches Güterrecht
@@ -3191,7 +3200,21 @@ Art. 269
 Ein vor dem Inkrafttreten des ZGB gültig abgeschlossener Ehevertrag behält auch nach diesem Zeitpunkt seine Gültigkeit, hat aber nach dem Inkraft treten des ZGB Wirkung Dritten gegenüber nur unter der Voraussetzung,
 dass er vor diesem Zeitpunkte beim Regierungsrat zur Eintragung in das
 Güterrechtsregister angemeldet wird (Art. 10 Schlusstitel ZGB).
+61)
+62)
+63)
+
+Verantwortlichkeitsgesetz (VG; SR 170.32)
+Enteignungsgesetz (bGS 711.1)
+Art. 359 Abs. 2 OR (SR 220)
+
+54
+
+Ausserrhodische Gesetzessammlung
+
 Art. 270
+
+211.1
 
 2. Unterstellung der internen güterrechtlichen Verhältnisse unter
 das neue Recht
@@ -3200,19 +3223,6 @@ das neue Recht
 
 Die zur Zeit des Inkrafttretens des ZGB bestehenden Ehen verbleiben güterrechtlich in Bezug auf das Verhältnis der Ehegatten unter sich unter dem
 bisherigen Rechte, mit Ausnahme der Bestimmungen über den ausserordentlichen Güterstand, das Sondergut und den Ehevertrag.
-
-61)
-62)
-
-Verantwortlichkeitsgesetz (VG; SR 170.32)
-Enteignungsgesetz (bGS 711.1)
-
-54
-
-Ausserrhodische Gesetzessammlung
-
-211.1
-
 2
 
 Durch Einreichung einer gemeinsamen schriftlichen Erklärung beim Regierungsrat zuhanden des Güterrechtsregisters können die Ehegatten ihre
@@ -3233,7 +3243,7 @@ Art. 272
 Die zur Zeit des lnkrafttretens des ZGB bestehenden liegenden Zedel und
 Handwechselzedel bleiben in Kraft und unterliegen mit Vorbehalt von
 Art. 273 den Bestimmungen des kantonalen Zedelgesetzes vom 30. April
-188263) (Art. 22 Schlusstitel ZGB).
+188264) (Art. 22 Schlusstitel ZGB).
 2
 
 Durch freie Vereinbarung können die Beteiligten jederzeit die bestehenden
@@ -3246,6 +3256,17 @@ Art. 273
 
 Ein Vorrücken der hinteren Zedel von Gesetzes wegen bei Abzahlung oder
 Entkräftung eines vorderen Zedels findet nicht mehr statt. Vorbehalten bleiben besondere, im Zedel ausdrücklich enthaltene Vereinbarungen.
+
+64)
+
+bGS 213.21
+
+55
+
+211.1
+
+Ausserrhodische Gesetzessammlung
+
 C. Grundbuchrecht
 Art. 274
 
@@ -3257,22 +3278,11 @@ Art. 274
 
 Bis zur Einführung des Grundbuches kommen den Eintragungen und Streichungen in den bisherigen Handänderungs-, Servituten- und Pfandprotokollen auf den Gemeindekanzleien in Bezug auf Entstehung, Übertragung, Umänderung und Untergang der dinglichen Rechte Grundbuchwirkung zu
 (Art. 48 Schlusstitel ZGB).
-
-63)
-
-bGS 213.21
-
-55
-
-211.1
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Doch ist in jedem Grundbuchkreis, auch schon vor der Einführung des
 Grundbuches, das Tagebuch nach eidgenössischem Formular gemäss
-Art. 948 ZGB und den Vorschriften der Verordnung betreffend das Grundbuch64) zu führen.
+Art. 948 ZGB und den Vorschriften der Verordnung betreffend das Grundbuch65) zu führen.
 Art. 275
 1
 
@@ -3292,7 +3302,7 @@ e) Organisatorische Massnahmen und Aufsichtsbefugnisse
 1
 
 Die weiteren zur Einführung des Grundbuches notwendigen Weisungen
-werden im Rahmen der Vorschriften des Bundes vom Regierungsrat erlassen65). *
+werden im Rahmen der Vorschriften des Bundes vom Regierungsrat erlassen66). *
 2
 
 …*
@@ -3306,6 +3316,21 @@ Art. 280
 Grundstücke, die zum Verwaltungsvermögen des Kantons, der Gemeinde
 oder einer andern Korporation des öffentlichen Rechtes gehören, werden in
 das Grundbuch bei seiner Einführung aufgenommen.
+65)
+
+GBV (SR 211.432.1)
+Vgl. insbesondere V über die Einführung des Grundbuches in den Gemeinden (bGS
+213.311) sowie V über die Erstellung der Grundbuchtriangulation IV. Ordnung (bGS
+231.321)
+
+66)
+
+56
+
+Ausserrhodische Gesetzessammlung
+
+211.1
+
 2
 
 Über die Aufnahme von Grundstücken im Gemeingebrauch entscheidet,
@@ -3316,23 +3341,8 @@ D. Zivilprozessordnung
 (3.4.)
 
 Art. 281 * …
-
-64)
-
-GBV (SR 211.432.1)
-Vgl. insbesondere V über die Einführung des Grundbuches in den Gemeinden (bGS
-213.311) sowie V über die Erstellung der Grundbuchtriangulation IV. Ordnung (bGS
-231.321)
-
-65)
-
-56
-
-Ausserrhodische Gesetzessammlung
-
 Dbis. Kindes- und Erwachsenenschutzrecht *
 
-211.1
 (3.41)
 
 Art. 281a *
@@ -3354,39 +3364,27 @@ Bestimmungen des kantonalen Rechts aufgehoben. Insbesondere sind aufgehoben:
 2.
 
 3.
+
+67)
+68)
+69)
+
+Gesetz vom 30. April 1911 betreffend die Einführung des schweizerischen Zivilgesetzbuches für den Kanton Appenzell A.Rh.67);
+Kantonale Einführungsverordnung zum Bundesgesetz über die Revision der Titel XXIV–XXXIV des Obligationenrechts, vom 18. Dezember 1936, für den Kanton Appenzell A.Rh.68);
+Gesetz vom 29. April 1906 betreffend die Berechtigung der Gemeinden zur Aufstellung von Baureglementen69);
+
+a/GS I/26
+aGS I/33
+aGS II/196
+
+57
+
+211.1
 4.
 
 5.
 
 6.
-
-Gesetz vom 30. April 1911 betreffend die Einführung des schweizerischen Zivilgesetzbuches für den Kanton Appenzell A.Rh.66);
-Kantonale Einführungsverordnung zum Bundesgesetz über die Revision der Titel XXIV–XXXIV des Obligationenrechts, vom 18. Dezember 1936, für den Kanton Appenzell A.Rh.67);
-Gesetz vom 29. April 1906 betreffend die Berechtigung der Gemeinden zur Aufstellung von Baureglementen68);
-Verordnung vom 27. Dezember 1917 betreffend die Ausführung der
-Wasserrechtsgesetzgebung des Bundes im Kanton Appenzell
-A.Rh.69);
-Einführungsverordnung vom 15. Februar 1965 zum Bundesgesetz
-vom 19. Dezember 1963 über die Änderung des vierten Teils des Zivilgesetzbuches (Miteigentum und Stockwerkeigentum)70);
-Einführungsverordnung zum Bundesgesetz über Kartelle und ähnliche Organisationen vom 20. Dezember 196271);
-
-66)
-
-a/GS I/26
-aGS I/33
-aGS II/196
-69)
-aGS II/208
-70)
-aGS III/414
-71)
-aGS III/399
-67)
-68)
-
-57
-
-211.1
 7.
 8.
 
@@ -3395,14 +3393,20 @@ aGS III/399
 
 Ausserrhodische Gesetzessammlung
 
-Einführungsverordnung zum Bundesgesetz über den Abzahlungsund den Vorauszahlungsvertrag vom 23. März 196272);
+Verordnung vom 27. Dezember 1917 betreffend die Ausführung der
+Wasserrechtsgesetzgebung des Bundes im Kanton Appenzell
+A.Rh.70);
+Einführungsverordnung vom 15. Februar 1965 zum Bundesgesetz
+vom 19. Dezember 1963 über die Änderung des vierten Teils des Zivilgesetzbuches (Miteigentum und Stockwerkeigentum)71);
+Einführungsverordnung zum Bundesgesetz über Kartelle und ähnliche Organisationen vom 20. Dezember 196272);
+Einführungsverordnung zum Bundesgesetz über den Abzahlungsund den Vorauszahlungsvertrag vom 23. März 196273);
 Art. 40 Abs. 1 des Gesetzes vom 27. April 1941 über die Einführung
 und Anwendung des Schweizerischen Strafgesetzbuches und über
-das kantonale Strafrecht für den Kanton Appenzell A.Rh.73);
+das kantonale Strafrecht für den Kanton Appenzell A.Rh.74);
 Art. 50k Abs. 3 des Gesetzes vom 27. April 1958 über die direkten
-Steuern für den Kanton Appenzell A.Rh.74);
+Steuern für den Kanton Appenzell A.Rh.75);
 Art. 7 des Reglementes vom 22. März 1952 betreffend die Fürsorge
-Alkoholgefährdeter75).
+Alkoholgefährdeter76).
 
 F. Schlussbestimmung
 
@@ -3411,19 +3415,25 @@ F. Schlussbestimmung
 Art. 283
 1
 
-Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde76) in Kraft.
+Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde77) in Kraft.
 
+70)
+
+aGS II/208
+aGS III/414
 72)
-
-aGS III/400
-EG zum StGB (aGS I/38)
-74)
-bGS 621.11
-75)
-aGS II/138
-76)
-27. April 1969
+aGS III/399
 73)
+aGS III/400
+74)
+EG zum StGB (aGS I/38)
+75)
+bGS 621.11
+76)
+aGS II/138
+77)
+27. April 1969
+71)
 
 58
 
@@ -5154,6 +5164,8 @@ Beschluss
 24.09.2018
 24.09.2018
 24.09.2018
+24.02.2025
+24.02.2025
 
 Inkrafttreten
 01.01.2019
@@ -5193,6 +5205,8 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2026
+01.01.2026
 
 Element
 Art. 45 Abs. 2, b)
@@ -5232,6 +5246,8 @@ Art. 58 Abs. 2
 Art. 62
 Art. 62 Abs. 1
 Art. 62 Abs. 2bis
+Titel 2.6.4
+Art. 268a
 
 Änderung
 eingefügt
@@ -5270,6 +5286,8 @@ aufgehoben
 geändert
 Titel geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 
 211.1
@@ -5311,6 +5329,8 @@ Lf. Nr. / Abl.
 1366 / 2018, S. 1330
 1366 / 2018, S. 1330
 1366 / 2018, S. 1330
+1503 / 10.05.2024
+1503 / 10.05.2024
 
 65
 
@@ -7028,6 +7048,8 @@ Art. 254
 Art. 254 Abs. 1
 Art. 254a
 Art. 261 Abs. 1
+Titel 2.6.4
+Art. 268a
 Art. 271
 Art. 272
 Art. 272 Abs. 2
@@ -7071,6 +7093,8 @@ Beschluss
 20.03.2017
 20.03.2017
 27.04.1997
+24.02.2025
+24.02.2025
 12.09.2005
 12.09.2005
 12.09.2005
@@ -7110,6 +7134,8 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 27.04.1997
+01.01.2026
+01.01.2026
 01.01.2006
 01.01.2006
 01.01.2006
@@ -7149,6 +7175,8 @@ Titel geändert
 geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
 aufgehoben
 Titel geändert
 geändert
@@ -7188,6 +7216,8 @@ Lf. Nr. / Abl.
 1334 / 2017, S. 325
 1334 / 2017, S. 325
 661 / 1996, S. 1011
+1503 / 10.05.2024
+1503 / 10.05.2024
 926 / 2005, S. 159, 835
 926 / 2005, S. 159, 835
 926 / 2005, S. 159, 835
