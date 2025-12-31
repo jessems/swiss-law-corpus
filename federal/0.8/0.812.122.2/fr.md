@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Convention internationale du 19 octobre 2005 contre le dopage dans le sport (avec annexes et appendices)"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-95-20250101-fr-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-95-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention internationale<br>contre le dopage dans le sport
 
 Conclue à Paris le 19 octobre 2005<br>Approuvée par l’Assemblée fédérale le 13 juin 2008[^1]<br>Instrument de ratification déposé par la Suisse le 23 octobre 2008<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> décembre 2008
 
-(État le 1<sup>er</sup> janvier 2025)
+(État le 1<sup>er</sup> janvier 2026)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation, la science et la culture ci-après dénommée «l’UNESCO», réunie à Paris<br>du 3 au 21 octobre 2005 en sa 33<sup>e</sup> session,
 
@@ -633,7 +633,7 @@ Champ d’application le 15 février 2023
 | * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La convention ne s’applique pas au Groenland et aux Îles Féroé.<sup>b</sup> La convention ne s’applique pas à Tokélaou. |  |  |  |  |
 
 [^1]: RO 2009 519
-[^2]: Les app. 1 à 3 ne sont publiés ni au RO ni au RS. Ils peuvent être consultés à l’adresse du site Internet de l’UNESCO: http://portal.unesco.org/fr.
+[^2]: Les app. 1 à 3 ne sont publiés ni au RO ni au RS. Ils peuvent être consultés à l’adresse du site Internet de l’UNESCO: http://portal.unesco.org/fr .
 [^3]: RS 0.120
-[^4]: La liste actuelle des interdictions du Code mondial antidopage peut être gratuitement consultée en français et en allemand sur le site de l’Antidoping Suisse: www.sportintegrity.ch/fr/antidopage/droit/liste-des-interdictions, autorité compétente pour les mesures de lutte contre le dopage, conformément à l’art. 19 de la loi du 17 juin 2011 sur l’encouragement du sport (RS 415.0).
-[^5]: Conformément à l’art. 19 de la loi fédérale du 17 juin 2011 sur l’encouragement du sport (RS 415.0), le standard actuel peut être consulté gratuitement dans les trois langues officielles auprès de l’autorité compétente pour les mesures de lutte contre le dopage (Swiss Sport Integrity) à l’adresse: www.wada-ama.org/sites/default/files/2022-09/standard_international_pour_lautorisation_dusage_a_des_fins_therapeutiques_siaut_2023_0.pdf.
+[^4]: La liste actuelle des interdictions du Code mondial antidopage peut être gratuitement consultée en français et en allemand sur le site de l’Antidoping Suisse: www.sportintegrity.ch/fr/antidopage/droit/liste-des-interdictions , autorité compétente pour les mesures de lutte contre le dopage, conformément à l’art. 19 de la loi du 17 juin 2011 sur l’encouragement du sport (RS 415.0).
+[^5]: Conformément à l’art. 19 de la loi fédérale du 17 juin 2011 sur l’encouragement du sport (RS 415.0), le standard actuel peut être consulté gratuitement dans les trois langues officielles auprès de l’autorité compétente pour les mesures de lutte contre le dopage (Swiss Sport Integrity) à l’adresse: www.wada-ama.org/sites/default/files/2022-09/standard_international_pour_lautorisation_dusage_a_des_fins_therapeutiques_siaut_2023_0.pdf .
