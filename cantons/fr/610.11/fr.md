@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.11"
 title: "Ausführungsreglement zum Gesetz über den Finanzhaushalt des Staates"
 lang: "fr"
-version: "2025-11-01"
-source: "https://www.lexfind.ch/tolv/256139/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257153/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4936"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 610.11
 Règlement d'exécution de la loi sur les finances de l'Etat
 (RFE)
-du 12.03.1996 (version entrée en vigueur le 01.11.2025)
+du 12.03.1996 (version entrée en vigueur le 01.01.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 25 novembre 1994 sur les finances de l'Etat (LFE);
@@ -163,8 +163,7 @@ limites fixées aux articles 24a à 24e.
 Art. 7
 Pièces justificatives
 1
-Chaque opération comptable doit être fondée sur une pièce justificative
-écrite, munie du visa de contrôle de la personne compétente.
+Chaque opération comptable doit être fondée sur une pièce justificative, munie du visa de contrôle ou d'une validation électronique de la personne compétente.
 Art. 7a
 Annexes aux comptes (art. 12 let. e LFE)
 1
@@ -183,7 +182,6 @@ h) l'inventaire des actions, parts sociales, prêts et participations;
 i)
 des informations complémentaires relatives aux participations de
 250'000 francs et plus;
-
 4
 
 610.11
@@ -322,14 +320,13 @@ Provisions (art. 28 LFE)
 1
 Peut faire l'objet de provisions notamment une dépense qui résulte d'un engagement existant dont le montant dépasse 100'000 francs mais dont toutes
 les modalités ne sont pas encore arrêtées.
+2
+Le recours à des provisions présentant le caractère de réserve peut être exceptionnellement autorisé par le Conseil d'Etat. Ces provisions doivent être
+inscrites de manière explicite aux comptes et ne peuvent être utilisées qu'en
+conformité avec le but fixé lors de leur constitution.
 Art. 13a Préfinancements (art. 28a LFE)
 1
 Le préfinancement porte sur un investissement ou une subvention d'investissements.
-2
-Il ne se justifie que pour des projets dont le coût est de 5 millions de francs
-au moins.
-3
-L'utilisation du préfinancement est subordonnée à la création d'une base légale spécifique.
 
 6
 
@@ -337,11 +334,16 @@ L'utilisation du préfinancement est subordonnée à la création d'une base lé
 
 Finances de l'Etat – R
 
+Il ne se justifie que pour des projets dont le coût est de 5 millions de francs
+au moins.
+3
+L'utilisation du préfinancement est subordonnée à la création d'une base légale spécifique.
+4
 Le préfinancement est dissout lorsque le but visé est atteint ou lorsque le
 projet pour lequel il a été constitué est abandonné. L'abandon du projet est
 décidé par le Conseil d'Etat, notamment si aucune dépense n'a été engagée
 dans un délai de sept ans après l'adoption de la base légale spécifique.
-4
+2
 
 4
 
@@ -378,6 +380,13 @@ Ce solde est bloqué et mis en réserve sur un compte d'attente.
 Le Conseil d'Etat décide, sur le préavis de la Direction concernée ou, le cas
 échéant, de la commission de bâtisse, de l'utilisation éventuelle de la réserve
 constituée sur le compte d'attente.
+
+7
+
+610.11
+
+Finances de l'Etat – R
+
 5
 
 Crédit budgétaire, budget et comptes de l'Etat
@@ -386,16 +395,9 @@ Art. 18
 
 Crédit supplémentaire (art. 35, 45 al. 2 let. d et 46 al. 1 let. d
 LFE)
-
-La demande de crédit supplémentaire porte uniquement sur la dépense supplémentaire nette. Elle doit être dûment justifiée.
 1
-
-7
-
-610.11
-
-Finances de l'Etat – R
-
+La demande de crédit supplémentaire porte uniquement sur la dépense supplémentaire nette. Elle doit être dûment justifiée.
+2
 La couverture offerte à l'appui d'une demande de crédit supplémentaire doit
 correspondre à la réduction d'une autre dépense. Elle est:
 a) en priorité recherchée dans la même catégorie de dépenses;
@@ -408,8 +410,6 @@ budgétaires.
 3
 Chaque Direction transmet à l'Administration des finances ses projets d'arrêtés portant demandes de crédits supplémentaires au moins dix jours avant
 leur inscription à l'ordre du jour de la séance du Conseil d'Etat.
-2
-
 Art. 19
 Report de crédit (art. 37 LFE)
 1
@@ -427,6 +427,13 @@ peut être autorisé. En cas de différend, le Conseil d'Etat tranche.
 4
 Les reports de crédits font l'objet d'une demande dûment justifiée adressée à
 l'Administration des finances avant la fin de l'année civile.
+
+8
+
+610.11
+
+Finances de l'Etat – R
+
 Art. 20
 Transfert de crédit
 1
@@ -437,18 +444,8 @@ crédit budgétaire ne peut, en principe, être affecté qu'à l'objet pour lequ
 L'Administration des finances peut autoriser des transferts de crédits à l'intérieur d'un même groupe de comptes (deux premières positions du plan comptable) aux conditions cumulatives suivantes:
 a) la dépense est urgente et était imprévisible;
 b) elle est inférieure à 25'000 francs;
-8
-
-610.11
-
-Finances de l'Etat – R
-
-c)
-d)
-
-elle reste dans les limites du budget du groupe de comptes;
-elle a fait l'objet d'une demande écrite préalable.
-
+c) elle reste dans les limites du budget du groupe de comptes;
+d) elle a fait l'objet d'une demande écrite préalable.
 Art. 21
 Budget – Justification (art. 39 et 40 al. 2 LFE)
 1
@@ -476,10 +473,18 @@ de l'évolution du produit intérieur brut national et cantonal.
 3
 Il évalue la situation sur le marché du travail en se fondant sur le taux de
 chômage cantonal et le nombre de demandeurs d'emploi inscrits dans le canton.
-4
+
+9
+
+610.11
+
+Finances de l'Etat – R
+
 Il prend aussi en considération l'estimation des revenus fiscaux du Service
 cantonal des contributions et la statistique des salaires de la Caisse cantonale
 de compensation AVS.
+4
+
 Art. 22b Dérogations à la règle de l'équilibre (art. 40b al. 4 LFE)
 1
 Il peut être dérogé à la règle de l'équilibre du budget lorsqu'au moins une
@@ -488,16 +493,7 @@ a) le taux de variation du produit intérieur brut cantonal réel par rapport au
 trimestre précédent est négatif durant deux trimestres consécutifs;
 b) le taux de chômage ou le taux de demandeurs d'emploi dans le canton
 dépasse respectivement 5 et 7 %;
-9
-
-610.11
-
-Finances de l'Etat – R
-
-c)
-
-la variation annuelle des revenus fiscaux et des salaires est négative.
-
+c) la variation annuelle des revenus fiscaux et des salaires est négative.
 Art. 22c Besoins financiers exceptionnels (art. 40c al. 2 let. a LFE)
 1
 Peuvent être considérés comme exceptionnels les besoins financiers découlant à la fois d'événements ou situations:
@@ -519,6 +515,13 @@ Base de calcul des centimes additionnels (art. 41 al. 6 LFE)
 Les centimes additionnels peuvent affecter l'impôt sur le revenu et la fortune
 des personnes physiques, l'impôt sur le bénéfice et le capital des personnes
 morales, l'impôt minimal ainsi que l'impôt sur le bénéfice en capital.
+
+10
+
+610.11
+
+Finances de l'Etat – R
+
 Art. 24
 Comptes de l'Etat (art. 42 al. 4 LFE)
 1
@@ -536,17 +539,9 @@ administratives gérées par prestations des crédits portant sur plusieurs ann�
 2
 Les crédits pluriannuels octroyés par le Conseil d'Etat ne lient pas le Grand
 Conseil. Celui-ci se prononce sur les budgets annuels soumis par l'unité administrative.
-
-10
-
-610.11
-
-Finances de l'Etat – R
-
+3
 L'unité administrative établit ses budgets annuels en respectant le cadre posé
 par les crédits pluriannuels.
-3
-
 Art. 24b Crédit supplémentaire
 1
 Le dépassement de crédit prévisible entraînant une péjoration du solde des
@@ -570,10 +565,20 @@ c) la charge est supérieure à 5000 francs.
 Les règles suivantes sont en outre applicables:
 a) la constitution et la dissolution des provisions sont soumises préalablement à l'Administration des finances par les Directions concernées. Le
 Conseil d'Etat tranche les différends;
-b) la création et la dissolution des provisions sont enregistrées dans la
+11
+
+610.11
+
+Finances de l'Etat – R
+
+b)
+c)
+
+la création et la dissolution des provisions sont enregistrées dans la
 comptabilité financière;
-c) les provisions qui n'ont pas été utilisées pour réaliser l'objectif prévu
+les provisions qui n'ont pas été utilisées pour réaliser l'objectif prévu
 sont dissoutes au plus tard trois ans après leur création.
+
 Art. 24d Transfert de crédit
 1
 Les transferts de moyens financiers entre prestations à l'intérieur d'un même
@@ -582,18 +587,11 @@ a) le solde des charges et revenus du groupe de prestations concerné ne
 doit pas être péjoré par rapport au budget;
 b) la Direction concernée donne son accord;
 c) l'Administration des finances est informée.
-11
-
-610.11
-
-Finances de l'Etat – R
-
+2
 Les Directions peuvent déléguer la compétence prévue à l'alinéa 1 let. b aux
 unités administratives gérées par prestations qui leur sont subordonnées.
 3
 Un transfert de crédit entre groupes de prestations n'est pas autorisé.
-2
-
 Art. 24e Amortissements analytiques
 1
 Les unités administratives gérées par prestations peuvent procéder à des
@@ -620,13 +618,21 @@ relatifs à la mobilité ou à la formation.
 2
 Ils peuvent exceptionnellement être utilisés pour des projets stratégiques
 dans d'autres domaines.
-3
+
+12
+
+610.11
+
+Finances de l'Etat – R
+
 Seuls les projets présentant un coût à la charge de l'Etat de 20 millions de
 francs au moins peuvent bénéficier du fonds d'infrastructures.
 4
 Le Conseil d'Etat réexamine l'allocation des moyens du fonds d'infrastructures dans le cadre du plan financier de législature. Il procède aux éventuels
 ajustements qui s'imposent et en informe la Commission des finances et de
 gestion.
+3
+
 6
 6.1
 
@@ -636,18 +642,10 @@ Engagement des dépenses
 Art. 25
 Définition
 1
-L'engagement d'une dépense est la décision écrite par laquelle l'autorité
-compétente se lie à l'égard d'un tiers.
-12
-
-610.11
-
-Finances de l'Etat – R
-
+L'engagement d'une dépense est la décision écrite ou électronique par laquelle l'autorité compétente se lie à l'égard d'un tiers.
+2
 L'engagement ne peut être pris que dans les limites des crédits budgétaires
 ou des crédits d'engagement.
-2
-
 Art. 26
 Critères de calcul
 1
@@ -673,9 +671,16 @@ classe 31 du plan comptable «Biens, services, marchandises et autres charges
 d'exploitation» dont la somme excède 50'000 francs.
 2
 Les services sont compétents pour engager toutes les autres charges de fonctionnement.
-3
 Les établissements sont compétents pour engager toutes leurs charges de
 fonctionnement, dans les limites fixées par la Direction dont ils dépendent.
+3
+
+13
+
+610.11
+
+Finances de l'Etat – R
+
 Art. 29
 
 Compétences – Dépenses d'investissements (art. 44 al. 3 et 45 al.
@@ -686,13 +691,7 @@ a) au Conseil d'Etat, lorsque la somme est supérieure à 100'000 francs;
 b) aux Directions et établissements lorsque la somme est supérieure à
 50'000 et égale ou inférieure à 100'000 francs;
 c) aux services, lorsque la somme est égale ou inférieure à 50'000 francs.
-
-13
-
-610.11
-
-Finances de l'Etat – R
-
+2
 Lorsque les dépenses d'investissement sont effectuées dans le cadre d'un
 projet bénéficiant d'un crédit d'engagement octroyé par le Grand Conseil, les
 décisions d'adjudication appartiennent en principe au service compétent. Toutefois, elles doivent être soumises à la validation préalable du Conseil d'Etat
@@ -702,8 +701,6 @@ francs TTC;
 b) adjudications de marchés de construction dès 2'000'000 francs TTC;
 c) avenants ou avenants cumulés entraînant un dépassement de plus de
 50 % du montant initialement adjugé.
-2
-
 Art. 30
 Subdélégation – Principe
 1
@@ -729,56 +726,60 @@ Une Direction peut en tout temps retirer, totalement ou partiellement, les
 compétences financières qu'elle a déléguées à un service ou à un établissement.
 3
 La décision de retrait est portée à la connaissance de l'Administration des finances et de l'Inspection des finances.
-6.2
-
-Signature des ordres de paiement et des bordereaux de recettes
-
-Art. 33
-Contrôle
-1
-Avant de transmettre un ordre de paiement avec pièces justificatives, les
-établissements et services doivent procéder à tous les contrôles internes, formels et matériels.
-
 14
 
 610.11
 
 Finances de l'Etat – R
 
+6.2
+
+Signature des paiements et des bordereaux de recettes
+
+Art. 33
+Contrôle
+1
+Avant de transmettre des paiements avec pièces justificatives, les établissements et services doivent procéder à tous les contrôles internes, formels et
+matériels.
 Art. 34
 Directions et établissements
 1
-Le conseiller d'Etat-Directeur contresigne tous les ordres de paiement supérieurs à 50'000 francs émis par ses services. Il peut déléguer tout ou partie de
-cette compétence à son secrétaire général ou à son chef administratif. Il peut
-en tout temps abaisser la limite de 50'000 francs ou exiger de contresigner
-tous les ordres de paiement d'un de ses établissements ou services. Ces décisions sont portées à la connaissance de l'Administration des finances et de
-l'Inspection des finances.
+Le conseiller d'Etat-Directeur valide tous les paiements supérieurs à 50'000
+francs émis par ses services. Il peut déléguer tout ou partie de cette compétence à son secrétaire général ou à son chef administratif. Il peut en tout
+temps abaisser la limite de 50'000 francs ou exiger de valider tous les paiements d'un de ses établissements ou services. Ces décisions sont portées à la
+connaissance de l'Administration des finances et de l'Inspection des finances.
 2
-Le directeur d'établissement et son suppléant contresignent tous les ordres
-de paiement.
+Le directeur d'établissement et son suppléant valident tous les paiements.
 3
 En cas d'empêchement, le suppléant du conseiller d'Etat-Directeur ou, en
 son absence, un autre conseiller d'Etat-Directeur ou le suppléant désigné par
-le directeur d'établissement est autorisé à signer.
+le directeur d'établissement est autorisé à valider les paiements.
 Art. 35
 Services
 1
 Le chef de service et son suppléant, ou une autre personne désignée par le
-conseiller d'Etat-Directeur, signent les ordres de paiement égaux ou inférieurs
-à 50'000 francs.
+conseiller d'Etat-Directeur, valident les paiements égaux ou inférieurs à
+50'000 francs.
 2
-Le chef de service signe les ordres de paiement supérieurs à 50'000 francs
-avec le conseiller d'Etat-Directeur.
+Le chef de service valide les paiements supérieurs à 50'000 francs avec le
+conseiller d'Etat-Directeur.
 3
-En cas d'empêchement d'un chef de service ou de son suppléant, un remplaçant désigné par le conseiller d'Etat-Directeur est autorisé à signer.
+En cas d'empêchement d'un chef de service ou de son suppléant, un remplaçant désigné par le conseiller d'Etat-Directeur est autorisé à valider les paiements.
 Art. 36
 Bordereaux de recettes
 1
-Les articles 33 à 35 s'appliquent à la signature des bordereaux de recettes.
+Les articles 33 à 35 s'appliquent à la validation des bordereaux de recettes.
 Art. 37
 Spécimen de signatures
 1
 Chaque autorité compétente en matière financière remet un spécimen des signatures à l'Administration des finances et à l'Inspection des finances.
+
+15
+
+610.11
+
+Finances de l'Etat – R
+
 6.3
 
 Gestion financière
@@ -787,13 +788,6 @@ Art. 38
 Direction des finances (art. 46 al. 1 LFE) – Directives (let. a et c)
 1
 Le plan financier, le budget, les comptes de l'Etat, le plan comptable, les demandes de crédits supplémentaires et d'engagement sont élaborés conformément aux instructions émises par la Direction des finances.
-
-15
-
-610.11
-
-Finances de l'Etat – R
-
 Art. 39
 
 Direction des finances (art. 46 al. 1 LFE) – Conservation des
@@ -830,14 +824,6 @@ Direction des finances (art. 46 al. 1 LFE) – Blocage de paiements
 (let. g)
 1
 Lorsque la situation de trésorerie l'exige, la Direction des finances peut décider le blocage momentané des crédits de paiements.
-Art. 44
-Direction des finances (art. 46 al. 1 LFE) – Autorisation (let. k)
-1
-La création d'un service de caisse et de comptabilité, l'ouverture d'un
-compte postal ou d'un compte bancaire ont lieu avec l'accord de l'Administration des finances.
-2
-La double signature est exigée pour tous les mouvements intervenant sur ces
-comptes.
 
 16
 
@@ -845,6 +831,14 @@ comptes.
 
 Finances de l'Etat – R
 
+Art. 44
+Direction des finances (art. 46 al. 1 LFE) – Autorisation (let. k)
+1
+La création d'un service de caisse et de comptabilité, l'ouverture d'un
+compte postal ou d'un compte bancaire ont lieu avec l'accord de l'Administration des finances.
+2
+La double validation est exigée pour tous les mouvements intervenant sur
+ces comptes.
 Art. 45
 
 Etablissements et services (art. 47 al. 1 LFE) – Planification (let.
@@ -879,6 +873,13 @@ Ils tiennent, pour chaque crédit d'engagement, un contrôle qui porte notamment
 a) le solde du crédit;
 b) l'état des dépenses engagées et leurs échéances probables;
 c) le volume total des paiements effectués.
+
+17
+
+610.11
+
+Finances de l'Etat – R
+
 7
 
 Contrôle des finances
@@ -887,13 +888,6 @@ Art. 49
 Adjudications et achats importants (art. 51 al. 1 let. f LFE)
 1
 Sont considérés comme importants les adjudications et les achats de matériel et d'équipement d'un coût supérieur à 200'000 francs.
-
-17
-
-610.11
-
-Finances de l'Etat – R
-
 Art. 50
 Obligation d'informer (art. 52 LFE)
 1
@@ -935,21 +929,25 @@ Art. 55
 Abrogations
 1
 Sont abrogés:
-a) l'arrêté du 7 mai 1990 concernant les crédits d'engagement (RSF
-610.15);
-b) l'arrêté du 14 septembre 1992 concernant l'indexation et l'utilisation des
-montants disponibles dans les crédits d'engagement et les adjudications
-(RSF 610.16);
-c) l'arrêté du 1er juillet 1975 concernant les directives générales pour l'exécution du budget de l'Etat (RSF 611.31);
+a)
 
+l'arrêté du 7 mai 1990 concernant les crédits d'engagement (RSF
+610.15);
 18
 
 610.11
 
 Finances de l'Etat – R
 
+b)
+
+c)
 d)
 
+l'arrêté du 14 septembre 1992 concernant l'indexation et l'utilisation des
+montants disponibles dans les crédits d'engagement et les adjudications
+(RSF 610.16);
+l'arrêté du 1er juillet 1975 concernant les directives générales pour l'exécution du budget de l'Etat (RSF 611.31);
 l'arrêté du 25 mars 1986 concernant les rapports de contrôle de l'Inspection des finances (RSF 614.21).
 
 Art. 56
@@ -1267,6 +1265,20 @@ Elément touché
 10.12.2024
 06.10.2025
 06.10.2025
+15.12.2025
+15.12.2025
+15.12.2025
+15.12.2025
+15.12.2025
+15.12.2025
+15.12.2025
+15.12.2025
+15.12.2025
+15.12.2025
+15.12.2025
+15.12.2025
+15.12.2025
+15.12.2025
 
 Art. 13a
 Art. 14
@@ -1294,6 +1306,20 @@ Art. 1
 Art. 1 al. 3, d)
 Annexe 1
 Art. 29 al. 2
+Annexe 2
+Art. 7 al. 1
+Art. 13 al. 2
+Art. 25 al. 1
+Section 6.2
+Art. 33 al. 1
+Art. 34 al. 1
+Art. 34 al. 2
+Art. 34 al. 3
+Art. 35 al. 1
+Art. 35 al. 2
+Art. 35 al. 3
+Art. 36 al. 1
+Art. 44 al. 2
 Annexe 2
 
 Type de
@@ -1325,6 +1351,20 @@ modifié
 contenu modifié
 introduit
 contenu modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+contenu modifié
 
 Entrée en
 vigueur
@@ -1355,6 +1395,20 @@ vigueur
 01.12.2024
 01.11.2025
 01.11.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Source (ROF depuis 2002)
 
@@ -1362,20 +1416,6 @@ Entrée en
 vigueur
 01.07.1996
 01.01.2003
-01.01.2003
-01.06.2005
-01.01.2015
-01.01.2022
-01.01.2003
-01.01.2011
-01.01.2007
-01.01.2011
-01.06.2008
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
 
 Source (ROF depuis 2002)
 
@@ -1406,11 +1446,44 @@ Source (ROF depuis 2002)
 2024_102
 2025_074
 2025_074
+2025_104
+2025_104
+2025_104
+2025_104
+2025_104
+2025_104
+2025_104
+2025_104
+2025_104
+2025_104
+2025_104
+2025_104
+2025_104
+2025_104
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 1
+
+Type de
+modification
+acte de base
+modifié
+
+Adoption
+12.03.1996
+14.11.2002
+
+21
+
+BL/AGS 1996 f 149 / d 151
+2002_120
+
+610.11
+
+Finances de l'Etat – R
+Elément touché
 Art. 1
 Art. 1
 Art. 1
@@ -1421,76 +1494,17 @@ Art. 4
 Art. 4
 Art. 6
 Art. 6
+Art. 7 al. 1
 Art. 7a
 Art. 7b
 Section 3.2
 Art. 9
-
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-
-Adoption
-12.03.1996
-14.11.2002
-04.02.2003
-18.05.2005
-04.11.2014
-14.12.2021
-04.02.2003
-21.12.2010
-14.11.2006
-21.12.2010
-20.05.2008
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-
-21
-
-BL/AGS 1996 f 149 / d 151
-2002_120
-2003_029
-2005_049
-2014_080
-2021_186
-2003_029
-2010_161
-2006_143
-2010_161
-2008_055
-2010_161
-2010_161
-2010_161
-2010_161
-2010_161
-
-610.11
-
-Finances de l'Etat – R
-Elément touché
 Art. 9a
 Art. 10
 Art. 11
 Art. 12
 Art. 13
+Art. 13 al. 2
 Art. 13a
 Art. 14
 Art. 17
@@ -1519,14 +1533,245 @@ Section 5b
 Art. 24f
 Art. 24g
 Section 6
+Art. 25 al. 1
 Art. 28
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+
+Adoption
+04.02.2003
+18.05.2005
+04.11.2014
+14.12.2021
+04.02.2003
+21.12.2010
+14.11.2006
+21.12.2010
+20.05.2008
+21.12.2010
+15.12.2025
+21.12.2010
+21.12.2010
+21.12.2010
+21.12.2010
+21.12.2010
+21.12.2010
+14.11.2002
+21.12.2010
+21.12.2010
+15.12.2025
+21.12.2010
+21.12.2010
+21.12.2010
+21.12.2010
+14.11.2002
+08.11.2005
+21.12.2010
+14.11.2002
+21.12.2010
+14.11.2002
+08.11.2005
+08.11.2005
+08.11.2005
+21.12.2010
+08.11.2005
+21.12.2010
+08.11.2005
+21.12.2010
+20.05.2008
+20.05.2008
+20.05.2008
+20.05.2008
+20.05.2008
+20.05.2008
+21.12.2010
+21.12.2010
+21.12.2010
+21.12.2010
+15.12.2025
+14.11.2002
+
+22
+
+Entrée en
+vigueur
+01.01.2003
+01.06.2005
+01.01.2015
+01.01.2022
+01.01.2003
+01.01.2011
+01.01.2007
+01.01.2011
+01.06.2008
+01.01.2011
+01.01.2026
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2003
+01.01.2011
+01.01.2011
+01.01.2026
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2003
+01.01.2006
+01.01.2011
+01.01.2003
+01.01.2011
+01.01.2003
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2011
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2026
+01.01.2003
+
+Source (ROF depuis 2002)
+2003_029
+2005_049
+2014_080
+2021_186
+2003_029
+2010_161
+2006_143
+2010_161
+2008_055
+2010_161
+2025_104
+2010_161
+2010_161
+2010_161
+2010_161
+2010_161
+2010_161
+2002_120
+2010_161
+2010_161
+2025_104
+2010_161
+2010_161
+2010_161
+2010_161
+2002_120
+2005_112
+2010_161
+2002_120
+2010_161
+2002_120
+2005_112
+2005_112
+2005_112
+2010_161
+2005_112
+2010_161
+2005_112
+2010_161
+2008_055
+2008_055
+2008_055
+2008_055
+2008_055
+2008_055
+2010_161
+2010_161
+2010_161
+2010_161
+2025_104
+2002_120
+
+610.11
+
+Finances de l'Etat – R
+Elément touché
 Art. 28
 Art. 29
 Art. 29 al. 2
 Art. 31
 Art. 32
+Section 6.2
+Art. 33 al. 1
 Art. 34
+Art. 34 al. 1
+Art. 34 al. 2
+Art. 34 al. 3
 Art. 35
+Art. 35 al. 1
+Art. 35 al. 2
+Art. 35 al. 3
+Art. 36 al. 1
 Art. 37
 Art. 38
 Art. 40
@@ -1535,229 +1780,9 @@ Art. 42
 Art. 42
 Art. 44
 Art. 44
+Art. 44 al. 2
 Art. 45
 Art. 50
-
-Type de
-modification
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-Adoption
-21.12.2010
-21.12.2010
-14.11.2002
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-14.11.2002
-08.11.2005
-21.12.2010
-14.11.2002
-21.12.2010
-14.11.2002
-08.11.2005
-08.11.2005
-08.11.2005
-21.12.2010
-08.11.2005
-21.12.2010
-08.11.2005
-21.12.2010
-20.05.2008
-20.05.2008
-20.05.2008
-20.05.2008
-20.05.2008
-20.05.2008
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-14.11.2002
-21.12.2010
-14.11.2002
-06.10.2025
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-21.12.2010
-24.05.2005
-14.11.2002
-14.11.2002
-21.12.2010
-14.11.2002
-21.12.2010
-21.12.2010
-18.05.2005
-
-22
-
-Entrée en
-vigueur
-01.01.2011
-01.01.2011
-01.01.2003
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2003
-01.01.2006
-01.01.2011
-01.01.2003
-01.01.2011
-01.01.2003
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2011
-01.01.2006
-01.01.2011
-01.01.2006
-01.01.2011
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2003
-01.01.2011
-01.01.2003
-01.11.2025
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2011
-01.01.2006
-01.01.2003
-01.01.2003
-01.01.2011
-01.01.2003
-01.01.2011
-01.01.2011
-01.06.2005
-
-Source (ROF depuis 2002)
-2010_161
-2010_161
-2002_120
-2010_161
-2010_161
-2010_161
-2010_161
-2010_161
-2010_161
-2002_120
-2005_112
-2010_161
-2002_120
-2010_161
-2002_120
-2005_112
-2005_112
-2005_112
-2010_161
-2005_112
-2010_161
-2005_112
-2010_161
-2008_055
-2008_055
-2008_055
-2008_055
-2008_055
-2008_055
-2010_161
-2010_161
-2010_161
-2010_161
-2002_120
-2010_161
-2002_120
-2025_074
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2010_161
-2005_053
-2002_120
-2002_120
-2010_161
-2002_120
-2010_161
-2010_161
-2005_049
-
-610.11
-
-Finances de l'Etat – R
-Elément touché
 Art. 51
 Art. 53
 Art. 54
@@ -1766,9 +1791,37 @@ Annexe 1
 Annexe 2
 Annexe 2
 Annexe 2
+Annexe 2
 
 Type de
 modification
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 abrogé
 abrogé
@@ -1777,11 +1830,39 @@ contenu modifié
 titre et contenu modifiés
 contenu modifié
 contenu modifié
+contenu modifié
 
 Adoption
 
 Source (ROF depuis 2002)
 
+21.12.2010
+14.11.2002
+06.10.2025
+14.11.2002
+14.11.2002
+15.12.2025
+15.12.2025
+14.11.2002
+15.12.2025
+15.12.2025
+15.12.2025
+14.11.2002
+15.12.2025
+15.12.2025
+15.12.2025
+15.12.2025
+14.11.2002
+21.12.2010
+24.05.2005
+14.11.2002
+14.11.2002
+21.12.2010
+14.11.2002
+21.12.2010
+15.12.2025
+21.12.2010
+18.05.2005
 14.11.2002
 21.12.2010
 21.12.2010
@@ -1791,6 +1872,33 @@ Source (ROF depuis 2002)
 
 Entrée en
 vigueur
+01.01.2011
+01.01.2003
+01.11.2025
+01.01.2003
+01.01.2003
+01.01.2026
+01.01.2026
+01.01.2003
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2003
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2003
+01.01.2011
+01.01.2006
+01.01.2003
+01.01.2003
+01.01.2011
+01.01.2003
+01.01.2011
+01.01.2026
+01.01.2011
+01.06.2005
 01.01.2003
 01.01.2011
 01.01.2011
@@ -1800,15 +1908,45 @@ vigueur
 
 21.12.2010
 06.10.2025
+15.12.2025
 
 01.01.2011
 01.11.2025
+01.01.2026
 
 2010_161
 2025_074
+2025_104
 
 23
 
+2010_161
+2002_120
+2025_074
+2002_120
+2002_120
+2025_104
+2025_104
+2002_120
+2025_104
+2025_104
+2025_104
+2002_120
+2025_104
+2025_104
+2025_104
+2025_104
+2002_120
+2010_161
+2005_053
+2002_120
+2002_120
+2010_161
+2002_120
+2010_161
+2025_104
+2010_161
+2005_049
 2002_120
 2010_161
 2010_161
@@ -1944,23 +2082,34 @@ Finances de l'Etat – R
 ANNEXE 2
 Compétences financières (section 6)
 Compétences financières du Conseil d’Etat, des Directions, établissements
-et services en matière d’engagement des dépenses et de signatures, selon
+et services en matière d’engagement des dépenses et de validations, selon
 RFE :
-
 Organes
 
 Conseil d’Etat
-
-Nature
-des dépenses
 
 Engagement
 des dépenses
 sans recours à
 la subdélégation
 
+Droit à la
+validation
+sans recours à
+la subdélégation
+
 Dépenses compte des  100'000 francs
 investissements
+
+CE : pas de
+compétences en
+matière de
+validation des
+paiements
+
+Nature
+des dépenses
+
 Adjudications dans
 le cadre d’un projet
 bénéficiant d’un
@@ -1971,17 +2120,6 @@ du Grand Conseil
 pour les marchés
 de fourniture /
 service ;
-
-Droit à la
-signature
-sans recours à
-la subdélégation
-CE : pas de
-compétences en
-matière de signature
-des ordres de
-paiement
-
 ≥ 2'000'000 francs
 pour les marchés
 de construction ;
@@ -1992,6 +2130,7 @@ plus de 50 % du
 montant
 initialement
 adjugé
+
 Charges compte de
 résultats (y c.
 subventions)
@@ -2012,6 +2151,9 @@ suivantes :
 art. 23 LFE
 • ou classe 31
 « Biens, services,
+marchandises et
+autres charges
+d’exploitation »
 
  50'000 francs
 (art. 28 al. 1 et
@@ -2019,10 +2161,10 @@ art. 29)
 
 1
 
-Conseiller d’EtatDirecteur : ordre de
+Conseiller d’EtatDirecteur :
 paiement des
 services de plus de
-50'000 francs signé
+50'000 francs validé
 préalablement par le
 chef de service ou
 son suppléant
@@ -2034,23 +2176,10 @@ Finances de l'Etat – R
 
 Organes
 
+Etablissements
+
 Nature
 des dépenses
-
-Engagement
-des dépenses
-sans recours à
-la subdélégation
-
-Droit à la
-signature
-sans recours à
-la subdélégation
-
-marchandises et
-autres charges
-d’exploitation »
-Etablissements
 
 Dépenses compte des 50’001 à
 investissements
@@ -2060,6 +2189,11 @@ résultats (y c.
 subventions)
 
 Services
+
+Engagement
+des dépenses
+sans recours à
+la subdélégation
 
 selon limites
 fixées par la
@@ -2113,21 +2247,25 @@ art. 29)
 
 2
 
+Droit à la
+validation
+sans recours à
+la subdélégation
 Directeur
 d’établissement et
 son suppléant : tous
-les ordres de
-paiement (art. 34 al.
-2)
+les paiements (art.
+34 al. 2)
+
 Chef de service et
 suppléant ou une
 autre personne :
-ordre de paiement
-de 50'000 francs et
+paiement de
+50'000 francs et
 moins
 Chef de service ou
 suppléant avec
-conseiller d’EtatDirecteur : ordre de
+conseiller d’EtatDirecteur :
 paiement de plus de
 50'000 francs
 (art. 35 al. 1 et 2)
