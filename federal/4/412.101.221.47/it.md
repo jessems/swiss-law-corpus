@@ -4,8 +4,8 @@ sr: "412.101.221.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/865"
 title: "Ordinanza della SEFRI del 27 ottobre 2010 sulla formazione professionale di base Panettiera-pasticciera-confettiera/Panettiere-pasticciere-confettiere con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/865/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2010-865-20240401-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/865/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2010-865-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza della SEFRI
 
 sulla formazione professionale di base <br>Panettiera-pasticciera-confettiera/<br>Panettiere-pasticciere-confettiere <br>con attestato federale di capacità (AFC)
 
-del 27 ottobre 2010 (Stato 1° aprile 2024)
+del 27 ottobre 2010 (Stato 1° gennaio 2026)
 
 | 21104 | Panettiera-pasticciera-confettiera AFC/ Panettiere-pasticciere-confettiere AFC Bäckerin-Konditorin-Confiseurin EFZ/ Bäcker-Konditor-Confiseur EFZ Boulangère-pâtissière-confiseuse CFC/ Boulanger-pâtissier-confiseur CFC |
 |---|---|
@@ -155,13 +155,13 @@ Il piano di formazione:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^13] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^13] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^14].
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
-###### Art. 12 Requisiti professionali richiesti ai formatori[^14]
+###### Art. 12 Requisiti professionali richiesti ai formatori[^15]
 
-Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^15]
+Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^16]
 
 - a. attestato federale di capacità di panettiere-pasticciere-confettiere con almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - b. attestato federale di capacità di panettiere-pasticciere qualificato con almeno tre anni di esperienza professionale nel campo d’insegnamento;
@@ -170,25 +170,25 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 ###### Art. 13 Numero massimo di persone in formazione
 
-<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.[^16]
+<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.[^17]
 
-<sup>2</sup> Per ogni altro specialista impiegato al 100 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.[^17]
+<sup>2</sup> Per ogni altro specialista impiegato al 100 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.[^18]
 
-<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità o di una qualifica equivalente nel campo della persona in formazione.[^18]
+<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità o di una qualifica equivalente nel campo della persona in formazione.[^19]
 
-<sup>4</sup> Nelle aziende che possono impiegare soltanto una persona in formazione una seconda persona può iniziare il tirocinio quando la prima inizia l’ultimo anno della formazione professionale di base.[^19]
+<sup>4</sup> Nelle aziende che possono impiegare soltanto una persona in formazione una seconda persona può iniziare il tirocinio quando la prima inizia l’ultimo anno della formazione professionale di base.[^20]
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
 
-# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^20]
+# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^21]
 
-###### Art. 14[^21] Documentazione dell’apprendimento
+###### Art. 14[^22] Documentazione dell’apprendimento
 
 <sup>1</sup> Nel corso della formazione professionale pratica la persona in formazione tiene una documentazione dell’apprendimento in cui annota regolarmente i principali lavori eseguiti in relazione alle competenze operative da acquisire.
 
 <sup>2</sup> Almeno una volta al semestre il formatore controlla e firma la documentazione dell’apprendimento e la discute con la persona in formazione.
 
-###### Art. 14a[^22] Rapporto di formazione
+###### Art. 14a[^23] Rapporto di formazione
 
 <sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. A tal fine si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
@@ -198,7 +198,7 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 <sup>4</sup> Se nonostante le misure concordate gli obiettivi non sono raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
 
-###### Art. 15 Documentazione delle prestazioni nella formazione scolastica e formazione di base organizzata dalla scuola[^23]
+###### Art. 15 Documentazione delle prestazioni nella formazione scolastica e formazione di base organizzata dalla scuola[^24]
 
 Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
 
@@ -212,8 +212,8 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 - b. in un istituto di formazione autorizzato dal Cantone; o
 - c. al di fuori di un ciclo di formazione regolamentato, se
   - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
-  - 2.[^24] ha svolto almeno tre anni di tale esperienza professionale nel campo del panettiere-pasticciere-confettiere ACF, e
-  - 3.[^25] rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
+  - 2.[^25] ha svolto almeno tre anni di tale esperienza professionale nel campo del panettiere-pasticciere-confettiere ACF, e
+  - 3.[^26] rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
 
 ###### Art. 17 Oggetto
 
@@ -223,11 +223,11 @@ Nelle procedure di qualificazione si deve dimostrare di aver acquisito le compet
 
 <sup>1</sup>
 
-Nella procedura di qualificazione con esame finale vengono esaminati i campi di qualificazione sottoelencati nel modo seguente:[^26]
+Nella procedura di qualificazione con esame finale vengono esaminati i campi di qualificazione sottoelencati nel modo seguente:[^27]
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da 12 a 16 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di eseguire le attività richieste, in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
-- b.[^27] «conoscenze professionali», della durata di 4 ore e ½; l’esame ha luogo verso la fine della formazione professionale di base. L’esame è sia scritto sia orale; l’esame orale dura al massimo mezz’ora;
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^28] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b.[^28] «conoscenze professionali», della durata di 4 ore e ½; l’esame ha luogo verso la fine della formazione professionale di base. L’esame è sia scritto sia orale; l’esame orale dura al massimo mezz’ora;
+- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^29] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^30].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -235,14 +235,14 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 <sup>1</sup>
 
-La procedura di qualificazione con esame finale è superata se:[^29]
+La procedura di qualificazione con esame finale è superata se:[^31]
 
 - a. per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una nota superiore; e
 - b. la nota complessiva raggiunge o supera il 4.
 
 <sup>2</sup> La nota complessiva è data dalla media, arrotondata a un decimale, delle note ponderate dei singoli campi di qualificazione dell’esame finale nonché della nota ponderata relativa all’insegnamento professionale.
 
-<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle sei note delle pagelle semestrali relative all’insegnamento professionale.[^30]
+<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle sei note delle pagelle semestrali relative all’insegnamento professionale.[^32]
 
 <sup>4</sup>
 
@@ -277,9 +277,9 @@ Per il calcolo della nota complessiva valgono le note sotto elencate con la segu
 
 <sup>1</sup> Chi ha superato una procedura di qualificazione consegue l’attestato federale di capacità (AFC).
 
-<sup>2</sup> L’attestato federale di capacità conferisce il diritto di avvalersi del titolo legalmente protetto di «panettiera-pasticciera-confettiera AFC»/«panettiere-pasticciere-confet-tiere AFC».[^31]
+<sup>2</sup> L’attestato federale di capacità conferisce il diritto di avvalersi del titolo legalmente protetto di «panettiera-pasticciera-confettiera AFC»/«panettiere-pasticciere-confet-tiere AFC».[^33]
 
-<sup>2bis</sup> L’attestato federale di capacità riporta l’indirizzo professionale.[^32]
+<sup>2bis</sup> L’attestato federale di capacità riporta l’indirizzo professionale.[^34]
 
 <sup>3</sup>
 
@@ -289,7 +289,7 @@ Nel certificato delle note relativo all’attestato federale di capacità conseg
 - b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 21 capoverso 1, la nota relativa all’insegnamento professionale;
 - c. l’indirizzo professionale.
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità della formazione nelle professioni di produzione della panetteria‑pasticceria-confetteria[^33]
+# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità della formazione nelle professioni di produzione della panetteria‑pasticceria-confetteria[^35]
 
 ###### Art. 23
 
@@ -301,7 +301,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità della formaz
 - b. un rappresentante della scuola professionale Richemont;
 - c. un rappresentante dei docenti di materie professionali;
 - d. un rappresentante dell’Associazione Svizzera del Personale della Panetteria e Pasticceria (asppp);
-- e. almeno un rappresentante della Confederazione e almeno uno dei Cantoni.[^34]
+- e. almeno un rappresentante della Confederazione e almeno uno dei Cantoni.[^36]
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
@@ -317,7 +317,7 @@ Essa svolge in particolare i compiti seguenti:
 - d.
   esprime un parere:
   - 1. riguardo agli strumenti per la validazione degli apprendimenti acquisiti,
-  - 2. riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^35]
+  - 2. riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^37]
 
 # Sezione 11: Disposizioni finali
 
@@ -327,10 +327,10 @@ Essa svolge in particolare i compiti seguenti:
 
 Sono abrogati:
 
-- a. il regolamento del 20 agosto 1997[^36] concernente il tirocinio e l’esame finale di tirocinio per panettieri-pasticcieri qualificati;
-- b. il programma del 20 agosto 1997[^37] per l’insegnamento professionale dei panettieri-pasticcieri qualificati;
-- c. il regolamento del 5 febbraio 2001[^38] concernente il tirocinio e l’esame finale di tirocinio per pasticcieri-confettieri qualificati;
-- d. il programma del 5 febbraio 2001[^39] per l’insegnamento professionale dei pasticcieri-confettieri qualificati.
+- a. il regolamento del 20 agosto 1997[^38] concernente il tirocinio e l’esame finale di tirocinio per panettieri-pasticcieri qualificati;
+- b. il programma del 20 agosto 1997[^39] per l’insegnamento professionale dei panettieri-pasticcieri qualificati;
+- c. il regolamento del 5 febbraio 2001[^40] concernente il tirocinio e l’esame finale di tirocinio per pasticcieri-confettieri qualificati;
+- d. il programma del 5 febbraio 2001[^41] per l’insegnamento professionale dei pasticcieri-confettieri qualificati.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 24 novembre 1988 concernente i corsi d’introduzione per panettieri qualificati e apprendisti panettieri-pasticcieri.
 
@@ -342,7 +342,7 @@ Sono abrogati:
 
 <sup>2</sup> Chi ripete l’esame finale di tirocinio per panettiere-pasticciere e pasticciere-confettiere entro il 31 dicembre 2015 viene valutato, su richiesta, in base al diritto previgente.
 
-###### Art. 25a[^40] Disposizioni transitorie relative alla modifica del 1° novembre 2017
+###### Art. 25a[^42] Disposizioni transitorie relative alla modifica del 1° novembre 2017
 
 <sup>1</sup> Le persone che hanno iniziato la formazione di panettiere-pasticciere-confettiere prima dell’entrata in vigore della modifica del 1° novembre 2017, la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2022.
 
@@ -369,7 +369,7 @@ Sono abrogati:
 [^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
 [^12]: Abrogato dal n. I dell’O della SEFRI del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6569).
 [^13]: RS 412.101.241
-[^14]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
+[^14]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
 [^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
 [^16]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
 [^17]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
@@ -377,22 +377,24 @@ Sono abrogati:
 [^19]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
 [^20]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
 [^21]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
-[^22]: Introdotto dal n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
-[^23]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
+[^22]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
+[^23]: Introdotto dal n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
 [^24]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
 [^25]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
 [^26]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
 [^27]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
-[^28]: RS 412.101.241
-[^29]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
-[^30]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
+[^28]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
+[^29]: RS 412.101.241
+[^30]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
 [^31]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
-[^32]: Introdotto dal n. I dell’O della SEFRI del 26 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 637).
+[^32]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
 [^33]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
-[^34]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
+[^34]: Introdotto dal n. I dell’O della SEFRI del 26 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 637).
 [^35]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
-[^36]: FF 1997 IV 1026
-[^37]: FF 1997 IV 1026
-[^38]: FF 2001 1303
-[^39]: FF 2001 1303
-[^40]: Introdotto dal n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
+[^36]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
+[^37]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
+[^38]: FF 1997 IV 1026
+[^39]: FF 1997 IV 1026
+[^40]: FF 2001 1303
+[^41]: FF 2001 1303
+[^42]: Introdotto dal n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
