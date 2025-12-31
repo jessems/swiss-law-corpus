@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/245020/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257231/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.100
 
 Polizeiverordnung (PolV)
-Vom 21. Juni 2005 (Stand 1. Oktober 2019)
+Vom 21. Juni 2005 (Stand 1. Januar 2026)
 
 Gestützt auf Art. 39 des Polizeigesetzes1) des Kantons Graubünden vom 20. Oktober
 2004
@@ -370,24 +370,29 @@ Nachrichtendienst
 1
 Die Polizeikommandantin oder der Polizeikommandant übt die Dienstaufsicht im
 Sinne von Artikel 82 des Nachrichtendienstgesetzes5) aus.
+Art. 32b *
 
-5a. Massnahmen *
-Art. 33
-Polizeiliche Massnahmen *
+Bedrohungsmanagement
+1. Leistungsvereinbarung
 1
-Über die folgenden Massnahmen des Polizeigesetzes 6) entscheidet eine Polizeioffizierin oder ein Polizeioffizier: *
-a) * Anhaltung gemäss Artikel 9 Absatz 4;
-b) * Polizeigewahrsam gemäss Artikel 15;
-c) * Eingreifen bei häuslicher Gewalt gemäss Artikel 16;
-d) * Durchsuchen von nicht öffentlichen Räumlichkeiten gemäss Artikel 20;
-e) * …
-f) * Überwachungen des Post- und Fernmeldeverkehrs ausserhalb von Strafverfahren gemäss Artikel 22d.
-g) * …
+Die Kantonspolizei kann mit Dritten Leistungsvereinbarungen abschliessen, um die
+ihr im Bedrohungsmanagement obliegenden Aufgaben zu erfüllen.
+Art. 32c *
+2. Fachstelle KBM
+1
+Die Fachstelle KBM führt das Bedrohungsmanagement.
+Art. 32d *
+3. Fachgremium KBM
+1
+Das Fachgremium unterstützt die Fachstelle KBM beim Aufbau und der Weiterentwicklung des Bedrohungsmanagements. Es wird von der Fachstelle KBM geleitet.
+2
+Dem Fachgremium gehören je ein Mitglied der folgenden Behörden an:
+a)
+der Kantonspolizei;
 2)
 3)
 4)
 5)
-6)
 
 8
 
@@ -395,18 +400,48 @@ BR 613.000
 BR 613.000
 BR 613.000
 SR 121
-BR 613.000
 
 613.100
-2
+b)
+der Staatsanwaltschaft;
+c)
+der Kindes- und Erwachsenenschutzbehörde;
+d)
+des Amts für Justizvollzug;
+e)
+des Amts für Migration und Zivilrecht;
+f)
+des kantonalen Sozialamts;
+g)
+der Psychiatrischen Dienste Graubünden.
 3
+Die Mitglieder werden von den jeweiligen Behörden bezeichnet.
+4
+Das Fachgremium kann weitere Personen beiziehen.
 
-…*
-…*
+5a. Massnahmen *
+Art. 33
 
+Zuständigkeit
+1. Polizeiliche Massnahmen *
+1
+Über die folgenden Massnahmen des Polizeigesetzes 6) entscheidet eine Polizeioffizierin oder ein Polizeioffizier: *
+a) * Anhaltung gemäss Artikel 9 Absatz 4;
+abis) * Ausgrenzung gemäss Artikel 12a;
+b) * Polizeigewahrsam gemäss Artikel 15;
+c) * besondere Massnahmen gegen Gewalt, Drohungen oder Nachstellungen gemäss Artikel 16;
+d) * Durchsuchen von nicht öffentlichen Räumlichkeiten gemäss Artikel 20;
+e) * …
+f) * Überwachungen des Post- und Fernmeldeverkehrs ausserhalb von Strafverfahren gemäss Artikel 22d.
+g) * …
+2
+…*
+3
+…*
 Art. 33a *
 
-Massnahmen des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen *
+2. Massnahmen des Konkordats über Massnahmen gegen Gewalt
+anlässlich von Sportveranstaltungen *
 1
 Die Polizeikommandantin oder der Polizeikommandant ist die zuständige Behörde
 gemäss Artikel 3a und Artikel 3b Absatz 2 des Konkordats über Massnahmen gegen
@@ -418,7 +453,17 @@ c) * …
 …*
 3
 …*
+6)
+7)
+
+BR 613.000
+BR 613.180
+
+9
+
+613.100
 4
+
 Über folgende polizeiliche Massnahmen des Konkordats über Massnahmen gegen
 Gewalt anlässlich von Sportveranstaltungen entscheidet eine Polizeioffizierin oder
 ein Polizeioffizier: *
@@ -429,7 +474,7 @@ Meldeauflage gemäss Artikel 6 und Artikel 7 des Konkordats;
 c)
 Polizeigewahrsam gemäss Artikel 8 und Artikel 9 des Konkordats.
 Art. 33b *
-Massnahmen der Strafprozessordnung *
+3. Massnahmen der Strafprozessordnung *
 1
 Die Kantonspolizei bestimmt, welche Polizistinnen und Polizisten Zeuginnen und
 Zeugen im Auftrag der Staatsanwaltschaft einvernehmen dürfen.
@@ -441,6 +486,21 @@ b)
 Observation gemäss Artikel 282 Absatz 1;
 c)
 verdeckte Fahndung gemäss Artikel 298b Absatz 1.
+Art. 33c *
+Mitteilung
+1
+Die Kantonspolizei teilt Massnahmen gegen Gewalt, Drohungen oder Nachstellungen folgenden Behörden mit:
+a)
+der Kindes- und Erwachsenenschutzbehörde, wenn Minderjährige betroffen
+sind oder Massnahmen des Erwachsenenschutzes in Betracht kommen;
+b)
+dem Amt für Migration und Zivilrecht, wenn ausländer- oder asylrechtliche
+Massnahmen in Betracht kommen;
+c)
+den Schulbehörden, wenn dies zum Schutz von schulpflichtigen Kindern und
+Jugendlichen erforderlich ist;
+d)
+den Polizeiorganen anderer Kantone, wenn dies zum Vollzug der angeordneten Massnahme erforderlich ist.
 Art. 34 *
 
 …
@@ -449,21 +509,20 @@ Art. 34a *
 Bild- und Tonüberwachung ohne Personenidentifikation
 1
 Die Kantonspolizei kann allgemein zugängliche Orte bild- und tonmässig überwachen, wenn dadurch keine Personendaten erhoben werden.
-
-7)
-8)
-
-BR 613.180
-SR 312.0
-
-9
-
-613.100
 Art. 34b *
 Verdeckte Überwachung allgemein zugänglicher Orte
 1
 Massnahmen im Sinne von Artikel 22a des Polizeigesetzes9) werden angeordnet,
 um Straftaten oder Straftäterinnen und Straftäter zu identifizieren.
+8)
+9)
+
+10
+
+SR 312.0
+BR 613.000
+
+613.100
 Art. 34c *
 Einsatzbezogene Informationsbeschaffung und Überwachung
 1
@@ -498,27 +557,24 @@ Erfolgt der Dienst bewaffnet oder zur Durchführung einer Massnahme nach Artikel
 oder zum Polizisten mit eidgenössischem Fachausweis. *
 3
 Es gelten die gleichen Übergangsbestimmungen wie bei der Einführung der eidgenössischen Berufsprüfung12).
-
-9)
-
-BR 613.000
-BR 613.000
-11)
-BR 613.000
-12)
-Art. 30 Regelement des SPI über die Berufsprüfung für Polizist/Polizistin, genehmigt vom
-EVD
-10)
-
-10
-
-613.100
 Art. 36
 Bezeichnung Gemeindepolizei
 1
 Gemeindepolizeiorgane sind als solche zu bezeichnen und müssen sich hinsichtlich
 der Beschriftung von Fahrzeugen und der Uniform von der Kantonspolizei deutlich
 unterscheiden. Über Ausnahmen entscheidet die Polizeikommandantin oder der Polizeikommandant.
+10)
+
+BR 613.000
+BR 613.000
+12)
+Art. 30 Regelement des SPI über die Berufsprüfung für Polizist/Polizistin, genehmigt vom
+EVD
+11)
+
+11
+
+613.100
 Art. 36a *
 Ordnungsbussenverfahren
 1
@@ -550,25 +606,10 @@ Art. 38 *
 
 …
 
-Art. 39
-Daten über gewaltbereite Personen
-1
-Daten über gewaltbereite Personen nach Artikel 28 des Polizeigesetzes15) werden
-bearbeitet, wenn Hinweise bestehen auf die Verübung, Androhung oder Wiederholung einer insbesondere gegen Leib, Leben und Freiheit gerichteten strafbaren Handlung. *
-2
-…*
+Art. 39 *
 
-13)
+…
 
-BR 613.000
-BR 350.000
-15)
-BR 613.000
-14)
-
-11
-
-613.100
 Art. 40
 Datenzugriff
 1
@@ -578,13 +619,22 @@ die Erfüllung gerichts- oder sicherheitspolizeilicher Aufgaben notwendig ist.
 Zugriffe auf Datenbearbeitungssysteme werden protokolliert. *
 Art. 41 *
 
+13)
+14)
+
+12
+
+BR 613.000
+BR 350.000
+
 …
 
+613.100
 Art. 42
 Einsichtsrecht
 1
 Jedermann kann bei der Kantonspolizei Einsicht über die seine Person betreffenden
-Daten verlangen. Die Einschränkungen richten sich nach dem kantonalen Datenschutzgesetz16).
+Daten verlangen. Die Einschränkungen richten sich nach dem kantonalen Datenschutzgesetz15).
 2
 Die betroffene Person kann deren Berichtigung verlangen, sofern unrichtige Daten
 gespeichert sind.
@@ -602,26 +652,54 @@ Für die Datensicherheit gelten die Vorschriften des Amtes für Informatik.
 Die Kantonspolizei ist verantwortlich für die Datenerhaltung und Datenpflege. Sie
 trifft die notwendigen Massnahmen zum Schutz der Daten vor unberechtigtem Zugriff und Verlust.
 3
-Die Kantonspolizei bestimmt eine Datenschutzbeauftragte oder einen Datenschutzbeauftragten.
+…*
+Art. 43a *
+
+Bedrohungsmanagement
+1. Datenbearbeitungssystem
+1
+Die Kantonspolizei bearbeitet die Daten aus dem Bedrohungsmanagement in einem eigenen Datenbearbeitungssystem.
+2
+Zugriff auf dieses Datenbearbeitungssystem erhalten nur Personen, die diese Informationen benötigen, um die ihnen übertragenen polizeilichen Aufgaben zu erfüllen. Die Polizeikommandantin oder der Polizeikommandant legt die Zugriffsberechtigung rollenbezogen fest.
+3
+Wird kein Fall eröffnet, werden die Daten spätestens nach fünf Jahren vernichtet.
+In den anderen Fällen sind die Daten spätestens zehn Jahre nach Abschluss des Fal les zu vernichten.
+Art. 43b *
+2. Fallkonferenz
+1
+Die Fachstelle KBM bezeichnet die Behörden, Fachpersonen und privaten Organisationen, die an einer Fallkonferenz teilnehmen.
+2
+Sie macht die Beteiligten auf ihre Verschwiegenheitspflicht und die Folgen der
+Missachtung aufmerksam. Personen, die nicht dem Amtsgeheimnis unterstehen, haben die Einhaltung der Schweigepflicht unterschriftlich zu bestätigen.
+3
+Die Fachstelle KBM protokolliert die Ergebnisse der Fallkonferenz.
+15)
+
+BR 171.100
+
+13
+
+613.100
+4
+
+Sie kann die Leitung der Fallkonferenz einer anderen Behörde übertragen.
 
 8. Schlussbestimmungen
 Art. 44
 In-Kraft-Treten, Aufheben bisherigen Rechts
 1
 Diese Verordnung tritt auf den 1. Juli 2005 in Kraft. Gleichzeitig werden das
-Dienst- und Organisationsreglement der Kantonspolizei vom 24. August 198717) und
+Dienst- und Organisationsreglement der Kantonspolizei vom 24. August 198716) und
 das Rekrutierungs- und Beförderungsreglement der Kantonspolizei Graubünden
-vom 27. Oktober 199818) aufgehoben.
+vom 27. Oktober 199817) aufgehoben.
 
 16)
-
-BR 171.100
-AGS 1987, 1827 und Änderungen gemäss Register AGS
-18)
-AGS 1998, 4270 und AGS 2000, 4582
 17)
 
-12
+14
+
+AGS 1987, 1827 und Änderungen gemäss Register AGS
+AGS 1998, 4270 und AGS 2000, 4582
 
 613.100
 
@@ -913,7 +991,7 @@ AGS Fundstelle
 2018-024
 2018-024
 
-13
+15
 
 613.100
 Beschluss
@@ -945,8 +1023,21 @@ Beschluss
 24.09.2019
 24.09.2019
 24.09.2019
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
 
-14
+16
 
 Inkrafttreten
 01.01.2019
@@ -977,6 +1068,19 @@ Inkrafttreten
 01.10.2019
 01.10.2019
 01.10.2019
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Art. 34b
@@ -1007,6 +1111,19 @@ Art. 25 Abs. 2
 Art. 29
 Art. 29 Abs. 1
 Art. 29 Abs. 2
+Art. 32b
+Art. 32c
+Art. 32d
+Art. 33
+Art. 33 Abs. 1, abis)
+Art. 33 Abs. 1, c)
+Art. 33a
+Art. 33b
+Art. 33c
+Art. 39
+Art. 43 Abs. 3
+Art. 43a
+Art. 43b
 
 Änderung
 eingefügt
@@ -1036,6 +1153,19 @@ geändert
 geändert
 Titel geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
+geändert
+Titel geändert
+Titel geändert
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -1067,6 +1197,19 @@ AGS Fundstelle
 2019-022
 2019-022
 2019-022
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
 
 613.100
 
@@ -1116,23 +1259,23 @@ Art. 29
 Art. 29 Abs. 1
 Art. 29 Abs. 2
 Art. 32a
+Art. 32b
+Art. 32c
+Art. 32d
 Titel 5a.
+Art. 33
 Art. 33
 Art. 33
 Art. 33 Abs. 1
 Art. 33 Abs. 1
 Art. 33 Abs. 1, a)
+Art. 33 Abs. 1, abis)
 Art. 33 Abs. 1, b)
+Art. 33 Abs. 1, c)
 Art. 33 Abs. 1, c)
 Art. 33 Abs. 1, c)
 Art. 33 Abs. 1, d)
 Art. 33 Abs. 1, e)
-Art. 33 Abs. 1, f)
-Art. 33 Abs. 1, f)
-Art. 33 Abs. 1, g)
-Art. 33 Abs. 1, g)
-Art. 33 Abs. 2
-Art. 33 Abs. 2
 
 Beschluss
 21.06.2005
@@ -1179,22 +1322,22 @@ Beschluss
 24.09.2019
 24.09.2019
 18.12.2018
+16.12.2025
+16.12.2025
+16.12.2025
 18.12.2018
 19.06.2007
 18.12.2018
+16.12.2025
 05.07.2011
 18.12.2018
 18.12.2018
+16.12.2025
 18.12.2018
 19.06.2007
 18.12.2018
+16.12.2025
 18.12.2018
-18.12.2018
-21.12.2010
-18.12.2018
-21.12.2010
-18.12.2018
-26.05.2015
 18.12.2018
 
 Inkrafttreten
@@ -1242,22 +1385,22 @@ Inkrafttreten
 01.10.2019
 01.10.2019
 01.01.2019
+01.01.2026
+01.01.2026
+01.01.2026
 01.01.2019
 01.07.2007
 01.01.2019
+01.01.2026
 01.07.2011
 01.01.2019
 01.01.2019
+01.01.2026
 01.01.2019
 01.07.2007
 01.01.2019
+01.01.2026
 01.01.2019
-01.01.2019
-01.01.2011
-01.01.2019
-01.01.2011
-01.01.2019
-21.05.2015
 01.01.2019
 
 Änderung
@@ -1306,21 +1449,21 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
 Titel geändert
 Titel geändert
+Titel geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 geändert
 geändert
 eingefügt
-aufgehoben
-eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 
 AGS Fundstelle
@@ -1344,27 +1487,34 @@ AGS Fundstelle
 2019-022
 2019-022
 2018-024
+2025-072
+2025-072
+2025-072
 2018-024
 2018-024
+2025-072
 2018-024
 2018-024
+2025-072
 2018-024
 2018-024
+2025-072
 2018-024
-2018-024
-2010, 4815
-2018-024
-2010, 4815
-2018-024
-2015-018
 2018-024
 
-15
+17
 
 613.100
 Element
+Art. 33 Abs. 1, f)
+Art. 33 Abs. 1, f)
+Art. 33 Abs. 1, g)
+Art. 33 Abs. 1, g)
+Art. 33 Abs. 2
+Art. 33 Abs. 2
 Art. 33 Abs. 3
 Art. 33 Abs. 3
+Art. 33a
 Art. 33a
 Art. 33a
 Art. 33a Abs. 1
@@ -1377,7 +1527,9 @@ Art. 33a Abs. 3
 Art. 33a Abs. 4
 Art. 33b
 Art. 33b
+Art. 33b
 Art. 33b Abs. 2
+Art. 33c
 Art. 34
 Art. 34a
 Art. 34b
@@ -1387,18 +1539,29 @@ Art. 34e
 Art. 35 Abs. 2
 Art. 36a
 Art. 38
+Art. 39
 Art. 39 Abs. 1
 Art. 39 Abs. 2
 Art. 40 Abs. 2
 Art. 41
+Art. 43 Abs. 3
+Art. 43a
+Art. 43b
 
-16
+18
 
 Beschluss
+21.12.2010
+18.12.2018
+21.12.2010
+18.12.2018
+26.05.2015
+18.12.2018
 26.05.2015
 18.12.2018
 19.06.2007
 18.12.2018
+16.12.2025
 21.12.2010
 26.05.2015
 26.05.2015
@@ -1409,6 +1572,9 @@ Beschluss
 18.12.2018
 21.12.2010
 18.12.2018
+16.12.2025
+18.12.2018
+16.12.2025
 18.12.2018
 18.12.2018
 18.12.2018
@@ -1418,17 +1584,27 @@ Beschluss
 18.12.2018
 18.12.2018
 18.12.2018
+16.12.2025
 18.12.2018
 18.12.2018
 18.12.2018
 18.12.2018
-18.12.2018
+16.12.2025
+16.12.2025
+16.12.2025
 
 Inkrafttreten
+01.01.2011
+01.01.2019
+01.01.2011
+01.01.2019
+21.05.2015
+01.01.2019
 21.05.2015
 01.01.2019
 01.07.2007
 01.01.2019
+01.01.2026
 01.01.2011
 21.05.2015
 21.05.2015
@@ -1439,6 +1615,9 @@ Inkrafttreten
 01.01.2019
 01.01.2011
 01.01.2019
+01.01.2026
+01.01.2019
+01.01.2026
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1448,16 +1627,26 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2026
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
-01.01.2019
+01.01.2026
+01.01.2026
+01.01.2026
 
 Änderung
+geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
 Titel geändert
 geändert
 geändert
@@ -1469,6 +1658,8 @@ aufgehoben
 eingefügt
 eingefügt
 Titel geändert
+Titel geändert
+eingefügt
 eingefügt
 aufgehoben
 eingefügt
@@ -1479,15 +1670,26 @@ eingefügt
 geändert
 eingefügt
 aufgehoben
+aufgehoben
 geändert
 aufgehoben
 eingefügt
 aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 
 AGS Fundstelle
+2010, 4815
+2018-024
+2010, 4815
+2018-024
+2015-018
+2018-024
 2015-018
 2018-024
 2018-024
+2025-072
 2010, 4815
 2015-018
 2015-018
@@ -1498,6 +1700,9 @@ AGS Fundstelle
 2018-024
 2010, 4815
 2018-024
+2025-072
+2018-024
+2025-072
 2018-024
 2018-024
 2018-024
@@ -1507,8 +1712,11 @@ AGS Fundstelle
 2018-024
 2018-024
 2018-024
+2025-072
 2018-024
 2018-024
 2018-024
 2018-024
-2018-024
+2025-072
+2025-072
+2025-072
