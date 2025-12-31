@@ -4,8 +4,8 @@ sr: "131.235"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga"
 title: "Constitution de la République et canton du Jura, du 20 mars 1977"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20250101-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Constitution <br>de la République et Canton du Jura
 
-du 20 mars 1977 (État le 1<sup>er</sup> janvier 2025)[^1]
+du 20 mars 1977 (État le 1<sup>er</sup> janvier 2026)[^1]
 
 Le peuple jurassien
 
@@ -1184,6 +1184,12 @@ Le Gouvernement fixe l’entrée en vigueur de la présente modification[^46].
 
 <sup>4</sup> Dès l’entrée en vigueur de la présente modification, les membres du Gouvernement ne sont rééligibles que deux fois, les élections et réélections antérieures à l’entrée en vigueur de la présente modification étant comptabilisées.
 
+###### Art. 15[^49]
+
+<sup>1</sup> Pendant les années 2026 à 2031, il peut être dérogé aux al. 1 et 2 de l’art. 123*a* pour neutraliser les effets de l’accueil de la commune municipale de Moutier dans le canton du Jura. La loi règle les modalités.
+
+<sup>2</sup> La totalité des montants neutralisés dans le calcul du mécanisme du frein à l’endettement en application de l’al. 1 doit être compensée.
+
 # Index des matières
 
 Les chiffres renvoient aux articles et divisions d’articles de la Constitution
@@ -1710,6 +1716,7 @@ Financement
 - – gestion des finances publiques
   - – dispositions générales 123
   - – frein à l’endettement123*a*
+    - – dérogation temporaire disp. fin. et trans. 15
   - – publicité des comptes et du budget 124
   - – financement 125
   - – péréquation financière 126
@@ -1751,6 +1758,8 @@ Formation
 - – professionnelle 35<sup>2, 3</sup>, 40<sup>2</sup>
 
 **Frein à l’endettement**123*a*
+
+- – dérogation temporaire disp. fin. et trans. 15
 
 **Fusion**, division, modification de communes 112
 
@@ -2241,7 +2250,7 @@ Votes populaires
 [^30]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5, 5361).
 [^31]: Accepté en votation populaire du 29 nov. 1998, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9, 1048).
 [^32]: Abrogé en votation populaire du 29 nov. 1998, avec effet au 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9, 1048).
-[^33]: Accepté en votation populaire du 24 nov. 2024, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 5, 771).
+[^33]: Accepté en votation populaire du 24 nov. 2024, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 5 al. 1, 771).
 [^34]: Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 5; 2010 4463).
 [^35]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5, 5361).
 [^36]: L’art. 138 n’a pas obtenu la garantie fédérale.
@@ -2257,3 +2266,4 @@ Votes populaires
 [^46]: Il s’agit de la mod. des art. 77, let. g et 123a (Introduction d’un mécanisme de frein à l’endettement), en vigueur depuis le 1er janv. 2011.
 [^47]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er juil. 2010. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 5; 2010 7239).
 [^48]: Il s’agit de la mod. des art. 65 al. 1, 66 al. 2 et de l’abrogation de l’art. 6 al. 1 disp. fin. et trans. (Mod. de la durée des législatures et réélection des membres du Gouvernement), en vigueur depuis le 1er juil. 2010.
+[^49]: Accepté en votation populaire du 18 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 5 al. 2, 771).
