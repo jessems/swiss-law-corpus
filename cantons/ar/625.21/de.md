@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "625.21"
 title: "Verordnung zum Bundesgesetz vom 13. Oktober 1965 über die Verrechnungssteuer"
 lang: "de"
-version: "2013-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/625.21/versions/1011/show_as_json"
+version: "2026-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/625.21/versions/1598/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2042"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz vom 13. Oktober 1965 über die Verrechnungssteuer
 
-vom 19.12.2000 (Stand 01.01.2013)
+vom 19.12.2000 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -89,9 +89,9 @@ verordnet:
 
 <sup>1</sup> Der nach Art. 11 dieser Verordnung festgesetzte Rückerstattungsanspruch gilt als verrechnet:
 
-- a) \* mit den vorläufig in Rechnung gestellten Staats- und Gemeindesteuern für die dem Fälligkeitsjahr folgende Steuerperiode 30 Tage nach Eingang des Rückerstattungsantrags;
-- b) \* mit den veranlagten Staats- und Gemeindesteuern für die mit dem Fälligkeitsjahr übereinstimmende Steuerperiode 30 Tage nach Eingang des Rückerstattungsantrags, soweit der Anspruch nicht bereits nach lit. a dieser Bestimmung verrechnet wurde;
-- c) mit anderen Staats- und Gemeindesteuern 30 Tage nach Eingang des Rückerstattungsantrags.
+- a) \* mit den vorläufig in Rechnung gestellten Staats- und Gemeindesteuern für die dem Fälligkeitsjahr folgende Steuerperiode 120 Tage nach Eingang des Rückerstattungsantrags;
+- b) \* mit den veranlagten Staats- und Gemeindesteuern für die mit dem Fälligkeitsjahr übereinstimmende Steuerperiode 120 Tage nach Eingang des Rückerstattungsantrags, soweit der Anspruch nicht bereits nach lit. a dieser Bestimmung verrechnet wurde;
+- c) \* mit anderen Staats- und Gemeindesteuern 120 Tage nach Eingang des Rückerstattungsantrags.
 
 ## (2.3.) III. Verfahren
 
@@ -148,6 +148,9 @@ Lf. Nr. / Abl. 746
 | 02.12.2003 | 01.01.2004 | Art. 9 Abs. 1, a) | geändert | 851 / 2003, S. 1250 |
 | 02.12.2003 | 01.01.2004 | Art. 9 Abs. 1, b) | geändert | 851 / 2003, S. 1250 |
 | 11.12.2012 | 01.01.2013 | Art. 6 Abs. 1 | geändert | 1241 / 2012, S. 1504 |
+| 25.11.2025 | 01.01.2026 | Art. 9 Abs. 1, a) | geändert | 1534 / 28.11.2025 |
+| 25.11.2025 | 01.01.2026 | Art. 9 Abs. 1, b) | geändert | 1534 / 28.11.2025 |
+| 25.11.2025 | 01.01.2026 | Art. 9 Abs. 1, c) | geändert | 1534 / 28.11.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -156,7 +159,10 @@ Lf. Nr. / Abl. 746
 | Erlass | 19.12.2000 | 01.01.2001 | Erstfassung | 746 |
 | Art. 6 Abs. 1 | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
 | Art. 9 Abs. 1, a) | 02.12.2003 | 01.01.2004 | geändert | 851 / 2003, S. 1250 |
+| Art. 9 Abs. 1, a) | 25.11.2025 | 01.01.2026 | geändert | 1534 / 28.11.2025 |
 | Art. 9 Abs. 1, b) | 02.12.2003 | 01.01.2004 | geändert | 851 / 2003, S. 1250 |
+| Art. 9 Abs. 1, b) | 25.11.2025 | 01.01.2026 | geändert | 1534 / 28.11.2025 |
+| Art. 9 Abs. 1, c) | 25.11.2025 | 01.01.2026 | geändert | 1534 / 28.11.2025 |
 | Art. 11 Abs. 2 | 07.01.2002 | 07.01.2002 | geändert | 765 / 2002, S. 12 |
 
 [^1]: VStG (SR 642.21)
