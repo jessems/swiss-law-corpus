@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2025-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/4294/show_as_json"
+version: "2026-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/4398/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Gymnasium (Maturitätsschule und Fachmittelschule) \*
 
-Vom 13.05.2003 (Stand 01.08.2025)
+Vom 13.05.2003 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -280,7 +280,9 @@ beschliesst:
 
 ###### § 17a \* Auftrag und Umsetzung
 
-<sup>1</sup> Die Aufsicht richtet sich nach den §§ 61a und 61b des Bildungsgesetzes vom 6. Juni 2002[^8].
+<sup>1</sup> Die Dienststelle BMH beaufsichtigt die Gymnasien und zieht bei Bedarf Fachexpertinnen und -experten bei. \*
+
+<sup>1<sup>bis</sup></sup> Die Aufsicht richtet sich nach § 61a und § 61b des Bildungsgesetzes vom 6. Juni 2002[^8]. \*
 
 <sup>2</sup> Die Dienststelle BMH hat im Rahmen der Aufsicht insbesondere folgende Aufgaben:
 
@@ -487,7 +489,7 @@ beschliesst:
 
 <sup>2</sup> Die Leitung der Konferenz wird in 4-jährigem Turnus von einer Leiterin oder einem Leiter einer Fachmittelschule wahrgenommen. \*
 
-<sup>3</sup> Die Leitungskonferenz der Fachmittelschulen berät und unterstützt die Hauptabteilungsleitung Berufs- und Mittelschulen der Dienstelle BMH. \*
+<sup>3</sup> Die Leitungskonferenz der Fachmittelschulen berät und unterstützt die Hauptabteilungsleitung Berufs- und Mittelschulen der Dienststelle BMH. \*
 
 <sup>4</sup> Ihre Tätigkeiten richten sich nach den in § 35a vorgesehenen Aufgaben in Bezug auf die Fachmittelschulen, soweit diese nicht der Schulleitungskonferenz Gymnasien zugeordnet sind.
 
@@ -523,7 +525,7 @@ beschliesst:
 
 <sup>2</sup> Sie hat zudem insbesondere folgende Aufgaben:
 
-- a. die Steuerung der Gymnasien, insbesondere die Budgetierung in Zusammenarbeit mit dem Generalsekretariat der BKSD;
+- a. \* …
 - b. die inhaltliche Verantwortung und Mitwirkung bei der Aus- und Weiterbildung der Schulleitungen;
 - c. die Kontrolle der Einhaltung kantonaler Regelungen;
 - d. die Festlegung des Anmeldetermins für die aus der Sekundarschule eintretenden Schülerinnen und Schüler in Absprache mit dem Amt für Volksschulen;
@@ -794,6 +796,10 @@ GS 34.0985
 | 06.02.2024 | 01.08.2024 | § 21b | eingefügt | GS 2024.011 |
 | 06.02.2024 | 01.08.2024 | § 21c | eingefügt | GS 2024.011 |
 | 17.06.2025 | 01.08.2025 | § 8b | eingefügt | GS 2025.028 |
+| 18.12.2025 | 01.01.2026 | § 17a Abs. 1 | geändert | 2026.002 |
+| 18.12.2025 | 01.01.2026 | § 17a Abs. 1<sup>bis</sup> | eingefügt | 2026.002 |
+| 18.12.2025 | 01.01.2026 | § 35b Abs. 3 | geändert | 2026.002 |
+| 18.12.2025 | 01.01.2026 | § 41a Abs. 2, Bst. a. | aufgehoben | 2026.002 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -926,6 +932,8 @@ GS 34.0985
 | § 17 Abs. 5 | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | Titel 3.2.2. | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | § 17a | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| § 17a Abs. 1 | 18.12.2025 | 01.01.2026 | geändert | 2026.002 |
+| § 17a Abs. 1<sup>bis</sup> | 18.12.2025 | 01.01.2026 | eingefügt | 2026.002 |
 | § 17b | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | § 17c | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | Titel 3.3 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
@@ -961,12 +969,14 @@ GS 34.0985
 | § 35b | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
 | § 35b Abs. 2 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 35b Abs. 3 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 35b Abs. 3 | 18.12.2025 | 01.01.2026 | geändert | 2026.002 |
 | § 37 Abs. 1 | 19.12.2023 | 01.08.2024 | totalrevidiert | GS 2024.003 |
 | § 37 Abs. 2 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
 | § 38 | 27.04.2010 | 01.08.2010 | aufgehoben | GS 37.69 |
 | § 39 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
 | Titel 5.3. | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | § 41a | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| § 41a Abs. 2, Bst. a. | 18.12.2025 | 01.01.2026 | aufgehoben | 2026.002 |
 | § 42 | 16.09.2008 | 01.11.2008 | totalrevidiert | GS 36.769 |
 | § 42 Abs. 1, Bst. d. | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
 | § 42 Abs. 1, Bst. g. | 11.06.2013 | 01.08.2014 | aufgehoben | wg. GS 38.147 |
