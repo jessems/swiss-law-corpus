@@ -1,411 +1,193 @@
 ---
 jurisdiction: "VS"
 number: "725.109"
-title: "Reglement über die Gebühren für den Sondergebrauch des öffentlichen Eigentums auf kantonalen Verkehrswegen und am Genfersee"
+title: "Reglement über die Gebühren für den Sondergebrauch des öffentlichen Eigentums auf kantonalen Verkehrswegen, an der Rhone und am Genfersee"
 lang: "fr"
-version: "2017-04-14"
-source: "https://www.lexfind.ch/tolv/244829/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257558/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19678"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-725.109
+Règlement sur les taxes perçues pour l'usage particulier du domaine public relatif aux voies publiques cantonales, au Rhône et au Léman
 
-Règlement
-sur les taxes perçues pour l'usage particulier
-du domaine public relatif aux voies publiques
-cantonales et au Léman
-du 05.04.2017 (état 14.04.2017)
+du 10.12.2025 (état 01.01.2026)
 
 Le Conseil d'Etat du canton du Valais
-vu l'article 143 de la loi sur les routes du 3 septembre 1965;
-sur la proposition du Département des transports, de l'équipement et de l'environnement,
-arrête:
-Art. 1
 
-Champ d'application
+vu l'article 143 de la loi sur les routes du 3 septembre 1965 (LR);
 
-Le présent règlement a pour objet la détermination des taxes perçues pour
-l'usage particulier du domaine public relatif aux voies publiques cantonales
-et au Léman et leur mode de perception.
-1
+sur la proposition du département en charge de la mobilité,
 
-Art. 2
+ordonne:
 
-Dispositions générales
+###### Art. 1 Objet et champ d'application
 
-Les taxes sont fixées compte tenu de l'intérêt économique de l'autorisation
-ou de la concession, du bénéfice tiré par le requérant et des inconvénients
-qui en résultent pour le domaine public.
-1
+<sup>1</sup> Le présent règlement a pour objet la détermination des taxes perçues pour l'usage particulier du domaine public relatif aux voies publiques cantonales, au Rhône et au Léman et leur mode de perception dans la mesure où elles ne sont pas contenues dans des lois spéciales.
 
-En principe, les taxes sont annuelles. Elles sont comprises entre 100
-francs et 50'000 francs et indexées selon l'indice suisse des prix à la
-consommation.
-2
+###### Art. 2 Dispositions générales
 
-3
+<sup>1</sup> Les taxes sont fixées compte tenu de l'intérêt économique de l'autorisation ou de la concession, du bénéfice tiré par le requérant et des inconvénients qui en résultent pour le domaine public.
 
-Exceptionnellement, l'autorité compétente fixe des taxes uniques.
+<sup>2</sup> En principe, les taxes sont annuelles. Elles sont comprises entre 100 francs et 50'000 francs.
 
-* Tableaux des modifications à la fin du document
+<sup>3</sup> Exceptionnellement, l'autorité compétente fixe des taxes uniques.
 
-1
+<sup>4</sup> Les taxes sont indexées selon l'indice suisse des prix à la consommation depuis l'entrée en vigueur du présent règlement, l'indice de base étant celui de janvier 2026. L'indexation se fait annuellement et l'indice de référence étant celui de septembre de l'année facturée.
 
-725.109
-Art. 3
-1
+<sup>5</sup> Le calcul de l'indexation se fait en multipliant le quotient des deux indices (indice de référence divisé par indice de base) par le montant de la taxe initiale.
 
-Le montant des taxes annuelles se détermine comme il suit:
+<sup>6</sup> Une taxe minimale forfaitaire est due lorsque l'autorisation ou la concession poursuivent un but d'utilité publique et que le requérant n'en retire aucun gain financier.
 
-a)
+###### Art. 3 Tarifs des taxes annuelles
 
-b)
+<sup>1</sup> Le montant des taxes annuelles se détermine selon les tarifs suivants:
 
-c)
+- a) terrain non aménagé (terrain nu) pour usage non commercial:
+  - 1. situé dans une localité principale, un centre-ville ou en station 8 francs/m²
+  - 2. situé dans une localité principale décentrée ou dans une localité secondaire 6 francs/m²
+  - 3. situé dans un village (localité de moins de 1'000 habitants) 4 francs/m²
+  - 4. situé hors localité: 2 francs/m²
+- b) terrain aménagé (terrain revêtu) pour usage non commercial:
+  - 1. situé dans une localité principale, un centre-ville ou en station 10 francs/m²
+  - 2. situé dans une localité principale décentrée ou dans une localité secondaire 8 francs/m²
+  - 3. situé dans un village (localité de moins de 1'000 habitants) 6 francs/m²
+  - 4. situé hors localité 3 francs/m²
+- c) terrain non aménagé (terrain nu) pour usage commercial:
+  - 1. situé dans une localité principale, un centre-ville ou en station 16 francs/m²
+  - 2. situé dans une localité principale décentrée ou dans une localité secondaire 12 francs/m²
+  - 3. situé dans un village (localité de moins de 1'000 habitants) 8 francs/m²
+  - 4. situé hors localité 4 francs/m²
+- d) terrain aménagé (terrain revêtu) pour usage commercial:
+  - 1. situé dans une localité principale, un centre-ville ou en station 18 francs/m²
+  - 2. situé dans une localité principale décentrée ou dans une localité secondaire 14 francs/m²
+  - 3. situé dans un village (localité de moins de 1'000 habitants) 10 francs/m²
+  - 4. situé hors localité 5 francs/m²
+- e) emplacement pour kiosque ou stand temporaire:
+  - 1. situé dans une localité principale, dans un centre-ville ou en station 20 francs/an et m²
+  - 2. situé dans une localité principale décentrée ou dans une localité secondaire 16 francs/an et m²
+  - 3. situé dans un village (localité de moins de 1'000 habitants) 12 francs/an et m²
+  - 4. situé hors localité 6 francs/an et m²
 
-d)
+<sup>2</sup> Le montant des taxes annuelles pour l’usage particulier de place de parc se détermine selon les tarifs suivants:
 
-e)
+- a) terrain non aménagé (terrain nu) pour usage non commercial:
+  - 1. situé dans une localité principale, un centre-ville ou en station 480 francs/20m²
+  - 2. situé dans une localité principale décentrée ou dans une localité secondaire 240 francs/20m²
+  - 3. situé dans un village (localité de moins de 1'000 habitants) 120 francs/20m²
+  - 4. situé hors localité 100 francs/20m²
+- b) terrain aménagé (terrain revêtu) pour usage non commercial:
+  - 1. situé dans une localité principale, un centre-ville ou en station 520 francs/20m²
+  - 2. situé dans une localité principale décentrée ou dans une localité secondaire 280 francs/20m²
+  - 3. situé dans un village (localité de moins de 1'000 habitants) 160 francs/20m²
+  - 4. situé hors localité 100 francs/20m²
+- c) terrain non aménagé (terrain nu) pour usage commercial:
+  - 1. situé dans une localité principale, un centre-ville ou en station 600 francs/20m²
+  - 2. situé dans une localité principale décentrée ou dans une localité secondaire 360 francs/20m²
+  - 3. situé dans un village (localité de moins de 1'000 habitants) 240 francs/20m²
+  - 4. situé hors localité 160 francs/20m²
+- d) terrain aménagé (terrain revêtu) pour usage commercial:
+  - 1. situé dans une localité principale, un centre-ville ou en station 640 francs/20m²
+  - 2. situé dans une localité principale décentrée ou dans une localité secondaire 400 francs/20m²
+  - 3. situé dans un village (localité de moins de 1'000 habitants) 280 francs/20m²
+  - 4. situé hors localité 220 francs/20m²
+- e) abri existant:
+  - 1. situé dans une localité principale, un centre-ville ou en station 620 francs/20m²
+  - 2. situé dans une localité principale décentrée ou dans une localité secondaire 380 francs/20m²
+  - 3. situé dans un village (localité de moins de 1'000 habitants) 260 francs/20m²
+  - 4. situé hors localité 140 francs/20m²
 
-2
+<sup>3</sup> Le montant des taxes annuelles pour l’usage particulier du Léman ou de ses berges se détermine selon les tarifs suivants:
 
-Taxes annuelles
+- a) surfaces remblayées sur le Léman 5 francs/m²
+- b) surfaces de plan d’eau (Léman) intérieur de port 1 franc/m²
+- c) pontons, débarcadères, plongeoirs ou escaliers 8 francs/m² (surface horizontale sur plan)
+- e) rail et glissière posés à même le sol ou sur support pour mise à l'eau 8 francs/ml (pour la longueur installée)
+- f) constructions et installations sur/jouxtant le Léman 20 francs/m²
+- g) bouées (amarrages sur corps mort en plein eau du Léman) 150 francs/objet
+- h) utilisation de l'eau pour installations réfrigérantes, thermo-pompage ou autre usage industriel 0,50 francs/l par min (débit équipé)
+- i) câbles divers (sans conduite, d'un diamètre minime) 0,20 francs/ml
+- k) échelle d'accès (verticale) 30 francs/objet
+- l) poteau 50 francs/poteau
+- m) port, mur et digue 10 francs/m²
+- n) aménagements de rive, ouvrage de protection en enrochements (y. c. sous-lacustres) 3 francs/m²
+- o) autre ouvrage en dur sur le sol ou sur le fond du Léman (dalle en béton p. ex.) 5 francs/m²
+- p) une conduite de diamètre jusqu'à 10cm 2 francs/ml
+- q) une conduite de diamètre entre 10 et 20cm 3 francs/ml
+- r) une conduite de diamètre de plus de 20cm ou plusieurs conduites regroupées ou canal technique enterré de toute largeur 16 francs/m²
+- s) gazoduc/oléoduc 5 francs/ml (pour tout diamètre)
 
-terrain non aménagé (terrain nu) pour usage non commercial:
-1.
-situé dans une localité principale, un
-centre-ville ou en station
-8 francs/m²
-2.
-situé dans une localité principale décentrée
-ou dans une localité secondaire
-6 francs/m²
-3.
-situé dans un village (localité de moins de
-1'000 habitants)
-4 francs/m²
-4.
-situé hors localité:
-2 francs/m²
-terrain aménagé (terrain revêtu) pour usage non commercial:
-1.
-situé dans une localité principale, un
-centre-ville ou en station
-10 francs/m²
-2.
-situé dans une localité principale décentrée
-ou dans une localité secondaire
-8 francs/m²
-3.
-situé dans un village (localité de moins de
-1'000 habitants)
-6 francs/m²
-4.
-situé hors localité
-3 francs/m²
-terrain non aménagé (terrain nu) pour usage commercial:
-1.
-situé dans une localité principale, un
-centre-ville ou en station
-16 francs/m²
-2.
-situé dans une localité principale décentrée
-ou dans une localité secondaire
-12 francs/m²
-3.
-situé dans un village (localité de moins de
-1'000 habitants)
-8 francs/m²
-4.
-situé hors localité
-4 francs/m²
-terrain aménagé (terrain revêtu) pour usage commercial:
-1.
-situé dans une localité principale, un
-centre-ville ou en station
-18 francs/m²
-2.
-situé dans une localité principale décentrée
-ou dans une localité secondaire
-14 francs/m²
-3.
-situé dans un village (localité de moins de
-1'000 habitants)
-10 francs/m²
-4.
-situé hors localité
-5 francs/m²
-emplacement pour kiosque ou stand temporaire:
-1.
-situé dans une localité principale, dans un
-centre-ville ou en station
-20 francs/an et m²
+<sup>4</sup> Le montant des taxes annuelles pour l'usage particulier du Rhône ou de ses berges se détermine selon les tarifs suivants:
 
-725.109
-2.
-3.
-4.
+- a) emplacement/emprise au sol de mât, pylône, totem/panneau publicitaire ou antenne de plus de 1m² 20 francs/m² (surface totale de la projection au sol de l'ouvrage)
+- b) pont, passerelle, ainsi que les culées situées sur les berges 4 francs/m² (surface totale de la projection au sol de l'ouvrage)
+- c) chemin, route d'accès 4 francs/m²
+- d) constructions sur/jouxtant le Rhône (petites constructions, cabanes, stations de pompage, etc.) 20 francs/m²
+- e) utilisation commerciale (kioskc, stand, etc.) 6 francs/m²
+- f) élément linéaire (barrière, clôture, mur, palissade, etc.) 3 francs/ml
+- g) aménagements de rive ou du lit, enrochements 3 francs/m²
+- h) place de stationnement 8 francs/m²
+- i) terrain non aménagé (terrain nu) privatisé 4 francs/m²
+- j) terrain aménagé (terrain revêtu), aménagements extérieurs, terrasses, mobilier urbain, etc. 6 francs/m²
+- k) entreposage et gestion de matériaux 6 francs/m²
+- l) utilisation de l'eau débit jusqu'à 30'000l/min 0,10 francs/l par min (débit équipé)
+- m) utilisation de l'eau débit dès 0,5m³/s 7'500 francs par m³/s
+- n) chambre et regard de tirage pour câbles, ainsi que toute cellule située de part et d'autre d'une conduite 4 francs/m²
+- o) câbles divers (sans conduite, d'un diamètre minime) 0,20 francs/ml
+- p) une conduite de diamètre jusqu'à 10cm 2 francs/ml
+- q) une conduite de diamètre entre 10 et 20cm 3 francs/ml
+- r) une conduite de diamètre de plus de 20cm ou plusieurs conduites regroupées ou canal/tunnel technique enterré de toute largeur 16 francs/m²
+- s) gazoduc/oléoduc (comprenant les dispositifs de protection) 5 francs/ml (par tout diamètre)
+- t) ensemble de conduites en forage dirigé 8 francs/ml (par forage dirigé)
 
-situé dans une localité principale décentrée
-ou dans une localité secondaire
-situé dans un village (localité de moins de
-1'000 habitants)
-situé hors localité
+###### Art. 4 Tarifs des taxes périodiques
 
-16 francs/an et m²
-12 francs/an et m²
-6 francs/an et m²
+<sup>1</sup> Pour les installations de chantier provisoire, tout équipement ou surface utilisée pour une manifestation pour l'usage particulier du Rhône ou de ses berges, il est perçu une taxe selon le tarif de 0,10/m² par jour.
 
-Le montant des taxes annuelles pour l’usage particulier de place de parc
-se détermine comme il suit:
-2
+###### Art. 5 Tarifs des taxes uniques
 
-a)
+<sup>1</sup> Pour les utilisations du domaine public décrites ci-dessous, le montant des taxes est unique et valable pour une la durée de l'usage particulier. Il est déterminé selon les tarifs suivants:
 
-b)
+- a) panneau d'information permanent de plus de 5m² 500 francs
+- b) panneau d'information permanent de moins de 5m² 300 francs
+- c) place pour abri poubelles, jusqu'à 8m², hors localité 300 francs
+- d) place pour abri poubelles, jusqu'à 8m², à l'intérieur de localité 600 francs
+- e) place pour batterie de boîtes aux lettres, jusqu'à 6m² 200 francs
+- f) place pour molok (public) 200 francs
+- g) place pour molok (privé) 300 francs
+- h) place pour installation de télécommunications/services industriels, jusqu'à 6m², hors localité 200 francs
+- i) place pour installation de télécommunications/services industriels, jusqu'à 6m², à l'intérieur de localité 400 francs
+- j) mât 100 francs
 
-c)
+<sup>2</sup> Le montant des taxes uniques pour l'usage particulier du Rhône ou des berges se détermine selon les tarifs suivants:
 
-d)
+- a) emplacement/emprise au sol de mât, pylône, totem/panneau publicitaire ou antenne jusqu'à 1m² (surface totale de projection au sol de l'ouvrage) 100 francs
+- b) forage vertical, puits (avec ou sans ouvrage fixe au sol) 100 francs/forage
 
-terrain non aménagé (terrain nu) pour usage non commercial:
-1.
-situé dans une localité principale, un
-centre-ville ou en station
-480 francs/20m²
-2.
-situé dans une localité principale décentrée
-ou dans une localité secondaire
-240 francs/20m²
-3.
-situé dans un village (localité de moins de
-1'000 habitants)
-120 francs/20m²
-4.
-situé hors localité
-100 francs/20m²
-terrain aménagé (terrain revêtu) pour usage non commercial:
-1.
-situé dans une localité principale, un
-centre-ville ou en station
-520 francs/20m²
-2.
-situé dans une localité principale décentrée
-ou dans une localité secondaire
-280 francs/20m²
-3.
-situé dans un village (localité de moins de
-1'000 habitants)
-160 francs/20m²
-4.
-situé hors localité
-100 francs/20m²
-terrain non aménagé (terrain nu) pour usage commercial:
-1.
-situé dans une localité principale, un
-centre-ville ou en station
-600 francs/20m²
-2.
-situé dans une localité principale décentrée
-ou dans une localité secondaire
-360 francs/20m²
-3.
-situé dans un village (localité de moins de
-1'000 habitants)
-240 francs/20m²
-4.
-situé hors localité
-160 francs/20m²
-terrain aménagé (terrain revêtu) pour usage commercial:
-1.
-situé dans une localité principale, un
-centre-ville ou en station
-640 francs/20m²
-2.
-situé dans une localité principale décentrée
-ou dans une localité secondaire
-400 francs/20m²
+<sup>3</sup> L'autorité peut également prévoir un forfait correspondant au montant de la taxe annuelle déterminé conformément à l'article 3 du présent règlement multiplié par la durée de l'autorisation ou de la concession. Le montant forfaitaire sera compris entre 100 francs fois la durée de l'autorisation ou de la concession octroyée et 50'000 francs fois la durée de l'autorisation ou de la concession octroyée.
 
-3
+###### Art. 6 Modalités
 
-725.109
-3.
+<sup>1</sup> La taxe annuelle est due dès le premier jour du mois de l'octroi de l'usage particulier relatif aux voies publiques cantonales, au Rhône et au Léman.
 
-e)
+<sup>2</sup> En cas de changement de l'usage particulier, résultant notamment d'un transfert, d'une division ou d'une réunion de parcelles, une nouvelles taxe annuelle est calculée sur la base de la situation mise à jour.
 
-situé dans un village (localité de moins de
-1'000 habitants)
-4.
-situé hors localité
-abri existant:
-1.
-situé dans une localité principale, un
-centre-ville ou en station
-2.
-situé dans une localité principale décentrée
-ou dans une localité secondaire
-3.
-situé dans un village (localité de moins de
-1'000 habitants)
-4.
-situé hors localité
+<sup>3</sup> La taxe annuelle est due prorata temporis et jusqu'à la confirmation de la remise en état, en cas de cessation de l'usage particulier.
 
-280 francs/20m²
-220 francs/20m²
+# T1 Disposition transitoire
 
-620 francs/20m²
-380 francs/20m²
-260 francs/20m²
-140 francs/20m²
+###### Art. T1-1
 
-Le montant des taxes annuelles pour l’usage particulier du Léman ou de
-ses berges se détermine comme il suit:
-3
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-
-surfaces remblayées sur le Léman
-surfaces de plan d’eau (Léman)
-pontons, escaliers, ports sur/jouxtant le Léman
-utilisation de la grève du Léman
-rail et glissière posés à même le sol ou sur support
-constructions et installations sur/jouxtant le Léman
-bouées (amarrages sur corps mort en plein eau
-du Léman)
-installations réfrigérantes, thermo-pompage ou
-autre usage industriel
-câbles divers (électricité, TV, etc.) de 0 à 1'000ml
-câbles divers (électricité, TV, etc.) de 1'000ml et
-plus
-
-Art. 4
-
-5 francs/m²
-1 franc/m²
-8 francs/m²
-2 francs/ml
-8 francs/ml
-20 francs/ml
-300 francs/objet
-0.50/l par min
-0.20/ml
-0.10/ml
-
-Taxes uniques
-
-Pour les utilisations du domaine public décrites ci-dessous, le montant des
-taxes est unique et valable pour une durée de 25 ans. Il est déterminé
-comme suit:
-1
-
-a)
-b)
-
-4
-
-panneau d'information permanent de plus de 5m²
-panneau d'information permanent de moins de
-5m²
-
-500 francs
-300 francs
-
-725.109
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-
-j)
-
-place pour abri poubelles, jusqu'à 8m², hors localité
-place pour abri poubelles, jusqu'à 8m², à l'intérieur de localité
-place pour batterie de boîtes aux lettres, jusqu'à
-6m²
-place pour molok (public)
-place pour molok (privé)
-place pour installation de télécommunications/
-services industriels, jusqu'à 6m², hors localité
-place pour installation de télécommunications/
-services industriels, jusqu'à 6m², à l'intérieur de
-localité
-mât
-
-300 francs
-600 francs
-200 francs
-200 francs
-300 francs
-200 francs
-
-400 francs
-100 francs
-
-L'autorité peut également prévoir un forfait correspondant au montant de la
-taxe annuelle déterminé conformément à l'article 3 du présent règlement
-multiplié par la durée de l'autorisation ou de la concession. Le montant forfaitaire sera compris entre 100 francs fois la durée de l'autorisation ou de la
-concession octroyée et 50'000 francs fois la durée de l'autorisation ou de la
-concession octroyée.
-2
-
-T1 Disposition transitoire
-Art. T1-1
-Le présent règlement s'applique à toutes les demandes d'utilisation du domaine public cantonal ou toutes les demandes de régularisation relatives à
-l'utilisation du domaine public cantonal déposées dès l'entrée en vigueur du
-présent règlement.
-1
-
-5
-
-725.109
+<sup>1</sup> Les taxes fixées par les décisions d'utilisation du domaine public cantonal et toutes les décisions de régularisation relatives à l'utilisation du domaine public cantonal prises avant l'entrée en vigueur du présent règlement demeurent régies selon les modalités en vigueur au moment de leur calcul, et ce pendant toute la durée de validité de la décision concernée, tout au plus jusqu'à l'entrée en force d'une nouvelle décision.
 
 Tableau des modifications par date de décision
-Adoption
-05.04.2017
 
-6
-
-Entrée en vigueur
-14.04.2017
-
-Elément
-Acte législatif
-
-Modification
-première version
-
-Source publication
-BO/Abl. 15/2017
-
-725.109
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 10.12.2025 | 01.01.2026 | Acte législatif | première version | RO/AGS 2025-126 |
 
 Tableau des modifications par disposition
-Elément
-Acte législatif
 
-Adoption
-05.04.2017
-
-Entrée en vigueur
-14.04.2017
-
-Modification
-première version
-
-Source publication
-BO/Abl. 15/2017
-
-7
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 10.12.2025 | 01.01.2026 | première version | RO/AGS 2025-126 |
