@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253751/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263213/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen
 zur Alters-, Hinterlassenen- und Invalidenversicherung (EV ELG)
-vom 16.09.2009 (Stand 01.01.2025)
+vom 16.09.2009 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 2 Absatz 2, 10 Absatz 2, 14 und 21 des Bundesgesetzes
@@ -96,9 +96,9 @@ CHF 180.55
 841.311
 
 b * Pflegestufe 1:
-CHF 182.70
+CHF 182.80
 c * Pflegestufe 2:
-CHF 196.60
+CHF 196.90
 d * Pflegestufen 3 bis 12:
 CHF 203.55
 2
@@ -724,7 +724,7 @@ Als anrechenbare Ausgabe werden höchstens 115 Franken anerkannt.18)
 
 Art. 35 Änderung von Erlassen
 1
-
+Folgende Erlasse werden geändert:
 1.
 2.
 
@@ -1273,6 +1273,14 @@ Beschluss
 16.10.2024
 16.10.2024
 16.10.2024
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
 
 20
 Inkrafttreten
@@ -1310,6 +1318,14 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.01.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Art. 3 Abs. 1, a
@@ -1346,6 +1362,14 @@ Art. 3 Abs. 1, a
 Art. 3 Abs. 1, b
 Art. 3 Abs. 1, c
 Art. 3 Abs. 1, d
+Art. 3 Abs. 1, a
+Art. 3 Abs. 1, b
+Art. 3 Abs. 1, c
+Art. 3 Abs. 1, d
+Art. 3 Abs. 1, a
+Art. 3 Abs. 1, b
+Art. 3 Abs. 1, c
+Art. 3 Abs. 1, d
 
 Änderung
 geändert
@@ -1377,6 +1401,14 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1418,6 +1450,14 @@ BAG-Fundstelle
 24-046
 24-046
 24-046
+25-095
+25-095
+25-095
+25-095
+25-135
+25-135
+25-135
+25-135
 
 21
 
@@ -1446,6 +1486,8 @@ Art. 3 Abs. 1, a
 Art. 3 Abs. 1, a
 Art. 3 Abs. 1, a
 Art. 3 Abs. 1, a
+Art. 3 Abs. 1, a
+Art. 3 Abs. 1, a
 Art. 3 Abs. 1, b
 Art. 3 Abs. 1, b
 Art. 3 Abs. 1, b
@@ -1457,10 +1499,8 @@ Art. 3 Abs. 1, b
 Art. 3 Abs. 1, b
 Art. 3 Abs. 1, b
 Art. 3 Abs. 1, b
-Art. 3 Abs. 1, c
-Art. 3 Abs. 1, c
-Art. 3 Abs. 1, c
-Art. 3 Abs. 1, c
+Art. 3 Abs. 1, b
+Art. 3 Abs. 1, b
 Art. 3 Abs. 1, c
 Art. 3 Abs. 1, c
 Art. 3 Abs. 1, c
@@ -1490,6 +1530,8 @@ Beschluss
 19.10.2022
 25.10.2023
 16.10.2024
+12.11.2025
+10.12.2025
 16.09.2015
 19.10.2016
 13.12.2017
@@ -1501,16 +1543,14 @@ Beschluss
 19.10.2022
 25.10.2023
 16.10.2024
+12.11.2025
+10.12.2025
 16.09.2015
 19.10.2016
 13.12.2017
 14.11.2018
 30.10.2019
 28.10.2020
-09.12.2020
-17.11.2021
-19.10.2022
-25.10.2023
 
 Inkrafttreten
 01.01.2010
@@ -1534,6 +1574,8 @@ Inkrafttreten
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
+01.01.2026
 01.01.2016
 01.01.2017
 01.01.2018
@@ -1545,16 +1587,14 @@ Inkrafttreten
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
+01.01.2026
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
 01.01.2021
-01.01.2021
-01.01.2022
-01.01.2023
-01.01.2024
 
 Änderung
 Erstfassung
@@ -1622,6 +1662,8 @@ BAG-Fundstelle
 22-087
 23-067
 24-046
+25-095
+25-135
 15-78
 16-064
 17-067
@@ -1633,20 +1675,26 @@ BAG-Fundstelle
 22-087
 23-067
 24-046
+25-095
+25-135
 15-78
 16-064
 17-067
 18-084
 19-064
 20-111
-20-135
-21-104
-22-087
-23-067
 
 841.311
 Element
 Art. 3 Abs. 1, c
+Art. 3 Abs. 1, c
+Art. 3 Abs. 1, c
+Art. 3 Abs. 1, c
+Art. 3 Abs. 1, c
+Art. 3 Abs. 1, c
+Art. 3 Abs. 1, c
+Art. 3 Abs. 1, d
+Art. 3 Abs. 1, d
 Art. 3 Abs. 1, d
 Art. 3 Abs. 1, d
 Art. 3 Abs. 1, d
@@ -1683,18 +1731,16 @@ Art. 6b
 Art. 8 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 2
-Art. 14
-Art. 14 Abs. 3
-Art. 15 Abs. 2
-Art. 15 Abs. 2, a
-Art. 15 Abs. 2, a
-Art. 15 Abs. 2, b
-Art. 15 Abs. 3
-Art. 16
 
 22
 Beschluss
+09.12.2020
+17.11.2021
+19.10.2022
+25.10.2023
 16.10.2024
+12.11.2025
+10.12.2025
 16.09.2015
 19.10.2016
 13.12.2017
@@ -1706,6 +1752,8 @@ Beschluss
 19.10.2022
 25.10.2023
 16.10.2024
+12.11.2025
+10.12.2025
 19.10.2022
 25.10.2023
 17.09.2014
@@ -1731,17 +1779,15 @@ Beschluss
 28.08.2024
 08.11.2017
 08.11.2017
-04.12.2013
-04.12.2013
-13.12.2017
-13.12.2017
-24.11.2021
-13.12.2017
-13.12.2017
-17.10.2012
 
 Inkrafttreten
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2024
 01.01.2025
+01.01.2026
+01.01.2026
 01.01.2016
 01.01.2017
 01.01.2018
@@ -1753,6 +1799,8 @@ Inkrafttreten
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
+01.01.2026
 01.01.2023
 01.01.2024
 01.01.2015
@@ -1778,14 +1826,6 @@ Inkrafttreten
 01.01.2025
 01.01.2018
 01.01.2018
-01.01.2014
-01.01.2014
-01.04.2018
-01.04.2018
-01.01.2022
-01.04.2018
-01.04.2018
-01.01.2013
 
 Änderung
 geändert
@@ -1807,6 +1847,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1823,19 +1871,17 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
 geändert
 geändert
 
 BAG-Fundstelle
+20-135
+21-104
+22-087
+23-067
 24-046
+25-095
+25-135
 15-78
 16-064
 17-067
@@ -1847,6 +1893,8 @@ BAG-Fundstelle
 22-087
 23-067
 24-046
+25-095
+25-135
 22-087
 23-067
 14-84
@@ -1872,17 +1920,17 @@ BAG-Fundstelle
 24-049
 17-055
 17-055
-14-9
-14-9
-17-071
-17-071
-21-122
-17-071
-17-071
-12-87
 
 23
 Element
+Art. 14
+Art. 14 Abs. 3
+Art. 15 Abs. 2
+Art. 15 Abs. 2, a
+Art. 15 Abs. 2, a
+Art. 15 Abs. 2, b
+Art. 15 Abs. 3
+Art. 16
 Art. 16 Abs. 2, b
 Art. 16 Abs. 2, b
 Art. 16 Abs. 2, b
@@ -1920,6 +1968,14 @@ Anhang 1
 
 841.311
 Beschluss
+04.12.2013
+04.12.2013
+13.12.2017
+13.12.2017
+24.11.2021
+13.12.2017
+13.12.2017
+17.10.2012
 12.03.2014
 16.09.2015
 19.10.2016
@@ -1956,6 +2012,14 @@ Beschluss
 17.09.2014
 
 Inkrafttreten
+01.01.2014
+01.01.2014
+01.04.2018
+01.04.2018
+01.01.2022
+01.04.2018
+01.04.2018
+01.01.2013
 01.04.2014
 01.01.2016
 01.01.2017
@@ -1992,6 +2056,14 @@ Inkrafttreten
 01.01.2015
 
 Änderung
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2028,6 +2100,14 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+14-9
+14-9
+17-071
+17-071
+21-122
+17-071
+17-071
+12-87
 14-35
 15-78
 16-064
