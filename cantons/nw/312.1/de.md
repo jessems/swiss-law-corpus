@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "312.1"
 title: "Gesetz über die Volksschule"
 lang: "de"
-version: "2025-08-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/312.1/versions/1338/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/312.1/versions/1441/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12908"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Volksschule \*
 
 (Volksschulgesetz, VSG)
 
-vom 17.04.2002 (Stand 01.08.2025)
+vom 17.04.2002 (Stand 01.01.2026)
 
 Der Landrat von Nidwalden,
 
@@ -159,20 +159,20 @@ beschliesst:
 - 5. \* Zuteilung der finanziellen Mittel, über welche die Schulleitung im Rechnungsjahr verfügen kann;
 - 6. \* Genehmigung des Schulprogramms;
 - 7. \* Erlass von Hausordnungen;
-- 8. \* Anstellung und Entlassung der Lehrpersonen und der übrigen Mitarbeitenden, vorbehalten bleibt Art. 20 Abs. 2 des Bildungsgesetzes[^4];
+- 8. \* …
 - 9. \* Aufsicht und Beurteilung der Schulleitung;
 - 10. \* Sicherstellung der Beurteilung der Lehrpersonen;
 - 11. \* Aufsicht über den Schulbetrieb; er führt zu diesem Zweck auch Schulbesuche durch;
 - 12. \* Anordnung von Massnahmen zur Qualitätsförderung;
 - 13. \* Aufsicht über die Einhaltung der Schulpflicht.
 
-<sup>3</sup> Im Übrigen richten sich seine Aufgaben nach den Bestimmungen des Gemeindegesetzes[^5] über den administrativen Rat.
+<sup>3</sup> Im Übrigen richten sich seine Aufgaben nach den Bestimmungen des Gemeindegesetzes[^4] über den administrativen Rat.
 
 ###### Art. 15 \* 3. Behörden nach Aufhebung der Schulgemeinde
 
 <sup>1</sup> Wird eine Schulgemeinde aufgehoben, treten an die Stelle des Schulrats der Gemeinderat und eine Schulkommission.
 
-<sup>2</sup> Der Gemeinderat hat alle Aufgaben des Schulrats, soweit diese nicht durch die Gemeindeordnung der Schulkommission übertragen werden. Die Aufgaben gemäss Art. 14 Abs. 2 Ziff. 6–13 sind in jedem Fall der Schulkommission zu übertragen.
+<sup>2</sup> Der Gemeinderat nimmt alle Aufgaben des Schulrats wahr, soweit die Gemeinden diese nicht in der Gesetzgebung der Schulkommission übertragen. Die Aufgaben gemäss Art. 14 Abs. 2 Ziff. 6 ff. sind in jedem Fall der Schulkommission zu übertragen. \*
 
 <sup>3</sup> Die Gemeindeordnung legt fest, ob die Schulkommission vom Gemeinderat oder von den Stimmberechtigten gewählt wird. Die Mitgliederzahl wird ebenfalls in der Gemeindeordnung bestimmt. Das für die Schule zuständige Mitglied des Gemeinderates präsidiert die Schulkommission.
 
@@ -216,7 +216,7 @@ beschliesst:
 
 <sup>2</sup> Die Schulpräsidentenkonferenz konstituiert sich selbst.
 
-<sup>3</sup> Die Schulpräsidentenkonferenz koordiniert die Erfüllung der Aufgaben durch die Schulgemeinden und fördert die Zusammenarbeit zwischen kommunalen und kantonalen Behörden und Schulen. Sie hat beratende Aufgaben; vorbehalten bleiben Entscheidungskompetenzen gemäss Art. 39 Abs. 2 sowie Art. 23 Abs. 3 des Bildungsgesetzes[^6].
+<sup>3</sup> Die Schulpräsidentenkonferenz koordiniert die Erfüllung der Aufgaben durch die Schulgemeinden und fördert die Zusammenarbeit zwischen kommunalen und kantonalen Behörden und Schulen. Sie hat beratende Aufgaben; vorbehalten bleiben Entscheidungskompetenzen gemäss Art. 39 Abs. 2 sowie Art. 23 Abs. 3 des Bildungsgesetzes[^5].
 
 ## 2.3 Schulbetrieb
 
@@ -500,6 +500,8 @@ beschliesst:
 
 <sup>4</sup> … \*
 
+<sup>5</sup> Der Schulrat kann die Massnahmen gemäss Abs. 3 Ziff. 1 und 2 in einer Verordnung der Schulleitung übertragen. \*
+
 ###### Art. 55 Ausschluss
 
 <sup>1</sup> Verhält sich eine Schülerin oder ein Schüler in einer Weise, dass das eigene Wohl oder dasjenige von anderen Personen gefährdet oder der Schulbetrieb schwerwiegend beeinträchtigt wird, beantragt der Schulrat bei der Kindes- und Erwachsenenschutzbehörde die Anordnung von Kindesschutzmassnahmen. \*
@@ -622,7 +624,7 @@ beschliesst:
 
 <sup>1</sup> Schülerinnen und Schüler, die eine Privatschule besuchen, können bei der Schulgemeinde ihres Wohnsitzes die in der Volksschule den Schülerinnen und Schülern abgegebenen obligatorischen Lehrmittel unentgeltlich beziehen.
 
-<sup>2</sup> Sie haben an ihrem Wohnort Anspruch auf Therapien gemäss Art. 40 Abs. 3 einschliesslich der dafür nötigen Abklärungen. Der Schulrat entscheidet über Art und Umfang der Leistungen. \*
+<sup>2</sup> Sie haben an ihrem Wohnort Anspruch auf Therapien einschliesslich der dafür nötigen Abklärungen. Der Schulrat entscheidet über Art und Umfang der Leistungen. \*
 
 <sup>3</sup> Im Übrigen besteht kein Anspruch auf die von der öffentlichen Volksschule zur Verfügung gestellten Leistungen.
 
@@ -655,7 +657,7 @@ beschliesst:
 - 1. den Erlass der Leitideen und Lehrpläne sowie der Stundentafeln der öffentlichen Schulen;
 - 2. \* …
 
-<sup>5</sup> Unter dem Vorbehalt abweichender Bestimmungen übt der Regierungsrat die Aufsicht gemäss den Bestimmungen des Gemeindegesetzes[^7] aus.
+<sup>5</sup> Unter dem Vorbehalt abweichender Bestimmungen übt der Regierungsrat die Aufsicht gemäss den Bestimmungen des Gemeindegesetzes[^6] aus.
 
 ###### Art. 77 Direktion
 
@@ -702,7 +704,7 @@ beschliesst:
 
 <sup>1</sup> Wer vorsätzlich gegen Art. 60 dieses Gesetz oder dessen Ausführungsbestimmungen verstösst, wird mit Busse bis zu Fr. 5'000.– bestraft.
 
-<sup>2</sup> Zuständigkeit und Verfahren richten sich nach dem Gerichtsgesetz[^8] und der Schweizerischen Strafprozessordnung (StPO)[^9]. \*
+<sup>2</sup> Zuständigkeit und Verfahren richten sich nach dem Gerichtsgesetz[^7] und der Schweizerischen Strafprozessordnung (StPO)[^8]. \*
 
 # 7 Übergangs- und Schlussbestimmungen
 
@@ -728,7 +730,7 @@ beschliesst:
 
 ###### Art. 85 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 30. April 1972 über das Bildungswesen (Bildungsgesetz)[^10] und die Vollziehungsverordnung vom 7. Februar 1986 zum Gesetz über das Bildungswesen (Bildungsverordnung)[^11].
+<sup>1</sup> Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 30. April 1972 über das Bildungswesen (Bildungsgesetz)[^9] und die Vollziehungsverordnung vom 7. Februar 1986 zum Gesetz über das Bildungswesen (Bildungsverordnung)[^10].
 
 <sup>2</sup> Alle gestützt auf das Bildungsgesetz vom 30. April 1972 und die Bildungsverordnung vom 7. Februar 1986 von der Erziehungskommission erlassenen Reglemente, Lehrpläne und weiteren Ausführungsbestimmungen bleiben bis zum Erlass neuer Bestimmungen in Kraft.
 
@@ -736,7 +738,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Es tritt unter dem Vorbehalt des Inkrafttretens des Gesetzes vom 17. April 2002 über das Bildungswesen (Bildungsgesetz)[^12] auf den 1. August 2002 in Kraft.
+<sup>2</sup> Es tritt unter dem Vorbehalt des Inkrafttretens des Gesetzes vom 17. April 2002 über das Bildungswesen (Bildungsgesetz)[^11] auf den 1. August 2002 in Kraft.
 
 A 2002, 597, 1178
 
@@ -789,6 +791,10 @@ A 2002, 597, 1178
 | 25.09.2024 | 01.08.2025 | Art. 75 Abs. 2 | geändert | 2025-002 |
 | 25.09.2024 | 01.08.2025 | Art. 76 Abs. 3, 11. | aufgehoben | 2025-002 |
 | 25.09.2024 | 01.08.2025 | Art. 76 Abs. 4, 2. | aufgehoben | 2025-002 |
+| 23.10.2024 | 01.01.2026 | Art. 14 Abs. 2, 8. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 15 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 54 Abs. 5 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 75 Abs. 2 | geändert | 2025-052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -803,18 +809,21 @@ A 2002, 597, 1178
 | Art. 14 Abs. 2, 6. | 15.12.2010 | 01.03.2011 | geändert | A 2010, 2221; A 2011, 324 |
 | Art. 14 Abs. 2, 7. | 15.12.2010 | 01.03.2011 | geändert | A 2010, 2221; A 2011, 324 |
 | Art. 14 Abs. 2, 8. | 15.12.2010 | 01.03.2011 | geändert | A 2010, 2221; A 2011, 324 |
+| Art. 14 Abs. 2, 8. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
 | Art. 14 Abs. 2, 9. | 15.12.2010 | 01.03.2011 | geändert | A 2010, 2221; A 2011, 324 |
 | Art. 14 Abs. 2, 10. | 15.12.2010 | 01.03.2011 | geändert | A 2010, 2221; A 2011, 324 |
 | Art. 14 Abs. 2, 11. | 15.12.2010 | 01.03.2011 | geändert | A 2010, 2221; A 2011, 324 |
 | Art. 14 Abs. 2, 12. | 15.12.2010 | 01.03.2011 | geändert | A 2010, 2221; A 2011, 324 |
 | Art. 14 Abs. 2, 13. | 15.12.2010 | 01.03.2011 | geändert | A 2010, 2221; A 2011, 324 |
 | Art. 15 | 15.12.2010 | 01.03.2011 | totalrevidiert | A 2010, 2221; A 2011, 324 |
+| Art. 15 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 19 Abs. 1 | 15.12.2010 | 01.03.2011 | geändert | A 2010, 2221; A 2011, 324 |
 | Art. 33 Abs. 2 | 23.10.2019 | 01.01.2020 | geändert | A 2019, 1824; A 2020, 119 |
 | Art. 33 Abs. 3 | 23.10.2019 | 01.01.2020 | geändert | A 2019, 1824; A 2020, 119 |
 | Art. 48 Abs. 1 | 20.04.2016 | 01.07.2016 | geändert | A 2016, 707, 1201 |
 | Art. 48 Abs. 3, 4. | 20.04.2016 | 01.07.2016 | geändert | A 2016, 707, 1201 |
 | Art. 54 Abs. 4 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
+| Art. 54 Abs. 5 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
 | Art. 55 Abs. 1 | 14.12.2011 | 01.01.2013 | geändert | A 2011, 1743; A 2012, 558 |
 | Titel 2.6 | 19.09.2007 | 01.01.2008 | geändert | A 2007, 1541, 1971 |
 | Art. 61 | 19.09.2007 | 01.01.2008 | totalrevidiert | A 2007, 1541, 1971 |
@@ -829,6 +838,7 @@ A 2002, 597, 1178
 | Art. 72 | 25.09.2024 | 01.08.2025 | Titel geändert | 2025-002 |
 | Art. 72 Abs. 1 | 25.09.2024 | 01.08.2025 | geändert | 2025-002 |
 | Art. 75 Abs. 2 | 25.09.2024 | 01.08.2025 | geändert | 2025-002 |
+| Art. 75 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 76 Abs. 3, 11. | 19.09.2007 | 01.01.2008 | geändert | A 2007, 1541, 1971 |
 | Art. 76 Abs. 3, 11. | 25.09.2024 | 01.08.2025 | aufgehoben | 2025-002 |
 | Art. 76 Abs. 4, 2. | 19.09.2007 | 01.01.2008 | geändert | A 2007, 1541, 1971 |
@@ -843,12 +853,11 @@ A 2002, 597, 1178
 [^1]: NG 171.1
 [^2]: NG 171.1
 [^3]: NG 165.1
-[^4]: NG 311.1
-[^5]: NG 171.1
-[^6]: NG 311.1
-[^7]: NG 171.1
-[^8]: NG 261.1
-[^9]: SR 312.0
+[^4]: NG 171.1
+[^5]: NG 311.1
+[^6]: NG 171.1
+[^7]: NG 261.1
+[^8]: SR 312.0
+[^9]: NG 311.1
 [^10]: NG 311.1
-[^11]: NG 311.1
-[^12]: A 2002, 583, 1178
+[^11]: A 2002, 583, 1178
