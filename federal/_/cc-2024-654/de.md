@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/654"
 title: "Verordnung vom 6. November 2024 über die Beiträge zur Verbilligung der Prämien von Ernteversicherungen (VPEV)"
 short: "VPEV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/654/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2024-654-20250101-de-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/654/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2024-654-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Beiträge zur Verbilligung der Prämien von Ernteversic
 
 (VPEV)
 
-vom 6. November 2024 (Stand am 1. Januar 2025)
+vom 6. November 2024 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -33,7 +33,7 @@ Diese Verordnung regelt die Voraussetzungen und das Verfahren für die Gewährun
 
 <sup>1</sup> Der Beitrag wird im Rahmen der bewilligten Kredite für denjenigen Teil einer Ernteversicherung gewährt, der die Erträge der Kulturen gegen die Risiken Trockenheit und Frost absichert.
 
-<sup>2</sup> Er entspricht 30 Prozent der in der Versicherungspolice festgelegten jährlichen Versicherungsprämie für die Versicherung von Ertragsausfällen infolge von Trockenheit und Frost.
+<sup>2</sup> Er entspricht 30 Prozent der in der Versicherungspolice festgelegten jährlichen Brutto-Versicherungsprämie für die Versicherung von Ertragsausfällen infolge von Trockenheit und Frost.[^2]
 
 <sup>3</sup> Reichen die zur Verfügung stehenden Mittel für die Auszahlung der Beiträge nicht aus, so werden die auszuzahlenden Beiträge in Abweichung zum Beitragssatz nach Absatz 2 anteilsmässig gekürzt.
 
@@ -41,13 +41,13 @@ Diese Verordnung regelt die Voraussetzungen und das Verfahren für die Gewährun
 
 ###### Art. 3 Anforderungen an die Bewirtschafterinnen und Bewirtschafter
 
-Der Beitrag wird gewährt, wenn die Bewirtschafterin oder der Bewirtschafter im Jahr, das dem Beitragsjahr vorausgeht, die Voraussetzungen nach den Artikeln 3–7 und 10–34 der Direktzahlungsverordnung vom 23. Oktober 2013[^2] erfüllt hat und die versicherten Flächen im Territorialgebiet der Schweiz liegen.
+Der Beitrag wird gewährt, wenn die Bewirtschafterin oder der Bewirtschafter im Jahr, das dem Beitragsjahr vorausgeht, die Voraussetzungen nach den Artikeln 3–7 und 10–34 der Direktzahlungsverordnung vom 23. Oktober 2013[^3] erfüllt hat und die versicherten Flächen im Territorialgebiet der Schweiz liegen.
 
 ###### Art. 4 Anforderungen an die Ernteversicherung
 
-<sup>1</sup> Der Beitrag wird gewährt, wenn die Ernteversicherung von einem Versicherer angeboten wird, der über eine Bewilligung der Eidgenössischen Finanzmarktaufsicht für den Versicherungszweig B9 «Sonstige Sachschäden» nach Anhang 1 der Aufsichtsverordnung vom 9. November 2005[^3] verfügt.
+<sup>1</sup> Der Beitrag wird gewährt, wenn die Ernteversicherung von einem Versicherer angeboten wird, der über eine Bewilligung der Eidgenössischen Finanzmarktaufsicht für den Versicherungszweig B9 «Sonstige Sachschäden» nach Anhang 1 der Aufsichtsverordnung vom 9. November 2005[^4] verfügt.
 
-<sup>2</sup> Die Ernteversicherung muss einen Selbstbehalt von mindestens 15 Prozent der Versicherungssumme beziehungsweise des Ersatzwertes vorsehen.
+<sup>2</sup> Die Ernteversicherung muss für den Teil der Versicherung, für den eine Prämienverbilligung gewährt wird, einen Selbstbehalt von mindestens 15 Prozent der Versicherungssumme beziehungsweise des Ersatzwertes vorsehen.[^5]
 
 # 3. Abschnitt: Verfahren
 
@@ -71,7 +71,7 @@ Sind die Anforderungen nach Artikel 4 erfüllt, so schliesst das BLW mit dem Ver
 
 ###### Art. 6 Liste der Betriebe von Bewirtschafterinnen und Bewirtschaftern mit Anspruch auf Verbilligung
 
-<sup>1</sup> Das BLW stellt den angemeldeten Versicherern bis zum 31. Dezember des Jahres vor dem Beitragsjahr eine Liste der Betriebsnummern aller Landwirtschaftsbetriebe zur Verfügung, deren Bewirtschafterinnen und Bewirtschafter die Anforderungen nach Artikel 3 erfüllen. Als Betriebsnummer wird die Identifikationsnummer des Betriebs- und Unternehmensregisters (BUR-Nummer) nach der Verordnung vom 30. Juni 1993[^4] über das Betriebs- und Unternehmensregister verwendet.
+<sup>1</sup> Das BLW stellt den angemeldeten Versicherern bis zum 31. Januar des Beitragsjahres eine Liste der Betriebsnummern aller Landwirtschaftsbetriebe zur Verfügung, deren Bewirtschafterinnen und Bewirtschafter die Anforderungen nach Artikel 3 erfüllen. Als Betriebsnummer wird die Identifikationsnummer des Betriebs- und Unternehmensregisters (BUR-Nummer) nach der Verordnung vom 30. Juni 1993[^6] über das Betriebs- und Unternehmensregister verwendet.[^7]
 
 <sup>2</sup> Die Liste mit BUR-Nummern dient den Versicherern dazu, zu prüfen, ob eine Bewirtschafterin oder ein Bewirtschafter direktzahlungsberechtigt ist und somit Anspruch auf eine Verbilligung der Prämien hat.
 
@@ -90,11 +90,11 @@ Die Versicherungspolice oder die Vertragsunterlagen müssen mindestens die folge
 - a. die Angaben, die zur Identifizierung des Versicherers erforderlich sind;
 - b.
   die Angaben, die erforderlich sind zur Identifizierung:
-  - 1. der versicherten Bewirtschafterin oder des versicherten Bewirtschafters, insbesondere Unternehmens-Identifikationsnummer, Name und Vorname, Telefonnummer und E-Mail-Adresse,
+  - 1.[^8] der versicherten Bewirtschafterin oder des versicherten Bewirtschafters, insbesondere Name und Vorname,
   - 2. des landwirtschaftlichen Betriebs, insbesondere BUR-Nummer und Standort des Betriebs einschliesslich Strasse, Postleitzahl und Ort;
 - c. das Anfangs- und das Enddatum der Police oder des Vertrags;
 - d.
-  für den Teil der Versicherung, für den eine Prämienverbilligung gewährt wird, und soweit möglich für jede Kultur:
+  für den Teil der Versicherung, für den eine Prämienverbilligung gewährt wird:[^9]
   - 1. die jeweilige Nutzfläche,
   - 2. die Versicherungssumme pro Hektare,
   - 3. die Gesamtversicherungssumme,
@@ -117,7 +117,7 @@ Die Rechnung muss folgende Angaben enthalten:
 - b.
   für jede Bewirtschafterin und jeden Bewirtschafter:
   - 1. die Angaben nach Artikel 7 Absatz 4 Buchstabe b,
-  - 2. für den Teil der Versicherung, für den eine Prämienverbilligung gewährt wird, und für jede Kultur: die jeweiligen Nutzflächen und die Höhe der gewährten Prämienverbilligung,
+  - 2.[^10] für den Teil der Versicherung, für den eine Prämienverbilligung gewährt wird: die jeweiligen Nutzflächen und die Höhe der gewährten Prämienverbilligung,
   - 3. für den Teil der Versicherung, für den eine Prämienverbilligung gewährt wird: die Prämie,
   - 4. die Höhe der insgesamt gewährten Prämienverbilligung.
 
@@ -138,17 +138,20 @@ Bei Verdacht auf Widerhandlungen gegen Vorschriften dieser Verordnung eröffnet 
 
 Das BLW vollzieht diese Verordnung.
 
-###### Art. 12 Übergangsbestimmungen
-
-<sup>1</sup> Ein Versicherer, der eine Ernteversicherung für das Jahr 2025 anbieten will, für die ein Beitrag gewährt werden soll, muss sich bis zum 15. Januar 2025 beim BLW nach Artikel 5 Absatz 1 anmelden.
-
-<sup>2</sup> Das BLW stellt den für das Jahr 2025 angemeldeten Versicherern bis zum 31. Januar 2025 eine Liste nach Artikel 6 zur Verfügung.
+###### Art. 12[^11]
 
 ###### Art. 13 Inkrafttreten und Geltungsdauer
 
 Diese Verordnung tritt am 1. Januar 2025 in Kraft und gilt bis zum 31. Dezember 2032.
 
 [^1]: SR 910.1
-[^2]: SR 910.13
-[^3]: SR 961.011
-[^4]: SR 431.903
+[^2]: Fassung gemäss Ziff. I der V vom 28. Okt. 2026, in Kraft seit 1. Jan. 2026 (AS 2026 640).
+[^3]: SR 910.13
+[^4]: SR 961.011
+[^5]: Fassung gemäss Ziff. I der V vom 28. Okt. 2026, in Kraft seit 1. Jan. 2026 (AS 2026 640).
+[^6]: SR 431.903
+[^7]: Fassung gemäss Ziff. I der V vom 28. Okt. 2026, in Kraft seit 1. Jan. 2026 (AS 2026 640).
+[^8]: Fassung gemäss Ziff. I der V vom 28. Okt. 2026, in Kraft seit 1. Jan. 2026 (AS 2026 640).
+[^9]: Fassung gemäss Ziff. I der V vom 28. Okt. 2026, in Kraft seit 1. Jan. 2026 (AS 2026 640).
+[^10]: Fassung gemäss Ziff. I der V vom 28. Okt. 2026, in Kraft seit 1. Jan. 2026 (AS 2026 640).
+[^11]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2026, mit Wirkung seit 1. Jan. 2026 (AS 2026 640).
