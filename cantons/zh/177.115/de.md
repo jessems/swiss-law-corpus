@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.115"
 title: "Verordnung über die Nutzung von Internet und E-Mail"
 lang: "de"
-version: "2003-10-01"
-source: "https://zh.odat.ch/cc/177.115-043.html"
+version: "2026-01-01"
+source: "https://zh.odat.ch/cc/177.115-131.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23144"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -52,11 +52,9 @@ Internetseiten mit rechtswidrigem, pornografischem, rassistischem, sexistischem 
 
 Die Direktionen können ergänzende Bestimmungen erlassen und die private Nutzung von Internet und E-Mail weiter einschränken.
 
-###### § 6 Schriftliche Erklärung
+###### § 6[^2] Bestätigung
 
-<sup>1</sup> Alle Mitarbeitenden mit Zugang zu Internet oder E-Mail unterzeichnen eine Erklärung, wonach sie auf die Nutzungsvorschriften aufmerksam gemacht worden sind und die möglichen straf-, zivil- und personalrechtlichen Konsequenzen eines Missbrauchs von Internet und E-Mail zur Kenntnis genommen haben.
-
-<sup>2</sup> Die Erklärung wird im Personaldossier abgelegt.
+Alle Mitarbeitenden mit Zugang zu Internet oder E-Mail bestätigen, dass sie auf die Nutzungsvorschriften aufmerksam gemacht worden sind und die möglichen straf-, zivil- und personalrechtlichen Konsequenzen eines Missbrauchs von Internet und E-Mail zur Kenntnis genommen haben.
 
 # III. Organisation
 
@@ -139,3 +137,4 @@ Entscheidet die Direktion, keine Administrativuntersuchung durchzuführen, werde
 Diese Verordnung tritt am 1. Oktober 2003 in Kraft.
 
 [^1]: OS 58, 200.
+[^2]: Fassung gemäss RRB vom 1. Oktober 2025 (OS 80, 296; ABl 2025-10-17). In Kraft seit 1. Januar 2026.
