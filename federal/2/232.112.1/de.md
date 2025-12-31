@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/611"
 title: "Verordnung vom 2. September 2015 über die Verwendung von schweizerischen Herkunftsangaben für Lebensmittel (HasLV)"
 short: "HasLV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2015-611-20250101-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2015-611-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Verwendung von schweizerischen <br>Herkunftsangaben für
 
 (HasLV)
 
-vom 2. September 2015 (Stand am 1. Januar 2025)
+vom 2. September 2015 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -158,6 +158,10 @@ Für Lebensmittel, die vor Inkrafttreten dieser Verordnung hergestellt wurden, d
 
 Die Verwendung von schweizerischen Herkunftsangaben für Lebensmittel darf noch bis zum 31. Dezember 2023 nach bisherigem Recht erfolgen. Die entsprechend gekennzeichneten Lebensmittel dürfen bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
+###### Art. 11b[^14] Übergangsbestimmung zur Änderung vom 29. Oktober 2025
+
+Die Verwendung von schweizerischen Herkunftsangaben für Lebensmittel darf noch bis zum 31. Dezember 2026 nach bisherigem Recht erfolgen. Die entsprechend gekennzeichneten Lebensmittel dürfen bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
 ###### Art. 12 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2017 in Kraft.
@@ -170,30 +174,30 @@ Anhang 1
 
 Naturprodukte nach Artikel 6, die wegen natürlicher Gegebenheiten nicht in der Schweiz produziert werden können (nicht verfügbare Naturprodukte), sind mit einem «x» gekennzeichnet.
 
-| Gruppe | Untergruppe | Naturprodukt | Nicht verfügbar (Art. 6) | Selbstversorgungsgrad in % (Art. 7) |
+| Gruppe | Untergruppe | Naturprodukt | Nicht <br>verfügbar <br>(Art. 6) | Selbstversor-<br>gungsgrad <br>in % (Art. 7) |
 |---|---|---|---|---|
-| Getreide |  | Dinkel |  | 45,0 |
+| Getreide |  | Dinkel |  | 49,4 |
 |  |  | Gerste |  | < 5 |
-|  |  | Hafer |  | 9,6 |
+|  |  | Hafer |  | 9,4 |
 |  |  | Hartweizen |  | < 5 |
 |  |  | Mais, ohne Gemüsemais |  | < 5 |
 |  |  | Reis |  | < 5 |
-|  |  | Roggen |  | 80,7 |
-|  |  | Weichweizen |  | 57,8 |
-|  |  | Getreide, andere wie Wildreis |  | 29,1 |
-| Kartoffeln und sonstige Wurzeln und Knollen |  | Kartoffeln |  | 66,7 |
+|  |  | Roggen |  | 86,6 |
+|  |  | Weichweizen |  | 55,1 |
+|  |  | Getreide, andere wie Wildreis |  | 30,7 |
+| Kartoffeln und sonstige Wurzeln und Knollen |  | Kartoffeln |  | 68,1 |
 |  |  | Zichorienwurzel |  | < 5 |
 |  |  | Wurzeln und Knollen, andere |  | < 5 |
-| Zucker und Honig |  | Honig |  | 25,5 |
-|  |  | Saccharose |  | 44,4 |
+| Zucker und Honig |  | Honig |  | 30,6 |
+|  |  | Saccharose |  | 42,6 |
 |  |  | Zuckerrohr | x |  |
-|  |  | Zuckerrüben |  | 46,6 |
+|  |  | Zuckerrüben |  | 44,7 |
 |  |  | Glucose |  | < 5 |
 | Hülsenfrüchte, getrocknet |  | Johannisbrot |  | < 5 |
-|  |  | Kichererbsen |  | 7,5 |
-|  |  | Linsen |  | 5,9 |
+|  |  | Kichererbsen |  | 5,2 |
+|  |  | Linsen |  | 5,6 |
 |  |  | Hülsenfrüchte getrocknet, andere |  | < 5 |
-| Nüsse | Nüsse, nicht tropisch | Baumnüsse |  | 10,7 |
+| Nüsse | Nüsse, nicht tropisch | Baumnüsse |  | 10,6 |
 |  |  | Haselnüsse |  | < 5 |
 |  |  | Kastanien |  | < 5 |
 |  | Nüsse, tropisch | Cashewnüsse | x |  |
@@ -206,99 +210,99 @@ Naturprodukte nach Artikel 6, die wegen natürlicher Gegebenheiten nicht in der 
 | Ölfrüchte |  | Baumwollsamen | x |  |
 |  |  | Erdnüsse | x |  |
 |  |  | Kokosnüsse | x |  |
-|  |  | Leinsamen |  | 13,9 |
-|  |  | Mohnsamen |  | 8,5 |
+|  |  | Leinsamen |  | 13,1 |
+|  |  | Mohnsamen |  | 9,9 |
 |  |  | Oliven |  | < 5 |
 |  |  | Palmkerne | x |  |
-|  |  | Rapssamen |  | 59,7 |
+|  |  | Rapssamen |  | 58,1 |
 |  |  | Rizinussamen | x |  |
 |  |  | Saflorsamen |  | < 5 |
 |  |  | Senfsamen |  | < 5 |
 |  |  | Sesamsamen | x |  |
 |  |  | Shea-Nüsse | x |  |
-|  |  | Soja |  | 11,0 |
-|  |  | Sonnenblumenkerne |  | 8,3 |
+|  |  | Soja |  | 12,7 |
+|  |  | Sonnenblumenkerne |  | 9,3 |
 |  |  | Ölfrüchte, andere |  | < 5 |
-| Gemüse, inkl. Pilze | Wurzel- und <br>Knollengemüse | Fenchel |  | 41,7 |
-|  |  | Karotten |  | 90,5 |
-|  |  | Knollensellerie |  | 94,0 |
-|  |  | Radieschen |  | 86,6 |
-|  |  | Randen |  | 88,0 |
-|  |  | Rettich |  | 62,0 |
-|  |  | Schwarzwurzeln |  | 39,7 |
-|  |  | Weisse Rüben |  | 95,1 |
-|  |  | Wurzelgemüse, andere wie Wurzelpetersilie |  | 76,3 |
+| Gemüse, inkl. Pilze | Wurzel- und <br>Knollengemüse | Fenchel |  | 40,8 |
+|  |  | Karotten |  | 101,4 |
+|  |  | Knollensellerie |  | 102,4 |
+|  |  | Radieschen |  | 87,4 |
+|  |  | Randen |  | 96,0 |
+|  |  | Rettich |  | 62,7 |
+|  |  | Schwarzwurzeln |  | 51,2 |
+|  |  | Weisse Rüben |  | 94,0 |
+|  |  | Wurzelgemüse, andere wie Wurzelpetersilie |  | 78,5 |
 |  | Alliumartiges Gemüse | Knoblauch |  | < 5 |
-|  |  | Lauch |  | 76,9 |
-|  |  | Zwiebeln |  | 65,2 |
-|  |  | Alliumarten, andere |  | 33,9 |
-|  | Kohlgemüse | Blumenkohl |  | 41,6 |
-|  |  | Broccoli |  | 29,2 |
-|  |  | Chinakohl |  | 79,7 |
-|  |  | Grünkohl |  | 68,1 |
-|  |  | Kohlrabi |  | 56,4 |
-|  |  | Pak-Choi-Kohl |  | 35,7 |
-|  |  | Rosenkohl |  | 18,0 |
-|  |  | Rotkohl |  | 84,5 |
-|  |  | Weisskohl |  | 82,5 |
-|  |  | Wirsing |  | 91,7 |
+|  |  | Lauch |  | 78,8 |
+|  |  | Zwiebeln |  | 66,9 |
+|  |  | Alliumarten, andere |  | 28,2 |
+|  | Kohlgemüse | Blumenkohl |  | 42,0 |
+|  |  | Broccoli |  | 29,6 |
+|  |  | Chinakohl |  | 89,3 |
+|  |  | Grünkohl |  | 68,8 |
+|  |  | Kohlrabi |  | 55,4 |
+|  |  | Pak-Choi-Kohl |  | 38,3 |
+|  |  | Rosenkohl |  | 22,7 |
+|  |  | Rotkohl |  | 91,6 |
+|  |  | Weisskohl |  | 92,0 |
+|  |  | Wirsing |  | 95,4 |
 |  |  | Kohlarten, andere |  | < 5 |
-|  | Salatartiges Blattgemüse | Chicorée |  | 59,4 |
-|  |  | Eisbergsalat |  | 52,9 |
-|  |  | Endiviensalat |  | 43,5 |
-|  |  | Feldsalat |  | 84,6 |
+|  | Salatartiges Blattgemüse | Chicorée |  | 57,5 |
+|  |  | Eisbergsalat |  | 54,3 |
+|  |  | Endiviensalat |  | 46,2 |
+|  |  | Feldsalat |  | 83,4 |
 |  |  | Gartenmelde |  | < 5 |
-|  |  | Kopfsalat |  | 66,5 |
-|  |  | Radicchio |  | 72,7 |
-|  |  | Trevisana |  | 29,6 |
-|  |  | Zuckerhut |  | 57,1 |
+|  |  | Kopfsalat |  | 66,4 |
+|  |  | Radicchio |  | 69,3 |
+|  |  | Trevisana |  | 25,4 |
+|  |  | Zuckerhut |  | 68,6 |
 |  |  | Blattsalate, andere |  | 100 |
-|  | Anderes Blattgemüse sowie Stängelgemüse | Mangold |  | 71,0 |
-|  |  | Rhabarber |  | 71,1 |
-|  |  | Spargeln |  | 6,7 |
-|  |  | Spinat |  | 85,2 |
-|  |  | Stangensellerie |  | 50,7 |
-|  |  | Blatt- und Stängelgemüse, andere wie Kresse, Petersilie, Artischocken, Löwenzahn, Küchenkräuter |  | 42,6 |
-|  | Fruchtgemüse | Auberginen |  | 30,5 |
-|  |  | Gurken |  | 34,8 |
-|  |  | Kürbis |  | 49,9 |
+|  | Anderes Blattgemüse sowie Stängelgemüse | Mangold |  | 70,7 |
+|  |  | Rhabarber |  | 56,4 |
+|  |  | Spargeln |  | 7,2 |
+|  |  | Spinat |  | 82,5 |
+|  |  | Stangensellerie |  | 47,6 |
+|  |  | Blatt- und Stängelgemüse, andere wie Kresse, Petersilie, Artischocken, Löwenzahn, Küchenkräuter |  | 41,1 |
+|  | Fruchtgemüse | Auberginen |  | 29,7 |
+|  |  | Gurken |  | 34,0 |
+|  |  | Kürbis |  | 55,9 |
 |  |  | Melonen |  | < 5 |
 |  |  | Peperoni |  | < 5 |
-|  |  | Tomaten |  | 24,4 |
+|  |  | Tomaten |  | 24,3 |
 |  |  | Wassermelonen | x |  |
-|  |  | Zucchetti |  | 29,6 |
-|  | Leguminosen | Bohnen |  | 48,9 |
-|  |  | Erbsen |  | 43,5 |
+|  |  | Zucchetti |  | 31,2 |
+|  | Leguminosen | Bohnen |  | 52,5 |
+|  |  | Erbsen |  | 41,9 |
 |  |  | Kefen |  | < 5 |
 |  | Gemüsemais | Zuckermais |  | < 5 |
-|  | Pilze | Champignons |  | 48,9 |
-|  |  | Pilze, andere |  | 7,5 |
+|  | Pilze | Champignons |  | 48,5 |
+|  |  | Pilze, andere |  | 8,1 |
 |  | Andersartiges Gemüse | Gemüse, andere |  | < 5 |
-| Früchte | Kernobst | Äpfel zu Brennzwecken |  | 81,1 |
-|  |  | Äpfel zum Mosten |  | 66,0 |
-|  |  | Äpfel, andere |  | 87,0 |
-|  |  | Birnen zu Brennzwecken |  | 73,6 |
-|  |  | Birnen zum Mosten |  | 79,8 |
-|  |  | Birnen, andere |  | 55,3 |
-|  |  | Quitten |  | 59,6 |
-|  | Steinobst | Aprikosen |  | 25,4 |
-|  |  | Tafelkirschen |  | 38,2 |
-|  |  | Kirschen zu Brennzwecken |  | 42,9 |
-|  |  | Kirschen, andere wie Kirschen in Konserven |  | 31,3 |
+| Früchte | Kernobst | Äpfel zu Brennzwecken |  | 78,8 |
+|  |  | Äpfel zum Mosten |  | 83,7 |
+|  |  | Äpfel, andere |  | 90,8 |
+|  |  | Birnen zu Brennzwecken |  | 70,7 |
+|  |  | Birnen zum Mosten |  | 111,2 |
+|  |  | Birnen, andere |  | 59,7 |
+|  |  | Quitten |  | 63,7 |
+|  | Steinobst | Aprikosen |  | 31,2 |
+|  |  | Tafelkirschen |  | 45,5 |
+|  |  | Kirschen zu Brennzwecken |  | 32,0 |
+|  |  | Kirschen, andere wie Kirschen in Konserven |  | 28,4 |
 |  |  | Pfirsiche |  | < 5 |
-|  |  | Tafelpflaumen und Tafelzwetschgen |  | 19,7 |
-|  |  | Pflaumen und Zwetschgen zu Brennzwecken |  | 50,8 |
-|  | Beeren und Kiwis | Brombeeren |  | 77,2 |
-|  |  | Cassis |  | 77,8 |
-|  |  | Erdbeeren |  | 33,4 |
-|  |  | Heidelbeeren |  | 6,0 |
-|  |  | Himbeeren |  | 42,9 |
-|  |  | Johannisbeeren |  | 88,2 |
-|  |  | Stachelbeeren |  | 88,6 |
+|  |  | Tafelpflaumen und Tafelzwetschgen |  | 27,7 |
+|  |  | Pflaumen und Zwetschgen zu Brennzwecken |  | 44,1 |
+|  | Beeren und Kiwis | Brombeeren |  | 75,5 |
+|  |  | Cassis |  | 74,6 |
+|  |  | Erdbeeren |  | 34,3 |
+|  |  | Heidelbeeren |  | 6,2 |
+|  |  | Himbeeren |  | 43,6 |
+|  |  | Johannisbeeren |  | 87,1 |
+|  |  | Stachelbeeren |  | 89,7 |
 |  |  | Beeren, andere, wie Holunderbeeren, Hagebutten, Loganbeeren und Maulbeeren, sowie Kiwi |  | < 5 |
 |  | Trauben | Tafeltrauben |  | < 5 |
-|  |  | Trauben für Rotwein |  | 48,5 |
-|  |  | Trauben für Weisswein |  | 66,2 |
+|  |  | Trauben für Rotwein |  | 51,5 |
+|  |  | Trauben für Weisswein |  | 71,2 |
 |  |  | Trauben, andere |  | < 5 |
 |  | Bananen | Bananen | x |  |
 |  |  | Kochbananen | x |  |
@@ -312,25 +316,24 @@ Naturprodukte nach Artikel 6, die wegen natürlicher Gegebenheiten nicht in der 
 |  |  | Teekräuter |  | < 5 |
 |  | Stimulantien, andere | Stimulantien, andere |  | < 5 |
 | Gewürze | Gewürze | Gewürze |  | < 5 |
-| Tiere |  | Kalb |  | 96,5 |
-|  |  | Pferd |  | 7,5 |
-|  |  | Rind |  | 74,6 |
-|  |  | Schaf |  | 41,7 |
-|  |  | Schwein |  | 76,7 |
-|  |  | Ziege |  | 75,3 |
-|  | Geflügel | Mast- und Legehuhn |  | 60,4 |
+| Tiere |  | Kalb |  | 97,1 |
+|  |  | Pferd |  | 7,4 |
+|  |  | Rind |  | 75,5 |
+|  |  | Schaf |  | 42,1 |
+|  |  | Schwein |  | 76,1 |
+|  |  | Ziege |  | 79,0 |
+|  | Geflügel | Mast- und Legehuhn |  | 60,3 |
 |  |  | Truthuhn |  | 19,3 |
 |  |  | Geflügel, andere wie Ente, Gans, Perlhuhn |  | < 5 |
-|  | Kaninchen | Kaninchen |  | 48,3 |
-|  | Wild | Wild |  | 34,6 |
+|  | Kaninchen | Kaninchen |  | 45,6 |
+|  | Wild | Wild |  | 33,3 |
 |  | Tiere ohne Fisch, andere | Tiere ohne Fisch, andere |  | < 5 |
-| Eier |  | Hühnereier (Eier von Gallus Domesticus) |  | 62,1 |
-|  |  | Eier, andere wie von Strauss, Wachtel, Ente |  | 92,6 |
-| Fische und Wassertiere |  | Süsswasserfische |  | 23,9 |
+| Eier |  | Hühnereier (Eier von Gallus Domesticus) |  | 60,9 |
+|  |  | Eier, andere wie von Strauss, Wachtel, Ente |  | 92,0 |
+| Fische und Wassertiere |  | Süsswasserfische |  | 24,9 |
 |  |  | Fische und Wassertiere, andere | x |  |
-| Milch |  | Kuh-, Ziegen-, Schaf- und Büffelmilch |  | 83,7 |
-| Sonstige |  | Ethanol |  | < 5 |
-|  |  | Maltodextrin |  | < 5 |
+| Milch |  | Kuh-, Ziegen-, Schaf- und Büffelmilch |  | 83,6 |
+| Sonstige |  | Maltodextrin |  | < 5 |
 |  |  | Speisesalz (ohne Meersalz) |  | 100 |
 
 [^1]: SR 232.11
@@ -346,3 +349,4 @@ Naturprodukte nach Artikel 6, die wegen natürlicher Gegebenheiten nicht in der 
 [^11]: Aufgehoben durch Ziff. I der V vom 18. Mai 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 318).
 [^12]: Eingefügt durch Ziff. I der V vom 18. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 318).
 [^13]: Eingefügt durch Ziff. I der V vom 18. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 318).
+[^14]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 713).
