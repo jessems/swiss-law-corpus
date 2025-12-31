@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20251201-fr-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation de produits agricoles
 
 (Ordonnance sur les importations agricoles, OIAgr)
 
-du 26 octobre 2011 (État le 1<sup>er</sup> décembre 2025)
+du 26 octobre 2011 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -94,9 +94,9 @@ Le prix franco frontière douanière non taxé se compose des éléments suivant
 - a. prix de la marchandise importée;
 - b. frais de transport et d’assurance des produits agricoles franco frontière douanière.
 
-<sup>2</sup> L’OFAG détermine les prix des produits agricoles franco frontière douanière non taxés. Il se fonde notamment à cet effet sur les informations boursières et des informations représentatives concernant les prix des différents partenaires commerciaux.
+<sup>2</sup> L’OFAG détermine les prix des produits agricoles franco frontière douanière non taxés. Il se fonde notamment à cet effet sur les informations boursières et des informations représentatives concernant les prix des différents partenaires commerciaux. Le prix du sucre n’est pas calculé en fonction des informations boursières.[^19]
 
-###### Art. 9[^19] Adaptation des droits de douane
+###### Art. 9[^20] Adaptation des droits de douane
 
 L’OFAG examine tous les mois les droits de douane sur les produits agricoles avec un prix-seuil ou une valeur indicative d’importation et les adapte à l’évolution des prix des marchandises franco frontière douanière.
 
@@ -114,7 +114,7 @@ Les contingents tarifaires, les contingents tarifaires partiels et les quantité
 
 <sup>2</sup> Une part d’un contingent ne peut être utilisée qu’au cours de la période contingentaire ou de la période de l’année durant laquelle l’importation de parts d’un contingent est autorisée.
 
-<sup>3</sup> Les dérogations à l’al. 2 sont réglées à l’art. 16*a* de l’ordonnance du 26 novembre 2003 sur le bétail de boucherie[^20].
+<sup>3</sup> Les dérogations à l’al. 2 sont réglées à l’art. 16*a* de l’ordonnance du 26 novembre 2003 sur le bétail de boucherie[^21].
 
 ###### Art. 12 Définitions
 
@@ -137,14 +137,14 @@ Les personnes qui répondent aux conditions suivantes peuvent obtenir une part d
 
 <sup>1</sup> Le détenteur d’une part d’un contingent peut convenir avec des ayants droit à une part d’un contingent d’imputer leurs importations de produits agricoles sur sa part de contingent.
 
-<sup>2</sup> Le droit d’imputation des importations sur la part de contingent du détenteur peut être transmis à d’autres ayants droit au moyen d’une entente. Le transfert de droits n’est pas autorisé dans le cas des ententes qui ont été conclues avant l’attribution de la part des contingents.[^21]
+<sup>2</sup> Le droit d’imputation des importations sur la part de contingent du détenteur peut être transmis à d’autres ayants droit au moyen d’une entente. Le transfert de droits n’est pas autorisé dans le cas des ententes qui ont été conclues avant l’attribution de la part des contingents.[^22]
 
 <sup>3</sup>
 
 Les ententes sur l’utilisation d’un pourcentage d’une part d’un contingent doivent être annoncées à l’OFAG comme suit:
 
 - a. ententes qui ont été conclues après l’attribution de la part du contingent: à l’aide de l’application Internet mise à la disposition des utilisateurs par l’OFAG, dans le délai qu’il a imparti; l’OFAG peut exceptionnellement autoriser une annonce plus tardive;
-- b. ententes qui ont été conclues avant l’attribution de la part du contingent: par écrit à l’OFAG, dans le délai qu’il a imparti.[^22]
+- b. ententes qui ont été conclues avant l’attribution de la part du contingent: par écrit à l’OFAG, dans le délai qu’il a imparti.[^23]
 
 <sup>4</sup> Les ententes sur l’utilisation de quantités déterminées doivent être annoncées au plus tard le jour ouvrable précédant le jour de la déclaration en douane par le détenteur de la part du contingent à l’aide de l’application Internet mise à la disposition des utilisateurs par l’OFAG.
 
@@ -168,13 +168,13 @@ Le rapport contient les indications suivantes:
 
 ## Section 2 Mise aux enchères
 
-###### Art. 16[^23] Appel d’offres
+###### Art. 16[^24] Appel d’offres
 
 L’OFAG publie l’appel d’offres sur son site Internet.
 
 ###### Art. 17 Offres
 
-<sup>1</sup> Les offres doivent être transmises dans le délai fixé dans l’appel d’offres.[^24]
+<sup>1</sup> Les offres doivent être transmises dans le délai fixé dans l’appel d’offres.[^25]
 
 <sup>2</sup> Tout enchérisseur peut soumettre au maximum cinq offres, dans les limites de la quantité mise aux enchères.
 
@@ -191,7 +191,7 @@ L’OFAG publie l’appel d’offres sur son site Internet.
 Lorsque la quantité mise aux enchères n’a pas été entièrement attribuée, le solde peut faire l’objet:
 
 - a. d’un nouvel appel d’offres auprès des enchérisseurs par voie de circulaire;
-- b.[^25] d’un nouvel appel d’offres sur le site Internet de l’OFAG.
+- b.[^26] d’un nouvel appel d’offres sur le site Internet de l’OFAG.
 
 ###### Art. 19 Prix de l’adjudication et délai de paiement
 
@@ -199,7 +199,7 @@ Lorsque la quantité mise aux enchères n’a pas été entièrement attribuée,
 
 <sup>2</sup> Le délai de paiement est de 90 jours à compter de la date à laquelle la décision est rendue.
 
-<sup>3 et <sup>4</sup></sup> …[^26]
+<sup>3 et <sup>4</sup></sup> …[^27]
 
 <sup>5</sup> Les dérogations sont réglées dans les ordonnances spécifiques par produit relatives à l’organisation du marché.
 
@@ -207,7 +207,7 @@ Lorsque la quantité mise aux enchères n’a pas été entièrement attribuée,
 
 L’OFAG publie l’attribution des parts des contingents sur son site Internet.
 
-## Section 3 Prestation en faveur de la production suisse[^27]
+## Section 3 Prestation en faveur de la production suisse[^28]
 
 ###### Art. 21
 
@@ -217,11 +217,11 @@ L’OFAG publie l’attribution des parts des contingents sur son site Internet.
 
 <sup>3</sup> Les exigences de qualité sont supposées remplies lorsque les produits correspondent aux critères de qualité fixés par les entreprises ou les organisations que l’OFAG charge d’effectuer les contrôles.
 
-<sup>4</sup> Un produit agricole du pays ne peut faire l’objet que d’une seule prestation en faveur de la production suisse.[^28]
+<sup>4</sup> Un produit agricole du pays ne peut faire l’objet que d’une seule prestation en faveur de la production suisse.[^29]
 
 ## Section 4 Attribution dans l’ordre d’arrivée des demandes
 
-###### Art. 22[^29] Dépôt des demandes
+###### Art. 22[^30] Dépôt des demandes
 
 <sup>1</sup>
 
@@ -234,7 +234,7 @@ Lorsque les parts d’un contingent tarifaire sont attribuées dans l’ordre d�
 
 <sup>3</sup> Les demandes reçues le même jour sont réputées arrivées en même temps.
 
-###### Art. 22a[^30] Exigences relatives au demandeur et à la demande
+###### Art. 22a[^31] Exigences relatives au demandeur et à la demande
 
 Les exigences relatives au demandeur et à la demande sont réglées au chap. 4 ou dans les ordonnances spécifiques par produit relatives à l’organisation du marché.
 
@@ -242,7 +242,7 @@ Les exigences relatives au demandeur et à la demande sont réglées au chap. 4 
 
 Le jour où le contingent tarifaire arrive à épuisement, le solde est réparti proportionnellement entre les demandes du jour.
 
-###### Art. 24[^31]
+###### Art. 24[^32]
 
 ## Section 5 Attribution dans l’ordre de réception des déclarations en douane
 
@@ -252,7 +252,7 @@ Lorsque les parts d’un contingent sont attribuées dans l’ordre de réceptio
 
 ## Section 6 Absence de réglementation pour l’attribution d’un contingent tarifaire ou d’un contingent tarifaire partiel
 
-###### Art. 26[^32]
+###### Art. 26[^33]
 
 Lorsque l’autorité compétente décide de ne pas réglementer l’attribution d’un contingent tarifaire ou d’un contingent tarifaire partiel déterminé, les ayants droit à des parts de ce contingent peuvent effectuer les importations au taux du contingent (TC).
 
@@ -270,15 +270,15 @@ Lorsque l’autorité compétente décide de ne pas réglementer l’attribution
 
 Le contingent tarifaire n° 01 (équidés) est libéré en deux tranches échelonnées et limitées dans le temps. Les tranches sont libérées comme suit:
 
-- a.[^33] 1<sup>er</sup> janvier au 31 décembre (1<sup>re</sup> tranche): 3000 animaux auxquels s’ajoute, le cas échéant, le nombre d’animaux fixé en vertu d’une augmentation du contingent douanier conformément à l’annexe 3, ch. 1;
-- b. 1<sup>er</sup> octobre au 31 décembre (2<sup>e</sup> tranche): 822 animaux.[^34]
+- a.[^34] 1<sup>er</sup> janvier au 31 décembre (1<sup>re</sup> tranche): 3000 animaux auxquels s’ajoute, le cas échéant, le nombre d’animaux fixé en vertu d’une augmentation du contingent douanier conformément à l’annexe 3, ch. 1;
+- b. 1<sup>er</sup> octobre au 31 décembre (2<sup>e</sup> tranche): 822 animaux.[^35]
 
 <sup>3</sup>
 
 Les poulains sous la mère (âgés de six mois au plus) peuvent être importés au TC sans imputation au contingent tarifaire si l’une des conditions suivantes est remplie:
 
 - a. la mère du poulain a été exportée portante sous le régime douanier de l’admission temporaire;
-- b. le passeport équin au sens de l’art. 15*c* de l’ordonnance du 27 juin 1995 sur les épizooties[^35] qui est présenté atteste que le poulain accompagne sa mère.
+- b. le passeport équin au sens de l’art. 15*c* de l’ordonnance du 27 juin 1995 sur les épizooties[^36] qui est présenté atteste que le poulain accompagne sa mère.
 
 ## Section 2 Importation de céréales, de matières fourragères, de paille et de marchandises dont les sous-produits de transformation servent à l’alimentation des animaux
 
@@ -288,12 +288,12 @@ Les poulains sous la mère (âgés de six mois au plus) peuvent être importés 
 
 L’OFAG calcule comme suit les droits de douane applicables aux produits figurant dans l’annexe 2:
 
-- a. pour les marchandises avec prix-seuils, il se fonde sur la différence entre le prix-seuil ou la valeur indicative d’importation, d’une part, et la somme des prix des marchandises non taxés franco frontière douanière et de la contribution au fonds de garantie (art. 16[^36] LAP[^37]), d’autre part;
+- a. pour les marchandises avec prix-seuils, il se fonde sur la différence entre le prix-seuil ou la valeur indicative d’importation, d’une part, et la somme des prix des marchandises non taxés franco frontière douanière et de la contribution au fonds de garantie (art. 16[^37] LAP[^38]), d’autre part;
 - b. pour les marchandises dont les sous-produits de transformation servent à l’alimentation des animaux, il multiplie les droits de douane visés à la let. a par le pourcentage de sous-produits que la transformation générera.
 
-<sup>2</sup> La Direction générale des douanes adapte les droits de douane visés à l’art. 14, al. 3, de la loi du 18 mars 2005 sur les douanes[^38] en même temps que l’OFAG détermine ceux visés à l’al. 1.
+<sup>2</sup> La Direction générale des douanes adapte les droits de douane visés à l’art. 14, al. 3, de la loi du 18 mars 2005 sur les douanes[^39] en même temps que l’OFAG détermine ceux visés à l’al. 1.
 
-<sup>3</sup> Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^39] peut fixer des valeurs de rendement pour les produits agricoles et les produits transformés qui en sont issus en fonction de leur composition.
+<sup>3</sup> Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^40] peut fixer des valeurs de rendement pour les produits agricoles et les produits transformés qui en sont issus en fonction de leur composition.
 
 <sup>4</sup> Il peut prévoir que les droits de douane perçus sur les aliments composés pour animaux des numéros tarifaires 2309.9011, 2309.9081, 2309.9082 et 2309.9089 sont fixés selon des recettes standard.
 
@@ -303,9 +303,9 @@ L’OFAG calcule comme suit les droits de douane applicables aux produits figura
 
 <sup>1</sup> L’attribution du contingent tarifaire n<sup>o</sup> 28 (céréales secondaires pour l’alimentation humaine) n’est pas réglementée.
 
-<sup>2</sup> En ce qui concerne les céréales secondaires importées au TC, au moins 15 % de l’avoine et de l’orge comestibles et au moins 45 % du maïs comestible doivent être utilisés pour l’alimentation humaine, en moyenne d’une année civile.[^40]
+<sup>2</sup> En ce qui concerne les céréales secondaires importées au TC, au moins 15 % de l’avoine et de l’orge comestibles et au moins 45 % du maïs comestible doivent être utilisés pour l’alimentation humaine, en moyenne d’une année civile.[^41]
 
-<sup>3</sup> Quiconque importe des céréales secondaires selon l’al. 2 est soumis au respect de l’engagement d’emploi conformément aux art. 51 à 54 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^41].[^42]
+<sup>3</sup> Quiconque importe des céréales secondaires selon l’al. 2 est soumis au respect de l’engagement d’emploi conformément aux art. 51 à 54 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^42].[^43]
 
 ###### Art. 30 Contingent tarifaire de blé dur
 
@@ -313,7 +313,7 @@ L’OFAG calcule comme suit les droits de douane applicables aux produits figura
 
 <sup>2</sup> En moyenne, au moins 64 % du blé dur importé au TC sur un trimestre civil doit servir à fabriquer des produits de la mouture. Ces derniers doivent être utilisés comme semoule de cuisine pour l’alimentation humaine ou comme fins finots pour la fabrication de pâtes alimentaires; en moyenne, au moins 96 % des fins finots fabriqués sur un trimestre civil doivent être utilisés pour la confection de pâtes alimentaires.
 
-<sup>3</sup> Quiconque importe du blé dur selon l’al. 2 est soumis au respect de l’engagement d’emploi conformément aux art. 51 à 54 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^43].[^44]
+<sup>3</sup> Quiconque importe du blé dur selon l’al. 2 est soumis au respect de l’engagement d’emploi conformément aux art. 51 à 54 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^44].[^45]
 
 ###### Art. 31 Contingent tarifaire de blé panifiable
 
@@ -325,11 +325,11 @@ L’OFAG calcule comme suit les droits de douane applicables aux produits figura
 
 <sup>1</sup> À l’exception des produits transformés pour lesquels le DEFR a fixé des valeurs de rendement, les marchandises visées à l’annexe 1, ch. 14, qui ne sont pas déclarées comme étant destinées à l’alimentation des animaux lors de l’importation peuvent être utilisées pour l’affouragement, à raison de 10 kg au maximum par tranche entière de 100 kg brut de marchandise en moyenne d’une année civile. Si la quantité maximale est dépassée, le droit de douane déterminant est perçu sur la différence.
 
-<sup>2</sup> Si une entreprise de transformation ne respecte pas les rendements minimaux prévus aux art. 29, al. 2 et 30, al. 2, ou si elle n’utilise pas les produits de la mouture conformément à l’art. 30, al. 2, le droit de douane hors contingent (THC) applicable à la naissance de la créance douanière est perçu sur la différence entre le rendement minimal et le rendement effectué. Si ce moment ne peut être déterminé, le droit de douane le plus élevé appliqué au cours du trimestre civil concerné est perçu.[^45]
+<sup>2</sup> Si une entreprise de transformation ne respecte pas les rendements minimaux prévus aux art. 29, al. 2 et 30, al. 2, ou si elle n’utilise pas les produits de la mouture conformément à l’art. 30, al. 2, le droit de douane hors contingent (THC) applicable à la naissance de la créance douanière est perçu sur la différence entre le rendement minimal et le rendement effectué. Si ce moment ne peut être déterminé, le droit de douane le plus élevé appliqué au cours du trimestre civil concerné est perçu.[^46]
 
 <sup>3</sup> Si une entreprise de transformation ne respecte pas, pour des raisons de qualité, les rendements minimaux prévus à l’art. 30, al. 2, le droit de douane du numéro tarifaire 1101.0059 valable au moment du début de la créance douanière doit être perçu ultérieurement sur la différence de quantité entre le rendement minimal et le rendement effectué. Si ce moment ne peut être déterminé, on prélève alors le droit de douane le plus élevé appliqué au cours du trimestre civil concerné.
 
-<sup>4</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^46] décide du paiement ultérieur sur la base des annonces des entreprises de transformation ou des contrôles qu’il y a effectués.
+<sup>4</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^47] décide du paiement ultérieur sur la base des annonces des entreprises de transformation ou des contrôles qu’il y a effectués.
 
 ###### Art. 33 Réduction du paiement ultérieur des droits de douane
 
@@ -346,11 +346,11 @@ Les dispositions de la présente section s’appliquent aux produits suivants:
 
 ###### Art. 35 Attribution des parts de contingents tarifaires partiels
 
-<sup>1</sup> Les parts du contingent tarifaire partiel n<sup>o</sup> 07.1 sont attribuées aux ayants droit selon le règlement du 22 décembre 1933 concernant les importations en Suisse des produits des zones franches[^47].
+<sup>1</sup> Les parts du contingent tarifaire partiel n<sup>o</sup> 07.1 sont attribuées aux ayants droit selon le règlement du 22 décembre 1933 concernant les importations en Suisse des produits des zones franches[^48].
 
-<sup>2</sup> Le contingent tarifaire partiel n<sup>o</sup> 07.2 est mis aux enchères.[^48]
+<sup>2</sup> Le contingent tarifaire partiel n<sup>o</sup> 07.2 est mis aux enchères.[^49]
 
-<sup>3</sup> Les parts du contingent tarifaire partiel n<sup>o</sup> 07.3 sont attribuées dans l’ordre d’arrivée des demandes.[^49]
+<sup>3</sup> Les parts du contingent tarifaire partiel n<sup>o</sup> 07.3 sont attribuées dans l’ordre d’arrivée des demandes.[^50]
 
 <sup>4</sup> Le contingent tarifaire partiel n<sup>o</sup> 07.4 de 100 tonnes est mis aux enchères. L’importation de beurre sous ce contingent n’est autorisée que dans des emballages de 25 kg au moins.
 
@@ -360,7 +360,7 @@ Les dispositions de la présente section s’appliquent aux produits suivants:
 
 <sup>7</sup> L’attribution du contingent tarifaire n<sup>o</sup> 08 n’est pas réglementée.
 
-###### Art. 35a[^50] Importation de marchandises du contingent tarifaire partiel n<sup>o</sup> 07.3
+###### Art. 35a[^51] Importation de marchandises du contingent tarifaire partiel n<sup>o</sup> 07.3
 
 <sup>1</sup> Les parts de contingent ne sont attribuées qu’à des personnes disposant d’un numéro d’identification des entreprises (IDE).
 
@@ -370,13 +370,13 @@ Les dispositions de la présente section s’appliquent aux produits suivants:
 
 <sup>4</sup> Les produits importés sous le contingent tarifaire partiel n<sup>o</sup> 07.3 ne doivent être utilisés que pour l’alimentation humaine.
 
-###### Art. 36[^51] Augmentation du contingent tarifaire partiel n<sup>o</sup> 07.4
+###### Art. 36[^52] Augmentation du contingent tarifaire partiel n<sup>o</sup> 07.4
 
 En cas de pénurie sur le marché intérieur, l’OFAG peut augmenter temporairement le contingent tarifaire partiel n<sup>o</sup> 07.4 après avoir consulté les milieux concernés.
 
-## Section 4[^52] Importation de pommes de terre et produits à base de pommes de terre
+## Section 4[^53] Importation de pommes de terre et produits à base de pommes de terre
 
-###### Art. 36a[^53] Contingents tarifaires partiels du contingent tarifaire n<sup>o</sup> 14
+###### Art. 36a[^54] Contingents tarifaires partiels du contingent tarifaire n<sup>o</sup> 14
 
 <sup>1</sup>
 
@@ -398,7 +398,7 @@ Le contingent tarifaire n<sup>o</sup> 14 pour les pommes de terre et les produit
 Il répartit le contingent tarifaire partiel n<sup>o</sup> 14.4 (produits à base de pommes de terre) entre les catégories suivantes:
 
 - a. produits semi-finis;
-- b. produits finis.[^54]
+- b. produits finis.[^55]
 
 <sup>3</sup> La répartition des numéros tarifaires entre les différentes catégories de marchandises du contingent tarifaire partiel n<sup>o</sup> 14.4 est réglée dans l’annexe 1, ch. 9.
 
@@ -425,14 +425,14 @@ Les parts du contingent tarifaire partiel n<sup>o</sup> 14.3 (pommes de terre de
 
 <sup>4</sup> Les parts des augmentations temporaires du contingent tarifaire partiel n<sup>o</sup> 14.3 (pommes de terre de table) sont attribuées en fonction des parts de marché des ayants droit.
 
-<sup>5</sup> La part de marché d’un ayant droit est sa part en pour-cent de la somme des quantités importées au TC et au THC et des prestations en faveur de la production suisse que tous les ayants droit ont fait valoir conformément au droit durant la période de référence visée à l’art. 41, al. 2.[^55]
+<sup>5</sup> La part de marché d’un ayant droit est sa part en pour-cent de la somme des quantités importées au TC et au THC et des prestations en faveur de la production suisse que tous les ayants droit ont fait valoir conformément au droit durant la période de référence visée à l’art. 41, al. 2.[^56]
 
 <sup>6</sup>
 
 Les parts du contingent tarifaire partiel n<sup>o</sup> 14.4 sont attribuées comme suit:
 
 - a. pour les produits semi-finis (art. 37, al. 2, let. a): dans l’ordre de réception des déclarations en douane;
-- b. pour les produits finis (art. 37, al. 2, let. b): par mise aux enchères.[^56]
+- b. pour les produits finis (art. 37, al. 2, let. b): par mise aux enchères.[^57]
 
 ###### Art. 41 Prestation en faveur de la production suisse
 
@@ -441,12 +441,12 @@ Les parts du contingent tarifaire partiel n<sup>o</sup> 14.4 sont attribuées co
 Par prestation en faveur de la production suisse, on entend:
 
 - a. concernant le contingent tarifaire partiel n<sup>o</sup> 14.1 (pommes de terre de semence): la quantité de pommes de terre de semence du pays achetées directement aux producteurs par les établissements multiplicateurs durant la période de référence;
-- b. concernant le contingent tarifaire partiel n<sup>o</sup> 14.2 (pommes de terre destinées à la transformation): la quantité de pommes de terre prises en charge auprès des producteurs suisses[^57] par les entreprises de transformation durant la période de référence;
+- b. concernant le contingent tarifaire partiel n<sup>o</sup> 14.2 (pommes de terre destinées à la transformation): la quantité de pommes de terre prises en charge auprès des producteurs suisses[^58] par les entreprises de transformation durant la période de référence;
 - c. concernant le contingent tarifaire partiel n<sup>o</sup> 14.3 (pommes de terre de table): la quantité de pommes de terre de table qui sont prises en charge directement auprès des producteurs suisses et qui leur sont payées.
 
 <sup>2</sup> La période de référence va du 18<sup>e</sup> (juillet) au 7<sup>e</sup> mois (juin) précédant la période contingentaire concernée.
 
-###### Art. 42[^58] Demandes
+###### Art. 42[^59] Demandes
 
 Les demandes de parts des contingents tarifaires partiels n<sup>o</sup>14.1 (pommes de terre de semence), n<sup>o</sup> 14.2 (pommes de terre destinées à la transformation) et n<sup>o</sup> 14.3 (pommes de terre de table) doivent parvenir à l’OFAG au plus tard le dernier jour ouvrable du mois de septembre précédant le début de la période contingentaire.
 
@@ -458,13 +458,13 @@ Abrogé
 
 ## Section 1 Produits agricoles sans contingent tarifaire
 
-###### Art. 44[^59] Dérogations pour les échanges commerciaux
+###### Art. 44[^60] Dérogations pour les échanges commerciaux
 
 Les produits agricoles qui ne font pas l’objet d’un contingent tarifaire visé à l’annexe 3 peuvent être importés sans PGI à raison de 20 kg brut au plus.
 
-###### Art. 45[^60] Dérogations concernant le trafic touristique
+###### Art. 45[^61] Dérogations concernant le trafic touristique
 
-Les marchandises du trafic touristique au sens de l’art. 16, al. 2, de la loi du 18 mars 2005 sur les douanes[^61] peuvent être importées sans PGI.
+Les marchandises du trafic touristique au sens de l’art. 16, al. 2, de la loi du 18 mars 2005 sur les douanes[^62] peuvent être importées sans PGI.
 
 ## Section 2 Produits agricoles sous contingent tarifaire
 
@@ -483,13 +483,13 @@ Les produits agricoles importés une seule fois en faibles quantités et dans de
 
 <sup>4</sup> En accord avec l’OFDF, l’OFAG peut déléguer entièrement ou partiellement aux bureaux de douane la compétence de délivrer les autorisations visées à l’al. 2.
 
-###### Art. 47[^62] Dérogations concernant le trafic touristique
+###### Art. 47[^63] Dérogations concernant le trafic touristique
 
-<sup>1</sup> Les produits agricoles qui font l’objet d’un contingent tarifaire visé à l’annexe 3 peuvent être importés sans PGI s’ils répondent à la définition des marchandises du trafic touristique au sens de l’art. 16, al. 2, de la loi du 18 mars 2005 sur les douanes[^63].
+<sup>1</sup> Les produits agricoles qui font l’objet d’un contingent tarifaire visé à l’annexe 3 peuvent être importés sans PGI s’ils répondent à la définition des marchandises du trafic touristique au sens de l’art. 16, al. 2, de la loi du 18 mars 2005 sur les douanes[^64].
 
 <sup>2</sup> Les importations visées à l’al. 1 ne sont pas imputées au contingent tarifaire à attribuer.
 
-###### Art. 48[^64]
+###### Art. 48[^65]
 
 # Chapitre 6 Relevé des données, émoluments et mesures de sauvegarde
 
@@ -499,7 +499,7 @@ Les produits agricoles importés une seule fois en faibles quantités et dans de
 
 <sup>2</sup> Les données doivent correspondre à la situation au moment où elles ont été relevées et être vérifiables par les services chargés de l’exécution des mesures.
 
-###### Art. 50[^65]
+###### Art. 50[^66]
 
 ###### Art. 51 Mesures de sauvegarde
 
@@ -521,23 +521,23 @@ Les produits agricoles importés une seule fois en faibles quantités et dans de
 
 ###### Art. 53 Abrogation et modification du droit en vigueur
 
-<sup>1</sup> L’ordonnance du 7 décembre 1998 sur les importations agricoles[^66] est abrogée.
+<sup>1</sup> L’ordonnance du 7 décembre 1998 sur les importations agricoles[^67] est abrogée.
 
 <sup>2</sup> La modification du droit en vigueur est réglée dans l’annexe 7.
 
-###### Art. 54[^67]
+###### Art. 54[^68]
 
-###### Art. 54a[^68]
+###### Art. 54a[^69]
 
-###### Art. 54b[^69]
+###### Art. 54b[^70]
 
-###### Art. 54c[^70]
+###### Art. 54c[^71]
 
 ###### Art. 55 Entrée en vigueur et durée de validité
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2012.
 
-<sup>2</sup> L’art. 36[^71] a effet jusqu’au 31 décembre 2018.[^72]
+<sup>2</sup> L’art. 36[^72] a effet jusqu’au 31 décembre 2018.[^73]
 
 Annexe 1
 
@@ -2167,9 +2167,9 @@ Dispositions spécifiques: la répartition des contingents tarifaires est régl�
 |---|---|---|---|---|---|
 | 1001.1921 | **1.00** |  | [15-2] | 26 |  |
 | 1001.1929 | **30.00** |  | non soumis au régime du PGI |  |  |
-| 1001.9921 | **19.00** |  | [15-2] | 27 | [15-1] |
+| 1001.9921 | **15.00** |  | [15-2] | 27 | [15-1] |
 | 1001.9929 | **40.00** |  | non soumis au régime du PGI |  |  |
-| 1002.9021 | **19.00** |  | [15-2] | 27 | [15-1] |
+| 1002.9021 | **15.00** |  | [15-2] | 27 | [15-1] |
 | 1002.9029 | **40.00** |  | non soumis au régime du PGI |  |  |
 | 1003.9041 | *Annexe 2* |  | non soumis au régime du PGI | 28 | [15-1] |
 | 1003.9049 | **20.00** |  | non soumis au régime du PGI |  |  |
@@ -2177,14 +2177,14 @@ Dispositions spécifiques: la répartition des contingents tarifaires est régl�
 | 1004.9029 | **20.00** |  | non soumis au régime du PGI |  |  |
 | 1005.9021 | *Annexe 2* |  | non soumis au régime du PGI | 28 | [15-1] |
 | 1005.9029 | **20.00** |  | non soumis au régime du PGI |  |  |
-| 1007.9021 | **19.00** |  | [15-2] | 27 | [15-1] |
-| 1008.1021 | **19.00** |  | [15-2] | 27 | [15-1] |
-| 1008.2921 | **19.00** |  | [15-2] | 27 | [15-1] |
-| 1008.4021 | **19.00** |  | [15-2] | 27 | [15-1] |
-| 1008.5021 | **19.00** |  | [15-2] | 27 | [15-1] |
-| 1008.6031 | **19.00** |  | [15-2] | 27 | [15-1] |
+| 1007.9021 | **15.00** |  | [15-2] | 27 | [15-1] |
+| 1008.1021 | **15.00** |  | [15-2] | 27 | [15-1] |
+| 1008.2921 | **15.00** |  | [15-2] | 27 | [15-1] |
+| 1008.4021 | **15.00** |  | [15-2] | 27 | [15-1] |
+| 1008.5021 | **15.00** |  | [15-2] | 27 | [15-1] |
+| 1008.6031 | **15.00** |  | [15-2] | 27 | [15-1] |
 | 1008.6039 | **40.00** |  | non soumis au régime du PGI |  |  |
-| 1008.9023 | **19.00** |  | [15-2] | 27 | [15-1] |
+| 1008.9023 | **15.00** |  | [15-2] | 27 | [15-1] |
 | 1101.0043 | **63.80** |  | non soumis au régime du PGI |  | [15-1] |
 | 1101.0048 | **50.70** |  | non soumis au régime du PGI |  | [15-1] |
 | 1102.2010 | *Annexe 2* |  | non soumis au régime du PGI |  | [tab][15-1] |
@@ -2514,70 +2514,70 @@ Annexe 2
 
 # Droits de douane applicables aux marchés des semences des céréales, des aliments pour animaux, des oléagineux, des marchandises dont les sous-produits de transformation servent à l’alimentation des animaux et des céréales secondaires pour l’alimentation humaine
 
-| Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>(CHF) |  | Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>(CHF) |  | Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>(CHF) |  | Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>(CHF) |  |
+| Numéro <br>tarifaire | Droit de douane <br>par 100 kg brut<br>**(**CHF) |  | Numéro <br>tarifaire | Droit de douane <br>par 100 kg brut<br>**(**CHF) |  | Numéro <br>tarifaire | Droit de douane <br>par 100 kg brut<br>**(**CHF) |  | Numéro <br>tarifaire | Droit de douane <br>par 100 kg brut<br>**(**CHF) |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |  | **[1]** |  |  | **[1]** |  |  | **[1]** |  |  | **[1]** |  |
-| 0505.9011 | 5.70 |  | 0508.0091 | 5.70 |  | 0511.9110 | 0.00 |  | 0511.9911 | 4.70 |  |
-| 0511.9919 | 4.70 |  | 0708.9010 | 8.00 |  | 0709.9991 | 13.00 |  | 0712.9070 | 13.00 |  |
-| 0713.1011 | 7.00 |  | 0713.1012 | 0.70 |  | 0713.1091 | 7.00 |  | 0713.2011 | 7.00 |  |
-| 0713.2012 | 0.70 |  | 0713.2091 | 7.00 |  | 0713.3111 | 8.00 |  | 0713.3112 | 0.80 |  |
-| 0713.3191 | 8.00 |  | 0713.3211 | 8.00 |  | 0713.3212 | 0.80 |  | 0713.3291 | 8.00 |  |
-| 0713.3311 | 8.00 |  | 0713.3312 | 0.80 |  | 0713.3391 | 8.00 |  | 0713.3411 | 7.00 |  |
-| 0713.3412 | 0.70 |  | 0713.3491 | 7.00 |  | 0713.3511 | 8.00 |  | 0713.3512 | 0.80 |  |
-| 0713.3591 | 8.00 |  | 0713.3911 | 8.00 |  | 0713.3912 | 0.80 |  | 0713.3991 | 8.00 |  |
-| 0713.4011 | 8.00 |  | 0713.4012 | 0.80 |  | 0713.4091 | 8.00 |  | 0713.5012 | 7.00 |  |
-| 0713.5013 | 0.70 |  | 0713.5091 | 8.00 |  | 0713.6011 | 7.00 |  | 0713.6012 | 0.70 |  |
-| 0713.6091 | 7.00 |  | 0713.9021 | 8.00 |  | 0713.9022 | 0.80 |  | 0713.9081 | 8.00 |  |
+| 0505.9011 | 1.70 | * | 0508.0091 | 1.70 | * | 0511.9110 | 0.00 |  | 0511.9911 | 0.70 | * |
+| 0511.9919 | 0.70 | * | 0708.9010 | 4.00 | * | 0709.9991 | 9.00 | * | 0712.9070 | 9.00 | * |
+| 0713.1011 | 3.00 | * | 0713.1012 | 0.30 | * | 0713.1091 | 3.00 | * | 0713.2011 | 3.00 | * |
+| 0713.2012 | 0.30 | * | 0713.2091 | 3.00 | * | 0713.3111 | 4.00 | * | 0713.3112 | 0.40 | * |
+| 0713.3191 | 4.00 | * | 0713.3211 | 4.00 | * | 0713.3212 | 0.40 | * | 0713.3291 | 4.00 | * |
+| 0713.3311 | 4.00 | * | 0713.3312 | 0.40 | * | 0713.3391 | 4.00 | * | 0713.3411 | 3.00 | * |
+| 0713.3412 | 0.30 | * | 0713.3491 | 3.00 | * | 0713.3511 | 4.00 | * | 0713.3512 | 0.40 | * |
+| 0713.3591 | 4.00 | * | 0713.3911 | 4.00 | * | 0713.3912 | 0.40 | * | 0713.3991 | 4.00 | * |
+| 0713.4011 | 4.00 | * | 0713.4012 | 0.40 | * | 0713.4091 | 4.00 | * | 0713.5012 | 3.00 | * |
+| 0713.5013 | 0.30 | * | 0713.5091 | 4.00 | * | 0713.6011 | 3.00 | * | 0713.6012 | 0.30 | * |
+| 0713.6091 | 3.00 | * | 0713.9021 | 4.00 | * | 0713.9022 | 0.40 | * | 0713.9081 | 4.00 | * |
 | 0714.1010 | 0.00 |  | 0714.2010 | 0.00 |  | 0714.3010 | 0.00 |  | 0714.4010 | 0.00 |  |
 | 0714.5010 | 0.00 |  | 0714.9020 | 0.00 |  | 0802.2110 | 0.00 |  | 0802.2120 | 0.00 |  |
 | 0802.2210 | 0.00 |  | 0802.2220 | 0.00 |  | 0802.3110 | 0.00 |  | 0802.3120 | 0.00 |  |
 | 0802.3210 | 0.00 |  | 0802.3220 | 0.00 |  | 0813.4081 | 0.00 |  | 0813.4092 | 0.00 |  |
 | 0813.5012 | 0.00 |  | 0813.5021 | 0.00 |  | 0813.5081 | 0.00 |  | 0813.5092 | 0.00 |  |
-| 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 15.00 |  | 1001.1939 | 15.00 |  |
-| 1001.1940 | 1.50 |  | 1001.9100 | 40.00 |  | 1001.9931 | 15.00 |  | 1001.9939 | 15.00 |  |
-| 1001.9940 | 1.50 |  | 1002.1000 | 55.00 |  | 1002.9031 | 15.00 |  | 1002.9039 | 15.00 |  |
-| 1002.9040 | 1.50 |  | 1003.1000 | 51.50 |  | 1003.9020 | 7.00 |  | 1003.9030 | 0.40 |  |
-| 1003.9041 | 3.20 |  | 1003.9051 | 15.00 |  | 1003.9059 | 14.00 |  | 1003.9060 | 2.10 |  |
-| 1004.1000 | 42.00 |  | 1004.9021 | 1.45 | * | 1004.9031 | 15.00 |  | 1004.9039 | 8.00 | * |
-| 1004.9040 | 2.00 | * | 1005.1000 | 43.00 |  | 1005.9021 | 3.25 |  | 1005.9031 | 15.00 |  |
-| 1005.9039 | 13.00 |  | 1005.9040 | 1.30 |  | 1006.1021 | 15.00 |  | 1006.1029 | 3.00 | * |
-| 1006.2021 | 15.00 |  | 1006.2029 | 3.00 | * | 1006.3021 | 15.00 |  | 1006.3029 | 3.00 | * |
-| 1006.4021 | 15.00 |  | 1006.4029 | 3.00 | * | 1007.9031 | 15.00 |  | 1007.9039 | 10.00 | * |
-| 1007.9040 | 0.30 | * | 1008.1031 | 15.00 |  | 1008.1039 | 0.00 |  | 1008.1040 | 0.00 |  |
-| 1008.2931 | 15.00 |  | 1008.2939 | 0.00 |  | 1008.2940 | 0.00 |  | 1008.3031 | 15.00 |  |
-| 1008.3039 | 0.00 |  | 1008.3040 | 0.00 |  | 1008.4031 | 15.00 |  | 1008.4039 | 15.00 |  |
-| 1008.4040 | 0.45 |  | 1008.5031 | 15.00 |  | 1008.5039 | 15.00 |  | 1008.5040 | 0.45 |  |
-| 1008.6010 | 57.00 |  | 1008.6041 | 15.00 |  | 1008.6049 | 15.00 |  | 1008.6050 | 1.50 |  |
-| 1008.9035 | 15.00 |  | 1008.9037 | 15.00 |  | 1008.9040 | 0.45 |  | 1101.0051 | 22.00 |  |
-| 1101.0059 | 26.00 |  | 1102.2010 | 24.65 |  | 1102.2020 | 15.00 |  | 1102.9013 | 26.00 |  |
-| 1102.9045 | 21.00 |  | 1102.9046 | 19.00 |  | 1102.9052 | 6.00 | * | 1102.9062 | 26.00 |  |
-| 1103.1112 | 25.00 |  | 1103.1192 | 23.00 |  | 1103.1320 | 20.00 |  | 1103.1390 | 26.50 |  |
-| 1103.1912 | 24.00 |  | 1103.1922 | 26.00 | * | 1103.1929 | 22.35 | * | 1103.1932 | 7.00 | * |
-| 1103.1993 | 23.00 |  | 1103.2012 | 22.00 |  | 1103.2022 | 21.00 |  | 1103.2092 | 22.00 |  |
-| 1104.1220 | 27.00 | * | 1104.1290 | 22.40 | * | 1104.1912 | 23.00 |  | 1104.1922 | 23.00 |  |
-| 1104.1929 | 24.55 |  | 1104.1993 | 23.00 |  | 1104.2220 | 22.25 | * | 1104.2230 | 26.00 | * |
-| 1104.2320 | 10.00 |  | 1104.2390 | 29.05 |  | 1104.2912 | 23.00 |  | 1104.2923 | 1.00 |  |
-| 1104.2932 | 24.55 |  | 1104.2933 | 22.00 |  | 1104.2993 | 21.00 |  | 1104.3070 | 0.00 |  |
-| 1104.3081 | 0.00 |  | 1104.3093 | 4.00 |  | 1105.1021 | 0.00 |  | 1105.2021 | 0.00 |  |
-| 1106.1010 | 10.00 |  | 1106.2010 | 0.00 |  | 1106.3010 | 12.00 |  | 1107.1013 | 0.00 |  |
+| 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 10.00 | * | 1001.1939 | 10.00 | * |
+| 1001.1940 | 1.00 | * | 1001.9100 | 40.00 |  | 1001.9931 | 10.00 | * | 1001.9939 | 10.00 | * |
+| 1001.9940 | 1.00 | * | 1002.1000 | 55.00 |  | 1002.9031 | 10.00 | * | 1002.9039 | 10.00 | * |
+| 1002.9040 | 1.00 | * | 1003.1000 | 51.50 |  | 1003.9020 | 4.50 | * | 1003.9030 | 0.25 | * |
+| 1003.9041 | 2.05 | * | 1003.9051 | 10.00 | * | 1003.9059 | 9.00 | * | 1003.9060 | 1.35 | * |
+| 1004.1000 | 42.00 |  | 1004.9021 | 0.70 | * | 1004.9031 | 10.00 | * | 1004.9039 | 4.00 | * |
+| 1004.9040 | 1.00 | * | 1005.1000 | 43.00 |  | 1005.9021 | 2.25 | * | 1005.9031 | 10.00 | * |
+| 1005.9039 | 9.00 | * | 1005.9040 | 0.90 | * | 1006.1021 | 10.00 | * | 1006.1029 | 0.00 | * |
+| 1006.2021 | 10.00 | * | 1006.2029 | 0.00 | * | 1006.3021 | 10.00 | * | 1006.3029 | 0.00 | * |
+| 1006.4021 | 10.00 | * | 1006.4029 | 0.00 | * | 1007.9031 | 10.00 | * | 1007.9039 | 6.00 | * |
+| 1007.9040 | 0.20 | * | 1008.1031 | 10.00 | * | 1008.1039 | 0.00 |  | 1008.1040 | 0.00 |  |
+| 1008.2931 | 10.00 | * | 1008.2939 | 0.00 |  | 1008.2940 | 0.00 |  | 1008.3031 | 10.00 | * |
+| 1008.3039 | 0.00 |  | 1008.3040 | 0.00 |  | 1008.4031 | 10.00 | * | 1008.4039 | 10.00 | * |
+| 1008.4040 | 0.30 | * | 1008.5031 | 10.00 | * | 1008.5039 | 10.00 | * | 1008.5040 | 0.30 | * |
+| 1008.6010 | 57.00 |  | 1008.6041 | 10.00 | * | 1008.6049 | 10.00 | * | 1008.6050 | 1.00 | * |
+| 1008.9035 | 10.00 | * | 1008.9037 | 10.00 | * | 1008.9040 | 0.30 | * | 1101.0051 | 17.00 | * |
+| 1101.0059 | 21.00 | * | 1102.2010 | 23.20 | * | 1102.2020 | 11.00 | * | 1102.9013 | 21.00 | * |
+| 1102.9045 | 16.00 | * | 1102.9046 | 14.00 | * | 1102.9052 | 2.00 | * | 1102.9062 | 21.00 | * |
+| 1103.1112 | 20.00 | * | 1103.1192 | 18.00 | * | 1103.1320 | 16.00 | * | 1103.1390 | 24.50 | * |
+| 1103.1912 | 19.00 | * | 1103.1922 | 22.00 | * | 1103.1929 | 21.15 | * | 1103.1932 | 3.00 | * |
+| 1103.1993 | 18.00 | * | 1103.2012 | 17.00 | * | 1103.2022 | 16.00 | * | 1103.2092 | 17.00 | * |
+| 1104.1220 | 23.00 | * | 1104.1290 | 21.15 | * | 1104.1912 | 18.00 | * | 1104.1922 | 18.00 | * |
+| 1104.1929 | 22.95 | * | 1104.1993 | 18.00 | * | 1104.2220 | 21.10 | * | 1104.2230 | 22.00 | * |
+| 1104.2320 | 6.00 | * | 1104.2390 | 26.25 | * | 1104.2912 | 18.00 | * | 1104.2923 | 0.00 | * |
+| 1104.2932 | 22.95 | * | 1104.2933 | 17.00 | * | 1104.2993 | 16.00 | * | 1104.3070 | 0.00 |  |
+| 1104.3081 | 0.00 |  | 1104.3093 | 0.00 | * | 1105.1021 | 0.00 |  | 1105.2021 | 0.00 |  |
+| 1106.1010 | 6.00 | * | 1106.2010 | 0.00 |  | 1106.3010 | 8.00 | * | 1107.1013 | 0.00 |  |
 | 1107.1094 | 0.00 |  | 1107.2013 | 0.00 |  | 1107.2094 | 0.00 |  | 1108.1120 | 0.00 |  |
 | 1108.1220 | 0.00 |  | 1108.1320 | 0.00 |  | 1108.1420 | 0.00 |  | 1108.1912 | 0.00 |  |
-| 1108.1992 | 0.00 |  | 1108.2020 | 0.00 |  | 1201.9010 | 3.00 |  | 1201.9021 | 0.10 |  |
+| 1108.1992 | 0.00 |  | 1108.2020 | 0.00 |  | 1201.9010 | 0.00 | * | 1201.9021 | 0.10 |  |
 | 1201.9023 | 23.15 |  | 1201.9024 | 17.70 |  | 1201.9026 | 0.10 |  | 1201.9027 | 0.10 |  |
-| 1201.9091 | 0.30 |  | 1202.4110 | 0.00 |  | 1202.4121 | 0.10 |  | 1202.4123 | 48.50 |  |
+| 1201.9091 | 0.00 | * | 1202.4110 | 0.00 |  | 1202.4121 | 0.10 |  | 1202.4123 | 48.50 |  |
 | 1202.4124 | 41.60 |  | 1202.4126 | 0.10 |  | 1202.4127 | 0.10 |  | 1202.4210 | 0.00 |  |
 | 1202.4221 | 0.10 |  | 1202.4223 | 58.75 |  | 1202.4224 | 53.95 |  | 1202.4226 | 0.10 |  |
 | 1202.4227 | 0.10 |  | 1203.0010 | 0.00 |  | 1203.0021 | 0.10 |  | 1203.0023 | 78.70 |  |
 | 1203.0024 | 73.30 |  | 1203.0026 | 0.10 |  | 1203.0027 | 0.10 |  | 1204.0010 | 0.00 |  |
 | 1204.0021 | 0.10 |  | 1204.0023 | 47.55 |  | 1204.0024 | 40.75 |  | 1204.0026 | 0.10 |  |
-| 1204.0027 | 0.10 |  | 1205.1010 | 3.00 |  | 1205.1021 | 0.10 |  | 1205.1023 | 50.25 |  |
-| 1205.1024 | 43.45 |  | 1205.1026 | 0.10 |  | 1205.1027 | 0.10 |  | 1205.1040 | 3.00 |  |
+| 1204.0027 | 0.10 |  | 1205.1010 | 0.00 | * | 1205.1021 | 0.10 |  | 1205.1023 | 50.25 |  |
+| 1205.1024 | 43.45 |  | 1205.1026 | 0.10 |  | 1205.1027 | 0.10 |  | 1205.1040 | 0.00 | * |
 | 1205.1051 | 0.10 |  | 1205.1053 | 57.05 |  | 1205.1054 | 50.25 |  | 1205.1056 | 0.10 |  |
-| 1205.1057 | 0.10 |  | 1205.9010 | 3.00 |  | 1205.9021 | 0.10 |  | 1205.9023 | 50.25 |  |
-| 1205.9024 | 43.45 |  | 1205.9026 | 0.10 |  | 1205.9027 | 0.10 |  | 1205.9040 | 3.00 |  |
+| 1205.1057 | 0.10 |  | 1205.9010 | 0.00 | * | 1205.9021 | 0.10 |  | 1205.9023 | 50.25 |  |
+| 1205.9024 | 43.45 |  | 1205.9026 | 0.10 |  | 1205.9027 | 0.10 |  | 1205.9040 | 0.00 | * |
 | 1205.9051 | 0.10 |  | 1205.9053 | 57.05 |  | 1205.9054 | 50.25 |  | 1205.9056 | 0.10 |  |
 | 1205.9057 | 0.10 |  | 1206.0010 | 0.00 |  | 1206.0021 | 0.10 |  | 1206.0023 | 55.40 |  |
-| 1206.0024 | 47.10 |  | 1206.0026 | 0.10 |  | 1206.0027 | 0.10 |  | 1206.0040 | 2.00 |  |
+| 1206.0024 | 47.10 |  | 1206.0026 | 0.10 |  | 1206.0027 | 0.10 |  | 1206.0040 | 0.00 | * |
 | 1206.0041 | 0.10 |  | 1206.0053 | 62.30 |  | 1206.0054 | 55.40 |  | 1206.0056 | 0.10 |  |
 | 1206.0057 | 0.10 |  | 1207.1010 | 0.00 |  | 1207.1021 | 0.10 |  | 1207.1023 | 57.35 |  |
 | 1207.1024 | 50.55 |  | 1207.1026 | 0.10 |  | 1207.1027 | 0.10 |  | 1207.2910 | 0.00 |  |
@@ -2594,11 +2594,11 @@ Annexe 2
 | 1207.9117 | 0.10 |  | 1207.9921 | 0.00 |  | 1207.9922 | 0.10 |  | 1207.9923 | 47.55 |  |
 | 1207.9924 | 40.75 |  | 1207.9925 | 0.10 |  | 1207.9926 | 0.10 |  | 1207.9981 | 0.00 |  |
 | 1207.9983 | 0.10 |  | 1207.9984 | 68.25 |  | 1207.9985 | 61.45 |  | 1207.9986 | 0.10 |  |
-| 1207.9987 | 0.10 |  | 1208.1010 | 4.00 |  | 1208.9010 | 4.00 |  | 1209.1010 | 0.00 |  |
+| 1207.9987 | 0.10 |  | 1208.1010 | 0.00 | * | 1208.9010 | 0.00 | * | 1209.1010 | 0.00 |  |
 | 1209.2911 | 0.00 |  | 1209.2912 | 0.00 |  | 1209.9911 | 0.00 |  | 1209.9912 | 0.00 |  |
 | 1209.9991 | 0.00 |  | 1212.2910 | 0.00 |  | 1212.9110 | 0.00 |  | 1212.9291 | 0.00 |  |
 | 1212.9310 | 0.00 |  | 1212.9410 | 0.00 |  | 1212.9920 | 0.00 |  | 1213.0091 | 0.00 |  |
-| 1213.0099 | 0.00 |  | 1214.1010 | 4.00 |  | 1214.9011 | 4.00 |  | 1214.9019 | 3.00 |  |
+| 1213.0099 | 0.00 |  | 1214.1010 | 0.00 | * | 1214.9011 | 4.00 |  | 1214.9019 | 0.00 | * |
 | 1404.9010 | 0.00 |  | 1501.1011 | 0.00 |  | 1501.1019 | 0.00 |  | 1501.2011 | 0.00 |  |
 | 1501.2019 | 0.00 |  | 1501.9011 | 0.00 |  | 1501.9019 | 0.00 |  | 1502.1011 | 0.00 |  |
 | 1502.1019 | 0.00 |  | 1502.9011 | 0.00 |  | 1502.9012 | 0.00 |  | 1502.9019 | 0.00 |  |
@@ -2618,19 +2618,19 @@ Annexe 2
 | 1516.2010 | 0.00 |  | 1516.3010 | 0.00 |  | 1517.1010 | 0.00 |  | 1517.9010 | 0.00 |  |
 | 1518.0011 | 0.00 |  | 1518.0081 | 0.00 |  | 1518.0093 | 0.00 |  | 1702.3021 | 0.00 |  |
 | 1702.3033 | 0.00 |  | 1702.4011 | 0.00 |  | 1702.6022 | 0.00 |  | 1702.9011 | 0.00 |  |
-| 1703.9091 | 6.00 |  | 1802.0010 | 0.00 |  | 1905.9021 | 19.00 | * | 2102.1091 | 0.00 |  |
+| 1703.9091 | 2.00 | * | 1802.0010 | 0.00 |  | 1905.9021 | 15.00 | * | 2102.1091 | 0.00 |  |
 | 2102.2011 | 0.00 |  | 2102.2021 | 0.00 |  | 2103.3011 | 0.00 |  | 2301.1011 | 0.00 |  |
-| 2301.1019 | 0.00 |  | 2301.2010 | 0.00 |  | 2302.1010 | 24.00 |  | 2302.3020 | 13.00 |  |
-| 2302.4030 | 14.00 |  | 2302.4091 | 14.00 |  | 2302.5010 | 0.00 |  | 2303.1011 | 0.00 |  |
-| 2303.1012 | 3.00 |  | 2303.1018 | 0.00 |  | 2303.2010 | 7.00 |  | 2303.3010 | 4.00 |  |
+| 2301.1019 | 0.00 |  | 2301.2010 | 0.00 |  | 2302.1010 | 20.00 | * | 2302.3020 | 9.00 | * |
+| 2302.4030 | 10.00 | * | 2302.4091 | 10.00 | * | 2302.5010 | 0.00 |  | 2303.1011 | 0.00 |  |
+| 2303.1012 | 0.00 | * | 2303.1018 | 0.00 |  | 2303.2010 | 3.00 | * | 2303.3010 | 0.00 | * |
 | 2304.0010 | 0.00 |  | 2305.0010 | 0.00 |  | 2306.1010 | 0.00 |  | 2306.2010 | 0.00 |  |
-| 2306.3010 | 0.00 |  | 2306.4110 | 8.00 | * | 2306.4910 | 8.00 | * | 2306.5010 | 0.00 |  |
+| 2306.3010 | 0.00 |  | 2306.4110 | 4.00 | * | 2306.4910 | 4.00 | * | 2306.5010 | 0.00 |  |
 | 2306.6010 | 0.00 |  | 2306.9011 | 0.00 |  | 2306.9021 | 0.00 |  | 2308.0020 | 0.00 |  |
-| 2308.0030 | 0.00 |  | 2308.0040 | 0.00 |  | 2308.0050 | 5.00 |  | 2308.0060 | 0.00 |  |
-| 2309.9011 | 9.80 | * | 2309.9041 | 0.00 |  | 2309.9081 | 162.50 |  | 2309.9082 | 9.80 | * |
-| 2309.9089 | 9.80 | * | 3505.1010 | 0.00 |  | 3505.2010 | 0.00 |  | 3809.1010 | 0.00 |  |
+| 2308.0030 | 0.00 |  | 2308.0040 | 0.00 |  | 2308.0050 | 1.00 | * | 2308.0060 | 0.00 |  |
+| 2309.9011 | 5.35 | * | 2309.9041 | 0.00 |  | 2309.9081 | 158.45 | * | 2309.9082 | 5.35 | * |
+| 2309.9089 | 5.35 | * | 3505.1010 | 0.00 |  | 3505.2010 | 0.00 |  | 3809.1010 | 0.00 |  |
 | 3823.1110 | 0.00 |  | 3823.1210 | 0.00 |  | 3823.1910 | 0.00 |  |  |  |  |
-| **[1]**Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés sont signalés par un astérisque («*»). |  |  |  |  |  |  |  |  |  |  |  |
+| **[1]** Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés sont signalés par un astérisque («*»). |  |  |  |  |  |  |  |  |  |  |  |
 
 Annexe 3
 
@@ -2829,12 +2829,11 @@ Annexe 4
 
 | Partie de contingent tarifaire | Périodes réservées à l’importation au TC |
 |---|---|
-| 40 000 t brut | 8 janvier – 31 décembre |
-| 30 000 t brut | 4 février – 31 décembre |
-| 25 000 t brut | 4 mars – 31 décembre |
-| 15 000 t brut | 6 mai – 31 décembre |
-| 10 000 t brut | 2 septembre – 31 décembre |
-| 10 000 t brut | 4 novembre – 31 décembre |
+| 20 000 t brut | 7 janvier – 31 décembre |
+| 20 000 t brut | 3 mars – 31 décembre |
+| 10 000 t brut | 5 mai – 31 décembre |
+| 10 000 t brut | 1<sup>er</sup> septembre – 31 décembre |
+| 10 000 t brut | 3 novembre – 31 décembre |
 
 Annexe 5
 
@@ -2848,7 +2847,7 @@ Annexe 7
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^73]
+…[^74]
 
 [^1]: RS 910.1
 [^2]: RS 631.0
@@ -2868,58 +2867,59 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^16]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3931).
 [^17]: Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3931).
 [^18]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3931).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3931).
-[^20]: RS 916.341
-[^21]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3617).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 718).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3931).
+[^21]: RS 916.341
 [^22]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3617).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3617).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 661).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3617).
-[^26]: Abrogés par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4545).
-[^27]: Nouvelle expression selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5521). Il a été tenu compte de cette mod. dans tout le texte.
-[^28]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5521).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6107).
-[^30]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6107).
-[^31]: Abrogé par le ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6107).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4083).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4191).
-[^34]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4545).
-[^35]: RS 916.401
-[^36]: Le renvoi a été adapté au 1er juin 2017 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^37]: RS 531
-[^38]: RS 631.0
-[^39]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^40]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4545).
-[^41]: RS 631.01
-[^42]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4545).
-[^43]: RS 631.01
-[^44]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4545).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3617).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 661).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3617).
+[^27]: Abrogés par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4545).
+[^28]: Nouvelle expression selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5521). Il a été tenu compte de cette mod. dans tout le texte.
+[^29]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5521).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6107).
+[^31]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6107).
+[^32]: Abrogé par le ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6107).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4083).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4191).
+[^35]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4545).
+[^36]: RS 916.401
+[^37]: Le renvoi a été adapté au 1er juin 2017 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^38]: RS 531
+[^39]: RS 631.0
+[^40]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^41]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4545).
+[^42]: RS 631.01
+[^43]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4545).
+[^44]: RS 631.01
 [^45]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4545).
-[^46]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^47]: RS 0.631.256.934.953
-[^48]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 5521).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6107).
-[^50]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6107).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5521).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017, sauf les art. 40, al. 3 à 5, et 41, al. 1, let. c, en vigueur depuis le 1er janv. 2018 (RO 2016 4083).
-[^53]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5521).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 5521).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5521).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 5521).
-[^57]: Nouvelle expression selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5521). Il a été tenu compte de cette mod. dans tout le texte.
-[^58]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3617).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6107).
-[^60]: Nouvelle teneur selon l’annexe de l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 979).
-[^61]: RS 631.0
-[^62]: Nouvelle teneur selon l’annexe de l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 979).
-[^63]: RS 631.0
-[^64]: Abrogé par l’annexe de l’O du 2 avr. 2014, avec effet au 1er juil. 2014 (RO 2014 979).
-[^65]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 696).
-[^66]: [RO 1998 3125, 1999 3628, 2000 384 2838, 2001 299 2091 annexe ch. 14 2583, 2002 1482 1789 2506 3486, 2003 529 annexe ch. 6 5397, 2004 3055, 2005 503 annexe ch. 5, 2006 867 annexe ch. 5 889 2507 2995 annexe 4 ch. II 11 4845, 2007 1469 annexe 4 ch. 49 2327 3417 ch. III 2 4477 ch. IV 62 4631 4971 6225, 2008 3559 3817, 2009 1265 2585 5871, 2010 727 2323 3565 5539, 2011 2395 4389 4463 4773 5313 5317].
-[^67]: Abrogé par le ch. I de l’O du 23 oct. 2019, avec effet au 1er janv. 2020 (RO 2019 3617).
-[^68]: Introduit par le ch. I de l’O du 26 oct. 2016 (RO 2016 4083). Abrogé par le ch. I de l’O du 23 oct. 2019, avec effet au 1er janv. 2020 (RO 2019 3617).
-[^69]: Introduit par le ch. I de l’O du 18 oct. 2017 (RO 2017 6107). Abrogé par le ch. I de l’O du 23 oct. 2019, avec effet au 1er janv. 2020 (RO 2019 3617).
-[^70]: Introduit par le ch. I 1 de l’O COVID-19 agriculture du 1er avr. 2020, en vigueur du 2 avr. au 1er oct. 2020 (RO 2020 1141).
-[^71]: Cet art. a une nouvelle teneur (RO 2020 5521).
-[^72]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4083).
-[^73]: Les mod. peuvent être consultées au RO 2011 5325.
+[^46]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4545).
+[^47]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^48]: RS 0.631.256.934.953
+[^49]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 5521).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6107).
+[^51]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6107).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5521).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017, sauf les art. 40, al. 3 à 5, et 41, al. 1, let. c, en vigueur depuis le 1er janv. 2018 (RO 2016 4083).
+[^54]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5521).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 5521).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5521).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 5521).
+[^58]: Nouvelle expression selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5521). Il a été tenu compte de cette mod. dans tout le texte.
+[^59]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3617).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6107).
+[^61]: Nouvelle teneur selon l’annexe de l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 979).
+[^62]: RS 631.0
+[^63]: Nouvelle teneur selon l’annexe de l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 979).
+[^64]: RS 631.0
+[^65]: Abrogé par l’annexe de l’O du 2 avr. 2014, avec effet au 1er juil. 2014 (RO 2014 979).
+[^66]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 696).
+[^67]: [RO 1998 3125, 1999 3628, 2000 384 2838, 2001 299 2091 annexe ch. 14 2583, 2002 1482 1789 2506 3486, 2003 529 annexe ch. 6 5397, 2004 3055, 2005 503 annexe ch. 5, 2006 867 annexe ch. 5 889 2507 2995 annexe 4 ch. II 11 4845, 2007 1469 annexe 4 ch. 49 2327 3417 ch. III 2 4477 ch. IV 62 4631 4971 6225, 2008 3559 3817, 2009 1265 2585 5871, 2010 727 2323 3565 5539, 2011 2395 4389 4463 4773 5313 5317].
+[^68]: Abrogé par le ch. I de l’O du 23 oct. 2019, avec effet au 1er janv. 2020 (RO 2019 3617).
+[^69]: Introduit par le ch. I de l’O du 26 oct. 2016 (RO 2016 4083). Abrogé par le ch. I de l’O du 23 oct. 2019, avec effet au 1er janv. 2020 (RO 2019 3617).
+[^70]: Introduit par le ch. I de l’O du 18 oct. 2017 (RO 2017 6107). Abrogé par le ch. I de l’O du 23 oct. 2019, avec effet au 1er janv. 2020 (RO 2019 3617).
+[^71]: Introduit par le ch. I 1 de l’O COVID-19 agriculture du 1er avr. 2020, en vigueur du 2 avr. au 1er oct. 2020 (RO 2020 1141).
+[^72]: Cet art. a une nouvelle teneur (RO 2020 5521).
+[^73]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4083).
+[^74]: Les mod. peuvent être consultées au RO 2011 5325.
