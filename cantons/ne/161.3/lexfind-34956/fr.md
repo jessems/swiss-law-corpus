@@ -3,524 +3,337 @@ jurisdiction: "NE"
 number: "161.3"
 title: "Loi sur la médiation civile et pénale"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250255/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/161.3.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34956"
-format: "pdf"
+format: "portal-html"
 ---
 
-161.3
-24
-mai
-2023
+24 mai 2023
 
-Loi
-sur la médiation civile et pénale (LMCP)
+Loi sur la médiation civile et pénale (LMCP)
 
-État au
-1er janvier 2025
+[^1]
+
+État au 1<sup>er</sup> janvier 2026
 
 Le Grand conseil de la République et Canton de Neuchâtel,
-vu le code civil suisse (CC), du 10 décembre 19071) ;
-vu le code de procédure civile (CPC), du 19 décembre 20082) ;
-vu le code de procédure pénale suisse (CPP), du 5 octobre 20073) ;
-vu la loi fédérale sur la procédure pénale applicable aux mineurs (PPMin), du
-20 mars 20094) ;
-vu la loi concernant l’introduction du code civil suisse (LI-CC), du 22 mars
-19105) ;
+
+vu le code civil suisse (CC), du 10 décembre 1907[^2] ;
+
+vu le code de procédure civile (CPC), du 19 décembre 2008[^3] ;
+
+vu le code de procédure pénale suisse (CPP), du 5 octobre 2007[^4] ;
+
+vu la loi fédérale sur la procédure pénale applicable aux mineurs (PPMin), du 20 mars 2009[^5] ;
+
+vu la loi concernant l’introduction du code civil suisse (LI-CC), du 22 mars 1910[^6] ;
+
 sur la proposition de la commission législative du 23 mars 2023,
+
 décrète :
 
-CHAPITRE PREMIER
-Dispositions générales
-Buts
+# CHAPITRE premier Dispositions générales
 
-Article premier La présente loi a pour buts de :
-a) donner un cadre à la mise en œuvre de la médiation dans les procédures
-judiciaires civiles et pénales ;
-b) promouvoir le recours à la médiation ;
-c) favoriser l’accès à la médiation.
-
-Champ
-d’application
-
-Art. 2 La présente loi s’applique aux médiations effectuées dans le cadre de
-procédures judiciaires dans les domaines civil et pénal, y compris les procédures
-pénales des mineurs.
-
-Définition
-
-Art. 3 La médiation est un processus formel de la gestion de la communication,
-en principe librement consenti par les parties, soutenu par une médiatrice ou un
-médiateur indépendant, neutre et impartial, au travers duquel les parties
-recherchent leur propre solution.
-
-CHAPITRE 2
-Devoirs des médiatrices et médiateurs
-Indépendance
+###### Article premier Buts
 
-FO 2023 No 23
-1) RS 210
-2) RS 272
-3) RS 312.0
-4) RS 312.1
-5) RSN 211.1
-
-1
-
-161.3
-Art. 4 1La médiatrice ou le médiateur exerce ses fonctions en toute
-indépendance, en particulier face à l’autorité saisie de la cause.
-L’activité de médiation est placée sous la responsabilité de la personne qui
-l’exerce.
-2
-
-3
-
-Les médiatrices et médiateurs sont soumis aux règles de récusation de la
-procédure applicable.
-Impartialité et
-neutralité
-
-Art. 5
+La présente loi a pour buts de :
 
-1
-
-La médiatrice ou le médiateur ne favorise aucune des parties au litige.
+- a) donner un cadre à la mise en œuvre de la médiation dans les procédures judiciaires civiles et pénales ;
+- b) promouvoir le recours à la médiation ;
+- c) favoriser l’accès à la médiation.
 
-2
-
-Aucune pression ne doit être exercée sur les parties, notamment pour obtenir
-l’adhésion à un accord.
-Confidentialité
-
-Art. 6 La médiatrice ou le médiateur est tenu de garder la confidentialité sur
-les faits dont elle ou il a eu connaissance dans l’exercice de ses fonctions, à
-moins que d’autres textes n’en disposent autrement ou que toutes les parties
-aient donné leur accord.
+###### Art. 2 Champ d’application
 
-CHAPITRE 3
-Médiatrices et médiateurs inscrits aux tableaux
-Tenue des
-tableaux
+La présente loi s’applique aux médiations effectuées dans le cadre de procédures judiciaires dans les domaines civil et pénal, y compris les procédures pénales des mineurs.
 
-Art. 7 1Le service désigné par le Conseil d’État tient à jour un tableau par
-domaine des personnes qui respectent les conditions d’inscription et qui ont
-demandé à y figurer.
-2
+###### Art. 3 Définition
 
-Ces tableaux peuvent mentionner notamment les qualifications particulières et
-les domaines de spécialité des médiatrices et médiateurs qui y figurent.
-La médiatrice ou le médiateur qui ne remplit plus les conditions d’inscription doit
-être radié du tableau concerné par le département désigné par le Conseil d’État
-(ci-après : le département). Il en va de même en cas de décès ou d’incapacité
-durable.
-3
-
-L’inscription aux tableaux est soumise à émolument.
-
-4
-
-En cas de refus d’inscription ou de radiation (à part en cas de décès, de départ
-ou de cessation d’activité), le département rend une décision.
-5
-
-6
+La médiation est un processus formel de la gestion de la communication, en principe librement consenti par les parties, soutenu par une médiatrice ou un médiateur indépendant, neutre et impartial, au travers duquel les parties recherchent leur propre solution.
 
-Seuls les honoraires des médiatrices et médiateurs inscrits au tableau peuvent
-être pris en charge par l’État.
-Conditions
-d’inscription
+# CHAPITRE 2 Devoirs des médiatrices et médiateurs
 
-Art. 8 1Les médiatrices et médiateurs doivent remplir les conditions suivantes
-pour être inscrits à un ou plusieurs tableaux :
-a) disposer d’une expérience d’au moins deux ans dans le domaine de la
-gestion des conflits ;
-b) disposer d’une formation suffisante en matière de médiation ;
-c) ne pas faire l’objet d’une inscription au casier judiciaire pour une infraction
-incompatible avec l’exercice de son activité.
-Le Conseil d’État complète et précise les conditions précitées. Il peut prévoir
-des conditions supplémentaires en fonction du domaine concerné.
-2
-
-Sanctions
-disciplinaires
-
-2
+###### Art. 4 Indépendance
 
-Art. 9 1En cas de manquement aux dispositions de la présente loi, la
-médiatrice ou le médiateur inscrit à un ou plusieurs tableaux peut faire l’objet
-
-161.3
-d’une sanction disciplinaire prononcée par le département, après avoir entendu
-la personne concernée.
-2
-
-Selon la gravité du manquement, la sanction peut consister en :
-
-a) un avertissement ;
-b) la radiation provisoire d’un ou des tableaux ;
-c) la radiation définitive d’un ou des tableaux.
-Prescription
-
-Art. 10 1La poursuite disciplinaire se prescrit par un an à compter du jour où le
-département a eu connaissance des faits incriminés, et dans tous les cas par
-cinq ans dès le jour où ils ont été commis.
-2
-
-Si les faits incriminés constituent un acte punissable pénalement, la prescription
-plus longue prévue par le droit pénal s’applique.
-Le délai de prescription est interrompu par tout acte d’instruction du
-département.
-3
-
-4
-
-Le délai est suspendu durant une procédure pénale.
-
-CHAPITRE 4
-Voies de droit
-Voies de droit
-
-Art. 11 Les décisions du département rendues sur la base des chapitres 2 et
-3 de la présente loi peuvent faire l’objet d’un recours au Tribunal cantonal dans
-les 30 jours, en application de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19796).
-
-CHAPITRE 5
-Médiation en procédure civile
-Principe
-
-Art. 12 La médiation en procédure civile est régie par le code de procédure
-civile (CPC), du 19 décembre 2008.
-
-Frais de la
-médiation
-
-Art. 13 1Les frais de la médiation sont fixés d’entente entre les parties et la
-médiatrice ou le médiateur.
-2
-
-Ils sont à la charge des parties, qui conviennent de leur répartition entre elles.
-
-Assistance
-judiciaire
+<sup>1</sup> La médiatrice ou le médiateur exerce ses fonctions en toute indépendance, en particulier face à l’autorité saisie de la cause.
 
-Art. 14 1Les frais de médiation de la partie qui a obtenu l’assistance judiciaire
-pour la procédure concernée sont avancés par l’État si le tribunal recommande
-la médiation ou donne son accord à une médiation demandée par les parties,
-dans les limites prévues par la loi sur l’assistance judiciaire (LAJ), du 28 mai
-20197).
-Le tarif horaire de médiation pris en charge par l’assistance judiciaire ainsi que
-la procédure en la matière sont fixés dans la LAJ.
-2
+<sup>2</sup> L’activité de médiation est placée sous la responsabilité de la personne qui l’exerce.
 
-Les frais de médiation pris en charge par l’assistance judiciaire sont
-remboursables, selon les modalités prévues par la LAJ.
-3
+<sup>3</sup> Les médiatrices et médiateurs sont soumis aux règles de récusation de la procédure applicable.
 
-6)
-7)
+###### Art. 5 Impartialité et neutralité
 
-RSN 152.130
-RSN 161.2
+<sup>1</sup> La médiatrice ou le médiateur ne favorise aucune des parties au litige.
 
-3
+<sup>2</sup> Aucune pression ne doit être exercée sur les parties, notamment pour obtenir l’adhésion à un accord.
 
-161.3
-Affaires
-concernant les
-enfants
+###### Art. 6 Confidentialité
 
-Art. 15 1Dans les affaires concernant le droit des enfants, les cinq premières
-heures de médiation sont prises en charge par l’État, si le tribunal la
-recommande ou donne son accord à une médiation demandée par les parties,
-et ne sont pas remboursables.
-Dès la sixième heure, les frais sont pris en charge par l’État uniquement si les
-conditions de la gratuité sont réunies conformément à l’article 218, alinéa 2,
-CPC. Ces frais sont remboursables.
-2
+La médiatrice ou le médiateur est tenu de garder la confidentialité sur les faits dont elle ou il a eu connaissance dans l’exercice de ses fonctions, à moins que d’autres textes n’en disposent autrement ou que toutes les parties aient donné leur accord.
 
-L’autorité compétente précise dans sa décision sur les frais de médiation, pour
-chaque partie, quelle somme prise en charge par l’État est remboursable.
-3
+# CHAPITRE 3 Médiatrices et médiateurs inscrits aux tableaux
 
-4
+###### Art. 7 Tenue des tableaux
 
-Les dispositions de la LAJ relatives à la désignation des médiatrices et
-médiateurs, à leur rémunération, au remboursement des prestations prises en
-charge par l’État et aux voies de droit contre les décisions de l’autorité
-compétente s’appliquent par analogie aux personnes ne bénéficiant pas de
-l’assistance judiciaire.
+<sup>1</sup> Le service désigné par le Conseil d’État tient à jour un tableau par domaine des personnes qui respectent les conditions d’inscription et qui ont demandé à y figurer.
 
-CHAPITRE 6
-Médiation en procédure pénale des mineurs
-Principe
+<sup>2</sup> Ces tableaux peuvent mentionner notamment les qualifications particulières et les domaines de spécialité des médiatrices et médiateurs qui y figurent.
 
-Art. 16 La médiation en procédure pénale des mineurs est réglée par la Loi
-fédérale sur la procédure pénale applicable aux mineurs (PPMin), du 20 mars
-2009.
+<sup>3</sup> La médiatrice ou le médiateur qui ne remplit plus les conditions d’inscription doit être radié du tableau concerné par le département désigné par le Conseil d’État (ci-après : le département). Il en va de même en cas de décès ou d’incapacité durable.
 
-Procédure et
-rémunération
+<sup>4</sup> L’inscription aux tableaux est soumise à émolument.
 
-Art. 17 1Les conditions de mise en œuvre de la médiation en droit pénal des
-mineurs, notamment la procédure ainsi que la rémunération des médiatrices et
-médiateurs, sont réglées par le Conseil d’État.
-L’autorité d’instruction et les tribunaux ne peuvent désigner que des médiatrices
-ou médiateurs inscrits au tableau.
-2
+<sup>5</sup> En cas de refus d’inscription ou de radiation (à part en cas de décès, de départ ou de cessation d’activité), le département rend une décision.
 
-Gratuité
+<sup>6</sup> Seuls les honoraires des médiatrices et médiateurs inscrits au tableau peuvent être pris en charge par l’État.
 
-Art. 18 Les frais de la médiation sont pris en charge par l’État et ne sont pas
-remboursables.
+###### Art. 8 Conditions d’inscription
 
-CHAPITRE 7
-Médiation en procédure pénale des adultes
-Principe
+<sup>1</sup> Les médiatrices et médiateurs doivent remplir les conditions suivantes pour être inscrits à un ou plusieurs tableaux :
 
-Art. 19 1La direction de la procédure peut proposer aux parties d’entrer dans
-un processus de médiation à n’importe quel stade de la procédure.
-Toute médiation pénale nécessite l’accord des parties et de la direction de la
-procédure, ainsi que du ministère public lorsque les infractions se poursuivent
-d’office.
-2
+- a) disposer d’une expérience d’au moins deux ans dans le domaine de la gestion des conflits ;
+- b) disposer d’une formation suffisante en matière de médiation ;
+- c) ne pas faire l’objet d’une inscription au casier judiciaire pour une infraction incompatible avec l’exercice de son activité.
 
-Le Conseil d’État précise, si besoin, les modalités de la mise en œuvre de la
-médiation.
-3
+<sup>2</sup> Le Conseil d’État complète et précise les conditions précitées. Il peut prévoir des conditions supplémentaires en fonction du domaine concerné.
 
-Frais
+###### Art. 9 Sanctions disciplinaires
 
-Art. 20 1Sauf disposition contraire du droit fédéral ou du droit cantonal, les frais
-de médiation sont à la charge des parties.
-Ils sont fixés d’entente entre les parties et la médiatrice ou le médiateur.
+<sup>1</sup> En cas de manquement aux dispositions de la présente loi, la médiatrice ou le médiateur inscrit à un ou plusieurs tableaux peut faire l’objet d’une sanction disciplinaire prononcée par le département, après avoir entendu la personne concernée.
 
-2
+<sup>2</sup> Selon la gravité du manquement, la sanction peut consister en :
 
-Le Conseil d’État peut prévoir dans quels cas et à quelles conditions les frais
-de médiation peuvent être mis à la charge de l’État.
-3
+- a) un avertissement ;
+- b) la radiation provisoire d’un ou des tableaux ;
+- c) la radiation définitive d’un ou des tableaux.
 
-4
+###### Art. 10 Prescription
 
-161.3
-CHAPITRE 8
-Promotion de la médiation
-Promotion de la
-médiation
+<sup>1</sup> La poursuite disciplinaire se prescrit par un an à compter du jour où le département a eu connaissance des faits incriminés, et dans tous les cas par cinq ans dès le jour où ils ont été commis.
 
-Art. 21
+<sup>2</sup> Si les faits incriminés constituent un acte punissable pénalement, la prescription plus longue prévue par le droit pénal s’applique.
 
-L’État promeut la médiation comme mode de résolution des conflits.
+<sup>3</sup> Le délai de prescription est interrompu par tout acte d’instruction du département.
 
-1
+<sup>4</sup> Le délai est suspendu durant une procédure pénale.
 
-2
+# CHAPITRE 4 Voies de droit
 
-En particulier, il encourage les autorités judiciaires et les associations
-professionnelles des avocat-e-s à sensibiliser leurs membres à la médiation et
-à mettre à leur disposition les outils adéquats.
+###### Art. 11 Voies de droit
 
-CHAPITRE 9
-Disposition pénale
-Sanctions
+Les décisions du département rendues sur la base des chapitres 2 et 3 de la présente loi peuvent faire l’objet d’un recours au Tribunal cantonal dans les 30 jours, en application de la loi sur la procédure administrative (LPA), du 18 mars 2025[^7].
 
-Art. 22 1Toute personne qui, intentionnellement, aura fait, oralement ou par
-écrit, une déclaration inexacte ou incomplète en vue d’obtenir ou de maintenir
-une prestation basée sur la présente loi, ou de faire obtenir à une tierce
-personne une telle prestation, sera punie de l’amende.
-2
+# CHAPITRE 5 Médiation en procédure civile
 
-La personne bénéficiaire qui, intentionnellement, aura omis de communiquer
-une modification des faits sur lesquels repose la décision d’octroi de la prestation
-basée sur la présente loi, ou la survenance de tout autre fait relatif aux conditions
-d’octroi de cette prestation, sera punie de l’amende.
+###### Art. 12 Principe
 
-CHAPITRE 10
-Disposition transitoire et dispositions finales
-Dispositions
-d’exécution
+La médiation en procédure civile est régie par le code de procédure civile (CPC), du 19 décembre 2008.
 
-Art. 23 Le Conseil d’État arrête les dispositions d’exécution nécessaires.
+###### Art. 13 Frais de la médiation
 
-Modification du
-droit en vigueur
+<sup>1</sup> Les frais de la médiation sont fixés d’entente entre les parties et la médiatrice ou le médiateur.
 
-Art. 24 La modification du droit en vigueur est réglée dans l’annexe de la
-présente loi.
+<sup>2</sup> Ils sont à la charge des parties, qui conviennent de leur répartition entre elles.
 
-Disposition
-transitoire
+###### Art. 14 Assistance judiciaire
 
-Art. 25 La présente loi s’applique aux procédures judiciaires pendantes à son
-entrée en vigueur.
+<sup>1</sup> Les frais de médiation de la partie qui a obtenu l’assistance judiciaire pour la procédure concernée sont avancés par l’État si le tribunal recommande la médiation ou donne son accord à une médiation demandée par les parties, dans les limites prévues par la loi sur l’assistance judiciaire (LAJ), du 28 mai 2019[^8].
 
-Référendum
-facultatif
+<sup>2</sup> Le tarif horaire de médiation pris en charge par l’assistance judiciaire ainsi que la procédure en la matière sont fixés dans la LAJ.
 
-Art. 26 La présente loi est soumise au référendum facultatif.
+<sup>3</sup> Les frais de médiation pris en charge par l’assistance judiciaire sont remboursables, selon les modalités prévues par la LAJ.
 
-Promulgation et
-entrée en vigueur
+###### Art. 15 Affaires concernant les enfants
 
-Art. 27
+<sup>1</sup> Dans les affaires concernant le droit des enfants, les cinq premières heures de médiation sont prises en charge par l’État, si le tribunal la recommande ou donne son accord à une médiation demandée par les parties, et ne sont pas remboursables.
 
-Le Conseil d’État fixe la date d’entrée en vigueur de la présente loi.
+<sup>2</sup> Dès la sixième heure, les frais sont pris en charge par l’État uniquement si les conditions de la gratuité sont réunies conformément à l’article 218, alinéa 2, CPC. Ces frais sont remboursables.
 
-1
+<sup>3</sup> L’autorité compétente précise dans sa décision sur les frais de médiation, pour chaque partie, quelle somme prise en charge par l’État est remboursable.
 
-Il pourvoit, s’il y a lieu, à sa promulgation et à son exécution.
+<sup>4</sup> Les dispositions de la LAJ relatives à la désignation des médiatrices et médiateurs, à leur rémunération, au remboursement des prestations prises en charge par l’État et aux voies de droit contre les décisions de l’autorité compétente s’appliquent par analogie aux personnes ne bénéficiant pas de l’assistance judiciaire.
 
-2
+# CHAPITRE 6 Médiation en procédure pénale des mineurs
+
+###### Art. 16 Principe
+
+La médiation en procédure pénale des mineurs est réglée par la Loi fédérale sur la procédure pénale applicable aux mineurs (PPMin), du 20 mars 2009.
+
+###### Art. 17 Procédure et rémunération
+
+<sup>1</sup> Les conditions de mise en œuvre de la médiation en droit pénal des mineurs, notamment la procédure ainsi que la rémunération des médiatrices et médiateurs, sont réglées par le Conseil d’État.
+
+<sup>2</sup> L’autorité d’instruction et les tribunaux ne peuvent désigner que des médiatrices ou médiateurs inscrits au tableau.
+
+###### Art. 18 Gratuité
+
+Les frais de la médiation sont pris en charge par l’État et ne sont pas remboursables.
+
+# CHAPITRE 7 Médiation en procédure pénale des adultes
+
+###### Art. 19 Principe
+
+<sup>1</sup> La direction de la procédure peut proposer aux parties d’entrer dans un processus de médiation à n’importe quel stade de la procédure.
+
+<sup>2</sup> Toute médiation pénale nécessite l’accord des parties et de la direction de la procédure, ainsi que du ministère public lorsque les infractions se poursuivent d’office.
+
+<sup>3</sup> Le Conseil d’État précise, si besoin, les modalités de la mise en œuvre de la médiation.
+
+###### Art. 20 Frais
+
+<sup>1</sup> Sauf disposition contraire du droit fédéral ou du droit cantonal, les frais de médiation sont à la charge des parties.
+
+<sup>2</sup> Ils sont fixés d’entente entre les parties et la médiatrice ou le médiateur.
+
+<sup>3</sup> Le Conseil d’État peut prévoir dans quels cas et à quelles conditions les frais de médiation peuvent être mis à la charge de l’État.
+
+# CHAPITRE 8 Promotion de la médiation
+
+###### Art. 21 Promotion de la médiation
+
+<sup>1</sup> L’État promeut la médiation comme mode de résolution des conflits.
+
+<sup>2</sup> En particulier, il encourage les autorités judiciaires et les associations professionnelles des avocat-e-s à sensibiliser leurs membres à la médiation et à mettre à leur disposition les outils adéquats.
+
+# CHAPITRE 9 Disposition pénale
+
+###### Art. 22 Sanctions
+
+<sup>1</sup> Toute personne qui, intentionnellement, aura fait, oralement ou par écrit, une déclaration inexacte ou incomplète en vue d’obtenir ou de maintenir une prestation basée sur la présente loi, ou de faire obtenir à une tierce personne une telle prestation, sera punie de l’amende.
+
+<sup>2</sup> La personne bénéficiaire qui, intentionnellement, aura omis de communiquer une modification des faits sur lesquels repose la décision d’octroi de la prestation basée sur la présente loi, ou la survenance de tout autre fait relatif aux conditions d’octroi de cette prestation, sera punie de l’amende.
+
+# CHAPITRE 10 Disposition transitoire et dispositions finales
+
+###### Art. 23 Dispositions d’exécution
+
+Le Conseil d’État arrête les dispositions d’exécution nécessaires.
+
+###### Art. 24 Modification du droit en vigueur
+
+La modification du droit en vigueur est réglée dans l’annexe de la présente loi.
+
+###### Art. 25 Disposition transitoire
+
+La présente loi s’applique aux procédures judiciaires pendantes à son entrée en vigueur.
+
+###### Art. 26 Référendum facultatif
+
+La présente loi est soumise au référendum facultatif.
+
+###### Art. 27 Promulgation et entrée en vigueur
+
+<sup>1</sup> Le Conseil d’État fixe la date d’entrée en vigueur de la présente loi.
+
+<sup>2</sup> Il pourvoit, s’il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d’État le 25 septembre 2024.
-L’entrée en vigueur est fixée avec effet au 1er janvier 2025.
 
-5
+L’entrée en vigueur est fixée avec effet au 1<sup>er</sup> janvier 2025.
 
-161.3
-Annexe 1
-1. La loi d’introduction de la Loi fédérale sur la procédure pénale
-applicable aux mineurs (LI-PPMin), du 2 novembre 2010, est modifiée
-comme suit :
-Art. 12
-Abrogé
-2. La loi sur l’assistance judiciaire (LAJ), du 28 mai 2019, est modifiée
-comme suit :
-Article premier, al. 3 (nouvelle teneur)
-3
+**Annexe 1**
 
-Dans les cas visés par les articles 213 et 214 CPC, elle comprend aussi
-le recours à une médiatrice ou à un médiateur inscrit au tableau selon
-l’article 20a, si le tribunal recommande le recours à la médiation ou donne
-son accord à une médiation demandée par les parties.
-Art. 5, al. 1, let. d (nouvelle)
-d) le recours à une médiatrice ou à un médiateur, dans les cas énoncés à
-l’article premier, alinéa 3.
-Art. 6, al. 1 (nouvelle teneur)
-Les décisions concernant l’octroi, le refus ou le retrait de l’assistance
-judiciaire, de même que la désignation d’un-e avocat-e, d’une médiatrice
-ou d’un médiateur, sa révocation et son remplacement sont du ressort de
-l’autorité saisie de la cause, ou que la personne requérante se propose de
-saisir.
-1
+- 1. La loi d’introduction de la Loi fédérale sur la procédure pénale applicable aux mineurs (LI-PPMin), du 2 novembre 2010, est modifiée comme suit :
 
-Titre précédant l’article 16
+> Art. 12
 
-CHAPITRE 3 (NOUVELLE TENEUR)
-Avocat-e, médiatrice et médiateur
-Titre précédant l’article 16 (nouvelle teneur)
+> Abrogé
 
-Section 1 : Avocat-e
-Titre précédant l’article 19
-Abrogé
-Art. 19, note marginale (nouvelle teneur)
-Exécution du
-mandat
+- 2. La loi sur l’assistance judiciaire (LAJ), du 28 mai 2019, est modifiée comme suit :
 
-Titre précédant l’article 20a (nouveau)
+> Article premier, al. 3 (nouvelle teneur)
 
-Section 2 : Médiatrice et médiateur
+> <sup>3</sup> Dans les cas visés par les articles 213 et 214 CPC, elle comprend aussi le recours à une médiatrice ou à un médiateur inscrit au tableau selon l’article 20a, si le tribunal recommande le recours à la médiation ou donne son accord à une médiation demandée par les parties.
 
-6
+> Art. 5, al. 1, let. d (nouvelle)
 
-161.3
-Art. 20a (nouveau)
-Désignation et
-modalités
+> *d)* le recours à une médiatrice ou à un médiateur, dans les cas énoncés à l’article premier, alinéa 3.
 
-1
+> Art. 6, al. 1 (nouvelle teneur)
 
-Les parties choisissent la médiatrice ou le médiateur parmi les noms
-inscrits au tableau prévu par la loi sur la médiation civile et pénale (LMCP),
-du 24 mai 2023.
-2
+> <sup>1</sup> Les décisions concernant l’octroi, le refus ou le retrait de l’assistance judiciaire, de même que la désignation d’un-e avocat-e, d’une médiatrice ou d’un médiateur, sa révocation et son remplacement sont du ressort de l’autorité saisie de la cause, ou que la personne requérante se propose de saisir.
 
-Sauf exception dûment motivée, il ne peut y avoir de changement de
-médiatrice ou médiateur en cours de médiation.
-Lorsqu’elle désigne la médiatrice ou le médiateur choisi par les parties,
-l’autorité en charge de la procédure fixe le nombre maximal d’heures de
-médiation qui seront prises en charge dans le cadre de l’assistance
-judiciaire. Ce nombre, qui ne peut dans un premier temps excéder 8
-heures, peut être augmenté en cours de médiation par décision de
-l’autorité en charge de la procédure, sur demande motivée de la
-médiatrice ou du médiateur et avec l’accord des parties. Cette limite n’est
-pas applicable aux cas prévus à l’article 218, alinéa 2, CPC.
-3
+> Titre précédant l’article 16
 
-4
+> CHAPITRE 3 (nouvelle teneur)
 
-Une co-médiation peut exceptionnellement être mise en place.
+> Avocat-e, médiatrice et médiateur
 
-Art. 22, al. 1 (nouvelle teneur) et al. 3 (nouveau)
-L’indemnité due est calculée selon le tarif horaire suivant, TVA non
-comprise :
-1
+> Titre précédant l’article 16 (nouvelle teneur)
 
-a) avocat-e : 180 francs ;
-b) mandataire professionnellement qualifié-e et médiatrice ou médiateur :
-140 francs ;
-c) avocat-e stagiaire : 110 francs.
-Pour les médiatrices et les médiateurs, le nombre d’heures retenu ne peut
-en principe pas dépasser celui autorisé par l’autorité compétente selon
-l’article 20a, alinéa 3.
-3
+> Section 1 : Avocat-e
 
-Art. 25 (nouvelle teneur)
-À la fin de la procédure, l’avocat-e, la médiatrice ou le médiateur remet à
-l’autorité compétente le décompte des frais et honoraires donnant lieu à
-indemnisation, avec indication du temps consacré. À défaut, il est statué
-d’office.
-Art. 25a (nouveau)
-Mémoire de
-médiation
+> Titre précédant l’article 19
 
-Si les parties ne conviennent pas d’une répartition à parts égales des
-honoraires et frais de médiation, et que seule l’une d’elles bénéficie de
-l’assistance judiciaire, la part prise en charge par l’État ne peut excéder sa
-quote-part calculée sur une base égalitaire. À cet effet, la médiatrice ou le
-médiateur précise sur son décompte la répartition convenue par les
-parties.
-1
+> Abrogé
 
-2
+> Art. 19, note marginale (nouvelle teneur)
 
-Seule la part afférente à la partie ou aux parties bénéficiaires de
-l’assistance judiciaire fait l’objet du mémoire remis à l’autorité compétente.
-Cette dernière précise dans sa décision le montant que chaque partie
-devra rembourser, en tenant compte de l’article 15, alinéa 1, LMCP, dans
-les affaires concernant le droit des enfants.
-La part de la partie non bénéficiaire de l’assistance judiciaire lui est donc
-facturée directement par la médiatrice ou le médiateur.
-3
+*Exécution du mandat*
 
-7
+> Titre précédant l’article 20a (nouveau)
 
-161.3
-Art. 27 (nouvelle teneur)
-La créance de l’avocat-e, de la médiatrice ou du médiateur envers l’État
-se prescrit par cinq ans à compter de la fin du procès.
-Art. 32, al. 1 (nouvelle teneur)
-La personne bénéficiaire de l’assistance judiciaire est tenue de
-rembourser les frais occasionnés par l’assistance judiciaire à l’État
-aussitôt que ses moyens financiers le lui permettent. L’article 15, alinéa 1,
-LMCP est réservé.
-1
+> Section 2 : Médiatrice et médiateur
 
-Art. 35, al. 1 (nouvelle teneur)
-À la fin de l’instance, le département examine si la personne bénéficiaire
-de l’assistance judiciaire est en mesure de rembourser les frais pris en
-charge par l’État.
-1
+> Art. 20a (nouveau)
 
-Art. 38 (nouvelle teneur)
-Les décisions de l’autorité compétente de première instance concernant
-l’octroi, le refus ou le retrait de l’assistance judiciaire, de même que la
-désignation d’un-e avocat-e, d’une médiatrice ou d’un médiateur, sa
-révocation, son remplacement et son indemnisation, ou la fixation du
-nombre maximal d’heures de médiation prises en charge, peuvent faire
-l’objet d’un recours auprès de la Cour civile du Tribunal cantonal.
+*Désignation et modalités*
 
-8
+> <sup>1</sup> Les parties choisissent la médiatrice ou le médiateur parmi les noms inscrits au tableau prévu par la loi sur la médiation civile et pénale (LMCP), du 24 mai 2023.
+
+> <sup>2</sup> Sauf exception dûment motivée, il ne peut y avoir de changement de médiatrice ou médiateur en cours de médiation.
+
+> <sup>3</sup> Lorsqu’elle désigne la médiatrice ou le médiateur choisi par les parties, l’autorité en charge de la procédure fixe le nombre maximal d’heures de médiation qui seront prises en charge dans le cadre de l’assistance judiciaire. Ce nombre, qui ne peut dans un premier temps excéder 8 heures, peut être augmenté en cours de médiation par décision de l’autorité en charge de la procédure, sur demande motivée de la médiatrice ou du médiateur et avec l’accord des parties. Cette limite n’est pas applicable aux cas prévus à l’article 218, alinéa 2, CPC.
+
+> <sup>4</sup> Une co-médiation peut exceptionnellement être mise en place.
+
+> Art. 22, al. 1 (nouvelle teneur) et al. 3 (nouveau)
+
+> <sup>1</sup> L’indemnité due est calculée selon le tarif horaire suivant, TVA non comprise :
+
+> *a)* avocat-e : 180 francs ;
+
+> *b)* mandataire professionnellement qualifié-e et médiatrice ou médiateur : 140 francs ;
+
+> *c)* avocat-e stagiaire : 110 francs.
+
+> <sup>3</sup> Pour les médiatrices et les médiateurs, le nombre d’heures retenu ne peut en principe pas dépasser celui autorisé par l’autorité compétente selon l’article 20a, alinéa 3.
+
+> Art. 25 (nouvelle teneur)
+
+> À la fin de la procédure, l’avocat-e, la médiatrice ou le médiateur remet à l’autorité compétente le décompte des frais et honoraires donnant lieu à indemnisation, avec indication du temps consacré. À défaut, il est statué d’office.
+
+> Art. 25a (nouveau)
+
+*Mémoire de médiation*
+
+> <sup>1</sup> Si les parties ne conviennent pas d’une répartition à parts égales des honoraires et frais de médiation, et que seule l’une d’elles bénéficie de l’assistance judiciaire, la part prise en charge par l’État ne peut excéder sa quote-part calculée sur une base égalitaire. À cet effet, la médiatrice ou le médiateur précise sur son décompte la répartition convenue par les parties.
+
+> <sup>2</sup> Seule la part afférente à la partie ou aux parties bénéficiaires de l’assistance judiciaire fait l’objet du mémoire remis à l’autorité compétente. Cette dernière précise dans sa décision le montant que chaque partie devra rembourser, en tenant compte de l’article 15, alinéa 1, LMCP, dans les affaires concernant le droit des enfants.
+
+> <sup>3</sup> La part de la partie non bénéficiaire de l’assistance judiciaire lui est donc facturée directement par la médiatrice ou le médiateur.
+
+> Art. 27 (nouvelle teneur)
+
+> La créance de l’avocat-e, de la médiatrice ou du médiateur envers l’État se prescrit par cinq ans à compter de la fin du procès.
+
+> Art. 32, al. 1 (nouvelle teneur)
+
+> <sup>1</sup> La personne bénéficiaire de l’assistance judiciaire est tenue de rembourser les frais occasionnés par l’assistance judiciaire à l’État aussitôt que ses moyens financiers le lui permettent. L’article 15, alinéa 1, LMCP est réservé.
+
+> Art. 35, al. 1 (nouvelle teneur)
+
+> <sup>1</sup> À la fin de l’instance, le département examine si la personne bénéficiaire de l’assistance judiciaire est en mesure de rembourser les frais pris en charge par l’État.
+
+> Art. 38 (nouvelle teneur)
+
+> Les décisions de l’autorité compétente de première instance concernant l’octroi, le refus ou le retrait de l’assistance judiciaire, de même que la désignation d’un-e avocat-e, d’une médiatrice ou d’un médiateur, sa révocation, son remplacement et son indemnisation, ou la fixation du nombre maximal d’heures de médiation prises en charge, peuvent faire l’objet d’un recours auprès de la Cour civile du Tribunal cantonal.
+
+[^1]: FO 2023 No 23
+[^2]: RS 210
+[^3]: RS 272
+[^4]: RS 312.0
+[^5]: RS 312.1
+[^6]: RSN 211.1
+[^7]: RSN 152.130
+[^8]: RSN 161.2
