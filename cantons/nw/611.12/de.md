@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.12"
 title: "Verordnung über die Aussen- und Strassenreklame"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/229584/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257329/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12644"
 format: "pdf"
 ---
@@ -13,12 +13,13 @@ format: "pdf"
 Verordnung
 über die Aussen- und Strassenreklame *
 (Reklameverordnung, ReklV)
-vom 17. Mai 1989 (Stand 1. Oktober 2018)
+vom 17. Mai 1989 (Stand 1. Januar 2026)
 
 Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 133
 des Gesetzes vom 24. April 1988 über die Raumplanung und das öffentliche Baurecht (Baugesetz)1),
 beschliesst:
+
 1 Zweck und Geltungsbereich
 § 1
 
@@ -423,7 +424,7 @@ Rechnung zu stellen.
 5
 
 Veranstalter, die temporäre Reklamen aushängen, sind verpflichtet,
-die verwendeten Werbemittel jeweils binnen drei Tagen nach Durchführung der Veranstaltung zu entfernen; bei Säumnis findet Absatz 5 sinn gemäss Anwendung.
+die verwendeten Werbemittel jeweils binnen drei Tagen nach Durchführung der Veranstaltung zu entfernen; bei Säumnis findet Absatz 5 sinngemäss Anwendung.
 6
 
 § 31 *
@@ -597,15 +598,17 @@ den Regierungsrat.
 
 Zuständigkeit
 
-Die Baubewilligungsbehörde ist zuständig, im Rahmen der Vorschriften dieser Verordnung Reklamebewilligungen zu erteilen. *
+Die Gemeinde ist zuständig, im Rahmen der Vorschriften dieser Verordnung Reklamebewilligungen zu erteilen. *
 1
+
+Die Baubewilligungsbehörde entscheidet über baubewilligungspflichtige Reklamen. *
+1a
 
 Für Reklamen im Bereich der für Motorfahrzeuge oder Fahrräder offenen Strassen hat er vorgängig die Zustimmung der Kantonspolizei einzuholen. *
 2
 
-Bewilligungsgesuche, die Reklamen im Bereich geschützter Ortsbilder,
-in der Umgebung von geschützten Kulturobjekten oder an geschützten
-Objekten betreffen, hat der Gemeinderat zur Stellungnahme der Fachstelle für Denkmalpflege vorzulegen, bevor er entscheidet. *
+Die Bewilligungsbehörde hat Bewilligungsgesuche, die Reklamen im
+Bereich geschützter Ortsbilder, in der Umgebung von geschützten Kulturobjekten oder an geschützten Objekten betreffen, vor ihrem Entscheid der Fachstelle für Denkmalpflege zur Stellungnahme vorzulegen. *
 3
 
 § 41
@@ -617,8 +620,7 @@ befindet.
 1
 
 Dem Gesuch ist eine massstäbliche Skizze mit den erforderlichen Einzelangaben über Art und Ausführung, Grösse, Farbe, Text und Anbringungsort der Reklame sowie ein Situationsplan im Massstab 1:2'000,
-1:1'000 oder 1:500 beizulegen. Anstelle eines Situationsplanes kann
-eine hinreichende Fotodokumentation beigelegt werden.
+1:1'000 oder 1:500 beizulegen. Anstelle eines Situationsplanes kann eine hinreichende Fotodokumentation beigelegt werden.
 2
 
 Für Reklamen auf einer fremden Liegenschaft ist das Gesuch mit einer
@@ -629,14 +631,17 @@ Zustimmungserklärung des Grundeigentümers zu ergänzen.
 
 Entscheid
 
-Nach der genauen Abklärung des Sachverhalts sowie nach dem Vorliegen der Stellungnahmen gemäss § 40 Absätze 2 und 3 entscheidet
-der Gemeinderat über das Gesuch.
+Nach der Abklärung des Sachverhalts sowie nach dem Vorliegen der
+Stellungnahmen gemäss § 40 Absätze 2 und 3 entscheidet die Bewilligungsbehörde über das Gesuch. *
 1
 
 Reklamebewilligungen sind der Kantonspolizei und der Fachstelle für
 Denkmalpflege zu eröffnen, sofern sie angehört worden sind. *
 2
 
+11
+
+611.12
 § 43
 
 Gültigkeitsdauer der Bewilligung
@@ -645,9 +650,6 @@ Reklamebewilligungen verfallen, wenn die bewilligten Reklamen nicht
 innerhalb von zwei Jahren verwirklicht werden.
 1
 
-11
-
-611.12
 § 44 *
 
 Gebühren
@@ -669,7 +671,7 @@ bleiben vorbehalten.
 
 Zuständigkeit
 
-Die Aufsicht über die Reklamen obliegt innerhalb des Gemeindegebietes dem Gemeinderat.
+Die Aufsicht über die Reklamen obliegt innerhalb des Gemeindegebietes der Bewilligungsbehörde. *
 1
 
 § 46
@@ -689,17 +691,12 @@ Schäden sind ohne Verzug zu beheben.
 Wiederherstellung des gesetzmässigen Zustandes
 
 Vorschriftswidrige, zwecklos gewordene oder schlecht unterhaltene
-Reklamen sind auf Anordnung des Gemeinderates vom Inhaber der Reklame oder vom Grundeigentümer zu entfernen oder den Reklamevorschriften anzupassen.
+Reklamen sind auf Anordnung der Bewilligungsbehörde vom Inhaber
+der Reklame oder vom Grundeigentümer zu entfernen oder den Reklamevorschriften anzupassen. *
 1
 
-Verlangen nicht Sicherheitsgründe die sofortige Entfernung der Reklame, setzt der Gemeinderat dem Reklameinhaber Frist, den gesetzmässigen Zustand herzustellen oder zur Einreichung eines nachträglichen
-Reklamegesuches.
+Verlangen nicht Sicherheitsgründe die sofortige Entfernung der Reklame, setzt die Bewilligungsbehörde dem Reklameinhaber Frist, den gesetzmässigen Zustand herzustellen oder zur Einreichung eines nachträglichen Reklamegesuches. *
 2
-
-Wird die Reklame innerhalb der gesetzmässigen Frist weder entfernt
-noch den Vorschriften dieser Verordnung angepasst oder unterhalten,
-droht der Gemeinderat auf Kosten des Säumigen Ersatzvornahme an.
-3
 
 4)
 
@@ -708,6 +705,11 @@ NG 265.51
 12
 
 611.12
+Wird die Reklame innerhalb der gesetzmässigen Frist weder entfernt
+noch den Vorschriften dieser Verordnung angepasst oder unterhalten,
+droht die Bewilligungsbehörde auf Kosten des Säumigen Ersatzvornahme an. *
+3
+
 9 Rechtspflege
 § 48 *
 
@@ -777,7 +779,7 @@ Diese Verordnung untersteht dem fakultativen Referendum; sie ist im
 Amtsblatt zu veröffentlichen.
 1
 
-Sie tritt gemäss Art. 46 des Organisationsgesetzes 8) in Kraft und ist in
+Sie tritt gemäss Art. 46 des Organisationsgesetzes8) in Kraft und ist in
 die Gesetzessammlung aufzunehmen.
 2
 
@@ -805,6 +807,7 @@ A 1961, 1105
 14
 
 611.12
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -946,9 +949,90 @@ geändert
 
 A 2018, 1109, 1623
 
+23.10.2024
+
+01.01.2026
+
+§ 40 Abs. 1
+
+geändert
+
+2025-052
+
+23.10.2024
+
+01.01.2026
+
+§ 40 Abs. 1a
+
+eingefügt
+
+2025-052
+
+23.10.2024
+
+01.01.2026
+
+§ 40 Abs. 3
+
+geändert
+
+2025-052
+
+23.10.2024
+
+01.01.2026
+
+§ 42 Abs. 1
+
+geändert
+
+2025-052
+
+23.10.2024
+
+01.01.2026
+
+§ 45 Abs. 1
+
+geändert
+
+2025-052
+
+23.10.2024
+
+01.01.2026
+
+§ 47 Abs. 1
+
+geändert
+
+2025-052
+
+23.10.2024
+
+01.01.2026
+
+§ 47 Abs. 2
+
+geändert
+
+2025-052
+
+23.10.2024
+
+01.01.2026
+
+§ 47 Abs. 3
+
+geändert
+
+2025-052
+
 15
 
 611.12
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -1010,6 +1094,26 @@ geändert
 
 A 2018, 1109, 1623
 
+§ 40 Abs. 1
+
+23.10.2024
+
+01.01.2026
+
+geändert
+
+2025-052
+
+§ 40 Abs. 1a
+
+23.10.2024
+
+01.01.2026
+
+eingefügt
+
+2025-052
+
 § 40 Abs. 2
 
 21.09.2005
@@ -1030,6 +1134,26 @@ geändert
 
 A 2005, 1440, 1855
 
+§ 40 Abs. 3
+
+23.10.2024
+
+01.01.2026
+
+geändert
+
+2025-052
+
+§ 42 Abs. 1
+
+23.10.2024
+
+01.01.2026
+
+geändert
+
+2025-052
+
 § 42 Abs. 2
 
 21.09.2005
@@ -1049,6 +1173,46 @@ A 2005, 1440, 1855
 totalrevidiert
 
 A 2005, 1440, 1855
+
+§ 45 Abs. 1
+
+23.10.2024
+
+01.01.2026
+
+geändert
+
+2025-052
+
+§ 47 Abs. 1
+
+23.10.2024
+
+01.01.2026
+
+geändert
+
+2025-052
+
+§ 47 Abs. 2
+
+23.10.2024
+
+01.01.2026
+
+geändert
+
+2025-052
+
+§ 47 Abs. 3
+
+23.10.2024
+
+01.01.2026
+
+geändert
+
+2025-052
 
 § 48
 
