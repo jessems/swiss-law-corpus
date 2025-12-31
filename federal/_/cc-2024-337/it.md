@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/337"
 title: "Ordinanza della SEFRI del 5 giugno 2024 sulla formazione professionale di base Muratrice CFP / Muratore CFP"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/337/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2024-337-20250101-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/337/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2024-337-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Muratrice CFP / Muratore CFP
 
-del 5 giugno 2024 (Stato 1° gennaio 2025)
+del 5 giugno 2024 (Stato 1° gennaio 2026)
 
 | 51009 | Muratrice CFP / Muratore CFP |
 |---|---|
@@ -124,7 +124,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^5].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale nella variante standard del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -151,7 +151,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^5] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^6] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -256,7 +256,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 
 - 5. la voce 2 di cui al numero 4 comprende un colloquio professionale della durata di 60 minuti, ponderato al per cento;
 
-b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^8].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -365,7 +365,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 14 settembre 2010<sup>[^7]</sup> sulla formazione professionale di base Aiuto muratrice / Aiuto muratore con certificato federale di formazione pratica (CFP) è abrogata.
+L’ordinanza della SEFRI del 14 settembre 2010<sup>[^9]</sup> sulla formazione professionale di base Aiuto muratrice / Aiuto muratore con certificato federale di formazione pratica (CFP) è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -385,6 +385,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2025.
 [^2]: RS 412.101
 [^3]: RS 822.115
 [^4]: RS 412.101.241
-[^5]: Il piano del 5 giugno 2024 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^6]: RS 412.101.241
-[^7]: [RU 2010 5379; 2014 2351; 2017 7331 n. I 99, n. II 99; 2024 156]
+[^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^6]: Il piano del 5 giugno 2024 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^7]: RS 412.101.241
+[^8]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^9]: [RU 2010 5379; 2014 2351; 2017 7331 n. I 99, n. II 99; 2024 156]

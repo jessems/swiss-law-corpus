@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/337"
 title: "Verordnung des SBFI vom 5. Juni 2024 über die berufliche Grundbildung Maurerin EBA / Maurer EBA"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/337/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2024-337-20250101-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/337/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2024-337-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung<br>Maurerin EBA / Maurer EBA
 
-vom 5. Juni 2024 (Stand am 1. Januar 2025)
+vom 5. Juni 2024 (Stand am 1. Januar 2026)
 
 | 51009 | Maurerin EBA / Maurer EBA Maçonne AFP / Maçon AFP Muratrice CFP / Muratore CFP |
 |---|---|
@@ -122,7 +122,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei der Anzahl Lektionen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^4] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^5].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulorts in ihrer Standardform. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -149,7 +149,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^5] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^6] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -254,7 +254,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 
 - 5. Die Position 2 gemäss Ziffer 4 beinhaltet ein Fachgespräch im Umfang von 60 Minuten; dieses wird mit 10 % gewichtet.
 
-b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^8].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -363,7 +363,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 14. September 2010<sup>[^7]</sup> über die berufliche Grundbildung Baupraktikerin/Baupraktiker mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
+Die Verordnung des SBFI vom 14. September 2010<sup>[^9]</sup> über die berufliche Grundbildung Baupraktikerin/Baupraktiker mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
 
 ###### Art. 25 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -383,6 +383,8 @@ Diese Verordnung tritt am 1. Januar 2025 in Kraft.
 [^2]: SR 412.101
 [^3]: SR 822.115
 [^4]: SR 412.101.241
-[^5]: Der Bildungsplan vom 5. Juni 2024 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^6]: SR 412.101.241
-[^7]: [AS 2010 5379; 2014 2351; 2017 7331 Ziff. I 99 und II 99; 2024 156]
+[^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^6]: Der Bildungsplan vom 5. Juni 2024 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^7]: SR 412.101.241
+[^8]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^9]: [AS 2010 5379; 2014 2351; 2017 7331 Ziff. I 99 und II 99; 2024 156]
