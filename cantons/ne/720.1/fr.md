@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.1"
 title: "Règlement d'exécution de la loi sur les constructions"
 lang: "fr"
-version: "2025-04-01"
-source: "https://www.lexfind.ch/tolv/252067/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258260/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11178"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi sur les constructions (RELConstr.)
 
 Etat au
-1er avril 2025
+1er janvier 2026
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les constructions (LConstr.), du 25 mars 19961);
@@ -144,10 +144,10 @@ h) les places d’amarrage de bateaux, les pontons et les bouées d’amarrage;
 
 8)
 
-Introduit par A du 26 juin 2023 (FO 2023 N° 26) avec effet rétroactif au 1er juin 2023
+Introduit par A du 26 juin 2023 (FO 2023 N° 26) avec effet rétroactif au 1 er juin 2023
 Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 10) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
-modifié par A du 28 avril 2021 (FO 2021 N° 17) avec effet au 1er mai 2021
+modifié par A du 28 avril 2021 (FO 2021 N° 17) avec effet au 1 er mai 2021
 11) RSN 701.0
 9)
 
@@ -265,12 +265,11 @@ protection civile existant.
 4
 
 720.1
-Hors de la zone d'urbanisation, aucun permis de construire n’est
-nécessaire pour:
-
 b) hors de la zone Art. 4c13)
 d'urbanisation
 
+Hors de la zone d'urbanisation, aucun permis de construire n’est
+nécessaire pour:
 1. Les travaux n'excédant pas l'entretien ordinaire des constructions et
 installations ainsi que la pose d'antennes paraboliques individuelles d'un
 diamètre de 90 cm au maximum sont dispensées de permis de construire à
@@ -314,7 +313,7 @@ profondeur de 0.50 m et le volume de 10m³.
 
 13)
 
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014, modifié
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014, modifié
 par A du 14 décembre 2016 (FO 2016 N° 50) et A du 28 avril 2021 (FO 2021 N° 17) avec effet
 au 1er mai 2021
 
@@ -391,14 +390,14 @@ mobile
 
 Art. 4e16) 1Les modifications des stations émettrices pour téléphonie mobile
 qualifiées de mineures sont dispensées de permis de construire.
+2
+
 La modification doit être préalablement annoncée au service de l’énergie et de
 l’environnement afin qu’il donne son accord dans les 30 jours.
-2
+3
 
 Le service de l’énergie et de l’environnement édicte une directive sur les
 modifications considérées comme mineures et la procédure d’annonce.
-3
-
 Assujettissement à Art. 4f17) 1Les constructions de peu d'importance, non chauffées, qui ne sont
 la procédure
 pas dispensées de la procédure de permis de construire par les articles 4b, 4c,
@@ -438,7 +437,7 @@ Teneur selon par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019, A
 2021 (FO 2021 N° 17) avec effet au 1 er mai 2021 et A du 26 juin 2023 (FO 2023 N° 26) avec
 effet rétroactif au 1er juin 2023
 17) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
-modifié par A du 26 juin 2023 (FO 2023 N° 26) avec effet rétroactif au 1er juin 2023
+modifié par A du 26 juin 2023 (FO 2023 N° 26) avec effet rétroactif au 1 er juin 2023
 
 7
 
@@ -470,10 +469,10 @@ dispensés de la procédure de permis de construire par les articles 4b et 4d;
 q) les places d’amarrage de bateaux, les pontons et les bouées d’amarrage;
 r) les fosses à purin, les fosses à fumier, les installations d’épuration, les fosses
 de décantation, les puits perdus.
-Les installations de chauffage intérieures bénéficient d’office de la procédure
-simplifiée sans enquête publique ni accord des voisins.
 3
 
+Les installations de chauffage intérieures bénéficient d’office de la procédure
+simplifiée sans enquête publique ni accord des voisins.
 b) préavis de
 synthèse des
 services
@@ -586,10 +585,10 @@ au moins.
 Pour les pièces dont le plafond suit la pente du toit, le vide d'étage est de 2,40
 mètres au moins sur le tiers de la surface de la pièce habitable mais au minimum
 6 mètres carrés.
-Le vide d’étages est défini par le règlement d’exécution de la loi cantonale sur
-l’aménagement du territoire (RELCAT).
 3
 
+Le vide d’étages est défini par le règlement d’exécution de la loi cantonale sur
+l’aménagement du territoire (RELCAT).
 Hauteur minimale
 
 Art. 723) La hauteur minimale prise en compte pour le calcul de la surface de la
@@ -771,7 +770,7 @@ architectes.
 
 12
 
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 
 720.1
@@ -819,12 +818,12 @@ b) ascenseur
 
 Art. 1829) 1Les constructions de quatre niveaux sur sous-sol ou plus sont
 dotées d’un ascenseur et celles comportant moins de quatre niveaux sur soussol sont dotées d’une plate-forme ou d’un ascenseur.
+2
+
 Les constructions destinées à l’habitation collective de plus de quatre niveaux
 sur sous-sol sont dotées d'un ascenseur, alors que celles de quatre niveaux sur
 sous-sol ou moins sont conçues de façon à être adaptables aux besoins des
 personnes handicapées physiques et sensorielles.
-2
-
 3
 
 L'ascenseur est conçu et aménagé afin de permettre facilement l'accès et
@@ -936,7 +935,7 @@ l'égalité pour les handicapés.
 
 14
 
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 Introduit par A du 21 janvier 2004 (FO 2004 N° 7)
 
 720.1
@@ -949,11 +948,11 @@ d'importantes transformations ou d'un changement d'affectation doit disposer,
 sur fonds privés et à proximité, de places de stationnement pour les véhicules
 automobiles, pour les deux-roues motorisés, pour les vélos ainsi que de places
 de stationnement destinées à couvrir des besoins particuliers.
+2
+
 Les places de stationnement définies à l’alinéa 1 créées sur un bien-fonds
 différent, mais à proximité du projet concerné, font l'objet d'une servitude de droit
 privé, doublée d'une mention au registre foncier au profit de la commune.
-2
-
 3
 
 Le nombre de places de stationnement à réaliser est fixé dans le cadre de la
@@ -997,11 +996,11 @@ plan communal d’affectation des zones et son règlement, ainsi que dans les
 plans spéciaux, le pourcentage compris entre le maximum et le minimum à
 appliquer au besoin brut; le canton peut le faire dans un plan d’affectation
 cantonal.
+3
+
 A défaut de disposition fixée dans un plan au sens de l’alinéa 2, le requérant
 applique, pour le projet, un pourcentage compris entre le maximum et le
 minimum à appliquer au besoin brut.
-3
-
 4
 
 Le pourcentage à appliquer au besoin brut pour les quartiers durables
@@ -1025,11 +1024,11 @@ du 31 mai 2023 (FO 2023 N° 22) avec effet au 1er octobre 2023
 15
 
 720.1
+2
+
 Si le requérant veut faire usage d’un facteur de réduction, il joint à la demande
 de permis de construire, le cas échéant à la sanction préalable, une demande
 motivée démontrant la faisabilité du projet.
-2
-
 3
 
 La commune valide le facteur de réduction proposé et peut également en
@@ -1081,9 +1080,9 @@ particuliers
 Art. 3440) 1Par logements particuliers, on entend les appartements avec
 encadrement dédiés aux bénéficiaires AVS/AI et les logements pour les
 étudiants.
-Le facteur de réduction est d’au maximum 50%.
-
 2
+
+Le facteur de réduction est d’au maximum 50%.
 
 Projets particuliers
 d’activités
@@ -1098,7 +1097,7 @@ plus important ou au contraire moins important que la moyenne de l’affectation
 
 Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
-38) Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1er octobre 2023
+38) Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 39) Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 40) Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 37)
@@ -1149,9 +1148,10 @@ Art. 37a43) 1En plus du nombre de places de stationnement à réaliser, des
 places de stationnement pour les véhicules d’entreprise ou des places
 d’autopartage peuvent être réalisées.
 
+2
+
 L’équipement des places de stationnement des bâtiments à construire pour les
 voitures électriques est réglé par la législation sur l’énergie.
-2
 
 2
 
@@ -1170,19 +1170,20 @@ vélos
 
 Art. 37b44) 1Le nombre de places de stationnement pour les vélos est établi
 selon la norme VSS 40 065 (2019).
-Les exigences techniques pour l’aménagement et l’accessibilité des places de
-stationnement sont conformes à la norme VSS 40 066 (2019).
 2
 
+Les exigences techniques pour l’aménagement et l’accessibilité des places de
+stationnement sont conformes à la norme VSS 40 066 (2019).
 3
 
 5 à 10% du nombre de places de stationnement à réaliser pour les vélos est
 prévu pour les vélos spéciaux tels que vélos tandems, vélos attelés, vélos avec
 remorques, poussettes et 30% pour les vélos à assistance électrique.
+4
+
 Un minimum d’une place de stationnement pour les vélos par appartement peut
 être admis pour les logements avec encadrement dédiés aux bénéficiaires
 AVS/AI.
-4
 
 41)
 
@@ -1207,10 +1208,10 @@ nombre de places de stationnement pour les deux-roues motorisés (catégories
 supérieures à 45km/h) est d’au minimum 15% du nombre de places de
 stationnement à réaliser pour les véhicules automobiles, arrondi à l’entier
 supérieur.
-Les exigences techniques pour l’aménagement des places de stationnement
-sont conformes à la norme VSS 40 291 (2019).
 2
 
+Les exigences techniques pour l’aménagement des places de stationnement
+sont conformes à la norme VSS 40 291 (2019).
 Taxe de
 remplacement
 
@@ -1232,11 +1233,13 @@ La taxe est exigible lors de l'octroi du permis de construire.
 CHAPITRE 5
 Permis de construire
 Section 1: Notions
-Sanction préalable Art. 3847) La procédure de sanction préalable permet de liquider définitivement
+Sanction préalable Art. 3847)
 a) définition
-les questions de volumétrie, d'implantation, d'affectation et d'accès, d'une part,
 
+La procédure de sanction préalable permet de liquider définitivement
+les questions de volumétrie, d'implantation, d'affectation et d'accès, d'une part,
 les décisions spéciales pouvant être rendues à ce stade, d'autre part.
+
 b) cas
 d'application
 
@@ -1265,23 +1268,25 @@ construire (SATAC).
 2Le requérant doit fournir l'accord écrit du maître de l'ouvrage, de l'auteur du
 
 projet et du propriétaire du bien-fonds, s'il s'agit d'un tiers.
-3
 
-La demande doit être accompagnée d'un plan de situation (art. 43, al. 1 et 2),
-d'un extrait du registre foncier et des plans du projet (art. 43a).
 45)
 
 Introduit par A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 Introduit par A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
-47) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+47) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 48) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 49) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-50) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+50) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et A
+du 1er décembre 2025 (FO 2025 N°49) avec effet au 1erjanvier 2026
 46)
 
 18
 
 720.1
+3
+
+La demande doit être accompagnée d'un plan de situation (art. 43, al. 1 et 2) et
+des plans du projet (art. 43a).
 4Toutes
 
 les pièces du dossier doivent être numérisées et remises par
@@ -1329,8 +1334,6 @@ calculé à 1.30 m de hauteur;
 o) un schéma de principe du raccordement des canalisations d'épuration et
 d'évacuation des eaux usées et des eaux claires, tel que prévu dans le plan
 général d'évacuation et d'épuration des eaux (PGEE);
-p) en toutes lettres, le nom et le prénom de l'ingénieur géomètre inscrit au
-registre authentifiant le plan.
 
 51)
 
@@ -1340,6 +1343,8 @@ Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre
 19
 
 720.1
+p) en toutes lettres, le nom et le prénom de l'ingénieur géomètre inscrit au
+registre authentifiant le plan.
 3
 
 L'ingénieur géomètre inscrit au registre des géomètres authentifie la conformité
@@ -1395,25 +1400,27 @@ l'intermédiaire du SATAC.
 2Le requérant doit fournir l'accord écrit du maître de l'ouvrage, de l'auteur du
 
 projet et du propriétaire du bien-fonds, s'il s'agit d'un tiers.
-3Sauf
 
-exception prévue par le présent règlement, la demande doit être
-accompagnée du plan de situation (art. 43), d'un extrait du registre foncier, des
-plans du projet (art. 46) et le cas échéant de la sanction préalable.
-4
-
-Toutes les pièces du dossier doivent être numérisées et remises par
-l'intermédiaire du SATAC.
 52)
 
 Introduit par A du 5 juillet 2006 (FO 2006 N° 51) et modifié par A du 12 novembre 2014 (FO
 2014 N° 46) avec effet au 1er décembre 2014 et A du 14 décembre 2016 (FO 2016 N° 50)
 53) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-54) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+54) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et A
+du 1er décembre 2025 (FO 2025 N°49) avec effet au 1er janvier 2026
 
 20
 
 720.1
+3Sauf
+
+exception prévue par le présent règlement, la demande doit être
+accompagnée du plan de situation (art. 43), des plans du projet (art. 46) et, le
+cas échéant, de la sanction préalable.
+4
+
+Toutes les pièces du dossier doivent être numérisées et remises par
+l'intermédiaire du SATAC.
 5
 
 Les dossiers doivent être déposés en 3 exemplaires papier au minimum avant
@@ -1458,6 +1465,15 @@ de places disponibles et illustreront leur agencement.
 
 consultation du service:
 a) une échelle plus grande, dans des cas particuliers;
+
+55)
+
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50), A du 28 avril 2021 (FO 2021 N° 17)
+avec effet au 1er mai 2021 et A du 10 mai 2023 (FO 2023 N° 19) avec effet immédiat
+
+21
+
+720.1
 b) une échelle plus petite pour tout ou partie des bâtiments dépassant 40m de
 longueur et extrêmement simples de construction.
 3
@@ -1469,14 +1485,6 @@ et par une ligne continue le terrain aménagé futur.
 
 Les modifications et transformations se notent de la manière suivante:
 
-55)
-
-Teneur selon A du 14 décembre 2016 (FO 2016 N° 50), A du 28 avril 2021 (FO 2021 N° 17)
-avec effet au 1er mai 2021 et A du 10 mai 2023 (FO 2023 N° 19) avec effet immédiat
-
-21
-
-720.1
 a) état ancien: gris ou ton de l'héliographie;
 b) démolition: jaune;
 c) nouvelle construction: rouge.
@@ -1504,9 +1512,9 @@ simplifiée
 Art. 47a58) 1Pour les projets soumis à la procédure simplifiée, le plan de
 situation n'a pas besoin d'être élaboré par un ingénieur géomètre inscrit au
 registre des géomètres.
-Le propriétaire s’assure que la mise à jour du cadastre est effective.
-
 2
+
+Le propriétaire s’assure que la mise à jour du cadastre est effective.
 
 Section 4: Information et opposition
 Principe
@@ -1530,6 +1538,19 @@ Les perches-gabarits indiquent:
 
 a) le profil de la construction (corniche, faîte, attique, etc.);
 b) l'inclinaison des pans du toit;
+
+56)
+
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Introduit par A du 5 juillet 2006 (FO 2006 N° 51)
+58) Introduit par A du 5 juillet 2006 (FO 2006 N° 51) et A du 22 décembre 2009 (FO 2009 N° 51)
+59) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+60) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+57)
+
+22
+
+720.1
 c) la cote du plancher fini du rez-de-chaussée.
 3
 
@@ -1540,19 +1561,6 @@ lorsqu'il est manifestement inutile, notamment en cas d'accord des voisins.
 La pose des perches-gabarits ou de tout autre moyen adéquat doit être réalisée
 le premier jour de l'enquête publique et annoncée immédiatement par le
 requérant à la commune.
-
-56)
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Introduit par A du 5 juillet 2006 (FO 2006 N° 51)
-58) Introduit par A du 5 juillet 2006 (FO 2006 N° 51) et A du 22 décembre 2009 (FO 2009 N° 51)
-59) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
-60) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-57)
-
-22
-
-720.1
 5
 
 Si le Conseil communal ou l'autorité de recours ordonne la pose ou le maintien
@@ -1606,6 +1614,18 @@ Art. 5364) La demande, les plans et les autres pièces du dossier sont mis à
 disposition des intéressés auprès de l'administration communale et du service
 jusqu'à l'expiration du délai d'opposition.
 
+61)
+
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et A
+du 6 mai 2019 (FO 2019 N° 19) avec effet au 1er mai 2019
+62) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+63) Teneur selon A du 17 décembre 2003 (FO 2003 N° 98) et A du 12 novembre 2014 (FO 2014
+N° 46) avec effet au 1er décembre 2014
+64) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+
+23
+
+720.1
 Section 5: Examen du dossier
 Examen formel
 Art. 5465) 1Si l'autorité communale ou le service constatent d'emblée que le
@@ -1617,20 +1637,6 @@ dossier
 
 requérant par celle de ces autorités qui pilote la procédure, dans les 10 jours
 ouvrables dès réception du dossier informatique.
-
-61)
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et A
-du 6 mai 2019 (FO 2019 N° 19) avec effet au 1er mai 2019
-62) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-63) Teneur selon A du 17 décembre 2003 (FO 2003 N° 98) et A du 12 novembre 2014 (FO 2014
-N° 46) avec effet au 1er décembre 2014
-64) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-65) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-
-23
-
-720.1
 2
 
 Le cas échéant, un délai raisonnable est imparti au requérant pour compléter
@@ -1688,6 +1694,15 @@ Abrogé.
 
 Abrogé.
 
+65)
+66)
+
+24
+
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+
+720.1
 c) Tâches du
 service
 
@@ -1697,15 +1712,6 @@ a) procéder à l'envoi de son préavis négatif, respectivement de sa demande d
 complément ou de modification du dossier au requérant;
 b) transmettre le préavis négatif, respectivement de la demande de complément
 ou de modification du dossier de la commune au requérant.
-66)
-67)
-
-24
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-
-720.1
 2Si
 
 le dossier est complet et correct, le service, dans un délai de 10 jours
@@ -1756,6 +1762,16 @@ Art. 5869)
 
 1Le service est chargé de:
 
+67)
+
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+69) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+68)
+
+25
+
+720.1
 a) recueillir les préavis des services concernés dans les 15 jours ouvrables dès
 la mise en circulation du dossier;
 b) envoyer à la commune un préavis de synthèse, dans un délai de 5 jours
@@ -1763,16 +1779,6 @@ ouvrables dès la fin de l'enquête publique pour les projets n'ayant fait l'obj
 d'aucune opposition et qui ne requièrent aucune décision spéciale;
 c) envoyer à la commune un préavis de synthèse et les décisions spéciales
 requises, dans un délai de 10 ouvrables dès la fin de l'enquête publique, sauf
-
-68)
-69)
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-
-25
-
-720.1
 justification particulière, notamment en cas d'opposition et de tentative de
 conciliation des parties;
 d) envoyer à la commune un préavis de synthèse, dans un délai de 25 jours
@@ -1831,7 +1837,18 @@ Il en adresse une copie au service.
 
 Procédure
 simplifiée
+70)
 
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+72) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+73) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+74) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+71)
+
+26
+
+720.1
 Art. 6475) 1Pour les projets dispensés du préavis des services de l'Etat et de la
 mise à l'enquête publique dans le cadre d'une procédure simplifiée, le Conseil
 communal statue dans un délai de 30 jours ouvrables dès réception du dossier
@@ -1841,19 +1858,6 @@ justification particulière ou tentative de conciliation des parties.
 
 à l'enquête publique dans le cadre d'une procédure simplifiée, le Conseil
 communal statue dans un délai de 40 jours ouvrables dès réception du dossier
-70)
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-72) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-73) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-74) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-75) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-71)
-
-26
-
-720.1
 complet dans les cas simples, et de 45 jours ouvrables dans les autres cas, sauf
 justification particulière ou tentative de conciliation des parties.
 3Pour les projets qui ne sont pas dispensés du préavis des services de l'Etat
@@ -1905,25 +1909,26 @@ Tâches du service
 Art. 6980) Le service est chargé de:
 a) renseigner le requérant sur la procédure à suivre;
 b) prescrire une mise à l'enquête publique simultanée;
+
+75)
+
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+77) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+78) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+79) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+80) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+76)
+
+27
+
+720.1
 c) veiller à l'échange d'informations entre les autorités concernées;
 d) s'assurer du respect des délais;
 e) contrôler que les décisions ne contiennent aucune contradiction;
 f) procéder à l'envoi simultané des décisions spéciales et de son préavis de
 synthèse à la commune pour qu'elle les notifie avec sa décision sur la
 demande de sanction préalable ou de permis de construire et les oppositions.
-
-76)
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-78) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-79) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-80) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-77)
-
-27
-
-720.1
 Permis de
 construire
 
@@ -1972,6 +1977,18 @@ le dossier est incomplet ou incorrect, il le renvoie au requérant conformément
 la procédure de l'article 54 du présent règlement.
 Examen matériel
 
+81)
+
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et A
+du 25 septembre 2024 (FO 2024 N° 39) avec effet au 1er octobre 2024
+83) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+84) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+82)
+
+28
+
+720.1
 Art. 7485) 1Pour les projets qui concernent la zone à bâtir, les tâches du Conseil
 communal et de son service chargé de l'urbanisme sont celles décrites aux
 articles 57, alinéa 1, lettre a, et 58 du présent règlement.
@@ -1984,20 +2001,6 @@ communal et de son service chargé de l'urbanisme sont celles décrites à l'art
 service communal a également pour tâches de formuler un préavis
 s'agissant des mesures à prendre pour les personnes handicapées physiques
 et sensorielles conformément à l'article 24, alinéa 2, du présent règlement.
-
-81)
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et A
-du 25 septembre 2024 (FO 2024 N° 39) avec effet au 1er octobre 2024
-83) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-84) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-85) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-82)
-
-28
-
-720.1
 b) tâches du
 Conseil
 communal
@@ -2052,7 +2055,20 @@ demande de permis de construire et les oppositions.
 c) coordination
 dans la zone
 d'urbanisation
+85)
 
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+87) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+88) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+89) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+90) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+91) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+86)
+
+29
+
+720.1
 Art. 8292) En zone d'urbanisation, le service communal assure une
 coordination suffisante et exerce les tâches prévues aux articles 65, 66, alinéa
 2, 68 et 69 du règlement.
@@ -2063,26 +2079,13 @@ Principe
 Art. 8393) Le permis de construire et les décisions spéciales donnent droit à
 l'exécution du projet, dès qu'ils sont entrés en force.
 
-Début anticipé des Art. 84 Si le projet bénéficie d'une procédure simplifiée, le Conseil communal
+Début anticipé des Art. 84
 travaux
+
+Si le projet bénéficie d'une procédure simplifiée, le Conseil communal
 peut autoriser le commencement des travaux dès qu'il a reçu l'accord écrit des
-
 voisins concernés.
-86)
 
-Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-88) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-89) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-90) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-91) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-92) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-93) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-87)
-
-29
-
-720.1
 Section 10: Modification et ajustement du projet
 Interdiction de
 modifier
@@ -2124,6 +2127,17 @@ pas destinée à être remplacée à court terme.
 c) l'établissement d'un diagnostic bâtiment, d'un programme d'assainissement
 et d'un plan de gestion des déchets.
 
+92)
+
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+94) RSN 844.10
+95) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+93)
+
+30
+
+720.1
 CHAPITRE 7
 Exécution des travaux
 Avis obligatoire
@@ -2138,18 +2152,6 @@ b) l'ouverture du chantier;
 c) la vérification de l’implantation de la construction ou de l’installation par un
 ingénieur géomètre, sauf pour les projets soumis à la procédure simplifiée;
 d) la terminaison des travaux.
-
-94)
-
-RSN 844.10
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-96) Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 12 novembre 2014 (FO 2014 N° 46)
-avec effet au 1er décembre 2014
-95)
-
-30
-
-720.1
 2
 
 La commune informe l'Etablissement cantonal d'assurance et de prévention de
@@ -2193,6 +2195,22 @@ En cas de sanction préalable, les préavis de synthèse des sanctions préalabl
 et définitive font chacun l'objet d'un émolument à charge de la commune d'un
 montant maximum de 25.000 francs calculé à raison d'une taxe de base de 120
 francs par dossier plus 2,5‰ du prix de la construction divisé par deux.
+96)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 12 novembre 2014 (FO 2014 N° 46)
+avec effet au 1er décembre 2014
+97) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+98) Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
+99) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014, A du
+22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et A du 1er avril 2020 (FO
+2020 N° 14) avec effet au 1er avril 2020
+100) Teneur selon A du 16 décembre 2009 (FO 2009 N° 50), A du 12 novembre 2014 (FO 2014 N°
+46) avec effet au 1er décembre 2014 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet
+au 1er janvier 2018
+
+31
+
+720.1
 3
 
 Le préavis de synthèse qui intervient sur un deuxième dossier identique après
@@ -2200,34 +2218,15 @@ la péremption du permis de construire, le retrait du dossier ou un préavis né
 fait l'objet d’un émolument à charge de la commune d'un montant maximum de
 25.000 francs calculé à raison d'une taxe de base de 120 francs par dossier plus
 2,5‰ du prix de la construction divisé par deux.
-La commune peut reporter l’émolument sur le maître de l'ouvrage.
-
 4
+
+La commune peut reporter l’émolument sur le maître de l'ouvrage.
 
 b) préavis de
 préconsultation
 
 Art. 91a101) 1Le préavis du service, sollicité par un requérant, avant une
 demande de sanction préalable ou définitive, fait l'objet d'un émolument calculé
-
-97)
-
-Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
-99) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014, A du
-22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et A du 1er avril 2020 (FO
-2020 N° 14) avec effet au 1er avril 2020
-100) Teneur selon A du 16 décembre 2009 (FO 2009 N° 50), A du 12 novembre 2014 (FO 2014 N°
-46) avec effet au 1er décembre 2014 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet
-au 1er janvier 2018
-101) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014, A du
-22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018 et A du 1er avril 2020 (FO
-2020 N° 14) avec effet au 1er avril 2020
-98)
-
-31
-
-720.1
 selon le temps consacré, conformément à l’arrêté relatif au tarif horaire des
 émoluments.
 2
@@ -2255,9 +2254,9 @@ En cas de retrait de la demande ou de préavis négatif du service après la mis
 de la commune est d'un montant maximum de 50.000 francs calculé à raison
 d'une taxe de base de 120 francs par dossier plus 2,5‰ du prix de la
 construction divisé par deux.
-La commune peut reporter l’émolument sur le maître de l'ouvrage.
-
 3
+
+La commune peut reporter l’émolument sur le maître de l'ouvrage.
 
 d) préavis relatifs
 à la prévention
@@ -2272,9 +2271,6 @@ incendies et les éléments naturels établis dans le cadre des cas prévus aux
 articles 91 à 91b du présent règlement font dans tous les cas l’objet d’un
 émolument supplémentaire à charge de la commune selon le tarif arrêté par le
 Conseil d’Etat.
-La commune peut reporter l’émolument sur le maître de l'ouvrage.
-
-2
 
 Service de
 l’énergie et de
@@ -2284,10 +2280,29 @@ Art. 91bter104) 1Les préavis relatifs aux questions énergétiques établis par
 service de l’énergie et de l’environnement dans le cadre des demandes de
 permis de construire font dans tous les cas l’objet d’un émolument spécifique à
 charge de la commune selon le tarif arrêté par le Conseil d’Etat.
-La commune reporte l’émolument sur le maître d’ouvrage.
 
 2
 
+La commune peut reporter l’émolument sur le maître de l'ouvrage.
+
+2
+
+La commune reporte l’émolument sur le maître d’ouvrage.
+
+101) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014, A du
+
+22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et A du 1er avril 2020 (FO
+2020 N° 14) avec effet au 1er avril 2020
+102) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014, modifié
+par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et A du 1er avril
+2020 (FO 2020 N° 14) avec effet au 1er avril 2020
+103) Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
+104) Introduit par A du 3 juillet 2024 (FO 2024 N° 27) avec effet au 1 er septembre 2024 et modifié
+par A du 18 décembre 2024 (FO 2024 N° 51) avec effet au 1 er janvier 2025
+
+32
+
+720.1
 Saisie
 informatique du
 dossier par le
@@ -2309,20 +2324,6 @@ Voies de droit
 
 Art. 91d106) Toute décision prise en application des articles 91 et suivants du
 présent règlement est susceptible d'un recours auprès du Conseil d'Etat, puis
-102) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014, modifié
-
-par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et A du 1er avril
-2020 (FO 2020 N° 14) avec effet au 1er avril 2020
-103) Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
-104) Introduit par A du 3 juillet 2024 (FO 2024 N° 27) avec effet au 1 er septembre 2024 et modifié
-par A du 18 décembre 2024 (FO 2024 N° 51) avec effet au 1 er janvier 2025
-105) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
-modifié par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
-106) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-
-32
-
-720.1
 au Tribunal cantonal par analogie avec l'article 52 de la loi sur les constructions
 (LConstr.), du 25 mars 1996.
 
@@ -2360,7 +2361,6 @@ décembre 1994111), est complété par la disposition suivante:
 Art. 8a 112)
 
 d) coordination
-
 Entrée en vigueur
 
 Art. 95
@@ -2374,117 +2374,25 @@ Le présent règlement entre en vigueur le 1er janvier 1997.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-Dispositions transitoires à la modification du 12 novembre 2014113)
-Pour les communes de La Chaux-de-Fonds, Corcelles-Cormondrèche,
-Hauterive, Milvignes et Les Ponts-de-Martel
-1Le nouveau droit s'applique à toutes les demandes de permis de construire
+105) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
 
-pendantes au 1er décembre 2014.
-2Les demandes de permis de construire peuvent toutefois encore être traitées
-
-selon la procédure prévues ci-après pour les autres communes:
-a) si elles sont déjà saisies dans un système informatique au 1er décembre 2014;
-b) et si elles sont formellement déposées devant l'autorité communale avant le
-1er janvier 2015.
+modifié par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
+106) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 107) RLN II 672
 108) RLN X 33
 109) RLN II 238
 110) RSN 461.100
 111) RSN 461.100
 112) Texte inséré dans ledit R
-113) FO 2014 N° 46
 
 33
 
 720.1
-Pour les autres communes
-1Le nouveau droit s'applique à toutes les demandes de permis de construire
-
-pendantes au 1er décembre 2014, sous réserve des alinéas qui suivent.
-2Les articles 33a, 33b, alinéas 1 à 4 et 34, alinéa 7 de la loi sur les constructions
-
-(LConstr.), du 25 mars 1996, et l'article 71, alinéa 3 du règlement d'exécution de
-la loi sur les constructions (RELConstr.), du 16 octobre 1996, ne sont pas
-applicables; leur entrée en vigueur sera arrêtée ultérieurement par un arrêté du
-Conseil d'Etat.
-3Les articles 42, 45, 53, 66 et 68 RELConstr. reproduits ci-dessous dans leur
-
-teneur au 30 novembre 2014 restent applicables jusqu'à l'entrée en vigueur des
-articles 33a et 33b, alinéas 1 à 4 LConstr. et 71, alinéa 3 RELConstr.
-4Les délais prévus aux articles 54, alinéa 1, 55, 56 et 81, alinéa 1 RELConstr.
-
-s'appliquent dès réception du dossier papier jusqu'à l'entrée en vigueur des
-articles 33a et 33b, alinéas 1 à 4 LConstr. et 71, alinéa 3 RELConstr.
-Art. 42
-1La demande de sanction préalable est adressée au Conseil communal.
-2Le requérant utilise le formulaire officiel, qui doit être signé par le maître de
-
-l'ouvrage, par l'auteur du projet et par le propriétaire du fonds, s'il s'agit d'un
-tiers.
-3La demande doit être accompagnée d'un plan de situation (art. 43, al. 1 et 2),
-
-d'un extrait du registre foncier et des plans du projet (art. 43a).
-4Toutes les pièces du dossier doivent être remises en sept exemplaires.
-
-Art. 45
-1La demande de sanction définitive est adressée au Conseil communal.
-2Le requérant utilise le formulaire officiel, qui doit être signé par le maître de
-
-l'ouvrage, par l'auteur du projet et par le propriétaire du fonds, s'il s'agit d'un
-tiers.
-3La demande doit être accompagnée du plan de situation (art. 43, al. 1), d'un
-
-extrait du registre foncier, des plans du projet (art. 46) et le cas échéant de la
-sanction préalable.
-4Toutes les pièces du dossier doivent être remises en sept exemplaires.
-
-Art. 53
-La demande, les plans et les autres pièces du dossier sont mis à disposition des
-intéressés auprès de l'administration communale et du service jusqu'à
-l'expiration du délai d'opposition.
-Art. 66
-1Toute demande d'autorisation spéciale doit faire l'objet d'une requête motivée,
-
-qui sera jointe à la demande de sanction préalable ou définitive.
-2Le service peut exiger le dépôt d'un rapport explicatif ou d'une notice d'impact.
-
-Art. 68
-34
-
-720.1
-Si des décisions spéciales négatives doivent être rendues, elles sont notifiées
-dès que possible au requérant par le service.
+Dispositions transitoires à la modification du 12 novembre 2014113)
 
 Dispositions transitoires du 13 mai 2015114)
-Pour les communes de Bevaix, Boudry, Brot-Plamboz, Cortaillod,
-Cressier, La Chaux-du-Milieu, La Sagne, Les Brenets, Neuchâtel, SaintAubin-Sauges et Val-de-Travers
-1Le nouveau droit s'applique à toutes les demandes de permis de construire
-
-pendantes au 1er décembre 2014, sous réserve de l'alinéa suivant.
-2Les demandes de permis de construire peuvent toutefois encore être traitées
-
-selon la procédure prévue pour les autres communes dans les dispositions
-transitoires du 12 novembre 2014:
-a) si elles sont déjà saisies dans un système informatique au 1er juin 2015;
-b) et si elles sont formellement déposées devant l'autorité communale avant le
-1er juillet 2015.
 
 Dispositions transitoires du 18 novembre 2015115)
-Pour les communes de Brot-Dessous, Cornaux, Enges, Fresens, Gorgier,
-La Brévine, La Côte-aux-Fées, La Tène, Le Cerneux-Péquignot, Le
-Landeron, Le Locle, Les Planchettes, Les Verrières, Lignières, Montalchez,
-Peseux, Rochefort, Saint-Blaise, Valangin, Val-de-Ruz et Vaumarcus
-1Le nouveau droit s'applique à toutes les demandes de permis de construire
-
-pendantes au 1er décembre 2015, sous réserve de l'alinéa suivant.
-2Les demandes de permis de construire peuvent toutefois encore être traitées
-
-selon la procédure prévue pour les autres communes dans les dispositions
-transitoires du 12 novembre 2014:
-a) si elles sont déjà saisies dans un système informatique au 1er décembre
-2015;
-b) et si elles sont formellement déposées devant l'autorité communale avant le
-1er décembre 2015.
 
 Dispositions transitoires du 14 décembre 2016116)
 1
@@ -2496,16 +2404,6 @@ intercantonal harmonisant la terminologie dans le domaine des constructions
 chiffre 2, lettre c; 18, alinéas 1 et 2; 43, alinéa 2, lettres f, i et alinéa 3; 43a, alinéa
 1; 46, alinéa 1, lettres c, e et alinéa 3 reproduits ci-dessous dans leur teneur au
 31 décembre 2016 restent applicables.
-114) FO 2015 N° 20
-115) FO 2015 N° 46
-116) FO 2016 N° 50 et FO 2017 N° 8
-117) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) promulguée le 14 décembre 2016 avec
-
-effet au 1er janvier 2017
-
-35
-
-720.1
 Art. 4b
 a) les bûchers, cabanons de jardin et serres d'une surface maximale de 8
 mètres carrés et d'une hauteur totale de 2,50 mètres à raison d'une
@@ -2529,6 +2427,18 @@ c) les abris pour deux-roues, fermés ou non, d'une surface maximale de
 qu'ils soient placés sur un trottoir, dans un alignement ou dans une
 distance à la route à raison d'une installation par bâtiment ou unité de
 maisons jumelles ou groupées;
+
+113) Abrogé par A du 1er décembre 2025 (FO 2025 N° 49) avec effet au 1 er janvier 2026
+114) Abrogé par A du 1er décembre 2025 (FO 2025 N° 49) avec effet au 1 er janvier 2026
+115) Abrogé par A du 1er décembre 2025 (FO 2025 N° 49) avec effet au 1 er janvier 2026
+116) FO 2016 N° 50 et FO 2017 N° 8
+117) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) promulguée le 14 décembre 2016 avec
+
+effet au 1er janvier 2017
+
+34
+
+720.1
 Art. 18
 Les constructions de trois niveaux apparents ou moins sont dotées d'un
 ascenseur ou d'une plate-forme élévatrice et les constructions de plus de
@@ -2554,10 +2464,6 @@ doutes quant à leur respect.
 3
 
 Art. 43a
-
-36
-
-720.1
 A la demande de sanction préalable sont joints les plans du projet et les
 plans de coupe à l'échelle 1:200 en principe, comportant une étude de
 volume, avec indication du nombre et des niveaux d'étages ainsi que de
@@ -2586,19 +2492,22 @@ terrain naturel et, par une ligne continue, le terrain futur.
 
 Abrogé.
 
+35
+
+720.1
 Dispositions transitoires à la modification du 31 mai 2023 (places de
 stationnement sur fonds privés)118)
+1
+
 Les demandes de permis de construire pendantes au moment de l’entrée en
 vigueur du présent arrêté seront traitées selon le nouveau droit, si elles n’ont
 pas encore été mises à l’enquête publique.
-1
+2
 
 Les plans de quartier, les plans spéciaux et les plans d’affectation cantonaux
 ainsi que ceux qui valent sanction préalable ou définitive qui n’ont pas été mis à
 l’enquête publique au moment de l’entrée en vigueur du présent arrêté sont
 traités selon le nouveau droit.
-2
-
 3
 
 Les modifications apportées à un projet de plan de quartier, plan spécial ou
@@ -2611,7 +2520,7 @@ complémentaire.
 
 118) FO 2023 N° 22
 
-37
+36
 
 720.1
 ANNEXE 1119)
@@ -2762,13 +2671,14 @@ Le type de localisation du projet est défini selon l’annexe 2.
 1Les arrondis sont appliqués uniquement à la fin du calcul à l’entier supérieur, soit au besoin net
 
 lorsqu’il n’y a pas de facteur de réduction ou au besoin net réduit lorsqu’il y en a.
-2Les arrondis sont appliqués uniquement à la fin du calcul à l’entier supérieur, soit au besoin net
+2
 
+Les arrondis sont appliqués uniquement à la fin du calcul à l’entier supérieur, soit au besoin net
 lorsqu’il n’y a pas de facteur de réduction ou au besoin net réduit lorsqu’il y en a.
 
 119) Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 
-38
+37
 
 720.1
 Étape 3 : définition du besoin net réduit
@@ -2776,7 +2686,7 @@ Si des facteurs de réduction sont définis (articles 31 à 34 du RELConstr.), i
 sont à porter en déduction du besoin net. Le résultat de ce calcul définit le besoin
 net réduit.
 
-39
+38
 
 720.1
 ANNEXE 2120)
@@ -2786,7 +2696,7 @@ La carte a été établie selon l’horaire des transports publics 2022
 
 120) Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 
-40
+39
 
 720.1
 TABLE DES MATIERES
@@ -2817,6 +2727,8 @@ a) cas .........................................................................
 b) préavis de synthèse des services centraux ..................................
 c) préavis obligatoires ......................................................................
 
+40
+
 Artic
 le
 
@@ -2831,7 +2743,6 @@ le
 4b
 
 4c
-
 4d
 4e
 4f
@@ -2883,8 +2794,6 @@ Informations tactiles et acoustiques ...........................................
 15
 16
 
-41
-
 720.1
 Circulation verticale et horizontale ....................................................
 a) principe ........................................................................................
@@ -2899,8 +2808,6 @@ Procédure .....................................................................
 a) principe ........................................................................................
 b) constructions existantes ...............................................................
 c) loi sur l'égalité pour les handicapés ..............................................
-
-42
 
 17
 17
@@ -2992,6 +2899,8 @@ Plans de sanction définitive ..................................................
 35
 36
 
+41
+
 720.1
 Exigences spéciales .........................................................................
 
@@ -3080,11 +2989,12 @@ Coordination ...................................................................
 a) principe ........................................................................................
 b) coordination hors de la zone d'urbanisation ..................................
 c) coordination dans la zone d'urbanisation ......................................
+Section 9: Portée du permis de construire
+42
 
 71
 72
 73
-
 74
 75
 76
@@ -3096,10 +3006,6 @@ c) coordination dans la zone d'urbanisation ....................................
 80
 81
 82
-
-Section 9: Portée du permis de construire
-
-43
 
 720.1
 Principe .............................................................................................
@@ -3145,13 +3051,6 @@ Disposition transitoire ........................................................
 Abrogation du droit antérieur .............................................................
 Disposition nouvelle ..........................................................................
 Entrée en vigueur ..............................................................................
-ANNEXE 1
-Calcul du nombre de places de stationnement à réaliser pour les
-voitures automobiles
-ANNEXE 2
-Carte des types de localisation
-
-44
 
 89
 89a
@@ -3171,3 +3070,11 @@ Carte des types de localisation
 93
 94
 95
+
+ANNEXE 1
+Calcul du nombre de places de stationnement à réaliser pour les
+voitures automobiles
+ANNEXE 2
+Carte des types de localisation
+
+43
