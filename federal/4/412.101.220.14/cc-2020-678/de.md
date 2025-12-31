@@ -4,8 +4,8 @@ sr: "412.101.220.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/678"
 title: "Verordnung des SBFI vom 21. August 2020 über die berufliche Grundbildung Fachfrau Betreuung / Fachmann Betreuung mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/678/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2020-678-20240401-de-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/678/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2020-678-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Fachfrau Betreuung / Fachmann Betreuung <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 21. August 2020 (Stand am 1. April 2024)
+vom 21. August 2020 (Stand am 1. Januar 2026)
 
 | 94308 | Fachfrau Betreuung EFZ / Fachmann Betreuung EFZ |
 |---|---|
@@ -202,7 +202,7 @@ In einer schulisch organisierten Grundbildung wird die Bildung in beruflicher Pr
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^8].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -235,7 +235,7 @@ In einer schulisch organisierten Grundbildung wird die Bildung in beruflicher Pr
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^9] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -344,7 +344,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 1 | Anwenden von transversalen Kompetenzen Begleiten im Alltag Ermöglichen von Autonomie und Partizipation Arbeiten in einer Organisation und in einem Team | 120 Min. |  | 70 % |
 | 2 | Handeln in spezifischen Begleitsituationen; <br>Unterstützen von Bildung und Entwicklung, Erhalten und Fördern von Lebensqualität | 60 Min. |  | 30 % |
 
-- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -449,7 +449,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 16. Juni 2005<sup>[^10]</sup> über die berufliche Grundbildung Fachfrau Betreuung / Fachmann Betreuung mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 16. Juni 2005<sup>[^12]</sup> über die berufliche Grundbildung Fachfrau Betreuung / Fachmann Betreuung mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 25 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -486,6 +486,8 @@ Diese Verordnung tritt am 1. Januar 2021 in Kraft.
 [^5]: Die Berichtigung vom 22. März 2021 betrifft nur den italienischen Text (AS 2021 161).
 [^6]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^7]: SR 412.101.241
-[^8]: Der Bildungsplan vom 21. August 2020 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
-[^9]: SR 412.101.241
-[^10]: [AS 2005 2913, 2017 7331 Ziff. I 7 und II 7]
+[^8]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^9]: Der Bildungsplan vom 21. August 2020 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^12]: [AS 2005 2913, 2017 7331 Ziff. I 7 und II 7]
