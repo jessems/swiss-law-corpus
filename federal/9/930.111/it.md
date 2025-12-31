@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/348"
 title: "Ordinanza del 19 maggio 2010 sulla sicurezza dei prodotti (OSPro)"
 short: "OSPro"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/348/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2010-348-20220101-it-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/348/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2010-348-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla sicurezza dei prodotti
 
 (OSPro)
 
-del 19 maggio 2010 (Stato 1° gennaio 2022)
+del 19 maggio 2010 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -233,13 +233,13 @@ I seguenti emolumenti sono calcolati in funzione del dispendio di tempo:
 - a. gli emolumenti secondo l’articolo 27;
 - b. gli emolumenti per la designazione e i controlli di organismi di valutazione della conformità secondo gli articoli 24–33 OAccD[^15] in relazione a prodotti conformemente alla presente sezione.
 
-<sup>2</sup> La tariffa oraria ammonta a 200 franchi.
+<sup>2</sup> La tariffa oraria ammonta a 300 franchi.[^16]
 
 <sup>3</sup> Per i controlli urgenti o effettuati al di fuori del normale orario di lavoro può essere riscosso un supplemento fino al 50 per cento dell’emolumento ordinario.
 
 ###### Art. 29 Applicabilità dell’ordinanza generale sugli emolumenti
 
-<sup>1</sup> Se la presente ordinanza non dispone altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^16] sugli emolumenti (OgeEm).
+<sup>1</sup> Se la presente ordinanza non dispone altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^17] sugli emolumenti (OgeEm).
 
 <sup>2</sup> Per i controlli e le decisioni degli organi di controllo secondo l’articolo 20 si applicano per analogia gli articoli 2 e 6–14 OgeEm.
 
@@ -269,33 +269,34 @@ I
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. ordinanza del 12 giugno 1995[^17] sulla sicurezza delle installazioni e degli apparecchi tecnici;
-- 2. ordinanza del DFE del 12 giugno 1995[^18] sulle procedure di valutazione della conformità di apparecchi a gas e dispositivi di protezione individuale;
-- 3. ordinanza del DFE del 16 giugno 2006[^19] concernente gli emolumenti per le installazioni e gli apparecchi tecnici.
+- 1. ordinanza del 12 giugno 1995[^18] sulla sicurezza delle installazioni e degli apparecchi tecnici;
+- 2. ordinanza del DFE del 12 giugno 1995[^19] sulle procedure di valutazione della conformità di apparecchi a gas e dispositivi di protezione individuale;
+- 3. ordinanza del DFE del 16 giugno 2006[^20] concernente gli emolumenti per le installazioni e gli apparecchi tecnici.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^20]
+…[^21]
 
 [^1]: RS 930.11
 [^2]: RS 946.51
 [^3]: Abrogata dall’art. 7 dell’O del 25 ott. 2017 sugli apparecchi a gas, con effetto dal 21 apr. 2018 (RU 2017 5865).
 [^4]: Abrogati dall’art. 7 dell’O del 25 ott. 2017 sugli apparecchi a gas, con effetto dal 21 apr. 2018 (RU 2017 5865).
 [^5]: RS 819.14
-[^6]: [RU 1999 1875, 2000 187 art. 22 cpv. 1 n. 6, 2005 4265, 2008 1785 all. 2 n. 2, 2010 2583 all. 4 n. II 7, 2011 1755 n. III. RU 2016 219 art. 9]. Vedi ora l’O del 25 nov. 2015 (RS 930.112).
+[^6]: [RU 1999 1875, 2000 187 art. 22 cpv. 1 n. 6, 2005 4265, 2008 1785 all. 2 n. 2, 2010 2583 all. 4 cifra II n. 7, 2011 1755 cifra III. RU 2016 219 art. 9]. Vedi ora l’O del 25 nov. 2015 (RS 930.112).
 [^7]: RS 930.116.Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 21 apr. 2018.
-[^8]: [RU 2003 38; 2010 2583 all. 4 n. II 5; 2015 1903 all. 6 n. 6. RU 2016 233 art. 7 cpv. 1]. Vedi ora l’O del 25 nov. 2016 (RS 930.114).
-[^9]: [RU 2003 107; 2010 2583 all n. II 6. RU 2016 227 art. 7]. Vedi ora l’O sui recipienti a pressione del 25 nov. 2015 (RS 930.113).
+[^8]: [RU 2003 38; 2010 2583 all. 4 cifra II n. 5; 2015 1903 all. 6 n. 6. RU 2016 233 art. 7 cpv. 1]. Vedi ora l’O del 25 nov. 2016 (RS 930.114).
+[^9]: [RU 2003 107; 2010 2583 all. cifra II n. 6. RU 2016 227 art. 7]. Vedi ora l’O sui recipienti a pressione del 25 nov. 2015 (RS 930.113).
 [^10]: RS 930.115. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 21 apr. 2018.
 [^11]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 [^12]: RS 822.11
 [^13]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
 [^14]: RS 172.021
 [^15]: RS 946.512
-[^16]: RS 172.041.1
-[^17]: [RU 1995 2770;1996 1867; 2000 187; 2002 853; 2008 1785 all. 2 n. 1]
-[^18]: [RU 1995 2783; 2009 2571]
-[^19]: [RU 2006 2681]
-[^20]: Le mod. possono essere consultate alla RU 2010 2583.
+[^16]: Nuovo testo giusta la cifra I dell’O del 5 dic. 2025, in vigore dal 1° gen. 2026 (RU 2025 815).
+[^17]: RS 172.041.1
+[^18]: [RU 1995 2770;1996 1867; 2000 187; 2002 853; 2008 1785 all. 2 n. 1]
+[^19]: [RU 1995 2783; 2009 2571]
+[^20]: [RU 2006 2681]
+[^21]: Le mod. possono essere consultate alla RU 2010 2583.
