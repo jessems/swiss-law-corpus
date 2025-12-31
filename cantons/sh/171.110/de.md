@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "171.110"
 title: "Geschäftsordnung des Kantonsrates Schaffhausen"
 lang: "de"
-version: "2025-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/171.110/versions/1926/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/171.110/versions/2061/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14019"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäftsordnung des Kantonsrates Schaffhausen \*
 
-Vom 20.12.1999 (Stand 01.01.2025)
+Vom 20.12.1999 (Stand 01.01.2026)
 
 Der Kantonsrat Schaffhausen,
 
@@ -108,7 +108,7 @@ beschliesst:
 <sup>1</sup> Der Kantonsrat wählt für die Amtsdauer folgende ständigen Aufsichtskommissionen: \*
 
 - 1. \* die Geschäftsprüfungskommission (9 Mitglieder) für die Prüfung und Vorberatung der Verwaltungsberichte, der Staatsrechnung und der Voranschläge, des Geschäftsberichts der Kantonalbank sowie anderer Geschäfte, die ihr vom Kantonsrat zugewiesen werden. Der Regierungsrat hat die Geschäftsprüfungskommission zu konsultieren, bevor er festlegt, in welcher Weise er bei privatrechtlich organisierten juristischen Personen, an denen der Kanton eine Mehrheitsbeteiligung hält, die Mitgliedschaftsrechte ausübt. Der Regierungsrat informiert die Geschäftsprüfungskommission regelmässig, frühzeitig und umfassend über die Projekte zur Förderung der Regional- und Standortentwicklung und gibt ihr Auskunft über die Empfänger, Art und Umfang sowie Verwendung der im Rahmen des Wirtschaftsförderungsgesetzes geförderten Projekte. Die Angaben über die Empfänger sowie über den Verwendungszweck sind vertraulich und dürfen nicht veröffentlicht werden
-- 2. \* die Justizkommission (5 Mitglieder) für die Prüfung und Vorberatung des Amtsberichts des Obergerichts und der Beschwerden über das Obergericht, die Vorberatung des Voranschlages des Regierungsrates und der Staatsrechnung, soweit sie die Gerichte betreffen, unter Vorbehalt der Zuständigkeit der Geschäftsprüfungskommission, die Vorberatung der Anträge des Obergerichtes an den Kantonsrat, die Vorbereitung von Wahlen in der Justiz, wenn keiner andern Stelle ein Vorschlagsrecht zusteht, und die Behandlung weiterer Geschäfte, die ihr der Kantonsrat zuweist
+- 2. \* die Justizkommission (5 Mitglieder) für die Prüfung und Vorberatung des Amtsberichts des Obergerichts und der Beschwerden über das Obergericht, die Vorberatung des Voranschlages des Regierungsrates und der Staatsrechnung, soweit sie die Gerichte betreffen, unter Vorbehalt der Zuständigkeit der Geschäftsprüfungskommission, die Vorberatung der Anträge des Obergerichtes an den Kantonsrat, die Vorbereitung von Wahlen in der Justiz, wenn keiner andern Stelle ein Vorschlagsrecht zusteht, die Vorberatung des Tätigkeitsberichts der Ombudsstelle und die Behandlung weiterer Geschäfte, die ihr der Kantonsrat zuweist
 
 <sup>2</sup> Daneben wählt der Kantonsrat für die Amtsdauer folgende weitere ständige Kommissionen:
 
@@ -921,6 +921,7 @@ Abl. 1999, S. 1879
 | 06.11.2023 | 01.01.2025 | § 83 Abs. 1 | geändert | Abl. 2024, S. 9 |
 | 06.11.2023 | 01.01.2025 | § 83 Abs. 2 | eingefügt | Abl. 2024, S. 9 |
 | 06.11.2023 | 01.01.2025 | § 83a | eingefügt | Abl. 2024, S. 9 |
+| 02.12.2024 | 01.01.2026 | § 10 Abs. 1, 2. | geändert | Abl. 06.12.2024, S. 18, Abl. 19.09.2025, S. 12 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -956,6 +957,7 @@ Abl. 1999, S. 1879
 | § 10 Abs. 1 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
 | § 10 Abs. 1, 1. | 11.05.2020 | 01.10.2020 | geändert | Abl. 2020, S. 1627 |
 | § 10 Abs. 1, 2. | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
+| § 10 Abs. 1, 2. | 02.12.2024 | 01.01.2026 | geändert | Abl. 06.12.2024, S. 18, Abl. 19.09.2025, S. 12 |
 | § 10 Abs. 2, 1. | 10.12.2012 | 01.01.2013 | geändert | Abl. 2012, S. 1877 |
 | § 10 Abs. 2, 2. | 10.11.2008 | 01.01.2009 | aufgehoben | Abl. 2008, S. 1663 |
 | § 10 Abs. 2, 2.1 | 06.11.2023 | 01.01.2025 | eingefügt | Abl. 2024, S. 9 |
