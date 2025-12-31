@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "16.1"
 title: "Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger"
 lang: "fr"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/16.1/versions/6379/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/16.1/versions/8274/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5829"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la responsabilité civile des collectivités publiques et de leurs agent
 
 (LResp)
 
-du 16.09.1986 (version entrée en vigueur le 01.07.2015)
+du 16.09.1986 (version entrée en vigueur le 01.01.2026)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -144,6 +144,12 @@ Décrète:
 
 <sup>2</sup> …
 
+<sup>3</sup> Les actions en responsabilité civile médicale dirigées contre les établissements hospitaliers publics sont régies par le code de procédure civile, sous réserve des dispositions suivantes:
+
+- a) les faits sont établis d'office;
+- b) l'action est déposée au lieu du siège de l'établissement hospitalier concerné;
+- c) en première instance, il n'est pas prélevé de frais de procédure.
+
 ###### Art. 19 …
 
 ###### Art. 20 Prétentions d'un tiers – Demande d'indemnité
@@ -153,7 +159,8 @@ Décrète:
 - a) auprès du Conseil d'Etat, ses prétentions contre l'Etat qui dépassent le montant de 10 000 francs, et auprès des Directions du Conseil d'Etat ses prétentions d'un montant inférieur;
 - b) auprès du conseil communal ou du comité de direction, ses prétentions contre la commune ou l'association de communes;
 - c) auprès de l'organe exécutif, ses prétentions contre une autre corporation de droit public;
-- d) auprès de l'organe supérieur, ses prétentions contre un établissement de droit public.
+- d) auprès de l'organe supérieur, ses prétentions contre un établissement de droit public, sous réserve de la lettre e du présent alinéa;
+- e) auprès des tribunaux civils, ses prétentions en responsabilité civile médicale contre les établissements hospitaliers publics.
 
 <sup>2</sup> Si l'organe saisi n'est pas compétent, il transmet d'office la demande à l'autorité compétente.
 
@@ -195,6 +202,10 @@ Décrète:
 - b) au plus tard, dans le délai de dix ans dès le jour où le fait préjudiciable s'est produit.
 
 <sup>2</sup> …
+
+###### Art. 24a Responsabilité civile médicale – Prescription
+
+<sup>1</sup> L'article 24 de la présente loi n'est pas applicable aux actions en responsabilité civile médicale dirigées contre les établissements hospitaliers publics, qui se prescrivent conformément à l'article 60 du code des obligations.
 
 ###### Art. 25 Péremption – Prétention de la collectivité publique
 
@@ -343,6 +354,10 @@ BL/AGS 1986 f 252 / d 258
 | 19.12.2014 | Art. 24 | modifié | 01.07.2015 | 2014_103 |
 | 19.12.2014 | Art. 42 | modifié | 01.07.2015 | 2014_103 |
 | 19.12.2014 | Art. 43 | modifié | 01.07.2015 | 2014_103 |
+| 02.09.2025 | Art. 18 al. 3 | introduit | 01.01.2026 | 2025_068 |
+| 02.09.2025 | Art. 20 al. 1, d) | modifié | 01.01.2026 | 2025_068 |
+| 02.09.2025 | Art. 20 al. 1, e) | introduit | 01.01.2026 | 2025_068 |
+| 02.09.2025 | Art. 24a | introduit | 01.01.2026 | 2025_068 |
 
 # Tableau des modifications – Par article
 
@@ -362,14 +377,18 @@ BL/AGS 1986 f 252 / d 258
 | Art. 18 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 18 | modifié | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 18 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 18 al. 3 | introduit | 02.09.2025 | 01.01.2026 | 2025_068 |
 | Art. 19 | abrogé | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 20 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 20 al. 1, d) | modifié | 02.09.2025 | 01.01.2026 | 2025_068 |
+| Art. 20 al. 1, e) | introduit | 02.09.2025 | 01.01.2026 | 2025_068 |
 | Art. 20a | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 21 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 21 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 23 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 23a | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 24 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 24a | introduit | 02.09.2025 | 01.01.2026 | 2025_068 |
 | Art. 42 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 43 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 
