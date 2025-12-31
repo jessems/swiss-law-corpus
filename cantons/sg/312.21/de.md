@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "312.21"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/248130/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34841"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zum Einführungsgesetz zum Bundesgesetz über die Förderung
 der Ausbildung im Bereich der Pflege
-vom 19. November 2024 (Stand 1. Juli 2024)
+vom 19. November 2024 (Stand 1. Januar 2026)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -95,20 +95,17 @@ c) medizinisch-therapeutische Berufe:
 Art. 3
 
 Mindestanzahl Ausbildungswochen
-a) Form und Zeitpunkt der Festlegung4
+a) Grundsatz*
 
 Das Gesundheitsdepartement legt die Mindestanzahl Ausbildungswochen, die
 ein Betrieb erbringen muss, jeweils für ein Kalenderjahr fest. Als Ausbildungswoche gilt eine Zeiteinheit von fünf Vollzeit-Arbeitstagen.
 1
 
-Es verfügt die Mindestanzahl Ausbildungswochen gegenüber dem Betrieb wenigstens 18 Monate im Voraus.
 2
-
-4
 
 2
 
-In Vollzug ab 1. Dezember 2024.
+…*
 
 312.21
 Fusionieren Betriebe mit einer Ausbildungsverpflichtung, gilt für den fusionierten Betrieb die Summe der Mindestanzahl Ausbildungswochen, die gegenüber den
@@ -118,14 +115,14 @@ Mindestanzahl Ausbildungswochen auf Gesuch hin anpassen, wenn sich die Bemessung
 
 Art. 4
 
-b) Neuaufnahme oder Aufgabe der Betriebstätigkeit5
+b) Neuaufnahme oder Aufgabe der Betriebstätigkeit4
 
 Nimmt ein Listenspital, Pflegeheim oder Spitex-Betrieb seine Tätigkeit im
 Kanton neu auf, wird die Ausbildungsverpflichtung erstmals für das Kalenderjahr
 verfügt, das auf die ersten zwei vollen Betriebsjahre folgt.
 1
 
-Die Ausbildungsverpflichtung wird im Januar des Kalenderjahrs nach Abs. 1 dieser Bestimmung verfügt und gilt für jenes und die zwei nachfolgenden Kalenderjahre.
+Die Ausbildungsverpflichtung wird im Januar des Kalenderjahrs nach Abs. 1 dieser Bestimmung verfügt und gilt für jenes Kalenderjahr.*
 2
 
 Gibt ein Listenspital, Pflegeheim oder Spitex-Betrieb seine Tätigkeit im Kanton
@@ -136,14 +133,14 @@ wird die Ausbildungsverpflichtung im Jahr der Betriebsaufgabe oder der Streichun
 Art. 5
 
 b) Bemessungskriterien
-1. Grundsatz6
+1. Grundsatz5
 
 Die Mindestanzahl Ausbildungswochen bemisst sich nach der Anzahl Vollzeitäquivalente (VZÄ) oder Pflegestunden, dem Normwert und dem Wachstumsfaktor.
 1
 
 Art. 6
 
-2. Vollzeitäquivalente oder Pflegestunden7
+2. Vollzeitäquivalente oder Pflegestunden6
 
 In sachlicher Hinsicht massgebend sind:
 a) für das Listenspital die Anzahl tatsächlicher VZÄ in den Berufen nach Art. 2
@@ -151,13 +148,13 @@ dieses Erlasses. Berücksichtigt werden nur Stellenpensen von Personen, die in
 direktem Kontakt mit Patientinnen und Patienten medizinische, pflegerische,
 therapeutische oder präventive Tätigkeiten ausüben. Stellen im ambulanten
 Bereich werden zur Hälfte angerechnet;
-b) für das Pflegeheim die Anzahl der erforderlichen VZÄ nach Art. 11 der Verordnung über die qualitativen Mindestanforderungen an Pflege und Betreuung in stationären Einrichtungen für Betagte vom 10. November 20158;
+b) für das Pflegeheim die Anzahl der erforderlichen VZÄ nach Art. 11 der Verordnung über die qualitativen Mindestanforderungen an Pflege und Betreuung in stationären Einrichtungen für Betagte vom 10. November 20157;
 1
 
+4
 5
 6
 7
-8
 
 In Vollzug ab 1. Dezember 2024.
 In Vollzug ab 1. Dezember 2024.
@@ -169,25 +166,25 @@ sGS 381.19.
 312.21
 c)
 
-für den Spitex-Betrieb die Anzahl Pflegestunden nach Art. 7 ff. der eidgenössischen Krankenpflege-Leistungsverordnung vom 29. September 19959 (KVGPflegestunden), die er in einem Kalenderjahr im Kanton geleistet hat.
+für den Spitex-Betrieb die Anzahl Pflegestunden nach Art. 7 ff. der eidgenössischen Krankenpflege-Leistungsverordnung vom 29. September 19958 (KVGPflegestunden), die er in einem Kalenderjahr im Kanton geleistet hat.
 
 In zeitlicher Hinsicht massgebend sind:
 a) beim Listenspital die VZÄ gemäss der zum Zeitpunkt des Verfügungserlasses
 vorliegenden aktuellen Krankenhausstatistik;
 b) beim Pflegeheim die erforderlichen VZÄ auf Grundlage der Daten gemäss der
 aktuellen Statistik der sozialmedizinischen Institutionen (SOMED);
-c) beim Spitex-Betrieb die Anzahl KVG-Pflegestunden gemäss Spitex-Statistik,
-die er im Kalenderjahr zwei Jahre vor dem Verfügungserlass geleistet hat.
+c)* beim Spitex-Betrieb die Anzahl KVG-Pflegestunden gemäss der aktuellen
+Spitex-Statistik.
 2
 
-Stimmt ein Betrieb der Verwendung der statistischen Daten nicht zu 10, meldet er
+Stimmt ein Betrieb der Verwendung der statistischen Daten nicht zu 9, meldet er
 die für die Festlegung der VZÄ oder der Pflegestunden benötigten Daten direkt
 ans Gesundheitsdepartement.
 3
 
 Art. 7
 
-3. Normwert11
+3. Normwert10
 
 Der Normwert berechnet sich:
 a) für Listenspitäler nach der Summe der Ausbildungswochen, welche die Listenspitäler in den letzten fünf Kalenderjahren an Betriebsstandorten im
@@ -213,9 +210,9 @@ c) innerhalb der Spitallisten nach den Kategorien:
 
 Der Normwert wird alle fünf Jahre vom Gesundheitsdepartement festgelegt.
 
+8
 9
 10
-11
 
 4
 
@@ -226,14 +223,14 @@ In Vollzug ab 1. Dezember 2024.
 312.21
 Art. 8
 
-4. Wachstumsfaktor12
+4. Wachstumsfaktor11
 
 Der Wachstumsfaktor wird von der Regierung im Anhang zu diesem Erlass festgelegt. Er richtet sich nach den Normwerten in Kantonen mit vergleichbaren Versorgungsstrukturen und nach dem Bedarf an Ausbildungsplätzen gemäss Bedarfsplanung.
 1
 
 Art. 9
 
-c) Berechnungsformel13
+c) Berechnungsformel12
 
 Die Mindestanzahl Ausbildungswochen für einen Betrieb wird wie folgt berechnet:
 a) bei Listenspitälern: Normwert × VZÄ Betrieb × Wachstumsfaktor;
@@ -244,7 +241,7 @@ c) bei Spitex-Betrieben: Normwert × Anzahl Pflegestunden Betrieb × Wachstumsfa
 Art. 10
 
 Kontrolle Ausbildungsverpflichtung
-a) Mitwirkung des Betriebs14
+a) Mitwirkung des Betriebs13
 
 Der Betrieb meldet dem Gesundheitsdepartement innerhalb eines Monats nach
 Aufforderung durch das Gesundheitsdepartement das Total der Ausbildungswochen, die er im vorangegangenen Kalenderjahr erbracht hat.
@@ -260,7 +257,7 @@ Er meldet die Ausbildungswochen je Gesundheitsberuf.
 
 Art. 11
 
-b) Ist-Soll-Vergleich15
+b) Ist-Soll-Vergleich14
 
 Das Gesundheitsdepartement gewichtet die geleisteten Ausbildungswochen nach
 den Gewichtungsfaktoren im Anhang zu diesem Erlass.
@@ -269,10 +266,10 @@ den Gewichtungsfaktoren im Anhang zu diesem Erlass.
 Die Ausbildungsverpflichtung ist erfüllt, wenn die Summe der gewichteten Ausbildungswochen eines Betriebs wenigstens 90 Prozent der Mindestanzahl Ausbildungswochen des Betriebs beträgt.
 2
 
+11
 12
 13
 14
-15
 
 In Vollzug ab 1. Dezember 2024.
 In Vollzug ab 1. Dezember 2024.
@@ -284,7 +281,7 @@ In Vollzug ab 1. Dezember 2024.
 312.21
 Art. 12
 
-Ersatzabgabe16
+Ersatzabgabe15
 
 Die Ersatzabgabe beträgt je fehlende Ausbildungswoche:
 a) für Listenspitäler Fr. 240.–;
@@ -306,7 +303,7 @@ a) Pflicht zur Anerkennung
 
 Ein Ausbildungsverbund, der Beiträge nach Art. 9 des Einführungsgesetzes zum
 Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom
-24. November 202417 beansprucht, benötigt eine Anerkennung durch das Gesundheitsdepartement als beitragsberechtigter Ausbildungsverbund.
+24. November 202416 beansprucht, benötigt eine Anerkennung durch das Gesundheitsdepartement als beitragsberechtigter Ausbildungsverbund.
 1
 
 Art. 14
@@ -316,7 +313,7 @@ b) Voraussetzungen der Anerkennung
 Der Ausbildungsverbund wird als beitragsberechtigt anerkannt, wenn er:
 a) die Voraussetzungen nach Art. 8 des Einführungsgesetzes zum Bundesgesetz
 über die Förderung der Ausbildung im Bereich der Pflege vom 24. November
-202418 erfüllt;
+202417 erfüllt;
 b) seine interne Organisation und die Vertretung nach aussen schriftlich geregelt
 hat;
 c) für sämtliche Ausbildungsplätze der angeschlossenen Betriebe über ein Ausbildungskonzept verfügt.
@@ -335,9 +332,9 @@ die eingereichten Unterlagen und leitet das Gesuch mit einer zustimmenden oder
 ablehnenden Empfehlung ans Gesundheitsdepartement weiter.
 1
 
+15
 16
 17
-18
 
 6
 
@@ -355,7 +352,7 @@ Die Anerkennung ist fünf Jahre gültig.
 
 Das Gesundheitsdepartement kann die Anerkennung entziehen, wenn die Voraussetzungen der Anerkennung nicht mehr erfüllt sind. Der Entzug wegen Nichterfüllen der Voraussetzung nach Art. 8 Bst. c des Einführungsgesetzes zum
 Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom
-24. November 202419 ist erst zulässig, wenn diese Voraussetzung in zwei aufeinanderfolgenden Kalenderjahren nicht erfüllt wurde.
+24. November 202418 ist erst zulässig, wenn diese Voraussetzung in zwei aufeinanderfolgenden Kalenderjahren nicht erfüllt wurde.
 2
 
 Art. 17
@@ -373,7 +370,7 @@ Art. 18
 Beitragsgesuch
 
 Der Ausbildungsverbund beantragt den Beitrag nach Art. 9 des Einführungsgesetzes zum Bundesgesetz über die Förderung der Ausbildung im Bereich der
-Pflege vom 24. November 202420 innerhalb eines Monats nach Aufforderung
+Pflege vom 24. November 202419 innerhalb eines Monats nach Aufforderung
 durch das Gesundheitsdepartement.
 1
 
@@ -397,8 +394,8 @@ des ganzen Kalenderjahrs angeboten, wird der Beitrag nach Abs. 1 dieser Bestimmu
 
 Ein Ausbildungsplatz Pflege entspricht 25 Ausbildungswochen.
 
+18
 19
-20
 
 sGS 312.2.
 sGS 312.2.
@@ -420,10 +417,10 @@ Art. 21
 
 (3.1.3.)
 
-Beitragsverfügung21
+Beitragsverfügung20
 
 Das Gesundheitsdepartement verfügt den Beitrag nach Art. 7 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über die Förderung der Ausbildung im Bereich
-der Pflege vom 24. November 202422 auf Grundlage der Daten nach Art. 10 dieses
+der Pflege vom 24. November 202421 auf Grundlage der Daten nach Art. 10 dieses
 Erlasses.
 1
 
@@ -440,7 +437,7 @@ Ergänzende Bestimmungen zur Beitragsberechtigung
 a) Aufgabe des Wohnsitzes
 
 Die Beitragsberechtigung erlischt auf das Ende der Beitragsperiode, in welcher
-der Wohnsitz im Kanton aufgegeben wird. Vorbehalten bleiben die Bestimmungen des Einführungsgesetzes zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom 24. November 202423 über die Rückforderung von
+der Wohnsitz im Kanton aufgegeben wird. Vorbehalten bleiben die Bestimmungen des Einführungsgesetzes zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom 24. November 202422 über die Rückforderung von
 Beiträgen.
 1
 
@@ -456,9 +453,9 @@ b) während der Ausbildung zur Pflegefachfrau HF oder zum Pflegefachmann HF
 bei einem Ausbildungsbetrieb im Kanton angestellt sind.
 1
 
+20
 21
 22
-23
 
 8
 
@@ -485,8 +482,7 @@ Gesuch um Ausbildungsbeiträge
 a) Eingabetermin und Form
 
 Die Studierende oder der Studierende reicht das Gesuch um Ausbildungsbeiträge
-wenigstens drei Monate vor Beginn des Semesters ein, für das erstmals Beiträge
-beantragt werden.
+vor Beginn des Semesters ein, für das erstmals Beiträge beantragt werden.*
 1
 
 Nach dem Eingabetermin eingereichte Gesuche werden erst für das Semester berücksichtigt, bei dem die Frist nach Abs. 1 dieser Bestimmung eingehalten ist.
@@ -506,7 +502,7 @@ Das Gesuch enthält alle Angaben, die für die Prüfung der Beitragsvoraussetzun
 Das Gesundheitsdepartement stellt im Internet ein Gesuchsformular zur Verfügung, mit dem die benötigten Angaben erfragt werden.
 2
 
-Es kann Belege und Unterlagen verlangen, insbesondere Nachweise über die erforderliche Vorbildung24, den Wohnsitz und das Ausbildungsverhältnis.
+Es kann Belege und Unterlagen verlangen, insbesondere Nachweise über die erforderliche Vorbildung23, den Wohnsitz und das Ausbildungsverhältnis.
 3
 
 Art. 27
@@ -522,7 +518,7 @@ a) die Höhe des Beitragsanspruchs für das erste Semester;
 b) die Höhe des Mindestbeitrags für den restlichen Zeitraum der Ausbildung;
 2
 
-24
+23
 
 Art. 12 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom 24. November 2024, sGS 312.2.
 
@@ -532,7 +528,7 @@ Art. 12 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über die Förderung de
 c)
 
 vertragliche Pflichten der Studierenden oder des Studierenden. Es können
-Pflichten vereinbart werden, die über die Dauer der Ausbildung und die Geltung des Einführungsgesetzes zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom 24. November 202425 hinaus andauern.
+Pflichten vereinbart werden, die über die Dauer der Ausbildung und die Geltung des Einführungsgesetzes zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom 24. November 202424 hinaus andauern.
 
 Wechselt die Studierende oder der Studierende den Studiengang, erlischt die
 Ausbildungsvereinbarung. Das Gesundheitsdepartement kann mit der Studierenden oder dem Studierenden für den neuen Studiengang eine weitere Ausbildungsvereinbarung abschliessen, in der die bisher gewährten Beiträge angemessen berücksichtigt werden.
@@ -543,11 +539,11 @@ Art. 28
 Auszahlungsgesuch
 
 Die Studierende oder der Studierende beantragt die Auszahlung des Beitrags für
-ein Semester wenigstens drei Monate vor Beginn des Semesters.
+ein Semester vor Beginn des Semesters.*
 1
 
-Der Anspruch auf einen Beitrag ist verwirkt, wenn das Auszahlungsgesuch später
-als drei Monate nach Beginn des Semesters eingereicht wird.
+Der Anspruch auf einen Beitrag ist verwirkt, wenn das Auszahlungsgesuch nach
+Beginn des Semesters eingereicht wird.*
 2
 
 Inhalt und Beilagen des Gesuchs richten sich sachgemäss nach Art. 26 dieses Erlasses.
@@ -582,18 +578,16 @@ b) Mindestbeitrag
 Der Mindestbeitrag beträgt beim Vollzeitstudium Fr. 20'000.– je Ausbildungsjahr.
 1
 
-25
+24
 
 10
 
 sGS 312.2.
 
 312.21
-Er wird beim Teilzeitstudium im Ausmass des möglichen Beschäftigungsumfangs
-gekürzt und beträgt:
-a) beim Teilzeitstudium zur Pflegefachfrau HF oder zum Pflegefachmann HF
-(sechs oder acht Semester) Fr. 16'000.–;
-b) beim berufsbegleitenden Studium zur Pflegefachfrau FH oder zum Pflegefachmann FH (acht Semester) Fr. 10'000.–.
+Er wird beim Teilzeitstudium prozentual auf das vom Ausbildungsanbieter vorgegebene Studienpensum gekürzt.*
+a)* …
+b)* …
 2
 
 Art. 32
@@ -605,7 +599,7 @@ Umfang des bewilligten Kredits.
 1
 
 Der variable Beitrag wird nach Art und Dauer der Ausbildung abgestuft und innerhalb des Rahmens von Art. 13 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom 24. November
-202426 im Anhang zu diesem Erlass festgelegt.
+202425 im Anhang zu diesem Erlass festgelegt.
 2
 
 Art. 33
@@ -623,7 +617,7 @@ Art. 34
 (3.3.)
 (3.3.1.)
 
-Frist und Inhalt des Beitragsgesuchs27
+Frist und Inhalt des Beitragsgesuchs26
 
 Wer einen Beitrag zur Unterstützung des Wiedereinstiegs in die Pflege beantragt,
 reicht das Beitragsgesuch vor Beginn des Wiedereinstiegskurses in digitaler Form
@@ -638,29 +632,31 @@ Das Gesuch enthält alle Angaben, die für die Prüfung der Beitragsberechtigung
 benötigt werden. Das Gesundheitsdepartement stellt im Internet ein Gesuchsformular zur Verfügung, mit dem die benötigten Angaben erfragt werden.
 3
 
+Art. 35
+
+Ergänzende Beitragsvoraussetzungen27
+
+Die Teilnahme an einem Wiedereinstiegskurs kann unterstützt werden, wenn der
+Wiedereinstiegskurs:
+a) in der Schweiz durchgeführt wird;
+1
+
+25
 26
 27
 
 sGS 312.2.
 In Vollzug ab 1. Dezember 2024.
+In Vollzug ab 1. Dezember 2024.
 
 11
 
 312.21
-Art. 35
-
-Ergänzende Beitragsvoraussetzungen28
-
-Die Teilnahme an einem Wiedereinstiegskurs kann unterstützt werden, wenn der
-Wiedereinstiegskurs:
-a) in der Schweiz durchgeführt wird;
 b) auf das schweizerische Gesundheitssystem abgestützt ist;
 c) pflegerelevante Inhalte vermittelt.
-1
-
 Art. 36
 
-Gewährung und Auszahlung des Beitrags29
+Gewährung und Auszahlung des Beitrags28
 
 Beiträge werden im Rahmen des bewilligten Kredits nach der Reihenfolge des
 Gesuchseingangs an die beitragsberechtigten Gesuchstellerinnen und Gesuchsteller zugesprochen.
@@ -675,9 +671,9 @@ Art. 37
 
 (3.3.2.)
 
-Beitragsgesuch30
+Beitragsgesuch29
 
-Wer einen Beitrag an eine Massnahme nach Art. 6 Abs. 2 oder Art. 10 des Einführungsgesetzes zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom 24. November 202431 beantragt, reicht das Beitragsgesuch vor
+Wer einen Beitrag an eine Massnahme nach Art. 6 Abs. 2 oder Art. 10 des Einführungsgesetzes zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom 24. November 202430 beantragt, reicht das Beitragsgesuch vor
 der Umsetzung der Massnahme beim Gesundheitsdepartement ein.
 1
 
@@ -686,7 +682,7 @@ Im Beitragsgesuch beschreibt die Gesuchstellerin oder der Gesuchsteller die gepl
 
 Art. 38
 
-Gewährung des Beitrags32
+Gewährung des Beitrags31
 
 Das Gesundheitsdepartement spricht den Beitrag durch Leistungsvereinbarung
 mit der Gesuchstellerin oder dem Gesuchsteller zu.
@@ -694,22 +690,6 @@ mit der Gesuchstellerin oder dem Gesuchsteller zu.
 
 Der bewilligte Kredit wird nach der Reihenfolge des Gesuchseingangs auf die unterstützungswürdigen Beitragsgesuche verteilt.
 2
-
-28
-29
-30
-31
-32
-
-12
-
-In Vollzug ab 1. Dezember 2024.
-In Vollzug ab 1. Dezember 2024.
-In Vollzug ab 1. Dezember 2024.
-sGS 312.2.
-In Vollzug ab 1. Dezember 2024.
-
-312.21
 
 IV. Schlussbestimmungen
 Art. 39
@@ -722,6 +702,19 @@ Die Mindestanzahl Ausbildungswochen für die Jahre 2025 und 2026 werden im
 Januar 2025 verfügt. Massgebend für das Jahr 2025 ist der Wert, den das Gesundheitsdepartement dem Betrieb im Jahr 2024 bereits in Briefform mitgeteilt hat.
 1
 
+28
+29
+30
+31
+
+12
+
+In Vollzug ab 1. Dezember 2024.
+In Vollzug ab 1. Dezember 2024.
+sGS 312.2.
+In Vollzug ab 1. Dezember 2024.
+
+312.21
 Für Institutionen für Menschen mit Behinderung, die Plätze auf der Pflegeheimliste haben, wird erstmals im Januar 2026 für das Jahr 2026 eine Mindestanzahl
 Ausbildungswochen verfügt. Die Mindestanzahl Ausbildungswochen für das Jahr
 2027 wird ebenfalls im Januar 2026 verfügt.
@@ -751,30 +744,145 @@ Bei solchen nachträglich eingereichten Gesuchen kann in der Ausbildungsvereinba
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 3
+Art. 3, Abs. 2
+Art. 4, Abs. 2
+Art. 6, Abs. 2, c)
+Art. 25, Abs. 1
+Art. 28, Abs. 1
+Art. 28, Abs. 2
+Art. 31, Abs. 2
+Art. 31, Abs. 2, a)
+Art. 31, Abs. 2, b)
+Anhang –
 
 Änderungstyp
 Grunderlass
+Artikeltitel geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Inhalt geändert
 
 nGS-Fundstelle
 2024-048
+2025-070
 
 Erlassdatum Vollzugsbeginn
 19.11.2024
 01.07.2024
+09.12.2025
+01.01.2026
+
+2025-070
+2025-070
+2025-070
+2025-070
+2025-070
+2025-070
+2025-070
+2025-070
+2025-070
+2025-070
+
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
 19.11.2024
 01.07.2024
 Erlass
+09.12.2025
+01.01.2026
+Art. 3
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
 
 14
 
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+Art. 3, Abs. 2
+Art. 4, Abs. 2
+Art. 6, Abs. 2, c)
+Art. 25, Abs. 1
+Art. 28, Abs. 1
+Art. 28, Abs. 2
+Art. 31, Abs. 2
+Art. 31, Abs. 2, a)
+Art. 31, Abs. 2, b)
+Anhang –
+
 Änderungstyp
 Grunderlass
+Artikeltitel geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Inhalt geändert
 
 nGS-Fundstelle
 2024-048
+2025-070
+2025-070
+2025-070
+2025-070
+2025-070
+2025-070
+2025-070
+2025-070
+2025-070
+2025-070
+2025-070
 
 312.21
 Anhang
@@ -842,19 +950,7 @@ werden mit dem Faktor 1 gewichtet.
 
 312.21
 
-2.	Höhe der Ausbildungsbeiträge an Studierende für die Ausbildungsjahre 2024 und 2025
-Variabler
-Beitrag
-nach
-Art. 32
-
-Ausbildungsbeitrag 2024
-und 2025
-
-Beitrag
-je
-Semester
-
+2.	Höhe der Ausbildungsbeiträge an Studierende für das Ausbildungsjahr 20261
 Tertiärstufe A
 (Fachhochschule)
 
@@ -884,8 +980,16 @@ Beitrag
 nach
 Art. 32
 
-Ausbildungsbeitrag 2024
-und 2025
+Variabler
+Beitrag
+nach
+Art. 32
+
+Ausbildungsbeitrag
+20261
+
+Ausbildungsbeitrag
+20261
 
 Beitrag
 je
@@ -902,13 +1006,16 @@ beitrag
 nach
 Art. 30
 
+Beitrag
+je
+Semester
+
 Vollzeitstudium (4 Semester)
 
 100 %
 
 Fr. 20'000.– Fr. 5'000.– Fr. 25'000.– Fr. 12'500.–
 
-Vollzeitstudium (6 Semester)
 FaGe EFZ
 
 100 %
@@ -921,10 +1028,6 @@ Quereinsteigende
 
 Fr. 20'000.– Fr. 5'000.– Fr. 25'000.– Fr. 12'500.–
 
-Fr. 0.–
-
-Fr. 20'000.– Fr. 10'000.–
-
 Teilzeitstudium FaGe EFZ
 (6 Semester)
 
@@ -932,12 +1035,32 @@ Teilzeitstudium FaGe EFZ
 
 Fr. 16'000.– Fr. 4'000.– Fr. 20'000.– Fr. 10'000.–
 
-Teilzeitstudium (8 Semester)
+Teilzeitstudium FaGe EFZ
+(5 Semester)2
+
+65 %
+
+Fr. 13'000.– Fr. 3'250.– Fr. 16'250.– Fr. 8'125.–
+
 FaGe EFZ
 
 80 %
 
 Fr. 16'000.–
+
+Fr. 0.–
+
+Fr. 16'000.– Fr. 8'000.–
+
+FaGe EFZ 2
+
+55 %
+
+Fr. 11'000.–
+
+Fr. 0.–
+
+Fr. 11'000.– Fr. 5'500.–
 
 Quereinsteigende
 
@@ -945,10 +1068,38 @@ Quereinsteigende
 
 Fr. 16'000.– Fr. 4'000.– Fr. 20'000.– Fr. 10'000.–
 
+Quereinsteigende 2
+
+55 %
+
+Fr. 11'000.– Fr. 2’750.– Fr. 13'750.– Fr. 6'875.–
+
+FaGe EFZ
+
+70 %
+
+Fr. 14'000.– Fr. 3’500.– Fr. 17'500.– Fr. 8'750.–
+
+Quereinsteigende
+
+70 %
+
+Fr. 14'000.– Fr. 3’500.– Fr. 17'500.– Fr. 8'750.–
+
+Vollzeitstudium (6 Semester)
 Fr. 0.–
 
-Fr. 16'000.– Fr. 8'000.–
+Fr. 20'000.– Fr. 10'000.–
+
+Teilzeitstudium (8 Semester)
+
+Teilzeitstudium modular
+(max. 8 Semester) 2
 
 3. Wachstumsfaktor
 Der Wachstumsfaktor für Spitex-Betriebe beträgt im Jahr 2025 1.2. Er steigt bis ins
 Jahr 2029 jährlich um den Faktor 0.2 bis auf 2.0.
+
+1
+Geändert durch Nachtrag vom 9. Dezember 2025, nGS 2025-070.
+2	Eingefügt durch Nachtrag vom 9. Dezember 2025, nGS 2025-070.
