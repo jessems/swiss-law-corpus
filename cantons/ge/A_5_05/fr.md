@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2025-08-16"
-source: "https://www.lexfind.ch/tolv/255116/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/259943/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 16 août 2025
+Dernières modifications au 1er janvier 2026
 
 Loi sur l’exercice des droits
 politiques
@@ -41,22 +41,27 @@ Dispositions générales
 
 Titularité des droits politiques et rôles électoraux
 
-Art. 1(53) En matière fédérale
+Art. 1(53)
+En matière fédérale
 La titularité des droits politiques en matière fédérale est définie par le droit fédéral.
-Art. 2(80) En matière cantonale
+Art. 2(80)
+En matière cantonale
 La titularité des droits politiques en matière cantonale est définie par l’article 48, alinéa 1, de la constitution de
 la République et canton de Genève, du 14 octobre 2012.
-Art. 3(80) En matière communale
+Art. 3(80)
+En matière communale
 La titularité des droits politiques en matière communale est définie par l’article 48, alinéas 2 et 3, de la
 constitution de la République et canton de Genève, du 14 octobre 2012.
-Art. 4(39) Rôles électoraux
+Art. 4(39)
+Rôles électoraux
 1 Les électeurs et électrices, à l'exception des Suisses de l'étranger, sont inscrits d'office sur les rôles électoraux,
-tenus à jour par l'office cantonal de la population et des migrations(61).
+tenus à jour par l'office cantonal de la population et des migrations (61).
 2 Les Suisses de l’étranger sont inscrits sur un rôle électoral ad hoc tenu à jour par le service des votations et
 élections conformément à la loi fédérale sur les personnes et les institutions suisses à l’étranger, du 26
 septembre 2014.(72)
-3 Les rôles électoraux font autorité pour chaque opération électorale. (72)
-Art. 5(53) Publication du nombre d’électeurs et d’électrices
+3 Les rôles électoraux font autorité pour chaque opération électorale.(72)
+Art. 5(53)
+Publication du nombre d’électeurs et d’électrices
 1 Le Conseil d’Etat constate au début de chaque année, sur la base des rôles électoraux au 31 décembre de
 l’année précédente, le nombre d’électeurs et d’électrices du canton et de chaque commune.
 2 Sur cette base, il détermine, pour le canton et pour chaque commune, le nombre de signatures requis :
@@ -120,7 +125,7 @@ Art. 17(9) Lieu où s’exerce le droit de vote
 1 L’électeur ou l’électrice exerce son droit de vote dans l’arrondissement électoral où il a son domicile politique.
 Suisses de l’étranger
 2 Le Suisse ou la Suissesse de l’étranger exerce son droit de vote conformément à la loi fédérale sur les
-personnes et les institutions suisses à l’étranger, du 26 septembre 2014.(72)
+personnes et les institutions suisses à l’étranger, du 26 septembre 2014. (72)
 Etablissements hospitaliers ou de retraite
 Source SILGENEVE PUBLIC, 2
 
@@ -138,7 +143,7 @@ Art. 18(9) Arrondissements
 1 Le Conseil d’Etat, en accord avec l’autorité communale, fixe la subdivision des communes en arrondissements
 électoraux.
 Locaux
-2 Le service des votations et élections(34), sur proposition de l’autorité communale, désigne un local de vote dans
+2 Le service des votations et élections (34), sur proposition de l’autorité communale, désigne un local de vote dans
 chaque arrondissement électoral.
 
 Chapitre IV
@@ -196,7 +201,7 @@ rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 2 Les listes de candidats doivent porter, sous réserve de l’article 149, le nom d’un candidat au moins et être
 
 accompagnées de l’acceptation écrite de chaque candidat.(88)
-3 Le règlement fixe l’ordre des dépôts des listes.(9)
+3 Le règlement fixe l’ordre des dépôts des listes. (9)
 4 Pour les élections du Grand Conseil, du Conseil d’Etat, du pouvoir judiciaire, de la Cour des comptes, du
 Conseil des Etats et des conseils administratifs communaux, chaque candidat doit indiquer par écrit, outre son
 acceptation prévue par l’alinéa 2 du présent article :(72)
@@ -225,7 +230,7 @@ chancellerie d’Etat, où elles peuvent être consultées par toute personne ma
 disposant des droits politiques cantonaux.(55)
 7 Le candidat doit signer une déclaration autorisant la chancellerie à vérifier auprès des services de l’Etat
 concernés les renseignements qu’il a communiqués. Lorsque la chancellerie constate que des renseignements
-sont erronés, elle complète s’il y a lieu le dossier, après audition du candidat. (23)
+sont erronés, elle complète s’il y a lieu le dossier, après audition du candidat.(23)
 8 Pour toutes les élections à l’exception d’un second tour, le candidat qui ne veut pas être maintenu sur une
 liste doit en informer, par écrit, le service des votations et élections, avant midi au plus tard, 2 jours après le
 dépôt des listes de candidats. Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel, avant
@@ -236,13 +241,13 @@ Art. 25(9)
 
 Présentation des candidats
 Elections au Conseil national
-1 Le droit fédéral règle le mode d’élection au Conseil national.(53)
+1 Le droit fédéral règle le mode d’élection au Conseil national. (53)
 Elections au Conseil des Etats
 2 Les conditions pour le dépôt des listes au Conseil national s’appliquent par analogie au dépôt des listes pour
 le Conseil des Etats.(53)
 Elections cantonales et communales
 3 Les listes pour les élections cantonales, à l’exception d’un second tour, doivent être signées par 50 électeurs
-ou électrices au moins ayant le droit de vote en matière cantonale.(64)
+ou électrices au moins ayant le droit de vote en matière cantonale. (64)
 4 Les listes pour les élections communales, à l’exception d’un second tour, doivent être signées par :
 a) 10 électeurs ou électrices pour les communes jusqu’à 800 habitants;
 b) 15 électeurs ou électrices pour les communes de 801 à 3 000 habitants;
@@ -263,7 +268,7 @@ rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 2 Il ne peut pas retirer sa signature après le dépôt de la liste ou de la prise de position.
 3 Si un électeur a signé plusieurs listes de candidats ou plusieurs prises de position, seule la signature apposée
 
-sur la première liste déposée est valable; les autres sont nulles.(46)
+sur la première liste déposée est valable; les autres sont nulles. (46)
 Art. 27(9) Mandataire
 Les signataires de chaque liste de candidats ou chaque prise de position désignent parmi eux un mandataire
 ainsi qu’un remplaçant, seuls interlocuteurs reconnus par les autorités.
@@ -374,7 +379,7 @@ listes de candidats. Il n’y a pas de droit à l’affichage à un emplacement 
 5 L’autorité compétente fixe les modalités de dépôt des affiches.
 6 L’autorité compétente peut mandater un tiers pour procéder à la répartition, au collage et à l’entretien de
 l’affichage. Elle prend en charge les frais y relatifs.
-7 La commune prend en charge les frais relatifs à l'affichage des élections communales.(66)
+7 La commune prend en charge les frais relatifs à l'affichage des élections communales. (66)
 Source SILGENEVE PUBLIC, 6
 
 rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
@@ -426,13 +431,15 @@ Art. 36(46)
 Art. 37
 Jurés électoraux
 1 Les jurés électoraux sont désignés par les présidents et vice-présidents parmi les électeurs inscrits sur les
-listes des rôles électoraux de l’arrondissement électoral. Le service des votations et élections(34) fixe le nombre
+listes des rôles électoraux de l’arrondissement électoral. Le service des votations et élections (34) fixe le nombre
 des jurés pour chaque scrutin. Chaque local de vote comprend au moins 2 jurés en plus du président et du
 vice-président.(46)
 2 En cas de nécessité, le service des votations et élections (34) est autorisé à désigner et à convoquer directement
 les jurés.
 3 Les jurés électoraux doivent collaborer au bon déroulement du scrutin.
-Art. 38(46) Inscription volontaire
+Art. 38(46)
+
+Inscription volontaire
 
 Source SILGENEVE PUBLIC, 7
 
@@ -456,7 +463,7 @@ b) assurer la police du local de vote;
 c) enregistrer les réclamations des électeurs et, sauf dispositions contraires, se prononcer sur la validité des
 bulletins lors des votations;(66)
 d) organiser le dépouillement des bulletins et la récapitulation des votes lors des votations; (66)
-e) sceller l’urne contenant le matériel électoral et les bulletins des électeurs s’étant rendus au local de vote.(66)
+e) sceller l’urne contenant le matériel électoral et les bulletins des électeurs s’étant rendus au local de vote. (66)
 2 Les décisions de la présidence sont prises à la majorité des membres présents. En cas d’égalité de voix, celle
 du président est prépondérante.
 Art. 42(9) Fonction des jurés
@@ -504,7 +511,7 @@ c) le bulletin officiel spécifique aux élections avec dépouillement par lectu
 vote électronique, répond aux questions faisant l'objet du scrutin. (38)
 Présentation des bulletins de vote
 3 Pour les votations fédérales, cantonales et communales, les bulletins doivent mentionner l’objet et la date de
-l’opération électorale ainsi que le nom de la commune en matière communale.(66)
+l’opération électorale ainsi que le nom de la commune en matière communale. (66)
 Présentation des bulletins électoraux
 4 Les bulletins électoraux doivent mentionner l'objet, la date de l'opération électorale, les indications relatives
 aux candidats, les dénominations de listes et leur numéro d'ordre ainsi que le nom de la commune en matière
@@ -544,7 +551,7 @@ date :(53)
 – les textes soumis à la votation;
 – des explications qui comportent s'il y a lieu, un commentaire des autorités d'une part et des auteurs du
 référendum ou de l’initiative d'autre part;
-– les recommandations du Grand Conseil ou du Conseil municipal.(35)
+– les recommandations du Grand Conseil ou du Conseil municipal. (35)
 2 Le texte soumis à la votation et les explications peuvent cependant leur être remis plus tôt. La chancellerie
 d’Etat publie, sur support électronique et au plus tard 6 semaines avant le jour de la votation, les textes soumis
 à la votation et les explications qui les accompagnent.(70)
@@ -601,7 +608,7 @@ main, pour le vote à l'urne ou par correspondance,
 b) pour les élections avec bulletins des partis, associations ou groupements :
 1° d’un bulletin de parti éventuellement modifié par des inscriptions uniquement manuscrites,
 2° d’un bulletin officiel rempli à la main;(66)
-c) du bulletin officiel spécifique aux élections avec dépouillement par lecture électronique;(66)
+c) du bulletin officiel spécifique aux élections avec dépouillement par lecture électronique; (66)
 d) du bulletin électronique spécifique aux élections pour le vote électronique. (72)
 Art. 57(84) Manière d’exprimer sa volonté
 1 Lors d’une votation, les titulaires des droits politiques expriment leur volonté en cochant, sur le bulletin ou le
@@ -636,7 +643,7 @@ leurs choix en cochant les cases en regard de la personne candidate choisie ou d
 choisies.(84)
 Absence de liste
 3 Si aucune candidature n’a été déposée pour l’élection à une fonction, le Conseil d’Etat fixe une élection
-complémentaire à la majorité relative pour repourvoir les postes vacants.(66)
+complémentaire à la majorité relative pour repourvoir les postes vacants. (66)
 4 Si aucune candidature n’est déposée lors de cette élection complémentaire, le Conseil d’Etat fixe les modalités
 d’élection ou de désignation.(66)
 Vote blanc
@@ -723,8 +730,8 @@ f) si, lors de l'élection au Conseil national, ils ne portent aucun nom des can
 l’arrondissement électoral;
 g) si, lors d'une élection avec dépouillement par lecture électronique, la quantité des cases cochées est
 supérieure à celle des sièges à repourvoir;(66)
-h) si plusieurs bulletins ont été introduits dans une enveloppe de vote, indépendamment du contenu des
-bulletins.(66)
+h) si plusieurs bulletins pour l’élection d’une même fonction ou pour une même votation ont été introduits
+dans une enveloppe de vote, indépendamment du contenu des bulletins. (93)
 2 Les bulletins électroniques sont nuls s'ils ne peuvent être correctement lus.
 Art. 65
 Nullité des suffrages
@@ -747,7 +754,7 @@ blanc celui qui n'indique pas au moins le nom d'un candidat ou d'une liste.
 3 Lors d'une votation, le vote d'un électeur est comptabilisé, pour chaque question posée, comme vote blanc :
 a) lorsqu’aucune case n'est cochée sur le bulletin ou le bulletin électronique relativement à la question posée;
 b) lorsque la case « oui » et la case « non » sont cochées;
-c) lorsque les deux cases concernant la question subsidiaire sont cochées;(46)
+c) lorsque les deux cases concernant la question subsidiaire sont cochées; (46)
 d) lorsque les deux cases concernant le choix de la variante en matière d’assainissement financier sont
 cochées.(51)
 4 Lors du premier tour des élections au système majoritaire, les bulletins blancs sont considérés comme
@@ -780,7 +787,7 @@ Art. 68(46) Dépouillement centralisé des élections
 1 Le dépouillement des élections s’effectue de manière centralisée.
 2 Le dépouillement des votes par correspondance peut se faire de manière anticipée le dimanche du scrutin,
 sous le contrôle de la commission électorale centrale.(66)
-3 Le Conseil d’Etat fixe par voie réglementaire la procédure et l’organisation du dépouillement.(66)
+3 Le Conseil d’Etat fixe par voie réglementaire la procédure et l’organisation du dépouillement. (66)
 Art. 69(46) Indemnités
 Le Conseil d’Etat détermine par voie réglementaire les conditions et les montants des indemnités qui sont
 susceptibles d’être versées aux jurés et aux supports qui participent à la préparation des opérations électorales
@@ -818,8 +825,11 @@ Si une irrégularité viciant le résultat général d’une opération élector
 Conseil d’Etat, celui-ci ordonne qu’il soit procédé à un nouveau scrutin dans le ou les arrondissements
 électoraux intéressés.
 
-Chapitre XIA Contrôle
+Chapitre XIA
+
 (38)
+
+Contrôle
 
 Art. 75A(38) Commission électorale centrale
 1 Les opérations électorales sont contrôlées par une commission électorale centrale. La loi sur les commissions
@@ -924,7 +934,7 @@ Art. 83A(46) Participation aux frais
 1 Lorsque le service des votations et élections ou l’office cantonal de la population et des migrations (61) effectue
 des prestations en faveur d’autres entités, ces prestations peuvent être facturées.
 2 Les frais du dépouillement centralisé relatif aux élections communales sont facturés aux communes. (66)
-3 Le Conseil d’Etat fixe par voie réglementaire le tarif de ces prestations.(66)
+3 Le Conseil d’Etat fixe par voie réglementaire le tarif de ces prestations. (66)
 Source SILGENEVE PUBLIC, 15
 
 rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
@@ -1015,7 +1025,7 @@ c) soumettre à l’approbation préalable du service des votations et élection
 à recevoir les signatures;(16)
 d) pour une initiative, mentionner sur chaque liste de signatures les noms et adresses d’au moins :
 1° 9 électeurs autorisés à la retirer lors d’une initiative cantonale,
-2° 5 électeurs autorisés à la retirer lors d’une initiative municipale.(7)
+2° 5 électeurs autorisés à la retirer lors d’une initiative municipale. (7)
 2 Dans le cas d’une initiative, la liste peut contenir un bref exposé des motifs.
 Art. 86A(53) Nombre de signatures
 1 Pour déterminer le nombre de signatures nécessaires à l’aboutissement d’une initiative ou d’un référendum,
@@ -1047,7 +1057,7 @@ Les auteurs de l’initiative ou du référendum peuvent remettre des listes de 
 et élections(40) et aux mairies pour être tenues à la disposition des électeurs.
 Art. 89(53) Dépôt des listes
 1 Le dépôt des listes peut être effectué au service des votations et élections en trois fois pour les initiatives
-populaires et en deux fois pour les demandes de référendum, par le mandataire ou son remplaçant.(74)
+populaires et en deux fois pour les demandes de référendum, par le mandataire ou son remplaçant. (74)
 2 Le service des votations et élections procède à un comptage intermédiaire des signatures valides après le
 dépôt partiel. Il communique ensuite le résultat au mandataire ou à son remplaçant. (74)
 3 Le service des votations et élections peut facturer au mandataire ou à son remplaçant les frais effectifs
@@ -1061,7 +1071,7 @@ officielle.(74)
 7 Pour une initiative populaire communale, le délai court dès la publication du lancement dans la Feuille d’avis
 officielle.(74)
 8 Pour un référendum communal, le délai court dès l’affichage de la délibération dans la commune, selon l’article
-28 de la loi sur l’administration des communes, du 13 avril 1984.(74)
+28 de la loi sur l’administration des communes, du 13 avril 1984. (74)
 9 Si le délai expire un samedi, un dimanche ou un jour férié, l’échéance est reportée au prochain jour ouvrable. (74)
 Source SILGENEVE PUBLIC, 17
 
@@ -1089,14 +1099,14 @@ a) elles proviennent d’électeurs non inscrits dans le canton ou la commune;
 b) elles proviennent d’électeurs dont l’identité ne peut être déterminée;
 c) elles proviennent d’électeurs dont la signature a été obtenue par un procédé réprimé par la loi;
 d) elles ne proviennent pas de l’électeur concerné;
-e) les informations exigées par l’article 87, alinéa 1, lettre c, sont incomplètes ou erronées.(46)
+e) les informations exigées par l’article 87, alinéa 1, lettre c, sont incomplètes ou erronées. (46)
 4 Quand un électeur a signé plusieurs fois, il n’est tenu compte que d’une seule signature.
 5 L’électeur ou l’électrice est considéré comme inscrit dans le canton ou la commune lorsqu’il a été inscrit dans
 le rôle électoral concerné à un moment quelconque pendant le délai de récolte des signatures du référendum
 ou de l’initiative.(39)
 Consultation
 6 Les tiers n’ont pas accès aux listes de signatures. En cas d’invalidation d’une signature, le mandataire ou son
-remplaçant peut consulter les listes de signatures déposées.(46)
+remplaçant peut consulter les listes de signatures déposées. (46)
 Destruction
 7 Après l’expiration du délai de recours ou après une décision judiciaire entrée en force, les listes de signatures
 sont détruites.(46)
@@ -1145,7 +1155,7 @@ nombre de suffrages est acceptée.(76)
 Initiative
 3 L'initiative est acceptée lorsqu'elle réunit la majorité absolue des suffrages, soit le nombre immédiatement
 supérieur à la moitié du total des votes valables.(76)
-4 Dans le cas d’une votation où un contre-projet est opposé à une initiative, le projet qui a obtenu le plus grand
+4 Dans le cas d’une votation où un contreprojet est opposé à une initiative, le projet qui a obtenu le plus grand
 nombre de suffrages à la question subsidiaire est accepté pour autant que la majorité requise à l’alinéa 2 ait
 été obtenue. En cas d’égalité à la question subsidiaire, le projet qui a obtenu le plus grand nombre de suffrages
 est accepté.(76)
@@ -1215,7 +1225,7 @@ Art. 106 Incompatibilité pour cause de parenté
 administratif : des conjoints, des partenaires enregistrés, des parents en ligne directe, des frères et des sœurs,
 ainsi que des personnes alliées au premier degré.(90)
 2 En cas d’incompatibilité, la personne candidate ayant obtenu le plus de suffrages est élue. (90)
-3 En cas d’égalité de voix, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat.(64)
+3 En cas d’égalité de voix, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat. (64)
 4 Le Conseil d’Etat déclare d’office démissionnaire la conseillère ou le conseiller administratif qui se trouve dans
 un cas d’inéligibilité ou d’incompatibilité et qui n’a pas de soi-même démissionné.(90)
 
@@ -1394,7 +1404,7 @@ Le dépouillement s’opère par les scrutateurs désignés conformément à la 
 Conseil de la République et canton de Genève, du 13 septembre 1985.
 Art. 129(17) Publication des résultats
 Le Conseil d’Etat publie dans la Feuille d’avis officielle les résultats de l’élection.
-[Art. 130, 131, 132, 133, 134, 135, 136, 137, 138] (73)
+[Art. 130, 131, 132, 133, 134, 135, 136, 137, 138](73)
 Art. 139(73) Election complémentaire
 1 Lorsque, dans un groupe professionnel, le nombre de juges s’avère insuffisant, en raison soit de nombreux
 sièges vacants, soit d’une augmentation importante du nombre de litiges, le Tribunal des prud’hommes en
@@ -1410,7 +1420,7 @@ rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 1 Le juge prud’homme, le juge conciliateur ou le juge conciliateur-assesseur du Tribunal des prud’hommes qui
 
 ne satisfait plus aux conditions définies aux articles 5, 5A, 6 et 10 de la loi sur l’organisation judiciaire, du 26
-septembre 2010, en avise aussitôt la présidence du Tribunal des prud’hommes.(89)
+septembre 2010, en avise aussitôt la présidence du Tribunal des prud’hommes. (89)
 2 Le Tribunal des prud’hommes informe d’office et sans délai la commission de gestion du pouvoir judiciaire des
 cas de fin de fonction dont il a connaissance.(89)
 3 La commission de gestion du pouvoir judiciaire informe l’intéressé que sa fonction prend fin immédiatement.
@@ -1538,7 +1548,7 @@ du 17 décembre 1976.
 § 2 Grand Conseil
 Art. 168(53) Mode et date
 L’élection des députés au Grand Conseil a lieu, conformément aux articles 54 et 81 de la constitution de la
-République et canton de Genève, du 14 octobre 2012, au cours de la période allant du 1er mars au 30 avril.
+République et canton de Genève, du 14 octobre 2012, au cours de la période allant du 1 er mars au 30 avril.
 Art. 169(2)
 Art. 170 Inéligibilité
 Le Grand Conseil prononce d’office la démission d’un député qui se trouve dans un cas d’inéligibilité et qui ne
@@ -1733,10 +1743,10 @@ d'Etat présente un rapport au Grand Conseil sur la mise en œuvre de l'article 
 source).(69)
 Modifications du 4 novembre 2016
 6 Dès l’entrée en vigueur de la loi 11841 du 4 novembre 2016, l’article 60, alinéa 8, mentionné aux alinéas 3 à
-5 de la présente disposition, est remplacé par l’article 60B, alinéa 1.(72)
+5 de la présente disposition, est remplacé par l’article 60B, alinéa 1. (72)
 Modification du 25 novembre 2016
 7 Les modifications découlant de la loi 11958 du 25 novembre 2016 s’appliquent pour la première fois aux
-élections générales organisées en 2017 pour le mandat débutant le 1er janvier 2018 ainsi qu’à l’ensemble des
+élections générales organisées en 2017 pour le mandat débutant le 1 er janvier 2018 ainsi qu’à l’ensemble des
 opérations préalables nécessaires à leur organisation.(73)
 8 Les modifications relatives à la fonction des conciliateurs et des conciliateurs-assesseurs du Tribunal des
 prud’hommes apportées par la loi précitée ne sont pas applicables aux conciliateurs et aux conciliateursassesseurs en activité lors de son entrée en vigueur.(73)
@@ -2227,6 +2237,7 @@ n.t. : paragraphe 5 de la section 2 du
 chap. II du titre II, 115, 116 (note), 116/1,
 117, 119A/2;
 a. : 119
+n.t. : 64/1h
 
 31.08.2021
 
@@ -2263,5 +2274,7 @@ a. : 119
 
 01.07.2025
 16.08.2025
+
+01.01.2026
 
 Source SILGENEVE PUBLIC, 33
