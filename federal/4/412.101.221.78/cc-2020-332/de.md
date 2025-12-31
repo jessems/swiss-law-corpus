@@ -4,8 +4,8 @@ sr: "412.101.221.78"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/332"
 title: "Verordnung des SBFI vom 15. April 2020 über die berufliche Grundbildung Kältesystem-Monteurin/Kältesystem-Monteur mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2025-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/332/20250108/de/xml/fedlex-data-admin-ch-eli-cc-2020-332-20250108-de-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/332/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2020-332-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Kältesystem-Monteurin/Kältesystem-Monteur <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 15. April 2020 (Stand am 8. Januar 2025)
+vom 15. April 2020 (Stand am 1. Januar 2026)
 
 | 47806 | Kältesystem-Monteurin EFZ / Kältesystem-Monteur EFZ |
 |---|---|
@@ -144,7 +144,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -174,7 +174,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -185,7 +185,7 @@ Der Bildungsplan hat folgenden Inhalt:
   - 1. dem Berufsbild;
   - 2. der Übersicht über die Handlungskompetenzbereiche und die Handlungskompetenzen;
   - 3. dem Anforderungsniveau des Berufes.
-- b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus; dabei führt er auch die für die Verwendung von Stoffen und Zubereitungen erforderlichen Fähigkeiten und Kenntnisse nach der Verordnung des UVEK vom 28. Juni 2005[^8] über die Fachbewilligung für den Umgang mit Kältemitteln (VFB-K) genauer aus.
+- b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus; dabei führt er auch die für die Verwendung von Stoffen und Zubereitungen erforderlichen Fähigkeiten und Kenntnisse nach der Verordnung des UVEK vom 28. Juni 2005[^9] über die Fachbewilligung für den Umgang mit Kältemitteln (VFB-K) genauer aus.
 - c. Er bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
 
 <sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität mit Angabe der Bezugsquelle.
@@ -200,7 +200,7 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 - b. gelernte Kältemonteurin oder gelernter Kältemonteur mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
 - c. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Kältesystem-Monteurin EFZ und des Kältesystem-Monteurs EFZ und mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
 - d. einschlägiger Abschluss der höheren Berufsbildung;
-- e.[^9] einschlägiger Hochschulabschluss mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet.
+- e.[^10] einschlägiger Hochschulabschluss mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet.
 
 ###### Art. 11 Höchstzahl der Lernenden
 
@@ -285,7 +285,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3 | Rückbauen und Entsorgen von Kältesystemen | 30 Min. | 10 % |
 | .. |  |  |  |
 
-- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^10] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^11] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^12].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -383,7 +383,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 4. November 2011[^11] über die berufliche Grundbildung Kältesystem-Monteurin/Kältesystem-Monteur mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 4. November 2011[^13] über die berufliche Grundbildung Kältesystem-Monteurin/Kältesystem-Monteur mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 25 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -403,8 +403,10 @@ Diese Verordnung tritt am 1. Januar 2021 in Kraft.
 [^4]: SR 822.115
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
-[^7]: Der Bildungsplan vom 15. April 2020 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^8]: SR 814.812.38
-[^9]: Die Berichtigung vom 8. Jan. 2025 betrifft nur den französischen Text (AS 2025 5).
-[^10]: SR 412.101.241
-[^11]: [AS 2011 6121; 2017 7331 Ziff. I 128 und II 128]
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^8]: Der Bildungsplan vom 15. April 2020 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^9]: SR 814.812.38
+[^10]: Die Berichtigung vom 8. Jan. 2025 betrifft nur den französischen Text (AS 2025 5).
+[^11]: SR 412.101.241
+[^12]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^13]: [AS 2011 6121; 2017 7331 Ziff. I 128 und II 128]
