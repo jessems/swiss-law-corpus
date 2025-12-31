@@ -4,8 +4,8 @@ sr: "412.101.221.28"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/481"
 title: "Ordonnance du SEFRI du 26 mai 2010 sur la formation professionnelle initiale de créatrice de tissu/créateur de tissu avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/481/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-481-20180101-fr-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/481/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-481-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<sup>[^1]</sup> <br>sur la formation professionnelle initiale<br>de créatrice de tissu/créateur de tissu avec certificat fédéral de capacité (CFC)[^2]*
 
-du 26 mai 2010 (État le 1<sup>er</sup> janvier 2018)
+du 26 mai 2010 (État le 1<sup>er</sup> janvier 2026)
 
 | 25805 | Créatrice de tissu CFC/Créateur de tissu CFC Gewebegestalterin EFZ/Gewebegestalter EFZ Creatrice di tessuti AFC/Creatore di tessuti AFC |
 |---|---|
@@ -128,13 +128,13 @@ Le plan de formation:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
-###### Art. 12 Exigences posées aux formateurs[^10]
+###### Art. 12 Exigences posées aux formateurs[^11]
 
-Les personnes suivantes remplissent les exigences qui sont posées aux formateurs:[^11]
+Les personnes suivantes remplissent les exigences qui sont posées aux formateurs:[^12]
 
 - a. les créateurs de tissu CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - b. les créateurs en tissage qualifiés justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
@@ -144,25 +144,25 @@ Les personnes suivantes remplissent les exigences qui sont posées aux formateur
 
 ###### Art. 13 Nombre maximal de personnes en formation
 
-<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent assurer la formation d’une personne.[^12]
+<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent assurer la formation d’une personne.[^13]
 
-<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.[^13]
+<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.[^14]
 
-<sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité ou d’une qualification équivalente dans le domaine de la personne en formation.[^14]
+<sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité ou d’une qualification équivalente dans le domaine de la personne en formation.[^15]
 
-<sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.[^15]
+<sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.[^16]
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation, rapport de formation et dossier des prestations[^16]
+# Section 7 Dossier de formation, rapport de formation et dossier des prestations[^17]
 
-###### Art. 14[^17] Dossier de formation
+###### Art. 14[^18] Dossier de formation
 
 <sup>1</sup> Pendant la formation à la pratique professionnelle, la personne en formation tient un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants concernant les compétences opérationnelles à acquérir.
 
 <sup>2</sup> Au moins une fois par semestre, le formateur contrôle et signe le dossier de formation. Il en discute avec la personne en formation au moins une fois par semestre.
 
-###### Art. 14a[^18] Rapport de formation
+###### Art. 14a[^19] Rapport de formation
 
 <sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
@@ -172,11 +172,11 @@ Les personnes suivantes remplissent les exigences qui sont posées aux formateur
 
 <sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
-###### Art. 15 Dossier des prestations fournies dans la formation scolaire et dans la formation initiale en école[^19]
+###### Art. 15 Dossier des prestations fournies dans la formation scolaire et dans la formation initiale en école[^20]
 
 Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
-###### Art. 16 Dossier des prestations fournies dans les cours interentreprises[^20]
+###### Art. 16 Dossier des prestations fournies dans les cours interentreprises[^21]
 
 <sup>1</sup> Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme de contrôles de compétence effectués conformément au plan de formation.
 
@@ -193,8 +193,8 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 - c.
   dans un autre cadre que celui d’une filière de formation réglementée et qui:
   - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
-  - 2.[^21] a effectué 3 ans au minimum de cette expérience professionnelle dans le domaine d’activité des créateurs de tissu CFC, et
-  - 3.[^22] démontre qu’elle satisfait aux exigences des procédures de qualification.
+  - 2.[^22] a effectué 3 ans au minimum de cette expérience professionnelle dans le domaine d’activité des créateurs de tissu CFC, et
+  - 3.[^23] démontre qu’elle satisfait aux exigences des procédures de qualification.
 
 ###### Art. 18 Objet des procédures de qualification
 
@@ -208,7 +208,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique d’une durée de 60 à 80 heures sous la forme d’un travail pratique individuel (TPI). Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^23].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^24] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^25].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -237,7 +237,7 @@ La note d’expérience correspond à la moyenne, arrondie à la première déci
 - a. l’enseignement des connaissances professionnelles;
 - b. les cours interentreprises.
 
-<sup>4</sup> La note de l’enseignement des connaissances professionnelles résulte de la moyenne, arrondie à une note entière ou à une demi-note, des 6 notes correspondantes des bulletins semestriels.[^24]
+<sup>4</sup> La note de l’enseignement des connaissances professionnelles résulte de la moyenne, arrondie à une note entière ou à une demi-note, des 6 notes correspondantes des bulletins semestriels.[^26]
 
 <sup>5</sup> La note des cours interentreprises correspond à la moyenne, arrondie à une note entière ou à une demi‑note, des notes des contrôles de compétence.
 
@@ -276,7 +276,7 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 - a. la note globale;
 - b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 22, al. 1, la note d’expérience.
 
-# Section 10 Développement de la qualité et organisation[^25]
+# Section 10 Développement de la qualité et organisation[^27]
 
 ###### Art. 24
 
@@ -286,7 +286,7 @@ La Commission suisse pour le développement de la profession et la qualité de l
 
 - a. trois à cinq représentants de l’Union pour le tissage artisanal;
 - b. deux à trois représentants des enseignants des connaissances professionnelles;
-- c. au moins un représentant de la Confédération et au moins un représentant des cantons.[^26]
+- c. au moins un représentant de la Confédération et au moins un représentant des cantons.[^28]
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
@@ -300,7 +300,7 @@ Elle est chargée des tâches suivantes:
 - b. demander à l’organisation du monde du travail compétente de proposer au SEFRI des modifications de la présente ordonnance, pour autant que les développements constatés requièrent une adaptation de cette dernière;
 - c. proposer à l’organisation du monde du travail compétente de modifier le plan de formation, pour autant que les développements constatés requièrent une adaptation de ce dernier;
 - d. prendre position sur les instruments de validation des acquis de l’expérience;
-- e. prendre position sur les instruments servant à promouvoir la qualité de la formation professionnelle initiale, en particulier sur les dispositions d’exécution relatives aux procédures de qualification.[^27]
+- e. prendre position sur les instruments servant à promouvoir la qualité de la formation professionnelle initiale, en particulier sur les dispositions d’exécution relatives aux procédures de qualification.[^29]
 
 # Section 11 Dispositions finales
 
@@ -308,8 +308,8 @@ Elle est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 8 décembre 1999 concernant l’apprentissage et l’examen de fin d’apprentissage de créateur en tissage[^28];
-- b. le programme d’enseignement professionnel du 8 décembre 1999 pour les créateurs en tissage[^29].
+- a. le règlement du 8 décembre 1999 concernant l’apprentissage et l’examen de fin d’apprentissage de créateur en tissage[^30];
+- b. le programme d’enseignement professionnel du 8 décembre 1999 pour les créateurs en tissage[^31].
 
 ###### Art. 26 Dispositions transitoires
 
@@ -317,7 +317,7 @@ Sont abrogés:
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2015 l’examen de fin d’apprentissage de créateur en tissage verront leurs prestations appréciées selon l’ancien droit.
 
-###### Art. 26a[^30] Dispositions transitoires concernant la modification du 11 septembre 2017
+###### Art. 26a[^32] Dispositions transitoires concernant la modification du 11 septembre 2017
 
 <sup>1</sup> Les personnes qui ont commencé leur formation de créateur de tissu CFC avant l’entrée en vigueur de la modification du 11 septembre 2017 l’achèvent selon l’ancien droit, mais au plus tard le 31 décembre 2022.
 
@@ -337,25 +337,27 @@ Sont abrogés:
 [^6]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
 [^7]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
 [^8]: Abrogé par le ch. I de l’O du SEFRI du 11 sept. 2017, avec effet au 1er janv. 2018 (RO 2017 4869).
-[^9]: RS 412.101.241
-[^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
 [^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
 [^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
 [^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
-[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869 5135).
-[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
+[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
+[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869 5135).
 [^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
 [^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
-[^18]: Introduit par le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
-[^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
+[^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
+[^19]: Introduit par le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
 [^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
 [^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
 [^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
-[^23]: RS 412.101.241
-[^24]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
-[^25]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
+[^23]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
+[^24]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^25]: RS 412.101.241
 [^26]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
 [^27]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
-[^28]: FF 2000 1692
-[^29]: FF 2000 1692
-[^30]: Introduit par le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
+[^28]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
+[^29]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
+[^30]: FF 2000 1692
+[^31]: FF 2000 1692
+[^32]: Introduit par le ch. I de l’O du SEFRI du 11 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4869).
