@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/702"
 title: "Ordonnance du 31 octobre 2018 concernant le système d'information sur les antibiotiques en médecine vétérinaire (O-SI ABV)"
 short: "O-SI ABV"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-702-20240101-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-702-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>concernant le système d’information sur les antibiotiques en m
 
 (O-SI ABV)
 
-du 31 octobre 2018 (État le 1<sup>er</sup> janvier 2024)
+du 31 octobre 2018 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -279,7 +279,7 @@ Annexe
 #### 2.1.2 Unité d’élevage d’animaux de rente à laquelle l’antibiotique a été remis ou dans laquelle l’antibiotique a été administré aux animaux
 
 - 1. Nom et adresse
-- 2 Numéro BDTA ou, à défaut, numéro SI ABV
+- 2. Numéro BDTA ou numéro du Registre des entreprises et des établissements (numéro REE) ou, à défaut, numéro SI ABV
 
 #### 2.1.3 Traitement d’un groupe d’animaux par voie orale
 
@@ -350,7 +350,7 @@ Annexe
 
 ##### 2.1.6.1 Animal auquel l’antibiotique sera administré
 
-- 1. Espèce animale
+- 1. Catégorie d’utilisation
 
 ##### 2.1.6.2 Données sur la prescription, la remise et l’utilisation de l’antibiotique
 
@@ -358,6 +358,12 @@ Annexe
 - 2. Date de remise
 - 3. Dénomination de la préparation
 - 4. Quantité remise
+- 5. Indication
+- 6.
+  Au moins deux des trois informations suivantes:
+  - – dosage par animal et par jour
+  - – nombre d’animaux traités
+  - – nombre de jours de traitement
 
 #### 2.1.7 Données comparatives
 
