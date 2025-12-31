@@ -4,8 +4,8 @@ sr: "412.101.220.38"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/545"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> septembre 2018 sur la formation professionnelle initiale de technologue en textile avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/545/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2018-545-20240401-fr-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/545/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-545-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale de <br>technologue en textile <br>avec certificat fédéral de capacité (CFC)
 
-du 1<sup>er</sup> septembre 2018 (État le 1<sup>er</sup> avril 2024)
+du 1<sup>er</sup> septembre 2018 (État le 1<sup>er</sup> janvier 2026)
 
-| 26311 | Technologue en textile CFCTextiltechnologin EFZ/Textiltechnologe EFZTecnologa tessile AFC/Tecnologo tessile AFC |
+| 26311 | Technologue en textile CFC Textiltechnologin EFZ/Textiltechnologe EFZ Tecnologa tessile AFC/Tecnologo tessile AFC |
 |---|---|
 | Technologue en textile CFC Textiltechnologin EFZ/Textiltechnologe EFZ Tecnologa tessile AFC/Tecnologo tessile AFC |  |
 | 26312 | Création/Design/Design |
@@ -175,7 +175,7 @@ La formation à la pratique professionnelle s’étend sur toute la durée de la
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école. Les cantons peuvent admettre des langues d’enseignement supplémentaires.
 
@@ -218,19 +218,19 @@ Les cours interentreprises comprennent:
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^7] de l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] de l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
 Le plan de formation:
 
-- a.
+-
   contient le profil de qualification; celui-ci comprend:
   - 1. le profil de la profession,
   - 2. la vue d’ensemble des domaines de compétences opérationnelles et des compétences opérationnelles, et
   - 3. le niveau d’exigences de la profession;
-- b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement,
-- c. définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
+- détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement,
+- définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
 
 <sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, avec indication des sources.
 
@@ -298,9 +298,9 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 - b. dans une institution de formation accréditée par le canton, ou
 - c.
   dans un autre cadre que celui d’une filière de formation réglementée et qui:
-  - 1. a acquis l’expérience professionnelle nécessaire visée à l’art. 32 OFPr,
-  - 1. a effectué 3 ans au minimum de cette expérience dans le domaine d’activité des technologues en textile CFC, et
-  - 1. démontre qu’elle satisfait aux exigences des procédures de qualification.
+  - a acquis l’expérience professionnelle nécessaire visée à l’art. 32 OFPr,
+  - a effectué 3 ans au minimum de cette expérience dans le domaine d’activité des technologues en textile CFC, et
+  - démontre qu’elle satisfait aux exigences des procédures de qualification.
 
 ###### Art. 17 Objet
 
@@ -345,7 +345,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Planification et préparation des travaux liés aux processus de production textile Analyse et contrôle des matières liées aux processus de production textile Mise en œuvre des processus de production textile | 60 min |  | 30 % |
 | 2 | Domaine de compétences opérationnelles spécifique à l’orientation | 120 min |  | 70 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -371,8 +371,8 @@ La note globale correspond à la moyenne, arrondie à la première décimale, de
 
 La note d’expérience correspond à la moyenne, arrondie à la première décimale, des notes concernant:
 
-- a. formation à la pratique professionnelle: 50 %
-- b. enseignement des connaissances professionnelles: 50 %;
+- formation à la pratique professionnelle: 50 %
+- enseignement des connaissances professionnelles: 50 %;
 
 <sup>4</sup> La note de la formation à la pratique professionnelle correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 5 notes des contrôles de compétence.
 
@@ -442,7 +442,7 @@ La composition doit également:
 
 Elle est chargée des tâches suivantes:
 
-- a. examiner la présente ordonnance et le plan de formation au moins tous les 5 ans en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
+- examiner la présente ordonnance et le plan de formation au moins tous les 5 ans en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
 - b. identifier les développements qui requièrent une modification de l’ordonnance et demander à l’organisation du monde du travail compétente de proposer au SEFRI les modifications voulues;
 - c. identifier les développements qui requièrent une adaptation du plan de formation et proposer à l’organisation du monde du travail compétente d’effectuer les adaptations voulues;
 - d. prendre position sur les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives à la procédure de qualification avec examen final.
@@ -461,9 +461,9 @@ Elle est chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’autres actes
 
-<sup>1</sup> L’ordonnance du SEFRI du 6 décembre 2006 sur la formation professionnelle initiale de technologue en textile avec certificat fédéral de capacité (CFC)[^9] est abrogée.
+<sup>1</sup> L’ordonnance du SEFRI du 6 décembre 2006 sur la formation professionnelle initiale de technologue en textile avec certificat fédéral de capacité (CFC)[^11] est abrogée.
 
-<sup>2</sup> Le règlement de l’Office fédéral de la formation professionnelle et de la technologie du 19 mai 1999 sur l’organisation des cours professionnels intercantonaux pour les apprentis de l’industrie textile et de l’habillement en Suisse alémanique[^10] est abrogé.
+<sup>2</sup> Le règlement de l’Office fédéral de la formation professionnelle et de la technologie du 19 mai 1999 sur l’organisation des cours professionnels intercantonaux pour les apprentis de l’industrie textile et de l’habillement en Suisse alémanique[^12] est abrogé.
 
 ###### Art. 26 Dispositions transitoires et première application de dispositions particulières
 
@@ -482,8 +482,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019.
 [^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^4]: RS 822.115
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^6]: RS 412.101.241
-[^7]: Le plan de formation du 1er septembre 2018 est disponible sur le site internet du SEFRI via la liste des professions accessible à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^8]: RS 412.101.241
-[^9]: [RO 2007 273, 2017 7331 I 27 et II 27]
-[^10]: BBL 2000 196 (n’existe qu’en allemand sous le titre: Reglement über die Durchführung interkantonaler Fachkurse für Lehrtöchter und Lehrlinge in der Textil- und Bekleidungsindustrie der deutschsprachigen Schweiz).
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: Le plan de formation du 1er septembre 2018 est disponible sur le site internet du SEFRI via la liste des professions accessible à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: [RO 2007 273, 2017 7331 I 27 et II 27]
+[^12]: BBL 2000 196 (n’existe qu’en allemand sous le titre: Reglement über die Durchführung interkantonaler Fachkurse für Lehrtöchter und Lehrlinge in der Textil- und Bekleidungsindustrie der deutschsprachigen Schweiz).
