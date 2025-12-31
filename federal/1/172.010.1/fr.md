@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-1999-170-20250701-fr-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-170-20260101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du gouvernement et de l’administration
 
 (OLOGA)
 
-du 25 novembre 1998 (État le 1<sup>er</sup> juillet 2025)
+du 25 novembre 1998 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -1195,7 +1195,7 @@ Annexe 2
 | DEFR | Commission de surveillance du fonds de compensation de l’assurance-chômage Conseil de l’organisation du territoire Conseil suisse de la science (CSS) |
 | DETEC | Commission fédérale d’experts pour la sécurité biologique Commission fédérale d’éthique pour la biotechnologie dans le domaine non humain Commission fédérale des médias Commission fédérale de sécurité nucléaire Commission fédérale pour la protection de la nature et du paysage Commission fédérale pour la recherche énergétique Commission fédérale de l’hygiène de l’air Commission fédérale pour la lutte contre le bruit Plate-forme nationale «Dangers naturels» |
 | DFF | Commission fédérale des produits de construction Commission pour les examens fédéraux d’essayeurs-jurés |
-| DFI | Commission d’examens du secteur vétérinaire public Commission des produits radiopharmaceutiques Commission des professions médicales Commission des professions de la psychologie Commission fédérale des monuments historiques Commission fédérale de radioprotection Commission fédérale pour la qualité Commission fédérale pour les expériences sur animaux Commission fédérale pour l’analyse génétique humaine Commission nationale d’éthique dans le domaine de la médecine humaine |
+| DFI | Commission d’examens du secteur vétérinaire public Commission des produits radiopharmaceutiques Commission des professions médicales Commission des professions de la psychologie Commission fédérale de monitorage des coûts et de la qualité dans l’assurance obligatoire des soins Commission fédérale des monuments historiques Commission fédérale de radioprotection Commission fédérale pour la qualité Commission fédérale pour les expériences sur animaux Commission fédérale pour l’analyse génétique humaine Commission nationale d’éthique dans le domaine de la médecine humaine |
 | DFJP | Commission fédérale chargée de juger les possibilités de traiter les personnes internées à vie |
 
 ### 1.2 Type S2; indemnité journalière: 400 francs
