@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/659"
 title: "Ordonnance du DFI du 6 novembre 2024 relative aux primes moyennes de l’assurance obligatoire des soins pour le calcul des prestations complémentaires et des prestations transitoires pour les chômeurs âgés"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/659/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-659-20250101-fr-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/659/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-659-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du DFI<br>relative aux primes moyennes de l’assurance obligatoire des soins pour le calcul des prestations complémentaires et des prestations transitoires pour les chômeurs âgés
 
-du 6 novembre 2024 (État le 1<sup>er</sup> janvier 2025)
+du 6 novembre 2024 (État le 1<sup>er</sup> janvier 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -50,4 +50,4 @@ Annexe
 [^4]: RS 837.2
 [^5]: RS 832.10
 [^6]: RS 832.102
-[^7]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/659 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^7]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/711 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
