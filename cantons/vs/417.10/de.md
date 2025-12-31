@@ -1,1125 +1,328 @@
 ---
 jurisdiction: "VS"
 number: "417.10"
-title: "Gesetz zur Standortbestimmung der kantonalen Bildungs- und Forschungsinstitutionen der Tertiärstufe und über den Beitrag der Standortgemeinden"
+title: "Gesetz über den Beitrag der Standortgemeinden an die Bildungs- und Forschungsinstitutionen der Tertiärstufe"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/244623/de"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/417.10/versions/3548/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19039"
-format: "pdf"
+format: "lexwork"
 ---
 
 417.10
 
-Gesetz
-zur Standortbestimmung der kantonalen
-Bildungs- und Forschungsinstitutionen der
-Tertiärstufe und über den Beitrag der
-Standortgemeinden *
-vom 11.11.1999 (Stand 01.01.2023)
+Gesetz<br>über den Beitrag der Standortgemeinden an die Bildungs- und Forschungsinstitutionen der Tertiärstufe \*
+
+(GBSG)
+
+vom 11.11.1999 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Wallis
+
 eingesehen Artikel 27 Absätze 4 und 5 der Kantonsverfassung;
-eingesehen Artikel 94 des Gesetzes über das öffentliche Unterrichtswesen
-vom 4. Juli 1962 (GUW);
+
+eingesehen Artikel 94 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962 (GUW);
+
 eingesehen das Subventionsgesetz vom 13. November 1995;
-auf Antrag des Staatsrates, *
-verordnet: 1)
-Art. 1
-1
 
-Zweck und Gegenstand *
+auf Antrag des Staatsrates, \*
 
-Das vorliegende Gesetz legt die Standorte fest für: *
+verordnet: [^1]
 
-a) * die Pädagogische Hochschule Wallis (PH-VS);
-b) * die Fachhochschule Westschweiz Valais-Wallis (HES-SO Valais-Wallis);
-c) * …
-d) * …
-e) * die Haute école de musique Vaud Valais Fribourg et du Conservatoire
-de Lausanne (HEMU-CL);
-f) * die Fernfachhochschule Schweiz (FFHS);
-g) * die höheren Fachschulen HF;
-h) * universitäre Bildungs- und Forschungsinstitute.
+###### Art. 1 Zweck und Gegenstand \*
 
-In diesem Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in
-gleicher Weise für Mann und Frau.
-* Änderungstabellen am Schluss des Erlasses
-1)
+<sup>1</sup> … \*
 
-1
+<sup>2</sup> Das vorliegende Gesetz regelt den Beitrag der Standortgemeinden an die Investitions- und Mietkosten der kantonalen Bildungs- und Forschungsinstitutionen der Tertiärstufe auf dem Kantonsgebiet. \*
 
-417.10
-Das vorliegende Gesetz regelt den Beitrag der Standortgemeinden an die
-kantonalen Bildungs- und Forschungsinstitutionen der Tertiärstufe auf dem
-Kantonsgebiet. *
-2
+<sup>3</sup> Als kantonale Bildungs- und Forschungsinstitutionen der Tertiärstufe im Sinne des vorliegenden Gesetzes (nachfolgend: tertiäre Institutionen) gelten die vom Staat Wallis subventionierten Institutionen, die dem Gesetz über die Förderung von Hochschulen und Forschung (FHFG) oder dem Bundesgesetz über die Berufsbildung (BBG) unterstehen und öffentliche Bildungsdienstleistungen im Sinne von Artikel 45 Absatz 3 des Hochschulförderungs- und -koordinationsgesetzes (HFKG) anbieten. \*
 
-Als kantonale Bildungs- und Forschungsinstitutionen der Tertiärstufe im
-Sinne des vorliegenden Gesetzes (nachfolgend: Institutionen der Tertiärstufe) gelten die vom Staat Wallis subventionierten Institutionen, die dem Bundesgesetz über die Förderung der Hochschulen und die Koordination im
-schweizerischen Hochschulbereich (HFKG), dem Bundesgesetz über die
-Berufsbildung (BBG) oder dem kantonalen Gesetz über Bildung und Forschung von universitären Hochschulen und Forschungsinstituten unterstehen. *
-3
+###### Art. 2 \* … \*
 
-Art. 2
+###### Art. 3 \* …
 
-Standort der Pädagogischen Hochschule Wallis (PH-VS) *
+###### Art. 4 \* … \*
 
-Die deutschsprachige Abteilung der PH-VS hat ihren Standort in BrigGlis. *
-1
+###### Art. 4a \* …
 
-Die französischsprachige Abteilung der PH-VS hat ihren Standort in SaintMaurice. *
-2
+###### Art. 4b \* …
 
-Art. 3 *
+###### Art. 4c \* …
 
-…
+###### Art. 4d \* …
 
-Art. 4
+###### Art. 4e \* …
 
-Standorte der Fachhochschule Westschweiz Valais-Wallis
-(HES-SO Valais-Wallis) *
+###### Art. 5 Beitrag der Standortgemeinden an die Investitionskosten und die Mietkosten \*
 
-1
+<sup>1</sup> Gemeinden, in denen Gebäude für tertiäre Institutionen errichtet werden, müssen: \*
 
-Die Standorte der HES-SO Valais-Wallis sind: *
+- a) \* das hierfür nötige erschlossene Bauland unentgeltlich zur Verfügung stellen;
+- b) \* die Kosten für Bau, Erwerb, Ausbau, Renovierung, Umbau und Gebäudeausstattung zu 10 Prozent übernehmen;
+- c) \* die Kosten für die Erneuerung von Einrichtungen und Installationen wie Geräte, Informatikmaterial, Instrumente, Maschinen, Möbel, Mobiliar, Fahrzeuge zu 10 Prozent übernehmen;
+- d) \* gegebenenfalls die Mietkosten für die Räumlichkeiten zu 10 Prozent übernehmen.
 
-a) * Sitten für die Bereiche Ingenieurwesen und Gesundheit (französischsprachiger Lehrgang in Pflege);
-b) * Siders für die Bereiche Wirtschaft und Dienstleistungen, soziale Arbeit
-und Design und bildende Kunst;
-c) * Leukerbad für den Bereich Gesundheit (Lehrgang Physiotherapie);
-d) * Visp für den Bereich Gesundheit (deutschsprachiger Lehrgang in Pflege).
-2
+<sup>2</sup> … \*
 
-…*
+<sup>2<sup>bis</sup></sup> Artikel 6a des vorliegenden Gesetzes bleibt vorbehalten. \*
 
-3
+<sup>3</sup> Die Gemeinden der betreffenden Region können eine Aufteilung des Gemeindebeitrags an die Investitions- und die Mietkosten vereinbaren. \*
 
-…*
+<sup>4</sup> Die Standortgemeinde schuldet gegenüber dem Staat weiterhin die Investitions- und die Mietkosten, auch wenn eine Aufteilung dieser Lasten unter den Gemeinden der betreffenden Region vereinbart wurde. \*
 
-Art. 4a *
-1
+<sup>5</sup> Ein Reglement des Staatsrats legt die Grundlagen zur Berechnung der Beiträge der Standortgemeinden an die Investitions- und die Mietkosten fest. \*
 
-2
+###### Art. 6 \* …
 
-Standort der Haute école de musique Vaud Valais Fribourg et
-du Conservatoire de Lausanne (HEMU-CL)
+###### Art. 6a \* Beitrag der Standortgemeinden an die Investitions- und die Mietkosten für Sonderfälle
 
-Die HEMU-CL hat ihren Standort in Sitten.
+<sup>1</sup> Als Sonderfälle gelten tertiäre Institutionen, die kumulativ folgende Eigenschaften aufweisen: \*
 
-417.10
-Art. 4b *
-1
+- a) die Institution, deren Hauptsitz sich ausserhalb des Kantons Wallis befindet, ist an einem dezentralisierten Standort gelegen, und
+- b) der Staat Wallis subventioniert diese Institution ohne Entscheidungsbefugnis über die Steuerung der Investitions- und Mietkosten.
 
-Die FFHS hat ihren Standort in Brig-Glis.
+<sup>2</sup> Für Sonderfälle, die unter Absatz 1 dieses Artikels definiert sind, kann der Staatsrat eine Anpassung der Berechnungsgrundlage des Gemeindebeitrags sowie besondere Zahlungsmodalitäten beschliessen. Die Berechnungsmethode zur Festlegung des Gemeindebeitrags muss den Grundsatz der Gleichbehandlung der verschiedenen Standortgemeinden berücksichtigen.
 
-Art. 4c *
-1
+###### Art. 6b \* Neuer Standort oder Grossinvestition für eine tertiäre Institution
 
-Standort der Fernfachhochschule Schweiz (FFHS)
+<sup>1</sup> Im Falle eines neuen Standorts einer tertiären Institution auf ihrem Gebiet müssen die betreffenden Gemeinden dem Standortentscheid des Staatsrats vorher zustimmen. \*
 
-Standorte der höheren Fachschulen HF
+<sup>2</sup> Im Falle einer Grossinvestition einer tertiären Institution auf ihrem Gebiet geben die betreffenden Gemeinden ihre Vormeinung ab. \*
 
-Die Standorte der höheren Fachschulen HF sind:
+<sup>3</sup> Es wird regelmässig eine Koordinationssitzung zwischen den Standortgemeinden, den betreffenden tertiären Institutionen und dem für die Bildung zuständigen Departement organisiert.
 
-a)
-b)
-c)
+<sup>4</sup> Ein Reglement des Staatsrates präzisiert die Begriffe neuer Standort und Grossinvestition der tertiären Institutionen.
 
-Sitten für die HF-Lehrgänge im Bereich Soziale Arbeit;
-Visp für den deutschsprachigen HF-Lehrgang in Pflege der Stiftung HF
-Gesundheit Valais-Wallis;
-Monthey für den französischsprachigen HF-Lehrgang in Pflege der
-Stiftung HF Gesundheit Valais-Wallis.
+###### Art. 7 Modalitäten der Erhebung \*
 
-Art. 4d *
+<sup>1</sup> Die in den Artikeln 5 und 6a des vorliegenden Gesetzes erwähnten jährlichen Beiträge werden durch die tertiären Institutionen dem Staat vorgeschlagen, der sie überprüft und validiert. Sie werden in der Rechnung des Kalenderjahres der tertiären Institutionen, beziehungsweise den betreffenden Standortgemeinden abgerechnet und verbucht. \*
 
-Standorte der universitären Bildungs- und Forschungsinstitutionen
+<sup>2</sup> Die Beiträge der Standortgemeinden an die in Artikel 5 Absatz 1 Buchstabe b vorgesehenen Kosten können gemäss den finanziellen Modalitäten durch eine zwischen dem Staat und der Standortgemeinde erstellten Vereinbarung gezahlt werden. \*
 
-Die Standorte der universitären Bildungs- und Forschungsinstitutionen
-sind:
-1
+<sup>3</sup> Die Modalitäten für die Erhebung der Beiträge der Standortgemeinden und deren Verteilung an die betreffenden Institutionen durch den Staat werden in einem Reglement des Staatsrates festgelegt. \*
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
+###### Art. 8 Übergangsbestimmung
 
-Brig-Glis und Siders für die Fernuni Schweiz-Unidistance Suisse;
-Brig-Glis für das Forschungsinstitut zur Geschichte des Alpenraums
-(FGA);
-Siders für das Icare, Institut de recherche en informatique;
-Sitten für das Institut de recherche en réadaptation-réinsertion (IRR);
-Sitten für die Fondation Universitaire Kurt Bösch;
-Martinach für das Institut de recherche Idiap;
-Martinach für das Centre de recherche Crem;
-Sembrancher für das Centre régional d'études des populations alpines
-(CREPA).
+<sup>1</sup> Bis zum Inkrafttreten des vorliegenden Gesetzes gelten die alten Bestimmungen bezüglich der Festsetzung des Beitrags der Standortgemeinden kantonaler Schulen des Tertiärbereichs.
 
-Art. 4e *
-1
+###### Art. 9 Aufhebung von Gesetzesbestimmungen
 
-Standorte der Institutionen, die im Sinne des vorliegenden Gesetzes als Sonderfälle gelten
+<sup>1</sup> Ab Inkrafttreten des vorliegenden Gesetzes sind alle gegensätzlichen Bestimmungen aufgehoben, namentlich:
 
-Die Walliser Zweigstelle der Universität Genf hat ihren Standort in Sitten.
+- a) Artikel 6 des Dekrets über die Schaffung einer Schweizerischen Tourismusfachschule vom 10. November 1982;
+- b) Artikel 25 des Dekrets über die Schaffung einer Höheren technischen Lehranstalt (Ingenieurschule des Kantons Wallis, IVS) vom 26. Juni 1987;
+- c) die Artikel 1 und 17 des Dekrets über die Schaffung einer Höheren Wirtschafts- und Verwaltungsschule (HWV) in Visp vom 29. Januar 1988;
+- d) die Artikel 1, 18 und 19 des Dekrets über die Schaffung einer Höheren Wirtschafts- und Verwaltungsschule (HWV) in Saint-Maurice und den damit verbundenen Ankauf des Kollegiums Regina Pacis vom 29. Januar 1988;
+- e) Artikel 19 des Dekrets betreffend die Schaffung einer kantonalen Technikerschule für Informatik (TS) in Siders vom 25. März 1988.
 
-Die Walliser Zweigstelle der Universität Lausanne hat ihren Standort in Sitten.
-2
+###### Art. 10 Referendum und Inkraftsetzung des Gesetzes
 
-3
+<sup>1</sup> Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 
-Die ETHL Valais Wallis hat ihren Standort in Sitten.
+<sup>2</sup> Der Staatsrat wacht über die Anwendung des Gesetzes; er bestimmt dessen Inkrafttreten. Der Zeitpunkt kann je nach Schule und Standortgemeinde verschieden sein.
 
-3
+# T1 Übergangsbestimmungen der Änderung vom 16. Dezember 2021 \*
 
-417.10
-Art. 5
+###### Art. T1-1 \* Hängige Verfahren
 
-Beitrag der Standortgemeinden an die Investitionskosten und
-die Mietkosten *
-
-Gemeinden, in denen Gebäude für Institutionen der Tertiärstufe errichtet
-werden, müssen: *
-1
-
-a) * das hierfür nötige erschlossene Bauland unentgeltlich zur Verfügung
-stellen;
-b) * die Kosten für Bau, Erwerb, Ausbau, Renovierung, Umbau und Gebäudeausstattung zu 10 Prozent übernehmen;
-c) * die Kosten für die Erneuerung von Einrichtungen und Installationen
-wie Geräte, Informatikmaterial, Instrumente, Maschinen, Möbel, Mobiliar, Fahrzeuge zu 10 Prozent übernehmen;
-d) * gegebenenfalls die Mietkosten für die Räumlichkeiten zu 10 Prozent
-übernehmen.
-2
-
-…*
-
-2bis
-
-Artikel 6a des vorliegenden Gesetzes bleibt vorbehalten. *
-
-Die Gemeinden der betreffenden Region können eine Aufteilung des
-Gemeindebeitrags an die Investitions- und die Mietkosten vereinbaren. *
-3
-
-Die Standortgemeinde schuldet gegenüber dem Staat weiterhin die Investitions- und die Mietkosten, auch wenn eine Aufteilung dieser Lasten unter
-den Gemeinden der betreffenden Region vereinbart wurde. *
-4
-
-Ein Reglement des Staatsrats legt die Grundlagen zur Berechnung der Beiträge der Standortgemeinden an die Investitions- und die Mietkosten fest. *
-5
-
-Art. 6 *
-
-…
-
-Art. 6a *
-
-Beitrag der Standortgemeinden an die Investitions- und die
-Mietkosten für Sonderfälle
-
-Als Sonderfälle gelten Institutionen der Tertiärstufe, die kumulativ folgende
-Eigenschaften aufweisen:
-1
-
-a)
-b)
-
-4
-
-die Institution, deren Hauptsitz sich ausserhalb des Kantons Wallis befindet, ist an einem dezentralisierten Standort gelegen, und
-der Staat Wallis subventioniert diese Institution ohne Entscheidungsbefugnis über die Steuerung der Investitions- und Mietkosten.
-
-417.10
-Für Sonderfälle, die unter Absatz 1 dieses Artikels definiert sind, kann der
-Staatsrat eine Anpassung der Berechnungsgrundlage des Gemeindebeitrags sowie besondere Zahlungsmodalitäten beschliessen. Die Berechnungsmethode zur Festlegung des Gemeindebeitrags muss den Grundsatz
-der Gleichbehandlung der verschiedenen Standortgemeinden berücksichtigen.
-2
-
-Art. 6b *
-
-Neuer Standort oder Grossinvestition für eine tertiäre Institution
-
-Im Falle eines neuen Standorts einer tertiären Institution auf ihrem Gebiet
-müssen die betreffende(n) Gemeinde(n) dem Standortentscheid des
-Grossen Rates vorher zustimmen.
-1
-
-Im Falle einer Grossinvestition einer Institution der Tertiärstufe auf ihrem
-Gebiet geben die betreffende(n) Gemeinde(n) ihre Vormeinung ab.
-2
-
-Es wird regelmässig eine Koordinationssitzung zwischen den Standortgemeinden, den betreffenden tertiären Institutionen und dem für die Bildung
-zuständigen Departement organisiert.
-3
-
-Ein Reglement des Staatsrates präzisiert die Begriffe neuer Standort und
-Grossinvestition der tertiären Institutionen.
-4
-
-Art. 7
-
-Modalitäten der Erhebung und Verteilung der Beiträge der
-Standortgemeinden durch den Staat *
-
-Die in den Artikeln 5 und 6a des vorliegenden Gesetzes erwähnten jährlichen Beiträge werden durch die Institutionen der Tertiärstufe dem Staat vorgeschlagen, der sie überprüft, den Standortgemeinden in Rechnung stellt
-und an die betreffenden Institutionen der Tertiärstufe verteilt. Sie werden in
-der Rechnung des Kalenderjahres der Institutionen der Tertiärstufe, beziehungsweise der betreffenden Standortgemeinde(n) abgerechnet und verbucht. *
-1
-
-Die Beiträge der Standortgemeinden an die in Artikel 5 Absatz 1 Buchstabe
-b vorgesehenen Kosten können gemäss den finanziellen Modalitäten durch
-eine zwischen dem Staat und der Standortgemeinde erstellten Vereinbarung
-gezahlt werden. *
-2
-
-Die Modalitäten für die Erhebung der Beiträge der Standortgemeinden und
-deren Verteilung an die betreffenden Institutionen durch den Staat werden in
-einem Reglement des Staatsrates festgelegt. *
-3
-
-5
-
-417.10
-Art. 8
-
-Übergangsbestimmung
-
-Bis zum Inkrafttreten des vorliegenden Gesetzes gelten die alten Bestimmungen bezüglich der Festsetzung des Beitrags der Standortgemeinden
-kantonaler Schulen des Tertiärbereichs.
-1
-
-Art. 9
-
-Aufhebung von Gesetzesbestimmungen
-
-Ab Inkrafttreten des vorliegenden Gesetzes sind alle gegensätzlichen Bestimmungen aufgehoben, namentlich:
-1
-
-a)
-b)
-
-c)
-
-d)
-
-e)
-
-Artikel 6 des Dekrets über die Schaffung einer Schweizerischen Tourismusfachschule vom 10. November 1982;
-Artikel 25 des Dekrets über die Schaffung einer Höheren technischen
-Lehranstalt (Ingenieurschule des Kantons Wallis, IVS) vom 26. Juni
-1987;
-die Artikel 1 und 17 des Dekrets über die Schaffung einer Höheren
-Wirtschafts- und Verwaltungsschule (HWV) in Visp vom 29. Januar
-1988;
-die Artikel 1, 18 und 19 des Dekrets über die Schaffung einer Höheren
-Wirtschafts- und Verwaltungsschule (HWV) in Saint-Maurice und den
-damit verbundenen Ankauf des Kollegiums Regina Pacis vom 29. Januar 1988;
-Artikel 19 des Dekrets betreffend die Schaffung einer kantonalen
-Technikerschule für Informatik (TS) in Siders vom 25. März 1988.
-
-Art. 10
-1
-
-Referendum und Inkraftsetzung des Gesetzes
-
-Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
-
-Der Staatsrat wacht über die Anwendung des Gesetzes; er bestimmt dessen Inkrafttreten. Der Zeitpunkt kann je nach Schule und Standortgemeinde
-verschieden sein.
-2
-
-T1 Übergangsbestimmungen der Änderung vom 16. Dezember
-2021 *
-Art. T1-1 * Hängige Verfahren
-Die vor dem Inkrafttreten der vorliegenden Gesetzesänderung vom 16. Dezember 2021 eingeleiteten Verfahren werden nach bisherigem Recht fortgeführt.
-1
-
-6
-
-417.10
-Art. T1-2 * Beiträge der Standortgemeinden an die Betriebskosten während einer dreijährigen Übergangsperiode
-Die Berechnung der Beiträge der Standortgemeinden an die Betriebskosten wird während einer Übergangsperiode von 3 Jahren ab dem Inkrafttreten
-des revidierten Gesetzes wie folgt ausgestaltet:
-1
-
-a)
-
-b)
-c)
-
-die Beiträge der Standortgemeinden an die Betriebskosten für die
-Übergangsperiode werden aufgrund der für das Jahr 2022 berechneten Beiträge festgelegt;
-sie werden im 1. Jahr um 25 Prozent, im 2. Jahr um 50 Prozent und im
-3. Jahr um 75 Prozent reduziert;
-ab dem 4. Jahr gibt es für die Standortgemeinden keine gesetzliche
-Verpflichtung mehr, sich an den Betriebskosten der kantonalen Bildungs- und Forschungsinstitutionen der Tertiärstufe zu beteiligen.
-
-Art. T1-2bis *
-
-Auswirkungen auf den Finanzausgleich
-
-Die Änderung vom 16. Dezember 2021 kann nicht als Kriterium zur Messung der Entwicklung der Ressourcendisparitäten zwischen den Gemeinden
-im Sinne von Artikel 8 Absatz 3 des Gesetzes über den interkommunalen Finanzausgleich berücksichtigt werden.
-1
-
-7
-
-417.10
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-11.11.1999
-17.06.2010
-17.06.2010
-17.06.2010
-17.06.2010
-17.06.2010
-17.06.2010
-15.09.2011
-15.09.2011
-15.09.2011
-15.09.2011
-15.09.2011
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-
-8
-
-Inkrafttreten
-01.04.2000
-01.10.2010
-01.10.2010
-01.10.2010
-01.10.2010
-01.10.2010
-01.10.2010
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-
-Element
-Erlass
-Art. 1 Abs. 1, b)
-Art. 1 Abs. 1, c)
-Art. 1 Abs. 1, d)
-Art. 3
-Art. 5 Abs. 3
-Art. 6 Abs. 2
-Art. 6
-Art. 5
-Art. 5 Abs. 1
-Art. 5 Abs. 2
-Art. 5 Abs. 3
-Art. 1 Abs. 1, b)
-Art. 4
-Art. 4 Abs. 1
-Art. 4 Abs. 1, a)
-Art. 4 Abs. 1, b)
-Art. 4 Abs. 1, c)
-Art. 4 Abs. 1, d)
-Art. 4 Abs. 3
-Erlasstitel
-Ingress
-Art. 1
-Art. 1 Abs. 1
-Art. 1 Abs. 1, a)
-Art. 1 Abs. 1, b)
-Art. 1 Abs. 1, e)
-Art. 1 Abs. 1, f)
-Art. 1 Abs. 1, g)
-Art. 1 Abs. 1, h)
-Art. 1 Abs. 2
-Art. 1 Abs. 3
-Art. 2
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-Art. 4
-Art. 4 Abs. 1
-Art. 4 Abs. 1, a)
-Art. 4 Abs. 1, b)
-Art. 4 Abs. 1, c)
-Art. 4 Abs. 1, d)
-Art. 4 Abs. 2
-Art. 4 Abs. 3
-Art. 4a
-Art. 4b
-Art. 4c
-Art. 4d
-Art. 4e
-Art. 5
-Art. 5 Abs. 1
-Art. 5 Abs. 1, a)
-
-Änderung
-Erstfassung
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-totalrevidiert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-
-Quelle Publikation
-BO/Abl. 52/1999, 14/2000
-BO/Abl. 28/2010, 49/2010
-BO/Abl. 28/2010, 49/2010
-BO/Abl. 28/2010, 49/2010
-BO/Abl. 28/2010, 49/2010
-BO/Abl. 28/2010, 49/2010
-BO/Abl. 28/2010, 49/2010
-BO/Abl. 38/2011
-BO/Abl. 38/2011, 52/2011
-BO/Abl. 38/2011, 52/2011
-BO/Abl. 38/2011, 52/2011
-BO/Abl. 38/2011, 52/2011
-BO/Abl. 50/2012, 52/2014
-BO/Abl. 50/2012, 52/2014
-BO/Abl. 50/2012, 52/2014
-BO/Abl. 50/2012, 52/2014
-BO/Abl. 50/2012, 52/2014
-BO/Abl. 50/2012, 52/2014
-BO/Abl. 50/2012, 52/2014
-BO/Abl. 50/2012, 52/2014
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-
-417.10
-Beschluss
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-
-Inkrafttreten
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-
-Element
-Art. 5 Abs. 1, b)
-Art. 5 Abs. 1, c)
-Art. 5 Abs. 1, d)
-Art. 5 Abs. 2
-Art. 5 Abs. 2bis
-Art. 5 Abs. 3
-Art. 5 Abs. 4
-Art. 5 Abs. 5
-Art. 6
-Art. 6a
-Art. 6b
-Art. 7
-Art. 7 Abs. 1
-Art. 7 Abs. 2
-Art. 7 Abs. 3
-Titel T1
-Art. T1-1
-Art. T1-2
-Art. T1-2bis
-
-Änderung
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-geändert
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Quelle Publikation
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-
-9
-
-417.10
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Erlasstitel
-Ingress
-Art. 1
-Art. 1 Abs. 1
-Art. 1 Abs. 1, a)
-Art. 1 Abs. 1, b)
-Art. 1 Abs. 1, b)
-Art. 1 Abs. 1, b)
-Art. 1 Abs. 1, c)
-Art. 1 Abs. 1, d)
-Art. 1 Abs. 1, e)
-Art. 1 Abs. 1, f)
-Art. 1 Abs. 1, g)
-Art. 1 Abs. 1, h)
-Art. 1 Abs. 2
-Art. 1 Abs. 3
-Art. 2
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-Art. 3
-Art. 4
-Art. 4
-Art. 4 Abs. 1
-Art. 4 Abs. 1
-Art. 4 Abs. 1, a)
-Art. 4 Abs. 1, a)
-Art. 4 Abs. 1, b)
-Art. 4 Abs. 1, b)
-Art. 4 Abs. 1, c)
-Art. 4 Abs. 1, c)
-Art. 4 Abs. 1, d)
-Art. 4 Abs. 1, d)
-Art. 4 Abs. 2
-Art. 4 Abs. 3
-Art. 4 Abs. 3
-Art. 4a
-Art. 4b
-Art. 4c
-Art. 4d
-Art. 4e
-Art. 5
-Art. 5
-Art. 5 Abs. 1
-Art. 5 Abs. 1
-Art. 5 Abs. 1, a)
-Art. 5 Abs. 1, b)
-Art. 5 Abs. 1, c)
-Art. 5 Abs. 1, d)
-Art. 5 Abs. 2
-Art. 5 Abs. 2
-
-10
-
-Beschluss
-11.11.1999
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-17.06.2010
-16.11.2012
-16.11.2012
-17.06.2010
-17.06.2010
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-17.06.2010
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-15.09.2011
-16.11.2012
-15.09.2011
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-15.09.2011
-16.11.2012
-
-Inkrafttreten
-01.04.2000
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.10.2010
-01.01.2015
-01.01.2023
-01.10.2010
-01.10.2010
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.10.2010
-01.01.2015
-01.01.2023
-01.01.2015
-01.01.2023
-01.01.2015
-01.01.2023
-01.01.2015
-01.01.2023
-01.01.2015
-01.01.2023
-01.01.2015
-01.01.2023
-01.01.2023
-01.01.2015
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2012
-01.01.2023
-01.01.2012
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2012
-01.01.2023
-
-Änderung
-Erstfassung
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-
-Quelle Publikation
-BO/Abl. 52/1999, 14/2000
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-BO/Abl. 28/2010, 49/2010
-BO/Abl. 50/2012, 52/2014
-RO/AFS 2022-046, 2022-047
-BO/Abl. 28/2010, 49/2010
-BO/Abl. 28/2010, 49/2010
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-BO/Abl. 28/2010, 49/2010
-BO/Abl. 50/2012, 52/2014
-RO/AFS 2022-046, 2022-047
-BO/Abl. 50/2012, 52/2014
-RO/AFS 2022-046, 2022-047
-BO/Abl. 50/2012, 52/2014
-RO/AFS 2022-046, 2022-047
-BO/Abl. 50/2012, 52/2014
-RO/AFS 2022-046, 2022-047
-BO/Abl. 50/2012, 52/2014
-RO/AFS 2022-046, 2022-047
-BO/Abl. 50/2012, 52/2014
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-BO/Abl. 50/2012, 52/2014
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-BO/Abl. 38/2011, 52/2011
-RO/AFS 2022-046, 2022-047
-BO/Abl. 38/2011, 52/2011
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-BO/Abl. 38/2011, 52/2011
-RO/AFS 2022-046, 2022-047
-
-417.10
-Element
-Art. 5 Abs. 2bis
-Art. 5 Abs. 3
-Art. 5 Abs. 3
-Art. 5 Abs. 3
-Art. 5 Abs. 4
-Art. 5 Abs. 5
-Art. 6
-Art. 6
-Art. 6 Abs. 2
-Art. 6a
-Art. 6b
-Art. 7
-Art. 7 Abs. 1
-Art. 7 Abs. 2
-Art. 7 Abs. 3
-Titel T1
-Art. T1-1
-Art. T1-2
-Art. T1-2bis
-
-Beschluss
-16.11.2012
-17.06.2010
-15.09.2011
-16.11.2012
-16.11.2012
-16.11.2012
-15.09.2011
-16.11.2012
-17.06.2010
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-16.11.2012
-
-Inkrafttreten
-01.01.2023
-01.10.2010
-01.01.2012
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2012
-01.01.2023
-01.10.2010
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-
-Änderung
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Quelle Publikation
-RO/AFS 2022-046, 2022-047
-BO/Abl. 28/2010, 49/2010
-BO/Abl. 38/2011, 52/2011
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-BO/Abl. 38/2011
-RO/AFS 2022-046, 2022-047
-BO/Abl. 28/2010, 49/2010
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-RO/AFS 2022-046, 2022-047
-
-11
+<sup>1</sup> Die vor dem Inkrafttreten der vorliegenden Gesetzesänderung vom 16. Dezember 2021 eingeleiteten Verfahren werden nach bisherigem Recht fortgeführt.
+
+###### Art. T1-2 \* Beiträge der Standortgemeinden an die Betriebskosten während einer dreijährigen Übergangsperiode
+
+<sup>1</sup> Die Berechnung der Beiträge der Standortgemeinden an die Betriebskosten wird während einer Übergangsperiode von 3 Jahren ab dem Inkrafttreten des revidierten Gesetzes wie folgt ausgestaltet:
+
+- a) die Beiträge der Standortgemeinden an die Betriebskosten für die Übergangsperiode werden aufgrund der für das Jahr 2022 berechneten Beiträge festgelegt;
+- b) sie werden im 1. Jahr um 25 Prozent, im 2. Jahr um 50 Prozent und im 3. Jahr um 75 Prozent reduziert;
+- c) ab dem 4. Jahr gibt es für die Standortgemeinden keine gesetzliche Verpflichtung mehr, sich an den Betriebskosten der kantonalen Bildungs- und Forschungsinstitutionen der Tertiärstufe zu beteiligen.
+
+###### Art. T1-2<sup>bis</sup> \* Auswirkungen auf den Finanzausgleich
+
+<sup>1</sup> Die Änderung vom 16. Dezember 2021 kann nicht als Kriterium zur Messung der Entwicklung der Ressourcendisparitäten zwischen den Gemeinden im Sinne von Artikel 8 Absatz 3 des Gesetzes über den interkommunalen Finanzausgleich berücksichtigt werden.
+
+CSW BO/Abl. 52/1999, 14/2000
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 11.11.1999 | 01.04.2000 | Erlass | Erstfassung | BO/Abl. 52/1999, 14/2000 |
+| 17.06.2010 | 01.10.2010 | Art. 1 Abs. 1, b) | geändert | BO/Abl. 28/2010, 49/2010 |
+| 17.06.2010 | 01.10.2010 | Art. 1 Abs. 1, c) | aufgehoben | BO/Abl. 28/2010, 49/2010 |
+| 17.06.2010 | 01.10.2010 | Art. 1 Abs. 1, d) | aufgehoben | BO/Abl. 28/2010, 49/2010 |
+| 17.06.2010 | 01.10.2010 | Art. 3 | aufgehoben | BO/Abl. 28/2010, 49/2010 |
+| 17.06.2010 | 01.10.2010 | Art. 5 Abs. 3 | geändert | BO/Abl. 28/2010, 49/2010 |
+| 17.06.2010 | 01.10.2010 | Art. 6 Abs. 2 | geändert | BO/Abl. 28/2010, 49/2010 |
+| 15.09.2011 | 01.01.2012 | Art. 6 | totalrevidiert | BO/Abl. 38/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 5 | Titel geändert | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 5 Abs. 1 | geändert | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 5 Abs. 2 | geändert | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 5 Abs. 3 | geändert | BO/Abl. 38/2011, 52/2011 |
+| 16.11.2012 | 01.01.2015 | Art. 1 Abs. 1, b) | geändert | BO/Abl. 50/2012, 52/2014 |
+| 16.11.2012 | 01.01.2015 | Art. 4 | Titel geändert | BO/Abl. 50/2012, 52/2014 |
+| 16.11.2012 | 01.01.2015 | Art. 4 Abs. 1 | geändert | BO/Abl. 50/2012, 52/2014 |
+| 16.11.2012 | 01.01.2015 | Art. 4 Abs. 1, a) | geändert | BO/Abl. 50/2012, 52/2014 |
+| 16.11.2012 | 01.01.2015 | Art. 4 Abs. 1, b) | geändert | BO/Abl. 50/2012, 52/2014 |
+| 16.11.2012 | 01.01.2015 | Art. 4 Abs. 1, c) | eingefügt | BO/Abl. 50/2012, 52/2014 |
+| 16.11.2012 | 01.01.2015 | Art. 4 Abs. 1, d) | eingefügt | BO/Abl. 50/2012, 52/2014 |
+| 16.11.2012 | 01.01.2015 | Art. 4 Abs. 3 | geändert | BO/Abl. 50/2012, 52/2014 |
+| 16.11.2012 | 01.01.2023 | Erlasstitel | geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Ingress | geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 1 | Titel geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 1 Abs. 1 | geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 1 Abs. 1, a) | geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 1 Abs. 1, b) | geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 1 Abs. 1, e) | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 1 Abs. 1, f) | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 1 Abs. 1, g) | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 1 Abs. 1, h) | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 1 Abs. 2 | geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 1 Abs. 3 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 2 | Titel geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 2 Abs. 1 | geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 2 Abs. 2 | geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 4 | Titel geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 4 Abs. 1 | geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 4 Abs. 1, a) | geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 4 Abs. 1, b) | geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 4 Abs. 1, c) | geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 4 Abs. 1, d) | geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 4 Abs. 2 | aufgehoben | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 4 Abs. 3 | aufgehoben | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 4a | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 4b | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 4c | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 4d | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 4e | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 5 | Titel geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 5 Abs. 1 | geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 5 Abs. 1, a) | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 5 Abs. 1, b) | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 5 Abs. 1, c) | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 5 Abs. 1, d) | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 5 Abs. 2 | aufgehoben | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 5 Abs. 2<sup>bis</sup> | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 5 Abs. 3 | geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 5 Abs. 4 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 5 Abs. 5 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 6 | aufgehoben | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 6a | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 6b | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 7 | Titel geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 7 Abs. 1 | geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 7 Abs. 2 | geändert | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. 7 Abs. 3 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Titel T1 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. T1-1 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. T1-2 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 16.11.2012 | 01.01.2023 | Art. T1-2<sup>bis</sup> | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 14.02.2025 | 01.01.2026 | Erlasstitel | geändert | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 1 Abs. 1 | aufgehoben | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 1 Abs. 2 | geändert | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 1 Abs. 3 | geändert | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 2 | aufgehoben | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 4 | aufgehoben | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 4a | aufgehoben | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 4b | aufgehoben | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 4c | aufgehoben | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 4d | aufgehoben | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 4e | aufgehoben | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 5 Abs. 1 | geändert | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 6a Abs. 1 | geändert | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 6b Abs. 1 | geändert | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 6b Abs. 2 | geändert | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 7 | Titel geändert | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 7 Abs. 1 | geändert | RO/AGS 2025-124 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 11.11.1999 | 01.04.2000 | Erstfassung | BO/Abl. 52/1999, 14/2000 |
+| Erlasstitel | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Erlasstitel | 14.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-124 |
+| Ingress | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 1 | 16.11.2012 | 01.01.2023 | Titel geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 1 Abs. 1 | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 1 Abs. 1 | 14.02.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-124 |
+| Art. 1 Abs. 1, a) | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 1 Abs. 1, b) | 17.06.2010 | 01.10.2010 | geändert | BO/Abl. 28/2010, 49/2010 |
+| Art. 1 Abs. 1, b) | 16.11.2012 | 01.01.2015 | geändert | BO/Abl. 50/2012, 52/2014 |
+| Art. 1 Abs. 1, b) | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 1 Abs. 1, c) | 17.06.2010 | 01.10.2010 | aufgehoben | BO/Abl. 28/2010, 49/2010 |
+| Art. 1 Abs. 1, d) | 17.06.2010 | 01.10.2010 | aufgehoben | BO/Abl. 28/2010, 49/2010 |
+| Art. 1 Abs. 1, e) | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 1 Abs. 1, f) | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 1 Abs. 1, g) | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 1 Abs. 1, h) | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 1 Abs. 2 | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 1 Abs. 2 | 14.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-124 |
+| Art. 1 Abs. 3 | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 1 Abs. 3 | 14.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-124 |
+| Art. 2 | 16.11.2012 | 01.01.2023 | Titel geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 2 | 14.02.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-124 |
+| Art. 2 Abs. 1 | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 2 Abs. 2 | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 3 | 17.06.2010 | 01.10.2010 | aufgehoben | BO/Abl. 28/2010, 49/2010 |
+| Art. 4 | 16.11.2012 | 01.01.2015 | Titel geändert | BO/Abl. 50/2012, 52/2014 |
+| Art. 4 | 16.11.2012 | 01.01.2023 | Titel geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 4 | 14.02.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-124 |
+| Art. 4 Abs. 1 | 16.11.2012 | 01.01.2015 | geändert | BO/Abl. 50/2012, 52/2014 |
+| Art. 4 Abs. 1 | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 4 Abs. 1, a) | 16.11.2012 | 01.01.2015 | geändert | BO/Abl. 50/2012, 52/2014 |
+| Art. 4 Abs. 1, a) | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 4 Abs. 1, b) | 16.11.2012 | 01.01.2015 | geändert | BO/Abl. 50/2012, 52/2014 |
+| Art. 4 Abs. 1, b) | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 4 Abs. 1, c) | 16.11.2012 | 01.01.2015 | eingefügt | BO/Abl. 50/2012, 52/2014 |
+| Art. 4 Abs. 1, c) | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 4 Abs. 1, d) | 16.11.2012 | 01.01.2015 | eingefügt | BO/Abl. 50/2012, 52/2014 |
+| Art. 4 Abs. 1, d) | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 4 Abs. 2 | 16.11.2012 | 01.01.2023 | aufgehoben | RO/AFS 2022-046, 2022-047 |
+| Art. 4 Abs. 3 | 16.11.2012 | 01.01.2015 | geändert | BO/Abl. 50/2012, 52/2014 |
+| Art. 4 Abs. 3 | 16.11.2012 | 01.01.2023 | aufgehoben | RO/AFS 2022-046, 2022-047 |
+| Art. 4a | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 4a | 14.02.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-124 |
+| Art. 4b | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 4b | 14.02.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-124 |
+| Art. 4c | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 4c | 14.02.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-124 |
+| Art. 4d | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 4d | 14.02.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-124 |
+| Art. 4e | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 4e | 14.02.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-124 |
+| Art. 5 | 15.09.2011 | 01.01.2012 | Titel geändert | BO/Abl. 38/2011, 52/2011 |
+| Art. 5 | 16.11.2012 | 01.01.2023 | Titel geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 5 Abs. 1 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
+| Art. 5 Abs. 1 | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 5 Abs. 1 | 14.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-124 |
+| Art. 5 Abs. 1, a) | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 5 Abs. 1, b) | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 5 Abs. 1, c) | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 5 Abs. 1, d) | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 5 Abs. 2 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
+| Art. 5 Abs. 2 | 16.11.2012 | 01.01.2023 | aufgehoben | RO/AFS 2022-046, 2022-047 |
+| Art. 5 Abs. 2<sup>bis</sup> | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 5 Abs. 3 | 17.06.2010 | 01.10.2010 | geändert | BO/Abl. 28/2010, 49/2010 |
+| Art. 5 Abs. 3 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
+| Art. 5 Abs. 3 | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 5 Abs. 4 | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 5 Abs. 5 | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 6 | 15.09.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 38/2011 |
+| Art. 6 | 16.11.2012 | 01.01.2023 | aufgehoben | RO/AFS 2022-046, 2022-047 |
+| Art. 6 Abs. 2 | 17.06.2010 | 01.10.2010 | geändert | BO/Abl. 28/2010, 49/2010 |
+| Art. 6a | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 6a Abs. 1 | 14.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-124 |
+| Art. 6b | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 6b Abs. 1 | 14.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-124 |
+| Art. 6b Abs. 2 | 14.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-124 |
+| Art. 7 | 16.11.2012 | 01.01.2023 | Titel geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 7 | 14.02.2025 | 01.01.2026 | Titel geändert | RO/AGS 2025-124 |
+| Art. 7 Abs. 1 | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 7 Abs. 1 | 14.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-124 |
+| Art. 7 Abs. 2 | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 7 Abs. 3 | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Titel T1 | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. T1-1 | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. T1-2 | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. T1-2<sup>bis</sup> | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+
+[^1]: In diesem Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
