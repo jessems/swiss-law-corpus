@@ -3,15 +3,14 @@ jurisdiction: "SZ"
 number: "572.111"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege"
 lang: "de"
-version: "2024-10-01"
-source: "https://www.lexfind.ch/tolv/255169/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263564/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34801"
 format: "pdf"
 ---
 
 572.111
-Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung
-der Ausbildung im Bereich der Pflege (VVzEGzFGA) 1
+Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege (VVzEGzFGA) 1
 (Vom 20. August 2024)
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf § 18 des Einführungsgesetzes zum Bundesgesetz über die Förderung
@@ -50,7 +49,7 @@ a) Tertiärstufe:
 – Pflegefachperson HF
 b) Sekundarstufe II:
 – Gesundheitsfachperson EFZ (FaGe)
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 1
 
@@ -59,10 +58,11 @@ SRSZ 1.2.2025
 
 Bedarfsfaktor
 
-1 Das AGS ermittelt für jeden Akteur und die jeweiligen Bildungsgänge einen Be-
+1 Das AGS ermittelt für jeden Akteur und die jeweiligen Bildungsgänge einen
 
-darfsfaktor anhand des Ausbildungsbedarfs im Kanton Schwyz dividiert durch die
-von den Betrieben nach Abs. 2 gemeldeten oder plausibilisierten Daten im Total.
+Bedarfsfaktor anhand des Ausbildungsbedarfs im Kanton Schwyz dividiert durch
+die von den Betrieben nach Abs. 2 gemeldeten oder plausibilisierten Daten im
+Total.
 2 Die Betriebe der nachfolgenden Akteure sind verpflichtet, die folgenden Daten
 jeweils bis Ende Mai dem AGS bekannt zu geben:
 a) Spitex-Organisationen und Pflegeheime: Die geleisteten Pflegestunden im
@@ -110,14 +110,17 @@ B. Ausbildungsverbünde
 
 Erfüllung der Ausbildungsverpflichtung als Verbund
 
-1 Zwei oder mehrere Betriebe kommen als Verbund ihrer Ausbildungspflicht nach,
+1 Zwei
 
-wenn sie die erforderlichen Ausbildungsleistungen gesamthaft erbringen und die
-erforderlichen Daten gemeinsam bis Ende Mai dem AGS melden. Dabei gilt:
+oder mehrere Betriebe kommen als Verbund ihrer Ausbildungspflicht
+nach, wenn sie die erforderlichen Ausbildungsleistungen gesamthaft erbringen
+und die erforderlichen Daten gemeinsam bis Ende Mai dem AGS melden. Dabei
+gilt:
 a) Personen in Ausbildung auf Tertiärstufe sind nur für den Hauptausbildungsbetrieb anrechenbar;
 b) Personen in Ausbildung auf Sekundarstufe II, deren Praktikum sechs Monate
 oder weniger dauert, werden dem Betrieb angerechnet, mit dem der Lehrvertrag besteht.
-2 Erfolgt innert einer angemessenen Nachfrist keine gemeinsame Meldung der erforderlichen Daten, gilt die Ausbildungsverpflichtung als Verbund als nicht erfüllt.
+2 Erfolgt innert einer angemessenen Nachfrist keine gemeinsame Meldung der
+erforderlichen Daten, gilt die Ausbildungsverpflichtung als Verbund als nicht erfüllt.
 §8
 
 Beiträge für den Aufbau
@@ -146,23 +149,23 @@ Fr. 1800.-2 Spitälern werden für Ausbildungsleistungen gemäss Abs. 1 nur diej
 Bst. a des Spitalgesetzes vom 19. November 2014 (SpitG)4 abgedeckt sind.
 3 Die Beiträge werden jährlich vom AGS den ausbildenden Betrieben oder den
 Ausbildungsverbünden entrichtet.
+
+SRSZ 1.2.2026
+
+3
+
+572.111
 D. Ersatzabgabe und Verwendung
-§ 10
+§ 10 5
 
 Höhe
 
 1 Das AGS fordert jährlich bei den Betrieben, die ihrer Ausbildungsverpflichtung
 
-nicht nachgekommen sind, eine Ersatzabgabe in Höhe der Beiträge gemäss § 9
-Abs. 1 pro nicht belegtem Ausbildungsplatz gemäss Ausbildungsverpflichtung in
-Vollzeitäquivalenten.
-SRSZ 1.2.2025
-
-3
-
-572.111
-2 Abs. 1 ist sinngemäss für Ausbildungsverbünde anwendbar.
-
+nicht nachgekommen sind, eine Ersatzabgabe pro nicht belegtem Ausbildungsplatz gemäss Ausbildungsverpflichtung in Vollzeitäquivalenten. Die Höhe der Ersatzabgabe beträgt pro nicht belegtem Ausbildungsplatz:
+Fr. 9000.-a) auf Tertiärstufe 
+b) auf Sekundarstufe II 
+Fr. 1800.-2 Abs. 1 ist sinngemäss für Ausbildungsverbünde anwendbar.
 § 11
 
 Reduktion oder Verzicht
@@ -172,16 +175,17 @@ Reduktion oder Verzicht
 wenn der zur Ausbildung verpflichtete Betrieb oder Verbund nachweist, dass die
 Ausbildungsverpflichtung unverschuldet nicht erfüllt wurde.
 2 Das Gesuch ist bis Ende Mai einzureichen.
-§ 12
+§ 126
 
 Verwendung
 
 1 Die Erträge aus den Ersatzabgaben werden vom AGS anteilsmässig an die Be-
 
 triebe oder Verbünde für Ausbildungsleistungen des Vorjahres, die über die Ausbildungsverpflichtung hinausgehen, ausgerichtet.
-2 Die Verteilung des jährlichen Ertrages erfolgt im Verhältnis des Grades der Übererfüllung der Ausbildungsverpflichtung. Die Beiträge entsprechen maximal den
-Beiträgen nach § 9.
+2 Die Verteilung des jährlichen Ertrages erfolgt im Verhältnis des Grades der Übererfüllung der Ausbildungsverpflichtung. Die Beiträge entsprechen maximal der
+Höhe der Ersatzabgaben nach § 10 Abs. 1 pro Vollzeitäquivalent.
 3 Nicht verteilte Erträge sind auf das folgende Jahr zu übertragen.
+
 III. Unterstützungsbeiträge an Auszubildende
 § 13
 
@@ -194,13 +198,15 @@ a) Pflegefachperson FH;
 b) Pflegefachperson HF;
 c) Fachperson Gesundheit EFZ (FaGe).
 2 Die Ausbildungsbeiträge werden monatlich entrichtet und betragen pro Monat:
-a) für das 23. bis 25. Lebensjahr 
-Fr. 325.-b) für das 26. bis 28. Lebensjahr
-Fr. 650.-c) ab dem 29. Lebensjahr
-Fr. 1300.-3 Zudem erhält die auszubildende Person eine Pauschale von monatlich Fr. 500.--,
-sofern sie für mindestens ein minderjähriges oder in Ausbildung stehendes Kind
-zu sorgen hat, auch wenn sie jünger als 22 Jahre alt ist.
+a) für das 23. bis 25. Lebensjahr
+Fr. 325.-b) für das 26. bis 28. Lebensjahr 
+Fr. 650.-Fr. 1300.-c) ab dem 29. Lebensjahr 
+3 Zudem erhält die auszubildende Person eine Pauschale von monatlich
+Fr. 500.--, sofern sie für mindestens ein minderjähriges oder in Ausbildung stehendes Kind zu sorgen hat, auch wenn sie jünger als 22 Jahre alt ist.
 
+4
+
+572.111
 § 14
 
 Ausbildungsunterbruch
@@ -210,10 +216,6 @@ Pauschale gewährt, ausgenommen sind Unterbrüche infolge:
 a) schwerer Krankheit oder schwerem Unfall während höchstens eines Jahres;
 b) Mutterschaftsurlaub; oder
 c) Ausübung gesetzlicher Dienstpflicht.
-
-4
-
-572.111
 § 15
 
 Gesuch
@@ -228,6 +230,7 @@ c) entsprechende Unterlagen für die Geltendmachung einer Pauschale nach
 § 13 Abs. 3.
 2 Das Gesuch ist nach Vorgabe des AGS zu erneuern.
 3 Bei Bedarf kann das AGS weitere Unterlagen verlangen.
+
 IV. Rückerstattung
 § 16
 
@@ -237,12 +240,14 @@ Rückerstattungspflicht
 
 nen Unterstützungsbeiträge zurückzuzahlen.
 2 Keine Rückzahlungspflicht besteht bei Abbruch des Bildungsgangs innerhalb
+
 von sechs Monaten nach Beginn der Ausbildung sowie infolge:
 a) schwerer Krankheit oder schwerem Unfall;
 b) Schwangerschaft; oder
 c) definitiven Nichtbestehens von Prüfungen.
 3 Das AGS kann in weiteren, besonders begründeten Fällen auf eine Rückzahlung
 verzichten.
+
 V. Übergangsbestimmungen
 § 17
 
@@ -252,40 +257,45 @@ V. Übergangsbestimmungen
 
 pflichtung keine Ersatzabgaben erhoben.
 2 Die Ausbildungsverpflichtung gilt für das Jahr 2026 als erfüllt, wenn mindestens
+
 75% der erforderlichen Ausbildungsleistungen erbracht und die erforderlichen
 Daten innert Frist gemeldet wurden.
-§ 18
 
-Inkrafttreten
-
-1 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.5
-2 Sie ist auf die Geltungsdauer des Einführungsgesetzes befristet. Vorbehalten
-bleiben Rückerstattungen gemäss § 16.
-3 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung
-aufgenommen.
-
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 5
 
 572.111
+§ 18
+
+Inkrafttreten
+
+1 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.7
+2 Sie ist auf die Geltungsdauer des Einführungsgesetzes befristet. Vorbehalten
+bleiben Rückerstattungen gemäss § 16.
+3 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+
 § 19
 
 Änderung bisherigen Rechts
 
-Die Vollzugsverordnung zum Gesetz über Ausbildungsbeiträge vom 30. April 20036
-wird während der Geltungsdauer des Einführungsgesetzes wie folgt geändert:
+Die Vollzugsverordnung zum Gesetz über Ausbildungsbeiträge vom 30. April
+20038 wird während der Geltungsdauer des Einführungsgesetzes wie folgt geändert:
 § 8 Abs. 2
 Alle weiteren Einkünfte wie Unterhaltsbeiträge oder Renten, auf welche die auszubildende Person einen eigenen Anspruch hat, werden zu 50% als Eigenerwerb
 angerechnet. Davon ausgenommen und nicht angerechnet werden Unterstützungsbeiträge an Studierende gemäss dem Einführungsgesetz zum Bundesgesetz
-über die Förderung der Ausbildung im Bereich der Pflege vom 27. Juni 2024.7
+über die Förderung der Ausbildung im Bereich der Pflege vom 27. Juni 2024.9
 
-﻿1 GS 27-44.
+﻿1 GS 27-44 mit Änderungen vom 21. Oktober2025 (GS 27-78).
 ﻿2 SRSZ 572.100.
 ﻿3 SRSZ 661.110.
 ﻿4 SRSZ 574.110.
-﻿5 1. Oktober 2024 (Abl 2024 2259).
-﻿6 SRSZ 661.111.
-﻿7 SRSZ 572.100.
+﻿5 Abs. 1 in der Fassung vom 21. Oktober 2025.
+﻿6 Abs. 2 in der Fassung vom 21. Oktober 2025.
+﻿7 1. Oktober 2024 (Abl 2024 2259); Änderungen vom 21. Oktober 2025 am 1. Januar 2026 (Abl
+
+2025 2677) in Kraft getreten.
+﻿8 SRSZ 661.111.
+﻿9 SRSZ 572.100.
 
 6
