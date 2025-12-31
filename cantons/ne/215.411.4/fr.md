@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411.4"
 title: "Règlement concernant l'introduction du registre foncier fédéral"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/225820/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258693/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10994"
 format: "pdf"
 ---
@@ -19,12 +19,12 @@ concernant l'introduction du registre foncier fédéral
 (RI-RFF)1)
 
 Etat au
-1er janvier 2018
+1er janvier 2026
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 953 et 52, titre final, du code civil suisse2);
-vu l'article 104 de la loi concernant l'introduction du code civil suisse, du 22
-mars 19103);
+vu l'article 104 de la loi concernant l'introduction du code civil suisse, du 22 mars
+19103);
 sur la proposition du conseiller d'Etat, chef du département de Justice,
 arrête:
 
@@ -41,8 +41,8 @@ développement territorial et de l'environnement (ci-après: le département).
 
 Département
 
-Art. 25) 1Le département, par le service de la géomatique et du registre
-foncier, pourvoit à l'exécution du présent règlement et surveille la procédure
+Art. 25) 1Le département, par le service de la géomatique et du registre foncier,
+pourvoit à l'exécution du présent règlement et surveille la procédure
 d'introduction du registre foncier fédéral.
 2
 
@@ -62,7 +62,7 @@ que le présent règlement attribue au conservateur.
 
 1)
 
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 RLN III 271
 2) RS 210
 3) RSN 211.1
@@ -91,8 +91,16 @@ incorporés au
 registre fédéral
 
 Art. 6 Les documents suivants du registre foncier cantonal sont conservés
-comme parties intégrantes du registre foncier fédéral (art. 38, al. 2, tit. fin.,
-CC):
+comme parties intégrantes du registre foncier fédéral (art. 38, al. 2, tit. fin., CC):
+
+Registre en main
+des communes
+
+Art. 7 Dès la mise en vigueur du registre foncier fédéral sur le territoire d'une
+commune, les documents cadastraux en main de l'administration communale
+seront constitués par:
+
+au siège de chaque
 
 a) le journal;
 b) le registre des propriétaires;
@@ -110,10 +118,6 @@ i) les plans.
 –
 –
 –
-Registre en main
-des communes
-
-au siège de chaque
 
 le journal;
 le registre hypothécaire (qui tient lieu de registre des créanciers);
@@ -122,9 +126,6 @@ le registre des rectifications;
 le registre de la correspondance;
 les plans.
 
-Art. 7 Dès la mise en vigueur du registre foncier fédéral sur le territoire d'une
-commune, les documents cadastraux en main de l'administration communale
-seront constitués par:
 a) les plans;
 b) un état des parcelles indiquant les noms des propriétaires;
 c) un répertoire des propriétaires.
@@ -139,8 +140,8 @@ registre foncier
 fédéral
 
 Art. 8 1Sauf décision contraire du Conseil d'Etat, le registre foncier fédéral est
-introduit sur la base de la mensuration parcellaire existante (art. 40, al. 2, tit.
-fin., CC).
+introduit sur la base de la mensuration parcellaire existante (art. 40, al. 2, tit. fin.,
+CC).
 2
 
 Cette introduction est précédée de la réunion des biens-fonds contigus
@@ -190,8 +191,8 @@ l'arrêté du Conseil
 d'Etat
 
 Art. 128) 1L'arrêté du Conseil d'Etat décrétant l'introduction du registre foncier
-fédéral sur le territoire d'une commune est publié dans la Feuille officielle et
-dans la presse locale.
+fédéral sur le territoire d'une commune est publié dans la Feuille officielle et dans
+la presse locale.
 2
 
 Le département avise l'Office fédéral du registre foncier.
@@ -216,16 +217,15 @@ Il établit en outre un dossier collectif des droits de gage et un dossier colle
 des servitudes.
 Tenue à jour
 
-Art. 15 Toutes les opérations faites dans le registre cantonal jusqu'au
-moment de l'entrée en vigueur du registre foncier fédéral sont reportées au fur
-et à mesure dans les dossiers de dépouillement.
+Art. 15 Toutes les opérations faites dans le registre cantonal jusqu'au moment
+de l'entrée en vigueur du registre foncier fédéral sont reportées au fur et à
+mesure dans les dossiers de dépouillement.
 
 CHAPITRE 3
 Réunion des biens-fonds
 Projet
 
-Art. 16 Le conservateur dresse pour chaque propriétaire le tableau des
-biens-fonds contigus qui peuvent être réunis en une seule parcelle.
+Art. 16 Le conservateur dresse pour chaque propriétaire le tableau des biensfonds contigus qui peuvent être réunis en une seule parcelle.
 
 Enquête
 
@@ -252,8 +252,8 @@ enlevées.
 Décision sur
 opposition
 
-Art. 18 En cas d'opposition, le conservateur entend les intéressés. Il leur
-notifie sa décision.
+Art. 18 En cas d'opposition, le conservateur entend les intéressés. Il leur notifie
+sa décision.
 
 Numérotation des
 nouvelles
@@ -278,12 +278,12 @@ procédure
 Art. 219) 1L'épuration des servitudes se fait par le conservateur du registre
 foncier selon les dispositions suivantes. Au surplus, il applique le règlement sur
 l'épuration des servitudes, du 3 juillet 195910).
+2
+
 Les servitudes maintenues, modifiées ou radiées sont mises à l’enquête
 publique lors de l’enquête prévue aux articles 33 et suivants. Les intéressés
 peuvent, dans ce cadre, adresser leur réclamation au conservateur du registre
 foncier.
-2
-
 3
 
 Si le conservateur estime ne pas pouvoir y donner suite, il rend une décision
@@ -308,13 +308,13 @@ l'échéance de l'enquête.
 L'article 134a du règlement sur le registre foncier est applicable.
 
 CHAPITRE 5
-Transcription de l'état descriptif, des droits réels, des annotations
-et des mentions
+Transcription de l'état descriptif, des droits réels, des annotations et
+des mentions
 Teneur de la
 transcription
 
-Art. 22 Le conservateur détermine d'office le libellé qui devra figurer au
-registre foncier fédéral.
+Art. 22 Le conservateur détermine d'office le libellé qui devra figurer au registre
+foncier fédéral.
 
 Inscriptions
 inexactes
@@ -337,15 +337,15 @@ juridique (par ex.: transformation en mentions des "annotations" et des
 2
 
 Le conservateur vérifie si l'état descriptif correspond à la nature des lieux. Il
-sollicite à cet effet la collaboration des services cantonaux et fait les
-rectifications nécessaires.
+sollicite à cet effet la collaboration des services cantonaux et fait les rectifications
+nécessaires.
 Inscriptions
 incomplètes
 
-Art. 2413) Le conservateur se charge d'obtenir les indications nécessaires et
-le consentement des intéressés pour parfaire les inscriptions incomplètes (par
-ex.: état civil incomplet; communauté dont l'espèce n'est pas indiquée;
-annotations incomplètes au sens de l'article 71, alinéa 2, ORF).
+Art. 2413) Le conservateur se charge d'obtenir les indications nécessaires et le
+consentement des intéressés pour parfaire les inscriptions incomplètes (par ex.:
+état civil incomplet; communauté dont l'espèce n'est pas indiquée; annotations
+incomplètes au sens de l'article 71, alinéa 2, ORF).
 
 Inscriptions
 illégales
@@ -359,18 +359,18 @@ l'ancien droit
 
 Art. 26 Les droits réels qui ne peuvent plus être constitués en vertu des
 dispositions du code civil seront inscrits conformément à l'article 114 de
-l'ordonnance sur le registre foncier et aux articles 146 et 147 de la loi
-concernant l'introduction du code civil suisse.
+l'ordonnance sur le registre foncier et aux articles 146 et 147 de la loi concernant
+l'introduction du code civil suisse.
 Art. 26a14) 1Les inscriptions de propriété par étage constituées sous l'ancien
 droit cantonal et non transformées (art. 20 bis, tit. fin., CC) doivent être
 converties en inscriptions conformes au code civil suisse.
 2
 
-S'il n'est pas possible de procéder à une division verticale de la propriété à
-partir du sol, combinée avec une ou plusieurs servitudes d'empiétement, ou si
-les propriétaires intéressés ne donnent pas leur accord unanime à une autre
-solution, la transformation a lieu en une propriété par étage au sens des
-articles 712a et suivants du code civil.
+S'il n'est pas possible de procéder à une division verticale de la propriété à partir
+du sol, combinée avec une ou plusieurs servitudes d'empiétement, ou si les
+propriétaires intéressés ne donnent pas leur accord unanime à une autre
+solution, la transformation a lieu en une propriété par étage au sens des articles
+712a et suivants du code civil.
 3
 
 Le conservateur invite les propriétaires à lui fournir une déclaration écrite,
@@ -380,17 +380,17 @@ respectifs.
 4
 
 Faute par les intéressés de se mettre d'accord, le conservateur charge deux
-experts de l'établissement cantonal d'assurance immobilière contre l'incendie
-de faire les déterminations nécessaires. Les experts doivent donner aux
-ayants droit l'occasion de s'exprimer. Ils appliquent les articles 27 à 30 et
-tiennent un procès-verbal des opérations auxquelles ils procèdent. Leurs frais
-sont à la charge de l'Etat.
+experts de l'établissement cantonal d'assurance immobilière contre l'incendie de
+faire les déterminations nécessaires. Les experts doivent donner aux ayants
+droit l'occasion de s'exprimer. Ils appliquent les articles 27 à 30 et tiennent un
+procès-verbal des opérations auxquelles ils procèdent. Leurs frais sont à la
+charge de l'Etat.
 5
 
 Si la conciliation n'aboutit pas, les experts rendent une décision qu'ils notifient
-aux parties et au conservateur. Cette décision devient définitive faute de
-recours au département. L'autorité de recours peut, au besoin, ordonner une
-nouvelle expertise. Les articles 41 et suivants sont applicables.
+aux parties et au conservateur. Cette décision devient définitive faute de recours
+au département. L'autorité de recours peut, au besoin, ordonner une nouvelle
+expertise. Les articles 41 et suivants sont applicables.
 
 13)
 14)
@@ -411,9 +411,9 @@ Consultation des
 intéressés
 
 Art. 27 Lorsque l'application des dispositions qui précèdent appelle
-l'intervention des intéressés, le conservateur s'efforce d'obtenir par voie
-amiable les renseignements ou les consentements dont il a besoin et de
-concilier les parties.
+l'intervention des intéressés, le conservateur s'efforce d'obtenir par voie amiable
+les renseignements ou les consentements dont il a besoin et de concilier les
+parties.
 
 Sommation
 
@@ -432,8 +432,8 @@ La sommation impartit un délai de vingt jours.
 Deuxième
 sommation
 
-Art. 29 Le conservateur a la faculté de procéder à une nouvelle sommation
-en réduisant le délai à cinq jours au minimum.
+Art. 29 Le conservateur a la faculté de procéder à une nouvelle sommation en
+réduisant le délai à cinq jours au minimum.
 
 Prolongation des
 délais
@@ -462,8 +462,7 @@ CHAPITRE 6
 Mise à l’enquête
 Avis d'enquête
 
-Art. 3317) 1Le conservateur met à l’enquête, en son bureau, le nouveau
-grand-livre, les registres accessoires et les pièces de la procédure.
+Art. 3317) 1Le conservateur met à l’enquête, en son bureau, le nouveau grandlivre, les registres accessoires et les pièces de la procédure.
 2
 
 Il en informe les intéressés par un avis dans la Feuille officielle et leur impartit
@@ -488,25 +487,25 @@ Effets de la mise à
 l'enquête
 
 Art. 3418) 1Les avis de mise à l'enquête indiquent que, faute de réclamation
-écrite de leur part dans le délai fixé, les intéressés seront réputés avoir
-reconnu tacitement que la transcription de leurs droits est exacte et complète.
+écrite de leur part dans le délai fixé, les intéressés seront réputés avoir reconnu
+tacitement que la transcription de leurs droits est exacte et complète.
 2
 
 Le registre foncier fédéral entre en vigueur cinq jours après l'échéance de
-l'enquête pour toutes les parcelles et autres droits qui n'ont pas fait l'objet
-d'une réclamation. L'avis d'enquête le précise.
+l'enquête pour toutes les parcelles et autres droits qui n'ont pas fait l'objet d'une
+réclamation. L'avis d'enquête le précise.
 3
 
-L'existence de cas litigieux n'empêche pas la mise en vigueur du registre
-foncier fédéral.
+L'existence de cas litigieux n'empêche pas la mise en vigueur du registre foncier
+fédéral.
 4
 
 Lorsqu'une action en réinscription a été introduite, le juge civil communique au
 conservateur l'ouverture de l'action et le jugement définitif.
 5
 
-Le conservateur inscrit une annotation dès l'avis d'ouverture de la procédure.
-Il la radie d'office à fin de cause.
+Le conservateur inscrit une annotation dès l'avis d'ouverture de la procédure. Il
+la radie d'office à fin de cause.
 Procédure ensuite
 de réclamation
 
@@ -516,13 +515,15 @@ réclamation, il rend une décision motivée.
 
 Celle-ci peut faire l'objet d'un recours au département.
 
-avec effet à l'égard Art. 36 Si les réclamations présentées entraînent des changements pouvant
+avec effet à l'égard Art. 36
 des tiers
-porter préjudice à des tiers, le conservateur convoque tous les intéressés pour
 
+Si les réclamations présentées entraînent des changements pouvant
+porter préjudice à des tiers, le conservateur convoque tous les intéressés pour
 tâcher de les mettre d'accord. S'il y parvient, il leur fait signer une déclaration.
 Sinon il rend une décision et la notifie aux intéressés. L'article 35, alinéa 2, est
 applicable.
+
 Production des
 titres
 hypothécaires
@@ -548,8 +549,8 @@ d'enquête, le propriétaire touché reçoit une copie du grand livre.
 Etendue de la
 mise en vigueur
 
-Art. 39 La mise en vigueur du registre foncier fédéral a lieu simultanément
-pour tout le territoire communal ou pour des secteurs importants et nettement
+Art. 39 La mise en vigueur du registre foncier fédéral a lieu simultanément pour
+tout le territoire communal ou pour des secteurs importants et nettement
 délimités de celui-ci.
 Art. 4021)
 18)
@@ -573,7 +574,7 @@ recours
 Art. 4122) 1Les décisions prises par le conservateur du registre foncier en
 application des articles 32, 33 et 36 du présent règlement peuvent faire l'objet
 d'un recours au département, puis au Tribunal cantonal, conformément à la loi
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 197923).
+sur la procédure administrative (LPA), du 18 mars 202523).
 2
 
 Les recours collectifs sont irrecevables.
@@ -599,8 +600,8 @@ Décision du
 département
 
 Art. 4727) Le département notifie sa décision au recourant et la communique
-au conservateur du registre foncier et au service de la géomatique et du
-registre foncier.
+au conservateur du registre foncier et au service de la géomatique et du registre
+foncier.
 Art. 4828)
 
 Compétence du
@@ -618,11 +619,9 @@ Teneur selon A du 22 décembre 1993 (FO 1993 No 101), A du 18 février 2008 (FO 
 14) et A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
 23) RSN 152.130
 24) Abrogé par A du 27 juin 1980 (RLN VII 699)
-25) Teneur selon A du 22 décembre 1993 (FO 1993 N o 101) et A du 5 mars 2008 (FO 2008
-N° 16)
+25) Teneur selon A du 22 décembre 1993 (FO 1993 N o 101) et A du 5 mars 2008 (FO 2008 N° 16)
 26) Abrogés par A du 22 juillet 1977 (RLN VI 740)
-27) Teneur selon A du 22 décembre 1993 (FO 1993 N o 101) et A du 5 mars 2008 (FO 2008
-N° 16)
+27) Teneur selon A du 22 décembre 1993 (FO 1993 N o 101) et A du 5 mars 2008 (FO 2008 N° 16)
 28) Abrogé par A du 27 juin 1980 (RLN VII 699)
 29) Abrogés par A du 15 décembre 1980 (RLN VII 929)
 
@@ -633,17 +632,17 @@ TITRE V
 Conservation du registre foncier
 Conservation des Art. 5630) Les dossiers de dépouillement et les autres documents ayant servi
 documents
-de base à l'établissement du registre foncier fédéral sont conservés aux
+de base à l'établissement du registre foncier fédéral sont conservés aux archives
 d'établissement du
-archives conformément aux instructions du service de la géomatique et du
+conformément aux instructions du service de la géomatique et du registre
 RFF
 
-registre foncier.
+foncier.
 
 Tenue à jour
 
-Art. 57 Au fur et à mesure de la mise en vigueur du registre foncier fédéral,
-les inscriptions se font conformément aux prescriptions du code civil et de
+Art. 57 Au fur et à mesure de la mise en vigueur du registre foncier fédéral, les
+inscriptions se font conformément aux prescriptions du code civil et de
 l'ordonnance sur le registre foncier.
 
 Consultation
@@ -672,8 +671,8 @@ parcellaire
 
 Art. 60 1Si le Conseil d'Etat décide d'introduire le registre foncier fédéral dans
 une commune en connexion avec une nouvelle mensuration cadastrale, il
-déterminera dans quelle mesure les articles 53 à 85 du règlement sur le
-registre foncier sont applicables.
+déterminera dans quelle mesure les articles 53 à 85 du règlement sur le registre
+foncier sont applicables.
 
 Effet abrogatoire
 et entrée en
@@ -685,9 +684,9 @@ septembre 191132).
 
 2
 
-Le Conseil d'Etat décide dans quelle mesure le présent règlement s'applique
-à l'introduction du registre foncier fédéral faite en corrélation avec un
-remaniement parcellaire.
+Le Conseil d'Etat décide dans quelle mesure le présent règlement s'applique à
+l'introduction du registre foncier fédéral faite en corrélation avec un remaniement
+parcellaire.
 
 2
 
@@ -698,10 +697,10 @@ Règlement sanctionné par le Conseil fédéral le 26 février 1963.
 
 30)
 
-Teneur selon A du 22 décembre 1993 (FO 1993 No 101) et A du 5 mars 2008 (FO 2008
-N° 16)
-31) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 22 décembre 1993 (FO 1993 No 101) et A du 5 mars 2008 (FO 2008 N° 16)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 32) RS 215.411
+31)
 
 9
 
@@ -717,10 +716,14 @@ Dispositions générales et organiques
 
 CHAPITRE PREMIER
 Autorités et organes d'exécution
-Compétences: Conseil d'Etat ..............................................................
-Département .......................................................................................
-Conservateur ......................................................................................
-Substitut extraordinaire .......................................................................
+Compétences: Conseil d'Etat
+...........................................................................................................
+Département
+...........................................................................................................
+Conservateur
+...........................................................................................................
+Substitut extraordinaire
+...........................................................................................................
 
 1
 2
@@ -729,12 +732,17 @@ Substitut extraordinaire .......................................................
 
 CHAPITRE 2
 Registres
-Registres au bureau de l'arrondissement ............................................
+Registres au bureau de l'arrondissement
+...........................................................................................................
 Liste
-Pour le district: ....................................................................................
-Pour chaque territoire communal: .......................................................
-Registres cantonaux incorporés au registre fédéral ............................
-Registre en main des communes ........................................................
+Pour le district:
+...........................................................................................................
+Pour chaque territoire communal:
+...........................................................................................................
+Registres cantonaux incorporés au registre fédéral
+...........................................................................................................
+Registre en main des communes
+...........................................................................................................
 
 5
 5
@@ -747,10 +755,14 @@ Procédure d'établissement du registre foncier fédéral
 
 CHAPITRE PREMIER
 Principes généraux
-Conditions de l'introduction du registre foncier fédéral ........................
-Transcription d'office des anciennes inscriptions .................................
-Forme des avis et communications du conservateur ...........................
-Calcul des délais .................................................................................
+Conditions de l'introduction du registre foncier fédéral
+...........................................................................................................
+Transcription d'office des anciennes inscriptions
+...........................................................................................................
+Forme des avis et communications du conservateur
+...........................................................................................................
+Calcul des délais
+...........................................................................................................
 
 8
 9
@@ -759,23 +771,37 @@ Calcul des délais .............................................................
 
 CHAPITRE 2
 Ouverture de la procédure d'introduction
-Publication de l'arrêté du Conseil d'Etat ..............................................
-Autres modes d'information .................................................................
-Constitution des dossiers de dépouillement ........................................
-Tenue à jour ........................................................................................
+Publication de l'arrêté du Conseil d'Etat
+...........................................................................................................
+
+10
 
 12
+
+215.411.4
+Autres modes d'information
+...........................................................................................................
+Constitution des dossiers de dépouillement
+...........................................................................................................
+Tenue à jour
+...........................................................................................................
+
 13
 14
 15
 
 CHAPITRE 3
 Réunion des biens-fonds
-Projet ..................................................................................................
-Enquête ..............................................................................................
-Décision sur opposition .......................................................................
-Numérotation des nouvelles parcelles .................................................
-Modification du registre foncier et des dossiers de dépouillement ........
+Projet
+...........................................................................................................
+Enquête
+...........................................................................................................
+Décision sur opposition
+...........................................................................................................
+Numérotation des nouvelles parcelles
+...........................................................................................................
+Modification du registre foncier et des dossiers de dépouillement
+...........................................................................................................
 
 16
 17
@@ -785,51 +811,68 @@ Modification du registre foncier et des dossiers de dépouillement ........
 
 CHAPITRE 4
 Epuration des servitudes
-Compétence et procédure ...................................................................
-10
+Compétence et procédure
+...........................................................................................................
+Recours
+...........................................................................................................
+Action en réinscription
+...........................................................................................................
 
 21
-
-215.411.4
-Recours ..............................................................................................
-Action en réinscription .........................................................................
-
 21a
 21b
 
 CHAPITRE 5
 Transcription de l'état descriptif, des droits réels, des
 annotations et des mentions
-Teneur de la transcription ...................................................................
+Teneur de la transcription
 22
-Inscriptions inexactes ..........................................................................
+...........................................................................................................
+Inscriptions inexactes
 23
-Inscriptions incomplètes ......................................................................
+...........................................................................................................
+Inscriptions incomplètes
 24
-Inscriptions illégales ............................................................................
+...........................................................................................................
+Inscriptions illégales
 25
-Inscriptions d'institutions de l'ancien droit ............................................
+...........................................................................................................
+Inscriptions d'institutions de l'ancien droit
 26, 26a, 26b
-Consultation des intéressés ................................................................
+...............................................................................................
+Consultation des intéressés
 27
-Sommation ..........................................................................................
+...........................................................................................................
+Sommation
 28
-Deuxième sommation .........................................................................
+...........................................................................................................
+Deuxième sommation
 29
-Prolongation des délais .......................................................................
+...........................................................................................................
+Prolongation des délais
 30
-Cas liquidés ........................................................................................
+...........................................................................................................
+Cas liquidés
 31
-Sommations infructueuses ..................................................................
+...........................................................................................................
+Sommations infructueuses
 32
+...........................................................................................................
+11
 
+215.411.4
 CHAPITRE 6
 Mise à l’enquête
-Avis d'enquête ....................................................................................
-Effets de la mise à l'enquête ...............................................................
-Procédure ensuite de réclamation .......................................................
-avec effet à l'égard des tiers ...............................................................
-Production des titres hypothécaires ....................................................
+Avis d'enquête
+...........................................................................................................
+Effets de la mise à l'enquête
+...........................................................................................................
+Procédure ensuite de réclamation
+...........................................................................................................
+avec effet à l'égard des tiers
+...........................................................................................................
+Production des titres hypothécaires
+...........................................................................................................
 
 33
 34
@@ -839,9 +882,12 @@ Production des titres hypothécaires ...........................................
 
 CHAPITRE 7
 Entrée en vigueur
-Publication et information ....................................................................
-Etendue de la mise en vigueur ............................................................
-Abrogé ................................................................................................
+Publication et information
+...........................................................................................................
+Etendue de la mise en vigueur
+...........................................................................................................
+Abrogé
+...........................................................................................................
 
 38
 39
@@ -849,35 +895,49 @@ Abrogé ........................................................................
 
 TITRE III
 Des recours
-Autorité de recours ..............................................................................
+Autorité de recours
 41
-Abrogé ................................................................................................
+...........................................................................................................
+Abrogé
 42
-Instructions des recours ......................................................................
+...........................................................................................................
+Instructions des recours
 43
-Abrogés .............................................................................................. 44 – 46
-Décision du département ....................................................................
+...........................................................................................................
+Abrogés
+44 – 46
+.........................................................................................................
+Décision du département
 47
-Abrogé ................................................................................................
+...........................................................................................................
+Abrogé
 48
-Compétence du juge ...........................................................................
+...........................................................................................................
+Compétence du juge
 49
+...........................................................................................................
 
 TITRE IV
 Frais de l'introduction du registre foncier fédéral
-Abrogés .............................................................................................. 50 – 55
+Abrogés
+.........................................................................................................
+
+50 – 55
 
 TITRE V
 Conservation du registre foncier
-Conservation des documents d'établissement du RFF ........................
-Tenue à jour ........................................................................................
-Consultation ........................................................................................
+Conservation des documents d'établissement du RFF
+...........................................................................................................
+Tenue à jour
+...........................................................................................................
+Consultation
+...........................................................................................................
+
+12
 
 56
 57
 58
-
-11
 
 215.411.4
 TITRE VI
@@ -888,10 +948,12 @@ Disposition pénale
 TITRE VII
 Dispositions finales
 Introduction ensuite de nouvelle mensuration cadastrale ou de
-remaniement parcellaire ......................................................................
-Effet abrogatoire et entrée en vigueur .................................................
-
-12
+remaniement parcellaire
+...........................................................................................................
+Effet abrogatoire et entrée en vigueur
+...........................................................................................................
 
 60
 61
+
+13
