@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordonnance 1 du 11 août 1999 sur l'asile relative à la procédure (Ordonnance 1 sur l'asile, OA 1)"
 short: "OA 1"
 lang: "fr"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-1999-359-20250401-fr-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-359-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 1*<br>*sur l’asile relative à la procédure
 
 (Ordonnance 1 sur l’asile, OA 1)
 
-du 11 août 1999 (État le 1<sup>er</sup> avril 2025)
+du 11 août 1999 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -794,11 +794,11 @@ Annexe 3
 | Appenzell Rhodes-Intérieures | 0,2 | Schaffhouse | 1,0 |
 | Bâle-Campagne | 3,3 | Schwyz | 1,9 |
 | Bâle-Ville | 2,2 | Soleure | 3,2 |
-| Berne | 11,9 | Saint-Gall | 6,0 |
+| Berne | 11,8 | Saint-Gall | 6,0 |
 | Fribourg | 3,8 | Tessin | 4,0 |
 | Genève | 5,9 | Thurgovie | 3,3 |
 | Glaris | 0,5 | Uri | 0,4 |
-| Grisons | 2,3 | Vaud | 9,4 |
+| Grisons | 2,3 | Vaud | 9,5 |
 | Jura | 0,8 | Valais | 4,1 |
 | Lucerne | 4,8 | Zoug | 1,5 |
 | Neuchâtel | 2,0 | Zurich | 17,9 |
