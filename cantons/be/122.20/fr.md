@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.20"
 title: "Einführungsgesetz zum Ausländer- und Integrationsgesetz sowie zum Asylgesetz"
 lang: "fr"
-version: "2024-02-01"
-source: "https://www.lexfind.ch/tolv/253350/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256998/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23586"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 portant introduction de la loi fédérale sur l'asile et de la loi fédérale sur
 les étrangers et l'intégration (Li LFAE)
-du 09.12.2019 (état au 01.02.2024)
+du 09.12.2019 (état au 01.01.2026)
 
 Le Grand Conseil du canton de Berne,
 en application de l'article 12 de la Constitution fédérale (Cst.)1) et de l'article 29,
@@ -321,8 +321,8 @@ Les mesures à prendre dans des situations tendues sont régies par l'article 30
 Le Conseil-exécutif tient compte du nombre de places requises dans le domaine de l'aide d'urgence.
 Art. 21 Situation d'urgence
 1
-Les dispositions de la loi cantonale du 19 mars 2014 sur la protection de la
-population et la protection civile (LCPPCi)9) s'appliquent en situation d'urgence.
+Les dispositions de la loi cantonale du 11 septembre 2024 sur la protection de
+la population (LCPP)9) s'appliquent en situation d'urgence. *
 Art. 22 Exigences
 1
 Les structures d'hébergement d'urgence doivent, par leur situation, leur taille
@@ -789,6 +789,7 @@ Décision
 09.03.2022
 05.09.2023
 05.09.2023
+11.09.2024
 
 Entrée en vigueur
 01.07.2020
@@ -801,6 +802,7 @@ Entrée en vigueur
 01.11.2022
 01.02.2024
 01.02.2024
+01.01.2026
 
 Elément
 
@@ -818,6 +820,7 @@ Art. 23d
 Art. 23e
 Titre 2a
 Art. 5a
+Art. 21 al. 1
 
 première version
 modifié
@@ -829,6 +832,7 @@ introduit
 introduit
 introduit
 introduit
+modifié
 
 20-055
 22-070
@@ -840,6 +844,7 @@ introduit
 22-070
 24-008
 24-008
+25-102
 
 122.20
 
@@ -854,6 +859,7 @@ Texte législatif
 Titre 2a
 Art. 5a
 Titre 3.4
+Art. 21 al. 1
 Titre 3.4a
 Art. 23a
 Art. 23b
@@ -865,6 +871,7 @@ Art. 23e
 05.09.2023
 05.09.2023
 09.03.2022
+11.09.2024
 09.03.2022
 09.03.2022
 09.03.2022
@@ -877,6 +884,7 @@ Entrée en vigueur
 01.02.2024
 01.02.2024
 01.11.2022
+01.01.2026
 01.11.2022
 01.11.2022
 01.11.2022
@@ -892,6 +900,7 @@ première version
 introduit
 introduit
 modifié
+modifié
 introduit
 introduit
 introduit
@@ -903,6 +912,7 @@ introduit
 24-008
 24-008
 22-070
+25-102
 22-070
 22-070
 22-070

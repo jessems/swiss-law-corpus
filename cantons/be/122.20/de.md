@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.20"
 title: "Einführungsgesetz zum Ausländer- und Integrationsgesetz sowie zum Asylgesetz"
 lang: "de"
-version: "2024-02-01"
-source: "https://www.lexfind.ch/tolv/253350/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256998/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23586"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsgesetz zum Ausländer- und Integrationsgesetz sowie zum
 Asylgesetz (EG AIG und AsylG)
-vom 09.12.2019 (Stand 01.02.2024)
+vom 09.12.2019 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 12 der Bundesverfassung (BV) 1), Artikel 29 Absatz 1
@@ -304,7 +304,7 @@ Der Regierungsrat berücksichtigt dabei den Platzbedarf im Nothilfebereich.
 
 Art. 21 Notlage
 1
-In Notlagen kommen die Bestimmungen des Kantonalen Bevölkerungsschutz- und Zivilschutzgesetzes vom 19. März 2014 (KBZG)9) zur Anwendung.
+In Notlagen kommen die Bestimmungen des Kantonalen Bevölkerungsschutzgesetzes vom 11. September 2024 (KBSG)9) zur Anwendung. *
 
 9)
 
@@ -746,6 +746,7 @@ Beschluss
 09.03.2022
 05.09.2023
 05.09.2023
+11.09.2024
 
 Inkrafttreten
 01.07.2020
@@ -758,6 +759,7 @@ Inkrafttreten
 01.11.2022
 01.02.2024
 01.02.2024
+01.01.2026
 
 Element
 Erlass
@@ -770,6 +772,7 @@ Art. 23d
 Art. 23e
 Titel 2a
 Art. 5a
+Art. 21 Abs. 1
 
 Änderung
 Erstfassung
@@ -782,6 +785,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 BAG-Fundstelle
 20-055
@@ -794,6 +798,7 @@ BAG-Fundstelle
 22-070
 24-008
 24-008
+25-102
 
 17
 
@@ -805,6 +810,7 @@ Erlass
 Titel 2a
 Art. 5a
 Titel 3.4
+Art. 21 Abs. 1
 Titel 3.4a
 Art. 23a
 Art. 23b
@@ -817,6 +823,7 @@ Beschluss
 05.09.2023
 05.09.2023
 09.03.2022
+11.09.2024
 09.03.2022
 09.03.2022
 09.03.2022
@@ -829,6 +836,7 @@ Inkrafttreten
 01.02.2024
 01.02.2024
 01.11.2022
+01.01.2026
 01.11.2022
 01.11.2022
 01.11.2022
@@ -840,6 +848,7 @@ Inkrafttreten
 Erstfassung
 eingefügt
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -853,6 +862,7 @@ BAG-Fundstelle
 24-008
 24-008
 22-070
+25-102
 22-070
 22-070
 22-070
