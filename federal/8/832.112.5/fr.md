@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/164"
 title: "Ordonnance du 3 juillet 2001 concernant la réduction des primes dans l’assurance-maladie en faveur des rentiers qui résident dans un État membre de l’Union européenne, en Islande, en Norvège ou au Royaume-Uni (ORPMUE)"
 short: "ORPMUE"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-164-20230101-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-164-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant la réduction des primes dans l’assurance-maladie en 
 
 (ORPMUE)
 
-du 3 juillet 2001 (État le 1<sup>er</sup> janvier 2023)
+du 3 juillet 2001 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -137,7 +137,7 @@ En cas d’extinction du droit aux réductions de primes, l’assureur demande �
 
 ###### Art. 17 Décompte et contrôle de l’utilisation des subsides fédéraux
 
-<sup>1</sup> L’art. 5, al. 1 et 2, et l’art. 6 de l’ordonnance du 7 novembre 2007 sur les subsides fédéraux destinés à la réduction de primes dans l’assurance-maladie[^21] sont applicables par analogie en ce qui concerne le décompte et le contrôle de l’utilisation de ces subsides.[^22]
+<sup>1</sup> L’art. 21, al. 1 et 2, et l’art. 22 de l’ordonnance du 12 septembre 2025 sur les contributions des cantons et les subsides de la Confédération à la réduction des primes dans l’assurance-maladie[^21] sont applicables par analogie en ce qui concerne le décompte et le contrôle de l’utilisation des subsides de la Confédération.[^22]
 
 <sup>2</sup> Les données contenues dans la formule nécessaire pour le décompte doivent être différenciées selon les États membres de l’Union européenne, l’Islande, la Norvège et le Royaume-Uni et selon les assureurs.[^23]
 
@@ -188,11 +188,11 @@ v = u * r(a) / r(p)
 [^19]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3901).
 [^20]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 [^21]: RS 832.112.4
-[^22]: Nouvelle teneur selon l’art. 9 al. 2 de l’O du 7 nov. 2007 sur les subsides fédéraux destinés à la réduction des primes dans l’assurance-maladie, en vigueur depuis le 1er janv. 2008 (RO 2007 6071).
+[^22]: Nouvelle teneur selon l’art. 26 ch. 2 de l’O du 12 sept. 2025 sur les contributions des cantons et les subsides de la Confédération à la réduction des primes dans l’assurance-maladie, en vigueur depuis le 1er janv. 2026 (RO 2025 581).
 [^23]: Nouvelle teneur selon le ch. I 5 de l’O du 26 oct. 2022 concernant la mise en œuvre de la Convention sur la coordination de la sécurité sociale entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, en vigueur depuis le 1er janv. 2023 (RO 2022 658).
 [^24]: Nouvelle teneur selon le ch. I 5 de l’O du 26 oct. 2022 concernant la mise en œuvre de la Convention sur la coordination de la sécurité sociale entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, en vigueur depuis le 1er janv. 2023 (RO 2022 658).
 [^25]: Abrogé par le ch. IV 53 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 [^26]: RO 2005 6645. Abrogée par le ch. I de l’O du 20 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 3901).
 [^27]: RS 831.10
 [^28]: RS 831.40
-[^29]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
+[^29]: Le document peut être consulté à l’adresse suivante: www.ofsp . admin.ch/ref .
