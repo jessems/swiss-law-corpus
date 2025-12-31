@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "414.70"
 title: "Gesetz über die Fachhochschule Westschweiz Valais/Wallis"
 lang: "fr"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/414.70/versions/1751/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/414.70/versions/3375/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19611"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>sur la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis
 
-du 16.11.2012 (état 01.01.2015)
+du 16.11.2012 (état 01.01.2026)
 
 Le Grand Conseil du canton du Valais
 
@@ -78,6 +78,8 @@ ordonne:[^1]
 <sup>1</sup> La HES-SO Valais/Wallis est placée sous la haute surveillance du Conseil d'Etat, qui l'exerce par l'intermédiaire du département en charge de l’éducation (ci-après: département).
 
 <sup>2</sup> Le département assure la surveillance des activités déployées par la HES-SO Valais/Wallis dans le cadre de la convention d’objectifs et des contrats de prestations conclus entre l’Etat du Valais et la HES-SO Valais/Wallis.
+
+<sup>3</sup> Sont réservées les dispositions de la loi sur l’encouragement des hautes écoles et de la recherche (LEHER) relatives à la surveillance, la protection des titres et la protection contre les discriminations et les fraudes. \*
 
 # 2 Principes de fonctionnement
 
@@ -303,7 +305,7 @@ ordonne:[^1]
   -  montants pour la formation de base,
   -  montants destinés aux autres missions HES,
   -  montants destinés à la mise à disposition des bâtiments;
-- b) sommes versées par le canton selon le contrat de prestations et les communes sièges à titre de:
+- b) \* sommes versées par le canton selon les contrats de prestations au titre du:
   -  financement des coûts liés aux conditions locales particulières, notamment le bilinguisme, et aux missions spécifiques cantonales,
   -  financement des activités de recherche et autres missions relevant de la stratégie cantonale;
 - c) sommes perçues directement par la HES-SO Valais/Wallis:
@@ -316,9 +318,9 @@ ordonne:[^1]
 
 <sup>3</sup> La HES-SO Valais/Wallis recherche activement des sources de financement complémentaires, publiques, institutionnelles et privées.
 
-###### Art. 31 Contribution des communes sièges
+###### Art. 31 Contributions des communes sièges \*
 
-<sup>1</sup> Les contributions des communes sièges sont arrêtées par la loi fixant la localisation des écoles cantonales du degré tertiaire et la contribution des communes sièges.
+<sup>1</sup> Les contributions des communes sièges sont arrêtées par la loi fixant la localisation des institutions cantonales de formation et de recherche du degré tertiaire et la contribution des communes sièges. \*
 
 ###### Art. 32 Investissements
 
@@ -410,11 +412,19 @@ RCV BO/Abl. 50/2012, 52/2014
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 16.11.2012 | 01.01.2015 | Acte législatif | première version | BO/Abl. 50/2012, 52/2014 |
+| 15.05.2024 | 01.01.2026 | Art. 4 al. 3 | introduit | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 30 al. 1, b) | modifié | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 31 | titre modifié | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 31 al. 1 | modifié | RO/AGS 2024-107 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 16.11.2012 | 01.01.2015 | première version | BO/Abl. 50/2012, 52/2014 |
+| Art. 4 al. 3 | 15.05.2024 | 01.01.2026 | introduit | RO/AGS 2024-107 |
+| Art. 30 al. 1, b) | 15.05.2024 | 01.01.2026 | modifié | RO/AGS 2024-107 |
+| Art. 31 | 15.05.2024 | 01.01.2026 | titre modifié | RO/AGS 2024-107 |
+| Art. 31 al. 1 | 15.05.2024 | 01.01.2026 | modifié | RO/AGS 2024-107 |
 
 [^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.

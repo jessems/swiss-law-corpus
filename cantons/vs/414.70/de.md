@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "414.70"
 title: "Gesetz über die Fachhochschule Westschweiz Valais/Wallis"
 lang: "de"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/414.70/versions/1751/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/414.70/versions/3375/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19611"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Fachhochschule Westschweiz Valais/Wallis
 
-vom 16.11.2012 (Stand 01.01.2015)
+vom 16.11.2012 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -78,6 +78,8 @@ verordnet:[^1]
 <sup>1</sup> Die HES-SO Valais/Wallis steht unter der Oberaufsicht des Staatsrates, der diese über das für Erziehung zuständige Departement (nachfolgend: Departement) ausübt.
 
 <sup>2</sup> Das Departement stellt die Aufsicht über die Tätigkeiten sicher, die von der HES-SO Valais/Wallis im Rahmen der Zielvereinbarung und der Leistungsvereinbarungen zwischen dem Staat Wallis und der HES-SO Valais/Wallis ausgeübt werden.
+
+<sup>3</sup> Die Bestimmungen des Gesetzes über die Förderung von Hochschulen und Forschung (FHFG) betreffend die Aufsicht, den Schutz der Titel und den Schutz vor Diskriminierung und Betrug bleiben vorbehalten. \*
 
 # 2 Betriebsgrundsätze
 
@@ -303,7 +305,7 @@ verordnet:[^1]
   -  Beträge für die Grundausbildung,
   -  Beträge für weitere Fachhochschulaufgaben,
   -  Beträge für die Bereitstellung der Gebäude;
-- b) Beträge, die vom Kanton gemäss der Leistungsvereinbarung und von den Standortgemeinden überwiesen werden für:
+- b) \* Beträge, die vom Kanton überwiesen und gemäss Leistungsverträgen geregelt werden für:
   -  die Finanzierung der Kosten im Zusammenhang mit den örtlichen Besonderheiten, namentlich die Zweisprachigkeit, und den besonderen kantonalen Aufgaben,
   -  die Finanzierung der Forschungstätigkeiten und weiteren Aufgaben, die zur kantonalen Strategie gehören;
 - c) Beträge, die direkt bei der HES-SO Valais/Wallis erhoben werden:
@@ -316,9 +318,9 @@ verordnet:[^1]
 
 <sup>3</sup> Die HES-SO Valais/Wallis sucht aktiv zusätzliche öffentliche, institutionelle und private Geldquellen.
 
-###### Art. 31 Beteiligung der Standortgemeinden
+###### Art. 31 Beteiligung der Standortgemeinden \*
 
-<sup>1</sup> Die Beteiligungen der Standortgemeinden werden im Gesetz zur Standortbestimmung und Beteiligung der Standortgemeinden für die kantonalen Schulen der tertiären Stufe festgehalten.
+<sup>1</sup> Die Beteiligungen der Standortgemeinden werden im Gesetz zur Standortbestimmung der kantonalen Bildungs- und Forschungsinstitutionen der Tertiärstufe und über den Beitrag der Standortgemeinden festgehalten. \*
 
 ###### Art. 32 Investitionen
 
@@ -410,11 +412,19 @@ CSW BO/Abl. 50/2012, 52/2014
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 16.11.2012 | 01.01.2015 | Erlass | Erstfassung | BO/Abl. 50/2012, 52/2014 |
+| 15.05.2024 | 01.01.2026 | Art. 4 Abs. 3 | eingefügt | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 30 Abs. 1, b) | geändert | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 31 | Titel geändert | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 31 Abs. 1 | geändert | RO/AGS 2024-107 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 16.11.2012 | 01.01.2015 | Erstfassung | BO/Abl. 50/2012, 52/2014 |
+| Art. 4 Abs. 3 | 15.05.2024 | 01.01.2026 | eingefügt | RO/AGS 2024-107 |
+| Art. 30 Abs. 1, b) | 15.05.2024 | 01.01.2026 | geändert | RO/AGS 2024-107 |
+| Art. 31 | 15.05.2024 | 01.01.2026 | Titel geändert | RO/AGS 2024-107 |
+| Art. 31 Abs. 1 | 15.05.2024 | 01.01.2026 | geändert | RO/AGS 2024-107 |
 
 [^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.
