@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "831.1"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2023-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/831.1/versions/3502/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/831.1/versions/3862/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15512"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzhaushaltsverordnung
 
 (FHV)
 
-vom 17.12.1996 (Stand 01.06.2023)
+vom 17.12.1996 (Stand 01.01.2026)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -111,7 +111,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Einlagen in Spezialfinanzierungen erfolgen höchstens im Umfang der zweckgebundenen Einnahmen oder der im Voranschlag eingestellten Beträge.
 
-<sup>2</sup> Verpflichtungen und Vorschüsse der Spezialfinanzierungen werden verzinst.
+<sup>2</sup> …\*
 
 ## (2.4.) 4. Obliegenheiten der rechnungsführenden Stellen
 
@@ -433,6 +433,7 @@ nGS 32–25
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 32–25 | 17.12.1996 | 01.01.1997 |
+| Art. 12, Abs. 2 | aufgehoben | 2026-002 | 13.01.2026 | 01.01.2026 |
 | Art. 15, Abs. 2 | geändert | 2019-029 | 19.03.2019 | 01.06.2019 |
 | Art. 26 | Artikeltitel geändert | 2018-036 | 20.03.2018 | 01.01.2018 |
 | Art. 26 | Artikeltitel geändert | 2020-086 | 13.10.2020 | 01.01.2021 |
@@ -467,6 +468,7 @@ nGS 32–25
 | 29.06.2021 | 01.10.2021 | Art. 43, Abs. 1 | geändert | 2021-066 |
 | 06.07.2021 | 01.08.2021 | Art. 43a | eingefügt | 2021-068 |
 | 25.04.2023 | 01.06.2023 | Art. 42, Abs. 1 | geändert | 2023-031 |
+| 13.01.2026 | 01.01.2026 | Art. 12, Abs. 2 | aufgehoben | 2026-002 |
 
 [^1]: sGS 140.1.
 [^2]: Abgekürzt FHV. In Vollzug ab 1 Januar 1997.
