@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Ordinanza del 18 maggio 2005 sugli emolumenti per l'esecuzione della legislazione in materia di prodotti chimici da parte delle autorità federali (Ordinanza sugli emolumenti in materia di prodotti chimici, OEPChim)"
 short: "OEPChim"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2005-469-20240701-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2005-469-20260101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli emolumenti per l’esecuzione della legislazione<br>in materi
 
 (Ordinanza sugli emolumenti in materia di prodotti chimici, <br>OEPChim)
 
-del 18 maggio 2005 (Stato 1° luglio 2024)
+del 18 maggio 2005 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -167,20 +167,28 @@ Allegato
 | 2.1 Emolumento di base per una sostanza e un impiego | 10 000 – 40 000 |
 | 2.2 Emolumento suppletivo per un’ulteriore sostanza di un gruppo di sostanze secondo l’allegato XI sezione 1.5 del regolamento (CE) n. 1907/2006[^9] | <br><br>1 000 – 10 000 |
 | 2.3 Emolumento suppletivo per un impiego supplementare | 1 000 – 10 000 |
-| 3 *Elaborazione di una notifica concernente il processo**di fabbricazione all’interno di un sistema chiuso secondo l’al**legato 1.17 numero 4* | [tab]500 – 3 000 |
+| 3[^10] *Elaborazione di una notifica concernente il processo**di fabbricazione all’interno di un sistema chiuso secondo l’al**legato 1.17 numero 4* | [tab]500 – 3 000 |
 | 4 *Trattamento di una**domanda**di restituzione della tassa**secondo**l’allegato 2.15 numero 6.6**<sup>bis</sup>* | [tab] |
 | 4.1 per pile per apparecchiature | [tab]100 |
 | 4.2 per pile per veicoli e pile industriali | [tab]400 |
 
-# IV. Emolumenti secondo l’ordinanza del 18 maggio 2005[^10] sulla buona prassi di laboratorio (OBPL)
+| 5 *Rilascio e proroga di un’autorizzazione speciale secondo gli art. 12 cpv. 4 e 9 cpv. 3 ORRPChim* | 50 |
+|---|---|
+| 5.1 Emolumento per la ricerca di un tirocinio di adattamento secondo l’art. 8*a* cpv. 3 ORRPChim | 300–500 |
+| 5.2 Emolumento d’esame secondo l’art. 8*a* cpv. 3 ORRPChim | 50 |
+| 6 *Trattamento di una domanda di raccordo all’interfaccia standard secondo l’art. 10 dell’ordinanza dell’ordinanza del 16 novembre 2022*[^11] *sul registro delle autorizzazioni speciali per l’impiego di prodotti fitosanitari* |  |
+| 6.1 Emolumento unico per il trattamento della domanda e la consulenza sulla programmazione dell’interfaccia standard, compresi il certificato e la formazione degli utenti | 200–7 000 |
+| 6.2 Eventuale emolumento annuo aggiuntivo per l’assistenza tecnica, il rinnovo del certificato e il controllo della qualità dei dati | 200–5 000 |
+
+# IV. Emolumenti secondo l’ordinanza del 18 maggio 2005[^12] sulla buona prassi di laboratorio (OBPL)
 
 |  | Fr. |
 |---|---|
 | Controllo della conformità della buona prassi di laboratorio; preparazione, esecuzione, stesura del rapporto per mezza giornata e per persona | <br><br>600 – 900 |
 
-Gli emolumenti riscossi dall’Istituto svizzero per gli agenti terapeutici sono definiti nel numero IV capoverso 3 dell’allegato all’ordinanza del 9 novembre 2001[^11] sugli emolumenti dell’Istituto svizzero per gli agenti terapeutici.
+Gli emolumenti riscossi dall’Istituto svizzero per gli agenti terapeutici sono definiti nel numero IV capoverso 3 dell’allegato all’ordinanza del 9 novembre 2001[^13] sugli emolumenti dell’Istituto svizzero per gli agenti terapeutici.
 
-[^1]: RS 813.1
+[^1]: RU 2005 2869 RS 813.1
 [^2]: RS 814.01
 [^3]: RS 172.041.1
 [^4]: RS 172.041.1
@@ -189,5 +197,7 @@ Gli emolumenti riscossi dall’Istituto svizzero per gli agenti terapeutici sono
 [^7]: RS 813.12
 [^8]: RS 814.81
 [^9]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dic. 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato l’ultima volta dal regolamento (UE) n. 412/2012, GU L 128 del 16.5.2012, pag. 1.
-[^10]: RS 813.112.1
-[^11]: [RU 2001 3525, 2002 3321, 2004 1367, 2005 2129 n II. RU 2006 3681 art. 14]. Vedi ora l’O del 2 dic. 2011 (RS 812.214.5).
+[^10]: In seguito all’introduzione di un n. 3 il 1° giu. 2023 (RU 2023 191), i n. 3 e segg. della RU 2022 788 sono rinumerati in 4 e segg.
+[^11]: RS 814.88
+[^12]: RS 813.112.1
+[^13]: [RU 2001 3525, 2002 3321, 2004 1367, 2005 2129 n II. RU 2006 3681 art. 14]. Vedi ora l’O del 2 dic. 2011 (RS 812.214.5).
