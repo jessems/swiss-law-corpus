@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.14"
 title: "Verordnung über die Finanzierung von Pflegeleistungen"
 lang: "de"
-version: "2024-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/362.14/versions/3844/show_as_json"
+version: "2026-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/362.14/versions/4380/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2655"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Finanzierung von Pflegeleistungen
 
-Vom 22.02.2011 (Stand 01.01.2024)
+Vom 22.02.2011 (Stand 01.01.2026)
 
 Der Regierungsrat des Kanton Basel-Landschaft,
 
@@ -52,6 +52,24 @@ beschliesst:
 - a. \* für Massnahmen der Abklärung, Beratung und Koordination
 - b. \* für Massnahmen der Untersuchung und Behandlung
 - c. \* für Massnahmen der Grundpflege
+
+###### § 1b \* Anrechenbare Normkosten für Inhouse-Spitex und pflegende Angehörige
+
+<sup>1</sup> Die anrechenbaren Normkosten gemäss § 15c EG KVG betragen abweichend von § 1a für ambulante Pflegeleistungen, die durch Inhouse-Spitex-Organisationen und Organisationen, die pflegende Angehörige beschäftigen, erbracht werden, in der 1. Stunde:
+
+- a. für Massnahmen der Abklärung, Beratung und Koordination
+- b. für Massnahmen der Untersuchung und Behandlung
+- c. für Massnahmen der Grundpflege
+
+<sup>2</sup> Die anrechenbaren Normkosten gemäss § 15c EG KVG betragen abweichend von § 1a für ambulante Pflegeleistungen, die durch Organisationen gemäss Abs. 1 erbracht werden, ab der 2. Stunde:
+
+- a. für Massnahmen der Abklärung, Beratung und Koordination
+- b. für Massnahmen der Untersuchung und Behandlung
+- c. für Massnahmen der Grundpflege
+
+<sup>3</sup> Die Normkosten gemäss Abs. 1 und 2 können von Organisationen abgerechnet werden, die einen Qualitätsnachweis gemäss § 6a der Altersbetreuungs- und Pflegeverordnung erbracht haben. Der Nachweis ist spätestens 4 Wochen vor der Rechnungsstellung an die Volkswirtschafts- und Gesundheitsdirektion einzureichen.
+
+<sup>4</sup> Ohne Qualitätsnachweis gemäss Abs. 3 besteht kein Anspruch auf eine Finanzierung der Pflegeleistungen durch die Gemeinde oder den Kanton. Die ungedeckten Kosten dürfen nicht der versicherten Person in Rechnung gestellt werden.
 
 ###### § 2 \* Kostenanteil der versicherten Person
 
@@ -178,6 +196,7 @@ GS 37.0396
 | 19.12.2023 | 01.01.2024 | § 1 | aufgehoben | GS 2023.105 |
 | 19.12.2023 | 01.01.2024 | § 1<sup>bis</sup> Abs. 1 | geändert | GS 2023.105 |
 | 19.12.2023 | 01.01.2024 | § 1<sup>bis</sup> Abs. 3 | geändert | GS 2023.105 |
+| 16.12.2025 | 01.01.2026 | § 1b | eingefügt | GS 2025.073 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -284,6 +303,7 @@ GS 37.0396
 | § 1a Abs. 2, Bst. b. | 21.11.2023 | 01.01.2024 | geändert | GS 2023.079 |
 | § 1a Abs. 2, Bst. c. | 12.11.2019 | 01.01.2020 | geändert | GS 2019.062 |
 | § 1a Abs. 2, Bst. c. | 21.11.2023 | 01.01.2024 | geändert | GS 2023.079 |
+| § 1b | 16.12.2025 | 01.01.2026 | eingefügt | GS 2025.073 |
 | § 2 | 11.12.2012 | 01.01.2013 | totalrevidiert | GS 37.1211 |
 | § 2 Abs. 1, Bst. a. | 12.11.2019 | 01.01.2020 | geändert | GS 2019.062 |
 | § 2 Abs. 1, Bst. b. | 12.11.2019 | 01.01.2020 | geändert | GS 2019.062 |
