@@ -4,23 +4,23 @@ sr: "412.101.222.30"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/643"
 title: "Ordonnance du SEFRI du 3 octobre 2017 sur la formation professionnelle initiale de technologue en dispositifs médicaux avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/643/20240601/fr/xml/fedlex-data-admin-ch-eli-cc-2017-643-20240601-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/643/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-643-20260101-fr-xml-2.xml"
 format: "akn"
 ---
 
 412.101.222.30
 
-Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de technologue en dispositifs médicaux avec certificat fédéral de capacité (CFC)*
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de technologue en dispositifs médicaux avec certificat fédéral de capacité (CFC)[^1]*
 
-du 3 octobre 2017 (État le 1<sup>er</sup> juin 2024)
+du 3 octobre 2017 (État le 1<sup>er</sup> janvier 2026)
 
 | 87101 | Technologue en dispositifs médicaux CFC Medizinproduktetechnologin EFZ / Medizinproduktetechnologe EFZ Tecnologa per dispositivi medici AFC / Tecnologo per dispositivi medici AFC |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],<br>vu l’art. 4*a*, al. 1[^3], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
 arrête:
 
@@ -100,7 +100,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>3</sup> Les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^5], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^6], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -127,7 +127,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^7] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent admettre des langues d’enseignement supplémentaires.
 
@@ -152,7 +152,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^7], édicté par l’organisation du monde du travail compétente et approuvé par le SEFRI, est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^9], édicté par l’organisation du monde du travail compétente et approuvé par le SEFRI, est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -262,7 +262,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1. | Lavage et désinfection des dispositifs médicaux; assemblage et emballage des dispositifs médicaux; stérilisation des dispositifs médicaux | 150 min. |  | 60 % |
 | 2. | Gestion des dispositifs médicaux et organisation des tâches inhérentes au processus de retraitement; assurance de la qualité et du respect des exigences établies par la législation et par des normes techniques |  | 30 min. | 40 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^10] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -368,7 +368,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Disposition transitoire et première application de dispositions particulières
 
-<sup>1</sup> Les personnes justifiant d’une formation de niveau II d’assistant technique en stérilisation SSSH/H+ et d’au moins 5 ans d’expérience dans le domaine de la formation des technologues en dispositifs médicaux CFC sont autorisées à former des personnes pendant 10 ans au plus à compter de l’entrée en vigueur de la présente ordonnance.[^9]
+<sup>1</sup> Les personnes justifiant d’une formation de niveau II d’assistant technique en stérilisation SSSH/H+ et d’au moins 5 ans d’expérience dans le domaine de la formation des technologues en dispositifs médicaux CFC sont autorisées à former des personnes pendant 10 ans au plus à compter de l’entrée en vigueur de la présente ordonnance.[^12]
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 15 à 21) sont applicables au 1<sup>er</sup> janvier 2021.
 
@@ -376,12 +376,15 @@ Elle est notamment chargée des tâches suivantes:
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 
-[^1]: RS 412.10
-[^2]: RS 412.101
-[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^4]: RS 822.115
-[^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^6]: RS 412.101.241
-[^7]: Plan de formation du 3 octobre 2017 relatif à l’ordonnance du SEFRI sur la formation professionnelle initiale de technologue en dispositifs médicaux avec certificat fédéral de capacité (CFC), disponible à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^7]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
 [^8]: RS 412.101.241
-[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 29 avr. 2024, en vigueur depuis le 1er juin 2024 (RO 2024 193).
+[^9]: Plan de formation du 3 octobre 2017 relatif à l’ordonnance du SEFRI sur la formation professionnelle initiale de technologue en dispositifs médicaux avec certificat fédéral de capacité (CFC), disponible à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^10]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^11]: RS 412.101.241
+[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 29 avr. 2024, en vigueur depuis le 1er juin 2024 (RO 2024 193).
