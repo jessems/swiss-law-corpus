@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "731.1"
 title: "Einführungsverordnung zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/731.1/versions/737/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/731.1/versions/1453/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12330"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsverordnung<br>zum Bundesgesetz über die Arbeit in Industrie, Gewerb
 
 (Kantonale Arbeitsverordnung, kArV)
 
-vom 26.03.2002 (Stand 01.01.2016)
+vom 26.03.2002 (Stand 01.01.2026)
 
 Der Regierungsrat von Nidwalden,
 
@@ -51,23 +51,23 @@ beschliesst:
 
 <sup>1</sup> Das Arbeitsamt kann zur Mitwirkung beim Vollzug das Amt für Feuerschutz, die Kantonspolizei sowie weitere Ämter heranziehen.
 
-###### § 4 Gemeinderat
+###### § 4 Baubewilligungsbehörde \*
 
-<sup>1</sup> Die Verfahren der Plangenehmigung und der Planbegutachtung werden durch den Gemeinderat koordiniert.
+<sup>1</sup> Die Verfahren der Plangenehmigung und der Planbegutachtung werden durch die Baubewilligungsbehörde koordiniert. \*
 
 ###### § 5 Plangenehmigung
 
-<sup>1</sup> Gesuche für Plangenehmigungen gemäss Art. 7 und 8 Arbeitsgesetz sind mit dem Baugesuch beim Gemeinderat einzureichen, welcher diese an das Arbeitsamt zur Bearbeitung und Entscheidung weiterleitet.
+<sup>1</sup> Gesuche für Plangenehmigungen gemäss Art. 7 und 8 Arbeitsgesetz sind mit dem Baugesuch bei der Baubewilligungsbehörde einzureichen, welcher diese an das Arbeitsamt zur Bearbeitung und Entscheidung weiterleitet. \*
 
-<sup>2</sup> Der Gemeinderat eröffnet die Plangenehmigung des Arbeitsamtes zusammen mit der Baubewilligung.
+<sup>2</sup> Die Baubewilligungsbehörde eröffnet die Plangenehmigung des Arbeitsamtes zusammen mit der Baubewilligung. \*
 
 ###### § 6 Planbegutachtung
 
-<sup>1</sup> Der Gemeinderat übermittelt dem Arbeitsamt die Baugesuche für Betriebe, die nicht unter Art. 7 und 8 Arbeitsgesetz fallen, zur Planbegutachtung.
+<sup>1</sup> Die Baubewilligungsbehörde übermittelt dem Arbeitsamt die Baugesuche für Betriebe, die nicht unter Art. 7 und 8 Arbeitsgesetz fallen, zur Planbegutachtung. \*
 
 <sup>2</sup> Das Arbeitsamt begutachtet die Pläne für Bau- und Einrichtungsvorhaben im Hinblick auf den Schutz der Gesundheit der Arbeitnehmerinnen und Arbeitnehmer.
 
-<sup>3</sup> Das Arbeitsamt kann den Gemeinderat verpflichten, Massnahmen zum Schutz der Gesundheit gestützt auf Art. 6 Arbeitsgesetz als Bedingungen oder Auflagen in die Baubewilligung aufzunehmen.
+<sup>3</sup> Das Arbeitsamt kann die Baubewilligungsbehörde verpflichten, Massnahmen zum Schutz der Gesundheit gestützt auf Art. 6 Arbeitsgesetz als Bedingungen oder Auflagen in die Baubewilligung aufzunehmen. \*
 
 ###### § 7 Feiertage
 
@@ -105,6 +105,12 @@ A 2002, 441
 | 26.03.2002 | 01.04.2002 | Erlass | Erstfassung | A 2002, 441 |
 | 03.11.2015 | 01.01.2016 | Erlasstitel | geändert | A 2015, 1771 |
 | 03.11.2015 | 01.01.2016 | § 9 | totalrevidiert | A 2015, 1771 |
+| 02.12.2025 | 01.01.2026 | § 4 | Titel geändert | 2025-054 |
+| 02.12.2025 | 01.01.2026 | § 4 Abs. 1 | geändert | 2025-054 |
+| 02.12.2025 | 01.01.2026 | § 5 Abs. 1 | geändert | 2025-054 |
+| 02.12.2025 | 01.01.2026 | § 5 Abs. 2 | geändert | 2025-054 |
+| 02.12.2025 | 01.01.2026 | § 6 Abs. 1 | geändert | 2025-054 |
+| 02.12.2025 | 01.01.2026 | § 6 Abs. 3 | geändert | 2025-054 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -112,6 +118,12 @@ A 2002, 441
 |---|---|---|---|---|
 | Erlass | 26.03.2002 | 01.04.2002 | Erstfassung | A 2002, 441 |
 | Erlasstitel | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
+| § 4 | 02.12.2025 | 01.01.2026 | Titel geändert | 2025-054 |
+| § 4 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | 2025-054 |
+| § 5 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | 2025-054 |
+| § 5 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | 2025-054 |
+| § 6 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | 2025-054 |
+| § 6 Abs. 3 | 02.12.2025 | 01.01.2026 | geändert | 2025-054 |
 | § 9 | 03.11.2015 | 01.01.2016 | totalrevidiert | A 2015, 1771 |
 
 [^1]: SR 822.11
