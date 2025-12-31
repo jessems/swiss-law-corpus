@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/764"
 title: "Ordonnance du 2 décembre 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l'homme et à l'aide humanitaire (OPers-PDHH)"
 short: "OPers-PDHH"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-764-20220101-fr-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-764-20260101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur le personnel affecté à la promotion de la paix, au renforce
 
 (OPers-PDHH)
 
-du 2 décembre 2005 (État le 1<sup>er</sup> janvier 2022)
+du 2 décembre 2005 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -36,7 +36,7 @@ La présente ordonnance règle:
 
 ###### Art. 2[^9] Droit applicable
 
-<sup>1</sup> Outre les dispositions de la présente ordonnance, les art. 3, 9, 25, 27, 29 à 31*a*, 35, 36, 38*a*, 44, 44*a*, 51, 51*a*, 56 à 60, 61 à 63, 77, 80, 88*a*, 88*b*, 91 à 103*a* et 113 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^10] sont applicables par analogie.[^11]
+<sup>1</sup> Outre les dispositions de la présente ordonnance, les art. 3, 9, 25, 27, 29 à 31*a*, 35, 36, 38*a*, 44, 44*a*, 51, 51*a*, 56 à 60, 60*b*, 61 à 63, 77, 80, 88*a*, 88*b*, 91 à 103*a* et 113 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^10] sont applicables par analogie.[^11]
 
 <sup>2</sup> Si une organisation internationale ou des tiers règlent les conditions de travail du personnel mis à disposition, l’autorité compétente détermine, dans le contrat de travail, le droit applicable.
 
@@ -56,7 +56,7 @@ Les départements suivants désignent les autorités compétentes pour prendre l
 
 - a.[^12] le Département fédéral des affaires étrangères (DFAE): pour les engagements civils, y inclus les engagements de personnel policier, et la partie civile des engagements civilo-militaires;
 - b. le Département fédéral de la défense, de la protection de la population et des sports (DDPS): pour les engagements militaires et la partie militaire des engagements civilo-militaires, à l’exception des membres de l’armée engagés dans le service de promotion de la paix au sens de l’art. 65*a*, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire;
-- c.[^13] ...
+- c.[^13] …
 - d.[^14] le Département fédéral des finances (DFF), en accord avec le DFAE: pour les engagements du personnel de l’Office fédéral de la douane et de la sécurité des frontières[^15].
 
 <sup>2</sup> Le DFAE coordonne, pour chaque engagement, les aspects relevant de la politique extérieure et aide à traiter les questions relatives au droit international et au contexte international.
@@ -77,7 +77,7 @@ Les offices suivants peuvent, chacun dans son domaine, conclure des traités int
 - b. la Direction du développement et de la coopération (DDC): en vertu de l’art. 21 de l’ordonnance du 12 décembre 1977 concernant la coopération au développement et l’aide humanitaire internationales[^19] et de l’art. 11 de l’arrêté fédéral du 24 décembre 1995 concernant la coopération avec les États d’Europe de l’Est;
 - c.[^20] le Groupement Défense et le domaine Politique de sécurité du DDPS: dans leurs domaines respectifs;
 - d.[^21] l’Office fédéral de la douane et de la sécurité des frontières du DFF: pour les engagements de son personnel;
-- e.[^22] ...
+- e.[^22] …
 
 # Chapitre 2 Politique du personnel
 
@@ -137,7 +137,7 @@ La personne à engager doit remplir un questionnaire médical. Elle doit se fair
 
 <sup>2</sup> Le département compétent affecte chaque fonction à une classe de salaire. L’évaluation des fonctions de la classe de salaire 32 ou d’une classe supérieure est soumise à l’approbation du DFF.[^32]
 
-<sup>3</sup> ...[^33]
+<sup>3</sup> …[^33]
 
 <sup>4</sup> Les dispositions d’exécution sur les stagiaires du DFF sont applicables aux personnes qui sont engagées pour une durée déterminée et à des fins de formation.
 
@@ -173,7 +173,7 @@ La personne à engager doit remplir un questionnaire médical. Elle doit se fair
 
 <sup>3</sup> Le département compétent fixe, en coordination avec les autres départements, le montant de l’indemnité d’engagement. Celle-ci ne peut être supérieure à 900 francs par mois.[^37]
 
-<sup>4</sup> ...[^38]
+<sup>4</sup> …[^38]
 
 ###### Art. 19 Indemnité de risques
 
@@ -181,7 +181,7 @@ La personne à engager doit remplir un questionnaire médical. Elle doit se fair
 
 <sup>2</sup> Le département compétent fixe, en coordination avec les autres départements, le montant de l’indemnité de risques. Celle-ci ne peut être supérieure à 900 francs par mois.[^39]
 
-<sup>3</sup> ...[^40]
+<sup>3</sup> …[^40]
 
 ###### Art. 20[^41] Indemnités versées par des tiers
 
@@ -255,7 +255,7 @@ La personne engagée a droit au maximum:
 
 - a. à 2 jours de travail à chaque fois pour faire et défaire ses bagages avant le début et à la fin de l’engagement;
 - b.[^54] à 1 jour de travail pour son mariage, mariage civil y compris, ou pour l’enregistrement de son partenariat;
-- c.[^55] à 10 jours de travail pour la naissance de son enfant (congé paternité) ou de l’enfant du partenaire enregistré; ce congé est à prendre en bloc ou séparément, durant les douze mois après la naissance d’un ou de plusieurs enfants;
+- c.[^55] …
 - d.[^56] à 3 jours de travail pour l’organisation des soins à donner à un membre de la famille tombé subitement gravement malade ou victime d’un accident (conjoint, partenaire enregistré, partenaire, enfant, père ou mère);
 - e.[^57] à 3 jours de travail en cas de décès d’un membre de la famille au sens de la let. d;
 - f. à jusqu’à 1 jour de travail pour assister aux obsèques d’un autre parent ou d’un tiers;
@@ -325,7 +325,7 @@ L’autorité compétente peut rembourser les frais accessoires jusqu’à un mo
 
 <sup>1</sup> Si, lors d’un engagement, des effets personnels sont endommagés, volés ou perdus sans qu’il y ait faute de la personne engagée, une indemnité de 5000 francs au maximum peut lui être accordée dans la mesure où le dommage n’est pas couvert par l’assurance militaire, une assurance privée, ni une tiers personne responsable.
 
-<sup>2</sup> ...[^71]
+<sup>2</sup> …[^71]
 
 <sup>3</sup> L’autorité compétente peut, sur demande, verser aux indépendants une indemnité pour les frais de bureaux ou de cabinet qui continuent à courir pendant leur engagement s’ils sont dûment attestés. Elle en fixe, dans le cas d’espèce, le montant mensuel. Celui-ci ne peut être supérieur à 6000 francs et n’est versé que pendant une année.[^72]
 
@@ -359,7 +359,7 @@ L’ordonnance du 24 avril 1996 sur l’engagement de personnel dans des actions
 
 ###### Art. 42 Modification du droit en vigueur
 
-...[^77]
+…[^77]
 
 ###### Art. 43[^78]
 
@@ -405,13 +405,13 @@ Annexe 2
 [^2]: RS 172.010
 [^3]: RS 510.10
 [^4]: RS 974.0
-[^5]: [RO 1998 868, 2000 1915 annexe ch. 3. RO 2007 2387 art. 20]. Voir actuellement la LF du 30 sept. 2016 sur la coopération avec les États d’Europe de l’Est (RS 974.1).
+[^5]: [RO 1998 868, 2000 1915 annexe ch. 3. RO 2007 2387 art. 20].
 [^6]: RS 193.9
 [^7]: Nouvelle teneur selon le ch. I 1 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
 [^8]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^9]: Nouvelle teneur selon le ch. II 4 de l’O du 21 mai 2008 modifiant le droit fédéral à la suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le 1er juil. 2008 (RO 2008 2181).
 [^10]: RS 172.220.111.3
-[^11]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^11]: Nouvelle teneur selon le ch. III de l’O du 3 sept. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 569).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 15 juil. 2010 (RO 2010 2945).
 [^13]: Abrogée par le ch. I de l’O du 30 juin 2010, avec effet au 15 juil. 2010 (RO 2010 2945).
 [^14]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
@@ -426,9 +426,9 @@ Annexe 2
 [^23]: Introduit par le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^24]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^26]: Nouvelle teneur selon le ch. II 1 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations militaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+[^26]: Nouvelle teneur selon l’annexe 7 ch. II 1 de l’O du 22 nov. 2017 sur les obligations militaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
 [^27]: RS 512.21
-[^28]: Abrogé par le ch. II 3 de l’annexe 8 à l’O du 22 nov. 2017 concernant la protection des données personnelles du personnel de la Confédération, avec effet au 1er janv. 2018 (RO 2017 7271).
+[^28]: Abrogé par l’annexe 8 ch. II 3 de l’O du 22 nov. 2017 concernant la protection des données personnelles du personnel de la Confédération, avec effet au 1er janv. 2018 (RO 2017 7271).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^30]: Health & Medical Service (HMS)
 [^31]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
@@ -444,7 +444,7 @@ Annexe 2
 [^41]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^42]: RS 172.220.111.3
 [^43]: Nouvelle teneur selon le ch. II 4 de l’O du 21 mai 2008 modifiant le droit fédéral à la suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le 1er juil. 2008 (RO 2008 2181).
-[^44]: RS 172.220.141.1.
+[^44]: RS 172.220.141.1
 [^45]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^46]: RS 833.1
 [^47]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
@@ -455,7 +455,7 @@ Annexe 2
 [^52]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^53]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^54]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^55]: Abrogée par le ch. III de l’O du 3 sept. 2025, avec effet au 1er janv. 2026 (RO 2025 569).
 [^56]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^57]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^58]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
