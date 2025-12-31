@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/272"
 title: "Ordinanza del 27 aprile 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare (O-SIFA)"
 short: "O-SIFA"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/272/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2022-272-20240701-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/272/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2022-272-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>concernente i sistemi d’informazione dell’USAV <br>per la fili
 
 (O-SIFA)
 
-del 27 aprile 2022 (Stato 1° luglio 2024)
+del 27 aprile 2022 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -178,12 +178,12 @@ Non è richiesto alcun consenso per la consultazione dei dati raccolti nell’am
 
 - a. il numero RIS dell’azienda di cui all’articolo 3 capoverso 2 lettera c dell’ordinanza del 30 giugno 1993[^13] sul Registro delle imprese e degli stabilimenti;
 - b. il numero AVS del detentore di animali;
-- c. il numero BDTA dell’azienda detentrice o il numero di identificazione dell’animale interessato secondo l’ordinanza del 3 novembre 2021[^14] concernente Identitas AG e la banca dati sul traffico di animali (OIBDTA); oppure
+- c.[^14] il numero di identificazione dell’animale interessato secondo l’ordinanza del 3 novembre 2021[^15] concernente Identitas AG e la banca dati sul traffico di animali (OIBDTA) oppure il numero BDTA o il numero RIS dell’azienda detentrice; oppure
 - d. il nome del detentore di animali o della persona che ha inviato il campione da analizzare o ha conferito l’incarico di analizzarlo.
 
 ###### Art. 14 Diritti di consultazione dei macelli, dei detentori di animali <br>e di altre persone autorizzate
 
-I macelli, i detentori di animali e altre persone autorizzate possono consultare nella banca dati sul traffico di animali secondo l’OIBDTA[^15] i dati concernenti i risultati del controllo degli animali da macello e quelli concernenti il controllo delle carni che riguardano la commestibilità.
+I macelli, i detentori di animali e altre persone autorizzate possono consultare nella banca dati sul traffico di animali secondo l’OIBDTA[^16] i dati concernenti i risultati del controllo degli animali da macello e quelli concernenti il controllo delle carni che riguardano la commestibilità.
 
 ###### Art. 15 Comunicazione di dati ad altre autorità
 
@@ -201,14 +201,14 @@ L’USAV e le autorità cantonali di esecuzione possono comunicare ad altre auto
 
 Ciascuno dei tre sistemi ASAN, ARES e Fleko può accedere ai dati degli altri due sistemi d’informazione e ai sistemi d’informazione seguenti:
 
-- a. sistema d’informazione per i dati su aziende, strutture e contributi secondo gli articoli 2–5*a* dell’ordinanza del 23 ottobre 2013[^16] sui sistemi d’informazione nel campo dell’agricoltura (OSIAgr);
+- a. sistema d’informazione per i dati su aziende, strutture e contributi secondo gli articoli 2–5*a* dell’ordinanza del 23 ottobre 2013[^17] sui sistemi d’informazione nel campo dell’agricoltura (OSIAgr);
 - b. sistema d’informazione per i dati di controllo secondo gli articoli 6–9 OSIAgr;
-- c. banca dati sul traffico di animali secondo gli articoli 10–40 OIBDTA[^17];
-- d. Registro delle imprese e degli stabilimenti secondo l’ordinanza del 30 giugno 1993[^18] sul Registro delle imprese e degli stabilimenti;
+- c. banca dati sul traffico di animali secondo gli articoli 10–40 OIBDTA[^18];
+- d. Registro delle imprese e degli stabilimenti secondo l’ordinanza del 30 giugno 1993[^19] sul Registro delle imprese e degli stabilimenti;
 - e. sistema d’informazione geografica secondo gli articoli 10–13 OSIAgr;
 - f. banca dati centrale sui cani secondo l’articolo 30 capoverso 2 LFE;
-- g. sistema d’informazione sugli antibiotici nella medicina veterinaria secondo l’ordinanza del 31 ottobre 2018[^19] concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria;
-- h. banca dati del latte secondo l’articolo 12 capoverso 2 lettera d dell’ordinanza del 25 giugno 2008[^20] sul sostegno del prezzo del latte;
+- g. sistema d’informazione sugli antibiotici nella medicina veterinaria secondo l’ordinanza del 31 ottobre 2018[^20] concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria;
+- h. banca dati del latte secondo l’articolo 12 capoverso 2 lettera d dell’ordinanza del 25 giugno 2008[^21] sul sostegno del prezzo del latte;
 - i. sistemi d’informazione dei Cantoni, nella misura in cui ciò sia necessario per la trasmissione di dati di cui all’allegato 1 n. 2.3 nel sistema di valutazione e analisi (art. 23).
 
 <sup>2</sup> I sistemi d’informazione di cui al capoverso 1 lettere b, c e g possono accedere ai dati tramite ASAN, ARES e Fleko.
@@ -293,13 +293,13 @@ L’USAV gestisce il sistema di valutazione e di analisi della sicurezza aliment
 
 - a. di ASAN, ARES e Fleko;
 - b. dei sistemi d’informazione di cui all’articolo 17 lettere a–d e g;
-- c. del sistema d’informazione animex-ch secondo l’ordinanza animex-ch del <br> 1° settembre 2010[^21];
+- c. del sistema d’informazione animex-ch secondo l’ordinanza animex-ch del <br> 1° settembre 2010[^22];
 - d. del sistema d’informazione per il riconoscimento precoce dell’infestazione degli apiari con il piccolo coleottero dell’alveare (*Aethina tumida*);
 - e. del sistema d’informazione per la campionatura dei bovini nei macelli;
 - f. della piattaforma utenti per la protezione dei consumatori;
-- g. del sistema «Trade Control and Expert System» (TRACES)» integrato nel sistema per il trattamento delle informazioni per i controlli ufficiali dell’Unione europea di cui agli articoli 131–136 del regolamento (UE) 2017/625[^22];
-- h. del sistema d’informazione per il confronto elettronico dei dati tra il sistema per la dichiarazione doganale dell’UDSC e TRACES che consente la verifica automatizzata delle partite importate in merito alle autorizzazioni valide e ai documenti veterinari di cui all’articolo 79*a* dell’ordinanza del 18 novembre 2015[^23] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi;
-- i.[^24] del sistema d’informazione E-Cert di cui agli articoli 102*j*–102*l* dell’ordinanza del 18 novembre 2015[^25] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi.
+- g. del sistema «Trade Control and Expert System» (TRACES)» integrato nel sistema per il trattamento delle informazioni per i controlli ufficiali dell’Unione europea di cui agli articoli 131–136 del regolamento (UE) 2017/625[^23];
+- h. del sistema d’informazione per il confronto elettronico dei dati tra il sistema per la dichiarazione doganale dell’UDSC e TRACES che consente la verifica automatizzata delle partite importate in merito alle autorizzazioni valide e ai documenti veterinari di cui all’articolo 79*a* dell’ordinanza del 18 novembre 2015[^24] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi;
+- i.[^25] del sistema d’informazione E-Cert di cui agli articoli 102*j*–102*l* dell’ordinanza del 18 novembre 2015[^26] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi.
 
 <sup>2</sup> I diritti di accesso ai dati in ALVPH sono retti dalle disposizioni legali che si applicano singolarmente ai sistemi d’informazione. I diritti di accesso ai dati che vengono trasmessi dai sistemi d’informazione dei Cantoni ad ALPHV tramite l’interfaccia in ARES (art. 3 cpv. 3) sono retti dagli articoli 9 e 10.
 
@@ -319,14 +319,14 @@ L’USAV gestisce il sistema di valutazione e di analisi della sicurezza aliment
 
 I diritti delle persone i cui dati sono trattati in ASAN, in ARES o in Fleko, in particolare i diritti in materia di comunicazione dei loro dati, di rettifica e distruzione di dati nonché di acquisizione degli stessi, sono retti:
 
-- a.[^26] dalla legge federale del 25 settembre 2020<sup>[^27]</sup> sulla protezione dei dati se fanno valere i propri diritti nei confronti dell’USAV;
+- a.[^27] dalla legge federale del 25 settembre 2020<sup>[^28]</sup> sulla protezione dei dati se fanno valere i propri diritti nei confronti dell’USAV;
 - b. dalla rispettiva legge cantonale sulla protezione dei dati se fanno valere i loro diritti nei confronti di un’autorità cantonale di esecuzione.
 
 ###### Art. 26 Conservazione e archiviazione dei dati
 
 <sup>1</sup> I dati di ASAN, ARES e Fleko possono essere conservati per un massimo di 30 anni nei sistemi d’informazione.
 
-<sup>2</sup> L’archiviazione è retta dalla legge del 26 giugno 1998[^28] sull’archiviazione. L’USAV informa i Cantoni dell’imminente archiviazione e, se necessario, li sostiene nell’esportazione dai sistemi d’informazione dei dati da loro registrati.
+<sup>2</sup> L’archiviazione è retta dalla legge del 26 giugno 1998[^29] sull’archiviazione. L’USAV informa i Cantoni dell’imminente archiviazione e, se necessario, li sostiene nell’esportazione dai sistemi d’informazione dei dati da loro registrati.
 
 <sup>3</sup> I dati resi anonimi possono essere conservati nei sistemi d’informazione oltre il termine di cui al capoverso 1.
 
@@ -348,7 +348,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 29 Disposizione transitoria della modifica del 27 aprile 2022
 
-Per il finanziamento dei sistemi d’informazione si applica fino al 31 dicembre 2022 l’articolo 29*a* dell’ordinanza del 6 giugno 2014[^29] concernente i sistemi d’informazione per il servizio veterinario pubblico nella sua versione attuale.
+Per il finanziamento dei sistemi d’informazione si applica fino al 31 dicembre 2022 l’articolo 29*a* dell’ordinanza del 6 giugno 2014[^30] concernente i sistemi d’informazione per il servizio veterinario pubblico nella sua versione attuale.
 
 ###### Art. 30 Entrata in vigore
 
@@ -400,7 +400,7 @@ Allegato
 - 2.2.3 Sicurezza alimentare
 - 2.2.4 Medicamenti veterinari
 - **2.3** **Controlli**
-- 2.3.1 Controlli per i quali i dati sono registrati o caricati nel sistema d’informazione per i dati sui controlli secondo gli articoli 6–9 OSIAgr[^30]
+- 2.3.1 Controlli per i quali i dati sono registrati o caricati nel sistema d’informazione per i dati sui controlli secondo gli articoli 6–9 OSIAgr[^31]
 - 2.3.2 Altri controlli
 - **2.4** **Decisioni, misure e procedure relative alle misure**
 
@@ -481,7 +481,7 @@ Allegato 3
 ## 1 Dati di base
 
 - 1.1 Identificazione, nome e indirizzo del macello
-- 1.2 Notifiche dalla banca dati sul traffico di animali relative alla macellazione di animali secondo l’allegato 1 numero 1 lettera e, numero 2 lettera e, numero 3 lettera c e numero 4 lettera j OIBDTA[^31]
+- 1.2 Notifiche dalla banca dati sul traffico di animali relative alla macellazione di animali secondo l’allegato 1 numero 1 lettera e, numero 2 lettera e, numero 3 lettera c e numero 4 lettera j OIBDTA[^32]
 - 1.3 Identificazione e nome delle persone responsabili del controllo delle carni
 
 ## 2 Dati raccolti nell’ambito dell’esecuzione
@@ -513,13 +513,13 @@ Allegato 4
 
 I
 
-L’ordinanza del 6 giugno 2014[^32] concernente i sistemi d’informazione per il servizio veterinario pubblico è abrogata.
+L’ordinanza del 6 giugno 2014[^33] concernente i sistemi d’informazione per il servizio veterinario pubblico è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^33]
+...[^34]
 
 [^1]: RS 916.40
 [^2]: RS 817.0
@@ -534,23 +534,24 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^11]: RS 916.351.0
 [^12]: RS 916.401
 [^13]: RS 431.903
-[^14]: RS 916.404.1
+[^14]: Nuovo testo giusta l’all. n. 7 dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 724).
 [^15]: RS 916.404.1
-[^16]: RS 919.117.71
-[^17]: RS 916.404.1
-[^18]: RS 431.903
-[^19]: RS 812.214.4
-[^20]: RS 916.350.2
-[^21]: RS 455.61
-[^22]: Regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio, del 15 marzo 2017, relativo ai controlli ufficiali e alle altre attività ufficiali effettuati per garantire l’applicazione della legislazione sugli alimenti e sui mangimi, delle norme sulla salute e sul benessere degli animali, sulla sanità delle piante nonché sui prodotti fitosanitari, recante modifica dei regolamenti (CE) n. 999/ 2001, (CE) n. 396/2005, (CE) n. 1069/2009, (CE) n. 1107/2009, (UE) n. 1151/2012, (UE) n. 652/2014, (UE) 2016/429 e (UE) 2016/2031 del Parlamento europeo e del Consiglio, dei regolamenti (CE) n. 1/ 2005 e (CE) n. 1099/2009 del Consiglio e delle direttive 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/ CE e 2008/120/CE del Consiglio, e che abroga i regolamenti (CE) n. 854/2004 e (CE) n. 882/2004 del Parlamento europeo e del Consiglio, le direttive 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE del Consiglio e la decisione 92/438/CEE del Consiglio (regolamento sui controlli ufficiali) GU L 95 del 7.4.2017, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2019/2127, GU L 321 del 12.12.2019, pag. 111.
-[^23]: RS 916.443.10
-[^24]: Introdotta dal n. II 1 dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^25]: RS 916.443.10
-[^26]: Nuovo testo giusta l’all. 2 n. II 129 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^27]: RS 235.1
-[^28]: RS 152.1
-[^29]: RU 2014 1691; 2018 4543
-[^30]: RS 919.117.71
-[^31]: RS 916.404.1
-[^32]: [RU 2014 1691; 2015 4269; 2018 4353 art. 20 n. 3, 4543; 2021 132 all. n. 34, 751 all. 3 n. II 11]
-[^33]: Le mod. possono essere consultate alla RU 2022 272.
+[^16]: RS 916.404.1
+[^17]: RS 919.117.71
+[^18]: RS 916.404.1
+[^19]: RS 431.903
+[^20]: RS 812.214.4
+[^21]: RS 916.350.2
+[^22]: RS 455.61
+[^23]: Regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio, del 15 marzo 2017, relativo ai controlli ufficiali e alle altre attività ufficiali effettuati per garantire l’applicazione della legislazione sugli alimenti e sui mangimi, delle norme sulla salute e sul benessere degli animali, sulla sanità delle piante nonché sui prodotti fitosanitari, recante modifica dei regolamenti (CE) n. 999/ 2001, (CE) n. 396/2005, (CE) n. 1069/2009, (CE) n. 1107/2009, (UE) n. 1151/2012, (UE) n. 652/2014, (UE) 2016/429 e (UE) 2016/2031 del Parlamento europeo e del Consiglio, dei regolamenti (CE) n. 1/ 2005 e (CE) n. 1099/2009 del Consiglio e delle direttive 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/ CE e 2008/120/CE del Consiglio, e che abroga i regolamenti (CE) n. 854/2004 e (CE) n. 882/2004 del Parlamento europeo e del Consiglio, le direttive 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE del Consiglio e la decisione 92/438/CEE del Consiglio (regolamento sui controlli ufficiali) GU L 95 del 7.4.2017, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2019/2127, GU L 321 del 12.12.2019, pag. 111.
+[^24]: RS 916.443.10
+[^25]: Introdotta dalla cifra II n. 1 dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^26]: RS 916.443.10
+[^27]: Nuovo testo giusta l’all. 2 cifra II n. 129 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^28]: RS 235.1
+[^29]: RS 152.1
+[^30]: RU 2014 1691; 2018 4543
+[^31]: RS 919.117.71
+[^32]: RS 916.404.1
+[^33]: [RU 2014 1691; 2015 4269; 2018 4353 art. 20 n. 3, 4543; 2021 132 all. n. 34, 751 all. 3 cifra II n. 11]
+[^34]: Le mod. possono essere consultate alla RU 2022 272.

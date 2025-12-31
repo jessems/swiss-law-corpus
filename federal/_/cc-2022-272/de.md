@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/272"
 title: "Verordnung vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette (ISLK-V)"
 short: "ISLK-V"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/272/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2022-272-20240701-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/272/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2022-272-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über Informationssysteme des BLV für die Lebensmittelkette
 
 (ISLK-V)
 
-vom 27. April 2022 (Stand am 1. Juli 2024)
+vom 27. April 2022 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -178,12 +178,12 @@ Keine Zustimmung ist erforderlich für die Einsicht in die Vollzugsdaten des ARE
 
 - a. der BUR-Nummer des Betriebs nach Artikel 3 Absatz 2 Buchstabe c der Verordnung vom 30. Juni 1993[^13] über das Betriebs- und Unternehmensregister;
 - b. der AHV-Nummer der Tierhalterin oder des Tierhalters;
-- c. der TVD-Nummer der Tierhaltung oder der Identifikationsnummer des betreffenden Tieres nach der Verordnung vom 3. November 2021[^14] über die Identitas AG und die Tierverkehrsdatenbank (IdTVD-V); oder
+- c.[^14] der Identifikationsnummer des betreffenden Tieres nach der Verordnung vom 3. November 2021[^15] über die Identitas AG und die Tierverkehrsdatenbank (IdTVD-V) oder der TVD- oder der BUR-Nummer der Tierhaltung; oder
 - d. des Namens der Tierhalterin oder des Tierhalters oder derjenigen Person, welche die Probe zur Untersuchung eingesandt oder die Untersuchung in Auftrag gegeben hat.
 
 ###### Art. 14 Einsichtsrechte der Schlachtbetriebe, der Tierhalterinnen und Tierhalter und weiterer Berechtigter
 
-Schlachtbetriebe, Tierhalterinnen und Tierhalter und weitere Berechtigte dürfen in der Tierverkehrsdatenbank nach der IdTVD-V[^15] Einsicht nehmen in die Daten zu den Ergebnissen der Schlachttieruntersuchung sowie zu denjenigen Ergebnissen der Fleischuntersuchung, die die Genusstauglichkeit betreffen.
+Schlachtbetriebe, Tierhalterinnen und Tierhalter und weitere Berechtigte dürfen in der Tierverkehrsdatenbank nach der IdTVD-V[^16] Einsicht nehmen in die Daten zu den Ergebnissen der Schlachttieruntersuchung sowie zu denjenigen Ergebnissen der Fleischuntersuchung, die die Genusstauglichkeit betreffen.
 
 ###### Art. 15 Bekanntgabe von Daten an andere Behörden
 
@@ -201,14 +201,14 @@ Das BLV und die kantonalen Vollzugsbehörden dürfen nicht besonders schützensw
 
 Das ASAN, das ARES und das Fleko können je die Daten aus den beiden anderen Informationssystemen sowie aus folgenden Informationssystemen beziehen:
 
-- a. Informationssystem für Betriebs-, Struktur- und Beitragsdaten nach den Artikeln 2–5*a* der Verordnung vom 23. Oktober 2013[^16] über Informationssysteme im Bereich der Landwirtschaft (ISLV);
+- a. Informationssystem für Betriebs-, Struktur- und Beitragsdaten nach den Artikeln 2–5*a* der Verordnung vom 23. Oktober 2013[^17] über Informationssysteme im Bereich der Landwirtschaft (ISLV);
 - b. Informationssystem für Kontrolldaten nach den Artikeln 6–9 ISLV;
-- c. Tierverkehrsdatenbank nach den Artikeln 10–40 IdTVD-V[^17];
-- d. Betriebs- und Unternehmensregister nach der Verordnung vom 30. Juni 1993[^18] über das Betriebs- und Unternehmensregister;
+- c. Tierverkehrsdatenbank nach den Artikeln 10–40 IdTVD-V[^18];
+- d. Betriebs- und Unternehmensregister nach der Verordnung vom 30. Juni 1993[^19] über das Betriebs- und Unternehmensregister;
 - e. Geografisches Informationssystem nach den Artikeln 10–13 ISLV;
 - f. zentrale Hundedatenbank nach Artikel 30 Absatz 2 TSG;
-- g. Informationssystem Antibiotika in der Veterinärmedizin nach der Verordnung vom 31. Oktober 2018[^19] über das Informationssystem Antibiotika in der Veterinärmedizin;
-- h. Datenbank Milch nach Artikel 12 Absatz 2 Buchstabe d der Milchpreisstützungsverordnung vom 25. Juni 2008[^20];
+- g. Informationssystem Antibiotika in der Veterinärmedizin nach der Verordnung vom 31. Oktober 2018[^20] über das Informationssystem Antibiotika in der Veterinärmedizin;
+- h. Datenbank Milch nach Artikel 12 Absatz 2 Buchstabe d der Milchpreisstützungsverordnung vom 25. Juni 2008[^21];
 - i. Informationssysteme der Kantone, soweit dies für die Übermittlung von Daten nach Anhang 1 Ziffer 2.3 in das Auswertungs- und Analysesystem (Art. 23) erforderlich ist.
 
 <sup>2</sup> Die Informationssysteme nach Absatz 1 Buchstaben b, c und g können Daten aus dem ASAN, dem ARES und dem Fleko beziehen.
@@ -293,13 +293,13 @@ Das BLV betreibt zur Auswertung und Analyse der Daten aus seinem Zuständigkeits
 
 - a. dem ASAN, dem ARES und dem Fleko;
 - b. den Informationssystemen nach Artikel 17 Buchstaben a–d und g;
-- c. dem Informationssystem Animex-ch nach der Animex-ch-Verordnung vom 1. September 2010[^21];
+- c. dem Informationssystem Animex-ch nach der Animex-ch-Verordnung vom 1. September 2010[^22];
 - d. dem Informationssystem zur Früherkennung des Befalls von Bienenständen mit dem Kleinen Beutenkäfer (*Aethina tumida*);
 - e. dem Informationssystem für die Beprobung von Rindvieh im Schlachthof;
 - f. der Anwenderplattform Verbraucherschutz;
-- g. dem in das Informationsmanagementsystem für amtliche Kontrollen der Europäischen Union nach den Artikeln 131–136 der Verordnung (EU) 2017/625[^22] integrierten System «Trade Control and Expert System» (TRACES);
-- h. dem Informationssystem für den elektronischen Datenabgleich zwischen dem System für die Zollanmeldung des BAZG und TRACES zur automatisierten Überprüfung von Einfuhrsendungen hinsichtlich gültiger Bewilligungen und Veterinärdokumente nach Artikel 79*a* der Verordnung vom 18. November 2015[^23] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten;
-- i.[^24] dem E-Cert nach den Artikeln 102*j*–102*l* der Verordnung vom 18. November 2015[^25] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten.
+- g. dem in das Informationsmanagementsystem für amtliche Kontrollen der Europäischen Union nach den Artikeln 131–136 der Verordnung (EU) 2017/625[^23] integrierten System «Trade Control and Expert System» (TRACES);
+- h. dem Informationssystem für den elektronischen Datenabgleich zwischen dem System für die Zollanmeldung des BAZG und TRACES zur automatisierten Überprüfung von Einfuhrsendungen hinsichtlich gültiger Bewilligungen und Veterinärdokumente nach Artikel 79*a* der Verordnung vom 18. November 2015[^24] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten;
+- i.[^25] dem E-Cert nach den Artikeln 102*j*–102*l* der Verordnung vom 18. November 2015[^26] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten.
 
 <sup>2</sup> Die Zugriffsrechte für die Daten im ALVPH richten sich nach den rechtlichen Vorgaben, die für die einzelnen Informationssysteme gelten. Die Zugriffsrechte für die Daten, die über die Schnittstelle im ARES aus den Informationssystemen der Kantone ins ALVPH übermittelt werden (Art. 3 Abs. 3), richten sich nach den Artikeln 9 und 10.
 
@@ -319,14 +319,14 @@ Das BLV betreibt zur Auswertung und Analyse der Daten aus seinem Zuständigkeits
 
 Die Rechte der Personen, über die im ASAN, im ARES oder im Fleko Daten bearbeitet werden, insbesondere das Recht auf Auskunft über ihre Daten oder auf Berichtigung oder Vernichtung von Daten sowie über die Beschaffung von Daten, richten sich nach:
 
-- a.[^26] dem Datenschutzgesetz vom 25. September 2020[^27], wenn sie ihre Rechte gegenüber dem BLV geltend machen;
+- a.[^27] dem Datenschutzgesetz vom 25. September 2020[^28], wenn sie ihre Rechte gegenüber dem BLV geltend machen;
 - b. dem jeweiligen kantonalen Datenschutzrecht, wenn sie ihre Rechte gegenüber einer kantonalen Vollzugsbehörde geltend machen.
 
 ###### Art. 26 Aufbewahrung und Archivierung der Daten
 
 <sup>1</sup> Die Daten des ASAN, des ARES und des Fleko dürfen längstens 30 Jahre in den Informationssystemen aufbewahrt werden.
 
-<sup>2</sup> Die Archivierung richtet sich nach dem Archivierungsgesetz vom 26. Juni 1998[^28]. Das BLV informiert die Kantone über bevorstehende Archivierungen und unterstützt sie bei Bedarf beim Export der von ihnen erfassten Daten aus den Informationssystemen.
+<sup>2</sup> Die Archivierung richtet sich nach dem Archivierungsgesetz vom 26. Juni 1998[^29]. Das BLV informiert die Kantone über bevorstehende Archivierungen und unterstützt sie bei Bedarf beim Export der von ihnen erfassten Daten aus den Informationssystemen.
 
 <sup>3</sup> Anonymisierte Daten dürfen über die Frist nach Absatz 1 hinaus in den Informationssystemen aufbewahrt werden.
 
@@ -348,7 +348,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 4 geregelt.
 
 ###### Art. 29 Übergangsbestimmung zur Änderung vom 27. April 2022
 
-Für die Finanzierung der Informationssysteme gilt bis zum 31. Dezember 2022 Artikel 29*a* der Verordnung vom 6. Juni 2014[^29] über die Informationssysteme für den öffentlichen Veterinärdienst in der bisherigen Fassung.
+Für die Finanzierung der Informationssysteme gilt bis zum 31. Dezember 2022 Artikel 29*a* der Verordnung vom 6. Juni 2014[^30] über die Informationssysteme für den öffentlichen Veterinärdienst in der bisherigen Fassung.
 
 ###### Art. 30 Inkrafttreten
 
@@ -398,7 +398,7 @@ Anhang 1
 - 2.2.3 Lebensmittelsicherheit
 - 2.2.4 Tierarzneimittel
 - **2.3** **Kontrollen**
-- 2.3.1 Kontrollen, zu denen nach den Artikeln 6–9 ISLV[^30] die Daten im Informationssystem für Kontrolldaten erfasst oder in dieses hochgeladen werden
+- 2.3.1 Kontrollen, zu denen nach den Artikeln 6–9 ISLV[^31] die Daten im Informationssystem für Kontrolldaten erfasst oder in dieses hochgeladen werden
 - 2.3.2 Sonstige Kontrollen
 - **2.4** **Entscheide****,****Massnahmen****und****Massnahmenverfahren**
 
@@ -479,7 +479,7 @@ Anhang 3
 ## 1 Stammdaten
 
 - 1.1 Identifikation, Name und Adresse der Schlachtbetriebe
-- 1.2 Meldungen aus der Tierverkehrsdatenbank zur Schlachtung von Tieren nach Anhang 1 Ziffer 1 Buchstabe e, Ziffer 2 Buchstabe e, Ziffer 3 Buchstabe c und Ziffer 4 Buchstabe j IdTVD-V[^31]
+- 1.2 Meldungen aus der Tierverkehrsdatenbank zur Schlachtung von Tieren nach Anhang 1 Ziffer 1 Buchstabe e, Ziffer 2 Buchstabe e, Ziffer 3 Buchstabe c und Ziffer 4 Buchstabe j IdTVD-V[^32]
 - 1.3 Identifikation und Name der für die Fleischkontrolle zuständigen Personen
 
 ## 2 Vollzugsdaten
@@ -511,13 +511,13 @@ Anhang 4
 
 I
 
-Die Verordnung vom 6. Juni 2014[^32] über die Informationssysteme für den öffentlichen Veterinärdienst wird aufgehoben.
+Die Verordnung vom 6. Juni 2014[^33] über die Informationssysteme für den öffentlichen Veterinärdienst wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^33]
+…[^34]
 
 [^1]: SR 916.40
 [^2]: SR 817.0
@@ -532,23 +532,24 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^11]: SR 916.351.0
 [^12]: SR 916.401
 [^13]: SR 431.903
-[^14]: SR 916.404.1
+[^14]: Fassung gemäss Anhang Ziff. 7 der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 724).
 [^15]: SR 916.404.1
-[^16]: SR 919.117.71
-[^17]: SR 916.404.1
-[^18]: SR 431.903
-[^19]: SR 812.214.4
-[^20]: SR 916.350.2
-[^21]: SR 455.61
-[^22]: Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates vom 15. März 2017 über amtliche Kontrollen und andere amtliche Tätigkeiten zur Gewährleistung der Anwendung des Lebens- und Futtermittelrechts und der Vorschriften über Tiergesundheit und Tierschutz, Pflanzengesundheit und Pflanzenschutzmittel, zur Änderung der Verordnungen (EG) Nr. 999/2001, (EG) Nr. 396/2005, (EG) Nr. 1069/2009, (EG) Nr. 1107/2009, (EU) Nr. 1151/2012, (EU) Nr. 652/2014, (EU) 2016/429 und (EU) 2016/2031 des Europäischen Parlaments und des Rates, der Verordnungen (EG) Nr. 1/2005 und (EG) Nr. 1099/2009 des Rates sowie der Richtlinien 98/58/EG, 1999/74/EG, 2007/43/EG, 2008/119/EG und 2008/120/EG des Rates und zur Aufhebung der Verordnungen (EG) Nr. 854/2004 und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates, der Richtlinien 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EEG, 96/23/EG, 96/93/EG und 97/78/EG des Rates und des Beschlusses 92/438/EWG des Rates (Verordnung über amtliche Kontrollen), ABl. L 95 vom 7.4.2017, S. 1; zuletzt geändert durch Delegierte Verordnung (EU) 2019/2127, ABl. L 321 vom 12.12.2019, S. 111.
-[^23]: SR 916.443.10
-[^24]: Eingefügt durch Ziff. II 1 der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 267).
-[^25]: SR 916.443.10
-[^26]: Fassung gemäss Anhang 2 Ziff. II 129 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^27]: SR 235.1
-[^28]: SR 152.1
-[^29]: AS 2014 1691; 2018 4543
-[^30]: SR 919.117.71
-[^31]: SR 916.404.1
-[^32]: [AS 2014 1691; 2015 4269; 2018 4353 Art. 20 Ziff. 3,4543; 2021 132 Anhang Ziff. 34, 751 Anhang 3 Ziff. II 11]
-[^33]: Die Änderungen können unter AS 2022 272 konsultiert werden.
+[^16]: SR 916.404.1
+[^17]: SR 919.117.71
+[^18]: SR 916.404.1
+[^19]: SR 431.903
+[^20]: SR 812.214.4
+[^21]: SR 916.350.2
+[^22]: SR 455.61
+[^23]: Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates vom 15. März 2017 über amtliche Kontrollen und andere amtliche Tätigkeiten zur Gewährleistung der Anwendung des Lebens- und Futtermittelrechts und der Vorschriften über Tiergesundheit und Tierschutz, Pflanzengesundheit und Pflanzenschutzmittel, zur Änderung der Verordnungen (EG) Nr. 999/2001, (EG) Nr. 396/2005, (EG) Nr. 1069/2009, (EG) Nr. 1107/2009, (EU) Nr. 1151/2012, (EU) Nr. 652/2014, (EU) 2016/429 und (EU) 2016/2031 des Europäischen Parlaments und des Rates, der Verordnungen (EG) Nr. 1/2005 und (EG) Nr. 1099/2009 des Rates sowie der Richtlinien 98/58/EG, 1999/74/EG, 2007/43/EG, 2008/119/EG und 2008/120/EG des Rates und zur Aufhebung der Verordnungen (EG) Nr. 854/2004 und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates, der Richtlinien 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EEG, 96/23/EG, 96/93/EG und 97/78/EG des Rates und des Beschlusses 92/438/EWG des Rates (Verordnung über amtliche Kontrollen), ABl. L 95 vom 7.4.2017, S. 1; zuletzt geändert durch Delegierte Verordnung (EU) 2019/2127, ABl. L 321 vom 12.12.2019, S. 111.
+[^24]: SR 916.443.10
+[^25]: Eingefügt durch Ziff. II 1 der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 267).
+[^26]: SR 916.443.10
+[^27]: Fassung gemäss Anhang 2 Ziff. II 129 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^28]: SR 235.1
+[^29]: SR 152.1
+[^30]: AS 2014 1691; 2018 4543
+[^31]: SR 919.117.71
+[^32]: SR 916.404.1
+[^33]: [AS 2014 1691; 2015 4269; 2018 4353 Art. 20 Ziff. 3,4543; 2021 132 Anhang Ziff. 34, 751 Anhang 3 Ziff. II 11]
+[^34]: Die Änderungen können unter AS 2022 272 konsultiert werden.
