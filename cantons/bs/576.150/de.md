@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "576.150"
 title: "Verordnung über den Zivilschutz"
 lang: "de"
-version: "2023-09-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/576.150/versions/6027/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/576.150/versions/6724/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34383"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Zivilschutz
 
 (VZS)
 
-Vom 22. August 2023 (Stand 1. September 2023)
+Vom 22. August 2023 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -75,7 +75,7 @@ beschliesst:
 
 ###### § 9 Ersatzbeitrag nicht erstellte Schutzplätze
 
-<sup>1</sup> Der Ersatzbeitrag pro nicht erstellten Schutzplatz beträgt Fr. 800.
+<sup>1</sup> Der Ersatzbeitrag pro nicht erstellten Schutzplatz beträgt Fr. 1'400. \*
 
 ###### § 10 Einsichtnahme in Bauakten
 
@@ -110,11 +110,13 @@ Diese Verordnung ist zu publizieren; sie tritt am 1. September 2023 in Kraft.
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 22.08.2023 | 01.09.2023 | Erlass | Erstfassung | 26.08.2023 |
+| 16.12.2025 | 01.01.2026 | § 9 Abs. 1 | geändert | KB 20.12.2025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.08.2023 | 01.09.2023 | Erstfassung | 26.08.2023 |
+| § 9 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | KB 20.12.2025 |
 
 [^1]: SG 576.100
