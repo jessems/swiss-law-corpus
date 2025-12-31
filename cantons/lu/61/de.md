@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "61"
 title: "Verordnung über die Prüfung der Grundbuchverwalterinnen und -verwalter und ihrer Stellvertretungen"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/61/versions/2725/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/61/versions/4602/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9813"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Prüfung der Grundbuchverwalterinnen und -verwalter und ihrer Stellvertretungen
 
-vom 17.12.2010 (Stand 01.06.2013)
+vom 17.12.2010 (Stand 01.01.2026)
 
 Das Obergericht des Kantons Luzern,
 
@@ -51,7 +51,7 @@ beschliesst:
 - b. eine Bescheinigung der Handlungsfähigkeit,
 - c. ein Auszug aus dem Strafregister,
 - d. eine Bescheinigung, dass der Kandidat oder die Kandidatin in den letzten fünf Jahren keine Verlustscheine ausgestellt hat,
-- e. der Ausweis der kantonalen Gerichtskasse über die Bezahlung der Prüfungsgebühr.
+- e. \* der Ausweis des Finanz- und Rechnungswesens Gerichte (FRG) über die Bezahlung der Prüfungsgebühr.
 
 <sup>4</sup> Das Kantonsgericht kann weitere Abklärungen vornehmen.
 
@@ -155,12 +155,14 @@ G 2010 405
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 17.12.2010 | 01.01.2011 | Erstfassung | G 2010 405 |
+| § 3 Abs. 3, e. | 11.11.2025 | 01.01.2026 | geändert | G 2025-089 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 17.12.2010 | 01.01.2011 | Erlass | Erstfassung | G 2010 405 |
+| 11.11.2025 | 01.01.2026 | § 3 Abs. 3, e. | geändert | G 2025-089 |
 
 [^1]: SRL Nr. 225
 [^2]: Gemäss Änderung vom 26. März 2013, in Kraft seit dem 1. Juni 2013 (G 2013 127), wurde in den §§ 1–3, 9 und 12 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
