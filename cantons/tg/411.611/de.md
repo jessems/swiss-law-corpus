@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung zum Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.611/versions/2865/show_as_json"
+version: "2026-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.611/versions/2992/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über Beitragsleistungen an die Schulgemeinden \*
 
 (Beitragsverordnung)
 
-vom 28.09.2010 (Stand 01.01.2025)
+vom 28.09.2010 (Stand 01.01.2026)
 
 # 1. Beiträge an den Besoldungsaufwand
 
@@ -27,7 +27,7 @@ vom 28.09.2010 (Stand 01.01.2025)
 
 <sup>2</sup> Der Regierungsrat legt die durchschnittliche Lehrerbesoldung pro Lektion jährlich fest.
 
-<sup>3</sup> Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 19.5 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung. \*
+<sup>3</sup> Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 19.3 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung. \*
 
 ###### § 2 Lektionenfaktor
 
@@ -86,7 +86,7 @@ vom 28.09.2010 (Stand 01.01.2025)
 
 <sup>2</sup> Der Investitionswert ergibt sich aus dem Richtraumprogramm. Das Departement legt ihn zur Berechnung der Abschreibung und Verzinsung pro Schülerin oder Schüler für eine durchschnittliche Schulgemeinde fest. \*
 
-<sup>3</sup> Die Abschreibungsdauer beträgt linear 33 Jahre. Der Zinssatz liegt bei 1.5 %. Der Gebäudeunterhalt wird mit 3 % des Investitionswertes in der Betriebspauschale berücksichtigt. \*
+<sup>3</sup> Die Abschreibungsdauer beträgt linear 33 Jahre. Der Zinssatz liegt bei 1.25 %. Der Gebäudeunterhalt wird mit 3 % des Investitionswertes in der Betriebspauschale berücksichtigt. \*
 
 <sup>4</sup> Das Departement erlässt eine Richtlinie über die Schulbauten.
 
@@ -175,6 +175,7 @@ ABl. 39/2010
 | § 1 Abs. 3 | 20.12.2022 | 01.01.2023 | geändert | 51/2022 |
 | § 1 Abs. 3 | 12.12.2023 | 01.01.2024 | geändert | 50/2023 |
 | § 1 Abs. 3 | 10.12.2024 | 01.01.2025 | geändert | 50/2024​​ |
+| § 1 Abs. 3 | 16.12.2025 | 01.01.2026 | geändert | 51/2025 |
 | § 2 Abs. 1, 3. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 2 Abs. 2 | 20.12.2011 | 01.01.2012 | geändert | 51/2011 |
 | § 2 Abs. 2, 2. | 06.12.2016 | 01.01.2017 | geändert | 49/2016 |
@@ -192,20 +193,24 @@ ABl. 39/2010
 | § 9 Abs. 2 | 15.12.2020 | 01.01.2021 | geändert | 51/2020 |
 | § 9 Abs. 3 | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
 | § 9 Abs. 3 | 17.12.2019 | 01.01.2020 | geändert | 51/2019 |
+| § 9 Abs. 3 | 16.12.2025 | 01.01.2026 | geändert | 51/2025 |
 | § 10 Abs. 1, 1. | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
 | § 10 Abs. 1, 1. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 10 Abs. 1, 1. | 06.12.2016 | 01.01.2017 | geändert | 49/2016 |
 | § 10 Abs. 1, 1. | 20.12.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 10 Abs. 1, 1. | 16.12.2025 | 01.01.2026 | geändert | 51/2025 |
 | § 10 Abs. 1, 2. | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
 | § 10 Abs. 1, 2. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 10 Abs. 1, 2. | 06.12.2016 | 01.01.2017 | geändert | 49/2016 |
 | § 10 Abs. 1, 2. | 17.12.2019 | 01.01.2020 | geändert | 51/2019 |
 | § 10 Abs. 1, 2. | 20.12.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 10 Abs. 1, 2. | 16.12.2025 | 01.01.2026 | geändert | 51/2025 |
 | § 10 Abs. 1, 3. | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
 | § 10 Abs. 1, 3. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 10 Abs. 1, 3. | 06.12.2016 | 01.01.2017 | geändert | 49/2016 |
 | § 10 Abs. 1, 3. | 17.12.2019 | 01.01.2020 | geändert | 51/2019 |
 | § 10 Abs. 1, 3. | 20.12.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 10 Abs. 1, 3. | 16.12.2025 | 01.01.2026 | geändert | 51/2025 |
 | § 12 Abs. 1 | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 13 | 12.08.2014 | 01.01.2015 | aufgehoben | 33/2014 |
 | § 13a | 06.12.2016 | 01.01.2017 | eingefügt | 49/2016 |
