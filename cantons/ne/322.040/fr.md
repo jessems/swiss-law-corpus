@@ -3,269 +3,158 @@ jurisdiction: "NE"
 number: "322.040"
 title: "Règlement d'exécution de la loi d'introduction de la loi fédérale sur l'aide aux victimes d'infractions"
 lang: "fr"
-version: "2025-05-27"
-source: "https://www.lexfind.ch/tolv/254278/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/322.040.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10141"
-format: "pdf"
+format: "portal-html"
 ---
 
-322.040
-24
-novembre
-1999
+24 novembre 1999
 
-Règlement d'exécution
-de la loi d'introduction de la loi fédérale sur l'aide aux
-victimes d'infractions
+Règlement d'exécution<br>de la loi d'introduction de la loi fédérale sur l'aide aux victimes d'infractions
 
-Etat au
-27 mai 2025
+[^1]
+
+Etat au<br>1<sup>er</sup> janvier 2026
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur l'aide aux victimes d'infractions (LAVI), du 4 octobre 19911);
-vu l'ordonnance sur l'aide aux victimes d'infractions (OAVI), du 18 novembre
-19922);
-vu la loi d'introduction de la loi fédérale sur l'aide aux victimes d'infractions
-(LILAVI), du 23 juin 19973);
-sur la proposition du conseiller d'Etat, chef du Département des finances et des
-affaires sociales,
-arrête:
-
-CHAPITRE PREMIER
-Organisation
-Département
-compétent
-
-Article premier4) 1Le Département de l’économie et de la cohésion sociale (ciaprès: le département) est chargé de l'application de la loi fédérale sur l'aide aux
-victimes d'infractions et de ses dispositions fédérales et cantonales d'exécution.
-2
-
-Il connaît en première instance des demandes d'indemnisation, de provision et
-de réparation morale, quels que soient les montants réclamés.
-3
-
-Il veille à l'établissement des statistiques exigées par le droit fédéral ainsi qu'à
-la représentation du canton dans les relations intercantonales.
-
-CHAPITRE 2
-Centres de consultation
-Mandat de
-prestation
-
-Art. 2 La Fondation neuchâteloise pour la coordination de l'action sociale est
-chargée d'instituer et de gérer un ou plusieurs centres de consultation (ci-après:
-centres LAVI), de manière à répondre aux besoins de l'ensemble de la
-population du canton.
-
-Tâches des
-centres LAVI
-
-Art. 35)
-
-1
-
-Les centres LAVI sont chargés:
-
-FO 1999 No 93
-1) RS 312.5
-2) RS 312.51
-3) RSN 322.04
-4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
-immédiat.
-5) Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
-
-1
-
-322.040
-a) d'accueillir, d'accompagner et d'informer les victimes au sens de l'article 5
-LAVI;
-b) de leur assurer l'aide immédiate et l’aide à plus long terme, en s'inspirant des
-recommandations édictées par la Conférence des directeurs cantonaux des
-affaires sociales;
-c) de leur fournir toute autre aide dont elles ont besoin, cas échéant en faisant
-appel aux organismes publics ou privés désignés à cet effet.
-2
-
-Ils reçoivent et enregistrent les fiches de signalement de la police et des
-autorités d'instruction en matière d'aide aux victimes d'infractions et prennent
-contact avec la victime ou ses proches conformément à l’article 12, alinéa 2,
-LAVI.
-Contestations en
-matière d'aide
-financière
-
-Art. 4 1En cas de contestation sur l'octroi et les modalités de l'aide financière,
-le centre LAVI concerné rend une décision.
-2
-
-Cette décision peut faire l'objet d'un recours auprès du département.
-
-3
-
-Les dispositions de la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19796), sont applicables.
-Collaboration avec Art. 57) Afin d'assurer aux victimes toute l'aide qui leur est nécessaire, les
-des organismes
-centres LAVI peuvent recourir aux services des organismes publics ou
-publics ou
-paraétatiques, tels que:
-paraétatiques
-
-a) les policliniques et les services des hôpitaux publics ou reconnus d'utilité
-publique;
-b) les médecins de garde;
-c) le service de protection de l'adulte et de la jeunesse;
-d) le centre neuchâtelois de psychiatrie;
-e) abrogée
-f) le service de l'action sociale et les services sociaux communaux et régionaux;
-g) abrogée
-h) les institutions d'accueil d'urgence.
-b) en matière
-d'aide juridique
 
-Art. 68)
+vu la loi fédérale sur l'aide aux victimes d'infractions (LAVI), du 4 octobre 1991[^2];
 
-Permanence
+vu l'ordonnance sur l'aide aux victimes d'infractions (OAVI), du 18 novembre 1992[^3];
 
-Art. 7
+vu la loi d'introduction de la loi fédérale sur l'aide aux victimes d'infractions (LILAVI), du 23 juin 1997[^4];
 
-1
+sur la proposition du conseiller d'Etat, chef du Département des finances et des affaires sociales,
 
-La permanence est assurée par:
+*arrête:*
 
-– La Main Tendue;
-– Police-secours.
-2
+# CHAPITRE PREMIER Organisation
 
-La Main Tendue reçoit jour et nuit les appels des victimes d'infractions. Elle
-écoute, conseille et donne les informations nécessaires sur les différentes
-formes d'aide qui peuvent leur être apportées.
+###### Article premier[^5] Département compétent
 
-6)
-7)
-8)
+<sup>1</sup> Le Département de l’économie et de la cohésion sociale (ci-après: le département) est chargé de l'application de la loi fédérale sur l'aide aux victimes d'infractions et de ses dispositions fédérales et cantonales d'exécution.
 
-2
+<sup>2</sup> Il connaît en première instance des demandes d'indemnisation, de provision et de réparation morale, quels que soient les montants réclamés.
 
-RSN 152.130
-Teneur selon A du 26 novembre 2008 (FO 2008 N° 54) et A du 22 juin 2011 (FO 2011 N° 27)
-avec effet au 1er juillet 2011
-Abrogé par A du 26 novembre 2008 (FO 2008 N° 54)
+<sup>3</sup> Il veille à l'établissement des statistiques exigées par le droit fédéral ainsi qu'à la représentation du canton dans les relations intercantonales.
 
-322.040
-3
+# CHAPITRE 2 Centres de consultation
 
-Police-secours reçoit jour et nuit les appels d'urgence des victimes d'infractions.
-A côté de ses tâches spécifiques, elle donne toutes les informations nécessaires
-sur l'aide aux victimes.
-Frais
+###### Art. 2 Mandat de prestation
 
-Art. 89) 1Les frais liés à l'activité des centres LAVI sont pris en charge par l'Etat
-dans le cadre du mandat de prestation.
-2
+La Fondation neuchâteloise pour la coordination de l'action sociale est chargée d'instituer et de gérer un ou plusieurs centres de consultation (ci-après: centres LAVI), de manière à répondre aux besoins de l'ensemble de la population du canton.
 
-Pour les autres organismes publics ou privés, la question des frais est réglée
-par le biais de conventions ou de mandats de prestation.
-3
+###### Art. 3[^6] Tâches des centres LAVI
 
-Les frais d'avocat pris en charge par les centres LAVI sont calculés selon les
-normes applicables en matière d'assistance judiciaire et administrative. Les frais
-qui concernent les questions urgentes ne couvrent en principe pas plus de
-quatre heures d'activité. Pour une aide à plus long terme, une demande doit être
-déposée dès qu’il apparaît que l’aide immédiate ne suffira pas. Le centre de
-consultation doit être régulièrement informé de l’activité déployée à ce titre.
-Obligation de
-garder le secret
+<sup>1</sup> Les centres LAVI sont chargés:
 
-Art. 910) 1Conformément à l'article 11 LAVI, et sous réserve de l’alinéa 3 de
-cette disposition, le personnel des centres LAVI appelés à fournir de l'aide aux
-victimes d'infractions a l'obligation de garder le secret sur ses constatations.
-2
+- a) d'accueillir, d'accompagner et d'informer les victimes au sens de l'article 5 LAVI;
+- b) de leur assurer l'aide immédiate et l’aide à plus long terme, en s'inspirant des recommandations édictées par la Conférence des directeurs cantonaux des affaires sociales;
+- c) de leur fournir toute autre aide dont elles ont besoin, cas échéant en faisant appel aux organismes publics ou privés désignés à cet effet.
 
-L'obligation de garder le secret est levée lorsque la personne concernée y
-consent. En principe, ce consentement est donné par écrit.
+<sup>2</sup> Ils reçoivent et enregistrent les fiches de signalement de la police et des autorités d'instruction en matière d'aide aux victimes d'infractions et prennent contact avec la victime ou ses proches conformément à l’article 12, alinéa 2, LAVI.
 
-CHAPITRE 3
-Indemnisation et réparation morale
-Procédure
+###### Art. 4 Contestations en matière d'aide financière
 
-Art. 1011)
-LAVI.
+<sup>1</sup> En cas de contestation sur l'octroi et les modalités de l'aide financière, le centre LAVI concerné rend une décision.
 
-1
+<sup>2</sup> Cette décision peut faire l'objet d'un recours auprès du département.
 
-La demande doit être déposée dans les délais prévus à l’article 25
+<sup>3</sup> Les dispositions de la loi sur la procédure administratives (LPA), du 18 mars 2025[^7], sont applicables.
 
-2
+###### Art. 5[^8] Collaboration avec des organismes publics ou paraétatiques
 
-Elle peut être présentée au moyen des formulaires officiels établis par le
-département.
-Assistance
-judiciaire
+Afin d'assurer aux victimes toute l'aide qui leur est nécessaire, les centres LAVI peuvent recourir aux services des organismes publics ou paraétatiques, tels que:
 
-Art. 1112) Sauf difficultés particulières de la cause au sens de l'article 8 de la
-loi sur l'assistance pénale, civile et administrative (LAPCA), du 27 juin 200613),
-la victime qui dépose une demande auprès du département n'a pas droit à la
-désignation d'un avocat d'office.
+- a) les policliniques et les services des hôpitaux publics ou reconnus d'utilité publique;
+- b) les médecins de garde;
+- c) le service de protection de l'adulte et de la jeunesse;
+- d) le centre neuchâtelois de psychiatrie;
+- e) abrogée*
+- f) le service de l'action sociale et les services sociaux communaux et régionaux;
+- g) abrogée*
+- h) les institutions d'accueil d'urgence.
 
-Instruction
+###### Art. 6[^9] b) en matière d'aide juridique
 
-Art. 12 1Le département vérifie les faits et ordonne d'office les preuves
-nécessaires.
-2
+###### Art. 7 Permanence
 
-Le requérant est tenu de lui fournir tous les renseignements et pièces
-justificatives utiles.
-3
+<sup>1</sup> La permanence est assurée par:
 
-Le département peut, d'office ou sur demande, entendre la victime
-personnellement et formuler des propositions de règlement.
-Décision
+- La Main Tendue;
+- Police-secours.
 
-Art. 13 Lorsque l'instruction est terminée, le département rend une décision
-susceptible de recours.
+<sup>2</sup> La Main Tendue reçoit jour et nuit les appels des victimes d'infractions. Elle écoute, conseille et donne les informations nécessaires sur les différentes formes d'aide qui peuvent leur être apportées.
 
-9)
+<sup>3</sup> Police-secours reçoit jour et nuit les appels d'urgence des victimes d'infractions. A côté de ses tâches spécifiques, elle donne toutes les informations nécessaires sur l'aide aux victimes.
 
-Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
-Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
-11) Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
-12) Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
-13) RSN 161.3
-10)
+###### Art. 8[^10] Frais
 
-3
+<sup>1</sup> Les frais liés à l'activité des centres LAVI sont pris en charge par l'Etat dans le cadre du mandat de prestation.
 
-322.040
-Frais et dépens
+<sup>2</sup> Pour les autres organismes publics ou privés, la question des frais est réglée par le biais de conventions ou de mandats de prestation.
 
-Art. 14 Il n'est pas perçu de frais, ni alloué de dépens.
+<sup>3</sup> Les frais d'avocat pris en charge par les centres LAVI sont calculés selon les normes applicables en matière d'assistance judiciaire et administrative. Les frais qui concernent les questions urgentes ne couvrent en principe pas plus de quatre heures d'activité. Pour une aide à plus long terme, une demande doit être déposée dès qu’il apparaît que l’aide immédiate ne suffira pas. Le centre de consultation doit être régulièrement informé de l’activité déployée à ce titre.
 
-CHAPITRE 4
-Dispositions finales
-Abrogation
+###### Art. 9[^11] Obligation de garder le secret
 
-Art. 15 L'arrêté concernant l'exécution provisoire de la loi fédérale sur l'aide
-aux victimes d'infractions (LAVI), du 17 février 199314), est abrogé.
+<sup>1</sup> Conformément à l'article 11 LAVI, et sous réserve de l’alinéa 3 de cette disposition, le personnel des centres LAVI appelés à fournir de l'aide aux victimes d'infractions a l'obligation de garder le secret sur ses constatations.
 
-Entrée en vigueur
+<sup>2</sup> L'obligation de garder le secret est levée lorsque la personne concernée y consent. En principe, ce consentement est donné par écrit.
 
-Art. 16
+# CHAPITRE 3 Indemnisation et réparation morale
 
-1
+###### Art. 10[^12] Procédure
 
-Le présent règlement entre en vigueur le 1er janvier 2000.
+<sup>1</sup> La demande doit être déposée dans les délais prévus à l’article 25 LAVI.
 
-2
+<sup>2</sup> Elle peut être présentée au moyen des formulaires officiels établis par le département.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+###### Art. 11[^13] Assistance judiciaire
 
-14)
+Sauf difficultés particulières de la cause au sens de l'article 8 de la loi sur l'assistance pénale, civile et administrative (LAPCA), du 27 juin 2006[^14], la victime qui dépose une demande auprès du département n'a pas droit à la désignation d'un avocat d'office.
 
-4
+###### Art. 12 Instruction
 
-FO 1993 N° 15
+<sup>1</sup> Le département vérifie les faits et ordonne d'office les preuves nécessaires.
+
+<sup>2</sup> Le requérant est tenu de lui fournir tous les renseignements et pièces justificatives utiles.
+
+<sup>3</sup> Le département peut, d'office ou sur demande, entendre la victime personnellement et formuler des propositions de règlement.
+
+###### Art. 13 Décision
+
+Lorsque l'instruction est terminée, le département rend une décision susceptible de recours.
+
+###### Art. 14 Frais et dépens
+
+Il n'est pas perçu de frais, ni alloué de dépens.
+
+# CHAPITRE 4 Dispositions finales
+
+###### Art. 15 Abrogation
+
+L'arrêté concernant l'exécution provisoire de la loi fédérale sur l'aide aux victimes d'infractions (LAVI), du 17 février 1993[^15], est abrogé.
+
+###### Art. 16 Entrée en vigueur
+
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2000.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 1999 No 93
+[^2]: RS 312.5
+[^3]: RS 312.51
+[^4]: RSN 322.04
+[^5]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^6]: Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
+[^7]: RSN 152.130
+[^8]: Teneur selon A du 26 novembre 2008 (FO 2008 N° 54) et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1<sup>er</sup> juillet 2011
+[^9]: Abrogé par A du 26 novembre 2008 (FO 2008 N° 54)
+[^10]: Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
+[^11]: Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
+[^12]: Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
+[^13]: Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
+[^14]: RSN 161.3
+[^15]: FO 1993 N° 15
