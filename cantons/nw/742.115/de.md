@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.115"
 title: "Regierungsratsbeschluss betreffend die Liste der Heime für die Pflege von Langzeitpatientinnen und -patienten"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/245846/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/259564/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12267"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Regierungsratsbeschluss
 betreffend die Liste der Heime für die Pflege von
 Langzeitpatientinnen und -patienten
 (Pflegeheimliste)
-vom 30. März 2021 (Stand 1. Juli 2024)
+vom 30. März 2021 (Stand 1. Januar 2026)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 65 der Kantonsverfassung, in Ausführung von Art. 39
@@ -134,7 +134,7 @@ Mettenweg
 Wohnheim Stans
 Nägeligasse
 
-123
+140 *
 
 1–12
 
@@ -164,44 +164,40 @@ Einrichtung
 
 Ort
 
-Spezialangebot Demenz5)
+Spezialangebot Spezialangebot
+Demenz5)
+Schwerstpflegebedürftigkeit
+6)
 
-Spezialangebot
-Schwerstpflegebedürftigkeit 6)
+Alterswohnheim
+Hungacher
 
-Spezialangebot Tages-&
-Nachtstrukturen
+Beckenried
 
-Alterswohn- Beckenried
-heim Hungacher
-Alterswohn- Buochs
-heim Buochs
-Altersheim
-Oeltrotte
+Alterswohnheim
+Buochs
 
-Ennetbürgen
+Buochs
 
-Alters- und
-Pflegeheim
-Heimet
+Altersheim Oeltrotte Ennetbürgen
+Alters- und Pflegeheim Heimet
 
 Ennetbürgen
 
-Seniorenzen- Hergiswil
-trum Zwyden
-Wohnhaus
-Mettenweg
+Seniorenzentrum
+Zwyden
+
+Hergiswil
+
+Wohnhaus Mettenweg
 
 Stans
 
-Wohnheim
-Nägeligasse
+Wohnheim Nägeligasse
 
 Stans
 
 Ziff. 3
-
-3
 
 X
 
@@ -233,12 +229,10 @@ mit Leistungsvereinbarung; die Vereinbarung ist auf der Direktion einsehbar.
 742.115
 Ziff. 3a *
 
-Ausbildungsleistungen in den Jahren 2024 und 2025
+Ausbildungsleistungen im Jahr 2026 *
 
 Die Pflegeheime und Pflegeabteilungen haben gestützt auf Art. 4 Abs.
-2 des Pflegeausbildungsförderungsgesetzes (PAFG)7) in den Jahren
-2024 und 2025 folgende Anzahl an Pflegefachpersonen HF und FH
-auszubilden (Vollzeitäquivalent):
+2 des Pflegeausbildungsförderungsgesetzes (PAFG)7) im Jahr 2026 folgende Anzahl an Pflegefachpersonen HF und FH auszubilden (Vollzeitäquivalent): *
 1.
 Alterswohnheim Hungacher
 1
@@ -254,16 +248,14 @@ Alters- und Pflegeheim Heimet
 5.
 Seniorenzentrum Zwyden
 4
-6.
-Wohnhaus Mettenweg
-0
+6. * Wohnhaus Mettenweg
+2
 7.
 Wohnheim Nägeligasse
 7
 1
 
-Sie haben gestützt auf Art. 4 Abs. 2 PAFG in den Jahren 2024 und
-2025 folgende Anzahl an Fachpersonen Gesundheit auszubilden (Vollzeitäquivalent):
+Sie haben gestützt auf Art. 4 Abs. 2 PAFG im Jahr 2026 folgende Anzahl an Fachpersonen Gesundheit auszubilden (Vollzeitäquivalent): *
 1.
 Alterswohnheim Hungacher
 4
@@ -273,15 +265,13 @@ Alterswohnheim Buochs
 3.
 Altersheim Oeltrotte
 3
-4.
-Alters- und Pflegeheim Heimet
-9
+4. * Alters- und Pflegeheim Heimet
+8
 5.
 Seniorenzentrum Zwyden
 9
-6.
-Wohnhaus Mettenweg
-3
+6. * Wohnhaus Mettenweg
+4
 7.
 Wohnheim Nägeligasse
 17
@@ -412,6 +402,68 @@ Ziff. 6
 
 Titel geändert 2024-025
 
+16.09.2025 01.01.2026
+
+Ziff. 3a
+
+Titel geändert 2025-042
+
+16.09.2025 01.01.2026
+
+Ziff. 3a Abs. 1
+
+geändert
+
+2025-042
+
+16.09.2025 01.01.2026
+
+Ziff. 3a Abs. 1, 6.
+
+geändert
+
+2025-042
+
+16.09.2025 01.01.2026
+
+Ziff. 3a Abs. 2
+
+geändert
+
+2025-042
+
+16.09.2025 01.01.2026
+
+Ziff. 3a Abs. 2, 4.
+
+geändert
+
+2025-042
+
+16.09.2025 01.01.2026
+
+Ziff. 3a Abs. 2, 6.
+
+geändert
+
+2025-042
+
+03.02.2026 15.05.2025
+
+Ziff. 2 Abs. 2, Tabelle, "Wohnheim Nägeligasse" / "Maximale Anzahl Pflegebetten"
+
+geändert
+
+2026-013
+
+03.02.2026 15.05.2025
+
+Ziff. 2 Abs. 3, Tabelle, "Spezialangebot Tages-& Nachtstrukturen"
+
+aufgehoben
+
+2026-013
+
 6
 
 2024-025
@@ -469,6 +521,22 @@ geändert
 
 2023-034
 
+Ziff. 2 Abs. 2, Tabelle, "Wohnheim Nägeligasse" / "Maximale Anzahl Pflegebetten"
+
+03.02.2026 15.05.2025
+
+geändert
+
+2026-013
+
+Ziff. 2 Abs. 3, Tabelle, "Spezialangebot Tages-& Nachtstrukturen"
+
+03.02.2026 15.05.2025
+
+aufgehoben
+
+2026-013
+
 Ziff. 3
 
 10.09.2024 01.07.2024
@@ -480,6 +548,52 @@ Ziff. 3a
 10.09.2024 01.07.2024
 
 eingefügt
+
+Ziff. 3a
+
+16.09.2025 01.01.2026
+
+Titel geändert 2025-042
+
+Ziff. 3a Abs. 1
+
+16.09.2025 01.01.2026
+
+geändert
+
+2025-042
+
+Ziff. 3a Abs. 1, 6.
+
+16.09.2025 01.01.2026
+
+geändert
+
+2025-042
+
+Ziff. 3a Abs. 2
+
+16.09.2025 01.01.2026
+
+geändert
+
+2025-042
+
+Ziff. 3a Abs. 2, 4.
+
+16.09.2025 01.01.2026
+
+geändert
+
+2025-042
+
+Ziff. 3a Abs. 2, 6.
+
+16.09.2025 01.01.2026
+
+geändert
+
+2025-042
 
 Ziff. 4
 
