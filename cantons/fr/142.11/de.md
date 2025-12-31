@@ -1,21 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "142.11"
-title: "Verordnung über den interkommunalen Finanzausgleich im Jahr 2025"
+title: "Verordnung über den interkommunalen Finanzausgleich im Jahr 2026"
 lang: "de"
-version: "2025-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/142.11/versions/8048/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/142.11/versions/8261/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6138"
 format: "lexwork"
 ---
 
 142.11
 
-Verordnung über den interkommunalen Finanzausgleich im Jahr 2025
+Verordnung über den interkommunalen Finanzausgleich im Jahr 2026
 
-(IFAV 2025)
+(IFAV 2026)
 
-vom 17.09.2024 (Fassung in Kraft getreten am 01.01.2025)
+vom 23.09.2025 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -27,220 +27,218 @@ beschliesst:
 
 ###### Art. 1 Steuerpotenzialindex (Art. 4 und 5 IFAG)
 
-<sup>1</sup> Der Steuerpotenzialindex (StPI) jeder Gemeinde für das Jahr 2025 wird im Anhang 1 veröffentlicht.
+<sup>1</sup> Der Steuerpotenzialindex (StPI) jeder Gemeinde für das Jahr 2026 wird im Anhang 1 veröffentlicht.
 
 ###### Art. 2 Gesamtbetrag für den Ressourcenausgleich (Art. 6 IFAG)
 
-<sup>1</sup> 2025 stehen für den Ressourcenausgleich 34'398'895 Franken zur Verfügung.
+<sup>1</sup> 2026 stehen für den Ressourcenausgleich 35'180'288 Franken zur Verfügung.
 
 ###### Art. 3 Beitragspflichtige und begünstigte Gemeinden (Art. 7 und 8 IFAG)
 
-<sup>1</sup> Im Anhang 1 werden die Beträge veröffentlicht, welche die Gemeinden 2025 im Rahmen des Ressourcenausgleichs zahlen müssen oder erhalten.
+<sup>1</sup> Im Anhang 1 werden die Beträge veröffentlicht, welche die Gemeinden 2026 im Rahmen des Ressourcenausgleichs zahlen müssen oder erhalten.
 
-<sup>2</sup> Die Beträge, die aufgrund des Bestands der zivilrechtlichen Bevölkerung am 31. Dezember 2023 berechnet wurden, sind endgültig.
+<sup>2</sup> Die Beträge, die aufgrund des Bestands der zivilrechtlichen Bevölkerung am 31. Dezember 2024 berechnet wurden, sind endgültig.
 
 ###### Art. 4 Synthetischer Bedarfsindex (Art. 11–13 IFAG)
 
-<sup>1</sup> Im Anhang 1 wird ferner der synthetische Bedarfsindex (SBI) jeder Gemeinde für das Jahr 2025 veröffentlicht.
+<sup>1</sup> Im Anhang 1 wird ferner der synthetische Bedarfsindex (SBI) jeder Gemeinde für das Jahr 2026 veröffentlicht.
 
 ###### Art. 5 Gesamtbetrag für den Bedarfsausgleich (Art. 14 IFAG)
 
-<sup>1</sup> 2025 stehen für den Bedarfsausgleich 17'199'447 Franken zur Verfügung.
+<sup>1</sup> 2026 stehen für den Bedarfsausgleich 17'590'144 Franken zur Verfügung.
 
 ###### Art. 6 Beträge nach dem Bedarfsausgleich (Art. 16 IFAG)
 
-<sup>1</sup> Im Anhang 1 werden die Beträge für das Jahr 2025 veröffentlicht, auf welche die Gemeinden im Rahmen des Bedarfsausgleichs Anspruch haben.
+<sup>1</sup> Im Anhang 1 werden die Beträge für das Jahr 2026 veröffentlicht, auf welche die Gemeinden im Rahmen des Bedarfsausgleichs Anspruch haben.
 
-<sup>2</sup> Die Beträge, die aufgrund des Bestands der zivilrechtlichen Bevölkerung am 31. Dezember 2023 berechnet wurden, sind endgültig.
+<sup>2</sup> Die Beträge, die aufgrund des Bestands der zivilrechtlichen Bevölkerung am 31. Dezember 2024 berechnet wurden, sind endgültig.
 
 ###### Art. 7 Fälligkeit der Ein- und Auszahlungen (Art. 18 Abs. 2 Bst. h IFAG)
 
-<sup>1</sup> Die Beträge des Ressourcenausgleichs, welche die beitragspflichtigen Gemeinden leisten müssen, werden ihnen auf dem Kontokorrent bei der Finanzverwaltung mit Valutadatum 30. Juni 2025 belastet.
+<sup>1</sup> Die Beträge des Ressourcenausgleichs, welche die beitragspflichtigen Gemeinden leisten müssen, werden ihnen auf dem Kontokorrent bei der Finanzverwaltung mit Valutadatum 30. Juni 2026 belastet.
 
-<sup>2</sup> Die den begünstigten Gemeinden zustehenden Beträge des Ressourcen- und des Bedarfsausgleichs werden ihnen auf ihrem Kontokorrent bei der Finanzverwaltung mit Valutadatum 30. Juni 2025 gutgeschrieben.
+<sup>2</sup> Die den begünstigten Gemeinden zustehenden Beträge des Ressourcen- und des Bedarfsausgleichs werden ihnen auf ihrem Kontokorrent bei der Finanzverwaltung mit Valutadatum 30. Juni 2026 gutgeschrieben.
 
-# A1 ANHANG 1 – Ressourcen- und Bedarfsausgleich im Jahr 2025 (Art. 1, 3, 4 und 6)
+# A1 ANHANG 1 – Ressourcen- und Bedarfsausgleich im Jahr 2026 (Art. 1, 3, 4 und 6)
 
 ###### Art. A1-1 SAANEBEZIRK
 
-<sup>1</sup> Zwischen den Gemeinden des Saanebezirks findet 2025 folgender Ressourcen- und Bedarfsausgleich statt:
+<sup>1</sup> Zwischen den Gemeinden des Saanebezirks findet 2026 folgender Ressourcen- und Bedarfsausgleich statt:
 
 | Gemeinden | RESSOURCEN ♦ StPI ♦ | RESSOURCEN ♦ Gemeinde zahlt (–) oder erhält (+) ♦ | BEDARF ♦ SBI ♦ | BEDARF ♦ Gemeinde erhält ♦ |
 |---|---|---|---|---|
-| Autigny | 82,46 | 157'435 | 85,58 | 20'320 |
-| Avry | 186,10 | – 1'872'158 | 99,21 | 87'915 |
-| Belfaux | 80,95 | 737'972 | 107,33 | 216'969 |
-| Bois-d'Amont | 80,76 | 511'423 | 106,16 | 142'491 |
-| La Brillaz | 86,02 | 343'513 | 93,24 | 78'381 |
-| Chénens | 81,37 | 176'162 | 118,30 | 78'164 |
-| Corminbœuf | 129,23 | – 966'235 | 102,77 | 153'894 |
-| Cottens | 84,45 | 261'787 | 107,30 | 94'186 |
-| Ferpicloz | 129,47 | – 83'510 | 84,10 | 5916 |
-| Freiburg | 133,63 | – 14'595'776 | 105,74 | 2'264'429 |
-| Gibloux | 90,04 | 904'439 | 97,52 | 346'628 |
-| Givisiez | 123,07 | – 861'842 | 107,18 | 205'748 |
-| Granges-Paccot | 131,56 | – 1'402'410 | 105,02 | 225'594 |
-| Grolley-Ponthaux | 80,05 | 645'441 | 93,50 | 104'359 |
-| Hauterive | 88,49 | 345'270 | 101,66 | 135'224 |
-| Marly | 91,00 | 911'208 | 107,23 | 564'949 |
-| Matran | 115,04 | – 294'598 | 95,96 | 69'318 |
-| Le Mouret | 81,48 | 687'048 | 93,79 | 121'155 |
-| Neyruz | 95,22 | 153'420 | 104,52 | 161'666 |
-| Pierrafortscha | 166,47 | – 112'564 | 76,15 | 2377 |
-| Prez | 82,38 | 486'262 | 105,90 | 146'493 |
-| La Sonnaz | 88,67 | 177'841 | 95,21 | 54'438 |
-| Villars-sur-Glâne | 149,85 | – 7'003'388 | 110,69 | 880'193 |
-| Treyvaux | 76,43 | 419'960 | 104,46 | 89'540 |
-| Villarsel-sur-Marly | 98,51 | 1231 | 52,27 | 260 |
+| Autigny | 82,45 | 160'172 | 87,57 | 23'516 |
+| Avry | 186,16 | – 1'834'543 | 100,40 | 94'277 |
+| Belfaux | 81,01 | 712'240 | 106,53 | 211'649 |
+| Bois-d'Amont | 79,84 | 530'512 | 107,61 | 154'612 |
+| La Brillaz | 85,76 | 341'617 | 93,08 | 78'901 |
+| Chénens | 81,70 | 176'163 | 116,59 | 77'936 |
+| Corminbœuf | 128,06 | – 928'533 | 103,58 | 165'982 |
+| Cottens | 84,38 | 259'489 | 105,11 | 88'847 |
+| Ferpicloz | 132,27 | – 87'430 | 82,92 | 5'581 |
+| Freiburg | 133,25 | – 14'128'856 | 105,56 | 2'299'116 |
+| Gibloux | 91,18 | 804'297 | 96,57 | 347'492 |
+| Givisiez | 122,45 | – 841'978 | 106,91 | 213'504 |
+| Granges-Paccot | 139,59 | – 1'722'686 | 105,43 | 234'275 |
+| Grolley-Ponthaux | 80,36 | 614'561 | 94,55 | 109'571 |
+| Hauterive | 89,08 | 319'633 | 99,91 | 127'789 |
+| Marly | 92,18 | 785'242 | 107,40 | 585'385 |
+| Matran | 114,24 | – 288'268 | 94,44 | 70'171 |
+| Le Mouret | 81,63 | 669'427 | 95,39 | 132'200 |
+| Neyruz | 93,83 | 192'330 | 102,76 | 152'295 |
+| Pierrafortscha | 165,98 | – 108'122 | 81,24 | 3'110 |
+| Prez | 81,52 | 494'937 | 104,41 | 139'458 |
+| La Sonnaz | 88,18 | 187'243 | 95,00 | 56'534 |
+| Treyvaux | 77,14 | 407'831 | 106,14 | 99'208 |
+| Villars-sur-Glâne | 160,05 | – 8'204'962 | 111,20 | 910'397 |
+| Villarsel-sur-Marly | 98,82 | 885 | 50,67 | 217 |
 
 ###### Art. A1-2 SENSEBEZIRK
 
-<sup>1</sup> Zwischen den Gemeinden des Sensebezirks findet 2025 folgender Ressourcen- und Bedarfsausgleich statt:
+<sup>1</sup> Zwischen den Gemeinden des Sensebezirks findet 2026 folgender Ressourcen- und Bedarfsausgleich statt:
 
 | Gemeinden | RESSOURCEN ♦ StPI ♦ | RESSOURCEN ♦ Gemeinde zahlt (–) oder erhält (+) ♦ | BEDARF ♦ SBI ♦ | BEDARF ♦ Gemeinde erhält ♦ |
 |---|---|---|---|---|
-| Bösingen | 99,58 | 15'665 | 95,47 | 130'776 |
-| Brünisried | 74,54 | 198'963 | 87,62 | 19'440 |
-| Düdingen | 102,67 | – 269'453 | 96,93 | 371'797 |
-| Giffers | 78,90 | 396'680 | 101,29 | 83'520 |
-| Heitenried | 76,17 | 373'248 | 97,11 | 58'789 |
-| Plaffeien | 79,74 | 829'630 | 93,45 | 131'805 |
-| Plasselb | 72,76 | 322'047 | 85,79 | 27'029 |
-| Rechthalten | 83,85 | 207'702 | 92,03 | 38'936 |
-| St. Silvester | 67,71 | 365'529 | 84,62 | 24'497 |
-| St. Ursen | 78,18 | 351'022 | 101,22 | 71'271 |
-| Schmitten | 96,50 | 168'017 | 101,14 | 212'004 |
-| Tafers | 87,22 | 1'127'129 | 100,15 | 374'468 |
-| Tentlingen | 80,79 | 291'234 | 95,20 | 52'557 |
-| Ueberstorf | 90,72 | 248'642 | 89,53 | 72'656 |
-| Wünnewil-Flamatt | 89,50 | 670'738 | 101,39 | 284'913 |
+| Bösingen | 101,34 | – 49'187 | 95,60 | 133'607 |
+| Brünisried | 75,60 | 191'937 | 87,68 | 20'370 |
+| Düdingen | 101,87 | – 186'233 | 97,17 | 386'894 |
+| Giffers | 80,46 | 361'551 | 101,75 | 86'898 |
+| Heitenried | 75,71 | 370'532 | 97,33 | 59'981 |
+| Plaffeien | 78,28 | 871'505 | 94,60 | 140'800 |
+| Plasselb | 72,35 | 326'855 | 88,15 | 31'274 |
+| Rechthalten | 84,99 | 189'993 | 91,87 | 39'507 |
+| St. Silvester | 69,04 | 357'910 | 84,73 | 26'107 |
+| St. Ursen | 78,54 | 330'859 | 100,76 | 69'630 |
+| Schmitten | 101,23 | – 57'579 | 101,36 | 215'316 |
+| Tafers | 87,70 | 1'072'593 | 101,04 | 398'227 |
+| Tentlingen | 81,39 | 279'438 | 96,21 | 56'370 |
+| Ueberstorf | 90,39 | 254'037 | 89,83 | 75'420 |
+| Wünnewil-Flamatt | 86,73 | 838'256 | 100,78 | 285'516 |
 
 ###### Art. A1-3 GREYERZBEZIRK
 
-<sup>1</sup> Zwischen den Gemeinden des Greyerzbezirks findet 2025 folgender Ressourcen- und Bedarfsausgleich statt:
+<sup>1</sup> Zwischen den Gemeinden des Greyerzbezirks findet 2026 folgender Ressourcen- und Bedarfsausgleich statt:
 
 | Gemeinden | RESSOURCEN ♦ StPI ♦ | RESSOURCEN ♦ Gemeinde zahlt (–) oder erhält (+) ♦ | BEDARF ♦ SBI ♦ | BEDARF ♦ Gemeinde erhält ♦ |
 |---|---|---|---|---|
-| Bas-Intyamon | 78,34 | 410'351 | 101,15 | 83'701 |
-| Botterens | 83,26 | 138'481 | 98,50 | 32'866 |
-| Broc | 79,68 | 635'408 | 94,66 | 105'965 |
-| Bulle | 99,22 | 232'926 | 104,51 | 1'503'569 |
-| Châtel-sur-Montsalvens | 92,93 | 28'335 | 89,67 | 10'936 |
-| Corbières | 88,45 | 134'359 | 95,24 | 40'395 |
-| Crésuz | 192,24 | – 493'606 | 103,76 | 25'887 |
-| Echarlens | 91,24 | 82'246 | 83,74 | 19'486 |
-| Grandvillard | 89,78 | 97'893 | 107,13 | 53'250 |
-| Gruyères | 91,56 | 216'808 | 98,02 | 100'083 |
-| Haut-Intyamon | 67,76 | 608'631 | 104,89 | 96'442 |
-| Hauteville | 79,78 | 164'786 | 100,97 | 35'750 |
-| Jaun | 64,99 | 252'879 | 100,37 | 30'939 |
-| Marsens | 90,15 | 232'575 | 100,65 | 102'270 |
-| Morlon | 102,53 | – 20'365 | 87,94 | 20'092 |
-| Le Pâquier | 93,96 | 93'728 | 103,95 | 76'471 |
-| Pont-en-Ogoz | 100,57 | – 12'954 | 96,25 | 81'401 |
-| Pont-la-Ville | 109,34 | – 64'638 | 87,13 | 16'646 |
-| Riaz | 88,74 | 363'289 | 105,66 | 169'717 |
-| La Roche | 80,96 | 395'150 | 103,74 | 101'449 |
-| Sâles | 80,02 | 323'875 | 100,30 | 69'240 |
-| Sorens | 108,39 | – 103'814 | 98,52 | 48'651 |
-| Val-de-Charmey | 103,01 | – 90'562 | 95,75 | 105'545 |
-| Vaulruz | 82,03 | 226'294 | 96,79 | 46'646 |
-| Vuadens | 86,53 | 384'365 | 101,97 | 130'207 |
+| Bas-Intyamon | 81,23 | 350'363 | 100,25 | 82'607 |
+| Botterens | 82,30 | 145'964 | 99,84 | 35'902 |
+| Broc | 77,92 | 682'755 | 95,98 | 114'978 |
+| Bulle | 95,38 | 1'360'373 | 104,48 | 1'537'363 |
+| Châtel-sur-Montsalvens | 95,51 | 17'465 | 90,08 | 11'222 |
+| Corbières | 86,11 | 157'254 | 94,82 | 40'098 |
+| Crésuz | 189,50 | – 475'193 | 110,18 | 34'096 |
+| Echarlens | 92,94 | 64'894 | 84,57 | 20'601 |
+| Grandvillard | 87,79 | 119'794 | 107,67 | 57'773 |
+| Gruyères | 90,20 | 249'050 | 99,96 | 111'172 |
+| Haut-Intyamon | 66,58 | 644'156 | 106,00 | 106'619 |
+| Hauteville | 81,01 | 153'507 | 100,80 | 36'566 |
+| Jaun | 63,56 | 260'120 | 98,47 | 29'406 |
+| Marsens | 91,35 | 200'183 | 99,26 | 98'432 |
+| Morlon | 103,17 | – 26'701 | 87,79 | 21'802 |
+| Le Pâquier | 93,23 | 101'949 | 106,40 | 84'565 |
+| Pont-en-Ogoz | 99,62 | 8'414 | 94,89 | 78'658 |
+| Pont-la-Ville | 112,49 | – 82'689 | 85,33 | 15'295 |
+| Riaz | 88,91 | 353'286 | 106,16 | 177'283 |
+| La Roche | 79,85 | 428'884 | 103,02 | 105'046 |
+| Sâles | 81,19 | 299'812 | 100,51 | 71'273 |
+| Sorens | 100,60 | – 7'230 | 97,80 | 48'038 |
+| Val-de-Charmey | 104,46 | – 131'702 | 96,47 | 111'448 |
+| Vaulruz | 83,80 | 198'895 | 98,65 | 50'948 |
+| Vuadens | 86,25 | 385'287 | 100,71 | 126'299 |
 
 ###### Art. A1-4 SEEBEZIRK
 
-<sup>1</sup> Zwischen den Gemeinden des Seebezirks findet 2025 folgender Ressourcen- und Bedarfsausgleich statt:
+<sup>1</sup> Zwischen den Gemeinden des Seebezirks findet 2026 folgender Ressourcen- und Bedarfsausgleich statt:
 
 | Gemeinden | RESSOURCEN ♦ StPI ♦ | RESSOURCEN ♦ Gemeinde zahlt (–) oder erhält (+) ♦ | BEDARF ♦ SBI ♦ | BEDARF ♦ Gemeinde erhält ♦ |
 |---|---|---|---|---|
-| Courgevaux | 109,91 | – 163'570 | 101,03 | 71'768 |
-| Courtepin | 81,12 | 1'215'114 | 100,05 | 272'177 |
-| Cressier | 115,13 | – 186'870 | 103,16 | 58'378 |
-| Fräschels | 103,69 | – 18'330 | 85,42 | 11'038 |
-| Greng | 426,96 | – 616'445 | 86,59 | 4424 |
-| Gurmels | 83,79 | 849'639 | 101,21 | 232'121 |
-| Kerzers | 96,50 | 212'873 | 96,63 | 223'805 |
-| Kleinbösingen | 106,79 | – 54'043 | 99,43 | 32'467 |
-| Meyriez | 145,92 | – 292'391 | 100,23 | 26'820 |
-| Misery-Courtion | 71,16 | 761'129 | 99,89 | 110'897 |
-| Mont-Vully | 131,03 | – 1'559'624 | 89,57 | 135'017 |
-| Muntelier | 173,34 | – 798'180 | 102,53 | 50'196 |
-| Murten | 110,22 | – 1'099'695 | 103,25 | 510'367 |
-| Ried bei Kerzers | 107,82 | – 107'973 | 93,60 | 44'230 |
-| Ulmiz | 94,52 | 26'001 | 83,23 | 9609 |
+| Courgevaux | 105,68 | – 90'472 | 100,19 | 69'938 |
+| Courtepin | 82,21 | 1'115'663 | 98,88 | 262'675 |
+| Cressier | 112,20 | – 147'809 | 101,58 | 56'211 |
+| Fräschels | 109,04 | – 43'948 | 83,55 | 10'323 |
+| Greng | 420,93 | – 617'069 | 85,19 | 4'413 |
+| Gurmels | 86,08 | 771'330 | 100,57 | 248'372 |
+| Kerzers | 95,76 | 251'806 | 98,24 | 242'371 |
+| Kleinbösingen | 106,16 | – 47'444 | 99,27 | 32'593 |
+| Meyriez | 155,23 | – 343'319 | 103,41 | 30'976 |
+| Misery-Courtion | 70,54 | 769'481 | 98,66 | 108'432 |
+| Mont-Vully | 131,67 | – 1'578'042 | 89,32 | 138'202 |
+| Muntelier | 181,04 | – 869'403 | 103,93 | 54'542 |
+| Murten | 109,47 | – 988'222 | 103,59 | 523'629 |
+| Ried bei Kerzers | 108,97 | – 121'220 | 93,91 | 45'801 |
 
 ###### Art. A1-5 GLANEBEZIRK
 
-<sup>1</sup> Zwischen den Gemeinden des Glanebezirks findet 2025 folgender Ressourcen- und Bedarfsausgleich statt:
+<sup>1</sup> Zwischen den Gemeinden des Glanebezirks findet 2026 folgender Ressourcen- und Bedarfsausgleich statt:
 
 | Gemeinden | RESSOURCEN ♦ StPI ♦ | RESSOURCEN ♦ Gemeinde zahlt (–) oder erhält (+) ♦ | BEDARF ♦ SBI ♦ | BEDARF ♦ Gemeinde erhält ♦ |
 |---|---|---|---|---|
-| Billens-Hennens | 73,35 | 262'411 | 93,17 | 31'315 |
-| Le Châtelard | 70,22 | 117'026 | 102,87 | 18'573 |
-| Châtonnaye | 72,55 | 265'078 | 91,48 | 28'543 |
-| Grangettes | 74,80 | 59'642 | 125,74 | 24'970 |
-| Massonnens | 74,53 | 172'313 | 101,41 | 30'198 |
-| Mézières | 78,83 | 271'081 | 92,26 | 39'156 |
-| Romont | 89,10 | 716'855 | 104,00 | 324'718 |
-| Rue | 81,79 | 535'071 | 97,03 | 109'924 |
-| Siviriez | 74,72 | 724'185 | 102,81 | 135'077 |
-| Torny | 77,17 | 275'771 | 96,51 | 44'228 |
-| Ursy | 81,16 | 846'569 | 105,89 | 238'435 |
-| Villaz | 78,40 | 565'956 | 102,92 | 124'078 |
-| Villorsonnens | 74,28 | 438'168 | 103,72 | 83'213 |
-| Vuisternens-devant-Romont | 74,54 | 668'515 | 108,11 | 151'386 |
+| Billens-Hennens | 73,66 | 258'425 | 91,80 | 30'529 |
+| Le Châtelard | 68,78 | 123'471 | 101,55 | 18'428 |
+| Châtonnaye | 74,12 | 241'821 | 92,08 | 29'432 |
+| Grangettes | 77,46 | 51'918 | 128,21 | 27'270 |
+| Massonnens | 73,47 | 171'796 | 98,35 | 26'546 |
+| Mézières | 77,60 | 283'047 | 92,59 | 40'691 |
+| Romont | 88,31 | 777'822 | 102,75 | 324'953 |
+| Rue | 82,10 | 513'049 | 96,43 | 108'588 |
+| Siviriez | 73,67 | 765'254 | 103,09 | 143'830 |
+| Torny | 77,81 | 263'999 | 94,71 | 41'943 |
+| Ursy | 78,43 | 950'558 | 105,44 | 238'659 |
+| Villaz | 78,27 | 568'758 | 101,03 | 119'480 |
+| Villorsonnens | 76,89 | 388'186 | 102,76 | 82'066 |
+| Vuisternens-devant-Romont | 75,36 | 637'963 | 108,64 | 158'031 |
 
 ###### Art. A1-6 BROYEBEZIRK
 
-<sup>1</sup> Zwischen den Gemeinden des Broyebezirks findet 2025 folgender Ressourcen- und Bedarfsausgleich statt:
+<sup>1</sup> Zwischen den Gemeinden des Broyebezirks findet 2026 folgender Ressourcen- und Bedarfsausgleich statt:
 
 | Gemeinden | RESSOURCEN ♦ StPI ♦ | RESSOURCEN ♦ Gemeinde zahlt (–) oder erhält (+) ♦ | BEDARF ♦ SBI ♦ | BEDARF ♦ Gemeinde erhält ♦ |
 |---|---|---|---|---|
-| Belmont-Broye | 84,24 | 1'057'593 | 102,08 | 307'534 |
-| Châtillon | 95,72 | 25'181 | 100,65 | 25'483 |
-| Cheyres-Châbles | 99,84 | 4408 | 97,29 | 104'184 |
-| Cugy | 76,62 | 519'152 | 97,92 | 86'160 |
-| Delley-Portalban | 99,34 | 9866 | 98,06 | 58'335 |
-| Estavayer | 90,98 | 1'036'790 | 101,30 | 510'847 |
-| Fétigny | 72,99 | 358'527 | 99,54 | 54'999 |
-| Gletterens | 90,09 | 125'570 | 108,61 | 74'415 |
-| Lully | 74,49 | 345'736 | 104,99 | 69'502 |
-| Ménières | 81,20 | 92'767 | 115,88 | 37'553 |
-| Montagny | 74,04 | 874'371 | 100,49 | 144'961 |
-| Les Montets | 76,21 | 428'661 | 97,91 | 69'887 |
-| Nuvilly | 67,38 | 179'534 | 112,15 | 36'748 |
-| Prévondavaux | 61,14 | 42'081 | 64,83 | 807 |
-| Saint-Aubin | 87,39 | 277'330 | 99,06 | 89'381 |
-| Sévaz | 202,96 | – 364'990 | 93,98 | 11'541 |
-| Surpierre | 69,20 | 422'933 | 95,84 | 48'896 |
-| Vallon | 78,07 | 127'309 | 90,57 | 16'486 |
+| Belmont-Broye | 83,09 | 1'129'557 | 101,53 | 311'007 |
+| Châtillon | 95,16 | 27'766 | 99,84 | 24'975 |
+| Cheyres-Châbles | 99,61 | 10'538 | 97,39 | 106'510 |
+| Cugy | 76,88 | 509'935 | 98,22 | 89'940 |
+| Delley-Portalban | 99,84 | 2'293 | 98,27 | 58'558 |
+| Estavayer | 89,75 | 1'183'046 | 101,60 | 538'866 |
+| Fétigny-Ménières | 75,90 | 452'734 | 101,27 | 86'572 |
+| Gletterens | 88,82 | 141'028 | 107,35 | 73'400 |
+| Lully | 75,52 | 326'086 | 103,38 | 66'665 |
+| Montagny | 73,36 | 879'042 | 102,27 | 158'160 |
+| Les Montets | 76,72 | 397'618 | 96,27 | 64'280 |
+| Nuvilly | 69,76 | 163'622 | 114,13 | 40'224 |
+| Prévondavaux | 67,04 | 40'467 | 70,33 | 1'316 |
+| Saint-Aubin | 88,70 | 249'233 | 96,77 | 84'746 |
+| Sévaz | 199,59 | – 345'982 | 93,51 | 11'575 |
+| Surpierre | 68,50 | 417'543 | 96,10 | 49'535 |
+| Vallon | 77,86 | 128'455 | 90,80 | 17'280 |
 
 ###### Art. A1-7 VIVISBACHBEZIRK
 
-<sup>1</sup> Zwischen den Gemeinden des Vivisbachbezirks findet 2025 folgender Ressourcen- und Bedarfsausgleich statt:
+<sup>1</sup> Zwischen den Gemeinden des Vivisbachbezirks findet 2026 folgender Ressourcen- und Bedarfsausgleich statt:
 
 | Gemeinden | RESSOURCEN ♦ StPI ♦ | RESSOURCEN ♦ Gemeinde zahlt (–) oder erhält (+) ♦ | BEDARF ♦ SBI ♦ | BEDARF ♦ Gemeinde erhält ♦ |
 |---|---|---|---|---|
-| Attalens | 96,84 | 129'752 | 105,95 | 218'373 |
-| Bossonnens | 84,78 | 273'392 | 101,14 | 79'329 |
-| Châtel-Saint-Denis | 109,25 | – 888'907 | 95,95 | 339'935 |
-| Le Flon | 68,70 | 420'364 | 101,02 | 59'031 |
-| Granges | 96,83 | 34'328 | 91,41 | 31'910 |
-| Remaufens | 90,30 | 139'152 | 101,18 | 63'455 |
-| Saint-Martin | 78,27 | 245'260 | 99,43 | 46'559 |
-| Semsales | 83,50 | 290'122 | 96,12 | 63'346 |
-| La Verrerie | 70,30 | 446'290 | 98,62 | 59'991 |
+| Attalens | 97,32 | 107'534 | 104,90 | 212'882 |
+| Bossonnens | 84,47 | 268'793 | 99,69 | 74'900 |
+| Châtel-Saint-Denis | 108,60 | – 825'468 | 95,68 | 350'537 |
+| Le Flon | 69,30 | 403'937 | 98,82 | 54'977 |
+| Granges | 93,74 | 66'451 | 93,60 | 35'699 |
+| Remaufens | 90,12 | 153'183 | 102,02 | 73'591 |
+| Saint-Martin | 80,45 | 221'545 | 98,03 | 45'854 |
+| Semsales | 84,83 | 258'442 | 95,95 | 63'268 |
+| La Verrerie | 69,14 | 452'648 | 98,49 | 60'473 |
 
-2024_064
+2025_071
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 17.09.2024 | Erlass | Grunderlass | 01.01.2025 | 2024_064 |
+| 23.09.2025 | Erlass | Grunderlass | 01.01.2026 | 2025_071 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 17.09.2024 | 01.01.2025 | 2024_064 |
+| Erlass | Grunderlass | 23.09.2025 | 01.01.2026 | 2025_071 |
