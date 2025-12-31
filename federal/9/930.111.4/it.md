@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/797"
 title: "Ordinanza del 31 ottobre 2012 concernente l'immissione in commercio e la sorveglianza sul mercato di mezzi di contenimento per merci pericolose (Ordinanza sui mezzi di contenimento per merci pericolose, OMCont)"
 short: "OMCont"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/797/20160701/it/xml/fedlex-data-admin-ch-eli-cc-2012-797-20160701-it-xml-11.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/797/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2012-797-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>concernente l’immissione in commercio e la sorveglianza sul merca
 
 (Ordinanza sui mezzi di contenimento per merci pericolose, OMCont)
 
-del 31 ottobre 2012 (Stato 1° luglio 2016)
+del 31 ottobre 2012 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 5 capoverso 1, 20 capoverso 3 e 24 capoverso 1 <br>della legge del 25 settembre 2015[^1] sul trasporto di merci; <br>visti gli articoli 30 capoverso 5, 103 capoverso 1 e 106 capoverso 1 <br>della legge del 19 dicembre 1958[^2] sulla circolazione stradale; <br>visti gli articoli 46*a* e 48*a* capoverso 1 della legge del 21 marzo 1997[^3] <br>sull’organizzazione del Governo e dell’Amministrazione;<br>visto l’articolo 9 della legge federale del 12 giugno 2009[^4] <br>sulla sicurezza dei prodotti;<br>in esecuzione della legge federale del 6 ottobre 1995[^5] <br>sugli ostacoli tecnici al commercio (LOTC),[^6]
+visti gli articoli 7 capoverso 1, 26 capoverso 3 e 31 capoverso 1 <br>della legge del 21 marzo 2025[^1] sul trasporto di merci; <br>visti gli articoli 30 capoverso 5, 103 capoverso 1 e 106 capoverso 1 <br>della legge federale del 19 dicembre 1958[^2] sulla circolazione stradale; <br>visti gli articoli 46*a* e 48*a* capoverso 1 della legge del 21 marzo 1997[^3] sull’organizzazione del Governo e dell’Amministrazione;<br>visto l’articolo 9 della legge federale del 12 giugno 2009[^4] <br>sulla sicurezza dei prodotti;<br>in esecuzione della legge federale del 6 ottobre 1995[^5] <br>sugli ostacoli tecnici al commercio (LOTC),[^6]
 
 ordina:
 
@@ -123,8 +123,8 @@ Prima di immettere in commercio un mezzo di contenimento per merci pericolose, l
 
 I mezzi di contenimento per merci pericolose che non soddisfano le condizioni per l’immissione in commercio possono essere esposti o presentati nonché trasportati a tal fine dopo essere stati riempiti se:
 
-- a. una targa indica chiaramente che la loro conformità ai requisiti legali non è provata e che pertanto non possono essere immessi in commercio; e
-- b. sono state prese le misure necessarie per garantire la sicurezza e la salute delle persone.
+- una targa indica chiaramente che la loro conformità ai requisiti legali non è provata e che pertanto non possono essere immessi in commercio; e
+- sono state prese le misure necessarie per garantire la sicurezza e la salute delle persone.
 
 ###### Art. 11 Deroghe
 
@@ -316,7 +316,7 @@ Le attrezzature a pressione trasportabili immesse in commercio in data anteriore
 - a. il traffico merci in Svizzera;
 - b. il traffico merci tra la Svizzera e gli Stati contraenti il RID nonché le Parti contraenti l’ADR, purché questi Stati o queste Parti non siano membri dell’Unione europea.
 
-<sup>3</sup> e <sup>4</sup> …[^31]
+<sup>3 e <sup>4</sup></sup> …[^31]
 
 ###### Art. 28 Entrata in vigore
 
@@ -337,33 +337,34 @@ Tabella 1
 
 | Procedura | Organismo di valutazione della conformità |
 |---|---|
-| Approvazione del prototipo | Xa |
+| Approvazione del modello | Xa |
 | Riconoscimento e sorveglianza dei programmi di controllo della qualità dei fabbricanti | Xa |
-| Controllo e prova iniziali | Xa o IS |
+| Ispezione nonché controllo e prova iniziali | Xa o IS |
 | Ispezione e controllo periodici | Xa o Xb o IS |
 
 - 2.
   Le seguenti prescrizioni sono da ritenersi adempiute se le procedure menzionate nella tabella 2 sono attuate dagli organismi di valutazione della conformità indicati:
   - a. per il trasporto per ferrovia o tramite impianti di trasporto a fune, i capitoli da 6.7 a 6.11 RID;
-  - b. per il trasporto su strada, i capitoli 6.7–6.12 ADR.
+  - b. per il trasporto su strada, i capitoli 6.7–6.13 ADR.
 
 Tabella 2
 
 | Procedura | Organismo di valutazione della conformità |
 |---|---|
-| Approvazione del prototipo | Xa |
+| Esame del tipo | Xa |
+| Certificato di approvazione del tipo | Xa |
 | Sorveglianza della fabbricazione | Xa |
 | Controllo e prova iniziali | Xa |
-| Controllo periodico e controllo intermedio | Xa |
-| Controllo eccezionale | Xa |
+| Verifica della messa in servizio | Xa |
+| Controllo periodico, controllo intermedio e controllo eccezionale | Xa |
 
 - 3.
   Si intende per:
-  - – Xa: un organismo di valutazione della conformità accreditato secondo la norma EN ISO/IEC 17020 di categoria A e designato secondo l’allegato 5 o una persona incaricata dall’autorità competente;
-  - – Xb: un organismo di valutazione della conformità accreditato secondo la norma EN ISO/IEC 17020 di categoria B e designato secondo l’allegato 5;
+  - – Xa: un organismo di valutazione della conformità accreditato secondo la norma EN ISO/IEC 17020 di categoria A (fatta eccezione per il n. 8.1.3) e designato secondo l’allegato 5 o una persona incaricata dall’autorità competente;
+  - – Xb: un organismo di valutazione della conformità accreditato secondo la norma EN ISO/IEC 17020 di categoria B (fatta eccezione per il n. 8.1.3) e designato secondo l’allegato 5;
   - – IS: un servizio di controllo interno posto sotto la sorveglianza di un organismo di valutazione della conformità Xa.
 - 4. Alle singole procedure si applicano per analogia le disposizioni della sezione 1.8.7 RID o della sezione 1.8.7 ADR.
-- 5. Il riconoscimento dei programmi di controllo della qualità dei fabbricanti è rilasciato a tempo determinato e deve essere rinnovato di regola ogni tre anni. In singoli casi l’UFT può fissare intervalli di rinnovo diversi.
+- 5. Il riconoscimento dei programmi di controllo della qualità dei fabbricanti è rilasciato a tempo determinato e deve essere rinnovato di regola ogni cinque anni. In singoli casi l’UFT può fissare intervalli di rinnovo diversi.
 
 Allegato 2
 
@@ -402,10 +403,10 @@ Allegato 4
 # Obblighi degli organismi di valutazione della conformità
 
 - 1.
-  Gli organismi che intendono effettuare valutazioni della conformità, rivalutazioni della conformità, controlli periodici, controlli intermedi e controlli eccezionali di attrezzature a pressione trasportabili devono adempiere gli obblighi previsti dalle seguenti sottosezioni del RID o dell’ADR:
-  - a. 1.8.6.2 in merito al loro lavoro;
-  - b. 1.8.6.4 in caso di deleghe;
-  - c. 1.8.6.5 in merito agli obblighi di notifica.
+  Gli organismi che intendono effettuare valutazioni della conformità, rivalutazioni della conformità, controlli periodici, controlli intermedi e controlli eccezionali di attrezzature a pressione trasportabili devono adempiere gli obblighi previsti dai seguenti punti del RID o dell’ADR:
+  - a. 1.8.6.3.2 in merito al loro lavoro;
+  - b. 1.8.6.3.3 in caso di deleghe di compiti di controllo;
+  - c. 1.8.6.3.4 in merito agli obblighi di notifica.
 - 2. Gli altri organismi di valutazione della conformità devono adempiere per analogia gli obblighi di cui al numero 1 lettere a–c.
 - 3. Gli organismi di valutazione della conformità che svolgono attività di valutazione e di controllo analoghe per mezzi di contenimento comparabili devono scambiarsi informazioni pertinenti sui risultati negativi e, a richiesta, anche sui risultati positivi delle valutazioni e dei controlli.
 - 4.
@@ -437,16 +438,7 @@ Allegato 5
 
 ## 2. Condizioni
 
-L’organismo di valutazione della conformità deve:
-
-- a. disporre di personale idoneo, formato, competente ed esperto, integrato in una struttura organizzativa adeguata e in grado di assolvere correttamente le sue funzioni tecniche;
-- b. avere accesso alle necessarie e appropriate installazioni e apparecchiature;
-- c. lavorare in modo indipendente, al riparo da influenze che potrebbero ostacolare il suo lavoro;
-- d. mantenere il segreto commerciale sulle attività imprenditoriali e su quelle protette dal diritto di proprietà del fabbricante e degli altri organismi di valutazione della conformità;
-- e. distinguere chiaramente i compiti concernenti la valutazione della conformità dagli altri compiti non correlati;
-- f. mettere in opera un sistema documentato di gestione della qualità;
-- g. assicurare l’esecuzione dei controlli definiti nel RID o nell’ADR; e
-- h. gestire un sistema di rapporti e registrazioni adatto ed efficace che soddisfi i requisiti indicati nelle sezioni 1.8.7 e 1.8.8 RID o nelle sezioni 1.8.7 e 1.8.8 ADR.
+- [tab] Un organismo di valutazione della conformità deve adempiere gli obblighi di cui al punto 1.8.6.3.1 lettere a–k del RID o dell’ADR.
 
 Allegato 6
 
@@ -462,16 +454,16 @@ Per la rivalutazione della conformità di attrezzature a pressione trasportabili
   - b. fornire a suddetto organismo tutte le informazioni sulle attrezzature a pressione trasportabili affinché questo possa identificarle in modo univoco (origine, regole applicabili in materia di progettazione, eventuali limitazioni d’utilizzazione prescritte e note concernenti eventuali danni o riparazioni effettuate e, per quanto riguarda le bombole di acetilene, anche indicazioni relative alla massa porosa).
 - 2. L’organismo valuta se le attrezzature a pressione trasportabili in questione offrono almeno lo stesso grado di sicurezza delle attrezzature che soddisfano i requisiti del RID o dell’ADR. La valutazione è effettuata sulla base delle informazioni prodotte conformemente al numero 1 e, se del caso, di controlli supplementari.
 - 3. Se i risultati della valutazione di cui al numero 2 sono soddisfacenti, le attrezzature a pressione trasportabili sono sottoposte al controllo periodico previsto dal RID o dall’ADR. Se sono soddisfatti i requisiti di tale controllo periodico, allora il marchio Pi è apposto dall’organismo responsabile del controllo periodico o sotto la sua sorveglianza. Il marchio Pi è seguito dal numero di identificazione dell’organismo di valutazione della conformità. Quest’ultimo rilascia un certificato di rivalutazione della conformità tenendo conto di quanto riportato al numero 5.
-- 4. Per i recipienti a pressione fabbricati in serie, compresi i rubinetti e altri accessori utilizzati per il trasporto, un organismo accreditato di categoria A valuta la conformità del prototipo secondo il numero 2 e rilascia un certificato di rivalutazione della conformità. Al successivo controllo periodico i recipienti a pressione così valutati sono provvisti di marchio secondo l’articolo 8. Il marchio Pi è seguito dal numero di identificazione dell’organismo di valutazione della conformità responsabile del controllo.
+- 4. Per i recipienti a pressione fabbricati in serie, compresi i rubinetti e altri accessori utilizzati per il trasporto, un organismo accreditato di categoria A valuta la conformità del modello secondo il numero 2 e rilascia un certificato di rivalutazione della conformità. Al successivo controllo periodico i recipienti a pressione così valutati sono provvisti di marchio secondo l’articolo 8. Il marchio Pi è seguito dal numero di identificazione dell’organismo di valutazione della conformità responsabile del controllo.
 - 5.
   In tutti i casi l’organismo responsabile del controllo periodico rilascia il certificato di rivalutazione della conformità. Tale certificato contiene almeno le indicazioni seguenti:
   - a. il numero di identificazione dell’organismo di valutazione della conformità che rilascia il certificato e, se diverso, il numero di identificazione dell’organismo accreditato di categoria A responsabile della rivalutazione della conformità secondo il numero 2;
   - b. il nome e l’indirizzo del proprietario o dell’operatore;
-  - c. in caso di applicazione della procedura di cui al numero 4, i dati per l’identificazione del certificato di rivalutazione della conformità del prototipo;
+  - c. in caso di applicazione della procedura di cui al numero 4, i dati per l’identificazione del certificato di rivalutazione della conformità del modello;
   - d. i dati per l’identificazione delle attrezzature a pressione trasportabili alle quali è stato apposto il marchio Pi, compresi almeno il numero o i numeri di serie; e
   - e. la data di rilascio.
 - 6.
-  L’organismo responsabile rilascia un certificato di rivalutazione della conformità del prototipo. Qualora venga applicata la procedura di cui al numero 4, l’organismo responsabile rilascia il certificato di rivalutazione della conformità del prototipo. Tale certificato contiene almeno le indicazioni seguenti:
+  L’organismo responsabile rilascia un certificato di rivalutazione della conformità del modello. Qualora venga applicata la procedura di cui al numero 4, l’organismo responsabile rilascia il certificato di rivalutazione della conformità del modello. Tale certificato contiene almeno le indicazioni seguenti:
   - a. il numero di identificazione dell’organismo di valutazione della conformità che rilascia il certificato;
   - b. il nome e l’indirizzo del fabbricante e del detentore dell’approvazione del tipo originale per le attrezzature a pressione trasportabili sottoposte a rivalutazione della conformità nel caso in cui il detentore non sia il fabbricante;
   - c. i dati per l’identificazione delle attrezzature a pressione trasportabili appartenenti alla serie;
@@ -483,7 +475,7 @@ Per la rivalutazione della conformità di attrezzature a pressione trasportabili
 [^3]: RS 172.010
 [^4]: RS 930.11
 [^5]: RS 946.51
-[^6]: Nuovo testo giusta il n. II 8 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
+[^6]: Nuovo testo giusta l’all. cifra II n. 6 dell’O del 19 nov. 2025 sul trasporto merci, in vigore dal 1° gen. 2026 (RU 2025 776).
 [^7]: Il RID non è pubblicato nella RU. Estratti dell’all. e delle sue mod. possono essere richiesti all’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita delle pubblicazioni federali, 3003 Berna, oppure direttamente all’Organizzazione intergovernativa per i trasporti internazionali per ferrovia (OTIF), www.otif.org.
 [^8]: RS 0.742.403.1
 [^9]: RS 0.742.403.12
@@ -502,12 +494,12 @@ Per la rivalutazione della conformità di attrezzature a pressione trasportabili
 [^22]: La norma menzionata può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^23]: RS 172.041.1
 [^24]: RS 742.102
-[^25]: Introdotto dal n. II 8 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
+[^25]: Introdotto dalla cifra II n. 8 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
 [^26]: Vedi nota a piè di pagina relativa all’art. 2 lett. b n. 1.
 [^27]: Direttiva 1999/36/CE del Consiglio del 29 aprile 1999 in materia di attrezzature a pressione trasportabili, GU L 138 del 1.6.1999, pag. 20; modificata da ultimo dalla direttiva 2002/50/CE, GU L 149 del 7.6.2002, pag. 28 (abrogata dalla direttiva 2010/35/UE, GU L 165 del 30.6.2010, pag. 1).
 [^28]: Vedi nota a piè di pagina relativa all’art. 8 cpv. 2.
 [^29]: Vedi nota a piè di pagina relativa all’art. 8 cpv. 2.
 [^30]: Vedi nota a piè di pagina relativa all’art. 8 cpv. 2.
-[^31]: Abrogati dal n. II 8 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, con effetto dal 1° lug. 2016 (RU 2016 1859).
+[^31]: Abrogati dalla cifra II n. 8 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, con effetto dal 1° lug. 2016 (RU 2016 1859).
 [^32]: Vedi nota a piè di pagina relativa all’art. 2 lett. b n. 1.
 [^33]: RS 0.946.526.81
