@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.513"
 title: "Gebührentarif"
 lang: "de"
-version: "2023-03-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.513/versions/2206/show_as_json"
+version: "2026-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.513/versions/2426/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1686"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebührentarif
 
 (GebT)
 
-vom 17.09.2019 (Stand 01.03.2023)
+vom 17.09.2019 (Stand 01.01.2026)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### Art. 2 Stundenansatz (Art. 5 Abs 2 GebV)
 
-<sup>1</sup> Wird eine Gebühr nach Aufwand erhoben, beträgt der Stundenansatz 120.--, soweit kein andererer Ansatz vorgesehen ist.
+<sup>1</sup> Wird eine Gebühr nach Aufwand erhoben, beträgt der Stundenansatz 180.--, soweit kein andererer Ansatz vorgesehen ist. \*
 
 ###### Art. 3 Schwellenwert für Verzicht auf Erhebung (Art. 8 Abs. 2 GebV)
 
@@ -51,7 +51,7 @@ beschliesst:
 
 - 1. Beglaubigung einer Unterschrift
 - 2. Beglaubigung einer Fotokopie, je Kopie
-- 3. Apostillen und andere Überbeglaubigungen
+- 3. \* Apostillen und andere Überbeglaubigungen
 - 4. Handelsregistersachen
   -  Beglaubigter Handelsregisterauszug
   -  Beglaubigung anderer Kopien, je Kopie
@@ -75,7 +75,7 @@ beschliesst:
 <sup>1</sup> Die Gebühren betragen:
 
 - 1. Namensänderung (Art. 30 ZGB)
-- 2. Prüfung von Stiftungsrechnungen (Art. 84 ZGB), Verfügungen der Stiftungsaufsicht
+- 2. \* Prüfung von Stiftungsrechnungen (Art. 84 ZGB), Verfügungen der Stiftungsaufsicht
 - 3. Bewilligung der Adoption (Art. 268 ZGB)
 
 ###### Art. 9 Kindes- und Erwachsenenschutz
@@ -100,16 +100,16 @@ beschliesst:
 
 - 1. Erbenermittlung
   -  Grundgebühr
-  -  zusätzlich pro Erbe
+  -  zusätzlich pro Erbe (inkl. Vorverstorbene)
 - 2. öffentlicher Erbenaufruf:
-- 3. Präsidialverfügungen und Teilungsverträge
+- 3. \* Eröffnungsverfügungen und Teilungsverträge
 - 4. Annahme- und Ausschlagungserklärungen und Vollmachten
-- 5. Bewilligung eines öffentlichen Inventars (Art. 580 ff. ZGB)
+- 5. \* Bewilligung eines öffentlichen Inventars, einer Erbschaftsverwaltung oder einer Erbenvertretung
 - 6. Amtliche Liquidation
   -  Anordnung
   -  Durchführung:
 - 7. Entgegennahme, Registrierung, Aufbewahrung und Herausgabe letztwilliger Verfügungen und Erbverträge inkl. Bescheinigung, einmalige Gebühr
-- 8. Willensvollstreckerbescheinigung
+- 8. \* Willensvollstreckerbescheinigung
 - 9. Ausfertigung einer Erbbescheinigung
 
 <sup>2</sup> Gebühren nach Aufwand werden erhoben für:
@@ -120,6 +120,8 @@ beschliesst:
 - 4. Erbenversammlungen
 - 5. Mitwirkung bei und Durchführung der amtlichen Teilung
 
+<sup>3</sup> Bei der Erhebung der Gebühren nach Aufwand im Erbschaftswesen beträgt der Stundenansatz 180.--. \*
+
 ###### Art. 11 Grundbuch
 
 <sup>1</sup> Für Eintragungen in das Grundbuch betragen die Gebühren:
@@ -128,34 +130,34 @@ beschliesst:
   -  öffentlich beurkundete Handänderungen: vom Handänderungswert
   -  nicht öffentlich beurkundete Handänderungen: vom Handänderungswert
 - 2. Handänderung infolge Erbgang oder Ersitzung
-- 3. Handänderung infolge Erbteilung: vom Handänderungswert
-- 4. Berichtigung einer Eintragung zufolge Ein- und Austritts von Mitgliedern einer Gesellschaft oder einer Gemeinschaft zur gesamten Hand oder wegen Änderungen der Gesellschaftsform oder des Firmennamens oder in anderen Fällen der Gesamtnachfolge
-- 5. Eigentumsübertragungen aufgrund des Fusionsgesetzes: vom Handänderungswert
-- 6. Schuldbrief (Bei Neuerrichtung von Schuldbriefen unter gleichzeitiger Löschung bestehender Pfandrechte ist die Gebühr auf die Differenz zwischen der bisherigen und der neuen Belastung zu erheben; sie beträgt jedoch mind. 50.--, sofern eine öffentliche Beurkundung erforderlich oder mind. 100.-- sofern keine öffentliche Beurkundung erforderlich ist):
-  -  öffentlich beurkundete Errichtung: vom Pfandrechtsbetrag
-  -  nicht öffentliche beurkundete Errichtung: vom Pfandrechtsbetrag
-- 7. Grundpfandverschreibung (Bei Neuerrichtung von Grundpfandverschreibungen unter gleichzeitiger Löschung bestehender Pfandrechte ist die Gebühr auf die Differenz zwischen der bisherigen und der neuen Belastung zu erheben; sie beträgt jedoch mind. 50.--.): vom zu sichernden Betrag
-- 8. Erhöhung der Pfandsumme, je Grundpfandverschreibung: von der Differenz der Pfandsummen
-- 9. Herabsetzung der Pfandsumme, je Grundpfandverschreibung
-- 10. Rang- und Vorgangsänderung, je Pfandrecht
+- 3. \* Handänderung infolge Erbteilung: vom Handänderungswert
+- 4. \* Berichtigung einer Eintragung zufolge Ein- und Austritts von Mitgliedern einer Gesellschaft oder einer Gemeinschaft zur gesamten Hand oder wegen Änderungen der Gesellschaftsform oder des Firmennamens oder in anderen Fällen der Gesamtnachfolge
+- 5. \* Eigentumsübertragungen aufgrund des Fusionsgesetzes: vom Handänderungswert
+- 6. \* Errichtung von Grundpfandrechten (bei Neuerrichtung von Grundpfandrechten unter gleichzeitiger Löschung bestehender Grundpfandrechte ist die Gebühr auf die Differenz zwischen der bisherigen und der neuen Belastung zu erheben; sie beträgt jedoch mind. 50.--, sofern eine öffentliche Beurkundung erforderlich oder mind. 100.-- sofern keine öffentliche Beurkundung erforderlich ist):
+  -  öffentlich beurkundete Errichtung: von der Pfandsumme
+  -  nicht öffentliche beurkundete Errichtung: von der Pfandsumme
+- 7. \* …
+- 8. \* Erhöhung der Pfandsumme, je Grundpfandrecht: von der Differenz der Pfandsummen
+- 9. \* Herabsetzung der Pfandsumme, je Grundpfandrecht
+- 10. \* Rang- und Vorgangsänderung, je Grundpfandrecht
 - 11. Pfandvermehrungen oder Pfandentlassungen
-  -  je altrechtliches Pfandrecht
-  -  je neurechtliches Pfandrecht
-- 12. Wiederauszahlungsklausel, je Pfandrecht
-- 13. Vormerkungen im Gläubigerregister
+  -  je altrechtliches Grundpfandrecht
+  -  je neurechtliches Grundpfandrecht
+- 12. \* Umwandlung, je Grundpfandrecht
+- 13. \* Gläubigerregistereintrag
 - 14. Löschungen von Grundpfandrechten
-  -  je altrechtliches Pfandrecht
-  -  je neurechtliches Pfandrecht
+  -  je altrechtliches Grundpfandrecht
+  -  je neurechtliches Grundpfandrecht
   -  Löschungen im Interesse einer Reduktion der Stückzahl der Pfandtitel können nach Ermessen des Grundbuchverwalters gebührenfrei erfolgen.
-  -  Zustimmungserklärung der vertraglich nachgehenden Grundpfandgläubiger
-- 15. Dienstbarkeiten und Grundlasten, je Recht
-- 16. Textliche Änderungen bestehender Dienstbarkeiten oder Nachträge zu solchen, je Dienstbarkeit
-- 17. Prüfung und Bereinigung eingetragener Dienstbarkeiten bei Grenzmutationen
+  -  Zustimmungserklärung für Rangrücktritte
+- 15. \* Dienstbarkeiten und Grundlasten, je Recht
+- 16. \* Textliche Änderungen bestehender Dienstbarkeiten oder Nachträge zu solchen, je Dienstbarkeit
+- 17. \* Prüfung und Bereinigung eingetragener Rechtsverhältnisse bei Grenzmutationen
 - 18. Löschung, je Dienstbarkeit oder Grundlast
 - 19. Vormerkungen
   -  Kaufs-, Rückkaufs- und Vorkaufsrechte
-  -  Rückfallsrecht bei Schenkungen
-  -  Nachrückungsrecht bei Grundpfandrechten
+  -  …
+  -  …
   -  Pacht- und Mietverträge
   -  Verfügungsbeschränkungen nach SchKG
   -  Vorläufige Eintragungen
@@ -163,7 +165,7 @@ beschliesst:
   -  Löschungen je Vormerkung
 - 20. Anmerkungen
   -  Öffentlich-rechtliche Eigentumsbeschränkungen sowie Verfügungsbeschränkungen (sofern nicht nach übergeordnetem Recht gebührenfrei)
-  -  Zugehör
+  -  …
   -  Übrige Anmerkungen
   -  Löschungen je Anmerkung (sofern nicht nach übergeordnetem Recht gebührenfrei)
 - 21. Miteintragungen
@@ -176,14 +178,16 @@ beschliesst:
 - 23. Übrige Verrichtungen:'
   -  Teilung, Vereinigung oder Grenzänderung von Grundstücken
   -  Grundbuchauszüge
-  -  Bescheinigungen
+  -  Bescheinigungen und Vollmachten
   -  Eröffnung und Schliessung von Grundbuchblättern
   -  Schuldübernahmeanzeigen
   -  Vermessungsauftrag an den Grundbuchgeometer
   -  Anzeigen an Amtsstellen
   -  Namensänderungen und Sitzverlegungen juristischer Personen
   -  Namensänderung natürlicher Personen infolge Änderungen des Zivilstands
-  -  Gantgebühr bei Grundstückversteigerungen (Nach Erteilung des Zuschlags werden Gebühren wie bei Verträgen auf Eigentumsübertragung erhoben)
+  -  …
+  -  Nachführung von Geometerdaten, pro Grundstück
+  -  Durchführung von Vorkaufsrechtsverfahren
 
 <sup>2</sup> Gebühren für Beurkundungen und Beglaubigungen werden zusätzlich zu den Gebühren für die Eintragungen erhoben.
 
@@ -210,29 +214,31 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren für Beurkundungen des Eherechts, des Partnerschaftsgesetzes, des Erwachsenenschutzrechts, des Erbrechts sowie für vorbereitende Verrichtungen betragen:
 
-- 1. Abschluss, Änderung und Aufhebung von Eheverträgen (Art. 184 ZGB) und Vermögensverträgen (Art. 25 PartnG)
-- 2. Vorsorgeauftrag (Art. 361 ZGB)
-- 3. öffentliche letztwillige Verfügung (Art. 499 ZGB)
-- 4. Entwurf für letztwillige Verfügung
-- 5. Erbvertrag (Art. 512 ZGB)
+- 1. \* Abschluss, Änderung und Aufhebung von Eheverträgen (Art. 184 ZGB) und Vermögensverträgen (Art. 25 PartnG)
+- 2. \* Vorsorgeauftrag (Art. 361 ZGB)
+- 3. \* öffentliche letztwillige Verfügung (Art. 499 ZGB)
+- 4. \* Entwurf für letztwillige Verfügung
+- 5. \* Erbvertrag (Art. 512 ZGB)
+- 6. \* Zuschlag für öffentliche Beurkundungen ausser Haus
 
 <sup>2</sup> Die Gebühren für sachenrechtliche Beurkundungen betragen:
 
 - 1. Handänderungsvertrag und Vorvertrag dazu: je 1‰ des Handänderungswerts, mindestens 60.--;
-- 2. Errichtung von Schuldbriefen: 1‰ des Pfandrechtsbetrags, mindestens 60.--, höchstens 2000.--;
-- 3. Errichtung von Grundpfandverschreibungen: 1‰ des zu sichernden Betrags (bei Neuerrichtung von Grundpfandverschreibungen unter gleichzeitiger Löschung bestehender Pfandrechte: 1‰ der Differenz zwischen der bisherigen und der neuen Belastung), mindestens 60.--, höchstens 2'000.--;
-- 4. Erhöhung der Pfandsumme je Grundpfandverschreibung: 1‰ der Differenz der Pfandsummen, mindestens 60.--, höchstens 2'000.--;
-- 5. Vorgangsänderung: je Pfandrecht
-- 6. Änderung der Zins-, Kündigungs- oder Abzahlungsbestimmungen: Je Pfandrecht
-- 7. Wiederauszahlungsklausel: je Pfandrecht
+- 2. \* …
+- 3. \* Errichtung von Grundpfandrechten: 1‰ der Pfandsumme (bei Neuerrichtung von Grundpfandrechten unter gleichzeitiger Löschung bestehender Grundpfandrechte: 1‰ der Differenz zwischen der bisherigen und der neuen Belastung), mindestens 50.--, höchstens 2'000.--;
+- 4. \* Erhöhung der Pfandsumme je Grundpfandrecht: 1‰ der Differenz der Pfandsummen, mindestens 50.--, höchstens 2'000.--;
+- 5. \* Pfandvermehrung: je Grundpfandrecht
+- 6. \* …
+- 7. \* Umwandlung: je Grundpfandrecht
 - 8. Dienstbarkeiten und Grundlasten und Vorverträge dazu
   -  selbständige und dauernde Rechte: je Recht
   -  übrige Dienstbarkeiten und Grundlasten: je Recht
 - 9. Kaufs-, Rückkaufs- und Vorkaufsrechte: je Recht
-- 10. Rückfallsrecht bei Schenkungen
-- 11. Nachrückungsrecht bei Grundpfandrechten
-- 12. Begründung oder Abänderung von Mit- oder Stockwerkeigentum
+- 10. \* alle übrigen Vormerkungen
+- 11. \* …
+- 12. \* Begründung oder Abänderung von Mit- oder Stockwerkeigentum
 - 13. Verträge, die auf Verlangen der Parteien öffentlich beurkundet werden
+- 14. \* Teilung, Vereinigung oder Grenzänderung von Grundstücken
 
 <sup>3</sup> Die Gebühren für handelsregisterrechtliche Beurkundungen betragen:
 
@@ -344,8 +350,8 @@ beschliesst:
 
 - 1. Heimatausweis
   -  Neuausstellung für ein Jahr
-  -  Verlängerung für ein weiteres Jahr
-- 2. Wohnsitzbescheinigung
+  -  …
+- 2. \* Wohnsitzbescheinigung
 - 3. Anmeldung zur Wohnsitznahme
   -  pro erwachsene Person
   -  pro Kind (bis vollendetes 18. Altersjahr)
@@ -353,7 +359,7 @@ beschliesst:
   -  Anmeldung für ein Jahr
   -  Verlängerung für ein weiteres Jahr
 - 5. Zivilstandsänderung, Adressänderung, Umregistrierung
-- 6. Adressauskünfte, Überprüfen der Personalien, Bestätigungen, pro Adresse
+- 6. \* Adressauskünfte, Überprüfen der Personalien, Bestätigungen, pro Adresse
 - 7. Lebensbescheinigung
 - 8. umfangreiche Abklärungen
 
@@ -389,7 +395,7 @@ beschliesst:
 - 3. 4-Monats-Bewilligungen
 - 4. Bewilligungen für Grenzgängerinnen und Grenzgänger
 - 5. Ersatzgesuche
-- 6. Bewilligung zum Stellenantritt oder -wechsel
+- 6. \* Bewilligung zum Stellenantritt oder -wechsel
 - 7. Umfangreiche Abklärungen
 
 <sup>2</sup> Für besonders aufwändige Verrichtungen kann die Gebühr angemessen erhöht werden.
@@ -440,6 +446,12 @@ beschliesst:
   -  Bewilligung von Gesuchen von Personen mit Wohnsitz im Kanton Appenzell I.Rh., wenn keine Baubewilligung erforderlich ist
   -  Entfernung unbewilligter Aussenreklamen, die trotz Aufforderung nicht entfernt wurden
 
+###### Art. 24a \* Feuerungskontrolle
+
+<sup>1</sup> Für die ordentliche Feuerungskontrolle von messpflichtigen Öl-, Gas- und Holzfeuerungen wird eine pauschale Grundgebühr von Fr. 35.– bei der Anlageeigentümerin oder bei dem Anlageeigentümer erhoben.
+
+<sup>2</sup> Bei den der privaten Kontrolle unterstellten Anlagen wird die Grundgebühr beim privaten Kontrolleur erhoben.
+
 ###### Art. 25 Öffentlicher Verkehr
 
 <sup>1</sup> Die Gebühren für Bewilligungen und andere Verfügungen nach der Gesetzgebung über den öffentlichen Verkehr betragen 100.-- bis 1'000.--.
@@ -452,13 +464,13 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren beim Vollzug des Gesundheitsgesetzes und der Ausführungserlasse dazu betragen:
 
-- 1. Erteilung, Verweigerung und Entzug von Berufsausübungsbewilligungen, ohne Inspektion
+- 1. \* Behandlung von Gesuchen um Berufsausübungsbewilligungen, ohne Inspektion
   -  bei medizinischen Berufen
   -  bei anderen Berufen des Gesundheitswesens
-- 2. Erteilung, Verweigerung und Entzug von Bewilligungen zum Betrieb privater Einrichtungen der Gesundheitsversorgung und von Wohn- und Pflegeeinrichtungen, ohne Inspektion
-- 3. Inspektion der Praxen und der Infrastruktur bewilligungspflichtiger Gesundheitsfachpersonen und Betriebe
-- 4. Verlängerung von befristeten Bewilligungen
-- 5. Verfügungen über Disziplinarmassnahmen
+- 2. \* Behandlung von Gesuchen um Bewilligungen zum Betrieb privater Einrichtungen der Gesundheitsversorgung und von Wohn- und Pflegeeinrichtungen, ohne Inspektion
+- 3. \* Inspektion der Praxen und der Infrastruktur bewilligungspflichtiger Gesundheitsfachpersonen und Betriebe
+- 4. \* Verlängerung von befristeten Bewilligungen und Änderung von Betriebsbewilligungen aufgrund von veränderten räumlichen oder betrieblichen Verhältnissen
+- 5. \* Verfügungen über Disziplinarmassnahmen
 
 <sup>2</sup> Die Gebühr für die Aufbewahrung von Krankengeschichten durch den Kanton oder von ihm Beauftragte beträgt:
 
@@ -469,7 +481,7 @@ beschliesst:
 
 <sup>4</sup> Die Gebühren für Bewilligungen und Kontrollen nach der Gesetzgebung über die Heilmittel (Art. 35 GesG) und über die Betäubungsmittel betragen:
 
-- 1. Erteilung, Verweigerung oder Entzug einer Bewilligung zur Führung einer Apotheke, einer Drogerie oder einer Privatapotheke einer Medizinalperson
+- 1. \* Behandlung von Gesuchen um Bewilligungen zur Führung einer Apotheke, einer Drogerie oder einer Privatapotheke einer Medizinalperson
 - 2. Inspektionen in Apotheken, Drogerien, Privatapotheken von Medizinalpersonen und in anderen Detailhandelsbetrieben, die Arzneimittel abgeben
   -  ohne wesentliche Beanstandungen
   -  bei wesentlichen Beanstandungen, bei Nachinspektionen und bei ausserordentlichen Inspektionen
@@ -480,8 +492,9 @@ beschliesst:
 
 <sup>5</sup> Die Gebühren für den Vollzug der Krankenversicherungsgesetzgebung betragen: \*
 
-- 1. Entscheid über Zulassung von Leistungserbringenden zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
+- 1. \* Entscheid über Zulassung von Leistungserbringenden zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung
 - 2. Inspektionen
+- 3. \* Bestätigung über die Erfüllung der gesetzlichen Voraussetzungen für die Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung für angestellte Personen
 
 ###### Art. 28 Arbeitsgesetzgebung
 
@@ -505,11 +518,16 @@ beschliesst:
 
 - 1. Vollzug der Gesetzgebung über die Direktzahlungen (DZV)
   -  Administration und Kontrolle
-  -  Nachkontrollen
+  -  Nachkontrollen, pro Stunde
+  -  Mehraufwand durch Nichteinhaltung von Fristen
 - 2. Milchwirtschaft: Kontroll- und Laborkosten (Hemmstoffe)
 - 3. Bodenrechtskommission
   -  Kommissionsentscheide (Art. 3 Abs. 1 EG BGBB)
-  -  Präsidialentscheide (Art. 3 Abs. 2 BGBB):
+  -  Präsidialentscheide (Art. 3 Abs. 2 EG BGBB):
+- 4. \* Landwirtschaftliche Beratung, pro Stunde
+- 5. \* Pachtrecht
+  -  Pachtzinsberechnung
+  -  Mehraufwand aufgrund von weiteren Abklärungen, pro Stunde
 
 ###### Art. 30 Alpgesetz
 
@@ -621,16 +639,184 @@ cGS 2019-23
 | 14.02.2023 | 01.03.2023 | Art. 18a | eingefügt | 2023-3 |
 | 14.02.2023 | 01.03.2023 | Art. 19 Abs. 1 | geändert | 2023-3 |
 | 14.02.2023 | 01.03.2023 | Art. 19 Abs. 1, 10a | eingefügt | 2023-3 |
+| 02.12.2025 | 01.01.2026 | Art. 2 Abs. 1 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 6 Abs. 1, 3. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 8 Abs. 1, 2. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 10 Abs. 1, 1., 1.1 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 10 Abs. 1, 1., 1.2 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 10 Abs. 1, 3. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 10 Abs. 1, 5. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 10 Abs. 1, 8. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 10 Abs. 3 | eingefügt | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 1., 1.1 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 1., 1.2 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 3. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 4. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 5. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 6. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 6., 6.1 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 6., 6.2 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 7. | aufgehoben | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 8. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 9. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 10. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 11., 11.1 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 11., 11.2 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 12. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 13. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 14., 14.1 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 14., 14.2 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 14., 14.4 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 15. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 16. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 17. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 19., 19.1 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 19., 19.2 | aufgehoben | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 19., 19.3 | aufgehoben | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 19., 19.4 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 19., 19.5 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 19., 19.6 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 19., 19.7 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 20., 20.2 | aufgehoben | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 21., 21.1 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 23., 23.3 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 23., 23.10 | aufgehoben | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 23., 23.11 | eingefügt | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 11 Abs. 1, 23., 23.12 | eingefügt | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 14 Abs. 1, 1. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 14 Abs. 1, 2. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 14 Abs. 1, 3. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 14 Abs. 1, 4. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 14 Abs. 1, 5. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 14 Abs. 1, 6. | eingefügt | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 14 Abs. 2, 2. | aufgehoben | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 14 Abs. 2, 3. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 14 Abs. 2, 4. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 14 Abs. 2, 5. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 14 Abs. 2, 6. | aufgehoben | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 14 Abs. 2, 7. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 14 Abs. 2, 10. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 14 Abs. 2, 11. | aufgehoben | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 14 Abs. 2, 12. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 14 Abs. 2, 14. | eingefügt | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 15 Abs. 1, 1., 1.1 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 15 Abs. 1, 1., 1.2 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 15 Abs. 1, 1., 1.3 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 18 Abs. 1, 1., 1.1 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 18 Abs. 1, 1., 1.2 | aufgehoben | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 18 Abs. 1, 2. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 18 Abs. 1, 6. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 20 Abs. 1, 6. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 24a | eingefügt | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 27 Abs. 1, 1. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 27 Abs. 1, 2. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 27 Abs. 1, 3. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 27 Abs. 1, 4. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 27 Abs. 1, 5. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 27 Abs. 4, 1. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 27 Abs. 4, 2., 2.1 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 27 Abs. 5, 1. | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 27 Abs. 5, 3. | eingefügt | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 29 Abs. 1, 1., 1.2 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 29 Abs. 1, 1., 1.3 | eingefügt | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 29 Abs. 1, 3., 3.1 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 29 Abs. 1, 3., 3.2 | geändert | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 29 Abs. 1, 4. | eingefügt | 2025-36 |
+| 02.12.2025 | 01.01.2026 | Art. 29 Abs. 1, 5. | eingefügt | 2025-36 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 17.09.2019 | 01.01.2020 | Erstfassung | 2019-23 |
+| Art. 2 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 6 Abs. 1, 3. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 8 Abs. 1, 2. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 10 Abs. 1, 1., 1.1 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 10 Abs. 1, 1., 1.2 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 10 Abs. 1, 3. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 10 Abs. 1, 5. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 10 Abs. 1, 8. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 10 Abs. 3 | 02.12.2025 | 01.01.2026 | eingefügt | 2025-36 |
+| Art. 11 Abs. 1, 1., 1.1 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 1., 1.2 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 3. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 4. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 5. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 6. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 6., 6.1 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 6., 6.2 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 7. | 02.12.2025 | 01.01.2026 | aufgehoben | 2025-36 |
+| Art. 11 Abs. 1, 8. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 9. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 10. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 11., 11.1 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 11., 11.2 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 12. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 13. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 14., 14.1 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 14., 14.2 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 14., 14.4 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 15. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 16. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 17. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 19., 19.1 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 19., 19.2 | 02.12.2025 | 01.01.2026 | aufgehoben | 2025-36 |
+| Art. 11 Abs. 1, 19., 19.3 | 02.12.2025 | 01.01.2026 | aufgehoben | 2025-36 |
+| Art. 11 Abs. 1, 19., 19.4 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 19., 19.5 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 19., 19.6 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 19., 19.7 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 20., 20.2 | 02.12.2025 | 01.01.2026 | aufgehoben | 2025-36 |
+| Art. 11 Abs. 1, 21., 21.1 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 23., 23.3 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 11 Abs. 1, 23., 23.10 | 02.12.2025 | 01.01.2026 | aufgehoben | 2025-36 |
+| Art. 11 Abs. 1, 23., 23.11 | 02.12.2025 | 01.01.2026 | eingefügt | 2025-36 |
+| Art. 11 Abs. 1, 23., 23.12 | 02.12.2025 | 01.01.2026 | eingefügt | 2025-36 |
+| Art. 14 Abs. 1, 1. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 14 Abs. 1, 2. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 14 Abs. 1, 3. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 14 Abs. 1, 4. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 14 Abs. 1, 5. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 14 Abs. 1, 6. | 02.12.2025 | 01.01.2026 | eingefügt | 2025-36 |
+| Art. 14 Abs. 2, 2. | 02.12.2025 | 01.01.2026 | aufgehoben | 2025-36 |
+| Art. 14 Abs. 2, 3. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 14 Abs. 2, 4. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 14 Abs. 2, 5. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 14 Abs. 2, 6. | 02.12.2025 | 01.01.2026 | aufgehoben | 2025-36 |
+| Art. 14 Abs. 2, 7. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 14 Abs. 2, 10. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 14 Abs. 2, 11. | 02.12.2025 | 01.01.2026 | aufgehoben | 2025-36 |
+| Art. 14 Abs. 2, 12. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 14 Abs. 2, 14. | 02.12.2025 | 01.01.2026 | eingefügt | 2025-36 |
+| Art. 15 Abs. 1, 1., 1.1 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 15 Abs. 1, 1., 1.2 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 15 Abs. 1, 1., 1.3 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 18 Abs. 1, 1., 1.1 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 18 Abs. 1, 1., 1.2 | 02.12.2025 | 01.01.2026 | aufgehoben | 2025-36 |
+| Art. 18 Abs. 1, 2. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 18 Abs. 1, 6. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
 | Art. 18a | 14.02.2023 | 01.03.2023 | eingefügt | 2023-3 |
 | Art. 19 Abs. 1 | 14.02.2023 | 01.03.2023 | geändert | 2023-3 |
 | Art. 19 Abs. 1, 10a | 14.02.2023 | 01.03.2023 | eingefügt | 2023-3 |
+| Art. 20 Abs. 1, 6. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 24a | 02.12.2025 | 01.01.2026 | eingefügt | 2025-36 |
+| Art. 27 Abs. 1, 1. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 27 Abs. 1, 2. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 27 Abs. 1, 3. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 27 Abs. 1, 4. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 27 Abs. 1, 5. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 27 Abs. 4, 1. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 27 Abs. 4, 2., 2.1 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
 | Art. 27 Abs. 5 | 21.12.2021 | 01.01.2022 | eingefügt | 2021-48 |
+| Art. 27 Abs. 5, 1. | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 27 Abs. 5, 3. | 02.12.2025 | 01.01.2026 | eingefügt | 2025-36 |
+| Art. 29 Abs. 1, 1., 1.2 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 29 Abs. 1, 1., 1.3 | 02.12.2025 | 01.01.2026 | eingefügt | 2025-36 |
+| Art. 29 Abs. 1, 3., 3.1 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 29 Abs. 1, 3., 3.2 | 02.12.2025 | 01.01.2026 | geändert | 2025-36 |
+| Art. 29 Abs. 1, 4. | 02.12.2025 | 01.01.2026 | eingefügt | 2025-36 |
+| Art. 29 Abs. 1, 5. | 02.12.2025 | 01.01.2026 | eingefügt | 2025-36 |
 | Art. 35 Abs. 1 | 23.06.2020 | 01.07.2020 | geändert | 2020-18 |
 | Art. 35 Abs. 1, 1. | 13.09.2022 | 01.01.2023 | geändert | 2022-34 |
 | Art. 35 Abs. 1, 1., a. | 13.09.2022 | 01.01.2023 | eingefügt | 2022-34 |
