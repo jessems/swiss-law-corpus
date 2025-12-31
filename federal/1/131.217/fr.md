@@ -4,8 +4,8 @@ sr: "131.217"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga"
 title: "Constitution du canton de Glaris, du 1<sup>er</sup> mai 1988"
 lang: "fr"
-version: "2025-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga/20250504/fr/xml/fedlex-data-admin-ch-eli-cc-1989-3_730_706_654_fga-20250504-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1989-3_730_706_654_fga-20260101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduction[^1]
 
 Constitution <br>du canton de Glaris
 
-du 1<sup>er</sup> mai 1988 (État le 4 mai 2025)[^2]
+du 1<sup>er</sup> mai 1988 (État le 1 janvier 2026)[^2]
 
 **Préambule**
 
@@ -223,9 +223,9 @@ Le canton et les communes peuvent compléter les prestations de la Confédérati
 
 <sup>3</sup> Le canton et les communes peuvent prendre des mesures en vue de procurer du travail.
 
-###### Art. 29[^12] Aide sociale et tutelles
+###### Art. 29[^12] Aide sociale, protection de l’enfant et de l’adulte[^13]
 
-<sup>1</sup> L’assistance sociale et la tutelle sont l’affaire du canton. Les communes soutiennent le canton dans l’accomplissement de cette tâche dans la mesure nécessaire pour accomplir ces tâches de façon efficace et économe.[^13]
+<sup>1</sup> L’assistance sociale et la protection de l’enfant et de l’adulte[^14] sont l’affaire du canton. Les communes soutiennent le canton dans l’accomplissement de cette tâche dans la mesure nécessaire pour accomplir ces tâches de façon efficace et économe.[^15]
 
 <sup>2</sup> La loi règle la surveillance exercée par le canton sur les institutions d’aide sociale, notamment sur les institutions médicalisées.
 
@@ -247,17 +247,17 @@ Le canton peut encourager la construction de logements ou accorder des facilité
 
 <sup>3</sup> Le canton réglemente l’exercice des professions médicales et la police sanitaire.
 
-<sup>4</sup> …[^14]
+<sup>4</sup> …[^16]
 
 ###### Art. 33 Hôpitaux et homes
 
-<sup>1</sup> Le canton garantit l’exploitation d’un hôpital ayant son site dans le canton de Glaris (hôpital cantonal). La loi règle la forme juridique de l’hôpital cantonal et les prestations qu’il est tenu de fournir.[^15]
+<sup>1</sup> Le canton garantit l’exploitation d’un hôpital ayant son site dans le canton de Glaris (hôpital cantonal). La loi règle la forme juridique de l’hôpital cantonal et les prestations qu’il est tenu de fournir.[^17]
 
-<sup>2</sup> Le canton garantit les soins de santé ambulatoires et stationnaires.[^16]
+<sup>2</sup> Le canton garantit les soins de santé ambulatoires et stationnaires.[^18]
 
-<sup>3</sup> …[^17]
+<sup>3</sup> …[^19]
 
-<sup>4</sup> La loi règle la surveillance.[^18]
+<sup>4</sup> La loi règle la surveillance.[^20]
 
 ## Section 5 Protection de la famille
 
@@ -295,13 +295,13 @@ En matière scolaire, le canton assume en particulier les tâches suivantes:
 
 - a. il gère une école cantonale;
 - b. il gère et soutient les écoles professionnelles et les cours de perfectionnement et de formation continue;
-- c.[^19] il encourage l’enseignement extra-scolaire de la musique.
+- c.[^21] il encourage l’enseignement extra-scolaire de la musique.
 
 <sup>4</sup> Le canton peut déléguer des tâches en matière de formation professionnelle à des entreprises privées, à des associations économiques et professionnelles ou à d’autres organisations.
 
 <sup>5</sup> Il facilite l’accès à la formation par des bourses et des mesures sociales.
 
-###### Art. 38[^20] Garderies
+###### Art. 38[^22] Garderies
 
 Le canton réglemente la gestion des garderies.
 
@@ -309,7 +309,7 @@ Le canton réglemente la gestion des garderies.
 
 <sup>1</sup> Les enfants handicapés physiques et mentaux reçoivent une éducation et une formation appropriées et gratuites.
 
-<sup>2</sup> Le canton soutient ou gère des écoles spéciales et des foyers d’éducation.[^21]
+<sup>2</sup> Le canton soutient ou gère des écoles spéciales et des foyers d’éducation.[^23]
 
 <sup>3</sup> La loi règle la surveillance exercée par le canton sur les écoles spéciales et les foyers d’éducation.
 
@@ -391,19 +391,19 @@ Tous les contribuables doivent participer selon leurs moyens et leur capacité �
 
 ###### Art. 52 Finances
 
-<sup>1</sup> Le canton, les communes et les autres corporations de droit public doivent gérer leur budget selon les principes de la légalité, de l’équilibre budgétaire, de l’économie, de l’urgence, de la rentabilité, de la causalité, de l’indemnisation des avantages, de la recherche de l’efficacité et de la non-affectation des impôts généraux, à l’exception de l’impôt pour les constructions.[^22]
+<sup>1</sup> Le canton, les communes et les autres corporations de droit public doivent gérer leur budget selon les principes de la légalité, de l’équilibre budgétaire, de l’économie, de l’urgence, de la rentabilité, de la causalité, de l’indemnisation des avantages, de la recherche de l’efficacité et de la non-affectation des impôts généraux, à l’exception de l’impôt pour les constructions.[^24]
 
 <sup>2</sup> La loi fixe dans le détail les compétences en matière de dépenses.
 
-<sup>3</sup> Elle détermine l’étendue et règle l’exécution des contrôles des finances par des organes indépendants.[^23]
+<sup>3</sup> Elle détermine l’étendue et règle l’exécution des contrôles des finances par des organes indépendants.[^25]
 
-<sup>4</sup> Le canton et les communes établissent des planifications financières.[^24]
+<sup>4</sup> Le canton et les communes établissent des planifications financières.[^26]
 
 ###### Art. 53 Budget et compte
 
-<sup>1</sup> Le budget comprend les revenus et recettes probables et les charges et dépenses autorisées de la période comptable.[^25]
+<sup>1</sup> Le budget comprend les revenus et recettes probables et les charges et dépenses autorisées de la période comptable.[^27]
 
-<sup>2</sup> Le compte comprend l’ensemble des revenus et recettes ainsi que des charges et dépenses et indique la situation patrimoniale à la fin de la période comptable.[^26]
+<sup>2</sup> Le compte comprend l’ensemble des revenus et recettes ainsi que des charges et dépenses et indique la situation patrimoniale à la fin de la période comptable.[^28]
 
 <sup>3</sup> Le principe de la publicité s’applique en matière comptable.
 
@@ -413,13 +413,13 @@ Tous les contribuables doivent participer selon leurs moyens et leur capacité �
 
 <sup>2</sup> Elles doivent présenter les indications et propositions y relatives dans les projets.
 
-###### Art. 55[^27] Contribution des cantons et des communes à l’exécution des tâches
+###### Art. 55[^29] Contribution des cantons et des communes à l’exécution des tâches
 
-<sup>1</sup> Le canton soutient les communes dans l’exécution de leurs tâches en leur allouant, dans le cadre des dispositions légales prévues, des indemnités et des aides financières à affectation spéciale.[^28]
+<sup>1</sup> Le canton soutient les communes dans l’exécution de leurs tâches en leur allouant, dans le cadre des dispositions légales prévues, des indemnités et des aides financières à affectation spéciale.[^30]
 
-<sup>2</sup> La loi peut obliger les communes à fournir des prestations en espèces ou en nature pour financer l’exécution de tâches d’intérêt commun du canton ou des communes.[^29]
+<sup>2</sup> La loi peut obliger les communes à fournir des prestations en espèces ou en nature pour financer l’exécution de tâches d’intérêt commun du canton ou des communes.[^31]
 
-###### Art. 55a[^30] Péréquation financière
+###### Art. 55a[^32] Péréquation financière
 
 La péréquation financière comprend la péréquation des ressources et la compensation des charges. Les communes financent la péréquation des ressources, le canton finance la compensation des charges. La loi règle les détails.
 
@@ -429,9 +429,9 @@ La péréquation financière comprend la péréquation des ressources et la comp
 
 ###### Art. 56 Conditions du droit de vote
 
-<sup>1</sup> Ont le droit de vote dans le canton et dans la commune tous les citoyens suisses qui y sont domiciliés et qui ont atteint l’âge de 16 ans révolus.[^31]
+<sup>1</sup> Ont le droit de vote dans le canton et dans la commune tous les citoyens suisses qui y sont domiciliés et qui ont atteint l’âge de 16 ans révolus.[^33]
 
-<sup>2</sup> …[^32]
+<sup>2</sup> …[^34]
 
 <sup>3</sup> Le droit de vote est exercé à la *Landsgemeinde* et, pour le reste, pour autant que la loi ne prévoie pas de facilités, au domicile; il s’acquiert avec l’établissement.
 
@@ -441,7 +441,7 @@ La péréquation financière comprend la péréquation des ressources et la comp
 
 En matière cantonale, tout citoyen actif a le droit:
 
-- a.[^33] de prendre part, en tant qu’électeur et, à partir de l’âge de 18 ans, en tant que candidat, aux élections qui ont lieu à la *Landsgemeinde* ou par la voie des urnes;
+- a.[^35] de prendre part, en tant qu’électeur et, à partir de l’âge de 18 ans, en tant que candidat, aux élections qui ont lieu à la *Landsgemeinde* ou par la voie des urnes;
 - b. de faire des propositions à l’intention de la *Landsgemeinde*;
 - c. de participer à la discussion et de voter à la *Landsgemeinde*;
 - d. de voter par la voie des urnes sur les avis que le canton adresse à la Confédération au sujet de la construction d’installations nucléaires sur le territoire du canton de Glaris et des cantons voisins.
@@ -450,11 +450,11 @@ En matière cantonale, tout citoyen actif a le droit:
 
 En matière communale, tout citoyen actif a le droit:
 
-- a.[^34] de participer, en tant qu’électeur et, à partir de l’âge de 18 ans, en tant que candidat, aux élections qui ont lieu à l’assemblée communale ou par la voie des urnes;
+- a.[^36] de participer, en tant qu’électeur et, à partir de l’âge de 18 ans, en tant que candidat, aux élections qui ont lieu à l’assemblée communale ou par la voie des urnes;
 - b. de faire des propositions à l’intention de l’assemblée communale;
 - c. de prendre part à la discussion à l’assemblée communale de même qu’aux votations qui ont lieu à cette assemblée ou par la voie des urnes.
 
-###### Art. 57a[^35] Participation politique
+###### Art. 57a[^37] Participation politique
 
 <sup>1</sup> Le canton encourage la participation politique.
 
@@ -462,23 +462,23 @@ En matière communale, tout citoyen actif a le droit:
 
 ###### Art. 58 Initiatives (Memorialsanträge)
 
-<sup>1</sup> Tout citoyen actif a le droit, en tout temps, seul ou en commun avec d’autres citoyens actifs, de déposer des initiatives (*Memorials**anträge*) à l’intention de la *Landsgemeinde*.[^36] Les communes et leurs organes directeurs disposent du même droit.[^37]
+<sup>1</sup> Tout citoyen actif a le droit, en tout temps, seul ou en commun avec d’autres citoyens actifs, de déposer des initiatives (*Memorials**anträge*) à l’intention de la *Landsgemeinde*.[^38] Les communes et leurs organes directeurs disposent du même droit.[^39]
 
-<sup>2</sup> Une initiative peut concerner tout objet qui relève de la compétence de la *Landsgemeinde*.[^38]
+<sup>2</sup> Une initiative peut concerner tout objet qui relève de la compétence de la *Landsgemeinde*.[^40]
 
-<sup>3</sup> …[^39]
+<sup>3</sup> …[^41]
 
-<sup>4</sup> Lorsqu’une initiative ne respecte pas le principe de l’unité de la forme, celui de l’unité de la matière ou le droit supérieur ou lorsqu’elle n’est pas exécutable, le Grand Conseil la déclare totalement ou partiellement nulle.[^40]
+<sup>4</sup> Lorsqu’une initiative ne respecte pas le principe de l’unité de la forme, celui de l’unité de la matière ou le droit supérieur ou lorsqu’elle n’est pas exécutable, le Grand Conseil la déclare totalement ou partiellement nulle.[^42]
 
 <sup>5</sup> L’initiative doit avoir un objet défini avec précision, être motivée et être signée par ses auteurs.
 
-<sup>6</sup> …[^41]
+<sup>6</sup> …[^43]
 
 ###### Art. 59 Traitement des initiatives
 
-<sup>1</sup> …[^42]
+<sup>1</sup> …[^44]
 
-<sup>2</sup> Le Grand Conseil décide de la recevabilité juridique des initiatives et de leur pertinence. Sont pertinentes les initiatives recevables qui recueillent au moins dix voix.[^43]
+<sup>2</sup> Le Grand Conseil décide de la recevabilité juridique des initiatives et de leur pertinence. Sont pertinentes les initiatives recevables qui recueillent au moins dix voix.[^45]
 
 <sup>3</sup> Le Grand Conseil soumet les initiatives au plus tard à la seconde *Landsgemeinde* suivant la décision relative à leur pertinence.
 
@@ -502,11 +502,11 @@ La *Landsgemeinde* est l’assemblée des citoyens actifs du canton. Elle consti
 
 <sup>2</sup> Les initiatives qui n’ont pas été déclarées pertinentes par le Grand Conseil sont mentionnées séparément, sans préavis.
 
-<sup>3</sup> …[^44]
+<sup>3</sup> …[^46]
 
-<sup>4</sup> Le mémorial de la *Landsgemeinde* est rendu accessible aux citoyens actifs quatre semaines au plus tard avant la *Landsgemeinde*.[^45]
+<sup>4</sup> Le mémorial de la *Landsgemeinde* est rendu accessible aux citoyens actifs quatre semaines au plus tard avant la *Landsgemeinde*.[^47]
 
-<sup>5</sup> …[^46]
+<sup>5</sup> …[^48]
 
 ###### Art. 63 Convocation
 
@@ -516,9 +516,9 @@ La *Landsgemeinde* est l’assemblée des citoyens actifs du canton. Elle consti
 
 <sup>3</sup> Une *Landsgemeinde* extraordinaire a lieu lorsque la *Landsgemeinde* le décide, lorsqu’au moins 2000 citoyens actifs le demandent en indiquant les objets à traiter ou lorsque le Grand Conseil convoque les citoyens actifs pour le traitement d’affaires urgentes.
 
-<sup>4</sup> …[^47]
+<sup>4</sup> …[^49]
 
-<sup>5</sup> Le canton peut prendre des mesures destinées à faciliter la participation à la *Landsgemeinde*.[^48]
+<sup>5</sup> Le canton peut prendre des mesures destinées à faciliter la participation à la *Landsgemeinde*.[^50]
 
 ###### Art. 64 Présidence et ouverture
 
@@ -559,10 +559,10 @@ La *Landsgemeinde* est l’assemblée des citoyens actifs du canton. Elle consti
 La *Landsgemeinde* est compétente:
 
 - a. pour élire le *Landamman* et le *Landesstatthalter*;
-- b.[^49] pour élire les présidences des tribunaux, les vice-présidences à temps partiel et les autres juges;
-- c.[^50] …
+- b.[^51] pour élire les présidences des tribunaux, les vice-présidences à temps partiel et les autres juges;
+- c.[^52] …
 
-###### Art. 69[^51] Attributions législatives et autres compétences
+###### Art. 69[^53] Attributions législatives et autres compétences
 
 <sup>1</sup> La *Landsgemeinde* est compétente pour modifier la constitution cantonale. Elle adopte en outre sous la forme d’une loi toutes les dispositions fondamentales et importantes.
 
@@ -600,11 +600,11 @@ Les citoyens actifs élisent les deux membres du Conseil des États par la voie 
 
 Les pouvoirs législatif, exécutif et judiciaire sont, quant au principe, séparés.
 
-###### Art. 74[^52] Éligibilité
+###### Art. 74[^54] Éligibilité
 
-<sup>1</sup> Tout citoyen actif est éligible comme député au Grand Conseil, comme conseiller d’État ou comme juge, comme député au Conseil des États ou comme membre d’autres autorités cantonales ou communales à partir de l’âge de 18 ans.[^53]
+<sup>1</sup> Tout citoyen actif est éligible comme député au Grand Conseil, comme conseiller d’État ou comme juge, comme député au Conseil des États ou comme membre d’autres autorités cantonales ou communales à partir de l’âge de 18 ans.[^55]
 
-<sup>1a</sup> Pour les présidences des tribunaux et les vice-présidences à temps partiel, des études de droit complètes ayant mené à l’obtention d’une licence ou d’un master délivré par une université suisse sont une condition d’éligibilité.[^54]
+<sup>1a</sup> Pour les présidences des tribunaux et les vice-présidences à temps partiel, des études de droit complètes ayant mené à l’obtention d’une licence ou d’un master délivré par une université suisse sont une condition d’éligibilité.[^56]
 
 <sup>2</sup> Pour certaines autorités, la loi peut prévoir d’autres conditions d’éligibilité.
 
@@ -612,21 +612,21 @@ Les pouvoirs législatif, exécutif et judiciaire sont, quant au principe, sépa
 
 ###### Art. 75 Incompatibilités
 
-<sup>1</sup> Les membres du Conseil d’État, des tribunaux ainsi que les employés cantonaux désignés dans la loi ne peuvent pas faire partie du Grand Conseil.[^55]
+<sup>1</sup> Les membres du Conseil d’État, des tribunaux ainsi que les employés cantonaux désignés dans la loi ne peuvent pas faire partie du Grand Conseil.[^57]
 
-<sup>2</sup> Un conseiller d’État ne peut être membre d’un tribunal. Il ne peut pas non plus être membre d’une autorité communale, des Chambres fédérales, ni être employé ou enseignant du canton ou d’une commune.[^56]
+<sup>2</sup> Un conseiller d’État ne peut être membre d’un tribunal. Il ne peut pas non plus être membre d’une autorité communale, des Chambres fédérales, ni être employé ou enseignant du canton ou d’une commune.[^58]
 
-<sup>3</sup> Un juge administratif ne peut ni faire partie d’une autre autorité cantonale ni être employé du canton. Il ne peut pas non plus être membre d’une autorité communale.[^57]
+<sup>3</sup> Un juge administratif ne peut ni faire partie d’une autre autorité cantonale ni être employé du canton. Il ne peut pas non plus être membre d’une autorité communale.[^59]
 
-<sup>4</sup> Un membre d’une commission administrative ne peut être employé du canton. La loi peut prévoir d’autres incompatibilités pour certaines commissions de recours.[^58]
+<sup>4</sup> Un membre d’une commission administrative ne peut être employé du canton. La loi peut prévoir d’autres incompatibilités pour certaines commissions de recours.[^60]
 
 <sup>5</sup> La loi détermine quelles sont les activités qui ne sont pas compatibles avec les tâches d’une autorité judiciaire ou d’une autorité chargée de la poursuite pénale.
 
 ###### Art. 76 Exclusion pour cause de parenté
 
-<sup>1</sup> Un père ou une mère et leurs enfants, des frères et sœurs, des époux, des personnes liées par un partenariat enregistré, des grands-parents et leurs petits-enfants, des beaux-frères ou des belles-sœurs, ainsi que des beaux-parents et leurs beaux-fils et leurs belles-filles ne peuvent faire partie de la même autorité cantonale ou communale.[^59]
+<sup>1</sup> Un père ou une mère et leurs enfants, des frères et sœurs, des époux, des personnes liées par un partenariat enregistré, des grands-parents et leurs petits-enfants, des beaux-frères ou des belles-sœurs, ainsi que des beaux-parents et leurs beaux-fils et leurs belles-filles ne peuvent faire partie de la même autorité cantonale ou communale.[^61]
 
-<sup>2</sup> Cette prescription ne s’applique pas au Grand Conseil ou aux parlements communaux.[^60]
+<sup>2</sup> Cette prescription ne s’applique pas au Grand Conseil ou aux parlements communaux.[^62]
 
 ###### Art. 77 Récusation - Obligation de se retirer
 
@@ -634,17 +634,17 @@ Les pouvoirs législatif, exécutif et judiciaire sont, quant au principe, sépa
 
 <sup>2</sup> Les prescriptions légales plus strictes sont réservées.
 
-###### Art. 78[^61] Période de fonction et reconduction
+###### Art. 78[^63] Période de fonction et reconduction
 
 <sup>1</sup> La période de fonction applicable aux membres des autorités et aux fonctionnaires du canton et des communes est de quatre ans.
 
-<sup>2</sup> Elle [la période de fonction] commence le 1<sup>er</sup> juillet, sous réserve des exceptions suivantes: pour le Grand Conseil, elle commence lors de la séance constitutive, pour les membres du Conseil d’État, lors de la *Landsgemeinde*. La période de fonction des députés au Conseil des États commence lors de la séance constitutive qui suit le renouvellement intégral du Conseil national.[^62]
+<sup>2</sup> Elle [la période de fonction] commence le 1<sup>er</sup> juillet, sous réserve des exceptions suivantes: pour le Grand Conseil, elle commence lors de la séance constitutive, pour les membres du Conseil d’État, lors de la *Landsgemeinde*. La période de fonction des députés au Conseil des États commence lors de la séance constitutive qui suit le renouvellement intégral du Conseil national.[^64]
 
 <sup>3</sup> La reconduction est possible à l’expiration de la période de fonction.
 
 <sup>4</sup> Sont réservées les prescriptions relatives au *Landamman*, au *Landesstatthalter*, au président et au vice-président du Grand Conseil.
 
-<sup>5</sup> Les membres du Conseil d’État, les deux députés au Conseil des États ainsi que les présidents de tribunal et les autres juges doivent quitter leurs fonctions pour la *Landsgemeinde* ou pour la fin du mois de juin qui suit le jour où ils atteignent l’âge de 65 ans.[^63]
+<sup>5</sup> Les membres du Conseil d’État, les deux députés au Conseil des États ainsi que les présidents de tribunal et les autres juges doivent quitter leurs fonctions pour la *Landsgemeinde* ou pour la fin du mois de juin qui suit le jour où ils atteignent l’âge de 65 ans.[^65]
 
 ###### Art. 79 Quorum
 
@@ -668,7 +668,7 @@ Les autorités informent à temps le corps électoral sur les objets soumis à v
 
 ###### Art. 82 Rôle et mission du Grand Conseil
 
-<sup>1</sup> Le Grand Conseil est le parlement du canton. Il compte 60 membres.[^64]
+<sup>1</sup> Le Grand Conseil est le parlement du canton. Il compte 60 membres.[^66]
 
 <sup>2</sup> Il est la plus haute autorité de surveillance du canton sur le gouvernement, l’administration et les tribunaux.
 
@@ -676,7 +676,7 @@ Les autorités informent à temps le corps électoral sur les objets soumis à v
 
 <sup>4</sup> Il édicte des ordonnances, prend des décisions dans les domaines administratif et financier et statue sur les planifications importantes ou de portée générale.
 
-###### Art. 83[^65] Bureau du Grand Conseil
+###### Art. 83[^67] Bureau du Grand Conseil
 
 Le Grand Conseil élit chaque année, en son sein, le président, le vice-président et les autres membres du bureau du Grand Conseil.
 
@@ -694,21 +694,21 @@ Le Grand Conseil élit chaque année, en son sein, le président, le vice-prési
 
 <sup>3</sup> Des séances à huis clos ne peuvent avoir lieu que si deux tiers des membres présents le décident par un vote secret.
 
-###### Art. 86 Ordonnance du Grand Conseil[^66]
+###### Art. 86 Ordonnance du Grand Conseil[^68]
 
-<sup>1</sup> Le Grand Conseil règle par ordonnance son organisation, ses séances, la procédure de délibération, l’élection et l’organisation des commissions ainsi que les droits et les obligations des membres du Grand Conseil.[^67]
+<sup>1</sup> Le Grand Conseil règle par ordonnance son organisation, ses séances, la procédure de délibération, l’élection et l’organisation des commissions ainsi que les droits et les obligations des membres du Grand Conseil.[^69]
 
 <sup>2</sup> Les modifications constitutionnelles, les lois et les ordonnances font l’objet d’une deuxième lecture.
 
 <sup>3</sup> Les députés au Grand Conseil délibèrent et votent sans instructions.
 
-###### Art. 86a[^68] Droit à l’information
+###### Art. 86a[^70] Droit à l’information
 
-<sup>1</sup> Tout membre du Grand Conseil a le droit, dans le cadre de ses activités parlementaires, d’exiger des départements, de la chancellerie d’État, des autres autorités responsables de tâches administratives et des tribunaux des informations concernant les questions juridiques ou techniques qui ne tombent pas sous le secret de fonction.[^69]
+<sup>1</sup> Tout membre du Grand Conseil a le droit, dans le cadre de ses activités parlementaires, d’exiger des départements, de la chancellerie d’État, des autres autorités responsables de tâches administratives et des tribunaux des informations concernant les questions juridiques ou techniques qui ne tombent pas sous le secret de fonction.[^71]
 
-<sup>2</sup> Les commissions du Grand Conseil obtiennent des renseignements sur les dossiers ou y ont accès lorsque l’exécution de leurs tâches l’exige. Dans des cas motivés, le Conseil d’État peut délier du secret de fonction l’un de ses membres, un employé cantonal ou un enseignant du canton. De même, la commission de gestion des tribunaux peut, dans des cas motivés, délier du secret de fonction un membre ou un employé d’un tribunal pour des questions relevant de l’administration de la justice.[^70]
+<sup>2</sup> Les commissions du Grand Conseil obtiennent des renseignements sur les dossiers ou y ont accès lorsque l’exécution de leurs tâches l’exige. Dans des cas motivés, le Conseil d’État peut délier du secret de fonction l’un de ses membres, un employé cantonal ou un enseignant du canton. De même, la commission de gestion des tribunaux peut, dans des cas motivés, délier du secret de fonction un membre ou un employé d’un tribunal pour des questions relevant de l’administration de la justice.[^72]
 
-<sup>3</sup> Lorsque le Grand Conseil, afin de faire la lumière sur des événements importants, institue une commission d’enquête, celle-ci peut obtenir toutes les informations nécessaires du Conseil d’État, des tribunaux – pour les questions relevant de l’administration de la justice – et des autorités communales – pour les questions relevant de la collaboration entre canton et communes. Les membres des autorités ainsi que les employés et enseignants du canton et des communes sont tenus de la renseigner, même sur des constatations qui relèvent du secret de fonction. Les particuliers peuvent être entendus conformément à la loi sur la juridiction administrative.[^71]
+<sup>3</sup> Lorsque le Grand Conseil, afin de faire la lumière sur des événements importants, institue une commission d’enquête, celle-ci peut obtenir toutes les informations nécessaires du Conseil d’État, des tribunaux – pour les questions relevant de l’administration de la justice – et des autorités communales – pour les questions relevant de la collaboration entre canton et communes. Les membres des autorités ainsi que les employés et enseignants du canton et des communes sont tenus de la renseigner, même sur des constatations qui relèvent du secret de fonction. Les particuliers peuvent être entendus conformément à la loi sur la juridiction administrative.[^73]
 
 ###### Art. 87 Participation du Conseil d’État
 
@@ -716,11 +716,11 @@ Les membres du Conseil d’État participent avec voix consultative aux séances
 
 ###### Art. 88 Attributions en matière électorale
 
-<sup>1</sup> Le Grand Conseil élit les membres des autorités et des commissions ainsi que les employés de l’État dans la mesure où la législation le prévoit; en outre, il nomme les commandants des bataillons cantonaux.[^72]
+<sup>1</sup> Le Grand Conseil élit les membres des autorités et des commissions ainsi que les employés de l’État dans la mesure où la législation le prévoit; en outre, il nomme les commandants des bataillons cantonaux.[^74]
 
-<sup>2</sup> Il [le Grand Conseil] est de plus compétent pour élire les procureurs, les avocats des mineurs et les défenseurs d’office. Il nomme ensuite le procureur général.[^73]
+<sup>2</sup> Il [le Grand Conseil] est de plus compétent pour élire les procureurs, les avocats des mineurs et les défenseurs d’office. Il nomme ensuite le procureur général.[^75]
 
-###### Art. 89[^74] Législation
+###### Art. 89[^76] Législation
 
 Le Grand Conseil est compétent:
 
@@ -735,10 +735,10 @@ Le Grand Conseil est compétent:
 
 Il appartient au Grand Conseil:
 
-- a.[^75] d’établir le budget, d’examiner et d’approuver les comptes annuels ainsi que de prendre acte du plan intégral des tâches et des finances;
-- b.[^76] de statuer sur toutes les dépenses uniques, non déterminées et relatives au même objet, qui ne dépassent pas 1 million de francs, ainsi que sur toutes les dépenses périodiques non déterminées et relatives au même objet, qui ne dépassent pas 200 000 francs par année;
+- a.[^77] d’établir le budget, d’examiner et d’approuver les comptes annuels ainsi que de prendre acte du plan intégral des tâches et des finances;
+- b.[^78] de statuer sur toutes les dépenses uniques, non déterminées et relatives au même objet, qui ne dépassent pas 1 million de francs, ainsi que sur toutes les dépenses périodiques non déterminées et relatives au même objet, qui ne dépassent pas 200 000 francs par année;
 - c. de décider l’acquisition de gré à gré d’immeubles à titre de placements ou par mesure de précaution lorsque le prix est supérieur à 600 000 francs et ne dépasse pas 5 000 000 de francs;
-- d. de statuer sur la souscription ou le renouvellement d’emprunts à long terme.
+- d.[^79] ...
 
 ###### Art. 91 Autres attributions
 
@@ -749,11 +749,11 @@ Il incombe au Grand Conseil:
 - c. d’exercer la haute surveillance sur le Conseil d’État, sur l’administration cantonale et sur les tribunaux, en particulier, en examinant et en approuvant le rapport de gestion;
 - d. d’adopter les plans d’importance fondamentale ou de portée générale ainsi que d’adopter les directives relatives à la planification des constructions, des ouvrages et des établissements cantonaux;
 - e. d’octroyer les concessions dans la mesure où la loi n’en dispose pas autrement;
-- f.[^77] de fixer les traitements et les indemnités journalières ainsi que les prestations sociales versés aux membres des autorités, aux employés du canton ainsi qu’aux enseignants du canton et des communes;
+- f.[^80] de fixer les traitements et les indemnités journalières ainsi que les prestations sociales versés aux membres des autorités, aux employés du canton ainsi qu’aux enseignants du canton et des communes;
 - g. de statuer sur les conflits de compétence entre le Conseil d’État et les tribunaux;
 - h. d’exercer le droit de grâce dans les cas prévus par la loi;
 - i. d’ordonner la mise sur pied des troupes cantonales lorsque l’ordre public est troublé dans le canton ou lorsqu’il y a un danger extérieur;
-- k.[^78] …
+- k.[^81] …
 
 ###### Art. 92 Participation à la vie politique fédérale
 
@@ -761,7 +761,7 @@ Le Grand Conseil peut, au nom du canton, participer à la vie politique fédéra
 
 - a. en déposant une initiative cantonale;
 - b. en demandant le référendum avec d’autres cantons;
-- c.[^79] …
+- c.[^82] …
 
 ###### Art. 93 Délégation d’attributions
 
@@ -771,7 +771,7 @@ Le Grand Conseil peut déléguer ses attributions au Conseil d’État à condit
 
 ### Sous-section 1 Conseil d’État
 
-###### Art. 94[^80] Rôle et mission du Conseil d’État
+###### Art. 94[^83] Rôle et mission du Conseil d’État
 
 <sup>1</sup> Le Conseil d’État est l’autorité directoriale et la plus haute autorité exécutive du canton. Il se compose de cinq membres exerçant leur activité à titre principal.
 
@@ -779,7 +779,7 @@ Le Grand Conseil peut déléguer ses attributions au Conseil d’État à condit
 
 <sup>3</sup> Il dirige l’administration cantonale, participe aux activités législatives du canton et de la Confédération, assume des responsabilités dans les domaines de l’exécution des lois et de la justice administrative, surveille conformément à la loi les communes ainsi que les autres titulaires de tâches publiques et veille à ce que soit assurée la liaison entre les autorités et le public.
 
-###### Art. 95[^81] Système collégial et départemental
+###### Art. 95[^84] Système collégial et départemental
 
 <sup>1</sup> Le Conseil d’État prend, en collège, les décisions importantes et les décisions de principe.
 
@@ -795,7 +795,7 @@ Le Grand Conseil peut déléguer ses attributions au Conseil d’État à condit
 
 <sup>3</sup> Le *Landesstatthalter* est le remplaçant du *Landamman*.
 
-###### Art. 97[^82] Élection du Landamman et du Landesstatthalter
+###### Art. 97[^85] Élection du Landamman et du Landesstatthalter
 
 <sup>1</sup> Le *Landamman* et le *Landesstatthalter* sont élus pour deux ans par la *Landsgemeinde* qui les choisit parmi les membres du Conseil d’État. Leur période de fonction débute avec la *Landsgemeinde*.
 
@@ -803,7 +803,7 @@ Le Grand Conseil peut déléguer ses attributions au Conseil d’État à condit
 
 <sup>3</sup> Au bout de deux ans, le *Landamman* sortant ne peut être ni réélu *Landamman*, ni élu *Landesstatthalter* et le *Landesstatthalter* sortant ne peut être élu que *Landamman*.
 
-###### Art. 98[^83] Compétences en matière de nominations
+###### Art. 98[^86] Compétences en matière de nominations
 
 Le Conseil d’État nomme les membres des commissions et les personnes chargées de tâches publiques; en outre, il nomme les employés et les enseignants du canton à moins que la loi ou une ordonnance du Grand Conseil ne délègue cette compétence à une unité administrative subordonnée au Conseil d’État. Sont réservées les compétences du Grand Conseil et des autorités judiciaires.
 
@@ -812,7 +812,7 @@ Le Conseil d’État nomme les membres des commissions et les personnes chargée
 Le Conseil d’État est compétent:
 
 - a. pour élaborer des projets d’actes législatifs et de décisions à l’intention du Grand Conseil et de la *Landsgemeinde* ainsi que pour procéder aux consultations au sujet de ces projets;
-- b.[^84] pour édicter des ordonnances d’exécution et des ordonnances administratives, et pour édicter les ordonnances que la *Landsgemeinde* ou le Grand Conseil l’habilite à prendre;
+- b.[^87] pour édicter des ordonnances d’exécution et des ordonnances administratives, et pour édicter les ordonnances que la *Landsgemeinde* ou le Grand Conseil l’habilite à prendre;
 - c. pour conclure, modifier ou dénoncer des conventions intercantonales et d’autres traités dans la mesure où le Grand Conseil et la *Landsgemeinde* ne sont pas compétents;
 - d. pour édicter des ordonnances et rendre des décisions dans des situations de nécessité et dans les autres cas urgents, en particulier en vue d’assurer l’introduction rapide de dispositions fédérales; ces actes doivent être soumis aussi vite que possible au Grand Conseil ou à la prochaine *Landsgemeinde*.
 
@@ -820,8 +820,8 @@ Le Conseil d’État est compétent:
 
 Il appartient au Conseil d’État:
 
-- a.[^85] d’élaborer le projet de budget, de tenir les comptes annuels et d’établir le plan financier;
-- b.[^86] de statuer sur toutes les dépenses uniques, non déterminées et relatives au même objet, qui ne dépassent pas 200 000 francs, et sur toutes les dépenses périodiques non déterminées et relatives au même objet, qui ne dépassent pas 40 000 francs par année;
+- a.[^88] d’élaborer le projet de budget, de tenir les comptes annuels et d’établir le plan financier;
+- b.[^89] de statuer sur toutes les dépenses uniques, non déterminées et relatives au même objet, qui ne dépassent pas 200 000 francs, et sur toutes les dépenses périodiques non déterminées et relatives au même objet, qui ne dépassent pas 40 000 francs par année;
 - c. d’acquérir de gré à gré des immeubles à titre de placement ou par mesure de précaution lorsque le prix ne dépasse pas 600 000 francs;
 - d. de gérer la fortune du canton, en particulier de placer les capitaux de l’État et d’assumer l’entretien ordinaire des bâtiments et installations du canton;
 - e. de souscrire les crédits.
@@ -830,10 +830,10 @@ Il appartient au Conseil d’État:
 
 Il incombe au Conseil d’État:
 
-- a.[^87] d’appliquer la constitution, d’exécuter les lois, les ordonnances et les traités, pour autant que cela ne relève pas de la compétence d’autres organes;
-- b.[^88] d’exécuter les décisions, arrêts et jugements d’autres autorités cantonales dans la mesure où des organes spéciaux ne sont pas compétents à cet effet;
+- a.[^90] d’appliquer la constitution, d’exécuter les lois, les ordonnances et les traités, pour autant que cela ne relève pas de la compétence d’autres organes;
+- b.[^91] d’exécuter les décisions, arrêts et jugements d’autres autorités cantonales dans la mesure où des organes spéciaux ne sont pas compétents à cet effet;
 - c. de diriger et de surveiller les services publics cantonaux;
-- d.[^89] de statuer sur les recours de droit administratif, pour autant que la législation le prévoie;
+- d.[^92] de statuer sur les recours de droit administratif, pour autant que la législation le prévoie;
 - e. d’entretenir les relations avec les autorités de la Confédération, d’autres cantons ou d’autres États;
 - f. de se prononcer sur les projets émanant d’autorités fédérales dans la mesure où, dans le cas particulier, cette compétence n’a pas été conférée au Grand Conseil;
 - g. d’introduire des recours et des actions au nom du canton;
@@ -847,7 +847,7 @@ Il incombe au Conseil d’État:
 
 <sup>2</sup> La loi règle les principes régissant l’organisation de l’administration ainsi que la procédure administrative et la procédure de recours en matière administrative.
 
-###### Art. 103[^90] Organisation
+###### Art. 103[^93] Organisation
 
 <sup>1</sup> L’administration cantonale est divisée en départements. Chaque membre du Conseil d’État est à la tête d’un département. Le Conseil d’État répartit les départements entre ses membres et désigne les suppléants.
 
@@ -857,27 +857,27 @@ Il incombe au Conseil d’État:
 
 <sup>4</sup> Une loi peut déléguer des tâches administratives à des organisations ou à des personnes de droit public ou de droit privé, pour autant que la protection juridique et la surveillance par le canton soient garanties.
 
-###### Art. 104[^91] Commissions
+###### Art. 104[^94] Commissions
 
 <sup>1</sup> Une loi, une ordonnance ou un arrêté du Conseil d’État peut instituer des commissions qui conseillent le Conseil d’État ou les départements dans l’exercice de leurs activités législatives, dans l’exécution de leurs tâches de planification ou sur des questions spéciales.
 
 <sup>2</sup> Seule une loi ou une ordonnance du Grand Conseil peut transférer à une commission des compétences de décision ou de surveillance.
 
-###### Art. 105[^92] Droit de la fonction publique
+###### Art. 105[^95] Droit de la fonction publique
 
 <sup>1</sup> La loi règle les droits et les obligations des membres des autorités, des employés du canton ainsi que des enseignants du canton et des communes.
 
 <sup>2</sup> Elle règle en particulier les conditions de nomination et les incompatibilités concernant les employés cantonaux et les enseignants.
 
-## Section 3 Justice[^93]
+## Section 3 Justice[^96]
 
-### Sous-section 1[^94] Tribunaux
+### Sous-section 1[^97] Tribunaux
 
-###### Art. 106[^95]
+###### Art. 106[^98]
 
-###### Art. 107[^96]
+###### Art. 107[^99]
 
-###### Art. 107a[^97] Indépendance des juges
+###### Art. 107a[^100] Indépendance des juges
 
 <sup>1</sup> Les tribunaux sont indépendants et ne sont liés que par le droit et par la loi.
 
@@ -887,41 +887,41 @@ Il incombe au Conseil d’État:
 
 ###### Art. 108 Tribunal cantonal
 
-<sup>1</sup> Le Tribunal cantonal statue en matière de justice civile, de justice pénale et de justice pénale des mineurs comme juridiction cantonale de première instance.[^98]
+<sup>1</sup> Le Tribunal cantonal statue en matière de justice civile, de justice pénale et de justice pénale des mineurs comme juridiction cantonale de première instance.[^101]
 
-<sup>2</sup> Il se compose de deux présidences et d’un nombre de membres fixé par la loi.[^99]
+<sup>2</sup> Il se compose de deux présidences et d’un nombre de membres fixé par la loi.[^102]
 
-<sup>3</sup> …[^100]
+<sup>3</sup> …[^103]
 
-###### Art. 109[^101]
+###### Art. 109[^104]
 
-###### Art. 110[^102] Tribunal supérieur
+###### Art. 110[^105] Tribunal supérieur
 
 <sup>1</sup> Le Tribunal supérieur statue en matière de justice civile, de justice pénale et de justice pénale des mineurs comme juridiction cantonale de dernière instance ou comme juridiction cantonale unique.
 
-<sup>2</sup> Il se compose de la présidence et d’un nombre de membres fixé par la loi.[^103]
+<sup>2</sup> Il se compose de la présidence et d’un nombre de membres fixé par la loi.[^106]
 
-<sup>3</sup> …[^104]
+<sup>3</sup> …[^107]
 
-<sup>3a</sup> Le Tribunal supérieur exerce la surveillance sur la gestion du Tribunal cantonal.[^105]
+<sup>3a</sup> Le Tribunal supérieur exerce la surveillance sur la gestion du Tribunal cantonal.[^108]
 
-###### Art. 111[^106] Tribunal administratif
+###### Art. 111[^109] Tribunal administratif
 
-<sup>1</sup> Le Tribunal administratif connaît, comme juridiction de première instance ou comme juridiction de recours, de litiges relevant du droit administratif ou d’autres litiges relevant du droit public.[^107]
+<sup>1</sup> Le Tribunal administratif connaît, comme juridiction de première instance ou comme juridiction de recours, de litiges relevant du droit administratif ou d’autres litiges relevant du droit public.[^110]
 
-<sup>1a</sup> Il se compose de la présidence et d’un nombre de membres fixé par la loi.[^108]
+<sup>1a</sup> Il se compose de la présidence et d’un nombre de membres fixé par la loi.[^111]
 
-<sup>2</sup> …[^109]
+<sup>2</sup> …[^112]
 
-<sup>2a</sup> Il exerce la surveillance sur la gestion des commissions indépendantes.[^110]
+<sup>2a</sup> Il exerce la surveillance sur la gestion des commissions indépendantes.[^113]
 
-###### Art. 112[^111] Organisation[^112]
+###### Art. 112[^114] Organisation[^115]
 
 <sup>1</sup> La loi règle l’organisation et les compétences des tribunaux ainsi que la procédure judiciaire.
 
-<sup>2 à <sup>4</sup></sup> …[^113]
+<sup>2 à <sup>4</sup></sup> …[^116]
 
-### Sous-section 2[^114] Autorités de poursuite pénale
+### Sous-section 2[^117] Autorités de poursuite pénale
 
 ###### Art. 113
 
@@ -949,7 +949,7 @@ Il incombe au Conseil d’État:
 
 <sup>1</sup> Les communes peuvent constituer avec d’autres communes, du canton ou extérieures à celui-ci, des syndicats pour exécuter des tâches déterminées.
 
-<sup>2</sup> La convention relative à la fondation du syndicat et les statuts de ce dernier ainsi que les modifications apportées à ces deux textes doivent recevoir l’accord des communes concernées et être approuvées par le Conseil d’État. Dans le cas des syndicats intercantonaux, le Conseil d’État peut également approuver ces modifications s’il est prévu qu’elles puissent être acceptées à la majorité.[^115]
+<sup>2</sup> La convention relative à la fondation du syndicat et les statuts de ce dernier ainsi que les modifications apportées à ces deux textes doivent recevoir l’accord des communes concernées et être approuvées par le Conseil d’État. Dans le cas des syndicats intercantonaux, le Conseil d’État peut également approuver ces modifications s’il est prévu qu’elles puissent être acceptées à la majorité.[^118]
 
 <sup>3</sup> Le Conseil d’État peut, pour de justes motifs, créer des syndicats de communes et déterminer le contenu des conventions relatives à leur fondation et de leurs statuts ou obliger les communes à adhérer à un syndicat de communes. Les communes concernées peuvent former recours dans les 30 jours, devant le Grand Conseil, contre la décision du Conseil d’État.
 
@@ -959,11 +959,11 @@ Il incombe au Conseil d’État:
 
 <sup>1</sup> Le canton encourage la collaboration entre les communes.
 
-<sup>2</sup> Les communes et les syndicats de communes collaborent avec d’autres communes ou syndicats de communes dans l’accomplissement de toutes les tâches qui sont d’intérêt commun.
+<sup>2</sup> Les communes et les syndicats de communes collaborent, lors de l’accomplissement de toutes les tâches qui sont d’intérêt commun, avec d’autres communes ainsi qu’avec le canton et la Confédération ou des syndicats de communes, lorsque ces derniers accomplissent des tâches publiques sur leur territoire.[^119]
 
-<sup>3</sup> …<sup>[^116]</sup>
+<sup>3</sup> …<sup>[^120]</sup>
 
-###### Art. 118[^117] Modifications d’effectif et de limites
+###### Art. 118[^121] Modifications d’effectif et de limites
 
 <sup>1</sup> Les modifications relatives à l’effectif des communes doivent être acceptées par le corps électoral concerné et approuvées par la *Landsgemeinde*.
 
@@ -971,9 +971,9 @@ Il incombe au Conseil d’État:
 
 ###### Art. 119 Autonomie communale
 
-<sup>1</sup> Les communes s’occupent de toutes les affaires locales qui ne relèvent exclusivement ni de la Confédération, ni du canton.[^118]
+<sup>1</sup> Les communes s’occupent de toutes les affaires locales et tâches publiques qui ne relèvent exclusivement ni de la Confédération, ni du canton.[^122]
 
-<sup>2</sup> Pour autant que la constitution et la loi n’en disposent pas autrement, elles déterminent elles-mêmes leur organisation en édictant un règlement communal, élisent leurs autorités, nomment leurs employés ainsi que leurs enseignants et exécutent leurs tâches comme elles l’estiment opportun.[^119]
+<sup>2</sup> Pour autant que la constitution et la loi n’en disposent pas autrement, elles déterminent elles-mêmes leur organisation en édictant un règlement communal, élisent leurs autorités et employés et remplissent leurs tâches sur la base d’une appréciation consciencieuse.[^123]
 
 ###### Art. 120 Surveillance
 
@@ -987,25 +987,25 @@ Il incombe au Conseil d’État:
 
 ###### Art. 121 Protection juridique
 
-<sup>1</sup> Toute personne qui a un intérêt propre et digne de protection peut former un recours dans le délai légal, devant le Conseil d’État ou devant un département, contre les décisions, les arrêtés et les actes normatifs pris en dernière instance par les organes des communes et des syndicats de communes. Les deux parties peuvent attaquer la décision sur recours devant le Tribunal administratif conformément à la loi.[^120]
+<sup>1</sup> Toute personne qui a un intérêt propre et digne de protection peut former un recours dans le délai légal, devant le Conseil d’État ou devant un département, contre les décisions, les arrêtés et les actes normatifs pris en dernière instance par les organes des communes et des syndicats de communes. Les deux parties peuvent attaquer la décision sur recours devant le Tribunal administratif conformément à la loi.[^124]
 
 <sup>2</sup> En matière d’élections et de votations, tout citoyen actif a qualité pour recourir sous réserve des exceptions prévues par la loi.
 
-## Section 2 Formes de communes[^121]
+## Section 2 Formes de communes[^125]
 
-###### Art. 122[^122] Commune unifiée
+###### Art. 122[^126] Commune unifiée
 
-<sup>1</sup> Les communes assument toutes les tâches publiques qui ne relèvent exclusivement ni de la Confédération ni des cantons ni des paroisses (communes unifiées).[^123]
+<sup>1</sup> Les communes assument toutes les tâches publiques qui ne relèvent exclusivement ni de la Confédération ni des cantons ni des paroisses (communes unifiées).[^127]
 
 <sup>2</sup> La commune comprend les personnes domiciliées sur son territoire.
 
 <sup>3</sup> À moins que la loi n’en dispose autrement, la commune s’occupe notamment de toutes les affaires scolaires.
 
-###### Art. 123 à 125[^124]
+###### Art. 123 à 125[^128]
 
-###### Art. 126[^125]
+###### Art. 126[^129]
 
-###### Art. 126a[^126]
+###### Art. 126a[^130]
 
 ###### Art. 127 Paroisse
 
@@ -1015,7 +1015,7 @@ Il incombe au Conseil d’État:
 
 <sup>3</sup> L’organisation et l’administration de la paroisse doivent être conformes aux principes fixés dans la constitution cantonale et dans la législation sur les communes.
 
-<sup>4</sup> Les dispositions concernant la paroisse s’appliquent par analogie aux organisations communales d’autres communautés religieuses reconnues comme corporations de droit public.[^127]
+<sup>4</sup> Les dispositions concernant la paroisse s’appliquent par analogie aux organisations communales d’autres communautés religieuses reconnues comme corporations de droit public.[^131]
 
 ## Section 3 Organisation des communes
 
@@ -1023,35 +1023,43 @@ Il incombe au Conseil d’État:
 
 <sup>1</sup>
 
-Sont des organes nécessaires de la commune:
+Dans les communes ne possédant pas de parlement communal, les organes nécessaires de la commune sont:[^132]
 
 - a. le corps électoral;
-- b.[^128] l’organe directeur;
-- c.[^129] la commission de gestion de la commune ou un organe de vérification des comptes d’une paroisse.
+- b.[^133] l’organe directeur;
+- c.[^134] la commission de gestion de la commune ou l’organe de vérification des comptes de la paroisse.
 
-<sup>2</sup> Dans la commune municipale, l’organe directeur est le conseil communal; dans la paroisse, c’est le conseil de paroisse.[^130]
+<sup>1a</sup>
 
-<sup>3</sup> Les communes peuvent instaurer un parlement communal. Il compte au moins 20 membres et se constitue lui-même dans le cadre de la loi et du règlement communal.[^131]
+Dans les communes possédant un parlement communal, les organes nécessaires de la commune sont:
+
+- a. le corps électoral;
+- b. le parlement communal;
+- c. l’organe directeur.[^135]
+
+<sup>2</sup> Dans la commune municipale, l’organe directeur est le conseil communal; dans la paroisse, c’est le conseil de paroisse.[^136]
+
+<sup>3</sup> Le parlement communal compte au moins 20 membres. La loi et le règlement communal règlent son organisation et l’exercice du droit de vote.[^137]
 
 ###### Art. 129 Droit de proposition
 
-<sup>1</sup> Tout citoyen actif a le droit de présenter en tout temps à l’organe directeur, à l’intention du corps électoral, des propositions relatives à des objets qui relèvent de la compétence de cet organe.[^132]
+<sup>1</sup> Tout citoyen actif a le droit de présenter en tout temps à l’organe directeur, à l’intention du corps électoral, des propositions relatives à des objets qui relèvent de la compétence de cet organe.[^138]
 
 <sup>2</sup> La loi règle la recevabilité et la forme des propositions ainsi que la manière de les traiter.
 
 ###### Art. 130 Assemblée communale, élection et votation par la voie des urnes
 
-<sup>1</sup> Les citoyens actifs exercent en principe leur droit de vote à l’assemblée communale; celle-ci se réunit selon les besoins, mais au moins une fois par année.[^133]
+<sup>1</sup> Les citoyens actifs exercent leur droit de vote à l’assemblée communale; celle-ci se réunit conformément à la loi et au règlement communal.[^139]
 
-<sup>2</sup> Une assemblée communale extraordinaire a lieu lorsque l’organe directeur le décide, lorsque le nombre de citoyens actifs fixé dans la loi le demandent en indiquant les affaires à traiter ou lorsque le Conseil d’État l’ordonne.[^134]
+<sup>2</sup> Une assemblée communale extraordinaire a lieu lorsque l’organe directeur ou le parlement communal le décide, lorsque le nombre de citoyens actifs fixé dans la loi le demandent en indiquant les affaires à traiter ou lorsque le Conseil d’État l’ordonne.[^140]
 
-<sup>3</sup> La loi ou le règlement communal peuvent, pour des affaires déterminées, prévoir l’élection ou la votation par la voie des urnes. L’assemblée communale peut décider qu’une élection ou une votation par la voie des urnes aura lieu exceptionnellement dans d’autres cas également.
+<sup>3</sup> La loi ou le règlement communal peuvent prévoir ou exclure l’élection ou la votation par la voie des urnes. L’assemblée communale peut décider qu’une élection par la voie des urnes aura lieu exceptionnellement dans d’autres cas également.[^141]
 
-<sup>4</sup> Les membres du parlement communal sont élus par la voie des urnes, au scrutin proportionnel; la loi règle les circonscriptions électorales.[^135]
+<sup>4</sup> Les membres du parlement communal sont élus par la voie des urnes, au scrutin proportionnel; la loi règle les circonscriptions électorales.[^142]
 
-<sup>5</sup> Le maire et les membres du conseil de la commune municipale sont élus par la voie des urnes, au scrutin majoritaire.[^136]
+<sup>5</sup> Le président et les membres de l’organe directeur sont élus par la voie des urnes, au scrutin majoritaire.[^143]
 
-<sup>6</sup> La loi fixe les compétences et les procédures électorales concernant les autres élections.[^137]
+<sup>6</sup> La loi fixe les compétences et les procédures électorales concernant les autres élections.[^144]
 
 ###### Art. 131 Compétences du corps électoral
 
@@ -1059,51 +1067,55 @@ Sont des organes nécessaires de la commune:
 
 Le corps électoral est compétent en particulier:
 
-- a.[^138] pour élire le président et les membres de l’organe directeur;
-- b.[^139] pour élire le président et les membres de la commission de gestion ou de l’organe de vérification des comptes;
-- c.[^140] pour élire les membres des autres autorités communales et des commissions ainsi que pour nommer les employés, à moins que cette compétence n’ait été déléguée à l’organe directeur;
+- a.[^145] pour élire le président et les membres de l’organe directeur;
+- b.[^146] …
+- c.[^147] pour élire les membres des autres autorités communales et des commissions ainsi que les autres employés, à moins que cette compétence n’ait été déléguée par la loi ou le règlement communal à un autre organe communal;
 - d. pour édicter le règlement communal;
-- e. pour édicter les autres prescriptions communales, à moins que cette compétence n’ait été déléguée à l’organe directeur pour des affaires déterminées;
-- f. pour établir le budget;
-- g.[^141] pour approuver les comptes de la commune et les rapports y relatifs de la commission de gestion ou de l’organe de vérification des comptes;
-- h. pour statuer sur les dépenses et pour décider l’acquisition et l’aliénation d’immeubles ainsi que l’octroi de droits réels limités sur des immeubles, à moins que, selon le règlement communal, cette compétence appartienne à l’organe directeur;
-- i. pour fixer la quotité de l’impôt communal dans le cadre de la législation fiscale cantonale;
+- e.[^148] pour édicter les autres prescriptions communales, à moins que cette compétence, pour des affaires déterminées, n’ait été déléguée par la loi ou le règlement communal à un autre organe communal;
+- f. et g.[^149] …
+- h.[^150] pour statuer sur les dépenses et pour décider l’acquisition et l’aliénation d’immeubles ainsi que l’octroi de droits réels limités sur des immeubles, à moins que cette compétence n’ait été déléguée par la loi ou le règlement communal à un autre organe communal;
+- i.[^151] pour fixer la quotité de l’impôt communal dans le cadre de la législation fiscale cantonale, à moins que cette compétence n’ait été déléguée par la loi ou le règlement communal au parlement communal;
 - k. pour statuer sur la fusion de la commune avec une autre commune ou sur la dissolution de la commune ainsi que sur les modifications de limites;
-- l. pour statuer sur l’adhésion à un syndicat de communes, pour approuver la convention relative à la fondation d’un tel syndicat et les statuts de ce dernier, ainsi que les modifications apportées à ces deux textes, de même que pour conclure d’autres conventions;
-- m. pour statuer sur d’autres points qui lui sont soumis par l’organe directeur.
+- l.[^152] …
+- m.[^153] pour statuer sur d’autres points qui lui sont soumis par l’organe directeur ou le parlement communal.
+
+<sup>1a</sup>
+
+Dans les communes ne possédant pas de parlement communal, le corps électoral est en outre compétent:
+
+- a. pour élire la commission de gestion ou l’organe de vérification des comptes;
+- b. pour établir le budget;
+- c. pour approuver les comptes de la commune et les rapports y relatifs rédigés par la commission de gestion ou par l’organe de vérification des comptes;
+- d. pour statuer sur l’adhésion à un syndicat de communes.[^154]
 
 <sup>2</sup>
 
-Dans les communes possédant un parlement communal, le corps électoral est obligatoirement compétent:
+Dans les communes possédant un parlement communal, le corps électoral est en outre compétent:[^155]
 
 - a. pour élire les membres du parlement communal;
-- b. pour élire le président et les membres de l’organe directeur;
-- c. pour édicter le règlement communal;
-- d. pour prendre les décisions prévues à l’al. 1, let. h dans le cadre du règlement communal ainsi que les décisions prévues à l’al. 1, let. i, k et l.[^142]
+- b. à d.[^156] … [^157]
 
-###### Art. 132[^143] Décision urgente
+###### Art. 132[^158] Décision urgente
 
-Une décision de la commune relevant de la compétence du corps électoral peut exceptionnellement être prise de façon tacite dans les cas urgents lorsque la décision de l’organe directeur, prise à l’unanimité, ou la décision du parlement communal, prise à la majorité absolue, fait objet d’un avis public et pour autant que le nombre de citoyens actifs fixé dans la loi ne demande pas ensuite, dans le délai imparti, qu’elle soit soumise au vote comme proposition lors de la prochaine assemblée communale ou de la prochaine votation.
+Une décision relevant de la compétence du corps électoral peut exceptionnellement être prise de façon tacite dans les cas urgents:
 
-###### Art. 133[^144] Référendum facultatif
+- a. si la décision a été prise à la majorité absolue par le parlement communal ou à l’unanimité par l’organe directeur;
+- b. si la décision fait l’objet d’un avis public, et
+- c. si le nombre de citoyens actifs fixé dans la loi ne demande pas, dans le délai imparti, que la décision soit soumise au corps électoral comme proposition.[^159]
 
-<sup>1</sup>
+###### Art. 133[^160] Référendum facultatif
 
-Les communes possédant une assemblée communale peuvent, dans leur règlement, prévoir que l’organe directeur est compétent:
+<sup>1</sup> Les communes désignent dans le règlement communal les actes normatifs et les décisions de l’organe directeur ou du parlement communal qui sont sujets au référendum facultatif.[^161]
 
-- a. pour édicter des actes normatifs communaux déterminés selon l’art. 131, al. 1, let. e;
-- b. pour prendre jusqu’à un montant déterminé les décisions prévues à l’art. 131, al. 1, let. h;
-- c. pour conclure certains contrats conformément à l’art. 131, al. 1, let. l.
+<sup>2</sup> La loi fixe les délais et les quorums.[^162]
 
-<sup>2</sup> Ces actes normatifs et ces décisions sont sujets au référendum facultatif; la loi fixe les délais et les quorums.
-
-<sup>3</sup> Les communes possédant un parlement communal désignent dans le règlement communal les actes normatifs et les décisions du parlement qui sont sujets au référendum facultatif ou que le parlement doit soumettre au vote du corps électoral.
+<sup>3</sup> …[^163]
 
 ## Section 4 Corporations
 
 ###### Art. 134
 
-<sup>1</sup> La création de nouvelles corporations et les modifications de l’effectif des corporations doivent être approuvées par le Conseil d’État ou par un département*.*[^145]
+<sup>1</sup> La création de nouvelles corporations et les modifications de l’effectif des corporations doivent être approuvées par le Conseil d’État ou par un département*.*[^164]
 
 <sup>2</sup> Les corporations peuvent administrer leur fortune et jouir de cette dernière de manière autonome, pour autant que la loi n’en dispose pas autrement.
 
@@ -1201,7 +1213,7 @@ La présente constitution entre en vigueur au moment de son acceptation par la *
 
 <sup>2</sup> La loi ou une convention entre les communes doivent déterminer dans les quatre ans qui suivent l’entrée en vigueur de la présente constitution quelles communes ou quels syndicats de communes reprennent les tâches des communes électorales et quels sont les autorités et services administratifs prévus à cet effet.
 
-<sup>3</sup> …[^146]
+<sup>3</sup> …[^165]
 
 ###### Art. 146 Nécessité d’élaborer des dispositions législatives
 
@@ -1209,13 +1221,13 @@ La présente constitution entre en vigueur au moment de son acceptation par la *
 
 <sup>2</sup> Le Conseil d’État soumet au Grand Conseil, dans un délai d’une année à compter de l’entrée en vigueur de la constitution, un aperçu des dispositions législatives qui doivent être édictées.
 
-# Dispositions finales et transitoires de la modification du 7 mai 2006[^147]
+# Dispositions finales et transitoires de la modification du 7 mai 2006[^166]
 
 ###### Art. 147 Entrée en vigueur de la modification du 7 mai 2006
 
 <sup>1</sup> Les modifications du 7 mai 2006 entrent en vigueur le 1<sup>er</sup> janvier 2011.
 
-<sup>2</sup> Le Conseil d’État peut anticiper[^148] l’entrée en vigueur de dispositions isolées ou de groupes de dispositions.
+<sup>2</sup> Le Conseil d’État peut anticiper[^167] l’entrée en vigueur de dispositions isolées ou de groupes de dispositions.
 
 ###### Art. 148 Fusion de communes
 
@@ -1223,7 +1235,7 @@ La présente constitution entre en vigueur au moment de son acceptation par la *
 
 - Bilten, Mühlehorn, Obstalden, Filzbach, Niederurnen, Oberurnen, Näfels et Mollis;
 - Netstal, Riedern, Glarus et Ennenda;
-- Mitlödi, Sool, Schwändi, Schwanden, Haslen<sup>[^149]</sup>, Luchsingen, Betschwanden, Rüti, Braunwald, Linthal, Matt, Engi et Elm.
+- Mitlödi, Sool, Schwändi, Schwanden, Haslen<sup>[^168]</sup>, Luchsingen, Betschwanden, Rüti, Braunwald, Linthal, Matt, Engi et Elm.
 
 <sup>2</sup> D’autres fusions volontaires sont réservées.
 
@@ -1243,7 +1255,7 @@ Dans l’hypothèse où les Tagwen et les communes municipales correspondantes n
 
 ###### Art. 151 Suppression de la commune d’assistance
 
-L’entrée en vigueur de l’art. 29, al. 1, dans sa version du 7 mai 2006, a pour effet de supprimer les communes d’assistance encore existantes. Le Conseil d’État peut prévoir que le canton reprend la commune d’assistance, par commune et par étape. Cette reprise de tâches a pour conséquence que les fonds d’assistance reviennent au canton lequel est lié par les buts de leur affectation; si, le 20 septembre 2005, il n’existait plus de commune d’assistance indépendante ou si sa réunion avec la commune municipale[^150] était déjà en force, la commune est libérée de l’obligation de transférer les fonds d’assistance au canton. La loi règle les détails.
+L’entrée en vigueur de l’art. 29, al. 1, dans sa version du 7 mai 2006, a pour effet de supprimer les communes d’assistance encore existantes. Le Conseil d’État peut prévoir que le canton reprend la commune d’assistance, par commune et par étape. Cette reprise de tâches a pour conséquence que les fonds d’assistance reviennent au canton lequel est lié par les buts de leur affectation; si, le 20 septembre 2005, il n’existait plus de commune d’assistance indépendante ou si sa réunion avec la commune municipale[^169] était déjà en force, la commune est libérée de l’obligation de transférer les fonds d’assistance au canton. La loi règle les détails.
 
 ###### Art. 152 Tutelle
 
@@ -1257,7 +1269,7 @@ L’entrée en vigueur de l’art. 29, al. 1, dans sa version du 7 mai 2006, a p
 
 <sup>3</sup> La présente disposition entre en vigueur le jour de son adoption par la *Landsgemeinde*.
 
-###### Art. 154[^151] Compétences des nouveaux organes directeurs
+###### Art. 154[^170] Compétences des nouveaux organes directeurs
 
 La loi peut prévoir que les organes directeurs des trois communes créées au 1<sup>er</sup> janvier 2011 qui ont été élus avant la fin de la période de fonction 2006/2010 entrent en fonction dès le 1<sup>er</sup> juillet 2010, avec tous les droits et devoirs, tâches et compétences des organes directeurs sortants au 30 juin 2010 des communes municipales, des Tagwen et des communes scolaires.
 
@@ -1269,7 +1281,7 @@ La loi peut prévoir que les organes directeurs des trois communes créées au 1
 
 <sup>3</sup> La présente disposition entre en vigueur le jour de son adoption par la *Landsgemeinde*.
 
-# Disposition transitoire concernant la modification du 2 mai 2010[^152]
+# Disposition transitoire concernant la modification du 2 mai 2010[^171]
 
 Le procureur, les deux juges d’instruction et le procureur des mineurs actuels restent en fonction au-delà de leur période de fonction, jusqu’au 31 décembre 2010.
 
@@ -1381,7 +1393,7 @@ Avocat des mineurs
 
 **Banque cantonale** 49
 
-**Budget**53, 90<sup>a</sup>, 100<sup>a</sup>,131<sup>f</sup>
+**Budget**53, 90<sup>a</sup>, 100<sup>a</sup>
 
 **Chambre pénale** 108
 
@@ -1775,10 +1787,11 @@ Modification des limites, des communes 118
 - – construction de logements 31
 - – étrangers 30
 - – mesures en vue de procurer du travail 28
+- – protection de l’enfant et de l’adulte 29
 - – protection des travailleurs 28
 - – sécurité sociale et bien-être 26
 - – service de placement 28
-- – tutelles 29, 152
+- – tutelles 152
 
 **Ordre juridique** 1, 21
 
@@ -1811,6 +1824,8 @@ Procédures électorales
 
 - – commune 130
 - – canton 70–72
+
+Protection de l’enfant et de l’adulte 29
 
 **Protection de l’environnement** 22
 
@@ -1914,143 +1929,162 @@ Tribunaux
 [^10]: Accepté par la Landsgemeinde du 1er mai 2022, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 2; 2022 2963).
 [^11]: Accepté par la Landsgemeinde du 7 mai 1995, en vigueur depuis le 1er janv. 1996. Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 3, I 1249).
 [^12]: Accepté par la Landsgemeinde du 7 mai 1995, en vigueur depuis le 1er janv. 1996. Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 3, I 1249).
-[^13]: Accepté par la Landsgemeinde du 7 mai 2006, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
-[^14]: Abrogé par la Landsgemeinde du 4 mai 2014, avec effet au 1er sept. 2014. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 3, 2015 6959).
-[^15]: Accepté par la Landsgemeinde du 3 mai 2009, en vigueur depuis le 3 mai 2009. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 1 1957).
-[^16]: Acceptée par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er janv. 2023. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
-[^17]: Abrogé par la Landsgemeinde du 5 sept. 2021, avec effet au 1er janv. 2023. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
-[^18]: Accepté par la Landsgemeinde du 6 mai 2007, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 2 1265).
-[^19]: Acceptée par la Landsgemeinde du 3 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 1 1957).
-[^20]: Accepté par la Landsgemeinde du 3 mai 2009, en vigueur depuis le 1er août 2011. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 1 1957).
-[^21]: Accepté par la Landsgemeinde du 3 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 1 1957).
-[^22]: Accepté par la Landsgemeinde du 5 mai 2019, en vigueur depuis le 1er janv. 2020. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 2, 2020 4969).
-[^23]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
-[^24]: Accepté par la Landsgemeinde du 7 mai 2006, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
-[^25]: Accepté par la Landsgemeinde du 4 mai 2014, en vigueur depuis le 1er sept. 2014. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 3, 2015 6959).
-[^26]: Accepté par la Landsgemeinde du 4 mai 2014, en vigueur depuis le 1er sept. 2014. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 3, 2015 6959).
-[^27]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
+[^13]: Expression acceptée par la Landsgemeinde du 6 mai 2012, en vigueur depuis le 1er janv. 2013.
+[^14]: Expression acceptée par la Landsgemeinde du 6 mai 2012, en vigueur depuis le 1er janv. 2013.
+[^15]: Accepté par la Landsgemeinde du 7 mai 2006, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
+[^16]: Abrogé par la Landsgemeinde du 4 mai 2014, avec effet au 1er sept. 2014. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 3, 2015 6959).
+[^17]: Accepté par la Landsgemeinde du 3 mai 2009, en vigueur depuis le 3 mai 2009. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 1 1957).
+[^18]: Acceptée par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er janv. 2023. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
+[^19]: Abrogé par la Landsgemeinde du 5 sept. 2021, avec effet au 1er janv. 2023. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
+[^20]: Accepté par la Landsgemeinde du 6 mai 2007, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 2 1265).
+[^21]: Acceptée par la Landsgemeinde du 3 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 1 1957).
+[^22]: Accepté par la Landsgemeinde du 3 mai 2009, en vigueur depuis le 1er août 2011. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 1 1957).
+[^23]: Accepté par la Landsgemeinde du 3 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 1 1957).
+[^24]: Accepté par la Landsgemeinde du 5 mai 2019, en vigueur depuis le 1er janv. 2020. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 2, 2020 4969).
+[^25]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
+[^26]: Accepté par la Landsgemeinde du 7 mai 2006, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
+[^27]: Accepté par la Landsgemeinde du 4 mai 2014, en vigueur depuis le 1er sept. 2014. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 3, 2015 6959).
 [^28]: Accepté par la Landsgemeinde du 4 mai 2014, en vigueur depuis le 1er sept. 2014. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 3, 2015 6959).
-[^29]: Accepté par la Landsgemeinde du 4 mai 2014, en vigueur depuis le 1er sept. 2014. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 3, 2015 6959).
-[^30]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
-[^31]: Accepté par la Landsgemeinde du 6 mai 2007, en vigueur depuis le 6 mai 2007. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 2 1265).
-[^32]: Abrogé par la Landsgemeinde du 4 mai 2025, avec effet au 4 mai 2025. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
-[^33]: Acceptée par la Landsgemeinde du 6 mai 2007, en vigueur depuis le 6 mai 2007. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 2 1265).
-[^34]: Acceptée par la Landsgemeinde du 6 mai 2007, en vigueur depuis le 6 mai 2007. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 2 1265).
-[^35]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 4 mai 2025. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
-[^36]: Acceptée par la Landsgemeinde du 7 mai 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
-[^37]: Accepté par la Landsgemeinde du 6 mai 2007, en vigueur depuis le 6 mai 2007. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 2 1265).
-[^38]: Accepté par la Landsgemeinde du 7 mai 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
-[^39]: Abrogé par la Landsgemeinde du 7 mai 2017, avec effet au 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
+[^29]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
+[^30]: Accepté par la Landsgemeinde du 4 mai 2014, en vigueur depuis le 1er sept. 2014. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 3, 2015 6959).
+[^31]: Accepté par la Landsgemeinde du 4 mai 2014, en vigueur depuis le 1er sept. 2014. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 3, 2015 6959).
+[^32]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
+[^33]: Accepté par la Landsgemeinde du 6 mai 2007, en vigueur depuis le 6 mai 2007. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 2 1265).
+[^34]: Abrogé par la Landsgemeinde du 4 mai 2025, avec effet au 4 mai 2025. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^35]: Acceptée par la Landsgemeinde du 6 mai 2007, en vigueur depuis le 6 mai 2007. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 2 1265).
+[^36]: Acceptée par la Landsgemeinde du 6 mai 2007, en vigueur depuis le 6 mai 2007. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 2 1265).
+[^37]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 4 mai 2025. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^38]: Acceptée par la Landsgemeinde du 7 mai 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
+[^39]: Accepté par la Landsgemeinde du 6 mai 2007, en vigueur depuis le 6 mai 2007. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 2 1265).
 [^40]: Accepté par la Landsgemeinde du 7 mai 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
 [^41]: Abrogé par la Landsgemeinde du 7 mai 2017, avec effet au 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
-[^42]: Abrogé par la Landsgemeinde du 7 mai 2017, avec effet au 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
-[^43]: Accepté par la Landsgemeinde du 7 mai 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
-[^44]: Abrogé par la Landsgemeinde du 1er mai 2022, avec effet au 1er juil. 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 2; 2022 2963).
-[^45]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 4 mai 2025. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
-[^46]: Abrogé par la Landsgemeinde du 7 mai 2017, avec effet au 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
-[^47]: Abrogé par la Landsgemeinde du 7 mai 2017, avec effet au 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
-[^48]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 4 mai 2025. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
-[^49]: Acceptée par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
-[^50]: Abrogée par la Landsgemeinde du 2 mai 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
-[^51]: Accepté par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
-[^52]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
-[^53]: Accepté par la Landsgemeinde du 6 mai 2007, en vigueur depuis le 6 mai 2007. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 2 1265).
-[^54]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
-[^55]: Accepté par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
-[^56]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
-[^57]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
+[^42]: Accepté par la Landsgemeinde du 7 mai 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
+[^43]: Abrogé par la Landsgemeinde du 7 mai 2017, avec effet au 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
+[^44]: Abrogé par la Landsgemeinde du 7 mai 2017, avec effet au 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
+[^45]: Accepté par la Landsgemeinde du 7 mai 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
+[^46]: Abrogé par la Landsgemeinde du 1er mai 2022, avec effet au 1er juil. 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 2; 2022 2963).
+[^47]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 4 mai 2025. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^48]: Abrogé par la Landsgemeinde du 7 mai 2017, avec effet au 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
+[^49]: Abrogé par la Landsgemeinde du 7 mai 2017, avec effet au 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
+[^50]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 4 mai 2025. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^51]: Acceptée par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
+[^52]: Abrogée par la Landsgemeinde du 2 mai 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
+[^53]: Accepté par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
+[^54]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
+[^55]: Accepté par la Landsgemeinde du 6 mai 2007, en vigueur depuis le 6 mai 2007. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 2 1265).
+[^56]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
+[^57]: Accepté par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
 [^58]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
-[^59]: Accepté par la Landsgemeinde du 7 mai 2006, en vigueur depuis le 1er janv. 2007. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
-[^60]: Accepté par la Landsgemeinde du 7 mai 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
-[^61]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
-[^62]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
-[^63]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
-[^64]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 1, 2012 7877).
-[^65]: Accepté par la Landsgemeinde du 1er mai 2005, en vigueur depuis le 1er mai 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 1 2725).
-[^66]: Accepté par la Landsgemeinde du 1er mai 2005, en vigueur depuis le 1er mai 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 1 2725).
+[^59]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
+[^60]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
+[^61]: Accepté par la Landsgemeinde du 7 mai 2006, en vigueur depuis le 1er janv. 2007. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
+[^62]: Accepté par la Landsgemeinde du 7 mai 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
+[^63]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
+[^64]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
+[^65]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
+[^66]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 1, 2012 7877).
 [^67]: Accepté par la Landsgemeinde du 1er mai 2005, en vigueur depuis le 1er mai 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 1 2725).
-[^68]: Accepté par la Landsgemeinde du 1er mai 1994, en vigueur depuis le 1er juil. 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 1, I 957).
-[^69]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
-[^70]: Accepté par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
-[^71]: Accepté par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
+[^68]: Accepté par la Landsgemeinde du 1er mai 2005, en vigueur depuis le 1er mai 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 1 2725).
+[^69]: Accepté par la Landsgemeinde du 1er mai 2005, en vigueur depuis le 1er mai 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 1 2725).
+[^70]: Accepté par la Landsgemeinde du 1er mai 1994, en vigueur depuis le 1er juil. 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 1, I 957).
+[^71]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
 [^72]: Accepté par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
-[^73]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
+[^73]: Accepté par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
 [^74]: Accepté par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
-[^75]: Accepté par la Landsgemeinde du 1er mai 2022, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 2; 2022 2963).
-[^76]: Acceptée par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
-[^77]: Acceptée par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
-[^78]: Abrogée par la Landsgemeinde du 2 mai 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
-[^79]: Abrogée par la Landsgemeinde du 7 mai 2017, avec effet au 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
-[^80]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
-[^81]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
-[^82]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
-[^83]: Accepté par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
-[^84]: Acceptée par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
-[^85]: Accepté par la Landsgemeinde du 4 mai 2014, en vigueur depuis le 1er sept. 2014. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 3, 2015 6959).
-[^86]: Acceptée par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
-[^87]: Acceptée par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
-[^88]: Acceptée par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
-[^89]: Acceptée par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
-[^90]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
-[^91]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
-[^92]: Accepté par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
-[^93]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
-[^94]: Acceptée par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie par l’Ass. féd. le 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
-[^95]: Abrogé par la Landsgemeinde du 5 sept. 2021, avec effet au 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
-[^96]: Abrogé par la Landsgemeinde du 2 mai 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
-[^97]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
-[^98]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
-[^99]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
-[^100]: Abrogé par la Landsgemeinde du 5 sept. 2021, avec effet au 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
-[^101]: Abrogé par la Landsgemeinde du 2 mai 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
-[^102]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
-[^103]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
-[^104]: Abrogé par la Landsgemeinde du 5 sept. 2021, avec effet au 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
-[^105]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
-[^106]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
-[^107]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
+[^75]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
+[^76]: Accepté par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
+[^77]: Accepté par la Landsgemeinde du 1er mai 2022, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 2; 2022 2963).
+[^78]: Acceptée par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
+[^79]: Abrogée par la Landsgemeinde du 3 mai 2009. Erratum du 21 oct. 2025.
+[^80]: Acceptée par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
+[^81]: Abrogée par la Landsgemeinde du 2 mai 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
+[^82]: Abrogée par la Landsgemeinde du 7 mai 2017, avec effet au 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 1 al. 1, 2020 4969).
+[^83]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
+[^84]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
+[^85]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
+[^86]: Accepté par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
+[^87]: Acceptée par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
+[^88]: Accepté par la Landsgemeinde du 4 mai 2014, en vigueur depuis le 1er sept. 2014. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 3, 2015 6959).
+[^89]: Acceptée par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
+[^90]: Acceptée par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
+[^91]: Acceptée par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
+[^92]: Acceptée par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
+[^93]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
+[^94]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
+[^95]: Accepté par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
+[^96]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
+[^97]: Acceptée par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie par l’Ass. féd. le 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
+[^98]: Abrogé par la Landsgemeinde du 5 sept. 2021, avec effet au 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
+[^99]: Abrogé par la Landsgemeinde du 2 mai 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
+[^100]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
+[^101]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
+[^102]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
+[^103]: Abrogé par la Landsgemeinde du 5 sept. 2021, avec effet au 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
+[^104]: Abrogé par la Landsgemeinde du 2 mai 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
+[^105]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
+[^106]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
+[^107]: Abrogé par la Landsgemeinde du 5 sept. 2021, avec effet au 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
 [^108]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
-[^109]: Abrogé par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
+[^109]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
 [^110]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
-[^111]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
-[^112]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
-[^113]: Abrogés par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
-[^114]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
-[^115]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 2 mai 2010. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
-[^116]: Abrogé par la Landsgemeinde du 7 mai 2006, avec effet au 1er janv. 2008. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
-[^117]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
-[^118]: Accepté par la Landsgemeinde du 4 mai 2014, en vigueur depuis le 1er sept. 2014. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 3, 2015 6959).
-[^119]: Accepté par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
-[^120]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
-[^121]: Accepté par la Landsgemeinde du 7 mai 2006, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
-[^122]: Accepté par la Landsgemeinde du 7 mai 2006, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
-[^123]: Accepté par la Landsgemeinde du 4 mai 2014, en vigueur depuis le 1er sept. 2014. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 3, 2015 6959).
-[^124]: Abrogés par la Landsgemeinde du 7 mai 2006, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
-[^125]: Abrogé par la Landsgemeinde du 7 mai 2006, avec effet au 1er janv. 2008. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
-[^126]: Accepté par la Landsgemeinde du 4 mai 2003. Garantie de l’Ass. féd. du 10 mars 2004 (FF 2004 1273 art. 1 ch. 2, 2003 7377). Abrogé par la Landsgemeinde du 7 mai 2006, avec effet au 1er janv. 2008. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
+[^111]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
+[^112]: Abrogé par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
+[^113]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
+[^114]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
+[^115]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
+[^116]: Abrogés par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
+[^117]: Accepté par la Landsgemeinde du 5 sept. 2021, en vigueur depuis le 1er juil. 2022. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 2, 1203).
+[^118]: Accepté par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 2 mai 2010. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
+[^119]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^120]: Abrogé par la Landsgemeinde du 7 mai 2006, avec effet au 1er janv. 2008. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
+[^121]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
+[^122]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^123]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^124]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
+[^125]: Accepté par la Landsgemeinde du 7 mai 2006, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
+[^126]: Accepté par la Landsgemeinde du 7 mai 2006, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
 [^127]: Accepté par la Landsgemeinde du 4 mai 2014, en vigueur depuis le 1er sept. 2014. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 3, 2015 6959).
-[^128]: Acceptée par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie par l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
-[^129]: Acceptée par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie par l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
-[^130]: Accepté par la Landsgemeinde du 6 mai 2007, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
-[^131]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 4 mai 2008. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
-[^132]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
-[^133]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
-[^134]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
-[^135]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 4 mai 2008. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
-[^136]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
-[^137]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
-[^138]: Acceptée par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
-[^139]: Acceptée par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
-[^140]: Acceptée par la Landsgemeinde du 5 mai 2002, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 3 2999).
-[^141]: Acceptée par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. le 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
+[^128]: Abrogés par la Landsgemeinde du 7 mai 2006, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
+[^129]: Abrogé par la Landsgemeinde du 7 mai 2006, avec effet au 1er janv. 2008. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
+[^130]: Accepté par la Landsgemeinde du 4 mai 2003. Garantie de l’Ass. féd. du 10 mars 2004 (FF 2004 1273 art. 1 ch. 2, 2003 7377). Abrogé par la Landsgemeinde du 7 mai 2006, avec effet au 1er janv. 2008. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
+[^131]: Accepté par la Landsgemeinde du 4 mai 2014, en vigueur depuis le 1er sept. 2014. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 3, 2015 6959).
+[^132]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^133]: Acceptée par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie par l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
+[^134]: Acceptée par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^135]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^136]: Accepté par la Landsgemeinde du 6 mai 2007, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
+[^137]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^138]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
+[^139]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^140]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^141]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
 [^142]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 4 mai 2008. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
-[^143]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
+[^143]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
 [^144]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
-[^145]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
-[^146]: Abrogé par la Landsgemeinde du 7 mai 2006, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
-[^147]: Acceptées par la Landsgemeinde du 7 mai 2006, en vigueur depuis le 1er janv. 2011, sauf les art. 153 et 155, en vigueur depuis le 7 mai 2006. Garanties de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
-[^148]: La traduction publiée dans la FF 2007 581 a été rectifiée.
-[^149]: La fusion des communes municipales de Nidfurn, de Leuggelbach et de Haslen entrant en vigueur le 1er juil. 2006, il se justifie que le Conseil d’Etat anticipe cette décision dans le cadre de la révision en cours; «Haslen» comprend également les communes de Nidfurn, de Leuggelbach et de Haslen.
-[^150]: La traduction publiée dans la FF 2007 581 a été rectifiée.
-[^151]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 4 mai 2008. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
-[^152]: Acceptée par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
+[^145]: Acceptée par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
+[^146]: Abrogée par la Landsgemeinde du 4 mai 2025, avec effet au 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^147]: Acceptée par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^148]: Acceptée par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^149]: Abrogées par la Landsgemeinde du 4 mai 2025, avec effet au 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^150]: Acceptée par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^151]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^152]: Abrogée par la Landsgemeinde du 4 mai 2025, avec effet au 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^153]: Acceptée par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^154]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^155]: Acceptée par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^156]: Abrogées par la Landsgemeinde du 4 mai 2025, avec effet au 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^157]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 4 mai 2008. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
+[^158]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
+[^159]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^160]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
+[^161]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^162]: Accepté par la Landsgemeinde du 4 mai 2025, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^163]: Abrogé par la Landsgemeinde du 4 mai 2025, avec effet au 1er janv. 2026. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 2, 771).
+[^164]: Accepté par la Landsgemeinde du 2 mai 2004, en vigueur depuis le 5 oct. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 1 2715).
+[^165]: Abrogé par la Landsgemeinde du 7 mai 2006, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
+[^166]: Acceptées par la Landsgemeinde du 7 mai 2006, en vigueur depuis le 1er janv. 2011, sauf les art. 153 et 155, en vigueur depuis le 7 mai 2006. Garanties de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 3 581).
+[^167]: La traduction publiée dans la FF 2007 581 a été rectifiée.
+[^168]: La fusion des communes municipales de Nidfurn, de Leuggelbach et de Haslen entrant en vigueur le 1er juil. 2006, il se justifie que le Conseil d’Etat anticipe cette décision dans le cadre de la révision en cours; «Haslen» comprend également les communes de Nidfurn, de Leuggelbach et de Haslen.
+[^169]: La traduction publiée dans la FF 2007 581 a été rectifiée.
+[^170]: Accepté par la Landsgemeinde du 4 mai 2008, en vigueur depuis le 4 mai 2008. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 1 981).
+[^171]: Acceptée par la Landsgemeinde du 2 mai 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 4 4149).
