@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d’application de la loi sur le tourisme"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/239396/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258083/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 1er janvier 2026
 
 Règlement d’application de la loi
 sur le tourisme
@@ -54,7 +54,8 @@ Chapitre I
 
 Fondation Genève Tourisme & Congrès
 
-Art. 3(16) Organes de la Fondation Genève Tourisme & Congrès
+Art. 3(16)
+Organes de la Fondation Genève Tourisme & Congrès
 1 Les organes de la Fondation Genève Tourisme & Congrès (ci-après : la fondation) sont le conseil de fondation,
 la direction générale et l’organe de révision.
 2 Les compétences de ces différents organes sont définies dans les statuts et le règlement d'organisation de la
@@ -70,7 +71,7 @@ promotion touristique. Les milieux du tourisme comprennent notamment les secteur
 restauration, du voyage, du commerce et des autres secteurs de l'économie genevoise concernés par la
 promotion touristique.(24)
 5 La notion d'experts de la promotion comprend les personnes ayant exercé des activités relatives à
-l'organisation d'événements, au développement de la notoriété et de l’image ou à la diffusion d'informations.(24)
+l'organisation d'événements, au développement de la notoriété et de l’image ou à la diffusion d'informations. (24)
 Art. 4(24)
 
 Rapport de gestion
@@ -111,8 +112,7 @@ b) membre de la famille : le conjoint ou le partenaire enregistré du propriéta
 permanente dans la famille;(10)
 c) locataire à long terme : celui qui a conclu un contrat de location pour une durée supérieure à 40 jours
 consécutifs par année.
-Art. 8(1)
-Exonération
+Art. 8(1) Exonération
 Outre les cas visés à l’article 10 de la loi, sont exonérées de la taxe de séjour, les personnes dont la prestation
 d’hébergement, à titre de prestation sociale ou d’assistance, est prise en charge par un organisme social ou
 étatique.
@@ -121,7 +121,7 @@ Art. 10(11) Taxe par nuitée
 1 En application de l'article 12, alinéa 3, de la loi, les montants de la taxe de séjour par personne et par nuitée
 sont les suivants :
 a) tarif unique
-3,75 fr.
+4,25 fr.(34)
 b) tarif appliqué aux campings
 2,50 fr.(24)
 2 Le montant de la taxe de séjour forfaitaire au sens de l'article 13 de la loi est de 60 francs par personne.
@@ -155,7 +155,7 @@ rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 2 La taxe de promotion du tourisme fait l'objet de taxations différenciées selon le secteur géographique, à
 
 l'exception des activités économiques visées par l'article 26, alinéa 3 du présent règlement. (11)
-3 Le périmètre du secteur A figure sur les plans annexés au présent règlement et qui en font partie intégrante.(1)
+3 Le périmètre du secteur A figure sur les plans annexés au présent règlement et qui en font partie intégrante. (1)
 4 Le secteur B comprend le reste du canton de Genève (y compris Céligny).
 5 Lorsque la limite du secteur A se recoupe avec une voie publique, les deux côtés de celle-ci sont inclus dans
 ce secteur.
@@ -186,7 +186,7 @@ Taxe de promotion du tourisme
 
 Art. 24(1) Assujettissement
 1 Sont assujettis à la taxe de promotion du tourisme en fonction de leur localisation géographique ceux qui
-exercent une activité économique incluse dans la liste de l'article 26, alinéas 2 et 3.(11)
+exercent une activité économique incluse dans la liste de l'article 26, alinéas 2 et 3. (11)
 2 Les établissements principaux et les succursales sont assujettis et taxés séparément, chaque établissement
 ou succursale faisant l’objet d’une taxation selon les caractéristiques qui lui sont propres. (11)
 Art. 25(11)
@@ -196,50 +196,50 @@ Montant des taxes
 Principe
 1 Il est perçu une taxe de base, dont le montant tient compte de l’intensité du lien de connexité entre l’activité
 économique considérée et le tourisme, multipliée par les coefficients de l’article 27.
-2 Les activités économiques suivantes sont taxées lorsqu’elles sont localisées dans le secteur A :(11)
+2 Les activités économiques suivantes sont taxées lorsqu’elles sont localisées dans le secteur A :
 1° Tabacs, kiosques, papeteries, journaux et livres
-200 fr.
+220 fr.
 2° Magasins de vins
-200 fr.
+220 fr.
 3° Edition de livres, journaux et périodiques
-200 fr.
+220 fr.
 4° Articles de sport (détail)
-200 fr.
+220 fr.
 5° Magasins d'alimentation (épiceries, boucheries,
 etc.)
-200 fr.
+220 fr.
 6° Fleuristes
-200 fr.
+220 fr.
 7° Salons de coiffure et instituts de beauté
-200 fr.
+220 fr.
 8° Pharmacies
-200 fr.
+220 fr.
 9° Buvettes d’événements
-400 fr.(18)
+440 fr.
 10° Horlogerie, bijouterie (simple) et bijoux fantaisie
-400 fr.
+440 fr.
 11° Instituts d'éducation physique, saunas et spas
-400 fr.
+440 fr.
 12° Musique (disques)
-400 fr.
+440 fr.
 13° Habillement, chaussures et maroquinerie
-400 fr.
+440 fr.
 14° Opticiens
-400 fr.
+440 fr.
 15° Jouets
-400 fr.
+440 fr.
 16° Cinémas (sauf complexes multi-salles)
-400 fr.
+440 fr.
 17° Agences de voyage
-600 fr.
+660 fr.
 18° Armureries
-750 fr.
+825 fr.
 19° Marchands de cigares
-750 fr.
+825 fr.
 20° Chocolateries et confiseries
-750 fr.
+825 fr.
 21° Coutelleries, ménage, arts de la table, broderies
-750 fr.
+825 fr.
 Source SILGENEVE PUBLIC, 3
 
 rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
@@ -253,116 +253,113 @@ rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 29°
 
 Pharmacies-parfumeries
-750 fr.
+825 fr.
 Supermarchés et hypermarchés
-750 fr.
+825 fr.
 Téléphones (fixes, mobiles)
-750 fr.
+825 fr.
 Magasins de fourrures
-750 fr.
+825 fr.
 Parfumeries
-1 000 fr.
+1 100 fr.
 Appareils audiovisuels et photographie
-1 000 fr.
+1 100 fr.
 Horlogerie, bijouterie et orfèvrerie, de luxe
-3 000 fr.
-Habillement, chaussures et maroquinerie, de luxe
-(grandes marques)
-3 000 fr.
-3 Les activités économiques suivantes sont taxées quelle que soit leur localisation géographique : (11)
+3 300 fr.
+Habillement, chaussures et maroquinerie, de
+luxe (grandes marques)
+3 300 fr.(34)
+3 Les activités économiques suivantes sont taxées quelle que soit leur localisation géographique :
 30° Eventaires et forains
-100 fr.
+110 fr.
 31° Cirques
-100 fr.
+110 fr.
 32° Brocanteurs, articles de bazar et puciers
-200 fr.
+220 fr.
 33° Taxis (indépendants)
-200 fr.
-34° Location de véhicules (avec ou sans
-200 fr.
-chauffeur)
-35° Louages de bateaux, d'embarcations de loisir
-et de cycles
-200 fr.
+220 fr.
+34° Location de véhicules (avec ou sans chauffeur)
+220 fr.
+35° Louages de bateaux, d'embarcations de loisir et
+de cycles
+220 fr.
 36° Musées privés
-200 fr.
-37° Galeries de tableaux, antiquaires et objets
-d'art
-400 fr.
+220 fr.
+37° Galeries de tableaux, antiquaires et objets d'art
+440 fr.
 38° Organisation de spectacles, manifestations et
+440 fr.
 concerts
-400 fr.(30)
 39° Stations-service (sans magasins)
-400 fr.
+440 fr.
 40° Campings et auberges de jeunesse
-400 fr.
+440 fr.
 41° Taxis (garages, sociétés)
-500 fr.
+550 fr.
 42° Agences de voyage (tourisme réceptif
 uniquement)
-600 fr.
+660 fr.
 43° Cinémas (complexes multi-salles)
-750 fr.
+825 fr.
 44° Stations-service (avec magasins)
-750 fr.
+825 fr.
 45° Gestion de fortune
-1 000 fr.
+1 100 fr.
 46° Opérations de change
-1 000 fr.
+1 100 fr.
 47° Enseignement supérieur et écoles privées
-pratiquant l’internat, les cours de vacances
-ou l’enseignement dans le domaine du
-tourisme
-1 000 fr.
+pratiquant l’internat, les cours de vacances ou
+1 100 fr.
+l’enseignement dans le domaine du tourisme
 48° Cabarets et dancings
-1 500 fr.
+1 650 fr.
 49° Tour-opérateurs et organisation d'excursions
-1 500 fr.
+1 650 fr.
 50° Magasins de souvenirs et touristiques
-1 500 fr.
+1 650 fr.
 51° Cliniques privées
-2 000 fr.
-52° Sociétés de location de véhicules et
-autocaristes
-2 000 fr.
+2 200 fr.
+52° Sociétés de location de véhicules et autocaristes
+2 200 fr.
 53° Exploitation de parkings
-2 000 fr.
-54° Exploitation d'un centre d'expositions et/ou
-de congrès
-2 000 fr.(30)
+2 200 fr.
+54° Exploitation d'un centre d'expositions et/ou de
+2 200 fr.
+congrès
 55° Transport aérien et compagnies aériennes
-2 000 fr.(30)
+2 200 fr.
 56° Banques
-2 000 fr.
+2 200 fr.
 57° Magasins situés dans les hôtels
-2 000 fr.
+2 200 fr.
 58° Sociétés de ventes aux enchères (courtage)
-2 000 fr.
+2 200 fr.
 59° Agences de protection
-2 000 fr.
+2 200 fr.
 60° Agences d'accompagnement
-2 000 fr.
+2 200 fr.
 61° Grands magasins
-3 000 fr.(30)
+3 300 fr.
 62° Casinos et salons de jeux
-3 000 fr.(30)
+3 300 fr.
 63° Centres commerciaux
-3 000 fr.
+3 300 fr.(34)
+4 Les activités économiques exercées à l'intérieur des centres commerciaux sont soumises aux taxes prévues
+aux alinéas 2 et 3, quelle que soit leur localisation.(11)
+Art. 26A(34) Cafés-restaurants, bars, buvettes permanentes et buvettes permanentes de service
+restreint
 Source SILGENEVE PUBLIC, 4
 
 rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
-4 Les activités économiques exercées à l'intérieur des centres commerciaux sont soumises aux taxes prévues
-
-aux alinéas 2 et 3, quelle que soit leur localisation.(11)
-Art. 26A(11) Cafés-restaurants, bars, buvettes permanentes et buvettes permanentes de service
-restreint(18)
 Les établissements publics (cafés-restaurants, bars, buvettes permanentes et buvettes permanentes de service
-restreint) sont taxés de la manière suivante :(18)
+restreint) sont taxés de la manière suivante :
 a) Zone A
-750 fr.
+825 fr.
 b) Zone B
-400 fr.
-Art. 27(11) Coefficients de pondération
+440 fr.
+Art. 27(11)
+
+Coefficients de pondération
 Taille de l’entreprise ou de la succursale
 Le montant de la taxe de base est multiplié par les coefficients suivants, en fonction de l'effectif du personnel
 de l'entreprise ou de la succursale concernée :
@@ -383,22 +380,22 @@ g) plus de 100 personnes :
 Art. 27A(11) Etablissements d'hébergement
 1 Il est compté un lit, au sens de l'article 25A, alinéa 4, de la loi, par chambre d'hôtel.
 2 La classification (étoiles) des établissements d'hébergement est celle déterminée par Hôtellerie suisse, la
-Société des cafetiers, restaurateurs et hôteliers de Genève, ainsi que l'association Tourism & Business Hotels.(24)
+Société des cafetiers, restaurateurs et hôteliers de Genève, ainsi que l'association Tourism & Business Hotels. (24)
 Etablissement non classé
 3 L’autorité de perception détermine la catégorie de l’établissement d’hébergement qui n’est pas classé ou qui
 conteste sa classification.(24)
 4 La taxe de base par chambre due par les établissements d'hébergement, quelle que soit leur localisation, est
 fixée comme suit :
 a) 1 étoile :
-20 fr.
+22 fr.
 b) 2 étoiles :
-40 fr.
+44 fr.
 c) 3 étoiles :
-60 fr.
+66 fr.
 d) 4 étoiles :
-80 fr.
+88 fr.
 e) 5 étoiles :
-130 fr.(31)
+143 fr.(34)
 Art. 27B(11) Activités conjointes
 Lorsque plusieurs activités économiques sont pratiquées conjointement, le montant de la taxe la plus élevée
 est retenu.
@@ -419,19 +416,18 @@ Montant
 2 La réclamation du débiteur qui conteste le montant de la taxe de promotion du tourisme qui lui est réclamée
 doit porter l’indication des motifs invoqués et être accompagnée de toutes les pièces justificatives probantes. (19)
 Assujettissement
-
-Source SILGENEVE PUBLIC, 5
-
-rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 3 Le débiteur qui conteste son assujettissement à la taxe de promotion du tourisme doit prouver, avec indication
-
 des motifs et production des pièces justificatives utiles, que lui ou son entreprise n’entretiennent aucune relation
 commerciale, directe ou indirecte, avec des personnes résidant hors du canton de Genève. (19)
 4 L’autorité de perception rend une décision après avoir recueilli le préavis du département. (19)
 Irrecevabilité
 5 Les réclamations non motivées ou non accompagnées de pièces justificatives sont déclarées irrecevables. (11)
+Source SILGENEVE PUBLIC, 5
+
+rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 Frais administratifs
 6 L’autorité de perception indemnise le département des frais administratifs générés par son activité de préavis
+
 en lui reversant une part correspondante du montant obtenu pour la couverture des frais de perception des
 taxes de séjour et de promotion du tourisme.(19)
 
@@ -477,7 +473,7 @@ de l’obligation d’établir des décomptes, ou de remplir une déclaration.
 Publications
 3 Un avis est inséré, chaque année dans la Feuille d’avis officielle, informant les débiteurs de l’obligation de
 s’annoncer, d’établir des décomptes ou de remplir une déclaration, ainsi que de verser les taxes dues. Il invite
-en outre ceux qui n'ont pas reçu de formules à les retirer auprès de l'autorité de perception. (11)
+en outre ceux qui n'ont pas reçu de formules à les retirer auprès de l'autorité de perception.(11)
 Art. 34(11) Renseignements et pièces justificatives
 1 Les débiteurs de taxe sont tenus de fournir à l'autorité de perception tous les renseignements et pièces
 justificatives nécessaires pour déterminer les montants dus, notamment dans le cadre des contrôles prévus par
@@ -489,19 +485,18 @@ La sommation prévue à l’article 29, alinéa 1, de la loi est adressée au d�
 ou fourni les renseignements et pièces justificatives nécessaires dans les délais impartis, par pli recommandé
 et à ses frais.
 Art. 36
-
 Taxation d’office
-Source SILGENEVE PUBLIC, 6
-
-rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 1 Si le débiteur n'a pas donné suite à la sommation dans le délai fixé ou s'il a refusé de fournir des indications
-
 ou justificatifs demandés, l'autorité de perception procède à la taxation d’office sur la base de tous les indices
 concluants dont il a connaissance.(11)
 2 Dans ce cas, la taxation est définitive pour une année et n’est susceptible d’aucun recours, à moins que le
 débiteur ne prouve qu’il a été empêché de remettre les formules de décompte ou de déclaration, ou de répondre,
 par force majeure.
+Source SILGENEVE PUBLIC, 6
+
+rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 3 Si le débiteur ne remet pas les formules, pour une année, la taxation établie sur la base des formules de
+
 l’année précédente est majorée, au maximum, de 10% sans recours.
 4 Si le débiteur ne remet pas de formules pendant plusieurs années consécutives, la taxation précédente est
 majorée, au minimum, chaque année d’un quart, sans recours, jusqu’à ce que le débiteur remette une formule
@@ -514,13 +509,18 @@ Dispositions finales et transitoires
 Art. 37
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 1994.
-Art. 38(16) Dispositions transitoires
+Art. 38(16)
+
+Dispositions transitoires
 Modifications du 6 juin 1994
 1 Les nouveaux taux prévus à l’article 14 du présent règlement s’appliquent aux factures émises depuis l’entrée
 en vigueur de la modification.
 Modifications du 24 juillet 2013
 2 Le premier mandat des membres de la commission consultative du tourisme commence le 1 er janvier 2013 et
 dure jusqu’au 31 mai de l’année suivant le renouvellement du Grand Conseil et du Conseil d’Etat.
+Plan secteur A aéroport
+
+Plan secteur A centre-ville(25)
 
 RSG
 
@@ -637,6 +637,7 @@ a. : 9
 27A/4
 32. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 33. n.t. : 31
+34. n.t. : 10/1a, 26/2, 26/3, 26A, 27A/4
 
 31.08.2010
 
@@ -696,8 +697,10 @@ a. : 9
 
 29.08.2023
 20.12.2023
+19.11.2025
 
 29.08.2023
 01.01.2024
+01.01.2026
 
 Source SILGENEVE PUBLIC, 8
