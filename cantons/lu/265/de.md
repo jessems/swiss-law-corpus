@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "265"
 title: "Verordnung über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2025-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/265/versions/4348/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/265/versions/4604/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Ve
 
 (Justiz-Kostenverordnung, JusKV)
 
-vom 26.03.2013 (Stand 01.01.2025)
+vom 26.03.2013 (Stand 01.01.2026)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -40,6 +40,8 @@ beschliesst:
 ###### § 2 Bemessung der Gebühren der berufsmässigen Vertretung
 
 <sup>1</sup> Innerhalb des vorgegebenen Rahmens bemisst sich die Gebühr nach Umfang, Bedeutung und Schwierigkeit der Streitsache, nach der Art der Vertretung sowie nach dem sachlich gebotenen Zeitaufwand für die Verfahrensführung.
+
+<sup>1<sup>bis</sup></sup> Das Kantonsgericht regelt den für den Zeitaufwand massgeblichen Referenzwert durch Weisung. \*
 
 <sup>2</sup> Bei besonderen Umständen kann die Gebühr ohne Bindung an den vorgegebenen Rahmen erhöht werden, insbesondere bei ausserordentlichem Umfang, grosser Bedeutung oder besonderer Schwierigkeit der Streitsache, bei Mitbeurteilung von Zivilforderungen im Strafverfahren oder wenn die Prozessführung einen ausserordentlichen Zeitaufwand erforderte.
 
@@ -159,7 +161,7 @@ beschliesst:
 <sup>1</sup> Die Gebühren der Staatsanwaltschaft im Erwachsenenstrafrecht betragen
 
 - a. für ein Vorverfahren ohne Untersuchungshandlungen
-- b. für ein Vorverfahren mit Untersuchungshandlungen
+- b. \* für ein Vorverfahren mit Untersuchungshandlungen
 - c. für ein Verfahren betreffend Friedensbürgschaft
 - d. für nachträgliche Entscheide
 - e. für selbständige Einziehungsverfahren
@@ -199,7 +201,7 @@ beschliesst:
 
 <sup>1</sup> Vor Kantonsgericht beträgt die Gerichtsgebühr
 
-- a. im Berufungsverfahren
+- a. \* im Berufungsverfahren
 - b. im Beschwerdeverfahren
 - c. im Revisionsverfahren
 - d. in Jugendstrafsachen
@@ -313,11 +315,14 @@ beschliesst:
 
 <sup>1</sup> Ersetzt werden die für die Prozessführung notwendigen Auslagen.
 
-<sup>2</sup> Die Auslagen sind nach ihrer Art getrennt auszuweisen, soweit sie 100 Franken übersteigen. Fehlt eine ausreichende, nachvollziehbare Aufstellung, kann ein pauschaler Auslagenersatz nach Ermessen des Gerichts zugesprochen werden.
+<sup>2</sup> Die Auslagen gemäss Absatz 1 können pauschal mit 3 Prozent des (amtlichen) Honorars verrechnet werden. Die maximale Pauschale beträgt vor der ersten Instanz 500 Franken, vor der Rechtsmittelinstanz 300 Franken und in Verfahren nach VRG 200 Franken. Die Abrechnung der effektiven Auslagen nach Absatz 3 bleibt vorbehalten. \*
 
-<sup>3</sup> Für Fahrtkosten gilt § 23 Absatz 4.
+<sup>3</sup> Werden die effektiven Auslagen geltend gemacht, sind diese nach ihrer Art getrennt auszuweisen. Fehlt eine ausreichende, nachvollziehbare Aufstellung, wird der pauschale Auslagenersatz nach Absatz 2 zugesprochen. \*
 
-<sup>4</sup> Fotokopien werden mit 30 Rappen pro Stück vergütet. Das Kopieren der eigenen Akten (Rechtsschriften, Korrespondenzen u.Ä.) wird nicht entschädigt; bei berufsmässigen Vertreterinnen und Vertretern zählt dies zu den Kanzleiarbeiten im Sinn von § 30 Absatz 1.
+- a. \* Für Fahrtkosten gilt § 23 Absatz 4.
+- b. \* Fotokopien werden mit 30 Rappen pro Stück vergütet. Das Kopieren der eigenen Akten (Rechtsschriften, Korrespondenzen u.Ä.) wird nicht entschädigt; bei berufsmässigen Vertreterinnen und Vertretern zählt dies zu den Kanzleiarbeiten im Sinn von § 30 Absatz 1.
+
+<sup>4</sup> … \*
 
 # 2 Verwaltungskosten
 
@@ -354,6 +359,7 @@ beschliesst:
   -  A3-Kopie
 - f. andere Vervielfältigungen
 - g. andere Dienstleistungen
+- h. \* Zugang zu amtlichen Informationen gemäss Öffentlichkeitsprinzip nach Zeitaufwand von mehr als einer Stunde
 
 <sup>2</sup> Die Gebühr kann bis zu 50 Prozent erhöht werden, wenn die Dienstleistung auf Ersuchen hin dringlich verrichtet wird.
 
@@ -384,14 +390,22 @@ G 2013 116
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 26.03.2013 | 01.06.2013 | Erstfassung | G 2013 116 |
+| § 2 Abs. 1<sup>bis</sup> | 23.09.2025 | 01.01.2026 | eingefügt | G 2025-072 |
 | § 13 Abs. 2 | 19.09.2016 | 01.10.2016 | eingefügt | G 2016-43 |
+| § 15 Abs. 1, b. | 11.11.2025 | 01.01.2026 | geändert | G 2025-090 |
 | § 18 Abs. 1, a. | 12.06.2017 | 01.07.2017 | geändert | G 2017-069 |
 | § 19 Abs. 1, a. | 12.06.2017 | 01.07.2017 | geändert | G 2017-069 |
 | § 20 Abs. 1, b. | 12.06.2017 | 01.07.2017 | geändert | G 2017-069 |
+| § 21 Abs. 1, a. | 11.11.2025 | 01.01.2026 | geändert | G 2025-090 |
 | § 23 | 12.06.2017 | 01.07.2017 | Titel geändert | G 2017-069 |
 | § 23 Abs. 5 | 12.06.2017 | 01.07.2017 | eingefügt | G 2017-069 |
 | § 30a | 12.11.2024 | 01.01.2025 | eingefügt | G 2024-082 |
 | § 32 Abs. 4 | 12.06.2017 | 01.07.2017 | eingefügt | G 2017-069 |
+| § 33 Abs. 2 | 23.09.2025 | 01.01.2026 | geändert | G 2025-072 |
+| § 33 Abs. 3 | 23.09.2025 | 01.01.2026 | geändert | G 2025-072 |
+| § 33 Abs. 3, a. | 23.09.2025 | 01.01.2026 | eingefügt | G 2025-072 |
+| § 33 Abs. 3, b. | 23.09.2025 | 01.01.2026 | eingefügt | G 2025-072 |
+| § 33 Abs. 4 | 23.09.2025 | 01.01.2026 | aufgehoben | G 2025-072 |
 | § 36 Abs. 1, b. | 23.11.2021 | 01.01.2022 | geändert | G 2021-081 |
 | § 36 Abs. 1, b., 1. | 23.11.2021 | 01.01.2022 | eingefügt | G 2021-081 |
 | § 36 Abs. 1, b., 2. | 23.11.2021 | 01.01.2022 | eingefügt | G 2021-081 |
@@ -399,6 +413,7 @@ G 2013 116
 | § 36 Abs. 1, c. | 23.11.2021 | 01.01.2022 | geändert | G 2021-081 |
 | § 36 Abs. 1, c., 1. | 23.11.2021 | 01.01.2022 | eingefügt | G 2021-081 |
 | § 36 Abs. 1, c., 2. | 23.11.2021 | 01.01.2022 | eingefügt | G 2021-081 |
+| § 36 Abs. 1, h. | 11.11.2025 | 01.01.2026 | eingefügt | G 2025-090 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -420,6 +435,15 @@ G 2013 116
 | 23.11.2021 | 01.01.2022 | § 36 Abs. 1, c., 1. | eingefügt | G 2021-081 |
 | 23.11.2021 | 01.01.2022 | § 36 Abs. 1, c., 2. | eingefügt | G 2021-081 |
 | 12.11.2024 | 01.01.2025 | § 30a | eingefügt | G 2024-082 |
+| 23.09.2025 | 01.01.2026 | § 2 Abs. 1<sup>bis</sup> | eingefügt | G 2025-072 |
+| 23.09.2025 | 01.01.2026 | § 33 Abs. 2 | geändert | G 2025-072 |
+| 23.09.2025 | 01.01.2026 | § 33 Abs. 3 | geändert | G 2025-072 |
+| 23.09.2025 | 01.01.2026 | § 33 Abs. 3, a. | eingefügt | G 2025-072 |
+| 23.09.2025 | 01.01.2026 | § 33 Abs. 3, b. | eingefügt | G 2025-072 |
+| 23.09.2025 | 01.01.2026 | § 33 Abs. 4 | aufgehoben | G 2025-072 |
+| 11.11.2025 | 01.01.2026 | § 15 Abs. 1, b. | geändert | G 2025-090 |
+| 11.11.2025 | 01.01.2026 | § 21 Abs. 1, a. | geändert | G 2025-090 |
+| 11.11.2025 | 01.01.2026 | § 36 Abs. 1, h. | eingefügt | G 2025-090 |
 
 [^1]: SRL Nr. 260, in der Fassung vom 14. Mai 2012 (G 2012 189)
 [^2]: SRL Nr. 40
