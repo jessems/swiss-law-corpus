@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.32"
 title: "Personalreglement der Universität St.Gallen (HSG)"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250684/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260295/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17330"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 217.32
 
 Personalreglement der Universität St.Gallen (HSG)
-vom 5. Mai 2014 (Stand 1. Januar 2025)
+vom 5. Mai 2014 (Stand 1. Januar 2026)
 
 Der Universitätsrat der Universität St.Gallen
 erlässt
@@ -886,6 +886,7 @@ Art. 35a
 Art. 53
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
@@ -905,6 +906,7 @@ eingefügt
 eingefügt
 eingefügt
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 --2024-015
@@ -918,6 +920,7 @@ nGS-Fundstelle
 --------2024-015
 2024-015
 –
+2026-015
 
 Erlassdatum
 05.05.2014
@@ -937,6 +940,7 @@ Erlassdatum
 01.03.2024
 01.03.2024
 17.12.2024
+16.02.2026
 
 Vollzugsbeginn
 01.10.2014
@@ -956,6 +960,7 @@ Vollzugsbeginn
 20.09.2023
 20.09.2023
 01.01.2025
+01.01.2026
 
 Änderungstyp
 Grunderlass
@@ -1049,6 +1054,17 @@ Art. 53
 Anhang 1
 Anhang 1
 
+217.32
+Erlassdatum Vollzugsbeginn Bestimmung
+16.02.2026
+01.01.2026
+Anhang 1
+
+Änderungstyp nGS-Fundstelle
+Inhalt geändert 2026-015
+
+17
+
 217.32
 Anhang 1: Lohn, Zulagen und weitere Entschädigungen (Art. 15 Abs. 1)1
 A Dozierende
@@ -1118,7 +1134,7 @@ Monatslohn (× 13)
 
 20'270.10
 
-Stand: 1. Januar 2025; nachgeführt nach Art. 15 Abs. 1bis dieses Erlasses.
+Stand: 1. Januar 2026.
 
 217.32
 3. Klasse F 1a – Assoziierte Professuren (nur mit Wahlprotokoll)
@@ -1348,8 +1364,8 @@ Monatslohn
 7'111.70
 7'249.10
 
-Stundenlohn*
 Stundenlohn
+Stundenlohn*
 Grundbesoldung
 (12 Monatslöhne)
 
@@ -1395,8 +1411,8 @@ Monatslohn
 5'216.90
 5'420.20
 
-Stundenlohn*
 Stundenlohn
+Stundenlohn*
 Grundbesoldung
 (12 Monatslöhne)
 
@@ -1439,8 +1455,8 @@ Monatslohn
 4'341.90
 4'566.30
 
-Stundenlohn*
 Stundenlohn
+Stundenlohn*
 Grundbesoldung
 (12 Monatslöhne)
 
@@ -1557,34 +1573,14 @@ Monatslohn (× 13)
 
 217.32
 C	SNF-finanzierte Mitarbeiterinnen und Mitarbeiter
-1. Klasse F 11 – SNF-Assistierende mit Masterabschluss
-Stufe
-
-Jahreslohn 100 %
-inkl. 13. Monatslohn
-
-Monatslohn (× 13)
+1. Klasse F 111
+2.	Klasse F 10 1
+3.	Klasse F 10a – SNF-Doktorierende, die ihre Dissertation ausarbeiten
+(bei 100 %-Pensum) für Projekte mit Start ab 1. Januar 2026 2
 
 1
 2
-3
-4
-5
 
-78'906.10
-81'861.00
-84'806.80
-89'170.90
-92'462.50
-
-6'069.70
-6'297.00
-6'523.60
-6'859.30
-7'112.50
-
-2.	Klasse F 10 – SNF-Doktorierende, die ihre Dissertation ausarbeiten
-(bei 100 %-Pensum)
 Stufe
 
 Jahreslohn 100 %
@@ -1595,14 +1591,20 @@ Monatslohn (× 12)
 1
 2
 3
+4
 
-48'036.00
-49'568.40
-51'096.00
+50'000.40
+51'700.20
+53'400.00
+55'000.20
 
-4'003.00
-4'130.70
-4'258.00
+4'166.70
+4'308.35
+4'450.00
+4'583.35
+
+Aufgehoben durch III. Nachtrag vom 16. Februar 2026, nGS 2026-015.
+Eingefügt durch III. Nachtrag vom 16. Februar 2026, nGS 2026-015.
 
 217.32
 D Ansätze für Lehraufträge ab Frühjahrssemester 2025
@@ -1946,6 +1948,59 @@ Monatslohn (× 13)
 5. Klasse F 28
 
 217.32
+6.	Klasse F 10 – SNF-Doktorierende, die ihre Dissertation ausarbeiten
+(bei 100 %-Pensum) für Projekte mit Start vor 1. Januar 20261
+Stufe
+
+Jahreslohn 100 %
+kein 13. Monatslohn
+
+Monatslohn (× 12)
+
+1
+2
+3
+
+48'036.00
+49'568.40
+51'096.00
+
+4'003.00
+4'130.70
+4'258.00
+
+7.	Klasse F 11 – SNF-Assistierende mit Masterabschluss1
+
+1
+
+Stufe
+
+Jahreslohn 100 %
+inkl. 13. Monatslohn
+
+Monatslohn (× 13)
+
+1
+2
+3
+4
+5
+
+78'906.10
+81'861.00
+84'806.80
+89'170.90
+92'462.50
+
+6'069.70
+6'297.00
+6'523.60
+6'859.30
+7'112.50
+
+Eingefügt durch III. Nachtrag vom 16. Februar 2026, nGS 2026-015.
+
+217.32
 F Ansätze für Lehraufträge Frühjahrssemester 2020 bis Herbstsemester 2022
 Noch gültig für Personen, die aufgrund einer Besitzstandswahrung eine Auszahlung nach dem alten System wählen dürfen (vgl. Abschnitt D «Ansätze für Lehraufträge ab Frühjahrssemester 2025» dieses Anhangs). Die untenstehenden, an die
 Teuerung angepassten Sätze gelten ab dem Frühjahrssemester 2025.
@@ -2002,7 +2057,7 @@ je Semesterwochenstunde (SWS) in Fr.
 3'471.00
 2'968.00
 
-217.32
+217.32
 4. Unterrichtsassistenz (UA)
 Veranstaltungstyp
 
