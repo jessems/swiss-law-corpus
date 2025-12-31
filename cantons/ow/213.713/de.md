@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.713"
 title: "Ausführungsbestimmungen über die Gewährung eines Einschlags auf dem Eigenmietwert in Härtefällen"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249308/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13950"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 Ausführungsbestimmungen
 über die Gewährung eines Einschlags auf dem
 Eigenmietwert in Härtefällen
-vom 27. September 2016 (Stand 1. Januar 2025)
+vom 27. September 2016 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 23 Absatz 3 und Artikel 45 Absatz 2 des Steuergesetzes vom 30. Oktober 19941),
+gestützt auf Artikel 23 Absatz 4 und Artikel 45 Absatz 2 des Steuergesetzes vom 30. Oktober 19941), *
 beschliesst:
 Art. 1
 
@@ -129,7 +129,9 @@ Geändert durch:
 2017 (OGS 2017, 9; die im Amtsblatt publizierten Anhänge 1 und 2 wurden gegenüber der ursprünglichen Fassung nicht geändert). Aus technischen Gründen wurde in der GDB als Inkrafttretensdatum der 2. Januar 2017 verwendet.,
 - Mantelerlass über die Anpassung von Ausführungsbestimmungen im
 Steuerbereich vom 26. November 2024, in Kraft seit 1. Januar 2025
-(OGS 2024, 38)
+(OGS 2024, 38),
+- AB über die Nachführung zum Nachtrag zum Steuergesetz 2026 vom
+25. November 2025, in Kraft seit 1. Januar 2026 (OGS 2025, 22)
 
 3
 
@@ -150,26 +152,31 @@ Fundstelle
 14.02.2017
 14.02.2017
 26.11.2024
+25.11.2025
 
 01.01.2017
 02.01.2017
 02.01.2017
 01.01.2025
+01.01.2026
 
 Erlass
 Art. 1 Abs. 1
 Art. 7
 Art. 6a
+Ingress
 
 Erstfassung
 geändert
 eingefügt
 eingefügt
+geändert
 
 OGS 2016, 55
 OGS 2017, 9
 OGS 2017, 9
 OGS 2024, 38
+OGS 2025, 22
 
 4
 
@@ -187,26 +194,31 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Ingress
 Art. 1 Abs. 1
 Art. 6a
 Art. 7
 
 27.09.2016
+25.11.2025
 14.02.2017
 26.11.2024
 14.02.2017
 
 01.01.2017
+01.01.2026
 02.01.2017
 01.01.2025
 02.01.2017
 
 Erstfassung
 geändert
+geändert
 eingefügt
 eingefügt
 
 OGS 2016, 55
+OGS 2025, 22
 OGS 2017, 9
 OGS 2024, 38
 OGS 2017, 9
