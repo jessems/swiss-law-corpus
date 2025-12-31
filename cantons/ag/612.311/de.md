@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.311"
 title: "Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/248985/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1641"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (VAF)
-Vom 5. Dezember 2012 (Stand 1. Januar 2025)
+Vom 5. Dezember 2012 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 36 Abs. 2, 42 Abs. 2, 44 und 45 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 1), die
@@ -946,6 +946,8 @@ Beschluss
 27.03.2024
 11.09.2024
 06.11.2024
+05.11.2025
+05.11.2025
 
 Inkrafttreten
 01.01.2021
@@ -988,6 +990,8 @@ Inkrafttreten
 01.05.2024
 01.01.2025
 01.01.2025
+01.01.2026
+01.01.2026
 
 Element
 Anhang 03
@@ -1030,6 +1034,8 @@ Anhang 04
 Anhang 01
 Anhang 03
 Anhang 03
+Anhang 03
+Anhang 04
 
 Änderung
 Inhalt geändert
@@ -1069,6 +1075,8 @@ geändert
 geändert
 geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1114,6 +1122,8 @@ AGS Fundstelle
 2024/03-12
 2024/08-08
 2024/10-15
+2025/08-18
+2025/08-18
 
 15
 
@@ -1498,6 +1508,8 @@ Anhang 03
 Anhang 03
 Anhang 03
 Anhang 03
+Anhang 03
+Anhang 04
 Anhang 04
 Anhang 04
 Anhang 04
@@ -1528,11 +1540,13 @@ Anhang 04
 08.11.2023
 11.09.2024
 06.11.2024
+05.11.2025
 04.11.2020
 10.11.2021
 02.03.2022
 16.11.2022
 08.11.2023
+05.11.2025
 
 01.01.2017
 01.01.2018
@@ -1558,11 +1572,13 @@ Anhang 04
 01.01.2024
 01.01.2025
 01.01.2025
+01.01.2026
 01.12.2020
 01.01.2022
 01.05.2022
 01.01.2023
 01.01.2024
+01.01.2026
 
 Änderung
 aufgehoben
@@ -1599,7 +1615,9 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1640,11 +1658,13 @@ AGS Fundstelle
 2023/10-17
 2024/08-08
 2024/10-15
+2025/08-18
 2020/15-18
 2021/18-19
 2022/10-08
 2022/18-16
 2023/10-17
+2025/08-18
 
 17
 
@@ -2224,8 +2244,11 @@ Rechnung
 7
 
 612.311
-Anhang 3 1 (Stand 1. Januar 2025)
+Anhang 3 1 (Stand 1. Januar 2026)
 Liste der intern verrechneten Leistungen (§ 3 Abs. 2 VAF)
+
+1
+
 Leistungsbezüger
 
 Leistungserbringer Leistung
@@ -2276,54 +2299,44 @@ Lenzhard und
 Polizeikommando Aarau
 
 DVI;
+Amt für Wirtschaft
+und Arbeit (AWA),
+Arbeitsmarktliche
+Integration
+
 DVI;
 Amt für Wirtschaft
-AWA Leitung
 und Arbeit (AWA),
-Vollzug Arbeitslosenversicherungsgesetz (AVIG)
+Amtsleitung
 
-1
-
-Verrechnung Dienstleistungen
+Dienstleistungen
 
 DVI;
 Amt für Migration
 und Integration
 
 DVI;
+Amt für Wirtschaft
+und Arbeit (AWA),
+Arbeitsmarktliche
+Integration
+
 Fachspezifische Begleitung
-AWA Vollzug
 von Flüchtlingen, vorläufig
-ArbeitslosenAufgenommenen und
-versicherungsgesetz Schutzsuchenden zur
-(AVIG)
+Aufgenommenen und
+Schutzsuchenden zur
 Arbeitsmarktintegration
 
 DVI;
-Amt für Migration
-und Integration
-
-DGS;
-Sozialdienst
-
-Folgemassnahmen und
-Elternberatung
-
-DVI;
-AWA
+Amt für Wirtschaft
+und Arbeit (AWA),
+Arbeitsmarktliche
+Integration
 
 SK;
 Staatskanzlei
 
-Frankaturkosten AWA
-
-DVI;
-AWA
-
-DFR;
-Informatik Aargau
-
-Netzwerk KOMKA, Telefoninfrastruktur, Fernzugriffe
+Frankaturkosten
 
 Anhang 3 zur Verordnung über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311)
@@ -2339,13 +2352,45 @@ Leistungsbezüger
 Leistungserbringer Leistung
 
 DVI;
-AWA
+Amt für Wirtschaft
+und Arbeit (AWA),
+Öffentliche
+Arbeitslosenkasse
+Kt. Aargau
+
+DVI;
+Amt für Wirtschaft
+und Arbeit (AWA),
+Arbeitsmarktliche
+Integration
+
+Dienstleistungen
+
+DVI;
+Amt für Wirtschaft
+und Arbeit (AWA),
+Arbeitsmarktliche
+Integration und
+Öffentliche
+Arbeitslosenkasse
+Kt. Aargau
+
+DFR;
+Informatik Aargau
+
+Netzwerk KOMKA, Telefoninfrastruktur, Fernzugriffe
+
+DVI;
+Amt für Wirtschaft
+und Arbeit (AWA),
+Arbeitsmarktliche
+Integration
 
 DFR;
 Immobilien Aargau
 
 Raumaufwand im Bereich der
-Umsetzung des Arbeitslosenversicherungsgesetz
+Umsetzung des Arbeitslosenversicherungsgesetzes
 
 DVI;
 Strassenverkehrsamt
@@ -2385,6 +2430,15 @@ Sport
 Gesuchbearbeitung
 Swisslos-Sportfonds
 
+BKS;
+Kultur
+
+BKS;
+Kultur
+
+Gesuchsbearbeitung
+Swisslos-Fonds
+
 DFR;
 Immobilien Aargau
 
@@ -2395,6 +2449,11 @@ Mittelschulen
 Verrechnung Bewirtschaftung
 Parkanlage Kantonsschule
 Wettingen
+
+612.311
+Leistungsbezüger
+
+Leistungserbringer Leistung
 
 DFR;
 Immobilien Aargau
@@ -2421,44 +2480,10 @@ Finanzen
 DFR;
 Finanzen
 
-Verzinsung
-Spezialfinanzierung
-Sonderlasten
-
-DFR;
-Finanzen
-
-DFR;
-Finanzen
-
 Übertragung Nettoertrag
 Spezialfinanzierung
 Sonderlasten in
 Erfolgsrechnung
-
-DFR;
-Finanzen
-
-BKS;
-Kultur
-
-Gesuchsbearbeitung
-Swisslos-Fonds
-
-DFR;
-Finanzen
-
-DGS;
-Verzinsung
-Militär und
-Spezialfinanzierung
-Bevölkerungsschutz Ersatzbeiträge ZivilschutzSchutzraumbauten
-
-612.311
-
-Leistungsbezüger
-
-Leistungserbringer Leistung
 
 DFR;
 Finanzen
@@ -2562,6 +2587,16 @@ Kantonspolizei
 Leistungen der Kantonspolizei
 für Verkehrssicherheit
 
+3
+
+612.311
+
+4
+
+Leistungsbezüger
+
+Leistungserbringer Leistung
+
 BVU;
 Tiefbau
 
@@ -2588,16 +2623,6 @@ Generalsekretariat
 
 Stabs- und
 Querschnittsleistungen
-
-3
-
-612.311
-
-4
-
-Leistungsbezüger
-
-Leistungserbringer Leistung
 
 BVU;
 Tiefbau
@@ -2666,7 +2691,7 @@ Staatsanwaltschaft
 Verrechnung Anklagegebühr
 
 612.311
-Anhang 4 1 (Stand 1. Januar 2024)
+Anhang 4 1 (Stand 1. Januar 2026)
 Verwendungszweck und Verfügungskompetenz von Zuwendungen aus privaten Mitteln mit besonderer
 Zweckbindung (§ 30 Abs. 2)
 Aufgabenbereich 315 Sonderschulung, Heime und Werkstätte
@@ -2823,7 +2848,6 @@ Schulmusik. In allen anderen Fällen das
 Departement Bildung, Kultur und Sport auf
 Antrag der Abteilung Berufsbildung und
 Mittelschulen.
-
 3
 
 612.311
@@ -2954,6 +2978,9 @@ Erwachsene (AME)
 Unterstützungsfonds
 Chagall Baden
 
+Kantonsschule Stein
+Reisefonds
+
 6
 
 Verwendungszweck
@@ -2976,6 +3003,10 @@ erfolgreichen Übergang von der
 Sekundarstufe I in die Mittelschule oder in
 eine anspruchsvolle Berufslehre mit
 Berufsmaturität.
+Finanzierung von Schulreisen,
+Veranstaltungen, Klassenlagern, Skilagern
+sowie Exkursionen für finanziell bedürftige
+Schülerinnen und Schüler.
 
 Verfügungskompetenz
 Bis Fr. 100'000.– im Einzelfall die
@@ -2995,6 +3026,11 @@ Baden mit Einbezug von zwei Mitgliedern
 der Projektleitung. In allen anderen Fällen
 das Departement Bildung, Kultur und Sport
 auf Antrag der Abteilung Berufsbildung und
+Mittelschulen.
+Bis Fr. 100'000.– im Einzelfall die
+Schulleitung, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Berufsbildung und
 Mittelschulen.
 
 612.311
