@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.111"
 title: "Regierungsratsbeschluss über das Inkrafttreten der Planungs- und Baugesetzgebung"
 lang: "de"
-version: "2025-12-01"
-source: "https://www.lexfind.ch/tolv/256406/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257330/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13627"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regierungsratsbeschluss
 über das Inkrafttreten der Planungs- und
 Baugesetzgebung
-vom 12. Dezember 2023 (Stand 1. Dezember 2025)
+vom 12. Dezember 2023 (Stand 1. Januar 2026)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 65 der Kantonsverfassung, in Ausführung von Art. 178
@@ -93,7 +93,7 @@ Hergiswil
 
 Oberdorf
 
-noch nicht in Kraft
+1. Januar 2026 *
 
 Stans
 
@@ -127,8 +127,6 @@ Beschluss Inkrafttreten Element
 Erlass
 
 Erstfassung 2023-050
-
-Fundstelle
 
 02.07.2024 01.06.2024
 
@@ -164,6 +162,16 @@ Ziff. 2 Abs. 1, Tabelle, "Buochs" / "Inkrafttreten" geändert
 Ziff. 2 Abs. 1, Tabelle, "Buochs" / "Inkrafttreten" geändert
 
 2025-046
+
+16.12.2025 01.01.2026
+
+Ziff. 2 Abs. 1, Tabelle, "Oberdorf" / "Inkrafttreten"
+
+2025-059
+
+geändert
+
+Fundstelle
 
 3
 
@@ -201,6 +209,14 @@ Ziff. 2 Abs. 1, Tabelle, "Ennetmoos" / "Inkrafttreten"
 geändert
 
 2024-020
+
+Ziff. 2 Abs. 1, Tabelle, "Oberdorf" / "Inkrafttreten"
+
+16.12.2025 01.01.2026
+
+geändert
+
+2025-059
 
 Ziff. 2 Abs. 1, Tabelle, "Stans" / "Inkrafttreten"
 
