@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "1.1111"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2017-06-01"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/1.1111/versions/1047/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/1.1111/versions/1111/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18302"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gemeindegesetz
 
 (GEG)
 
-Vom 21.05.2017 (Stand 01.06.2017)
+Vom 21.05.2017 (Stand 01.01.2026)
 
 Das Volk des Kantons Uri,
 
@@ -158,7 +158,7 @@ beschliesst:
 
 ###### Artikel 20 Information der Öffentlichkeit
 
-<sup>1</sup> Die Pflicht der Behörden, die Öffentlichkeit über wichtige Probleme, Vorhaben und Beschlüsse zu informieren, richtet sich nach der Kantonsverfassung.
+<sup>1</sup> Die Pflicht der Behörden, die Öffentlichkeit über wichtige Probleme, Vorhaben und Beschlüsse zu informieren, richtet sich nach der Kantonsverfassung und dem Öffentlichkeitsgesetz (RB 2.2711). \*
 
 ###### Artikel 21 Amtsgeheimnis
 
@@ -652,12 +652,14 @@ AB 07.10.2016
 | Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
 |---|---|---|---|---|
 | 21.05.2017 | 01.06.2017 | Erlass | Erstfassung | AB 07.10.2016 |
+| 30.11.2025 | 01.01.2026 | Artikel 20 Abs. 1 | geändert | AB 19.12.2025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.05.2017 | 01.06.2017 | Erstfassung | AB 07.10.2016 |
+| Artikel 20 Abs. 1 | 30.11.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
 
 [^1]: Siehe Artikel 75 bis 86 der Kantonsverfassung.
 [^2]: Artikel 530 ff. SR 220.
