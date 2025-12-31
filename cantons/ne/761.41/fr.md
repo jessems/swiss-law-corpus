@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.41"
 title: "Arrêté concernant la commission administrative du service cantonal des automobiles et de la navigation"
 lang: "fr"
-version: "2024-02-14"
-source: "https://www.lexfind.ch/tolv/238359/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258647/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10424"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la commission administrative du service
 cantonal des automobiles et de la navigation
 
 Etat au
-14 février 2024
+1er janvier 2026
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi d'introduction des prescriptions fédérales sur la circulation routière (LILCR), du 1er octobre 19681);
@@ -133,7 +133,7 @@ Voies de recours
 
 Art. 8 Les décisions de la commission peuvent faire l'objet de recours au
 département, puis au Tribunal cantonal, conformément à la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 19796).
+administrative (LPA), du 18 mars 20256).
 3)
 4)
 5)
