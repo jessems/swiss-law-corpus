@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "317.112"
 title: "Personalverordnung der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2024-09-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/317.112/versions/1268/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/317.112/versions/1469/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13563"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Personalverordnung der Hochschule Luzern, FH Zentralschweiz
 
-vom 05.07.2023 (Stand 01.09.2024)
+vom 05.07.2023 (Stand 01.01.2026)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 
@@ -27,24 +27,24 @@ beschliesst:
 
 <sup>1</sup> Diese Personalverordnung ordnet das Arbeitsverhältnis der Mitarbeitenden der Hochschule Luzern.
 
-<sup>2</sup> Soweit diese Verordnung keine abweichenden Vorschriften enthält, ist das Personalrecht des Kantons Luzern anwendbar.
+<sup>2</sup> Soweit diese Verordnung keine abweichenden Vorschriften enthält, ist das Personalrecht des Kantons Luzern anwendbar, mit Ausnahme von § 1 Absatz 4bis (Versicherungspflicht bei der Luzerner Pensionskasse) und § 37 Absatz 3 (weitere finanzielle Beiträge zur Unterstützung der Vereinbarkeit von Familie und Beruf) des Personalgesetzes, § 43 Absatz 5 der Personalverordnung (Sabbaticals) und § 20a der Besoldungsverordnung für das Staatspersonal (Vergütung für die Empfehlung von neuem Personal). \*
 
 ###### Art. 2 Mitarbeitende
 
 <sup>1</sup> Das Personal der Hochschule setzt sich zusammen aus:
 
-- a. den Dozierenden mit den
+- a. \* den Dozierenden mit dem Profil
   -  Professorinnen und Professoren,
   -  künstlerischen Professorinnen und künstlerischen Professoren,
   -  Dozierenden erweitertes Profil, Profil Lehre und Profil Forschung,
   -  Leitungsfunktionen Departement (Direktorin und Direktor, Vizedirektorin und Vizedirektor, Institutsleiterin und Institutsleiter, Abteilungsleiterin und Abteilungsleiter),
-- b. den assistierenden und wissenschaftlichen Mitarbeitenden mit den
+- b. \* den assistierenden und wissenschaftlichen Mitarbeitenden mit dem Profil
   -  Senior wissenschaftlichen Mitarbeitenden,
   -  wissenschaftlichen Mitarbeitenden,
   -  Mitarbeitenden Fachinfrastruktur,
   -  Assistierenden,
   -  Hilfsassistierenden,
-- c. den administrativen und technischen Mitarbeitenden mit den
+- c. \* den administrativen und technischen Mitarbeitenden mit dem Profil
   -  administrativen Mitarbeitenden,
   -  Mitarbeitenden Hausdienst,
   -  Reinigungspersonal.
@@ -66,7 +66,7 @@ beschliesst:
 - a. der Fachhochschulrat für die Rektorin oder den Rektor,
 - b. der Fachhochschulrat für die Direktorinnen oder Direktoren auf Antrag der Rektorin oder des Rektors,
 - c. die Direktorin oder der Direktor für die Vizedirektorinnen oder Vizedirektoren der Departemente der Hochschule Luzern, vorbehältlich der Zustimmung durch die Rektorin oder den Rektor sowie
-- d. die Mitglieder der Fachhochschulleitung mit Stimmrecht[^2] für die Mitarbeitenden ihres Zuständigkeitsbereichs.
+- d. \* die Mitglieder der Fachhochschulleitung für die Mitarbeitenden ihres Zuständigkeitsbereichs.
 
 ###### Art. 5 Zuständigkeit für die übrigen personalrechtlichen Entscheide
 
@@ -82,23 +82,21 @@ beschliesst:
 
 # 3 Arbeitsverhältnis
 
-## 3.1 Begründung
+## 3.1 Rahmenlehrvertrag \*
 
-###### Art. 7 Begründung des Arbeitsverhältnisses
+###### Art. 7 \*
 
-<sup>1</sup> Das Arbeitsverhältnis wird mit einem öffentlich-rechtlichen Vertrag begründet.
+<sup>1</sup> An der Hochschule Luzern kommen zur Unterstützung in der Lehre zusätzlich externe Personen (Lehrbeauftragte, Gastdozierende und Referentinnen und Referenten usw.) zum Einsatz. Diese zählen nicht zu den Mitarbeitenden gemäss Artikel 2, welche mit öffentlich-rechtlichen Verträgen angestellt werden. Für regelmässige Einsätze in der Lehre kann ein öffentlich-rechtlicher Rahmenlehrvertrag vereinbart werden, der sich nach den Bestimmungen des Einzelarbeitsvertragsrechts des Obligationenrechts richtet. Die einzelnen Einsätze sind befristet und werden in der Regel semesterweise erteilt. Es besteht kein Anspruch auf die Erteilung von Nachfolgeaufträgen. \*
 
-<sup>2</sup> Es gelten die gleichen Bedingungen wie für ein Anstellungsverhältnis, das durch einen Wahlakt begründet wird. Vorbehalten bleibt Absatz 3.
+<sup>2–3</sup> … \*
 
-<sup>3</sup> Eine Abweichung von den Anstellungsbedingungen gemäss § 8 des Personalgesetzes des Kantons Luzern vom 26. Juni 2001[^3] ist im Rahmen von § 4 der Personalverordnung des Kantons Luzern vom 24. September 2002[^4] möglich.
+## 3.2 Assistierende und wissenschaftliche Mitarbeitende \*
 
-## 3.2 Befristete Arbeitsverhältnisse
+###### Art. 8 \*
 
-###### Art. 8 Assistierende und wissenschaftliche Mitarbeitende
+<sup>1</sup> Mitarbeitende mit Profil Assistierende oder Profil wissenschaftliche Mitarbeitende werden befristet bis zu maximal fünf Jahren angestellt. \*
 
-<sup>1</sup> Assistierende und wissenschaftliche Mitarbeitende mit befristeter Anstellung werden bis zu maximal fünf Jahren angestellt.
-
-<sup>2</sup> Eine Verlängerung ist nach einer Funktionsänderung möglich, wobei die Anstellungsdauer insgesamt auf maximal acht Jahre befristet ist. Falls das Arbeitsverhältnis nach Ablauf dieser Zeitdauer verlängert wird, hat es die Wirkung eines unbefristeten Arbeitsverhältnisses.
+<sup>2</sup> Eine Verlängerung ist nach einer Funktionsänderung möglich, wobei die Anstellungsdauer insgesamt auf maximal acht Jahre befristet ist. \*
 
 ## 3.3 Bandbreitenverträge für Dozierende
 
@@ -134,13 +132,13 @@ beschliesst:
 
 ###### Art. 13
 
-<sup>1</sup> Funktionszulagen gemäss anwendbarer Besoldungsverordnung[^5] werden den Mitarbeitenden für die Dauer der zusätzlichen Arbeiten bzw. der erweiterten Verantwortung zugesprochen.
+<sup>1</sup> Funktionszulagen gemäss anwendbarer Besoldungsverordnung[^2] werden den Mitarbeitenden für die Dauer der zusätzlichen Arbeiten bzw. der erweiterten Verantwortung zugesprochen.
 
 ## 3.6 Dozierende Nicht-Fachhochschulbereich
 
 ###### Art. 14 Dozierende Nicht-Fachhochschulbereich
 
-<sup>1</sup> Die Lehrpensen sowie die Lohneinreihung der Dozierenden im Nicht-Fachhochschulbereich werden in den Ausführungsbestimmungen zum Personalrecht der Hochschule Luzern geregelt. Die Lohneinreihung erfolgt dabei im Rahmen der Lohnklassen 22—26 der Besoldungsordnung für die Lehrpersonen und Fachpersonen der schulischen Dienste des Kantons Luzern vom 2. Mai 2005[^6].
+<sup>1</sup> Die Lehrpensen sowie die Lohneinreihung der Dozierenden im Nicht-Fachhochschulbereich werden in den Ausführungsbestimmungen zum Personalrecht der Hochschule Luzern geregelt. Die Lohneinreihung erfolgt dabei im Rahmen der Lohnklassen 22—26 der Besoldungsordnung für die Lehrpersonen und Fachpersonen der schulischen Dienste des Kantons Luzern vom 2. Mai 2005[^3].
 
 ## 3.7 Beendigung
 
@@ -389,16 +387,41 @@ beschliesst:
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 05.07.2023 | 01.09.2024 | Erlass | Erstfassung | 2024-009 |
+| 12.12.2025 | 01.01.2026 | Art. 1 Abs. 2 | geändert | 2026-008 |
+| 12.12.2025 | 01.01.2026 | Art. 2 Abs. 1, a. | geändert | 2026-008 |
+| 12.12.2025 | 01.01.2026 | Art. 2 Abs. 1, b. | geändert | 2026-008 |
+| 12.12.2025 | 01.01.2026 | Art. 2 Abs. 1, c. | geändert | 2026-008 |
+| 12.12.2025 | 01.01.2026 | Art. 4 Abs. 1, d. | geändert | 2026-008 |
+| 12.12.2025 | 01.01.2026 | Titel 3.1 | geändert | 2026-008 |
+| 12.12.2025 | 01.01.2026 | Art. 7 | Titel geändert | 2026-008 |
+| 12.12.2025 | 01.01.2026 | Art. 7 Abs. 1 | geändert | 2026-008 |
+| 12.12.2025 | 01.01.2026 | Art. 7 Abs. 2 | aufgehoben | 2026-008 |
+| 12.12.2025 | 01.01.2026 | Art. 7 Abs. 3 | aufgehoben | 2026-008 |
+| 12.12.2025 | 01.01.2026 | Titel 3.2 | geändert | 2026-008 |
+| 12.12.2025 | 01.01.2026 | Art. 8 | Titel geändert | 2026-008 |
+| 12.12.2025 | 01.01.2026 | Art. 8 Abs. 1 | geändert | 2026-008 |
+| 12.12.2025 | 01.01.2026 | Art. 8 Abs. 2 | geändert | 2026-008 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.07.2023 | 01.09.2024 | Erstfassung | 2024-009 |
+| Art. 1 Abs. 2 | 12.12.2025 | 01.01.2026 | geändert | 2026-008 |
+| Art. 2 Abs. 1, a. | 12.12.2025 | 01.01.2026 | geändert | 2026-008 |
+| Art. 2 Abs. 1, b. | 12.12.2025 | 01.01.2026 | geändert | 2026-008 |
+| Art. 2 Abs. 1, c. | 12.12.2025 | 01.01.2026 | geändert | 2026-008 |
+| Art. 4 Abs. 1, d. | 12.12.2025 | 01.01.2026 | geändert | 2026-008 |
+| Titel 3.1 | 12.12.2025 | 01.01.2026 | geändert | 2026-008 |
+| Art. 7 | 12.12.2025 | 01.01.2026 | Titel geändert | 2026-008 |
+| Art. 7 Abs. 1 | 12.12.2025 | 01.01.2026 | geändert | 2026-008 |
+| Art. 7 Abs. 2 | 12.12.2025 | 01.01.2026 | aufgehoben | 2026-008 |
+| Art. 7 Abs. 3 | 12.12.2025 | 01.01.2026 | aufgehoben | 2026-008 |
+| Titel 3.2 | 12.12.2025 | 01.01.2026 | geändert | 2026-008 |
+| Art. 8 | 12.12.2025 | 01.01.2026 | Titel geändert | 2026-008 |
+| Art. 8 Abs. 1 | 12.12.2025 | 01.01.2026 | geändert | 2026-008 |
+| Art. 8 Abs. 2 | 12.12.2025 | 01.01.2026 | geändert | 2026-008 |
 
 [^1]: NG 317.11
-[^2]: gemäss Statut der Hochschule Luzern, FH Zentralschweiz (FHZ-Statut) vom 26.8.2021, SRL Nr. 520b
-[^3]: SRL Nr. 51
-[^4]: SRL Nr. 52
-[^5]: SRL Nr. 73a, Nr. 75
-[^6]: SRL Nr. 74
+[^2]: SRL Nr. 73a, Nr. 75
+[^3]: SRL Nr. 74
