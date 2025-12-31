@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.053"
 title: "LOI sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/250185/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258035/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24269"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2023 jusqu'au 31.12.2025 (Actuelle)
-Document généré le : 15.01.2025
+Entrée en vigueur dès le 01.01.2026 (Actuelle)
+Document généré le : 01.01.2026
 
 LOI
 850.053
@@ -897,9 +897,9 @@ et e).
 
 Art. 25
 
-Prélèvement des cotisations et contrôle 2, 6
+Prélèvement des cotisations et contrôle 2, 6, 11
 
-1 Le taux unique des cotisations définies à l'article 23 est fixé à 0,06% des salaires et revenus
+1 Le taux unique des cotisations définies à l'article 23 est fixé à 0,09% des salaires et revenus
 
 déterminants AVS.
 1bis ...
@@ -916,16 +916,17 @@ b.
 
 actives dans le Canton de Vaud.
 
-3 Afin de les reverser aux caisses d'allocations familiales, les employeurs retiennent les cotisations des
-
-salariés visés à l'article 23, alinéa 1, lettre e.
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
+11 Modifié par la loi du 11.12.2024 entrée en vigueur le 01.01.2026
 6
 2
 
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
-
 13
+
+3 Afin de les reverser aux caisses d'allocations familiales, les employeurs retiennent les cotisations des
+
+salariés visés à l'article 23, alinéa 1, lettre e.
 
 4 La caisse cantonale d'allocations familiales est chargée de l'encaissement des cotisations et du
 
@@ -980,6 +981,8 @@ loi, puis au moins tous les cinq ans.
 
 [L] Voir l'organigramme de l'Etat de Vaud
 
+14
+
 Sous-section Ibis Comité pour l'octroi de prestations ponctuelles 6
 Art. 27a
 
@@ -988,14 +991,6 @@ Comité pour l'octroi de prestations ponctuelles 6, 7
 1 Le Conseil d'Etat, sur proposition du département, constitue un Comité pour l'octroi de prestations
 
 ponctuelles, et en assure la surveillance.
-
-6
-7
-
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
-
-14
 
 2 Le Comité est rattaché administrativement au département, qui en assure la présidence.
 2bis Le secrétariat du Comité est assuré par le service, qui peut confier l'exécution des tâches
@@ -1036,6 +1031,9 @@ Financement des prestations et des tâches générales du Comité 6
 
 1 Les prestations du Comité et les frais administratifs y relatifs sont financées par :
 
+6
+7
+
 a.
 
 une contribution de l'Etat à laquelle les communes participent conformément à l'article 26 ;
@@ -1044,6 +1042,11 @@ b.
 
 un maximum de 5% de l'ensemble des cotisations des personnes visées à l'article 23 alinéa 2,
 lorsque l'activité du Comité concerne des personnes qui exercent une activité lucrative.
+
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
+
+15
 
 Sous-section II
 Art. 27d
@@ -1059,14 +1062,6 @@ sociales déposée.
 2 L'autorité qui a accordé une aide financière individuelle ou une avance d'aide est subrogée dans les
 
 droits du bénéficiaire envers les assurances sociales à concurrence des montants versés
-
-6
-9
-
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-Modifié par la loi du 14.12.2021 entrée en vigueur le 01.07.2021
-
-15
 
 Art. 28
 
@@ -1116,6 +1111,19 @@ fait l'objet d'une décision prise par le département.
 autonomie ou pour limiter sa prise en charge peuvent donner lieu à une réduction des prestations
 financières. Une mise en demeure écrite l'avertissant des conséquences juridiques et lui impartissant
 un délai de réflexion convenable doit lui avoir été adressée.
+9
+4
+8
+3
+6
+
+Modifié par la loi du 14.12.2021 entrée en vigueur le 01.07.2021
+Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.03.2021
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+
+16
 
 Art. 29
 
@@ -1127,18 +1135,6 @@ trompé l'autorité par des déclarations inexactes ou omis de lui fournir les i
 sera puni d'une amende d'un montant de dix mille francs au plus. La poursuite a lieu conformément à la
 loi du 19 mai 2009 sur les contraventions [M] .
 [M] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-
-4
-8
-3
-6
-
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-Modifié par la loi du 08.12.2020 entrée en vigueur le 01.03.2021
-Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-
-16
 
 Sous-section III
 Art. 30
@@ -1184,6 +1180,16 @@ l'année civile.
 
 [O] Correspond à l'article 2 de la loi modifiante du 11.12.2012
 
+3
+5
+6
+
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+
+17
+
 Art. 30b
 
 Dispositions transitoires de la loi du 08.12.2015[P]
@@ -1198,16 +1204,6 @@ décentralisés ou à des agences d'assurances sociales.
 
 décisionnels décentralisés ainsi qu'aux voies de droit contre leurs décisions et décisions sur
 réclamation s'appliquent pas analogie à l'activité de la Caisse.
-
-3
-5
-6
-
-Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
-Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-
-17
 
 3 L'Etat verse à la Caisse, aux conditions prévues par le règlement, un montant correspondant aux frais
 
