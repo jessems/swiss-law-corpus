@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "900.2"
 title: "Gesetz über die aktive Bodenpolitik"
 lang: "fr"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.2/versions/7206/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.2/versions/8365/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6703"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la politique foncière active
 
 (LPFA)
 
-du 18.10.2019 (version entrée en vigueur le 01.01.2020)
+du 18.10.2019 (version entrée en vigueur le 01.01.2026)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -340,6 +340,8 @@ Décrète:
 
 <sup>1</sup> L'Etablissement est responsable de son résultat et répond seul de ses engagements. Il ne dispose à ce titre d'aucune garantie de déficit de la part de l'Etat.
 
+<sup>1a</sup> En cas de liquidation de l'Etablissement, l'Etat en reprend les actifs et les passifs.
+
 <sup>2</sup> Dans un cas particulier, l'Etat peut fournir une garantie d'emprunt en faveur de l'Etablissement en lien avec la réalisation d'un projet concret.
 
 ###### Art. 34 Rémunération de l'Etat
@@ -354,9 +356,7 @@ Décrète:
 
 <sup>2</sup> Les dispositions de la législation fédérale en matière fiscale sont réservées.
 
-###### Art. 36 Droit de gage en faveur de l'Etat
-
-<sup>1</sup> Le paiement de toute obligation ou contrepartie financière d'un droit accordé par l'Etat à l'Etablissement est garanti par une hypothèque légale.
+###### Art. 36 …
 
 ###### Art. 37 Comptabilité
 
@@ -462,12 +462,16 @@ Le Grand Conseil prend acte de ces rapports.
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 18.10.2019 | Acte | acte de base | 01.01.2020 | 2019_083 |
+| 12.11.2025 | Art. 33 al. 1a | introduit | 01.01.2026 | 2025_089 |
+| 12.11.2025 | Art. 36 | abrogé | 01.01.2026 | 2025_089 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 18.10.2019 | 01.01.2020 | 2019_083 |
+| Art. 33 al. 1a | introduit | 12.11.2025 | 01.01.2026 | 2025_089 |
+| Art. 36 | abrogé | 12.11.2025 | 01.01.2026 | 2025_089 |
 
 [^1]: Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
 [^2]: Actuellement: le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice en charge de l'économie, de l'emploi et de la formation professionnelle.
