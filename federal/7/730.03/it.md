@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/766"
 title: "Ordinanza del 1° novembre 2017 sulla promozione della produzione di elettricità generata a partire da energie rinnovabili (Ordinanza sulla promozione dell'energia, OPEn)"
 short: "OPEn"
 lang: "it"
-version: "2025-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250910/it/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250910-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2017-766-20260101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla promozione della produzione di elettricità generata<br>a par
 
 (Ordinanza sulla promozione dell’energia, OPEn)
 
-del 1° novembre 2017 (Stato 10 settembre 2025)
+del 1° novembre 2017 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -124,23 +124,24 @@ Se il gestore di un impianto, in virtù dell’articolo 29*b* LEne, ha il diritt
 
 <sup>1</sup>
 
-Oltre agli impianti idroelettrici collegati con impianti di approvvigionamento di acqua potabile e di smaltimento delle acque di scarico, gli impianti idroelettrici seguenti sono esclusi dal limite inferiore di cui all’articolo 19 capoverso 4 lettera a LEne:
+Gli impianti idroelettrici seguenti sono esclusi dai limiti inferiori di cui agli articoli 19 capoverso 4 lettera a, 26 capoverso 1 e 29*a* capoverso 1 lettere a e b LEne:
 
 - a. centrali con utilizzo di acqua di dotazione;
 - b. impianti presso scolatori di piena creati in modo artificiale, canali industriali e canali di derivazione e di restituzione esistenti, sempre che non vengano provocati nuovi interventi nelle acque naturali o preziose sul piano ecologico;
-- c. impianti accessori come impianti ad acqua irrigua, centrali che utilizzano l’infrastruttura per l’innevamento artificiale o acqua di galleria.
+- c. impianti accessori come impianti idroelettrici collegati con impianti di approvvigionamento di acqua potabile, di innevamento artificiale o di smaltimento delle acque di scarico, impianti ad acqua irrigua o impianti idroelettrici per lo sfruttamento dell’acqua di galleria.
 
 <sup>2</sup>
 
-Oltre agli impianti accessori secondo l’articolo 26 capoverso 4 LEne, gli impianti idroelettrici seguenti sono esclusi dal limite inferiore di cui all’articolo 26 capoverso 1 LEne:
+Un impianto non è considerato accessorio se:
 
-- a. centrali con utilizzo di acqua di dotazione;
-- b. impianti presso scolatori di piena creati in modo artificiale, canali industriali e canali di derivazione e di restituzione esistenti, sempre che non vengano provocati nuovi interventi nelle acque naturali o preziose sul piano ecologico;
-- c.[^11] impianti nei quali vengono o sono state realizzate misure di risanamento di cui all’articolo 83*a* della legge federale del 24 gennaio 1991[^12] sulla protezione delle acque (LPAc) o all’articolo 10 della legge federale del 21 giugno 1991[^13] sulla pesca (LFSP), sempre che gli ampliamenti o i rinnovamenti non causino nuovo o ulteriore pregiudizio sul piano ecologico.
+- a. una delle parti dell’impianto che serve sia all’utilizzazione principale che a quella accessoria, quali prese d’acqua, condotte forzate e serbatoi di accumulo, è dimensionata per una portata massima maggiore rispetto a quanto necessario per l’utilizzazione principale; oppure
+- b. per l’utilizzazione accessoria è costruita una presa d’acqua supplementare.
+
+<sup>3</sup> Oltre agli impianti secondo il capoverso 1 sono esclusi dai limiti inferiori di cui agli articoli 26 capoverso 1 e 29*a* capoverso 1 lettere a e b LEne gli impianti nei quali sono o sono state realizzate misure di risanamento di cui all’articolo 83*a* della legge federale del 24 gennaio 1991[^11] sulla protezione delle acque (LPAc) o all’articolo 10 della legge federale del 21 giugno 1991[^12] sulla pesca (LFSP), sempre che gli ampliamenti o i rinnovamenti non causino nuovo o ulteriore pregiudizio sul piano ecologico.
 
 ###### Art. 10 Consumo proprio
 
-Per il consumo proprio e il raggruppamento ai fini del consumo proprio si applicano le disposizioni del capitolo 4 sezione 2 OEn[^14].
+Per il consumo proprio e il raggruppamento ai fini del consumo proprio si applicano le disposizioni del capitolo 4 sezione 2 OEn[^13].
 
 # Capitolo 2: Sistema di rimunerazione per l’immissione di elettricità
 
@@ -148,7 +149,7 @@ Per il consumo proprio e il raggruppamento ai fini del consumo proprio si applic
 
 ###### Art. 11 Requisiti generali
 
-Le condizioni di raccordo di cui all’articolo 10 OEn[^15] e la determinazione della quantità di elettricità da rimunerare secondo l’articolo 11 OEn si applicano per analogia anche ai gestori di impianti nel sistema di rimunerazione per l’immissione di elettricità.
+Le condizioni di raccordo di cui all’articolo 10 OEn[^14] e la determinazione della quantità di elettricità da rimunerare secondo l’articolo 11 OEn si applicano per analogia anche ai gestori di impianti nel sistema di rimunerazione per l’immissione di elettricità.
 
 ###### Art. 12 Garanzia di origine e plusvalore ecologico
 
@@ -168,9 +169,9 @@ Al sistema di rimunerazione per l’immissione di elettricità possono partecipa
 
 <sup>2</sup> I gestori di impianti con una potenza a partire da 500 kW che ricevono già una rimunerazione secondo il diritto anteriore devono passare alla commercializzazione diretta.
 
-<sup>3</sup> Tutti i gestori possono passare alla commercializzazione diretta in ogni momento, rispettando un termine di notifica di un mese, per la fine di un trimestre. Il ritorno all’immissione in rete al prezzo di mercato di riferimento è escluso.[^16]
+<sup>3</sup> Tutti i gestori possono passare alla commercializzazione diretta in ogni momento, rispettando un termine di notifica di un mese, per la fine di un trimestre. Il ritorno all’immissione in rete al prezzo di mercato di riferimento è escluso.[^15]
 
-###### Art. 15[^17] Prezzo di mercato di riferimento
+###### Art. 15[^16] Prezzo di mercato di riferimento
 
 <sup>1</sup> Il prezzo di mercato di riferimento per l’elettricità prodotta da impianti fotovoltaici, idroelettrici, a biomassa, eolici e geotermici corrisponde alla media dei prezzi determinati alla borsa elettrica per il giorno successivo per la regione di mercato svizzera, ponderati in base all’effettiva immissione in rete ogni quarto d’ora degli impianti di ciascuna tecnologia sottoposti a una misurazione del profilo di carico.
 
@@ -188,9 +189,9 @@ Al sistema di rimunerazione per l’immissione di elettricità possono partecipa
 
 <sup>3</sup> I tassi di rimunerazione vengono verificati periodicamente e adeguati in caso di modifica importante delle circostanze.
 
-<sup>4</sup> Per i gestori di impianti assoggettati all’imposta secondo gli articoli 10–13 della legge del 12 giugno 2009[^18] sull’IVA (LIVA), il premio per l’immissione in rete si riduce del fattore calcolato come segue, in base all’aliquota normale vigente secondo l’articolo 25 capoverso 1 LIVA e arrotondato alla quarta cifra decimale:
+<sup>4</sup> Per i gestori di impianti assoggettati all’imposta secondo gli articoli 10–13 della legge del 12 giugno 2009[^17] sull’IVA (LIVA), il premio per l’immissione in rete si riduce del fattore calcolato come segue, in base all’aliquota normale vigente secondo l’articolo 25 capoverso 1 LIVA e arrotondato alla quarta cifra decimale:
 
-[Bild].[^19]
+[Bild].[^18]
 
 ###### Art. 17 Durata della rimunerazione e requisiti minimi
 
@@ -239,7 +240,7 @@ Gli impianti nella lista d’attesa per le altre tecnologie di produzione sono p
 
 <sup>1</sup> Se sussistono presumibilmente i requisiti per il diritto e vi sono a disposizione risorse sufficienti, l’organo d’esecuzione garantisce la partecipazione dell’impianto al sistema di rimunerazione per l’immissione di elettricità con una decisione di principio.
 
-<sup>2</sup> ...[^20]
+<sup>2</sup> ...[^19]
 
 ###### Art. 23 Stato di avanzamento del progetto, messa in esercizio e obbligo di notifica
 
@@ -247,9 +248,9 @@ Gli impianti nella lista d’attesa per le altre tecnologie di produzione sono p
 
 <sup>2</sup> Gli stati di avanzamento del progetto e la messa in esercizio nonché i relativi termini sono determinati negli allegati 1.1–1.5.
 
-<sup>2bis</sup> I termini per gli stati di avanzamento del progetto e la messa in esercizio sono sospesi per la durata delle procedure di ricorso concernenti la pianificazione, concessione o costruzione.[^21]
+<sup>2bis</sup> I termini per gli stati di avanzamento del progetto e la messa in esercizio sono sospesi per la durata delle procedure di ricorso concernenti la pianificazione, concessione o costruzione.[^20]
 
-<sup>3</sup> Se il richiedente non è in grado di rispettare i termini per gli stati di avanzamento del progetto e la messa in esercizio per ragioni a lui non imputabili, su richiesta l’organo d’esecuzione può prorogarli al massimo della durata equivalente al termine previsto. La domanda va presentata per scritto entro la scadenza di questo termine.[^22]
+<sup>3</sup> Se il richiedente non è in grado di rispettare i termini per gli stati di avanzamento del progetto e la messa in esercizio per ragioni a lui non imputabili, su richiesta l’organo d’esecuzione può prorogarli al massimo della durata equivalente al termine previsto. La domanda va presentata per scritto entro la scadenza di questo termine.[^21]
 
 <sup>4</sup> Il richiedente è tenuto a notificare per scritto, di volta in volta entro due settimane, gli stati di avanzamento del progetto raggiunti.
 
@@ -277,7 +278,7 @@ L’organo d’esecuzione revoca la garanzia di cui all’articolo 22 e respinge
 
 ## Sezione 5: Esercizio in corso, esclusione e uscita
 
-###### Art. 25 Versamento e restituzione della rimunerazione[^23]
+###### Art. 25 Versamento e restituzione della rimunerazione[^22]
 
 <sup>1</sup>
 
@@ -290,28 +291,28 @@ L’organo d’esecuzione versa trimestralmente:
 
 <sup>3</sup> L’organo d’esecuzione esige dal gestore la restituzione, senza interessi, degli importi versati in eccesso in rapporto all’effettiva produzione. Esso può anche computare tali importi nel periodo di pagamento successivo.
 
-<sup>4</sup> ...[^24]
+<sup>4</sup> ...[^23]
 
 <sup>5</sup> La rimunerazione viene versata fino al termine del mese intero nel quale scade la durata della rimunerazione.
 
-<sup>6</sup> Se il gestore non presenta entro i termini fissati e in forma integrale le informazioni necessarie per i versamenti di cui al capoverso 1, o se non riconosce le direttive del gruppo di bilancio per le energie rinnovabili approvate dall’UFE, il diritto alla rimunerazione decade fino al momento della presentazione di tali informazioni o del riconoscimento delle direttive.[^25]
+<sup>6</sup> Se il gestore non presenta entro i termini fissati e in forma integrale le informazioni necessarie per i versamenti di cui al capoverso 1, o se non riconosce le direttive del gruppo di bilancio per le energie rinnovabili approvate dall’UFE, il diritto alla rimunerazione decade fino al momento della presentazione di tali informazioni o del riconoscimento delle direttive.[^24]
 
-<sup>7</sup> ...[^26]
+<sup>7</sup> ...[^25]
 
-###### Art. 25a[^27] Fatturazione della parte eccedente
+###### Art. 25a[^26] Fatturazione della parte eccedente
 
 <sup>1</sup> Se il prezzo di mercato di riferimento è superiore al tasso di rimunerazione, l’organo d’esecuzione fattura trimestralmente ai gestori la parte eccedente.
 
 <sup>2</sup> Se i requisiti per il diritto o i requisiti minimi non sono rispettati, la parte eccedente viene fatturata anche per il periodo durante il quale essi non sono rispettati.
 
-###### Art. 25b[^28] Fatturazione dell’eccedenza di energia prelevata dalla rete
+###### Art. 25b[^27] Fatturazione dell’eccedenza di energia prelevata dalla rete
 
 Se un impianto preleva dalla rete più elettricità di quanta ne immetta, l’organo d’esecuzione addebita:
 
 - a. ai gestori di impianti nella commercializzazione diretta: il premio per l’immissione di elettricità;
 - b. ai gestori che immettono l’elettricità proveniente dai loro impianti al prezzo di mercato di riferimento: il premio per l’immissione di elettricità e il prezzo di mercato di riferimento.
 
-###### Art. 26[^29] Indennità di gestione
+###### Art. 26[^28] Indennità di gestione
 
 <sup>1</sup> I produttori nella commercializzazione diretta ricevono trimestralmente dall’organo d’esecuzione per ogni kWh di elettricità immessa in rete un’indennità di gestione, composta da una quota fissa per i costi di commercializzazione e da una quota variabile per i costi dell’energia di compensazione.
 
@@ -331,7 +332,7 @@ L’importo di base ammonta a:
 - a. per gli impianti fotovoltaici ed eolici: 0,31 ct./kWh;
 - b. per gli impianti idroelettrici: 0,12 ct./kWh;
 - c. per gli IIR: 0,04 ct./kWh;
-- d. per i restanti impianti a biomassa: 0,12 ct./kWh.[^30]
+- d. per i restanti impianti a biomassa: 0,12 ct./kWh.[^29]
 
 ###### Art. 27 Obblighi del gruppo di bilancio per le energie rinnovabili e dei gestori di rete
 
@@ -349,7 +350,7 @@ L’importo di base ammonta a:
 
 <sup>3</sup> Negli impianti fotovoltaici il tasso di rimunerazione originario viene ridotto dalla messa in esercizio dell’ampliamento o del rinnovamento. Il nuovo tasso di rimunerazione si calcola sulla base del valore medio ponderato secondo la potenza tra il tasso di rimunerazione determinante al momento della prima messa in esercizio e il tasso di rimunerazione di 0 ct./kWh per l’ampliamento o il rinnovamento.
 
-<sup>4</sup> ...[^31]
+<sup>4</sup> ...[^30]
 
 <sup>5</sup> Nel caso delle piccole centrali idroelettriche e degli impianti a biomassa il tasso di rimunerazione originario viene ridotto proporzionalmente dalla messa in esercizio dell’ampliamento o del rinnovamento. Il calcolo del nuovo tasso di rimunerazione è retto dagli allegati 1.1 e 1.5.
 
@@ -357,9 +358,9 @@ L’importo di base ammonta a:
 
 ###### Art. 29 Conseguenze del mancato rispetto dei requisiti per il diritto o dei requisiti minimi
 
-<sup>1</sup> Per il periodo durante il quale i requisiti per il diritto o i requisiti minimi non sono rispettati, non sussiste alcun diritto al premio per l’immissione in rete. Se è previsto un periodo di valutazione, il diritto al premio per l’immissione in rete decade retroattivamente per l’intero periodo. La rimunerazione ottenuta in eccesso deve essere restituita all’organo d’esecuzione. Essa può essere compensata con future prestazioni.[^32]
+<sup>1</sup> Per il periodo durante il quale i requisiti per il diritto o i requisiti minimi non sono rispettati, non sussiste alcun diritto al premio per l’immissione in rete. Se è previsto un periodo di valutazione, il diritto al premio per l’immissione in rete decade retroattivamente per l’intero periodo. La rimunerazione ottenuta in eccesso deve essere restituita all’organo d’esecuzione. Essa può essere compensata con future prestazioni.[^31]
 
-<sup>2</sup> A partire dal momento in cui tutti i requisiti per il diritto o i requisiti minimi sono nuovamente soddisfatti sussiste di nuovo il diritto al premio per l’immissione in rete. Se è previsto un periodo di valutazione, il diritto sussiste per l’intero periodo in cui i requisiti sono stati nuovamente soddisfatti. Eventuali versamenti successivi non sono soggetti a interessi.[^33]
+<sup>2</sup> A partire dal momento in cui tutti i requisiti per il diritto o i requisiti minimi sono nuovamente soddisfatti sussiste di nuovo il diritto al premio per l’immissione in rete. Se è previsto un periodo di valutazione, il diritto sussiste per l’intero periodo in cui i requisiti sono stati nuovamente soddisfatti. Eventuali versamenti successivi non sono soggetti a interessi.[^32]
 
 <sup>3</sup> Se per il mancato rispetto dei requisiti per il diritto o dei requisiti minimi vi sono ragioni non imputabili al gestore, quest’ultimo può illustrare all’organo d’esecuzione le misure che intende adottare affinché tali requisiti siano nuovamente rispettati. L’organo d’esecuzione può concedergli un termine appropriato per l’attuazione delle pertinenti misure, eventualmente vincolandolo ad oneri. Sino allo scadere di questo termine sussiste il diritto al premio per l’immissione in rete, purché gli eventuali oneri siano soddisfatti.
 
@@ -371,20 +372,20 @@ L’importo di base ammonta a:
 
 L’organo d’esecuzione dispone l’esclusione di un gestore dal sistema di rimunerazione per l’immissione di elettricità, se i requisiti per il diritto o i requisiti minimi:
 
-- a.[^34] non sono rispettati ripetutamente e per tale ragione per tre anni civili consecutivi non sussisteva alcun diritto al premio per l’immissione in rete (art. 29 cpv. 1);
+- a.[^33] non sono rispettati ripetutamente e per tale ragione per tre anni civili consecutivi non sussisteva alcun diritto al premio per l’immissione in rete (art. 29 cpv. 1);
 - b. non sono rispettati nel corso di un intero anno civile dopo la scadenza del termine di cui all’articolo 29 capoverso 3.
 
-<sup>2</sup> Un’uscita dal sistema di rimunerazione per l’immissione di elettricità è possibile in ogni momento, rispettando un termine di disdetta di un mese, per la fine di un trimestre.[^35]
+<sup>2</sup> Un’uscita dal sistema di rimunerazione per l’immissione di elettricità è possibile in ogni momento, rispettando un termine di disdetta di un mese, per la fine di un trimestre.[^34]
 
 <sup>3</sup> Una nuova partecipazione al sistema di rimunerazione per l’immissione di elettricità è esclusa a seguito di un’esclusione o un’uscita.
 
-# Capitolo 2a:[^36] Premio di mercato fluttuante
+# Capitolo 2a:[^35] Premio di mercato fluttuante
 
 ## Sezione 1: Disposizioni generali
 
 ###### Art. 30a Requisiti generali
 
-Per quanto riguarda le condizioni di raccordo e l’elettricità da rimunerare, gli articoli 10 e 11 OEn[^37] si applicano anche ai gestori di impianti nel sistema dei premi di mercato fluttuanti.
+Per quanto riguarda le condizioni di raccordo e l’elettricità da rimunerare, gli articoli 10 e 11 OEn[^36] si applicano anche ai gestori di impianti nel sistema dei premi di mercato fluttuanti.
 
 ###### Art. 30a<sup>bis</sup> Ampliamenti o rinnovamenti successivi
 
@@ -434,9 +435,11 @@ La percentuale è la seguente:
 - a. per gli impianti idroelettrici: 5 per cento;
 - b. per gli impianti a biomassa ed eolici: 10 per cento.
 
+<sup>6</sup> Se a un impianto idroelettrico soggetto al sistema del premio di mercato fluttuante è applicabile la rimunerazione minima di cui all’articolo 15 capoverso 1<sup>bis</sup> LEne, per tale periodo vale come prezzo di mercato di riferimento la rimunerazione minima determinante di cui all’articolo 12 capoverso 1<sup>bis</sup> lettera d OEn[^37].[^38]
+
 ###### Art. 30a<sup>sexies</sup> Riduzione del premio di mercato fluttuante per i gestori soggetti ad IVA
 
-<sup>1</sup> Per i gestori di impianti assoggettati all’imposta secondo gli articoli 10–13 LIVA[^38], il premio di mercato fluttuante si riduce del fattore di cui all’articolo 16 capoverso 4.
+<sup>1</sup> Per i gestori di impianti assoggettati all’imposta secondo gli articoli 10–13 LIVA[^39], il premio di mercato fluttuante si riduce del fattore di cui all’articolo 16 capoverso 4.
 
 <sup>2</sup> Ciò non si applica ai gestori di impianti idroelettrici.
 
@@ -457,6 +460,8 @@ La percentuale è la seguente:
 <sup>4</sup> La rimunerazione viene versata fino al termine del mese intero nel quale scade la durata della rimunerazione.
 
 <sup>5</sup> Se il gestore non presenta entro i termini fissati e in forma integrale la notifica di messa in esercizio o le altre informazioni necessarie per i versamenti di cui al capoverso 1 o 2, non sussiste alcun diritto alla rimunerazione fino al momento della presentazione di tali informazioni.
+
+<sup>5bis</sup> Se il gestore non presenta entro i termini fissati e in forma integrale il conteggio dei costi di costruzione di cui all’articolo 30*c*<sup>quinquies</sup> capoverso 5, il bonus per la produzione elettrica invernale non sarà versato fino a quando non sarà presentato il conteggio dei costi di costruzione.[^40]
 
 <sup>6</sup> Se un impianto immette in rete meno elettricità rispetto alla quota di produzione rimunerata con il premio di mercato fluttuante, l’autorità competente rimunera il premio di mercato fluttuante solo per l’elettricità effettivamente immessa in rete.
 
@@ -510,7 +515,7 @@ Il rinnovamento di un impianto è considerato considerevole se:
 
 ###### Art. 30b<sup>ter</sup> Risorse disponibili e giorni di riferimento
 
-<sup>1</sup> Le risorse attribuite per il premio di mercato fluttuante per gli impianti idroelettrici (art. 36 cpv. 1 OEn[^39]) vengono impegnate ogni due anni. Il biennio inizia il 1° gennaio dell’anno in cui cade il giorno di riferimento.
+<sup>1</sup> Le risorse attribuite per il premio di mercato fluttuante per gli impianti idroelettrici (art. 36 cpv. 1 OEn[^41]) vengono impegnate ogni due anni. Il biennio inizia il 1° gennaio dell’anno in cui cade il giorno di riferimento.
 
 <sup>2</sup> Le domande devono essere presentate entro un giorno di riferimento che ricorre a cadenza biennale. I giorni di riferimento sono il 30 giugno di ogni anno civile pari, l’ultima volta il 30 giugno 2034.
 
@@ -602,19 +607,29 @@ Se l’impianto fotovoltaico soddisfa uno o più dei seguenti requisiti, l’imp
 
 - a. impianti integrati con un angolo di inclinazione di almeno 75 gradi che sono stati messi in esercizio a partire dal 1° gennaio 2022;
 - b. impianti annessi o isolati con un angolo di inclinazione di almeno 75 gradi che sono stati messi in esercizio a partire dal 1° gennaio 2023;
-- c. impianti fotovoltaici ubicati al di fuori delle zone edificabili, non annessi a un edificio né integrati al suo interno, purché abbiano una potenza minima di 150 kW e siano stati installati a un’altitudine di almeno 1500 m sul livello del mare;
+- c.[^42] impianti fotovoltaici di grandi dimensioni che dal 1° ottobre al 31 marzo (semestre invernale) hanno una resa elettrica invernale specifica superiore a 500 kWh per kW di potenza e sono stati messi in esercizio a partire dal 1° gennaio 2026 (bonus per la produzione elettrica invernale);
 - d. impianti fotovoltaici di grandi dimensioni su aree adibite permanentemente al parcheggio, finora non coperte (bonus per area di parcheggio).
+
+<sup>2bis</sup> La resa elettrica invernale specifica è la resa elettrica di un impianto per kW di potenza nel semestre invernale.[^43]
 
 <sup>3</sup> Se solo parti di un impianto soddisfano i requisiti per un bonus, i bonus sono concessi pro rata rispetto alle quote della potenza.
 
+<sup>3bis</sup> I requisiti per il bonus per la produzione elettrica invernale sono considerati soddisfatti per l’intero periodo di rimunerazione se nei primi tre semestri invernali completi un impianto ha in media una resa elettrica invernale specifica superiore a 500 kWh per kW di potenza. Il diritto al bonus per la produzione elettrica invernale sussiste tuttavia solo nei semestri invernali in cui l’impianto raggiunge una maggiore resa elettrica invernale specifica.[^44]
+
+<sup>3ter</sup> Gli impianti che ricevono un bonus per la produzione elettrica invernale non hanno diritto al bonus per l’angolo d’inclinazione. Se dopo i primi tre semestri invernali completi i requisiti per il diritto al bonus per la produzione elettrica invernale non sono soddisfatti o se il gestore rinuncia a tale bonus, un eventuale diritto a un bonus per l’angolo d’inclinazione può essere fatto valere retroattivamente. La rinuncia deve essere notificata all’organo d’esecuzione entro un mese dalla ricezione della comunicazione che attesta il soddisfacimento dei requisiti per il diritto al bonus per la produzione elettrica invernale.[^45]
+
 <sup>4</sup>
 
-L’ammontare dei bonus è il seguente:
+L’ammontare dei bonus per kWh è il seguente:
 
-- a. per il bonus per l’angolo d’inclinazione per gli impianti integrati: 2,2 ct./kWh;
-- b. per il bonus per l’angolo d’inclinazione per gli impianti annessi e isolati: 1 ct./kWh;
-- c. per il bonus per l’altitudine: 0,7 ct./kWh;
-- d. per il bonus per area di parcheggio: 1 ct./kWh.
+- a. bonus per l’angolo d’inclinazione per gli impianti integrati: 2,2 ct.;
+- b. bonus per l’angolo d’inclinazione per gli impianti annessi e isolati: 1 ct.;
+- c. bonus per la produzione elettrica invernale: 17,5 ct. moltiplicato per la maggiore resa elettrica invernale specifica diviso per la resa elettrica invernale specifica complessiva;
+- d. bonus per area di parcheggio: 1 ct.[^46]
+
+<sup>4bis</sup> La maggiore resa elettrica invernale specifica è la resa elettrica di un impianto per kW di potenza nel semestre invernale che supera 500 kWh per kW di potenza.[^47]
+
+<sup>4ter</sup> Il bonus per la produzione elettrica invernale è accordato solo per l’elettricità immessa nel semestre invernale. È calcolato e versato al più tardi nel terzo trimestre di ogni anno per il semestre invernale precedente.[^48]
 
 <sup>5</sup> Per gli impianti fotovoltaici che vengono realizzati al di fuori di zone edificabili e soddisfano determinati ulteriori criteri è possibile effettuare aste speciali separate.
 
@@ -650,15 +665,21 @@ Esso rilascia un’aggiudicazione per le offerte che:
 
 <sup>3</sup> Se la potenza totale delle offerte che soddisfano le condizioni di partecipazione è inferiore al volume d’asta stabilito dal bando, il volume d’asta viene automaticamente ridotto a posteriori al 90 per cento di tale potenza offerta.
 
-###### Art. 30c<sup>quinquies</sup> Termine, proroga e notifica di messa in esercizio
+<sup>4</sup> Se per un impianto viene richiesto un bonus per la produzione elettrica invernale, unitamente all’offerta deve essere presentata una simulazione della produzione elettrica prevista, che dimostri che l’impianto soddisfa presumibilmente i requisiti per ottenere il bonus.[^49]
+
+###### Art. 30c<sup>quinquies</sup> Termine di messa in esercizio, proroga e obblighi di notifica[^50]
 
 <sup>1</sup> L’impianto deve essere messo in esercizio al più tardi 24 mesi dopo che l’aggiudicazione è passata in giudicato.
+
+<sup>1bis</sup> Gli impianti non annessi a un edificio né integrati al suo interno devono essere messi in esercizio al più tardi 48 mesi dopo che l’aggiudicazione è passata in giudicato.[^51]
 
 <sup>2</sup> Se il richiedente non è in grado di rispettare il termine per la messa in esercizio per ragioni a lui non imputabili, l’organo d’esecuzione può prorogarlo su richiesta. La domanda va presentata per scritto entro la scadenza del termine.
 
 <sup>3</sup> La messa in esercizio deve essere notificata all’organo d’esecuzione al più tardi un mese dalla messa in esercizio.
 
 <sup>4</sup> La notifica di messa in esercizio deve contenere le indicazioni e i documenti di cui all’allegato 2.1 numero 4.2.
+
+<sup>5</sup> Nel caso di impianti per i quali viene richiesto il bonus per la produzione elettrica invernale, dopo il primo anno d’esercizio completo deve essere presentato all’organo d’esecuzione un conteggio dettagliato dei costi di costruzione.[^52]
 
 ###### Art. 30c<sup>sexies</sup> Decisione
 
@@ -776,18 +797,18 @@ L’organo d’esecuzione revoca la garanzia di cui all’articolo 30*d*<sup>sex
 
 <sup>3</sup> Per ampliamenti e rinnovamenti considerevoli, il tasso di rimunerazione è pari al 75 per cento dei tassi di rimunerazione di cui all’allegato 6.3.
 
-###### Art. 30e<sup>ter</sup> Misura considerevole dell’ampliamento o del rinnovamento
+###### Art. 30e<sup>ter</sup>[^53] Misura considerevole dell’ampliamento o del rinnovamento
 
 <sup>1</sup> L’ampliamento di un impianto di produzione di biogas o di una centrale elettrica a legna è considerato considerevole quando mediante misure costruttive la produzione di elettricità annua rapportata alla media degli ultimi tre anni d’esercizio completi prima della messa in esercizio dell’ampliamento viene aumentata almeno del 25 per cento o di 500 000 kWh.
 
-<sup>2</sup> Il rinnovamento di un impianto di produzione di biogas o di una centrale elettrica a legna è considerato considerevole quando i costi d’investimento computabili del rinnovamento raggiungono almeno l’importo di 200 000 franchi.
+<sup>2</sup> Il rinnovamento di un impianto di produzione di biogas o di una centrale elettrica a legna è considerato considerevole quando i costi d’investimento computabili del rinnovamento raggiungono almeno 200 000 franchi. I costi d’investimento computabili sono determinati secondo l’articolo 61 capoversi 1–3 e l’allegato 2.3 numeri 2.4 o 3.4.
 
 ###### Art. 30e<sup>quater</sup> Quota dell’elettricità da rimunerare in caso di ampliamenti e rinnovamenti considerevoli
 
 In caso di ampliamenti e rinnovamenti considerevoli, la quota della produzione netta dell’impianto rimunerata con il premio di mercato fluttuante è determinata come segue:
 
 - a. in caso di ampliamenti considerevoli: dal rapporto tra la produzione supplementare ottenuta a seguito dell’ampliamento e la produzione complessiva dopo l’ampliamento;
-- b. in caso di rinnovamenti considerevoli: dal rapporto tra i costi di investimento computabili sostenuti per il rinnovamento e i costi di investimento per un nuovo impianto di riferimento.
+- b.[^54] in caso di rinnovamenti considerevoli: dal rapporto tra i costi d’investimento computabili sostenuti per il rinnovamento e i costi d’investimento per un nuovo impianto di riferimento; i costi d’investimento computabili sono determinati secondo l’articolo 61 capoversi 1–3 e l’allegato 2.3 numeri 2.4 o 3.4.
 
 ###### Art. 30e<sup>quinquies</sup> Ordine di presa in considerazione
 
@@ -832,7 +853,7 @@ Se sussistono presumibilmente i requisiti per il diritto e vi sono a disposizion
 La notifica di messa in esercizio deve contenere almeno le indicazioni e i documenti seguenti:
 
 - a. la data di messa in esercizio;
-- b. la certificazione dei dati dell’impianto secondo l’articolo 2 capoverso 2 dell’ordinanza del DATEC del 1° novembre 2017[^40] sulla garanzia di origine e l’etichettatura dell’elettricità (OGOE);
+- b. la certificazione dei dati dell’impianto secondo l’articolo 2 capoverso 2 dell’ordinanza del DATEC del 1° novembre 2017[^55] sulla garanzia di origine e l’etichettatura dell’elettricità (OGOE);
 - c. eventuali modifiche rispetto alle indicazioni fornite nella domanda.
 
 ###### Art. 30e<sup>undecies</sup> Decisione
@@ -859,19 +880,19 @@ L’organo d’esecuzione revoca la garanzia di cui all’articolo 30*e*<sup>nov
 - b. la messa in esercizio non avviene entro il termine stabilito;
 - c. l’ubicazione dell’impianto non corrisponde all’ubicazione indicata nella domanda.
 
-# Capitolo 3: Disposizioni generali sui contributi di progettazione, sulla rimunerazione unica e sui contributi d’investimento[^41]
+# Capitolo 3: Disposizioni generali sui contributi di progettazione, sulla rimunerazione unica e sui contributi d’investimento[^56]
 
 ###### Art. 31 Esclusione del contributo d’investimento
 
-<sup>1</sup> Fintantoché un gestore ottiene per un impianto un finanziamento dei costi supplementari secondo l’articolo 73 capoverso 4 LEne, una rimunerazione per l’immissione in rete di elettricità o un premio di mercato fluttuante, non è possibile accordargli né un contributo di progettazione né una rimunerazione unica né un contributo d’investimento.[^42]
+<sup>1</sup> Fintantoché un gestore ottiene per un impianto un finanziamento dei costi supplementari secondo l’articolo 73 capoverso 4 LEne, una rimunerazione per l’immissione in rete di elettricità o un premio di mercato fluttuante, non è possibile accordargli né un contributo di progettazione né una rimunerazione unica né un contributo d’investimento.[^57]
 
-<sup>2</sup> Se un gestore ha già partecipato con una parte del suo impianto fotovoltaico al sistema di rimunerazione per l’immissione di elettricità, per questa parte dell’impianto non può chiedere una rimunerazione unica.[^43]
+<sup>2</sup> Se un gestore ha già partecipato con una parte del suo impianto fotovoltaico al sistema di rimunerazione per l’immissione di elettricità, per questa parte dell’impianto non può chiedere una rimunerazione unica.[^58]
 
-###### Art. 32[^44] Autorizzazione di inizio anticipato dei lavori
+###### Art. 32[^59] Autorizzazione di inizio anticipato dei lavori
 
-L’autorità competente può autorizzare l’inizio anticipato dei lavori negli impianti idroelettrici, a biomassa e geotermici, se attendere la garanzia di principio comporte-rebbe gravi inconvenienti. L’autorizzazione non dà alcun diritto a un contributo d’investimento.
+L’autorità competente può autorizzare l’inizio anticipato dei lavori negli impianti idroelettrici, a biomassa e geotermici, se attendere la garanzia di principio comporterebbe gravi inconvenienti. L’autorizzazione non dà alcun diritto a un contributo d’investimento.
 
-###### Art. 33[^45] Requisiti relativi all’esercizio e al funzionamento degli impianti
+###### Art. 33[^60] Requisiti relativi all’esercizio e al funzionamento degli impianti
 
 <sup>1</sup>
 
@@ -885,17 +906,17 @@ Un impianto per il quale sono stati versati una rimunerazione unica o un contrib
 
 <sup>3</sup> I gestori di impianti fotovoltaici ai quali è stata accordata una rimunerazione unica ai sensi dell’articolo 25 capoverso 3 LEne (rimunerazione unica elevata) non possono fare uso del consumo proprio secondo l’articolo 16 LEne per almeno 20 anni dalla messa in esercizio dell’impianto.
 
-###### Art. 34 Restituzione dei contributi di progettazione, della rimunerazione unica e dei contributi d’investimento[^46]
+###### Art. 34 Restituzione dei contributi di progettazione, della rimunerazione unica e dei contributi d’investimento[^61]
 
-<sup>1</sup> Per la restituzione dei contributi di progettazione, della rimunerazione unica e dei contributi d’investimento si applicano per analogia gli articoli 28–30 della legge del 5 ottobre 1990[^47] sui sussidi.[^48]
+<sup>1</sup> Per la restituzione dei contributi di progettazione, della rimunerazione unica e dei contributi d’investimento si applicano per analogia gli articoli 28–30 della legge del 5 ottobre 1990[^62] sui sussidi.[^63]
 
-<sup>1bis</sup> Viene richiesta la restituzione del contributo di progettazione se un nuovo impianto o un ampliamento considerevole di un impianto non viene realizzato nonostante l’ottenimento di una licenza di costruzione.[^49]
+<sup>1bis</sup> Viene richiesta la restituzione del contributo di progettazione se un nuovo impianto o un ampliamento considerevole di un impianto non viene realizzato nonostante l’ottenimento di una licenza di costruzione.[^64]
 
 <sup>2</sup> La restituzione della rimunerazione unica o dei contributi d’investimento è richiesta interamente o parzialmente in particolare se non sussistono o non sussistono più i requisiti relativi all’esercizio e al funzionamento secondo l’articolo 33.
 
 <sup>3</sup> Viene inoltre richiesta la restituzione intera o parziale della rimunerazione unica o dei contributi d’investimento se le condizioni del mercato dell’energia determinano una redditività eccessiva.
 
-###### Art. 34a[^50] Restituzione dei contributi d’investimento per progetti di prospezione o sfruttamento di serbatoi geotermici
+###### Art. 34a[^65] Restituzione dei contributi d’investimento per progetti di prospezione o sfruttamento di serbatoi geotermici
 
 <sup>1</sup> Qualora un progetto di prospezione o sfruttamento di un serbatoio geotermico sia utilizzato per altri scopi e permetta di conseguire un utile, l’UFE può disporre la restituzione parziale o totale dei contributi d’investimento versati.
 
@@ -907,11 +928,11 @@ Prima di un utilizzo per altri scopi o di un’alienazione l’UFE deve essere i
 - b. i rapporti di proprietà e i responsabili;
 - c. eventuali utili e il relativo ammontare.
 
-###### Art. 35[^51] Termine di attesa
+###### Art. 35[^66] Termine di attesa
 
-Se per la costruzione di un nuovo impianto fotovoltaico o per l’ampliamento considerevole di un impianto fotovoltaico è stata accordata una rimunerazione unica elevata, deve trascorrere almeno un anno dalla messa in esercizio di questo impianto o ampliamento per mettere in esercizio sullo stesso fondo un altro impianto fotovoltaico senza consumo proprio o un ampliamento considerevole di un tale impianto e poter chiedere una rimunerazione unica elevata.
+Se per la costruzione di un nuovo impianto fotovoltaico o per l’ampliamento considerevole di un impianto fotovoltaico è stata accordata una rimunerazione unica elevata secondo l’allegato 2.1 numero 2.10, deve trascorrere almeno un anno dalla messa in esercizio di questo impianto o ampliamento per mettere in esercizio sullo stesso fondo un altro impianto fotovoltaico senza consumo proprio o un ampliamento considerevole di un tale impianto e poter chiedere una rimunerazione unica elevata.
 
-# Capitolo 3a:[^52] Contributi di progettazione
+# Capitolo 3a:[^67] Contributi di progettazione
 
 ## Sezione 1: Disposizioni generali
 
@@ -1029,7 +1050,7 @@ Per il calcolo del contributo di progettazione sono computabili i costi di proge
 
 ## Sezione 1: Disposizioni generali
 
-###### Art. 36[^53] Dimensione minima per il versamento di una rimunerazione unica
+###### Art. 36[^68] Dimensione minima per il versamento di una rimunerazione unica
 
 Una rimunerazione unica viene versata per gli impianti fotovoltaici con una potenza di almeno 2 kW.
 
@@ -1037,27 +1058,29 @@ Una rimunerazione unica viene versata per gli impianti fotovoltaici con una pote
 
 Un impianto è considerato ampliato o rinnovato in misura considerevole se la potenza dell’impianto è stata aumentata di almeno 2 kW a seguito dell’ampliamento o del rinnovamento.
 
-###### Art. 38 Calcolo della rimunerazione unica e degli importi[^54]
+###### Art. 38 Calcolo della rimunerazione unica e degli importi[^69]
 
 <sup>1</sup> La rimunerazione unica è composta di un contributo di base e di un contributo legato alla potenza.
 
-<sup>1bis</sup> Il contributo legato alla potenza è aumentato di uno o più bonus se sono soddisfatti i requisiti di cui all’articolo 30*c* capoverso 2.[^55]
+<sup>1bis</sup> Il contributo legato alla potenza è aumentato di uno o più bonus se sono soddisfatti i requisiti di cui all’articolo 30*c* capoverso 2.[^70]
 
-<sup>1ter</sup> Se solo parti di un impianto soddisfano i requisiti per un bonus, i bonus sono concessi soltanto per la potenza di tali parti.[^56]
+<sup>1ter</sup> Se solo parti di un impianto soddisfano i requisiti per un bonus, i bonus sono concessi soltanto per la potenza di tali parti.[^71]
 
-<sup>1quater</sup> ...[^57]
+<sup>1quater</sup> Gli impianti che ricevono un bonus per la produzione elettrica invernale non hanno diritto al bonus per l’angolo d’inclinazione.[^72]
+
+<sup>1quinquies</sup> Il bonus per la produzione elettrica invernale viene concesso solo dopo il terzo semestre invernale completo. Se in quel momento i requisiti per il bonus per la produzione elettrica invernale non sono soddisfatti o il gestore rinuncia entro un mese dalla ricezione della comunicazione che attesta il soddisfacimento di tali requisiti, può essere fatto valere un eventuale diritto a un bonus per l’angolo d’inclinazione.[^73]
 
 <sup>2</sup> Gli importi sono determinati nell’allegato 2.1. Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) li verifica annualmente. In caso di mutamento considerevole delle circostanze esso presenta al Consiglio federale una proposta di adeguamento degli importi.
 
-<sup>3</sup> Per gli impianti fotovoltaici di grandi dimensioni che sono stati messi in esercizio dopo il 1° gennaio 2013 e fino al 31 marzo 2025 valgono gli importi per gli impianti annessi e isolati, anche se essi appartengono alla categoria degli impianti integrati.[^58]
+<sup>3</sup> Per gli impianti fotovoltaici di grandi dimensioni che sono stati messi in esercizio dopo il 1° gennaio 2013 e fino al 31 marzo 2025 valgono gli importi per gli impianti annessi e isolati, anche se essi appartengono alla categoria degli impianti integrati.[^74]
 
 <sup>4</sup> Per gli ampliamenti o i rinnovamenti considerevoli viene versato soltanto un contributo legato alla potenza equivalente all’aumento della potenza raggiunta con l’ampliamento o il rinnovamento. Non viene versato alcun contributo di base.
 
-<sup>5</sup> Se un impianto viene ampliato già prima dell’ottenimento della rimunerazione unica, il contributo di base viene versato per l’elemento dell’impianto messo in esercizio per primo e il contributo legato alla potenza in funzione della data di messa in esercizio dei singoli elementi dell’impianto.[^59]
+<sup>5</sup> Se un impianto viene ampliato già prima dell’ottenimento della rimunerazione unica, il contributo di base viene versato per l’elemento dell’impianto messo in esercizio per primo e il contributo legato alla potenza in funzione della data di messa in esercizio dei singoli elementi dell’impianto.[^75]
 
 <sup>6</sup> Nel caso di un impianto costituito da più campi fotovoltaici che rientrano in diverse categorie di impianti secondo l’articolo 6, il contributo di base è calcolato sulla scorta del valore medio degli importi ponderato in base alla potenza e il contributo legato alla potenza in funzione degli elementi della potenza per categoria.
 
-###### Art. 38a[^60] Determinazione della rimunerazione unica tramite aste
+###### Art. 38a[^76] Determinazione della rimunerazione unica tramite aste
 
 <sup>1</sup> Per i progetti di costruzione di nuovi impianti fotovoltaici senza consumo proprio a partire da una potenza di 150 kW l’ammontare della rimunerazione unica è fissata tramite aste.
 
@@ -1065,13 +1088,17 @@ Un impianto è considerato ampliato o rinnovato in misura considerevole se la po
 
 <sup>3</sup> La rimunerazione unica fissata tramite aste è costituita da un contributo legato alla potenza per ogni kW di potenza installata.
 
-<sup>4</sup> L’importo indicato nell’offerta è aumentato di uno o più bonus se sono soddisfatti i requisiti di cui all’articolo 30*c* capoverso 2.[^61]
+<sup>4</sup> L’importo indicato nell’offerta è aumentato di uno o più bonus se sono soddisfatti i requisiti di cui all’articolo 30*c* capoverso 2.[^77]
 
-<sup>5</sup> L’ammontare dei bonus è fissato nell’allegato 2.1 numero 2.7.[^62]
+<sup>4bis</sup> Gli impianti che ricevono un bonus per la produzione elettrica invernale non hanno diritto al bonus per l’angolo d’inclinazione.[^78]
 
-<sup>6</sup> Se solo parti di un impianto soddisfano i requisiti per un bonus, i bonus sono concessi soltanto per la potenza di tali parti.[^63]
+<sup>5</sup> L’ammontare dei bonus è fissato nell’allegato 2.1 numero 2.7.[^79]
 
-###### Art. 38b[^64] Principio per la fissazione della rimunerazione unica per gli impianti secondo l’articolo 71a LEne
+<sup>5bis</sup> Il bonus per la produzione elettrica invernale viene concesso solo dopo il terzo semestre invernale completo. Se in quel momento i requisiti per il bonus per la produzione elettrica invernale non sono soddisfatti o il gestore rinuncia entro un mese dalla ricezione della comunicazione che attesta il soddisfacimento di tali requisiti, può essere fatto valere un eventuale diritto a un bonus per l’angolo d’inclinazione.[^80]
+
+<sup>6</sup> Se solo parti di un impianto soddisfano i requisiti per un bonus, i bonus sono concessi soltanto per la potenza di tali parti.[^81]
+
+###### Art. 38b[^82] Principio per la fissazione della rimunerazione unica per gli impianti secondo l’articolo 71a LEne
 
 La rimunerazione unica per gli impianti di cui all’articolo 71*a* capoverso 2 LEne corrisponde ai costi scoperti, ma al massimo al 60 per cento dei costi d’investimento computabili.
 
@@ -1079,7 +1106,7 @@ La rimunerazione unica per gli impianti di cui all’articolo 71*a* capoverso 2 
 
 ###### Art. 39 Ordine di presa in considerazione
 
-<sup>1</sup> Determinante ai fini della presa in considerazione di una domanda è la data di presentazione.[^65]
+<sup>1</sup> Determinante ai fini della presa in considerazione di una domanda è la data di presentazione.[^83]
 
 <sup>2</sup> Se non tutte le domande presentate lo stesso giorno possono essere prese in considerazione, si prendono dapprima in considerazione i progetti degli impianti con la maggiore potenza supplementare.
 
@@ -1119,18 +1146,19 @@ Se l’impianto soddisfa i requisiti per il diritto e vi sono a disposizione suf
 
 <sup>3</sup> Se dopo la presentazione della domanda la categoria o la potenza dell’impianto progettato subiscono modifiche, il richiedente è tenuto a comunicarlo immediatamente all’organo d’esecuzione.
 
-###### Art. 44[^66] Garanzia di principio
+###### Art. 44[^84] Garanzia di principio
 
 Se sussistono presumibilmente i requisiti per il diritto e vi sono sufficienti risorse a disposizione, l’organo d’esecuzione garantisce la rimunerazione unica con una decisione di principio.
 
-###### Art. 45 Termine e notifica di messa in esercizio
+###### Art. 45 Termine per la messa in esercizio, proroga e obblighi di notifica[^85]
 
 <sup>1</sup>
 
 L’impianto deve essere messo in esercizio al più tardi:
 
 - a. 12 mesi dopo la garanzia di principio di cui all’articolo 44;
-- b. 6 anni dopo la garanzia di principio di cui all’articolo 44, se per la costruzione dell’impianto è necessario modificare le basi pianificatorie.[^67]
+- b. 6 anni dopo la garanzia di principio di cui all’articolo 44, se per la costruzione dell’impianto è necessario modificare le basi pianificatorie;
+- c.[^86] 48 mesi dopo la garanzia di principio di cui all’articolo 44, se l’impianto non è annesso a un edificio né integrato al suo interno.[^87]
 
 <sup>2</sup> La messa in esercizio deve essere notificata all’organo d’esecuzione al più tardi tre mesi dalla messa in esercizio.
 
@@ -1138,9 +1166,11 @@ L’impianto deve essere messo in esercizio al più tardi:
 
 <sup>4</sup> Se per ragioni non imputabili al richiedente il termine per la messa in esercizio non può essere rispettato, l’organo d’esecuzione può prorogarlo su richiesta. La richiesta deve essere presentata prima della scadenza del termine.
 
+<sup>5</sup> Nel caso di impianti per i quali viene richiesto il bonus per la produzione elettrica invernale, dopo il primo anno d’esercizio completo deve essere presentato all’organo d’esecuzione un conteggio dettagliato dei costi di costruzione.[^88]
+
 ###### Art. 46 Decisione
 
-<sup>1</sup> Se anche dopo la messa in esercizio l’impianto soddisfa i requisiti per il diritto, dopo la ricezione della notifica completa di messa in esercizio l’organo d’esecuzione stabilisce sulla base dei dati autenticati dell’impianto nell’ambito delle garanzie di origine l’ammontare della rimunerazione unica.[^68]
+<sup>1</sup> Se anche dopo la messa in esercizio l’impianto soddisfa i requisiti per il diritto, dopo la ricezione della notifica completa di messa in esercizio l’organo d’esecuzione stabilisce sulla base dei dati autenticati dell’impianto nell’ambito delle garanzie di origine l’ammontare della rimunerazione unica.[^89]
 
 <sup>2</sup> Se un richiedente per il cui impianto sussistono risorse sufficienti ha messo in esercizio il proprio impianto prima che gli fosse accordata la rimunerazione unica con una decisione di principio, l’organo d’esecuzione emana direttamente una decisione secondo il capoverso 1, allorquando la persona in questione ha presentato la notifica completa di messa in esercizio.
 
@@ -1154,32 +1184,40 @@ L’organo d’esecuzione revoca la garanzia di cui all’articolo 44 e respinge
 
 <sup>4</sup> Esso può revocare la garanzia di principio di cui all’articolo 44 anche nel caso in cui la messa in esercizio non gli è stata notificata entro i tre mesi successivi.
 
-## Sezione 5:[^69] Aste per la rimunerazione unica
+###### Art. 46a[^90] Calcolo della resa elettrica invernale specifica e versamento del bonus per la produzione elettrica invernale
 
-###### Art. 46a[^70] Competenze e condizioni di partecipazione
+<sup>1</sup> Se è stato presentato il conteggio dei costi di costruzione conformemente all’articolo 45 capoverso 5, dopo il terzo trimestre invernale completo l’organo d’esecuzione calcola la resa elettrica invernale specifica media.
+
+<sup>2</sup> Sulla base della resa elettrica invernale specifica media, l’organo d’esecuzione calcola il bonus per la produzione elettrica invernale e lo versa al gestore.
+
+## Sezione 5:[^91] Aste per la rimunerazione unica
+
+###### Art. 46b[^92] Competenze e condizioni di partecipazione
 
 Le competenze e le condizioni di partecipazione sono disciplinate dagli articoli 30*c*<sup>bis</sup> e 30*c*<sup>ter</sup>.
 
-###### Art. 46b[^71]
-
 ###### Art. 46c Procedura d’asta
 
-<sup>1</sup> L’organo d’esecuzione rende note nel bando le condizioni d’asta, incluse le indicazioni e i documenti da presentare unitamente all’offerta.[^72]
+<sup>1</sup> L’organo d’esecuzione rende note nel bando le condizioni d’asta, incluse le indicazioni e i documenti da presentare unitamente all’offerta.[^93]
 
 <sup>2</sup>
 
 Esso rilascia un’aggiudicazione per le offerte:
 
-- a.[^73] che soddisfano le condizioni d’asta e le condizioni di partecipazione;
+- a.[^94] che soddisfano le condizioni d’asta e le condizioni di partecipazione;
 - b. che presentano il tasso più conveniente per kW di potenza;
 - c. che rientrano nel volume d’asta stabilito dal bando; e
-- d.[^74] ...
+- d.[^95] ...
 
 <sup>3</sup> Se la potenza totale delle offerte che soddisfano le condizioni di partecipazione è inferiore al volume d’asta stabilito dal bando, il volume d’asta viene automaticamente ridotto a posteriori al 90 per cento di tale potenza offerta.
 
-###### Art. 46d Termine e notifica di messa in esercizio
+<sup>4</sup> Se per un impianto viene richiesto un bonus per la produzione elettrica invernale, unitamente all’offerta deve essere presentata una simulazione della produzione elettrica prevista, che dimostri che l’impianto soddisfa presumibilmente i requisiti per ottenere il bonus.[^96]
 
-<sup>1</sup> L’impianto deve essere messo in esercizio al più tardi 24 mesi dopo che l’aggiudicazione è passata in giudicato.[^75]
+###### Art. 46d Termine per la messa in esercizio, proroga e obblighi di notifica[^97]
+
+<sup>1</sup> L’impianto deve essere messo in esercizio al più tardi 24 mesi dopo che l’aggiudicazione è passata in giudicato.[^98]
+
+<sup>1bis</sup> Gli impianti non annessi a un edificio né integrati al suo interno devono essere messi in esercizio al più tardi 48 mesi dopo che l’aggiudicazione è passata in giudicato.[^99]
 
 <sup>2</sup> La messa in esercizio deve essere notificata all’organo d’esecuzione al più tardi tre mesi dalla messa in esercizio.
 
@@ -1187,15 +1225,23 @@ Esso rilascia un’aggiudicazione per le offerte:
 
 <sup>4</sup> Se per ragioni non imputabili al richiedente il termine per la messa in esercizio non può essere rispettato, l’organo d’esecuzione può prorogarlo su richiesta. La richiesta deve essere presentata prima della scadenza del termine.
 
+<sup>5</sup> Nel caso di impianti per i quali viene richiesto il bonus per la produzione elettrica invernale, dopo il primo anno d’esercizio completo deve essere presentato all’organo d’esecuzione un conteggio dettagliato dei costi di costruzione.[^100]
+
+###### Art. 46d<sup>bis</sup>[^101] Calcolo della resa elettrica invernale specifica e versamento del bonus per la produzione elettrica invernale
+
+<sup>1</sup> Se è stato presentato il conteggio dei costi di costruzione conformemente all’articolo 46*d* capoverso 5, dopo il terzo trimestre invernale completo l’organo d’esecuzione calcola la resa elettrica invernale specifica media.
+
+<sup>2</sup> Sulla base della resa elettrica invernale specifica media, l’organo d’esecuzione calcola il bonus per la produzione elettrica invernale e lo versa al gestore.
+
 ###### Art. 46e Ammontare definitivo della rimunerazione unica
 
 <sup>1</sup> L’ammontare definitivo della rimunerazione unica è calcolato sulla base dei dati autenticati dell’impianto nell’ambito delle garanzie di origine e dell’offerta presentata.
 
 <sup>2</sup> Se la potenza dell’impianto è superiore a quanto indicato nell’offerta, la rimunerazione unica è versata solamente per la potenza indicata nell’offerta.
 
-<sup>3</sup> Se la potenza dell’impianto è inferiore a quanto indicato nell’offerta, la rimunerazione unica è versata solamente per la potenza effettivamente installata.[^76]
+<sup>3</sup> Se la potenza dell’impianto è inferiore a quanto indicato nell’offerta, la rimunerazione unica è versata solamente per la potenza effettivamente installata.[^102]
 
-###### Art. 46f[^77] Revoca dell’aggiudicazione
+###### Art. 46f[^103] Revoca dell’aggiudicazione
 
 L’organo d’esecuzione revoca l’aggiudicazione se:
 
@@ -1203,7 +1249,7 @@ L’organo d’esecuzione revoca l’aggiudicazione se:
 - b. la messa in esercizio non avviene entro il termine stabilito;
 - c. l’ubicazione dell’impianto non corrisponde all’ubicazione indicata nell’offerta.
 
-###### Art. 46g[^78] Versamento della rimunerazione unica
+###### Art. 46g[^104] Versamento della rimunerazione unica
 
 La rimunerazione unica viene versata al più tardi tre mesi dalla ricezione della notifica completa di messa in esercizio.
 
@@ -1219,14 +1265,14 @@ In merito alle aste per la rimunerazione unica l’organo d’esecuzione pubblic
 - f. il numero di offerte escluse;
 - g. il quantitativo offerto in kW delle offerte escluse;
 - h. il valore massimo ammissibile dell’offerta in franchi per kW;
-- i.[^79] il valore dell’offerta più bassa e il valore dell’offerta più alta, in franchi per kW;
-- j. [^80] il valore di aggiudicazione medio ponderato in rapporto al quantitativo, in franchi per kW;
-- k.[^81] il valore dell’offerta più bassa e il valore dell’offerta più alta che hanno ottenuto un’aggiudicazione, in franchi per kW;
-- l.[^82] la potenza più bassa e la potenza più alta proposte nelle offerte, in kW;
-- m.[^83] la potenza più bassa e la potenza più alta proposte nelle offerte che hanno ottenuto un’aggiudicazione, in kW;
-- n.[^84] la potenza media che ha ottenuto un’aggiudicazione, in kW.
+- i.[^105] il valore dell’offerta più bassa e il valore dell’offerta più alta, in franchi per kW;
+- j. [^106] il valore di aggiudicazione medio ponderato in rapporto al quantitativo, in franchi per kW;
+- k.[^107] il valore dell’offerta più bassa e il valore dell’offerta più alta che hanno ottenuto un’aggiudicazione, in franchi per kW;
+- l.[^108] la potenza più bassa e la potenza più alta proposte nelle offerte, in kW;
+- m.[^109] la potenza più bassa e la potenza più alta proposte nelle offerte che hanno ottenuto un’aggiudicazione, in kW;
+- n.[^110] la potenza media che ha ottenuto un’aggiudicazione, in kW.
 
-## Sezione 6:[^85] Procedura di domanda per gli impianti di cui all’articolo 71a LEne
+## Sezione 6:[^111] Procedura di domanda per gli impianti di cui all’articolo 71a LEne
 
 ###### Art. 46i Domanda
 
@@ -1238,27 +1284,25 @@ In merito alle aste per la rimunerazione unica l’organo d’esecuzione pubblic
 
 <sup>4</sup> Il calcolo della redditività deve essere effettuato sulla base delle disposizioni per il calcolo dei costi scoperti secondo l’allegato 4.
 
-###### Art. 46j Garanzia di principio
+###### Art. 46j[^112] Garanzia di principio
 
-Se sussistono presumibilmente i requisiti per il diritto di cui all’articolo 71*a* capoverso 2 LEne e vi sono sufficienti risorse a disposizione, l’UFE garantisce la rimunerazione unica con una decisione di principio e:
+<sup>1</sup> Se sussistono presumibilmente i requisiti per il diritto di cui all’articolo 71*a* capoverso 2 LEne e vi sono sufficienti risorse a disposizione, l’UFE garantisce la rimunerazione unica con una decisione di principio e stabilisce l’importo massimo che la rimunerazione unica non deve superare. L’importo massimo è pari al 60 per cento dei costi d’investimento presumibilmente computabili.
 
-- a. calcola il presumibile ammontare della rimunerazione unica al momento in cui è data la garanzia di principio pari ai costi scoperti attesi;
-- b. stabilisce l’importo massimo, che non deve superare la rimunerazione unica pari al 60 per cento dei costi d’investimento presumibilmente computabili;
-- c. stabilisce, sulla base delle lettere a e b, il piano di pagamento di cui all’articolo 46*q.*
+<sup>2</sup> Inoltre, nella garanzia di principio l’UFE calcola i costi scoperti attesi.
 
-###### Art. 46k Immissione parziale di elettricità e termine di messa in esercizio
+<sup>3</sup> Nello stabilire il piano di pagamento di cui all’articolo 46*q*, l’UFE tiene conto degli importi di cui ai capoversi 1 e 2.
 
-<sup>1</sup> Con la potenza della parte dell’impianto messa in esercizio e allacciata alla rete elettrica entro il 31 dicembre 2025 deve essere possibile raggiungere una produzione annua di almeno il 10 per cento della produzione attesa dell’intero impianto previsto o almeno 10 GWh di energia elettrica all’anno.[^86]
+###### Art. 46k[^113] Termine di messa in esercizio e messa in esercizio parziale
 
-<sup>2</sup> La messa in esercizio completa deve avvenire entro il 31 dicembre 2030.
+<sup>1</sup> La messa in esercizio completa deve avvenire al più tardi cinque anni dopo il giorno in cui l’ultima autorizzazione necessaria per la costruzione dell’impianto è passata in giudicato.
 
-<sup>3</sup> Se entro il 31 dicembre 2030 può essere messa in esercizio solo una parte dell’impianto originariamente previsto, la rimunerazione unica viene calcolata e concessa in proporzione alla parte messa in esercizio fino a quel momento, nella misura in cui tale parte soddisfa i requisiti di cui all’articolo 71*a* capoverso 2 LEne.
+<sup>2</sup> Se entro il termine di cui al capoverso 1 può essere messa in esercizio solo una parte dell’impianto originariamente previsto, la rimunerazione unica viene calcolata e concessa in proporzione alla parte messa in esercizio fino a quel momento, nella misura in cui tale parte soddisfa i requisiti di cui all’articolo 71*a* capoverso 2 LEne.
 
 ###### Art. 46l Notifica di messa in esercizio
 
 <sup>1</sup> Dopo la messa in esercizio occorre presentare all’UFE una notifica di messa in esercizio.
 
-<sup>2</sup> Se entro il 31 dicembre 2030 è stata messa in esercizio solo una parte dell’impianto originariamente previsto, la notifica di messa in esercizio deve essere presentata per tale parte.
+<sup>2</sup> Se entro il termine di cui all’articolo 46*k* capoverso 1 è stata messa in esercizio solo una parte dell’impianto originariamente previsto, deve essere presentata una notifica di messa in esercizio per tale parte.[^114]
 
 <sup>3</sup> La notifica di messa in esercizio deve contenere le indicazioni e i documenti di cui all’allegato 2.1 numero 5.2.
 
@@ -1273,7 +1317,7 @@ La notifica deve contenere le indicazioni e i documenti seguenti:
 - a. un conteggio dettagliato dei costi di costruzione;
 - b. un elenco dei costi d’investimento computabili e non computabili.
 
-<sup>3</sup> Se entro il 31 dicembre 2030 è stata messa in esercizio solo una parte dell’impianto originariamente previsto, entro il 31 dicembre 2031 deve essere presentata la notifica di conclusione dei lavori per tale parte dell’impianto.
+<sup>3</sup> Se entro il termine di cui all’articolo 46*k* capoverso 1 è stata messa in esercizio solo una parte dell’impianto originariamente previsto, deve essere presentata la notifica di conclusione dei lavori per tale parte.[^115]
 
 ###### Art. 46n Proroga del termine per la presentazione della notifica di conclusione dei lavori
 
@@ -1282,13 +1326,13 @@ Su richiesta del richiedente, l’UFE può prorogare il termine per la presentaz
 - a. il termine non può essere rispettato per ragioni non imputabili al richiedente; e
 - b. la richiesta viene presentata prima della scadenza del termine.
 
-###### Art. 46o Notifica della produzione netta e della produzione invernale
+###### Art. 46o[^116] Notifica della produzione netta e della produzione invernale
 
-<sup>1</sup> Dopo il terzo anno completo di esercizio occorre notificare all’UFE la produzione netta annua dell’impianto dalla messa in esercizio completa, nonché la produzione di elettricità nel semestre invernale (1° ottobre - 31 marzo) per kW di potenza installata.
+<sup>1</sup> Dopo il terzo anno completo di esercizio occorre notificare all’UFE la produzione netta annua dell’impianto, nonché la produzione di elettricità nel semestre invernale per kW di potenza installata dalla messa in esercizio completa.
 
 <sup>2</sup> I dati relativi alla produzione netta indicano separatamente il consumo proprio e la produzione eccedente.
 
-<sup>3</sup> Se entro il 31 dicembre 2030 è stata messa in esercizio solo una parte dell’impianto originariamente previsto, i dati da notificare si devono riferire solo a tale parte dell’impianto.
+<sup>3</sup> Se entro il termine di cui all’articolo 46*k* capoverso 1 è stata messa in esercizio solo una parte dell’impianto originariamente previsto, i dati da notificare si devono riferire solo a tale parte dell’impianto.
 
 ###### Art. 46p Determinazione definitiva della rimunerazione unica
 
@@ -1297,12 +1341,12 @@ Su richiesta del richiedente, l’UFE può prorogare il termine per la presentaz
 Se i requisiti per il diritto di cui all’articolo 71*a* capoverso 2 LEne sussistono ancora al momento della notifica della produzione netta, l’UFE fissa definitivamente la rimunerazione unica sull’importo più basso dei seguenti valori:
 
 - a. ammontare dei costi scoperti definitivi (cpv. 2);
-- b. 60 per cento dei costi d’investimento presumibilmente computabili (art. 46*j* lett. b); o
+- b.[^117] importo massimo secondo l’articolo 46*j* capoverso 1;
 - c. 60 per cento dei costi d’investimento computabili definitivi.
 
 <sup>2</sup> I costi scoperti definitivi vengono calcolati sulla base dei costi d’investimento computabili definitivi e della produzione netta media annua notificata, sulla base del tasso d’interesse calcolatorio e dello scenario dei prezzi che vigevano al momento in cui è stata data la garanzia di principio.
 
-###### Art. 46p<sup>bis</sup>[^87] Conseguenze del mancato rispetto dei requisiti per il diritto
+###### Art. 46p<sup>bis</sup>[^118] Conseguenze del mancato rispetto dei requisiti per il diritto
 
 <sup>1</sup> Se al momento della notifica della produzione netta i requisiti per il diritto di cui all’articolo 71*a* capoverso 2 LEne non sono soddisfatti, la garanzia di principio è revocata.
 
@@ -1318,7 +1362,7 @@ Se i requisiti per il diritto di cui all’articolo 71*a* capoverso 2 LEne sussi
 
 <sup>3</sup> L’ultima tranche può essere versata soltanto dopo la determinazione definitiva della rimunerazione unica. Fino a quel momento può essere versato al massimo l’80 per cento dell’ammontare previsto della rimunerazione unica calcolato nella garanzia di principio di cui all’articolo 46*j*.
 
-## Sezione 7:[^88] Criteri di calcolo
+## Sezione 7:[^119] Criteri di calcolo
 
 ###### Art. 46r Costi d’investimento computabili
 
@@ -1341,11 +1385,11 @@ Non sono computabili in particolare i costi:
 
 ## Sezione 1: Disposizioni generali
 
-###### Art. 47[^89] Misura considerevole dell’ampliamento o del rinnovamento
+###### Art. 47[^120] Misura considerevole dell’ampliamento o del rinnovamento
 
 L’articolo 30*b*<sup>bis</sup> stabilisce se l’ampliamento o il rinnovamento di un impianto idroelettrico è considerevole.
 
-###### Art. 48[^90] Aliquote
+###### Art. 48[^121] Aliquote
 
 <sup>1</sup> Per i nuovi impianti e gli ampliamenti considerevoli il contributo d’investimento ammonta al 50 per cento dei costi d’investimento computabili.
 
@@ -1354,7 +1398,7 @@ L’articolo 30*b*<sup>bis</sup> stabilisce se l’ampliamento o il rinnovamento
 Nei seguenti casi il contributo d’investimento è pari al 60 per cento dei costi d’investimento computabili:
 
 - a. nuovi impianti e ampliamenti considerevoli che soddisfano uno dei criteri di rilevanza di cui all’articolo 30*b*<sup>bis</sup> capoverso 1 lettere a–c ed e, purché almeno il 50 per cento dell’ulteriore produzione sia generato nel semestre invernale e tale produzione invernale sia pari ad almeno 5 GWh;
-- b. ampliamenti considerevoli che soddisfano il criterio di rilevanza dell’articolo 30*b*<sup>bis</sup> capoverso 1 lettera d.[^91]
+- b. ampliamenti considerevoli che soddisfano il criterio di rilevanza dell’articolo 30*b*<sup>bis</sup> capoverso 1 lettera d.[^122]
 
 <sup>3</sup>
 
@@ -1373,7 +1417,7 @@ Per i rinnovamenti considerevoli il contributo d’investimento ammonta:
 
 ###### Art. 49 Ordine di presa in considerazione
 
-<sup>1</sup> Determinante ai fini della presa in considerazione di un progetto con il quale s’intende costruire, ampliare o rinnovare in misura considerevole un impianto idroelettrico con una potenza massima di 10 MW è la data di presentazione della domanda.[^92]
+<sup>1</sup> Determinante ai fini della presa in considerazione di un progetto con il quale s’intende costruire, ampliare o rinnovare in misura considerevole un impianto idroelettrico con una potenza massima di 10 MW è la data di presentazione della domanda.[^123]
 
 <sup>2</sup> Se non tutte le domande presentate lo stesso giorno possono essere prese in considerazione, vengono dapprima presi in considerazione i progetti degli impianti con la maggiore produzione supplementare di elettricità rapportata al contributo d’investimento.
 
@@ -1387,9 +1431,9 @@ Per i rinnovamenti considerevoli il contributo d’investimento ammonta:
 
 ## Sezione 3: Ordine di presa in considerazione degli impianti idroelettrici con una potenza superiore ai 10 MW
 
-###### Art. 51[^93] Risorse disponibili e giorni di riferimento
+###### Art. 51[^124] Risorse disponibili e giorni di riferimento
 
-<sup>1</sup> Le risorse che possono essere utilizzate per i contributi d’investimento per gli impianti idroelettrici con una potenza superiore ai 10 MW (art. 36 cpv. 2 OEn[^94]) vengono attribuite ogni due anni. Il biennio inizia il 1° gennaio dell’anno in cui cade il giorno di riferimento.
+<sup>1</sup> Le risorse che possono essere utilizzate per i contributi d’investimento per gli impianti idroelettrici con una potenza superiore ai 10 MW (art. 36 cpv. 2 OEn[^125]) vengono attribuite ogni due anni. Il biennio inizia il 1° gennaio dell’anno in cui cade il giorno di riferimento.
 
 <sup>2</sup> Le domande devono essere presentate entro un giorno di riferimento che ricorre a cadenza biennale. I giorni di riferimento sono il 30 giugno di ogni anno civile pari, l’ultima volta il 30 giugno 2034.
 
@@ -1397,7 +1441,7 @@ Per i rinnovamenti considerevoli il contributo d’investimento ammonta:
 
 ###### Art. 52 Ordine di presa in considerazione
 
-<sup>1</sup> Se non tutte le domande presentate entro un giorno di riferimento possono essere prese in considerazione, vengono dapprima presi in considerazione i progetti per la realizzazione di un impianto nuovo o di un ampliamento che presentano la produzione supplementare maggiore rapportata al contributo d’investimento. Nel caso di progetti che, a seguito di misure costruttive, possono permettere di accumulare una quantità di energia aggiuntiva, quest’ultima è addizionata alla produzione supplementare.[^95]
+<sup>1</sup> Se non tutte le domande presentate entro un giorno di riferimento possono essere prese in considerazione, vengono dapprima presi in considerazione i progetti per la realizzazione di un impianto nuovo o di un ampliamento che presentano la produzione supplementare maggiore rapportata al contributo d’investimento. Nel caso di progetti che, a seguito di misure costruttive, possono permettere di accumulare una quantità di energia aggiuntiva, quest’ultima è addizionata alla produzione supplementare.[^126]
 
 <sup>2</sup> Vengono prese in considerazione tutte le domande che possono essere finanziate integralmente con le risorse disponibili per il biennio.
 
@@ -1425,13 +1469,13 @@ Per i rinnovamenti considerevoli il contributo d’investimento ammonta:
 
 Se dall’esame della domanda risulta che sussistono i requisiti per il diritto e sono disponibili sufficienti risorse per la presa in considerazione della domanda, l’UFE accorda il contributo d’investimento con garanzia di principio e determina quanto segue:
 
-- a.[^96] l’ammontare del contributo d’investimento in per cento dei costi d’investimento;
+- a.[^127] l’ammontare del contributo d’investimento in per cento dei costi d’investimento;
 - b. l’importo massimo che il contributo d’investimento non deve eccedere;
 - c. entro quando al più tardi occorre avviare i lavori;
 - d. il piano di pagamento secondo l’articolo 60;
 - e. il termine entro il quale l’impianto deve essere messo in esercizio.
 
-###### Art. 55[^97] Notifica di messa in esercizio
+###### Art. 55[^128] Notifica di messa in esercizio
 
 L’obbligo di presentare una notifica di messa in esercizio è disciplinato dall’articolo 30*b*<sup>decies</sup> capoversi 1 e 2.
 
@@ -1453,13 +1497,17 @@ Su richiesta del richiedente, l’UFE può prorogare i termini per la messa in e
 - a. il termine non può essere rispettato per ragioni non imputabili al richiedente; e
 - b. la richiesta viene presentata prima della scadenza del termine.
 
-###### Art. 58 Notifica della produzione netta
+###### Art. 58[^129] Notifica della produzione netta
 
-Dopo il quinto anno d’esercizio intero occorre notificare all’UFE la produzione netta annuale a partire dalla messa in esercizio.
+<sup>1</sup> Dopo il quinto anno d’esercizio completo occorre notificare all’UFE la produzione netta annuale a partire dalla messa in esercizio.
 
-###### Art. 59[^98] Determinazione definitiva del contributo d’investimento
+<sup>2</sup> Se la produzione netta non influisce sulla determinazione definitiva del contributo d’investimento, l’UFE può esentare il richiedente dall’obbligo di notifica.
 
-Se al momento della notifica della produzione netta sussistono ancora tutti i requisiti per il diritto, l’UFE determina l’ammontare definitivo del contributo d’investimento sulla base dei costi d’investimento effettivamente sostenuti.
+###### Art. 59[^130] Determinazione definitiva del contributo d’investimento
+
+<sup>1</sup> Se è stata notificata la produzione netta e a quel momento sussistono ancora tutti i requisiti per il diritto, l’UFE determina l’ammontare definitivo del contributo d’investimento sulla base dei costi d’investimento effettivamente sostenuti.
+
+<sup>2</sup> Se il richiedente è stato esentato dalla notifica della produzione netta secondo l’articolo 58 capoverso 2, il contributo d’investimento definitivo è determinato al momento della notifica di conclusione dei lavori, a condizione che a quel momento i requisiti per il diritto sussistano ancora.
 
 ###### Art. 60 Versamento scaglionato del contributo d’investimento
 
@@ -1488,40 +1536,40 @@ Per il calcolo del contributo d’investimento sono computabili in particolare i
 
 <sup>3</sup> I costi delle prestazioni proprie del gestore come le prestazioni di pianificazione o di direzione dei lavori sono computabili soltanto se sono usuali e possono essere comprovati mediante un rapporto di lavoro dettagliato.
 
-<sup>4</sup> Se durante il periodo di concessione vengono effettuati investimenti per il rinnovamento, l’ampliamento o la sostituzione di un impianto esistente e il periodo di concessione restante dell’impianto è inferiore al periodo di utilizzazione medio ponderato in base all’investimento delle parti dell’impianto determinanti, si considerano i costi d’investimento computabili nel rapporto tra il periodo di concessione restante e il periodo di utilizzazione ponderato in base all’investimento a un tasso di sconto annuo pari al tasso d’interesse calcolatorio. Ciò non vale in caso di accordo per un indennizzo sul valore residuo che tenga adeguatamente conto di un eventuale contributo d’investimento.[^99]
+<sup>4</sup> Se durante il periodo di concessione vengono effettuati investimenti per il rinnovamento, l’ampliamento o la sostituzione di un impianto esistente e il periodo di concessione restante dell’impianto è inferiore al periodo di utilizzazione medio ponderato in base all’investimento delle parti dell’impianto determinanti, si considerano i costi d’investimento computabili nel rapporto tra il periodo di concessione restante e il periodo di utilizzazione ponderato in base all’investimento a un tasso di sconto annuo pari al tasso d’interesse calcolatorio. Ciò non vale in caso di accordo per un indennizzo sul valore residuo che tenga adeguatamente conto di un eventuale contributo d’investimento.[^131]
 
-###### Art. 62[^100] Costi non computabili
+###### Art. 62[^132] Costi non computabili
 
 <sup>1</sup>
 
 Non sono computabili in particolare i costi:
 
 - a. inerenti a parti dell’impianto che servono al pompaggio-turbinaggio;
-- b.[^101] rimunerati in altro modo, segnatamente i costi per le misure di cui all’articolo 83*a* LPAc[^102] e all’articolo 10 LFSP[^103];
-- c.[^104]
+- b.[^133] rimunerati in altro modo, segnatamente i costi per le misure di cui all’articolo 83*a* LPAc[^134] e all’articolo 10 LFSP[^135];
+- c.[^136]
   per gli elementi d’impianto seguenti, per i quali non è stata concessa alcuna garanzia di principio o alcuna autorizzazione di inizio anticipato dei lavori ai sensi dell’articolo 32:
   - 1. elementi di impianti accessori destinati primariamente all’utilizzazione principale,
   - 2. elementi di impianti accessori non destinati all’utilizzazione principale, realizzati contemporaneamente agli elementi destinati all’utilizzazione principale e destinati alla produzione di elettricità.
 
 <sup>2</sup> Se una parte dell’impianto non serve esclusivamente al pompaggio-turbinaggio, non sono computabili solamente i costi inerenti al pompaggio-turbinaggio.
 
-###### Art. 63[^105] Calcolo dei costi scoperti e del contributo d’investimento nel singolo caso
+###### Art. 63[^137] Calcolo dei costi scoperti e del contributo d’investimento nel singolo caso
 
 <sup>1</sup> Se vi sono indizi secondo cui per un impianto non vi sono costi scoperti (art. 29 cpv. 3 lett. b<sup>bis</sup> LEne), conformemente all’allegato 4 occorre calcolare se vi sono costi scoperti.
 
 <sup>2</sup> Se il contributo d’investimento supera i costi scoperti, esso è ridotto di conseguenza.
 
-<sup>3</sup> Il richiedente deve presentare all’UFE il calcolo attuale della redditività aziendale per il progetto.[^106]
+<sup>3</sup> Il richiedente deve presentare all’UFE il calcolo attuale della redditività aziendale per il progetto.[^138]
 
-###### Art. 64 a 66[^107]
+###### Art. 64 a 66[^139]
 
 # Capitolo 6: Contributi d’investimento per gli impianti a biomassa
 
 ## Sezione 1: Requisiti per il diritto
 
-###### Art. 67[^108]
+###### Art. 67[^140]
 
-###### Art. 68[^109] Misura considerevole dell’ampliamento o del rinnovamento
+###### Art. 68[^141] Misura considerevole dell’ampliamento o del rinnovamento
 
 <sup>1</sup> L’articolo 30*e*<sup>ter</sup> stabilisce se l’ampliamento o il rinnovamento di un impianto di produzione di biogas o di una centrale elettrica a legna è considerevole.
 
@@ -1535,21 +1583,23 @@ Il rinnovamento di un altro impianto a biomassa è considerato considerevole qua
 - b. 250 000 franchi negli impianti a gas di depurazione a partire da 50 000 abitanti-equivalenti;
 - c. 100 000 franchi negli impianti a gas di depurazione fino a 50 000 abitanti-equivalenti e negli impianti a gas di discarica.
 
+<sup>4</sup> I costi d’investimento computabili sono determinati secondo l’articolo 61 capoversi 1–3 e l’allegato 2.3 numeri 4.3 o 6.3.[^142]
+
 ###### Art. 69 Requisiti energetici minimi
 
 <sup>1</sup> I requisiti energetici minimi sono determinati nell’allegato 2.3.
 
 <sup>2</sup> In caso di rinnovamenti considerevoli, dopo il rinnovamento l’impianto deve produrre almeno la stessa quantità di elettricità di prima del rinnovamento.
 
-## Sezione 2:[^110] Contributo d’investimento
+## Sezione 2:[^143] Contributo d’investimento
 
-###### Art. 70[^111] Aliquote
+###### Art. 70[^144] Aliquote
 
 <sup>1</sup> Il contributo d’investimento per gli IIR nonché per i forni per l’incenerimento di fanghi e gli impianti a gas di discarica è determinato nel singolo caso e ammonta al 20 per cento dei costi d’investimento computabili.
 
 <sup>2</sup> Il contributo d’investimento per gli impianti di produzione di biogas, le centrali elettriche a legna e gli impianti a gas di depurazione è determinato secondo il principio dell’impianto di riferimento sulla base delle aliquote di cui all’allegato 2.3.
 
-###### Art. 71[^112] Contributo massimo
+###### Art. 71[^145] Contributo massimo
 
 Il contributo d’investimento non deve eccedere i seguenti importi:
 
@@ -1574,7 +1624,7 @@ Il contributo d’investimento non deve eccedere i seguenti importi:
 
 <sup>3</sup> Se vi sono nuovamente risorse disponibili, i progetti vengono presi in considerazione secondo la data di presentazione della domanda.
 
-## Sezione 4: Procedura di domanda per gli IIR nonché per i forni per l’incenerimento di fanghi e gli impianti a gas di discarica[^113]
+## Sezione 4: Procedura di domanda per gli IIR nonché per i forni per l’incenerimento di fanghi e gli impianti a gas di discarica[^146]
 
 ###### Art. 74 Domanda
 
@@ -1588,7 +1638,7 @@ Il contributo d’investimento non deve eccedere i seguenti importi:
 
 Se dall’esame della domanda risulta che sussistono i requisiti per il diritto e sono disponibili sufficienti risorse per la presa in considerazione della domanda, l’UFE accorda il contributo d’investimento con garanzia di principio e determina quanto segue:
 
-- a.[^114] l’ammontare del contributo d’investimento in per cento dei costi d’investimento computabili;
+- a.[^147] l’ammontare del contributo d’investimento in per cento dei costi d’investimento computabili;
 - b. l’importo massimo che il contributo d’investimento non deve eccedere;
 - c. entro quando al più tardi occorre avviare i lavori;
 - d. il piano di pagamento secondo l’articolo 80;
@@ -1614,7 +1664,7 @@ La notifica deve contenere le indicazioni e i documenti seguenti:
 
 La proroga dei termini per la messa in esercizio e la presentazione della notifica di conclusione dei lavori è retta per analogia dall’articolo 57.
 
-###### Art. 79[^115] Determinazione definitiva del contributo d’investimento
+###### Art. 79[^148] Determinazione definitiva del contributo d’investimento
 
 Se al momento della notifica della conclusione dei lavori sussistono ancora tutti i requisiti per il diritto, l’UFE determina l’ammontare definitivo del contributo d’investimento sulla base dei costi d’investimento effettivamente sostenuti.
 
@@ -1628,7 +1678,7 @@ Se al momento della notifica della conclusione dei lavori sussistono ancora tutt
 
 <sup>4</sup> L’ultima tranche può essere versata soltanto dopo la determinazione definitiva del contributo d’investimento. Fino a quel momento può essere versato al massimo l’80 per cento dell’importo massimo determinato nella garanzia di principio di cui all’articolo 75.
 
-## Sezione 4a:[^116] Procedura di domanda per gli impianti di produzione di biogas, le centrali elettriche a legna e gli impianti a gas di depurazione
+## Sezione 4a:[^149] Procedura di domanda per gli impianti di produzione di biogas, le centrali elettriche a legna e gli impianti a gas di depurazione
 
 ###### Art. 80a Domanda
 
@@ -1679,39 +1729,39 @@ Il contributo d’investimento è versato in tre tranche:
 - b. il 30 per cento dell’importo massimo secondo l’articolo 80*b* lettera c: dopo la presentazione della notifica di messa in esercizio;
 - c. la differenza tra la somma degli importi di cui alle lettere a e b e il contributo d’investimento definitivo: dopo il passaggio in giudicato della determinazione definitiva del contributo d’investimento.
 
-## Sezione 5: Criteri di calcolo per gli IIR nonché per i forni per l’incenerimento di fanghi e gli impianti a gas di discarica[^117]
+## Sezione 5: Criteri di calcolo per gli IIR nonché per i forni per l’incenerimento di fanghi e gli impianti a gas di discarica[^150]
 
-###### Art. 81[^118] Costi d’investimento computabili
+###### Art. 81 Costi d’investimento computabili
 
-Sono computabili i costi d’investimento di cui all’articolo 61.
+Sono computabili i costi d’investimento di cui all’articolo 61 capoversi 1–3.[^151]
 
 ###### Art. 82 Costi non computabili
 
 Non sono computabili in particolare i costi:
 
-- a.[^119] …
+- a.[^152] …
 - b. per gli elementi d’impianto destinati al trattamento termico dei rifiuti;
 - c. per gli elementi d’impianto destinati al trattamento delle acque reflue;
 - d. per gli elementi d’impianto destinati alla preparazione di combustibile o all’esercizio di una rete di teleriscaldamento.
 
-###### Art. 83[^120] Calcolo dei costi scoperti e del contributo d’investimento nel singolo caso
+###### Art. 83[^153] Calcolo dei costi scoperti e del contributo d’investimento nel singolo caso
 
 <sup>1</sup> Se vi sono indizi secondo cui per un impianto non vi sono costi scoperti (art. 29 cpv. 3 lett. b<sup>bis</sup> LEne), conformemente all’allegato 4 occorre calcolare se vi sono costi scoperti.
 
 <sup>2</sup> Se il contributo d’investimento supera i costi scoperti, esso è ridotto di conseguenza.
 
-<sup>3</sup> L’UFE mette a disposizione le basi e i formulari necessari per il calcolo dei costi scoperti.[^121]
+<sup>3</sup> L’UFE mette a disposizione le basi e i formulari necessari per il calcolo dei costi scoperti.[^154]
 
-## Sezione 5a: Criteri di calcolo per gli impianti di produzione di biogas, le centrali elettriche a legna e gli impianti a gas di depurazione[^122]
+## Sezione 5a: Criteri di calcolo per gli impianti di produzione di biogas, le centrali elettriche a legna e gli impianti a gas di depurazione[^155]
 
-###### Art. 84[^123] Quota di potenza dell’impianto per la quale è accordato un contributo d’investimento in caso di ampliamenti e rinnovamenti considerevoli
+###### Art. 84[^156] Quota di potenza dell’impianto per la quale è accordato un contributo d’investimento in caso di ampliamenti e rinnovamenti considerevoli
 
 In caso di ampliamenti e rinnovamenti considerevoli, la quota di potenza dell’impianto dopo l’ampliamento o il rinnovamento per la quale è accordato un contributo d’investimento è determinata come segue:
 
 - a. in caso di ampliamenti considerevoli: dal rapporto tra l’aumento della potenza atteso a seguito dell’ampliamento e la potenza complessiva dopo l’ampliamento;
-- b. in caso di rinnovamenti considerevoli: dal rapporto tra i costi di investimento computabili sostenuti per il rinnovamento e i costi di investimento per un nuovo impianto di riferimento.
+- b.[^157] in caso di rinnovamenti considerevoli: dal rapporto tra i costi d’investimento computabili sostenuti per il rinnovamento e i costi d’investimento per un nuovo impianto di riferimento; i costi d’investimento computabili sono determinati secondo l’articolo 61 capoversi 1–3 e l’allegato 2.3 numeri 2.4, 3.4 o 6.3.
 
-###### Art. 85[^124] Calcolo del contributo d’investimento
+###### Art. 85[^158] Calcolo del contributo d’investimento
 
 <sup>1</sup>
 
@@ -1728,13 +1778,13 @@ Il contributo d’investimento si calcola nel modo seguente:
 
 <sup>5</sup> Per gli impianti di produzione di biogas e a gas di depurazione è determinante la potenza equivalente.
 
-###### Art. 86-87[^125]
+###### Art. 86-87[^159]
 
-# Capitolo 6a:[^126] Contributo d’investimento per gli impianti eolici
+# Capitolo 6a:[^160] Contributo d’investimento per gli impianti eolici
 
 ## Sezione 1: Aliquota
 
-###### Art. 87a[^127]
+###### Art. 87a[^161]
 
 <sup>1</sup> Il contributo d’investimento per gli impianti eolici è determinato secondo il principio dell’impianto di riferimento.
 
@@ -1752,7 +1802,7 @@ Il contributo d’investimento si calcola nel modo seguente:
 
 <sup>1</sup> Se le risorse disponibili non sono sufficienti per una presa in considerazione immediata, i progetti sono inseriti in una lista d’attesa, salvo il caso in cui sia manifesto che essi non soddisfano i requisiti per il diritto.
 
-<sup>2</sup> L’organo d’esecuzione comunica al richiedente che il suo progetto è stato inserito in una lista d’attesa.[^128]
+<sup>2</sup> L’organo d’esecuzione comunica al richiedente che il suo progetto è stato inserito in una lista d’attesa.[^162]
 
 <sup>3</sup> Se vi sono nuovamente risorse disponibili, i progetti sono presi in considerazione secondo la data di presentazione della domanda.
 
@@ -1760,45 +1810,43 @@ Il contributo d’investimento si calcola nel modo seguente:
 
 ###### Art. 87d Domanda
 
-<sup>1</sup> La domanda per l’ottenimento di un contributo d’investimento deve essere presentata all’organo d’esecuzione.[^129]
+<sup>1</sup> La domanda per l’ottenimento di un contributo d’investimento deve essere presentata all’organo d’esecuzione.[^163]
 
 <sup>2</sup> Essa può essere presentata soltanto quando sono disponibili i risultati di misurazioni del vento per l’ubicazione di un nuovo impianto o i dati d’esercizio di impianti eolici esistenti e una perizia sul rendimento energetico nell’ubicazione dell’impianto eolico. Le misurazioni e la perizia sul rendimento devono soddisfare i requisiti minimi di cui all’allegato 2.4.
 
 <sup>3</sup> La domanda deve contenere tutte le indicazioni e i documenti di cui all’allegato 2.4.
 
-###### Art. 87e[^130] Garanzia di principio
+###### Art. 87e[^164] Garanzia di principio
 
 Se sussistono presumibilmente i requisiti per il diritto e vi sono sufficienti risorse a disposizione, l’organo d’esecuzione garantisce il contributo d’investimento con garanzia di principio e determina quanto segue:
 
 - a. l’ammontare presunto del contributo d’investimento sulla base della potenza dell’impianto prevista;
 - b. l’importo massimo che il contributo d’investimento non deve eccedere; esso corrisponde all’importo determinato secondo la lettera a.
 
-###### Art. 87f[^131] Notifica dello stato di avanzamento del progetto, messa in esercizio, proroga del termine e obbligo di notifica
+###### Art. 87f[^165] Notifica dello stato di avanzamento del progetto, messa in esercizio, proroga del termine e obbligo di notifica
 
 <sup>1</sup> In seguito alla comunicazione della decisione di cui all’articolo 87*e*, il richiedente deve presentare una notifica dello stato di avanzamento del progetto e mettere in esercizio l’impianto.
 
 <sup>2</sup> I termini, la notifica dello stato di avanzamento del progetto, la messa in esercizio, la proroga del termine e l’obbligo di notifica sono disciplinati dall’articolo 30*d*<sup>septies</sup>.
 
-###### Art. 87g[^132] Aggiornamento della garanzia di principio
+###### Art. 87g[^166]
 
-<sup>1</sup> Dopo la presentazione della notifica dello stato di avanzamento del progetto, l’ammontare presunto del contributo d’investimento e l’importo massimo che sono stati fissati nella garanzia di principio vengono rideterminati sulla base della potenza dell’impianto prevista in base alla licenza di costruzione passata in giudicato.
+###### Art. 87h[^167]
 
-<sup>2</sup> Gli importi che sono stati fissati nella garanzia di principio non possono essere superati.
+###### Art. 87i[^168] Determinazione definitiva del contributo d’investimento
 
-###### Art. 87h[^133]
+<sup>1</sup> Se al momento della notifica di messa in esercizio sussistono ancora i requisiti per il diritto, l’organo d’esecuzione determina l’ammontare definitivo del contributo d’investimento sulla base della potenza dell’impianto effettivamente installata.
 
-###### Art. 87i[^134] Determinazione definitiva del contributo d’investimento
+<sup>2</sup> Se è stato accordato un contributo di progettazione per un progetto di energia eolica, una parte di esso sarà dedotto dalla determinazione definitiva del contributo d’investimento. Il contributo di progettazione viene ripartito equamente fra tutti gli impianti di energia eolica con autorizzazione passata in giudicato.[^169]
 
-Se al momento della notifica di messa in esercizio sussistono ancora i requisiti per il diritto, l’organo d’esecuzione determina l’ammontare definitivo del contributo d’investimento sulla base della potenza dell’impianto effettivamente installata.
-
-###### Art. 87j[^135] Versamento scaglionato del contributo d’investimento
+###### Art. 87j[^170] Versamento scaglionato del contributo d’investimento
 
 Il contributo d’investimento è versato in due tranche:
 
-- a. il 50 per cento dell’importo massimo aggiornato secondo l’articolo 87*g*: all’inizio dei lavori;
-- b. la differenza tra l’importo di cui alla lettera a e il contributo d’investimento definitivo: dopo il passaggio in giudicato della determinazione definitiva del contributo d’investimento.
+- a. il 50 per cento dell’importo massimo secondo l’articolo 87*e* lettera b: all’inizio dei lavori;
+- b. differenza tra l’importo di cui alla lettera a e il contributo d’investimento definitivo: dopo il passaggio in giudicato della determinazione definitiva del contributo d’investimento.
 
-## Sezione 4:[^136] Calcolo del contributo d’investimento
+## Sezione 4:[^171] Calcolo del contributo d’investimento
 
 ###### Art. 87k Costi d’investimento computabili
 
@@ -1808,7 +1856,7 @@ Il contributo d’investimento è calcolato sulla base della categoria, della po
 
 *Abrogati*
 
-# Capitolo 6b:[^137] Contributi d’investimento per la prospezione e lo sfruttamento di serbatoi geotermici e per nuovi impianti geotermici
+# Capitolo 6b:[^172] Contributi d’investimento per la prospezione e lo sfruttamento di serbatoi geotermici e per nuovi impianti geotermici
 
 ## Sezione 1: Requisiti per il diritto e aliquote
 
@@ -1937,7 +1985,7 @@ Se al momento della notifica della conclusione dei lavori sussistono ancora tutt
 
 <sup>2</sup> Se il contributo d’investimento supera i costi scoperti, esso è ridotto proporzionalmente.
 
-<sup>3</sup> L’UFE mette a disposizione le basi e i formulari necessari per il calcolo dei costi scoperti.[^138]
+<sup>3</sup> L’UFE mette a disposizione le basi e i formulari necessari per il calcolo dei costi scoperti.[^173]
 
 # Capitolo 7: Premio di mercato per l’elettricità proveniente dagli impianti idroelettrici di grandi dimensioni
 
@@ -1958,7 +2006,7 @@ Gli impianti idroelettrici di grandi dimensioni con una potenza superiore ai 10 
 
 <sup>4</sup> Per il passaggio del rischio e del diritto al premio di mercato nel rapporto tra gestori e proprietari, il capoverso 3 si applica per analogia.
 
-###### Art. 89[^139] Ricavi
+###### Art. 89[^174] Ricavi
 
 <sup>1</sup>
 
@@ -1977,17 +2025,17 @@ Sotto il profilo del reddito vengono presi in considerazione i ricavi secondo le
 
 <sup>1</sup>
 
-Per il calcolo dei costi di produzione vengono presi in considerazione i costi d’esercizio direttamente necessari per una produzione efficiente. Vengono considerati anche:[^140]
+Per il calcolo dei costi di produzione vengono presi in considerazione i costi d’esercizio direttamente necessari per una produzione efficiente. Vengono considerati anche:[^175]
 
 - a. i canoni per i diritti d’acqua;
-- b.[^141] i minori ricavi sulla base dell’elettricità da fornire all’ente pubblico a titolo gratuito o a un canone ridotto;
+- b.[^176] i minori ricavi sulla base dell’elettricità da fornire all’ente pubblico a titolo gratuito o a un canone ridotto;
 - c. le imposte dirette; le imposte sull’utile, tuttavia, soltanto se corrispondono a un utile effettivo ma non se sono dovute all’ente pubblico locale sulla scorta di un accordo e non vincolate all’utile;
-- d.[^142]
+- d.[^177]
   gli oneri per le prestazioni di servizio globali e la commercializzazione per un importo di:
   - 1. 0,40 ct./kWh per centrali ad acqua fluente,
   - 2. 0,55 ct./kWh per le centrali ad accumulazione, ad accumulazione con pompaggio e di pompaggio-turbinaggio.
 
-<sup>2</sup> In qualità di costi di produzione sono altresì presi in considerazione i costi del capitale calcolatori. È determinante il tasso d’interesse calcolatorio secondo l’allegato 3. Gli ammortamenti vanno effettuati in linea di principio rispettando l’attuale prassi per l’impianto pertinente.[^143]
+<sup>2</sup> In qualità di costi di produzione sono altresì presi in considerazione i costi del capitale calcolatori. È determinante il tasso d’interesse calcolatorio secondo l’allegato 3. Gli ammortamenti vanno effettuati in linea di principio rispettando l’attuale prassi per l’impianto pertinente.[^178]
 
 <sup>3</sup> L’UFE determina in una direttiva i costi d’esercizio e del capitale computabili.
 
@@ -2056,7 +2104,7 @@ Nei casi con servizio universale, occorre inoltre indicare almeno:
 
 <sup>1</sup> Nella decisione in cui determina il premio di mercato l’UFE può inserire una riserva per una correzione successiva.
 
-<sup>2</sup> Se nell’insieme le risorse per un anno non sono sufficienti (art. 36 cpv. 2 OEn[^144]), l’UFE riduce il premio di mercato di ciascun avente diritto al premio del medesimo tasso percentuale.
+<sup>2</sup> Se nell’insieme le risorse per un anno non sono sufficienti (art. 36 cpv. 2 OEn[^179]), l’UFE riduce il premio di mercato di ciascun avente diritto al premio del medesimo tasso percentuale.
 
 <sup>3</sup> L’UFE versa i premi possibilmente nell’anno in cui è stata presentata la domanda, se necessario con una trattenuta temporanea parziale dei fondi.
 
@@ -2064,13 +2112,13 @@ Nei casi con servizio universale, occorre inoltre indicare almeno:
 
 ###### Art. 96 Restituzione
 
-Se da una verifica o da un controllo risulta che qualcuno, in particolare a causa di indicazioni scorrette, ha indebitamente ottenuto un premio di mercato o un premio di mercato eccessivamente elevato, l’UFE esige la restituzione del premio ottenuto in eccesso di tutti gli anni passati fino a cinque anni dall’ultimo versamento (art. 30 cpv. 3 L del 5 ott. 1990[^145] sui sussidi).
+Se da una verifica o da un controllo risulta che qualcuno, in particolare a causa di indicazioni scorrette, ha indebitamente ottenuto un premio di mercato o un premio di mercato eccessivamente elevato, l’UFE esige la restituzione del premio ottenuto in eccesso di tutti gli anni passati fino a cinque anni dall’ultimo versamento (art. 30 cpv. 3 L del 5 ott. 1990[^180] sui sussidi).
 
-# Capitolo 7a:[^146] Contributi alle spese d’esercizio per gli impianti a biomassa
+# Capitolo 7a:[^181] Contributi alle spese d’esercizio per gli impianti a biomassa
 
 ## Sezione 1: Motivo di esclusione e importi del contributo
 
-###### Art. 96a[^147] Motivo di esclusione
+###### Art. 96a[^182] Motivo di esclusione
 
 Non è accordato alcun contributo alle spese d’esercizio:
 
@@ -2085,7 +2133,7 @@ Non è accordato alcun contributo alle spese d’esercizio:
 
 <sup>3</sup> Gli importi del contributo vengono verificati periodicamente e adeguati in caso di modifica importante delle circostanze.
 
-<sup>4</sup> Il contributo alle spese d’esercizio si riduce, per i gestori di impianti assoggettati all’imposta secondo gli articoli 10–13 LIVA[^148], del fattore di cui all’articolo 16 capoverso 4.[^149]
+<sup>4</sup> Il contributo alle spese d’esercizio si riduce, per i gestori di impianti assoggettati all’imposta secondo gli articoli 10–13 LIVA[^183], del fattore di cui all’articolo 16 capoverso 4.[^184]
 
 ## Sezione 2: Ordine di presa in considerazione e lista d’attesa
 
@@ -2150,20 +2198,20 @@ Se i requisiti per il diritto o i requisiti minimi non sono o non sono più risp
 
 L’organo d’esecuzione dispone l’esclusione di un impianto dalla concessione del contributo alle spese d’esercizio, se i requisiti per il diritto o i requisiti minimi:
 
-- a.[^150] non sono rispettati ripetutamente e per tale ragione per tre anni civili consecutivi non sussisteva alcun diritto al contributo alle spese d’esercizio (art. 29 cpv. 1);
+- a.[^185] non sono rispettati ripetutamente e per tale ragione per tre anni civili consecutivi non sussisteva alcun diritto al contributo alle spese d’esercizio (art. 29 cpv. 1);
 - b. non sono rispettati nel corso di un intero anno civile dopo la scadenza del termine di cui all’articolo 29 capoverso 3.
 
-<sup>2</sup> La rinuncia al contributo alle spese d’esercizio è comunicata all’organo d’esecuzione rispettando un termine di disdetta di un mese per la fine di un trimestre.[^151]
+<sup>2</sup> La rinuncia al contributo alle spese d’esercizio è comunicata all’organo d’esecuzione rispettando un termine di disdetta di un mese per la fine di un trimestre.[^186]
 
 <sup>3</sup> Una nuova domanda per l’ottenimento di un contributo alle spese d’esercizio può essere presentata in qualsiasi momento. Tuttavia il contributo alle spese d’esercizio è nuovamente concesso non prima di un anno dall’ultima esclusione o rinuncia.
 
-# Capitolo 8: Valutazione, pubblicazione, informazioni, trasmissione di dati all’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^152], controllo e provvedimenti
+# Capitolo 8: Valutazione, pubblicazione, informazioni, trasmissione di dati all’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^187], controllo e provvedimenti
 
 ###### Art. 97 Valutazione
 
-<sup>1</sup> L’UFE valuta i dati relativi ai progetti e agli impianti per i quali è stata richiesta una promozione ai sensi della presente ordinanza, ai fini della pianificazione delle risorse a disposizione del fondo per il supplemento di rete e della verifica dell’efficacia degli strumenti di promozione.
+<sup>1</sup> L’UFE valuta i dati relativi ai progetti e agli impianti per i quali è stata richiesta una promozione ai sensi della presente ordinanza, ai fini della pianificazione delle risorse a disposizione del Fondo per il supplemento rete e della verifica dell’efficacia e dell’efficienza degli strumenti di promozione.[^188]
 
-<sup>2</sup> Al riguardo può utilizzare tutte le indicazioni effettuate nella domanda, nelle eventuali notifiche dello stato di avanzamento del progetto e nella notifica di messa in esercizio.
+<sup>2</sup> Al riguardo può utilizzare tutte le indicazioni effettuate nella domanda, nelle eventuali notifiche dello stato di avanzamento del progetto, nella notifica di messa in esercizio e nel conteggio dei costi di costruzione.[^189]
 
 <sup>3</sup> Può inoltre utilizzare per le proprie valutazioni la quantità dell’elettricità prodotta, l’ammontare dei contributi di promozione versati e l’ammontare dei costi d’esecuzione.
 
@@ -2175,18 +2223,18 @@ L’organo d’esecuzione dispone l’esclusione di un impianto dalla concession
 
 <sup>1</sup>
 
-In merito alla rimunerazione per l’immissione in rete di elettricità e al premio di mercato fluttuante, l’UFE pubblica i seguenti dati nel caso di impianti con una potenza superiore ai 30 kW:[^153]
+In merito alla rimunerazione per l’immissione in rete di elettricità e al premio di mercato fluttuante, l’UFE pubblica i seguenti dati nel caso di impianti con una potenza superiore ai 30 kW:[^190]
 
 - a. il nome o la ditta del gestore e l’ubicazione dell’impianto;
 - b. i vettori energetici impiegati;
 - c. la categoria e la tipologia degli impianti;
-- d.[^154] l’ammontare della rimunerazione;
+- d.[^191] l’ammontare della rimunerazione;
 - e. la data della domanda;
 - f. la data di messa in esercizio;
 - g. la quantità di energia rimunerata;
 - h. il periodo di rimunerazione.
 
-<sup>2</sup> Nel caso di impianti con una potenza inferiore ai 30 kW, le pubblicazioni secondo il capoverso 1 vengono effettuate in chiave anonima.[^155]
+<sup>2</sup> Nel caso di impianti con una potenza inferiore ai 30 kW, le pubblicazioni secondo il capoverso 1 vengono effettuate in chiave anonima.[^192]
 
 <sup>3</sup>
 
@@ -2213,9 +2261,9 @@ In merito ai contributi alle spese d’esercizio esso pubblica i seguenti dati:
 - a. il nome o la ditta del gestore e l’ubicazione dell’impianto;
 - b. la categoria e la tipologia degli impianti;
 - c. l’ammontare del contributo alle spese d’esercizio;
-- d. la quantità di energia rimunerata.[^156]
+- d. la quantità di energia rimunerata.[^193]
 
-<sup>6</sup> Nel caso di impianti con una potenza inferiore ai 30 kW, la pubblicazione concernente i contributi alle spese d’esercizio secondo il capoverso 5 viene effettuata in chiave anonima.[^157]
+<sup>6</sup> Nel caso di impianti con una potenza inferiore ai 30 kW, la pubblicazione concernente i contributi alle spese d’esercizio secondo il capoverso 5 viene effettuata in chiave anonima.[^194]
 
 <sup>7</sup>
 
@@ -2227,7 +2275,25 @@ Riguardo alle rimunerazioni uniche per impianti di cui all’articolo 71*a* LEne
 - d. la produzione di elettricità annua e del semestre invernale prevista al momento della presentazione della domanda;
 - e. la produzione media di elettricità annua e del semestre invernale effettivamente misurata al momento della determinazione definitiva della rimunerazione unica;
 - f. l’ammontare definitivo della rimunerazione unica;
-- g. la quota di promozione rispetto ai costi d’investimento computabili.[^158]
+- g. la quota di promozione rispetto ai costi d’investimento computabili.[^195]
+
+<sup>8</sup>
+
+Riguardo al bonus per la produzione elettrica invernale nel quadro del premio di mercato fluttuante, l’UFE pubblica:
+
+- a. il numero di impianti;
+- b. la potenza complessiva degli impianti;
+- c. la produzione elettrica invernale media per kW di potenza;
+- d. la somma dei bonus per la produzione elettrica invernale concessi.[^196]
+
+<sup>9</sup>
+
+Riguardo al bonus per la produzione elettrica invernale nel quadro della rimunerazione unica, l’UFE pubblica:
+
+- a. il numero di impianti;
+- b. la potenza complessiva degli impianti;
+- c. la produzione elettrica invernale media per kW di potenza;
+- d. la somma dei bonus per la produzione elettrica invernale concessi.[^197]
 
 ###### Art. 99 Informazioni
 
@@ -2251,7 +2317,7 @@ I Cantoni e i Comuni trattano i dati ricevuti in modo confidenziale. In particol
 
 ###### Art. 100 Trasmissione di dati all’UDSC
 
-L’UFE trasmette all’UDSC i seguenti dati dei gestori degli impianti che producono energia elettrica a partire dalla biomassa necessari per l’esecuzione della legge del 21 giugno 1996[^159] sull’imposizione degli oli minerali:
+L’UFE trasmette all’UDSC i seguenti dati dei gestori degli impianti che producono energia elettrica a partire dalla biomassa necessari per l’esecuzione della legge del 21 giugno 1996[^198] sull’imposizione degli oli minerali:
 
 - a. nomi e indirizzi di persone fisiche e associazioni di persone o ditta e sede di persone giuridiche;
 - b. indicazioni su tipo, quantità e origine delle materie prime biogene;
@@ -2277,7 +2343,7 @@ Negli impianti che ottengono una rimunerazione per l’immissione in rete di ele
 
 ###### Art. 103 Disposizione transitoria relativa allo smaltimento della lista d’attesa per le altre tecnologie di produzione
 
-Per i progetti che entro il 31 ottobre 2016 sono avanzati sulla lista d’attesa secondo l’articolo 3*g*<sup>bis</sup> capoverso 4 lettera b numero 1 dell’ordinanza del 7 dicembre 1998 sull’energia nella versione del 2 dicembre 2016[^160] sulla base della notifica completa di messa in esercizio o della notifica dello stato di avanzamento del progetto oppure, negli impianti idroelettrici di piccole dimensioni e negli impianti a energia eolica, sulla base della seconda notifica dello stato di avanzamento del progetto, si applica il seguente ordine di presa in considerazione:
+Per i progetti che entro il 31 ottobre 2016 sono avanzati sulla lista d’attesa secondo l’articolo 3*g*<sup>bis</sup> capoverso 4 lettera b numero 1 dell’ordinanza del 7 dicembre 1998 sull’energia nella versione del 2 dicembre 2016[^199] sulla base della notifica completa di messa in esercizio o della notifica dello stato di avanzamento del progetto oppure, negli impianti idroelettrici di piccole dimensioni e negli impianti a energia eolica, sulla base della seconda notifica dello stato di avanzamento del progetto, si applica il seguente ordine di presa in considerazione:
 
 - a. i progetti che sono avanzati entro il 31 ottobre 2015: conformemente alla data di notifica,
 - b. i progetti che sono avanzati entro il 31 ottobre 2016: conformemente alla data di notifica.
@@ -2298,7 +2364,7 @@ Per i progetti che entro il 31 ottobre 2016 sono avanzati sulla lista d’attesa
 
 <sup>1</sup> I gestori che devono commercializzare essi stessi la propria energia (art. 14) sono tenuti a passare alla commercializzazione diretta al più tardi due anni dall’entrata in vigore della presente ordinanza.
 
-<sup>2</sup> L’articolo 16 capoverso 4 si applica all’elettricità prodotta a partire dal 1° gennaio 2019.[^161]
+<sup>2</sup> L’articolo 16 capoverso 4 si applica all’elettricità prodotta a partire dal 1° gennaio 2019.[^200]
 
 ###### Art. 106 Disposizione transitoria relativa all’ampliamento o al rinnovamento successivi di impianti idroelettrici di piccole dimensioni e di impianti a biomassa
 
@@ -2308,19 +2374,27 @@ La riduzione del tasso di rimunerazione secondo l’articolo 28 capoverso 5 non 
 
 I progetti e gli impianti che erano già notificati per la rimunerazione per l’immissione di elettricità in rete a copertura dei costi, e per i quali entro il 31 dicembre 2017 è stata presentata, in chiave integrale, presso l’organo d’esecuzione la notifica di messa in esercizio o la notifica di stato di avanzamento del progetto oppure, in caso di impianti idroelettrici di piccole dimensioni, la seconda notifica di stato di avanzamento del progetto, vengono presi in considerazione conformemente alla data di presentazione della notifica pertinente, a condizione che per i progetti in questione venga presentata entro il 31 marzo 2018 presso l’UFE una domanda per l’ottenimento di un contributo d’investimento.
 
-###### Art. 108[^162]
+###### Art. 108[^201]
 
-###### Art. 108a[^163] Disposizione transitoria della modifica del 24 novembre 2021
+###### Art. 108a[^202] Disposizione transitoria della modifica del 24 novembre 2021
 
 Gli impianti esistenti che sono stati o saranno sostituiti completamente e che prima del 1° gennaio 2022 hanno ottenuto una decisione positiva in merito alla partecipazione al sistema di rimunerazione per l’immissione di elettricità o una garanzia di principio riguardo a un contributo d’investimento, sono considerati anche in futuro impianti nuovi.
 
-###### Art. 108b[^164] Disposizione transitoria della modifica del 20 novembre 2024
+###### Art. 108b[^203] Disposizione transitoria della modifica del 20 novembre 2024
 
 <sup>1</sup> Se prima dell’entrata in vigore della presente modifica a un gestore è stata concessa un’autorizzazione di inizio anticipato dei lavori per un impianto in relazione a un contributo d’investimento, tale autorizzazione si applica anche alla concessione di un premio di mercato fluttuante.
 
 <sup>2</sup> Se il gestore al quale è stato accordato un contributo d’investimento con garanzia di principio prima dell’entrata in vigore della presente modifica desidera beneficiare del premio di mercato fluttuante, deve comunicarlo all’autorità competente entro il 1° giugno 2025.
 
 <sup>3</sup> Gli articoli 89 e 90 capoverso 1 lettera d si applicano a partire dal calcolo dei premi di mercato per l’anno civile 2024 o l’anno idrologico 2023/2024.
+
+###### Art. 108c[^204] Disposizione transitoria della modifica del 26 novembre 2025
+
+<sup>1</sup> Se prima dell’entrata in vigore della presente modifica a un gestore è stato accordato un bonus per l’altitudine, egli continua a riceverlo conformemente al diritto anteriore.
+
+<sup>2</sup> Se un impianto messo in esercizio dopo il 1° gennaio 2026 soddisfa i requisiti che danno diritto a un bonus per la produzione elettrica invernale, il gestore può rinunciare al bonus per l’altitudine accordato per l’impianto e fruire invece del bonus per la produzione elettrica invernale.
+
+<sup>3</sup> La rinuncia al bonus per l’altitudine deve essere comunicata all’organo d’esecuzione entro la fine di settembre dopo il terzo semestre invernale completo. Il bonus per l’altitudine concesso fino a quel momento è compensato con il bonus per la produzione elettrica invernale.
 
 ###### Art. 109 Entrata in vigore
 
@@ -2370,7 +2444,7 @@ Allegato 1.1
 | >50 | 1,2 |
 
 - 2.4 Bonus per le opere idrauliche
-- 2.4.1 Se la quota destinata alla realizzazione delle opere idrauliche secondo lo stato della tecnica, condotte forzate incluse, è inferiore al 20 per cento dei costi di investimento complessivi del progetto, il diritto al bonus per le opere idrauliche decade. Se tale quota è superiore al 50 per cento, si ha diritto al bonus completo. Per i valori compresi fra il 20 e il 50 per cento viene effettuata un’interpolazione lineare secondo il seguente grafico. Le misure di cui all’articolo 83*a* LPAC[^165] o all’articolo 10 LFSP[^166] non sono computabili ai fini del bonus.
+- 2.4.1 Se la quota destinata alla realizzazione delle opere idrauliche secondo lo stato della tecnica, condotte forzate incluse, è inferiore al 20 per cento dei costi di investimento complessivi del progetto, il diritto al bonus per le opere idrauliche decade. Se tale quota è superiore al 50 per cento, si ha diritto al bonus completo. Per i valori compresi fra il 20 e il 50 per cento viene effettuata un’interpolazione lineare secondo il seguente grafico. Le misure di cui all’articolo 83*a* LPAC[^205] o all’articolo 10 LFSP[^206] non sono computabili ai fini del bonus.
 - 2.4.2 Le centrali con utilizzo di acqua di dotazione non hanno diritto al bonus per le opere idrauliche. Gli impianti accessori con una potenza superiore a 100 kW hanno diritto al bonus per le opere idrauliche solo fino alla potenza equivalente di 100 kW.
 
 [Bild]
@@ -2449,10 +2523,10 @@ Il tasso di rimunerazione per gli impianti che sono stati ampliati o rinnovati s
 - 6.1 Per i gestori che entro il 31 dicembre 2017 hanno ottenuto per il proprio impianto una decisione positiva e hanno presentato la prima notifica completa dello stato di avanzamento del progetto secondo il diritto anteriore, si applicano sia per la durata della rimunerazione sia per il calcolo della rimunerazione le disposizioni determinanti al momento della presentazione della prima notifica dello stato di avanzamento del progetto. Le disposizioni transitorie in vigore fino al 31 dicembre 2017 non sono applicabili.
 - 6.2 Per i gestori che entro il 31 dicembre 2013 hanno ottenuto per il proprio impianto una decisione positiva e hanno effettivamente adempiuto il primo stato di avanzamento del progetto, si applicano sia per il periodo di rimunerazione sia per il calcolo della rimunerazione le disposizioni determinanti al momento del raggiungimento dello stato di avanzamento in questione. Le disposizioni transitorie in vigore fino al 31 dicembre 2017 non sono applicabili.
 - 6.3
-  Per gli impianti che sono avanzati sulla lista d’attesa in virtù dell’articolo 3*g*<sup>bis</sup> capoverso 4 lettera b numero 1 dell’ordinanza del 7 dicembre 1998 sull’energia nella versione del 2 dicembre 2016[^167] sulla base della seconda notifica completa dello stato di avanzamento del progetto, la notifica di messa in esercizio deve essere presentata entro i seguenti termini:
+  Per gli impianti che sono avanzati sulla lista d’attesa in virtù dell’articolo 3*g*<sup>bis</sup> capoverso 4 lettera b numero 1 dell’ordinanza del 7 dicembre 1998 sull’energia nella versione del 2 dicembre 2016[^207] sulla base della seconda notifica completa dello stato di avanzamento del progetto, la notifica di messa in esercizio deve essere presentata entro i seguenti termini:
   - a. al più tardi sei anni dopo la comunicazione della decisione positiva, se il gestore l’ha ricevuta entro il 31 dicembre 2015;
   - b. al più tardi il 31 dicembre 2019, se il gestore ha ricevuto la decisione positiva tra il 1° gennaio 2016 e il 1° gennaio 2017.
-- 6.4 Nel caso di un impianto che, in virtù dell’articolo 3*a* dell’ordinanza del 7 dicembre 1998[^168] sull’energia, beneficia di una rimunerazione per l’immissione di elettricità a copertura dei costi o ha ottenuto una decisione positiva, una limitazione della produzione dovuta a un’eventuale condizione posta dalle autorità non comporta l’esclusione dal sistema di rimunerazione per l’immissione di elettricità.
+- 6.4 Nel caso di un impianto che, in virtù dell’articolo 3*a* dell’ordinanza del 7 dicembre 1998[^208] sull’energia, beneficia di una rimunerazione per l’immissione di elettricità a copertura dei costi o ha ottenuto una decisione positiva, una limitazione della produzione dovuta a un’eventuale condizione posta dalle autorità non comporta l’esclusione dal sistema di rimunerazione per l’immissione di elettricità.
 - 6.5 Nel caso di impianti che, in virtù dell’articolo 3*a* dell’ordinanza del 7 dicembre 1998 sull’energia, beneficiano di una rimunerazione per l’immissione di elettricità a copertura dei costi o hanno ottenuto una decisione positiva e che non rispettano i requisiti minimi per ragioni non imputabili al produttore, la rimunerazione continua a essere versata per un periodo pari al massimo a un terzo della durata della rimunerazione, qualora non sia possibile adottare delle contromisure. Se in seguito non rispettano nuovamente i requisiti minimi, questi impianti vengono esclusi dal sistema di rimunerazione per l’immissione di elettricità. Questa norma vale anche per l’anno 2018.
 - 6.6 Non sono considerati nel calcolo del terzo della durata della rimunerazione gli anni in cui la ragione non imputabile al produttore di cui al numero 6.5 risiede in una siccità superiore alla media.
 
@@ -2510,13 +2584,13 @@ Allegato 1.2
 -
   La notifica di messa in esercizio deve contenere almeno le indicazioni e i documenti seguenti:
   - a. data di messa in esercizio;
-  - b. verbale di collaudo con descrizione dettagliata o rapporto di sicurezza conformemente all’articolo 37 dell’ordinanza del 7 novembre 2001[^169] sugli impianti a bassa tensione (OIBT), inclusi verbali di misurazione e di verifica;
+  - b. verbale di collaudo con descrizione dettagliata o rapporto di sicurezza conformemente all’articolo 37 dell’ordinanza del 7 novembre 2001[^209] sugli impianti a bassa tensione (OIBT), inclusi verbali di misurazione e di verifica;
   - c. eventuali modifiche rispetto alle indicazioni fornite nella domanda;
-  - d. certificazione dei dati dell’impianto secondo l’articolo 2 capoverso 2 OGOE[^170].
+  - d. certificazione dei dati dell’impianto secondo l’articolo 2 capoverso 2 OGOE[^210].
 
 ## 5 Disposizioni transitorie per gli impianti messi in esercizio prima del 1° gennaio 2013
 
-- 5.1 Nel caso di impianti messi in esercizio entro il 31 dicembre 2012 e per i quali entro il 31 luglio 2013 è stata emanata una decisione di inclusione nella lista d’attesa (art. 72 cpv. 4 LEne), per la definizione d’impianto, le categorie d’impianto e per il calcolo della rimunerazione è applicabile l’allegato 1.2 numeri 1, 2, 3.1.1, 3.2 e 3.4*a* dell’ordinanza del 7 dicembre 1998 sull’energia nella versione vigente il 1° gennaio 2017[^171]. Le disposizioni transitorie in vigore fino al 31 dicembre 2017 non sono applicabili.
+- 5.1 Nel caso di impianti messi in esercizio entro il 31 dicembre 2012 e per i quali entro il 31 luglio 2013 è stata emanata una decisione di inclusione nella lista d’attesa (art. 72 cpv. 4 LEne), per la definizione d’impianto, le categorie d’impianto e per il calcolo della rimunerazione è applicabile l’allegato 1.2 numeri 1, 2, 3.1.1, 3.2 e 3.4*a* dell’ordinanza del 7 dicembre 1998 sull’energia nella versione vigente il 1° gennaio 2017[^211]. Le disposizioni transitorie in vigore fino al 31 dicembre 2017 non sono applicabili.
 - 5.2 Per gli impianti integrati, con la notifica di messa in esercizio devono essere presentate fotografie che mostrano il generatore solare durante la costruzione e dopo il completamento e dalle quali si può evincere che si tratta di un impianto integrato.
 
 ## 6 Disposizione transitoria della modifica del 23 novembre 2022
@@ -2636,7 +2710,7 @@ Allegato 1.3
 
 - 6.1 Per i gestori che entro il 31 dicembre 2017 hanno ottenuto per il proprio impianto una decisione positiva e hanno presentato la prima notifica completa dello stato di avanzamento del progetto secondo il diritto anteriore, si applicano sia per la durata della rimunerazione sia per il calcolo della rimunerazione le disposizioni determinanti al momento della presentazione della prima notifica dello stato di avanzamento del progetto. Le disposizioni transitorie in vigore fino al 31 dicembre 2017 non sono applicabili.
 - 6.2
-  Per gli impianti che sono avanzati sulla lista d’attesa in virtù dell’articolo 3*g*<sup>bis</sup> capoverso 4 lettera b numero 1 dell’ordinanza del 7 dicembre 1998 sull’energia nella versione del 2 dicembre 2016[^172] sulla base della seconda notifica completa dello stato di avanzamento del progetto, la notifica di messa in esercizio deve essere presentata entro i seguenti termini:
+  Per gli impianti che sono avanzati sulla lista d’attesa in virtù dell’articolo 3*g*<sup>bis</sup> capoverso 4 lettera b numero 1 dell’ordinanza del 7 dicembre 1998 sull’energia nella versione del 2 dicembre 2016[^212] sulla base della seconda notifica completa dello stato di avanzamento del progetto, la notifica di messa in esercizio deve essere presentata entro i seguenti termini:
   - a. al più tardi sette anni dopo la comunicazione della decisione positiva, se il gestore l’ha ricevuta entro il 31 dicembre 2015;
   - b. al più tardi il 31 dicembre 2019, se il gestore ha ricevuto la decisione positiva tra il 1° gennaio 2016 e il 1° gennaio 2017.
 
@@ -2721,12 +2795,12 @@ Allegato 1.4
   La notifica di messa in esercizio deve contenere almeno le seguenti indicazioni:
   - a. data di messa in esercizio;
   - b. eventuali modifiche rispetto alle indicazioni fornite nella domanda o nella notifica dello stato di avanzamento del progetto;
-  - c. attestazione da parte dell’Ufficio federale di topografia che il promotore del progetto ha messo a disposizione tutti i geodati per l’elaborazione secondo la legge federale del 5 ottobre 2007[^173] sulla geoinformazione.
+  - c. attestazione da parte dell’Ufficio federale di topografia che il promotore del progetto ha messo a disposizione tutti i geodati per l’elaborazione secondo la legge federale del 5 ottobre 2007[^213] sulla geoinformazione.
 
 ## 7 Disposizioni transitorie
 
 - 7.1 Per i gestori che prima del 1° gennaio 2018 hanno ottenuto per il proprio impianto una decisione positiva e hanno presentato la prima notifica completa dello stato di avanzamento del progetto secondo il diritto anteriore, vale una durata della rimunerazione di 20 anni.
-- 7.2 Per gli impianti che sono avanzati sulla lista d’attesa in virtù dell’articolo 3*g*<sup>bis</sup> capoverso 4 lettera b numero 1 dell’ordinanza del 7 dicembre 1998 sull’energia nella versione del 2 dicembre 2016[^174] sulla base della notifica completa dello stato di avanzamento del progetto, la notifica della messa in esercizio deve essere presentata al più tardi entro il 31 dicembre 2029.
+- 7.2 Per gli impianti che sono avanzati sulla lista d’attesa in virtù dell’articolo 3*g*<sup>bis</sup> capoverso 4 lettera b numero 1 dell’ordinanza del 7 dicembre 1998 sull’energia nella versione del 2 dicembre 2016[^214] sulla base della notifica completa dello stato di avanzamento del progetto, la notifica della messa in esercizio deve essere presentata al più tardi entro il 31 dicembre 2034.
 
 Allegato 1.5
 
@@ -2783,7 +2857,7 @@ Allegato 1.5
 
 - 2.3 Requisiti ecologici minimi
 - 2.3.1 Il periodo di valutazione per i requisiti ecologici minimi è di tre mesi.
-- 2.3.2 I carburanti rinnovabili devono soddisfare i requisiti che autorizzerebbero a beneficiare di un’agevolazione fiscale per i carburanti rinnovabili secondo l’articolo 12*b* della legge federale del 21 giugno 1996[^175] sull’imposizione degli oli minerali (LIOm).
+- 2.3.2 I carburanti rinnovabili devono soddisfare i requisiti che autorizzerebbero a beneficiare di un’agevolazione fiscale per i carburanti rinnovabili secondo l’articolo 12*b* della legge federale del 21 giugno 1996[^215] sull’imposizione degli oli minerali (LIOm).
 - 2.3.3 Se un carburante rinnovabile viene prodotto e impiegato direttamente in loco per la produzione di elettricità, al momento della messa in esercizio dell’impianto occorre un’autorizzazione da parte dell’Ufficio federale della dogana e della sicurezza dei confini come azienda di produzione con diritto a un’agevolazione fiscale.
 - 2.3.4 Se vengono impiegati carburanti rinnovabili per l’esercizio di un impianto di produzione di elettricità, al momento dell’assunzione della materia occorre per ciascun carburante da impiegare un numero di prova dell’Ufficio federale della dogana e della sicurezza dei confini.
 - 2.3.5 Se viene acquisito gas biogeno dalla rete di distribuzione del gas naturale, i requisiti ecologici minimi sono considerati soddisfatti se il fornitore attesta mediante garanzie di origine che la quantità di gas acquisita proviene dalla rete di distribuzione del gas naturale.
@@ -2899,14 +2973,14 @@ Allegato 1.5
 
 - 9.1 I gestori che prima del 1° gennaio 2018 hanno ottenuto per il proprio impianto una decisione positiva e hanno presentato la notifica completa dello stato di avanzamento del progetto secondo il diritto anteriore hanno diritto a un bonus per lo sfruttamento esterno del calore (bonus di cogenerazione) di 2,5 ct./kWh secondo il diritto anteriore.
 - 9.2
-  Per gli impianti che sono avanzati sulla lista d’attesa in virtù dell’articolo 3*g*<sup>bis</sup> capoverso 4 lettera b numero 1 dell’ordinanza del 7 dicembre 1998 sull’energia nella versione del 2 dicembre 2016[^176] sulla base della seconda notifica completa dello stato di avanzamento del progetto, la notifica di messa in esercizio deve essere presentata entro i seguenti termini:
+  Per gli impianti che sono avanzati sulla lista d’attesa in virtù dell’articolo 3*g*<sup>bis</sup> capoverso 4 lettera b numero 1 dell’ordinanza del 7 dicembre 1998 sull’energia nella versione del 2 dicembre 2016[^216] sulla base della seconda notifica completa dello stato di avanzamento del progetto, la notifica di messa in esercizio deve essere presentata entro i seguenti termini:
   - a. al più tardi sei anni dopo la comunicazione della decisione positiva, se il gestore l’ha ricevuta entro il 31 dicembre 2015;
   - b. al più tardi il 31 dicembre 2019, se il gestore ha ricevuto la decisione positiva tra il 1° gennaio 2016 e il 1° gennaio 2017.
 - 9.3 Nel caso degli IIR, dei forni per l’incenerimento di fanghi e degli impianti a gas di depurazione e a gas di discarica che ottengono già una rimunerazione secondo il diritto anteriore, per i requisiti per il diritto, i requisiti minimi e l’esercizio in corso si applica il diritto anteriore.
 
 Allegato 2.1
 
-(art. 7, 38, 41–43, 45, 46*d,* 46*i* e 46*l*)
+(art. 7, 35, 38, 41–43, 45, 46*d,* 46*i* e 46*l*)
 
 # Rimunerazione unica per gli impianti fotovoltaici
 
@@ -2960,7 +3034,10 @@ Allegato 2.1
 - 2.7 Bonus
 - 2.7.1 Il bonus per gli impianti integrati con un angolo d’inclinazione di almeno 75 gradi ammonta a 400 franchi per kW.
 - 2.7.2 Il bonus per gli impianti annessi o isolati con un angolo d’inclinazione di almeno 75 gradi ammonta a 200 franchi per kW.
-- 2.7.3 Il bonus per gli impianti installati a partire da un’altitudine di 1500 m sul livello del mare ammonta a 250 franchi per kW. La prova che l’impianto non sia annesso a un edificio né integrato al suo interno dev’essere documentata mediante foto.
+- 2.7.3
+  Il bonus per la produzione elettrica invernale ammonta a:
+  - a. per impianti senza consumo proprio, per kW: 3,50 franchi moltiplicato per la maggiore resa elettrica invernale specifica calcolata come media sui primi tre semestri invernali completi;
+  - b. per impianti con consumo proprio, per kW: 2,50 franchi moltiplicato per la maggiore resa elettrica invernale specifica calcolata come media sui primi tre semestri invernali completi.
 - 2.7.4 Il bonus per area di parcheggio ammonta a 250 franchi per kW.
 - 2.8 Per gli impianti integrati che sono stati messi in esercizio dopo il 1° gennaio 2023, valgono i seguenti importi:
 
@@ -2982,7 +3059,7 @@ Allegato 2.1
 |  | 30–<100 kW | 300 | 300 | 300 |
 |  | ≥100 kW | 270 | 270 | 250 |
 
-- 2.10 Per gli impianti nuovi senza consumo proprio con una potenza inferiore a 150 kW e per gli impianti che vengono ampliati in misura considerevole con un aumento di potenza inferiore a 150 kW, il contributo legato alla potenza ammonta a 450 franchi per kW se l’impianto nuovo o ampliato è stato messo in esercizio a partire dal 1° gennaio 2023. Per questi impianti non è versato un contributo di base.
+- 2.10 Per gli impianti nuovi senza consumo proprio con una potenza inferiore a 150 kW e per gli impianti che vengono ampliati in misura considerevole con un aumento di potenza inferiore a 150 kW, il contributo legato alla potenza per la rimunerazione unica elevata ammonta a 450 franchi per kW se l’impianto nuovo o ampliato è stato messo in esercizio a partire dal 1° gennaio 2023. Per questi impianti non è versato un contributo di base.
 
 ## 3 Domanda per gli impianti di piccole dimensioni
 
@@ -2996,8 +3073,8 @@ Allegato 2.1
   - f. consenso dei proprietari fondiari;
   - g. categoria del produttore;
   - h. data di messa in esercizio;
-  - i. verbale di collaudo con descrizione dettagliata o rapporto di sicurezza conformemente all’articolo 37 OIBT[^177], inclusi verbali di misurazione e di verifica;
-  - j. certificazione dei dati dell’impianto secondo l’articolo 2 capoverso 2 OGOE[^178];
+  - i. verbale di collaudo con descrizione dettagliata o rapporto di sicurezza conformemente all’articolo 37 OIBT[^217], inclusi verbali di misurazione e di verifica;
+  - j. certificazione dei dati dell’impianto secondo l’articolo 2 capoverso 2 OGOE[^218];
   - k. per impianti integrati: fotografie che mostrano il generatore solare durante la costruzione e dopo il completamento e dalle quali si può evincere che si tratta di un impianto integrato ai sensi dell’articolo 6.
   - l. per impianti di cui all’articolo 7 capoverso 3: la dichiarazione che il gestore rinuncia alla rimunerazione del contributo legato alla potenza per la potenza a partire da 100 kW.
   - m. la dichiarazione che l’impianto immette in rete tutta l’elettricità prodotta oppure che si fa uso del consumo proprio secondo l’articolo 16 LEne.
@@ -3013,14 +3090,15 @@ Allegato 2.1
   - e. produzione annua prevista;
   - f. consenso dei proprietari fondiari;
   - g. categoria del produttore;
-  - h. la dichiarazione che l’impianto immette in rete tutta l’elettricità prodotta oppure che si fa uso del consumo proprio secondo l’articolo 16 LEne.
+  - h. la dichiarazione che l’impianto immette in rete tutta l’elettricità prodotta oppure che si fa uso del consumo proprio secondo l’articolo 16 LEne;
+  - i. per gli impianti per i quali viene richiesto un bonus per la produzione elettrica invernale: una simulazione della produzione elettrica prevista, che dimostri che l’impianto soddisfa presumibilmente i requisiti per ottenere il bonus.
 - 4.2 Notifica di messa in esercizio
 -
   La notifica di messa in esercizio deve contenere almeno le indicazioni e i documenti seguenti:
   - a. data di messa in esercizio;
   - b. verbale di collaudo con descrizione dettagliata o rapporto di sicurezza conformemente all’articolo 37 OIBT inclusi verbali di misurazione e di verifica;
   - c. eventuali modifiche rispetto alle indicazioni fornite nella domanda;
-  - d. certificazione dei dati dell’impianto secondo l’articolo 2 capoverso 2 OGOE[^179];
+  - d. certificazione dei dati dell’impianto secondo l’articolo 2 capoverso 2 OGOE[^219];
   - e. per gli impianti integrati messi in esercizio entro il 31 dicembre 2012 o a partire dal 1° aprile 2025: fotografie che mostrano il generatore solare durante la costruzione e dopo il completamento e dalle quali si può evincere che si tratta di un impianto integrato ai sensi dell’articolo 6;
   - f. per gli impianti per i quali viene chiesto il bonus per area di parcheggio: fotografie che mostrano che si tratta di un impianto su un’area all’aperto adibita permanentemente al parcheggio.
 
@@ -3145,7 +3223,7 @@ Allegato 2.2
 
 Allegato 2.3
 
-(art. 69, 74, 80*a*, 80*b,*80*d* e 85)
+(art. 30*e*<sup>ter</sup>, 30*e*<sup>quater</sup>, 68, 69, 74, 80*a*, 80*b,*80*d*, 84 e 85)
 
 # Contributi d’investimento per gli impianti a biomassa
 
@@ -3514,7 +3592,7 @@ Allegato 2.5
 - 5.1 Il richiedente fornisce a titolo gratuito a swisstopo e al Cantone di ubicazione, entro al massimo sei mesi dopo il rilevamento effettuato secondo le disposizioni tecniche di swisstopo, i rispettivi geodati.
 - 5.2
   I geodati possono essere utilizzati:
-  - a. da swisstopo nel quadro degli obiettivi della legge del 5 ottobre 2007[^180] sulla geoinformazione e dell’ordinanza del 21 maggio 2008[^181] sulla geologia nazionale;
+  - a. da swisstopo nel quadro degli obiettivi della legge del 5 ottobre 2007[^220] sulla geoinformazione e dell’ordinanza del 21 maggio 2008[^221] sulla geologia nazionale;
   - b. dai Cantoni di ubicazione secondo le rispettive regolamentazioni cantonali.
 - 5.3
   swisstopo mette a disposizione del pubblico i geodati primari e i geodati primari processati scaduti i termini elencati qui di seguito, che decorrono a partire dal rilevamento:
@@ -3567,20 +3645,15 @@ Allegato 3
 
 ## 1 Tasso d’interesse calcolatorio
 
-- Il tasso d’interesse calcolatorio corrisponde al costo medio ponderato del capitale. Il calcolo e la comunicazione si determinano, fatte salve le deroghe menzionate al numero 3, sulla scorta dell’articolo 13 capoversi 3 lettera b e 3<sup>bis</sup> in combinato disposto con l’allegato 1 dell’ordinanza del 14 marzo 2008[^182] sull’approvvigionamento elettrico (OAEl).
+- Il tasso d’interesse calcolatorio corrisponde al costo medio ponderato del capitale. Il calcolo e la comunicazione si determinano, fatte salve le deroghe menzionate ai numeri seguenti, sulla scorta dell’articolo 13 capoversi 3 lettera b, 3<sup>bis</sup> e 3<sup>ter</sup> dell’ordinanza del 14 marzo 2008[^222] sull’approvvigionamento elettrico (OAEl) in combinato disposto con l’allegato 1 OAEl.
 
 ## 1a Deroga al numero 1.1 allegato 1 OAEl
 
 - Il costo del capitale proprio e il costo del capitale di terzi sono ponderati nella misura del 50 per cento ciascuno.
 
-## 2 Deroga al numero 2.4 allegato 1 OAEl
+## 2 ...
 
--
-  La determinazione avviene ogni anno entro la fine del mese di marzo e vale:
-  - a. nei contributi d’investimento, per l’anno in corso;
-  - b. nel premio di mercato, per l’anno precedente.
-
-## 3 Deroga al numero 5 allegato 1 OAEl
+## 3 Deroghe al numero 4 allegato 1 OAEl
 
 - 3.1 Il coefficiente di leva finanziaria corrisponde a una quota del capitale complessivo pari al 50 per cento per il capitale proprio e al 50 per cento per il capitale di terzi.
 - 3.2 L’unlevered beta è determinato sulla base di un gruppo di imprese di approvvigionamento energetico europee comparabili (peer group). Il peer group viene verificato ogni anno e se possibile migliorato. Se i dati disponibili del mercato dei capitali non consentono di costituire un peer group per determinate tecnologie, il beta viene determinato grazie a un’inchiesta svolta presso numerosi esperti del settore per valutare i pertinenti rischi degli investimenti in tale tecnologia.
@@ -3650,6 +3723,7 @@ Allegato 5
   - a. per le centrali elettriche a legna: allegato 1.5 numeri 2.1 e 2.3 nonché allegato 2.3 numero 3.2;
   - b. per tutte le altre categorie: allegato 1.5 numero 2.
 - 2.2 Per gli impianti che non rientrano nel finanziamento dei costi supplementari secondo l’articolo 73 capoverso 4 LEne e chiedono un contributo alle spese d’esercizio, i requisiti energetici minimi devono essere soddisfatti entro il 31 dicembre 2027.
+- 2.3 Il periodo di valutazione per i requisiti energetici minimi delle centrali elettriche a legna è di un anno civile.
 
 ## 3 Importo del contributo
 
@@ -3717,7 +3791,7 @@ Allegato 5
 - 3.6 Bonus per lo sfruttamento di calore
 - 3.6.1
   Il bonus per lo sfruttamento di calore da impianti di produzione di biogas viene accordato se nel corso di un anno civile:
-  - a. per gli impianti che soddisfano i requisiti per il bonus di cui al nume-ro 3.4 o 3.5: almeno il 25 per cento del calore netto viene sfruttato ester-namente;
+  - a. per gli impianti che soddisfano i requisiti per il bonus di cui al numero 3.4 o 3.5: almeno il 25 per cento del calore netto viene sfruttato esternamente;
   - b. per tutti gli altri impianti: almeno il 30 per cento del calore netto viene sfruttato esternamente.
 - 3.6.2 Il bonus per lo sfruttamento del calore è cumulabile con i bonus per biomassa agricola di cui ai numeri 3.4 e 3.5.
 - 3.6.3 L’importo del bonus per lo sfruttamento del calore secondo le classi di potenza ammonta a:
@@ -3752,8 +3826,8 @@ Allegato 5
   La notifica di messa in esercizio deve contenere almeno le indicazioni seguenti:
   - a. data di messa in esercizio;
   - b. eventuali modifiche rispetto al numero 5.1, se al momento della presentazione della domanda l’impianto non era ancora in esercizio;
-  - c. verbale di collaudo con descrizione dettagliata o rapporto di sicurezza conformemente all’articolo 37 OIBT[^183], inclusi verbali di misurazione e di verifica;
-  - d. certificazione dei dati dell’impianto secondo l’articolo 2 capoverso 2 OGOE[^184].
+  - c. verbale di collaudo con descrizione dettagliata o rapporto di sicurezza conformemente all’articolo 37 OIBT[^223], inclusi verbali di misurazione e di verifica;
+  - d. certificazione dei dati dell’impianto secondo l’articolo 2 capoverso 2 OGOE[^224].
 
 Allegato 6.1
 
@@ -3875,7 +3949,7 @@ Allegato 6.1
   - b. per gli ampliamenti considerevoli: le garanzie di origine rilasciate per l’impianto ampliato dedotte le garanzie di origine che sarebbero state rilasciate per l’impianto prima dell’ampliamento;
   - c. per i rinnovamenti considerevoli: le garanzie di origine rilasciate per l’impianto rinnovato dedotte le garanzie di origine che sarebbero state rilasciate per le parti dell’impianto non rinnovate.
 - 4.2.7
-  La possibilità di ricavo dalla partecipazione alla riserva invernale è determinata secondo l’ordinanza del 25 gennaio 2023[^185] sulla riserva invernale (OREI). Si considerano:
+  La possibilità di ricavo dalla partecipazione alla riserva invernale è determinata secondo l’ordinanza del 25 gennaio 2023[^225] sulla riserva invernale (OREI). Si considerano:
   - a. per i nuovi impianti: la nuova capacità di accumulo totale;
   - b. per gli ampliamenti considerevoli: la capacità di accumulo aggiuntiva creata con l’ampliamento;
   - c. per i rinnovamenti considerevoli: la capacità di accumulo che può essere mantenuta a lungo termine attraverso il rinnovamento.
@@ -3883,8 +3957,8 @@ Allegato 6.1
 - 4.3.1
   Per gli impianti controllabili con una potenza superiore a 3 MW la produzione supplementare annua corrisponde:
   - a. per i nuovi impianti: alla produzione netta dell’impianto, determinata con un software di ottimizzazione della centrale elettrica, alla quale viene aggiunta la nuova quantità di energia accumulabile;
-  - b. per gli ampliamenti considerevoli: alla quota della produzione netta determinata con un software di ottimizzazione della centrale elettrica per l’impianto dopo l’ampliamento; la quota corrisponde al rapporto tra il ricavo supplementare e il ricavo complessivo dopo l’ampliamento; il ricavo supplementare corrisponde alla differenza tra il ricavo ottenibile con l’impianto ampliato e il ricavo che si sarebbe potuto ottenere con l’impianto prima dell’ampliamento;
-  - c. per i rinnovamenti considerevoli: alla quota della produzione netta determinata con un software di ottimizzazione della centrale elettrica per l’impianto dopo il rinnovamento; la quota corrisponde al rapporto tra il ricavo supplementare e il ricavo complessivo dopo il rinnovamento; il ricavo supplementare corrisponde alla differenza tra il ricavo ottenibile con l’impianto rinnovato e il ricavo che si sarebbe potuto ottenere con le parti dell’impianto non rinnovate.
+  - b. per gli ampliamenti considerevoli: alla quota della produzione netta determinata con un software di ottimizzazione della centrale elettrica per l’impianto dopo l’ampliamento; la quota corrisponde al rapporto tra il ricavo supplementare e il ricavo complessivo dopo l’ampliamento; il ricavo supplementare corrisponde alla differenza tra il ricavo ottenibile con l’impianto ampliato e il ricavo che si sarebbe potuto ottenere con l’impianto prima dell’ampliamento; a tale quota viene aggiunta la nuova quantità di energia accumulabile;
+  - c. per i rinnovamenti considerevoli: alla quota della produzione netta determinata con un software di ottimizzazione della centrale elettrica per l’impianto dopo il rinnovamento; la quota corrisponde al rapporto tra il ricavo supplementare e il ricavo complessivo dopo il rinnovamento; il ricavo supplementare corrisponde alla differenza tra il ricavo ottenibile con l’impianto rinnovato e il ricavo che si sarebbe potuto ottenere con le parti dell’impianto non rinnovate; a tale quota viene aggiunta la quantità di energia accumulabile risparmiata.
 - 4.3.2
   Per tutti gli impianti non controllabili e per gli impianti controllabili con una potenza pari o inferiore a 3 MW si considera come produzione supplementare:
   - a. per i nuovi impianti: la produzione netta;
@@ -4132,179 +4206,219 @@ Allegato 6.3
 [^7]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
 [^8]: RS 814.600
 [^9]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^10]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^11]: Introdotta dalla cifra I dell’O del 24 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 275).
-[^12]: RS 814.20
-[^13]: RS 923.0
+[^10]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^11]: RS 814.20
+[^12]: RS 923.0
+[^13]: RS 730.01
 [^14]: RS 730.01
-[^15]: RS 730.01
-[^16]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6129).
-[^17]: Nuovo testo giusta la cifra I dell’O del 24 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 275).
-[^18]: RS 641.20
-[^19]: Introdotto dalla cifra I dell’O del 27 feb. 2019 (RU 2019 923). Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
-[^20]: Abrogato dalla cifra I dell’O del 20 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 708).
-[^21]: Introdotto dalla cifra I dell’O del 27 feb. 2019 (RU 2019 923). Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^22]: Nuovo testo giusta la cifra I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
-[^23]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^24]: Abrogato dalla cifra I dell’O del 20 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 708).
-[^25]: Nuovo testo giusta la cifra I del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
-[^26]: Introdotto dalla cifra I dell’O del 27 feb. 2019 (RU 2019 923). Abrogato dalla cifra I dell’O del 20 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 708).
+[^15]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6129).
+[^16]: Nuovo testo giusta la cifra I dell’O del 24 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 275).
+[^17]: RS 641.20
+[^18]: Introdotto dalla cifra I dell’O del 27 feb. 2019 (RU 2019 923). Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
+[^19]: Abrogato dalla cifra I dell’O del 20 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 708).
+[^20]: Introdotto dalla cifra I dell’O del 27 feb. 2019 (RU 2019 923). Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^21]: Nuovo testo giusta la cifra I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
+[^22]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^23]: Abrogato dalla cifra I dell’O del 20 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 708).
+[^24]: Nuovo testo giusta la cifra I del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
+[^25]: Introdotto dalla cifra I dell’O del 27 feb. 2019 (RU 2019 923). Abrogato dalla cifra I dell’O del 20 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 708).
+[^26]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
 [^27]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^28]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^29]: Nuovo testo giusta la cifra I dell’O del 24 mag. 2023, in vigore dal 1° apr. 2023 (RU 2023 275).
-[^30]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^31]: Abrogato dalla cifra I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 771).
+[^28]: Nuovo testo giusta la cifra I dell’O del 24 mag. 2023, in vigore dal 1° apr. 2023 (RU 2023 275).
+[^29]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^30]: Abrogato dalla cifra I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 771).
+[^31]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
 [^32]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
 [^33]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^34]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^35]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
-[^36]: Introdotta dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^34]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
+[^35]: Introdotta dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^36]: RS 730.01
 [^37]: RS 730.01
-[^38]: RS 641.20
-[^39]: RS 730.01
-[^40]: RS 730.010.1
-[^41]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^42]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^43]: Introdotto dalla cifra I dell’O del 25 nov. 2020 (RU 2020 6129). Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
-[^44]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 383).
-[^45]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^46]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^47]: RS 616.1
-[^48]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^49]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^50]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^51]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^52]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^53]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^54]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^55]: Introdotto dalla cifra I dell’O del 24 nov. 2021 (RU 2021 820). Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^56]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 771). Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^57]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 771). Abrogato dalla cifra I dell’O del 20 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 708).
-[^58]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^59]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3479).
-[^60]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^38]: Introdotto dalla cifra II dell’O del 19 feb. 2025, in vigore dal 1° gen. 2026 (RU 2025 138).
+[^39]: RS 641.20
+[^40]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^41]: RS 730.01
+[^42]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^43]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^44]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^45]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^46]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^47]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^48]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^49]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^50]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^51]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^52]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^53]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^54]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^55]: RS 730.010.1
+[^56]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^57]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^58]: Introdotto dalla cifra I dell’O del 25 nov. 2020 (RU 2020 6129). Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
+[^59]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 383).
+[^60]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
 [^61]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^62]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^63]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^64]: Introdotto dalla cifra I dell’O del 17 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 144).
-[^65]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^66]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6129).
-[^67]: Nuovo testo giusta la cifra I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
-[^68]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6129).
-[^69]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^70]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^71]: Abrogato dalla cifra I dell’O del 20 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 708).
-[^72]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^73]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^74]: Abrogata dalla cifra I dell’O del 20 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 708).
-[^75]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
-[^76]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^62]: RS 616.1
+[^63]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^64]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^65]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^66]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^67]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^68]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^69]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^70]: Introdotto dalla cifra I dell’O del 24 nov. 2021 (RU 2021 820). Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^71]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 771). Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^72]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 771). Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^73]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^74]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^75]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3479).
+[^76]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
 [^77]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^78]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^79]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
-[^80]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
-[^81]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
-[^82]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
-[^83]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
-[^84]: Introdotta dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
-[^85]: Introdotta dalla cifra I dell’O del 17 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 144).
-[^86]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
-[^87]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
-[^88]: Introdotta dalla cifra I dell’O del 17 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 144).
-[^89]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^90]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^91]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 383).
-[^92]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^78]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^79]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^80]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^81]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^82]: Introdotto dalla cifra I dell’O del 17 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 144).
+[^83]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^84]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6129).
+[^85]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^86]: Introdotta dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^87]: Nuovo testo giusta la cifra I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
+[^88]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^89]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6129).
+[^90]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^91]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^92]: Originario art. 46a. Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
 [^93]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^94]: RS 730.01
-[^95]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3479).
-[^96]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^97]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^98]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^99]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^100]: Nuovo testo giusta la cifra I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
-[^101]: Nuovo testo giusta la cifra I dell’O del 24 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 275).
-[^102]: RS 814.20
-[^103]: RS 923.0
-[^104]: Introdotta dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^105]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^106]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
-[^107]: Abrogati dalla cifra I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 771).
-[^108]: Abrogato dalla cifra I dell’O del 20 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 708).
-[^109]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^110]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^111]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^112]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^113]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^114]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^115]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^116]: Introdotta dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^117]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^118]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^119]: Abrogata dalla cifra II dell’O del 27 feb. 2019, con effetto dal 1° apr. 2019 (RU 2019 923).
-[^120]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^121]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
-[^122]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^123]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^94]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^95]: Abrogata dalla cifra I dell’O del 20 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 708).
+[^96]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^97]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^98]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
+[^99]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^100]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^101]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^102]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^103]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^104]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^105]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
+[^106]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
+[^107]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
+[^108]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
+[^109]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
+[^110]: Introdotta dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
+[^111]: Introdotta dalla cifra I dell’O del 17 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 144).
+[^112]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^113]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^114]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^115]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^116]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^117]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^118]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
+[^119]: Introdotta dalla cifra I dell’O del 17 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 144).
+[^120]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^121]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^122]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 383).
+[^123]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
 [^124]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^125]: Abrogati dalla cifra I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 771).
-[^126]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^127]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^125]: RS 730.01
+[^126]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3479).
+[^127]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
 [^128]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^129]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^130]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^131]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^132]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^133]: Abrogato dalla cifra I dell’O del 21 mag. 2025, con effetto dal 1° lug. 2025 (RU 2025 383).
-[^134]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^135]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^136]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^137]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^129]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^130]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^131]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^132]: Nuovo testo giusta la cifra I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
+[^133]: Nuovo testo giusta la cifra I dell’O del 24 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 275).
+[^134]: RS 814.20
+[^135]: RS 923.0
+[^136]: Introdotta dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^137]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
 [^138]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
-[^139]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^140]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^141]: Correzione del 10 set. 2025 (RU 2025 552).
-[^142]: Introdotta dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^139]: Abrogati dalla cifra I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 771).
+[^140]: Abrogato dalla cifra I dell’O del 20 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 708).
+[^141]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^142]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
 [^143]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^144]: RS 730.01
-[^145]: RS 616.1
-[^146]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^147]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^148]: RS 641.20
-[^149]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
+[^144]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^145]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^146]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^147]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^148]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^149]: Introdotta dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
 [^150]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^151]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^152]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^153]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^154]: Nuovo testo giusta la cifra I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
-[^155]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^156]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^157]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^158]: Introdotto dalla cifra I dell’O del 17 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 144).
-[^159]: RS 641.61
-[^160]: RU 2016 4617
-[^161]: Nuovo testo giusta la cifra I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
-[^162]: Abrogato dalla cifra I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 771).
-[^163]: Introdotto dalla cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 820).
-[^164]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^165]: RS 814.20
-[^166]: RS 923.0
-[^167]: RU 2016 4617
-[^168]: RU 2011 4067, 2015 4781
-[^169]: RS 734.27
-[^170]: RS 730.010.1
-[^171]: RU 2010 809 6125, 2011 4067, 2012 607 4555, 2013 3631, 2014 611 3683, 2015 4781, 2016 4617
-[^172]: RU 2016 4617
-[^173]: RS 510.62
-[^174]: RU 2016 4617 cifra I e II.
-[^175]: RS 641.61
-[^176]: RU 2016 4617
-[^177]: RS 734.27
-[^178]: RS 730.010.1
-[^179]: RS 730.010.1
-[^180]: RS 510.62
-[^181]: RS 510.624
-[^182]: RS 734.71
-[^183]: RS 734.27
-[^184]: RS 730.010.1
-[^185]: RS 734.722
+[^151]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^152]: Abrogata dalla cifra II dell’O del 27 feb. 2019, con effetto dal 1° apr. 2019 (RU 2019 923).
+[^153]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^154]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
+[^155]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^156]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^157]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^158]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^159]: Abrogati dalla cifra I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 771).
+[^160]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^161]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^162]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^163]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^164]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^165]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^166]: Abrogato dalla cifra I dell’O del 26 nov. 2022, con effetto dal 1° gen. 2026 (RU 2025 830).
+[^167]: Abrogato dalla cifra I dell’O del 21 mag. 2025, con effetto dal 1° lug. 2025 (RU 2025 383).
+[^168]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^169]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^170]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^171]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^172]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^173]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
+[^174]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^175]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^176]: Correzione del 10 set. 2025 (RU 2025 552).
+[^177]: Introdotta dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^178]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^179]: RS 730.01
+[^180]: RS 616.1
+[^181]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^182]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^183]: RS 641.20
+[^184]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
+[^185]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^186]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^187]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^188]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^189]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^190]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^191]: Nuovo testo giusta la cifra I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
+[^192]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^193]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^194]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
+[^195]: Introdotto dalla cifra I dell’O del 17 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 144).
+[^196]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^197]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^198]: RS 641.61
+[^199]: RU 2016 4617
+[^200]: Nuovo testo giusta la cifra I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
+[^201]: Abrogato dalla cifra I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 771).
+[^202]: Introdotto dalla cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 820).
+[^203]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^204]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 830).
+[^205]: RS 814.20
+[^206]: RS 923.0
+[^207]: RU 2016 4617
+[^208]: RU 2011 4067, 2015 4781
+[^209]: RS 734.27
+[^210]: RS 730.010.1
+[^211]: RU 2010 809 6125, 2011 4067, 2012 607 4555, 2013 3631, 2014 611 3683, 2015 4781, 2016 4617
+[^212]: RU 2016 4617
+[^213]: RS 510.62
+[^214]: RU 2016 4617 cifre I e II
+[^215]: RS 641.61
+[^216]: RU 2016 4617
+[^217]: RS 734.27
+[^218]: RS 730.010.1
+[^219]: RS 730.010.1
+[^220]: RS 510.62
+[^221]: RS 510.624
+[^222]: RS 734.71
+[^223]: RS 734.27
+[^224]: RS 730.010.1
+[^225]: RS 734.722
