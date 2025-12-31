@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordinanza del DEFR del 22 settembre 1997 sull'agricoltura biologica"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20250101-it-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20260101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DEFR<br>sull’agricoltura biologica
 
-del 22 settembre 1997 (Stato 1° gennaio 2025)
+del 22 settembre 1997 (Stato 1° gennaio 2026)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^1],
 
@@ -76,7 +76,10 @@ Sono ammessi le pratiche e i trattamenti enologici di cui all’allegato II part
 
 ###### Art. 3d[^23] Pratiche e trattamenti per la produzione di derrate alimentari biologiche trasformate
 
-Le pratiche con resina scambiatrice di ioni e adsorbente sono ammesse soltanto nella preparazione di derrate alimentari per persone con particolari esigenze nutrizionali giusta l’articolo 2 lettere a–c ODPPE[^24].
+Le pratiche con resina scambiatrice di ioni e adsorbente sono ammesse:
+
+- a. nella preparazione di derrate alimentari per persone con particolari esigenze nutrizionali giusta l’articolo 2 lettere a–c ODPPE[^24];
+- b. nella deacidificazione parziale del succo di pera per la fabbricazione di miele di pere con un tenore di acido di 6–12 g di acido malico/kg e un valore Brix di 80–82° Brix, destinato esclusivamente al mercato svizzero.
 
 ###### Art. 4[^25]
 
@@ -113,25 +116,25 @@ Nella trasformazione di alimenti biologici per animali e nell’alimentazione di
 
 - a. materie prime biologiche per alimenti per animali;
 - b. materie prime e additivi per alimenti per animali di cui all’allegato 7;
-- c. sale sotto forma di sale marino o salgemma grezzo.[^32]
+- c.[^32] sale.[^33]
 
-<sup>2</sup> Sono fatte salve le disposizioni dell’ordinanza del 26 ottobre 2011[^33] sugli alimenti per animali.
+<sup>2</sup> Sono fatte salve le disposizioni dell’ordinanza del 26 ottobre 2011[^34] sugli alimenti per animali.
 
-###### Art. 4c[^34] Prodotti per la pulizia e la disinfezione
+###### Art. 4c[^35] Prodotti per la pulizia e la disinfezione
 
 <sup>1</sup> Le sostanze secondo l’allegato 8 numero 1 e i prodotti secondo l’allegato 8 numero 2 sono autorizzati nella detenzione biologica degli animali da reddito.
 
 <sup>2</sup> Le sostanze secondo l’allegato 8 numero 3 non devono essere impiegate come prodotti biocidi per la disinfezione.
 
-###### Art. 4d[^35]
+###### Art. 4d[^36]
 
-###### Art. 4e[^36] Trasmissione dei dati da parte degli enti di certificazione
+###### Art. 4e[^37] Trasmissione dei dati da parte degli enti di certificazione
 
 <sup>1</sup> I dati relativi all’anno precedente vanno trasmessi ogni anno entro il 31 gennaio all’Ufficio federale dell’agricoltura (UFAG).
 
 <sup>2</sup> Per la trasmissione dei dati del rapporto annuale secondo l’articolo 30*d* capoverso 3 dell’ordinanza del 22 settembre 1997 sull’agricoltura biologica, gli enti di certificazione utilizzano i modelli di cui all’allegato 12 della presente ordinanza. L’organo cantonale di controllo delle derrate alimentari competente può chiedere agli enti di certificazione il rapporto annuale relativo alle imprese del suo Cantone.
 
-# Sezione 2:[^37] Esigenze riguardanti l’apicoltura e i prodotti dell’apicoltura
+# Sezione 2:[^38] Esigenze riguardanti l’apicoltura e i prodotti dell’apicoltura
 
 ###### Art. 5 Superficie agricola utile
 
@@ -153,23 +156,23 @@ Le aziende apicole possono caratterizzare i loro prodotti quali prodotti biologi
 
 <sup>1</sup> Nella scelta delle razze occorre tenere conto della capacità degli animali di adattarsi alle condizioni locali, della loro vitalità e della loro resistenza alle malattie. È privilegiato l’uso di razze europee di *apis mellifera* e dei loro ecotipi locali.
 
-<sup>2</sup> Per il rinnovo degli apiari, nell’unità di produzione biologica è possibile incorporare ogni anno il 20 per cento di api regine e sciami non conformi alle disposizioni della presente ordinanza, a condizione che le api regine e gli sciami siano collocati in alveari con favi o fogli cerei provenienti da unità di produzione biologica. In tal caso non si applica il periodo di conversione.[^38]
+<sup>2</sup> Per il rinnovo degli apiari, nell’unità di produzione biologica è possibile incorporare ogni anno il 20 per cento di api regine e sciami non conformi alle disposizioni della presente ordinanza, a condizione che le api regine e gli sciami siano collocati in alveari con favi o fogli cerei provenienti da unità di produzione biologica. In tal caso non si applica il periodo di conversione.[^39]
 
-<sup>2bis</sup> Per gli esami funzionali di cui all’articolo 4 dell’ordinanza del 14 novembre 2007[^39] sull’allevamento di animali, le api che non provengono da aziende biologiche possono essere tenute nell’azienda biologica, a condizione che siano collocate in alveari con favi o fogli cerei provenienti da unità di produzione biologica. In questo caso non vi è un periodo di conversione.[^40]
+<sup>2bis</sup> Per gli esami funzionali di cui all’articolo 4 dell’ordinanza del 14 novembre 2007[^40] sull’allevamento di animali, le api che non provengono da aziende biologiche possono essere tenute nell’azienda biologica, a condizione che siano collocate in alveari con favi o fogli cerei provenienti da unità di produzione biologica. In questo caso non vi è un periodo di conversione.[^41]
 
-<sup>3</sup> In caso di elevata mortalità a causa di problemi sanitari o di catastrofi è possibile, dopo avere ottenuto a titolo preliminare l’autorizzazione scritta dell’ente di certificazione, ricostituire gli apiari attraverso l’acquisto di colonie provenienti da allevamenti convenzionali, se non sono disponibili colonie che soddisfano le esigenze della presente ordinanza; in questo caso va rispettato un periodo di conversione di un anno.[^41]
+<sup>3</sup> In caso di elevata mortalità a causa di problemi sanitari o di catastrofi è possibile, dopo avere ottenuto a titolo preliminare l’autorizzazione scritta dell’ente di certificazione, ricostituire gli apiari attraverso l’acquisto di colonie provenienti da allevamenti convenzionali, se non sono disponibili colonie che soddisfano le esigenze della presente ordinanza; in questo caso va rispettato un periodo di conversione di un anno.[^42]
 
 ###### Art. 9 Ubicazione degli apiari
 
 L’ubicazione degli apiari deve:
 
 - a. essere tale che nel raggio di 3 km dall’apiario le fonti di bottinaggio siano costituite essenzialmente da piante coltivate secondo il metodo di produzione biologico e/o flora spontanea, conformemente a quanto previsto al capitolo 2 dell’ordinanza sull’agricoltura biologica, e da piante coltivate che pur non adempiendo le disposizioni della presente ordinanza sono sottoposte a cure che soddisfano le condizioni della Confederazione riguardanti la prova che le esigenze ecologiche sono rispettate e sono prive di un’influenza significativa sulla qualità biologica dei prodotti apicoli;
-- b.[^42] essere sufficientemente distante da fonti potenzialmente contaminanti per i prodotti dell’apicoltura o nocive per la salute delle api. L’ente di certificazione stabilisce misure volte ad assicurare il rispetto di tale condizione. Le presenti disposizioni non si applicano alle aree nelle quali non vi è fioritura o quando gli alveari sono inoperosi;
+- b.[^43] essere sufficientemente distante da fonti potenzialmente contaminanti per i prodotti dell’apicoltura o nocive per la salute delle api. L’ente di certificazione stabilisce misure volte ad assicurare il rispetto di tale condizione. Le presenti disposizioni non si applicano alle aree nelle quali non vi è fioritura o quando gli alveari sono inoperosi;
 - c. garantire fonti naturali di nettare, melata e polline sufficienti nonché l’accesso all’acqua per le api.
 
 ###### Art. 10 Registro dell’ubicazione degli apiari
 
-<sup>1</sup> L’apicoltore fornisce all’ente di certificazione un inventario cartografico in scala adeguata dell’ubicazione delle arnie, con l’indicazione di luogo (denominazioni locali e indicazioni sui fondi), mielata, numero delle colonie, luoghi di stoccaggio dei prodotti ed eventualmente luoghi nei quali si svolgono determinati processi di trasformazione e d’imballaggio. Se il DEFR non ha designato alcuna zona o regione di cui all’articolo 16*h* capoverso 3 dell’ordinanza sull’agricoltura biologica, l’apicoltore è tenuto a fornire all’ente di certificazione adeguate prove documentali, incluse eventuali analisi appropriate, per dimostrare che le aree di bottinaggio accessibili alle sue colonie rispondono ai criteri previsti dalla presente ordinanza.[^43]
+<sup>1</sup> L’apicoltore fornisce all’ente di certificazione un inventario cartografico in scala adeguata dell’ubicazione delle arnie, con l’indicazione di luogo (denominazioni locali e indicazioni sui fondi), mielata, numero delle colonie, luoghi di stoccaggio dei prodotti ed eventualmente luoghi nei quali si svolgono determinati processi di trasformazione e d’imballaggio. Se il DEFR non ha designato alcuna zona o regione di cui all’articolo 16*h* capoverso 3 dell’ordinanza sull’agricoltura biologica, l’apicoltore è tenuto a fornire all’ente di certificazione adeguate prove documentali, incluse eventuali analisi appropriate, per dimostrare che le aree di bottinaggio accessibili alle sue colonie rispondono ai criteri previsti dalla presente ordinanza.[^44]
 
 <sup>2</sup> L’ente di certificazione deve essere informato degli spostamenti degli apiari entro un termine con esso convenuto (p. es., registro delle migrazioni).
 
@@ -178,7 +181,7 @@ L’ubicazione degli apiari deve:
 Per ogni colonia l’apicoltore deve tenere un registro nel quale annota:
 
 - a. l’ubicazione degli alveari;
-- b. i dati sull’identificazione delle colonie (secondo l’O del 27 giu. 1995[^44] sulle epizoozie - controllo degli effettivi delle colonie d’api);
+- b. i dati sull’identificazione delle colonie (secondo l’O del 27 giu. 1995[^45] sulle epizoozie - controllo degli effettivi delle colonie d’api);
 - c. i dati sull’alimentazione artificiale;
 - d. l’asportazione dei melari e le operazioni di smielatura.
 
@@ -188,7 +191,7 @@ Per ogni colonia l’apicoltore deve tenere un registro nel quale annota:
 
 <sup>2</sup> La nutrizione artificiale delle colonie è autorizzata qualora le riserve costituite da queste ultime non siano sufficienti. Per la nutrizione artificiale deve essere utilizzato miele biologico, preferibilmente della stessa unità biologica.
 
-<sup>3</sup> Per la nutrizione artificiale è possibile utilizzare, con l’autorizzazione dell’ente di certificazione, sciroppo o canditi ottenuti con metodo di produzione biologica in luogo del miele biologico, segnatamente quando ciò sia richiesto dalle condizioni climatiche che provocano la cristallizzazione del miele (p. es. a seguito della formazione di miele di melicitosio).[^45]
+<sup>3</sup> Per la nutrizione artificiale è possibile utilizzare, con l’autorizzazione dell’ente di certificazione, sciroppo o canditi ottenuti con metodo di produzione biologica in luogo del miele biologico, segnatamente quando ciò sia richiesto dalle condizioni climatiche che provocano la cristallizzazione del miele (p. es. a seguito della formazione di miele di melicitosio).[^46]
 
 <sup>4</sup> La nutrizione artificiale è autorizzata soltanto tra l’ultima raccolta di miele e i 15 giorni prima dell’inizio del successivo periodo di flusso del nettare o della mielata.
 
@@ -201,13 +204,13 @@ Per ogni colonia l’apicoltore deve tenere un registro nel quale annota:
 La profilassi nel settore apicolo si basa sui seguenti principi:
 
 - a. selezione di razze resistenti adeguate;
-- b.[^46] applicazione di pratiche adeguate che favoriscono un’elevata resistenza alle malattie e la prevenzione delle infezioni, come il ringiovanimento periodico delle colonie, l’ispezione sistematica degli alveari, in particolare della covata, al fine di individuare situazioni anomale dal punto di vista sanitario, la disinfezione periodica del materiale e delle attrezzature con sostanze autorizzate nell’apicoltura biologica secondo l’allegato 8, il rinnovo periodico dei favi e sufficienti scorte di polline e miele nelle arnie.
+- b.[^47] applicazione di pratiche adeguate che favoriscono un’elevata resistenza alle malattie e la prevenzione delle infezioni, come il ringiovanimento periodico delle colonie, l’ispezione sistematica degli alveari, in particolare della covata, al fine di individuare situazioni anomale dal punto di vista sanitario, la disinfezione periodica del materiale e delle attrezzature con sostanze autorizzate nell’apicoltura biologica secondo l’allegato 8, il rinnovo periodico dei favi e sufficienti scorte di polline e miele nelle arnie.
 
 <sup>2</sup> L’uso di medicinali allopatici ottenuti per sintesi chimica per trattamenti preventivi è vietato.
 
 ###### Art. 14 Trattamenti veterinari
 
-<sup>1</sup> Colonie ammalate o infestate devono essere trattate immediatamente secondo l’ordinanza del 27 giugno 1995[^47] sulle epizoozie. Se necessario, vanno isolate in un apposito apiario.
+<sup>1</sup> Colonie ammalate o infestate devono essere trattate immediatamente secondo l’ordinanza del 27 giugno 1995[^48] sulle epizoozie. Se necessario, vanno isolate in un apposito apiario.
 
 <sup>2</sup> I medicinali veterinari possono essere utilizzati soltanto se sono stati omologati dall’Istituto svizzero per gli agenti terapeutici. Fanno eccezione l’acido formico, l’acido lattico, l’acido acetico e l’acido ossalico nonché il mentolo, il timolo, l’eucaliptolo o la canfora per la lotta contro la *Varroa jacobsoni*.
 
@@ -225,9 +228,9 @@ La profilassi nel settore apicolo si basa sui seguenti principi:
 
 <sup>1</sup> La distruzione delle api nei favi come metodo associato alla raccolta dei prodotti dell’apicoltura è vietata.
 
-<sup>2</sup> Le mutilazioni come la spuntatura delle ali delle api regine non sono permesse. Fa eccezione la spuntatura delle ali delle api regine per eseguire esami funzionali conformemente all’articolo 4 dell’ordinanza del 14 novembre 2007[^48] sull’allevamento di animali.[^49]
+<sup>2</sup> Le mutilazioni come la spuntatura delle ali delle api regine non sono permesse. Fa eccezione la spuntatura delle ali delle api regine per eseguire esami funzionali conformemente all’articolo 4 dell’ordinanza del 14 novembre 2007[^49] sull’allevamento di animali.[^50]
 
-<sup>3</sup> La sostituzione della regina attraverso la soppressione della vecchia regina è consentita. La preferenza va data a procedimenti di selezione e di riproduzione naturali. Al riguardo, occorre tenere conto dell’istinto sciamatorio. L’uso di api modificate geneticamente non è consentito.[^50]
+<sup>3</sup> La sostituzione della regina attraverso la soppressione della vecchia regina è consentita. La preferenza va data a procedimenti di selezione e di riproduzione naturali. Al riguardo, occorre tenere conto dell’istinto sciamatorio. L’uso di api modificate geneticamente non è consentito.[^51]
 
 <sup>4</sup> La pratica della soppressione della covata maschile è ammessa solo per contenere l’infestazione da *Varroa jacobsoni*.
 
@@ -251,9 +254,9 @@ La profilassi nel settore apicolo si basa sui seguenti principi:
 
 <sup>6</sup> Sono ammessi trattamenti fisici come il vapore o la fiamma diretta.
 
-<sup>7</sup> Per pulire e disinfettare materiali, edifici, attrezzature, utensili o prodotti usati nell’apicoltura sono permesse soltanto le sostanze secondo l’allegato 8.[^51]
+<sup>7</sup> Per pulire e disinfettare materiali, edifici, attrezzature, utensili o prodotti usati nell’apicoltura sono permesse soltanto le sostanze secondo l’allegato 8.[^52]
 
-# Sezione 2a:[^52] Disposizioni per l’acquacoltura
+# Sezione 2a:[^53] Disposizioni per l’acquacoltura
 
 ###### Art. 16a
 
@@ -266,22 +269,22 @@ Inoltre si applica quanto segue:
 - a. nella produzione di salmonidi, al massimo il 10 per cento del consumo alimentare totale calcolato in sostanza secca può essere costituito da polvere di emoglobina non biologica;
 - b. in impianti di acquacoltura esterni, può essere fatto ricircolare fino al 90 per cento dell’acqua.
 
-# Sezione 2b:[^53] Certificato di controllo per le importazioni
+# Sezione 2b:[^54] Certificato di controllo per le importazioni
 
-###### Art. 16a <sup>bis</sup>[^54] Gestione dei diritti di accesso a Traces
+###### Art. 16a <sup>bis</sup>[^55] Gestione dei diritti di accesso a Traces
 
 <sup>1</sup> L’UFAG informa l’ente competente della Commissione europea sui beneficiari dei diritti di accesso a Traces che rilascia, e coordina con questo ente la collaborazione e i contatti relativi a Traces.
 
 <sup>2</sup> L’UFAG aggiorna i diritti di accesso in caso di cambiamenti.
 
-###### Art. 16b[^55] Rilascio del certificato di controllo
+###### Art. 16b[^56] Rilascio del certificato di controllo
 
 <sup>1</sup>
 
 Il certificato di controllo deve essere rilasciato prima che l’invio lasci il Paese terzo di esportazione o il Paese terzo di origine:
 
 - a. dall’autorità o dall’ente di certificazione del produttore o del trasformatore;
-- b. se l’operatore che effettua l’ultima operazione ai fini della preparazione è diverso dal produttore o dal trasformatore: dall’autorità o dall’ente di certificazione di questo operatore.[^56]
+- b. se l’operatore che effettua l’ultima operazione ai fini della preparazione è diverso dal produttore o dal trasformatore: dall’autorità o dall’ente di certificazione di questo operatore.[^57]
 
 <sup>2</sup>
 
@@ -304,11 +307,11 @@ Prima di rilasciare il certificato di controllo, l’autorità o l’ente di cer
   - 2. verificare che il prodotto sia stato esaminato da un’autorità legittimata o da un ente di certificazione legittimato conformemente all’articolo 23 o 23*a* dell’ordinanza sull’agricoltura biologica, e
   - 3. effettuare un controllo fisico ove opportuno in base alla sua valutazione del rischio.
 
-<sup>4</sup> L’autorità o l’ente di certificazione, prima che l’invio lasci il Paese terzo di esportazione o il Paese terzo di origine, deve confermare mediante la dichiarazione nella casella 18 del certificato di controllo che il prodotto in questione è stato ottenuto conformemente alle disposizioni dell’ordinanza sull’agricoltura biologica o del regolamento (CE) n. 834/2007[^57].[^58]
+<sup>4</sup> L’autorità o l’ente di certificazione, prima che l’invio lasci il Paese terzo di esportazione o il Paese terzo di origine, deve confermare mediante la dichiarazione nella casella 18 del certificato di controllo che il prodotto in questione è stato ottenuto conformemente alle disposizioni dell’ordinanza sull’agricoltura biologica o del regolamento (CE) n. 834/2007[^58].[^59]
 
 ###### Art. 16c Esigenze poste al certificato di controllo
 
-<sup>1</sup> Il certificato di controllo deve corrispondere all’allegato 9 parte A della presente ordinanza o al modello di cui all’allegato V del regolamento (CE) n. 1235/2008[^59]. Deve essere redatto in tedesco, francese, italiano o inglese.[^60]
+<sup>1</sup> Il certificato di controllo deve corrispondere all’allegato 9 parte A della presente ordinanza o al modello di cui all’allegato V del regolamento (CE) n. 1235/2008[^60]. Deve essere redatto in tedesco, francese, italiano o inglese.[^61]
 
 <sup>2</sup> Modifiche successive devono essere certificate dall’autorità o dall’ente di certificazione emittente.
 
@@ -319,14 +322,14 @@ Prima di rilasciare il certificato di controllo, l’autorità o l’ente di cer
 Per originale del certificato di controllo si intende:
 
 - a. l’esemplare stampato e firmato a mano del certificato elettronico compilato in Traces; oppure
-- b.[^61]
+- b.[^62]
   un certificato di controllo munito di:
-  - 1. una firma elettronica avanzata secondo l’articolo 2 lettera b della legge del 18 marzo 2016[^62] sulla firma elettronica, oppure
-  - 2. un sigillo elettronico qualificato secondo l’articolo 3 numero 27 del regolamento (UE) n. 910/2014[^63].[^64]
+  - 1. una firma elettronica avanzata secondo l’articolo 2 lettera b della legge del 18 marzo 2016[^63] sulla firma elettronica, oppure
+  - 2. un sigillo elettronico qualificato secondo l’articolo 3 numero 27 del regolamento (UE) n. 910/2014[^64].[^65]
 
-<sup>5</sup> Se l’originale del certificato di controllo è un esemplare stampato e firmato a mano del certificato elettronico compilato in Traces, l’autorità o l’ente di certificazione del Paese terzo, l’ente di certificazione nel quadro dell’esame di cui all’articolo 16*d* e il primo destinatario verificano in ogni fase di rilascio, vidimazione e presentazione del certificato di controllo che tale esemplare corrisponda alle informazioni indicate in Traces.[^65]
+<sup>5</sup> Se l’originale del certificato di controllo è un esemplare stampato e firmato a mano del certificato elettronico compilato in Traces, l’autorità o l’ente di certificazione del Paese terzo, l’ente di certificazione nel quadro dell’esame di cui all’articolo 16*d* e il primo destinatario verificano in ogni fase di rilascio, vidimazione e presentazione del certificato di controllo che tale esemplare corrisponda alle informazioni indicate in Traces.[^66]
 
-###### Art. 16d[^66] Esame del certificato di controllo e dell’invio
+###### Art. 16d[^67] Esame del certificato di controllo e dell’invio
 
 <sup>1</sup> Per ogni invio l’importatore deve presentare il certificato di controllo al suo ente di certificazione. L’importatore può commercializzare o preparare l’invio soltanto se l’ente di certificazione ha esaminato l’invio e compilato la casella 20 del certificato di controllo. L’esame dell’invio da parte dell’ente di certificazione comprende un esame documentale sistematico, controlli d’identità casuali, per verificare che i dati contenuti nei documenti di accompagnamento corrispondano all’invio, e controlli fisici in base a una valutazione del rischio.
 
@@ -334,7 +337,7 @@ Per originale del certificato di controllo si intende:
 
 <sup>3</sup> Al ricevimento dell’invio, il primo destinatario compila la casella 21 del certificato di controllo per confermare che il ricevimento dell’invio è stato effettuato in conformità dell’allegato 1 numero 8.5 dell’ordinanza sull’agricoltura biologica. Trasmette quindi l’originale all’importatore che figura nella casella 11 del certificato di controllo. L’importatore deve conservare il certificato di controllo per almeno due anni.
 
-###### Art. 16e[^67] Preparazione di un invio prima dello sdoganamento
+###### Art. 16e[^68] Preparazione di un invio prima dello sdoganamento
 
 Qualora prima dello sdoganamento un invio sia destinato a una o più preparazioni di cui all’articolo 4 lettera c dell’ordinanza sull’agricoltura biologica, la procedura di cui all’articolo 16*d* capoverso 1 deve essere terminata prima della prima preparazione. Il numero di riferimento della dichiarazione in dogana per il deposito doganale o il traffico attivo di perfezionamento deve essere indicato nella casella 19 del certificato di controllo.
 
@@ -342,19 +345,19 @@ Qualora prima dello sdoganamento un invio sia destinato a una o più preparazion
 
 <sup>1</sup> Qualora un invio sia destinato, prima dello sdoganamento, ad essere suddiviso in più lotti, anteriormente alla suddivisione dev’essere terminata la procedura giusta l’articolo 16*d* capoverso 1.
 
-<sup>2</sup> Per ciascuno dei lotti risultanti dalla suddivisione, l’importatore trasmette mediante Traces all’ente di certificazione anche un estratto del certificato di controllo.[^68]
+<sup>2</sup> Per ciascuno dei lotti risultanti dalla suddivisione, l’importatore trasmette mediante Traces all’ente di certificazione anche un estratto del certificato di controllo.[^69]
 
-<sup>3</sup> L’estratto del certificato di controllo è redatto in conformità dell’allegato 9 parte B.[^69]
+<sup>3</sup> L’estratto del certificato di controllo è redatto in conformità dell’allegato 9 parte B.[^70]
 
-<sup>4</sup> Il competente ente di certificazione dell’importatore compila la casella 13 per confermare che l’estratto del certificato di controllo si riferisce al certificato di controllo indicato nella casella 3.[^70]
+<sup>4</sup> Il competente ente di certificazione dell’importatore compila la casella 13 per confermare che l’estratto del certificato di controllo si riferisce al certificato di controllo indicato nella casella 3.[^71]
 
 <sup>5</sup> Una copia di ogni estratto del certificato di controllo è conservata unitamente all’originale del certificato di controllo dall’importatore. Essa deve recare l’indicazione «COPIA» o «DUPLICATO».
 
-<sup>6</sup> …[^71]
+<sup>6</sup> …[^72]
 
-<sup>7</sup> Al ricevimento del lotto il destinatario compila la casella 14 dell’estratto del certificato per confermare che il ricevimento dell’invio è stato effettuato in conformità dell’allegato 1 numero 8.5 dell’ordinanza sull’agricoltura biologica. Il destinatario deve conservare l’estratto del certificato di controllo per almeno due anni.[^72]
+<sup>7</sup> Al ricevimento del lotto il destinatario compila la casella 14 dell’estratto del certificato per confermare che il ricevimento dell’invio è stato effettuato in conformità dell’allegato 1 numero 8.5 dell’ordinanza sull’agricoltura biologica. Il destinatario deve conservare l’estratto del certificato di controllo per almeno due anni.[^73]
 
-# Sezione 2c:[^73] Sistema d’informazione sulle sementi e sul materiale vegetativo di moltiplicazione
+# Sezione 2c:[^74] Sistema d’informazione sulle sementi e sul materiale vegetativo di moltiplicazione
 
 ###### Art. 16g Registrazione nel sistema d’informazione
 
@@ -381,9 +384,9 @@ Ogni registrazione deve contenere almeno le indicazioni seguenti:
 - d. il paese o la regione in cui la varietà è stata esaminata e ammessa all’iscrizione nel catalogo delle varietà;
 - e. il termine a partire dal quale le sementi o il materiale vegetativo di moltiplicazione sono disponibili;
 - f. il nome e/o il numero di codice del servizio o dell’autorità competente per il controllo dell’impresa in questione;
-- g.[^74] la quantità disponibile in peso per le sementi e in numero per il materiale vegetativo di moltiplicazione.
+- g.[^75] ...
 
-###### Art. 16i[^75]
+###### Art. 16i[^76]
 
 ###### Art. 16j Accesso ai dati
 
@@ -402,21 +405,21 @@ Per ogni specie interessata da una notifica secondo l’articolo 16*k* capoverso
 - c. il quantitativo totale di sementi o di materiale vegetativo di moltiplicazione non biologici utilizzato da coloro che hanno ricevuto un’attestazione;
 - d. i trattamenti chimici per ragioni di ordine fitosanitario ai sensi dell’articolo 13*a* capoverso 6 dell’ordinanza del 22 settembre 1997 sull’agricoltura biologica.
 
-# Sezione 3:[^76] Disposizioni finali
+# Sezione 3:[^77] Disposizioni finali
 
-###### Art. 17[^77]
+###### Art. 17[^78]
 
-###### Art. 18[^78] Entrata in vigore
+###### Art. 18[^79] Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1998.
 
-# Disposizioni transitorie della modifica del 2 novembre 2006[^79]
+# Disposizioni transitorie della modifica del 2 novembre 2006[^80]
 
 I prodotti biologici possono ancora essere prodotti e forniti sino al 31 dicembre 2007 secondo le vigenti disposizioni dell’allegato 3 parti A e B. Le riserve ancora esistenti a tale data possono essere fornite sino al loro esaurimento.
 
-# Disposizione transitoria della modifica del 1° dicembre 2011[^80]
+# Disposizione transitoria della modifica del 1° dicembre 2011[^81]
 
-# Disposizioni transitorie della modifica del 31 ottobre 2012[^81]
+# Disposizioni transitorie della modifica del 31 ottobre 2012[^82]
 
 <sup>1</sup> Se per i non ruminanti si devono acquistare alimenti per animali a complemento della base foraggera dell’azienda e gli alimenti biologici non sono disponibili in quantità sufficiente, d’intesa con l’ente di certificazione è ammesso l’acquisto di alimenti proteici non biologici fino al 31 dicembre 2015. La quota degli alimenti proteici non provenienti da coltura biologica è limitata al 5 per cento del consumo alimentare totale di suini e pollame, calcolato annualmente in percentuale di sostanza secca. Le materie prime per alimenti per animali di cui all’allegato 7 parte A numero 2 sono considerati alimenti proteici per animali.
 
@@ -424,17 +427,17 @@ I prodotti biologici possono ancora essere prodotti e forniti sino al 31 dicembr
 
 <sup>3</sup> Al 1° gennaio 2015, le giacenze di alimenti per animali prodotti conformemente al diritto anteriore possono essere vendute fino ad esaurimento oppure somministrate agli animali fino alla scadenza della data di conservazione.
 
-<sup>4</sup> Il termine di cui al capoverso 1 è prorogato fino al 31 dicembre 2018.[^82]
+<sup>4</sup> Il termine di cui al capoverso 1 è prorogato fino al 31 dicembre 2018.[^83]
 
-<sup>5</sup> Il termine di cui al capoverso 4 è prorogato fino al 31 dicembre 2020.[^83]
+<sup>5</sup> Il termine di cui al capoverso 4 è prorogato fino al 31 dicembre 2020.[^84]
 
-<sup>6</sup> Il termine di cui al capoverso 5 è prorogato fino al 31 dicembre 2022.[^84]
+<sup>6</sup> Il termine di cui al capoverso 5 è prorogato fino al 31 dicembre 2022.[^85]
 
-<sup>7</sup> Il termine di cui al capoverso 6, per i suinetti fino a 35 kg e per il pollame giovane, è prorogato fino al 31 dicembre 2025.[^85]
+<sup>7</sup> Il termine di cui al capoverso 6, per i suinetti fino a 35 kg e per il pollame giovane, è prorogato fino al 31 dicembre 2025.[^86]
 
-<sup>8</sup> Il termine di cui al capoverso 7 è prorogato fino al 31 dicembre 2030.[^86]
+<sup>8</sup> Il termine di cui al capoverso 7 è prorogato fino al 31 dicembre 2030.[^87]
 
-# Disposizioni transitorie della modifica del 1° settembre 2016[^87]
+# Disposizioni transitorie della modifica del 1° settembre 2016[^88]
 
 <sup>1</sup> Fino al 31 dicembre 2018 possono essere utilizzati per la produzione di derrate alimentari trasformate:
 
@@ -445,9 +448,9 @@ I prodotti biologici possono ancora essere prodotti e forniti sino al 31 dicembr
 
 <sup>2</sup> Fino al 31 dicembre 2018 possono essere utilizzati per la produzione di lievito e prodotti a base di lievito oli vegetali di cui all’allegato 3*a*non ottenuti da produzione biologica.
 
-<sup>3</sup> Il termine di cui al capoverso 1 per gli additivi alimentari e le sostanze ausiliarie di cui al capoverso 1 lettere b, c e d è prorogato fino al 31 dicembre 2019.[^88]
+<sup>3</sup> Il termine di cui al capoverso 1 per gli additivi alimentari e le sostanze ausiliarie di cui al capoverso 1 lettere b, c e d è prorogato fino al 31 dicembre 2019.[^89]
 
-# Disposizioni transitorie relative alla modifica del 3 novembre 2021[^89]
+# Disposizioni transitorie relative alla modifica del 3 novembre 2021[^90]
 
 <sup>1</sup> Sino al 31 dicembre 2022 possono essere utilizzati per la produzione di derrate alimentari trasformate:
 
@@ -457,23 +460,25 @@ I prodotti biologici possono ancora essere prodotti e forniti sino al 31 dicembr
 
 <sup>2</sup> I prodotti biologici possono essere prodotti e forniti sino al 31 dicembre 2023 secondo le disposizioni previgenti dell’allegato 3 parte C. Le riserve ancora esistenti a tale data possono essere fornite sino al loro esaurimento.
 
-# Disposizioni transitorie della modifica del 2 novembre 2022[^90]
+# Disposizioni transitorie della modifica del 2 novembre 2022[^91]
 
 <sup>1</sup> Fino al 31 dicembre 2023, per la produzione di lievito biologico è ammessa l’aggiunta di estratto o di autolisato di lievito non biologico nella misura massima del 5 per cento, calcolato in sostanza secca, se è provato che l’estratto o l’autolisato di lievito di produzione biologica non è disponibile.
 
-<sup>2</sup> A meno che non si tratti di derrate alimentari per persone con particolari esigenze nutrizionali di cui all’articolo 2 lettere a–c ODPPE[^91], le pratiche con resina scambiatrice di ioni e adsorbente per la preparazione di derrate alimentari biologiche trasformate sono ammesse ancora fino al 31 dicembre 2024. Le riserve ancora esistenti a tale data possono essere fornite sino al loro esaurimento.
+<sup>2</sup> A meno che non si tratti di derrate alimentari per persone con particolari esigenze nutrizionali di cui all’articolo 2 lettere a–c ODPPE[^92], le pratiche con resina scambiatrice di ioni e adsorbente per la preparazione di derrate alimentari biologiche trasformate sono ammesse ancora fino al 31 dicembre 2024. Le riserve ancora esistenti a tale data possono essere fornite sino al loro esaurimento.
 
-<sup>3</sup> I termini di cui al capoverso 2 sono prorogati fino al 31 dicembre 2025.[^92]
+<sup>3</sup> I termini di cui al capoverso 2 sono prorogati fino al 31 dicembre 2025.[^93]
 
-# Disposizioni transitorie della modifica del 1° novembre 2023[^93]
+# Disposizioni transitorie della modifica del 1° novembre 2023[^94]
 
 <sup>1</sup> Fino al 31 dicembre 2024 per la produzione di lievito biologico è ammessa l’aggiunta di estratto o di autolisato di lievito non biologico nella misura massima del 5 per cento, calcolato in sostanza secca, se è provato che l’estratto o l’autolisato di lievito di produzione biologica non è disponibile.
 
 <sup>2</sup> Fino al 31 dicembre 2025 per la preparazione di derrate alimentari trasformate può essere utilizzato Gellano (E 418) ottenuto da produzione non biologica in virtù dell’allegato 3 parte A.
 
-<sup>3</sup> Il termine di cui al capoverso 1 è prorogato fino al 31 dicembre 2025.[^94]
+<sup>3</sup> Il termine di cui al capoverso 1 è prorogato fino al 31 dicembre 2025.[^95]
 
-# Disposizione transitoria della modifica del 6 novembre 2024[^95]
+<sup>4</sup> I termini di cui ai capoversi 1 e 2 sono prorogati fino al 31 dicembre 2026.[^96]
+
+# Disposizione transitoria della modifica del 6 novembre 2024[^97]
 
 Le riserve ancora esistenti al 31 dicembre 2024 di prodotti di acquacoltura e alghe trasformati, ottenuti conformemente al diritto anteriore, possono essere fornite sino al loro esaurimento.
 
@@ -483,7 +488,7 @@ Allegato 1
 
 # Prodotti fitosanitari autorizzati e condizioni per l’uso
 
-Tutti i prodotti fitosanitari elencati sottostanno alle condizioni per l’uso di cui all’ordinanza del 12 maggio 2010[^96] sui prodotti fitosanitari (OPF). Condizioni più restrittive, valide per la produzione biologica, sono indicate nella seconda colonna di ogni tabella.
+Tutti i prodotti fitosanitari elencati sottostanno alle condizioni per l’uso di cui all’ordinanza del 12 maggio 2010[^98] sui prodotti fitosanitari (OPF). Condizioni più restrittive, valide per la produzione biologica, sono indicate nella seconda colonna di ogni tabella.
 
 ## 1. Sostanze di origine vegetale o animale
 
@@ -506,7 +511,7 @@ Tutti i prodotti fitosanitari elencati sottostanno alle condizioni per l’uso d
 | Repellenti di origine animale o vegetale | Uso consentito solo sulle parti non commestibili della coltura; nel caso di utilizzazione di grasso di pecora: solo se il materiale vegetale non è ingerito da ovini e caprini |
 | *Salix spp. Cortex* (estratto di corteccia di salice) |  |
 | Terpeni | Solo eugenolo, geraniolo e timolo |
-| Sostanze di base contemplate nell’allegato 1 parte D OPF, che sono derrate alimentari ai sensi della legge del 20 giugno 2014[^97] sulle derrate alimentari (LDerr) e hanno origine vegetale o animale | Sostanze che non devono essere utilizzate come erbicidi, ma solo per il controllo di parassiti e malattie. |
+| Sostanze di base contemplate nell’allegato 1 parte D OPF, che sono derrate alimentari ai sensi della legge del 20 giugno 2014[^99] sulle derrate alimentari (LDerr) e hanno origine vegetale o animale | Sostanze che non devono essere utilizzate come erbicidi, ma solo per il controllo di parassiti e malattie. |
 
 ## 2. Microorganismi o sostanze prodotte da microorganismi
 
@@ -555,7 +560,7 @@ Allegato 2
 
 Concimi e preparati possono essere designati come bio-dinamici se sono stati fabbricati secondo le direttive dell’agricoltura bio-dinamica.
 
-Sono fatte salve le disposizioni dell’ordinanza del 1° novembre 2023[^98] sui concimi.
+Sono fatte salve le disposizioni dell’ordinanza del 1° novembre 2023[^100] sui concimi.
 
 | Designazione | Descrizione; requisiti in materia di composizione; condizioni per l’uso |
 |---|---|
@@ -596,7 +601,7 @@ Sono fatte salve le disposizioni dell’ordinanza del 1° novembre 2023[^98] sui
 | Guano* | Indicazione della specie animale e della provenienza. |
 | Miscele compostata o fermentate di materiali vegetali e/o escrementi animali elencati nel presente allegato. | Risultanti dal compostaggio o dalla fermentazione anaerobica nella produzione di biogas. Non applicabili alle parti commestibili della coltura |
 | Prodotti o sottoprodotti di origine animale di seguito elencati*: |  |
-| – farina di sangue*** | [tab] |
+| – farina di sangue*** |  |
 | – farina di ossa*** |  |
 | – farina di carne*** |  |
 | – farina di zoccoli*** |  |
@@ -646,7 +651,7 @@ Sono fatte salve le disposizioni dell’ordinanza del 1° novembre 2023[^98] sui
 | 5.4 Torba, legname | Non trattati chimicamente. |
 | 5.5 Prodotti di origine minerale | Conformemente alla cifra 2.1 del presente allegato. |
 | 5.6 Acqua, terra |  |
-| *** Da utilizzare in caso di bisogno comprovato. |  |
+| * Da utilizzare in caso di bisogno comprovato. |  |
 | ** Limite di determinazione. |  |
 | *** Solo prodotti autorizzati in virtù dell’art. 11 dell’O dell’10 gen. 2001 sui concimi <br>(RS *916.171*). |  |
 | **** Calcolato senza materiale di copertura, prima del compostaggio e dell’aggiunta di acqua. |  |
@@ -659,7 +664,7 @@ Allegato 3
 
 ## Parte A: Additivi alimentari ammessi, compresi i supporti
 
-Tutti gli additivi sottostanno alle limitazioni d’uso secondo l’ordinanza del 25 novembre 2013[^99] sugli additivi.
+Tutti gli additivi sottostanno alle limitazioni d’uso secondo l’ordinanza del 25 novembre 2013[^101] sugli additivi.
 
 | Codice | Denominazione | Condizioni specifiche per la preparazione di derrate alimentari |  |  |
 |---|---|---|---|---|
@@ -715,7 +720,7 @@ Tutti gli additivi sottostanno alle limitazioni d’uso secondo l’ordinanza de
 | E 551 | Biossido di silicio | Ammesso soltanto per erbe e spezie in polvere essiccate e per aromi | Ammesso soltanto per aromi |  |
 | E 553b | Talco | Ammesso | Ammesso soltanto come agente di rivestimento per prodotti a base di carne |  |
 | E 901 | Cera d’api | Ammessa soltanto come agente di rivestimento per prodotti dolciari; soltanto da apicoltura biologica | Non ammessa |  |
-| E 903 | Cera di carnauba | Ammessa soltanto come agente di rivestimento per prodotti dolciari; ammessa soltanto come agente di rivestimento conservante per la frutta che nel quadro di una misura di quarantena per la protezione da organismi nocivi è stata sottoposta a un trattamento mediante freddo estremo (in virtù dell’all. 7 n. 46 dell’ordinanza del DEFR e del DATEC del 14 nov. 2019[^100] concernente l’ordinanza sulla salute dei vegetali) Soltanto se di produzione biologica | Non ammessa |  |
+| E 903 | Cera di carnauba | Ammessa soltanto come agente di rivestimento per prodotti dolciari; ammessa soltanto come agente di rivestimento conservante per la frutta che nel quadro di una misura di quarantena per la protezione da organismi nocivi è stata sottoposta a un trattamento mediante freddo estremo (in virtù dell’all. 7 n. 46 dell’ordinanza del DEFR e del DATEC del 14 nov. 2019[^102] concernente l’ordinanza sulla salute dei vegetali) Soltanto se di produzione biologica | Non ammessa |  |
 | E 938 | Argon | Ammesso | Ammesso |  |
 | E 939 | Elio | Ammesso | Ammesso |  |
 | E 941 | Azoto | Ammesso | Ammesso |  |
@@ -730,7 +735,7 @@ Tutti gli additivi sottostanno alle limitazioni d’uso secondo l’ordinanza de
 | Denominazione | Condizioni specifiche per la preparazione di derrate alimentari |  |
 |---|---|---|
 |  | di origine vegetale | di origine animale |
-| Acqua | Acqua potabile ai sensi dell’ordinanza del DFI del 16 dicembre 2016[^101] sull’acqua potabile e sull’acqua per piscine e docce accessibili al pubblico | Acqua potabile ai sensi dell’ordinanza del DFI del 16 dicembre 2016 sull’acqua potabile e sull’acqua per piscine e docce accessibili al pubblico |
+| Acqua | Acqua potabile ai sensi dell’ordinanza del DFI del 16 dicembre 2016[^103] sull’acqua potabile e sull’acqua per piscine e docce accessibili al pubblico | Acqua potabile ai sensi dell’ordinanza del DFI del 16 dicembre 2016 sull’acqua potabile e sull’acqua per piscine e docce accessibili al pubblico |
 | Cloruro di calcio | Ammesso soltanto come coagulante | Ammesso soltanto per la fabbricazione di insaccati a base di carne |
 | Carbonato di calcio | Ammesso | Non ammesso |
 | Idrossido di calcio | Ammesso | Non ammesso |
@@ -781,7 +786,7 @@ Tutti gli additivi sottostanno alle limitazioni d’uso secondo l’ordinanza de
 | Legno, trucioli e segatura di legname non trattato | Produzione di fumo per l’affumicatura |
 |---|---|
 | Colle di origine naturale | Etichettatura delle forme di formaggio |
-| Coloranti naturali ai sensi dell’articolo 95 dell’ordinanza del DFI del 16 dicembre 2016[^102] sulle derrate alimentari di origine animale | Colorazione dei gusci delle uova |
+| Coloranti naturali ai sensi dell’articolo 95 dell’ordinanza del DFI del 16 dicembre 2016[^104] sulle derrate alimentari di origine animale | Colorazione dei gusci delle uova |
 | Gommalacca | Agente di rivestimento per uova |
 | Idrossido d’ammonio | Sostanza ausiliaria per agenti di rivestimento per uova |
 | Silicati di calcio e di magnesio | Agente di rivestimento per uova |
@@ -822,19 +827,14 @@ Allegato 3a
 
 Allegato 3b
 
-(art. 3*c* e 16*a*)
+(art. 3*c*e 16*a*)
 
 # Atti normativi dell’Unione europea concernenti l’agricoltura biologica
 
-- 1. È determinante la seguente versione del Regolamento (UE) 2018/848:
-- Regolamento (UE) 2018/848 del Parlamento europeo e del Consiglio, del 30 maggio 2018, relativo alla produzione biologica e all’etichettatura dei prodotti biologici e che abroga il regolamento (CE) n. 834/2007 del Consiglio, GU L 150 del 14.6.2018, pag. 1; modificato da ultimo dal Regolamento delegato (UE) 2023/207, GU L 29 dell’1.2.2023, pag. 6.
-- 2. Per il Regolamento (UE) n. 1308/2013, a cui si rimanda nel Regolamento (UE) 2018/848, è determinante la seguente versione:
-- Regolamento (UE) n. 1308/2013 del Parlamento europeo e del Consiglio, del 17 dicembre 2013, recante organizzazione comune dei mercati dei prodotti agricoli e che abroga i regolamenti (CEE) n. 922/72, (CEE) n. 234/79, (CE) n. 1037/2001 e (CE) n. 1234/2007, GU L 347 del 20.12.2013, pag. 671; modificato da ultimo dal Regolamento (UE) 2024/1143, GU L 1143 del 23.4.2024, pag. 1.
-- 3. Anziché il regolamento (CE) n. 606/2009 e il regolamento (CE) n. 1234/2007 ai quali si rimanda nel Regolamento (UE) 2018/848, vigono i seguenti regolamenti:
-
-| Regolamento (CE) n. 606/2009 | Regolamento delegato (UE) 2019/934[^103] |
-|---|---|
-| Regolamento (CE) n. 1234/2007 | Regolamento (UE) n. 1308/2013[^104] |
+- 1. Ѐ determinante la seguente versione del Regolamento (UE) 2018/848:
+- Regolamento (UE) 2018/848 del Parlamento europeo e del Consiglio, del 30 maggio 2018, relativo alla produzione biologica e all’etichettatura dei prodotti biologici e che abroga il regolamento (CE) n. 834/2007 del Consiglio, GU L 150 del 14.6.2018, pag. 1; modificato da ultimo dal Regolamento delegato (UE) 2025/405, GU L 2025/405 del 26.2.2025.
+- 2. Per il Regolamento (UE) n. 1308/2013 a cui si rimanda nel Regolamento (UE) 2018/848 è determinante la seguente versione:
+- Regolamento (UE) n. 1308/2013 del Parlamento europeo e del Consiglio, del 17 dicembre 2013, recante organizzazione comune dei mercati dei prodotti agricoli e che abroga i regolamenti (CEE) n. 922/72, (CEE) n. 234/79, (CE) n. 1037/2001 e (CE) n. 1234/2007 del Consiglio, GU L 347 del 20.12.2013, pag. 671; modificato da ultimo dal Regolamento (UE) 2024/1143, GU L 2024/1143 del 23.4.2024.
 
 Allegato 4
 
@@ -1237,7 +1237,7 @@ Allegato 12
 [^20]: Introdotto dalla cifra I dell’O del DEFR del 31 ott. 2012 (RU 2012 6357). Nuovo testo giusta la cifra I dell’O del DEFR del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 683).
 [^21]: Regolamento di esecuzione (UE) 2021/1165 della Commissione del 15 luglio 2021 che autorizza l’utilizzo di taluni prodotti e sostanze nella produzione biologica e stabilisce i relativi elenchi, GU L 253 del 16.7.2021, pag. 45–47.
 [^22]: Introdotto dalla cifra I dell’O del DEFR del 31 ott. 2012 (RU 2012 6357). Nuovo testo giusta la cifra I dell’O del DEFR del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 683).
-[^23]: Introdotto dalla cifra I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 733).
+[^23]: Introdotto dalla cifra I dell’O del DEFR del 2 nov. 2022 (RU 2022 733). Nuovo testo giusta la cifra I dell’O del DEFR del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 716).
 [^24]: RS 817.022.104
 [^25]: Abrogato dalla cifra I dell’O del DEFR dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5461).
 [^26]: Introdotto dalla cifra I dell’O del DEFR del 18 ott. 2017 (RU 2017 6349). Abrogato dalla cifra I dell’O del DEFR dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5461).
@@ -1246,79 +1246,79 @@ Allegato 12
 [^29]: Originario art. 4abis. Introdotto dalla cifra I dell’O del DEFR del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6357).
 [^30]: Nuovo testo giusta la cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 636)
 [^31]: Introdotto dalla cifra I dell’O del DEFR del 23 ago. 2000 (RU 2000 2508 ). Nuovo testo giusta la cifra I dell’O del DEFR del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6357).
-[^32]: Nuovo testo giusta la cifra I dell’O del DEFR del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 744).
-[^33]: RS 916.307
-[^34]: Introdotto dalla cifra I dell’O del DEFR del 23 ago. 2000 (RU 2000 2508). Nuovo testo giusta la cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 636)
-[^35]: Introdotto dalla cifra I dell’O del DEFR del 18 nov. 2009 (RU 2009 6337). Abrogato dal n. I dell’O del DEFR del 27 ott. 2010, con effetto dal 1° gen. 2011 (RU 2010 5863).
-[^36]: Introdotto dalla cifra I dell’O del DEFR del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3979).
-[^37]: Introdotto dalla cifra I dell’O del DEFR del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2002 228).
-[^38]: Nuovo testo giusta la cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 636)
-[^39]: [RU 2007 6411, 2008 2275 II 1 5871, 2009 6365, 2010 2525 II, 2011 5297 all. 2 n. 7. RU 2012 6407 art. 38]. Vedi ora l’O del del 31 ottobre 2012 (RS 916.310).
-[^40]: Introdotto dalla cifra I dell’O del DEFR del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5863).
-[^41]: Nuovo testo giusta la cifra I dell’O del DEFR del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4895).
-[^42]: Nuovo testo giusta la cifra I dell’O del DEFR del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3979).
-[^43]: Nuovo testo giusta la cifra I dell’O del DEFR del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4895).
-[^44]: RS 916.401
-[^45]: Nuovo testo giusta la cifra I dell’O del DEFR del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4895).
-[^46]: Nuovo testo giusta la cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 636)
-[^47]: RS 916.401
-[^48]: [RU 2007 6411, 2008 2275 II 1 5871, 2009 6365, 2010 2525 II, 2011 5297 all. 2 n. 7. RU 2012 6407 art. 38]. Vedi ora l’O del del 31 ottobre 2012 (RS 916.310).
-[^49]: Nuovo testo giusta la cifra I dell’O del DEFR del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5863).
+[^32]: Nuovo testo giusta la cifra I dell’O del DEFR del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 716).
+[^33]: Nuovo testo giusta la cifra I dell’O del DEFR del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 744).
+[^34]: RS 916.307
+[^35]: Introdotto dalla cifra I dell’O del DEFR del 23 ago. 2000 (RU 2000 2508). Nuovo testo giusta la cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 636)
+[^36]: Introdotto dalla cifra I dell’O del DEFR del 18 nov. 2009 (RU 2009 6337). Abrogato dal n. I dell’O del DEFR del 27 ott. 2010, con effetto dal 1° gen. 2011 (RU 2010 5863).
+[^37]: Introdotto dalla cifra I dell’O del DEFR del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3979).
+[^38]: Introdotto dalla cifra I dell’O del DEFR del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2002 228).
+[^39]: Nuovo testo giusta la cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 636)
+[^40]: [RU 2007 6411, 2008 2275 II 1 5871, 2009 6365, 2010 2525 II, 2011 5297 all. 2 n. 7. RU 2012 6407 art. 38]. Vedi ora l’O del del 31 ottobre 2012 (RS 916.310).
+[^41]: Introdotto dalla cifra I dell’O del DEFR del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5863).
+[^42]: Nuovo testo giusta la cifra I dell’O del DEFR del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4895).
+[^43]: Nuovo testo giusta la cifra I dell’O del DEFR del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3979).
+[^44]: Nuovo testo giusta la cifra I dell’O del DEFR del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4895).
+[^45]: RS 916.401
+[^46]: Nuovo testo giusta la cifra I dell’O del DEFR del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4895).
+[^47]: Nuovo testo giusta la cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 636)
+[^48]: RS 916.401
+[^49]: [RU 2007 6411, 2008 2275 II 1 5871, 2009 6365, 2010 2525 II, 2011 5297 all. 2 n. 7. RU 2012 6407 art. 38]. Vedi ora l’O del del 31 ottobre 2012 (RS 916.310).
 [^50]: Nuovo testo giusta la cifra I dell’O del DEFR del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5863).
-[^51]: Nuovo testo giusta la cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 636)
-[^52]: Introdotta dalla cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 636)
-[^53]: Originaria sez. 2a. Introdotta dalla cifra I dell’O del DEFR del 25 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4292).
-[^54]: Originario art. 16a. Nuovo testo giusta la cifra I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6349).
-[^55]: Nuovo testo giusta la cifra I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6349).
-[^56]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5461).
-[^57]: Regolamento (CE) n. 834/2007 del Consiglio, del 28 giugno 2007, relativo alla produzione biologica e all’etichettatura dei prodotti biologici e che abroga il regolamento (CEE) n. 2092/91, GU L 189 del 20.7.2007, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) n. 517/2013, GU L 158 del 10.6.2013, pag. 1.
-[^58]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5461).
-[^59]: Regolamento (CE) n. 1235/2008 della Commissione dell’8 dicembre 2008 recante modalità di applicazione del regolamento (CE) n. 834/2007 del Consiglio per quanto riguarda il regime di importazione di prodotti biologici dai paesi terzi, GU L 334 del 12.12. 2008, pag. 25; modificato da ultimo dal regolamento di esecuzione (UE) 2017/1473, GU L 210 del 15.8.2017, pag. 4.
-[^60]: Nuovo testo giusta la cifra I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6349).
-[^61]: Nuovo testo giusta la cifra I dell’O del DEFR del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3591).
-[^62]: RS 943.03
-[^63]: Regolamento (UE) n. 910/2014 del Parlamento europeo e del Consiglio, del 23 luglio 2014, in materia di identificazione elettronica e servizi fiduciari per le transazioni elettroniche nel mercato interno e che abroga la direttiva 1999/93/CE, GU L 257 del 28.8.2014, pag. 73.
-[^64]: Introdotto dalla cifra I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6349).
+[^51]: Nuovo testo giusta la cifra I dell’O del DEFR del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5863).
+[^52]: Nuovo testo giusta la cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 636)
+[^53]: Introdotta dalla cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 636)
+[^54]: Originaria sez. 2a. Introdotta dalla cifra I dell’O del DEFR del 25 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4292).
+[^55]: Originario art. 16a. Nuovo testo giusta la cifra I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6349).
+[^56]: Nuovo testo giusta la cifra I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6349).
+[^57]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5461).
+[^58]: Regolamento (CE) n. 834/2007 del Consiglio, del 28 giugno 2007, relativo alla produzione biologica e all’etichettatura dei prodotti biologici e che abroga il regolamento (CEE) n. 2092/91, GU L 189 del 20.7.2007, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) n. 517/2013, GU L 158 del 10.6.2013, pag. 1.
+[^59]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5461).
+[^60]: Regolamento (CE) n. 1235/2008 della Commissione dell’8 dicembre 2008 recante modalità di applicazione del regolamento (CE) n. 834/2007 del Consiglio per quanto riguarda il regime di importazione di prodotti biologici dai paesi terzi, GU L 334 del 12.12. 2008, pag. 25; modificato da ultimo dal regolamento di esecuzione (UE) 2017/1473, GU L 210 del 15.8.2017, pag. 4.
+[^61]: Nuovo testo giusta la cifra I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6349).
+[^62]: Nuovo testo giusta la cifra I dell’O del DEFR del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3591).
+[^63]: RS 943.03
+[^64]: Regolamento (UE) n. 910/2014 del Parlamento europeo e del Consiglio, del 23 luglio 2014, in materia di identificazione elettronica e servizi fiduciari per le transazioni elettroniche nel mercato interno e che abroga la direttiva 1999/93/CE, GU L 257 del 28.8.2014, pag. 73.
 [^65]: Introdotto dalla cifra I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6349).
-[^66]: Nuovo testo giusta la cifra I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6349).
+[^66]: Introdotto dalla cifra I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6349).
 [^67]: Nuovo testo giusta la cifra I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6349).
 [^68]: Nuovo testo giusta la cifra I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6349).
 [^69]: Nuovo testo giusta la cifra I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6349).
 [^70]: Nuovo testo giusta la cifra I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6349).
-[^71]: Abrogato dalla cifra I dell’O del DEFR del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6349).
-[^72]: Nuovo testo giusta la cifra I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6349).
-[^73]: Originaria sez. 2b. Introdotta dalla cifra I dell’O del DEFR del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5357).
-[^74]: Introdotta dalla cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 636)
-[^75]: Abrogato dalla cifra I dell’O del DEFR del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 636)
-[^76]: Introdotta dalla cifra I dell’O del DEFR del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2002 228).
-[^77]: Abrogato dalla cifra V n. 16 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^78]: Originario art. 5.
-[^79]: RU 2006 5165
-[^80]: RU 2011 5975. Abrogata dalla cifra I dell’O del DEFR del 31 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 6357).
-[^81]: RU 2012 6357
-[^82]: Introdotto dalla cifra I dell’O del DEFR del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4519).
-[^83]: Introdotto dalla cifra I dell’O del DEFR del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4367).
-[^84]: Introdotto dalla cifra I dell’O del DEFR del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3591).
-[^85]: Introdotto dalla cifra I dell’O del DEFR del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 683).
-[^86]: Introdotto dalla cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 636)
-[^87]: RU 2016 3183
-[^88]: Introdotto dalla cifra I dell’O del DEFR del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4367).
-[^89]: RU 2021 683
-[^90]: RU 2022 733
-[^91]: RS 817.022.104
-[^92]: Introdotto dalla cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 636)
-[^93]: RU 2023 744
-[^94]: Introdotto dalla cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 636)
-[^95]: RU 2024 636
-[^96]: RS 916.161
-[^97]: RS 817.0
-[^98]: RS 916.171
-[^99]: RS 817.022.31
-[^100]: RS 916.201
-[^101]: RS 817.022.11
-[^102]: RS 817.022.108
-[^103]: Regolamento delegato (UE) 2019/934 della Commissione, del 12 marzo 2019, che integra il Regolamento (UE) n. 1308/2013 del Parlamento europeo e del Consiglio per quanto riguarda le zone viticole in cui il titolo alcolometrico può essere aumentato, le pratiche enologiche autorizzate e le restrizioni applicabili in materia di produzione e conservazione dei prodotti vitivinicoli, la percentuale minima di alcole per i sottoprodotti e la loro eliminazione, nonché la pubblicazione delle schede dell’OIV, GU L 149 del 7.6.2019, pag. 1; modificato da ultimo dal Regolamento delegato (UE) 2022/68, GU L 12 del 19.1.2022, pag. 1.
-[^104]: Regolamento (UE) n. 1308/2013 del Parlamento europeo e del Consiglio, del 17 dicembre 2013, recante organizzazione comune dei mercati dei prodotti agricoli e che abroga i regolamenti (CEE) n. 922/72, (CEE) n. 234/79, (CE) n. 1037/2001 e (CE) n. 1234/2007, GU L 347 del 20.12.2013, pag. 671; modificato da ultimo dal Regolamento (UE) 2024/1143, GU L 1143 del 23.4.2024, pag. 1.
+[^71]: Nuovo testo giusta la cifra I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6349).
+[^72]: Abrogato dalla cifra I dell’O del DEFR del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6349).
+[^73]: Nuovo testo giusta la cifra I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6349).
+[^74]: Originaria sez. 2b. Introdotta dalla cifra I dell’O del DEFR del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5357).
+[^75]: Introdotta dalla cifra I dell’O del DEFR del 6 nov. 2024 (RU 2024 636). Abrogata dalla cifra I dell’O del DEFR del 29 ott. 2025, con effetto dal 1° gen. 2026 (RU 2025 716).
+[^76]: Abrogato dalla cifra I dell’O del DEFR del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 636)
+[^77]: Introdotta dalla cifra I dell’O del DEFR del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2002 228).
+[^78]: Abrogato dalla cifra V n. 16 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^79]: Originario art. 5.
+[^80]: RU 2006 5165
+[^81]: RU 2011 5975. Abrogata dalla cifra I dell’O del DEFR del 31 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 6357).
+[^82]: RU 2012 6357
+[^83]: Introdotto dalla cifra I dell’O del DEFR del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4519).
+[^84]: Introdotto dalla cifra I dell’O del DEFR del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4367).
+[^85]: Introdotto dalla cifra I dell’O del DEFR del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3591).
+[^86]: Introdotto dalla cifra I dell’O del DEFR del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 683).
+[^87]: Introdotto dalla cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 636)
+[^88]: RU 2016 3183
+[^89]: Introdotto dalla cifra I dell’O del DEFR del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4367).
+[^90]: RU 2021 683
+[^91]: RU 2022 733
+[^92]: RS 817.022.104
+[^93]: Introdotto dalla cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 636)
+[^94]: RU 2023 744
+[^95]: Introdotto dalla cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 636)
+[^96]: Introdotto dalla cifra I dell’O del DEFR del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 716).
+[^97]: RU 2024 636
+[^98]: RS 916.161
+[^99]: RS 817.0
+[^100]: RS 916.171
+[^101]: RS 817.022.31
+[^102]: RS 916.201
+[^103]: RS 817.022.11
+[^104]: RS 817.022.108
 [^105]: RS 910.13
 [^106]: RS 910.13
 [^107]: RS 916.307
