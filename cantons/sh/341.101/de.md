@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "341.101"
 title: "Justizvollzugsverordnung"
 lang: "de"
-version: "2022-04-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/341.101/versions/1748/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/341.101/versions/2036/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14375"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Justizvollzugsverordnung
 
 (JVV)
 
-Vom 19.12.2006 (Stand 01.04.2022)
+Vom 19.12.2006 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### § 1 \* Zweck
 
-<sup>1</sup> Die Justizvollzugsverordnung regelt den Vollzug von Strafen und Massnahmen, den Gefängnisbetrieb sowie das Inkasso im Zusammenhang mit Strafen, Massnahmen und Verfahrenskosten. Sie ist auch anwendbar bei Polizeihaft (vorläufige Festnahme), Untersuchungs-, Sicherheits- und Auslieferungshaft sowie bei Haft gestützt auf das Asyl- und Ausländerrecht.
+<sup>1</sup> Die Justizvollzugsverordnung regelt den Vollzug von Strafen und Massnahmen, den Gefängnisbetrieb sowie das Inkasso im Zusammenhang mit Strafen, Massnahmen und Verfahrenskosten. Sie ist auch anwendbar bei Polizeihaft (vorläufige Festnahme), Untersuchungs-, Sicherheits- und Auslieferungshaft, bei Militärarrest sowie bei Haft gestützt auf das Asyl- und Ausländerrecht. \*
 
 ###### § 2 Vollzugsbehörde
 
@@ -87,7 +87,7 @@ beschliesst:
 
 <sup>1</sup> Die Vollzugsbehörde entscheidet im Rahmen des Konkordates der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen vom 29. Oktober 2004, in welcher Anstalt oder von welcher Stelle die Freiheitsstrafe, Massnahme oder Weisung zu vollziehen ist.
 
-<sup>2</sup> Sie berücksichtigt beim Vollzug die im Anhang bezeichneten Richtlinien der Ostschweizerischen Strafvollzugskommission.
+<sup>2</sup> Sie richtet sich nach den im Anhang bezeichneten Richtlinien der Ostschweizerischen Strafvollzugskommission. \*
 
 ## 1.5 Rechtsschutz
 
@@ -95,15 +95,21 @@ beschliesst:
 
 <sup>1</sup> Bei Untersuchungshaft richtet sich der Rechtsschutz nach der Strafprozessordnung, in den übrigen Fällen nach dem Verwaltungsrechtspflegegesetz.
 
+## 1.6 Richtlinien der Ostschweizerischen Strafvollzugskommission \*
+
+###### § 9a \* Richtlinien der Ostschweizerischen Strafvollzugskommission
+
+<sup>1</sup> Wo nichts Spezielles vermerkt, richtet sich das Handeln der Vollzugsbehörden nach den Richtlinien der Ostschweizerischen Strafvollzugskommission.
+
 ## 2 Normalvollzug
 
 ## 2.1 Vollzugsplanung
 
 ###### § 10 \* Zuständigkeit der Vollzugsbehörde
 
-<sup>1</sup> Die Vollzugsbehörde steuert und koordiniert die Planung des gesamten Vollzugs, einschliesslich der Probezeit nach der bedingten Entlassung. Sie berücksichtigt die im Anhang bezeichneten Richtlinien der Ostschweizerischen Strafvollzugskommission.
+<sup>1</sup> Die Vollzugsbehörde steuert und koordiniert die Planung des gesamten Vollzugs, einschliesslich der Probezeit nach der bedingten Entlassung. Sie richtet sich nach den im Anhang bezeichneten Richtlinien der Ostschweizerischen Strafvollzugskommission. \*
 
-<sup>2</sup> Sie stellt sicher, dass die beteiligten Stellen, insbesondere die Vollzugseinrichtung, der Bewährungsdienst und Therapiepersonen, die für ihre Aufgabenerfüllung erforderlichen Informationen und Unterlagen erhalten. Beim Vollzug in einer ausserkantonalen Vollzugseinrichtung gelten die im Anhang bezeichneten Richtlinien der Ostschweizerischen Strafvollzugskommission.
+<sup>2</sup> Sie stellt sicher, dass die beteiligten Stellen, insbesondere die Vollzugseinrichtung, der Bewährungsdienst und Therapiepersonen, die für ihre Aufgabenerfüllung erforderlichen Informationen und Unterlagen erhalten. Der Vollzug in einer ausserkantonalen Vollzugseinrichtung richtet sich nach der im Anhang bezeichneten Richtlinien der Ostschweizerischen Strafvollzugskommission. \*
 
 ###### § 11 Zuständigkeit der Vollzugseinrichtung
 
@@ -134,7 +140,7 @@ beschliesst:
 
 <sup>4</sup> Der Vollzugsplan wird schriftlich erstellt. Mit der eingewiesenen Person wird ein Eintritts- beziehungsweise Abklärungsgespräch durchgeführt, wo sie sich zum Inhalt des Vollzugsplans äussern und Vorschläge einbringen kann. Die gesetzliche Vertreterin oder der gesetzliche Vertreter der eingewiesenen Person wird soweit notwendig, möglich und zweckmässig beigezogen, insbesondere wenn die eingewiesene Person infolge geistiger oder körperlicher Beeinträchtigung oder aus anderen Gründen die Tragweite des Vollzugsplans nicht erkennen kann.
 
-<sup>5</sup> Im Übrigen richtet sich die Vollzugsplanung nach der im Anhang bezeichneten Richtlinie der Ostschweizerischen Strafvollzugskommission.
+<sup>5</sup> Im Übrigen richtet sich die Vollzugsplanung nach den im Anhang bezeichneten Richtlinien der Ostschweizerischen Strafvollzugskommission. \*
 
 ## 2.2 Ausgangs- und Urlaubsgewährung
 
@@ -144,15 +150,17 @@ beschliesst:
 
 <sup>2</sup> Sie werden auf die Vollzugsform der Halbgefangenschaft, des Arbeitsexternates sowie den Massnahmenvollzug und den der Verwahrung vorausgehenden Strafvollzug sinngemäss angewendet, soweit keine besondere Regelung besteht.
 
-<sup>3</sup> Unter Vorbehalt der nachfolgenden Bestimmungen richtet sich die Gewährung von Ausgang und Urlaub nach der im Anhang bezeichneten Richtlinie der Ostschweizerischen Strafvollzugskommission.
+<sup>3</sup> Unter Vorbehalt der nachfolgenden Bestimmungen richtet sich die Gewährung von Ausgang und Urlaub nach den im Anhang bezeichneten Richtlinien der Ostschweizerischen Strafvollzugskommission. \*
 
 ###### § 16 Zuständigkeit
 
 <sup>1</sup> Die Vollzugsbehörde entscheidet über die Bewilligung von Ausgang und Urlaub. Sie kann diese Kompetenz an die Vollzugseinrichtung delegieren.
 
-<sup>2</sup> Einer eingewiesenen Person im vorzeitigen Strafvollzug kann Ausgang oder Urlaub nur bewilligt werden, wenn die Verfahrensleitung zustimmt beziehungsweise keinen Einspruch erhebt. \*
+<sup>2</sup> Bei vorzeitigen Straf- oder Massnahmenvollzügen, die vor dem 1. Januar 2024 bewilligt wurden, ist die verfahrensleitende Behörde um eine Stellungnahme zu ersuchen. \*
 
 <sup>3</sup> Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden. Insbesondere können eine Begleitung während des Ausgangs oder Urlaubs angeordnet oder die Einhaltung eines Urlaubsprogramms verlangt werden. Die Vollzugseinrichtung überprüft die von der eingewiesenen Person angegebene Urlaubsadresse.
+
+<sup>4</sup> Bei Personen in Auslieferungshaft ist für Ausgänge und Urlaube die Zustimmung des Bundesamtes für Justiz erforderlich (IRSV; SR 351.11). \*
 
 ###### § 17 Voraussetzungen und Dauer: Allgemeines
 
@@ -179,7 +187,7 @@ beschliesst:
 
 ###### § 19 Voraussetzungen und Dauer: Ausgang: Voraussetzungen, Umfang und Dauer
 
-<sup>1</sup> Im geschlossenen Vollzug ist Ausgang nur als Bestandteil therapeutischer Programme zulässig. Er dauert längstens 8 Stunden. Gruppenausgang wird beaufsichtigt.
+<sup>1</sup> Im geschlossenen Vollzug ist Ausgang nur als Bestandteil therapeutischer Programme respektive als Teil von konzeptionell oder im Vollzugsplan vorgesehenen Lockerungsstufen der Vollzugseinrichtung zulässig. Er dauert längstens 5 Stunden. Gruppenausgang wird beaufsichtigt. \*
 
 ###### § 20 Voraussetzungen und Dauer: Sachurlaub: Zweck
 
@@ -187,7 +195,7 @@ beschliesst:
 
 <sup>2</sup> Sachurlaub kann insbesondere bewilligt werden:
 
-- a) für die Heirat und die Eintragung der Partnerschaft der eingewiesenen Person selbst oder der nächsten Angehörigen
+- a) \* für die Heirat und die Umwandlung der Partnerschaft in eine Ehe der eingewiesenen Person selbst oder der nächsten Angehörigen
 - b) für die Geburt, die Taufe, erste Kommunion, Firmung oder Konfirmation eines eigenen Kindes und entsprechende Anlässe anderer Glaubensrichtungen
 - c) bei schwerer Erkrankung, Tod oder Bestattung eines nahen Angehörigen der eingewiesenen Person oder einer ihr nahe stehenden Person
 - d) für wichtige Behördenkontakte, soweit ein persönlicher Kontakt notwendig ist und dieser nicht in der Vollzugseinrichtung stattfinden kann
@@ -210,9 +218,9 @@ beschliesst:
 
 ###### § 23 Voraussetzungen und Dauer: Beziehungsurlaub: zeitliche Voraussetzungen
 
-<sup>1</sup> Beziehungsurlaub kann im geschlossenen Vollzug bewilligt werden frühestens nach Verbüssung eines Drittels der Strafe, höchstens jedoch von 6 Jahren, falls der Aufenthalt in der Vollzugseinrichtung wenigstens 3 Monate gedauert hat.
+<sup>1</sup> Beziehungsurlaub kann im geschlossenen Vollzug bewilligt werden frühestens nach Verbüssung eines Drittels der ausgesprochenen unbedingten Strafe, höchstens jedoch von 6 Jahren, falls der Aufenthalt in der Vollzugseinrichtung wenigstens 2 Monate gedauert hat. \*
 
-<sup>2</sup> Untersuchungs- und Sicherheitshaft sowie Aufenthalte in anderen Vollzugseinrichtungen werden an die Minimaldauer angerechnet. In jedem Fall ist jedoch der festgesetzte Mindestaufenthalt in der Vollzugseinrichtung erforderlich.
+<sup>2</sup> Untersuchungs- und Sicherheitshaft sowie Aufenthalte in anderen Vollzugseinrichtungen werden an die Minimaldauer angerechnet. In jedem Fall ist die Eingewöhnungs- und Beobachtungsphase zu beachten. \*
 
 ###### § 24 Voraussetzungen und Dauer: Beziehungsurlaub: Umfang und Dauer
 
@@ -236,10 +244,10 @@ beschliesst:
   -  neben der Wahrscheinlichkeit der Begehung neuer Straftaten das bedrohte Rechtsgut zu würdigen ist
 - d) \* die nach der Entlassung zu erwartenden Lebensverhältnisse der verurteilten Person, namentlich der soziale Empfangsraum, die Arbeits- und Wohnsituation sowie die mutmasslichen Auswirkungen der Anordnung einer Bewährungshilfe oder von Massnahmen im Bereich des Erwachsenenschutzrechts oder des Asyl- und Ausländerrechts
 
-<sup>2</sup> Von der Gewährung der frühestmöglichen bedingten Entlassung ist – sofern nicht anderen, legalprognostisch ungünstigen Faktoren nach Abs. 1 ein überwiegendes Gewicht zukommt – in der Regel auszugehen bei verurteilten Personen, die im Strafvollzug:
+<sup>2</sup> Von der Gewährung der frühestmöglichen bedingten Entlassung ist – sofern nicht anderen, legalprognostisch ungünstigen Faktoren nach Abs. 1 ein überwiegendes Gewicht zukommt – in der Regel auszugehen bei verurteilten Personen, die im Strafvollzug kumulativ: \*
 
-- a) den Vollzugsplan eingehalten und
-- b) aktiv an der Erreichung der Vollzugsziele mitgearbeitet haben und die
+- a) \* den Vollzugsplan eingehalten haben
+- b) \* aktiv an der Erreichung der Vollzugsziele mitgearbeitet haben
 - c) innerhalb der letzten 5 Jahre vor der Tat beziehungsweise den Taten keine Freiheitsstrafen von mehr als drei Monaten Dauer verbüsst haben und nicht im Vollzug einer Verwahrung waren
 - d) nicht schon wiederholt bedingt entlassen wurden
 - e) keinen grösseren Strafrest aus einem früheren Strafvollzug offen und keine längere neue Strafe oder keine Strafe wegen gleichartigen Delikten zu verbüssen haben
@@ -267,15 +275,10 @@ beschliesst:
 
 <sup>1</sup> Die bedingte Entlassung wird auf Gesuch der rechtskräftig verurteilten Person oder von Amtes wegen geprüft. Die Leitung der Vollzugseinrichtung reicht einen Führungsbericht ein und stellt Antrag.
 
-<sup>2</sup> Vor dem Entscheid der zuständigen Vollzugsbehörde:
+<sup>2</sup> Vor dem Entscheid der zuständigen Vollzugsbehörde über die bedingte Entlassung ist die verurteilte Person anzuhören, wenn: \*
 
-- a) betreffend:
-  -  ordentliche bedingte Entlassung auf den Zweidrittel-Termin
-  -  ausserordentliche bedingte Entlassung bei oder nach der Strafhälfte
-  -  jährliche Neuprüfung der bedingten Entlassung nach einer Abweisung der ordentlichen bedingten Entlassung
-- b) ist die verurteilte Person anzuhören, wenn
-  -  die bedingte Entlassung nicht ohne weiteres bewilligt werden kann
-  -  die verurteilte Person im Gesuch um bedingte Entlassung eine Anhörung ausdrücklich, auch für den Fall der Gutheissung des Gesuchs, verlangt
+- a) \* die bedingte Entlassung nicht ohne weiteres bewilligt werden kann, oder
+- b) \* die verurteilte Person im Gesuch um bedingte Entlassung eine Anhörung ausdrücklich, auch für den Fall der Gutheissung des Gesuchs, verlangt.
 
 <sup>3</sup> Im Übrigen richtet sich die Gewährung der bedingten Entlassung nach der im Anhang bezeichneten Richtlinie der Ostschweizerischen Strafvollzugskommission.
 
@@ -291,10 +294,11 @@ beschliesst:
 
 <sup>1</sup> Das kantonale Gefängnis dient dem Vollzug von:
 
-- a) \* Untersuchungs- und Sicherheitshaft
+- a) \* Polizei-, Untersuchungs- und Sicherheitshaft sowie Auslieferungshaft
 - b) Freiheitsstrafen im Rahmen des Konkordates der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen vom 29. Oktober 2004
 - c) Freiheitsentzügen im Bereich des Jugendstrafrechts von weniger als einem Monat, sofern keine geeignete Vollzugseinrichtung zur Verfügung steht
 - d) Haft gestützt auf das Asyl- und Ausländerrecht
+- e) \* Militärarrest
 
 ###### § 32 Aufsicht
 
@@ -310,7 +314,7 @@ beschliesst:
 
 ###### § 34 Aufnahme und Entlassung
 
-<sup>1</sup> Zur Aufnahme bedarf es eines rechtskräftigen Urteils oder eines Entscheides über den vorzeitigen Strafantritt.
+<sup>1</sup> Zur Aufnahme bedarf es eines rechtskräftigen Urteils, eines Entscheides über den vorzeitigen Strafantritt oder - in Fällen von Polizeihaft - einer Hafteintrittsmeldung. \*
 
 <sup>2</sup> Die Gefängnisverwaltung führt Kontrolle über den Eintritt und Austritt der eingewiesenen Personen und bescheinigt der Vollzugsbehörde zuhanden der verfügenden Stelle die von den Strafgefangenen verbüsste Zeit. \*
 
@@ -330,7 +334,7 @@ beschliesst:
 
 ###### § 36 Rechtsbelehrung
 
-<sup>1</sup> Den eingewiesenen Personen ist je ein Exemplar der Gesetze und Verordnungen auszuhändigen, deren sie zur Wahrung ihrer Rechte während ihres Anstaltsaufenthaltes bedürfen.
+<sup>1</sup> Den eingewiesenen Personen ist auf Verlangen je ein Exemplar der Gesetze und Verordnungen auszuhändigen, deren sie zur Wahrung ihrer Rechte während ihres Anstaltsaufenthaltes bedürfen. Sie werden bei Hafteintritt auf diese Möglichkeit hingewiesen. \*
 
 ###### § 37 Kleidung
 
@@ -352,7 +356,7 @@ beschliesst:
 
 <sup>1</sup> Den eingewiesenen Personen wird im Rahmen der personellen und baulichen Möglichkeiten des Gefängnisbetriebes eine sinnvolle Freizeitgestaltung ermöglicht.
 
-<sup>2</sup> Sie können mit Einwilligung der Gefängnisverwaltung in ihrer Zelle Bücher, Zeitungen, Zeitschriften sowie Fernseher und Radio benützen. Die Gefängnisleitung kann auch weitere elektronische Geräte zulassen.
+<sup>2</sup> Sie können mit Einwilligung der Gefängnisverwaltung in ihrer Zelle Bücher, Zeitungen, Zeitschriften sowie Fernseher benützen. Die Gefängnisleitung kann auch weitere elektronische Geräte zulassen. \*
 
 <sup>3</sup> Unzulässig sind Geräte, die der Verbindung mit anderen EDV-Geräten oder mit der Aussenwelt dienen, sowie Handys, Kameras, Camcorder oder weiteres elektronisches Spezialzubehör. Ebenso unzulässig sind Beschaffung, Besitz und Weitergabe von Büchern, Zeitungen und anderen Medien, deren Inhalt gesetzlichen Vorschriften widerspricht oder welche die Sicherheit des Gefängnisses gefährden. Bücher, Zeitschriften und Zeitungen sowie Geräte und Datenträger können jederzeit durch Fachpersonen gegen Kostenfolge oder durch das Betreuungspersonal kontrolliert werden.
 
@@ -378,7 +382,7 @@ beschliesst:
 
 <sup>1</sup> Personen, deren Kontakt mit der verurteilten Person den Vollzugszweck erheblich gefährdet, werden zum Besuch nicht zugelassen.
 
-<sup>2</sup> Personen, die wiederholt gegen die Besuchsvorschriften verstossen haben oder in anderer Weise die Sicherheit und Ordnung des Gefängnisses erheblich gefährden, können für höchstens drei Monate, im Wiederholungsfall dauernd von Besuchen ausgeschlossen werden.
+<sup>2</sup> Personen, die wiederholt gegen die Besuchsvorschriften verstossen haben oder in anderer Weise die Sicherheit und Ordnung des Gefängnisses erheblich gefährden, können für höchstens drei Monate, im Wiederholungsfall dauernd von Besuchen ausgeschlossen werden. Ehemalige Insassen sind in der Regel während eines Jahres vom Besuch ausgeschlossen. \*
 
 <sup>3</sup> Ehe- und Lebenspartner, Kinder, Eltern und Geschwister dürfen nicht dauernd vom Besuch ausgeschlossen werden.
 
@@ -406,7 +410,7 @@ beschliesst:
 
 <sup>2</sup> Sie dürfen nur die von der Ärztin oder dem Arzt der Vollzugseinrichtung zugelassenen oder verschriebenen Medikamente besitzen und einnehmen. Bei Halbgefangenschaft ist für Medikamente ein ärztliches Zeugnis vorzuweisen.
 
-<sup>3</sup> Der Besitz und Konsum von und der Handel mit alkoholischen Getränken, nicht verordneten Medikamenten sowie Betäubungsmitteln oder ähnlich wirkenden Stoffen ist verboten. Die Gefängnisverwaltung veranlasst die notwendigen Kontrollen.
+<sup>3</sup> Der Besitz und Konsum von und der Handel mit alkoholischen Getränken, nicht verordneten Medikamenten sowie Betäubungsmitteln oder ähnlich wirkenden Stoffen ist verboten. Die Hausordnung regelt das Nähere. Die Gefängnisverwaltung veranlasst die notwendigen Kontrollen. \*
 
 ###### § 48 Einkäufe
 
@@ -525,7 +529,7 @@ beschliesst:
 
 ###### § 65 Arrest
 
-<sup>1</sup> Arrest wird nur bei schweren oder wiederholten Disziplinarfehlern angeordnet. Ein schwerer Disziplinarfehler liegt vor bei grober Widersetzlichkeit, Missbrauch der Halbgefangenschaft, des Arbeits- oder des Wohnexternats, des Ausgangs und Urlaubs, bei Aufhetzung von Mitgefangenen, bei Flucht oder Fluchtversuch.
+<sup>1</sup> Arrest wird nur bei schweren oder wiederholten Disziplinarfehlern angeordnet. \*
 
 <sup>2</sup> Der Arrest wird in den dafür bestimmten Zellen vollzogen. Die ärztliche und soziale Betreuung ist gewährleistet. Die Zelle darf nur für das Spazieren verlassen werden.
 
@@ -707,7 +711,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat ernennt unter Abschluss einer Leistungsvereinbarung eine Gefängnisärztin oder einen Gefängnisarzt sowie eine Gefängnispsychiaterin oder einen Gefängnispsychiater.
 
-<sup>2</sup> Die Seelsorge ist Sache der Landeskirchen. Die Gefängnisleitung setzt die vorgeschlagenen Seelsorgerinnen und Seelsorger ein.
+<sup>2</sup> Den verurteilten Personen stehen für ihre seelsorgerischen Anliegen die zugelassenen Anstaltsseelsorgerinnen und -seelsorger zur Verfügung. Die Gefängnisleitung setzt die vorgeschlagenen Seelsorgerinnen und Seelsorger ein. \*
 
 <sup>3</sup> Diese betreuen die eingewiesenen Personen und stehen der Gefängnisverwaltung beratend zur Seite.
 
@@ -721,13 +725,18 @@ beschliesst:
 
 ## 3.1 Gemeinnützige Arbeit
 
-###### § 92 Liste geeigneter Institutionen
+###### § 92 Grundsatz \*
 
-<sup>1</sup> Die Vollzugsbehörde führt eine Liste von Institutionen, die zur Durchführung der gemeinnützigen Arbeit bereit und geeignet sind.
+<sup>1</sup> Liegt eine Freiheitsstrafe vor, so ist die Anordnung von gemeinnütziger Arbeit möglich, wenn die ausgefällte Strafe oder die Gesamtdauer der gemeinsam zu vollziehenden Strafen: \*
 
-###### § 93 Grundsatz
+- a \* nicht mehr als 6 Monate beträgt; angerechnete Untersuchungs- oder Sicherheitshaft wird bei der Berechnung nicht berücksichtigt (Bruttoprinzip), oder
+- b \* mehr als 6 Monate beträgt, unter Berücksichtigung der angerechneten Untersuchungs- oder Sicherheitshaft jedoch nicht mehr als 6 Monate zu vollziehen sind (Nettoprinzip).
 
-<sup>1</sup> Die Vollzugsbehörde bestimmt die Art und Form der zu leistenden gemeinnützigen Arbeit.
+<sup>2</sup> Bei teilbedingten Strafen ist der unbedingte Teil massgeblich. \*
+
+###### § 93 Umfang \*
+
+<sup>1</sup> Die Vollzugsbehörde führt eine Liste von Institutionen, die zur Durchführung der gemeinnützigen Arbeit bereit und geeignet sind. Sie bestimmt die Art und Form der zu leistenden gemeinnützigen Arbeit. \*
 
 <sup>2</sup> Sie bestimmt den Zeitraum, innerhalb welchem die verurteilte Person die gemeinnützige Arbeit zu leisten hat. Pro Woche sind in der Regel mindestens acht Stunden gemeinnützige Arbeit zu leisten. Die gemeinnützige Arbeit ist innerhalb einer Frist von längstens zwei Jahren beziehungsweise bei Übertretungen innert einem Jahr zu leisten.
 
@@ -749,7 +758,9 @@ beschliesst:
 
 <sup>1</sup> Die verurteilte Person ist während der Verrichtung der gemeinnützigen Arbeit durch den Kanton gegen Unfall und Haftpflicht aus ihrer Tätigkeit gegenüber dem Arbeitgeber versichert. Der Rückgriff bei grobem Verschulden bleibt vorbehalten.
 
-<sup>2</sup> Im Übrigen gelten die im Anhang bezeichneten Richtlinien der Ostschweizerischen Strafvollzugskommission.
+<sup>2</sup> Sie trägt die persönlichen Aufwendungen zur Erbringung der gemeinnützigen Arbeit, wie namentlich die Auslagen für Arbeitsweg und Verpflegung. \*
+
+<sup>3</sup> Im Übrigen richtet sich der Vollzug nach den im Anhang bezeichneten Richtlinien der Ostschweizerischen Strafvollzugskommission. \*
 
 ## 3.1<sup>bis</sup> Elektronische Überwachung (Electronic Monitoring) \*
 
@@ -757,7 +768,7 @@ beschliesst:
 
 <sup>1</sup> Die Vollzugsbehörde kann auf Gesuch der verurteilten Person bei einer Freiheits- oder Ersatzfreiheitsstrafe von 20 Tagen bis zu 12 Monaten oder anstelle eines Arbeitsexternates oder des Arbeits- und Wohnexternates für die Dauer von 3 bis 12 Monaten die elektronische Überwachung anordnen.
 
-<sup>2</sup> Der Vollzug richtet sich nach den im Anhang bezeichneten Richtlinien der Ostschweizerischen Strafvollzugskommission.
+<sup>2</sup> Angerechnete Untersuchungs- und Sicherheitshaft wird bei der Berechnung nicht berücksichtigt (Bruttoprinzip). Bei teilbedingten Strafen ist der unbedingte Teil massgeblich. \*
 
 <sup>3</sup> Die Vollzugsbehörde legt die Höhe der von der verurteilten Person zu leistenden Kostenvorschüsse fest.
 
@@ -789,6 +800,10 @@ beschliesst:
 
 <sup>4</sup> Nach Abschluss der elektronischen Überwachung stellt das AJG der Schaffhauser Polizei einen Schlussbericht zu.
 
+###### § 97c \* Weitere Bestimmungen
+
+<sup>1</sup> Im Übrigen richtet sich der Vollzug nach den im Anhang bezeichneten Richtlinien der Ostschweizerischen Strafvollzugskommission.
+
 ## 3.2 Halbgefangenschaft
 
 ###### § 98 Grundsatz
@@ -797,13 +812,16 @@ beschliesst:
 
 - a) keine Fluchtgefahr besteht
 - b) keine Gefahr besteht, dass die verurteilte Person weitere Straftaten begeht
-- c) die verurteilte Person ein Anwesenheitsrecht in der Schweiz hat
-- d) die verurteilte Person während der Strafverbüssung ihrer bisherigen Arbeit oder einer anerkannten Ausbildung mit einem Beschäftigungsgrad von wenigstens 50 Prozent nachgehen kann. Haus- und Erziehungsarbeit sowie Arbeitsloseneinsatzprogramme sind gleichgestellt
+- c) \* …
+- d) \* die verurteilte Person während der Strafverbüssung ihrer bisherigen Arbeit oder einer anerkannten Ausbildung mit einem Beschäftigungsgrad von wenigstens 20 Stunden pro Woche nachgehen kann. Haus- und Erziehungsarbeit sowie Arbeitsloseneinsatzprogramme sind gleichgestellt
 - e) die verurteilte Person Gewähr bietet, dass sie die Rahmenbedingungen der Halbgefangenschaft und die Hausordnung der Vollzugseinrichtung einhält
 
-<sup>2</sup> Für die Zulassung ist die Dauer der von der richterlichen Behörde ausgesprochenen Gesamtstrafe massgebend. Untersuchungs- und Sicherheitshaft sowie die im vorzeitigen Strafvollzug oder wegen Anrechnung von Massnahmenvollzug erstandene Strafzeit werden nicht abgezogen; vorbehalten bleiben Reststrafen im Sinn von Art. 79 Abs. 1 StGB von weniger als sechs Monaten. Verschiedene Freiheitsstrafen werden gemeinsam vollzogen und deren Dauer zusammengerechnet.
+<sup>2</sup> Liegt eine Freiheitsstrafe vor, so ist die Anordnung von Halbgefangenschaft möglich, wenn die ausgefällte Strafe oder die Gesamtstrafe der gemeinsam zu vollziehenden Strafen: \*
 
-<sup>3</sup> Die verurteilte Person setzt die bisherige Arbeit oder die begonnene Ausbildung während des Vollzugs fort und verbringt die Ruhe- und Freizeit in der Anstalt.
+- a \* nicht mehr als 12 Monate beträgt; angerechnete Untersuchungs- oder Sicherheitshaft wird bei der Berechnung nicht berücksichtigt (Bruttoprinzip), oder
+- b \* mehr als 12 Monate beträgt, unter Berücksichtigung der angerechneten Untersuchungs- oder Sicherheitshaft jedoch nicht mehr als 6 Monate zu vollziehen sind (Nettoprinzip).
+
+<sup>3</sup> Bei teilbedingten Strafen ist der unbedingte Teil massgeblich. \*
 
 ###### § 99 Verfahren
 
@@ -823,7 +841,7 @@ beschliesst:
 
 ###### § 101 Unterbringung
 
-<sup>1</sup> Die Halbgefangenschaft wird in der Regel im kantonalen Gefängnis vollzogen.
+<sup>1</sup> Die Halbgefangenschaft wird in der Regel im kantonalen Gefängnis vollzogen. Die verurteilte Person setzt die bisherige Arbeit oder die begonnene Ausbildung während des Vollzugs fort und verbringt die Ruhe- und Freizeit in der Anstalt. \*
 
 <sup>2</sup> Die Bestimmungen für die Vollzugsplanung werden sachgemäss angewendet. Der Vollzugsplan enthält insbesondere die auf die Arbeitszeit abgestimmte Aus- und Einrückungszeit.
 
@@ -837,6 +855,10 @@ beschliesst:
 <sup>2</sup> Bei leichtem Verschulden kann von einem Widerruf der Bewilligung Umgang genommen werden. Ebenso kann von einem Widerruf Umgang genommen werden, wenn die verurteilte Person nach unverschuldetem Verlust der Beschäftigung während des Strafvollzugs innerhalb von vierzehn Tagen eine andere geeignete Einsatzmöglichkeit findet, sofern die Betreuung und Überwachung während der Beschäftigungslosigkeit gewährleistet sind.
 
 <sup>3</sup> Disziplinarmassnahmen bleiben vorbehalten. Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann der Vollzug der Halbgefangenschaft unterbrochen und bei einer Verurteilung abgebrochen werden.
+
+###### § 102a \* Übrige Bestimmungen
+
+<sup>1</sup> Im Übrigen richtet sich der Vollzug nach den im Anhang bezeichneten Richtlinien der Ostschweizerischen Strafvollzugskommission.
 
 ## 3.3 Arbeits- und Wohnexternat, elektronische Überwachung anstelle des Arbeits- oder Wohnexternats (EM-Backdoor) sowie Beschäftigung von eingewiesenen Personen bei einem privaten Arbeitgeber \*
 
@@ -856,7 +878,7 @@ beschliesst:
 
 <sup>3</sup> Die Bewilligung des Arbeitsexternats, des Wohnexternats, des EM-Backdoors und der Beschäftigung bei einem privaten oder öffentlichen Arbeitgeber kann mit Bedingungen und Auflagen verbunden werden, insbesondere auch mit der Pflicht zur Erfüllung finanzieller Verpflichtungen.
 
-<sup>4</sup> Im Übrigen gelten die im Anhang bezeichneten Richtlinien der Ostschweizerischen Strafvollzugskommission.
+<sup>4</sup> Im Übrigen richtet sich der Vollzug nach den im Anhang bezeichneten Richtlinien der Ostschweizerischen Strafvollzugskommission. \*
 
 ###### § 105–109 \* …
 
@@ -1034,16 +1056,16 @@ beschliesst:
 
 <sup>1</sup> Richtlinien:
 
-- a) § 8: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 27. Oktober 2017 betreffend die Abtretung der Vollzugskompetenzen und den rechtshilfeweisen Strafvollzug
-- b) § 10 Abs. 1: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 7. April 2006) über den Vollzug von Freiheitsstrafen und freiheitsentziehenden Massnahmen bei potentiell gefährlichen Straftätern und Straftäterinnen und vom 30. Oktober 2015 über den Risikoorientierten Sanktionenvollzug (ROS)
+- a) \* § 8: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 7. April 2006 für die Vollzugsplanung
+- b) \* § 10 Abs. 1: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 7. April 2006 für die Vollzugsplanung
 - c) § 10 Abs. 2: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 19. April 2012 über die Laufakte
-- d) § 14: Richtlinien der Ostschweizerischen Strafvollzugskommission für die Vollzugsplanung vom 7. April 2006
-- e) § 15: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 7. April 2006 über die Ausgangs- und Urlaubsgewährung
+- d) \* § 14: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 7. April 2006 für die Vollzugsplanung
+- e) \* § 15: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 5. April 2024 über die Ausgangs- und Urlaubsgewährung
 - f) § 27: Richtlinien der Ostschweizerischen Strafvollzugskommission über die bedingte Entlassung aus dem Strafvollzug vom 7. April 2006
 - g) \* § 56a: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 26. März 2021 betreffend die Kostenträger für Vollzugskosten und persönliche Auslagen
 - h) \* § 57: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 23. Oktober 2020 über das Arbeitsentgelt
-- i) § 95, § 96: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 31. März 2017 für die besonderen Vollzugsformen (gemeinnützige Arbeit, elektronische Überwachung [electronic Monitoring, EM], Halbgefangenschaft)
-- j) § 103: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 7. April 2006 über die Gewährung des Arbeitsexternats und des Wohnexternats, die elektronische Überwachung anstelle des Arbeits- oder Wohnexternats (EM-Backdoor) sowie über die Beschäftigung von eingewiesenen Personen bei einem privaten Arbeitgeber
+- i) \* § 95, § 97c, § 102a: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 25. Oktober 2024 betreffend die besonderen Vollzugsformen (gemeinnützige Arbeit, elektronische Überwachung [electronic Monitoring], Halbgefangenschaft)
+- j) \* § 104: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 7. April 2006 über die Gewährung des Arbeitsexternats und des Wohnexternats, die elektronische Überwachung anstelle des Arbeits- oder Wohnexternats (EM-Backdoor) sowie über die Beschäftigung von eingewiesenen Personen bei einem privaten Arbeitgeber
 - k) § 110: Richtlinien der Ostschweizerischen Strafvollzugskommission über den Vollzug von stationären Suchttherapien vom 8. April 2011
 
 <sup>2</sup> Die aufgeführten Richtlinien können unter www.osk-web.ch eingesehen werden. \*
@@ -1123,6 +1145,66 @@ Abl. 2006, S. 1851
 | 29.03.2022 | 01.04.2022 | § 97 | totalrevidiert | Abl. 2022, S. 616 |
 | 29.03.2022 | 01.04.2022 | § 97a | eingefügt | Abl. 2022, S. 616 |
 | 29.03.2022 | 01.04.2022 | § 97b | eingefügt | Abl. 2022, S. 616 |
+| 18.11.2025 | 01.01.2026 | § 1 Abs. 1 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 8 Abs. 2 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | Titel 1.6 | eingefügt | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 9a | eingefügt | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 10 Abs. 1 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 10 Abs. 2 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 14 Abs. 5 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 15 Abs. 3 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 16 Abs. 2 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 16 Abs. 4 | eingefügt | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 19 Abs. 1 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 20 Abs. 2, a) | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 23 Abs. 1 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 23 Abs. 2 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 25 Abs. 2 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 25 Abs. 2, a) | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 25 Abs. 2, b) | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 27 Abs. 2 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 27 Abs. 2, a) | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 27 Abs. 2, a), 1. | aufgehoben | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 27 Abs. 2, a), 2. | aufgehoben | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 27 Abs. 2, a), 3. | aufgehoben | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 27 Abs. 2, b) | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 27 Abs. 2, b), 1. | aufgehoben | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 27 Abs. 2, b), 2. | aufgehoben | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 31 Abs. 1, a) | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 31 Abs. 1, e) | eingefügt | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 34 Abs. 1 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 36 Abs. 1 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 40 Abs. 2 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 43 Abs. 2 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 47 Abs. 3 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 65 Abs. 1 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 90 Abs. 2 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 92 | Titel geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 92 Abs. 1 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 92 Abs. 1, a | eingefügt | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 92 Abs. 1, b | eingefügt | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 92 Abs. 2 | eingefügt | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 93 | Titel geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 93 Abs. 1 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 95 Abs. 2 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 95 Abs. 3 | eingefügt | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 96 Abs. 2 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 97c | eingefügt | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 98 Abs. 1, c) | aufgehoben | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 98 Abs. 1, d) | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 98 Abs. 2 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 98 Abs. 2, a | eingefügt | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 98 Abs. 2, b | eingefügt | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 98 Abs. 3 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 101 Abs. 1 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 102a | eingefügt | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § 104 Abs. 4 | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § A1-1 Abs. 1, a) | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § A1-1 Abs. 1, b) | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § A1-1 Abs. 1, d) | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § A1-1 Abs. 1, e) | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § A1-1 Abs. 1, i) | geändert | 2025-26 |
+| 18.11.2025 | 01.01.2026 | § A1-1 Abs. 1, j) | geändert | 2025-26 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1131,6 +1213,7 @@ Abl. 2006, S. 1851
 | Erlass | 19.12.2006 | 01.01.2007 | Erstfassung | Abl. 2006, S. 1851 |
 | Ingress | 29.03.2022 | 01.04.2022 | geändert | Abl. 2022, S. 616 |
 | § 1 | 21.12.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1881 |
+| § 1 Abs. 1 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
 | § 2 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | Abl. 2017, S. 2061 |
 | § 2 Abs. 1<sup>bis</sup> | 20.09.2016 | 01.10.2016 | geändert | Abl. 2016, S. 1487 |
 | § 2 Abs. 2 | 15.12.2020 | 01.01.2021 | geändert | Abl. 2020, S 2252 |
@@ -1139,19 +1222,50 @@ Abl. 2006, S. 1851
 | § 3a | 01.12.2015 | 01.01.2016 | aufgehoben | Abl. 2015, S. 1892 |
 | § 4 Abs. 2 | 19.12.2017 | 01.01.2018 | geändert | Abl. 2017, S. 2061 |
 | § 8 | 19.12.2017 | 01.01.2018 | totalrevidiert | Abl. 2017, S. 2061 |
+| § 8 Abs. 2 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
 | § 9 | 21.12.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1881 |
+| Titel 1.6 | 18.11.2025 | 01.01.2026 | eingefügt | 2025-26 |
+| § 9a | 18.11.2025 | 01.01.2026 | eingefügt | 2025-26 |
 | § 10 | 19.12.2017 | 01.01.2018 | totalrevidiert | Abl. 2017, S. 2061 |
+| § 10 Abs. 1 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 10 Abs. 2 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 14 Abs. 5 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 15 Abs. 3 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
 | § 16 Abs. 2 | 15.12.2020 | 01.01.2021 | geändert | Abl. 2020, S 2252 |
+| § 16 Abs. 2 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 16 Abs. 4 | 18.11.2025 | 01.01.2026 | eingefügt | 2025-26 |
+| § 19 Abs. 1 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 20 Abs. 2, a) | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 23 Abs. 1 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 23 Abs. 2 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
 | § 25 Abs. 1, d) | 04.12.2012 | 01.01.2013 | geändert | Abl. 2012, S. 1817 |
+| § 25 Abs. 2 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 25 Abs. 2, a) | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 25 Abs. 2, b) | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 27 Abs. 2 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 27 Abs. 2, a) | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 27 Abs. 2, a), 1. | 18.11.2025 | 01.01.2026 | aufgehoben | 2025-26 |
+| § 27 Abs. 2, a), 2. | 18.11.2025 | 01.01.2026 | aufgehoben | 2025-26 |
+| § 27 Abs. 2, a), 3. | 18.11.2025 | 01.01.2026 | aufgehoben | 2025-26 |
+| § 27 Abs. 2, b) | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 27 Abs. 2, b), 1. | 18.11.2025 | 01.01.2026 | aufgehoben | 2025-26 |
+| § 27 Abs. 2, b), 2. | 18.11.2025 | 01.01.2026 | aufgehoben | 2025-26 |
 | Titel 2.4 | 19.12.2017 | 01.01.2018 | aufgehoben | Abl. 2017, S. 2061 |
 | § 28 | 19.12.2017 | 01.01.2018 | aufgehoben | Abl. 2017, S. 2061 |
 | § 29 | 19.12.2017 | 01.01.2018 | aufgehoben | Abl. 2017, S. 2061 |
 | § 30 | 19.12.2017 | 01.01.2018 | aufgehoben | Abl. 2017, S. 2061 |
 | § 31 Abs. 1, a) | 21.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1881 |
+| § 31 Abs. 1, a) | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 31 Abs. 1, e) | 18.11.2025 | 01.01.2026 | eingefügt | 2025-26 |
 | § 32 Abs. 2 | 21.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1881 |
+| § 34 Abs. 1 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
 | § 34 Abs. 2 | 19.12.2017 | 01.01.2018 | geändert | Abl. 2017, S. 2061 |
+| § 36 Abs. 1 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 40 Abs. 2 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
 | § 41 Abs. 3 | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S 2252 |
+| § 43 Abs. 2 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
 | § 45 Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | Abl. 2012, S. 1817 |
+| § 47 Abs. 3 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
 | § 56a | 23.11.2021 | 01.01.2022 | eingefügt | Abl. 2021, S. 2123 |
 | § 57 Abs. 4 | 23.11.2021 | 01.01.2022 | eingefügt | Abl. 2021, S. 2123 |
 | § 58 | 23.11.2021 | 01.01.2022 | aufgehoben | Abl. 2021, S. 2123 |
@@ -1159,6 +1273,7 @@ Abl. 2006, S. 1851
 | § 60 | 23.11.2021 | 01.01.2022 | aufgehoben | Abl. 2021, S. 2123 |
 | § 61 | 23.11.2021 | 01.01.2022 | aufgehoben | Abl. 2021, S. 2123 |
 | § 63 Abs. 3 | 19.12.2017 | 01.01.2018 | eingefügt | Abl. 2017, S. 2061 |
+| § 65 Abs. 1 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
 | Titel 2.5.5 | 21.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1881 |
 | § 70 | 21.12.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1881 |
 | § 71 Abs. 1 | 21.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1881 |
@@ -1171,16 +1286,37 @@ Abl. 2006, S. 1851
 | § 73<sup>bis</sup> | 15.12.2020 | 01.01.2021 | eingefügt | Abl. 2020, S 2252 |
 | § 74 Abs. 2 | 21.12.2010 | 01.01.2011 | aufgehoben | Abl. 2010, S. 1881 |
 | § 76 | 21.12.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1881 |
+| § 90 Abs. 2 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
 | § 91 Abs. 2 | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S 2252 |
+| § 92 | 18.11.2025 | 01.01.2026 | Titel geändert | 2025-26 |
+| § 92 Abs. 1 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 92 Abs. 1, a | 18.11.2025 | 01.01.2026 | eingefügt | 2025-26 |
+| § 92 Abs. 1, b | 18.11.2025 | 01.01.2026 | eingefügt | 2025-26 |
+| § 92 Abs. 2 | 18.11.2025 | 01.01.2026 | eingefügt | 2025-26 |
+| § 93 | 18.11.2025 | 01.01.2026 | Titel geändert | 2025-26 |
+| § 93 Abs. 1 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
 | § 95 | 19.12.2017 | 01.01.2018 | totalrevidiert | Abl. 2017, S. 2061 |
+| § 95 Abs. 2 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 95 Abs. 3 | 18.11.2025 | 01.01.2026 | eingefügt | 2025-26 |
 | Titel 3.1<sup>bis</sup> | 19.12.2017 | 01.01.2018 | eingefügt | Abl. 2017, S. 2061 |
 | § 96 | 29.03.2022 | 01.04.2022 | totalrevidiert | Abl. 2022, S. 616 |
+| § 96 Abs. 2 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
 | § 97 | 29.03.2022 | 01.04.2022 | totalrevidiert | Abl. 2022, S. 616 |
 | § 97a | 29.03.2022 | 01.04.2022 | eingefügt | Abl. 2022, S. 616 |
 | § 97b | 29.03.2022 | 01.04.2022 | eingefügt | Abl. 2022, S. 616 |
+| § 97c | 18.11.2025 | 01.01.2026 | eingefügt | 2025-26 |
+| § 98 Abs. 1, c) | 18.11.2025 | 01.01.2026 | aufgehoben | 2025-26 |
+| § 98 Abs. 1, d) | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 98 Abs. 2 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 98 Abs. 2, a | 18.11.2025 | 01.01.2026 | eingefügt | 2025-26 |
+| § 98 Abs. 2, b | 18.11.2025 | 01.01.2026 | eingefügt | 2025-26 |
+| § 98 Abs. 3 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 101 Abs. 1 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § 102a | 18.11.2025 | 01.01.2026 | eingefügt | 2025-26 |
 | Titel 3.3 | 19.12.2017 | 01.01.2018 | geändert | Abl. 2017, S. 2061 |
 | § 103 | 19.12.2017 | 01.01.2018 | totalrevidiert | Abl. 2017, S. 2061 |
 | § 104 | 19.12.2017 | 01.01.2018 | totalrevidiert | Abl. 2017, S. 2061 |
+| § 104 Abs. 4 | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
 | § 105 | 19.12.2017 | 01.01.2018 | aufgehoben | Abl. 2017, S. 2061 |
 | § 106 | 19.12.2017 | 01.01.2018 | aufgehoben | Abl. 2017, S. 2061 |
 | § 107 | 19.12.2017 | 01.01.2018 | aufgehoben | Abl. 2017, S. 2061 |
@@ -1194,8 +1330,14 @@ Abl. 2006, S. 1851
 | § 123 Abs. 2 | 15.12.2020 | 01.01.2021 | geändert | Abl. 2020, S 2252 |
 | § 123 Abs. 3 | 19.12.2017 | 01.01.2018 | geändert | Abl. 2017, S. 2061 |
 | § A1-1 | 19.12.2017 | 01.01.2018 | totalrevidiert | Abl. 2017, S. 2061 |
+| § A1-1 Abs. 1, a) | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § A1-1 Abs. 1, b) | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § A1-1 Abs. 1, d) | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § A1-1 Abs. 1, e) | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
 | § A1-1 Abs. 1, g) | 23.11.2021 | 01.01.2022 | eingefügt | Abl. 2021, S. 2123 |
 | § A1-1 Abs. 1, h) | 23.11.2021 | 01.01.2022 | eingefügt | Abl. 2021, S. 2123 |
+| § A1-1 Abs. 1, i) | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
+| § A1-1 Abs. 1, j) | 18.11.2025 | 01.01.2026 | geändert | 2025-26 |
 | § A1-1 Abs. 2 | 23.11.2021 | 01.01.2022 | geändert | Abl. 2021, S. 2123 |
 
 [^1]: Gegenstandslos.
