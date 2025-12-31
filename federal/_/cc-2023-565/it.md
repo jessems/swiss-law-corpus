@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/565"
 title: "Ordinanza della SEFRI del 15 settembre 2023 sulla formazione professionale di base delle professioni con AFC nel campo professionale «Logistica»"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/565/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2023-565-20240401-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/565/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2023-565-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>delle professioni con AFC <br>nel campo professionale «Logistica»
 
-del 15 settembre 2023 (Stato 1° aprile 2024)
+del 15 settembre 2023 (Stato 1° gennaio 2026)
 
 | 95512 | Impiegata in logistica AFC / Impiegato in logistica AFC Logistikerin EFZ / Logistiker EFZ Logisticienne CFC / Logisticien CFC |
 |---|---|
@@ -229,7 +229,7 @@ L’insegnamento obbligatorio presso la scuola professionale comprende 1020–10
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -274,7 +274,7 @@ Le giornate e i contenuti sono ripartiti in 3–6 corsi come segue:
 
 ###### Art. 10
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile per ciascuna professione un piano di formazione[^10] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile per ciascuna professione un piano di formazione[^11] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -410,7 +410,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 2 | Organizzazione dei mandati Impostazione e ottimizzazione degli incarichi Preparazione e conduzione dei movimenti di manovra | 40 % |
 | 3 | Colloquio professionale | 20 % |
 
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006<sup>[^11]</sup> sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^12] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^13].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -537,7 +537,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 26 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 9 novembre 2015<sup>[^12]</sup> sulla formazione professionale di base Impiegata in logistica/Impiegato in logistica con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 9 novembre 2015<sup>[^14]</sup> sulla formazione professionale di base Impiegata in logistica/Impiegato in logistica con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 27 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -560,6 +560,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2024.
 [^7]: RS 741.51
 [^8]: RS 742.141.21
 [^9]: RS 412.101.241
-[^10]: I piani del 15 settembre 2023 sono disponibili sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^11]: RS 412.101.241
-[^12]: [RU 2015 5569; 2017 7331 n. I 21, II 21; III 7; 2018 2757]
+[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^11]: I piani del 15 settembre 2023 sono disponibili sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^12]: RS 412.101.241
+[^13]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^14]: [RU 2015 5569; 2017 7331 cifra I n. 21, cifra II n. 21, cifra III n. 7; 2018 2757]
