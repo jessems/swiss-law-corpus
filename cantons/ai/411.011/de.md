@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.011"
 title: "Standeskommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/256968/de"
+version: "2026-01-02"
+source: "https://www.lexfind.ch/tolv/259366/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/809"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss zum
 Schulgesetz *
 (StKB SchG)
-vom 16. August 2005 (Stand 1. Januar 2026)
+vom 16. August 2005 (Stand 2. Januar 2026)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 39 des Schulgesetzes vom 25. April 2004 (SchG) sowie Art.
 11 und Art. 11a der Schulverordnung vom 21. Juni 2004 (SchV), *
@@ -242,8 +242,8 @@ Art. 13 *
 
 Lohnfortzahlung bei Unfall / Krankheit
 
-Bei Unfall und Krankheit hat die arbeitsunfähige Lehrperson Anspruch auf
-das volle Gehalt während sechs Monaten. *
+Für die Lohnfortzahlung bei Unfall und Krankheit gelten die Regelungen für
+das Staatspersonal sinngemäss. *
 1
 
 a) *
@@ -267,7 +267,8 @@ Art. 14 *
 
 Mutterschaftsurlaub
 
-Lehrerinnen haben ab dem Tag der Niederkunft einen bezahlten Mutterschaftsurlaub von 14 Wochen. *
+Für den Mutterschaftsurlaub gelten die Regelungen für das Staatspersonal
+sachgemäss. *
 1
 
 Bei einer Hospitalisierung des Neugeborenen verlängert sich der Mutterschaftsurlaub um die Zeit, während welcher die Mutterschaftsversicherung
@@ -2028,6 +2029,26 @@ geändert
 
 2025-32
 
+03.02.2026
+
+02.01.2026
+
+Art. 13 Abs. 1
+
+geändert
+
+2026-2
+
+03.02.2026
+
+02.01.2026
+
+Art. 14 Abs. 1
+
+geändert
+
+2026-2
+
 16
 
 411.011
@@ -2551,6 +2572,16 @@ geändert
 
 2025-32
 
+Art. 13 Abs. 1
+
+03.02.2026
+
+02.01.2026
+
+geändert
+
+2026-2
+
 Art. 13 Abs. 1, a)
 
 04.11.2025
@@ -2641,6 +2672,16 @@ geändert
 
 2022-45
 
+Art. 14 Abs. 1
+
+03.02.2026
+
+02.01.2026
+
+geändert
+
+2026-2
+
 Art. 14 Abs. 2
 
 26.04.2022
@@ -2691,6 +2732,21 @@ eingefügt
 
 2021-3
 
+18
+
+411.011
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 14b Abs. 2
 
 16.02.2021
@@ -2710,21 +2766,6 @@ Art. 15
 Titel geändert
 
 2019-11
-
-18
-
-411.011
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 15 Abs. 1
 
@@ -3046,6 +3087,22 @@ geändert
 
 2019-11
 
+19
+
+411.011
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 27
 
 21.11.2006
@@ -3065,22 +3122,6 @@ Art. 27
 geändert
 
 -
-
-19
-
-411.011
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 27
 
@@ -3366,6 +3407,21 @@ eingefügt
 
 2022-30
 
+20
+
+411.011
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Anhang 3
 
 20.06.2023
@@ -3385,21 +3441,6 @@ Anhang 4
 eingefügt
 
 2023-11
-
-20
-
-411.011
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Anhang 4
 
