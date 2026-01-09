@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2024-01-26"
-source: "https://www.lexfind.ch/tolv/239378/fr"
+version: "2026-01-10"
+source: "https://www.lexfind.ch/tolv/258343/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE H 1 05: Loi d’application de la législation fédérale sur la circulatio
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 26 janvier 2024
+Dernières modifications au 10 janvier 2026
 
 Loi d’application de la législation
 fédérale sur la circulation
@@ -110,7 +110,8 @@ Lorsque plusieurs communes sont impactées par un projet de réglementation loca
 pris dans le cadre de ses compétences au sens de l’article 2A, la commune de site veille à consulter le
 département, avant toute demande de préavis au sens de l’article 5, alinéa 3, et de prise de décision au sens
 de l’article 6.
-Art. 6(38) Décision
+Art. 6(38)
+Décision
 Toute réglementation locale du trafic adoptée par le département ou les communes fait l’objet d’une décision
 publiée dans la Feuille d’avis officielle.
 Art. 6A(16) Recours
@@ -127,7 +128,8 @@ Section 3(21)
 
 Stationnement à usage public des véhicules
 
-Art. 7(21) Principes
+Art. 7(21)
+Principes
 1 Afin d’assurer une accessibilité optimale sur le territoire cantonal, en complémentarité avec les transports
 publics, la mobilité douce, et en tenant compte de l’offre à usage privé en matière de stationnement, le
 stationnement à usage public est organisé de manière à répondre aux besoins propres des divers types
@@ -177,9 +179,10 @@ ultérieurement sur la base du recensement visé à l’article 7A, alinéa 2.
 Art. 7C(21) Taxes de parcage sur la voie publique
 1 Aux endroits où le parcage est de durée limitée, des parcomètres peuvent être installés pour contrôler la durée
 autorisée du stationnement des véhicules motorisés.(33)
-2 Le Conseil d’Etat fixe les modalités de perception ainsi que le tarif applicable en tenant compte du lieu, du
+2 Les véhicules deux-roues sont exempts de taxes de parcage sur la voie publique. (48)
+3 Le Conseil d’Etat fixe les modalités de perception ainsi que le tarif applicable en tenant compte du lieu, du
 type de parcage ou d’autres éléments. Le tarif ne peut pas excéder 2 francs par heure. Ce montant peut être
-adapté à l’évolution de l’indice genevois des prix à la consommation par règlement. (2)
+adapté à l’évolution de l’indice genevois des prix à la consommation par règlement.(48)
 Art. 7D(21) Zones de parcage
 1 La réglementation locale du trafic peut prescrire des dispositions particulières concernant le parcage de
 véhicules des habitants d’un secteur ou de tout autre cercle déterminé d’usagers, selon des modalités que le
@@ -201,11 +204,12 @@ Signalisation particulière
 La signalisation routière placée pour des tiers, en particulier les indicateurs de direction signalant un
 établissement industriel ou commercial ou un site d’intérêt touristique, est à la charge du bénéficiaire.
 Art. 8A(41) Transport professionnel de personnes en situation de handicap
-1 Les véhicules sérigraphiés, affectés au transport professionnel de personnes en situation de handicap ou de
-personnes souffrant de pathologies graves invalidantes nécessitant une prise en charge médicale, au bénéfice
 Source SILGENEVE PUBLIC, 3
 
 rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière (LaLCR)
+1 Les véhicules sérigraphiés, affectés au transport professionnel de personnes en situation de handicap ou de
+
+personnes souffrant de pathologies graves invalidantes nécessitant une prise en charge médicale, au bénéfice
 d’une concession délivrée par le département, sont autorisés à utiliser les voies réservées aux bus munies du
 marquage TAXI, lorsqu’ils transportent effectivement une ou plusieurs personnes en situation de handicap ou
 souffrant de pathologies graves invalidantes nécessitant une prise en charge médicale.
@@ -223,7 +227,9 @@ Art. 8E(41) Véhicules d’intervention des CFF
 Les véhicules d’intervention sérigraphiés des Chemins de fer fédéraux suisses (CFF) sont autorisés à utiliser
 les voies réservées aux bus pour se rendre sur les lieux d’une intervention urgente sur le réseau Léman
 Express.
-Art. 8F(42) Dépanneuses commandées par la police et véhicules d’intervention pour feux de
+Art. 8F(42)
+
+Dépanneuses commandées par la police et véhicules d’intervention pour feux de
 signalisation
 Les dépanneuses commandées par la police, ainsi que les véhicules d’intervention pour la maintenance des
 feux de signalisation, sont autorisés à utiliser les voies réservées aux bus pour se rendre sur les lieux
@@ -243,7 +249,8 @@ Chapitre III
 
 Conducteurs et véhicules
 
-Art. 9(29) Compétence
+Art. 9(29)
+Compétence
 Le département auquel est rattaché l’office cantonal des véhicules (39) prend toutes les décisions relatives aux
 conducteurs et aux véhicules que la législation fédérale ou le droit cantonal n'attribuent pas à une autre autorité.
 Art. 10(47) Obligation de renseigner
@@ -256,11 +263,13 @@ a été confié.
 président du conseil d’administration.
 3 Celui qui professionnellement loue des véhicules à moteur doit tenir un registre des locataires auxquels la
 police peut accéder en tout temps.
-Art. 11(36) Enlèvement, saisie et mise en fourrière
-Sont enlevés, saisis ou mis en fourrière :
+Art. 11(36)
+
+Enlèvement, saisie et mise en fourrière
 Source SILGENEVE PUBLIC, 4
 
 rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière (LaLCR)
+Sont enlevés, saisis ou mis en fourrière :
 a) les véhicules sans moteur devant être munis de plaques de contrôle et qui en sont dépourvus stationnés
 sur la voie publique;
 b) les véhicules automobiles dépourvus de plaques de contrôle ou sans immatriculation valable, identifiés sur
@@ -322,13 +331,16 @@ Conseil des déplacements
 Art. 13(41) Composition
 Le Conseil d’Etat nomme un Conseil des déplacements formé de 12 membres, représentant de manière
 équilibrée les organismes faîtiers intéressés aux questions de la mobilité. Il en désigne le président.
-Art. 14(41) Rôle
-Le Conseil des déplacements est associé aux travaux stratégiques liés au domaine de la mobilité. Il émet un
-avis à la demande du département ou formule des propositions sur les questions importantes intéressant le
-domaine de la circulation.
+Art. 14(41)
+
+Rôle
+
 Source SILGENEVE PUBLIC, 5
 
 rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière (LaLCR)
+Le Conseil des déplacements est associé aux travaux stratégiques liés au domaine de la mobilité. Il émet un
+avis à la demande du département ou formule des propositions sur les questions importantes intéressant le
+domaine de la circulation.
 
 Section 2(41)
 
@@ -389,16 +401,15 @@ Toutefois, le Conseil d'Etat reste saisi si toutes les parties en font la demand
 jugée; l'arrêté par lequel il tranche le recours est alors sujet à recours au Tribunal administratif.
 Modifications du 21 septembre 2018
 2 Tout projet de réglementation locale du trafic sur réseau de quartier non structurant au sens de l’article 2A
-ayant déjà fait l’objet d’une enquête publique avant le 1er janvier 2019 doit suivre la procédure relative aux voies
+ayant déjà fait l’objet d’une enquête publique avant le 1 er janvier 2019 doit suivre la procédure relative aux voies
 publiques cantonales.(38)
 3 Pendant une période de 3 ans à compter de l’entrée en vigueur de la loi 12268, du 21 septembre 2018, le
 préavis du département tel que prévu à l’article 5, alinéa 3, revêt un caractère liant. A l’échéance de ces 3 ans,
-le Conseil d’Etat peut décider par voie de règlement et après consultation des communes, de prolonger le
-caractère liant du préavis pour une durée de 3 ans.(38)
-
 Source SILGENEVE PUBLIC, 6
 
 rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière (LaLCR)
+le Conseil d’Etat peut décider par voie de règlement et après consultation des communes, de prolonger le
+caractère liant du préavis pour une durée de 3 ans.(38)
 
 RSG
 H 1 05
@@ -455,9 +466,6 @@ du chap. II) section 3 du chap. II,
 34. n.t. : 7/2, 7/4, 7A (note), 7A/1; a. : 7/3
 35. n.t. : rectification selon 216A/3a, B 1 01
 (7B/2, 7B/3)
-36. n. : 11A; n.t. : 11
-37. n.t. : rectification selon 7C/1, B 2 05
-(10/1b, 10/2, 12/1)
 
 Date
 d'adoption
@@ -558,15 +566,12 @@ vigueur
 02.07.2016
 19.11.2016
 13.10.2016
-
-24.02.2017
-15.04.2017
-
-29.04.2017
-15.04.2017
 Source SILGENEVE PUBLIC, 7
 
 rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière (LaLCR)
+36. n. : 11A; n.t. : 11
+37. n.t. : rectification selon 7C/1, B 2 05
+(10/1b, 10/2, 12/1)
 38. n. : 2A, 5/3, 5A, 6B, 24/2, 24/3;
 n.t. : 2/1, 3/1, 4/1, 6;
 a. : 2/3
@@ -585,6 +590,13 @@ du chap. V >> sections 1-2 du chap. V),
 45. n.t. : rectification selon 7C/1, B 2 05 (8B)
 46. n. : 8I; n.t. : 8B
 47. a. : 10 (d. : 9A >> 10)
+48. n. : (d. : 7C/2 >> 7C/3) 7C/2
+
+24.02.2017
+15.04.2017
+
+29.04.2017
+15.04.2017
 
 21.09.2018
 
@@ -606,6 +618,7 @@ du chap. V >> sections 1-2 du chap. V),
 28.02.2023
 03.03.2023
 26.01.2024
+30.10.2025
 
 06.11.2021
 26.03.2022
@@ -613,5 +626,6 @@ du chap. V >> sections 1-2 du chap. V),
 28.02.2023
 29.04.2023
 26.01.2024
+10.01.2026
 
 Source SILGENEVE PUBLIC, 8
