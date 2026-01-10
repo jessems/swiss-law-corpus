@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accord du 20 mars 1958 concernant l'adoption de règlements techniques harmonisé de l'ONU applicables aux véhicules à roues, aux équipements et pièces susceptibles d'être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces règlements (avec règlements et annexes)"
 lang: "fr"
-version: "2025-12-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20251227/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20251227-fr-xml.xml"
+version: "2026-01-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20260111/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20260111-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>concernant l’adoption de Règlements techniques harmonisés de l’O
 
 Conclu à Genève le 20 mars 1958<br>Amendé le 10 novembre 1967<br>Approuvé par l’Assemblée fédérale le 15 mars 1973[^1]<br>Instrument d’adhésion déposé par la Suisse le 29 juin 1973<br>Entré en vigueur pour la Suisse le 28 août 1973<br>Amendements adoptés le 18 août 1994<br>Entrés en vigueur le 16 octobre 1995<br>Amendements adoptés le 25 septembre 2015<br>Entrés en vigueur le 14 septembre 2017
 
-(État le 27 décembre 2025)
+(État le 11 janvier 2026)
 
 *Préambule*
 
@@ -473,8 +473,8 @@ Annexe 2
   - (e) un document par lequel le service technique accepte l’obligation de respecter les prescriptions concernant la désignation ainsi que les autres obligations qui lui incombent en ce qui concerne les Règlements de l’ONU pour lesquels il est désigné;
   - (f) une description des activités d’évaluation de la conformité que le service technique mène dans le cadre des Règlements de l’ONU applicables ainsi qu’une liste des Règlements de l’ONU pour lesquels le service technique sollicite la désignation, avec indication de ses limites de capacité s’il y a lieu;
   - (g) une copie du manuel d’assurance qualité ou des règles de fonctionnement du service technique.
-- 4.2. L’autorité compétente doit vérifier la validité des informations fournies par le service technique.
-- 4.3. Le service technique doit prévenir l’autorité d’homologation de toute modification apportée aux informations communiquées conformément au paragraphe 4.1.
+- 4.2 L’autorité compétente doit vérifier la validité des informations fournies par le service technique.
+- 4.3 Le service technique doit prévenir l’autorité d’homologation de toute modification apportée aux informations communiquées conformément au paragraphe 4.1.
 
 ## 5 Examen des ressources
 
@@ -789,7 +789,7 @@ Champ d’application de l’accord le 23 juin 2023
 | Turquie* | 29 décembre | 1995 A | 27 février | 1996 |
 | Ukraine* | 1<sup>er</sup> mai | 2000 A | 30 juin | 2000 |
 | Union européenne (UE)* | 23 janvier | 1998 A | 24 mars | 1998 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org / > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): https://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Règlements
 
@@ -1640,6 +1640,18 @@ Mis en application par la Suisse le 23 juin 2025
 Prescriptions uniformes relatives à l’homologation d’un type de véhicule en ce qui concerne l’assistance par affichage dans le champ de vision
 
 Mis en application par la Suisse le 23 juin 2025
+
+# Règlement n<sup>o</sup><sup></sup>177 annexé à l’Accord
+
+La détermination de la puissance du système des véhicules électriques hybrides et des véhicules électriques purs propulsés par plus d’une machine électrique
+
+Mis en application par la Suisse le 27 septembre 2025
+
+# Règlement n<sup>o</sup> 178 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des véhicules à moteur des catégories M1 et N1 en ce qui concerne le système d’urgence de maintien dans la voie (ELKS)
+
+Mis en application par la Suisse le 11 janvier 2026
 
 [^1]: RO 1973 1465
 [^2]: RO 1973 1468, 1978 518; FF 1972 II 305

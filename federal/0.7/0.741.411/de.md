@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Übereinkommen vom 20. März 1958 der Vereinten Nationen über die Annahme harmonisierter technischer Regelungen für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von Genehmigungen, die nach diesen Regelungen erteilt wurden (mit R und Anhängen)"
 lang: "de"
-version: "2025-12-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20251227/de/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20251227-de-xml.xml"
+version: "2026-01-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20260111/de/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20260111-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **2017**5085
 
 Abgeschlossen in Genf am 20. März 1958 <br>Geändert am 10. November 1967 <br>Von der Bundesversammlung genehmigt um 15. März 1973[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 29. Juni 1973 <br>In Kraft getreten für die Schweiz am 28. August 1973 <br>Änderungen angenommen am 18. August 1994 <br>In Kraft getreten am 16. Oktober 1995 <br>Änderungen angenommen am 25. September 2015 <br>In Kraft getreten am 14. September 2017
 
-(Stand am 27. Dezember 2025)
+(Stand am 11. Januar 2026)
 
 *Präambel*
 
@@ -1644,6 +1644,18 @@ Angewendet durch die Schweiz seit dem 23. Juni 2025
 Einheitliche Vorschriften für die Genehmigung eines Fahrzeugtyps hinsichtlich des Sichtfeldassistenten
 
 Angewendet durch die Schweiz seit dem 23. Juni 2025
+
+# Reglement Nr. 177 zum Übereinkommen
+
+Einheitliche Bedingungen zur Ermittlung der Systemleistung von Hybridelektrofahrzeugen und von Elektrofahrzeugen mit mehr als einer elektrischen Maschine als Antrieb
+
+Angewendet durch die Schweiz seit dem 27. September 2025
+
+# Reglement Nr. 178 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen der Klassen M1 und N1 hinsichtlich des Notfall-Spurhalteassistenten (ELKS)
+
+Angewendet durch die Schweiz seit dem 11. Januar 2026
 
 [^1]: AS 1973 1465
 [^2]: AS 1973 1468, 1978 518; BBl 1972 II 315
