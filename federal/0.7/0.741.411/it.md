@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accordo del 20 marzo 1958 concernente l'adozione di regolamenti tecnici armonizzati delle Nazioni Unite per i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote, nonché le condizioni per il riconoscimento reciproco di omologazioni concesse sulla base di tali regolamenti delle Nazioni Unite (con R e All.)"
 lang: "it"
-version: "2025-12-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20251227/it/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20251227-it-xml.xml"
+version: "2026-01-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20260111/it/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20260111-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>concernente l’adozione di regolamenti tecnici armonizzati delle Naz
 
 Conchiuso a Ginevra il 20 marzo 1958<br>Emendato il 10 novembre 1967<br>Approvato dall’Assemblea federale il 15 marzo 1973[^1]<br>Istrumento d’adesione depositato dalla Svizzera il 29 giugno 1973<br>Entrato in vigore per la Svizzera il 28 agosto 1973<br>Emendamenti adottati il 18 agosto 1994<br>Entrata in vigore il 16 ottobre 1995<br>Emendamenti adottati il 25 settembre 2015<br>Entrata in vigore il 14 settembre 2017
 
-(Stato 27 dicembre 2025)
+(Stato 11 gennaio 2026)
 
 *Preambolo*
 
@@ -1634,6 +1634,18 @@ Applicato dalla Svizzera dal 23 giugno 2025
 Prescrizioni uniformi relative all’omologazione di un tipo di veicolo per quanto concerne l’assistente per il campo di visibilità
 
 Applicato dalla Svizzera dal 23 giugno 2025
+
+# Regolamento n. 177 allegato all’Accordo
+
+Prescrizioni uniformi concernenti la determinazione della potenza di sistema dei veicoli elettrici ibridi e dei veicoli esclusivamente elettrici aventi più di una macchina elettrica per la propulsione
+
+Applicato dalla Svizzera dal 27 settembre 2025
+
+# Regolamento n. 178 allegato all’Accordo
+
+Prescrizioni uniformi relative all’omologazione dei veicoli a motore delle categorie M1 e N1 per quanto riguarda il sistema di emergenza di mantenimento della corsia (ELKS)
+
+Applicato dalla Svizzera dall’11 gennaio 2026
 
 [^1]: RU 1973 1465
 [^2]: RU 1973 1468, 1978 518; FF 1972 II 205
