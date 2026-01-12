@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/683"
 title: "Ordonnance de l’OSAV du 6 novembre 2025 instituant des mesures destinées à prévenir la propagation de l’influenza aviaire"
 lang: "fr"
-version: "2025-12-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20251216/fr/xml/fedlex-data-admin-ch-eli-cc-2025-683-20251216-fr-xml.xml"
+version: "2026-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20260113/fr/xml/fedlex-data-admin-ch-eli-cc-2025-683-20260113-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures destinées à prévenir la propagation de l’influenza aviaire
 
-du 6 novembre 2025 (État le 16 décembre 2025)
+du 6 novembre 2025 (État le 13 janvier 2026)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -52,7 +52,9 @@ Les zones de protection et de surveillance, les zones intermédiaires ainsi que 
 
 ###### Art. 5 Régions de contrôle
 
-Le rayon des régions de contrôle est au minimum de 1 km autour des lieux présentant un risque pour des unités d’élevage de volailles, notamment les endroits où des oiseaux sauvages morts ont été trouvés.
+<sup>1</sup> Le rayon des régions de contrôle est au minimum de 1 km autour des lieux présentant un risque pour des unités d’élevage de volailles, notamment les endroits où des oiseaux sauvages morts ont été trouvés.
+
+<sup>2</sup> Les lieux mentionnés dans l’annexe 2 sont réputés régions de contrôle, en plus de celles ordonnées par les vétérinaires cantonaux.[^6]
 
 ###### Art. 6 Régions d’observation
 
@@ -150,14 +152,19 @@ La présente annexe ne comporte actuellement aucune entrée.
 
 Annexe 2
 
-(art. 6)
+(art. 5, al. 2, et 6)
+
+# Régions de contrôle
+
+Est réputée région de contrôle la région d’une largeur de 1 km bordant la rive suisse du Rhin et du lac de Constance entre l’effluent du lac Supérieur de Constance et la passerelle de Flurlingen près de Neuhausen am Rheinfall, y compris l’enclave allemande de Büsingen dans le canton de Schaffhouse.
 
 # Régions d’observation
 
-La Suisse toute entière est considérée comme région d’observation, y compris l’enclave allemande de Büsingen dans le canton de Schaffhouse.
+La Suisse tout entière est réputée région d’observation.
 
 [^1]: RS 916.40
 [^2]: RS 916.401
 [^3]: RS 916.443.10
 [^4]: RS 916.443.11
 [^5]: RS 916.443.111
+[^6]: Introduit par le ch. I de l’O de l’OSAV du 12 janv. 2026, en vigueur depuis le 13 janv. 2026 à 12 heures (RO 2026 9).
