@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2025-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20251213/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20251213-it-xml.xml"
+version: "2026-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260113/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260113-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 13 dicembre 2025)
+del 4 marzo 2022 (Stato 13 gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -1191,7 +1191,11 @@ Il divieto di cui al capoverso 1 lettera a non si applica alle transazioni neces
 - h. l’acquisto, l’importazione o il trasporto di petrolio greggio per via marittima e di prodotti petroliferi di cui all’allegato 24, purché tali beni non siano né originari della Federazione Russa né di proprietà russa e la Federazione Russa sia esclusivamente il loro luogo di carico, partenza o transito;
 - i. la costituzione e la gestione delle capacità nucleari a uso civile, la loro manutenzione, il loro approvvigionamento con combustibile e il ritrattamento di quest’ultimo e la loro sicurezza, nonché la continuazione della progettazione, della costruzione e dei test di collaudo per la messa in servizio di impianti nucleari civili;
 - j.[^284] l’acquisto, l’importazione e il trasporto di carbon fossile della voce di tariffa doganale 2701, purché tale bene non sia né originario della Federazione Russa né di proprietà russa e la Federazione Russa sia esclusivamente il suo luogo di carico, partenza o transito.
-- [tab] <sup>3</sup> Il divieto di cui al capoverso 1 lettera b non si applica alle transazioni necessarie per:
+
+<sup>3</sup>
+
+Il divieto di cui al capoverso 1 lettera b non si applica alle transazioni necessarie per:
+
 - a. scopi umanitari o di evacuazione;
 - b. le iniziative di sostegno alle vittime di disastri naturali o nucleari o di incidenti chimici;
 - c. lo svolgimento di voli necessari per partecipare a riunioni finalizzate a trovare una soluzione alla situazione in Ucraina oppure per promuovere gli obiettivi perseguiti dai provvedimenti previsti dalla presente ordinanza;
@@ -3857,22 +3861,22 @@ Allegato 37
 [^448]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/662 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^449]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/837 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^450]: In vigore dal 20 mar. 2024.
-[^451]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/837 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^451]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/11 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^452]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^453]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^454]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^455]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^456]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^457]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/837 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^457]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/11 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^458]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/837 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^459]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/708 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^460]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/837 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^460]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/11 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^461]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/310 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^462]: In vigore dal 20 mar. 2024.
 [^463]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/662 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^464]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/255 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^465]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/564 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^466]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/837 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^466]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/11 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^467]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/310 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando..
 [^468]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/662 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^469]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/662 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
