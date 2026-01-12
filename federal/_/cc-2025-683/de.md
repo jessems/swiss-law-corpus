@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/683"
 title: "Verordnung des BLV vom 6. November 2025 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza"
 lang: "de"
-version: "2025-12-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20251216/de/xml/fedlex-data-admin-ch-eli-cc-2025-683-20251216-de-xml.xml"
+version: "2026-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20260113/de/xml/fedlex-data-admin-ch-eli-cc-2025-683-20260113-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV <br>über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza
 
-vom 6. November 2025 (Stand am 16. Dezember 2025)
+vom 6. November 2025 (Stand am 13. Januar 2026)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -52,7 +52,9 @@ Die Schutz-, Überwachungs- und Zwischenzonen sowie die betroffenen Kantone und 
 
 ###### Art. 5 Kontrollgebiete
 
-Der Umfang von Kontrollgebieten um Orte, die ein Risiko für Geflügelhaltungen darstellen, insbesondere Fundstellen toter Wildvögel, beträgt mindestens 1 km.
+<sup>1</sup> Der Umfang von Kontrollgebieten um Orte, die ein Risiko für Geflügelhaltungen darstellen, insbesondere Fundstellen toter Wildvögel, beträgt mindestens 1 km.
+
+<sup>2</sup> Die in Anhang 2 genannten Orte gelten zusätzlich zu den von den Kantonstierärzten angeordneten Kontrollgebieten als Kontrollgebiete.[^6]
 
 ###### Art. 6 Beobachtungsgebiete
 
@@ -91,7 +93,7 @@ Sie müssen:
 
 ###### Art. 9 Massnahmen der Tierhalterinnen und Tierhalter in den Beobachtungsgebieten
 
-In den Beobachtungsgebieten müssen die Tierhalterinnen und Tierhalter, die 50 oder mehr Vögel halten, von denen mindestens ein Tier der Ordnungen Hühnervögel (*Gal**liformes*), Gänsevögel (*Anseriformes*) oder Laufvögel (S*truthioniformes*) gehört, die Massnahmen nach Artikel 7 treffen.
+In den Beobachtungsgebieten müssen die Tierhalterinnen und Tierhalter, die 50 oder mehr Vögel halten, von denen mindestens ein Tier der Ordnungen Hühnervögel (*Galliformes*), Gänsevögel (*Anseriformes*) oder Laufvögel (S*truthioniformes*) gehört, die Massnahmen nach Artikel 7 treffen.
 
 ###### Art. 10 Märkte und Ausstellungen in den Beobachtungsgebieten
 
@@ -101,13 +103,13 @@ In den Beobachtungsgebieten müssen die Tierhalterinnen und Tierhalter, die 50 o
 
 ###### Art. 11 Melde- und Aufzeichnungspflicht von Tierhalterinnen und Tierhaltern in den Kontroll- und Beobachtungsgebieten
 
-<sup>1</sup> In den Kontroll- und Beobachtungsgebieten müssen Tierhalterinnen und Tierhalter, die Vögel halten, bei Tieren in ihrer Haltung Folgendes einer Tierärztin oder einem Tierarzt melden:
+<sup>1</sup>
 
-a. ausgeprägte respiratorische Symptome;
+In den Kontroll- und Beobachtungsgebieten müssen Tierhalterinnen und Tierhalter, die Vögel halten, bei Tieren in ihrer Haltung Folgendes einer Tierärztin oder einem Tierarzt melden:
 
-b. einen Rückgang der Legeleistung;
-
-c. eine Abnahme der Futter- und Wasseraufnahme.
+- a. ausgeprägte respiratorische Symptome;
+- b. einen Rückgang der Legeleistung;
+- c. eine Abnahme der Futter- und Wasseraufnahme.
 
 <sup>2</sup> Tierhalterinnen und Tierhalter von 100 und mehr Stück Hausgeflügel müssen zusätzlich Aufzeichnungen zu umgestandenen Tieren und besonderen Krankheitsanzeichen machen.
 
@@ -150,14 +152,19 @@ Dieser Anhang enthält zurzeit keine Einträge.
 
 Anhang 2
 
-(Art. 6)
+(Art. 5 Abs. 2 und 6)
+
+# Kontrollgebiete
+
+Als Kontrollgebiet gilt das Gebiet von 1 Kilometer Breite entlang der Schweizer Rhein- und Bodenseeufer zwischen dem Abfluss des Obersees und dem Flurlingersteg bei Neuhausen am Rheinfall, einschliesslich der deutschen Enklave Büsingen im Kanton Schaffhausen.
 
 # Beobachtungsgebiete
 
-Als Beobachtungsgebiet gilt die ganze Schweiz, einschliesslich der deutschen Enklave Büsingen im Kanton Schaffhausen.
+Als Beobachtungsgebiet gilt die ganze Schweiz.
 
 [^1]: SR 916.40
 [^2]: SR 916.401
 [^3]: SR 916.443.10
 [^4]: SR 916.443.11
 [^5]: SR 916.443.111
+[^6]: Eingefügt durch Ziff. I der V des BLV vom 12. Jan. 2026, in Kraft seit 13. Jan. 2026 um 12.00 Uhr (AS 2026 9).

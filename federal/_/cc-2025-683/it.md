@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/683"
 title: "Ordinanza dell’USAV del 6 novembre 2025 che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria"
 lang: "it"
-version: "2025-12-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20251216/it/xml/fedlex-data-admin-ch-eli-cc-2025-683-20251216-it-xml.xml"
+version: "2026-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20260113/it/xml/fedlex-data-admin-ch-eli-cc-2025-683-20260113-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria
 
-del 6 novembre 2025 (Stato 16 dicembre 2025)
+del 6 novembre 2025 (Stato 13 gennaio 2026)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -52,7 +52,9 @@ Le zone di protezione, di sorveglianza e intermedie nonché i Cantoni e Comuni i
 
 ###### Art. 5 Zone di controllo
 
-L’estensione delle zone di controllo intorno ai luoghi che rappresentano un rischio per le aziende detentrici di pollame, in particolare intorno ai luoghi di ritrovamento di uccelli selvatici morti, è almeno di 1 km.
+<sup>1</sup> L’estensione delle zone di controllo intorno ai luoghi che rappresentano un rischio per le aziende detentrici di pollame, in particolare intorno ai luoghi di ritrovamento di uccelli selvatici morti, è almeno di 1 km.
+
+<sup>2</sup> Oltre alle zone di controllo definite dai veterinari cantonali, sono considerate zone di controllo i luoghi indicati nell’allegato 2.[^6]
 
 ###### Art. 6 Zone di osservazione
 
@@ -150,14 +152,19 @@ Allegato 1
 
 Allegato 2
 
-(art. 6)
+(art. 5 cpv. 2 e art. 6)
+
+# Zone di controllo
+
+È considerata zona di controllo la zona di 1 km di larghezza lungo le rive svizzere del Reno e del Lago di Costanza tra l’emissario del Lago Superiore e il ponte di Flurlingen presso Neuhausen am Rheinfall, compresa l’enclave tedesca di Büsingen nel Cantone di Sciaffusa.
 
 # Zone di osservazione
 
-È considerata zona di osservazione l’intera Svizzera, compresa l’enclave tedesca di Büsingen nel Cantone di Sciaffusa.
+È considerata zona di osservazione l’intera Svizzera.
 
 [^1]: RS 916.40
 [^2]: RS 916.401
 [^3]: RS 916.443.10
 [^4]: RS 916.443.11
 [^5]: RS 916.443.111
+[^6]: Introdotto dalla cifra I dell’O dell’USAV del 12 gen. 2026, in vigore dal 13 gen. 2026 alle ore 12.00 (RU 2026 9).
