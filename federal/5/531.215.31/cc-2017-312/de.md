@@ -4,8 +4,8 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/312"
 title: "Verordnung vom 10. Mai 2017 über die Pflichtlagerhaltung von Arzneimitteln"
 lang: "de"
-version: "2024-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/312/20240115/de/xml/fedlex-data-admin-ch-eli-cc-2017-312-20240115-de-xml-2.xml"
+version: "2026-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/312/20260115/de/xml/fedlex-data-admin-ch-eli-cc-2017-312-20260115-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Pflichtlagerhaltung von Arzneimitteln
 
-vom 10. Mai 2017 (Stand am 15. Januar 2024)
+vom 10. Mai 2017 (Stand am 15. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -94,9 +94,9 @@ Anhang
 
 # Arzneimittel, die der Pflichtlagerhaltung unterstellt sind
 
-## 1 Antiinfektiva
+## 1. Antiinfektiva
 
-| ATC-Code<sup>[^4]</sup> | Warenbezeichnung |
+| ATC-Code[^4] | Warenbezeichnung |
 |---|---|
 | A07A | Intestinale Antiinfektiva |
 | J01 | Antibiotika zur systemischen Anwendung |
@@ -105,16 +105,15 @@ Anhang
 | J06BA02 | Humane Immunglobuline, unspezifisch, intravaskulär |
 | J06BB01 | Anti-D-Immunglobulin |
 | J06BB02 | Tetanus-Immunglobulin |
-| J06BB04 | Hepatitis-Immunglobulin |
+| J06BB04 | Hepatitis B-Immunglobulin |
 | J06BB05 | Tollwut-Immunglobulin |
 
-| ATCvet-Code<sup>[^5]</sup> | Warenbezeichnung |
+| ATCvet-Code[^5] | Warenbezeichnung |
 |---|---|
 | QA07A | Intestinale Antiinfektiva |
 | QG51 | Antiinfektiva und Antiseptika zum intrauterinen <br>Gebrauch |
 | QJ01 | Antibakterielle Mittel zum systemischen Gebrauch |
 | QJ51 | Antibakterielle Mittel zur intramammären Anwendung |
-| QP51 | Antiprotozoika |
 
 ## 2 Virostatika
 
@@ -130,13 +129,9 @@ Anhang
 | N02AA01 | Morphin |  |
 | N02AA03 | Hydromorphon |  |
 | N02AA05 | Oxycodon |  |
-| N02AA51 | Morphin, Kombinationen |  |
-| N02AA55 | Oxycodon und Naloxon |  |
+| N02AA55 | Oxycodon-Naloxon-Kombination |  |
 | N02AB03 | Fentanyl |  |
-| N02AC52 | Methadon, Kombinationen | exkl. Psycholeptika |
 | N02AE01 | Buprenorphin |  |
-| N02AG01 | Morphin und Spasmolytika |  |
-| N02AG04 | Hydromorphon und Spasmolytika |  |
 | N02BA01 | Acetylsalicylsäure, inkl. Lysinacetylsalicylat | parenterale Formen |
 | N07BC02 | Methadon |  |
 | N07BC05 | Levomethadon |  |
@@ -187,14 +182,19 @@ Anhang
 | C01CA07 | Dobutamin |  |
 | C01CA24 | Adrenalin | Autoinjektoren |
 | C03CA01 | Furosemid | parenterale Formen |
+| C07AB02 | Metoprolol | parenterale Formen |
+| C07AG01 | Labetalol | parenterale Formen |
 | H01BB02 | Oxytocin | parenterale Formen |
-| M03AC09 | Rocuronium |  |
+| H02AB01 | Betamethason | perorale Formen |
+| H02AB09 | Hydrocortison | perorale Formen |
+| M03AC09 | Rocuroniumbromid |  |
 | N01AX10 | Propofol |  |
+| N05BA06 | Lorazepam | parenterale Formen |
 | V08BA | Bariumhaltige Röntgenkontrastmittel |  |
 | V08DA | Ultraschallkontrastmittel |  |
 
 [^1]: SR 531
 [^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
 [^3]: [AS 1983 1004; 2004 1361; 2013 1633; 2014 2305; 2016 1671]
-[^4]: Der ATC-Code (Anatomical Therapeutic Chemical Classification System) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index.
+[^4]: Der ATC-Code (Anatomical Therapeutic Chemical Classification System) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index. Die Zuteilung der Produkte folgt der ATC-Einteilung des Schweizerischen Heilmittelinstituts.
 [^5]: Der ATCvet-Code (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no/ATCvet > ATCvet Index.
