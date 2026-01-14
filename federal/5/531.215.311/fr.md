@@ -4,8 +4,8 @@ sr: "531.215.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/351"
 title: "Ordonnance du DEFR du 20 mai 2019 sur le stockage obligatoire de médicaments"
 lang: "fr"
-version: "2024-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/351/20240115/fr/xml/fedlex-data-admin-ch-eli-cc-2019-351-20240115-fr-xml-4.xml"
+version: "2026-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/351/20260115/fr/xml/fedlex-data-admin-ch-eli-cc-2019-351-20260115-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DEFR<br>sur le stockage obligatoire de médicaments
 
-du 20 mai 2019 (État le 15 janvier 2024)
+du 20 mai 2019 (État le 15 janvier 2026)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR),
 
@@ -84,7 +84,7 @@ La quantité totale de marchandises stockées listées dans l’annexe 1, ch. 4 
 
 ###### Art. 8 Stockage de produits sous la forme de principes actifs
 
-<sup>1</sup> En accord avec la coopérative Helvecura (Helvecura), l’OFAE peut convenir avec les personnes astreintes au stockage et produisant leurs médicaments entièrement en Suisse qu’elles stockent des principes actifs.
+<sup>1</sup> L’OFAE peut, après avoir consulté la société coopérative Helvecura (Helvecura), convenir avec les personnes astreintes au stockage et produisant leurs médicaments entièrement en Suisse qu’elles peuvent stocker ceux-ci sous la forme de principes actifs.[^7]
 
 <sup>2</sup> Les personnes astreintes au stockage doivent prouver que leurs principes actifs peuvent être directement transformés en Suisse.
 
@@ -108,7 +108,7 @@ La quantité totale de marchandises stockées listées dans l’annexe 1, ch. 4 
 
 ###### Art. 11 Stockage obligatoire par délégation ou en commun
 
-<sup>1</sup> Excepté pour les réserves de médicaments listés dans l’annexe 1, ch. 2, un propriétaire peut procéder au transfert, p~~a~~r catégorie de produits, des deux tiers au maximum des quantités totales fixées pour ses réserves, au titre du stockage obligatoire par délégation ou en commun.
+<sup>1</sup> Les propriétaires peuvent procéder au transfert de tout ou partie de leurs réserves au titre du stockage obligatoire par délégation ou en commun.[^8]
 
 <sup>2</sup> La création et l’organisation d’une société de stockage obligatoire en commun requièrent l’accord préalable de l’OFAE.
 
@@ -130,7 +130,7 @@ Annexe 1
 
 ## 1 Anti-infectieux à usage humain en formule dosée, prête à l’emploi
 
-| Code ATC[^7] | Désignation de la marchandise |
+| Code ATC[^9] | Désignation de la marchandise |
 |---|---|
 | A07A | anti-infectieux intestinaux |
 | J01A | tétracyclines |
@@ -171,14 +171,10 @@ Annexe 1
 | N02AA01 | morphine |  |
 | N02AA03 | hydromorphone |  |
 | N02AA05 | oxycodone |  |
-| N02AA51 | morphine, associations |  |
-| N02AA55 | oxycodone avec naloxone |  |
+| N02AA55 | association oxycodone-naloxone |  |
 | N02AB03 | fentanyl |  |
-| N02AC52 | méthadone, associations | sauf psycholeptiques |
 | N02AE01 | buprénorphine |  |
-| N02AG01 | morphine et antispasmodiques |  |
-| N02AG04 | hydromorphone et antispasmodiques |  |
-| N02BA01 | acide acétylsalicylique y c. acétylsalicylate de lysine | formes parentérales |
+| N02BA01 | acide acétylsalicylique <br>y c. acétylsalicylate de lysine | formes parentérales |
 | N07BC02 | méthadone |  |
 | N07BC05 | lévométhadone |  |
 
@@ -228,9 +224,14 @@ Annexe 1
 | C01CA07 | dobutamine |  |
 | C01CA24 | adrénaline | auto-injecteurs |
 | C03CA01 | furosémide | formes parentérales |
+| C07AB02 | métoprolol | formes parentérales |
+| C07AG01 | labétalol | formes parentérales |
 | H01BB02 | ocytocine | formes parentérales |
-| M03AC09 | rocuronium |  |
+| H02AB01 | bétaméthasone | formes perorales |
+| H02AB09 | hydrocortisone | formes perorales |
+| M03AC09 | bromure de rocuronium |  |
 | N01AX10 | propofol |  |
+| N05BA06 | lorazépam | formes parentérales |
 | V08BA | produits de contraste barytés |  |
 | V08DA | produits de contraste pour échographie |  |
 
@@ -271,7 +272,7 @@ Annexe 2
 
 ## 1 Médicaments à usage humain prêts à l’emploi
 
-Est exemptée de l’obligation de passer un contrat de stockage toute personne qui met sur le marché, par année civile, moins de 5000 doses journalières définies[^8] d’un certain médicament (somme de tous les dosages et des formes de vente galéniques).
+Est exemptée de l’obligation de passer un contrat de stockage toute personne qui met sur le marché, par année civile, moins de 5000 doses journalières définies[^10] d’un certain médicament (somme de tous les dosages et des formes de vente galéniques).
 
 ## 2 Anti-infectieux en médecine vétérinaire
 
@@ -294,5 +295,7 @@ Est exemptée de l’obligation de passer un contrat de stockage toute personne 
 [^4]: Nouvelle teneur selon le ch. I de l’O du DEFR du 24 nov. 2023, en vigueur depuis le 15 janv. 2024 (RO 2023 801).
 [^5]: Introduit par le ch. I de l’O du DEFR du 4 déc. 2019, en vigueur depuis le 15 janv. 2020 (RO 2019 4759).
 [^6]: Nouvelle teneur selon le ch. I de l’O du DEFR du 24 nov. 2023, en vigueur depuis le 15 janv. 2024 (RO 2023 801).
-[^7]: Les codes ATC (Anatomical Therapeutic Chemical Classification System) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index.
-[^8]: La dose journalière définie est fixée par l’OMS dans sa liste de DDD (Defined Daily Dose). Elle se trouve sur le site de l’OMS Collaborating Centre for Drug Statistics Methodology à l’adresse suivante: www.whocc.no/atc_ddd_index/.
+[^7]: Nouvelle teneur selon le ch. I de l’O du DEFR du 13 nov. 2025, en vigueur depuis le 15 janv. 2026 (RO 2025 727).
+[^8]: Nouvelle teneur selon le ch. I de l’O du DEFR du 13 nov. 2025, en vigueur depuis le 15 janv. 2026 (RO 2025 727).
+[^9]: Les codes ATC (Anatomical Therapeutic Chemical Classification System) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index.
+[^10]: La dose journalière définie est fixée par l’OMS dans sa liste de DDD (Defined Daily Dose). Elle se trouve sur le site de l’OMS Collaborating Centre for Drug Statistics Methodology à l’adresse suivante: www.whocc.no/atc_ddd_index/ .
