@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/402"
 title: "Ordonnance du 28 mai 2025 sur le bureau de notification pour les médicaments vitaux à usage humain"
 lang: "fr"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/402/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2025-402-20250701-fr-xml-1.xml"
+version: "2026-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/402/20260115/fr/xml/fedlex-data-admin-ch-eli-cc-2025-402-20260115-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>sur le bureau de notification pour les médicaments vitaux à usage humain
 
-du 28 mai 2025 (État le 1<sup>er</sup> juillet 2025)
+du 28 mai 2025 (État le 15 janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -30,7 +30,7 @@ arrête:
 
 Sont réputés vitaux les médicaments à usage humain autorisés par l’Institut suisse des produits thérapeutiques:
 
-- a. qui ne sont pas ou guère substituables; et
+- a. qui ne sont pas ou guère substituables, et
 - b. dont l’absence prolongée aurait de graves conséquences sanitaires.
 
 # Section 2 Notification
@@ -207,22 +207,22 @@ Annexe
 | B01AD04 | urokinase |  |
 | B01AD11 | ténectéplase |  |
 | B01AE03 | argatroban |  |
-| B01AE07 | dabigatran |  |
+| B01AE07 | dabigatran étexilate |  |
 | B01AF01 | rivaroxaban |  |
 | B01AF02 | apixaban |  |
 | B01AF03 | édoxaban |  |
 | B01AX05 | fondaparinux |  |
 | B02AA02 | acide tranexamique | formes parentérales |
-| B02BD | facteurs de coagulation |  |
+| B02BD | facteurs de la coagulation |  |
 | B05AA01 | albumine |  |
 | B05BA01 | acides aminés | formes parentérales |
 | B05BA02 | émulsions lipidiques | formes parentérales |
-| B05BA03 | hydrates de carbone | formes parentérales avec concentration de glucose ≥ 20 % w/v, volume > 50 ml |
+| B05BA03 | hydrates de carbone | formes parentérales avec concentration de glucose ≥ 20 % w/v, volumes > 50 ml |
 | B05BA10 | solutions pour l’alimentation parentérale, associations | poches tricompartimentées pour la voie veineuse centrale |
 | B05BB01 | électrolytes |  |
 | B05DB | solutions hypertoniques pour la dialyse péritonéale |  |
 | B05XA14 | glycérophosphate de sodium | formes parentérales |
-| B05XA31 | électrolytes, associations, y c. oligo-éléments purs | formes parentérales |
+| B05XA31 | électrolytes en association avec d’autres substances, y c. oligo-éléments purs | formes parentérales |
 | B05XB02 | alanyl-glutamine | formes parentérales |
 | B05XC | vitamines | formes parentérales |
 | B05ZB | solutions pour hémofiltration |  |
@@ -232,6 +232,7 @@ Annexe
 | C01CA24 | adrénaline |  |
 | C03CA01 | furosémide | formes parentérales |
 | C07AB02 | métoprolol | formes parentérales |
+| C07AB09 | esmolol | formes parentérales |
 | C07AG01 | labétalol |  |
 | D08AC52 | chlorhexidine, associations | volume > 100 ml |
 | D08AG02 | povidone iodée | volume > 100 ml |
@@ -243,8 +244,14 @@ Annexe
 | H01BA02 | desmopressine | formes parentérales |
 | H01BB02 | ocytocine | formes parentérales |
 | H01BB03 | carbétocine |  |
+| H02AB01 | bétaméthasone | formes perorales |
+| H02AB02 | dexaméthasone |  |
+| H02AB04 | méthylprednisolone |  |
+| H02AB06 | prednisolone | formes perorales |
+| H02AB07 | prednisone | formes perorales |
+| H02AB09 | hydrocortisone |  |
 | J01 | antibiotiques à usage systémique | sauf J01Z |
-| J02 | antifongiques à usage systémique |  |
+| J02 | antimycosiques à usage systémique |  |
 | J04A | antituberculeux |  |
 | J05AB06 | ganciclovir |  |
 | J05AB14 | valganciclovir |  |
@@ -254,8 +261,8 @@ Annexe
 | J06BA02 | immunoglobulines humaines | non spécifiques, application intravasculaire |
 | J06BB01 | immunoglobuline anti-D |  |
 | J06BB02 | immunoglobuline antitétanique |  |
-| J06BB03 | immunoglobuline anti-varicelle/zona |  |
-| J06BB04 | immunoglobuline anti-hépatite B |  |
+| J06BB03 | immunoglobuline contre la varicelle/zona |  |
+| J06BB04 | immunoglobuline humaine de l’hépatite B |  |
 | J06BB05 | immunoglobuline antirabique |  |
 | J07 | vaccins |  |
 | L01AA01 | cyclophosphamide |  |
@@ -284,7 +291,7 @@ Annexe
 | L01CD01 | paclitaxel |  |
 | L01CD02 | docétaxel |  |
 | L01CD04 | cabazitaxel |  |
-| L01CE02 | irinotécan | ancien code ATC L01XX19 |
+| L01CE02 | irinotécan |  |
 | L01CX01 | trabectédine |  |
 | L01DB01 | doxorubicine |  |
 | L01DB03 | épirubicine |  |
@@ -342,7 +349,7 @@ Annexe
 | M01AE17 | dexkétoprofène | formes parentérales |
 | M03AB01 | suxaméthonium |  |
 | M03AC04 | atracurium |  |
-| M03AC09 | rocuronium |  |
+| M03AC09 | bromure de rocuronium |  |
 | M03AC11 | cisatracurium |  |
 | M03CA01 | dantrolène |  |
 | N01AB07 | desflurane |  |
@@ -358,13 +365,13 @@ Annexe
 | N02AA03 | hydromorphone |  |
 | N02AA05 | oxycodone |  |
 | N02AA08 | dihydrocodéine | sauf antitussifs |
-| N02AA55 | oxycodone avec naloxone |  |
+| N02AA55 | association oxycodone-naloxone |  |
 | N02AB02 | péthidine |  |
 | N02AB03 | fentanyl |  |
 | N02AE01 | buprénorphine |  |
 | N02AF02 | nalbuphine |  |
-| N02AJ06 | codéine avec paracétamol |  |
-| N02AJ13 | tramadol avec paracétamol |  |
+| N02AJ06 | association codéine-paracétamol |  |
+| N02AJ13 | association tramadol-paracétamol |  |
 | N02AX01 | tilidine |  |
 | N02AX02 | tramadol |  |
 | N02AX06 | tapentadol |  |
@@ -374,6 +381,7 @@ Annexe
 | N03AX18 | lacosamide |  |
 | N05BA01 | diazépam | formes parentérales et gouttes |
 | N05BA06 | lorazépam | formes parentérales |
+| N05CD08 | midazolam | formes parentérales |
 | N07BC02 | méthadone |  |
 | N07BC05 | lévométhadone |  |
 | R03CC02 | salbutamol | formes parentérales |
@@ -384,7 +392,7 @@ Annexe
 | V03AB35 | sugammadex |  |
 | V03AE02 | sévélamer |  |
 | V03AE03 | carbonate de lanthane III |  |
-| V03AE05 | complexe d’oxyhydroxyde de fer III, de saccharose et d’amidon |  |
+| V03AE05 | complexe d’oxyhydroxyde de fer (III), de saccharose et d’amidon |  |
 | V03AE07 | acétate de calcium |  |
 | V03AF03 | folinate de calcium (acide folinique) |  |
 | V08AA | produits de contraste hydrosolubles, à élimination rénale, de haute osmolarité |  |
@@ -392,7 +400,7 @@ Annexe
 | V08BA | produits de contraste barytés |  |
 | V08CA | produits de contraste paramagnétiques |  |
 | V08DA | produits de contraste pour échographie |  |
-| * Les codes ATC (codes des principes actifs figurant dans le Anatomical Therapeutic Chemical Classification System) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index. La répartition des produits reflète les codes ATC attribués par l’Institut suisse des produits thérapeutiques. |  |  |
+| * Les codes ATC (codes des principes actifs figurant dans le *Anatomical Therapeutic**Chemical**Classification System*) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index. La répartition des produits reflète les codes ATC attribués par l’Institut suisse des produits thérapeutiques. |  |  |
 
 [^1]: RS 531
 [^2]: RS 812.21
