@@ -4,8 +4,8 @@ sr: "531.215.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/351"
 title: "Verordnung des WBF vom 20. Mai 2019 über die Pflichtlagerhaltung von Arzneimitteln"
 lang: "de"
-version: "2024-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/351/20240115/de/xml/fedlex-data-admin-ch-eli-cc-2019-351-20240115-de-xml-4.xml"
+version: "2026-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/351/20260115/de/xml/fedlex-data-admin-ch-eli-cc-2019-351-20260115-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des WBF<br>über die Pflichtlagerhaltung von Arzneimitteln
 
-vom 20. Mai 2019 (Stand am 15. Januar 2024)
+vom 20. Mai 2019 (Stand am 15. Januar 2026)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),
 
@@ -84,7 +84,7 @@ Die Gesamtmenge der folgenden eingelagerten Waren nach Anhang 1 Ziffern 4–5*a*
 
 ###### Art. 8 Lagerung von Waren in Form von Wirkstoffen
 
-<sup>1</sup> Das BWL kann mit Lagerpflichtigen, die ihre Produkte vollständig in der Schweiz herstellen, im Einvernehmen mit der Genossenschaft Helvecura (Helvecura) vereinbaren, dass sie die Waren in Form von Wirkstoffen lagern können.
+<sup>1</sup> Das BWL kann mit Lagerpflichtigen, die ihre Produkte vollständig in der Schweiz herstellen, nach Rücksprache mit der Genossenschaft Helvecura (Helvecura) vereinbaren, dass sie die Waren in Form von Wirkstoffen lagern können.[^7]
 
 <sup>2</sup> Die Lagerpflichtigen müssen den Nachweis erbringen, dass die Wirkstoffe im Inland unmittelbar verarbeitet werden können.
 
@@ -108,7 +108,7 @@ Die Gesamtmenge der folgenden eingelagerten Waren nach Anhang 1 Ziffern 4–5*a*
 
 ###### Art. 11 Stellvertretende und gemeinsame Pflichtlagerhaltung
 
-<sup>1</sup> Mit Ausnahme der Waren nach Anhang 1 Ziffer 2 dürfen pro Warengruppe höchstens zwei Drittel der Gesamtmenge in stellvertretender oder gemeinsamer Pflichtlagerhaltung gehalten werden.
+<sup>1</sup> Die Pflichtlagerhalter können ihre Warenmengen teilweise oder vollständig in stellvertretender oder in gemeinsamer Pflichtlagerhaltung halten.[^8]
 
 <sup>2</sup> Die Gründung und Ausgestaltung einer Lagergesellschaft zur gemeinsamen Pflichtlagerhaltung bedürfen der Genehmigung des BWL.
 
@@ -130,7 +130,7 @@ Anhang 1
 
 ## 1 Antiinfektiva der Humanmedizin in dosierten Handelsformen
 
-| ATC-Code[^7] | Warenbezeichnung |
+| ATC-Code[^9] | Warenbezeichnung |
 |---|---|
 | A07A | Intestinale Antiinfektiva |
 | J01A | Tetracycline |
@@ -171,14 +171,10 @@ Anhang 1
 | N02AA01 | Morphin |  |
 | N02AA03 | Hydromorphon |  |
 | N02AA05 | Oxycodon |  |
-| N02AA51 | Morphin, Kombinationen |  |
-| N02AA55 | Oxycodon und Naloxon |  |
+| N02AA55 | Oxycodon-Naloxon-Kombination |  |
 | N02AB03 | Fentanyl |  |
-| N02AC52 | Methadon, Kombinationen | exkl. Psycholeptika |
 | N02AE01 | Buprenorphin |  |
-| N02AG01 | Morphin und Spasmolytika |  |
-| N02AG04 | Hydromorphon und Spasmolytika |  |
-| N02BA01 | Acetylsalicylsäure, inkl. Lysinacetylsalicylat | parenterale Formen |
+| N02BA01 | Acetylsalicylsäure, <br>inkl. Lysinacetylsalicylat | parenterale Formen |
 | N07BC02 | Methadon |  |
 | N07BC05 | Levomethadon |  |
 
@@ -228,9 +224,14 @@ Anhang 1
 | C01CA07 | Dobutamin |  |
 | C01CA24 | Adrenalin | Autoinjektoren |
 | C03CA01 | Furosemid | parenterale Formen |
+| C07AB02 | Metoprolol | parenterale Formen |
+| C07AG01 | Labetalol | parenterale Formen |
 | H01BB02 | Oxytocin | parenterale Formen |
-| M03AC09 | Rocuronium |  |
+| H02AB01 | Betamethason | perorale Formen |
+| H02AB09 | Hydrocortison | perorale Formen |
+| M03AC09 | Rocuroniumbromid |  |
 | N01AX10 | Propofol |  |
+| N05BA06 | Lorazepam | parenterale Formen |
 | V08BA | Bariumhaltige Röntgenkontrastmittel |  |
 | V08DA | Ultraschallkontrastmittel |  |
 
@@ -271,7 +272,7 @@ Anhang 2
 
 ## 1 Arzneimittel der Humanmedizin in dosierten Handelsformen
 
-Von der Pflicht zum Abschluss eines Pflichtlagervertrags kann befreit werden, wer pro Kalenderjahr weniger als 5000 definierte Tagesdosen[^8] eines Produkts (Total aller Dosierungen und galenischen Handelsformen) in Verkehr bringt.
+Von der Pflicht zum Abschluss eines Pflichtlagervertrags kann befreit werden, wer pro Kalenderjahr weniger als 5000 definierte Tagesdosen[^10] eines Produkts (Total aller Dosierungen und galenischen Handelsformen) in Verkehr bringt.
 
 ## 2 Antiinfektiva der Veterinärmedizin
 
@@ -294,5 +295,7 @@ Von der Pflicht zum Abschluss eines Pflichtlagervertrags kann befreit werden, we
 [^4]: Fassung gemäss Ziff. I der V des WBF vom 24. Nov. 2023, in Kraft seit 15. Jan. 2024 (AS 2023 801).
 [^5]: Eingefügt durch Ziff. I der V des WBF vom 4. Dez. 2019, in Kraft seit 15. Jan. 2020 (AS 2019 4759).
 [^6]: Fassung gemäss Ziff. I der V des WBF vom 24. Nov. 2023, in Kraft seit 15. Jan. 2024 (AS 2023 801).
-[^7]: Der ATC-Code (Anatomical Therapeutic Chemical Classification System) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index.
-[^8]: Als definierte Tagesdosis gilt die von der WHO publizierte Defined Daily Dose. Sie kann auf der Website des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no/atc_ddd_index/.
+[^7]: Fassung gemäss Ziff. I der V des WBF vom 13. Nov. 2025, in Kraft seit 15. Jan. 2026 (AS 2025 727).
+[^8]: Fassung gemäss Ziff. I der V des WBF vom 13. Nov. 2025, in Kraft seit 15. Jan. 2026 (AS 2025 727).
+[^9]: Der ATC-Code (Anatomical Therapeutic Chemical Classification System) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index.
+[^10]: Als definierte Tagesdosis gilt die von der WHO publizierte Defined Daily Dose. Sie kann auf der Website des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no/atc_ddd_index/ .
