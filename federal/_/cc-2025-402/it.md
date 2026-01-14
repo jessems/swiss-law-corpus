@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/402"
 title: "Ordinanza del 28 maggio 2025 sul centro di notifica per i medicamenti per uso umano d’importanza vitale"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/402/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2025-402-20250701-it-xml-1.xml"
+version: "2026-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/402/20260115/it/xml/fedlex-data-admin-ch-eli-cc-2025-402-20260115-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza<br>sul centro di notifica per i medicamenti per uso umano d’importanza vitale
 
-del 28 maggio 2025 (Stato 1° luglio 2025)
+del 28 maggio 2025 (Stato 15 gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -193,21 +193,21 @@ Allegato
 | A11GA01 | acido ascorbico (vitamina C) | forme parenterali |
 | A11HA02 | piridossina (vitamina B6) | forme parenterali |
 | A11HA04 | riboflavina (vitamina B2) | forme parenterali |
-| A12CC02 | magnesio solfato | forme parenterali |
+| A12CC02 | solfato di magnesio | forme parenterali |
 | A12CE02 | selenito di sodio | forme parenterali |
-| B01AA04 | fenprocumone |  |
+| B01AA04 | fenprocoumone |  |
 | B01AA07 | acenocumarolo |  |
-| B01AB01 | eparina | > 100 IE/ml |
+| B01AB01 | eparina | > 100 UI/ml |
 | B01AB02 | antitrombina III |  |
 | B01AB04 | dalteparina |  |
 | B01AB05 | enoxaparina |  |
 | B01AB06 | nadroparina |  |
-| B01AB09 | danaproid |  |
+| B01AB09 | danaparoid |  |
 | B01AD02 | alteplasi | dosaggio > 2 mg |
 | B01AD04 | urochinasi |  |
 | B01AD11 | tenecteplase |  |
 | B01AE03 | argatroban |  |
-| B01AE07 | dabigatran |  |
+| B01AE07 | dabigatran etexilato |  |
 | B01AF01 | rivaroxaban |  |
 | B01AF02 | apixaban |  |
 | B01AF03 | edoxaban |  |
@@ -232,9 +232,10 @@ Allegato
 | C01CA24 | adrenalina |  |
 | C03CA01 | furosemide | forme parenterali |
 | C07AB02 | metoprololo | forme parenterali |
+| C07AB09 | esmololo | forme parenterali |
 | C07AG01 | labetalolo |  |
-| D08AC52 | clorexidina, combinazioni | volume > 100 ml |
-| D08AG02 | povidone-iodio | volume > 100 ml |
+| D08AC52 | clorexidina, combinazioni | volume > 100 mL |
+| D08AG02 | povidone-iodio | volume > 100 mL |
 | D08AJ57 | octenidina, combinazioni |  |
 | D08AX05 | isopropanolo |  |
 | D08AX53 | propanolo, combinazioni |  |
@@ -243,6 +244,12 @@ Allegato
 | H01BA02 | desmopressina | forme parenterali |
 | H01BB02 | ossitocina | forme parenterali |
 | H01BB03 | carbetocina |  |
+| H02AB01 | betametasone | forme perorali |
+| H02AB02 | desametasone |  |
+| H02AB04 | metilprednisolone |  |
+| H02AB06 | prednisolone | forme perorali |
+| H02AB07 | prednisone | forme perorali |
+| H02AB09 | idrocortisone |  |
 | J01 | antibiotici per uso sistemico | senza J01Z |
 | J02 | antimicotici per uso sistemico |  |
 | J04A | medicamenti per il trattamento della tubercolosi |  |
@@ -250,13 +257,13 @@ Allegato
 | J05AB14 | valganciclovir |  |
 | J05AD01 | foscarnet |  |
 | J05AH02 | oseltamivir |  |
-| J06BA01 | immunoglobuline umane | normali, per somministrazione extravascolare |
-| J06BA02 | immunoglobuline umane | normali, per somministrazione intravascolare |
-| J06BB01 | immunoglobuline anti-D |  |
+| J06BA01 | immunoglobuline umane | non specifico, per somministrazione extravascolare |
+| J06BA02 | immunoglobuline umane | non specifico, per somministrazione intravascolare |
+| J06BB01 | immunoglobulina anti-D |  |
 | J06BB02 | immunoglobulina antitetanica |  |
 | J06BB03 | immunoglobulina antivaricella/zoster |  |
 | J06BB04 | immunoglobulina antiepatite B |  |
-| J06BB05 | immunoglobulina antirabica |  |
+| J06BB05 | immunoglobulina antirabbica |  |
 | J07 | vaccini |  |
 | L01AA01 | ciclofosfamide |  |
 | L01AA03 | melfalan |  |
@@ -284,7 +291,7 @@ Allegato
 | L01CD01 | paclitaxel |  |
 | L01CD02 | docetaxel |  |
 | L01CD04 | cabazitaxel |  |
-| L01CE02 | irinotecano | vecchio codice ATC: L01XX19 |
+| L01CE02 | irinotecano |  |
 | L01CX01 | trabectedina |  |
 | L01DB01 | doxorubicina |  |
 | L01DB03 | epirubicina |  |
@@ -298,7 +305,7 @@ Allegato
 | L01EX04 | vandetanib |  |
 | L01EX10 | midostaurina |  |
 | L01FA01 | rituximab |  |
-| L01FB01 | inotuzumab ozogamicina |  |
+| L01FB01 | inotuzumab ozogamicin |  |
 | L01FC01 | daratumumab |  |
 | L01FD01 | trastuzumab |  |
 | L01FD02 | pertuzumab |  |
@@ -309,7 +316,7 @@ Allegato
 | L01FF05 | atezolizumab |  |
 | L01FG01 | bevacizumab |  |
 | L01FG02 | ramucirumab |  |
-| L01FX02 | gemtuzumab ozogamicina |  |
+| L01FX02 | gemtuzumab ozogamicin |  |
 | L01FX04 | ipilimumab |  |
 | L01FX05 | brentuximab vedotin |  |
 | L01FX07 | blinatumomab |  |
@@ -324,13 +331,13 @@ Allegato
 | L01XX05 | idroxicarbamide |  |
 | L01XX23 | mitotano |  |
 | L01XX24 | pegaspargasi |  |
-| L01XX27 | arsenico triossido |  |
+| L01XX27 | triossido di arsenico |  |
 | L01XX52 | venetoclax |  |
-| L02AE03 | goserelin |  |
+| L02AE03 | goserelina |  |
 | L02BA01 | tamoxifene |  |
 | L02BA03 | fulvestrant |  |
 | L03AX03 | vaccino BCG |  |
-| L04AA04 | immunoglobulina antimonocitaria (coniglio) |  |
+| L04AA04 | immunoglobulina antitimocitaria (coniglio) |  |
 | L04AA13 | leflunomide |  |
 | L04AB06 | golimumab |  |
 | L04AC02 | basiliximab |  |
@@ -342,12 +349,12 @@ Allegato
 | M01AE17 | dexketoprofene | forme parenterali |
 | M03AB01 | suxamethonium |  |
 | M03AC04 | atracurio |  |
-| M03AC09 | rocuronio |  |
+| M03AC09 | rocuronio bromuro |  |
 | M03AC11 | cisatracurio |  |
 | M03CA01 | dantrolene |  |
 | N01AB07 | desflurano |  |
 | N01AF03 | thiopental |  |
-| N01AH | anenestetici oppiodi | forme parenterali |
+| N01AH | anestetici oppioidi | forme parenterali |
 | N01AH06 | remifentanil |  |
 | N01AX03 | ketamina |  |
 | N01AX10 | propofol |  |
@@ -358,22 +365,23 @@ Allegato
 | N02AA03 | idromorfone |  |
 | N02AA05 | ossicodone |  |
 | N02AA08 | diidrocodeina | senza antitussivi |
-| N02AA55 | ossicodone e naloxone |  |
+| N02AA55 | combinazioni tra ossicodone e naloxone |  |
 | N02AB02 | petidina |  |
 | N02AB03 | fentanile |  |
 | N02AE01 | buprenorfina |  |
 | N02AF02 | nalbufina |  |
-| N02AJ06 | codeina con paracetamolo |  |
-| N02AJ13 | tramadolo con paracetamolo |  |
+| N02AJ06 | combinazioni tra codeina e paracetamolo |  |
+| N02AJ13 | combinazioni tra tramadolo e paracetamolo |  |
 | N02AX01 | tilidina |  |
 | N02AX02 | tramadolo |  |
 | N02AX06 | tapentadolo |  |
-| N02BA01 | acido acetilsalicilico, incl. acetilsalicilato di lisina | forme parenterali |
+| N02BA01 | acido acetilsalicilico incl. acetilsalicilato di lisina | forme parenterali |
 | N02BB02 | metamizolo sodico | forme parenterali |
 | N02BE01 | paracetamolo | forme parenterali |
 | N03AX18 | lacosamide |  |
 | N05BA01 | diazepam | forme parenterali e gocce |
 | N05BA06 | lorazepam | forme parenterali |
+| N05CD08 | midazolam | forme parenterali |
 | N07BC02 | metadone |  |
 | N07BC05 | levometadone |  |
 | R03CC02 | salbutamolo | forme parenterali |
@@ -385,14 +393,14 @@ Allegato
 | V03AE02 | sevelamer |  |
 | V03AE03 | lantanio carbonato |  |
 | V03AE05 | ossidrossido sucroferrico |  |
-| V03AE07 | calcio acetato |  |
+| V03AE07 | acetato di calcio |  |
 | V03AF03 | calcio folinato (acido folinico) |  |
 | V08AA | mezzi di contrasto radiologici, idrosolubili, nefrotropici, ad alta osmolarità |  |
 | V08AB | mezzi di contrasto radiologici, idrosolubili, nefrotropici, a bassa osmolarità |  |
-| V08BA | mezzi di contrasto radiologici contenenti solfato di bario |  |
+| V08BA | mezzi di contrasto radiografici contenenti solfato di bario |  |
 | V08CA | mezzi di contrasto paramagnetici |  |
 | V08DA | mezzi di contrasto per ultrasonologia |  |
-| * Il codice ATC (codice del principio attivo secondo *l’Anatomical Therapeutic Chemical Classification System*) può essere consultato nella versione ufficiale inglese sul sito del *Collaborating Centre for Drug Statistics Methodology* dell’Organizzazione mondiale della sanità (OMS) all’indirizzo seguente: www.whocc.no > ATC/DDD Index. I prodotti sono catalogati secondo la classificazione ATC dell'Istituto svizzero per gli agenti terapeutici. |  |  |
+| * Il codice ATC (codice del principio attivo secondo l’*Anatomical Therapeutic Chemical Classification System*) può essere consultato nella versione ufficiale inglese sul sito del *Collaborating**Centre for Drug Statistics Methodology* dell’Organizzazione mondiale della sanità (OMS): www.whocc.no > ATC/DDD Index. I prodotti sono catalogati secondo la classificazione ATC dell’Istituto svizzero per gli agenti terapeutici. |  |  |
 
 [^1]: RS 531
 [^2]: RS 812.21

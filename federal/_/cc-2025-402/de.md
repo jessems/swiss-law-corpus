@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/402"
 title: "Verordnung vom 28. Mai 2025 über die Meldestelle für lebenswichtige Humanarzneimittel"
 lang: "de"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/402/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2025-402-20250701-de-xml-1.xml"
+version: "2026-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/402/20260115/de/xml/fedlex-data-admin-ch-eli-cc-2025-402-20260115-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über die Meldestelle für lebenswichtige <br>Humanarzneimittel
 
-vom 28. Mai 2025 (Stand am 1. Juli 2025)
+vom 28. Mai 2025 (Stand am 15. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -185,11 +185,11 @@ Anhang
 | ATC-Code* | Wirkstoff | Bemerkung |
 |---|---|---|
 | A07A | Intestinale Antiinfektiva |  |
-| A09AA02 | Multienzyme (Lipase, Protease etc.) |  |
+| A09AA02 | Multienzyme (Lipase, Protease usw.) |  |
 | A10A | Insuline und Analoga |  |
 | A11CC05 | Colecalciferol (Vitamin D3) | parenterale Formen |
 | A11DA01 | Thiamin (Vitamin B1) | parenterale Formen |
-| A11DB | Vitamin B1 in Kombination mit Vitamin B6 und/oder Vitamin B12 | parenterale Formen |
+| A11DB | Vitamin B1 in Kombination mit Vitamin B6 oder Vitamin B12 | parenterale Formen |
 | A11GA01 | Ascorbinsäure (Vitamin C) | parenterale Formen |
 | A11HA02 | Pyridoxin (Vitamin B6) | parenterale Formen |
 | A11HA04 | Riboflavin (Vitamin B2) | parenterale Formen |
@@ -207,7 +207,7 @@ Anhang
 | B01AD04 | Urokinase |  |
 | B01AD11 | Tenecteplase |  |
 | B01AE03 | Argatroban |  |
-| B01AE07 | Dabigatran |  |
+| B01AE07 | Dabigatranetexilat |  |
 | B01AF01 | Rivaroxaban |  |
 | B01AF02 | Apixaban |  |
 | B01AF03 | Edoxaban |  |
@@ -218,12 +218,12 @@ Anhang
 | B05BA01 | Aminosäuren | parenterale Formen |
 | B05BA02 | Fettemulsionen | parenterale Formen |
 | B05BA03 | Kohlenhydrate | parenterale Formen mit Glukose Konzentration ≥ 20 % w/V, Volumen > 50 ml |
-| B05BA10 | Lösungen zur parenteralen Ernährung, Kombinationen | zentralvenös formulierte 3-Kammerbeutelsysteme |
+| B05BA10 | Lösungen zur parenteralen Ernährung, Kombinationen | zentralvenös formulierte Dreikammerbeutelsysteme |
 | B05BB01 | Elektrolytlösungen |  |
 | B05DB | Hypertone Lösungen zur Peritonealdialyse |  |
-| B05XA14 | Dinatrium-1-glycerinphosphat | parenterale Formen |
-| B05XA31 | Elektrolyte, Kombinationen, inkl. reine Spurenelemente | parenterale Formen |
-| B05XB02 | Alanyl-glutamin | parenterale Formen |
+| B05XA14 | Dinatrium-1-Glycerinphosphat | parenterale Formen |
+| B05XA31 | Elektrolyte, Kombinationen, inkl. reiner Spurenelemente | parenterale Formen |
+| B05XB02 | Alanyl-Glutamin | parenterale Formen |
 | B05XC | Vitamine | parenterale Formen |
 | B05ZB | Hämofiltrate |  |
 | C01CA02 | Isoprenalin |  |
@@ -232,6 +232,7 @@ Anhang
 | C01CA24 | Adrenalin |  |
 | C03CA01 | Furosemid | parenterale Formen |
 | C07AB02 | Metoprolol | parenterale Formen |
+| C07AB09 | Esmolol | parenterale Formen |
 | C07AG01 | Labetalol |  |
 | D08AC52 | Chlorhexidin, Kombinationen | Volumen > 100 mL |
 | D08AG02 | Iod-Povidon | Volumen > 100 mL |
@@ -243,6 +244,12 @@ Anhang
 | H01BA02 | Desmopressin | parenterale Formen |
 | H01BB02 | Oxytocin | parenterale Formen |
 | H01BB03 | Carbetocin |  |
+| H02AB01 | Betamethason | perorale Formen |
+| H02AB02 | Dexamethason |  |
+| H02AB04 | Methylprednisolon |  |
+| H02AB06 | Prednisolon | perorale Formen |
+| H02AB07 | Prednison | perorale Formen |
+| H02AB09 | Hydrocortison |  |
 | J01 | Antibiotika zur systemischen Anwendung | ohne J01Z |
 | J02 | Antimykotika zur systemischen Anwendung |  |
 | J04A | Mittel zur Behandlung der Tuberkulose |  |
@@ -254,8 +261,8 @@ Anhang
 | J06BA02 | Humane Immunglobuline | unspezifisch, intravaskulär |
 | J06BB01 | Anti-D-Immunglobulin |  |
 | J06BB02 | Tetanus-Immunglobulin |  |
-| J06BB03 | Varizella/Zoster Immunglobulin |  |
-| J06BB04 | Hepatitis B-Immunglobulin |  |
+| J06BB03 | Varizella/Zoster-Immunglobulin |  |
+| J06BB04 | Hepatitis-B-Immunglobulin |  |
 | J06BB05 | Tollwut-Immunglobulin |  |
 | J07 | Impfstoffe |  |
 | L01AA01 | Cyclophosphamid |  |
@@ -284,7 +291,7 @@ Anhang
 | L01CD01 | Paclitaxel |  |
 | L01CD02 | Docetaxel |  |
 | L01CD04 | Cabazitaxel |  |
-| L01CE02 | Irinotecan | Alter ATC-Code |
+| L01CE02 | Irinotecan |  |
 | L01CX01 | Trabectedin |  |
 | L01DB01 | Doxorubicin |  |
 | L01DB03 | Epirubicin |  |
@@ -298,20 +305,20 @@ Anhang
 | L01EX04 | Vandetanib |  |
 | L01EX10 | Midostaurin |  |
 | L01FA01 | Rituximab |  |
-| L01FB01 | Inotuzumab ozogamicin |  |
+| L01FB01 | Inotuzumab-Ozogamicin |  |
 | L01FC01 | Daratumumab |  |
 | L01FD01 | Trastuzumab |  |
 | L01FD02 | Pertuzumab |  |
-| L01FD03 | Trastuzumab emtansin |  |
+| L01FD03 | Trastuzumab-Emtansin |  |
 | L01FE01 | Cetuximab |  |
 | L01FF02 | Pembrolizumab |  |
 | L01FF03 | Durvalumab |  |
 | L01FF05 | Atezolizumab |  |
 | L01FG01 | Bevacizumab |  |
 | L01FG02 | Ramucirumab |  |
-| L01FX02 | Gemtuzumab ozogamicin |  |
+| L01FX02 | Gemtuzumab-Ozogamicin |  |
 | L01FX04 | Ipilimumab |  |
-| L01FX05 | Brentuximab vedotin |  |
+| L01FX05 | Brentuximab-Vedotin |  |
 | L01FX07 | Blinatumomab |  |
 | L01XA01 | Cisplatin |  |
 | L01XA02 | Carboplatin |  |
@@ -329,7 +336,7 @@ Anhang
 | L02AE03 | Goserelin |  |
 | L02BA01 | Tamoxifen |  |
 | L02BA03 | Fulvestrant |  |
-| L03AX03 | BCG Impfstoff |  |
+| L03AX03 | BCG-Impfstoff |  |
 | L04AA04 | Antithymocytäres Immunglobulin (Kaninchen) |  |
 | L04AA13 | Leflunomid |  |
 | L04AB06 | Golimumab |  |
@@ -358,13 +365,13 @@ Anhang
 | N02AA03 | Hydromorphon |  |
 | N02AA05 | Oxycodon |  |
 | N02AA08 | Dihydrocodein | exkl. Antitussiva |
-| N02AA55 | Oxycodon und Naloxon |  |
+| N02AA55 | Oxycodon-Naloxon-Kombination |  |
 | N02AB02 | Pethidin |  |
 | N02AB03 | Fentanyl |  |
 | N02AE01 | Buprenorphin |  |
 | N02AF02 | Nalbuphin |  |
-| N02AJ06 | Codein und Paracetamol Kombination |  |
-| N02AJ13 | Tramadol und Paracetamol Kombination |  |
+| N02AJ06 | Codein-Paracetamol-Kombination |  |
+| N02AJ13 | Tramadol-Paracetamol-Kombination |  |
 | N02AX01 | Tilidin |  |
 | N02AX02 | Tramadol |  |
 | N02AX06 | Tapentadol |  |
@@ -374,6 +381,7 @@ Anhang
 | N03AX18 | Lacosamid |  |
 | N05BA01 | Diazepam | parenterale Formen und Tropfen |
 | N05BA06 | Lorazepam | parenterale Formen |
+| N05CD08 | Midazolam | parenterale Formen |
 | N07BC02 | Methadon |  |
 | N07BC05 | Levomethadon |  |
 | R03CC02 | Salbutamol | parenterale Formen |
@@ -383,8 +391,8 @@ Anhang
 | V03AB14 | Protamin |  |
 | V03AB35 | Sugammadex |  |
 | V03AE02 | Sevelamer |  |
-| V03AE03 | Lanthan III-carbonat |  |
-| V03AE05 | Eisen(III)-oxidhydroxid <br>Saccharose-Stärke-Komplex |  |
+| V03AE03 | Lanthan-III-Carbonat |  |
+| V03AE05 | Eisen(III)-Oxidhydroxid Saccharose-Stärke-Komplex |  |
 | V03AE07 | Calciumacetat |  |
 | V03AF03 | Calciumfolinat (Folinsäure) |  |
 | V08AA | Wasserlösliche nephrotrope hochosmolare Röntgenkontrastmittel |  |
@@ -392,7 +400,7 @@ Anhang
 | V08BA | Bariumhaltige Röntgenkontrastmittel |  |
 | V08CA | Paramagnetische Kontrastmittel |  |
 | V08DA | Ultraschallkontrastmittel |  |
-| * Der ATC-Code (Code des Wirkstoffs im «Anatomical Therapeutic Chemical Classification System») kann in der offiziellen englischen Fassung auf der Website des «Collaborating Centre for Drug Statistics Methodology» der Weltgesundheitsorganisation (WHO) unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index. Die Zuteilung der Produkte folgt der ATC-Einteilung des Schweizerischen Heilmittelinstituts. |  |  |
+| * Der ATC-Code (Code des Wirkstoffs im «Anatomical Therapeutic Chemical Classification System») kann in der offiziellen englischen Fassung auf der Website des *Collaborating Centre for Drug Statistics Methodology* der Weltgesundheitsorganisation (WHO) unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index. Die Zuteilung der Produkte folgt der ATC-Einteilung des Schweizerischen Heilmittelinstituts. |  |  |
 
 [^1]: SR 531
 [^2]: SR 812.21
