@@ -4,8 +4,8 @@ sr: "531.215.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/351"
 title: "Ordinanza del DEFR del 20 maggio 2019 concernente la costituzione di scorte obbligatorie di medicamenti"
 lang: "it"
-version: "2024-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/351/20240115/it/xml/fedlex-data-admin-ch-eli-cc-2019-351-20240115-it-xml-4.xml"
+version: "2026-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/351/20260115/it/xml/fedlex-data-admin-ch-eli-cc-2019-351-20260115-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DEFR<br>concernente la costituzione di scorte obbligatorie<br>di medicamenti
 
-del 20 maggio 2019 (Stato 15 gennaio 2024)
+del 20 maggio 2019 (Stato 15 gennaio 2026)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR),
 
@@ -84,7 +84,7 @@ Il quantitativo totale dei seguenti prodotti di cui all’allegato 1 numeri 4–
 
 ###### Art. 8 Deposito delle merci sotto forma di principi attivi
 
-<sup>1</sup> D’intesa con la cooperativa Helvecura (Helvecura) l’UFAE può concordare con gli assoggettati all’obbligo di costituire scorte che fabbricano interamente i loro prodotti in Svizzera la possibilità di depositare le merci sotto forma di principi attivi.
+<sup>1</sup> Previa consultazione della cooperativa Helvecura (Helvecura) l’UFAE può concordare con gli assoggettati all’obbligo di costituire scorte che fabbricano interamente i loro prodotti in Svizzera la possibilità di depositare le merci sotto forma di principi attivi.[^7]
 
 <sup>2</sup> Gli assoggettati all’obbligo di costituire scorte devono dimostrare che i principi attivi possono essere direttamente trasformati sul territorio svizzero.
 
@@ -108,7 +108,7 @@ Il quantitativo totale dei seguenti prodotti di cui all’allegato 1 numeri 4–
 
 ###### Art. 11 Costituzione di scorte obbligatorie da parte di terzi e in comune
 
-<sup>1</sup> Ad eccezione delle merci di cui all’allegato 1 numero 2, per ogni gruppo di merci possono essere costituite scorte obbligatorie da parte di terzi o in comune per al massimo due terzi del quantitativo totale.
+<sup>1</sup> I proprietari di scorte obbligatorie possono ricorrere alla costituzione di scorte obbligatorie da parte di terzi o in comune per una parte o per il totale dei propri quantitativi.[^8]
 
 <sup>2</sup> La fondazione e l’organizzazione di una società per la costituzione di scorte obbligatorie in comune richiedono l’approvazione dell’UFAE.
 
@@ -128,9 +128,9 @@ Allegato 1
 
 # Merci secondo l’articolo 1
 
-## 1 Antinfettivi della medicina umana pronti all’uso
+## 1. Antinfettivi della medicina umana pronti all’uso
 
-| Codice ATC<sup>[^7]</sup> | Designazione della merce |
+| Codice ATC<sup>[^9]</sup> | Designazione della merce |
 |---|---|
 | A07A | antinfettivi intestinali |
 | J01A | tetraciclina |
@@ -163,7 +163,7 @@ Allegato 1
 |---|---|
 | J05AH02 | oseltamivir (principio attivo) |
 
-## 4 Analgesici della medicina umana
+## 4. Analgesici della medicina umana
 
 | Codice ATC | Designazione della merce | Osservazioni |
 |---|---|---|
@@ -171,18 +171,14 @@ Allegato 1
 | N02AA01 | morfina |  |
 | N02AA03 | idromorfone |  |
 | N02AA05 | ossicodone |  |
-| N02AA51 | morfina, combinazioni |  |
-| N02AA55 | ossicodone e naloxone |  |
+| N02AA55 | combinazioni tra ossicodone e naloxone |  |
 | N02AB03 | fentanile |  |
-| N02AC52 | metadone, combinazioni | senza psicofarmaci |
 | N02AE01 | buprenorfina |  |
-| N02AG01 | morfina e spasmolitici |  |
-| N02AG04 | idromorfone e spasmolitici |  |
 | N02BA01 | acido acetilsalicilico, incl. acetilsalicilato di lisina | forme parenterali |
 | N07BC02 | metadone |  |
 | N07BC05 | levometadone |  |
 
-## 5 Vaccini della medicina umana
+## 5. Vaccini della medicina umana
 
 | Codice ATC | Designazione della merce |
 |---|---|
@@ -201,7 +197,7 @@ Allegato 1
 | J07BM | vaccino contro il virus del papilloma umano |
 | J07CA | vaccini virali e batterici combinati |
 
-## 5a Medicamenti oncologici della medicina umana
+## 5a .Medicamenti oncologici della medicina umana
 
 | Codice ATC | Designazione della merce | Osservazioni |
 |---|---|---|
@@ -219,7 +215,7 @@ Allegato 1
 | L02BA01 | tamoxifene |  |
 | L03AX03 | vaccino BCG |  |
 
-## 5b Altri medicamenti della medicina umana
+## 5b .Altri medicamenti della medicina umana
 
 | Codice ATC | Designazione della merce | Osservazioni |
 |---|---|---|
@@ -228,13 +224,18 @@ Allegato 1
 | C01CA07 | dobutamina |  |
 | C01CA24 | adrenalina | autoiniettori |
 | C03CA01 | furosemide | forme parenterali |
+| C07AB02 | metoprololo | forme parenterali |
+| C07AG01 | labetalolo | forme parenterali |
 | H01BB02 | ossitocina | forme parenterali |
-| M03AC09 | rocuronio |  |
+| H02AB01 | betametasone | forme perorali |
+| H02AB09 | idrocortisone | forme perorali |
+| M03AC09 | rocuronio bromuro |  |
 | N01AX10 | propofol |  |
-| V08BA | mezzi di contrasto radiologici contenenti solfato di bario |  |
+| N05BA06 | lorazepam | forme parenterali |
+| V08BA | mezzi di contrasto radiografici contenenti solfato di bario |  |
 | V08DA | mezzi di contrasto per ultrasonologia |  |
 
-## 6 Antinfettivi della medicina veterinaria
+## 6. Antinfettivi della medicina veterinaria
 
 | Codice ATCve*t |  | Designazione della merce |
 |---|---|---|
@@ -271,9 +272,9 @@ Allegato 2
 
 ## 1. Medicamenti per la medicina umana pronti all’uso
 
-Può essere esonerato dall’obbligo di concludere un contratto per la costituzione di scorte obbligatorie chi, per anno civile, immette in commercio quantitativi inferiori a 5000 dosi giornaliere[^8] di un prodotto (totale di tutti i dosaggi e di tutte le forme galeniche).
+Può essere esonerato dall’obbligo di concludere un contratto per la costituzione di scorte obbligatorie chi, per anno civile, immette in commercio quantitativi inferiori a 5000 dosi giornaliere[^10] di un prodotto (totale di tutti i dosaggi e di tutte le forme galeniche).
 
-## 2 Antinfettivi della medicina veterinaria
+## 2. Antinfettivi della medicina veterinaria
 
 Può essere esonerato dall’obbligo di concludere un contratto per la costituzione di scorte obbligatorie chi, per anno civile, immette in commercio quantitativi di principi attivi inferiori ai limiti sotto indicati:
 
@@ -289,10 +290,12 @@ Può essere esonerato dall’obbligo di concludere un contratto per la costituzi
 | 11000 – sulfonamidi / trimetoprima | 10 | 25 |
 
 [^1]: RS 531.215.31
-[^2]: Introdotto dal n. I dell’O del DEFR del 4 dic. 2019, in vigore dal 15 gen. 2020 (RU 2019 4759).
-[^3]: Nuovo testo giusta il n. I dell’O del DEFR del 24 nov. 2023, in vigore dal 15 gen. 2024 (RU 2023 801).
-[^4]: Nuovo testo giusta il n. I dell’O del DEFR del 24 nov. 2023, in vigore dal 15 gen. 2024 (RU 2023 801).
-[^5]: Introdotto dal n. I dell’O del DEFR del 4 dic. 2019, in vigore dal 15 gen. 2020 (RU 2019 4759).
-[^6]: Nuovo testo giusta il n. I dell’O del DEFR del 24 nov. 2023, in vigore dal 15 gen. 2024 (RU 2023 801).
-[^7]: Il codice ATC (Anatomical Therapeutic Chemical Classification System) può essere consultato in inglese (versione ufficiale) sul sito dell’OMS (WHO Collaborating Centre for Drug Statistics Methodology), all’indirizzo: www.whocc.no > ATC/DDD Index.
-[^8]: La dose definita giornaliera è la defined daily dose (DDD) pubblicata dall’OMS. Può essere consultata sul sito dell’OMS (WHO Collaborating Centre for Drug Statistics Methodology) all’indirizzo www.whocc.no > ATC/DDD Index.
+[^2]: Introdotto dalla cifra I dell’O del DEFR del 4 dic. 2019, in vigore dal 15 gen. 2020 (RU 2019 4759).
+[^3]: Nuovo testo giusta la cifra I dell’O del DEFR del 24 nov. 2023, in vigore dal 15 gen. 2024 (RU 2023 801).
+[^4]: Nuovo testo giusta la cifra I dell’O del DEFR del 24 nov. 2023, in vigore dal 15 gen. 2024 (RU 2023 801).
+[^5]: Introdotto dalla cifra I dell’O del DEFR del 4 dic. 2019, in vigore dal 15 gen. 2020 (RU 2019 4759).
+[^6]: Nuovo testo giusta la cifra I dell’O del DEFR del 24 nov. 2023, in vigore dal 15 gen. 2024 (RU 2023 801).
+[^7]: Nuovo testo giusta la cifra I dell’O del DEFR del 13 nov. 2025, in vigore dal 15 gen. 2026 (RU 2025 727).
+[^8]: Nuovo testo giusta la cifra I dell’O del DEFR del 13 nov. 2025, in vigore dal 15 gen. 2026 (RU 2025 727).
+[^9]: Il codice ATC (Anatomical Therapeutic Chemical Classification System) può essere consultato in inglese (versione ufficiale) sul sito dell’OMS (WHO Collaborating Centre for Drug Statistics Methodology), all’indirizzo: www.whocc.no > ATC/DDD Index.
+[^10]: La dose definita giornaliera è la defined daily dose (DDD) pubblicata dall’OMS. Può essere consultata sul sito dell’OMS (WHO Collaborating Centre for Drug Statistics Methodology) all’indirizzo www.whocc.no > ATC/DDD Index.
