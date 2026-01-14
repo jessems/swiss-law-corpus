@@ -4,8 +4,8 @@ sr: "0.193.212"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/305_271_293"
 title: "Convention du 18 octobre 1907 pour le règlement pacifique des conflits internationaux (avec acte final)"
 lang: "fr"
-version: "2022-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20220518/fr/xml/fedlex-data-admin-ch-eli-cc-26-305_271_293-20220518-fr-xml-3.xml"
+version: "2026-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20260115/fr/xml/fedlex-data-admin-ch-eli-cc-26-305_271_293-20260115-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 12 mai 1910
 
 Entrée en vigueur pour la Suisse le 11 juillet 1910
 
-(État le 18 mai 2022)
+(État le 15 janvier 2026)
 
 Sa Majesté l’Empereur d’Allemagne, Roi de Prusse; le Président des États-Unis d’Amérique; le Président de la République Argentine; Sa Majesté l’Empereur d’Autriche, Roi de Bohême, etc., et Roi Apostolique de Hongrie; Sa Majesté le Roi des Belges; le Président de la République de Bolivie; le Président de la République des États-Unis du Brésil; Son Altesse Royale le Prince de Bulgarie; le Président de la République de Chili; Sa Majesté l’Empereur de Chine; le Président de la<br>République de Colombie; le Gouverneur Provisoire de la République de Cuba;<br>Sa Majesté Je Roi de Danemark; le Président de la République Dominicaine;<br>le Président de la République de l’Équateur; Sa Majesté le Roi d’Espagne;<br>le Président de la République Française; Sa Majesté le Roi du Royaume-Uni de Grande-Bretagne et d’Irlande et des Territoires Britanniques au delà des Mers,<br>Empereur des Indes; Sa Majesté le Roi des Hellènes; le Président de la République de Guatemala; le Président de la République d’Haïti; Sa Majesté le Roi d’Italie;<br>Sa Majesté l’Empereur du Japon; Son Altesse Royale le Grand-Duc<br>de Luxembourg, Duc de Nassau; le Président des États-Unis Mexicains; Son Altesse Royale le Prince de Monténégro; Sa Majesté le Roi de Norvège; le Président de la République de Panama; le Président de la République du Paraguay: Sa Majesté la Reine des Pays-Bas; le Président de la République du Pérou; Sa Majesté Impériale le Schah de Perse; Sa Majesté le Roi de Portugal et des Algarves, etc.; Sa Majesté le Roi de Roumanie; Sa Majesté l’Empereur de Toutes les Russies; le Président de la République du Salvador, Sa Majesté le Roi de Serbie; Sa Majesté le Roi de Siam;<br>Sa Majesté le Roi de Suède; le Conseil Fédéral Suisse; Sa Majesté l’Empereur des Ottomans; le Président de la République Orientale de l’Uruguay; le Président des États-Unis de Venezuela,
 
@@ -650,14 +650,16 @@ Fait à La Haye, le dix-huit octobre mil neuf cent sept, en un seul exemplaire q
 
 (Suivent les signatures)
 
-Champ d’application le 18 mai 2022
+Champ d’application le 15 janvier 2026
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 22 octobre | 1998 A | 21 décembre | 1998 |
 | Albanie | 28 octobre | 2011 A | 27 décembre | 2011 |
 | Allemagne | 27 novembre | 1909 | 26 janvier | 1910 |
 | Arabie Saoudite | 21 novembre | 2001 A | 20 janvier | 2002 |
+| Argentine* | 11 décembre | 2024 | 9 février | 2025 |
+| Arménie | 23 avril | 2025 A | 22 juin | 2025 |
 | Australie | 23 décembre | 1996 A | 21 février | 1997 |
 | Autriche | 27 novembre | 1909 | 26 janvier | 1910 |
 | Bahamas | 14 avril | 2016 A | 13 juin | 2016 |
@@ -702,6 +704,8 @@ Champ d’application le 18 mai 2022
 | Guyana | 26 novembre | 1997 A | 25 janvier | 1998 |
 | Haïti | 2 février | 1910 | 3 avril | 1910 |
 | Honduras | 1<sup>er</sup> décembre | 1961 A | 30 janvier | 1962 |
+| Hongrie | 16 novembre | 1918 | 16 novembre | 1918 |
+| Indonésie | 4 décembre | 2025 A | 2 février | 2026 |
 | Iraq | 31 août | 1970 A | 30 octobre | 1970 |
 | Irlande* | 7 mai | 2002 A | 6 juillet | 2002 |
 | Islande | 8 décembre | 1955 | 8 décembre | 1955 |
@@ -725,6 +729,7 @@ Champ d’application le 18 mai 2022
 | Malte | 9 juillet | 1968 A | 7 septembre | 1968 |
 | Maroc | 5 avril | 2001 A | 4 juin | 2001 |
 | Mexique* | 27 novembre | 1909 | 26 janvier | 1910 |
+| Moldova* | 31 juillet | 2025 A | 29 septembre | 2025 |
 | Mongolie | 15 mars | 2019 A | 14 mai | 2019 |
 | Nicaragua | 16 décembre | 1909 A | 14 février | 1910 |
 | Nigéria | 18 décembre | 1986 A | 16 février | 1987 |
@@ -735,8 +740,8 @@ Champ d’application le 18 mai 2022
 | Panama | 11 septembre | 1911 | 10 novembre | 1911 |
 | Paraguay | 25 avril | 1933 | 24 juin | 1933 |
 | Pays-Bas | 27 novembre | 1909 | 26 janvier | 1910 |
-| [tab] Aruba | 27 novembre | 1909 | 26 janvier | 1910 |
-| [tab] Curaçao | 27 novembre | 1909 | 26 janvier | 1910 |
+| Aruba | 27 novembre | 1909 | 26 janvier | 1910 |
+| Curaçao | 27 novembre | 1909 | 26 janvier | 1910 |
 | Partie caraïbe (Bonaire,<br> Sint Eustatius et Saba) | 27 novembre | 1909 | 26 janvier | 1910 |
 | [tab] Sint Maarten | 27 novembre | 1909 | 26 janvier | 1910 |
 | Philippines | 14 juillet | 2010 A | 12 septembre | 2010 |
@@ -749,14 +754,14 @@ Champ d’application le 18 mai 2022
 | Royaume-Uni | 13 août | 1970 | 12 octobre | 1970 |
 | Anguilla | 13 août | 1970 | 12 octobre | 1970 |
 | Bermudes | 12 octobre | 1970 | 12 octobre | 1970 |
-| Géorgie du Sud et Îles Sandwich du Sud | 12 octobre | 1970 | 12 octobre | 1970 |
+| Géorgie du Sud et Îles Sandwich <br> du Sud | 12 octobre | 1970 | 12 octobre | 1970 |
 | Gibraltar | 12 octobre | 1970 | 12 octobre | 1970 |
 | Îles Cayman | 12 octobre | 1970 | 12 octobre | 1970 |
 | Îles Falkland | 12 octobre | 1970 | 12 octobre | 1970 |
-| Îles Pitcairn (Ducie, Oeno, Henderson et Pitcairn) | 12 octobre | 1970 | 12 octobre | 1970 |
+| Îles Pitcairn (Ducie, Oeno, <br> Henderson et Pitcairn) | 12 octobre | 1970 | 12 octobre | 1970 |
 | Îles Turques et Caïques | 12 octobre | 1970 | 12 octobre | 1970 |
 | Montserrat | 12 octobre | 1970 | 12 octobre | 1970 |
-| Sainte-Hélène et dépendances (Ascension et Tristan da Cunha) | 12 octobre | 1970 | 12 octobre | 1970 |
+| Sainte-Hélène et dépendances <br> (Ascension et Tristan da Cunha) | 12 octobre | 1970 | 12 octobre | 1970 |
 | Territoire antarctique britannique | 12 octobre | 1970 | 12 octobre | 1970 |
 | Russie* | 7 mars | 1955 A | 7 mars | 1955 |
 | Rwanda | 29 avril | 2011 A | 28 juin | 2011 |
@@ -770,12 +775,13 @@ Champ d’application le 18 mai 2022
 | Suisse* | 12 mai | 1910 | 11 juillet | 1910 |
 | Suriname | 28 octobre | 1992 A | 27 décembre | 1992 |
 | Thaïlande | 12 mars | 1910 | 11 mai | 1910 |
+| Timor-Leste | 22 juillet | 2024 A | 20 septembre | 2024 |
 | Togo | 18 octobre | 2004 A | 17 décembre | 2004 |
 | Ukraine* | 4 avril | 1962 A | 4 avril | 1962 |
+| Vanuatu | 12 juin | 2024 A | 11 août | 2024 |
 | Vietnam | 29 décembre | 2011 A | 27 février | 2012 |
 | Zambie | 1<sup>er</sup> novembre | 1999 A | 31 décembre | 1999 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet du Gouvernement des Pays-Bas: https://treatydatabase.overheid.nl/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup> La Convention ne s’applique pas à Tokelau. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en anglais peuvent être consultés à l’adresse du site internet du dépositaire, du Ministère des Affaires Étrangères du Royaume des Pays‑Bas: https://treatydatabase.overheid.nl/en/Treaty/Details/003316.html ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas à Tokelau. |  |  |  |  |
 
 Réserve
 
@@ -816,7 +822,7 @@ Ces Conventions et cette Déclaration formeront autant d’actes séparés. Ces 
 
 La Conférence, se conformant à l’esprit d’entente et de concessions réciproques qui est l’esprit même de ses délibérations, a arrêté la déclaration suivante qui, tout en réservant à chacune des Puissances représentées le bénéfice de ses votes, leur permet à toutes d’affirmer les principes qu’Elles considèrent comme unanimement reconnus:
 
-Elle est unanime,
+Elle est unanime:
 
 - 1. À reconnaître le principe de l’arbitrage obligatoire;
 - 2. À déclarer que certains différends, et notamment ceux relatifs à l’interprétation et à l’application des stipulations conventionnelles internationales, sont susceptibles d’être soumis à l’arbitrage obligatoire sans aucune restriction.
