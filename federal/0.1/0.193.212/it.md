@@ -4,8 +4,8 @@ sr: "0.193.212"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/305_271_293"
 title: "Convenzione del 18 ottobre 1907 per la risoluzione pacifica dei conflitti internazionali (con Atto finale)"
 lang: "it"
-version: "2022-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20220518/it/xml/fedlex-data-admin-ch-eli-cc-26-305_271_293-20220518-it-xml-3.xml"
+version: "2026-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20260115/it/xml/fedlex-data-admin-ch-eli-cc-26-305_271_293-20260115-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>per la risoluzione pacifica dei conflitti internazionali
 
 Conchiusa all’Aja il 18 ottobre 1907<br>Approvata dall’Assemblea federale il 4 aprile 1910[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 12 maggio 1910<br>Entrata in vigore per la Svizzera l’11 luglio 1910
 
-(Stato 18 maggio 2022)
+(Stato 15 gennaio 2026)
 
 Sua Maestà l’Imperatore di Germania, Re di Prussia; il Presidente degli Stati Uniti d’America; il Presidente della Repubblica Argentina; Sua Maestà l’Imperatore d’Austria, Re di Boemia, ecc., e Re Apostolico di Ungheria; Sua Maestà il Re dei Belgi; il Presidente della Repubblica di Bolivia; il Presidente della Repubblica<br>degli Stati Uniti del Brasile; Sua Altezza Reale il Principe di Bulgaria; il Presidente della Repubblica del Chili; Sua Maestà l’Imperatore della Cina; il Presidente della Repubblica di Colombia; il Governatore Provvisorio della Repubblica di Cuba;<br>Sua Maestà il Re di Danimarca; il Presidente della Repubblica Dominicana;<br>il Presidente della Repubblica dell’Equatore; Sua Maestà il Re di Spagna;<br>il Presidente della Repubblica Francese; Sua Maestà il Re del Regno Unito<br>di Gran Bretagna e d’Irlanda e dei Territori Britannici al di là dei Mari,<br>Imperatore delle Indie; Sua Maestà il Re degli Elleni; il Presidente della<br>Repubblica di Guatemala; il Presidente della Repubblica di Haiti; Sua Maestà il Re d’Italia; Sua Maestà l’Imperatore del Giappone; Sua Altezza Reale il Granduca di Lussemburgo, Duca di Nassau; il Presidente degli Stati Uniti Messicani;<br>Sua Altezza Reale il Principe di Montenegro; Sua Maestà il Re di Norvegia;<br>il Presidente della Repubblica di Panama; il Presidente della Repubblica<br>del Paraguay; Sua Maestà la Regina dei Paesi Bassi; il Presidente della<br>Repubblica del Perù; Sua Maestà Imperiale lo Scià di Persia; Sua Maestà il Re di Portogallo e degli Algarvi, ecc.; Sua Maestà il Re di Romania; Sua Maestà l’Imperatore di Tutte le Russie; il Presidente della Repubblica del Salvador;<br>Sua Maestà il Re di Serbia; Sua Maestà il Re del Siam; Sua Maestà il Re di Svezia; il Consiglio Federale Svizzero; Sua Maestà l’Imperatore degli Ottomani;<br>il Presidente della Repubblica Orientale dell`Uruguay; il Presidente degli Stati Uniti del Venezuela,
 
@@ -253,7 +253,7 @@ Ciascuna Parte sostiene le proprie spese ed una parte uguale delle spese della C
 
 # Titolo IV Dell’arbitrato internazionale
 
-## Capitolo 1 Della giustizia arbitrale
+## Capitolo I Della giustizia arbitrale
 
 ###### Art. 37
 
@@ -644,10 +644,12 @@ Fatto all’Aja, il diciotto ottobre millenovecentosette, in un solo esemplare c
 
 (Seguono le firme)
 
-Campo d’applicazione il 18 maggio 2022
+Campo d’applicazione il 15 gennaio 2026
 
-| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Argentina<sup>*</sup> | 11 dicembre | 2024 | 9 febbraio | 2025 |
+| Armenia | 23 aprile | 2025 A | 22 giugno | 2025 |
 | Albania | 28 ottobre | 2011 A | 27 dicembre | 2011 |
 | Arabia Saudita | 21 novembre | 2001 A | 20 gennaio | 2002 |
 | Australia | 23 dicembre | 1996 A | 21 febbraio | 1997 |
@@ -698,6 +700,7 @@ Campo d’applicazione il 18 maggio 2022
 | Guyana | 26 novembre | 1997 A | 25 gennaio | 1998 |
 | Haiti | 2 febbraio | 1910 | 3 aprile | 1910 |
 | Honduras | 1° dicembre | 1961 A | 30 gennaio | 1962 |
+| Indonesia | 4 dicembre | 2025 A | 2 febbraio | 2026 |
 | Iraq | 31 agosto | 1970 A | 30 ottobre | 1970 |
 | Irlanda<sup>*</sup> | 7 maggio | 2002 A | 6 luglio | 2002 |
 | Islanda | 8 dicembre | 1955 | 8 dicembre | 1955 |
@@ -719,6 +722,8 @@ Campo d’applicazione il 18 maggio 2022
 | Malta | 9 luglio | 1968 A | 7 settembre | 1968 |
 | Marocco | 5 aprile | 2001 A | 4 giugno | 2001 |
 | Messico<sup>*</sup> | 27 novembre | 1909 | 26 gennaio | 1910 |
+| Moldova<sup>*</sup> | 31 luglio | 2025 A | 29 settembre | 2025 |
+| Mongolia | 15 marzo | 2019 A | 14 maggio | 2019 |
 | Nicaragua | 16 dicembre | 1909 A | 14 febbraio | 1910 |
 | Nigeria | 18 dicembre | 1986 A | 16 febbraio | 1987 |
 | Norvegia | 19 settembre | 1910 | 18 novembre | 1910 |
@@ -739,7 +744,7 @@ Campo d’applicazione il 18 maggio 2022
 | Bermuda | 12 ottobre | 1970 | 12 ottobre | 1970 |
 | Cayman, Isole | 12 ottobre | 1970 | 12 ottobre | 1970 |
 | Falkland, Isole | 12 ottobre | 1970 | 12 ottobre | 1970 |
-| Georgia del Sud e Sandwich<br> Australi, Isole | 12 ottobre | 1970 | 12 ottobre | 1970 |
+| Georgia del Sud e Sandwich <br> Australi, Isole | 12 ottobre | 1970 | 12 ottobre | 1970 |
 | Gibilterra | 12 ottobre | 1970 | 12 ottobre | 1970 |
 | Montserrat | 12 ottobre | 1970 | 12 ottobre | 1970 |
 | Pitcairn, Isole (Ducie, Oeno,<br> Henderson e Pitcairn) | 12 ottobre | 1970 | 12 ottobre | 1970 |
@@ -762,12 +767,15 @@ Campo d’applicazione il 18 maggio 2022
 | Svezia | 27 novembre | 1909 | 26 gennaio | 1910 |
 | Svizzera<sup>*</sup> | 12 maggio | 1910 | 11 luglio | 1910 |
 | Thailandia | 12 marzo | 1910 | 11 maggio | 1910 |
+| Timor-Est | 22 luglio | 2024 A | 20 settembre | 2024 |
 | Togo | 18 ottobre | 2004 A | 17 dicembre | 2004 |
 | Ucraina<sup>*</sup> | 4 aprile | 1962 A | 4 aprile | 1962 |
 | Uganda | 1° marzo | 1966 A | 30 aprile | 1966 |
+| Ungheria | 16 novembre | 1918 | 16 novembre | 1918 |
+| Vanuatu | 12 giugno | 2024 A | 11 agosto | 2024 |
 | Vietnam | 29 dicembre | 2011 A | 27 febbraio | 2012 |
 | Zambia | 1° novembre | 1999 A | 31 dicembre | 1999 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazione non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Governo Paesi Bassi: https://treatydatabase.overheid.nl/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazione non sono pubblicate nella RU, eccetto quelle della Svizzera. <br>I testi, in inglese, possono essere consultati sul sito Internet del Depositario, Ministero degli Affari Esteri del Regno dei Paesi Bassi: https://treatydatabase.overheid.nl/en/Treaty/Details/003316.html oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
 
 Riserva
 
@@ -819,11 +827,27 @@ Inoltre, la Conferenza ha accettato all’unanimità la seguente Risoluzione:
 
 La Seconda Conferenza per la Pace conferma la Risoluzione accettata dalla Conferenza del 1899 circa la limitazione delle spese militari[^20]; e considerando che le spese militari si sono considerevolmente accresciute dopo il detto anno in quasi tutti i paesi, la Conferenza dichiara che è grandemente desiderabile che i Governi riprendano lo studio serio di tale questione. Essa ha inoltre espresso i seguenti Voti:
 
+- 1. La Conferenza raccomanda alle Potenze firmatarie di accettare l’allegato progetto di Convenzione per l’istituzione di una Corte di Giustizia arbitrale, e di attuarlo, dopo che sarà intervenuto un accordo su la scelta dei giudici e la costituzione della Corte[^21].
+- 2. La Conferenza esprime il voto che in caso di guerra, le autorità competenti,
+- civili e militari, si facciano uno speciale dovere di assicurare e di proteggere il mantenimento dei rapporti pacifici e specialmente delle relazioni commerciali e industriali tra le popolazioni degli Stati belligeranti e i paesi neutrali.
+- 3. La Conferenza esprime il voto che le Potenze regolino, mediante Convenzioni particolari, la condizione degli stranieri stabiliti nel loro territorio, per quanto riguarda gli obblighi militari.
+- 4. La Conferenza esprime il voto che nel programma della prossima Conferenza sia compresa la compilazione di un regolamento sulle leggi e sui costumi della guerra marittima, e che in ogni caso le Potenze applichino, per quanto è possibile, alla guerra per mare, i principi della Convenzione concernente le leggi e i costumi della guerra per terra[^22].
+
+La Conferenza raccomanda, infine, alle Potenze che sia convocata una terza Conferenza per la Pace, che potrebbe aver luogo, entro un periodo analogo a quello decorso dopo la precedente Conferenza, a una data da fissarsi di comune accordo fra le Potenze, e richiama la loro attenzione sulla necessità di preparare i lavori di questa terza Conferenza molto tempo innanzi, affinché le sue deliberazioni proseguano con l’autorità e la rapidità necessarie.
+
+Per conseguire tale scopo, la Conferenza stima che sarebbe molto desiderabile che, circa due anni avanti il tempo probabile della riunione, un Comitato preparatorio fosse incaricato dai Governi di raccogliere le varie proposte da sottoporsi alla Conferenza, di ricercare le materie che possono formare l’oggetto d’un prossimo regolamento internazionale e di preparare un programma che i Governi stabilirebbero abbastanza in tempo per poter essere seriamente studiato in ogni paese. Questo Comitato sarebbe, inoltre, incaricato di proporre un modo d’organizzazione e di procedura per la Conferenza stessa.
+
+*In fede di che,* i Plenipotenziari hanno sottoscritto il presente atto e vi hanno apposto i loro sigilli.
+
+Fatto all’Aja, il diciotto ottobre millenovecentosette, in un solo esemplare che sarà depositato nell’archivio del Governo dei Paesi Bassi e di cui copie, certificate conformi, saranno rilasciate a tutte le Potenze rappresentate alla Conferenza.
+
+(Seguono le firme)
+
 [^1]: CS 11 217
 [^2]: La Svizzera non ha aderito all’art. 53 n. 2.
 [^3]: RS 0.193.211
 [^4]: Rettificazione della traduzione italiana pubblicata nella RU.
-[^5]: No I del DF del 4 apr. 1910 (CS 11 217).
+[^5]: Cifra I del DF del 4 apr. 1910 (CS 11 217).
 [^6]: Vedi qui avanti.
 [^7]: Questa Conv. non è stata firmata dalla Svizzera.
 [^8]: RS 0.515.10
@@ -839,3 +863,5 @@ La Seconda Conferenza per la Pace conferma la Risoluzione accettata dalla Confer
 [^18]: RS 0.515.22
 [^19]: RS 0.515.104
 [^20]: RS 0.193.211 (Atto finale).
+[^21]: Il Consiglio federale svizzero non ha accettato questa raccomandazione.
+[^22]: RS 0.515.112

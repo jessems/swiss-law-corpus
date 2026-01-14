@@ -4,8 +4,8 @@ sr: "0.193.212"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/305_271_293"
 title: "Abkommen vom 18. Oktober 1907 zur friedlichen Erledigung internationaler Streitfälle (mit Schlussakte)"
 lang: "de"
-version: "2022-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20220518/de/xml/fedlex-data-admin-ch-eli-cc-26-305_271_293-20220518-de-xml-3.xml"
+version: "2026-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20260115/de/xml/fedlex-data-admin-ch-eli-cc-26-305_271_293-20260115-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Abkommen<br>zur friedlichen Erledigung internationaler Streitfälle
 
 Abgeschlossen im Haag am 18. Oktober 1907 <br>Von der Bundesversammlung genehmigt am 4. April 1910[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 12. Mai 1910 <br>In Kraft getreten für die Schweiz am 11. Juli 1910
 
-(Stand am 18. Mai 2022)
+(Stand am 15. Januar 2026)
 
 Seine Majestät der Deutsche Kaiser, König von Preussen; der Präsident der <br>Vereinigten Staaten von Amerika; der Präsident der Argentinischen Republik; <br>Seine Majestät der Kaiser von Österreich, König von Böhmen usw. und <br>Apostolischer König von Ungarn; Seine Majestät der König der Belgier; <br>der Präsident der Republik Bolivien; der Präsident der Republik der Vereinigten Staaten von Brasilien; Seine Königliche Hoheit der Fürst von Bulgarien; <br>der Präsident der Republik Chile; Seine Majestät der Kaiser von China; <br>der Präsident der Republik Kolumbien; der einstweilige Gouverneur der Republik Kuba; Seine Majestät der König von Dänemark‑, der Präsident der <br>Dominikanischen Republik; der Präsident der Republik Ecuador; Seine Majestät der König von Spanien; der Präsident der Französischen Republik; Seine Majestät der König des Vereinigten Königreichs von Grossbritannien und Irland und der <br>Britischen überseeischen Lande, Kaiser von Indien; Seine Majestät der König der Hellenen; der Präsident der Republik Guatemala; der Präsident der Republik Haiti; Seine Majestät der König von Italien; Seine Majestät der Kaiser von Japan; <br>Seine Königliche Hoheit der Grossherzog von Luxemburg, Herzog zu Nassau; der Präsident der Vereinigten Staaten von Mexiko; Seine Königliche Hoheit der Fürst von Montenegro; Seine Majestät der König von Norwegen; der Präsident der <br>Republik Panama; der Präsident der Republik Paraguay; Ihre Majestät die Königin der Niederlande; der Präsident der Republik Peru; Seine Kaiserliche Majestät der Schah von Persien; Seine Majestät der König von Portugal und Algarbien usw.; Seine Majestät der König von Rumänien; Seine Majestät der Kaiser aller Reussen, der Präsident der Republik Salvador; Seine Majestät der König von Serbien; <br>Seine Majestät der König von Siam; Seine Majestät der König von Schweden; <br>der Schweizerische Bundesrat; Seine Majestät der Kaiser der Osmanen; <br>der Präsident des Orientalischen Freistaats Uruguay; der Präsident der Vereinigten Staaten von Venezuela,
 
@@ -249,7 +249,7 @@ Der Bericht der Kommission, der sich auf die Feststellung der Tatsachen
 
 beschränkt, hat in keiner Weise die Bedeutung eines Schiedsspruches. Er lässt den Parteien volle Freiheit in Ansehung der Folge, die dieser Feststellung zu geben ist.
 
-## Artikel 36
+###### Art. 36
 
 Jede Partei trägt ihre eigenen Kosten selbst und die Kosten der Kommission zu gleichem Anteile.
 
@@ -257,7 +257,7 @@ Jede Partei trägt ihre eigenen Kosten selbst und die Kosten der Kommission zu g
 
 ## I. Kapitel Schiedswesen
 
-### Artikel 37
+###### Art. 37
 
 Die internationale Schiedssprechung hat zum Gegenstande die Erledigung von Streitigkeiten zwischen den Staaten durch Richter ihrer Wahl auf Grund der Achtung vor dem Rechte.
 
@@ -644,12 +644,14 @@ Geschehen Im Haag, am achtzehnten Oktober neunzehnhundertsieben in einer einzige
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 18. Mai 2022
+Geltungsbereich am 15. Januar 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 5. September | 1968 B | 4. November | 1968 |
 | Albanien | 28. Oktober | 2011 B | 27. Dezember | 2011 |
+| Argentinien* | 11. Dezember | 2024 | 9. Februar | 2025 |
+| Armenien | 23. April | 2025 B | 22. Juni | 2025 |
 | Äthiopien | 30. Juli | 2003 B | 28. September | 2003 |
 | Australien | 23. Dezember | 1996 B | 21. Februar | 1997 |
 | Bahamas | 14. April | 2016 B | 13. Juni | 2016 |
@@ -683,6 +685,7 @@ Geltungsbereich am 18. Mai 2022
 | Guyana | 26. November | 1997 B | 25. Januar | 1998 |
 | Haiti | 2. Februar | 1910 | 3. April | 1910 |
 | Honduras | 1. Dezember | 1961 B | 30. Januar | 1962 |
+| Indonesien | 4. Dezember | 2025 B | 2. Februar | 2026 |
 | Irak | 31. August | 1970 B | 30. Oktober | 1970 |
 | Irland* | 7. Mai | 2002 B | 6. Juli | 2002 |
 | Island | 8. Dezember | 1955 | 8. Dezember | 1955 |
@@ -713,6 +716,7 @@ Geltungsbereich am 18. Mai 2022
 | Malta | 9. Juli | 1968 B | 7. September | 1968 |
 | Marokko | 5. April | 2001 B | 4. Juni | 2001 |
 | Mexiko* | 27. November | 1909 | 26. Januar | 1910 |
+| Moldau* | 31. Juli | 2025 B | 29. September |  |
 | Mongolei | 15. März | 2019 B | 14. Mai | 2019 |
 | Neuseeland <sup>a</sup> | 13. April | 2010 | 12. Juni | 2010 |
 | Nicaragua | 16. Dezember | 1909 B | 14. Februar | 1910 |
@@ -748,10 +752,13 @@ Geltungsbereich am 18. Mai 2022
 | Sudan | 3. Oktober | 1966 B | 2. Dezember | 1966 |
 | Suriname | 28. Oktober | 1992 B | 27. Dezember | 1992 |
 | Thailand | 12. März | 1910 | 11. Mai | 1910 |
+| Timor-Leste | 22. Juli | 2024 B | 20. September | 2024 |
 | Togo | 18. Oktober | 2004 B | 17. Dezember | 2004 |
 | Tschechische Republik | 11. Oktober | 1993 N | 1. Januar | 1993 |
 | Uganda | 1. März | 1966 B | 30. April | 1966 |
 | Ukraine* | 4. April | 1962 B | 4. April | 1962 |
+| Ungarn | 16. November | 1918 | 16. November | 1918 |
+| Vanuatu | 12. Juni | 2024 B | 11. August | 2024 |
 | Vereinigte Arabische Emirate | 6. November | 2008 B | 5. Januar | 2009 |
 | Vereinigte Staaten* | 27. November | 1909 | 26. Januar | 1910 |
 | Vereinigtes Königreich | 13. August | 1970 | 12. Oktober | 1970 |
@@ -768,7 +775,7 @@ Geltungsbereich am 18. Mai 2022
 | Turks- und Caicosinseln | 12. Oktober | 1970 | 12. Oktober | 1970 |
 | Vietnam | 29. Dezember | 2011 B | 27. Februar | 2012 |
 | Zypern | 13. September | 1993 B | 12. November | 1993 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite <br>der Niederländischen Regierung: https://treatydatabase.overheid.nl/eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Abkommen gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite des Depositars, des Ministeriums für Auswärtige Angelegenheiten des Königreichs der Niederlande: https://treatydatabase.overheid.nl/en/ <br>Treaty/Details/003316.html eingesehen oder bei der Direktion für Völkerrecht (DV), Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Abkommen gilt nicht für Tokelau. |  |  |  |  |
 
 Vorbehalt
 
