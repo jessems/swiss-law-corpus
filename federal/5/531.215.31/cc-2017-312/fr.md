@@ -4,8 +4,8 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/312"
 title: "Ordonnance du 10 mai 2017 sur le stockage obligatoire de médicaments"
 lang: "fr"
-version: "2024-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/312/20240115/fr/xml/fedlex-data-admin-ch-eli-cc-2017-312-20240115-fr-xml-2.xml"
+version: "2026-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/312/20260115/fr/xml/fedlex-data-admin-ch-eli-cc-2017-312-20260115-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>sur le stockage obligatoire de médicaments
 
-du 10 mai 2017 (État le 15 janvier 2024)
+du 10 mai 2017 (État le 15 janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -96,25 +96,24 @@ Annexe
 
 ## 1 Anti-infectieux
 
-| Code ATC<sup>[^4]</sup> | Désignation de la marchandise |
+| Code ATC[^4] | Désignation de la marchandise |
 |---|---|
 | A07A | anti-infectieux intestinaux |
 | J01 | antibiotiques à usage systémique |
-| J02 | antifongiques à usage systémique |
+| J02 | antimycosiques à usage systémique |
 | J04A | antituberculeux |
-| J06BA02 | immunoglobulines humaines, aspécifiques, intravasculaires |
+| J06BA02 | immunoglobulines humaines non spécifiques, application intravasculaire |
 | J06BB01 | immunoglobuline anti-D |
 | J06BB02 | immunoglobuline antitétanique |
-| J06BB04 | immunoglobuline anti-hépatique |
+| J06BB04 | immunoglobuline humaine de l’hépatite B |
 | J06BB05 | immunoglobuline antirabique |
 
-| Code ATCvet<sup>[^5]</sup> | Désignation de la marchandise |
+| Code ATCvet[^5] | Désignation de la marchandise |
 |---|---|
 | QA07A | anti-infectieux intestinaux |
 | QG51 | anti-infectieux et antiseptiques à usage intra-utérin |
 | QJ01 | antibactériens à usage systémique |
 | QJ51 | antibactériens à usage intramammaire |
-| QP51 | antiprotozoaires |
 
 ## 2 Virostatiques
 
@@ -130,13 +129,9 @@ Annexe
 | N02AA01 | morphine |  |
 | N02AA03 | hydromorphone |  |
 | N02AA05 | oxycodone |  |
-| N02AA51 | morphine, associations |  |
-| N02AA55 | oxycodone avec naloxone |  |
+| N02AA55 | association oxycodone-naloxone |  |
 | N02AB03 | fentanyl |  |
-| N02AC52 | méthadone, associations | sauf psycholeptiques |
 | N02AE01 | buprénorphine |  |
-| N02AG01 | morphine et antispasmodiques |  |
-| N02AG04 | hydromorphone et antispasmodiques |  |
 | N02BA01 | acide acétylsalicylique, y c. acétylsalicylate de lysine | formes parentérales |
 | N07BC02 | méthadone |  |
 | N07BC05 | lévométhadone |  |
@@ -187,14 +182,19 @@ Annexe
 | C01CA07 | dobutamine |  |
 | C01CA24 | adrénaline | auto-injecteurs |
 | C03CA01 | furosémide | formes parentérales |
+| C07AB02 | métoprolol | formes parentérales |
+| C07AG01 | labétalol | formes parentérales |
 | H01BB02 | ocytocine | formes parentérales |
-| M03AC09 | rocuronium |  |
+| H02AB01 | bétaméthasone | formes perorales |
+| H02AB09 | hydrocortisone | formes perorales |
+| M03AC09 | bromure de rocuronium |  |
 | N01AX10 | propofol |  |
+| N05BA06 | lorazépam | formes parentérales |
 | V08BA | produits de contraste barytés |  |
 | V08DA | produits de contraste pour échographie |  |
 
 [^1]: RS 531
 [^2]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
 [^3]: [RO 1983 1004; 2004 1361; 2013 1633; 2014 2305; 2016 1671]
-[^4]: Les codes ATC (Anatomical Therapeutic Chemical Classification System) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index.
+[^4]: Les codes ATC (Anatomical Therapeutic Chemical Classification System) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index. La répartition des produits reflète les codes ATC attribués par l’Institut suisse des produits thérapeutiques.
 [^5]: Les codes ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no/ATCvet > ATCvet Index.
