@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "705.210"
 title: "Regolamento sulla protezione antincendio"
 lang: "it"
-version: "2025-04-18"
-source: "https://www.lexfind.ch/tolv/251818/it"
+version: "2026-01-16"
+source: "https://www.lexfind.ch/tolv/258428/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34482"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 sulla protezione antincendio
 (RPA)
-del 6 dicembre 2023 (stato 18 aprile 2025)
+del 6 dicembre 2023 (stato 16 gennaio 2026)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sulla protezione antincendio del 14 dicembre 2022 (LPA),
@@ -253,8 +253,8 @@ competenza.
 Commissione cantonale per la protezione antincendio
 1La Commissione cantonale per la protezione antincendio (CCPA) è nominata dal
 Art. 11
-Consiglio di Stato per un periodo di quattro anni ed è composta da un presidente e otto membri
-rappresentanti dei seguenti enti o associazioni:
+Consiglio di Stato per un periodo di quattro anni ed è composta da un presidente e almeno otto
+membri rappresentanti dei seguenti enti o associazioni:
 - Associazione Svizzera d’Assicurazioni;
 - Associazione Tecnici Riconosciuti Antincendio;
 - Federazione Pompieri Ticino;
@@ -263,19 +263,24 @@ rappresentanti dei seguenti enti o associazioni:
 - Conferenza delle Associazioni Tecniche del Cantone Ticino;
 - comuni.
 Della stessa possono inoltre far parte rappresentanti del Dipartimento del territorio e del
-Dipartimento delle finanze e dell’economia.
+Dipartimento delle finanze e dell’economia.6
 2In particolare la CCPA:
 a) designa al suo interno i rappresentanti cantonali nei gremi specialistici federali e intercantonali;
 b) promuove e coordina la formazione nell’ambito della protezione antincendio;
 c) può emanare direttive e raccomandazioni;
-d) verifica l’adempimento dei requisiti e decide l’iscrizione dei tecnici riconosciuti nell’elenco di cui
-all’articolo 13 capoverso 3 della legge, cura la tenuta a giorno del medesimo e provvede alle
-necessarie pubblicazioni;
+6
+
 4
 
+Cpv. modificato dal R 14.1.2026; in vigore dal 16.1.2026 - BU 2026, 3.
+
 705.210
+d)
 e)
 
+verifica l’adempimento dei requisiti e decide l’iscrizione dei tecnici riconosciuti nell’elenco di cui
+all’articolo 13 capoverso 3 della legge, cura la tenuta a giorno del medesimo e provvede alle
+necessarie pubblicazioni;
 coadiuva l’autorità cantonale nelle tematiche attinenti alla protezione antincendio e nei compiti
 di vigilanza di cui all’articolo 16 della legge per quanto attiene alla protezione antincendio.
 
@@ -350,12 +355,12 @@ combustibile
 *In caso di accensioni sporadiche la necessità di intervento è da concordare col proprietario, il suo
 rappresentante o l’usufruttuario dell’impianto.
 II Impianti a combustione professionali ed industriali
-Si fa riferimento a impianti che non ricadono sotto la precedente classificazione, come gli
-affumicatoi, le caldaie per la produzione di formaggi, i forni di pasticceria o di pizzeria, le caldaie a
-vapore, i forni per la smaltatura, gli essiccatoi, ecc.
 5
 
 705.210
+Si fa riferimento a impianti che non ricadono sotto la precedente classificazione, come gli
+affumicatoi, le caldaie per la produzione di formaggi, i forni di pasticceria o di pizzeria, le caldaie a
+vapore, i forni per la smaltatura, gli essiccatoi, ecc.
 Gli intervalli d’intervento devono essere concordati con la direzione dell’impresa e attuati almeno
 secondo la periodicità prevista alla cifra I.
 Allegato 2
