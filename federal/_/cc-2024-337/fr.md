@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/337"
 title: "Ordonnance du SEFRI du 5 juin 2024 sur la formation professionnelle initiale de maçonne AFP / maçon AFP"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/337/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-337-20260101-fr-xml.xml"
+version: "2026-01-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/337/20260116/fr/xml/fedlex-data-admin-ch-eli-cc-2024-337-20260116-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de maçonne AFP / maçon AFP
 
-du 5 juin 2024 (État le 1<sup>er</sup> janvier 2026)
+du 5 juin 2024 (État le 16 janvier 2026)
 
 | 51009 | Maçonne AFP / Maçon AFP Maurerin EBA / Maurer EBA Muratrice CFP / Muratore CFP |
 |---|---|
@@ -141,7 +141,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 | 1 | 3 | Préparation des travaux de construction confiés Aide aux travaux de construction Exécution des travaux de construction confiés | 12 |
 | 2 | 4 | Préparation des travaux de construction confiés Aide aux travaux de construction Exécution des travaux de construction confiés | 9 |
 | 2 | 5 | Préparation des travaux de construction confiés Aide aux travaux de construction Exécution des travaux de construction confiés Communication et collaboration avec différentes équipes sur le chantier | 12 |
-| Total | **57** |  |  |
+| Total | **57**.[^6] |  |  |
 
 <sup>3</sup> Aucun cours interentreprises ne doit avoir lieu durant le dernier semestre de la formation professionnelle initiale.
 
@@ -149,7 +149,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^6] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^7] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -254,7 +254,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 
 - 5. le point d’appréciation 2 du ch. 4 comprend un entretien professionnel d’une durée de 60 minutes, pondéré à hauteur de 10 %;
 
-b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^7] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^8] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
@@ -363,7 +363,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 14 septembre 2010 sur la formation professionnelle initiale d’aide-maçonne / aide-maçon avec attestation fédérale de formation professionnelle (AFP)[^9] est abrogée.
+L’ordonnance du SEFRI du 14 septembre 2010 sur la formation professionnelle initiale d’aide-maçonne / aide-maçon avec attestation fédérale de formation professionnelle (AFP)[^10] est abrogée.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -384,7 +384,8 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2025.
 [^3]: RS 822.115
 [^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
 [^5]: RS 412.101.241
-[^6]: Le plan de formation du 5 juin 2024 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^7]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
-[^8]: RS 412.101.241
-[^9]: [RO 2010 5379; 2014 2351; 2017 7331 ch. I 99 et II 99; 2024 156]
+[^6]: Erratum du 16 janv. 2026, ne concerne que le texte allemand (RO 2026 17).
+[^7]: Le plan de formation du 5 juin 2024 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^9]: RS 412.101.241
+[^10]: [RO 2010 5379; 2014 2351; 2017 7331 ch. I 99 et II 99; 2024 156]
