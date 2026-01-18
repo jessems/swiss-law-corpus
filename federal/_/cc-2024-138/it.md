@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/138"
 title: "Ordinanza della FINMA del 6 marzo 2024 sugli obblighi di pubblicazione delle banche e delle società di intermediazione mobiliare (OPub-FINMA)"
 short: "OPub-FINMA"
 lang: "it"
-version: "2025-10-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/138/20251014/it/xml/fedlex-data-admin-ch-eli-cc-2024-138-20251014-it-xml-1.xml"
+version: "2026-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/138/20260119/it/xml/fedlex-data-admin-ch-eli-cc-2024-138-20260119-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza della FINMA <br>sugli obblighi di pubblicazione delle banche e delle s
 
 (OPub-FINMA)
 
-del 6 marzo 2024 (Stato 14 ottobre 2025)
+del 6 marzo 2024 (Stato 19 gennaio 2026)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 
@@ -2934,7 +2934,7 @@ Le informazioni devono riferirsi alla fine dell’ultimo e del penultimo trimest
 | 27 | – Materie prime fisiche negoziate, compresi i metalli preziosi |  | n.a. | n.a. | n.a. |  |
 | 28 | – Attivi costituiti a titolo di copertura del margine iniziale per operazioni in derivati e di contributi ai fondi di garanzia di controparti centrali | n.a. |  |  |  |  |
 | 29 | – Crediti da operazioni in derivati | n.a. |  |  |  |  |
-| 30 | – Impegni da operazioni in derivati al netto delle garanzie depositate sotto forma di margini di variazione | n.a. |  |  |  |  |
+| 30 | – Impegni da operazioni in derivati prima della deduzione delle garanzie depositate sotto forma di margini di variazione | n.a. |  |  |  |  |
 | 31 | – Tutti gli attivi rimanenti |  |  |  |  |  |
 | 32 | Posizioni fuori bilancio | n.a. |  |  |  |  |
 | 33 | Totale dell’ammontare della RSF | n.a. | n.a. | n.a. | n.a. |  |
@@ -3048,7 +3048,7 @@ Allegato 4
   - 2.1 la composizione nonché la carriera pregressa e la formazione dei singoli membri dell’organo preposto all’alta direzione. I membri indipendenti devono essere indicati;
   - 2.2 l’organizzazione dell’organo preposto all’alta direzione, in particolare la composizione della presidenza e l’eventuale costituzione e composizione dei comitati;
   - 2.3 la composizione nonché la carriera pregressa e la formazione dei singoli membri della direzione;
-  - 2.4 l’orientamento strategico al rischio e il profilo di rischio dell’istituto come pure la valutazione della situazione di rischio da parte della direzione delle banche di rilevanza sistemica.
+  - 2.4 da parte delle banche di rilevanza sistemica: l’orientamento strategico al rischio, il profilo di rischio dell’istituto e la valutazione della situazione di rischio da parte della loro direzione.
 - 3
   Le banche delle categorie 1–3 devono pubblicare in via aggiuntiva le seguenti informazioni secondo l’allegato della direttiva di SIX Exchange Regulation SA del 29 giugno 2022<sup>[^31]</sup> concernente le informazioni sulla «corporate governance» (Direttiva SIX):
   - 3.1 la struttura del gruppo finanziario come pure degli azionisti importanti e di eventuali partecipazioni reciproche (punto 1 della Direttiva SIX);

@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/138"
 title: "Ordonnance de la FINMA du 6 mars 2024 sur les obligations des banques et des maisons de titres en matière de publication (OPub-FINMA)"
 short: "OPub-FINMA"
 lang: "fr"
-version: "2025-10-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/138/20251014/fr/xml/fedlex-data-admin-ch-eli-cc-2024-138-20251014-fr-xml-1.xml"
+version: "2026-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/138/20260119/fr/xml/fedlex-data-admin-ch-eli-cc-2024-138-20260119-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance de la FINMA<br>sur les obligations des banques et des maisons de titr
 
 (OPub-FINMA)
 
-du 6 mars 2024 (État le 14 octobre 2025)
+du 6 mars 2024 (État le 19 janvier 2026)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 
@@ -2463,7 +2463,7 @@ L’art. 17 n’est pas applicable.
 | [tab]1c | – Actifs portant intérêt |  |  |  |
 | [tab]1d | – Produit des dividendes |  |  |  |
 | 2 | Composante services (*services component*, SC) |  | n.a. | n.a. |
-| 2a | – Produit des opérations de commissions et des prestations de services |  |  |  |
+| [tab]2a | – Produit des opérations de commissions et des prestations de services |  |  |  |
 | [tab]2b | – Charge des opérations de commissions et des prestations de services |  |  |  |
 | [tab]2c | – Autres produits d’exploitation |  |  |  |
 | [tab]2d | – Autres charges d’exploitation |  |  |  |
@@ -2934,7 +2934,7 @@ Les données doivent se rapporter à la fin des dernier et avant-dernier trimest
 | 27 | – Matière premières physiques, y c. métaux précieux |  | n.a. | n.a. | n.a. |  |
 | 28 | – Actifs remis en qualité de marge initiale pour des opérations sur dérivés et à titre de contribution pour des fonds de défaillance de contreparties centrales | n.a. |  |  |  |  |
 | 29 | – Créances résultant d’opérations sur dérivés | n.a. |  |  |  |  |
-| 30 | – Engagements résultant d’opérations sur dérivés, après déduction des sûretés déposées sous forme de marges variables | n.a. |  |  |  |  |
+| 30 | – Engagements résultant d’opérations sur dérivés, avant déduction des sûretés déposées sous forme de marges variables | n.a. |  |  |  |  |
 | 31 | – Tous les actifs résiduels |  |  |  |  |  |
 | 32 | Positions hors bilan | n.a. |  |  |  |  |
 | 33 | Total du RSF | n.a. | n.a. | n.a. | n.a. |  |
@@ -3048,7 +3048,7 @@ Annexe 4
   - 2.1 la composition de l’organe responsable de la haute direction ainsi que le parcours professionnel et la formation de ses différents membres; les membres indépendants doivent être indiqués;
   - 2.2 l’organisation de l’organe responsable de la haute direction, notamment la présidence ainsi que la constitution éventuelle de comités et leur composition;
   - 2.3 la composition de la direction ainsi que le parcours professionnel et la formation de ses différents membres;
-  - 2.4 l’orientation stratégique en matière de risques et le profil de risque de la banque ainsi que l’évaluation de la situation en termes de risques par la direction des banques d’importance systémique.
+  - 2.4 par les banques d’importance systémique: l’orientation stratégique en matière de risques, le profil de risque de la banque et l’évaluation de la situation en termes de risques par leur direction.
 - 3
   Les banques des catégories 1 à 3 doivent publier en plus les informations suivantes selon l’annexe de la directive du 29 juin 2022 de SIX Exchange Regulation AG concernant les informations relatives à la *corporate governance* (directive SIX)[^31]:
   - 3.1 la structure du groupe financier ainsi que les actionnaires importants et les participations croisées éventuelles (ch. 1 de la directive SIX);
