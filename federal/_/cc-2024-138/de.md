@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/138"
 title: "Verordnung der FINMA vom 6. März 2024 über die Offenlegungspflichten der Banken und Wertpapierhäuser (OffV-FINMA)"
 short: "OffV-FINMA"
 lang: "de"
-version: "2025-10-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/138/20251014/de/xml/fedlex-data-admin-ch-eli-cc-2024-138-20251014-de-xml-1.xml"
+version: "2026-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/138/20260119/de/xml/fedlex-data-admin-ch-eli-cc-2024-138-20260119-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung der FINMA<br>über die Offenlegungspflichten der Banken und Wertpapie
 
 (OffV-FINMA)
 
-vom 6. März 2024 (Stand am 14. Oktober 2025)
+vom 6. März 2024 (Stand am 19. Januar 2026)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
 
@@ -2935,7 +2935,7 @@ Die Daten müssen sich auf das letzte und vorletzte Quartalsende beziehen und in
 | 27 | – Physisch gehandelte Rohstoffe, einschliesslich Edelmetalle |  | n.a. | n.a. | n.a. |  |
 | 28 | – Zur Deckung von Ersteinschusszahlungen bei Derivatgeschäften und Ausfallfonds von zentralen Gegenparteien hinterlegte Aktiven | n.a. |  |  |  |  |
 | 29 | – Forderungen aus Derivatgeschäften | n.a. |  |  |  |  |
-| 30 | – Verbindlichkeiten aus Derivatgeschäften, abzüglich der in Form von Nachschusszahlungen hinterlegten Sicherheiten | n.a. |  |  |  |  |
+| 30 | – Verbindlichkeiten aus Derivatgeschäften, vor Abzug der in Form von Nachschusszahlungen hinterlegten Sicherheiten | n.a. |  |  |  |  |
 | 31 | – Alle verbleibenden Aktiven |  |  |  |  |  |
 | 32 | Ausserbilanzpositionen | n.a. |  |  |  |  |
 | 33 | Total der RSF | n.a. | n.a. | n.a. | n.a. |  |
@@ -3049,7 +3049,7 @@ Anhang 4
   - 2.1 die Zusammensetzung sowie der berufliche Hintergrund und die Ausbildung der einzelnen Mitglieder des Oberleitungsorgans; die unabhängigen Mitglieder sind auszuweisen;
   - 2.2 die Organisation des Oberleitungsorgans, insbesondere die Besetzung des Präsidiums sowie die allfällige Konstituierung und Zusammensetzung von Ausschüssen;
   - 2.3 die Zusammensetzung sowie der berufliche Hintergrund und die Ausbildung der einzelnen Mitglieder der Geschäftsleitung;
-  - 2.4 die risikostrategische Ausrichtung und das Risikoprofil der Bank sowie, bei systemrelevanten Banken, die Einschätzung der Risikolage durch die Geschäftsleitung.
+  - 2.4 von systemrelevanten Banken: die risikostrategische Ausrichtung, das Risikoprofil der Bank und die Einschätzung der Risikolage durch die Geschäftsleitung.
 - 3
   Banken der Kategorien 1–3 müssen zusätzlich folgende Informationen nach dem Anhang zur Richtlinie vom 29. Juni 2022[^31] betreffend Informationen zur Corporate Governance (SIX-Richtlinie) der SIX Exchange Regulation AG publizieren:
   - 3.1 die Struktur der Finanzgruppe sowie bedeutende Aktionäre und allfällige Kreuzbeteiligungen (Ziff. 1 der SIX-Richtlinie);
