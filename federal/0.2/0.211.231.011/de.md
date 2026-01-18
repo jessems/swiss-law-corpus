@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/380"
 title: "Übereinkommen vom 19. Oktober 1996 über die Zuständigkeit, das anzuwendende Recht, die Anerkennung, Vollstreckung und Zusammenarbeit auf dem Gebiet der elterlichen Verantwortung und der Massnahmen zum Schutz von Kindern (Haager Kindesschutzübereinkommen, HKsÜ)"
 short: "HKsÜ"
 lang: "de"
-version: "2023-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20230530/de/xml/fedlex-data-admin-ch-eli-cc-2009-380-20230530-de-xml-2.xml"
+version: "2026-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20260119/de/xml/fedlex-data-admin-ch-eli-cc-2009-380-20260119-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -22,7 +22,7 @@ AS **2009** 3085; BBl **2007** 2595
 
 Abgeschlossen in Den Haag am 19. Oktober 1996 <br>Von der Bundesversammlung genehmigt am 21. Dezember 2007[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 27. März 2009 <br>In Kraft getreten für die Schweiz am 1. Juli 2009
 
-(Stand am 30. Mai 2023)
+(Stand am 19. Januar 2026)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 
@@ -551,15 +551,17 @@ Email: kindesschutz@bj.admin.ch
 
 www.bj.admin.ch/ > Gesellschaft > Internationaler Kindesschutz > Weitere Infos > Dokumente > Adressliste der Zentralen Behörden in der Schweiz
 
-Geltungsbereich am 30. Mai 2023
+Geltungsbereich am 19. Januar 2026
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien* | 18. Mai | 2006 B | 1. April | 2007 |
+| Argentinien* | 18. September | 2025 | 1. Januar | 2026 |
 | Armenien* | 1. März | 2007 B | 1. Mai | 2008 |
 | Australien | 29. April | 2003 | 1. August | 2003 |
 | Barbados | 11. Juli | 2019 B | 1. Mai | 2020 |
 | Belgien<sup>*</sup> | 28. Mai | 2014 | 1. September | 2014 |
+| Belize* | 12. Dezember | 2024 B | 1. Oktober | 2025 |
 | Bulgarien* | 8. März | 2006 B | 1. Februar | 2007 |
 | Costa Rica | 29. Oktober | 2020 B | 1. August | 2021 |
 | Dänemark<sup>*</sup> | 30. Juni | 2011 | 1. Oktober | 2011 |
@@ -567,6 +569,7 @@ Geltungsbereich am 30. Mai 2023
 | Deutschland* | 17. September | 2010 | 1. Januar | 2011 |
 | Dominikanische Republik | 14. Dezember | 2009 B | 1. Oktober | 2010 |
 | Ecuador | 5. November | 2002 B | 1. September | 2003 |
+| El Salvador* | 10. September | 2024 B | 1. Juli | 2025 |
 | Estland* | 6. August | 2002 B | 1. Juni | 2003 |
 | Fidschi* | 5. Juni | 2018 B | 1. April | 2019 |
 | Finnland* | 19. November | 2010 | 1. März | 2011 |
@@ -586,8 +589,9 @@ Geltungsbereich am 30. Mai 2023
 | Luxemburg* | 5. August | 2010 | 1. Dezember | 2010 |
 | Malta<sup>*</sup> | 24. Februar | 2011 B | 1. Januar | 2012 |
 | Marokko | 22. August | 2002 | 1. Dezember | 2002 |
+| Moldau* | 11. März | 2025 B | 1. Januar | 2026 |
 | Monaco | 14. Mai | 1997 | 1. Januar | 2002 |
-| Montenegro | 14. Februar | 2012 B | 1. Januar | 2013 |
+| Montenegro* | 14. Februar | 2012 | 1. Januar | 2013 |
 | Nicaragua* | 27. Februar | 2019 B | 1. Dezember | 2019 |
 | Niederlande* | 31. Januar | 2011 | 1. Mai | 2011 |
 | Curaçao | 31. Januar | 2011 | 1. Mai | 2011 |
@@ -613,7 +617,7 @@ Geltungsbereich am 30. Mai 2023
 | Vereinigtes Königreich<sup>*</sup> | 27. Juli | 2012 | 1. November | 2012 |
 | Gibraltar | 27. Juli | 2012 | 1. November | 2012 |
 | Zypern* | 21. Juli | 2010 | 1. November | 2010 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Niederländischen Regierung: www.overheid.nl > English > Treaty Database > 007396 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite des Aussenministeriums des Königreichs der Niederlande: <br> https://treatydatabase.overheid.nl/en/Treaty/Details/007396.html eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
