@@ -4,8 +4,8 @@ sr: "0.211.231.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/380"
 title: "Convenzione del 19 ottobre 1996 concernente la competenza, la legge applicabile, il riconoscimento, l'esecuzione e la cooperazione in materia di responsabilità genitoriale e di misure di protezione dei minori (Convenzione dell'Aia sulla protezione dei minori)"
 lang: "it"
-version: "2023-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20230530/it/xml/fedlex-data-admin-ch-eli-cc-2009-380-20230530-it-xml-2.xml"
+version: "2026-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20260119/it/xml/fedlex-data-admin-ch-eli-cc-2009-380-20260119-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,15 +19,9 @@ Convenzione<br>concernente la competenza, la legge applicabile, il riconosciment
 
 (Convenzione dell’Aia sulla protezione dei minori)
 
-Conclusa all’Aia il 19 ottobre 1996
+Conclusa all’Aia il 19 ottobre 1996<br>Approvata dall’Assemblea federale il 21 dicembre 2007[^1]<br>Ratificata dalla Svizzera con strumento depositato il 27 marzo 2009<br>Entrata in vigore per la Svizzera il 1° luglio 2009
 
-Approvata dall’Assemblea federale il 21 dicembre 2007[^1]
-
-Ratificata dalla Svizzera con strumento depositato il 27 marzo 2009
-
-Entrata in vigore per la Svizzera il 1° luglio 2009
-
-(Stato 30 maggio 2023)
+(Stato 19 gennaio 2026)
 
 Gli Stati firmatari della presente Convenzione,
 
@@ -556,16 +550,18 @@ Email: kindesschutz@bj.admin.ch
 
 www.bj.admin.ch > Società > Protezione internazionale dei minori > Info <br>complementari > Documenti > Lista di indirizzi delle Autorità centrali della <br>Svizzera
 
-Campo d’applicazione il 30 maggio 2023
+Campo d’applicazione il 19 gennaio 2026
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania* | 18 maggio | 2006 A | 1° aprile | 2007 |
+| Argentina* | 18 settembre | 2025 | 1° gennaio | 2026 |
 | Armenia* | 1° marzo | 2007 A | 1° maggio | 2008 |
 | Australia | 29 aprile | 2003 | 1° agosto | 2003 |
 | Austria* | 22 dicembre | 2010 | 1° aprile | 2011 |
 | Barbados | 11 luglio | 2019 A | 1° maggio | 2020 |
 | Belgio<sup>*</sup> | 28 maggio | 2014 | 1° settembre | 2014 |
+| Belize* | 12 dicembre | 2024 A | 1° ottobre | 2025 |
 | Bulgaria* | 8 marzo | 2006 A | 1° febbraio | 2007 |
 | Capo Verde | 4 ottobre | 2022 A | 1° agosto | 2023 |
 | Ceca, Repubblica* | 13 marzo | 2000 | 1° gennaio | 2002 |
@@ -577,6 +573,7 @@ Campo d’applicazione il 30 maggio 2023
 | Groenlandia | 22 aprile | 2016 | 1° luglio | 2016 |
 | Dominicana, Repubblica | 14 dicembre | 2009 A | 1° ottobre | 2010 |
 | Ecuador | 5 novembre | 2002 A | 1° settembre | 2003 |
+| El Salvador* | 10 settembre | 2024 A | 1° luglio | 2025 |
 | Estonia* | 6 agosto | 2002 A | 1° giugno | 2003 |
 | Figi<sup>*</sup> | 5 giugno | 2018 A | 1° aprile | 2019 |
 | Finlandia* | 19 novembre | 2010 | 1° marzo | 2011 |
@@ -594,8 +591,9 @@ Campo d’applicazione il 30 maggio 2023
 | Lussemburgo* | 5 agosto | 2010 | 1° dicembre | 2010 |
 | Malta<sup>*</sup> | 24 febbraio | 2011 A | 1° gennaio | 2012 |
 | Marocco | 22 agosto | 2002 | 1° dicembre | 2002 |
+| Moldova* | 11 marzo | 2025 A | 1° gennaio | 2026 |
 | Monaco | 14 maggio | 1997 | 1° gennaio | 2002 |
-| Montenegro | 14 febbraio | 2012 A | 1° gennaio | 2013 |
+| Montenegro* | 14 febbraio | 2012 | 1° gennaio | 2013 |
 | Nicaragua* | 27 febbraio | 2019 A | 1° dicembre | 2019 |
 | Norvegia<sup>*</sup> | 30 marzo | 2016 | 1° luglio | 2016 |
 | Paesi Bassi* | 31 gennaio | 2011 | 1° maggio | 2011 |
@@ -618,7 +616,7 @@ Campo d’applicazione il 30 maggio 2023
 | Ucraina* | 3 aprile | 2007 A | 1° febbraio | 2008 |
 | Ungheria* | 13 gennaio | 2006 | 1° maggio | 2006 |
 | Uruguay | 17 novembre | 2009 | 1° marzo | 2010 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi in inglese possono essere consultati sul sito Internet del Ministero degli Affari Esteri del Regno dei Paesi Bassi: https://treatydatabase.overheid.nl > English > Treaty Database oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi in inglese possono essere consultati sul sito Internet del Ministero degli Affari Esteri del Regno dei Paesi Bassi: https://treatydatabase.overheid.nl/en/Treaty/Details/007396.html oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
 
