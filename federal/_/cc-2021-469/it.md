@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/469"
 title: "Protocollo emendativo del 4 aprile 2014 della Convenzione concernente le infrazioni e taluni altri atti commessi a bordo di aeromobili"
 lang: "it"
-version: "2024-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/469/20240730/it/xml/fedlex-data-admin-ch-eli-cc-2021-469-20240730-it-xml-5.xml"
+version: "2026-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/469/20260120/it/xml/fedlex-data-admin-ch-eli-cc-2021-469-20260120-it-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Protocollo <br>emendativo della Convenzione concernente le infrazioni <br>e talu
 
 Concluso a Montreal il 4 aprile 2014<br>Approvato dall’Assemblea federale il 18 dicembre 2020[^1]<br>Strumento di adesione depositato dalla Svizzera il 10 giugno 2021<br>Entrato in vigore per la Svizzera il 1° agosto 2021
 
-(Stato 30 luglio 2024)
+(Stato 20 gennaio 2026)
 
 Gli Stati Parte del presente Protocollo,
 
@@ -219,7 +219,7 @@ Fatto a Montreal il quarto giorno di aprile dell’anno duemilaquattordici in li
 
 (Seguono le firme)
 
-Campo d’applicazione il 30 luglio 2024
+Campo d’applicazione il 20 gennaio 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -234,18 +234,21 @@ Campo d’applicazione il 30 luglio 2024
 | Cuba | 21 ottobre | 2020 A | 1° dicembre | 2020 |
 | Egitto | 19 giugno | 2017 A | 1° gennaio | 2020 |
 | Emirati Arabi Uniti | 7 marzo | 2023 | 1° maggio | 2023 |
+| Estonia | 28 ottobre | 2025 A | 1° dicembre | 2025 |
 | Finlandia | 28 giugno | 2021 | 1° agosto | 2021 |
 | Francia <sup>*</sup> | 25 marzo | 2021 | 1° maggio | 2021 |
 | Gabon | 1° dicembre | 2015 A | 1° gennaio | 2020 |
 | Gambia | 15 febbraio | 2021 A | 1° aprile | 2021 |
 | Ghana | 4 giugno | 2018 A | 1° gennaio | 2020 |
 | Giordania | 10 giugno | 2016 | 1° gennaio | 2020 |
+| Guinea Equatoriale | 13 novembre | 2024 A | 1° gennaio | 2025 |
 | Guyana | 10 giugno | 2016 A | 1° gennaio | 2020 |
 | Honduras | 23 agosto | 2021 A | 1° ottobre | 2021 |
 | Iraq | 23 luglio | 2024 A | 1° settembre | 2024 |
 | Kazakistan | 14 febbraio | 2019 A | 1° gennaio | 2020 |
 | Kenya | 7 ottobre | 2022 A | 1° dicembre | 2022 |
 | Kuwait | 11 dicembre | 2018 | 1° gennaio | 2020 |
+| Lettonia | 19 agosto | 2025 A | 1° ottobre | 2025 |
 | Lussemburgo | 19 novembre | 2021 A | 1° gennaio | 2022 |
 | Malaysia | 7 marzo | 2019 | 1° gennaio | 2020 |
 | Malta | 29 giugno | 2016 A | 1° gennaio | 2020 |
@@ -266,9 +269,12 @@ Campo d’applicazione il 30 luglio 2024
 | Ruanda | 9 dicembre | 2021 A | 1° febbraio | 2022 |
 | Russia | 17 agosto | 2021 A | 1° ottobre | 2021 |
 | Saint Kitts e Nevis | 5 ottobre | 2020 A | 1° dicembre | 2020 |
+| Santa Lucia | 24 settembre | 2025 A | 1° novembre | 2025 |
 | Senegal | 4 luglio | 2018 | 1° gennaio | 2020 |
 | Sierra Leone | 7 ottobre | 2022 | 1° dicembre | 2022 |
 | Singapore | 25 settembre | 2018 A | 1° gennaio | 2020 |
+| Somalia | 1° aprile | 2025 A | 1° giugno | 2025 |
+| Sudafrica | 25 settembre | 2025 | 1° novembre | 2025 |
 | Svizzera | 10 giugno | 2021 A | 1° agosto | 2021 |
 | Tunisia | 24 novembre | 2023 A | 1° gennaio | 2024 |
 | Turchia | 14 marzo | 2019 | 1° gennaio | 2020 |

@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/469"
 title: "Protokoll vom 4. April 2014 zur Änderung des Abkommens über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen"
 lang: "de"
-version: "2024-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/469/20240730/de/xml/fedlex-data-admin-ch-eli-cc-2021-469-20240730-de-xml-5.xml"
+version: "2026-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/469/20260120/de/xml/fedlex-data-admin-ch-eli-cc-2021-469-20260120-de-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Protokoll <br>zur Änderung des Abkommens über strafbare <br>und bestimmte ande
 
 Abgeschlossen in Montreal am 4. April 2014 <br>Von der Bundesversammlung genehmigt am 18. Dezember 2020[^1] <br>Beitrittsurkunde von der Schweiz hinterlegt am 10. Juni 2021 <br>In Kraft getreten für die Schweiz am 1. August 2021
 
-(Stand am 30. Juli 2024)
+(Stand am 20. Januar 2026)
 
 Die Vertragsstaaten dieses Protokolls –
 
@@ -219,17 +219,20 @@ Geschehen zu Montreal am vierten April zweitausendvierzehn in englischer, arabis
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 30. Juli 2024
+Geltungsbereich am 20. Januar 2026
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 19. Juni | 2017 B | 1. Januar | 2020 |
 | Angola | 4. Oktober | 2022 | 1. Dezember | 2022 |
+| Äquatorialguinea | 13. November | 2024 B | 1. Januar | 2025 |
 | Armenien | 17. Februar | 2022 B | 1. April | 2022 |
 | Aserbaidschan | 26. April | 2024 B | 1. Juni | 2024 |
+| Bahrain | 26. Februar | 2016 B | 1. Januar | 2020 |
 | Botsuana | 30. April | 2021 B | 1. Juni | 2021 |
 | Côte d’Ivoire | 31. Juli | 2017 | 1. Januar | 2020 |
 | Dominikanische Republik | 21. Juni | 2016 | 1. Januar | 2020 |
+| Estland | 28. Oktober | 2025 B | 1. Dezember | 2025 |
 | Finnland | 28. Juni | 2021 | 1. August | 2021 |
 | Frankreich* | 25. März | 2021 | 1. Mai | 2021 |
 | Gabun | 1. Dezember | 2015 B | 1. Januar | 2020 |
@@ -245,6 +248,7 @@ Geltungsbereich am 30. Juli 2024
 | Kongo (Brazzaville) | 5. Februar | 2015 | 1. Januar | 2020 |
 | Kuba | 21. Oktober | 2020 B | 1. Dezember | 2020 |
 | Kuwait | 11. Dezember | 2018 | 1. Januar | 2020 |
+| Lettland | 19. August | 2025 B | 1. Oktober | 2025 |
 | Luxemburg | 19. November | 2021 B | 1. Januar | 2022 |
 | Malaysia | 7. März | 2019 | 1. Januar | 2020 |
 | Malta | 29. Juni | 2016 B | 1. Januar | 2020 |
@@ -266,7 +270,10 @@ Geltungsbereich am 30. Juli 2024
 | Senegal | 4. Juli | 2018 | 1. Januar | 2020 |
 | Sierra Leone | 7. Oktober | 2022 | 1. Dezember | 2022 |
 | Singapur | 25. September | 2018 B | 1. Januar | 2020 |
+| Somalia | 1. April | 2025 B | 1. Juni | 2025 |
 | St. Kitts und Nevis | 5. Oktober | 2020 B | 1. Dezember | 2020 |
+| St. Lucia | 24. September | 2025 B | 1. November | 2025 |
+| Südafrika | 25. September | 2025 | 1. November | 2025 |
 | Tunesien | 24. November | 2023 B | 1. Januar | 2024 |
 | Türkei | 14. März | 2019 | 1. Januar | 2020 |
 | Uganda | 28. November | 2017 B | 1. Januar | 2020 |
