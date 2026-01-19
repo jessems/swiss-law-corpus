@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/469"
 title: "Protocole du 4 avril 2014 portant amendement de la Convention relative aux infractions et à certains autres actes survenant à bord des aéronefs"
 lang: "fr"
-version: "2024-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/469/20240730/fr/xml/fedlex-data-admin-ch-eli-cc-2021-469-20240730-fr-xml-5.xml"
+version: "2026-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/469/20260120/fr/xml/fedlex-data-admin-ch-eli-cc-2021-469-20260120-fr-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Protocole <br>portant amendement de la Convention relative <br>aux infractions e
 
 Conclu à Montréal le 4 avril 2014 <br>Approuvé par l’Assemblée fédérale le 18 décembre 2020[^1] <br>Instrument d’adhésion déposé par la Suisse le 10 juin 2021 <br>Entré en vigueur pour la Suisse le 1<sup>er</sup> août 2021
 
-(État le 30 juillet 2024)
+(État le 20 janvier 2026)
 
 Les États parties au présent Protocole,
 
@@ -219,10 +219,11 @@ Fait à Montréal le quatrième jour du mois d’avril de l’an deux mille quat
 
 (Suivent les signatures)
 
-Champ d’application le 30 juillet 2024
+Champ d’application le 20 janvier 2026
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
+| Afrique du Sud | 25 septembre | 2025 | 1<sup>er</sup> novembre | 2025 |
 | Angola | 4 octobre | 2022 | 1<sup>er</sup> décembre | 2022 |
 | Arménie | 17 février | 2022 A | 1<sup>er</sup> avril | 2022 |
 | Azerbaïdjan | 26 avril | 2024 A | 1<sup>er</sup> juin | 2024 |
@@ -234,11 +235,13 @@ Champ d’application le 30 juillet 2024
 | Cuba | 21 octobre | 2020 A | 1<sup>er</sup> décembre | 2020 |
 | Égypte | 19 juin | 2017 A | 1<sup>er</sup> janvier | 2020 |
 | Émirats arabes unis | 7 mars | 2023 | 1<sup>er</sup> mai | 2023 |
+| Estonie | 28 octobre | 2025 A | 1<sup>er</sup> décembre | 2025 |
 | Finlande | 28 juin | 2021 | 1<sup>er</sup> août | 2021 |
 | France* | 25 mars | 2021 | 1<sup>er</sup> mai | 2021 |
 | Gabon | 1<sup>er</sup> décembre | 2015 A | 1<sup>er</sup> janvier | 2020 |
 | Gambie | 15 février | 2021 A | 1<sup>er</sup> avril | 2021 |
 | Ghana | 4 juin | 2018 A | 1<sup>er</sup> janvier | 2020 |
+| Guinée équatoriale | 13 novembre | 2024 A | 1<sup>er</sup> janvier | 2025 |
 | Guyana | 10 juin | 2016 A | 1<sup>er</sup> janvier | 2020 |
 | Honduras | 23 août | 2021 A | 1<sup>er</sup> octobre | 2021 |
 | Hongrie | 14 novembre | 2023 A | 1<sup>er</sup> janvier | 2024 |
@@ -247,6 +250,7 @@ Champ d’application le 30 juillet 2024
 | Kazakhstan | 14 février | 2019 A | 1<sup>er</sup> janvier | 2020 |
 | Kenya | 7 octobre | 2022 A | 1<sup>er</sup> décembre | 2022 |
 | Koweït | 11 décembre | 2018 | 1<sup>er</sup> janvier | 2020 |
+| Lettonie | 19 août | 2025 A | 1<sup>er</sup> octobre | 2025 |
 | Luxembourg | 19 novembre | 2021 A | 1<sup>er</sup> janvier | 2022 |
 | Malaisie | 7 mars | 2019 | 1<sup>er</sup> janvier | 2020 |
 | Malte | 29 juin | 2016 A | 1<sup>er</sup> janvier | 2020 |
@@ -268,9 +272,11 @@ Champ d’application le 30 juillet 2024
 | Russie | 17 août | 2021 A | 1<sup>er</sup> octobre | 2021 |
 | Rwanda | 9 décembre | 2021 A | 1<sup>er</sup> février | 2022 |
 | Saint-Kitts-et-Nevis | 5 octobre | 2020 A | 1<sup>er</sup> décembre | 2020 |
+| Sainte-Lucie | 24 septembre | 2025 A | 1<sup>er</sup> novembre | 2025 |
 | Sénégal | 4 juillet | 2018 | 1<sup>er</sup> janvier | 2020 |
 | Sierra Leone | 7 octobre | 2022 | 1<sup>er</sup> décembre | 2022 |
 | Singapour | 25 septembre | 2018 A | 1<sup>er</sup> janvier | 2020 |
+| Somalie | 1<sup>er</sup> avril | 2025 A | 1<sup>er</sup> juin | 2025 |
 | Suisse | 10 juin | 2021 A | 1<sup>er</sup> août | 2021 |
 | Tunisie | 24 novembre | 2023 A | 1<sup>er</sup> janvier | 2024 |
 | Turquie | 14 mars | 2019 | 1<sup>er</sup> janvier | 2020 |
