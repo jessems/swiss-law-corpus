@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 15.01"
 title: "Règlement d'application de la loi sur la biodiversité"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/231848/fr"
+version: "2026-01-21"
+source: "https://www.lexfind.ch/tolv/258473/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31929"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 5 15.01: Règlement d'application de la loi sur la biodiversité (RBio)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 21 janvier 2026
 
 Règlement d'application de la loi
 sur la biodiversité
@@ -64,7 +64,7 @@ Nature en ville
 Art. 4
 Programme d'actions relatif à la nature en ville
 1 Sur la base de la stratégie cantonale de la biodiversité, du plan d’actions sectoriel visé à l’article 14 de la loi
-ainsi que de l'inventaire visé à l'article 16 de la loi, l’office cantonal (5) établit un programme d'actions et d'incitation
+ainsi que de l'inventaire visé à l'article 16 de la loi, l’office cantonal(5) établit un programme d'actions et d'incitation
 relatif à la nature en ville.
 2 Le programme d'actions, visant à organiser et mettre en œuvre des mesures en faveur de la nature en milieu
 urbain, est élaboré en coordination avec la commission.
@@ -229,9 +229,9 @@ règlement d'application de la loi sur le financement de la solidarité internat
 3 Pour le surplus, la procédure d'attribution des subventions ainsi que les décisions d'octroi sont régies par les
 dispositions du chapitre III du règlement d'application de la loi sur le financement de la solidarité internationale,
 du 19 juin 2002.
-4 Au besoin, l’office cantonal peut fournir son expertise au service de la solidarité internationale du département
-des finances, des ressources humaines et des affaires extérieures (8) dans l'évaluation des demandes instruites
-par ce dernier.(7)
+4 Au besoin, l’office cantonal peut fournir son expertise à la direction des affaires internationales (9) du
+département des finances, des ressources humaines et des affaires extérieures (8) dans l'évaluation des
+demandes instruites par cette dernière.(7)
 
 Chapitre VII
 
@@ -261,6 +261,8 @@ phr. 1, 7/1, 9/2, 10/1, 11/1, 12/1, 14/1,
 6. a. : 17/2 (d. : 17/3 >> 17/2)
 7. n.t. : 20/4
 8. n.t. : rectification selon 7C/1, B 2 05
+(20/4)
+9. n.t. : rectification selon 7C/1, B 2 05
 (20/4)
 
 Date
@@ -296,5 +298,9 @@ vigueur
 29.01.2020
 17.10.2020
 29.08.2023
+
+21.01.2026
+
+21.01.2026
 
 Source SILGENEVE PUBLIC, 4
