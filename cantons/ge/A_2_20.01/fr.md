@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/258064/fr"
+version: "2026-01-21"
+source: "https://www.lexfind.ch/tolv/258471/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2026
+Dernières modifications au 21 janvier 2026
 
 Règlement sur les commissions
 officielles
@@ -66,16 +66,15 @@ i) la commission de formation professionnelle services et hôtellerie / restaura
 j) la commission de formation professionnelle nature et environnement;
 k) la commission de formation professionnelle santé et social;
 l) la commission de formation professionnelle technique;
-m) la commission d'examen pour l'obtention du brevet professionnel de clerc;
-n) la commission de l’enfance, de la jeunesse et du soutien à la parentalité; (59)
-o) la commission pluridisciplinaire de recommandation sur les mesures de pédagogie spécialisée. (60)
+m) la commission de l’enfance, de la jeunesse et du soutien à la parentalité; (84)
+n) la commission pluridisciplinaire de recommandation sur les mesures de pédagogie spécialisée. (84)
 Art. 4(70)
 Département des institutions et du numérique
 Dépendent du département des institutions et du numérique :
+a) l’instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions;
 Source SILGENEVE PUBLIC, 1
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
-a) l’instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions;
 b) la commission consultative de sécurité municipale;
 c) la commission d'évaluation de la dangerosité;
 d) la commission de la protection de la population;
@@ -693,6 +692,7 @@ n.t. : 25/4, 28/3
 n.t. : 7 (note), 7 phr. 1;
 a. : 5/i, 5/j, 5/k, 5/l, 5/hh (d. : 5/m-jj >> 5/iee)
 83. a. : 6/d (d. : 6/e-p >> 6/d-o)
+84. a. : 3/m (d. : 3/n-o >> 3/m-n)
 
 17.10.2018
 28.11.2018
@@ -781,7 +781,9 @@ a. : 5/i, 5/j, 5/k, 5/l, 5/hh (d. : 5/m-jj >> 5/iee)
 31.10.2025
 
 26.11.2025
+14.01.2026
 
 03.12.2025
+21.01.2026
 
 Source SILGENEVE PUBLIC, 9
