@@ -4,8 +4,8 @@ sr: "0.972.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/389"
 title: "Statuts du 29 juin 2015 de la Banque asiatique d'investissement dans les infrastructures (avec annexes)"
 lang: "fr"
-version: "2023-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20231024/fr/xml/fedlex-data-admin-ch-eli-cc-2016-389-20231024-fr-xml-2.xml"
+version: "2026-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20260122/fr/xml/fedlex-data-admin-ch-eli-cc-2016-389-20260122-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 25 avril 2016
 
 Entrés en vigueur pour la Suisse le 25 avril 2016
 
-(État le 24 octobre 2023)
+(État le 22 janvier 2026)
 
 Les pays au nom desquels est signé le présent Accord,
 
@@ -215,7 +215,7 @@ Les opérations de la Banque sont réalisées conformément aux principes énonc
 
 ###### Art. 16 Pouvoirs généraux
 
-Outre les pouvoirs spécifiés par ailleurs dans le présent Accord, la Banque dispose des pouvoirs énoncés ci-après.
+Outre les pouvoirs spécifiés par ailleurs dans le présent Accord, la Banque dispose des pouvoirs énoncés ci-après:
 
 - 1. La Banque peut, par emprunt ou par d’autres moyens, lever des fonds dans les pays membres ou ailleurs conformément aux dispositions légales pertinentes.
 - 2. La Banque peut acquérir et vendre les titres qu’elle a émis ou garantis ou dans lesquels elle a investi.
@@ -299,7 +299,7 @@ Le Conseil des gouverneurs peut déléguer au Conseil d’administration tout ou
 - (v) d’élire les administrateurs de la Banque et de déterminer les frais à rembourser aux administrateurs et administrateurs suppléants et leur rémunération éventuelle conformément à l’art. 25, par. 6;
 - (vi) d’élire le président, de le suspendre ou de le relever de ses fonctions et de déterminer sa rémunération et les autres conditions d’exercice de ses fonctions;
 - (vii) d’approuver, après examen du rapport des commissaires aux comptes, le bilan général et le compte de profits et pertes de la Banque;
-- [tab] (viii) de déterminer le montant des réserves ainsi que l’affectation et la répartition des bénéfices nets de la Banque;
+- (viii) de déterminer le montant des réserves ainsi que l’affectation et la répartition des bénéfices nets de la Banque;
 - (ix) de modifier le présent Accord;
 - (x) de décider de mettre fin aux opérations de la Banque et d’en répartir les actifs; et
 - (xi) d’exercer les autres pouvoirs expressément conférés par le présent Accord au Conseil des gouverneurs.
@@ -772,15 +772,17 @@ Le Conseil des gouverneurs définit les règles d’organisation de chaque élec
 
 10. *Privilèges de membre fondateur.* La désignation et le vote des gouverneurs au profit des administrateurs, ainsi que la désignation des administrateurs suppléants par les administrateurs, respectent le principe selon lequel chaque membre fondateur a le privilège de désigner l’administrateur ou un administrateur suppléant de sa circonscription à titre permanent ou sur une base tournante.
 
-Champ d’application le 24 octobre 2023
+Champ d’application le 22 janvier 2026
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 13 octobre | 2017 A | 13 octobre | 2017 |
+| Afrique du Sud | 24 novembre | 2023 | 24 novembre | 2023 |
 | Algérie | 27 décembre | 2019 A | 27 décembre | 2019 |
 | Allemagne* | 21 décembre | 2015 | 25 décembre | 2015 |
 | Arabie Saoudite | 19 février | 2016 | 19 février | 2016 |
 | Argentine | 30 mars | 2021 A | 30 mars | 2021 |
+| Arménie | 4 septembre | 2025 A | 4 septembre | 2025 |
 | Australie | 10 novembre | 2015 | 25 décembre | 2015 |
 | Autriche | 3 décembre | 2015 | 25 décembre | 2015 |
 | Azerbaïdjan | 24 juin | 2016 | 24 juin | 2016 |
@@ -801,7 +803,9 @@ Champ d’application le 24 octobre 2023
 | Côte d’Ivoire | 26 février | 2020 A | 26 février | 2020 |
 | Croatie | 17 décembre | 2021 A | 17 décembre | 2021 |
 | Danemark | 15 janvier | 2016 | 15 janvier | 2016 |
+| Djibouti | 5 septembre | 2024 A | 5 septembre | 2024 |
 | Égypte | 4 août | 2016 | 4 août | 2016 |
+| El Salvador | 10 février | 2025 A | 10 février | 2025 |
 | Émirats arabes unis | 15 janvier | 2016 | 15 janvier | 2016 |
 | Équateur | 1<sup>er</sup> novembre | 2019 A | 1<sup>er</sup> novembre | 2019 |
 | Espagne | 19 décembre | 2017 | 19 décembre | 2017 |
@@ -815,6 +819,7 @@ Champ d’application le 24 octobre 2023
 | Guinée | 12 juillet | 2019 A | 12 juillet | 2019 |
 | Hongrie | 16 juin | 2017 A | 16 juin | 2017 |
 | Îles Cook | 1<sup>er</sup> juin | 2020 A | 1<sup>er</sup> juin | 2020 |
+| Îles Salomon | 9 juin | 2025 A | 9 juin | 2025 |
 | Inde | 11 janvier | 2016 | 11 janvier | 2016 |
 | Indonésie | 14 janvier | 2016 | 14 janvier | 2016 |
 | Iran | 16 janvier | 2017 | 16 janvier | 2017 |
@@ -825,7 +830,9 @@ Champ d’application le 24 octobre 2023
 | Italie | 13 juillet | 2016 | 13 juillet | 2016 |
 | Jordanie | 25 décembre | 2015 | 25 décembre | 2015 |
 | Kazakhstan | 18 avril | 2016 | 18 avril | 2016 |
+| Kenya | 4 septembre | 2024 A | 4 septembre | 2024 |
 | Kirghizistan | 11 avril | 2016 | 11 avril | 2016 |
+| Koweït | 26 mai | 2025 | 26 mai | 2025 |
 | Laos | 15 janvier | 2016 | 15 janvier | 2016 |
 | Libéria | 4 janvier | 2021 A | 4 janvier | 2021 |
 | Libye | 12 septembre | 2023 A | 12 septembre | 2023 |
@@ -835,14 +842,17 @@ Champ d’application le 24 octobre 2023
 | Maldives | 4 janvier | 2016 | 4 janvier | 2016 |
 | Malte | 7 janvier | 2016 | 7 janvier | 2016 |
 | Maroc | 4 mai | 2022 A | 4 mai | 2022 |
+| Mauritanie | 24 juin | 2025 A | 24 juin | 2025 |
 | Mongolie | 27 novembre | 2015 | 25 décembre | 2015 |
 | Myanmar | 1<sup>er</sup> juillet | 2015 | 25 décembre | 2015 |
+| Nauru | 28 février | 2025 A | 28 février | 2025 |
 | Népal | 13 janvier | 2016 | 13 janvier | 2016 |
 | Norvège | 22 décembre | 2015 | 25 décembre | 2015 |
 | Nouvelle-Zélande | 7 décembre | 2015 | 25 décembre | 2015 |
 | Oman | 21 juin | 2016 | 21 juin | 2016 |
 | Ouzbékistan | 30 novembre | 2016 | 30 novembre | 2016 |
 | Pakistan | 22 décembre | 2015 | 25 décembre | 2015 |
+| Papouasie-Nouvelle-Guinée | 13 mai | 2024 A | 13 mai | 2024 |
 | Pays-Bas* | 16 décembre | 2015 | 25 décembre | 2015 |
 | Pérou | 14 janvier | 2022 A | 14 janvier | 2022 |
 | Philippines | 28 décembre | 2016 | 28 décembre | 2016 |
@@ -854,6 +864,7 @@ Champ d’application le 24 octobre 2023
 | Russie | 28 décembre | 2015 | 28 décembre | 2015 |
 | Rwanda | 16 avril | 2020 A | 16 avril | 2020 |
 | Samoa | 3 avril | 2018 A | 3 avril | 2018 |
+| Sénégal | 22 décembre | 2025 A | 22 décembre | 2025 |
 | Serbie | 15 août | 2019 A | 15 août | 2019 |
 | Singapour | 10 septembre | 2015 | 25 décembre | 2015 |
 | Soudan | 13 septembre | 2018 A | 13 septembre | 2018 |
@@ -861,8 +872,10 @@ Champ d’application le 24 octobre 2023
 | Suède* | 23 juin | 2016 | 23 juin | 2016 |
 | Suisse* | 25 avril | 2016 | 25 avril | 2016 |
 | Tadjikistan | 16 janvier | 2016 | 16 janvier | 2016 |
+| Tanzanie | 14 octobre | 2025 A | 14 octobre | 2025 |
 | Thaïlande* | 20 juin | 2016 | 20 juin | 2016 |
 | Timor-Leste | 22 novembre | 2017 A | 22 novembre | 2017 |
+| Togo | 19 décembre | 2023 A | 19 décembre | 2023 |
 | Tonga | 5 janveir | 2021 A | 5 janvier | 2021 |
 | Tunisie | 29 avril | 2022 A | 29 avril | 2022 |
 | Turquie | 15 janvier | 2016 | 15 janvier | 2016 |

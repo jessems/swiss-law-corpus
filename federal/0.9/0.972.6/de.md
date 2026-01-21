@@ -4,8 +4,8 @@ sr: "0.972.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/389"
 title: "Übereinkommen vom 29. Juni 2015 Asiatische Infrastruktur-Investitionsbank (mit Anhängen)"
 lang: "de"
-version: "2023-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20231024/de/xml/fedlex-data-admin-ch-eli-cc-2016-389-20231024-de-xml-2.xml"
+version: "2026-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20260122/de/xml/fedlex-data-admin-ch-eli-cc-2016-389-20260122-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 25. April 2016
 
 In Kraft getreten für die Schweiz am 25. April 2016
 
-(Stand am 24. Oktober 2023)
+(Stand am 22. Januar 2026)
 
 Die Staaten, in deren Namen dieses Übereinkommen unterzeichnet wird,
 
@@ -772,7 +772,7 @@ Der Gouverneursrat legt nach Massgabe der folgenden Bestimmungen Vorschriften f�
 
 10. *Vorrecht der Gründungsmitglieder.* Die Verfahren zur Kandidatenaufstellung und Abstimmung durch die Gouverneure bei der Direktorenwahl und zur Ernennung Stellvertretender Direktoren durch die Direktoren gelten vorbehaltlich des Grundsatzes, dass jedes Gründungsmitglied das Vorrecht besitzt, den Direktor beziehungsweise Stellvertretenden Direktor in seiner Stimmrechtsgruppe dauerhaft oder rotierend zu bestimmen.
 
-Geltungsbereich am 24. Oktober 2023
+Geltungsbereich am 22. Januar 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -780,6 +780,7 @@ Geltungsbereich am 24. Oktober 2023
 | Ägypten | 4. August | 2016 | 4. August | 2016 |
 | Algerien | 27. Dezember | 2019 B | 27. Dezember | 2019 |
 | Argentinien | 30. März | 2021 B | 30. März | 2021 |
+| Armenien | 4. September | 2025 B | 4. September | 2025 |
 | Aserbaidschan | 24. Juni | 2016 | 24. Juni | 2016 |
 | Äthiopien | 13. Mai | 2017 B | 13. Mai | 2017 |
 | Australien | 10. November | 2015 | 25. Dezember | 2015 |
@@ -797,7 +798,9 @@ Geltungsbereich am 24. Oktober 2023
 | Côte d’Ivoire | 26. Februar | 2020 B | 26. Februar | 2020 |
 | Deutschland* | 21. Dezember | 2015 | 25. Dezember | 2015 |
 | Dänemark | 15. Januar | 2016 | 15. Januar | 2016 |
+| Dschibuti | 5. September | 2024 B | 5. September | 2024 |
 | Ecuador | 1. November | 2019 B | 1. November | 2019 |
+| El Salvador | 10. Februar | 2025 B | 10. Februar | 2025 |
 | Fidschi | 11. Dezember | 2017 B | 11. Dezember | 2017 |
 | Finnland | 7. Januar | 2016 | 7. Januar | 2016 |
 | Frankreich | 16. Juni | 2016 | 16. Juni | 2016 |
@@ -818,9 +821,11 @@ Geltungsbereich am 24. Oktober 2023
 | Kanada | 19. März | 2018 B | 19. März | 2018 |
 | Kasachstan | 18. April | 2016 | 18. April | 2016 |
 | Katar | 24. Juni | 2016 | 24. Juni | 2016 |
+| Kenia | 4. September | 2024 B | 4. September | 2024 |
 | Kirgisistan | 11. April | 2016 | 11. April | 2016 |
 | Korea (Süd-) | 11. Dezember | 2015 | 25. Dezember | 2015 |
 | Kroatien | 17. Dezember | 2021 B | 17. Dezember | 2021 |
+| Kuwait | 26. Mai | 2025 | 26. Mai | 2025 |
 | Laos | 15. Januar | 2016 | 15. Januar | 2016 |
 | Liberia | 4. Januar | 2021 B | 4. Januar | 2021 |
 | Libyen | 12. September | 2023 B | 12. September | 2023 |
@@ -830,8 +835,10 @@ Geltungsbereich am 24. Oktober 2023
 | Malediven | 4. Januar | 2016 | 4. Januar | 2016 |
 | Malta | 7. Januar | 2016 | 7. Januar | 2016 |
 | Marokko | 4. Mai | 2022 B | 4. Mai | 2022 |
+| Mauretanien | 24. Juni | 2025 B | 24. Juni | 2025 |
 | Mongolei | 27. November | 2015 | 25. Dezember | 2015 |
 | Myanmar | 1. Juli | 2015 | 25. Dezember | 2015 |
+| Nauru | 28. Februar | 2025 B | 28. Februar | 2025 |
 | Nepal | 13. Januar | 2016 | 13. Januar | 2016 |
 | Neuseeland | 7. Dezember | 2015 | 25. Dezember | 2015 |
 | Niederlande<sup>*</sup> | 16. Dezember | 2015 | 25. Dezember | 2015 |
@@ -839,6 +846,7 @@ Geltungsbereich am 24. Oktober 2023
 | Oman | 21. Juni | 2016 | 21. Juni | 2016 |
 | Österreich | 3. Dezember | 2015 | 25. Dezember | 2015 |
 | Pakistan | 22. Dezember | 2015 | 25. Dezember | 2015 |
+| Papua-Neuguinea | 13. Mai | 2024 B | 13. Mai | 2024 |
 | Peru | 14. Januar | 2022 B | 14. Januar | 2022 |
 | Philippinen | 28. Dezember | 2016 | 28. Dezember | 2016 |
 | Polen | 15. Juni | 2016 | 15. Juni | 2016 |
@@ -846,18 +854,23 @@ Geltungsbereich am 24. Oktober 2023
 | Ruanda | 16. April | 2020 B | 16. April | 2020 |
 | Rumänien | 28. Dezember | 2018 B | 28. Dezember | 2018 |
 | Russland | 28. Dezember | 2015 | 28. Dezember | 2015 |
+| Salomoninseln | 9. Juni | 2025 B | 9. Juni | 2025 |
 | Samoa | 3. April | 2018 B | 3. April | 2018 |
 | Saudi-Arabien | 19. Februar | 2016 | 19. Februar | 2016 |
 | Schweden* | 23. Juni | 2016 | 23. Juni | 2016 |
 | Schweiz* | 25. April | 2016 | 25. April | 2016 |
+| Senegal | 22. Dezember | 2025 B | 22. Dezember | 2025 |
 | Serbien | 15. August | 2019 B | 15. August | 2019 |
 | Singapur | 10. September | 2015 | 25. Dezember | 2015 |
 | Spanien | 19. Dezember | 2017 | 19. Dezember | 2017 |
 | Sri Lanka | 22. Juni | 2016 | 22. Juni | 2016 |
+| Südafrika | 24. November | 2023 | 24. November | 2023 |
 | Sudan | 13. September | 2018 B | 13. September | 2018 |
 | Tadschikistan | 16. Januar | 2016 | 16. Januar | 2016 |
+| Tansania | 14. Oktober | 2025 B | 14. Oktober | 2025 |
 | Thailand* | 20. Juni | 2016 | 20. Juni | 2016 |
 | Timor-Leste | 22. November | 2017 B | 22. November | 2017 |
+| Togo | 19. Dezember | 2023 B | 19. Dezember | 2023 |
 | Tonga | 5. Januar | 2021 B | 5. Januar | 2021 |
 | Tunesien | 29. April | 2022 B | 29. April | 2022 |
 | Türkei | 15. Januar | 2016 | 15. Januar | 2016 |
