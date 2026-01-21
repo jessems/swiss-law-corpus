@@ -4,8 +4,8 @@ sr: "0.972.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/389"
 title: "Statuto del 29 giugno 2015 Banca asiatica d'investimento per le infrastrutture (con all.)"
 lang: "it"
-version: "2023-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20231024/it/xml/fedlex-data-admin-ch-eli-cc-2016-389-20231024-it-xml-2.xml"
+version: "2026-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20260122/it/xml/fedlex-data-admin-ch-eli-cc-2016-389-20260122-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Statuto<br>Banca asiatica d’investimento per le infrastrutture
 
 Concluso a Pechino il 29 giugno 2015<br>Approvato dall’Assemblea federale il 18 dicembre 2015[^1]<br>Strumento di ratifica depositato dalla Svizzera il 25 aprile 2016<br>Entrato in vigore per la Svizzera il 25 aprile 2016
 
-(Stato 24 ottobre 2023)
+(Stato 22 gennaio 2026)
 
 Gli Stati a nome dei quali è firmato il presente Accordo,
 
@@ -766,14 +766,15 @@ Il Consiglio dei Governatori definisce le regole per l’organizzazione di ogni 
 
 10. *Privilegi dei membri fondatori.* La designazione e la votazione degli Amministratori da parte dei Governatori nonché la nomina degli Amministratori supplenti da parte degli Amministratori rispettano il principio secondo cui ogni membro fondatore ha il privilegio di designare l’Amministratore o un Amministratore supplente della sua circoscrizione a titolo permanente o a rotazione.
 
-Campo d’applicazione il 24 ottobre 2023
+Campo d’applicazione il 22 gennaio 2026
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 13 ottobre | 2017 A | 13 ottobre | 2017 |
 | Algeria | 27 dicembre | 2019 A | 27 dicembre | 2019 |
 | Arabia Saudita | 19 febbraio | 2016 | 19 febbraio | 2016 |
 | Argentina | 30 marzo | 2021 A | 30 marzo | 2021 |
+| Armenia | 4 settembre | 2025 A | 4 settembre | 2025 |
 | Australia | 10 novembre | 2015 | 25 dicembre | 2015 |
 | Austria | 3 dicembre | 2015 | 25 dicembre | 2015 |
 | Azerbaigian | 24 giugno | 2016 | 24 giugno | 2016 |
@@ -797,6 +798,7 @@ Campo d’applicazione il 24 ottobre 2023
 | Danimarca | 15 gennaio | 2016 | 15 gennaio | 2016 |
 | Ecuador | 1° novembre | 2019 A | 1° novembre | 2019 |
 | Egitto | 4 agosto | 2016 | 4 agosto | 2016 |
+| El Salvador | 10 febbraio | 2025 A | 10 febbraio | 2025 |
 | Emirati Arabi Uniti | 15 gennaio | 2016 | 15 gennaio | 2016 |
 | Etiopia | 13 maggio | 2017 A | 13 maggio | 2017 |
 | Figi | 11 dicembre | 2017 A | 11 dicembre | 2017 |
@@ -806,6 +808,7 @@ Campo d’applicazione il 24 ottobre 2023
 | Georgia | 14 dicembre | 2015 | 25 dicembre | 2015 |
 | Germania* | 21 dicembre | 2015 | 25 dicembre | 2015 |
 | Ghana | 21 febbraio | 2020 A | 21 febbraio | 2020 |
+| Gibuti | 5 settembre | 2024 A | 5 settembre | 2024 |
 | Giordania | 25 dicembre | 2015 | 25 dicembre | 2015 |
 | Grecia | 20 agosto | 2019 A | 20 agosto | 2019 |
 | Guinea | 12 luglio | 2019 A | 12 luglio | 2019 |
@@ -815,10 +818,13 @@ Campo d’applicazione il 24 ottobre 2023
 | Iraq | 4 agosto | 2022 A | 4 agosto | 2022 |
 | Irlanda | 23 ottobre | 2017 A | 23 ottobre | 2017 |
 | Islanda | 4 marzo | 2016 | 4 marzo | 2016 |
+| Isole Salomone | 9 giugno | 2025 A | 9 giugno | 2025 |
 | Israele | 15 gennaio | 2016 | 15 gennaio | 2016 |
 | Italia | 13 luglio | 2016 | 13 luglio | 2016 |
 | Kazakstan | 18 aprile | 2016 | 18 aprile | 2016 |
+| Kenya | 4 settembre | 2024 A | 4 settembre | 2024 |
 | Kirghizistan | 11 aprile | 2016 | 11 aprile | 2016 |
+| Kuwait | 26 maggio | 2025 | 26 maggio | 2025 |
 | Laos | 15 gennaio | 2016 | 15 gennaio | 2016 |
 | Liberia | 4 gennaio | 2021 A | 4 gennaio | 2021 |
 | Libia | 12 settembre | 2023 A | 12 settembre | 2023 |
@@ -828,14 +834,17 @@ Campo d’applicazione il 24 ottobre 2023
 | Maldive | 4 gennaio | 2016 | 4 gennaio | 2016 |
 | Malta | 7 gennaio | 2016 | 7 gennaio | 2016 |
 | Marocco | 4 maggio | 2022 A | 4 maggio | 2022 |
+| Mauritania | 24 giugno | 2025 A | 24 giugno | 2025 |
 | Mongolia | 27 novembre | 2015 | 25 dicembre | 2015 |
 | Myanmar | 1° luglio | 2015 | 25 dicembre | 2015 |
+| Nauru | 28 febbraio | 2025 A | 28 febbraio | 2025 |
 | Nepal | 13 gennaio | 2016 | 13 gennaio | 2016 |
 | Norvegia | 22 dicembre | 2015 | 25 dicembre | 2015 |
 | Nuova Zelanda | 7 dicembre | 2015 | 25 dicembre | 2015 |
 | Oman | 21 giugno | 2016 | 21 giugno | 2016 |
 | Paesi Bassi* | 16 dicembre | 2015 | 25 dicembre | 2015 |
 | Pakistan | 22 dicembre | 2015 | 25 dicembre | 2015 |
+| Papua Nuova Guinea | 13 maggio | 2024 A | 13 maggio | 2024 |
 | Perù | 14 gennaio | 2022 A | 14 gennaio | 2022 |
 | Polonia | 15 giugno | 2016 | 15 giugno | 2016 |
 | Portogallo | 8 febbraio | 2017 | 8 febbraio | 2017 |
@@ -845,16 +854,20 @@ Campo d’applicazione il 24 ottobre 2023
 | Ruanda | 16 aprile | 2020 A | 16 aprile | 2020 |
 | Russia | 28 dicembre | 2015 | 28 dicembre | 2015 |
 | Samoa | 3 aprile | 2018 A | 3 aprile | 2018 |
+| Senegal | 22 dicembre | 2025 A | 22 dicembre | 2025 |
 | Serbia | 15 agosto | 2019 A | 15 agosto | 2019 |
 | Singapore | 10 settembre | 2015 | 25 dicembre | 2015 |
 | Spagna | 19 dicembre | 2017 | 19 dicembre | 2017 |
 | Sri Lanka | 22 giugno | 2016 | 22 giugno | 2016 |
+| Sudafrica | 24 novembre | 2023 | 24 novembre | 2023 |
 | Sudan | 13 settembre | 2018 A | 13 settembre | 2018 |
 | Svezia* | 23 giugno | 2016 | 23 giugno | 2016 |
 | Svizzera* | 25 aprile | 2016 | 25 aprile | 2016 |
 | Tagikistan | 16 gennaio | 2016 | 16 gennaio | 2016 |
+| Tanzania | 14 ottobre | 2025 A | 14 ottobre | 2025 |
 | Thailandia* | 20 giugno | 2016 | 20 giugno | 2016 |
 | Timor Est | 22 novembre | 2017 A | 22 novembre | 2017 |
+| Togo | 19 dicembre | 2023 A | 19 dicembre | 2023 |
 | Tonga | 5 gennaio | 2021 A | 5 gennaio | 2021 |
 | Tunisia | 29 aprile | 2022 A | 29 aprile | 2022 |
 | Turchia | 15 gennaio | 2016 | 15 gennaio | 2016 |
