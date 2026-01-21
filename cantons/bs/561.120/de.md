@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "561.120"
 title: "Verordnung über die Verwendung von Geldern aus dem Swisslos-Fonds"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/561.120/versions/5132/show_as_json"
+version: "2026-01-22"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/561.120/versions/6752/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3678"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Verwendung von Geldern aus dem Swisslos-Fonds
 
 (Swisslos-Fonds-Verordnung)
 
-Vom 19. August 2014 (Stand 1. Januar 2021)
+Vom 19. August 2014 (Stand 22. Januar 2026)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### § 2
 
-<sup>1</sup> Aus dem Swisslos-Fonds werden Beiträge ausschliesslich für gemeinnützige oder wohltätige Zwecke im sozialen, kulturellen oder sportlichen Bereich ausgerichtet. Dabei wird die Jugendkultur angemessen berücksichtigt. Es werden keine Beiträge zur Erfüllung einer zwingenden öffentlich-rechtlichen Verpflichtung gewährt.
+<sup>1</sup> Aus dem Swisslos-Fonds werden Beiträge ausschliesslich für gemeinnützige oder wohltätige Zwecke, namentlich im sozialen, kulturellen oder sportlichen Bereich, ausgerichtet. Dabei wird die Jugendkultur angemessen berücksichtigt. Es werden keine Beiträge zur Erfüllung einer zwingenden öffentlich-rechtlichen Verpflichtung gewährt. \*
 
 <sup>2</sup> Auf Beiträge aus dem Swisslos-Fonds besteht kein Rechtsanspruch. Dies gilt auch bezüglich einer früheren Beitragsgewährung oder bei Kürzung anderer, namentlich staatlicher Mittel.
 
@@ -61,7 +61,7 @@ beschliesst:
 
 - a) Politische Parteien, Wahl- und Abstimmungskomitees sowie jegliche sonstigen politischen Aktivitäten;
 - b) Institutionen, die vom Kanton bereits mitfinanziert werden, wenn das zu unterstützende Projekt Bestandteil einer gemäss Leistungsvereinbarung zu erbringenden Leistung ist;
-- c) Tagungen, Kongresse, Konferenzen, Seminare, Workshops und ähnliche Anlässe;
+- c) \* Tagungen, Kongresse, Konferenzen, Seminare, Workshops und ähnliche Anlässe, sofern sich diese an einen geschlossenen Teilnehmendenkreis richten;
 - d) Interne, nicht öffentliche Anlässe;
 - e) Dissertationen, Diplomarbeiten und ähnliche Schriften;
 - f) Ausbildungsprojekte;
@@ -121,6 +121,8 @@ beschliesst:
 
 <sup>2</sup> Die Fondsäufnung wird in der Bilanz mittels Kontokorrentbuchungen abgebildet. Die Mittelverwendung des Swisslos-Fonds wird über ein Aufwandkonto gebucht. Der Saldo des Aufwandkontos wird Ende Jahr über ein Kontokorrent und ein Ertragskonto ausgeglichen. Die Verwaltungsentschädigung sowie die restlichen Aufwendungen werden über die Erfolgsrechnung des Fonds unter den entsprechenden Konti abgebildet.
 
+*Schlussbestimmung*
+
 Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^3] Auf den gleichen Zeitpunkt wird die Verordnung über die Verwendung von Geldern aus dem Swisslos-Fonds vom 21. April 2009 aufgehoben.
 
 KB 23.08.2014
@@ -133,6 +135,8 @@ KB 23.08.2014
 | 10.02.2015 | 15.02.2015 | § 5 Abs. 1 | geändert | KB 14.02.2015 |
 | 10.02.2015 | 15.02.2015 | § 5 Abs. 2 | eingefügt | KB 14.02.2015 |
 | 08.12.2020 | 01.01.2021 | Ingress | geändert | KB 12.12.2020 |
+| 13.01.2026 | 22.01.2026 | § 2 Abs. 1 | geändert | KB 17.01.2026 |
+| 13.01.2026 | 22.01.2026 | § 4 Abs. 1, lit. c) | geändert | KB 17.01.2026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -140,6 +144,8 @@ KB 23.08.2014
 |---|---|---|---|---|
 | Erlass | 19.08.2014 | 24.08.2014 | Erstfassung | KB 23.08.2014 |
 | Ingress | 08.12.2020 | 01.01.2021 | geändert | KB 12.12.2020 |
+| § 2 Abs. 1 | 13.01.2026 | 22.01.2026 | geändert | KB 17.01.2026 |
+| § 4 Abs. 1, lit. c) | 13.01.2026 | 22.01.2026 | geändert | KB 17.01.2026 |
 | § 5 Abs. 1 | 10.02.2015 | 15.02.2015 | geändert | KB 14.02.2015 |
 | § 5 Abs. 2 | 10.02.2015 | 15.02.2015 | eingefügt | KB 14.02.2015 |
 
