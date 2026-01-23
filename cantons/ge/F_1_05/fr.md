@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2024-05-29"
-source: "https://www.lexfind.ch/tolv/239719/fr"
+version: "2026-01-24"
+source: "https://www.lexfind.ch/tolv/258517/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 05: Loi sur la police (LPol)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 mai 2024
+Dernières modifications au 24 janvier 2026
 
 Loi sur la police
 (LPol)
@@ -52,7 +52,7 @@ c) exercer la police judiciaire;
 d) exécuter les décisions des autorités judiciaires et administratives;
 e) coordonner les préparatifs et la conduite opérationnelle en cas de situation exceptionnelle en vue de
 protéger la population, les infrastructures et les conditions d’existence;
-f) exercer les actes de police administrative qui ne sont pas dévolus à d’autres autorités.(7)
+f) exercer les actes de police administrative qui ne sont pas dévolus à d’autres autorités. (7)
 
 Section 2
 
@@ -222,7 +222,7 @@ rsGE F 1 05: Loi sur la police (LPol)
 7 Dans ses rapports avec les autres autorités de poursuite pénale et avec les tribunaux, au sens des articles 12
 et 13 du code de procédure pénale, le personnel de la police n’est pas tenu au secret de fonction.
 8 Sous réserve de l’alinéa 7, le Conseil d’Etat et son administration n’ont aucun accès aux données et au
-contenu des dossiers en lien avec l’activité de police judiciaire.(7)
+contenu des dossiers en lien avec l’activité de police judiciaire. (7)
 Art. 25
 Taux d’occupation minimum
 Les policiers ne sont pas autorisés à exercer une activité à temps partiel correspondant à moins de 50% de
@@ -471,7 +471,7 @@ c) lorsque des raisons de sécurité le justifient.
 2 Lorsqu’elle s’avère nécessaire, la fouille doit être adaptée aux circonstances et être aussi prévenante et
 décente que possible.
 3 Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des agents du même
-sexe ou, à leur demande et dans la mesure du possible, du genre auquel elles s’identifient.(8)
+sexe ou, à leur demande et dans la mesure du possible, du genre auquel elles s’identifient. (8)
 Art. 50
 Fouille de choses mobilières
 Dans l’exercice de leur fonction, les membres autorisés du personnel de la police peuvent fouiller les véhicules
@@ -543,7 +543,7 @@ Art. 56(a) Observation préventive
 1 Avant l’ouverture d’une procédure pénale et afin de détecter la préparation de crimes ou de délits ou d’en
 empêcher la commission, la police peut observer secrètement des personnes et des choses dans des lieux
 librement accessibles aux conditions suivantes :
-a) il existe des indices sérieux qu’un crime ou un délit pourrait être commis;(2)
+a) il existe des indices sérieux qu’un crime ou un délit pourrait être commis; (2)
 b) d’autres mesures de recherche d’information n’ont pas abouti, n’auraient aucune chance d’aboutir ou
 seraient excessivement difficiles.
 2 Lors de l’observation, la police peut recourir à des enregistrements audio ou vidéo ou à d’autres moyens
@@ -556,7 +556,7 @@ Art. 57(a) Recherches préventives secrètes
 1 Afin de détecter la préparation de crimes ou de délits ou d’en empêcher la commission, la police peut engager
 un de ses membres, dont l’identité et la fonction ne sont pas reconnaissables, au cours d’interventions de courte
 durée, aux conditions suivantes :(2)
-a) il existe des indices sérieux qu’un crime ou un délit pourrait être commis;(2)
+a) il existe des indices sérieux qu’un crime ou un délit pourrait être commis; (2)
 b) d’autres mesures de recherche d’information n’ont pas abouti, n’auraient aucune chance d’aboutir ou
 seraient excessivement difficiles.
 2 La poursuite des recherches préventives secrètes ordonnées par la police au-delà d’un mois est soumise à
@@ -581,7 +581,7 @@ seraient excessivement difficiles.
 3 La police dote l’agent infiltré d’une identité d’emprunt. (2)
 4 La mise en œuvre d’actes d’enquête sous couverture est soumise à l’autorisation du Tribunal des mesures de
 contrainte auquel le Ministère public transmet, dans les 24 heures, la décision ordonnant l’enquête sous
-couverture et un exposé des motifs accompagné des pièces nécessaires à l’autorisation. (2)
+couverture et un exposé des motifs accompagné des pièces nécessaires à l’autorisation.(2)
 5 Les articles 151 et 288 à 298 du code de procédure pénale s’appliquent par analogie. (2)
 
 Section 10
@@ -657,13 +657,13 @@ les articles 47 et 52 de la loi sur la police, du 26 octobre 1957, sont maintenu
 a) indemnité pour risques inhérents à la fonction;
 b) assurance-maladie.
 Modifications du 25 mai 2018
-2 La prise en charge de l’assurance-maladie, au sens de l’alinéa 1, lettre b, est remplacée, dès le 1er janvier
+2 La prise en charge de l’assurance-maladie, au sens de l’alinéa 1, lettre b, est remplacée, dès le 1 er janvier
 2019, par le paiement d’une indemnité forfaitaire mensuelle de 583,30 francs, pour les collaborateurs qui
 remplissent l’une des conditions suivantes :
 a) policiers au bénéfice d’une lettre d’engagement au 1er janvier 2018;
 b) assistants de sécurité publique de niveau 4 au bénéfice d’une lettre d’engagement au 1 er janvier 2018;
 c) policiers ayant terminé au plus tard le 31 décembre 2018 l’école de police commencée en 2017;
-d) officiers supérieurs et policiers brevetés mis au bénéfice d’une lettre d’engagement entre le 1er janvier 2018
+d) officiers supérieurs et policiers brevetés mis au bénéfice d’une lettre d’engagement entre le 1 er janvier 2018
 et l’entrée en vigueur du présent alinéa.(3)
 3 L’indemnité prévue à l’alinéa 2 est réduite en cas de travail à temps partiel, proportionnellement au taux
 d’activité.(3)
@@ -673,8 +673,10 @@ versement d’une indemnité.(3)
 Modifications du 3 novembre 2022
 5 Les modifications emportant une réorganisation de la police, soit les articles 4, 6, 7, 10, 19, alinéas 1 et 2,
 ainsi que la suppression des articles 13 à 15, sont mises en œuvre avec effet au 1 er juin 2023 au plus tard.(7)
+Modifications du 20 novembre 2025
 6 La modification liée au retour de la formation dans le canton de Genève, soit l’article 31, alinéa 1, doit être
-effective au 1er janvier 2025 au plus tard.(7)
+effective au 1er janvier 2029 au plus tard.(11)
+7 La mise en œuvre de l’alinéa précédent fait l’objet d’un rapport annuel du Conseil d’Etat au Grand Conseil. (11)
 
 RSG
 
@@ -704,8 +706,6 @@ n.t. : 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 19/1,
 a. : 13, 14, 15, 22
 8. n.t. : 49/3
 9. n.t. : rectification selon 7C/1, B 2 05 (2/1)
-10. n.t. : rectification selon 7C/1, B 2 05
-(62/1, 62/3)
 
 Date
 d'adoption
@@ -740,13 +740,22 @@ vigueur
 
 23.03.2023
 29.08.2023
-29.05.2024
 
 01.07.2023
 29.08.2023
-29.05.2024
 Source SILGENEVE PUBLIC, 10
 
 rsGE F 1 05: Loi sur la police (LPol)
+10. n.t. : rectification selon 7C/1, B 2 05
+(62/1, 62/3)
+11. n. : 67/7; n.t. : 67/6
+
+29.05.2024
+
+29.05.2024
+
+20.11.2025
+
+24.01.2026
 
 Source SILGENEVE PUBLIC, 11
