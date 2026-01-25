@@ -4,8 +4,8 @@ sr: "0.653.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/759"
 title: "Accordo multilaterale del 29 ottobre 2014 tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari (con all.)"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2016-759-20260101-it-xml-2.xml"
+version: "2026-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20260126/it/xml/fedlex-data-admin-ch-eli-cc-2016-759-20260126-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ format: "akn"
 
 Traduzione
 
-Accordo multilaterale<br>tra autorità competenti concernente lo scambio<br>automatico di informazioni relative a conti finanziari
+Accordo multilaterale<br>tra autorità competenti concernente lo scambio<br>automatico di informazioni relative a conti finanziari[^1]
 
-Concluso il 29 ottobre 2014<br>Approvato dall’Assemblea federale il 18 dicembre 2015[^1]<br>Entrato in vigore il 1° gennaio 2017
+Concluso il 29 ottobre 2014<br>Approvato dall’Assemblea federale il 18 dicembre 2015[^2]<br>Entrato in vigore il 1° gennaio 2017
 
-(Stato 1° gennaio 2026)
+(Stato 26 gennaio 2026)
 
 Considerato che le giurisdizioni dei firmatari dell’Accordo multilaterale tra Autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari («Accordo») sono le Parti della Convenzione sull’assistenza amministrativa in materia fiscale o della Convenzione sull’assistenza amministrativa in materia fiscale secondo le modifiche definite dal Protocollo di modifica alla Convenzione sull’assistenza amministrativa in materia fiscale («Convenzione»), o i territori compresi da questa Convenzione, o che hanno firmato o espresso la loro intenzione di firmare la Convenzione e riconosciuto che la Convenzione deve essere in vigore ed effettiva nei loro confronti prima che vi sia il primo scambio di informazioni relative a conti finanziari;
 
@@ -188,11 +188,11 @@ E. Ciascuna giurisdizione può autorizzare le Istituzioni finanziarie tenute all
 
 ## Sezione III: Adeguata verifica in materia fiscale per i Conti preesistenti di persone fisiche
 
-Le seguenti procedure si applicano ai fini dell’individuazione di Conti oggetto di comunicazione tra i Conti preesistenti di persone fisiche.
+Le seguenti procedure si applicano ai fini dell’individuazione di Conti oggetto di comunicazione tra i Conti preesistenti di persone fisiche:
 
 A. Conti per i quali non sussiste l’obbligo di verifica, identificazione o comunicazione. L’obbligo di verifica, identificazione o comunicazione non sussiste per i Conti preesistenti di persone fisiche che sono Contratti di assicurazione per i quali è misurabile un valore maturato o Contratti di rendita, purché la legge impedisca effettivamente all’Istituzione finanziaria tenuta alla comunicazione di vendere tali contratti a residenti di una Giurisdizione oggetto di comunicazione.
 
-B. Conti di importo non rilevante. Le seguenti procedure si applicano ai Conti di importo non rilevante.
+B. Conti di importo non rilevante. Le seguenti procedure si applicano ai Conti di importo non rilevante:
 
 - 1. Indirizzo di residenza. Qualora nei registri dell’Istituzione finanziaria tenuta alla comunicazione sia riportato, in base a Prove documentali, un indirizzo di residenza attuale della persona fisica Titolare del conto, tale Istituzione finanziaria può considerare la persona fisica Titolare del conto come residente ai fini fiscali nella giurisdizione in cui si trovi l’indirizzo allo scopo di determinare se tale persona fisica Titolare del conto sia una Persona oggetto di comunicazione.
 - 2.
@@ -271,7 +271,8 @@ C. Conti di entità per i quali sussiste l’obbligo di comunicazione. Per quant
 
 D. Procedure di verifica per l’identificazione dei Conti di entità per i quali sussiste l’obbligo di comunicazione. Per i Conti preesistenti di entità di cui alla parte B, un’Istituzione finanziaria tenuta alla comunicazione deve applicare le procedure di verifica seguenti per determinare se il conto è detenuto da una o più Persone oggetto di comunicazione o da Entità non finanziarie passive con una o più Persone che esercitano il controllo che sono Persone oggetto di comunicazione.
 
-- 1. Determinare se l’Entità è una Persona oggetto di comunicazione.
+- 1.
+  Determinare se l’Entità è una Persona oggetto di comunicazione:
   - a) Verifica delle informazioni conservate per finalità di legge o in ragione dei rapporti con la clientela (ivi comprese le informazioni raccolte secondo le Procedure AML/KYC) per determinare se dette informazioni indicano che il Titolare del conto è residente in una Giurisdizione oggetto di comunicazione. A tal fine, tra le informazioni che indicano che il Titolare del conto è residente in una Giurisdizione oggetto di comunicazione rientrano un luogo di costituzione o organizzazione, o un indirizzo in una Giurisdizione oggetto di comunicazione.
   - b) Se le informazioni indicano che il Titolare del conto è residente in una Giurisdizione oggetto di comunicazione, l’Istituzione finanziaria tenuta alla comunicazione deve considerare il conto come un Conto oggetto di comunicazione a meno che non acquisisca un’autocertificazione da parte del Titolare del conto, o possa ragionevolmente determinare, in base alle informazioni in suo possesso o pubblicamente disponibili, che il Titolare del conto non è una Persona oggetto di comunicazione.
 - 2. Determinare se l’Entità è un’Entità non finanziaria passiva con una o più Persone che esercitano il controllo che sono Persone oggetto di comunicazione. Per quanto riguarda un Titolare di un Conto preesistente di entità (compresa un’Entità che è una Persona oggetto di comunicazione), l’Istituzione finanziaria tenuta alla comunicazione deve determinare se il Titolare del conto è un’Entità non finanziaria passiva con una o più Persone che esercitano il controllo che sono Persone oggetto di comunicazione. Se una delle Persone che esercitano il controllo su un’Entità non finanziaria passiva è una Persona oggetto di comunicazione, il conto deve essere considerato come un Conto oggetto di comunicazione. Nell’effettuare tale determinazione l’Istituzione finanziaria tenuta alla comunicazione deve seguire le procedure di cui lettere da a) a c), nell’ordine più appropriato alle circostanze.
@@ -555,13 +556,13 @@ A. Le modifiche apportate allo Standard comune di comunicazione di informazioni 
 
 B. Nonostante la parte A, ai sensi della sezione I parte A punti 1 lettera b) e 6<sup>bis</sup>, in relazione a ciascun Conto oggetto di comunicazione detenuto presso un’Istituzione finanziaria tenuta alla comunicazione al [data di entrata in vigore dello Standard comune di comunicazione di informazioni modificato – 1 giorno] e per i periodi di rendicontazione che terminano il secondo anno civile successivo a tale data, le informazioni relative al ruolo o ai ruoli in virtù dei quali ciascuna Persona oggetto di comunicazione è una Persona che esercita il controllo o un titolare di una Quota nel capitale di rischio dell’Entità devono essere comunicate solo se tali informazioni sono disponibili nei dati consultabili elettronicamente conservati dall’Istituzione finanziaria tenuta alla comunicazione.
 
-Notifica della Svizzera del 4 maggio 2017 conformemente alla Sezione 7 (1) (d)[^2]
+Notifica della Svizzera del 4 maggio 2017 conformemente alla Sezione 7 (1) (d)[^3]
 
 Con la presente l’Autorità competente della Svizzera notifica al Segretariato dell’Organo di coordinamento che, conformemente alla legislazione sulla protezione dei dati della Svizzera, essa deve trasmettere le informazioni menzionate nella sezione 2 del presete Accordo alle seguenti condizioni:
 
-- – le informazioni trasmesse possono essere utilizzate solo ai fini previsti dalla Convenzione del 25 gennaio 1988 sulla reciproca assistenza amministrativa in materia fiscale, emendata dal Protocollo del 27 maggio 2010[^3], e dall’Accordo multilaterale tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari. Tali dati possono essere utilizzati per fini diversi soltanto previa autorizzazione dell’autorità competente della Svizzera;
+- – le informazioni trasmesse possono essere utilizzate solo ai fini previsti dalla Convenzione del 25 gennaio 1988 sulla reciproca assistenza amministrativa in materia fiscale, emendata dal Protocollo del 27 maggio 2010[^4], e dall’Accordo multilaterale tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari. Tali dati possono essere utilizzati per fini diversi soltanto previa autorizzazione dell’autorità competente della Svizzera;
 - – l’Autorità competente che riceve le informazioni trasmesse dall’Autorità competente della Svizzera non deve utilizzarle o pubblicarle in nessun caso nel quadro di procedure che potrebbero concludersi nell’imposizione o nell’esecuzione della pena di morte o di altre gravi violazioni dei diritti dell’uomo, quali la tortura; e
-- – in caso di Giurisdizioni il cui regime di protezione dei dati non è stato giudicato adeguato dalla Svizzera o, per analogia, dall’Unione europea[^4], le seguenti garanzie sono in vigore per quanto attiene ai dati personali trasmessi dall’Autorità competente della Svizzera:
+- – in caso di Giurisdizioni il cui regime di protezione dei dati non è stato giudicato adeguato dalla Svizzera o, per analogia, dall’Unione europea[^5], le seguenti garanzie sono in vigore per quanto attiene ai dati personali trasmessi dall’Autorità competente della Svizzera:
 
 Diritto di accesso, rettifica e cancellazione dei datiSe provano la loro identità, le persone fisiche hanno il diritto di accedere ai loro dati personali trattati dall’Autorità competente che riceve le informazioni, a condizione che:– le domande di persone fisiche non siano palesemente abusive a motivo della loro frequenza irragionevole, del loro numero o del loro carattere ripetitivo o sistematico; oppure– le domande non pregiudichino il trattamento dei dati e l’accertamento, la verifica, la riscossione o il recupero delle imposte da parte della Giurisdizione che riceve le informazioni.Se provano la loro identità, le persone fisiche possono esigere di far rettificare, modificare o cancellare i loro dati personali che si rivelano inesatti. In caso vi siano sospetti fondati circa la legittimità della domanda, l’Autorità competente che riceve le informazioni può richiedere ulteriori giustificativi prima di procedere in tal senso. Qualora l’Autorità competente della Svizzera informi l’Autorità competente che riceve le informazioni di avere trasmesso un’informazione inesatta, l’Autorità competente che riceve le informazioni rettifica, modifica oppure cancella opportunamente tale informazione.Le persone i cui dati personali sono trasmessi devono esse informate in termini generali sulla raccolta di tali dati conformemente alla procedura prevista dal diritto della Giurisdizione che trasmette le informazioni.
 
@@ -579,183 +580,184 @@ La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra aut
 
 |  | Con effetto dal |
 |---|---|
-| Albania[^5] | 1° gennaio 2021 |
-| Andorra[^6] | 1° gennaio 2018 |
-| Anguilla[^7] | 1° gennaio 2019* |
-| Antigua e Barbuda[^8] | 1° gennaio 2019 |
-| Arabia Saudita[^9] | 1° gennaio 2018 |
-| Argentina[^10] | 1° gennaio 2018 |
-| Aruba[^11] | 1° gennaio 2019 |
-| Australia[^12] | 1° gennaio 2017 |
-| Azerbaigian[^13] | 1° gennaio 2020 |
-| Bahamas[^14] | 1° gennaio 2019* |
-| Bahrein[^15] | 1° gennaio 2019* |
-| Barbados[^16] | 1° gennaio 2018 |
-| Belize[^17] | 1° gennaio 2018 |
-| Bermuda[^18] | 1° gennaio 2018* |
-| Brasile[^19] | 1° gennaio 2018 |
-| Brunei Darussalam[^20] | 1° gennaio 2021 |
-| Canada[^21] | 1° gennaio 2017 |
-| Cayman, Isole[^22] | 1° gennaio 2018* |
-| Cile[^23] | 1° gennaio 2018 |
-| Cina[^24] | 1° gennaio 2018 |
-| Colombia[^25] | 1° gennaio 2018 |
-| Cook, Isole[^26] | 1° gennaio 2018 |
-| Corea[^27] (Sud) | 1° gennaio 2017 |
-| Costa Rica[^28] | 1° gennaio 2018 |
-| Curaçao[^29] | 1° gennaio 2018 |
-| Dominica[^30] | 1° gennaio 2020 |
-| Ecuador[^31] | 1° gennaio 2023 |
-| Emirati Arabi Uniti[^32] | 1° gennaio 2019* |
-| Faeröer, Isole[^33] | 1° gennaio 2018 |
-| Ghana[^34] | 1° gennaio 2020 |
-| Georgia[^35] | 1° gennaio 2025 |
-| Giamaica[^36] | 1° gennaio 2023 |
-| Giappone[^37] | 1° gennaio 2017 |
-| Grenada[^38] | 1° gennaio 2019 |
-| Groenlandia[^39] | 1° gennaio 2018 |
-| Guernesey[^40] | 1° gennaio 2017 |
-| Hong Kong[^41] | 1° gennaio 2024 |
-| India[^42] | 1° gennaio 2018 |
-| Indonesia[^43] | 1° gennaio 2018 |
-| Islanda[^44] | 1° gennaio 2017 |
-| Isola di Man[^45] | 1° gennaio 2017 |
-| Israele[^46] | 1° gennaio 2019 |
-| Jersey[^47] | 1° gennaio 2017 |
-| Kazakistan[^48] | 1° gennaio 2022 |
-| Kenya[^49] | 1° gennaio 2024 |
-| Kuwait[^50] | 1° gennaio 2019* |
-| Libano[^51] | 1° gennaio 2020 |
-| Liechtenstein[^52] | 1° gennaio 2018 |
-| Macao[^53] | 1° gennaio 2020 |
-| Malaysia[^54] | 1° gennaio 2018 |
-| Maldive[^55] | 1° gennaio 2022 |
-| Marshall, Isole[^56] | 1° gennaio 2019* |
-| Maurizio[^57] | 1° gennaio 2018 |
-| Messico[^58] | 1° gennaio 2018 |
-| Moldova[^59] | 1° gennaio 2025 |
-| Monaco[^60] | 1° gennaio 2018 |
-| Montserrat[^61] | 1° gennaio 2018 |
-| Nauru[^62] | 1° gennaio 2019* |
-| Nigeria[^63] | 1° gennaio 2021 |
-| Norvegia[^64] | 1° gennaio 2017 |
-| Nuova Zelanda[^65] | 1° gennaio 2018 |
-| Nuova-Caledonia[^66] | 1° gennaio 2023* |
-| Oman[^67] | 1° gennaio 2022 |
-| Paesi Bassi: Comuni d’oltremare Bonaire, Saint’Eustachio e Saba[^68] | 1° gennaio 2019 |
-| Pakistan[^69] | 1° gennaio 2020 |
-| Panama[^70] | 1° gennaio 2019 |
-| Perù[^71] | 1° gennaio 2021 |
-| Qatar[^72] | 1° gennaio 2019* |
-| Russia[^73] | 1° gennaio 2018 |
-| Saint Kitts e Nevis[^74] | 1° gennaio 2018 |
-| Saint Vincent e Grenadine[^75] | 1° gennaio 2018 |
-| Samoa[^76] | 1° gennaio 2020 |
-| San Marino[^77] | 1° gennaio 2018 |
-| Santa Lucia[^78] | 1° gennaio 2018 |
-| Seicelle[^79] | 1° gennaio 2018 |
-| Singapore[^80] | 1° gennaio 2024 |
-| Sint Maarten[^81] | 1° gennaio 2023 |
-| Sudafrica[^82] | 1° gennaio 2018 |
-| Thailandia[^83] | 1° gennaio 2024 |
-| Trinidad e Tobago[^84] | 1° gennaio 2026* |
-| Turchia[^85] | 1° gennaio 2021 |
-| Turks e Caicos, Isole[^86] | 1° gennaio 2018* |
-| Ucraina[^87] | 1° gennaio 2025 |
-| Uganda[^88] | 1° gennaio 2026 |
-| Uruguay[^89] | 1° gennaio 2018 |
-| Vanuatu[^90] | 1° gennaio 2020* |
-| Vergini Britanniche, Isole[^91] | 1° gennaio 2018* |
+| Albania[^6] | 1° gennaio 2021 |
+| Andorra[^7] | 1° gennaio 2018 |
+| Anguilla[^8] | 1° gennaio 2019* |
+| Antigua e Barbuda[^9] | 1° gennaio 2019 |
+| Arabia Saudita[^10] | 1° gennaio 2018 |
+| Argentina[^11] | 1° gennaio 2018 |
+| Aruba[^12] | 1° gennaio 2019 |
+| Australia[^13] | 1° gennaio 2017 |
+| Azerbaigian[^14] | 1° gennaio 2020 |
+| Bahamas[^15] | 1° gennaio 2019* |
+| Bahrein[^16] | 1° gennaio 2019* |
+| Barbados[^17] | 1° gennaio 2018 |
+| Belize[^18] | 1° gennaio 2018 |
+| Bermuda[^19] | 1° gennaio 2018* |
+| Brasile[^20] | 1° gennaio 2018 |
+| Brunei Darussalam[^21] | 1° gennaio 2021 |
+| Canada[^22] | 1° gennaio 2017 |
+| Cayman, Isole[^23] | 1° gennaio 2018* |
+| Cile[^24] | 1° gennaio 2018 |
+| Cina[^25] | 1° gennaio 2018 |
+| Colombia[^26] | 1° gennaio 2018 |
+| Cook, Isole[^27] | 1° gennaio 2018 |
+| Corea[^28] (Sud) | 1° gennaio 2017 |
+| Costa Rica[^29] | 1° gennaio 2018 |
+| Curaçao[^30] | 1° gennaio 2018 |
+| Dominica[^31] | 1° gennaio 2020 |
+| Ecuador[^32] | 1° gennaio 2023 |
+| Emirati Arabi Uniti[^33] | 1° gennaio 2019* |
+| Faeröer, Isole[^34] | 1° gennaio 2018 |
+| Ghana[^35] | 1° gennaio 2020 |
+| Georgia[^36] | 1° gennaio 2025 |
+| Giamaica[^37] | 1° gennaio 2023 |
+| Giappone[^38] | 1° gennaio 2017 |
+| Grenada[^39] | 1° gennaio 2019 |
+| Groenlandia[^40] | 1° gennaio 2018 |
+| Guernesey[^41] | 1° gennaio 2017 |
+| Hong Kong[^42] | 1° gennaio 2024 |
+| India[^43] | 1° gennaio 2018 |
+| Indonesia[^44] | 1° gennaio 2018 |
+| Islanda[^45] | 1° gennaio 2017 |
+| Isola di Man[^46] | 1° gennaio 2017 |
+| Israele[^47] | 1° gennaio 2019 |
+| Jersey[^48] | 1° gennaio 2017 |
+| Kazakistan[^49] | 1° gennaio 2022 |
+| Kenya[^50] | 1° gennaio 2024 |
+| Kuwait[^51] | 1° gennaio 2019* |
+| Libano[^52] | 1° gennaio 2020 |
+| Liechtenstein[^53] | 1° gennaio 2018 |
+| Macao[^54] | 1° gennaio 2020 |
+| Malaysia[^55] | 1° gennaio 2018 |
+| Maldive[^56] | 1° gennaio 2022 |
+| Marshall, Isole[^57] | 1° gennaio 2019* |
+| Maurizio[^58] | 1° gennaio 2018 |
+| Messico[^59] | 1° gennaio 2018 |
+| Moldova[^60] | 1° gennaio 2025 |
+| Monaco[^61] | 1° gennaio 2018 |
+| Montserrat[^62] | 1° gennaio 2018 |
+| Nauru[^63] | 1° gennaio 2019* |
+| Nigeria[^64] | 1° gennaio 2021 |
+| Norvegia[^65] | 1° gennaio 2017 |
+| Nuova Zelanda[^66] | 1° gennaio 2018 |
+| Nuova-Caledonia[^67] | 1° gennaio 2023* |
+| Oman[^68] | 1° gennaio 2022 |
+| Paesi Bassi: Comuni d’oltremare Bonaire, Saint’Eustachio e Saba[^69] | 1° gennaio 2019 |
+| Pakistan[^70] | 1° gennaio 2020 |
+| Panama[^71] | 1° gennaio 2019 |
+| Perù[^72] | 1° gennaio 2021 |
+| Qatar[^73] | 1° gennaio 2019* |
+| Russia[^74] | 1° gennaio 2018 |
+| Saint Kitts e Nevis[^75] | 1° gennaio 2018 |
+| Saint Vincent e Grenadine[^76] | 1° gennaio 2018 |
+| Samoa[^77] | 1° gennaio 2020 |
+| San Marino[^78] | 1° gennaio 2018 |
+| Santa Lucia[^79] | 1° gennaio 2018 |
+| Seicelle[^80] | 1° gennaio 2018 |
+| Singapore[^81] | 1° gennaio 2024 |
+| Sint Maarten[^82] | 1° gennaio 2023 |
+| Sudafrica[^83] | 1° gennaio 2018 |
+| Thailandia[^84] | 1° gennaio 2024 |
+| Trinidad e Tobago[^85] | 1° gennaio 2026* |
+| Turchia[^86] | 1° gennaio 2021 |
+| Turks e Caicos, Isole[^87] | 1° gennaio 2018* |
+| Ucraina[^88] | 1° gennaio 2025 |
+| Uganda[^89] | 1° gennaio 2026 |
+| Uruguay[^90] | 1° gennaio 2018 |
+| Vanuatu[^91] | 1° gennaio 2020* |
+| Vergini Britanniche, Isole[^92] | 1° gennaio 2018* |
 | * Questo Stato applica lo scambio automatico di informazioni in modo non reciproco sulla base di una notifica secondo la Sez. 7 punto 1 let. b dell’Accordo multilaterale. Ciò significa che questo Stato non riceve dalla Svizzera i dati relativi a conti finanziari, ma è tenuto a trasmetterle tali informazioni. |  |
 
-[^1]: RU 2016 4717
-[^2]: RU 2017 3533. La presente notifica sostituisce la notifica (non pubblicata nella RU) del 21 dic. 2016 ed ha validità finché al Segretariato dell’Organo di coordinamento non ne venga notificata la modifica.
-[^3]: RS 0.652.1
-[^4]: La Svizzera ha ottenuto dalla Commissione europea una decisione di adeguatezza in ottemperanza all’articolo 25 paragrafo 6 della direttiva 95/46/CE del Parlamento europeo e del Consiglio, del 24 ottobre 1995, relativa alla tutela delle persone fisiche con riguardo al trattamento dei dati personali, nonché alla libera circolazione di tali dati.
-[^5]: DF del 10 dic. 2019 (RU 2021 764).
-[^6]: DF del 7 dic. 2017 (RU 2017 7675).
-[^7]: DF del 13 dic. 2018 (RU 2019 89).
-[^8]: DF del 5 dic. 2017 (RU 2017 7677).
-[^9]: DF del 7 dic. 2017 (RU 2017 7745).
-[^10]: DF del 7 dic. 2017 (RU 2017 7679).
-[^11]: DF del 5 dic. 2017 (RU 2017 7681).
-[^12]: DF del 31 mag. 2016 (RU 2016 4795).
-[^13]: DF del 10 dic. 2019 (RU 2020 231).
-[^14]: DF del 13 dic. 2018 (RU 2019 91).
-[^15]: DF del 13 dic. 2018 (RU 2019 93).
-[^16]: DF del 7 dic. 2017 (RU 2017 7683).
-[^17]: DF del 7 dic. 2017 (RU 2017 7685).
-[^18]: DF del 7 dic. 2017 (RU 2017 7687).
-[^19]: DF del 7 dic. 2017 (RU 2017 7689).
-[^20]: DF del 10 dic. 2019 (RU 2021 765).
-[^21]: DF del 12 dic. 2016 (RU 2016 5307).
-[^22]: DF del 7 dic. 2017 (RU 2017 7693).
-[^23]: DF del 7 dic. 2017 (RU 2017 7695).
-[^24]: DF del 7 dic. 2017 (RU 2017 7697).
-[^25]: DF del 7 dic. 2017 (RU 2017 7717).
-[^26]: DF del 7 dic. 2017 (RU 2017 7699).
-[^27]: DF del 12 dic. 2016 (RU 2016 5309).
-[^28]: DF del 5 dic. 2017 (RU 2017 7701).
-[^29]: DF del 7 dic. 2017 (RU 2017 7703).
-[^30]: DF del 10 dic. 2019 (RU 2020 233).
-[^31]: DF dell’8 dic. 2022 (RU 2023 103).
-[^32]: DF del 5 dic. 2017 (RU 2017 7755).
-[^33]: DF del 7 dic. 2017 (RU 2017 7705).
-[^34]: DF del 10 dic. 2019 (RU 2020 235).
-[^35]: DF dell’8 dic. 2022 (RU 2025 77).
-[^36]: DF dell’8 dic. 2022 (RU 2023 104).
-[^37]: DF del 12 dic. 2016 (RU 2016 5317).
-[^38]: DF del 5 dic. 2017 (RU 2017 7707).
-[^39]: DF del 7 dic. 2017 (RU 2017 7709).
-[^40]: DF del 12 dic. 2016 (RU 2016 5311).
-[^41]: DF del 13 dic. 2018 (RU 2024 16).
-[^42]: DF del 7 dic. 2017 (RU 2017 7711).
-[^43]: DF del 7 dic. 2017 (RU 2017 7713).
-[^44]: DF del 12 dic. 2016 (RU 2016 5315).
-[^45]: DF del 12 dic. 2016 (RU 2016 5313).
-[^46]: DF del 5 dic. 2017 (RU 2017 7715, 2019 87).
-[^47]: DF del 12 dic. 2016 (RU 2016 5319).
-[^48]: DF del 10 dic. 2019 (RU 2022 33).
-[^49]: DF dell’ 8 dic. 2022 (RU 2024 17).
-[^50]: DF del 13 dic. 2018 (RU 2019 97).
-[^51]: DF del 10 dic. 2019 (RU 2020 237).
-[^52]: DF del 7 dic. 2017 (RU 2017 7719).
-[^53]: DF del 10 dic. 2019 (RU 2020 239).
-[^54]: DF del 7 dic. 2017 (RU 2017 7721).
-[^55]: DF del 10 dic. 2019 (RU 2022 34).
-[^56]: DF del 5 dic. 2017 (RU 2017 7723).
-[^57]: DF del 5 dic. 2017 (RU 2017 7725).
-[^58]: DF del 7 dic. 2017 (RU 2017 7727).
-[^59]: DF dell’8 dic. 2022 (RU 2025 78).
-[^60]: DF del 7 dic. 2017 (RU 2017 7729).
-[^61]: DF del 7 dic. 2017 (RU 2017 7731).
-[^62]: DF del 13 dic. 2018 (RU 2019 99).
-[^63]: DF del 10 dic. 2019 (RU 2021 766).
-[^64]: DF del 12 dic. 2016 (RU 2016 5321).
-[^65]: DF del 7 dic. 2017 (RU 2017 7733).
-[^66]: DF dell’8 dic. 2022 (RU 2023 105).
-[^67]: DF del 10 dic. 2019 (RU 2022 35).
-[^68]: DF del 13 dic. 2018 (RU 2019 101).
-[^69]: DF del 10 dic. 2019 (RU 2020 241).
-[^70]: DF del 13 dic. 2018 (RU 2019 103).
-[^71]: DF del 10 dic. 2019 (RU 2021 767).
-[^72]: DF del 13 dic. 2018 (RU 2019 95).
-[^73]: DF del 7 dic. 2017 (RU 2017 7735).
-[^74]: DF del 7 dic. 2017 (RU 2017 7737).
-[^75]: DF del 7 dic. 2017 (RU 2017 7741).
-[^76]: DF del 10 dic. 2019 (RU 2020 243).
-[^77]: DF del 7 dic. 2017 (RU 2017 7743).
-[^78]: DF del 7 dic. 2017 (RU 2017 7739).
-[^79]: DF del 7 dic. 2017 (RU 2017 7747).
-[^80]: DF del 13 dic. 2018 (RU 2024 18).
-[^81]: DF del 10 dic. 2019 (RU 2023 106).
-[^82]: DF del 7 dic. 2017 (RU 2017 7749).
-[^83]: DF dell’8 dic. 2022 (RU 2024 19).
-[^84]: DF del 10 dic. 2019 (RU 2026 54).
-[^85]: DF del 3 mar. 2020 (RU 2021 768).
-[^86]: DF del 7 dic. 2017 (RU 2017 7751).
-[^87]: DF dell’8 dic. 2022 (RU 2025 79).
-[^88]: DF dell’8 dic. 2022 (RU 2026 55).
-[^89]: DF del 7 dic. 2017 (RU 2017 7753).
-[^90]: DF del 10 dic. 2019 (RU 2020 245).
-[^91]: DF del 7 dic. 2017 (RU 2017 7691).
+[^1]: Le mod. dell’8 giu. 2023 (RS 0.653.11; RU 2025 863) sono introdotte nel presente testo. Le stesse valgono comunque unicamente nei rapporti con gli Stati parte. Vedi pertanto gli specifici campi d’applicazione.
+[^2]: RU 2016 4717
+[^3]: RU 2017 3533. La presente notifica sostituisce la notifica (non pubblicata nella RU) del 21 dic. 2016 ed ha validità finché al Segretariato dell’Organo di coordinamento non ne venga notificata la modifica.
+[^4]: RS 0.652.1
+[^5]: La Svizzera ha ottenuto dalla Commissione europea una decisione di adeguatezza in ottemperanza all’articolo 25 paragrafo 6 della direttiva 95/46/CE del Parlamento europeo e del Consiglio, del 24 ottobre 1995, relativa alla tutela delle persone fisiche con riguardo al trattamento dei dati personali, nonché alla libera circolazione di tali dati.
+[^6]: DF del 10 dic. 2019 (RU 2021 764).
+[^7]: DF del 7 dic. 2017 (RU 2017 7675).
+[^8]: DF del 13 dic. 2018 (RU 2019 89).
+[^9]: DF del 5 dic. 2017 (RU 2017 7677).
+[^10]: DF del 7 dic. 2017 (RU 2017 7745).
+[^11]: DF del 7 dic. 2017 (RU 2017 7679).
+[^12]: DF del 5 dic. 2017 (RU 2017 7681).
+[^13]: DF del 31 mag. 2016 (RU 2016 4795).
+[^14]: DF del 10 dic. 2019 (RU 2020 231).
+[^15]: DF del 13 dic. 2018 (RU 2019 91).
+[^16]: DF del 13 dic. 2018 (RU 2019 93).
+[^17]: DF del 7 dic. 2017 (RU 2017 7683).
+[^18]: DF del 7 dic. 2017 (RU 2017 7685).
+[^19]: DF del 7 dic. 2017 (RU 2017 7687).
+[^20]: DF del 7 dic. 2017 (RU 2017 7689).
+[^21]: DF del 10 dic. 2019 (RU 2021 765).
+[^22]: DF del 12 dic. 2016 (RU 2016 5307).
+[^23]: DF del 7 dic. 2017 (RU 2017 7693).
+[^24]: DF del 7 dic. 2017 (RU 2017 7695).
+[^25]: DF del 7 dic. 2017 (RU 2017 7697).
+[^26]: DF del 7 dic. 2017 (RU 2017 7717).
+[^27]: DF del 7 dic. 2017 (RU 2017 7699).
+[^28]: DF del 12 dic. 2016 (RU 2016 5309).
+[^29]: DF del 5 dic. 2017 (RU 2017 7701).
+[^30]: DF del 7 dic. 2017 (RU 2017 7703).
+[^31]: DF del 10 dic. 2019 (RU 2020 233).
+[^32]: DF dell’8 dic. 2022 (RU 2023 103).
+[^33]: DF del 5 dic. 2017 (RU 2017 7755).
+[^34]: DF del 7 dic. 2017 (RU 2017 7705).
+[^35]: DF del 10 dic. 2019 (RU 2020 235).
+[^36]: DF dell’8 dic. 2022 (RU 2025 77).
+[^37]: DF dell’8 dic. 2022 (RU 2023 104).
+[^38]: DF del 12 dic. 2016 (RU 2016 5317).
+[^39]: DF del 5 dic. 2017 (RU 2017 7707).
+[^40]: DF del 7 dic. 2017 (RU 2017 7709).
+[^41]: DF del 12 dic. 2016 (RU 2016 5311).
+[^42]: DF del 13 dic. 2018 (RU 2024 16).
+[^43]: DF del 7 dic. 2017 (RU 2017 7711).
+[^44]: DF del 7 dic. 2017 (RU 2017 7713).
+[^45]: DF del 12 dic. 2016 (RU 2016 5315).
+[^46]: DF del 12 dic. 2016 (RU 2016 5313).
+[^47]: DF del 5 dic. 2017 (RU 2017 7715, 2019 87).
+[^48]: DF del 12 dic. 2016 (RU 2016 5319).
+[^49]: DF del 10 dic. 2019 (RU 2022 33).
+[^50]: DF dell’ 8 dic. 2022 (RU 2024 17).
+[^51]: DF del 13 dic. 2018 (RU 2019 97).
+[^52]: DF del 10 dic. 2019 (RU 2020 237).
+[^53]: DF del 7 dic. 2017 (RU 2017 7719).
+[^54]: DF del 10 dic. 2019 (RU 2020 239).
+[^55]: DF del 7 dic. 2017 (RU 2017 7721).
+[^56]: DF del 10 dic. 2019 (RU 2022 34).
+[^57]: DF del 5 dic. 2017 (RU 2017 7723).
+[^58]: DF del 5 dic. 2017 (RU 2017 7725).
+[^59]: DF del 7 dic. 2017 (RU 2017 7727).
+[^60]: DF dell’8 dic. 2022 (RU 2025 78).
+[^61]: DF del 7 dic. 2017 (RU 2017 7729).
+[^62]: DF del 7 dic. 2017 (RU 2017 7731).
+[^63]: DF del 13 dic. 2018 (RU 2019 99).
+[^64]: DF del 10 dic. 2019 (RU 2021 766).
+[^65]: DF del 12 dic. 2016 (RU 2016 5321).
+[^66]: DF del 7 dic. 2017 (RU 2017 7733).
+[^67]: DF dell’8 dic. 2022 (RU 2023 105).
+[^68]: DF del 10 dic. 2019 (RU 2022 35).
+[^69]: DF del 13 dic. 2018 (RU 2019 101).
+[^70]: DF del 10 dic. 2019 (RU 2020 241).
+[^71]: DF del 13 dic. 2018 (RU 2019 103).
+[^72]: DF del 10 dic. 2019 (RU 2021 767).
+[^73]: DF del 13 dic. 2018 (RU 2019 95).
+[^74]: DF del 7 dic. 2017 (RU 2017 7735).
+[^75]: DF del 7 dic. 2017 (RU 2017 7737).
+[^76]: DF del 7 dic. 2017 (RU 2017 7741).
+[^77]: DF del 10 dic. 2019 (RU 2020 243).
+[^78]: DF del 7 dic. 2017 (RU 2017 7743).
+[^79]: DF del 7 dic. 2017 (RU 2017 7739).
+[^80]: DF del 7 dic. 2017 (RU 2017 7747).
+[^81]: DF del 13 dic. 2018 (RU 2024 18).
+[^82]: DF del 10 dic. 2019 (RU 2023 106).
+[^83]: DF del 7 dic. 2017 (RU 2017 7749).
+[^84]: DF dell’8 dic. 2022 (RU 2024 19).
+[^85]: DF del 10 dic. 2019 (RU 2026 54).
+[^86]: DF del 3 mar. 2020 (RU 2021 768).
+[^87]: DF del 7 dic. 2017 (RU 2017 7751).
+[^88]: DF dell’8 dic. 2022 (RU 2025 79).
+[^89]: DF dell’8 dic. 2022 (RU 2026 55).
+[^90]: DF del 7 dic. 2017 (RU 2017 7753).
+[^91]: DF del 10 dic. 2019 (RU 2020 245).
+[^92]: DF del 7 dic. 2017 (RU 2017 7691).

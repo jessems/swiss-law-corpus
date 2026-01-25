@@ -4,8 +4,8 @@ sr: "0.653.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/759"
 title: "Accord multilatéral du 29 octobre 2014 entre autorités compétentes concernant l'échange automatique de renseignements relatifs aux comptes financiers (avec annexe)"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-759-20260101-fr-xml-2.xml"
+version: "2026-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20260126/fr/xml/fedlex-data-admin-ch-eli-cc-2016-759-20260126-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,13 +15,13 @@ RO **2016** 4721; FF **2015** 4975
 
 Texte original
 
-Accord multilatéral<br>entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers
+Accord multilatéral<br>entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers[^1]
 
-Conclu le 29 octobre 2014<br>Approuvé par l’Assemblée fédérale le 18 décembre 2015[^1]<br>Entré en vigueur le 1<sup>er</sup> janvier 2017
+Conclu le 29 octobre 2014<br>Approuvé par l’Assemblée fédérale le 18 décembre 2015[^2]<br>Entré en vigueur le 1<sup>er</sup> janvier 2017
 
-(État le 1<sup>er</sup> janvier 2026)
+(État le 26 janvier 2026)
 
-Considérant que les juridictions des signataires de l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers (l’«Accord») sont des Parties à la Convention concernant l’assistance administrative mutuelle en matière fiscale ou à la Convention concernant l’assistance administrative mutuelle en matière fiscale telle qu’amendée par le Protocole d’amendement à la Convention concernant l’assistance administrative mutuelle en matière fiscale (la «Convention»)[^2], ou des territoires couverts par cette Convention, ou ont signé ou exprimé leur intention de signer la Convention et reconnu que la Convention doit être en vigueur et avoir pris effet à leur égard avant que n’ait lieu le premier échange de renseignements relatifs aux comptes financiers,
+Considérant que les juridictions des signataires de l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers (l’«Accord») sont des Parties à la Convention concernant l’assistance administrative mutuelle en matière fiscale ou à la Convention concernant l’assistance administrative mutuelle en matière fiscale telle qu’amendée par le Protocole d’amendement à la Convention concernant l’assistance administrative mutuelle en matière fiscale (la «Convention»)[^3], ou des territoires couverts par cette Convention, ou ont signé ou exprimé leur intention de signer la Convention et reconnu que la Convention doit être en vigueur et avoir pris effet à leur égard avant que n’ait lieu le premier échange de renseignements relatifs aux comptes financiers,
 
 considérant que les juridictions ont l’intention d’améliorer le respect des obligations fiscales à l’échelle internationale en approfondissant davantage leur relation concernant l’assistance mutuelle en matière fiscale,
 
@@ -60,7 +60,7 @@ sont convenues des dispositions suivantes:
 
 2. Tout terme en majuscule qui n’est pas défini dans le présent Accord aura le sens que lui attribue au moment considéré la législation de la Juridiction qui applique l’Accord, cette définition étant conforme à celle figurant dans la Norme commune de déclaration. Tout terme qui n’est pas définie dans le présent Accord ou dans la Norme commune de déclaration aura, sauf si le contexte exige une interprétation différente ou si les Autorités compétentes s’entendent sur une signification commune (comme le prévoit le droit national), le sens que lui attribue au moment considéré la législation de la Juridiction qui applique le présent Accord, toute définition figurant dans la législation fiscale applicable de cette Juridiction l’emportant sur une définition contenue dans une autre législation de la même Juridiction.
 
-# Section 2[^3] Échange de renseignements concernant des Comptes déclarables
+# Section 2[^4] Échange de renseignements concernant des Comptes déclarables
 
 1.1 Conformément aux dispositions des art. 6 et 22 de la Convention et sous réserve des règles applicables en matière de déclaration et de diligence raisonnable définies dans la Norme commune de déclaration, chaque Autorité compétente échangera chaque année avec les autres Autorités compétentes pour lesquelles cet Accord a pris effet, de manière automatique, les renseignements obtenus conformément à ces règles et précisés dans le par. 2.
 
@@ -557,13 +557,13 @@ A. Les modifications apportées à la Norme commune de déclaration prennent eff
 
 B. Nonobstant le par. A, en vertu de la section I, par. A, al. 1, let. b, et 6<sup>bis</sup>, pour chaque Compte déclarable géré par une Institution financière déclarante au [date d’entrée en vigueur de la Norme commune de déclaration révisée – 1 jour] et pour les périodes de déclaration se terminant la deuxième année civile suivant cette date, les renseignements relatifs à la ou aux fonctions en vertu de laquelle ou desquelles chaque Personne devant faire l’objet d’une déclaration est une Personne détenant le contrôle de l’Entité ou un détenteur de Titres de participation de l’Entité ne doivent être déclarés que s’ils figurent dans les données conservées par l’Institution financière déclarante et pouvant faire l’objet de recherches par voie électronique.
 
-Notification de la Suisse du 4 mai 2017 conforme à la Section 7 (1) (d)[^4]
+Notification de la Suisse du 4 mai 2017 conforme à la Section 7 (1) (d)[^5]
 
 L’Autorité Compétente de la Suisse notifie par la présente au Secrétariat de l’Organe de coordination que, conformément à la législation en matière de protection des données de la Suisse, elle doit transmettre les informations présentées dans la Section 2 de cet Accord aux conditions suivantes:
 
-- – les renseignements transmis peuvent être utilisés uniquement aux fins pour lesquelles la Convention du 25 janvier 1988 concernant l’assistance administrative mutuelle en matière fiscale telle qu’amendée par le protocole du 27 mai 2010[^5] et l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers prévoient leur transmission. L’utilisation de telles données à d’autres fins n’est possible qu’après autorisation préalable de l’Autorité Compétente de la SUISSE;
+- – les renseignements transmis peuvent être utilisés uniquement aux fins pour lesquelles la Convention du 25 janvier 1988 concernant l’assistance administrative mutuelle en matière fiscale telle qu’amendée par le protocole du 27 mai 2010[^6] et l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers prévoient leur transmission. L’utilisation de telles données à d’autres fins n’est possible qu’après autorisation préalable de l’Autorité Compétente de la SUISSE;
 - – les renseignements transmis par l’Autorité Compétente de la Suisse ne doivent en aucun cas être utilisés ou publiés par l’Autorité Compétente qui reçoit les renseignements dans des procédures qui auraient comme résultat l’imposition ou l’exécution de la peine de mort ou d’autres violations sévères des droits de l’homme comme la torture, et
-- – pour une juridiction autre qu’une juridiction dont le régime de protection des données a été jugé comme adéquat par la Suisse ou, par analogie, par l’Union européenne[^6], les garanties suivantes sont en vigueur en ce qui concerne les données personnelles transmises par l’Autorité Compétente de la Suisse:
+- – pour une juridiction autre qu’une juridiction dont le régime de protection des données a été jugé comme adéquat par la Suisse ou, par analogie, par l’Union européenne[^7], les garanties suivantes sont en vigueur en ce qui concerne les données personnelles transmises par l’Autorité Compétente de la Suisse:
 
 Droits à l’accès, à la rectification et à l’effacement des donnéesToute personne physique, justifiant de son identité, a le droit d’accéder aux données la concernant traitées par l’Autorité Compétente qui reçoit les renseignements sous réserve que:– les demandes de la personne physique ne soient pas manifestement abusives, en raison de leur fréquence déraisonnable, de leur nombre, de leur caractère répétitif ou systématique, ou– les demandes ne remettent pas en cause le traitement des données, l’établissement, le contrôle, la collecte ou le recouvrement de l’impôt par la juridiction qui reçoit les renseignements.Toute personne physique, justifiant de son identité, peut demander à faire corriger, amender ou effacer des données personnelles la concernant lorsque lesdites données sont présentées de manière inexacte. En cas de doutes sérieux sur la légitimité de la demande, l’Autorité Compétente qui reçoit les renseignements est en mesure de solliciter de plus amples justifications avant de s’exécuter.Si l’Autorité Compétente de la SUISSE informe l’Autorité Compétente qui reçoit les renseignements qu’elle a transmis une information incorrecte, l’Autorité Compétente qui reçoit les renseignements doit corriger, amender ou effacer cette information selon le cas.La personne dont les données personnelles sont transmises doit être informée en termes généraux de la collecte de ces données selon les procédures prévues par le droit de la juridiction qui transmet les renseignements.
 
@@ -585,185 +585,186 @@ La Suisse est liée par les dispositions de l’Accord multilatéral entre autor
 
 |  | Effectif dès le |
 |---|---|
-| Afrique du Sud[^7] | 1<sup>er</sup> janvier 2018 |
-| Albanie[^8] | 1<sup>er</sup> janvier 2021 |
-| Andorre[^9] | 1<sup>er</sup> janvier 2018 |
-| Anguilla[^10] | 1<sup>er</sup> janvier 2019* |
-| Antigua-et-Barbuda[^11] | 1<sup>er</sup> janvier 2019 |
-| Arabie saoudite[^12] | 1<sup>er</sup> janvier 2018 |
-| Argentine[^13] | 1<sup>er</sup> janvier 2018 |
-| Aruba[^14] | 1<sup>er</sup> janvier 2019 |
-| Australie[^15] | 1<sup>er</sup> janvier 2017 |
-| Azerbaïdjan[^16] | 1<sup>er</sup> janvier 2020 |
-| Bahamas[^17] | 1<sup>er</sup> janvier 2019* |
-| Bahreïn[^18] | 1<sup>er</sup> janvier 2019* |
-| Barbade[^19] | 1<sup>er</sup> janvier 2018 |
-| Belize[^20] | 1<sup>er</sup> janvier 2018 |
-| Bermudes[^21] | 1<sup>er</sup> janvier 2018* |
-| Brésil[^22] | 1<sup>er</sup> janvier 2018 |
-| Brunéi Darussalam[^23] | 1<sup>er</sup> janvier 2021 |
-| Canada[^24] | 1<sup>er</sup> janvier 2017 |
-| Chili[^25] | 1<sup>er</sup> janvier 2018 |
-| Chine[^26] | 1<sup>er</sup> janvier 2018 |
-| Colombie[^27] | 1<sup>er</sup> janvier 2018 |
-| Corée (Sud)[^28] | 1<sup>er</sup> janvier 2017 |
-| Costa Rica[^29] | 1<sup>er</sup> janvier 2018 |
-| Curaçao[^30] | 1<sup>er</sup> janvier 2018 |
-| Dominique[^31] | 1<sup>er</sup> janvier 2020 |
-| Émirats arabes unis[^32] | 1<sup>er</sup> janvier 2019* |
-| Équateur[^33] | 1<sup>er</sup> janvier 2023 |
-| Géorgie[^34] | 1<sup>er</sup> janvier 2025 |
-| Ghana[^35] | 1<sup>er</sup> janvier 2020 |
-| Grenade[^36] | 1<sup>er</sup> janvier 2019 |
-| Groenland[^37] | 1<sup>er</sup> janvier 2018 |
-| Guernesey[^38] | 1<sup>er</sup> janvier 2017 |
-| Hong Kong[^39] | 1<sup>er</sup> janvier 2024 |
-| Îles Caïmans[^40] | 1<sup>er</sup> janvier 2018* |
-| Îles Cook[^41] | 1<sup>er</sup> janvier 2018 |
-| Îles Féroé[^42] | 1<sup>er</sup> janvier 2018 |
-| Île de Man[^43] | 1<sup>er</sup> janvier 2017 |
-| Îles Marshall[^44] | 1<sup>er</sup> janvier 2019* |
-| Îles Turques-et-Caïques[^45] | 1<sup>er</sup> janvier 2018* |
-| Îles Vierges britanniques[^46] | 1<sup>er</sup> janvier 2018* |
-| Inde[^47] | 1<sup>er</sup> janvier 2018 |
-| Indonésie[^48] | 1<sup>er</sup> janvier 2018 |
-| Islande[^49] | 1<sup>er</sup> janvier 2017 |
-| Israël[^50] | 1<sup>er</sup> janvier 2019 |
-| Jamaïque[^51] | 1<sup>er</sup> janvier 2023 |
-| Japon[^52] | 1<sup>er</sup> janvier 2017 |
-| Jersey[^53] | 1<sup>er</sup> janvier 2017 |
-| Kazakhstan[^54] | 1<sup>er</sup> janvier 2022 |
-| Kenya[^55] | 1<sup>er</sup> janvier 2024 |
-| Koweït[^56] | 1<sup>er</sup> janvier 2019* |
-| Liban[^57] | 1<sup>er</sup> janvier 2020 |
-| Liechtenstein[^58] | 1<sup>er</sup> janvier 2018 |
-| Macao[^59] | 1<sup>er</sup> janvier 2020 |
-| Malaisie[^60] | 1<sup>er</sup> janvier 2018 |
-| Maldives[^61] | 1<sup>er</sup> janvier 2022 |
-| Maurice[^62] | 1<sup>er</sup> janvier 2018 |
-| Mexique[^63] | 1<sup>er</sup> janvier 2018 |
-| Moldova[^64] | 1<sup>er</sup> janvier 2025 |
-| Monaco[^65] | 1<sup>er</sup> janvier 2018 |
-| Montserrat[^66] | 1<sup>er</sup> janvier 2018 |
-| Nauru[^67] | 1<sup>er</sup> janvier 2019* |
-| Nigéria[^68] | 1<sup>er</sup> janvier 2021 |
-| Norvège[^69] | 1<sup>er</sup> janvier 2017 |
-| Nouvelle-Zélande[^70] | 1<sup>er</sup> janvier 2018 |
-| Nouvelle-Calédonie[^71] | 1<sup>er</sup> janvier 2023* |
-| Oman[^72] | 1<sup>er</sup> janvier 2022 |
-| Ouganda[^73] | 1<sup>er</sup> janvier 2026 |
-| Pakistan[^74] | 1<sup>er</sup> janvier 2020 |
-| Panama[^75] | 1<sup>er</sup> janvier 2019 |
-| Pays-Bas: communes d’outre-mer <br>Bonaire, Saint Eustache, Saba[^76] | 1<sup>er</sup> janvier 2019 |
-| Pérou[^77] | 1<sup>er</sup> janvier 2021 |
-| Qatar[^78] | 1<sup>er</sup> janvier 2019 |
-| Russie[^79] | 1<sup>er</sup> janvier 2018 |
-| Saint-Kitts-et-Nevis[^80] | 1<sup>er</sup> janvier 2018 |
-| Sainte-Lucie[^81] | 1<sup>er</sup> janvier 2018 |
-| Saint-Vincent-et-les-Grenadines[^82] | 1<sup>er</sup> janvier 2018 |
-| Saint-Marin[^83] | 1<sup>er</sup> janvier 2018 |
-| Samoa[^84] | 1<sup>er</sup> janvier 2020 |
-| Seychelles[^85] | 1<sup>er</sup> janvier 2018 |
-| Singapour[^86] | 1<sup>er</sup> janvier 2024 |
-| Sint Maarten[^87] | 1<sup>er</sup> janvier 2023 |
-| Thaïlande[^88] | 1<sup>er</sup> janvier 2024 |
-| Trinité-et-Tobago[^89] | 1<sup>er</sup> janvier 2026* |
-| Turquie[^90] | 1<sup>er</sup> janvier 2021 |
-| Ukraine[^91] | 1<sup>er</sup> janvier 2025 |
-| Uruguay[^92] | 1<sup>er</sup> janvier 2018 |
-| Vanuatu[^93] | 1<sup>er</sup> janvier 2020* |
+| Afrique du Sud[^8] | 1<sup>er</sup> janvier 2018 |
+| Albanie[^9] | 1<sup>er</sup> janvier 2021 |
+| Andorre[^10] | 1<sup>er</sup> janvier 2018 |
+| Anguilla[^11] | 1<sup>er</sup> janvier 2019* |
+| Antigua-et-Barbuda[^12] | 1<sup>er</sup> janvier 2019 |
+| Arabie saoudite[^13] | 1<sup>er</sup> janvier 2018 |
+| Argentine[^14] | 1<sup>er</sup> janvier 2018 |
+| Aruba[^15] | 1<sup>er</sup> janvier 2019 |
+| Australie[^16] | 1<sup>er</sup> janvier 2017 |
+| Azerbaïdjan[^17] | 1<sup>er</sup> janvier 2020 |
+| Bahamas[^18] | 1<sup>er</sup> janvier 2019* |
+| Bahreïn[^19] | 1<sup>er</sup> janvier 2019* |
+| Barbade[^20] | 1<sup>er</sup> janvier 2018 |
+| Belize[^21] | 1<sup>er</sup> janvier 2018 |
+| Bermudes[^22] | 1<sup>er</sup> janvier 2018* |
+| Brésil[^23] | 1<sup>er</sup> janvier 2018 |
+| Brunéi Darussalam[^24] | 1<sup>er</sup> janvier 2021 |
+| Canada[^25] | 1<sup>er</sup> janvier 2017 |
+| Chili[^26] | 1<sup>er</sup> janvier 2018 |
+| Chine[^27] | 1<sup>er</sup> janvier 2018 |
+| Colombie[^28] | 1<sup>er</sup> janvier 2018 |
+| Corée (Sud)[^29] | 1<sup>er</sup> janvier 2017 |
+| Costa Rica[^30] | 1<sup>er</sup> janvier 2018 |
+| Curaçao[^31] | 1<sup>er</sup> janvier 2018 |
+| Dominique[^32] | 1<sup>er</sup> janvier 2020 |
+| Émirats arabes unis[^33] | 1<sup>er</sup> janvier 2019* |
+| Équateur[^34] | 1<sup>er</sup> janvier 2023 |
+| Géorgie[^35] | 1<sup>er</sup> janvier 2025 |
+| Ghana[^36] | 1<sup>er</sup> janvier 2020 |
+| Grenade[^37] | 1<sup>er</sup> janvier 2019 |
+| Groenland[^38] | 1<sup>er</sup> janvier 2018 |
+| Guernesey[^39] | 1<sup>er</sup> janvier 2017 |
+| Hong Kong[^40] | 1<sup>er</sup> janvier 2024 |
+| Îles Caïmans[^41] | 1<sup>er</sup> janvier 2018* |
+| Îles Cook[^42] | 1<sup>er</sup> janvier 2018 |
+| Îles Féroé[^43] | 1<sup>er</sup> janvier 2018 |
+| Île de Man[^44] | 1<sup>er</sup> janvier 2017 |
+| Îles Marshall[^45] | 1<sup>er</sup> janvier 2019* |
+| Îles Turques-et-Caïques[^46] | 1<sup>er</sup> janvier 2018* |
+| Îles Vierges britanniques[^47] | 1<sup>er</sup> janvier 2018* |
+| Inde[^48] | 1<sup>er</sup> janvier 2018 |
+| Indonésie[^49] | 1<sup>er</sup> janvier 2018 |
+| Islande[^50] | 1<sup>er</sup> janvier 2017 |
+| Israël[^51] | 1<sup>er</sup> janvier 2019 |
+| Jamaïque[^52] | 1<sup>er</sup> janvier 2023 |
+| Japon[^53] | 1<sup>er</sup> janvier 2017 |
+| Jersey[^54] | 1<sup>er</sup> janvier 2017 |
+| Kazakhstan[^55] | 1<sup>er</sup> janvier 2022 |
+| Kenya[^56] | 1<sup>er</sup> janvier 2024 |
+| Koweït[^57] | 1<sup>er</sup> janvier 2019* |
+| Liban[^58] | 1<sup>er</sup> janvier 2020 |
+| Liechtenstein[^59] | 1<sup>er</sup> janvier 2018 |
+| Macao[^60] | 1<sup>er</sup> janvier 2020 |
+| Malaisie[^61] | 1<sup>er</sup> janvier 2018 |
+| Maldives[^62] | 1<sup>er</sup> janvier 2022 |
+| Maurice[^63] | 1<sup>er</sup> janvier 2018 |
+| Mexique[^64] | 1<sup>er</sup> janvier 2018 |
+| Moldova[^65] | 1<sup>er</sup> janvier 2025 |
+| Monaco[^66] | 1<sup>er</sup> janvier 2018 |
+| Montserrat[^67] | 1<sup>er</sup> janvier 2018 |
+| Nauru[^68] | 1<sup>er</sup> janvier 2019* |
+| Nigéria[^69] | 1<sup>er</sup> janvier 2021 |
+| Norvège[^70] | 1<sup>er</sup> janvier 2017 |
+| Nouvelle-Zélande[^71] | 1<sup>er</sup> janvier 2018 |
+| Nouvelle-Calédonie[^72] | 1<sup>er</sup> janvier 2023* |
+| Oman[^73] | 1<sup>er</sup> janvier 2022 |
+| Ouganda[^74] | 1<sup>er</sup> janvier 2026 |
+| Pakistan[^75] | 1<sup>er</sup> janvier 2020 |
+| Panama[^76] | 1<sup>er</sup> janvier 2019 |
+| Pays-Bas: communes d’outre-mer <br>Bonaire, Saint Eustache, Saba[^77] | 1<sup>er</sup> janvier 2019 |
+| Pérou[^78] | 1<sup>er</sup> janvier 2021 |
+| Qatar[^79] | 1<sup>er</sup> janvier 2019 |
+| Russie[^80] | 1<sup>er</sup> janvier 2018 |
+| Saint-Kitts-et-Nevis[^81] | 1<sup>er</sup> janvier 2018 |
+| Sainte-Lucie[^82] | 1<sup>er</sup> janvier 2018 |
+| Saint-Vincent-et-les-Grenadines[^83] | 1<sup>er</sup> janvier 2018 |
+| Saint-Marin[^84] | 1<sup>er</sup> janvier 2018 |
+| Samoa[^85] | 1<sup>er</sup> janvier 2020 |
+| Seychelles[^86] | 1<sup>er</sup> janvier 2018 |
+| Singapour[^87] | 1<sup>er</sup> janvier 2024 |
+| Sint Maarten[^88] | 1<sup>er</sup> janvier 2023 |
+| Thaïlande[^89] | 1<sup>er</sup> janvier 2024 |
+| Trinité-et-Tobago[^90] | 1<sup>er</sup> janvier 2026* |
+| Turquie[^91] | 1<sup>er</sup> janvier 2021 |
+| Ukraine[^92] | 1<sup>er</sup> janvier 2025 |
+| Uruguay[^93] | 1<sup>er</sup> janvier 2018 |
+| Vanuatu[^94] | 1<sup>er</sup> janvier 2020* |
 | * Ces États et territoires appliquent l’échange automatique de renseignements de manière non-réciproque permanente sur la base d’une notification selon la section 7(1)(b) de l’Accord multilatéral. Cela veut dire qu’ils ne reçoivent pas de données relatives aux comptes financiers de la part de la Suisse, mais lui transfèrent de tels renseignements. |  |
 
-[^1]: RO 2016 4717
-[^2]: RS 0.652.1
-[^3]: Voir la notification de la Suisse du 4 mai 2017 à la fin du texte.
-[^4]: RO 2017 3533; Cette notification remplace la notification du 21 déc. 2016 (non publiée) et reste valable jusqu’à ce que le Secrétariat de l’Organe de coordination soit avisé de toute modification de la présente notification.
-[^5]: RS 0.652.1
-[^6]: La Suisse est au bénéfice d’une décision d’adéquation de la Commission européenne adoptée sur la base de l’art. 25, par. 6 de la directive 95/46/CE du Parlement européen et du Conseil, du 24 octobre 1995, relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel et à la libre circulation de ces données.
-[^7]: AF du 5 déc. 2017 (RO 2017 7749).
-[^8]: AF du 10 déc. 2019 (RO 2021 764).
-[^9]: AF du 5 déc. 2017 (RO 2017 7675).
-[^10]: AF du 13 déc. 2018 (RO 2019 89).
-[^11]: AF du 5 déc. 2017 (RO 2017 7677).
-[^12]: AF du 6 déc. 2017 (RO 2017 7745).
-[^13]: AF du 5 déc. 2017 (RO 2017 7679).
-[^14]: AF du 5 déc. 2017 (RO 2017 7681).
-[^15]: AF du 31 mai 2016 (RO 2016 4795).
-[^16]: AF du 10 déc. 2019 (RO 2020 231).
-[^17]: AF du 13 déc. 2018 (RO 2019 91).
-[^18]: AF du 13 déc. 2018 (RO 2019 93).
-[^19]: AF du 5 déc. 2017 (RO 2017 7683).
-[^20]: AF du 5 déc. 2017 (RO 2017 7685).
-[^21]: AF du 5 déc. 2017 (RO 2017 7687).
-[^22]: AF du 5 déc. 2017 (RO 2017 7689).
-[^23]: AF du 10 déc. 2019 (RO 2021 765).
-[^24]: AF du 12 déc. 2016 (RO 2016 5307).
-[^25]: AF du 5 déc. 2017 (RO 2017 7695).
-[^26]: AF du 5 déc. 2017 (RO 2017 7697).
-[^27]: AF du 5 déc. 2017 (RO 2017 7717).
-[^28]: AF du 12 déc. 2016 (RO 2016 5309).
-[^29]: AF du 5 déc. 2017 (RO 2017 7701).
-[^30]: AF du 5 déc. 2017 (RO 2017 7703).
-[^31]: AF du 10 déc. 2019 (RO 2020 233).
-[^32]: AF du 5 déc. 2017 (RO 2017 7755).
-[^33]: AF du 8 déc. 2022 (RO 2023 103).
-[^34]: AF du 8 déc. 2022 (RO 2025 77).
-[^35]: AF du 10 déc. 2019 (RO 2020 235).
-[^36]: AF du 5 déc. 2017 (RO 2017 7707).
-[^37]: AF du 5 déc. 2017 (RO 2017 7709).
-[^38]: AF du 12 déc. 2016 (RO 2016 5311).
-[^39]: AF du 13 déc. 2018 (RO 2024 16).
-[^40]: AF du 5 déc. 2017 (RO 2017 7693).
-[^41]: AF du 5 déc. 2017 (RO 2017 7699).
-[^42]: AF du 5 déc. 2017 (RO 2017 7705).
-[^43]: AF du 12 déc. 2016 (RO 2016 5313).
-[^44]: AF du 5 déc. 2017 (RO 2017 7723).
-[^45]: AF du 5 déc. 2017 (RO 2017 7751).
-[^46]: AF du 5 déc. 2017 (RO 2017 7691).
-[^47]: AF du 5 déc. 2017 (RO 2017 7711).
-[^48]: AF du 5 déc. 2017 (RO 2017 7713).
-[^49]: AF du 12 déc. 2016 (RO 2016 5315).
-[^50]: AF du 5 déc. 2017 (RO 2017 7715, 2019 87).
-[^51]: AF du 8 déc. 2022 (RO 2023 104).
-[^52]: AF du 12 déc. 2016 (RO 2016 5317).
-[^53]: AF du 12 déc. 2016 (RO 2016 5319).
-[^54]: AF du 10 déc. 2019 (RO 2022 33).
-[^55]: AF du 8 déc. 2022 (RO 2024 17).
-[^56]: AF du 13 déc. 2018 (RO 2019 97).
-[^57]: AF du 10 déc. 2019 (RO 2020 237).
-[^58]: AF du 5 déc. 2017 (RO 2017 7719).
-[^59]: AF du 10 déc. 2019 (RO 2020 239).
-[^60]: AF du 5 déc. 2017 (RO 2017 7721).
-[^61]: AF du 10 déc. 2019 (RO 2022 34).
-[^62]: AF du 5 déc. 2017 (RO 2017 7725).
-[^63]: AF du 5 déc. 2017 (RO 2017 7727).
-[^64]: AF du 8 déc. 2022 (RO 2025 78).
-[^65]: AF du 5 déc. 2017 (RO 2017 7729).
-[^66]: AF du 5 déc. 2017 (RO 2017 7731).
-[^67]: AF du 13 déc. 2018 (RO 2019 99).
-[^68]: AF du 10 déc. 2019 (RO 2021 766).
-[^69]: AF du 12 déc. 2016 (RO 2016 5321).
-[^70]: AF du 12 déc. 2017 (RO 2017 7733).
-[^71]: AF du 8 déc. 2022 (RO 2023 105).
-[^72]: AF du 10 déc. 2019 (RO 2022 35).
-[^73]: AF du 8 déc. 2022 (RO 2026 55).
-[^74]: AF du 10 déc. 2019 (RO 2020 241).
-[^75]: AF du 13 déc. 2018 (RO 2019 103).
-[^76]: AF du 13 déc. 2018 (RO 2019 101).
-[^77]: AF du 10 déc. 2019 (RO 2021 767).
-[^78]: AF du 13 déc. 2018 (RO 2019 95).
-[^79]: AF du 5 déc. 2017 (RO 2017 7735).
-[^80]: AF du 5 déc. 2017 (RO 2017 7737).
-[^81]: AF du 5 déc. 2017 (RO 2017 7739).
-[^82]: AF du 5 déc. 2017 (RO 2017 7741).
-[^83]: AF du 5 déc. 2017 (RO 2017 7743).
-[^84]: AF du 10 déc. 2019 (RO 2020 243).
-[^85]: AF du 5 déc. 2017 (RO 2017 7747).
-[^86]: AF du 13 déc. 2018 (RO 2024 18).
-[^87]: AF du 10 déc. 2019 (RO 2023 106).
-[^88]: AF du 8 déc. 2022 (RO 2024 19).
-[^89]: AF du 10 déc. 2019 (RO 2026 54).
-[^90]: AF du 3 mars 2020 (RO 2021 768).
-[^91]: AF du 8 déc. 2022 (RO 2025 79).
-[^92]: AF du 5 déc. 2017 (RO 2017 7753).
-[^93]: AF du 10 déc. 2019 (RO 2020 245).
+[^1]: L’Addendum du 8 juin 2023 (RS 0.653.11; RO 2025 863) est inséré dans ce texte, mais n’est applicable que pour les États l’ayant ratifié. Voir en conséquence son propre champ d’application.
+[^2]: RO 2016 4717
+[^3]: RS 0.652.1
+[^4]: Voir la notification de la Suisse du 4 mai 2017 à la fin du texte.
+[^5]: RO 2017 3533; Cette notification remplace la notification du 21 déc. 2016 (non publiée) et reste valable jusqu’à ce que le Secrétariat de l’Organe de coordination soit avisé de toute modification de la présente notification.
+[^6]: RS 0.652.1
+[^7]: La Suisse est au bénéfice d’une décision d’adéquation de la Commission européenne adoptée sur la base de l’art. 25, par. 6 de la directive 95/46/CE du Parlement européen et du Conseil, du 24 octobre 1995, relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel et à la libre circulation de ces données.
+[^8]: AF du 5 déc. 2017 (RO 2017 7749).
+[^9]: AF du 10 déc. 2019 (RO 2021 764).
+[^10]: AF du 5 déc. 2017 (RO 2017 7675).
+[^11]: AF du 13 déc. 2018 (RO 2019 89).
+[^12]: AF du 5 déc. 2017 (RO 2017 7677).
+[^13]: AF du 6 déc. 2017 (RO 2017 7745).
+[^14]: AF du 5 déc. 2017 (RO 2017 7679).
+[^15]: AF du 5 déc. 2017 (RO 2017 7681).
+[^16]: AF du 31 mai 2016 (RO 2016 4795).
+[^17]: AF du 10 déc. 2019 (RO 2020 231).
+[^18]: AF du 13 déc. 2018 (RO 2019 91).
+[^19]: AF du 13 déc. 2018 (RO 2019 93).
+[^20]: AF du 5 déc. 2017 (RO 2017 7683).
+[^21]: AF du 5 déc. 2017 (RO 2017 7685).
+[^22]: AF du 5 déc. 2017 (RO 2017 7687).
+[^23]: AF du 5 déc. 2017 (RO 2017 7689).
+[^24]: AF du 10 déc. 2019 (RO 2021 765).
+[^25]: AF du 12 déc. 2016 (RO 2016 5307).
+[^26]: AF du 5 déc. 2017 (RO 2017 7695).
+[^27]: AF du 5 déc. 2017 (RO 2017 7697).
+[^28]: AF du 5 déc. 2017 (RO 2017 7717).
+[^29]: AF du 12 déc. 2016 (RO 2016 5309).
+[^30]: AF du 5 déc. 2017 (RO 2017 7701).
+[^31]: AF du 5 déc. 2017 (RO 2017 7703).
+[^32]: AF du 10 déc. 2019 (RO 2020 233).
+[^33]: AF du 5 déc. 2017 (RO 2017 7755).
+[^34]: AF du 8 déc. 2022 (RO 2023 103).
+[^35]: AF du 8 déc. 2022 (RO 2025 77).
+[^36]: AF du 10 déc. 2019 (RO 2020 235).
+[^37]: AF du 5 déc. 2017 (RO 2017 7707).
+[^38]: AF du 5 déc. 2017 (RO 2017 7709).
+[^39]: AF du 12 déc. 2016 (RO 2016 5311).
+[^40]: AF du 13 déc. 2018 (RO 2024 16).
+[^41]: AF du 5 déc. 2017 (RO 2017 7693).
+[^42]: AF du 5 déc. 2017 (RO 2017 7699).
+[^43]: AF du 5 déc. 2017 (RO 2017 7705).
+[^44]: AF du 12 déc. 2016 (RO 2016 5313).
+[^45]: AF du 5 déc. 2017 (RO 2017 7723).
+[^46]: AF du 5 déc. 2017 (RO 2017 7751).
+[^47]: AF du 5 déc. 2017 (RO 2017 7691).
+[^48]: AF du 5 déc. 2017 (RO 2017 7711).
+[^49]: AF du 5 déc. 2017 (RO 2017 7713).
+[^50]: AF du 12 déc. 2016 (RO 2016 5315).
+[^51]: AF du 5 déc. 2017 (RO 2017 7715, 2019 87).
+[^52]: AF du 8 déc. 2022 (RO 2023 104).
+[^53]: AF du 12 déc. 2016 (RO 2016 5317).
+[^54]: AF du 12 déc. 2016 (RO 2016 5319).
+[^55]: AF du 10 déc. 2019 (RO 2022 33).
+[^56]: AF du 8 déc. 2022 (RO 2024 17).
+[^57]: AF du 13 déc. 2018 (RO 2019 97).
+[^58]: AF du 10 déc. 2019 (RO 2020 237).
+[^59]: AF du 5 déc. 2017 (RO 2017 7719).
+[^60]: AF du 10 déc. 2019 (RO 2020 239).
+[^61]: AF du 5 déc. 2017 (RO 2017 7721).
+[^62]: AF du 10 déc. 2019 (RO 2022 34).
+[^63]: AF du 5 déc. 2017 (RO 2017 7725).
+[^64]: AF du 5 déc. 2017 (RO 2017 7727).
+[^65]: AF du 8 déc. 2022 (RO 2025 78).
+[^66]: AF du 5 déc. 2017 (RO 2017 7729).
+[^67]: AF du 5 déc. 2017 (RO 2017 7731).
+[^68]: AF du 13 déc. 2018 (RO 2019 99).
+[^69]: AF du 10 déc. 2019 (RO 2021 766).
+[^70]: AF du 12 déc. 2016 (RO 2016 5321).
+[^71]: AF du 12 déc. 2017 (RO 2017 7733).
+[^72]: AF du 8 déc. 2022 (RO 2023 105).
+[^73]: AF du 10 déc. 2019 (RO 2022 35).
+[^74]: AF du 8 déc. 2022 (RO 2026 55).
+[^75]: AF du 10 déc. 2019 (RO 2020 241).
+[^76]: AF du 13 déc. 2018 (RO 2019 103).
+[^77]: AF du 13 déc. 2018 (RO 2019 101).
+[^78]: AF du 10 déc. 2019 (RO 2021 767).
+[^79]: AF du 13 déc. 2018 (RO 2019 95).
+[^80]: AF du 5 déc. 2017 (RO 2017 7735).
+[^81]: AF du 5 déc. 2017 (RO 2017 7737).
+[^82]: AF du 5 déc. 2017 (RO 2017 7739).
+[^83]: AF du 5 déc. 2017 (RO 2017 7741).
+[^84]: AF du 5 déc. 2017 (RO 2017 7743).
+[^85]: AF du 10 déc. 2019 (RO 2020 243).
+[^86]: AF du 5 déc. 2017 (RO 2017 7747).
+[^87]: AF du 13 déc. 2018 (RO 2024 18).
+[^88]: AF du 10 déc. 2019 (RO 2023 106).
+[^89]: AF du 8 déc. 2022 (RO 2024 19).
+[^90]: AF du 10 déc. 2019 (RO 2026 54).
+[^91]: AF du 3 mars 2020 (RO 2021 768).
+[^92]: AF du 8 déc. 2022 (RO 2025 79).
+[^93]: AF du 5 déc. 2017 (RO 2017 7753).
+[^94]: AF du 10 déc. 2019 (RO 2020 245).
