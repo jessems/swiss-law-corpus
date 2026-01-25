@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/863"
 title: "Addendum du 8 juin 2023 à l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/863/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2025-863-20260101-fr-xml.xml"
+version: "2026-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/863/20260126/fr/xml/fedlex-data-admin-ch-eli-cc-2025-863-20260126-fr-xml.xml"
 format: "akn"
 ---
 
@@ -18,9 +18,11 @@ Addendum à l’Accord multilatéral <br>entre autorités compétentes concernan
 
 Conclu le 8 juin 2023<br>Approuvé par l’Assemblée fédérale le 26 septembre 2025[^1]<br>Appliqué provisoirement dès le 1<sup>er</sup> janvier 2026
 
-(État le 1<sup>er</sup> janvier 2026)
+Entré en vigueur le 26 janvier 2026[^2]
 
-Considérant que les Autorités compétentes sont signataires de l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers («Accord»)[^2],
+(État le 26 janvier 2026)
+
+Considérant que les Autorités compétentes sont signataires de l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers («Accord»)[^3],
 
 considérant que les Autorités compétentes ont l’intention d’améliorer en permanence le respect des obligations fiscales à l’échelle internationale en mettant à profit leurs relations d’assistance mutuelle en matière fiscale, comme en témoignent les échanges automatiques de renseignements existants en vertu de l’Accord,
 
@@ -233,4 +235,5 @@ A. Les modifications apportées à la Norme commune de déclaration prennent eff
 B. Nonobstant le par. A, en vertu de la section I, par. A, al. 1, let. b, et 6<sup>bis</sup>, pour chaque Compte déclarable géré par une Institution financière déclarante au [date d’entrée en vigueur de la Norme commune de déclaration révisée – 1 jour] et pour les périodes de déclaration se terminant la deuxième année civile suivant cette date, les renseignements relatifs à la ou aux fonctions en vertu de laquelle ou desquelles chaque Personne devant faire l’objet d’une déclaration est une Personne détenant le contrôle de l’Entité ou un détenteur de Titres de participation de l’Entité ne doivent être déclarés que s’ils figurent dans les données conservées par l’Institution financière déclarante et pouvant faire l’objet de recherches par voie électronique.
 
 [^1]: FF 2025 2908
-[^2]: RS 0.653.1
+[^2]: RO 2026 57
+[^3]: RS 0.653.1
