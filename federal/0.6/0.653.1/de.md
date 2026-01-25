@@ -4,8 +4,8 @@ sr: "0.653.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/759"
 title: "Multilaterale Vereinbarung vom 29. Oktober 2014 der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten (mit Beilage)"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2016-759-20260101-de-xml-2.xml"
+version: "2026-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20260126/de/xml/fedlex-data-admin-ch-eli-cc-2016-759-20260126-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,17 +15,17 @@ AS **2016** 4721; BBl **2015** 5437
 
 Übersetzung
 
-Multilaterale Vereinbarung <br>der zuständigen Behörden über den automatischen <br>Informationsaustausch über Finanzkonten
+Multilaterale Vereinbarung <br>der zuständigen Behörden über den automatischen <br>Informationsaustausch über Finanzkonten[^1]
 
 Abgeschlossen am 29. Oktober 2014
 
-Von der Bundesversammlung genehmigt am 18. Dezember 2015[^1]
+Von der Bundesversammlung genehmigt am 18. Dezember 2015[^2]
 
 In Kraft getreten am 1. Januar 2017
 
-(Stand am 1. Januar 2026)
+(Stand am 26. Januar 2026)
 
-In der Erwägung, dass die Staaten der Unterzeichner der multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten («Vereinbarung») Vertragsparteien des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen beziehungsweise des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen in der durch das Protokoll zur Änderung des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen geänderten Fassung («Amtshilfeübereinkommen»)[^2] oder darunter fallende Hoheitsgebiete sind oder das Amtshilfeübereinkommen unterzeichnet oder ihre entsprechende Absicht bekundet haben und anerkennen, dass das Amtshilfeübereinkommen vor dem ersten Austausch von Informationen über Finanzkonten für sie in Kraft und wirksam sein muss;
+In der Erwägung, dass die Staaten der Unterzeichner der multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten («Vereinbarung») Vertragsparteien des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen beziehungsweise des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen in der durch das Protokoll zur Änderung des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen geänderten Fassung («Amtshilfeübereinkommen»)[^3] oder darunter fallende Hoheitsgebiete sind oder das Amtshilfeübereinkommen unterzeichnet oder ihre entsprechende Absicht bekundet haben und anerkennen, dass das Amtshilfeübereinkommen vor dem ersten Austausch von Informationen über Finanzkonten für sie in Kraft und wirksam sein muss;
 
 in der Erwägung, dass die Staaten beabsichtigen, die Steuerehrlichkeit bei internationalen Sachverhalten durch den weiteren Ausbau ihrer Beziehungen im Bereich der gegenseitigen Unterstützung in Steuersachen zu fördern;
 
@@ -62,7 +62,7 @@ sind die zuständigen Behörden wie folgt übereingekommen:
 
 2. Jeder [im englischen und im französischen Wortlaut] grossgeschriebene und in dieser Vereinbarung nicht definierte Ausdruck wird die Bedeutung haben, die ihm zum jeweiligen Zeitpunkt nach dem Recht des die Vereinbarung anwendenden Staates zukommt, wobei diese Bedeutung mit der im gemeinsamen Meldestandard festgelegten Bedeutung übereinstimmt. Jeder in dieser Vereinbarung oder im gemeinsamen Meldestandard nicht definierte Ausdruck wird, sofern der Zusammenhang nichts anderes erfordert und die zuständigen Behörden sich nicht (im Rahmen ihres innerstaatlichen Rechts) auf eine gemeinsame Bedeutung einigen, die Bedeutung haben, die ihm zum jeweiligen Zeitpunkt nach dem Recht des diese Vereinbarung anwendenden Staates zukommt, wobei die Bedeutung nach dem in diesem Staat geltenden Steuerrecht Vorrang hat vor einer Bedeutung, die dem Ausdruck nach dem sonstigen Recht dieses Staates zukommt.
 
-# Abschnitt 2:[^3] Austausch von Informationen in Bezug auf meldepflichtige Konten
+# Abschnitt 2:[^4] Austausch von Informationen in Bezug auf meldepflichtige Konten
 
 1.1 Gemäss den Artikeln 6 und 22 des Amtshilfeübereinkommens und vorbehaltlich der geltenden Melde- und Sorgfaltsvorschriften nach dem gemeinsamen Meldestandard wird jede zuständige Behörde die gemäss diesen Vorschriften beschafften und in Absatz 2 genannten Informationen jährlich mit den anderen zuständigen Behörden automatisch austauschen, in Bezug auf die diese Vereinbarung wirksam ist.
 
@@ -553,19 +553,19 @@ A. Ein Staat muss über entsprechende Vorschriften und Verwaltungsverfahren verf
 - 4. Verwaltungsverfahren zur Sicherstellung, dass bei den Rechtsträgern und Konten, die nach innerstaatlichem Recht als nicht meldende Finanzinstitute beziehungsweise ausgenommene Konten gelten, weiterhin ein geringes Risiko besteht, dass sie zur Steuerhinterziehung missbraucht werden; sowie
 - 5. wirksamen Durchsetzungsbestimmungen bei Nichteinhaltung der Vorschriften.
 
-# Abschnitt X: Übergangsmassnahmen
+## Abschnitt X: Übergangsmassnahmen
 
 A. Die Änderungen am gemeinsamen Meldestandard werden am [Datum des Wirksamwerdens des geänderten gemeinsamen Meldestandards] wirksam.
 
 B. Ungeachtet des Unterabschnitts A sind die nach Abschnitt I Unterabschnitt A Nummer 1 Buchstabe b und Nummer 6<sup>bis</sup> zu meldenden Informationen über die Rolle(n), aufgrund derer meldepflichtige Personen beherrschende Personen beziehungsweise Inhaber von Eigenkapitalbeteiligungen am Rechtsträger sind, für jedes meldepflichtige Konto, das zum [Datum des Wirksamwerdens des überarbeiteten gemeinsamen Meldestandards – 1 Tag] von einem meldenden Finanzinstitut geführt wurde, und für Meldezeiträume, die spätestens im zweiten Kalenderjahr nach diesem Tag enden, nur dann zu melden, wenn diese Informationen in den elektronisch durchsuchbaren Daten des meldenden Finanzinstituts verfügbar sind.
 
-# Notifikation der Schweiz vom 4. Mai 2017 nach Abschnitt 7 Absatz 1 Buchstabe d[^4]
+# Notifikation der Schweiz vom 4. Mai 2017 nach Abschnitt 7 Absatz 1 Buchstabe d[^5]
 
 Die zuständige Behörde der Schweiz notifiziert hiermit dem Sekretariat des Koordinierungsgremiums, dass sie die in Abschnitt 2 dieser Vereinbarung festgelegten Informationen gemäss der Datenschutzgesetzgebung der Schweiz übermittelt, vorausgesetzt:
 
-- – die übermittelten Informationen werden ausschliesslich für die im Übereinkommen über die gegenseitige Amtshilfe in Steuersachen vom 25. Januar 1988 in der mit dem Protokoll vom 27. Mai 2010 revidierten Fassung[^5] und in der multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten festgelegten Zwecke verwendet, für welche die Übermittlung dieser Daten vorgesehen ist. Die Verwendung dieser Daten zu anderen Zwecken ist nur mit vorgängiger Zustimmung der zuständigen Behörde der Schweiz möglich;
+- – die übermittelten Informationen werden ausschliesslich für die im Übereinkommen über die gegenseitige Amtshilfe in Steuersachen vom 25. Januar 1988 in der mit dem Protokoll vom 27. Mai 2010 revidierten Fassung[^6] und in der multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten festgelegten Zwecke verwendet, für welche die Übermittlung dieser Daten vorgesehen ist. Die Verwendung dieser Daten zu anderen Zwecken ist nur mit vorgängiger Zustimmung der zuständigen Behörde der Schweiz möglich;
 - – die von der zuständigen Behörde der Schweiz übermittelten Informationen dürfen in keinem Fall von der zuständige Behörde, welche die Informationen erhält, in Verfahren verwendet oder veröffentlicht werden, welche die Verhängung oder Vollstreckung der Todesstrafe oder eine andere schwere Verletzung der Menschenrechte wie Folter zur Folge hätten; und
-- – für einen anderen als von der Schweiz oder analogieweise von der Europäischen Union[^6] hinsichtlich der Datenschutzregelung als angemessen erachteten Staat gelten folgende Garantien bezüglich der von der Schweiz übermittelten Personendaten:
+- – für einen anderen als von der Schweiz oder analogieweise von der Europäischen Union[^7] hinsichtlich der Datenschutzregelung als angemessen erachteten Staat gelten folgende Garantien bezüglich der von der Schweiz übermittelten Personendaten:
 
 Recht auf Auskunft, Berichtigung und Löschung der Daten
 
@@ -609,185 +609,186 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung über den
 
 |  | Wirksam ab |
 |---|---|
-| Albanien[^7] | 1. Januar 2021 |
-| Andorra[^8] | 1. Januar 2018 |
-| Anguilla[^9] | 1. Januar 2019* |
-| Antigua und Barbuda[^10] | 1. Januar 2019 |
-| Argentinien[^11] | 1. Januar 2018 |
-| Aruba[^12] | 1. Januar 2019 |
-| Aserbaidschan[^13] | 1. Januar 2020 |
-| Australien[^14] | 1. Januar 2017 |
-| Bahamas[^15] | 1. Januar 2019* |
-| Bahrain[^16] | 1. Januar 2019* |
-| Barbados[^17] | 1. Januar 2018 |
-| Belize[^18] | 1. Januar 2018 |
-| Bermuda[^19] | 1. Januar 2018* |
-| Brasilien[^20] | 1. Januar 2018 |
-| Britische Jungferninseln[^21] | 1. Januar 2018* |
-| Brunei Darussalam[^22] | 1. Januar 2021 |
-| Chile[^23] | 1. Januar 2018 |
-| China[^24] | 1. Januar 2018 |
-| Cookinseln[^25] | 1. Januar 2018 |
-| Costa Rica[^26] | 1. Januar 2018 |
-| Curaçao[^27] | 1. Januar 2018 |
-| Dominica[^28] | 1. Januar 2020 |
-| Ecuador[^29] | 1. Januar 2023 |
-| Färöer-Inseln[^30] | 1. Januar 2018 |
-| Georgien[^31] | 1. Januar 2025 |
-| Ghana[^32] | 1. Januar 2020 |
-| Grenada[^33] | 1. Januar 2019 |
-| Grönland[^34] | 1. Januar 2018 |
-| Guernsey[^35] | 1. Januar 2017 |
-| Hong Kong[^36] | 1. Januar 2024 |
-| Indien[^37] | 1. Januar 2018 |
-| Indonesien[^38] | 1. Januar 2018 |
-| Insel Man[^39] | 1. Januar 2017 |
-| Island[^40] | 1. Januar 2017 |
-| Israel[^41] | 1. Januar 2019 |
-| Jamaica[^42] | 1. Januar 2023 |
-| Japan[^43] | 1. Januar 2017 |
-| Jersey[^44] | 1. Januar 2017 |
-| Kaimaninseln[^45] | 1. Januar 2018* |
-| Kanada[^46] | 1. Januar 2017 |
-| Kasachstan[^47] | 1. Januar 2022 |
-| Katar[^48] | 1. Januar 2019 |
-| Kenia[^49] | 1. Januar 2024 |
-| Kolumbien[^50] | 1. Januar 2018 |
-| Korea (Süd)[^51] | 1. Januar 2017 |
-| Kuwait[^52] | 1. Januar 2019* |
-| Libanon[^53] | 1. Januar 2020 |
-| Liechtenstein[^54] | 1. Januar 2018 |
-| Macao[^55] | 1. Januar 2020 |
-| Malaysia[^56] | 1. Januar 2018 |
-| Malediven[^57] | 1. Januar 2022 |
-| Marshallinseln[^58] | 1. Januar 2019* |
-| Mauritius[^59] | 1. Januar 2018 |
-| Mexiko[^60] | 1. Januar 2018 |
-| Moldau[^61] | 1. Januar 2025 |
-| Monaco[^62] | 1. Januar 2018 |
-| Montserrat[^63] | 1. Januar 2018 |
-| Nauru[^64] | 1. Januar 2019* |
-| Neukaledonien[^65] | 1. Januar 2023* |
-| Neuseeland[^66] | 1. Januar 2018 |
-| Niederländische Überseegemeinden Bonaire, Saint Eustatius und Saba[^67] | 1. Januar 2019 |
-| Nigeria[^68] | 1. Januar 2021 |
-| Norwegen[^69] | 1. Januar 2017 |
-| Oman[^70] | 1. Januar 2022 |
-| Pakistan[^71] | 1. Januar 2020 |
-| Panama[^72] | 1. Januar 2019 |
-| Peru[^73] | 1. Januar 2021 |
-| Russland[^74] | 1. Januar 2018 |
-| Saint Kitts und Nevis[^75] | 1. Januar 2018 |
-| Saint Lucia[^76] | 1. Januar 2018 |
-| Saint Vincent und die Grenadinen[^77] | 1. Januar 2018 |
-| Samoa[^78] | 1. Januar 2020 |
-| San Marino[^79] | 1. Januar 2018 |
-| Saudi-Arabien[^80] | 1. Januar 2018 |
-| Seychellen[^81] | 1. Januar 2018 |
-| Singapur[^82] | 1. Januar 2024 |
-| Sint Maarten[^83] | 1. Januar 2023 |
-| Südafrika[^84] | 1. Januar 2018 |
-| Thailand[^85] | 1. Januar 2024 |
-| Trinidad und Tobago[^86] | 1. Januar 2026* |
-| Türkei[^87] | 1. Januar 2021 |
-| Turks- und Caicos-Inseln[^88] | 1. Januar 2018* |
-| Uganda[^89] | 1. Januar 2026 |
-| Ukraine[^90] | 1. Januar 2025 |
-| Uruguay[^91] | 1. Januar 2018 |
-| Vanuatu[^92] | 1. Januar 2020* |
-| Vereinigte Arabische Emirate[^93] | 1. Januar 2019* |
+| Albanien[^8] | 1. Januar 2021 |
+| Andorra[^9] | 1. Januar 2018 |
+| Anguilla[^10] | 1. Januar 2019* |
+| Antigua und Barbuda[^11] | 1. Januar 2019 |
+| Argentinien[^12] | 1. Januar 2018 |
+| Aruba[^13] | 1. Januar 2019 |
+| Aserbaidschan[^14] | 1. Januar 2020 |
+| Australien[^15] | 1. Januar 2017 |
+| Bahamas[^16] | 1. Januar 2019* |
+| Bahrain[^17] | 1. Januar 2019* |
+| Barbados[^18] | 1. Januar 2018 |
+| Belize[^19] | 1. Januar 2018 |
+| Bermuda[^20] | 1. Januar 2018* |
+| Brasilien[^21] | 1. Januar 2018 |
+| Britische Jungferninseln[^22] | 1. Januar 2018* |
+| Brunei Darussalam[^23] | 1. Januar 2021 |
+| Chile[^24] | 1. Januar 2018 |
+| China[^25] | 1. Januar 2018 |
+| Cookinseln[^26] | 1. Januar 2018 |
+| Costa Rica[^27] | 1. Januar 2018 |
+| Curaçao[^28] | 1. Januar 2018 |
+| Dominica[^29] | 1. Januar 2020 |
+| Ecuador[^30] | 1. Januar 2023 |
+| Färöer-Inseln[^31] | 1. Januar 2018 |
+| Georgien[^32] | 1. Januar 2025 |
+| Ghana[^33] | 1. Januar 2020 |
+| Grenada[^34] | 1. Januar 2019 |
+| Grönland[^35] | 1. Januar 2018 |
+| Guernsey[^36] | 1. Januar 2017 |
+| Hong Kong[^37] | 1. Januar 2024 |
+| Indien[^38] | 1. Januar 2018 |
+| Indonesien[^39] | 1. Januar 2018 |
+| Insel Man[^40] | 1. Januar 2017 |
+| Island[^41] | 1. Januar 2017 |
+| Israel[^42] | 1. Januar 2019 |
+| Jamaica[^43] | 1. Januar 2023 |
+| Japan[^44] | 1. Januar 2017 |
+| Jersey[^45] | 1. Januar 2017 |
+| Kaimaninseln[^46] | 1. Januar 2018* |
+| Kanada[^47] | 1. Januar 2017 |
+| Kasachstan[^48] | 1. Januar 2022 |
+| Katar[^49] | 1. Januar 2019 |
+| Kenia[^50] | 1. Januar 2024 |
+| Kolumbien[^51] | 1. Januar 2018 |
+| Korea (Süd)[^52] | 1. Januar 2017 |
+| Kuwait[^53] | 1. Januar 2019* |
+| Libanon[^54] | 1. Januar 2020 |
+| Liechtenstein[^55] | 1. Januar 2018 |
+| Macao[^56] | 1. Januar 2020 |
+| Malaysia[^57] | 1. Januar 2018 |
+| Malediven[^58] | 1. Januar 2022 |
+| Marshallinseln[^59] | 1. Januar 2019* |
+| Mauritius[^60] | 1. Januar 2018 |
+| Mexiko[^61] | 1. Januar 2018 |
+| Moldau[^62] | 1. Januar 2025 |
+| Monaco[^63] | 1. Januar 2018 |
+| Montserrat[^64] | 1. Januar 2018 |
+| Nauru[^65] | 1. Januar 2019* |
+| Neukaledonien[^66] | 1. Januar 2023* |
+| Neuseeland[^67] | 1. Januar 2018 |
+| Niederländische Überseegemeinden Bonaire, Saint Eustatius und Saba[^68] | 1. Januar 2019 |
+| Nigeria[^69] | 1. Januar 2021 |
+| Norwegen[^70] | 1. Januar 2017 |
+| Oman[^71] | 1. Januar 2022 |
+| Pakistan[^72] | 1. Januar 2020 |
+| Panama[^73] | 1. Januar 2019 |
+| Peru[^74] | 1. Januar 2021 |
+| Russland[^75] | 1. Januar 2018 |
+| Saint Kitts und Nevis[^76] | 1. Januar 2018 |
+| Saint Lucia[^77] | 1. Januar 2018 |
+| Saint Vincent und die Grenadinen[^78] | 1. Januar 2018 |
+| Samoa[^79] | 1. Januar 2020 |
+| San Marino[^80] | 1. Januar 2018 |
+| Saudi-Arabien[^81] | 1. Januar 2018 |
+| Seychellen[^82] | 1. Januar 2018 |
+| Singapur[^83] | 1. Januar 2024 |
+| Sint Maarten[^84] | 1. Januar 2023 |
+| Südafrika[^85] | 1. Januar 2018 |
+| Thailand[^86] | 1. Januar 2024 |
+| Trinidad und Tobago[^87] | 1. Januar 2026* |
+| Türkei[^88] | 1. Januar 2021 |
+| Turks- und Caicos-Inseln[^89] | 1. Januar 2018* |
+| Uganda[^90] | 1. Januar 2026 |
+| Ukraine[^91] | 1. Januar 2025 |
+| Uruguay[^92] | 1. Januar 2018 |
+| Vanuatu[^93] | 1. Januar 2020* |
+| Vereinigte Arabische Emirate[^94] | 1. Januar 2019* |
 | * Diese Staaten und Territorien wenden den automatischen Informationsaustausch gestützt auf eine Notifikation gemäss Abschnitt 7 (1)(b) der Multilateralen Vereinbarung in nichtreziproker Weise an. Dies bedeutet, dass sie keine Daten über Finanzkonten von der Schweiz erhalten, der Schweiz aber solche Informationen übermitteln werden. |  |
 
-[^1]: AS 2016 4717
-[^2]: SR 0.652.1
-[^3]: Siehe die Notifikation der Schweiz vom 4. Mai 2017 dazu am Schluss des Textes.
-[^4]: AS 2017 3533. Diese Notifikation ersetzt diejenige vom 21. Dez.2016 (in der AS nicht veröffentlicht) und bleibt gültig, bis das Sekretariat des Koordinierungsgremiums über eine Änderung unterrichtet wird.
-[^5]: SR 0.652.1
-[^6]: Die Schweiz verfügt über eine Angemessenheitsentscheidung der Europäischen Kommission gemäss Artikel 25 Absatz 6 der Richtlinie 95/46/EG vom 24. Oktober 1995 des Europäischen Parlaments und des Rates zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr.
-[^7]: BB vom 10. Dez. 2019 (AS 2021 764)
-[^8]: BB vom 5. Dez. 2017 (AS 2017 7675)
-[^9]: BB vom 13. Dez. 2018 (AS 2019 89)
-[^10]: BB vom 5. Dez. 2017 (AS 2017 7677)
-[^11]: BB vom 5. Dez. 2017 (AS 2017 7679)
-[^12]: BB vom 5. Dez. 2017 (AS 2017 7681)
-[^13]: BB vom 10. Dez 2019 (AS 2020 231)
-[^14]: BB vom 31. Mai 2016 (AS 2016 4795)
-[^15]: BB vom 13. Dez. 2018 (AS 2019 91)
-[^16]: BB vom 13. Dez. 2018 (AS 2019 93)
-[^17]: BB vom 5. Dez. 2017 (AS 2017 7683)
-[^18]: BB vom 5. Dez. 2017 (AS 2017 7685)
-[^19]: BB vom 5. Dez. 2017 (AS 2017 7687)
-[^20]: BB vom 5. Dez. 2017 (AS 2017 7689)
-[^21]: BB vom 5. Dez. 2017 (AS 2017 7691)
-[^22]: BB vom 10. Dez. 2019 (AS 2021 765)
-[^23]: BB vom 5. Dez. 2017 (AS 2017 7695)
-[^24]: BB vom 5. Dez. 2017 (AS 2017 7697)
-[^25]: BB vom 5. Dez. 2017 (AS 2017 7699)
-[^26]: BB vom 5. Dez. 2017 (AS 2017 7701)
-[^27]: BB vom 5. Dez. 2017 (AS 2017 7703)
-[^28]: BB vom 10. Dez 2019 (AS 2020 233)
-[^29]: BB vom 8. Dez. 2022 (AS 2023 103)
-[^30]: BB vom 5. Dez. 2017 (AS 2017 7705)
-[^31]: BB vom 8. Dez. 2022 (AS 2025 77)
-[^32]: BB vom 10. Dez 2019 (AS 2020 235)
-[^33]: BB vom 5. Dez. 2017 (AS 2017 7707)
-[^34]: BB vom 5. Dez. 2017 (AS 2017 7709)
-[^35]: BB vom 12. Dez. 2016 (AS 2016 5311)
-[^36]: BB vom 13. Dez. 2018 (AS 2024 16)
-[^37]: BB vom 5. Dez. 2017 (AS 2017 7711)
-[^38]: BB vom 5. Dez. 2017 (AS 2017 7713)
-[^39]: BB vom 12. Dez. 2016 (AS 2016 5313)
-[^40]: BB vom 12. Dez. 2016 (AS 2016 5315)
-[^41]: BB vom 5. Dez. 2017 (AS 2017 7715, 2019 87)
-[^42]: BB vom 8. Dez. 2022 (AS 2023 104)
-[^43]: BB vom 12. Dez. 2016 (AS 2016 5317)
-[^44]: BB vom 12. Dez. 2016 (AS 2016 5319)
-[^45]: BB vom 5. Dez. 2017 (AS 2017 7693)
-[^46]: BB vom 12. Dez. 2016 (AS 2016 5307)
-[^47]: BB vom 10. Dez. 2019 (AS 2022 33)
-[^48]: BB vom 13. Dez. 2018 (AS 2019 95)
-[^49]: BB vom 8. Dez. 2022 (AS 2024 17)
-[^50]: BB vom 5. Dez. 2017 (AS 2017 7715)
-[^51]: BB vom 12. Dez. 2016 (AS 2016 5309)
-[^52]: BB vom 13. Dez. 2018 (AS 2019 97)
-[^53]: BB vom 10. Dez 2019 (AS 2020 237)
-[^54]: BB vom 5. Dez. 2017 (AS 2017 7719)
-[^55]: BB vom 10. Dez 2019 (AS 2020 239)
-[^56]: BB vom 5. Dez. 2017 (AS 2017 7721)
-[^57]: BB vom 10. Dez. 2019 (AS 2022 34)
-[^58]: BB vom 5. Dez. 2017 (AS 2017 7723)
-[^59]: BB vom 5. Dez. 2017 (AS 2017 7725)
-[^60]: BB vom 5. Dez. 2017 (AS 2017 7727)
-[^61]: BB vom 8. Dez. 2022 (AS 2025 78)
-[^62]: BB vom 5. Dez. 2017 (AS 2017 7729)
-[^63]: BB vom 5. Dez. 2017 (AS 2017 7731)
-[^64]: BB vom 13. Dez. 2018 (AS 2019 99)
-[^65]: BB vom 8. Dez. 2022 (AS 2023 105)
-[^66]: BB vom 12. Dez. 2017 (AS 2017 7733)
-[^67]: BB vom 13. Dez. 2018 (AS 2019 101)
-[^68]: BB vom 10. Dez. 2019 (AS 2021 766)
-[^69]: BB vom 12. Dez. 2016 (AS 2016 5321)
-[^70]: BB vom 10. Dez. 2019 (AS 2022 35)
-[^71]: BB vom 10. Dez 2019 (AS 2020 241)
-[^72]: BB vom 13. Dez. 2018 (AS 2019 103)
-[^73]: BB vom 10. Dez. 2019 (AS 2021 767)
-[^74]: BB vom 5. Dez. 2017 (AS 2017 7735)
-[^75]: BB vom 5. Dez. 2017 (AS 2017 7737)
-[^76]: BB vom 5. Dez. 2017 (AS 2017 7739)
-[^77]: BB vom 5. Dez. 2017 (AS 2017 7741)
-[^78]: BB vom 10. Dez 2019 (AS 2020 243)
-[^79]: BB vom 5. Dez. 2017 (AS 2017 7743)
-[^80]: BB vom 6. Dez. 2017 (AS 2017 7745)
-[^81]: BB vom 5. Dez. 2017 (AS 2017 7747)
-[^82]: BB vom 13. Dez. 2018 (AS 2024 18)
-[^83]: BB vom 10. Dez. 2019 (AS 2023 106)
-[^84]: BB vom 5. Dez. 2017 (AS 2017 7749)
-[^85]: BB vom 8. Dez. 2022 (AS 2024 19)
-[^86]: BB vom 10. Dez. 2019 (AS 2026 54)
-[^87]: BB vom 3. März 2020 (AS 2021 768)
-[^88]: BB vom 5. Dez. 2017 (AS 2017 7751)
-[^89]: BB vom 8. Dez. 2022 (AS 2026 55)
-[^90]: BB vom 8. Dez. 2022 (AS 2025 79)
-[^91]: BB vom 5. Dez. 2017 (AS 2017 7753)
-[^92]: BB vom 10. Dez 2019 (AS 2020 245)
-[^93]: BB vom 5. Dez. 2017 (AS 2017 7755)
+[^1]: Das Addendum vom 8. Juni 2023 (SR 0.653.11; AS 2025 863) ist im vorliegenden Text eingebaut, gilt aber nur im Verhältnis zu jenen Staaten, die ihm beigetreten sind. Siehe deshalb seinen eigenen Geltungsbereich.
+[^2]: AS 2016 4717
+[^3]: SR 0.652.1
+[^4]: Siehe die Notifikation der Schweiz vom 4. Mai 2017 dazu am Schluss des Textes.
+[^5]: AS 2017 3533. Diese Notifikation ersetzt diejenige vom 21. Dez.2016 (in der AS nicht veröffentlicht) und bleibt gültig, bis das Sekretariat des Koordinierungsgremiums über eine Änderung unterrichtet wird.
+[^6]: SR 0.652.1
+[^7]: Die Schweiz verfügt über eine Angemessenheitsentscheidung der Europäischen Kommission gemäss Artikel 25 Absatz 6 der Richtlinie 95/46/EG vom 24. Oktober 1995 des Europäischen Parlaments und des Rates zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr.
+[^8]: BB vom 10. Dez. 2019 (AS 2021 764)
+[^9]: BB vom 5. Dez. 2017 (AS 2017 7675)
+[^10]: BB vom 13. Dez. 2018 (AS 2019 89)
+[^11]: BB vom 5. Dez. 2017 (AS 2017 7677)
+[^12]: BB vom 5. Dez. 2017 (AS 2017 7679)
+[^13]: BB vom 5. Dez. 2017 (AS 2017 7681)
+[^14]: BB vom 10. Dez 2019 (AS 2020 231)
+[^15]: BB vom 31. Mai 2016 (AS 2016 4795)
+[^16]: BB vom 13. Dez. 2018 (AS 2019 91)
+[^17]: BB vom 13. Dez. 2018 (AS 2019 93)
+[^18]: BB vom 5. Dez. 2017 (AS 2017 7683)
+[^19]: BB vom 5. Dez. 2017 (AS 2017 7685)
+[^20]: BB vom 5. Dez. 2017 (AS 2017 7687)
+[^21]: BB vom 5. Dez. 2017 (AS 2017 7689)
+[^22]: BB vom 5. Dez. 2017 (AS 2017 7691)
+[^23]: BB vom 10. Dez. 2019 (AS 2021 765)
+[^24]: BB vom 5. Dez. 2017 (AS 2017 7695)
+[^25]: BB vom 5. Dez. 2017 (AS 2017 7697)
+[^26]: BB vom 5. Dez. 2017 (AS 2017 7699)
+[^27]: BB vom 5. Dez. 2017 (AS 2017 7701)
+[^28]: BB vom 5. Dez. 2017 (AS 2017 7703)
+[^29]: BB vom 10. Dez 2019 (AS 2020 233)
+[^30]: BB vom 8. Dez. 2022 (AS 2023 103)
+[^31]: BB vom 5. Dez. 2017 (AS 2017 7705)
+[^32]: BB vom 8. Dez. 2022 (AS 2025 77)
+[^33]: BB vom 10. Dez 2019 (AS 2020 235)
+[^34]: BB vom 5. Dez. 2017 (AS 2017 7707)
+[^35]: BB vom 5. Dez. 2017 (AS 2017 7709)
+[^36]: BB vom 12. Dez. 2016 (AS 2016 5311)
+[^37]: BB vom 13. Dez. 2018 (AS 2024 16)
+[^38]: BB vom 5. Dez. 2017 (AS 2017 7711)
+[^39]: BB vom 5. Dez. 2017 (AS 2017 7713)
+[^40]: BB vom 12. Dez. 2016 (AS 2016 5313)
+[^41]: BB vom 12. Dez. 2016 (AS 2016 5315)
+[^42]: BB vom 5. Dez. 2017 (AS 2017 7715, 2019 87)
+[^43]: BB vom 8. Dez. 2022 (AS 2023 104)
+[^44]: BB vom 12. Dez. 2016 (AS 2016 5317)
+[^45]: BB vom 12. Dez. 2016 (AS 2016 5319)
+[^46]: BB vom 5. Dez. 2017 (AS 2017 7693)
+[^47]: BB vom 12. Dez. 2016 (AS 2016 5307)
+[^48]: BB vom 10. Dez. 2019 (AS 2022 33)
+[^49]: BB vom 13. Dez. 2018 (AS 2019 95)
+[^50]: BB vom 8. Dez. 2022 (AS 2024 17)
+[^51]: BB vom 5. Dez. 2017 (AS 2017 7715)
+[^52]: BB vom 12. Dez. 2016 (AS 2016 5309)
+[^53]: BB vom 13. Dez. 2018 (AS 2019 97)
+[^54]: BB vom 10. Dez 2019 (AS 2020 237)
+[^55]: BB vom 5. Dez. 2017 (AS 2017 7719)
+[^56]: BB vom 10. Dez 2019 (AS 2020 239)
+[^57]: BB vom 5. Dez. 2017 (AS 2017 7721)
+[^58]: BB vom 10. Dez. 2019 (AS 2022 34)
+[^59]: BB vom 5. Dez. 2017 (AS 2017 7723)
+[^60]: BB vom 5. Dez. 2017 (AS 2017 7725)
+[^61]: BB vom 5. Dez. 2017 (AS 2017 7727)
+[^62]: BB vom 8. Dez. 2022 (AS 2025 78)
+[^63]: BB vom 5. Dez. 2017 (AS 2017 7729)
+[^64]: BB vom 5. Dez. 2017 (AS 2017 7731)
+[^65]: BB vom 13. Dez. 2018 (AS 2019 99)
+[^66]: BB vom 8. Dez. 2022 (AS 2023 105)
+[^67]: BB vom 12. Dez. 2017 (AS 2017 7733)
+[^68]: BB vom 13. Dez. 2018 (AS 2019 101)
+[^69]: BB vom 10. Dez. 2019 (AS 2021 766)
+[^70]: BB vom 12. Dez. 2016 (AS 2016 5321)
+[^71]: BB vom 10. Dez. 2019 (AS 2022 35)
+[^72]: BB vom 10. Dez 2019 (AS 2020 241)
+[^73]: BB vom 13. Dez. 2018 (AS 2019 103)
+[^74]: BB vom 10. Dez. 2019 (AS 2021 767)
+[^75]: BB vom 5. Dez. 2017 (AS 2017 7735)
+[^76]: BB vom 5. Dez. 2017 (AS 2017 7737)
+[^77]: BB vom 5. Dez. 2017 (AS 2017 7739)
+[^78]: BB vom 5. Dez. 2017 (AS 2017 7741)
+[^79]: BB vom 10. Dez 2019 (AS 2020 243)
+[^80]: BB vom 5. Dez. 2017 (AS 2017 7743)
+[^81]: BB vom 6. Dez. 2017 (AS 2017 7745)
+[^82]: BB vom 5. Dez. 2017 (AS 2017 7747)
+[^83]: BB vom 13. Dez. 2018 (AS 2024 18)
+[^84]: BB vom 10. Dez. 2019 (AS 2023 106)
+[^85]: BB vom 5. Dez. 2017 (AS 2017 7749)
+[^86]: BB vom 8. Dez. 2022 (AS 2024 19)
+[^87]: BB vom 10. Dez. 2019 (AS 2026 54)
+[^88]: BB vom 3. März 2020 (AS 2021 768)
+[^89]: BB vom 5. Dez. 2017 (AS 2017 7751)
+[^90]: BB vom 8. Dez. 2022 (AS 2026 55)
+[^91]: BB vom 8. Dez. 2022 (AS 2025 79)
+[^92]: BB vom 5. Dez. 2017 (AS 2017 7753)
+[^93]: BB vom 10. Dez 2019 (AS 2020 245)
+[^94]: BB vom 5. Dez. 2017 (AS 2017 7755)
