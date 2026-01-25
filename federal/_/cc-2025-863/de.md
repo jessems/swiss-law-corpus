@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/863"
 title: "Addendum vom 8. Juni 2023 zur multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/863/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2025-863-20260101-de-xml.xml"
+version: "2026-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/863/20260126/de/xml/fedlex-data-admin-ch-eli-cc-2025-863-20260126-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ AS **2025** 863; BBl **2025** 883
 
 Addendum zur multilateralen Vereinbarung <br>der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten
 
-Abgeschlossen am 8. Juni 2023 <br>Von der Bundesversammlung genehmigt am 26. September 2025[^1] <br>Vorläufig angewendet ab 1. Januar 2026
+Abgeschlossen am 8. Juni 2023 <br>Von der Bundesversammlung genehmigt am 26. September 2025[^1] <br>Vorläufig angewendet ab 1. Januar 2026 <br>In Kraft getreten am 26. Januar 2026[^2]
 
-(Stand am 1. Januar 2026)
+(Stand am 26. Januar 2026)
 
-In der Erwägung, dass die zuständigen Behörden Unterzeichnerinnen der multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten (das «Multilateral Competent Authority Agreement on Automatic Exchange of Financial Account Information» oder «Vereinbarung»)[^2] sind;
+In der Erwägung, dass die zuständigen Behörden Unterzeichnerinnen der multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten (das «Multilateral Competent Authority Agreement on Automatic Exchange of Financial Account Information» oder «Vereinbarung»)[^3] sind;
 
 in der Erwägung, dass die zuständigen Behörden beabsichtigen, die Steuerehrlichkeit bei internationalen Sachverhalten durch den weiteren Ausbau ihrer Beziehungen im Bereich der gegenseitigen Unterstützung in Steuersachen kontinuierlich zu fördern, wie dies im Rahmen des bestehenden automatischen Informationsaustauschs nach der Vereinbarung zum Ausdruck kommt;
 
@@ -233,4 +233,5 @@ A. Die Änderungen am gemeinsamen Meldestandard werden am [Datum des Wirksamwerd
 B. Ungeachtet des Unterabschnitts A sind die nach Abschnitt I Unterabschnitt A Nummer 1 Buchstabe b und Nummer 6<sup>bis</sup> zu meldenden Informationen über die Rolle(n), aufgrund derer meldepflichtige Personen beherrschende Personen beziehungsweise Inhaber von Eigenkapitalbeteiligungen am Rechtsträger sind, für jedes meldepflichtige Konto, das zum [Datum des Wirksamwerdens des überarbeiteten gemeinsamen Meldestandards – 1 Tag] von einem meldenden Finanzinstitut geführt wurde, und für Meldezeiträume, die spätestens im zweiten Kalenderjahr nach diesem Tag enden, nur dann zu melden, wenn diese Informationen in den elektronisch durchsuchbaren Daten des meldenden Finanzinstituts verfügbar sind.
 
 [^1]: BBl 2025 2908
-[^2]: SR 0.653.1
+[^2]: AS 2026 57
+[^3]: SR 0.653.1

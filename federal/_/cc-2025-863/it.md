@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/863"
 title: "Addendum dell'8 giugno 2023 all’Accordo multilaterale tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/863/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2025-863-20260101-it-xml.xml"
+version: "2026-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/863/20260126/it/xml/fedlex-data-admin-ch-eli-cc-2025-863-20260126-it-xml.xml"
 format: "akn"
 ---
 
@@ -18,9 +18,11 @@ Addendum all’Accordo multilaterale <br>tra autorità competenti concernente lo
 
 Concluso l’8 giugno 2023<br>Approvato dall’Assemblea federale il 26 settembre 2025[^1]<br>Applicato provvisoriamente dal 1° gennaio 2026
 
-(Stato 1° gennaio 2026)
+Entrato in vigore il 26 gennaio 2026[^2]
 
-Considerato che le Autorità competenti sono firmatarie dell’Accordo multilaterale tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari («Accordo»)[^2];
+(Stato 26 gennaio 2026)
+
+Considerato che le Autorità competenti sono firmatarie dell’Accordo multilaterale tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari («Accordo»)[^3];
 
 considerato che le Autorità competenti hanno l’intenzione di migliorare costantemente il rispetto degli obblighi fiscali a livello internazionale approfondendo ulteriormente le loro relazioni di assistenza reciproca in materia fiscale, come dimostrato dai già esistenti scambi automatici di informazioni nell’ambito dell’Accordo;
 
@@ -233,4 +235,5 @@ A. Le modifiche apportate allo Standard comune di comunicazione di informazioni 
 B. Nonostante la parte A, ai sensi della sezione I parte A punti 1 lettera b) e 6<sup>bis</sup>, in relazione a ciascun Conto oggetto di comunicazione detenuto presso un’Istituzione finanziaria tenuta alla comunicazione al [data di entrata in vigore dello Standard comune di comunicazione di informazioni modificato – 1 giorno] e per i periodi di rendicontazione che terminano il secondo anno civile successivo a tale data, le informazioni relative al ruolo o ai ruoli in virtù dei quali ciascuna Persona oggetto di comunicazione è una Persona che esercita il controllo o un titolare di una Quota nel capitale di rischio dell’Entità devono essere comunicate solo se tali informazioni sono disponibili nei dati consultabili elettronicamente conservati dall’Istituzione finanziaria tenuta alla comunicazione.
 
 [^1]: FF 2025 2908
-[^2]: RS 0.653.1
+[^2]: RU 2026 57
+[^3]: RS 0.653.1
