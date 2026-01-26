@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/148"
 title: "Ordinanza del 10 aprile 2024 che istituisce provvedimenti concernenti il Guatemala"
 lang: "it"
-version: "2025-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/148/20250915/it/xml/fedlex-data-admin-ch-eli-cc-2024-148-20250915-it-xml.xml"
+version: "2026-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/148/20260127/it/xml/fedlex-data-admin-ch-eli-cc-2024-148-20260127-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti concernenti il Guatemala
 
-del 10 aprile 2024 (Stato 15 settembre 2025)
+del 10 aprile 2024 (Stato 27 gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -163,4 +163,4 @@ Allegato
 [^5]: Nuovo testo giusta la cifra I n. 5 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
 [^6]: Introdotto dalla cifra I n. 5 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
 [^7]: Introdotto dalla cifra I n. 5 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
-[^8]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/420 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^8]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/38 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
