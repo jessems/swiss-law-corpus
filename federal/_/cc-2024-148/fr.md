@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/148"
 title: "Ordonnance du 10 avril 2024 instituant des mesures concernant le Guatemala"
 lang: "fr"
-version: "2025-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/148/20250915/fr/xml/fedlex-data-admin-ch-eli-cc-2024-148-20250915-fr-xml.xml"
+version: "2026-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/148/20260127/fr/xml/fedlex-data-admin-ch-eli-cc-2024-148-20260127-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures concernant le Guatemala
 
-du 10 avril 2024 (État le 15 septembre 2025)
+du 10 avril 2024 (État le 27 janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -164,4 +164,4 @@ Annexe
 [^6]: Nouvelle teneur selon le ch. I 5 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
 [^7]: Introduit par le ch. I 5 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
 [^8]: Introduit par le ch. I 5 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
-[^9]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/420 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^9]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/38 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
