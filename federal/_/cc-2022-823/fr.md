@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/823"
 title: "Ordonnance du 16 décembre 2022 instituant des mesures concernant Haïti"
 lang: "fr"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/823/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2022-823-20230601-fr-xml-2.xml"
+version: "2026-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/823/20260128/fr/xml/fedlex-data-admin-ch-eli-cc-2022-823-20260128-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,11 +12,11 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures concernant Haïti
 
-du 16 décembre 2022 (État le 1<sup>er</sup> juin 2023)
+du 16 décembre 2022 (État le 28 janvier 2026)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)[^1],<br>en exécution des résolutions 2653 (2022) et 2664 (2022)[^2] du Conseil de sécurité des Nations Unies,[^3]
+vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)[^1], <br>en exécution des résolutions 2653 (2022), 2664 (2022), 2699 (2023) et 2752 (2024)[^2] du Conseil de sécurité des Nations Unies,[^3]
 
 arrête:
 
@@ -33,11 +33,20 @@ Au sens de la présente ordonnance, on entend par:
 
 # Section 2 Mesures de coercition
 
-###### Art. 2 Interdiction de fournir de l’équipement militaire et des biens similaires
+###### Art. 2[^4] Interdiction de fournir des biens d’équipement militaires et du matériel connexe
 
-<sup>1</sup> La vente, la fourniture, l’exportation et le transit de biens d’équipement militaires de toute sorte, y compris les armes et les munitions, les véhicules et les équipements militaires, le matériel paramilitaire, de même que leurs accessoires et pièces de rechange aux personnes physiques et morales, groupes et entités visées à l’annexe ou à leur profit sont interdits.
+<sup>1</sup> La vente, la livraison, l’exportation et le transit à destination d’Haïti de biens d’équipement militaires de toute sorte, y compris les armes et les munitions, les véhicules et les équipements militaires, le matériel paramilitaire, de même que leurs accessoires et pièces de rechange, sont interdits.
 
-<sup>2</sup> La fourniture de services de toute sorte, y compris les services financiers, les services de courtage, la formation technique et l’octroi de moyens financiers liés à la vente, à la fourniture, à l’exportation, au transit, à la fabrication, à l’entretien ou à l’utilisation de biens d’équipement militaires de toute sorte ou liés à des activités militaires, y compris la mise à disposition de mercenaires armés, aux personnes physiques et morales, groupes et entités visées à l’annexe sont interdits.
+<sup>2</sup> La fourniture de services de toute sorte en Haïti, y compris les services financiers, les services de courtage, l’assistance technique et l’octroi de moyens financiers, en rapport avec la vente, la fourniture, l’exportation, le transit, la fabrication, l’entretien et l’utilisation de biens d’équipement militaires de toute sorte ou avec des activités militaires est interdite.
+
+<sup>3</sup>
+
+Les interdictions prévues aux al. 1 et 2 ne s’appliquent pas:
+
+- a. à la vente, à la livraison, à l’exportation et au transit de biens destinés à l’Organisation des Nations Unies ou à des missions ou services de sécurité autorisés par cette dernière et se trouvant sous le commandement du gouvernement haïtien ni à l’assistance technique ou à la formation connexe, pour autant qu’ils servent exclusivement à la promotion de la paix et de la stabilité en Haïti;
+- b. à la livraison d’équipements militaires non létaux destinés exclusivement à un usage humanitaire ou de protection ni à l’assistance technique ou à la formation connexe, pour autant qu’ils servent exclusivement à la promotion de la paix et de la stabilité en Haïti.
+
+<sup>4</sup> Le Secrétariat d’État à l’économie (SECO) peut, après avoir consulté les services compétents du Département fédéral des affaires étrangères (DFAE) et après approbation du comité compétent du Conseil de sécurité des Nations Unies, accorder des dérogations aux interdictions prévues aux al. 1 et 2.
 
 ###### Art. 3 Gel des avoirs et des ressources économiques
 
@@ -45,9 +54,9 @@ Au sens de la présente ordonnance, on entend par:
 
 Sont gelés les avoirs et les ressources économiques qui sont la propriété ou sous le contrôle, direct ou indirect:
 
-- a. des personnes physiques, entreprises et entités visées à l’annexe;
-- b. des personnes physiques, entreprises et entités agissant au nom ou selon les instructions des personnes physiques, entreprises et entités visées à la let. a;
-- c. des entreprises et entités appartenant à des personnes physiques, entreprises et entités visées à la let. a ou b ou se trouvant sous leur contrôle.
+- a. des personnes physiques, entreprises et entités visées aux annexes 1 et 2;
+- b. des personnes physiques, entreprises et entités agissant au nom ou selon les instructions des personnes physiques, entreprises et entités visées aux annexes 1 et 2;
+- c. des entreprises et entités qui sont la propriété ou sous le contrôle des personnes physiques, entreprises et entités visées aux let. a ou b.[^5]
 
 <sup>2</sup> Il est interdit de fournir des avoirs aux personnes physiques, entreprises et entités visées par le gel des avoirs ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.
 
@@ -60,28 +69,73 @@ L’interdiction prévue à l’al. 2 ne s’applique pas à l’acheminement de
 - c. les organisations humanitaires dotées du statut d’observateur auprès de l’Assemblée générale des Nations Unies et les membres de ces organisations;
 - d. les organisations non gouvernementales bénéficiant d’un financement bilatéral ou multilatéral qui participent aux plans d’aide humanitaire des Nations Unies, aux plans d’aide aux réfugiés, à d’autres appels à contributions des Nations Unies ou aux structures humanitaires coordonnées par le Bureau de la coordination des affaires humanitaires des Nations Unies (OCHA);
 - e. les employés, bénéficiaires, organes subsidiaires ou partenaires de réalisation des entités mentionnées aux let. a à d, lorsqu’ils agissent en cette qualité;
-- f. tous les autres acteurs tels que déterminés par le comité compétent du Conseil de sécurité des Nations Unies.[^4]
+- f. tous les autres acteurs tels que déterminés par le comité compétent du Conseil de sécurité des Nations Unies.[^6]
 
-<sup>4</sup>
+<sup>4</sup> L’interdiction prévue à l’al. 2 ne s’applique pas à la fourniture d’avoirs ni à la mise à disposition d’avoirs ou de ressources économiques aux personnes physiques, entreprises ou entités visées à l’annexe 2, si la réalisation d’activités humanitaires par des organismes publics ou par des entreprises et entités qui reçoivent des contributions de la Confédération pour réaliser de telles activités le requiert.[^7]
 
-Le Secrétariat d’État à l’économie (SECO) peut, exceptionnellement, autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin:
+<sup>5</sup>
 
-- a. de prévenir des cas de rigueur;
-- b. d’honorer des contrats existants, ou
-- c. d’honorer des créances en application d’une mesure ou décision judiciaire, administrative ou arbitrale existante.[^5]
+Pour autant que les montants crédités soient également gelés, l’interdiction prévue à l’al. 2 ne s’applique pas au versement sur les comptes bloqués suivants:
 
-<sup>5</sup> Il accorde les dérogations prévues à l’al. 4 après consultation des services compétents du Département fédéral des affaires étrangères et du Département fédéral des finances, et, le cas échéant, après notification au comité compétent du Conseil de sécurité des Nations Unies et en conformité avec les décisions dudit comité.[^6]
+- a. comptes d’intérêts ou d’autres rémunérations de ces comptes;
+- b. comptes de paiements dus en vertu de contrats existants;
+- c. comptes de paiements dus aux personnes physiques, entreprises ou entités visées à l’annexe 2 en vertu de décisions arbitrales ou de décisions judiciaires ou administratives rendues ou exécutoires en Suisse, dans l’Espace économique européen (EEE) ou au Royaume-Uni.[^8]
 
-###### Art. 4 Interdiction d’entrée en Suisse et de transit par la Suisse
+<sup>6</sup> Les avoirs versés par des tiers aux personnes physiques, entreprises ou entités visées à l’al. 1 peuvent être crédités sur des comptes bloqués, pour autant que les montants crédités soient également gelés.[^9]
 
-<sup>1</sup> L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques visées à l’annexe.
+###### Art. 3a[^10] Dispositions dérogatoires concernant les avoirs ou ressources économiques gelés
+
+<sup>1</sup> Le SECO peut, exceptionnellement, autoriser le déblocage de certains avoirs ou ressources économiques gelés ou la mise à disposition de certains avoirs ou ressources économiques afin de prévenir des cas de rigueur.
 
 <sup>2</sup>
 
-Le Secrétariat d’État aux migrations (SEM) peut accorder des dérogations:
+Il peut, exceptionnellement, autoriser aux fins suivantes le déblocage de certains avoirs ou ressources économiques gelés d’une personne physique, d’une entreprise ou d’une entité visée à l’annexe 1:
 
-- a. si l’entrée ou le transit sont nécessaires aux fins d’une procédure judiciaire;
-- b. en conformité avec le par. 5 de la résolution 2653 (2022) et les décisions du comité compétent du Conseil de sécurité des Nations Unies[^7].
+- a. honorer des contrats existants;
+- b.
+  honorer des créances en application d’une des décisions suivantes:
+  - 1. une décision arbitrale existante,
+  - 2. une décision administrative ou judiciaire.
+
+<sup>3</sup>
+
+Il peut, exceptionnellement, autoriser aux fins suivantes le déblocage de certains avoirs ou ressources économiques gelés qui sont la propriété d’une personne physique, d’une entreprise ou d’une entité visée à l’annexe 2:
+
+- a. honorer des contrats existants;
+- b.
+  honorer des créances en application d’une des décisions suivantes:
+  - 1. une décision arbitrale existante,
+  - 2. une décision administrative ou judiciaire rendue ou exécutoire en Suisse, dans un État membre de l’EEE ou au Royaume-Uni.
+
+<sup>4</sup>
+
+Il peut, exceptionnellement, autoriser aux fins suivantes le déblocage de certains avoirs ou ressources économiques gelés ou la mise à disposition de certains avoirs ou ressources économiques pour une personne physique, entreprise ou entité visée à l’annexe 2:
+
+- a. réaliser des activités humanitaires ou d’autres activités visant à répondre aux besoins essentiels des personnes;
+- b. exercer des activités officielles de représentations diplomatiques ou consulaires ou d’organisations internationales jouissant d’immunités conformément au droit international;
+- c. sauvegarder des intérêts suisses.
+
+<sup>5</sup> Il accorde les dérogations prévues aux al. 1 à 4 après avoir consulté les services compétents du DFAE et du Département fédéral des finances, le cas échéant après avoir notifié au surplus le comité compétent du Conseil de sécurité des Nations Unies et en se conformant aux décisions de ce comité.
+
+###### Art. 4[^11] Interdiction d’entrée en Suisse et de transit par la Suisse
+
+<sup>1</sup> L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques visées aux annexes 1 et 2.
+
+<sup>2</sup>
+
+Le Secrétariat d’État aux migrations (SEM) peut accorder des dérogations aux personnes physiques visées à l’annexe 1:
+
+- a. si l’entrée ou le transit sont nécessaires afin de participer à une procédure judiciaire, ou
+- b. dans les cas visés au par. 5 de la résolution 2653 (2022) du Conseil de sécurité des Nations Unies et en conformité avec les décisions du comité compétent du Conseil de sécurité des Nations Unies.
+
+<sup>3</sup>
+
+Il peut, pour des personnes physiques visées à l’annexe 2, accorder des dérogations:
+
+- a. s’il existe des motifs humanitaires avérés;
+- b. si la personne se déplace pour assister à des conférences internationales ou pour participer à un dialogue politique concernant Haïti;
+- c. si la personne se déplace pour participer à une procédure judiciaire, ou
+- d. si la sauvegarde d’intérêts suisses l’exige.
 
 # Section 3 Exécution et dispositions pénales
 
@@ -95,11 +149,15 @@ Le Secrétariat d’État aux migrations (SEM) peut accorder des dérogations:
 
 <sup>4</sup> Sur instruction du SECO, les autorités compétentes prennent les mesures nécessaires pour le gel des ressources économiques, par exemple la mention d’un blocage du registre foncier ou la saisie ou la mise sous scellé de biens de luxe.
 
-###### Art. 6 Déclaration obligatoire
+###### Art. 6[^12] Déclarations obligatoires
 
-<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le coup du gel des avoirs et des ressources économiques prévu à l’art. 3, al. 1, doivent les déclarer sans délai au SECO.
+<sup>1</sup> Les personnes et les entités qui détiennent ou gèrent des avoirs ou qui ont connaissance d’avoirs ou de ressources économiques dont il faut présumer qu’ils sont soumis au gel prévu à l’art. 3, al. 1, doivent le déclarer sans délai au SECO.
 
-<sup>2</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés.
+<sup>2</sup> Les instituts financiers qui, conformément à l’al. 1, ont déclaré au SECO les avoirs qu’ils détiennent ou qu’ils gèrent doivent lui transmettre chaque année, au plus tard le 15 février, le montant de ces avoirs au 31 décembre de l’année précédente.
+
+<sup>3</sup> Les versements visés à l’art. 3, al. 6, doivent lui être déclarés sans délai.
+
+<sup>4</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés, et, pour les versements, le nom de l’émetteur.
 
 ###### Art. 7 Dispositions pénales
 
@@ -109,13 +167,13 @@ Le Secrétariat d’État aux migrations (SEM) peut accorder des dérogations:
 
 <sup>3</sup> Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
 
-# Section 4 Reprise automatique
+# Section 4[^13] Reprise automatique et publication
 
 ###### Art. 8
 
-<sup>1</sup> Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de sécurité des Nations Unies ou son comité compétent a établies ou actualisées sont reprises automatiquement.
+<sup>1</sup> Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de sécurité des Nations Unies ou son comité compétent a établies ou actualisées sont reprises automatiquement à l’annexe 1.
 
-<sup>2</sup> Les inscriptions figurant en annexe ne sont publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du droit fédéral (RS).
+<sup>2</sup> Le contenu de l’annexe 2 est publié au Recueil officiel du droit fédéral (RO) et au Recueil systématique du droit fédéral (RS) uniquement sous la forme d’un renvoi.
 
 # Section 5 Entrée en vigueur
 
@@ -123,23 +181,34 @@ Le Secrétariat d’État aux migrations (SEM) peut accorder des dérogations:
 
 La présente ordonnance entre en vigueur le 16 décembre 2022 à 18 heures.
 
-Annexe
+Annexe 1
 
-(art. 2, 3, al. 1, et 4)
+(art. 3, al. 1, let. a, 3*a*, al. 2, 5, al. 1 et 2, et 8, al. 1)
 
-# Personnes physiques visées par les sanctions financières, par l’interdiction d’entrée et de transit et par l’interdiction de fournir de l’équipement militaire, et entreprises et entités visées par les sanctions financières et par l’interdiction de fournir de l’équipement militaire
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières
 
 Remarque
 
-- 1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent.[^8]
-- 2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies.[^9]
+- 1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent.
+- 2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies.
+
+Annexe 2
+
+(art. 3, al. 1, let. a, 4 et 5, let. c, 3*a*, al. 3 et 4, 5, al. 1 et 3, et 8, al. 2)
+
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières<sup>[^14]</sup>
 
 [^1]: RS 946.231
 [^2]: Les textes des résolutions du Conseil de sécurité des Nations Unies peuvent être consultés à l’adresse suivante: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
-[^3]: Nouvelle teneur selon le ch. I 8 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
-[^4]: Nouvelle teneur selon le ch. I 8 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
-[^5]: Nouvelle teneur selon le ch. I 8 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2026, en vigueur depuis le 28 janv. 2026 à 23 heures (RO 2026 44).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2026, en vigueur depuis le 28 janv. 2026 à 23 heures (RO 2026 44).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2026, en vigueur depuis le 28 janv. 2026 à 23 heures (RO 2026 44).
 [^6]: Nouvelle teneur selon le ch. I 8 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
-[^7]: Nouvelle expression selon le ch. I 8 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236). Il a été tenu compte de cette mod. dans tout le texte.
-[^8]: La liste peut être consultée sur Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité de sanctions 2653 (Haïti) > Matériaux relatifs à la liste de sanctions.
-[^9]: La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+[^7]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2026, en vigueur depuis le 28 janv. 2026 à 23 heures (RO 2026 44).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2026, en vigueur depuis le 28 janv. 2026 à 23 heures (RO 2026 44).
+[^9]: Introduit par le ch. I de l’O du 28 janv. 2026, en vigueur depuis le 28 janv. 2026 à 23 heures (RO 2026 44).
+[^10]: Introduit par le ch. I de l’O du 28 janv. 2026, en vigueur depuis le 28 janv. 2026 à 23 heures (RO 2026 44).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2026, en vigueur depuis le 28 janv. 2026 à 23 heures (RO 2026 44).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2026, en vigueur depuis le 28 janv. 2026 à 23 heures (RO 2026 44).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2026, en vigueur depuis le 28 janv. 2026 à 23 heures (RO 2026 44).
+[^14]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/44 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
