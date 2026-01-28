@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "WIPO-Vertrag vom 20. Dezember 1996 über Darbietungen und Tonträger (WPPT) (mit Erkl.)"
 short: "WPPT"
 lang: "de"
-version: "2022-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20220707/de/xml/fedlex-data-admin-ch-eli-cc-2008-359-20220707-de-xml-3.xml"
+version: "2026-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20260129/de/xml/fedlex-data-admin-ch-eli-cc-2008-359-20260129-de-xml.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
 
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 7. Juli 2022)
+(Stand am 29. Januar 2026)
 
 Die Vertragsparteien,
 
@@ -302,9 +302,9 @@ Die vereinbarte Erklärung zu Artikel 10 (Beschränkungen und Ausnahmen) des WIP
 
 Zu Art. 19
 
-Die vereinbarte Erklärung zu Artikel 12 (Pflichten in Bezug auf Informationen für die Wahrnehmung der Rechte) des WIPO-Urheberrechtsvertrags gilt *mutatis muta**n**dis* ebenfalls für Artikel 19 (Pflichten in Bezug auf Informationen für die Wahrnehmung der Rechte) des WIPO-Vertrags über Darbietungen und Tonträger.
+Die vereinbarte Erklärung zu Artikel 12 (Pflichten in Bezug auf Informationen für die Wahrnehmung der Rechte) des WIPO-Urheberrechtsvertrags gilt *mutatis mutan**dis* ebenfalls für Artikel 19 (Pflichten in Bezug auf Informationen für die Wahrnehmung der Rechte) des WIPO-Vertrags über Darbietungen und Tonträger.
 
-Geltungsbereich am 7. Juli 2022
+Geltungsbereich am 29. Januar 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -326,7 +326,6 @@ Geltungsbereich am 7. Juli 2022
 | Brunei | 2. Februar | 2017 B | 2. Mai | 2017 |
 | Bulgarien | 29. März | 2001 B | 20. Mai | 2002 |
 | Burkina Faso | 19. Juli | 1999 | 20. Mai | 2002 |
-| Cabo Verde | 22. Februar | 2019 B | 22. Mai | 2019 |
 | Chile* | 11. April | 2001 | 20. Mai | 2002 |
 | China* | 9. März | 2007 B | 9. Juni | 2007 |
 | Hongkong | 23. September | 2008 | 1. Oktober | 2008 |
@@ -357,7 +356,9 @@ Geltungsbereich am 7. Juli 2022
 | Jamaika | 12. März | 2002 B | 12. Juni | 2002 |
 | Japan* | 9. Juli | 2002 B | 9. Oktober | 2002 |
 | Jordanien | 24. Februar | 2004 B | 24. Mai | 2004 |
+| Kamerun | 9. Januar | 2025 B | 9. April | 2025 |
 | Kanada | 13. Mai | 2014 | 13. August | 2014 |
+| Kap Verde | 22. Februar | 2019 B | 22. Mai | 2019 |
 | Kasachstan | 12. August | 2004 | 12. November | 2004 |
 | Katar | 28. Juli | 2005 B | 28. Oktober | 2005 |
 | Kirgisistan | 15. Mai | 2002 B | 15. August | 2002 |
@@ -405,12 +406,14 @@ Geltungsbereich am 7. Juli 2022
 | Slowakei | 14. Januar | 2000 | 20. Mai | 2002 |
 | Slowenien | 19. November | 1999 | 20. Mai | 2002 |
 | Spanien | 14. Dezember | 2009 | 14. März | 2010 |
+| St. Kitts und Nevis | 8. Juli | 2024 B | 8. Oktober | 2024 |
 | St. Lucia | 24. November | 1999 B | 20. Mai | 2002 |
 | St. Vincent und die Grenadinen | 12. November | 2010 B | 12. Februar | 2011 |
 | Tadschikistan | 24. Mai | 2011 B | 24. August | 2011 |
 | Togo | 21. Februar | 2003 | 21. Mai | 2003 |
 | Trinidad und Tobago | 28. August | 2008 B | 28. November | 2008 |
 | Tschechische Republik | 10. Oktober | 2001 B | 20. Mai | 2002 |
+| Tunesien | 16. März | 2023 B | 16. Juni | 2023 |
 | Türkei | 28. August | 2008 B | 28. November | 2008 |
 | Uganda | 28. Januar | 2022 B | 28. April | 2022 |
 | Ukraine | 29. November | 2001 B | 20. Mai | 2002 |
@@ -420,13 +423,13 @@ Geltungsbereich am 7. Juli 2022
 | Vanuatu | 6. Mai | 2020 B | 6. August | 2020 |
 | Vereinigte Arabische Emirate | 9. März | 2005 B | 9. Juni | 2005 |
 | Vereinigte Staaten | 14. September | 1999 | 20. Mai | 2002 |
-| Vereinigtes Königreich | 14. Dezember | 2009 | 14. März | 2010 |
-| Gibraltar | 2. März | 2022 B | 17. Mai | 2022 |
+| Vereinigtes Königreich* | 14. Dezember | 2009 | 14. März | 2010 |
+| Gibraltar* | 2. März | 2022 B | 17. Mai | 2022 |
 | Guernsey | 1. Januar | 2021 | 1. Januar | 2021 |
-| Insel Man | 1. Januar | 2021 | 1. Januar | 2021 |
+| Insel Man* | 1. Januar | 2021 | 1. Januar | 2021 |
 | Vietnam* | 1. April | 2022 B | 1. Juli | 2022 |
 | Zypern | 2. September | 2005 B | 2. Dezember | 2005 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme derjenigen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int/treaties/fr/ip/wppt eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 # Erklärung
 
