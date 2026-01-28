@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "Trattato OMPI del 20 dicembre 1996 sulle interpretazioni ed esecuzioni e sui fonogrammi (WPPT) (con dich.)"
 short: "WPPT"
 lang: "it"
-version: "2022-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20220707/it/xml/fedlex-data-admin-ch-eli-cc-2008-359-20220707-it-xml-3.xml"
+version: "2026-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20260129/it/xml/fedlex-data-admin-ch-eli-cc-2008-359-20260129-it-xml.xml"
 format: "akn"
 ---
 
@@ -20,15 +20,9 @@ Trattato OMPI<br>sulle interpretazioni ed esecuzioni e sui fonogrammi
 
 (WPPT)
 
-Concluso a Ginevra il 20 dicembre 1996
+Concluso a Ginevra il 20 dicembre 1996<br>Approvato dall’Assemblea federale il 5 ottobre 2007[^1]<br>Ratificato dalla Svizzera con strumento depositato il 31 marzo 2008<br>Entrato in vigore per la Svizzera il 1° luglio 2008
 
-Approvato dall’Assemblea federale il 5 ottobre 2007[^1]
-
-Ratificato dalla Svizzera con strumento depositato il 31 marzo 2008
-
-Entrato in vigore per la Svizzera il 1° luglio 2008
-
-(Stato 7 luglio 2022)
+(Stato 29 gennaio 2026)
 
 Le Parti contraenti,
 
@@ -304,9 +298,9 @@ In merito all’art. 19
 
 La dichiarazione concordata in merito all’articolo 12 (Obblighi in materia di informazioni sulla gestione dei diritti) del trattato OMPI sul diritto d’autore si applica, in quanto compatibile, anche all’articolo 19 (Obblighi in materia di informazioni sulla gestione dei diritti) del presente trattato.
 
-Campo d’applicazione il 7 luglio 2022
+Campo d’applicazione il 29 gennaio 2026
 
-| Stati partecipanti | Ratifica Adesione (A) Successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 9 novembre | 2020 A | 9 febbraio | 2021 |
 | Albania | 17 maggio | 2001 A | 20 maggio | 2002 |
@@ -327,6 +321,7 @@ Campo d’applicazione il 7 luglio 2022
 | Brunei | 2 febbraio | 2017 A | 2 maggio | 2017 |
 | Bulgaria | 29 marzo | 2001 A | 20 maggio | 2002 |
 | Burkina Faso | 19 luglio | 1999 | 20 maggio | 2002 |
+| Camerun | 9 gennaio | 2025 A | 9 aprile | 2025 |
 | Canada | 13 maggio | 2014 | 13 agosto | 2014 |
 | Capo Verde | 22 febbraio | 2019 A | 22 maggio | 2019 |
 | Ceca, Repubblica | 10 ottobre | 2001 A | 20 maggio | 2002 |
@@ -395,12 +390,13 @@ Campo d’applicazione il 7 luglio 2022
 | Polonia | 21 luglio | 2003 A | 21 ottobre | 2003 |
 | Portogallo | 14 dicembre | 2009 | 14 marzo | 2010 |
 | Qatar | 28 luglio | 2005 A | 28 ottobre | 2005 |
-| Regno Unito | 14 dicembre | 2009 | 14 marzo | 2010 |
-| Gibilterra | 2 marzo | 2022 A | 17 maggio | 2022 |
+| Regno Unito* | 14 dicembre | 2009 | 14 marzo | 2010 |
+| Gibilterra* | 2 marzo | 2022 | 17 maggio | 2022 |
 | Guernesey | 1° gennaio | 2021 | 1° gennaio | 2021 |
-| Man, Isola di | 1° gennaio | 2021 | 1° gennaio | 2021 |
+| Isola di Man* | 1° gennaio | 2021 | 1° gennaio | 2021 |
 | Romania | 1° febbraio | 2001 | 20 maggio | 2002 |
 | Russia* | 5 novembre | 2008 A | 5 febbraio | 2009 |
+| Saint Kitts e Nevis | 8 luglio | 2024 A | 8 ottobre | 2024 |
 | Saint Lucia | 24 novembre | 1999 A | 20 maggio | 2002 |
 | Saint Vincent e Grenadine | 12 novembre | 2010 A | 12 febbraio | 2011 |
 | San Marino | 2 giugno | 2020 A | 2 settembre | 2020 |
@@ -417,6 +413,7 @@ Campo d’applicazione il 7 luglio 2022
 | Tagikistan | 24 maggio | 2011 A | 24 agosto | 2011 |
 | Togo | 21 febbraio | 2003 | 21 maggio | 2003 |
 | Trinidad e Tobago | 28 agosto | 2008 A | 28 novembre | 2008 |
+| Tunisia | 16 marzo | 2023 A | 16 giugno | 2023 |
 | Turchia | 28 agosto | 2008 A | 28 novembre | 2008 |
 | Ucraina | 29 novembre | 2001 A | 20 maggio | 2002 |
 | Uganda | 28 gennaio | 2022 A | 28 aprile | 2022 |
@@ -426,7 +423,7 @@ Campo d’applicazione il 7 luglio 2022
 | Uzbekistan | 17 aprile | 2019 A | 17 luglio | 2019 |
 | Vanuatu | 6 maggio | 2020 A | 6 agosto | 2020 |
 | Vietnam* | 1° aprile | 2022 A | 1° luglio | 2022 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.<br>I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int/treaties/fr/ip/wppt/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
 
