@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "705.210"
 title: "Regolamento sulla protezione antincendio"
 lang: "it"
-version: "2026-01-16"
-source: "https://www.lexfind.ch/tolv/258428/it"
+version: "2026-01-30"
+source: "https://www.lexfind.ch/tolv/258771/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34482"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 sulla protezione antincendio
 (RPA)
-del 6 dicembre 2023 (stato 16 gennaio 2026)
+del 6 dicembre 2023 (stato 30 gennaio 2026)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sulla protezione antincendio del 14 dicembre 2022 (LPA),
@@ -254,35 +254,42 @@ Commissione cantonale per la protezione antincendio
 1La Commissione cantonale per la protezione antincendio (CCPA) è nominata dal
 Art. 11
 Consiglio di Stato per un periodo di quattro anni ed è composta da un presidente e almeno otto
-membri rappresentanti dei seguenti enti o associazioni:
+membri.6
+1bisLa composizione della Commissione deve comprendere una maggioranza di membri esperti o
+specialisti in protezione antincendio, e inoltre rappresentare i seguenti enti o associazioni:
 - Associazione Svizzera d’Assicurazioni;
 - Associazione Tecnici Riconosciuti Antincendio;
 - Federazione Pompieri Ticino;
 - Società Svizzera Specialisti per la Protezione antincendio e per la Sicurezza;
 - Scuola universitaria professionale della Svizzera Italiana;
 - Conferenza delle Associazioni Tecniche del Cantone Ticino;
-- comuni.
+- Comuni.
 Della stessa possono inoltre far parte rappresentanti del Dipartimento del territorio e del
-Dipartimento delle finanze e dell’economia.6
+Dipartimento delle finanze e dell’economia.7
+6
+
+Cpv. modificato dal R 28.1.2026; in vigore dal 30.1.2026 - BU 2026, 27; precedente modifica: BU 2026,
+
+3.
+7
+
+4
+
+Cpv. introdotto dal R 28.1.2026; in vigore dal 30.1.2026 - BU 2026, 27.
+
+705.210
+1terI membri esperti o specialisti in protezione antincendio non sono soggetti alla limitazione della
+durata del mandato ai sensi dell’articolo 1a del regolamento concernente le commissioni, i gruppi di
+lavoro e le rappresentanze presso gli enti di nomina del Consiglio di Stato del 6 maggio 2008.8
 2In particolare la CCPA:
 a) designa al suo interno i rappresentanti cantonali nei gremi specialistici federali e intercantonali;
 b) promuove e coordina la formazione nell’ambito della protezione antincendio;
 c) può emanare direttive e raccomandazioni;
-6
-
-4
-
-Cpv. modificato dal R 14.1.2026; in vigore dal 16.1.2026 - BU 2026, 3.
-
-705.210
-d)
-e)
-
-verifica l’adempimento dei requisiti e decide l’iscrizione dei tecnici riconosciuti nell’elenco di cui
+d) verifica l’adempimento dei requisiti e decide l’iscrizione dei tecnici riconosciuti nell’elenco di cui
 all’articolo 13 capoverso 3 della legge, cura la tenuta a giorno del medesimo e provvede alle
 necessarie pubblicazioni;
-coadiuva l’autorità cantonale nelle tematiche attinenti alla protezione antincendio e nei compiti
-di vigilanza di cui all’articolo 16 della legge per quanto attiene alla protezione antincendio.
+e) coadiuva l’autorità cantonale nelle tematiche attinenti alla protezione antincendio e nei compiti
+di vigilanza di cui all’articolo 15 della legge per quanto attiene alla protezione antincendio.9
 
 Abrogazione
 Art. 12
@@ -323,7 +330,9 @@ cottura di cibi (esclusi i fornelli a gas)
 3.1
 3.2
 3.3
-4
+
+8
+9
 
 Impianti alimentati con combustibili solidi
 Installazioni di riscaldamento primario
@@ -336,7 +345,6 @@ Impianti alimentati con combustibili gassosi
 Impianti ad aria soffiata con potenza termica nominale ≤ 70 kW
 Impianti ad aria soffiata con potenza termica nominale > 70 kW
 Impianti con bruciatore atmosferico
-Impianti funzionanti con due combustibili
 
 due volte all’anno
 una volta all’anno*
@@ -346,6 +354,16 @@ due volte all’anno
 una volta ogni due anni
 una volta all’anno
 una volta ogni due anni
+
+Cpv. introdotto dal R 28.1.2026; in vigore dal 30.1.2026 - BU 2026, 27.
+Lett. modificata dal R 28.1.2026; in vigore dal 30.1.2026 - BU 2026, 27.
+5
+
+705.210
+4
+
+Impianti funzionanti con due combustibili
+
 i termini d’intervento indicati alle
 cifre I.1, I.2 e I.3 sono applicabili
 per analogia, in funzione della
@@ -355,9 +373,6 @@ combustibile
 *In caso di accensioni sporadiche la necessità di intervento è da concordare col proprietario, il suo
 rappresentante o l’usufruttuario dell’impianto.
 II Impianti a combustione professionali ed industriali
-5
-
-705.210
 Si fa riferimento a impianti che non ricadono sotto la precedente classificazione, come gli
 affumicatoi, le caldaie per la produzione di formaggi, i forni di pasticceria o di pizzeria, le caldaie a
 vapore, i forni per la smaltatura, gli essiccatoi, ecc.
@@ -406,28 +421,12 @@ Lavori
 6.4 Aiuto spazzacamino
 6.5 Apprendista
 
-6
-
 7
-7.1
-7.2
-7.3
-8
-
 Lavori festivi e fuori orario
-Sabato secondo contratto lavorativo
-Giorni festivi
-Lavori notturni (dalle ore 18.00 alle ore 06.00)
-Fatturazione minima
+7.1 Sabato secondo contratto lavorativo
+7.2 Giorni festivi
 
-9
-
-Spostamento
-
-10
-
-Notifica dell’avvenuto controllo e pulizia impianto tramite il
-sistema informatico cantonale (SICIF)
+6
 
 fr. 25.00
 fr. 3.00
@@ -463,6 +462,21 @@ fr. 60.00
 3° anno fr. 45.00
 aumento del 50%
 aumento del 100%
+
+705.210
+7.3 Lavori notturni (dalle ore 18.00 alle ore 06.00)
+8
+Fatturazione minima
+
+9
+
+Spostamento
+
+10
+
+Notifica dell’avvenuto controllo e pulizia impianto tramite il
+sistema informatico cantonale (SICIF)
+
 aumento del 50%
 il totale della fattura per un
 intervento è al minimo di fr.
@@ -470,3 +484,5 @@ intervento è al minimo di fr.
 nessun costo deve essere
 fatturato al cliente
 fr. 2.00
+
+7
