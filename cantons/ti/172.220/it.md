@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257481/it"
+version: "2026-01-30"
+source: "https://www.lexfind.ch/tolv/260011/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.220
 Regolamento
 sulle deleghe di competenze decisionali
-del 24 agosto 1994 (stato 1° gennaio 2026)
+del 24 agosto 1994 (stato 30 gennaio 2026)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visto l'art. 4 della legge concernente le competenze organizzative del Consiglio di Stato e dei suoi Dipartimenti del 25 giugno 1928, giusta la modifica
@@ -111,6 +111,23 @@ Abbreviazioni
 BU:
 
 Bollettino ufficiale
+delle leggi
+
+DG:
+
+Divisione della giustizia
+
+L:
+
+Legge
+
+SRU:
+
+Sezione delle risorse umane
+
+CC:
+
+Centro costo
 
 DI:
 
@@ -118,17 +135,11 @@ Dipartimento delle istituzioni
 
 OSC:
 
-Organizzazone
-sociopsichiatrica cantonale
-
 SST:
 
-Sezione dello sviluppo
-territoriale
+CdS:
 
-CC:
-
-Centro costo
+Consiglio di Stato
 
 DL:
 
@@ -136,16 +147,19 @@ Decreto legislativo
 
 R:
 
+Organizzazone
+sociopsichiatrica cantonale
 Regolamento
 
-UIPA:
-
+Sezione dello sviluppo
+territoriale
 Ufficio dell’incasso e delle pene
 alternative
 
-CdS:
+CSI:
 
-Consiglio di Stato
+Centro sistemi
+informativi
 
 DR:
 
@@ -156,10 +170,8 @@ SAI:
 Sezione amministrativa
 immobiliare
 
-CSI:
+DA:
 
-Centro sistemi
-informativi
 Divisione
 dell’ambiente
 
@@ -171,48 +183,30 @@ SEL:
 
 Sezione degli enti locali
 
-DSS: Dipartimento della sanità e
-della socialità
-
-SF:
-
-Sezione delle finanze
+DC:
 
 Divisione delle
 costruzioni
 Decreto esecutivo
 
+DSS: Dipartimento della sanità e
+della socialità
 DSTM: Divisione dello sviluppo
 territoriale e della mobilità
-DT:
-Dipartimento del territorio
+
+SF:
+
+Sezione delle finanze
 
 SG:
 
 Servizi generali
 
+Dipartimento del territorio
+
 SL:
 
 Sezione della logistica
-
-DA:
-DC:
-DE:
-
-DECS: Dipartimento
-GC:
-dell’educazione, della
-cultura e dello sport
-DFE: Dipartimento delle
-IAS:
-finanze e
-dell’economia
-DFP: Divisione della
-L:
-formazione
-professionale
-
-4
 
 Gran Consiglio
 
@@ -225,11 +219,24 @@ sociali
 SPAAS: Sezione della protezione
 dell’aria, dell’acqua e del suolo
 
-Legge
+DE:
 
-SRU:
+DECS: Dipartimento
+DT:
+dell’educazione, della
+cultura e dello sport
+DFE: Dipartimento delle
+GC:
+finanze e
+dell’economia
+DFP: Divisione della
+IAS:
+formazione
+professionale
 
-Sezione delle risorse umane
+4
+
+UIPA:
 
 172.220
 DELEGHE GENERALI
@@ -625,14 +632,15 @@ no
 acquisto abbigliamento ed equipaggiamento personale; CdS
 acquisto, manutenzione e sostituzione di attrezzature e
 acquisto di materiale di consumo specifico delle
-Strutture carcerarie cantonali
+Strutture carcerarie
 
 - fino a fr. 10’000: Strutture
 carcerarie
 - fino a fr. 30’000: Divisione della
 giustizia
 - fino a fr. 100’000: Dipartimento
-- fino a fr. 10’000: SCC
+- fino a fr. 10’000: Strutture
+carcerarie
 - fino a fr. 30’000: divisione
 - fino a fr. 100’000: dipartimento
 
@@ -641,7 +649,7 @@ no
 acquisto abbigliamento ed equipaggiamento personale; CdS
 manutenzione e sostituzione di attrezzature e acquisto
 di materiale di consumo specifico; spese di ritiro e
-smaltimento rifiuri delle Strutture carcerarie cantonali
+smaltimento rifiuri delle Strutture carcerarie
 
 No
 
@@ -664,7 +672,7 @@ R
 47 cpv. 2
 
 Autorità competente per infliggere multe ai dipendenti
-delle Strutture carcerarie (SCC)
+delle Strutture carcerarie
 
 CdS
 
@@ -726,8 +734,9 @@ all’integrazione degli stranieri
 generale
 - fino a fr. 30’000:Dipartimento delle
 istituzioni
-fino a fr. 300: Direttore SCC
+fino a fr. 300: Direttore Strutture
 no
+carcerarie
 
 172.220
 L
@@ -1289,7 +1298,7 @@ DI
 applicazione delle norme federali in materia di locazione
 di locali d’abitazione e commerciali e di affitto
 
-DG
+Divisione della giustizia
 
 no
 
@@ -1389,6 +1398,20 @@ L
 
 520.100
 
+9
+
+modalità di ammissione dei volontari
+
+CdS
+
+SMPP
+
+no
+
+L
+
+520.100
+
 10 cpv. 4
 
 istituzione delle formazioni specialistiche
@@ -1408,6 +1431,51 @@ L
 decisione sul proscioglimento anticipato
 
 DI
+
+SMPP
+
+no
+
+L
+
+520.100
+
+12
+
+tenuta dei controlli e la correttezza dei dati relativi ai
+militi di protezione civile
+
+DI
+
+SMPP
+
+no
+
+L
+
+520.100
+
+14
+
+determinazione della durata dell’istruzione di base, dei
+corsi di ripetizione e dell’iter d’istruzione abbreviato
+
+CdS
+
+SMPP
+
+no
+
+L
+
+520.100
+
+15
+
+disciplinare l’istruzione e coordinare e sorvegliare
+l’esecuzione
+
+CdS
 
 SMPP
 
@@ -1440,6 +1508,18 @@ DI
 SMPP
 
 sì
+
+L
+
+520.100
+
+22 cpv. 4
+
+definizione delle procedure di chiamata e disciplinari
+
+CdS
+
+SMPP
 
 L
 
@@ -1483,9 +1563,28 @@ SMPP
 
 no
 
+12
+
+172.220
 L
 
 520.100
+
+29 cpv. 1
+
+L
+
+520.100
+
+L
+
+sorveglia e disciplina la costruzione di rifugi
+
+CdS
+
+DI
+
+no
 
 29 cpv. 2 e 3 decisioni in materia di rifugi
 
@@ -1494,8 +1593,6 @@ DI
 SMPP
 
 sì
-
-L
 
 520.100
 
@@ -1541,6 +1638,19 @@ L
 
 520.100
 
+35
+
+disciplinare i contributi sostitutivi ed emanare le CdS
+disposizioni in ambito di utilizzo quale sussidio cantonale
+
+DI
+
+no
+
+L
+
+520.100
+
 36 cpv. 1
 
 autorizzazioni sull’impiego di contributi sostitutivi
@@ -1565,9 +1675,6 @@ SMPP
 
 no
 
-12
-
-172.220
 L
 
 520.100
@@ -1600,12 +1707,23 @@ L
 
 520.100
 
-39 cpv. 1 e 2 autorizzazioni sulle deroghe all’uso dei rifugi e
+39 cpv. 1 e 2 autorizzazioni sulle deroghe all’uso
 definizione delle modalità di prontezza
 
-DI
-
 SMPP
+
+no
+
+L
+
+520.100
+
+41 cpv. 3
+
+fissazione della tassa relativa
+costruzione di rifugi obbligatori
+
+DI
 
 no
 
@@ -1672,6 +1790,19 @@ SMPP
 
 sì
 
+dei
+
+rifugi
+
+all’esonero
+
+e DI
+
+dalla CdS
+
+13
+
+172.220
 R
 
 520.110
@@ -1766,9 +1897,6 @@ SMPP
 
 no
 
-13
-
-172.220
 R
 
 520.110
@@ -1881,6 +2009,9 @@ SMPP
 
 no
 
+14
+
+172.220
 R
 
 520.110
@@ -1970,19 +2101,19 @@ L
 
 19
 
-CdS
-
-- fino a fr. 10’000: Ufficiale Capoarea no
-- fino a fr. 30’000: Comandante
-- fino a fr. 100’000: Dipartimento
-
-14
-
 spese per corsi di formazione, certificazioni,
 pubblicazioni, materiale scolastico e di consumo per la
 scuola aspiranti
 
-172.220
+CdS
+
+- fino a fr. 10’000: Ufficiale Capo
+risorse
+- fino a fr. 30’000: Comandante
+- fino a fr. 100’000: Dipartimento
+
+no
+
 L
 
 561.100
@@ -1995,15 +2126,7 @@ candidati alla Scuola di polizia del V circondario
 
 CdS
 
-Ufficiale Capo risorse della Polizia
 no
-cantonale, sentito il preavviso della
-Commissione per la selezione dei
-candidati alla Scuola di polizia del V
-circondario
-- fino a fr. 10’000: Ufficiale Capoarea no
-- fino a fr. 30’000: Comandante
-- fino a fr. 100’000: Dipartimento
 
 R
 
@@ -2014,6 +2137,16 @@ R
 spese corsi di formazione, abbonamenti, pubblicazioni
 
 CdS
+
+Ufficiale Capo risorse della Polizia
+cantonale, sentito il preavviso della
+Commissione per la selezione dei
+candidati alla Scuola di polizia del V
+circondario
+- fino a fr. 10’000: Ufficiale Capo
+risorse
+- fino a fr. 30’000: Comandante
+- fino a fr. 100’000: Dipartimento
 
 R
 
@@ -2026,9 +2159,12 @@ abbigliamento personale, armi e munizioni
 
 CdS
 
-- fino a fr. 10’000: Ufficiale Capoarea no
+- fino a fr. 10’000: Ufficiale Capo
+risorse
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
+
+no
 
 R
 
@@ -2041,10 +2177,18 @@ e attrezzature, materiale diverso
 
 CdS
 
-- fino a fr. 10’000: Ufficiale Capoarea no
+- fino a fr. 10’000: Ufficiale Capo
+risorse
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
 
+no
+
+no
+
+15
+
+172.220
 R
 
 561.110
@@ -2058,9 +2202,12 @@ arresti, trasporti e traslochi, spese varie
 
 CdS
 
-- fino a fr. 10’000: Ufficiale Capoarea no
+- fino a fr. 10’000: Ufficiale Capo
+risorse
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
+
+no
 
 R
 
@@ -2072,9 +2219,23 @@ acquisto e manutenzione apparecchi tecnici
 
 CdS
 
-- fino a fr. 10’000: Ufficiale Capoarea no
+- fino a fr. 10’000: Ufficiale Capo
+risorse
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
+
+no
+
+L
+
+600.100
+
+33 lett. i
+
+abbandono crediti inesigibili o in manifesta sproporzione CdS
+con i costi d’esazione
+
+no
 
 L
 
@@ -2086,9 +2247,13 @@ conferimento del diritto di espropriazione
 
 CdS
 
+Sezione della
+circolazione: fino ad un importo di
+fr. 2'000.– per singolo caso.
+Segreteria generale del DI:
+oltre fr. 2'000.– e fino a fr. 4'000.–
+per singolo caso.
 Divisione della giustizia
-
-no
 
 L
 
@@ -2105,6 +2270,8 @@ Sezione degli enti locali
 
 no
 
+no
+
 DIPARTIMENTO DELLA SANITÀ E DELLA SOCIALITÀ (DSS)
 Atto N.
 
@@ -2112,9 +2279,18 @@ Art.
 
 R
 
+173.170
+
 4
 
+R
+
 173.170
+
+L
+L
+
+16
 
 Oggetto
 
@@ -2133,13 +2309,6 @@ Sezione delle risorse umane
 
 no
 
-15
-
-172.220
-R
-
-173.170
-
 4
 
 la responsabilità per l’assunzione, la gestione e la firma di SRU
@@ -2150,8 +2319,6 @@ Organizzazione sociopsichiatrica
 cantonale
 
 no
-
-L
 
 482.100
 
@@ -2166,8 +2333,6 @@ Divisione della salute pubblica
 
 no
 
-L
-
 482.100
 
 11 cpv. 2
@@ -2180,6 +2345,7 @@ Ufficio del veterinario cantonale
 
 no
 
+172.220
 R
 
 482.110
@@ -2294,9 +2460,6 @@ Medico cantonale, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
 
-16
-
-172.220
 L
 
 801.100
@@ -2322,6 +2485,9 @@ Medico cantonale, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
 
+17
+
+172.220
 L
 
 801.100
@@ -2329,6 +2495,16 @@ L
 L
 
 801.100
+
+L
+
+801.100
+
+L
+
+L
+
+18
 
 13 cpv. 1
 legge
@@ -2347,10 +2523,6 @@ sanitaria in
 combinazio
 ne con 34
 LPMed
-
-L
-
-801.100
 
 contravvenzioni alla legge sulla medicina sulla
 procreazione
@@ -2372,13 +2544,6 @@ Ufficio di sanità
 
 no
 
-DSS
-
-DSS, sentito il preavviso della
-Commissione di vigilanza sanitaria
-
-no
-
 23 cpv. 1
 revoca delle autorizzazioni al libero esercizio di una
 legge
@@ -2388,10 +2553,12 @@ combinazio
 ne con 38
 LPMed
 
-17
+DSS
 
-172.220
-L
+DSS, sentito il preavviso della
+Commissione di vigilanza sanitaria
+
+no
 
 801.100
 
@@ -2405,8 +2572,6 @@ DSS
 Medico cantonale
 
 no
-
-L
 
 801.100
 
@@ -2425,6 +2590,7 @@ Ufficio di sanità
 
 no
 
+172.220
 L
 
 801.100
@@ -2442,8 +2608,6 @@ DSS
 
 DSS, sentito il preavviso della
 Commissione di vigilanza sanitaria
-
-no
 
 L
 
@@ -2510,9 +2674,6 @@ competenza del Ministero pubblico
 
 no
 
-18
-
-172.220
 L
 
 801.100
@@ -2526,17 +2687,22 @@ ne con
 35 cpv. 3
 LPMed
 
-nulla osta al libero esercizio di una professione medica
-universitaria da parte di cittadini esteri che, in virtù di un
-trattato internazionale, possono esercitare
-liberamente per un periodo non superiore ai 90 giorni
-
 DSS
 
 Ufficio di sanità
 
 no
 
+nulla osta al libero esercizio di una professione medica
+universitaria da parte di cittadini esteri che, in virtù di un
+trattato internazionale, possono esercitare
+liberamente per un periodo non superiore ai 90 giorni
+
+no
+
+19
+
+172.220
 L
 
 801.100
@@ -2561,8 +2727,8 @@ L
 801.100
 
 23 cpv. 1, vigilanza sulle persone che esercitano una professione
-medica universitaria
 26 legge
+medica universitaria
 sanitaria in
 combinazio
 ne con 41
@@ -2619,9 +2785,6 @@ Veterinario cantonali, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
 
-19
-
-172.220
 L
 
 801.100
@@ -2635,6 +2798,15 @@ combinazio
 ne con 22
 LPPsi
 
+DSS
+
+Ufficio di sanità
+
+20
+
+no
+
+172.220
 L
 
 801.100
@@ -2646,6 +2818,16 @@ sanitaria in
 combinazio
 ne con 23
 LPPsi
+
+nulla osta al libero esercizio della professione di
+DSS
+psicoterapeuta da parte di cittadini esteri che, in virtù di un
+trattato internazionale, possono esercitare liberamente per
+un periodo non superiore ai 90 giorni
+
+Ufficio di sanità
+
+no
 
 L
 
@@ -2660,37 +2842,15 @@ combinazio
 ne con 26
 LPPsi
 
+DSS
+
+Ufficio di sanità
+
+no
+
 L
 
 801.100
-
-L
-
-801.100
-
-20
-
-DSS
-
-Ufficio di sanità
-
-no
-
-nulla osta al libero esercizio della professione di
-DSS
-psicoterapeuta da parte di cittadini esteri che, in virtù di un
-trattato internazionale, possono esercitare liberamente per
-un periodo non superiore ai 90 giorni
-
-Ufficio di sanità
-
-no
-
-DSS
-
-Ufficio di sanità
-
-no
 
 23 cpv. 1, vigilanza sulle persone che esercitano la professione
 26 legge
@@ -2705,6 +2865,10 @@ DSS
 Medico cantonale e Ufficio di sanità
 
 no
+
+L
+
+801.100
 
 23 cpv. 1, misure disciplinari per violazione degli obblighi
 59 cpv. 2 e professionali da parte di un operatore esercitante
@@ -2728,7 +2892,6 @@ esercizio abusivo
 
 no
 
-172.220
 L
 
 801.100
@@ -2749,6 +2912,9 @@ Medico cantonale, salvo i casi di
 particolare gravità,
 di competenza del Ministero pubblico
 
+21
+
+172.220
 L
 
 801.100
@@ -2866,9 +3032,6 @@ cantonale
 
 no
 
-21
-
-172.220
 L
 
 801.100
@@ -2877,12 +3040,28 @@ L
 
 promozione dell’informazione sugli effetti nocivi del fumo
 
+CdS
+
+Ufficio del medico cantonale
+
+no
+
 L
 
 801.100
 
 53 cpv. 3
 
+applicazione delle leggi federali concernenti le professioni CdS
+sanitarie
+
+Ufficio di sanità
+
+no
+
+22
+
+172.220
 L
 
 801.100
@@ -2892,25 +3071,6 @@ L
 L
 
 801.100
-
-L
-
-Ufficio del medico cantonale
-
-no
-
-applicazione delle leggi federali concernenti le professioni CdS
-sanitarie
-
-Ufficio di sanità
-
-no
-
-DSS
-
-Ufficio di sanità
-
-no
 
 53b
 
@@ -2924,6 +3084,14 @@ DSS
 Ufficio di sanità
 
 no
+
+DSS
+
+Ufficio di sanità
+
+no
+
+L
 
 801.100
 
@@ -3084,11 +3252,6 @@ Ufficio di sanità
 
 no
 
-22
-
-CdS
-
-172.220
 L
 
 801.100
@@ -3102,6 +3265,9 @@ Ufficio di sanità
 
 no
 
+23
+
+172.220
 L
 
 801.100
@@ -3329,7 +3495,7 @@ DSS
 
 no
 
-23
+24
 
 172.220
 L
@@ -3422,12 +3588,12 @@ Farmacista cantonale
 
 no
 
-24
-
 sorveglianza sulla legalità della fabbricazione, dello
 smercio, della dispensazione e della pubblicità di agenti
 terapeutici; diritto di ottenere prelievi gratuiti; notificazione
 all’Istituto
+
+25
 
 172.220
 L
@@ -3525,7 +3691,7 @@ Farmacista cantonale
 
 no
 
-25
+26
 
 172.220
 L
@@ -3539,6 +3705,13 @@ ne con 66
 cpv. 2 lett.
 e e cpv. 3
 LATer
+
+divieto della dispensazione di agenti terapeutici, la loro
+CdS
+importazione ed esportazione e ordine di ritiro immediato di
+agenti terapeutici dal mercato o la diffusione di
+raccomandazioni concernenti il comportamento da
+assumere al fine di prevenire danni
 
 L
 
@@ -3640,15 +3813,6 @@ competenza del Ministero pubblico
 
 no
 
-26
-
-divieto della dispensazione di agenti terapeutici, la loro
-CdS
-importazione ed esportazione e ordine di ritiro immediato di
-agenti terapeutici dal mercato o la diffusione di
-raccomandazioni concernenti il comportamento da
-assumere al fine di prevenire danni
-
 multe
 
 designazione altri funzionari
@@ -3657,6 +3821,8 @@ Farmacista cantonale /
 Ufficio di sanità
 
 no
+
+27
 
 172.220
 L
@@ -3795,6 +3961,8 @@ sì
 DIPARTIMENTO DELL’EDUCAZIONE, DELLA CULTURA E DELLO SPORT (DECS)
 Atto
 
+28
+
 N.
 
 Art.
@@ -3807,8 +3975,6 @@ originaria
 Delega a
 
 Reclamo
-
-27
 
 172.220
 L
@@ -3919,6 +4085,10 @@ Art.
 
 Oggetto
 
+Competenza
+originaria
+CdS
+
 L
 
 166.100
@@ -4003,11 +4173,7 @@ SST
 
 sì
 
-28
-
-Competenza
-originaria
-CdS
+29
 
 172.220
 L
@@ -4015,8 +4181,6 @@ L
 480.100
 
 L
-
-41 cpv. 2
 
 perseguimento delle contravvenzioni
 
@@ -4211,7 +4375,9 @@ Servizi generali
 
 no
 
-29
+30
+
+41 cpv. 2
 
 172.220
 R
@@ -4403,9 +4569,9 @@ Divisione delle costruzioni
 
 no
 
-30
-
 CdS
+
+31
 
 172.220
 L
@@ -4446,7 +4612,7 @@ L
 
 2, 3, 6 e 10
 
-Tariffario tasse e spese
+tariffario tasse e spese
 
 CdS
 
@@ -4629,7 +4795,7 @@ caccia e della pesca
 
 no
 
-31
+32
 
 172.220
 L
@@ -4820,7 +4986,7 @@ SRU e Direzione IAS
 
 sì
 
-32
+33
 
 172.220
 L
@@ -4828,8 +4994,6 @@ L
 173.100
 
 L
-
-59
 
 constatazione di rinunce/dimissioni di impiegati fino alla CdS
 classe 16
@@ -4978,16 +5142,29 @@ assicurazioni e Direzione IAS
 
 sì
 
-CdS
+34
+
+59
 
 CdS
 
-33
+CdS
 
 172.220
 L
 
 173.300
+
+40 cpv. 1
+
+compensazione in denaro di ore straordinarie o
+supplementari accumulate e di vacanze, congedo
+anzianità o congedi mensili non goduti a fine impiego
+
+CdS
+
+SRU, Sezione amministrativa DECS no
+e Direzione IAS
 
 L
 
@@ -5116,18 +5293,7 @@ CdS
 
 sì
 
-34
-
-40 cpv. 1
-
-compensazione in denaro di ore straordinarie o
-supplementari accumulate e di vacanze, congedo
-anzianità o congedi mensili non goduti a fine impiego
-
-CdS
-
-SRU, Sezione amministrativa DECS no
-e Direzione IAS
+35
 
 172.220
 L
@@ -5235,11 +5401,11 @@ costruzione / capi progetto
 - fino a fr. 30’000: SL
 - fino a fr. 50’000: DR
 
+36
+
 CdS
 
 no
-
-35
 
 172.220
 L
@@ -5393,7 +5559,7 @@ mercato del lavoro
 
 no
 
-36
+37
 
 172.220
 L
@@ -5521,13 +5687,13 @@ BU 2009, 107; BU 2009, 168; BU 2009, 254; BU 2009, 284-285; BU 2009, 370-371; BU
 187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 101; BU 2011, 127; BU 2011, 168; BU 2011, 188; BU 2011, 285; BU 2011, 461;
 BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU 2013, 117; BU 2013, 138;
 BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301; BU 2014, 366; BU 2014, 440;
-37
+38
 
 172.220
 BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU 2016, 19; BU 2016, 54-55;
 BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017, 337;
 BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453; BU
 2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339; BU 2021, 360; BU 2022, 43; BU 2022, 124; BU 2023, 65; BU 2023,
-71; BU 2023, 188; BU 2023, 317; BU 2023, 361; BU 2023, 385; BU 2024, 140; BU 2025, 18; BU 2025, 175; BU 2025, 270.
+71; BU 2023, 188; BU 2023, 317; BU 2023, 361; BU 2023, 385; BU 2024, 140; BU 2025, 18; BU 2025, 175; BU 2025, 270; BU 2026, 28.
 
-38
+39
