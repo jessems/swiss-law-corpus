@@ -3,1515 +3,742 @@ jurisdiction: "VD"
 number: "935.31"
 title: "LOI sur les auberges et les débits de boissons"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/209775/fr"
+version: "2026-02-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/935.31?id=2b5cc544-8cd7-4ab7-bd40-7177bdce3177"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32165"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2021 (Actuelle)
-Document généré le : 14.10.2021
-
 LOI
+
 sur les auberges et les débits de boissons
+
 (LADB)
 
-935.31
-
 du 26 mars 2002
+
 LE GRAND CONSEIL DU CANTON DE VAUD
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Titre I
-Art. 1
+# Titre I Dispositions générales
 
-Dispositions générales
-But 2
+###### Art. 1 But[^1]
 
-1 La présente loi a pour but de :
+<sup>1</sup> La présente loi a pour but de :
 
-a.
+- a. régler les conditions d'exploitation des établissements permettant le logement, la restauration, le service de boissons ainsi que les autres débits de mets et boissons ;
+- b. contribuer à la sauvegarde de l'ordre et de la tranquillité publics ;
+- c. promouvoir un développement de qualité de l'hôtellerie et de la restauration, en particulier par la formation et le perfectionnement professionnels ;
+- d. contribuer à la protection des consommateurs et à la vie sociale ;
+- e. contribuer à la promotion des produits du terroir vaudois.
 
-régler les conditions d'exploitation des établissements permettant le logement, la restauration, le
-service de boissons ainsi que les autres débits de mets et boissons ;
+<sup>2</sup> Toute désignation de personne, de statut, de fonction ou de profession utilisée dans la présente loi s'applique indifféremment aux femmes et aux hommes.
 
-b.
+###### Art. 2 Champ d'application[^2]
 
-contribuer à la sauvegarde de l'ordre et de la tranquillité publics ;
+<sup>1</sup> La présente loi s'applique :
 
-c.
+- a. au logement d'hôtes contre rémunération ;
+- b. au service, contre rémunération, ou à la vente de mets ou de boissons à consommer sur place ;
+- c. à l'usage de locaux pour la consommation, contre rémunération, de mets ou de boissons ;
+- d. à la livraison à des particuliers et à la vente à l'emporter de boissons alcooliques ;
+- e. à la livraison de mets.
 
-promouvoir un développement de qualité de l'hôtellerie et de la restauration, en particulier par la
-formation et le perfectionnement professionnels ;
+###### Art. 3 Exceptions[^3]
 
-d.
+<sup>1</sup> Ne sont pas soumis à l'obligation de se pourvoir d'une licence :
 
-contribuer à la protection des consommateurs et à la vie sociale ;
+- a. les établissements d'instruction et d'éducation destinés aux jeunes gens, les homes d'enfants et autres institutions similaires, dans la mesure où ils ne sont pas accessibles au public ;
+- b. les établissements permettant de loger professionnellement et avec service hôtelier des hôtes, dans des chambres, appartements ou chalets meublés (à l'exclusion du service des petits déjeuners, des mets et des boissons) ;
+- c. les hôpitaux, les cliniques et autres établissements sanitaires définis par la loi sur la santé publique[^4], dans la mesure où il ne s'agit que de la couverture de leurs propres besoins ;
+- d. les homes ou pensions pour personnes âgées et autres établissements médico-sociaux au sens de la loi d'aide aux personnes recourant à l'hébergement médico-social[^5] dans la mesure où il s'agit de la couverture de leurs propres besoins ;
+- e. les organismes publics ou les associations sans but lucratif qui livrent et servent des repas à domicile ;
+- f. les réfectoires et buvettes d'entreprise, les cantines de chantier et les maisons du soldat, dans la mesure où il s'agit de la couverture de leurs propres besoins ;
+- g. les cabanes de montagne, pour autant qu'elles ne soient pas accessibles par des moyens usuels de transports publics ou privés ;
+- h. les établissements comprenant moins de dix lits ou accueillant moins de dix personnes ;
+- i. les kiosques et roulottes, pour autant qu'ils soient exploités moins de six mois par année, qu'ils puissent accueillir moins de dix personnes et qu'ils ne servent pas de mets.
 
-e.
+<sup>2</sup> Le règlement d'exécution[^6] précise les conditions d'exploitation des exceptions prévues à l'alinéa 1 et peut prévoir d'autres catégories.
 
-contribuer à la promotion des produits du terroir vaudois.
+###### Art. 4 Définitions[^7]
 
-2 Toute désignation de personne, de statut, de fonction ou de profession utilisée dans la présente loi
+<sup>1</sup> L'exercice de l'une des activités soumises à la présente loi nécessite l'obtention préalable auprès de l'autorité compétente d'une licence qui comprend :
 
-s'applique indifféremment aux femmes et aux hommes.
+- a. l'autorisation d'exercer ;
+- b. l'autorisation d'exploiter.
 
-Art. 2
+<sup>2</sup> L'autorisation d'exercer est délivrée à la personne physique responsable de l'établissement.
 
-Champ d'application 2
+<sup>3</sup> L'autorisation d'exploiter est délivrée à la personne morale ou physique, propriétaire ou titulaire du contrat de bail à loyer ou d'un contrat analogue, qui exploite le fonds de commerce.
 
-1 La présente loi s'applique :
+<sup>4</sup> …
 
-2
+###### Art. 5 Interdiction[^8]
 
-a.
+<sup>1</sup> Le service et la vente de boissons alcooliques sont interdits :
 
-au logement d'hôtes contre rémunération ;
+- a. par distributeurs automatiques ;
+- b. par distributeurs semi-automatiques ;
+- c. dans l'ensemble des locaux des stations-service, y compris dans le magasin.
 
-b.
+<sup>2</sup> La livraison et la vente à l'emporter de boissons alcooliques distillées, ainsi que de la bière, sont interdites de 21 heures à 6 heures du matin. Les communes peuvent déroger à cette règle et l'interdire dès 20 heures.
 
-au service, contre rémunération, ou à la vente de mets ou de boissons à consommer sur place ;
+<sup>3</sup> Les communes peuvent déroger à cette règle :
 
-c.
+- a. dans les cas prévus à l'article 5a, alinéa 2 de la présente loi ;
+- b. dans le cadre d'autorisations d'ouvertures nocturnes octroyées à titre exceptionnel.
 
-à l'usage de locaux pour la consommation, contre rémunération, de mets ou de boissons ;
+###### Art. 5a Vente itinérante[^9]
 
-d.
+<sup>1</sup> La vente itinérante de boissons alcooliques est interdite.
 
-à la livraison à des particuliers et à la vente à l'emporter de boissons alcooliques ;
+<sup>2</sup> Les municipalités peuvent autoriser les prises de commandes et la vente à l'emporter de boissons alcooliques dans le cadre des autorisations de manifestations, de foires ou de marchés qu'elles délivrent.
 
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+# Titre II Délégation des compétences
 
-1
+###### Art. 6 Délégation des compétences[^10]
 
-e.
+<sup>1</sup> Les communes qui en font la demande au département peuvent obtenir la délégation des compétences incombant à celui-ci.
 
-à la livraison de mets.
+<sup>2</sup> Le Conseil d'Etat décide de l'octroi de cette délégation des compétences, qui peut ne s'étendre qu'à certaines catégories de licences.
 
-Art. 3
+<sup>3</sup> Lors du dépôt de la requête de délégation des compétences par la commune, le département vérifie que les conditions fixées par le règlement[^6] sont respectées.
 
-Exceptions 2
+<sup>4</sup> Les communes qui ont obtenu une délégation des compétences peuvent y renoncer. Le règlement en fixe les modalités.
 
-1 Ne sont pas soumis à l'obligation de se pourvoir d'une licence :
+<sup>5</sup> Lorsqu'une commune est au bénéfice d'une délégation des compétences, la municipalité est compétente à la place du département à chaque fois que ce dernier est cité dans la présente loi. Les articles 7, 8 et 10 sont réservés.
 
-a.
+###### Art. 7 Haute surveillance
 
-les établissements d'instruction et d'éducation destinés aux jeunes gens, les homes d'enfants et
-autres institutions similaires, dans la mesure où ils ne sont pas accessibles au public ;
+<sup>1</sup> Le département exerce un pouvoir de haute surveillance sur les communes ayant obtenu une délégation des compétences afin de veiller à la bonne application de la présente loi.
 
-b.
+<sup>2</sup> Un recours peut être adressé au département à l'encontre d'une décision communale. En cas de recours, la commune transmet son dossier au département.
 
-les établissements permettant de loger professionnellement et avec service hôtelier des hôtes, dans
-des chambres, appartements ou chalets meublés (à l'exclusion du service des petits déjeuners, des
-mets et des boissons) ;
+<sup>3</sup> En cas de violation de la présente loi ou de ses règlements, le Conseil d'Etat peut retirer la délégation des compétences accordée en vertu de l'article 6.
 
-c.
+###### Art. 8 Registre des licences[^11]
 
-les hôpitaux, les cliniques et autres établissements sanitaires définis par la loi sur la santé
-publique[A], dans la mesure où il ne s'agit que de la couverture de leurs propres besoins ;
+<sup>1</sup> Le département met sur pied et tient un registre informatique public mentionnant toutes les licences au sens de l'article 4 délivrées et qui sont en cours d'exploitation. Les dispositions de la loi cantonale sur la protection des données personnelles sont réservées[^12].
 
-d.
+###### Art. 9 Emolument[^13]
 
-les homes ou pensions pour personnes âgées et autres établissements médico-sociaux au sens de
-la loi d'aide aux personnes recourant à l'hébergement médico-social[B] dans la mesure où il s'agit de
-la couverture de leurs propres besoins ;
+<sup>1</sup> Lorsque la commune est compétente pour délivrer les licences, elle perçoit seule l'émolument de délivrance.
 
-e.
+###### Art. 10 Formation professionnelle[^14]
 
-les organismes publics ou les associations sans but lucratif qui livrent et servent des repas à
-domicile ;
+<sup>1</sup> Le département est seul compétent en matière de contrôle de la formation professionnelle et de reconnaissance des diplômes et autres certificats .
 
-f.
+<sup>2</sup> Il peut déléguer la tâche de reconnaissance des diplômes et autres certificats à une association professionnelle.
 
-les réfectoires et buvettes d'entreprise, les cantines de chantier et les maisons du soldat, dans la
-mesure où il s'agit de la couverture de leurs propres besoins ;
+# Titre III Catégories d'établissements permettant la consommation sur place - Définitions
 
-g.
+## Chapitre I Etablissements avec alcool
 
-les cabanes de montagne, pour autant qu'elles ne soient pas accessibles par des moyens usuels de
-transports publics ou privés ;
+###### Art. 11 Hôtel
 
-h.
+<sup>1</sup> La licence d'hôtel permet de loger des hôtes et de leur servir, ainsi qu'aux passants, des boissons avec et sans alcool. Pour les établissements avec restauration, elle permet également le service de mets.
 
-les établissements comprenant moins de dix lits ou accueillant moins de dix personnes ;
+<sup>2</sup> Elle permet également de livrer des mets et des boissons au sens de l'article 23 ainsi que de les vendre accessoirement à l'emporter.
 
-i.
+###### Art. 12 Café-restaurant
 
-les kiosques et roulottes, pour autant qu'ils soient exploités moins de six mois par année, qu'ils
-puissent accueillir moins de dix personnes et qu'ils ne servent pas de mets.
+<sup>1</sup> La licence de café-restaurant permet de servir des mets et des boissons avec et sans alcool.
 
-2 Le règlement d'exécution[C] précise les conditions d'exploitation des exceptions prévues à l'alinéa 1 et
+<sup>2</sup> Elle permet également de livrer des mets et des boissons au sens de l'article 23 ainsi que de les vendre accessoirement à l'emporter.
 
-peut prévoir d'autres catégories.
+###### Art. 13 Agritourisme[^15] – a) Gîte rural
 
-[A] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[B] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
-[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
+<sup>1</sup> La licence de gîte rural permet, dans une exploitation agricole ou viticole, de servir des mets et des boissons avec et sans alcool jusqu'à concurrence de vingt hôtes et de les loger.
 
-boissons ( BLV 935.31.1)
+<sup>2</sup> La licence de table d'hôtes permet, dans une exploitation agricole ou viticole, de servir des mets et des boissons avec et sans alcool jusqu'à concurrence de vingt hôtes.
 
-Art. 4
+<sup>3</sup> La licence de caveau permet à un vigneron ou à une association de vignerons de servir ses vins et les mets d'accompagnement définis par le règlement d'exécution[^6] .
 
-Définitions 2
+<sup>4</sup> La licence de chalet d'alpage permet de loger des hôtes et de leur servir ainsi qu'aux passants des boissons avec et sans alcool. Pour les établissements avec restauration, elle permet également le service des mets définis par le règlement d'exécution.
 
-1 L'exercice de l'une des activités soumises à la présente loi nécessite l'obtention préalable auprès de
+<sup>5</sup> Ne peuvent obtenir une telle licence que les établissements déployant une activité d'estivage et qui ne sont pas exploités plus de six mois par année.
 
-l'autorité compétente d'une licence qui comprend :
-a.
+###### Art. 14 Café-bar[^16]
 
-l'autorisation d'exercer ;
+<sup>1</sup> La licence de café-bar permet de servir des boissons avec et sans alcool à consommer sur place, à l'exclusion des mets.
 
-b.
+<sup>2</sup> Elle permet également de les livrer au sens de l'article 23, ainsi que de les vendre accessoirement à l'emporter.
 
-l'autorisation d'exploiter.
+###### Art. 15 Buvette
 
-2 L'autorisation d'exercer est délivrée à la personne physique responsable de l'établissement.
+<sup>1</sup> La licence de buvette liée à une activité culturelle ou sportive permet de servir des boissons avec et sans alcool à consommer sur place aux personnes qui ont participé à l'activité ainsi qu'à leurs accompagnants une heure avant son début, pendant son déroulement et deux heures après.
 
-2
+###### Art. 16 Discothèque[^17]
 
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+<sup>1</sup> La licence de discothèque permet d'exploiter un établissement avec et sans alcool dans lequel la clientèle a la possibilité de danser. Pour les établissements avec restauration, elle permet de servir, en outre, des mets à consommer sur place.
 
-2
+<sup>2</sup> Elle ne permet pas la vente à l'emporter de mets ou de boissons avec et sans alcool.
 
-3 L'autorisation d'exploiter est délivrée à la personne morale ou physique, propriétaire ou titulaire du
+###### Art. 17 Night-club[^18]
 
-contrat de bail à loyer ou d'un contrat analogue, qui exploite le fonds de commerce.
-4…
+<sup>1</sup> La licence de night-club permet l'exploitation d'un établissement avec et sans alcool dans lequel sont organisées des attractions, notamment de strip-tease ou d'autres spectacles analogues, pour autant qu'ils ne portent pas atteinte à la dignité humaine. Pour les établissements avec restauration, elle permet de servir, en outre, des mets à consommer sur place.
 
-Art. 5
+<sup>2</sup> Elle ne permet pas la vente à l'emporter de mets ou de boissons avec et sans alcool.
 
-Interdiction 2
+###### Art. 18 Salon de jeux[^19]
 
-1 Le service et la vente de boissons alcooliques sont interdits :
+<sup>1</sup> La licence de salon de jeux permet d'exploiter plus de cinq jeux à prépaiement et de servir des boissons avec et sans alcool, à consommer sur place. Pour les établissements avec restauration, elle permet le service de mets, à consommer sur place.
 
-a.
+<sup>2</sup> Elle ne permet pas la vente à l'emporter de mets ou de boissons avec et sans alcool.
 
-par distributeurs automatiques ;
+## Chapitre II Etablissements sans alcool
 
-b.
+###### Art. 19 Tea-room
 
-par distributeurs semi-automatiques ;
+<sup>1</sup> La licence de tea-room permet de servir des mets et des boissons sans alcool à consommer sur place et de les vendre à l'emporter. Elle permet également la livraison de mets et de boissons au sens de l'article 23, à l'exception des boissons alcooliques.
 
-c.
+###### Art. 20 Bar à café
 
-dans l'ensemble des locaux des stations-service, y compris dans le magasin.
+<sup>1</sup> La licence de bar à café permet de servir des boissons sans alcool, à l'exclusion de mets, et de les vendre accessoirement à l'emporter.
 
-2 La livraison et la vente à l'emporter de boissons alcooliques distillées, ainsi que de la bière, sont
+## Chapitre III Autres établissements
 
-interdites de 21 heures à 6 heures du matin. Les communes peuvent déroger à cette règle et l'interdire
-dès 20 heures.
-3 Les communes peuvent déroger à cette règle :
+###### Art. 21 Licence particulière[^20]
 
-a.
+<sup>1</sup> Le département peut délivrer des licences particulières pour l'exploitation d'établissements de types spéciaux, notamment par leur nature ou leur horaire d'exploitation.
 
-dans les cas prévus à l'article 5a, alinéa 2 de la présente loi ;
+###### Art. 22 Horaire d'exploitation[^21]
 
-b.
+<sup>1</sup> Le règlement communal de police fixe l'horaire d'exploitation des établissements. Il peut opérer une distinction entre les différents types d'établissements et les différentes zones ou quartiers de la commune. Il peut aussi fixer des conditions particulières visant à protéger les riverains des nuisances excessives. Les dispositions de la loi sur l'aménagement du territoire et les constructions[^22] sont réservées.
 
-dans le cadre d'autorisations d'ouvertures nocturnes octroyées à titre exceptionnel.
+<sup>2</sup> Le titulaire de l'autorisation d'exploiter fixe librement l'horaire d'exploitation de son établissement dans ces limites. Les heures d'ouverture habituelles sont communiquées à la municipalité et affichées à l'extérieur de l'établissement.
 
-Art. 5a
+<sup>3</sup> La commune peut interdire la vente et le service de boissons avec alcool pendant une partie de l'horaire d'exploitation de l'établissement.
 
-Vente itinérante 2
+# Titre IV Service traiteurs et magasins ne permettant pas la consommation sur place[^23]
 
-1 La vente itinérante de boissons alcooliques est interdite.
-2 Les municipalités peuvent autoriser la vente à l'emporter de boissons alcooliques fermentées dans le
+###### Art. 23 Traiteur[^24]
 
-cadre des autorisations de manifestations, de foires ou de marchés qu'elles délivrent.
+<sup>1</sup> L'activité de traiteur est soumise à l'obtention d'une licence qui permet la livraison et le service de mets préparés et de boissons avec ou sans alcool.
 
-Titre II
-Art. 6
+<sup>2</sup> Les magasins sont soumis aux règlements de police communaux qui fixent les heures d'ouverture. L'article 26, alinéas 2 et 3, est applicable par analogie. En dehors des heures d'ouverture et de fermeture, seuls la livraison et le service à domicile ou dans des locaux assimilés sont autorisés.
 
-Délégation des compétences
-Délégation des compétences 2
+###### Art. 24 Boissons alcooliques à l'emporter[^25]
 
-1 Les communes qui en font la demande au département peuvent obtenir la délégation des
+<sup>1</sup> L'exploitation d'un débit de boissons alcooliques à l'emporter est soumise à l'obtention d'une licence qui permet la vente au détail de boissons alcooliques.
 
-compétences incombant à celui-ci.
+###### Art. 25 Heures de fermeture[^26]
 
-2 Le Conseil d'Etat décide de l'octroi de cette délégation des compétences, qui peut ne s'étendre qu'à
+<sup>1</sup> Les débits de boissons alcooliques à l'emporter sont soumis aux mêmes heures d'ouverture et de fermeture que les autres magasins de la commune.
 
-certaines catégories de licences.
+<sup>2</sup> La commune peut interdire la vente et la livraison des boissons alcooliques à l'emporter pendant une partie des heures d'ouverture du magasin.
 
-3 Lors du dépôt de la requête de délégation des compétences par la commune, le département vérifie
+###### Art. 26 Interdiction[^27]
 
-que les conditions fixées par le règlement [C] sont respectées.
+<sup>1</sup> Les boissons alcooliques, vendues par les titulaires de licences de débits de boissons alcooliques à l'emporter, doivent être consommées hors du local de vente et de ses dépendances.
 
-4 Les communes qui ont obtenu une délégation des compétences peuvent y renoncer. Le règlement en
+<sup>2</sup> Il est interdit au vendeur d'en faciliter la consommation à proximité immédiate, notamment en installant des tables et des chaises.
 
-fixe les modalités.
+<sup>3</sup> Sous réserve de l'autorisation municipale au sens de l'article 43, des dégustations gratuites de boissons alcooliques fermentées peuvent être organisées dans le débit de boissons alcooliques à l'emporter.
 
-2
+###### Art. 27 Autres dispositions applicables[^28]
 
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+<sup>1</sup> Les autres dispositions de la présente loi sont applicables par analogie aux traiteurs et aux débits à l'emporter, à l'exception des articles 48 et 51.
 
-3
+# Titre V Permis temporaires
 
-5 Lorsqu'une commune est au bénéfice d'une délégation des compétences, la municipalité est
+###### Art. 28 Permis temporaires[^29]
 
-compétente à la place du département à chaque fois que ce dernier est cité dans la présente loi. Les
-articles 7, 8 et 10 sont réservés.
-[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
+<sup>1</sup> Le permis temporaire qui autorise la vente de boissons alcooliques à consommer sur place ne peut être accordé qu'à l'occasion :
 
-boissons ( BLV 935.31.1)
+- a. d'une manifestation organisée par une société locale à but idéal ;
+- b. d'une manifestation de bienfaisance ;
+- c. d'une manifestation organisée par un office du tourisme ;
+- d. d'une manifestation importante de portée communale, régionale, nationale ou internationale.
 
-Art. 7
+<sup>2</sup> La demande de permis temporaire doit être adressée par écrit à la municipalité un mois avant la date de la manifestation, si elle nécessite également une autorisation cantonale.
 
-Haute surveillance
+<sup>3</sup> Seule la municipalité est compétente pour délivrer un tel permis.
 
-1 Le département exerce un pouvoir de haute surveillance sur les communes ayant obtenu une
+<sup>4</sup> Le permis temporaire est délivré à un responsable de l'organisation à la condition qu'il exploite les débits pour le compte de l'organisation.
 
-délégation des compétences afin de veiller à la bonne application de la présente loi.
+<sup>5</sup> Le permis confère les droits et les obligations définis par le règlement d'exécution[^6] .
 
-2 Un recours peut être adressé au département à l'encontre d'une décision communale. En cas de
+###### Art. 29 Conditions liées aux manifestations temporaires
 
-recours, la commune transmet son dossier au département.
+<sup>1</sup> En principe, il ne peut être délivré que cinq permis par année en faveur de la même organisation.
 
-3 En cas de violation de la présente loi ou de ses règlements, le Conseil d'Etat peut retirer la délégation
+<sup>2</sup> Le titulaire d'un permis pour manifestation temporaire est responsable de l'exploitation des débits pour lesquels le permis est délivré.
 
-des compétences accordée en vertu de l'article 6.
+<sup>3</sup> Le permis peut être refusé si l'octroi d'un permis accordé préalablement en faveur de la même organisation a donné lieu à des abus.
 
-Art. 8
+###### Art. 30 Autres dispositions applicables[^30]
 
-Registre des licences 2
+<sup>1</sup> Les articles 37, 41, 45, 47, 50 à 53, 55a, 59 à 60b, 62 et 62a sont applicables par analogie aux permis temporaires.
 
-1 Le département met sur pied et tient un registre informatique public mentionnant toutes les licences
+# Titre VI Octroi de licences[^31]
 
-au sens de l'article 4 délivrées et qui sont en cours d'exploitation. Les dispositions de la loi cantonale
-sur la protection des données personnelles sont réservées[D].
-[D] Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+###### Art. 31 Compétence et obligation de renseigner[^32]
 
-Art. 9
+<sup>1</sup> La personne, physique ou morale, qui souhaite obtenir une licence, une autorisation d'exercer ou une autorisation d'exploiter dépose sa demande auprès du département ou de la municipalité de la commune dans laquelle elle entend ouvrir un établissement ou un magasin, si cette dernière est compétente. Si le département est compétent, il statue après avoir pris l'avis de la municipalité.
 
-Emolument 2
+<sup>2</sup> La personne, physique ou morale, qui dépose une demande de licence, d'autorisation d'exercer ou d'exploiter, ou qui bénéficie déjà d'une licence, fournit des renseignements complets sur sa situation financière.
 
-1 Lorsque la commune est compétente pour délivrer les licences, elle perçoit seule l'émolument de
+<sup>3</sup> Elle autorise le département et la municipalité à se renseigner directement auprès des organismes d'assurances sociales pour vérifier que les conditions fixées par la loi sont respectées.
 
-délivrance.
+###### Art. 32 Début de l'exploitation[^33]
 
-Art. 10
+<sup>1</sup> Un établissement ne peut être exploité qu'à partir du moment où la licence est délivrée à l'intéressé. La municipalité veille à ce que l'établissement ne soit pas ouvert ou exploité auparavant.
 
-Formation professionnelle 2
+###### Art. 33 Durée de validité[^34]
 
-1 Le département est seul compétent en matière de contrôle de la formation professionnelle et de
+<sup>1</sup> La durée générale de validité des licences est fixée par le département.
 
-reconnaissance des diplômes et autres certificats .
+# Titre VII Droits et obligations des titulaires de licences[^35]
 
-2 Il peut déléguer la tâche de reconnaissance des diplômes et autres certificats à une association
+###### Art. 34 Nature de la licence[^36]
 
-professionnelle.
+<sup>1</sup> La licence comprend l'autorisation d'exploiter et l'autorisation d'exercer. Elle est accordée pour des locaux déterminés. Elle peut être assortie de conditions et de charges fixées d'entente entre le département et la commune.
 
-2
+<sup>2</sup> Le règlement fixe les conditions dans lesquelles une personne peut obtenir plusieurs autorisations d'exercer.
 
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+###### Art. 35 Autorisation d'exploiter[^37]
 
-4
+<sup>1</sup> L'autorisation d'exploiter est délivrée par le département, cas échéant, après contrôle par les services compétents de la conformité des locaux.
 
-Titre III
+<sup>2</sup> Les personnes, physiques ou morales, condamnées pour des faits contraires à la probité ou à l'honneur peuvent se voir refuser une autorisation d'exploiter ou d'exercer, cela aussi longtemps que la condamnation n'est pas radiée du casier judiciaire.
 
-Catégories d'établissements permettant la
-consommation sur place - Définitions
+###### Art. 36 Autorisation d'exercer[^38]
 
-Chapitre I
+<sup>1</sup> L'autorisation d'exercer est délivrée par le département. Le titulaire de l'autorisation d'exercer doit avoir suivi les cours obligatoires et réussi l'examen professionnel organisé en vue de la délivrance du certificat de capacité de la catégorie d'établissement concernée ou bénéficier d'une formation jugée équivalente, notamment en vertu de traités internationaux.
 
-Etablissements avec alcool
+<sup>2</sup> Le règlement[^6] fixe les conditions selon les catégories d'établissements et les critères permettant de juger de l'équivalence des formations.
 
-Art. 11
+<sup>3</sup> Le département peut dispenser de suivre les cours et de se présenter à l'examen professionnel, certaines catégories de licences ou certains types d'établissements. Il peut déléguer l'octroi de ces dispenses à une association professionnelle.
 
-Hôtel
+###### Art. 37 Responsabilités
 
-1 La licence d'hôtel permet de loger des hôtes et de leur servir, ainsi qu'aux passants, des boissons
+<sup>1</sup> Les titulaires des autorisations d'exercer et d'exploiter répondent de la direction en fait de l'établissement.
 
-avec et sans alcool. Pour les établissements avec restauration, elle permet également le service de
-mets.
-2 Elle permet également de livrer des mets et des boissons au sens de l'article 23 ainsi que de les
+###### Art. 38 Exceptions[^39]
 
-vendre accessoirement à l'emporter.
+<sup>1</sup> En cas de décès du titulaire de l'autorisation d'exercer, le département peut autoriser les héritiers ou ayants droit à continuer l'exploitation jusqu'à ce qu'un nouveau titulaire ait été trouvé, au maximum pendant deux ans.
 
-Art. 12
+<sup>2</sup> En cas de faillite du titulaire de l'autorisation d'exploiter, le département peut autoriser les créanciers ou ayants droit à continuer l'exploitation jusqu'à ce qu'un nouveau titulaire ait été trouvé, au maximum pendant deux ans.
 
-Café-restaurant
+###### Art. 39 Locaux[^40]
 
-1 La licence de café-restaurant permet de servir des mets et des boissons avec et sans alcool.
-2 Elle permet également de livrer des mets et des boissons au sens de l'article 23 ainsi que de les
+<sup>1</sup> Tout établissement doit répondre aux exigences en matière de police des constructions, de protection des travailleurs et de l'environnement, de police du feu ainsi qu'en matière sanitaire et d'hygiène alimentaire.
 
-vendre accessoirement à l'emporter.
+<sup>2</sup> Les établissements bénéficiant d'une licence permettant la préparation de mets doivent être dotés d'un agencement répondant aux exigences fixées par le règlement d'exécution[^6].
 
-Art. 13
+<sup>3</sup> Les locaux figurant sur la licence, ainsi que les locaux attenants, doivent être, en tout temps, aisément accessibles et contrôlables.
 
-Agritourisme 2
+###### Art. 40 Autorisation du propriétaire[^41]
 
-a) Gîte rural
+<sup>1</sup> Celui qui demande une licence, une autorisation d'exercer ou une autorisation d'exploiter et n'est pas lui-même propriétaire de l'immeuble dans lequel il se propose d'exploiter un établissement doit produire l'autorisation du propriétaire.
 
-1 La licence de gîte rural permet, dans une exploitation agricole ou viticole, de servir des mets et des
+###### Art. 41 Devoirs envers la clientèle[^42]
 
-boissons avec et sans alcool jusqu'à concurrence de vingt hôtes et de les loger.
+<sup>1</sup> Le client a le droit d'exiger du personnel de l'établissement un compte écrit et détaillé. Il peut en demander quittance après l'avoir payé.
 
-2 La licence de table d'hôtes permet, dans une exploitation agricole ou viticole, de servir des mets et
+<sup>2</sup> L'octroi d'une licence avec alcool comporte l'obligation d'offrir, en vente, du vin vaudois.
 
-des boissons avec et sans alcool jusqu'à concurrence de vingt hôtes.
+<sup>3</sup> Chaque exploitant doit contribuer, dans la mesure du possible, à la promotion des produits du terroir vaudois.
 
-3 La licence de caveau permet à un vigneron ou à une association de vignerons de servir ses vins et les
+# Titre VIII Conditions d'exploitation
 
-mets d'accompagnement définis par le règlement d'exécution [C] .
+###### Art. 42 Enseigne
 
-4 La licence de chalet d'alpage permet de loger des hôtes et de leur servir ainsi qu'aux passants des
+<sup>1</sup> En principe, chaque établissement doit être exploité sous un nom et une enseigne différents de ceux des autres établissements de la localité.
 
-boissons avec et sans alcool. Pour les établissements avec restauration, elle permet également le
-service des mets définis par le règlement d'exécution.
+<sup>2</sup> Leurs choix et leurs modifications sont soumis à l'autorisation préalable de la commune.
 
-5 Ne peuvent obtenir une telle licence que les établissements déployant une activité d'estivage et qui ne
+###### Art. 43 Animations et manifestations
 
-sont pas exploités plus de six mois par année.
+<sup>1</sup> Les activités qui ne font pas partie de l'exploitation traditionnelle de la catégorie d'établissement concernée sont soumises à l'autorisation préalable de la municipalité qui en fixe les conditions et peut en limiter le nombre.
 
-[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
+<sup>2</sup> En principe, la demande doit parvenir à la municipalité au moins 10 jours avant la manifestation.
 
-boissons ( BLV 935.31.1)
+###### Art. 44 Transformations, changement d'affectation[^43]
 
-Art. 14
+<sup>1</sup> Les transformations, y compris l'agrandissement des locaux, la création et l'agrandissement de terrasses, ainsi que tout changement de catégorie de licence sont soumis à l'autorisation spéciale du département. Les dispositions de la loi sur l'aménagement du territoire et les constructions[^22] sont réservées.
 
-Café-bar 2
+<sup>2</sup> Les établissements transformés dont l'affectation a été modifiée ou l'exploitation transférée dans de nouveaux locaux sans autorisation peuvent être fermés par le département.
 
-1 La licence de café-bar permet de servir des boissons avec et sans alcool à consommer sur place, à
+###### Art. 45 Boissons non alcooliques[^44]
 
-l'exclusion des mets.
+<sup>1</sup> Les titulaires de licences autorisés à vendre et servir des boissons alcooliques sont tenus de servir, en tout temps, des boissons non alcooliques.
 
-2
+<sup>2</sup> Ils doivent offrir un choix d'au moins trois boissons sans alcool de type différent, à un prix inférieur à celui de la boisson alcoolique la moins chère.
 
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+<sup>3</sup> Le règlement d'exécution[^6] en fixe les modalités.
 
-5
+###### Art. 46 …[^45]
 
-2 Elle permet également de les livrer au sens de l'article 23, ainsi que de les vendre accessoirement à
+# Titre IX Mesures de police
 
-l'emporter.
+###### Art. 47 Surveillance et droit d'inspection[^46]
 
-Art. 15
+<sup>1</sup> La surveillance des établissements est exercée par la municipalité. Les polices cantonale et communales peuvent être requises à cet effet.
 
-Buvette
+<sup>2</sup> Les polices cantonale et communales ont, en tout temps, le droit d'inspecter les établissements soumis à licence et les locaux attenants.
 
-1 La licence de buvette liée à une activité culturelle ou sportive permet de servir des boissons avec et
+<sup>3</sup> Toute intervention de police, faisant l'objet d'un rapport, doit être signalée dans les meilleurs délais au département par l'envoi d'une copie de celui-ci.
 
-sans alcool à consommer sur place aux personnes qui ont participé à l'activité ainsi qu'à leurs
-accompagnants une heure avant son début, pendant son déroulement et deux heures après.
+###### Art. 48 Tenue d'un registre[^47]
 
-Art. 16
+<sup>1</sup> Les titulaires d'une licence permettant de loger des hôtes doivent tenir un registre permettant le contrôle des personnes qu'ils logent.
 
-Discothèque 2
+###### Art. 49 Fermeture temporaire[^48]
 
-1 La licence de discothèque permet d'exploiter un établissement avec et sans alcool dans lequel la
+<sup>1</sup> Les titulaires d'une licence peuvent fermer leur établissement certains jours ou durant certaines périodes. Ils sont tenus d'en informer la municipalité huit jours à l'avance.
 
-clientèle a la possibilité de danser. Pour les établissements avec restauration, elle permet de servir, en
-outre, des mets à consommer sur place.
-2 Elle ne permet pas la vente à l'emporter de mets ou de boissons avec et sans alcool.
+###### Art. 50 Interdiction de servir des boissons alcooliques[^49]
 
-Art. 17
+<sup>1</sup> Il est interdit de servir et de vendre des boissons alcooliques :
 
-Night-club 2
+- a. aux personnes en état d'ébriété;
+- b. aux personnes de moins de 16 ans révolus (loi scolaire[^50] réservée);
+- c. aux personnes de moins de 18 ans révolus, s'il s'agit de boissons distillées ou considérées comme telles.
 
-1 La licence de night-club permet l'exploitation d'un établissement avec et sans alcool dans lequel sont
+<sup>2</sup> Il est également interdit :
 
-organisées des attractions, notamment de strip-tease ou d'autres spectacles analogues, pour autant
-qu'ils ne portent pas atteinte à la dignité humaine. Pour les établissements avec restauration, elle
-permet de servir, en outre, des mets à consommer sur place.
-2 Elle ne permet pas la vente à l'emporter de mets ou de boissons avec et sans alcool.
+- a. d'inciter le personnel à consommer des boissons alcooliques avec la clientèle ;
+- b. d'augmenter la vente ou la consommation de boissons alcooliques par des jeux ou des concours ;
+- c. d'organiser des concours proposant comme gains des boissons alcooliques consommées sur place ;
+- d. de pratiquer la vente ou la remise de boissons alcooliques impliquant des cadeaux ou d'autres avantages tendant à séduire le consommateur ;
+- e. de proposer la vente de boissons alcooliques à un prix fixe, quelle que soit la quantité remise.
 
-Art. 18
+<sup>3</sup> Il est également interdit au titulaire d'une licence sans alcool d'y tolérer la consommation de boissons alcooliques.
 
-Salon de jeux 2
+###### Art. 51 Protection de la jeunesse[^51]
 
-1 La licence de salon de jeux permet d'exploiter plus de cinq jeux à prépaiement et de servir des
+<sup>1</sup> Sous réserve des exceptions prévues aux alinéas 2 et 3, les mineurs de moins de 16 ans révolus n'ont accès aux établissements que s'ils sont accompagnés d'un adulte responsable ou en possession d'une autorisation parentale.
 
-boissons avec et sans alcool, à consommer sur place. Pour les établissements avec restauration, elle
-permet le service de mets, à consommer sur place.
-2 Elle ne permet pas la vente à l'emporter de mets ou de boissons avec et sans alcool.
+<sup>2</sup> Les enfants de 10 ans révolus peuvent avoir accès aux établissements jusqu'à 18 heures, s'ils sont en possession d'une pièce d'identité valable, à l'exclusion des salons de jeux.
 
-Chapitre II
-Art. 19
+<sup>3</sup> Les mineurs âgés de 12 à 16 ans révolus peuvent fréquenter les établissements jusqu'à 20 heures, s'ils sont en possession d'une pièce d'identité valable, à l'exclusion des salons de jeux.
 
-Etablissements sans alcool
+<sup>4</sup> Les mineurs de plus de 16 ans révolus peuvent fréquenter tous les établissements, à l'exclusion des night-clubs, qui ne sont accessibles que dès 18 ans révolus.
 
-Tea-room
+###### Art. 52 Jeux de hasard et autres jeux[^52]
 
-1 La licence de tea-room permet de servir des mets et des boissons sans alcool à consommer sur place
+<sup>1</sup> Les dispositions légales fédérales en matière de jeux d'argent sont également applicables aux établissements soumis à la présente loi.
 
-et de les vendre à l'emporter. Elle permet également la livraison de mets et de boissons au sens de
-l'article 23, à l'exception des boissons alcooliques.
+<sup>2</sup> Les autres jeux ne sont autorisés que pour autant que l'enjeu soit minime au sens du règlement.
 
-Art. 20
+###### Art. 52a Consommation sur l'espace public[^53]
 
-Bar à café
+<sup>1</sup> Les règlements communaux peuvent interdire la consommation de boissons alcooliques sur tout ou partie du domaine public ou des lieux accessibles au public, à l'exception des établissements et leurs terrasses.
 
-1 La licence de bar à café permet de servir des boissons sans alcool, à l'exclusion de mets, et de les
+###### Art. 53 Maintien de l'ordre[^54]
 
-vendre accessoirement à l'emporter.
+<sup>1</sup> Les règlements communaux prescrivent les mesures de police nécessaires pour empêcher, dans les établissements, tous actes de nature à troubler le voisinage ou à porter atteinte à l'ordre ou à la tranquillité publics. Ils peuvent imposer des prescriptions destinées à assurer la sécurité, la tranquillité et la salubrité publiques tant à l'intérieur qu'aux abords immédiats de l'établissement.
 
-2
+<sup>2</sup> Les titulaires d'une licence peuvent notamment être containts de charger des agents de sécurité privés de fouiller les personnes souhaitant accéder à l'établissement, sur une base volontaire et indépendamment d'un soupçon concret. La fouille consiste alors en une palpation par-dessus les vêtements à la recherche d'objets interdits par la commune, notamment d'armes ou d'objets dangereux, ou encore de produits stupéfiants.
 
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+<sup>3</sup> Les titulaires d'une licence doivent refuser l'accès à leur établissement aux personnes qui refusent la fouille imposée au sens de l'alinéa 2 ou dont celle-ci révèle qu'elles sont en possession d'objets interdits.
 
-6
+<sup>4</sup> Les titulaires d'une licence remettent à l'autorité compétente au sens de la législation sur les armes les objets que les personnes fouillées lui auront spontanément remis pour destruction.
 
-Chapitre III
-Art. 21
+<sup>5</sup> L'exploitation des établissements ne doit pas être de nature à troubler l'ordre et la tranquillité publics. Les titulaires de la licence doivent veiller au respect de ceux-ci dans l'établissement et à ses abords immédiats.
 
-Autres établissements
+# Titre X Taxes, émoluments et contributions[^55]
 
-Licence particulière 2
+## Chapitre I Dispositions générales[^56]
 
-1 Le département peut délivrer des licences particulières pour l'exploitation d'établissements de types
+###### Art. 53a Débiteur[^57]
 
-spéciaux, notamment par leur nature ou leur horaire d'exploitation.
+<sup>1</sup> La taxe d'exploitation, les émoluments et les contributions perçus en application de la présente loi sont dus par les titulaires de licence.
 
-Art. 22
+###### Art. 53b Intérêts de retard[^58]
 
-Horaire d'exploitation 2
+<sup>1</sup> Des intérêts de retard sont dus dès l'échéance mentionnée sur la facture.
 
-1 Le règlement communal de police fixe l'horaire d'exploitation des établissements. Il peut opérer une
+<sup>2</sup> Leur taux correspond à celui qui est fixé par le Conseil d'Etat pour les dettes fiscales.
 
-distinction entre les différents types d'établissements et les différentes zones ou quartiers de la
-commune. Il peut aussi fixer des conditions particulières visant à protéger les riverains des nuisances
-excessives. Les dispositions de la loi sur l'aménagement du territoire et les constructions[E] sont
-réservées.
-2 Le titulaire de l'autorisation d'exploiter fixe librement l'horaire d'exploitation de son établissement
+###### Art. 53c Force exécutoire des décisions de taxation[^59]
 
-dans ces limites. Les heures d'ouverture habituelles sont communiquées à la municipalité et affichées
-à l'extérieur de l'établissement.
-3 La commune peut interdire la vente et le service de boissons avec alcool pendant une partie de
+<sup>1</sup> Les décisions relatives aux taxes, émoluments et contributions qui n'ont pas fait l'objet d'un recours, de même que les décisions cantonales de dernière instance ont force exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^60] .
 
-l'horaire d'exploitation de l'établissement.
+###### Art. 53d Exception[^61]
 
-[E] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+<sup>1</sup> La contribution pour la fondation de la formation professionnelle sera prélevée auprès des titulaires de licence de débit de boissons alcooliques à l'emporter dont le chiffre d'affaires réalisé sur les boissons alcooliques au sens de l'article 53e est supérieur à un montant minimum fixé par le règlement.
 
-Titre IV
+## Chapitre II Taxe d'exploitation sur les débits de boissons alcooliques à l'emporter{1}[^62]
 
-Art. 23
+###### Art. 53e Taxe d'exploitation[^63]
 
-Service traiteurs et magasins ne permettant pas la
-consommation sur place 2
-Traiteur 2
+<sup>1</sup> Le département prélève une taxe d'exploitation auprès des magasins au bénéfice d'une licence de débit de boissons alcooliques à l'emporter.
 
-1 L'activité de traiteur est soumise à l'obtention d'une licence qui permet la livraison et le service de
+<sup>2</sup> Cette taxe est fixée à 2% au maximum du chiffre d'affaires moyen, net de TVA, réalisé sur les boissons alcooliques au cours des deux années précédentes.
 
-mets préparés et de boissons avec ou sans alcool.
+<sup>3</sup> La taxe est perçue annuellement et ne peut être inférieure à CHF 200.- par an.
 
-2 Les magasins sont soumis aux règlements de police communaux qui fixent les heures d'ouverture.
+<sup>4</sup> Le Conseil d'Etat fixe, par voie réglementaire, le calcul et les modalités de perception de la taxe.
 
-L'article 26, alinéas 2 et 3, est applicable par analogie. En dehors des heures d'ouverture et de
-fermeture, seuls la livraison et le service à domicile ou dans des locaux assimilés sont autorisés.
+###### Art. 53f Régime spécial[^64]
 
-Art. 24
+<sup>1</sup> Les producteurs de vin du canton sont autorisés à vendre le produit de leur propre récolte sans être soumis à l'octroi d'une licence de débit de boissons alcooliques à l'emporter et au paiement d'une taxe d'exploitation.
 
-Boissons alcooliques à l'emporter 2
+<sup>2</sup> Les autres dispositions de la présente loi sont réservées, notamment celles relatives à la licence de caveau.
 
-1 L'exploitation d'un débit de boissons alcooliques à l'emporter est soumise à l'obtention d'une licence
+###### Art. 53g Procédure de taxation[^65]
 
-qui permet la vente au détail de boissons alcooliques.
+<sup>1</sup> Les intéressés sont tenus de fournir aux autorités les renseignements nécessaires à la fixation des taxes d'exploitation.
 
-Art. 25
+###### Art. 53h Taxation d'office[^66]
 
-Heures de fermeture 2
+<sup>1</sup> Le département taxe d'office des titulaires de licences de débits de boissons alcooliques à l'emporter qui ne fournissent pas les renseignements demandés ou qui donnent sciemment des renseignements inexacts.
 
-1 Les débits de boissons alcooliques à l'emporter sont soumis aux mêmes heures d'ouverture et de
+###### Art. 53i Répartition[^67]
 
-fermeture que les autres magasins de la commune.
+<sup>1</sup> Le produit de la taxe d'exploitation, après déduction des frais de taxation et de perception qui incombent à l'Etat, est réparti par moitié entre l'Etat et les communes selon le lieu d'exploitation des débits de boissons alcooliques à l'emporter.
 
-2
+## Chapitre III Emoluments et contributions[^68]
 
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+###### Art. 54 Emolument de délivrance de la licence[^69]
 
-7
+<sup>1</sup> Le Conseil d'Etat fixe par voie réglementaire le tarif des émoluments destinés à couvrir les frais effectifs relatifs au travail de l'administration occasionné par la délivrance des licences au sens de l'article 4.
 
-2 La commune peut interdire la vente et la livraison des boissons alcooliques à l'emporter pendant une
+<sup>2</sup> Lors du dépôt de la demande, le département perçoit une avance fixée par le règlement d'application[^6].
 
-partie des heures d'ouverture du magasin.
+###### Art. 55 Emolument de surveillance
 
-Art. 26
+<sup>1</sup> Le Conseil d'Etat fixe par voie réglementaire[^6] le tarif des émoluments destinés à couvrir les frais effectifs relatifs au travail de l'administration occasionné par la surveillance ordinaire des établissements.
 
-Interdiction 2
+<sup>2</sup> Les communes peuvent percevoir selon leurs règlements des émoluments permettant de couvrir les frais effectifs relatifs au travail administratif ainsi engendré.
 
-1 Les boissons alcooliques, vendues par les titulaires de licences de débits de boissons alcooliques à
+###### Art. 55a Taxe d'ouverture anticipée ou de prolongation d'ouverture[^70]
 
-l'emporter, doivent être consommées hors du local de vente et de ses dépendances.
+<sup>1</sup> La commune est autorisée à percevoir auprès des établissements et des magasins une taxe en cas de dérogation aux heures d'exploitation fixées par le règlement communal.
 
-2 Il est interdit au vendeur d'en faciliter la consommation à proximité immédiate, notamment en
+###### Art. 56 Contribution à la fondation de la formation professionnelle
 
-installant des tables et des chaises.
+<sup>1</sup> Il est institué une fondation destinée au financement de la formation professionnelle et continue des métiers de bouche.
 
-3 Sous réserve de l'autorisation municipale au sens de l'article 43, des dégustations gratuites de
+<sup>2</sup> L'Etat et les organisations professionnelles des métiers de bouche y sont représentés de droit.
 
-boissons alcooliques fermentées peuvent être organisées dans le débit de boissons alcooliques à
-l'emporter.
+<sup>3</sup> La fondation est alimentée par un émolument dont le montant est identique à celui prévu par le règlement[^6] en application de l'article 55. Ce montant est versé chaque année à la fondation.
 
-Art. 27
+###### Art. 57 Autre émolument
 
-Autres dispositions applicables 2
+<sup>1</sup> Le Conseil d'Etat fixe par voie réglementaire[^6] le tarif de l'émolument que perçoit le département pour toute demande de renseignement.
 
-1 Les autres dispositions de la présente loi sont applicables par analogie aux traiteurs et aux débits à
+###### Art. 58 Emolument de délivrance d'un permis temporaire
 
-l'emporter, à l'exception des articles 48 et 51.
+<sup>1</sup> Lors de la délivrance d'un permis temporaire, la commune peut percevoir un émolument destiné à couvrir le travail effectif de l'administration en fonction de son règlement. Celui-ci peut prévoir une exonération de l'émolument.
 
-Titre V
-Art. 28
+###### Art. 58a Affectation de l'émolument ou de la taxe[^71]
 
-Permis temporaires
-Permis temporaires 2
+<sup>1</sup> Le Conseil d'Etat peut prévoir l'affectation de toute ou partie des émoluments cantonaux ou de la taxe cantonale au développement ou à la maintenance des outils informatiques destinés à la gestion des autorisations.
 
-1 Le permis temporaire qui autorise la vente de boissons alcooliques à consommer sur place ne peut
+# Titre Xbis Protection des données[^72]
 
-être accordé qu'à l'occasion :
-a.
+###### Art. 58b Protection des données[^73]
 
-d'une manifestation organisée par une société locale à but idéal ;
+<sup>1</sup> Pour accomplir les tâches qui leur incombent de par la présente loi, les autorités cantonales et communales compétentes peuvent traiter des données personnelles nécessaires à l'accomplissement de leurs tâches de délivrance d'autorisation ou de surveillance, y compris des données sensibles et des profils de personnalité.
 
-b.
+<sup>2</sup> A cette fin, le département exploite un système de gestion électronique des dossiers.
 
-d'une manifestation de bienfaisance ;
+<sup>3</sup> Les autorités cantonales et communales compétentes peuvent notamment traiter les données suivantes, y compris sensibles, uniquement dans la mesure utile à l'accomplissement des tâches qui leur incombent selon la présente loi :
 
-c.
+- a. données se rapportant aux poursuites, ainsi qu'aux sanctions pénales et administratives ;
+- b. copies de pièces d'identité, de titres de séjour ou de visas.
 
-d'une manifestation organisée par un office du tourisme ;
+<sup>4</sup> Les autorités cantonales et communales compétentes sont autorisées à s'échanger les données collectées en application de la présente loi, y compris les données sensibles, dans le cadre de l'accomplissement de leurs tâches.
 
-d.
+###### Art. 58c Transmission des données[^74]
 
-d'une manifestation importante de portée communale, régionale, nationale ou internationale.
+<sup>1</sup> Les autorités chargées de l'exécution de la présente loi s'assistent mutuellement dans l'accomplissement de leurs tâches. Elles se communiquent les données personnelles, y compris sensibles, dont elles ont besoin et s'accordent, sur demande, le droit de consulter les dossiers.
 
-2 La demande de permis temporaire doit être adressée par écrit à la municipalité un mois avant la date
+<sup>2</sup> Les données personnelles, y compris sensibles, peuvent être rendues accessibles aux autorités chargées de l'exécution de la présente loi au moyen d'une procédure d'appel au sens de la loi du 11 septembre 2007 sur la protection des données personnelles[^12].
 
-de la manifestation, si elle nécessite également une autorisation cantonale.
-3 Seule la municipalité est compétente pour délivrer un tel permis.
+<sup>3</sup> Les autorités tierces peuvent, sur demande, se voir communiquer des données personnelles, y compris sensibles, nécessaires à l'accomplissement de leurs tâches légales.
 
-4 Le permis temporaire est délivré à un responsable de l'organisation à la condition qu'il exploite les
+###### Art. 58d Dispositions d'exécution[^75]
 
-débits pour le compte de l'organisation.
+<sup>1</sup> Le règlement d'application[^6] de la présente loi fixe des dispositions d'exécution. Il définit en particulier :
 
-5 Le permis confère les droits et les obligations définis par le règlement d'exécution [C] .
+- a. les catégories de données personnelles traitées ;
+- b. les droits d'accès ;
+- c. les mesures de sécurité techniques et organisationnelles destinées à empêcher le traitement des données par un tiers non autorisé ;
+- d. les critères et les modalités de transmission des données personnelles, y compris sensibles, notamment entre les autorités ;
+- e. les délais de conservation des données ;
+- f. l'archivage et l'effacement des données.
 
-[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
+# Titre XI Mesures administratives
 
-boissons ( BLV 935.31.1)
+###### Art. 59 Annulation[^76]
 
-2
+<sup>1</sup> Le département annule une licence, une autorisation d'exercer ou une autorisation d'exploiter, soit à la demande écrite de son titulaire, soit d'office, lorsqu'elle n'est pas ou plus effectivement utilisée.
 
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+###### Art. 59a Refus des autorisations d'exercer ou d'exploiter[^77]
 
-8
+<sup>1</sup> La demande d'autorisation d'exercer ou d'exploiter est refusée lorsque les conditions légales ne sont pas remplies.
 
-Art. 29
+###### Art. 60 Fermeture temporaire ou définitive d'établissement[^78]
 
-Conditions liées aux manifestations temporaires
+<sup>1</sup> Le département retire la licence au sens de l'article 4 et peut ordonner la fermeture temporaire ou définitive d'un établissement lorsque :
 
-1 En principe, il ne peut être délivré que cinq permis par année en faveur de la même organisation.
-2 Le titulaire d'un permis pour manifestation temporaire est responsable de l'exploitation des débits
+- a. l'ordre public l'exige ;
+- b. les locaux, les installations ou les autres conditions d'exploitation ne répondent plus aux exigences imposées pour l'octroi de la licence ;
+- c. les émoluments cantonaux ou communaux liés à la licence ne sont pas acquittés dans le délai fixé par le règlement d'exécution[^6] ;
+- d. les contributions aux assurances sociales que l'exploitant est également tenu de payer n'ont pas été acquittées dans un délai raisonnable.
 
-pour lesquels le permis est délivré.
+<sup>2</sup> …
 
-3 Le permis peut être refusé si l'octroi d'un permis accordé préalablement en faveur de la même
+<sup>3</sup> …
 
-organisation a donné lieu à des abus.
+###### Art. 60a Retrait des autorisations d'exercer ou d'exploiter[^79]
 
-Art. 30
+<sup>1</sup> Le département retire, pour une durée maximale de cinq ans, l'autorisation d'exercer ou l'autorisation d'exploiter lorsque :
 
-Autres dispositions applicables 2
+- a. le titulaire a enfreint les prescriptions cantonales, fédérales et communales relatives à l'exploitation des établissements, au droit du travail et à l'interdiction de fumer ;
+- b. des personnes ne satisfaisant pas aux exigences légales en matière de séjour des étrangers ont été ou sont employées dans l'établissement ;
+- c. le titulaire a commis des infractions contraires à l'ordre, à la sécurité ou à la salubrité publics, ainsi qu'à la protection de l'environnement, dans la gestion de son établissement ;
+- d. le titulaire n'a pas payé les contributions aux assurances sociales qu'il est tenu de régler ;
+- e. il apparaît ultérieurement que le titulaire a fourni intentionnellement des renseignements et pièces inexacts dans le but d'obtenir une licence, une autorisation d'exercer ou d'exploiter.
 
-1 Les articles 37, 41, 45, 47, 50 à 53, 55a, 59 à 60b, 62 et 62a sont applicables par analogie aux permis
+###### Art. 60b Effet suspensif[^80]
 
-temporaires.
+<sup>1</sup> Les sanctions administratives prises par les autorités cantonale et communales sont directement exécutoires. Les recours n'ont pas d'effet suspensif, sauf décision contraire de l'autorité de recours, sur requête de la partie recourante.
 
-Titre VI
+###### Art. 61 Interdiction[^81]
 
-Octroi de licences 2
+<sup>1</sup> Le département peut prononcer une interdiction, temporaire ou définitive, de vendre et de servir des boissons alcooliques en cas d'infraction aux dispositions de la présente loi ou de la législation fédérale en rapport avec la vente et le service de boissons alcooliques ou la lutte contre l'abus d'alcool.
 
-Art. 31
+###### Art. 62 Avertissement[^82]
 
-Compétence et obligation de renseigner 2
+<sup>1</sup> Dans les cas d'infractions de peu de gravité, le département peut adresser un avertissement aux titulaires de la licence, de l'autorisation d'exercer ou de l'autorisation d'exploiter au sens de l'article 4.
 
-1 La personne, physique ou morale, qui souhaite obtenir une licence, une autorisation d'exercer ou une
+###### Art. 62a Obligation de suivre une formation complémentaire[^83]
 
-autorisation d'exploiter dépose sa demande auprès du département ou de la municipalité de la
-commune dans laquelle elle entend ouvrir un établissement ou un magasin, si cette dernière est
-compétente. Si le département est compétent, il statue après avoir pris l'avis de la municipalité.
+<sup>1</sup> Le département peut imposer une formation complémentaire aux titulaires d'autorisations d'exercer ou d'exploiter, auteurs ou responsables de manquements graves en matière sanitaire et d'hygiène alimentaire, de police du feu, de droit du travail et en rapport avec le service de boissons alcooliques ou de lutte contre l'abus de consommation d'alcool.
 
-2 La personne, physique ou morale, qui dépose une demande de licence, d'autorisation d'exercer ou
+# Titre XII Dispositions pénales
 
-d'exploiter, ou qui bénéficie déjà d'une licence, fournit des renseignements complets sur sa situation
-financière.
-3 Elle autorise le département et la municipalité à se renseigner directement auprès des
+###### Art. 63 Dispositions pénales
 
-organismes d'assurances sociales pour vérifier que les conditions fixées par la loi sont respectées.
+<sup>1</sup> Les contraventions aux règlements communaux, aux dispositions de la présente loi et aux décisions du département qui fixent des heures limites d'exploitation sont réprimées par la municipalité dans les limites de sa compétence.
 
-Art. 32
+<sup>2</sup> Les sentences municipales sont communiquées au département. En cas de délégation des compétences à la commune en vertu de l'article 6, elles ne sont communiquées au département que lorsqu'il est saisi d'un recours.
 
-Début de l'exploitation 2
+<sup>3</sup> Les contraventions aux prescriptions de la présente loi ou de ses règlements d'exécution[^6], ainsi que les contraventions aux décisions prises et aux ordres donnés par les autorités compétentes en application de la présente loi ou de ses règlements d'exécution, sont punies de l'amende jusqu'à vingt mille francs, conformément à la loi sur les contraventions[^84] .
 
-1 Un établissement ne peut être exploité qu'à partir du moment où la licence est délivrée à l'intéressé.
+# Titre XIII Dispositions finales et transitoires
 
-La municipalité veille à ce que l'établissement ne soit pas ouvert ou exploité auparavant.
+###### Art. 64
 
-Art. 33
+<sup>1</sup> Les titulaires de patentes ou d'autorisations spéciales accordées sous le régime de la loi antérieure recevront de nouvelles licences et autorisations simples au sens de l'article 4 correspondant à leurs droits actuels. Toutefois, un délai de deux ans dès l'entrée en vigueur de la présente loi est imparti aux intéressés pour se conformer à ses dispositions, notamment à l'article 36.
 
-Durée de validité 2
+###### Art. 65
 
-1 La durée générale de validité des licences est fixée par le département.
+<sup>1</sup> Jusqu'à la modification de l'article 37 de la loi du 11 février 1970 sur le tourisme , la taxe cantonale du tourisme est perçue sur le montant de la patente cantonale calculé en application du règlement du 29 octobre 1997 fixant les barèmes de taxation des établissements publics et des établissements analogues .
 
-2
+###### Art. 66
 
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+<sup>1</sup> Tant qu'une législation spécifique n'aura pas été promulguée, l'exploitation de locaux à l'usage de rencontres érotiques, à caractère onéreux, doit faire l'objet d'une déclaration à l'autorité compétente. Dite déclaration précise le lieu et les horaires de l'exploitation ainsi que, le cas échéant, le nombre de personnes occupées.
 
-9
+<sup>2</sup> L'autorité procède à des contrôles d'hygiène et à des contrôles d'identité dans les locaux.
 
-Titre VII
-Art. 34
+<sup>3</sup> La présente disposition s'applique aussi bien à l'exploitation régulière que ponctuelle de locaux à l'usage de rencontres érotiques.
 
-Droits et obligations des titulaires de licences 2
-Nature de la licence 2
+###### Art. 67
 
-1 La licence comprend l'autorisation d'exploiter et l'autorisation d'exercer. Elle est accordée pour des
+<sup>1</sup> La loi du 11 décembre 1984 sur les auberges et les débits de boissons est abrogée.
 
-locaux déterminés. Elle peut être assortie de conditions et de charges fixées d'entente entre le
-département et la commune.
+###### Art. 68
 
-2 Le règlement fixe les conditions dans lesquelles une personne peut obtenir plusieurs autorisations
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-d'exercer.
-
-Art. 35
-
-Autorisation d'exploiter 2
-
-1 L'autorisation d'exploiter est délivrée par le département, cas échéant, après contrôle par les services
-
-compétents de la conformité des locaux.
-
-2 Les personnes, physiques ou morales, condamnées pour des faits contraires à la probité ou à
-
-l'honneur peuvent se voir refuser une autorisation d'exploiter ou d'exercer, cela aussi longtemps que la
-condamnation n'est pas radiée du casier judiciaire.
-
-Art. 36
-
-Autorisation d'exercer 2
-
-1 L'autorisation d'exercer est délivrée par le département. Le titulaire de l'autorisation d'exercer doit
-
-avoir suivi les cours obligatoires et réussi l'examen professionnel organisé en vue de la délivrance du
-certificat de capacité de la catégorie d'établissement concernée ou bénéficier d'une formation jugée
-équivalente, notamment en vertu de traités internationaux.
-2 Le règlement[C] fixe les conditions selon les catégories d'établissements et les critères permettant de
-
-juger de l'équivalence des formations.
-
-3 Le département peut dispenser de suivre les cours et de se présenter à l'examen professionnel,
-
-certaines catégories de licences ou certains types d'établissements. Il peut déléguer l'octroi de ces
-dispenses à une association professionnelle.
-[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
-
-boissons ( BLV 935.31.1)
-
-Art. 37
-
-Responsabilités
-
-1 Les titulaires des autorisations d'exercer et d'exploiter répondent de la direction en fait de
-
-l'établissement.
-
-Art. 38
-
-Exceptions 2
-
-1 En cas de décès du titulaire de l'autorisation d'exercer, le département peut autoriser les héritiers ou
-
-ayants droit à continuer l'exploitation jusqu'à ce qu'un nouveau titulaire ait été trouvé, au maximum
-pendant deux ans.
-
-2
-
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-10
-
-2 En cas de faillite du titulaire de l'autorisation d'exploiter, le département peut autoriser les créanciers
-
-ou ayants droit à continuer l'exploitation jusqu'à ce qu'un nouveau titulaire ait été trouvé, au maximum
-pendant deux ans.
-
-Art. 39
-
-Locaux 2
-
-1 Tout établissement doit répondre aux exigences en matière de police des constructions, de protection
-
-des travailleurs et de l'environnement, de police du feu ainsi qu'en matière sanitaire et d'hygiène
-alimentaire.
-
-2 Les établissements bénéficiant d'une licence permettant la préparation de mets doivent être dotés
-
-d'un agencement répondant aux exigences fixées par le règlement d'exécution[C].
-
-3 Les locaux figurant sur la licence, ainsi que les locaux attenants, doivent être, en tout temps, aisément
-
-accessibles et contrôlables.
-
-[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
-
-boissons ( BLV 935.31.1)
-
-Art. 40
-
-Autorisation du propriétaire 2
-
-1 Celui qui demande une licence, une autorisation d'exercer ou une autorisation d'exploiter et n'est pas
-
-lui-même propriétaire de l'immeuble dans lequel il se propose d'exploiter un établissement doit produire
-l'autorisation du propriétaire.
-
-Art. 41
-
-Devoirs envers la clientèle 2
-
-1 Le client a le droit d'exiger du personnel de l'établissement un compte écrit et détaillé. Il peut en
-
-demander quittance après l'avoir payé.
-
-2 L'octroi d'une licence avec alcool comporte l'obligation d'offrir, en vente, du vin vaudois.
-3 Chaque exploitant doit contribuer, dans la mesure du possible, à la promotion des produits du terroir
-
-vaudois.
-
-Titre VIII
-Art. 42
-
-Conditions d'exploitation
-Enseigne
-
-1 En principe, chaque établissement doit être exploité sous un nom et une enseigne différents de ceux
-
-des autres établissements de la localité.
-
-2 Leurs choix et leurs modifications sont soumis à l'autorisation préalable de la commune.
-
-2
-
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-11
-
-Art. 43
-
-Animations et manifestations
-
-1 Les activités qui ne font pas partie de l'exploitation traditionnelle de la catégorie d'établissement
-
-concernée sont soumises à l'autorisation préalable de la municipalité qui en fixe les conditions et peut
-en limiter le nombre.
-2 En principe, la demande doit parvenir à la municipalité au moins 10 jours avant la manifestation.
-
-Art. 44
-
-Transformations, changement d'affectation 2
-
-1 Les transformations, y compris l'agrandissement des locaux, la création et l'agrandissement de
-
-terrasses, ainsi que tout changement de catégorie de licence sont soumis à l'autorisation spéciale du
-département. Les dispositions de la loi sur l'aménagement du territoire et les constructions[E] sont
-réservées.
-2 Les établissements transformés dont l'affectation a été modifiée ou l'exploitation transférée dans de
-
-nouveaux locaux sans autorisation peuvent être fermés par le département.
-
-[E] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-
-Art. 45
-
-Boissons non alcooliques 2
-
-1 Les titulaires de licences autorisés à vendre et servir des boissons alcooliques sont tenus de servir,
-
-en tout temps, des boissons non alcooliques.
-
-2 Ils doivent offrir un choix d'au moins trois boissons sans alcool de type différent, à un prix inférieur à
-
-celui de la boisson alcoolique la moins chère.
-
-3 Le règlement d'exécution[C] en fixe les modalités.
-
-[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
-
-boissons ( BLV 935.31.1)
-
-Art. 46
-
-Titre IX
-Art. 47
-
-…2
-
-Mesures de police
-Surveillance et droit d'inspection 2
-
-1 La surveillance des établissements est exercée par la municipalité. Les polices cantonale et
-
-communales peuvent être requises à cet effet.
-
-2 Les polices cantonale et communales ont, en tout temps, le droit d'inspecter les établissements
-
-soumis à licence et les locaux attenants.
-
-3 Toute intervention de police, faisant l'objet d'un rapport, doit être signalée dans les meilleurs délais au
-
-département par l'envoi d'une copie de celui-ci.
-
-2
-
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-12
-
-Art. 48
-
-Tenue d'un registre 2
-
-1 Les titulaires d'une licence permettant de loger des hôtes doivent tenir un registre permettant le
-
-contrôle des personnes qu'ils logent.
-
-Art. 49
-
-Fermeture temporaire 2
-
-1 Les titulaires d'une licence peuvent fermer leur établissement certains jours ou durant certaines
-
-périodes. Ils sont tenus d'en informer la municipalité huit jours à l'avance.
-
-Art. 50
-
-Interdiction de servir des boissons alcooliques 2
-
-1 Il est interdit de servir et de vendre des boissons alcooliques :
-
-a.
-
-aux personnes en état d'ébriété;
-
-b.
-
-aux personnes de moins de 16 ans révolus (loi scolaire [F] réservée);
-
-c.
-
-aux personnes de moins de 18 ans révolus, s'il s'agit de boissons distillées ou considérées comme
-telles.
-
-2 Il est également interdit :
-
-a.
-
-d'inciter le personnel à consommer des boissons alcooliques avec la clientèle ;
-
-b.
-
-d'augmenter la vente ou la consommation de boissons alcooliques par des jeux ou des concours ;
-
-c.
-
-d'organiser des concours proposant comme gains des boissons alcooliques consommées sur place ;
-
-d.
-
-de pratiquer la vente ou la remise de boissons alcooliques impliquant des cadeaux ou d'autres
-avantages tendant à séduire le consommateur ;
-
-e.
-
-de proposer la vente de boissons alcooliques à un prix fixe, quelle que soit la quantité remise.
-
-3 Il est également interdit au titulaire d'une licence sans alcool d'y tolérer la consommation de boissons
-
-alcooliques.
-
-[F] Loi scolaire du 12.06.1984 (BLV 400.01)
-
-Art. 51
-
-Protection de la jeunesse 2
-
-1 Sous réserve des exceptions prévues aux alinéas 2 et 3, les mineurs de moins de 16 ans révolus n'ont
-
-accès aux établissements que s'ils sont accompagnés d'un adulte responsable ou en possession d'une
-autorisation parentale.
-2 Les enfants de 10 ans révolus peuvent avoir accès aux établissements jusqu'à 18 heures, s'ils sont en
-
-possession d'une pièce d'identité valable, à l'exclusion des salons de jeux.
-
-3 Les mineurs âgés de 12 à 16 ans révolus peuvent fréquenter les établissements jusqu'à 20 heures,
-
-s'ils sont en possession d'une pièce d'identité valable, à l'exclusion des salons de jeux.
-
-2
-
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-13
-
-4 Les mineurs de plus de 16 ans révolus peuvent fréquenter tous les établissements, à l'exclusion des
-
-night-clubs, qui ne sont accessibles que dès 18 ans révolus.
-
-Art. 52
-
-Jeux de hasard et autres jeux 4
-
-1 Les dispositions légales fédérales en matière de jeux d'argent sont également applicables aux
-
-établissements soumis à la présente loi.
-
-2 Les autres jeux ne sont autorisés que pour autant que l'enjeu soit minime au sens du règlement.
-
-Art. 52a
-
-Consommation sur l'espace public 2
-
-1 Les règlements communaux peuvent interdire la consommation de boissons alcooliques sur tout ou
-
-partie du domaine public ou des lieux accessibles au public, à l'exception des établissements et leurs
-terrasses.
-
-Art. 53
-
-Maintien de l'ordre 2
-
-1 Les règlements communaux prescrivent les mesures de police nécessaires pour empêcher, dans les
-
-établissements, tous actes de nature à troubler le voisinage ou à porter atteinte à l'ordre ou à la
-tranquillité publics. Ils peuvent imposer des prescriptions destinées à assurer la sécurité, la tranquillité
-et la salubrité publiques tant à l'intérieur qu'aux abords immédiats de l'établissement.
-2 Les titulaires d'une licence peuvent notamment être containts de charger des agents de sécurité
-
-privés de fouiller les personnes souhaitant accéder à l'établissement, sur une base volontaire et
-indépendamment d'un soupçon concret. La fouille consiste alors en une palpation par-dessus les
-vêtements à la recherche d'objets interdits par la commune, notamment d'armes ou d'objets
-dangereux, ou encore de produits stupéfiants.
-
-3 Les titulaires d'une licence doivent refuser l'accès à leur établissement aux personnes qui refusent la
-
-fouille imposée au sens de l'alinéa 2 ou dont celle-ci révèle qu'elles sont en possession d'objets
-interdits.
-4 Les titulaires d'une licence remettent à l'autorité compétente au sens de la législation sur les
-
-armes les objets que les personnes fouillées lui auront spontanément remis pour destruction.
-
-5 L'exploitation des établissements ne doit pas être de nature à troubler l'ordre et la tranquillité publics.
-
-Les titulaires de la licence doivent veiller au respect de ceux-ci dans l'établissement et à ses abords
-immédiats.
-
-4
-2
-
-Modifié par la loi du 26.01.2021 entrée en vigueur le 01.01.2021
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-14
-
-Titre X
-
-Taxes, émoluments et contributions 1
-
-Chapitre I
-
-Dispositions générales 1
-
-Art. 53a
-
-Débiteur 1, 2
-
-1 La taxe d'exploitation, les émoluments et les contributions perçus en application de la présente loi
-
-sont dus par les titulaires de licence.
-
-Art. 53b
-
-Intérêts de retard 1
-
-1 Des intérêts de retard sont dus dès l'échéance mentionnée sur la facture.
-2 Leur taux correspond à celui qui est fixé par le Conseil d'Etat pour les dettes fiscales.
-
-Art. 53c
-
-Force exécutoire des décisions de taxation 1
-
-1 Les décisions relatives aux taxes, émoluments et contributions qui n'ont pas fait l'objet d'un recours,
-
-de même que les décisions cantonales de dernière instance ont force exécutoire au sens de l'article 80
-de la loi fédérale sur la poursuite pour dettes et la faillite [G] .
-[G] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-
-Art. 53d
-
-Exception 1, 2
-
-1 La contribution pour la fondation de la formation professionnelle sera prélevée auprès des titulaires
-
-de licence de débit de boissons alcooliques à l'emporter dont le chiffre d'affaires réalisé sur les
-boissons alcooliques au sens de l'article 53e est supérieur à un montant minimum fixé par le
-règlement.
-
-Chapitre II
-Art. 53e
-
-Taxe d'exploitation sur les débits de boissons alcooliques à
-l'emporter{1} 1
-
-Taxe d'exploitation 1, 2
-
-1 Le département prélève une taxe d'exploitation auprès des magasins au bénéfice d'une licence de
-
-débit de boissons alcooliques à l'emporter.
-
-2 Cette taxe est fixée à 2% au maximum du chiffre d'affaires moyen, net de TVA, réalisé sur les boissons
-
-alcooliques au cours des deux années précédentes.
-
-3 La taxe est perçue annuellement et ne peut être inférieure à CHF 200.- par an.
-4 Le Conseil d'Etat fixe, par voie réglementaire, le calcul et les modalités de perception de la taxe.
-
-1
-2
-
-Modifié par la loi du 24.10.2006 entrée en vigueur le 01.01.2007
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-15
-
-Art. 53f
-
-Régime spécial 1, 2
-
-1 Les producteurs de vin du canton sont autorisés à vendre le produit de leur propre récolte sans être
-
-soumis à l'octroi d'une licence de débit de boissons alcooliques à l'emporter et au paiement d'une taxe
-d'exploitation.
-2 Les autres dispositions de la présente loi sont réservées, notamment celles relatives à la licence de
-
-caveau.
-
-Art. 53g
-
-Procédure de taxation 1
-
-1 Les intéressés sont tenus de fournir aux autorités les renseignements nécessaires à la fixation des
-
-taxes d'exploitation.
-
-Art. 53h
-
-Taxation d'office 1, 2
-
-1 Le département taxe d'office des titulaires de licences de débits de boissons alcooliques à l'emporter
-
-qui ne fournissent pas les renseignements demandés ou qui donnent sciemment des renseignements
-inexacts.
-
-Art. 53i
-
-Répartition 1, 2
-
-1 Le produit de la taxe d'exploitation, après déduction des frais de taxation et de perception qui
-
-incombent à l'Etat, est réparti par moitié entre l'Etat et les communes selon le lieu d'exploitation des
-débits de boissons alcooliques à l'emporter.
-
-Chapitre III
-Art. 54
-
-Emoluments et contributions 1
-
-Emolument de délivrance de la licence 2
-
-1 Le Conseil d'Etat fixe par voie réglementaire le tarif des émoluments destinés à couvrir les frais
-
-effectifs relatifs au travail de l'administration occasionné par la délivrance des licences au sens de
-l'article 4.
-2 Lors du dépôt de la demande, le département perçoit une avance fixée par le règlement
-
-d'application[C].
-
-[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
-
-boissons ( BLV 935.31.1)
-
-Art. 55
-
-Emolument de surveillance
-
-1 Le Conseil d'Etat fixe par voie réglementaire [C] le tarif des émoluments destinés à couvrir les frais
-
-effectifs relatifs au travail de l'administration occasionné par la surveillance ordinaire des
-établissements.
-
-2 Les communes peuvent percevoir selon leurs règlements des émoluments permettant de couvrir les
-
-frais effectifs relatifs au travail administratif ainsi engendré.
-1
-2
-
-Modifié par la loi du 24.10.2006 entrée en vigueur le 01.01.2007
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-16
-
-[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
-
-boissons ( BLV 935.31.1)
-
-Art. 55a
-
-Taxe d'ouverture anticipée ou de prolongation d'ouverture 2
-
-1 La commune est autorisée à percevoir auprès des établissements et des magasins une taxe en cas
-
-de dérogation aux heures d'exploitation fixées par le règlement communal.
-
-Art. 56
-
-Contribution à la fondation de la formation professionnelle
-
-1 Il est institué une fondation destinée au financement de la formation professionnelle et continue des
-
-métiers de bouche.
-
-2 L'Etat et les organisations professionnelles des métiers de bouche y sont représentés de droit.
-3 La fondation est alimentée par un émolument dont le montant est identique à celui prévu par le
-
-règlement [C] en application de l'article 55. Ce montant est versé chaque année à la fondation.
-
-[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
-
-boissons ( BLV 935.31.1)
-
-Art. 57
-
-Autre émolument
-
-1 Le Conseil d'Etat fixe par voie réglementaire [C] le tarif de l'émolument que perçoit le département pour
-
-toute demande de renseignement.
-
-[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
-
-boissons ( BLV 935.31.1)
-
-Art. 58
-
-Emolument de délivrance d'un permis temporaire
-
-1 Lors de la délivrance d'un permis temporaire, la commune peut percevoir un émolument destiné à
-
-couvrir le travail effectif de l'administration en fonction de son règlement. Celui-ci peut prévoir une
-exonération de l'émolument.
-
-Art. 58a
-
-Affectation de l'émolument ou de la taxe 2
-
-1 Le Conseil d'Etat peut prévoir l'affectation de toute ou partie des émoluments cantonaux ou de la taxe
-
-cantonale au développement ou à la maintenance des outils informatiques destinés à la gestion des
-autorisations.
-
-2
-
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-17
-
-Titre Xbis
-Art. 58b
-
-Protection des données 3
-
-Protection des données 3
-
-1 Pour accomplir les tâches qui leur incombent de par la présente loi, les autorités cantonales et
-
-communales compétentes peuvent traiter des données personnelles nécessaires à l'accomplissement
-de leurs tâches de délivrance d'autorisation ou de surveillance, y compris des données sensibles et des
-profils de personnalité.
-2 A cette fin, le département exploite un système de gestion électronique des dossiers.
-3 Les autorités cantonales et communales compétentes peuvent notamment traiter les données
-
-suivantes, y compris sensibles, uniquement dans la mesure utile à l'accomplissement des tâches qui
-leur incombent selon la présente loi :
-a.
-
-données se rapportant aux poursuites, ainsi qu'aux sanctions pénales et administratives ;
-
-b.
-
-copies de pièces d'identité, de titres de séjour ou de visas.
-
-4 Les autorités cantonales et communales compétentes sont autorisées à s'échanger les données
-
-collectées en application de la présente loi, y compris les données sensibles, dans le cadre de
-l'accomplissement de leurs tâches.
-
-Art. 58c
-
-Transmission des données 3
-
-1 Les autorités chargées de l'exécution de la présente loi s'assistent mutuellement dans
-
-l'accomplissement de leurs tâches. Elles se communiquent les données personnelles, y compris
-sensibles, dont elles ont besoin et s'accordent, sur demande, le droit de consulter les dossiers.
-2 Les données personnelles, y compris sensibles, peuvent être rendues accessibles aux autorités
-
-chargées de l'exécution de la présente loi au moyen d'une procédure d'appel au sens de la loi
-du 11 septembre 2007 sur la protection des données personnelles[D].
-
-3 Les autorités tierces peuvent, sur demande, se voir communiquer des données personnelles, y
-
-compris sensibles, nécessaires à l'accomplissement de leurs tâches légales.
-
-[D] Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
-
-Art. 58d
-
-Dispositions d'exécution 3
-
-1 Le règlement d'application[C] de la présente loi fixe des dispositions d'exécution. Il définit en
-
-particulier :
-
-3
-
-a.
-
-les catégories de données personnelles traitées ;
-
-b.
-
-les droits d'accès ;
-
-c.
-
-les mesures de sécurité techniques et organisationnelles destinées à empêcher le traitement des
-données par un tiers non autorisé ;
-
-Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
-
-18
-
-d.
-
-les critères et les modalités de transmission des données personnelles, y compris sensibles,
-notamment entre les autorités ;
-
-e.
-
-les délais de conservation des données ;
-
-f.
-
-l'archivage et l'effacement des données.
-[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
-
-boissons ( BLV 935.31.1)
-
-Titre XI
-Art. 59
-
-Mesures administratives
-Annulation 2
-
-1 Le département annule une licence, une autorisation d'exercer ou une autorisation d'exploiter, soit à la
-
-demande écrite de son titulaire, soit d'office, lorsqu'elle n'est pas ou plus effectivement utilisée.
-
-Art. 59a
-
-Refus des autorisations d'exercer ou d'exploiter 2
-
-1 La demande d'autorisation d'exercer ou d'exploiter est refusée lorsque les conditions légales ne sont
-
-pas remplies.
-
-Art. 60
-
-Fermeture temporaire ou définitive d'établissement 2
-
-1 Le département retire la licence au sens de l'article 4 et peut ordonner la fermeture temporaire ou
-
-définitive d'un établissement lorsque :
-a.
-
-l'ordre public l'exige ;
-
-b.
-
-les locaux, les installations ou les autres conditions d'exploitation ne répondent plus aux exigences
-imposées pour l'octroi de la licence ;
-
-c.
-
-les émoluments cantonaux ou communaux liés à la licence ne sont pas acquittés dans le délai fixé
-par le règlement d'exécution[C] ;
-
-d.
-
-les contributions aux assurances sociales que l'exploitant est également tenu de payer n'ont pas été
-acquittées dans un délai raisonnable.
-
-2…
-3…
-
-[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
-
-boissons ( BLV 935.31.1)
-
-2
-
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-19
-
-Art. 60a
-
-Retrait des autorisations d'exercer ou d'exploiter 2
-
-1 Le département retire, pour une durée maximale de cinq ans, l'autorisation d'exercer ou l'autorisation
-
-d'exploiter lorsque :
-a.
-
-le titulaire a enfreint les prescriptions cantonales, fédérales et communales relatives à l'exploitation
-des établissements, au droit du travail et à l'interdiction de fumer ;
-
-b.
-
-des personnes ne satisfaisant pas aux exigences légales en matière de séjour des étrangers ont été
-ou sont employées dans l'établissement ;
-
-c.
-
-le titulaire a commis des infractions contraires à l'ordre, à la sécurité ou à la salubrité publics, ainsi
-qu'à la protection de l'environnement, dans la gestion de son établissement ;
-
-d.
-
-le titulaire n'a pas payé les contributions aux assurances sociales qu'il est tenu de régler ;
-
-e.
-
-il apparaît ultérieurement que le titulaire a fourni intentionnellement des renseignements et pièces
-inexacts dans le but d'obtenir une licence, une autorisation d'exercer ou d'exploiter.
-
-Art. 60b
-
-Effet suspensif 2
-
-1 Les sanctions administratives prises par les autorités cantonale et communales sont directement
-
-exécutoires. Les recours n'ont pas d'effet suspensif, sauf décision contraire de l'autorité de recours, sur
-requête de la partie recourante.
-
-Art. 61
-
-Interdiction 2
-
-1 Le département peut prononcer une interdiction, temporaire ou définitive, de vendre et de servir des
-
-boissons alcooliques en cas d'infraction aux dispositions de la présente loi ou de la législation fédérale
-en rapport avec la vente et le service de boissons alcooliques ou la lutte contre l'abus d'alcool.
-
-Art. 62
-
-Avertissement 2
-
-1 Dans les cas d'infractions de peu de gravité, le département peut adresser un avertissement aux
-
-titulaires de la licence, de l'autorisation d'exercer ou de l'autorisation d'exploiter au sens de l'article 4.
-
-Art. 62a
-
-Obligation de suivre une formation complémentaire 2
-
-1 Le département peut imposer une formation complémentaire aux titulaires d'autorisations d'exercer
-
-ou d'exploiter, auteurs ou responsables de manquements graves en matière sanitaire et d'hygiène
-alimentaire, de police du feu, de droit du travail et en rapport avec le service de boissons alcooliques ou
-de lutte contre l'abus de consommation d'alcool.
-
-2
-
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-20
-
-Titre XII
-Art. 63
-
-Dispositions pénales
-Dispositions pénales
-
-1 Les contraventions aux règlements communaux, aux dispositions de la présente loi et aux décisions
-
-du département qui fixent des heures limites d'exploitation sont réprimées par la municipalité dans les
-limites de sa compétence.
-2 Les sentences municipales sont communiquées au département. En cas de délégation des
-
-compétences à la commune en vertu de l'article 6, elles ne sont communiquées au département que
-lorsqu'il est saisi d'un recours.
-3 Les contraventions aux prescriptions de la présente loi ou de ses règlements d'exécution[C], ainsi que
-
-les contraventions aux décisions prises et aux ordres donnés par les autorités compétentes en
-application de la présente loi ou de ses règlements d'exécution, sont punies de l'amende jusqu'à vingt
-mille francs, conformément à la loi sur les contraventions [H] .
-[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
-
-boissons ( BLV 935.31.1)
-[H] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-
-Titre XIII
-
-Dispositions finales et transitoires
-
-Art. 64
-1 Les titulaires de patentes ou d'autorisations spéciales accordées sous le régime de la loi antérieure
-
-recevront de nouvelles licences et autorisations simples au sens de l'article 4 correspondant à leurs
-droits actuels. Toutefois, un délai de deux ans dès l'entrée en vigueur de la présente loi est imparti aux
-intéressés pour se conformer à ses dispositions, notamment à l'article 36.
-
-Art. 65
-1 Jusqu'à la modification de l'article 37 de la loi du 11 février 1970 sur le tourisme , la taxe cantonale du
-
-tourisme est perçue sur le montant de la patente cantonale calculé en application du règlement du 29
-octobre 1997 fixant les barèmes de taxation des établissements publics et des établissements
-analogues .
-
-Art. 66
-1 Tant qu'une législation spécifique n'aura pas été promulguée, l'exploitation de locaux à l'usage de
-
-rencontres érotiques, à caractère onéreux, doit faire l'objet d'une déclaration à l'autorité compétente.
-Dite déclaration précise le lieu et les horaires de l'exploitation ainsi que, le cas échéant, le nombre de
-personnes occupées.
-2 L'autorité procède à des contrôles d'hygiène et à des contrôles d'identité dans les locaux.
-3 La présente disposition s'applique aussi bien à l'exploitation régulière que ponctuelle de locaux à
-
-l'usage de rencontres érotiques.
-
-21
-
-Art. 67
-1 La loi du 11 décembre 1984 sur les auberges et les débits de boissons est abrogée.
-
-Art. 68
-1 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à
-
-l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en
-vigueur.
-
-22
+[^1]: Historique: Modif. 2 du 13.01.2015 (Introduction Al. 1 e; entrée en vigueur au 01.07.2015)
+[^2]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1 d; entrée en vigueur au 01.07.2015)
+[^3]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1 d,i,2; entrée en vigueur au 01.07.2015)
+[^4]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^5]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
+[^6]: Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31.1)
+[^7]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1,3; entrée en vigueur au 01.07.2015; Abrogation Al. 4; entrée en vigueur au 01.07.2015)
+[^8]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015; Introduction Al. 2,3; entrée en vigueur au 01.07.2015)
+[^9]: Historique: Modif. 2 du 13.01.2015 (Introduction Art. 5a; entrée en vigueur au 01.07.2015) / Modif. 5 du 04.11.2025 (Modification Al. 2; entrée en vigueur au 01.02.2026)
+[^10]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 2; entrée en vigueur au 01.07.2015)
+[^11]: Historique: Modif. 2 du 13.01.2015 (Modification Art. 8; entrée en vigueur au 01.07.2015)
+[^12]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^13]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^14]: Historique: Modif. 2 du 13.01.2015 (Introduction Al. 2; entrée en vigueur au 01.07.2015)
+[^15]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^16]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015; Introduction Al. 2; entrée en vigueur au 01.07.2015)
+[^17]: Historique: Modif. 2 du 13.01.2015 (Introduction Al. 2; entrée en vigueur au 01.07.2015)
+[^18]: Historique: Modif. 2 du 13.01.2015 (Introduction Al. 2; entrée en vigueur au 01.07.2015)
+[^19]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015; Introduction Al. 2; entrée en vigueur au 01.07.2015)
+[^20]: Historique: Modif. 2 du 13.01.2015 (Modification Art. 21; entrée en vigueur au 01.07.2015)
+[^21]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015; Introduction Al. 3; entrée en vigueur au 01.07.2015)
+[^22]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[^23]: Historique: Modif. 2 du 13.01.2015 (Modification ; entrée en vigueur au 01.07.2015)
+[^24]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1,2; entrée en vigueur au 01.07.2015)
+[^25]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^26]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015; Introduction Al. 2; entrée en vigueur au 01.07.2015)
+[^27]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015; Introduction Al. 2,3; entrée en vigueur au 01.07.2015)
+[^28]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^29]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1d,2; entrée en vigueur au 01.07.2015)
+[^30]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^31]: Historique: Modif. 2 du 13.01.2015 (Modification ; entrée en vigueur au 01.07.2015)
+[^32]: Historique: Modif. 2 du 13.01.2015 (Modification Al. t,1; entrée en vigueur au 01.07.2015; Introduction Al. 2,3; entrée en vigueur au 01.07.2015)
+[^33]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^34]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^35]: Historique: Modif. 2 du 13.01.2015 (Modification ; entrée en vigueur au 01.07.2015)
+[^36]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^37]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1,2; entrée en vigueur au 01.07.2015)
+[^38]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1,3; entrée en vigueur au 01.07.2015)
+[^39]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015; Introduction Al. 2; entrée en vigueur au 01.07.2015)
+[^40]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1,2; entrée en vigueur au 01.07.2015; Introduction Al. 3; entrée en vigueur au 01.07.2015)
+[^41]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^42]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 2; entrée en vigueur au 01.07.2015; Introduction Al. 3; entrée en vigueur au 01.07.2015)
+[^43]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^44]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1,2; entrée en vigueur au 01.07.2015; Introduction Al. 3; entrée en vigueur au 01.07.2015)
+[^45]: Historique: Modif. 2 du 13.01.2015 (Abrogation Art. 46; entrée en vigueur au 01.07.2015)
+[^46]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 2; entrée en vigueur au 01.07.2015)
+[^47]: Historique: Modif. 2 du 13.01.2015 (Modification Art. 48; entrée en vigueur au 01.07.2015)
+[^48]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^49]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 2b,3; entrée en vigueur au 01.07.2015; Introduction Al. 2 c-e; entrée en vigueur au 01.07.2015)
+[^50]: Loi scolaire du 12.06.1984 (BLV 400.01)
+[^51]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1-3; entrée en vigueur au 01.07.2015; Introduction Al. 4; entrée en vigueur au 01.07.2015)
+[^52]: Historique: Modif. 4 du 26.01.2021 (Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^53]: Historique: Modif. 2 du 13.01.2015 (Introduction Art. 52a; entrée en vigueur au 01.07.2015)
+[^54]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1,2; entrée en vigueur au 01.07.2015; Introduction Al. 3-5; entrée en vigueur au 01.07.2015)
+[^55]: Historique: Modif. 1 du 24.10.2006 (Modification ; entrée en vigueur au 01.01.2007)
+[^56]: Historique: Modif. 1 du 24.10.2006 (Introduction ; entrée en vigueur au 01.01.2007)
+[^57]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53a; entrée en vigueur au 01.01.2007) / Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^58]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53b; entrée en vigueur au 01.01.2007)
+[^59]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53c; entrée en vigueur au 01.01.2007)
+[^60]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^61]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53d; entrée en vigueur au 01.01.2007) / Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^62]: Historique: Modif. 1 du 24.10.2006 (Modification ; entrée en vigueur au 01.01.2007)
+[^63]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53e; entrée en vigueur au 01.01.2007) / Modif. 2 du 13.01.2015 (Modification Al. 1-4; entrée en vigueur au 01.01.2016)
+[^64]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53f; entrée en vigueur au 01.01.2007) / Modif. 2 du 13.01.2015 (Modification Al. 1,2; entrée en vigueur au 01.07.2015)
+[^65]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53g; entrée en vigueur au 01.01.2007)
+[^66]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53h; entrée en vigueur au 01.01.2007) / Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^67]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53i; entrée en vigueur au 01.01.2007) / Modif. 2 du 13.01.2015 (Modification Art. 53i; entrée en vigueur au 01.01.2016)
+[^68]: Historique: Modif. 1 du 24.10.2006 (Modification ; entrée en vigueur au 01.01.2007)
+[^69]: Historique: Modif. 2 du 13.01.2015 (Modification Al. t,1; entrée en vigueur au 01.07.2015)
+[^70]: Historique: Modif. 2 du 13.01.2015 (Introduction Art. 55a; entrée en vigueur au 01.07.2015)
+[^71]: Historique: Modif. 2 du 13.01.2015 (Introduction Art. 58a; entrée en vigueur au 01.07.2015)
+[^72]: Historique: Modif. 3 du 11.12.2019 (Introduction ; entrée en vigueur au 01.03.2020)
+[^73]: Historique: Modif. 3 du 11.12.2019 (Introduction Art. 58b; entrée en vigueur au 01.03.2020)
+[^74]: Historique: Modif. 3 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.03.2020; Introduction Al. 1-3; entrée en vigueur au 01.03.2020; Introduction Art. 58c; entrée en vigueur au 01.03.2020)
+[^75]: Historique: Modif. 3 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.03.2020; Introduction Al. 1; entrée en vigueur au 01.03.2020; Introduction Art. 58d; entrée en vigueur au 01.03.2020)
+[^76]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^77]: Historique: Modif. 2 du 13.01.2015 (Introduction Art. 59a; entrée en vigueur au 01.07.2015)
+[^78]: Historique: Modif. 2 du 13.01.2015 (Modification Al. t,1 b,c; entrée en vigueur au 01.07.2015; Abrogation Al. 2,3; entrée en vigueur au 01.07.2015)
+[^79]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^80]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^81]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^82]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^83]: Historique: Modif. 2 du 13.01.2015 (Introduction Art. 62a; entrée en vigueur au 01.07.2015)
+[^84]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^85]: R 1997 580
+[^86]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^87]: Voir loi du 30.01.2001 d'application de la loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (BLV 935.51)
+[^88]: Abrogée et remplacée par la loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
+[^89]: Loi du 11.02.1970 sur le tourisme ( BLV 935.11). Abrogé le 01.01.2008 par loi du 12.06.2007 sur l'appui au développement économique ( BLV 900.05)
+[^90]: Loi du 11.12.1985 sur les auberges et les débits de boissons (R 1985 560)
+[^91]: Loi du 30.01.2001 d'application de la loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (BLV 935.51)
