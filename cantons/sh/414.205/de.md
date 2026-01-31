@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "414.205"
 title: "Verordnung des Hochschulrates über die Zulassung und die Anmeldung zum Studium im Leistungsbereich Ausbildung an der Pädagogischen Hochschule Schaffhausen"
 lang: "de"
-version: "2022-09-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/414.205/versions/832/show_as_json"
+version: "2026-02-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/414.205/versions/2070/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32858"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Hochschulrates über die Zulassung und die Anmeldung zum Studium 
 
 (Zulassungsverordnung)
 
-Vom 24.08.2020 (Stand 01.09.2022)
+Vom 24.08.2020 (Stand 01.02.2026)
 
 Der Hochschulrat der Pädagogischen Hochschule Schaffhausen,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Regelungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Zulassungsvoraussetzungen und das Anmeldeverfahren an der Pädagogischen Hochschule Schaffhausen (PHSH).
+<sup>1</sup> Diese Verordnung regelt die Zulassungsvoraussetzungen, das Anmeldeverfahren und die Immatrikulation an der Pädagogischen Hochschule Schaffhausen (PHSH). \*
 
 # 2 Zulassungsvoraussetzungen
 
@@ -45,15 +45,15 @@ beschliesst:
 
 <sup>3</sup> Über die Gleichwertigkeit von Vorbildungsausweisen entscheidet die Prorektorin bzw. der Prorektor Ausbildung. Die Anerkennung von ausländischen Vorbildungsausweisen auf Maturitätsniveau richtet sich nach den Vorgaben der Rektorenkonferenz der Schweizer Universitäten für die Zulassung zum Studium an schweizerischen universitären Hochschulen.
 
-###### § 3 Leumund und gesundheitliche Eignung
+###### § 3 Persönliche Voraussetzungen (Eignung) \*
 
-<sup>1</sup> Die Zulassung zum Studium setzt einen guten Leumund, Vertrauenswürdigkeit sowie eine gesundheitliche Eignung zum Lehrerberuf voraus.
+<sup>1</sup> Zur Abklärung der Vertrauenswürdigkeit und des Leumunds ist ein Privatauszug aus dem Strafregister einzureichen. Die Prorektorin bzw. der Prorektor Ausbildung kann weitere Abklärungen anordnen und insbesondere Einsicht in strafregisterrechtliche Sonderprivatauszüge und Strafurteile verlangen. \*
 
-<sup>2</sup> Zur Abklärung des Leumunds ist ein Privatauszug aus dem Strafregister einzureichen. Die Prorektorin bzw. der Prorektor Ausbildung kann weitere Abklärungen anordnen (z.B. Einsicht in den Sonderprivatauszug) und insbesondere Einsicht in Strafurteile verlangen.
+<sup>2</sup> Eingeleitete Strafverfahren während des Studiums sind der Prorektorin bzw. dem Prorektor Ausbildung unverzüglich zu melden. \*
 
-<sup>3</sup> Die Bewerberinnen und Bewerber reichen ein Arztzeugnis ein, in dem die gesundheitliche Eignung für den Lehrerberuf bestätigt wird. Wird die Eignung mit Vorbehalten oder gar nicht bestätigt, führt die Prorektorin bzw. der Prorektor Ausbildung ein Gespräch mit der Bewerberin bzw. dem Bewerber. Die Prorektorin bzw. der Prorektor Ausbildung entscheidet in Absprache mit dem Rektor bzw. der Rektorin über die Aufnahme.
+<sup>3</sup> Die Eignungsabklärung erfolgt nach den entsprechenden Bestimmungen der Verordnung des Hochschulrates betreffend Eignungsabklärung und Leistungsbeurteilung im Leistungsbereich Ausbildung an der Pädagogischen Hochschule Schaffhausen (Prüfungsverordnung) [^1]. \*
 
-<sup>4</sup> Eingeleitete Strafverfahren während des Studiums sind der Prorektorin bzw. dem Prorektor Ausbildung unverzüglich zu melden.
+<sup>4</sup> \*
 
 ###### § 4 Deutschkenntnisse
 
@@ -61,13 +61,15 @@ beschliesst:
 
 ###### § 5 Zulassungsvoraussetzungen beim Wechsel von einer anderen Pädagogischen Hochschule
 
-<sup>1</sup> Bewerber bzw. Bewerberinnen von einer anderen Pädagogischen Hochschule haben zusätzlich folgende Voraussetzungen zu erfüllen. Es darf kein Ausschluss:
+<sup>1</sup> Bewerberinnen bzw. Bewerber von einer anderen Pädagogischen Hochschule haben zusätzlich folgende Voraussetzungen zu erfüllen. Es darf kein Ausschluss: \*
 
-- a) von der abgehenden Institution infolge Nichteignung zum Beruf vorliegen
-- b) aufgrund einer strafrechtlichen Verurteilung oder eines disziplinarrechtlichen Vorfalls vorliegen
-- c) infolge eines definitiven Nichtbestehens der Zwischenprüfungen, Modulprüfungen, Diplomprüfungen oder Praktika vorliegen
+- a) \* von der abgehenden Institution infolge Nichteignung zum Beruf
+- b) \* aufgrund einer strafrechtlichen Verurteilung oder eines disziplinarrechtlichen Vorfalls
+- c) \* infolge eines definitiven Nichtbestehens von Zwischenprüfungen, Modulprüfungen, Diplomprüfungen oder Praktika
 
-<sup>2</sup> Die Voraussetzungen sind durch die Abgängerinstitution schriftlich zu bestätigen und vom Bewerber bzw. von der Bewerberin einzureichen.
+vorliegen.
+
+<sup>2</sup> Die Erfüllung der Voraussetzungen ist durch die Abgängerinstitution schriftlich zu bestätigen und von der Bewerberin bzw. vom Bewerber einzureichen. \*
 
 <sup>3</sup> Kann eine schriftliche Bestätigung nicht erbracht werden, so ist die Zulassung an die PHSH frühestens zwei Jahre nach Ausschluss aus der abgehenden Institution möglich.
 
@@ -81,37 +83,36 @@ beschliesst:
 
 ###### § 7 Unterlagen
 
-<sup>1</sup> Für die Anmeldung an die PHSH haben die Bewerberinnen und Bewerber zusätzlich zum Anmeldeformular folgende Unterlagen einzureichen:
+<sup>1</sup> Für die Anmeldung an die PHSH haben die Bewerberinnen und Bewerber folgende Unterlagen einzureichen: \*
 
-- a) tabellarischer Lebenslauf
-- b) Passfoto
+- a)–b) \* …
 - c) vollständiger Nachweis der für die Zulassung relevanten Abschlüsse mit entsprechenden Ausweisen im Original
-- d) Privatauszug aus dem Strafregister, nicht älter als drei Monate
-- e) Arztzeugnis betreffend gesundheitliche Eignung
+- d) \* Privatauszug aus dem Strafregister, nicht älter als drei Monate, als Papierauszug im Original oder als elektronischer, digital signierter Auszug im PDF Format
+- e) \* …
 - f) persönliche Standortbestimmung in Bezug auf berufsrelevante Kompetenzen
-- g) für Ausländer bzw. Ausländerinnen, die in der Schweiz wohnhaft sind: Kopie des Ausländerausweises
-- h) für fremdsprachige Bewerber bzw. Bewerberinnen: Nachweis über ausreichende Deutschkenntnisse gemäss § 4 dieser Verordnung
-- i) Bewerber bzw. Bewerberinnen gemäss § 5 dieser Verordnung haben zusätzlich eine Bescheinigung der Exmatrikulation, die für die Erlangung des Lehrdiploms relevanten formalen Bildungs- und Studienleistungen sowie die schriftliche Bestätigung über die Erfüllung der Zulassungsvoraussetzungen gemäss § 5 Abs. 1 dieser Verordnung einzureichen
+- g) \* für Ausländerinnen bzw. Ausländer, die in der Schweiz wohnhaft sind, eine Kopie des Ausländerausweises
+- h) \* für fremdsprachige Bewerberinnen bzw. Bewerber der Nachweis über ausreichende Deutschkenntnisse gemäss § 4 dieser Verordnung
+- i) \* für Bewerberinnen bzw. Bewerber gemäss § 5 dieser Verordnung eine Bescheinigung der Exmatrikulation, die für die Erlangung des Lehrdiploms relevanten formalen Bildungs- und Studienleistungen sowie die schriftliche Bestätigung über die Erfüllung der Zulassungsvoraussetzungen gemäss § 5 Abs. 1 dieser Verordnung einzureichen
 
 ###### § 8 Übersetzung
 
-<sup>1</sup> Die Unterlagen sind in deutscher, französischer, italienischer oder englischer Sprache einzureichen. Andernfalls ist eine amtlich beglaubigte Übersetzung in deutscher Sprache beizulegen.
+<sup>1</sup> Die Unterlagen sind in deutscher Sprache einzureichen. Für Unterlagen in einer anderen Sprache sind amtlich beglaubigte Übersetzungen in deutscher Sprache beizulegen. \*
 
 # 4 Immatrikulation
 
 ###### § 9 Zeitpunkt und Voraussetzungen für die Immatrikulation
 
-<sup>1</sup> Die Einschreibung bzw. Immatrikulation erfolgt, wenn alle Anmeldeunterlagen eingereicht wurden, die Zulassungsvoraussetzungen erfüllt sind und die Anmeldegebühr bezahlt ist.
+<sup>1</sup> Die Aufnahme bzw. Immatrikulation erfolgt grundsätzlich, wenn alle Anmeldeunterlagen eingereicht wurden, die Zulassungsvoraussetzungen erfüllt sind und die Anmeldegebühr bezahlt ist. \*
 
 <sup>2</sup> Die gleichzeitige Immatrikulation an mehr als einer Hochschule ist in der Regel nicht gestattet. Die Prorektorin bzw. der Prorektor Ausbildung kann in begründeten Fällen Ausnahmen gewähren.
 
 ###### § 10 Mobilitätssemester
 
-<sup>1</sup> Während eines Mobilitätssemesters im Sinne von § 9 der Verordnung des Hochschulrates betreffend die Studiengänge der Pädagogischen Hochschule Schaffhausen (Studiengangverordnung) bleiben die Studierenden an der PHSH immatrikuliert und entrichten die Studiensemestergebühr an der PHSH.
+<sup>1</sup> Während eines Mobilitätssemesters im Sinne von § 9 der Verordnung des Hochschulrates betreffend die Studiengänge der Pädagogischen Hochschule Schaffhausen (Studiengangverordnung)[^2] bleiben die Studierenden an der PHSH immatrikuliert und entrichten die Studiensemestergebühr an der PHSH. \*
 
 ###### § 11 Studienunterbruch
 
-<sup>1</sup> Während eines Studienunterbruchs i.S.v. § 10 der Studiengangverordnung bleiben die Studierenden immatrikuliert und haben keine Semestergebühren zu entrichten.
+<sup>1</sup> Während eines Studienunterbruchs i.S.v. § 10 der Studiengangverordnung [^3] bleiben die Studierenden immatrikuliert und haben keine Semestergebühren zu entrichten \*
 
 ###### § 12 Änderung persönlicher Daten
 
@@ -125,22 +126,21 @@ beschliesst:
 
 <sup>1</sup> Als Gaststudierende können an einer anderen Hochschule eingeschriebene Studierende für bestimmte Veranstaltungen zugelassen werden, ohne die ordentlichen Zulassungsvoraussetzungen zu erfüllen.
 
-<sup>2</sup> Es besteht darauf kein Rechtsanspruch. Im Übrigen finden die Bestimmungen über die Immatrikulation sinngemäss Anwendung.
+<sup>2</sup> Es besteht kein Rechtsanspruch auf Zulassung. Im Übrigen finden die Bestimmungen über die Immatrikulation sinngemäss Anwendung. \*
 
-<sup>3</sup> Gaststudierende sind nicht berechtigt, Zwischen- und Diplomprüfungen abzulegen.
+<sup>3</sup> Gaststudierende sind nicht berechtigt, Leistungsnachweise zu erbringen. \*
 
 ###### § 14 Hörerinnen bzw. Hörer
 
-<sup>1</sup> Personen ab 18 Jahren können als Hörerinnen bzw. Hörer ohne Immatrikulation für höchstens sechs Module pro Semester zugelassen werden, sofern sie für das betreffende Modul zugelassen werden. Es besteht kein Rechtsanspruch auf Zulassung. Die Bestimmungen zum Anmeldeverfahren gemäss den §§ 6 ff. dieser Verordnung finden sinngemäss Anwendung.
+<sup>1</sup> Personen ab 18 Jahren können als Hörerinnen bzw. Hörer ohne Immatrikulation für höchstens sechs Module pro Semester aufgenommen werden, sofern sie für das betreffende Modul zugelassen werden. Es besteht kein Rechtsanspruch auf Aufnahme. Die Bestimmungen zum Anmeldeverfahren gemäss den §§ 6 ff. dieser Verordnung finden sinngemäss Anwendung. \*
 
 <sup>2</sup> Hörerinnen bzw. Hörer haben folgende Unterlagen einzureichen:
 
-- a) tabellarischer Lebenslauf
-- b) Passfoto
-- c) Kopie des Zeugnisses bzw. der Urkunde des Ausbildungsabschlusses
-- d) eine schriftliche Begründung für die Zulassung an der PHSH
+- a)–b) \* …
+- c) \* Zeugnis bzw. Urkunde des Ausbildungsabschlusses im Original
+- d) \* eine schriftliche Begründung für die Aufnahme an die PHSH
 
-<sup>3</sup> Hörerinnen und Hörer sind nicht berechtigt, Zwischen- und Diplomprüfungen abzulegen. Zudem können sie keine ECTS-Kreditpunkte gemäss § 6 Abs. 1 der Studiengangverordnung erlangen.
+<sup>3</sup> Hörerinnen und Hörer sind nicht berechtigt, Leistungsnachweise zu erbringen. Zudem können sie keine ECTS-Kreditpunkte gemäss § 6 Abs. 1 der Studiengangverordnung erlangen. \*
 
 <sup>4</sup> Von Hörerinnen bzw. Hörern erbrachte Studienleistungen werden bei der Prüfung der allgemeinen Zulassungsvoraussetzungen nicht als Vorbildung anerkannt.
 
@@ -150,7 +150,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung tritt rückwirkend am 1. August 2020 in Kraft.
 
-<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^1] und in die kantonale Gesetzessammlung aufzunehmen.
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^4] und in die kantonale Gesetzessammlung aufzunehmen.
 
 Abl. 2020, S. 1473
 
@@ -160,12 +160,77 @@ Abl. 2020, S. 1473
 |---|---|---|---|---|
 | 24.08.2020 | 01.08.2020 | Erlass | Erstfassung | Abl. 2020, S. 1473 |
 | 16.01.2023 | 01.09.2022 | § 2 Abs. 2 | aufgehoben | Abl. 2023, S. 178 |
+| 15.01.2026 | 01.02.2026 | § 1 Abs. 1 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 3 | Titel geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 3 Abs. 1 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 3 Abs. 2 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 3 Abs. 3 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 3 Abs. 4 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 5 Abs. 1 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 5 Abs. 1, a) | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 5 Abs. 1, b) | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 5 Abs. 1, c) | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 5 Abs. 2 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 7 Abs. 1 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 7 Abs. 1, a) | aufgehoben | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 7 Abs. 1, b) | aufgehoben | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 7 Abs. 1, d) | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 7 Abs. 1, e) | aufgehoben | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 7 Abs. 1, g) | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 7 Abs. 1, h) | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 7 Abs. 1, i) | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 8 Abs. 1 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 9 Abs. 1 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 10 Abs. 1 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 11 Abs. 1 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 13 Abs. 2 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 13 Abs. 3 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 14 Abs. 1 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 14 Abs. 2, a) | aufgehoben | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 14 Abs. 2, b) | aufgehoben | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 14 Abs. 2, c) | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 14 Abs. 2, d) | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 14 Abs. 3 | geändert | 2026-01 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.08.2020 | 01.08.2020 | Erstfassung | Abl. 2020, S. 1473 |
+| § 1 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
 | § 2 Abs. 2 | 16.01.2023 | 01.09.2022 | aufgehoben | Abl. 2023, S. 178 |
+| § 3 | 15.01.2026 | 01.02.2026 | Titel geändert | 2026-01 |
+| § 3 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 3 Abs. 2 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 3 Abs. 3 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 3 Abs. 4 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 5 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 5 Abs. 1, a) | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 5 Abs. 1, b) | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 5 Abs. 1, c) | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 5 Abs. 2 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 7 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 7 Abs. 1, a) | 15.01.2026 | 01.02.2026 | aufgehoben | 2026-01 |
+| § 7 Abs. 1, b) | 15.01.2026 | 01.02.2026 | aufgehoben | 2026-01 |
+| § 7 Abs. 1, d) | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 7 Abs. 1, e) | 15.01.2026 | 01.02.2026 | aufgehoben | 2026-01 |
+| § 7 Abs. 1, g) | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 7 Abs. 1, h) | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 7 Abs. 1, i) | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 8 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 9 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 10 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 11 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 13 Abs. 2 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 13 Abs. 3 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 14 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 14 Abs. 2, a) | 15.01.2026 | 01.02.2026 | aufgehoben | 2026-01 |
+| § 14 Abs. 2, b) | 15.01.2026 | 01.02.2026 | aufgehoben | 2026-01 |
+| § 14 Abs. 2, c) | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 14 Abs. 2, d) | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 14 Abs. 3 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
 
-[^1]: Amtsblatt 2020, S. 1473
+[^1]: SHR 414.206
+[^2]: SHR 414.204
+[^3]: SHR 414.204
+[^4]: Amtsblatt 2020, S. 1473
