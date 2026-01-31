@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.11"
 title: "Reglement über Gesundheitsförderung und Prävention"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.11/versions/7476/show_as_json"
+version: "2026-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.11/versions/8364/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5992"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement concernant la promotion de la santé et la prévention
 
 (RPSP)
 
-du 14.06.2004 (version entrée en vigueur le 01.01.2022)
+du 14.06.2004 (version entrée en vigueur le 01.02.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -91,12 +91,16 @@ Arrête:
 
 ###### Art. 8 Procédure d'agrément
 
-<sup>1</sup> Les projets destinés aux enfants et aux jeunes et mis en œuvre sur les lieux de formation de ceux-ci doivent être agréés par toutes les Directions concernées lorsqu'ils relèvent:
+<sup>1</sup> Les projets destinés aux enfants et aux jeunes et mis en œuvre sur les lieux de formation de ceux-ci doivent être agréés par toutes les Directions concernées lorsqu'ils relèvent de la prévention des comportements à risque et de la promotion de la santé, soit notamment:
 
-- a) de l'éducation sexuelle et de la prévention des abus sexuels et du SIDA ou
-- b) de la prévention des comportements de dépendance.
+- a) de l'éducation sexuelle et de la prévention des abus sexuels et des maladies sexuellement transmissibles;
+- b) de la prévention des comportements de dépendance;
+- c) de la santé physique, de l'alimentation et de l'activité physique;
+- d) de la santé mentale.
 
 <sup>2</sup> La demande d'agrément précise pour chacun des projets les objectifs, le contenu, les moyens pédagogiques et les compétences des intervenants et intervenantes.
+
+<sup>3</sup> Toute intervention de tiers non agréé dans ces domaines est signalée au Service de l'enseignement concerné.
 
 ###### Art. 9 Subvention de projets
 
@@ -136,10 +140,10 @@ Le cas échéant, il doit être agréé conformément à l'article 8 du présent
 - d) la collaboration avec d'autres partenaires pour la conception, la réalisation et/ou l'évaluation de projets spécifiques;
 - e) la diffusion de l'information.
 
-<sup>3</sup> Les prestations fixées dans le mandat qui sont destinées aux enfants et aux jeunes et mises en œuvre sur leurs lieux de formation doivent être agréées par toutes les Directions concernées lorsqu'ils relèvent:
+<sup>3</sup> Les prestations fixées dans le mandat qui sont destinées aux enfants et aux jeunes et mises en œuvre sur leurs lieux de formation sont soumises à la procédure d'agrément selon l'article 8 du présent règlement.
 
-- a) de l'éducation sexuelle et de la prévention des abus sexuels et du SIDA ou
-- b) de la prévention des comportements de dépendance.
+- a) …
+- b) …
 
 ###### Art. 11 Contrôle
 
@@ -163,7 +167,7 @@ Le cas échéant, il doit être agréé conformément à l'article 8 du présent
 
 <sup>1</sup> Après consultation de la Commission, les Directions concernées fixent le programme de la promotion de la santé et de la prévention auprès des enfants et des jeunes, compte tenu des différents types d'écoles.
 
-<sup>2</sup> L'éducation sexuelle et la prévention des abus sexuels et du SIDA ainsi que la prévention des comportements de dépendance doivent obligatoirement être traitées selon les programmes établis par les Directions concernées. Les autorités scolaires peuvent, pour ces domaines, faire appel à des intervenants et intervenantes extérieurs, dont les projets doivent avoir été agréés par les Directions concernées. D'autres mesures préventives peuvent être rendues obligatoires.
+<sup>2</sup> L'éducation sexuelle et la prévention des abus sexuels et des maladies sexuellement transmissibles ainsi que la prévention des comportements de dépendance doivent obligatoirement être traitées selon les programmes établis par les Directions concernées. Les autorités scolaires peuvent, pour ces domaines, faire appel à des intervenants et intervenantes extérieurs, dont les projets doivent avoir été agréés par les Directions concernées. D'autres mesures préventives peuvent être rendues obligatoires.
 
 <sup>3</sup> Les actions organisées dans le cadre d'un programme doivent être conformes au plan de promotion de la santé et peuvent être subventionnées conformément aux articles 9 et 10 du présent règlement, un subventionnement par les communes restant réservé.
 
@@ -275,6 +279,15 @@ Le cas échéant, il doit être agréé conformément à l'article 8 du présent
 | 03.05.2022 | Art. 3 al. 1, d) | introduit | 01.01.2022 | 2022_050 |
 | 03.05.2022 | Art. 3 al. 1<sup>bis</sup> | abrogé | 01.01.2022 | 2022_050 |
 | 03.05.2022 | Art. 3 al. 3 | abrogé | 01.01.2022 | 2022_050 |
+| 06.01.2026 | Art. 8 al. 1 | modifié | 01.02.2026 | 2026_001 |
+| 06.01.2026 | Art. 8 al. 1, a) | modifié | 01.02.2026 | 2026_001 |
+| 06.01.2026 | Art. 8 al. 1, c) | introduit | 01.02.2026 | 2026_001 |
+| 06.01.2026 | Art. 8 al. 1, d) | introduit | 01.02.2026 | 2026_001 |
+| 06.01.2026 | Art. 8 al. 3 | introduit | 01.02.2026 | 2026_001 |
+| 06.01.2026 | Art. 10 al. 3 | modifié | 01.02.2026 | 2026_001 |
+| 06.01.2026 | Art. 10 al. 3, a) | abrogé | 01.02.2026 | 2026_001 |
+| 06.01.2026 | Art. 10 al. 3, b) | abrogé | 01.02.2026 | 2026_001 |
+| 06.01.2026 | Art. 14 al. 2 | modifié | 01.02.2026 | 2026_001 |
 
 # Tableau des modifications – Par article
 
@@ -303,7 +316,16 @@ Le cas échéant, il doit être agréé conformément à l'article 8 du présent
 | Art. 5 | abrogé | 27.09.2011 | 01.10.2011 | 2011_089 |
 | Art. 6 | introduit | 14.06.2004 | 01.06.2004 | 2004_073 |
 | Art. 6 | modifié | 16.11.2010 | 01.01.2012 | 2010_127 |
+| Art. 8 al. 1 | modifié | 06.01.2026 | 01.02.2026 | 2026_001 |
+| Art. 8 al. 1, a) | modifié | 06.01.2026 | 01.02.2026 | 2026_001 |
+| Art. 8 al. 1, c) | introduit | 06.01.2026 | 01.02.2026 | 2026_001 |
+| Art. 8 al. 1, d) | introduit | 06.01.2026 | 01.02.2026 | 2026_001 |
+| Art. 8 al. 3 | introduit | 06.01.2026 | 01.02.2026 | 2026_001 |
+| Art. 10 al. 3 | modifié | 06.01.2026 | 01.02.2026 | 2026_001 |
+| Art. 10 al. 3, a) | abrogé | 06.01.2026 | 01.02.2026 | 2026_001 |
+| Art. 10 al. 3, b) | abrogé | 06.01.2026 | 01.02.2026 | 2026_001 |
 | Art. 12 | modifié | 27.09.2011 | 01.10.2011 | 2011_090 |
+| Art. 14 al. 2 | modifié | 06.01.2026 | 01.02.2026 | 2026_001 |
 | Art. 15 al. 1 | modifié | 17.04.2018 | 01.07.2019 | 2018_025 |
 | Art. 15 al. 2 | abrogé | 17.04.2018 | 01.07.2019 | 2018_025 |
 | Art. 16 | modifié | 04.12.2007 | 01.01.2008 | 2007_117 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.11"
 title: "Reglement über Gesundheitsförderung und Prävention"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.11/versions/7476/show_as_json"
+version: "2026-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.11/versions/8364/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5992"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Reglement über Gesundheitsförderung und Prävention
 
-(GPV)
+(GPR)
 
-vom 14.06.2004 (Fassung in Kraft getreten am 01.01.2022)
+vom 14.06.2004 (Fassung in Kraft getreten am 01.02.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -91,12 +91,16 @@ beschliesst:
 
 ###### Art. 8 Genehmigungsverfahren
 
-<sup>1</sup> Projekte, die sich an Kinder und Jugendliche richten und an deren Ausbildungsstätten durchgeführt werden, bedürfen der Genehmigung durch alle betroffenen Direktionen, wenn sie die folgenden Bereiche betreffen:
+<sup>1</sup> Projekte, die sich an Kinder und Jugendliche richten und an deren Ausbildungsstätten durchgeführt werden, bedürfen der Genehmigung durch alle betroffenen Direktionen, wenn sie die Prävention von Risikoverhalten und die Gesundheitsförderung betreffen, insbesondere die Bereiche:
 
-- a) Sexualerziehung, Verhütung von sexueller Ausbeutung, Aidsprävention oder
-- b) Prävention von Suchtverhalten.
+- a) Sexualerziehung, Verhütung von sexuellem Missbrauch und Prävention sexuell übertragbarer Krankheiten;
+- b) Prävention von Suchtverhalten;
+- c) Physische Gesundheit, Ernährung und Bewegung;
+- d) Psychische Gesundheit.
 
 <sup>2</sup> Das Genehmigungsgesuch präzisiert für jedes der Projekte die Ziele, den Inhalt, die pädagogischen Mittel und die Kompetenzen der eingesetzten Personen.
+
+<sup>3</sup> Jede nicht genehmigte Intervention eines Dritten in diesen Bereichen wird dem zuständigen Amt für Unterricht gemeldet.
 
 ###### Art. 9 Subventionierung von Projekten
 
@@ -136,10 +140,10 @@ Gegebenenfalls muss es nach Artikel 8 dieses Reglements genehmigt werden.
 - d) die Zusammenarbeit mit weiteren Partnern für die Konzipierung, Durchführung und Evaluation spezifischer Projekte;
 - e) die Informationsverbreitung.
 
-<sup>3</sup> Die im Auftrag festgesetzten Leistungen, die für Kinder und Jugendliche bestimmt sind und an deren Ausbildungsstätten umgesetzt werden, bedürfen der Genehmigung durch alle betroffenen Direktionen, wenn sie die folgenden Bereiche betreffen:
+<sup>3</sup> Die im Auftrag festgesetzten Leistungen, die für Kinder und Jugendliche bestimmt sind und an deren Ausbildungsstätten umgesetzt werden, unterliegen dem Genehmigungsverfahren gemäss Art. 8 dieses Reglements.
 
-- a) Sexualerziehung, Verhütung sexueller Ausbeutung, Aidsprävention oder
-- b) Prävention von Suchtverhalten.
+- a) …
+- b) …
 
 ###### Art. 11 Kontrolle
 
@@ -163,7 +167,7 @@ Gegebenenfalls muss es nach Artikel 8 dieses Reglements genehmigt werden.
 
 <sup>1</sup> Nach Befragung der Kommission setzen die betroffenen Direktionen das Programm der Gesundheitsförderung und Prävention bei Kindern und Jugendlichen in Berücksichtigung der verschiedenen Schultypen fest.
 
-<sup>2</sup> Die Sexualerziehung, die Prävention von sexueller Ausbeutung und von Aids sowie die Suchtprävention müssen obligatorisch nach den Programmen der betreffenden Direktionen behandelt werden. Die Schulbehörden können für diese Gebiete externe Akteurinnen und Akteure zuziehen; deren Projekte bedürfen der Genehmigung durch die betreffenden Direktionen. Weitere Präventionsmassnahmen können obligatorisch erklärt werden.
+<sup>2</sup> Sexualerziehung, Verhütung von sexuellem Missbrauch und Prävention sexuell übertragbarer Krankheiten sowie die Prävention von Suchtverhalten müssen obligatorisch nach den Programmen der betreffenden Direktionen behandelt werden. Die Schulbehörden können für diese Gebiete externe Akteurinnen und Akteure zuziehen; deren Projekte bedürfen der Genehmigung durch die betreffenden Direktionen. Weitere Präventionsmassnahmen können für obligatorisch erklärt werden.
 
 <sup>3</sup> Die im Rahmen eines Programms organisierten Aktionen müssen dem Gesundheitsförderungsplan entsprechen und können nach den Artikeln 9 und 10 dieses Reglements subventioniert werden. Eine Subventionierung durch die Gemeinden bleibt vorbehalten.
 
@@ -275,6 +279,15 @@ Gegebenenfalls muss es nach Artikel 8 dieses Reglements genehmigt werden.
 | 03.05.2022 | Art. 3 Abs. 1, d) | eingefügt | 01.01.2022 | 2022_050 |
 | 03.05.2022 | Art. 3 Abs. 1<sup>bis</sup> | aufgehoben | 01.01.2022 | 2022_050 |
 | 03.05.2022 | Art. 3 Abs. 3 | aufgehoben | 01.01.2022 | 2022_050 |
+| 06.01.2026 | Art. 8 Abs. 1 | geändert | 01.02.2026 | 2026_001 |
+| 06.01.2026 | Art. 8 Abs. 1, a) | geändert | 01.02.2026 | 2026_001 |
+| 06.01.2026 | Art. 8 Abs. 1, c) | eingefügt | 01.02.2026 | 2026_001 |
+| 06.01.2026 | Art. 8 Abs. 1, d) | eingefügt | 01.02.2026 | 2026_001 |
+| 06.01.2026 | Art. 8 Abs. 3 | eingefügt | 01.02.2026 | 2026_001 |
+| 06.01.2026 | Art. 10 Abs. 3 | geändert | 01.02.2026 | 2026_001 |
+| 06.01.2026 | Art. 10 Abs. 3, a) | aufgehoben | 01.02.2026 | 2026_001 |
+| 06.01.2026 | Art. 10 Abs. 3, b) | aufgehoben | 01.02.2026 | 2026_001 |
+| 06.01.2026 | Art. 14 Abs. 2 | geändert | 01.02.2026 | 2026_001 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -303,7 +316,16 @@ Gegebenenfalls muss es nach Artikel 8 dieses Reglements genehmigt werden.
 | Art. 5 | aufgehoben | 27.09.2011 | 01.10.2011 | 2011_089 |
 | Art. 6 | eingefügt | 14.06.2004 | 01.06.2004 | 2004_073 |
 | Art. 6 | geändert | 16.11.2010 | 01.01.2012 | 2010_127 |
+| Art. 8 Abs. 1 | geändert | 06.01.2026 | 01.02.2026 | 2026_001 |
+| Art. 8 Abs. 1, a) | geändert | 06.01.2026 | 01.02.2026 | 2026_001 |
+| Art. 8 Abs. 1, c) | eingefügt | 06.01.2026 | 01.02.2026 | 2026_001 |
+| Art. 8 Abs. 1, d) | eingefügt | 06.01.2026 | 01.02.2026 | 2026_001 |
+| Art. 8 Abs. 3 | eingefügt | 06.01.2026 | 01.02.2026 | 2026_001 |
+| Art. 10 Abs. 3 | geändert | 06.01.2026 | 01.02.2026 | 2026_001 |
+| Art. 10 Abs. 3, a) | aufgehoben | 06.01.2026 | 01.02.2026 | 2026_001 |
+| Art. 10 Abs. 3, b) | aufgehoben | 06.01.2026 | 01.02.2026 | 2026_001 |
 | Art. 12 | geändert | 27.09.2011 | 01.10.2011 | 2011_090 |
+| Art. 14 Abs. 2 | geändert | 06.01.2026 | 01.02.2026 | 2026_001 |
 | Art. 15 Abs. 1 | geändert | 17.04.2018 | 01.07.2019 | 2018_025 |
 | Art. 15 Abs. 2 | aufgehoben | 17.04.2018 | 01.07.2019 | 2018_025 |
 | Art. 16 | geändert | 04.12.2007 | 01.01.2008 | 2007_117 |
