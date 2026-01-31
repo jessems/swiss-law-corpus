@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protokoll Nr. 2 vom 22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (mit Tabellen)"
 lang: "de"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20250201/de/xml/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20250201-de-xml.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20260201/de/xml/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20260201-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll Nr. 2 <br>über bestimmte landwirtschaftliche <br>Verarbeitungserzeugn
 
 Abgeschlossen am 22. Juli 1972 <br>Von der Bundesversammlung genehmigt am 3. Oktober 1972[^2] <br>Schweizerische. Ratifikation mitgeteilt am 21. Dezember 1972 <br>In Kraft getreten am 1. Januar 1973
 
-(Stand am 1. Februar 2025)
+(Stand am 1. Februar 2026)
 
 ###### Art. 1 Allgemeine Grundsätze
 
@@ -253,18 +253,18 @@ Tabelle III
 | Landwirtschaftlicher <br>Rohstoff | Referenzpreis auf dem Inlandsmarkt der Schweiz | Referenzpreis auf <br>dem Inlandsmarkt <br>der EU | **Artikel 4 Absatz 1****<br>auf Schweizer Seite angewendete** Referenzpreisdifferenz<br>Schweiz/EU | **Artikel 3 Absatz 3****<br>auf EU-Seite****<br>angewendete** <br><br>Referenzpreisdifferenz<br>Schweiz/EU |
 |---|---|---|---|---|
 |  | CHF je 100 kg <br>Eigengewicht | CHF je 100 kg <br>Eigengewicht | CHF je 100 kg <br>Eigengewicht | EUR je 100 kg <br>Eigengewicht |
-| Weichweizen | 60,35 | 20,93 | 39,40 | 0,00 |
+| Weichweizen | 61,60 | 20,70 | 40,90 | 0,00 |
 | Hartweizen | – | – | 1,20 | 0,00 |
-| Roggen | 47,37 | 18,48 | 28,90 | 0,00 |
+| Roggen | 49,70 | 18,95 | 30,75 | 0,00 |
 | Gerste | – | – | – | – |
 | Mais | – | – | – | – |
-| Weichweizenmehl | 100,37 | 42,47 | 57,90 | 0,00 |
-| Vollmilchpulver | 724,26 | 356,22 | 368,05 | 0,00 |
-| Magermilchpulver | 498,09 | 237,55 | 260,55 | 0,00 |
-| Butter | 1247,15 | 556,88 | 690,25 | 0,00 |
-| Weißzucker | – | – | – | – |
+| Weichweizenmehl | 99,69 | 41,99 | 57,70 | 0,00 |
+| Vollmilchpulver | 735,42 | 408,49 | 326,95 | 0,00 |
+| Magermilchpulver | 502,50 | 234,21 | 268,30 | 0,00 |
+| Butter | 1262,92 | 710,62 | 552,30 | 0,00 |
+| Weisszucker | – | – | – | – |
 | Eier | – | – | 38,00 | 0,00 |
-| Kartoffeln, frisch | 42,31 | 20,55 | 21,75 | 0,00 |
+| Kartoffeln, frisch | 43,89 | 20,87 | 23,00 | 0,00 |
 | Pflanzliche Fette | – | – | 170,00 | 0,00 |
 
 Tabelle IV
@@ -277,18 +277,18 @@ Tabelle IV
 | Landwirtschaftlicher Rohstoff | **Auf Schweizer Seite****<br>angewendeter Grundbetrag****<br>**Artikel 3 Absatz 2 | **Auf EU-Seite****<br>angewendeter Grundbetrag****<br>**Artikel 4 Absatz 2 |
 |---|---|---|
 |  | CHF je 100 kg Eigengewicht | EUR je 100 kg Eigengewicht |
-| Weichweizen | 29,80 | 0,00 |
+| Weichweizen | 30,65 | 0,00 |
 | Hartweizen | 1,00 | 0,00 |
-| Roggen | 22,75 | 0,00 |
+| Roggen | 24,85 | 0,00 |
 | Gerste | – | – |
 | Mais | – | – |
-| Weichweizenmehl | 47,20 | 0,00 |
-| Vollmilchpulver | 299,95 | 0,00 |
-| Magermilchpulver | 212,35 | 0,00 |
-| Butter | 549,35 | 0,00 |
-| Weißzucker | – | – |
+| Weichweizenmehl | 47,05 | 0,00 |
+| Vollmilchpulver | 266,45 | 0,00 |
+| Magermilchpulver | 218,65 | 0,00 |
+| Butter | 450,10 | 0,00 |
+| Weisszucker | – | – |
 | Eier | 30,95 | 0,00 |
-| Kartoffeln, frisch | 15,75 | 0,00 |
+| Kartoffeln, frisch | 16,10 | 0,00 |
 | Pflanzliche Fette | 138,55 | 0,00 |
 
 - c) Der Zoll für die in der folgenden Tabelle genannten Waren ist gleich Null.
@@ -320,7 +320,6 @@ Tabelle IV
 | 2208.9022 | 46.70 | 23.30 | Null |
 
 - e) Die Tarifpositionen in dieser Tabelle beziehen sich auf die in der Schweiz am 1. Januar 2002 verwendeten Positionen. Abweichend von Artikel 12<sup>bis</sup> dieses Abkommens haben Änderungen, die gegebenenfalls an der Tarifnomenklatur vorgenommen werden, keinen Einfluss auf die Bestimmungen dieser Tabelle.
-- [tab]
 
 Anlage zu Tabelle IV
 
@@ -551,8 +550,6 @@ In der folgenden Tabelle befinden sich die in Tabelle IV Absatz a (Schweizerisch
 | ex <br>3501.1090 | ausgenommen Caseinleime |  |  |  |  |  |  |  | 301 |  |  |  |  |  |
 | ex <br>3501.9010 | ausgenommen Caseinleime |  |  |  |  |  |  |  | 301 |  |  |  |  |  |
 | ex <br>3501.9090 | ausgenommen Caseinleime |  |  |  |  |  |  |  | 301 |  |  |  |  |  |
-
-- [tab]
 
 Anlage zu Protokoll Nr. 2
 
