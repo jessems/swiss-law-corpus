@@ -4,8 +4,8 @@ sr: "0.632.314.671"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/569"
 title: "Freihandelsabkommen vom 21. Juni 2001 zwischen den EFTA-Staaten und dem Haschemitischen Königreich Jordanien (mit Verständigungsprotokoll, Prot. und Anhängen)"
 lang: "de"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/569/20131001/de/xml/fedlex-data-admin-ch-eli-cc-2003-569-20131001-de-xml-2.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/569/20260201/de/xml/fedlex-data-admin-ch-eli-cc-2003-569-20260201-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,15 +13,15 @@ format: "akn"
 
 AS **2003**3893; BBl **2002** 1298
 
-Übersetzung*[^1]*
+Übersetzung
 
 Freihandelsabkommen *<br>*zwischen den EFTA-Staaten <br>und dem Haschemitischen Königreich Jordanien
 
-Abgeschlossen in Vaduz am 21. Juni 2001 <br>Von der Bundesversammlung genehmigt am 14. März 2002[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 6. Juni 2002 <br>In Kraft getreten für die Schweiz am 1. September 2002
+Abgeschlossen in Vaduz am 21. Juni 2001 <br>Von der Bundesversammlung genehmigt am 14. März 2002[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 6. Juni 2002 <br>In Kraft getreten für die Schweiz am 1. September 2002
 
-(Stand am 1. Oktober 2013)
+(Stand am 1. Februar 2026)
 
-Präambel
+*Präambel*
 
 Die Republik Island, <br>das Fürstentum Liechtenstein, <br>das Königreich Norwegen <br>und die Schweizerische Eidgenossenschaft <br>(im Folgenden EFTA-Staaten genannt)
 
@@ -47,7 +47,7 @@ in Erwägung der Unterschiede in der wirtschaftlichen Entwicklung zwischen Jorda
 
 in der Absicht, günstige Voraussetzungen zu schaffen für die Ausweitung und Diversifizierung des gegenseitigen Handels sowie für die Förderung der handels- und wirtschaftsbezogenen Zusammenarbeit in Bereichen von gemeinsamem Interesse auf der Grundlage von Gleichberechtigung, beiderseitigem Nutzen, Nichtdiskriminierung und Völkerrecht,
 
-in Erwägung der Verpflichtung der EFTA-Staaten und Jordaniens zum Freihandel, basierend auf ihren jeweiligen Rechten und Pflichten, die sich aus dem Abkommen von Marrakesch zur Errichtung der Welthandelsorganisation (im Folgenden WTO[^3] genannt) sowie aus weiteren Instrumenten multilateraler, regionaler und bilateraler Zusammenarbeit ergeben,
+in Erwägung der Verpflichtung der EFTA-Staaten und Jordaniens zum Freihandel, basierend auf ihren jeweiligen Rechten und Pflichten, die sich aus dem Abkommen von Marrakesch zur Errichtung der Welthandelsorganisation (im Folgenden WTO[^2] genannt) sowie aus weiteren Instrumenten multilateraler, regionaler und bilateraler Zusammenarbeit ergeben,
 
 entschlossen, dieses Abkommen zu verwirklichen mit dem Ziel, die Umwelt zu erhalten und zu schützen und eine optimale Nutzung der natürlichen Ressourcen in Übereinstimmung mit den Prinzipien einer nachhaltigen Entwicklung sicherzustellen,
 
@@ -59,7 +59,9 @@ haben zur Erreichung dieser Ziele folgendes Abkommen <br>(im Folgenden Abkommen 
 
 <sup>1.</sup> Die EFTA-Staaten und Jordanien errichten eine Freihandelszone im Einklang mit den Bestimmungen dieses Abkommens.
 
-<sup>2.</sup> Die Ziele dieses Abkommens, das auf den Handelsbeziehungen zwischen marktwirtschaftlich orientierten Ländern sowie auf der Achtung der demokratischen Grundsätze und der Menschenrechte fusst, liegen
+<sup>2.</sup>
+
+Die Ziele dieses Abkommens, das auf den Handelsbeziehungen zwischen marktwirtschaftlich orientierten Ländern sowie auf der Achtung der demokratischen Grundsätze und der Menschenrechte fusst, liegen:
 
 - (a) in der Förderung harmonischer Wirtschaftsbeziehungen zwischen den EFTA-Staaten und Jordanien durch die Ausweitung des gegenseitigen Handels, um dadurch in den EFTA-Staaten und Jordanien den wirtschaftlichen Aufschwung, die Verbesserung der Lebens- und Arbeitsbedingungen, die Produktivitätssteigerung sowie die finanzielle Stabilität zu begünstigen;
 - (b) in der Sicherstellung gerechter Wettbewerbsbedingungen im Handel zwischen den Parteien;
@@ -70,7 +72,7 @@ haben zur Erreichung dieser Ziele folgendes Abkommen <br>(im Folgenden Abkommen 
 
 Dieses Abkommen gilt:
 
-- (a) Für Erzeugnisse, die unter die Kapitel 25 bis 97 des Harmonisierten Systems (HS) zur Bezeichnung und Codierung der Waren[^4] fallen, mit Ausnahme der im Anhang I aufgezählten Waren;
+- (a) Für Erzeugnisse, die unter die Kapitel 25 bis 97 des Harmonisierten Systems (HS) zur Bezeichnung und Codierung der Waren[^3] fallen, mit Ausnahme der im Anhang I aufgezählten Waren;
 - (b) für die in Protokoll A angegebenen Produkte, unter Berücksichtigung der darin geltenden Vereinbarungen;
 - (c) für Fische und andere Meeresprodukte, wie im Anhang II bestimmt;
 
@@ -164,13 +166,13 @@ Vorbehaltlich der im Protokoll C vorgesehenen Ausnahmen und unter Berücksichtig
 
 <sup>2.</sup> Zu diesem Zweck erarbeiten die Parteien im Rahmen des Gemischten Ausschusses Regeln im Hinblick auf die Verwirklichung dieser Liberalisierung. Die Entwicklungen im Rahmen der WTO werden dabei angemessen berücksichtigt.
 
-<sup>3.</sup> Die betroffenen Parteien bemühen sich um einen Beitritt zum WTO-Übereinkommen über das öffentliche Beschaffungswesen[^5].
+<sup>3.</sup> Die betroffenen Parteien bemühen sich um einen Beitritt zum WTO-Übereinkommen über das öffentliche Beschaffungswesen[^4].
 
 ###### Art. 17 Schutz des geistigen Eigentums
 
 <sup>1.</sup> Die Parteien erteilen und gewährleisten einen angemessenen, wirksamen und nicht diskriminierenden Schutz der Rechte an geistigem Eigentum. Sie treffen in Übereinstimmung mit den Vorschriften dieses Artikels, des Anhangs VI dieses Abkommens und der darin erwähnten internationalen Abkommen Massnahmen zum Schutz dieser Rechte vor Verletzung, Fälschung und Nachahmung.
 
-<sup>2.</sup> Die Parteien gewähren den Staatsangehörigen der anderen Parteien eine Behandlung, welche nicht ungünstiger ist als die ihren eigenen Staatsangehörigen gewährte Behandlung. Ausnahmen von dieser Verpflichtung müssen in Übereinstimmung stehen mit den materiellen Bestimmungen von Artikel 3 des WTO-Abkommens über handelsbezogene Aspekte der Rechte an geistigem Eigentum[^6] (nachstehend «TRIPS-Abkommen» genannt).
+<sup>2.</sup> Die Parteien gewähren den Staatsangehörigen der anderen Parteien eine Behandlung, welche nicht ungünstiger ist als die ihren eigenen Staatsangehörigen gewährte Behandlung. Ausnahmen von dieser Verpflichtung müssen in Übereinstimmung stehen mit den materiellen Bestimmungen von Artikel 3 des WTO-Abkommens über handelsbezogene Aspekte der Rechte an geistigem Eigentum[^5] (nachstehend «TRIPS-Abkommen» genannt).
 
 <sup>3.</sup> Die Parteien gewähren den Staatsangehörigen der anderen Parteien eine Behandlung, welche nicht ungünstiger ist als die den Angehörigen eines jeden anderen Staates gewährte Behandlung. In Übereinstimmung mit Artikel 4, Absatz d des TRIPS-Abkommens ist von dieser Verpflichtung jegliche Form von Vorteil, Begünstigung, Privileg oder Immunität ausgenommen, die sich aus internationalen, vor dem Inkrafttreten dieses Abkommens gültigen Abkommen ergeben, welche den anderen Parteien spätestens sechs Monate nach Inkrafttreten dieses Abkommens notifiziert worden sind, vorausgesetzt, diese Ausnahme stellt keine willkürliche oder unbegründete Diskriminierung von Staatsangehörigen der anderen Parteien dar. Die Parteien sind von der Notifikation befreit, wenn sie dem TRIPS-Rat bereits eine solche Notifikation haben zukommen lassen. Ausnahmen von dieser Verpflichtung müssen in Übereinstimmung stehen mit den materiellen Bestimmungen des TRIPS-Abkommens, insbesondere dessen Artikel 4 und 5.
 
@@ -195,7 +197,7 @@ Mit dem guten Funktionieren dieses Abkommens sind unvereinbar, soweit sie geeign
 
 ###### Art. 19 Subventionen
 
-<sup>1.</sup> Soweit in diesem Artikel nicht anders bestimmt, richten sich die Rechte und Pflichten der Parteien bezüglich Subventionen und Ausgleichsmassnahmen nach Artikel XVI des GATT 1994 und nach dem WTO-Übereinkommen über Subventionen und Ausgleichsmassnahmen[^7].
+<sup>1.</sup> Soweit in diesem Artikel nicht anders bestimmt, richten sich die Rechte und Pflichten der Parteien bezüglich Subventionen und Ausgleichsmassnahmen nach Artikel XVI des GATT 1994 und nach dem WTO-Übereinkommen über Subventionen und Ausgleichsmassnahmen[^6].
 
 <sup>2.</sup> Die Parteien stellen die Transparenz von Subventionsmassnahmen durch den Austausch ihrer jährlichen Notifikationen gemäss Artikel XVI:1 des GATT 1994 und des WTO-Übereinkommens über Subventionen und Ausgleichsmassnahmen sicher.
 
@@ -203,11 +205,11 @@ Mit dem guten Funktionieren dieses Abkommens sind unvereinbar, soweit sie geeign
 
 ###### Art. 20 Dumping
 
-Stellt ein EFTA-Staat im Handel mit Jordanien Dumping-Praktiken im Sinne von Artikel VI des GATT 1994 fest oder stellt Jordanien entsprechende Dumping-Praktiken im Handel mit einem EFTA-Staat fest, kann die betroffene Partei im Einklang mit dem WTO-Übereinkommen zur Durchführung des Artikels VI des GATT 1994[^8] und dem Verfahren nach Artikel 25 geeignete Massnahmen gegen diese Praktiken treffen.
+Stellt ein EFTA-Staat im Handel mit Jordanien Dumping-Praktiken im Sinne von Artikel VI des GATT 1994 fest oder stellt Jordanien entsprechende Dumping-Praktiken im Handel mit einem EFTA-Staat fest, kann die betroffene Partei im Einklang mit dem WTO-Übereinkommen zur Durchführung des Artikels VI des GATT 1994[^7] und dem Verfahren nach Artikel 25 geeignete Massnahmen gegen diese Praktiken treffen.
 
 ###### Art. 21 Dringlichkeitsmassnahmen für Einfuhren bestimmter Erzeugnisse
 
-Nimmt die Erhöhung der Einfuhren eines Erzeugnisses ein derartiges Ausmass an und erfolgen diese erhöhten Einfuhren zu Bedingungen, welche
+Nimmt die Erhöhung der Einfuhren eines Erzeugnisses ein derartiges Ausmass an und erfolgen diese erhöhten Einfuhren zu Bedingungen, welche:
 
 - (a) die einheimischen Produzenten gleichartiger oder mit diesen in direktem Wettbewerb stehender Erzeugnisse im gesamten oder in einem Teil des Gebiets einer Partei schwer wiegend schädigen oder zu schädigen drohen oder
 - (b) ernste Störungen in einem Wirtschaftszweig bewirken oder zu bewirken drohen,
@@ -243,7 +245,7 @@ und wenn der ausführenden Partei in den erwähnten Situationen ernste Schwierig
 
 <sup>1.</sup> Die Parteien bemühen sich, restriktive Massnahmen aus Zahlungsbilanzgründen zu vermeiden.
 
-<sup>2.</sup> Befindet sich eine Partei in ernsthaften Zahlungsbilanzschwierigkeiten oder ist sie unmittelbar davon bedroht, so kann sie im Einklang mit den im GATT 1994 und in der Vereinbarung über Zahlungsbilanzbestimmungen des GATT 1994[^9] festgelegten Bedingungen zeitlich begrenzte und nicht diskriminierende Handelsbeschränkungen einführen, die nicht über das für die Sanierung der Zahlungsbilanzsituation erforderliche Mass hinausgehen. Preisbezogene Massnahmen sind dabei vorzuziehen; diese sind bei Verbesserung der Zahlungsbilanz schrittweise zu lockern und aufzuheben, wenn die Umstände ihre Aufrechterhaltung nicht mehr rechtfertigen. Der EFTA-Staat oder Jordanien, je nach Fall, unterrichtet die anderen Parteien und den Gemischten Ausschuss unverzüglich über solche Massnahmen, wenn möglich vor deren Einführung, und legt einen Zeitplan für deren Aufhebung vor. Auf Gesuch einer Partei prüft der Gemischte Ausschuss die Notwendigkeit der Beibehaltung der getroffenen Massnahmen.
+<sup>2.</sup> Befindet sich eine Partei in ernsthaften Zahlungsbilanzschwierigkeiten oder ist sie unmittelbar davon bedroht, so kann sie im Einklang mit den im GATT 1994 und in der Vereinbarung über Zahlungsbilanzbestimmungen des GATT 1994[^8] festgelegten Bedingungen zeitlich begrenzte und nicht diskriminierende Handelsbeschränkungen einführen, die nicht über das für die Sanierung der Zahlungsbilanzsituation erforderliche Mass hinausgehen. Preisbezogene Massnahmen sind dabei vorzuziehen; diese sind bei Verbesserung der Zahlungsbilanz schrittweise zu lockern und aufzuheben, wenn die Umstände ihre Aufrechterhaltung nicht mehr rechtfertigen. Der EFTA-Staat oder Jordanien, je nach Fall, unterrichtet die anderen Parteien und den Gemischten Ausschuss unverzüglich über solche Massnahmen, wenn möglich vor deren Einführung, und legt einen Zeitplan für deren Aufhebung vor. Auf Gesuch einer Partei prüft der Gemischte Ausschuss die Notwendigkeit der Beibehaltung der getroffenen Massnahmen.
 
 ###### Art. 25 Verfahren bei der Anwendung von Schutzmassnahmen
 
@@ -392,7 +394,7 @@ Verständigungsprotokoll
 
 # Zu Art. 17Schutz des geistigen Eigentums
 
-2. Gemäss EWR-Abkommen erfüllen die EFTA-Staaten in ihrer Gesetzgebung die materiellen Bestimmungen des Europäischen Patentübereinkommens vom 5. Oktober 1973[^10]. Island und Norwegen gehen davon aus, dass die Pflichten gemäss Artikel 17 (Schutz des geistigen Eigentums) sich in der Substanz nicht von den Pflichten gemäss EWR-Vertrag unterscheiden.
+2. Gemäss EWR-Abkommen erfüllen die EFTA-Staaten in ihrer Gesetzgebung die materiellen Bestimmungen des Europäischen Patentübereinkommens vom 5. Oktober 1973[^9]. Island und Norwegen gehen davon aus, dass die Pflichten gemäss Artikel 17 (Schutz des geistigen Eigentums) sich in der Substanz nicht von den Pflichten gemäss EWR-Vertrag unterscheiden.
 
 # Zu Protokoll B
 
@@ -404,7 +406,7 @@ Verständigungsprotokoll
 
 (Es folgen die Unterschriften)
 
-# Liste der Anhänge[^11]
+# Liste der Anhänge[^10]
 
 |  | **Record of understanding – Verständigungsprotokoll** |
 |---|---|
@@ -434,8 +436,9 @@ Verständigungsprotokoll
 |  | Annex V to Protocol B – Participating countries or territories |
 | **Protocol C** | Monopolies not adjusted in accordance with article 11 |
 | **Protocol D** | Referred to in Article 35 – Territorial application |
-| ***Joint Commi******t******tee Decisions*** |  |
-| No 3-12 | Amendements to Protocol B |
+| ***Joint Committee Decisions*** |  |
+| No 1-25 | Amendment to Protocol B |
+| No 3-12 | Amendment to Protocol B |
 | No 2-12 | Amending Annex III |
 | No 1-12 | Amending Annex II |
 | No 1-06 | Amendments to Protocol B |
@@ -444,7 +447,7 @@ Verständigungsprotokoll
 | No 2-04 | Establishment of a Sub-Committee on customs and origin matters |
 | No 1-04 | Rules of procedure Joint Committee |
 
-## Geltungsbereich am 26. August 2003
+Geltungsbereich am 26. August 2003
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -454,14 +457,13 @@ Verständigungsprotokoll
 | Norwegen | 17. Januar | 2002 | 1. September | 2002 |
 | Schweiz | 6. Juni | 2002 | 1. September | 2002 |
 
-[^1]: Übersetzung des englischen Originaltextes.
-[^2]: Art. 1 Abs. 1 Bst. a des BB vom 14. März 2002 (AS 2003 3891)
-[^3]: SR 0.632.20
-[^4]: SR 0.632.11
-[^5]: SR 0.632.231.422
-[^6]: SR 0.632.20 Anhang 1.C
-[^7]: SR 0.632.20 Anhang 1A.13
-[^8]: SR 0.632.20 Anhang 1A.8
-[^9]: SR 0.632.20 Anhang 1A.1c
-[^10]: SR 0.232.142.2
-[^11]: Diese Dokumente (teilweise publiziert in AS 2003 3893) werden (mit Ausnahme des Verständigungsprotokolls) weder in der AS noch der SR veröffentlicht (siehe AS 2010 5433, 2013 2715 2717 2829). Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse: www.efta.int/free-trade/free-trade-agreements/jordan/jcds.aspx
+[^1]: Art. 1 Abs. 1 Bst. a des BB vom 14. März 2002 (AS 2003 3891)
+[^2]: SR 0.632.20
+[^3]: SR 0.632.11
+[^4]: SR 0.632.231.422
+[^5]: SR 0.632.20 Anhang 1C
+[^6]: SR 0.632.20 Anhang 1A.13
+[^7]: SR 0.632.20 Anhang 1A.8
+[^8]: SR 0.632.20 Anhang 1A.1c
+[^9]: SR 0.232.142.2
+[^10]: Diese Dokumente (teilweise publiziert in AS 2003 3893) werden (mit Ausnahme des Verständigungsprotokolls) weder in der AS noch der SR veröffentlicht (siehe AS 2010 5433; 2013 2715, 2717, 2829; 2025 849). Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse: www.efta.int/free-trade/free-trade-agreements/jordan/ .
