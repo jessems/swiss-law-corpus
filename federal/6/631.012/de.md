@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20260101-de-xml-1.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20260201/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20260201-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EFD <br>über Zollerleichterungen für Waren <br>je nach Verwendu
 
 (Zollerleichterungsverordnung, ZEV)
 
-vom 4. April 2007 (Stand am 1. Januar 2026)
+vom 4. April 2007 (Stand am 1. Februar 2026)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -381,7 +381,7 @@ Anhang 1
 | 1008. 30 20 | Kanariensaat | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
 | 1008. 40 29 | Fonio (*Digitaria* spp.) | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 5.00 |
 | 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 5.00 |
-| 1008. 60 39 | Triticale | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 5.00 |
+| 1008. 60 39 | Triticale | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 5.50 |
 | 1008. 90 27 | Anderes Getreide | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 5.00 |
 | 1101. 00 43 | Dinkelmehl | zur industriellen Herstellung von Stärke, Kleber und Glukose | —.75 |
 | 1101. 00 48 | Weizenmehl | zur industriellen Herstellung von Stärke, Kleber und Glukose | —.75 |
