@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/258297/fr"
+version: "2026-02-01"
+source: "https://www.lexfind.ch/tolv/259037/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -459,7 +459,8 @@ administratif. Une convention en attribue la responsabilité et la gestion à
 l'Ordre des avocats jurassiens et le chef du département auquel le Service
 des contributions est rattaché en assume la surveillance.
 SECTION 7 : Contrôle des finances
-Statut
+Statut et
+attributions23)
 
 1 Le Contrôle des finances est un service autonome et
 Art. 36
@@ -470,65 +471,14 @@ Il est responsable devant le Parlement et rend compte de son travail
 devant la commission parlementaire de gestion et des finances.
 3
 
-Il est organisé et exerce son activité conformément à la loi sur les
-finances cantonales3).
-Surveillance
+L'organisation, les attributions et le fonctionnement du Contrôle des
+finances sont fixés par la loi sur le Contrôle des finances3).23)
+Siège
 
-Art. 37 1 En tant qu'organe spécialisé de la surveillance financière, le
-Contrôle des finances est à disposition :
-a) du Parlement, pour l'exercice de sa haute surveillance sur le
-Gouvernement, l'administration et les tribunaux;
-b) du Gouvernement et des départements pour les contrôles courants des
-unités administratives, ainsi que des établissements autonomes ou non
-autonomes, pour autant que la loi n'en décide pas autrement.
-2 La surveillance du Contrôle des finances s'étend :
-
-a) aux départements et subdivisions de l'administration, ainsi qu'aux
-tribunaux;
-b) aux établissements autonomes et non autonomes sous réserve de
-dispositions légales particulières;
-c) aux institutions auxquelles les pouvoirs publics ont délégué une tâche
-publique, fourni une aide financière ou participé financièrement, sous
-réserve des dispositions légales ou contractuelles différentes.
-Attributions
-
-Art. 38 Le Contrôle des finances a les attributions suivantes :
-a) examen courant de l'ensemble de la comptabilité à tous les stades de
-son exécution, y compris le bouclement des comptes sous les angles
-juridique, comptable et économique;
-b) contrôle des livres tenus par les départements et les unités
-administratives;
-c) contrôle des valeurs du patrimoine et des inventaires;
-9
-
-172.111
-d) contrôle de l'efficacité des offices de révision propres à certains
-organismes et coordination des activités de contrôle;
-e) examen des comptes de constructions;
-f) contrôle des taxations fiscales;
-g) participation à l'élaboration de prescriptions sur le contrôle, la révision,
-la comptabilité, le service des paiements et la tenue des inventaires;
-h) rédaction de rapports sur des questions particulières à la gestion
-financière, selon les mandats spéciaux de la commission de gestion et
-des finances;
-i) examen de l'organisation et des méthodes de travail des services;
-j) rédaction d'un rapport annuel au Gouvernement à l'intention du
-Parlement;
-k) participation aux délibérations sur les finances, le budget, les plans
-financiers, les comptes de l'Etat et l'octroi de crédits isolés;
-l) collaboration avec le délégué aux affaires communales dans la tenue
-de la comptabilité et de la caisse des communes;
-m) toute autre attribution conférée par la législation, en particulier la loi sur
-les finances cantonales3).
-Liaison avec la
-commission
-de gestion et
-des finances
-
-Art. 39 Le Contrôle des finances exerce ses activités en relation avec la
-commission de gestion et des finances.
-
+Art. 3723) Le Contrôle des finances a son siège à Moutier.
+Art. 38 et 3924)
 SECTION 8 : Office de la culture
+
 Attributions
 
 Art. 40 L'Office de la culture a les attributions suivantes :
@@ -548,16 +498,18 @@ h) soutien à la création artistique, à la recherche et à l'animation;
 i) contribution à la diffusion du patrimoine culturel jurassien;
 j) constitution d'une documentation relative à la création artistique dans le
 Jura;
-k) collaboration et échanges culturels interjurassiens dans le but de
-concrétiser une promotion culturelle commune et de favoriser la
-création d'une institution commune interjurassienne;
-10
+
+9
 
 172.111
+k)
+
+collaboration et échanges culturels interjurassiens dans le but de
+concrétiser une promotion culturelle commune et de favoriser la
+création d'une institution commune interjurassienne;
 l)
 contribution aux échanges culturels;
-8)
-m) conservation, acquisition et mise en valeur des collections de
+m)8) conservation, acquisition et mise en valeur des collections de
 sciences naturelles à des fins de formation, de recherche et
 d'animation;
 n)
@@ -605,13 +557,12 @@ suivantes :
 a) la Section de l'aménagement du territoire;
 b) la Section des permis de construire;
 c) la Section du cadastre et de la géoinformation;
-d) la Section de la mobilité et des transports;
-e) la Section de l'énergie.
 
-11
+10
 
 172.111
-
+d) la Section de la mobilité et des transports;
+e) la Section de l'énergie.
 Section de
 l'aménagement
 du territoire
@@ -670,13 +621,12 @@ Art. 49 La Section de l'énergie a les attributions suivantes :
 a) suivi de la mise en œuvre des objectifs de la politique énergétique
 cantonale;
 b) collaboration avec l'ensemble des acteurs de la politique énergétique;
-c) accompagnement des projets de production d'énergie indigène;
-d) toute autre attribution conférée par la législation.
 
-12
+11
 
 172.111
-
+c) accompagnement des projets de production d'énergie indigène;
+d) toute autre attribution conférée par la législation.
 Commissions
 
 Art. 50 Au Service du développement territorial sont adjointes :
@@ -720,12 +670,13 @@ g) mesures visant à soutenir le développement du tourisme et traitement
 des affaires y relatives;
 h) en collaboration avec le département auquel il est rattaché, conciliation
 et arbitrage dans les conflits sociaux;
+
+12
+
+172.111
 i) exécution des législations sur le travail (inspection, médecine et
 hygiène du travail), sur les activités économiques (inspection), sur les
 poids et les mesures (inspection) et sur l'assurance-chômage;
-13
-
-172.111
 j) veiller, en collaboration avec les communes, à l'équipement et à
 l'organisation des zones d'activités;
 k) préavis sur les conventions collectives de travail;
@@ -768,18 +719,19 @@ i) sauvegarde des intérêts de l'élevage du bétail;
 j) collaboration avec l’Office de l’environnement;
 k) toute autre attribution conférée par la législation.
 
+13
+
+172.111
+
 Commissions
 
 Art. 55 Au Service de l'économie rurale sont adjointes :
 a) la commission des crédits agricoles;
 b) les commissions d'experts.
-14
-
-172.111
-
 SECTION 13: …9)
 Art. 56 et 579)
 SECTION 14 : Service de l'enseignement
+
 Attributions
 
 Art. 58 Le Service de l'enseignement a les attributions suivantes :
@@ -813,18 +765,25 @@ conférences
 Art. 59 Au Service de l'enseignement sont adjoints :
 a) le Conseil scolaire;
 b) la commission de l’enseignement;
-c) la commission de coordination des mesures de pédagogie
+c) la commission de coordination
 compensatoire;
+
+des
+
+mesures
+
+de
+
+pédagogie
+
+14
+
+172.111
 d) …9);
 e) la commission consultative pour la scolarisation des enfants de
 migrants;
 f) les conférences des directeurs des cercles scolaires primaires et
 secondaires.
-
-15
-
-172.111
-
 SECTION 15 : Office de l'environnement
 Attributions
 
@@ -872,7 +831,7 @@ c) collaboration à la planification et à la surveillance des travaux forestier
 d) collaboration à la surveillance des mesures subventionnées;
 e) participation à l'aménagement forestier;
 
-16
+15
 
 172.111
 f) collaboration à l'exercice de la police forestière;
@@ -921,7 +880,7 @@ et continue;
 m) assurer le suivi et le développement de la formation continue;
 n) toute autre attribution conférée par la législation.
 
-17
+16
 
 172.111
 
@@ -985,7 +944,7 @@ a) élaboration, en collaboration avec le Service juridique, de la législation
 qui relève de ses attributions;
 b) conception, rédaction et diffusion des informations relatives à l'activité
 gouvernementale et administrative;
-18
+17
 
 172.111
 c) organisation des conférences de presse relatives à l'activité du
@@ -1035,7 +994,7 @@ Le Service des infrastructures comprend les subdivisions
 suivantes :
 a) la Section des bâtiments et des domaines;
 b) la Section des constructions routières;
-19
+18
 
 172.111
 c)
@@ -1098,7 +1057,7 @@ Art. 75 Le Service juridique a les attributions suivantes :
 a) élaboration de la législation en collaboration avec les autorités et
 organes intéressés;
 
-20
+19
 
 172.111
 b) préparation de la publication des lois, décrets, ordonnances, arrêtés,
@@ -1148,7 +1107,7 @@ d) orientation professionnelle au service des élèves, des jeunes et des
 adultes;
 e) toute autre attribution conférée par la législation.
 
-21
+20
 
 172.111
 
@@ -1201,7 +1160,7 @@ g) police de la circulation;
 h) police judiciaire;
 i) toute autre attribution conférée par la législation.
 
-22
+21
 
 172.111
 
@@ -1253,7 +1212,7 @@ b) commandement d'arrondissement;
 c) administration de la taxe d'exemption de l'obligation de servir;
 d) toute autre attribution conférée par la législation.
 
-23
+22
 
 172.111
 3 Elle a son siège à Alle.
@@ -1303,7 +1262,7 @@ Art. 8821) 1 Un Office des poursuites et faillites est tenu pour l'ensemble du
 territoire cantonal.
 2 L'Office est dirigé par un préposé.
 
-24
+23
 
 172.111
 3 Il a son siège à Porrentruy.
@@ -1354,7 +1313,7 @@ assume la tenue du registre foncier et du registre du commerce. Il est
 dirigé par le conservateur du registre foncier qui exerce aussi la fonction de
 préposé du registre du commerce.
 
-25
+24
 
 172.111
 2 Le
@@ -1416,7 +1375,7 @@ construction
 et
 d'aménagement
 d'établissements hospitaliers et d'autres institutions de soins;
-26
+25
 
 172.111
 f) secrétariat du médecin cantonal et du pharmacien cantonal;
@@ -1470,7 +1429,7 @@ santé publique
 Art. 9717) Le Conseil de la santé publique est adjoint au Service de la
 santé publique.
 
-27
+26
 
 172.111
 
@@ -1518,7 +1477,7 @@ f) gestion des liquidités, des débiteurs et des fournisseurs;
 g) contrôle budgétaire;
 h) toute autre attribution conférée par la législation.
 
-28
+27
 
 172.111
 
@@ -1562,7 +1521,7 @@ prévu à
 l'article 30, alinéa 2, de la loi d'organisation du Gouvernement et de
 l'administration cantonale1).
 
-29
+28
 
 172.111
 
@@ -1616,9 +1575,9 @@ Le secrétaire : Jean-Baptiste Maître
 
 RSJU 172.11
 RSJU 175.1
-RSJU 611
+RSJU 613
 
-30
+29
 
 172.111
 
@@ -1655,10 +1614,10 @@ des poursuites et faillites, en vigueur depuis le 1er juillet 2025
 22) Abrogée par l'article 11 de la loi du 24 septembre 2025 sur la coopération au
 développement et l'aide humanitaire (RSJU 971.1), en vigueur depuis le 1er janvier
 2026
+23) Nouvelle teneur selon l'article 28, alinéa 1, de la loi du 29 octobre 2025 sur le Contrôle
+des finances (LCFi), en vigueur depuis le 1er février 2026 (RSJU 613)
+24) Abrogés par l'article 28, alinéa 1, de la loi du 29 octobre 2025 sur le Contrôle des
+finances (LCFi), en vigueur depuis le 1er février 2026 (RSJU 613)
 5)
 
-31
-
-172.111
-
-32
+30
