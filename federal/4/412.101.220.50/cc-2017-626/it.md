@@ -4,8 +4,8 @@ sr: "412.101.220.50"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/626"
 title: "Ordinanza della SEFRI sulla formazione del 12 ottobre 2017 professionale di base. Meccanica di manutenzione per automobili/Meccanico di manutenzione per automobili con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/626/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2017-626-20240401-it-xml-7.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/626/20260201/it/xml/fedlex-data-admin-ch-eli-cc-2017-626-20260201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base<br>Meccanica di manutenzione per automobili/ <br>Meccanico di manutenzione per automobili<br>con attestato federale di capacità (AFC)
 
-del 12 ottobre 2017 (Stato 1° aprile 2024)
+del 12 ottobre 2017 (Stato 1° febbraio 2026)
 
 | 46324 | Meccanica/Meccanico di manutenzione per automobili AFC Automobil-Fachfrau EFZ/Automobil-Fachmann EFZ Mécanicienne en maintenance d’automobiles CFC/<br>Mécanicien en maintenance d’automobiles CFC |
 |---|---|
 | 46325 | Veicoli leggeri |
-| 46326 | Veicoli utilitari |
+| 46326[^1] | Veicoli commerciali |
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla protezione die giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione professionale (OFPr);<br>visto l’articolo 4*a* capoverso 1[^4] dell’ordinanza del 28 settembre 2007[^5] sulla protezione die giovani lavoratori (OLL 5),
 
 ordina:
 
@@ -45,7 +45,7 @@ I meccanici di manutenzione per automobili di livello AFC svolgono in particolar
 La formazione di meccanico di manutenzione per automobili di livello AFC prevede i seguenti indirizzi professionali:
 
 - a. veicoli leggeri;
-- b. veicoli utilitari.
+- b.[^6] veicoli commerciali.
 
 <sup>3</sup> L’indirizzo professionale è riportato nel contratto di tirocinio prima dell’inizio della formazione professionale di base.
 
@@ -100,7 +100,9 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
   - 4. riparare la rete elettrica e l’impianto di illuminazione,
   - 5. riparare i sottosistemi del motore,
   - 6. riparare i componenti del gruppo propulsore,
-  - 7. riparare i sistemi di comfort e di sicurezza.
+  - 7. riparare i sistemi di comfort e di sicurezza,
+  - 8.[^7] riparare i sistemi di assistenza alla guida e di infotainment,
+  - 9.[^8] riparare i sistemi di propulsione elettrici e ibridi.
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
@@ -112,11 +114,11 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^5] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^9] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
-<sup>6</sup> Per l’impiego di sostanze e preparati ai sensi dell’ordinanza del 18 maggio 2005<sup>[^6]</sup> sulla riduzione dei rischi inerenti ai prodotti chimici sono adottate misure particolari.
+<sup>6</sup> Per l’impiego di sostanze e preparati ai sensi dell’ordinanza del 18 maggio 2005<sup>[^10]</sup> sulla riduzione dei rischi inerenti ai prodotti chimici sono adottate misure particolari.
 
 # Sezione 4: Durata della formazione in ciascun luogo di formazione e lingua d’insegnamento
 
@@ -142,7 +144,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l*’*ordinanza della SEFRI del 9 aprile 2025[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.[^12]
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -177,7 +179,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8], emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^13], emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
 
 <sup>2</sup>
 
@@ -190,34 +192,38 @@ Il piano di formazione:
   - 3. il livello richiesto per la professione;
 - b. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente;
 - c. determina quali competenze operative sono trasmesse e apprese in ciascun luogo di formazione;
-- d. precisa le capacità e le conoscenze richieste per l’impiego di sostanze e preparati secondo l’ordinanza del DATEC del 28 giugno 2005[^9] concernente l’autorizzazione speciale per l’utilizzazione di prodotti refrigeranti.
+- d. precisa le capacità e le conoscenze richieste per l’impiego di sostanze e preparati secondo l’ordinanza del DATEC del 28 giugno 2005[^14] concernente l’autorizzazione speciale per l’utilizzazione di prodotti refrigeranti.
 
 <sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione delle fonti.
 
 # Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda
 
-###### Art. 10 Requisiti professionali richiesti ai formatori
+###### Art. 10[^15] Requisiti professionali richiesti ai formatori
+
+<sup>1</sup>
 
 Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:
 
-- a. attestato federale di capacità meccanico di manutenzione per automobili AFC con almeno tre anni di esperienza nel campo d’insegnamento e modulo didattico dell’Unione professionale svizzera dell’automobile (UPSA) con diploma;
-- b. attestato federale di capacità di meccatronico d’automobili AFC con almeno tre anni di esperienza professionale nel campo d’insegnamento e modulo didattico UPSA con diploma;
-- c. riparatore di autoveicoli qualificato con almeno cinque anni di esperienza professionale nel campo d’insegnamento e modulo didattico UPSA con diploma;
-- d. meccanico d’automobili qualificato con almeno tre anni di esperienza professionale nel campo d’insegnamento e modulo didattico UPSA con diploma;
-- e. elettricista-elettronico per autoveicoli qualificato con almeno tre anni di esperienza professionale nel campo d’insegnamento e modulo didattico UPSA con diploma;
-- f. titolo della formazione professionale superiore in ambito pertinente.
+- a. attestato federale di capacità di meccanico di manutenzione per automobili AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
+- b. attestato federale di capacità di meccatronico d’automobili AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
+- c. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività del meccanico di manutenzione per automobili AFC o del meccatronico d’automobili AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
+- d. titolo della formazione professionale superiore in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento;
+
+<sup>2</sup> Oltre alle qualifiche di cui al capoverso 1, i formatori hanno conseguito l’attestato di un modulo didattico dell’Unione professionale svizzera dell’automobile (UPSA).
 
 ###### Art. 11 Numero massimo di persone in formazione in azienda
 
-<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
+<sup>1</sup> Nelle aziende che impiegano un formatore all’80 per cento o due formatori ciascuno almeno al 50 per cento può svolgere il tirocinio una persona in formazione.[^16]
 
-<sup>2</sup> Per ogni altro specialista impiegato al 100 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
+<sup>2</sup> Per ogni altro specialista impiegato all’80 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 50 per cento può svolgere il tirocinio una persona in formazione in più.[^17]
 
 <sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità, di un certificato federale di formazione pratica o di una qualifica equivalente nel campo della persona in formazione.
 
 <sup>4</sup> Nelle aziende che possono impiegare soltanto una persona in formazione una seconda persona può iniziare il tirocinio quando la prima inizia l’ultimo anno della formazione professionale di base.
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare un numero maggiore di persone in formazione nelle aziende che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
+
+<sup>6</sup> L’azienda pianifica gli orari lavorativi dei formatori e degli specialisti affinché, durante la pratica professionale, la persona in formazione possa essere seguita da un formatore o da uno specialista.[^18]
 
 # Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni
 
@@ -299,7 +305,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 4 | Verifica e riparazione di sistemi | 60 min. |  | 20 % |
 | 5 | Campi di competenze operative 1-4 combinati (colloquio professionale) |  | 45 min. | 20 % |
 
-- c. «cultura generale». A questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c.[^19] «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^20] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -342,7 +348,7 @@ Per il calcolo della nota complessiva valgono le note sottoelencate con la ponde
 
 <sup>3</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente l’insegnamento delle conoscenze professionali, resta valida la nota conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento delle conoscenze professionali, per il calcolo della nota dei luoghi di formazione fanno stato soltanto le nuove note.
 
-<sup>4</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato soltanto le nuove note.[^11]
+<sup>4</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato soltanto le nuove note.[^21]
 
 ###### Art. 21 Qualifiche acquisite al di fuori di un ciclo di formazione regolamentato (caso particolare)
 
@@ -361,6 +367,8 @@ In questo caso, per il calcolo della nota complessiva valgono le note sottoelenc
 ###### Art. 22
 
 <sup>1</sup> Chi ha superato la procedura di qualificazione consegue l’attestato federale di capacità (AFC).
+
+<sup>2bis</sup> L’attestato federale di capacità riporta l’indirizzo professionale.[^22]
 
 <sup>2</sup> L’attestato federale di capacità conferisce il diritto di avvalersi del titolo legalmente protetto di «meccanica di manutenzione per automobili AFC»/«meccanico di manutenzione per automobili AFC».
 
@@ -422,31 +430,43 @@ Essa svolge in particolare i seguenti compiti:
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 20 dicembre 2006[^12] sulla formazione professionale di base Meccanica di manutenzione per automobili/Meccanico di manutenzione per automobili con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 20 dicembre 2006[^23] sulla formazione professionale di base Meccanica di manutenzione per automobili/Meccanico di manutenzione per automobili con attestato federale di capacità (AFC) è abrogata.
 
-###### Art. 26 Disposizioni transitorie e prima applicazione di singole disposizioni
+###### Art. 26[^24] Disposizioni transitorie della modifica del 7 novembre 2025 e prima applicazione di singole disposizioni
 
-<sup>1</sup> Le persone che hanno iniziato la formazione di meccanico di manutenzione per automobili prima del 1° gennaio 2018 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2022.
+<sup>1</sup> Le competenze operative di cui all’articolo 4 lettera d numeri 8 e 9 della modifica del 7 novembre 2025 sono valutate nella procedura di qualificazione con esame finale per meccanico di manutenzione per automobili AFC a partire dal 1° gennaio 2029.
 
-<sup>2</sup> I candidati che ripetono la procedura di qualificazione con esame finale per meccanico di manutenzione per automobili entro il 31 dicembre 2022 sono valutati in base al diritto anteriore. I candidati che presentano un’apposita richiesta scritta sono valutati in base al nuovo diritto.
+<sup>2</sup> Le persone che hanno iniziato la formazione di meccanico di manutenzione per automobili AFC prima dell’entrata in vigore della modifica del 7 novembre 2025 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2030.
 
-<sup>3</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 16–22) si applicano dal 1° gennaio 2021.
+<sup>3</sup> Le persone che, dopo l’entrata in vigore della modifica del 7 novembre 2025, iniziano una formazione abbreviata la svolgono e la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2030.
 
-<sup>4</sup> I formatori di cui all’articolo 10 lettere a–e devono aver conseguito il diploma del modulo didattico UPSA entro il 31 dicembre 2020.
+<sup>4</sup> I candidati che hanno portato a termine la procedura di qualificazione con esame finale per meccanico di manutenzione per automobili AFC in base al diritto anteriore e che la ripetono entro il 31 dicembre 2030 sono valutati in base al diritto anteriore.
 
 ###### Art. 27 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2018.
 
-[^1]: RS 412.10
-[^2]: RS 412.101
-[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
-[^4]: RS 822.115
-[^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
-[^6]: RS 814.81
-[^7]: RS 412.101.241
-[^8]: Il piano di formazione del 12 ott. 2017 relativo all’O della SEFRI sulla formazione professionale di base Meccanica di manutenzione per automobili/Meccanico di manutenzione per automobili con attestato federale di capacità (AFC) è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professione A–Z
-[^9]: RS 814.812.38
-[^10]: RS 412.101.241
-[^11]: La correzione del 19 ott. 2022 concerne soltanto il testo francese (RU 2022 593).
-[^12]: [RU 2007 723]
+[^1]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 742).
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^5]: RS 822.115
+[^6]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 742).
+[^7]: Introdotto dalla cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 742).
+[^8]: Introdotto dalla cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 742).
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^10]: RS 814.81
+[^11]: RS 412.101.241
+[^12]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 742).
+[^13]: Il piano di formazione del 12 ott. 2017 relativo all’O della SEFRI sulla formazione professionale di base Meccanica di manutenzione per automobili/Meccanico di manutenzione per automobili con attestato federale di capacità (AFC) è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professione A–Z
+[^14]: RS 814.812.38
+[^15]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 742).
+[^16]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 742).
+[^17]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 742).
+[^18]: Introdotto dalla cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 742).
+[^19]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 742).
+[^20]: RS 412.101.241
+[^21]: La correzione del 19 ott. 2022 concerne soltanto il testo francese (RU 2022 593).
+[^22]: Introdotto dalla cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 742).
+[^23]: [RU 2007 723]
+[^24]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 742).
