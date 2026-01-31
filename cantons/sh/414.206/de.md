@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "414.206"
 title: "Verordnung des Hochschulrates betreffend Eignungsabklärung und Leistungsbeurteilung im Leistungsbereich Ausbildung an der Pädagogischen Hochschule Schaffhausen"
 lang: "de"
-version: "2025-09-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/414.206/versions/2005/show_as_json"
+version: "2026-02-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/414.206/versions/2071/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32859"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Hochschulrates betreffend Eignungsabklärung und Leistungsbeurtei
 
 (Prüfungsverordnung)
 
-Vom 01.09.2025 (Stand 01.09.2025)
+Vom 01.09.2025 (Stand 01.02.2026)
 
 Der Hochschulrat der Pädagogischen Hochschule Schaffhausen,
 
@@ -43,7 +43,9 @@ beschliesst:
 
 <sup>2</sup> Die berufsrelevanten überfachlichen Kompetenzen werden durch eine Eignungsabklärung insbesondere im Rahmen der berufspraktischen Ausbildung überprüft.
 
-<sup>3</sup> Die Einzelheiten der Eignungsabklärung sowie der erweiterten Eignungsabklärung werden durch die Prorektorin bzw. den Prorektor Ausbildung geregelt.
+<sup>3</sup> Auf Verlangen haben die Studierenden eine ärztliche Bescheinigung betreffend die Berufseignung und/oder einen aktuellen Strafregisterauszug beizubringen. \*
+
+<sup>4</sup> Die Einzelheiten der Eignungsabklärung sowie der erweiterten Eignungsabklärung werden durch die Prorektorin bzw. den Prorektor Ausbildung geregelt. \*
 
 ###### § 3 Verfahren der Eignungsabklärung
 
@@ -65,7 +67,7 @@ beschliesst:
 
 ###### § 5 Entscheid
 
-<sup>1</sup> Kann die Berufseignung durch die Mentorin bzw. den Mentor gemäss § 3 Abs. 3 dieser Verordnung oder durch das Verfahren der erweiterten Eignungsabklärung gemäss § 4 dieser Verordnung festgestellt werden, so teilt dies die Mentorin bzw. der Mentor der bzw. dem Studierenden schriftlich mit. Der Entscheid wird mit den Unterlagen und Befunden, die während der Eignungsabklärung und allenfalls der erweiterten Eignungsabklärung erhoben worden sind, dokumentiert und begründet. Er wird der Prorektorin bzw. dem Prorektorin Ausbildung mitgeteilt.
+<sup>1</sup> Kann die Berufseignung durch die Mentorin bzw. den Mentor gemäss § 3 Abs. 3 dieser Verordnung oder durch das Verfahren der erweiterten Eignungsabklärung gemäss § 4 dieser Verordnung festgestellt werden, so teilt dies die Mentorin bzw. der Mentor der bzw. dem Studierenden schriftlich mit. Der Entscheid wird mit den Unterlagen und Befunden, die während der Eignungsabklärung und allenfalls der erweiterten Eignungsabklärung erhoben worden sind, dokumentiert und begründet. Er wird der Prorektorin bzw. dem Prorektor Ausbildung mitgeteilt. \*
 
 <sup>2</sup> Bei eindeutigem Fehlen der Berufseignung wird die bzw. der Studierende vom Studium ausgeschlossen und während einer Karenzfrist von zwei Jahren nicht zum Studium zugelassen. Der Ausschluss wird durch die Hochschulleitung verfügt.
 
@@ -195,11 +197,17 @@ beschliesst:
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 01.09.2025 | 01.09.2025 | Erlass | Erstfassung | 2025-16 |
+| 15.01.2026 | 01.02.2026 | § 2 Abs. 3 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 2 Abs. 4 | eingefügt | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 5 Abs. 1 | geändert | 2026-01 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.09.2025 | 01.09.2025 | Erstfassung | 2025-16 |
+| § 2 Abs. 3 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 2 Abs. 4 | 15.01.2026 | 01.02.2026 | eingefügt | 2026-01 |
+| § 5 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
 
 [^1]: SHR 172.200
