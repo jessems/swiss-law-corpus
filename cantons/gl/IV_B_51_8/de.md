@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/51/8"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2025-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/8/versions/2521/show_as_json"
+version: "2026-02-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/8/versions/2622/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6888"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV B/51/8
 
 Reglement über die Berufsmaturität
 
-Vom 09.03.2015 (Stand 01.01.2025)
+Vom 09.03.2015 (Stand 01.02.2026)
 
 Die Berufsbildungskommission,
 
@@ -56,13 +56,13 @@ verordnet:
 
 <sup>1</sup> Die Prüfungsfächer werden je nach Ausrichtung der Berufsmaturität wie folgt gewichtet:
 
-| Fächer | Technik, Architektur und Life Sciences | Natur, Landschaft und Lebensmittel \* | Gesundheit und Soziales \* | Wirtschaft und Dienstleistungen (nur BM1) \* | Wirtschaft und Dienstleistungen (nur BM2) \* |
+| Fächer | Technik, Architektur und Life Sciences | Natur, Landschaft und Lebensmittel \* | Gesundheit und Soziales \* | Wirtschaft und Dienstleistungen \* | Gestaltung und Kunst \* |
 |---|---|---|---|---|---|
-| Mathematik | 2 | 2 | 2 \* | 2 |  |
+| Mathematik | 2 | 2 | 2 \* | 2 | 2 |
 | Deutsch | 1 | 1 | 1 | 1 | 1 |
 | Französisch |  | \* | 1 | 1 | 1 |
-| Englisch |  |  | \* |  | 1 |
-| Wirtschaft \* |  |  | \* |  | 1 |
+| Englisch |  |  | \* |  |  |
+| Wirtschaft \* |  |  | \* |  |  |
 
 ###### Art. 5 Zulassungsentscheid
 
@@ -71,6 +71,14 @@ verordnet:
 <sup>2</sup> … \*
 
 <sup>3</sup> Die bestandene Aufnahmeprüfung berechtigt zum Eintritt in den Berufsmaturitätsunterricht des kommenden oder des darauf folgenden Schuljahres.
+
+###### Art. 5a \* Semesterzeugnisse
+
+<sup>1</sup> Grober Betrug, Betrugsversuch oder andere grobe Verstösse in Prüfungen während des Semesters werden als «schlechte Leistung» mit der Note 1,0 bewertet.
+
+<sup>2</sup> Die Schulen erstellen nur dann eine Semesternote, wenn der Unterricht regelmässig besucht wurde sowie eine ausreichende Anzahl Prüfungen abgelegt wurde.
+
+<sup>3</sup> Die Berufsbildungskommission erlässt dazu in Rücksprache mit den Schulleitungen eine Weisung.
 
 ###### Art. 6 Berufsmaturitätsprüfung Teildispensationen \*
 
@@ -133,7 +141,7 @@ SBE 2015 05
 | 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Natur, Landschaft und Lebensmittel" | umbenannt | SBE 2017 05 |
 | 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Mathematik" / "Gesundheit und Soziales" | geändert | SBE 2017 05 |
 | 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Gesundheit und Soziales" | umbenannt | SBE 2017 05 |
-| 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Wirtschaft und Dienstleistungen (nur BM1)" | eingefügt | SBE 2017 05 |
+| 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Wirtschaft und Dienstleistungen" | eingefügt | SBE 2017 05 |
 | 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Wirtschaft und Dienstleistungen (nur BM2)" | eingefügt | SBE 2017 05 |
 | 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Französisch" / "Natur, Landschaft und Lebensmittel" | geändert | SBE 2017 05 |
 | 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Englisch" / "Gesundheit und Soziales" | geändert | SBE 2017 05 |
@@ -159,6 +167,10 @@ SBE 2015 05
 | 29.10.2024 | 01.01.2025 | Art. 11 Abs. 2 | geändert | SBE 2024 41 |
 | 29.10.2024 | 01.01.2025 | Art. 11 Abs. 3 | eingefügt | SBE 2024 41 |
 | 29.10.2024 | 01.01.2025 | Art. 11 Abs. 4 | eingefügt | SBE 2024 41 |
+| 04.11.2025 | 01.02.2026 | Art. 4 Abs. 1, Tabelle, "Wirtschaft und Dienstleistungen" | umbenannt | SBE 2026 02 |
+| 04.11.2025 | 01.02.2026 | Art. 4 Abs. 1, Tabelle, "Wirtschaft und Dienstleistungen (nur BM2)" | aufgehoben | SBE 2026 02 |
+| 04.11.2025 | 01.02.2026 | Art. 4 Abs. 1, Tabelle, "Gestaltung und Kunst" | eingefügt | SBE 2026 02 |
+| 04.11.2025 | 01.02.2026 | Art. 5a | eingefügt | SBE 2026 02 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -182,13 +194,17 @@ SBE 2015 05
 | Art. 4 Abs. 1, Tabelle, "Natur, Landschaft und Lebensmittel" | 07.03.2017 | 01.09.2017 | umbenannt | SBE 2017 05 |
 | Art. 4 Abs. 1, Tabelle, "Mathematik" / "Gesundheit und Soziales" | 07.03.2017 | 01.09.2017 | geändert | SBE 2017 05 |
 | Art. 4 Abs. 1, Tabelle, "Gesundheit und Soziales" | 07.03.2017 | 01.09.2017 | umbenannt | SBE 2017 05 |
-| Art. 4 Abs. 1, Tabelle, "Wirtschaft und Dienstleistungen (nur BM1)" | 07.03.2017 | 01.09.2017 | eingefügt | SBE 2017 05 |
+| Art. 4 Abs. 1, Tabelle, "Wirtschaft und Dienstleistungen" | 07.03.2017 | 01.09.2017 | eingefügt | SBE 2017 05 |
+| Art. 4 Abs. 1, Tabelle, "Wirtschaft und Dienstleistungen" | 04.11.2025 | 01.02.2026 | umbenannt | SBE 2026 02 |
 | Art. 4 Abs. 1, Tabelle, "Wirtschaft und Dienstleistungen (nur BM2)" | 07.03.2017 | 01.09.2017 | eingefügt | SBE 2017 05 |
+| Art. 4 Abs. 1, Tabelle, "Wirtschaft und Dienstleistungen (nur BM2)" | 04.11.2025 | 01.02.2026 | aufgehoben | SBE 2026 02 |
+| Art. 4 Abs. 1, Tabelle, "Gestaltung und Kunst" | 04.11.2025 | 01.02.2026 | eingefügt | SBE 2026 02 |
 | Art. 4 Abs. 1, Tabelle, "Französisch" / "Natur, Landschaft und Lebensmittel" | 07.03.2017 | 01.09.2017 | geändert | SBE 2017 05 |
 | Art. 4 Abs. 1, Tabelle, "Englisch" / "Gesundheit und Soziales" | 07.03.2017 | 01.09.2017 | geändert | SBE 2017 05 |
 | Art. 4 Abs. 1, Tabelle, "Wirtschaft" | 07.03.2017 | 01.09.2017 | umbenannt | SBE 2017 05 |
 | Art. 4 Abs. 1, Tabelle, "Wirtschaft" / "Gesundheit und Soziales" | 07.03.2017 | 01.09.2017 | geändert | SBE 2017 05 |
 | Art. 5 Abs. 2 | 11.11.2019 | 01.01.2020 | aufgehoben | SBE 2019 41 |
+| Art. 5a | 04.11.2025 | 01.02.2026 | eingefügt | SBE 2026 02 |
 | Art. 6 | 29.10.2024 | 01.01.2025 | Sachüberschrift geänd. | SBE 2024 41 |
 | Art. 6 Abs. 1 | 11.11.2019 | 01.01.2020 | geändert | SBE 2019 41 |
 | Art. 6 Abs. 1 | 29.10.2024 | 01.01.2025 | geändert | SBE 2024 41 |
