@@ -4,8 +4,8 @@ sr: "412.101.220.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/627"
 title: "Ordinanza della SEFRI del 12 ottobre 2017 sulla formazione professionale di base. Meccatronica d'automobili/Meccatronico d'automobili con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/627/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2017-627-20240401-it-xml-6.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/627/20260201/it/xml/fedlex-data-admin-ch-eli-cc-2017-627-20260201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Meccatronica d’automobili/Meccatronico d’automobili <br>con attestato federale di capacità (AFC)
 
-del 12 ottobre 2017 (Stato 1° aprile 2024)
+del 12 ottobre 2017 (Stato 1° febbraio 2026)
 
 | 46321 | Meccatronica d’automobili AFC/Meccatronico d’automobili AFC Automobil-Mechatronikerin EFZ/<br>Automobil-Mechatroniker EFZ Mécatronicienne d’automobiles CFC/<br>Mécatronicien d’automobiles CFC |
 |---|---|
 | 46322 | Veicoli leggeri |
-| 46323 | Veicoli utilitari |
+| 46323[^1] | Veicoli commerciali |
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla <br>protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione professionale (OFPr); <br>visto l’articolo 4*a* capoverso 1[^4] dell’ordinanza del 28 settembre 2007[^5] sulla <br>protezione dei giovani lavoratori (OLL 5),
 
 ordina:
 
@@ -46,7 +46,7 @@ I meccatronici d’automobili di livello AFC svolgono in particolare le attivit�
 La formazione di meccatronico d’automobili di livello AFC prevede i seguenti indirizzi professionali:
 
 - a. veicoli leggeri;
-- b. veicoli utilitari.
+- b.[^6] veicoli commerciali.
 
 <sup>3</sup> L’indirizzo professionale è riportato nel contratto di tirocinio prima dell’inizio della formazione professionale di base.
 
@@ -101,7 +101,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
   - 6. riparare i componenti del gruppo propulsore,
   - 7. riparare i sistemi di comfort e di sicurezza e i dispositivi ausiliari,
   - 8. riparare i sistemi di assistenza alla guida e di infotainment,
-  - 9. riparare i sistemi di trasmissione elettrici, ibridi e alternativi;
+  - 9.[^7] riparare i sistemi di propulsione elettrici e ibridi;
 - e.
   diagnosi di sistemi meccatronici:
   - 1. effettuare la diagnosi dell’autotelaio,
@@ -124,11 +124,11 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^5] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^8] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
-<sup>6</sup> Per l’impiego di sostanze e preparati ai sensi dell’ordinanza del 18 maggio 2005<sup>[^6]</sup> sulla riduzione dei rischi inerenti ai prodotti chimici sono adottate misure particolari.
+<sup>6</sup> Per l’impiego di sostanze e preparati ai sensi dell’ordinanza del 18 maggio 2005<sup>[^9]</sup> sulla riduzione dei rischi inerenti ai prodotti chimici sono adottate misure particolari.
 
 # Sezione 4: Durata della formazione in ciascun luogo di formazione e lingua d’insegnamento
 
@@ -144,7 +144,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 | Insegnamento | 1° anno | 2° anno | 3° anno | 4° anno | Totale |
 |---|---|---|---|---|---|
-| a. Conoscenze professionali | [tab] | [tab] | [tab] | [tab] | [tab] |
+| a. Conoscenze professionali |  |  |  |  |  |
 | – Controllo e manutenzione dei veicoli, sostituzione di parti usurate, collaborazione ai processi aziendali | 200 | 200 | 40 | – | 440 |
 | – Verifica e riparazione di sistemi, diagnosi di sistemi meccatronici | – | 160 | 320 | 200 | 680 |
 | Totale | 200 | 360 | 360 | 200 | **1120** |
@@ -154,7 +154,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.[^11]
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -191,7 +191,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8], emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^12], emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
 
 <sup>2</sup>
 
@@ -204,30 +204,37 @@ Il piano di formazione:
   - 3. il livello richiesto per la professione;
 - b. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente;
 - c. determina quali competenze operative sono trasmesse e apprese in ciascun luogo di formazione;
-- d. precisa le capacità e le conoscenze richieste per l’impiego di sostanze e preparati secondo l’ordinanza del DATEC del 28 giugno 2005[^9] concernente l’autorizzazione speciale per l’utilizzazione di prodotti refrigeranti.
+- d. precisa le capacità e le conoscenze richieste per l’impiego di sostanze e preparati secondo l’ordinanza del DATEC del 28 giugno 2005[^13] concernente l’autorizzazione speciale per l’utilizzazione di prodotti refrigeranti.
 
 <sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione delle fonti.
 
 # Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda
 
-###### Art. 10 Requisiti professionali richiesti ai formatori
+###### Art. 10[^14] Requisiti professionali richiesti ai formatori
+
+<sup>1</sup>
 
 Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:
 
-- a. attestato federale di capacità di meccatronico d’automobili AFC con almeno tre anni di esperienza professionale nel campo d’insegnamento, formazione specifica supplementare con diploma riconosciuta dall’UPSA e modulo didattico UPSA con diploma;
-- b. titolo della formazione professionale superiore in ambito pertinente.
+- a. attestato federale di capacità di meccatronico d’automobili AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
+- b. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività del meccatronico d’automobili AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
+- c. titolo della formazione professionale superiore in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento.
+
+<sup>2</sup> Oltre alle qualifiche di cui al capoverso 1, i formatori hanno conseguito l’attestato di un modulo didattico dell’Unione professionale svizzera dell’automobile (UPSA).
 
 ###### Art. 11 Numero massimo di persone in formazione in azienda
 
-<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
+<sup>1</sup> Nelle aziende che impiegano un formatore all’80 per cento o due formatori ciascuno almeno al 50 per cento può svolgere il tirocinio una persona in formazione.[^15]
 
-<sup>2</sup> Per ogni altro specialista impiegato al 100 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
+<sup>2</sup> Per ogni altro specialista impiegato all’80 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 50 per cento può svolgere il tirocinio una persona in formazione in più.[^16]
 
 <sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità o di una qualifica equivalente nel campo della persona in formazione.
 
 <sup>4</sup> Nelle aziende che possono impiegare soltanto una persona in formazione una seconda persona può iniziare il tirocinio quando la prima inizia l’ultimo anno della formazione professionale di base.
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare un numero maggiore di persone in formazione nelle aziende che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
+
+<sup>6</sup> L’azienda pianifica gli orari lavorativi dei formatori e degli specialisti affinché, durante la pratica professionale, la persona in formazione possa essere seguita da un formatore o da uno specialista.[^17]
 
 # Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni
 
@@ -311,7 +318,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 5 | Diagnosi di sistemi meccatronici | 50 min. |  | 16⅔ % |
 | 6 | Campi di competenze operative 1–5 combinati (colloquio professionale) |  | 45 min. | 16⅔ % |
 
-- c. «cultura generale». A questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c.[^18] «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^19] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -353,7 +360,7 @@ Per il calcolo della nota complessiva valgono le note sottoelencate con la ponde
 
 <sup>2</sup> Qualora si debba ripetere un campo di qualificazione, esso va ripetuto interamente.
 
-<sup>3</sup> Qualora la media arrotondata a un decimale della somma della nota del campo di qualificazione «conoscenze professionali» e della nota relativa all’insegnamento delle conoscenze professionali sia inferiore a 4, le componenti insufficienti di questa media devono essere ripetute. La componente «nota relativa all’insegnamento delle conoscenze professionali» può essere ripetuta anche se la sua valutazione è sufficiente.
+<sup>3</sup> ...[^20]
 
 <sup>4</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente l’insegnamento delle conoscenze professionali, resta valida la nota conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento delle conoscenze professionali, per il calcolo della nota dei luoghi di formazione fanno stato soltanto le nuove note.
 
@@ -379,6 +386,8 @@ In questo caso, per il calcolo della nota complessiva valgono le note sottoelenc
 
 <sup>2</sup> L’attestato federale di capacità conferisce il diritto di avvalersi del titolo legalmente protetto di «meccatronica d’automobili AFC»/«meccatronico d’automobili AFC».
 
+<sup>2bis</sup> L’attestato federale di capacità riporta l’indirizzo professionale.[^21]
+
 <sup>3</sup>
 
 Se l’attestato federale di capacità è stato conseguito mediante procedura di qualificazione con esame finale, nel certificato delle note sono riportate:
@@ -395,7 +404,7 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 
 La Commissione svizzera per lo sviluppo professionale e la qualità della formazione delle professioni tecniche dell’automobile è composta da:
 
-- a. 7–9 rappresentanti dell’Unione professionale svizzera dell’automobile (UPSA);
+- a.[^22] da 7 a 9 rappresentanti dell’UPSA;
 - b. almeno un rappresentante dell’Associazione svizzera maestri d’officina (*Verband Schweizerischer Werkstattlehrer - VSW*);
 - c. almeno un rappresentante dell’Associazione svizzera degli insegnanti professionali di tecnica automobilistica (ASITA – SVBA – ASETA);
 - d. un rappresentante di ciascuna delle parti sociali;
@@ -437,28 +446,43 @@ Essa svolge in particolare i seguenti compiti:
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 20 dicembre 2006[^11] sulla formazione professionale di base Meccatronica d’automobili/Meccatronico d’automobili con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 20 dicembre 2006[^23] sulla formazione professionale di base Meccatronica d’automobili/Meccatronico d’automobili con attestato federale di capacità (AFC) è abrogata.
 
-###### Art. 26 Disposizioni transitorie e prima applicazione di singole disposizioni
+###### Art. 26[^24] Disposizioni transitorie della modifica del 7 novembre 2025 e prima applicazione di singole disposizioni
 
-<sup>1</sup> Le persone che hanno iniziato la formazione di Meccatronica d’automobili AFC/Meccatronico d’automobili AFC prima del 1° gennaio 2018 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2023.
+<sup>1</sup> La competenza operativa di cui all’articolo 4 lettera d numero 9 della modifica del 7 novembre 2025 è valutata nella procedura di qualificazione con esame finale per meccatronico d’automobili AFC a partire dal 1° gennaio 2030.
 
-<sup>2</sup> I candidati che ripetono la procedura di qualificazione con esame finale per Meccatronica d’automobili AFC/Meccatronico d’automobili AFC entro il 31 dicembre 2023 sono valutati in base al diritto anteriore. I candidati che presentano un’apposita richiesta scritta sono valutati in base al nuovo diritto.
+<sup>2</sup> Le persone che hanno iniziato la formazione di meccatronico d’automobili AFC prima dell’entrata in vigore della modifica del 7 novembre 2025 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2031.
 
-<sup>3</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 16–22) si applicano dal 1° gennaio 2022.
+<sup>3</sup> Le persone che, dopo l’entrata in vigore della modifica del 7 novembre 2025, iniziano una formazione abbreviata la svolgono e la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2031.
+
+<sup>4</sup> I candidati che hanno portato a termine la procedura di qualificazione con esame finale per meccatronico d’automobili AFC in base al diritto anteriore e che la ripetono entro il 31 dicembre 2031 sono valutati in base al diritto anteriore.
 
 ###### Art. 27 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2018.
 
-[^1]: RS 412.10
-[^2]: RS 412.101
-[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
-[^4]: RS 822.115
-[^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
-[^6]: RS 814.81
-[^7]: RS 412.101.241
-[^8]: Il piano di formazione del 12 ott. 2017 relativo all’O della SEFRI sulla formazione professionale di base Meccatronica d’automobili/Meccatronico d’automobili con attestato federale di capacità (AFC) disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professione A–Z
-[^9]: RS 814.812.38
+[^1]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 743).
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^5]: RS 822.115
+[^6]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 743).
+[^7]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 743).
+[^8]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^9]: RS 814.81
 [^10]: RS 412.101.241
-[^11]: [RU 2007 725]
+[^11]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 743).
+[^12]: Il piano di formazione del 12 ott. 2017 relativo all’O della SEFRI sulla formazione professionale di base Meccatronica d’automobili/Meccatronico d’automobili con attestato federale di capacità (AFC) disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professione A–Z
+[^13]: RS 814.812.38
+[^14]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 743).
+[^15]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 743).
+[^16]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 743).
+[^17]: Introdotto dalla cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 743).
+[^18]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 743).
+[^19]: RS 412.101.241
+[^20]: Abrogato dalla cifra I dell’O della SEFRI del 7 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 743).
+[^21]: Introdotto dalla cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026RU 2025 743).
+[^22]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 743).
+[^23]: [RU 2007 725]
+[^24]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 743).
