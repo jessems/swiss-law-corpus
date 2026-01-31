@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/235"
 title: "Verordnung vom 2. April 2025 über die digitalen Dienste und die digitale Transformation in der Bundesverwaltung (Digitalisierungsverordnung, DigiV)"
 short: "DigiV"
 lang: "de"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/235/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2025-235-20250501-de-xml.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/235/20260201/de/xml/fedlex-data-admin-ch-eli-cc-2025-235-20260201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die digitalen Dienste und die digitale Transformation in de
 
 (Digitalisierungsverordnung, DigiV)
 
-vom 2. April 2025 (Stand am 1. Mai 2025)
+vom 2. April 2025 (Stand am 1. Februar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -124,7 +124,7 @@ Er hört dabei folgende Stellen an:
 
 Verwaltungseinheiten der dezentralen Bundesverwaltung können nicht verpflichtet werden:
 
-- a. ein IKT Mittel nach Artikel 11 Absatz 1 EMBAG zentral bereitzustellen;
+- a. ein IKT-Mittel nach Artikel 11 Absatz 1 EMBAG zentral bereitzustellen;
 - b. ein zentral bereitgestelltes IKT-Mittel nach Artikel 11 Absatz 2 EMBAG zu nutzen.
 
 <sup>4</sup>
@@ -356,7 +356,7 @@ Der Digitalisierungsrat setzt sich zusammen aus:
 - b. je einer Departementsvertreterin oder einem Departementsvertreter;
 - c. der oder dem Beauftragten des Bundes und der Kantone der Organisation «Digitale Verwaltung Schweiz»;
 - d. einer Vertreterin oder einem Vertreter des Koordinationsorgans der internen IKT-Leistungserbringer;
-- e. einer Vertreterin oder einem Vertreter des Staatssekretariats für Sicherheitspolitik;
+- e.[^8] einer Vertreterin oder einem Vertreter des Staatssekretariats für Sicherheitspolitik (SEPOS);
 - f. einer Vertreterin oder einem Vertreter des BFS;
 - g. einer Vertreterin oder einem Vertreter des Kommandos Cyber, sofern für das Kommando Cyber verbindliche Beschlüsse diskutiert werden.
 
@@ -384,6 +384,31 @@ Sie hat insbesondere folgende Aufgaben:
 - b. Sie koordiniert die Erbringung von IKT-Leistungen, namentlich indem sie die Harmonisierung der Schnittstellen und die Verwaltung der Konfigurationen und Versionen sicherstellt.
 - c. Sie konsolidiert die Haltungen der internen IKT-Leistungserbringer, wenn sie konsultiert wird sowie im Hinblick auf die Beratungen des Digitalisierungsrats.
 
+## 2a. Abschnitt:[^9] Kompetenznetzwerk für künstliche Intelligenz
+
+###### Art. 32a
+
+<sup>1</sup> Das Kompetenznetzwerk für künstliche Intelligenz vernetzt Verwaltungsstellen, die mit Fragen im Zusammenhang mit dem Einsatz von künstlicher Intelligenz in der Bundesverwaltung befasst sind.
+
+<sup>2</sup>
+
+Es setzt sich zusammen aus:
+
+- a. den internen IKT-Leistungserbringern;
+- b. dem Bereich DTI;
+- c. dem BFS;
+- d. dem Eidgenössischen Personalamt (EPA);
+- e. dem Bundesamt für Bauten und Logistik (BBL);
+- f. dem SEPOS;
+- g. dem Bundesamt für Cybersicherheit;
+- h. dem Bundesamt für Justiz;
+- i. dem Bundesamt für Kommunikation; und
+- j. der Direktion für Völkerrecht.
+
+<sup>3</sup> Die beteiligten Verwaltungsstellen bringen sich im Rahmen ihrer Fachkompetenzen in das Netzwerk ein und wirken an der Umsetzung der entsprechenden Strategien mit. Je nach Fragestellung können weitere Verwaltungsstellen einbezogen werden.
+
+<sup>4</sup> Der Bereich DTI koordiniert das Netzwerk und sorgt für den Einbezug der Verwaltungsstellen. Er führt eine Anlaufstelle.
+
 ## 3. Abschnitt: Steuerungsausschuss Supportprozesse
 
 ###### Art. 33
@@ -395,8 +420,8 @@ Sie hat insbesondere folgende Aufgaben:
 Er setzt sich zusammen aus je einer Vertreterin oder einem Vertreter der folgenden Verwaltungseinheiten:
 
 - a. EFV;
-- b. Bundesamt für Bauten und Logistik;
-- c. Eidgenössisches Personalamt;
+- b.[^10] BBL;
+- c.[^11] EPA;
 - d. Bundesamt für Rüstung;
 - e. Bereich DTI.
 
@@ -540,7 +565,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 2 geregelt.
 
 ###### Art. 48 Übergangsbestimmung
 
-Die Stellen, die sich vor Inkrafttreten dieser Verordnung durch eine Vereinbarung mit dem Bereich DTI verpflichtet haben, die Bestimmungen der Verordnung vom 25. November 2020[^8] über die digitale Transformation und Informatik einzuhalten, können die in der Vereinbarung festgehaltenen IKT-Mittel sowie die damit verbundenen Dienstleistungen bis 31. Dezember 2025 nutzen.
+Die Stellen, die sich vor Inkrafttreten dieser Verordnung durch eine Vereinbarung mit dem Bereich DTI verpflichtet haben, die Bestimmungen der Verordnung vom 25. November 2020[^12] über die digitale Transformation und Informatik einzuhalten, können die in der Vereinbarung festgehaltenen IKT-Mittel sowie die damit verbundenen Dienstleistungen bis 31. Dezember 2025 nutzen.
 
 ###### Art. 49 Inkrafttreten
 
@@ -570,14 +595,14 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 22. November 2023[^9] über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben;
-- 2. Verordnung vom 25. November 2020[^10] über die Koordination der digitalen Transformation und die IKT-Lenkung in der Bundesverwaltung.
+- 1. Verordnung vom 22. November 2023[^13] über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben;
+- 2. Verordnung vom 25. November 2020[^14] über die Koordination der digitalen Transformation und die IKT-Lenkung in der Bundesverwaltung.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^11]
+…[^15]
 
 [^1]: SR 172.019
 [^2]: SR 172.010
@@ -586,7 +611,11 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^5]: MDG = Master Data Governance
 [^6]: SR 235.1
 [^7]: SR 172.056.15
-[^8]: [AS 2020 5871; 2021 800 Anhang Ziff. II 6; 2023 561, 746 Ziff. II 4; 2024 224 Art. 44 Abs. 2 Ziff. 3]
-[^9]: [AS 2023 754]
-[^10]: [AS 2020 5871; 2021 800 Anhang Ziff. II 6; 2023 561, 746 Ziff. II 4; 2024 224 Art. 44 Abs. 2 Ziff. 3]
-[^11]: Die Änderung können unter AS 2025 235 konsultiert werden.
+[^8]: Fassung gemäss Ziff. I der V vom 12. Dez. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 869).
+[^9]: Eingefügt durch Ziff. I der V vom 12. Dez. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 869).
+[^10]: Fassung gemäss Ziff. I der V vom 12. Dez. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 869).
+[^11]: Fassung gemäss Ziff. I der V vom 12. Dez. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 869).
+[^12]: [AS 2020 5871; 2021 800 Anhang Ziff. II 6; 2023 561, 746 Ziff. II 4; 2024 224 Art. 44 Abs. 2 Ziff. 3]
+[^13]: [AS 2023 754]
+[^14]: [AS 2020 5871; 2021 800 Anhang Ziff. II 6; 2023 561, 746 Ziff. II 4; 2024 224 Art. 44 Abs. 2 Ziff. 3]
+[^15]: Die Änderung können unter AS 2025 235 konsultiert werden.
