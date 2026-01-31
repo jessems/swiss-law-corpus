@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordonnance du 4 mars 2022 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2026-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260121/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260121-fr-xml-1.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260201/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures en lien avec la situation <br>en Ukraine
 
-du 4 mars 2022 (État le 21 janvier 2026)
+du 4 mars 2022 (État le 1<sup>er</sup> février 2026)
 
 Le Conseil fédéral suisse,
 
@@ -3238,9 +3238,9 @@ Annexe 28
 
 # Prix-plafond du pétrole et des produits pétroliers
 
-| Position tarifaire | Désignation | Prix du baril (USD) |
+| Position tarifaire | Désignation | Prix du baril <br>(USD) |
 |---|---|---|
-| 2709 00 | Huiles brutes de pétrole ou de minéraux bitumineux | 47.60 |
+| 2709 00 | Huiles brutes de pétrole ou de minéraux bitumineux | 44.10 |
 |  | Huiles de pétrole ou de minéraux bitumineux, autres que les huiles brutes; préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux et dont ces huiles constituent l’élément de base; déchets d’huiles |  |
 | 2710 12 | Huiles légères et préparations |  |
 |  | destinées à être utilisées comme carburant |  |
