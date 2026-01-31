@@ -1,18 +1,18 @@
 ---
 jurisdiction: "ZH"
 number: "415.433.3"
-title: "Verordnung über die Promotion zum Doctor scientiarum medicarum (Dr. sc. med.) an der Medizinischen Fakultät der Universität Zürich"
+title: "Verordnung über die Promotion zum Doctor scientiarum medicarum oder zum Doctor scientiarum medicarum dentium an der Medizinischen Fakultät der Universität Zürich (PromVO Dr. sc. med. / Dr. sc. med. dent.)"
 lang: "de"
-version: "2022-02-01"
-source: "https://zh.odat.ch/cc/415.433.3-116.html"
+version: "2026-02-01"
+source: "https://zh.odat.ch/cc/415.433.3-132.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23632"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Promotion zum Doctor scientiarum medicarum (Dr. sc. med.) an der Medizinischen Fakultät der Universität Zürich (PromVO Dr. sc. med.)
+Verordnung über die Promotion zum Doctor scientiarum medicarum oder zum Doctor scientiarum medicarum dentium an der Medizinischen Fakultät der Universität Zürich (PromVO Dr. sc. med. / Dr. sc. med. dent.)[^1]
 
-(vom 6. September 2021)[^1][^2]
+(vom 6. September 2021)[^2][^3]
 
 Der Universitätsrat beschliesst:
 
@@ -28,9 +28,9 @@ Diese Promotionsverordnung regelt die strukturierten Doktoratsprogramme in Mediz
 
 <sup>2</sup> Der Abschluss erfolgt in einem der in den Doktoratsordnungen geregelten Doktoratsprogramme.
 
-###### § 3 Grad
+###### § 3[^1] Grad
 
-Die Fakultät verleiht den Grad einer Doktorin oder eines Doktors der Medizinischen Wissenschaften (Dr. sc. med.; Englisch: PhD).
+Die Fakultät verleiht den Grad einer Doktorin oder eines Doktors der Medizinischen Wissenschaften (Dr. sc. med.; Englisch: PhD) oder einer Doktorin oder eines Doktors der Zahnmedizinischen Wissenschaften (Dr. sc. med. dent.; Englisch: PhD).
 
 ###### § 4 Doktoratsordnungen
 
@@ -59,7 +59,7 @@ Bei einer zusätzlichen Anstellung von Doktorierenden von mehr als 10% in Ergän
 
 ###### § 7 Urheberrecht
 
-<sup>1</sup> Das Urheberrecht richtet sich nach den Vorschriften des Bundesgesetzes über das Urheberrecht und verwandte Schutzrechte[^3].
+<sup>1</sup> Das Urheberrecht richtet sich nach den Vorschriften des Bundesgesetzes über das Urheberrecht und verwandte Schutzrechte[^4].
 
 <sup>2</sup> Die Doktorierenden räumen der Universität Zürich mit Einreichung der Dissertation das urheberrechtliche Nutzungsrecht ein, soweit es für Verwaltungshandlungen wie insbesondere für die Plagiatserkennung und Archivierung notwendig ist.
 
@@ -84,15 +84,19 @@ Bei einer zusätzlichen Anstellung von Doktorierenden von mehr als 10% in Ergän
 
 <sup>5</sup> Bei gemeinsam angebotenen überfakultären Doktoratsprogrammen kann ein gemeinsames Leitungsgremium eingesetzt werden.
 
-###### § 9 Promotionskommission
+###### § 9[^1] Promotionskommission
 
 <sup>1</sup> Die Leiterin oder der Leiter der Dissertation bestimmt innerhalb von sechs Monaten nach Beginn des Doktorats eine Promotionskommission. Sie bzw. er hält dazu Rücksprache mit der oder dem Doktorierenden.
 
-<sup>2</sup> Die Promotionskommission besteht aus mindestens drei Mitgliedern. Dies sind die Leiterin oder der Leiter der Dissertation, ein Mitglied mit Promotionsrecht sowie ein weiteres Mitglied, das mindestens promoviert sein muss und vorzugsweise nicht an der Universität Zürich oder ETH Zürich angestellt ist. Den Vorsitz führt ein Mitglied der Medizinischen Fakultät.
+<sup>2</sup> Die Promotionskommission besteht aus der Leiterin oder dem Leiter der Dissertation und mindestens zwei weiteren Mitgliedern.
 
-<sup>3</sup> Bei Dissertationen, die sich über mehrere Wissensgebiete bzw. fachliche Disziplinen erstrecken, nehmen externe Mitglieder aus anderen Fakultäten bzw. Universitäten in der Promotionskommission Einsitz. Die Mehrheit der Mitglieder gehört jedoch der Medizinischen Fakultät der Universität Zürich an.
+<sup>3</sup> Mindestens zwei Mitglieder müssen entweder Fakultätsmitglied oder Titularprofessorin oder Titularprofessor der Fakultät mit Promotionsrecht sein. Bei interdisziplinären Dissertationen kann eines dieser Mitglieder durch eine Angehörige oder einen Angehörigen mit Promotionsrecht einer anderen Fakultät der UZH substituiert werden.
 
-<sup>4</sup> Die Promotionskommission hat insbesondere folgende Aufgaben:
+<sup>4</sup> Ein Mitglied sollte mindestens promoviert und vorzugsweise nicht an der Universität Zürich oder ETH Zürich angestellt sein.
+
+<sup>5</sup> Den Vorsitz führt ein Fakultätsmitglied. Es kann sich dabei auch um die Leiterin oder den Leiter der Dissertation handeln.
+
+<sup>6</sup> Die Promotionskommission hat insbesondere folgende Aufgaben:
 
 - a. Erstellung der Doktoratsvereinbarung gemäss § 5 sowie deren mögliche Änderung, Ergänzung und Auflösung,
 - b. Begleitung der oder des Doktorierenden während des Doktoratsprogramms (mindestens ein Treffen pro Jahr),
@@ -112,14 +116,7 @@ Bei einer zusätzlichen Anstellung von Doktorierenden von mehr als 10% in Ergän
 - b. Durchführung der Treffen von Promotionskommission und der oder dem Doktorierenden mindestens einmal jährlich sowie
 - c. Erstellung eines Fachgutachtens.
 
-###### § 11 Promotionsrecht
-
-<sup>1</sup> Das Promotionsrecht Dr. sc. med. haben
-
-- a. die Fakultätsmitglieder und
-- b. die Inhaberinnen und Inhaber einer Titularprofessur der Medizinischen Fakultät, sofern die Voraussetzungen gemäss Abs. 2 erfüllt sind.
-
-<sup>2</sup> Titularprofessorinnen bzw. Titularprofessoren der Medizinischen Fakultät, die an den universitären Spitälern, den Partnerspitälern, den Lehrspitälern oder als im Vorlesungsverzeichnis der Universität Zürich genannte Lehrbeauftragte der Medizinischen Fakultät tätig sind, können das Promotionsrecht erhalten. Sie müssen dies bei der Dekanin bzw. dem Dekan beantragen. Sobald die Zustimmung des zuständigen Fachbereiches und nachfolgend der Fakultät vorliegen, sind sie berechtigt, die Dissertationsleitung alleinverantwortlich zu übernehmen.
+###### § 11[^5]
 
 # III. Zulassung
 
@@ -129,16 +126,10 @@ Bei einer zusätzlichen Anstellung von Doktorierenden von mehr als 10% in Ergän
 
 <sup>2</sup> Zusätzlich können folgende Abschlüsse die Zulassung zu einem Doktoratsprogramm ermöglichen:
 
-- a. Masterdiplom einer schweizerischen Fachhochschule oder Pädagogischen Hochschule im Sinne des Bundesgesetzes vom 30. September 2011 über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich[^4],
-- b. Masterdiplom einer ausländischen Fachhochschule oder Pädagogischen Hochschule, die über eine Anerkennung eines Staates verfügt, der das Übereinkommen vom 11. April 1997 über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region (Lissabonner Konvention)[^5] ratifiziert hat.
+- a. Masterdiplom einer schweizerischen Fachhochschule oder Pädagogischen Hochschule im Sinne des Bundesgesetzes vom 30. September 2011 über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich[^6],
+- b. Masterdiplom einer ausländischen Fachhochschule oder Pädagogischen Hochschule, die über eine Anerkennung eines Staates verfügt, der das Übereinkommen vom 11. April 1997 über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region (Lissabonner Konvention)[^7] ratifiziert hat.
 
-<sup>3</sup> Weitere Voraussetzung für die Zulassung ist der Aufnahmeentscheid in das jeweilige Doktoratsprogramm sowie die von der Leiterin oder dem Leiter der Dissertation bzw. einer Person mit Promotionsrecht gemäss § 11 unterzeichnete Betreuungsbestätigung.
-
-<sup>4</sup> Die Doktoratsprogrammkommission entscheidet über die Aufnahme in ein Doktoratsprogramm.
-
-<sup>5</sup> Die Zulassung kann mit Bedingungen und Auflagen erfolgen.
-
-<sup>6</sup> Es besteht kein Anspruch auf Zulassung.
+<sup>3</sup> Weitere Voraussetzung für die Zulassung ist der Aufnahmeentscheid in das jeweilige Doktoratsprogramm sowie die von der Leiterin oder dem Leiter der Dissertation bzw. einer Person mit Promotionsrecht unterzeichnete Betreuungsbestätigung.[^1]
 
 # IV. Struktur und Dauer des Doktorats
 
@@ -282,7 +273,7 @@ Die Dissertation ist in deutscher oder englischer Sprache abzufassen. Die Promot
 
 <sup>2</sup> Liegt unlauteres Verhalten vor, erklärt die Fakultätsversammlung die Dissertation als nicht bestanden. Allfällige bereits ausgestellte Dokumente werden eingezogen, ein bereits verliehener Doktorgrad wird aberkannt.
 
-<sup>3</sup> Die Einleitung weiterer Verfahren, insbesondere nach der Verordnung über den Umgang mit wissenschaftlichem Fehlverhalten an der Universität Zürich vom 25. Mai 2020[^6] und der Disziplinarordnung der Universität Zürich vom 17. Februar 1976[^7], bleibt vorbehalten.
+<sup>3</sup> Die Einleitung weiterer Verfahren, insbesondere nach der Verordnung über den Umgang mit wissenschaftlichem Fehlverhalten an der Universität Zürich vom 25. Mai 2020[^8] und der Disziplinarordnung der Universität Zürich vom 17. Februar 1976[^9], bleibt vorbehalten.
 
 ###### § 30 Anmeldung
 
@@ -292,7 +283,7 @@ Die Dissertation ist in deutscher oder englischer Sprache abzufassen. Die Promot
 
 ###### § 31 Promotionsprüfung
 
-<sup>1</sup> Während der Promotionsprüfung muss die Promotionskommission anwesend sein. Es soll mindestens ein weiteres Fakultätsmitglied teilnehmen.
+<sup>1</sup> Während der Promotionsprüfung muss die Promotionskommission anwesend sein.[^1]
 
 <sup>2</sup> Die Promotionsprüfung besteht aus
 
@@ -309,21 +300,29 @@ Die Dissertation ist in deutscher oder englischer Sprache abzufassen. Die Promot
 
 <sup>7</sup> Wird die Promotionsprüfung nicht bestanden, kann sie einmal vollständig wiederholt werden.
 
-###### § 32 Ernennung
+###### § 32[^1] Ernennung
 
-<sup>1</sup> Die Ernennung zur Doktorin oder zum Doktor der Medizinischen Wissenschaften (Dr. sc. med.; Englisch PhD) erfolgt durch die Aushändigung der unterzeichneten Doktoratsurkunde.
+<sup>1</sup> Die Ernennung zur Doktorin oder zum Doktor der Medizinischen Wissenschaften (Dr. sc. med.; Englisch: PhD) oder zur Doktorin oder zum Doktor der Zahnmedizinischen Wissenschaften (Dr. sc. med. dent.; Englisch PhD) erfolgt durch die Aushändigung der unterzeichneten Promotionsurkunde.
 
-<sup>2</sup> Der Titel «Dr. sc. med.» bzw. «PhD» darf ab dem Ausstellungsdatum der Promotionsurkunde geführt werden.
+<sup>2</sup> Der Titel «Dr. sc. med.» oder «Dr. sc. med. dent.» bzw. «PhD» darf ab dem Ausstellungsdatum der Promotionsurkunde geführt werden.
 
-###### § 33 Pflichtexemplare und nachträgliche Änderungen
+<sup>3</sup> Die Promotionsurkunde wird erst nach erfolgter Publikation der Dissertation ausgehändigt.
 
-<sup>1</sup> Die Doktorierenden sind verpflichtet, die Dissertation zu publizieren.
+###### § 33[^1] Publikation und nachträgliche Änderungen
 
-<sup>2</sup> Für die Publikation sind zwei gedruckte Pflichtexemplare sowie eine elektronische Version der Dissertation der Zentralbibliothek zuzustellen.
+<sup>1</sup> Die Dissertation ist innerhalb von zwei Jahren nach erfolgreichem Abschluss des Promotionsverfahrens in elektronischer Form an die Zentralbibliothek abzugeben. Dateiformat und Datenträger richten sich nach den Vorgaben der Zentralbibliothek.
+
+<sup>2</sup> Dissertationen können zusätzlich in gedruckter Form publiziert werden.
 
 <sup>3</sup> Die Doktoratsordnungen regeln die Einzelheiten.
 
-<sup>4</sup> Für nachträgliche Änderungen, Ergänzungen oder Streichungen in der genehmigten Dissertation vor der Abgabe der Pflichtexemplare ist die Zustimmung der oder des Vorsitzenden der Promotionskommission und der zuständigen Vizedekanin oder des zuständigen Vizedekans einzuholen.
+<sup>4</sup> Für nachträgliche Änderungen, Ergänzungen oder Streichungen in der genehmigten Dissertation ist die Zustimmung der oder des Vorsitzenden der Promotionskommission und der zuständigen Vizedekanin oder des zuständigen Vizedekans einzuholen.
+
+###### § 33a[^10] Auszeichnung
+
+<sup>1</sup> Die Fakultät verleiht für eine hervorragende Dissertation eine Auszeichnung, falls mindestens zwei Gutachterinnen oder Gutachter und die Doktoratsprogrammkommission einen entsprechenden Antrag stellen. Über den Antrag entscheidet die Fakultätsversammlung in offener Abstimmung.
+
+<sup>2</sup> Die Fakultät regelt die Einzelheiten in einem Reglement.
 
 # VIII. Abschlussdokumente
 
@@ -359,10 +358,13 @@ Das Diploma Supplement ist eine standardisierte Erläuterung des Doktorats. Es w
 
 <sup>3</sup> Für den Rekurs zuständig ist die Rekurskommission der Zürcher Hochschulen.
 
-[^1]: OS 77, 41; Begründung siehe ABl 2021-10-01.
-[^2]: Inkrafttreten: 1. Februar 2022.
-[^3]: SR 231.1.
-[^4]: SR 414.20.
-[^5]: SR 0.414.8.
-[^6]: LS 415.27.
-[^7]: LS 415.33.
+[^1]: Fassung gemäss URB vom 11. Dezember 2025 (OS 81, 47; ABl 2025-12-19). In Kraft seit 1. Februar 2026.
+[^2]: OS 77, 41; Begründung siehe ABl 2021-10-01.
+[^3]: Inkrafttreten: 1. Februar 2022.
+[^4]: SR 231.1.
+[^5]: Aufgehoben durch URB vom 11. Dezember 2025 (OS 81, 47; ABl 2025-12-19). In Kraft seit 1. Februar 2026.
+[^6]: SR 414.20.
+[^7]: SR 0.414.8.
+[^8]: LS 415.27.
+[^9]: LS 415.33.
+[^10]: Eingefügt durch URB vom 11. Dezember 2025 (OS 81, 47; ABl 2025-12-19). In Kraft seit 1. Februar 2026.
