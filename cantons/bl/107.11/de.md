@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "107.11"
 title: "Kantonale Statistikverordnung"
 lang: "de"
-version: "2025-05-01"
-source: "https://www.lexfind.ch/tolv/252471/de"
+version: "2026-02-01"
+source: "https://www.lexfind.ch/tolv/258777/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3799"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 107.11
 
 Kantonale Statistikverordnung
-Vom 17. Juni 2008 (Stand 1. Mai 2025)
+Vom 17. Juni 2008 (Stand 1. Februar 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und das kantonale Statistikgesetz vom 21. Februar 20082), *
@@ -61,7 +61,10 @@ Statistikregister
 Das Amt führt als Statistikregister gemäss § 6 des Gesetzes die folgenden
 Statistikregister: *
 a. * Statistikregister der Bodenpreise;
-b. * Statistikregister der Bildungsinstitutionen.
+b. * Statistikregister der Bildungsinstitutionen;
+c. * Statistikregister der Lernenden;
+d. * Statistikregister des Schulpersonals;
+e. * Statistikregister der Bildungsabschlüsse.
 2
 Die Einzelheiten der Statistikregister sind im Anhang 1 aufgeführt. *
 § 4
@@ -96,11 +99,6 @@ c. * Statistik der sozialmedizinischen Institutionen;
 d. * Spitexstatistik;
 e. * …
 f. * Statistik der Bildungsabschlüsse.
-§ 4a *
-Einzelheiten der statistischen Erhebungen *
-1
-Die Einzelheiten der statistischen Erhebungen gemäss § 4 sind im Anhang 2
-aufgeführt. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -110,6 +108,11 @@ GS 36.0691
 
 107.11
 
+§ 4a *
+Einzelheiten der statistischen Erhebungen *
+1
+Die Einzelheiten der statistischen Erhebungen gemäss § 4 sind im Anhang 2
+aufgeführt. *
 § 5
 Verbreitung
 1
@@ -691,6 +694,66 @@ eingefügt
 
 GS 2025.010
 
+25.11.2025
+
+01.02.2026
+
+§ 3 Abs. 1, Bst. b.
+
+geändert
+
+GS 2025.061
+
+25.11.2025
+
+01.02.2026
+
+§ 3 Abs. 1, Bst. c.
+
+eingefügt
+
+GS 2025.061
+
+25.11.2025
+
+01.02.2026
+
+§ 3 Abs. 1, Bst. d.
+
+eingefügt
+
+GS 2025.061
+
+25.11.2025
+
+01.02.2026
+
+§ 3 Abs. 1, Bst. e.
+
+eingefügt
+
+GS 2025.061
+
+25.11.2025
+
+01.02.2026
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2025.061
+
+25.11.2025
+
+01.02.2026
+
+Anhang 2
+
+Inhalt geändert
+
+GS 2025.061
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0691
@@ -809,6 +872,46 @@ GS 2025.010
 eingefügt
 
 GS 2025.010
+
+§ 3 Abs. 1, Bst. b.
+
+25.11.2025
+
+01.02.2026
+
+geändert
+
+GS 2025.061
+
+§ 3 Abs. 1, Bst. c.
+
+25.11.2025
+
+01.02.2026
+
+eingefügt
+
+GS 2025.061
+
+§ 3 Abs. 1, Bst. d.
+
+25.11.2025
+
+01.02.2026
+
+eingefügt
+
+GS 2025.061
+
+§ 3 Abs. 1, Bst. e.
+
+25.11.2025
+
+01.02.2026
+
+eingefügt
+
+GS 2025.061
 
 § 3 Abs. 2
 
@@ -1050,6 +1153,23 @@ eingefügt
 
 GS 2017.006
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0691
+
+107.11
+
+7
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 4 Abs. 3, Bst. e.
 
 17.01.2017
@@ -1089,23 +1209,6 @@ GS 2017.006
 eingefügt
 
 GS 2017.006
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0691
-
-107.11
-
-7
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 4a
 
@@ -1227,6 +1330,16 @@ Name und Inhalt geändert
 
 GS 2025.010
 
+Anhang 1
+
+25.11.2025
+
+01.02.2026
+
+Inhalt geändert
+
+GS 2025.061
+
 Anhang 2
 
 25.03.2025
@@ -1237,12 +1350,22 @@ eingefügt
 
 GS 2025.010
 
+Anhang 2
+
+25.11.2025
+
+01.02.2026
+
+Inhalt geändert
+
+GS 2025.061
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0691
 
 SGS 107.11 – Anhang 1
-Stand 01.05.2025
+Stand 01.02.2026
 
 Anhang 1: Einzelheiten der Statistikregister (§ 3)
 1. Statistikregister der Bodenpreise (§ 3 Abs. 1, Bst. a)
@@ -1295,10 +1418,10 @@ Dienstordnung der Bau- und Umweltschutzdirektion (SGS 144.12) § 16 Abs. 3 Bst. 
 Hochbauamt der Bau- und Umweltschutzdirektion Basel-Landschaft
 
 Dienstordnung der Bau- und Umweltschutzdirektion (SGS 144.12) § 22
-1/2
+1/3
 
 SGS 107.11 – Anhang 1
-Stand 01.05.2025
+Stand 01.02.2026
 
 Generalsekretariat der Bildungs-, Kultur- und
 Sportdirektion Basel-Landschaft
@@ -1334,15 +1457,119 @@ Gesetz über die Sportförderung (SGS 630) § 3
 Abs. 2; Verordnung über die Sportförderung
 (SGS 630.11) § 5
 
-2/2
+3. Statistikregister der Lernenden (§ 3 Abs. 1, Bst. c)
+Zweck: Zentrale Verwaltung der Daten der Statistik der Lernenden für zugriffsberechtigte Verwaltungsstellen
+Inhalt: Das Statistikregister der Lernenden umfasst die im Rahmen der Statistik der Lernenden
+erhobenen Angaben zu Personen in Ausbildungsgängen an Baselbieter Schulen vom Kindergarten bis zur höheren Berufsbildung. Es handelt sich um pseudonymisierte Informationen zur
+Person (Geburtsdatum, Geschlecht, Nationalität etc.) und zur Ausbildung (besuchter Ausbildungsgang, Klasse, Stufe etc.).
+Zugriffsberechtigte Verwaltungsstellen und Angabe ihres gesetzlichen Verwaltungsauftrags,
+für dessen Erfüllung der Zugriff auf das Statistikregister benötigt wird:
+Zugriffsberechtigte Stelle
+
+Gesetzlicher Verwaltungsauftrag
+
+Amt für Kind, Jugend und Behindertenangebote
+der Bildungs-, Kultur- und Sportdirektion BaselLandschaft
+
+Bildungsgesetz (SGS 640) § 87, Dienstordnung
+der Bildungs-, Kultur- und Sportdirektion (Do
+BKSD, SGS 146.11) § 14, Verordnung über die
+Spezielle Förderung, die Sonderschulung und die
+heilpädagogische Früherziehung (Verordnung
+Sonderpädagogik, Vo SoPä, SGS 640.71) §§ 58
+und 59
+
+Amt für Volksschulen der Bildungs-, Kultur- und
+Sportdirektion Basel-Landschaft
+
+Bildungsgesetz (SGS 640) § 87, Dienstordnung
+der Bildungs-, Kultur- und Sportdirektion (Do
+BKSD, SGS 146.11) § 24, Verordnung für den
+Kindergarten und die Primarschule (SGS 641.11)
+§§ 51a und 70, Verordnung für die Sekundarschule (SGS 642.11) §§ 31a und 51
+
+Dienststelle Berufsbildung, Mittelschulen und
+Hochschulen der Bildungs-, Kultur- und Sportdirektion Basel-Landschaft
+
+Bildungsgesetz (SGS 640) § 87, Dienstordnung
+der Bildungs-, Kultur- und Sportdirektion (Do
+BKSD, SGS 146.11) § 31, Verordnung für die Berufsbildung (SGS 681.11) §§ 29a und 58, Verordnung über das Gymnasium (SGS 643.11) §§17a
+und 41a
+
+2/3
+
+SGS 107.11 – Anhang 1
+Stand 01.02.2026
+
+4. Statistikregister des Schulpersonals (§ 3 Abs. 1, Bst. d)
+Zweck: Zentrale Verwaltung der Daten der Statistik des Schulpersonals für zugriffsberechtigte
+Verwaltungsstellen
+Inhalt: Das Statistikregister des Schulpersonals umfasst die im Rahmen der Statistik des
+Schulpersonals erhobenen Angaben zu Lehrpersonen und Schulleitungsmitgliedern an öffentlichen Baselbieter Schulen. Es handelt sich um pseudonymisierte Informationen zur Person
+(Geburtsdatum, Geschlecht, Nationalität etc.) und zur Tätigkeit (Pensum, Schulstufe, Personaltyp etc.).
+Zugriffsberechtigte Verwaltungsstellen und Angabe ihres gesetzlichen Verwaltungsauftrags,
+für dessen Erfüllung der Zugriff auf das Statistikregister benötigt wird:
+Zugriffsberechtigte Stelle
+
+Gesetzlicher Verwaltungsauftrag
+
+Amt für Kind, Jugend und Behindertenangebote
+der Bildungs-, Kultur- und Sportdirektion BaselLandschaft
+
+Bildungsgesetz (SGS 640) § 87, Dienstordnung
+der Bildungs-, Kultur- und Sportdirektion (Do
+BKSD, SGS 146.11) § 14, Verordnung über die
+Spezielle Förderung, die Sonderschulung und die
+heilpädagogische Früherziehung (Verordnung
+Sonderpädagogik, Vo SoPä, SGS 640.71) §§ 58
+und 59
+
+Amt für Volksschulen der Bildungs-, Kultur- und
+Sportdirektion Basel-Landschaft
+
+Bildungsgesetz (SGS 640) § 87, Dienstordnung
+der Bildungs-, Kultur- und Sportdirektion (Do
+BKSD, SGS 146.11) § 24, Verordnung für den
+Kindergarten und die Primarschule (SGS 641.11)
+§§ 51a und 70, Verordnung für die Sekundarschule (SGS 642.11) §§ 31a und 51
+
+Dienststelle Berufsbildung, Mittelschulen und
+Hochschulen der Bildungs-, Kultur- und Sportdirektion Basel-Landschaft
+
+Bildungsgesetz (SGS 640) § 87, Dienstordnung
+der Bildungs-, Kultur- und Sportdirektion (Do
+BKSD, SGS 146.11) § 31, Verordnung für die Berufsbildung (SGS 681.11) §§ 29a und 58, Verordnung über das Gymnasium (SGS 643.11) §§17a
+und 41a
+
+5. Statistikregister der Bildungsabschlüsse (§ 3 Abs. 1, Bst. e)
+Zweck: Zentrale Verwaltung der Daten der Statistik der Bildungsabschlüsse für zugriffsberechtigte Verwaltungsstellen
+Inhalt: Das Statistikregister der Bildungsabschlüsse umfasst die im Rahmen der Statistik der
+Bildungsabschlüsse erhobenen Angaben zu den Abschlüssen auf der Sekundarstufe II sowie
+der höheren Berufsbildung an Baselbieter Schulen. Es handelt sich um pseudonymisierte Informationen zur Person (Geburtsdatum, Geschlecht, Nationalität etc.) und zum Abschluss (besuchter Ausbildungsgang, Prüfungsergebnis etc.).
+Zugriffsberechtigte Verwaltungsstellen und Angabe ihres gesetzlichen Verwaltungsauftrags,
+für dessen Erfüllung der Zugriff auf das Statistikregister benötigt wird:
+Zugriffsberechtigte Stelle
+
+Gesetzlicher Verwaltungsauftrag
+
+Dienststelle Berufsbildung, Mittelschulen und
+Hochschulen der Bildungs-, Kultur- und Sportdirektion Basel-Landschaft
+
+Bildungsgesetz (SGS 640) § 87, Dienstordnung
+der Bildungs-, Kultur- und Sportdirektion (Do
+BKSD, SGS 146.11) § 31, Verordnung für die Berufsbildung (SGS 681.11) §§ 29a und 58, Verordnung über das Gymnasium (SGS 643.11) §§17a
+und 41a
+
+3/3
 
 SGS 107.11 – Anhang 2
-Stand 01.05.2025
+Stand 01.02.2026
 
 Anhang 2: Einzelheiten der statistischen Erhebungen (§ 4)
 1. Kantonale statistische Erhebungen (§ 4 Abs. 1)
 a. Steuerstatistik
 Erhebungsgegenstand:
+
 Art der Erhebung:
 Datenbeschaffung bei:
 Auskunftspflicht:
@@ -1366,7 +1593,7 @@ stand:
 Kirchgemeinden
 Art der Erhebung:
 Vollerhebung
-Datenbeschaffung bei: Gemeinden, Landeskirchen
+Datenbeschaffung bei: Generalsekretariat der Finanz- und Kirchendirektion, Kanton Basel-Landschaft
 Auskunftspflicht:
 Ja
 Referenzperiode:
@@ -1386,6 +1613,7 @@ Referenz Kanton:
 d. Energiestatistik
 Erhebungsgegenstand:
 Art der Erhebung:
+
 Datenbeschaffung bei:
 Auskunftspflicht:
 Referenzperiode:
@@ -1401,6 +1629,7 @@ Ja
 Kalenderjahr
 Jährlich
 SGS 107.11: § 4 Abs. 1 Bst. c
+
 Energieverbrauch, Energieproduktion, Energieträger
 Synthesestatistik, Erhebung: Leitungsgebundene Energieträger
 (Erdgas, Fernwärme, Elektrizität), Schätzung: Nicht leitungsgebundene Energieträger (Heizöl, Holz, etc.)
@@ -1413,7 +1642,7 @@ SGS 490: § 3 Abs. 2 Bst. c; SGS 107.11: § 4 Abs. 1 Bst. d
 1/5
 
 SGS 107.11 – Anhang 2
-Stand 01.05.2025
+Stand 01.02.2026
 
 g. Statistik der Checks in der Volksschule
 Teilnehmende Personen und Ergebnisse der kantonalen LeisErhebungsgegentungstests (Checks)
@@ -1429,6 +1658,7 @@ Periodizität:
 Jährlich
 Referenz Kanton:
 SGS 107.11: § 4 Abs. 1 Bst. g
+
 2. Vom Bund angeordnete Statistiktätigkeiten, erweitert um kantonale statistische Erhebungen (§ 4 Abs. 2)
 a. Staatsfinanzstatistik
 Erhebungsgegenstand:
@@ -1447,14 +1677,14 @@ Ja
 Kalenderjahr
 Jährlich
 SGS 107.11: § 4 Abs. 2 Bst. a
-SR 431.012.1: Anhang 137
+SR 431.011: Anhang 09.30.
 
 b. Gemeindefinanzstatistik
 ErhebungsgegenJahresrechnungen und Budgets der Gemeinden
 stand:
 Art der Erhebung:
 Vollerhebung
-Datenbeschaffung bei: Gemeinden
+Datenbeschaffung bei: Generalsekretariat der Finanz- und Kirchendirektion, Kanton Basel-Landschaft
 Auskunftspflicht:
 Ja
 Referenzperiode:
@@ -1464,7 +1694,7 @@ Jährlich
 Referenz Kanton:
 SGS 107.11: § 4 Abs. 2 Bst. b
 Referenz Bund:
-SR 431.012.1: Anhang 137
+SR 431.011: Anhang 09.30.
 c. Bevölkerungsstatistik
 Erhebungsgegenstand:
 Art der Erhebung:
@@ -1482,7 +1712,12 @@ Ja
 Stichtag
 Quartalsweise
 SGS 107.11: § 4 Abs. 2 Bst. c
-SR 431.012.1: Anhang 99
+SR 431.011: Anhang 01.10.
+
+2/5
+
+SGS 107.11 – Anhang 2
+Stand 01.02.2026
 
 d. Statistik der Lernenden
 ErhebungsgegenPersonen in Ausbildungsgängen an Baselbieter Schulen vom Kinstand:
@@ -1491,23 +1726,16 @@ Merkmalen
 Art der Erhebung:
 Vollerhebung
 Datenbeschaffung bei: Bildungsinstitutionen
-2/5
-
-SGS 107.11 – Anhang 2
-Stand 01.05.2025
-
 Auskunftspflicht:
-Referenzperiode:
-Periodizität:
-Referenz Kanton:
-Referenz Bund:
-
 Ja
+Referenzperiode:
 Stichtag 1. November
+Periodizität:
 Jährlich
+Referenz Kanton:
 SGS 107.11: § 4 Abs. 2 Bst. d
-SR 431.012.1: Anhang 69
-
+Referenz Bund:
+SR 431.011: Anhang 02.01.
 e. Statistik des Schulpersonals
 ErhebungsgegenSchulpersonal nach ausgewählten Merkmalen der Bildungsinstitustand:
 tionen aller Bildungsstufen vom Kindergarten bis zur Tertiärstufe
@@ -1524,7 +1752,7 @@ Jährlich
 Referenz Kanton:
 SGS 107.11: § 4 Abs. 2 Bst. e
 Referenz Bund:
-SR 431.012.1: Anhang 71
+SR 431.011: Anhang 02.03.
 f. Gebäude- und Wohnungsstatistik
 ErhebungsgegenGebäude und Wohnungen nach ausgewählten Merkmalen
 stand:
@@ -1540,7 +1768,7 @@ Jährlich
 Referenz Kanton:
 SGS 107.11: § 4 Abs. 2 Bst. f
 Referenz Bund:
-SR 431.012.1: Anhang 100
+SR 431.011: Anhang 01.11.
 g. Bau- und Wohnbaustatistik
 ErhebungsgegenAnzahl, Kosten und Merkmale der geplanten, der im Bau befindlistand:
 chen sowie der getätigten bewilligungspflichtigen Bauten; öffentliche Bauprojekte und Unterhaltsarbeiten
@@ -1557,7 +1785,13 @@ Quartalsweise
 Referenz Kanton:
 SGS 107.11: § 4 Abs. 2 Bst. g
 Referenz Bund:
-SR 431.012.1: Anhang 41
+SR 431.011: Anhang 09.24.
+
+3/5
+
+SGS 107.11 – Anhang 2
+Stand 01.02.2026
+
 h. Statistik der leerstehenden Wohnungen und Geschäftslokale
 ErhebungsgegenAnzahl und Merkmale leerstehender Wohnungen und Einfamilienstand:
 häuser
@@ -1573,11 +1807,7 @@ Jährlich
 Referenz Kanton:
 SGS 107.11: § 4 Abs. 2 Bst. h
 Referenz Bund:
-SR 431.012.1: Anhang 43
-3/5
-
-SGS 107.11 – Anhang 2
-Stand 01.05.2025
+SR 431.011: Anhang 09.25.
 
 3. Vom Bund angeordnete Statistiktätigkeiten (§ 4 Abs. 3)
 a. Krankenhausstatistik
@@ -1598,9 +1828,9 @@ Ja
 Kalenderjahr
 Jährlich
 SGS 107.11: § 4 Abs. 3 Bst. a
-SR 431.012.1: Anhang 59
+SR 431.011: Anhang 05.03.
 
-b. Medizinische Statistik
+b. Medizinische Statistik (SpiGes)
 ErhebungsgegenSoziodemografische Merkmale, Angaben über die Aufenthalte und
 stand:
 die entsprechenden Kosten, Diagnose- und Operationscodes stationär behandelter Personen
@@ -1616,7 +1846,7 @@ Jährlich
 Referenz Kanton:
 SGS 107.11: § 4 Abs. 3 Bst. b
 Referenz Bund:
-SR 431.012.1: Anhang 62
+SR 431.011: Anhang 05.03.
 c. Statistik der sozialmedizinischen Institutionen
 ErhebungsgegenBetriebe nach Rechtsform, verfügbare Plätze, Anzahl und Struktur
 stand:
@@ -1636,7 +1866,13 @@ Jährlich
 Referenz Kanton:
 SGS 107.11: § 4 Abs. 3 Bst. c
 Referenz Bund:
-SR 431.012.1: Anhang 58
+SR 431.011: Anhang 05.03.
+
+4/5
+
+SGS 107.11 – Anhang 2
+Stand 01.02.2026
+
 d. Spitexstatistik
 Erhebungsgegenstand:
 Art der Erhebung:
@@ -1655,12 +1891,7 @@ Ja
 Kalenderjahr
 Jährlich
 SGS 107.11: § 4 Abs. 3 Bst. d
-SR 431.012.1: Anhang 60
-
-4/5
-
-SGS 107.11 – Anhang 2
-Stand 01.05.2025
+SR 431.011: Anhang 05.03.
 
 f. Statistik der Bildungsabschlüsse
 Erhebungsgegenstand: Abschlüsse auf der Sekundarstufe II sowie der höheren Berufsbildung nach soziodemografischen Merkmalen der Kandidierenden und Diplomierten
@@ -1677,6 +1908,6 @@ Jährlich
 Referenz Kanton:
 SGS 107.11: § 4 Abs. 3 Bst. f
 Referenz Bund:
-SR 431.012.1: Anhang 70
+SR 431.011: Anhang 02.02.
 
 5/5
