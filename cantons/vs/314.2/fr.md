@@ -3,469 +3,256 @@ jurisdiction: "VS"
 number: "314.2"
 title: "Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/244713/fr"
+version: "2026-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/314.2/versions/3560/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19465"
-format: "pdf"
+format: "lexwork"
 ---
 
 314.2
 
-Loi
-d'application de la loi fédérale sur la
-procédure pénale applicable aux mineurs
+Loi<br>d'application de la loi fédérale sur la procédure pénale applicable aux mineurs
+
 (LAPPMin)
-du 12.11.2009 (état 01.01.2018)
+
+du 12.11.2009 (état 01.02.2026)
 
 Le Grand Conseil du canton du Valais
+
 vu la loi fédérale sur la procédure pénale applicable aux mineurs;
+
 vu l'article 123 alinéa 2 de la Constitution fédérale;
+
 vu les articles 31 et 42 alinéas 1 et 2 de la Constitution cantonale;
+
 sur la proposition du Conseil d'Etat,
-ordonne:1)
 
-1 Généralités
-Art. 1
+ordonne:[^1]
 
-Objet
+# 1 Généralités
 
-Sous réserve des prescriptions du droit fédéral, la présente loi fixe la com pétence des autorités chargées de la poursuite et du jugement des infractions prévues par le droit fédéral commises par des mineurs.
-1
+###### Art. 1 Objet
 
-Elle contient, en outre, les prescriptions cantonales complémentaires à la
-loi fédérale sur la procédure pénale applicable aux mineurs.
-2
+<sup>1</sup> Sous réserve des prescriptions du droit fédéral, la présente loi fixe la compétence des autorités chargées de la poursuite et du jugement des infractions prévues par le droit fédéral commises par des mineurs.
 
-De plus, la présente loi désigne les autorités compétentes en matière de
-contraventions de droit cantonal et communal commises par des mineurs et
-la procédure applicable à leur poursuite et à leur jugement.
-3
+<sup>2</sup> Elle contient, en outre, les prescriptions cantonales complémentaires à la loi fédérale sur la procédure pénale applicable aux mineurs.
 
-4
+<sup>3</sup> De plus, la présente loi désigne les autorités compétentes en matière de contraventions de droit cantonal et communal commises par des mineurs et la procédure applicable à leur poursuite et à leur jugement.
 
-La législation cantonale spéciale demeure réservée.
+<sup>4</sup> La législation cantonale spéciale demeure réservée.
 
-Dans la présente loi toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
-* Tableaux des modifications à la fin du document
-1)
+###### Art. 2 Application par analogie du code de procédure pénale suisse
 
-1
+<sup>1</sup> Lorsque la procédure est régie par le code de procédure pénale suisse, la loi d'application dudit code s'applique dans la même mesure.
 
-314.2
-Art. 2
+# 2 Autorités pénales des mineurs
 
-Application par analogie du code de procédure pénale suisse
+## 2.1 Juge des mineurs
 
-Lorsque la procédure est régie par le code de procédure pénale suisse, la
-loi d'application dudit code s'applique dans la même mesure.
-1
+###### Art. 3 Autorité d'instruction
 
-2 Autorités pénales des mineurs
-2.1 Juge des mineurs
-Art. 3
+<sup>1</sup> L'autorité compétente pour l'instruction des infractions commises par les mineurs est le juge des mineurs.
 
-Autorité d'instruction
+<sup>2</sup> Si le juge des mineurs constate au cours d'une procédure qu'un acte punissable a été commis par un enfant de moins de 10 ans, il en avise ses représentants légaux. S'il apparaît que l'enfant a besoin d'une aide particulière, il en avise également l'autorité de protection de l'enfant et de l'adulte de son domicile ou l'office de protection de l'enfant. \*
 
-L'autorité compétente pour l'instruction des infractions commises par les
-mineurs est le juge des mineurs.
-1
+<sup>3</sup> La compétence du tribunal de police et de l'autorité administrative en matière de contraventions à des lois cantonales spéciales est réservée.
 
-Si le juge des mineurs constate au cours d'une procédure qu'un acte punissable a été commis par un enfant de moins de dix ans, il en avise ses repré sentants légaux. S'il apparaît que l'enfant a besoin d'une aide particulière, il
-en avise également la chambre pupillaire de son domicile ou l'office de protection de l'enfant.
-2
+###### Art. 4 Compétence et entraide judiciaire \*
 
-La compétence du tribunal de police et de l'autorité administrative en matière de contraventions à des lois cantonales spéciales est réservée.
-3
+<sup>1</sup> … \*
 
-Art. 4
-1
+<sup>2</sup> … \*
 
-Compétences
+<sup>3</sup> Le juge des mineurs juge en appel les prononcés pénaux administratifs rendus à l'encontre des mineurs. \*
 
-Le juge des mineurs est en outre compétent pour ordonner:
+<sup>4</sup> En dérogation à l'article 15 alinéa 3 lettre a de la loi d'application du code de procédure pénale suisse, le juge des mineurs est compétent pour ordonner, exécuter ou faire exécuter les actes de procédure qui sont ordonnés ou requis par les autorités d'un autre canton ou de la Confédération lorsque ces actes concernent une procédure pénale ouverte exclusivement à l'encontre d'une personne ou de plusieurs personnes mineures domiciliées ou résidant dans le canton.
 
-a)
+<sup>5</sup> Le juge des mineurs est l'autorité d'exécution au sens de la loi fédérale sur l'entraide internationale en matière pénale lorsque la procédure concerne un mineur. Il veille au rapatriement des personnes de moins de 18 ans et conduit la procédure d'exequatur des jugements étrangers concernant un mineur.
 
-les mesures de contraintes qui peuvent être ordonnées par le ministère public aux termes du code de procédure pénale suisse;
-b) * la détention provisoire, conformément aux dispositions y afférentes de
-la loi fédérale sur la procédure pénale applicable aux mineurs. A cet
-effet, il dispose des établissements appropriés, notamment de la section de détention préventive de Pramont, établissement de droit public
-dirigé par le service dont relève l'application des peines et mesures ou,
-si les conditions sont remplies, de l'établissement concordataire prévu
-à cet effet;
-c)
-à titre provisionnel, les mesures de protection prévues aux articles 12
-à 15 de la loi fédérale régissant la condition pénale des mineurs;
-d)
-l'observation au sens de l'article 9 de la loi fédérale régissant la condition pénale des mineurs.
-Il juge en première instance par une ordonnance pénale les infractions qui
-ne sont pas du ressort du tribunal des mineurs en vertu du droit fédéral.
-2
+###### Art. 5 Mise en accusation
 
-2
+<sup>1</sup> Lorsque le juge des mineurs constate que la cause est de la compétence du tribunal des mineurs selon la loi fédérale sur la procédure applicable aux mineurs et qu'il estime que l'instruction peut être close prochainement, il en informe par écrit:
 
-314.2
-Il juge en appel les prononcés pénaux administratifs rendus à l'encontre
-des mineurs.
-3
+- a) les parties;
+- b) le ministère public des mineurs, auquel il transmet une copie du dossier.
 
-En dérogation à l'article 15 alinéa 3 lettre a de la loi d'application du code
-de procédure pénale suisse, le juge des mineurs est compétent pour ordonner, exécuter ou faire exécuter les actes de procédure qui sont ordonnés ou
-requis par les autorités d'un autre canton ou de la Confédération lorsque ces
-actes concernent une procédure pénale ouverte exclusivement à l'encontre
-d'une personne ou de plusieurs personnes mineures domiciliées ou résidant
-dans le canton.
-4
+<sup>2</sup> Simultanément, il fixe aux parties et au ministère public des mineurs un délai pour présenter leurs réquisitions de preuves.
 
-Le juge des mineurs est l'autorité d'exécution au sens de la loi fédérale sur
-l'entraide internationale en matière pénale lorsque la procédure concerne un
-mineur. Il veille au rapatriement des personnes de moins de 18 ans et
-conduit la procédure d'exequatur des jugements étrangers concernant un
-mineur.
-5
+<sup>3</sup> Le juge des mineurs ne peut écarter une réquisition de preuves que si celle-ci exige l'administration de preuves sur des faits non pertinents, notoires, connus de l'autorité pénale ou déjà suffisamment prouvés en droit. Il rend sa décision par écrit, la motive brièvement et en fait mention au dossier. Les réquisitions de preuves écartées peuvent être réitérées devant le tribunal des mineurs.
 
-Art. 5
+<sup>4</sup> Le juge des mineurs rend par la suite une décision de renvoi et transmet le dossier, le cas échéant complété, au ministère public des mineurs.
 
-Mise en accusation
+<sup>5</sup> Les décisions de clôture d'instruction, de rejet d'administration de preuves et de renvoi ne sont pas sujettes à recours.
 
-Lorsque le juge des mineurs constate que la cause est de la compétence
-du tribunal des mineurs selon la loi fédérale sur la procédure applicable aux
-mineurs et qu'il estime que l'instruction peut être close prochainement, il en
-informe par écrit:
-1
+<sup>6</sup> Le juge des mineurs assume la direction de la procédure après l'envoi du dossier pour mise en accusation, jusqu'à la saisine du tribunal des mineurs. \*
 
-a)
-b)
+## 2.2 Ministère public des mineurs
 
-les parties;
-le ministère public des mineurs, auquel il transmet une copie du dossier.
+###### Art. 6 Compétences
 
-Simultanément, il fixe aux parties et au ministère public des mineurs un délai pour présenter leurs réquisitions de preuves.
-2
+<sup>1</sup> Le ministère public des mineurs:
 
-Le juge des mineurs ne peut écarter une réquisition de preuves que si
-celle-ci exige l'administration de preuves sur des faits non pertinents, notoires, connus de l'autorité pénale ou déjà suffisamment prouvés en droit. Il
-rend sa décision par écrit, la motive brièvement et en fait mention au dossier. Les réquisitions de preuves écartées peuvent être réitérées devant le
-tribunal des mineurs.
-3
+- a) \* engage l'accusation devant le tribunal des mineurs dans un délai d'ordre de 3 mois dès réception du dossier au terme de l'instruction;
+- b) peut participer aux débats devant le tribunal des mineurs et devant la juridiction d'appel; il est tenu d'y participer si le tribunal l'exige;
+- c) peut faire opposition à une ordonnance pénale rendue par le juge des mineurs;
+- d) peut faire appel contre les jugements du tribunal des mineurs;
+- e) soutient l'accusation devant la juridiction d'appel.
 
-Le juge des mineurs rend par la suite une décision de renvoi et transmet le
-dossier, le cas échéant complété, au ministère public des mineurs.
-4
+<sup>2</sup> L'organisation du ministère public des mineurs est arrêtée dans la loi sur l'organisation de la Justice.
 
-Les décisions de clôture d'instruction, de rejet d'administration de preuves
-et de renvoi ne sont pas sujettes à recours.
-5
+## 2.3 Tribunaux
 
-3
+###### Art. 7 Tribunal des mineurs
 
-314.2
-2.2 Ministère public des mineurs
-Art. 6
-1
+<sup>1</sup> Les compétences de jugement du tribunal des mineurs sont fixées dans la loi fédérale sur la procédure pénale applicable aux mineurs.
 
-Compétences
+<sup>2</sup> L'organisation du tribunal des mineurs est arrêtée dans la loi sur l'organisation de la Justice.
 
-Le ministère public des mineurs:
+###### Art. 8 Autorité de recours et juridiction d'appel des mineurs
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> L'autorité de recours des mineurs est un juge du Tribunal cantonal.
 
-engage l'accusation devant le tribunal des mineurs;
-peut participer aux débats devant le tribunal des mineurs et devant la
-juridiction d'appel; il est tenu d'y participer si le tribunal l'exige;
-peut faire opposition à une ordonnance pénale rendue par le juge des
-mineurs;
-peut faire appel contre les jugements du tribunal des mineurs;
-soutient l'accusation devant la juridiction d'appel.
+<sup>2</sup> La juridiction d'appel des mineurs est une cour du Tribunal cantonal.
 
-L'organisation du ministère public des mineurs est arrêtée dans la loi sur
-l'organisation de la Justice.
-2
+<sup>3</sup> Les membres de l'autorité de recours ne peuvent siéger en appel dans la même cause.
 
-2.3 Tribunaux
-Art. 7
+## 2.4 Autorités compétentes en matière de contraventions
 
-Tribunal des mineurs
+###### Art. 9 Autorités compétentes
 
-Les compétences de jugement du tribunal des mineurs sont fixées dans la
-loi fédérale sur la procédure pénale applicable aux mineurs.
-1
+<sup>1</sup> Le juge des mineurs connaît en première instance:
 
-L'organisation du tribunal des mineurs est arrêtée dans la loi sur l'organisation de la Justice.
-2
+- a) des contraventions de droit fédéral;
+- b) des contraventions de droit cantonal, sous réserve des compétences attribuées à l'autorité administrative et au tribunal de police par la législation spéciale.
 
-Art. 8
+<sup>2</sup> Le tribunal de police connaît des contraventions de droit communal, sous réserve des compétences attribuées au conseil municipal et à l'autorité administrative communale par la législation spéciale.
 
-Autorité de recours et juridiction d'appel des mineurs
+<sup>3</sup> Le tribunal de police et les autorités administratives transmettent les décisions rendues contre des mineurs au juge des mineurs. En rendant leur décision, les autorités compétentes veillent aux principes régissant toute procédure mettant en cause un mineur.
 
-1
+<sup>4</sup> Le juge des mineurs connaît en outre:
 
-L'autorité de recours des mineurs est un juge du Tribunal cantonal.
+- a) de l'opposition à l'ordonnance pénale;
+- b) des appels formés contre les prononcés pénaux administratifs.
 
-2
+###### Art. 10 Procédure en matière de contraventions de droit cantonal ou communal
 
-La juridiction d'appel des mineurs est une cour du Tribunal cantonal.
+<sup>1</sup> La procédure applicable en matière de contraventions de droit cantonal ou communal est arrêtée:
 
-Les membres de l'autorité de recours ne peuvent siéger en appel dans la
-même cause.
-3
+- a) par la loi fédérale sur la procédure pénale applicable aux mineurs, applicable par analogie devant une autorité judiciaire;
+- b) par la loi sur la procédure et la juridiction administratives devant une autorité administrative et devant l'autorité d'appel des prononcés pénaux administratifs.
 
-2.4 Autorités compétentes en matière de contraventions
-Art. 9
-1
+# 3 Médiation
 
-Le juge des mineurs connaît en première instance:
+###### Art. 11 \* Mandat de prestations
 
-a)
-4
+<sup>1</sup> Le Département dont relève la sécurité peut, sur proposition du Tribunal des mineurs, par mandat de prestations, charger un ou plusieurs médiateurs, ou une organisation faisant appel à des médiateurs, des démarches de médiation prévues par le droit fédéral.
 
-Autorités compétentes
+<sup>2</sup> Le processus de médiation est gratuit.
 
-des contraventions de droit fédéral;
+###### Art. 12 Procédure de médiation
 
-314.2
-b)
+<sup>1</sup> Dès que le juge des mineurs ou le tribunal estime qu'une procédure de médiation peut être engagée, le juge des mineurs, respectivement la direction de la procédure, informe les parties par écrit de leurs droits en relation avec ce processus, de la nature volontaire et de la portée de la démarche, et des conséquences possibles de leur décision sur la procédure pénale.
 
-des contraventions de droit cantonal, sous réserve des compétences
-attribuées à l'autorité administrative et au tribunal de police par la législation spéciale.
+<sup>2</sup> Le processus de médiation commence dès que le juge, respectivement la direction de la procédure, transmet le dossier pénal au médiateur qui se voit impartir un délai raisonnable pour effectuer sa démarche. Ce faisant, le juge ou la direction de la procédure tient compte des délais de prescription de l'action pénale contre les mineurs. Le juge reste maître de l'action pénale, qui est suspendue le temps de la médiation.
 
-Le tribunal de police connaît des contraventions de droit communal, sous
-réserve des compétences attribuées au conseil municipal et à l'autorité administrative communale par la législation spéciale.
-2
+<sup>3</sup> La démarche de médiation vise à la recherche active d'une solution entre les parties. Les droits du mineur, en sa qualité de prévenu dans la procédure pénale, lui sont garantis; de même, la victime conserve les prérogatives que son statut lui garantit dans la procédure pénale ordinaire.
 
-Le tribunal de police et les autorités administratives transmettent les décisions rendues contre des mineurs au juge des mineurs. En rendant leur décision, les autorités compétentes veillent aux principes régissant toute procédure mettant en cause un mineur.
-3
+<sup>4</sup> Le médiateur est tenu au secret professionnel et son dossier est insaisissable. Le processus est confidentiel; quelle que soit l'issue de la médiation, nul ne peut se prévaloir devant une autorité pénale de déclarations faites devant le médiateur.
 
-4
+<sup>5</sup> A l'issue du processus de médiation, les parties peuvent parvenir à un accord mutuel, dont les termes sont consignés dans un acte écrit original. Les prétentions civiles peuvent être réservées, notamment lorsque le dommage est difficilement chiffrable. Cet accord est signé par les parties, ainsi que par au moins un des représentants légaux du mineur mis en cause. Une copie en est remise à chaque partie impliquée. \*
 
-Le juge des mineurs connaît en outre:
+<sup>6</sup> Si la médiation aboutit à un accord, l'autorité compétente rend une ordonnance de classement. Si la médiation n'aboutit pas le médiateur constate l'échec de la démarche. \*
 
-a)
-b)
+<sup>7</sup> Le processus de médiation introduit ne peut donner lieu à un recours.
 
-de l'opposition à l'ordonnance pénale;
-des appels formés contre les prononcés pénaux administratifs.
+# 4 Dispositions diverses, transitoires et finales
 
-Art. 10
+###### Art. 13 Arrestation
 
-Procédure en matière de contraventions de droit cantonal ou
-communal
+<sup>1</sup> En règle générale, l'exécution des mandats d'amener et l'arrestation doivent être assurées par des agents en civil.
 
-La procédure applicable en matière de contraventions de droit cantonal ou
-communal est arrêtée:
-1
+###### Art. 13a \* Frais d'exécution des mesures de protection
 
-a)
-b)
+<sup>1</sup> Sous réserve des dispositions du droit fédéral, les frais d'exécution des mesures de protection sont pris en charge conformément à la loi en faveur de la jeunesse.
 
-par la loi fédérale sur la procédure pénale applicable aux mineurs, applicable par analogie devant une autorité judiciaire;
-par la loi sur la procédure et la juridiction administratives devant une
-autorité administrative et devant l'autorité d'appel des prononcés pénaux administratifs.
+<sup>2</sup> Une participation financière est demandée aux parents au titre de leur obligation d'entretien laquelle est fixée par l'office compétent en application des dispositions cantonales en vigueur.
 
-3 Médiation
-Art. 11 *
+<sup>3</sup> Si ses ressources financières le permettent, le jeune peut être astreint à participer aux frais d'exécution dans une juste proportion fixée par l'office compétent.
 
-Mandat de prestations
+###### Art. 13b \* Détention provisoire
 
-Le Département dont relève la sécurité peut, sur proposition du Tribunal
-des mineurs, par mandat de prestations, charger un ou plusieurs médiateurs, ou une organisation faisant appel à des médiateurs, des démarches
-de médiation prévues par le droit fédéral.
-1
+<sup>1</sup> Le service en charge de l'application des peines et mesures met à la disposition de la justice des mineurs les structures appropriées pour l'exécution de la détention provisoire, notamment le Centre éducatif fermé de Pramont.
 
-2
+###### Art. 14 Modifications du droit en vigueur
 
-Le processus de médiation est gratuit.
+<sup>1</sup> La loi d'application de la loi fédérale régissant la condition pénale des mineurs du 14 septembre 2006 est modifiée.
 
-5
+<sup>2</sup> La loi sur l'organisation de la Justice du 11 février 2009 est modifiée.
 
-314.2
-Art. 12
+<sup>3</sup> La loi sur l'assistance judiciaire du 11 février 2009 est modifiée.
 
-Procédure de médiation
+###### Art. 15 Dispositions transitoires
 
-Dès que le juge des mineurs ou le tribunal estime qu'une procédure de médiation peut être engagée, le juge des mineurs, respectivement la direction
-de la procédure, informe les parties par écrit de leurs droits en relation avec
-ce processus, de la nature volontaire et de la portée de la démarche, et des
-conséquences possibles de leur décision sur la procédure pénale.
-1
+<sup>1</sup> Les dispositions transitoires de la loi fédérale sur la procédure pénale applicable aux mineurs s'appliquent par analogie à la poursuite et au jugement des contraventions de droit cantonal, ainsi qu'à l'exécution des jugements.
 
-Le processus de médiation commence dès que le juge, respectivement la
-direction de la procédure, transmet le dossier pénal au médiateur qui se voit
-impartir un délai raisonnable pour effectuer sa démarche. Ce faisant, le juge
-ou la direction de la procédure tient compte des délais de prescription de
-l'action pénale contre les mineurs. Le juge reste maître de l'action pénale,
-qui est suspendue le temps de la médiation.
-2
+###### Art. 16 Dispositions finales
 
-La démarche de médiation vise à la recherche active d'une solution entre
-les parties. Les droits du mineur, en sa qualité de prévenu dans la procédure
-pénale, lui sont garantis; de même, la victime conserve les prérogatives que
-son statut lui garantit dans la procédure pénale ordinaire.
-3
+<sup>1</sup> Toutes les dispositions contraires à la présente loi sont abrogées, notamment celles attribuant à une autorité administrative la poursuite et le jugement d'une contravention de droit fédéral.
 
-Le médiateur est tenu au secret professionnel et son dossier est insaisissable. Le processus est confidentiel; quelle que soit l'issue de la médiation,
-nul ne peut se prévaloir devant une autorité pénale de déclarations faites devant le médiateur.
-4
+<sup>2</sup> La présente loi est soumise au référendum facultatif.
 
-A l'issue du processus de médiation, les parties peuvent parvenir à un accord mutuel, dont les termes sont consignés dans un acte écrit original. L'accord contient notamment le règlement des prétentions civiles et le renoncement aux voies de recours. Cet accord est signé par les parties, ainsi que
-par au moins un des représentants légaux du mineur mis en cause. Une copie en est remise à chaque partie impliquée.
-5
+<sup>3</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi et adopte les dispositions d'exécution des ordonnances du Conseil fédéral édictées en application de la loi fédérale sur la procédure pénale applicable aux mineurs.
 
-Si la médiation aboutit à un accord, l'autorité compétente rend une ordonnance de classement, dès que le médiateur confirme par écrit que l'accord a
-été ou sera vraisemblablement respecté. Si la médiation n'aboutit pas ou si
-une des parties, voire les deux, ne respectent pas l'accord signé, le médiateur constate l'échec de la démarche.
-6
+# T1 Disposition transitoire de la modification du 15.11.2013 \*
 
-7
+###### Art. T1-1 \*
 
-6
+<sup>1</sup> La présente loi s'applique aux processus de médiation entrepris dans les affaires civiles régies par le code de procédure civile suisse ou par l'ancien code de procédure civile cantonale.
 
-Le processus de médiation introduit ne peut donner lieu à un recours.
+<sup>2</sup> La présente loi ne s'applique pas aux processus de médiation pénale des mineurs pendants lors de son entrée en vigueur.
 
-314.2
-4 Dispositions diverses, transitoires et finales
-Art. 13
+RCV BO/Abl. 49/2009, 26/2010
 
-Arrestation
+# Tableau des modifications par date de décision
 
-En règle générale, l'exécution des mandats d'amener et l'arrestation
-doivent être assurées par des agents en civil.
-1
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 12.11.2009 | 01.01.2011 | Acte législatif | première version | BO/Abl. 49/2009, 26/2010 |
+| 15.11.2013 | 01.06.2014 | Art. 11 | révisé totalement | BO/Abl. 51/2013, 14/2014 |
+| 15.11.2013 | 01.06.2014 | Titre T1 | introduit | BO/Abl. 51/2013, 14/2014 |
+| 15.11.2013 | 01.06.2014 | Art. T1-1 | introduit | BO/Abl. 51/2013, 14/2014 |
+| 12.05.2016 | 01.01.2018 | Art. 4 al. 1, b) | modifié | BO/Abl. 24/2016, 40/2017 |
+| 11.09.2025 | 01.02.2026 | Art. 3 al. 2 | modifié | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 4 | titre modifié | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 4 al. 1 | abrogé | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 4 al. 2 | abrogé | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 4 al. 3 | modifié | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 5 al. 6 | introduit | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 6 al. 1, a) | modifié | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 12 al. 5 | modifié | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 12 al. 6 | modifié | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 13a | introduit | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 13b | introduit | RO/AGS 2026-009 |
 
-Art. 14
+# Tableau des modifications par disposition
 
-Modifications du droit en vigueur
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 12.11.2009 | 01.01.2011 | première version | BO/Abl. 49/2009, 26/2010 |
+| Art. 3 al. 2 | 11.09.2025 | 01.02.2026 | modifié | RO/AGS 2026-009 |
+| Art. 4 | 11.09.2025 | 01.02.2026 | titre modifié | RO/AGS 2026-009 |
+| Art. 4 al. 1 | 11.09.2025 | 01.02.2026 | abrogé | RO/AGS 2026-009 |
+| Art. 4 al. 1, b) | 12.05.2016 | 01.01.2018 | modifié | BO/Abl. 24/2016, 40/2017 |
+| Art. 4 al. 2 | 11.09.2025 | 01.02.2026 | abrogé | RO/AGS 2026-009 |
+| Art. 4 al. 3 | 11.09.2025 | 01.02.2026 | modifié | RO/AGS 2026-009 |
+| Art. 5 al. 6 | 11.09.2025 | 01.02.2026 | introduit | RO/AGS 2026-009 |
+| Art. 6 al. 1, a) | 11.09.2025 | 01.02.2026 | modifié | RO/AGS 2026-009 |
+| Art. 11 | 15.11.2013 | 01.06.2014 | révisé totalement | BO/Abl. 51/2013, 14/2014 |
+| Art. 12 al. 5 | 11.09.2025 | 01.02.2026 | modifié | RO/AGS 2026-009 |
+| Art. 12 al. 6 | 11.09.2025 | 01.02.2026 | modifié | RO/AGS 2026-009 |
+| Art. 13a | 11.09.2025 | 01.02.2026 | introduit | RO/AGS 2026-009 |
+| Art. 13b | 11.09.2025 | 01.02.2026 | introduit | RO/AGS 2026-009 |
+| Titre T1 | 15.11.2013 | 01.06.2014 | introduit | BO/Abl. 51/2013, 14/2014 |
+| Art. T1-1 | 15.11.2013 | 01.06.2014 | introduit | BO/Abl. 51/2013, 14/2014 |
 
-La loi d'application de la loi fédérale régissant la condition pénale des mineurs du 14 septembre 2006 est modifiée.
-1
-
-2
-
-La loi sur l'organisation de la Justice du 11 février 2009 est modifiée.
-
-3
-
-La loi sur l'assistance judiciaire du 11 février 2009 est modifiée.
-
-Art. 15
-
-Dispositions transitoires
-
-Les dispositions transitoires de la loi fédérale sur la procédure pénale applicable aux mineurs s'appliquent par analogie à la poursuite et au jugement
-des contraventions de droit cantonal, ainsi qu'à l'exécution des jugements.
-1
-
-Art. 16
-
-Dispositions finales
-
-Toutes les dispositions contraires à la présente loi sont abrogées, notamment celles attribuant à une autorité administrative la poursuite et le jugement d'une contravention de droit fédéral.
-1
-
-2
-
-La présente loi est soumise au référendum facultatif.
-
-Le Conseil d'Etat est chargé de l'exécution de la présente loi et adopte les
-dispositions d'exécution des ordonnances du Conseil fédéral édictées en application de la loi fédérale sur la procédure pénale applicable aux mineurs.
-3
-
-T1 Disposition transitoire de la modification du 15.11.2013 *
-Art. T1-1 *
-La présente loi s'applique aux processus de médiation entrepris dans les
-affaires civiles régies par le code de procédure civile suisse ou par l'ancien
-code de procédure civile cantonale.
-1
-
-7
-
-314.2
-La présente loi ne s'applique pas aux processus de médiation pénale des
-mineurs pendants lors de son entrée en vigueur.
-2
-
-8
-
-314.2
-
-Tableau des modifications par date de décision
-Adoption
-12.11.2009
-15.11.2013
-15.11.2013
-15.11.2013
-12.05.2016
-
-Entrée en vigueur
-01.01.2011
-01.06.2014
-01.06.2014
-01.06.2014
-01.01.2018
-
-Elément
-Acte législatif
-Art. 11
-Titre T1
-Art. T1-1
-Art. 4 al. 1, b)
-
-Modification
-première version
-révisé totalement
-introduit
-introduit
-modifié
-
-Source publication
-BO/Abl. 49/2009, 26/2010
-BO/Abl. 51/2013, 14/2014
-BO/Abl. 51/2013, 14/2014
-BO/Abl. 51/2013, 14/2014
-BO/Abl. 24/2016, 40/2017
-
-9
-
-314.2
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-Art. 4 al. 1, b)
-Art. 11
-Titre T1
-Art. T1-1
-
-10
-
-Adoption
-12.11.2009
-12.05.2016
-15.11.2013
-15.11.2013
-15.11.2013
-
-Entrée en vigueur
-01.01.2011
-01.01.2018
-01.06.2014
-01.06.2014
-01.06.2014
-
-Modification
-première version
-modifié
-révisé totalement
-introduit
-introduit
-
-Source publication
-BO/Abl. 49/2009, 26/2010
-BO/Abl. 24/2016, 40/2017
-BO/Abl. 51/2013, 14/2014
-BO/Abl. 51/2013, 14/2014
-BO/Abl. 51/2013, 14/2014
+[^1]: Dans la présente loi toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
