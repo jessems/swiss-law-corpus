@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.0"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/312.0/versions/3263/show_as_json"
+version: "2026-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.0/versions/3566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18610"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung
 
 (EGStPO)
 
-vom 11.02.2009 (Stand 01.01.2024)
+vom 11.02.2009 (Stand 01.02.2026)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -236,6 +236,8 @@ verordnet:
 - a) eine Behörde oder eine Dienststelle, sofern ein Spezialgesetz ihr diese Fähigkeit zuerkennt;
 - b) die öffentlichen Institutionen und Versicherer, die das Opfer entschädigt haben und im Besitze einer gesetzlichen oder vertraglichen Forderungsabtretung sind, sofern diese von der Straftat abgeleitete zivilrechtliche Ansprüche geltend machen.
 
+<sup>3</sup> Die Vollstreckungsbehörde hat Parteistellung in Verfahren betreffend die Feststellung der Verletzung der Artikel 3 oder 5 der Europäischen Menschenrechtskonvention (EMRK). \*
+
 ###### Art. 21 Strafrechtliche Immunität
 
 <sup>1</sup> Die Mitglieder des Grossen Rates und des Staatsrates sowie die richterlichen Behörden dürfen ohne Bewilligung des Grossen Rates wegen Äusserungen, die sie vor dem Parlament, in einer Kommission oder in an ihn gerichteten Berichten machen, nicht verfolgt werden.
@@ -307,9 +309,11 @@ verordnet:
 
 <sup>4</sup> Der Staatsrat erlässt in einer Verordnung die Bestimmungen zur Rechtsordnung in der Untersuchungshaft in den Anstalten des Kantons und zu den Kosten der Untersuchungshaft. \*
 
-###### Art. 30 b) Vorzeitiger Straf- und Massnahmenvollzug
+###### Art. 30 b) Vorzeitiger Massnahmenvollzug \*
 
-<sup>1</sup> Wenn die Verfahrensleitung dem Beschuldigten den vorzeitigen Straf- oder Massnahmenvollzug bewilligt, lässt die Dienststelle den Vollzugsplan innert einer Frist von 60 Tagen seit Bewilligungsentscheid erstellen. \*
+<sup>1</sup> … \*
+
+<sup>2</sup> Für den vorzeitigen Massnahmenvollzug ist die Zustimmung der Vollstreckungsbehörde erforderlich. \*
 
 ###### Art. 31 c) Ersatzmassnahmen
 
@@ -391,8 +395,8 @@ verordnet:
 <sup>2</sup> Die Rechtsmittelverfahren gegen diese Entscheide sind:
 
 - a) das Einspracheverfahren gegen den Strafbefehl, wenn der Staatsanwalt nach dem Bundesrecht zuständig ist;
-- b) das Beschwerdeverfahren gegen Entscheide des Straf- und Massnahmenvollzugsrichters;
-- c) das Berufungsverfahren, wenn der nachträgliche Entscheid anlässlich eines berufungsfähigen erstinstanzlichen Urteils ergeht.
+- b) \* das Beschwerdeverfahren gegen Entscheide des Straf- und Massnahmenvollzugsrichters.
+- c) \* …
 
 # 8 Rechtsmittel
 
@@ -545,6 +549,12 @@ CSW BO/Abl. 13/2009, 26/2010
 | 07.09.2023 | 01.01.2024 | Art. 40 Abs. 3 | aufgehoben | RO/AGS 2023-130 |
 | 07.09.2023 | 01.01.2024 | Art. 40 Abs. 4 | eingefügt | RO/AGS 2023-130 |
 | 07.09.2023 | 01.01.2024 | Art. 45 Abs. 1, a) | geändert | RO/AGS 2023-130 |
+| 11.09.2025 | 01.02.2026 | Art. 20 Abs. 3 | eingefügt | RO/AGS 2026-011 |
+| 11.09.2025 | 01.02.2026 | Art. 30 | Titel geändert | RO/AGS 2026-011 |
+| 11.09.2025 | 01.02.2026 | Art. 30 Abs. 1 | aufgehoben | RO/AGS 2026-011 |
+| 11.09.2025 | 01.02.2026 | Art. 30 Abs. 2 | eingefügt | RO/AGS 2026-011 |
+| 11.09.2025 | 01.02.2026 | Art. 39 Abs. 2, b) | geändert | RO/AGS 2026-011 |
+| 11.09.2025 | 01.02.2026 | Art. 39 Abs. 2, c) | aufgehoben | RO/AGS 2026-011 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -577,6 +587,7 @@ CSW BO/Abl. 13/2009, 26/2010
 | Art. 9a | 07.09.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-130 |
 | Titel 2.3 | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 52/2012 |
 | Art. 11 | 13.09.2012 | 01.01.2013 | totalrevidiert | BO/Abl. 39/2012, 52/2012 |
+| Art. 20 Abs. 3 | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-011 |
 | Art. 23 Abs. 2 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
 | Art. 23 Abs. 4 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
 | Art. 27 Abs. 2, a) | 11.11.2016 | 01.01.2018 | geändert | BO/Abl. 49/2016, 49/2017 |
@@ -585,7 +596,10 @@ CSW BO/Abl. 13/2009, 26/2010
 | Art. 29 Abs. 2 | 12.05.2016 | 01.01.2018 | geändert | BO/Abl. 24/2016, 40/2017 |
 | Art. 29 Abs. 3 | 12.05.2016 | 01.01.2018 | eingefügt | BO/Abl. 24/2016, 40/2017 |
 | Art. 29 Abs. 4 | 12.05.2016 | 01.01.2018 | eingefügt | BO/Abl. 24/2016, 40/2017 |
+| Art. 30 | 11.09.2025 | 01.02.2026 | Titel geändert | RO/AGS 2026-011 |
 | Art. 30 Abs. 1 | 12.05.2016 | 01.01.2018 | geändert | BO/Abl. 24/2016, 40/2017 |
+| Art. 30 Abs. 1 | 11.09.2025 | 01.02.2026 | aufgehoben | RO/AGS 2026-011 |
+| Art. 30 Abs. 2 | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-011 |
 | Art. 31 Abs. 1 | 09.09.2020 | 01.01.2021 | geändert | RO/AGS 2020-082, 2020-083 |
 | Art. 31 Abs. 1, a) | 09.09.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-082, 2020-083 |
 | Art. 31 Abs. 1, b) | 09.09.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-082, 2020-083 |
@@ -601,6 +615,8 @@ CSW BO/Abl. 13/2009, 26/2010
 | Art. 38 Abs. 2 | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 52/2012 |
 | Art. 38 Abs. 2, a) | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 52/2012 |
 | Art. 38 Abs. 2, b) | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 52/2012 |
+| Art. 39 Abs. 2, b) | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-011 |
+| Art. 39 Abs. 2, c) | 11.09.2025 | 01.02.2026 | aufgehoben | RO/AGS 2026-011 |
 | Art. 40 Abs. 1 | 07.09.2023 | 01.01.2024 | geändert | RO/AGS 2023-130 |
 | Art. 40 Abs. 1<sup>bis</sup> | 07.09.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-130 |
 | Art. 40 Abs. 3 | 07.09.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-130 |
