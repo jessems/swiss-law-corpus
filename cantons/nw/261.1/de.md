@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "261.1"
 title: "Gesetz über die Gerichte und die Justizbehörden"
 lang: "de"
-version: "2025-12-02"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/261.1/versions/1463/show_as_json"
+version: "2026-02-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/261.1/versions/1467/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13058"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gerichte und die Justizbehörden
 
 (Gerichtsgesetz, GerG)
 
-vom 09.06.2010 (Stand 02.12.2025)
+vom 09.06.2010 (Stand 01.02.2026)
 
 Der Landrat von Nidwalden,
 
@@ -63,6 +63,22 @@ beschliesst:
 <sup>2</sup> Die Zusammensetzung der Abteilungen ist öffentlich bekannt zu machen.
 
 <sup>3</sup> Die Richterinnen und Richter sind Ersatzrichterinnen und Ersatzrichter in den anderen Abteilungen des gleichen Gerichts.
+
+###### Art. 4a \* Offenlegung von Interessenbindungen
+
+<sup>1</sup> Die Mitglieder des Kantons-, Ober- und Verwaltungsgerichts melden bei Amtsantritt dem Gericht, dem sie angehören, schriftlich:
+
+- 1. die berufliche Haupttätigkeit und beruflichen Nebenbeschäftigungen;
+- 2. die Tätigkeit in Führungs- und Aufsichtsgremien kantonaler, schweizerischer und ausländischer Körperschaften, Anstalten und Stiftungen des privaten und öffentlichen Rechts, davon ausgenommen sind ehrenamtliche Tätigkeiten für Vereine;
+- 3. dauernde Leitungs- und Beratungsfunktionen für Interessengruppen;
+- 4. die Mitwirkung in Kommissionen und anderen Organen des Bundes, des Kantons und der Gemeinden;
+- 5. die Mitgliedschaft in einer politischen Partei.
+
+<sup>2</sup> Das Berufsgeheimnis bleibt vorbehalten.
+
+<sup>3</sup> Änderungen sind zu Beginn jedes Kalenderjahres anzugeben.
+
+<sup>4</sup> Jedes Gericht erstellt und führt ein Register über die Angaben gemäss Abs. 1 und macht es in elektronischer Form öffentlich zugänglich. Es überwacht die Einhaltung der Offenlegungspflichten.
 
 ###### Art. 5 Gerichtsschreiberinnen und Gerichtsschreiber
 
@@ -359,6 +375,12 @@ beschliesst:
 - 2. je zwei Vertreterinnen oder Vertretern der Vermieter- und Mieterseite;
 - 3. je einer Vertreterin und einem Vertreter der Arbeitgeber- und Arbeitnehmerseite. Davon müssen gleich viele Mitglieder dem privaten und öffentlichen Bereich angehören.
 
+###### Art. 40a \* Offenlegung von Interessenbindungen
+
+<sup>1</sup> Für die Offenlegung von Interessenbindungen der Präsidentin oder des Präsidenten der Schlichtungsbehörde, der Vizepräsidentin oder des Vizepräsidenten, der Vertreterinnen oder Vertreter der Vermieter- und Mieterseite sowie der Arbeitgeber- und Arbeitnehmerseite gilt Art. 4a sinngemäss.
+
+<sup>2</sup> Die Schlichtungsbehörde erstellt und führt ein Register über die Angaben gemäss Art. 4a Abs. 1 und macht es in elektronischer Form öffentlich zugänglich. Sie überwacht die Einhaltung der Offenlegungspflichten.
+
 ###### Art. 41 Zuständigkeit
 
 <sup>1</sup> Die Schlichtungsbehörde führt die Schlichtungsversuche gemäss Art. 197 ff. ZPO[^31] durch; davon ausgenommen sind gemäss Art. 12 Abs. 2 Schlichtungsversuche bei familienrechtlichen Streitigkeiten in Kinderbelangen. \*
@@ -436,6 +458,12 @@ beschliesst:
 <sup>1</sup> Die Mitglieder der Staatsanwaltschaft unterstehen der kantonalen Personalgesetzgebung[^34].
 
 <sup>2</sup> Den ordentlichen Mitgliedern der Staatsanwaltschaft gemäss Art. 44 Abs. 2 ist die berufsmässige Vertretung von Parteien vor den kantonalen Strafverfolgungsbehörden und Gerichten für Strafsachen untersagt.
+
+###### Art. 47a \* Offenlegung von Interessenbindungen
+
+<sup>1</sup> Für die Offenlegung von Interessenbindungen der Oberstaatsanwältin oder des Oberstaatsanwalts und der Staatsanwältinnen und Staatsanwälte sowie der Jugendanwältinnen und Jugendanwälte gilt Art. 4a sinngemäss.
+
+<sup>2</sup> Die Oberstaatsanwaltschaft erstellt und führt ein Register über die Angaben gemäss Art. 4a Abs. 1 und macht es in elektronischer Form öffentlich zugänglich. Sie überwacht die Einhaltung der Offenlegungspflichten.
 
 ## 4.3 Zuständigkeit
 
@@ -1116,12 +1144,16 @@ A 2010,1031, 1575
 | 19.02.2025 | 01.07.2025 | Art. 101 | aufgehoben | 2025-026 |
 | 24.09.2025 | 02.12.2025 | Art. 7 Abs. 1 | geändert | 2026-001 |
 | 24.09.2025 | 02.12.2025 | Art. 9 Abs. 3 | eingefügt | 2026-003 |
+| 22.10.2025 | 01.02.2026 | Art. 4a | eingefügt | 2026-006 |
+| 22.10.2025 | 01.02.2026 | Art. 40a | eingefügt | 2026-006 |
+| 22.10.2025 | 01.02.2026 | Art. 47a | eingefügt | 2026-006 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.06.2010 | 01.01.2011 | Erstfassung | A 2010,1031, 1575 |
+| Art. 4a | 22.10.2025 | 01.02.2026 | eingefügt | 2026-006 |
 | Art. 5 Abs. 1 | 27.10.2021 | 01.02.2022 | geändert | A 2021, 1944, A 2022, 104 |
 | Art. 7 Abs. 1 | 22.10.2014 | 30.12.2014 | geändert | A 2014, 1851, A 2015, 52 |
 | Art. 7 Abs. 1 | 24.09.2025 | 02.12.2025 | geändert | 2026-001 |
@@ -1140,9 +1172,11 @@ A 2010,1031, 1575
 | Art. 33 Abs. 1, 3. | 29.06.2016 | 01.01.2017 | geändert | A 2016, 1180, 1604 |
 | Art. 35 Abs. 1 | 23.11.2016 | 01.08.2017 | geändert | A 2016, 1986; A 2017, 1000 |
 | Art. 36 Abs. 1, 1. | 23.11.2016 | 01.08.2017 | aufgehoben | A 2016, 1986; A 2017, 1000 |
+| Art. 40a | 22.10.2025 | 01.02.2026 | eingefügt | 2026-006 |
 | Art. 41 Abs. 1 | 26.08.2020 | 01.01.2021 | geändert | A 2020, 1761, 2456 |
 | Art. 44 Abs. 3 | 29.06.2016 | 01.01.2017 | geändert | A 2016, 1180, 1604 |
 | Art. 44 Abs. 4 | 29.06.2016 | 01.01.2017 | geändert | A 2016, 1180, 1604 |
+| Art. 47a | 22.10.2025 | 01.02.2026 | eingefügt | 2026-006 |
 | Art. 57 Abs. 2 | 29.06.2016 | 01.01.2017 | geändert | A 2016, 1180, 1604 |
 | Art. 57 Abs. 3 | 29.06.2016 | 01.01.2017 | aufgehoben | A 2016, 1180, 1604 |
 | Art. 59 Abs. 1 | 29.06.2016 | 01.01.2017 | geändert | A 2016, 1180, 1604 |
