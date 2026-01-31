@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/256330/fr"
+version: "2026-02-01"
+source: "https://www.lexfind.ch/tolv/258795/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 d'application du code pénal
 (LACP)
-du 12.05.2016 (état 01.01.2025)
+du 12.05.2016 (état 01.02.2026)
 
 Le Grand Conseil du canton du Valais
 vu les articles 333, 335, 372 et suivants, 381 et suivants et 391 du code pénal suisse (CP);
@@ -516,11 +516,16 @@ et 11) applique:
 
 a)
 b)
-3
 
 les règles du CPP traitant des décisions judiciaires ultérieures indépendantes et des mesures de contrainte;
 la loi sur la procédure et la juridiction administratives (LPJA) pour le
 surplus.
+
+L'autorité d'exécution a qualité de partie dans la procédure dont l'objet est
+une décision judiciaire ultérieure indépendante de la compétence de l'autorité judiciaire. *
+2bis
+
+3
 
 La LACPP traite de la voie de recours.
 
@@ -546,12 +551,16 @@ b)
 le refus de différer la date d'exécution de la peine ou de la mesure;
 une sanction disciplinaire.
 
-Sauf dispositions contraires, les décisions de première instance des autorités administratives sont susceptibles d'un recours de droit administratif auprès d'un juge du Tribunal cantonal.
-3
+L'autorité d'exécution a qualité pour agir contre les décisions ultérieures
+indépendantes administratives de la compétence de l'autorité judiciaire. *
+2bis
 
 9
 
 311.1
+Sauf dispositions contraires, les décisions de première instance des autorités administratives sont susceptibles d'un recours de droit administratif auprès d'un juge du Tribunal cantonal.
+3
+
 Art. 27
 
 Instruction dans les affaires judiciaires et administratives
@@ -601,13 +610,14 @@ sont tenus d'informer par écrit le médecin psychiatre membre de la commission 
 avoir une influence, du point de vue de la sécurité publique, sur les mesures
 en cours, sur les allégements dans l'exécution (art. 75a al. 2 CP) ou, d'une
 manière générale, sur l'appréciation de la dangerosité de la personne suivie.
-Ils apprécient de cas en cas si l'état de fait dont ils ont connaissance
-constitue un fait pertinent au sens de l'ordonnance, sans pour autant transmettre un diagnostic ni se prononcer sur un risque de récidive.
-2
 
 10
 
 311.1
+Ils apprécient de cas en cas si l'état de fait dont ils ont connaissance
+constitue un fait pertinent au sens de l'ordonnance, sans pour autant transmettre un diagnostic ni se prononcer sur un risque de récidive.
+2
+
 Le médecin psychiatre ainsi avisé informe immédiatement le service (art.
 12 al. 1 let. b) sur le fait pertinent qui lui a été signalé. Au besoin, le service
 relaie l'information sans délai, à charge pour l’autorité compétente de
@@ -661,6 +671,9 @@ Si ces formalités sont observées, la demande doit être traitée sans délai. 
 elles ne le sont pas après sommation, le Grand Conseil la déclarera irrecevable sur la base du dossier.
 3
 
+11
+
+311.1
 Art. 30
 
 b) Enquête - Rapport
@@ -669,9 +682,6 @@ Le Conseil d'Etat procède à une enquête et établit un rapport qui est remis
 aux députés le jour prévu pour le traitement.
 1
 
-11
-
-311.1
 Il sera fait de ce rapport confidentiel un usage compatible avec les principes généraux régissant la protection de la personnalité.
 2
 
@@ -734,13 +744,13 @@ et accessoires, consister dans une commutation de peine et être assortie de
 certaines conditions.
 2
 
+12
+
+311.1
 En cas de rejet total ou partiel de la grâce, une nouvelle demande ne peut
 être introduite avant le délai d'une année à compter de la décision, sauf circonstance exceptionnelle dûment établie par le requérant.
 3
 
-12
-
-311.1
 3 Régime juridique de l'exécution des peines et mesures
 3.1 Dispositions générales
 Art. 34
@@ -781,6 +791,9 @@ aux personnes condamnées par un Etat étranger et exécutant leur
 sanction dans le canton du Valais en application de la législation fédérale sur l'entraide pénale internationale ou de la Convention sur le
 transfèrement des personnes condamnées.
 
+13
+
+311.1
 Art. 36
 
 Transmission des ordonnances et jugements
@@ -795,9 +808,6 @@ brève échéance. Les jugements partiellement entrés en force doivent être
 communiqués et transmis dans les mêmes délais.
 2
 
-13
-
-311.1
 Art. 37
 
 Ordre d'exécution
@@ -848,6 +858,9 @@ Le chef de service élabore les lignes directrices en matière d'exécution des
 sanctions.
 1
 
+14
+
+311.1
 Il veille à leur mise en œuvre, notamment en supervisant et conseillant l'office et les établissements de détention.
 2
 
@@ -855,9 +868,6 @@ Il est responsable de l'exécution des jugements pénaux dont la mise en
 œuvre incombe au canton.
 3
 
-14
-
-311.1
 3.2 Exécution des sanctions pécuniaires
 Art. 41
 
@@ -895,6 +905,9 @@ Le recouvrement de la peine pécuniaire et de l'amende est arrêté, pour le
 surplus, dans une ordonnance du Conseil d'Etat.
 6
 
+15
+
+311.1
 3.3 Exécution des mesures thérapeutiques institutionnelles et de
 l'internement
 Art. 42
@@ -904,9 +917,6 @@ Principes
 Le service désigne l'établissement approprié pour le placement de la personne astreinte à une mesure thérapeutique institutionnelle ou à un internement.
 1
 
-15
-
-311.1
 Au cours du suivi de l'exécution, il exerce toutes les attributions que le CP
 confie à l'autorité d'exécution ou à l'autorité compétente, sous réserve des
 attributions relevant de l'autorité judiciaire ou de l'autorité confédérée compétente pour rendre les décisions prévues à l'article 10 lettres a à c. Il introduit d'office la procédure devant cette autorité en lui adressant un dossier
@@ -949,13 +959,13 @@ informe sans délai le service si le condamné se soustrait au traitement ou si
 elle n'est plus en mesure d'assurer le suivi du traitement.
 3
 
+16
+
+311.1
 La personne soumise au secret médical doit le respecter au moment de
 renseigner l'autorité, sous réserve de l'article 28.
 4
 
-16
-
-311.1
 3.4 Exécution des autres mesures
 Art. 45
 
@@ -1007,15 +1017,17 @@ l'interdiction.
 La police cantonale:
 
 a)
-b)
 
 réceptionne l'alerte communiquée par l'organe de surveillance technique en cas d'inobservation de l'interdiction;
-intervient sans délai auprès du condamné en infraction et le dénonce
-au service ainsi qu'au ministère public.
 
 17
 
 311.1
+b)
+
+intervient sans délai auprès du condamné en infraction et le dénonce
+au service ainsi qu'au ministère public.
+
 Art. 47
 
 Interdiction de conduire
@@ -1960,6 +1972,16 @@ RO/AGS 2024-137
 Art. 86e
 introduit
 RO/AGS 2024-137
+bis
+11.09.2025 01.02.2026
+Art. 25 al. 2
+introduit
+RO/AGS 2026-011
+bis
+11.09.2025 01.02.2026
+Art. 26 al. 2
+introduit
+RO/AGS 2026-011
 
 34
 
@@ -1969,23 +1991,31 @@ Tableau des modifications par disposition
 Elément
 Acte législatif
 Art. 24a
+Art. 25 al. 2bis
 Art. 26 al. 1bis
+Art. 26 al. 2bis
 Art. 28 al. 3
 
 Adoption
 12.05.2016
 16.03.2023
+11.09.2025
 15.06.2023
+11.09.2025
 13.09.2019
 
 Entrée en vigueur
 01.01.2018
 01.01.2024
+01.02.2026
 01.03.2024
+01.02.2026
 01.01.2020
 
 Modification
 première version
+introduit
+introduit
 introduit
 introduit
 modifié
@@ -2045,7 +2075,9 @@ introduit
 Source publication
 BO/Abl. 24/2016, 40/2017
 RO/AGS 2023-089
+RO/AGS 2026-011
 RO/AGS 2024-021
+RO/AGS 2026-011
 RO/AGS 2020-014, 2020015
 RO/AGS 2020-014, 2020015
 RO/AGS 2021-101, 2021102

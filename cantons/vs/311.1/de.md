@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/256330/de"
+version: "2026-02-01"
+source: "https://www.lexfind.ch/tolv/258795/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Strafgesetzbuch
 (EGStGB)
-vom 12.05.2016 (Stand 01.01.2025)
+vom 12.05.2016 (Stand 01.02.2026)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 333, 335, 372 und folgende, 381 und folgende und
@@ -512,10 +512,16 @@ Der Richter oder das Straf- und Massnahmenvollzugsgericht, das als zuständige B
 
 a)
 b)
-3
 
 die Normen der StPO zu den selbstständigen nachträglichen Entscheiden des Gerichts und den Zwangsmassnahmen;
 das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) darüber hinaus.
+
+Die Vollzugsbehörde hat Parteistellung in den Verfahren betreffend
+selbstständige nachträgliche richterliche Entscheide, die in die Zuständigkeit
+der Gerichtsbehörde fallen. *
+2bis
+
+3
 
 Die Rechtsmittel sind in der EGStPO geregelt.
 
@@ -540,13 +546,17 @@ die Weigerung, das angeordnete Vollzugsdatum einer Strafe oder
 Massnahme aufzuschieben;
 eine Disziplinarsanktion.
 
-Ohne gegenteilige Bestimmungen unterliegen die erstinstanzlichen Entscheide der Verwaltungsbehörden der Verwaltungsgerichtsbeschwerde an
-einen Einzelrichter des Kantonsgerichts.
-3
+Die Vollzugsbehörde ist beschwerdeberechtigt gegen selbstständige
+nachträgliche administrative Entscheide, die in die Zuständigkeit der Gerichtsbehörde fallen. *
+2bis
 
 10
 
 311.1
+Ohne gegenteilige Bestimmungen unterliegen die erstinstanzlichen Entscheide der Verwaltungsbehörden der Verwaltungsgerichtsbeschwerde an
+einen Einzelrichter des Kantonsgerichts.
+3
+
 Art. 27
 
 Untersuchung von richterlichen und administrativen Strafsachen
@@ -594,13 +604,13 @@ sind dazu verpflichtet, den Psychiater, der Mitglied der Kommission zur Beurteil
 alle im Hinblick auf die öffentliche Sicherheit rechtserheblichen Sachverhalte
 zu informieren, die einen Einfluss auf die laufenden Massnahmen, auf die
 Vollzugsöffnungen (Art. 75a Abs. 2 StGB) oder im Allgemeinen auf die Beurteilung der Gefährlichkeit der betroffenen Person haben können.
+11
+
+311.1
 Sie beurteilen von Fall zu Fall, ob die Fakten, von denen sie Kenntnis haben, einen rechtserheblichen Sachverhalt im Sinne der Verordnung darstellen, ohne dabei eine Diagnose zu übermitteln oder von einem Rückfallrisiko
 zu sprechen.
 2
 
-11
-
-311.1
 Der in Kenntnis gesetzte Psychiater informiert unverzüglich die Dienststelle
 (Art. 12 Abs. 1 Bst. b) über den ihm gemeldeten rechtserheblichen Sachverhalt. Wenn nötig, leitet die Dienststelle die Information unverzüglich weiter,
 womit für die zuständige Behörde die Pflicht entsteht, die nötigen superprovisorischen und vorsorglichen Massnahmen zu ergreifen. *
@@ -642,7 +652,7 @@ c)
 
 d)
 
-e)
+12
 
 einer Kopie des Urteils oder der Urteile, die sich auf den Fall beziehen;
 einem Auszug aus dem Strafregister;
@@ -650,15 +660,16 @@ einer Quittung über die Bezahlung der Gerichtskosten oder gegebenenfalls einer 
 ist;
 den Unterlagen, die alle sachdienlichen Auskünfte über die persönliche, familiäre, berufliche und finanzielle Situation des Gesuchstellers
 enthalten;
+
+311.1
+e)
+
 den zur Prüfung der dargelegten Gründe notwendigen Akten.
 
 Wenn diese Bedingungen erfüllt sind, ist das Gesuch unverzüglich zu behandeln. Sind sie nicht vorhanden, wird nach erfolgter Mahnung das Gesuch
 aufgrund der Akten durch den Grossen Rat für unzulässig erklärt.
 3
 
-12
-
-311.1
 Art. 30
 
 b) Untersuchung - Bericht
@@ -713,7 +724,9 @@ Eintragungen im Strafregister;
 verjährte Strafen;
 Verurteilung zu Kosten;
 administrative Massnahmen und Sanktionen.
+13
 
+311.1
 Art. 33
 
 e) Entscheid
@@ -723,9 +736,6 @@ hat so vorzugehen, dass die Identität des Gesuchstellers der Öffentlichkeit
 nicht bekannt wird.
 1
 
-13
-
-311.1
 Die Begnadigung kann in einem vollständigen oder teilweisen Erlass von
 Haupt- und Nebenstrafen, in einer Strafumwandlung und in der Auferlegung
 von gewissen Bedingungen bestehen.
@@ -762,8 +772,6 @@ Massnahmenvollzugs ist anwendbar auf:
 a)
 b)
 
-c)
-
 14
 
 die von den Walliser Behörden verurteilten Personen, die ihre Sanktion
@@ -771,13 +779,15 @@ im Wallis verbüssen;
 die von den Behörden eines anderen Kantons oder des Bundes verurteilten Personen, deren Strafvollzug dem Kanton Wallis anvertraut
 wurde, wobei Entscheide, die in die Zuständigkeit der Behörden des
 Urteilskantons fallen, allerdings vorbehalten bleiben;
+
+311.1
+c)
+
+d)
+
 die von den Walliser Behörden verurteilten Personen, die ihre Sanktion
 in einem anderen Kanton verbüssen, wobei die Massnahme in die Zuständigkeit des Urteilskantons fällt und die Zuständigkeitsdelegation
 vorbehalten bleibt;
-
-311.1
-d)
-
 die von einem ausländischen Staat verurteilten Personen, die ihre
 Sanktion im Kanton Wallis in Anwendung der Bundesgesetzgebung
 über internationale Rechtshilfe in Strafsachen oder des Übereinkommens über die Überstellung verurteilter Personen verbüssen.
@@ -826,20 +836,20 @@ gewährleisten:
 
 a)
 b)
-c)
-d)
 
 den Verurteilten zu einem eigenverantwortlichen Verhalten bewegen,
 wobei er die Rechte der anderen und der Gesellschaft achtet;
 das Sozialverhalten des Verurteilten verbessern;
-die Einsicht des Verurteilten in die Folgen seiner Straftat für sich
-selbst, das Opfer und die Allgemeinheit wecken;
-die Wiedergutmachung des Unrechts fördern, das den Opfern zugefügt wurde;
 15
 
 311.1
+c)
+d)
 e)
 
+die Einsicht des Verurteilten in die Folgen seiner Straftat für sich
+selbst, das Opfer und die Allgemeinheit wecken;
+die Wiedergutmachung des Unrechts fördern, das den Opfern zugefügt wurde;
 gegebenenfalls die berufliche Wiedereingliederung fördern.
 
 Art. 40
@@ -887,12 +897,12 @@ Massnahmenvollzugsgericht ein, um die Umwandlung der Busse in eine Ersatzfreihei
 Die Dienststelle kann den Vollzug der Geldstrafe in Form von gemeinnütziger Arbeit genehmigen, wobei Artikel 53 Absatz 2 des vorliegenden Gesetzes analog anwendbar ist.
 5
 
-Das Inkasso der Geldstrafe und der Busse wird im Übrigen in einer Verordnung des Staatsrates geregelt.
-6
-
 16
 
 311.1
+Das Inkasso der Geldstrafe und der Busse wird im Übrigen in einer Verordnung des Staatsrates geregelt.
+6
+
 3.3 Vollzug von stationären therapeutischen Massnahmen und der
 Verwahrung
 Art. 42
@@ -940,12 +950,12 @@ Person muss regelmässig oder auf Antrag der Dienststelle einen Bericht
 über die Fortschritte bei der Betreuung erstellen.
 1
 
-Die Dienststelle und die Anstalt vereinbaren, welche Informationen im Bericht zu übermitteln sind.
-2
-
 17
 
 311.1
+Die Dienststelle und die Anstalt vereinbaren, welche Informationen im Bericht zu übermitteln sind.
+2
+
 Die mit der Behandlung oder der psychiatrischen Betreuung beauftragte
 Person informiert die Dienststelle unverzüglich, wenn der Verurteilte die Behandlung verweigert oder sie nicht mehr in der Lage ist, die Behandlung weiter zu erbringen.
 3
@@ -988,23 +998,23 @@ Die Dienststelle:
 
 a)
 
-b)
-
 18
 
 leitet von Amtes wegen das Verfahren vor dem Richter für den Strafund Massnahmenvollzug ein, indem sie ihm die vollständigen Akten
 sowie einen Antrag einreicht;
+
+311.1
+b)
+
+c)
+
+3
+
 führt die Entscheide aus, nimmt insbesondere die Programmierung
 und das Anbringen ei¬nes technischen Geräts zur Feststellung des
 Standorts des Verurteilten vor, informiert diesen über die Bedingungen
 und Zielsetzung der Massnahme sowie über die Sanktion bei Verstoss
 gegen das Kontakt- oder Rayonverbot;
-
-311.1
-c)
-
-3
-
 begleitet den Verurteilten während der Dauer der Massnahme und ergreift den Umständen entsprechende Massnahmen bei Missachtung
 des Verbots.
 
@@ -1916,6 +1926,8 @@ Beschluss
 12.09.2024
 12.09.2024
 12.09.2024
+11.09.2025
+11.09.2025
 
 Inkrafttreten
 01.01.2018
@@ -1932,6 +1944,8 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.01.2025
+01.02.2026
+01.02.2026
 
 Element
 Erlass
@@ -1948,11 +1962,15 @@ Art. 86b
 Art. 86c
 Art. 86d
 Art. 86e
+Art. 25 Abs. 2bis
+Art. 26 Abs. 2bis
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1980,6 +1998,8 @@ RO/AGS 2024-137
 RO/AGS 2024-137
 RO/AGS 2024-137
 RO/AGS 2024-137
+RO/AGS 2026-011
+RO/AGS 2026-011
 
 37
 
@@ -1989,7 +2009,9 @@ RO/AGS 2024-137
 Element
 Erlass
 Art. 24a
+Art. 25 Abs. 2bis
 Art. 26 Abs. 1bis
+Art. 26 Abs. 2bis
 Art. 28 Abs. 3
 Art. 28 Abs. 4
 Titel 5.3
@@ -2007,7 +2029,9 @@ Art. T2-1
 Beschluss
 12.05.2016
 16.03.2023
+11.09.2025
 15.06.2023
+11.09.2025
 13.09.2019
 13.09.2019
 08.06.2021
@@ -2023,7 +2047,9 @@ Beschluss
 Inkrafttreten
 01.01.2018
 01.01.2024
+01.02.2026
 01.03.2024
+01.02.2026
 01.01.2020
 01.01.2020
 01.09.2021
@@ -2038,6 +2064,8 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -2055,7 +2083,9 @@ eingefügt
 Quelle Publikation
 BO/Abl. 24/2016, 40/2017
 RO/AGS 2023-089
+RO/AGS 2026-011
 RO/AGS 2024-021
+RO/AGS 2026-011
 RO/AGS 2020-014, 2020-015
 RO/AGS 2020-014, 2020-015
 RO/AGS 2021-101, 2021-102
