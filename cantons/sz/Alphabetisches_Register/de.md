@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "Alphabetisches Register"
 title: "Alphabetisches Register"
 lang: "de"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/255185/de"
+version: "2026-02-01"
+source: "https://www.lexfind.ch/tolv/260343/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32680"
 format: "pdf-layout"
 ---
@@ -232,8 +232,6 @@ Campingplätze siehe Zeltplätze
 
 Collegium Germanicum in Rom, Freiplatz, Breve Papst Gregor XVI. 160.110.2
 
-Covid-19-Epidemie, VO 571.212
-
 # D
 
 Datenschutz siehe Öffentlichkeitsgesetz
@@ -261,9 +259,9 @@ Eid oder Handgelübde der Bezirks- und Gemeindebehörden, RRB 150.211
 
 Eigentumsbeschränkungen siehe Kataster über die öffentlich-rechtliche Eigentumsbeschränkung
 
-# Alphabetisches Register
-
 Einführungsgesetz zum schweizerischen Zivilgesetzbuch (EGzZGB) 210.100
+
+# Alphabetisches Register
 
 Einigungsamt, Verfahren, VO 351.210
 
@@ -293,10 +291,7 @@ Entwicklungsschwerpunkte
 
 - – Mitfinanzierung (MESP), VO 311.111
 
-Epidemien
-
-- – Covid-19-Epidemie, VO 571.212
-- – KVVzBG 571.211
+Epidemien, KVVzBG 571.211
 
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 
@@ -323,7 +318,11 @@ Fachhochschulen
 - – Interkantonale Fachhochschulvereinbarung (IFHV) ab 2005 631.110.1
 - – Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat), KRB 631.510
 - – Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat) 631.510.1
-- – Vereinbarung über den Beitritt zur OST, Ostschweizer Fachhochschule, KRB 631.130
+- – Vereinbarung über den Beitritt zur OST, Ostschweizer Fachhochschule,
+  - –
+
+KRB 631.130
+
 - – Vereinbarung über die OST, Ostschweizer Fachhochschule 631.130.1
 - – Zentralschweizer Fachhochschul-Vereinbarung, KRB 631.120
 - – Zentralschweizer Fachhochschul-Vereinbarung 631.120.1
@@ -552,12 +551,12 @@ Hochschule für Heilpädagogik Zürich
 - – Interkantonale Vereinbarung, KRB 631.230
 - – Interkantonale Vereinbarung 631.230.1
 
-# Alphabetisches Register
-
 Hochschule Rapperswil
 
 - – Vereinbarung über den Beitritt zur OST, Ostschweizer Fachhochschule, KRB 631.130
 - – Vereinbarung über die OST, Ostschweizer Fachhochschule 631.130.1
+
+# Alphabetisches Register
 
 Hochschulkonkordat
 
@@ -596,8 +595,6 @@ Investitionskredite, landwirtschaftliche, G 312.100
 
 IRV siehe Rahmenvereinbarung
 
-# Alphabetisches Register
-
 # J
 
 Jagd
@@ -606,6 +603,8 @@ Jagd
 - – Jagd- und Wildschutzverordnung (JWV) 761.111
 
 Justizgesetz (JG) 231.110
+
+# Alphabetisches Register
 
 # K
 
@@ -649,8 +648,6 @@ Kinderbetreuung
 
 Kinderzulagen siehe Familienzulagen
 
-# Alphabetisches Register
-
 Kindes- und Erwachsenenschutzrecht
 
 - – VV zum Kindes- und Erwachsenenschutzrecht 211.311
@@ -660,6 +657,8 @@ Kitesurfen, VO 784.331
 Kommunikations-Technologie siehe Informations- und Kommunikations-Technologie
 
 Konkurs siehe Schuldbetreibung und Konkurs
+
+# Alphabetisches Register
 
 Krankenversicherung
 
@@ -698,8 +697,6 @@ Landwirtschaft
 
 Landschafts- und Naturschutz, G 721.110
 
-# Alphabetisches Register
-
 Landwirtschaftliche Flurgenossenschaften siehe Flurgenossenschaften
 
 Lauerzersee, Schutzverordnung 722.211
@@ -707,6 +704,8 @@ Lauerzersee, Schutzverordnung 722.211
 Lebensmittelkontrolle siehe Laboratorium der Urkantone
 
 Lebensmittelgesetz, kantonales (KLMG) 580.110
+
+# Alphabetisches Register
 
 Lehrpersonen
 
@@ -743,8 +742,6 @@ Luftseilbahnen und Skilifte
 - – Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte 783.110.1
 - – Seilbahnen und Skilifte, VO 783.211
 
-# Alphabetisches Register
-
 # M
 
 Magistratspersonen
@@ -752,6 +749,8 @@ Magistratspersonen
 - – Rechtsstellung der Mitglieder des Regierungsrates und der kantonalen Gerichte (MaG), G 140.500
 
 Mass siehe Messgesetz
+
+# Alphabetisches Register
 
 Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
@@ -793,8 +792,6 @@ Mittelschulen
 - – Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsfachschulen 145.112
 - – Qualitätssicherung und Qualitätsentwicklung an den kantonalen und privaten Mittelschulen, Weisungen 623.113
 
-# Alphabetisches Register
-
 Motorfahrzeuge
 
 - – Gebührenordnung für Motorfahrzeuge und Motorfahrzeugführer 782.311
@@ -805,6 +802,8 @@ Musikschule
 
 - – G (MuSG) 671.100
 - – VO (MuSV) 671.111
+
+# Alphabetisches Register
 
 # N
 
@@ -845,8 +844,6 @@ Nutzungsplan, Anschluss Steinerstrasse, Schwyz, VO 400.314
 
 Nutzungsplanung, Entwicklungsachse Urmiberg, Teil Brunnen Nord, VO 400.313
 
-# Alphabetisches Register
-
 Nutzungsplanung Entwicklungsachse Urmiberg, Teil Seewen Schwyz, VO 400.315
 
 # O
@@ -854,6 +851,8 @@ Nutzungsplanung Entwicklungsachse Urmiberg, Teil Seewen Schwyz, VO 400.315
 Obligationenrecht, EGzOR 217.110
 
 Öffentliche Wege siehe Wege
+
+# Alphabetisches Register
 
 Öffentlicher Verkehr, Förderung (GöV), G 781.100
 
@@ -890,8 +889,6 @@ Personal- und Besoldung
 - – Personalgesetz (PG) 145.110
 - – Personalverordnung (PV) 145.111
 
-# Alphabetisches Register
-
 Personal- und Besoldung (Volksschule)
 
 - – Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule (PGL) 612.110
@@ -902,6 +899,8 @@ Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsfac
 Personenbeförderungskonzession, VVzVO 781.211
 
 Pfandleihgewerbe, VO 213.811
+
+# Alphabetisches Register
 
 Pflege, Förderung der Ausbildung
 
@@ -940,8 +939,6 @@ Psychiatrische Klinik Oberwil-Zug
 
 Quellensteuerverordnung (KQStV) 172.311
 
-# Alphabetisches Register
-
 # R
 
 Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich, IRV
@@ -956,6 +953,8 @@ Regierungsrat
 - – Besoldung, G 140.500
 - – Geschäftsordnung (GORR), VO 143.112
 - – Organisation (RVOG), G 143.110
+
+# Alphabetisches Register
 
 Register über die Gesundheitsfachpersonen NAREG, VO 620.111
 
@@ -993,9 +992,6 @@ Schifffahrt
 
 - – Binnenschifffahrt, EGzBSG 784.210
 - – Einsatz sowie Stationieren und Anlegen von Schiffen, VO 784.311
-
-# Alphabetisches Register
-
 - – Gebührenordnung für die Schifffahrt 784.111
 - – Schiffsabgaben, G 784.100
 - – Schiffsmelde- und -reinigungspflicht (VSMRP), VO 784.312
@@ -1010,6 +1006,8 @@ Schulcontrolling, kantonales, Weisungen 611.214
 
 Schuldbetreibung und Konkurs, EGzSchKG 270.110
 
+# Alphabetisches Register
+
 Schülerinnen- und Schülerbeurteilung an der Volksschule, Reglement 613.211
 
 Schulkoordination
@@ -1023,7 +1021,9 @@ Schulsport siehe Turnen und Sport
 
 Schwantenau, Roblosen, Breitried usw., Schutzverordnung 722.313
 
-Schwarzarbeit, KVVzBG 351.411 Schwyzer Kantonalbank siehe Kantonalbank
+Schwarzarbeit, KVVzBG 351.411
+
+Schwyzer Kantonalbank siehe Kantonalbank
 
 Seedammumbau, Vertrag 442.411.1
 
@@ -1043,8 +1043,6 @@ Sonderpädagogisches Angebot, Weisungen 613.131
 
 Sonderschulung, Weisungen 613.141
 
-# Alphabetisches Register
-
 Sonn- und Feiertagsruhe siehe Ruhetage
 
 Soziale Einrichtungen
@@ -1058,6 +1056,8 @@ Sozialhilfe
 
 - – G 380.100
 - – VV 380.111
+
+# Alphabetisches Register
 
 Sozialversicherung siehe Alters- und Hinterlassenenversicherung, Erwerbsersatz, Invalidenversicherung, Kinderzulagen, Krankenversicherung
 
@@ -1093,8 +1093,6 @@ Steuern
 - – Verrechnungssteuer (KVStV), KVVzBG 171.211
 - – Vorläufige Anpassung des kantonalen Steuerrechts an das Steuerharmonisierungsgesetz (ÜVStHG), VO 172.214
 
-# Alphabetisches Register
-
 Stiftungsaufsicht siehe Zentralschweizer BVG- und Stiftungsaufsicht bzw. Aufsicht über die Stiftungen der Gemeinden
 
 Stipendien siehe Ausbildungsbeiträge
@@ -1105,6 +1103,8 @@ Strafrecht
 - – VO über die vorübergehende Anpassung der Zuständigkeitsordnung in Strafsachen 220.111
 
 Strafregister, VO 220.211
+
+# Alphabetisches Register
 
 Strafvollzug
 
@@ -1143,8 +1143,6 @@ Technikum Rapperswil
 - – Vereinbarung über den Beitritt zur OST, Ostschweizer Fachhochschule, KRB 631.130
 - – Vereinbarung über die OST, Ostschweizer Fachhochschule 631.130.1
 
-# Alphabetisches Register
-
 Terravis, Nutzung durch kantonale und kommunale Behörden, VO 213.402
 
 Transparenzgesetz (TPG) 140.700
@@ -1156,6 +1154,8 @@ Turnen und Sport
 - – Organisation und die Finanzierung des freiwilligen Schulsports, Weisungen 681.312
 - – Bewegungs- und Sportunterricht in der Volks- und Mittelschule, Weisungen 681.311
 - – Sport, VO 681.211
+
+# Alphabetisches Register
 
 # U
 
@@ -1194,8 +1194,6 @@ Verkehr, Förderung des öffentlichen (GöV), G 781.100
 
 - – siehe auch Luftfahrt, Luftseilbahnen, Schifffahrt, Strassenverkehr
 
-# Alphabetisches Register
-
 Vermessung, amtliche (KVAV), VO 214.121
 
 Verrechnungssteuer (KVStV), KVVzBG 171.211
@@ -1208,6 +1206,8 @@ Verwaltung, kantonale
 
 - – Aufgaben und die Gliederung der Departemente und der Staatskanzlei, VV 143.111
 - – Organisation (RVOG), G 143.110
+
+# Alphabetisches Register
 
 Verwaltungsrechtspflege (VRP), G 234.110
 
@@ -1245,8 +1245,6 @@ Volksschule
 
 Volksschullehrpersonen siehe Lehrpersonen
 
-# Alphabetisches Register
-
 # W
 
 Waffen, Waffenzubehör und Munition, VVzBG 541.211
@@ -1258,6 +1256,8 @@ Wald siehe Forstwirtschaft
 Walensee siehe Zürichsee
 
 Wanderwege siehe Fuss- und Wanderwege
+
+# Alphabetisches Register
 
 Wappen des Standes Schwyz, Festlegung der Grösse, RRB 100.111
 
@@ -1298,15 +1298,13 @@ Wetten
 
 Wildwachsende Pflanzen siehe Natur- und Landschaftsschutz
 
-# Alphabetisches Register
-
 Wirtschaftsförderung, G 311.100
 
 Wirtschaftliche Landesversorgung, KVVzBG 514.211
 
-Wohnverhältnisse in Berggebieten, Verbesserung, G 390.300
-
 Wohnwagen siehe Planungs- und Baugesetz, Zeltplätze
+
+# Alphabetisches Register
 
 # Z
 
