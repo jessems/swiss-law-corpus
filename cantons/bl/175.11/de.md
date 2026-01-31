@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175.11"
 title: "Verordnung zum Verwaltungsverfahrensgesetz Basel-Landschaft"
 lang: "de"
-version: "2025-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/175.11/versions/4333/show_as_json"
+version: "2026-02-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/175.11/versions/4441/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2972"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Verwaltungsverfahrensgesetz Basel-Landschaft
 
 (Vo VwVG BL)
 
-Vom 30.11.2004 (Stand 01.07.2025)
+Vom 30.11.2004 (Stand 01.02.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -124,29 +124,13 @@ beschliesst:
 
 <sup>2</sup> Vorbehalten bleiben abweichende Vorschriften in anderen Erlassen.
 
-# 3 Delegation von Entscheidungskompetenzen im Beschwerdeverfahren
+# 3 … \*
 
-###### § 13 Finanz- und Kirchendirektion
+###### § 13 \* …
 
-<sup>1</sup> Die Finanz- und Kirchendirektion beurteilt Beschwerden gegen Sozialzulagenverfügungen:
+###### § 14 \* … \*
 
-- a. des Personalamts;
-- b. der für Personalfragen zuständigen Amtsstellen der Direktionen.
-
-###### § 14 Volkswirtschafts- und Gesundheitsdirektion \*
-
-<sup>1</sup> Die Volkswirtschafts- und Gesundheitsdirektion beurteilt Beschwerden gegen: \*
-
-- a. Verfügungen des Kantonalen Amts für Industrie, Gewerbe und Arbeit über Wohnbaubeiträge;
-- b. Rechnungen der kantonalen Krankenhäuser.
-
-###### § 15 Sicherheitsdirektion \*
-
-<sup>1</sup> Die Sicherheitsdirektion beurteilt Beschwerden gegen: \*
-
-- a. \* …
-- b. Verfügungen des Pass- und Patentbüros über Tombolas sowie Glücks- und Unterhaltungsspiele;
-- c. \* …
+###### § 15 \* … \*
 
 # 4 Verfahrensleitende Instanzen im Beschwerdeverfahren
 
@@ -374,6 +358,10 @@ GS 35.0327
 | 25.03.2025 | 01.07.2025 | § 6 Abs. 3, Bst. a. | geändert | GS 2025.012 |
 | 25.03.2025 | 01.07.2025 | § 6 Abs. 3, Bst. b. | geändert | GS 2025.012 |
 | 25.03.2025 | 01.07.2025 | § 6 Abs. 3, Bst. c. | eingefügt | GS 2025.012 |
+| 16.12.2025 | 01.02.2026 | Titel 3 | aufgehoben | 2026.010 |
+| 16.12.2025 | 01.02.2026 | § 13 | aufgehoben | 2026.010 |
+| 16.12.2025 | 01.02.2026 | § 14 | aufgehoben | 2026.010 |
+| 16.12.2025 | 01.02.2026 | § 15 | aufgehoben | 2026.010 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -390,10 +378,14 @@ GS 35.0327
 | § 9 Abs. 2 | 18.12.2007 | 01.01.2008 | geändert | GS 36.497 |
 | § 12a | 22.08.2006 | 01.10.2006 | eingefügt | GS 35.957 |
 | § 12a Abs. 1 <sup>bis</sup> | 18.12.2007 | 01.01.2008 | eingefügt | GS 36.497 |
+| Titel 3 | 16.12.2025 | 01.02.2026 | aufgehoben | 2026.010 |
+| § 13 | 16.12.2025 | 01.02.2026 | aufgehoben | 2026.010 |
 | § 14 | 15.01.2013 | 01.03.2013 | Titel geändert | wg. GS 38.12 |
+| § 14 | 16.12.2025 | 01.02.2026 | aufgehoben | 2026.010 |
 | § 14 Abs. 1 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 | § 14 Abs. 1 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 | § 15 | 15.01.2013 | 01.03.2013 | Titel geändert | wg. GS 38.12 |
+| § 15 | 16.12.2025 | 01.02.2026 | aufgehoben | 2026.010 |
 | § 15 Abs. 1 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 | § 15 Abs. 1 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 | § 15 Abs. 1, Bst. a. | 18.12.2007 | 01.01.2008 | geändert | GS 36.497 |
