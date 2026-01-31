@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "721.111"
 title: "Verordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/721.111/versions/2495/show_as_json"
+version: "2026-02-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/721.111/versions/2975/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19794"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Planungs- und Baugesetz
 
 (V PBG)
 
-Vom 20. November 2018 (Stand 1. Januar 2024)
+Vom 20. November 2018 (Stand 1. Februar 2026)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf § 47 Abs. 1 Bst. d der Verfassung des Kantons Zug vom 31. Januar 1894[^1] sowie auf § 3 Abs. 2 und § 62 des Planungs- und Baugesetzes vom 26. November 1998[^2],
+gestützt auf § 47 Abs. 1 Bst. d der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^1] sowie auf § 3 Abs. 2 und § 62 des Planungs- und Baugesetzes (PBG) vom 26. November 1998[^2], \*
 
 beschliesst:
 
@@ -106,7 +106,9 @@ beschliesst:
 
 <sup>2</sup> Kann dieser infolge früherer Abgrabungen und Aufschüttungen nicht mehr festgestellt werden, ist vom natürlichen Geländeverlauf der Umgebung auszugehen[^6].
 
-<sup>3</sup> Lässt sich auch der natürliche Geländeverlauf in der Umgebung nicht mehr ermitteln, so ist das Terrain, wie es seit mehr als 15 Jahren besteht, massgebend.
+<sup>2a</sup> Veränderungen des natürlich gewachsenen Geländeverlaufs – sowohl auf dem Baugrundstück (Abs. 1) als auch in der Umgebung (Abs. 2) – sind unbeachtlich, wenn sie über 15 Jahre zurückliegen oder geringfügig sind. \*
+
+<sup>3</sup> Lässt sich auch der natürliche Geländeverlauf in der Umgebung nicht mehr ermitteln, so ist das Terrain massgebend, wie es heute auf dem Baugrundstück besteht. \*
 
 <sup>4</sup> Aus planerischen oder erschliessungstechnischen Gründen kann das massgebende Terrain in einem Planungs- oder im Baubewilligungsverfahren abweichend festgelegt werden[^7], namentlich aus Gründen des Hochwasserschutzes, zur Gewährleistung einer Erschliessung mit angemessenen Steigungen, zur Minderung von Immissionen oder zur besseren Einordnung in das Ortsbild.
 
@@ -205,7 +207,7 @@ beschliesst:
 
 ###### § 25 Attikageschosse
 
-<sup>1</sup> Attikageschosse sind auf Flachdächern aufgesetzte, zusätzliche Geschosse. Das Attikageschoss muss in Bezug auf seine Grundfläche auf mindestens einer Gebäudelängs- oder Gebäudebreitseite um mindestens 1 m gegenüber dem darunter liegenden Geschoss zurückversetzt sein[^24].
+<sup>1</sup> Attikageschosse sind auf Flachdächern aufgesetzte, zusätzliche Geschosse. Das Attikageschoss muss in Bezug auf seine Grundfläche auf mindestens einer Gebäudelängs- oder Gebäudebreitseite um mindestens 1 m gegenüber dem darunter liegenden Geschoss zurückversetzt sein[^24]. In begründeten Einzelfällen kann die Baubewilligungsbehörde den erforderlichen Rückversatz auf einen Fassadenabschnitt begrenzen. \*
 
 <sup>2</sup> Die Grundfläche eines Attikageschosses darf samt verglasten Terrassen höchstens 60 % der Fläche des darunter liegenden Vollgeschosses einschliesslich allfälliger verglaster Balkone oder Loggien betragen.
 
@@ -338,7 +340,7 @@ beschliesst:
 
 ###### § 37 Baumassenziffer
 
-<sup>1</sup> Die Baumassenziffer (BMZ) ist das Verhältnis des Bauvolumens über dem massgebenden Terrain (BVm) zur anrechenbaren Grundstücksfläche. Als Bauvolumen über dem massgebenden Terrain gilt das Volumen des Baukörpers in seinen Aussenmassen. Die Volumen offener Gebäudeteile, die weniger als zur Hälfte durch Abschlüsse (beispielsweise Wände) umgrenzt sind, werden nicht angerechnet[^37].
+<sup>1</sup> Die Baumassenziffer (BMZ) ist das Verhältnis des Bauvolumens über dem massgebenden Terrain (BVm) zur anrechenbaren Grundstücksfläche. Als Bauvolumen über dem massgebenden Terrain gilt das Volumen des Baukörpers in seinen Aussenmassen. Nicht angerechnet werden die Volumen offener Gebäudeteile, die entweder weniger als zur Hälfte durch Abschlüsse (Wände und Dach ohne Boden) umgrenzt sind oder kein Dach aufweisen[^37]. \*
 
 <sup>2</sup> Vor- und Rücksprünge wie übliche Vordächer, Kamine, Brüstungen und dergleichen (zusätzlich zu IVHB 3.3) werden nicht angerechnet.
 
@@ -656,7 +658,7 @@ beschliesst:
 
 <sup>1</sup> Baugesuche und bisherige Sondernutzungspläne jener Gemeinden, welche ihre Nutzungspläne und Bauordnung noch nicht an diese Verordnung angepasst haben, werden nach bisherigem Recht[^44] beurteilt.
 
-<sup>2</sup> Im Gegensatz zu bisherigen Sondernutzungsplänen (§ 71a Abs. 1 Bst. b PBG[^45]) sind neue Sondernutzungspläne spätestens bis zur Anpassung der Nutzungspläne und der Bauordnung an diese Verordnung, längstens jedoch bis 2025 mit Ausnahme der Berechnung der Ausnützungs- sowie der Baumassen- und Grünflächenziffer nach neuem Recht zu beurteilen. \*
+<sup>2</sup> Im Gegensatz zu bisherigen Sondernutzungsplänen (§ 71a Abs. 1 Bst. b PBG[^45]) sind neue Sondernutzungspläne spätestens bis zur Anpassung der Nutzungspläne und der Bauordnung an diese Verordnung, mit Ausnahme der Berechnung der Ausnützungs- sowie der Baumassen- und Grünflächenziffer, nach neuem Recht zu beurteilen. \*
 
 <sup>3</sup> Das bisherige Recht findet Anwendung auf Baugesuche, die im Zeitpunkt des Inkrafttretens der an diese Verordnung angepassten Nutzungspläne und Bauvorschriften vollständig eingereicht und hängig sind, es sei denn, für die Bauherrschaft ist eine Beurteilung nach neuem Recht günstiger.
 
@@ -718,14 +720,23 @@ GS 2018/056
 | 14.11.2023 | 01.01.2024 | § 49 | Titel geändert | GS 2023/063 |
 | 14.11.2023 | 01.01.2024 | § 49 Abs. 2 | geändert | GS 2023/063 |
 | 14.11.2023 | 01.01.2024 | § 74 Abs. 2 | geändert | GS 2023/063 |
+| 20.01.2026 | 01.02.2026 | Ingress | geändert | GS 2026/006 |
+| 20.01.2026 | 01.02.2026 | § 11 Abs. 2a | eingefügt | GS 2026/006 |
+| 20.01.2026 | 01.02.2026 | § 11 Abs. 3 | geändert | GS 2026/006 |
+| 20.01.2026 | 01.02.2026 | § 25 Abs. 1 | geändert | GS 2026/006 |
+| 20.01.2026 | 01.02.2026 | § 37 Abs. 1 | geändert | GS 2026/006 |
+| 20.01.2026 | 01.02.2026 | § 74 Abs. 2 | geändert | GS 2026/006 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.11.2018 | 01.01.2019 | Erstfassung | GS 2018/056 |
+| Ingress | 20.01.2026 | 01.02.2026 | geändert | GS 2026/006 |
 | § 7 Abs. 1 | 14.11.2023 | 01.01.2024 | geändert | GS 2023/063 |
 | § 7 Abs. 2 | 14.11.2023 | 01.01.2024 | eingefügt | GS 2023/063 |
+| § 11 Abs. 2a | 20.01.2026 | 01.02.2026 | eingefügt | GS 2026/006 |
+| § 11 Abs. 3 | 20.01.2026 | 01.02.2026 | geändert | GS 2026/006 |
 | § 17 Abs. 1 | 14.11.2023 | 01.01.2024 | geändert | GS 2023/063 |
 | § 17 Abs. 2 | 14.11.2023 | 01.01.2024 | eingefügt | GS 2023/063 |
 | § 17 Abs. 3 | 14.11.2023 | 01.01.2024 | eingefügt | GS 2023/063 |
@@ -734,6 +745,7 @@ GS 2018/056
 | § 18 Abs. 2 | 14.11.2023 | 01.01.2024 | geändert | GS 2023/063 |
 | § 23 Abs. 1 | 14.11.2023 | 01.01.2024 | geändert | GS 2023/063 |
 | § 23 Abs. 2 | 14.11.2023 | 01.01.2024 | eingefügt | GS 2023/063 |
+| § 25 Abs. 1 | 20.01.2026 | 01.02.2026 | geändert | GS 2026/006 |
 | § 26 Abs. 1 | 14.11.2023 | 01.01.2024 | geändert | GS 2023/063 |
 | § 27 Abs. 1 | 14.11.2023 | 01.01.2024 | geändert | GS 2023/063 |
 | § 29 Abs. 1 | 14.11.2023 | 01.01.2024 | geändert | GS 2023/063 |
@@ -748,6 +760,7 @@ GS 2018/056
 | § 35 Abs. 2, k) | 14.11.2023 | 01.01.2024 | eingefügt | GS 2023/063 |
 | § 35 Abs. 2, l) | 14.11.2023 | 01.01.2024 | eingefügt | GS 2023/063 |
 | § 36 Abs. 2 | 14.11.2023 | 01.01.2024 | geändert | GS 2023/063 |
+| § 37 Abs. 1 | 20.01.2026 | 01.02.2026 | geändert | GS 2026/006 |
 | § 39 Abs. 3 | 14.11.2023 | 01.01.2024 | eingefügt | GS 2023/063 |
 | § 42 Abs. 1 | 14.11.2023 | 01.01.2024 | geändert | GS 2023/063 |
 | § 42 Abs. 1, a) | 14.11.2023 | 01.01.2024 | aufgehoben | GS 2023/063 |
@@ -769,6 +782,7 @@ GS 2018/056
 | § 72 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 | § 73 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 | § 74 Abs. 2 | 14.11.2023 | 01.01.2024 | geändert | GS 2023/063 |
+| § 74 Abs. 2 | 20.01.2026 | 01.02.2026 | geändert | GS 2026/006 |
 
 [^1]: BGS 111.1
 [^2]: BGS 721.11
