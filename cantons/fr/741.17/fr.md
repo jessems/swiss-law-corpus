@@ -1,134 +1,99 @@
 ---
 jurisdiction: "FR"
 number: "741.17"
-title: "Verordnung über die Zuständigkeit der Gemeinde Freiburg im Bereich Strasse"
+title: "Verordnung über die Kompetenzdelegierung im Bereich Mobilitätsinfrastruktur an die Gemeinde Freiburg"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214936/fr"
+version: "2026-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.17/versions/8412/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33524"
-format: "pdf"
+format: "lexwork"
 ---
 
 741.17
-Ordonnance déléguant à la commune de Fribourg des
-compétences en matière routière
-du 22.05.2012 (version entrée en vigueur le 01.02.2022)
+
+Ordonnance déléguant à la commune de Fribourg des compétences en matière d'infrastructure de mobilité
+
+du 23.02.2026 (version entrée en vigueur le 01.02.2026)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu l'article 3 al. 2 de la loi fédérale du 19 décembre 1958 sur la circulation
-routière (LCR);
-Vu l'article 2 let. i de la loi du 12 novembre 1981 d'application de la législation fédérale sur la circulation routière (LALCR);
-Vu les articles 51, 77 al. 3 et 83a al. 3 de la loi du 15 décembre 1967 sur les
-routes (LR);
+
+Vu l'article 3 al. 2 de la loi fédérale du 19 décembre 1958 sur la circulation routière (LCR);
+
+Vu l'article 2 al. 1 let. i de la loi du 12 novembre 1981 d'application de la législation fédérale sur la circulation routière (LALCR);
+
+Vu les articles 62, 77 al. 2 et 91 al. 2 de la loi du 5 novembre 2021 sur la mobilité (LMob);
 
 Considérant:
-La législation sur les routes et la circulation routière permet à l'Etat d'octroyer
-certaines compétences aux communes ou groupements de communes qui dis
-posent des services nécessaires.
-La commune de Fribourg dispose déjà d'une telle délégation de compétences.
-Cependant, le 3 mai 2012, elle a demandé que, en matière de circulation routière, cette délégation soit modifiée de façon à permettre une meilleure coordination des procédures en cause (art. 25a LAT).
-Pour donner suite à cette requête, l'Etat restera donc compétent pour interdire
-et restreindre la circulation et le stationnement pour les projets cantonaux si
-tués sur le territoire de la commune de Fribourg.
-Sur la proposition de la Direction de l'aménagement, de l'environnement et
-des constructions,
+
+La législation sur la mobilité et la circulation routière permet à l'Etat d'octroyer certaines compétences aux communes ou groupements de communes qui disposent de services nécessaires.
+
+La commune de Fribourg bénéficie déjà d'une telle délégation depuis le 7 juillet 1998, révisée en 2012. Par demande du 15 décembre 2022, elle a sollicité l'actualisation de cette délégation en vue de l'entrée en vigueur de la nouvelle loi sur la mobilité ainsi que l'extension de ses compétences.
+
+La présente ordonnance se limite à régler la délégation des compétences de l'Etat. Les compétences des communes qui lui sont données par la législation en la matière ne font pas l'objet de la présente ordonnance.
+
+Sur la proposition de la Direction du développement territorial, des infrastructures, de l'environnement et des constructions,
 
 Arrête:
 
-1
+###### Art. 1 Projets d'infrastructure de mobilité
 
-741.17
-Art. 1
-1
-En matière routière, la commune de Fribourg a la compétence: 1)
-a) d'établir des plans de route cantonale pour les sections représentées sur
-le plan no 1 et de pourvoir à leur exécution, à l'exclusion des ouvrages
-d'art;
-b) d'exécuter le service d'hiver et les autres travaux d'entretien et d'exploitation pour les sections représentées sur le plan no 2;
-c) d'interdire et de restreindre la circulation et le stationnement sur son territoire, à l'exception des limitations de vitesse.
-2
-L'Etat, par la Direction du développement territorial, des infrastructures, de
-la mobilité et de l'environnement, reste toutefois compétent pour interdire et
-restreindre la circulation et le stationnement pour les projets cantonaux situés
-sur le territoire de la commune.
-Art. 2
-1
-La commune de Fribourg fait l'avance des frais relatifs à la tâche mentionnée à l'article 1 al. 1 let. a.
-2
-Elle assume en totalité les autres frais, notamment ceux qui sont liés à la signalisation, au marquage et à la publication, pour les objets ressortissant à sa
-compétence.
-Art. 3
-1
-La commune de Fribourg soumet au Service des ponts et chaussées tous les
-projets routiers et tous les travaux d'exécution qui relèvent de sa compétence
-au sens de l'article 1 al. 1 let. a, afin que soient déterminées les modalités tech
-niques et la participation financière éventuelle de l'Etat.
-2
-Cette consultation doit avoir lieu durant la phase d'élaboration desdits projets et travaux, mais au plus tard jusqu'au 31 mai de chaque année.
-Art. 4
-1
-L'arrêté du Conseil d'Etat no 1420 du 7 juillet 1998 concernant la délégation
-de compétence en matière routière en faveur de la commune de Fribourg est
-abrogé.
-Art. 5
-1
-La présente ordonnance entre en vigueur le 1er juin 2012.
-1)
+<sup>1</sup> La commune de Fribourg (ci-après: la commune) est compétente pour établir les plans des projets d'infrastructures de mobilité et en assurer l'exécution sur les réseaux de mobilité cantonaux situés sur son territoire, à l'exclusion des ouvrages d'art (tels que répertoriés sur le portail cartographique cantonal; soit les ponts, tunnels, galeries couvertes, tranchées couvertes et autres structures porteuses).
 
-Note d'auteur: les plans mentionnés à l'alinéa 1 let. a et b de cet article peuvent être consultés
-au- près du Service des ponts et chaussées.
+<sup>2</sup> Les projets sont soumis à un examen préalable du Service des ponts et chaussées (ci-après: SPC) puis, à nouveau pour validation et signature avant la mise à l'enquête, notamment pour les acquisitions de terrain.
 
-2
+###### Art. 2 Entretien et service hivernal
 
-741.17
-Tableau des modifications – Par date d'adoption
-Adoption
+<sup>1</sup> La commune exécute l'entretien courant et constructif, le service hivernal et le balayage de tous les réseaux de mobilité cantonaux sur son territoire.
 
-Elément touché
+<sup>2</sup> Sont exclus de cette délégation et restent de la compétence de l'Etat:
 
-22.05.2012
-18.03.2022
+- a) tous les ouvrages d'art (tels que répertoriés sur le portail cartographique cantonal); en particulier le pont de la Poya y compris le carrefour de Bellevue, sauf le déneigement de la voie mixte piétons-vélo du pont de la Poya qui fait l'objet de la délégation prévue à l'alinéa 1;
+- b) le tronçon routier Bourguillon–Marly.
 
-Acte
-Art. 1 al. 2
+###### Art. 3 Signalisation et mesures de circulation
 
-Type de
-modification
-acte de base
-modifié
+<sup>1</sup> La commune est compétente pour ordonner, installer et entretenir la signalisation routière (y compris la limitation de vitesse), y compris les feux de circulation, sur toutes les infrastructures de mobilité sur son territoire. Par ailleurs, la commune est chargée de requérir un préavis de la police cantonale en application de l'article 5 al. 2b LALCR[^1].
 
-Entrée en
-vigueur
-01.06.2012
-01.02.2022
+<sup>2</sup> Sont exclues de cette délégation:
 
-Source (ROF depuis 2002)
+- a) les limitations de vitesse sur les infrastructures de mobilité cantonales;
+- b) les feux de circulation des carrefours Bellevue, Général-Guisan et du pont de Poya;
+- c) les mesures de stationnement sur routes cantonales.
 
-Entrée en
-vigueur
-01.06.2012
-01.02.2022
+###### Art. 4 Gestion intelligente du trafic
 
-Source (ROF depuis 2002)
+<sup>1</sup> La mise en place de systèmes de gestion intelligente du trafic sur routes cantonales relève de la compétence de l'Etat.
 
-2012_045
-2022_032
+###### Art. 5 Financement et planification
 
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 1 al. 2
+<sup>1</sup> La commune assume en totalité les frais liés à son fonctionnement interne, à son personnel affecté aux tâches déléguées.
 
-Type de
-modification
-acte de base
-modifié
+<sup>2</sup> Les frais relatifs aux projets d'infrastructure et d'entretien constructif sont avancés par la commune.
 
-Adoption
-22.05.2012
-18.03.2022
+<sup>3</sup> Pour des raisons de planification budgétaire, la commune soumet au SPC, pour validation, au plus tard le 31 janvier, l'ensemble des projets prévus pour l'année suivante.
 
-3
+###### Art. 6 Surveillance et voies de recours
 
-2012_045
-2022_032
+<sup>1</sup> Toute décision de la commune prise en application de présente ordonnance est soumises à la surveillance du SPC. Une copie des décisions rendues doit lui être adressée.
+
+<sup>2</sup> Les décisions prises par la commune en application de l'article 1 sont soumises à la procédure prévue à l'article 99 al. 1 let. b LMob[^2].
+
+<sup>3</sup> Les autres décisions prises par la commune en application de cette ordonnance sont soumises à la procédure prévue à l'article 153 de la loi du 25 septembre 1980 sur les communes[^3].
+
+2026_018
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 23.02.2026 | Acte | acte de base | 01.02.2026 | 2026_018 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 23.02.2026 | 01.02.2026 | 2026_018 |
+
+[^1]: RSF 781.1
+[^2]: RSF 780.1
+[^3]: RSF 140.1

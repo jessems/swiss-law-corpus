@@ -1,124 +1,99 @@
 ---
 jurisdiction: "FR"
 number: "741.17"
-title: "Verordnung über die Zuständigkeit der Gemeinde Freiburg im Bereich Strasse"
+title: "Verordnung über die Kompetenzdelegierung im Bereich Mobilitätsinfrastruktur an die Gemeinde Freiburg"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214936/de"
+version: "2026-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.17/versions/8412/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33524"
-format: "pdf"
+format: "lexwork"
 ---
 
 741.17
-Verordnung über die Zuständigkeit der Gemeinde Freiburg
-im Bereich Strasse
-vom 22.05.2012 (Fassung in Kraft getreten am 01.02.2022)
+
+Verordnung über die Kompetenzdelegierung im Bereich Mobilitätsinfrastruktur an die Gemeinde Freiburg
+
+vom 23.02.2026 (Fassung in Kraft getreten am 01.02.2026)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf Artikel 3 Abs. 2 des Strassenverkehrsgesetzes des Bundes vom
-19. Dezember 1958 (SVG);
-gestützt auf Artikel 2 Bst. i des Gesetzes vom 12. November 1981 zur Ausfüh- rung der Bundesgesetzgebung über den Strassenverkehr (AGSVG);
-gestützt auf die Artikel 51, 77 Abs. 3 und 83a Abs. 3 des Strassengesetzes
-vom 15. Dezember 1967 (StrG);
+
+gestützt auf Artikel 3 Abs. 2 des Strassenverkehrsgesetzes des Bundes vom 19. Dezember 1958 (SVG);
+
+gestützt auf Artikel 2 Abs. 1 Bst. i des Gesetzes vom 12. November 1981 zur Ausführung der Bundesgesetzgebung über den Strassenverkehr (AGSVG);
+
+gestützt auf die Artikel 62, 77 Abs. 2 und 91 Abs. 2 des Mobilitätsgesetzes vom 5. November 2021 (MobG);
 
 in Erwägung:
-Die Strassen- und Strassenverkehrsgesetzgebung gibt dem Staat die Möglich
-keit, Gemeinden oder Gemeindeverbänden, die über die entsprechenden
-Dienste verfügen, bestimmte Befugnisse im Bereich Strasse zu erteilen.
-Die Gemeinde Freiburg besitzt bereits solche Befugnisse. Sie ersuchte jedoch
-am 3. Mai 2012 darum, dass ihre Zuständigkeit im Bereich des Strassenver
-kehrs mit Blick auf eine bessere Koordination der einschlägigen Verfahren
-(Art. 25a RPG) angepasst werde.
-Der Staat wird entsprechend bei kantonalen Projekten auf dem Gebiet der
-Gemeinde Freiburg für Verkehrs- und Parkierverbote bzw. -einschränkungen
-verantwortlich sein.
-Auf Antrag der Raumplanungs-, Umwelt- und Baudirektion,
-Art. 1
-1
-Die Gemeinde Freiburg ist im Bereich Strasse zuständig für: 1)
-a) das Ausarbeiten und Ausführen der Pläne für die im Plan Nr. 1 festgelegten Kantonsstrassenabschnitte; davon ausgenommen sind die Kunstbauten;
-1)
 
-Anmerkung des Autors: die im Absatz 1 Bst. a und b erwähnten Pläne können beim Tiefbau amt eingesehen werden.
+Die Mobilitäts- und Strassenverkehrsgesetzgebung gibt dem Staat die Möglichkeit, Gemeinden oder Gemeindeverbänden, die über die entsprechenden Dienste verfügen, bestimmte Kompetenzen zu erteilen.
 
-1
+Die Gemeinde Freiburg verfügt seit dem 7. Juli 1998 über solche Kompetenzen, die 2012 einer ersten Überarbeitung unterzogen wurden. Mit Blick auf das neue Mobilitätsgesetz beantragte die Gemeinde am 15. Dezember 2022 eine erneute Aktualisierung der Delegation und die Erweiterung ihrer Kompetenzen.
 
-741.17
-b)
+Diese Verordnung regelt ausschliesslich die Delegation staatlicher Kompetenzen. Die den Gemeinden durch die einschlägige Gesetzgebung übertragenen Kompetenzen fallen nicht in ihren Anwendungsbereich.
 
-das Ausführen des Winterdienstes und der anderen für den Unterhalt
-und Betrieb nötigen Arbeiten auf den im Plan Nr. 2 festgelegten
-Abschnitten;
-c) das Erlassen von Bestimmungen über Verbot und Einschränkung des
-Verkehrs und des Parkierens auf ihrem Gebiet; davon ausgenommen
-sind Bestimmungen über die Höchstgeschwindigkeit.
-2
-Bei kantonalen Projekten auf dem Gemeindegebiet bleibt der Staat, vertreten von der Direktion für Raumentwicklung, Infrastruktur, Mobilität und
-Umwelt, zuständig für das Erlassen von Bestimmungen über Verbot und Einschränkung des Verkehrs und des Parkierens.
-Art. 2
-1
-Die Gemeinde Freiburg leistet den Kostenvorschuss für die Aufgaben nach
-Artikel 1 Abs. 1 Bst. a.
-2
-Sie trägt die Gesamtheit der übrigen Kosten bei den Objekten, die in ihren
-Zuständigkeitsbereich fallen, namentlich der Kosten für Signalisationen,
-Markierungen und Veröffentlichungen.
-Art. 3
-1
-Die Gemeinde Freiburg unterbreitet dem Tiefbauamt alle Strassenprojekte
-und Arbeiten, für die sie nach Artikel 1 Abs. 1 Bst. a zuständig ist, damit die
-technischen Bedingungen und eine allfällige finanzielle Beteiligung des
-Staats festgelegt werden können.
-2
-Diese Anhörung findet während der Ausarbeitung der Projekte und Arbeiten
-statt, spätestens aber am 31. Mai jedes Jahres.
-Art. 4
-1
-Der Staatsratsbeschluss Nr. 1420 vom 7. Juli 1998 über die Zuständigkeit
-der Gemeinde Freiburg im Bereich der Strasse wird aufgehoben.
-Art. 5
-1
-Diese Verordnung tritt am 1. Juni 2012 in Kraft.
+Auf Antrag der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt,
 
-2
+beschliesst:
 
-741.17
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-22.05.2012
-18.03.2022
+###### Art. 1 Mobilitätsinfrastrukturprojekte
 
-Berührtes Element
-Erlass
-Art. 1 Abs. 2
+<sup>1</sup> Die Gemeinde Freiburg ist zuständig für die Erstellung der Pläne für die Mobilitätsinfrastrukturprojekte und deren Umsetzung auf den kantonalen Mobilitätsnetzen, die sich auf ihrem Gebiet befinden; davon ausgenommen sind Kunstbauten, wie sie auf dem Kartenportal des Kantons aufgeführt sind (Brücken, Tunnel, überdeckte Galerien, Überdeckungen und andere tragende Strukturen).
 
-Änderungstyp
-Grunderlass
-geändert
+<sup>2</sup> Die Projekte werden, insbesondere für die Landerwerbe, zunächst dem Tiefbauamt (TBA) zur Vorprüfung und anschliessend erneut zur Validierung und Unterzeichnung vorgelegt, bevor sie öffentlich aufgelegt werden.
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.06.2012
-2012_045
-01.02.2022
-2022_032
+###### Art. 2 Unterhalt und Winterdienst
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Art. 1 Abs. 2
+<sup>1</sup> Die Gemeinde führt den betrieblichen und baulichen Unterhalt, den Winterdienst und die Kehrarbeiten für alle kantonalen Mobilitätsnetze auf ihrem Gebiet durch.
 
-Änderungstyp
-Grunderlass
-geändert
+<sup>2</sup> Folgende Anlagen sind von der Kompetenzdelegation ausgenommen und bleiben in der Zuständigkeit des Staats:
 
-Beschluss
-22.05.2012
-18.03.2022
+- a) sämtliche Kunstbauten, wie sie auf dem Kartenportal des Kantons aufgeführt sind, insbesondere die Poyabrücke einschliesslich der Bellevue‑Kreuzung; dies gilt nicht für die Schneeräumung des gemeinsamen Wegs für Fuss- und Veloverkehr auf der Poyabrücke, die unter die Kompetenzdelegation nach Absatz 1 fällt;
+- b) der Strassenabschnitt Bourguillon–Marly.
 
-3
+###### Art. 3 Signalisation und Verkehrsmassnahmen
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.06.2012
-2012_045
-01.02.2022
-2022_032
+<sup>1</sup> Die Gemeinde ist zuständig für die Anordnung, Installation und Wartung der Strassensignalisation (einschliesslich Höchstgeschwindigkeit) und Lichtsignalanlagen auf allen Mobilitätsinfrastrukturen, die sich auf ihrem Gebiet befinden. Sie ist in diesem Zusammenhang dafür zuständig, bei der Kantonspolizei eine Stellungnahme gemäss Artikel 5 Abs. 2b AGSVG[^1] einzuholen.
+
+<sup>2</sup> Von der Kompetenzdelegation ausgenommen sind:
+
+- a) die Signalisation der Höchstgeschwindigkeit auf den kantonalen Mobilitätsinfrastrukturen;
+- b) die Lichtsignalanlagen der Bellevue- und der Général-Guisan-Kreuzung sowie der Poyabrücke;
+- c) die Parkierungsmassnahmen auf Kantonsstrassen.
+
+###### Art. 4 Intelligentes Verkehrsmanagement
+
+<sup>1</sup> Für die Einrichtung von intelligenten Verkehrsmanagementsystemen auf Kantonsstrassen ist der Staat zuständig.
+
+###### Art. 5 Finanzierung und Planung
+
+<sup>1</sup> Die Gemeinde übernimmt sämtliche Kosten für ihren internen Betrieb und für das Personal, das für die delegierten Aufgaben eingesetzt wird.
+
+<sup>2</sup> Die Kosten für Infrastrukturprojekte und den baulichen Unterhalt werden von der Gemeinde vorfinanziert.
+
+<sup>3</sup> Aus Gründen der Budgetplanung legt die Gemeinde dem TBA spätestens am 31. Januar alle für das folgende Jahr geplanten Projekte zur Validierung vor.
+
+###### Art. 6 Aufsicht und Rechtspflege
+
+<sup>1</sup> Alle Entscheide, welche die Gemeinde in Anwendung dieser Verordnung trifft, unterliegen der Aufsicht des TBA, das mit Kopie des Entscheids informiert wird.
+
+<sup>2</sup> Die in Anwendung von Artikel 1 erlassenen Entscheide der Gemeinde unterliegen dem Verfahren gemäss Artikel 99 Abs. 1 Bst. b MobG[^2].
+
+<sup>3</sup> Für alle übrigen Entscheide der Gemeinde nach dieser Verordnung gilt das Verfahren gemäss Artikel 153 des Gesetzes vom 25. September 1980 über die Gemeinden[^3].
+
+2026_018
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 23.02.2026 | Erlass | Grunderlass | 01.02.2026 | 2026_018 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 23.02.2026 | 01.02.2026 | 2026_018 |
+
+[^1]: SGF 781.1
+[^2]: SGF 780.1
+[^3]: SGF 140.1
