@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Ordinanza 2 del 10 maggio 2000 concernente la legge sul lavoro (OLL 2) (Disposizioni speciali per determinate categorie di aziende e di lavoratori)"
 short: "OLL 2"
 lang: "it"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2000-244-20251201-it-xml.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20260201/it/xml/fedlex-data-admin-ch-eli-cc-2000-244-20260201-it-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinanza 2<br>concernente la legge sul lavoro
 
 (Disposizioni speciali per determinate categorie di aziende<br>e di lavoratori)
 
-del 10 maggio 2000 (Stato 1° dicembre 2025)
+del 10 maggio 2000 (Stato 1° febbraio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -549,6 +549,10 @@ Alle aziende del settore automobilistico e ai lavoratori in esse occupati si app
 
 <sup>2</sup> L’azienda deve pubblicare nel Foglio ufficiale svizzero di commercio, almeno 14 giorni prima dell’inizio dei lavori, i cantieri in cui sono impiegati lavoratori durante la notte secondo il capoverso 1. La pubblicazione deve indicare il nome dell’azienda, il luogo d’impiego, il numero di lavoratori interessati e la durata del lavoro notturno previsto.
 
+###### Art. 48b[^73] Aziende che effettuano lavori riguardanti la segnaletica stradale, le demarcazioni stradali e i sistemi di sicurezza passivi
+
+Alle aziende che effettuano lavori riguardanti la segnaletica stradale, le demarcazioni stradali e i sistemi di sicurezza passivi e ai lavoratori occupati da tali aziende si applica l’articolo 4 capoversi 1 e 2 per tutta la notte e l’intera domenica, sempreché si tratti di lavori eseguiti su strade pubbliche per conto della Confederazione, dei Cantoni o dei Comuni e il lavoro notturno e domenicale sia necessario per motivi di sicurezza o inerenti alla tecnica della circolazione.
+
 ###### Art. 49 Aziende d’approvvigionamento in energia e acqua
 
 Alle aziende che garantiscono l’approvvigionamento in elettricità, gas, calore e acqua e ai lavoratori in esse occupati nella produzione e per assicurare la distribuzione si applica l’articolo 4 per tutta la notte, tutta la domenica e per il lavoro continuo.
@@ -557,7 +561,7 @@ Alle aziende che garantiscono l’approvvigionamento in elettricità, gas, calor
 
 Alle aziende di depurazione delle acque di scarico e di smaltimento dei rifiuti domestici e ai lavoratori in esse occupati per l’esercizio e la manutenzione degli impianti si applica l’articolo 4 per tutta la notte, tutta la domenica e per il lavoro continuo.
 
-###### Art. 51[^73] Aziende di pulizia
+###### Art. 51[^74] Aziende di pulizia
 
 Alle aziende di pulizia e ai lavoratori in esse occupati per le attività di pulizia si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché l’articolo 12 capoverso 1, purché l’intervento:
 
@@ -568,7 +572,7 @@ Alle aziende di pulizia e ai lavoratori in esse occupati per le attività di pul
   - 2. titolare di un permesso che la autorizzi a ricorrere a un sistema di organizzazione del tempo di lavoro di 24 ore su 24, 7 giorni su 7, o
   - 3. per la quale il lavoro notturno e domenicale è previsto da una legge.
 
-###### Art. 51a[^74] Personale che svolge lavori di manutenzione
+###### Art. 51a[^75] Personale che svolge lavori di manutenzione
 
 <sup>1</sup>
 
@@ -579,11 +583,11 @@ Ai lavoratori che svolgono lavori di manutenzione si applica l’articolo 4 per 
 
 <sup>2</sup> Sono considerati lavori di manutenzione in particolare le riparazioni, i rinnovi e le misure volte a prevenire le interruzioni, quali le ispezioni.
 
-###### Art. 51b[^75] Aziende che garantiscono il servizio invernale
+###### Art. 51b[^76] Aziende che garantiscono il servizio invernale
 
 Alle aziende che garantiscono il servizio invernale e ai lavoratori in esse occupati per lo spargimento del sale e lo sgombero della neve si applica l’articolo 4 per tutta la notte e tutta la domenica.
 
-###### Art. 52[^76] Aziende per la trasformazione di prodotti agricoli
+###### Art. 52[^77] Aziende per la trasformazione di prodotti agricoli
 
 <sup>1</sup> Alle aziende per la trasformazione di prodotti agricoli e ai lavoratori in esse occupati si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 5, 8 capoverso 1, 9, 10 capoverso 1, 11, 12 capoverso 2<sup>bis</sup>, 13 e 14 capoverso 2, purché una trasformazione immediata sia necessaria per evitare un notevole deterioramento della qualità dei prodotti.
 
@@ -593,9 +597,9 @@ Alle aziende che garantiscono il servizio invernale e ai lavoratori in esse occu
 
 ###### Art. 53 Diritto previgente: abrogazione
 
-L’ordinanza 2 del 14 gennaio 1966[^77] per l’esecuzione della legge sul lavoro nell’industria, nell’artigianato e nel commercio (Disposizioni speciali per determinate categorie di aziende o di lavoratori) è abrogata.
+L’ordinanza 2 del 14 gennaio 1966[^78] per l’esecuzione della legge sul lavoro nell’industria, nell’artigianato e nel commercio (Disposizioni speciali per determinate categorie di aziende o di lavoratori) è abrogata.
 
-###### Art. 54[^78]
+###### Art. 54[^79]
 
 ###### Art. 55 Entrata in vigore
 
@@ -673,9 +677,10 @@ La presente ordinanza entra in vigore il 1° agosto 2000.
 [^70]: RS 822.21
 [^71]: Introdotto dalla cifra I dell’O del 1° set. 2021, in vigore dal 1° nov. 2021 (RU 2021 543).
 [^72]: RS 725.11
-[^73]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 101).
-[^74]: Introdotto dalla cifra I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 101).
+[^73]: Introdotto dalla cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 848).
+[^74]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 101).
 [^75]: Introdotto dalla cifra I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 101).
-[^76]: Nuovo testo giusta il n I dell’O del 17 ago. 2016, in vigore dal 1° set. 2016 (RU 2016 2949).
-[^77]: [RU 1966 119]
-[^78]: Abrogato dalla cifra IV n. 38 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^76]: Introdotto dalla cifra I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 101).
+[^77]: Nuovo testo giusta il n I dell’O del 17 ago. 2016, in vigore dal 1° set. 2016 (RU 2016 2949).
+[^78]: [RU 1966 119]
+[^79]: Abrogato dalla cifra IV n. 38 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).

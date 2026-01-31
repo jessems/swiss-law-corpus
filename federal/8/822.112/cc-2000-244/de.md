@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Verordnung 2 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen)"
 short: "ArGV 2"
 lang: "de"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2000-244-20251201-de-xml.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20260201/de/xml/fedlex-data-admin-ch-eli-cc-2000-244-20260201-de-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Verordnung 2<br>zum Arbeitsgesetz
 
 (Sonderbestimmungen für bestimmte Gruppen von Betrieben <br>oder Arbeitnehmern und Arbeitnehmerinnen)
 
-vom 10. Mai 2000 (Stand am 1. Dezember 2025)
+vom 10. Mai 2000 (Stand am 1. Februar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -549,6 +549,10 @@ Auf Betriebe des Autogewerbes und die in ihnen beschäftigten Arbeitnehmer und A
 
 <sup>2</sup> Der Betrieb muss Baustellen, auf denen Arbeitnehmerinnen und Arbeitnehmer nach Absatz 1 in der Nacht eingesetzt werden, mindestens 14 Tage vor Arbeitsbeginn im Schweizerischen Handelsamtsblatt publizieren. In der Publikation müssen der Name des Betriebs, der Einsatzort, die Anzahl der betroffenen Arbeitnehmerinnen und Arbeitnehmer und die Dauer der geplanten Nachtarbeit ersichtlich sein.
 
+###### Art. 48b[^72] Betriebe für Strassenmarkierungen, Signalisationen und passive Schutzeinrichtungen
+
+Auf Betriebe, die für Strassenmarkierungen, Signalisationen und passive Schutzeinrichtungen zuständig sind, und die von ihnen beschäftigten Arbeitnehmerinnen und Arbeitnehmer ist Artikel 4 Absätze 1 und 2 für die ganze Nacht und den ganzen Sonntag anwendbar, soweit es sich um Arbeiten auf öffentlichen Strassen im Auftrag von Bund, Kantonen oder Gemeinden handelt und die Nacht- und Sonntagsarbeit aus sicherheits- oder verkehrstechnischen Gründen notwendig ist.
+
 ###### Art. 49 Betriebe der Energie- und Wasserversorgung
 
 Auf Betriebe, die die Versorgung mit Elektrizität, Gas, Wärme oder Wasser sicherstellen und die in ihnen mit der Produktion und der Sicherstellung der Verteilung beschäftigten Arbeitnehmer und Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht, den ganzen Sonntag und für den ununterbrochenen Betrieb anwendbar.
@@ -557,7 +561,7 @@ Auf Betriebe, die die Versorgung mit Elektrizität, Gas, Wärme oder Wasser sich
 
 Auf Betriebe der Kehricht- und Abwasserentsorgung und die in ihnen mit dem Betrieb und dem Unterhalt der Anlagen beschäftigten Arbeitnehmer und Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht, den ganzen Sonntag und für den ununterbrochenen Betrieb anwendbar.
 
-###### Art. 51[^72] Reinigungsbetriebe
+###### Art. 51[^73] Reinigungsbetriebe
 
 Auf Reinigungsbetriebe und das von ihnen beschäftigte Reinigungspersonal sind Artikel 4 für die ganze Nacht und den ganzen Sonntag sowie Artikel 12 Absatz 1 anwendbar, sofern der Einsatz:
 
@@ -568,7 +572,7 @@ Auf Reinigungsbetriebe und das von ihnen beschäftigte Reinigungspersonal sind A
   - 2. der im Besitz einer Bewilligung für ein Arbeitszeitsystem ist, bei dem während 24 Stunden an sieben Tagen der Woche gearbeitet wird, oder
   - 3. für den aufgrund eines Gesetzes Nacht- oder Sonntagsarbeit vorgesehen ist.
 
-###### Art. 51a[^73] Mit der Instandhaltung beschäftigtes Personal
+###### Art. 51a[^74] Mit der Instandhaltung beschäftigtes Personal
 
 <sup>1</sup>
 
@@ -579,11 +583,11 @@ Auf mit Instandhaltungsarbeiten beschäftigte Arbeitnehmer und Arbeitnehmerinnen
 
 <sup>2</sup> Instandhaltungsarbeiten sind insbesondere Reparaturen, Erneuerungen und Massnahmen zur Vorbeugung von Unterbrüchen wie Inspektionen.
 
-###### Art. 51b[^74] Betriebe, die im Winterdienst tätig sind
+###### Art. 51b[^75] Betriebe, die im Winterdienst tätig sind
 
 Auf Betriebe, die im Winterdienst tätig sind, und auf die von ihnen mit der Salzstreuung und der Schneeräumung beschäftigten Arbeitnehmer und Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht und den ganzen Sonntag anwendbar.
 
-###### Art. 52[^75] Betriebe für die Verarbeitung landwirtschaftlicher Produkte
+###### Art. 52[^76] Betriebe für die Verarbeitung landwirtschaftlicher Produkte
 
 <sup>1</sup> Auf die Betriebe für die Verarbeitung landwirtschaftlicher Produkte und die in ihnen beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag sowie die Artikel 5, 8 Absatz 1, 9, 10 Absatz 1, 11, 12 Absatz 2<sup>bis</sup>, 13 und 14 Absatz 2 anwendbar, sofern eine unverzügliche Verarbeitung zur Vermeidung einer erheblichen Qualitätseinbusse der Produkte notwendig ist.
 
@@ -593,9 +597,9 @@ Auf Betriebe, die im Winterdienst tätig sind, und auf die von ihnen mit der Sal
 
 ###### Art. 53 Aufhebung bisherigen Rechts
 
-Die Verordnung 2 zum Arbeitsgesetz (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern) vom 14. Januar 1966[^76] wird aufgehoben.
+Die Verordnung 2 zum Arbeitsgesetz (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern) vom 14. Januar 1966[^77] wird aufgehoben.
 
-###### Art. 54[^77]
+###### Art. 54[^78]
 
 ###### Art. 55 Inkrafttreten
 
@@ -672,9 +676,10 @@ Diese Verordnung tritt am 1. August 2000 in Kraft.
 [^69]: SR 822.21
 [^70]: Eingefügt durch Ziff. I der V vom 1. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 543).
 [^71]: SR 725.11
-[^72]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022 , in Kraft seit 1. April 2022 (AS 2022 101).
-[^73]: Eingefügt durch Ziff. I der V vom 2. Febr. 2022 , in Kraft seit 1. April 2022 (AS 2022 101).
+[^72]: Eingefügt durch Ziff. I der V vom 12. Dez. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 848).
+[^73]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022 , in Kraft seit 1. April 2022 (AS 2022 101).
 [^74]: Eingefügt durch Ziff. I der V vom 2. Febr. 2022 , in Kraft seit 1. April 2022 (AS 2022 101).
-[^75]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Sept. 2016 (AS 2016 2949).
-[^76]: [AS 1966 119]
-[^77]: Aufgehoben durch Ziff. IV 38 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^75]: Eingefügt durch Ziff. I der V vom 2. Febr. 2022 , in Kraft seit 1. April 2022 (AS 2022 101).
+[^76]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Sept. 2016 (AS 2016 2949).
+[^77]: [AS 1966 119]
+[^78]: Aufgehoben durch Ziff. IV 38 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
