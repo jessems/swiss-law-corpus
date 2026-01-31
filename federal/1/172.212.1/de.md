@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Organisationsverordnung vom 28. Juni 2000 für das Eidgenössische Departement des Innern (OV-EDI)"
 short: "OV-EDI"
 lang: "de"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2000-282-20241001-de-xml-2.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20260201/de/xml/fedlex-data-admin-ch-eli-cc-2000-282-20260201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Organisationsverordnung<br>für das Eidgenössische Departement des Innern
 
 (OV-EDI)
 
-vom 28. Juni 2000 (Stand am 1. Oktober 2024)
+vom 28. Juni 2000 (Stand am 1. Februar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -266,10 +266,10 @@ Es übernimmt darüber hinaus in enger Zusammenarbeit insbesondere mit den ander
 
 - a. Schweizerische Datenverwalterin oder schweizerischer Datenverwalter (*Swiss Data Steward*) und Statistikdatenverwalterin oder Statistikdatenverwalter (*Statistics Data Steward*);
 - b. Kompetenzzentrum für Datenwissenschaft (DSCC) des Bundes;
-- c. Geschäftsstelle des Kompetenznetzwerks für künstliche Intelligenz (CNAI) des Bundes;
+- c.[^40] …
 - d. Geschäftsstelle für Open Government Data der zentralen Bundesverwaltung.
 
-###### Art. 11 Bundesamt für Sozialversicherungen[^40]
+###### Art. 11 Bundesamt für Sozialversicherungen[^41]
 
 <sup>1</sup> Das Bundesamt für Sozialversicherungen (BSV) ist die Fachbehörde für die soziale Sicherheit.
 
@@ -277,10 +277,10 @@ Es übernimmt darüber hinaus in enger Zusammenarbeit insbesondere mit den ander
 
 Das BSV verfolgt insbesondere folgende Ziele:
 
-- a.[^41] die soziale Sicherheit gewährleisten gegenüber den Folgen von Alter, Invalidität und Verlust der versorgenden Person sowie bei Erwerbsausfall von Wehr-, Zivildienst- und Zivilschutzpflichtigen.
+- a.[^42] die soziale Sicherheit gewährleisten gegenüber den Folgen von Alter, Invalidität und Verlust der versorgenden Person sowie bei Erwerbsausfall von Wehr-, Zivildienst- und Zivilschutzpflichtigen.
 - b. die Sozialversicherungen unter Berücksichtigung der gesellschaftlichen und wirtschaftlichen Situation und deren Veränderungen nachhaltig weiterentwickeln;
 - c. die Familien-, Jugend- und Kinderpolitik sowie die Mutterschaft unterstützen und fördern;
-- d.[^42] …
+- d.[^43] …
 - e. auf den sozialen Ausgleich zwischen wirtschaftlich unterschiedlich leistungsfähigen Bevölkerungsgruppen hinarbeiten;
 
 <sup>3</sup>
@@ -292,9 +292,9 @@ Zur Verfolgung dieser Ziele nimmt das BSV folgende Funktionen wahr:
 - c. Es informiert und berät im Bereich der Sozialversicherungen.
 - d. Es fördert im Bereich der Sozialversicherungen die Zusammenarbeit zwischen den interessierten Kreisen. Es koordiniert und harmonisiert die verschiedenen Massnahmen sowohl innerhalb seines Zuständigkeitsbereiches wie auch mit den weiteren sozialpolitischen Massnahmen von Bund, Kantonen und Gemeinden.
 
-###### Art. 12[^43] Bundesamt für Lebensmittelsicherheit und Veterinärwesen
+###### Art. 12[^44] Bundesamt für Lebensmittelsicherheit und Veterinärwesen
 
-<sup>1</sup> Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) ist das Kompetenzzentrum des Bundes für die Bereiche Lebensmittelsicherheit und Gebrauchsgegenstände, Ernährung, Tiergesundheit, Tierschutz, Zulassung von Pflanzenschutzmitteln und Artenschutz im internationalen Handel.[^44]
+<sup>1</sup> Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) ist das Kompetenzzentrum des Bundes für die Bereiche Lebensmittelsicherheit und Gebrauchsgegenstände, Ernährung, Tiergesundheit, Tierschutz, Zulassung von Pflanzenschutzmitteln und Artenschutz im internationalen Handel.[^45]
 
 <sup>2</sup>
 
@@ -306,50 +306,50 @@ Das BLV verfolgt, gestützt auf wissenschaftliche Grundlagen, insbesondere folge
 - d. Es stellt sicher, dass die Tiere frei sind von Tierseuchen, die auf andere Tiere und auf den Menschen übertragbar sind.
 - e. Es sorgt für den Schutz der Tiere vor Schmerzen, Leiden oder Schäden und für die nachhaltige Nutzung frei lebender Tiere.
 - f. Es unterstützt die Öffnung der Märkte für Lebensmittel, Gebrauchsgegenstände, Tiere und tierische Produkte.
-- g.[^45] Es beurteilt Pflanzenschutzmittel hinsichtlich ihrer schädigenden Wirkung für die Gesundheit der nicht beruflichen Verwender und Verwenderinnen, der Anrainer und Anrainerinnen und Umstehender;
-- h.[^46] Es stellt sicher, dass Pflanzenschutzmittel vorschriftsgemäss zugelassen werden.
+- g.[^46] Es beurteilt Pflanzenschutzmittel hinsichtlich ihrer schädigenden Wirkung für die Gesundheit der nicht beruflichen Verwender und Verwenderinnen, der Anrainer und Anrainerinnen und Umstehender;
+- h.[^47] Es stellt sicher, dass Pflanzenschutzmittel vorschriftsgemäss zugelassen werden.
 
-<sup>3</sup> Das BLV ist vorbereitend und mitwirkend tätig bei der Erarbeitung der Erlasse in den Bereichen Lebensmittelsicherheit und Gebrauchsgegenstände, Ernährung, Tiergesundheit, Tierschutz, Zulassung von Pflanzenschutzmitteln und Artenschutz im internationalen Handel. Es beaufsichtigt und koordiniert ihren Vollzug.[^47]
+<sup>3</sup> Das BLV ist vorbereitend und mitwirkend tätig bei der Erarbeitung der Erlasse in den Bereichen Lebensmittelsicherheit und Gebrauchsgegenstände, Ernährung, Tiergesundheit, Tierschutz, Zulassung von Pflanzenschutzmitteln und Artenschutz im internationalen Handel. Es beaufsichtigt und koordiniert ihren Vollzug.[^48]
 
-<sup>4</sup> Dem BLV ist als Forschungsanstalt das Institut für Virologie und Immunologie (IVI) unterstellt. Das IVI ist das Kompetenzzentrum des Bundes im Bereich der Tierseuchenbekämpfung. Es befasst sich insbesondere mit der Diagnostik, Überwachung und Kontrolle hoch ansteckender Tierseuchen zur Verhinderung gesundheitlicher und wirtschaftlicher Schäden.[^48]
+<sup>4</sup> Dem BLV ist als Forschungsanstalt das Institut für Virologie und Immunologie (IVI) unterstellt. Das IVI ist das Kompetenzzentrum des Bundes im Bereich der Tierseuchenbekämpfung. Es befasst sich insbesondere mit der Diagnostik, Überwachung und Kontrolle hoch ansteckender Tierseuchen zur Verhinderung gesundheitlicher und wirtschaftlicher Schäden.[^49]
 
-<sup>5</sup> Dem BLV ist die Bundeseinheit für die Lebensmittelkette (BLK) administrativ zugewiesen.[^49] Die BLK wird von den Direktorinnen und Direktoren des Bundesamtes für Landwirtschaft und des BLV gemeinsam geführt. Sie unterstützt diese Ämter bei der Aufsicht über den Vollzug der Pflanzengesundheits-, Futtermittel-, Tierseuchen-, Tierschutz- und Lebensmittelgesetzgebung sowie bei der Erarbeitung des nationalen Kontrollplans. Als Koordinationsstelle trägt sie zur Gewährleistung der Lebensmittelsicherheit auf allen Produktionsstufen entlang der Lebensmittelkette bei.[^50]
+<sup>5</sup> Dem BLV ist die Bundeseinheit für die Lebensmittelkette (BLK) administrativ zugewiesen.[^50] Die BLK wird von den Direktorinnen und Direktoren des Bundesamtes für Landwirtschaft und des BLV gemeinsam geführt. Sie unterstützt diese Ämter bei der Aufsicht über den Vollzug der Pflanzengesundheits-, Futtermittel-, Tierseuchen-, Tierschutz- und Lebensmittelgesetzgebung sowie bei der Erarbeitung des nationalen Kontrollplans. Als Koordinationsstelle trägt sie zur Gewährleistung der Lebensmittelsicherheit auf allen Produktionsstufen entlang der Lebensmittelkette bei.[^51]
 
-<sup>6</sup> Dem BLV ist die Zulassungsstelle für Pflanzenschutzmittel administrativ und fachlich zugewiesen.[^51]
+<sup>6</sup> Dem BLV ist die Zulassungsstelle für Pflanzenschutzmittel administrativ und fachlich zugewiesen.[^52]
 
-###### Art. 13[^52]
+###### Art. 13[^53]
 
-###### Art. 14–15[^53]
+###### Art. 14–15[^54]
 
 # 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung
 
-###### Art. 16[^54]
+###### Art. 16[^55]
 
-###### Art. 16a[^55]
+###### Art. 16a[^56]
 
-###### Art. 16b und 16c[^56]
+###### Art. 16b und 16c[^57]
 
-###### Art. 16d[^57] Schweizerisches Nationalmuseum
+###### Art. 16d[^58] Schweizerisches Nationalmuseum
 
-Aufgaben und Organisation des Schweizerischen Nationalmuseums (SNM) sind im Museums- und Sammlungsgesetz vom 12. Juni 2009[^58] geregelt.
+Aufgaben und Organisation des Schweizerischen Nationalmuseums (SNM) sind im Museums- und Sammlungsgesetz vom 12. Juni 2009[^59] geregelt.
 
-###### Art. 16e[^59] Stiftung «Pro Helvetia»
+###### Art. 16e[^60] Stiftung «Pro Helvetia»
 
-<sup>1</sup> Aufgaben und Organisation der Stiftung «Pro Helvetia» sind im Kulturförderungsgesetz vom 11. Dezember 2009[^60] geregelt.
+<sup>1</sup> Aufgaben und Organisation der Stiftung «Pro Helvetia» sind im Kulturförderungsgesetz vom 11. Dezember 2009[^61] geregelt.
 
-<sup>2</sup> Das Personal der Pro Helvetia wird nach Obligationenrecht[^61] angestellt.
+<sup>2</sup> Das Personal der Pro Helvetia wird nach Obligationenrecht[^62] angestellt.
 
-###### Art. 16f[^62] Swissmedic, Schweizerisches Heilmittelinstitut
+###### Art. 16f[^63] Swissmedic, Schweizerisches Heilmittelinstitut
 
 <sup>1</sup> Das Schweizerische Heilmittelinstitut (Swissmedic) mit Sitz in Bern ist die Aufsichtsbehörde des Bundes für Heilmittel.
 
-<sup>2</sup> Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten sich nach dem Heilmittelgesetz vom 15. Dezember 2000[^63].
+<sup>2</sup> Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten sich nach dem Heilmittelgesetz vom 15. Dezember 2000[^64].
 
-###### Art. 16g[^64]
+###### Art. 16g[^65]
 
-###### Art. 16h[^65] Compenswiss (Ausgleichsfonds AHV/IV/EO)
+###### Art. 16h[^66] Compenswiss (Ausgleichsfonds AHV/IV/EO)
 
-Die Aufgaben und die Organisation von Compenswiss (Ausgleichsfonds AHV/IV/EO) sind im Ausgleichsfondsgesetz vom 16. Juni 2017[^66] geregelt.
+Die Aufgaben und die Organisation von Compenswiss (Ausgleichsfonds AHV/IV/EO) sind im Ausgleichsfondsgesetz vom 16. Juni 2017[^67] geregelt.
 
 # 4. Kapitel: Schlussbestimmungen
 
@@ -359,11 +359,11 @@ Das Departement erlässt eine Geschäftsordnung im Sinne von Artikel 29 RVOV.
 
 ###### Art. 18 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. Februar 1988<sup>[^67]</sup> über das Büro für die Gleichstellung von Frau und Mann wird aufgehoben.
+Die Verordnung vom 24. Februar 1988<sup>[^68]</sup> über das Büro für die Gleichstellung von Frau und Mann wird aufgehoben.
 
 ###### Art. 19 Änderung bisherigen Rechts
 
-…[^68]
+…[^69]
 
 ###### Art. 20 Inkrafttreten
 
@@ -408,32 +408,33 @@ Diese Verordnung tritt am 1. August 2000 in Kraft.
 [^37]: Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5009).
 [^38]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 723).
 [^39]: SR 431.01
-[^40]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^41]: Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5009).
-[^42]: Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5009).
-[^43]: Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
-[^44]: Fassung gemäss Anhang Ziff. 1 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^45]: Eingefügt durch Anhang Ziff. 1 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^40]: Aufgehoben durch Ziff. II der V vom 12. Dez. 2025, mit Wirkung seit 1. Febr. 2026 (AS 2025 869).
+[^41]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^42]: Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5009).
+[^43]: Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5009).
+[^44]: Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
+[^45]: Fassung gemäss Anhang Ziff. 1 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
 [^46]: Eingefügt durch Anhang Ziff. 1 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^47]: Fassung gemäss Anhang Ziff. 1 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^48]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 723).
-[^49]: Die Änd. gemäss Anhang 3 Ziff. 1 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Mai 2017, betrifft nur den französischen und italienischen Text (AS 2017 339).
-[^50]: Die Änd. gemäss Anhang 4 Ziff. 1 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020, betrifft nur den französischen und italienischen Text (AS 2020 2441).
-[^51]: Eingefügt durch Anhang Ziff. 1 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^52]: Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
-[^53]: Aufgehoben durch Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4123).
-[^54]: Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 15. Jan. 2013 (AS 2012 3631, 2013 199).
-[^55]: Eingefügt durch Art. 13 Ziff. 2 der Organisationsverordnung für das Schweizerische Heilmittelinstitut vom 28. Sept. 2001 (AS 2001 3025). Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 15. Jan. 2013 (AS 2012 3631; 2013 199).
-[^56]: Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010 (AS 2010 3175). Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 15. Jan. 2013 (AS 2012 3631; 2013 199).
-[^57]: Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^58]: SR 432.30
-[^59]: Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^60]: SR 442.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2012 angepasst.
-[^61]: SR 220
-[^62]: Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010 (AS 2010 3175). Fassung gemäss Anhang 6 Ziff. II 2 der Arzneimittelverordnung vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3577).
-[^63]: SR 812.21
-[^64]: Eingefügt durch Ziff. I der V vom 10. Juni 2011 (AS 2011 3321). Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 723).
-[^65]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 723).
-[^66]: SR 830.2
-[^67]: [AS 1988 408]
-[^68]: Die Änderungen können unter AS 2000 1837 konsultiert werden.
+[^47]: Eingefügt durch Anhang Ziff. 1 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^48]: Fassung gemäss Anhang Ziff. 1 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^49]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 723).
+[^50]: Die Änd. gemäss Anhang 3 Ziff. 1 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Mai 2017, betrifft nur den französischen und italienischen Text (AS 2017 339).
+[^51]: Die Änd. gemäss Anhang 4 Ziff. 1 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020, betrifft nur den französischen und italienischen Text (AS 2020 2441).
+[^52]: Eingefügt durch Anhang Ziff. 1 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^53]: Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
+[^54]: Aufgehoben durch Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4123).
+[^55]: Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 15. Jan. 2013 (AS 2012 3631, 2013 199).
+[^56]: Eingefügt durch Art. 13 Ziff. 2 der Organisationsverordnung für das Schweizerische Heilmittelinstitut vom 28. Sept. 2001 (AS 2001 3025). Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 15. Jan. 2013 (AS 2012 3631; 2013 199).
+[^57]: Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010 (AS 2010 3175). Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 15. Jan. 2013 (AS 2012 3631; 2013 199).
+[^58]: Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^59]: SR 432.30
+[^60]: Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^61]: SR 442.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2012 angepasst.
+[^62]: SR 220
+[^63]: Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010 (AS 2010 3175). Fassung gemäss Anhang 6 Ziff. II 2 der Arzneimittelverordnung vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3577).
+[^64]: SR 812.21
+[^65]: Eingefügt durch Ziff. I der V vom 10. Juni 2011 (AS 2011 3321). Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 723).
+[^66]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 723).
+[^67]: SR 830.2
+[^68]: [AS 1988 408]
+[^69]: Die Änderungen können unter AS 2000 1837 konsultiert werden.
