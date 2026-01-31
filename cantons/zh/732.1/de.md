@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "732.1"
 title: "Gesetz betreffend die Elektrizitätswerke des Kantons Zürich"
 lang: "de"
-version: "2025-10-01"
-source: "https://www.lexfind.ch/tolv/259157/de"
+version: "2026-02-01"
+source: "https://www.lexfind.ch/tolv/258800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23240"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ betreffend die Elektrizitätswerke des Kantons Zürich
 § 1. Die Elektrizitätswerke des Kantons Zürich (EKZ) sind eine Rechtsform
 selbstständige Anstalt des kantonalen öffentlichen Rechts mit Sitz in
 Zürich.
-§ 2.13 1 Die EKZ versorgen den Kanton wirtschaftlich, sicher und Zweck
+§ 2.12 1 Die EKZ versorgen den Kanton wirtschaftlich, sicher und Zweck
 umweltgerecht mit elektrischer Energie; ausgenommen ist das Gebiet
 der Stadt Zürich.
 2 Sie leisten einen Beitrag zur Versorgungssicherheit mit elektrischer Energie.
@@ -34,7 +34,7 @@ den Reserven erfolgen.
 2 Der Verwaltungsrat legt die Ausschüttung fest.
 § 4. Die EKZ fördern im Rahmen ihrer Tätigkeit den sparsamen Energiesparen
 Umgang mit Energie. Sie erlassen hierüber Richtlinien.
-§ 4 a.12 1 Die EKZ tragen dazu bei, die Klimaziele zu erreichen und Klimaziele und
+§ 4 a.11 1 Die EKZ tragen dazu bei, die Klimaziele zu erreichen und Klimaziele und
 die Versorgungssicherheit zu gewährleisten. Dazu ergreifen sie geeig- Versorgungsnete Massnahmen im Inland, insbesondere beim Netz, bei der Ener- sicherheit
 gieeffizienz sowie bei der Erzeugung und Speicherung von elektrischer
 Energie.
@@ -65,8 +65,8 @@ die Eigenart von Industrie, Gewerbe, Landwirtschaft, Haushalt und Wiederverkäuf
 
 Rechtsschutz
 
-§ 8 a. 1 Gegen Anordnungen der Geschäftsleitung der EKZ kann
-Rekurs beim Verwaltungsrat erhoben werden.11
+§ 8 a.6 1 Gegen Anordnungen der Direktion der EKZ kann Rekurs
+beim Verwaltungsrat erhoben werden.
 2 Anordnungen des Verwaltungsrates können mit Beschwerde beim
 Verwaltungsgericht angefochten werden.
 
@@ -80,15 +80,14 @@ Genehmigung der Jahresrechnung und des Geschäftsberichts.5
 
 Organisation
 
-§ 10.11 1 Die Organe der EKZ sind:
+§ 10. 1 Die Organe der EKZ sind:
 a. der Verwaltungsrat,
-b. die Geschäftsleitung,
-c. die Revisionsstelle.
+b. der Leitende Ausschuss,
+c. die Direktion.
 2 Der Verwaltungsrat besteht aus 15 Mitgliedern. Zwei werden vom
-Regierungsrat aus seiner Mitte und 13 vom Kantonsrat gewählt.
-3 Die Mehrheit der vom Kantonsrat gewählten Mitglieder des Verwaltungsrates soll nach Möglichkeit Wohnsitz im Kanton Zürich oder
-in den ausserkantonalen Versorgungsgebieten haben.
-4 Der Regierungsrat erlässt eine Verordnung über die Organisation
+Regierungsrat aus seiner Mitte und 13 vom Kantonsrat gewählt. Von den
+letztern soll nach Möglichkeit die Mehrheit Wohnsitz im Versorgungsgebiet haben.
+3 Der Regierungsrat erlässt eine Verordnung über die Organisation
 und Verwaltung der EKZ. Sie enthält die Grundsätze zur kaufmännischen Führung und über die Gewinnverwendung. Die Verordnung
 bedarf der Genehmigung durch den Kantonsrat.8
 
@@ -133,10 +132,11 @@ Kraftwerken in der Schweiz betreffen,
 c. der Verzicht auf die Ausübung des Rechts, angebotene Aktien zu
 erwerben.
 2 Beschlüsse des Kantonsrates betreffend Abs. 1 lit. a und b unterstehen dem fakultativen Referendum.
-§ 12.11 Die Mitglieder des Verwaltungsrates und der Geschäftslei- Haftung
-tung haften den EKZ und dem Kanton für den Schaden, den sie durch
-vorsätzliche oder fahrlässige Verletzung ihrer Pflichten verursacht haben.
-Ansprüche aus dieser Haftung sind durch den Kantonsrat beim Verwaltungsgericht geltend zu machen.
+§ 12. Die Mitglieder des Verwaltungsrates und des Leitenden Aus- Haftung
+schusses haften den EKZ und dem Kanton8 für den Schaden, den sie
+durch vorsätzliche oder fahrlässige Verletzung ihrer Pflichten verursacht
+haben. Ansprüche aus dieser Haftung sind durch den Kantonsrat beim
+Verwaltungsgericht geltend zu machen.
 § 13.
 freit.
 
@@ -211,11 +211,9 @@ Kraft seit 1. Juli 2019.
 Kraft seit 1. Juli 2019.
 10 Eingefügt durch G vom 4. Dezember 2023 (OS 80, 154; ABl 2022-04-08). In
 Kraft seit 1. Juli 2025.
-11 Fassung gemäss G vom 25. Oktober 2021 (OS 81, 52; ABl 2021-07-02). In Kraft
-seit 1. Oktober 2025.
-12 Eingefügt durch G vom 30. Juni 2025 (OS 81, 36; ABl 2024-11-08). In Kraft
+11 Eingefügt durch G vom 30. Juni 2025 (OS 81, 36; ABl 2024-11-08). In Kraft
 seit 1. Februar 2026.
-13 Fassung gemäss G vom 30. Juni 2025 (OS 81, 36; ABl 2024-11-08). In Kraft
+12 Fassung gemäss G vom 30. Juni 2025 (OS 81, 36; ABl 2024-11-08). In Kraft
 seit 1. Februar 2026.
 1. 4. 26 - 132
 
