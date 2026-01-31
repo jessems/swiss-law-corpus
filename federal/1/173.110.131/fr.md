@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Règlement du 20 novembre 2006 du Tribunal fédéral (RTF)"
 short: "RTF"
 lang: "fr"
-version: "2024-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20240213/fr/xml/fedlex-data-admin-ch-eli-cc-2006-834-20240213-fr-xml-2.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20260201/fr/xml/fedlex-data-admin-ch-eli-cc-2006-834-20260201-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement<br>du Tribunal fédéral
 
 (RTF)
 
-du 20 novembre 2006 (État le 13 février 2024)
+du 20 novembre 2006 (État le 1<sup>er</sup> février 2026)
 
 Le Tribunal fédéral,
 
@@ -58,7 +58,7 @@ Le vice-président représente et assiste le président.
 
 ###### Art. 4 Délais (art. 14, al. 2, 15, al. 1, let. e, et 17, al. 3, LTF)
 
-<sup>1</sup> La Cour plénière décide, jusqu’au 15 octobre de l’année des élections, des propositions à faire selon l’art. 3, al. 2 et procède, dans le même délai, aux nominations prévues à l’art. 3, al. 3 à 5, du présent règlement.
+<sup>1</sup> La Cour plénière procède jusqu’au 15 octobre de l’année des élections aux nominations prévues à l’art. 3, al. 3 à 5.[^4]
 
 <sup>2</sup> Les membres des organes de direction et ceux de la Commission de recours sont tenus d’indiquer à la Commission administrative jusqu’au 31 août de l’année des élections s’ils se représentent. La Commission administrative en communique sans délai l’information à tous les juges.
 
@@ -70,7 +70,7 @@ Le vice-président représente et assiste le président.
 
 <sup>2</sup> Est nommée la personne qui réunit sur son nom plus de la moitié des bulletins valables.
 
-<sup>3</sup> Pour déterminer la majorité absolue, les bulletins blancs et les bulletins nuls ne sont pas pris en compte. Pour le surplus, la loi du 13 décembre 2002 sur l’Assemblée fédérale[^4] est applicable par analogie.
+<sup>3</sup> Pour déterminer la majorité absolue, les bulletins blancs et les bulletins nuls ne sont pas pris en compte. Pour le surplus, la loi du 13 décembre 2002 sur l’Assemblée fédérale[^5] est applicable par analogie.
 
 <sup>4</sup> S’il y a plus de deux candidats, celui qui obtient le moins de voix est éliminé à chaque tour de scrutin.
 
@@ -114,7 +114,7 @@ Lors des séances de la Cour plénière, les votes et les nominations ont lieu �
 
 <sup>1</sup> La Conférence des présidents fait part à la Commission administrative et au secrétariat général des besoins communs des cours.
 
-<sup>2</sup> Le président du Tribunal fédéral participe aux séances et aux décisions de la Conférence des présidents avec voix consultative.[^5]
+<sup>2</sup> Le président du Tribunal fédéral participe aux séances et aux décisions de la Conférence des présidents avec voix consultative.[^6]
 
 ### Section 4 Commission administrative
 
@@ -134,11 +134,11 @@ La Commission administrative se compose:
 
 <sup>1</sup>
 
-La Commission administrative remplit les tâches énumérées aux art. 15, al. 1, let. d et f, et 17, al. 4, LTF. Elle est compétente pour prendre des mesures temporaires destinées à décharger les cours, en particulier pour:[^6]
+La Commission administrative remplit les tâches énumérées aux art. 15, al. 1, let. d et f, et 17, al. 4, LTF. Elle est compétente pour prendre des mesures temporaires destinées à décharger les cours, en particulier pour:[^7]
 
 - a. désigner un juge appelé à siéger dans une autre cour pour un engagement allant au-delà d’un cas particulier (art. 18, al. 3, LTF);
 - b. attribuer à une autre cour des juges suppléants et des greffiers avant l’échéance de la période ordinaire de deux ans;
-- c.[^7] modifier l’attribution de domaines de compétence ou de groupes d’affaires en vue d’équilibrer la charge de travail des cours.
+- c.[^8] modifier l’attribution de domaines de compétence ou de groupes d’affaires en vue d’équilibrer la charge de travail des cours.
 
 <sup>2</sup> Avant de prendre les décisions prévues à l’al. 1, la Commission administrative consulte la Conférence des présidents. Avant de prendre les décisions prévues à l’al. 1, let. a et b, elle consulte également la personne concernée.
 
@@ -178,11 +178,11 @@ Les procès-verbaux de la Cour plénière, de la Commission administrative et de
 
 <sup>2</sup> Lors de l’attribution, la représentation des sexes dans les cours et la disponibilité des juges suppléants sont prises en considération de manière appropriée.
 
-<sup>3</sup> L’activité des juges suppléants au sein des cours est organisée par les présidents de celles-ci.[^8]
+<sup>3</sup> L’activité des juges suppléants au sein des cours est organisée par les présidents de celles-ci.[^9]
 
 ###### Art. 17 Rétribution (art. 13 LTF)
 
-<sup>1</sup> La rétribution des juges suppléants est réglée par l’ordonnance de l’Assemblée fédérale relative aux indemnités journalières des juges suppléants ainsi que par les règles sur les indemnités pour voyages de service des juges fédéraux[^9].
+<sup>1</sup> La rétribution des juges suppléants est réglée par l’ordonnance de l’Assemblée fédérale relative aux indemnités journalières des juges suppléants ainsi que par les règles sur les indemnités pour voyages de service des juges fédéraux[^10].
 
 <sup>2</sup> La Commission administrative règle les détails par voie de directive.
 
@@ -236,7 +236,7 @@ Lorsque le total des rétributions, défraiement compris, provenant d’activit�
 
 ###### Art. 24 Résolution interne (art. 15, al. 1, let. a, LTF)
 
-<sup>1</sup> Les litiges entre juges doivent si possible se régler au sein du Tribunal fédéral.[^10]
+<sup>1</sup> Les litiges entre juges doivent si possible se régler au sein du Tribunal fédéral.[^11]
 
 <sup>2</sup> En cas de litige, les intéressés doivent d’abord chercher le dialogue entre eux puis au sein des cours concernées.
 
@@ -256,22 +256,24 @@ En cas d’échec des tentatives de règlement interne du conflit, la Commission
 
 <sup>1</sup>
 
-Le Tribunal fédéral se compose des huit cours suivantes:[^11]
+Le Tribunal fédéral se compose des huit cours suivantes:[^12]
 
-- a.[^12] quatre cours de droit public;
+- a.[^13] quatre cours de droit public;
 - b. deux cours de droit civil;
-- c.[^13] deux cours de droit pénal;
-- d.[^14] …
+- c.[^14] deux cours de droit pénal;
+- d.[^15] …
 
-<sup>2</sup> La première et la deuxième Cours de droit public, les deux cours de droit civil et les deux cours de droit pénal siègent à Lausanne. La troisième et la quatrième Cours de droit public siègent à Lucerne.[^15]
+<sup>2</sup> La première et la deuxième Cours de droit public, les deux cours de droit civil et les deux cours de droit pénal siègent à Lausanne. La troisième et la quatrième Cours de droit public siègent à Lucerne.[^16]
 
-<sup>3</sup> Les cours comportent de quatre à six juges ordinaires.[^16]
+<sup>3</sup> Les cours comportent de quatre à six juges ordinaires.[^17]
 
-<sup>4</sup> Deux juges de langue française sont attribués aux cours comportant six juges. Un ou deux juges de langue française sont attribués aux cours comportant cinq juges.[^17]
+<sup>4</sup> Deux juges de langue française sont attribués aux cours comportant six juges. Un ou deux juges de langue française sont attribués aux cours comportant cinq juges.[^18]
 
-<sup>5</sup> <sup></sup>Aucune cour ne peut compter plus d’un juge de langue italienne.[^18]
+<sup>5<sup></sup></sup> Aucune cour ne peut compter plus d’un juge de langue italienne.[^19]
 
-###### Art. 27[^19] Organisation (art. 18 LTF)
+<sup>6</sup> La composition des cours, en particulier le nom des juges ordinaires et des juges suppléants, est publiée sur le site Internet du Tribunal fédéral.[^20]
+
+###### Art. 27[^21] Organisation (art. 18 LTF)
 
 <sup>1</sup> Les cours s’organisent elles-mêmes pour autant que la LTF ou le présent règlement n’en disposent autrement.
 
@@ -285,7 +287,7 @@ Le Tribunal fédéral se compose des huit cours suivantes:[^11]
 
 <sup>3</sup> En cas de vacance, la Commission administrative examine si le poste devenu vacant peut être occupé par un transfert interne. Elle informe la Commission judiciaire du résultat de son examen.
 
-### Section 2 Les huit cours[^20]
+### Section 2 Les huit cours[^22]
 
 ###### Art. 29 Première Cour de droit public (art. 22 LTF)
 
@@ -306,14 +308,14 @@ La première Cour de droit public traite les recours en matière de droit public
 - d. entraide judiciaire internationale en matière pénale;
 - e. circulation routière;
 - f. droit de cité;
-- g.[^21] …
-- h.[^22] personnel du secteur public.
+- g.[^23] …
+- h.[^24] personnel du secteur public.
 
 <sup>2</sup>
 
 Pour autant que le litige ne puisse pas être rattaché à un autre domaine du droit, la première Cour de droit public traite les recours en matière de droit public et les recours constitutionnels subsidiaires qui relèvent des droits fondamentaux suivants:
 
-- a. égalité de traitement (art. 8 de la Constitution fédérale, Cst.[^23]);
+- a. égalité de traitement (art. 8 de la Constitution fédérale, Cst.[^25]);
 - b. protection contre l’arbitraire et protection de la bonne foi (art. 9 Cst.);
 - c. droit à la vie et à la liberté personnelle (art. 10 Cst.);
 - d. protection de la sphère privée, droit au mariage et à la famille, liberté d’opinion et d’information, liberté des médias (art. 13, 14, 16 et 17 Cst.);
@@ -321,7 +323,7 @@ Pour autant que le litige ne puisse pas être rattaché à un autre domaine du d
 - f. garantie de la propriété (art. 26 Cst.);
 - g. garanties générales de procédure, garantie de l’accès au juge, garanties de procédure judiciaire, privation de liberté (art. 29 à 31 Cst.).
 
-<sup>3</sup> …[^24]
+<sup>3</sup> …[^26]
 
 <sup>4</sup> Elle traite, par voie d’action, les conflits de compétence entre autorités fédérales et autorités cantonales (art. 120, al. 1, let. a, LTF) ainsi que les contestations de droit public entre Confédération et cantons ou entre cantons (art. 120, al. 1, let. b, LTF).
 
@@ -332,7 +334,7 @@ Pour autant que le litige ne puisse pas être rattaché à un autre domaine du d
 La deuxième Cour de droit public traite les recours en matière de droit public et les recours constitutionnels subsidiaires dans les domaines suivants:
 
 - a. droit des étrangers;
-- b.[^25] assistance administrative internationale en matière fiscale;
+- b.[^27] assistance administrative internationale en matière fiscale;
 - c.
   droit public économique et autres domaines du droit administratif pour autant qu’une autre cour ne soit pas compétente, notamment:
   - 1. responsabilité de l’État (sans les prétentions découlant de l’activité médicale et sans celles résultant des règles de procédure pénale en matière d’indemnisation),
@@ -361,7 +363,7 @@ La deuxième Cour de droit public traite les recours en matière de droit public
 
 Pour autant que le litige ne puisse pas être attribué à un autre domaine du droit, la deuxième Cour de droit public traite les recours en matière de droit public et les recours constitutionnels subsidiaires relatifs aux droits fondamentaux suivants:
 
-- a. protection des enfants et des jeunes (art. 11 Cst.[^26]);
+- a. protection des enfants et des jeunes (art. 11 Cst.[^28]);
 - b. liberté de conscience et de croyance (art. 15 Cst.);
 - c. liberté de la langue (art. 18 Cst.);
 - d. droit à un enseignement de base (art. 19 Cst.);
@@ -370,9 +372,9 @@ Pour autant que le litige ne puisse pas être attribué à un autre domaine du d
 - g. liberté économique (art. 27 Cst.);
 - h. liberté syndicale (art. 28 Cst.).
 
-<sup>3</sup> La deuxième Cour de droit public traite par voie d’action les prétentions portant sur des dommages-intérêts ou sur une indemnité à titre de réparation morale résultant de l’activité officielle de personnes visées à l’art. 1, al. 1, let. a à c, de la loi du 14 mars 1958 sur la responsabilité[^27] (art. 120, al. 1, let. c, LTF).
+<sup>3</sup> La deuxième Cour de droit public traite par voie d’action les prétentions portant sur des dommages-intérêts ou sur une indemnité à titre de réparation morale résultant de l’activité officielle de personnes visées à l’art. 1, al. 1, let. a à c, de la loi du 14 mars 1958 sur la responsabilité[^29] (art. 120, al. 1, let. c, LTF).
 
-###### Art. 31[^28] Troisième Cour de droit public (art. 22 LTF)
+###### Art. 31[^30] Troisième Cour de droit public (art. 22 LTF)
 
 La troisième Cour de droit public traite les recours en matière de droit public et les recours constitutionnels subsidiaires dans les domaines suivants:
 
@@ -381,10 +383,10 @@ La troisième Cour de droit public traite les recours en matière de droit publi
 - c. assurance-invalidité;
 - d. allocations pour perte de gain (y compris maternité);
 - e. assurance-maladie;
-- f. prévoyance professionnelle (art. 73 et 74 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité[^29]);
-- g.[^30] …
+- f. prévoyance professionnelle (art. 73 et 74 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité[^31]);
+- g.[^32] …
 
-###### Art. 32[^31] Quatrième Cour de droit public (art. 22 LTF)
+###### Art. 32[^33] Quatrième Cour de droit public (art. 22 LTF)
 
 La quatrième Cour de droit public traite les recours en matière de droit public et les recours constitutionnels subsidiaires dans les domaines suivants:
 
@@ -393,13 +395,13 @@ La quatrième Cour de droit public traite les recours en matière de droit publi
 - c. assurance-chômage;
 - d. assurance sociale cantonale;
 - e. allocations familiales;
-- f. aide sociale et aide dans des situations de détresse selon l’art. 12 Cst.[^32];
+- f. aide sociale et aide dans des situations de détresse selon l’art. 12 Cst.[^34];
 - g. assurance militaire;
-- h.[^33] …
-- i.[^34] prestations complémentaires;
-- j.[^35] prestations transitoires pour chômeurs âgés.
+- h.[^35] …
+- i.[^36] prestations complémentaires;
+- j.[^37] prestations transitoires pour chômeurs âgés.
 
-###### Art. 33[^36] Première Cour de droit civil (art. 22 LTF)
+###### Art. 33[^38] Première Cour de droit civil (art. 22 LTF)
 
 <sup>1</sup>
 
@@ -411,13 +413,13 @@ La première Cour de droit civil traite les recours en matière civile et les re
 - d. responsabilité de l’État pour les activités médicales;
 - e. droit privé de la concurrence;
 - f. propriété intellectuelle;
-- g.[^37] arbitrage interne et international;
+- g.[^39] arbitrage interne et international;
 - h. tenue des registres et décisions sur la reconnaissance et l’exécution de décisions ainsi que sur l’entraide en matière civile selon l’art. 72, al. 2, let. b, ch.1 et 2, LTF dans les domaines prévus aux let. a à g ci-dessus;
-- i.[^38] mainlevées provisoires et définitives.
+- i.[^40] mainlevées provisoires et définitives.
 
-<sup>2</sup> La première Cour de droit civil traite, par voie d’action, les contestations de droit civil entre Confédération et cantons ou entre cantons (art. 120, al. 1, let. b, LTF) ainsi que, dans ses domaines de compétence, les recours en matière de droit public contre des actes normatifs cantonaux (art. 82, let. b, LTF).[^39]
+<sup>2</sup> La première Cour de droit civil traite, par voie d’action, les contestations de droit civil entre Confédération et cantons ou entre cantons (art. 120, al. 1, let. b, LTF) ainsi que, dans ses domaines de compétence, les recours en matière de droit public contre des actes normatifs cantonaux (art. 82, let. b, LTF).[^41]
 
-###### Art. 34[^40] Deuxième Cour de droit civil (art. 22 LTF)
+###### Art. 34[^42] Deuxième Cour de droit civil (art. 22 LTF)
 
 <sup>1</sup>
 
@@ -430,26 +432,23 @@ La deuxième Cour de droit civil traite les recours en matière civile et les re
   - 3. droit des successions,
   - 4. droits réels;
 - b. droit foncier rural;
-- c.[^41] poursuite pour dettes et faillite (sauf mainlevées provisoires et définitives);
+- c.[^43] poursuite pour dettes et faillite (sauf mainlevées provisoires et définitives);
 - d. tenue des registres et décisions sur la reconnaissance et l’exécution de décisions ainsi que sur l’entraide en matière civile selon l’art. 72, al. 2, let. b, LTF dans les domaines prévus aux let. a à c ci-dessus.
 
-<sup>2</sup> La deuxième Cour de droit civil traite, par voie d’action, les contestations de droit civil entre Confédération et cantons ou entre cantons (art. 120, al. 1, let. b, LTF) ainsi que dans ses domaines de compétence les recours en matière de droit public contre des actes normatifs cantonaux (art. 82, let. b, LTF).[^42]
+<sup>2</sup> La deuxième Cour de droit civil traite, par voie d’action, les contestations de droit civil entre Confédération et cantons ou entre cantons (art. 120, al. 1, let. b, LTF) ainsi que dans ses domaines de compétence les recours en matière de droit public contre des actes normatifs cantonaux (art. 82, let. b, LTF).[^44]
 
-###### Art. 35[^43] Première Cour de droit pénal (art. 22 LTF)
+###### Art. 35[^45] Première Cour de droit pénal (art. 22 LTF)
 
-La première Cour de droit pénal traite les recours en matière pénale ainsi que les recours en matière de droit public et les recours constitutionnels subsidiaires en matière pénale dans les domaines suivants:
+La première Cour de droit pénal traite les recours contre les décisions rendues en matière pénale qui tranchent des questions pénales ou civiles sur le fond ou une demande de révision y relative, ainsi que, dans le domaine du droit pénal, contre des actes normatifs cantonaux (art. 82, let. b, LTF).
 
-- a. droit pénal matériel (sauf les décisions d’exécution des peines et des mesures);
-- b. procédure pénale (sauf les décisions incidentes relevant de la procédure pénale);
-- c. les décisions finales en matière pénale (sauf les ordonnances de non-entrée en matière ou de classement de la procédure).
+###### Art. 35a[^46] Deuxième Cour de droit pénal (art. 22 LTF)
 
-###### Art. 35a[^44] Deuxième Cour de droit pénal (art. 22 LTF)
+La deuxième Cour de droit pénal traite les recours concernant:
 
-La deuxième Cour de droit pénal traite les recours en matière pénale ainsi que les recours en matière de droit public et les recours constitutionnels subsidiaires en matière pénale dans les domaines suivants:
-
-- a. les décisions d’exécution des peines et des mesures;
-- b. les décisions incidentes relevant de la procédure pénale;
-- c. les ordonnances de non-entrée en matière ou de classement de la procédure.
+- a. les décisions incidentes relevant de la procédure pénale;
+- b. les décisions finales relevant de la procédure pénale (y compris les ordonnances de non-entrée en matière et de classement de la procédure);
+- c. les décisions d’exécution de peines et de mesures;
+- d. les décisions judiciaires ultérieures indépendantes, les décisions relatives au cautionnement préventif rendues dans une procédure indépendante et les décisions de confiscation indépendantes, ainsi que les demandes de révision y relatives.
 
 ### Section 3 Délimitation des compétences et collaboration
 
@@ -461,7 +460,7 @@ La deuxième Cour de droit pénal traite les recours en matière pénale ainsi q
 
 <sup>3</sup> En cas de divergences de vues entre les cours, le président du Tribunal fédéral tranche.
 
-<sup>4</sup> …[^45]
+<sup>4</sup> …[^47]
 
 ###### Art. 37 Cours réunies (art. 23 LTF)
 
@@ -510,7 +509,7 @@ Les greffiers peuvent exprimer leur voix consultative:
 
 ### Section 1 Cours appelées à statuer
 
-###### Art. 40[^46] Composition et désignation des cours appelées à statuer (art. 20 et 22 LTF)
+###### Art. 40[^48] Composition et désignation des cours appelées à statuer (art. 20 et 22 LTF)
 
 <sup>1</sup> La cour appelée à statuer est constituée par le président de la cour compétente ou par le juge présidant au sens de l’art. 27, al. 2, du présent règlement.
 
@@ -537,9 +536,9 @@ Pour la désignation des membres des cours appelées à statuer, le président d
 
 <sup>8</sup> En règle générale, la cour appelée à statuer tranche les affaires connexes.
 
-###### Art. 41[^47]
+###### Art. 41[^49]
 
-###### Art. 42[^48] Transparence et contrôle de la composition de la cour appelée à statuer
+###### Art. 42[^50] Transparence et contrôle de la composition de la cour appelée à statuer
 
 <sup>1</sup> Chaque année, la Commission administrative établit, sur la base des indications obtenues auprès des cours, un rapport à l’intention de la Cour plénière sur le respect de l’art. 40 du présent règlement.
 
@@ -590,13 +589,13 @@ Les arrêts portent les signatures:
 
 <sup>3</sup> Les dispositifs portent la signature du greffier.
 
-<sup>4</sup> En cas de notification électronique, les arrêts et les dispositifs ainsi que les ordonnances qui sont cosignés par le greffier portent la signature électronique du greffier.[^49]
+<sup>4</sup> En cas de notification électronique, les arrêts et les dispositifs ainsi que les ordonnances qui sont cosignés par le greffier portent la signature électronique du greffier.[^51]
 
-<sup>5</sup> Les autres ordonnances et la correspondance adressées sur mandat du président de la cour ou du juge instructeur peuvent porter la signature manuscrite et électronique du personnel de la chancellerie.[^50]
+<sup>5</sup> Les autres ordonnances et la correspondance adressées sur mandat du président de la cour ou du juge instructeur peuvent porter la signature manuscrite et électronique du personnel de la chancellerie.[^52]
 
-<sup>6</sup> En cas d’empêchement d’un juge, le doyen de fonction de la cour qui est présent signe; en cas d’empêchement du greffier, son remplaçant signe.[^51]
+<sup>6</sup> En cas d’empêchement d’un juge, le doyen de fonction de la cour qui est présent signe; en cas d’empêchement du greffier, son remplaçant signe.[^53]
 
-<sup>7</sup> Lorsqu’une affaire compte au moins 20 parties à la procédure, les arrêts, les dispositifs et les ordonnances qui doivent être cosignés par le greffier peuvent être notifiés au moyen d’une copie légalisée par lui. L’original est signé conformément aux al. 2, 3 et 6 et archivé au Tribunal fédéral.[^52]
+<sup>7</sup> Lorsqu’une affaire compte au moins 20 parties à la procédure, les arrêts, les dispositifs et les ordonnances qui doivent être cosignés par le greffier peuvent être notifiés au moyen d’une copie légalisée par lui. L’original est signé conformément aux al. 2, 3 et 6 et archivé au Tribunal fédéral.[^54]
 
 ###### Art. 48 Tenue (art. 59 LTF)
 
@@ -620,7 +619,7 @@ Relèvent notamment de sa compétence:
 - d. la sécurité;
 - e. l’établissement de directives et de règles uniformes pour le traitement et la conservation des dossiers;
 - f. les publications du Tribunal, l’information et les relations avec le public selon le règlement correspondant, ainsi que l’organisation de manifestations;
-- g. les décisions relatives au personnel prévues dans l’ordonnance du 27 août 2001 sur le personnel du Tribunal fédéral[^53], ainsi que la préparation des décisions relatives au personnel relevant de la compétence de la Commission administrative;
+- g. les décisions relatives au personnel prévues dans l’ordonnance du 27 août 2001 sur le personnel du Tribunal fédéral[^55], ainsi que la préparation des décisions relatives au personnel relevant de la compétence de la Commission administrative;
 - h. la légalisation des signatures, des arrêts et des copies, ainsi que des extraits de procès-verbaux et de dossiers;
 - i. toutes les autres affaires que lui attribuent les ordonnances ou les règlements ou que les organes de direction lui confient.
 
@@ -648,29 +647,29 @@ Le secrétaire général et les cadres sont responsables de la surveillance du p
 
 ## Chapitre 2 Commission de recours
 
-###### Art. 54 Composition (art. 28, al. 2, LTF)[^54]
+###### Art. 54 Composition (art. 28, al. 2, LTF)[^56]
 
 <sup>1</sup> La Commission de recours se compose de trois juges ordinaires.
 
-<sup>2</sup> …[^55]
+<sup>2</sup> …[^57]
 
 <sup>3</sup> Le juge le plus ancien dans la fonction préside la Commission.
 
-###### Art. 55 Compétence (art. 13 et 28, al. 2, LTF)[^56]
+###### Art. 55 Compétence (art. 13 et 28, al. 2, LTF)[^58]
 
 La Commission de recours statue sur les litiges prévus aux dispositions suivantes:
 
-- a.[^57] art. 10, al. 2, 2<sup>e</sup> phrase du règlement du 31 mars 2006 sur les émoluments administratifs du Tribunal fédéral[^58] et contre les autres décisions du Secrétariat général en matière de recouvrement.
+- a.[^59] art. 10, al. 2, 2<sup>e</sup> phrase du règlement du 31 mars 2006 sur les émoluments administratifs du Tribunal fédéral[^60] et contre les autres décisions du Secrétariat général en matière de recouvrement.
 - b. art. 28 LTF et art. 64 du présent règlement relatif à la transparence dans l’administration;
-- c. art. 16 de l’ordonnance du 27 septembre 1997 du Tribunal fédéral portant application de la loi fédérale sur l’archivage[^59];
-- d. art. 15[^60] des directives du 6 novembre 2006 concernant la chronique de l’activité judiciaire du Tribunal fédéral[^61];
-- e.[^62] art. 52, al. 4, de la loi fédérale du 21 juin 2019 sur les marchés publics[^63].
+- c. art. 16 de l’ordonnance du 27 septembre 1997 du Tribunal fédéral portant application de la loi fédérale sur l’archivage[^61];
+- d. art. 15[^62] des directives du 6 novembre 2006 concernant la chronique de l’activité judiciaire du Tribunal fédéral[^63];
+- e.[^64] art. 52, al. 4, de la loi fédérale du 21 juin 2019 sur les marchés publics[^65].
 
 ###### Art. 56 Procédure (art. 13 LTF)
 
-La procédure de recours est régie par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^64] (art. 1, al. 2, let. b, et 44 ss).
+La procédure de recours est régie par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^66] (art. 1, al. 2, let. b, et 44 ss).
 
-# Titre 4 Information et protection des données[^65]
+# Titre 4 Information et protection des données[^67]
 
 ###### Art. 57 Principe (art. 27 LTF)
 
@@ -728,7 +727,7 @@ La personne chargée de la communication et des relations avec les médias conse
 
 ###### Art. 64 Principe de la transparence (art. 28 LTF)
 
-<sup>1</sup> Le service compétent pour établir un document officiel administratif peut en autoriser l’accès conformément à la loi du 17 décembre 2004 sur la transparence[^66].
+<sup>1</sup> Le service compétent pour établir un document officiel administratif peut en autoriser l’accès conformément à la loi du 17 décembre 2004 sur la transparence[^68].
 
 <sup>2</sup> En règle générale, il est répondu oralement aux demandes orales et par écrit aux demandes écrites.
 
@@ -736,19 +735,19 @@ La personne chargée de la communication et des relations avec les médias conse
 
 <sup>4</sup> Il n’y a pas de procédure de conciliation.
 
-<sup>5</sup> Le secrétariat général se prononce sur une demande écrite par une décision soumise à recours au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^67].
+<sup>5</sup> Le secrétariat général se prononce sur une demande écrite par une décision soumise à recours au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^69].
 
 <sup>6</sup> L’autorité de recours est la Commission de recours du Tribunal fédéral. Sa décision est définitive.
 
-<sup>7</sup> Le conseiller au sens de l’art. 20 de l’ordonnance du 24 mai 2006 sur la transparence[^68] est le préposé à la protection des données du Tribunal fédéral. Il est également compétent pour la rédaction du rapport.[^69]
+<sup>7</sup> Le conseiller au sens de l’art. 20 de l’ordonnance du 24 mai 2006 sur la transparence[^70] est le préposé à la protection des données du Tribunal fédéral. Il est également compétent pour la rédaction du rapport.[^71]
 
-<sup>8</sup> Les émoluments sont fixés conformément au règlement du 31 mars 2006 sur les émoluments administratifs du Tribunal fédéral [^70]. Lorsque celui-ci ne contient pas de dispositions topiques, les émoluments sont fixés selon le tarif des émoluments de l’annexe 1 de l’ordonnance sur la transparence.
+<sup>8</sup> Les émoluments sont fixés conformément au règlement du 31 mars 2006 sur les émoluments administratifs du Tribunal fédéral [^72]. Lorsque celui-ci ne contient pas de dispositions topiques, les émoluments sont fixés selon le tarif des émoluments de l’annexe 1 de l’ordonnance sur la transparence.
 
 <sup>9</sup> Pour le surplus, l’ordonnance du 24 mai 2006 sur la transparence est applicable par analogie.
 
-###### Art. 64a[^71] Préposé à la protection des données (art. 10 LPD)
+###### Art. 64a[^73] Préposé à la protection des données (art. 10 LPD)
 
-<sup>1</sup> Le préposé à la protection des données du Tribunal fédéral est le conseiller à la protection des données au sens des art. 10 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^72] et 26 de l’ordonnance du 31 août 2022 sur la protection des données[^73].
+<sup>1</sup> Le préposé à la protection des données du Tribunal fédéral est le conseiller à la protection des données au sens des art. 10 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^74] et 26 de l’ordonnance du 31 août 2022 sur la protection des données[^75].
 
 <sup>2</sup> Il exerce ses fonctions de manière indépendante et sans recevoir d’instruction.
 
@@ -764,10 +763,10 @@ La personne chargée de la communication et des relations avec les médias conse
 
 Les règlements suivants sont abrogés:
 
-- 1. Règlement du 14 décembre 1978 du Tribunal fédéral[^74];
-- 2. Règlement du 16 novembre 1999 du Tribunal fédéral des assurances[^75];
-- 3. Règlement du 22 février 1993 sur les activités accessoires des membres du Tribunal fédéral[^76];
-- 4. Règlement du 16 mars 1993 sur les activités accessoires des membres du Tribunal fédéral des assurances[^77]<sup>.</sup>
+- 1. Règlement du 14 décembre 1978 du Tribunal fédéral[^76];
+- 2. Règlement du 16 novembre 1999 du Tribunal fédéral des assurances[^77];
+- 3. Règlement du 22 février 1993 sur les activités accessoires des membres du Tribunal fédéral[^78];
+- 4. Règlement du 16 mars 1993 sur les activités accessoires des membres du Tribunal fédéral des assurances[^79]<sup>.</sup>
 
 ###### Art. 66 Dispositions transitoires
 
@@ -775,7 +774,7 @@ Les règlements suivants sont abrogés:
 
 <sup>2</sup> Les activités accessoires qui ne sont plus compatibles avec le nouveau droit doivent prendre fin au plus tard une année après l’entrée en vigueur du présent règlement.
 
-<sup>3</sup> Jusqu’au 30 juin 2025, la deuxième Cour de droit pénal est également compétente pour traiter les recours relevant du domaine de compétence de la première Cour de droit pénal.[^78]
+<sup>3</sup> …[^80]
 
 ###### Art. 67 Entrée en vigueur
 
@@ -784,78 +783,80 @@ Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2007.
 [^1]: RS 173.110
 [^2]: Dans le présent R, le masculin générique est utilisé pour désigner les deux sexes.
 [^3]: Abrogé par le ch. I de l’O du TF du 17 mars 2014, avec effet au 17 mars 2014 (RO 2014 955).
-[^4]: RS 171.10
-[^5]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
+[^4]: Nouvelle teneur selon le ch. I de l’O du TF du 18 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 856).
+[^5]: RS 171.10
 [^6]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
 [^7]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
-[^8]: RO 2007 33
-[^9]: Message du CF du 8 déc. 2006 relatif à l’O de l’Ass. féd. concernant les indemnités journalières des juges suppléants du TF et les indemnités de déplacement des juges ordinaires et des juges suppléants du TF (FF 2007 189).
-[^10]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
-[^11]: Nouvelle teneur selon le ch. I de l’O du TF du 27 avr. 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 268).
-[^12]: Nouvelle teneur selon le ch. I de l’O du TF du 13 juin 2022, en vigueur depuis le 1er janv. 2023 (RO 2023 65).
-[^13]: Nouvelle teneur selon le ch. I de l’O du TF du 27 avr. 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 268).
-[^14]: Abrogée par le ch. I de l’O du TF du 13 juin 2022, avec effet au 1er janv. 2023 (RO 2023 65).
-[^15]: Nouvelle teneur selon le ch. I de l’O du TF du 27 avr. 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 268).
-[^16]: Nouvelle teneur selon le ch. I de l’O du TF du 12 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4967).
-[^17]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
-[^18]: Introduit par le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
-[^19]: Nouvelle teneur selon le ch. I de l’O du TF du 6 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 327).
-[^20]: Nouvelle teneur selon le ch. I de l’O du TF du 27 avr. 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 268).
-[^21]: Abrogée par le ch. I de l’O du TF du 24 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 6415).
-[^22]: Introduite par le ch. I de l’O du TF du 27 avr. 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 268).
-[^23]: RS 101
-[^24]: Abrogé par le ch. I de l’O du TF du 27 avr. 2023, avec effet au 1er juil. 2023 (RO 2023 268).
-[^25]: Nouvelle teneur selon le ch. I de l’O du TF du 13 juin 2022, en vigueur depuis le 1er janv. 2023 (RO 2023 65).
-[^26]: RS101
-[^27]: RS 170.32
-[^28]: Introduit par le ch. I de l’O du TF du 13 juin 2022, en vigueur depuis le 1er janv. 2023 (RO 2023 65).
-[^29]: RS 831.40
-[^30]: Abrogée par le ch. I de l’O du TF du 27 avr. 2023, avec effet au 1er juil. 2023 (RO 2023 268).
-[^31]: Introduit par le ch. I de l’O du TF du 13 juin 2022, en vigueur depuis le 1er janv. 2023 (RO 2023 65).
-[^32]: RS 101
-[^33]: Abrogée par le ch. I de l’O du TF du 27 avr. 2023, avec effet au 1er juil. 2023 (RO 2023 268).
-[^34]: Introduite par le ch. I de l’O du TF du 27 avr. 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 268).
-[^35]: Introduite par le ch. I de l’O du TF du 27 avr. 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 268).
-[^36]: Anciennement art. 31.
-[^37]: Nouvelle teneur selon le ch. I de l’O du TF du 9 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 770).
-[^38]: Introduite par le ch. I de l’O du TF du 9 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 770).
+[^8]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
+[^9]: RO 2007 33
+[^10]: Message du CF du 8 déc. 2006 relatif à l’O de l’Ass. féd. concernant les indemnités journalières des juges suppléants du TF et les indemnités de déplacement des juges ordinaires et des juges suppléants du TF (FF 2007 189).
+[^11]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
+[^12]: Nouvelle teneur selon le ch. I de l’O du TF du 27 avr. 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 268).
+[^13]: Nouvelle teneur selon le ch. I de l’O du TF du 13 juin 2022, en vigueur depuis le 1er janv. 2023 (RO 2023 65).
+[^14]: Nouvelle teneur selon le ch. I de l’O du TF du 27 avr. 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 268).
+[^15]: Abrogée par le ch. I de l’O du TF du 13 juin 2022, avec effet au 1er janv. 2023 (RO 2023 65).
+[^16]: Nouvelle teneur selon le ch. I de l’O du TF du 27 avr. 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 268).
+[^17]: Nouvelle teneur selon le ch. I de l’O du TF du 12 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4967).
+[^18]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
+[^19]: Introduit par le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
+[^20]: Introduit par le ch. I de l’O du TF du 18 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 856).
+[^21]: Nouvelle teneur selon le ch. I de l’O du TF du 6 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 327).
+[^22]: Nouvelle teneur selon le ch. I de l’O du TF du 27 avr. 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 268).
+[^23]: Abrogée par le ch. I de l’O du TF du 24 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 6415).
+[^24]: Introduite par le ch. I de l’O du TF du 27 avr. 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 268).
+[^25]: RS 101
+[^26]: Abrogé par le ch. I de l’O du TF du 27 avr. 2023, avec effet au 1er juil. 2023 (RO 2023 268).
+[^27]: Nouvelle teneur selon le ch. I de l’O du TF du 13 juin 2022, en vigueur depuis le 1er janv. 2023 (RO 2023 65).
+[^28]: RS101
+[^29]: RS 170.32
+[^30]: Introduit par le ch. I de l’O du TF du 13 juin 2022, en vigueur depuis le 1er janv. 2023 (RO 2023 65).
+[^31]: RS 831.40
+[^32]: Abrogée par le ch. I de l’O du TF du 27 avr. 2023, avec effet au 1er juil. 2023 (RO 2023 268).
+[^33]: Introduit par le ch. I de l’O du TF du 13 juin 2022, en vigueur depuis le 1er janv. 2023 (RO 2023 65).
+[^34]: RS 101
+[^35]: Abrogée par le ch. I de l’O du TF du 27 avr. 2023, avec effet au 1er juil. 2023 (RO 2023 268).
+[^36]: Introduite par le ch. I de l’O du TF du 27 avr. 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 268).
+[^37]: Introduite par le ch. I de l’O du TF du 27 avr. 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 268).
+[^38]: Anciennement art. 31.
 [^39]: Nouvelle teneur selon le ch. I de l’O du TF du 9 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 770).
-[^40]: Anciennement art. 32.
+[^40]: Introduite par le ch. I de l’O du TF du 9 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 770).
 [^41]: Nouvelle teneur selon le ch. I de l’O du TF du 9 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 770).
-[^42]: Nouvelle teneur selon le ch. I de l’O du TF du 9 oct. 2023 (RO 2023 770). Erratum du 13 fév. 2024 (RO 2024 66).
-[^43]: Anciennement art. 33. Nouvelle teneur selon le ch. I de l’O du TF du 27 avr. 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 268).
-[^44]: Introduit par le ch. I de l’O du TF du 27 avr. 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 268).
-[^45]: Abrogé par le ch. I de l’O du TF du 24 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 6415).
-[^46]: Nouvelle teneur selon le ch. I de l’O du TF du 13 juin 2022, en vigueur depuis le 1er janv. 2023 (RO 2023 65).
-[^47]: Abrogé par le ch. I de l’O du TF du 9 oct. 2023, avec effet au 1er janv. 2024 (RO 2023 770).
-[^48]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
-[^49]: Introduit par le ch. I de l’O du TF du 9 déc. 2010 (RO 2010 6387). Nouvelle teneur selon le ch. I du RTF du 3 juil. 2012, en vigueur depuis le 3 juil. 2012 (RO 2012 3945).
-[^50]: Introduit par le ch. I du RTF du 3 juil. 2012, en vigueur depuis le 3 juil. 2012 (RO 2012 3945).
-[^51]: Anciennement al. 4.
-[^52]: Introduit par le ch. I de l’O du TF du 27 nov. 2017, en vigueur depuis le 1er fév. 2018 (RO 2018 47).
-[^53]: RS 172.220.114
-[^54]: Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2461).
-[^55]: Abrogé par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013 (RO 2013 2461).
+[^42]: Anciennement art. 32.
+[^43]: Nouvelle teneur selon le ch. I de l’O du TF du 9 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 770).
+[^44]: Nouvelle teneur selon le ch. I de l’O du TF du 9 oct. 2023 (RO 2023 770). Erratum du 13 fév. 2024 (RO 2024 66).
+[^45]: Anciennement art. 33. Nouvelle teneur selon le ch. I de l’O du TF du 18 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 856).
+[^46]: Introduit par le ch. I de l’O du TF du 27 avr. 2023 (RO 2023 268). Nouvelle teneur selon le ch. I de l’O du TF du 18 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 856).
+[^47]: Abrogé par le ch. I de l’O du TF du 24 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 6415).
+[^48]: Nouvelle teneur selon le ch. I de l’O du TF du 13 juin 2022, en vigueur depuis le 1er janv. 2023 (RO 2023 65).
+[^49]: Abrogé par le ch. I de l’O du TF du 9 oct. 2023, avec effet au 1er janv. 2024 (RO 2023 770).
+[^50]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
+[^51]: Introduit par le ch. I de l’O du TF du 9 déc. 2010 (RO 2010 6387). Nouvelle teneur selon le ch. I du RTF du 3 juil. 2012, en vigueur depuis le 3 juil. 2012 (RO 2012 3945).
+[^52]: Introduit par le ch. I du RTF du 3 juil. 2012, en vigueur depuis le 3 juil. 2012 (RO 2012 3945).
+[^53]: Anciennement al. 4.
+[^54]: Introduit par le ch. I de l’O du TF du 27 nov. 2017, en vigueur depuis le 1er fév. 2018 (RO 2018 47).
+[^55]: RS 172.220.114
 [^56]: Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2461).
-[^57]: Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2461).
-[^58]: RS 173.110.210.2
-[^59]: RS 152.21
-[^60]: Le renvoi a été adapté en application de l’art. 12 al. 2 de la loi du 18 juin 2004 sur les publications officielles (RO 2004 4937).
-[^61]: RS 173.110.133
-[^62]: Introduite par le ch. I de l’O du TF du 26 août 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 799).
-[^63]: RS 172.056.1
-[^64]: RS 172.021
-[^65]: Nouvelle teneur selon le ch. I de l’O du TF du 9 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 770).
-[^66]: RS 152.3
-[^67]: RS 172.021
-[^68]: RS 152.31
-[^69]: Nouvelle teneur selon le ch. I de l’O du TF du 9 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 770).
-[^70]: RS 173.110.210.2
-[^71]: Introduit par le ch. I de l’O du TF du 9 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 770).
-[^72]: RS 235.1
-[^73]: RS 235.11
-[^74]: [RO 1979 46, 1991 378, 1993 3165, 1994 80 294, 2000 2191, 2001 3258 art. 88 ch. 1, 2004 2343, 2005 483, 2006 2343]
-[^75]: [RO 1999 3019, 2001 965 3287 art. 13]
-[^76]: [RO 1993 1352]
-[^77]: [RO 1993 1355]
-[^78]: Introduit par le ch. I de l’O du TF du 27 avr. 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 268).
+[^57]: Abrogé par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013 (RO 2013 2461).
+[^58]: Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2461).
+[^59]: Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2461).
+[^60]: RS 173.110.210.2
+[^61]: RS 152.21
+[^62]: Le renvoi a été adapté en application de l’art. 12 al. 2 de la loi du 18 juin 2004 sur les publications officielles (RO 2004 4937).
+[^63]: RS 173.110.133
+[^64]: Introduite par le ch. I de l’O du TF du 26 août 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 799).
+[^65]: RS 172.056.1
+[^66]: RS 172.021
+[^67]: Nouvelle teneur selon le ch. I de l’O du TF du 9 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 770).
+[^68]: RS 152.3
+[^69]: RS 172.021
+[^70]: RS 152.31
+[^71]: Nouvelle teneur selon le ch. I de l’O du TF du 9 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 770).
+[^72]: RS 173.110.210.2
+[^73]: Introduit par le ch. I de l’O du TF du 9 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 770).
+[^74]: RS 235.1
+[^75]: RS 235.11
+[^76]: [RO 1979 46, 1991 378, 1993 3165, 1994 80 294, 2000 2191, 2001 3258 art. 88 ch. 1, 2004 2343, 2005 483, 2006 2343]
+[^77]: [RO 1999 3019, 2001 965 3287 art. 13]
+[^78]: [RO 1993 1352]
+[^79]: [RO 1993 1355]
+[^80]: Introduit par le ch. I de l’O du TF du 27 avr. 2023 (RO 2023 268). Abrogé par le ch. I de l’O du TF du 18 nov. 2025, avec effet au 1er fév. 2026 (RO 2025 856).
