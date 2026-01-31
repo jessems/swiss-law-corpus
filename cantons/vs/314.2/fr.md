@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "314.2"
 title: "Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/314.2/versions/2348/show_as_json"
+version: "2026-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/314.2/versions/3560/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19465"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application de la loi fédérale sur la procédure pénale applicable a
 
 (LAPPMin)
 
-du 12.11.2009 (état 01.01.2018)
+du 12.11.2009 (état 01.02.2026)
 
 Le Grand Conseil du canton du Valais
 
@@ -53,22 +53,17 @@ ordonne:[^1]
 
 <sup>1</sup> L'autorité compétente pour l'instruction des infractions commises par les mineurs est le juge des mineurs.
 
-<sup>2</sup> Si le juge des mineurs constate au cours d'une procédure qu'un acte punissable a été commis par un enfant de moins de dix ans, il en avise ses représentants légaux. S'il apparaît que l'enfant a besoin d'une aide particulière, il en avise également la chambre pupillaire de son domicile ou l'office de protection de l'enfant.
+<sup>2</sup> Si le juge des mineurs constate au cours d'une procédure qu'un acte punissable a été commis par un enfant de moins de 10 ans, il en avise ses représentants légaux. S'il apparaît que l'enfant a besoin d'une aide particulière, il en avise également l'autorité de protection de l'enfant et de l'adulte de son domicile ou l'office de protection de l'enfant. \*
 
 <sup>3</sup> La compétence du tribunal de police et de l'autorité administrative en matière de contraventions à des lois cantonales spéciales est réservée.
 
-###### Art. 4 Compétences
+###### Art. 4 Compétence et entraide judiciaire \*
 
-<sup>1</sup> Le juge des mineurs est en outre compétent pour ordonner:
+<sup>1</sup> … \*
 
-- a) les mesures de contraintes qui peuvent être ordonnées par le ministère public aux termes du code de procédure pénale suisse;
-- b) \* la détention provisoire, conformément aux dispositions y afférentes de la loi fédérale sur la procédure pénale applicable aux mineurs. A cet effet, il dispose des établissements appropriés, notamment de la section de détention préventive de Pramont, établissement de droit public dirigé par le service dont relève l'application des peines et mesures ou, si les conditions sont remplies, de l'établissement concordataire prévu à cet effet;
-- c) à titre provisionnel, les mesures de protection prévues aux articles 12 à 15 de la loi fédérale régissant la condition pénale des mineurs;
-- d) l'observation au sens de l'article 9 de la loi fédérale régissant la condition pénale des mineurs.
+<sup>2</sup> … \*
 
-<sup>2</sup> Il juge en première instance par une ordonnance pénale les infractions qui ne sont pas du ressort du tribunal des mineurs en vertu du droit fédéral.
-
-<sup>3</sup> Il juge en appel les prononcés pénaux administratifs rendus à l'encontre des mineurs.
+<sup>3</sup> Le juge des mineurs juge en appel les prononcés pénaux administratifs rendus à l'encontre des mineurs. \*
 
 <sup>4</sup> En dérogation à l'article 15 alinéa 3 lettre a de la loi d'application du code de procédure pénale suisse, le juge des mineurs est compétent pour ordonner, exécuter ou faire exécuter les actes de procédure qui sont ordonnés ou requis par les autorités d'un autre canton ou de la Confédération lorsque ces actes concernent une procédure pénale ouverte exclusivement à l'encontre d'une personne ou de plusieurs personnes mineures domiciliées ou résidant dans le canton.
 
@@ -89,13 +84,15 @@ ordonne:[^1]
 
 <sup>5</sup> Les décisions de clôture d'instruction, de rejet d'administration de preuves et de renvoi ne sont pas sujettes à recours.
 
+<sup>6</sup> Le juge des mineurs assume la direction de la procédure après l'envoi du dossier pour mise en accusation, jusqu'à la saisine du tribunal des mineurs. \*
+
 ## 2.2 Ministère public des mineurs
 
 ###### Art. 6 Compétences
 
 <sup>1</sup> Le ministère public des mineurs:
 
-- a) engage l'accusation devant le tribunal des mineurs;
+- a) \* engage l'accusation devant le tribunal des mineurs dans un délai d'ordre de 3 mois dès réception du dossier au terme de l'instruction;
 - b) peut participer aux débats devant le tribunal des mineurs et devant la juridiction d'appel; il est tenu d'y participer si le tribunal l'exige;
 - c) peut faire opposition à une ordonnance pénale rendue par le juge des mineurs;
 - d) peut faire appel contre les jugements du tribunal des mineurs;
@@ -162,9 +159,9 @@ ordonne:[^1]
 
 <sup>4</sup> Le médiateur est tenu au secret professionnel et son dossier est insaisissable. Le processus est confidentiel; quelle que soit l'issue de la médiation, nul ne peut se prévaloir devant une autorité pénale de déclarations faites devant le médiateur.
 
-<sup>5</sup> A l'issue du processus de médiation, les parties peuvent parvenir à un accord mutuel, dont les termes sont consignés dans un acte écrit original. L'accord contient notamment le règlement des prétentions civiles et le renoncement aux voies de recours. Cet accord est signé par les parties, ainsi que par au moins un des représentants légaux du mineur mis en cause. Une copie en est remise à chaque partie impliquée.
+<sup>5</sup> A l'issue du processus de médiation, les parties peuvent parvenir à un accord mutuel, dont les termes sont consignés dans un acte écrit original. Les prétentions civiles peuvent être réservées, notamment lorsque le dommage est difficilement chiffrable. Cet accord est signé par les parties, ainsi que par au moins un des représentants légaux du mineur mis en cause. Une copie en est remise à chaque partie impliquée. \*
 
-<sup>6</sup> Si la médiation aboutit à un accord, l'autorité compétente rend une ordonnance de classement, dès que le médiateur confirme par écrit que l'accord a été ou sera vraisemblablement respecté. Si la médiation n'aboutit pas ou si une des parties, voire les deux, ne respectent pas l'accord signé, le médiateur constate l'échec de la démarche.
+<sup>6</sup> Si la médiation aboutit à un accord, l'autorité compétente rend une ordonnance de classement. Si la médiation n'aboutit pas le médiateur constate l'échec de la démarche. \*
 
 <sup>7</sup> Le processus de médiation introduit ne peut donner lieu à un recours.
 
@@ -173,6 +170,18 @@ ordonne:[^1]
 ###### Art. 13 Arrestation
 
 <sup>1</sup> En règle générale, l'exécution des mandats d'amener et l'arrestation doivent être assurées par des agents en civil.
+
+###### Art. 13a \* Frais d'exécution des mesures de protection
+
+<sup>1</sup> Sous réserve des dispositions du droit fédéral, les frais d'exécution des mesures de protection sont pris en charge conformément à la loi en faveur de la jeunesse.
+
+<sup>2</sup> Une participation financière est demandée aux parents au titre de leur obligation d'entretien laquelle est fixée par l'office compétent en application des dispositions cantonales en vigueur.
+
+<sup>3</sup> Si ses ressources financières le permettent, le jeune peut être astreint à participer aux frais d'exécution dans une juste proportion fixée par l'office compétent.
+
+###### Art. 13b \* Détention provisoire
+
+<sup>1</sup> Le service en charge de l'application des peines et mesures met à la disposition de la justice des mineurs les structures appropriées pour l'exécution de la détention provisoire, notamment le Centre éducatif fermé de Pramont.
 
 ###### Art. 14 Modifications du droit en vigueur
 
@@ -213,14 +222,36 @@ RCV BO/Abl. 49/2009, 26/2010
 | 15.11.2013 | 01.06.2014 | Titre T1 | introduit | BO/Abl. 51/2013, 14/2014 |
 | 15.11.2013 | 01.06.2014 | Art. T1-1 | introduit | BO/Abl. 51/2013, 14/2014 |
 | 12.05.2016 | 01.01.2018 | Art. 4 al. 1, b) | modifié | BO/Abl. 24/2016, 40/2017 |
+| 11.09.2025 | 01.02.2026 | Art. 3 al. 2 | modifié | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 4 | titre modifié | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 4 al. 1 | abrogé | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 4 al. 2 | abrogé | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 4 al. 3 | modifié | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 5 al. 6 | introduit | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 6 al. 1, a) | modifié | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 12 al. 5 | modifié | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 12 al. 6 | modifié | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 13a | introduit | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 13b | introduit | RO/AGS 2026-009 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 12.11.2009 | 01.01.2011 | première version | BO/Abl. 49/2009, 26/2010 |
+| Art. 3 al. 2 | 11.09.2025 | 01.02.2026 | modifié | RO/AGS 2026-009 |
+| Art. 4 | 11.09.2025 | 01.02.2026 | titre modifié | RO/AGS 2026-009 |
+| Art. 4 al. 1 | 11.09.2025 | 01.02.2026 | abrogé | RO/AGS 2026-009 |
 | Art. 4 al. 1, b) | 12.05.2016 | 01.01.2018 | modifié | BO/Abl. 24/2016, 40/2017 |
+| Art. 4 al. 2 | 11.09.2025 | 01.02.2026 | abrogé | RO/AGS 2026-009 |
+| Art. 4 al. 3 | 11.09.2025 | 01.02.2026 | modifié | RO/AGS 2026-009 |
+| Art. 5 al. 6 | 11.09.2025 | 01.02.2026 | introduit | RO/AGS 2026-009 |
+| Art. 6 al. 1, a) | 11.09.2025 | 01.02.2026 | modifié | RO/AGS 2026-009 |
 | Art. 11 | 15.11.2013 | 01.06.2014 | révisé totalement | BO/Abl. 51/2013, 14/2014 |
+| Art. 12 al. 5 | 11.09.2025 | 01.02.2026 | modifié | RO/AGS 2026-009 |
+| Art. 12 al. 6 | 11.09.2025 | 01.02.2026 | modifié | RO/AGS 2026-009 |
+| Art. 13a | 11.09.2025 | 01.02.2026 | introduit | RO/AGS 2026-009 |
+| Art. 13b | 11.09.2025 | 01.02.2026 | introduit | RO/AGS 2026-009 |
 | Titre T1 | 15.11.2013 | 01.06.2014 | introduit | BO/Abl. 51/2013, 14/2014 |
 | Art. T1-1 | 15.11.2013 | 01.06.2014 | introduit | BO/Abl. 51/2013, 14/2014 |
 

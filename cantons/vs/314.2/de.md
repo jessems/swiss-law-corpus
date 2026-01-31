@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "314.2"
 title: "Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/314.2/versions/2348/show_as_json"
+version: "2026-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/314.2/versions/3560/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19465"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung
 
 (EGJStPO)
 
-vom 12.11.2009 (Stand 01.01.2018)
+vom 12.11.2009 (Stand 01.02.2026)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -53,22 +53,17 @@ verordnet:
 
 <sup>1</sup> Für die Untersuchung der von Jugendlichen begangenen Straftaten ist der Jugendrichter zuständig.
 
-<sup>2</sup> Stellt der Jugendrichter im Laufe eines Verfahrens fest, dass eine strafbare Handlung von einem Kind unter zehn Jahren begangen worden ist, hat er dessen gesetzliche Vertreter zu benachrichtigen. Liegen Anzeichen dafür vor, dass das Kind besonderer Hilfe bedarf, hat er ebenfalls die Vormundschaftsbehörde des Wohnortes oder das Jugendschutzamt zu benachrichtigen.
+<sup>2</sup> Stellt der Jugendrichter im Laufe eines Verfahrens fest, dass eine strafbare Handlung von einem Kind unter 10 Jahren begangen worden ist, hat er dessen gesetzliche Vertreter zu benachrichtigen. Liegen Anzeichen dafür vor, dass das Kind besonderer Hilfe bedarf, hat er ebenfalls die Kindes- und Erwachsenenschutzbehörde des Wohnortes oder das Amt für Kindesschutz zu benachrichtigen. \*
 
 <sup>3</sup> Bei Übertretungen kantonaler Spezialgesetze bleibt die Zuständigkeit des Polizeigerichts und der Verwaltungsbehörde vorbehalten.
 
-###### Art. 4 Zuständigkeit
+###### Art. 4 Zuständigkeit und Rechtshilfe \*
 
-<sup>1</sup> Der Jugendrichter ist zudem zuständig für die Anordnung:
+<sup>1</sup> … \*
 
-- a) der Zwangsmassnahmen, die nach Schweizerischer Strafprozessordnung von der Staatsanwaltschaft angeordnet werden können;
-- b) \* der Untersuchungshaft gemäss den einschlägigen Bestimmungen der Schweizerischen Jugendstrafprozessordnung; dazu verfügt er über geeignete Einrichtungen, namentlich über die Abteilung für Untersuchungshaft in Pramont, die von der Dienststelle, die für Straf- und Massnahmenvollzug zuständig ist, als öffentlich-rechtliche Anstalt geleitet wird, oder, insoweit die Voraussetzungen erfüllt sind, über die hierzu geschaffene Konkordatseinrichtung;
-- c) der vorsorglichen Schutzmassnahmen gemäss den Artikeln 12 bis 15 des Bundesgesetzes über das Jugendstrafrecht;
-- d) der Beobachtung gemäss Artikel 9 des Bundesgesetzes über das Jugendstrafrecht.
+<sup>2</sup> … \*
 
-<sup>2</sup> Durch Strafbefehl beurteilt er in erster Instanz jene Straftaten, die gemäss Bundesrecht nicht in die Zuständigkeit des Jugendgerichts fallen.
-
-<sup>3</sup> Er beurteilt im Berufungsverfahren die Strafentscheide der Verwaltung gegen Jugendliche.
+<sup>3</sup> Der Jugendrichter beurteilt im Berufungsverfahren die administrativen Strafentscheide gegen Jugendliche. \*
 
 <sup>4</sup> In Abweichung von Artikel 15 Absatz 3 Buchstabe a des Einführungsgesetzes zur Schweizerischen Strafprozessordnung ist der Jugendrichter zuständig für das Genehmigen, Ausführen oder Ausführenlassen von Verfahrenshandlungen, welche durch die Behörden eines anderen Kantons oder durch die Eidgenossenschaft angeordnet oder verlangt worden sind, wenn diese Handlungen ausschliesslich ein eröffnetes Strafverfahren gegen einen oder mehrere im Kanton wohnhafte oder ansässige Minderjährige betreffen.
 
@@ -89,13 +84,15 @@ verordnet:
 
 <sup>5</sup> Die Entscheide über den Abschluss der Untersuchung und über die Abweisung von Beweisanträgen sowie der Überweisungsentscheid können nicht angefochten werden.
 
+<sup>6</sup> Der Jugendrichter behält nach dem Versand der Akten zur Anklageerhebung bis zur Anklage vor dem Jugendgericht die Leitung des Verfahrens. \*
+
 ## 2.2 Jugendstaatsanwaltschaft
 
 ###### Art. 6 Zuständigkeit
 
 <sup>1</sup> Die Jugendstaatsanwaltschaft:
 
-- a) erhebt die Anklage vor dem Jugendgericht;
+- a) \* erhebt die Anklage vor dem Jugendgericht innert einer Ordnungsfrist von 3 Monaten nach Erhalt der Akte nach Abschluss der Untersuchung;
 - b) kann an den Verhandlungen vor dem Jugendgericht und vor dem Berufungsgericht teilnehmen; sie ist zur Teilnahme verpflichtet, wenn das Gericht es verlangt;
 - c) kann gegen den Strafbefehl des Jugendrichters einsprechen;
 - d) kann gegen die Urteile des Jugendgerichts Berufung einreichen;
@@ -162,9 +159,9 @@ verordnet:
 
 <sup>4</sup> Der Mediator ist an das Berufsgeheimnis gebunden und seine Akten können nicht behändigt werden. Das Verfahren ist vertraulich; unabhängig von seinem Ausgang können die vor dem Mediator gemachten Aussagen vor der Strafverfolgungsbehörde nicht geltend gemacht werden.
 
-<sup>5</sup> Mündet das Mediationsverfahren in eine gegenseitige Einigung, ist deren Wortlaut in einem Originaldokument schriftlich festzuhalten. Die Einigung beinhaltet namentlich die Regelung der Zivilansprüche und den Verzicht auf die Rechtsmittel. Die Einigung wird von den Parteien sowie von mindestens einem der gesetzlichen Vertreter des ins Recht gefassten Jugendlichen unterschrieben. Jeder der betroffenen Parteien wird eine Kopie ausgehändigt.
+<sup>5</sup> Mündet das Mediationsverfahren in eine gegenseitige Einigung, ist deren Wortlaut in einem Originaldokument schriftlich festzuhalten. Die Zivilansprüche können vorbehalten werden, insbesondere wenn der Schaden schwer zu beziffern ist. Die Einigung wird von den Parteien sowie von mindestens einem der gesetzlichen Vertreter des ins Recht gefassten Jugendlichen unterschrieben. Jeder der betroffenen Parteien wird eine Kopie ausgehändigt. \*
 
-<sup>6</sup> Führt die Mediation zu einer Einigung, erlässt die zuständige Behörde einen Einstellungsentscheid, sobald ihr der Mediator schriftlich bestätigt hat, dass die Einigung eingehalten wurde oder wahrscheinlich eingehalten werden wird. Kommt es nicht zu einer Einigung oder halten eine oder beide Parteien die erfolgte Abmachung nicht ein, so stellt der Mediator den Misserfolg des Verfahrens fest.
+<sup>6</sup> Führt die Mediation zu einer Einigung, erlässt die zuständige Behörde einen Einstellungsentscheid. Kommt es nicht zu einer Einigung, so stellt der Mediator den Misserfolg des Verfahrens fest. \*
 
 <sup>7</sup> In Bezug auf das eingeleitete Mediationsverfahren kann kein Rechtsmittel ergriffen werden.
 
@@ -173,6 +170,18 @@ verordnet:
 ###### Art. 13 Verhaftung
 
 <sup>1</sup> In der Regel sind die Haft- und Vorführungsbefehle von Beamten in Zivilkleidung auszuführen.
+
+###### Art. 13a \* Kosten für die Durchführung von Schutzmassnahmen
+
+<sup>1</sup> Vorbehältlich der Bestimmungen des Bundesrechts werden die Kosten für die Durchführung von Schutzmassnahmen gemäss dem Jugendgesetz übernommen.
+
+<sup>2</sup> Von den Eltern wird eine finanzielle Beteiligung im Rahmen ihrer Unterhaltspflicht verlangt, die vom zuständigen Amt in Anwendung der geltenden kantonalen Bestimmungen festgelegt wird.
+
+<sup>3</sup> Wenn es seine finanziellen Mittel erlauben, kann der Jugendliche verpflichtet werden, sich an den Vollzugskosten in einem angemessenen Umfang zu beteiligen, der vom zuständigen Amt festgelegt wird.
+
+###### Art. 13b \* Untersuchungshaft
+
+<sup>1</sup> Das für den Straf- und Massnahmenvollzug zuständige Amt stellt der Jugendstrafjustiz die geeigneten Strukturen für den Vollzug der Untersuchungshaft zur Verfügung, namentlich das Massnahmenzentrum Pramont.
 
 ###### Art. 14 Abänderung geltenden Rechts
 
@@ -213,13 +222,35 @@ CSW BO/Abl. 49/2009, 26/2010
 | 15.11.2013 | 01.06.2014 | Titel T1 | eingefügt | BO/Abl. 51/2013, 14/2014 |
 | 15.11.2013 | 01.06.2014 | Art. T1-1 | eingefügt | BO/Abl. 51/2013, 14/2014 |
 | 12.05.2016 | 01.01.2018 | Art. 4 Abs. 1, b) | geändert | BO/Abl. 24/2016, 40/2017 |
+| 11.09.2025 | 01.02.2026 | Art. 3 Abs. 2 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 4 | Titel geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 4 Abs. 1 | aufgehoben | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 4 Abs. 2 | aufgehoben | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 4 Abs. 3 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 5 Abs. 6 | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 6 Abs. 1, a) | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 12 Abs. 5 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 12 Abs. 6 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 13a | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 13b | eingefügt | RO/AGS 2026-009 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 12.11.2009 | 01.01.2011 | Erstfassung | BO/Abl. 49/2009, 26/2010 |
+| Art. 3 Abs. 2 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 4 | 11.09.2025 | 01.02.2026 | Titel geändert | RO/AGS 2026-009 |
+| Art. 4 Abs. 1 | 11.09.2025 | 01.02.2026 | aufgehoben | RO/AGS 2026-009 |
 | Art. 4 Abs. 1, b) | 12.05.2016 | 01.01.2018 | geändert | BO/Abl. 24/2016, 40/2017 |
+| Art. 4 Abs. 2 | 11.09.2025 | 01.02.2026 | aufgehoben | RO/AGS 2026-009 |
+| Art. 4 Abs. 3 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 5 Abs. 6 | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 6 Abs. 1, a) | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
 | Art. 11 | 15.11.2013 | 01.06.2014 | totalrevidiert | BO/Abl. 51/2013, 14/2014 |
+| Art. 12 Abs. 5 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 12 Abs. 6 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 13a | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 13b | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
 | Titel T1 | 15.11.2013 | 01.06.2014 | eingefügt | BO/Abl. 51/2013, 14/2014 |
 | Art. T1-1 | 15.11.2013 | 01.06.2014 | eingefügt | BO/Abl. 51/2013, 14/2014 |
