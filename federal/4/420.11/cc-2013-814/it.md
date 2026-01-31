@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/814"
 title: "Ordinanza del 29 novembre 2013 relativa alla legge federale sulla promozione della ricerca e dell'innovazione (Ordinanza sulla promozione della ricerca e dell'innovazione, O-LPRI)"
 short: "O-LPRI"
 lang: "it"
-version: "2025-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2013-814-20251101-it-xml-2.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20260201/it/xml/fedlex-data-admin-ch-eli-cc-2013-814-20260201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>relativa alla legge federale sulla promozione della ricerca <br>e d
 
 (Ordinanza sulla promozione della ricerca e dell’innovazione, O-LPRI)
 
-del 29 novembre 2013 (Stato 1° novembre 2025)
+del 29 novembre 2013 (Stato 1° febbraio 2026)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 10 capoverso 4 secondo periodo e capoverso 6 terzo periodo, 15 capoverso 6, 16 capoverso 6 secondo periodo, 23 capoverso 2, 29 capoverso 2, 47 capoverso 1 e 56 della legge federale del 14 dicembre 2012<sup>[^1]</sup> sulla promozione della ricerca e dell’innovazione (LPRI);<br>visto l’articolo 1 capoverso 5 della legge del 17 giugno 2016<sup>[^2]</sup> su Innosuisse (LASPI),[^3]
+visti gli articoli 10 capoverso 4 secondo periodo e capoverso 6 terzo periodo, 15 capoverso 6, 16 capoverso 6 secondo periodo, 23 capoverso 2, 29 capoverso 2, 42 capoversi 2 e 4, 47 capoverso 1 e 56 della legge federale del 14 dicembre 2012[^1] sulla promozione della ricerca e dell’innovazione (LPRI);<br>visto l’articolo 1 capoverso 5 della legge del 17 giugno 2016[^2] su Innosuisse (LASPI),[^3]
 
 ordina:
 
@@ -210,7 +210,7 @@ La SEFRI è responsabile della valutazione delle domande sotto il profilo della 
 
 <sup>1</sup> Il FNS, le istituzioni ospitanti e la direzione del PRN concludono un contratto per ciascun periodo di finanziamento.[^15]
 
-<sup>2</sup> Prima di sottoscrivere il contratto PRN, il FNS lo sottopone per approvazione alla SEFRI. Quest'ultima verifica le disposizioni previste concernenti il rispetto del quadro finanziario stabilito, gli oneri e i relativi diritti e doveri dei partecipanti.
+<sup>2</sup> Prima di sottoscrivere il contratto PRN, il FNS lo sottopone per approvazione alla SEFRI. Quest’ultima verifica le disposizioni previste concernenti il rispetto del quadro finanziario stabilito, gli oneri e i relativi diritti e doveri dei partecipanti.
 
 ###### Art. 16 Realizzazione dei PRN
 
@@ -242,9 +242,9 @@ La SEFRI è responsabile della valutazione delle domande sotto il profilo della 
 
 Il DEFR disciplina in un’ordinanza i dettagli della procedura per il bando di concorso, la selezione e la valutazione dei PRN.
 
-## Sezione 4:[^19] Riserve del FNS (art. 10 cpv. 6 LPRI)
+## Sezione 4:[^19] Riserve delle istituzioni di promozione della ricerca[^20]
 
-###### Art. 19a Superamento dell’aliquota massima delle riserve
+###### Art. 19a Riserve del FNS[^21]
 
 <sup>1</sup>
 
@@ -256,6 +256,10 @@ In un determinato anno civile (anno contabile n) il FNS può superare eccezional
 <sup>2</sup> Il FNS sottopone alla SEFRI un’apposita pianificazione delle riserve aggiornata con cadenza annuale.
 
 <sup>3</sup> La SEFRI ne prende visione e approva un’eventuale deroga ai sensi del capoverso 1 previa consultazione dell’Amministrazione federale delle finanze.
+
+###### Art. 19b[^22] Riserve delle Accademie svizzere delle scienze
+
+Nel rispettivo anno contabile il totale delle riserve di ogni singola istituzione di cui all’articolo 4 lettera a numero 2 LPRI non può superare il 10 per cento del sussidio federale annuo.
 
 # Capitolo 2: Promozione della ricerca da parte dell’Amministrazione federale
 
@@ -287,7 +291,7 @@ La domanda deve includere:
 
 <sup>3</sup> La partecipazione ai costi esclusivamente tramite prestazioni in natura è permessa solo alle scuole universitarie.
 
-<sup>4</sup> Eventuali prestazioni in natura devono essere chiaramente identificate e iscritte a bilancio come entrate dell’infrastruttura o dell’istituzione di ricerca.[^20]
+<sup>4</sup> Eventuali prestazioni in natura devono essere chiaramente identificate e iscritte a bilancio come entrate dell’infrastruttura o dell’istituzione di ricerca.[^23]
 
 ###### Art. 22 Calcolo dei sussidi per i centri di competenza per la tecnologia
 
@@ -297,7 +301,7 @@ La domanda deve includere:
 
 <sup>3</sup> La partecipazione ai costi esclusivamente tramite prestazioni in natura è permessa solo alle scuole universitarie.
 
-<sup>4</sup> Eventuali prestazioni in natura devono essere chiaramente identificate e iscritte a bilancio come entrate del centro di competenza per la tecnologia.[^21]
+<sup>4</sup> Eventuali prestazioni in natura devono essere chiaramente identificate e iscritte a bilancio come entrate del centro di competenza per la tecnologia.[^24]
 
 <sup>5</sup> I nuovi settori d’attività ai sensi dell’articolo 15 capoverso 6 LPRI devono distinguersi chiaramente dalle priorità di ricerca di altri centri di ricerca universitari ed essere d’importanza nazionale.
 
@@ -330,15 +334,15 @@ Per la concessione di sussidi ai centri di competenza per la tecnologia che, nel
 
 # Capitolo 3: Promozione dell’innovazione
 
-(art. 18–25 LPRI; art. 23 LASPI)[^22]
+(art. 18–25 LPRI; art. 23 LASPI)[^25]
 
 ###### Art. 26 Basi per la promozione dell’innovazione (art. 18 cpv. 3 LPRI)
 
 <sup>1</sup> La SEFRI elabora le basi per la promozione dell’innovazione, in particolare la strategia in materia di politica dell’innovazione, e la sottopone al Consiglio federale ogni quattro anni nell’ambito del messaggio ERI.
 
-<sup>2</sup> Coordina tale attività con Innosuisse e altri servizi federali, e garantisce un coinvolgimento adeguato del settore economico e degli organi delle scuole universitarie.[^23]
+<sup>2</sup> Coordina tale attività con Innosuisse e altri servizi federali, e garantisce un coinvolgimento adeguato del settore economico e degli organi delle scuole universitarie.[^26]
 
-###### Art. 26a[^24] Sede di Innosuisse (art. 1 cpv. 5 LASPI)
+###### Art. 26a[^27] Sede di Innosuisse (art. 1 cpv. 5 LASPI)
 
 Innosuisse ha sede a Berna.
 
@@ -348,15 +352,15 @@ Innosuisse ha sede a Berna.
 
 <sup>2</sup> Essa presenta ogni quattro anni, nell’ambito del messaggio ERI, un rapporto al Consiglio federale contenente i risultati di tale valutazione.
 
-###### Art. 28[^25]
+###### Art. 28[^28]
 
-###### Art. 29 e 30[^26]
+###### Art. 29 e 30[^29]
 
-###### Art. 31[^27] Contributo federale ai costi d’esercizio dell’istituzione responsabile della realizzazione del parco dell’innovazione
+###### Art. 31[^30] Contributo federale ai costi d’esercizio dell’istituzione responsabile della realizzazione del parco dell’innovazione
 
 <sup>1</sup> Su richiesta, la SEFRI può contribuire ai costi d’esercizio sostenuti dalla segreteria dell’istituzione responsabile della realizzazione del parco dell’innovazione.
 
-<sup>2</sup> Il contributo serve a coprire i costi sostenuti dalla segreteria per adempiere i compiti di cui all’articolo 4 del contratto di diritto pubblico del 21 dicembre 2016[^28] tra il Consiglio federale e la fondazione «Switzerland Innovation» concernente il parco dell’innovazione.
+<sup>2</sup> Il contributo serve a coprire i costi sostenuti dalla segreteria per adempiere i compiti di cui all’articolo 4 del contratto di diritto pubblico del 21 dicembre 2016[^31] tra il Consiglio federale e la fondazione «Switzerland Innovation» concernente il parco dell’innovazione.
 
 <sup>3</sup>
 
@@ -372,7 +376,7 @@ Sono considerati costi computabili:
 
 <sup>6</sup> Rimborsa esclusivamente i costi effettivamente sostenuti e comprovati. I fondi eventualmente non utilizzati del contributo federale di un determinato anno sono compensati con il contributo federale dell’anno successivo dopo presentazione del bilancio annuale dell’istituzione responsabile.
 
-###### Art. 32[^29] Domanda di contributo federale
+###### Art. 32[^32] Domanda di contributo federale
 
 <sup>1</sup> L’istituzione responsabile della realizzazione del parco dell’innovazione presenta alla SEFRI la domanda di contributo federale annuo ai costi d’esercizio della sua segreteria al più tardi entro la fine dell’anno in corso per l’anno successivo.
 
@@ -387,13 +391,13 @@ La domanda deve contenere in particolare gli elementi seguenti:
 
 ## Sezione 1: Disposizioni generali
 
-###### Art. 33[^30] Scopo dei sussidi overhead
+###### Art. 33[^33] Scopo dei sussidi overhead
 
 I sussidi per i costi indiretti di ricerca (overhead) rappresentano un contributo ai costi delle istituzioni derivanti dai progetti di ricerca sostenuti da FNS, Innosuisse e Amministrazione federale nell’ambito della promozione della ricerca e dell’innovazione.
 
 ###### Art. 34 Rapporto e controllo
 
-<sup>1</sup> Il FNS ed Innosuisse presentano alla SEFRI per ogni periodo di sussidio un rapporto sull’assegnazione dei loro sussidi overhead. In particolare, esplicitano la ripartizione di tali sussidi in base a istituzioni, strumenti di promozione e settori di ricerca.
+<sup>1</sup> Il FNS e Innosuisse presentano alla SEFRI per ogni periodo di sussidio un rapporto sull’assegnazione dei loro sussidi overhead. In particolare, esplicitano la ripartizione di tali sussidi in base a istituzioni e strumenti di promozione.[^34]
 
 <sup>2</sup> La SEFRI verifica nell’ambito dei suoi compiti di controllo se l’aliquota massima di sussidio stabilita nel decreto di finanziamento è rispettata e, se del caso, approva il rapporto.
 
@@ -429,9 +433,9 @@ Il FNS emana un regolamento sui sussidi overhead. Vi disciplina segnatamente:
 
 ## Sezione 3: Sussidi overhead di Innosuisse
 
-(art. 23 cpv. 2 LPRI)[^31]
+(art. 23 cpv. 2 LPRI)[^35]
 
-###### Art. 37[^32] Calcolo, assegnazione e versamento
+###### Art. 37[^36] Calcolo, assegnazione e versamento
 
 <sup>1</sup>
 
@@ -444,7 +448,7 @@ Innosuisse calcola i sussidi overhead sulla base dei sussidi per progetti di ric
 
 <sup>3</sup> Il versamento dei sussidi overhead avviene nell’ambito del versamento dei sussidi per i costi diretti di ricerca.
 
-###### Art. 38[^33] Ordinanza sui sussidi
+###### Art. 38[^37] Ordinanza sui sussidi
 
 Innosuisse stabilisce i dettagli della concessione di sussidi overhead nella sua ordinanza sui sussidi.
 
@@ -454,7 +458,7 @@ Innosuisse stabilisce i dettagli della concessione di sussidi overhead nella sua
 
 ###### Art. 39
 
-<sup>1</sup> L’Amministrazione federale giustifica separatamente nelle sue decisioni i sussidi overhead per provvedimenti secondo l’articolo 16 capoverso 2 lettere c e d LPRI.[^34]
+<sup>1</sup> L’Amministrazione federale giustifica separatamente nelle sue decisioni i sussidi overhead per provvedimenti secondo l’articolo 16 capoverso 2 lettere c e d LPRI.[^38]
 
 <sup>2</sup> Per il calcolo dei sussidi overhead vale al massimo l’aliquota massima di sussidio stabilita dal Parlamento per i sussidi overhead del FNS.
 
@@ -474,9 +478,9 @@ In caso di decisione conforme al capoverso 1, valgono le seguenti condizioni:
 
 - a. i ricercatori che svolgendo le loro attività finanziate con aiuti federali ottengono risultati rilevanti in materia di diritti di proprietà intellettuale devono informare il centro di ricerca universitario per il quale lavorano;
 - b. i ricercatori e i centri di ricerca universitari per i quali lavorano si impegnano a non compromettere la tutela della proprietà intellettuale sui risultati della ricerca attraverso pubblicazioni anticipate o in altro modo;
-- c. se il centro di ricerca universitario sfrutta i diritti di proprietà intellettuale sui risultati della ricerca, versa ai ricercatori un’equa indennità secondo i principi dell’articolo 332 capoverso 4 del Codice delle obbligazioni[^35]. Sono fatte salve le disposizioni speciali;
+- c. se il centro di ricerca universitario sfrutta i diritti di proprietà intellettuale sui risultati della ricerca, versa ai ricercatori un’equa indennità secondo i principi dell’articolo 332 capoverso 4 del Codice delle obbligazioni[^39]. Sono fatte salve le disposizioni speciali;
 - d. se il centro di ricerca universitario non adotta misure per promuovere la valorizzazione dei diritti di proprietà intellettuale sui risultati della ricerca entro un periodo di tempo da concordare dopo l’annuncio da parte dei ricercatori, questi ultimi possono chiedere il ritrasferimento di tali diritti;
-- e. se nell'esercizio di un’attività finanziata dalla Confederazione e da terzi presso un centro di ricerca universitario si ottengono risultati rilevanti in materia di diritti di proprietà intellettuale, il centro di ricerca universitario partecipa alle entrate derivanti dalla valorizzazione dei diritti di proprietà intellettuale almeno in misura proporzionale alla partecipazione della Confederazione ai costi complessivi del progetto di ricerca in questione. È fatto salvo l’articolo 41.
+- e. se nell’esercizio di un’attività finanziata dalla Confederazione e da terzi presso un centro di ricerca universitario si ottengono risultati rilevanti in materia di diritti di proprietà intellettuale, il centro di ricerca universitario partecipa alle entrate derivanti dalla valorizzazione dei diritti di proprietà intellettuale almeno in misura proporzionale alla partecipazione della Confederazione ai costi complessivi del progetto di ricerca in questione. È fatto salvo l’articolo 41.
 
 <sup>3</sup> Se il centro di ricerca universitario o il centro di ricerca extrauniversitario a scopo non lucrativo per il quale i ricercatori lavorano non adempie agli obblighi di valorizzazione dei risultati della ricerca cui è subordinata la concessione di aiuti federali, gli organi di promozione possono ridurre i sussidi approvati o chiedere la restituzione di quelli già versati.
 
@@ -505,11 +509,9 @@ Per stabilire un’indennità per l’esclusiva utilizzazione e valorizzazione d
 - a. la quota di partecipazione del partner attuatore al finanziamento del progetto d’innovazione sostenuto; e
 - b. che l’obbligo d’indennità non deve compromettere la corretta valorizzazione dei risultati del progetto. I partner attuatori devono segnalare un eventuale rischio in tal senso.
 
-# Capitolo 5a:[^36] Comunicazione dei dati da parte delle istituzioni di promozione della ricerca
+# Capitolo 5a:[^40] Comunicazione dei dati da parte delle istituzioni di promozione della ricerca e di Innosuisse[^41]
 
-(art. 9 LPRI)
-
-###### Art. 41a
+###### Art. 41a Comunicazione dei dati da parte delle istituzioni di promozione della ricerca[^42]
 
 <sup>1</sup> A scopo di controllo ed esecuzione, le istituzioni di promozione della ricerca possono, mediante procedura di richiamo, rendere accessibili alle istituzioni che impiegano ricercatori dati provenienti dalle domande di sussidio e dalle decisioni di promozione.
 
@@ -521,7 +523,31 @@ L’istituzione che impiega i ricercatori ha accesso esclusivamente ai dati rigu
 - b. la gestione dei sussidi;
 - c. la valutazione dell’impiego di mezzi terzi.
 
-<sup>3</sup> La procedura di richiamo non rende accessibili dati personali degni di particolare protezione ai sensi dell’articolo 5 lettera c della legge federale del 25 settembre 2020[^37] sulla protezione dei dati.[^38]
+<sup>3</sup> La procedura di richiamo non rende accessibili dati personali degni di particolare protezione ai sensi dell’articolo 5 lettera c della legge federale del 25 settembre 2020[^43] sulla protezione dei dati.[^44]
+
+###### Art. 41b[^45] Comunicazione dei dati da parte di Innosuisse
+
+<sup>1</sup>
+
+A scopo informativo, Innosuisse può pubblicare su qualsiasi supporto dati relativi ai provvedimenti e ai progetti approvati dal 1° gennaio 2018 in virtù degli articoli 19–22*a* LPRI e comunicarli alle cerchie interessate, purché tali dati riguardino le seguenti categorie:
+
+- a. dati relativi al provvedimento o al progetto, in particolare: tipo di strumento di promozione, titolo e numero di riferimento, stato, data di inizio e di fine, rilascio di conferme, costi complessivi, ambito tematico, settore e breve descrizione;
+- b. dati sulle persone coinvolte, in particolare: partecipanti, persona di contatto, breve descrizione, dimensioni dell’impresa, fase di sviluppo, piano di finanziamento e Cantone o Paese in cui risiedono i partner coinvolti.
+
+<sup>2</sup>
+
+A scopo di coordinamento e di prevenzione degli abusi, su richiesta scritta e motivata Innosuisse può trasmettere i dati di cui al capoverso 1 relativi ai provvedimenti e ai progetti presentati, approvati o respinti dal 1° gennaio 2018 in virtù degli articoli 19–22*a* LPRI alle seguenti autorità:
+
+- a. servizi federali rappresentati nel Comitato interdipartimentale di coordinamento di cui all’articolo 42 LPRI;
+- b. autorità cantonali o istituzioni pubbliche incaricate di promuovere la ricerca e l’innovazione.
+
+# Capitolo 5b:[^46] Integrità scientifica e buona prassi scientifica
+
+###### Art. 41c
+
+<sup>1</sup> Per garantire il rispetto delle regole dell’integrità scientifica e della buona prassi scientifica, il FNS, Innosuisse e gli istituti di ricerca del settore dei PF possono avvalersi dei servizi del Centro svizzero di competenza per l’integrità scientifica nelle loro procedure relative alle violazioni di tali regole, conformemente all’articolo 5 capoversi 2–5 dell’ordinanza del Consiglio delle scuole universitarie del 20 novembre 2024[^47] sulla garanzia della qualità in materia di integrità scientifica (O-GQIS), nella sua versione del 20 novembre 2024[^48].
+
+<sup>2</sup> Possono notificare le procedure relative alle violazioni dell’integrità scientifica e ai comportamenti scorretti in ambito scientifico conformemente all’articolo 3 O-GQIS.
 
 # Capitolo 6: Cooperazione internazionale
 
@@ -531,9 +557,9 @@ L’istituzione che impiega i ricercatori ha accesso esclusivamente ai dati rigu
 
 ###### Art. 42 Trattati e dichiarazioni d’intenti
 
-<sup>1</sup> Il DEFR è autorizzato, nell’ambito della cooperazione internazionale nel settore della ricerca e dell’innovazione, a concludere trattati internazionali di portata limitata ai sensi dell’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^39] sull’organizzazione del Governo e dell’Amministrazione. Sono fatte salve le disposizioni di diritto speciale.
+<sup>1</sup> Il DEFR è autorizzato, nell’ambito della cooperazione internazionale nel settore della ricerca e dell’innovazione, a concludere trattati internazionali di portata limitata ai sensi dell’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^49] sull’organizzazione del Governo e dell’Amministrazione. Sono fatte salve le disposizioni di diritto speciale.
 
-<sup>2</sup> Nell’ambito delle sue competenze di cui al capoverso 1, il DEFR è autorizzato a concludere dichiarazioni d’intenti per la promozione della cooperazione internazionale nel settore della ricerca e dell’innovazione.[^40]
+<sup>2</sup> Nell’ambito delle sue competenze di cui al capoverso 1, il DEFR è autorizzato a concludere dichiarazioni d’intenti per la promozione della cooperazione internazionale nel settore della ricerca e dell’innovazione.[^50]
 
 <sup>3</sup> Può attribuire le competenze di cui ai capoversi 1 e 2 alla SEFRI.
 
@@ -543,7 +569,7 @@ L’istituzione che impiega i ricercatori ha accesso esclusivamente ai dati rigu
 
 <sup>2</sup> Invita altri servizi federali e gli organi di ricerca che, dato il loro settore di attività, hanno interesse a essere rappresentati nelle delegazioni e a formulare proposte su membri della delegazione ed esperti.
 
-###### Art. 44[^41]
+###### Art. 44[^51]
 
 ## Sezione 2: Sussidi per la promozione della collaborazione svizzera a progetti di organizzazioni e programmi internazionali; informazione e consulenza
 
@@ -559,7 +585,7 @@ I sussidi permettono ai servizi svizzeri interessati, nell’ambito di un’isti
 - b. integrarsi nei progetti di grande importanza per la futura politica svizzera nel settore della ricerca e dell’innovazione, per la piazza scientifica svizzera o per la presenza del settore scientifico svizzero all’estero;
 - c. utilizzare le infrastrutture di organizzazioni scientifiche internazionali.
 
-<sup>2</sup> Sono fatti salvi i trattati internazionali e le disposizioni di diritto speciale, in particolare quelle relative alla partecipazione ai programmi quadro di ricerca dell’Unione europea e alle attività nazionali nel settore spaziale.[^42]
+<sup>2</sup> Sono fatti salvi i trattati internazionali e le disposizioni di diritto speciale, in particolare quelle relative alla partecipazione ai programmi quadro di ricerca dell’Unione europea e alle attività nazionali nel settore spaziale.[^52]
 
 ###### Art. 46 Condizioni e calcolo dei sussidi
 
@@ -569,7 +595,7 @@ I sussidi possono essere concessi alle istituzioni e alle organizzazioni se:
 
 - a. il progetto è di interesse nazionale;
 - b. la partecipazione della Svizzera non è possibile senza aiuti finanziari della Confederazione;
-- c. il progetto è portato avanti da un’istituzione o un’organizzazione che garantisce l’impiego efficiente dei sussidi e un onere amministrativo ridotto.[^43]
+- c. il progetto è portato avanti da un’istituzione o un’organizzazione che garantisce l’impiego efficiente dei sussidi e un onere amministrativo ridotto.[^53]
 
 <sup>2</sup> I sussidi sono concessi al massimo per cinque anni. È possibile rinnovare il sostegno di volta in volta per un periodo massimo di cinque anni. Prima di ogni proroga viene verificato il diritto al sostegno.
 
@@ -588,17 +614,17 @@ Le domande di sussidio devono essere presentate alla SEFRI e includere:
 
 La SEFRI consulta altri uffici o organi di ricerca che potrebbero essere interessati dal o al progetto.
 
-###### Art. 49[^44] Decisione
+###### Art. 49[^54] Decisione
 
 <sup>1</sup> La SEFRI decide per i sussidi fino a 3 milioni di franchi.
 
 <sup>2</sup> Il DEFR decide per i sussidi superiori a 3 milioni di franchi. La SEFRI presenta la proposta.
 
-<sup>3</sup> ...[^45]
+<sup>3</sup> ...[^55]
 
 <sup>4</sup> I sussidi possono essere concessi tramite decisioni o nell’ambito di contratti.
 
-###### Art. 50[^46] Informazione e consulenza
+###### Art. 50[^56] Informazione e consulenza
 
 <sup>1</sup> La SEFRI può informare gli organi di ricerca, le organizzazioni e le imprese con sede in Svizzera sulle attività sostenute dalla Confederazione riguardanti programmi e progetti internazionali e fornire loro consulenza per l’elaborazione e la presentazione delle domande.
 
@@ -614,7 +640,7 @@ La SEFRI consulta altri uffici o organi di ricerca che potrebbero essere interes
 
 ###### Art. 51 Principi
 
-<sup>1</sup> Possono essere versati sussidi a centri di ricerca universitari per la cooperazione e lo scambio con i Paesi e le regioni designati nell’ambito della politica internazionale della Svizzera nel settore della ricerca e dell’innovazione.[^47]
+<sup>1</sup> Possono essere versati sussidi a centri di ricerca universitari per la cooperazione e lo scambio con i Paesi e le regioni designati nell’ambito della politica internazionale della Svizzera nel settore della ricerca e dell’innovazione.[^57]
 
 <sup>2</sup> La cooperazione tra centri di ricerca universitari svizzeri ed esteri è attuata mediante programmi di ricerca comuni, l’utilizzazione comune di laboratori, il conferimento di titoli universitari comuni, il finanziamento di borse per lo scambio di studenti e ricercatori, nonché mediante progetti specifici e attività pilota.
 
@@ -622,7 +648,7 @@ La SEFRI consulta altri uffici o organi di ricerca che potrebbero essere interes
 
 <sup>4</sup> Qualora l’interesse per la politica scientifica nazionale e l’eccellenza scientifica di un progetto lo giustifichino, è possibile prescindere dal principio di reciprocità a condizione che i promotori dei progetti o le istituzioni di promozione della ricerca mettano a disposizione mezzi adeguati.
 
-###### Art. 52[^48] Procedura per bandi di concorso comuni
+###### Art. 52[^58] Procedura per bandi di concorso comuni
 
 <sup>1</sup> La SEFRI istituisce un comitato direttivo nazionale per i Paesi e le regioni designati nell’ambito della politica internazionale della Svizzera nel settore della ricerca e dell’innovazione. Il comitato stabilisce l’orientamento del programma di cooperazione dal punto di vista nazionale.
 
@@ -636,7 +662,7 @@ La SEFRI consulta altri uffici o organi di ricerca che potrebbero essere interes
 
 ###### Art. 53 Determinazione dei sussidi, mandati di prestazione
 
-<sup>1</sup> Il DEFR stabilisce nell’ambito dei crediti stanziati il sussidio massimo assegnato a ciascun programma di cooperazione per la sua realizzazione nel rispettivo periodo di sussidio.[^49]
+<sup>1</sup> Il DEFR stabilisce nell’ambito dei crediti stanziati il sussidio massimo assegnato a ciascun programma di cooperazione per la sua realizzazione nel rispettivo periodo di sussidio.[^59]
 
 <sup>2</sup> La SEFRI conclude con ciascuna leading house un contratto di prestazioni che stabilisce gli obiettivi della cooperazione bilaterale, le prestazioni che la leading house deve fornire e le disposizioni per la presentazione dei rapporti (reporting e controlling). Nel contratto di prestazioni la SEFRI può attribuire alla leading house una competenza decisionale sulla scelta di singoli progetti e attività pilota.
 
@@ -658,11 +684,11 @@ La SEFRI elabora per il Consiglio federale, periodicamente o all’occorrenza, u
 - b. gli sviluppi nello spazio della ricerca e dell’innovazione europeo ed extraeuropeo;
 - c. i provvedimenti di cui all’articolo 29 LPRI adottati nell’ambito della cooperazione internazionale nel settore della ricerca e dell’innovazione.
 
-<sup>2</sup> Coordina tale attività con i servizi competenti per la politica estera del Dipartimento federale degli affari esteri e con altri servizi federali interessati e consulta il FNS e Innosuisse, segnatamente riguardo ai compiti loro delegati secondo gli articoli 30 LPRI e 3 capoverso 3 LASPI.[^50]
+<sup>2</sup> Coordina tale attività con i servizi competenti per la politica estera del Dipartimento federale degli affari esteri e con altri servizi federali interessati e consulta il FNS e Innosuisse, segnatamente riguardo ai compiti loro delegati secondo gli articoli 30 LPRI e 3 capoverso 3 LASPI.[^60]
 
 <sup>3</sup> Il Consiglio federale prende atto del rapporto di cui al capoverso 1 e decide in merito ai provvedimenti di coordinamento necessari.
 
-###### Art. 55[^51] Infrastrutture di ricerca
+###### Art. 55[^61] Infrastrutture di ricerca
 
 <sup>1</sup>
 
@@ -675,7 +701,7 @@ La SEFRI elabora per il DEFR, periodicamente o all’occorrenza, un rapporto sul
 
 <sup>2</sup> Consulta a tale proposito gli organi di ricerca e i servizi federali interessati nonché, all’occorrenza, il CSS e garantisce le necessarie perizie scientifiche.
 
-<sup>3</sup> Garantisce inoltre che in presenza di legami diretti con i settori particolarmente onerosi secondo la legge federale del 30 settembre 2011[^52] sulla promozione e sul coordinamento del settore universitario svizzero (LPSU) vi sia un’armonizzazione materiale fra la pianificazione della politica in materia di ricerca e innovazione secondo la LPRI e il coordinamento della politica universitaria secondo la LPSU.
+<sup>3</sup> Garantisce inoltre che in presenza di legami diretti con i settori particolarmente onerosi secondo la legge federale del 30 settembre 2011[^62] sulla promozione e sul coordinamento del settore universitario svizzero (LPSU) vi sia un’armonizzazione materiale fra la pianificazione della politica in materia di ricerca e innovazione secondo la LPRI e il coordinamento della politica universitaria secondo la LPSU.
 
 <sup>4</sup> Il DEFR prende visione del rapporto.
 
@@ -687,20 +713,46 @@ La SEFRI elabora per il DEFR, periodicamente o all’occorrenza, un rapporto sul
 
 <sup>2</sup> Coordina tali iniziative con la procedura di pianificazione ordinaria (art. 58 e 59) e garantisce che eventuali proposte concernenti i provvedimenti di promozione siano presentate nell’ambito dei periodici messaggi ERI.
 
-###### Art. 57 Comitato interdipartimentale di coordinamento della ricerca del settore pubblico
+## Sezione 1a: Comitato interdipartimentale di coordinamento della ricerca del settore pubblico[^63]
+
+###### Art. 57[^64] Composizione del Comitato interdipartimentale
+
+<sup>1</sup> Il Comitato interdipartimentale di coordinamento della ricerca del settore pubblico (comitato di coordinamento RSP) è composto da un comitato strategico e da una commissione specializzata.
+
+<sup>2</sup> La segreteria del Comitato di coordinamento RSP si trova presso la SEFRI.
+
+###### Art. 57a[^65] Comitato strategico
 
 <sup>1</sup>
 
-Il Comitato interdipartimentale di coordinamento della ricerca del settore pubblico è composto da rappresentanti:
+Il Comitato strategico è composto da rappresentanti:
 
 - a. dei singoli servizi federali che svolgono compiti nell’ambito della ricerca del settore pubblico;
-- b. dell’Amministrazione federale delle finanze.
+- b. dell’Amministrazione federale delle finanze (AFF) e della Cancelleria federale (CaF).
 
 <sup>2</sup> I membri di cui al capoverso 1 rappresentano le direzioni o le unità amministrative dei singoli servizi federali. La nomina avviene da parte dei servizi federali competenti.
 
-<sup>3</sup> Partecipano con voto consultivo alle sedute del Comitato rappresentanti del FNS, d’Innosuisse e del Consiglio dei PF.
+<sup>3</sup> Partecipano con voto consultivo alle sedute del Comitato strategico rappresentanti della direzione del FNS, di Innosuisse e del Consiglio dei PF.
 
-<sup>4</sup> Il segretario di Stato della SEFRI dirige il Comitato. Può designare un rappresentante.
+<sup>4</sup> Il segretario di Stato della SEFRI dirige il Comitato strategico. Può designare un rappresentante.
+
+###### Art. 57b[^66] Commissione specializzata
+
+<sup>1</sup> La Commissione specializzata è composta dai responsabili della ricerca dei servizi federali rappresentati nel Comitato di coordinamento RSP, dell’AFF e della CaF. È diretta dalla SEFRI.
+
+<sup>2</sup> Partecipano con voto consultivo alle sedute della Commissione specializzata un rappresentante del FNS, un rappresentante di Innosuisse e un rappresentante del Consiglio dei PF.
+
+<sup>3</sup> La Commissione specializzata svolge i compiti operativi del Comitato di coordinamento RSP e prepara le basi decisionali del Comitato strategico. Gli ulteriori compiti sono stabiliti dal Comitato di coordinamento RSP nelle direttive sulla garanzia della qualità nel campo della ricerca del settore pubblico.
+
+###### Art. 57c[^67] Coordinamento dei programmi di ricerca del settore pubblico di grande portata
+
+<sup>1</sup> Nella fase iniziale della pianificazione i servizi federali competenti per la ricerca del settore pubblico notificano con sufficiente anticipo al Comitato di coordinamento RSP i programmi di ricerca del settore pubblico che comportano spese minime di 2,5 milioni di franchi all’anno o superiori a 10 milioni di franchi su quattro anni. I programmi di ricerca del settore pubblico che presentano una stretta correlazione tematica sono considerati un unico programma di ricerca di grande portata.
+
+<sup>2</sup> La Commissione specializzata verifica la compatibilità di questi programmi di ricerca del settore pubblico con i programmi di ricerca in corso e previsti dell’Amministrazione federale, del FNS, di Innosuisse e del Consiglio dei PF. Stabilisce la procedura di verifica adeguata.
+
+<sup>3</sup> Può coinvolgere nella verifica organi esistenti della Confederazione e consultare esperti esterni.
+
+<sup>4</sup> Informa il Comitato strategico sui risultati della verifica. Quest’ultimo decide in merito al seguito della procedura. Può emanare delle raccomandazioni per i servizi federali competenti per la ricerca del settore pubblico.
 
 ## Sezione 2: Pianificazione
 
@@ -725,7 +777,7 @@ Gli organi della ricerca informano nei loro programmi pluriennali sulle attivit�
 
 <sup>2</sup> Il piano di promozione indica il modo in cui devono essere utilizzati i fondi nell’anno successivo. Gli importi sono espressi in franchi e in percentuale sull’onere complessivo; a titolo di paragone, sono menzionate le cifre corrispondenti dei due anni precedenti. La promozione prevista deve essere motivata.
 
-<sup>3</sup> Il piano annuale di promozione è approvato dalla SEFRI.[^53]
+<sup>3</sup> Il piano annuale di promozione è approvato dalla SEFRI.[^68]
 
 ## Sezione 3: Sviluppo sostenibile
 
@@ -735,7 +787,7 @@ Gli organi della ricerca informano nei loro programmi pluriennali sulle attivit�
 
 <sup>1</sup> Nell’ambito della procedura di domanda gli organi di promozione chiedono informazioni sul contributo dei progetti allo sviluppo sostenibile.
 
-<sup>2</sup> Conformemente all’obbligo di rapporto di cui all’articolo 52 LPRI le istituzioni di promozione della ricerca e l’Amministrazione federale, così come Innosuisse nel suo rapporto di gestione secondo l’articolo 7 capoverso 1 lettera o LASPI, illustrano in che modo hanno rispettato gli obiettivi della Confederazione per uno sviluppo sostenibile della società, dell’economia e dell’ambiente nell’ambito della loro attività di promozione.[^54]
+<sup>2</sup> Conformemente all’obbligo di rapporto di cui all’articolo 52 LPRI le istituzioni di promozione della ricerca e l’Amministrazione federale, così come Innosuisse nel suo rapporto di gestione secondo l’articolo 7 capoverso 1 lettera o LASPI, illustrano in che modo hanno rispettato gli obiettivi della Confederazione per uno sviluppo sostenibile della società, dell’economia e dell’ambiente nell’ambito della loro attività di promozione.[^69]
 
 # Capitolo 8: Consiglio svizzero della scienza
 
@@ -743,7 +795,7 @@ Gli organi della ricerca informano nei loro programmi pluriennali sulle attivit�
 
 ###### Art. 61
 
-<sup>1</sup> Il Consiglio svizzero della scienza (CSS)[^55] è una commissione consultiva permanente secondo l’articolo 8*a* capoverso 2 dell’ordinanza del 25 novembre 1998[^56] sull’organizzazione del Governo e dell’Amministrazione. È aggregato amministrativamente al DEFR.
+<sup>1</sup> Il Consiglio svizzero della scienza (CSS)[^70] è una commissione consultiva permanente secondo l’articolo 8*a* capoverso 2 dell’ordinanza del 25 novembre 1998[^71] sull’organizzazione del Governo e dell’Amministrazione. È aggregato amministrativamente al DEFR.
 
 <sup>2</sup> Dispone di una segreteria propria.
 
@@ -753,31 +805,31 @@ Gli organi della ricerca informano nei loro programmi pluriennali sulle attivit�
 
 ###### Art. 62 Abrogazione e modifica di altri atti normativi
 
-<sup>1</sup> L’ordinanza del 10 giugno 1985[^57] sulla promozione della ricerca e dell’innovazione è abrogata.
+<sup>1</sup> L’ordinanza del 10 giugno 1985[^72] sulla promozione della ricerca e dell’innovazione è abrogata.
 
 <sup>2</sup> Le seguenti ordinanze sono modificate come segue:
 
-...[^58]
+...[^73]
 
 ###### Art. 63 Disposizioni transitorie
 
-<sup>1</sup> Fino all’entrata in vigore delle disposizioni sul finanziamento e i sussidi federali secondo i capitoli 7 e 8 della LPSU[^59] e al massimo fino al 31 dicembre 2016, per la concessione dei sussidi overhead di Innosuisse e per i dettagli relativi al calcolo dei sussidi valgono l’articolo 10*s* capoversi 6 e 7 con allegato dell’ordinanza del 10 giugno 1985[^60] sulla promozione della ricerca e dell’innovazione e la relativa disposizione transitoria del 24 novembre 2010.
+<sup>1</sup> Fino all’entrata in vigore delle disposizioni sul finanziamento e i sussidi federali secondo i capitoli 7 e 8 della LPSU[^74] e al massimo fino al 31 dicembre 2016, per la concessione dei sussidi overhead di Innosuisse e per i dettagli relativi al calcolo dei sussidi valgono l’articolo 10*s* capoversi 6 e 7 con allegato dell’ordinanza del 10 giugno 1985[^75] sulla promozione della ricerca e dell’innovazione e la relativa disposizione transitoria del 24 novembre 2010.
 
 <sup>2</sup> Fino all’entrata in vigore dei capitoli 1–5 della LPSU il tenore dell’articolo 52 capoverso 2 secondo periodo è il seguente:
 
-...[^61]
+...[^76]
 
 ###### Art. 64 Entrata in vigore
 
 <sup>1</sup> Fatti salvi i capoversi 2 e 3, la presente ordinanza entra in vigore il 1° gennaio 2014.
 
-<sup>2</sup> L’articolo 55 capoverso 3 entra in vigore contemporaneamente ai capitoli 1–5 LPSU[^62].
+<sup>2</sup> L’articolo 55 capoverso 3 entra in vigore contemporaneamente ai capitoli 1–5 LPSU[^77].
 
 <sup>3</sup> Gli articoli 37 e 38 entrano in vigore contemporaneamente alle disposizioni sul finanziamento e i sussidi federali secondo i capitoli 7 e 8 LPSU, ma non oltre il 1° gennaio 2017.
 
 [^1]: RS 420.1
 [^2]: RS 420.2
-[^3]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^3]: Nuovo testo giusta la cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 861).
 [^4]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
 [^5]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
 [^6]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
@@ -794,46 +846,61 @@ Gli organi della ricerca informano nei loro programmi pluriennali sulle attivit�
 [^17]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
 [^18]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
 [^19]: Introdotta dalla cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^20]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^21]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^22]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
-[^23]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
-[^24]: Introdotto dalla cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
-[^25]: Abrogato dalla cifra I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6607).
-[^26]: Abrogati dalla cifra I dell’O del 26 ott. 2022, con effetto dal 1° gen. 2023 (RU 2022 699).
-[^27]: Nuovo testo giusta la cifra I dell’O del 19 mar. 2021, in vigore dal 15 apr. 2021 (RU 2021 187).
-[^28]: FF 2021 705
-[^29]: Nuovo testo giusta la cifra I dell’O del 19 mar. 2021, in vigore dal 15 apr. 2021 (RU 2021 187).
-[^30]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^31]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
-[^32]: In vigore dal 1° gen. 2017.
-[^33]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2018, in vigore dal 1° gen. 2017 (RU 2017 6607).
-[^34]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^35]: RS 220
-[^36]: Introdotto dalla cifra I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 1843).
-[^37]: RS 235.1
-[^38]: Nuovo testo giusta l’all. 2 cifra II n. 50 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^39]: RS 172.010
-[^40]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^41]: Abrogato dalla cifra I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6607)
-[^42]: Nuovo testo giusta l’art. 20 dell’O del 17 dic. 2021 sulla promozione delle attività nazionali nel settore spaziale, in vigore dal 1° feb. 2022 (RU 2021 929).
-[^43]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^44]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^45]: Abrogato dalla cifra I n. 2 dell’O del 27 ago. 2025 concernente l’abolizione dell’obbligo di approvazione o consultazione del DFF o dell’AFF statuito in 12 disposizioni che prevedono aiuti finanziari, con effetto dal 1° nov. 2025 (RU 2025 550).
-[^46]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^47]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^48]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^49]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^50]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
-[^51]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^52]: RS 414.20
-[^53]: Introdotto dalla cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^54]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
-[^55]: Nuova espr. giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607). Di detta mod. é tenuto conto in tutto il presente testo.
-[^56]: RS 172.010.1
-[^57]: [RU 1985 775; 1996 1807; 2000 187 art. 21 n. 3, 1861; 2004 4263, 4871; 2008 683, 4617, 5747 all. n. 8; 2010 5461; 2012 3631 cifra I n. 8; 2013 2641]
-[^58]: Le mod. possono essere consultate alla RU 2013 4593.
-[^59]: RS 414.20
-[^60]: RU 2010 5461
-[^61]: Testoinserito nel disp. menzionata al 31 dic. 2014.
+[^20]: Nuovo testo giusta la cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 861).
+[^21]: Nuovo testo giusta la cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 861).
+[^22]: Introdotto dalla cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 861).
+[^23]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^24]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^25]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
+[^26]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
+[^27]: Introdotto dalla cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
+[^28]: Abrogato dalla cifra I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6607).
+[^29]: Abrogati dalla cifra I dell’O del 26 ott. 2022, con effetto dal 1° gen. 2023 (RU 2022 699).
+[^30]: Nuovo testo giusta la cifra I dell’O del 19 mar. 2021, in vigore dal 15 apr. 2021 (RU 2021 187).
+[^31]: FF 2021 705
+[^32]: Nuovo testo giusta la cifra I dell’O del 19 mar. 2021, in vigore dal 15 apr. 2021 (RU 2021 187).
+[^33]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^34]: Nuovo testo giusta la cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 861).
+[^35]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
+[^36]: In vigore dal 1° gen. 2017.
+[^37]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2018, in vigore dal 1° gen. 2017 (RU 2017 6607).
+[^38]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^39]: RS 220
+[^40]: Introdotto dalla cifra I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 1843).
+[^41]: Nuovo testo giusta la cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 861).
+[^42]: Introdotto dalla cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 861).
+[^43]: RS 235.1
+[^44]: Nuovo testo giusta l’all. 2 cifra II n. 50 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^45]: Introdotto dalla cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 861).
+[^46]: Introdotto dalla cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 861).
+[^47]: RS 414.205.8
+[^48]: RU 2024 740
+[^49]: RS 172.010
+[^50]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^51]: Abrogato dalla cifra I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6607)
+[^52]: Nuovo testo giusta l’art. 20 dell’O del 17 dic. 2021 sulla promozione delle attività nazionali nel settore spaziale, in vigore dal 1° feb. 2022 (RU 2021 929).
+[^53]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^54]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^55]: Abrogato dalla cifra I n. 2 dell’O del 27 ago. 2025 concernente l’abolizione dell’obbligo di approvazione o consultazione del DFF o dell’AFF statuito in 12 disposizioni che prevedono aiuti finanziari, con effetto dal 1° nov. 2025 (RU 2025 550).
+[^56]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^57]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^58]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^59]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^60]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
+[^61]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
 [^62]: RS 414.20
+[^63]: Introdotto dalla cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 861).
+[^64]: Nuovo testo giusta la cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 861).
+[^65]: Introdotto dalla cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 861).
+[^66]: Introdotto dalla cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 861).
+[^67]: Introdotto dalla cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 861).
+[^68]: Introdotto dalla cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^69]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
+[^70]: Nuova espr. giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607). Di detta mod. é tenuto conto in tutto il presente testo.
+[^71]: RS 172.010.1
+[^72]: [RU 1985 775; 1996 1807; 2000 187 art. 21 n. 3, 1861; 2004 4263, 4871; 2008 683, 4617, 5747 all. n. 8; 2010 5461; 2012 3631 cifra I n. 8; 2013 2641]
+[^73]: Le mod. possono essere consultate alla RU 2013 4593.
+[^74]: RS 414.20
+[^75]: RU 2010 5461
+[^76]: Testoinserito nel disp. menzionata al 31 dic. 2014.
+[^77]: RS 414.20
