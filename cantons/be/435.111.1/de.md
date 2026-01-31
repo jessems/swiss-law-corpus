@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254745/de"
+version: "2026-02-01"
+source: "https://www.lexfind.ch/tolv/259026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Berufsbildung, die Weiterbildung und die Berufsberatung
 (BerDV)
-vom 06.04.2006 (Stand 01.08.2025)
+vom 06.04.2006 (Stand 01.02.2026)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 141 der Verordnung vom 9. November 2005 über die
@@ -572,7 +572,8 @@ Sprachdiplome
 Die Schulleitung kann Lernende vom Unterricht in den Fächern zweite Landessprache oder Englisch dispensieren, wenn sie im Besitze eines internationalen Sprachdiploms sind.
 2
 
-Für die Zeugnisnote wird die Bewertung des Sprachdiploms gemäss der Tabelle in Anhang 2 in Noten umgerechnet.
+Für die Semesterzeugnisnote wird die Bewertung des Sprachdiploms gemäss
+der Tabelle in Anhang 2 in Noten umgerechnet. *
 Art. 21d *
 Promotion und Abschluss
 1
@@ -1515,42 +1516,28 @@ Prüfungsdauer
 Für die schriftliche Aufnahmeprüfung wird die Prüfungsdauer wie folgt festgelegt: *
 Fach
 
-Prüfungsdauer Ausrichtung übrige Ausrichtungen *
-Wirtschaft und Dienstleistungen, Typ Wirtschaft *
+Prüfungsdauer *
 
 erste Landessprache
-
-90 Minuten
 
 75 Minuten
 
 zweite Landessprache
 
-60 Minuten
-
 45 Minuten
 
 Englisch
-
-60 Minuten
 
 45 Minuten
 
 Mathematik
 
-–
-
 75 Minuten
-
-Wirtschaft und Gesellschaft
-
-90 Minuten
-
-–
 
 2
 
-Die Eignungsprüfung im Fach Zeichnen/Gestalten für die BM-Ausrichtung Gestaltung und Kunst dauert 360 Minuten. *
+Die Eignungsprüfung im Fach Zeichnen/Gestalten für die BM 2-Ausrichtung
+Gestaltung und Kunst dauert 360 Minuten. *
 Art. 48 Ausserordentliche Aufnahme
 1
 Die Schulleitung kann gestützt auf die Vorbildung Kandidatinnen und Kandidaten ganz oder teilweise von der Aufnahmeprüfung befreien.
@@ -1700,11 +1687,7 @@ Art. 61 Fernbleiben von der Prüfung und Unregelmässigkeiten während der
 Prüfung
 1
 Die Bestimmungen von Artikel 83 BerV gelten sinngemäss.
-Art. 62 * Nichtbestehen der Prüfung BM-Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft *
-1
-Wird die Prüfung BM-Ausrichtung Wirtschaft und Dienstleistungen, Typ
-Wirtschaft, nicht bestanden, können die BM-Fachnoten als Fachnoten für das
-Qualifikationsverfahren übernommen werden. *
+Art. 62 * … *
 Art. 63 Prüfungswiederholung
 1
 Die Wiederholung der Berufsmaturitätsprüfung richtet sich nach Artikel 26
@@ -2099,19 +2082,21 @@ Zum erweiterten Angebot der Berufs-, Studien-, und Laufbahnberatung gemäss Arti
 a
 
 die persönliche Beratung von Erwachsenen mit folgenden Ausnahmen:
-1. Kurzgespräche in den Infotheken,
+1. * Kurzgespräche,
 2. die Beratung vor und während einer Erstausbildung auf Sekundarstufe II,
 3. * die Beratung während einer tertiären Vollzeiterstausbildung bis zum
 vollendeten 26. Altersjahr,
 4. die Beratung von Personen in wirtschaftlich schwierigen Verhältnissen,
 
 435.111.1
+
 b
 c
 d
 
 40
 
+5. * eine arbeitsmarktbezogene berufliche Standortbestimmung für Personen ab 40 Jahren im Umfang von höchstens zwei Gesprächen,
 erweiterte Leistungen für Jugendliche und Erwachsene wie Lernberatung,
 Coaching, Potenzialanalysen, Assessments, wobei die Leistungen des
 Case Management Berufsbildung ausgenommen sind,
@@ -2596,13 +2581,41 @@ Für Lernende, die ihre Ausbildung vor dem 1. August 2023 an einer HMS aufgenomm
 Die Wiederholung des Qualifikationsverfahrens mit Abschlussprüfung für
 Kauffrau oder Kaufmann EFZ findet für Lernende an einer HMS ohne BM letztmals 2027 bzw. für Lernende an einer HMS mit BM letztmals 2028 nach bisherigem Recht statt.
 
-Bern, 6. April 2006
+T9 Übergangsbestimmung der Änderung vom 12. Februar 2026 *
+Art. T9-1 *
+1
+Für Lernende, welche die Grundbildung zum EFZ Kauffrau/Kaufmann (E-Profil) nach der eidgenössischen Verordnung des SBFI vom 26. September 2011
+über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) in der bis am 31. Dezember 2022 geltenden Fassung 12)
+abschliessen, gilt für die prüfungsfreie Aufnahme in eine BM 2 Artikel 46 in der
+bis am 31. Juli 2025 geltenden Fassung.
 
-Der Erziehungsdirektor: Annoni
+12)
+
+https://www.fedlex.admin.ch/eli/cc/2011/811/de
 
 435.111.1
 
 50
+
+2
+
+Für Lernende, welche die Grundbildung zum EFZ Kauffrau/Kaufmann (E-Profil) nach der eidgenössischen Verordnung des SBFI vom 26. September 2011
+über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) abschliessen und gleichzeitig die Berufsmaturitätsprüfungen Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, nach der
+eidgenössischen Verordnung vom 24. Juni 2009 über die eidgenössische
+Berufsmaturität (Berufsmaturitätsverordnung, BMV)13) ablegen, gilt Artikel 62 in
+der bisherigen Fassung bis längstens 31. Dezember 2028.
+
+Bern, 6. April 2006
+
+13)
+
+SR 412.103.1
+
+Der Erziehungsdirektor: Annoni
+
+51
+
+435.111.1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2825,7 +2838,7 @@ BAG-Fundstelle
 11-87
 11-87
 
-51
+435.111.1
 Beschluss
 27.05.2011
 27.05.2011
@@ -2873,7 +2886,7 @@ Beschluss
 18.06.2013
 18.06.2013
 
-435.111.1
+52
 Inkrafttreten
 01.08.2011
 01.08.2011
@@ -3062,7 +3075,7 @@ BAG-Fundstelle
 13-57
 13-57
 
-435.111.1
+53
 Beschluss
 18.06.2013
 18.06.2013
@@ -3110,7 +3123,7 @@ Beschluss
 12.12.2014
 12.12.2014
 
-52
+435.111.1
 Inkrafttreten
 01.08.2013
 01.08.2013
@@ -3299,7 +3312,7 @@ BAG-Fundstelle
 15-8
 15-8
 
-53
+435.111.1
 Beschluss
 12.12.2014
 12.12.2014
@@ -3347,7 +3360,7 @@ Beschluss
 12.12.2014
 12.12.2014
 
-435.111.1
+54
 Inkrafttreten
 01.01.2015
 01.01.2015
@@ -3536,9 +3549,9 @@ BAG-Fundstelle
 15-8
 15-8
 
-435.111.1
+55
 
-54
+435.111.1
 
 Beschluss
 12.12.2014
@@ -3775,7 +3788,7 @@ geändert
 16-066
 16-066
 
-55
+435.111.1
 Beschluss
 20.10.2016
 20.10.2016
@@ -3823,7 +3836,7 @@ Beschluss
 30.06.2017
 30.06.2017
 
-435.111.1
+56
 Inkrafttreten
 01.11.2016
 01.11.2016
@@ -4012,7 +4025,7 @@ BAG-Fundstelle
 17-034
 17-034
 
-435.111.1
+57
 Beschluss
 30.06.2017
 30.06.2017
@@ -4060,7 +4073,7 @@ Beschluss
 30.06.2017
 30.06.2017
 
-56
+435.111.1
 Inkrafttreten
 01.08.2017
 01.08.2017
@@ -4249,9 +4262,9 @@ BAG-Fundstelle
 17-034
 17-034
 
-57
-
 435.111.1
+
+58
 
 Beschluss
 30.06.2017
@@ -4354,8 +4367,7 @@ Wirtschaft und
 Dienstleistungen,
 Typ Wirtschaft"
 Art. 47a Abs. 1,
-Tabelle, "übrige
-Ausrichtungen"
+Tabelle, "Prüfungsdauer"
 Art. 47a Abs. 2
 Art. 49a
 Art. 50 Abs. 2
@@ -4457,9 +4469,9 @@ aufgehoben
 17-034
 18-014
 
-435.111.1
+59
 
-58
+435.111.1
 
 Beschluss
 06.02.2018
@@ -4662,7 +4674,7 @@ geändert
 18-014
 19-007
 
-59
+435.111.1
 Beschluss
 25.01.2019
 25.01.2019
@@ -4710,7 +4722,7 @@ Beschluss
 25.01.2019
 25.01.2019
 
-435.111.1
+60
 Inkrafttreten
 01.03.2019
 01.03.2019
@@ -4899,7 +4911,7 @@ BAG-Fundstelle
 19-007
 19-007
 
-435.111.1
+61
 Beschluss
 25.01.2019
 25.01.2019
@@ -4947,7 +4959,7 @@ Beschluss
 30.03.2021
 30.03.2021
 
-60
+435.111.1
 Inkrafttreten
 01.03.2019
 01.03.2019
@@ -4961,8 +4973,8 @@ Inkrafttreten
 20.05.2020
 20.05.2020
 20.05.2020
-01.08.2020
 01.06.2020
+01.08.2020
 01.05.2021
 01.05.2021
 01.05.2021
@@ -5055,8 +5067,8 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-aufgehoben
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -5136,7 +5148,7 @@ BAG-Fundstelle
 21-032
 21-032
 
-61
+435.111.1
 Beschluss
 30.03.2021
 30.03.2021
@@ -5184,7 +5196,7 @@ Beschluss
 15.06.2023
 15.06.2023
 
-435.111.1
+62
 Inkrafttreten
 01.05.2021
 01.05.2021
@@ -5373,7 +5385,7 @@ BAG-Fundstelle
 23-034
 23-034
 
-435.111.1
+63
 Beschluss
 15.06.2023
 15.06.2023
@@ -5421,7 +5433,7 @@ Beschluss
 22.05.2024
 22.05.2024
 
-62
+435.111.1
 Inkrafttreten
 01.08.2023
 01.08.2023
@@ -5610,9 +5622,9 @@ BAG-Fundstelle
 24-027
 24-027
 
-63
-
 435.111.1
+
+64
 
 Beschluss
 22.05.2024
@@ -5808,36 +5820,118 @@ geändert
 
 25-055
 
+65
+
 435.111.1
+
 Beschluss
 12.06.2025
 12.06.2025
 12.06.2025
+12.02.2026
+12.02.2026
 
-64
 Inkrafttreten
 01.08.2025
 01.08.2025
 01.08.2025
+01.02.2026
+01.02.2026
+
+12.02.2026
+
+01.02.2026
+
+12.02.2026
+
+01.02.2026
+
+12.02.2026
+12.02.2026
+12.02.2026
+
+01.02.2026
+01.02.2026
+01.02.2026
+
+12.02.2026
+
+01.02.2026
+
+12.02.2026
+12.02.2026
+
+01.02.2026
+01.02.2026
 
 Element
 Art. 47 Abs. 3
 Art. 47 Abs. 3a
 Art. 47 Abs. 5
+Art. 21c Abs. 2
+Art. 47a Abs. 1,
+Tabelle, "Prüfungsdauer Ausrichtung
+Wirtschaft und
+Dienstleistungen,
+Typ Wirtschaft"
+Art. 47a Abs. 1,
+Tabelle, "Prüfungsdauer"
+Art. 47a Abs. 1,
+Tabelle,
+"Wirtschaft und
+Gesellschaft"
+Art. 47a Abs. 2
+Art. 62
+Art. 83 Abs. 1, a,
+1.
+Art. 83 Abs. 1, a,
+5.
+Titel T9
+Art. T9-1
 
 Änderung
 geändert
 eingefügt
 geändert
+geändert
+aufgehoben
 
 BAG-Fundstelle
 25-055
 25-055
 25-055
+26-008
+26-008
 
-65
+umbenannt
+
+26-008
+
+aufgehoben
+
+26-008
+
+geändert
+aufgehoben
+geändert
+
+26-008
+26-008
+26-008
+
+eingefügt
+
+26-008
+
+eingefügt
+eingefügt
+
+26-008
+26-008
 
 435.111.1
+
+66
 
 Änderungstabelle - nach Artikel
 Element
@@ -6060,7 +6154,7 @@ BAG-Fundstelle
 16-066
 16-066
 
-435.111.1
+67
 Element
 Art. 3 Abs. 1, a
 Art. 3 Abs. 1, a
@@ -6108,7 +6202,7 @@ Art. 4a Abs. 1
 Art. 4a Abs. 2
 Art. 4b
 
-66
+435.111.1
 Beschluss
 20.10.2016
 22.05.2024
@@ -6297,7 +6391,7 @@ BAG-Fundstelle
 15-39
 15-8
 
-67
+435.111.1
 Element
 Art. 4b Abs. 2
 Art. 4c
@@ -6345,7 +6439,7 @@ Titel 2.1.4
 Art. 6b
 Art. 6c
 
-435.111.1
+68
 Beschluss
 20.10.2016
 12.12.2014
@@ -6534,7 +6628,7 @@ BAG-Fundstelle
 24-027
 24-027
 
-435.111.1
+69
 Element
 Art. 6d
 Art. 6e
@@ -6582,7 +6676,7 @@ Art. 21 Abs. 2
 Art. 21 Abs. 3
 Art. 21 Abs. 3
 
-68
+435.111.1
 Beschluss
 22.05.2024
 22.05.2024
@@ -6771,7 +6865,7 @@ BAG-Fundstelle
 21-032
 24-027
 
-69
+435.111.1
 Element
 Art. 21 Abs. 4
 Titel 2.3.1
@@ -6785,6 +6879,7 @@ Art. 21a Abs. 2
 Art. 21a Abs. 3
 Art. 21b
 Art. 21c
+Art. 21c Abs. 2
 Art. 21d
 Art. 21d Abs. 4
 Art. 21e
@@ -6815,11 +6910,8 @@ Art. 24
 Art. 24 Abs. 1
 Art. 24 Abs. 1
 Art. 24 Abs. 1
-Art. 24 Abs. 1,
-Tabelle, "Erste
-Landessprache"
 
-435.111.1
+70
 Beschluss
 30.06.2017
 12.12.2014
@@ -6833,6 +6925,7 @@ Beschluss
 30.06.2017
 12.12.2014
 12.12.2014
+12.02.2026
 12.12.2014
 30.06.2017
 12.12.2014
@@ -6863,7 +6956,6 @@ Beschluss
 12.12.2014
 30.06.2017
 06.02.2018
-06.02.2018
 
 Inkrafttreten
 01.08.2017
@@ -6878,6 +6970,7 @@ Inkrafttreten
 01.08.2017
 01.01.2015
 01.01.2015
+01.02.2026
 01.01.2015
 01.08.2017
 01.01.2015
@@ -6908,7 +7001,6 @@ Inkrafttreten
 01.01.2015
 01.08.2017
 01.02.2018
-01.02.2018
 
 Änderung
 geändert
@@ -6923,6 +7015,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -6953,7 +7046,6 @@ Titel geändert
 geändert
 geändert
 geändert
-eingefügt
 
 BAG-Fundstelle
 17-034
@@ -6968,6 +7060,7 @@ BAG-Fundstelle
 17-034
 15-8
 15-8
+26-008
 15-8
 17-034
 15-8
@@ -6998,10 +7091,12 @@ BAG-Fundstelle
 15-8
 17-034
 18-014
-18-014
 
-435.111.1
+71
 Element
+Art. 24 Abs. 1,
+Tabelle, "Erste
+Landessprache"
 Art. 24 Abs. 1,
 Tabelle, "Zweite
 Landessprache"
@@ -7044,10 +7139,8 @@ Art. 33g
 Art. 33h
 Art. 33i
 Titel 2.4a
-Art. 33k
-Art. 33k Abs. 1
 
-70
+435.111.1
 Beschluss
 06.02.2018
 
@@ -7069,6 +7162,14 @@ eingefügt
 18-014
 
 06.02.2018
+
+01.02.2018
+
+eingefügt
+
+18-014
+
+06.02.2018
 25.01.2019
 06.02.2018
 30.06.2017
@@ -7105,8 +7206,6 @@ eingefügt
 18.06.2013
 18.06.2013
 18.06.2013
-18.06.2013
-30.06.2017
 
 01.02.2018
 01.03.2019
@@ -7145,8 +7244,6 @@ eingefügt
 01.08.2014
 01.08.2014
 01.08.2013
-01.08.2013
-01.08.2017
 
 eingefügt
 geändert
@@ -7185,8 +7282,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
-eingefügt
-geändert
 
 18-014
 19-007
@@ -7225,11 +7320,11 @@ geändert
 13-57
 13-57
 13-57
-13-57
-17-034
 
-71
+435.111.1
 Element
+Art. 33k
+Art. 33k Abs. 1
 Art. 33k Abs. 1, a
 Art. 33k Abs. 1, b
 Art. 33k Abs. 1, b
@@ -7272,11 +7367,11 @@ Titel 2.5
 Art. 34
 Art. 34 Abs. 2
 Art. 34 Abs. 3
-Titel 2.6.1
-Art. 35
 
-435.111.1
+72
 Beschluss
+18.06.2013
+30.06.2017
 30.06.2017
 30.06.2017
 22.06.2022
@@ -7291,6 +7386,8 @@ Beschluss
 12.06.2025
 
 Inkrafttreten
+01.08.2013
+01.08.2017
 01.08.2017
 01.08.2017
 01.08.2022
@@ -7305,6 +7402,8 @@ Inkrafttreten
 01.08.2025
 
 Änderung
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -7319,6 +7418,8 @@ geändert
 aufgehoben
 
 BAG-Fundstelle
+13-57
+17-034
 17-034
 17-034
 22-061
@@ -7377,8 +7478,6 @@ aufgehoben
 30.06.2017
 27.05.2011
 15.01.2008
-12.12.2014
-25.01.2019
 
 01.02.2018
 01.03.2019
@@ -7401,8 +7500,6 @@ aufgehoben
 01.08.2017
 01.08.2011
 01.03.2008
-01.01.2015
-01.03.2019
 
 eingefügt
 geändert
@@ -7425,8 +7522,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
-geändert
-Titel geändert
 
 18-014
 19-007
@@ -7449,11 +7544,11 @@ Titel geändert
 17-034
 11-87
 08-13
-15-8
-19-007
 
-435.111.1
+73
 Element
+Titel 2.6.1
+Art. 35
 Art. 35 Abs. 1
 Art. 35 Abs. 1
 Art. 35 Abs. 1
@@ -7497,11 +7592,11 @@ Art. 37 Abs. 2a
 Art. 37 Abs. 3
 Art. 37 Abs. 3
 Art. 38 Abs. 1
-Art. 38 Abs. 3
-Art. 39
 
-72
+435.111.1
 Beschluss
+12.12.2014
+25.01.2019
 12.12.2014
 30.06.2017
 25.01.2019
@@ -7545,10 +7640,10 @@ Beschluss
 12.12.2014
 30.06.2017
 30.06.2017
-12.12.2014
-12.12.2014
 
 Inkrafttreten
+01.01.2015
+01.03.2019
 01.01.2015
 01.08.2017
 01.03.2019
@@ -7592,11 +7687,11 @@ Inkrafttreten
 01.01.2015
 01.08.2017
 01.08.2017
-01.01.2015
-01.01.2015
 
 Änderung
 geändert
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -7638,11 +7733,11 @@ aufgehoben
 eingefügt
 geändert
 geändert
-geändert
-eingefügt
 geändert
 
 BAG-Fundstelle
+15-8
+19-007
 15-8
 17-034
 19-007
@@ -7686,11 +7781,11 @@ BAG-Fundstelle
 15-8
 17-034
 17-034
-15-8
-15-8
 
-73
+435.111.1
 Element
+Art. 38 Abs. 3
+Art. 39
 Art. 39 Abs. 1
 Art. 40
 Art. 40 Abs. 1
@@ -7732,29 +7827,35 @@ Titel 2.6.2
 Art. 46
 Art. 46
 Art. 46 Abs. 1
-Art. 46 Abs. 1
-Art. 46 Abs. 1
 
-435.111.1
+74
 Beschluss
+12.12.2014
+12.12.2014
 06.02.2018
 12.12.2014
 06.02.2018
 06.02.2018
 
 Inkrafttreten
+01.01.2015
+01.01.2015
 01.02.2018
 01.01.2015
 01.02.2018
 01.02.2018
 
 Änderung
+eingefügt
+geändert
 geändert
 geändert
 geändert
 umbenannt
 
 BAG-Fundstelle
+15-8
+15-8
 18-014
 15-8
 18-014
@@ -7828,8 +7929,6 @@ aufgehoben
 12.12.2014
 12.06.2025
 30.06.2017
-06.02.2018
-12.06.2025
 
 01.01.2015
 01.08.2017
@@ -7851,8 +7950,6 @@ aufgehoben
 01.01.2015
 01.08.2025
 01.08.2017
-01.02.2018
-01.08.2025
 
 geändert
 geändert
@@ -7873,8 +7970,6 @@ geändert
 geändert
 geändert
 Titel geändert
-geändert
-geändert
 geändert
 
 15-8
@@ -7897,11 +7992,11 @@ geändert
 15-8
 25-055
 17-034
-18-014
-25-055
 
-435.111.1
+75
 Element
+Art. 46 Abs. 1
+Art. 46 Abs. 1
 Art. 46 Abs. 2
 Art. 46 Abs. 2
 Art. 46 Abs. 2, a
@@ -7940,14 +8035,11 @@ Tabelle, "Prüfungsdauer Ausrichtung
 Wirtschaft und
 Dienstleistungen,
 Typ Wirtschaft"
-Art. 47a Abs. 1,
-Tabelle, "übrige
-Ausrichtungen"
-Art. 47a Abs. 2
-Art. 48 Abs. 2
 
-74
+435.111.1
 Beschluss
+06.02.2018
+12.06.2025
 30.06.2017
 12.06.2025
 12.06.2025
@@ -7963,6 +8055,8 @@ Beschluss
 12.06.2025
 
 Inkrafttreten
+01.02.2018
+01.08.2025
 01.08.2017
 01.08.2025
 01.08.2025
@@ -7980,6 +8074,8 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -7993,6 +8089,8 @@ geändert
 aufgehoben
 
 BAG-Fundstelle
+18-014
+25-055
 17-034
 25-055
 25-055
@@ -8067,28 +8165,24 @@ umbenannt
 17-034
 17-034
 
-30.06.2017
-
-01.08.2017
-
-umbenannt
-
-17-034
-
-30.06.2017
-06.03.2007
-
-01.08.2017
-01.04.2007
-
-geändert
-aufgehoben
-
-17-034
-07-38
-
-75
+435.111.1
 Element
+Art. 47a Abs. 1,
+Tabelle, "Prüfungsdauer Ausrichtung
+Wirtschaft und
+Dienstleistungen,
+Typ Wirtschaft"
+Art. 47a Abs. 1,
+Tabelle, "Prüfungsdauer"
+Art. 47a Abs. 1,
+Tabelle, "Prüfungsdauer"
+Art. 47a Abs. 1,
+Tabelle,
+"Wirtschaft und
+Gesellschaft"
+Art. 47a Abs. 2
+Art. 47a Abs. 2
+Art. 48 Abs. 2
 Art. 49 Abs. 1
 Art. 49 Abs. 2
 Art. 49a
@@ -8115,28 +8209,47 @@ Art. 53a
 Art. 54 Abs. 1
 Art. 54 Abs. 1
 Art. 55
-Art. 56 Abs. 2
-Art. 57
-Art. 57 Abs. 1
-Art. 58
-Art. 59
-Art. 59 Abs. 1
-Art. 59 Abs. 1
-Art. 59 Abs. 1
-Art. 59 Abs. 2
-Art. 59 Abs. 2
-Art. 59 Abs. 2
-Art. 59 Abs. 2, a
-Art. 59 Abs. 2, a
-Art. 59 Abs. 2, b
-Art. 59 Abs. 2, b
-Art. 59 Abs. 2, c
-Art. 59 Abs. 2, c
-Art. 59a
-Art. 59a
 
-435.111.1
+76
 Beschluss
+12.02.2026
+
+Inkrafttreten
+01.02.2026
+
+Änderung
+aufgehoben
+
+BAG-Fundstelle
+26-008
+
+30.06.2017
+
+01.08.2017
+
+umbenannt
+
+17-034
+
+12.02.2026
+
+01.02.2026
+
+umbenannt
+
+26-008
+
+12.02.2026
+
+01.02.2026
+
+aufgehoben
+
+26-008
+
+30.06.2017
+12.02.2026
+06.03.2007
 12.12.2014
 12.12.2014
 30.06.2017
@@ -8163,27 +8276,10 @@ Beschluss
 12.12.2014
 30.06.2017
 12.12.2014
-12.12.2014
-12.12.2014
-25.01.2019
-12.12.2014
-30.06.2017
-30.06.2017
-06.02.2018
-25.01.2019
-30.06.2017
-06.02.2018
-25.01.2019
-06.02.2018
-25.01.2019
-06.02.2018
-25.01.2019
-06.02.2018
-25.01.2019
-30.06.2017
-22.06.2022
 
-Inkrafttreten
+01.08.2017
+01.02.2026
+01.04.2007
 01.01.2015
 01.01.2015
 01.08.2017
@@ -8210,27 +8306,10 @@ Inkrafttreten
 01.01.2015
 01.08.2017
 01.01.2015
-01.01.2015
-01.01.2015
-01.03.2019
-01.01.2015
-01.08.2017
-01.08.2017
-01.02.2018
-01.03.2019
-01.08.2017
-01.02.2018
-01.03.2019
-01.02.2018
-01.03.2019
-01.02.2018
-01.03.2019
-01.02.2018
-01.03.2019
-01.08.2017
-01.08.2022
 
-Änderung
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -8257,27 +8336,10 @@ eingefügt
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-Titel geändert
 
-BAG-Fundstelle
+17-034
+26-008
+07-38
 15-8
 15-8
 17-034
@@ -8304,32 +8366,33 @@ BAG-Fundstelle
 15-8
 17-034
 15-8
-15-8
-15-8
-19-007
-15-8
-17-034
-17-034
-18-014
-19-007
-17-034
-18-014
-19-007
-18-014
-19-007
-18-014
-19-007
-18-014
-19-007
-17-034
-22-061
 
-435.111.1
+77
 Element
+Art. 56 Abs. 2
+Art. 57
+Art. 57 Abs. 1
+Art. 58
+Art. 59
+Art. 59 Abs. 1
+Art. 59 Abs. 1
+Art. 59 Abs. 1
+Art. 59 Abs. 2
+Art. 59 Abs. 2
+Art. 59 Abs. 2
+Art. 59 Abs. 2, a
+Art. 59 Abs. 2, a
+Art. 59 Abs. 2, b
+Art. 59 Abs. 2, b
+Art. 59 Abs. 2, c
+Art. 59 Abs. 2, c
+Art. 59a
+Art. 59a
 Art. 59a Abs. 1
 Art. 59a Abs. 1
 Art. 59a Abs. 1
 Art. 60
+Art. 62
 Art. 62
 Art. 62
 Art. 62 Abs. 1
@@ -8351,6 +8414,198 @@ Art. 70 Abs. 1
 Art. 70a
 Art. 70a Abs. 2
 Art. 70b Abs. 1
+
+435.111.1
+Beschluss
+12.12.2014
+12.12.2014
+25.01.2019
+12.12.2014
+30.06.2017
+30.06.2017
+06.02.2018
+25.01.2019
+30.06.2017
+06.02.2018
+25.01.2019
+06.02.2018
+25.01.2019
+06.02.2018
+25.01.2019
+06.02.2018
+25.01.2019
+30.06.2017
+22.06.2022
+30.03.2021
+22.06.2022
+22.05.2024
+12.12.2014
+12.12.2014
+30.06.2017
+12.02.2026
+30.06.2017
+12.12.2014
+30.06.2017
+12.12.2014
+06.02.2018
+30.03.2021
+12.12.2014
+27.05.2011
+12.12.2014
+27.05.2011
+12.12.2014
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+12.12.2014
+27.05.2011
+15.06.2023
+27.05.2011
+
+Inkrafttreten
+01.01.2015
+01.01.2015
+01.03.2019
+01.01.2015
+01.08.2017
+01.08.2017
+01.02.2018
+01.03.2019
+01.08.2017
+01.02.2018
+01.03.2019
+01.02.2018
+01.03.2019
+01.02.2018
+01.03.2019
+01.02.2018
+01.03.2019
+01.08.2017
+01.08.2022
+01.05.2021
+01.08.2022
+01.08.2024
+01.01.2015
+01.01.2015
+01.08.2017
+01.02.2026
+01.08.2017
+01.01.2015
+01.08.2017
+01.01.2015
+01.02.2018
+01.05.2021
+01.01.2015
+01.08.2011
+01.01.2015
+01.08.2011
+01.01.2015
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2015
+01.08.2011
+01.08.2023
+01.08.2011
+
+Änderung
+aufgehoben
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+BAG-Fundstelle
+15-8
+15-8
+19-007
+15-8
+17-034
+17-034
+18-014
+19-007
+17-034
+18-014
+19-007
+18-014
+19-007
+18-014
+19-007
+18-014
+19-007
+17-034
+22-061
+21-032
+22-061
+24-027
+15-8
+15-8
+17-034
+26-008
+17-034
+15-8
+17-034
+15-8
+18-014
+21-032
+15-8
+11-87
+15-8
+11-87
+15-8
+11-87
+11-87
+11-87
+11-87
+15-8
+11-87
+23-034
+11-87
+
+435.111.1
+Element
 Art. 70c
 Art. 70d
 Art. 70e
@@ -8371,198 +8626,6 @@ Art. 74
 Art. 74 Abs. 1, b
 Art. 74 Abs. 1, d
 Art. 74 Abs. 1, e
-
-76
-Beschluss
-30.03.2021
-22.06.2022
-22.05.2024
-12.12.2014
-12.12.2014
-30.06.2017
-30.06.2017
-12.12.2014
-30.06.2017
-12.12.2014
-06.02.2018
-30.03.2021
-12.12.2014
-27.05.2011
-12.12.2014
-27.05.2011
-12.12.2014
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-12.12.2014
-27.05.2011
-15.06.2023
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-12.12.2014
-12.12.2014
-27.05.2011
-27.05.2011
-12.12.2014
-12.12.2014
-25.01.2019
-30.03.2021
-22.05.2024
-18.06.2013
-30.03.2021
-30.03.2021
-30.03.2021
-
-Inkrafttreten
-01.05.2021
-01.08.2022
-01.08.2024
-01.01.2015
-01.01.2015
-01.08.2017
-01.08.2017
-01.01.2015
-01.08.2017
-01.01.2015
-01.02.2018
-01.05.2021
-01.01.2015
-01.08.2011
-01.01.2015
-01.08.2011
-01.01.2015
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.01.2015
-01.08.2011
-01.08.2023
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.01.2015
-01.01.2015
-01.08.2011
-01.08.2011
-01.01.2015
-01.01.2015
-01.03.2019
-01.05.2021
-01.08.2024
-01.01.2014
-01.05.2021
-01.05.2021
-01.05.2021
-
-Änderung
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-21-032
-22-061
-24-027
-15-8
-15-8
-17-034
-17-034
-15-8
-17-034
-15-8
-18-014
-21-032
-15-8
-11-87
-15-8
-11-87
-15-8
-11-87
-11-87
-11-87
-11-87
-15-8
-11-87
-23-034
-11-87
-11-87
-11-87
-11-87
-11-87
-11-87
-11-87
-11-87
-15-8
-15-8
-11-87
-11-87
-15-8
-15-8
-19-007
-21-032
-24-027
-13-57
-21-032
-21-032
-21-032
-
-77
-Element
 Art. 74 Abs. 2
 Art. 74 Abs. 2
 Art. 74 Abs. 2
@@ -8588,29 +8651,29 @@ Art. 77 Abs. 2, c
 Art. 77 Abs. 3
 Art. 77 Abs. 3
 Art. 77 Abs. 3
-Art. 78 Abs. 2
-Art. 79 Abs. 2, e
-Art. 79 Abs. 2, e
-Art. 79 Abs. 2, e
-Art. 80 Abs. 1, f
-Art. 80 Abs. 2
-Art. 81
-Art. 81 Abs. 1
-Art. 81a
-Titel 4
-Art. 82
-Art. 83
-Art. 83 Abs. 1, a,
-3.
-Art. 86 Abs. 1
-Art. 88 Abs. 1
-Art. 89 Abs. 1
-Art. 89 Abs. 1, c
-Art. 89 Abs. 2
-Art. 89 Abs. 3
 
-435.111.1
+78
 Beschluss
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+12.12.2014
+12.12.2014
+27.05.2011
+27.05.2011
+12.12.2014
+12.12.2014
+25.01.2019
+30.03.2021
+22.05.2024
+18.06.2013
+30.03.2021
+30.03.2021
+30.03.2021
 25.01.2019
 30.03.2021
 22.05.2024
@@ -8636,21 +8699,28 @@ Beschluss
 25.01.2019
 30.03.2021
 22.05.2024
-27.05.2011
-25.01.2019
-30.03.2021
-22.05.2024
-27.05.2011
-27.05.2011
-18.06.2013
-18.06.2013
-18.06.2013
-27.05.2011
-18.06.2013
-18.06.2013
-12.12.2014
 
 Inkrafttreten
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2015
+01.01.2015
+01.08.2011
+01.08.2011
+01.01.2015
+01.01.2015
+01.03.2019
+01.05.2021
+01.08.2024
+01.01.2014
+01.05.2021
+01.05.2021
+01.05.2021
 01.03.2019
 01.05.2021
 01.08.2024
@@ -8676,22 +8746,29 @@ Inkrafttreten
 01.03.2019
 01.05.2021
 01.08.2024
-01.08.2011
-01.03.2019
-01.05.2021
-01.08.2024
-01.08.2011
-01.08.2011
-01.01.2014
-01.01.2014
-01.01.2014
-01.08.2011
-01.08.2013
-01.08.2013
-01.01.2015
 
 Änderung
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -8714,23 +8791,30 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-aufgehoben
 geändert
 geändert
 
 BAG-Fundstelle
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+15-8
+15-8
+11-87
+11-87
+15-8
+15-8
+19-007
+21-032
+24-027
+13-57
+21-032
+21-032
+21-032
 19-007
 21-032
 24-027
@@ -8756,50 +8840,33 @@ BAG-Fundstelle
 19-007
 21-032
 24-027
-11-87
-19-007
-21-032
-24-027
-11-87
-11-87
-13-57
-13-57
-13-57
-11-87
-13-57
-13-57
-15-8
 
-27.05.2011
-30.03.2021
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-
-01.08.2011
-01.05.2021
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-11-87
-21-032
-11-87
-11-87
-11-87
-11-87
-
-435.111.1
+79
 Element
+Art. 78 Abs. 2
+Art. 79 Abs. 2, e
+Art. 79 Abs. 2, e
+Art. 79 Abs. 2, e
+Art. 80 Abs. 1, f
+Art. 80 Abs. 2
+Art. 81
+Art. 81 Abs. 1
+Art. 81a
+Titel 4
+Art. 82
+Art. 83
+Art. 83 Abs. 1, a,
+1.
+Art. 83 Abs. 1, a,
+3.
+Art. 83 Abs. 1, a,
+5.
+Art. 86 Abs. 1
+Art. 88 Abs. 1
+Art. 89 Abs. 1
+Art. 89 Abs. 1, c
+Art. 89 Abs. 2
+Art. 89 Abs. 3
 Titel 6.3
 Titel 6.3
 Art. 90
@@ -8821,6 +8888,198 @@ Art. 93 Abs. 5
 Art. 93a
 Art. 93a
 Art. 95 Abs. 2
+
+435.111.1
+Beschluss
+27.05.2011
+25.01.2019
+30.03.2021
+22.05.2024
+27.05.2011
+27.05.2011
+18.06.2013
+18.06.2013
+18.06.2013
+27.05.2011
+18.06.2013
+18.06.2013
+12.02.2026
+
+Inkrafttreten
+01.08.2011
+01.03.2019
+01.05.2021
+01.08.2024
+01.08.2011
+01.08.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.08.2011
+01.08.2013
+01.08.2013
+01.02.2026
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+
+BAG-Fundstelle
+11-87
+19-007
+21-032
+24-027
+11-87
+11-87
+13-57
+13-57
+13-57
+11-87
+13-57
+13-57
+26-008
+
+12.12.2014
+
+01.01.2015
+
+geändert
+
+15-8
+
+12.02.2026
+
+01.02.2026
+
+eingefügt
+
+26-008
+
+27.05.2011
+30.03.2021
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+12.12.2014
+06.02.2018
+12.12.2014
+06.02.2018
+04.12.2019
+25.01.2019
+04.12.2019
+01.05.2015
+01.05.2015
+01.05.2015
+25.01.2019
+12.12.2014
+27.05.2015
+27.05.2015
+18.06.2013
+27.05.2015
+30.06.2017
+30.03.2021
+09.07.2020
+09.07.2020
+25.01.2019
+
+01.08.2011
+01.05.2021
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2015
+01.02.2018
+01.01.2015
+01.02.2018
+01.01.2020
+01.03.2019
+01.01.2020
+01.07.2015
+01.07.2015
+01.07.2015
+01.03.2019
+01.01.2015
+01.01.2016
+01.01.2016
+01.08.2013
+01.01.2016
+01.08.2017
+01.05.2021
+01.06.2020
+01.08.2020
+01.03.2019
+
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+
+11-87
+21-032
+11-87
+11-87
+11-87
+11-87
+15-8
+18-014
+15-8
+18-014
+19-085
+19-007
+19-085
+15-39
+15-39
+15-39
+19-007
+15-8
+15-47
+15-47
+13-57
+15-47
+17-034
+21-032
+20-070
+20-070
+19-007
+
+435.111.1
+Element
 Titel 6.5
 Art. 95a
 Art. 95b
@@ -8844,220 +9103,134 @@ Titel T6a
 Art. T6a-1
 Titel T8
 Art. T8-1
+Titel T9
+Art. T9-1
 Anhang 1
-
-78
-Beschluss
-12.12.2014
-06.02.2018
-12.12.2014
-06.02.2018
-04.12.2019
-25.01.2019
-04.12.2019
-01.05.2015
-01.05.2015
-01.05.2015
-25.01.2019
-12.12.2014
-27.05.2015
-27.05.2015
-18.06.2013
-27.05.2015
-30.06.2017
-30.03.2021
-09.07.2020
-09.07.2020
-25.01.2019
-22.05.2024
-22.05.2024
-22.05.2024
-22.05.2024
-27.05.2011
-27.05.2011
-18.06.2013
-18.06.2013
-12.12.2014
-12.12.2014
-01.05.2015
-01.05.2015
-19.05.2020
-19.05.2020
-19.05.2020
-30.03.2021
-30.03.2021
-25.02.2022
-25.02.2022
-30.11.2021
-30.11.2021
-15.06.2023
-15.06.2023
-27.05.2011
-
-Inkrafttreten
-01.01.2015
-01.02.2018
-01.01.2015
-01.02.2018
-01.01.2020
-01.03.2019
-01.01.2020
-01.07.2015
-01.07.2015
-01.07.2015
-01.03.2019
-01.01.2015
-01.01.2016
-01.01.2016
-01.08.2013
-01.01.2016
-01.08.2017
-01.05.2021
-01.06.2020
-01.08.2020
-01.03.2019
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2011
-01.08.2011
-01.08.2013
-01.08.2013
-01.01.2015
-01.01.2015
-01.07.2015
-01.07.2015
-20.05.2020
-20.05.2020
-20.05.2020
-01.05.2021
-01.05.2021
-01.04.2022
-01.04.2022
-01.01.2022
-01.01.2022
-01.08.2023
-01.08.2023
-01.08.2011
-
-Änderung
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-
-BAG-Fundstelle
-15-8
-18-014
-15-8
-18-014
-19-085
-19-007
-19-085
-15-39
-15-39
-15-39
-19-007
-15-8
-15-47
-15-47
-13-57
-15-47
-17-034
-21-032
-20-070
-20-070
-19-007
-24-027
-24-027
-24-027
-24-027
-11-87
-11-87
-13-57
-13-57
-15-8
-15-8
-15-39
-15-39
-20-051
-20-051
-20-051
-21-032
-21-032
-22-021
-22-021
-22-030
-22-030
-23-034
-23-034
-11-87
-
-79
-Element
 Anhang 2
 Anhang 2
 Anhang 3
 
-435.111.1
+80
 Beschluss
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+27.05.2011
+27.05.2011
+18.06.2013
+18.06.2013
+12.12.2014
+12.12.2014
+01.05.2015
+01.05.2015
+19.05.2020
+19.05.2020
+19.05.2020
+30.03.2021
+30.03.2021
+25.02.2022
+25.02.2022
+30.11.2021
+30.11.2021
+15.06.2023
+15.06.2023
+12.02.2026
+12.02.2026
+27.05.2011
 12.12.2014
 30.06.2017
 01.05.2015
 
 Inkrafttreten
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2011
+01.08.2011
+01.08.2013
+01.08.2013
+01.01.2015
+01.01.2015
+01.07.2015
+01.07.2015
+20.05.2020
+20.05.2020
+20.05.2020
+01.05.2021
+01.05.2021
+01.04.2022
+01.04.2022
+01.01.2022
+01.01.2022
+01.08.2023
+01.08.2023
+01.02.2026
+01.02.2026
+01.08.2011
 01.01.2015
 01.08.2017
 01.07.2015
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
 Inhalt geändert
 Inhalt geändert
 eingefügt
 
 BAG-Fundstelle
+24-027
+24-027
+24-027
+24-027
+11-87
+11-87
+13-57
+13-57
+15-8
+15-8
+15-39
+15-39
+20-051
+20-051
+20-051
+21-032
+21-032
+22-021
+22-021
+22-030
+22-030
+23-034
+23-034
+26-008
+26-008
+11-87
 15-8
 17-034
 15-39
