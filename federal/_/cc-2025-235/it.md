@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/235"
 title: "Ordinanza del 2 aprile 2025 sui servizi digitali e la trasformazione digitale nell’Amministrazione federale (Ordinanza sulla digitalizzazione, ODigi)"
 short: "ODigi"
 lang: "it"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/235/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2025-235-20250501-it-xml.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/235/20260201/it/xml/fedlex-data-admin-ch-eli-cc-2025-235-20260201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sui servizi digitali e la trasformazione digitale nell’Amministr
 
 (Ordinanza sulla digitalizzazione, ODigi)
 
-del 2 aprile 2025 (Stato 1° maggio 2025)
+del 2 aprile 2025 (Stato 1° febbraio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -356,7 +356,7 @@ Il Consiglio TDT si compone delle persone seguenti:
 - b. un rappresentante di ogni dipartimento;
 - c. l’incaricato della Confederazione e dei Cantoni presso l’organizzazione «Amministrazione digitale Svizzera»;
 - d. un rappresentante dell’organo di coordinamento dei fornitori interni di prestazioni TIC;
-- e. un rappresentante della Segreteria di Stato della politica di sicurezza;
+- e.[^7] un rappresentante della Segreteria di Stato della politica di sicurezza (SEPOS);
 - f. un rappresentante dell’UST;
 - g. un rappresentante del Comando Ciber, nella misura in cui vengono discusse decisioni vincolanti per il Comando Ciber.
 
@@ -384,6 +384,31 @@ Essa ha segnatamente i compiti seguenti:
 - b. coordinare la fornitura di prestazioni TIC, in particolare garantendo l’armonizzazione delle interfacce e la gestione delle configurazioni e delle versioni;
 - c. consolidare le posizioni dei fornitori interni di prestazioni TIC quando viene consultata e in vista delle deliberazioni del Consiglio TDT.
 
+## Sezione 2a:[^8] Rete di competenze per l’intelligenza artificiale
+
+###### Art. 32a
+
+<sup>1</sup> La Rete di competenze per l’intelligenza artificiale mette in contatto organi amministrativi che si occupano di questioni relative all’impiego dell’intelligenza artificiale nell’Amministrazione federale.
+
+<sup>2</sup>
+
+Essa include:
+
+- a. i fornitori interni di prestazioni TIC;
+- b. il settore TDT;
+- c. l’UST;
+- d. l’Ufficio federale del personale (UFPER);
+- e. l’Ufficio federale delle costruzioni e della logistica (UFCL);
+- f. la SEPOS;
+- g. l’Ufficio federale della cibersicurezza;
+- h. l’Ufficio federale di giustizia;
+- i. l’Ufficio federale delle comunicazioni; e
+- j. la Direzione del diritto internazionale pubblico.
+
+<sup>3</sup> Gli organi amministrativi coinvolti partecipano alla rete nell’ambito delle loro rispettive competenze e contribuiscono all’attuazione delle relative strategie. Altri organi amministrativi possono essere coinvolti a seconda delle questioni trattate.
+
+<sup>4</sup> Il settore TDT coordina la rete e si occupa di coinvolgere gli organi amministrativi. Gestisce un centro di contatto.
+
 ## Sezione 3: Comitato di gestione dei processi di supporto
 
 ###### Art. 33
@@ -395,8 +420,8 @@ Essa ha segnatamente i compiti seguenti:
 Esso si compone di un rappresentante di ciascuna delle seguenti unità amministra-tive:
 
 - a. AFF;
-- b. Ufficio federale delle costruzioni e della logistica;
-- c. Ufficio federale del personale;
+- b.[^9] UFCL;
+- c.[^10] UFPER;
 - d. Ufficio federale dell’armamento;
 - e. settore TDT.
 
@@ -540,7 +565,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 48 Disposizione transitoria
 
-Le autorità, organizzazioni o persone che, prima dell’entrata in vigore della presente ordinanza, si sono impegnate tramite una convenzione con il settore TDT a osservare le disposizioni dell’ordinanza del 25 novembre 2020[^7] sulla trasformazione digitale e l’informatica possono utilizzare i mezzi TIC definiti nella convenzione e le prestazioni di servizi ad essi connesse fino al 31 dicembre 2025.
+Le autorità, organizzazioni o persone che, prima dell’entrata in vigore della presente ordinanza, si sono impegnate tramite una convenzione con il settore TDT a osservare le disposizioni dell’ordinanza del 25 novembre 2020[^11] sulla trasformazione digitale e l’informatica possono utilizzare i mezzi TIC definiti nella convenzione e le prestazioni di servizi ad essi connesse fino al 31 dicembre 2025.
 
 ###### Art. 49 Entrata in vigore
 
@@ -570,14 +595,14 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 22 novembre 2023[^8] concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità;
-- 2. l’ordinanza del 25 novembre 2020[^9] sulla trasformazione digitale e l’informatica.
+- 1. l’ordinanza del 22 novembre 2023[^12] concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità;
+- 2. l’ordinanza del 25 novembre 2020[^13] sulla trasformazione digitale e l’informatica.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^10]
+...[^14]
 
 [^1]: RS 172.019
 [^2]: RS 172.010
@@ -585,7 +610,11 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^4]: www.bfs.admin.ch > Servizi > Open Government Data (OGD) > Documentazione > Elenco dei formati consigliati
 [^5]: RS 235.1
 [^6]: RS 172.056.15
-[^7]: [RU 2020 5871; 2021 800 all. cifra II n. 6; 2023 561, 746 cifra II n. 4; 2024 224 art. 44 cpv. 2 n. 3]
-[^8]: [RU 2023 754]
-[^9]: [RU 2020 5871; 2021 800 all. cifra II n. 6; 2023 561, 746 cifra II n. 4; 2024 224 art. 44 cpv. 2 n. 3]
-[^10]: Le mod. possono essere consultate alla RU 2025 235.
+[^7]: Nuovo testo giusta la cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 869).
+[^8]: Introdotta dalla cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 869).
+[^9]: Nuovo testo giusta la cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 869).
+[^10]: Nuovo testo giusta la cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 869).
+[^11]: [RU 2020 5871; 2021 800 all. cifra II n. 6; 2023 561, 746 cifra II n. 4; 2024 224 art. 44 cpv. 2 n. 3]
+[^12]: [RU 2023 754]
+[^13]: [RU 2020 5871; 2021 800 all. cifra II n. 6; 2023 561, 746 cifra II n. 4; 2024 224 art. 44 cpv. 2 n. 3]
+[^14]: Le mod. possono essere consultate alla RU 2025 235.

@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/235"
 title: "Ordonnance du 2 avril 2025 sur les services numériques et la transformation numérique dans l’administration fédérale (Ordonnance sur la numérisation, ONum)"
 short: "ONum"
 lang: "fr"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/235/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2025-235-20250501-fr-xml.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/235/20260201/fr/xml/fedlex-data-admin-ch-eli-cc-2025-235-20260201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les services numériques et la transformation numérique dans
 
 (Ordonnance sur la numérisation, ONum)
 
-du 2 avril 2025 (État le 1<sup>er</sup> mai 2025)
+du 2 avril 2025 (État le 1<sup>er</sup> février 2026)
 
 Le Conseil fédéral suisse,
 
@@ -356,7 +356,7 @@ Le Conseil TNI se compose des personnes suivantes:
 - b. un représentant de chaque département;
 - c. le chargé de mission de la Confédération et des cantons auprès de l’Administration numérique suisse;
 - d. un représentant de l’organe de coordination des fournisseurs internes de prestations informatiques;
-- e. un représentant du Secrétariat d’État à la politique de sécurité;
+- e.[^7] un représentant du Secrétariat d’État à la politique de sécurité (SEPOS);
 - f. un représentant de l’OFS;
 - g. un représentant du commandement Cyber, pour autant que la discussion porte sur une décision qui oblige ce dernier.
 
@@ -384,6 +384,31 @@ Elle a notamment les tâches suivantes:
 - b. coordonner la fourniture des prestations informatiques, notamment en assurant l’harmonisation des interfaces et la gestion des configurations et des versions;
 - c. consolider les positions des fournisseurs internes de prestations informatiques lorsqu’elle est consultée et en vue des délibérations du Conseil TNI.
 
+## Section 2a[^8] Réseau de compétences en intelligence artificielle
+
+###### Art. 32a
+
+<sup>1</sup> Le réseau de compétences en intelligence artificielle met en relation les services administratifs qui traitent de questions liées à l’utilisation de l’intelligence artificielle dans l’administration fédérale.
+
+<sup>2</sup>
+
+Il se compose des services suivants:
+
+- a. les fournisseurs internes de prestations informatiques;
+- b. le secteur TNI;
+- c. l’OFS;
+- d. l’Office fédéral du personnel (OFPER);
+- e. l’Office fédéral des constructions et de la logistique (OFCL);
+- f. le SEPOS;
+- g. l’Office fédéral de la cybersécurité;
+- h. l’Office fédéral de la justice;
+- i. l’Office fédéral de la communication;
+- j. la Direction du droit international public.
+
+<sup>3</sup> Les services administratifs qui appartiennent au réseau s’y investissent en fonction de leurs compétences spécialisées et participent à la mise en œuvre des stratégies liées à l’utilisation de l’intelligence artificielle. D’autres services administratifs peuvent être associés au réseau selon les questions traitées.
+
+<sup>4</sup> Le secteur TNI coordonne le réseau et veille à ce que les services administratifs compétents soient associés aux travaux. Il gère un point de contact.
+
 ## Section 3 Comité de pilotage des processus de soutien
 
 ###### Art. 33
@@ -395,8 +420,8 @@ Elle a notamment les tâches suivantes:
 Il se compose d’un représentant de chacune des unités administratives suivantes:
 
 - a. AFF;
-- b. Office fédéral des constructions et de la logistique;
-- c. Office fédéral du personnel;
+- b.[^9] OFCL;
+- c.[^10] OFPER;
 - d. Office fédéral de l’armement;
 - e. secteur TNI.
 
@@ -540,7 +565,7 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 ###### Art. 48 Disposition transitoire
 
-Les unités administratives, autorités et organisations qui, avant l’entrée en vigueur de la présente ordonnance, se sont soumises à l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique[^7] par un accord avec le secteur TNI peuvent continuer à utiliser les moyens informatiques prévus par l’accord et les services associés jusqu’au 31 décembre 2025.
+Les unités administratives, autorités et organisations qui, avant l’entrée en vigueur de la présente ordonnance, se sont soumises à l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique[^11] par un accord avec le secteur TNI peuvent continuer à utiliser les moyens informatiques prévus par l’accord et les services associés jusqu’au 31 décembre 2025.
 
 ###### Art. 49 Entrée en vigueur
 
@@ -570,14 +595,14 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 22 novembre 2023 sur l’utilisation de moyens électroniques pour l’exécution des tâches des autorités[^8];
-- 2. l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique[^9].
+- 1. l’ordonnance du 22 novembre 2023 sur l’utilisation de moyens électroniques pour l’exécution des tâches des autorités[^12];
+- 2. l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique[^13].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^10]
+…[^14]
 
 [^1]: RS 172.019
 [^2]: RS 172.010
@@ -585,7 +610,11 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^4]: www.bfs.admin.ch > Services > Open Government Data (OGD) > Documentation > Liste des formats recommandés
 [^5]: RS 235.1
 [^6]: RS 172.056.15
-[^7]: [RO 2020 5871; 2021 800 annexe ch. II 6; 2023 561, 746 ch. II 4; 2024 224 art. 44 al. 2 ch. 3]
-[^8]: [RO 2023 754]
-[^9]: [RO 2020 5871; 2021 800 annexe ch. II 6; 2023 561, 746 ch. II 4; 2024 224 art. 44 al. 2 ch. 3]
-[^10]: Les mod. peuvent être consultées au RO 2025 235.
+[^7]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 869).
+[^8]: Introduite par le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 869).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 869).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 869).
+[^11]: [RO 2020 5871; 2021 800 annexe ch. II 6; 2023 561, 746 ch. II 4; 2024 224 art. 44 al. 2 ch. 3]
+[^12]: [RO 2023 754]
+[^13]: [RO 2020 5871; 2021 800 annexe ch. II 6; 2023 561, 746 ch. II 4; 2024 224 art. 44 al. 2 ch. 3]
+[^14]: Les mod. peuvent être consultées au RO 2025 235.
